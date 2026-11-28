@@ -329,8 +329,9 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                                 .padding(horizontal = 6.dp, vertical = 9.dp),
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
+                            // no flag: nothing, not an empty frame
                             val img = flagImage(t.flag)
-                            Box(Modifier.size(width = 28.dp, height = 20.dp).clip(RoundedCornerShape(3.dp)).background(Color(0xFF2A3346))) {
+                            Box(Modifier.size(width = 28.dp, height = 20.dp).clip(RoundedCornerShape(3.dp))) {
                                 if (img != null) Image(img, null, Modifier.fillMaxSize())
                             }
                             Spacer(Modifier.width(10.dp))

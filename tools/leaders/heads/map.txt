@@ -47,7 +47,7 @@ PT|Reino de Portugal|1861|1910
 PT|Portugal|1861|1909
 PTR|Portugal( \(.*\))?|1910|2026
 IT|Reino da Itália|1861|1946
-IT|Itália|1861|1945
+IT|Itália|1861|2026
 JP|Império do Japão|1867|1946
 JP|Japão|1867|2026
 EG|(Reino do )?Egito|1922|1952
@@ -109,3 +109,5 @@ CZ|(República Tcheca|Tchéquia)|1993|2026
 CSK|Tchecoslováquia|1975|1992
 FR|(República )?França( \(.*\))?|1871|1958
 LB|Líbano|2016|2026
+IL|Israel|1949|2026
+IN|Índia|1950|2026

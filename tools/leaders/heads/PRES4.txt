@@ -1,0 +1,41 @@
+# fonte: https://www.science.co.il/gov/presidents/ (cada mandato até a posse do seguinte)
+IL|1949-02-15|1952-12-15|Chaim Weizmann|Presidente
+IL|1952-12-15|1963-05-21|Yitzhak Ben-Zvi|Presidente
+IL|1963-05-21|1972-05-24|Zalman Shazar|Presidente
+IL|1972-05-24|1978-04-19|Ephraim Katzir|Presidente
+IL|1978-04-19|1983-05-05|Yitzhak Navon|Presidente
+IL|1983-05-05|1993|Chaim Herzog|Presidente
+IL|1993|2000-08-15|Ezer Weizman|Presidente
+IL|2000-08-15|2007-07-15|Moshe Katsav|Presidente
+IL|2007-07-15|2014-06-10|Shimon Peres|Presidente
+IL|2014-06-10|2021-07-07|Reuven Rivlin|Presidente
+IL|2021-07-07||Isaac Herzog|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Italy
+IT|1946-07-01|1948-05-12|Enrico De Nicola|Chefe de Estado provisório
+IT|1948-05-12|1955-05-11|Luigi Einaudi|Presidente
+IT|1955-05-11|1962-05-11|Giovanni Gronchi|Presidente
+IT|1962-05-11|1964-12-06|Antonio Segni|Presidente
+IT|1964-12-29|1971-12-29|Giuseppe Saragat|Presidente
+IT|1971-12-29|1978-06-15|Giovanni Leone|Presidente
+IT|1978-07-09|1985-06-29|Sandro Pertini|Presidente
+IT|1985-07-03|1992-04-28|Francesco Cossiga|Presidente
+IT|1992-05-28|1999-05-15|Oscar Luigi Scalfaro|Presidente
+IT|1999-05-18|2006-05-15|Carlo Azeglio Ciampi|Presidente
+IT|2006-05-15|2015-01-14|Giorgio Napolitano|Presidente
+IT|2015-02-03||Sergio Mattarella|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_India
+IN|1950-01-26|1962-05-13|Rajendra Prasad|Presidente
+IN|1962-05-13|1967-05-13|Sarvepalli Radhakrishnan|Presidente
+IN|1967-05-13|1969-05-03|Zakir Husain|Presidente
+IN|1969-08-24|1974-08-24|V. V. Giri|Presidente
+IN|1974-08-24|1977-02-11|Fakhruddin Ali Ahmed|Presidente
+IN|1977-07-25|1982-07-25|Neelam Sanjiva Reddy|Presidente
+IN|1982-07-25|1987-07-25|Zail Singh|Presidente
+IN|1987-07-25|1992-07-25|Ramaswamy Venkataraman|Presidente
+IN|1992-07-25|1997-07-25|Shankar Dayal Sharma|Presidente
+IN|1997-07-25|2002-07-25|K. R. Narayanan|Presidente
+IN|2002-07-25|2007-07-25|A. P. J. Abdul Kalam|Presidente
+IN|2007-07-25|2012-07-25|Pratibha Patil|Presidente
+IN|2012-07-25|2017-07-25|Pranab Mukherjee|Presidente
+IN|2017-07-25|2022-07-25|Ram Nath Kovind|Presidente
+IN|2022-07-25||Droupadi Murmu|Presidente
