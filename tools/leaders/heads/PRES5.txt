@@ -1,0 +1,46 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Malta
+MT|1974-12-13|1976-12-27|Anthony Mamo|Presidente
+MT|1976-12-27|1981-12-27|Anton Buttigieg|Presidente
+MT|1982-02-15|1987-02-15|Agatha Barbara|Presidente
+MT|1987-02-15|1989-04-04|Paul Xuereb (interino)|Presidente interino
+MT|1989-04-04|1994-04-04|Ċensu Tabone|Presidente
+MT|1994-04-04|1999-04-04|Ugo Mifsud Bonnici|Presidente
+MT|1999-04-04|2004-04-04|Guido de Marco|Presidente
+MT|2004-04-04|2009-04-04|Eddie Fenech Adami|Presidente
+MT|2009-04-04|2014-04-04|George Abela|Presidente
+MT|2014-04-04|2019-04-04|Marie-Louise Coleiro Preca|Presidente
+MT|2019-04-04|2024-04-04|George Vella|Presidente
+MT|2024-04-04||Myriam Spiteri Debono|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Bangladesh
+BD|1972-01-12|1973-12-24|Abu Sayeed Chowdhury|Presidente
+BD|1973-12-24|1975-01-25|Mohammad Mohammadullah|Presidente
+BD|1975-01-25|1975-08-15|Sheikh Mujibur Rahman|Presidente
+BD|1975-08-15|1975-11-06|Khondaker Mostaq Ahmad|Presidente
+BD|1975-11-06|1977-04-21|Abu Sadat Mohammad Sayem|Presidente
+BD|1977-04-21|1981-05-30|Ziaur Rahman|Presidente
+BD|1981-05-30|1982-03-24|Abdus Sattar|Presidente
+BD|1982-03-27|1983-12-10|A. F. M. Ahsanuddin Chowdhury|Presidente
+BD|1983-12-11|1990-12-06|Hussain Muhammad Ershad|Presidente
+BD|1991-03-20|1991-10-10|Shahabuddin Ahmed (interino)|Presidente interino
+BD|1991-10-10|1996-10-09|Abdur Rahman Biswas|Presidente
+BD|1996-10-09|2001-11-14|Shahabuddin Ahmed|Presidente
+BD|2001-11-14|2002-06-21|A. Q. M. Badruddoza Chowdhury|Presidente
+BD|2002-09-06|2009-02-12|Iajuddin Ahmed|Presidente
+BD|2009-02-12|2013-03-20|Zillur Rahman|Presidente
+BD|2013-04-24|2023-04-24|Mohammad Abdul Hamid|Presidente
+BD|2023-04-24|2026-07-24|Mohammed Shahabuddin|Presidente
+BD|2026-08-21||Mirza Fakhrul Islam Alamgir|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Myanmar_since_1948
+MM|1948-01-04|1952-03-16|Sao Shwe Thaik|Presidente
+MM|1952-03-16|1957-03-13|Ba U|Presidente
+MM|1957-03-13|1962-03-02|Win Maung|Presidente
+MM|1962-03-02|1974-03-02|Ne Win|Presidente do Conselho Revolucionário
+MM|1974-03-04|1981-11-09|Ne Win|Presidente
+MM|1981-11-09|1988-07-27|San Yu|Presidente
+MM|1988-09-18|1992-04-23|Saw Maung|Presidente do Conselho de Estado
+MM|1992-04-23|2011-03-30|Than Shwe|Presidente do Conselho de Estado
+MM|2011-03-30|2016-03-30|Thein Sein|Presidente
+MM|2016-03-30|2018-03-21|Htin Kyaw|Presidente
+MM|2018-03-30|2021-02-01|Win Myint|Presidente
+MM|2021-02-01|2025-08-07|Myint Swe (interino)|Presidente interino
+MM|2025-08-07||Min Aung Hlaing|Presidente

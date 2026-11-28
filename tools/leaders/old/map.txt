@@ -189,3 +189,4 @@ BAH|^Sultanato Bahmani$|1400|1481
 AYU|^Reino de Ayutthaya \(Sião\)$|1448|1487
 DV|^Đại Việt \(dinastia Lê\)$|1442|1496
 MA|^Sultanato Merínida \(Marrocos\)$|1400|1464
+DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1445|1450

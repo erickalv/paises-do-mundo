@@ -1,0 +1,39 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Singapore
+SG|1965-08-09|1970-11-23|Yusof Ishak|Presidente
+SG|1971-01-02|1981-05-12|Benjamin Sheares|Presidente
+SG|1981-10-23|1985-03-28|Devan Nair|Presidente
+SG|1985-09-02|1993-09-01|Wee Kim Wee|Presidente
+SG|1993-09-01|1999-09-01|Ong Teng Cheong|Presidente
+SG|1999-09-01|2011-09-01|S. R. Nathan|Presidente
+SG|2011-09-01|2017-09-01|Tony Tan|Presidente
+SG|2017-09-14|2023-09-14|Halimah Yacob|Presidente
+SG|2023-09-14||Tharman Shanmugaratnam|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Ghana
+GH|1960-07-01|1966-02-24|Kwame Nkrumah|Presidente
+GH|1966-02-24|1969-04-02|Joseph Arthur Ankrah|Presidente do Conselho de Libertação Nacional
+GH|1969-04-02|1970-08-07|Akwasi Afrifa|Presidente do Conselho de Libertação Nacional
+GH|1970-08-31|1972-01-13|Edward Akufo-Addo|Presidente
+GH|1972-01-13|1978-07-05|Ignatius Kutu Acheampong|Chefe de Estado
+GH|1978-07-05|1979-06-04|Fred Akuffo|Chefe de Estado
+GH|1979-09-24|1981-12-31|Hilla Limann|Presidente
+GH|1981-12-31|2001-01-07|Jerry Rawlings|Presidente
+GH|2001-01-07|2009-01-07|John Kufuor|Presidente
+GH|2009-01-07|2012-07-24|John Atta Mills|Presidente
+GH|2012-07-24|2017-01-07|John Mahama|Presidente
+GH|2017-01-07|2025-01-07|Nana Akufo-Addo|Presidente
+GH|2025-01-07||John Mahama|Presidente
+# fonte: https://en.wikipedia.org/wiki/State_President_of_South_Africa
+ZA|1961-05-31|1967-05-31|C. R. Swart|Presidente do Estado
+ZA|1967-06-01|1968-04-10|Tom Naudé (interino)|Presidente do Estado interino
+ZA|1968-04-10|1975-04-09|J. J. Fouché|Presidente do Estado
+ZA|1975-04-19|1978-08-21|Nico Diederichs|Presidente do Estado
+ZA|1978-10-10|1979-06-04|B. J. Vorster|Presidente do Estado
+ZA|1979-06-04|1984-09-03|Marais Viljoen|Presidente do Estado
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Serbia
+RS|2006-06-05|2012-04-05|Boris Tadić|Presidente
+RS|2012-05-31|2017-05-31|Tomislav Nikolić|Presidente
+RS|2017-05-31||Aleksandar Vučić|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Montenegro
+ME|2006-06-03|2018-05-20|Filip Vujanović|Presidente
+ME|2018-05-20|2023-05-20|Milo Đukanović|Presidente
+ME|2023-05-20||Jakov Milatović|Presidente

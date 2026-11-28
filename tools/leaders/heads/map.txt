@@ -111,3 +111,11 @@ FR|(República )?França( \(.*\))?|1871|1958
 LB|Líbano|2016|2026
 IL|Israel|1949|2026
 IN|Índia|1950|2026
+MT|Malta|1974|2026
+BD|Bangladesh|1972|2026
+MM|(Birmânia|Mianmar)|1948|2026
+SG|Singapura|1965|2026
+GH|Gana|1960|2026
+ZA|África do Sul|1961|1984
+RS|Sérvia|2006|2026
+ME|Montenegro|2006|2026
