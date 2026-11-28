@@ -25,6 +25,9 @@ private const val FOUND = 0xFFE6C66E.toInt()
 /** softer yellow: colonies, dependencies and occupied land of a selected country (History tab) */
 private const val SUB = 0xFFE8D8A6.toInt()
 private const val UNKNOWN = "Sem informação neste mapa"
+/** filter by category (History tab): the territories in it, and the others */
+private const val HI = 0xFF5FA8A0.toInt()
+private const val LO = 0xFF9C988E.toInt()
 
 /** Who rules a unit, read from its owner text and name: "Reino Unido", "protetorado britânico", "(ocupação alemã)"... */
 private val RULER_ADJ = mapOf(
@@ -88,6 +91,48 @@ private fun rules(ruler: YearUnit, u: YearUnit): Boolean {
 }
 private const val MISSED = 0xFFE58F7E.toInt()
 
+/** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
+class Category(val group: String, val label: String, val test: (GeoData, String, Int) -> Boolean)
+
+private val FORM_RE = Regex("^(República|Reino|Império|Sultanato|Emirado|Canato|Principado|Grão-|Ducado|Condado|Eleitorado|Landgraviato|Margraviato|" +
+    "Senhorio|Xerifado|Califado|Imamato|Nababado|Xogunato|Confederação|Federação|Monarquia|Czarado|Despotado|Estado papal|Estado de ordem|" +
+    "Principado eclesiástico|Cidade livre|Coprincipado|Teocracia|Estado independente|Governo provisório|Xeicados|Povos indígenas|Reinos e chefias|Domínio)")
+private val MON_RE = Regex("^(Reino|Império|Sultanato|Emirado|Canato|Principado|Grão-|Ducado|Monarquia|Czarado|Xogunato|Califado|Imamato|Nababado|" +
+    "Eleitorado|Landgraviato|Margraviato|Condado|Senhorio|Xerifado|Despotado|Coprincipado|Domínio)")
+private val SYS_RE = Regex("democracia|parlamentarista|presidencialista|^monarquia (absoluta|constitucional|dual)|direta", RegexOption.IGNORE_CASE)
+private val DICT_RE = Regex("ditadura|regime|partido único|militar|autoritári|personalista|junta|fascista|nazista|tutela|ditador", RegexOption.IGNORE_CASE)
+private val DEP_RE = Regex("Colônia|Protetorado|mandato|tutela|dependente|vassalo|Eialete|Vice-reino|Capitania|Governação|Província|companhia|" +
+    "Fortes|Condomínio|associado|Beilhique|Quedivato|Regência|administrado|Território sob|união pessoal|União pessoal", RegexOption.IGNORE_CASE)
+private val WAR_RE = Regex("ocupado|fantoche|guerra|revolta|disputado|dividido|em conquista|reivindicado", RegexOption.IGNORE_CASE)
+
+/** The categories of the History filter, in groups ("listas de listas"), from every form of state and system of government in the data. */
+fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
+    fun t(d: GeoData, n: String, y: Int) = d.kindOf(n, y) ?: ""
+    fun g(d: GeoData, n: String, y: Int) = d.systemOf(n, y) ?: ""
+    val big = "Grandes grupos"
+    val bigs = listOf(
+        Category(big, "Monarquias") { d, n, y -> MON_RE.containsMatchIn(t(d, n, y)) || g(d, n, y).contains("onarquia") },
+        Category(big, "Repúblicas") { d, n, y -> t(d, n, y).startsWith("República") },
+        Category(big, "Democracias") { d, n, y -> g(d, n, y).let { it.contains("emocracia") || it.contains("parlamentarista") } },
+        Category(big, "Ditaduras e regimes autoritários") { d, n, y -> DICT_RE.containsMatchIn(g(d, n, y)) || g(d, n, y).contains("absoluta") },
+        Category(big, "Regimes comunistas") { d, n, y -> g(d, n, y).contains("comunista") || t(d, n, y).contains("soviética") },
+        Category(big, "Colônias e territórios dependentes") { d, n, y -> DEP_RE.containsMatchIn(t(d, n, y)) },
+        Category(big, "Ocupados, em guerra ou disputados") { d, n, y -> WAR_RE.containsMatchIn(t(d, n, y)) },
+    )
+    // "Colônia (entreposto português)" and "Colônia" are one category
+    fun base(v: String) = v.substringBefore(" (").trim()
+    val ts = data.valuesOf("t").map { base(it) }.toSortedSet(); val gs = data.valuesOf("g")
+    fun byT(grp: String, v: String) = Category(grp, v) { d, n, y -> d.kindOf(n, y)?.let { base(it) } == v }
+    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y) == v }
+    return listOf(
+        big to bigs,
+        "Forma de Estado" to ts.filter { FORM_RE.containsMatchIn(it) }.map { byT("Forma de Estado", it) },
+        "Dependência e situação" to ts.filter { !FORM_RE.containsMatchIn(it) }.map { byT("Dependência e situação", it) },
+        "Sistema de governo" to gs.filter { SYS_RE.containsMatchIn(it) }.map { byG("Sistema de governo", it) },
+        "Regime" to gs.filter { !SYS_RE.containsMatchIn(it) }.map { byG("Regime", it) },
+    ).filter { it.second.isNotEmpty() }
+}
+
 class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
     var mode by mutableStateOf(Mode.START)
     var selected by mutableStateOf(REGIONS.map { it.first }.toSet())
@@ -98,6 +143,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
     /** History tab: eye open = every name on the map; closed = only the places the user taps */
     var histLabels by mutableStateOf(prefs.getBoolean("histLabels", true))
     fun toggleHistLabels() { histLabels = !histLabels; prefs.edit().putBoolean("histLabels", histLabels).apply() }
+    /** History tab: side panel with the search of every territory and the filter by category */
+    var sideOpen by mutableStateOf(false)
+    /** History tab: the category whose territories are highlighted on the map (kept while the year changes) */
+    var filter by mutableStateOf<Category?>(null)
+    /** History tab: a year the ruler must scroll to (set by the search) */
+    var jumpTo by mutableStateOf<Int?>(null)
     /** History tab: the info list open for a tapped place */
     var info by mutableStateOf<LabelItem?>(null)
     var finished by mutableStateOf(false)
@@ -356,6 +407,29 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
         styleVersion++
     }
 
+    // ---------- search of every territory ----------
+    /** Goes to a territory from the search: the nearest year in which it exists, the globe turned to it and the territory selected. */
+    fun goToTerritory(t: GeoData.Territory, host: GlobeHost) {
+        val years = t.years.flatMap { it.toList() }.sortedBy { kotlin.math.abs(it - year) }
+        for (y in years.take(400)) {
+            val info = data.yearInfo(y)
+            val u = info.units.firstOrNull { it.name == t.name } ?: continue
+            val piece = if (info.snap >= 0) -1 else info.unitOfPiece.indexOfFirst { it == u.code }
+            if (y != year) { year = y; jumpTo = y }
+            picks.clear(); picks += doubleArrayOf(u.lon, u.lat, piece.toDouble())
+            picksVersion++; styleVersion++
+            host.flyTo(u.lon, u.lat, host.cam.zoom)
+            return
+        }
+    }
+
+    /** units of the year that belong to the chosen category */
+    private fun filterCodes(info: YearInfo): Set<Int> {
+        val f = filter ?: return emptySet()
+        return info.units.indices.filter { i -> info.units[i].name.isNotEmpty() && f.test(data, info.units[i].name, year) }.toSet()
+    }
+    fun filterCount(): Int = if (mode == Mode.HISTORY && filter != null) filterCodes(data.yearInfo(year)).size else 0
+
     // ---------- globe style ----------
     private fun colorOf(e: Entity): Int = when {
         mode != Mode.GAME -> LAND
@@ -379,11 +453,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
             info.units.indices.filter { i -> i !in pickCodes0 && info.units[i].name.isNotEmpty() && rulers.any { r -> rules(r, info.units[i]) } }.toSet()
         }
         val subPieces = if (info != null && info.snap < 0 && subCodes.isNotEmpty()) info.unitOfPiece.indices.filter { info.unitOfPiece[it] in subCodes }.toSet() else emptySet()
+        val fcodes = if (info != null && filter != null) filterCodes(info) else null
         val snapUnits = info?.snapMap?.let { m -> ByteArray(m.size * 4).also { b -> for (i in m.indices) GlobeRenderer.putCode(b, i, m[i]) } }
         for (p in 0 until n) {
             val o = data.pieceOwner[p]
             val unknown = info != null && info.snap < 0 && info.units.getOrNull(info.unitOfPiece.getOrElse(p) { -1 })?.name.isNullOrEmpty()
-            val c = if (p in pickPieces) FOUND else if (p in subPieces) SUB else if (unknown) DIM else if (o >= 0) colorOf(data.entities[o]) else LAND
+            val c = if (p in pickPieces) FOUND else if (p in subPieces) SUB else if (unknown) DIM
+                else if (fcodes != null && info!!.snap < 0) (if (info.unitOfPiece.getOrElse(p) { -1 } in fcodes) HI else LO)
+                else if (o >= 0) colorOf(data.entities[o]) else LAND
             pal[p * 4] = ((c shr 16) and 0xFF).toByte(); pal[p * 4 + 1] = ((c shr 8) and 0xFF).toByte()
             pal[p * 4 + 2] = (c and 0xFF).toByte(); pal[p * 4 + 3] = 0xFF.toByte()
             val code = info?.unitOfPiece?.getOrNull(p) ?: if (o >= 0) o else 100000 + p
@@ -392,7 +469,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
         val dots = FloatArray(dotEntities.size * 4)
         for ((k, ei) in dotEntities.withIndex()) {
             val fp = data.firstPieceOf[ei]
-            val c = if (fp in pickPieces) FOUND else if (fp in subPieces) SUB else colorOf(data.entities[ei])
+            val c = if (fp in pickPieces) FOUND else if (fp in subPieces) SUB
+                else if (fcodes != null && info!!.snap < 0) (if (info.unitOfPiece.getOrElse(fp) { -1 } in fcodes) HI else LO)
+                else colorOf(data.entities[ei])
             dots[k * 4] = ((c shr 16) and 0xFF) / 255f; dots[k * 4 + 1] = ((c shr 8) and 0xFF) / 255f
             dots[k * 4 + 2] = (c and 0xFF) / 255f
             // alpha 0.5 = draw the dot with a strong ring (tapped, not found yet)
@@ -404,8 +483,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
         val subUnits = if (sm != null && subCodes.isNotEmpty()) sm.indices.filter { sm[it] in subCodes }.toSet() else emptySet()
         // land with no information on the historical map is drawn dark
         val unknownUnits = if (sm != null && info != null) sm.indices.filter { info.units.getOrNull(sm[it])?.name.isNullOrEmpty() }.toSet() else emptySet()
+        val hiUnits = if (sm != null && fcodes != null) sm.indices.filter { sm[it] in fcodes }.toSet() else emptySet()
+        val loUnits = if (sm != null && fcodes != null) sm.indices.filter { sm[it] !in fcodes && it !in unknownUnits }.toSet() else emptySet()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null)
+            if (mode == Mode.GAME) outline else null, hiUnits, loUnits)
     }
 
     // ---------- labels ----------

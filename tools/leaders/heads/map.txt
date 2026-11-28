@@ -62,7 +62,6 @@ AM|Armênia|1991|2026
 GE|Geórgia|1991|2026
 MD|Moldávia|1991|2026
 MK|Macedônia( do Norte)?|1991|2026
-NP|(Reino do )?Nepal|2001|2007
 LA|(Reino do )?Laos|1946|1974
 MY|Federação Malaia|1957|1962
 MY|Malásia|1963|2026
@@ -98,3 +97,15 @@ SI|Eslovênia|1991|2026
 HR|Croácia|1990|2026
 IS|Islândia|1944|2026
 GB|Honduras Britânica|1961|1980
+NP|(Reino do )?Nepal( \(.*\))?|1846|2026
+RU|Rússia|2008|2011
+UG|Uganda|1962|2026
+VU|Vanuatu|1980|2026
+SD|Sudão|1956|1988
+MU|Maurício|1992|2026
+FI|Finlândia|1919|2026
+PK|Paquistão|1956|2026
+CZ|(República Tcheca|Tchéquia)|1993|2026
+CSK|Tchecoslováquia|1975|1992
+FR|(República )?França( \(.*\))?|1871|1958
+LB|Líbano|2016|2026

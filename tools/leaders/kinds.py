@@ -309,7 +309,7 @@ def kind(name, own, y, gov=None, dependent_type=None):
         if not reg and in_years(COMMUNIST, name, y): reg = "partido único comunista"
     mon = (f or "").startswith(("Monarquia", "Reino", "Império", "Sultanato", "Emirado", "Principado", "Grão-ducado", "Coprincipado", "Czarado", "Canato"))
     if not f: f = "Monarquia" if base(name) in MONARCHY_MODERN and gov == "Monarchy" else ("República" if reg else "Estado independente")
-    if reg and reg.lower() not in f.lower() and not (reg == "monarquia" and mon) and not (reg.split(" ")[0] in f.lower()):
+    if reg and reg.lower() != f.lower() and not (reg == "monarquia" and mon):
         return f + "\x1f" + reg  # forma | sistema de governo (campos separados no app)
     return f
 

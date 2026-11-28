@@ -161,6 +161,34 @@ class GeoData(ctx: Context) {
     /** chefe de Estado, quando não é o líder de fato (rei numa monarquia parlamentarista, presidente num regime parlamentarista...) */
     fun headOf(name: String, y: Int): String? = textOf("h", name, y)
     fun headTitleOf(name: String, y: Int): String? = textOf("hc", name, y)
+    /** every text that a key of leaders.json takes (all the forms of state, all the systems of government...) */
+    fun valuesOf(key: String): Set<String> = yearTexts[key]?.values?.flatMap { l -> l.map { it.third } }?.toSortedSet() ?: emptySet()
+
+    /** Search list of the History tab: every territory the map ever names, with the years it appears. */
+    class Territory(val name: String, val flag: String, val years: List<IntRange>) {
+        val norm = normSearch(name)
+    }
+    val territories: List<Territory> by lazy {
+        val yrs = LinkedHashMap<String, ArrayList<IntRange>>()
+        val flags = HashMap<String, String>()
+        fun add(name: String, flag: String, r: IntRange) {
+            if (name.isEmpty() || r.isEmpty()) return
+            yrs.getOrPut(name) { ArrayList() } += r
+            if (flag != "blank" || name !in flags) flags[name] = flag
+        }
+        for (e in eras) for (u in e.units) add(u.name, u.flag, maxOf(e.y0, histFrom)..minOf(e.y1, modernFrom - 1, histTo))
+        for (h in hist) h.name?.let { add(it, h.flag, maxOf(h.y0, modernFrom)..minOf(h.y1, histTo)) }
+        // countries of today's map: present in the modern years unless a historical row covers them
+        for (e in entities) add(e.name, e.flag, maxOf(modernFrom, histFrom)..histTo)
+        yrs.map { (n, l) ->
+            val m = ArrayList<IntRange>()
+            for (r in l.sortedBy { it.first }) {
+                val last = m.lastOrNull()
+                if (last != null && r.first <= last.last + 1) m[m.size - 1] = last.first..maxOf(last.last, r.last) else m += r
+            }
+            Territory(n, flags[n] ?: "blank", m)
+        }.sortedBy { it.norm }
+    }
     private val lookup = HashMap<String, String>()
     private val lookupStripped = HashMap<String, String>()
 
@@ -313,3 +341,7 @@ class GeoData(ctx: Context) {
         YearInfo(unitOfPiece, units)
     }
 }
+
+/** lower case, no accents: "São Tomé" → "sao tome" */
+fun normSearch(s: String): String =
+    java.text.Normalizer.normalize(s, java.text.Normalizer.Form.NFD).replace(Regex("\\p{Mn}+"), "").lowercase()

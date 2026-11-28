@@ -1,0 +1,51 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Nepal
+NP|1816-11-20|1847-05-12|Rajendra Bikram Shah|Rei
+NP|1847-05-12|1881-05-17|Surendra Bikram Shah|Rei
+NP|1881-05-17|1911-12-11|Prithvi Bir Bikram Shah|Rei
+NP|1911-12-11|1950-11-07|Tribhuvan|Rei
+NP|1950-11-07|1951-01-07|Gyanendra|Rei
+NP|1951-01-07|1955-03-13|Tribhuvan|Rei
+NP|1955-03-14|1972-01-31|Mahendra|Rei
+NP|1972-01-31|2001-06-01|Birendra|Rei
+NP|2001-06-01|2001-06-04|Dipendra|Rei
+NP|2008-07-23|2015-10-29|Ram Baran Yadav|Presidente
+NP|2015-10-29|2023-03-13|Bidya Devi Bhandari|Presidente
+NP|2023-03-13||Ram Chandra Paudel|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Russia
+RU|2008-05-07|2012-05-07|Dmitri Medvedev|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_Presidents_of_Uganda
+UG|1962-10-09|1963-10-09|Isabel II|Rainha
+UG|1963-10-09|1966-05-25|Edward Mutesa II|Presidente
+UG|1966-04-15|1971-01-25|Milton Obote|Presidente
+UG|1971-01-25|1979-04-11|Idi Amin|Presidente
+UG|1979-06-20|1980-05-12|Godfrey Binaisa|Presidente
+UG|1980-05-22|1980-12-15|Comissão Presidencial|Chefia de Estado coletiva
+UG|1980-12-17|1985-07-27|Milton Obote|Presidente
+UG|1985-07-29|1986-01-26|Tito Okello|Presidente
+UG|1986-01-26||Yoweri Museveni|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Vanuatu
+VU|1980-07-30|1984-02-17|Ati George Sokomanu|Presidente
+VU|1984-03-08|1989-01-12|Ati George Sokomanu|Presidente
+VU|1989-01-30|1994-01-30|Fred Timakata|Presidente
+VU|1994-03-02|1999-03-02|Jean-Marie Léyé|Presidente
+VU|1999-03-24|2004-03-24|John Bani|Presidente
+VU|2004-08-16|2009-08-16|Kalkot Mataskelekele|Presidente
+VU|2009-09-02|2014-09-02|Iolu Abil|Presidente
+VU|2014-09-22|2017-06-17|Baldwin Lonsdale|Presidente
+VU|2017-07-06|2022-07-06|Tallis Obed Moses|Presidente
+VU|2022-07-23||Nikenike Vurobaravu|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Sudan
+SD|1955-12-26|1958-11-17|Primeiro Conselho de Soberania|Chefia de Estado coletiva
+SD|1958-11-17|1964-11-16|Ibrahim Abboud|Presidente
+SD|1964-12-03|1965-06-10|Segundo Conselho de Soberania|Chefia de Estado coletiva
+SD|1965-06-10|1969-05-25|Ismail al-Azhari|Presidente do Conselho de Soberania
+SD|1969-05-25|1985-04-06|Gaafar Nimeiry|Presidente
+SD|1985-04-06|1986-05-06|Abdel Rahman Swar al-Dahab|Presidente do Conselho Militar
+SD|1986-05-06|1989-06-30|Ahmed al-Mirghani|Presidente do Conselho de Soberania
+# fonte: https://en.wikipedia.org/wiki/President_of_Mauritius
+MU|1992-03-12|1992-06-30|Veerasamy Ringadoo|Presidente
+MU|1992-06-30|2002-02-15|Cassam Uteem|Presidente
+MU|2002-02-25|2003-10-01|Karl Offmann|Presidente
+MU|2003-10-07|2012-03-31|Anerood Jugnauth|Presidente
+MU|2012-07-20|2015-06-05|Kailash Purryag|Presidente
+MU|2024-12-06||Dharam Gokhool|Presidente
