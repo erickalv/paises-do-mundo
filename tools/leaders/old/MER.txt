@@ -1,0 +1,10 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Florence ; https://en.wikipedia.org/wiki/List_of_Imerina_monarchs ; https://en.wikipedia.org/wiki/Malacca_Sultanate
+FLO|1537-01-06|1569-08-21|Cosme I de Médici|Duque de Florença
+MER|1810-07-06|1828-07-27|Radama I|Rei de Madagascar
+MER|1828-08-01|1861-08-16|Ranavalona I|Rainha de Madagascar
+MER|1861-08-16|1863-05-12|Radama II|Rei de Madagascar
+MER|1863-05-12|1868-04-01|Rasoherina|Rainha de Madagascar
+MER|1868-04-01|1883-07-13|Ranavalona II|Rainha de Madagascar
+MLK|1459|1477|Mansur Xá|Sultão de Malaca
+MLK|1477|1488|Alauddin Riayat Xá|Sultão de Malaca
+MLK|1488|1511|Mahmud Xá|Sultão de Malaca
