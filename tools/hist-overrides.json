@@ -6797,6 +6797,29 @@
      "TR-57"
     ]
    }
+  },
+  {
+   "key": "Normandy",
+   "take": {
+    "from": "France",
+    "iso": [
+     "FR-14",
+     "FR-27",
+     "FR-50",
+     "FR-61",
+     "FR-76"
+    ]
+   }
+  },
+  {
+   "key": "Guyenne",
+   "take": {
+    "from": "France",
+    "iso": [
+     "FR-33",
+     "FR-40"
+    ]
+   }
   }
  ],
  "1945": [

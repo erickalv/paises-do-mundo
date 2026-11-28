@@ -78,7 +78,7 @@ BAY|Eleitorado da Baviera|1623|1805
 BAY|Reino da Baviera|1806|1870
 SAX|Eleitorado da Saxônia( \(.*\))?|1400|1805
 SAX|Reino da Saxônia|1806|1874
-HU|Reino da Hungria|1400|1525
+HU|Reino da Hungria( \(.*\))?|1400|1525
 MA|Sultanato Wattássida \(Marrocos\)|1472|1524
 MA|Sultanato Saadiano \(Marrocos\)|1549|1602
 MA|Marrocos|1668|1874
@@ -177,8 +177,8 @@ FLO|Ducado de Florença|1557|1568
 MER|Reino Merina|1810|1874
 MLK|Sultanato de Malaca|1400|1510
 TIM|Império Timúrida \(Abu Sa'id\)|1459|1468
-QQ|^Confederação Qara Qoyunlu$|1450|1467
-QQ|^Iraque \(Qara Qoyunlu\)$|1450|1467
+QQ|^Confederação Qara Qoyunlu$|1400|1467
+QQ|^Iraque \(Qara Qoyunlu\)$|1400|1467
 AQ|^Confederação Aq Qoyunlu$|1468|1477
 AQ|^Iraque \(Aq Qoyunlu\)$|1468|1477
 SRB|^Despotado da Sérvia$|1400|1458
@@ -186,8 +186,8 @@ BOS|^Reino da Bósnia$|1400|1462
 MAM|^Sultanato Mameluco$|1400|1495
 DEL|^Sultanato de Délhi \(dinastia Lodi\)$|1451|1488
 BAH|^Sultanato Bahmani$|1400|1481
-AYU|^Reino de Ayutthaya \(Sião\)$|1448|1487
-DV|^Đại Việt \(dinastia Lê\)$|1442|1496
+AYU|^Reino de Ayutthaya \(Sião\)$|1400|1487
+DV|^Đại Việt \(dinastia Lê\)$|1400|1496
 MA|^Sultanato Merínida \(Marrocos\)$|1400|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1445|1450
 BYZ|^Império Bizantino$|1400|1453
@@ -197,3 +197,7 @@ CAN|^Beilhique de Candar.*|1400|1461
 MOR|^Despotado da Moreia$|1400|1460
 GHD|Grande Horda|1400|1465
 UZK|Canato Uzbeque.*|1400|1468
+TEU|^Estado da Ordem Teutônica$|1400|1525
+LXG|^Reino de Lan Xang$|1400|1480
+TIM|^Império Timúrida \(Shah Rukh\)$|1400|1446
+TIM2|^Pérsia timúrida \(Sultan Muhammad\)$|1447|1450

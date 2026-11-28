@@ -1,0 +1,38 @@
+BYZ|1425|1448|João VIII Paleólogo|Imperador
+MOR|1428|1449|Constantino e Tomás Paleólogo|Déspotas
+OT|1421|1444|Murade II|Sultão
+OT|1444|1446|Maomé II|Sultão
+DK|1440|1448|Cristóvão da Baviera|Rei
+SE|1440|1441|Carlos Knutsson|Regente
+SE|1441|1448|Cristóvão da Baviera|Rei
+PL|1434|1444|Vladislau III|Rei
+HU|1440|1444|Vladislau I (Vladislau III da Polônia)|Rei
+RU|1425|1446|Basílio II|Grão-Príncipe
+RU|1446|1447|Dmitri Shemyaka|Grão-Príncipe
+WA|1436|1442|Vlad II Dracul|Príncipe (voivoda)
+WA|1442|1443|Basarab II|Príncipe (voivoda)
+WA|1443|1447|Vlad II Dracul|Príncipe (voivoda)
+WA|1447|1448|Vladislau II|Príncipe (voivoda)
+MD|1435|1443|Iliaș I e Ștefan II|Príncipes (voivodas)
+MD|1443|1447|Ștefan II|Príncipe (voivoda)
+MD|1447|1448|Romano II|Príncipe (voivoda)
+MD|1448|1449|Alexandre II|Príncipe (voivoda)
+TEU|1422|1441|Paul von Rusdorf|Grão-Mestre
+TEU|1441|1449|Konrad von Erlichshausen|Grão-Mestre
+TEU|1450|1467|Ludwig von Erlichshausen|Grão-Mestre
+DV|1433|1442|Lê Thái Tông|Imperador
+LXG|1442|1480|Chakkaphat Phaen Phaeo|Rei
+RK|1439|1444|Shō Chū|Rei
+RK|1444|1449|Shō Shitatsu|Rei
+RK|1449|1454|Shō Kinpuku|Rei
+RK|1454|1460|Shō Taikyū|Rei
+RK|1460|1470|Shō Toku|Rei
+JPS|1428|1441|Ashikaga Yoshinori|Xogum
+JPS|1442|1443|Ashikaga Yoshikatsu|Xogum
+MLK|1424|1444|Muhammad Xá|Sultão de Malaca
+MLK|1444|1445|Abu Syahid Xá|Sultão de Malaca
+MLK|1445|1459|Muzaffar Xá|Sultão de Malaca
+AYU|1424|1448|Borommarachathirat II|Rei
+KAZ|1438|1445|Olugh Mokhammad|Cã de Cazã
+TIM|1405|1447|Shah Rukh|Sultão
+TIM2|1447|1452|Sultan Muhammad|Sultão
