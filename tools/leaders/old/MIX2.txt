@@ -1,0 +1,52 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies ; https://en.wikipedia.org/wiki/King_of_Hanover ; https://en.wikipedia.org/wiki/List_of_Navarrese_monarchs ; https://en.wikipedia.org/wiki/Sapa_Inca ; https://en.wikipedia.org/wiki/List_of_Maratha_rulers ; https://en.wikipedia.org/wiki/List_of_Zulu_kings ; https://en.wikipedia.org/wiki/Durrani_dynasty ; https://en.wikipedia.org/wiki/List_of_Vijayanagara_emperors
+DS|1816-12-12|1825-01-04|Fernando I|Rei das Duas Sicílias
+DS|1825-01-04|1830-11-08|Francisco I|Rei das Duas Sicílias
+DS|1830-11-08|1859-05-22|Fernando II|Rei das Duas Sicílias
+DS|1859-05-22|1861-03-20|Francisco II|Rei das Duas Sicílias
+HAN|1692|1698|Ernesto Augusto|Príncipe-eleitor de Hanôver
+HAN|1698|1727|Jorge I Luís|Príncipe-eleitor de Hanôver
+HAN|1727|1760|Jorge II|Príncipe-eleitor de Hanôver
+HAN|1760|1814-10-12|Jorge III|Príncipe-eleitor de Hanôver
+HAN|1814-10-12|1820-01-29|Jorge III|Rei de Hanôver
+HAN|1820-01-29|1830-06-26|Jorge IV|Rei de Hanôver
+HAN|1830-06-26|1837-06-20|Guilherme IV|Rei de Hanôver
+HAN|1837-06-20|1851-11-18|Ernesto Augusto|Rei de Hanôver
+HAN|1851-11-18|1866-09-20|Jorge V|Rei de Hanôver
+NAV|1425|1479|João II|Rei de Navarra
+NAV|1479|1479|Leonor|Rainha de Navarra
+NAV|1479|1483|Francisco Febo|Rei de Navarra
+NAV|1483|1484|Catarina|Rainha de Navarra
+NAV|1484|1512|Catarina e João III|Rainha e Rei de Navarra
+INC|1438|1471|Pachacuti|Sapa Inca
+INC|1471|1493|Túpac Inca Yupanqui|Sapa Inca
+INC|1493|1527|Huayna Cápac|Sapa Inca
+INC|1527|1532|Huáscar|Sapa Inca
+MAR|1720-04-17|1740-04-28|Baji Rao I|Peshwa
+MAR|1740-08|1761-06-23|Balaji Baji Rao (Nana Saheb)|Peshwa
+MAR|1761-06-23|1772-11-18|Madhavrao I|Peshwa
+MAR|1772-12-13|1773-08-30|Narayan Rao|Peshwa
+MAR|1773-12-05|1774-05-28|Raghunathrao|Peshwa
+MAR|1774-05-28|1795-10-27|Madhavrao II|Peshwa
+MAR|1796-12-06|1802-10-25|Baji Rao II|Peshwa
+MAR|1802-10-25|1803-05-13|Amrut Rao|Peshwa
+MAR|1803-05-13|1818-06-03|Baji Rao II|Peshwa
+ZUL|1816|1828-09-22|Shaka|Rei zulu
+ZUL|1828-11|1840-01-29|Dingane|Rei zulu
+ZUL|1840-02-10|1872-10-18|Mpande|Rei zulu
+ZUL|1872-10-18|1879-08-28|Cetshwayo|Rei zulu
+DUR|1747|1772|Ahmad Xá Durrani|Xá
+DUR|1772|1793|Timur Xá Durrani|Xá
+DUR|1793|1801|Zaman Xá Durrani|Xá
+DUR|1801|1803|Mahmud Xá Durrani|Xá
+DUR|1803|1809|Xá Shuja Durrani|Xá
+DUR|1809|1818|Mahmud Xá Durrani|Xá
+DUR|1818|1819|Ali Xá Durrani|Sultão
+DUR|1819|1823|Ayub Xá Durrani|Xá
+VIJ|1465|1485|Virupaksha Raya II|Imperador
+VIJ|1485|1485|Praudha Raya|Imperador
+VIJ|1485|1491|Saluva Narasimha Deva Raya|Imperador
+VIJ|1491|1505|Narasimha Raya II|Imperador
+VIJ|1505|1509-07-17|Viranarasimha Raya|Imperador
+VIJ|1509-07-26|1529-10-17|Krishnadevaraya|Imperador
+VIJ|1529-11-30|1542|Achyuta Deva Raya|Imperador
+VIJ|1542|1570|Sadasiva Raya|Imperador

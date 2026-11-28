@@ -152,3 +152,15 @@ MOD|Marquesado de Ferrara e Ducado de Módena e Reggio \(Este\)|1470|1470
 MOD|Ducado de Ferrara, Módena e Reggio \(Este\)|1471|1597
 MOD|Ducado de Módena|1598|1858
 BRW|Principado de Brunsvique-Wolfenbüttel|1470|1805
+DS|Reino das Duas Sicílias|1816|1859
+HAN|Eleitorado de Hanôver( e Principado de Lüneburg)?|1692|1805
+HAN|Reino de Hanôver|1814|1865
+NAV|Reino de Navarra|1470|1511
+INC|Império Inca|1470|1531
+MAR|Confederação Maratha|1740|1816
+ZUL|Reino Zulu|1820|1874
+DUR|Império Durrani|1747|1822
+VIJ|Império de Vijayanagara|1470|1564
+KAZ|Canato de Cazã|1470|1551
+AST|Canato de Astracã|1470|1555
+HAF|Reino Haféssida de Túnis|1470|1533

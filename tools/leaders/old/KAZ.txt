@@ -1,0 +1,33 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_Kazan_khans ; https://en.wikipedia.org/wiki/List_of_Astrakhan_khans ; https://en.wikipedia.org/wiki/Hafsid_dynasty (só anos)
+KAZ|1467|1479|Ibrahim|Cã de Cazã
+KAZ|1479|1484|Ilham Ghali|Cã de Cazã
+KAZ|1484|1485|Möxämmädämin|Cã de Cazã
+KAZ|1485|1487|Ilham Ghali|Cã de Cazã
+KAZ|1487|1495|Möxämmädämin|Cã de Cazã
+KAZ|1495|1496|Mamuq|Cã de Cazã
+KAZ|1496|1502|Ghabdellatif|Cã de Cazã
+KAZ|1502|1518|Möxämmädämin|Cã de Cazã
+KAZ|1518|1521|Shahghali|Cã de Cazã
+KAZ|1521|1525|Sahib I Giray|Cã de Cazã
+KAZ|1525|1532|Safa Giray|Cã de Cazã
+KAZ|1532|1535|Canghali|Cã de Cazã
+KAZ|1535|1546|Safa Giray|Cã de Cazã
+KAZ|1546|1546|Shahghali|Cã de Cazã
+KAZ|1546|1549|Safa Giray|Cã de Cazã
+KAZ|1549|1551|Utameshgaray|Cã de Cazã
+KAZ|1551|1552|Shahghali|Cã de Cazã
+AST|1466|1490|Qasim I|Cã de Astracã
+AST|1490|1504|Abdal-Karim|Cã de Astracã
+AST|1504|1532|Qasim II|Cã de Astracã
+AST|1532|1534|Aq Kubek|Cã de Astracã
+AST|1534|1538|Abdur-Rahman|Cã de Astracã
+AST|1538|1541|Sheikh Haydar|Cã de Astracã
+AST|1541|1544|Aq Kubek|Cã de Astracã
+AST|1544|1554|Yamghurchi|Cã de Astracã
+AST|1554|1556|Dervish Ali|Cã de Astracã
+HAF|1435|1488|Abu Amr Uthman|Sultão haféssida
+HAF|1488|1489|Abu Zakariya Yahya II|Sultão haféssida
+HAF|1489|1490|Abd al-Mumin|Sultão haféssida
+HAF|1490|1494|Abu Yahya Zakariya III|Sultão haféssida
+HAF|1494|1526|Muhammad IV al-Mutawakkil|Sultão haféssida
+HAF|1526|1543|Muhammad V (Mulei Haçane)|Sultão haféssida
