@@ -36136,6 +36136,8 @@ const NAMEFLAG = [
   [/^Reino de Portugal$|^.+ \(Portugal\)$/, 1826, 1832, "h:pt_white"], // esfera retirada em 1826; azul e branca hasteada em Lisboa em 1833
   [/^Espanha$/, 1701, 1784, "h:es_white"], // com Filipe V o pavilhão naval passou a ser branco com as armas reais, até a bicolor de 1785 (Wikipedia, Cross of Burgundy)
   [/^Reino da Saxônia$/, 1815, 1866, "h:saxony"], // cores do Estado fixadas em 1815: branco e verde (Wikipedia, Flag of Saxony)
+  [/^Reino de Hanôver$/, 1837, 1865, "h:hanover"], // amarelo e branco introduzido por Ernesto Augusto em 22/jul/1837 (FOTW de-ha_kd)
+  [/^Reino de Württemberg$/, 1848, 1870, "h:wurttemberg"], // preto e vermelho "in use by 1848" (FOTW de-wu817)
   [/^Estados Papais( \(papa refugiado em Gaeta\))?$/, 1808, 1869, "h:papal_yw"], // amarelo e branco desde 1808, com Pio VII (Wikipedia, List of flags of the Papacy)
 ];
 export function buildEras(snaps) {
