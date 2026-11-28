@@ -421,6 +421,8 @@ F.ro_up = svg(H("#CE1126", "#FCD116", "#002B7F")); // Principados Unidos, tricol
   F.no_union = svg(`${inner("no")}<rect width="${w}" height="${h}" fill="#D21034"/><rect x="${cx - 22}" width="44" height="${h}" fill="#fff"/><rect x="${cx - 12}" width="24" height="${h}" fill="#00205B"/>` +
     `<path d="M0 0L${cx} ${cy}L0 ${h}Z M${w} 0L${cx} ${cy}L${w} ${h}Z" fill="#005293"/><path d="M0 ${cy - 12}H${cx - 12}L${cx} ${cy}L${cx - 12} ${cy + 12}H0Z M${w} ${cy - 12}H${cx + 12}L${cx} ${cy}L${cx + 12} ${cy + 12}H${w}Z" fill="#FECB00"/>`);
 }
+// Portugal 1495–1830: branca com as armas reais (simplificadas como em pt_mon) (FOTW pt-hist)
+F.pt_white = svg(`<rect width="640" height="480" fill="#fff"/>` + shield(320, 240, 1.3, "#fff") + `<path d="M285 200h70v60q0 30-35 42-35-12-35-42z" fill="#1D4F9C"/><path d="M285 150h70l-10-25h-50z" fill="#FCD116"/>`);
 // Estados Papais 1808–1870: bicolor vertical amarelo e branco (List of flags of the Papacy: "de-facto civil flag")
 F.papal_yw = svg(V("#FFE000", "#fff"));
 fs.writeFileSync("data/flags-hist.json", JSON.stringify(F));

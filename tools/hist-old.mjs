@@ -36130,6 +36130,10 @@ export function buildSnapshots(OUT) {
 // bandeiras por nome da unidade e ano, só onde a unidade estaria sem bandeira ("blank"); fontes nos comentários
 const NAMEFLAG = [
   [/^Suécia$|^.+ \(Suécia\)$/, 1562, 1814, "x:se"], // azul com cruz amarela: primeira descrição legal no decreto real de 19/abr/1562 (Wikipedia, Flag of Sweden); marca da união com a Noruega a partir de 1815
+  [/^República de Veneza$|^Reino de Chipre \(Veneza\)$/, 1470, 1796, "h:venice"], // leão de São Marcos dourado em vermelho, até a queda em 1797 (Wikipedia, Flag of the Republic of Venice)
+  [/^Reino de Portugal$|^.+ \(Portugal\)$/, 1495, 1579, "h:pt_white"], // branca com as armas reais desde 1495 (FOTW pt-hist)
+  [/^Reino de Portugal$|^.+ \(Portugal\)$/, 1640, 1815, "h:pt_white"], // Restauração; de 1816 a 1826 a esfera armilar em azul (sem desenho aqui)
+  [/^Reino de Portugal$|^.+ \(Portugal\)$/, 1826, 1832, "h:pt_white"], // esfera retirada em 1826; azul e branca hasteada em Lisboa em 1833
   [/^Estados Papais( \(papa refugiado em Gaeta\))?$/, 1808, 1869, "h:papal_yw"], // amarelo e branco desde 1808, com Pio VII (Wikipedia, List of flags of the Papacy)
 ];
 export function buildEras(snaps) {
