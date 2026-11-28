@@ -1,0 +1,20 @@
+# fonte: https://en.wikipedia.org/wiki/Sikh_Empire ; https://en.wikipedia.org/wiki/Counts,_dukes_and_grand_dukes_of_Oldenburg ; https://en.wikipedia.org/wiki/List_of_sultans_of_Zanzibar
+SIK|1801-04-12|1839-06-27|Ranjit Singh|Marajá
+SIK|1839-06-27|1839-10-08|Kharak Singh|Marajá
+SIK|1839-10-08|1840-11-06|Nau Nihal Singh|Marajá
+SIK|1841-01-18|1843-09-15|Sher Singh|Marajá
+SIK|1843-09-15|1849-03-29|Duleep Singh|Marajá
+OLD|1448|1483|Gerardo VI|Conde de Oldemburgo
+OLD|1500|1526|João V|Conde de Oldemburgo
+OLD|1526|1529|João VI, Jorge, Cristóvão e Antônio I|Condes de Oldemburgo
+OLD|1529|1566|Cristóvão e Antônio I|Condes de Oldemburgo
+OLD|1566|1573|Antônio I|Conde de Oldemburgo
+OLD|1573|1603|João VII|Conde de Oldemburgo
+OLD|1603|1667|Antônio Günther|Conde de Oldemburgo
+OLD|1774|1785-07-06|Frederico Augusto I|Duque de Oldemburgo
+OLD|1785|1823-07-02|Guilherme I|Duque de Oldemburgo
+OLD|1823|1829-05-21|Pedro I|Duque de Oldemburgo
+OLD|1829|1853-02-27|Augusto I|Grão-duque de Oldemburgo
+OLD|1853|1900-06-13|Pedro II|Grão-duque de Oldemburgo
+ZAN|1856-10-19|1870-10-07|Majid bin Said|Sultão
+ZAN|1870-10-07|1888-03-26|Barghash bin Said|Sultão

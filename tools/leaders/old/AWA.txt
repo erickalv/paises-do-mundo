@@ -1,0 +1,12 @@
+# fonte: https://wikiwand.com/en/articles/Nawabs_of_Oudh
+AWA|1798-01-21|1814-07-11|Saadat Ali Khan II|Nababo de Awadh
+AWA|1814-07-11|1827-10-19|Ghazi-ud-Din Haidar Shah|Nababo de Awadh
+AWA|1827-10-19|1837-07-07|Nasir-ud-Din Haidar Shah|Nababo de Awadh
+AWA|1837-07-07|1842-05-07|Muhammad Ali Shah|Nababo de Awadh
+AWA|1842-05-07|1847-02-13|Amjad Ali Shah|Nababo de Awadh
+AWA|1847-02-13|1856-02-11|Wajid Ali Shah|Nababo de Awadh
+AWA|1722|1739-03-19|Saadat Ali Khan I|Nababo de Awadh
+AWA|1739|1754-10-05|Safdar Jung|Nababo de Awadh
+AWA|1754|1775-01-26|Shuja-ud-Daula|Nababo de Awadh
+AWA|1775-01-26|1797-04-20|Asaf-ud-Daula|Nababo de Awadh
+AWA|1797-09-21|1798-01-21|Wazir Ali Khan|Nababo de Awadh

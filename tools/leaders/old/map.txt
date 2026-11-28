@@ -164,3 +164,12 @@ VIJ|Império de Vijayanagara|1470|1564
 KAZ|Canato de Cazã|1470|1551
 AST|Canato de Astracã|1470|1555
 HAF|Reino Haféssida de Túnis|1470|1533
+AWA|Reino de Awadh|1818|1855
+AWA|Awadh \(nababos\)|1722|1817
+SIK|Império Sikh|1801|1848
+OLD|Condado de Oldemburgo|1470|1666
+OLD|(Grão-)?Ducado de Oldemburgo|1774|1874
+ZAN|Sultanato de Zanzibar|1856|1874
+POM|Ducado da Pomerânia|1470|1626
+GUJ|Sultanato de Guzerate|1470|1572
+MLW|Sultanato de Malwa|1470|1561

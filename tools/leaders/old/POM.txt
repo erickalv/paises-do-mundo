@@ -1,0 +1,30 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_Pomeranian_duchies_and_dukes ; https://en.wikipedia.org/wiki/Muzaffarids_(Gujarat) ; https://en.wikipedia.org/wiki/Sultan_of_Malwa_Sultanate
+POM|1464-09-07|1474-07-05|Érico II|Duque da Pomerânia
+POM|1474-07-05|1523-10-05|Bogislau X, o Grande|Duque da Pomerânia
+POM|1523-10-05|1531-05-10|Jorge I e Barnim IX|Duques da Pomerânia
+POM|1531-05-10|1560-02-14|Filipe I (Wolgast) e Barnim IX (Stettin)|Duques da Pomerânia
+POM|1560-02-14|1569|Ernesto Luís (Wolgast) e Barnim IX (Stettin)|Duques da Pomerânia
+POM|1569|1592-06-17|Ernesto Luís (Wolgast) e João Frederico (Stettin)|Duques da Pomerânia
+POM|1592-06-17|1600-02-09|Filipe Júlio (Wolgast) e João Frederico (Stettin)|Duques da Pomerânia
+POM|1600-02-09|1603-09-01|Filipe Júlio (Wolgast) e Barnim X (Stettin)|Duques da Pomerânia
+POM|1603-09-01|1606-03-07|Filipe Júlio (Wolgast) e Bogislau XIII (Stettin)|Duques da Pomerânia
+POM|1606-03-07|1618-02-03|Filipe Júlio (Wolgast) e Filipe II (Stettin)|Duques da Pomerânia
+POM|1618-02-03|1620-11-27|Filipe Júlio (Wolgast) e Francisco (Stettin)|Duques da Pomerânia
+POM|1620-11-27|1625-02-06|Filipe Júlio (Wolgast) e Bogislau XIV (Stettin)|Duques da Pomerânia
+POM|1625-02-06|1637-03-10|Bogislau XIV|Duque da Pomerânia
+GUJ|1458-05-25|1511-11-23|Mahmud Begada|Sultão de Guzerate
+GUJ|1511-11-23|1526-04-05|Muzaffar Xá II|Sultão de Guzerate
+GUJ|1526|1526|Sikandar Xá|Sultão de Guzerate
+GUJ|1526|1526|Mahmud Xá II|Sultão de Guzerate
+GUJ|1526|1535-04-25|Bahadur Xá|Sultão de Guzerate
+GUJ|1536|1537-02-13|Bahadur Xá|Sultão de Guzerate
+GUJ|1537-05-10|1554|Mahmud Xá III|Sultão de Guzerate
+GUJ|1554|1561|Ahmad Xá III|Sultão de Guzerate
+GUJ|1561|1573|Muzaffar Xá III|Sultão de Guzerate
+MLW|1436|1469|Mahmud Khalji|Sultão de Malwa
+MLW|1469|1500|Ghiyas-ud-Din Xá|Sultão de Malwa
+MLW|1500|1510|Nasir-ud-Din Xá|Sultão de Malwa
+MLW|1511|1531|Mahmud Xá II|Sultão de Malwa
+MLW|1531|1537|Bahadur Xá|Sultão de Malwa
+MLW|1537|1542|Qadir Xá (Mallu Khan)|Sultão de Malwa
+MLW|1555|1562|Baz Bahadur|Sultão de Malwa
