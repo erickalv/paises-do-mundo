@@ -423,6 +423,8 @@ F.ro_up = svg(H("#CE1126", "#FCD116", "#002B7F")); // Principados Unidos, tricol
 }
 // Portugal 1495–1830: branca com as armas reais (simplificadas como em pt_mon) (FOTW pt-hist)
 F.pt_white = svg(`<rect width="640" height="480" fill="#fff"/>` + shield(320, 240, 1.3, "#fff") + `<path d="M285 200h70v60q0 30-35 42-35-12-35-42z" fill="#1D4F9C"/><path d="M285 150h70l-10-25h-50z" fill="#FCD116"/>`);
+// Espanha 1701–1785: pavilhão branco com as armas reais (simplificadas: Castela e Leão esquartelados, escudete Bourbon, coroa) (Wikipedia, Cross of Burgundy; FOTW es1506)
+F.es_white = svg(`<rect width="640" height="480" fill="#fff"/><g transform="translate(320 250) scale(1.3)"><path d="M-40-50h80v55q0 40-40 55-40-15-40-55z" fill="#fff" stroke="#244" stroke-width="4"/><path d="M-38-48h38v46h-38zM0-2h38v7q0 34-38 51z" fill="#C60B1E"/><circle cx="0" cy="-2" r="12" fill="#1D4F9C"/></g><path d="M276 165h88l-10-30-14 14-20-22-20 22-14-14z" fill="#FCD116"/>`);
 // Estados Papais 1808–1870: bicolor vertical amarelo e branco (List of flags of the Papacy: "de-facto civil flag")
 F.papal_yw = svg(V("#FFE000", "#fff"));
 fs.writeFileSync("data/flags-hist.json", JSON.stringify(F));
