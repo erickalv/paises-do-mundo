@@ -1,6 +1,6 @@
 # STATE|nome da unidade (regex, do início ao fim)|ano0|ano1 — líderes antes de 1875 (quando o Archigos começa)
 OT|Império Otomano|1400|1874
-SE|Suécia.*|1400|1874
+SE|(Reino da )?Suécia.*|1400|1874
 DK|Dinamarca(-Noruega)?( \(.*\))?|1400|1874
 CAS|Coroa de Castela|1400|1478
 ARA|Coroa de Aragão|1400|1478
@@ -195,3 +195,5 @@ TRE|^Império de Trebizonda$|1400|1461
 KAR|^Beilhique de Karaman.*|1400|1487
 CAN|^Beilhique de Candar.*|1400|1461
 MOR|^Despotado da Moreia$|1400|1460
+GHD|Grande Horda|1400|1465
+UZK|Canato Uzbeque.*|1400|1468

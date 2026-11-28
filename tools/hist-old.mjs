@@ -36994,7 +36994,8 @@ export const EVENTS = {
     ...perYear(1504, 1525, { r: { "Kabul": "Cabul (Babur)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/ // Babur tomou Cabul em 1504
     ...perYear(1501, 1503, { r: { "Kabul": "Cabul (dinastia Arghun)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
     ...perYear(1450, 1500, { r: { "Kabul": "Cabul (timúridas)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
-    ...perYear(1450, 1521, { r: { "Afghanistan": "Kandahar (dinastia Arghun)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/
+    ...perYear(1450, 1506, { r: { "Afghanistan": "Kandahar (timúridas)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // dinastia Arghun só a partir de Dhu'l-Nun Beg, governador nomeado por Husayn Bayqara (Herat); Wikipedia: Arghun dynasty
+    ...perYear(1507, 1521, { r: { "Afghanistan": "Kandahar (dinastia Arghun)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/
     ...perYear(1540, 1554, { r: { "British Raj": "Império Suri" } }), /*fixo*/ // Sher Shah coroado em 17/mai/1540; Humayun venceu em Sirhind (22/jun/1555)
     ...perYear(1526, 1539, { r: { "British Raj": "Império Mogol" } }), /*fixo*/ // Panipat, 21/abr/1526
     ...perYear(1450, 1525, { r: { "British Raj": "Sultanato de Délhi (dinastia Lodi)" } }), /*fixo*/
@@ -37043,14 +37044,16 @@ export const EVENTS = {
     { y: 1573, /*fixo*/ m: [null, null, ["British Raj", "IN Gujarat"]] },
     ...perYear(1450, 1551, { r: { "RU Kazan": "Canato de Cazã" }, f: { "RU Kazan": "blank" }, o: { "RU Kazan": null } }), /*fixo*/
     { y: 1552, /*fixo*/ m: [null, null, ["Russian Empire", "RU Kazan"]] }, // Cazã tomada por Ivã IV em out/1552
-    ...perYear(1450, 1555, { r: { "RU Astrakhan": "Canato de Astracã" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/
+    ...perYear(1450, 1465, { r: { "RU Astrakhan": "Grande Horda" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // Canato de Astracã fundado em 1466; a Grande Horda (Sarai) dura até 1502, não separada depois de 1466
+    ...perYear(1466, 1555, { r: { "RU Astrakhan": "Canato de Astracã" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/
     { y: 1556, /*fixo*/ m: [null, null, ["Russian Empire", "RU Astrakhan"]] }, // anexado em 1556
     ...perYear(1450, 1556, { r: { "RU Bashkiria": "Bashkíria (tribos bashkires)" }, f: { "RU Bashkiria": "blank" }, o: { "RU Bashkiria": null } }), /*fixo*/
     { y: 1557, /*fixo*/ m: [null, null, ["Russian Empire", "RU Bashkiria"]] }, // bashkires aceitam a suserania russa (1554–1557)
     ...perYear(1450, 1556, { r: { "RU Nogai": "Horda Nogai" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/
     { y: 1557, /*fixo*/ m: [null, null, ["Russian Empire", "RU Nogai"]] }, // Grande Horda Nogai vassala de Moscou desde 1557
     ...perYear(1568, 1589, { r: { "Imperial Japan": "Japão (unificação por Oda Nobunaga e Toyotomi Hideyoshi)" } }), /*fixo*/ // Nobunaga em Quioto em 1568; cerco de Odawara em 1590
-    ...perYear(1450, 1567, { r: { "Imperial Japan": "Japão (período Sengoku)" } }), /*fixo*/
+    ...perYear(1450, 1466, { r: { "Imperial Japan": "Japão (xogunato Ashikaga)" } }), /*fixo*/ // período Sengoku a partir da Guerra Ōnin (1467)
+    ...perYear(1467, 1567, { r: { "Imperial Japan": "Japão (período Sengoku)" } }), /*fixo*/
     ...perYear(1510, 1587, { m: [null, null, ["Persia", "Herat"]] }), /*fixo*/ // Herat safávida desde 1510; tomada pelos uzbeques em 1588
     ...perYear(1450, 1586, { r: { "ID Java": "Java (reinos e sultanatos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/
     ...perYear(1582, 1582, { m: [null, null, ["Congress Poland", "LV Livonia"]] }), /*fixo*/ // Trégua de Jam Zapolski, jan/1582
@@ -37070,6 +37073,7 @@ export const EVENTS = {
     ...perYear(1578, 1589, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (disputados; guerra otomano-safávida)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Tiflis tomada pelos otomanos em ago/1578
     ...perYear(1555, 1577, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), /*fixo*/ // Paz de Amásia, 1555
     ...perYear(1450, 1581, { r: { "RU Sibir": "Canato de Sibir" }, f: { "RU Sibir": "blank" }, o: { "RU Sibir": null } }), /*fixo*/
+    ...perYear(1450, 1467, { m: ["Canato Uzbeque (Abu'l-Khayr)", "blank", ["Kazakh Middle", "RU Sibir"]], o: { "Kazakh Middle": null } }), /*fixo*/ // Abu'l-Khayr Khan 1428–1468 (capital Sighnaq desde 1446); Ibak independente em Chimgi-Tura em 1468; Canato Cazaque (1465) não separado até 1468
     ...perYear(1582, 1597, { r: { "RU Sibir": "Canato de Sibir (disputado; conquista russa)" }, f: { "RU Sibir": "blank" }, o: { "RU Sibir": null } }), /*fixo*/ // Qashliq tomada por Yermak em 26/out/1582; Tyumen (1586), Tobolsk (1587)
     { y: 1598, /*fixo*/ m: [null, null, ["Russian Empire", "RU Sibir"]] }, // Kuchum derrotado em ago/1598
     ...perYear(1450, 1603, { r: { "RU Tomsk": null } }), /*fixo*/ // Tomsk fundada em 1604
@@ -37087,6 +37091,7 @@ export const EVENTS = {
     ...perYear(1538, 1564, { r: { "Ceylon": "Reinos de Kotte (aliado dos portugueses) e Sitawaka" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Raigama anexada por Sitawaka em 1538
     ...perYear(1521, 1537, { r: { "Ceylon": "Reinos de Kotte, Sitawaka e Raigama" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // partilha de Vijayabahu, 1521
     ...perYear(1450, 1520, { r: { "Ceylon": "Reino de Kotte" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/
+    ...perYear(1450, 1468, { m: [null, null, ["Ceylon", "Kandy"]] }), /*fixo*/ // Reino de Kandy fundado em 1469 (Wikipedia: Kingdom of Kandy)
     ...perYear(1554, 1590, { r: { "Sind": "Sind (dinastia Tarkhan)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/ // Baixo Sind conquistado pelos mogóis em 1591
     ...perYear(1520, 1553, { r: { "Sind": "Sind (dinastia Arghun)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/ // Thatta saqueada por Shah Beg em 1520
     ...perYear(1450, 1519, { r: { "Sind": "Sind (dinastia Samma)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/
@@ -37561,13 +37566,18 @@ export const EVENTS = {
     ...perYear(1450, 1497, { m: ["Fergana (timúridas)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
     ...perYear(1459, 1468, { m: ["Império Timúrida (Abu Sa'id)", "blank", ["Herat", "Bukhara", "Kokand", "Khujand", "Kabul", "Khiva"]], o: { "Herat": null } }), /*fixo*/ // Abu Sa'id reina de Herat a Samarcanda de 1459 até morrer em fev/1469; depois o império se divide
     ...perYear(1497, 1500, { r: { "Sweden–Norway": "Suécia (União de Kalmar, sob João I)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // João I coroado em 1497; deposto em 1501
-    ...perYear(1450, 1496, { r: { "Sweden–Norway": "Suécia (União de Kalmar; regente Sten Sture)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
+    ...perYear(1450, 1456, { r: { "Sweden–Norway": "Reino da Suécia" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Carlos VIII Knutsson rei de 20/jun/1448 a 24/fev/1457
+    ...perYear(1457, 1463, { r: { "Sweden–Norway": "Suécia (União de Kalmar)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Cristiano I de 23/jun/1457 a 23/jun/1464
+    ...perYear(1464, 1466, { r: { "Sweden–Norway": "Suécia (regência)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // regências de Kettil Karlsson Vasa, Jöns Bengtsson e Erik Axelsson
+    ...perYear(1467, 1469, { r: { "Sweden–Norway": "Reino da Suécia" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Carlos VIII de 12/nov/1467 a 15/mai/1470
+    ...perYear(1470, 1496, { r: { "Sweden–Norway": "Suécia (União de Kalmar; regente Sten Sture)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
     ...perYear(1450, 1499, { m: ["Landgraviatos de Hesse-Kassel e Hesse-Marburg", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // reunidos por Guilherme II em 1500
     ...perYear(1496, 1500, { r: { "Two Sicilies": "Reino de Nápoles (Frederico de Aragão)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Frederico rei desde out/1496
     ...perYear(1495, 1495, { r: { "Two Sicilies": "Reino de Nápoles (disputado; invasão de Carlos VIII)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Carlos VIII entra em Nápoles em fev/1495
     ...perYear(1450, 1494, { r: { "Two Sicilies": "Reino de Nápoles" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
     ...perYear(1450, 1492, { m: [null, null, ["France", "Artois", "Roussillon"]] }), /*fixo*/ // Artois e Rossilhão devolvidos em 1493
-    ...perYear(1450, 1495, { r: { "Montenegro": "Principado de Zeta (Crnojević)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/ // Zeta cai sob os otomanos em 1496
+    ...perYear(1450, 1450, { m: [null, null, ["Serbia", "Montenegro"]] }), /*fixo*/ // Zeta com o Despotado da Sérvia até 1451 (partes tomadas por Veneza e Kosača não separadas)
+    ...perYear(1451, 1495, { r: { "Montenegro": "Principado de Zeta (Crnojević)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/ // Zeta cai sob os otomanos em 1496
     ...perYear(1450, 1493, { r: { "Bengal Subah": "Sultanato de Bengala (sultões habshis)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Alauddin Hussain Shah desde 1494
     ...perYear(1450, 1495, { r: { "Aceh": "Norte de Sumatra (Samudera Pasai e outros)" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }), /*fixo*/ // Sultanato de Aceh fundado c. 1496
     ...perYear(1450, 1494, { r: { "Kingdom of Württemberg": "Condado de Württemberg" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/ // ducado em 1495

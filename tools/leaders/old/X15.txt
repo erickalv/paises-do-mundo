@@ -2,7 +2,7 @@
 OT|1446|1451|Murade II|Sultão
 SE|1448|1457|Carlos VIII|Rei
 SE|1457|1464|Cristiano I|Rei
-SE|1464|1465|Carlos VIII|Rei
+SE|1464|1465|Kettil Karlsson Vasa|Regente
 SE|1465|1466|Jöns Bengtsson|Regente
 SE|1466|1467|Erik Axelsson Tott|Regente
 RU|1447|1462|Basílio II|Grão-Príncipe
@@ -53,3 +53,7 @@ KAR|1465|1466|Pir Ahmed II|Bei
 KAR|1466|1483|Kasım Bei|Bei
 CAN|1443|1461|Kemaleddin Ismail Bei|Bei
 MOR|1449|1460|Tomás e Demétrio Paleólogo|Déspotas
+GHD|1435|1459|Küchük Muhammad|Cã
+GHD|1459|1465|Mahmud bin Küchük|Cã
+GHD|1465|1481|Ahmed Khan|Cã
+UZK|1428|1468|Abu'l-Khayr Khan|Cã
