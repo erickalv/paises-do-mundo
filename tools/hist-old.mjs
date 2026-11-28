@@ -36127,6 +36127,11 @@ export function buildSnapshots(OUT) {
 }
 
 /** For every year 1800–1945: units after events; consecutive identical years are grouped into eras. */
+// bandeiras por nome da unidade e ano, só onde a unidade estaria sem bandeira ("blank"); fontes nos comentários
+const NAMEFLAG = [
+  [/^Suécia$|^.+ \(Suécia\)$/, 1562, 1814, "x:se"], // azul com cruz amarela: primeira descrição legal no decreto real de 19/abr/1562 (Wikipedia, Flag of Sweden); marca da união com a Noruega a partir de 1815
+  [/^Estados Papais( \(papa refugiado em Gaeta\))?$/, 1808, 1869, "h:papal_yw"], // amarelo e branco desde 1808, com Pio VII (Wikipedia, List of flags of the Papacy)
+];
 export function buildEras(snaps) {
   const eras = [];
   const missing = new Set();
@@ -36168,7 +36173,8 @@ export function buildEras(snaps) {
         const ll = sn.units[big].ll.map((v) => +v.toFixed(2));
         let nm = sr > 0 ? name[r] : null; // a unit left with no land (all of it given to other units) is hidden
         if (nm && y < 1707) nm = nm.replace(/Grã-Bretanha/g, "Inglaterra").replace(/Britânicas/g, "Inglesas").replace(/britânicas/g, "inglesas").replace(/britânicos/g, "ingleses").replace(/britânica/g, "inglesa").replace(/britânico/g, "inglês"); // antes do Ato de União (1/mai/1707)
-        const fl = y < 1707 && (flag[r] === "x:gb" || flag[r] === "h:gb1707") ? "h:england" : y < 1801 && flag[r] === "x:gb" ? "h:gb1707" : y < 1785 && flag[r] === "x:es" ? "blank" : y < 1790 && flag[r] === "x:fr" ? "h:fr_bourbon" : y < 1794 && flag[r] === "x:fr" ? "h:fr1790" : flag[r]; // tricolor invertida até 15/fev/1794; Espanha: bicolor naval de 28/mai/1785 (antes, branca com as armas reais) // Union Jack sem a cruz de São Patrício antes de 1/jan/1801
+        let fl = y < 1707 && (flag[r] === "x:gb" || flag[r] === "h:gb1707") ? "h:england" : y < 1801 && flag[r] === "x:gb" ? "h:gb1707" : y < 1785 && flag[r] === "x:es" ? "blank" : y < 1790 && flag[r] === "x:fr" ? "h:fr_bourbon" : y < 1794 && flag[r] === "x:fr" ? "h:fr1790" : flag[r]; // tricolor invertida até 15/fev/1794; Espanha: bicolor naval de 28/mai/1785 (antes, branca com as armas reais) // Union Jack sem a cruz de São Patrício antes de 1/jan/1801
+        if (fl === "blank" && nm) { const nf = NAMEFLAG.find(([re, a, b]) => y >= a && y <= b && re.test(nm)); if (nf) fl = nf[3]; } // bandeiras conferidas para unidades sem bandeira (ver NAMEFLAG)
         let ow = !nm ? null : own[r] !== undefined ? own[r] : ownerFor(sn.units[r].key, nm, flag[r], y);
         if (y < 1801 && (ow === "Reino Unido" || ow === "Grã-Bretanha")) ow = "Reino da Grã-Bretanha";
         if (y < 1707 && (ow === "Inglaterra" || ow === "Reino da Grã-Bretanha")) ow = "Reino da Inglaterra"; // antes do Ato de União (1/mai/1707)

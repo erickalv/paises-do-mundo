@@ -421,6 +421,8 @@ F.ro_up = svg(H("#CE1126", "#FCD116", "#002B7F")); // Principados Unidos, tricol
   F.no_union = svg(`${inner("no")}<rect width="${w}" height="${h}" fill="#D21034"/><rect x="${cx - 22}" width="44" height="${h}" fill="#fff"/><rect x="${cx - 12}" width="24" height="${h}" fill="#00205B"/>` +
     `<path d="M0 0L${cx} ${cy}L0 ${h}Z M${w} 0L${cx} ${cy}L${w} ${h}Z" fill="#005293"/><path d="M0 ${cy - 12}H${cx - 12}L${cx} ${cy}L${cx - 12} ${cy + 12}H0Z M${w} ${cy - 12}H${cx + 12}L${cx} ${cy}L${cx + 12} ${cy + 12}H${w}Z" fill="#FECB00"/>`);
 }
+// Estados Papais 1808–1870: bicolor vertical amarelo e branco (List of flags of the Papacy: "de-facto civil flag")
+F.papal_yw = svg(V("#FFE000", "#fff"));
 fs.writeFileSync("data/flags-hist.json", JSON.stringify(F));
 console.log("hist flags", Object.keys(F).length, Math.round(JSON.stringify(F).length / 1024), "KB");
 // preview sheet
