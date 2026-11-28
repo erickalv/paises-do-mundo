@@ -190,3 +190,8 @@ AYU|^Reino de Ayutthaya \(Sião\)$|1448|1487
 DV|^Đại Việt \(dinastia Lê\)$|1442|1496
 MA|^Sultanato Merínida \(Marrocos\)$|1400|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1445|1450
+BYZ|^Império Bizantino$|1400|1453
+TRE|^Império de Trebizonda$|1400|1461
+KAR|^Beilhique de Karaman.*|1400|1487
+CAN|^Beilhique de Candar.*|1400|1461
+MOR|^Despotado da Moreia$|1400|1460

@@ -44,3 +44,12 @@ DV|1442|1459|Lê Nhân Tông|Imperador
 DV|1459|1460|Lê Nghi Dân|Imperador
 DV|1460|1497|Lê Thánh Tông|Imperador
 MA|1420|1465|Abd al-Haqq II|Sultão merínida
+BYZ|1449|1453|Constantino XI Paleólogo|Imperador
+TRE|1429|1459|João IV Grande Comneno|Imperador
+TRE|1459|1461|Davi Grande Comneno|Imperador
+KAR|1423|1464|Ibrahim II|Bei
+KAR|1464|1465|Ishak Bei|Bei
+KAR|1465|1466|Pir Ahmed II|Bei
+KAR|1466|1483|Kasım Bei|Bei
+CAN|1443|1461|Kemaleddin Ismail Bei|Bei
+MOR|1449|1460|Tomás e Demétrio Paleólogo|Déspotas

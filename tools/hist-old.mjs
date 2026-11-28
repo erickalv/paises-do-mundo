@@ -195,6 +195,15 @@ export const EVENTS = {
     { y: 1818, y1: 1820, m: ["Império Otomano", "blank", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Hasa", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir", "Greece"]] }, // Hasa tomada por Ibrahim Paxá após a queda de Diriyah (1818)
     { y: 1523, y1: 1817, /*fixo*/ m: ["Império Otomano", "blank", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir", "Greece"]] }, // Síria, Hejaz e Creta com o Egito até 1840
     ...perYear(1517, 1522, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "Asir", "Greece"]] }), /*fixo*/ // Rodes rende-se em 20/dez/1522; Cavaleiros partem em 1/jan/1523
+    { y: 1450, y1: 1459, /*fixo*/ m: ["Despotado da Moreia", "blank", ["Morea", "Achaea"]], o: { "Morea": null } }, // Tomás e Demétrio Paleólogo (1449–1460); Mistra tomada em 29/mai/1460; portos venezianos (Modon, Coron, Náuplia, Argos) não separados
+    { y: 1453, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Constantinople"]] }, // Constantinopla tomada em 29/mai/1453
+    { y: 1450, y1: 1452, /*fixo*/ r: { "Constantinople": "Império Bizantino" }, f: { "Constantinople": "blank" }, o: { "Constantinople": null } }, // Constantino XI (1449–1453); fronteira aproximada (província de Istambul)
+    { y: 1461, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Trebizond"]] }, // Trebizonda rende-se em 15/ago/1461
+    { y: 1450, y1: 1460, /*fixo*/ r: { "Trebizond": "Império de Trebizonda" }, f: { "Trebizond": "blank" }, o: { "Trebizond": null } }, // João IV (1429–1459), Davi (1459–1461); fronteira aproximada
+    { y: 1461, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Candar"]] }, // Sinope tomada por Maomé II em 1461
+    { y: 1450, y1: 1460, /*fixo*/ r: { "Candar": "Beilhique de Candar (Isfendiyáridas)" }, f: { "Candar": "blank" }, o: { "Candar": null } }, // Kastamonu e Sinope; Ismail Bei (1443–1461)
+    { y: 1468, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Karaman"]] }, // Konya anexada em 1468; o beilhique só acaba em 1487 (resistência nas montanhas, não separada)
+    { y: 1450, y1: 1467, /*fixo*/ r: { "Karaman": "Beilhique de Karaman (Caramânidas)" }, f: { "Karaman": "blank" }, o: { "Karaman": null } }, // Konya; fronteira aproximada
     ...perYear(1450, 1516, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "Asir", "Greece"]] }), /*fixo*/ // Síria e Egito mamelucos até 1516–1517
     { y: 1832, y1: 1834, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Hasa", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir"]] }, // Síria, Hejaz e Creta com o Egito até 1840
     { y: 1835, y1: 1839, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Hasa", "Libya", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir"]] }, // Síria, Hejaz e Creta com o Egito até 1840
@@ -35921,7 +35930,6 @@ export const EVENTS = {
     ...perYear(1459, 1459, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1459, 1459, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1459, 1459, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1459, 1459, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1459, 1459, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1459, 1459, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     // revisão 1458 (situação em 31/dez; fontes: Wikipedia)
@@ -36025,7 +36033,6 @@ export const EVENTS = {
     ...perYear(1458, 1458, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1458, 1458, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1458, 1458, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1458, 1458, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1458, 1458, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1458, 1458, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1458, 1458, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36130,7 +36137,6 @@ export const EVENTS = {
     ...perYear(1457, 1457, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1457, 1457, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1457, 1457, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1457, 1457, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1457, 1457, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1457, 1457, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1457, 1457, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36235,7 +36241,6 @@ export const EVENTS = {
     ...perYear(1456, 1456, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1456, 1456, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1456, 1456, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1456, 1456, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1456, 1456, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1456, 1456, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1456, 1456, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36340,7 +36345,6 @@ export const EVENTS = {
     ...perYear(1455, 1455, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1455, 1455, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1455, 1455, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1455, 1455, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1455, 1455, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1455, 1455, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1455, 1455, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36445,7 +36449,6 @@ export const EVENTS = {
     ...perYear(1454, 1454, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1454, 1454, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1454, 1454, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1454, 1454, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1454, 1454, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1454, 1454, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1454, 1454, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36550,7 +36553,6 @@ export const EVENTS = {
     ...perYear(1453, 1453, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1453, 1453, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1453, 1453, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1453, 1453, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1453, 1453, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1453, 1453, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1453, 1453, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36655,7 +36657,6 @@ export const EVENTS = {
     ...perYear(1452, 1452, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1452, 1452, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1452, 1452, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1452, 1452, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1452, 1452, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1452, 1452, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1452, 1452, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36760,7 +36761,6 @@ export const EVENTS = {
     ...perYear(1451, 1451, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1451, 1451, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1451, 1451, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1451, 1451, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1451, 1451, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1451, 1451, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1451, 1451, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
@@ -36865,7 +36865,6 @@ export const EVENTS = {
     ...perYear(1450, 1450, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
     ...perYear(1450, 1450, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
     ...perYear(1450, 1450, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(1450, 1450, { m: [null, null, ["Ottoman Empire", "Morea", "Achaea"]] }), // Coroni tomada pelos venezianos em 11/ago/1685
     ...perYear(1450, 1450, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1450, 1450, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1450, 1450, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459

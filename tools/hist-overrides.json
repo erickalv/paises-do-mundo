@@ -6746,6 +6746,57 @@
      "DE-BE"
     ]
    }
+  },
+  {
+   "key": "Constantinople",
+   "take": {
+    "from": [
+     "East Thrace",
+     "Ottoman Empire"
+    ],
+    "iso": [
+     "TR-34"
+    ],
+    "bbox": [
+     27,
+     40,
+     29.05,
+     42
+    ]
+   }
+  },
+  {
+   "key": "Trebizond",
+   "take": {
+    "from": "Ottoman Empire",
+    "iso": [
+     "TR-61",
+     "TR-53"
+    ]
+   }
+  },
+  {
+   "key": "Karaman",
+   "take": {
+    "from": "Ottoman Empire",
+    "iso": [
+     "TR-42",
+     "TR-70",
+     "TR-68",
+     "TR-51",
+     "TR-33"
+    ]
+   }
+  },
+  {
+   "key": "Candar",
+   "take": {
+    "from": "Ottoman Empire",
+    "iso": [
+     "TR-37",
+     "TR-57"
+    ]
+   }
   }
  ],
  "1945": [

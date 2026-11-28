@@ -420,6 +420,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         for (it in items) {
             cam.project(it.lon, it.lat, tmp)
             if (tmp[2] <= 0.02) continue
+            // a territory whose point is off the screen gets no label (it was being pushed to the edges)
+            if (tmp[0] < 0 || tmp[0] > width || tmp[1] < 0 || tmp[1] > height) continue
             if (mode == 2 && angularDistance(it.lon, it.lat, cam.lon0, cam.lat0) > 1.2) continue
             val px = it.sr * R * R
             if (!it.top) {
