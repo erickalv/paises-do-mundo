@@ -27,3 +27,9 @@ MNE|1851-10-31|1852-03-13|Danilo II|Príncipe-bispo
 MNE|1852-03-13|1860-08-13|Danilo I|Príncipe
 MNE|1860-08-13|1910-08-28|Nicolau I|Príncipe
 KH|1860-10-19|1904-04-24|Norodom|Rei
+# fonte: https://en.wikipedia.org/wiki/Serbian_Despotate ; https://en.wikipedia.org/wiki/Stephen_Toma%C5%A1evi%C4%87_of_Bosnia
+SRB|1444-06-12|1456-12-24|Đurađ Branković|Déspota
+SRB|1456-12-24|1458-01-19|Lazar Branković|Déspota
+SRB|1458-01-19|1459-03-21|Stefan Branković|Déspota
+BOS|1443|1461-07-10|Estêvão Tomás|Rei
+BOS|1461-07-10|1463-05-25|Estêvão Tomašević|Rei

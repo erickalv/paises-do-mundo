@@ -434,7 +434,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
                     val own = pk.owner?.let { if (it.first().isLowerCase()) it.replaceFirstChar { c -> c.uppercaseChar() } else "pertence a $it" }
                     val rows = listOfNotNull(
                         data.kindOf(pk.name, year)?.let { "Tipo" to it },
+                        data.systemOf(pk.name, year)?.let { "Sistema de governo" to it },
                         pk.owner?.let { if (it.first().isLowerCase()) "Situação" to it.replaceFirstChar { c -> c.uppercaseChar() } else "Pertence a" to it },
+                        data.headOf(pk.name, year)?.let { (data.headTitleOf(pk.name, year) ?: "Chefe de Estado") to it },
                         data.leaderOf(pk.name, year)?.let { (data.titleOf(pk.name, year) ?: "Líder") to it },
                         pk.period?.let { "Período" to it },
                     )

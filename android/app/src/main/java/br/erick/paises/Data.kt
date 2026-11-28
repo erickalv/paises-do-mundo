@@ -137,8 +137,9 @@ class GeoData(ctx: Context) {
     val modernFrom: Int
     val snapYears: IntArray
     val eras: List<Era>
-    /** leaders.json: per unit name, the effective leader ("l"), the kind of territory ("t") and the leader's title ("c") on 31 Dec, as [year0, year1, text] */
-    private val yearTexts: Triple<Map<String, List<Triple<Int, Int, String>>>, Map<String, List<Triple<Int, Int, String>>>, Map<String, List<Triple<Int, Int, String>>>> by lazy {
+    /** leaders.json: per unit name, as [year0, year1, text] on 31 Dec: the effective leader ("l") and title ("c"), the form of state ("t"),
+     *  the system of government ("g") and, where it is a different person, the head of state ("h") and title ("hc") */
+    private val yearTexts: Map<String, Map<String, List<Triple<Int, Int, String>>>> by lazy {
         val j = org.json.JSONObject(appCtx.assets.open("leaders.json").bufferedReader().readText())
         fun read(o: org.json.JSONObject): Map<String, List<Triple<Int, Int, String>>> {
             val m = HashMap<String, List<Triple<Int, Int, String>>>()
@@ -148,12 +149,18 @@ class GeoData(ctx: Context) {
             }
             return m
         }
-        Triple(read(j.getJSONObject("l")), read(j.getJSONObject("t")), j.optJSONObject("c")?.let { read(it) } ?: emptyMap())
+        j.keys().asSequence().associateWith { read(j.getJSONObject(it)) }
     }
-    fun leaderOf(name: String, y: Int): String? = yearTexts.first[name]?.firstOrNull { y >= it.first && y <= it.second }?.third
-    fun kindOf(name: String, y: Int): String? = yearTexts.second[name]?.firstOrNull { y >= it.first && y <= it.second }?.third
+    private fun textOf(key: String, name: String, y: Int): String? = yearTexts[key]?.get(name)?.firstOrNull { y >= it.first && y <= it.second }?.third
+    fun leaderOf(name: String, y: Int): String? = textOf("l", name, y)
+    fun kindOf(name: String, y: Int): String? = textOf("t", name, y)
+    /** sistema de governo (democracia presidencialista, monarquia parlamentarista...) */
+    fun systemOf(name: String, y: Int): String? = textOf("g", name, y)
     /** cargo do líder (rei, presidente, primeiro-ministro...) */
-    fun titleOf(name: String, y: Int): String? = yearTexts.third[name]?.firstOrNull { y >= it.first && y <= it.second }?.third
+    fun titleOf(name: String, y: Int): String? = textOf("c", name, y)
+    /** chefe de Estado, quando não é o líder de fato (rei numa monarquia parlamentarista, presidente num regime parlamentarista...) */
+    fun headOf(name: String, y: Int): String? = textOf("h", name, y)
+    fun headTitleOf(name: String, y: Int): String? = textOf("hc", name, y)
     private val lookup = HashMap<String, String>()
     private val lookupStripped = HashMap<String, String>()
 

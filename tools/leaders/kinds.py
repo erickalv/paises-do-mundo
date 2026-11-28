@@ -45,6 +45,7 @@ KEYS = [  # (regex no nome, tipo) — a primeira que casar vale
     (r"^margraviato\b", "Margraviato"),
     (r"^condados?\b", "Condado"),
     (r"^principados?\b", "Principado"),
+    (r"^despotado\b", "Despotado"),
     (r"^senhorio\b", "Senhorio"),
     (r"^sultanatos?\b", "Sultanato"),
     (r"^canatos?\b|\bhorda\b", "Canato"),
@@ -310,7 +311,7 @@ def kind(name, own, y, gov=None, dependent_type=None):
     if not f: f = "Monarquia" if base(name) in MONARCHY_MODERN and gov == "Monarchy" else ("República" if reg else "Estado independente")
     if reg and f.startswith("Monarquia") and reg.startswith("monarquia "): reg = reg[len("monarquia "):]
     if reg and reg.lower() not in f.lower() and not (reg == "monarquia" and mon) and not (reg.split(" ")[0] in f.lower()):
-        return f[:-1] + "; " + reg + ")" if f.endswith(")") else f"{f} ({reg})"
+        return f + "\x1f" + reg  # forma | sistema de governo (campos separados no app)
     return f
 
 # ---------- REIGN: regime em dezembro de cada ano ----------

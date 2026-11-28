@@ -25,3 +25,6 @@ IR|1796-05-14|1797-06-17|Agha Mohammad Khan Qajar|Xá
 IR|1797-06-17|1834-10-23|Fath-Ali Xá|Xá
 IR|1834-10-23|1848-09-05|Mohammad Xá|Xá
 IR|1848-09-05|1896-05-01|Naser al-Din Xá|Xá
+QQ|1438|1467|Jahan Shah|Sultão qara qoyunlu
+QQ|1467|1468|Hasan Ali|Sultão qara qoyunlu
+AQ|1452|1478|Uzun Hasan|Sultão aq qoyunlu

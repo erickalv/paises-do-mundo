@@ -1,0 +1,46 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_state_leaders_in_1437 (lista de líderes do séc. XV) ; https://en.wikipedia.org/wiki/List_of_state_leaders_in_15th-century_south_Asia
+OT|1446|1451|Murade II|Sultão
+SE|1448|1457|Carlos VIII|Rei
+SE|1457|1464|Cristiano I|Rei
+SE|1464|1465|Carlos VIII|Rei
+SE|1465|1466|Jöns Bengtsson|Regente
+SE|1466|1467|Erik Axelsson Tott|Regente
+RU|1447|1462|Basílio II|Grão-Príncipe
+EN|1422|1461|Henrique VI|Rei
+SC|1437|1460|Jaime II|Rei
+KR|1418|1450|Sejong, o Grande|Rei
+KR|1450|1452|Munjong|Rei
+KR|1452|1455|Danjong|Rei
+ET|1434|1468|Zara Yaqob|Imperador
+SAX|1428|1464|Frederico II, o Manso|Eleitor
+HU|1444|1457|Ladislau V|Rei
+WA|1448|1456|Vladislau II|Príncipe (voivoda)
+WA|1456|1462|Vlad III, o Empalador|Príncipe (voivoda)
+MD|1449|1451|Bogdan II|Príncipe (voivoda)
+MD|1451|1452|Petru IV Aron|Príncipe (voivoda)
+MD|1452|1454|Alexandre II|Príncipe (voivoda)
+MD|1454|1457|Petru IV Aron|Príncipe (voivoda)
+CRI|1441|1466|Hacı I Giray|Cã
+CRI|1466|1468|Nur Devlet|Cã
+KAZ|1445|1466|Mäxmüd|Cã de Cazã
+KAZ|1466|1467|Xälil|Cã de Cazã
+MMA|1442|1468|Narapati I|Rei
+GUJ|1442|1451|Muhammad Shah II|Sultão de Guzerate
+GUJ|1451|1458|Ahmad Shah II|Sultão de Guzerate
+VIJ|1446|1465|Mallikarjuna Raya|Imperador
+MAM|1438|1453|Sayf ad-Din Jaqmaq|Sultão mameluco
+MAM|1453|1461|Sayf ad-Din Inal|Sultão mameluco
+MAM|1461|1467|Sayf ad-Din Khushqadam|Sultão mameluco
+MAM|1467|1468|Timurbugha|Sultão mameluco
+MAM|1468|1496|Qaitbay|Sultão mameluco
+DEL|1445|1451|Alam Shah|Sultão de Délhi
+DEL|1451|1489|Bahlul Lodi|Sultão de Délhi
+BAH|1436|1458|Alauddin Ahmad Shah II|Sultão bahmani
+BAH|1458|1461|Alauddin Humayun Shah|Sultão bahmani
+BAH|1461|1463|Nizamuddin Ahmad III|Sultão bahmani
+BAH|1463|1482|Muhammad Shah III Lashkari|Sultão bahmani
+AYU|1448|1488|Borommatrailokkanat|Rei
+DV|1442|1459|Lê Nhân Tông|Imperador
+DV|1459|1460|Lê Nghi Dân|Imperador
+DV|1460|1497|Lê Thánh Tông|Imperador
+MA|1420|1465|Abd al-Haqq II|Sultão merínida

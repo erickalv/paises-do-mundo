@@ -247,11 +247,49 @@ def ktype(name, own, y, c, ll):
         if own == "Império Otomano": return "Eialete (Império Otomano)"
         if f: return f + " (sob " + own + ")" if own and not own[0].islower() else f
     return t
+sysg = {}
+def addrun(d, name, y, t):
+    lst = d.setdefault(name, [])
+    if lst and lst[-1][2] == t and lst[-1][1] >= y - 1: lst[-1][1] = max(lst[-1][1], y)
+    elif not (lst and lst[-1][2] == t and lst[-1][1] >= y): lst.append([y, y, t])
 for name, own, y, c, ll in TYPES:
     t = ktype(name, own, y, c, ll)
     if t is None: continue
-    lst = typ.setdefault(name, [])
-    if lst and lst[-1][2] == t and lst[-1][1] >= y - 1: lst[-1][1] = max(lst[-1][1], y)
-    elif not (lst and lst[-1][2] == t and lst[-1][1] >= y): lst.append([y, y, t])
-json.dump({"l": out, "t": typ, "c": cargo}, open(A + "leaders.json", "w"), ensure_ascii=False, separators=(",", ":"))
+    t, _, g = t.partition("\x1f")
+    addrun(typ, name, y, t)
+    if g: addrun(sysg, name, y, g[0].upper() + g[1:])
+# ---- chefe de Estado, quando o líder de fato é o chefe de governo (tools/leaders/heads/*.txt, mesmo formato das listas antigas) ----
+HEADDIR = ROOT + "/tools/leaders/heads/"
+HR, HMAP = {}, []
+for fn in sorted(os.listdir(HEADDIR)):
+    if not fn.endswith(".txt") or fn == "map.txt": continue
+    for ln in open(HEADDIR + fn, encoding="utf-8"):
+        ln = ln.strip()
+        if not ln or ln.startswith("#"): continue
+        st, a, b, nm, t = ln.split("|")
+        HR.setdefault(st, []).append((a, b or "9999", nm, t))
+for ln in open(HEADDIR + "map.txt", encoding="utf-8"):
+    ln = ln.strip()
+    if not ln or ln.startswith("#"): continue
+    st, rest = ln.split("|", 1); rx, a, b = rest.rsplit("|", 2)
+    HMAP.append((st, re.compile(rx + "$"), int(a), int(b)))
+def headof(name, y):
+    dd = "%d-12-31" % y
+    for st, rx, a, b in HMAP:
+        if a <= y <= b and rx.match(name):
+            best = None
+            for s0, e0, nm, t in HR.get(st, []):
+                if s0 <= dd < e0 and (best is None or s0 >= best[0]): best = (s0, nm, t)
+            if best and best[1] != "NONE": return best[1:]
+    return None
+HEADGOV = re.compile(r"^(Primeir[oa]-ministr[oa]|Chanceler|Presidente do Conselho|Presidente do Governo|Taoiseach|Ministro-presidente|Grão-vizir|Chefe de [Gg]overno)")
+head, headc = {}, {}
+for name, runs in cargo.items():
+    for a, b, t in runs:
+        if not HEADGOV.match(t): continue
+        for y in range(a, b + 1):
+            h = headof(name, y)
+            ld = next((r[2] for r in out.get(name, []) if r[0] <= y <= r[1]), None)
+            if h and h[0] != ld: addrun(head, name, y, h[0]); addrun(headc, name, y, h[1])
+json.dump({"l": out, "t": typ, "c": cargo, "g": sysg, "h": head, "hc": headc}, open(A + "leaders.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print("unidades com líder:", len(out), "trechos:", sum(len(v) for v in out.values()))
