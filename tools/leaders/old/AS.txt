@@ -37,3 +37,5 @@ QING|1796-02-09|1820-09-02|Jiaqing|Imperador
 QING|1820-10-03|1850-02-26|Daoguang|Imperador
 QING|1850-03-09|1861-08-22|Xianfeng|Imperador
 QING|1861-11-11|1875-01-12|Tongzhi|Imperador
+# fonte: https://en.wikipedia.org/wiki/Abu_Sa%27id_Mirza (anos)
+TIM|1451|1469|Abu Sa'id Mirza|Sultão timúrida

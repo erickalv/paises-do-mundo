@@ -176,3 +176,4 @@ MLW|Sultanato de Malwa|1470|1561
 FLO|Ducado de Florença|1557|1568
 MER|Reino Merina|1810|1874
 MLK|Sultanato de Malaca|1470|1510
+TIM|Império Timúrida \(Abu Sa'id\)|1459|1468
