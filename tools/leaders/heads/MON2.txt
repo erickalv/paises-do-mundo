@@ -1,0 +1,97 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_Norwegian_monarchs
+NO|1905-11-18|1957-09-21|Haakon VII|Rei
+NO|1957-09-21|1991-01-17|Olavo V|Rei
+NO|1991-01-17|2026-08-28|Haroldo V|Rei
+NO|2026-08-28||Haakon VIII|Rei
+# fonte: https://en.wikipedia.org/wiki/King_of_Italy
+IT|1861-03-17|1878-01-09|Vítor Emanuel II|Rei
+IT|1878-01-09|1900-07-29|Humberto I|Rei
+IT|1900-07-29|1946-05-09|Vítor Emanuel III|Rei
+IT|1946-05-09|1946-06-12|Humberto II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_Japanese_monarchs (início de cada reinado = fim do anterior)
+JP|1867|1912-07-30|Imperador Meiji|Imperador
+JP|1912-07-30|1926-12-25|Imperador Taishō|Imperador
+JP|1926-12-25|1989-01-07|Imperador Shōwa (Hirohito)|Imperador
+JP|1989-01-07|2019-05-01|Akihito|Imperador
+JP|2019-05-01||Naruhito|Imperador
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_Luxembourg
+LU|1849-03-17|1890-11-23|Guilherme III|Grão-duque
+LU|1890-11-23|1905-11-17|Adolfo|Grão-duque
+LU|1905-11-17|1912-02-25|Guilherme IV|Grão-duque
+LU|1912-02-25|1919-01-14|Maria Adelaide|Grã-duquesa
+LU|1919-01-14|1964-11-12|Carlota|Grã-duquesa
+LU|1964-11-12|2000-10-07|João|Grão-duque
+LU|2000-10-07|2025-10-03|Henrique|Grão-duque
+LU|2025-10-03||Guilherme V|Grão-duque
+# fonte: https://en.wikipedia.org/wiki/King_of_Nepal
+NP|2001-06-04|2008-05-28|Gyanendra|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_Laos
+LA|1946-04-23|1959-10-29|Sisavang Vong|Rei
+LA|1959-10-29|1975-12-02|Sisavang Vatthana|Rei
+# fonte: https://en.wikipedia.org/wiki/Yang_di-Pertuan_Agong
+MY|1957-08-31|1960-04-01|Tuanku Abdul Rahman|Yang di-Pertuan Agong (rei)
+MY|1960-09-21|1965-09-20|Tuanku Syed Putra|Yang di-Pertuan Agong (rei)
+MY|1965-09-21|1970-09-20|Sultão Ismail Nasiruddin Shah|Yang di-Pertuan Agong (rei)
+MY|1970-09-21|1975-09-20|Sultão Abdul Halim Mu'adzam Shah|Yang di-Pertuan Agong (rei)
+MY|1975-09-21|1979-03-29|Sultão Yahya Petra|Yang di-Pertuan Agong (rei)
+MY|1979-04-26|1984-04-25|Sultão Ahmad Shah|Yang di-Pertuan Agong (rei)
+MY|1984-04-26|1989-04-25|Sultão Iskandar|Yang di-Pertuan Agong (rei)
+MY|1989-04-26|1994-04-25|Sultão Azlan Shah|Yang di-Pertuan Agong (rei)
+MY|1994-04-26|1999-04-25|Tuanku Ja'afar|Yang di-Pertuan Agong (rei)
+MY|1999-04-26|2001-11-21|Sultão Salahuddin Abdul Aziz Shah|Yang di-Pertuan Agong (rei)
+MY|2001-12-13|2006-12-12|Tuanku Syed Sirajuddin|Yang di-Pertuan Agong (rei)
+MY|2006-12-13|2011-12-12|Sultão Mizan Zainal Abidin|Yang di-Pertuan Agong (rei)
+MY|2011-12-13|2016-12-12|Sultão Abdul Halim Mu'adzam Shah|Yang di-Pertuan Agong (rei)
+MY|2016-12-13|2019-01-06|Sultão Muhammad V|Yang di-Pertuan Agong (rei)
+MY|2019-01-31|2024-01-30|Sultão Abdullah|Yang di-Pertuan Agong (rei)
+MY|2024-01-31||Sultão Ibrahim|Yang di-Pertuan Agong (rei)
+# fonte: https://en.wikipedia.org/wiki/List_of_kings_of_Iraq
+IQ|1921-08-23|1933-09-08|Faiçal I|Rei
+IQ|1933-09-08|1939-04-04|Ghazi I|Rei
+IQ|1939-04-04|1958-07-14|Faiçal II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_Afghanistan
+AF|1929-10-15|1933-11-08|Mohammad Nadir Shah|Rei
+AF|1933-11-08|1973-07-17|Mohammad Zahir Shah|Rei
+# fonte: https://en.wikipedia.org/wiki/King_of_Romania
+RO|1881-03-15|1914-10-10|Carol I|Rei
+RO|1914-10-10|1927-07-20|Fernando I|Rei
+RO|1927-07-20|1930-06-08|Miguel I|Rei
+RO|1930-06-08|1940-09-06|Carol II|Rei
+RO|1940-09-06|1947-12-30|Miguel I|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_Bulgarian_monarchs
+BG|1879-04-29|1886-09-07|Alexandre I|Príncipe
+BG|1887-07-07|1908|Fernando I|Príncipe
+BG|1908|1918-10-03|Fernando I|Czar
+BG|1918-10-03|1943-08-28|Bóris III|Czar
+BG|1943-08-28|1946-09-15|Simeão II|Czar
+# fonte: https://en.wikipedia.org/wiki/List_of_Serbian_monarchs
+YU|1868-06-10|1882-03-06|Milan IV Obrenović|Príncipe
+YU|1882-03-06|1889-03-06|Milan I Obrenović|Rei
+YU|1889-03-06|1903-06-11|Alexandre I Obrenović|Rei
+YU|1903-06-15|1921-08-16|Pedro I|Rei
+YU|1921-08-16|1934-10-09|Alexandre I|Rei
+YU|1934-10-09|1945-11-29|Pedro II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_Albanian_monarchs
+AL|1914-03-07|1914-09-03|Guilherme (Wied)|Príncipe
+AL|1928-09-01|1939-04-07|Zog I|Rei
+AL|1939-04-16|1943-09-08|Vítor Emanuel III|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_rulers_of_Bhutan
+BT|1907-12-17|1926-08-26|Ugyen Wangchuck|Rei (Druk Gyalpo)
+BT|1926-08-26|1952-03-30|Jigme Wangchuck|Rei (Druk Gyalpo)
+BT|1952-03-30|1972-07-21|Jigme Dorji Wangchuck|Rei (Druk Gyalpo)
+BT|1972-07-21|2006-12-09|Jigme Singye Wangchuck|Rei (Druk Gyalpo)
+BT|2006-12-09||Jigme Khesar Namgyel Wangchuck|Rei (Druk Gyalpo)
+# fonte: https://en.wikipedia.org/wiki/List_of_kings_of_Lesotho
+LS|1966-10-04|1990-11-12|Moshoeshoe II|Rei
+LS|1990-11-12|1995-01-25|Letsie III|Rei
+LS|1995-01-25|1996-01-15|Moshoeshoe II|Rei
+LS|1996-02-07||Letsie III|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_kings_of_Jordan
+JO|1946-05-25|1951-07-20|Abdullah I|Rei
+JO|1951-07-20|1952-08-11|Talal|Rei
+JO|1952-08-11|1999-02-07|Hussein|Rei
+JO|1999-02-07||Abdullah II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_rulers_of_Morocco
+MA|1957-08-14|1961-02-26|Mohammed V|Rei
+MA|1961-02-26|1999-07-23|Hassan II|Rei
+MA|1999-07-23||Mohammed VI|Rei

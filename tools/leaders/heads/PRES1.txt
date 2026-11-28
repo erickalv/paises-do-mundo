@@ -1,0 +1,160 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Germany
+DE|1919-02-11|1925-02-28|Friedrich Ebert|Presidente do Reich
+DE|1925-05-12|1934-08-02|Paul von Hindenburg|Presidente do Reich
+DE|1949-09-13|1959-09-12|Theodor Heuss|Presidente federal
+DE|1959-09-13|1969-06-30|Heinrich Lübke|Presidente federal
+DE|1969-07-01|1974-06-30|Gustav Heinemann|Presidente federal
+DE|1974-07-01|1979-06-30|Walter Scheel|Presidente federal
+DE|1979-07-01|1984-06-30|Karl Carstens|Presidente federal
+DE|1984-07-01|1994-06-30|Richard von Weizsäcker|Presidente federal
+DE|1994-07-01|1999-06-30|Roman Herzog|Presidente federal
+DE|1999-07-01|2004-06-30|Johannes Rau|Presidente federal
+DE|2004-07-01|2010-05-31|Horst Köhler|Presidente federal
+DE|2010-06-30|2012-02-17|Christian Wulff|Presidente federal
+DE|2012-03-18|2017-03-18|Joachim Gauck|Presidente federal
+DE|2017-03-18||Frank-Walter Steinmeier|Presidente federal
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Austria
+AT|1920-12-09|1928-12-10|Michael Hainisch|Presidente federal
+AT|1928-12-10|1938-03-13|Wilhelm Miklas|Presidente federal
+AT|1945-12-20|1950-12-31|Karl Renner|Presidente federal
+AT|1951-06-21|1957-01-04|Theodor Körner|Presidente federal
+AT|1957-05-22|1965-02-28|Adolf Schärf|Presidente federal
+AT|1965-06-09|1974-04-24|Franz Jonas|Presidente federal
+AT|1974-07-08|1986-07-08|Rudolf Kirchschläger|Presidente federal
+AT|1986-07-08|1992-07-08|Kurt Waldheim|Presidente federal
+AT|1992-07-08|2004-07-06|Thomas Klestil|Presidente federal
+AT|2004-07-08|2016-07-08|Heinz Fischer|Presidente federal
+AT|2016-07-08|2017-01-26|Doris Bures, Karlheinz Kopf e Norbert Hofer (interinos)|Presidência interina
+AT|2017-01-26||Alexander Van der Bellen|Presidente federal
+# fonte: https://en.wikipedia.org/wiki/President_of_Ireland
+IE|1938-06-25|1945-06-24|Douglas Hyde|Presidente
+IE|1945-06-25|1959-06-24|Seán T. O'Kelly|Presidente
+IE|1959-06-25|1973-06-24|Éamon de Valera|Presidente
+IE|1973-06-25|1974-11-17|Erskine Childers|Presidente
+IE|1974-12-19|1976-10-22|Cearbhall Ó Dálaigh|Presidente
+IE|1976-12-03|1990-12-02|Patrick Hillery|Presidente
+IE|1990-12-03|1997-09-12|Mary Robinson|Presidente
+IE|1997-11-11|2011-11-10|Mary McAleese|Presidente
+IE|2011-11-11|2025-11-10|Michael D. Higgins|Presidente
+IE|2025-11-11||Catherine Connolly|Presidente
+# fonte: https://en.wikipedia.org/wiki/Hungarian_President (lista de chefes de Estado da Hungria)
+HU|1918-11-16|1919-01-11|Mihály Károlyi|Presidente
+HU|1920-03-01|1944-10-15|Miklós Horthy|Regente
+HU|1944-11-04|1945-05-07|Ferenc Szálasi|Líder da Nação
+HU|1945-01-26|1946-02-01|Alto Conselho Nacional|Chefia de Estado coletiva
+HU|1946-02-01|1948-08-03|Zoltán Tildy|Presidente
+HU|1948-08-03|1949-08-23|Árpád Szakasits|Presidente
+HU|1949-08-23|1950-04-26|Árpád Szakasits|Presidente do Conselho Presidencial
+HU|1950-04-26|1952-08-14|Sándor Rónai|Presidente do Conselho Presidencial
+HU|1952-08-14|1967-04-14|István Dobi|Presidente do Conselho Presidencial
+HU|1967-04-14|1987-06-25|Pál Losonczi|Presidente do Conselho Presidencial
+HU|1987-06-25|1988-06-29|Károly Németh|Presidente do Conselho Presidencial
+HU|1988-06-29|1989-10-23|Brunó Ferenc Straub|Presidente do Conselho Presidencial
+HU|1989-10-23|1990-05-02|Mátyás Szűrös|Presidente provisório
+HU|1990-05-02|2000-08-03|Árpád Göncz|Presidente
+HU|2000-08-04|2005-08-04|Ferenc Mádl|Presidente
+HU|2005-08-05|2010-08-05|László Sólyom|Presidente
+HU|2010-08-06|2012-04-02|Pál Schmitt|Presidente
+HU|2012-05-10|2022-05-10|János Áder|Presidente
+HU|2022-05-10|2024-02-26|Katalin Novák|Presidente
+HU|2024-03-05|2026-07-19|Tamás Sulyok|Presidente
+HU|2026-08-19||András Baka|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Greece
+GR|1974-12-18|1975-07-19|Michail Stasinopoulos|Presidente
+GR|1975-07-19|1980-05-10|Konstantinos Tsatsos|Presidente
+GR|1980-05-10|1985-03-10|Konstantinos Karamanlis|Presidente
+GR|1985-03-30|1990-05-05|Christos Sartzetakis|Presidente
+GR|1990-05-05|1995-03-10|Konstantinos Karamanlis|Presidente
+GR|1995-03-10|2005-03-12|Konstantinos Stephanopoulos|Presidente
+GR|2005-03-12|2015-03-13|Karolos Papoulias|Presidente
+GR|2015-03-13|2020-03-13|Prokopis Pavlopoulos|Presidente
+GR|2020-03-13|2025-03-13|Katerina Sakellaropoulou|Presidente
+GR|2025-03-13||Konstantinos Tasoulas|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Estonia
+EE|1938-04-24|1940-07-23|Konstantin Päts|Presidente
+EE|1992-10-06|2001-10-08|Lennart Meri|Presidente
+EE|2001-10-08|2006-10-09|Arnold Rüütel|Presidente
+EE|2006-10-09|2016-10-10|Toomas Hendrik Ilves|Presidente
+EE|2016-10-10|2021-10-11|Kersti Kaljulaid|Presidente
+EE|2021-10-11|2026-10-12|Alar Karis|Presidente
+EE|2026-10-12||Ülle Madise|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Latvia
+LV|1918-12-17|1927-03-14|Jānis Čakste|Presidente
+LV|1927-04-08|1930-04-11|Gustavs Zemgals|Presidente
+LV|1930-04-11|1936-04-10|Alberts Kviesis|Presidente
+LV|1936-04-11|1940-07-21|Kārlis Ulmanis|Presidente
+LV|1991-08-21|1993-07-08|Anatolijs Gorbunovs (interino)|Presidente do Conselho Supremo
+LV|1993-07-08|1999-07-08|Guntis Ulmanis|Presidente
+LV|1999-07-08|2007-07-08|Vaira Vīķe-Freiberga|Presidente
+LV|2007-07-08|2011-07-08|Valdis Zatlers|Presidente
+LV|2011-07-08|2015-07-08|Andris Bērziņš|Presidente
+LV|2015-07-08|2019-07-08|Raimonds Vējonis|Presidente
+LV|2019-07-08|2023-07-08|Egils Levits|Presidente
+LV|2023-07-08||Edgars Rinkēvičs|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Lithuania
+LT|1990-03-11|1992-11-25|Vytautas Landsbergis|Presidente do Conselho Supremo
+# fonte: https://en.wikipedia.org/wiki/President_of_Slovakia
+SK|1993-03-02|1998-03-02|Michal Kováč|Presidente
+SK|1999-06-15|2004-06-15|Rudolf Schuster|Presidente
+SK|2004-06-15|2014-06-15|Ivan Gašparovič|Presidente
+SK|2014-06-15|2019-06-15|Andrej Kiska|Presidente
+SK|2019-06-15|2024-06-15|Zuzana Čaputová|Presidente
+SK|2024-06-15||Peter Pellegrini|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Slovenia
+SI|1990-05-10|2002-12-22|Milan Kučan|Presidente
+SI|2002-12-22|2007-12-23|Janez Drnovšek|Presidente
+SI|2007-12-23|2012-12-22|Danilo Türk|Presidente
+SI|2012-12-22|2022-12-22|Borut Pahor|Presidente
+SI|2022-12-23||Nataša Pirc Musar|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Croatia (cada mandato até a posse do seguinte)
+HR|1990-05-30|1999-12-10|Franjo Tuđman|Presidente
+HR|2000-02-19|2010-02-19|Stjepan Mesić|Presidente
+HR|2010-02-19|2015-02-19|Ivo Josipović|Presidente
+HR|2015-02-19|2020-02-19|Kolinda Grabar-Kitarović|Presidente
+HR|2020-02-19||Zoran Milanović|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Bulgaria
+BG|1992-01-22|1997-01-22|Zhelyu Zhelev|Presidente
+BG|1997-01-22|2002-01-22|Petar Stoyanov|Presidente
+BG|2002-01-22|2012-01-22|Georgi Parvanov|Presidente
+BG|2012-01-22|2017-01-22|Rosen Plevneliev|Presidente
+BG|2017-01-22|2026-01-23|Rumen Radev|Presidente
+BG|2026-01-23||Iliana Iotova|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Albania
+AL|1925-01-31|1928-09-01|Ahmet Zogu|Presidente
+AL|1991-04-30|1992-04-03|Ramiz Alia|Presidente
+AL|1992-04-09|1997-07-24|Sali Berisha|Presidente
+AL|1997-07-24|2002-07-24|Rexhep Meidani|Presidente
+AL|2002-07-24|2007-07-24|Alfred Moisiu|Presidente
+AL|2007-07-24|2012-07-24|Bamir Topi|Presidente
+AL|2012-07-24|2017-07-24|Bujar Nishani|Presidente
+AL|2017-07-24|2022-07-24|Ilir Meta|Presidente
+AL|2022-07-24||Bajram Begaj|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Iceland
+IS|1944-06-17|1952-01-25|Sveinn Björnsson|Presidente
+IS|1952-08-01|1968-07-31|Ásgeir Ásgeirsson|Presidente
+IS|1968-08-01|1980-07-31|Kristján Eldjárn|Presidente
+IS|1980-08-01|1996-07-31|Vigdís Finnbogadóttir|Presidente
+IS|1996-08-01|2016-07-31|Ólafur Ragnar Grímsson|Presidente
+IS|2016-08-01|2024-07-31|Guðni Th. Jóhannesson|Presidente
+IS|2024-08-01||Halla Tómasdóttir|Presidente
+# fonte: https://en.wikipedia.org/wiki/List_of_presidents_of_Portugal
+PTR|1910-10-05|1911-08-24|Teófilo Braga|Presidente do Governo Provisório
+PTR|1911-08-24|1915-05-26|Manuel de Arriaga|Presidente
+PTR|1915-05-29|1915-10-05|Teófilo Braga|Presidente
+PTR|1915-10-05|1917-12-05|Bernardino Machado|Presidente
+PTR|1917-12-12|1918-12-14|Sidónio Pais|Presidente
+PTR|1918-12-16|1919-10-05|João do Canto e Castro|Presidente
+PTR|1919-10-05|1923-10-05|António José de Almeida|Presidente
+PTR|1923-10-05|1925-12-11|Manuel Teixeira Gomes|Presidente
+PTR|1925-12-11|1926-05-31|Bernardino Machado|Presidente
+PTR|1926-07-09|1951-04-18|Óscar Carmona|Presidente
+PTR|1951-08-09|1958-08-09|Francisco Craveiro Lopes|Presidente
+PTR|1958-08-09|1974-04-25|Américo Tomás|Presidente
+PTR|1974-05-15|1974-09-30|António de Spínola|Presidente
+PTR|1974-09-30|1976-07-14|Francisco da Costa Gomes|Presidente
+PTR|1976-07-14|1986-03-09|António Ramalho Eanes|Presidente
+PTR|1986-03-09|1996-03-09|Mário Soares|Presidente
+PTR|1996-03-09|2006-03-09|Jorge Sampaio|Presidente
+PTR|2006-03-09|2016-03-09|Aníbal Cavaco Silva|Presidente
+PTR|2016-03-09|2026-03-09|Marcelo Rebelo de Sousa|Presidente
+PTR|2026-03-09||António José Seguro|Presidente

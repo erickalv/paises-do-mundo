@@ -1,1 +1,100 @@
 # STATE|regex da unidade|ano0|ano1
+GB|Reino Unido( \(.*\))?|1801|2026
+GB|(Domínio do )?Canadá|1867|2026
+GB|Austrália|1901|2026
+GB|(Domínio da )?Nova Zelândia|1907|2026
+GB|Estado Livre Irlandês|1922|1936
+GB|União Sul-Africana|1910|1960
+GB|África do Sul|1910|1960
+GB|Jamaica|1962|2026
+GB|Barbados|1966|2020
+GB|Bahamas|1973|2026
+GB|Belize|1981|2026
+GB|Granada|1974|2026
+GB|Santa Lúcia|1979|2026
+GB|São Vicente e Granadinas|1979|2026
+GB|Antígua e Barbuda|1981|2026
+GB|São Cristóvão e Névis|1983|2026
+GB|Papua-Nova Guiné|1975|2026
+GB|Ilhas Salomão|1978|2026
+GB|Tuvalu|1978|2026
+GB|Ceilão|1948|1971
+GB|Gana|1957|1959
+GB|Nigéria|1960|1962
+GB|Serra Leoa|1961|1970
+GB|Tanganica|1961|1961
+GB|Uganda|1962|1962
+GB|Quênia|1963|1963
+GB|Malawi|1964|1965
+GB|Malta|1964|1973
+GB|Gâmbia|1965|1969
+GB|Guiana|1966|1969
+GB|Maurício|1968|1991
+GB|Fiji|1970|1986
+GB|Trinidad e Tobago|1962|1975
+GB|Paquistão|1947|1955
+GB|Índia|1947|1949
+BE|(Reino da )?Bélgica( \(.*\))?|1831|2026
+DK|(Reino da )?Dinamarca( \(.*\))?|1849|2026
+SE|(Reino da )?Suécia( \(.*\))?|1872|2026
+NL|(Reino dos )?Países Baixos( \(.*\))?|1849|2026
+LU|(Grão-Ducado do )?Luxemburgo( \(.*\))?|1849|2026
+NO|(Reino da )?Noruega( \(.*\))?|1905|2026
+ES|(Reino da )?Espanha( \(.*\))?|1874|1931
+ES|(Reino da )?Espanha( \(.*\))?|1975|2026
+GR|(Reino da )?Grécia( \(.*\))?|1863|2026
+PT|Reino de Portugal|1861|1910
+PT|Portugal|1861|1909
+PTR|Portugal( \(.*\))?|1910|2026
+IT|Reino da Itália|1861|1946
+IT|Itália|1861|1945
+JP|Império do Japão|1867|1946
+JP|Japão|1867|2026
+EG|(Reino do )?Egito|1922|1952
+TO|(Reino de )?Tonga|1875|2026
+TH|Sião|1868|1948
+TH|Tailândia|1939|2026
+KH|(Reino do )?Camboja|1953|2026
+IR|Pérsia|1848|1934
+IR|Irã|1935|1978
+TR|Turquia|1923|2026
+AM|Armênia|1991|2026
+GE|Geórgia|1991|2026
+MD|Moldávia|1991|2026
+MK|Macedônia( do Norte)?|1991|2026
+NP|(Reino do )?Nepal|2001|2007
+LA|(Reino do )?Laos|1946|1974
+MY|Federação Malaia|1957|1962
+MY|Malásia|1963|2026
+IQ|(Reino do )?Iraque|1921|1957
+AF|(Reino do )?Afeganistão|1929|1972
+RO|(Reino da )?Romênia|1881|1947
+BG|(Principado da |Reino da )?Bulgária|1879|1946
+BG|Bulgária|1992|2026
+YU|(Reino da )?Sérvia|1868|1917
+YU|Reino dos Sérvios, Croatas e Eslovenos|1918|1928
+YU|(Reino da )?Iugoslávia|1929|1944
+AL|(Principado da )?Albânia|1914|1914
+AL|(Reino da )?Albânia|1925|1938
+AL|Albânia|1991|2026
+BT|(Reino do )?Butão|1907|2026
+LS|(Reino do )?Lesoto|1966|2026
+JO|(Reino da )?Jordânia|1946|2026
+MA|(Reino do )?Marrocos|1957|2026
+DE|Alemanha( \(.*\))?|1919|1933
+DE|Alemanha Ocidental|1949|1989
+DE|Alemanha|1990|2026
+AT|Áustria|1920|1937
+AT|Áustria|1945|2026
+IE|Irlanda|1938|2026
+HU|(Reino da )?Hungria( \(.*\))?|1918|2026
+EE|Estônia|1938|1939
+EE|Estônia|1992|2026
+LV|Letônia|1918|1939
+LV|Letônia|1991|2026
+LT|Lituânia|1990|1991
+SK|Eslováquia|1993|2026
+SI|Eslovênia|1991|2026
+HR|Croácia|1990|2026
+IS|Islândia|1944|2026
+GB|Honduras Britânica|1961|1980

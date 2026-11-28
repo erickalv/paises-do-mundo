@@ -1,0 +1,140 @@
+# fonte: https://en.wikipedia.org/wiki/List_of_British_monarchs
+GB|1837-06-20|1901-01-22|Vitória|Rainha
+GB|1901-01-22|1910-05-06|Eduardo VII|Rei
+GB|1910-05-06|1936-01-20|Jorge V|Rei
+GB|1936-01-20|1936-12-11|Eduardo VIII|Rei
+GB|1936-12-11|1952-02-06|Jorge VI|Rei
+GB|1952-02-06|2022-09-08|Isabel II|Rainha
+GB|2022-09-08||Carlos III|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_Belgian_monarchs
+BE|1865-12-17|1909-12-17|Leopoldo II|Rei
+BE|1909-12-23|1934-02-17|Alberto I|Rei
+BE|1934-02-23|1951-07-16|Leopoldo III|Rei
+BE|1944-09-21|1950-07-20|Carlos (regente)|Príncipe regente
+BE|1950-08-11|1951-07-17|Balduíno (príncipe real, no lugar de Leopoldo III)|Príncipe real
+BE|1951-07-17|1993-07-31|Balduíno|Rei
+BE|1993-08-09|2013-07-21|Alberto II|Rei
+BE|2013-07-21||Filipe|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_Denmark
+DK|1863-11-15|1906-01-29|Cristiano IX|Rei
+DK|1906-01-29|1912-05-14|Frederico VIII|Rei
+DK|1912-05-14|1947-04-20|Cristiano X|Rei
+DK|1947-04-20|1972-01-14|Frederico IX|Rei
+DK|1972-01-14|2024-01-14|Margarida II|Rainha
+DK|2024-01-14||Frederico X|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_Sweden
+SE|1872-09-18|1907-12-08|Óscar II|Rei
+SE|1907-12-08|1950-10-29|Gustavo V|Rei
+SE|1950-10-29|1973-09-15|Gustavo VI Adolfo|Rei
+SE|1973-09-15||Carlos XVI Gustavo|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_the_Netherlands
+NL|1849-03-17|1890-11-23|Guilherme III|Rei
+NL|1890-11-23|1948-09-04|Guilhermina|Rainha
+NL|1948-09-04|1980-04-30|Juliana|Rainha
+NL|1980-04-30|2013-04-30|Beatriz|Rainha
+NL|2013-04-30||Guilherme Alexandre|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_Spanish_monarchs
+ES|1874-12-30|1885-11-25|Afonso XII|Rei
+ES|1886-05-17|1931-04-14|Afonso XIII|Rei
+ES|1975-11-22|2014-06-19|Juan Carlos I|Rei
+ES|2014-06-19||Filipe VI|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_kings_of_Greece
+GR|1863-03-30|1913-03-18|Jorge I|Rei
+GR|1913-03-18|1917-06-11|Constantino I|Rei
+GR|1917-06-11|1920-10-25|Alexandre|Rei
+GR|1920-12-19|1922-09-27|Constantino I|Rei
+GR|1922-09-27|1924-03-25|Jorge II|Rei
+GR|1935-11-25|1947-04-01|Jorge II|Rei
+GR|1947-04-01|1964-03-06|Paulo|Rei
+GR|1964-03-06|1973-06-01|Constantino II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_Portuguese_monarchs
+PT|1861-11-11|1889-10-19|Luís I|Rei
+PT|1889-10-19|1908-02-01|Carlos I|Rei
+PT|1908-02-01|1910-10-05|Manuel II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_the_Muhammad_Ali_dynasty
+EG|1863-01-19|1879-06-26|Ismail Paxá|Quediva
+EG|1879-06-26|1892-01-07|Tawfiq Paxá|Quediva
+EG|1892-01-08|1914-12-19|Abbas Hilmi II|Quediva
+EG|1914-12-19|1917-10-09|Hussein Kamel|Sultão
+EG|1917-10-09|1922|Fuad I|Sultão
+EG|1922|1936-04-28|Fuad I|Rei
+EG|1936-04-28|1952-07-26|Faruk|Rei
+EG|1952-07-26|1953-06-18|Fuad II|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_monarchs_of_Tonga
+TO|1845-12-04|1893-02-18|Jorge Tupou I|Rei
+TO|1893-02-18|1918-04-05|Jorge Tupou II|Rei
+TO|1918-04-05|1965-12-16|Sālote Tupou III|Rainha
+TO|1965-12-16|2006-09-10|Tāufaʻāhau Tupou IV|Rei
+TO|2006-09-11|2012-03-18|Jorge Tupou V|Rei
+TO|2012-03-18||Tupou VI|Rei
+# fonte: https://en.wikipedia.org/wiki/Thai_royal_family
+TH|1868-10-01|1910-10-23|Chulalongkorn (Rama V)|Rei
+TH|1910-10-23|1925-11-26|Vajiravudh (Rama VI)|Rei
+TH|1925-11-26|1935-03-02|Prajadhipok (Rama VII)|Rei
+TH|1935-03-02|1946-06-09|Ananda Mahidol (Rama VIII)|Rei
+TH|1946-06-09|2016-10-13|Bhumibol Adulyadej (Rama IX)|Rei
+TH|2016-10-13||Vajiralongkorn (Rama X)|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Cambodia
+KH|1927-08-09|1941-04-23|Sisowath Monivong|Rei
+KH|1941-04-24|1955-03-02|Norodom Sihanouk|Rei
+KH|1955-03-02|1960-04-03|Norodom Suramarit|Rei
+KH|1960-06-20|1970-03-18|Norodom Sihanouk|Chefe de Estado
+KH|1970-10-09|1972-03-10|Cheng Heng|Chefe de Estado
+KH|1972-03-10|1975-04-01|Lon Nol|Presidente
+KH|1976-04-13|1979-01-07|Khieu Samphan|Chefe de Estado
+KH|1979-01-08|1992-04-06|Heng Samrin|Chefe de Estado
+KH|1993-09-24|2004-10-07|Norodom Sihanouk|Rei
+KH|2004-10-14||Norodom Sihamoni|Rei
+# fonte: https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Iran
+IR|1848-09-05|1896-05-01|Naser al-Din Xá|Xá
+IR|1896-05-01|1907-01-03|Mozaffar ad-Din Xá|Xá
+IR|1907-01-03|1909-07-16|Mohammad Ali Xá|Xá
+IR|1909-07-16|1925-12-15|Ahmad Xá|Xá
+IR|1925-12-15|1941-09-16|Reza Xá|Xá
+IR|1941-09-16|1979-02-11|Mohammad Reza Pahlavi|Xá
+# fonte: https://en.wikipedia.org/wiki/List_of_Presidents_of_Turkey
+TR|1923-10-29|1938-11-10|Mustafa Kemal Atatürk|Presidente
+TR|1938-11-11|1950-05-22|İsmet İnönü|Presidente
+TR|1950-05-22|1960-05-27|Celâl Bayar|Presidente
+TR|1960-05-27|1961-10-26|Cemal Gürsel|Presidente do Comitê de Unidade Nacional
+TR|1961-10-26|1966-03-28|Cemal Gürsel|Presidente
+TR|1966-03-28|1973-03-28|Cevdet Sunay|Presidente
+TR|1973-04-06|1980-04-06|Fahri Korutürk|Presidente
+TR|1980-09-12|1982-11-09|Kenan Evren|Presidente do Conselho de Segurança Nacional
+TR|1982-11-09|1989-11-09|Kenan Evren|Presidente
+TR|1989-11-09|1993-04-17|Turgut Özal|Presidente
+TR|1993-05-16|2000-05-16|Süleyman Demirel|Presidente
+TR|2000-05-16|2007-08-28|Ahmet Necdet Sezer|Presidente
+TR|2007-08-28|2014-08-28|Abdullah Gül|Presidente
+TR|2014-08-28||Recep Tayyip Erdoğan|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Armenia
+AM|1991-11-11|1998-02-03|Levon Ter-Petrosyan|Presidente
+AM|1998-02-03|2008-04-09|Robert Kocharyan|Presidente
+AM|2008-04-09|2018-04-09|Serzh Sargsyan|Presidente
+AM|2018-04-09|2022-02-01|Armen Sarkissian|Presidente
+AM|2022-03-13||Vahagn Khachaturyan|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Georgia
+GE|1991-04-14|1992-01-06|Zviad Gamsakhurdia|Presidente
+GE|1995-11-26|2003-11-23|Eduard Shevardnadze|Presidente
+GE|2004-01-25|2007-11-25|Mikheil Saakashvili|Presidente
+GE|2008-01-20|2013-11-17|Mikheil Saakashvili|Presidente
+GE|2013-11-17|2018-12-16|Giorgi Margvelashvili|Presidente
+GE|2018-12-16|2024-12-29|Salome Zourabichvili|Presidente
+GE|2024-12-29||Mikheil Kavelashvili (contestado)|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_Moldova
+MD|1990-09-03|1997-01-15|Mircea Snegur|Presidente
+MD|1997-01-15|2001-04-07|Petru Lucinschi|Presidente
+MD|2001-04-07|2009-09-11|Vladimir Voronin|Presidente
+MD|2009-09-11|2010-12-28|Mihai Ghimpu (interino)|Presidente interino
+MD|2010-12-30|2012-03-23|Marian Lupu (interino)|Presidente interino
+MD|2012-03-23|2016-12-23|Nicolae Timofti|Presidente
+MD|2016-12-23|2020-12-24|Igor Dodon|Presidente
+MD|2020-12-24||Maia Sandu|Presidente
+# fonte: https://en.wikipedia.org/wiki/President_of_North_Macedonia
+MK|1991-01-27|1995-10-04|Kiro Gligorov|Presidente
+MK|1996-01-10|1999-11-19|Kiro Gligorov|Presidente
+MK|1999-12-15|2004-02-26|Boris Trajkovski|Presidente
+MK|2004-05-12|2009-05-12|Branko Crvenkovski|Presidente
+MK|2009-05-12|2019-05-12|Gjorge Ivanov|Presidente
+MK|2019-05-12|2024-05-12|Stevo Pendarovski|Presidente
+MK|2024-05-12||Gordana Siljanovska-Davkova|Presidente
