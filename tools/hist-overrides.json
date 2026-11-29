@@ -2619,8 +2619,7 @@
   {
    "key": "Kosovo and Macedonia",
    "adm0": [
-    "KOS",
-    "MKD"
+    "KOS"
    ]
   },
   {
@@ -6924,6 +6923,12 @@
      "PT-08"
     ]
    }
+  },
+  {
+   "key": "MK North",
+   "adm0": [
+    "MKD"
+   ]
   }
  ],
  "1945": [
