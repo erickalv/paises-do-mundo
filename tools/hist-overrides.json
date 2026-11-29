@@ -6929,6 +6929,35 @@
    "adm0": [
     "MKD"
    ]
+  },
+  {
+   "key": "ES Lleida",
+   "take": {
+    "from": "Catalonia",
+    "iso": [
+     "ES-L"
+    ]
+   }
+  },
+  {
+   "key": "ES Tortosa",
+   "cut": {
+    "bbox": [
+     0.15,
+     40.52,
+     0.95,
+     41.05
+    ],
+    "adm0": [
+     "ESP"
+    ],
+    "iso_not": [
+     "ES-CS",
+     "ES-TE",
+     "ES-Z",
+     "ES-L"
+    ]
+   }
   }
  ],
  "1945": [
