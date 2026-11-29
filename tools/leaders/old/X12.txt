@@ -84,3 +84,12 @@ CYP|1359-11-24|1369-01-17|Pedro I|Rei
 JPS|1358|1367-12-28|Ashikaga Yoshiakira|Xogum
 BAH|1358-02-11|1375-04-21|Mohammed Shah I|Sultão bahmani
 MAM|1363|1377|Al-Ashraf Sha'ban|Sultão
+PT|1325-01-07|1357-05-28|Afonso IV|Rei
+NOR|1319|1355|Magno Eriksson|Rei
+VEN|1343-01-04|1354-09-07|Andrea Dandolo|Doge
+VEN|1354-09-11|1355-04-17|Marino Faliero|Doge
+VEN|1355-04-21|1356-08-08|Giovanni Gradenigo|Doge
+MIL|1349|1354-10-05|Giovanni Visconti|Senhor (arcebispo)
+JPS|1338|1358-06-07|Ashikaga Takauji|Xogum
+SRBE|1331-09-08|1355-12-20|Estêvão Dušan|Imperador
+SRBE|1355-12-20|1371-12-04|Estêvão Uroš V|Imperador
