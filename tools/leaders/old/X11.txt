@@ -22,8 +22,8 @@ TEU|1345|1351|Heinrich Dusemer|Grão-mestre
 GHO|1312|1341|Uzbeg|Cã
 GHO|1341|1342|Tini Beg|Cã
 GHO|1342|1357|Jani Beg|Cã
-DEL|1325|1351|Muhammad bin Tughlaq|Sultão
-BYZ|1321|1341|Andrônico III Paleólogo|Imperador
+DEL|1325-02-01|1351|Muhammad bin Tughlaq|Sultão
+BYZ|1328|1341|Andrônico III Paleólogo|Imperador
 MOR|1349|1380|Manuel Cantacuzeno|Déspota
 LT|1316|1341|Gediminas|Grão-Duque
 LT|1341|1345|Jaunutis|Grão-Duque
@@ -37,3 +37,50 @@ YUAN|1329|1332|Jayaatu Tugh Temür|Imperador
 YUAN|1332|1332|Rinchinbal|Imperador
 JPS|1308|1333|Príncipe Morikuni|Xogum
 DK|1330|1332-08-02|Cristóvão II|Rei
+BYZ|1282|1328|Andrônico II Paleólogo|Imperador
+DEL|1320-09-06|1325-02-01|Ghiyath al-Din Tughluq|Sultão
+ARA|1291-06-18|1327-11-02|Jaime II|Rei
+ARA|1327-11-02|1336-01-24|Afonso IV|Rei
+DK|1326|1329|Valdemar III|Rei
+EN|1307-07-08|1327-01-20|Eduardo II|Rei
+SC|1306|1329-06-07|Roberto I|Rei
+FR|1285-10-05|1314-11-29|Filipe IV|Rei
+FR|1314-11-29|1316-06-05|Luís X|Rei
+FR|1316-11-20|1322-01-03|Filipe V|Rei
+FR|1322-01-03|1328-02-01|Carlos IV|Rei
+MAI|1295|1311|Jaime II|Rei
+MAI|1311|1324|Sancho|Rei
+MAI|1324|1344|Jaime III|Rei
+FR|1328-04-01|1350-08-22|Filipe VI|Rei
+YUAN|1294|1307|Temür|Imperador
+YUAN|1307|1311|Külüg|Imperador
+YUAN|1311|1320|Ayurbarwada Buyantu|Imperador
+YUAN|1320|1323|Gegeen|Imperador
+YUAN|1323|1328|Yesün-Temür|Imperador
+YUAN|1328|1328|Ragibagh|Imperador
+YUAN|1328|1329|Jayaatu Tugh Temür|Imperador
+YUAN|1329|1329|Khutughtu Kusala|Imperador
+GHO|1291|1312|Toqta|Cã
+TEU|1297|1303|Gottfried von Hohenlohe|Grão-mestre
+TEU|1303|1311|Siegfried von Feuchtwangen|Grão-mestre
+TEU|1311|1324|Karl von Trier|Grão-mestre
+DVT|1293|1314|Trần Anh Tông|Imperador
+DVT|1314|1329|Trần Minh Tông|Imperador
+MAM|1299|1309|An-Nasir Muhammad|Sultão
+MAM|1309|1310|Baibars II|Sultão
+HAF|1295|1309|Muhammad I|Sultão
+HAF|1309|1309|Abu Bakr I|Sultão
+HAF|1309|1311|Khalid an-Nasir|Sultão
+HAF|1311|1317|Zakariya al-Lihyani|Sultão
+HAF|1317|1318|Muhammad II|Sultão
+MA|1286|1307|Abu Yaqub Yusuf|Sultão
+MA|1307|1308|Abu Thabit Amir|Sultão
+MA|1308|1310|Abu al-Rabi Sulayman|Sultão
+LT|1295|1316|Vytenis|Grão-Duque
+SRBK|1282|1321|Estêvão Milutin|Rei
+SRBK|1321|1322|Estêvão Konstantin|Rei
+PL|1300|1305|Venceslau II|Rei
+PL|1305|1306|Venceslau III|Rei
+HU|1290|1301|André III|Rei
+HU|1301|1305|Venceslau|Rei
+HU|1305|1307|Oto|Rei
