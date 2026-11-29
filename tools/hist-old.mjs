@@ -259,7 +259,7 @@ export const EVENTS = {
     // África
     { y: 1911, y1: 1911, r: { "Libya": "Líbia (guerra ítalo-turca)" }, f: { "Libya": "blank" }, o: { "Libya": null } },
     { y: 1912, r: { "Libya": "Líbia Italiana" }, f: { "Libya": "h:it_sav" }, o: { "Libya": "Itália" } }, // Tratado de Ouchy, out/1912
-    { y: 1000, r: { "Egypt": "Quedivato do Egito", "Darfur": "Sultanato de Darfur", "Anglo-Egyptian Sudan": "Sudão Anglo-Egípcio", "Algeria": "Argélia", "Tunisia": "Tunísia",
+    { y: 1000, r: { "Egypt": "Quedivato do Egito", "Darfur": "Sultanato de Darfur", "Anglo-Egyptian Sudan": "Sudão Anglo-Egípcio", "Algeria": "Argélia (França)", "Tunisia": "Tunísia (protetorado francês)",
       "Rio de Oro": "Rio de Oro (Espanha)", "French West Africa": "África Ocidental Francesa", "Gambia": "Gâmbia", "Sierra Leone": "Serra Leoa", "Portuguese Guinea": "Guiné Portuguesa",
       "Liberia": "Libéria", "Gold Coast": "Costa do Ouro", "Togoland": "Togolândia", "Nigeria": "Nigéria", "Kamerun": "Camarões Alemão", "Spanish Guinea": "Guiné Espanhola",
       "Angola": "Angola", "German South-West Africa": "Sudoeste Africano Alemão", "Cape Colony": "Colônia do Cabo", "Natal": "Colônia de Natal", "Basutoland": "Basutolândia",
@@ -867,7 +867,7 @@ export const EVENTS = {
     { y: 1830, y1: 1830, r: { "Algeria FR": "Argel (conquista francesa)" }, f: { "Algeria FR": "x:fr" }, o: { "Algeria FR": "França" } }, // Argel tomada em 5/jul/1830
     { y: 1831, y1: 1899, r: { "Algeria FR": "Argélia (França)" }, f: { "Algeria FR": "x:fr" }, o: { "Algeria FR": "França" } }, // forma do mapa de 1880; Saara conquistado depois
     { y: 1830, y1: 1899, r: { "Algeria": null } },
-    { y: 1900, m: ["Argélia", "x:fr", ["Algeria", "Algeria FR"]] },
+    { y: 1900, m: ["Argélia (França)", "x:fr", ["Algeria", "Algeria FR"]] },
     // África antes da partilha: colônias com a forma do mapa de 1880, interior sem dono no mapa
     { y: 1817, r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } },
     { y: 1000, y1: 1894, r: { "French West Africa": null } }, // federação em 27/out/1895
@@ -83871,6 +83871,11 @@ export const EVENTS = {
     // revisão 1000–1009
     ...perYear(1000, 1007, { m: ["Reinos de Abecásia e Kartli (Bagrat III)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reinos de Abecásia e Kartli (Bagrat III)", "Imereti": "Reinos de Abecásia e Kartli (Bagrat III)", "Mingrelia": "Reinos de Abecásia e Kartli (Bagrat III)", "Guria": "Reinos de Abecásia e Kartli (Bagrat III)", "Abkhazia": "Reinos de Abecásia e Kartli (Bagrat III)", "Adjara": "Reinos de Abecásia e Kartli (Bagrat III)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Bagrat III rei da Geórgia unida em 1008
     ...perYear(1000, 1015, { r: { "ID Java": "Java (Reino de Medang)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
+    // revisão geral (nov/2026)
+    ...perYear(1000, 1185, { r: { "Free City of Bremen": "Bremen (cidade do arcebispado)" }, f: { "Free City of Bremen": "blank" }, o: { "Free City of Bremen": null } }), /*fixo*/ // privilégio de Gelnhausen em 1186
+    ...perYear(1000, 1204, { r: { "Dubrovnik": "Ragusa (comuna dálmata)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/
+    ...perYear(1205, 1357, { r: { "Dubrovnik": "Ragusa (comuna sob suserania veneziana)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/ // Tratado de Zadar, 1358
+    ...perYear(1000, 1394, { m: ["Sul da Arábia (Hadramaute, Áden e tribos locais)", "blank", ["South Arabia", "Aden"]], r: { "South Arabia": "Sul da Arábia (Hadramaute, Áden e tribos locais)", "Aden": "Sul da Arábia (Hadramaute, Áden e tribos locais)" }, o: { "South Arabia": null } }), /*fixo*/ // sultanato Kathiri c. 1395
   ],
   1914: [
     ...ISLES[1914],
