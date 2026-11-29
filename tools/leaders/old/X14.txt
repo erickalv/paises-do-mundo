@@ -51,3 +51,8 @@ PAPA|1431-03-03|1447-02-23|Eugênio IV|Papa
 PAPA|1447-03-06|1455-03-24|Nicolau V|Papa
 PAPA|1455-04-08|1458-08-06|Calisto III|Papa
 PAPA|1458-08-19|1464-08-15|Pio II|Papa
+GEO|1446|1465|Jorge VIII|Rei
+JAU|1402|1440|Ibrahim Shah|Sultão
+JAU|1440|1457|Mahmud Shah|Sultão
+JAU|1457|1458|Muhammad Shah|Sultão
+JAU|1458|1479|Hussain Shah|Sultão

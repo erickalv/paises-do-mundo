@@ -202,3 +202,5 @@ LXG|^Reino de Lan Xang$|1400|1480
 TIM|^Império Timúrida \(Shah Rukh\)$|1400|1446
 TIM2|^Pérsia timúrida \(Sultan Muhammad\)$|1447|1450
 NAP|Reino de Nápoles( \(.*\))?|1400|1494
+GEO|^Reino da Geórgia$|1400|1462
+JAU|^Sultanato de Jaunpur.*|1400|1479

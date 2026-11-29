@@ -423,9 +423,9 @@ export const EVENTS = {
     ...yearly(1839, 1878, "Bolívia", "Bolivia", ["Bolivia", "Bolivian Litoral"]), // independência em 6/ago/1825; bandeira só em 1851
     { y: 1811, y1: 1824, m: ["Alto Peru (realistas)", "x:es", ["Bolivia", "Bolivian Litoral"]], o: { "Bolivia": "Espanha" } }, // Olañeta até abr/1825 // Antofagasta ocupada em 14/fev/1879
     // revisão 1871–1877 (antes do Congresso de Berlim; fontes: Wikipedia)
-    { y: 1571, y1: 1876, /*fixo*/ m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast", "Adjara"]] }, // Famagusta rendida em 1/ago/1571
-    ...perYear(1463, 1570, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast", "Adjara"]] }), /*fixo*/
-    ...perYear(1400, 1462, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast", "Adjara"]] }), /*fixo*/ // Reino da Bósnia até a execução de Estêvão Tomašević (25/mai/1463)
+    { y: 1571, y1: 1876, /*fixo*/ m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }, // Famagusta rendida em 1/ago/1571
+    ...perYear(1463, 1570, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/
+    ...perYear(1400, 1462, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/ // Reino da Bósnia até a execução de Estêvão Tomašević (25/mai/1463)
     ...perYear(1400, 1462, { r: { "Bosnia-Herzegovina": "Reino da Bósnia" }, f: { "Bosnia-Herzegovina": "blank" }, o: { "Bosnia-Herzegovina": null } }), /*fixo*/
     { y: 1877, y1: 1877, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Northern Dobruja", "Adjara"]] }, // Guerra Russo-Turca desde 24/abr/1877
     { y: 1877, y1: 1877, m: ["Bulgária (Guerra Russo-Turca)", "blank", ["Bulgaria", "Eastern Rumelia"]], o: { "Bulgaria": null } }, // Plevna caiu em 10/dez/1877
@@ -1181,7 +1181,14 @@ export const EVENTS = {
     ...perYear(1440, 1809, { r: { "Abkhazia": "Principado da Abecásia" }, f: { "Abkhazia": "blank" }, o: { "Abkhazia": null } }),
     ...perYear(1810, 1863, { r: { "Abkhazia": "Principado da Abecásia (vassalo russo)" }, f: { "Abkhazia": "blank" }, o: { "Abkhazia": null } }),
     ...perYear(1864, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Abkhazia"]] }), // Sukhum tomada em 2/jul/1810; absorvido em 1864
-    ...perYear(1440, 1828, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Samtskhe"]] }),
+    ...perYear(1578, 1828, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Samtskhe"]] }), /*fixo*/ // alvo da expansão otomana a partir de 1578 (Wikipedia: House of Jaqeli)
+    ...perYear(1400, 1577, { r: { "Samtskhe": "Atabegado de Samtskhe (Jaqeli)" }, f: { "Samtskhe": "blank" }, o: { "Samtskhe": null } }), /*fixo*/ // de fato independente desde 1268
+    ...perYear(1463, 1546, { m: [null, null, ["Guria", "Adjara"]] }), /*fixo*/ // Batumi com os Gurieli após a fragmentação; parte da Gúria em 1535
+    ...perYear(1547, 1563, { m: [null, null, ["Ottoman Empire", "Adjara"]] }), /*fixo*/ // tomada pelos otomanos em 1547
+    ...perYear(1564, 1581, { m: [null, null, ["Guria", "Adjara"]] }), /*fixo*/ // Rostom Gurieli retoma em 1564; otomana de novo em 1582
+    ...perYear(1582, 1608, { m: [null, null, ["Ottoman Empire", "Adjara"]] }), /*fixo*/
+    ...perYear(1609, 1613, { m: [null, null, ["Guria", "Adjara"]] }), /*fixo*/ // Mamia II Gurieli toma Batumi em 1609; tratado de 13/dez/1614
+    ...perYear(1614, 1876, { m: [null, null, ["Ottoman Empire", "Adjara"]] }), /*fixo*/
     ...perYear(1829, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Samtskhe"]] }), // Akhaltsikhe e Akhalkalaki cedidas em Adrianópolis (14/set/1829)
     ...perYear(1747, 1803, { r: { "Azerbaijani khanates": "Canatos do Azerbaijão" }, f: { "Azerbaijani khanates": "blank" }, o: { "Azerbaijani khanates": null } }),
     ...perYear(1735, 1746, /*fixo*/ { m: [null, null, ["Persia", "Azerbaijani khanates", "Erivan"]] }), // canatos organizados por Nader Xá; semi-independentes após sua morte (1747)
@@ -33942,7 +33949,6 @@ export const EVENTS = {
     ...perYear(1478, 1478, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1478, 1478, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1478, 1478, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1478, 1478, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1478, 1478, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1478, 1478, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1478, 1478, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34046,7 +34052,6 @@ export const EVENTS = {
     ...perYear(1477, 1477, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1477, 1477, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1477, 1477, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1477, 1477, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1477, 1477, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1477, 1477, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1477, 1477, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34150,7 +34155,6 @@ export const EVENTS = {
     ...perYear(1476, 1476, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1476, 1476, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1476, 1476, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1476, 1476, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1476, 1476, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1476, 1476, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1476, 1476, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34254,7 +34258,6 @@ export const EVENTS = {
     ...perYear(1475, 1475, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1475, 1475, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1475, 1475, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1475, 1475, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1475, 1475, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1475, 1475, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1475, 1475, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34358,7 +34361,6 @@ export const EVENTS = {
     ...perYear(1474, 1474, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1474, 1474, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1474, 1474, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1474, 1474, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1474, 1474, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1474, 1474, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1474, 1474, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34462,7 +34464,6 @@ export const EVENTS = {
     ...perYear(1473, 1473, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1473, 1473, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1473, 1473, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1473, 1473, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1473, 1473, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1473, 1473, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1473, 1473, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34566,7 +34567,6 @@ export const EVENTS = {
     ...perYear(1472, 1472, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1472, 1472, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1472, 1472, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1472, 1472, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1472, 1472, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1472, 1472, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1472, 1472, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34670,7 +34670,6 @@ export const EVENTS = {
     ...perYear(1471, 1471, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1471, 1471, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1471, 1471, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1471, 1471, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1471, 1471, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1471, 1471, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1471, 1471, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34774,7 +34773,6 @@ export const EVENTS = {
     ...perYear(1470, 1470, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1470, 1470, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1470, 1470, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1470, 1470, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1470, 1470, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1470, 1470, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1470, 1470, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34878,7 +34876,6 @@ export const EVENTS = {
     ...perYear(1469, 1469, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1469, 1469, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1469, 1469, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1469, 1469, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1469, 1469, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1469, 1469, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1469, 1469, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -34982,7 +34979,6 @@ export const EVENTS = {
     ...perYear(1468, 1468, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1468, 1468, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1468, 1468, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1468, 1468, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1468, 1468, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1468, 1468, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1468, 1468, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35086,7 +35082,6 @@ export const EVENTS = {
     ...perYear(1467, 1467, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1467, 1467, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1467, 1467, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1467, 1467, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1467, 1467, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1467, 1467, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1467, 1467, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35190,7 +35185,6 @@ export const EVENTS = {
     ...perYear(1466, 1466, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1466, 1466, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1466, 1466, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1466, 1466, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1466, 1466, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1466, 1466, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1466, 1466, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35294,7 +35288,6 @@ export const EVENTS = {
     ...perYear(1465, 1465, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1465, 1465, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1465, 1465, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1465, 1465, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1465, 1465, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1465, 1465, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1465, 1465, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35398,7 +35391,6 @@ export const EVENTS = {
     ...perYear(1464, 1464, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1464, 1464, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1464, 1464, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1464, 1464, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1464, 1464, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1464, 1464, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1464, 1464, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35502,7 +35494,6 @@ export const EVENTS = {
     ...perYear(1463, 1463, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1463, 1463, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1463, 1463, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1463, 1463, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1463, 1463, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1463, 1463, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1463, 1463, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35606,7 +35597,6 @@ export const EVENTS = {
     ...perYear(1462, 1462, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1462, 1462, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1462, 1462, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1462, 1462, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1462, 1462, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1462, 1462, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1462, 1462, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35710,7 +35700,6 @@ export const EVENTS = {
     ...perYear(1461, 1461, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1461, 1461, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1461, 1461, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1461, 1461, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1461, 1461, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1461, 1461, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1461, 1461, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35814,7 +35803,6 @@ export const EVENTS = {
     ...perYear(1460, 1460, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1460, 1460, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1460, 1460, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1460, 1460, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1460, 1460, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1460, 1460, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1460, 1460, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -35918,7 +35906,6 @@ export const EVENTS = {
     ...perYear(1459, 1459, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1459, 1459, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1459, 1459, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1459, 1459, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1459, 1459, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1459, 1459, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1459, 1459, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36021,7 +36008,6 @@ export const EVENTS = {
     ...perYear(1458, 1458, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1458, 1458, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1458, 1458, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1458, 1458, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1458, 1458, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1458, 1458, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1458, 1458, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36125,7 +36111,6 @@ export const EVENTS = {
     ...perYear(1457, 1457, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1457, 1457, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1457, 1457, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1457, 1457, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1457, 1457, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1457, 1457, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1457, 1457, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36229,7 +36214,6 @@ export const EVENTS = {
     ...perYear(1456, 1456, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1456, 1456, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1456, 1456, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1456, 1456, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1456, 1456, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1456, 1456, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1456, 1456, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36333,7 +36317,6 @@ export const EVENTS = {
     ...perYear(1455, 1455, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1455, 1455, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1455, 1455, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1455, 1455, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1455, 1455, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1455, 1455, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1455, 1455, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36437,7 +36420,6 @@ export const EVENTS = {
     ...perYear(1454, 1454, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1454, 1454, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1454, 1454, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1454, 1454, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1454, 1454, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1454, 1454, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1454, 1454, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36541,7 +36523,6 @@ export const EVENTS = {
     ...perYear(1453, 1453, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1453, 1453, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1453, 1453, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1453, 1453, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1453, 1453, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1453, 1453, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1453, 1453, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36645,7 +36626,6 @@ export const EVENTS = {
     ...perYear(1452, 1452, { m: [null, null, ["Persia", "West Persia"]] }), // Erivã tomada por Murad IV em ago/1635, retomada pelos safávidas em abr/1636; // Erivã otomana só em 28/set/1724; Baku russa em jun/1723
     ...perYear(1452, 1452, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1452, 1452, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1452, 1452, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1452, 1452, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1452, 1452, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1452, 1452, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36748,7 +36728,6 @@ export const EVENTS = {
     ...perYear(1451, 1451, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1451, 1451, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1451, 1451, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1451, 1451, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1451, 1451, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1451, 1451, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1451, 1451, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36851,7 +36830,6 @@ export const EVENTS = {
     ...perYear(1450, 1450, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1450, 1450, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1450, 1450, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1450, 1450, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1450, 1450, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1450, 1450, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1450, 1450, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -36954,7 +36932,6 @@ export const EVENTS = {
     ...perYear(1449, 1449, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1449, 1449, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1449, 1449, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1449, 1449, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1449, 1449, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1449, 1449, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1449, 1449, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37057,7 +37034,6 @@ export const EVENTS = {
     ...perYear(1448, 1448, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1448, 1448, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1448, 1448, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1448, 1448, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1448, 1448, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1448, 1448, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1448, 1448, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37160,7 +37136,6 @@ export const EVENTS = {
     ...perYear(1447, 1447, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1447, 1447, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1447, 1447, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1447, 1447, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1447, 1447, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1447, 1447, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1447, 1447, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37263,7 +37238,6 @@ export const EVENTS = {
     ...perYear(1446, 1446, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1446, 1446, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1446, 1446, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1446, 1446, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1446, 1446, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1446, 1446, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1446, 1446, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37366,7 +37340,6 @@ export const EVENTS = {
     ...perYear(1445, 1445, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1445, 1445, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1445, 1445, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1445, 1445, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1445, 1445, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1445, 1445, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1445, 1445, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37469,7 +37442,6 @@ export const EVENTS = {
     ...perYear(1444, 1444, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1444, 1444, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1444, 1444, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1444, 1444, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1444, 1444, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1444, 1444, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1444, 1444, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37572,7 +37544,6 @@ export const EVENTS = {
     ...perYear(1443, 1443, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1443, 1443, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1443, 1443, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1443, 1443, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1443, 1443, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1443, 1443, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1443, 1443, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37675,7 +37646,6 @@ export const EVENTS = {
     ...perYear(1442, 1442, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1442, 1442, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1442, 1442, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1442, 1442, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1442, 1442, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1442, 1442, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1442, 1442, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37778,7 +37748,6 @@ export const EVENTS = {
     ...perYear(1441, 1441, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1441, 1441, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1441, 1441, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1441, 1441, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1441, 1441, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1441, 1441, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1441, 1441, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -37881,7 +37850,6 @@ export const EVENTS = {
     ...perYear(1440, 1440, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
     ...perYear(1440, 1440, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
     ...perYear(1440, 1440, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(1440, 1440, { m: [null, null, ["British Raj", "Oudh"]] }), // nababado de Awadh desde 26/jan/1722
     ...perYear(1440, 1440, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
     ...perYear(1440, 1440, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
     ...perYear(1440, 1440, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
@@ -38080,7 +38048,8 @@ export const EVENTS = {
     { y: 1556, /*fixo*/ m: [null, null, ["Russian Empire", "RU Astrakhan"]] }, // anexado em 1556
     ...perYear(1400, 1556, { r: { "RU Bashkiria": "Bashkíria (tribos bashkires)" }, f: { "RU Bashkiria": "blank" }, o: { "RU Bashkiria": null } }), /*fixo*/
     { y: 1557, /*fixo*/ m: [null, null, ["Russian Empire", "RU Bashkiria"]] }, // bashkires aceitam a suserania russa (1554–1557)
-    ...perYear(1400, 1556, { r: { "RU Nogai": "Horda Nogai" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/
+    ...perYear(1480, 1556, { r: { "RU Nogai": "Horda Nogai" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/ // Wikipedia: Nogai Horde, estabelecida em 1480
+    ...perYear(1400, 1479, { r: { "RU Nogai": "Mangits (beis nogais da dinastia de Edigu)" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/ // Edigu fundou a dinastia nogai na década de 1390; a Horda Nogai como Estado só em 1480
     { y: 1557, /*fixo*/ m: [null, null, ["Russian Empire", "RU Nogai"]] }, // Grande Horda Nogai vassala de Moscou desde 1557
     ...perYear(1568, 1589, { r: { "Imperial Japan": "Japão (unificação por Oda Nobunaga e Toyotomi Hideyoshi)" } }), /*fixo*/ // Nobunaga em Quioto em 1568; cerco de Odawara em 1590
     ...perYear(1400, 1466, { r: { "Imperial Japan": "Japão (xogunato Ashikaga)" } }), /*fixo*/ // período Sengoku a partir da Guerra Ōnin (1467)
@@ -38623,6 +38592,10 @@ export const EVENTS = {
     { y: 1447, y1: 1449, /*fixo*/ r: { "Lombardy": "República Ambrosiana (Milão)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }, // Filipe Maria Visconti morre em 13/ago/1447; Sforza duque em 25/mar/1450; Lodi e Piacenza com Veneza, Pavia com Sforza (não separados)
     { y: 1400, y1: 1446, /*fixo*/ r: { "Lombardy": "Ducado de Milão (Visconti)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }, // Filipe Maria Visconti, duque de 16/mai/1412 a 13/ago/1447
     // Guerra dos Cem Anos: Normandia (FR-14, 27, 50, 61, 76) e Guiena (FR-33, 40), fronteiras aproximadas
+    ...perYear(1400, 1462, { m: ["Reino da Geórgia", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], o: { "Kartli-Kakheti": null } }), /*fixo*/ // Batalha de Chikhori (ago/1463): Bagrat coroado rei de Imereti; Abecásia e Gúria a partir de 1463
+    ...perYear(1400, 1478, { r: { "Oudh": "Sultanato de Jaunpur (dinastia Sharqi)" }, f: { "Oudh": "blank" }, o: { "Oudh": null } }), /*fixo*/ // 1394–1479 (Bahlul Lodi vence Hussain Shah em 1479); fronteira aproximada (Awadh); Bihar não separado
+    { y: 1558, y1: 1912, /*fixo*/ m: [null, null, ["France", "Calais"]] }, // Calais retomada pelos franceses em jan/1558
+    { y: 1400, y1: 1557, /*fixo*/ r: { "Calais": "Pale de Calais (Inglaterra)" }, f: { "Calais": "h:england" }, o: { "Calais": "Reino da Inglaterra" } }, // inglesa desde 1347; fronteira aproximada
     // Irã 1440–1451: Qara Qoyunlu só no oeste (Tabriz); Pérsia central timúrida até 1451 (Jahan Shah toma Isfahan e Shiraz em 1452–1453)
     ...perYear(1440, 1451, { r: { "West Persia": "Confederação Qara Qoyunlu" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/
     ...perYear(1440, 1446, { m: ["Império Timúrida (Shah Rukh)", "blank", ["Herat", "Persia", "Khiva", "Bukhara", "Kokand", "Khujand", "Kabul", "Afghanistan"]], o: { "Herat": null } }), /*fixo*/ // Shah Rukh morre em 13/mar/1447; Transoxiana governada por Ulugh Beg
