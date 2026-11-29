@@ -56,3 +56,30 @@ EN|1272-11-20|1307-07-07|Eduardo I|Rei
 SIC|1282-09-04|1285|Pedro I (III de Aragão)|Rei
 MAI|1276|1286|Jaime II|Rei
 NAV|1274|1305|Joana I|Rainha
+ARA|1213|1276|Jaime I|Rei
+PAPA|1271|1276|Gregório X|Papa
+PAPA|1276|1277|João XXI|Papa
+PAPA|1277|1280|Nicolau III|Papa
+VEN|1268|1275|Lorenzo Tiepolo|Doge
+VEN|1275|1280|Jacopo Contarini|Doge
+SE|1250|1275|Valdemar|Rei
+NOR|1263|1280|Magno VI|Rei
+HU|1270|1272|Estêvão V|Rei
+LT|1270|1282|Traidenis|Grão-Duque
+TEU|1256|1273|Anno von Sangershausen|Grão-mestre
+TEU|1273|1282|Hartmann von Heldrungen|Grão-mestre
+SRBK|1243|1276|Estêvão Uroš I|Rei
+BULG|1257|1277|Constantino Tikh|Imperador
+BULG|1278|1279|Ivailo|Imperador
+BULG|1279|1280|Ivan Asen III|Imperador
+GHO|1266|1282|Mengu-Timur|Cã
+MAM|1260|1277|Baibars|Sultão
+MAM|1277|1279|Al-Said Barakah|Sultão
+HAF|1249|1277|Muhammad I al-Mustansir|Sultão
+HAF|1277|1279|Yahya II al-Wathiq|Sultão
+HAF|1279|1283|Ibrahim I|Sultão
+HAF|1283|1284|Ibn Abi Umara|Sultão
+DVT|1258|1278|Trần Thánh Tông|Imperador
+PLD|1243|1279|Boleslau V, o Casto|Grão-duque
+FR|1270-08-25|1285-10-05|Filipe III|Rei
+BOH|1253-12-23|1278-08-26|Otacar II|Rei
