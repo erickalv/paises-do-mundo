@@ -204,3 +204,12 @@ TIM2|^Pérsia timúrida \(Sultan Muhammad\)$|1447|1450
 NAP|Reino de Nápoles( \(.*\))?|1400|1494
 GEO|^Reino da Geórgia$|1400|1462
 JAU|^Sultanato de Jaunpur.*|1400|1479
+HAI|^(Império do Haiti.*|Haiti)$|1804|1874
+HAIN|^(Estado|Reino) do Haiti.*$|1806|1820
+HAIS|^República do Haiti$|1806|1820
+KHI|^Canato de Khiva( \(.*\))?$|1511|1918
+SIB|^Canato de Sibir( \(.*\))?$|1468|1598
+BEN|^(Sultanato de )?Bengala( \(.*\))?$|1400|1576
+NAW|^Nababado de Bengala( \(.*\))?$|1717|1766
+TAH|^Reino do Taiti( \(.*\))?$|1788|1880
+SAR|^(Raj de )?Sarawak( \(.*\))?$|1841|1945

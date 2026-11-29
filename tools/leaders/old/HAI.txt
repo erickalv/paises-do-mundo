@@ -1,0 +1,17 @@
+HAI|1804-09-22|1806-10-17|Jacques I (Jean-Jacques Dessalines)|Imperador
+HAIN|1806-10-17|1811-03-28|Henri Christophe|Presidente
+HAIN|1811-03-28|1820-10-08|Henrique I (Henri Christophe)|Rei
+HAIS|1806-10-17|1818-03-29|Alexandre Pétion|Presidente
+HAIS|1818-03-30|1820-10-18|Jean-Pierre Boyer|Presidente vitalício
+HAI|1820-10-18|1843-02-13|Jean-Pierre Boyer|Presidente vitalício
+HAI|1843|1844|Charles Rivière-Hérard|Presidente
+HAI|1844|1845|Philippe Guerrier|Presidente
+HAI|1845|1846|Jean-Louis Pierrot|Presidente
+HAI|1846|1847|Jean-Baptiste Riché|Presidente
+HAI|1847-03-02|1849-08-26|Faustin Soulouque|Presidente
+HAI|1849-08-26|1859-01-15|Faustino I (Faustin Soulouque)|Imperador
+HAI|1859|1867|Fabre Geffrard|Presidente
+HAI|1867|1869|Sylvain Salnave|Presidente
+HAI|1869-12-27|1870-03-20|Governo provisório|Governo provisório
+HAI|1870-03-20|1874-05-14|Nissage Saget|Presidente
+HAI|1874-06-14|1876-04-15|Michel Domingue|Presidente

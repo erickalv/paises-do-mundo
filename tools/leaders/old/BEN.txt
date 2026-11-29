@@ -1,0 +1,36 @@
+LOR|1431-01-25|1453-02-28|René I|Duque da Lorena
+BEN|1433|1435|Shamsuddin Ahmad Shah|Sultão
+BEN|1435|1459|Nasiruddin Mahmud Shah|Sultão
+BEN|1459|1474|Rukunuddin Barbak Shah|Sultão
+BEN|1474|1481|Shamsuddin Yusuf Shah|Sultão
+BEN|1481|1487|Jalaluddin Fateh Shah|Sultão
+BEN|1487|1489|Saifuddin Firuz Shah|Sultão
+BEN|1489|1490|Mahmud Shah II|Sultão
+BEN|1490|1494|Shamsuddin Muzaffar Shah|Sultão
+BEN|1494|1518|Alauddin Hussain Shah|Sultão
+BEN|1518|1533|Nasiruddin Nasrat Shah|Sultão
+BEN|1533|1538|Ghiyasuddin Mahmud Shah|Sultão
+BEN|1554|1555|Muhammad Khan Sur (Shamsuddin Muhammad Shah)|Sultão
+BEN|1555|1561|Khizr Khan Suri|Sultão
+BEN|1561|1563|Ghiyasuddin Jalal Shah|Sultão
+BEN|1563|1564|Ghiyasuddin Bahadur Shah III|Sultão
+BEN|1564|1566|Taj Khan Karrani|Sultão
+BEN|1566|1572|Sulaiman Khan Karrani|Sultão
+BEN|1572|1576|Daud Khan Karrani|Sultão
+NAW|1717|1727|Murshid Quli Khan|Nababo
+NAW|1727-07|1739-08-26|Shuja-ud-Din Muhammad Khan|Nababo
+NAW|1739-03-13|1740-04|Sarfaraz Khan|Nababo
+NAW|1740-04-29|1756-04-16|Alivardi Khan|Nababo
+NAW|1756-04|1757-06-02|Siraj-ud-Daulah|Nababo
+NAW|1757-06|1760-10|Mir Jafar|Nababo
+NAW|1760|1763|Mir Kasim|Nababo
+NAW|1763-07-25|1765-01-17|Mir Jafar|Nababo
+NAW|1765-02-05|1766-05-08|Najimuddin Ali Khan|Nababo
+TAH|1788|1803-09-03|Pōmare I|Rei
+TAH|1803-09-03|1821-12-07|Pōmare II|Rei
+TAH|1821-12-07|1827-01-08|Pōmare III (conselho de regência)|Rei
+TAH|1827-01-11|1877-09-17|Pōmare IV|Rainha
+TAH|1877-09-17|1880-12-30|Pōmare V|Rei
+SAR|1841|1868|James Brooke|Rajá branco
+SAR|1868|1917|Charles Brooke|Rajá branco
+SAR|1917|1946|Charles Vyner Brooke|Rajá branco

@@ -1,0 +1,39 @@
+KHI|1511|1518|Ilbars I|Cã
+KHI|1518|1519|Sultan Haji|Cã
+KHI|1519|1524|Hasan Quli|Cã
+KHI|1524|1529|Bujugha|Cã
+KHI|1529|1535|Sufyan|Cã
+KHI|1535|1538|Avniq|Cã
+KHI|1539|1549|Qal|Cã
+KHI|1549|1557|Aqatay|Cã
+KHI|1557|1558|Dust Muhammad|Cã
+KHI|1558|1602|Haji Muhammad I|Cã
+KHI|1602|1623|Arab Muhammad I|Cã
+KHI|1623|1643|Isfandiyar|Cã
+KHI|1643|1663|Abu al-Ghazi Bahadur|Cã
+KHI|1663|1685|Anusha|Cã
+KHI|1685|1687|Khudaydad|Cã
+KHI|1687|1694|Muhammad Awrang I|Cã
+KHI|1694|1697|Chuchaq|Cã
+KHI|1697|1698|Vali|Cã
+KHI|1698|1701|Ishaq Agha Shah Niyaz|Cã
+KHI|1701|1702|Awrang II|Cã
+KHI|1702|1712|Musa|Cã
+KHI|1712|1713|Yadigar I|Cã
+KHI|1714|1727|Shir Ghazi|Cã
+KHI|1728|1740|Ilbars II|Cã
+KHI|1740|1742|Tahir|Cã
+KHI|1742|1747|Abu al-Ghazi II Muhammad|Cã
+KHI|1747|1758|Kaip|Cã
+KHI|1758|1763|Timur Ghazi|Cã
+KHI|1763|1790|Muhammad Amin Biy|Inaque (poder de fato)
+KHI|1790|1804|Avaz Inaque|Inaque (poder de fato)
+KHI|1804|1806|Eltuzar|Cã
+KHI|1806|1825|Muhammad Rahim Bahadur I|Cã
+KHI|1825|1842|Allah Quli Bahadur|Cã
+KHI|1842|1846|Muhammad Rahim Quli|Cã
+KHI|1846|1855|Abu al-Ghazi Muhammad Amin Bahadur|Cã
+KHI|1855|1856|Kutlugh Muhammad Murad Bahadur|Cã
+KHI|1856|1864|Sayyid Muhammad|Cã
+KHI|1864-09-10|1910-09|Muhammad Rahim Bahadur II|Cã
+KHI|1910-09|1918-10-01|Isfandiyar Jurji Bahadur|Cã

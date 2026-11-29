@@ -119,3 +119,16 @@ GH|Gana|1960|2026
 ZA|África do Sul|1961|1984
 RS|Sérvia|2006|2026
 ME|Montenegro|2006|2026
+TT|Trinidad e Tobago|1976|2026
+DM|Dominica|1978|2026
+WS|Samoa|1962|2026
+CV|Cabo Verde|1975|2026
+ETP|Etiópia( \(.*\))?|1987|2026
+IQP|Iraque( \(.*\))?|1958|2026
+XK|Kosovo|2008|2026
+ROP|Romênia|1990|2026
+AD|Andorra|1993|2026
+ESR|(República )?Espanhola|1931|1938
+ESR|Espanha( \(.*\))?|1931|1938
+GRP|(República )?Grécia( \(.*\))?|1924|1935
+BBP|Barbados|2021|2026
