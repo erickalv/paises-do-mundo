@@ -53,3 +53,6 @@ DVT|1279|1293|Trần Nhân Tông|Imperador
 JPS|1266|1289|Príncipe Koreyasu|Xogum
 JPS|1289|1308|Príncipe Hisaaki|Xogum
 EN|1272-11-20|1307-07-07|Eduardo I|Rei
+SIC|1282-09-04|1285|Pedro I (III de Aragão)|Rei
+MAI|1276|1286|Jaime II|Rei
+NAV|1274|1305|Joana I|Rainha
