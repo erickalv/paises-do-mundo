@@ -1,47 +1,47 @@
 # STATE|nome da unidade (regex, do início ao fim)|ano0|ano1 — líderes antes de 1875 (quando o Archigos começa)
-OT|Império Otomano|1400|1874
-SE|(Reino da )?Suécia.*|1400|1874
-DK|Dinamarca(-Noruega)?( \(.*\))?|1400|1874
-CAS|Coroa de Castela|1400|1478
-ARA|Coroa de Aragão|1400|1478
+OT|Império Otomano|1380|1874
+SE|(Reino da )?Suécia.*|1380|1874
+DK|Dinamarca(-Noruega)?( \(.*\))?|1380|1874
+CAS|Coroa de Castela|1380|1478
+ARA|Coroa de Aragão|1380|1478
 ES|Espanha( \(.*\))?|1479|1874
-PT|Reino de Portugal|1400|1874
+PT|Reino de Portugal|1380|1874
 PT|Portugal \((União Ibérica|Guerras Liberais|reinado de D\. Miguel)\)|1580|1874
 PT|Reino Unido de Portugal, Brasil e Algarves|1815|1821
-RU|Grão-Principado de Moscou|1400|1546
+RU|Grão-Principado de Moscou|1380|1546
 RU|Czarado da Rússia|1547|1720
 RU|Império Russo|1721|1874
-PL|Reino da Polônia|1400|1568
+PL|Reino da Polônia|1380|1568
 PL|República das Duas Nações|1569|1795
 PL|Coroa da Polônia \(.*\)|1569|1795
-LT|Grão-Ducado da Lituânia( \(.*\))?|1400|1568
-FR|Reino da França|1400|1791
+LT|Grão-Ducado da Lituânia( \(.*\))?|1380|1568
+FR|Reino da França|1380|1791
 FR|Império Francês|1804|1813
 FR|França|1814|1874
-EN|Reino da Inglaterra|1400|1706
+EN|Reino da Inglaterra|1380|1706
 EN|Inglaterra \(disputada; guerra civil entre realistas e parlamentares\)|1642|1645
 EN|Commonwealth da Inglaterra, Escócia e Irlanda|1653|1659
 EN|Reino da Grã-Bretanha|1707|1800
 EN|Reino Unido|1801|1874
 IR|Pérsia|1501|1874
-KR|Reino de Joseon|1400|1874
-VEN|República de Veneza|1400|1796
+KR|Reino de Joseon|1380|1874
+VEN|República de Veneza|1380|1796
 MUG|Império Mogol|1526|1802
 SUR|Império Suri|1540|1554
-MING|Dinastia Ming|1400|1643
+MING|Dinastia Ming|1380|1643
 SMING1|Ming do Sul \(Hongguang\)|1644|1644
 SMING2|Ming do Sul \(Longwu\)|1645|1645
 SMING3|Ming do Sul \(Yongli.*\)|1646|1661
 QING|Jin Posterior|1616|1635
 QING|Império Qing|1636|1874
-HAB|(Monarquia de Habsburgo|Terras dos Habsburgo \(Áustria\))|1400|1803
+HAB|(Monarquia de Habsburgo|Terras dos Habsburgo \(Áustria\))|1380|1803
 HAB|Império Austríaco|1804|1866
 HAB|Áustria-Hungria|1867|1874
 PR|Ducado da Prússia( \(.*\))?|1525|1700
 PR|Brandemburgo-Prússia|1618|1700
 PR|Reino da Prússia( \(.*\))?|1701|1866
-BR|Eleitorado de Brandemburgo|1400|1617
-SC|Reino da Escócia( \(.*\))?|1400|1706
+BR|Eleitorado de Brandemburgo|1380|1617
+SC|Reino da Escócia( \(.*\))?|1380|1706
 FR|República Francesa \(.*\)|1792|1803
 US|Estados Unidos( \(Guerra de 1812\))?|1776|1874
 NL|Holanda e Zelândia \(revolta contra a Espanha\)|1572|1578
@@ -52,18 +52,18 @@ NL|Reino da Holanda|1806|1809
 NL|Principado Soberano dos Países Baixos Unidos|1813|1814
 NL|Reino Unido dos Países Baixos|1815|1829
 NL|Países Baixos|1830|1874
-MMA|Reino de Ava|1400|1526
-MMH|Reino de Hanthawaddy \(Pegu\)|1400|1533
+MMA|Reino de Ava|1380|1526
+MMH|Reino de Hanthawaddy \(Pegu\)|1380|1533
 MM|Reino de Toungoo \((Birmânia|Ava)\)|1541|1751
 MMK|Reino de Konbaung \(Birmânia\)|1752|1756
 MMK|Reino da Birmânia( \(.*\))?|1757|1874
-SAV|(Ducado|Condado) de Saboia( \(.*\))?|1400|1712
+SAV|(Ducado|Condado) de Saboia( \(.*\))?|1380|1712
 SAV|Reino da Sicília \(Casa de Saboia\)|1713|1719
 SAV|Reino da Sardenha|1720|1860
 SAV|Reino da Itália|1861|1874
 TOS|Grão-Ducado da Toscana|1569|1858
 TOS|Reino da Etrúria|1801|1806
-ET|Abissínia( \(.*\))?|1400|1874
+ET|Abissínia( \(.*\))?|1380|1874
 MX|Império Mexicano|1821|1822
 MXE|México \(intervenção francesa; Regência do Império\)|1863|1863
 MXE|Segundo Império Mexicano|1864|1866
@@ -72,22 +72,22 @@ BR|Império do Brasil|1822|1874
 AR|Províncias Unidas do Rio da Prata|1810|1830
 AR|Confederação Argentina( \(.*\))?|1831|1860
 AR|Argentina|1861|1874
-BAY2|Ducados da Baviera \(Munique e Landshut\)|1400|1504
+BAY2|Ducados da Baviera \(Munique e Landshut\)|1380|1504
 BAY|Ducado da Baviera|1505|1622
 BAY|Eleitorado da Baviera|1623|1805
 BAY|Reino da Baviera|1806|1870
-SAX|Eleitorado da Saxônia( \(.*\))?|1400|1805
+SAX|Eleitorado da Saxônia( \(.*\))?|1380|1805
 SAX|Reino da Saxônia|1806|1874
-HU|Reino da Hungria( \(.*\))?|1400|1525
+HU|Reino da Hungria( \(.*\))?|1380|1525
 MA|Sultanato Wattássida \(Marrocos\)|1472|1524
 MA|Sultanato Saadiano \(Marrocos\)|1549|1602
 MA|Marrocos|1668|1874
-CRI|Canato da Crimeia|1400|1782
-MD|Principado da Moldávia( \(.*\))?|1400|1858
-WA|Principado da Valáquia( \(.*\))?|1400|1858
+CRI|Canato da Crimeia|1380|1782
+MD|Principado da Moldávia( \(.*\))?|1380|1858
+WA|Principado da Valáquia( \(.*\))?|1380|1858
 RO|Principados Unidos.*|1859|1865
 RO|Romênia|1856|1874
-JPS|Japão \(.*\)|1400|1867
+JPS|Japão \(.*\)|1380|1867
 TH|Sião|1782|1874
 CL|Chile( \((Pátria Velha|governo patriota)\))?|1810|1874
 PE|Peru( \(.*\))?|1821|1874
@@ -102,7 +102,7 @@ CO|Confederação Granadina|1858|1860
 CO|Estados Unidos da Colômbia|1861|1874
 HI|Reino do Havaí|1795|1874
 TO|Reino de Tonga|1845|1874
-KY|Reino de Kandy|1400|1814
+KY|Reino de Kandy|1380|1814
 EG|Egito \(eialete otomano\)|1805|1866
 EG|Quedivato do Egito|1867|1874
 TN|Beilhique de Túnis|1613|1874
@@ -114,13 +114,13 @@ UY|Uruguai( \(.*\))?|1830|1874
 UY|Estado Oriental do Uruguai|1828|1829
 GR|Grécia|1832|1874
 BE|Bélgica|1831|1874
-BA|Margraviato de Baden|1400|1514
+BA|Margraviato de Baden|1380|1514
 BA|Margraviato de Baden|1771|1802
 BA|Eleitorado de Baden|1803|1805
 BA|Grão-Ducado de Baden|1806|1874
 EN|Reino da Irlanda|1542|1800
-PAPA|Estados Papais( \(papa refugiado em Gaeta\))?|1400|1869
-RK|Reino de Ryukyu|1400|1871
+PAPA|Estados Papais( \(papa refugiado em Gaeta\))?|1380|1869
+RK|Reino de Ryukyu|1380|1871
 BUK|Canato de Bukhara|1501|1784
 WU|Condado de Württemberg|1482|1494
 WU|Ducado de Württemberg|1495|1802
@@ -129,9 +129,9 @@ WU|Reino de Württemberg|1806|1874
 MNE|Príncipe-Bispado de Montenegro|1516|1851
 MNE|Principado de Montenegro|1852|1874
 KH|Camboja \(vassalo do Sião\)|1860|1862
-HOS|Rodes e Dodecaneso \(Cavaleiros Hospitalários\)|1400|1522
+HOS|Rodes e Dodecaneso \(Cavaleiros Hospitalários\)|1380|1522
 HOS|Malta \(Ordem de São João\)|1530|1797
-LOR|Ducado da Lorena|1400|1736
+LOR|Ducado da Lorena|1380|1736
 LOR|Ducado da Lorena e Bar \(Estanislau Leszczyński\)|1737|1765
 ALG|Regência de Argel|1554|1829
 ACE|Sultanato de Aceh|1838|1873
@@ -145,83 +145,84 @@ HD|Grão-Ducado de Hesse|1806|1874
 MS|(Grão-)?Ducado de Mecklemburgo-Schwerin|1621|1874
 MG|Ducado de Mecklemburgo-Güstrow|1621|1694
 MST|(Grão-)?Ducado de Mecklemburgo-Strelitz|1701|1874
-MV|Sultanato das Maldivas|1400|1874
+MV|Sultanato das Maldivas|1380|1874
 YEM|Imamato Zaidita do Iêmen( \(.*\))?|1636|1848
-IME|Reino de Imereti( \(vassalo russo\))?|1400|1809
-MOD|Marquesado de Ferrara(,| e Ducado de) Módena e Reggio \(Este\)|1400|1470
+IME|Reino de Imereti( \(vassalo russo\))?|1380|1809
+MOD|Marquesado de Ferrara(,| e Ducado de) Módena e Reggio \(Este\)|1380|1470
 MOD|Ducado de Ferrara, Módena e Reggio \(Este\)|1471|1597
 MOD|Ducado de Módena|1598|1858
-BRW|Principado de Brunsvique-Wolfenbüttel|1400|1805
+BRW|Principado de Brunsvique-Wolfenbüttel|1380|1805
 DS|Reino das Duas Sicílias|1816|1859
 HAN|Eleitorado de Hanôver( e Principado de Lüneburg)?|1692|1805
 HAN|Reino de Hanôver|1814|1865
-NAV|Reino de Navarra|1400|1511
-INC|Império Inca|1400|1531
+NAV|Reino de Navarra|1380|1511
+INC|Império Inca|1380|1531
 MAR|Confederação Maratha|1740|1816
 ZUL|Reino Zulu|1820|1874
 DUR|Império Durrani|1747|1822
-VIJ|Império de Vijayanagara|1400|1564
-KAZ|Canato de Cazã|1400|1551
-AST|Canato de Astracã|1400|1555
-HAF|Reino Haféssida de Túnis|1400|1533
+VIJ|Império de Vijayanagara|1380|1564
+KAZ|Canato de Cazã|1380|1551
+AST|Canato de Astracã|1380|1555
+HAF|Reino Haféssida de Túnis|1380|1533
 AWA|Reino de Awadh|1818|1855
 AWA|Awadh \(nababos\)|1722|1817
 SIK|Império Sikh|1801|1848
-OLD|Condado de Oldemburgo|1400|1666
+OLD|Condado de Oldemburgo|1380|1666
 OLD|(Grão-)?Ducado de Oldemburgo|1774|1874
 ZAN|Sultanato de Zanzibar|1856|1874
-POM|Ducado da Pomerânia|1400|1626
-GUJ|Sultanato de Guzerate|1400|1572
-MLW|Sultanato de Malwa|1400|1561
+POM|Ducado da Pomerânia|1380|1626
+GUJ|Sultanato de Guzerate|1380|1572
+MLW|Sultanato de Malwa|1380|1561
 FLO|Ducado de Florença|1557|1568
 MER|Reino Merina|1810|1874
-MLK|Sultanato de Malaca|1400|1510
+MLK|Sultanato de Malaca|1380|1510
 TIM|Império Timúrida \(Abu Sa'id\)|1459|1468
-QQ|^Confederação Qara Qoyunlu$|1400|1467
-QQ|^Iraque \(Qara Qoyunlu\)$|1400|1467
+QQ|^Confederação Qara Qoyunlu$|1380|1467
+QQ|^Iraque \(Qara Qoyunlu\)$|1380|1467
 AQ|^Confederação Aq Qoyunlu$|1468|1477
 AQ|^Iraque \(Aq Qoyunlu\)$|1468|1477
-SRB|^Despotado da Sérvia$|1400|1458
-BOS|^Reino da Bósnia$|1400|1462
-MAM|^Sultanato Mameluco$|1400|1495
+SRB|^Despotado da Sérvia$|1380|1458
+BOS|^Reino da Bósnia$|1380|1462
+MAM|^Sultanato Mameluco$|1380|1495
 DEL|^Sultanato de Délhi \(dinastia Lodi\)$|1451|1488
-BAH|^Sultanato Bahmani$|1400|1481
-AYU|^Reino de Ayutthaya \(Sião\)$|1400|1766
-DV|^Đại Việt \(dinastia Lê\)$|1400|1496
-MA|^Sultanato Merínida \(Marrocos\)$|1400|1464
+BAH|^Sultanato Bahmani$|1380|1481
+AYU|^Reino de Ayutthaya \(Sião\)$|1380|1766
+DV|^Đại Việt \(dinastia Lê\)$|1380|1496
+MA|^Sultanato Merínida \(Marrocos\)$|1380|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1414|1450
-BYZ|^Império Bizantino$|1400|1453
-TRE|^Império de Trebizonda$|1400|1461
-KAR|^Beilhique de Karaman.*|1400|1487
-CAN|^Beilhique de Candar.*|1400|1461
-MOR|^Despotado da Moreia$|1400|1460
-GHD|Grande Horda|1400|1465
-UZK|Canato Uzbeque.*|1400|1468
-TEU|^Estado da Ordem Teutônica$|1400|1525
-LXG|^Reino de Lan Xang$|1400|1480
-TIM|^Império Timúrida \(Shah Rukh\)$|1400|1446
+BYZ|^Império Bizantino$|1380|1453
+TRE|^Império de Trebizonda$|1380|1461
+KAR|^Beilhique de Karaman.*|1380|1487
+CAN|^Beilhique de Candar.*|1380|1461
+MOR|^Despotado da Moreia$|1380|1460
+GHD|Grande Horda|1380|1465
+UZK|Canato Uzbeque.*|1380|1468
+TEU|^Estado da Ordem Teutônica$|1380|1525
+LXG|^Reino de Lan Xang$|1380|1480
+TIM|^Império Timúrida \(Shah Rukh\)$|1380|1446
 TIM2|^Pérsia timúrida \(Sultan Muhammad\)$|1447|1450
-NAP|Reino de Nápoles( \(.*\))?|1400|1494
-GEO|^Reino da Geórgia$|1400|1462
-JAU|^Sultanato de Jaunpur.*|1400|1479
+NAP|Reino de Nápoles( \(.*\))?|1380|1494
+GEO|^Reino da Geórgia$|1380|1462
+JAU|^Sultanato de Jaunpur.*|1380|1479
 HAI|^(Império do Haiti.*|Haiti)$|1804|1874
 HAIN|^(Estado|Reino) do Haiti.*$|1806|1820
 HAIS|^República do Haiti$|1806|1820
 KHI|^Canato de Khiva( \(.*\))?$|1511|1918
 SIB|^Canato de Sibir( \(.*\))?$|1468|1598
-BEN|^(Sultanato de )?Bengala( \(.*\))?$|1400|1576
+BEN|^(Sultanato de )?Bengala( \(.*\))?$|1380|1576
 NAW|^Nababado de Bengala( \(.*\))?$|1717|1766
 TAH|^Reino do Taiti( \(.*\))?$|1788|1880
 SAR|^(Raj de )?Sarawak( \(.*\))?$|1841|1945
-ACH|^Principado da Acaia.*|1400|1430
-GHO|^Horda de Ouro$|1400|1434
+ACH|^Principado da Acaia.*|1380|1430
+GHO|^Horda de Ouro$|1380|1434
 ARK|^(Reino de Arracão|Reino de Mrauk-U).*|1429|1459
-HE|Landgraviato de Hesse|1400|1457
-MIL|^Ducado de Milão \((Visconti|Sforza)\)$|1400|1498
-BUR|^Estado Borgonhês.*|1400|1477
-BRE|^Ducado da Bretanha.*|1400|1531
-BOH|^Reino da Boêmia.*|1400|1526
-CYP|^Reino de Chipre.*|1400|1488
+HE|Landgraviato de Hesse|1380|1457
+MIL|^Ducado de Milão \((Visconti|Sforza)\)$|1380|1498
+MIL|^Senhorio de Milão \(Visconti\)$|1380|1394
+BUR|^Estado Borgonhês.*|1380|1477
+BRE|^Ducado da Bretanha.*|1380|1531
+BOH|^Reino da Boêmia.*|1380|1526
+CYP|^Reino de Chipre.*|1380|1488
 KOT|^(Ceilão \(Reino de Kotte.*|Reino de Kotte)$|1412|1466
-HO|^Đại Ngu.*|1400|1406
-TIMR|^Império Timúrida \(Timur\)$|1400|1404
+HO|^Đại Ngu.*|1380|1406
+TIMR|^Império Timúrida \(Timur\)$|1380|1404

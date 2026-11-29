@@ -1,0 +1,35 @@
+OT|1389-06-16|1402-07-20|Bajazeto I|Sultão
+SE|1364-02-15|1389-02-24|Alberto de Mecklemburgo|Rei
+SE|1389-02-24|1396-07-23|Margarida I|Rainha regente
+DK|1387-08-03|1396-07-23|Margarida I|Rainha regente
+ARA|1387-01-05|1396-05-19|João I|Rei
+EN|1377-06-22|1399-09-30|Ricardo II|Rei
+MING|1368-01-23|1398-06-24|Hongwu|Imperador
+SC|1371-02-22|1390-04-19|Roberto II|Rei
+SAV|1383-03-01|1391-11-01|Amadeu VII|Conde
+MOD|1388-10-26|1393-07-30|Alberto V d'Este|Marquês
+MAM|1390-02-01|1399-06-20|Barquq|Sultão
+HAF|1370|1394|Abu al-Abbas Ahmad II|Sultão
+AYU|1388|1395|Ramesuan|Rei
+BYZ|1379-07-01|1391-02-16|João V Paleólogo|Imperador
+TEU|1391-03-12|1393-07-25|Konrad von Wallenrode|Grão-mestre
+MIL|1385-05-06|1395-05-11|Gian Galeazzo Visconti|Senhor
+BRE|1365-04-12|1399-11-01|João IV|Duque
+CYP|1382|1398-09-09|Jaime I|Rei
+JPS|1368-12-30|1395-01-01|Ashikaga Yoshimitsu|Xogum
+BOS|1377-10-26|1391-03-10|Tvrtko I|Rei
+BOS|1391-03-10|1395-09-08|Dabiša|Rei
+BOS|1395-09-08|1398|Jelena Gruba|Rainha
+WA|1386-09-23|1395-05|Mircea I, o Velho|Príncipe (voivoda)
+WA|1395-05|1397-01|Vlad I, o Usurpador|Príncipe (voivoda)
+WA|1397-01|1418-01-31|Mircea I, o Velho|Príncipe (voivoda)
+MD|1375|1391-12|Petru I Mușat|Príncipe (voivoda)
+MD|1391-12|1394-03|Romano I|Príncipe (voivoda)
+MD|1394-03|1399-11-28|Ștefan I|Príncipe (voivoda)
+MD|1399-11-28|1400-06-29|Iuga|Príncipe (voivoda)
+BAH|1378-05-21|1397-04-20|Muhammad Shah II|Sultão bahmani
+BAH|1397-11-24|1422-10-01|Taj ud-Din Firuz Shah|Sultão bahmani
+BOS|1398|1404|Estêvão Ostoja|Rei
+MD|1400-06-29|1432-01-01|Alexandre I, o Bom|Príncipe (voivoda)
+ACH|1396|1402|Pedro de San Superano|Príncipe
+ACH|1402|1404|Maria II Zaccaria|Princesa regente
