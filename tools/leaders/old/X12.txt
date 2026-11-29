@@ -71,3 +71,16 @@ EPI|1384|1385|Maria Angelina|Despina
 EPI|1385|1411|Esaú de' Buondelmonti|Déspota
 EPI|1411|1429|Carlo I Tocco|Déspota
 NOR|1355|1380-05-11|Haakon VI|Rei
+FR|1350-08-22|1364-04-08|João II|Rei
+CAS|1350-03-26|1369-03-23|Pedro I|Rei
+SE|1319|1364-02-15|Magno Eriksson|Rei
+PL|1333-03-02|1370-11-05|Casimiro III|Rei
+OT|1323|1362|Orhan|Bei
+PT|1357-05-28|1367-01-18|Pedro I|Rei
+VEN|1356|1361-07-12|Giovanni Delfino|Doge
+VEN|1361-07-16|1365-07-18|Lorenzo Celsi|Doge
+VEN|1365-07-21|1368-01-13|Marco Corner|Doge
+CYP|1359-11-24|1369-01-17|Pedro I|Rei
+JPS|1358|1367-12-28|Ashikaga Yoshiakira|Xogum
+BAH|1358-02-11|1375-04-21|Mohammed Shah I|Sultão bahmani
+MAM|1363|1377|Al-Ashraf Sha'ban|Sultão
