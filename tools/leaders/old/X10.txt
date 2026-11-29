@@ -1,0 +1,55 @@
+SC|1249|1286|Alexandre III|Rei
+SC|1286|1290|Margarida|Rainha
+CAS|1252|1284|Afonso X|Rei
+CAS|1284|1295|Sancho IV|Rei
+CAS|1295|1312|Fernando IV|Rei
+ARA|1276|1285|Pedro III|Rei
+ARA|1285|1291-06-18|Afonso III|Rei
+SIC|1285|1295|Jaime II|Rei
+SIC|1295|1337|Frederico III|Rei
+NAP|1285|1309|Carlos II|Rei
+PAPA|1281|1285|Martinho IV|Papa
+PAPA|1285|1287|Honório IV|Papa
+PAPA|1288|1292|Nicolau IV|Papa
+PAPA|1294|1303|Bonifácio VIII|Papa
+VEN|1280|1289|Giovanni Dandolo|Doge
+VEN|1289|1311|Pietro Gradenigo|Doge
+DK|1286|1319|Érico VI|Rei
+NOR|1280|1299|Érico II|Rei
+SE|1275|1290|Magno III|Rei
+PL|1295|1296|Przemysł II|Rei
+PLD|1279|1288|Leszek II, o Negro|Grão-duque
+PLD|1289|1290|Henrique IV, o Probo|Grão-duque
+PLD|1290|1291|Przemysł II|Grão-duque
+PLD|1291|1300|Venceslau II|Grão-duque
+PLD|1306-09-01|1320-01-20|Ladislau I|Duque de Cracóvia
+HU|1272|1290|Ladislau IV|Rei
+LT|1285|1291|Butigeidis|Grão-Duque
+LT|1291|1295|Butvydas|Grão-Duque
+TEU|1283|1290|Burchard von Schwanden|Grão-mestre
+TEU|1290|1297|Konrad von Feuchtwangen|Grão-mestre
+BYZ|1261|1282|Miguel VIII Paleólogo|Imperador
+SRBK|1276|1282|Estêvão Dragutin|Rei
+BULG|1280|1292|Jorge Terter I|Imperador
+BULG|1292|1298|Smilets|Imperador
+BULG|1298|1299|Ivan II|Imperador
+BULG|1299|1300|Chaka|Imperador
+BULG|1300|1322|Teodoro Svetoslav|Imperador
+BULG|1322|1323|Jorge Terter II|Imperador
+BULG|1323|1330|Miguel Shishman|Imperador
+GHO|1282|1287|Tuda Mengu|Cã
+GHO|1287|1291|Talabuga|Cã
+YUAN|1271|1294|Kublai|Imperador
+MAM|1279|1290|Qalawun|Sultão
+MAM|1290|1293|Al-Ashraf Khalil|Sultão
+MAM|1293|1294|An-Nasir Muhammad|Sultão
+MAM|1294|1296|Al-Adil Kitbugha|Sultão
+MAM|1296|1299|Lajin|Sultão
+HAF|1284|1295|Abu Hafs Umar I|Sultão
+MA|1258|1286|Abu Yusuf Yaqub|Sultão
+DELM|1266|1286|Ghiyas-ud-din Balban|Sultão
+DELM|1286|1290|Muiz-ud-din Qaiqabad|Sultão
+DVT|1279|1293|Trần Nhân Tông|Imperador
+JPS|1266|1289|Príncipe Koreyasu|Xogum
+JPS|1289|1308|Príncipe Hisaaki|Xogum
+EN|1272-11-20|1307-07-07|Eduardo I|Rei
