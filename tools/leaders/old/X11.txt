@@ -84,3 +84,27 @@ PL|1305|1306|Venceslau III|Rei
 HU|1290|1301|André III|Rei
 HU|1301|1305|Venceslau|Rei
 HU|1305|1307|Oto|Rei
+MIL|1300|1302|Matteo I Visconti|Senhor
+MIL|1311-01-06|1322-06-24|Matteo I Visconti|Senhor
+MIL|1322-06-24|1328-08-06|Galeazzo I Visconti|Senhor
+MIL|1328-08-06|1339-08-16|Azzone Visconti|Senhor
+MILT|1302|1311-01-06|Guido della Torre|Senhor
+PAPA|1303|1304|Bento XI|Papa
+PAPA|1305|1314|Clemente V|Papa
+PAPA|1316|1334|João XXII|Papa
+PAPA|1334|1342|Bento XII|Papa
+PAPA|1342|1352|Clemente VI|Papa
+PAPA|1352|1362|Inocêncio VI|Papa
+PAPA|1362|1370|Urbano V|Papa
+PAPA|1370|1378|Gregório XI|Papa
+SE|1290-12-18|1318|Birger|Rei
+NOR|1299|1319|Haakon V|Rei
+BOH|1278-08-26|1305-06-21|Venceslau II|Rei
+BOH|1305-06-21|1306-08-04|Venceslau III|Rei
+BOH|1306-08-04|1307-07-03|Rodolfo de Habsburgo|Rei
+BOH|1307-07-03|1310-12-03|Henrique da Caríntia|Rei
+BOH|1310-12-03|1346-08-26|João de Luxemburgo|Rei
+NAV|1305|1316|Luís X de França|Rei
+NAV|1316|1322|Filipe V de França|Rei
+NAV|1322|1328|Carlos IV de França|Rei
+NAV|1328|1349-10-06|Joana II|Rainha

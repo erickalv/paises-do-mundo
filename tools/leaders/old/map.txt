@@ -235,3 +235,5 @@ DVT|^Đại Việt \(dinastia Trần\)$|1300|1399
 YUAN|^Dinastia Yuan$|1300|1350
 SRBK|^Reino da Sérvia.*|1300|1345
 MAI|^Reino de Maiorca.*|1300|1343
+MILT|^Senhorio de Milão \(Della Torre\)$|1300|1310
+PAPA|^Estados Papais \(papa em Avinhão\)$|1309|1376
