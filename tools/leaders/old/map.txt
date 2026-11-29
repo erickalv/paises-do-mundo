@@ -197,7 +197,7 @@ CAN|^Beilhique de Candar.*|1200|1461
 MOR|^Despotado da Moreia$|1200|1460
 GHD|Grande Horda|1200|1465
 UZK|Canato Uzbeque.*|1200|1468
-TEU|^Estado da Ordem Teutônica$|1200|1525
+TEU|^Estado da Ordem Teutônica( \(conquista da Prússia\))?$|1200|1525
 LXG|^Reino de Lan Xang$|1200|1480
 TIM|^Império Timúrida \(Shah Rukh\)$|1200|1446
 TIM2|^Pérsia timúrida \(Sultan Muhammad\)$|1447|1450
