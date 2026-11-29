@@ -32,3 +32,8 @@ DVT|1341|1369|Trần Dụ Tông|Imperador
 YUAN|1333|1368|Toghon Temür|Imperador
 SRBK|1322|1331|Estêvão Dečanski|Rei
 SRBK|1331|1346-04-16|Estêvão Dušan|Rei
+MA|1310|1331|Abu Said Uthman II|Sultão
+YUAN|1329|1332|Jayaatu Tugh Temür|Imperador
+YUAN|1332|1332|Rinchinbal|Imperador
+JPS|1308|1333|Príncipe Morikuni|Xogum
+DK|1330|1332-08-02|Cristóvão II|Rei
