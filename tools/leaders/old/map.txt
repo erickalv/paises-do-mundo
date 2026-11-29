@@ -248,3 +248,4 @@ MA|^Marrocos \(merínidas.*|1248|1268
 MONG|^Império Mongol \(Kublai Khan.*|1260|1270
 MONG|^Império Mongol \(Möngke Khan\)$|1251|1259
 LTK|^Reino da Lituânia \(Mindaugas\)$|1251|1263
+MONG|^Império Mongol \((Ögedei|Güyük) Khan\)$|1229|1247
