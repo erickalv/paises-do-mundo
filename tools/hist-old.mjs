@@ -83752,7 +83752,7 @@ export const EVENTS = {
     ...perYear(1092, 1093, { r: { "Valencia": "Taifa de Valência (Ibn Jahhaf)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // golpe de out/1092
     ...perYear(1086, 1091, { r: { "Valencia": "Taifa de Valência (al-Qadir, vassalo de Castela)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
     ...perYear(1076, 1085, { r: { "Valencia": "Taifa de Valência" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
-    ...perYear(1091, 1144, { m: ["Império Almorávida", "blank", ["Morocco", "ES Granada"]], r: { "Morocco": "Império Almorávida", "ES Granada": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // Granada e Málaga em 1090; Sevilha e Almería em 1091
+    ...perYear(1090, 1144, { m: ["Império Almorávida", "blank", ["Morocco", "ES Granada"]], r: { "Morocco": "Império Almorávida", "ES Granada": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // Granada e Málaga em 1090; Sevilha e Almería em 1091
     ...perYear(1000, 1089, { r: { "ES Granada": "Taifa de Granada" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/
     // revisão 1080–1089
     ...perYear(1072, 1125, { r: { "Spain": "Reino de Leão e Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Afonso VI rei de Castela em 1072; Toledo tomada em mai/1085
@@ -83777,7 +83777,7 @@ export const EVENTS = {
     ...perYear(1000, 1114, { r: { "Duchy of Modena": "Ferrara, Módena e Reggio (terras dos Canossa)" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/
     ...perYear(1115, 1239, { r: { "Duchy of Modena": "Comunas de Ferrara, Módena e Reggio" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/
     ...perYear(1000, 1139, { r: { "Tyrol": "Tirol (terras do Sacro Império)" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/
-    ...perYear(1000, 1106, { r: { "Gorizia": "Gorízia (terras do Sacro Império)" }, f: { "Gorizia": "blank" }, o: { "Gorizia": null } }), /*fixo*/
+    ...perYear(1000, 1116, { r: { "Gorizia": "Gorízia (terras do Sacro Império)" }, f: { "Gorizia": "blank" }, o: { "Gorizia": null } }), /*fixo*/
     ...perYear(1000, 1091, { r: { "Kingdom of Württemberg": "Württemberg (Suábia)" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/
     ...perYear(1000, 1111, { r: { "Grand Duchy of Baden": "Baden (Suábia)" }, f: { "Grand Duchy of Baden": "blank" }, o: { "Grand Duchy of Baden": null } }), /*fixo*/
     ...perYear(1000, 1179, { r: { "Waldeck": "Waldeck (terras do Sacro Império)" }, f: { "Waldeck": "blank" }, o: { "Waldeck": null } }), /*fixo*/
@@ -83791,9 +83791,9 @@ export const EVENTS = {
     ...perYear(1000, 1156, { r: { "Germany": "Terras dos eslavos polábios" }, f: { "Germany": "blank" }, o: { "Germany": null } }), /*fixo*/ // Alberto, o Urso, margrave de Brandemburgo em 1157
     ...perYear(1000, 1234, { r: { "Kingdom of Hanover": "Brunsvique e Lüneburg (terras saxãs)" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // ducado criado em 1235
     ...perYear(1000, 1166, { m: ["Obotritas (eslavos polábios)", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], r: { "Mecklenburg-Schwerin": "Obotritas (eslavos polábios)", "Mecklenburg-Strelitz": "Obotritas (eslavos polábios)" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // Pribislau senhor de Mecklemburgo em 1167
-    ...perYear(1167, 1347, { m: ["Senhorio de Mecklemburgo", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], r: { "Mecklenburg-Schwerin": "Senhorio de Mecklemburgo", "Mecklenburg-Strelitz": "Senhorio de Mecklemburgo" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // ducado em 1348
+    ...perYear(1167, 1346, { m: ["Senhorio de Mecklemburgo", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], r: { "Mecklenburg-Schwerin": "Senhorio de Mecklemburgo", "Mecklenburg-Strelitz": "Senhorio de Mecklemburgo" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // ducado em 1348
     ...perYear(1000, 1120, { m: ["Pomerânia (pomeranos eslavos)", "blank", ["SwPom", "SwPom South"]], r: { "SwPom": "Pomerânia (pomeranos eslavos)", "SwPom South": "Pomerânia (pomeranos eslavos)" }, o: { "SwPom": null } }), /*fixo*/ // Vartislau I
-    ...perYear(1000, 1154, { r: { "Royal Prussia": "Pomerélia" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/
+    ...perYear(1000, 1179, { r: { "Royal Prussia": "Pomerélia" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/
     ...perYear(1000, 1130, { m: ["Hesse (condados do Sacro Império)", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], r: { "Electorate of Hesse": "Hesse (condados do Sacro Império)", "Grand Duchy of Hesse": "Hesse (condados do Sacro Império)" }, o: { "Electorate of Hesse": null } }), /*fixo*/ // landgraves ludovíngios desde 1131
     ...perYear(1000, 1135, { r: { "RU Novgorod": "Principado de Novgorod (Rus de Kiev)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // república desde 1136
     ...perYear(1000, 1156, { r: { "Russian Empire": "Rostov-Suzdal (Rus de Kiev)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // André Bogoliubski em Vladimir em 1157
@@ -83808,8 +83808,8 @@ export const EVENTS = {
     ...perYear(1000, 1039, { r: { "Herat": "Herat (Império Gaznévida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // seljúcidas em Dandanaqan, 1040
     ...perYear(1000, 1088, { m: ["Canato Caracânida", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Canato Caracânida", "Kokand": "Canato Caracânida", "Khujand": "Canato Caracânida" }, o: { "Bukhara": null } }), /*fixo*/ // Maliquexá toma Samarcanda em 1089
     ...perYear(1000, 1042, { r: { "Khiva": "Corásmia" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
-    ...perYear(1000, 1076, { r: { "Bahrain": "Bahrein (Qarmatas)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // uyunidas desde 1077
-    ...perYear(1000, 1076, { r: { "Hasa": "Al-Hasa e Qatif (Qarmatas)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
+    ...perYear(1000, 1077, { r: { "Bahrain": "Bahrein (Qarmatas)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // uyunidas desde 1077
+    ...perYear(1000, 1077, { r: { "Hasa": "Al-Hasa e Qatif (Qarmatas)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
     ...perYear(1000, 1153, { r: { "Oman": "Omã (governantes locais)" }, f: { "Oman": "blank" }, o: { "Oman": null } }), /*fixo*/
     ...perYear(1000, 1226, { r: { "CN Kokonor": "Kokonor (tribos tibetanas)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/
     ...perYear(1000, 1204, { r: { "Bengal Subah": "Bengala (reinos locais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Bakhtiyar Khalji
@@ -83836,7 +83836,7 @@ export const EVENTS = {
     ...perYear(1000, 1058, { r: { "Two Sicilies": "Sul da Itália (bizantinos e lombardos) e Sicília muçulmana" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Roberto Guiscardo duque em 1059
     ...perYear(1059, 1090, { r: { "Two Sicilies": "Ducado da Apúlia e Calábria (normandos) e Sicília em conquista" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Messina 1061, Palermo 1072, Noto 1091
     ...perYear(1091, 1126, { r: { "Two Sicilies": "Ducado da Apúlia e Calábria e Condado da Sicília (normandos)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
-    ...perYear(1024, 1075, { m: ["Síria (domínio fatímida; Mirdássidas em Alepo)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (domínio fatímida; Mirdássidas em Alepo)", "Lebanon": "Síria (domínio fatímida; Mirdássidas em Alepo)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Atsiz toma Damasco em 1076
+    ...perYear(1025, 1075, { m: ["Síria (domínio fatímida; Mirdássidas em Alepo)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (domínio fatímida; Mirdássidas em Alepo)", "Lebanon": "Síria (domínio fatímida; Mirdássidas em Alepo)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Atsiz toma Damasco em 1076
     ...perYear(1076, 1103, { m: ["Síria (seljúcidas e emires locais)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (seljúcidas e emires locais)", "Lebanon": "Síria (seljúcidas e emires locais)" }, o: { "Egyptian Syria": null } }), /*fixo*/
     // revisão 1050–1059
     ...perYear(1000, 1018, { r: { "ID Java": "Java (reinos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
@@ -83863,16 +83863,18 @@ export const EVENTS = {
     ...perYear(1000, 1034, { r: { "ES Aragon": "Condado de Aragão (Reino de Pamplona)" }, f: { "ES Aragon": "blank" }, o: { "ES Aragon": null } }), /*fixo*/ // Ramiro I rei de Aragão em 1035
     ...perYear(1031, 1038, { r: { "Congress Poland": "Polônia (crise dinástica e revolta pagã)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Casimiro I restaurado em 1039
     // revisão 1020–1029
-    ...perYear(1000, 1020, { r: { "British Raj": "Norte da Índia (Hindu Shahis no Punjab; Pratiharas, Chahamanas e outros reinos)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // Mahmud de Gazni toma Lahore em 1021
+    ...perYear(1000, 1025, { r: { "British Raj": "Norte da Índia (Hindu Shahis no Punjab; Pratiharas, Chahamanas e outros reinos)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // fim dos Hindu Shahis em 1026
     ...perYear(1000, 1025, { r: { "Sind": "Sind (emirados locais)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/
     // revisão 1010–1019
     ...perYear(1000, 1069, { r: { "Ceylon": "Ceilão (domínio Chola no norte; Ruhuna ao sul)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Vijayabahu I expulsa os Cholas em 1070
     ...perYear(1000, 1016, { r: { "Khiva": "Corásmia (Mamúnidas)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // conquista gaznévida em 1017
-    ...perYear(1017, 1033, { r: { "Khiva": "Corásmia (gaznévida)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
+    ...perYear(1017, 1040, { r: { "Khiva": "Corásmia (gaznévida)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
     // revisão 1000–1009
-    ...perYear(1000, 1007, { m: ["Reinos de Abecásia e Kartli (Bagrat III)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reinos de Abecásia e Kartli (Bagrat III)", "Imereti": "Reinos de Abecásia e Kartli (Bagrat III)", "Mingrelia": "Reinos de Abecásia e Kartli (Bagrat III)", "Guria": "Reinos de Abecásia e Kartli (Bagrat III)", "Abkhazia": "Reinos de Abecásia e Kartli (Bagrat III)", "Adjara": "Reinos de Abecásia e Kartli (Bagrat III)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Bagrat III rei da Geórgia unida em 1008
+    ...perYear(1000, 1007, { m: ["Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Imereti": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Mingrelia": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Guria": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Abkhazia": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Adjara": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Bagrat III rei da Geórgia unida em 1008
     ...perYear(1000, 1015, { r: { "ID Java": "Java (Reino de Medang)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
     // revisão geral (nov/2026)
+    ...perYear(1006, 1018, { r: { "ID Java": "Java (reinos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // capital de Medang destruída em 1006 (Wurawari); Airlangga em 1019
+    ...perYear(1024, 1035, { r: { "Chernihiv": "Principado de Chernigov (Mstislav)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // Listven, 1024; Mstislav morre em 1036
     ...perYear(1793, 1794, { r: { "Saint Martin": "São Martinho (ocupação holandesa)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "República das Sete Províncias Unidas" } }), /*fixo*/ // holandeses controlam a ilha inteira de mai/1793 a abr/1795
     ...perYear(1801, 1801, { r: { "Saint Martin": "São Martinho (ocupação britânica)" }, f: { "Saint Martin": "x:gb" }, o: { "Saint Martin": null } }), /*fixo*/ // 24/mar/1801 a 27/nov/1802
     ...perYear(1802, 1802, { r: { "Saint Martin": "São Martinho (República Batava)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "República Batava" } }), /*fixo*/ // ocupação holandesa até 1803
