@@ -42799,6 +42799,7 @@ export const EVENTS = {
     ...perYear(1400, 1525, { r: { "ID Borneo": "Bornéu (reinos locais)" } }), /*fixo*/
     ...perYear(1400, 1499, { f: { "Brunei": "blank" } }), /*fixo*/ // sem fonte para bandeira tão antiga
     ...perYear(1400, 1525, { r: { "Austria Hungary": "Terras dos Habsburgo (Áustria)" } }), /*fixo*/ // "Monarquia de Habsburgo" só após 1526
+    ...perYear(1400, 1408, { r: { "Liguria": "República de Gênova (senhorio do rei da França)" } }), /*fixo*/ // Carlos VI "difensor del comune" 1396; revolta de 1409
   ],
   1914: [
     ...ISLES[1914],
