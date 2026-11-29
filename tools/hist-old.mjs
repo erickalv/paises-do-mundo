@@ -27,7 +27,7 @@ const inPoly = (pt, poly) => inRing(pt, poly[0]) && !poly.slice(1).some((h) => i
 
 const NORTH1866 = ["Anhalt", "Duchy of Brunswick", "Duchy of Holstein", "Duchy of Nassau", "Duchy of Schleswig", "Electorate of Hesse", "Free City of Bremen", "Free City of Hamburg", "Free City of Lübeck", "Grand Duchy of Oldenburg", "Kingdom of Hanover", "Kingdom of Saxony", "Lippe", "Mecklenburg-Schwerin", "Mecklenburg-Strelitz", "Schaumburg-Lippe", "Thuringian states", "Waldeck"];
 export const SNAPS = [
-  [1900, 1040, 1912], [1914, 1913, 1919],
+  [1900, 1030, 1912], [1914, 1913, 1919],
   [1920, 1920, 1929], [1930, 1930, 1937], [1938, 1938, 1944], [1945, 1945, 1945],
 ];
 
@@ -655,7 +655,7 @@ export const EVENTS = {
     // revisão 1841–1845 (situação em 31/dez)
     ...yearly(1821, 1844, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]), // Flórida transferida pelo Tratado Adams–Onís (em vigor em 22/fev/1821)
     ...yearly(1803, 1820, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]),
-    ...yearly(1040, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
+    ...yearly(1030, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
     ...yearly(1845, 1845, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas"]), // Texas anexado em 29/dez/1845
     ...yearly(1846, 1847, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas", "Oregon"]), // Tratado do Oregon, 15/jun/1846
     { y: 1836, y1: 1844, r: { "Texas": "República do Texas" }, f: { "Texas": "h:texas" }, o: { "Texas": null } }, // Lone Star Flag de 1839
@@ -78383,8 +78383,1018 @@ export const EVENTS = {
     ...perYear(1040, 1040, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(1040, 1040, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(1040, 1040, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1039 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1039, 1039, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1039, 1039, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1039, 1039, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1039, 1039, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1039, 1039, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1039, 1039, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1039, 1039, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1039, 1039, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1039, 1039, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1039, 1039, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1039, 1039, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1039, 1039, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1039, 1039, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1039, 1039, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1039, 1039, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1039, 1039, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1039, 1039, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1039, 1039, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1039, 1039, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1039, 1039, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1039, 1039, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1039, 1039, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1039, 1039, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1039, 1039, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1039, 1039, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1039, 1039, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1039, 1039, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1039, 1039, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1039, 1039, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1039, 1039, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1039, 1039, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1039, 1039, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1039, 1039, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1039, 1039, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1039, 1039, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1039, 1039, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1039, 1039, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1039, 1039, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1039, 1039, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1039, 1039, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1039, 1039, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1039, 1039, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1039, 1039, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1039, 1039, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1039, 1039, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1039, 1039, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1039, 1039, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1039, 1039, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1039, 1039, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1039, 1039, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1039, 1039, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1038 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1038, 1038, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1038, 1038, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1038, 1038, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1038, 1038, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1038, 1038, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1038, 1038, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1038, 1038, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1038, 1038, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1038, 1038, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1038, 1038, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1038, 1038, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1038, 1038, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1038, 1038, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1038, 1038, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1038, 1038, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1038, 1038, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1038, 1038, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1038, 1038, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1038, 1038, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1038, 1038, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1038, 1038, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1038, 1038, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1038, 1038, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1038, 1038, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1038, 1038, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1038, 1038, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1038, 1038, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1038, 1038, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1038, 1038, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1038, 1038, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1038, 1038, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1038, 1038, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1038, 1038, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1038, 1038, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1038, 1038, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1038, 1038, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1038, 1038, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1038, 1038, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1038, 1038, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1038, 1038, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1038, 1038, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1038, 1038, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1038, 1038, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1038, 1038, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1038, 1038, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1038, 1038, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1038, 1038, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1038, 1038, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1038, 1038, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1038, 1038, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1038, 1038, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1037 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1037, 1037, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1037, 1037, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1037, 1037, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1037, 1037, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1037, 1037, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1037, 1037, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1037, 1037, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1037, 1037, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1037, 1037, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1037, 1037, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1037, 1037, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1037, 1037, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1037, 1037, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1037, 1037, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1037, 1037, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1037, 1037, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1037, 1037, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1037, 1037, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1037, 1037, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1037, 1037, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1037, 1037, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1037, 1037, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1037, 1037, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1037, 1037, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1037, 1037, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1037, 1037, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1037, 1037, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1037, 1037, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1037, 1037, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1037, 1037, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1037, 1037, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1037, 1037, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1037, 1037, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1037, 1037, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1037, 1037, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1037, 1037, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1037, 1037, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1037, 1037, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1037, 1037, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1037, 1037, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1037, 1037, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1037, 1037, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1037, 1037, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1037, 1037, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1037, 1037, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1037, 1037, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1037, 1037, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1037, 1037, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1037, 1037, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1037, 1037, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1037, 1037, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1036 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1036, 1036, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1036, 1036, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1036, 1036, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1036, 1036, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1036, 1036, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1036, 1036, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1036, 1036, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1036, 1036, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1036, 1036, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1036, 1036, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1036, 1036, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1036, 1036, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1036, 1036, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1036, 1036, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1036, 1036, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1036, 1036, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1036, 1036, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1036, 1036, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1036, 1036, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1036, 1036, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1036, 1036, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1036, 1036, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1036, 1036, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1036, 1036, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1036, 1036, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1036, 1036, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1036, 1036, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1036, 1036, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1036, 1036, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1036, 1036, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1036, 1036, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1036, 1036, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1036, 1036, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1036, 1036, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1036, 1036, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1036, 1036, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1036, 1036, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1036, 1036, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1036, 1036, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1036, 1036, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1036, 1036, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1036, 1036, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1036, 1036, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1036, 1036, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1036, 1036, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1036, 1036, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1036, 1036, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1036, 1036, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1036, 1036, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1036, 1036, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1036, 1036, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1035 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1035, 1035, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1035, 1035, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1035, 1035, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1035, 1035, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1035, 1035, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1035, 1035, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1035, 1035, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1035, 1035, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1035, 1035, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1035, 1035, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1035, 1035, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1035, 1035, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1035, 1035, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1035, 1035, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1035, 1035, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1035, 1035, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1035, 1035, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1035, 1035, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1035, 1035, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1035, 1035, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1035, 1035, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1035, 1035, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1035, 1035, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1035, 1035, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1035, 1035, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1035, 1035, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1035, 1035, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1035, 1035, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1035, 1035, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1035, 1035, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1035, 1035, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1035, 1035, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1035, 1035, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1035, 1035, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1035, 1035, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1035, 1035, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1035, 1035, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1035, 1035, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1035, 1035, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1035, 1035, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1035, 1035, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1035, 1035, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1035, 1035, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1035, 1035, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1035, 1035, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1035, 1035, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1035, 1035, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1035, 1035, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1035, 1035, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1035, 1035, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1035, 1035, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1034 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1034, 1034, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1034, 1034, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1034, 1034, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1034, 1034, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1034, 1034, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1034, 1034, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1034, 1034, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1034, 1034, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1034, 1034, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1034, 1034, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1034, 1034, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1034, 1034, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1034, 1034, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1034, 1034, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1034, 1034, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1034, 1034, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1034, 1034, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1034, 1034, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1034, 1034, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1034, 1034, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1034, 1034, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1034, 1034, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1034, 1034, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1034, 1034, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1034, 1034, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1034, 1034, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1034, 1034, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1034, 1034, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1034, 1034, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1034, 1034, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1034, 1034, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1034, 1034, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1034, 1034, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1034, 1034, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1034, 1034, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1034, 1034, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1034, 1034, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1034, 1034, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1034, 1034, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1034, 1034, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1034, 1034, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1034, 1034, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1034, 1034, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1034, 1034, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1034, 1034, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1034, 1034, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1034, 1034, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1034, 1034, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1034, 1034, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1034, 1034, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1034, 1034, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1033 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1033, 1033, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1033, 1033, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1033, 1033, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1033, 1033, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1033, 1033, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1033, 1033, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1033, 1033, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1033, 1033, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1033, 1033, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1033, 1033, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1033, 1033, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1033, 1033, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1033, 1033, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1033, 1033, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1033, 1033, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1033, 1033, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1033, 1033, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1033, 1033, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1033, 1033, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1033, 1033, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1033, 1033, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1033, 1033, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1033, 1033, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1033, 1033, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1033, 1033, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1033, 1033, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1033, 1033, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1033, 1033, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1033, 1033, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1033, 1033, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1033, 1033, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1033, 1033, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1033, 1033, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1033, 1033, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1033, 1033, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1033, 1033, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1033, 1033, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1033, 1033, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1033, 1033, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1033, 1033, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1033, 1033, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1033, 1033, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1033, 1033, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1033, 1033, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1033, 1033, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1033, 1033, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1033, 1033, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1033, 1033, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1033, 1033, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1033, 1033, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1033, 1033, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1032 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1032, 1032, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1032, 1032, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1032, 1032, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1032, 1032, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1032, 1032, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1032, 1032, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1032, 1032, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1032, 1032, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1032, 1032, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1032, 1032, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1032, 1032, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1032, 1032, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1032, 1032, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1032, 1032, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1032, 1032, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1032, 1032, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1032, 1032, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1032, 1032, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1032, 1032, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1032, 1032, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1032, 1032, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1032, 1032, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1032, 1032, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1032, 1032, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1032, 1032, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1032, 1032, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1032, 1032, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1032, 1032, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1032, 1032, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1032, 1032, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1032, 1032, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1032, 1032, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1032, 1032, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1032, 1032, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1032, 1032, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1032, 1032, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1032, 1032, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1032, 1032, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1032, 1032, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1032, 1032, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1032, 1032, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1032, 1032, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1032, 1032, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1032, 1032, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1032, 1032, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1032, 1032, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1032, 1032, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1032, 1032, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1032, 1032, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1032, 1032, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1032, 1032, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1031 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1031, 1031, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1031, 1031, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1031, 1031, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1031, 1031, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1031, 1031, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1031, 1031, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1031, 1031, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1031, 1031, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1031, 1031, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1031, 1031, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1031, 1031, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1031, 1031, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1031, 1031, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1031, 1031, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1031, 1031, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1031, 1031, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1031, 1031, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1031, 1031, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1031, 1031, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1031, 1031, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1031, 1031, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1031, 1031, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1031, 1031, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1031, 1031, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1031, 1031, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1031, 1031, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1031, 1031, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1031, 1031, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1031, 1031, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1031, 1031, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1031, 1031, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1031, 1031, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1031, 1031, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1031, 1031, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1031, 1031, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1031, 1031, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1031, 1031, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1031, 1031, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1031, 1031, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1031, 1031, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1031, 1031, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1031, 1031, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1031, 1031, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1031, 1031, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1031, 1031, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1031, 1031, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1031, 1031, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1031, 1031, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1031, 1031, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1031, 1031, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1031, 1031, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 1030 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(1030, 1030, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1030, 1030, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1030, 1030, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(1030, 1030, { m: ["Reino da Polônia", "blank", ["Congress Poland", "West Galicia", "Kraków", "Posen", "Galicia 1772"]], o: { "Congress Poland": null } }), ...perYear(1030, 1030, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1030, 1030, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1030, 1030, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1030, 1030, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1030, 1030, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1030, 1030, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1030, 1030, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1030, 1030, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1030, 1030, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1030, 1030, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(1030, 1030, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(1030, 1030, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1030, 1030, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1030, 1030, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1030, 1030, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1030, 1030, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(1030, 1030, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(1030, 1030, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1030, 1030, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1030, 1030, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1030, 1030, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(1030, 1030, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1030, 1030, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(1030, 1030, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(1030, 1030, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(1030, 1030, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(1030, 1030, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(1030, 1030, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1030, 1030, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1030, 1030, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1030, 1030, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1030, 1030, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1030, 1030, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1030, 1030, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1030, 1030, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1030, 1030, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1030, 1030, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1030, 1030, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1030, 1030, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1030, 1030, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1030, 1030, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1030, 1030, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1030, 1030, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1030, 1030, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1030, 1030, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1030, 1030, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1030, 1030, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
     // Qing: sem bandeira oficial antes de 1862; a triangular (1862) não é descrita em detalhe; retangular promulgada em 1888 (um evento por ano para vencer as fusões)
-    ...Array.from({ length: 848 }, (_, i) => ({ y: 1040 + i, y1: 1040 + i, f: { "Manchu Empire": "blank" } })),
+    ...Array.from({ length: 858 }, (_, i) => ({ y: 1030 + i, y1: 1030 + i, f: { "Manchu Empire": "blank" } })),
     // correções de anacronismos (aplicadas por último; fontes: Wikipedia)
     ...perYear(1503, 1504, { m: [null, null, ["Bukhara", "Kokand", "Khujand"]] }), /*fixo*/ // Xaibani Khan vence os cãs mogóis em Akhsi (1503)
     ...perYear(1000, 1502, { m: ["Fergana (disputada entre Babur, Tambal e os cãs mogóis)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
@@ -79637,7 +80647,7 @@ export const EVENTS = {
     ...perYear(1194, 1194, { r: { "Persia": "Pérsia (Iraque Persa sob a Corásmia; atabegados locais no sul)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Iraque Persa corásmio em jun/1194
     ...perYear(1000, 1197, { r: { "Bohemia": "Ducado da Boêmia" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // reino desde 1198 (Otacar I)
     // revisão 1180–1189
-    ...perYear(1000, 1184, { m: ["Império Bizantino", "blank", ["Constantinople", "Bulgaria", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Bulgaria": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // revolta de Asen e Pedro em 26/out/1185; Isaac Comneno em Chipre em 1185
+    ...perYear(1019, 1184, { m: ["Império Bizantino", "blank", ["Constantinople", "Bulgaria", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Bulgaria": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // revolta de Asen e Pedro em 26/out/1185; Isaac Comneno em Chipre em 1185
     ...perYear(1185, 1186, { r: { "Bulgaria": "Bulgária (revolta de Asen e Pedro)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // trégua de 1187
     ...perYear(1000, 1184, { r: { "Imperial Japan": "Japão (corte de Heian; Guerra Genpei desde 1180)" }, f: { "Imperial Japan": "blank" }, o: { "Imperial Japan": null } }), /*fixo*/ // Dan-no-ura em 1185; xogunato Kamakura
     ...perYear(1000, 1185, { r: { "British Raj": "Norte da Índia (gaznévidas no Punjab; Chahamanas e outros reinos rajputes)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // Lahore gúrida em 1186
@@ -79813,6 +80823,14 @@ export const EVENTS = {
     ...perYear(1035, 1036, { r: { "Spain": "Reinos de Leão e de Castela e taifas muçulmanas" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando I rei de Castela em 1035, de Leão em 1037
     ...perYear(1000, 1009, { r: { "Valencia": "Valência (Califado de Córdoba)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // taifa desde c. 1010
     ...perYear(1000, 1012, { r: { "ES Granada": "Granada (Califado de Córdoba)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // taifa zírida desde 1013
+    // revisão 1030–1039
+    ...perYear(1000, 1053, { r: { "Right-bank Ukraine": "Grão-Principado de Kiev (Rus de Kiev)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/ // Iaroslau, o Sábio, morre em 1054
+    ...perYear(1000, 1018, { m: ["Império Bizantino", "blank", ["Constantinople", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/
+    ...perYear(1000, 1018, { r: { "Bulgaria": "Bulgária (disputada entre Bizâncio e o Império Búlgaro)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // Basílio II completa a conquista em 1018
+    ...perYear(1000, 1018, { m: ["Império Búlgaro de Samuel e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Império Búlgaro de Samuel e principados sérvios", "Kosovo and Macedonia": "Império Búlgaro de Samuel e principados sérvios", "Ottoman Sandzak": "Império Búlgaro de Samuel e principados sérvios", "Serbia 1878 gains": "Império Búlgaro de Samuel e principados sérvios", "Montenegro": "Império Búlgaro de Samuel e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/ // Ohrid tomada em 1018
+    ...perYear(1019, 1090, { m: ["Macedônia bizantina e principados sérvios (Dóclea e Raška)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Macedônia bizantina e principados sérvios (Dóclea e Raška)", "Kosovo and Macedonia": "Macedônia bizantina e principados sérvios (Dóclea e Raška)", "Ottoman Sandzak": "Macedônia bizantina e principados sérvios (Dóclea e Raška)", "Serbia 1878 gains": "Macedônia bizantina e principados sérvios (Dóclea e Raška)", "Montenegro": "Macedônia bizantina e principados sérvios (Dóclea e Raška)" }, o: { "Serbia": null } }), /*fixo*/ // Vukan grão-príncipe de Raška c. 1091
+    ...perYear(1000, 1034, { r: { "ES Aragon": "Condado de Aragão (Reino de Pamplona)" }, f: { "ES Aragon": "blank" }, o: { "ES Aragon": null } }), /*fixo*/ // Ramiro I rei de Aragão em 1035
+    ...perYear(1031, 1038, { r: { "Congress Poland": "Polônia (crise dinástica e revolta pagã)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Casimiro I restaurado em 1039
   ],
   1914: [
     ...ISLES[1914],
