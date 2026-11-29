@@ -249,3 +249,4 @@ MONG|^Império Mongol \(Kublai Khan.*|1260|1270
 MONG|^Império Mongol \(Möngke Khan\)$|1251|1259
 LTK|^Reino da Lituânia \(Mindaugas\)$|1251|1263
 MONG|^Império Mongol \((Ögedei|Güyük) Khan\)$|1229|1247
+MONG|^Império Mongol \(Gengis Khan\)$|1206|1226
