@@ -256,7 +256,7 @@ export function powerName(p, y) {
     case "DE": return y < 1919 ? "Império Alemão" : "Alemanha"; case "IT": return "Itália"; case "DK": return "Dinamarca";
     case "RU": return y < 1721 ? "Czarado da Rússia" : "Império Russo"; case "SU": return "União Soviética"; case "JP": return "Japão"; case "US": return "Estados Unidos";
     case "TR": return y < 1923 ? "Império Otomano" : "Turquia"; case "AT": return y < 1867 ? "Áustria (Habsburgo)" : y < 1919 ? "Áustria-Hungria" : "Áustria";
-    case "ZA": return "África do Sul"; case "AU": return "Austrália"; case "NZ": return "Nova Zelândia"; case "CN": return "China"; case "PR": return "Prússia"; case "ID": return "Indonésia";
+    case "ZA": return y < 1961 ? "União Sul-Africana" : "África do Sul"; case "AU": return "Austrália"; case "NZ": return "Nova Zelândia"; case "CN": return "China"; case "PR": return "Prússia"; case "ID": return "Indonésia";
   }
   return null;
 }

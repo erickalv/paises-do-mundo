@@ -936,7 +936,8 @@ export const EVENTS = {
     { y: 1839, y1: 1840, r: { "Afghanistan": "Afeganistão (Primeira Guerra Anglo-Afegã)" }, o: { "Afghanistan": null } }, // Cabul ocupada em ago/1839
     { y: 1651, y1: 1840, /*fixo*/ m: ["Império Qing", "blank", ["Manchu Empire", "Hong Kong"]] },
     { y: 1000, y1: 1840, m: ["Brunei", "h:bn_y", ["Brunei", "Sarawak"]] }, // Sarawak a James Brooke em 24/set/1841
-    { y: 1834, y1: 1840, r: { "Cambodia": "Camboja (província vietnamita de Trấn Tây)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": "Đại Nam" } }, // 1835; retirada vietnamita em 1841
+    { y: 1834, y1: 1838, r: { "Cambodia": "Camboja (província vietnamita de Trấn Tây)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": "Vietnã (dinastia Nguyễn)" } }, // nome Đại Nam desde 1839
+    { y: 1839, y1: 1840, r: { "Cambodia": "Camboja (província vietnamita de Trấn Tây)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": "Đại Nam" } }, // 1835; retirada vietnamita em 1841
     { y: 1832, y1: 1839, m: ["Egito (eialete otomano)", "h:eg_khed", ["Egypt", "Egyptian Syria", "Lebanon", "Hejaz", "Crete"]] }, // Acre tomada em mai/1832
     { y: 1830, y1: 1831, m: ["Egito (eialete otomano)", "h:eg_khed", ["Egypt", "Hejaz", "Crete"]] },
     { y: 1813, y1: 1829, m: ["Egito (eialete otomano)", "h:eg_khed", ["Egypt", "Hejaz"]] }, // Medina retomada no fim de 1812; Meca em jan/1813 // guerra com o sultão desde 10/out/1831 // Muhammad Ali aceita a retirada em 27/nov/1840
@@ -985,7 +986,7 @@ export const EVENTS = {
     { y: 1852, y1: 1852, r: { "Pegu": "Pegu (ocupação britânica)" }, f: { "Pegu": "x:gb" }, o: { "Pegu": null } }, // tomada em 3/jun/1852
     { y: 1722, y1: 1855, r: { "Oudh": "Reino de Awadh" }, f: { "Oudh": "blank" }, o: { "Oudh": null } },
     // bandeiras e situações fixas do mapa de 1900 corrigidas para 1816–1899 (fontes: Wikipedia)
-    ...perYear(1813, 1829, { f: { "France": "h:fr_bourbon", "Martinique": "h:fr_bourbon", "Guadeloupe": "h:fr_bourbon", "French India": "h:fr_bourbon", "Senegal FR": "h:fr_bourbon", "Reunion": "h:fr_bourbon", "Saint Martin": "h:fr_bourbon", "Saint Pierre and Miquelon": "h:fr_bourbon", "French Guiana": "h:fr_bourbon" } }), // bandeira branca da Restauração até jul/1830
+    ...perYear(1814, 1829, { f: { "France": "h:fr_bourbon", "Martinique": "h:fr_bourbon", "Guadeloupe": "h:fr_bourbon", "French India": "h:fr_bourbon", "Senegal FR": "h:fr_bourbon", "Reunion": "h:fr_bourbon", "Saint Martin": "h:fr_bourbon", "Saint Pierre and Miquelon": "h:fr_bourbon", "French Guiana": "h:fr_bourbon" } }), // bandeira branca da Restauração até jul/1830
     ...perYear(1000, 1840, { f: { "Switzerland": "blank" } }), // bandeira federal das tropas a partir de 1841
     ...perYear(1000, 1844, { f: { "Luxembourg": "blank" } }), // tricolor fixada em 12/jun/1845
     ...perYear(1000, 1830, { f: { "Tunisia": "blank" } }), // aprovada em 1831
@@ -83872,6 +83873,10 @@ export const EVENTS = {
     ...perYear(1000, 1007, { m: ["Reinos de Abecásia e Kartli (Bagrat III)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reinos de Abecásia e Kartli (Bagrat III)", "Imereti": "Reinos de Abecásia e Kartli (Bagrat III)", "Mingrelia": "Reinos de Abecásia e Kartli (Bagrat III)", "Guria": "Reinos de Abecásia e Kartli (Bagrat III)", "Abkhazia": "Reinos de Abecásia e Kartli (Bagrat III)", "Adjara": "Reinos de Abecásia e Kartli (Bagrat III)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Bagrat III rei da Geórgia unida em 1008
     ...perYear(1000, 1015, { r: { "ID Java": "Java (Reino de Medang)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
     // revisão geral (nov/2026)
+    ...perYear(1793, 1794, { r: { "Saint Martin": "São Martinho (ocupação holandesa)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "República das Sete Províncias Unidas" } }), /*fixo*/ // holandeses controlam a ilha inteira de mai/1793 a abr/1795
+    ...perYear(1801, 1801, { r: { "Saint Martin": "São Martinho (ocupação britânica)" }, f: { "Saint Martin": "x:gb" }, o: { "Saint Martin": null } }), /*fixo*/ // 24/mar/1801 a 27/nov/1802
+    ...perYear(1802, 1802, { r: { "Saint Martin": "São Martinho (República Batava)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "República Batava" } }), /*fixo*/ // ocupação holandesa até 1803
+    ...perYear(1810, 1814, { r: { "Saint Martin": "São Martinho (ocupação britânica)" }, f: { "Saint Martin": "x:gb" }, o: { "Saint Martin": null } }), /*fixo*/ // 14/fev/1810 a 24/jan/1815 (worldstatesmen)
     ...perYear(1000, 1185, { r: { "Free City of Bremen": "Bremen (cidade do arcebispado)" }, f: { "Free City of Bremen": "blank" }, o: { "Free City of Bremen": null } }), /*fixo*/ // privilégio de Gelnhausen em 1186
     ...perYear(1000, 1204, { r: { "Dubrovnik": "Ragusa (comuna dálmata)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/
     ...perYear(1205, 1357, { r: { "Dubrovnik": "Ragusa (comuna sob suserania veneziana)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/ // Tratado de Zadar, 1358
