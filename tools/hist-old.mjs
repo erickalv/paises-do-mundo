@@ -83883,6 +83883,48 @@ export const EVENTS = {
     ...perYear(1000, 1204, { r: { "Dubrovnik": "Ragusa (comuna dálmata)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/
     ...perYear(1205, 1357, { r: { "Dubrovnik": "Ragusa (comuna sob suserania veneziana)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/ // Tratado de Zadar, 1358
     ...perYear(1000, 1394, { m: ["Sul da Arábia (Hadramaute, Áden e tribos locais)", "blank", ["South Arabia", "Aden"]], r: { "South Arabia": "Sul da Arábia (Hadramaute, Áden e tribos locais)", "Aden": "Sul da Arábia (Hadramaute, Áden e tribos locais)" }, o: { "South Arabia": null } }), /*fixo*/ // sultanato Kathiri c. 1395
+    // revisão geral: al-Andalus separado (Toledo, Extremadura, Andaluzia, Múrcia, Saragoça, sul de Portugal)
+    ...perYear(1000, 1008, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo", "ES Extremadura", "PT Lisbon", "PT South", "ES Zaragoza", "ES Murcia", "Valencia", "ES Granada"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba", "ES Extremadura": "Califado de Córdoba", "PT Lisbon": "Califado de Córdoba", "PT South": "Califado de Córdoba", "ES Zaragoza": "Califado de Córdoba", "ES Murcia": "Califado de Córdoba", "Valencia": "Califado de Córdoba", "ES Granada": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1009, 1009, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo", "ES Zaragoza", "ES Murcia", "Valencia", "ES Granada"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba", "ES Zaragoza": "Califado de Córdoba", "ES Murcia": "Califado de Córdoba", "Valencia": "Califado de Córdoba", "ES Granada": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1010, 1010, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo", "ES Zaragoza", "ES Murcia", "ES Granada"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba", "ES Zaragoza": "Califado de Córdoba", "ES Murcia": "Califado de Córdoba", "ES Granada": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1011, 1012, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo", "ES Zaragoza", "ES Granada"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba", "ES Zaragoza": "Califado de Córdoba", "ES Granada": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1013, 1017, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1018, 1030, { m: ["Califado de Córdoba", "blank", ["ES Andalusia"]], r: { "ES Andalusia": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1000, 1034, { r: { "Spain": "Reino de Leão e Condado de Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando I rei de Castela em 1035
+    ...perYear(1018, 1084, { r: { "ES Toledo": "Taifa de Toledo" }, f: { "ES Toledo": "blank" }, o: { "ES Toledo": null } }), /*fixo*/ // taifa de fato desde 1018
+    ...perYear(1064, 1075, { m: ["Taifa de Toledo", "blank", ["ES Toledo", "Valencia"]], r: { "ES Toledo": "Taifa de Toledo", "Valencia": "Taifa de Toledo" }, o: { "ES Toledo": null } }), /*fixo*/ // Valência tomada por al-Mamun em 1064; al-Mamun morre em 1075
+    ...perYear(1085, 1912, { m: [null, null, ["Spain", "ES Toledo"]] }), /*fixo*/ // Toledo cede a Afonso VI em 6/mai/1085
+    ...perYear(1009, 1093, { m: ["Taifa de Badajoz", "blank", ["ES Extremadura", "PT Lisbon"]], r: { "ES Extremadura": "Taifa de Badajoz", "PT Lisbon": "Taifa de Badajoz" }, o: { "ES Extremadura": null } }), /*fixo*/ // Sabur desde 1009; aftássidas 1022–1093
+    ...perYear(1094, 1143, { m: ["Império Almorávida", "blank", ["Morocco", "ES Extremadura", "PT Lisbon"]], r: { "Morocco": "Império Almorávida", "ES Extremadura": "Império Almorávida", "PT Lisbon": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // almorávidas em Badajoz em 1094
+    ...perYear(1144, 1146, { m: ["Império Almorávida", "blank", ["Morocco", "PT Lisbon"]], r: { "Morocco": "Império Almorávida", "PT Lisbon": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/
+    ...perYear(1144, 1149, { r: { "ES Extremadura": "Taifa de Badajoz (segundas taifas)" }, f: { "ES Extremadura": "blank" }, o: { "ES Extremadura": null } }), /*fixo*/
+    ...perYear(1150, 1227, { r: { "ES Extremadura": "Extremadura (Califado Almóada)" }, f: { "ES Extremadura": "blank" }, o: { "ES Extremadura": null } }), /*fixo*/ // domínio almóada desde 1150
+    ...perYear(1228, 1229, { r: { "ES Extremadura": "Extremadura (fim do domínio almóada; conquista leonesa)" }, f: { "ES Extremadura": "blank" }, o: { "ES Extremadura": null } }), /*fixo*/
+    ...perYear(1230, 1912, { m: [null, null, ["Spain", "ES Extremadura"]] }), /*fixo*/ // Badajoz leonesa em 1230
+    ...perYear(1147, 1912, { m: [null, null, ["Portugal", "PT Lisbon"]] }), /*fixo*/ // Santarém (15/mar) e Lisboa (out/1147)
+    ...perYear(1009, 1093, { r: { "PT South": "Alentejo e Algarve (taifas muçulmanas)" }, f: { "PT South": "blank" }, o: { "PT South": null } }), /*fixo*/
+    ...perYear(1094, 1146, { m: ["Império Almorávida", "blank", ["Morocco", "PT South"]], r: { "Morocco": "Império Almorávida", "PT South": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/
+    ...perYear(1147, 1149, { r: { "PT South": "Alentejo e Algarve (segundas taifas)" }, f: { "PT South": "blank" }, o: { "PT South": null } }), /*fixo*/
+    ...perYear(1150, 1227, { r: { "PT South": "Alentejo e Algarve (disputados entre Portugal e os almóadas)" }, f: { "PT South": "blank" }, o: { "PT South": null } }), /*fixo*/ // Évora portuguesa desde 1165
+    ...perYear(1228, 1248, { r: { "PT South": "Alentejo e Algarve (conquista portuguesa em curso)" }, f: { "PT South": "blank" }, o: { "PT South": null } }), /*fixo*/
+    ...perYear(1249, 1912, { m: [null, null, ["Portugal", "PT South"]] }), /*fixo*/ // Faro tomada em 1249
+    ...perYear(1031, 1090, { r: { "ES Andalusia": "Taifas de Sevilha, Córdoba e outras" }, f: { "ES Andalusia": "blank" }, o: { "ES Andalusia": null } }), /*fixo*/ // Sevilha desde 1023
+    ...perYear(1091, 1144, { m: ["Império Almorávida", "blank", ["Morocco", "ES Andalusia"]], r: { "Morocco": "Império Almorávida", "ES Andalusia": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // Sevilha almorávida em 1091
+    ...perYear(1145, 1149, { r: { "ES Andalusia": "Andaluzia (segundas taifas e almóadas)" }, f: { "ES Andalusia": "blank" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1150, 1227, { r: { "ES Andalusia": "Andaluzia (Califado Almóada)" }, f: { "ES Andalusia": "blank" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1228, 1235, { r: { "ES Andalusia": "Andaluzia (Ibn Hud e outros)" }, f: { "ES Andalusia": "blank" }, o: { "ES Andalusia": null } }), /*fixo*/
+    ...perYear(1236, 1247, { r: { "ES Andalusia": "Andaluzia (conquista castelhana em curso; Sevilha almóada)" }, f: { "ES Andalusia": "blank" }, o: { "ES Andalusia": null } }), /*fixo*/ // Córdoba 1236, Jaén 1246
+    ...perYear(1248, 1912, { m: [null, null, ["Spain", "ES Andalusia"]] }), /*fixo*/ // Sevilha capitula em 23/nov/1248
+    ...perYear(1011, 1090, { r: { "ES Murcia": "Múrcia (taifas muçulmanas)" }, f: { "ES Murcia": "blank" }, o: { "ES Murcia": null } }), /*fixo*/
+    ...perYear(1091, 1144, { m: ["Império Almorávida", "blank", ["Morocco", "ES Murcia"]], r: { "Morocco": "Império Almorávida", "ES Murcia": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/
+    ...perYear(1145, 1171, { m: ["Taifa de Valência e Múrcia", "blank", ["Valencia", "ES Murcia"]], r: { "Valencia": "Taifa de Valência e Múrcia", "ES Murcia": "Taifa de Valência e Múrcia" }, o: { "Valencia": null } }), /*fixo*/ // Ibn Mardanish 1148–1172
+    ...perYear(1172, 1227, { r: { "ES Murcia": "Múrcia (almóadas)" }, f: { "ES Murcia": "blank" }, o: { "ES Murcia": null } }), /*fixo*/ // Múrcia almóada em 1172
+    ...perYear(1228, 1242, { r: { "ES Murcia": "Taifa de Múrcia (Ibn Hud)" }, f: { "ES Murcia": "blank" }, o: { "ES Murcia": null } }), /*fixo*/
+    ...perYear(1243, 1265, { r: { "ES Murcia": "Reino de Múrcia (vassalo de Castela)" }, f: { "ES Murcia": "blank" }, o: { "ES Murcia": null } }), /*fixo*/ // Tratado de Alcaraz, 1243
+    ...perYear(1266, 1912, { m: [null, null, ["Spain", "ES Murcia"]] }), /*fixo*/ // anexada por Castela em 1266
+    ...perYear(1013, 1109, { r: { "ES Zaragoza": "Taifa de Saragoça" }, f: { "ES Zaragoza": "blank" }, o: { "ES Zaragoza": null } }), /*fixo*/
+    ...perYear(1110, 1117, { m: ["Império Almorávida", "blank", ["Morocco", "ES Zaragoza"]], r: { "Morocco": "Império Almorávida", "ES Zaragoza": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // anexada pelos almorávidas em 1110
+    ...perYear(1118, 1912, { m: [null, null, ["ES Aragon", "ES Zaragoza"]] }), /*fixo*/ // Saragoça aragonesa em 1118
   ],
   1914: [
     ...ISLES[1914],

@@ -6846,6 +6846,84 @@
      "FRA"
     ]
    }
+  },
+  {
+   "key": "ES Toledo",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-TO",
+     "ES-M",
+     "ES-GU",
+     "ES-CU",
+     "ES-CR"
+    ]
+   }
+  },
+  {
+   "key": "ES Extremadura",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-BA",
+     "ES-CC"
+    ]
+   }
+  },
+  {
+   "key": "ES Andalusia",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-SE",
+     "ES-CO",
+     "ES-H",
+     "ES-CA",
+     "ES-J"
+    ]
+   }
+  },
+  {
+   "key": "ES Murcia",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-MU"
+    ]
+   }
+  },
+  {
+   "key": "ES Zaragoza",
+   "take": {
+    "from": "ES Aragon",
+    "iso": [
+     "ES-Z",
+     "ES-TE"
+    ]
+   }
+  },
+  {
+   "key": "PT Lisbon",
+   "take": {
+    "from": "Portugal",
+    "iso": [
+     "PT-11",
+     "PT-14"
+    ]
+   }
+  },
+  {
+   "key": "PT South",
+   "take": {
+    "from": "Portugal",
+    "iso": [
+     "PT-15",
+     "PT-02",
+     "PT-07",
+     "PT-12",
+     "PT-08"
+    ]
+   }
   }
  ],
  "1945": [
