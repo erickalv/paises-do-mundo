@@ -56,3 +56,18 @@ TEU|1382-09-29|1390-08-20|Konrad Zöllner von Rotenstein|Grão-mestre
 MOD|1361-11-01|1388-03-26|Niccolò II d'Este|Marquês
 WA|1383|1386-09-23|Dan I|Príncipe (voivoda)
 AYU|1370|1388|Borommarachathirat I|Rei
+FR|1364-04-08|1380-09-16|Carlos V|Rei
+EN|1327-01-25|1377-06-21|Eduardo III|Rei
+SC|1329-06-07|1371-02-22|Davi II|Rei
+CAS|1369-03-23|1379-05-29|Henrique II|Rei
+DK|1340|1375-10-24|Valdemar IV|Rei
+BYZ|1341|1376-08-12|João V Paleólogo|Imperador
+BYZ|1376-08-12|1379-07-01|Andrônico IV Paleólogo|Imperador
+MIL|1354|1378-08-04|Bernabò e Galeazzo II Visconti|Senhores
+NAP|1343-01-20|1381-08|Joana I|Rainha
+BOH|1346-08-26|1378-11-29|Carlos IV|Rei
+EPI|1366|1384|Tomás Preljubović|Déspota
+EPI|1384|1385|Maria Angelina|Despina
+EPI|1385|1411|Esaú de' Buondelmonti|Déspota
+EPI|1411|1429|Carlo I Tocco|Déspota
+NOR|1355|1380-05-11|Haakon VI|Rei
