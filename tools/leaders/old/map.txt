@@ -230,3 +230,7 @@ EPI|^Despotado do Epiro$|1300|1429
 DK|^Reino da Dinamarca$|1300|1379
 NOR|^Reino da Noruega$|1300|1379
 SRBE|^Império Sérvio.*|1300|1371
+DEL|^Sultanato de Délhi \(dinastia Tughlaq\)$|1300|1398
+DVT|^Đại Việt \(dinastia Trần\)$|1300|1399
+YUAN|^Dinastia Yuan$|1300|1350
+SRBK|^Reino da Sérvia.*|1300|1345

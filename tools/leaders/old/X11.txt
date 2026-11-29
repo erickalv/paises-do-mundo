@@ -1,0 +1,34 @@
+MAM|1310|1341|An-Nasir Muhammad|Sultão
+MAM|1341|1341|Al-Mansur Abu Bakr|Sultão
+MAM|1341|1342|Al-Ashraf Kujuk|Sultão
+MAM|1342|1342|An-Nasir Ahmad|Sultão
+MAM|1342|1345|As-Salih Ismail|Sultão
+MAM|1345|1346|Al-Kamil Sha'ban|Sultão
+MAM|1346|1347|Al-Muzaffar Hajji|Sultão
+MAM|1347|1351|An-Nasir Hasan|Sultão
+HAF|1318|1346|Abu Bakr II|Sultão
+HAF|1346|1349|Abu Hafs Umar II|Sultão
+HAF|1349|1349|Ahmad I|Sultão
+HAF|1350|1369|Ishaq II|Sultão
+MA|1331|1348|Abu al-Hasan Ali|Sultão
+MA|1348|1358|Abu Inan Faris|Sultão
+HU|1308|1342-07-16|Carlos I|Rei
+PL|1320|1333-03-02|Ladislau I|Rei
+TEU|1324|1330|Werner von Orseln|Grão-mestre
+TEU|1331|1335|Luther von Braunschweig|Grão-mestre
+TEU|1335|1341|Dietrich von Altenburg|Grão-mestre
+TEU|1342|1345|Ludolf König von Wattzau|Grão-mestre
+TEU|1345|1351|Heinrich Dusemer|Grão-mestre
+GHO|1312|1341|Uzbeg|Cã
+GHO|1341|1342|Tini Beg|Cã
+GHO|1342|1357|Jani Beg|Cã
+DEL|1325|1351|Muhammad bin Tughlaq|Sultão
+BYZ|1321|1341|Andrônico III Paleólogo|Imperador
+MOR|1349|1380|Manuel Cantacuzeno|Déspota
+LT|1316|1341|Gediminas|Grão-Duque
+LT|1341|1345|Jaunutis|Grão-Duque
+DVT|1329|1341|Trần Hiến Tông|Imperador
+DVT|1341|1369|Trần Dụ Tông|Imperador
+YUAN|1333|1368|Toghon Temür|Imperador
+SRBK|1322|1331|Estêvão Dečanski|Rei
+SRBK|1331|1346-04-16|Estêvão Dušan|Rei
