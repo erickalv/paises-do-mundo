@@ -98,3 +98,6 @@ GEW|1329|1330|Bagrat I|Rei
 SIC|1258-08-10|1266-02-26|Manfredo|Rei
 MA|1244|1258|Abu Yahya|Sultão
 MONG|1260|1271|Kublai|Grão-cã
+MONG|1251-07-01|1259-08-11|Möngke|Grão-cã
+LTK|1251-07-17|1263-09-12|Mindaugas|Rei
+MAM|1254|1257|Aybak|Sultão

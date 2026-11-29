@@ -246,3 +246,5 @@ GEW|^Reino da Geórgia Ocidental.*|1259|1329
 SIC|^Reino da Sicília \(Manfredo\)$|1258|1265
 MA|^Marrocos \(merínidas.*|1248|1268
 MONG|^Império Mongol \(Kublai Khan.*|1260|1270
+MONG|^Império Mongol \(Möngke Khan\)$|1251|1259
+LTK|^Reino da Lituânia \(Mindaugas\)$|1251|1263
