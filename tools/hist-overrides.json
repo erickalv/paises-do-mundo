@@ -6822,6 +6822,18 @@
    }
   },
   {
+   "key": "Paris",
+   "take": {
+    "from": "France",
+    "iso": [
+     "FR-75",
+     "FR-92",
+     "FR-93",
+     "FR-94"
+    ]
+   }
+  },
+  {
    "key": "Calais",
    "cut": {
     "bbox": [

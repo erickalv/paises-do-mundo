@@ -3,7 +3,7 @@ MOR|1428|1449|Constantino e Tomás Paleólogo|Déspotas
 OT|1421|1444|Murade II|Sultão
 OT|1444|1446|Maomé II|Sultão
 DK|1440|1448|Cristóvão da Baviera|Rei
-SE|1440|1441|Carlos Knutsson|Regente
+SE|1438|1441|Carlos Knutsson|Regente
 SE|1441|1448|Cristóvão da Baviera|Rei
 PL|1434|1444|Vladislau III|Rei
 HU|1440|1444|Vladislau I (Vladislau III da Polônia)|Rei

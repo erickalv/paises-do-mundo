@@ -1,0 +1,34 @@
+SE|1396|1438|Érico da Pomerânia|Rei
+DK|1396|1439|Érico da Pomerânia|Rei
+HU|1387|1437|Sigismundo de Luxemburgo|Rei
+HU|1437|1439|Alberto de Habsburgo|Rei
+PL|1386|1434|Vladislau II Jagelão|Rei
+BYZ|1391|1425|Manuel II Paleólogo|Imperador
+MOR|1407|1428|Teodoro II Paleólogo|Déspota
+ACH|1404|1430|Centurione II Zaccaria|Príncipe
+OT|1413|1421|Maomé I|Sultão
+ET|1430|1433|Takla Maryam|Imperador
+ET|1433|1434|Amda Iyasus|Imperador
+ET|1434|1468|Zara Yaqob|Imperador
+MAM|1422|1438|Barsbay|Sultão
+HAF|1394|1434|Abu Faris Abd al-Aziz II|Sultão haféssida
+HAF|1434|1435|Muhammad III|Sultão haféssida
+MING|1425|1435-01-31|Xuande|Imperador
+PAPA|1417-11-11|1431-02-20|Martinho V|Papa
+PT|1385|1433|João I|Rei
+PT|1433|1438-09-09|Duarte|Rei
+SC|1406|1437|Jaime I|Rei
+NAP|1414|1435|Joana II|Rainha
+DV|1428|1433|Lê Lợi (Lê Thái Tổ)|Imperador
+BR|1415|1440-09-20|Frederico I|Eleitor
+LT|1392|1430|Vitautas|Grão-Duque
+LT|1430|1432|Švitrigaila|Grão-Duque
+LT|1432|1440|Sigismundo Kęstutaitis|Grão-Duque
+BEN|1418|1433|Jalaluddin Muhammad Shah|Sultão
+GHO|1433|1435|Sayyid Ahmad I|Cã
+ARK|1429|1433|Narameikhla (Min Saw Mon)|Rei
+ARK|1433|1459|Naranu|Rei
+HAB|1404|1439|Alberto V|Duque da Áustria
+MOD|1393|1441|Niccolò III d'Este|Marquês
+MOD|1441|1450|Leonello d'Este|Marquês
+HE|1413|1458|Luís I|Landgrave

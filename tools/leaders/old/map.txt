@@ -34,7 +34,7 @@ SMING2|Ming do Sul \(Longwu\)|1645|1645
 SMING3|Ming do Sul \(Yongli.*\)|1646|1661
 QING|Jin Posterior|1616|1635
 QING|Império Qing|1636|1874
-HAB|Monarquia de Habsburgo|1400|1803
+HAB|(Monarquia de Habsburgo|Terras dos Habsburgo \(Áustria\))|1400|1803
 HAB|Império Austríaco|1804|1866
 HAB|Áustria-Hungria|1867|1874
 PR|Ducado da Prússia( \(.*\))?|1525|1700
@@ -148,7 +148,7 @@ MST|(Grão-)?Ducado de Mecklemburgo-Strelitz|1701|1874
 MV|Sultanato das Maldivas|1400|1874
 YEM|Imamato Zaidita do Iêmen( \(.*\))?|1636|1848
 IME|Reino de Imereti( \(vassalo russo\))?|1400|1809
-MOD|Marquesado de Ferrara e Ducado de Módena e Reggio \(Este\)|1400|1470
+MOD|Marquesado de Ferrara(,| e Ducado de) Módena e Reggio \(Este\)|1400|1470
 MOD|Ducado de Ferrara, Módena e Reggio \(Este\)|1471|1597
 MOD|Ducado de Módena|1598|1858
 BRW|Principado de Brunsvique-Wolfenbüttel|1400|1805
@@ -213,3 +213,7 @@ BEN|^(Sultanato de )?Bengala( \(.*\))?$|1400|1576
 NAW|^Nababado de Bengala( \(.*\))?$|1717|1766
 TAH|^Reino do Taiti( \(.*\))?$|1788|1880
 SAR|^(Raj de )?Sarawak( \(.*\))?$|1841|1945
+ACH|^Principado da Acaia.*|1400|1430
+GHO|^Horda de Ouro$|1400|1434
+ARK|^(Reino de Arracão|Reino de Mrauk-U).*|1429|1459
+HE|Landgraviato de Hesse|1400|1457
