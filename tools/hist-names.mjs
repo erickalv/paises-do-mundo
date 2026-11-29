@@ -134,7 +134,7 @@ const brFlag = (y) => (y < 1960 ? "h:br21" : y < 1968 ? "h:br22" : y < 1992 ? "h
 export function powerFlag(p, y) {
   switch (p) {
     case "GB": return y < 1707 ? "h:england" : y < 1801 ? "h:gb1707" : "x:gb";
-    case "FR": return y < 1790 || (y >= 1815 && y < 1830) ? "h:fr_bourbon" : "x:fr";
+    case "FR": return y < 1790 ? (y < 1661 ? "h:fr_lys" : "h:fr_royal") : (y >= 1815 && y < 1830) ? "h:fr_bourbon" : "x:fr";
     case "ES": return y < 1785 ? "h:es_burgundy" : y >= 1931 && y < 1936 ? "h:es_rep" : y >= 1936 && y < 1939 ? "h:es36" : y >= 1939 && y < 1981 ? "h:es45" : "x:es";
     case "PT": return y < 1834 ? "blank" : y < 1910 ? "h:pt_mon" : "x:pt"; // azul e branca hasteada em Lisboa após a vitória liberal de 1834 // bandeira republicana apresentada em 1/dez/1910
     case "NL": return y < 1660 ? "h:nl_prince" : "x:nl";
@@ -243,7 +243,7 @@ export function flagFor(name, subj, y) {
 // ---------- who a territory belongs to ("pertence a ...") ----------
 // derived from the unit's flag: a territory flying a power's flag belongs to that power, unless it is the power itself
 const POWER_OF_FLAG = {
-  "x:gb": "GB", "h:gb1707": "GB", "h:england": "GB", "x:fr": "FR", "h:fr_bourbon": "FR", "x:es": "ES", "h:es_burgundy": "ES", "h:es_rep": "ES", "x:pt": "PT", "h:pt_mon": "PT",
+  "x:gb": "GB", "h:gb1707": "GB", "h:england": "GB", "x:fr": "FR", "h:fr_bourbon": "FR", "h:fr_royal": "FR", "h:fr_lys": "FR", "x:es": "ES", "h:es_burgundy": "ES", "h:es_rep": "ES", "x:pt": "PT", "h:pt_mon": "PT",
   "x:nl": "NL", "h:nl_prince": "NL", "x:be": "BE", "h:de_emp": "DE", "x:de": "DE", "h:it_sav": "IT", "x:it": "IT", "x:dk": "DK", "h:dk_norway": "DK", "x:ru": "RU", "h:su": "SU",
   "x:jp": "JP", "x:us": "US", "h:us48": "US", "h:us49": "US", "h:us15": "US", "h:us20": "US", "h:us21": "US", "h:us23": "US", "h:us24": "US", "h:us25": "US", "h:us26": "US", "h:us27": "US", "h:us28": "US", "h:us29": "US", "h:us30": "US", "h:us31": "US", "h:us32": "US", "h:us33": "US", "h:us34": "US", "h:us35": "US", "h:us36": "US", "h:us37": "US", "h:us38": "US", "h:us43": "US", "h:us44": "US", "h:us45": "US", "h:us46": "US", "h:za_red": "ZA", "h:es45": "ES", "h:es36": "ES", "x:tr": "TR", "h:ottoman_old": "TR", "h:at_hab": "AT", "h:za_old": "ZA", "x:au": "AU", "x:nz": "NZ", "h:cn_qing": "CN", "h:cn_5": "CN", "x:tw": "CN",
   "h:prussia": "PR", "h:de_nazi": "DE", "x:id": "ID", "h:hk_brit": "GB",
