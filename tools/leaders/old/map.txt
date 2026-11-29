@@ -57,7 +57,7 @@ MMH|Reino de Hanthawaddy \(Pegu\)|1400|1533
 MM|Reino de Toungoo \((Birmânia|Ava)\)|1541|1751
 MMK|Reino de Konbaung \(Birmânia\)|1752|1756
 MMK|Reino da Birmânia( \(.*\))?|1757|1874
-SAV|Ducado de Saboia( \(.*\))?|1400|1712
+SAV|(Ducado|Condado) de Saboia( \(.*\))?|1400|1712
 SAV|Reino da Sicília \(Casa de Saboia\)|1713|1719
 SAV|Reino da Sardenha|1720|1860
 SAV|Reino da Itália|1861|1874
@@ -189,7 +189,7 @@ BAH|^Sultanato Bahmani$|1400|1481
 AYU|^Reino de Ayutthaya \(Sião\)$|1400|1487
 DV|^Đại Việt \(dinastia Lê\)$|1400|1496
 MA|^Sultanato Merínida \(Marrocos\)$|1400|1464
-DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1445|1450
+DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1414|1450
 BYZ|^Império Bizantino$|1400|1453
 TRE|^Império de Trebizonda$|1400|1461
 KAR|^Beilhique de Karaman.*|1400|1487
@@ -222,3 +222,4 @@ BUR|^Estado Borgonhês.*|1400|1477
 BRE|^Ducado da Bretanha.*|1400|1531
 BOH|^Reino da Boêmia.*|1400|1526
 CYP|^Reino de Chipre.*|1400|1488
+KOT|^(Ceilão \(Reino de Kotte.*|Reino de Kotte)$|1412|1466

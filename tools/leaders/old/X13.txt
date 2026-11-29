@@ -77,3 +77,23 @@ CYP|1458|1464|Carlota|Rainha
 CYP|1464|1473|Jaime II|Rei
 CYP|1473|1474|Jaime III|Rei
 CYP|1474|1489|Catarina Cornaro|Rainha
+EN|1399|1413|Henrique IV|Rei
+NAP|1386|1414|Ladislau|Rei
+VEN|1400|1413|Michele Steno|Doge
+MAM|1405|1412|An-Nasir Faraj|Sultão
+ET|1382|1413|Dawit I|Imperador
+ET|1413|1414|Tewodros I|Imperador
+MA|1398|1420|Abu Said Uthman III|Sultão
+SC|1390|1406|Roberto III|Rei
+TEU|1407|1410|Ulrich von Jungingen|Grão-Mestre
+TEU|1410|1413|Heinrich von Plauen|Grão-Mestre
+KR|1400|1418|Taejong|Rei
+DEL|1414|1421|Khizr Khan|Sultão
+DEL|1421|1434|Mubarak Shah|Sultão
+DEL|1434|1445|Muhammad Shah|Sultão
+KOT|1412|1467|Parakramabahu VI|Rei
+ARA|1396|1410|Martinho I|Rei
+ARA|1412|1416|Fernando I|Rei
+SAV|1391|1416|Amadeu VIII|Conde
+SAV|1416|1440|Amadeu VIII|Duque
+SAV|1440|1465-01-29|Luís|Duque
