@@ -83,3 +83,18 @@ DVT|1258|1278|Trần Thánh Tông|Imperador
 PLD|1243|1279|Boleslau V, o Casto|Grão-duque
 FR|1270-08-25|1285-10-05|Filipe III|Rei
 BOH|1253-12-23|1278-08-26|Otacar II|Rei
+GEO|1247|1270|Davi VII|Rei
+GEO|1270|1289|Demétrio II|Rei
+GEO|1289|1292|Vakhtang II|Rei
+GEO|1292|1302|Davi VIII|Rei
+GEO|1302|1308|Vakhtang III|Rei
+GEO|1308|1311|Davi VIII|Rei
+GEO|1311|1313|Jorge VI|Rei
+GEO|1314|1346|Jorge V|Rei
+GEW|1259|1293|Davi VI Narin|Rei
+GEW|1293|1327|Constantino I|Rei
+GEW|1327|1329|Miguel|Rei
+GEW|1329|1330|Bagrat I|Rei
+SIC|1258-08-10|1266-02-26|Manfredo|Rei
+MA|1244|1258|Abu Yahya|Sultão
+MONG|1260|1271|Kublai|Grão-cã

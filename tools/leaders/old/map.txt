@@ -202,7 +202,7 @@ LXG|^Reino de Lan Xang$|1200|1480
 TIM|^Império Timúrida \(Shah Rukh\)$|1200|1446
 TIM2|^Pérsia timúrida \(Sultan Muhammad\)$|1447|1450
 NAP|Reino de Nápoles( \(.*\))?|1200|1494
-GEO|^Reino da Geórgia$|1200|1462
+GEO|^Reino da Geórgia( \(vassalo do Ilcanato\))?$|1200|1462
 JAU|^Sultanato de Jaunpur.*|1200|1479
 HAI|^(Império do Haiti.*|Haiti)$|1804|1874
 HAIN|^(Estado|Reino) do Haiti.*$|1806|1820
@@ -242,3 +242,7 @@ SIC|^Reino da Sicília$|1200|1408
 PLD|^Polônia \(ducados.*|1200|1319
 BULG|^Império Búlgaro$|1200|1330
 DELM|^Sultanato de Délhi \(dinastia mameluca\)$|1200|1289
+GEW|^Reino da Geórgia Ocidental.*|1259|1329
+SIC|^Reino da Sicília \(Manfredo\)$|1258|1265
+MA|^Marrocos \(merínidas.*|1248|1268
+MONG|^Império Mongol \(Kublai Khan.*|1260|1270
