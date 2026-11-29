@@ -131,7 +131,7 @@ MNE|Principado de Montenegro|1852|1874
 KH|Camboja \(vassalo do Sião\)|1860|1862
 HOS|Rodes e Dodecaneso \(Cavaleiros Hospitalários\)|1400|1522
 HOS|Malta \(Ordem de São João\)|1530|1797
-LOR|Ducado da Lorena|1400|1472
+LOR|Ducado da Lorena|1400|1736
 LOR|Ducado da Lorena e Bar \(Estanislau Leszczyński\)|1737|1765
 ALG|Regência de Argel|1554|1829
 ACE|Sultanato de Aceh|1838|1873
@@ -186,7 +186,7 @@ BOS|^Reino da Bósnia$|1400|1462
 MAM|^Sultanato Mameluco$|1400|1495
 DEL|^Sultanato de Délhi \(dinastia Lodi\)$|1451|1488
 BAH|^Sultanato Bahmani$|1400|1481
-AYU|^Reino de Ayutthaya \(Sião\)$|1400|1487
+AYU|^Reino de Ayutthaya \(Sião\)$|1400|1766
 DV|^Đại Việt \(dinastia Lê\)$|1400|1496
 MA|^Sultanato Merínida \(Marrocos\)$|1400|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1414|1450
@@ -223,3 +223,5 @@ BRE|^Ducado da Bretanha.*|1400|1531
 BOH|^Reino da Boêmia.*|1400|1526
 CYP|^Reino de Chipre.*|1400|1488
 KOT|^(Ceilão \(Reino de Kotte.*|Reino de Kotte)$|1412|1466
+HO|^Đại Ngu.*|1400|1406
+TIMR|^Império Timúrida \(Timur\)$|1400|1404

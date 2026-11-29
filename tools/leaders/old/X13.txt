@@ -97,3 +97,41 @@ ARA|1412|1416|Fernando I|Rei
 SAV|1391|1416|Amadeu VIII|Conde
 SAV|1416|1440|Amadeu VIII|Duque
 SAV|1440|1465-01-29|Luís|Duque
+GUJ|1407|1411|Muzaffar Shah I|Sultão
+GUJ|1411|1442|Ahmad Shah I|Sultão
+HO|1400|1401|Hồ Quý Ly|Imperador
+HO|1401|1407|Hồ Hán Thương|Imperador
+MIL|1395|1402|Gian Galeazzo Visconti|Duque
+TIMR|1370|1405|Timur (Tamerlão)|Emir
+SRB|1402|1427|Estêvão Lazarević|Déspota
+SRB|1427|1456|Đurađ Branković|Déspota
+MING|1398|1402|Jianwen|Imperador
+CAS|1390|1406|Henrique III|Rei
+GHO|1399|1407|Shadi Beg (Edigu de fato)|Cã
+GHO|1407|1410|Pulad (Edigu de fato)|Cã
+AYU|1395|1409|Ramrachathirat|Rei
+MAM|1399|1405|An-Nasir Faraj|Sultão
+TEU|1393|1407|Konrad von Jungingen|Grão-Mestre
+VEN|1382|1400|Antonio Venier|Doge
+MOR|1383|1407|Teodoro I Paleólogo|Déspota
+AYU|1488|1491|Borommarachathirat III|Rei
+AYU|1491|1529|Ramathibodi II|Rei
+AYU|1529|1533|Borommarachathirat IV|Rei
+AYU|1534|1546|Chairachathirat|Rei
+AYU|1546|1548|Yotfa|Rei
+AYU|1548|1564|Maha Chakkraphat|Rei
+AYU|1564|1568|Mahinthrathirat|Rei
+AYU|1568|1569|Maha Chakkraphat|Rei
+AYU|1569|1584|Maha Thammarachathirat|Rei vassalo da Birmânia
+AYU|1584|1590|Maha Thammarachathirat|Rei
+AYU|1590|1605|Naresuan|Rei
+AYU|1605|1620|Ekathotsarot|Rei
+AYU|1620|1628|Songtham|Rei
+AYU|1628|1629|Chetthathirat|Rei
+AYU|1629|1656|Prasat Thong|Rei
+AYU|1656|1688|Narai|Rei
+AYU|1688|1703|Phetracha|Rei
+AYU|1703|1709|Sanphet VIII|Rei
+AYU|1709|1733|Thai Sa|Rei
+AYU|1733|1758|Borommakot|Rei
+AYU|1758|1767|Ekkathat|Rei

@@ -34,3 +34,12 @@ TAH|1877-09-17|1880-12-30|Pōmare V|Rei
 SAR|1841|1868|James Brooke|Rajá branco
 SAR|1868|1917|Charles Brooke|Rajá branco
 SAR|1917|1946|Charles Vyner Brooke|Rajá branco
+LOR|1473|1508|René II|Duque da Lorena
+LOR|1508|1544|Antônio|Duque da Lorena
+LOR|1544|1545|Francisco I|Duque da Lorena
+LOR|1545|1608|Carlos III|Duque da Lorena
+LOR|1608|1624|Henrique II|Duque da Lorena
+LOR|1624|1675|Carlos IV|Duque da Lorena
+LOR|1675|1690|Carlos V|Duque da Lorena
+LOR|1690|1729|Leopoldo|Duque da Lorena
+LOR|1729|1737|Francisco III Estêvão|Duque da Lorena

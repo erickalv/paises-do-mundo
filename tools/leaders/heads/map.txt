@@ -132,3 +132,4 @@ ESR|(República )?Espanhola|1931|1938
 ESR|Espanha( \(.*\))?|1931|1938
 GRP|(República )?Grécia( \(.*\))?|1924|1935
 BBP|Barbados|2021|2026
+FJP|Fiji|1987|2026

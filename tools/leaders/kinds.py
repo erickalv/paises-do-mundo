@@ -417,6 +417,9 @@ def title(name, y, leader, female, gov, form):
 PRES_PARL = {"África do Sul", "Botsuana", "Suriname", "Kiribati", "Nauru", "Ilhas Marshall", "Micronésia", "Guiana", "Suíça"}
 # exceções por pessoa: [(ano0, ano1, cargo)], conferidas no Wikipedia
 LEADER_TITLE = {
+    "Ratu Sir Kamisese Mara": [(1987, 1991, "Primeiro-ministro interino")],
+    "Frank Bainimarama": [(2006, 2006, "Chefe do governo militar"), (2007, 2013, "Primeiro-ministro interino (regime militar)"), (2014, 2022, "Primeiro-ministro")],
+    "Sitiveni Rabuka": [(1992, 2026, "Primeiro-ministro")],
     "Adolf Hitler": [(1933, 1933, "Chanceler"), (1934, 1945, "Führer e chanceler (ditador)")],
     "Benito Mussolini": [(1922, 1943, "Duce e chefe do governo (ditador)")],
     "Francisco Franco": [(1936, 1975, "Caudilho e chefe de Estado (ditador)")],
