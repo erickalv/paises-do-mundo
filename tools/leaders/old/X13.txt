@@ -32,3 +32,48 @@ HAB|1404|1439|Alberto V|Duque da Áustria
 MOD|1393|1441|Niccolò III d'Este|Marquês
 MOD|1441|1450|Leonello d'Este|Marquês
 HE|1413|1458|Luís I|Landgrave
+QQ|1405|1420|Qara Yusuf|Bei qara qoyunlu
+QQ|1420|1436|Qara Iskander|Bei qara qoyunlu
+EN|1413|1422|Henrique V|Rei
+FR|1380|1422-10-21|Carlos VI|Rei
+RU|1389|1425|Basílio I|Grão-Príncipe
+MING|1402|1424|Yongle|Imperador
+MING|1424|1425|Hongxi|Imperador
+JPS|1395|1423|Ashikaga Yoshimochi|Xogum
+JPS|1423|1425|Ashikaga Yoshikazu|Xogum
+JPS|1425|1428|Ashikaga Yoshimochi|Xogum
+ET|1414|1429|Yeshaq I|Imperador
+ET|1429|1430|Andreyas|Imperador
+MAM|1412|1421|Shaykh al-Mahmudi|Sultão
+MAM|1421|1422|An-Nasir Muhammad|Sultão
+AYU|1409|1424|Intharacha|Rei
+TEU|1414|1422|Michael Küchmeister von Sternberg|Grão-Mestre
+NAV|1387|1425|Carlos III|Rei
+VEN|1414|1423|Tommaso Mocenigo|Doge
+MIL|1402|1412|Giovanni Maria Visconti|Duque
+MIL|1412|1447|Filippo Maria Visconti|Duque
+MIL|1450|1466|Francesco Sforza|Duque
+MIL|1466|1476|Galeazzo Maria Sforza|Duque
+MIL|1476|1494|Gian Galeazzo Sforza|Duque
+MIL|1494|1499|Ludovico Sforza|Duque
+BUR|1404|1419|João sem Medo|Duque
+BUR|1419|1467|Filipe, o Bom|Duque
+BUR|1467|1477|Carlos, o Temerário|Duque
+BRE|1399|1442|João V|Duque
+BRE|1442|1450|Francisco I|Duque
+BRE|1450|1457|Pedro II|Duque
+BRE|1457|1458|Artur III|Duque
+BRE|1458|1488|Francisco II|Duque
+BRE|1488|1514|Ana|Duquesa
+BOH|1378|1419|Venceslau IV|Rei
+BOH|1436|1437|Sigismundo de Luxemburgo|Rei
+BOH|1437|1439|Alberto de Habsburgo|Rei
+BOH|1453|1457|Ladislau, o Póstumo|Rei
+BOH|1458|1471|Jorge de Poděbrady|Rei
+BOH|1471|1516|Vladislau II|Rei
+CYP|1398|1432|Jano|Rei
+CYP|1432|1458|João II|Rei
+CYP|1458|1464|Carlota|Rainha
+CYP|1464|1473|Jaime II|Rei
+CYP|1473|1474|Jaime III|Rei
+CYP|1474|1489|Catarina Cornaro|Rainha

@@ -217,3 +217,8 @@ ACH|^Principado da Acaia.*|1400|1430
 GHO|^Horda de Ouro$|1400|1434
 ARK|^(Reino de Arracão|Reino de Mrauk-U).*|1429|1459
 HE|Landgraviato de Hesse|1400|1457
+MIL|^Ducado de Milão \((Visconti|Sforza)\)$|1400|1498
+BUR|^Estado Borgonhês.*|1400|1477
+BRE|^Ducado da Bretanha.*|1400|1531
+BOH|^Reino da Boêmia.*|1400|1526
+CYP|^Reino de Chipre.*|1400|1488
