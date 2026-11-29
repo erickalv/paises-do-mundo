@@ -6958,6 +6958,16 @@
      "ES-L"
     ]
    }
+  },
+  {
+   "key": "UA Galicia",
+   "take": {
+    "from": "Galicia 1772",
+    "iso": [
+     "UA-46",
+     "UA-26"
+    ]
+   }
   }
  ],
  "1945": [
