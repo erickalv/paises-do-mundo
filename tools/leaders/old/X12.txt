@@ -33,3 +33,26 @@ BOS|1398|1404|Estêvão Ostoja|Rei
 MD|1400-06-29|1432-01-01|Alexandre I, o Bom|Príncipe (voivoda)
 ACH|1396|1402|Pedro de San Superano|Príncipe
 ACH|1402|1404|Maria II Zaccaria|Princesa regente
+OT|1362|1389-06-15|Murade I|Sultão
+MAM|1382-11-26|1389-06-01|Barquq|Sultão
+DK|1376-05-03|1387-08-03|Olavo II|Rei
+PL|1370-11-17|1382-09-10|Luís I|Rei
+PL|1384-10-16|1386-03-04|Edviges|Rainha
+HU|1342-07-16|1382-09-10|Luís I|Rei
+HU|1382-09-17|1385-12-31|Maria|Rainha
+HU|1385-12-31|1386-02-24|Carlos II|Rei
+HU|1386-02-24|1387-03-31|Maria|Rainha
+PT|1367-01-18|1383-10-22|Fernando I|Rei
+CAS|1379-05-29|1390-10-09|João I|Rei
+ARA|1336-01-24|1387-01-05|Pedro IV|Rei
+NAV|1349-10-06|1387-01-01|Carlos II|Rei
+NAP|1381-08|1386-02-24|Carlos III|Rei
+VEN|1368-01-20|1382-06-05|Andrea Contarini|Doge
+MIL|1378-08-04|1385-05-06|Bernabò e Gian Galeazzo Visconti|Senhores
+SAV|1343-06-01|1383-03-01|Amadeu VI|Conde
+CYP|1369-01-17|1382-10-13|Pedro II|Rei
+TEU|1352-01-06|1382-06-24|Winrich von Kniprode|Grão-mestre
+TEU|1382-09-29|1390-08-20|Konrad Zöllner von Rotenstein|Grão-mestre
+MOD|1361-11-01|1388-03-26|Niccolò II d'Este|Marquês
+WA|1383|1386-09-23|Dan I|Príncipe (voivoda)
+AYU|1370|1388|Borommarachathirat I|Rei
