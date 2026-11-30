@@ -27,7 +27,7 @@ const inPoly = (pt, poly) => inRing(pt, poly[0]) && !poly.slice(1).some((h) => i
 
 const NORTH1866 = ["Anhalt", "Duchy of Brunswick", "Duchy of Holstein", "Duchy of Nassau", "Duchy of Schleswig", "Electorate of Hesse", "Free City of Bremen", "Free City of Hamburg", "Free City of Lübeck", "Grand Duchy of Oldenburg", "Kingdom of Hanover", "Kingdom of Saxony", "Lippe", "Mecklenburg-Schwerin", "Mecklenburg-Strelitz", "Schaumburg-Lippe", "Thuringian states", "Waldeck"];
 export const SNAPS = [
-  [1900, 890, 1912], [1914, 1913, 1919],
+  [1900, 880, 1912], [1914, 1913, 1919],
   [1920, 1920, 1929], [1930, 1930, 1937], [1938, 1938, 1944], [1945, 1945, 1945],
 ];
 
@@ -118,7 +118,7 @@ export const EVENTS = {
     { y: 1858, m: ["Império Russo", "x:ru", ["Russian Empire", "Amur"]] }, // Tratado de Aigun, 28/mai/1858
     { y: 1860, m: ["Império Russo", "x:ru", ["Russian Empire", "Ussuri"]] }, // Convenção de Pequim, 14/nov/1860
     { y: 1875, m: ["Império Russo", "x:ru", ["Russian Empire", "Sakhalin"]] }, // Tratado de São Petersburgo (1875): Sacalina russa, Curilas japonesas
-    { y: 800, y1: 1874, m: ["Império Russo", "x:ru", ["Russian Empire", "North Kurils"]] }, // Tratado de Shimoda (1855): Urup e ao norte russas
+    { y: 1711, y1: 1874, m: ["Império Russo", "x:ru", ["Russian Empire", "North Kurils"]] }, // Tratado de Shimoda (1855): Urup e ao norte russas
     { y: 1875, m: ["Império do Japão", "x:jp", ["Imperial Japan", "North Kurils"]] },
     { y: 1849, y1: 1852, m: ["Índia (Companhia Britânica das Índias Orientais)", "blank", ["British Raj", "Punjab", "Peshawar", "Sind", "Kashmir"]] }, // Império Sikh anexado em 2/abr/1849
     { y: 1853, y1: 1855, m: ["Índia (Companhia Britânica das Índias Orientais)", "blank", ["British Raj", "Pegu", "Punjab", "Peshawar", "Sind", "Kashmir"]] }, // anexação de Pegu proclamada em 20/jan/1853
@@ -507,7 +507,7 @@ export const EVENTS = {
       o: { "Kingdom of Bavaria": null, "Kingdom of Württemberg": null, "Grand Duchy of Baden": null, "Grand Duchy of Hesse": null } }, // Tratados de Novembro de 1870, em vigor em 1/jan/1871; o Alto Hesse já era da Confederação
     { y: 1867, y1: 1870, m: ["Confederação da Alemanha do Norte", "blank", ["Germany", ...NORTH1866]] },
     { y: 1871, m: ["Império Alemão", "h:de_emp", ["Germany", ...NORTH1866, "Kingdom of Bavaria", "Kingdom of Württemberg", "Grand Duchy of Baden", "Grand Duchy of Hesse", "Alsace-Lorraine"]] }, // Tratado de Frankfurt, 10/mai/1871
-    { y: 800, y1: 1869, m: ["França", "x:fr", ["France", "Alsace-Lorraine"]] },
+    { y: 1648, y1: 1869, m: ["França", "x:fr", ["France", "Alsace-Lorraine"]] }, // Vestfália (1648)
     { y: 1870, y1: 1870, r: { "Alsace-Lorraine": "Alsácia-Lorena (Guerra Franco-Prussiana)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } },
     { y: 800, y1: 1869, r: { "Papal States": "Estados Papais" }, f: { "Papal States": "blank" }, o: { "Papal States": null } }, // Roma tomada em 20/set/1870
     { y: 1870, m: ["Reino da Itália", "h:it_sav", ["Italy", "Papal States"]] },
@@ -659,7 +659,7 @@ export const EVENTS = {
     // revisão 1841–1845 (situação em 31/dez)
     ...yearly(1821, 1844, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]), // Flórida transferida pelo Tratado Adams–Onís (em vigor em 22/fev/1821)
     ...yearly(1803, 1820, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]),
-    ...yearly(890, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
+    ...yearly(880, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
     ...yearly(1845, 1845, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas"]), // Texas anexado em 29/dez/1845
     ...yearly(1846, 1847, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas", "Oregon"]), // Tratado do Oregon, 15/jun/1846
     { y: 1836, y1: 1844, r: { "Texas": "República do Texas" }, f: { "Texas": "h:texas" }, o: { "Texas": null } }, // Lone Star Flag de 1839
@@ -1052,7 +1052,8 @@ export const EVENTS = {
       o: { "Romania": null, "Wallachia": null, "Netherlands": null, "Electorate of Hesse": null, "Kingdom of Hanover": null, "Dubrovnik": null, "Cape Colony": "República Batava", "Netherlands Indies": "República Batava", "Netherlands Antilles": "República Batava" } }), // reis da Baviera e de Württemberg em 1/jan/1806; Reino da Holanda em 5/jun/1806; Cabo britânico em 8/jan/1806; Hanôver cedido à Prússia em dez/1805, ocupado no início de 1806
     ...perYear(1806, 1806, { m: ["Reino da Prússia (invasão francesa)", "blank", ["Germany", "Altmark", "Posen", "Congress Poland"]], o: { "Germany": null } }), // Berlim ocupada em 27/out/1806; o rei refugiado na Prússia Oriental; franceses na Polônia no fim de 1806
     ...perYear(1805, 1808, { r: { "Lucca": "Principado de Lucca e Piombino" }, f: { "Lucca": "blank" }, o: { "Lucca": null } }), // Estado-cliente de 1805; parte da Toscana (francesa) desde 3/mar/1809
-    ...perYear(800, 1807, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria"]], o: { "Papal States": null } }), // bandeira amarela e vermelha sem descrição exata
+    ...perYear(800, 1197, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria"]], o: { "Papal States": null } }),
+    ...perYear(1198, 1807, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria"]], o: { "Papal States": null } }), /*fixo*/ // Espoleto submetido a Inocêncio III em 1198 // bandeira amarela e vermelha sem descrição exata
     ...perYear(1714, 1807, { m: ["Espanha", "x:es", ["Spain", "Catalonia"]] }), /*fixo*/ // aliada da França até 1808; Barcelona caiu em 11/set/1714
     ...perYear(800, 1807, { r: { "Sierra Leone GB": "Serra Leoa (assentamento de Freetown)" }, f: { "Sierra Leone GB": "blank" }, o: { "Sierra Leone GB": null } }), // colônia da Coroa em 1/jan/1808
     // nomes anacrônicos corrigidos (fontes: Wikipedia)
@@ -62440,7 +62441,7 @@ export const EVENTS = {
     ...perYear(1197, 1197, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1197, 1197, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1197, 1197, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1197, 1197, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1197, 1197, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1197, 1197, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1197, 1197, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1197, 1197, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -62541,7 +62542,7 @@ export const EVENTS = {
     ...perYear(1196, 1196, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1196, 1196, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1196, 1196, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1196, 1196, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1196, 1196, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1196, 1196, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1196, 1196, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1196, 1196, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -62642,7 +62643,7 @@ export const EVENTS = {
     ...perYear(1195, 1195, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1195, 1195, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1195, 1195, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1195, 1195, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1195, 1195, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1195, 1195, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1195, 1195, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1195, 1195, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -62743,7 +62744,7 @@ export const EVENTS = {
     ...perYear(1194, 1194, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1194, 1194, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1194, 1194, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1194, 1194, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1194, 1194, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1194, 1194, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1194, 1194, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1194, 1194, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -62844,7 +62845,7 @@ export const EVENTS = {
     ...perYear(1193, 1193, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1193, 1193, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1193, 1193, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1193, 1193, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1193, 1193, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1193, 1193, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1193, 1193, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1193, 1193, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -62945,7 +62946,7 @@ export const EVENTS = {
     ...perYear(1192, 1192, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1192, 1192, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1192, 1192, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1192, 1192, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1192, 1192, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1192, 1192, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1192, 1192, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1192, 1192, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63046,7 +63047,7 @@ export const EVENTS = {
     ...perYear(1191, 1191, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1191, 1191, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1191, 1191, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1191, 1191, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1191, 1191, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1191, 1191, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1191, 1191, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1191, 1191, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63147,7 +63148,7 @@ export const EVENTS = {
     ...perYear(1190, 1190, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1190, 1190, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1190, 1190, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1190, 1190, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1190, 1190, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1190, 1190, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1190, 1190, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1190, 1190, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63248,7 +63249,7 @@ export const EVENTS = {
     ...perYear(1189, 1189, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1189, 1189, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1189, 1189, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1189, 1189, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1189, 1189, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1189, 1189, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1189, 1189, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1189, 1189, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63349,7 +63350,7 @@ export const EVENTS = {
     ...perYear(1188, 1188, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1188, 1188, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1188, 1188, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1188, 1188, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1188, 1188, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1188, 1188, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1188, 1188, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1188, 1188, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63450,7 +63451,7 @@ export const EVENTS = {
     ...perYear(1187, 1187, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1187, 1187, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1187, 1187, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1187, 1187, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1187, 1187, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1187, 1187, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1187, 1187, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1187, 1187, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63551,7 +63552,7 @@ export const EVENTS = {
     ...perYear(1186, 1186, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1186, 1186, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1186, 1186, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1186, 1186, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1186, 1186, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1186, 1186, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1186, 1186, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1186, 1186, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63652,7 +63653,7 @@ export const EVENTS = {
     ...perYear(1185, 1185, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1185, 1185, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1185, 1185, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1185, 1185, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1185, 1185, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1185, 1185, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1185, 1185, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1185, 1185, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63753,7 +63754,7 @@ export const EVENTS = {
     ...perYear(1184, 1184, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1184, 1184, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1184, 1184, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1184, 1184, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1184, 1184, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1184, 1184, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1184, 1184, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1184, 1184, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63854,7 +63855,7 @@ export const EVENTS = {
     ...perYear(1183, 1183, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1183, 1183, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1183, 1183, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1183, 1183, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1183, 1183, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1183, 1183, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1183, 1183, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1183, 1183, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -63955,7 +63956,7 @@ export const EVENTS = {
     ...perYear(1182, 1182, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1182, 1182, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1182, 1182, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1182, 1182, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1182, 1182, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1182, 1182, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1182, 1182, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1182, 1182, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64056,7 +64057,7 @@ export const EVENTS = {
     ...perYear(1181, 1181, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1181, 1181, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1181, 1181, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1181, 1181, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1181, 1181, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1181, 1181, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1181, 1181, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1181, 1181, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64157,7 +64158,7 @@ export const EVENTS = {
     ...perYear(1180, 1180, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1180, 1180, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1180, 1180, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1180, 1180, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1180, 1180, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1180, 1180, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1180, 1180, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1180, 1180, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64258,7 +64259,7 @@ export const EVENTS = {
     ...perYear(1179, 1179, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1179, 1179, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1179, 1179, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1179, 1179, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1179, 1179, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1179, 1179, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1179, 1179, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1179, 1179, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64359,7 +64360,7 @@ export const EVENTS = {
     ...perYear(1178, 1178, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1178, 1178, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1178, 1178, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1178, 1178, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1178, 1178, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1178, 1178, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1178, 1178, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1178, 1178, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64460,7 +64461,7 @@ export const EVENTS = {
     ...perYear(1177, 1177, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1177, 1177, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1177, 1177, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1177, 1177, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1177, 1177, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1177, 1177, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1177, 1177, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1177, 1177, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64561,7 +64562,7 @@ export const EVENTS = {
     ...perYear(1176, 1176, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1176, 1176, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1176, 1176, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1176, 1176, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1176, 1176, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1176, 1176, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1176, 1176, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1176, 1176, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64662,7 +64663,7 @@ export const EVENTS = {
     ...perYear(1175, 1175, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1175, 1175, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1175, 1175, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1175, 1175, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1175, 1175, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1175, 1175, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1175, 1175, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1175, 1175, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64763,7 +64764,7 @@ export const EVENTS = {
     ...perYear(1174, 1174, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1174, 1174, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1174, 1174, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1174, 1174, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1174, 1174, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1174, 1174, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1174, 1174, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1174, 1174, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64864,7 +64865,7 @@ export const EVENTS = {
     ...perYear(1173, 1173, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1173, 1173, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1173, 1173, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1173, 1173, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1173, 1173, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1173, 1173, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1173, 1173, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1173, 1173, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -64965,7 +64966,7 @@ export const EVENTS = {
     ...perYear(1172, 1172, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1172, 1172, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1172, 1172, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1172, 1172, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1172, 1172, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1172, 1172, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1172, 1172, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1172, 1172, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65066,7 +65067,7 @@ export const EVENTS = {
     ...perYear(1171, 1171, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1171, 1171, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1171, 1171, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1171, 1171, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1171, 1171, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1171, 1171, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1171, 1171, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1171, 1171, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65167,7 +65168,7 @@ export const EVENTS = {
     ...perYear(1170, 1170, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1170, 1170, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1170, 1170, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1170, 1170, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1170, 1170, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1170, 1170, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1170, 1170, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1170, 1170, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65268,7 +65269,7 @@ export const EVENTS = {
     ...perYear(1169, 1169, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1169, 1169, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1169, 1169, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1169, 1169, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1169, 1169, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1169, 1169, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1169, 1169, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1169, 1169, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65369,7 +65370,7 @@ export const EVENTS = {
     ...perYear(1168, 1168, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1168, 1168, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1168, 1168, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1168, 1168, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1168, 1168, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1168, 1168, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1168, 1168, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1168, 1168, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65470,7 +65471,7 @@ export const EVENTS = {
     ...perYear(1167, 1167, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1167, 1167, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1167, 1167, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1167, 1167, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1167, 1167, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1167, 1167, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1167, 1167, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1167, 1167, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65571,7 +65572,7 @@ export const EVENTS = {
     ...perYear(1166, 1166, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1166, 1166, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1166, 1166, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1166, 1166, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1166, 1166, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1166, 1166, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1166, 1166, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1166, 1166, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65672,7 +65673,7 @@ export const EVENTS = {
     ...perYear(1165, 1165, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1165, 1165, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1165, 1165, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1165, 1165, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1165, 1165, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1165, 1165, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1165, 1165, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1165, 1165, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65773,7 +65774,7 @@ export const EVENTS = {
     ...perYear(1164, 1164, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1164, 1164, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1164, 1164, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1164, 1164, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1164, 1164, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1164, 1164, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1164, 1164, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1164, 1164, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65874,7 +65875,7 @@ export const EVENTS = {
     ...perYear(1163, 1163, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1163, 1163, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1163, 1163, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1163, 1163, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1163, 1163, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1163, 1163, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1163, 1163, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1163, 1163, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -65975,7 +65976,7 @@ export const EVENTS = {
     ...perYear(1162, 1162, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1162, 1162, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1162, 1162, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1162, 1162, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1162, 1162, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1162, 1162, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1162, 1162, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1162, 1162, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66076,7 +66077,7 @@ export const EVENTS = {
     ...perYear(1161, 1161, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1161, 1161, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1161, 1161, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1161, 1161, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1161, 1161, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1161, 1161, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1161, 1161, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1161, 1161, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66177,7 +66178,7 @@ export const EVENTS = {
     ...perYear(1160, 1160, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1160, 1160, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1160, 1160, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1160, 1160, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1160, 1160, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1160, 1160, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1160, 1160, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1160, 1160, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66278,7 +66279,7 @@ export const EVENTS = {
     ...perYear(1159, 1159, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1159, 1159, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1159, 1159, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1159, 1159, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1159, 1159, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1159, 1159, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1159, 1159, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1159, 1159, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66379,7 +66380,7 @@ export const EVENTS = {
     ...perYear(1158, 1158, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1158, 1158, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1158, 1158, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1158, 1158, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1158, 1158, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1158, 1158, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1158, 1158, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1158, 1158, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66480,7 +66481,7 @@ export const EVENTS = {
     ...perYear(1157, 1157, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1157, 1157, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1157, 1157, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1157, 1157, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1157, 1157, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1157, 1157, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1157, 1157, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1157, 1157, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66581,7 +66582,7 @@ export const EVENTS = {
     ...perYear(1156, 1156, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1156, 1156, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1156, 1156, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1156, 1156, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1156, 1156, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1156, 1156, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1156, 1156, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1156, 1156, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66682,7 +66683,7 @@ export const EVENTS = {
     ...perYear(1155, 1155, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1155, 1155, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1155, 1155, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1155, 1155, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1155, 1155, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1155, 1155, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1155, 1155, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1155, 1155, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66783,7 +66784,7 @@ export const EVENTS = {
     ...perYear(1154, 1154, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1154, 1154, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1154, 1154, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1154, 1154, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1154, 1154, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1154, 1154, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1154, 1154, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1154, 1154, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66884,7 +66885,7 @@ export const EVENTS = {
     ...perYear(1153, 1153, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1153, 1153, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1153, 1153, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1153, 1153, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1153, 1153, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1153, 1153, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1153, 1153, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1153, 1153, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -66985,7 +66986,7 @@ export const EVENTS = {
     ...perYear(1152, 1152, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1152, 1152, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1152, 1152, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1152, 1152, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1152, 1152, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1152, 1152, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1152, 1152, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1152, 1152, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67086,7 +67087,7 @@ export const EVENTS = {
     ...perYear(1151, 1151, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1151, 1151, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1151, 1151, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1151, 1151, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1151, 1151, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1151, 1151, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1151, 1151, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1151, 1151, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67187,7 +67188,7 @@ export const EVENTS = {
     ...perYear(1150, 1150, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1150, 1150, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1150, 1150, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1150, 1150, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1150, 1150, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1150, 1150, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1150, 1150, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1150, 1150, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67288,7 +67289,7 @@ export const EVENTS = {
     ...perYear(1149, 1149, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1149, 1149, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1149, 1149, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1149, 1149, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1149, 1149, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1149, 1149, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1149, 1149, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1149, 1149, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67389,7 +67390,7 @@ export const EVENTS = {
     ...perYear(1148, 1148, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1148, 1148, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1148, 1148, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1148, 1148, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1148, 1148, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1148, 1148, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1148, 1148, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1148, 1148, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67490,7 +67491,7 @@ export const EVENTS = {
     ...perYear(1147, 1147, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1147, 1147, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1147, 1147, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1147, 1147, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1147, 1147, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1147, 1147, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1147, 1147, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1147, 1147, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67591,7 +67592,7 @@ export const EVENTS = {
     ...perYear(1146, 1146, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1146, 1146, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1146, 1146, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1146, 1146, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1146, 1146, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1146, 1146, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1146, 1146, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1146, 1146, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67692,7 +67693,7 @@ export const EVENTS = {
     ...perYear(1145, 1145, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1145, 1145, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1145, 1145, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1145, 1145, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1145, 1145, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1145, 1145, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1145, 1145, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1145, 1145, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67793,7 +67794,7 @@ export const EVENTS = {
     ...perYear(1144, 1144, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1144, 1144, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1144, 1144, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1144, 1144, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1144, 1144, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1144, 1144, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1144, 1144, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1144, 1144, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67894,7 +67895,7 @@ export const EVENTS = {
     ...perYear(1143, 1143, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1143, 1143, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1143, 1143, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1143, 1143, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1143, 1143, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1143, 1143, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1143, 1143, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1143, 1143, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -67995,7 +67996,7 @@ export const EVENTS = {
     ...perYear(1142, 1142, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1142, 1142, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1142, 1142, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1142, 1142, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1142, 1142, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1142, 1142, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1142, 1142, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1142, 1142, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68096,7 +68097,7 @@ export const EVENTS = {
     ...perYear(1141, 1141, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1141, 1141, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1141, 1141, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1141, 1141, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1141, 1141, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1141, 1141, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1141, 1141, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1141, 1141, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68197,7 +68198,7 @@ export const EVENTS = {
     ...perYear(1140, 1140, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1140, 1140, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1140, 1140, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1140, 1140, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1140, 1140, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1140, 1140, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1140, 1140, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1140, 1140, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68298,7 +68299,7 @@ export const EVENTS = {
     ...perYear(1139, 1139, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1139, 1139, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1139, 1139, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1139, 1139, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1139, 1139, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1139, 1139, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1139, 1139, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1139, 1139, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68399,7 +68400,7 @@ export const EVENTS = {
     ...perYear(1138, 1138, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1138, 1138, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1138, 1138, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1138, 1138, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1138, 1138, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1138, 1138, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1138, 1138, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1138, 1138, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68500,7 +68501,7 @@ export const EVENTS = {
     ...perYear(1137, 1137, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1137, 1137, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1137, 1137, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1137, 1137, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1137, 1137, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1137, 1137, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1137, 1137, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1137, 1137, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68601,7 +68602,7 @@ export const EVENTS = {
     ...perYear(1136, 1136, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1136, 1136, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1136, 1136, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1136, 1136, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1136, 1136, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1136, 1136, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1136, 1136, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1136, 1136, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68702,7 +68703,7 @@ export const EVENTS = {
     ...perYear(1135, 1135, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1135, 1135, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1135, 1135, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1135, 1135, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1135, 1135, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1135, 1135, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1135, 1135, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1135, 1135, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68803,7 +68804,7 @@ export const EVENTS = {
     ...perYear(1134, 1134, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1134, 1134, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1134, 1134, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1134, 1134, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1134, 1134, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1134, 1134, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1134, 1134, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1134, 1134, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -68904,7 +68905,7 @@ export const EVENTS = {
     ...perYear(1133, 1133, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1133, 1133, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1133, 1133, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1133, 1133, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1133, 1133, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1133, 1133, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1133, 1133, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1133, 1133, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69005,7 +69006,7 @@ export const EVENTS = {
     ...perYear(1132, 1132, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1132, 1132, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1132, 1132, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1132, 1132, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1132, 1132, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1132, 1132, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1132, 1132, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1132, 1132, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69106,7 +69107,7 @@ export const EVENTS = {
     ...perYear(1131, 1131, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1131, 1131, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1131, 1131, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1131, 1131, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1131, 1131, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1131, 1131, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1131, 1131, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1131, 1131, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69207,7 +69208,7 @@ export const EVENTS = {
     ...perYear(1130, 1130, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1130, 1130, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1130, 1130, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1130, 1130, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1130, 1130, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1130, 1130, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1130, 1130, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1130, 1130, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69308,7 +69309,7 @@ export const EVENTS = {
     ...perYear(1129, 1129, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1129, 1129, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1129, 1129, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1129, 1129, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1129, 1129, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1129, 1129, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1129, 1129, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1129, 1129, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69409,7 +69410,7 @@ export const EVENTS = {
     ...perYear(1128, 1128, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1128, 1128, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1128, 1128, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1128, 1128, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1128, 1128, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1128, 1128, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1128, 1128, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1128, 1128, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69510,7 +69511,7 @@ export const EVENTS = {
     ...perYear(1127, 1127, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1127, 1127, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1127, 1127, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1127, 1127, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1127, 1127, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1127, 1127, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1127, 1127, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1127, 1127, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69611,7 +69612,7 @@ export const EVENTS = {
     ...perYear(1126, 1126, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1126, 1126, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1126, 1126, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1126, 1126, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1126, 1126, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1126, 1126, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1126, 1126, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1126, 1126, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69712,7 +69713,7 @@ export const EVENTS = {
     ...perYear(1125, 1125, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1125, 1125, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1125, 1125, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1125, 1125, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1125, 1125, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1125, 1125, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1125, 1125, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1125, 1125, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69813,7 +69814,7 @@ export const EVENTS = {
     ...perYear(1124, 1124, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1124, 1124, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1124, 1124, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1124, 1124, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1124, 1124, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1124, 1124, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1124, 1124, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1124, 1124, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -69914,7 +69915,7 @@ export const EVENTS = {
     ...perYear(1123, 1123, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1123, 1123, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1123, 1123, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1123, 1123, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1123, 1123, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1123, 1123, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1123, 1123, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1123, 1123, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70015,7 +70016,7 @@ export const EVENTS = {
     ...perYear(1122, 1122, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1122, 1122, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1122, 1122, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1122, 1122, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1122, 1122, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1122, 1122, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1122, 1122, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1122, 1122, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70116,7 +70117,7 @@ export const EVENTS = {
     ...perYear(1121, 1121, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1121, 1121, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1121, 1121, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1121, 1121, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1121, 1121, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1121, 1121, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1121, 1121, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1121, 1121, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70217,7 +70218,7 @@ export const EVENTS = {
     ...perYear(1120, 1120, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1120, 1120, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1120, 1120, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1120, 1120, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1120, 1120, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1120, 1120, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1120, 1120, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1120, 1120, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70318,7 +70319,7 @@ export const EVENTS = {
     ...perYear(1119, 1119, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1119, 1119, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1119, 1119, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1119, 1119, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1119, 1119, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1119, 1119, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1119, 1119, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1119, 1119, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70419,7 +70420,7 @@ export const EVENTS = {
     ...perYear(1118, 1118, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1118, 1118, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1118, 1118, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1118, 1118, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1118, 1118, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1118, 1118, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1118, 1118, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1118, 1118, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70520,7 +70521,7 @@ export const EVENTS = {
     ...perYear(1117, 1117, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1117, 1117, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1117, 1117, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1117, 1117, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1117, 1117, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1117, 1117, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1117, 1117, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1117, 1117, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70621,7 +70622,7 @@ export const EVENTS = {
     ...perYear(1116, 1116, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1116, 1116, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1116, 1116, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1116, 1116, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1116, 1116, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1116, 1116, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1116, 1116, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1116, 1116, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70722,7 +70723,7 @@ export const EVENTS = {
     ...perYear(1115, 1115, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1115, 1115, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1115, 1115, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1115, 1115, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1115, 1115, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1115, 1115, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1115, 1115, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1115, 1115, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70823,7 +70824,7 @@ export const EVENTS = {
     ...perYear(1114, 1114, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1114, 1114, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1114, 1114, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1114, 1114, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1114, 1114, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1114, 1114, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1114, 1114, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1114, 1114, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -70924,7 +70925,7 @@ export const EVENTS = {
     ...perYear(1113, 1113, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1113, 1113, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1113, 1113, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1113, 1113, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1113, 1113, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1113, 1113, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1113, 1113, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1113, 1113, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71025,7 +71026,7 @@ export const EVENTS = {
     ...perYear(1112, 1112, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1112, 1112, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1112, 1112, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1112, 1112, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1112, 1112, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1112, 1112, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1112, 1112, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1112, 1112, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71126,7 +71127,7 @@ export const EVENTS = {
     ...perYear(1111, 1111, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1111, 1111, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1111, 1111, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1111, 1111, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1111, 1111, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1111, 1111, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1111, 1111, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1111, 1111, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71227,7 +71228,7 @@ export const EVENTS = {
     ...perYear(1110, 1110, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1110, 1110, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1110, 1110, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1110, 1110, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1110, 1110, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1110, 1110, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1110, 1110, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1110, 1110, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71328,7 +71329,7 @@ export const EVENTS = {
     ...perYear(1109, 1109, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1109, 1109, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1109, 1109, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1109, 1109, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1109, 1109, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1109, 1109, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1109, 1109, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1109, 1109, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71429,7 +71430,7 @@ export const EVENTS = {
     ...perYear(1108, 1108, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1108, 1108, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1108, 1108, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1108, 1108, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1108, 1108, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1108, 1108, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1108, 1108, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1108, 1108, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71530,7 +71531,7 @@ export const EVENTS = {
     ...perYear(1107, 1107, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1107, 1107, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1107, 1107, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1107, 1107, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1107, 1107, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1107, 1107, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1107, 1107, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1107, 1107, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71631,7 +71632,7 @@ export const EVENTS = {
     ...perYear(1106, 1106, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1106, 1106, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1106, 1106, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1106, 1106, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1106, 1106, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1106, 1106, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1106, 1106, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1106, 1106, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71732,7 +71733,7 @@ export const EVENTS = {
     ...perYear(1105, 1105, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1105, 1105, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1105, 1105, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1105, 1105, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1105, 1105, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1105, 1105, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1105, 1105, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1105, 1105, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71833,7 +71834,7 @@ export const EVENTS = {
     ...perYear(1104, 1104, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1104, 1104, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1104, 1104, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1104, 1104, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1104, 1104, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1104, 1104, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1104, 1104, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1104, 1104, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -71934,7 +71935,7 @@ export const EVENTS = {
     ...perYear(1103, 1103, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1103, 1103, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1103, 1103, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1103, 1103, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1103, 1103, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1103, 1103, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1103, 1103, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1103, 1103, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72035,7 +72036,7 @@ export const EVENTS = {
     ...perYear(1102, 1102, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1102, 1102, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1102, 1102, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1102, 1102, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1102, 1102, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1102, 1102, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1102, 1102, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1102, 1102, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72136,7 +72137,7 @@ export const EVENTS = {
     ...perYear(1101, 1101, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1101, 1101, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1101, 1101, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1101, 1101, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1101, 1101, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1101, 1101, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1101, 1101, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1101, 1101, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72237,7 +72238,7 @@ export const EVENTS = {
     ...perYear(1100, 1100, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1100, 1100, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1100, 1100, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1100, 1100, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1100, 1100, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1100, 1100, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1100, 1100, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1100, 1100, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72338,7 +72339,7 @@ export const EVENTS = {
     ...perYear(1099, 1099, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1099, 1099, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1099, 1099, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1099, 1099, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1099, 1099, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1099, 1099, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1099, 1099, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1099, 1099, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72439,7 +72440,7 @@ export const EVENTS = {
     ...perYear(1098, 1098, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1098, 1098, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1098, 1098, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1098, 1098, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1098, 1098, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1098, 1098, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1098, 1098, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1098, 1098, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72540,7 +72541,7 @@ export const EVENTS = {
     ...perYear(1097, 1097, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1097, 1097, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1097, 1097, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1097, 1097, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1097, 1097, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1097, 1097, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1097, 1097, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1097, 1097, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72641,7 +72642,7 @@ export const EVENTS = {
     ...perYear(1096, 1096, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1096, 1096, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1096, 1096, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1096, 1096, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1096, 1096, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1096, 1096, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1096, 1096, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1096, 1096, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72742,7 +72743,7 @@ export const EVENTS = {
     ...perYear(1095, 1095, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1095, 1095, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1095, 1095, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1095, 1095, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1095, 1095, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1095, 1095, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1095, 1095, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1095, 1095, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72843,7 +72844,7 @@ export const EVENTS = {
     ...perYear(1094, 1094, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1094, 1094, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1094, 1094, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1094, 1094, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1094, 1094, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1094, 1094, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1094, 1094, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1094, 1094, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -72944,7 +72945,7 @@ export const EVENTS = {
     ...perYear(1093, 1093, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1093, 1093, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1093, 1093, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1093, 1093, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1093, 1093, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1093, 1093, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1093, 1093, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1093, 1093, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73045,7 +73046,7 @@ export const EVENTS = {
     ...perYear(1092, 1092, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1092, 1092, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1092, 1092, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1092, 1092, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1092, 1092, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1092, 1092, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1092, 1092, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1092, 1092, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73146,7 +73147,7 @@ export const EVENTS = {
     ...perYear(1091, 1091, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1091, 1091, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1091, 1091, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1091, 1091, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1091, 1091, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1091, 1091, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1091, 1091, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1091, 1091, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73247,7 +73248,7 @@ export const EVENTS = {
     ...perYear(1090, 1090, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1090, 1090, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1090, 1090, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1090, 1090, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1090, 1090, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1090, 1090, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1090, 1090, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1090, 1090, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73348,7 +73349,7 @@ export const EVENTS = {
     ...perYear(1089, 1089, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1089, 1089, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1089, 1089, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1089, 1089, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1089, 1089, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1089, 1089, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1089, 1089, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1089, 1089, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73449,7 +73450,7 @@ export const EVENTS = {
     ...perYear(1088, 1088, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1088, 1088, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1088, 1088, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1088, 1088, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1088, 1088, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1088, 1088, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1088, 1088, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1088, 1088, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73550,7 +73551,7 @@ export const EVENTS = {
     ...perYear(1087, 1087, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1087, 1087, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1087, 1087, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1087, 1087, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1087, 1087, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1087, 1087, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1087, 1087, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1087, 1087, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73651,7 +73652,7 @@ export const EVENTS = {
     ...perYear(1086, 1086, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1086, 1086, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1086, 1086, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1086, 1086, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1086, 1086, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1086, 1086, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1086, 1086, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1086, 1086, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73752,7 +73753,7 @@ export const EVENTS = {
     ...perYear(1085, 1085, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1085, 1085, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1085, 1085, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1085, 1085, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1085, 1085, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1085, 1085, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1085, 1085, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1085, 1085, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73853,7 +73854,7 @@ export const EVENTS = {
     ...perYear(1084, 1084, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1084, 1084, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1084, 1084, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1084, 1084, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1084, 1084, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1084, 1084, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1084, 1084, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1084, 1084, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -73954,7 +73955,7 @@ export const EVENTS = {
     ...perYear(1083, 1083, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1083, 1083, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1083, 1083, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1083, 1083, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1083, 1083, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1083, 1083, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1083, 1083, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1083, 1083, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74055,7 +74056,7 @@ export const EVENTS = {
     ...perYear(1082, 1082, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1082, 1082, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1082, 1082, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1082, 1082, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1082, 1082, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1082, 1082, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1082, 1082, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1082, 1082, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74156,7 +74157,7 @@ export const EVENTS = {
     ...perYear(1081, 1081, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1081, 1081, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1081, 1081, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1081, 1081, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1081, 1081, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1081, 1081, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1081, 1081, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1081, 1081, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74257,7 +74258,7 @@ export const EVENTS = {
     ...perYear(1080, 1080, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1080, 1080, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1080, 1080, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1080, 1080, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1080, 1080, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1080, 1080, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1080, 1080, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1080, 1080, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74358,7 +74359,7 @@ export const EVENTS = {
     ...perYear(1079, 1079, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1079, 1079, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1079, 1079, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1079, 1079, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1079, 1079, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1079, 1079, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1079, 1079, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1079, 1079, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74459,7 +74460,7 @@ export const EVENTS = {
     ...perYear(1078, 1078, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1078, 1078, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1078, 1078, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1078, 1078, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1078, 1078, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1078, 1078, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1078, 1078, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1078, 1078, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74560,7 +74561,7 @@ export const EVENTS = {
     ...perYear(1077, 1077, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1077, 1077, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1077, 1077, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1077, 1077, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1077, 1077, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1077, 1077, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1077, 1077, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1077, 1077, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74661,7 +74662,7 @@ export const EVENTS = {
     ...perYear(1076, 1076, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1076, 1076, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1076, 1076, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1076, 1076, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1076, 1076, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1076, 1076, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1076, 1076, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1076, 1076, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74762,7 +74763,7 @@ export const EVENTS = {
     ...perYear(1075, 1075, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1075, 1075, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1075, 1075, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1075, 1075, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1075, 1075, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1075, 1075, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1075, 1075, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1075, 1075, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74863,7 +74864,7 @@ export const EVENTS = {
     ...perYear(1074, 1074, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1074, 1074, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1074, 1074, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1074, 1074, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1074, 1074, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1074, 1074, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1074, 1074, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1074, 1074, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -74964,7 +74965,7 @@ export const EVENTS = {
     ...perYear(1073, 1073, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1073, 1073, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1073, 1073, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1073, 1073, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1073, 1073, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1073, 1073, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1073, 1073, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1073, 1073, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75065,7 +75066,7 @@ export const EVENTS = {
     ...perYear(1072, 1072, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1072, 1072, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1072, 1072, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1072, 1072, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1072, 1072, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1072, 1072, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1072, 1072, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1072, 1072, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75166,7 +75167,7 @@ export const EVENTS = {
     ...perYear(1071, 1071, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1071, 1071, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1071, 1071, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1071, 1071, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1071, 1071, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1071, 1071, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1071, 1071, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1071, 1071, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75267,7 +75268,7 @@ export const EVENTS = {
     ...perYear(1070, 1070, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1070, 1070, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1070, 1070, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1070, 1070, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1070, 1070, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1070, 1070, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1070, 1070, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1070, 1070, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75368,7 +75369,7 @@ export const EVENTS = {
     ...perYear(1069, 1069, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1069, 1069, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1069, 1069, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1069, 1069, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1069, 1069, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1069, 1069, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1069, 1069, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1069, 1069, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75469,7 +75470,7 @@ export const EVENTS = {
     ...perYear(1068, 1068, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1068, 1068, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1068, 1068, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1068, 1068, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1068, 1068, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1068, 1068, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1068, 1068, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1068, 1068, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75570,7 +75571,7 @@ export const EVENTS = {
     ...perYear(1067, 1067, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1067, 1067, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1067, 1067, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1067, 1067, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1067, 1067, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1067, 1067, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1067, 1067, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1067, 1067, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75671,7 +75672,7 @@ export const EVENTS = {
     ...perYear(1066, 1066, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1066, 1066, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1066, 1066, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1066, 1066, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1066, 1066, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1066, 1066, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1066, 1066, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1066, 1066, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75772,7 +75773,7 @@ export const EVENTS = {
     ...perYear(1065, 1065, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1065, 1065, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1065, 1065, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1065, 1065, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1065, 1065, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1065, 1065, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1065, 1065, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1065, 1065, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75873,7 +75874,7 @@ export const EVENTS = {
     ...perYear(1064, 1064, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1064, 1064, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1064, 1064, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1064, 1064, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1064, 1064, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1064, 1064, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1064, 1064, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1064, 1064, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -75974,7 +75975,7 @@ export const EVENTS = {
     ...perYear(1063, 1063, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1063, 1063, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1063, 1063, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1063, 1063, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1063, 1063, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1063, 1063, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1063, 1063, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1063, 1063, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76075,7 +76076,7 @@ export const EVENTS = {
     ...perYear(1062, 1062, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1062, 1062, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1062, 1062, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1062, 1062, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1062, 1062, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1062, 1062, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1062, 1062, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1062, 1062, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76176,7 +76177,7 @@ export const EVENTS = {
     ...perYear(1061, 1061, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1061, 1061, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1061, 1061, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1061, 1061, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1061, 1061, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1061, 1061, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1061, 1061, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1061, 1061, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76277,7 +76278,7 @@ export const EVENTS = {
     ...perYear(1060, 1060, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1060, 1060, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1060, 1060, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1060, 1060, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1060, 1060, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1060, 1060, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1060, 1060, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1060, 1060, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76378,7 +76379,7 @@ export const EVENTS = {
     ...perYear(1059, 1059, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1059, 1059, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1059, 1059, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1059, 1059, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1059, 1059, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1059, 1059, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1059, 1059, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1059, 1059, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76479,7 +76480,7 @@ export const EVENTS = {
     ...perYear(1058, 1058, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1058, 1058, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1058, 1058, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1058, 1058, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1058, 1058, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1058, 1058, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1058, 1058, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1058, 1058, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76580,7 +76581,7 @@ export const EVENTS = {
     ...perYear(1057, 1057, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1057, 1057, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1057, 1057, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1057, 1057, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1057, 1057, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1057, 1057, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1057, 1057, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1057, 1057, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76681,7 +76682,7 @@ export const EVENTS = {
     ...perYear(1056, 1056, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1056, 1056, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1056, 1056, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1056, 1056, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1056, 1056, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1056, 1056, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1056, 1056, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1056, 1056, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76782,7 +76783,7 @@ export const EVENTS = {
     ...perYear(1055, 1055, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1055, 1055, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1055, 1055, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1055, 1055, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1055, 1055, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1055, 1055, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1055, 1055, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1055, 1055, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76883,7 +76884,7 @@ export const EVENTS = {
     ...perYear(1054, 1054, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1054, 1054, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1054, 1054, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1054, 1054, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1054, 1054, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1054, 1054, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1054, 1054, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1054, 1054, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -76984,7 +76985,7 @@ export const EVENTS = {
     ...perYear(1053, 1053, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1053, 1053, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1053, 1053, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1053, 1053, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1053, 1053, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1053, 1053, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1053, 1053, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1053, 1053, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77085,7 +77086,7 @@ export const EVENTS = {
     ...perYear(1052, 1052, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1052, 1052, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1052, 1052, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1052, 1052, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1052, 1052, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1052, 1052, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1052, 1052, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1052, 1052, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77186,7 +77187,7 @@ export const EVENTS = {
     ...perYear(1051, 1051, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1051, 1051, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1051, 1051, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1051, 1051, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1051, 1051, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1051, 1051, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1051, 1051, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1051, 1051, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77287,7 +77288,7 @@ export const EVENTS = {
     ...perYear(1050, 1050, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1050, 1050, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1050, 1050, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1050, 1050, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1050, 1050, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1050, 1050, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1050, 1050, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1050, 1050, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77388,7 +77389,7 @@ export const EVENTS = {
     ...perYear(1049, 1049, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1049, 1049, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1049, 1049, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1049, 1049, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1049, 1049, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1049, 1049, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1049, 1049, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1049, 1049, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77489,7 +77490,7 @@ export const EVENTS = {
     ...perYear(1048, 1048, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1048, 1048, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1048, 1048, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1048, 1048, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1048, 1048, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1048, 1048, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1048, 1048, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1048, 1048, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77590,7 +77591,7 @@ export const EVENTS = {
     ...perYear(1047, 1047, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1047, 1047, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1047, 1047, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1047, 1047, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1047, 1047, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1047, 1047, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1047, 1047, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1047, 1047, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77691,7 +77692,7 @@ export const EVENTS = {
     ...perYear(1046, 1046, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1046, 1046, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1046, 1046, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1046, 1046, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1046, 1046, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1046, 1046, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1046, 1046, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1046, 1046, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77792,7 +77793,7 @@ export const EVENTS = {
     ...perYear(1045, 1045, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1045, 1045, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1045, 1045, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1045, 1045, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1045, 1045, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1045, 1045, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1045, 1045, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1045, 1045, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77893,7 +77894,7 @@ export const EVENTS = {
     ...perYear(1044, 1044, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1044, 1044, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1044, 1044, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1044, 1044, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1044, 1044, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1044, 1044, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1044, 1044, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1044, 1044, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -77994,7 +77995,7 @@ export const EVENTS = {
     ...perYear(1043, 1043, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1043, 1043, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1043, 1043, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1043, 1043, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1043, 1043, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1043, 1043, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1043, 1043, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1043, 1043, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78095,7 +78096,7 @@ export const EVENTS = {
     ...perYear(1042, 1042, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1042, 1042, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1042, 1042, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1042, 1042, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1042, 1042, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1042, 1042, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1042, 1042, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1042, 1042, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78196,7 +78197,7 @@ export const EVENTS = {
     ...perYear(1041, 1041, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1041, 1041, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1041, 1041, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1041, 1041, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1041, 1041, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1041, 1041, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1041, 1041, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1041, 1041, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78297,7 +78298,7 @@ export const EVENTS = {
     ...perYear(1040, 1040, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1040, 1040, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1040, 1040, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1040, 1040, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1040, 1040, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1040, 1040, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1040, 1040, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1040, 1040, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78398,7 +78399,7 @@ export const EVENTS = {
     ...perYear(1039, 1039, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1039, 1039, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1039, 1039, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1039, 1039, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1039, 1039, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1039, 1039, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1039, 1039, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1039, 1039, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78499,7 +78500,7 @@ export const EVENTS = {
     ...perYear(1038, 1038, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1038, 1038, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1038, 1038, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1038, 1038, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1038, 1038, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1038, 1038, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1038, 1038, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1038, 1038, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78600,7 +78601,7 @@ export const EVENTS = {
     ...perYear(1037, 1037, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1037, 1037, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1037, 1037, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1037, 1037, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1037, 1037, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1037, 1037, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1037, 1037, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1037, 1037, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78701,7 +78702,7 @@ export const EVENTS = {
     ...perYear(1036, 1036, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1036, 1036, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1036, 1036, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1036, 1036, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1036, 1036, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1036, 1036, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1036, 1036, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1036, 1036, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78802,7 +78803,7 @@ export const EVENTS = {
     ...perYear(1035, 1035, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1035, 1035, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1035, 1035, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1035, 1035, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1035, 1035, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1035, 1035, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1035, 1035, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1035, 1035, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -78903,7 +78904,7 @@ export const EVENTS = {
     ...perYear(1034, 1034, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1034, 1034, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1034, 1034, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1034, 1034, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1034, 1034, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1034, 1034, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1034, 1034, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1034, 1034, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79004,7 +79005,7 @@ export const EVENTS = {
     ...perYear(1033, 1033, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1033, 1033, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1033, 1033, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1033, 1033, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1033, 1033, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1033, 1033, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1033, 1033, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1033, 1033, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79105,7 +79106,7 @@ export const EVENTS = {
     ...perYear(1032, 1032, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1032, 1032, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1032, 1032, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1032, 1032, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1032, 1032, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1032, 1032, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1032, 1032, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1032, 1032, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79206,7 +79207,7 @@ export const EVENTS = {
     ...perYear(1031, 1031, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1031, 1031, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1031, 1031, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1031, 1031, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1031, 1031, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1031, 1031, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1031, 1031, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1031, 1031, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79307,7 +79308,7 @@ export const EVENTS = {
     ...perYear(1030, 1030, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1030, 1030, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1030, 1030, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1030, 1030, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1030, 1030, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1030, 1030, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1030, 1030, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1030, 1030, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79408,7 +79409,7 @@ export const EVENTS = {
     ...perYear(1029, 1029, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1029, 1029, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1029, 1029, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1029, 1029, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1029, 1029, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1029, 1029, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1029, 1029, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1029, 1029, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79509,7 +79510,7 @@ export const EVENTS = {
     ...perYear(1028, 1028, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1028, 1028, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1028, 1028, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1028, 1028, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1028, 1028, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1028, 1028, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1028, 1028, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1028, 1028, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79610,7 +79611,7 @@ export const EVENTS = {
     ...perYear(1027, 1027, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1027, 1027, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1027, 1027, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1027, 1027, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1027, 1027, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1027, 1027, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1027, 1027, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1027, 1027, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79711,7 +79712,7 @@ export const EVENTS = {
     ...perYear(1026, 1026, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1026, 1026, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1026, 1026, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1026, 1026, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1026, 1026, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1026, 1026, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1026, 1026, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1026, 1026, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79812,7 +79813,7 @@ export const EVENTS = {
     ...perYear(1025, 1025, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1025, 1025, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1025, 1025, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1025, 1025, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1025, 1025, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1025, 1025, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1025, 1025, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1025, 1025, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -79913,7 +79914,7 @@ export const EVENTS = {
     ...perYear(1024, 1024, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1024, 1024, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1024, 1024, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1024, 1024, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1024, 1024, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1024, 1024, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1024, 1024, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1024, 1024, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80014,7 +80015,7 @@ export const EVENTS = {
     ...perYear(1023, 1023, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1023, 1023, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1023, 1023, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1023, 1023, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1023, 1023, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1023, 1023, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1023, 1023, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1023, 1023, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80115,7 +80116,7 @@ export const EVENTS = {
     ...perYear(1022, 1022, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1022, 1022, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1022, 1022, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1022, 1022, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1022, 1022, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1022, 1022, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1022, 1022, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1022, 1022, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80216,7 +80217,7 @@ export const EVENTS = {
     ...perYear(1021, 1021, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1021, 1021, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1021, 1021, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1021, 1021, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1021, 1021, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1021, 1021, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1021, 1021, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1021, 1021, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80317,7 +80318,7 @@ export const EVENTS = {
     ...perYear(1020, 1020, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1020, 1020, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1020, 1020, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1020, 1020, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1020, 1020, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1020, 1020, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1020, 1020, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1020, 1020, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80418,7 +80419,7 @@ export const EVENTS = {
     ...perYear(1019, 1019, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1019, 1019, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1019, 1019, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1019, 1019, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1019, 1019, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1019, 1019, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1019, 1019, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1019, 1019, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80519,7 +80520,7 @@ export const EVENTS = {
     ...perYear(1018, 1018, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1018, 1018, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1018, 1018, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1018, 1018, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1018, 1018, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1018, 1018, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1018, 1018, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1018, 1018, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80620,7 +80621,7 @@ export const EVENTS = {
     ...perYear(1017, 1017, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1017, 1017, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1017, 1017, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1017, 1017, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1017, 1017, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1017, 1017, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1017, 1017, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1017, 1017, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80721,7 +80722,7 @@ export const EVENTS = {
     ...perYear(1016, 1016, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1016, 1016, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1016, 1016, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1016, 1016, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1016, 1016, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1016, 1016, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1016, 1016, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1016, 1016, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80822,7 +80823,7 @@ export const EVENTS = {
     ...perYear(1015, 1015, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1015, 1015, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1015, 1015, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1015, 1015, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1015, 1015, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1015, 1015, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1015, 1015, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1015, 1015, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -80923,7 +80924,7 @@ export const EVENTS = {
     ...perYear(1014, 1014, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1014, 1014, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1014, 1014, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1014, 1014, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1014, 1014, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1014, 1014, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1014, 1014, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1014, 1014, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81024,7 +81025,7 @@ export const EVENTS = {
     ...perYear(1013, 1013, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1013, 1013, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1013, 1013, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1013, 1013, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1013, 1013, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1013, 1013, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1013, 1013, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1013, 1013, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81125,7 +81126,7 @@ export const EVENTS = {
     ...perYear(1012, 1012, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1012, 1012, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1012, 1012, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1012, 1012, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1012, 1012, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1012, 1012, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1012, 1012, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1012, 1012, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81226,7 +81227,7 @@ export const EVENTS = {
     ...perYear(1011, 1011, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1011, 1011, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1011, 1011, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1011, 1011, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1011, 1011, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1011, 1011, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1011, 1011, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1011, 1011, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81327,7 +81328,7 @@ export const EVENTS = {
     ...perYear(1010, 1010, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1010, 1010, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1010, 1010, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1010, 1010, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1010, 1010, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1010, 1010, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1010, 1010, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1010, 1010, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81428,7 +81429,7 @@ export const EVENTS = {
     ...perYear(1009, 1009, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1009, 1009, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1009, 1009, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1009, 1009, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1009, 1009, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1009, 1009, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1009, 1009, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1009, 1009, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81529,7 +81530,7 @@ export const EVENTS = {
     ...perYear(1008, 1008, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1008, 1008, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1008, 1008, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1008, 1008, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1008, 1008, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1008, 1008, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1008, 1008, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1008, 1008, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81630,7 +81631,7 @@ export const EVENTS = {
     ...perYear(1007, 1007, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1007, 1007, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1007, 1007, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1007, 1007, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1007, 1007, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1007, 1007, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1007, 1007, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1007, 1007, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81731,7 +81732,7 @@ export const EVENTS = {
     ...perYear(1006, 1006, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1006, 1006, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1006, 1006, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1006, 1006, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1006, 1006, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1006, 1006, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1006, 1006, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1006, 1006, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81832,7 +81833,7 @@ export const EVENTS = {
     ...perYear(1005, 1005, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1005, 1005, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1005, 1005, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1005, 1005, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1005, 1005, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1005, 1005, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1005, 1005, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1005, 1005, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -81933,7 +81934,7 @@ export const EVENTS = {
     ...perYear(1004, 1004, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1004, 1004, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1004, 1004, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1004, 1004, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1004, 1004, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1004, 1004, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1004, 1004, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1004, 1004, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82034,7 +82035,7 @@ export const EVENTS = {
     ...perYear(1003, 1003, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1003, 1003, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1003, 1003, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1003, 1003, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1003, 1003, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1003, 1003, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1003, 1003, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1003, 1003, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82135,7 +82136,7 @@ export const EVENTS = {
     ...perYear(1002, 1002, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1002, 1002, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1002, 1002, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1002, 1002, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1002, 1002, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1002, 1002, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1002, 1002, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1002, 1002, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82236,7 +82237,7 @@ export const EVENTS = {
     ...perYear(1001, 1001, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1001, 1001, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1001, 1001, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1001, 1001, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1001, 1001, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1001, 1001, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1001, 1001, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1001, 1001, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82337,7 +82338,7 @@ export const EVENTS = {
     ...perYear(1000, 1000, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(1000, 1000, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(1000, 1000, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(1000, 1000, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(1000, 1000, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(1000, 1000, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(1000, 1000, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(1000, 1000, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82438,7 +82439,7 @@ export const EVENTS = {
     ...perYear(999, 999, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(999, 999, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(999, 999, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(999, 999, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(999, 999, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(999, 999, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(999, 999, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(999, 999, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82539,7 +82540,7 @@ export const EVENTS = {
     ...perYear(998, 998, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(998, 998, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(998, 998, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(998, 998, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(998, 998, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(998, 998, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(998, 998, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(998, 998, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82640,7 +82641,7 @@ export const EVENTS = {
     ...perYear(997, 997, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(997, 997, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(997, 997, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(997, 997, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(997, 997, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(997, 997, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(997, 997, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(997, 997, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82741,7 +82742,7 @@ export const EVENTS = {
     ...perYear(996, 996, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(996, 996, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(996, 996, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(996, 996, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(996, 996, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(996, 996, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(996, 996, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(996, 996, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82842,7 +82843,7 @@ export const EVENTS = {
     ...perYear(995, 995, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(995, 995, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(995, 995, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(995, 995, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(995, 995, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(995, 995, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(995, 995, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(995, 995, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -82943,7 +82944,7 @@ export const EVENTS = {
     ...perYear(994, 994, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(994, 994, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(994, 994, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(994, 994, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(994, 994, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(994, 994, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(994, 994, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(994, 994, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83044,7 +83045,7 @@ export const EVENTS = {
     ...perYear(993, 993, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(993, 993, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(993, 993, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(993, 993, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(993, 993, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(993, 993, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(993, 993, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(993, 993, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83145,7 +83146,7 @@ export const EVENTS = {
     ...perYear(992, 992, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(992, 992, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(992, 992, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(992, 992, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(992, 992, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(992, 992, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(992, 992, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(992, 992, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83246,7 +83247,7 @@ export const EVENTS = {
     ...perYear(991, 991, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(991, 991, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(991, 991, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(991, 991, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(991, 991, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(991, 991, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(991, 991, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(991, 991, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83347,7 +83348,7 @@ export const EVENTS = {
     ...perYear(990, 990, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(990, 990, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(990, 990, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(990, 990, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(990, 990, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(990, 990, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(990, 990, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(990, 990, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83448,7 +83449,7 @@ export const EVENTS = {
     ...perYear(989, 989, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(989, 989, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(989, 989, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(989, 989, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(989, 989, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(989, 989, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(989, 989, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(989, 989, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83549,7 +83550,7 @@ export const EVENTS = {
     ...perYear(988, 988, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(988, 988, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(988, 988, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(988, 988, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(988, 988, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(988, 988, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(988, 988, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(988, 988, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83650,7 +83651,7 @@ export const EVENTS = {
     ...perYear(987, 987, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(987, 987, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(987, 987, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(987, 987, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(987, 987, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(987, 987, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(987, 987, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(987, 987, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83751,7 +83752,7 @@ export const EVENTS = {
     ...perYear(986, 986, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(986, 986, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(986, 986, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(986, 986, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(986, 986, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(986, 986, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(986, 986, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(986, 986, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83852,7 +83853,7 @@ export const EVENTS = {
     ...perYear(985, 985, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(985, 985, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(985, 985, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(985, 985, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(985, 985, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(985, 985, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(985, 985, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(985, 985, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -83953,7 +83954,7 @@ export const EVENTS = {
     ...perYear(984, 984, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(984, 984, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(984, 984, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(984, 984, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(984, 984, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(984, 984, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(984, 984, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(984, 984, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84054,7 +84055,7 @@ export const EVENTS = {
     ...perYear(983, 983, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(983, 983, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(983, 983, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(983, 983, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(983, 983, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(983, 983, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(983, 983, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(983, 983, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84155,7 +84156,7 @@ export const EVENTS = {
     ...perYear(982, 982, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(982, 982, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(982, 982, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(982, 982, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(982, 982, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(982, 982, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(982, 982, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(982, 982, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84256,7 +84257,7 @@ export const EVENTS = {
     ...perYear(981, 981, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(981, 981, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(981, 981, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(981, 981, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(981, 981, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(981, 981, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(981, 981, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(981, 981, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84357,7 +84358,7 @@ export const EVENTS = {
     ...perYear(980, 980, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(980, 980, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(980, 980, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(980, 980, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(980, 980, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(980, 980, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(980, 980, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(980, 980, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84458,7 +84459,7 @@ export const EVENTS = {
     ...perYear(979, 979, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(979, 979, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(979, 979, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(979, 979, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(979, 979, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(979, 979, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(979, 979, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(979, 979, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84559,7 +84560,7 @@ export const EVENTS = {
     ...perYear(978, 978, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(978, 978, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(978, 978, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(978, 978, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(978, 978, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(978, 978, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(978, 978, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(978, 978, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84660,7 +84661,7 @@ export const EVENTS = {
     ...perYear(977, 977, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(977, 977, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(977, 977, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(977, 977, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(977, 977, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(977, 977, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(977, 977, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(977, 977, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84761,7 +84762,7 @@ export const EVENTS = {
     ...perYear(976, 976, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(976, 976, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(976, 976, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(976, 976, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(976, 976, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(976, 976, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(976, 976, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(976, 976, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84862,7 +84863,7 @@ export const EVENTS = {
     ...perYear(975, 975, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(975, 975, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(975, 975, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(975, 975, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(975, 975, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(975, 975, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(975, 975, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(975, 975, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -84963,7 +84964,7 @@ export const EVENTS = {
     ...perYear(974, 974, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(974, 974, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(974, 974, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(974, 974, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(974, 974, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(974, 974, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(974, 974, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(974, 974, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85064,7 +85065,7 @@ export const EVENTS = {
     ...perYear(973, 973, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(973, 973, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(973, 973, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(973, 973, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(973, 973, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(973, 973, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(973, 973, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(973, 973, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85165,7 +85166,7 @@ export const EVENTS = {
     ...perYear(972, 972, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(972, 972, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(972, 972, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(972, 972, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(972, 972, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(972, 972, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(972, 972, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(972, 972, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85266,7 +85267,7 @@ export const EVENTS = {
     ...perYear(971, 971, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(971, 971, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(971, 971, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(971, 971, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(971, 971, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(971, 971, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(971, 971, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(971, 971, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85367,7 +85368,7 @@ export const EVENTS = {
     ...perYear(970, 970, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(970, 970, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(970, 970, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(970, 970, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(970, 970, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(970, 970, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(970, 970, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(970, 970, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85468,7 +85469,7 @@ export const EVENTS = {
     ...perYear(969, 969, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(969, 969, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(969, 969, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(969, 969, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(969, 969, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(969, 969, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(969, 969, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(969, 969, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85569,7 +85570,7 @@ export const EVENTS = {
     ...perYear(968, 968, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(968, 968, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(968, 968, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(968, 968, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(968, 968, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(968, 968, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(968, 968, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(968, 968, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85670,7 +85671,7 @@ export const EVENTS = {
     ...perYear(967, 967, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(967, 967, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(967, 967, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(967, 967, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(967, 967, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(967, 967, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(967, 967, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(967, 967, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85771,7 +85772,7 @@ export const EVENTS = {
     ...perYear(966, 966, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(966, 966, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(966, 966, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(966, 966, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(966, 966, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(966, 966, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(966, 966, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(966, 966, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85872,7 +85873,7 @@ export const EVENTS = {
     ...perYear(965, 965, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(965, 965, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(965, 965, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(965, 965, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(965, 965, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(965, 965, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(965, 965, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(965, 965, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -85973,7 +85974,7 @@ export const EVENTS = {
     ...perYear(964, 964, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(964, 964, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(964, 964, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(964, 964, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(964, 964, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(964, 964, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(964, 964, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(964, 964, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86074,7 +86075,7 @@ export const EVENTS = {
     ...perYear(963, 963, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(963, 963, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(963, 963, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(963, 963, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(963, 963, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(963, 963, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(963, 963, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(963, 963, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86175,7 +86176,7 @@ export const EVENTS = {
     ...perYear(962, 962, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(962, 962, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(962, 962, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(962, 962, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(962, 962, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(962, 962, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(962, 962, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(962, 962, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86276,7 +86277,7 @@ export const EVENTS = {
     ...perYear(961, 961, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(961, 961, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(961, 961, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(961, 961, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(961, 961, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(961, 961, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(961, 961, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(961, 961, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86377,7 +86378,7 @@ export const EVENTS = {
     ...perYear(960, 960, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(960, 960, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(960, 960, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(960, 960, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(960, 960, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(960, 960, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(960, 960, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(960, 960, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86478,7 +86479,7 @@ export const EVENTS = {
     ...perYear(959, 959, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(959, 959, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(959, 959, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(959, 959, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(959, 959, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(959, 959, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(959, 959, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(959, 959, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86579,7 +86580,7 @@ export const EVENTS = {
     ...perYear(958, 958, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(958, 958, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(958, 958, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(958, 958, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(958, 958, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(958, 958, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(958, 958, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(958, 958, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86680,7 +86681,7 @@ export const EVENTS = {
     ...perYear(957, 957, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(957, 957, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(957, 957, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(957, 957, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(957, 957, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(957, 957, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(957, 957, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(957, 957, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86781,7 +86782,7 @@ export const EVENTS = {
     ...perYear(956, 956, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(956, 956, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(956, 956, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(956, 956, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(956, 956, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(956, 956, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(956, 956, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(956, 956, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86882,7 +86883,7 @@ export const EVENTS = {
     ...perYear(955, 955, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(955, 955, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(955, 955, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(955, 955, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(955, 955, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(955, 955, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(955, 955, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(955, 955, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -86983,7 +86984,7 @@ export const EVENTS = {
     ...perYear(954, 954, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(954, 954, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(954, 954, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(954, 954, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(954, 954, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(954, 954, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(954, 954, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(954, 954, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87084,7 +87085,7 @@ export const EVENTS = {
     ...perYear(953, 953, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(953, 953, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(953, 953, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(953, 953, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(953, 953, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(953, 953, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(953, 953, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(953, 953, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87185,7 +87186,7 @@ export const EVENTS = {
     ...perYear(952, 952, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(952, 952, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(952, 952, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(952, 952, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(952, 952, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(952, 952, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(952, 952, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(952, 952, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87286,7 +87287,7 @@ export const EVENTS = {
     ...perYear(951, 951, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(951, 951, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(951, 951, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(951, 951, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(951, 951, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(951, 951, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(951, 951, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(951, 951, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87387,7 +87388,7 @@ export const EVENTS = {
     ...perYear(950, 950, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(950, 950, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(950, 950, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(950, 950, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(950, 950, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(950, 950, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(950, 950, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(950, 950, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87488,7 +87489,7 @@ export const EVENTS = {
     ...perYear(949, 949, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(949, 949, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(949, 949, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(949, 949, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(949, 949, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(949, 949, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(949, 949, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(949, 949, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87589,7 +87590,7 @@ export const EVENTS = {
     ...perYear(948, 948, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(948, 948, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(948, 948, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(948, 948, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(948, 948, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(948, 948, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(948, 948, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(948, 948, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87690,7 +87691,7 @@ export const EVENTS = {
     ...perYear(947, 947, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(947, 947, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(947, 947, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(947, 947, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(947, 947, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(947, 947, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(947, 947, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(947, 947, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87791,7 +87792,7 @@ export const EVENTS = {
     ...perYear(946, 946, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(946, 946, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(946, 946, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(946, 946, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(946, 946, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(946, 946, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(946, 946, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(946, 946, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87892,7 +87893,7 @@ export const EVENTS = {
     ...perYear(945, 945, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(945, 945, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(945, 945, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(945, 945, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(945, 945, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(945, 945, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(945, 945, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(945, 945, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -87993,7 +87994,7 @@ export const EVENTS = {
     ...perYear(944, 944, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(944, 944, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(944, 944, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(944, 944, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(944, 944, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(944, 944, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(944, 944, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(944, 944, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88094,7 +88095,7 @@ export const EVENTS = {
     ...perYear(943, 943, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(943, 943, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(943, 943, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(943, 943, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(943, 943, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(943, 943, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(943, 943, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(943, 943, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88195,7 +88196,7 @@ export const EVENTS = {
     ...perYear(942, 942, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(942, 942, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(942, 942, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(942, 942, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(942, 942, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(942, 942, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(942, 942, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(942, 942, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88296,7 +88297,7 @@ export const EVENTS = {
     ...perYear(941, 941, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(941, 941, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(941, 941, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(941, 941, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(941, 941, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(941, 941, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(941, 941, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(941, 941, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88397,7 +88398,7 @@ export const EVENTS = {
     ...perYear(940, 940, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(940, 940, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(940, 940, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(940, 940, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(940, 940, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(940, 940, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(940, 940, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(940, 940, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88498,7 +88499,7 @@ export const EVENTS = {
     ...perYear(939, 939, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(939, 939, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(939, 939, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(939, 939, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(939, 939, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(939, 939, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(939, 939, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(939, 939, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88599,7 +88600,7 @@ export const EVENTS = {
     ...perYear(938, 938, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(938, 938, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(938, 938, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(938, 938, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(938, 938, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(938, 938, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(938, 938, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(938, 938, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88700,7 +88701,7 @@ export const EVENTS = {
     ...perYear(937, 937, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(937, 937, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(937, 937, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(937, 937, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(937, 937, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(937, 937, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(937, 937, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(937, 937, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88801,7 +88802,7 @@ export const EVENTS = {
     ...perYear(936, 936, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(936, 936, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(936, 936, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(936, 936, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(936, 936, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(936, 936, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(936, 936, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(936, 936, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -88902,7 +88903,7 @@ export const EVENTS = {
     ...perYear(935, 935, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(935, 935, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(935, 935, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(935, 935, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(935, 935, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(935, 935, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(935, 935, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(935, 935, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89003,7 +89004,7 @@ export const EVENTS = {
     ...perYear(934, 934, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(934, 934, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(934, 934, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(934, 934, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(934, 934, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(934, 934, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(934, 934, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(934, 934, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89104,7 +89105,7 @@ export const EVENTS = {
     ...perYear(933, 933, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(933, 933, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(933, 933, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(933, 933, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(933, 933, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(933, 933, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(933, 933, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(933, 933, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89205,7 +89206,7 @@ export const EVENTS = {
     ...perYear(932, 932, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(932, 932, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(932, 932, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(932, 932, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(932, 932, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(932, 932, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(932, 932, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(932, 932, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89306,7 +89307,7 @@ export const EVENTS = {
     ...perYear(931, 931, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(931, 931, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(931, 931, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(931, 931, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(931, 931, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(931, 931, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(931, 931, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(931, 931, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89407,7 +89408,7 @@ export const EVENTS = {
     ...perYear(930, 930, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(930, 930, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(930, 930, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(930, 930, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(930, 930, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(930, 930, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(930, 930, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(930, 930, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89508,7 +89509,7 @@ export const EVENTS = {
     ...perYear(929, 929, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(929, 929, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(929, 929, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(929, 929, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(929, 929, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(929, 929, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(929, 929, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(929, 929, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89609,7 +89610,7 @@ export const EVENTS = {
     ...perYear(928, 928, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(928, 928, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(928, 928, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(928, 928, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(928, 928, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(928, 928, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(928, 928, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(928, 928, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89710,7 +89711,7 @@ export const EVENTS = {
     ...perYear(927, 927, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(927, 927, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(927, 927, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(927, 927, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(927, 927, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(927, 927, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(927, 927, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(927, 927, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89811,7 +89812,7 @@ export const EVENTS = {
     ...perYear(926, 926, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(926, 926, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(926, 926, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(926, 926, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(926, 926, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(926, 926, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(926, 926, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(926, 926, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -89912,7 +89913,7 @@ export const EVENTS = {
     ...perYear(925, 925, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(925, 925, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(925, 925, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(925, 925, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(925, 925, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(925, 925, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(925, 925, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(925, 925, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90013,7 +90014,7 @@ export const EVENTS = {
     ...perYear(924, 924, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(924, 924, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(924, 924, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(924, 924, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(924, 924, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(924, 924, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(924, 924, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(924, 924, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90114,7 +90115,7 @@ export const EVENTS = {
     ...perYear(923, 923, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(923, 923, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(923, 923, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(923, 923, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(923, 923, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(923, 923, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(923, 923, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(923, 923, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90215,7 +90216,7 @@ export const EVENTS = {
     ...perYear(922, 922, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(922, 922, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(922, 922, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(922, 922, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(922, 922, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(922, 922, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(922, 922, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(922, 922, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90316,7 +90317,7 @@ export const EVENTS = {
     ...perYear(921, 921, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(921, 921, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(921, 921, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(921, 921, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(921, 921, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(921, 921, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(921, 921, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(921, 921, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90417,7 +90418,7 @@ export const EVENTS = {
     ...perYear(920, 920, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(920, 920, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(920, 920, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(920, 920, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(920, 920, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(920, 920, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(920, 920, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(920, 920, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90518,7 +90519,7 @@ export const EVENTS = {
     ...perYear(919, 919, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(919, 919, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(919, 919, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(919, 919, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(919, 919, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(919, 919, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(919, 919, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(919, 919, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90619,7 +90620,7 @@ export const EVENTS = {
     ...perYear(918, 918, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(918, 918, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(918, 918, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(918, 918, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(918, 918, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(918, 918, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(918, 918, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(918, 918, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90720,7 +90721,7 @@ export const EVENTS = {
     ...perYear(917, 917, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(917, 917, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(917, 917, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(917, 917, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(917, 917, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(917, 917, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(917, 917, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(917, 917, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90821,7 +90822,7 @@ export const EVENTS = {
     ...perYear(916, 916, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(916, 916, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(916, 916, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(916, 916, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(916, 916, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(916, 916, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(916, 916, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(916, 916, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -90922,7 +90923,7 @@ export const EVENTS = {
     ...perYear(915, 915, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(915, 915, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(915, 915, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(915, 915, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(915, 915, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(915, 915, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(915, 915, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(915, 915, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91023,7 +91024,7 @@ export const EVENTS = {
     ...perYear(914, 914, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(914, 914, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(914, 914, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(914, 914, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(914, 914, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(914, 914, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(914, 914, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(914, 914, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91124,7 +91125,7 @@ export const EVENTS = {
     ...perYear(913, 913, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(913, 913, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(913, 913, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(913, 913, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(913, 913, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(913, 913, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(913, 913, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(913, 913, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91225,7 +91226,7 @@ export const EVENTS = {
     ...perYear(912, 912, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(912, 912, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(912, 912, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(912, 912, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(912, 912, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(912, 912, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(912, 912, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(912, 912, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91326,7 +91327,7 @@ export const EVENTS = {
     ...perYear(911, 911, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(911, 911, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(911, 911, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(911, 911, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(911, 911, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(911, 911, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(911, 911, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(911, 911, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91427,7 +91428,7 @@ export const EVENTS = {
     ...perYear(910, 910, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(910, 910, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(910, 910, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(910, 910, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(910, 910, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(910, 910, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(910, 910, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(910, 910, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91528,7 +91529,7 @@ export const EVENTS = {
     ...perYear(909, 909, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(909, 909, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(909, 909, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(909, 909, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(909, 909, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(909, 909, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(909, 909, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(909, 909, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91629,7 +91630,7 @@ export const EVENTS = {
     ...perYear(908, 908, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(908, 908, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(908, 908, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(908, 908, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(908, 908, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(908, 908, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(908, 908, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(908, 908, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91730,7 +91731,7 @@ export const EVENTS = {
     ...perYear(907, 907, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(907, 907, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(907, 907, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(907, 907, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(907, 907, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(907, 907, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(907, 907, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(907, 907, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91831,7 +91832,7 @@ export const EVENTS = {
     ...perYear(906, 906, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(906, 906, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(906, 906, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(906, 906, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(906, 906, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(906, 906, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(906, 906, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(906, 906, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -91932,7 +91933,7 @@ export const EVENTS = {
     ...perYear(905, 905, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(905, 905, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(905, 905, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(905, 905, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(905, 905, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(905, 905, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(905, 905, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(905, 905, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92033,7 +92034,7 @@ export const EVENTS = {
     ...perYear(904, 904, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(904, 904, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(904, 904, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(904, 904, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(904, 904, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(904, 904, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(904, 904, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(904, 904, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92134,7 +92135,7 @@ export const EVENTS = {
     ...perYear(903, 903, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(903, 903, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(903, 903, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(903, 903, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(903, 903, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(903, 903, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(903, 903, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(903, 903, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92235,7 +92236,7 @@ export const EVENTS = {
     ...perYear(902, 902, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(902, 902, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(902, 902, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(902, 902, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(902, 902, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(902, 902, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(902, 902, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(902, 902, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92336,7 +92337,7 @@ export const EVENTS = {
     ...perYear(901, 901, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(901, 901, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(901, 901, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(901, 901, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(901, 901, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(901, 901, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(901, 901, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(901, 901, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92437,7 +92438,7 @@ export const EVENTS = {
     ...perYear(900, 900, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(900, 900, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(900, 900, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(900, 900, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(900, 900, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(900, 900, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(900, 900, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(900, 900, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92538,7 +92539,7 @@ export const EVENTS = {
     ...perYear(899, 899, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(899, 899, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(899, 899, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(899, 899, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(899, 899, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(899, 899, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(899, 899, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(899, 899, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92639,7 +92640,7 @@ export const EVENTS = {
     ...perYear(898, 898, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(898, 898, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(898, 898, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(898, 898, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(898, 898, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(898, 898, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(898, 898, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(898, 898, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92740,7 +92741,7 @@ export const EVENTS = {
     ...perYear(897, 897, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(897, 897, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(897, 897, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(897, 897, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(897, 897, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(897, 897, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(897, 897, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(897, 897, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92841,7 +92842,7 @@ export const EVENTS = {
     ...perYear(896, 896, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(896, 896, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(896, 896, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(896, 896, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(896, 896, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(896, 896, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(896, 896, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(896, 896, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -92942,7 +92943,7 @@ export const EVENTS = {
     ...perYear(895, 895, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(895, 895, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(895, 895, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(895, 895, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(895, 895, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(895, 895, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(895, 895, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(895, 895, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -93043,7 +93044,7 @@ export const EVENTS = {
     ...perYear(894, 894, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(894, 894, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(894, 894, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(894, 894, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(894, 894, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(894, 894, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(894, 894, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(894, 894, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -93144,7 +93145,7 @@ export const EVENTS = {
     ...perYear(893, 893, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(893, 893, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(893, 893, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(893, 893, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(893, 893, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(893, 893, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(893, 893, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(893, 893, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -93245,7 +93246,7 @@ export const EVENTS = {
     ...perYear(892, 892, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(892, 892, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(892, 892, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(892, 892, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(892, 892, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(892, 892, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(892, 892, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(892, 892, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -93346,7 +93347,7 @@ export const EVENTS = {
     ...perYear(891, 891, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(891, 891, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(891, 891, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(891, 891, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(891, 891, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(891, 891, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(891, 891, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(891, 891, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -93447,7 +93448,7 @@ export const EVENTS = {
     ...perYear(890, 890, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
     ...perYear(890, 890, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
     ...perYear(890, 890, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
-    ...perYear(890, 890, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(890, 890, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
     ...perYear(890, 890, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
     ...perYear(890, 890, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
     ...perYear(890, 890, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
@@ -93539,8 +93540,1018 @@ export const EVENTS = {
     ...perYear(890, 890, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(890, 890, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(890, 890, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 889 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(889, 889, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(889, 889, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(889, 889, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(889, 889, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(889, 889, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(889, 889, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(889, 889, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(889, 889, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(889, 889, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(889, 889, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(889, 889, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(889, 889, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(889, 889, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(889, 889, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(889, 889, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(889, 889, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(889, 889, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(889, 889, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(889, 889, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(889, 889, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(889, 889, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(889, 889, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(889, 889, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(889, 889, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(889, 889, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(889, 889, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(889, 889, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(889, 889, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(889, 889, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(889, 889, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(889, 889, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(889, 889, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(889, 889, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(889, 889, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(889, 889, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(889, 889, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(889, 889, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(889, 889, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(889, 889, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(889, 889, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(889, 889, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(889, 889, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(889, 889, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(889, 889, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(889, 889, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(889, 889, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(889, 889, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(889, 889, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(889, 889, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(889, 889, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(889, 889, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 888 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(888, 888, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(888, 888, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(888, 888, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(888, 888, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(888, 888, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(888, 888, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(888, 888, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(888, 888, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(888, 888, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(888, 888, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(888, 888, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(888, 888, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(888, 888, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(888, 888, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(888, 888, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(888, 888, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(888, 888, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(888, 888, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(888, 888, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(888, 888, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(888, 888, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(888, 888, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(888, 888, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(888, 888, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(888, 888, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(888, 888, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(888, 888, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(888, 888, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(888, 888, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(888, 888, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(888, 888, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(888, 888, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(888, 888, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(888, 888, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(888, 888, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(888, 888, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(888, 888, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(888, 888, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(888, 888, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(888, 888, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(888, 888, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(888, 888, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(888, 888, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(888, 888, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(888, 888, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(888, 888, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(888, 888, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(888, 888, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(888, 888, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(888, 888, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(888, 888, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 887 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(887, 887, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(887, 887, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(887, 887, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(887, 887, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(887, 887, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(887, 887, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(887, 887, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(887, 887, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(887, 887, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(887, 887, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(887, 887, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(887, 887, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(887, 887, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(887, 887, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(887, 887, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(887, 887, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(887, 887, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(887, 887, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(887, 887, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(887, 887, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(887, 887, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(887, 887, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(887, 887, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(887, 887, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(887, 887, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(887, 887, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(887, 887, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(887, 887, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(887, 887, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(887, 887, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(887, 887, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(887, 887, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(887, 887, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(887, 887, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(887, 887, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(887, 887, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(887, 887, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(887, 887, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(887, 887, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(887, 887, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(887, 887, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(887, 887, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(887, 887, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(887, 887, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(887, 887, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(887, 887, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(887, 887, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(887, 887, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(887, 887, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(887, 887, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(887, 887, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 886 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(886, 886, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(886, 886, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(886, 886, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(886, 886, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(886, 886, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(886, 886, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(886, 886, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(886, 886, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(886, 886, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(886, 886, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(886, 886, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(886, 886, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(886, 886, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(886, 886, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(886, 886, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(886, 886, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(886, 886, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(886, 886, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(886, 886, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(886, 886, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(886, 886, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(886, 886, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(886, 886, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(886, 886, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(886, 886, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(886, 886, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(886, 886, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(886, 886, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(886, 886, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(886, 886, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(886, 886, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(886, 886, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(886, 886, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(886, 886, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(886, 886, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(886, 886, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(886, 886, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(886, 886, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(886, 886, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(886, 886, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(886, 886, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(886, 886, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(886, 886, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(886, 886, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(886, 886, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(886, 886, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(886, 886, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(886, 886, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(886, 886, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(886, 886, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(886, 886, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 885 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(885, 885, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(885, 885, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(885, 885, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(885, 885, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(885, 885, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(885, 885, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(885, 885, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(885, 885, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(885, 885, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(885, 885, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(885, 885, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(885, 885, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(885, 885, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(885, 885, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(885, 885, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(885, 885, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(885, 885, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(885, 885, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(885, 885, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(885, 885, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(885, 885, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(885, 885, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(885, 885, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(885, 885, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(885, 885, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(885, 885, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(885, 885, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(885, 885, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(885, 885, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(885, 885, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(885, 885, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(885, 885, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(885, 885, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(885, 885, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(885, 885, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(885, 885, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(885, 885, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(885, 885, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(885, 885, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(885, 885, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(885, 885, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(885, 885, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(885, 885, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(885, 885, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(885, 885, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(885, 885, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(885, 885, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(885, 885, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(885, 885, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(885, 885, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(885, 885, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 884 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(884, 884, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(884, 884, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(884, 884, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(884, 884, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(884, 884, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(884, 884, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(884, 884, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(884, 884, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(884, 884, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(884, 884, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(884, 884, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(884, 884, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(884, 884, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(884, 884, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(884, 884, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(884, 884, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(884, 884, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(884, 884, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(884, 884, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(884, 884, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(884, 884, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(884, 884, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(884, 884, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(884, 884, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(884, 884, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(884, 884, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(884, 884, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(884, 884, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(884, 884, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(884, 884, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(884, 884, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(884, 884, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(884, 884, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(884, 884, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(884, 884, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(884, 884, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(884, 884, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(884, 884, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(884, 884, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(884, 884, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(884, 884, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(884, 884, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(884, 884, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(884, 884, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(884, 884, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(884, 884, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(884, 884, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(884, 884, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(884, 884, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(884, 884, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(884, 884, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 883 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(883, 883, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(883, 883, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(883, 883, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(883, 883, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(883, 883, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(883, 883, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(883, 883, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(883, 883, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(883, 883, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(883, 883, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(883, 883, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(883, 883, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(883, 883, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(883, 883, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(883, 883, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(883, 883, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(883, 883, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(883, 883, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(883, 883, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(883, 883, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(883, 883, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(883, 883, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(883, 883, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(883, 883, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(883, 883, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(883, 883, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(883, 883, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(883, 883, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(883, 883, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(883, 883, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(883, 883, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(883, 883, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(883, 883, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(883, 883, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(883, 883, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(883, 883, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(883, 883, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(883, 883, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(883, 883, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(883, 883, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(883, 883, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(883, 883, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(883, 883, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(883, 883, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(883, 883, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(883, 883, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(883, 883, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(883, 883, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(883, 883, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(883, 883, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(883, 883, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 882 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(882, 882, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(882, 882, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(882, 882, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(882, 882, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(882, 882, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(882, 882, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(882, 882, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(882, 882, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(882, 882, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(882, 882, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(882, 882, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(882, 882, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(882, 882, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(882, 882, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(882, 882, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(882, 882, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(882, 882, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(882, 882, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(882, 882, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(882, 882, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(882, 882, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(882, 882, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(882, 882, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(882, 882, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(882, 882, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(882, 882, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(882, 882, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(882, 882, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(882, 882, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(882, 882, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(882, 882, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(882, 882, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(882, 882, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(882, 882, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(882, 882, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(882, 882, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(882, 882, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(882, 882, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(882, 882, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(882, 882, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(882, 882, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(882, 882, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(882, 882, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(882, 882, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(882, 882, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(882, 882, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(882, 882, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(882, 882, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(882, 882, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(882, 882, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(882, 882, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 881 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(881, 881, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(881, 881, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(881, 881, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(881, 881, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(881, 881, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(881, 881, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(881, 881, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(881, 881, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(881, 881, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(881, 881, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(881, 881, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(881, 881, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(881, 881, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(881, 881, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(881, 881, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(881, 881, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(881, 881, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(881, 881, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(881, 881, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(881, 881, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(881, 881, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(881, 881, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(881, 881, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(881, 881, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(881, 881, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(881, 881, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(881, 881, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(881, 881, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(881, 881, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(881, 881, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(881, 881, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(881, 881, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(881, 881, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(881, 881, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(881, 881, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(881, 881, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(881, 881, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(881, 881, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(881, 881, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(881, 881, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(881, 881, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(881, 881, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(881, 881, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(881, 881, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(881, 881, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(881, 881, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(881, 881, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(881, 881, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(881, 881, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(881, 881, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(881, 881, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 880 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(880, 880, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(880, 880, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(880, 880, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(880, 880, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(880, 880, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(880, 880, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(880, 880, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(880, 880, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(880, 880, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(880, 880, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(880, 880, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(880, 880, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(880, 880, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(880, 880, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(880, 880, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(880, 880, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(880, 880, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(880, 880, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(880, 880, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(880, 880, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(880, 880, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(880, 880, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(880, 880, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(880, 880, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(880, 880, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(880, 880, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(880, 880, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(880, 880, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(880, 880, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(880, 880, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(880, 880, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(880, 880, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(880, 880, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(880, 880, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(880, 880, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(880, 880, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(880, 880, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(880, 880, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(880, 880, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(880, 880, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(880, 880, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(880, 880, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(880, 880, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(880, 880, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(880, 880, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(880, 880, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(880, 880, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(880, 880, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(880, 880, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(880, 880, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(880, 880, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
     // Qing: sem bandeira oficial antes de 1862; a triangular (1862) não é descrita em detalhe; retangular promulgada em 1888 (um evento por ano para vencer as fusões)
-    ...Array.from({ length: 998 }, (_, i) => ({ y: 890 + i, y1: 890 + i, f: { "Manchu Empire": "blank" } })),
+    ...Array.from({ length: 1008 }, (_, i) => ({ y: 880 + i, y1: 880 + i, f: { "Manchu Empire": "blank" } })),
     // correções de anacronismos (aplicadas por último; fontes: Wikipedia)
     ...perYear(1503, 1504, { m: [null, null, ["Bukhara", "Kokand", "Khujand"]] }), /*fixo*/ // Xaibani Khan vence os cãs mogóis em Akhsi (1503)
     ...perYear(800, 1502, { m: ["Fergana (disputada entre Babur, Tambal e os cãs mogóis)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
@@ -93683,7 +94694,10 @@ export const EVENTS = {
     ...perYear(1555, 1561, { r: { "IN Malwa": "Sultanato de Malwa" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
     ...perYear(800, 1541, { r: { "IN Malwa": "Sultanato de Malwa" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/ // conquistado por Akbar em 1561–1562
     ...perYear(1561, 1582, { r: { "Swedish Baltic": "Estônia (disputada; Guerra da Livônia; Reval sueca desde 1561)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/ // Narva e Dorpat russas de 1558 a 1581–1582; Trégua de Plussa, 1583
-    ...perYear(800, 1560, { m: [null, null, ["LV Livonia", "Swedish Baltic", "Courland", "Polish Livonia"]] }), /*fixo*/ // Confederação da Livônia dissolvida em 1561
+    ...perYear(800, 1560, { m: [null, null, ["LV Livonia", "Polish Livonia"]] }), /*fixo*/
+    ...perYear(1267, 1560, { m: [null, null, ["LV Livonia", "Courland"]] }), /*fixo*/
+    ...perYear(1227, 1237, { m: [null, null, ["LV Livonia", "Swedish Baltic"]] }), /*fixo*/
+    ...perYear(1347, 1560, { m: [null, null, ["LV Livonia", "Swedish Baltic"]] }), /*fixo*/ // Confederação da Livônia dissolvida em 1561
     ...perYear(1572, 1578, { r: { "Netherlands": "Holanda e Zelândia (revolta contra a Espanha)" }, f: { "Netherlands": "blank" }, o: { "Netherlands": null } }), /*fixo*/ // Brielle tomada pelos Mendigos do Mar em 1/abr/1572
     ...perYear(800, 1571, { m: [null, null, ["Belgium", "Netherlands"]] }), /*fixo*/
     ...perYear(1556, 1575, { r: { "Belgium": "Países Baixos Espanhóis" }, f: { "Belgium": "blank" }, o: { "Belgium": "Espanha" } }), /*fixo*/ // abdicação de Carlos V em 1555–1556
@@ -93737,7 +94751,7 @@ export const EVENTS = {
     ...perYear(1558, 1581, { r: { "LV Livonia": "Livônia (disputada; Guerra da Livônia)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // invasão russa em 1558; Confederação dissolvida em 1561
     ...perYear(800, 1557, { r: { "LV Livonia": "Confederação da Livônia" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/
     ...perYear(1502, 1582, { r: { "Newfoundland": "Terra Nova (pesqueiros sazonais europeus)" }, f: { "Newfoundland": "blank" }, o: { "Newfoundland": null } }), /*fixo*/ // posse tomada por Humphrey Gilbert em 1583
-    ...perYear(800, 1580, { m: [null, null, ["Russian Empire", "RU Ingria"]] }), /*fixo*/ // Ivangorod e Koporye tomadas pelos suecos em 1581
+    ...perYear(1478, 1580, { m: [null, null, ["Russian Empire", "RU Ingria"]] }), /*fixo*/ // Ivangorod e Koporye tomadas pelos suecos em 1581
     ...perYear(800, 1579, { r: { "Portugal": "Reino de Portugal" } }), /*fixo*/ // anexado por Filipe II após Alcântara (ago/1580)
     ...perYear(1581, 1587, { r: { "Netherlands": "Províncias Unidas (revolta contra a Espanha)" }, f: { "Netherlands": "blank" }, o: { "Netherlands": null } }), /*fixo*/ // Ato de Abjuração em 26/jul/1581; república desde 1588
     ...perYear(1579, 1580, { r: { "Netherlands": "União de Utrecht (revolta contra a Espanha)" }, f: { "Netherlands": "blank" }, o: { "Netherlands": null } }), /*fixo*/ // União de Utrecht, 23/jan/1579
@@ -94114,7 +95128,7 @@ export const EVENTS = {
     ...perYear(800, 1643, { m: [null, null, ["Denmark", "Halland"]] }), /*fixo*/
     ...perYear(1644, 1644, { r: { "Scania": "Escânia e Blekinge (disputadas; ocupação sueca, exceto Malmö e Kristianstad)", "Halland": "Halland (ocupação sueca)", "Denmark": "Dinamarca-Noruega (Jutlândia ocupada pela Suécia)" },
       f: { "Scania": "blank", "Halland": "blank", "Denmark": "x:dk" }, o: { "Scania": null, "Halland": null, "Denmark": null } }), /*fixo*/ // Guerra de Torstenson: Horn ocupa a Escânia em fev/1644; Wrangel retoma a Jutlândia em set/1644
-    ...perYear(800, 1644, { m: [null, null, ["Denmark", "SE Gotland", "SE Jamtland"]] }), /*fixo*/ // Jämtland norueguesa e Gotland dinamarquesa até Brömsebro
+    ...perYear(1361, 1644, { m: [null, null, ["Denmark", "SE Gotland"]] }), /*fixo*/ // Jämtland norueguesa e Gotland dinamarquesa até Brömsebro
     { y: 1645, /*fixo*/ m: [null, null, ["Sweden–Norway", "SE Gotland", "SE Jamtland"]] }, // Paz de Brömsebro, 13/ago/1645
     ...perYear(1645, 1657, { r: { "Halland": "Halland (arrendado à Suécia)" }, f: { "Halland": "blank" }, o: { "Halland": "Suécia" } }), /*fixo*/ // arrendado por 30 anos em Brömsebro (1645)
     ...perYear(800, 1657, { m: [null, null, ["Norway", "Trondelag"]] }), /*fixo*/
@@ -94287,7 +95301,8 @@ export const EVENTS = {
     ...perYear(1450, 1912, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/ // Cherbourg entregue em 12/ago/1450
     ...perYear(1449, 1449, { r: { "Normandy": "Normandia (reconquista francesa em curso)" }, f: { "Normandy": "blank" }, o: { "Normandy": null } }), /*fixo*/ // guerra declarada em 31/jul/1449; Rouen em 29/out/1449; Caen, Bayeux, Falaise e Cherbourg ainda ingleses no inverno
     ...perYear(1419, 1448, { r: { "Normandy": "Normandia (Inglaterra)" }, f: { "Normandy": "h:england" }, o: { "Normandy": "Reino da Inglaterra" } }), /*fixo*/
-    ...perYear(800, 1418, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/ // Rouen cai em jan/1419: toda a Normandia inglesa; leste perdido no fim de 1435 e retomado em 1436–1442 (não separado)
+    ...perYear(800, 910, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/
+    ...perYear(1204, 1418, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/ // Rouen cai em jan/1419: toda a Normandia inglesa; leste perdido no fim de 1435 e retomado em 1436–1442 (não separado)
     ...perYear(1436, 1912, { m: [null, null, ["France", "Paris"]] }), /*fixo*/ // guarnição inglesa sai de Paris em 17/abr/1436
     ...perYear(1420, 1435, { r: { "Paris": "Paris (Inglaterra)" }, f: { "Paris": "h:england" }, o: { "Paris": "Reino da Inglaterra" } }), /*fixo*/ // Tratado de Troyes (1420); fronteira aproximada (Seine)
     ...perYear(800, 1419, { m: [null, null, ["France", "Paris"]] }), /*fixo*/
@@ -94314,7 +95329,7 @@ export const EVENTS = {
     ...perYear(800, 1457, { r: { "Bohemia": "Reino da Boêmia" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Ladislau, o Póstumo (coroado em 1453, morto em 23/nov/1457); Jorge de Poděbrady eleito em 2/mar/1458 // eleito em 1458, morto em 22/mar/1471
     ...perYear(1329, 1468, { m: [null, null, ["Bohemia", "Silesia"]] }), /*fixo*/ // Silésia na Coroa da Boêmia até passar a Matias Corvino (1469)
     ...perYear(800, 1476, { r: { "Belgium": "Estado Borgonhês (Valois-Borgonha)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/ // Carlos, o Temerário, morto em Nancy em 5/jan/1477
-    ...perYear(800, 1476, { m: [null, null, ["Belgium", "Franche-Comte"]] }), /*fixo*/
+    ...perYear(1384, 1476, { m: [null, null, ["Belgium", "Franche-Comte"]] }), // Filipe, o Audaz, conde da Borgonha em 1384 /*fixo*/
     ...perYear(1475, 1475, { m: [null, null, ["Belgium", "Lorraine"]] }), /*fixo*/ // Nancy tomada em 30/nov/1475; retomada por René II em out/1476
     ...perYear(1477, 1478, { r: { "Franche-Comte": "Franco-Condado (disputado; invasão francesa)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/ // invadido por Luís XI em 1477; conquista completa em 1479
     ...perYear(800, 1472, { r: { "Cyprus": "Reino de Chipre (Lusignan)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // Jaime II morre em jul/1473
@@ -94626,7 +95641,7 @@ export const EVENTS = {
     ...perYear(800, 1303, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos e Quios bizantinas)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/ // Quios dos Zaccaria desde 1304
     ...perYear(1261, 1340, { m: [null, null, ["Constantinople", "East Thrace", "Western Thrace"]] }), /*fixo*/ // Trácia bizantina antes da guerra civil de 1341
     ...perYear(1341, 1351, { m: [null, null, ["Constantinople", "East Thrace"]] }), /*fixo*/ // otomanos na Europa só desde 1352
-    ...perYear(800, 1286, { m: [null, null, ["Upper Burma", "Pegu"]] }), /*fixo*/ // Baixa Birmânia sob Pagan
+    ...perYear(1057, 1286, { m: [null, null, ["Upper Burma", "Pegu"]] }), /*fixo*/ // Baixa Birmânia sob Pagan
     ...perYear(1287, 1363, { r: { "Pegu": "Reino de Hanthawaddy (Martaban)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Wareru, 1287
     ...perYear(1364, 1368, { r: { "Pegu": "Reino de Hanthawaddy (Donwun)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Pegu capital desde 1369
     ...perYear(1253, 1309, { r: { "Bahrain": "Bahrein (dinastia Usfurida)", "Hasa": "Al-Hasa e Qatif (dinastia Usfurida)" } }), /*fixo*/ // Jarwanidas desde 1310
@@ -94648,7 +95663,7 @@ export const EVENTS = {
     ...perYear(1225, 1230, { m: ["Pérsia (Jalal al-Din Khwarazmshah)", "blank", ["Persia", "West Persia"]], r: { "Persia": "Pérsia (Jalal al-Din Khwarazmshah)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Tabriz tomada em 25/jul/1225
     ...perYear(1220, 1224, { r: { "Persia": "Pérsia (colapso do Império Corásmio; invasão mongol)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
     ...perYear(800, 1224, { r: { "West Persia": "Atabegado do Azerbaijão (Eldiguzidas)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // destronados por Jalal al-Din em 1225
-    ...perYear(800, 1231, { m: [null, null, ["ES Aragon", "Roussillon"]] }), /*fixo*/
+    ...perYear(1172, 1231, { m: [null, null, ["ES Aragon", "Roussillon"]] }), // legado a Afonso II de Aragão em 1172 /*fixo*/
     // revisão 1230–1239
     ...perYear(1137, 1237, { m: ["Coroa de Aragão", "blank", ["ES Aragon", "Catalonia"]], o: { "ES Aragon": null } }), /*fixo*/ // Valência tomada por Jaime I em 1238
     ...perYear(1229, 1237, { r: { "Valencia": "Taifa de Valência (Zayyan ibn Mardanish)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // capitulação em 28/set/1238
@@ -95435,7 +96450,128 @@ export const EVENTS = {
     ...perYear(890, 899, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
     ...perYear(800, 924, { r: { "HR Croatia": "Ducado da Croácia" }, f: { "HR Croatia": "blank" }, o: { "HR Croatia": null } }), /*fixo*/
     ...perYear(890, 899, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
-    ...perYear(890, 899, { r: {"Switzerland": "Suíça (terras do Frância Oriental)", "Valais": "Suíça (terras do Frância Oriental)", "Palatinate": "Renânia e Palatinado (estados do Frância Oriental)", "Rhine Left": "Renânia e Palatinado (estados do Frância Oriental)", "Grand Duchy of Hesse": "Hesse (condados do Frância Oriental)", "Electorate of Hesse": "Hesse (condados do Frância Oriental)", "Duchy of Nassau": "Nassau (terras do Frância Oriental)", "Grand Duchy of Oldenburg": "Oldemburgo (terras do Frância Oriental)", "Lippe": "Lippe (terras do Frância Oriental)", "Schaumburg-Lippe": "Schaumburg (terras do Frância Oriental)", "Waldeck": "Waldeck (terras do Frância Oriental)", "NRW": "Vestfália e Baixo Reno (estados do Frância Oriental)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
+    ...perYear(890, 899, { r: {"Switzerland": "Suíça (terras da Frância Oriental)", "Valais": "Suíça (terras da Frância Oriental)", "Palatinate": "Renânia e Palatinado (estados da Frância Oriental)", "Rhine Left": "Renânia e Palatinado (estados da Frância Oriental)", "Grand Duchy of Hesse": "Hesse (condados da Frância Oriental)", "Electorate of Hesse": "Hesse (condados da Frância Oriental)", "Duchy of Nassau": "Nassau (terras da Frância Oriental)", "Grand Duchy of Oldenburg": "Oldemburgo (terras da Frância Oriental)", "Lippe": "Lippe (terras da Frância Oriental)", "Schaumburg-Lippe": "Schaumburg (terras da Frância Oriental)", "Waldeck": "Waldeck (terras da Frância Oriental)", "NRW": "Vestfália e Baixo Reno (estados da Frância Oriental)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
+    ...perYear(800, 842, { r: { "Alsace-Lorraine": "Alsácia e Metz (Império Carolíngio)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
+    ...perYear(843, 961, { r: { "Alsace-Lorraine": "Alsácia e Metz (reinos francos)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
+    ...perYear(962, 1551, { r: { "Alsace-Lorraine": "Alsácia e Metz (Sacro Império)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
+    ...perYear(1552, 1647, { r: { "Alsace-Lorraine": "Alsácia (Sacro Império) e Metz (França)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/ // Três Bispados ocupados em 1552; Alsácia à França em Vestfália (1648)
+    ...perYear(800, 887, { r: { "Franche-Comte": "Franco-Condado (reinos francos)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
+    ...perYear(888, 981, { r: { "Franche-Comte": "Franco-Condado (Reino da Borgonha)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
+    ...perYear(982, 1383, { r: { "Franche-Comte": "Condado da Borgonha" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
+    ...perYear(911, 1203, { r: { "Normandy": "Ducado da Normandia" }, f: { "Normandy": "blank" }, o: { "Normandy": null } }), /*fixo*/ // Saint-Clair-sur-Epte (911); conquistada por Filipe II em 1204
+    ...perYear(800, 1171, { r: { "Roussillon": "Condado de Rossilhão" }, f: { "Roussillon": "blank" }, o: { "Roussillon": null } }), /*fixo*/
+    ...perYear(800, 1130, { r: { "Thuringian states": "Turíngia (terras francas)" }, f: { "Thuringian states": "blank" }, o: { "Thuringian states": null } }), /*fixo*/
+    ...perYear(800, 1211, { r: { "Anhalt": "Anhalt (terras saxãs)" }, f: { "Anhalt": "blank" }, o: { "Anhalt": null } }), /*fixo*/
+    ...perYear(800, 1179, { r: { "Bremen-Verden": "Bremen e Verden (terras saxãs)" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // principado eclesiástico desde 1180
+    ...perYear(800, 1212, { r: { "Salzburg": "Arcebispado de Salzburgo" }, f: { "Salzburg": "blank" }, o: { "Salzburg": null } }), /*fixo*/
+    ...perYear(800, 887, { r: { "Geneva": "Genebra (reinos francos)" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/
+    ...perYear(888, 1031, { r: { "Geneva": "Genebra (Reino da Borgonha)" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/
+    ...perYear(800, 921, { r: { "Belgium": "Países Baixos (terras francas e frísias)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/
+    ...perYear(800, 949, { r: { "Duchy of Modena": "Ferrara, Módena e Reggio (Reino da Itália)" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/ // Canossa desde meados do séc. X
+    ...perYear(800, 901, { r: { "Majorca": "Maiorca (cristã)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/ // conquistada por Córdoba em 902
+    ...perYear(800, 901, { r: { "Minorca": "Minorca (cristã)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), /*fixo*/
+    ...perYear(843, 986, { r: { "France": "Frância Ocidental" }, f: { "France": "blank" }, o: { "France": null } }), /*fixo*/ // Hugo Capeto rei em 987
+    ...perYear(890, 927, { r: { "FR Provence": "Reino da Provença (Luís, o Cego)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
+    ...perYear(888, 889, { r: { "FR Provence": "Provença (regência de Ermengarda)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
+    ...perYear(879, 887, { r: { "FR Provence": "Reino da Provença (Bosão)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
+    ...perYear(800, 966, { r: { "Hejaz": "Hejaz (Meca e Medina)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // Xerifado de Meca desde 967
+    ...perYear(800, 898, { r: { "Bahrain": "Bahrein (tribos árabes)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // Qarmatas desde 899
+    ...perYear(800, 898, { r: { "Hasa": "Al-Hasa e Qatif (tribos árabes)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
+    ...perYear(800, 818, { r: { "North Yemen": "Iêmen (governadores abássidas)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
+    ...perYear(819, 846, { r: { "North Yemen": "Iêmen (Ziyádidas e governadores abássidas)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
+    ...perYear(847, 896, { r: { "North Yemen": "Iêmen (Ziyádidas, Yufíridas e outros governantes)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/ // imamato zaidita desde 897
+    ...perYear(800, 884, { r: { "Erivan": "Principado da Armênia (Califado Abássida)" }, f: { "Erivan": "blank" }, o: { "Erivan": null } }), /*fixo*/ // Ashot I rei em 885
+    ...perYear(800, 841, { r: { "Tibet": "Império Tibetano" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
+    ...perYear(842, 1246, { r: { "Tibet": "Tibete (era da fragmentação)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
+    ...perYear(800, 1279, { r: { "New Zealand": "Nova Zelândia (desabitada)" }, f: { "New Zealand": "blank" }, o: { "New Zealand": null } }), /*fixo*/
+    ...perYear(800, 1199, { r: { "Ezo": "Ezo (culturas Satsumon e Okhotsk)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
+    ...perYear(800, 1069, { r: { "Bengal Subah": "Bengala (Império Pala e reinos locais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/
+    ...perYear(800, 947, { r: { "IN Malwa": "Malwa (Paramaras, vassalos dos Rashtrakutas)" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
+    ...perYear(880, 893, { r: { "CN Shaanxi": "Gansu e Ningxia (tangutes, tibetanos e circuito de Guiyi)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
+    ...perYear(894, 1027, { r: { "CN Shaanxi": "Gansu e Ningxia (tangutes, uigures de Ganzhou e circuito de Guiyi)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
+    ...perYear(880, 894, { m: ["Canato Cázaro (magiares a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (magiares a oeste)", "RU Nogai": "Canato Cázaro (magiares a oeste)", "Crimea": "Canato Cázaro (magiares a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/
+    ...perYear(895, 959, { m: ["Canato Cázaro (pechenegues a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (pechenegues a oeste)", "RU Nogai": "Canato Cázaro (pechenegues a oeste)", "Crimea": "Canato Cázaro (pechenegues a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/
+    ...perYear(880, 894, { r: { "Romania": "Moldávia (magiares de Etelköz)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
+    ...perYear(800, 894, { r: { "Wallachia": "Valáquia (Império Búlgaro)" }, f: { "Wallachia": "blank" }, o: { "Wallachia": null } }), /*fixo*/
+    ...perYear(800, 842, { r: { "Kingdom of Bavaria": "Baviera (Império Carolíngio)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/
+    ...perYear(843, 906, { r: { "Kingdom of Bavaria": "Baviera (Frância Oriental)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // ducado de Arnulfo desde 907
+    ...perYear(800, 906, { r: { "Tyrol": "Tirol (Baviera)" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/
+    ...perYear(800, 906, { r: { "Austria Hungary": "Áustria (Marca Oriental da Baviera)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // magiares a leste do Enns após Pressburg (907)
+    ...perYear(800, 871, { r: { "Norway": "Noruega (pequenos reinos)" }, f: { "Norway": "blank" }, o: { "Norway": null } }), /*fixo*/ // Hafrsfjord, c. 872
+    ...perYear(800, 869, { r: { "Bohemia": "Boêmia (tribos eslavas)" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Bořivoj I duque c. 870
+    ...perYear(880, 889, { r: { "Hungary": "Bacia dos Cárpatos (Bulgária, Frância Oriental e Grande Morávia)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
+    ...perYear(880, 883, { r: { "CN Henan": "Dinastia Tang (rebelião de Huang Chao)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/ // Huang Chao morto em 884
+    ...perYear(884, 889, { r: { "CN Henan": "Dinastia Tang (governadores militares rivais)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/
+    ...perYear(880, 882, { r: { "CN Shanxi": "Hedong (dinastia Tang)" }, f: { "CN Shanxi": "blank" }, o: { "CN Shanxi": null } }), /*fixo*/
+    ...perYear(883, 889, { r: { "CN Shanxi": "Hedong (Li Keyong)" }, f: { "CN Shanxi": "blank" }, o: { "CN Shanxi": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "CN Sichuan": "Sichuan (governadores da dinastia Tang)" }, f: { "CN Sichuan": "blank" }, o: { "CN Sichuan": null } }), /*fixo*/
+    ...perYear(880, 889, { m: ["Huainan e Jiangxi (governadores da dinastia Tang)", "blank", ["CN Jiangnan", "CN Jiangxi"]], r: { "CN Jiangnan": "Huainan e Jiangxi (governadores da dinastia Tang)", "CN Jiangxi": "Huainan e Jiangxi (governadores da dinastia Tang)" }, o: { "CN Jiangnan": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "CN Hunan": "Hunan (governadores da dinastia Tang)" }, f: { "CN Hunan": "blank" }, o: { "CN Hunan": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "CN Zhejiang": "Zhejiang (governadores da dinastia Tang)" }, f: { "CN Zhejiang": "blank" }, o: { "CN Zhejiang": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "CN Fujian": "Fujian (governadores locais)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
+    ...perYear(880, 889, { m: ["Lingnan (governadores locais)", "blank", ["CN Guangdong", "CN Guangxi"]], r: { "CN Guangdong": "Lingnan (governadores locais)", "CN Guangxi": "Lingnan (governadores locais)" }, o: { "CN Guangdong": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "CN Hubei": "Jingnan (governadores locais)" }, f: { "CN Hubei": "blank" }, o: { "CN Hubei": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "French Indochina": "Vietnã (Tĩnh Hải quân, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
+    ...perYear(880, 889, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
+    ...perYear(880, 889, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
+    ...perYear(880, 889, { m: ["Império Búlgaro", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro", "Kosovo and Macedonia": "Império Búlgaro", "MK North": "Império Búlgaro", "Serbia 1878 gains": "Império Búlgaro" }, o: { "Bulgaria": null } }), /*fixo*/ // Simeão I desde 893
+    ...perYear(880, 889, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
+    ...perYear(880, 889, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
+    ...perYear(880, 881, { r: { "Right-bank Ukraine": "Kiev (Askold e Dir)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/ // Oleg toma Kiev em 882
+    ...perYear(880, 881, { r: { "RU Novgorod": "Rus de Novgorod (Oleg)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/
+    ...perYear(880, 881, { r: { "Smolensk": "Smolensk (krivichos)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
+    ...perYear(880, 883, { r: { "Chernihiv": "Severianos (tributários dos cázaros)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // submetidos por Oleg em 884
+    ...perYear(880, 881, { r: { "Russian Empire": "Rostov (Rus de Novgorod)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/
+    ...perYear(800, 883, { r: { "RU Ryazan": "Riazã e Murom (eslavos orientais e povos fínicos)" }, f: { "RU Ryazan": "blank" }, o: { "RU Ryazan": null } }), /*fixo*/
+    ...perYear(800, 1858, { r: { "RU N Caucasus": "Cáucaso do Norte (povos das montanhas e Daguestão)" }, f: { "RU N Caucasus": "blank" }, o: { "RU N Caucasus": null } }), /*fixo*/
+    { y: 1859, /*fixo*/ m: [null, null, ["Russian Empire", "RU N Caucasus"]] }, // Imamato do Cáucaso rendido em 1859
+    ...perYear(800, 1863, { r: { "RU Circassia": "Circássia (adigues)" }, f: { "RU Circassia": "blank" }, o: { "RU Circassia": null } }), /*fixo*/
+    { y: 1864, /*fixo*/ m: [null, null, ["Russian Empire", "RU Circassia"]] }, // fim da guerra russo-circassiana, 1864
+    ...perYear(800, 1556, { m: [null, null, ["RU Nogai", "RU Kuban"]] }), /*fixo*/
+    ...perYear(1557, 1782, { r: { "RU Kuban": "Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)" }, f: { "RU Kuban": "blank" }, o: { "RU Kuban": null } }), /*fixo*/
+    { y: 1783, /*fixo*/ m: [null, null, ["Russian Empire", "RU Kuban"]] }, // anexação da Crimeia e do Kuban, 1783
+    ...perYear(800, 1502, { m: [null, null, ["Chernihiv", "RU Severia"]] }), /*fixo*/
+    { y: 1503, /*fixo*/ m: [null, null, ["Russian Empire", "RU Severia"]] }, // trégua de 1503
+    ...perYear(800, 1238, { r: { "RU Chernozem": "Estepe do Alto Don" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
+    ...perYear(1239, 1501, { r: { "RU Chernozem": "Estepe do Alto Don (Horda de Ouro)" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
+    ...perYear(1502, 1584, { r: { "RU Chernozem": "Campos Selvagens (estepe)" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
+    { y: 1585, /*fixo*/ m: [null, null, ["Russian Empire", "RU Chernozem"]] }, // Voronej fundada em 1585
+    ...perYear(800, 1551, { m: [null, null, ["RU Kazan", "RU Middle Volga"]] }), /*fixo*/
+    { y: 1552, /*fixo*/ m: [null, null, ["Russian Empire", "RU Middle Volga"]] },
+    ...perYear(1247, 1484, { r: { "RU Tver": "Principado de Tver" }, f: { "RU Tver": "blank" }, o: { "RU Tver": null } }), /*fixo*/
+    { y: 1485, /*fixo*/ m: [null, null, ["Russian Empire", "RU Tver"]] }, // anexado por Ivã III em 1485
+    ...perYear(884, 1128, { m: [null, null, ["Chernihiv", "RU Ryazan"]] }), /*fixo*/
+    ...perYear(1129, 1520, { r: { "RU Ryazan": "Principado de Riazã" }, f: { "RU Ryazan": "blank" }, o: { "RU Ryazan": null } }), /*fixo*/
+    { y: 1521, /*fixo*/ m: [null, null, ["Russian Empire", "RU Ryazan"]] }, // anexado por Vasili III em 1521
+    ...perYear(800, 1477, { m: [null, null, ["RU Novgorod", "RU Ingria"]] }), /*fixo*/ // terra de Novgorod
+    ...perYear(800, 1710, { r: { "North Kurils": "Curilas do Norte (ainus)" }, f: { "North Kurils": "blank" }, o: { "North Kurils": null } }), /*fixo*/
+    ...perYear(800, 1471, { r: { "RU Urals": "Pérmia e Urais (povos fino-úgricos)" }, f: { "RU Urals": "blank" }, o: { "RU Urals": null } }), /*fixo*/
+    ...perYear(1472, 1581, { r: { "RU Urals": "Pérmia e Urais (Moscou, Canato da Sibéria e povos locais)" }, f: { "RU Urals": "blank" }, o: { "RU Urals": null } }), /*fixo*/ // Grande Pérmia anexada em 1472
+    { y: 1582, /*fixo*/ m: [null, null, ["Russian Empire", "RU Urals"]] },
+    ...perYear(800, 1135, { r: { "RU North": "Norte da Rússia (povos fínicos e sami)" }, f: { "RU North": "blank" }, o: { "RU North": null } }), /*fixo*/
+    ...perYear(1136, 1477, { m: [null, null, ["RU Novgorod", "RU North"]] }), /*fixo*/
+    { y: 1478, /*fixo*/ m: [null, null, ["Russian Empire", "RU North"]] },
+    ...perYear(800, 1755, { r: { "RU Altai": "Altai (povos turcos e mongóis)" }, f: { "RU Altai": "blank" }, o: { "RU Altai": null } }), /*fixo*/
+    { y: 1756, /*fixo*/ m: [null, null, ["Russian Empire", "RU Altai"]] },
+    ...perYear(800, 1347, { m: [null, null, ["RU Novgorod", "RU Pskov"]] }), /*fixo*/
+    ...perYear(1348, 1509, { r: { "RU Pskov": "República de Pskov" }, f: { "RU Pskov": "blank" }, o: { "RU Pskov": null } }), /*fixo*/ // Bolotovo, 1348
+    { y: 1510, /*fixo*/ m: [null, null, ["Russian Empire", "RU Pskov"]] }, // anexada por Vasili III em 1510
+    ...perYear(800, 1197, { r: { "Umbria": "Ducado de Espoleto" }, f: { "Umbria": "blank" }, o: { "Umbria": null } }), /*fixo*/ // submetido ao papa em 1198
+    ...perYear(800, 1207, { r: { "Swedish Baltic": "Estônia (estonianos)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/
+    ...perYear(1208, 1226, { r: { "Swedish Baltic": "Estônia (cruzadas livoniana e dinamarquesa)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/ // Lyndanisse (1219)
+    ...perYear(1238, 1346, { r: { "Swedish Baltic": "Estônia (Ducado da Estônia dinamarquês e bispado de Dorpat)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/ // Stensby (1238); vendida à Ordem Teutônica em 1346
+    ...perYear(800, 1266, { r: { "Courland": "Curlândia e Semigália (curonianos e semigálios)" }, f: { "Courland": "blank" }, o: { "Courland": null } }), /*fixo*/ // Curlândia submetida em 1267
+    ...perYear(800, 1360, { r: { "SE Gotland": "Gotlândia (gutes)" }, f: { "SE Gotland": "blank" }, o: { "SE Gotland": null } }), /*fixo*/ // Valdemar IV toma Visby em 1361
+    ...perYear(800, 1177, { r: { "SE Jamtland": "Jämtland (jamtes)" }, f: { "SE Jamtland": "blank" }, o: { "SE Jamtland": null } }), /*fixo*/
+    ...perYear(1178, 1644, { m: [null, null, ["Norway", "SE Jamtland"]] }), /*fixo*/ // Jämtland norueguesa desde Sverre; sueca em Brömsebro (1645)
+    ...perYear(800, 1056, { r: { "Pegu": "Baixa Birmânia (reinos mons, como Thaton)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Anawrahta toma Thaton em 1057
+    ...perYear(800, 969, { r: { "Sweden–Norway": "Suécia (suíones e gautas)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
+    ...perYear(800, 1066, { r: { "GB Wales": "Gales (reinos galeses)" }, f: { "GB Wales": "blank" }, o: { "GB Wales": null } }), /*fixo*/
+    ...perYear(1067, 1282, { r: { "GB Wales": "Gales (principados galeses e Marcas normandas)" }, f: { "GB Wales": "blank" }, o: { "GB Wales": null } }), /*fixo*/ // conquista eduardiana, 1282–83
+    { y: 1283, /*fixo*/ m: [null, null, ["United Kingdom of Great Britain and Ireland", "GB Wales"]] }, // Estatuto de Rhuddlan (1284)
+    ...perYear(800, 1246, { m: [null, null, ["Russian Empire", "RU Tver"]] }), /*fixo*/
+    ...perYear(1763, 1858, { r: { "RU N Caucasus": "Cáucaso do Norte (povos das montanhas e Daguestão; linha de fortes russa)" }, f: { "RU N Caucasus": "blank" }, o: { "RU N Caucasus": null } }), /*fixo*/ // Mozdok fundada em 1763
   ],
   1914: [
     ...ISLES[1914],

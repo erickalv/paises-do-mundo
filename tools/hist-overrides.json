@@ -7212,6 +7212,146 @@
      "UKR"
     ]
    }
+  },
+  {
+   "key": "RU N Caucasus",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-KC",
+     "RU-KB",
+     "RU-SE",
+     "RU-IN",
+     "RU-CE",
+     "RU-DA"
+    ]
+   }
+  },
+  {
+   "key": "RU Circassia",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-AD"
+    ]
+   }
+  },
+  {
+   "key": "RU Kuban",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-KDA",
+     "RU-STA",
+     "RU-ROS"
+    ]
+   }
+  },
+  {
+   "key": "RU Severia",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-BRY",
+     "RU-KRS",
+     "RU-ORL"
+    ]
+   }
+  },
+  {
+   "key": "RU Chernozem",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-BEL",
+     "RU-VOR",
+     "RU-LIP",
+     "RU-TAM"
+    ]
+   }
+  },
+  {
+   "key": "RU Middle Volga",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-PNZ",
+     "RU-ULY",
+     "RU-MO"
+    ]
+   }
+  },
+  {
+   "key": "RU Urals",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-PER",
+     "RU-SVE",
+     "RU-CHE",
+     "RU-KIR",
+     "RU-KO"
+    ]
+   }
+  },
+  {
+   "key": "RU North",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-MUR",
+     "RU-KR",
+     "RU-ARK",
+     "RU-NEN"
+    ]
+   }
+  },
+  {
+   "key": "RU Altai",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-AL",
+     "RU-ALT"
+    ]
+   }
+  },
+  {
+   "key": "RU Pskov",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-PSK"
+    ]
+   }
+  },
+  {
+   "key": "RU Tver",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-TVE"
+    ]
+   }
+  },
+  {
+   "key": "RU Ryazan",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "RU-RYA"
+    ]
+   }
+  },
+  {
+   "key": "GB Wales",
+   "take": {
+    "from": "United Kingdom of Great Britain and Ireland",
+    "region": [
+     "GBR/West Wales and the Valleys",
+     "GBR/East Wales"
+    ]
+   }
   }
  ],
  "1945": [
