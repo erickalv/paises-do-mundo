@@ -27,7 +27,7 @@ const inPoly = (pt, poly) => inRing(pt, poly[0]) && !poly.slice(1).some((h) => i
 
 const NORTH1866 = ["Anhalt", "Duchy of Brunswick", "Duchy of Holstein", "Duchy of Nassau", "Duchy of Schleswig", "Electorate of Hesse", "Free City of Bremen", "Free City of Hamburg", "Free City of Lübeck", "Grand Duchy of Oldenburg", "Kingdom of Hanover", "Kingdom of Saxony", "Lippe", "Mecklenburg-Schwerin", "Mecklenburg-Strelitz", "Schaumburg-Lippe", "Thuringian states", "Waldeck"];
 export const SNAPS = [
-  [1900, 970, 1912], [1914, 1913, 1919],
+  [1900, 960, 1912], [1914, 1913, 1919],
   [1920, 1920, 1929], [1930, 1930, 1937], [1938, 1938, 1944], [1945, 1945, 1945],
 ];
 
@@ -354,7 +354,8 @@ export const EVENTS = {
     { y: 1878, y1: 1884, r: { "Eastern Rumelia": "Rumélia Oriental (província autônoma otomana)" }, f: { "Eastern Rumelia": "blank" }, o: { "Eastern Rumelia": "Império Otomano" } }, // Tratado de Berlim, 13/jul/1878
     { y: 1885, y1: 1907, m: ["Principado da Bulgária", "x:bg", ["Bulgaria", "Eastern Rumelia"]] }, // união de fato em 6/set/1885
     { y: 1908, m: ["Bulgária", "x:bg", ["Bulgaria", "Eastern Rumelia"]] },
-    { y: 900, y1: 1880, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Thessaly"]] }, // Convenção de Constantinopla, 2/jul/1881
+    { y: 900, y1: 1392, m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }, // Convenção de Constantinopla, 2/jul/1881
+    { y: 1393, y1: 1880, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Thessaly"]] }, // Convenção de Constantinopla, 2/jul/1881
     { y: 1881, m: ["Grécia", "h:gr_cross", ["Greece", "Thessaly"]] },
     // Birmânia
     { y: 900, y1: 1884, r: { "Upper Burma": "Reino da Birmânia", "Shan States": "Estados Shan" }, f: { "Upper Burma": "blank", "Shan States": "blank" }, o: { "Upper Burma": null, "Shan States": null } }, // anexado em 29/nov/1885
@@ -435,17 +436,19 @@ export const EVENTS = {
     // revisão 1871–1877 (antes do Congresso de Berlim; fontes: Wikipedia)
     { y: 1571, y1: 1876, /*fixo*/ m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }, // Famagusta rendida em 1/ago/1571
     ...perYear(1463, 1570, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/
-    ...perYear(1363, 1392, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Eastern Rumelia", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/ // Tarnovo cai em 17/jul/1393
-    ...perYear(900, 1362, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/ // Tarnovo cai em 17/jul/1393 // Filipópolis tomada em 1363
+    ...perYear(1363, 1392, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Eastern Rumelia", "Kars Oblast"]] }), /*fixo*/ // Tarnovo cai em 17/jul/1393
+    ...perYear(900, 1064, { m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }), /*fixo*/ // Kars à parte até 1064
+    ...perYear(1065, 1362, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Kars Oblast"]] }), /*fixo*/ // Tarnovo cai em 17/jul/1393 // Filipópolis tomada em 1363
     ...perYear(1386, 1392, { m: [null, null, ["Ottoman Empire", "Serbia 1878 gains"]] }), /*fixo*/
-    ...perYear(1393, 1462, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/ // Reino da Bósnia até a execução de Estêvão Tomašević (25/mai/1463)
+    ...perYear(1393, 1462, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Serbia 1878 gains", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/ // Reino da Bósnia até a execução de Estêvão Tomašević (25/mai/1463)
     ...perYear(900, 1462, { r: { "Bosnia-Herzegovina": "Reino da Bósnia" }, f: { "Bosnia-Herzegovina": "blank" }, o: { "Bosnia-Herzegovina": null } }), /*fixo*/
     { y: 1877, y1: 1877, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Northern Dobruja", "Adjara"]] }, // Guerra Russo-Turca desde 24/abr/1877
     { y: 1877, y1: 1877, m: ["Bulgária (Guerra Russo-Turca)", "blank", ["Bulgaria", "Eastern Rumelia"]], o: { "Bulgaria": null } }, // Plevna caiu em 10/dez/1877
     { y: 1877, y1: 1877, r: { "Kars Oblast": "Kars e Ardahan (ocupados pela Rússia)" }, f: { "Kars Oblast": "x:ru" }, o: { "Kars Oblast": null } }, // Kars caiu em 18/nov/1877
     { y: 1877, y1: 1877, m: ["Principado de Montenegro", "blank", ["Montenegro", "Niksic"]] }, // Nikšić tomada em 24/set/1877
     { y: 1878, m: ["Principado de Montenegro", "blank", ["Montenegro", "Niksic", "Montenegro 1878 gains"]] }, // Nikšić, Kolašin, Podgorica, Bar etc.
-    { y: 900, y1: 1879, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Ulcinj"]] }, // Ulcinj entregue a Montenegro em nov/1880
+    { y: 900, y1: 1570, m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }, // Ulcinj entregue a Montenegro em nov/1880
+    { y: 1571, y1: 1879, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Ulcinj"]] }, // Ulcinj entregue a Montenegro em nov/1880
     { y: 1880, m: ["Principado de Montenegro", "blank", ["Montenegro", "Ulcinj"]] },
     { y: 1878, m: ["Sérvia", "h:rs_old", ["Serbia", "Serbia 1878 gains"]] }, // distritos de Niš, Pirot, Toplica e Vranje
     { y: 900, y1: 1877, f: { "Serbia": "blank" } }, // tricolor com brasão e quatro estrelas (suserania otomana) até 1878
@@ -583,7 +586,7 @@ export const EVENTS = {
     { y: 1864, y1: 1866, r: { "Mexico": "Segundo Império Mexicano" }, f: { "Mexico": "blank" }, o: { "Mexico": null } }, // Maximiliano aceitou a coroa em 10/abr/1864; fuzilado em 19/jun/1867
     { y: 900, y1: 1862, r: { "Dominican Republic": "São Domingos (Espanha)" }, f: { "Dominican Republic": "x:es" }, o: { "Dominican Republic": "Espanha" } }, // anexação anunciada em 18/mar/1861
     { y: 1863, y1: 1864, r: { "Dominican Republic": "São Domingos (Guerra da Restauração)" }, f: { "Dominican Republic": "blank" }, o: { "Dominican Republic": null } }, // 16/ago/1863 a 15/jul/1865
-    { y: 900, y1: 1866, m: ["Japão (xogunato Tokugawa)", "x:jp", ["Imperial Japan", "Ezo"]] },
+    { y: 900, y1: 1866, m: ["Japão (xogunato Tokugawa)", "x:jp", ["Imperial Japan"]] }, // Ezo à parte (ainus) salvo 1807–1820 e 1855–1866
     { y: 1867, y1: 1867, r: { "Imperial Japan": "Japão (xogunato Tokugawa)" } }, // Restauração Meiji em 3/jan/1868
     { y: 900, y1: 1866, m: ["Đại Nam (Vietnã)", "blank", ["French Indochina", "Western Cochinchina"]] }, // províncias ocidentais anexadas pela França em 1867
     { y: 900, y1: 1861, r: { "Cochinchina": "Cochinchina (ocupação francesa)" }, o: { "Cochinchina": null } }, // Tratado de Saigon, 5/jun/1862
@@ -655,7 +658,7 @@ export const EVENTS = {
     // revisão 1841–1845 (situação em 31/dez)
     ...yearly(1821, 1844, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]), // Flórida transferida pelo Tratado Adams–Onís (em vigor em 22/fev/1821)
     ...yearly(1803, 1820, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]),
-    ...yearly(970, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
+    ...yearly(960, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
     ...yearly(1845, 1845, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas"]), // Texas anexado em 29/dez/1845
     ...yearly(1846, 1847, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas", "Oregon"]), // Tratado do Oregon, 15/jun/1846
     { y: 1836, y1: 1844, r: { "Texas": "República do Texas" }, f: { "Texas": "h:texas" }, o: { "Texas": null } }, // Lone Star Flag de 1839
@@ -33796,7 +33799,7 @@ export const EVENTS = {
     ...perYear(1479, 1479, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1479, 1479, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1479, 1479, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1479, 1479, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1479, 1479, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1479, 1479, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -33904,7 +33907,7 @@ export const EVENTS = {
     ...perYear(1478, 1478, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1478, 1478, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1478, 1478, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1478, 1478, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1478, 1478, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1478, 1478, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34007,7 +34010,7 @@ export const EVENTS = {
     ...perYear(1477, 1477, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1477, 1477, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1477, 1477, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1477, 1477, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1477, 1477, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1477, 1477, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34110,7 +34113,7 @@ export const EVENTS = {
     ...perYear(1476, 1476, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1476, 1476, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1476, 1476, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1476, 1476, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1476, 1476, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1476, 1476, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34213,7 +34216,7 @@ export const EVENTS = {
     ...perYear(1475, 1475, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1475, 1475, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1475, 1475, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1475, 1475, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1475, 1475, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1475, 1475, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34316,7 +34319,7 @@ export const EVENTS = {
     ...perYear(1474, 1474, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1474, 1474, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1474, 1474, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1474, 1474, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1474, 1474, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1474, 1474, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34419,7 +34422,7 @@ export const EVENTS = {
     ...perYear(1473, 1473, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1473, 1473, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1473, 1473, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1473, 1473, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1473, 1473, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1473, 1473, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34522,7 +34525,7 @@ export const EVENTS = {
     ...perYear(1472, 1472, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1472, 1472, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1472, 1472, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1472, 1472, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1472, 1472, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1472, 1472, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34625,7 +34628,7 @@ export const EVENTS = {
     ...perYear(1471, 1471, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1471, 1471, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1471, 1471, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1471, 1471, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1471, 1471, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1471, 1471, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34728,7 +34731,7 @@ export const EVENTS = {
     ...perYear(1470, 1470, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1470, 1470, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1470, 1470, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1470, 1470, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1470, 1470, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1470, 1470, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34831,7 +34834,7 @@ export const EVENTS = {
     ...perYear(1469, 1469, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1469, 1469, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1469, 1469, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1469, 1469, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1469, 1469, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1469, 1469, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -34934,7 +34937,7 @@ export const EVENTS = {
     ...perYear(1468, 1468, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1468, 1468, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1468, 1468, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1468, 1468, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1468, 1468, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1468, 1468, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35037,7 +35040,7 @@ export const EVENTS = {
     ...perYear(1467, 1467, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1467, 1467, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1467, 1467, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1467, 1467, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1467, 1467, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1467, 1467, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35140,7 +35143,7 @@ export const EVENTS = {
     ...perYear(1466, 1466, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1466, 1466, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1466, 1466, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1466, 1466, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1466, 1466, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1466, 1466, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35243,7 +35246,7 @@ export const EVENTS = {
     ...perYear(1465, 1465, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1465, 1465, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1465, 1465, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1465, 1465, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1465, 1465, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1465, 1465, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35346,7 +35349,7 @@ export const EVENTS = {
     ...perYear(1464, 1464, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1464, 1464, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1464, 1464, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1464, 1464, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1464, 1464, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1464, 1464, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35449,7 +35452,7 @@ export const EVENTS = {
     ...perYear(1463, 1463, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1463, 1463, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1463, 1463, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1463, 1463, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1463, 1463, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1463, 1463, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35552,7 +35555,7 @@ export const EVENTS = {
     ...perYear(1462, 1462, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1462, 1462, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1462, 1462, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1462, 1462, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1462, 1462, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1462, 1462, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35655,7 +35658,7 @@ export const EVENTS = {
     ...perYear(1461, 1461, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1461, 1461, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1461, 1461, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1461, 1461, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1461, 1461, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1461, 1461, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35758,7 +35761,7 @@ export const EVENTS = {
     ...perYear(1460, 1460, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1460, 1460, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1460, 1460, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1460, 1460, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1460, 1460, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1460, 1460, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35861,7 +35864,7 @@ export const EVENTS = {
     ...perYear(1459, 1459, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1459, 1459, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1459, 1459, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1459, 1459, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1459, 1459, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1459, 1459, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -35963,7 +35966,7 @@ export const EVENTS = {
     ...perYear(1458, 1458, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1458, 1458, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1458, 1458, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1458, 1458, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1458, 1458, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1458, 1458, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36066,7 +36069,7 @@ export const EVENTS = {
     ...perYear(1457, 1457, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1457, 1457, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1457, 1457, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1457, 1457, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1457, 1457, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1457, 1457, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36169,7 +36172,7 @@ export const EVENTS = {
     ...perYear(1456, 1456, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1456, 1456, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1456, 1456, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1456, 1456, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1456, 1456, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1456, 1456, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36272,7 +36275,7 @@ export const EVENTS = {
     ...perYear(1455, 1455, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1455, 1455, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1455, 1455, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1455, 1455, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1455, 1455, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1455, 1455, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36375,7 +36378,7 @@ export const EVENTS = {
     ...perYear(1454, 1454, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1454, 1454, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1454, 1454, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1454, 1454, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1454, 1454, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1454, 1454, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36478,7 +36481,7 @@ export const EVENTS = {
     ...perYear(1453, 1453, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1453, 1453, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1453, 1453, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1453, 1453, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1453, 1453, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1453, 1453, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36581,7 +36584,7 @@ export const EVENTS = {
     ...perYear(1452, 1452, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1452, 1452, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1452, 1452, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1452, 1452, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1452, 1452, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1452, 1452, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36684,7 +36687,7 @@ export const EVENTS = {
     ...perYear(1451, 1451, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1451, 1451, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1451, 1451, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1451, 1451, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1451, 1451, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1451, 1451, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36786,7 +36789,7 @@ export const EVENTS = {
     ...perYear(1450, 1450, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1450, 1450, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1450, 1450, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1450, 1450, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1450, 1450, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1450, 1450, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36888,7 +36891,7 @@ export const EVENTS = {
     ...perYear(1449, 1449, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1449, 1449, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1449, 1449, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1449, 1449, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1449, 1449, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1449, 1449, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -36990,7 +36993,7 @@ export const EVENTS = {
     ...perYear(1448, 1448, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1448, 1448, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1448, 1448, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1448, 1448, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1448, 1448, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1448, 1448, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37092,7 +37095,7 @@ export const EVENTS = {
     ...perYear(1447, 1447, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1447, 1447, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1447, 1447, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1447, 1447, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1447, 1447, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1447, 1447, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37194,7 +37197,7 @@ export const EVENTS = {
     ...perYear(1446, 1446, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1446, 1446, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1446, 1446, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1446, 1446, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1446, 1446, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1446, 1446, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37296,7 +37299,7 @@ export const EVENTS = {
     ...perYear(1445, 1445, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1445, 1445, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1445, 1445, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1445, 1445, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1445, 1445, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1445, 1445, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37398,7 +37401,7 @@ export const EVENTS = {
     ...perYear(1444, 1444, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1444, 1444, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1444, 1444, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1444, 1444, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1444, 1444, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1444, 1444, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37500,7 +37503,7 @@ export const EVENTS = {
     ...perYear(1443, 1443, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1443, 1443, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1443, 1443, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1443, 1443, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1443, 1443, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1443, 1443, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37602,7 +37605,7 @@ export const EVENTS = {
     ...perYear(1442, 1442, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1442, 1442, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1442, 1442, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1442, 1442, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1442, 1442, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1442, 1442, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37704,7 +37707,7 @@ export const EVENTS = {
     ...perYear(1441, 1441, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1441, 1441, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1441, 1441, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1441, 1441, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1441, 1441, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1441, 1441, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37806,7 +37809,7 @@ export const EVENTS = {
     ...perYear(1440, 1440, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1440, 1440, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1440, 1440, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1440, 1440, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1440, 1440, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1440, 1440, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -37908,7 +37911,7 @@ export const EVENTS = {
     ...perYear(1439, 1439, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1439, 1439, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1439, 1439, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1439, 1439, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1439, 1439, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1439, 1439, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38010,7 +38013,7 @@ export const EVENTS = {
     ...perYear(1438, 1438, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1438, 1438, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1438, 1438, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1438, 1438, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1438, 1438, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1438, 1438, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38112,7 +38115,7 @@ export const EVENTS = {
     ...perYear(1437, 1437, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1437, 1437, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1437, 1437, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1437, 1437, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1437, 1437, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1437, 1437, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38214,7 +38217,7 @@ export const EVENTS = {
     ...perYear(1436, 1436, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1436, 1436, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1436, 1436, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1436, 1436, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1436, 1436, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1436, 1436, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38316,7 +38319,7 @@ export const EVENTS = {
     ...perYear(1435, 1435, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1435, 1435, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1435, 1435, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1435, 1435, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1435, 1435, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1435, 1435, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38418,7 +38421,7 @@ export const EVENTS = {
     ...perYear(1434, 1434, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1434, 1434, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1434, 1434, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1434, 1434, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1434, 1434, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1434, 1434, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38520,7 +38523,7 @@ export const EVENTS = {
     ...perYear(1433, 1433, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1433, 1433, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1433, 1433, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1433, 1433, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1433, 1433, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1433, 1433, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38622,7 +38625,7 @@ export const EVENTS = {
     ...perYear(1432, 1432, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1432, 1432, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1432, 1432, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1432, 1432, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1432, 1432, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1432, 1432, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38724,7 +38727,7 @@ export const EVENTS = {
     ...perYear(1431, 1431, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1431, 1431, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1431, 1431, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1431, 1431, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1431, 1431, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1431, 1431, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38826,7 +38829,7 @@ export const EVENTS = {
     ...perYear(1430, 1430, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1430, 1430, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1430, 1430, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1430, 1430, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1430, 1430, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1430, 1430, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -38928,7 +38931,7 @@ export const EVENTS = {
     ...perYear(1429, 1429, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1429, 1429, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1429, 1429, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1429, 1429, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1429, 1429, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1429, 1429, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39030,7 +39033,7 @@ export const EVENTS = {
     ...perYear(1428, 1428, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1428, 1428, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1428, 1428, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1428, 1428, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1428, 1428, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1428, 1428, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39132,7 +39135,7 @@ export const EVENTS = {
     ...perYear(1427, 1427, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1427, 1427, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1427, 1427, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1427, 1427, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1427, 1427, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1427, 1427, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39234,7 +39237,7 @@ export const EVENTS = {
     ...perYear(1426, 1426, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1426, 1426, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1426, 1426, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1426, 1426, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1426, 1426, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1426, 1426, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39336,7 +39339,7 @@ export const EVENTS = {
     ...perYear(1425, 1425, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1425, 1425, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1425, 1425, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1425, 1425, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1425, 1425, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1425, 1425, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39438,7 +39441,7 @@ export const EVENTS = {
     ...perYear(1424, 1424, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1424, 1424, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1424, 1424, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1424, 1424, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1424, 1424, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1424, 1424, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39540,7 +39543,7 @@ export const EVENTS = {
     ...perYear(1423, 1423, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1423, 1423, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1423, 1423, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1423, 1423, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1423, 1423, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1423, 1423, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39642,7 +39645,7 @@ export const EVENTS = {
     ...perYear(1422, 1422, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1422, 1422, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1422, 1422, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1422, 1422, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1422, 1422, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1422, 1422, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39744,7 +39747,7 @@ export const EVENTS = {
     ...perYear(1421, 1421, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1421, 1421, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1421, 1421, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1421, 1421, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1421, 1421, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1421, 1421, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39846,7 +39849,7 @@ export const EVENTS = {
     ...perYear(1420, 1420, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1420, 1420, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1420, 1420, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1420, 1420, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1420, 1420, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1420, 1420, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -39948,7 +39951,7 @@ export const EVENTS = {
     ...perYear(1419, 1419, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1419, 1419, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1419, 1419, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1419, 1419, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1419, 1419, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1419, 1419, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40050,7 +40053,7 @@ export const EVENTS = {
     ...perYear(1418, 1418, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1418, 1418, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1418, 1418, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1418, 1418, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1418, 1418, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1418, 1418, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40152,7 +40155,7 @@ export const EVENTS = {
     ...perYear(1417, 1417, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1417, 1417, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1417, 1417, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1417, 1417, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1417, 1417, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1417, 1417, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40254,7 +40257,7 @@ export const EVENTS = {
     ...perYear(1416, 1416, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1416, 1416, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1416, 1416, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1416, 1416, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1416, 1416, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1416, 1416, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40356,7 +40359,7 @@ export const EVENTS = {
     ...perYear(1415, 1415, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1415, 1415, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1415, 1415, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1415, 1415, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1415, 1415, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1415, 1415, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40458,7 +40461,7 @@ export const EVENTS = {
     ...perYear(1414, 1414, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1414, 1414, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1414, 1414, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1414, 1414, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1414, 1414, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1414, 1414, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40560,7 +40563,7 @@ export const EVENTS = {
     ...perYear(1413, 1413, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1413, 1413, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1413, 1413, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1413, 1413, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1413, 1413, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1413, 1413, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40662,7 +40665,7 @@ export const EVENTS = {
     ...perYear(1412, 1412, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1412, 1412, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1412, 1412, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1412, 1412, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1412, 1412, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1412, 1412, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40764,7 +40767,7 @@ export const EVENTS = {
     ...perYear(1411, 1411, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1411, 1411, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1411, 1411, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1411, 1411, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1411, 1411, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1411, 1411, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40866,7 +40869,7 @@ export const EVENTS = {
     ...perYear(1410, 1410, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1410, 1410, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1410, 1410, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1410, 1410, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1410, 1410, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1410, 1410, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -40968,7 +40971,7 @@ export const EVENTS = {
     ...perYear(1409, 1409, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1409, 1409, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1409, 1409, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1409, 1409, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1409, 1409, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1409, 1409, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41070,7 +41073,7 @@ export const EVENTS = {
     ...perYear(1408, 1408, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1408, 1408, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1408, 1408, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1408, 1408, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1408, 1408, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1408, 1408, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41172,7 +41175,7 @@ export const EVENTS = {
     ...perYear(1407, 1407, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1407, 1407, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1407, 1407, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1407, 1407, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1407, 1407, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1407, 1407, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41274,7 +41277,7 @@ export const EVENTS = {
     ...perYear(1406, 1406, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1406, 1406, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1406, 1406, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1406, 1406, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1406, 1406, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1406, 1406, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41376,7 +41379,7 @@ export const EVENTS = {
     ...perYear(1405, 1405, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1405, 1405, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1405, 1405, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1405, 1405, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1405, 1405, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1405, 1405, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41478,7 +41481,7 @@ export const EVENTS = {
     ...perYear(1404, 1404, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1404, 1404, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1404, 1404, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1404, 1404, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1404, 1404, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1404, 1404, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41580,7 +41583,7 @@ export const EVENTS = {
     ...perYear(1403, 1403, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1403, 1403, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1403, 1403, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1403, 1403, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1403, 1403, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1403, 1403, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41682,7 +41685,7 @@ export const EVENTS = {
     ...perYear(1402, 1402, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1402, 1402, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1402, 1402, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1402, 1402, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1402, 1402, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1402, 1402, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41784,7 +41787,7 @@ export const EVENTS = {
     ...perYear(1401, 1401, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1401, 1401, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1401, 1401, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1401, 1401, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1401, 1401, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1401, 1401, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41886,7 +41889,7 @@ export const EVENTS = {
     ...perYear(1400, 1400, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1400, 1400, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1400, 1400, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1400, 1400, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1400, 1400, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1400, 1400, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -41988,7 +41991,7 @@ export const EVENTS = {
     ...perYear(1399, 1399, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1399, 1399, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1399, 1399, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1399, 1399, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1399, 1399, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1399, 1399, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42090,7 +42093,7 @@ export const EVENTS = {
     ...perYear(1398, 1398, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1398, 1398, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1398, 1398, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1398, 1398, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1398, 1398, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1398, 1398, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42192,7 +42195,7 @@ export const EVENTS = {
     ...perYear(1397, 1397, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1397, 1397, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1397, 1397, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1397, 1397, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1397, 1397, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1397, 1397, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42294,7 +42297,7 @@ export const EVENTS = {
     ...perYear(1396, 1396, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1396, 1396, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1396, 1396, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1396, 1396, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1396, 1396, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1396, 1396, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42396,7 +42399,7 @@ export const EVENTS = {
     ...perYear(1395, 1395, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1395, 1395, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1395, 1395, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1395, 1395, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1395, 1395, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1395, 1395, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42498,7 +42501,7 @@ export const EVENTS = {
     ...perYear(1394, 1394, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1394, 1394, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1394, 1394, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1394, 1394, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1394, 1394, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1394, 1394, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42600,7 +42603,7 @@ export const EVENTS = {
     ...perYear(1393, 1393, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1393, 1393, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1393, 1393, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1393, 1393, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1393, 1393, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1393, 1393, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42702,7 +42705,7 @@ export const EVENTS = {
     ...perYear(1392, 1392, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1392, 1392, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1392, 1392, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1392, 1392, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1392, 1392, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1392, 1392, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42804,7 +42807,7 @@ export const EVENTS = {
     ...perYear(1391, 1391, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1391, 1391, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1391, 1391, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1391, 1391, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1391, 1391, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1391, 1391, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -42906,7 +42909,7 @@ export const EVENTS = {
     ...perYear(1390, 1390, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1390, 1390, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1390, 1390, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1390, 1390, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1390, 1390, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1390, 1390, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43008,7 +43011,7 @@ export const EVENTS = {
     ...perYear(1389, 1389, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1389, 1389, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1389, 1389, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1389, 1389, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1389, 1389, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1389, 1389, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43110,7 +43113,7 @@ export const EVENTS = {
     ...perYear(1388, 1388, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1388, 1388, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1388, 1388, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1388, 1388, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1388, 1388, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1388, 1388, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43212,7 +43215,7 @@ export const EVENTS = {
     ...perYear(1387, 1387, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1387, 1387, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1387, 1387, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1387, 1387, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1387, 1387, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1387, 1387, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43314,7 +43317,7 @@ export const EVENTS = {
     ...perYear(1386, 1386, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1386, 1386, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1386, 1386, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1386, 1386, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1386, 1386, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1386, 1386, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43416,7 +43419,7 @@ export const EVENTS = {
     ...perYear(1385, 1385, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1385, 1385, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1385, 1385, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1385, 1385, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1385, 1385, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1385, 1385, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43518,7 +43521,7 @@ export const EVENTS = {
     ...perYear(1384, 1384, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1384, 1384, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1384, 1384, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1384, 1384, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1384, 1384, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1384, 1384, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43620,7 +43623,7 @@ export const EVENTS = {
     ...perYear(1383, 1383, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1383, 1383, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1383, 1383, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1383, 1383, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1383, 1383, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1383, 1383, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43722,7 +43725,7 @@ export const EVENTS = {
     ...perYear(1382, 1382, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1382, 1382, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1382, 1382, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1382, 1382, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1382, 1382, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1382, 1382, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43824,7 +43827,7 @@ export const EVENTS = {
     ...perYear(1381, 1381, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1381, 1381, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1381, 1381, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1381, 1381, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1381, 1381, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1381, 1381, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -43926,7 +43929,7 @@ export const EVENTS = {
     ...perYear(1380, 1380, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1380, 1380, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1380, 1380, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1380, 1380, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1380, 1380, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1380, 1380, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44028,7 +44031,7 @@ export const EVENTS = {
     ...perYear(1379, 1379, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1379, 1379, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1379, 1379, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1379, 1379, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1379, 1379, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1379, 1379, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44130,7 +44133,7 @@ export const EVENTS = {
     ...perYear(1378, 1378, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1378, 1378, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1378, 1378, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1378, 1378, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1378, 1378, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1378, 1378, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44232,7 +44235,7 @@ export const EVENTS = {
     ...perYear(1377, 1377, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1377, 1377, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1377, 1377, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1377, 1377, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1377, 1377, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1377, 1377, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44334,7 +44337,7 @@ export const EVENTS = {
     ...perYear(1376, 1376, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1376, 1376, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1376, 1376, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1376, 1376, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1376, 1376, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1376, 1376, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44436,7 +44439,7 @@ export const EVENTS = {
     ...perYear(1375, 1375, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1375, 1375, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1375, 1375, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1375, 1375, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1375, 1375, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1375, 1375, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44538,7 +44541,7 @@ export const EVENTS = {
     ...perYear(1374, 1374, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1374, 1374, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1374, 1374, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1374, 1374, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1374, 1374, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1374, 1374, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44640,7 +44643,7 @@ export const EVENTS = {
     ...perYear(1373, 1373, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1373, 1373, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1373, 1373, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1373, 1373, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1373, 1373, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1373, 1373, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44742,7 +44745,7 @@ export const EVENTS = {
     ...perYear(1372, 1372, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1372, 1372, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1372, 1372, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1372, 1372, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1372, 1372, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1372, 1372, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44844,7 +44847,7 @@ export const EVENTS = {
     ...perYear(1371, 1371, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1371, 1371, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1371, 1371, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1371, 1371, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1371, 1371, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1371, 1371, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -44946,7 +44949,7 @@ export const EVENTS = {
     ...perYear(1370, 1370, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1370, 1370, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1370, 1370, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1370, 1370, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1370, 1370, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1370, 1370, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45048,7 +45051,7 @@ export const EVENTS = {
     ...perYear(1369, 1369, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1369, 1369, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1369, 1369, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1369, 1369, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1369, 1369, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1369, 1369, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45150,7 +45153,7 @@ export const EVENTS = {
     ...perYear(1368, 1368, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1368, 1368, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1368, 1368, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1368, 1368, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1368, 1368, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1368, 1368, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45252,7 +45255,7 @@ export const EVENTS = {
     ...perYear(1367, 1367, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1367, 1367, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1367, 1367, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1367, 1367, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1367, 1367, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1367, 1367, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45354,7 +45357,7 @@ export const EVENTS = {
     ...perYear(1366, 1366, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1366, 1366, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1366, 1366, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1366, 1366, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1366, 1366, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1366, 1366, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45456,7 +45459,7 @@ export const EVENTS = {
     ...perYear(1365, 1365, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1365, 1365, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1365, 1365, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1365, 1365, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1365, 1365, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1365, 1365, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45558,7 +45561,7 @@ export const EVENTS = {
     ...perYear(1364, 1364, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1364, 1364, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1364, 1364, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1364, 1364, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1364, 1364, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1364, 1364, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45660,7 +45663,7 @@ export const EVENTS = {
     ...perYear(1363, 1363, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1363, 1363, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1363, 1363, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1363, 1363, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1363, 1363, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1363, 1363, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45762,7 +45765,7 @@ export const EVENTS = {
     ...perYear(1362, 1362, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1362, 1362, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1362, 1362, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1362, 1362, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1362, 1362, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1362, 1362, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45864,7 +45867,7 @@ export const EVENTS = {
     ...perYear(1361, 1361, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1361, 1361, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1361, 1361, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1361, 1361, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1361, 1361, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1361, 1361, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -45966,7 +45969,7 @@ export const EVENTS = {
     ...perYear(1360, 1360, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1360, 1360, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1360, 1360, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1360, 1360, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1360, 1360, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1360, 1360, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46068,7 +46071,7 @@ export const EVENTS = {
     ...perYear(1359, 1359, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1359, 1359, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1359, 1359, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1359, 1359, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1359, 1359, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1359, 1359, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46170,7 +46173,7 @@ export const EVENTS = {
     ...perYear(1358, 1358, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1358, 1358, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1358, 1358, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1358, 1358, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1358, 1358, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1358, 1358, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46272,7 +46275,7 @@ export const EVENTS = {
     ...perYear(1357, 1357, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1357, 1357, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1357, 1357, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1357, 1357, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1357, 1357, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1357, 1357, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46374,7 +46377,7 @@ export const EVENTS = {
     ...perYear(1356, 1356, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1356, 1356, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1356, 1356, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1356, 1356, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1356, 1356, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1356, 1356, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46476,7 +46479,7 @@ export const EVENTS = {
     ...perYear(1355, 1355, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1355, 1355, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1355, 1355, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1355, 1355, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1355, 1355, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1355, 1355, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46578,7 +46581,7 @@ export const EVENTS = {
     ...perYear(1354, 1354, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1354, 1354, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1354, 1354, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1354, 1354, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1354, 1354, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1354, 1354, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46680,7 +46683,7 @@ export const EVENTS = {
     ...perYear(1353, 1353, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1353, 1353, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1353, 1353, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1353, 1353, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1353, 1353, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1353, 1353, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46782,7 +46785,7 @@ export const EVENTS = {
     ...perYear(1352, 1352, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1352, 1352, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1352, 1352, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1352, 1352, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1352, 1352, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1352, 1352, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46884,7 +46887,7 @@ export const EVENTS = {
     ...perYear(1351, 1351, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1351, 1351, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1351, 1351, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1351, 1351, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1351, 1351, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1351, 1351, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -46986,7 +46989,7 @@ export const EVENTS = {
     ...perYear(1350, 1350, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1350, 1350, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1350, 1350, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1350, 1350, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1350, 1350, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1350, 1350, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47088,7 +47091,7 @@ export const EVENTS = {
     ...perYear(1349, 1349, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1349, 1349, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1349, 1349, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1349, 1349, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1349, 1349, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1349, 1349, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47190,7 +47193,7 @@ export const EVENTS = {
     ...perYear(1348, 1348, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1348, 1348, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1348, 1348, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1348, 1348, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1348, 1348, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1348, 1348, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47292,7 +47295,7 @@ export const EVENTS = {
     ...perYear(1347, 1347, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1347, 1347, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1347, 1347, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1347, 1347, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1347, 1347, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1347, 1347, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47394,7 +47397,7 @@ export const EVENTS = {
     ...perYear(1346, 1346, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1346, 1346, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1346, 1346, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1346, 1346, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1346, 1346, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1346, 1346, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47496,7 +47499,7 @@ export const EVENTS = {
     ...perYear(1345, 1345, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1345, 1345, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1345, 1345, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1345, 1345, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1345, 1345, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1345, 1345, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47598,7 +47601,7 @@ export const EVENTS = {
     ...perYear(1344, 1344, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1344, 1344, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1344, 1344, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1344, 1344, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1344, 1344, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1344, 1344, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47700,7 +47703,7 @@ export const EVENTS = {
     ...perYear(1343, 1343, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1343, 1343, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1343, 1343, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1343, 1343, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1343, 1343, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1343, 1343, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47802,7 +47805,7 @@ export const EVENTS = {
     ...perYear(1342, 1342, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1342, 1342, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1342, 1342, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1342, 1342, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1342, 1342, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1342, 1342, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -47904,7 +47907,7 @@ export const EVENTS = {
     ...perYear(1341, 1341, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1341, 1341, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1341, 1341, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1341, 1341, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1341, 1341, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1341, 1341, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48006,7 +48009,7 @@ export const EVENTS = {
     ...perYear(1340, 1340, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1340, 1340, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1340, 1340, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1340, 1340, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1340, 1340, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1340, 1340, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48108,7 +48111,7 @@ export const EVENTS = {
     ...perYear(1339, 1339, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1339, 1339, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1339, 1339, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1339, 1339, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1339, 1339, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1339, 1339, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48210,7 +48213,7 @@ export const EVENTS = {
     ...perYear(1338, 1338, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1338, 1338, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1338, 1338, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1338, 1338, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1338, 1338, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1338, 1338, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48312,7 +48315,7 @@ export const EVENTS = {
     ...perYear(1337, 1337, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1337, 1337, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1337, 1337, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1337, 1337, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1337, 1337, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1337, 1337, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48414,7 +48417,7 @@ export const EVENTS = {
     ...perYear(1336, 1336, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1336, 1336, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1336, 1336, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1336, 1336, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1336, 1336, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1336, 1336, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48516,7 +48519,7 @@ export const EVENTS = {
     ...perYear(1335, 1335, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1335, 1335, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1335, 1335, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1335, 1335, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1335, 1335, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1335, 1335, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48617,7 +48620,7 @@ export const EVENTS = {
     ...perYear(1334, 1334, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1334, 1334, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1334, 1334, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1334, 1334, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1334, 1334, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1334, 1334, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48718,7 +48721,7 @@ export const EVENTS = {
     ...perYear(1333, 1333, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1333, 1333, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1333, 1333, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1333, 1333, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1333, 1333, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1333, 1333, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48819,7 +48822,7 @@ export const EVENTS = {
     ...perYear(1332, 1332, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1332, 1332, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1332, 1332, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1332, 1332, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1332, 1332, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1332, 1332, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -48920,7 +48923,7 @@ export const EVENTS = {
     ...perYear(1331, 1331, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1331, 1331, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1331, 1331, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1331, 1331, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1331, 1331, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1331, 1331, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49021,7 +49024,7 @@ export const EVENTS = {
     ...perYear(1330, 1330, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1330, 1330, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1330, 1330, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1330, 1330, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1330, 1330, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1330, 1330, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49122,7 +49125,7 @@ export const EVENTS = {
     ...perYear(1329, 1329, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1329, 1329, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1329, 1329, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1329, 1329, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1329, 1329, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1329, 1329, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49223,7 +49226,7 @@ export const EVENTS = {
     ...perYear(1328, 1328, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1328, 1328, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1328, 1328, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1328, 1328, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1328, 1328, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1328, 1328, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49324,7 +49327,7 @@ export const EVENTS = {
     ...perYear(1327, 1327, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1327, 1327, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1327, 1327, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1327, 1327, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1327, 1327, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1327, 1327, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49425,7 +49428,7 @@ export const EVENTS = {
     ...perYear(1326, 1326, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1326, 1326, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1326, 1326, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1326, 1326, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1326, 1326, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1326, 1326, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49526,7 +49529,7 @@ export const EVENTS = {
     ...perYear(1325, 1325, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1325, 1325, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1325, 1325, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1325, 1325, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1325, 1325, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1325, 1325, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49627,7 +49630,7 @@ export const EVENTS = {
     ...perYear(1324, 1324, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1324, 1324, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1324, 1324, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1324, 1324, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1324, 1324, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1324, 1324, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49728,7 +49731,7 @@ export const EVENTS = {
     ...perYear(1323, 1323, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1323, 1323, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1323, 1323, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1323, 1323, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1323, 1323, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1323, 1323, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49829,7 +49832,7 @@ export const EVENTS = {
     ...perYear(1322, 1322, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1322, 1322, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1322, 1322, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1322, 1322, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1322, 1322, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1322, 1322, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -49930,7 +49933,7 @@ export const EVENTS = {
     ...perYear(1321, 1321, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1321, 1321, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1321, 1321, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1321, 1321, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1321, 1321, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1321, 1321, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50031,7 +50034,7 @@ export const EVENTS = {
     ...perYear(1320, 1320, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1320, 1320, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1320, 1320, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1320, 1320, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1320, 1320, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1320, 1320, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50132,7 +50135,7 @@ export const EVENTS = {
     ...perYear(1319, 1319, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1319, 1319, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1319, 1319, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1319, 1319, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1319, 1319, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1319, 1319, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50233,7 +50236,7 @@ export const EVENTS = {
     ...perYear(1318, 1318, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1318, 1318, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1318, 1318, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1318, 1318, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1318, 1318, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1318, 1318, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50334,7 +50337,7 @@ export const EVENTS = {
     ...perYear(1317, 1317, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1317, 1317, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1317, 1317, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1317, 1317, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1317, 1317, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1317, 1317, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50435,7 +50438,7 @@ export const EVENTS = {
     ...perYear(1316, 1316, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1316, 1316, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1316, 1316, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1316, 1316, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1316, 1316, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1316, 1316, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50536,7 +50539,7 @@ export const EVENTS = {
     ...perYear(1315, 1315, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1315, 1315, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1315, 1315, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1315, 1315, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1315, 1315, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1315, 1315, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50637,7 +50640,7 @@ export const EVENTS = {
     ...perYear(1314, 1314, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1314, 1314, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1314, 1314, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1314, 1314, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1314, 1314, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1314, 1314, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50738,7 +50741,7 @@ export const EVENTS = {
     ...perYear(1313, 1313, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1313, 1313, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1313, 1313, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1313, 1313, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1313, 1313, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1313, 1313, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50839,7 +50842,7 @@ export const EVENTS = {
     ...perYear(1312, 1312, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1312, 1312, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1312, 1312, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1312, 1312, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1312, 1312, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1312, 1312, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -50940,7 +50943,7 @@ export const EVENTS = {
     ...perYear(1311, 1311, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1311, 1311, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1311, 1311, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1311, 1311, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1311, 1311, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1311, 1311, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51041,7 +51044,7 @@ export const EVENTS = {
     ...perYear(1310, 1310, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1310, 1310, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1310, 1310, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1310, 1310, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1310, 1310, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1310, 1310, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51142,7 +51145,7 @@ export const EVENTS = {
     ...perYear(1309, 1309, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1309, 1309, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1309, 1309, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1309, 1309, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1309, 1309, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1309, 1309, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51243,7 +51246,7 @@ export const EVENTS = {
     ...perYear(1308, 1308, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1308, 1308, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1308, 1308, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1308, 1308, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1308, 1308, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1308, 1308, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51344,7 +51347,7 @@ export const EVENTS = {
     ...perYear(1307, 1307, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1307, 1307, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1307, 1307, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1307, 1307, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1307, 1307, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1307, 1307, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51445,7 +51448,7 @@ export const EVENTS = {
     ...perYear(1306, 1306, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1306, 1306, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1306, 1306, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1306, 1306, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1306, 1306, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1306, 1306, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51546,7 +51549,7 @@ export const EVENTS = {
     ...perYear(1305, 1305, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1305, 1305, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1305, 1305, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1305, 1305, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1305, 1305, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1305, 1305, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51647,7 +51650,7 @@ export const EVENTS = {
     ...perYear(1304, 1304, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1304, 1304, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1304, 1304, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1304, 1304, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1304, 1304, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1304, 1304, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51748,7 +51751,7 @@ export const EVENTS = {
     ...perYear(1303, 1303, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1303, 1303, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1303, 1303, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1303, 1303, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1303, 1303, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1303, 1303, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51849,7 +51852,7 @@ export const EVENTS = {
     ...perYear(1302, 1302, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1302, 1302, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1302, 1302, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1302, 1302, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1302, 1302, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1302, 1302, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -51950,7 +51953,7 @@ export const EVENTS = {
     ...perYear(1301, 1301, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1301, 1301, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1301, 1301, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1301, 1301, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1301, 1301, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1301, 1301, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52051,7 +52054,7 @@ export const EVENTS = {
     ...perYear(1300, 1300, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1300, 1300, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1300, 1300, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1300, 1300, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1300, 1300, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1300, 1300, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52152,7 +52155,7 @@ export const EVENTS = {
     ...perYear(1299, 1299, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1299, 1299, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1299, 1299, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1299, 1299, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1299, 1299, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1299, 1299, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52253,7 +52256,7 @@ export const EVENTS = {
     ...perYear(1298, 1298, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1298, 1298, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1298, 1298, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1298, 1298, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1298, 1298, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1298, 1298, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52354,7 +52357,7 @@ export const EVENTS = {
     ...perYear(1297, 1297, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1297, 1297, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1297, 1297, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1297, 1297, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1297, 1297, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1297, 1297, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52455,7 +52458,7 @@ export const EVENTS = {
     ...perYear(1296, 1296, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1296, 1296, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1296, 1296, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1296, 1296, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1296, 1296, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1296, 1296, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52556,7 +52559,7 @@ export const EVENTS = {
     ...perYear(1295, 1295, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1295, 1295, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1295, 1295, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1295, 1295, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1295, 1295, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1295, 1295, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52657,7 +52660,7 @@ export const EVENTS = {
     ...perYear(1294, 1294, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1294, 1294, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1294, 1294, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1294, 1294, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1294, 1294, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1294, 1294, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52758,7 +52761,7 @@ export const EVENTS = {
     ...perYear(1293, 1293, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1293, 1293, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1293, 1293, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1293, 1293, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1293, 1293, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1293, 1293, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52859,7 +52862,7 @@ export const EVENTS = {
     ...perYear(1292, 1292, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1292, 1292, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1292, 1292, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1292, 1292, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1292, 1292, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1292, 1292, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -52960,7 +52963,7 @@ export const EVENTS = {
     ...perYear(1291, 1291, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1291, 1291, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1291, 1291, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1291, 1291, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1291, 1291, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1291, 1291, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53061,7 +53064,7 @@ export const EVENTS = {
     ...perYear(1290, 1290, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1290, 1290, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1290, 1290, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1290, 1290, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1290, 1290, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1290, 1290, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53162,7 +53165,7 @@ export const EVENTS = {
     ...perYear(1289, 1289, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1289, 1289, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1289, 1289, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1289, 1289, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1289, 1289, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1289, 1289, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53263,7 +53266,7 @@ export const EVENTS = {
     ...perYear(1288, 1288, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1288, 1288, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1288, 1288, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1288, 1288, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1288, 1288, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1288, 1288, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53364,7 +53367,7 @@ export const EVENTS = {
     ...perYear(1287, 1287, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1287, 1287, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1287, 1287, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1287, 1287, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1287, 1287, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1287, 1287, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53465,7 +53468,7 @@ export const EVENTS = {
     ...perYear(1286, 1286, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1286, 1286, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1286, 1286, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1286, 1286, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1286, 1286, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1286, 1286, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53566,7 +53569,7 @@ export const EVENTS = {
     ...perYear(1285, 1285, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1285, 1285, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1285, 1285, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1285, 1285, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1285, 1285, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1285, 1285, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53667,7 +53670,7 @@ export const EVENTS = {
     ...perYear(1284, 1284, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1284, 1284, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1284, 1284, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1284, 1284, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1284, 1284, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1284, 1284, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53768,7 +53771,7 @@ export const EVENTS = {
     ...perYear(1283, 1283, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1283, 1283, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1283, 1283, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1283, 1283, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1283, 1283, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1283, 1283, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53869,7 +53872,7 @@ export const EVENTS = {
     ...perYear(1282, 1282, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1282, 1282, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1282, 1282, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1282, 1282, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1282, 1282, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1282, 1282, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -53970,7 +53973,7 @@ export const EVENTS = {
     ...perYear(1281, 1281, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1281, 1281, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1281, 1281, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1281, 1281, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1281, 1281, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1281, 1281, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54071,7 +54074,7 @@ export const EVENTS = {
     ...perYear(1280, 1280, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1280, 1280, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1280, 1280, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1280, 1280, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1280, 1280, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1280, 1280, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54172,7 +54175,7 @@ export const EVENTS = {
     ...perYear(1279, 1279, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1279, 1279, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1279, 1279, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1279, 1279, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1279, 1279, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1279, 1279, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54273,7 +54276,7 @@ export const EVENTS = {
     ...perYear(1278, 1278, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1278, 1278, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1278, 1278, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1278, 1278, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1278, 1278, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1278, 1278, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54374,7 +54377,7 @@ export const EVENTS = {
     ...perYear(1277, 1277, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1277, 1277, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1277, 1277, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1277, 1277, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1277, 1277, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1277, 1277, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54475,7 +54478,7 @@ export const EVENTS = {
     ...perYear(1276, 1276, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1276, 1276, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1276, 1276, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1276, 1276, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1276, 1276, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1276, 1276, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54576,7 +54579,7 @@ export const EVENTS = {
     ...perYear(1275, 1275, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1275, 1275, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1275, 1275, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1275, 1275, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1275, 1275, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1275, 1275, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54677,7 +54680,7 @@ export const EVENTS = {
     ...perYear(1274, 1274, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1274, 1274, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1274, 1274, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1274, 1274, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1274, 1274, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1274, 1274, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54778,7 +54781,7 @@ export const EVENTS = {
     ...perYear(1273, 1273, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1273, 1273, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1273, 1273, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1273, 1273, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1273, 1273, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1273, 1273, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54879,7 +54882,7 @@ export const EVENTS = {
     ...perYear(1272, 1272, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1272, 1272, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1272, 1272, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1272, 1272, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1272, 1272, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1272, 1272, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -54980,7 +54983,7 @@ export const EVENTS = {
     ...perYear(1271, 1271, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1271, 1271, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1271, 1271, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1271, 1271, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1271, 1271, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1271, 1271, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55081,7 +55084,7 @@ export const EVENTS = {
     ...perYear(1270, 1270, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1270, 1270, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1270, 1270, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1270, 1270, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1270, 1270, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1270, 1270, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55182,7 +55185,7 @@ export const EVENTS = {
     ...perYear(1269, 1269, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1269, 1269, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1269, 1269, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1269, 1269, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1269, 1269, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1269, 1269, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55283,7 +55286,7 @@ export const EVENTS = {
     ...perYear(1268, 1268, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1268, 1268, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1268, 1268, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1268, 1268, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1268, 1268, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1268, 1268, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55384,7 +55387,7 @@ export const EVENTS = {
     ...perYear(1267, 1267, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1267, 1267, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1267, 1267, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1267, 1267, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1267, 1267, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1267, 1267, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55485,7 +55488,7 @@ export const EVENTS = {
     ...perYear(1266, 1266, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1266, 1266, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1266, 1266, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1266, 1266, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1266, 1266, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1266, 1266, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55586,7 +55589,7 @@ export const EVENTS = {
     ...perYear(1265, 1265, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1265, 1265, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1265, 1265, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1265, 1265, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1265, 1265, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1265, 1265, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55687,7 +55690,7 @@ export const EVENTS = {
     ...perYear(1264, 1264, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1264, 1264, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1264, 1264, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1264, 1264, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1264, 1264, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1264, 1264, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55788,7 +55791,7 @@ export const EVENTS = {
     ...perYear(1263, 1263, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1263, 1263, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1263, 1263, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1263, 1263, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1263, 1263, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1263, 1263, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55889,7 +55892,7 @@ export const EVENTS = {
     ...perYear(1262, 1262, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1262, 1262, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1262, 1262, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1262, 1262, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1262, 1262, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1262, 1262, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -55990,7 +55993,7 @@ export const EVENTS = {
     ...perYear(1261, 1261, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1261, 1261, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1261, 1261, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1261, 1261, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1261, 1261, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1261, 1261, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56091,7 +56094,7 @@ export const EVENTS = {
     ...perYear(1260, 1260, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1260, 1260, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1260, 1260, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1260, 1260, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1260, 1260, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1260, 1260, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56192,7 +56195,7 @@ export const EVENTS = {
     ...perYear(1259, 1259, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1259, 1259, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1259, 1259, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1259, 1259, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1259, 1259, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1259, 1259, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56293,7 +56296,7 @@ export const EVENTS = {
     ...perYear(1258, 1258, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1258, 1258, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1258, 1258, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1258, 1258, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1258, 1258, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1258, 1258, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56394,7 +56397,7 @@ export const EVENTS = {
     ...perYear(1257, 1257, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1257, 1257, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1257, 1257, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1257, 1257, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1257, 1257, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1257, 1257, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56495,7 +56498,7 @@ export const EVENTS = {
     ...perYear(1256, 1256, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1256, 1256, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1256, 1256, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1256, 1256, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1256, 1256, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1256, 1256, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56596,7 +56599,7 @@ export const EVENTS = {
     ...perYear(1255, 1255, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1255, 1255, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1255, 1255, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1255, 1255, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1255, 1255, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1255, 1255, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56697,7 +56700,7 @@ export const EVENTS = {
     ...perYear(1254, 1254, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1254, 1254, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1254, 1254, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1254, 1254, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1254, 1254, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1254, 1254, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56798,7 +56801,7 @@ export const EVENTS = {
     ...perYear(1253, 1253, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1253, 1253, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1253, 1253, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1253, 1253, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1253, 1253, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1253, 1253, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -56899,7 +56902,7 @@ export const EVENTS = {
     ...perYear(1252, 1252, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1252, 1252, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1252, 1252, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1252, 1252, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1252, 1252, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1252, 1252, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57000,7 +57003,7 @@ export const EVENTS = {
     ...perYear(1251, 1251, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1251, 1251, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1251, 1251, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1251, 1251, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1251, 1251, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1251, 1251, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57101,7 +57104,7 @@ export const EVENTS = {
     ...perYear(1250, 1250, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1250, 1250, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1250, 1250, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1250, 1250, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1250, 1250, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1250, 1250, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57202,7 +57205,7 @@ export const EVENTS = {
     ...perYear(1249, 1249, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1249, 1249, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1249, 1249, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1249, 1249, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1249, 1249, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1249, 1249, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57303,7 +57306,7 @@ export const EVENTS = {
     ...perYear(1248, 1248, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1248, 1248, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1248, 1248, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1248, 1248, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1248, 1248, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1248, 1248, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57404,7 +57407,7 @@ export const EVENTS = {
     ...perYear(1247, 1247, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1247, 1247, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1247, 1247, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1247, 1247, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1247, 1247, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1247, 1247, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57505,7 +57508,7 @@ export const EVENTS = {
     ...perYear(1246, 1246, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1246, 1246, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1246, 1246, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1246, 1246, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1246, 1246, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1246, 1246, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57606,7 +57609,7 @@ export const EVENTS = {
     ...perYear(1245, 1245, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1245, 1245, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1245, 1245, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1245, 1245, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1245, 1245, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1245, 1245, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57707,7 +57710,7 @@ export const EVENTS = {
     ...perYear(1244, 1244, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1244, 1244, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1244, 1244, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1244, 1244, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1244, 1244, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1244, 1244, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57808,7 +57811,7 @@ export const EVENTS = {
     ...perYear(1243, 1243, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1243, 1243, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1243, 1243, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1243, 1243, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1243, 1243, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1243, 1243, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -57909,7 +57912,7 @@ export const EVENTS = {
     ...perYear(1242, 1242, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1242, 1242, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1242, 1242, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1242, 1242, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1242, 1242, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1242, 1242, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58010,7 +58013,7 @@ export const EVENTS = {
     ...perYear(1241, 1241, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1241, 1241, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1241, 1241, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1241, 1241, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1241, 1241, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1241, 1241, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58111,7 +58114,7 @@ export const EVENTS = {
     ...perYear(1240, 1240, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1240, 1240, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1240, 1240, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1240, 1240, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1240, 1240, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1240, 1240, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58212,7 +58215,7 @@ export const EVENTS = {
     ...perYear(1239, 1239, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1239, 1239, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1239, 1239, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1239, 1239, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1239, 1239, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1239, 1239, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58313,7 +58316,7 @@ export const EVENTS = {
     ...perYear(1238, 1238, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1238, 1238, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1238, 1238, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1238, 1238, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1238, 1238, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1238, 1238, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58414,7 +58417,7 @@ export const EVENTS = {
     ...perYear(1237, 1237, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1237, 1237, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1237, 1237, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1237, 1237, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1237, 1237, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1237, 1237, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58515,7 +58518,7 @@ export const EVENTS = {
     ...perYear(1236, 1236, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1236, 1236, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1236, 1236, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1236, 1236, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1236, 1236, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1236, 1236, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58616,7 +58619,7 @@ export const EVENTS = {
     ...perYear(1235, 1235, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1235, 1235, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1235, 1235, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1235, 1235, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1235, 1235, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1235, 1235, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58717,7 +58720,7 @@ export const EVENTS = {
     ...perYear(1234, 1234, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1234, 1234, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1234, 1234, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1234, 1234, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1234, 1234, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1234, 1234, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58818,7 +58821,7 @@ export const EVENTS = {
     ...perYear(1233, 1233, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1233, 1233, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1233, 1233, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1233, 1233, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1233, 1233, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1233, 1233, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -58919,7 +58922,7 @@ export const EVENTS = {
     ...perYear(1232, 1232, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1232, 1232, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1232, 1232, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1232, 1232, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1232, 1232, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1232, 1232, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59020,7 +59023,7 @@ export const EVENTS = {
     ...perYear(1231, 1231, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1231, 1231, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1231, 1231, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1231, 1231, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1231, 1231, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1231, 1231, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59121,7 +59124,7 @@ export const EVENTS = {
     ...perYear(1230, 1230, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1230, 1230, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1230, 1230, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1230, 1230, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1230, 1230, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1230, 1230, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59222,7 +59225,7 @@ export const EVENTS = {
     ...perYear(1229, 1229, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1229, 1229, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1229, 1229, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1229, 1229, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1229, 1229, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1229, 1229, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59323,7 +59326,7 @@ export const EVENTS = {
     ...perYear(1228, 1228, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1228, 1228, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1228, 1228, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1228, 1228, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1228, 1228, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1228, 1228, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59424,7 +59427,7 @@ export const EVENTS = {
     ...perYear(1227, 1227, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1227, 1227, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1227, 1227, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1227, 1227, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1227, 1227, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1227, 1227, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59525,7 +59528,7 @@ export const EVENTS = {
     ...perYear(1226, 1226, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1226, 1226, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1226, 1226, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1226, 1226, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1226, 1226, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1226, 1226, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59626,7 +59629,7 @@ export const EVENTS = {
     ...perYear(1225, 1225, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1225, 1225, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1225, 1225, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1225, 1225, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1225, 1225, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1225, 1225, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59727,7 +59730,7 @@ export const EVENTS = {
     ...perYear(1224, 1224, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1224, 1224, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1224, 1224, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1224, 1224, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1224, 1224, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1224, 1224, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59828,7 +59831,7 @@ export const EVENTS = {
     ...perYear(1223, 1223, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1223, 1223, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1223, 1223, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1223, 1223, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1223, 1223, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1223, 1223, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -59929,7 +59932,7 @@ export const EVENTS = {
     ...perYear(1222, 1222, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1222, 1222, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1222, 1222, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1222, 1222, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1222, 1222, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1222, 1222, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60030,7 +60033,7 @@ export const EVENTS = {
     ...perYear(1221, 1221, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1221, 1221, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1221, 1221, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1221, 1221, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1221, 1221, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1221, 1221, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60131,7 +60134,7 @@ export const EVENTS = {
     ...perYear(1220, 1220, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1220, 1220, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1220, 1220, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1220, 1220, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1220, 1220, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1220, 1220, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60232,7 +60235,7 @@ export const EVENTS = {
     ...perYear(1219, 1219, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1219, 1219, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1219, 1219, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1219, 1219, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1219, 1219, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1219, 1219, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60333,7 +60336,7 @@ export const EVENTS = {
     ...perYear(1218, 1218, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1218, 1218, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1218, 1218, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1218, 1218, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1218, 1218, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1218, 1218, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60434,7 +60437,7 @@ export const EVENTS = {
     ...perYear(1217, 1217, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1217, 1217, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1217, 1217, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1217, 1217, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1217, 1217, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1217, 1217, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60535,7 +60538,7 @@ export const EVENTS = {
     ...perYear(1216, 1216, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1216, 1216, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1216, 1216, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1216, 1216, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1216, 1216, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1216, 1216, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60636,7 +60639,7 @@ export const EVENTS = {
     ...perYear(1215, 1215, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1215, 1215, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1215, 1215, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1215, 1215, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1215, 1215, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1215, 1215, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60737,7 +60740,7 @@ export const EVENTS = {
     ...perYear(1214, 1214, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1214, 1214, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1214, 1214, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1214, 1214, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1214, 1214, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1214, 1214, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60838,7 +60841,7 @@ export const EVENTS = {
     ...perYear(1213, 1213, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1213, 1213, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1213, 1213, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1213, 1213, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1213, 1213, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1213, 1213, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -60939,7 +60942,7 @@ export const EVENTS = {
     ...perYear(1212, 1212, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1212, 1212, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1212, 1212, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1212, 1212, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1212, 1212, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1212, 1212, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61040,7 +61043,7 @@ export const EVENTS = {
     ...perYear(1211, 1211, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1211, 1211, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1211, 1211, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1211, 1211, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1211, 1211, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1211, 1211, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61141,7 +61144,7 @@ export const EVENTS = {
     ...perYear(1210, 1210, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1210, 1210, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1210, 1210, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1210, 1210, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1210, 1210, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1210, 1210, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61242,7 +61245,7 @@ export const EVENTS = {
     ...perYear(1209, 1209, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1209, 1209, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1209, 1209, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1209, 1209, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1209, 1209, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1209, 1209, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61343,7 +61346,7 @@ export const EVENTS = {
     ...perYear(1208, 1208, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1208, 1208, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1208, 1208, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1208, 1208, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1208, 1208, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1208, 1208, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61444,7 +61447,7 @@ export const EVENTS = {
     ...perYear(1207, 1207, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1207, 1207, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1207, 1207, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1207, 1207, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1207, 1207, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1207, 1207, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61545,7 +61548,7 @@ export const EVENTS = {
     ...perYear(1206, 1206, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1206, 1206, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1206, 1206, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1206, 1206, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1206, 1206, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1206, 1206, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61646,7 +61649,7 @@ export const EVENTS = {
     ...perYear(1205, 1205, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1205, 1205, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1205, 1205, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1205, 1205, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1205, 1205, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1205, 1205, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61747,7 +61750,7 @@ export const EVENTS = {
     ...perYear(1204, 1204, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1204, 1204, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1204, 1204, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1204, 1204, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1204, 1204, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1204, 1204, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61848,7 +61851,7 @@ export const EVENTS = {
     ...perYear(1203, 1203, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1203, 1203, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1203, 1203, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1203, 1203, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1203, 1203, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1203, 1203, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -61949,7 +61952,7 @@ export const EVENTS = {
     ...perYear(1202, 1202, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1202, 1202, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1202, 1202, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1202, 1202, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1202, 1202, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1202, 1202, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62050,7 +62053,7 @@ export const EVENTS = {
     ...perYear(1201, 1201, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1201, 1201, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1201, 1201, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1201, 1201, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1201, 1201, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1201, 1201, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62151,7 +62154,7 @@ export const EVENTS = {
     ...perYear(1200, 1200, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1200, 1200, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1200, 1200, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1200, 1200, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1200, 1200, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1200, 1200, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62252,7 +62255,7 @@ export const EVENTS = {
     ...perYear(1199, 1199, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1199, 1199, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1199, 1199, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1199, 1199, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1199, 1199, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1199, 1199, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62353,7 +62356,7 @@ export const EVENTS = {
     ...perYear(1198, 1198, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1198, 1198, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1198, 1198, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1198, 1198, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1198, 1198, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1198, 1198, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62454,7 +62457,7 @@ export const EVENTS = {
     ...perYear(1197, 1197, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1197, 1197, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1197, 1197, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1197, 1197, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1197, 1197, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1197, 1197, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62555,7 +62558,7 @@ export const EVENTS = {
     ...perYear(1196, 1196, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1196, 1196, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1196, 1196, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1196, 1196, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1196, 1196, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1196, 1196, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62656,7 +62659,7 @@ export const EVENTS = {
     ...perYear(1195, 1195, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1195, 1195, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1195, 1195, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1195, 1195, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1195, 1195, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1195, 1195, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62757,7 +62760,7 @@ export const EVENTS = {
     ...perYear(1194, 1194, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1194, 1194, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1194, 1194, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1194, 1194, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1194, 1194, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1194, 1194, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62858,7 +62861,7 @@ export const EVENTS = {
     ...perYear(1193, 1193, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1193, 1193, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1193, 1193, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1193, 1193, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1193, 1193, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1193, 1193, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -62959,7 +62962,7 @@ export const EVENTS = {
     ...perYear(1192, 1192, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1192, 1192, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1192, 1192, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1192, 1192, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1192, 1192, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1192, 1192, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63060,7 +63063,7 @@ export const EVENTS = {
     ...perYear(1191, 1191, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1191, 1191, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1191, 1191, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1191, 1191, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1191, 1191, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1191, 1191, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63161,7 +63164,7 @@ export const EVENTS = {
     ...perYear(1190, 1190, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1190, 1190, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1190, 1190, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1190, 1190, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1190, 1190, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1190, 1190, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63262,7 +63265,7 @@ export const EVENTS = {
     ...perYear(1189, 1189, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1189, 1189, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1189, 1189, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1189, 1189, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1189, 1189, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1189, 1189, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63363,7 +63366,7 @@ export const EVENTS = {
     ...perYear(1188, 1188, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1188, 1188, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1188, 1188, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1188, 1188, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1188, 1188, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1188, 1188, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63464,7 +63467,7 @@ export const EVENTS = {
     ...perYear(1187, 1187, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1187, 1187, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1187, 1187, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1187, 1187, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1187, 1187, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1187, 1187, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63565,7 +63568,7 @@ export const EVENTS = {
     ...perYear(1186, 1186, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1186, 1186, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1186, 1186, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1186, 1186, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1186, 1186, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1186, 1186, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63666,7 +63669,7 @@ export const EVENTS = {
     ...perYear(1185, 1185, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1185, 1185, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1185, 1185, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1185, 1185, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1185, 1185, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1185, 1185, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63767,7 +63770,7 @@ export const EVENTS = {
     ...perYear(1184, 1184, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1184, 1184, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1184, 1184, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1184, 1184, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1184, 1184, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1184, 1184, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63868,7 +63871,7 @@ export const EVENTS = {
     ...perYear(1183, 1183, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1183, 1183, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1183, 1183, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1183, 1183, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1183, 1183, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1183, 1183, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -63969,7 +63972,7 @@ export const EVENTS = {
     ...perYear(1182, 1182, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1182, 1182, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1182, 1182, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1182, 1182, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1182, 1182, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1182, 1182, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64070,7 +64073,7 @@ export const EVENTS = {
     ...perYear(1181, 1181, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1181, 1181, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1181, 1181, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1181, 1181, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1181, 1181, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1181, 1181, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64171,7 +64174,7 @@ export const EVENTS = {
     ...perYear(1180, 1180, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1180, 1180, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1180, 1180, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1180, 1180, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1180, 1180, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1180, 1180, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64272,7 +64275,7 @@ export const EVENTS = {
     ...perYear(1179, 1179, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1179, 1179, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1179, 1179, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1179, 1179, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1179, 1179, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1179, 1179, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64373,7 +64376,7 @@ export const EVENTS = {
     ...perYear(1178, 1178, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1178, 1178, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1178, 1178, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1178, 1178, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1178, 1178, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1178, 1178, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64474,7 +64477,7 @@ export const EVENTS = {
     ...perYear(1177, 1177, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1177, 1177, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1177, 1177, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1177, 1177, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1177, 1177, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1177, 1177, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64575,7 +64578,7 @@ export const EVENTS = {
     ...perYear(1176, 1176, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1176, 1176, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1176, 1176, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1176, 1176, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1176, 1176, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1176, 1176, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64676,7 +64679,7 @@ export const EVENTS = {
     ...perYear(1175, 1175, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1175, 1175, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1175, 1175, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1175, 1175, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1175, 1175, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1175, 1175, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64777,7 +64780,7 @@ export const EVENTS = {
     ...perYear(1174, 1174, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1174, 1174, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1174, 1174, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1174, 1174, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1174, 1174, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1174, 1174, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64878,7 +64881,7 @@ export const EVENTS = {
     ...perYear(1173, 1173, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1173, 1173, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1173, 1173, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1173, 1173, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1173, 1173, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1173, 1173, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -64979,7 +64982,7 @@ export const EVENTS = {
     ...perYear(1172, 1172, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1172, 1172, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1172, 1172, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1172, 1172, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1172, 1172, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1172, 1172, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65080,7 +65083,7 @@ export const EVENTS = {
     ...perYear(1171, 1171, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1171, 1171, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1171, 1171, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1171, 1171, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1171, 1171, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1171, 1171, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65181,7 +65184,7 @@ export const EVENTS = {
     ...perYear(1170, 1170, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1170, 1170, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1170, 1170, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1170, 1170, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1170, 1170, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1170, 1170, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65282,7 +65285,7 @@ export const EVENTS = {
     ...perYear(1169, 1169, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1169, 1169, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1169, 1169, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1169, 1169, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1169, 1169, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1169, 1169, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65383,7 +65386,7 @@ export const EVENTS = {
     ...perYear(1168, 1168, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1168, 1168, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1168, 1168, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1168, 1168, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1168, 1168, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1168, 1168, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65484,7 +65487,7 @@ export const EVENTS = {
     ...perYear(1167, 1167, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1167, 1167, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1167, 1167, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1167, 1167, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1167, 1167, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1167, 1167, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65585,7 +65588,7 @@ export const EVENTS = {
     ...perYear(1166, 1166, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1166, 1166, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1166, 1166, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1166, 1166, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1166, 1166, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1166, 1166, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65686,7 +65689,7 @@ export const EVENTS = {
     ...perYear(1165, 1165, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1165, 1165, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1165, 1165, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1165, 1165, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1165, 1165, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1165, 1165, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65787,7 +65790,7 @@ export const EVENTS = {
     ...perYear(1164, 1164, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1164, 1164, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1164, 1164, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1164, 1164, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1164, 1164, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1164, 1164, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65888,7 +65891,7 @@ export const EVENTS = {
     ...perYear(1163, 1163, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1163, 1163, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1163, 1163, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1163, 1163, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1163, 1163, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1163, 1163, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -65989,7 +65992,7 @@ export const EVENTS = {
     ...perYear(1162, 1162, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1162, 1162, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1162, 1162, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1162, 1162, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1162, 1162, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1162, 1162, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66090,7 +66093,7 @@ export const EVENTS = {
     ...perYear(1161, 1161, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1161, 1161, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1161, 1161, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1161, 1161, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1161, 1161, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1161, 1161, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66191,7 +66194,7 @@ export const EVENTS = {
     ...perYear(1160, 1160, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1160, 1160, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1160, 1160, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1160, 1160, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1160, 1160, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1160, 1160, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66292,7 +66295,7 @@ export const EVENTS = {
     ...perYear(1159, 1159, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1159, 1159, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1159, 1159, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1159, 1159, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1159, 1159, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1159, 1159, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66393,7 +66396,7 @@ export const EVENTS = {
     ...perYear(1158, 1158, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1158, 1158, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1158, 1158, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1158, 1158, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1158, 1158, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1158, 1158, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66494,7 +66497,7 @@ export const EVENTS = {
     ...perYear(1157, 1157, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1157, 1157, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1157, 1157, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1157, 1157, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1157, 1157, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1157, 1157, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66595,7 +66598,7 @@ export const EVENTS = {
     ...perYear(1156, 1156, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1156, 1156, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1156, 1156, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1156, 1156, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1156, 1156, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1156, 1156, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66696,7 +66699,7 @@ export const EVENTS = {
     ...perYear(1155, 1155, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1155, 1155, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1155, 1155, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1155, 1155, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1155, 1155, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1155, 1155, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66797,7 +66800,7 @@ export const EVENTS = {
     ...perYear(1154, 1154, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1154, 1154, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1154, 1154, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1154, 1154, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1154, 1154, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1154, 1154, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66898,7 +66901,7 @@ export const EVENTS = {
     ...perYear(1153, 1153, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1153, 1153, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1153, 1153, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1153, 1153, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1153, 1153, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1153, 1153, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -66999,7 +67002,7 @@ export const EVENTS = {
     ...perYear(1152, 1152, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1152, 1152, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1152, 1152, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1152, 1152, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1152, 1152, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1152, 1152, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67100,7 +67103,7 @@ export const EVENTS = {
     ...perYear(1151, 1151, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1151, 1151, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1151, 1151, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1151, 1151, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1151, 1151, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1151, 1151, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67201,7 +67204,7 @@ export const EVENTS = {
     ...perYear(1150, 1150, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1150, 1150, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1150, 1150, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1150, 1150, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1150, 1150, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1150, 1150, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67302,7 +67305,7 @@ export const EVENTS = {
     ...perYear(1149, 1149, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1149, 1149, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1149, 1149, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1149, 1149, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1149, 1149, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1149, 1149, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67403,7 +67406,7 @@ export const EVENTS = {
     ...perYear(1148, 1148, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1148, 1148, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1148, 1148, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1148, 1148, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1148, 1148, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1148, 1148, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67504,7 +67507,7 @@ export const EVENTS = {
     ...perYear(1147, 1147, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1147, 1147, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1147, 1147, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1147, 1147, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1147, 1147, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1147, 1147, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67605,7 +67608,7 @@ export const EVENTS = {
     ...perYear(1146, 1146, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1146, 1146, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1146, 1146, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1146, 1146, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1146, 1146, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1146, 1146, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67706,7 +67709,7 @@ export const EVENTS = {
     ...perYear(1145, 1145, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1145, 1145, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1145, 1145, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1145, 1145, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1145, 1145, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1145, 1145, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67807,7 +67810,7 @@ export const EVENTS = {
     ...perYear(1144, 1144, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1144, 1144, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1144, 1144, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1144, 1144, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1144, 1144, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1144, 1144, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -67908,7 +67911,7 @@ export const EVENTS = {
     ...perYear(1143, 1143, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1143, 1143, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1143, 1143, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1143, 1143, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1143, 1143, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1143, 1143, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68009,7 +68012,7 @@ export const EVENTS = {
     ...perYear(1142, 1142, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1142, 1142, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1142, 1142, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1142, 1142, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1142, 1142, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1142, 1142, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68110,7 +68113,7 @@ export const EVENTS = {
     ...perYear(1141, 1141, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1141, 1141, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1141, 1141, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1141, 1141, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1141, 1141, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1141, 1141, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68211,7 +68214,7 @@ export const EVENTS = {
     ...perYear(1140, 1140, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1140, 1140, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1140, 1140, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1140, 1140, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1140, 1140, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1140, 1140, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68312,7 +68315,7 @@ export const EVENTS = {
     ...perYear(1139, 1139, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1139, 1139, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1139, 1139, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1139, 1139, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1139, 1139, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1139, 1139, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68413,7 +68416,7 @@ export const EVENTS = {
     ...perYear(1138, 1138, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1138, 1138, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1138, 1138, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1138, 1138, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1138, 1138, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1138, 1138, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68514,7 +68517,7 @@ export const EVENTS = {
     ...perYear(1137, 1137, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1137, 1137, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1137, 1137, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1137, 1137, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1137, 1137, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1137, 1137, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68615,7 +68618,7 @@ export const EVENTS = {
     ...perYear(1136, 1136, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1136, 1136, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1136, 1136, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1136, 1136, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1136, 1136, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1136, 1136, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68716,7 +68719,7 @@ export const EVENTS = {
     ...perYear(1135, 1135, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1135, 1135, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1135, 1135, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1135, 1135, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1135, 1135, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1135, 1135, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68817,7 +68820,7 @@ export const EVENTS = {
     ...perYear(1134, 1134, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1134, 1134, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1134, 1134, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1134, 1134, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1134, 1134, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1134, 1134, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -68918,7 +68921,7 @@ export const EVENTS = {
     ...perYear(1133, 1133, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1133, 1133, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1133, 1133, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1133, 1133, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1133, 1133, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1133, 1133, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69019,7 +69022,7 @@ export const EVENTS = {
     ...perYear(1132, 1132, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1132, 1132, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1132, 1132, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1132, 1132, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1132, 1132, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1132, 1132, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69120,7 +69123,7 @@ export const EVENTS = {
     ...perYear(1131, 1131, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1131, 1131, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1131, 1131, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1131, 1131, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1131, 1131, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1131, 1131, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69221,7 +69224,7 @@ export const EVENTS = {
     ...perYear(1130, 1130, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1130, 1130, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1130, 1130, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1130, 1130, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1130, 1130, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1130, 1130, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69322,7 +69325,7 @@ export const EVENTS = {
     ...perYear(1129, 1129, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1129, 1129, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1129, 1129, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1129, 1129, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1129, 1129, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1129, 1129, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69423,7 +69426,7 @@ export const EVENTS = {
     ...perYear(1128, 1128, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1128, 1128, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1128, 1128, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1128, 1128, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1128, 1128, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1128, 1128, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69524,7 +69527,7 @@ export const EVENTS = {
     ...perYear(1127, 1127, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1127, 1127, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1127, 1127, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1127, 1127, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1127, 1127, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1127, 1127, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69625,7 +69628,7 @@ export const EVENTS = {
     ...perYear(1126, 1126, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1126, 1126, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1126, 1126, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1126, 1126, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1126, 1126, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1126, 1126, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69726,7 +69729,7 @@ export const EVENTS = {
     ...perYear(1125, 1125, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1125, 1125, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1125, 1125, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1125, 1125, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1125, 1125, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1125, 1125, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69827,7 +69830,7 @@ export const EVENTS = {
     ...perYear(1124, 1124, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1124, 1124, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1124, 1124, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1124, 1124, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1124, 1124, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1124, 1124, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -69928,7 +69931,7 @@ export const EVENTS = {
     ...perYear(1123, 1123, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1123, 1123, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1123, 1123, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1123, 1123, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1123, 1123, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1123, 1123, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70029,7 +70032,7 @@ export const EVENTS = {
     ...perYear(1122, 1122, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1122, 1122, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1122, 1122, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1122, 1122, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1122, 1122, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1122, 1122, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70130,7 +70133,7 @@ export const EVENTS = {
     ...perYear(1121, 1121, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1121, 1121, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1121, 1121, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1121, 1121, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1121, 1121, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1121, 1121, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70231,7 +70234,7 @@ export const EVENTS = {
     ...perYear(1120, 1120, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1120, 1120, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1120, 1120, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1120, 1120, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1120, 1120, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1120, 1120, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70332,7 +70335,7 @@ export const EVENTS = {
     ...perYear(1119, 1119, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1119, 1119, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1119, 1119, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1119, 1119, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1119, 1119, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1119, 1119, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70433,7 +70436,7 @@ export const EVENTS = {
     ...perYear(1118, 1118, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1118, 1118, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1118, 1118, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1118, 1118, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1118, 1118, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1118, 1118, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70534,7 +70537,7 @@ export const EVENTS = {
     ...perYear(1117, 1117, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1117, 1117, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1117, 1117, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1117, 1117, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1117, 1117, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1117, 1117, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70635,7 +70638,7 @@ export const EVENTS = {
     ...perYear(1116, 1116, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1116, 1116, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1116, 1116, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1116, 1116, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1116, 1116, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1116, 1116, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70736,7 +70739,7 @@ export const EVENTS = {
     ...perYear(1115, 1115, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1115, 1115, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1115, 1115, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1115, 1115, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1115, 1115, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1115, 1115, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70837,7 +70840,7 @@ export const EVENTS = {
     ...perYear(1114, 1114, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1114, 1114, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1114, 1114, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1114, 1114, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1114, 1114, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1114, 1114, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -70938,7 +70941,7 @@ export const EVENTS = {
     ...perYear(1113, 1113, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1113, 1113, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1113, 1113, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1113, 1113, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1113, 1113, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1113, 1113, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71039,7 +71042,7 @@ export const EVENTS = {
     ...perYear(1112, 1112, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1112, 1112, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1112, 1112, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1112, 1112, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1112, 1112, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1112, 1112, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71140,7 +71143,7 @@ export const EVENTS = {
     ...perYear(1111, 1111, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1111, 1111, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1111, 1111, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1111, 1111, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1111, 1111, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1111, 1111, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71241,7 +71244,7 @@ export const EVENTS = {
     ...perYear(1110, 1110, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1110, 1110, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1110, 1110, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1110, 1110, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1110, 1110, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1110, 1110, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71342,7 +71345,7 @@ export const EVENTS = {
     ...perYear(1109, 1109, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1109, 1109, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1109, 1109, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1109, 1109, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1109, 1109, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1109, 1109, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71443,7 +71446,7 @@ export const EVENTS = {
     ...perYear(1108, 1108, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1108, 1108, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1108, 1108, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1108, 1108, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1108, 1108, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1108, 1108, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71544,7 +71547,7 @@ export const EVENTS = {
     ...perYear(1107, 1107, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1107, 1107, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1107, 1107, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1107, 1107, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1107, 1107, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1107, 1107, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71645,7 +71648,7 @@ export const EVENTS = {
     ...perYear(1106, 1106, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1106, 1106, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1106, 1106, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1106, 1106, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1106, 1106, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1106, 1106, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71746,7 +71749,7 @@ export const EVENTS = {
     ...perYear(1105, 1105, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1105, 1105, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1105, 1105, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1105, 1105, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1105, 1105, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1105, 1105, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71847,7 +71850,7 @@ export const EVENTS = {
     ...perYear(1104, 1104, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1104, 1104, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1104, 1104, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1104, 1104, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1104, 1104, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1104, 1104, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -71948,7 +71951,7 @@ export const EVENTS = {
     ...perYear(1103, 1103, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1103, 1103, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1103, 1103, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1103, 1103, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1103, 1103, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1103, 1103, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72049,7 +72052,7 @@ export const EVENTS = {
     ...perYear(1102, 1102, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1102, 1102, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1102, 1102, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1102, 1102, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1102, 1102, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1102, 1102, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72150,7 +72153,7 @@ export const EVENTS = {
     ...perYear(1101, 1101, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1101, 1101, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1101, 1101, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1101, 1101, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1101, 1101, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1101, 1101, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72251,7 +72254,7 @@ export const EVENTS = {
     ...perYear(1100, 1100, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1100, 1100, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1100, 1100, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1100, 1100, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1100, 1100, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1100, 1100, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72352,7 +72355,7 @@ export const EVENTS = {
     ...perYear(1099, 1099, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1099, 1099, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1099, 1099, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1099, 1099, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1099, 1099, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1099, 1099, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72453,7 +72456,7 @@ export const EVENTS = {
     ...perYear(1098, 1098, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1098, 1098, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1098, 1098, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1098, 1098, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1098, 1098, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1098, 1098, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72554,7 +72557,7 @@ export const EVENTS = {
     ...perYear(1097, 1097, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1097, 1097, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1097, 1097, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1097, 1097, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1097, 1097, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1097, 1097, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72655,7 +72658,7 @@ export const EVENTS = {
     ...perYear(1096, 1096, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1096, 1096, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1096, 1096, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1096, 1096, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1096, 1096, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1096, 1096, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72756,7 +72759,7 @@ export const EVENTS = {
     ...perYear(1095, 1095, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1095, 1095, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1095, 1095, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1095, 1095, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1095, 1095, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1095, 1095, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72857,7 +72860,7 @@ export const EVENTS = {
     ...perYear(1094, 1094, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1094, 1094, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1094, 1094, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1094, 1094, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1094, 1094, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1094, 1094, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -72958,7 +72961,7 @@ export const EVENTS = {
     ...perYear(1093, 1093, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1093, 1093, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1093, 1093, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1093, 1093, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1093, 1093, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1093, 1093, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73059,7 +73062,7 @@ export const EVENTS = {
     ...perYear(1092, 1092, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1092, 1092, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1092, 1092, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1092, 1092, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1092, 1092, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1092, 1092, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73160,7 +73163,7 @@ export const EVENTS = {
     ...perYear(1091, 1091, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1091, 1091, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1091, 1091, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1091, 1091, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1091, 1091, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1091, 1091, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73261,7 +73264,7 @@ export const EVENTS = {
     ...perYear(1090, 1090, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1090, 1090, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1090, 1090, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1090, 1090, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1090, 1090, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1090, 1090, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73362,7 +73365,7 @@ export const EVENTS = {
     ...perYear(1089, 1089, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1089, 1089, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1089, 1089, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1089, 1089, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1089, 1089, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1089, 1089, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73463,7 +73466,7 @@ export const EVENTS = {
     ...perYear(1088, 1088, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1088, 1088, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1088, 1088, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1088, 1088, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1088, 1088, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1088, 1088, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73564,7 +73567,7 @@ export const EVENTS = {
     ...perYear(1087, 1087, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1087, 1087, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1087, 1087, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1087, 1087, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1087, 1087, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1087, 1087, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73665,7 +73668,7 @@ export const EVENTS = {
     ...perYear(1086, 1086, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1086, 1086, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1086, 1086, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1086, 1086, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1086, 1086, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1086, 1086, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73766,7 +73769,7 @@ export const EVENTS = {
     ...perYear(1085, 1085, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1085, 1085, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1085, 1085, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1085, 1085, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1085, 1085, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1085, 1085, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73867,7 +73870,7 @@ export const EVENTS = {
     ...perYear(1084, 1084, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1084, 1084, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1084, 1084, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1084, 1084, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1084, 1084, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1084, 1084, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -73968,7 +73971,7 @@ export const EVENTS = {
     ...perYear(1083, 1083, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1083, 1083, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1083, 1083, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1083, 1083, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1083, 1083, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1083, 1083, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74069,7 +74072,7 @@ export const EVENTS = {
     ...perYear(1082, 1082, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1082, 1082, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1082, 1082, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1082, 1082, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1082, 1082, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1082, 1082, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74170,7 +74173,7 @@ export const EVENTS = {
     ...perYear(1081, 1081, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1081, 1081, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1081, 1081, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1081, 1081, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1081, 1081, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1081, 1081, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74271,7 +74274,7 @@ export const EVENTS = {
     ...perYear(1080, 1080, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1080, 1080, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1080, 1080, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1080, 1080, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1080, 1080, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1080, 1080, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74372,7 +74375,7 @@ export const EVENTS = {
     ...perYear(1079, 1079, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1079, 1079, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1079, 1079, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1079, 1079, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1079, 1079, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1079, 1079, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74473,7 +74476,7 @@ export const EVENTS = {
     ...perYear(1078, 1078, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1078, 1078, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1078, 1078, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1078, 1078, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1078, 1078, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1078, 1078, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74574,7 +74577,7 @@ export const EVENTS = {
     ...perYear(1077, 1077, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1077, 1077, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1077, 1077, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1077, 1077, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1077, 1077, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1077, 1077, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74675,7 +74678,7 @@ export const EVENTS = {
     ...perYear(1076, 1076, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1076, 1076, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1076, 1076, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1076, 1076, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1076, 1076, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1076, 1076, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74776,7 +74779,7 @@ export const EVENTS = {
     ...perYear(1075, 1075, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1075, 1075, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1075, 1075, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1075, 1075, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1075, 1075, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1075, 1075, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74877,7 +74880,7 @@ export const EVENTS = {
     ...perYear(1074, 1074, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1074, 1074, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1074, 1074, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1074, 1074, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1074, 1074, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1074, 1074, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -74978,7 +74981,7 @@ export const EVENTS = {
     ...perYear(1073, 1073, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1073, 1073, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1073, 1073, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1073, 1073, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1073, 1073, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1073, 1073, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75079,7 +75082,7 @@ export const EVENTS = {
     ...perYear(1072, 1072, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1072, 1072, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1072, 1072, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1072, 1072, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1072, 1072, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1072, 1072, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75180,7 +75183,7 @@ export const EVENTS = {
     ...perYear(1071, 1071, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1071, 1071, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1071, 1071, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1071, 1071, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1071, 1071, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1071, 1071, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75281,7 +75284,7 @@ export const EVENTS = {
     ...perYear(1070, 1070, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1070, 1070, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1070, 1070, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1070, 1070, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1070, 1070, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1070, 1070, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75382,7 +75385,7 @@ export const EVENTS = {
     ...perYear(1069, 1069, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1069, 1069, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1069, 1069, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1069, 1069, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1069, 1069, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1069, 1069, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75483,7 +75486,7 @@ export const EVENTS = {
     ...perYear(1068, 1068, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1068, 1068, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1068, 1068, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1068, 1068, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1068, 1068, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1068, 1068, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75584,7 +75587,7 @@ export const EVENTS = {
     ...perYear(1067, 1067, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1067, 1067, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1067, 1067, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1067, 1067, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1067, 1067, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1067, 1067, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75685,7 +75688,7 @@ export const EVENTS = {
     ...perYear(1066, 1066, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1066, 1066, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1066, 1066, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1066, 1066, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1066, 1066, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1066, 1066, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75786,7 +75789,7 @@ export const EVENTS = {
     ...perYear(1065, 1065, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1065, 1065, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1065, 1065, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1065, 1065, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1065, 1065, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1065, 1065, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75887,7 +75890,7 @@ export const EVENTS = {
     ...perYear(1064, 1064, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1064, 1064, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1064, 1064, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1064, 1064, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1064, 1064, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1064, 1064, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -75988,7 +75991,7 @@ export const EVENTS = {
     ...perYear(1063, 1063, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1063, 1063, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1063, 1063, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1063, 1063, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1063, 1063, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1063, 1063, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76089,7 +76092,7 @@ export const EVENTS = {
     ...perYear(1062, 1062, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1062, 1062, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1062, 1062, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1062, 1062, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1062, 1062, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1062, 1062, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76190,7 +76193,7 @@ export const EVENTS = {
     ...perYear(1061, 1061, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1061, 1061, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1061, 1061, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1061, 1061, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1061, 1061, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1061, 1061, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76291,7 +76294,7 @@ export const EVENTS = {
     ...perYear(1060, 1060, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1060, 1060, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1060, 1060, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1060, 1060, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1060, 1060, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1060, 1060, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76392,7 +76395,7 @@ export const EVENTS = {
     ...perYear(1059, 1059, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1059, 1059, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1059, 1059, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1059, 1059, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1059, 1059, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1059, 1059, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76493,7 +76496,7 @@ export const EVENTS = {
     ...perYear(1058, 1058, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1058, 1058, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1058, 1058, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1058, 1058, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1058, 1058, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1058, 1058, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76594,7 +76597,7 @@ export const EVENTS = {
     ...perYear(1057, 1057, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1057, 1057, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1057, 1057, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1057, 1057, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1057, 1057, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1057, 1057, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76695,7 +76698,7 @@ export const EVENTS = {
     ...perYear(1056, 1056, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1056, 1056, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1056, 1056, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1056, 1056, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1056, 1056, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1056, 1056, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76796,7 +76799,7 @@ export const EVENTS = {
     ...perYear(1055, 1055, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1055, 1055, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1055, 1055, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1055, 1055, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1055, 1055, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1055, 1055, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76897,7 +76900,7 @@ export const EVENTS = {
     ...perYear(1054, 1054, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1054, 1054, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1054, 1054, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1054, 1054, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1054, 1054, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1054, 1054, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -76998,7 +77001,7 @@ export const EVENTS = {
     ...perYear(1053, 1053, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1053, 1053, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1053, 1053, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1053, 1053, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1053, 1053, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1053, 1053, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77099,7 +77102,7 @@ export const EVENTS = {
     ...perYear(1052, 1052, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1052, 1052, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1052, 1052, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1052, 1052, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1052, 1052, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1052, 1052, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77200,7 +77203,7 @@ export const EVENTS = {
     ...perYear(1051, 1051, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1051, 1051, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1051, 1051, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1051, 1051, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1051, 1051, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1051, 1051, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77301,7 +77304,7 @@ export const EVENTS = {
     ...perYear(1050, 1050, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1050, 1050, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1050, 1050, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1050, 1050, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1050, 1050, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1050, 1050, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77402,7 +77405,7 @@ export const EVENTS = {
     ...perYear(1049, 1049, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1049, 1049, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1049, 1049, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1049, 1049, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1049, 1049, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1049, 1049, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77503,7 +77506,7 @@ export const EVENTS = {
     ...perYear(1048, 1048, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1048, 1048, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1048, 1048, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1048, 1048, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1048, 1048, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1048, 1048, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77604,7 +77607,7 @@ export const EVENTS = {
     ...perYear(1047, 1047, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1047, 1047, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1047, 1047, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1047, 1047, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1047, 1047, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1047, 1047, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77705,7 +77708,7 @@ export const EVENTS = {
     ...perYear(1046, 1046, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1046, 1046, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1046, 1046, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1046, 1046, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1046, 1046, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1046, 1046, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77806,7 +77809,7 @@ export const EVENTS = {
     ...perYear(1045, 1045, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1045, 1045, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1045, 1045, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1045, 1045, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1045, 1045, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1045, 1045, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -77907,7 +77910,7 @@ export const EVENTS = {
     ...perYear(1044, 1044, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1044, 1044, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1044, 1044, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1044, 1044, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1044, 1044, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1044, 1044, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78008,7 +78011,7 @@ export const EVENTS = {
     ...perYear(1043, 1043, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1043, 1043, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1043, 1043, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1043, 1043, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1043, 1043, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1043, 1043, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78109,7 +78112,7 @@ export const EVENTS = {
     ...perYear(1042, 1042, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1042, 1042, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1042, 1042, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1042, 1042, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1042, 1042, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1042, 1042, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78210,7 +78213,7 @@ export const EVENTS = {
     ...perYear(1041, 1041, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1041, 1041, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1041, 1041, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1041, 1041, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1041, 1041, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1041, 1041, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78311,7 +78314,7 @@ export const EVENTS = {
     ...perYear(1040, 1040, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1040, 1040, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1040, 1040, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1040, 1040, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1040, 1040, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1040, 1040, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78412,7 +78415,7 @@ export const EVENTS = {
     ...perYear(1039, 1039, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1039, 1039, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1039, 1039, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1039, 1039, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1039, 1039, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1039, 1039, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78513,7 +78516,7 @@ export const EVENTS = {
     ...perYear(1038, 1038, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1038, 1038, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1038, 1038, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1038, 1038, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1038, 1038, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1038, 1038, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78614,7 +78617,7 @@ export const EVENTS = {
     ...perYear(1037, 1037, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1037, 1037, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1037, 1037, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1037, 1037, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1037, 1037, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1037, 1037, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78715,7 +78718,7 @@ export const EVENTS = {
     ...perYear(1036, 1036, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1036, 1036, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1036, 1036, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1036, 1036, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1036, 1036, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1036, 1036, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78816,7 +78819,7 @@ export const EVENTS = {
     ...perYear(1035, 1035, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1035, 1035, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1035, 1035, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1035, 1035, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1035, 1035, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1035, 1035, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -78917,7 +78920,7 @@ export const EVENTS = {
     ...perYear(1034, 1034, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1034, 1034, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1034, 1034, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1034, 1034, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1034, 1034, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1034, 1034, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79018,7 +79021,7 @@ export const EVENTS = {
     ...perYear(1033, 1033, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1033, 1033, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1033, 1033, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1033, 1033, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1033, 1033, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1033, 1033, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79119,7 +79122,7 @@ export const EVENTS = {
     ...perYear(1032, 1032, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1032, 1032, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1032, 1032, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1032, 1032, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1032, 1032, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1032, 1032, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79220,7 +79223,7 @@ export const EVENTS = {
     ...perYear(1031, 1031, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1031, 1031, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1031, 1031, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1031, 1031, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1031, 1031, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1031, 1031, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79321,7 +79324,7 @@ export const EVENTS = {
     ...perYear(1030, 1030, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1030, 1030, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1030, 1030, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1030, 1030, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1030, 1030, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1030, 1030, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79422,7 +79425,7 @@ export const EVENTS = {
     ...perYear(1029, 1029, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1029, 1029, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1029, 1029, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1029, 1029, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1029, 1029, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1029, 1029, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79523,7 +79526,7 @@ export const EVENTS = {
     ...perYear(1028, 1028, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1028, 1028, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1028, 1028, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1028, 1028, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1028, 1028, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1028, 1028, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79624,7 +79627,7 @@ export const EVENTS = {
     ...perYear(1027, 1027, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1027, 1027, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1027, 1027, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1027, 1027, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1027, 1027, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1027, 1027, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79725,7 +79728,7 @@ export const EVENTS = {
     ...perYear(1026, 1026, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1026, 1026, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1026, 1026, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1026, 1026, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1026, 1026, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1026, 1026, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79826,7 +79829,7 @@ export const EVENTS = {
     ...perYear(1025, 1025, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1025, 1025, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1025, 1025, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1025, 1025, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1025, 1025, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1025, 1025, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -79927,7 +79930,7 @@ export const EVENTS = {
     ...perYear(1024, 1024, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1024, 1024, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1024, 1024, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1024, 1024, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1024, 1024, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1024, 1024, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80028,7 +80031,7 @@ export const EVENTS = {
     ...perYear(1023, 1023, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1023, 1023, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1023, 1023, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1023, 1023, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1023, 1023, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1023, 1023, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80129,7 +80132,7 @@ export const EVENTS = {
     ...perYear(1022, 1022, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1022, 1022, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1022, 1022, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1022, 1022, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1022, 1022, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1022, 1022, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80230,7 +80233,7 @@ export const EVENTS = {
     ...perYear(1021, 1021, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1021, 1021, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1021, 1021, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1021, 1021, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1021, 1021, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1021, 1021, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80331,7 +80334,7 @@ export const EVENTS = {
     ...perYear(1020, 1020, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1020, 1020, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1020, 1020, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1020, 1020, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1020, 1020, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1020, 1020, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80432,7 +80435,7 @@ export const EVENTS = {
     ...perYear(1019, 1019, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1019, 1019, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1019, 1019, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1019, 1019, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1019, 1019, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1019, 1019, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80533,7 +80536,7 @@ export const EVENTS = {
     ...perYear(1018, 1018, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1018, 1018, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1018, 1018, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1018, 1018, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1018, 1018, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1018, 1018, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80634,7 +80637,7 @@ export const EVENTS = {
     ...perYear(1017, 1017, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1017, 1017, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1017, 1017, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1017, 1017, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1017, 1017, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1017, 1017, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80735,7 +80738,7 @@ export const EVENTS = {
     ...perYear(1016, 1016, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1016, 1016, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1016, 1016, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1016, 1016, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1016, 1016, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1016, 1016, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80836,7 +80839,7 @@ export const EVENTS = {
     ...perYear(1015, 1015, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1015, 1015, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1015, 1015, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1015, 1015, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1015, 1015, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1015, 1015, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -80937,7 +80940,7 @@ export const EVENTS = {
     ...perYear(1014, 1014, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1014, 1014, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1014, 1014, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1014, 1014, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1014, 1014, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1014, 1014, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81038,7 +81041,7 @@ export const EVENTS = {
     ...perYear(1013, 1013, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1013, 1013, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1013, 1013, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1013, 1013, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1013, 1013, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1013, 1013, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81139,7 +81142,7 @@ export const EVENTS = {
     ...perYear(1012, 1012, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1012, 1012, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1012, 1012, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1012, 1012, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1012, 1012, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1012, 1012, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81240,7 +81243,7 @@ export const EVENTS = {
     ...perYear(1011, 1011, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1011, 1011, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1011, 1011, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1011, 1011, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1011, 1011, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1011, 1011, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81341,7 +81344,7 @@ export const EVENTS = {
     ...perYear(1010, 1010, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1010, 1010, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1010, 1010, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1010, 1010, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1010, 1010, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1010, 1010, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81442,7 +81445,7 @@ export const EVENTS = {
     ...perYear(1009, 1009, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1009, 1009, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1009, 1009, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1009, 1009, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1009, 1009, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1009, 1009, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81543,7 +81546,7 @@ export const EVENTS = {
     ...perYear(1008, 1008, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1008, 1008, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1008, 1008, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1008, 1008, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1008, 1008, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1008, 1008, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81644,7 +81647,7 @@ export const EVENTS = {
     ...perYear(1007, 1007, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1007, 1007, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1007, 1007, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1007, 1007, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1007, 1007, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1007, 1007, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81745,7 +81748,7 @@ export const EVENTS = {
     ...perYear(1006, 1006, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1006, 1006, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1006, 1006, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1006, 1006, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1006, 1006, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1006, 1006, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81846,7 +81849,7 @@ export const EVENTS = {
     ...perYear(1005, 1005, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1005, 1005, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1005, 1005, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1005, 1005, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1005, 1005, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1005, 1005, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -81947,7 +81950,7 @@ export const EVENTS = {
     ...perYear(1004, 1004, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1004, 1004, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1004, 1004, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1004, 1004, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1004, 1004, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1004, 1004, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82048,7 +82051,7 @@ export const EVENTS = {
     ...perYear(1003, 1003, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1003, 1003, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1003, 1003, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1003, 1003, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1003, 1003, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1003, 1003, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82149,7 +82152,7 @@ export const EVENTS = {
     ...perYear(1002, 1002, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1002, 1002, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1002, 1002, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1002, 1002, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1002, 1002, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1002, 1002, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82250,7 +82253,7 @@ export const EVENTS = {
     ...perYear(1001, 1001, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1001, 1001, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1001, 1001, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1001, 1001, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1001, 1001, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1001, 1001, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82351,7 +82354,7 @@ export const EVENTS = {
     ...perYear(1000, 1000, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(1000, 1000, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1000, 1000, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(1000, 1000, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(1000, 1000, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(1000, 1000, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82452,7 +82455,7 @@ export const EVENTS = {
     ...perYear(999, 999, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(999, 999, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(999, 999, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(999, 999, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(999, 999, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(999, 999, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82553,7 +82556,7 @@ export const EVENTS = {
     ...perYear(998, 998, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(998, 998, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(998, 998, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(998, 998, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(998, 998, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(998, 998, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82654,7 +82657,7 @@ export const EVENTS = {
     ...perYear(997, 997, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(997, 997, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(997, 997, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(997, 997, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(997, 997, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(997, 997, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82755,7 +82758,7 @@ export const EVENTS = {
     ...perYear(996, 996, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(996, 996, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(996, 996, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(996, 996, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(996, 996, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(996, 996, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82856,7 +82859,7 @@ export const EVENTS = {
     ...perYear(995, 995, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(995, 995, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(995, 995, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(995, 995, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(995, 995, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(995, 995, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -82957,7 +82960,7 @@ export const EVENTS = {
     ...perYear(994, 994, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(994, 994, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(994, 994, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(994, 994, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(994, 994, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(994, 994, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83058,7 +83061,7 @@ export const EVENTS = {
     ...perYear(993, 993, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(993, 993, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(993, 993, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(993, 993, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(993, 993, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(993, 993, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83159,7 +83162,7 @@ export const EVENTS = {
     ...perYear(992, 992, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(992, 992, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(992, 992, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(992, 992, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(992, 992, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(992, 992, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83260,7 +83263,7 @@ export const EVENTS = {
     ...perYear(991, 991, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(991, 991, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(991, 991, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(991, 991, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(991, 991, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(991, 991, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83361,7 +83364,7 @@ export const EVENTS = {
     ...perYear(990, 990, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(990, 990, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(990, 990, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(990, 990, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(990, 990, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(990, 990, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83462,7 +83465,7 @@ export const EVENTS = {
     ...perYear(989, 989, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(989, 989, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(989, 989, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(989, 989, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(989, 989, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(989, 989, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83563,7 +83566,7 @@ export const EVENTS = {
     ...perYear(988, 988, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(988, 988, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(988, 988, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(988, 988, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(988, 988, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(988, 988, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83664,7 +83667,7 @@ export const EVENTS = {
     ...perYear(987, 987, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(987, 987, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(987, 987, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(987, 987, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(987, 987, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(987, 987, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83765,7 +83768,7 @@ export const EVENTS = {
     ...perYear(986, 986, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(986, 986, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(986, 986, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(986, 986, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(986, 986, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(986, 986, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83866,7 +83869,7 @@ export const EVENTS = {
     ...perYear(985, 985, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(985, 985, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(985, 985, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(985, 985, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(985, 985, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(985, 985, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -83967,7 +83970,7 @@ export const EVENTS = {
     ...perYear(984, 984, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(984, 984, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(984, 984, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(984, 984, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(984, 984, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(984, 984, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84068,7 +84071,7 @@ export const EVENTS = {
     ...perYear(983, 983, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(983, 983, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(983, 983, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(983, 983, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(983, 983, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(983, 983, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84169,7 +84172,7 @@ export const EVENTS = {
     ...perYear(982, 982, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(982, 982, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(982, 982, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(982, 982, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(982, 982, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(982, 982, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84270,7 +84273,7 @@ export const EVENTS = {
     ...perYear(981, 981, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(981, 981, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(981, 981, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(981, 981, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(981, 981, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(981, 981, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84371,7 +84374,7 @@ export const EVENTS = {
     ...perYear(980, 980, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(980, 980, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(980, 980, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(980, 980, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(980, 980, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(980, 980, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84472,7 +84475,7 @@ export const EVENTS = {
     ...perYear(979, 979, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(979, 979, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(979, 979, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(979, 979, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(979, 979, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(979, 979, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84573,7 +84576,7 @@ export const EVENTS = {
     ...perYear(978, 978, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(978, 978, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(978, 978, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(978, 978, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(978, 978, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(978, 978, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84674,7 +84677,7 @@ export const EVENTS = {
     ...perYear(977, 977, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(977, 977, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(977, 977, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(977, 977, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(977, 977, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(977, 977, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84775,7 +84778,7 @@ export const EVENTS = {
     ...perYear(976, 976, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(976, 976, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(976, 976, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(976, 976, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(976, 976, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(976, 976, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84876,7 +84879,7 @@ export const EVENTS = {
     ...perYear(975, 975, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(975, 975, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(975, 975, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(975, 975, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(975, 975, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(975, 975, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -84977,7 +84980,7 @@ export const EVENTS = {
     ...perYear(974, 974, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(974, 974, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(974, 974, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(974, 974, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(974, 974, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(974, 974, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -85078,7 +85081,7 @@ export const EVENTS = {
     ...perYear(973, 973, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(973, 973, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(973, 973, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(973, 973, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(973, 973, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(973, 973, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -85179,7 +85182,7 @@ export const EVENTS = {
     ...perYear(972, 972, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(972, 972, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(972, 972, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(972, 972, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(972, 972, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(972, 972, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -85280,7 +85283,7 @@ export const EVENTS = {
     ...perYear(971, 971, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(971, 971, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(971, 971, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(971, 971, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(971, 971, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(971, 971, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -85381,7 +85384,7 @@ export const EVENTS = {
     ...perYear(970, 970, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(970, 970, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Yedisan"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(970, 970, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
     ...perYear(970, 970, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
     ...perYear(970, 970, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
     ...perYear(970, 970, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
@@ -85454,12 +85457,1022 @@ export const EVENTS = {
     ...perYear(970, 970, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
     ...perYear(970, 970, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
     ...perYear(970, 970, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 969 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(969, 969, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(969, 969, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(969, 969, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(969, 969, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(969, 969, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(969, 969, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(969, 969, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(969, 969, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(969, 969, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(969, 969, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(969, 969, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(969, 969, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(969, 969, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(969, 969, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(969, 969, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(969, 969, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(969, 969, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(969, 969, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(969, 969, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(969, 969, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(969, 969, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(969, 969, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(969, 969, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(969, 969, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(969, 969, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(969, 969, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(969, 969, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(969, 969, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(969, 969, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(969, 969, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(969, 969, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(969, 969, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(969, 969, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(969, 969, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(969, 969, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(969, 969, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(969, 969, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(969, 969, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(969, 969, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(969, 969, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(969, 969, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(969, 969, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(969, 969, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(969, 969, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(969, 969, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(969, 969, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(969, 969, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(969, 969, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(969, 969, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(969, 969, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(969, 969, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 968 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(968, 968, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(968, 968, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(968, 968, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(968, 968, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(968, 968, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(968, 968, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(968, 968, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(968, 968, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(968, 968, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(968, 968, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(968, 968, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(968, 968, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(968, 968, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(968, 968, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(968, 968, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(968, 968, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(968, 968, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(968, 968, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(968, 968, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(968, 968, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(968, 968, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(968, 968, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(968, 968, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(968, 968, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(968, 968, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(968, 968, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(968, 968, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(968, 968, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(968, 968, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(968, 968, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(968, 968, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(968, 968, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(968, 968, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(968, 968, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(968, 968, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(968, 968, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(968, 968, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(968, 968, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(968, 968, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(968, 968, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(968, 968, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(968, 968, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(968, 968, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(968, 968, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(968, 968, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(968, 968, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(968, 968, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(968, 968, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(968, 968, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(968, 968, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(968, 968, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 967 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(967, 967, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(967, 967, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(967, 967, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(967, 967, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(967, 967, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(967, 967, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(967, 967, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(967, 967, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(967, 967, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(967, 967, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(967, 967, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(967, 967, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(967, 967, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(967, 967, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(967, 967, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(967, 967, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(967, 967, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(967, 967, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(967, 967, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(967, 967, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(967, 967, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(967, 967, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(967, 967, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(967, 967, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(967, 967, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(967, 967, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(967, 967, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(967, 967, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(967, 967, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(967, 967, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(967, 967, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(967, 967, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(967, 967, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(967, 967, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(967, 967, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(967, 967, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(967, 967, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(967, 967, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(967, 967, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(967, 967, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(967, 967, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(967, 967, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(967, 967, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(967, 967, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(967, 967, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(967, 967, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(967, 967, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(967, 967, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(967, 967, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(967, 967, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(967, 967, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 966 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(966, 966, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(966, 966, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(966, 966, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(966, 966, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(966, 966, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(966, 966, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(966, 966, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(966, 966, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(966, 966, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(966, 966, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(966, 966, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(966, 966, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(966, 966, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(966, 966, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(966, 966, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(966, 966, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(966, 966, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(966, 966, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(966, 966, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(966, 966, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(966, 966, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(966, 966, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(966, 966, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(966, 966, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(966, 966, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(966, 966, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(966, 966, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(966, 966, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(966, 966, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(966, 966, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(966, 966, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(966, 966, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(966, 966, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(966, 966, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(966, 966, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(966, 966, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(966, 966, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(966, 966, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(966, 966, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(966, 966, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(966, 966, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(966, 966, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(966, 966, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(966, 966, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(966, 966, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(966, 966, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(966, 966, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(966, 966, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(966, 966, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(966, 966, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(966, 966, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 965 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(965, 965, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(965, 965, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(965, 965, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(965, 965, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(965, 965, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(965, 965, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(965, 965, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(965, 965, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(965, 965, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(965, 965, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(965, 965, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(965, 965, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(965, 965, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(965, 965, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(965, 965, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(965, 965, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(965, 965, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(965, 965, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(965, 965, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(965, 965, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(965, 965, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(965, 965, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(965, 965, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(965, 965, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(965, 965, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(965, 965, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(965, 965, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(965, 965, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(965, 965, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(965, 965, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(965, 965, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(965, 965, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(965, 965, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(965, 965, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(965, 965, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(965, 965, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(965, 965, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(965, 965, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(965, 965, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(965, 965, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(965, 965, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(965, 965, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(965, 965, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(965, 965, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(965, 965, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(965, 965, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(965, 965, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(965, 965, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(965, 965, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(965, 965, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(965, 965, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 964 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(964, 964, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(964, 964, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(964, 964, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(964, 964, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(964, 964, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(964, 964, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(964, 964, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(964, 964, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(964, 964, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(964, 964, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(964, 964, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(964, 964, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(964, 964, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(964, 964, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(964, 964, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(964, 964, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(964, 964, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(964, 964, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(964, 964, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(964, 964, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(964, 964, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(964, 964, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(964, 964, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(964, 964, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(964, 964, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(964, 964, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(964, 964, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(964, 964, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(964, 964, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(964, 964, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(964, 964, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(964, 964, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(964, 964, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(964, 964, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(964, 964, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(964, 964, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(964, 964, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(964, 964, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(964, 964, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(964, 964, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(964, 964, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(964, 964, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(964, 964, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(964, 964, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(964, 964, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(964, 964, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(964, 964, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(964, 964, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(964, 964, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(964, 964, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(964, 964, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 963 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(963, 963, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(963, 963, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(963, 963, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(963, 963, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(963, 963, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(963, 963, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(963, 963, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(963, 963, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(963, 963, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(963, 963, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(963, 963, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(963, 963, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(963, 963, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(963, 963, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(963, 963, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(963, 963, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(963, 963, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(963, 963, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(963, 963, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(963, 963, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(963, 963, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(963, 963, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(963, 963, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(963, 963, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(963, 963, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(963, 963, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(963, 963, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(963, 963, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(963, 963, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(963, 963, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(963, 963, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(963, 963, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(963, 963, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(963, 963, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(963, 963, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(963, 963, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(963, 963, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(963, 963, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(963, 963, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(963, 963, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(963, 963, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(963, 963, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(963, 963, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(963, 963, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(963, 963, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(963, 963, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(963, 963, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(963, 963, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(963, 963, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(963, 963, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(963, 963, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 962 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(962, 962, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(962, 962, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(962, 962, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(962, 962, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(962, 962, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(962, 962, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(962, 962, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(962, 962, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(962, 962, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(962, 962, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(962, 962, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(962, 962, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(962, 962, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(962, 962, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(962, 962, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(962, 962, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(962, 962, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(962, 962, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(962, 962, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(962, 962, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(962, 962, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(962, 962, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(962, 962, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(962, 962, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(962, 962, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(962, 962, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(962, 962, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(962, 962, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(962, 962, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(962, 962, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(962, 962, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(962, 962, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(962, 962, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(962, 962, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(962, 962, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(962, 962, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(962, 962, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(962, 962, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(962, 962, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(962, 962, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(962, 962, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(962, 962, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(962, 962, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(962, 962, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(962, 962, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(962, 962, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(962, 962, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(962, 962, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(962, 962, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(962, 962, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(962, 962, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 961 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(961, 961, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(961, 961, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(961, 961, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(961, 961, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(961, 961, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(961, 961, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(961, 961, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(961, 961, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(961, 961, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(961, 961, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(961, 961, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(961, 961, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(961, 961, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(961, 961, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(961, 961, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(961, 961, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(961, 961, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(961, 961, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(961, 961, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(961, 961, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(961, 961, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(961, 961, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(961, 961, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(961, 961, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(961, 961, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(961, 961, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(961, 961, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(961, 961, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(961, 961, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(961, 961, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(961, 961, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(961, 961, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(961, 961, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(961, 961, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(961, 961, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(961, 961, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(961, 961, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(961, 961, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(961, 961, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(961, 961, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(961, 961, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(961, 961, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(961, 961, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(961, 961, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(961, 961, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(961, 961, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(961, 961, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(961, 961, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(961, 961, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(961, 961, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(961, 961, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    // revisão 960 (situação em 31/dez; fontes: Wikipedia)
+    ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
+    ...perYear(960, 960, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(960, 960, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(960, 960, { m: ["Reino da Prússia", "blank", ["Germany", "Altmark"]], o: { "Germany": null } }),
+    ...perYear(960, 960, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(960, 960, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(960, 960, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(960, 960, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(960, 960, { m: ["República de Veneza", "blank", ["Venetia", "Venice", "Dalmatia", "Bay of Kotor", "Ionian Islands", "Tinos"]], o: { "Venetia": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(960, 960, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
+    ...perYear(960, 960, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(960, 960, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(960, 960, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(960, 960, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(960, 960, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+      "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
+      "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
+      "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
+      "Courland": "Ducado da Curlândia e Semigália", "Kingdom of Hawaii": "Ilhas Havaianas (chefias rivais)", "Martinique": "Martinica", "Saint Lucia": "Santa Lúcia (França)", "Sierra Leone GB": null },
+      f: { "Malta": "blank", "Lucca": "blank", "Tuscany": "blank", "Duchy of Modena": "blank", "Netherlands": "blank", "Dutch Guiana": "blank", "British Guiana": "blank", "Netherlands Antilles": "blank",
+        "Cape Colony": "blank", "Ceylon": "blank", "Netherlands Indies": "blank", "Geneva": "blank", "Egypt": "blank", "Trinidad": "x:es", "Courland": "blank", "Kingdom of Hawaii": "blank",
+        "Martinique": "x:fr", "Saint Lucia": "x:fr" },
+      o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
+        "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
+        "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
+    ...perYear(960, 960, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
+    ...perYear(960, 960, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(960, 960, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(960, 960, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(960, 960, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(960, 960, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
+    ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
+    ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
+    ...perYear(1783, 1912, { m: [null, null, ["British West Indies", "Grenada", "Saint Vincent", "Bahamas"]] }), // devolvidas pelo Tratado de Paris (3/set/1783); Nassau retomada em 17/abr/1783
+    ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
+    ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
+    ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
+    ...perYear(960, 960, { r: {   
+       "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
+      f: {     "Crimea": "blank", "Florida": "x:es" },
+      o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
+    ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
+    ...perYear(960, 960, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(960, 960, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(960, 960, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(960, 960, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
+    ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
+    ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
+    ...perYear(960, 960, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(960, 960, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
+    ...perYear(960, 960, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
+    ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
+    ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
+    ...perYear(1770, 1773, { r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" }, o: { "Romania": null, "Wallachia": null } }), // Iași tomada em 7/out/1769, Bucareste em 17/nov/1769; devolvidas pelo Tratado de Küçük Kaynarca (21/jul/1774)
+    { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
+    { y: 1768, y1: 1774, r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
+    { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
+    { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
+    { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
+    ...perYear(960, 960, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
+    ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
+    ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
+    ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
+    ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
+    ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
+    ...perYear(960, 960, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
+    ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
+    ...perYear(960, 960, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+      f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
+      o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
+    ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
+    ...perYear(960, 960, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(960, 960, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(960, 960, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(960, 960, { m: [null, null, ["Liguria", "Corsica"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(960, 960, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(960, 960, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(960, 960, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(960, 960, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(960, 960, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(960, 960, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(960, 960, { m: ["Suécia", "blank", ["Sweden–Norway", "Finland"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(960, 960, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(960, 960, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(960, 960, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(960, 960, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(960, 960, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(960, 960, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(960, 960, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(960, 960, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(960, 960, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
     // Qing: sem bandeira oficial antes de 1862; a triangular (1862) não é descrita em detalhe; retangular promulgada em 1888 (um evento por ano para vencer as fusões)
-    ...Array.from({ length: 918 }, (_, i) => ({ y: 970 + i, y1: 970 + i, f: { "Manchu Empire": "blank" } })),
+    ...Array.from({ length: 928 }, (_, i) => ({ y: 960 + i, y1: 960 + i, f: { "Manchu Empire": "blank" } })),
     // correções de anacronismos (aplicadas por último; fontes: Wikipedia)
     ...perYear(1503, 1504, { m: [null, null, ["Bukhara", "Kokand", "Khujand"]] }), /*fixo*/ // Xaibani Khan vence os cãs mogóis em Akhsi (1503)
     ...perYear(900, 1502, { m: ["Fergana (disputada entre Babur, Tambal e os cãs mogóis)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
-    ...perYear(900, 1500, { m: [null, null, ["Persia", "Erivan"]] }), /*fixo*/ // Tabriz tomada por Ismail em 1501
+    ...perYear(1045, 1500, { m: [null, null, ["Persia", "Erivan"]] }), /*fixo*/ // Tabriz tomada por Ismail em 1501
     ...perYear(1501, 1502, { r: { "Two Sicilies": "Reino de Nápoles (disputado entre França e Espanha)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // partilha de Granada (1500); Garigliano em dez/1503
     ...perYear(900, 1500, { r: { "Two Sicilies": "Reino de Nápoles (Frederico de Aragão)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
     ...perYear(900, 1517, { m: [null, null, ["Maratha", "Hyderabad"]] }), /*fixo*/ // Sultanato de Golconda independente em 1518
@@ -86036,7 +87049,7 @@ export const EVENTS = {
     ...perYear(1658, 1659, { m: [null, null, ["Sweden–Norway", "Trondelag"]] }), /*fixo*/ // cedido em Roskilde, devolvido em 1660
     ...perYear(1552, 1668, { m: ["Lahsa (eialete otomano)", "blank", ["Hasa", "Kuwait"]], o: { "Hasa": "Império Otomano" } }), /*fixo*/ // os Bani Khalid expulsam os otomanos em 1669–1670
     ...perYear(900, 1666, { r: { "Grand Duchy of Oldenburg": "Condado de Oldemburgo" }, f: { "Grand Duchy of Oldenburg": "blank" }, o: { "Grand Duchy of Oldenburg": null } }), /*fixo*/ // Antônio Günther morre em 1667; condados passam à Dinamarca
-    ...perYear(900, 1644, { m: [null, null, ["Venetia", "Crete"]] }), /*fixo*/ // Reino de Cândia veneziano
+    ...perYear(1212, 1644, { m: [null, null, ["Venetia", "Crete"]] }), /*fixo*/ // Reino de Cândia veneziano
     ...perYear(1645, 1647, { r: { "Crete": "Creta (disputada; invasão otomana)" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Chania tomada em ago/1645, Rethymno em nov/1646; cerco de Cândia desde mai/1648
     ...perYear(1648, 1668, { r: { "Crete": "Creta (disputada; Cândia veneziana sitiada pelos otomanos)" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Guerra de Creta, 1645–1669
     ...perYear(900, 1623, { r: { "Taiwan": null } }), /*fixo*/ // Forte Zeelandia em 1624
@@ -86758,7 +87771,7 @@ export const EVENTS = {
     ...perYear(1125, 1214, { m: ["Dinastia Jin (jurchéns)", "blank", ["Manchu Empire", "CN Inner Mongolia", "CN Manchuria"]], r: { "Manchu Empire": "Dinastia Jin (jurchéns)", "CN Inner Mongolia": "Dinastia Jin (jurchéns)", "CN Manchuria": "Dinastia Jin (jurchéns)" }, o: { "Manchu Empire": null } }), /*fixo*/ // Liao destruída em 26/mar/1125
     ...perYear(1215, 1233, { m: ["China setentrional (dinastia Jin, em guerra com os mongóis)", "blank", ["Manchu Empire", "CN Inner Mongolia", "CN Manchuria"]], r: { "Manchu Empire": "China setentrional (dinastia Jin, em guerra com os mongóis)", "CN Inner Mongolia": "China setentrional (dinastia Jin, em guerra com os mongóis)", "CN Manchuria": "China setentrional (dinastia Jin, em guerra com os mongóis)" }, o: { "Manchu Empire": null } }), /*fixo*/
     ...perYear(1115, 1124, { r: { "CN Manchuria": "Dinastia Jin (jurchéns)" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/ // fundada por Aguda em 28/jan/1115
-    ...perYear(900, 1126, { m: ["Dinastia Song (do Norte)", "blank", ["CN Hubei", "CN Sichuan"]], r: { "CN Hubei": "Dinastia Song (do Norte)", "CN Sichuan": "Dinastia Song (do Norte)" }, o: { "CN Hubei": null } }), /*fixo*/ // Kaifeng cai em 9/jan/1127
+    ...perYear(965, 1126, { m: ["Dinastia Song (do Norte)", "blank", ["CN Hubei", "CN Sichuan"]], r: { "CN Hubei": "Dinastia Song (do Norte)", "CN Sichuan": "Dinastia Song (do Norte)" }, o: { "CN Hubei": null } }), /*fixo*/ // Kaifeng cai em 9/jan/1127
     ...perYear(1127, 1235, { m: ["Dinastia Song do Sul", "blank", ["CN Hubei", "CN Sichuan"]], r: { "CN Hubei": "Dinastia Song do Sul", "CN Sichuan": "Dinastia Song do Sul" }, o: { "CN Hubei": null } }), /*fixo*/
     ...perYear(900, 1209, { r: { "CN Shaanxi": "Xia Ocidental (tangutes)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // dinastia de 1038 a 1227
     ...perYear(1210, 1226, { r: { "CN Shaanxi": "Xia Ocidental (vassalo mongol)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // submissão em 1210; destruído em 1227
@@ -86886,7 +87899,7 @@ export const EVENTS = {
     ...perYear(900, 1012, { r: { "ES Granada": "Granada (Califado de Córdoba)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // taifa zírida desde 1013
     // revisão 1030–1039
     ...perYear(900, 1053, { r: { "Right-bank Ukraine": "Grão-Principado de Kiev (Rus de Kiev)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/ // Iaroslau, o Sábio, morre em 1054
-    ...perYear(900, 1018, { m: ["Império Bizantino", "blank", ["Constantinople", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/
+    ...perYear(965, 1018, { m: ["Império Bizantino", "blank", ["Constantinople", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/
     ...perYear(900, 1018, { r: { "Bulgaria": "Bulgária (disputada entre Bizâncio e o Império Búlgaro)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // Basílio II completa a conquista em 1018
     ...perYear(900, 1018, { m: ["Império Búlgaro de Samuel e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Império Búlgaro de Samuel e principados sérvios", "Kosovo and Macedonia": "Império Búlgaro de Samuel e principados sérvios", "Ottoman Sandzak": "Império Búlgaro de Samuel e principados sérvios", "Serbia 1878 gains": "Império Búlgaro de Samuel e principados sérvios", "Montenegro": "Império Búlgaro de Samuel e principados sérvios", "MK North": "Império Búlgaro de Samuel e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/ // Ohrid tomada em 1018
     ...perYear(1019, 1090, { m: ["Kosovo bizantino e principados sérvios (Dóclea e Raška)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Kosovo and Macedonia": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Ottoman Sandzak": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Serbia 1878 gains": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Montenegro": "Kosovo bizantino e principados sérvios (Dóclea e Raška)" }, o: { "Serbia": null } }), /*fixo*/ // Vukan grão-príncipe de Raška c. 1091
@@ -87013,7 +88026,7 @@ export const EVENTS = {
     ...perYear(980, 980, { m: ["Pequena Polônia (Boêmia) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (Boêmia) e eslavos orientais", "West Galicia": "Pequena Polônia (Boêmia) e eslavos orientais", "Galicia 1772": "Pequena Polônia (Boêmia) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/ // Kraków boêmia até 990; Cherven russa desde 981
     // revisão 970–979; norte da China (Song, não Liao) e Champa
     ...perYear(1127, 1912, { m: [null, null, ["Manchu Empire", "CN Henan", "CN Shanxi"]] }), /*fixo*/
-    ...perYear(960, 1126, { m: [null, null, ["CN Hubei", "CN Henan"]] }), /*fixo*/ // Song desde 960 (Kaifeng)
+    ...perYear(963, 1126, { m: [null, null, ["CN Hubei", "CN Henan"]] }), /*fixo*/ // Song desde 960 (Kaifeng)
     ...perYear(951, 978, { r: { "CN Shanxi": "Han do Norte (Taiyuan)" }, f: { "CN Shanxi": "blank" }, o: { "CN Shanxi": null } }), /*fixo*/ // conquistado pelos Song em 979
     ...perYear(979, 1126, { m: [null, null, ["CN Hubei", "CN Shanxi"]] }), /*fixo*/
     ...perYear(980, 1912, { m: [null, null, ["CN Jiangnan", "CN Zhejiang"]] }), /*fixo*/
@@ -87052,6 +88065,76 @@ export const EVENTS = {
     ...perYear(969, 970, { r: { "Bulgaria": "Bulgária oriental (ocupada pela Rus de Sviatoslav)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/
     ...perYear(971, 975, { m: ["Bulgária ocidental (Cometopuli) e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Bulgária ocidental (Cometopuli) e principados sérvios", "Kosovo and Macedonia": "Bulgária ocidental (Cometopuli) e principados sérvios", "Ottoman Sandzak": "Bulgária ocidental (Cometopuli) e principados sérvios", "Serbia 1878 gains": "Bulgária ocidental (Cometopuli) e principados sérvios", "Montenegro": "Bulgária ocidental (Cometopuli) e principados sérvios", "MK North": "Bulgária ocidental (Cometopuli) e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/ // ofensiva dos Cometopuli em 976
     ...perYear(969, 970, { m: ["Bulgária ocidental (elites locais) e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Bulgária ocidental (elites locais) e principados sérvios", "Kosovo and Macedonia": "Bulgária ocidental (elites locais) e principados sérvios", "Ottoman Sandzak": "Bulgária ocidental (elites locais) e principados sérvios", "Serbia 1878 gains": "Bulgária ocidental (elites locais) e principados sérvios", "Montenegro": "Bulgária ocidental (elites locais) e principados sérvios", "MK North": "Bulgária ocidental (elites locais) e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
+    // Japão: Ezo ainu e 1590–1602
+    ...perYear(900, 1589, { r: { "Ezo": "Ezo (ainus)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
+    ...perYear(1590, 1798, { r: { "Ezo": "Ezo (ainus; domínio Matsumae no sul)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/ // Matsumae reconhecido por Hideyoshi em 1590
+    ...perYear(1799, 1806, { r: { "Ezo": "Ezo (ainus; leste sob o xogunato desde 1799)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
+    ...perYear(1807, 1820, { m: [null, null, ["Imperial Japan", "Ezo"]] }), /*fixo*/ // Ezo ocidental também sob o xogunato em 1807; devolvido aos Matsumae em 1821
+    ...perYear(1821, 1854, { r: { "Ezo": "Ezo (ainus; domínio Matsumae no sul)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
+    ...perYear(1855, 1866, { m: [null, null, ["Imperial Japan", "Ezo"]] }), /*fixo*/ // ilha inteira sob o xogunato em 1855; Hokkaido em 1869
+    ...perYear(1590, 1599, { r: { "Imperial Japan": "Japão (regime Toyotomi)" } }), /*fixo*/ // unificação completa em 1590 (Odawara)
+    ...perYear(1600, 1602, { r: { "Imperial Japan": "Japão (Tokugawa Ieyasu, depois de Sekigahara)" } }), /*fixo*/ // xogunato Tokugawa em 1603
+    // Iraque, Jordânia, Armênia, Vaspurakan e Diyar Bakr (antes seguiam a Anatólia)
+    ...perYear(900, 1533, { m: [null, null, ["IQ Baghdad", "IQ North"]] }), /*fixo*/ // norte e sul do Iraque com Bagdá até a conquista otomana de 1534
+    ...perYear(1534, 1912, { m: [null, null, ["Ottoman Empire", "IQ North"]] }), /*fixo*/
+    ...perYear(900, 1912, { m: [null, null, ["Egyptian Syria", "JO Jordan"]] }), /*fixo*/
+    ...perYear(900, 907, { r: { "TR Van": "Vaspurakan (príncipes Artsruni)" }, f: { "TR Van": "blank" }, o: { "TR Van": null } }), /*fixo*/
+    ...perYear(908, 1020, { r: { "TR Van": "Reino de Vaspurakan (Artsruni)" }, f: { "TR Van": "blank" }, o: { "TR Van": null } }), /*fixo*/ // cedido a Bizâncio em 1021
+    ...perYear(1021, 1912, { m: [null, null, ["Ottoman Empire", "TR Van"]] }), /*fixo*/
+    ...perYear(900, 982, { r: { "TR Diyarbakir": "Diyar Bakr (emires hamdânidas e buídas)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/
+    ...perYear(983, 1084, { r: { "TR Diyarbakir": "Emirado Marwânida (Diyar Bakr)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/ // Badh toma Mayyafariqin em 983; seljúcidas em 1085
+    ...perYear(1085, 1912, { m: [null, null, ["Ottoman Empire", "TR Diyarbakir"]] }), /*fixo*/
+    ...perYear(900, 1044, { m: ["Armênia (reinos bagrátidas e emirado de Dvin)", "blank", ["Kars Oblast", "Erivan"]], r: { "Kars Oblast": "Armênia (reinos bagrátidas e emirado de Dvin)", "Erivan": "Armênia (reinos bagrátidas e emirado de Dvin)" }, o: { "Kars Oblast": null } }), /*fixo*/ // Ani entregue a Bizâncio em 1045
+    ...perYear(1045, 1063, { r: { "Kars Oblast": "Ani (Império Bizantino) e Reino de Kars" }, f: { "Kars Oblast": "blank" }, o: { "Kars Oblast": null } }), /*fixo*/
+    ...perYear(1064, 1064, { r: { "Kars Oblast": "Ani (seljúcida) e Reino de Kars" }, f: { "Kars Oblast": "blank" }, o: { "Kars Oblast": null } }), /*fixo*/ // Kars cedida a Bizâncio em 1065 e logo tomada pelos seljúcidas
+    // revisão 960–969 (e Creta, Cilícia, Antioquia, Tessália, Dobruja, Montenegro, Yedisan, Shaanxi)
+    ...perYear(900, 1392, { m: [null, null, ["Greece", "Thessaly"]] }), /*fixo*/ // Tessália otomana em 1393
+    ...perYear(900, 1392, { m: [null, null, ["Bulgaria", "Northern Dobruja"]] }), /*fixo*/
+    ...perYear(900, 1462, { m: [null, null, ["Montenegro", "Niksic", "Montenegro 1878 gains"]] }), /*fixo*/
+    ...perYear(900, 1570, { m: [null, null, ["Montenegro", "Ulcinj"]] }), /*fixo*/ // Ulcinj otomana em 1571
+    ...perYear(900, 1412, { m: [null, null, ["Crimea", "Yedisan"]] }), /*fixo*/ // estepe pôntica
+    ...perYear(1413, 1479, { m: [null, null, ["Right-bank Ukraine", "Yedisan"]] }), /*fixo*/ // Khadjibey lituano no início do séc. XV (1413); otomano em 1480
+    ...perYear(900, 960, { r: { "Crete": "Emirado de Creta" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Chandax tomada pelos bizantinos em 6/mar/961
+    ...perYear(961, 1203, { m: [null, null, ["Constantinople", "Crete"]] }), /*fixo*/
+    ...perYear(1204, 1211, { r: { "Crete": "Creta (disputada entre Veneza e Enrico Pescatore, conde de Malta)" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // comprada por Veneza em 1204; Pescatore expulso em 1212
+    ...perYear(900, 964, { r: { "Cyprus": "Chipre (bizantinos e árabes)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // ocupada pelos bizantinos em 965
+    ...perYear(965, 1079, { m: [null, null, ["Constantinople", "TR Cilicia"]] }), /*fixo*/ // Tarso e Mopsuéstia em 965
+    ...perYear(900, 964, { m: [null, null, ["Egyptian Syria", "TR Cilicia"]] }), /*fixo*/
+    ...perYear(1080, 1912, { m: [null, null, ["Egyptian Syria", "TR Cilicia"]] }), /*fixo*/ // provisório: Armênia Cilícia ainda não desenhada
+    ...perYear(970, 1083, { m: [null, null, ["Constantinople", "TR Hatay"]] }), /*fixo*/ // Antioquia retomada c. 970
+    ...perYear(900, 969, { m: [null, null, ["Egyptian Syria", "TR Hatay"]] }), /*fixo*/
+    ...perYear(1084, 1912, { m: [null, null, ["Egyptian Syria", "TR Hatay"]] }), /*fixo*/ // provisório: Principado de Antioquia ainda não desenhado
+    ...perYear(960, 962, { r: { "CN Henan": "Dinastia Song (do Norte)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/ // fundada em fev/960
+    ...perYear(963, 964, { m: ["Dinastia Song (do Norte)", "blank", ["CN Henan", "CN Hubei"]], r: { "CN Henan": "Dinastia Song (do Norte)", "CN Hubei": "Dinastia Song (do Norte)" }, o: { "CN Henan": null } }), /*fixo*/
+    ...perYear(960, 962, { r: { "CN Hubei": "Jingnan (Nanping)" }, f: { "CN Hubei": "blank" }, o: { "CN Hubei": null } }), /*fixo*/ // conquistado pelos Song em 963
+    ...perYear(960, 962, { r: { "CN Hunan": "Hunan (governantes locais do antigo Chu)" }, f: { "CN Hunan": "blank" }, o: { "CN Hunan": null } }), /*fixo*/
+    ...perYear(960, 964, { r: { "CN Sichuan": "Shu Posterior" }, f: { "CN Sichuan": "blank" }, o: { "CN Sichuan": null } }), /*fixo*/ // conquistado pelos Song em 965
+    ...perYear(900, 1126, { m: [null, null, ["CN Henan", "CN Guanzhong"]] }), /*fixo*/
+    ...perYear(1127, 1233, { m: [null, null, ["Manchu Empire", "CN Guanzhong"]] }), /*fixo*/
+    ...perYear(1234, 1912, { m: [null, null, ["CN Shaanxi", "CN Guanzhong"]] }), /*fixo*/
+    ...perYear(960, 969, { m: ["Tang do Sul", "blank", ["CN Jiangnan", "CN Jiangxi"]], r: { "CN Jiangnan": "Tang do Sul", "CN Jiangxi": "Tang do Sul" }, o: { "CN Jiangnan": null } }), /*fixo*/
+    ...perYear(960, 969, { r: { "CN Zhejiang": "Reino de Wuyue" }, f: { "CN Zhejiang": "blank" }, o: { "CN Zhejiang": null } }), /*fixo*/
+    ...perYear(960, 969, { r: { "CN Fujian": "Fujian (Fuzhou de Wuyue, Jianzhou do Tang do Sul e circuito de Qingyuan)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
+    ...perYear(960, 969, { m: ["Han do Sul", "blank", ["CN Guangdong", "CN Guangxi"]], r: { "CN Guangdong": "Han do Sul", "CN Guangxi": "Han do Sul" }, o: { "CN Guangdong": null } }), /*fixo*/
+    ...perYear(960, 966, { r: { "CN Shaanxi": "Tangutes (Dingnan)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // reconhecido como autônomo pelos Song em 967
+    ...perYear(939, 964, { r: { "French Indochina": "Vietnã (dinastia Ngô)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Ngô Quyền rei em 939
+    ...perYear(965, 967, { r: { "French Indochina": "Vietnã (anarquia dos 12 senhores da guerra)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Đinh Bộ Lĩnh reunifica em 968
+    ...perYear(960, 972, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
+    ...perYear(960, 972, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
+    ...perYear(960, 962, { r: { "Kabul": "Gazni (Lawiks) e Cabul" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/ // Alp-Tegin toma Gazni de Abu Bakr Lawik em 963
+    ...perYear(935, 968, { r: { "Egypt": "Egito (Ikhshídidas)" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/ // conquista fatímida em 969
+    ...perYear(909, 971, { m: ["Magrebe central (Califado Fatímida e tribos berberes)", "blank", ["Algeria", "Algeria FR"]], r: { "Algeria": "Magrebe central (Califado Fatímida e tribos berberes)", "Algeria FR": "Magrebe central (Califado Fatímida e tribos berberes)" }, o: { "Algeria": null } }), /*fixo*/
+    ...perYear(960, 967, { m: ["Império Búlgaro (Pedro I) e principados sérvios", "blank", ["Bulgaria", "Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Bulgaria": "Império Búlgaro (Pedro I) e principados sérvios", "Serbia": "Império Búlgaro (Pedro I) e principados sérvios", "Kosovo and Macedonia": "Império Búlgaro (Pedro I) e principados sérvios", "Ottoman Sandzak": "Império Búlgaro (Pedro I) e principados sérvios", "Serbia 1878 gains": "Império Búlgaro (Pedro I) e principados sérvios", "Montenegro": "Império Búlgaro (Pedro I) e principados sérvios", "MK North": "Império Búlgaro (Pedro I) e principados sérvios" }, o: { "Bulgaria": null } }), /*fixo*/
+    ...perYear(968, 968, { m: ["Império Búlgaro (Pedro I) e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Império Búlgaro (Pedro I) e principados sérvios", "Kosovo and Macedonia": "Império Búlgaro (Pedro I) e principados sérvios", "Ottoman Sandzak": "Império Búlgaro (Pedro I) e principados sérvios", "Serbia 1878 gains": "Império Búlgaro (Pedro I) e principados sérvios", "Montenegro": "Império Búlgaro (Pedro I) e principados sérvios", "MK North": "Império Búlgaro (Pedro I) e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
+    ...perYear(968, 968, { r: { "Bulgaria": "Bulgária oriental (invadida pela Rus de Sviatoslav)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/
+    ...perYear(960, 964, { m: ["Canato Cázaro (pechenegues a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (pechenegues a oeste)", "RU Nogai": "Canato Cázaro (pechenegues a oeste)", "Crimea": "Canato Cázaro (pechenegues a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/ // Sviatoslav toma Sarkel em 965 e Atil até 969
+    ...perYear(965, 968, { m: ["Canato Cázaro (em colapso; pechenegues a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (em colapso; pechenegues a oeste)", "RU Nogai": "Canato Cázaro (em colapso; pechenegues a oeste)", "Crimea": "Canato Cázaro (em colapso; pechenegues a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/
+    ...perYear(960, 964, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
+    ...perYear(965, 979, { m: ["Pequena Polônia (Boêmia) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (Boêmia) e eslavos orientais", "West Galicia": "Pequena Polônia (Boêmia) e eslavos orientais", "Galicia 1772": "Pequena Polônia (Boêmia) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/ // Boleslau I ocupa Cracóvia em 965
+    ...perYear(965, 989, { r: { "Silesia": "Silésia (Boêmia)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/ // Boleslau I estende-se à Alta Silésia em 965
+    ...perYear(955, 975, { m: ["Marca Oriental (Ducado da Baviera)", "blank", ["Austria Hungary", "_null_154", "AT Niederosterreich"]], r: { "Austria Hungary": "Marca Oriental (Ducado da Baviera)", "_null_154": "Marca Oriental (Ducado da Baviera)", "AT Niederosterreich": "Marca Oriental (Ducado da Baviera)" }, o: { "Austria Hungary": null } }), /*fixo*/ // Babenbergs desde 976
+    ...perYear(900, 964, { r: { "Kingdom of Saxony": "Terras dos sorábios (eslavos)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // Marca de Meissen em 965
+    ...perYear(952, 961, { r: {"Switzerland": "Suíça (terras do Reino da Germânia)", "Valais": "Suíça (terras do Reino da Germânia)", "Palatinate": "Renânia e Palatinado (estados do Reino da Germânia)", "Rhine Left": "Renânia e Palatinado (estados do Reino da Germânia)", "Grand Duchy of Hesse": "Hesse (condados do Reino da Germânia)", "Electorate of Hesse": "Hesse (condados do Reino da Germânia)", "Duchy of Nassau": "Nassau (terras do Reino da Germânia)", "Grand Duchy of Oldenburg": "Oldemburgo (terras do Reino da Germânia)", "Lippe": "Lippe (terras do Reino da Germânia)", "Schaumburg-Lippe": "Schaumburg (terras do Reino da Germânia)", "Waldeck": "Waldeck (terras do Reino da Germânia)", "NRW": "Vestfália e Baixo Reno (estados do Reino da Germânia)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Marca de Verona)"} }), /*fixo*/ // Oto I coroado imperador em 2/fev/962
   ],
   1914: [
     ...ISLES[1914],

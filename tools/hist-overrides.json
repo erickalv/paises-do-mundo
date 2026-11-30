@@ -7065,6 +7065,77 @@
      "VN-40"
     ]
    }
+  },
+  {
+   "key": "IQ North",
+   "take": {
+    "from": "Ottoman Empire",
+    "adm0": [
+     "IRQ"
+    ]
+   }
+  },
+  {
+   "key": "JO Jordan",
+   "take": {
+    "from": "Ottoman Empire",
+    "adm0": [
+     "JOR"
+    ]
+   }
+  },
+  {
+   "key": "TR Van",
+   "take": {
+    "from": "Ottoman Empire",
+    "iso": [
+     "TR-65",
+     "TR-30",
+     "TR-04"
+    ]
+   }
+  },
+  {
+   "key": "TR Diyarbakir",
+   "take": {
+    "from": "Ottoman Empire",
+    "iso": [
+     "TR-21",
+     "TR-72",
+     "TR-56",
+     "TR-47",
+     "TR-13"
+    ]
+   }
+  },
+  {
+   "key": "TR Cilicia",
+   "take": {
+    "from": "Egyptian Syria",
+    "iso": [
+     "TR-01",
+     "TR-33",
+     "TR-80"
+    ]
+   }
+  },
+  {
+   "key": "TR Hatay",
+   "take": {
+    "from": "Egyptian Syria",
+    "iso": [
+     "TR-31"
+    ]
+   }
+  },
+  {
+   "key": "CN Guanzhong",
+   "take": {
+    "from": "CN Shaanxi",
+    "iso": [
+     "CN-SN"
+    ]
+   }
   }
  ],
  "1945": [
