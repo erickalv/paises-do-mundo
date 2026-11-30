@@ -6968,6 +6968,103 @@
      "UA-26"
     ]
    }
+  },
+  {
+   "key": "CN Henan",
+   "take": {
+    "from": "Manchu Empire",
+    "iso": [
+     "CN-HA",
+     "CN-SD",
+     "CN-HE"
+    ]
+   }
+  },
+  {
+   "key": "CN Shanxi",
+   "take": {
+    "from": "Manchu Empire",
+    "iso": [
+     "CN-SX"
+    ]
+   }
+  },
+  {
+   "key": "CN Zhejiang",
+   "take": {
+    "from": "CN Jiangnan",
+    "iso": [
+     "CN-ZJ",
+     "CN-SH"
+    ]
+   }
+  },
+  {
+   "key": "VN Bo Chinh",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-24"
+    ]
+   }
+  },
+  {
+   "key": "VN Thuan Hoa",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-25",
+     "VN-26",
+     "VN-DN"
+    ]
+   }
+  },
+  {
+   "key": "VN Quang Nam",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-27",
+     "VN-29"
+    ]
+   }
+  },
+  {
+   "key": "VN Vijaya",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-31"
+    ]
+   }
+  },
+  {
+   "key": "VN Phu Yen",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-32"
+    ]
+   }
+  },
+  {
+   "key": "VN Khanh Hoa",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-34"
+    ]
+   }
+  },
+  {
+   "key": "VN Panduranga",
+   "take": {
+    "from": "French Indochina",
+    "iso": [
+     "VN-36",
+     "VN-40"
+    ]
+   }
   }
  ],
  "1945": [
