@@ -90,6 +90,10 @@ private fun rules(ruler: YearUnit, u: YearUnit): Boolean {
     return rulersOf(u).any { t -> same(t) || RULER_ALIAS[t]?.any { a -> same(a) || n.startsWith("$a,") } == true }
 }
 private const val MISSED = 0xFFE58F7E.toInt()
+/** night mode of the History tab: dark land (same values as N_* in GlobeRenderer) */
+private const val N_LAND = 0xFF3A4150.toInt()
+private const val N_DIM = 0xFF1C2028.toInt()
+private const val N_LO = 0xFF2E333D.toInt()
 
 /** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
 class Category(val group: String, val label: String, val test: (GeoData, String, Int) -> Boolean)
@@ -143,6 +147,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
     /** History tab: eye open = every name on the map; closed = only the places the user taps */
     var histLabels by mutableStateOf(prefs.getBoolean("histLabels", true))
     fun toggleHistLabels() { histLabels = !histLabels; prefs.edit().putBoolean("histLabels", histLabels).apply() }
+    /** History tab: dark globe */
+    var night by mutableStateOf(prefs.getBoolean("night", false))
+    fun toggleNight() { night = !night; prefs.edit().putBoolean("night", night).apply(); styleVersion++ }
+    /** History tab: the small panel with the look of the globe and the layers */
+    var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */
     var sideOpen by mutableStateOf(false)
     /** History tab: the category whose territories are highlighted on the map (kept while the year changes) */
@@ -432,6 +441,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
 
     // ---------- globe style ----------
     private fun colorOf(e: Entity): Int = when {
+        mode == Mode.HISTORY && night -> N_LAND
         mode != Mode.GAME -> LAND
         e.id in foundSet -> FOUND
         e.region !in selected -> DIM
@@ -441,6 +451,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
 
     fun style(dotEntities: IntArray): Style {
         val n = data.pieceIds.size
+        val nt = mode == Mode.HISTORY && night
+        val dim = if (nt) N_DIM else DIM; val lo = if (nt) N_LO else LO; val land = if (nt) N_LAND else LAND
         val pal = ByteArray(n * 4)
         val units = ByteArray(n * 4)
         val info = if (mode == Mode.HISTORY) data.yearInfo(year) else null
@@ -458,9 +470,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
         for (p in 0 until n) {
             val o = data.pieceOwner[p]
             val unknown = info != null && info.snap < 0 && info.units.getOrNull(info.unitOfPiece.getOrElse(p) { -1 })?.name.isNullOrEmpty()
-            val c = if (p in pickPieces) FOUND else if (p in subPieces) SUB else if (unknown) DIM
-                else if (fcodes != null && info!!.snap < 0) (if (info.unitOfPiece.getOrElse(p) { -1 } in fcodes) HI else LO)
-                else if (o >= 0) colorOf(data.entities[o]) else LAND
+            val c = if (p in pickPieces) FOUND else if (p in subPieces) SUB else if (unknown) dim
+                else if (fcodes != null && info!!.snap < 0) (if (info.unitOfPiece.getOrElse(p) { -1 } in fcodes) HI else lo)
+                else if (o >= 0) colorOf(data.entities[o]) else land
             pal[p * 4] = ((c shr 16) and 0xFF).toByte(); pal[p * 4 + 1] = ((c shr 8) and 0xFF).toByte()
             pal[p * 4 + 2] = (c and 0xFF).toByte(); pal[p * 4 + 3] = 0xFF.toByte()
             val code = info?.unitOfPiece?.getOrNull(p) ?: if (o >= 0) o else 100000 + p
@@ -470,7 +482,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
         for ((k, ei) in dotEntities.withIndex()) {
             val fp = data.firstPieceOf[ei]
             val c = if (fp in pickPieces) FOUND else if (fp in subPieces) SUB
-                else if (fcodes != null && info!!.snap < 0) (if (info.unitOfPiece.getOrElse(fp) { -1 } in fcodes) HI else LO)
+                else if (fcodes != null && info!!.snap < 0) (if (info.unitOfPiece.getOrElse(fp) { -1 } in fcodes) HI else lo)
                 else colorOf(data.entities[ei])
             dots[k * 4] = ((c shr 16) and 0xFF) / 255f; dots[k * 4 + 1] = ((c shr 8) and 0xFF) / 255f
             dots[k * 4 + 2] = (c and 0xFF) / 255f
@@ -486,7 +498,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
         val hiUnits = if (sm != null && fcodes != null) sm.indices.filter { sm[it] in fcodes }.toSet() else emptySet()
         val loUnits = if (sm != null && fcodes != null) sm.indices.filter { sm[it] !in fcodes && it !in unknownUnits }.toSet() else emptySet()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null, hiUnits, loUnits)
+            if (mode == Mode.GAME) outline else null, hiUnits, loUnits, nt)
     }
 
     // ---------- labels ----------
