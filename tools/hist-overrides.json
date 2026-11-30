@@ -7176,6 +7176,42 @@
      "TR-63"
     ]
    }
+  },
+  {
+   "key": "HR Croatia",
+   "take": {
+    "from": "Austria Hungary",
+    "adm0": [
+     "HRV"
+    ]
+   }
+  },
+  {
+   "key": "CZ Moravia",
+   "take": {
+    "from": "Austria Hungary",
+    "adm0": [
+     "CZE"
+    ]
+   }
+  },
+  {
+   "key": "RS Vojvodina",
+   "take": {
+    "from": "Austria Hungary",
+    "adm0": [
+     "SRB"
+    ]
+   }
+  },
+  {
+   "key": "UA Zakarpattia",
+   "take": {
+    "from": "Austria Hungary",
+    "adm0": [
+     "UKR"
+    ]
+   }
   }
  ],
  "1945": [
