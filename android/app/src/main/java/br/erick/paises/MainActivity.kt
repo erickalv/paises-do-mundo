@@ -245,6 +245,29 @@ private fun LayersPanel(model: AppModel, top: Dp) {
         ) {
             Text("Visual", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp)
             ToggleRow("Modo noturno", model.night) { model.toggleNight() }
+            Text("Cores", color = TextC, fontSize = 15.sp, modifier = Modifier.padding(top = 6.dp, bottom = 8.dp))
+            Row(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(18.dp)).padding(3.dp),
+                horizontalArrangement = Arrangement.spacedBy(3.dp),
+            ) {
+                for (m in ColorMode.entries) {
+                    val on = model.colorMode == m
+                    Box(
+                        Modifier.weight(1f).height(34.dp).clip(RoundedCornerShape(15.dp)).background(if (on) Surface2 else Color.Transparent)
+                            .clickable { model.pickColorMode(m) },
+                        contentAlignment = Alignment.Center,
+                    ) { Text(m.label, color = if (on) TextC else Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1) }
+                }
+            }
+            if (model.filter != null && model.colorMode != ColorMode.NEUTRAL)
+                Text("O filtro ativo tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
+            Spacer(Modifier.height(6.dp))
+            Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
+            Spacer(Modifier.height(10.dp))
+            Text(
+                "As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.",
+                color = Muted, fontSize = 12.sp, lineHeight = 16.sp,
+            )
         }
     }
 }
@@ -536,6 +559,11 @@ private fun HistoryPanel(model: AppModel) {
             }
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(32.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
         }
+        // old borders come from interpreted historical maps (fixed height, so the sheet does not jump while the year changes)
+        Text(
+            if (model.year < model.data.modernFrom) "Fronteiras antigas: interpretação aproximada" else "",
+            color = Muted, fontSize = 11.sp, maxLines = 1, textAlign = TextAlign.Center, modifier = Modifier.height(15.dp),
+        )
     }
 }
 
