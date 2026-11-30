@@ -1,0 +1,116 @@
+[
+{
+"n": "Fundação da dinastia Song",
+"y": 960,
+"lat": 34.8,
+"lon": 114.31
+},
+{
+"n": "Batalha de Hastings",
+"y": 1066,
+"lat": 50.91,
+"lon": 0.49
+},
+{
+"n": "Cerco de Jerusalém (1ª Cruzada)",
+"y": 1099,
+"lat": 31.78,
+"lon": 35.23
+},
+{
+"n": "Magna Carta",
+"y": 1215,
+"lat": 51.44,
+"lon": -0.56
+},
+{
+"n": "Saque de Bagdá pelos mongóis",
+"y": 1258,
+"lat": 33.35,
+"lon": 44.34
+},
+{
+"n": "Batalha de Yamen",
+"y": 1279,
+"lat": 22.27,
+"lon": 113.08
+},
+{
+"n": "Peste Negra chega à Sicília",
+"y": 1347,
+"lat": 37.5,
+"lon": 14.2
+},
+{
+"n": "Fundação da dinastia Ming",
+"y": 1368,
+"lat": 32.06,
+"lon": 118.8
+},
+{
+"n": "1ª viagem de Zheng He",
+"y": 1405,
+"lat": 31.3,
+"lon": 120.62
+},
+{
+"n": "Queda de Constantinopla",
+"y": 1453,
+"lat": 41.03,
+"lon": 28.94
+},
+{
+"n": "Queda de Granada",
+"y": 1492,
+"lat": 37.18,
+"lon": -3.6
+},
+{
+"n": "Colombo chega à América",
+"y": 1492,
+"lat": 24.05,
+"lon": -74.48
+},
+{
+"n": "Vasco da Gama chega a Calicute",
+"y": 1498,
+"lat": 11.25,
+"lon": 75.78
+},
+{
+"n": "Cabral chega ao Brasil",
+"y": 1500,
+"lat": -16.9,
+"lon": -39.25
+},
+{
+"n": "Derrota da Armada Espanhola",
+"y": 1588,
+"lat": 50.99,
+"lon": 2.13
+},
+{
+"n": "Defenestração de Praga",
+"y": 1618,
+"lat": 50.09,
+"lon": 14.4
+},
+{
+"n": "Queda de Pequim, fim dos Ming",
+"y": 1644,
+"lat": 39.9,
+"lon": 116.39
+},
+{
+"n": "Batalha de Viena",
+"y": 1683,
+"lat": 48.24,
+"lon": 16.34
+},
+{
+"n": "Ataques de 11 de setembro",
+"y": 2001,
+"lat": 40.71,
+"lon": -74.01
+}
+]

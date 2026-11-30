@@ -105,6 +105,8 @@ private fun terrColor(key: String, night: Boolean): Int {
     return (0xFF shl 24) or (ch(16) shl 16) or (ch(8) shl 8) or ch(0)
 }
 private const val MISSED = 0xFFE58F7E.toInt()
+/** an event stays on the map for this many years (the year itself included) */
+const val EVENT_SPAN = 25
 /** night mode of the History tab: dark land (same values as N_* in GlobeRenderer) */
 private const val N_LAND = 0xFF3A4150.toInt()
 private const val N_DIM = 0xFF1C2028.toInt()
@@ -152,7 +154,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     ).filter { it.second.isNotEmpty() }
 }
 
-class AppModel(val data: GeoData, private val prefs: SharedPreferences, private val allCities: List<City> = emptyList()) {
+class AppModel(val data: GeoData, private val prefs: SharedPreferences, private val allCities: List<City> = emptyList(), private val allEvents: List<HistEvent> = emptyList()) {
     var mode by mutableStateOf(Mode.START)
     var selected by mutableStateOf(REGIONS.map { it.first }.toSet())
     val found = mutableStateListOf<String>()
@@ -178,6 +180,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var showCities by mutableStateOf(prefs.getBoolean("cities", false))
     fun toggleCities() { showCities = !showCities; prefs.edit().putBoolean("cities", showCities).apply() }
     fun cities(): List<City> = if (mode == Mode.HISTORY && showCities) allCities.filter { it.year <= year && year <= it.end } else emptyList()
+    /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one */
+    var showEvents by mutableStateOf(prefs.getBoolean("events", false))
+    fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
+    fun events(): List<HistEvent> = if (mode == Mode.HISTORY && showEvents)
+        allEvents.filter { it.year in (year - EVENT_SPAN + 1)..year }.map { HistEvent(it.name, it.year, it.lon, it.lat, it.year == year) } else emptyList()
     /** History tab: the small panel with the look of the globe and the layers */
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */

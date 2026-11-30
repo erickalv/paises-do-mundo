@@ -116,9 +116,13 @@ class LabelItem(
  *  [yearText] replaces the plain year when the date is approximate or traditional ("c. 1100"). */
 class City(val name: String, val year: Int, val lon: Double, val lat: Double, val end: Int = Int.MAX_VALUE, val yearText: String? = null)
 
+/** A historical event of the History layer (assets/events.json, years checked on Wikipedia); [recent] = it happened in the chosen year */
+class HistEvent(val name: String, val year: Int, val lon: Double, val lat: Double, val recent: Boolean = false)
+
 interface GlobeListener {
     fun labels(): List<LabelItem>
     fun cities(): List<City> = emptyList()
+    fun events(): List<HistEvent> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
@@ -394,6 +398,37 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val cityDot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F4F2") }
     private val cityRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#15181F") }
 
+    private val evFill = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#E39A4C") }
+    private val evFillOld = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#9C7A5A") }
+    private val evText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F6D9B8"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
+    private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
+    private val evPath = Path()
+
+    /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
+    private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
+        val cam = host.cam
+        for (e in events.sortedByDescending { it.year }) {
+            cam.project(e.lon, e.lat, tmp)
+            if (tmp[2] <= 0.05) continue
+            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
+            if (x < 0 || x > width || y < 0 || y > height) continue
+            val label = "${e.year} · ${e.name}"
+            val tp = if (e.recent) evText else evTextOld
+            val box = floatArrayOf(x - 6 * d, y - 8 * d, x + 10 * d + tp.measureText(label), y + 8 * d)
+            if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            placed += box
+            val r = 5.5f * d
+            evPath.reset(); evPath.moveTo(x, y - r); evPath.lineTo(x + r, y); evPath.lineTo(x, y + r); evPath.lineTo(x - r, y); evPath.close()
+            canvas.drawPath(evPath, cityRing)
+            val r2 = r - 1.4f * d
+            evPath.reset(); evPath.moveTo(x, y - r2); evPath.lineTo(x + r2, y); evPath.lineTo(x, y + r2); evPath.lineTo(x - r2, y); evPath.close()
+            canvas.drawPath(evPath, if (e.recent) evFill else evFillOld)
+            val tx = x + 8 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
+            canvas.drawText(label, tx, ty, cityHalo.apply { textSize = tp.textSize; typeface = tp.typeface }); canvas.drawText(label, tx, ty, tp)
+        }
+        cityHalo.textSize = cityText.textSize; cityHalo.typeface = cityText.typeface
+    }
+
     /** cities of the History layer: a dot, the name and the year of founding, skipped where a label already is */
     private fun drawCities(canvas: Canvas, cities: List<City>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
@@ -444,7 +479,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         infoHits.clear(); panelHits.clear()
         val items = l.labels()
         val cities = l.cities()
-        if (items.isEmpty() && cities.isEmpty()) return
+        val events = l.events()
+        if (items.isEmpty() && cities.isEmpty() && events.isEmpty()) return
         val mode = l.labelMode()
         if (mode != 2) openKey = null
         val R = cam.r
@@ -535,6 +571,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
+        drawEvents(canvas, events, placed)
         drawCities(canvas, cities, placed)
     }
 }

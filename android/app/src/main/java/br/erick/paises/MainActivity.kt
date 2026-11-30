@@ -116,13 +116,18 @@ class MainActivity : ComponentActivity() {
             val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"), it.optInt("y1", Int.MAX_VALUE), it.optString("t").ifEmpty { null }) } }
         } catch (_: Exception) { emptyList() }
-        model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE), cities)
+        val events = try {
+            val a = org.json.JSONArray(assets.open("events.json").bufferedReader().use { it.readText() })
+            List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat")) } }
+        } catch (_: Exception) { emptyList() }
+        model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE), cities, events)
         model.restore()
         host = GlobeHost(this, data)
         val handler = Handler(Looper.getMainLooper())
         host.listener = object : GlobeListener {
             override fun labels() = model.labels()
             override fun cities() = model.cities()
+            override fun events() = model.events()
             override fun labelMode() = model.labelMode()
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
@@ -154,7 +159,7 @@ fun App(model: AppModel, host: GlobeHost) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.applyStyle(model.style(host.renderer.dotEntities))
@@ -270,6 +275,7 @@ private fun LayersPanel(model: AppModel, top: Dp) {
             ToggleRow("Fronteiras aproximadas tracejadas", model.approx) { model.toggleApprox() }
             Text("Camadas", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp, modifier = Modifier.padding(top = 8.dp))
             ToggleRow("Cidades e ano de fundação", model.showCities) { model.toggleCities() }
+            ToggleRow("Eventos históricos (últimos $EVENT_SPAN anos)", model.showEvents) { model.toggleEvents() }
             Spacer(Modifier.height(6.dp))
             Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
             Spacer(Modifier.height(10.dp))
