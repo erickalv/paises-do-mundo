@@ -168,6 +168,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
     /** History tab: colour of the land (neutral, one colour per territory, or the colour of the power that rules it) */
     var colorMode by mutableStateOf(ColorMode.entries.getOrNull(prefs.getInt("colorMode", 0)) ?: ColorMode.NEUTRAL)
     fun pickColorMode(m: ColorMode) { colorMode = m; prefs.edit().putInt("colorMode", m.ordinal).apply(); styleVersion++ }
+    /** History tab: draw dashed the borders that the source map marks as approximate */
+    var approx by mutableStateOf(prefs.getBoolean("approx", false))
+    fun toggleApprox() { approx = !approx; prefs.edit().putBoolean("approx", approx).apply(); styleVersion++ }
+    /** true when the map of the year has approximate borders in the source: historical-basemaps marks every border of
+     *  its maps before 1900 (used here up to 1899) with BORDERPRECISION 1 and every border from 1900 on with 3 */
+    fun approxYear(y: Int = year): Boolean { val i = data.yearInfo(y); return i.snap >= 0 && data.snapYears[i.snap] < 1900 }
     /** History tab: the small panel with the look of the globe and the layers */
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */
@@ -541,7 +547,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
             .map { (c, l) -> l.toSet() to floatArrayOf(((c shr 16) and 0xFF) / 255f, ((c shr 8) and 0xFF) / 255f, (c and 0xFF) / 255f) }
             else emptyList()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null, hiUnits, loUnits, nt, colorFills)
+            if (mode == Mode.GAME) outline else null, hiUnits, loUnits, nt, mode == Mode.HISTORY && approx && approxYear(), colorFills)
     }
 
     // ---------- labels ----------

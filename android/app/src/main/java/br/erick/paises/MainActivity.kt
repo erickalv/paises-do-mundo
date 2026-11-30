@@ -261,6 +261,8 @@ private fun LayersPanel(model: AppModel, top: Dp) {
             }
             if (model.filter != null && model.colorMode != ColorMode.NEUTRAL)
                 Text("O filtro ativo tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
+            Spacer(Modifier.height(4.dp))
+            ToggleRow("Fronteiras aproximadas tracejadas", model.approx) { model.toggleApprox() }
             Spacer(Modifier.height(6.dp))
             Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
             Spacer(Modifier.height(10.dp))

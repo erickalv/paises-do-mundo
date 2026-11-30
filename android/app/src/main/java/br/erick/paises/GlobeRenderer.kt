@@ -35,6 +35,7 @@ class Style(
     val hiUnits: Set<Int> = emptySet(), // before 1946: units in the chosen filter category
     val loUnits: Set<Int> = emptySet(), // before 1946: units outside it
     val night: Boolean = false,         // History tab: dark globe (dark land, black sea, light borders)
+    val dashed: Boolean = false,        // History tab: borders of this map are approximate in the source and drawn dashed
     val colorFills: List<Pair<Set<Int>, FloatArray>> = emptyList(), // before 1946: units of the historical map filled with a colour (colour by territory / power)
 )
 
@@ -134,7 +135,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], if (st.night) 0.2f else 0.25f), 0.5f * v.density)
         if (st.snap >= 0 && st.snapUnits != null) {
             val sv = snapLines(st.snap)
-            lines(v, sv[0], sv[1], texSnap, 0, bc, 0.75f * v.density)
+            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
         } else {
             lines(v, vaoBorder, borderCount, texUnit, 0, bc, 0.75f * v.density)
         }
@@ -198,11 +199,12 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUniform2f(glGetUniformLocation(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
     }
 
-    private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float) {
+    private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float = 0f) {
         glUseProgram(progLine)
         common(progLine, v)
         glUniform1f(glGetUniformLocation(progLine, "uWidth"), maxOf(1f, widthPx))
         glUniform1i(glGetUniformLocation(progLine, "uAlways"), always)
+        glUniform1f(glGetUniformLocation(progLine, "uDash"), dashPx)
         glUniform4fv(glGetUniformLocation(progLine, "uColor"), 1, color, 0)
         glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, unitTex)
         glUniform1i(glGetUniformLocation(progLine, "uUnit"), 1)
@@ -522,10 +524,10 @@ layout(location = 2) in float aEnd;
 layout(location = 3) in float aSide;
 layout(location = 4) in vec2 aPieces;
 uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways;
-out float vZ;
+out float vZ; out float vT;
 void main() {
     vec3 A = uRot * aA; vec3 B = uRot * aB;
-    vZ = min(A.z, B.z);
+    vZ = min(A.z, B.z); vT = 0.0;
     if (uAlways == 0) {
         vec4 ua = texelFetch(uUnit, ivec2(int(aPieces.x + 0.5), 0), 0);
         vec4 ub = texelFetch(uUnit, ivec2(int(aPieces.y + 0.5), 0), 0);
@@ -536,12 +538,13 @@ void main() {
     vec2 dir = len > 0.0001 ? d / len : vec2(1.0, 0.0);
     vec2 n = vec2(-dir.y, dir.x);
     vec2 p = mix(sa, sb, aEnd) + n * aSide * uWidth * 0.5 + dir * (aEnd * 2.0 - 1.0) * uWidth * 0.5;
+    vT = aEnd * len;   // distance along the segment, in pixels (for dashes)
     gl_Position = toClip(p);
 }"""
         const val FS_LINE = """#version 300 es
 precision mediump float;
-uniform vec4 uColor; in float vZ; out vec4 o;
-void main() { if (vZ < 0.0) discard; o = uColor; }"""
+uniform vec4 uColor; uniform float uDash; in float vZ; in float vT; out vec4 o;
+void main() { if (vZ < 0.0 || (uDash > 0.0 && mod(vT, uDash * 2.0) > uDash)) discard; o = uColor; }"""
 
         const val VS_FILL = "#version 300 es\n" + PROJ + """
 layout(location = 0) in vec2 aLL;   // lon/lat in 1/100 degree
