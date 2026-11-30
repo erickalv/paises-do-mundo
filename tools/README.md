@@ -1,13 +1,34 @@
-Scripts que geram os dados do app Android (rodam com Node, a partir de uma pasta com os pacotes npm
-world-atlas, world-countries, d3-geo, topojson-*, polyclip-ts, earcut, polylabel, flag-icons, svgo e os mapas de
-historical-basemaps em dl/hb). Precisam também do Shapely (Python) e do admin-1 10m da Natural Earth em dl/admin1.geojson.
+# tools
 
-Ordem:
-1. `python3 split_regions.py` (regiões de corte das partes históricas de países de hoje)
-2. `ANDROID=1 node build-data.mjs`
-3. `python3 hist_overlay.py` (mapas históricos refeitos sobre as províncias de hoje)
-4. `python3 fill_overlay.py` (formas usadas para pintar de amarelo a unidade tocada na História)
-5. `node gen-hist-flags.mjs`
-6. `node build-android-assets.mjs`
+Scripts que geram os dados do app Android (`android/app/src/main/assets`). Rodam numa pasta de trabalho com:
 
-Mapas históricos: https://github.com/aourednik/historical-basemaps (GPL-3.0).
+- pacotes npm: world-atlas, world-countries, flag-icons 7.6, d3-geo, topojson-*, polyclip-ts, earcut, polylabel, svgo;
+- Python 3 com Shapely;
+- `dl/admin1.geojson`: Natural Earth admin-1 10m;
+- `dl/hb/world_ANO.geojson`: mapas de [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0);
+- `rsvg-convert` (bandeiras em PNG).
+
+Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
+
+## Ordem
+
+1. `python3 split_regions.py`: regiões de corte das partes históricas de países de hoje (DEU~E, YEM~S, VNM~S...).
+2. `ANDROID=1 node build-data.mjs`: países e peças modernas.
+3. `python3 hist_overlay.py`: mapas históricos refeitos sobre as províncias de hoje.
+4. `python3 fill_overlay.py`: formas usadas para pintar de amarelo a unidade tocada na História.
+5. `node gen-hist-flags.mjs`: bandeiras históricas.
+6. `node build-android-assets.mjs`: grava `globe.bin`, `entities.json`, `pieces.json`, `history.json`, `hist/` e `flags/`.
+7. `python3 gen-hist-leaders.py ARCHIGOS.tsv REIGN_leader_list.csv codelist.csv`: grava `leaders.json` (líderes, cargos, tipo de território e sistema de governo).
+
+## Arquivos
+
+| Arquivo | O que faz |
+|---|---|
+| `hist-modern.mjs` | Unidades de 1946 a 2026, feitas de peças modernas. |
+| `hist-old.mjs` | Eventos antes de 1946: renomeações, bandeiras, fusões, ano a ano. |
+| `hist-names.mjs` | Traduções, bandeiras e "pertence a" das unidades históricas. |
+| `hist-isles.mjs`, `hist-overrides.json` | Ilhas e correções que os mapas antigos deixam sem dono. |
+| `tri.mjs` | Triangulação de polígonos sobre a esfera. |
+| `leaders/` | Dados de líderes: `recent.json` (2021–2026), `heads/` (chefes de Estado), `old/` (antes de 1875), `kinds.py` (tipo de território, regime e cargo). |
+
+As partes de países divididos precisam manter os mesmos pontos de fronteira dos vizinhos, senão a linha some (`restorePoints` em `build-data.mjs` e `split_regions.py`).
