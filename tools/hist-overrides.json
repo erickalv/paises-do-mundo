@@ -7136,6 +7136,46 @@
      "CN-SN"
     ]
    }
+  },
+  {
+   "key": "PS Palestine",
+   "take": {
+    "from": "Ottoman Empire",
+    "adm0": [
+     "PSX"
+    ]
+   }
+  },
+  {
+   "key": "IL Coast",
+   "take": {
+    "from": "Egyptian Syria",
+    "iso": [
+     "IL-HA",
+     "IL-TA",
+     "IL-M",
+     "IL-Z"
+    ]
+   }
+  },
+  {
+   "key": "IL Jerusalem",
+   "take": {
+    "from": "Egyptian Syria",
+    "iso": [
+     "IL-JM",
+     "IL-D"
+    ]
+   }
+  },
+  {
+   "key": "TR Urfa",
+   "take": {
+    "from": "Ottoman Empire",
+    "iso": [
+     "TR-63"
+    ]
+   }
   }
  ],
  "1945": [
