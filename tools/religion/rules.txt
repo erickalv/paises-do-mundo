@@ -1,0 +1,443 @@
+# Religião dos territórios do modo História (849 em diante). Formato: CÓDIGO | anos | regex (no nome do território).
+# A primeira regra que casa com o nome E o ano vence. "-" = deixado sem classificação (fonte não clara, misto ou desconhecido).
+# Regra geral (ver gen-religion.py): religião do Estado (oficial, ou do governante/dinastia; Estado laico = maioria da população);
+# colônias e províncias governadas de fora = maioria da população local; ocupado/disputado = religião do país a que pertence.
+# Fontes: Wikipedia (artigos de cada Estado/dinastia, "State religion", "State atheism", "Christianization of X",
+# "Reformation in Germany", "Religions by country"; Pew Research Center 2010/2020 para a maioria de hoje). Datas = situação em 31/dez.
+
+# ============================================================ sem classificação (desabitado, sem dados)
+- | * | desabitad|ainda desabitado|^Antártida$|Ilha Bouvet|Ilha Heard|Ilhas Geórgia do Sul|Geórgia do Sul|Ilha de Clipperton|Bir Tawil|Recife de Scarborough|Bajo Nuevo|Ilhas Menores Distantes|Svalbard|Ilhas Kerguelen|Terras Austrais|Território Britânico do Oceano Índico|^Antártida
+- | * | ^Crimeia$|^Saara Ocidental$|Antilhas Neerlandesas|Ilhas Cocos|Ilha Christmas|Ilha Norfolk|Ilhas Pitcairn|Tokelau|Acrotíri
+
+# ============================================================ correções pontuais (precedência; revisão caso a caso de 30/nov/2026)
+- | * | Acádia \(disputada entre|Albânia \(angevinos|Bacia dos Cárpatos \(Bulgária|Bahrein \((disputado|protetorado|sem governo)|Bahamas \(sem governo|Basutolândia \(Colônia|Colônia do Cabo|Colônia de Natal|Colônia do Rio Orange|Colônia do Transvaal|União Sul-Africana|Transvaal \(anexado|Suazilândia \(protetorado do Transvaal|Ceilão (Português|Holandês|costeiro)|Comores \(chefias|Filipinas \(reinos|Formosa|Goa \((Portugal|Índia Portuguesa)|Hong Kong \(britânico|Hungria \(dividida|Ilhas Gilbert|Iugoslávia \(governo|Iêmen \((Ziyádidas|disputado; qasímidas)|Malaia|Malásia Britânica|Malásia e Bornéu|Maurício|Mazandaran \(senhores|Micronésia (Alemã|\(ocupação japonesa)|Mandato do Pacífico Sul|Território Fiduciário|Território de Papua|Moreia \(disputada|Moldávia \(marca|Okinawa|Reino de Ryukyu|Domínio de Ryukyu|Península Malaia|Pequena Polônia \(Boêmia\) e eslavos|Podólia \((eialete|disputada)|Principado da Alta Hungria|Principado da Transilvânia \(vassalo|Prússia Real \(fortalezas|Punjab \(disputado|Pérsia \(domínio do Império Mongol|Reino da Hungria Oriental|Reinos de Leão e de Castela e taifas|Reinos de Kotte \(aliado|São Cristóvão \(dividida|Sul da Itália \(bizantinos|Tâmil Nadu|Tobago \(França|Terra Nova \(pesqueiros|Tibete \(era da fragmentação|Magrebe central \(Ziridas|Libéria \(colônia|Commonwealth da Libéria|Maryland na Libéria|Norte da Índia \((gaznévidas|Punjab gúrida)|Sind \(dinastia (Soomra|Samma)|Bósnia e Herzegovina \(ocupação|^Curaçao \(|^Curaçao e dependências|Ilhas Malvinas \(guarnição
+CAT | * | Chipre \(Cavaleiros|Chipre \(disputado|Creta \(disputada|Dalmácia \(cidades bizantinas|Ilhas Malvinas \(França|Prússia Real \(disputada|Rapa Nui|Reino de Kotte \(Dharmapala|^Cabo Verde|^São Tomé e Príncipe$|^São Tomé e Príncipe \d|^Guiné Equatorial$|^Burundi$|^Seychelles$|^Aruba$|^Curaçao$|^Kiribati$|^Guam
+ORT | * | ^Dodecaneso|Estados Unidos das Ilhas Jônicas
+XII | * | Diyar Bakr \(emires hamdânidas|Mesopotâmia
+HIN | * | Reino Yadava
+- | 1874-1969 | ^Fiji$
+CRI | 1966-2026 | ^Guiana$
+- | * | ^Guiana$|Guiana Britânica
+CRI | * | ^Granada \(britânica|^Belize$|^Palau$|^Polinésia Francesa$|Estabelecimentos Franceses da Oceania|^Samoa Americana$|^Samoa Ocidental|^Fiji$|^Nauru$|^Países Baixos Caribenhos$|^Sint Maarten$|^Ilhas Malvinas$|^Trinidad e Tobago|^Guiana$|^Suriname$|^Bielorrússia$|^Sudão do Sul$
+CRI | 1946-2026 | ^Granada$|^Honduras$|^Guatemala$
+- | * | ^Granada$|^Fiji \(
+TRA | 849-1844 | ^Tonga$
+PROT | * | Transvaal|Estado Livre de Orange|República de Natália|^Tonga$|Reino de Tonga
+TRA | 849-1845 | ^Niue$
+PROT | 1846-1945 | ^Niue$
+CRI | 1946-2026 | ^Niue$
+TRA | 849-1841 | ^Wallis e Futuna
+CAT | 1842-2026 | ^Wallis e Futuna
+TRA | 849-1829 | ^Samoa$
+- | 1830-1899 | ^Samoa$
+CRI | 1900-2026 | ^Samoa$
+TRA | 849-1818 | ^Reino do Taiti
+PROT | 1819-9999 | ^Reino do Taiti
+TRA | 849-1818 | ^Reino do Havaí
+- | 1819-1839 | ^Reino do Havaí
+PROT | 1840-9999 | ^Reino do Havaí
+TRA | 849-1868 | ^Reino Merina
+PROT | 1869-9999 | ^Reino Merina
+TRA | 849-999 | Ilhas Faroé
+XII | 909-971 | ^Ifríquia$|^Tripolitânia$
+- | 972-1047 | ^Ifríquia$|^Tripolitânia$
+- | 895-1246 | Valáquia \(voivodados
+- | 849-1099 | Zanzibar e Pemba \(reinos suaílis\)
+- | 849-1367 | ^Brunei$
+- | 849-1867 | ^Catar$
+- | 849-1899 | ^Senegal \(França
+- | 849-1121 | Ducado da Pomerânia
+PROT | 1776-2007 | ^Estados Unidos$
+CRI | 2008-2026 | ^Estados Unidos$
+PROT | 1867-1955 | ^Canadá$
+CRI | 1956-2026 | ^Canadá$
+# África independente: maioria (Pew 2010/2020) só desde 1990; antes, sem fonte de censo comparável → sem classificação
+CRI | 1990-2026 | ^Angola$|^Gana$|^Gabão$|^República do Congo$|^República Democrática do Congo$|^Camarões$|^República Centro-Africana$|^Moçambique$|^Madagascar$|^Tanzânia$|^Quênia$|^Uganda$|^Ruanda$|^Malawi$|^Zâmbia$|^Zimbábue$|^Botsuana$|^Namíbia$|^Lesoto$|^Essuatíni$|^África do Sul$|^Libéria$|^Sudão do Sul$
+- | * | ^Angola$|^Gana$|^Gabão$|^República do Congo$|^República Democrática do Congo$|^Camarões$|^República Centro-Africana$|^Moçambique$|^Madagascar$|^Tanzânia$|^Quênia$|^Uganda$|^Ruanda$|^Malawi$|^Zâmbia$|^Zimbábue$|^Botsuana$|^Namíbia$|^Lesoto$|^Essuatíni$|^África do Sul$|^Libéria$|^Burundi$
+SUN | 2006-2026 | ^Burkina Faso$
+SUN | 2004-2026 | ^Serra Leoa$
+SUN | 1993-2026 | ^Chade$
+- | * | ^Burkina Faso$|^Alto Volta|^Serra Leoa|^Chade
+
+# ============================================================ Estados comunistas com ateísmo de Estado (Wikipedia "State atheism")
+# lista "formerly practiced" + "officially atheist" hoje: URSS 1922–1991, Albânia 1967–1990, Cuba 1959–1992 (oficial até 1992),
+# Tchecoslováquia desde 1960, Alemanha Oriental, Hungria, Bulgária, Polônia, Romênia, Iugoslávia (de facto), Mongólia, Tuva,
+# Kampuchea Democrática (1975–79), Iêmen do Sul, Afeganistão (RDA). China, Coreia do Norte, Vietnã: "officially atheist" hoje.
+ATE | 1922-1991 | ^União Soviética|soviétic[ao]( \(|$)|^Rússia Soviética
+ATE | 1917-1921 | ^Rússia Soviética|soviétic[ao]$
+ATE | 1967-1990 | ^Albânia$
+ATE | 1959-1991 | ^Cuba$
+ATE | 1960-1989 | ^Tchecoslováquia
+ATE | 1949-1989 | ^Alemanha Oriental
+ATE | 1949-1989 | ^Hungria$
+ATE | 1946-1989 | ^Bulgária$
+ATE | 1947-1989 | ^Polônia$
+ATE | 1947-1989 | ^Romênia$
+ATE | 1945-1991 | ^Iugoslávia
+ATE | 1924-1990 | ^República Popular da Mongólia|^Mongólia$
+ATE | 1921-1943 | ^República Popular de Tuva
+ATE | 1975-1978 | ^Kampuchea
+ATE | 1967-1989 | ^Iêmen do Sul
+ATE | 1949-2026 | ^China$
+ATE | 1948-2026 | ^Coreia do Norte
+ATE | 1954-1975 | ^Vietnã do Norte
+ATE | 1976-2026 | ^Vietnã$
+
+# ============================================================ PAÍSES DE HOJE (1946–2026): religião oficial, ou maioria segundo Pew 2020 (Wikipedia "Religions by country")
+# Sem maioria em 2020 (Pew): França (50,0%), Países Baixos, Tchéquia, Estônia, Hungria, Japão, Coreia do Sul, Taiwan, Hong Kong, Singapura,
+# Vietnã, Líbano, Nigéria, Costa do Marfim, Benin, Togo, Guiné-Bissau, Eritreia (50,0%), Bósnia (50,7%, no limite) → sem classificação.
+# Igrejas oficiais mantidas mesmo sem maioria (Reino Unido, Ilha de Man: Igreja da Inglaterra). Islã oficial sem ramo: ramo da maioria.
+- | 1946-2026 | ^França$|^Tchéquia$|^República Tcheca$|^Estônia$|^Japão$|^Coreia do Sul$|^Taiwan$|^Hong Kong$|^Singapura$|^Líbano$|^Nigéria$|^Costa do Marfim$|^Benin$|^Togo$|^Guiné-Bissau$|^Eritreia$|^Bósnia e Herzegovina$|^Bahrein$|^Iêmen do Norte$
+- | 2000-2026 | ^Países Baixos$
+CRI | 1946-1999 | ^Países Baixos$
+CAT | 1946-1948 | ^Hungria$
+- | 1990-2026 | ^Hungria$
+CRI | 1990-2026 | ^Alemanha$|^Letônia$|^Uruguai$
+CRI | 1949-1989 | ^Alemanha Ocidental$
+CAT | 1946-2026 | ^Itália$|^Espanha$|^Portugal$|^Irlanda$|^Polônia$|^Áustria$|^Croácia$|^Eslovênia$|^Eslováquia$|^Lituânia$|^Malta$|^Filipinas$|^Timor-Leste$|^Cuba$
+PROT | 1946-2026 | ^Dinamarca$|^Noruega$|^Suécia$|^Finlândia$|^Islândia$|^Reino Unido$|^Ilhas Faroé$|^Groenlândia$|^Ilha de Man$|^Guernsey$|^Jersey$|^Tuvalu$
+SUN | 1946-2026 | ^Kosovo$|^Cazaquistão$|^Quirguistão$|^Uzbequistão$|^Turquemenistão$|^Tadjiquistão$|^Turquia$|^Egito$|^Líbia$|^Tunísia$|^Argélia$|^Marrocos$|^Mauritânia$|^Arábia Saudita$|^Jordânia$|^Síria$|^Kuwait$|^Catar$|^Emirados Árabes Unidos$|^Iêmen$|^Afeganistão$|^Paquistão$|^Bangladesh$|^Malásia$|^Indonésia$|^Brunei$|^Maldivas$|^Somália$|^Djibouti$|^Sudão$|^Senegal$|^Gâmbia$|^Guiné$|^Mali$|^Níger$|^Burkina Faso$|^Serra Leoa$|^Comores$|^Mayotte$|^Chade$|^Albânia$
+XII | 1921-2026 | ^Iraque$|^Reino do Iraque|^Mesopotâmia \(mandato
+XII | 1918-2026 | ^Azerbaijão$
+XII | 1930-1945 | ^Iêmen$
+- | 1975-1991 | ^Camboja$|^Kampuchea
+- | 1975-2026 | ^Laos$
+CRI | 1975-2026 | ^Etiópia$
+HIN | 1946-2026 | ^Nepal$|^Índia$|^Maurício$
+BUD | 1946-2026 | ^Tailândia$|^Camboja$|^Mianmar$|^Sri Lanka$|^Butão$|^Mongólia$|^Laos$
+CHI | 1946-2026 | ^Macau$
+
+CRI | 1530-9999 | Renânia e Palatinado|Vestfália e Baixo Reno
+CRI | 1556-9999 | Margraviato de Baden
+CRI | 1900-2026 | ^Estados Unidos$|^Canadá$
+CRI | 1946-2016 | ^Austrália$
+- | 2017-2026 | ^Austrália$
+CRI | 1946-2006 | ^Nova Zelândia$
+- | 2007-2026 | ^Nova Zelândia$
+CRI | * | Brasil Holandês
+# ============================================================ casos pontuais (ocupações e nomes curtos)
+PROT | * | ^Anguilla$|Bolsão da Curlândia|Cidade Livre de Danzig|Território de Memel
+CAT | * | Eslovênia \(|Estado Independente da Croácia|Dominica \(ocupação francesa|Minorca \((britânica|ocupação)|Sarre|Ducado de Varsóvia
+ORT | * | Belgrado e norte da Sérvia|^Bucovina|^Bulgária($| \()|Principado da Bulgária|Estado Helênico|Grécia \(Guerra|Ilhas Jônicas \((França|domínio francês|ocupação)|Macedônia \(ocupação búlgara|Transnístria|Trácia Ocidental \(ocupação|Zeta \(disputada|República Septinsular
+XII | * | Azerbaijão \(Baku
+CHI | 1945-1948 | ^China$|^China \(República\)
+CRI | 1918-1944 | Reino dos Sérvios|^Iugoslávia
+ORT | 1992-2002 | ^Iugoslávia
+CRI | * | Reino da Vestfália
+TRA | 849-999 | Ilhas Faroé \d|^Ilhas Faroé$
+TRA | 849-965 | Ducado da Polônia
+TRA | 1262-1263 | Reino da Lituânia \(Mindaugas
+SUN | 1948-1966 | ^Palestina$
+CAT | 1641-1647 | São Tomé e Príncipe \(disputado
+- | * | Banato de Temesvár|Campos Selvagens|Circássia|Coreia do Norte|Cáucaso do Norte|Forte Caroline|Ilha de São João \(britânica|Andamão|Kars e Ardahan|Malaca \(|Moldávia \(Horda|Nova Guiné|Pequena Polônia \(Boêmia\) e Cidades|Principados de Brunsvique-Lüneburg|Principados sérvios|Região do Ussuri|Extremo Oriente|São Bartolomeu \(ocupação|^São Martinho \(|São Tomé e Príncipe \(descobertas|Transcaucásia|Trácia Oriental \(ocupação|^Vietnã$|Yedisan|Zona do Canal|Iugoslávia \(governo|^Israel$
+
+# ============================================================ BÁLCÃS, BIZÂNCIO, ORTODOXOS
+# Bizâncio: Igreja de Constantinopla (antes do cisma de 1054 também chamada aqui "ortodoxa").
+ORT | * | Império Bizantino|bizantin[ao]|Império de Trebizonda|Despotado do Epiro|Despotado da Moreia|Moreia bizantina|Império de Tessalônica|Despotado de Tessalônica|Império de Niceia|Macedônia \(Império de Niceia\)
+# Estados latinos da 4ª cruzada: católicos
+CAT | * | Império Latino|Reino de Tessalônica \(latino\)|Principado da Acaia|Grécia central|Peloponeso \(senhores locais\)|Trácia (oriental|ocidental)$|Epiro \(senhores locais\)|Ilhas Jônicas \((Condado|Corfu)|Ilhas do Egeu \((Lesbos dos|Lesbos bizantina, Quios dos)|Rodes e Dodecaneso \((Cavaleiros|conquista hosp)|Tessalônica \(Veneza\)
+ORT | * | Ilhas do Egeu \(Lesbos e Quios bizantinas\)|Ilhas do Egeu \(Lesbos bizantina, Quios genovesa\)
+# Bulgária cristã desde 864 (Christianization of Bulgaria: "late autumn of 864")
+TRA | 849-863 | ^Império Búlgaro|Valáquia \(Império Búlgaro\)|Bacia dos Cárpatos
+ORT | 864-9999 | ^Império Búlgaro|Bulgária (ocidental|oriental|\(disputada|\(revolta|\(tsarados)|Valáquia \(Império Búlgaro\)
+ORT | 1396-1878 | ^Bulgária
+# Sérvia: "a Christian nation by 870"
+ORT | 870-9999 | Principados sérvios|Grão-Principado da Sérvia|Reino da Sérvia|Império Sérvio|Principado da Sérvia|Despotado da Sérvia|Kosovo bizantino|Kosovo e Macedônia|Zeta \(Despotado|Senhorio de Zeta|Principado de Zeta|Príncipe-Bispado de Montenegro|Principado de Montenegro|Reino de Montenegro|^Montenegro|^Sérvia|Macedônia \(disputada|Trácia ocidental \(senhores sérvios|Trácia oriental \(Adrianópolis
+ORT | 1830-1945 | ^Grécia|^Estado Helênico|^Creta|^Estado de Creta|Esmirna|Estados Unidos das Ilhas Jônicas|República Septinsular
+ORT | 1946-2026 | ^Grécia$|^Sérvia|^Montenegro$|^Macedônia|^Bulgária$|^Romênia$|^Moldávia$|^Geórgia$|^Rússia$|^Ucrânia$|^Bielorrússia$|^Chipre$
+ORT | * | ^Principado da Valáquia|^Principado da Moldávia|^Principados Unidos|^Romênia|Valáquia \(voivodados|Moldávia \(marca húngara\)|República Democrática Moldava
+# Bósnia medieval: Igreja da Bósnia/católicos/ortodoxos — misto
+- | * | ^Bósnia$|^Banato da Bósnia|^Reino da Bósnia
+SUN | 1878-1907 | ^Bósnia e Herzegovina \(ocupação
+CAT | * | ^Reino da Croácia|^Ducado da Croácia|^Dalmácia|^Ragusa|^República de Ragusa|^Kotor|Boca de Kotor
+# Albânia medieval: misto (católicos ao norte, ortodoxos ao sul) → sem classificação; Albânia independente 1912–1945: maioria muçulmana (~70%), sem religião oficial
+- | 849-1911 | ^Albânia|^Principados albaneses
+SUN | 1912-1966 | ^Albânia|^Principado da Albânia
+SUN | 1991-2026 | ^Albânia$
+
+# ============================================================ RUS, RÚSSIA, UCRÂNIA, BÁLTICO
+# Rus de Kiev: cristianização c. 988 (o ano é discutido) → 988
+TRA | 849-987 | ^Kiev|Grão-Principado de Kiev|Principado de Novgorod \(Rus|^Rus de Novgorod|^Novgorod \(eslovenos|^Smolensk|^Minsk|^Rostov|Rostov-Suzdal|Chernigov \(Rus|Severianos|Riazã e Murom|Volínia|Lituânia e Rus ocidental \(tribos bálticas e eslavas
+ORT | 988-9999 | Grão-Principado de Kiev|Principado de Kiev|Principado de Novgorod|República de Novgorod|República de Pskov|^Smolensk|Principado de Smolensk|^Minsk|Principado de Minsk|Rostov-Suzdal|Chernigov|Principado de Chernigov|Volínia|Grão-Principado de Vladimir|Principado de Moscou|Grão-Principado de Moscou|Principado de Tver|Principado de Riazã|Principados da Galícia|Principado da Galícia|Reino da Galícia–Volínia|Ducado da Podólia|Czarado da Rússia|^Império Russo|^Rússia \(guerra civil\)|Novgorod \(ocupação sueca\)|Hetmanato Cossaco|Pequena Polônia \(Boêmia\) e Cidades de Cherven|Kiev e terras rutenas
+ORT | 1917-1921 | República Popular Ucraniana|República Popular da Ucrânia Ocidental|^Ucrânia \(guerra civil\)|Bielorrússia ocidental
+- | * | ^Galícia \(disputada|Lituânia e Rus ocidental \(tribos bálticas e principados|Podólia \(Horda
+# Lituânia pagã; Mindaugas católico 1251–1261 ("baptised in 1250 or 1251"); cristianização oficial 1387
+TRA | * | Lituânia e Rus ocidental \(tribos bálticas e eslavas|^Prússia \(prussianos|^Curlândia e Semigália \(curonianos|^Livônia \(livônios|^Estônia \(estonianos|^Finlândia \(tribos|Pomerânia \(pomeranos|Obotritas|Wagria|Terras dos eslavos polábios|Terras dos sorábios|Silésia \(tribos|Boêmia \(tribos|Pequena Polônia \(vistulanos|Polônia \(polanos|Minsk \(krivichos|Smolensk \(krivichos|Volínia e Galícia oriental|Norte da Rússia \(povos|Pérmia e Urais \(povos|^Gotlândia|Jämtland|Estepe|Cumânia|Moldávia \((cumanos|pechenegues|eslavos|magiares)|Bashkíria|Altai|Transbaikália|Kamchatka|Chukotka|Curilas|Ezo|Sacalina|Kokonor \(tribos|Quitanos|Tribos (mongóis|jurchéns)|Mongólia \(quirguizes|Mongóis Khalkha|Uriankhai
+CAT | 1251-1262 | Reino da Lituânia \(Mindaugas\)
+TRA | 1236-1386 | ^Grão-Ducado da Lituânia
+CAT | 1387-9999 | ^Grão-Ducado da Lituânia
+CAT | * | ^Livônia \((Riga|Irmãos|Terra Mariana)|Confederação da Livônia|^Estônia \((cruzadas|Ducado)|^Estado da Ordem Teutônica
+PROT | * | Ducado da Curlândia|^Livônia \(disputada|^Estônia \(disputada|Estônia e Livônia|^Estônia|^Letônia|Ducado da Prússia|^Prússia$|^Prússia Oriental|Íngria \(ocupação sueca
+CAT | * | ^Lituânia|Lituânia Central
+ORT | * | ^Íngria \(ocupação russa|Prússia Oriental \(ocupação russa
+- | * | Sibir|Pérmia e Urais \(Moscou
+
+# ============================================================ ESTEPES, MONGÓIS, TURCOS DA ÁSIA CENTRAL
+# Volga: Islã como religião de Estado em 922 (Volga Bulgaria)
+TRA | 849-921 | Bulgária do Volga
+SUN | 922-9999 | Bulgária do Volga
+# Cázaros: conversão da elite ao judaísmo debatida (data incerta) → sem classificação
+- | * | Canato Cázaro
+# Império Mongol: tengrismo, com tolerância
+TRA | * | ^Império Mongol|Antigo Xia Ocidental \(Império Mongol
+# Horda de Ouro: Islã religião de Estado desde Özbeg (1313); antes, Berke muçulmano mas sucessores não → sem classificação 1236–1312
+- | 1236-1312 | ^Horda de Ouro|Estepe do Alto Don \(Horda|Moldávia \(Horda|Podólia \(Horda|Corásmia \(Horda
+SUN | 1313-9999 | ^Horda de Ouro|Estepe do Alto Don \(Horda|Grande Horda|Canato da Crimeia|Canato de Cazã|Canato de Astracã|Canato de Sibir|Horda Nogai|Mangits|Canato Uzbeque|Canatos cazaques|Zhuz|Kuban e Don
+# Ilcanato: Islã religião de Estado desde Ghazan (1295)
+- | 1256-1294 | ^Ilcanato|Anatólia \(Sultanato de Rum, vassalo do Ilcanato
+SUN | 1295-9999 | ^Ilcanato
+# Chagatai: "Sunni Islam (from 1326)"
+- | 1220-1325 | Canato de Chagatai|Corásmia \(Horda de Ouro ao norte, Chagatai
+SUN | 1326-9999 | Canato de Chagatai|Transoxiana|Mogulistão|Corásmia \(Horda de Ouro ao norte, Chagatai
+SUN | * | Império Timúrida|Pérsia timúrida|Sultanato Timúrida|timúridas|Canato de Bukhara|Emirado de Bukhara|Canato de Khiva|Canato de Kokand|Estado de Tashkent|Tashkent \(disputado|Médio Syr Darya|Baixo Syr Darya|Quirguizes do norte|Fergana|Corásmia|Canato Xaibânida|xaibânid|Yettishar|Império Corásmio
+# Caracânidas: islamizados no séc. X (Satuq Bughra Khan, c. 934); estados budistas/maniqueus uigures em Qocho → região mista
+SUN | * | ^Canato Caracânida
+- | * | Turquestão Oriental|Canato Kara-Khitai|Oirates|Canato Zungar|Zungária|Khalkha|Mongólia \(dinastia Yuan|Yuan do Norte|Estepe cazaque|Mongóis do sul
+# Budismo tibetano na Mongólia desde 1578/1586 (Altan Khan, Abtai Khan) — misto antes; Canato de Bogd (teocracia budista, Bogd Khan)
+BUD | * | Mongólia \(Canato de Bogd|Mongólia \(ocupação chinesa
+BUD | 1247-9999 | ^Tibete|Canato Khoshut|Kokonor \((Khoshut|mongóis Khoshut)
+- | * | Kokonor \(mongóis\)
+
+# ============================================================ PÉRSIA, CÁUCASO, ORIENTE MÉDIO
+# Armênia: Igreja Apostólica Armênia (não calcedoniana); Geórgia: Igreja Ortodoxa (calcedoniana)
+MIA | * | Reino de Vaspurakan|Vaspurakan \(príncipes|Armênia \(reinos bagrátidas|Principado da Armênia|Ani \(Império Bizantino\) e Reino de Kars|Principado Armênio da Cilícia|Reino Armênio da Cilícia
+- | * | Ani \(seljúcida
+MIA | 1918-1921 | ^Armênia
+MIA | 1991-2026 | ^Armênia$
+ORT | * | Reinos georgianos|Reino da Abecásia|Reino da Geórgia|Reino de Imereti|Reinos de Kartli|Reino de Kartli|Principado da Gúria|Principado da Mingrélia|Atabegado de Samtskhe|^Geórgia$|^Geórgia \(
+- | * | Principado da Abecásia
+# Pérsia: Taíridas/Safáridas/Samânidas sunitas; Buídas xiitas (934–1055) no oeste; seljúcidas sunitas; ilcânidas; Safávidas xiitas duodecimanos desde 1501 (Ismail I)
+SUN | 849-933 | ^Pérsia$
+XII | 934-1054 | ^Pérsia$
+SUN | 1055-1500 | ^Pérsia
+XII | 1501-9999 | ^Pérsia|^Irã$|Canatos de Erivã|Canatos do Azerbaijão|Azerbaijão \(ocupações|Gilan, Mazandaran|Oeste da Pérsia|Erivã|Azerbaijão setentrional|Shirvan \(xirvanxás\) e Karabakh \(safávida
+SUN | * | Império Samânida|Herat \(Império Samânida|Herat \(Coraçone|Transoxiana \(governadores samânidas|Gazni|Império Gaznévida|gaznévid|Sultanato Gúrida|^Gur \(|Herat \(domínio seljúcida|Herat \(dinastia Kart|Herat \(Canato|Sultanato Sadozai|Emirado de Herat|Herat \(cercada|Herat \(ocupação|Herat \(Império Gaznévida|Atabegado do Azerbaijão|Azerbaijão iraniano|Azerbaijão \(Chobanidas|Azerbaijão \(disputado|Sultanato Jalayirida|Iraque \(Sultanato Jalayirida|Confederação Aq Qoyunlu|Iraque \(Aq Qoyunlu|Shirvan|Império Hotak|Kandahar|Cabul|Balkh|Império Durrani|Afeganistão|Reino do Afeganistão|Peshawar|Mazandaran \(senhores|Diyar Bakr|Emirado Marwânida|Beilhique|Anatólia \(Sultanato|Anatólia \(bizantina, sob invasão
+- | * | Herat \(domínio mongol|Mazandaran \(sayyids
+# Qara Qoyunlu: tradicionalmente descritos como xiitas, mas debatido → sem classificação
+- | * | Qara Qoyunlu
+XII | 1222-1229 | ^Pérsia \(Jalal
+XII | 1934-1945 | ^Irã
+XII | 1946-2026 | ^Irã$|^Azerbaijão$
+# Abássidas sunitas; Tulúnidas, Ikhshídidas sunitas; Fatímidas ismaelitas (xiitas); Aiúbidas e Mamelucos sunitas; Otomanos sunitas
+SUN | * | Califado Abássida|Egito \((Califado Abássida|Tulúnidas|Ikhshídidas|governadores abássidas|eialete)|Egito e Síria|Síria \((Califado Abássida|Búridas|Zengidas|seljúcidas)|Sultanato Aiúbida|Sultanato Mameluco|Transjordânia \(Kerak
+XII | * | Califado Fatímida|Síria \(domínio fatímida|Magrebe central \(Califado Fatímida
+# Hamdânidas xiitas (Diyar Bakr 945–982 já acima como sunita? corrigir): emires hamdânidas/buídas = xiitas
+- | * | Síria \(emires locais
+SUN | * | ^Império Otomano|otoman[ao]|Rumélia Oriental|Regência de Argel|Beilhique de Túnis|Paxalato de Trípoli|Tripolitânia otomana|Túnis \(|Lahsa|Al-Hasa \d|Quedivato do Egito|Sultanato do Egito|Reino do Egito|^Egito|^Síria|^Iraque|Reino do Iraque|Mesopotâmia|Transjordânia|^Jordânia|^Turquia|^Líbia|Reino da Líbia|Cirenaica|Tripolitânia \(adm|Fezã|República Árabe Unida|Constantinopla \(ocupação|Hatay|Esmirna e Trácia
+# Palestina sob mandato: maioria muçulmana sunita
+SUN | 1917-1947 | ^Palestina
+SUN | 1948-1966 | Faixa de Gaza|Cisjordânia
+SUN | 1967-2026 | Cisjordânia e Gaza|^Palestina$|Sinai \(ocupação
+JUD | 1948-2026 | ^Israel$
+# Líbano: sem maioria (cristãos e muçulmanos) → sem classificação
+- | * | Líbano
+# Arábia: Qarmatas ismaelitas; Uyunidas (xiitas? debatido) → sem classificação; wahhabitas/sauditas sunitas; Zaiditas do Iêmen xiitas zaiditas; Omã ibadita
+XII | * | Qarmatas
+- | * | Uyunida|Usfurida|Jarwanida|tribos árabes|tribos locais|Xeicados|Sul da Arábia|Al-Hasa e Qatif
+SUN | * | Sultanato Jabrida|Emirado de Bani Khalid|Emirado de Diriyah|Emirado de Négede|Négede|Emirado de Riad|Sultanato de Négede|Reino de Hejaz|Arábia Saudita|Emirado de Jabal Shammar|Ha'il|Hejaz|Xerifado de Meca|Emirado Idríssida|Asir|Kuwait|Catar|Bahrein \((Reino de Ormuz|Sultanato Jabrida|disputado|protetorado)|^Bahrein$|Estados da Trégua|Emirados Árabes Unidos|Sultanatos do Sul da Arábia|Áden|Iêmen \((eialete|disputado; revolta)
+XII | * | Imamato Zaidita|Reino Mutawakkilita|Reino do Iêmen|Iêmen \((imamato zaidita|disputado; qasímidas)|Iêmen \(Ziyádidas
+SUN | 1990-2026 | ^Iêmen$
+# Bahrein: dinastia sunita Al Khalifa desde 1783; maioria xiita → regra de Estado: sunita
+SUN | 1783-1879 | ^Bahrein
+IBA | * | Imamato de Omã|Mascate e Omã|^Omã|Omã \(nabânidas
+- | * | Omã \(governantes locais
+- | * | ^Al-Hasa
+
+# ============================================================ ÍNDIA E SUL DA ÁSIA
+SUN | * | Sultanato de Délhi|Império Mogol|Império Suri|Sultanato Bahmani|Sultanato de (Bengala|Golconda|Guzerate|Jaunpur|Malwa|Caxemira)|Sultanato da Caxemira|Bengala \((Ilyas|Sher Shah|Sultanato|disputada|governadores|guerra|sultanatos)|Sultanato de Bijapur|Goa \((Sultanato)|Nababado|Awadh|Reino de Awadh|Estado de Hyderabad|Amirados do Sind|Sind \((emirados|dinastia|Kalhoras)|Orissa \((chefes afegãos|sultanato)|Decão \(revolta|Norte da Índia \((gaznévidas|Punjab gúrida)|Paquistão|^Bangladesh$
+# Sind: Soomra (ismaelitas?) e Samma: incerto
+- | * | Sind \(dinastia (Soomra|Samma)\)
+SIK | * | Império Sikh|Confederação Sikh
+- | * | Punjab \(disputado
+HIN | * | Confederação Maratha|Reino de Mysore|Império de Vijayanagara|Goa \(Império de Vijayanagara|Reino de Orissa|Reino Yadava|Reinos rajputes|Decão \(Império|Sul da Índia|Malwa \(|Gujarat \(dinastia|Reinos de Kerala|Reino de Travancore|Nepal|Reinos do Nepal|Reino Ahom|Reino de Manipur|^Manipur|Chhattisgarh \(reinos|Norte da Índia \(Hindu|Reino da Caxemira
+- | * | Gujarat \(reinos locais|Assam \(reinos|^Goa$|Carnataca|Tâmil Nadu|Decão ocidental|Orissa \(disputada|Chhattisgarh \(disputado|Norte da Índia
+BUD | * | Bengala \(Império Pala
+HIN | * | Bengala \(reinos locais
+# Índia britânica e territórios: maioria hindu (censos); Índia hoje: maioria hindu
+HIN | * | Índia \(Companhia|Índia Britânica|^Índia$|Índia Francesa|Goa \((Índia Portuguesa|Portugal)|Assam \(ocupação|Pondicherry
+BUD | * | Butão|Sikkim|^Butão \(
+# Ceilão: budismo (reinos cingaleses); Jaffna hindu; Ceilão sob europeus: maioria budista
+BUD | * | ^Ceilão|Reino de Kandy|Reino de Kotte|Reinos de Kotte|^Sri Lanka$
+BUD | * | Maldivas \(reino budista
+SUN | * | Sultanato das Maldivas|^Maldivas
+# ============================================================ SUDESTE ASIÁTICO
+BUD | * | Reino de Pagan|Alta Birmânia|Baixa Birmânia|Reino de Ava|Ava \(Confederação|Reino de Hanthawaddy|Pegu|Reino de Toungoo|Reino de Konbaung|Reino da Birmânia|^Birmânia|Estado da Birmânia|^Mianmar$|Arracão|Reino de Mrauk-U|Reino de Arracão|Tenasserim|Estados Shan|Lan Na|Ngoenyang|Reino de Lan Xang|Reinos laosianos|^Laos|Reino do Laos|Sião|Reino de Ayutthaya|Reino de Thonburi|^Tailândia$|Camboja \(vassalo|Camboja \(protetorado|^Camboja$|República Khmer
+- | * | Karenni|Estados Karenni|Sião central
+# Khmer: hinduísmo; Jayavarman VII budista (1181–1218), Indravarman II budista (até 1243), Jayavarman VIII xivaísta (1243–1295), Indravarman III teravada (1295)
+HIN | 849-1180 | Reino do Camboja
+BUD | 1181-1242 | Reino do Camboja
+HIN | 1243-1294 | Reino do Camboja
+BUD | 1295-9999 | Reino do Camboja
+- | * | Camboja \(província vietnamita
+HIN | * | Reino de Champa
+- | * | Champa \(|Principado de Thuận Thành
+# Vietnã: dinastias Lý e Trần budistas; Lê (1428) e Nguyễn neoconfucianas
+BUD | * | Đại Việt \(dinastia (Lý|Trần)\)
+CON | * | Đại Việt \(dinastia Lê\)|Đại Việt \(dinastia Lê;|Đại Việt \(dinastia Mạc|Đại Việt \(disputado|Vietnã \(dinastia Nguyễn|Đại Nam|Vietnã \(guerra entre Tây Sơn
+- | * | ^Vietnã \(|Đại Cồ Việt|Đại Việt \(dinastia Lê anterior|Đại Ngu|Jiaozhi|Aname|Tonquim|Cochinchina|Indochina Francesa|^Vietnã do Sul
+# Java: hinduísmo e budismo (Medang, Kediri, Singhasari, Majapahit); Islã nos sultanatos (Demak, Mataram, Banten)
+HB | * | Java \((Reino|Império Majapahit|Kediri)
+- | * | Java \((Majapahit e|reinos|Mataram)
+SUN | * | Sultanato de Malaca|Sultanato de Aceh|Sultanatos malaios|Brunei|Sultanatos das Comores|^Comores|Malaia|Malásia|Federação Malaia|Kedah, Perlis|^Indonésia$|Índias Orientais Holandesas|Norte de Sumatra \(Samudera
+- | * | Kedah, Kelantan e Terengganu|Península Malaia|Sumatra|Bornéu|Celebes|Molucas|Pequenas Ilhas da Sonda|Timor \(reinos|Norte de Sumatra \(reinos|Raj de Sarawak|Sarawak|Bornéu do Norte|^Singapura
+CAT | * | Timor Português|Timor-Leste|^Filipinas|Segunda República das Filipinas
+- | * | Filipinas \(reinos
+
+# ============================================================ CHINA, COREIA, JAPÃO
+CHI | * | Dinastia (Tang|Song|Ming)|Dinastia Song do Sul|Song do Sul|Liang Posterior|Tang Posterior|Jin Posterior \(Cinco|Han Posterior|Zhou Posterior|Han do Norte|Han do Sul|Grande Yue|Shu Anterior|Shu Posterior|Reino de (Wu|Wuyue|Min|Chu)|Tang do Sul|Jingnan|Hedong|^Jin \(Li|Youzhou|Yan \(Liu|Fujian|Huainan|Hunan|Sichuan|Lingnan|Zhejiang|Min e Yin|Hubei|Jiangxi|Guangxi|Guizhou \(disputado|Guizhou e Yunnan|Ming do Sul|Dinastia Shun|Grande Xi|Grande Zhou|Revolta dos Três Feudatários|Reino de Tungning|Império Qing|China \(|^República da China|^China setentrional|Xinjiang|Taiwan \(Japão\)|Formosa
+CHI | * | ^Macau|Hong Kong
+# Yuan: budismo tibetano de facto religião de Estado
+BUD | * | Dinastia Yuan|Mongólia \(dinastia Yuan|^China \(fim da dinastia Yuan
+BUD | * | Xia Ocidental|Tangutes|Reino de Dali|Yunnan \(Nanzhao
+- | * | Dinastia Liao|Dinastia Jin|Dongdan|Liaodong|Balhae|Gansu e Ningxia|^Guizhou$|Jin Posterior$|Manchukuo|Manchúria|China ocupada
+BUD | * | Silla Unificada|Coreia \((Silla|Três Reinos|Goryeo)|Reino de Goryeo
+CON | * | Reino de Joseon|Império Coreano|Coreia \(Japão
+- | * | Coreia \(ocupação|^Coreia do Sul$
+JAP | * | ^Japão|Império do Japão|Domínio de Ryukyu|Reino de Ryukyu|Okinawa|Sacalina do Norte \(ocupação japonesa
+- | * | Ezo
+
+# ============================================================ EUROPA OCIDENTAL E CENTRAL (católica até a Reforma)
+# Escandinávia: Dinamarca cristã (Haroldo, "around 960"/c. 965); Noruega (Olavo Tryggvason c. 995, Santo Olavo); Suécia (c. 1000, paganismo até 1080s); Islândia 1000
+TRA | 849-964 | ^Reino da Dinamarca|Schleswig \(Reino da Dinamarca
+CAT | 965-1535 | ^Reino da Dinamarca|Schleswig \(Reino da Dinamarca|^Dinamarca-Noruega|^Dinamarca \(interregno
+PROT | 1536-9999 | ^Dinamarca|Escânia|Halland|^Islândia|Reino da Islândia|^Noruega|Ilhas Faroé|Groenlândia$|^Groenlândia \(inuítes; reivindicada|Índias Ocidentais Dinamarquesas|Ilhas Virgens Americanas
+TRA | 849-1029 | ^Noruega \(pequenos|^Reino da Noruega
+CAT | 1030-1535 | ^Reino da Noruega
+TRA | 849-873 | ^Islândia
+TRA | 874-999 | ^Islândia \(colonos|^Comunidade Islandesa
+CAT | 1000-1549 | ^Comunidade Islandesa|^Islândia
+CAT | 986-1379 | ^Groenlândia \((Dorset|cultura Dorset e|inuítes; colônias)
+- | * | ^Groenlândia \(cultura Dorset\)
+CAT | 1000-1535 | Ilhas Faroé
+TRA | * | Suécia \(suíones
+- | 970-1086 | ^Reino da Suécia
+CAT | 1087-1526 | ^Reino da Suécia|^Suécia
+PROT | 1527-9999 | ^Suécia|^Reino da Suécia|Nova Suécia|Pomerânia Sueca|Bremen-Verden \((Suécia|ocupação sueca)|São Bartolomeu \(Suécia|Grão-Ducado da Finlândia|^Finlândia|Ilhas Åland
+CAT | 1249-1526 | ^Finlândia
+# Reforma: Prússia 1525; Dinamarca-Noruega 1536; Suécia 1527 (Västerås; oficial em 1593); Saxônia eleitoral 1525; Hesse 1526; Brandemburgo 1539; Württemberg 1534; Pomerânia 1534; Mecklemburgo 1549
+CAT | 849-1524 | Eleitorado da Saxônia|Margraviato de Meissen|Marca de Meissen
+PROT | 1525-9999 | Eleitorado da Saxônia|Reino da Saxônia
+CAT | 849-1538 | Brandemburgo|Altmark \(terras saxãs\)$
+PROT | 1539-9999 | Brandemburgo|Reino da Prússia|^Prússia$|Confederação da Alemanha do Norte|^Império Alemão|^Alemanha$|^Alemanha \(
+CAT | 849-1525 | Hesse|Landgraviato de Hesse
+PROT | 1526-9999 | Hesse
+CAT | 849-1533 | Württemberg
+PROT | 1534-9999 | Württemberg
+CAT | 1121-1533 | Ducado da Pomerânia|Ducados da Pomerânia
+PROT | 1534-9999 | Ducado da Pomerânia|Ducados da Pomerânia|^Pomerânia \(ocupação
+CAT | 1167-1548 | Mecklemburgo
+PROT | 1549-9999 | Mecklemburgo
+CAT | 849-1526 | Lüneburg|Brunsvique
+PROT | 1527-9999 | Principado de Lüneburg
+CAT | 1527-1567 | Brunsvique-Wolfenbüttel
+PROT | 1568-9999 | Brunsvique|Hanôver
+CAT | 849-1535 | Schleswig|Holstein|Oldemburgo|Delmenhorst|Lippe|Schaumburg|Waldeck|Nassau|Anhalt|Turíngia|Bremen|Hamburgo|Lübeck
+PROT | 1536-9999 | Schleswig|Holstein|Oldemburgo|Delmenhorst|Lippe|Schaumburg|Waldeck|Anhalt|Turíngia|Bremen|Hamburgo|Lübeck
+- | 1536-9999 | Nassau
+CAT | * | Baviera|Salzburgo|Trento|Tirol|Áustria|Habsburgo|Monarquia de Habsburgo|Império Austríaco|Áustria-Hungria|Estíria|Carníola|Gorízia|Marca Oriental|Marca da Áustria|Baixa Áustria|Frância|Lotaríngia|Reino da Lotaríngia|Sacro Império|Germânia|Suábia|Baden|Arcebispado|Ducado da Lorena|Alsácia|Bremen e Verden \(terras|Ducados da Silésia|^Silésia|Protetorado da Boêmia
+- | 1806-1870 | Grão-Ducado de Baden|Eleitorado de Baden
+# Estados coletivos do Sacro Império depois da Reforma: mistos
+CAT | 849-1529 | Renânia e Palatinado|Vestfália e Baixo Reno
+CRI | 1530-9999 | Renânia e Palatinado|Vestfália e Baixo Reno|Estados do Sacro Império
+CRI | 1871-2026 | ^Suíça$
+CRI | 1529-1870 | ^Suíça|^Antiga Confederação Suíça|^República Helvética|República do Valais
+CAT | 849-1528 | ^Suíça|^Antiga Confederação Suíça
+CAT | 849-1535 | Genebra
+PROT | 1536-9999 | República de Genebra|^Genebra
+# Boêmia: Bořivoj I batizado c. 883; hussitas (utraquistas) 1420–1620 → sem classificação 1420–1620
+TRA | 849-869 | Boêmia \(tribos
+- | 870-882 | Ducado da Boêmia
+CAT | 883-1419 | Ducado da Boêmia|Reino da Boêmia|^Silésia \(Boêmia|Pequena Polônia \(Boêmia\) e eslavos
+- | 1420-1620 | Reino da Boêmia|Confederação Boêmia|^Boêmia
+CAT | 1621-9999 | Reino da Boêmia|^Boêmia
+CAT | * | Grande Morávia
+CAT | 1918-1959 | Tchecoslováquia
+- | 1990-2026 | Tchecoslováquia|República Tcheca|^Tchéquia$
+CAT | * | ^Eslováquia
+# Polônia: batismo de Mieszko I em 966
+TRA | 849-965 | ^Polônia \(polanos|Pomerélia$
+CAT | 966-9999 | Ducado da Polônia|Reino da Polônia|^Polônia|Coroa da Polônia|República das Duas Nações|Cidade Livre de Cracóvia|Ducado de Varsóvia|^Cracóvia|^Silésia \(Polônia|Pomerélia|Prússia Real|Leste da Polônia|Ducado de Varsóvia
+# Hungria: Estêvão I (rei em 1000, coroado 1000/1001)
+TRA | 895-999 | Grão-Principado da Hungria|Bacia dos Cárpatos \(conquista
+CAT | 1000-9999 | Reino da Hungria|^Hungria|Principado da Alta Hungria|Reino da Hungria Oriental
+- | 1541-1690 | Principado da Transilvânia
+CRI | * | Principado da Transilvânia|^Transilvânia
+
+# ============================================================ PENÍNSULA IBÉRICA
+SUN | * | Emirado de Córdoba|Califado de Córdoba|Taifa|taifas|Califado Almóada|almóada|Império Almorávida|almorávid|Emirado de Granada|Granada \(al-Andalus|Andaluzia \((Califado|Ibn Hud|segundas)|Maiorca \((muçulmana|Banu Ghaniya|Califado)|Minorca \(muçulmana|Lérida \((muçulmana|taifas)|Tortosa \((hudidas|taifas|almorávidas|disputada; almorávidas)|Múrcia \((almóadas|taifas)|Valência \(almóadas|Extremadura \(Califado|Alentejo e Algarve \((taifas|segundas)|Reino de Múrcia \(vassalo
+CAT | * | Reino das Astúrias|Reino de Leão|Reinos de Leão|Reinos de Castela|Coroa de Castela|Coroa de Aragão|Reino de Aragão|Condado de Aragão|Reino de Pamplona|Reino de Navarra|Condado de Barcelona|Condado Portucalense|Portucale|Reino de Portugal|^Portugal|Espanha|Catalunha|Entre-Douro|Maiorca \(cristã|Minorca \(cristã|Reino de Maiorca|Valência \((El Cid|Jimena)|Alentejo e Algarve \((conquista|disputados)|Andaluzia \(conquista|Extremadura \(fim|Maiorca \(conquista|Condado de Rossilhão|Rossilhão|Reino Unido de Portugal|^Andorra$
+
+# ============================================================ FRANÇA, PAÍSES BAIXOS, ILHAS BRITÂNICAS, ITÁLIA
+CAT | * | Reino da França|Ducado da Aquitânia|Ducado da Bretanha|Ducado da Normandia|^Normandia|Guiena|^Paris \(|Pale de Calais|Estado Borgonhês|Condado da Borgonha|Franco-Condado|Provença|Reino da Provença|Condado da Provença|Saboia|Condado de Nice|Flandres valona|Córsega|República Corsa|Reino Anglo-Corso|Ducado da Lorena e Bar
+# França: religião de Estado católica até 1791; Concordata 1801 ("religião da maioria"); laica desde 1905 → maioria católica
+- | 1792-1800 | República Francesa
+CAT | 1801-1945 | República Francesa|Império Francês|^França
+- | 1946-2026 | ^França$
+CAT | 1944-1944 | ^França \(Governo Provisório
+CAT | * | ^França de Vichy|Norte da França|Alsácia-Mosela|Alsácia-Lorena
+# Países Baixos: Revolta; Igreja Reformada pública nas Províncias Unidas; sul católico
+CAT | 849-1580 | Países Baixos|Holanda e Zelândia|União de Utrecht|Províncias Unidas \(revolta
+PROT | 1581-1794 | República das Sete Províncias Unidas|Províncias Unidas \(revolta|Utrecht, Guéldria
+CAT | * | Países Baixos Espanhóis|Países Baixos Austríacos|Estados Belgas|^Bélgica|Sul dos Países Baixos|^Luxemburgo
+- | 1795-1945 | República Batava|Reino da Holanda|Principado Soberano dos Países Baixos|Reino Unido dos Países Baixos|^Países Baixos$|^Países Baixos \(ocupados
+CRI | 1946-1999 | ^Países Baixos$
+CAT | 1946-2026 | ^Bélgica$|^Luxemburgo$
+# Inglaterra: Ato de Supremacia 1534; Maria I restaura Roma (1554); Elizabeth 1559
+TRA | 849-865 | Inglaterra \(reinos anglo-saxões\)
+CAT | 849-1533 | ^Inglaterra|^Reino da Inglaterra|^Gales|^Senhorio da Irlanda|^Ilhas do Canal|^Ilha de Man
+PROT | 1534-1553 | ^Reino da Inglaterra|^Inglaterra|^Ilhas do Canal|^Ilha de Man|^Senhorio da Irlanda
+CAT | 1554-1558 | ^Reino da Inglaterra|^Inglaterra|^Ilhas do Canal|^Ilha de Man
+PROT | 1559-9999 | ^Reino da Inglaterra|^Inglaterra|^Commonwealth da Inglaterra|Reino da Grã-Bretanha|^Reino Unido|Ilhas do Canal|Ilha de Man|^Gibraltar|Guernsey|Jersey
+CAT | 849-1559 | Reino da Escócia|^Escócia
+PROT | 1560-9999 | Reino da Escócia|^Escócia
+# Irlanda: Igreja da Irlanda (anglicana) estabelecida 1537–1871, maioria católica; Estado de fato do rei
+PROT | 1542-1870 | Reino da Irlanda
+CAT | * | ^Irlanda|Estado Livre Irlandês|Confederação de Kilkenny
+CAT | * | Malta \((Ordem|Reino da Sicília|Sicília normanda|bizantina|cerco)|^Malta$|^Malta \((protetorado|britânica)
+- | * | Malta \(muçulmana
+# Itália
+SUN | * | Emirado de Creta|Sul da Itália \(bizantinos e lombardos\) e Sicília muçulmana
+CAT | * | Estados Papais|Reino da Itália|^Itália|Marca da Toscana|Toscana|Florença|Siena|Lucca|Pisa|Gênova|República de Gênova|Lígure|Milão|Senhorio de Milão|Comuna|Ferrara|Módena|Parma|Espoleto|Vêneto|República de Veneza|^Veneza|República de San Marco|Piemonte|Marca de Turim|República Subalpina|Cisalpina|Cispadana|República Italiana|República Romana|Províncias Unidas da Itália|Reino da Sardenha|^Sardenha|Reino de Nápoles|Reinos de Nápoles|Nápoles|Reino da Sicília|^Sicília|Reino das Duas Sicílias|Ducado da Apúlia|Reino da Etrúria|Principado de Lucca|Lombardia|Friul|Trentino|República Social Italiana|Dodecaneso \((Itália|ocupação italiana)|^Vaticano$|^San Marino$|^Mônaco$|^Liechtenstein$|República Ambrosiana|Condado de Saboia|Ducado de Saboia
+ORT | * | Dodecaneso \(ocupação alemã|Creta \((disputada entre Veneza|ocupação)|Chipre \((bizantinos|Isaac|Cavaleiros)|Rodes e Dodecaneso \(Império
+CAT | * | Reino de Chipre|Chipre \(disputado|Reino de Jerusalém|Condado de Edessa|Principado de Antioquia|Condado de Trípoli|Tiro, Sídon|Creta \(disputada; (Cândia|invasão)
+ORT | 1571-1959 | ^Chipre
+# ============================================================ MAGREBE
+SUN | * | Califado Almóada|Sultanato Merínida|Sultanato Wattássida|Sultanato Saadiano|^Marrocos|Marrocos \(|Reino Zayyanida|Argel|^Argélia|Reino Haféssida|Ifríquia \((Aglábidas)|^Ifríquia$|Magrebe central \((Ziridas|Reino Hamádida)|Tripolitânia$|Tripolitânia \(haféssidas|Tunísia|Líbia Italiana|Líbia \(|Marrocos Espanhol|Rio de Oro|Saara Espanhol|Mauritânia|^Argélia$|^Tunísia$|^Marrocos$
+IBA | * | Magrebe central \(Rustâmidas
+- | * | Marrocos \(Idríssidas|Marrocos \(zenatas|Ifríquia \((Reino normando|conquista)|Tripolitânia \(Reino normando|Trípoli \(|Trípoli$
+
+# ============================================================ ÁFRICA SUBSAARIANA
+MIA | * | Abissínia|Império da Etiópia|Etiópia \(ocupada|^Etiópia$
+MIA | 1946-1974 | ^Etiópia
+SUN | * | Sultanato de Darfur|Estado Mahdista|Sudão|Somália|Somalilândia|Sultanato de Zanzibar|Zanzibar|Territorio Francês dos Afars|Território Francês dos Afars|Somalilândia Francesa|Obock|^Djibouti$|^Gâmbia|Senegal|Sudão Francês|^Mali$|^Níger$|Níger \(França|Guiné Francesa|^Guiné$|^Chade$|Chade \(França|Burkina|Alto Volta|^Serra Leoa$|^Comores$|^Mayotte
+- | * | Darfur \(|Cidades suaílis|Zanzibar e Pemba|^Nigéria|Nigéria \(|^Sudão do Sul$|Guiné \(reinos|^Chade
+TRA | * | Reino Zulu|Zululândia|Reino Basoto|Reinos de Madagascar|Madagascar \(reinos|Reino Merina|Império Axanti|Axanti|Estados axantis|Estados akan|Povos akan|Costa do Ouro \((estados|povos)|Angola \((povos|Reino|reinos)|Moçambique \(cidades|Comores \(chefias|Bioko|Transorângia \(griquas
+# Colônias africanas: maioria por religião varia muito no séc. XIX–XX → sem classificação até haver fonte; independentes de hoje pela maioria (Pew)
+CRI | * | Estado Livre de Orange|Transvaal|República de Natália|Colônia do Cabo|Colônia de Natal|Colônia do Rio Orange|Colônia do Transvaal|União Sul-Africana|^África do Sul$|Libéria|^Lesoto$|^Botsuana$|^Namíbia$|^Essuatíni$|^Zâmbia$|^Zimbábue$|^Malawi$|^Uganda$|^Quênia$|^Ruanda$|^Burundi$|^Angola$|^Gana$|^Gabão$|^República do Congo$|^República Democrática do Congo$|^Camarões$|^República Centro-Africana$|^Moçambique$|^Madagascar$|^Tanzânia$|^Guiné Equatorial$|^Cabo Verde$|^São Tomé e Príncipe$|^Seychelles$|^Sudão do Sul$
+CAT | * | Cabo Verde \(Portugal\)|^Cabo Verde \d|São Tomé e Príncipe \(Portugal|^São Tomé e Príncipe$|Fernando Pó|Guiné Espanhola|Seicheles|Seychelles \(britânicas
+HIN | * | ^Maurício
+- | * | África|Congo|Angola|Moçambique|Camarões|Togo|Daomé|Costa do Ouro|Costa do Marfim|Nigéria|Rodésia|Niassalândia|Basutolândia|Bechuanalândia|Suazilândia|Sudoeste Africano|Tanganica|Uganda|Quênia|Ruanda|Burundi|Gabão|Ubangui|Eritreia|Madagascar|Guiné Portuguesa|Costa do Níger|Rios do Petróleo|Senegâmbia|Serra Leoa|Territórios da Companhia|Soberania do Rio Orange|Transorângia|Maryland|Commonwealth da Libéria|Federação da Rodésia|Associação Internacional|Estado Livre do Congo|Zaire|Reunião|Ilha Bourbon|Ilha Bonaparte|Ilhas Comores|Possessões italianas|Somália|Estados do Grão|^Benin|^Malawi|^Zâmbia|^Zimbábue|^Gana|^Lesoto|^Botsuana|^Namíbia|^Essuatíni
+
+# ============================================================ AMÉRICAS
+TRA | * | povos indígenas|Império Inca|Império Asteca|estados maias|cidades-estado nahuas|hegemonia tepaneca|Andes|Iucatã \(estados|taínos|caribes|cacicados|misquitos|Costa dos Mosquitos \(misquitos|beotucos|micmacs|Chile \((mapuches|Inca)|Colômbia \(muíscas|Quito \(resistência|Reino Mosquito|Ilhas Havaianas|Reino do Havaí|Taiti e ilhas|Reino do Taiti|Nova Zelândia \(maoris|Tonga$|Tonga \(guerra|Samoa$|Niue$|Wallis e Futuna$|Reserva Indígena|Groenlândia \(inuítes; colônias nórdicas da Noruega|Rapa Nui
+- | * | Revolta dos Pueblos|Groenlândia \(inuítes; colônias|Iucatã \(conquista|Costa Rica \(povos|Chile \(povos|Colômbia \(povos indígenas; Santa Marta|Trinidad \(povos indígenas; reivindicada|Dominica \(neutra; caribes|Tobago \(caribes; reivindicada|São Vicente \(caribes e colonos|Granada \(caribes\)
+# América espanhola e portuguesa: catolicismo oficial; repúblicas: católica oficial ou maioria católica
+CAT | * | \(Espanha|Espanha\)|espanhol|Vice-Reino|Capitania-Geral|Governação|Província da Venezuela|Províncias da Venezuela|Novo Reino de Granada|Nova Espanha|Castela do Ouro|La Española|Santo Domingo|São Domingos|Flórida \(Espanha|Luisiana \(Espanha|Real Audiência|Junta Suprema|Nova Granada|Grã-Colômbia|Confederação Granadina|Estados Unidos da Colômbia|^Colômbia|República da Colômbia|^Venezuela|Primeira República da Venezuela|Segunda República da Venezuela|^Equador|^Peru|Confederação Peru-Boliviana|^Bolívia|^Chile|Alto Peru|^Argentina|Confederação Argentina|Províncias Unidas do Rio da Prata|Estado de Buenos Aires|Liga Federal|Banda Oriental|^Uruguai|Estado Oriental do Uruguai|^Paraguai|^México|Império Mexicano|Segundo Império Mexicano|República de Yucatán|Yucatán|^Guatemala|^Honduras$|^Honduras \d|^El Salvador|^Nicarágua|^Costa Rica|^Panamá$|^Panamá \d|República Federal da América Central|América Central \(independente|^Cuba|^Porto Rico|^República Dominicana|Haiti Espanhol|^Haiti|República do Haiti|Império do Haiti|Reino do Haiti|Estado do Haiti|Saint-Domingue|Lima \(ocupada|Tacna|Tarapacá|Litoral boliviano|Alta Califórnia|Texas \(Revolução|^Filipinas \(Espanha|Guam \(Espanha|Carolinas e Marianas
+CAT | * | Brasil|Capitanias do Brasil|Estado do Brasil|Estado do Maranhão|Estado do Grão-Pará|Estados do Grão-Pará|Terra de Santa Cruz|Rio Grande do Sul|Pernambuco|Bahia \(ocupação|França Equinocial|Império do Brasil|Reino do Brasil
+CRI | * | Brasil Holandês
+# Uruguai: laico desde 1918; maioria católica até ... (Pew 2010: cristãos 57%) → até 1999, depois sem classificação
+# Colônias francesas nas Américas: católicas (Code Noir); britânicas e holandesas: protestantes (igrejas estabelecidas)
+CAT | * | Nova França|Acádia|Luisiana|Ilha do Cabo Bretão|Île-Royale|Ilha de São João \(França|Província de Quebec|Saint-Pierre|Guadalupe|Martinica|Martinique|Guiana Francesa|São Bartolomeu \(França|Santa Lúcia|Dominica \((França|neutra; colonos)|Granada \((França|ocupação francesa)|Tortuga|São Cristóvão \(dividida|^Guadalupe$|^Martinica$|^Guiana Francesa$|^São Bartolomeu$|^Saint-Pierre e Miquelon$|^Dominica$|^Santa Lúcia$|^Granada$|^São Martinho$
+PROT | * | Colônias inglesas|Colônias britânicas|Treze Colônias|^Estados Unidos|Estados Confederados|República do Texas|República de Vermont|Região do Noroeste|Oregon|País do Oregon|Novo México \(ocupação|Flórida Oriental|Nova Escócia|Nova Brunswick|Ilha do Príncipe Eduardo|Terra Nova|Domínio da Terra Nova|Terra de Rupert|Alto e Baixo Canadá|Província do Canadá|^Canadá|Colônia da Colúmbia|Colônias da Colúmbia|Ilha de Vancouver|Nova Caledônia e Colúmbia|Nova Caledônia \(postos|América Russa|Índias Ocidentais|Bahamas|Bermudas|Jamaica|Barbados|Antígua|Anguila|Montserrat|São Cristóvão|Névis|Ilhas Cayman|Ilhas Turks|Ilhas Virgens|Tortola|Trinidad|Tobago|São Vicente|Dominica \((britânica|ocupação britânica)|Santa Lúcia \((britânica|ocupação britânica)|Granada \((britânica|ocupação britânica)|Honduras Britânica|Belize|Assentamento de Belize|Costa dos Mosquitos \(protetorado|Guiana Britânica|^Guiana$|Demerara|Essequibo|Suriname|Guiana Holandesa|Curaçao|Aruba|Países Baixos Caribenhos|Sint Maarten|Nova Holanda|Ilhas Malvinas|Santa Helena|Havaí \(|República do Havaí|Samoa Americana|Guam|Groenlândia \(inuítes; reivindicada
+# Canadá e EUA hoje: maioria cristã sem ramo majoritário
+CRI | 1946-2026 | ^Canadá$|^Estados Unidos$
+CRI | 1900-1945 | ^Estados Unidos
+
+# ============================================================ OCEANIA
+PROT | * | Nova Gales do Sul|Vitória \(britânica|Queensland|Austrália Meridional|Austrália Ocidental|Tasmânia|Terra de Van Diemen|Colônia do Rio Swan|Domínio da Nova Zelândia|^Nova Zelândia$|^Nova Zelândia \(parte|^Austrália$|Reino de Tonga|Tonga \(protetorado|^Tonga$|Reino de Fiji|Samoa \(ocupação|Samoa Alemã|Samoa Ocidental|^Samoa$|Ilhas Cook|Ilhas Gilbert|Tuvalu|^Kiribati$|^Nauru|Nauru \(tutela|Ilhas Salomão|Ilhas Marshall|^Ilhas Marshall$|Papua|^Vanuatu$|Novas Hébridas|^Fiji|Fiji \(britânica
+CRI | 1946-2016 | ^Austrália$
+- | 2017-2026 | ^Austrália$
+CRI | 1946-2006 | ^Nova Zelândia$
+- | 2007-2026 | ^Nova Zelândia$
+CAT | * | Nova Caledônia|Polinésia Francesa|Estabelecimentos Franceses da Oceania|Wallis e Futuna|Marianas|Micronésia|Palau|Território Fiduciário|Mandato do Pacífico Sul|Saipan|^Guam$|^Ilhas Marianas do Norte$|^Kiribati
+

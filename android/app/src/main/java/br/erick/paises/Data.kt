@@ -164,6 +164,22 @@ class GeoData(ctx: Context) {
     /** every text that a key of leaders.json takes (all the forms of state, all the systems of government...) */
     fun valuesOf(key: String): Set<String> = yearTexts[key]?.values?.flatMap { l -> l.map { it.third } }?.toSortedSet() ?: emptySet()
 
+    /** religion.json: per unit name, [year0, year1, religion] on 31 Dec: the religion of the state (official, or of the ruler, or of most
+     *  of the people where the state has none) and, in colonies and provinces, of most of the people; years not checked are left out */
+    private val religion: Map<String, List<Triple<Int, Int, String>>> by lazy {
+        try {
+            val o = org.json.JSONObject(appCtx.assets.open("religion.json").bufferedReader().readText())
+            val m = HashMap<String, List<Triple<Int, Int, String>>>()
+            for (k in o.keys()) {
+                val a = o.getJSONArray(k)
+                m[k] = List(a.length()) { i -> a.getJSONArray(i).let { Triple(it.getInt(0), it.getInt(1), it.getString(2)) } }
+            }
+            m
+        } catch (_: Exception) { emptyMap() }
+    }
+    fun religionOf(name: String, y: Int): String? = religion[name]?.firstOrNull { y >= it.first && y <= it.second }?.third
+    fun religionValues(): Set<String> = religion.values.flatMap { l -> l.map { it.third } }.toSortedSet()
+
     /** Search list of the History tab: every territory the map ever names, with the years it appears. */
     class Territory(val name: String, val flag: String, val years: List<IntRange>) {
         val norm = normSearch(name)

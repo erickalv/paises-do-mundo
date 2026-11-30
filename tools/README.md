@@ -19,6 +19,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 5. `node gen-hist-flags.mjs`: bandeiras históricas.
 6. `node build-android-assets.mjs`: grava `globe.bin`, `entities.json`, `pieces.json`, `history.json`, `hist/` e `flags/`.
 7. `python3 gen-hist-leaders.py ARCHIGOS.tsv REIGN_leader_list.csv codelist.csv`: grava `leaders.json` (líderes, cargos, tipo de território e sistema de governo).
+8. `python3 religion/gen-religion.py [--report]`: grava `religion.json` (religião de cada território de 849 em diante, pelas regras e fontes de `religion/rules.txt`).
 
 ## Arquivos
 
@@ -29,6 +30,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 | `hist-names.mjs` | Traduções, bandeiras e "pertence a" das unidades históricas. |
 | `hist-isles.mjs`, `hist-overrides.json` | Ilhas e correções que os mapas antigos deixam sem dono. |
 | `tri.mjs` | Triangulação de polígonos sobre a esfera. |
+| `religion/` | Religião da História: `rules.txt` (regras por nome e anos, com as fontes) e `gen-religion.py`. |
 | `leaders/` | Dados de líderes: `recent.json` (2021–2026), `heads/` (chefes de Estado), `old/` (antes de 1875), `kinds.py` (tipo de território, regime e cargo). |
 
 As partes de países divididos precisam manter os mesmos pontos de fronteira dos vizinhos, senão a linha some (`restorePoints` em `build-data.mjs` e `split_regions.py`).

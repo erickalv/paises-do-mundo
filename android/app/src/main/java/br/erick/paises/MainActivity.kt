@@ -79,6 +79,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -101,7 +102,6 @@ private val Cta = Color(0xFFE8DFC6)
 private val Ok = Color(0xFF7FCB8A)
 private val Warn = Color(0xFFE6B35C)
 private val Err = Color(0xFFE5736B)
-private val HiC = Color(0xFF5FA8A0)   // territories in the chosen filter (same as HI in AppModel)
 private val LoC = Color(0xFF9C988E)
 
 class MainActivity : ComponentActivity() {
@@ -168,7 +168,7 @@ fun App(model: AppModel, host: GlobeHost) {
     // the label of a country just found disappears after a moment
     LaunchedEffect(model.toast?.id) { if (model.toast != null) { delay(2700); host.redraw() } }
 
-    LaunchedEffect(model.filter) { model.styleVersion++ }
+    LaunchedEffect(model.filters) { model.styleVersion++ }
     BackHandler(enabled = model.mode != Mode.START || model.dialog != null) {
         when {
             model.dialog != null -> model.dialog = null
@@ -200,12 +200,13 @@ fun App(model: AppModel, host: GlobeHost) {
                     }
                     Spacer(Modifier.weight(1f))
                     if (model.mode == Mode.HISTORY) {
-                        // magnifier: side panel with every territory of history and the filter by category
+                        // palette: side panel to colour the territories by category (the search of every territory is its second tab)
+                        val any = model.filters.isNotEmpty()
                         Box(
-                            Modifier.size(44.dp).clip(CircleShape).border(1.dp, if (model.filter != null) HiC else Color(0x66C9D1E0), CircleShape)
+                            Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, if (any) Gold else Color(0xFF232B3D), CircleShape)
                                 .clickable { model.sideOpen = true },
                             contentAlignment = Alignment.Center,
-                        ) { Ico(21.dp, Color(0xFFE9ECF2)) { s -> search(s) } }
+                        ) { Ico(22.dp, if (any) Gold else Color(0xFFC9D1E0)) { s -> palette(s) } }
                         Spacer(Modifier.width(8.dp))
                         // layers: look of the globe and what is drawn on it
                         Box(
@@ -226,7 +227,7 @@ fun App(model: AppModel, host: GlobeHost) {
             Box(Modifier.align(Alignment.BottomCenter).onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                 if (model.mode == Mode.START) StartSheet(model) else HistoryPanel(model)
             }
-            if (model.mode == Mode.HISTORY) model.filter?.let { f -> FilterChip(model, f, with(LocalDensity.current) { topY.toDp() }) }
+            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty()) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.layersOpen) LayersPanel(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.sideOpen) SidePanel(model, host)
         } else {
@@ -269,8 +270,8 @@ private fun LayersPanel(model: AppModel, top: Dp) {
                     ) { Text(m.label, color = if (on) TextC else Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1) }
                 }
             }
-            if (model.filter != null && model.colorMode != ColorMode.NEUTRAL)
-                Text("O filtro ativo tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
+            if (model.filters.isNotEmpty() && model.colorMode != ColorMode.NEUTRAL)
+                Text("A classificação ativa tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
             Spacer(Modifier.height(4.dp))
             ToggleRow("Fronteiras aproximadas tracejadas", model.approx) { model.toggleApprox() }
             Text("Camadas", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp, modifier = Modifier.padding(top = 8.dp))
@@ -298,26 +299,32 @@ private fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
 }
 
 // ---------------------------------------------------------------- History: search and filter
-/** the active filter, under the header: colour key, name, how many territories this year, and a button to clear it */
+/** the chosen categories, under the header: colour, name, how many territories this year, and a button to take each one off */
 @Composable
-private fun FilterChip(model: AppModel, f: Category, top: Dp) {
+private fun FilterKey(model: AppModel, top: Dp) {
     Box(Modifier.fillMaxWidth().padding(top = top + 8.dp), contentAlignment = Alignment.TopCenter) {
-        Row(
-            Modifier.padding(horizontal = 20.dp).clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, HiC, RoundedCornerShape(18.dp))
+        Column(
+            Modifier.padding(horizontal = 20.dp).clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(18.dp))
                 .padding(start = 12.dp, end = 4.dp, top = 4.dp, bottom = 4.dp),
-            verticalAlignment = Alignment.CenterVertically,
         ) {
-            Box(Modifier.size(12.dp).clip(CircleShape).background(HiC))
-            Spacer(Modifier.width(8.dp))
-            Column(Modifier.widthIn(max = 240.dp)) {
-                Text(f.label, color = TextC, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
-                val n = model.filterCount()
-                Text("${f.group} · ${if (n == 0) "nenhum" else n} em ${model.year}", color = Muted, fontSize = 12.sp, maxLines = 1)
+            for (f in model.filters) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Box(Modifier.size(12.dp).clip(CircleShape).background(Color(model.colorOf(f))))
+                    Spacer(Modifier.width(8.dp))
+                    Column(Modifier.widthIn(max = 230.dp)) {
+                        Text(f.label, color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                        val n = model.filterCount(f)
+                        Text("${f.group} · ${if (n == 0) "nenhum" else n} em ${model.year}", color = Muted, fontSize = 11.sp, maxLines = 1)
+                    }
+                    Spacer(Modifier.width(4.dp))
+                    Box(Modifier.size(30.dp).clip(CircleShape).clickable { model.toggleFilter(f) }, contentAlignment = Alignment.Center) {
+                        Ico(14.dp, Color(0xFFC9D1E0)) { s -> close(s) }
+                    }
+                }
             }
-            Spacer(Modifier.width(4.dp))
-            Box(Modifier.size(32.dp).clip(CircleShape).clickable { model.filter = null }, contentAlignment = Alignment.Center) {
-                Ico(16.dp, Color(0xFFC9D1E0)) { s -> close(s) }
-            }
+            if (model.filters.size > 1)
+                Text("Limpar tudo", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
+                    modifier = Modifier.clip(RoundedCornerShape(8.dp)).clickable { model.clearFilters() }.padding(horizontal = 4.dp, vertical = 6.dp))
         }
     }
 }
@@ -344,10 +351,10 @@ private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
     return if (t.years.size > 3) "$l…" else l
 }
 
-/** side panel of the History tab: search every territory that ever appears on the map, or filter by category */
+/** side panel of the History tab: colour the territories by category (several at once), or search every territory that ever appears on the map */
 @Composable
 private fun SidePanel(model: AppModel, host: GlobeHost) {
-    var tab by remember { mutableStateOf(if (model.filter != null) 1 else 0) }
+    var tab by remember { mutableStateOf(1) }
     var q by remember { mutableStateOf("") }
     val open = remember { mutableStateMapOf<String, Boolean>() }
     Box(
@@ -360,7 +367,7 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                 .statusBarsPadding().navigationBarsPadding().imePadding().padding(start = 16.dp, end = 12.dp, top = 16.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text("Territórios", color = TextC, fontSize = 21.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                Text(if (tab == 1) "Classificar" else "Buscar território", color = TextC, fontSize = 21.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                 Box(Modifier.size(40.dp).clip(CircleShape).clickable { model.sideOpen = false }, contentAlignment = Alignment.Center) {
                     Ico(18.dp, Color(0xFFC9D1E0)) { s -> close(s) }
                 }
@@ -370,8 +377,8 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                 Modifier.clip(RoundedCornerShape(22.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(22.dp)).padding(4.dp),
                 horizontalArrangement = Arrangement.spacedBy(4.dp),
             ) {
+                TabButton("Classificar", tab == 1) { tab = 1 }
                 TabButton("Buscar", tab == 0) { tab = 0 }
-                TabButton("Filtrar", tab == 1) { tab = 1 }
             }
             Spacer(Modifier.height(12.dp))
             if (tab == 0) {
@@ -420,12 +427,13 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                 }
             } else {
                 val groups = remember { categoryGroups(model.data) }
-                Text("Toque numa categoria para destacar no mapa os territórios que fazem parte dela. O destaque continua ao mudar o ano.",
+                Text("Toque nas categorias para colorir no mapa os territórios de cada uma (até ${CAT_COLORS.size} ao mesmo tempo, cada uma com sua cor). " +
+                    "Um território em mais de uma fica com a cor da primeira escolhida. As cores continuam ao mudar o ano.",
                     color = Muted, fontSize = 12.sp, modifier = Modifier.padding(start = 4.dp, end = 4.dp, bottom = 8.dp))
                 LazyColumn(Modifier.fillMaxWidth().weight(1f)) {
                     for ((g, cats) in groups) {
                         item(key = "g:$g") {
-                            val isOpen = open[g] ?: (g == groups.first().first || cats.any { it.label == model.filter?.label && it.group == model.filter?.group })
+                            val isOpen = open[g] ?: (g == groups.first().first || cats.any { model.isOn(it) })
                             Row(
                                 Modifier.fillMaxWidth().padding(top = 6.dp).clip(RoundedCornerShape(12.dp)).background(Surface)
                                     .clickable { open[g] = !isOpen }.padding(horizontal = 12.dp, vertical = 12.dp),
@@ -437,17 +445,17 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                                 Ico(16.dp, Muted) { s -> chevron(s, !isOpen) }
                             }
                         }
-                        val isOpen = open[g] ?: (g == groups.first().first || cats.any { it.label == model.filter?.label && it.group == model.filter?.group })
+                        val isOpen = open[g] ?: (g == groups.first().first || cats.any { model.isOn(it) })
                         if (isOpen) items(cats, key = { "c:$g:${it.label}" }) { c ->
-                            val on = model.filter?.let { it.group == c.group && it.label == c.label } == true
+                            val on = model.isOn(c)
+                            val full = !on && model.filters.size >= CAT_COLORS.size
+                            val col = if (on) Color(model.colorOf(c)) else LoC
                             Row(
-                                Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable {
-                                    model.filter = if (on) null else c
-                                    if (!on) model.sideOpen = false
-                                }.padding(start = 14.dp, end = 8.dp, top = 10.dp, bottom = 10.dp),
+                                Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(enabled = !full) { model.toggleFilter(c) }
+                                    .padding(start = 14.dp, end = 8.dp, top = 10.dp, bottom = 10.dp),
                                 verticalAlignment = Alignment.CenterVertically,
                             ) {
-                                Box(Modifier.size(14.dp).clip(CircleShape).background(if (on) HiC else Color.Transparent).border(1.5.dp, if (on) HiC else LoC, CircleShape))
+                                Box(Modifier.size(14.dp).clip(CircleShape).background(if (on) col else Color.Transparent).border(1.5.dp, col.copy(alpha = if (full) .4f else 1f), CircleShape))
                                 Spacer(Modifier.width(10.dp))
                                 Text(c.label, color = if (on) TextC else Color(0xFFC9D1E0), fontSize = 14.sp, modifier = Modifier.weight(1f))
                             }
@@ -785,6 +793,20 @@ private fun layers(s: Float) = pathOf(s) {
     m(12f, 3.5f, it); l(21f, 8.5f, it); l(12f, 13.5f, it); l(3f, 8.5f, it); close()
     m(3f, 12.5f, it); l(12f, 17.5f, it); l(21f, 12.5f, it)
     m(3f, 16.5f, it); l(12f, 21.5f, it); l(21f, 16.5f, it)
+}
+/** painter's palette: the classification (colour the territories by category) */
+private fun palette(s: Float) = pathOf(s) {
+    m(12f, 3f, it)
+    cubicTo(6.5f * it, 3f * it, 3f * it, 7f * it, 3f * it, 12f * it)
+    cubicTo(3f * it, 17f * it, 7f * it, 21f * it, 12f * it, 21f * it)
+    cubicTo(13.4f * it, 21f * it, 14f * it, 20.2f * it, 14f * it, 19.2f * it)
+    cubicTo(14f * it, 17.8f * it, 12.8f * it, 17.3f * it, 12.8f * it, 16f * it)
+    cubicTo(12.8f * it, 14.9f * it, 13.7f * it, 14.2f * it, 14.8f * it, 14.2f * it)
+    l(17f, 14.2f, it)
+    cubicTo(19.3f * it, 14.2f * it, 21f * it, 12.6f * it, 21f * it, 10.5f * it)
+    cubicTo(21f * it, 6.3f * it, 17f * it, 3f * it, 12f * it, 3f * it)
+    close()
+    circle(7.6f, 11.2f, 1.1f, it); circle(10f, 7.2f, 1.1f, it); circle(14.6f, 7.2f, 1.1f, it); circle(17.4f, 10.4f, 1.1f, it)
 }
 private fun search(s: Float) = pathOf(s) { circle(10.5f, 10.5f, 6.5f, it); m(15.5f, 15.5f, it); l(21f, 21f, it) }
 private fun timer(s: Float) = pathOf(s) { circle(12f, 13.5f, 7.5f, it); m(12f, 13.5f, it); l(12f, 9f, it); m(9.5f, 2.5f, it); l(14.5f, 2.5f, it) }
