@@ -112,8 +112,9 @@ class LabelItem(
     val info: List<Pair<String, String>>? = null,   // History: rows shown when the label's arrow is opened
 )
 
-/** A city of the History layer: shown from the year it was founded. */
-class City(val name: String, val year: Int, val lon: Double, val lat: Double)
+/** A city of the History layer: shown from the year it was founded until [end] (destroyed or abandoned);
+ *  [yearText] replaces the plain year when the date is approximate or traditional ("c. 1100"). */
+class City(val name: String, val year: Int, val lon: Double, val lat: Double, val end: Int = Int.MAX_VALUE, val yearText: String? = null)
 
 interface GlobeListener {
     fun labels(): List<LabelItem>
@@ -401,7 +402,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
             if (x < 0 || x > width || y < 0 || y > height) continue
-            val yr = if (c.year < 0) "${-c.year} a.C." else "${c.year}"
+            val yr = c.yearText ?: if (c.year < 0) "${-c.year} a.C." else "${c.year}"
             val w = 4 * d + cityText.measureText(c.name) + 4 * d + cityYear.measureText(yr)
             val box = floatArrayOf(x - 4 * d, y - 8 * d, x + 6 * d + w, y + 8 * d)
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue

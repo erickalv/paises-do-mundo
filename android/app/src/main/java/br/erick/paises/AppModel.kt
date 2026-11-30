@@ -177,7 +177,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History tab: layer of cities, each shown from the year it was founded (assets/cities.json, years checked on Wikipedia) */
     var showCities by mutableStateOf(prefs.getBoolean("cities", false))
     fun toggleCities() { showCities = !showCities; prefs.edit().putBoolean("cities", showCities).apply() }
-    fun cities(): List<City> = if (mode == Mode.HISTORY && showCities) allCities.filter { it.year <= year } else emptyList()
+    fun cities(): List<City> = if (mode == Mode.HISTORY && showCities) allCities.filter { it.year <= year && year <= it.end } else emptyList()
     /** History tab: the small panel with the look of the globe and the layers */
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */

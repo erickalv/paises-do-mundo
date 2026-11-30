@@ -114,7 +114,7 @@ class MainActivity : ComponentActivity() {
         val data = GeoData(this)
         val cities = try {
             val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
-            List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat")) } }
+            List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"), it.optInt("y1", Int.MAX_VALUE), it.optString("t").ifEmpty { null }) } }
         } catch (_: Exception) { emptyList() }
         model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE), cities)
         model.restore()
