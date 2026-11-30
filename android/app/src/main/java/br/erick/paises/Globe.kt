@@ -112,8 +112,12 @@ class LabelItem(
     val info: List<Pair<String, String>>? = null,   // History: rows shown when the label's arrow is opened
 )
 
+/** A city of the History layer: shown from the year it was founded. */
+class City(val name: String, val year: Int, val lon: Double, val lat: Double)
+
 interface GlobeListener {
     fun labels(): List<LabelItem>
+    fun cities(): List<City> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
@@ -382,6 +386,34 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val sep = Paint().apply { color = Color.parseColor("#2C313C") }
     private val chevron = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#AEB4C2") }
     private val chevPath = Path()
+    private val cityText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F2EEE4"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
+    private val cityHalo = Paint(cityText).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
+    private val cityYear = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#C9C2B0"); textSize = 10f * d }
+    private val cityYearHalo = Paint(cityYear).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
+    private val cityDot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F4F2") }
+    private val cityRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#15181F") }
+
+    /** cities of the History layer: a dot, the name and the year of founding, skipped where a label already is */
+    private fun drawCities(canvas: Canvas, cities: List<City>, placed: ArrayList<FloatArray>) {
+        val cam = host.cam
+        for (c in cities) {
+            cam.project(c.lon, c.lat, tmp)
+            if (tmp[2] <= 0.05) continue
+            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
+            if (x < 0 || x > width || y < 0 || y > height) continue
+            val yr = if (c.year < 0) "${-c.year} a.C." else "${c.year}"
+            val w = 4 * d + cityText.measureText(c.name) + 4 * d + cityYear.measureText(yr)
+            val box = floatArrayOf(x - 4 * d, y - 8 * d, x + 6 * d + w, y + 8 * d)
+            if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            placed += box
+            canvas.drawCircle(x, y, 3.6f * d, cityRing)
+            canvas.drawCircle(x, y, 2.4f * d, cityDot)
+            val tx = x + 6 * d; val ty = y - (cityText.descent() + cityText.ascent()) / 2
+            canvas.drawText(c.name, tx, ty, cityHalo); canvas.drawText(c.name, tx, ty, cityText)
+            val yx = tx + cityText.measureText(c.name) + 4 * d
+            canvas.drawText(yr, yx, ty, cityYearHalo); canvas.drawText(yr, yx, ty, cityYear)
+        }
+    }
 
     private fun wrap(t: String, p: Paint, maxW: Float): List<String> {
         val out = ArrayList<String>()
@@ -410,7 +442,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val cam = host.cam
         infoHits.clear(); panelHits.clear()
         val items = l.labels()
-        if (items.isEmpty()) return
+        val cities = l.cities()
+        if (items.isEmpty() && cities.isEmpty()) return
         val mode = l.labelMode()
         if (mode != 2) openKey = null
         val R = cam.r
@@ -501,5 +534,6 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
+        drawCities(canvas, cities, placed)
     }
 }

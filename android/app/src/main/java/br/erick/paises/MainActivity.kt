@@ -112,12 +112,17 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         val data = GeoData(this)
-        model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE))
+        val cities = try {
+            val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
+            List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat")) } }
+        } catch (_: Exception) { emptyList() }
+        model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE), cities)
         model.restore()
         host = GlobeHost(this, data)
         val handler = Handler(Looper.getMainLooper())
         host.listener = object : GlobeListener {
             override fun labels() = model.labels()
+            override fun cities() = model.cities()
             override fun labelMode() = model.labelMode()
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
@@ -149,7 +154,7 @@ fun App(model: AppModel, host: GlobeHost) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.applyStyle(model.style(host.renderer.dotEntities))
@@ -263,6 +268,8 @@ private fun LayersPanel(model: AppModel, top: Dp) {
                 Text("O filtro ativo tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
             Spacer(Modifier.height(4.dp))
             ToggleRow("Fronteiras aproximadas tracejadas", model.approx) { model.toggleApprox() }
+            Text("Camadas", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp, modifier = Modifier.padding(top = 8.dp))
+            ToggleRow("Cidades e ano de fundação", model.showCities) { model.toggleCities() }
             Spacer(Modifier.height(6.dp))
             Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
             Spacer(Modifier.height(10.dp))

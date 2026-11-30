@@ -152,7 +152,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     ).filter { it.second.isNotEmpty() }
 }
 
-class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
+class AppModel(val data: GeoData, private val prefs: SharedPreferences, private val allCities: List<City> = emptyList()) {
     var mode by mutableStateOf(Mode.START)
     var selected by mutableStateOf(REGIONS.map { it.first }.toSet())
     val found = mutableStateListOf<String>()
@@ -174,6 +174,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences) {
     /** true when the map of the year has approximate borders in the source: historical-basemaps marks every border of
      *  its maps before 1900 (used here up to 1899) with BORDERPRECISION 1 and every border from 1900 on with 3 */
     fun approxYear(y: Int = year): Boolean { val i = data.yearInfo(y); return i.snap >= 0 && data.snapYears[i.snap] < 1900 }
+    /** History tab: layer of cities, each shown from the year it was founded (assets/cities.json, years checked on Wikipedia) */
+    var showCities by mutableStateOf(prefs.getBoolean("cities", false))
+    fun toggleCities() { showCities = !showCities; prefs.edit().putBoolean("cities", showCities).apply() }
+    fun cities(): List<City> = if (mode == Mode.HISTORY && showCities) allCities.filter { it.year <= year } else emptyList()
     /** History tab: the small panel with the look of the globe and the layers */
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */
