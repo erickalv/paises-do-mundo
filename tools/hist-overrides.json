@@ -7352,6 +7352,111 @@
      "GBR/East Wales"
     ]
    }
+  },
+  {
+   "key": "UA Sumy",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UA-59"
+    ]
+   }
+  },
+  {
+   "key": "UA Kharkiv",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UA-63"
+    ]
+   }
+  },
+  {
+   "key": "UA Donbas",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UA-14",
+     "UA-09"
+    ]
+   }
+  },
+  {
+   "key": "UA Zaporozhia",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UA-12",
+     "UA-23"
+    ]
+   }
+  },
+  {
+   "key": "UA Kirovohrad",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UA-35"
+    ]
+   }
+  },
+  {
+   "key": "UA Kherson",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UA-65",
+     "UA-48"
+    ]
+   }
+  },
+  {
+   "key": "PK Balochistan",
+   "take": {
+    "from": "British Raj",
+    "iso": [
+     "PK-BA"
+    ]
+   }
+  },
+  {
+   "key": "IN Ladakh",
+   "take": {
+    "from": "Kashmir",
+    "iso": [
+     "IN-LA"
+    ]
+   }
+  },
+  {
+   "key": "IN Uttarakhand",
+   "take": {
+    "from": "British Raj",
+    "iso": [
+     "IN-UT"
+    ]
+   }
+  },
+  {
+   "key": "CN Alxa",
+   "cut": {
+    "bbox": [
+     97.0,
+     37.4,
+     107.0,
+     42.8
+    ],
+    "adm0": [
+     "CHN"
+    ],
+    "iso_not": [
+     "CN-GS",
+     "CN-NX",
+     "CN-QH",
+     "CN-XJ",
+     "CN-SN"
+    ]
+   }
   }
  ],
  "1945": [

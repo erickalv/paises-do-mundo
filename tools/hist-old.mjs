@@ -12,6 +12,7 @@ const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ 
 const yearly = (y0, y1, name, key, members) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, m: [name, flagFor(key, "", y0 + i), members] }));
 import { triangulate, polysOf } from "./tri.mjs";
 import { ISLES } from "./hist-isles.mjs";
+import { FIX1900 } from "./hist-fixes.mjs";
 
 // units the old maps lack, made of today's provinces (same list and order as hist_overlay.py)
 const OVR = JSON.parse(fs.readFileSync(new URL("./hist-overrides.json", import.meta.url), "utf8"));
@@ -1109,7 +1110,7 @@ export const EVENTS = {
     { y: 1658, /*fixo*/ m: [null, null, ["Sweden–Norway", "Scania", "Halland"]] }, // Tratado de Roskilde (8/mar/1658)
     { y: 1660, /*fixo*/ m: [null, null, ["Norway", "Trondelag"]] }, // Trøndelag devolvido à Noruega pelo Tratado de Copenhague (1660)
     { y: 1654, /*fixo*/ m: [null, null, ["Russian Empire", "Smolensk"]] }, // Smolensk tomada pelos russos em set–out/1654; cedida em Andrusovo (1667)
-    { y: 1667, /*fixo*/ m: [null, null, ["Russian Empire", "Chernihiv", "Hetmanate L"]] }, // Andrusovo (30/jan/1667): margem esquerda e Kiev à Rússia
+    { y: 1765, /*fixo*/ m: [null, null, ["Russian Empire", "Chernihiv", "Hetmanate L"]] }, // Andrusovo (1667) deu a margem esquerda e Kiev ao czar; o hetmanato autônomo durou até 1764 (hist-fixes.mjs)
     { y: 1667, /*fixo*/ m: [null, null, ["Right-bank Ukraine", "Hetmanate R"]] }, // margem direita com a República das Duas Nações
     { y: 1654, /*fixo*/ m: [null, null, ["Kingdom of Brazil", "Dutch Brazil", "Bahia"]] }, // Recife capitula em 26/jan/1654
     { y: 1718, /*fixo*/ m: [null, null, ["Austria Hungary", "Banat"]] }, // Banato de Temesvár: conquistado em out/1716, reconhecido em Passarowitz (21/jul/1718)
@@ -98747,7 +98748,7 @@ export const EVENTS = {
     ...perYear(1561, 1568, { o: { "Courland": "Grão-Ducado da Lituânia" } }), /*fixo*/ // Pacto de Vilnius, 1561
     ...perYear(800, 1567, { r: { "IN Rajputana": "Reinos rajputes (Mewar, Marwar, Amber e outros)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/
     ...perYear(1568, 1614, { r: { "IN Rajputana": "Reinos rajputes (disputados; Mewar resiste aos mogóis)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/ // Chittorgarh tomada em 1567–1568; Amar Singh I rendeu-se em 1615
-    { y: 1615, /*fixo*/ m: [null, null, ["British Raj", "IN Rajputana"]] },
+    { y: 1615, y1: 1751, /*fixo*/ m: [null, null, ["British Raj", "IN Rajputana"]] }, // 1752–1817 tributários dos maratas (hist-fixes.mjs)
     ...perYear(800, 1564, { m: ["Império de Vijayanagara", "blank", ["Carnatic", "Mysore"]], o: { "Carnatic": null } }), /*fixo*/ // batalha de Talikota, 1565
     ...perYear(800, 1564, { r: { "Philippines": "Filipinas (reinos e sultanatos locais)" }, f: { "Philippines": "blank" }, o: { "Philippines": null } }), /*fixo*/ // Legazpi em Cebu em 1565; Manila em 1571
     ...perYear(1564, 1564, { r: { "Florida": "Flórida (Forte Caroline, colônia francesa)" }, f: { "Florida": "blank" }, o: { "Florida": null } }), /*fixo*/ // Fort Caroline destruído por Menéndez em set/1565; Santo Agostinho fundada em 1565
@@ -101155,6 +101156,8 @@ export const EVENTS = {
     { y: 1945, m: ["Nigéria", "x:gb", ["Nigeria", "Benin"]] }, // o Reino do Benim foi anexado em 1897
   ],
 };
+
+EVENTS[1900].push(...FIX1900); // correções da comparação com outras fontes (hist-fixes.mjs)
 
 const R2D = 180 / Math.PI;
 const toXYZ = ([lon, lat]) => {

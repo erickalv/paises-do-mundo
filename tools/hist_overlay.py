@@ -29,6 +29,7 @@ adm = json.load(open("dl/admin1.geojson"))
 OVR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hist-overrides.json")))
 provinces = []
 REGION = {}
+HB_CACHE = {}  # old maps read by "cut"
 for f in adm["features"]:
     g = polys_only(shape(f["geometry"]))
     if g is None or g.area <= 0:
@@ -150,7 +151,7 @@ for year in YEARS:
                 c = g.representative_point()
                 if x0 <= c.x <= x1 and y0 <= c.y <= y1:
                     out[k] = (g, key_index[o["key"]], a3, iso)
-    # a unit smaller than today's provinces, cut out with its shape from one of the old maps ("cut": {"map": year, "name": NAME} or {"bbox": [x0, y0, x1, y1]}, "adm0": [only these countries of today], "iso_not": [provinces left alone]})
+    # a unit smaller than today's provinces, cut out with its shape from one of the old maps ("cut": {"map": year, "name": NAME} or {"bbox": [x0, y0, x1, y1]}, "adm0": [only these countries of today], "iso_not": [provinces left alone], "from": [only land of these units]})
     for o in OVR.get(str(year), []):
         if "cut" in o:
             c = o["cut"]
@@ -158,11 +159,13 @@ for year in YEARS:
                 from shapely.geometry import box
                 shp = box(*c["bbox"])
             else:
-              src = json.load(open(f"dl/hb/world_{c['map']}.geojson"))
+              if c["map"] not in HB_CACHE:
+                  HB_CACHE[c["map"]] = json.load(open(f"dl/hb/world_{c['map']}.geojson"))
+              src = HB_CACHE[c["map"]]
               shp = unary_union([shape(f["geometry"]).buffer(0) for f in src["features"] if f["properties"].get("NAME") == c["name"]]).buffer(0)
             new = []
             for g, u, a3, iso in out:
-                if ("adm0" in c and a3 not in c["adm0"]) or iso in c.get("iso_not", []) or not g.intersects(shp):
+                if ("adm0" in c and a3 not in c["adm0"]) or iso in c.get("iso_not", []) or ("from" in c and (keys[u] if u < len(keys) else "_none") not in c["from"]) or not g.intersects(shp):
                     new.append((g, u, a3, iso)); continue
                 inside = polys_only(g.intersection(shp)); rest = polys_only(g.difference(shp))
                 if inside is not None: new.append((inside, key_index[o["key"]], a3, iso))
