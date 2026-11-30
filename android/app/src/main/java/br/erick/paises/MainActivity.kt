@@ -163,6 +163,7 @@ fun App(model: AppModel, host: GlobeHost) {
         when {
             model.dialog != null -> model.dialog = null
             model.sideOpen -> model.sideOpen = false
+            model.layersOpen -> model.layersOpen = false
             model.info != null -> model.info = null
             model.mode == Mode.GAME -> model.requestQuit()
             else -> model.mode = Mode.START
@@ -195,7 +196,14 @@ fun App(model: AppModel, host: GlobeHost) {
                                 .clickable { model.sideOpen = true },
                             contentAlignment = Alignment.Center,
                         ) { Ico(21.dp, Color(0xFFE9ECF2)) { s -> search(s) } }
-                        Spacer(Modifier.width(10.dp))
+                        Spacer(Modifier.width(8.dp))
+                        // layers: look of the globe and what is drawn on it
+                        Box(
+                            Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.layersOpen) Gold else Color(0xFF232B3D), CircleShape)
+                                .clickable { model.layersOpen = !model.layersOpen },
+                            contentAlignment = Alignment.Center,
+                        ) { Ico(22.dp, if (model.layersOpen) Gold else Color(0xFFC9D1E0)) { s -> layers(s) } }
+                        Spacer(Modifier.width(8.dp))
                         val on = model.histLabels
                         Box(
                             Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, if (on) Gold else Color(0xFF232B3D), CircleShape)
@@ -209,6 +217,7 @@ fun App(model: AppModel, host: GlobeHost) {
                 if (model.mode == Mode.START) StartSheet(model) else HistoryPanel(model)
             }
             if (model.mode == Mode.HISTORY) model.filter?.let { f -> FilterChip(model, f, with(LocalDensity.current) { topY.toDp() }) }
+            if (model.mode == Mode.HISTORY && model.layersOpen) LayersPanel(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.sideOpen) SidePanel(model, host)
         } else {
             GameHud(model, Modifier.onGloballyPositioned { topY = it.boundsInRoot().bottom })
@@ -218,6 +227,60 @@ fun App(model: AppModel, host: GlobeHost) {
         }
 
         model.dialog?.let { d -> DialogOverlay(model, d) }
+    }
+}
+
+// ---------------------------------------------------------------- History: layers
+/** small panel under the header: look of the globe and the layers drawn on it; a tap outside closes it */
+@Composable
+private fun LayersPanel(model: AppModel, top: Dp) {
+    Box(
+        Modifier.fillMaxSize().clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { model.layersOpen = false },
+    ) {
+        Column(
+            Modifier.align(Alignment.TopEnd).padding(top = top + 8.dp, end = 16.dp).widthIn(max = 300.dp).fillMaxWidth(0.85f)
+                .clip(RoundedCornerShape(20.dp)).background(Sheet).border(1.dp, Line, RoundedCornerShape(20.dp))
+                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
+                .padding(horizontal = 16.dp, vertical = 12.dp),
+        ) {
+            Text("Visual", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp)
+            ToggleRow("Modo noturno", model.night) { model.toggleNight() }
+            Text("Cores", color = TextC, fontSize = 15.sp, modifier = Modifier.padding(top = 6.dp, bottom = 8.dp))
+            Row(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(18.dp)).padding(3.dp),
+                horizontalArrangement = Arrangement.spacedBy(3.dp),
+            ) {
+                for (m in ColorMode.entries) {
+                    val on = model.colorMode == m
+                    Box(
+                        Modifier.weight(1f).height(34.dp).clip(RoundedCornerShape(15.dp)).background(if (on) Surface2 else Color.Transparent)
+                            .clickable { model.pickColorMode(m) },
+                        contentAlignment = Alignment.Center,
+                    ) { Text(m.label, color = if (on) TextC else Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1) }
+                }
+            }
+            if (model.filter != null && model.colorMode != ColorMode.NEUTRAL)
+                Text("O filtro ativo tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
+            Spacer(Modifier.height(4.dp))
+            ToggleRow("Fronteiras aproximadas tracejadas", model.approx) { model.toggleApprox() }
+            Spacer(Modifier.height(6.dp))
+            Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
+            Spacer(Modifier.height(10.dp))
+            Text(
+                "As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.",
+                color = Muted, fontSize = 12.sp, lineHeight = 16.sp,
+            )
+        }
+    }
+}
+
+@Composable
+private fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(onClick = onClick).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text(label, color = TextC, fontSize = 15.sp, modifier = Modifier.weight(1f))
+        Box(Modifier.width(40.dp).height(24.dp).clip(CircleShape).background(if (on) Gold else Surface2).padding(3.dp)) {
+            Box(Modifier.size(18.dp).align(if (on) Alignment.CenterEnd else Alignment.CenterStart).clip(CircleShape).background(if (on) Color(0xFF15181F) else TextC))
+        }
     }
 }
 
@@ -388,7 +451,7 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
 private fun TabButton(label: String, on: Boolean, onClick: () -> Unit) {
     Box(
         Modifier.height(36.dp).clip(RoundedCornerShape(18.dp)).background(if (on) Surface2 else Color.Transparent)
-            .clickable(onClick = onClick).padding(horizontal = 18.dp),
+            .clickable(onClick = onClick).padding(horizontal = 14.dp),
         contentAlignment = Alignment.Center,
     ) { Text(label, color = if (on) TextC else Muted, fontWeight = FontWeight.SemiBold, fontSize = 14.sp) }
 }
@@ -498,6 +561,11 @@ private fun HistoryPanel(model: AppModel) {
             }
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(32.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
         }
+        // old borders come from interpreted historical maps (fixed height, so the sheet does not jump while the year changes)
+        Text(
+            if (model.year < model.data.modernFrom) "Fronteiras antigas: interpretação aproximada" else "",
+            color = Muted, fontSize = 11.sp, maxLines = 1, textAlign = TextAlign.Center, modifier = Modifier.height(15.dp),
+        )
     }
 }
 
@@ -699,6 +767,11 @@ private fun chevron(s: Float, right: Boolean) = pathOf(s) { if (right) { m(9f, 5
 private fun chevron2(s: Float, right: Boolean) = pathOf(s) {
     if (right) { m(5f, 5f, it); l(12f, 12f, it); l(5f, 19f, it); m(12f, 5f, it); l(19f, 12f, it); l(12f, 19f, it) }
     else { m(19f, 5f, it); l(12f, 12f, it); l(19f, 19f, it); m(12f, 5f, it); l(5f, 12f, it); l(12f, 19f, it) }
+}
+private fun layers(s: Float) = pathOf(s) {
+    m(12f, 3.5f, it); l(21f, 8.5f, it); l(12f, 13.5f, it); l(3f, 8.5f, it); close()
+    m(3f, 12.5f, it); l(12f, 17.5f, it); l(21f, 12.5f, it)
+    m(3f, 16.5f, it); l(12f, 21.5f, it); l(21f, 16.5f, it)
 }
 private fun search(s: Float) = pathOf(s) { circle(10.5f, 10.5f, 6.5f, it); m(15.5f, 15.5f, it); l(21f, 21f, it) }
 private fun timer(s: Float) = pathOf(s) { circle(12f, 13.5f, 7.5f, it); m(12f, 13.5f, it); l(12f, 9f, it); m(9.5f, 2.5f, it); l(14.5f, 2.5f, it) }

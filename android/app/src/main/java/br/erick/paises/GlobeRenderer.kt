@@ -34,6 +34,9 @@ class Style(
     val outline: FloatArray? = null, // game: segments (ax ay az bx by bz) of the outline drawn strong
     val hiUnits: Set<Int> = emptySet(), // before 1946: units in the chosen filter category
     val loUnits: Set<Int> = emptySet(), // before 1946: units outside it
+    val night: Boolean = false,         // History tab: dark globe (dark land, black sea, light borders)
+    val dashed: Boolean = false,        // History tab: borders of this map are approximate in the source and drawn dashed
+    val colorFills: List<Pair<Set<Int>, FloatArray>> = emptyList(), // before 1946: units of the historical map filled with a colour (colour by territory / power)
 )
 
 class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSurfaceView.Renderer {
@@ -104,7 +107,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         if (st == null) return
 
         // ocean + atmosphere
-        drawQuad(v, 0)
+        drawQuad(v, 0, st.night)
         // graticule
         lines(v, vaoGrat, gratCount, texOwner, 1, floatArrayOf(1f, 1f, 1f, 0.05f), 1f)
         // land
@@ -117,21 +120,22 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glEnable(GL_STENCIL_TEST)
         glStencilFunc(GL_ALWAYS, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
         glDrawElements(GL_TRIANGLES, landCount, GL_UNSIGNED_INT, 0)
-        if (st.snap >= 0 && (st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
+        if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
-            if (st.loUnits.isNotEmpty()) drawFill(v, st.snap, st.loUnits, LO_RGB)
+            for ((us, rgb) in st.colorFills) drawFill(v, st.snap, us, rgb)
+            if (st.loUnits.isNotEmpty()) drawFill(v, st.snap, st.loUnits, if (st.night) N_LO_RGB else LO_RGB)
             if (st.hiUnits.isNotEmpty()) drawFill(v, st.snap, st.hiUnits, HI_RGB)
-            if (st.unknownUnits.isNotEmpty()) drawFill(v, st.snap, st.unknownUnits, DIM_RGB)
+            if (st.unknownUnits.isNotEmpty()) drawFill(v, st.snap, st.unknownUnits, if (st.night) N_DIM_RGB else DIM_RGB)
             if (st.subUnits.isNotEmpty()) drawFill(v, st.snap, st.subUnits, SUB_RGB)
             if (st.pickUnits.isNotEmpty()) drawFill(v, st.snap, st.pickUnits, PICK_RGB)
         }
         glDisable(GL_STENCIL_TEST)
         // borders
-        val bc = floatArrayOf(98 / 255f, 94 / 255f, 84 / 255f, 0.8f)
-        if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(98 / 255f, 94 / 255f, 84 / 255f, 0.25f), 0.5f * v.density)
+        val bc = if (st.night) floatArrayOf(168 / 255f, 176 / 255f, 194 / 255f, 0.75f) else floatArrayOf(98 / 255f, 94 / 255f, 84 / 255f, 0.8f)
+        if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], if (st.night) 0.2f else 0.25f), 0.5f * v.density)
         if (st.snap >= 0 && st.snapUnits != null) {
             val sv = snapLines(st.snap)
-            lines(v, sv[0], sv[1], texSnap, 0, bc, 0.75f * v.density)
+            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
         } else {
             lines(v, vaoBorder, borderCount, texUnit, 0, bc, 0.75f * v.density)
         }
@@ -155,7 +159,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glBindVertexArray(vaoDot)
         glDrawArrays(GL_POINTS, 0, dotCount)
         // shading and rim
-        drawQuad(v, 1)
+        drawQuad(v, 1, st.night)
         glBindVertexArray(0)
     }
 
@@ -195,11 +199,12 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUniform2f(glGetUniformLocation(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
     }
 
-    private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float) {
+    private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float = 0f) {
         glUseProgram(progLine)
         common(progLine, v)
         glUniform1f(glGetUniformLocation(progLine, "uWidth"), maxOf(1f, widthPx))
         glUniform1i(glGetUniformLocation(progLine, "uAlways"), always)
+        glUniform1f(glGetUniformLocation(progLine, "uDash"), dashPx)
         glUniform4fv(glGetUniformLocation(progLine, "uColor"), 1, color, 0)
         glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, unitTex)
         glUniform1i(glGetUniformLocation(progLine, "uUnit"), 1)
@@ -207,12 +212,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glDrawElements(GL_TRIANGLES, count, GL_UNSIGNED_INT, 0)
     }
 
-    private fun drawQuad(v: View3D, mode: Int) {
+    private fun drawQuad(v: View3D, mode: Int, night: Boolean) {
         glUseProgram(progBg)
         glUniform1f(glGetUniformLocation(progBg, "uR"), v.r)
         glUniform2f(glGetUniformLocation(progBg, "uCenter"), v.cx, v.cy)
         glUniform2f(glGetUniformLocation(progBg, "uViewport"), v.w.toFloat(), v.h.toFloat())
         glUniform1i(glGetUniformLocation(progBg, "uMode"), mode)
+        glUniform1i(glGetUniformLocation(progBg, "uNight"), if (night) 1 else 0)
         glUniform1f(glGetUniformLocation(progBg, "uPx"), v.density)
         glBindVertexArray(vaoQuad)
         glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
@@ -518,10 +524,10 @@ layout(location = 2) in float aEnd;
 layout(location = 3) in float aSide;
 layout(location = 4) in vec2 aPieces;
 uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways;
-out float vZ;
+out float vZ; out float vT;
 void main() {
     vec3 A = uRot * aA; vec3 B = uRot * aB;
-    vZ = min(A.z, B.z);
+    vZ = min(A.z, B.z); vT = 0.0;
     if (uAlways == 0) {
         vec4 ua = texelFetch(uUnit, ivec2(int(aPieces.x + 0.5), 0), 0);
         vec4 ub = texelFetch(uUnit, ivec2(int(aPieces.y + 0.5), 0), 0);
@@ -532,12 +538,13 @@ void main() {
     vec2 dir = len > 0.0001 ? d / len : vec2(1.0, 0.0);
     vec2 n = vec2(-dir.y, dir.x);
     vec2 p = mix(sa, sb, aEnd) + n * aSide * uWidth * 0.5 + dir * (aEnd * 2.0 - 1.0) * uWidth * 0.5;
+    vT = aEnd * len;   // distance along the segment, in pixels (for dashes)
     gl_Position = toClip(p);
 }"""
         const val FS_LINE = """#version 300 es
 precision mediump float;
-uniform vec4 uColor; in float vZ; out vec4 o;
-void main() { if (vZ < 0.0) discard; o = uColor; }"""
+uniform vec4 uColor; uniform float uDash; in float vZ; in float vT; out vec4 o;
+void main() { if (vZ < 0.0 || (uDash > 0.0 && mod(vT, uDash * 2.0) > uDash)) discard; o = uColor; }"""
 
         const val VS_FILL = "#version 300 es\n" + PROJ + """
 layout(location = 0) in vec2 aLL;   // lon/lat in 1/100 degree
@@ -558,6 +565,8 @@ void main() { if (vZ < 0.0) discard; o = vec4(uColor, 1.0); }"""
         val HI_RGB = floatArrayOf(0x5F / 255f, 0xA8 / 255f, 0xA0 / 255f)  // same as HI in AppModel: territory in the chosen filter
         val LO_RGB = floatArrayOf(0x9C / 255f, 0x98 / 255f, 0x8E / 255f)  // same as LO in AppModel: territory outside it
         val DIM_RGB = floatArrayOf(110 / 255f, 108 / 255f, 102 / 255f)  // same as DIM in AppModel: land with no information
+        val N_DIM_RGB = floatArrayOf(0x1C / 255f, 0x20 / 255f, 0x28 / 255f)  // night: same as N_DIM in AppModel
+        val N_LO_RGB = floatArrayOf(0x2E / 255f, 0x33 / 255f, 0x3D / 255f)   // night: same as N_LO in AppModel
 
         const val VS_DOT = "#version 300 es\n" + PROJ + """
 layout(location = 0) in vec3 aPos;
@@ -587,7 +596,7 @@ layout(location = 0) in vec2 aPos;
 void main() { gl_Position = vec4(aPos, 0.0, 1.0); }"""
         const val FS_BG = """#version 300 es
 precision highp float;
-uniform float uR; uniform vec2 uCenter; uniform vec2 uViewport; uniform int uMode; uniform float uPx;
+uniform float uR; uniform vec2 uCenter; uniform vec2 uViewport; uniform int uMode; uniform float uPx; uniform int uNight;
 out vec4 o;
 vec3 hex(float r, float g, float b) { return vec3(r, g, b) / 255.0; }
 void main() {
@@ -597,11 +606,12 @@ void main() {
     if (uMode == 0) {
         if (d < 1.0) {
             float t = clamp(length(q - vec2(-0.16, -0.2)) / 1.05, 0.0, 1.0);
-            vec3 c = t < 0.55 ? mix(hex(38.0, 50.0, 76.0), hex(18.0, 27.0, 46.0), t / 0.55)
-                              : mix(hex(18.0, 27.0, 46.0), hex(6.0, 10.0, 20.0), (t - 0.55) / 0.45);
+            vec3 c = uNight == 1
+                ? (t < 0.55 ? mix(hex(20.0, 24.0, 33.0), hex(10.0, 13.0, 19.0), t / 0.55) : mix(hex(10.0, 13.0, 19.0), hex(3.0, 4.0, 7.0), (t - 0.55) / 0.45))
+                : (t < 0.55 ? mix(hex(38.0, 50.0, 76.0), hex(18.0, 27.0, 46.0), t / 0.55) : mix(hex(18.0, 27.0, 46.0), hex(6.0, 10.0, 20.0), (t - 0.55) / 0.45));
             o = vec4(c, 1.0);
         } else if (d < 1.1) {
-            float a = 0.38 * pow(1.0 - (d - 1.0) / 0.1, 2.0);
+            float a = (uNight == 1 ? 0.18 : 0.38) * pow(1.0 - (d - 1.0) / 0.1, 2.0);
             o = vec4(80.0 / 255.0, 120.0 / 255.0, 1.0, a);
         } else discard;
     } else {
