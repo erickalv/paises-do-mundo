@@ -457,6 +457,12 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val cityYearHalo = Paint(cityYear).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
     private val cityDot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F4F2") }
     private val cityRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#15181F") }
+    // History: names written inside their territory, without flag or box
+    private val nameText = Paint(text).apply { textAlign = Paint.Align.CENTER }
+    private val nameHalo = Paint(nameText).apply { style = Paint.Style.STROKE; strokeWidth = 3.2f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
+    private val nameSub = Paint(subText).apply { textAlign = Paint.Align.CENTER; textSize = 11f * d }
+    private val nameW = LruCache<String, Float>(1500)   // width of each name, kept between frames
+    private val nameSubHalo = Paint(nameSub).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#E39A4C") }
     private val evFillOld = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#9C7A5A") }
@@ -558,6 +564,30 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val min = 120 * d2
                 val dotOk = it.dot && cam.zoom > 2.0
                 if (px < min && !dotOk && !(mode == 2 && it.missed && px > 25 * d2)) continue
+            }
+            if (mode == 2 && !it.top) {
+                // History: the name inside the territory, without flag (flags are for the game), and only when it fits
+                val r0 = sqrt(it.sr / PI) * R
+                val nw = nameW.get(it.name) ?: nameText.measureText(it.name).also { v -> nameW.put(it.name, v) }
+                if (it.dot || nw + 8 * d > r0 * 1.8) continue
+                val sub = it.sub
+                val sw = if (sub == null) 0f else nameSub.measureText(sub)
+                val showSub = sub != null && sw + 8 * d <= r0 * 1.8
+                val lh = nameText.textSize
+                val sh = if (showSub) nameSub.textSize + 2 * d else 0f
+                val cx = tmp[0].toFloat()
+                val top = (tmp[1] - (lh + sh) / 2).toFloat()
+                val bw = max(nw, if (showSub) sw else 0f)
+                val box = floatArrayOf(cx - bw / 2 - 3 * d, top - 3 * d, cx + bw / 2 + 3 * d, top + lh + sh + 3 * d)
+                if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+                placed += box
+                val by = top - nameText.ascent()
+                canvas.drawText(it.name, cx, by, nameHalo); canvas.drawText(it.name, cx, by, nameText)
+                if (showSub && sub != null) {
+                    val sy = top + lh + 2 * d - nameSub.ascent()
+                    canvas.drawText(sub, cx, sy, nameSubHalo); canvas.drawText(sub, cx, sy, nameSub)
+                }
+                continue
             }
             val bmp = flag(it.flag)
             val fwE = if (bmp != null) fw + gap else 0f   // no flag: only the name
