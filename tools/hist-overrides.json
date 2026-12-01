@@ -23331,6 +23331,2448 @@
      "UY-RO"
     ]
    }
+  },
+  {
+   "key": "NA Aaniiih | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Aaniiih",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Aaniiih | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Aaniiih",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Abnaki | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Abnaki",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Abnaki | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Abnaki",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Acaxea | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Acaxea",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Alabama | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Alabama",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Apache | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Apache",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Apache | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Apache",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Apache | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Apache",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Apalachee | Florida",
+   "cut": {
+    "map": 1600,
+    "name": "Apalachee",
+    "from": [
+     "Florida"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Arapaho | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Arapaho",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Arapaho | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Arapaho",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Arikara | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Arikara",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Assiniboin | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Assiniboin",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Assiniboin | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Assiniboin",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Assiniboin | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Assiniboin",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Atakapa | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Atakapa",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Atakapa | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Atakapa",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Athabaskan | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Athabaskan",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Athabaskan | Russian America",
+   "cut": {
+    "map": 1600,
+    "name": "Athabaskan",
+    "from": [
+     "Russian America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Athabaskan | British Columbia",
+   "cut": {
+    "map": 1600,
+    "name": "Athabaskan",
+    "from": [
+     "British Columbia"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Blackfoot | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Blackfoot",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Blackfoot | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Blackfoot",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Caddo | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Caddo",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Caddo | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Caddo",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Caddo | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Caddo",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cahitas | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Cahitas",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cahulia | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Cahulia",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Caloosahatchee culture | Florida",
+   "cut": {
+    "map": 1600,
+    "name": "Caloosahatchee culture",
+    "from": [
+     "Florida"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Catawba | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Catawba",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Caxcane | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Caxcane",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cayuse | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Cayuse",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chatot | Florida",
+   "cut": {
+    "map": 1600,
+    "name": "Chatot",
+    "from": [
+     "Florida"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chatot | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Chatot",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cherokee | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Cherokee",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cheyenne | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Cheyenne",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chickasaw | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Chickasaw",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chickasaw | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Chickasaw",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chiricahua | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Chiricahua",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chiricahua | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Chiricahua",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chisos | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Chisos",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Choctaw | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Choctaw",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Choctaw | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Choctaw",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chtimacha | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Chtimacha",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Chumash | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Chumash",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Coahuiltec | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Coahuiltec",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Coahuiltec | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Coahuiltec",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cochimí | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Cochimí",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Comanche | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Comanche",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Comanche | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Comanche",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Comanche | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Comanche",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Conoy | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Conoy",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Conoy | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Conoy",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Costanoan | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Costanoan",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cree | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Cree",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cree | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Cree",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Crow | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Crow",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cusabo | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Cusabo",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Cusabo | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Cusabo",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Delaware | New Netherland",
+   "cut": {
+    "map": 1600,
+    "name": "Delaware",
+    "from": [
+     "New Netherland"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Delaware | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Delaware",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Delaware | New Sweden",
+   "cut": {
+    "map": 1600,
+    "name": "Delaware",
+    "from": [
+     "New Sweden"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Erie | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Erie",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Erie | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Erie",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Erie | New Netherland",
+   "cut": {
+    "map": 1600,
+    "name": "Erie",
+    "from": [
+     "New Netherland"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Eyaq | Russian America",
+   "cut": {
+    "map": 1600,
+    "name": "Eyaq",
+    "from": [
+     "Russian America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Eyaq | British Columbia",
+   "cut": {
+    "map": 1600,
+    "name": "Eyaq",
+    "from": [
+     "British Columbia"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Eyaq | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Eyaq",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Eyaq | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Eyaq",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Flathead | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Flathead",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Flathead | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Flathead",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Fox | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Fox",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Guachichiles | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Guachichiles",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Guachimis | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Guachimis",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Guamar / Pecchichitane | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Guamar / Pecchichitane",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Havasupai | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Havasupai",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Hitchiti | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Hitchiti",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Hitchiti | Florida",
+   "cut": {
+    "map": 1600,
+    "name": "Hitchiti",
+    "from": [
+     "Florida"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Hopie | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Hopie",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Illinois | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Illinois",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Illinois | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Illinois",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Inupiaq | Russian America",
+   "cut": {
+    "map": 1600,
+    "name": "Inupiaq",
+    "from": [
+     "Russian America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Inupiaq | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Inupiaq",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Iowa | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Iowa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Iroquois | New Netherland",
+   "cut": {
+    "map": 1600,
+    "name": "Iroquois",
+    "from": [
+     "New Netherland"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Irritilas | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Irritilas",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Janabres | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Janabres",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Jicarilla | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Jicarilla",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Jicarilla | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Jicarilla",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kalapuya | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Kalapuya",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kalispel | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Kalispel",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kamia | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Kamia",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kamia | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Kamia",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kansa | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Kansa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Karankawa | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Karankawa",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kawahsu | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Kawahsu",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kijkitat | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Kijkitat",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kiowa | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Kiowa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kiowa | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Kiowa",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Knucati | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Knucati",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Kwakwaka'wakw | British Columbia",
+   "cut": {
+    "map": 1600,
+    "name": "Kwakwaka'wakw",
+    "from": [
+     "British Columbia"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Lagunero | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Lagunero",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Lipan | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Lipan",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Luiseno | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Luiseno",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mahican | New Netherland",
+   "cut": {
+    "map": 1600,
+    "name": "Mahican",
+    "from": [
+     "New Netherland"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mahican | Vermont",
+   "cut": {
+    "map": 1600,
+    "name": "Mahican",
+    "from": [
+     "Vermont"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Maiou | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Maiou",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mandan | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Mandan",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Menomini | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Menomini",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mescalero | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Mescalero",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mescalero | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Mescalero",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mi'kma'ki | New Brunswick",
+   "cut": {
+    "map": 1600,
+    "name": "Mi'kma'ki",
+    "from": [
+     "New Brunswick"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mi'kma'ki | Nova Scotia",
+   "cut": {
+    "map": 1600,
+    "name": "Mi'kma'ki",
+    "from": [
+     "Nova Scotia"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mi'kma'ki | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Mi'kma'ki",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Mi'kma'ki | Cape Breton",
+   "cut": {
+    "map": 1600,
+    "name": "Mi'kma'ki",
+    "from": [
+     "Cape Breton"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Miami | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Miami",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Missouri | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Missouri",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Miwok | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Miwok",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Modoc | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Modoc",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Montagnais Innu | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Montagnais Innu",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Muskogee | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Muskogee",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Naniaho | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Naniaho",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Naniaho | Florida",
+   "cut": {
+    "map": 1600,
+    "name": "Naniaho",
+    "from": [
+     "Florida"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Naskapi Innu | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Naskapi Innu",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Natchez | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Natchez",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Natchez | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Natchez",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Navaho | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Navaho",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Navaho | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Navaho",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Nayarit | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Nayarit",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Nez Perce | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Nez Perce",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Ninticoy | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Ninticoy",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Northern Paiute | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Northern Paiute",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Northern Paiute | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Northern Paiute",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Northern Paiute | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Northern Paiute",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Obiwa | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Obiwa",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Obiwa | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Obiwa",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Obiwa | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Obiwa",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Obiwa | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Obiwa",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Obiwa | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Obiwa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Omaha | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Omaha",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Osage | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Osage",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Osage | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Osage",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Oto | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Oto",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Otomies | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Otomies",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Papago | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Papago",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Papago | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Papago",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Patwin | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Patwin",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pawnee | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Pawnee",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pennacook | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Pennacook",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pennacook | Vermont",
+   "cut": {
+    "map": 1600,
+    "name": "Pennacook",
+    "from": [
+     "Vermont"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pewa | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Pewa",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pima | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Pima",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pima | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Pima",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pisones | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Pisones",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pocumtuk | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Pocumtuk",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Pomo | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Pomo",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Ponca | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Ponca",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Potawatomi | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Potawatomi",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Quapaw | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Quapaw",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Quapaw | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Quapaw",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Quapaw | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Quapaw",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Riro | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Riro",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Santee | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Santee",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Santee | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Santee",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Santee | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Santee",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Saunan | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Saunan",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Serano | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Serano",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shawnee | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Shawnee",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shawnee | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Shawnee",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shawnee | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Shawnee",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shoshoni | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shoshoni | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shoshoni | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Shoshoni | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Southern Paiute | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Southern Paiute",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Southern Paiute | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Southern Paiute",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Spokane | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Spokane",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | Canada",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "Canada"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | New Brunswick",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "New Brunswick"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | British Columbia",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "British Columbia"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | Vermont",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "Vermont"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Suspiaq | Russian America",
+   "cut": {
+    "map": 1600,
+    "name": "Suspiaq",
+    "from": [
+     "Russian America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Susquehanna | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Susquehanna",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Susquehanna | New Netherland",
+   "cut": {
+    "map": 1600,
+    "name": "Susquehanna",
+    "from": [
+     "New Netherland"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA T'atsaot'ine | Rupert's Land",
+   "cut": {
+    "map": 1600,
+    "name": "T'atsaot'ine",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tamalipueca | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Tamalipueca",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tamalipueca | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Tamalipueca",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tano | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Tano",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tecuexe | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Tecuexe",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tenimo | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Tenimo",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tepehuane | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Tepehuane",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Teton | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Teton",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Timucua | Florida",
+   "cut": {
+    "map": 1600,
+    "name": "Timucua",
+    "from": [
+     "Florida"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Timucua | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Timucua",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Toboso | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Toboso",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tonkawa | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Tonkawa",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tunica | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Tunica",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tunica | Louisiana S",
+   "cut": {
+    "map": 1600,
+    "name": "Tunica",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Tutelo | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Tutelo",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Umatilla | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Umatilla",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Ute | Mexican Cession",
+   "cut": {
+    "map": 1600,
+    "name": "Ute",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Ute | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Ute",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Walapai | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Walapai",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Wappynger | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Wappynger",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Wichita | Texas",
+   "cut": {
+    "map": 1600,
+    "name": "Wichita",
+    "from": [
+     "Texas"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Wichita | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Wichita",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Winebago | Old Northwest",
+   "cut": {
+    "map": 1600,
+    "name": "Winebago",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Xecora | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Xecora",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yakima | Oregon",
+   "cut": {
+    "map": 1600,
+    "name": "Yakima",
+    "from": [
+     "Oregon"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yankontai | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Yankontai",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yankton | Louisiana N",
+   "cut": {
+    "map": 1600,
+    "name": "Yankton",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yankton | United States of America",
+   "cut": {
+    "map": 1600,
+    "name": "Yankton",
+    "from": [
+     "United States of America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yavapai | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Yavapai",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yokuts | Alta California",
+   "cut": {
+    "map": 1600,
+    "name": "Yokuts",
+    "from": [
+     "Alta California"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yuchi | Confederate States",
+   "cut": {
+    "map": 1600,
+    "name": "Yuchi",
+    "from": [
+     "Confederate States"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yuma | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Yuma",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yuma | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Yuma",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Yup'ik & Cup'ik | Russian America",
+   "cut": {
+    "map": 1600,
+    "name": "Yup'ik & Cup'ik",
+    "from": [
+     "Russian America"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Zacatecs | Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Zacatecs",
+    "from": [
+     "Mexico"
+    ],
+    "iso_not": []
+   }
+  },
+  {
+   "key": "NA Zuni | New Mexico",
+   "cut": {
+    "map": 1600,
+    "name": "Zuni",
+    "from": [
+     "New Mexico"
+    ],
+    "iso_not": []
+   }
   }
  ],
  "1945": [

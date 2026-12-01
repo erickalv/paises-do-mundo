@@ -3,6 +3,7 @@
 // Unidades novas (chaves "UA ...", etc.) vêm de hist-overrides.json. Antes de 849 nada muda: as chaves novas
 // voltam para a unidade de onde saíram.
 import { SA_NATIVES } from "./hist-sa.mjs";
+import { NA_NATIVES } from "./hist-na.mjs";
 const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, ...e }));
 const named = (y0, y1, key, name, flag = "blank") => perYear(y0, y1, { r: { [key]: name }, f: { [key]: flag }, o: { [key]: null } });
 const join = (y0, y1, root, ...keys) => perYear(y0, y1, { m: [null, null, [root, ...keys]] });
@@ -179,14 +180,15 @@ const PUNJAB = [
 ];
 
 
-// Povos nativos da América do Sul (mapa de 1492 do historical-basemaps, recortados por gen-sa-natives.py): aparecem de 1400 a
+// Povos nativos da América do Sul (mapa de 1492 do historical-basemaps, recortados por gen-natives.py): aparecem de 1400 a
 // 1599 só onde o nosso mapa tinha nome genérico ("povos indígenas", "Reino de Cusco e outros povos") ou o Inca fora da área
 // inca do mapa de 1530; na Pampa, Patagônia, Araucanía e Uruguai seguem indígenas até a conquista (anos e fontes em
-// gen-sa-natives.py). Nos outros anos cada pedaço volta à unidade de onde saiu. Pedaços com o mesmo nome viram uma unidade só.
+// gen-natives.py); América do Norte do mapa de 1600, de 1400 a 1599, onde o nosso mapa não tem nome. Nos outros anos cada
+// pedaço volta à unidade de onde saiu. Pedaços com o mesmo nome viram uma unidade só.
 const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
-  for (const [key, parent, rng] of SA_NATIVES) {
+  for (const [key, parent, rng] of [...SA_NATIVES, ...NA_NATIVES]) {
     const name = rng.find(([a, b]) => a <= y && y <= b)?.[2];
     if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
     else { if (!byParent.has(parent)) byParent.set(parent, []); byParent.get(parent).push(key); }
