@@ -150,7 +150,17 @@ const rows = ROWS.map((u) => {
 const snaps = buildSnapshots(OUT);
 const eras = buildEras(snaps);
 const flagRefs = new Set([...rows.map((r) => r[2]), ...eras.flatMap((e) => e.u.map((u) => u[1]))]);
-fs.writeFileSync(OUT + "/history.json", JSON.stringify({ from: snaps[0].sy, open: OPEN_FROM, to: 2026, modernFrom: MODERN_FROM, units: rows, snaps: snaps.map((s) => ({ y: s.sy, n: s.units.length })), eras }));
+// compact eras: every distinct unit row once in U (eras list indices into it); m of an era is given as changes ("md":
+// [index, value, ...]) from the previous era of the same snapshot. Readers: Data.kt and expand_history() in the Python tools.
+const U = [], uIdx = new Map(), lastM = new Map();
+const cEras = eras.map((e) => {
+  const o = { y0: e.y0, y1: e.y1, s: e.s, u: e.u.map((u) => { const k = JSON.stringify(u); if (!uIdx.has(k)) { uIdx.set(k, U.length); U.push(u); } return uIdx.get(k); }) };
+  const p = lastM.get(e.s);
+  if (p && p.length === e.m.length) { o.md = []; e.m.forEach((v, i) => { if (v !== p[i]) o.md.push(i, v); }); } else o.m = e.m;
+  lastM.set(e.s, e.m);
+  return o;
+});
+fs.writeFileSync(OUT + "/history.json", JSON.stringify({ from: snaps[0].sy, open: OPEN_FROM, to: 2026, modernFrom: MODERN_FROM, units: rows, snaps: snaps.map((s) => ({ y: s.sy, n: s.units.length })), U, eras: cEras }));
 
 // ---------- flags as PNG ----------
 const tmp = "/tmp/flag.svg";

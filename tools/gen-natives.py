@@ -15,7 +15,8 @@ from shapely.geometry import shape
 from shapely.strtree import STRtree
 from shapely.ops import unary_union
 
-HIST = json.load(open(sys.argv[1]))
+from histjson import load_history
+HIST = load_history(sys.argv[1])
 REG = sys.argv[2] if len(sys.argv) > 2 else "sa"
 PFX = REG.upper() + " "
 MAP = {"sa": 1492, "na": 1600, "au": 1700}[REG]

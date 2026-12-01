@@ -255,13 +255,24 @@ class GeoData(ctx: Context) {
         val sj = hj.getJSONArray("snaps")
         snapYears = IntArray(sj.length()) { sj.getJSONObject(it).getInt("y") }
         val ej2 = hj.getJSONArray("eras")
+        // compact eras: unit rows in the table "U" (each era lists indices), and "md" = [index, value, ...] changes of m
+        // from the previous era of the same snapshot (see tools/build-android-assets.mjs)
+        val uTable = hj.getJSONArray("U")
+        val lastM = HashMap<Int, IntArray>()
         eras = List(ej2.length()) { k ->
             val o = ej2.getJSONObject(k)
-            val us = o.getJSONArray("u"); val mp = o.getJSONArray("m")
+            val us = o.getJSONArray("u"); val s = o.getInt("s")
+            val m: IntArray = if (o.has("md")) {
+                val md = o.getJSONArray("md"); val a = lastM.getValue(s).copyOf()
+                var j = 0
+                while (j + 1 < md.length()) { a[md.getInt(j)] = md.getInt(j + 1); j += 2 }
+                a
+            } else { val mp = o.getJSONArray("m"); IntArray(mp.length()) { mp.getInt(it) } }
+            lastM[s] = m
             Era(
-                o.getInt("y0"), o.getInt("y1"), o.getInt("s"),
+                o.getInt("y0"), o.getInt("y1"), s,
                 List(us.length()) { i ->
-                    val u = us.getJSONArray(i)
+                    val u = uTable.getJSONArray(us.getInt(i))
                     YearUnit(
                         key = "e$k.$i", name = if (u.isNull(0)) "" else u.getString(0), flag = u.getString(1),
                         lon = u.getDouble(2), lat = u.getDouble(3), members = emptyList(), historical = true,
@@ -269,7 +280,7 @@ class GeoData(ctx: Context) {
                         owner = if (u.length() > 5 && !u.isNull(5)) u.getString(5) else null,
                     )
                 },
-                IntArray(mp.length()) { mp.getInt(it) },
+                m,
             )
         }
         val units = hj.getJSONArray("units")

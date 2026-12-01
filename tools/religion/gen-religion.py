@@ -61,7 +61,8 @@ def read_rules(path):
 
 
 def territory_years():
-    h = json.load(open(os.path.join(ASSETS, 'history.json'), encoding='utf-8'))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')); from histjson import load_history
+    h = load_history(os.path.join(ASSETS, 'history.json'))
     ents = json.load(open(os.path.join(ASSETS, 'entities.json'), encoding='utf-8'))
     years = {}
     def add(name, y0, y1):

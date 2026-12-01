@@ -13,7 +13,8 @@ import kinds
 ARCH, REIGN, CODES = sys.argv[1:4]
 ROOT = os.path.dirname(os.path.abspath(__file__)) + "/.."
 A = ROOT + "/android/app/src/main/assets/"
-hist = json.load(open(A + "history.json"))
+from histjson import load_history
+hist = load_history(A + "history.json")
 ents = {e["id"]: e for e in json.load(open(A + "entities.json"))}
 Y0, Y1 = hist["open"], hist["to"]
 
