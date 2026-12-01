@@ -12,7 +12,7 @@ from shapely.ops import unary_union
 from shapely.validation import make_valid
 import shapely
 
-YEARS = [int(a) for a in sys.argv[1:]] or [1600, 1650, 1700, 1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945]
+YEARS = [int(a) for a in sys.argv[1:]] or [-123000, -10000, -8000, -5000, -4000, -3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1, 100, 200, 300, 400, 500, 600, 700, 800, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945]
 GROW, TOL = 0.1, 0.02
 
 def polys(g):

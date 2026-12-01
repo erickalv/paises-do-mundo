@@ -314,7 +314,7 @@ private fun FilterKey(model: AppModel, top: Dp) {
                     Column(Modifier.widthIn(max = 230.dp)) {
                         Text(f.label, color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
                         val n = model.filterCount(f)
-                        Text("${f.group} · ${if (n == 0) "nenhum" else n} em ${model.year}", color = Muted, fontSize = 11.sp, maxLines = 1)
+                        Text("${f.group} · ${if (n == 0) "nenhum" else n} em ${yearLabel(model.year)}", color = Muted, fontSize = 11.sp, maxLines = 1)
                     }
                     Spacer(Modifier.width(4.dp))
                     Box(Modifier.size(30.dp).clip(CircleShape).clickable { model.toggleFilter(f) }, contentAlignment = Alignment.Center) {
@@ -343,9 +343,9 @@ private fun flagImage(ref: String): ImageBitmap? {
 private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
     fun one(r: IntRange) = when {
         r.first <= from && r.last >= to -> "todo o período"
-        r.last >= to -> "desde ${if (r.first <= from) "antes de $from" else r.first}"
-        r.first == r.last -> "${r.first}"
-        else -> "${if (r.first <= from) "antes de $from" else r.first}–${r.last}"
+        r.last >= to -> "desde ${if (r.first <= from) "antes de ${yearLabel(from)}" else yearLabel(r.first)}"
+        r.first == r.last -> yearLabel(r.first)
+        else -> "${if (r.first <= from) "antes de ${yearLabel(from)}" else yearLabel(r.first)}–${yearLabel(r.last)}"
     }
     val l = t.years.take(3).joinToString(", ") { one(it) }
     return if (t.years.size > 3) "$l…" else l
@@ -541,22 +541,38 @@ private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onCl
 // ---------------------------------------------------------------- history
 @Composable
 private fun HistoryPanel(model: AppModel) {
-    val from = model.data.histFrom
-    val to = model.data.histTo
-    val state = rememberLazyListState(initialFirstVisibleItemIndex = model.year - from)
+    val n = model.rulerSize
+    val nStops = model.rulerStops.size
+    val density = LocalDensity.current
+    val stopPx = with(density) { (STOP_W - 16.dp).toPx() / 2 }.roundToInt()
+    // an old map's stop is wider than a year: scrolled by half the difference, its tick sits under the marker
+    fun offsetOf(i: Int) = if (i < nStops) stopPx else 0
+    val state = rememberLazyListState(initialFirstVisibleItemIndex = model.rulerIndex(model.year), initialFirstVisibleItemScrollOffset = offsetOf(model.rulerIndex(model.year)))
     val fling = rememberSnapFlingBehavior(lazyListState = state)
     val scope = rememberCoroutineScope()
-    val itemPx = with(LocalDensity.current) { 16.dp.toPx() }
 
     LaunchedEffect(state) {
-        snapshotFlow { state.firstVisibleItemIndex to state.firstVisibleItemScrollOffset }.collect { (i, off) ->
-            val y = (from + i + (off / itemPx).roundToInt()).coerceIn(from, to)
+        // the item whose centre is nearest the marker (the middle of the ruler)
+        snapshotFlow {
+            val li = state.layoutInfo
+            val c = (li.viewportStartOffset + li.viewportEndOffset) / 2
+            li.visibleItemsInfo.minByOrNull { kotlin.math.abs(it.offset + it.size / 2 - c) }?.index
+        }.collect { i ->
+            if (i == null) return@collect
+            val y = model.rulerYear(i.coerceIn(0, n - 1))
             if (y != model.year) model.year = y
         }
     }
-    LaunchedEffect(model.jumpTo) { model.jumpTo?.let { state.scrollToItem((it - from).coerceIn(0, to - from)); model.jumpTo = null } }
-    fun go(y: Int) = scope.launch { state.animateScrollToItem((y - from).coerceIn(0, to - from)) }
-    fun jump(y: Int) = scope.launch { state.scrollToItem((y - from).coerceIn(0, to - from)) }   // no animation through 100 years
+    LaunchedEffect(model.jumpTo) { model.jumpTo?.let { val i = model.rulerIndex(it); state.scrollToItem(i, offsetOf(i)); model.jumpTo = null } }
+    fun go(i0: Int) = scope.launch { val i = i0.coerceIn(0, n - 1); state.animateScrollToItem(i, offsetOf(i)) }
+    fun jump(i0: Int) = scope.launch { val i = i0.coerceIn(0, n - 1); state.scrollToItem(i, offsetOf(i)) }   // no animation through 100 years
+    /** 100 years back or forward; among the old maps, at least one map */
+    fun jumpYears(d: Int) {
+        val cur = model.rulerIndex(model.year)
+        var i = model.rulerIndex(model.year + d)
+        if (i == cur) i += if (d > 0) 1 else -1
+        jump(i)
+    }
 
     Column(
         Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)).background(Sheet)
@@ -565,19 +581,24 @@ private fun HistoryPanel(model: AppModel) {
     ) {
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             // double arrows jump 100 years, single arrows 1 year
-            RoundButton(double = true) { jump(model.year - 100) }
-            RoundButton { go(model.year - 1) }
-            Text("${model.year}", color = TextC, fontSize = 40.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, modifier = Modifier.widthIn(min = 112.dp))
-            RoundButton(right = true) { go(model.year + 1) }
-            RoundButton(right = true, double = true) { jump(model.year + 100) }
+            RoundButton(double = true) { jumpYears(-100) }
+            RoundButton { go(model.rulerIndex(model.year) - 1) }
+            val label = yearLabel(model.year)
+            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.widthIn(min = 112.dp)) {
+                Text(ageName(model.year).uppercase(), color = Muted, fontSize = 10.sp, letterSpacing = 1.5.sp, maxLines = 1)
+                Text(label, color = TextC, fontSize = if (label.length > 8) 26.sp else if (label.length > 5) 32.sp else 40.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
+            }
+            RoundButton(right = true) { go(model.rulerIndex(model.year) + 1) }
+            RoundButton(right = true, double = true) { jumpYears(100) }
         }
         Spacer(Modifier.height(6.dp))
         BoxWithConstraints(Modifier.fillMaxWidth()) {
             val half = maxWidth / 2 - 8.dp
             LazyRow(state = state, flingBehavior = fling, contentPadding = PaddingValues(horizontal = half), modifier = Modifier.fillMaxWidth()) {
-                items(to - from + 1) { i ->
-                    val y = from + i
-                    Tick(y, Modifier.clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { go(y) })
+                items(n) { i ->
+                    val y = model.rulerYear(i)
+                    val m = Modifier.clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { go(i) }
+                    if (i < nStops) StopTick(y, m) else Tick(y, m)
                 }
             }
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(32.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
@@ -597,6 +618,37 @@ private fun RoundButton(right: Boolean = false, double: Boolean = false, onClick
         contentAlignment = Alignment.Center,
     ) { Ico(20.dp, Color(0xFFC9D1E0)) { s -> if (double) chevron2(s, right) else chevron(s, right) } }
 }
+
+/** width of an old map's stop on the History ruler */
+private val STOP_W = 72.dp
+
+/** an old map on the History ruler: a tall tick and its year */
+@Composable
+private fun StopTick(y: Int, modifier: Modifier) {
+    Box(modifier.width(STOP_W).height(58.dp)) {
+        Box(Modifier.align(Alignment.TopCenter).padding(top = 6.dp).width(2.dp).height(24.dp).background(Muted))
+        Text(
+            yearLabel(y), color = Muted, fontSize = 11.sp, softWrap = false, maxLines = 1,
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).width(STOP_W),
+            textAlign = TextAlign.Center,
+        )
+    }
+}
+
+/** name of the period of history of a year, shown over the year on the History ruler */
+fun ageName(y: Int): String = AGES.last { y >= it.first }.second
+
+/** periods of history (start year, name), named as in the atlas "World Map Through the Ages" (norway-charts), which uses the same old maps */
+private val AGES = listOf(
+    Int.MIN_VALUE to "Pré-história profunda",
+    -3000 to "Mundos antigos",
+    -800 to "Mundo clássico",
+    500 to "Mundo medieval",
+    1500 to "Início da Idade Moderna",
+    1800 to "Era dos impérios",
+    1945 to "Pós-guerra",
+    1991 to "Mundo contemporâneo",
+)
 
 @Composable
 private fun Tick(y: Int, modifier: Modifier) {

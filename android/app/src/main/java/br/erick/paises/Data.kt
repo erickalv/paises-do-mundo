@@ -132,7 +132,10 @@ class GeoData(ctx: Context) {
     /** entity index of each piece, or -1 for pieces that are not a country (e.g. Dhekelia) */
     val pieceOwner: IntArray
     val hist: List<HistRow>
+    /** first year of the History ruler (negative = BC: −500 is 500 BC); before [yearlyFrom] the ruler has one stop per old map */
     val histFrom: Int
+    /** first year the ruler shows one by one */
+    val yearlyFrom: Int
     val histTo: Int
     val modernFrom: Int
     val snapYears: IntArray
@@ -248,7 +251,7 @@ class GeoData(ctx: Context) {
         }
 
         val hj = org.json.JSONObject(ctx.assets.open("history.json").bufferedReader().readText())
-        histFrom = hj.optInt("open", hj.getInt("from")); histTo = hj.getInt("to"); modernFrom = hj.getInt("modernFrom")
+        histFrom = hj.getInt("from"); yearlyFrom = hj.optInt("open", histFrom); histTo = hj.getInt("to"); modernFrom = hj.getInt("modernFrom")
         val sj = hj.getJSONArray("snaps")
         snapYears = IntArray(sj.length()) { sj.getJSONObject(it).getInt("y") }
         val ej2 = hj.getJSONArray("eras")
@@ -356,6 +359,13 @@ class GeoData(ctx: Context) {
         }
         YearInfo(unitOfPiece, units)
     }
+}
+
+/** a year as people write it: −500 → "500 a.C.", −123000 → "123.000 a.C." */
+fun yearLabel(y: Int): String {
+    val a = kotlin.math.abs(y)
+    val n = if (a >= 10000) "%,d".format(java.util.Locale("pt", "BR"), a) else "$a"
+    return if (y < 0) "$n a.C." else n
 }
 
 /** lower case, no accents: "São Tomé" → "sao tome" */

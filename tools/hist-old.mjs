@@ -13,6 +13,7 @@ const yearly = (y0, y1, name, key, members) => Array.from({ length: y1 - y0 + 1 
 import { triangulate, polysOf } from "./tri.mjs";
 import { ISLES } from "./hist-isles.mjs";
 import { FIX1900 } from "./hist-fixes.mjs";
+import { ANCIENT, hbFile, TR_OLD, FIX_OLD, OWN_OLD } from "./hist-ancient.mjs";
 
 // units the old maps lack, made of today's provinces (same list and order as hist_overlay.py)
 const OVR = JSON.parse(fs.readFileSync(new URL("./hist-overrides.json", import.meta.url), "utf8"));
@@ -27,7 +28,10 @@ const inRing = (pt, ring) => {
 const inPoly = (pt, poly) => inRing(pt, poly[0]) && !poly.slice(1).some((h) => inRing(pt, h));
 
 const NORTH1866 = ["Anhalt", "Duchy of Brunswick", "Duchy of Holstein", "Duchy of Nassau", "Duchy of Schleswig", "Electorate of Hesse", "Free City of Bremen", "Free City of Hamburg", "Free City of Lübeck", "Grand Duchy of Oldenburg", "Kingdom of Hanover", "Kingdom of Saxony", "Lippe", "Mecklenburg-Schwerin", "Mecklenburg-Strelitz", "Schaumburg-Lippe", "Thuringian states", "Waldeck"];
+// mapas antigos (hist-ancient.mjs): cada um vale até o ano anterior ao seguinte; o de 800 até 839
+const ANCIENT_SNAPS = ANCIENT.map(([y], i) => [y, y, i + 1 < ANCIENT.length ? ANCIENT[i + 1][0] - 1 : 839]);
 export const SNAPS = [
+  ...ANCIENT_SNAPS,
   [1900, 840, 1912], [1914, 1913, 1919],
   [1920, 1920, 1929], [1930, 1930, 1937], [1938, 1938, 1944], [1945, 1945, 1945],
 ];
@@ -101175,11 +101179,13 @@ export function buildSnapshots(OUT) {
   fs.mkdirSync(OUT + "/hist", { recursive: true });
   const out = [];
   for (const [sy, p0, p1] of SNAPS) {
-    const g = JSON.parse(fs.readFileSync(`dl/hb/world_${sy}.geojson`, "utf8"));
+    const g = JSON.parse(fs.readFileSync(`dl/hb/world_${hbFile(sy)}.geojson`, "utf8"));
     const keys = [], keyIndex = new Map(), subj = [], polys = [];
     g.features.forEach((f, i) => {
-      const raw = f.properties.NAME;
-      const key = raw && raw.trim() ? raw : (raw && sy === 1815 ? "__UKNL" : "_null_" + i);
+      const raw = f.properties.NAME, sb = f.properties.SUBJECTO;
+      // in the old maps a blank NAME takes SUBJECTO, and "?" is no name (same rule as hist_overlay.py)
+      const key = raw && raw.trim() && !(sy < 840 && raw.trim() === "?") ? raw
+        : sy < 840 && sb && /[A-Za-z]{2}/.test(sb) ? sb.trim() : sy < 840 ? "_null_old" : (raw && sy === 1815 ? "__UKNL" : "_null_" + i);
       if (!keyIndex.has(key)) { keyIndex.set(key, keys.length); keys.push(key); subj.push(f.properties.SUBJECTO || ""); polys.push([]); }
       f.id = i; f.properties._u = keyIndex.get(key);
       const geom = f.geometry;
@@ -101326,16 +101332,20 @@ export function buildEras(snaps) {
   const missing = new Set();
   snaps.forEach((sn, si) => {
     const evs = (EVENTS[sn.sy] || []).slice().sort((a, b) => a.y - b.y);
+    const ancient = sn.sy < 840;
+    // old maps: land the map leaves out and its unnamed land are one unit (no border between them), then the checked fixes
+    if (ancient) evs.push({ y: sn.sy, m: [null, "blank", ["_null_old", "_none"]] }, ...(FIX_OLD[sn.sy] || []).map((e) => ({ y: sn.sy, ...e })));
+    let last = null;
     for (const e of evs) {
       for (const k of Object.keys(e.r || {}).concat(Object.keys(e.f || {}))) if (!sn.units.some((u) => u.key === k)) missing.add(sn.sy + ":" + k);
       if (e.m) for (const k of e.m[2]) if (!sn.units.some((u) => u.key === k)) missing.add(sn.sy + ":" + k);
     }
-    let last = null;
-    for (let y = sn.p0; y <= sn.p1; y++) {
+    for (let y = sn.p0; y <= (ancient ? sn.p0 : sn.p1); y++) {
       const idx = new Map(sn.units.map((u, i) => [u.key, i]));
       const unitOf = sn.units.map((_, i) => i);            // snapshot unit -> group root
-      const name = sn.units.map((u) => (u.key.startsWith("_null_") || u.key === "_none" ? null : u.key === "__UKNL" ? "Reino Unido dos Países Baixos" : translate(u.key)));
-      const flag = sn.units.map((u) => (u.key === "__UKNL" ? "x:nl" : flagFor(u.key, u.subj, y)));
+      const name = sn.units.map((u) => (u.key.startsWith("_null_") || u.key === "_none" ? null : u.key === "__UKNL" ? "Reino Unido dos Países Baixos"
+        : ancient ? (TR_OLD[u.key] ?? (missing.add(sn.sy + ": no translation " + u.key), u.key)) : translate(u.key)));
+      const flag = sn.units.map((u) => (u.key === "__UKNL" ? "x:nl" : ancient ? "blank" : flagFor(u.key, u.subj, y)));
       const root = (i) => { while (unitOf[i] !== i) i = unitOf[i]; return i; };
       const own = sn.units.map(() => undefined);
       for (const e of evs) {
@@ -101364,7 +101374,7 @@ export function buildEras(snaps) {
         if (nm && y < 1707) nm = nm.replace(/Grã-Bretanha/g, "Inglaterra").replace(/Britânicas/g, "Inglesas").replace(/britânicas/g, "inglesas").replace(/britânicos/g, "ingleses").replace(/britânica/g, "inglesa").replace(/britânico/g, "inglês"); // antes do Ato de União (1/mai/1707)
         let fl = y < 1707 && (flag[r] === "x:gb" || flag[r] === "h:gb1707") ? "h:england" : y < 1801 && flag[r] === "x:gb" ? "h:gb1707" : y < 1785 && flag[r] === "x:es" ? "blank" : y < 1790 && (flag[r] === "x:fr" || flag[r] === "h:fr_bourbon") ? (y < 1661 ? "h:fr_lys" : "h:fr_royal") : y < 1794 && flag[r] === "x:fr" ? "h:fr1790" : flag[r]; // França antes de 1790: azul com flores-de-lis douradas; de 1661 (ordem de Luís XIV) branca com as armas reais (Wikipedia: Flag of the Kingdom of France) // tricolor invertida até 15/fev/1794; Espanha: bicolor naval de 28/mai/1785 (antes, branca com as armas reais) // Union Jack sem a cruz de São Patrício antes de 1/jan/1801
         if (fl === "blank" && nm) { const nf = NAMEFLAG.find(([re, a, b]) => y >= a && y <= b && re.test(nm)); if (nf) fl = nf[3]; } // bandeiras conferidas para unidades sem bandeira (ver NAMEFLAG)
-        let ow = !nm ? null : own[r] !== undefined ? own[r] : ownerFor(sn.units[r].key, nm, flag[r], y);
+        let ow = !nm ? null : own[r] !== undefined ? own[r] : ancient ? (OWN_OLD[sn.sy]?.[sn.units[r].key] ?? null) : ownerFor(sn.units[r].key, nm, flag[r], y);
         if (y < 1801 && (ow === "Reino Unido" || ow === "Grã-Bretanha")) ow = "Reino da Grã-Bretanha";
         if (y < 1707 && (ow === "Inglaterra" || ow === "Reino da Grã-Bretanha")) ow = "Reino da Inglaterra"; // antes do Ato de União (1/mai/1707)
         if (y >= 1649 && y <= 1659 && ow === "Reino da Inglaterra") ow = y < 1653 ? "Commonwealth da Inglaterra" : "Commonwealth da Inglaterra, Escócia e Irlanda"; // monarquia abolida em 1649; Restauração em mai/1660
@@ -101373,7 +101383,7 @@ export function buildEras(snaps) {
       const map = sn.units.map((_, i) => code.get(root(i)));
       const sig = JSON.stringify([units, map]);
       if (last && last.sig === sig) { last.era.y1 = y; continue; }
-      const era = { y0: y, y1: y, s: si, u: units, m: map };
+      const era = { y0: y, y1: ancient ? sn.p1 : y, s: si, u: units, m: map };
       eras.push(era);
       last = { sig, era };
     }

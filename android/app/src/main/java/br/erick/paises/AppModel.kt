@@ -415,6 +415,19 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         for (y in maxOf(data.modernFrom, data.histFrom)..data.histTo) out += y..y
         out
     }
+    /** index of the step holding year [y] */
+    private fun a2i(y: Int): Int = steps.indexOfFirst { y in it }.coerceAtLeast(0)
+
+    /** History ruler: one stop per old map before the yearly years, then one item per year */
+    val rulerStops: List<IntRange> by lazy { steps.filter { it.first < data.yearlyFrom } }
+    val rulerSize: Int get() = rulerStops.size + (data.histTo - data.yearlyFrom + 1)
+    fun rulerYear(i: Int): Int = if (i < rulerStops.size) rulerStops[i].first else data.yearlyFrom + (i - rulerStops.size)
+    fun rulerIndex(y: Int): Int {
+        if (y >= data.yearlyFrom) return rulerStops.size + (minOf(y, data.histTo) - data.yearlyFrom)
+        val k = rulerStops.indexOfFirst { y in it }
+        return if (k >= 0) k else if (y < data.histFrom) 0 else rulerStops.size
+    }
+
     /** name at a point → the years it keeps that name, so moving the ruler does not search again */
     private val periodCache = HashMap<String, IntRange>()
 
@@ -425,7 +438,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (i0 < 0) return null
         if (!pk.known) {
             // an unknown place: the first later year in which the map shows something there
-            for (i in i0 + 1 until steps.size) if (nameAt(p, steps[i].first).isNotEmpty()) return "Aparece no mapa em ${steps[i].first}"
+            for (i in i0 + 1 until steps.size) if (nameAt(p, steps[i].first).isNotEmpty()) return "Aparece no mapa em ${yearLabel(steps[i].first)}"
             return null
         }
         val key = "${p[0]},${p[1]}|${pk.name}"
@@ -435,11 +448,22 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             while (b < steps.size - 1 && nameAt(p, steps[b + 1].first) == pk.name) b++
             (steps[a].first..steps[b].last).also { periodCache[key] = it }
         }
-        val from = if (r.first <= data.histFrom) "antes de ${data.histFrom}" else "${r.first}"
+        val oldMaps = r.first < data.yearlyFrom
+        if (oldMaps) {
+            // old maps: one per stop, so name the maps, not years
+            val a = yearLabel(r.first)
+            return when {
+                r.last < data.yearlyFrom && steps[a2i(r.first)] == steps[a2i(r.last)] -> "Só no mapa de $a"
+                r.last < data.yearlyFrom -> "Nos mapas de $a a ${yearLabel(steps[a2i(r.last)].first)}"
+                r.last >= data.histTo -> "Desde o mapa de $a"
+                else -> "Do mapa de $a até ${yearLabel(r.last)}"
+            }
+        }
+        val from = if (r.first <= data.histFrom) "antes de ${yearLabel(data.histFrom)}" else yearLabel(r.first)
         return when {
             r.last >= data.histTo -> "desde $from"
-            r.first == r.last -> "só em ${r.first}"
-            else -> "de $from a ${r.last}"
+            r.first == r.last -> "só em ${yearLabel(r.first)}"
+            else -> "de $from a ${yearLabel(r.last)}"
         }.replaceFirstChar { it.uppercaseChar() }
     }
 
@@ -482,7 +506,17 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     // ---------- search of every territory ----------
     /** Goes to a territory from the search: the nearest year in which it exists, the globe turned to it and the territory selected. */
     fun goToTerritory(t: GeoData.Territory, host: GlobeHost) {
-        val years = t.years.flatMap { it.toList() }.sortedBy { kotlin.math.abs(it - year) }
+        // the years of each period nearest to the current one (an old map's period can span thousands of years)
+        val cand = ArrayList<Int>()
+        for (r in t.years) {
+            val c = year.coerceIn(r.first, r.last)
+            for (d in 0 until 400) {
+                if (c - d < r.first && c + d > r.last) break
+                if (c - d >= r.first) cand += c - d
+                if (d > 0 && c + d <= r.last) cand += c + d
+            }
+        }
+        val years = cand.sortedBy { kotlin.math.abs(it - year) }
         for (y in years.take(400)) {
             val info = data.yearInfo(y)
             val u = info.units.firstOrNull { it.name == t.name } ?: continue

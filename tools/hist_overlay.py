@@ -6,14 +6,26 @@ borders of a year always close, follow the real coastline and never run over the
 Output: data/android/frag_<year>.geojson with properties u (unit index, same order as hist-old.mjs;
 land no unit covers goes to an extra last unit "_none").
 """
-import json, os, sys, time
+import json, os, re, sys, time
 from shapely.geometry import shape, mapping
 from shapely.strtree import STRtree
 from shapely.validation import make_valid
 from shapely.ops import unary_union
 from shapely import prepared
 
-YEARS = [int(a) for a in sys.argv[1:]] or [1600, 1650, 1700, 1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945]
+ANCIENT = [-123000, -10000, -8000, -5000, -4000, -3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1, 100, 200, 300, 400, 500, 600, 700, 800]
+def hbfile(y):  # world_bc500.geojson = 500 a.C.
+    return f"bc{-y}" if y < 0 else str(y)
+def hbkey(raw, subj, year, i):
+    """unit key of a feature: its NAME; in the old maps a blank NAME takes SUBJECTO (same rule as hist-old.mjs)"""
+    if raw and raw.strip() and not (year < 840 and raw.strip() == "?"):
+        return raw
+    if year < 840 and subj and re.search(r"[A-Za-z]{2}", subj):
+        return subj.strip()
+    if year < 840:
+        return "_null_old"  # all unnamed land of an old map is one unit, so no border runs between unnamed areas
+    return "__UKNL" if raw and year == 1815 else f"_null_{i}"
+YEARS = [int(a) for a in sys.argv[1:]] or ANCIENT + [1600, 1650, 1700, 1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945]
 
 def polys_only(g):
     g = make_valid(g)
@@ -44,11 +56,10 @@ print("provinces", len(provinces), round(time.time() - t0, 1), "s", flush=True)
 
 for year in YEARS:
     t1 = time.time()
-    hb = json.load(open(f"dl/hb/world_{year}.geojson"))
+    hb = json.load(open(f"dl/hb/world_{hbfile(year)}.geojson"))
     keys, key_index, unit_of_feat, geoms = [], {}, [], []
     for i, f in enumerate(hb["features"]):
-        raw = f["properties"].get("NAME")
-        key = raw if raw and raw.strip() else ("__UKNL" if raw and year == 1815 else f"_null_{i}")
+        key = hbkey(f["properties"].get("NAME"), f["properties"].get("SUBJECTO"), year, i)
         if key not in key_index:
             key_index[key] = len(keys)
             keys.append(key)
@@ -160,7 +171,7 @@ for year in YEARS:
                 shp = box(*c["bbox"])
             else:
               if c["map"] not in HB_CACHE:
-                  HB_CACHE[c["map"]] = json.load(open(f"dl/hb/world_{c['map']}.geojson"))
+                  HB_CACHE[c["map"]] = json.load(open(f"dl/hb/world_{hbfile(c['map'])}.geojson"))
               src = HB_CACHE[c["map"]]
               shp = unary_union([shape(f["geometry"]).buffer(0) for f in src["features"] if f["properties"].get("NAME") == c["name"]]).buffer(0)
             new = []

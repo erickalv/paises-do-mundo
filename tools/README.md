@@ -17,7 +17,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 3. `python3 hist_overlay.py`: mapas históricos refeitos sobre as províncias de hoje.
 4. `python3 fill_overlay.py`: formas usadas para pintar de amarelo a unidade tocada na História.
 5. `node gen-hist-flags.mjs`: bandeiras históricas.
-6. `node build-android-assets.mjs`: grava `globe.bin`, `entities.json`, `pieces.json`, `history.json`, `hist/` e `flags/`.
+6. `node build-android-assets.mjs PASTA_DE_SAIDA`: grava `globe.bin`, `entities.json`, `pieces.json`, `history.json`, `hist/` e `flags/`.
 7. `python3 gen-hist-leaders.py ARCHIGOS.tsv REIGN_leader_list.csv codelist.csv`: grava `leaders.json` (líderes, cargos, tipo de território e sistema de governo).
 8. `python3 religion/gen-religion.py [--report]`: grava `religion.json` (religião de cada território de 849 em diante, pelas regras e fontes de `religion/rules.txt`).
 
@@ -27,6 +27,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 |---|---|
 | `hist-modern.mjs` | Unidades de 1946 a 2026, feitas de peças modernas. |
 | `hist-old.mjs` | Eventos antes de 1946: renomeações, bandeiras, fusões, ano a ano. |
+| `hist-ancient.mjs` | Mapas antigos do historical-basemaps (123.000 a.C. a 800): traduções (TR_OLD), correções conferidas por mapa (FIX_OLD) e "pertence a" (OWN_OLD). Cada correção traz a fonte em comentário (W = Wikipedia, C = Cliopatria). |
 | `hist-names.mjs` | Traduções, bandeiras e "pertence a" das unidades históricas. |
 | `hist-isles.mjs`, `hist-overrides.json` | Ilhas e correções que os mapas antigos deixam sem dono. |
 | `tri.mjs` | Triangulação de polígonos sobre a esfera. |

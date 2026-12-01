@@ -412,7 +412,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
             if (x < 0 || x > width || y < 0 || y > height) continue
-            val label = "${e.year} · ${e.name}"
+            val label = "${yearLabel(e.year)} · ${e.name}"
             val tp = if (e.recent) evText else evTextOld
             val box = floatArrayOf(x - 6 * d, y - 8 * d, x + 10 * d + tp.measureText(label), y + 8 * d)
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
