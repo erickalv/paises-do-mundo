@@ -28,6 +28,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 | `hist-modern.mjs` | Unidades de 1946 a 2026, feitas de peças modernas. |
 | `hist-old.mjs` | Eventos antes de 1946: renomeações, bandeiras, fusões, ano a ano. |
 | `hist-ancient.mjs` | Mapas antigos do historical-basemaps (123.000 a.C. a 800): traduções (TR_OLD), correções conferidas por mapa (FIX_OLD) e "pertence a" (OWN_OLD). Cada correção traz a fonte em comentário (W = Wikipedia, C = Cliopatria). |
+| `gen-sa-natives.py`, `hist-sa.mjs` | Povos nativos da América do Sul (mapa de 1492 do historical-basemaps) e terras indígenas até a conquista (Pampa, Patagônia, Araucanía, Uruguai). Só é preciso rodar de novo quando mudar o mapa de 1900: tire as chaves `SA ` de `hist-overrides.json`, deixe `hist-sa.mjs` com `export const SA_NATIVES = [];`, rode os passos 3, 4 e 6, depois `python3 gen-sa-natives.py PASTA_DE_SAIDA/history.json` e os passos 3, 4 e 6 de novo. |
 | `hist-names.mjs` | Traduções, bandeiras e "pertence a" das unidades históricas. |
 | `hist-isles.mjs`, `hist-overrides.json` | Ilhas e correções que os mapas antigos deixam sem dono. |
 | `tri.mjs` | Triangulação de polígonos sobre a esfera. |

@@ -2,6 +2,7 @@
 // Eventos do mapa de 1900 (anos 840–1912), somados ao fim de EVENTS[1900]: no mesmo ano vencem os anteriores.
 // Unidades novas (chaves "UA ...", etc.) vêm de hist-overrides.json. Antes de 849 nada muda: as chaves novas
 // voltam para a unidade de onde saíram.
+import { SA_NATIVES } from "./hist-sa.mjs";
 const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, ...e }));
 const named = (y0, y1, key, name, flag = "blank") => perYear(y0, y1, { r: { [key]: name }, f: { [key]: flag }, o: { [key]: null } });
 const join = (y0, y1, root, ...keys) => perYear(y0, y1, { m: [null, null, [root, ...keys]] });
@@ -177,4 +178,21 @@ const PUNJAB = [
   ...join(1809, 1912, "British Raj", PB),
 ];
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB];
+
+// Povos nativos da América do Sul (mapa de 1492 do historical-basemaps, recortados por gen-sa-natives.py): aparecem de 1400 a
+// 1599 só onde o nosso mapa tinha nome genérico ("povos indígenas", "Reino de Cusco e outros povos") ou o Inca fora da área
+// inca do mapa de 1530; na Pampa, Patagônia, Araucanía e Uruguai seguem indígenas até a conquista (anos e fontes em
+// gen-sa-natives.py). Nos outros anos cada pedaço volta à unidade de onde saiu. Pedaços com o mesmo nome viram uma unidade só.
+const SAN = [];
+for (let y = 840; y <= 1912; y++) {
+  const byParent = new Map(), byName = new Map();
+  for (const [key, parent, rng] of SA_NATIVES) {
+    const name = rng.find(([a, b]) => a <= y && y <= b)?.[2];
+    if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
+    else { if (!byParent.has(parent)) byParent.set(parent, []); byParent.get(parent).push(key); }
+  }
+  for (const [parent, keys] of byParent) SAN.push({ y, y1: y, m: [null, null, [parent, ...keys]] });
+  for (const [name, keys] of byName) SAN.push({ y, y1: y, r: { [keys[0]]: name }, f: { [keys[0]]: "blank" }, o: { [keys[0]]: null }, ...(keys.length > 1 ? { m: [null, null, keys] } : {}) });
+}
+
+export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN];

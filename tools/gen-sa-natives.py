@@ -1,0 +1,107 @@
+"""Povos nativos da América do Sul (mapa de 1492 do historical-basemaps) como unidades do mapa de 1900.
+
+Uso (na pasta de trabalho, depois de hist_overlay.py e build-android-assets.mjs SEM as chaves "SA "):
+  python3 gen-sa-natives.py <history.json>
+Grava em hist-overrides.json uma entrada "cut" por (povo, unidade de onde sai a terra) e escreve hist-sa.mjs com os anos
+em que cada povo aparece. Regra: entre 1400 e 1599, só onde o nosso mapa tem um nome genérico ("povos indígenas",
+"Reino de Cusco e outros povos"...) ou o Império Inca fora da área inca do mapa de 1530 (o Inca só chegou ao norte da
+Argentina e ao centro do Chile: en.wikipedia "Inca", "Incas in Central Chile"). Fora disso a terra volta à unidade de origem.
+Nas províncias de GROUPS (terras que ficaram indígenas depois da chegada dos europeus) os anos vêm da tabela, com as fontes.
+"""
+import json, re, sys
+from shapely.geometry import shape
+from shapely.strtree import STRtree
+from shapely.ops import unary_union
+
+HIST = json.load(open(sys.argv[1]))
+OVR_PATH = "hist-overrides.json"
+raw = open(OVR_PATH).read(); OVR = json.loads(raw)
+OVR["1900"] = [o for o in OVR["1900"] if not o["key"].startswith("SA ")]
+frag = json.load(open("data/android/frag_1900.geojson"))
+keys = frag["keys"] + ["_none"]
+assert not any(k.startswith("SA ") for k in keys), "rode hist_overlay.py 1900 sem as chaves SA antes"
+fg = [shape(f["geometry"]) for f in frag["features"]]; fu = [f["properties"]["u"] for f in frag["features"]]
+tree = STRtree(fg)
+hb = json.load(open("dl/hb/world_1492.geojson"))
+inca = unary_union([shape(f["geometry"]).buffer(0) for f in json.load(open("dl/hb/world_1530.geojson"))["features"] if f["properties"].get("NAME") == "Inca Empire"])
+si = [s["y"] for s in HIST["snaps"]].index(1900)
+eras = [e for e in HIST["eras"] if e["s"] == si]
+MIN_AREA = 0.4  # graus²: povos e pedaços menores ficam com a unidade de origem
+PLACE = re.compile(r"povos indígenas|outros povos|Reino de Cusco|povos$|^\?$")
+INCA = re.compile(r"Império Inca")
+groups = {}
+for f in hb["features"]:
+    n = f["properties"].get("NAME"); g = f.get("geometry")
+    if not n or not g: continue
+    s = shape(g).buffer(0); c = s.representative_point()
+    if not (-82 < c.x < -34 and -56 < c.y < 13): continue
+    groups[n] = unary_union([groups[n], s]) if n in groups else s
+LABEL = {"Wallmapu (Mapuche)": "Wallmapu (mapuches)", "Aónikenk (Tehuelche)": "Aónikenk (tehuelches)", "Tekohá (Guarani)": "Tekohá (guaranis)",
+         "Mebêngôkre (Kayapó)": "Mebêngôkre (caiapós)", "Magüta/Ticuna": "Magüta (ticunas)", "Lokono (Arawak)": "Lokono (aruaques)",
+         "Caribbean hunter-gatherers": "Caçadores-coletores do Caribe", "Yihamwo (Yagua)": "Yihamwo (yaguas)",
+         "Awaeté (Asurini of the Xingu)": "Awaeté (assurinis do Xingu)", "Buglé and Ngäbé": "Buglés e ngäbes"}
+PUEL = "Puelmapu (mapuches, ranqueles e tehuelches)"
+# Terras indígenas independentes depois de 1532 (en.wikipedia). None = o nome do povo no mapa de 1492; "gen" = a regra geral acima.
+# Conquest of the Desert ("1870s – 1884", Puelmapu = Patagônia e Pampa): fim da 1ª varredura "by December 1878", Choele Choel em
+# 1879; Neuquén conquistado "within a year" depois da campanha de 1881; última batalha em 18/out/1884 e rendição dois meses depois
+# no Chubut. Occupation of Araucanía (1861–1883; Villarrica refundada em 1/jan/1883); Arauco War (Curalaba em 1598 e destruição
+# das Sete Cidades). History of Uruguay (Colônia do Sacramento em 1680; charruas, chanás e guaranis no séc. XVI).
+GROUPS = {
+    "Pampa": (["AR-L", "AR-R"], [[1400, 1599, None], [1600, 1878, PUEL]]),
+    "Neuquen": (["AR-Q"], [[1400, 1599, None], [1600, 1881, PUEL]]),
+    "Patagonia": (["AR-U", "AR-Z"], [[1400, 1599, None], [1600, 1883, PUEL]]),
+    "Araucania": (["CL-AR"], ["gen", [1599, 1882, "Wallmapu (mapuches independentes)"]]),
+    "Uruguay": (["UY-AR", "UY-SA", "UY-PA", "UY-RN", "UY-SO", "UY-CO", "UY-SJ", "UY-MO", "UY-CA", "UY-FD", "UY-FS", "UY-DU", "UY-TA", "UY-RV",
+                 "UY-CL", "UY-TT", "UY-LA", "UY-MA", "UY-RO"], [[1400, 1679, None]]),
+}
+adm = {f["properties"]["iso_3166_2"]: shape(f["geometry"]).buffer(0) for f in json.load(open("dl/admin1.geojson"))["features"]}
+GSHP = {g: unary_union([adm[i] for i in isos]) for g, (isos, _) in GROUPS.items()}
+GSHP_ALL = unary_union(list(GSHP.values()))
+ALL_G = [i for isos, _ in GROUPS.values() for i in isos]
+entries, rows = [], []
+for n, s in sorted(groups.items()):
+    share = {}
+    for i in tree.query(s, predicate="intersects"):
+        a = s.intersection(fg[i]).area
+        if a > 0: share[keys[fu[i]]] = share.get(keys[fu[i]], 0) + a
+    tot = sum(share.values())
+    if tot < MIN_AREA: continue
+    in_inca = s.intersection(inca).area / s.area > 0.5
+    for parent, a in sorted(share.items(), key=lambda kv: -kv[1]):
+        if a < MIN_AREA: continue  # retalhos
+        if parent == "_none": continue
+        pidx = keys.index(parent)
+        gen = []
+        for e in eras:
+            nm = e["u"][e["m"][pidx]][0] or "?"
+            for y in range(max(e["y0"], 1400), min(e["y1"], 1599) + 1):
+                if PLACE.search(nm) or (INCA.search(nm) and not in_inca): gen.append(y)
+        label = LABEL.get(n, n)
+        pieces = [(None, s.difference(GSHP_ALL))] + [(g, s.intersection(GSHP[g])) for g in GROUPS]
+        for g, part in pieces:
+            pa = sum(part.intersection(fg[i]).area for i in tree.query(part, predicate="intersects") if keys[fu[i]] == parent) if not part.is_empty else 0
+            if pa < MIN_AREA: continue
+            yrs = {}
+            for r in (["gen"] if g is None else GROUPS[g][1]):
+                if r == "gen":
+                    for y in gen: yrs[y] = label
+                else:
+                    for y in range(r[0], r[1] + 1): yrs[y] = r[2] or label
+            if not yrs: continue
+            rng = []
+            for y in sorted(yrs):
+                if rng and rng[-1][1] == y - 1 and rng[-1][2] == yrs[y]: rng[-1][1] = y
+                else: rng.append([y, y, yrs[y]])
+            key = f"SA {n} | {parent}" + (f" | {g}" if g else "")
+            cut = {"map": 1492, "name": n, "from": [parent]}
+            if g: cut["iso"] = GROUPS[g][0]
+            else: cut["iso_not"] = ALL_G
+            entries.append({"key": key, "cut": cut})
+            rows.append([key, parent, rng])
+OVR["1900"] += entries
+open(OVR_PATH, "w").write(json.dumps(OVR, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
+import os
+with open(os.path.join(os.path.dirname(os.path.realpath(__file__)), "hist-sa.mjs"), "w") as fo:
+    fo.write("// Gerado por gen-sa-natives.py: povos nativos da América do Sul do mapa de 1492 do historical-basemaps (chave, unidade de origem, [ano inicial, ano final, nome]).\n")
+    fo.write("export const SA_NATIVES = [\n" + ",\n".join("  " + json.dumps(r, ensure_ascii=False) for r in rows) + ",\n];\n")
+print("povos", len(groups), "chaves", len(rows))

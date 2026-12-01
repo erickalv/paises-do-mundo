@@ -101369,7 +101369,7 @@ export function buildEras(snaps) {
         const members = sn.units.map((_, i) => i).filter((i) => root(i) === r);
         const big = members.reduce((a, b) => (sn.units[b].sr > sn.units[a].sr ? b : a));
         const sr = members.reduce((s, i) => s + sn.units[i].sr, 0);
-        const ll = sn.units[big].ll.map((v) => +v.toFixed(2));
+        const ll = (sn.units[big].ll ?? members.map((i) => sn.units[i].ll).find((v) => v) ?? [0, 0]).map((v) => +v.toFixed(2)); // a cut with no land left has no label point
         let nm = sr > 0 ? name[r] : null; // a unit left with no land (all of it given to other units) is hidden
         if (nm && y < 1707) nm = nm.replace(/Grã-Bretanha/g, "Inglaterra").replace(/Britânicas/g, "Inglesas").replace(/britânicas/g, "inglesas").replace(/britânicos/g, "ingleses").replace(/britânica/g, "inglesa").replace(/britânico/g, "inglês"); // antes do Ato de União (1/mai/1707)
         let fl = y < 1707 && (flag[r] === "x:gb" || flag[r] === "h:gb1707") ? "h:england" : y < 1801 && flag[r] === "x:gb" ? "h:gb1707" : y < 1785 && flag[r] === "x:es" ? "blank" : y < 1790 && (flag[r] === "x:fr" || flag[r] === "h:fr_bourbon") ? (y < 1661 ? "h:fr_lys" : "h:fr_royal") : y < 1794 && flag[r] === "x:fr" ? "h:fr1790" : flag[r]; // França antes de 1790: azul com flores-de-lis douradas; de 1661 (ordem de Luís XIV) branca com as armas reais (Wikipedia: Flag of the Kingdom of France) // tricolor invertida até 15/fev/1794; Espanha: bicolor naval de 28/mai/1785 (antes, branca com as armas reais) // Union Jack sem a cruz de São Patrício antes de 1/jan/1801
