@@ -1,5 +1,107 @@
 [
 {
+"n": "Batalha de Cadesh",
+"y": -1274,
+"lat": 34.57,
+"lon": 36.52
+},
+{
+"n": "Batalha de Maratona",
+"y": -490,
+"lat": 38.118,
+"lon": 23.978
+},
+{
+"n": "Batalha das Termópilas",
+"y": -480,
+"lat": 38.796,
+"lon": 22.537
+},
+{
+"n": "Batalha de Gaugamela",
+"y": -331,
+"lat": 36.56,
+"lon": 43.44
+},
+{
+"n": "Batalha de Zama",
+"y": -202,
+"lat": 36.299,
+"lon": 9.449
+},
+{
+"n": "Destruição de Cartago",
+"y": -146,
+"lat": 36.85,
+"lon": 10.32
+},
+{
+"n": "Assassinato de Júlio César",
+"y": -44,
+"lat": 41.895,
+"lon": 12.477
+},
+{
+"n": "Batalha de Áccio",
+"y": -31,
+"lat": 38.925,
+"lon": 20.725
+},
+{
+"n": "Erupção do Vesúvio (Pompeia)",
+"y": 79,
+"lat": 40.821,
+"lon": 14.443
+},
+{
+"n": "Batalha dos Penhascos Vermelhos",
+"y": 208,
+"lat": 29.87,
+"lon": 113.63
+},
+{
+"n": "Concílio de Niceia",
+"y": 325,
+"lat": 40.43,
+"lon": 29.72
+},
+{
+"n": "Batalha de Adrianópolis",
+"y": 378,
+"lat": 41.81,
+"lon": 26.5
+},
+{
+"n": "Saque de Roma pelos visigodos",
+"y": 410,
+"lat": 41.9,
+"lon": 12.5
+},
+{
+"n": "Deposição de Rômulo Augústulo, fim do Império Romano do Ocidente",
+"y": 476,
+"lat": 44.42,
+"lon": 12.2
+},
+{
+"n": "Hégira de Maomé a Medina",
+"y": 622,
+"lat": 24.47,
+"lon": 39.61
+},
+{
+"n": "Batalha de Poitiers (Tours)",
+"y": 732,
+"lat": 46.781,
+"lon": 0.541
+},
+{
+"n": "Batalha de Talas",
+"y": 751,
+"lat": 42.52,
+"lon": 72.24
+},
+{
 "n": "Fundação da dinastia Song",
 "y": 960,
 "lat": 34.8,
@@ -72,6 +174,12 @@
 "lon": -74.48
 },
 {
+"n": "Tratado de Tordesilhas",
+"y": 1494,
+"lat": 41.5,
+"lon": -5.0
+},
+{
 "n": "Vasco da Gama chega a Calicute",
 "y": 1498,
 "lat": 11.25,
@@ -82,6 +190,12 @@
 "y": 1500,
 "lat": -16.9,
 "lon": -39.25
+},
+{
+"n": "Batalha de Lepanto",
+"y": 1571,
+"lat": 38.25,
+"lon": 21.25
 },
 {
 "n": "Derrota da Armada Espanhola",
@@ -102,10 +216,100 @@
 "lon": 116.39
 },
 {
+"n": "Paz de Vestfália",
+"y": 1648,
+"lat": 51.96,
+"lon": 7.63
+},
+{
 "n": "Batalha de Viena",
 "y": 1683,
 "lat": 48.24,
 "lon": 16.34
+},
+{
+"n": "Batalha de Plassey",
+"y": 1757,
+"lat": 23.8,
+"lon": 88.25
+},
+{
+"n": "Declaração de Independência dos EUA",
+"y": 1776,
+"lat": 39.949,
+"lon": -75.15
+},
+{
+"n": "Tomada da Bastilha",
+"y": 1789,
+"lat": 48.853,
+"lon": 2.369
+},
+{
+"n": "Batalha de Waterloo",
+"y": 1815,
+"lat": 50.678,
+"lon": 4.412
+},
+{
+"n": "Independência do Brasil",
+"y": 1822,
+"lat": -23.585,
+"lon": -46.609
+},
+{
+"n": "Batalha de Ayacucho",
+"y": 1824,
+"lat": -13.04,
+"lon": -74.13
+},
+{
+"n": "Tratado de Nanquim",
+"y": 1842,
+"lat": 32.06,
+"lon": 118.8
+},
+{
+"n": "Restauração Meiji",
+"y": 1868,
+"lat": 35.025,
+"lon": 135.762
+},
+{
+"n": "Lei Áurea, fim da escravidão no Brasil",
+"y": 1888,
+"lat": -22.9,
+"lon": -43.17
+},
+{
+"n": "Assassinato de Francisco Fernando em Sarajevo",
+"y": 1914,
+"lat": 43.858,
+"lon": 18.429
+},
+{
+"n": "Revolução de Outubro",
+"y": 1917,
+"lat": 59.94,
+"lon": 30.31
+},
+{
+"n": "Bombas atômicas de Hiroshima e Nagasaki",
+"y": 1945,
+"lat": 34.395,
+"lon": 132.455
+},
+{
+"n": "Partição da Índia",
+"y": 1947,
+"lat": 31.6,
+"lon": 74.57
+},
+{
+"n": "Queda do Muro de Berlim",
+"y": 1989,
+"lat": 52.516,
+"lon": 13.377
 },
 {
 "n": "Ataques de 11 de setembro",

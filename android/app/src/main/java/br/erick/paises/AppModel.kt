@@ -202,7 +202,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (cityKey != year) { cityKey = year; cityCache = allCities.filter { it.year <= year && year <= it.end } }
         return cityCache
     }
-    /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one */
+    /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one (on an old map's stop, the years of that map) */
     var showEvents by mutableStateOf(prefs.getBoolean("events", false))
     fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
     private var eventKey = Int.MIN_VALUE
@@ -212,8 +212,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (mode != Mode.HISTORY || !showEvents) return emptyList()
         if (eventKey != year) {
             eventKey = year
-            eventCache = allEvents.filter { it.year in (year - EVENT_SPAN + 1)..year }
-                .map { HistEvent(it.name, it.year, it.lon, it.lat, it.year == year) }.sortedByDescending { it.year }
+            // an old map stands for many years: its stop shows the events of all of them, all bright
+            val stop = if (year < data.yearlyFrom) rulerStops.firstOrNull { year in it } else null
+            val span = stop ?: (year - EVENT_SPAN + 1)..year
+            eventCache = allEvents.filter { it.year in span }
+                .map { HistEvent(it.name, it.year, it.lon, it.lat, if (stop != null) true else it.year == year) }.sortedByDescending { it.year }
         }
         return eventCache
     }
