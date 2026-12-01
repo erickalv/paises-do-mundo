@@ -302,7 +302,7 @@ class GeoData(ctx: Context) {
         a
     }
 
-    private val fills = object : android.util.LruCache<Int, FillMesh>(3) {
+    private val fills = object : android.util.LruCache<Int, FillMesh>(8) {
         override fun create(key: Int): FillMesh = FillMesh(appCtx.assets.open("hist/f${snapYears[key]}.bin").use { it.readBytes() })
     }
     /** fill shapes of historical map number [snap] (loaded on first use) */

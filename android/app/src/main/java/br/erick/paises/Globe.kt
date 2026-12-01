@@ -368,7 +368,10 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val blank = Paint().apply { color = Color.parseColor("#F4F4F2") }
     private val flagBorder = Paint().apply { color = Color.parseColor("#2A2F3A") }
     private val bmpPaint = Paint(Paint.FILTER_BITMAP_FLAG)
-    private val cache = LruCache<String, Bitmap>(160)
+    private val cache = LruCache<String, Bitmap>(640)   // every flag of the data fits (72×54 each), so scrubbing the years decodes each one once
+    /** text layout of a label (wrapped lines and size), kept between frames: measuring hundreds of labels on each frame made the History tab stutter */
+    private class Measured(val names: List<String>, val subs: List<String>, val nameH: Float, val h: Float, val w: Float)
+    private val measured = LruCache<String, Measured>(1500)
     private val tmp = DoubleArray(3)
     private val rect = RectF()
     private val arrow = Path()
@@ -407,7 +410,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
-        for (e in events.sortedByDescending { it.year }) {
+        for (e in events) {   // already newest first
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
@@ -505,14 +508,20 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val maxW = min(280 * d, width - 24 * d)
             val avail = maxW - pad * 2.4f - fwE
             // long names and second lines wrap, so a label never runs off the screen
-            val names = wrap(it.name, text, avail - iw)
-            val sub = it.sub
-            val subs = if (sub == null) emptyList() else wrap(sub, subText, avail)
             val lineN = text.textSize + 3 * d
-            val nameH = fh + (names.size - 1) * lineN
-            val h = nameH + 2 * pad + subs.size * (subText.textSize + 3 * d) + if (subs.isEmpty()) 0f else 3 * d
-            val nameW = names.maxOf { l -> text.measureText(l) } + iw
-            var w = pad + fwE + max(nameW, subs.maxOfOrNull { l -> subText.measureText(l) } ?: 0f) + pad * 1.4f
+            val mKey = "${it.name}\u0001${it.sub}\u0001$fwE\u0001$iw\u0001$maxW"
+            val m = measured.get(mKey) ?: run {
+                val names = wrap(it.name, text, avail - iw)
+                val sub = it.sub
+                val subs = if (sub == null) emptyList() else wrap(sub, subText, avail)
+                val nameH = fh + (names.size - 1) * lineN
+                val h = nameH + 2 * pad + subs.size * (subText.textSize + 3 * d) + if (subs.isEmpty()) 0f else 3 * d
+                val nameW = names.maxOf { l -> text.measureText(l) } + iw
+                Measured(names, subs, nameH, h, pad + fwE + max(nameW, subs.maxOfOrNull { l -> subText.measureText(l) } ?: 0f) + pad * 1.4f)
+                    .also { mm -> measured.put(mKey, mm) }
+            }
+            val names = m.names; val subs = m.subs; val nameH = m.nameH; val h = m.h
+            var w = m.w
             val open = !it.info.isNullOrEmpty() && it.key == openKey
             // open label: the info rows hang below the name, inside the same shape
             val rows = if (!open) emptyList() else it.info!!.map { (k, v) -> wrap(k, rowKey, maxW - 2 * pad) to wrap(v, rowVal, maxW - 2 * pad) }

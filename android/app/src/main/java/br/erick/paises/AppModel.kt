@@ -194,12 +194,29 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History tab: layer of cities, each shown from the year it was founded (assets/cities.json, years checked on Wikipedia) */
     var showCities by mutableStateOf(prefs.getBoolean("cities", false))
     fun toggleCities() { showCities = !showCities; prefs.edit().putBoolean("cities", showCities).apply() }
-    fun cities(): List<City> = if (mode == Mode.HISTORY && showCities) allCities.filter { it.year <= year && year <= it.end } else emptyList()
+    // the layers are asked for on every frame of the globe: the lists are kept while the year stays the same
+    private var cityKey = Int.MIN_VALUE
+    private var cityCache: List<City> = emptyList()
+    fun cities(): List<City> {
+        if (mode != Mode.HISTORY || !showCities) return emptyList()
+        if (cityKey != year) { cityKey = year; cityCache = allCities.filter { it.year <= year && year <= it.end } }
+        return cityCache
+    }
     /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one */
     var showEvents by mutableStateOf(prefs.getBoolean("events", false))
     fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
-    fun events(): List<HistEvent> = if (mode == Mode.HISTORY && showEvents)
-        allEvents.filter { it.year in (year - EVENT_SPAN + 1)..year }.map { HistEvent(it.name, it.year, it.lon, it.lat, it.year == year) } else emptyList()
+    private var eventKey = Int.MIN_VALUE
+    private var eventCache: List<HistEvent> = emptyList()
+    /** sorted newest first (the order they are drawn in) */
+    fun events(): List<HistEvent> {
+        if (mode != Mode.HISTORY || !showEvents) return emptyList()
+        if (eventKey != year) {
+            eventKey = year
+            eventCache = allEvents.filter { it.year in (year - EVENT_SPAN + 1)..year }
+                .map { HistEvent(it.name, it.year, it.lon, it.lat, it.year == year) }.sortedByDescending { it.year }
+        }
+        return eventCache
+    }
     /** History tab: the small panel with the look of the globe and the layers */
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */
@@ -541,6 +558,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** how many units of the year are in category [f] */
     fun filterCount(f: Category): Int = if (mode != Mode.HISTORY) 0 else data.yearInfo(year).units.count { it.name.isNotEmpty() && f.test(data, it.name, year) }
 
+    private val powerKey = java.util.IdentityHashMap<YearUnit, String>()
+
     /** colour of each named unit of the year for "por território" / "por potência" (colonies take the colour of who rules them) */
     private fun unitColors(info: YearInfo, night: Boolean): Map<Int, Int> {
         val out = HashMap<Int, Int>()
@@ -550,8 +569,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             if (u.name.isEmpty()) continue
             var key = u.name
             if (colorMode == ColorMode.POWER) {
-                val rl = rulersOf(u)
-                if (rl.isNotEmpty()) key = sovereign.firstOrNull { rules(it, u, rl) }?.name ?: rl.first()
+                // who rules a unit only depends on the units of its own year, so it is worked out once per unit
+                key = powerKey.getOrPut(u) {
+                    val rl = rulersOf(u)
+                    if (rl.isNotEmpty()) sovereign.firstOrNull { rules(it, u, rl) }?.name ?: rl.first() else u.name
+                }
             }
             out[i] = terrColor(key, night)
         }
@@ -642,10 +664,16 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         return n.substring(0, i) to n.substring(i + 2, n.length - 1).replaceFirstChar { it.uppercaseChar() }
     }
 
+    private var labelKey: Triple<Int, Int, Boolean>? = null
+    private var labelCache: List<LabelItem> = emptyList()
+
     fun labels(): List<LabelItem> {
         when (mode) {
             Mode.START -> return emptyList()
             Mode.HISTORY -> {
+                // asked for on every frame of the globe: built again only when the year, the selection or the switch change
+                val key = Triple(year, picksVersion, histLabels)
+                if (key == labelKey) return labelCache
                 val info = data.yearInfo(year)
                 val out = ArrayList<LabelItem>()
                 val pks = picked()
@@ -670,6 +698,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                 if (histLabels) info.units.filterIndexed { i, u -> u.name.isNotEmpty() && i !in pickedCodes }
                     .sortedWith(compareByDescending<YearUnit> { it.historical }.thenByDescending { it.sr })
                     .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note) }
+                labelKey = key; labelCache = out
                 return out
             }
             Mode.GAME -> {
