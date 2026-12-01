@@ -7543,6 +7543,16 @@
      "TD-BA"
     ]
    }
+  },
+  {
+   "key": "IN Punjab",
+   "take": {
+    "from": "British Raj",
+    "iso": [
+     "IN-PB",
+     "IN-CH"
+    ]
+   }
   }
  ],
  "1945": [

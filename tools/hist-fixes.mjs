@@ -100,9 +100,16 @@ const RAJ = [
 // Chand dynasty (Kumaon; conquista gurkha em 1790); Garhwal kingdom (conquista gurkha em 1804; Tratado de Sugauli, 1815–1816);
 // Decline of the Mughal Empire (em 1760 o poder marata cobre boa parte do antigo território mogol).
 const UK = "IN Uttarakhand";
+// Antes de 1760 (Sultanato de Délhi e Império Mogol no mapa): Katyuri dynasty (700–1065; capital em Baijnath desde 850;
+// "fragmented into numerous principalities by the 12th century"); Chand dynasty (Kumaon desde o início do séc. XI até 1790;
+// "the first and the last attack by Muslim rulers" foi o dos rohillas em 1744); Garhwal Kingdom (Ajay Pal une os principados em 1358).
+// Nenhuma das fontes traz domínio de Délhi; o tributo aos mogóis só aparece no infobox de Garhwal (1655), então fica fora do nome.
 const UTTAR = [
-  ...join(840, 1759, "British Raj", UK),
-  ...named(1760, 1803, UK, "Reinos de Garhwal e Kumaon (Kumaon gurkha desde 1790)"),
+  ...join(840, 848, "British Raj", UK),
+  ...named(849, 1064, UK, "Reino Katyuri"),
+  ...named(1065, 1357, UK, "Kumaon (dinastia Chand) e principados de Garhwal"),
+  ...named(1358, 1789, UK, "Reinos de Garhwal e Kumaon"),
+  ...named(1790, 1803, UK, "Garhwal e Kumaon (Kumaon conquistado pelos gurkhas em 1790)"),
   ...join(1804, 1815, "Nepal", UK),
   ...join(1816, 1912, "British Raj", UK),
 ];
@@ -156,4 +163,18 @@ const CHAD = [
   ...join(1909, 1912, "French Congo", TDW),
 ];
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD];
+// Punjab indiano (IN-PB e Chandigarh), que ficava na chave "British Raj" (Império Mogol até 1802, Companhia Britânica desde 1803).
+// Fontes (en.wikipedia): Lahore Subah ("the subah of Lahore was now annexed by the Afghans", 1752; "By 1765, Ahmad Shah had lost
+// Lahore to a triumvirate of Sikh sardars"); Sikh Empire (Lahore em 7/jul/1799; Amritsar em 1802); Cis-Sutlej states (Patiala,
+// Nabha, Jind, Ludhiana; protetorado britânico em 1809; Doab de Jalandhar anexado em 9/mar/1846); Treaty of Amritsar (1809).
+// A maior parte do estado fica ao sul do Sutlej (Malwa); Amritsar e Jalandhar, no Império Sikh de 1802 a 1846/1849, não dão para
+// separar no nível de província.
+const PB = "IN Punjab";
+const PUNJAB = [
+  ...join(840, 1751, "British Raj", PB),
+  ...join(1752, 1798, "Punjab", PB),
+  ...named(1799, 1808, PB, "Estados sikhs de Malwa"),
+  ...join(1809, 1912, "British Raj", PB),
+];
+
+export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB];
