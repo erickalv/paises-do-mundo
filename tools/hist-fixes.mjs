@@ -108,4 +108,52 @@ const UTTAR = [
 ];
 
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR];
+// Anjou, Maine e Touraine (FR Anjou) e Poitou com Aunis (FR Poitou), que apareciam como Reino da França no tempo dos Plantagenetas.
+// Fontes (en.wikipedia): Angevin Empire (Henrique herda Anjou, Touraine e Maine em set/1151; casa com Leonor em 1152; rei da
+// Inglaterra em 25/out/1154); County of Anjou (Filipe Augusto confisca as terras de João em 1202; "in 1203 assisted Philip
+// Augustus in subduing the whole of Anjou"); Siege of La Rochelle (1224) (Poitou sob os Plantagenetas desde 1152; Luís VIII toma
+// Niort em 5/jul e La Rochelle em 3/ago/1224: "only Gascony remained under Plantagenet rule"). Angoumois e Limousin ficam como
+// estavam (sem data de passagem nas fontes lidas).
+const ANJ = "FR Anjou", POI = "FR Poitou";
+const own = (y0, y1, key, name) => perYear(y0, y1, { r: { [key]: name }, f: { [key]: "h:england" }, o: { [key]: "Reino da Inglaterra" } });
+const ANGEVIN = [
+  ...join(840, 1150, "France", ANJ),
+  ...named(1151, 1153, ANJ, "Condado de Anjou (Henrique Plantageneta)"),
+  ...own(1154, 1202, ANJ, "Anjou, Maine e Touraine (Inglaterra)"),
+  ...join(1203, 1912, "France", ANJ),
+  ...join(840, 1151, "France", POI),
+  ...named(1152, 1153, POI, "Condado de Poitou (Leonor e Henrique Plantageneta)"),
+  ...own(1154, 1223, POI, "Poitou (Inglaterra)"),
+  ...join(1224, 1912, "France", POI),
+];
+
+// Chade, que o mapa de 1900 põe na chave "French Congo" (sem nome até 1879 e Congo Francês desde 1880). Fontes (en.wikipedia):
+// Kanem–Bornu Empire ("around the year 1380, the Bilala were able to oust the Sayfawa from power in Kanem"; Kanem "reconquered by
+// ... Idris III Katagarmabe in the early 1500s", com os bilalas como vassalos); Sultanate of Bagirmi ("Founded in 1522"; conquistado
+// pelo Wadai em 1805; "In 1893, warlord Rabih az-Zubayr conquered Baguirmi"; protetorado francês em 1897; colônia em 1902);
+// Wadai Sultanate (1635; "in 1909 they took Abéché"); Rabih War (Kousséri, 22/abr/1900, abre a colonização do Chade).
+// Sem data nas fontes lidas: fim do domínio bilala em Kanem (o Wadai os expulsa c. 1630, só em resumo), ocupação francesa do
+// norte (Borkou, Ennedi, Tibesti) e do sul antes de 1900: essas terras ficam sem nome.
+const TDK = "TD Kanem", TDB = "TD Bagirmi", TDW = "TD Wadai", TDN = "TD North", TDS = "TD South";
+const unnamed = (y0, y1, ...keys) => perYear(y0, y1, { r: { [TDS]: null }, f: { [TDS]: "blank" }, o: { [TDS]: null }, m: [null, null, [TDS, ...keys]] });
+const CHAD = [
+  ...join(840, 848, "French Congo", TDK, TDB, TDW, TDN, TDS),
+  ...named(849, 1379, TDK, "Império de Kanem"),
+  ...named(1380, 1499, TDK, "Kanem (dinastia bilala)"),
+  ...named(1500, 1629, TDK, "Kanem (bilalas, vassalos de Bornu)"),
+  ...unnamed(849, 1521, TDB, TDW, TDN),
+  ...named(1522, 1804, TDB, "Sultanato de Bagirmi"),
+  ...named(1805, 1892, TDB, "Sultanato de Bagirmi (tributário do Wadai)"),
+  ...named(1893, 1896, TDB, "Bagirmi (domínio de Rabih)"),
+  ...perYear(1897, 1901, { r: { [TDB]: "Sultanato de Bagirmi (protetorado francês)" }, f: { [TDB]: "blank" }, o: { [TDB]: "França" } }),
+  ...unnamed(1522, 1634, TDW, TDN),
+  ...named(1635, 1908, TDW, "Sultanato de Wadai"),
+  ...unnamed(1630, 1899, TDK, TDN),
+  ...unnamed(1635, 1899, TDN),
+  ...perYear(1900, 1912, { r: { [TDN]: null }, f: { [TDN]: "blank" }, o: { [TDN]: null } }), // norte ainda sem ocupação francesa
+  ...join(1900, 1912, "French Congo", TDK, TDS),
+  ...join(1902, 1912, "French Congo", TDB),
+  ...join(1909, 1912, "French Congo", TDW),
+];
+
+export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD];

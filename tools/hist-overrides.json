@@ -7457,6 +7457,92 @@
      "CN-SN"
     ]
    }
+  },
+  {
+   "key": "FR Anjou",
+   "take": {
+    "from": "France",
+    "iso": [
+     "FR-49",
+     "FR-53",
+     "FR-72",
+     "FR-37"
+    ]
+   }
+  },
+  {
+   "key": "FR Poitou",
+   "take": {
+    "from": "France",
+    "iso": [
+     "FR-86",
+     "FR-79",
+     "FR-85",
+     "FR-17"
+    ]
+   }
+  },
+  {
+   "key": "TD Kanem",
+   "take": {
+    "from": "French Congo",
+    "iso": [
+     "TD-KA",
+     "TD-LC",
+     "TD-BG"
+    ]
+   }
+  },
+  {
+   "key": "TD Bagirmi",
+   "take": {
+    "from": "French Congo",
+    "iso": [
+     "TD-CB",
+     "TD-ND",
+     "TD-HL"
+    ]
+   }
+  },
+  {
+   "key": "TD Wadai",
+   "take": {
+    "from": "French Congo",
+    "iso": [
+     "TD-OD",
+     "TD-WF",
+     "TD-SI"
+    ]
+   }
+  },
+  {
+   "key": "TD North",
+   "take": {
+    "from": "French Congo",
+    "iso": [
+     "TD-BO",
+     "TD-TI",
+     "TD-X01~"
+    ]
+   }
+  },
+  {
+   "key": "TD South",
+   "take": {
+    "from": "French Congo",
+    "iso": [
+     "TD-MC",
+     "TD-MA",
+     "TD-LR",
+     "TD-LO",
+     "TD-TA",
+     "TD-ME",
+     "TD-MO",
+     "TD-GR",
+     "TD-SA",
+     "TD-BA"
+    ]
+   }
   }
  ],
  "1945": [
