@@ -193,6 +193,63 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         labelsView.invalidate()
     }
 
+    // ---------- print for reports ----------
+    /**
+     * Print of the whole screen: the Compose UI and labels are drawn into a bitmap, and the globe (a separate GL surface,
+     * which that drawing leaves black or empty) is copied with PixelCopy and put underneath.
+     */
+    fun capture(window: android.view.Window, done: (Bitmap?) -> Unit) {
+        val main = android.os.Handler(android.os.Looper.getMainLooper())
+        val root = window.decorView
+        val ui = try {
+            if (root.width <= 0 || root.height <= 0) null
+            else Bitmap.createBitmap(root.width, root.height, Bitmap.Config.ARGB_8888).also { root.draw(Canvas(it)) }
+        } catch (_: Throwable) { null }
+        if (gl.width <= 0 || gl.height <= 0) { done(ui?.let { shrink(it) }); return }
+        val glb = Bitmap.createBitmap(gl.width, gl.height, Bitmap.Config.ARGB_8888)
+        val loc = IntArray(2); gl.getLocationInWindow(loc)
+        try {
+            android.view.PixelCopy.request(gl, glb, { res ->
+                val g = if (res == android.view.PixelCopy.SUCCESS) glb else null
+                Thread {
+                    val out = try { merge(ui, g, loc[0], loc[1])?.let { shrink(it) } } catch (_: Throwable) { null }
+                    main.post { done(out) }
+                }.start()
+            }, main)
+        } catch (_: Throwable) { done(ui?.let { shrink(it) }) }
+    }
+
+    private fun merge(ui: Bitmap?, g: Bitmap?, ox: Int, oy: Int): Bitmap? {
+        if (ui == null || g == null) return ui ?: g
+        val w = ui.width; val h = ui.height
+        val up = IntArray(w * h); ui.getPixels(up, 0, w, 0, 0, w, h)
+        val gw = g.width; val gh = g.height
+        val gp = IntArray(gw * gh); g.getPixels(gp, 0, gw, 0, 0, gw, gh)
+        val black = 0xFF000000.toInt()
+        for (y in 0 until h) {
+            val gy = y - oy
+            if (gy < 0 || gy >= gh) continue
+            for (x in 0 until w) {
+                val gx = x - ox
+                if (gx < 0 || gx >= gw) continue
+                val i = y * w + x
+                val o = up[i]
+                val a = o ushr 24
+                if (a == 255 && o != black) continue
+                val q = gp[gy * gw + gx]
+                up[i] = if (a == 0 || o == black) q else {
+                    fun ch(sh: Int) = (((o shr sh) and 0xFF) * a + ((q shr sh) and 0xFF) * (255 - a)) / 255
+                    black or (ch(16) shl 16) or (ch(8) shl 8) or ch(0)
+                }
+            }
+        }
+        ui.setPixels(up, 0, w, 0, 0, w, h)
+        return ui
+    }
+
+    private fun shrink(b: Bitmap): Bitmap =
+        if (b.width <= 1080) b else Bitmap.createScaledBitmap(b, 1080, (b.height * 1080L / b.width).toInt(), true)
+
     // ---------- animation ----------
     private var fly: Fly? = null
     private var inertiaVx = 0.0

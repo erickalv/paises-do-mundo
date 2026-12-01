@@ -107,8 +107,10 @@ private val LoC = Color(0xFF9C988E)
 class MainActivity : ComponentActivity() {
     private lateinit var host: GlobeHost
     private lateinit var model: AppModel
+    private lateinit var reporter: Reporter
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        Reporter.installCrashHandler(applicationContext)
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         val data = GeoData(this)
@@ -145,7 +147,10 @@ class MainActivity : ComponentActivity() {
         if (model.mode == Mode.GAME) model.found.lastOrNull()?.let { id ->
             val e = data.byId.getValue(id); host.cam.lon0 = e.lon; host.cam.lat0 = e.lat
         }
-        setContent { App(model, host) }
+        reporter = Reporter(this, getSharedPreferences("paises", Context.MODE_PRIVATE))
+        Reporter.liveState = { reportContext(model, host, this) }
+        reporter.checkProblems()
+        setContent { App(model, host, reporter) }
     }
 
     override fun onResume() { super.onResume(); host.onResume(); model.resume(); host.kick() }
@@ -153,7 +158,8 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun App(model: AppModel, host: GlobeHost) {
+fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
+    val ctx = LocalContext.current
     var topY by remember { mutableFloatStateOf(0f) }
     var bottomY by remember { mutableFloatStateOf(0f) }
     val scope = rememberCoroutineScope()
@@ -169,8 +175,12 @@ fun App(model: AppModel, host: GlobeHost) {
     LaunchedEffect(model.toast?.id) { if (model.toast != null) { delay(2700); host.redraw() } }
 
     LaunchedEffect(model.filters) { model.styleVersion++ }
-    BackHandler(enabled = model.mode != Mode.START || model.dialog != null) {
+    // last state kept on disk: a freeze is only found when the app opens again
+    LaunchedEffect(model.mode, model.year, model.info) { delay(1500); try { reporter.saveState(reportContext(model, host, ctx)) } catch (_: Exception) {} }
+    BackHandler(enabled = model.mode != Mode.START || model.dialog != null || reporter.draft != null || reporter.problem != null) {
         when {
+            reporter.draft != null -> reporter.draft = null
+            reporter.problem != null -> reporter.problem = null
             model.dialog != null -> model.dialog = null
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
@@ -199,6 +209,8 @@ fun App(model: AppModel, host: GlobeHost) {
                         TabButton("História", model.mode == Mode.HISTORY) { model.mode = Mode.HISTORY; model.styleVersion++ }
                     }
                     Spacer(Modifier.weight(1f))
+                    ReportButton(reporter) { reporter.start(host, reportContext(model, host, ctx)) }
+                    Spacer(Modifier.width(8.dp))
                     if (model.mode == Mode.HISTORY) {
                         // palette: side panel to colour the territories by category (the search of every territory is its second tab)
                         val any = model.filters.isNotEmpty()
@@ -231,13 +243,102 @@ fun App(model: AppModel, host: GlobeHost) {
             if (model.mode == Mode.HISTORY && model.layersOpen) LayersPanel(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.sideOpen) SidePanel(model, host)
         } else {
-            GameHud(model, Modifier.onGloballyPositioned { topY = it.boundsInRoot().bottom })
+            GameHud(model, Modifier.onGloballyPositioned { topY = it.boundsInRoot().bottom }) {
+                ReportButton(reporter) { reporter.start(host, reportContext(model, host, ctx)) }
+                Spacer(Modifier.width(10.dp))
+            }
             Box(Modifier.align(Alignment.BottomCenter).onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                 SearchArea(model)
             }
         }
 
         model.dialog?.let { d -> DialogOverlay(model, d) }
+        reporter.draft?.let { d -> ReportSheet(reporter, d) }
+        reporter.problem?.let { p -> ProblemDialog(reporter, p) }
+    }
+}
+
+// ---------------------------------------------------------------- Reportar
+@Composable
+private fun ReportButton(reporter: Reporter, onClick: () -> Unit) {
+    Box(
+        Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, Color(0xFF232B3D), CircleShape)
+            .clickable(enabled = !reporter.busy, onClick = onClick),
+        contentAlignment = Alignment.Center,
+    ) { Ico(22.dp, if (reporter.busy) Gold else Color(0xFFC9D1E0)) { s -> bubble(s) } }
+}
+
+/** the print just taken, the state of the app and a comment; "Enviar" opens the new issue on GitHub */
+@Composable
+private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
+    var text by remember { mutableStateOf("") }
+    var showCtx by remember { mutableStateOf(false) }
+    val focus = remember { FocusRequester() }
+    LaunchedEffect(Unit) { try { focus.requestFocus() } catch (_: Exception) {} }
+    val shot = remember(d) { d.shot?.asImageBitmap() }
+    Box(
+        Modifier.fillMaxSize().background(Color(0xAA000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
+        contentAlignment = Alignment.BottomCenter,
+    ) {
+        Column(
+            Modifier.fillMaxWidth().imePadding().navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(22.dp)).background(Color(0xFF141B2A))
+                .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(18.dp),
+        ) {
+            Text("Reportar", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(4.dp))
+            Text("Abre uma issue no GitHub do app já preenchida. O print fica salvo em Imagens/PaisesDoMundo para você anexar lá.",
+                color = Muted, fontSize = 13.sp)
+            Spacer(Modifier.height(12.dp))
+            Row {
+                if (shot != null) {
+                    Image(shot, null, Modifier.height(150.dp).widthIn(max = 90.dp).clip(RoundedCornerShape(10.dp)).border(1.dp, Line, RoundedCornerShape(10.dp)))
+                    Spacer(Modifier.width(12.dp))
+                }
+                Box(
+                    Modifier.weight(1f).height(150.dp).clip(RoundedCornerShape(12.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(12.dp)).padding(10.dp),
+                ) {
+                    if (text.isEmpty()) Text("O que está errado? (opcional)", color = Color(0xFF7A8296), fontSize = 15.sp)
+                    BasicTextField(
+                        value = text, onValueChange = { text = it },
+                        textStyle = TextStyle(color = TextC, fontSize = 15.sp),
+                        cursorBrush = SolidColor(Gold),
+                        keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
+                        modifier = Modifier.fillMaxSize().focusRequester(focus),
+                    )
+                }
+            }
+            Text(if (showCtx) "Ocultar dados enviados" else "Ver dados enviados", color = Gold, fontSize = 13.sp,
+                modifier = Modifier.padding(top = 10.dp).clickable { showCtx = !showCtx })
+            if (showCtx) {
+                LazyColumn(Modifier.fillMaxWidth().heightIn(max = 160.dp).padding(top = 6.dp)) {
+                    item { Text(d.context, color = Color(0xFFB4BBCA), fontSize = 12.sp) }
+                }
+            }
+            Spacer(Modifier.height(14.dp))
+            DialogButtons("Cancelar", { reporter.draft = null }, "Enviar") { reporter.send(d, text) }
+        }
+    }
+}
+
+/** offered when the app opens after a crash or a freeze */
+@Composable
+private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
+    Box(
+        Modifier.fillMaxSize().background(Color(0xAA000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
+        contentAlignment = Alignment.Center,
+    ) {
+        Column(
+            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Color(0xFF141B2A))
+                .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp),
+            horizontalAlignment = Alignment.CenterHorizontally,
+        ) {
+            Text(p.kind, color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
+            Spacer(Modifier.height(8.dp))
+            Text("Enviar o relatório do erro pelo GitHub? Dá para escrever o que você estava fazendo antes de enviar.",
+                color = Color(0xFFB4BBCA), fontSize = 15.sp, textAlign = TextAlign.Center)
+            Spacer(Modifier.height(20.dp))
+            DialogButtons("Agora não", { reporter.problem = null }, "Enviar") { reporter.sendProblem(p) }
+        }
     }
 }
 
@@ -669,7 +770,7 @@ private fun Tick(y: Int, modifier: Modifier) {
 
 // ---------------------------------------------------------------- game
 @Composable
-private fun GameHud(model: AppModel, modifier: Modifier) {
+private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -> Unit) {
     var now by remember { mutableLongStateOf(0L) }
     LaunchedEffect(Unit) { while (true) { now = model.elapsed(); delay(250) } }
     LaunchedEffect(model.found.size) { model.save() }
@@ -697,6 +798,7 @@ private fun GameHud(model: AppModel, modifier: Modifier) {
             }
         }
         Spacer(Modifier.weight(1f))
+        extra()
         if (model.practice) {
             Box(
                 Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.revealed) Gold else Color(0xFF232B3D), CircleShape)
@@ -859,6 +961,13 @@ private fun palette(s: Float) = pathOf(s) {
     cubicTo(21f * it, 6.3f * it, 17f * it, 3f * it, 12f * it, 3f * it)
     close()
     circle(7.6f, 11.2f, 1.1f, it); circle(10f, 7.2f, 1.1f, it); circle(14.6f, 7.2f, 1.1f, it); circle(17.4f, 10.4f, 1.1f, it)
+}
+/** speech bubble with "!": Reportar */
+private fun bubble(s: Float) = pathOf(s) {
+    m(5f, 4f, it); l(19f, 4f, it); quadraticBezierTo(21f * it, 4f * it, 21f * it, 6f * it); l(21f, 15f, it)
+    quadraticBezierTo(21f * it, 17f * it, 19f * it, 17f * it); l(10f, 17f, it); l(6f, 21f, it); l(6f, 17f, it); l(5f, 17f, it)
+    quadraticBezierTo(3f * it, 17f * it, 3f * it, 15f * it); l(3f, 6f, it); quadraticBezierTo(3f * it, 4f * it, 5f * it, 4f * it); close()
+    m(12f, 7.5f, it); l(12f, 11.5f, it); m(12f, 14f, it); l(12f, 14.1f, it)
 }
 private fun search(s: Float) = pathOf(s) { circle(10.5f, 10.5f, 6.5f, it); m(15.5f, 15.5f, it); l(21f, 21f, it) }
 private fun timer(s: Float) = pathOf(s) { circle(12f, 13.5f, 7.5f, it); m(12f, 13.5f, it); l(12f, 9f, it); m(9.5f, 2.5f, it); l(14.5f, 2.5f, it) }

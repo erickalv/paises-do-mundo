@@ -90,7 +90,27 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glViewport(0, 0, width, height)
     }
 
+    // ---------- frame timing, for reports ----------
+    private val frameMs = FloatArray(240)
+    @Volatile private var frameN = 0
+
+    /** average, 95th percentile and worst time of the last frames drawn, in ms */
+    fun frameStats(): String {
+        val n = minOf(frameN, frameMs.size)
+        if (n == 0) return "nenhum quadro medido"
+        val a = frameMs.copyOf(n).sortedArray()
+        return "últimos $n quadros: média %.1f ms, p95 %.1f ms, pior %.1f ms, lentos (>33 ms) %d".format(
+            java.util.Locale.US, a.average(), a[((n - 1) * 0.95).toInt()], a[n - 1], a.count { it > 33f })
+    }
+
     override fun onDrawFrame(gl: GL10?) {
+        val t0 = System.nanoTime()
+        drawFrame()
+        frameMs[frameN % frameMs.size] = (System.nanoTime() - t0) / 1e6f
+        frameN++
+    }
+
+    private fun drawFrame() {
         glClearColor(0f, 0f, 0f, 1f)
         glClearStencil(0)
         glClear(GL_COLOR_BUFFER_BIT or GL_STENCIL_BUFFER_BIT)
