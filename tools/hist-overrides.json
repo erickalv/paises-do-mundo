@@ -23333,14 +23333,16 @@
    }
   },
   {
-   "key": "NA Aaniiih | Louisiana N",
+   "key": "NA Aaniiih | Louisiana N | US-MT",
    "cut": {
     "map": 1600,
     "name": "Aaniiih",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MT"
+    ]
    }
   },
   {
@@ -23351,7 +23353,33 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23362,7 +23390,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23373,7 +23427,33 @@
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23384,7 +23464,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23395,7 +23501,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23406,7 +23538,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23417,7 +23575,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23428,7 +23612,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23439,40 +23649,111 @@
     "from": [
      "Florida"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Arapaho | Louisiana N",
+   "key": "NA Arapaho | Louisiana N | US-KS",
    "cut": {
     "map": 1600,
     "name": "Arapaho",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-KS"
+    ]
    }
   },
   {
-   "key": "NA Arapaho | Mexican Cession",
+   "key": "NA Arapaho | Louisiana N | US-NE",
+   "cut": {
+    "map": 1600,
+    "name": "Arapaho",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-NE"
+    ]
+   }
+  },
+  {
+   "key": "NA Arapaho | Louisiana N | US-WY",
+   "cut": {
+    "map": 1600,
+    "name": "Arapaho",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-WY"
+    ]
+   }
+  },
+  {
+   "key": "NA Arapaho | Mexican Cession | US-CO",
    "cut": {
     "map": 1600,
     "name": "Arapaho",
     "from": [
      "Mexican Cession"
     ],
-    "iso_not": []
+    "iso": [
+     "US-CO"
+    ]
    }
   },
   {
-   "key": "NA Arikara | Louisiana N",
+   "key": "NA Arikara | Louisiana N | US-ND",
    "cut": {
     "map": 1600,
     "name": "Arikara",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ND"
+    ]
+   }
+  },
+  {
+   "key": "NA Arikara | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Arikara",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
    }
   },
   {
@@ -23483,18 +23764,59 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Assiniboin | Louisiana N",
+   "key": "NA Assiniboin | Louisiana N | US-ND",
    "cut": {
     "map": 1600,
     "name": "Assiniboin",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ND"
+    ]
+   }
+  },
+  {
+   "key": "NA Assiniboin | Louisiana N | US-MT",
+   "cut": {
+    "map": 1600,
+    "name": "Assiniboin",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-MT"
+    ]
    }
   },
   {
@@ -23505,7 +23827,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23516,7 +23864,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23527,7 +23901,33 @@
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23538,7 +23938,33 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23549,7 +23975,33 @@
     "from": [
      "Russian America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23560,18 +24012,46 @@
     "from": [
      "British Columbia"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Blackfoot | Louisiana N",
+   "key": "NA Blackfoot | Louisiana N | US-MT",
    "cut": {
     "map": 1600,
     "name": "Blackfoot",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MT"
+    ]
    }
   },
   {
@@ -23582,7 +24062,33 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23593,7 +24099,46 @@
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Caddo | Louisiana S | US-AR",
+   "cut": {
+    "map": 1600,
+    "name": "Caddo",
+    "from": [
+     "Louisiana S"
+    ],
+    "iso": [
+     "US-AR"
+    ]
    }
   },
   {
@@ -23604,7 +24149,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23615,7 +24186,33 @@
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23626,7 +24223,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23637,7 +24260,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23648,7 +24297,33 @@
     "from": [
      "Florida"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23659,7 +24334,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23670,18 +24371,46 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Cayuse | Oregon",
+   "key": "NA Cayuse | Oregon | US-OR",
    "cut": {
     "map": 1600,
     "name": "Cayuse",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OR"
+    ]
    }
   },
   {
@@ -23692,7 +24421,33 @@
     "from": [
      "Florida"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23703,7 +24458,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23714,18 +24495,85 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Cheyenne | Louisiana N",
+   "key": "NA Cherokee | Confederate States | US-TN",
+   "cut": {
+    "map": 1600,
+    "name": "Cherokee",
+    "from": [
+     "Confederate States"
+    ],
+    "iso": [
+     "US-TN"
+    ]
+   }
+  },
+  {
+   "key": "NA Cheyenne | Louisiana N | US-NE",
    "cut": {
     "map": 1600,
     "name": "Cheyenne",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-NE"
+    ]
+   }
+  },
+  {
+   "key": "NA Cheyenne | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Cheyenne",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
+   }
+  },
+  {
+   "key": "NA Cheyenne | Louisiana N | US-WY",
+   "cut": {
+    "map": 1600,
+    "name": "Cheyenne",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-WY"
+    ]
    }
   },
   {
@@ -23736,18 +24584,59 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Chickasaw | United States of America",
+   "key": "NA Chickasaw | Confederate States | US-TN",
+   "cut": {
+    "map": 1600,
+    "name": "Chickasaw",
+    "from": [
+     "Confederate States"
+    ],
+    "iso": [
+     "US-TN"
+    ]
+   }
+  },
+  {
+   "key": "NA Chickasaw | United States of America | US-KY",
    "cut": {
     "map": 1600,
     "name": "Chickasaw",
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso": [
+     "US-KY"
+    ]
    }
   },
   {
@@ -23758,7 +24647,46 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Chiricahua | New Mexico | US-AZ",
+   "cut": {
+    "map": 1600,
+    "name": "Chiricahua",
+    "from": [
+     "New Mexico"
+    ],
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -23769,7 +24697,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23780,7 +24734,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23791,7 +24771,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23802,7 +24808,33 @@
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23813,7 +24845,33 @@
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23824,7 +24882,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23835,7 +24919,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23846,7 +24956,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23857,7 +24993,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23868,7 +25030,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23879,7 +25067,33 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23890,7 +25104,33 @@
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23901,7 +25141,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23912,7 +25178,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23923,7 +25215,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23934,29 +25252,72 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Cree | Canada",
+   "key": "NA Cree | Canada | CA-ON",
    "cut": {
     "map": 1600,
     "name": "Cree",
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso": [
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Crow | Louisiana N",
+   "key": "NA Crow | Louisiana N | US-MT",
    "cut": {
     "map": 1600,
     "name": "Crow",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MT"
+    ]
+   }
+  },
+  {
+   "key": "NA Crow | Louisiana N | US-WY",
+   "cut": {
+    "map": 1600,
+    "name": "Crow",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-WY"
+    ]
    }
   },
   {
@@ -23967,7 +25328,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23978,7 +25365,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -23989,7 +25402,33 @@
     "from": [
      "New Netherland"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24000,7 +25439,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24011,18 +25476,72 @@
     "from": [
      "New Sweden"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Erie | Old Northwest",
+   "key": "NA Erie | Old Northwest | US-OH",
    "cut": {
     "map": 1600,
     "name": "Erie",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OH"
+    ]
+   }
+  },
+  {
+   "key": "NA Erie | Old Northwest | US-IN",
+   "cut": {
+    "map": 1600,
+    "name": "Erie",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso": [
+     "US-IN"
+    ]
+   }
+  },
+  {
+   "key": "NA Erie | Old Northwest | US-MI",
+   "cut": {
+    "map": 1600,
+    "name": "Erie",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso": [
+     "US-MI"
+    ]
    }
   },
   {
@@ -24033,7 +25552,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24044,7 +25589,33 @@
     "from": [
      "New Netherland"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24055,7 +25626,33 @@
     "from": [
      "Russian America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24066,7 +25663,33 @@
     "from": [
      "British Columbia"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24077,7 +25700,33 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24088,40 +25737,72 @@
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Flathead | Louisiana N",
+   "key": "NA Flathead | Louisiana N | US-MT",
    "cut": {
     "map": 1600,
     "name": "Flathead",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MT"
+    ]
    }
   },
   {
-   "key": "NA Flathead | Oregon",
+   "key": "NA Flathead | Oregon | US-ID",
    "cut": {
     "map": 1600,
     "name": "Flathead",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ID"
+    ]
    }
   },
   {
-   "key": "NA Fox | Old Northwest",
+   "key": "NA Fox | Old Northwest | US-WI",
    "cut": {
     "map": 1600,
     "name": "Fox",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WI"
+    ]
    }
   },
   {
@@ -24132,7 +25813,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24143,7 +25850,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24154,18 +25887,46 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Havasupai | New Mexico",
+   "key": "NA Havasupai | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Havasupai",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -24176,7 +25937,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24187,40 +25974,98 @@
     "from": [
      "Florida"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Hopie | New Mexico",
+   "key": "NA Hopie | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Hopie",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
-   "key": "NA Illinois | Old Northwest",
+   "key": "NA Illinois | Old Northwest | US-IL",
    "cut": {
     "map": 1600,
     "name": "Illinois",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-IL"
+    ]
    }
   },
   {
-   "key": "NA Illinois | Louisiana N",
+   "key": "NA Illinois | Old Northwest | US-WI",
+   "cut": {
+    "map": 1600,
+    "name": "Illinois",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso": [
+     "US-WI"
+    ]
+   }
+  },
+  {
+   "key": "NA Illinois | Louisiana N | US-MO",
    "cut": {
     "map": 1600,
     "name": "Illinois",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MO"
+    ]
+   }
+  },
+  {
+   "key": "NA Illinois | Louisiana N | US-IA",
+   "cut": {
+    "map": 1600,
+    "name": "Illinois",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-IA"
+    ]
    }
   },
   {
@@ -24231,7 +26076,33 @@
     "from": [
      "Russian America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24242,18 +26113,72 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Iowa | Louisiana N",
+   "key": "NA Iowa | Louisiana N | US-MO",
    "cut": {
     "map": 1600,
     "name": "Iowa",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MO"
+    ]
+   }
+  },
+  {
+   "key": "NA Iowa | Louisiana N | US-IA",
+   "cut": {
+    "map": 1600,
+    "name": "Iowa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-IA"
+    ]
+   }
+  },
+  {
+   "key": "NA Iowa | Louisiana N | US-NE",
+   "cut": {
+    "map": 1600,
+    "name": "Iowa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-NE"
+    ]
    }
   },
   {
@@ -24264,7 +26189,33 @@
     "from": [
      "New Netherland"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24275,7 +26226,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24286,7 +26263,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24297,40 +26300,85 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Jicarilla | Mexican Cession",
+   "key": "NA Jicarilla | Mexican Cession | US-CO",
    "cut": {
     "map": 1600,
     "name": "Jicarilla",
     "from": [
      "Mexican Cession"
     ],
-    "iso_not": []
+    "iso": [
+     "US-CO"
+    ]
    }
   },
   {
-   "key": "NA Kalapuya | Oregon",
+   "key": "NA Kalapuya | Oregon | US-OR",
    "cut": {
     "map": 1600,
     "name": "Kalapuya",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OR"
+    ]
    }
   },
   {
-   "key": "NA Kalispel | Oregon",
+   "key": "NA Kalispel | Oregon | US-WA",
    "cut": {
     "map": 1600,
     "name": "Kalispel",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WA"
+    ]
+   }
+  },
+  {
+   "key": "NA Kalispel | Oregon | US-ID",
+   "cut": {
+    "map": 1600,
+    "name": "Kalispel",
+    "from": [
+     "Oregon"
+    ],
+    "iso": [
+     "US-ID"
+    ]
    }
   },
   {
@@ -24341,7 +26389,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24352,18 +26426,46 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Kansa | Louisiana N",
+   "key": "NA Kansa | Louisiana N | US-KS",
    "cut": {
     "map": 1600,
     "name": "Kansa",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-KS"
+    ]
    }
   },
   {
@@ -24374,7 +26476,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24385,18 +26513,46 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Kijkitat | Oregon",
+   "key": "NA Kijkitat | Oregon | US-WA",
    "cut": {
     "map": 1600,
     "name": "Kijkitat",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WA"
+    ]
    }
   },
   {
@@ -24407,7 +26563,46 @@
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Kiowa | Louisiana N | US-KS",
+   "cut": {
+    "map": 1600,
+    "name": "Kiowa",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-KS"
+    ]
    }
   },
   {
@@ -24418,7 +26613,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24429,7 +26650,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24440,7 +26687,33 @@
     "from": [
      "British Columbia"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24451,7 +26724,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24462,7 +26761,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24473,7 +26798,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24484,7 +26835,33 @@
     "from": [
      "New Netherland"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24495,7 +26872,33 @@
     "from": [
      "Vermont"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24506,29 +26909,72 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Mandan | Louisiana N",
+   "key": "NA Mandan | Louisiana N | US-ND",
    "cut": {
     "map": 1600,
     "name": "Mandan",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ND"
+    ]
    }
   },
   {
-   "key": "NA Menomini | Old Northwest",
+   "key": "NA Menomini | Old Northwest | US-MI",
    "cut": {
     "map": 1600,
     "name": "Menomini",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MI"
+    ]
+   }
+  },
+  {
+   "key": "NA Menomini | Old Northwest | US-WI",
+   "cut": {
+    "map": 1600,
+    "name": "Menomini",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso": [
+     "US-WI"
+    ]
    }
   },
   {
@@ -24539,7 +26985,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24550,7 +27022,33 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24561,7 +27059,33 @@
     "from": [
      "New Brunswick"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24572,7 +27096,33 @@
     "from": [
      "Nova Scotia"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24583,7 +27133,33 @@
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24594,29 +27170,72 @@
     "from": [
      "Cape Breton"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Miami | Old Northwest",
+   "key": "NA Miami | Old Northwest | US-IN",
    "cut": {
     "map": 1600,
     "name": "Miami",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-IN"
+    ]
    }
   },
   {
-   "key": "NA Missouri | Louisiana N",
+   "key": "NA Miami | Old Northwest | US-MI",
+   "cut": {
+    "map": 1600,
+    "name": "Miami",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso": [
+     "US-MI"
+    ]
+   }
+  },
+  {
+   "key": "NA Missouri | Louisiana N | US-MO",
    "cut": {
     "map": 1600,
     "name": "Missouri",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MO"
+    ]
    }
   },
   {
@@ -24627,7 +27246,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24638,7 +27283,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24649,7 +27320,33 @@
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24660,7 +27357,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24671,7 +27394,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24682,7 +27431,33 @@
     "from": [
      "Florida"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24693,7 +27468,33 @@
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24704,7 +27505,33 @@
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24715,7 +27542,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24726,18 +27579,46 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Navaho | Mexican Cession",
+   "key": "NA Navaho | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Navaho",
     "from": [
-     "Mexican Cession"
+     "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -24748,18 +27629,59 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Nez Perce | Oregon",
+   "key": "NA Nez Perce | Oregon | US-OR",
    "cut": {
     "map": 1600,
     "name": "Nez Perce",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OR"
+    ]
+   }
+  },
+  {
+   "key": "NA Nez Perce | Oregon | US-ID",
+   "cut": {
+    "map": 1600,
+    "name": "Nez Perce",
+    "from": [
+     "Oregon"
+    ],
+    "iso": [
+     "US-ID"
+    ]
    }
   },
   {
@@ -24770,29 +27692,72 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Northern Paiute | Oregon",
+   "key": "NA Northern Paiute | Oregon | US-OR",
    "cut": {
     "map": 1600,
     "name": "Northern Paiute",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OR"
+    ]
    }
   },
   {
-   "key": "NA Northern Paiute | Mexican Cession",
+   "key": "NA Northern Paiute | Oregon | US-ID",
+   "cut": {
+    "map": 1600,
+    "name": "Northern Paiute",
+    "from": [
+     "Oregon"
+    ],
+    "iso": [
+     "US-ID"
+    ]
+   }
+  },
+  {
+   "key": "NA Northern Paiute | Mexican Cession | US-NV",
    "cut": {
     "map": 1600,
     "name": "Northern Paiute",
     "from": [
      "Mexican Cession"
     ],
-    "iso_not": []
+    "iso": [
+     "US-NV"
+    ]
    }
   },
   {
@@ -24803,18 +27768,46 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Obiwa | Canada",
+   "key": "NA Obiwa | Canada | CA-ON",
    "cut": {
     "map": 1600,
     "name": "Obiwa",
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso": [
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24825,51 +27818,98 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Obiwa | United States of America",
+   "key": "NA Obiwa | United States of America | US-MN",
    "cut": {
     "map": 1600,
     "name": "Obiwa",
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MN"
+    ]
    }
   },
   {
-   "key": "NA Obiwa | Old Northwest",
+   "key": "NA Obiwa | United States of America | CA-ON",
+   "cut": {
+    "map": 1600,
+    "name": "Obiwa",
+    "from": [
+     "United States of America"
+    ],
+    "iso": [
+     "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Obiwa | Old Northwest | US-WI",
    "cut": {
     "map": 1600,
     "name": "Obiwa",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WI"
+    ]
    }
   },
   {
-   "key": "NA Obiwa | Louisiana N",
+   "key": "NA Obiwa | Louisiana N | US-ND",
    "cut": {
     "map": 1600,
     "name": "Obiwa",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ND"
+    ]
    }
   },
   {
-   "key": "NA Omaha | Louisiana N",
+   "key": "NA Omaha | Louisiana N | US-NE",
    "cut": {
     "map": 1600,
     "name": "Omaha",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-NE"
+    ]
    }
   },
   {
@@ -24880,29 +27920,85 @@
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Osage | Louisiana S",
+   "key": "NA Osage | Louisiana N | US-MO",
+   "cut": {
+    "map": 1600,
+    "name": "Osage",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-MO"
+    ]
+   }
+  },
+  {
+   "key": "NA Osage | Louisiana N | US-KS",
+   "cut": {
+    "map": 1600,
+    "name": "Osage",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-KS"
+    ]
+   }
+  },
+  {
+   "key": "NA Osage | Louisiana S | US-AR",
    "cut": {
     "map": 1600,
     "name": "Osage",
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AR"
+    ]
    }
   },
   {
-   "key": "NA Oto | Louisiana N",
+   "key": "NA Oto | Louisiana N | US-NE",
    "cut": {
     "map": 1600,
     "name": "Oto",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-NE"
+    ]
    }
   },
   {
@@ -24913,7 +28009,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24924,18 +28046,46 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Papago | New Mexico",
+   "key": "NA Papago | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Papago",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -24946,18 +28096,59 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Pawnee | Louisiana N",
+   "key": "NA Pawnee | Louisiana N | US-KS",
    "cut": {
     "map": 1600,
     "name": "Pawnee",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-KS"
+    ]
+   }
+  },
+  {
+   "key": "NA Pawnee | Louisiana N | US-NE",
+   "cut": {
+    "map": 1600,
+    "name": "Pawnee",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-NE"
+    ]
    }
   },
   {
@@ -24968,7 +28159,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24979,7 +28196,33 @@
     "from": [
      "Vermont"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -24990,18 +28233,46 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Pima | New Mexico",
+   "key": "NA Pima | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Pima",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -25012,7 +28283,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25023,7 +28320,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25034,7 +28357,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25045,51 +28394,98 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Ponca | Louisiana N",
+   "key": "NA Ponca | Louisiana N | US-NE",
    "cut": {
     "map": 1600,
     "name": "Ponca",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-NE"
+    ]
    }
   },
   {
-   "key": "NA Potawatomi | Old Northwest",
+   "key": "NA Ponca | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Ponca",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
+   }
+  },
+  {
+   "key": "NA Potawatomi | Old Northwest | US-MI",
    "cut": {
     "map": 1600,
     "name": "Potawatomi",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MI"
+    ]
    }
   },
   {
-   "key": "NA Quapaw | Louisiana S",
+   "key": "NA Quapaw | Louisiana S | US-AR",
    "cut": {
     "map": 1600,
     "name": "Quapaw",
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AR"
+    ]
    }
   },
   {
-   "key": "NA Quapaw | Louisiana N",
+   "key": "NA Quapaw | Louisiana N | US-MO",
    "cut": {
     "map": 1600,
     "name": "Quapaw",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MO"
+    ]
    }
   },
   {
@@ -25100,7 +28496,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25111,40 +28533,85 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Santee | United States of America",
+   "key": "NA Santee | United States of America | US-MN",
    "cut": {
     "map": 1600,
     "name": "Santee",
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MN"
+    ]
    }
   },
   {
-   "key": "NA Santee | Louisiana N",
+   "key": "NA Santee | Louisiana N | US-IA",
    "cut": {
     "map": 1600,
     "name": "Santee",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-IA"
+    ]
    }
   },
   {
-   "key": "NA Santee | Old Northwest",
+   "key": "NA Santee | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Santee",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
+   }
+  },
+  {
+   "key": "NA Santee | Old Northwest | US-WI",
    "cut": {
     "map": 1600,
     "name": "Santee",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WI"
+    ]
    }
   },
   {
@@ -25155,7 +28622,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25166,7 +28659,33 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25177,62 +28696,163 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Shawnee | Confederate States",
+   "key": "NA Shawnee | United States of America | US-KY",
+   "cut": {
+    "map": 1600,
+    "name": "Shawnee",
+    "from": [
+     "United States of America"
+    ],
+    "iso": [
+     "US-KY"
+    ]
+   }
+  },
+  {
+   "key": "NA Shawnee | Confederate States | US-TN",
    "cut": {
     "map": 1600,
     "name": "Shawnee",
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso": [
+     "US-TN"
+    ]
    }
   },
   {
-   "key": "NA Shawnee | Old Northwest",
+   "key": "NA Shawnee | Old Northwest | US-OH",
    "cut": {
     "map": 1600,
     "name": "Shawnee",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OH"
+    ]
    }
   },
   {
-   "key": "NA Shoshoni | Mexican Cession",
+   "key": "NA Shawnee | Old Northwest | US-IN",
+   "cut": {
+    "map": 1600,
+    "name": "Shawnee",
+    "from": [
+     "Old Northwest"
+    ],
+    "iso": [
+     "US-IN"
+    ]
+   }
+  },
+  {
+   "key": "NA Shoshoni | Mexican Cession | US-UT",
    "cut": {
     "map": 1600,
     "name": "Shoshoni",
     "from": [
      "Mexican Cession"
     ],
-    "iso_not": []
+    "iso": [
+     "US-UT"
+    ]
    }
   },
   {
-   "key": "NA Shoshoni | Louisiana N",
+   "key": "NA Shoshoni | Mexican Cession | US-CO",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso": [
+     "US-CO"
+    ]
+   }
+  },
+  {
+   "key": "NA Shoshoni | Mexican Cession | US-NV",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso": [
+     "US-NV"
+    ]
+   }
+  },
+  {
+   "key": "NA Shoshoni | Louisiana N | US-MT",
    "cut": {
     "map": 1600,
     "name": "Shoshoni",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MT"
+    ]
    }
   },
   {
-   "key": "NA Shoshoni | Oregon",
+   "key": "NA Shoshoni | Louisiana N | US-WY",
+   "cut": {
+    "map": 1600,
+    "name": "Shoshoni",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-WY"
+    ]
+   }
+  },
+  {
+   "key": "NA Shoshoni | Oregon | US-ID",
    "cut": {
     "map": 1600,
     "name": "Shoshoni",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ID"
+    ]
    }
   },
   {
@@ -25243,40 +28863,85 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Southern Paiute | Mexican Cession",
+   "key": "NA Southern Paiute | Mexican Cession | US-UT",
    "cut": {
     "map": 1600,
     "name": "Southern Paiute",
     "from": [
      "Mexican Cession"
     ],
-    "iso_not": []
+    "iso": [
+     "US-UT"
+    ]
    }
   },
   {
-   "key": "NA Southern Paiute | New Mexico",
+   "key": "NA Southern Paiute | Mexican Cession | US-NV",
+   "cut": {
+    "map": 1600,
+    "name": "Southern Paiute",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso": [
+     "US-NV"
+    ]
+   }
+  },
+  {
+   "key": "NA Southern Paiute | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Southern Paiute",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
-   "key": "NA Spokane | Oregon",
+   "key": "NA Spokane | Oregon | US-WA",
    "cut": {
     "map": 1600,
     "name": "Spokane",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WA"
+    ]
    }
   },
   {
@@ -25287,7 +28952,46 @@
     "from": [
      "Canada"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | Canada | CA-ON",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "Canada"
+    ],
+    "iso": [
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25298,7 +29002,33 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25309,7 +29039,33 @@
     "from": [
      "New Brunswick"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25320,7 +29076,33 @@
     "from": [
      "British Columbia"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25331,7 +29113,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25342,7 +29150,33 @@
     "from": [
      "Vermont"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25353,7 +29187,33 @@
     "from": [
      "Russian America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25364,7 +29224,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25375,7 +29261,33 @@
     "from": [
      "New Netherland"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25386,7 +29298,33 @@
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25397,7 +29335,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25408,7 +29372,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25419,7 +29409,33 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25430,18 +29446,46 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Tenimo | Oregon",
+   "key": "NA Tenimo | Oregon | US-OR",
    "cut": {
     "map": 1600,
     "name": "Tenimo",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OR"
+    ]
    }
   },
   {
@@ -25452,18 +29496,85 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Teton | Louisiana N",
+   "key": "NA Teton | Louisiana N | US-NE",
    "cut": {
     "map": 1600,
     "name": "Teton",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-NE"
+    ]
+   }
+  },
+  {
+   "key": "NA Teton | Louisiana N | US-ND",
+   "cut": {
+    "map": 1600,
+    "name": "Teton",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-ND"
+    ]
+   }
+  },
+  {
+   "key": "NA Teton | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Teton",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
+   }
+  },
+  {
+   "key": "NA Teton | Louisiana N | US-MT",
+   "cut": {
+    "map": 1600,
+    "name": "Teton",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-MT"
+    ]
    }
   },
   {
@@ -25474,7 +29585,33 @@
     "from": [
      "Florida"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25485,7 +29622,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25496,7 +29659,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25507,7 +29696,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25518,7 +29733,33 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25529,7 +29770,33 @@
     "from": [
      "Louisiana S"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25540,29 +29807,72 @@
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Umatilla | Oregon",
+   "key": "NA Umatilla | Oregon | US-OR",
    "cut": {
     "map": 1600,
     "name": "Umatilla",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-OR"
+    ]
    }
   },
   {
-   "key": "NA Ute | Mexican Cession",
+   "key": "NA Ute | Mexican Cession | US-UT",
    "cut": {
     "map": 1600,
     "name": "Ute",
     "from": [
      "Mexican Cession"
     ],
-    "iso_not": []
+    "iso": [
+     "US-UT"
+    ]
+   }
+  },
+  {
+   "key": "NA Ute | Mexican Cession | US-CO",
+   "cut": {
+    "map": 1600,
+    "name": "Ute",
+    "from": [
+     "Mexican Cession"
+    ],
+    "iso": [
+     "US-CO"
+    ]
    }
   },
   {
@@ -25573,18 +29883,46 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Walapai | New Mexico",
+   "key": "NA Walapai | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Walapai",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -25595,7 +29933,33 @@
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25606,7 +29970,33 @@
     "from": [
      "Texas"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25617,18 +30007,46 @@
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Winebago | Old Northwest",
+   "key": "NA Winebago | Old Northwest | US-WI",
    "cut": {
     "map": 1600,
     "name": "Winebago",
     "from": [
      "Old Northwest"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WI"
+    ]
    }
   },
   {
@@ -25639,62 +30057,124 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Yakima | Oregon",
+   "key": "NA Yakima | Oregon | US-WA",
    "cut": {
     "map": 1600,
     "name": "Yakima",
     "from": [
      "Oregon"
     ],
-    "iso_not": []
+    "iso": [
+     "US-WA"
+    ]
    }
   },
   {
-   "key": "NA Yankontai | Louisiana N",
+   "key": "NA Yankontai | Louisiana N | US-ND",
    "cut": {
     "map": 1600,
     "name": "Yankontai",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-ND"
+    ]
    }
   },
   {
-   "key": "NA Yankton | Louisiana N",
+   "key": "NA Yankontai | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Yankontai",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
+   }
+  },
+  {
+   "key": "NA Yankton | Louisiana N | US-IA",
    "cut": {
     "map": 1600,
     "name": "Yankton",
     "from": [
      "Louisiana N"
     ],
-    "iso_not": []
+    "iso": [
+     "US-IA"
+    ]
    }
   },
   {
-   "key": "NA Yankton | United States of America",
+   "key": "NA Yankton | Louisiana N | US-SD",
+   "cut": {
+    "map": 1600,
+    "name": "Yankton",
+    "from": [
+     "Louisiana N"
+    ],
+    "iso": [
+     "US-SD"
+    ]
+   }
+  },
+  {
+   "key": "NA Yankton | United States of America | US-MN",
    "cut": {
     "map": 1600,
     "name": "Yankton",
     "from": [
      "United States of America"
     ],
-    "iso_not": []
+    "iso": [
+     "US-MN"
+    ]
    }
   },
   {
-   "key": "NA Yavapai | New Mexico",
+   "key": "NA Yavapai | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Yavapai",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -25705,18 +30185,46 @@
     "from": [
      "Alta California"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Yuchi | Confederate States",
+   "key": "NA Yuchi | Confederate States | US-TN",
    "cut": {
     "map": 1600,
     "name": "Yuchi",
     "from": [
      "Confederate States"
     ],
-    "iso_not": []
+    "iso": [
+     "US-TN"
+    ]
    }
   },
   {
@@ -25727,18 +30235,46 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
-   "key": "NA Yuma | New Mexico",
+   "key": "NA Yuma | New Mexico | US-AZ",
    "cut": {
     "map": 1600,
     "name": "Yuma",
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso": [
+     "US-AZ"
+    ]
    }
   },
   {
@@ -25749,7 +30285,33 @@
     "from": [
      "Russian America"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25760,7 +30322,33 @@
     "from": [
      "Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
    }
   },
   {
@@ -25771,7 +30359,475 @@
     "from": [
      "New Mexico"
     ],
-    "iso_not": []
+    "iso_not": [
+     "US-OH",
+     "US-IN",
+     "US-MI",
+     "US-IL",
+     "US-MO",
+     "US-AR",
+     "US-WI",
+     "US-IA",
+     "US-OR",
+     "US-MN",
+     "US-UT",
+     "US-WA",
+     "US-KS",
+     "US-NE",
+     "US-CO",
+     "US-NV",
+     "US-ND",
+     "US-SD",
+     "US-ID",
+     "US-AZ",
+     "US-MT",
+     "US-WY",
+     "US-KY",
+     "US-TN",
+     "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Old Northwest | US-OH",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-OH"
+    ],
+    "from": [
+     "Old Northwest"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Old Northwest | US-IN",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-IN"
+    ],
+    "from": [
+     "Old Northwest"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Old Northwest | US-MI",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-MI"
+    ],
+    "from": [
+     "Old Northwest"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Old Northwest | US-IL",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-IL"
+    ],
+    "from": [
+     "Old Northwest"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-MO",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-MO"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana S | US-AR",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-AR"
+    ],
+    "from": [
+     "Louisiana S"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Old Northwest | US-WI",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-WI"
+    ],
+    "from": [
+     "Old Northwest"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-IA",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-IA"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Oregon | US-OR",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-OR"
+    ],
+    "from": [
+     "Oregon"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | United States of America | US-MN",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-MN"
+    ],
+    "from": [
+     "United States of America"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Mexican Cession | US-UT",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-UT"
+    ],
+    "from": [
+     "Mexican Cession"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Oregon | US-WA",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-WA"
+    ],
+    "from": [
+     "Oregon"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-KS",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-KS"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-NE",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-NE"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Mexican Cession | US-CO",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-CO"
+    ],
+    "from": [
+     "Mexican Cession"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Mexican Cession | US-NV",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-NV"
+    ],
+    "from": [
+     "Mexican Cession"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-ND",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-ND"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-SD",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-SD"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Oregon | US-ID",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-ID"
+    ],
+    "from": [
+     "Oregon"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | New Mexico | US-AZ",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-AZ"
+    ],
+    "from": [
+     "New Mexico"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-MT",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-MT"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Louisiana N | US-WY",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-WY"
+    ],
+    "from": [
+     "Louisiana N"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | United States of America | US-KY",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-KY"
+    ],
+    "from": [
+     "United States of America"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Confederate States | US-TN",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "US-TN"
+    ],
+    "from": [
+     "Confederate States"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | United States of America | CA-ON",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "CA-ON"
+    ],
+    "from": [
+     "United States of America"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Canada | CA-ON",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "CA-ON"
+    ],
+    "from": [
+     "Canada"
+    ]
    }
   }
  ],

@@ -57,7 +57,20 @@ LABEL = {"Wallmapu (Mapuche)": "Wallmapu (mapuches)", "Aónikenk (Tehuelche)": "
          "Santee": "Dakotas (santees)", "Teton": "Lakotas (tetons)", "Yankton": "Nakotas (yanktons)", "Yankontai": "Nakotas (yanktonais)",
          "Ute": "Utes", "Winebago": "Ho-Chunks (winnebagos)", "Yup'ik & Cup'ik": "Yupiks e cupiks", "Muskogee": "Muscogees (creeks)",
          "Kijkitat": "Klickitats", "Nez Perce": "Nez Percés", "Otomies": "Otomis", "Zacatecs": "Zacatecos", "Zuni": "Zunis"}
-GROUPS_NA = {}
+# América do Norte depois de 1600: no interior dos EUA o nosso mapa punha colônias e reivindicações (Detroit inglês desde 1608,
+# Illinois na Nova França desde 1600, Luisiana nas Grandes Planícies). Os povos ficam até o ano anterior ao da organização do
+# território americano homônimo (en.wikipedia "Organized incorporated territories of the United States"; Kentucky: condado
+# de Kentucky, 31/dez/1776; Ontário: Alto Canadá, 1791). Ficaram de fora os estados com colônias de fato antes disso (costa leste, Flórida, Luisiana,
+# Alabama, Mississippi, Texas, Novo México, Califórnia) e Oklahoma (Território Indígena, com os povos removidos para lá).
+# Nomes e formas são os do mapa de 1600 (o historical-basemaps usa os mesmos até 1715); o resto do estado fica "Povos indígenas".
+NA_US = {"OH": 1787, "IN": 1800, "MI": 1805, "IL": 1809, "MO": 1812, "AR": 1819, "WI": 1836, "IA": 1838, "OR": 1848, "MN": 1849,
+         "UT": 1850, "WA": 1853, "KS": 1854, "NE": 1854, "CO": 1861, "NV": 1861, "ND": 1861, "SD": 1861, "ID": 1863, "AZ": 1863,
+         "MT": 1864, "WY": 1868, "KY": 1777, "TN": 1790}
+GROUPS_NA = {f"US-{st}": ([f"US-{st}"], [[1400, y - 1, None]]) for st, y in NA_US.items()}
+GROUPS_NA["CA-ON"] = (["CA-ON"], [[1400, 1790, None]])  # Ontário: Alto Canadá criado em 26/dez/1791 (en.wikipedia "Upper Canada")
+REST = "Povos indígenas"
+# no sul do Ontário viviam wendats, neutros e outros povos que o mapa de 1600 não tem: lá a mancha subártica fica sem nome de povo
+GLABEL = {("CA-ON", "Subarctic forest hunter-gatherers"): REST}
 PUEL = "Puelmapu (mapuches, ranqueles e tehuelches)"
 # Terras indígenas independentes depois de 1532 (en.wikipedia). None = o nome do povo no mapa de 1492; "gen" = a regra geral acima.
 # Conquest of the Desert ("1870s – 1884", Puelmapu = Patagônia e Pampa): fim da 1ª varredura "by December 1878", Choele Choel em
@@ -105,7 +118,7 @@ for n, s in sorted(groups.items()):
                 if r == "gen":
                     for y in gen: yrs[y] = label
                 else:
-                    for y in range(r[0], r[1] + 1): yrs[y] = r[2] or label
+                    for y in range(r[0], r[1] + 1): yrs[y] = r[2] or GLABEL.get((g, n), label)
             if not yrs: continue
             rng = []
             for y in sorted(yrs):
@@ -117,6 +130,17 @@ for n, s in sorted(groups.items()):
             else: cut["iso_not"] = ALL_G
             entries.append({"key": key, "cut": cut})
             rows.append([key, parent, rng])
+if REG == "na":  # o resto de cada estado (terra sem povo no mapa de 1600), cortado depois dos povos
+    for g, (isos, rr) in GROUPS.items():
+        G = GSHP[g]; share = {}
+        for i in tree.query(G, predicate="intersects"):
+            a = G.intersection(fg[i]).area
+            if a > 0: share[keys[fu[i]]] = share.get(keys[fu[i]], 0) + a
+        for parent, a in share.items():
+            if a < 0.05 or parent == "_none": continue
+            key = f"{PFX}{REST} | {parent} | {g}"
+            entries.append({"key": key, "cut": {"bbox": [-180, -90, 180, 90], "iso": isos, "from": [parent]}})
+            rows.append([key, parent, [[r[0], r[1], REST] for r in rr]])
 OVR["1900"] += entries
 open(OVR_PATH, "w").write(json.dumps(OVR, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
 import os

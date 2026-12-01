@@ -101161,7 +101161,7 @@ export const EVENTS = {
   ],
 };
 
-EVENTS[1900].push(...FIX1900); // correções da comparação com outras fontes (hist-fixes.mjs)
+for (const e of FIX1900) EVENTS[1900].push(e); // correções da comparação com outras fontes (hist-fixes.mjs)
 
 const R2D = 180 / Math.PI;
 const toXYZ = ([lon, lat]) => {
