@@ -12,6 +12,7 @@ import android.content.SharedPreferences
 import android.graphics.Bitmap
 import android.net.Uri
 import android.os.Build
+import android.util.Base64
 import android.os.Environment
 import android.os.Handler
 import android.os.Looper
@@ -21,9 +22,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import org.json.JSONObject
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.PrintWriter
 import java.io.StringWriter
+import java.net.HttpURLConnection
+import java.net.URL
 import java.net.URLEncoder
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -48,6 +52,8 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
 
     companion object {
         const val REPO = "https://github.com/erickalv/paises-do-mundo"
+        /** Cloudflare worker that creates the issue (tools/report-worker.js); empty = browser only */
+        const val WORKER = ""
         private const val CRASH_FILE = "crash.json"
 
         /** state of the app, read when the app crashes (any thread) */
@@ -94,7 +100,7 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
                 val time = SimpleDateFormat("dd/MM/yyyy HH:mm", Locale.US).format(Date(j.optLong("time")))
                 problem = ProblemReport(
                     "O app fechou por um erro", "Travamento: " + j.optString("title").take(90),
-                    "O app fechou sozinho em $time (thread ${j.optString("thread")}).\n\n### O que eu estava fazendo\n\n\n\n" +
+                    "O app fechou sozinho em $time (thread ${j.optString("thread")}).\n\n### O que eu estava fazendo\n{{FAZENDO}}\n\n" +
                         "### Situação\n${j.optString("state")}\n\n### Erro\n```\n${j.optString("stack")}\n```\n",
                 )
             } catch (_: Exception) {}
@@ -124,7 +130,7 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
             (if (anr) "Travou (sem resposta): " else "Erro nativo: ") + desc.take(80),
             "${if (anr) "O app parou de responder" else "O app fechou (erro nativo, provavelmente gráfico)"} em $time.\n" +
                 "Descrição do sistema: $desc\nMemória: PSS ${r.pss / 1024} MB, RSS ${r.rss / 1024} MB\n\n" +
-                "### O que eu estava fazendo\n\n\n\n### Última situação salva\n${prefs.getString("lastState", "") ?: ""}\n" +
+                "### O que eu estava fazendo\n{{FAZENDO}}\n\n### Última situação salva\n${prefs.getString("lastState", "") ?: ""}\n" +
                 (trace?.let { "\n### Thread principal\n```\n$it\n```\n" } ?: ""),
         )
     }
@@ -137,9 +143,47 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
         return dump.substring(i, end).take(6000)
     }
 
-    fun sendProblem(p: ProblemReport) {
+    fun sendProblem(p: ProblemReport, comment: String) {
         problem = null
-        openIssue(p.title, "${device(act)}\n\n${p.body}", "travamento")
+        val body = "${device(act)}\n\n${p.body}"
+        val said = comment.trim()
+        busy = true
+        Thread {
+            val url = post(p.title, body.replace("{{FAZENDO}}", said.ifEmpty { "(não informado)" }), "travamento", null)
+            main.post {
+                busy = false
+                if (url != null) sent(url) else openIssue(p.title, body.replace("{{FAZENDO}}", said), "travamento")
+            }
+        }.start()
+    }
+
+    private fun sent(url: String) {
+        Toast.makeText(act, "Enviado ✓ (issue #${url.substringAfterLast('/')})", Toast.LENGTH_LONG).show()
+    }
+
+    /** sends straight to the Cloudflare worker, which holds the GitHub token; returns the new issue's link, or null if it failed */
+    private fun post(title: String, body: String, label: String, image: Bitmap?): String? {
+        if (WORKER.isEmpty()) return null
+        return try {
+            val json = JSONObject().put("title", title).put("body", body).put("label", label)
+            if (image != null) {
+                val bos = ByteArrayOutputStream()
+                image.compress(Bitmap.CompressFormat.JPEG, 85, bos)
+                json.put("image", Base64.encodeToString(bos.toByteArray(), Base64.NO_WRAP)).put("imageType", "jpg")
+            }
+            val c = URL(WORKER).openConnection() as HttpURLConnection
+            try {
+                c.requestMethod = "POST"
+                c.doOutput = true
+                c.connectTimeout = 15000
+                c.readTimeout = 45000
+                c.setRequestProperty("Content-Type", "application/json")
+                c.setRequestProperty("x-app", "paises-do-mundo-app")
+                c.outputStream.use { it.write(json.toString().toByteArray(Charsets.UTF_8)) }
+                if (c.responseCode != 200) null
+                else JSONObject(c.inputStream.bufferedReader().use { it.readText() }).optString("url").ifEmpty { null }
+            } finally { c.disconnect() }
+        } catch (_: Exception) { null }
     }
 
     // ---------------------------------------------------------------- Reportar button
@@ -151,16 +195,21 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
 
     fun send(d: ReportDraft, comment: String) {
         draft = null
+        busy = true
         val title = comment.lineSequence().firstOrNull { it.isNotBlank() }?.trim()?.take(70)?.let { "Reporte: $it" } ?: "Reporte do app"
+        val said = comment.trim().ifEmpty { "(sem comentário)" }
         Thread {
+            val url = post(title, "### Comentário\n$said\n\n### Print\n{{PRINT}}\n\n### Situação\n${d.context}\n", "reporte", d.shot)
+            if (url != null) { main.post { busy = false; sent(url) }; return@Thread }
+            // no connection or the worker failed: the old way, through the browser
             val path = d.shot?.let { saveShot(it) }
             val shot = when {
                 path != null -> "_O print foi salvo no celular em `$path`. Anexe aqui (arraste ou toque em \"Paste, drop, or click to add files\")._"
                 d.shot != null -> "_Não deu para salvar o print._"
                 else -> "_Sem print._"
             }
-            val body = "### Comentário\n${comment.trim().ifEmpty { "(sem comentário)" }}\n\n### Print\n$shot\n\n### Situação\n${d.context}\n"
-            main.post { openIssue(title, body, "reporte") }
+            val body = "### Comentário\n$said\n\n### Print\n$shot\n\n### Situação\n${d.context}\n"
+            main.post { busy = false; openIssue(title, body, "reporte") }
         }.start()
     }
 

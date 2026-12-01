@@ -286,7 +286,7 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
         ) {
             Text("Reportar", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(4.dp))
-            Text("Abre uma issue no GitHub do app já preenchida. O print fica salvo em Imagens/PaisesDoMundo para você anexar lá.",
+            Text("Vai para o GitHub do app com o print e a situação da tela.",
                 color = Muted, fontSize = 13.sp)
             Spacer(Modifier.height(12.dp))
             Row {
@@ -323,6 +323,7 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
 /** offered when the app opens after a crash or a freeze */
 @Composable
 private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
+    var text by remember { mutableStateOf("") }
     Box(
         Modifier.fillMaxSize().background(Color(0xAA000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
         contentAlignment = Alignment.Center,
@@ -334,10 +335,22 @@ private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
         ) {
             Text(p.kind, color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
             Spacer(Modifier.height(8.dp))
-            Text("Enviar o relatório do erro pelo GitHub? Dá para escrever o que você estava fazendo antes de enviar.",
-                color = Color(0xFFB4BBCA), fontSize = 15.sp, textAlign = TextAlign.Center)
-            Spacer(Modifier.height(20.dp))
-            DialogButtons("Agora não", { reporter.problem = null }, "Enviar") { reporter.sendProblem(p) }
+            Text("Enviar o relatório do erro?", color = Color(0xFFB4BBCA), fontSize = 15.sp, textAlign = TextAlign.Center)
+            Spacer(Modifier.height(14.dp))
+            Box(
+                Modifier.fillMaxWidth().height(90.dp).clip(RoundedCornerShape(12.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(12.dp)).padding(10.dp),
+            ) {
+                if (text.isEmpty()) Text("O que você estava fazendo? (opcional)", color = Color(0xFF7A8296), fontSize = 15.sp)
+                BasicTextField(
+                    value = text, onValueChange = { text = it },
+                    textStyle = TextStyle(color = TextC, fontSize = 15.sp),
+                    cursorBrush = SolidColor(Gold),
+                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
+                    modifier = Modifier.fillMaxSize(),
+                )
+            }
+            Spacer(Modifier.height(16.dp))
+            DialogButtons("Agora não", { reporter.problem = null }, "Enviar") { reporter.sendProblem(p, text) }
         }
     }
 }
