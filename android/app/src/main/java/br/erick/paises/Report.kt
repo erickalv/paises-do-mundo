@@ -53,7 +53,7 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
     companion object {
         const val REPO = "https://github.com/erickalv/paises-do-mundo"
         /** Cloudflare worker that creates the issue (tools/report-worker.js); empty = browser only */
-        const val WORKER = ""
+        const val WORKER = "https://paises-reportar.erickhalves004.workers.dev/"
         private const val CRASH_FILE = "crash.json"
 
         /** state of the app, read when the app crashes (any thread) */
