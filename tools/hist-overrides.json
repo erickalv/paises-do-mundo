@@ -30829,6 +30829,4464 @@
      "Canada"
     ]
    }
+  },
+  {
+   "key": "AU Agwarmin | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Agwarmin",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Alawa | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Alawa",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Alyawarre | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Alyawarre",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Amangu | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Amangu",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Andegerebenha | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Andegerebenha",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Andegerebenha | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Andegerebenha",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Andyamathanha | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Andyamathanha",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Anggamudi | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Anggamudi",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Anmatyerre | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Anmatyerre",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Antakarinja | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Antakarinja",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Arabana | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Arabana",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Arrernte | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Arrernte",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Arrernte | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Arrernte",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Arrernte | South Australia (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Arrernte",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Australian aboriginal hunter-gatherers | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Australian aboriginal hunter-gatherers",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Australian aboriginal hunter-gatherers | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Australian aboriginal hunter-gatherers",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Australian aboriginal hunter-gatherers | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Australian aboriginal hunter-gatherers",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Australian aboriginal hunter-gatherers | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Australian aboriginal hunter-gatherers",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Badimaya | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Badimaya",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Bakanh | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Bakanh",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Ballardong | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ballardong",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Bandjigali | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Bandjigali",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Banggarla | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Banggarla",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Banjima | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Banjima",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Baraba Baraba | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Baraba Baraba",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Baraba Baraba | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Baraba Baraba",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Baradha | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Baradha",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Barindji | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Barindji",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Barkindji | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Barkindji",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Barna | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Barna",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Barranbinya | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Barranbinya",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Barundji | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Barundji",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Barunggam | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Barunggam",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Bibbulman | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Bibbulman",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Bidjara | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Bidjara",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Bidwell | New South Wales (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Bidwell",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Bigambul | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Bigambul",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Bilinara | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Bilinara",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Binbinga | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Binbinga",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Bindjali | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Bindjali",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Biri | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Biri",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Biripi | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Biripi",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Birria | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Birria",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Boonwurrung | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Boonwurrung",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Buandig | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Buandig",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Budjari | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Budjari",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Bularnu | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Bularnu",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Bularnu | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Bularnu",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Bundjalung | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Bundjalung",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Bundjalung | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Bundjalung",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Dainggatti | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Dainggatti",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Dangbon | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Dangbon",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Danggali | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Danggali",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Danggali | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Danggali",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Darkinung | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Darkinung",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Darumbal | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Darumbal",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Dharawala | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Dharawala",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Dharug | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Dharug",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Dhirari | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Dhirari",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Dieri | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Dieri",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Dja Dja Wurrung | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Dja Dja Wurrung",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Djabwurung | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Djabwurung",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Djirbalngan | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Djirbalngan",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Doolboong/Miriwoong | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Doolboong/Miriwoong",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Doolboong/Miriwoong | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Doolboong/Miriwoong",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Dyungungoo (Gubbi Gubbi) | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Dyungungoo (Gubbi Gubbi)",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gabalbara | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gabalbara",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Ganggalida | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Ganggalida",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gangulu | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gangulu",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Garawa | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Garawa",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Garingbal | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Garingbal",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gayiri | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gayiri",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Geawegal | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Geawegal",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Giraiwurung | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Giraiwurung",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Gooniyandi | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Gooniyandi",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Goreng | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Goreng",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Gugu-Badhun | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gugu-Badhun",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gumbainggir | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Gumbainggir",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Gunditjmara | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Gunditjmara",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Gundungurra | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Gundungurra",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Gungabula | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gungabula",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gunggari | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gunggari",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gunindiri | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Gunindiri",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Gunu | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Gunu",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Gunwinggu | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Gunwinggu",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Gureng Gureng | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Gureng Gureng",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Gurindji | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Gurindji",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Guugu-Yimidhirr | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Guugu-Yimidhirr",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Guwa | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Guwa",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Guwinmal | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Guwinmal",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Iningai | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Iningai",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Jaitmatang | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Jaitmatang",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Jaminjung | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Jaminjung",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Jardwadjali | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Jardwadjali",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Jaru | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Jaru",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Jawoyn | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Jawoyn",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Jingili | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Jingili",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Jiwarli | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Jiwarli",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Jurruru | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Jurruru",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kaantju | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kaantju",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kalaako/Malpa | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kalaako/Malpa",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kalaamaya | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kalaamaya",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kalkadoon | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kalkadoon",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kamilaroi | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Kamilaroi",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Kaniyang | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kaniyang",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Karajarri | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Karajarri",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Karangpurru | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Karangpurru",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Karangura | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Karangura",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Karenggapa | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Karenggapa",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Kariyarra | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kariyarra",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Karuwali | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Karuwali",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kaurna Pangkarra | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Kaurna Pangkarra",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kaytej | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Kaytej",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Kija | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kija",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kokatha | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Kokatha",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Koknar | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Koknar",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kokomini | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kokomini",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kokowarra | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kokowarra",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kooma | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kooma",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kukatj | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kukatj",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kukatja | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kukatja",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kuku-yalanji | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kuku-yalanji",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kullilla | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kullilla",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kungarakany | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Kungarakany",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Kunja | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kunja",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kunjen | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kunjen",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kureinji | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Kureinji",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Kurnai | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Kurnai",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Kurrama | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kurrama",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kurtjar | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kurtjar",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kuungkari | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Kuungkari",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Kuwarra | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kuwarra",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kuyani | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Kuyani",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Kwini | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Kwini",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Lamalama | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Lamalama",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Latje Latje | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Latje Latje",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Luritja | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Luritja",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Luritja | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Luritja",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Luritja | South Australia (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Luritja",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Luthigh | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Luthigh",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Madi Madi | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Madi Madi",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Maiawali | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Maiawali",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Malkana | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Malkana",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Malyangaba | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Malyangaba",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Malyangaba | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Malyangaba",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Mandandanji | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mandandanji",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Mandjindja | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Mandjindja",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Mangala | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Mangala",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Mangarayi | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Mangarayi",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Mara | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Mara",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Mardu | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Mardu",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Margany | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Margany",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Maya | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Maya",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Mayi-Kulan | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mayi-Kulan",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Mayi-Kutuna | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mayi-Kutuna",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Mayi-Thakurti | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mayi-Thakurti",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Mayi-Yapi | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mayi-Yapi",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Mbara | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mbara",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Meru | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Meru",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Meru | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Meru",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Minang | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Minang",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Mirning | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Mirning",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Mirning | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Mirning",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Mithaka | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Mithaka",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Miyan | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Miyan",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Mudburra | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Mudburra",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Muruwari | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Muruwari",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Muruwari | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Muruwari",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Nakako | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nakako",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nakako | South Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nakako",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nakako | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Nakako",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nana | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nana",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Narangga | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Narangga",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nari Nari | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Nari Nari",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Nawu | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Nawu",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngaanyatjarra | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngaanyatjarra",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngadjuri | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngadjuri",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngalakan | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngalakan",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngalawangka | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngalawangka",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngalea | South Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngalea",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngalea | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngalea",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngalea | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngalea",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngalkbun | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngalkbun",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngambri | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Ngambri",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngamini | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngamini",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngandi | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngandi",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngandji | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngandji",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Nganyaywana | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Nganyaywana",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngan’giwumirri | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngan’giwumirri",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarabal | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarabal",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarabal | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarabal",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngargad | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngargad",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngargad | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Ngargad",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarigo | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarigo",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarigo | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarigo",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarinman | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarinman",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarinyin | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarinyin",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarluma | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarluma",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarrindjeri | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarrindjeri",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarti | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarti",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngarti | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngarti",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngatatjara | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngatatjara",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngatjumay | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Ngatjumay",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngawun | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Ngawun",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Nguburinji | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Nguburinji",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngunawal | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Ngunawal",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Nguri | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Nguri",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Ngurraiillam | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Ngurraiillam",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Nhanta | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nhanta",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nhuwala | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nhuwala",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nimanburu | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nimanburu",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nukunu | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Nukunu",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nyaki-nyaki | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nyaki-nyaki",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nyamal | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nyamal",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nyanganyatjara | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nyanganyatjara",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nyangumarda | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nyangumarda",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Nyawaygi | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Nyawaygi",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Nyikina | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Nyikina",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Palyku | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Palyku",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Payungu | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Payungu",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Peramangk | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Peramangk",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Pinikura | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Pinikura",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Pintupi | Northern Territory (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Pintupi",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Pintupi | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Pintupi",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Pintupi | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Pintupi",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Pirlatapa | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Pirlatapa",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Pitjantjatjara | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Pitjantjatjara",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Pitjantjatjara | South Australia (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Pitjantjatjara",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Pitjantjatjara | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Pitjantjatjara",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Pitta-Pitta | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Pitta-Pitta",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Punuba | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Punuba",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Purduna | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Purduna",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Rembarnga | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Rembarnga",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Takalak | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Takalak",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Tasmanian hunter-gatherers | _null_150 | AU-TAS",
+   "cut": {
+    "map": 1700,
+    "name": "Tasmanian hunter-gatherers",
+    "from": [
+     "_null_150"
+    ],
+    "iso": [
+     "AU-TAS"
+    ]
+   }
+  },
+  {
+   "key": "AU Taungurung | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Taungurung",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Thalanyji | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Thalanyji",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Tharawal | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Tharawal",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Tharrgari | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Tharrgari",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Thiin | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Thiin",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Tjalkanti | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Tjalkanti",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Tjupany | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Tjupany",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Unggumi | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Unggumi",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Waanyi | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Waanyi",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wadigali | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wadigali",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wadjigu | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wadjigu",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wagiman | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wagiman",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wailwan | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wailwan",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wajuk | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Wajuk",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Waka Waka | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Waka Waka",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wakabunga | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wakabunga",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wakabunga | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wakabunga",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wakaya | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wakaya",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wakaya | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wakaya",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Walangama | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Walangama",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Walmatjarri | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Walmatjarri",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wambaya | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wambaya",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wandjiwalgu | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wandjiwalgu",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangan | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wangan",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangkamana | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wangkamana",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangkangurru | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Wangkangurru",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangkangurru | South Australia (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wangkangurru",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangkangurru | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wangkangurru",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangkathaa | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Wangkathaa",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wangkumara | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wangkumara",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wardaman | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wardaman",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Warlmanpa | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Warlmanpa",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Warlpiri | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Warlpiri",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Warluwarra | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Warluwarra",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Warray | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Warray",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Warriyangga | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Warriyangga",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Warumungu | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Warumungu",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wathaurong | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Wathaurong",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Watjarri | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Watjarri",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Waveroo | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Waveroo",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Wawula | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Wawula",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wemba Wemba | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wemba Wemba",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wergaia | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Wergaia",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Wiilman | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Wiilman",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wik | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wik",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wiljali | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Wiljali",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wiljali | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wiljali",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wiradjuri | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wiradjuri",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wirangu | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Wirangu",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wongaibon | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wongaibon",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Wonnarua | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Wonnarua",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Worimi | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Worimi",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Worla | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Worla",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Worora | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Worora",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wudjari | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Wudjari",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wuli-wuli | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wuli-wuli",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wunambul | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Wunambul",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Wuningangk | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Wuningangk",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Wunumara | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Wunumara",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Wurundjeri | Victoria (UK) | AU-VIC",
+   "cut": {
+    "map": 1700,
+    "name": "Wurundjeri",
+    "from": [
+     "Victoria (UK)"
+    ],
+    "iso": [
+     "AU-VIC"
+    ]
+   }
+  },
+  {
+   "key": "AU Yagalingu | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yagalingu",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yalarrnga | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yalarrnga",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yambina | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yambina",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yanda | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yanda",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yandruwandha | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Yandruwandha",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yandruwandha | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yandruwandha",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yanga | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yanga",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yangga | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yangga",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yangman | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Yangman",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Yankuntjatjara | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Yankuntjatjara",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yankuntjatjara | South Australia (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Yankuntjatjara",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Yanyuwa | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Yanyuwa",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Yarluyandi | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yarluyandi",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yarluyandi | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Yarluyandi",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yawarawarka | South Australia (UK) | AU-SA",
+   "cut": {
+    "map": 1700,
+    "name": "Yawarawarka",
+    "from": [
+     "South Australia (UK)"
+    ],
+    "iso": [
+     "AU-SA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yawarawarka | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yawarawarka",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yilba | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yilba",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yiman | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yiman",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yindjibarndi | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Yindjibarndi",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yinggarda | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Yinggarda",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yinhawangka | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Yinhawangka",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yirandali | Queensland (UK) | AU-QLD",
+   "cut": {
+    "map": 1700,
+    "name": "Yirandali",
+    "from": [
+     "Queensland (UK)"
+    ],
+    "iso": [
+     "AU-QLD"
+    ]
+   }
+  },
+  {
+   "key": "AU Yitha Yitha | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Yitha Yitha",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Yolngu | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "map": 1700,
+    "name": "Yolngu",
+    "from": [
+     "Northern Territory (UK)"
+    ],
+    "iso": [
+     "AU-NT"
+    ]
+   }
+  },
+  {
+   "key": "AU Yuat | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Yuat",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Yuin | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "map": 1700,
+    "name": "Yuin",
+    "from": [
+     "New South Wales (UK)"
+    ],
+    "iso": [
+     "AU-NSW"
+    ]
+   }
+  },
+  {
+   "key": "AU Yulparitja | Western Australia (UK) | AU-WA",
+   "cut": {
+    "map": 1700,
+    "name": "Yulparitja",
+    "from": [
+     "Western Australia (UK)"
+    ],
+    "iso": [
+     "AU-WA"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | New South Wales (UK) | AU-NSW",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-NSW"
+    ],
+    "from": [
+     "New South Wales (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Victoria (UK) | AU-NSW",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-NSW"
+    ],
+    "from": [
+     "Victoria (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | New South Wales (UK) | AU-ACT",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-ACT"
+    ],
+    "from": [
+     "New South Wales (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | _null_150 | AU-TAS",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-TAS"
+    ],
+    "from": [
+     "_null_150"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | New South Wales (UK) | AU-QLD",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-QLD"
+    ],
+    "from": [
+     "New South Wales (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | South Australia (UK) | AU-QLD",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-QLD"
+    ],
+    "from": [
+     "South Australia (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Queensland (UK) | AU-QLD",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-QLD"
+    ],
+    "from": [
+     "Queensland (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Western Australia (UK) | AU-WA",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-WA"
+    ],
+    "from": [
+     "Western Australia (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | South Australia (UK) | AU-WA",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-WA"
+    ],
+    "from": [
+     "South Australia (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Northern Territory (UK) | AU-WA",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-WA"
+    ],
+    "from": [
+     "Northern Territory (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | South Australia (UK) | AU-SA",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-SA"
+    ],
+    "from": [
+     "South Australia (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Victoria (UK) | AU-VIC",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-VIC"
+    ],
+    "from": [
+     "Victoria (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | New South Wales (UK) | AU-VIC",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-VIC"
+    ],
+    "from": [
+     "New South Wales (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | South Australia (UK) | AU-NT",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-NT"
+    ],
+    "from": [
+     "South Australia (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Queensland (UK) | AU-NT",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-NT"
+    ],
+    "from": [
+     "Queensland (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | Northern Territory (UK) | AU-NT",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-NT"
+    ],
+    "from": [
+     "Northern Territory (UK)"
+    ]
+   }
   }
  ],
  "1945": [

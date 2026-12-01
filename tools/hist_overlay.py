@@ -6,7 +6,7 @@ borders of a year always close, follow the real coastline and never run over the
 Output: data/android/frag_<year>.geojson with properties u (unit index, same order as hist-old.mjs;
 land no unit covers goes to an extra last unit "_none").
 """
-import json, os, re, sys, time
+import json, shapely, os, re, sys, time
 from shapely.geometry import shape, mapping
 from shapely.strtree import STRtree
 from shapely.validation import make_valid
@@ -174,9 +174,20 @@ for year in YEARS:
                   HB_CACHE[c["map"]] = json.load(open(f"dl/hb/world_{hbfile(c['map'])}.geojson"))
               src = HB_CACHE[c["map"]]
               shp = unary_union([shape(f["geometry"]).buffer(0) for f in src["features"] if f["properties"].get("NAME") == c["name"]]).buffer(0)
+              shp = polys_only(shp)  # some old-map shapes stay invalid after buffer(0)
             new = []
             for g, u, a3, iso in out:
-                if ("adm0" in c and a3 not in c["adm0"]) or ("iso" in c and iso not in c["iso"]) or iso in c.get("iso_not", []) or ("from" in c and (keys[u] if u < len(keys) else "_none") not in c["from"]) or not g.intersects(shp):
+                if ("adm0" in c and a3 not in c["adm0"]) or ("iso" in c and iso not in c["iso"]) or iso in c.get("iso_not", []) or ("from" in c and (keys[u] if u < len(keys) else "_none") not in c["from"]):
+                    new.append((g, u, a3, iso)); continue
+                if not g.is_valid: g = polys_only(g)  # an earlier cut can leave a self-touching ring
+                if g is None: continue
+                try:
+                    hit = g.intersects(shp)
+                except Exception:  # GEOS topology conflict: snap both to a fine grid and try again
+                    g, shp = polys_only(shapely.set_precision(g, 1e-7)), polys_only(shapely.set_precision(shp, 1e-7))
+                    if g is None: continue
+                    hit = shp is not None and g.intersects(shp)
+                if not hit:
                     new.append((g, u, a3, iso)); continue
                 inside = polys_only(g.intersection(shp)); rest = polys_only(g.difference(shp))
                 if inside is not None: new.append((inside, key_index[o["key"]], a3, iso))

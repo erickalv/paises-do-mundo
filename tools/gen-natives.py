@@ -18,7 +18,7 @@ from shapely.ops import unary_union
 HIST = json.load(open(sys.argv[1]))
 REG = sys.argv[2] if len(sys.argv) > 2 else "sa"
 PFX = REG.upper() + " "
-MAP = 1492 if REG == "sa" else 1600
+MAP = {"sa": 1492, "na": 1600, "au": 1700}[REG]
 OVR_PATH = "hist-overrides.json"
 raw = open(OVR_PATH).read(); OVR = json.loads(raw)
 OVR["1900"] = [o for o in OVR["1900"] if not o["key"].startswith(PFX)]
@@ -34,13 +34,14 @@ eras = [e for e in HIST["eras"] if e["s"] == si]
 MIN_AREA = 0.4  # graus²: povos e pedaços menores ficam com a unidade de origem
 PLACE = re.compile(r"povos indígenas|outros povos|Reino de Cusco|povos$|^\?$")
 INCA = re.compile(r"Império Inca")
-SKIP = {"Cuba (Spain)", "Hispaniola (Spain)", "Viceroyalty of New Spain", "Polynesians", "Montana", "Athabascan"}  # colônias, ilhas de fora, retalhos
+SKIP = {"Cuba (Spain)", "Hispaniola (Spain)", "Viceroyalty of New Spain", "Polynesians", "Montana", "Athabascan", "Dutch East Indies", "Papuans"}  # colônias, ilhas de fora, retalhos
 groups = {}
 for f in hb["features"]:
     n = f["properties"].get("NAME"); g = f.get("geometry")
     if not n or not g: continue
     s = shape(g).buffer(0); c = s.representative_point()
-    if not ((-82 < c.x < -34 and -56 < c.y < 13) if REG == "sa" else (-170 < c.x < -52 and 13 <= c.y < 75)) or n in SKIP: continue
+    box = {"sa": (-82, -34, -56, 13), "na": (-170, -52, 13, 75), "au": (110, 155, -45, -9)}[REG]
+    if not (box[0] < c.x < box[1] and box[2] <= c.y < box[3]) or n in SKIP: continue
     groups[n] = unary_union([groups[n], s]) if n in groups else s
 LABEL = {"Wallmapu (Mapuche)": "Wallmapu (mapuches)", "Aónikenk (Tehuelche)": "Aónikenk (tehuelches)", "Tekohá (Guarani)": "Tekohá (guaranis)",
          "Mebêngôkre (Kayapó)": "Mebêngôkre (caiapós)", "Magüta/Ticuna": "Magüta (ticunas)", "Lokono (Arawak)": "Lokono (aruaques)",
@@ -56,7 +57,7 @@ LABEL = {"Wallmapu (Mapuche)": "Wallmapu (mapuches)", "Aónikenk (Tehuelche)": "
          "Shawnee": "Shawnees", "Shoshoni": "Shoshones", "Subarctic forest hunter-gatherers": "Caçadores-coletores da floresta subártica",
          "Santee": "Dakotas (santees)", "Teton": "Lakotas (tetons)", "Yankton": "Nakotas (yanktons)", "Yankontai": "Nakotas (yanktonais)",
          "Ute": "Utes", "Winebago": "Ho-Chunks (winnebagos)", "Yup'ik & Cup'ik": "Yupiks e cupiks", "Muskogee": "Muscogees (creeks)",
-         "Kijkitat": "Klickitats", "Nez Perce": "Nez Percés", "Otomies": "Otomis", "Zacatecs": "Zacatecos", "Zuni": "Zunis"}
+         "Kijkitat": "Klickitats", "Australian aboriginal hunter-gatherers": "Povos aborígenes", "Tasmanian hunter-gatherers": "Povos aborígenes da Tasmânia", "Nez Perce": "Nez Percés", "Otomies": "Otomis", "Zacatecs": "Zacatecos", "Zuni": "Zunis"}
 # América do Norte depois de 1600: no interior dos EUA o nosso mapa punha colônias e reivindicações (Detroit inglês desde 1608,
 # Illinois na Nova França desde 1600, Luisiana nas Grandes Planícies). Os povos ficam até o ano anterior ao da organização do
 # território americano homônimo (en.wikipedia "Organized incorporated territories of the United States"; Kentucky: condado
@@ -71,6 +72,13 @@ GROUPS_NA["CA-ON"] = (["CA-ON"], [[1400, 1790, None]])  # Ontário: Alto Canadá
 REST = "Povos indígenas"
 # no sul do Ontário viviam wendats, neutros e outros povos que o mapa de 1600 não tem: lá a mancha subártica fica sem nome de povo
 GLABEL = {("CA-ON", "Subarctic forest hunter-gatherers"): REST}
+# Austrália (mapa de 1700, nações aborígenes): até o ano anterior à primeira colônia britânica que ficou em cada estado (en.wikipedia):
+# Nova Gales do Sul proclamada em 7/fev/1788; Terra de Van Diemen, posto no Derwent em ago/1803; Moreton Bay, set/1824; Swan
+# River Colony, 17/jun/1829; Austrália Meridional, proclamação em Glenelg em 28/dez/1836; Melbourne, 30/ago/1835 (Sullivan Bay,
+# 1803, mudou-se no ano seguinte); Port Darwin, 5/fev/1869 (Fort Dundas 1824–1828, Raffles Bay 1827–1829, Port Essington
+# 1838–1849 e Escape Cliffs 1864–1867 foram abandonados).
+AU_COL = {"AU-NSW": 1788, "AU-ACT": 1788, "AU-TAS": 1803, "AU-QLD": 1824, "AU-WA": 1829, "AU-SA": 1836, "AU-VIC": 1835, "AU-NT": 1869}
+GROUPS_AU = {iso: ([iso], [[1400, y - 1, None]]) for iso, y in AU_COL.items()}
 PUEL = "Puelmapu (mapuches, ranqueles e tehuelches)"
 # Terras indígenas independentes depois de 1532 (en.wikipedia). None = o nome do povo no mapa de 1492; "gen" = a regra geral acima.
 # Conquest of the Desert ("1870s – 1884", Puelmapu = Patagônia e Pampa): fim da 1ª varredura "by December 1878", Choele Choel em
@@ -86,7 +94,11 @@ GROUPS = {
                  "UY-CL", "UY-TT", "UY-LA", "UY-MA", "UY-RO"], [[1400, 1679, None]]),
 }
 if REG == "na": GROUPS = GROUPS_NA
-adm = {f["properties"]["iso_3166_2"]: shape(f["geometry"]).buffer(0) for f in json.load(open("dl/admin1.geojson"))["features"]}
+if REG == "au": GROUPS, REST = GROUPS_AU, "Povos aborígenes"
+adm = {}
+for f in json.load(open("dl/admin1.geojson"))["features"]:  # some provinces come in several features (NSW and Lord Howe)
+    i = f["properties"]["iso_3166_2"]; g = shape(f["geometry"]).buffer(0)
+    adm[i] = unary_union([adm[i], g]) if i in adm else g
 GSHP = {g: unary_union([adm[i] for i in isos]) for g, (isos, _) in GROUPS.items()}
 GSHP_ALL = unary_union(list(GSHP.values()))
 ALL_G = [i for isos, _ in GROUPS.values() for i in isos]
@@ -130,7 +142,7 @@ for n, s in sorted(groups.items()):
             else: cut["iso_not"] = ALL_G
             entries.append({"key": key, "cut": cut})
             rows.append([key, parent, rng])
-if REG == "na":  # o resto de cada estado (terra sem povo no mapa de 1600), cortado depois dos povos
+if REG in ("na", "au"):  # o resto de cada estado (terra sem povo no mapa de 1600), cortado depois dos povos
     for g, (isos, rr) in GROUPS.items():
         G = GSHP[g]; share = {}
         for i in tree.query(G, predicate="intersects"):
@@ -139,12 +151,12 @@ if REG == "na":  # o resto de cada estado (terra sem povo no mapa de 1600), cort
         for parent, a in share.items():
             if a < 0.05 or parent == "_none": continue
             key = f"{PFX}{REST} | {parent} | {g}"
-            entries.append({"key": key, "cut": {"bbox": [-180, -90, 180, 90], "iso": isos, "from": [parent]}})
+            entries.append({"key": key, "cut": {"bbox": [110, -45, 155, -9] if REG == "au" else [-180, -90, 180, 90], "iso": isos, "from": [parent]}})  # Austrália: sem as ilhas desabitadas (Lord Howe)
             rows.append([key, parent, [[r[0], r[1], REST] for r in rr]])
 OVR["1900"] += entries
 open(OVR_PATH, "w").write(json.dumps(OVR, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
 import os
 with open(os.path.join(os.path.dirname(os.path.realpath(__file__)), f"hist-{REG}.mjs"), "w") as fo:
-    fo.write(f"// Gerado por gen-natives.py: povos nativos da América do {'Sul' if REG == 'sa' else 'Norte'} do mapa de {MAP} do historical-basemaps (chave, unidade de origem, [ano inicial, ano final, nome]).\n")
+    fo.write(f"// Gerado por gen-natives.py: povos nativos {dict(sa='da América do Sul', na='da América do Norte', au='da Austrália')[REG]} do mapa de {MAP} do historical-basemaps (chave, unidade de origem, [ano inicial, ano final, nome]).\n")
     fo.write(f"export const {REG.upper()}_NATIVES = [\n" + ",\n".join("  " + json.dumps(r, ensure_ascii=False) for r in rows) + ",\n];\n")
 print("povos", len(groups), "chaves", len(rows))
