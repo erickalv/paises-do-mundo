@@ -335,7 +335,7 @@ export const AU_NATIVES = [
   ["AU Povos aborígenes | South Australia (UK) | AU-SA", "South Australia (UK)", [[1400, 1835, "Povos aborígenes"]]],
   ["AU Povos aborígenes | Victoria (UK) | AU-VIC", "Victoria (UK)", [[1400, 1834, "Povos aborígenes"]]],
   ["AU Povos aborígenes | New South Wales (UK) | AU-VIC", "New South Wales (UK)", [[1400, 1834, "Povos aborígenes"]]],
-  ["AU Povos aborígenes | South Australia (UK) | AU-NT", "South Australia (UK)", [[1400, 1868, "Povos aborígenes"]]],
   ["AU Povos aborígenes | Queensland (UK) | AU-NT", "Queensland (UK)", [[1400, 1868, "Povos aborígenes"]]],
+  ["AU Povos aborígenes | South Australia (UK) | AU-NT", "South Australia (UK)", [[1400, 1868, "Povos aborígenes"]]],
   ["AU Povos aborígenes | Northern Territory (UK) | AU-NT", "Northern Territory (UK)", [[1400, 1868, "Povos aborígenes"]]],
 ];

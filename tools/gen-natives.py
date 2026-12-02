@@ -63,12 +63,16 @@ LABEL = {"Wallmapu (Mapuche)": "Wallmapu (mapuches)", "Aónikenk (Tehuelche)": "
 # Illinois na Nova França desde 1600, Luisiana nas Grandes Planícies). Os povos ficam até o ano anterior ao da organização do
 # território americano homônimo (en.wikipedia "Organized incorporated territories of the United States"; Kentucky: condado
 # de Kentucky, 31/dez/1776; Ontário: Alto Canadá, 1791). Ficaram de fora os estados com colônias de fato antes disso (costa leste, Flórida, Luisiana,
-# Alabama, Mississippi, Texas, Novo México, Califórnia) e Oklahoma (Território Indígena, com os povos removidos para lá).
+# Alabama, Mississippi, Texas, Novo México, Califórnia).
 # Nomes e formas são os do mapa de 1600 (o historical-basemaps usa os mesmos até 1715); o resto do estado fica "Povos indígenas".
 NA_US = {"OH": 1787, "IN": 1800, "MI": 1805, "IL": 1809, "MO": 1812, "AR": 1819, "WI": 1836, "IA": 1838, "OR": 1848, "MN": 1849,
          "UT": 1850, "WA": 1853, "KS": 1854, "NE": 1854, "CO": 1861, "NV": 1861, "ND": 1861, "SD": 1861, "ID": 1863, "AZ": 1863,
          "MT": 1864, "WY": 1868, "KY": 1777, "TN": 1790}
 GROUPS_NA = {f"US-{st}": ([f"US-{st}"], [[1400, y - 1, None]]) for st, y in NA_US.items()}
+# Oklahoma: Território Indígena, com fronteiras do Indian Intercourse Act de 30/jun/1834, para onde foram removidas as nações
+# cherokee, chickasaw, choctaw, muscogee (creek) e seminole; Território de Oklahoma separado em 2/mai/1890 (en.wikipedia
+# "Indian Territory"). Antes de 1834, os povos do mapa de 1600.
+GROUPS_NA["US-OK"] = (["US-OK"], [[1400, 1833, None], [1834, 1889, "Território Indígena (cherokees, creeks, choctaws, chickasaws, seminoles e outros)"]])
 GROUPS_NA["CA-ON"] = (["CA-ON"], [[1400, 1790, None]])  # Ontário: Alto Canadá criado em 26/dez/1791 (en.wikipedia "Upper Canada")
 REST = "Povos indígenas"
 # no sul do Ontário viviam wendats, neutros e outros povos que o mapa de 1600 não tem: lá a mancha subártica fica sem nome de povo
@@ -91,6 +95,11 @@ GROUPS = {
     "Neuquen": (["AR-Q"], [[1400, 1599, None], [1600, 1881, PUEL]]),
     "Patagonia": (["AR-U", "AR-Z"], [[1400, 1599, None], [1600, 1883, PUEL]]),
     "Araucania": (["CL-AR"], ["gen", [1599, 1882, "Wallmapu (mapuches independentes)"]]),
+    # Gran Chaco: os povos "resisted Spanish control of the Chaco, often with success, from the 16th until the early 20th
+    # centuries" (en.wikipedia "Gran Chaco"); "en 1917 se concluyó con la conquista del territorio" (es.wikipedia "Conquista del
+    # Chaco"). Só o Chaco argentino (Chaco e Formosa): para o paraguaio e o boliviano não há data. Os mapas de 1914 em diante
+    # não têm essas chaves, então de 1913 a 1916 o Chaco já aparece como Argentina.
+    "Chaco": (["AR-H", "AR-P"], [[1400, 1599, None], [1600, 1916, "Gran Chaco (qom, wichís, pilagás e outros povos)"]]),
     "Uruguay": (["UY-AR", "UY-SA", "UY-PA", "UY-RN", "UY-SO", "UY-CO", "UY-SJ", "UY-MO", "UY-CA", "UY-FD", "UY-FS", "UY-DU", "UY-TA", "UY-RV",
                  "UY-CL", "UY-TT", "UY-LA", "UY-MA", "UY-RO"], [[1400, 1679, None]]),
 }
@@ -143,7 +152,7 @@ for n, s in sorted(groups.items()):
             else: cut["iso_not"] = ALL_G
             entries.append({"key": key, "cut": cut})
             rows.append([key, parent, rng])
-if REG in ("na", "au"):  # o resto de cada estado (terra sem povo no mapa de 1600), cortado depois dos povos
+if True:  # o resto de cada estado (terra sem povo no mapa de 1600), cortado depois dos povos
     for g, (isos, rr) in GROUPS.items():
         G = GSHP[g]; share = {}
         for i in tree.query(G, predicate="intersects"):
@@ -153,7 +162,7 @@ if REG in ("na", "au"):  # o resto de cada estado (terra sem povo no mapa de 160
             if a < 0.05 or parent == "_none": continue
             key = f"{PFX}{REST} | {parent} | {g}"
             entries.append({"key": key, "cut": {"bbox": [110, -45, 155, -9] if REG == "au" else [-180, -90, 180, 90], "iso": isos, "from": [parent]}})  # Austrália: sem as ilhas desabitadas (Lord Howe)
-            rows.append([key, parent, [[r[0], r[1], REST] for r in rr]])
+            rows.append([key, parent, [[r[0], r[1], r[2] or REST] for r in rr if r != "gen"]])
 OVR["1900"] += entries
 open(OVR_PATH, "w").write(json.dumps(OVR, ensure_ascii=False, indent=1) + ("\n" if raw.endswith("\n") else ""))
 import os
