@@ -35287,6 +35287,4911 @@
      "Northern Territory (UK)"
     ]
    }
+  },
+  {
+   "key": "HB c0 | Nigeria",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Kamerun",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Portuguese East Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Rhodesia",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | British Central Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "British Central Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | German South-West Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "German South-West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Angola",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Gabon",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Gabon"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Gabon FR",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Gabon FR"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Congo Free State",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | French Congo",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "French Congo"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Bechuanaland",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | German East Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | British East Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Uganda",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Italian Somaliland",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c1 | RU Irkutsk",
+   "cut": {
+    "cell": "c1",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c2 | Ussuri",
+   "cut": {
+    "cell": "c2",
+    "from": [
+     "Ussuri"
+    ]
+   }
+  },
+  {
+   "key": "HB c2 | Amur",
+   "cut": {
+    "cell": "c2",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c2 | RU Irkutsk",
+   "cut": {
+    "cell": "c2",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c2 | RU Okhotsk",
+   "cut": {
+    "cell": "c2",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c3 | French West Africa",
+   "cut": {
+    "cell": "c3",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c3 | TD Bagirmi",
+   "cut": {
+    "cell": "c3",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c3 | TD South",
+   "cut": {
+    "cell": "c3",
+    "from": [
+     "TD South"
+    ]
+   }
+  },
+  {
+   "key": "HB c3 | TD Wadai",
+   "cut": {
+    "cell": "c3",
+    "from": [
+     "TD Wadai"
+    ]
+   }
+  },
+  {
+   "key": "HB c3 | TD North",
+   "cut": {
+    "cell": "c3",
+    "from": [
+     "TD North"
+    ]
+   }
+  },
+  {
+   "key": "HB c3 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c3",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Portuguese East Africa",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Basutoland",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Basutoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Natal",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Natal"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Swaziland",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Swaziland"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Transvaal",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Transvaal"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | German South-West Africa",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "German South-West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Cape Colony",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Cape Colony"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Orange Free State",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Orange Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c4 | Bechuanaland",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c5 | Arabia",
+   "cut": {
+    "cell": "c5",
+    "from": [
+     "Arabia"
+    ]
+   }
+  },
+  {
+   "key": "HB c5 | Riyadh",
+   "cut": {
+    "cell": "c5",
+    "from": [
+     "Riyadh"
+    ]
+   }
+  },
+  {
+   "key": "HB c5 | Qassim",
+   "cut": {
+    "cell": "c5",
+    "from": [
+     "Qassim"
+    ]
+   }
+  },
+  {
+   "key": "HB c5 | Hail",
+   "cut": {
+    "cell": "c5",
+    "from": [
+     "Hail"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Maryland",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Maryland"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Liberia",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Liberia"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | French West Africa",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Sierra Leone",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Sierra Leone"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Togoland",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Sierra Leone GB",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Sierra Leone GB"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Portuguese Guinea",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Portuguese Guinea"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Nigeria",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Kamerun",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | French Congo",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "French Congo"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | TD South",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "TD South"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Congo Free State",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | TD Bagirmi",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | TD Wadai",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "TD Wadai"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | British East Africa",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Uganda",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c6 | Italian Somaliland",
+   "cut": {
+    "cell": "c6",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c7 | Amur",
+   "cut": {
+    "cell": "c7",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c7 | RU Okhotsk",
+   "cut": {
+    "cell": "c7",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c8 | RU Tomsk",
+   "cut": {
+    "cell": "c8",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c9 | French West Africa",
+   "cut": {
+    "cell": "c9",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c10 | Mauritania",
+   "cut": {
+    "cell": "c10",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c10 | French West Africa",
+   "cut": {
+    "cell": "c10",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c10 | Rio de Oro",
+   "cut": {
+    "cell": "c10",
+    "from": [
+     "Rio de Oro"
+    ]
+   }
+  },
+  {
+   "key": "HB c11 | Ussuri",
+   "cut": {
+    "cell": "c11",
+    "from": [
+     "Ussuri"
+    ]
+   }
+  },
+  {
+   "key": "HB c15 | Amur",
+   "cut": {
+    "cell": "c15",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c15 | RU Okhotsk",
+   "cut": {
+    "cell": "c15",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c15 | RU Yakutia",
+   "cut": {
+    "cell": "c15",
+    "from": [
+     "RU Yakutia"
+    ]
+   }
+  },
+  {
+   "key": "HB c16 | Amur",
+   "cut": {
+    "cell": "c16",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c16 | RU Irkutsk",
+   "cut": {
+    "cell": "c16",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c16 | RU Okhotsk",
+   "cut": {
+    "cell": "c16",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c16 | RU Yakutia",
+   "cut": {
+    "cell": "c16",
+    "from": [
+     "RU Yakutia"
+    ]
+   }
+  },
+  {
+   "key": "HB c20 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c20",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c20 | Eritrea",
+   "cut": {
+    "cell": "c20",
+    "from": [
+     "Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "HB c21 | Merv",
+   "cut": {
+    "cell": "c21",
+    "from": [
+     "Merv"
+    ]
+   }
+  },
+  {
+   "key": "HB c23 | Mauritania",
+   "cut": {
+    "cell": "c23",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c23 | French West Africa",
+   "cut": {
+    "cell": "c23",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c24 | RU Yenisei",
+   "cut": {
+    "cell": "c24",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c24 | RU Tomsk",
+   "cut": {
+    "cell": "c24",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c25 | RU Irkutsk",
+   "cut": {
+    "cell": "c25",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c27 | RU Tomsk",
+   "cut": {
+    "cell": "c27",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c27 | RU Yenisei",
+   "cut": {
+    "cell": "c27",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c29 | Papua",
+   "cut": {
+    "cell": "c29",
+    "from": [
+     "Papua"
+    ]
+   }
+  },
+  {
+   "key": "HB c29 | Papua New Guinea",
+   "cut": {
+    "cell": "c29",
+    "from": [
+     "Papua New Guinea"
+    ]
+   }
+  },
+  {
+   "key": "HB c31 | TD Wadai",
+   "cut": {
+    "cell": "c31",
+    "from": [
+     "TD Wadai"
+    ]
+   }
+  },
+  {
+   "key": "HB c31 | TD North",
+   "cut": {
+    "cell": "c31",
+    "from": [
+     "TD North"
+    ]
+   }
+  },
+  {
+   "key": "HB c31 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c31",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c32 | ID Papua",
+   "cut": {
+    "cell": "c32",
+    "from": [
+     "ID Papua"
+    ]
+   }
+  },
+  {
+   "key": "HB c33 | Merv",
+   "cut": {
+    "cell": "c33",
+    "from": [
+     "Merv"
+    ]
+   }
+  },
+  {
+   "key": "HB c33 | Ahal",
+   "cut": {
+    "cell": "c33",
+    "from": [
+     "Ahal"
+    ]
+   }
+  },
+  {
+   "key": "HB c36 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c36",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c40 | North Borneo",
+   "cut": {
+    "cell": "c40",
+    "from": [
+     "North Borneo"
+    ]
+   }
+  },
+  {
+   "key": "HB c41 | RU Kamchatka",
+   "cut": {
+    "cell": "c41",
+    "from": [
+     "RU Kamchatka"
+    ]
+   }
+  },
+  {
+   "key": "HB c42 | RU Tomsk",
+   "cut": {
+    "cell": "c42",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c43 | Angola",
+   "cut": {
+    "cell": "c43",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c43 | Congo Free State",
+   "cut": {
+    "cell": "c43",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c44 | RU Irkutsk",
+   "cut": {
+    "cell": "c44",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c44 | RU Yakutia",
+   "cut": {
+    "cell": "c44",
+    "from": [
+     "RU Yakutia"
+    ]
+   }
+  },
+  {
+   "key": "HB c46 | Balkan",
+   "cut": {
+    "cell": "c46",
+    "from": [
+     "Balkan"
+    ]
+   }
+  },
+  {
+   "key": "HB c47 | British East Africa",
+   "cut": {
+    "cell": "c47",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c47 | Italian Somaliland",
+   "cut": {
+    "cell": "c47",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c50 | Italian Somaliland",
+   "cut": {
+    "cell": "c50",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c50 | British Somaliland",
+   "cut": {
+    "cell": "c50",
+    "from": [
+     "British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c51 | Pamir",
+   "cut": {
+    "cell": "c51",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c52 | German East Africa",
+   "cut": {
+    "cell": "c52",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c52 | British East Africa",
+   "cut": {
+    "cell": "c52",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c52 | Italian Somaliland",
+   "cut": {
+    "cell": "c52",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c53 | RU Yenisei",
+   "cut": {
+    "cell": "c53",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c53 | RU Tomsk",
+   "cut": {
+    "cell": "c53",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c54 | Congo Free State",
+   "cut": {
+    "cell": "c54",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c55 | Balkan",
+   "cut": {
+    "cell": "c55",
+    "from": [
+     "Balkan"
+    ]
+   }
+  },
+  {
+   "key": "HB c57 | RU Tomsk",
+   "cut": {
+    "cell": "c57",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c58 | Nigeria",
+   "cut": {
+    "cell": "c58",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c58 | French West Africa",
+   "cut": {
+    "cell": "c58",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c59 | Rhodesia",
+   "cut": {
+    "cell": "c59",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c59 | German South-West Africa",
+   "cut": {
+    "cell": "c59",
+    "from": [
+     "German South-West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c63 | French West Africa",
+   "cut": {
+    "cell": "c63",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c64 | French West Africa",
+   "cut": {
+    "cell": "c64",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c65 | RU Irkutsk",
+   "cut": {
+    "cell": "c65",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c65 | RU Yenisei",
+   "cut": {
+    "cell": "c65",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c66 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c66",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c67 | British Somaliland",
+   "cut": {
+    "cell": "c67",
+    "from": [
+     "British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c68 | Congo Free State",
+   "cut": {
+    "cell": "c68",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c68 | Uganda",
+   "cut": {
+    "cell": "c68",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c70 | French West Africa",
+   "cut": {
+    "cell": "c70",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c70 | Portuguese Guinea",
+   "cut": {
+    "cell": "c70",
+    "from": [
+     "Portuguese Guinea"
+    ]
+   }
+  },
+  {
+   "key": "HB c70 | Gambia",
+   "cut": {
+    "cell": "c70",
+    "from": [
+     "Gambia"
+    ]
+   }
+  },
+  {
+   "key": "HB c73 | French West Africa",
+   "cut": {
+    "cell": "c73",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c74 | Ahal",
+   "cut": {
+    "cell": "c74",
+    "from": [
+     "Ahal"
+    ]
+   }
+  },
+  {
+   "key": "HB c74 | Balkan",
+   "cut": {
+    "cell": "c74",
+    "from": [
+     "Balkan"
+    ]
+   }
+  },
+  {
+   "key": "HB c75 | Rhodesia",
+   "cut": {
+    "cell": "c75",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c75 | Congo Free State",
+   "cut": {
+    "cell": "c75",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c76 | French West Africa",
+   "cut": {
+    "cell": "c76",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c77 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c77",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c78 | Portuguese East Africa",
+   "cut": {
+    "cell": "c78",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c78 | Transvaal",
+   "cut": {
+    "cell": "c78",
+    "from": [
+     "Transvaal"
+    ]
+   }
+  },
+  {
+   "key": "HB c78 | Bechuanaland",
+   "cut": {
+    "cell": "c78",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c79 | Rhodesia",
+   "cut": {
+    "cell": "c79",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c79 | Angola",
+   "cut": {
+    "cell": "c79",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c79 | Bechuanaland",
+   "cut": {
+    "cell": "c79",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c79 | German South-West Africa",
+   "cut": {
+    "cell": "c79",
+    "from": [
+     "German South-West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c80 | Amur",
+   "cut": {
+    "cell": "c80",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c80 | RU Irkutsk",
+   "cut": {
+    "cell": "c80",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c80 | RU Okhotsk",
+   "cut": {
+    "cell": "c80",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c81 | Basutoland",
+   "cut": {
+    "cell": "c81",
+    "from": [
+     "Basutoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c81 | Natal",
+   "cut": {
+    "cell": "c81",
+    "from": [
+     "Natal"
+    ]
+   }
+  },
+  {
+   "key": "HB c81 | Zululand",
+   "cut": {
+    "cell": "c81",
+    "from": [
+     "Zululand"
+    ]
+   }
+  },
+  {
+   "key": "HB c81 | Swaziland",
+   "cut": {
+    "cell": "c81",
+    "from": [
+     "Swaziland"
+    ]
+   }
+  },
+  {
+   "key": "HB c81 | Transvaal",
+   "cut": {
+    "cell": "c81",
+    "from": [
+     "Transvaal"
+    ]
+   }
+  },
+  {
+   "key": "HB c81 | Orange Free State",
+   "cut": {
+    "cell": "c81",
+    "from": [
+     "Orange Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c82 | Sakhalin",
+   "cut": {
+    "cell": "c82",
+    "from": [
+     "Sakhalin"
+    ]
+   }
+  },
+  {
+   "key": "HB c83 | Balkan",
+   "cut": {
+    "cell": "c83",
+    "from": [
+     "Balkan"
+    ]
+   }
+  },
+  {
+   "key": "HB c85 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c85",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c91 | RU Irkutsk",
+   "cut": {
+    "cell": "c91",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c91 | RU Yenisei",
+   "cut": {
+    "cell": "c91",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c92 | Portuguese East Africa",
+   "cut": {
+    "cell": "c92",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c92 | Rhodesia",
+   "cut": {
+    "cell": "c92",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c93 | French West Africa",
+   "cut": {
+    "cell": "c93",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c94 | Eritrea",
+   "cut": {
+    "cell": "c94",
+    "from": [
+     "Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "HB c95 | French West Africa",
+   "cut": {
+    "cell": "c95",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c95 | Gambia",
+   "cut": {
+    "cell": "c95",
+    "from": [
+     "Gambia"
+    ]
+   }
+  },
+  {
+   "key": "HB c95 | Senegal FR",
+   "cut": {
+    "cell": "c95",
+    "from": [
+     "Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "HB c96 | Nigeria",
+   "cut": {
+    "cell": "c96",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c96 | French West Africa",
+   "cut": {
+    "cell": "c96",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c96 | TD Kanem",
+   "cut": {
+    "cell": "c96",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c96 | Kamerun",
+   "cut": {
+    "cell": "c96",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c96 | TD Bagirmi",
+   "cut": {
+    "cell": "c96",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c96 | TD North",
+   "cut": {
+    "cell": "c96",
+    "from": [
+     "TD North"
+    ]
+   }
+  },
+  {
+   "key": "HB c97 | Rhodesia",
+   "cut": {
+    "cell": "c97",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c97 | Angola",
+   "cut": {
+    "cell": "c97",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c97 | Congo Free State",
+   "cut": {
+    "cell": "c97",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c98 | Nigeria",
+   "cut": {
+    "cell": "c98",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c99 | French West Africa",
+   "cut": {
+    "cell": "c99",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c101 | Mauritania",
+   "cut": {
+    "cell": "c101",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c103 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c103",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c107 | French West Africa",
+   "cut": {
+    "cell": "c107",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c108 | French West Africa",
+   "cut": {
+    "cell": "c108",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c108 | Senegal FR",
+   "cut": {
+    "cell": "c108",
+    "from": [
+     "Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "HB c108 | Mauritania",
+   "cut": {
+    "cell": "c108",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c109 | Mauritania",
+   "cut": {
+    "cell": "c109",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c111 | British Somaliland",
+   "cut": {
+    "cell": "c111",
+    "from": [
+     "British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c111 | Italian Somaliland",
+   "cut": {
+    "cell": "c111",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c113 | Nigeria",
+   "cut": {
+    "cell": "c113",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c113 | French West Africa",
+   "cut": {
+    "cell": "c113",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c114 | German East Africa",
+   "cut": {
+    "cell": "c114",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c115 | Portuguese East Africa",
+   "cut": {
+    "cell": "c115",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c115 | British Central Africa",
+   "cut": {
+    "cell": "c115",
+    "from": [
+     "British Central Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c115 | Rhodesia",
+   "cut": {
+    "cell": "c115",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c116 | French West Africa",
+   "cut": {
+    "cell": "c116",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c116 | Senegal FR",
+   "cut": {
+    "cell": "c116",
+    "from": [
+     "Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "HB c117 | Italian Somaliland",
+   "cut": {
+    "cell": "c117",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c118 | French West Africa",
+   "cut": {
+    "cell": "c118",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c119 | German East Africa",
+   "cut": {
+    "cell": "c119",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c119 | British East Africa",
+   "cut": {
+    "cell": "c119",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c119 | Italian Somaliland",
+   "cut": {
+    "cell": "c119",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c120 | British East Africa",
+   "cut": {
+    "cell": "c120",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c120 | Italian Somaliland",
+   "cut": {
+    "cell": "c120",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c121 | Senegal FR",
+   "cut": {
+    "cell": "c121",
+    "from": [
+     "Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "HB c121 | Mauritania",
+   "cut": {
+    "cell": "c121",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c122 | Mauritania",
+   "cut": {
+    "cell": "c122",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c122 | French West Africa",
+   "cut": {
+    "cell": "c122",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c123 | French West Africa",
+   "cut": {
+    "cell": "c123",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c124 | Italian Somaliland",
+   "cut": {
+    "cell": "c124",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c125 | British Central Africa",
+   "cut": {
+    "cell": "c125",
+    "from": [
+     "British Central Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c125 | Portuguese East Africa",
+   "cut": {
+    "cell": "c125",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c125 | Rhodesia",
+   "cut": {
+    "cell": "c125",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c127 | Congo Free State",
+   "cut": {
+    "cell": "c127",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c127 | Rhodesia",
+   "cut": {
+    "cell": "c127",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c129 | Rhodesia",
+   "cut": {
+    "cell": "c129",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c129 | Bechuanaland",
+   "cut": {
+    "cell": "c129",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c130 | French Congo",
+   "cut": {
+    "cell": "c130",
+    "from": [
+     "French Congo"
+    ]
+   }
+  },
+  {
+   "key": "HB c130 | Congo Free State",
+   "cut": {
+    "cell": "c130",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c131 | Gold Coast",
+   "cut": {
+    "cell": "c131",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c131 | French West Africa",
+   "cut": {
+    "cell": "c131",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c133 | Kamerun",
+   "cut": {
+    "cell": "c133",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c133 | Nigeria",
+   "cut": {
+    "cell": "c133",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c133 | TD South",
+   "cut": {
+    "cell": "c133",
+    "from": [
+     "TD South"
+    ]
+   }
+  },
+  {
+   "key": "HB c133 | TD Bagirmi",
+   "cut": {
+    "cell": "c133",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c134 | Congo Free State",
+   "cut": {
+    "cell": "c134",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c134 | German East Africa",
+   "cut": {
+    "cell": "c134",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c134 | Uganda",
+   "cut": {
+    "cell": "c134",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c136 | RU Irkutsk",
+   "cut": {
+    "cell": "c136",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c136 | RU Yenisei",
+   "cut": {
+    "cell": "c136",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c138 | Rhodesia",
+   "cut": {
+    "cell": "c138",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c138 | Portuguese East Africa",
+   "cut": {
+    "cell": "c138",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c139 | Congo Free State",
+   "cut": {
+    "cell": "c139",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c139 | German East Africa",
+   "cut": {
+    "cell": "c139",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c140 | Gold Coast",
+   "cut": {
+    "cell": "c140",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c140 | Togoland",
+   "cut": {
+    "cell": "c140",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c140 | French West Africa",
+   "cut": {
+    "cell": "c140",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c141 | Rhodesia",
+   "cut": {
+    "cell": "c141",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c141 | Portuguese East Africa",
+   "cut": {
+    "cell": "c141",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c142 | Congo Free State",
+   "cut": {
+    "cell": "c142",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c144 | Nigeria",
+   "cut": {
+    "cell": "c144",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c145 | Pamir",
+   "cut": {
+    "cell": "c145",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c146 | Transvaal",
+   "cut": {
+    "cell": "c146",
+    "from": [
+     "Transvaal"
+    ]
+   }
+  },
+  {
+   "key": "HB c146 | Portuguese East Africa",
+   "cut": {
+    "cell": "c146",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c146 | Rhodesia",
+   "cut": {
+    "cell": "c146",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c146 | Bechuanaland",
+   "cut": {
+    "cell": "c146",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c147 | Congo Free State",
+   "cut": {
+    "cell": "c147",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c147 | Rhodesia",
+   "cut": {
+    "cell": "c147",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c149 | French West Africa",
+   "cut": {
+    "cell": "c149",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c150 | Pamir",
+   "cut": {
+    "cell": "c150",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c152 | German East Africa",
+   "cut": {
+    "cell": "c152",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c153 | French West Africa",
+   "cut": {
+    "cell": "c153",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c153 | TD Kanem",
+   "cut": {
+    "cell": "c153",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c154 | German East Africa",
+   "cut": {
+    "cell": "c154",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c154 | Uganda",
+   "cut": {
+    "cell": "c154",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c155 | French West Africa",
+   "cut": {
+    "cell": "c155",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c155 | Nigeria",
+   "cut": {
+    "cell": "c155",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c156 | Congo Free State",
+   "cut": {
+    "cell": "c156",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c156 | Rhodesia",
+   "cut": {
+    "cell": "c156",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c159 | Amur",
+   "cut": {
+    "cell": "c159",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c159 | RU Okhotsk",
+   "cut": {
+    "cell": "c159",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c162 | Congo Free State",
+   "cut": {
+    "cell": "c162",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c163 | French West Africa",
+   "cut": {
+    "cell": "c163",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c164 | Angola",
+   "cut": {
+    "cell": "c164",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c164 | Congo Free State",
+   "cut": {
+    "cell": "c164",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c165 | RU Irkutsk",
+   "cut": {
+    "cell": "c165",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c166 | TD South",
+   "cut": {
+    "cell": "c166",
+    "from": [
+     "TD South"
+    ]
+   }
+  },
+  {
+   "key": "HB c166 | TD Kanem",
+   "cut": {
+    "cell": "c166",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c166 | TD North",
+   "cut": {
+    "cell": "c166",
+    "from": [
+     "TD North"
+    ]
+   }
+  },
+  {
+   "key": "HB c167 | Portuguese East Africa",
+   "cut": {
+    "cell": "c167",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c167 | Rhodesia",
+   "cut": {
+    "cell": "c167",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c168 | Gold Coast",
+   "cut": {
+    "cell": "c168",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c168 | French West Africa",
+   "cut": {
+    "cell": "c168",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c169 | Nigeria",
+   "cut": {
+    "cell": "c169",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c169 | Kamerun",
+   "cut": {
+    "cell": "c169",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c170 | French Somaliland",
+   "cut": {
+    "cell": "c170",
+    "from": [
+     "French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c170 | Eritrea",
+   "cut": {
+    "cell": "c170",
+    "from": [
+     "Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "HB c172 | Pamir",
+   "cut": {
+    "cell": "c172",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c173 | French West Africa",
+   "cut": {
+    "cell": "c173",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c173 | Mauritania",
+   "cut": {
+    "cell": "c173",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c174 | Congo Free State",
+   "cut": {
+    "cell": "c174",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c178 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c178",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c179 | Congo Free State",
+   "cut": {
+    "cell": "c179",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c180 | German East Africa",
+   "cut": {
+    "cell": "c180",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c181 | Nigeria",
+   "cut": {
+    "cell": "c181",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c182 | Nigeria",
+   "cut": {
+    "cell": "c182",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c182 | French West Africa",
+   "cut": {
+    "cell": "c182",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c183 | Rhodesia",
+   "cut": {
+    "cell": "c183",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c183 | Bechuanaland",
+   "cut": {
+    "cell": "c183",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c184 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c184",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c185 | Uganda",
+   "cut": {
+    "cell": "c185",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c186 | British Somaliland",
+   "cut": {
+    "cell": "c186",
+    "from": [
+     "British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c186 | French Somaliland",
+   "cut": {
+    "cell": "c186",
+    "from": [
+     "French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c188 | French West Africa",
+   "cut": {
+    "cell": "c188",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c188 | Gold Coast",
+   "cut": {
+    "cell": "c188",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c190 | French West Africa",
+   "cut": {
+    "cell": "c190",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c191 | French West Africa",
+   "cut": {
+    "cell": "c191",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c191 | Mauritania",
+   "cut": {
+    "cell": "c191",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c193 | Nigeria",
+   "cut": {
+    "cell": "c193",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c195 | RU Yenisei",
+   "cut": {
+    "cell": "c195",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c196 | Taiwan",
+   "cut": {
+    "cell": "c196",
+    "from": [
+     "Taiwan"
+    ]
+   }
+  },
+  {
+   "key": "HB c199 | Nigeria",
+   "cut": {
+    "cell": "c199",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c200 | Congo Free State",
+   "cut": {
+    "cell": "c200",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c200 | Rhodesia",
+   "cut": {
+    "cell": "c200",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c201 | TD Kanem",
+   "cut": {
+    "cell": "c201",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c202 | Papua New Guinea",
+   "cut": {
+    "cell": "c202",
+    "from": [
+     "Papua New Guinea"
+    ]
+   }
+  },
+  {
+   "key": "HB c203 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c203",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c204 | Eritrea",
+   "cut": {
+    "cell": "c204",
+    "from": [
+     "Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "HB c204 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c204",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c205 | Rhodesia",
+   "cut": {
+    "cell": "c205",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c206 | French West Africa",
+   "cut": {
+    "cell": "c206",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c207 | Nigeria",
+   "cut": {
+    "cell": "c207",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c207 | French West Africa",
+   "cut": {
+    "cell": "c207",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c208 | French West Africa",
+   "cut": {
+    "cell": "c208",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c208 | Mauritania",
+   "cut": {
+    "cell": "c208",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c211 | French West Africa",
+   "cut": {
+    "cell": "c211",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c212 | French West Africa",
+   "cut": {
+    "cell": "c212",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c213 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c213",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c214 | French West Africa",
+   "cut": {
+    "cell": "c214",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c215 | French West Africa",
+   "cut": {
+    "cell": "c215",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c215 | TD Kanem",
+   "cut": {
+    "cell": "c215",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c218 | German East Africa",
+   "cut": {
+    "cell": "c218",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c218 | Italian Somaliland",
+   "cut": {
+    "cell": "c218",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c219 | French West Africa",
+   "cut": {
+    "cell": "c219",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c219 | Gold Coast",
+   "cut": {
+    "cell": "c219",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c220 | French West Africa",
+   "cut": {
+    "cell": "c220",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c221 | French West Africa",
+   "cut": {
+    "cell": "c221",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c221 | TD Kanem",
+   "cut": {
+    "cell": "c221",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c221 | TD North",
+   "cut": {
+    "cell": "c221",
+    "from": [
+     "TD North"
+    ]
+   }
+  },
+  {
+   "key": "HB c222 | Nigeria",
+   "cut": {
+    "cell": "c222",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c222 | French West Africa",
+   "cut": {
+    "cell": "c222",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c223 | French West Africa",
+   "cut": {
+    "cell": "c223",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c225 | French West Africa",
+   "cut": {
+    "cell": "c225",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c228 | German East Africa",
+   "cut": {
+    "cell": "c228",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c229 | Nigeria",
+   "cut": {
+    "cell": "c229",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c229 | French West Africa",
+   "cut": {
+    "cell": "c229",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c230 | RU Irkutsk",
+   "cut": {
+    "cell": "c230",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c233 | Portuguese East Africa",
+   "cut": {
+    "cell": "c233",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c234 | Portuguese East Africa",
+   "cut": {
+    "cell": "c234",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c235 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c235",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c238 | Congo Free State",
+   "cut": {
+    "cell": "c238",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c240 | French West Africa",
+   "cut": {
+    "cell": "c240",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c241 | Congo Free State",
+   "cut": {
+    "cell": "c241",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c241 | Uganda",
+   "cut": {
+    "cell": "c241",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c242 | French West Africa",
+   "cut": {
+    "cell": "c242",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c248 | Gold Coast",
+   "cut": {
+    "cell": "c248",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c249 | French West Africa",
+   "cut": {
+    "cell": "c249",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c249 | TD Bagirmi",
+   "cut": {
+    "cell": "c249",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c250 | RU Irkutsk",
+   "cut": {
+    "cell": "c250",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c252 | French West Africa",
+   "cut": {
+    "cell": "c252",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c252 | TD Bagirmi",
+   "cut": {
+    "cell": "c252",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c253 | Congo Free State",
+   "cut": {
+    "cell": "c253",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c254 | Rhodesia",
+   "cut": {
+    "cell": "c254",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c255 | German East Africa",
+   "cut": {
+    "cell": "c255",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c256 | Congo Free State",
+   "cut": {
+    "cell": "c256",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c257 | TD Kanem",
+   "cut": {
+    "cell": "c257",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c257 | TD North",
+   "cut": {
+    "cell": "c257",
+    "from": [
+     "TD North"
+    ]
+   }
+  },
+  {
+   "key": "HB c259 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c259",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c260 | RU Yenisei",
+   "cut": {
+    "cell": "c260",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c261 | Italian Somaliland",
+   "cut": {
+    "cell": "c261",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c263 | German East Africa",
+   "cut": {
+    "cell": "c263",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c264 | German East Africa",
+   "cut": {
+    "cell": "c264",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c265 | French West Africa",
+   "cut": {
+    "cell": "c265",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c267 | French West Africa",
+   "cut": {
+    "cell": "c267",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c267 | Mauritania",
+   "cut": {
+    "cell": "c267",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c268 | French West Africa",
+   "cut": {
+    "cell": "c268",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c268 | Togoland",
+   "cut": {
+    "cell": "c268",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c269 | French West Africa",
+   "cut": {
+    "cell": "c269",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c270 | Nigeria",
+   "cut": {
+    "cell": "c270",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c271 | Congo Free State",
+   "cut": {
+    "cell": "c271",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c271 | Rhodesia",
+   "cut": {
+    "cell": "c271",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c273 | Angola",
+   "cut": {
+    "cell": "c273",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c274 | TD Kanem",
+   "cut": {
+    "cell": "c274",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c275 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c275",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c277 | Rhodesia",
+   "cut": {
+    "cell": "c277",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c277 | Portuguese East Africa",
+   "cut": {
+    "cell": "c277",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c278 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c278",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c279 | Congo Free State",
+   "cut": {
+    "cell": "c279",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c280 | Nigeria",
+   "cut": {
+    "cell": "c280",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c281 | Congo Free State",
+   "cut": {
+    "cell": "c281",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c283 | TD Kanem",
+   "cut": {
+    "cell": "c283",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "HB c284 | Nigeria",
+   "cut": {
+    "cell": "c284",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c287 | Nigeria",
+   "cut": {
+    "cell": "c287",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c290 | French West Africa",
+   "cut": {
+    "cell": "c290",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c292 | Gold Coast",
+   "cut": {
+    "cell": "c292",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c292 | Togoland",
+   "cut": {
+    "cell": "c292",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c293 | French West Africa",
+   "cut": {
+    "cell": "c293",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c293 | Gold Coast",
+   "cut": {
+    "cell": "c293",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c294 | French West Africa",
+   "cut": {
+    "cell": "c294",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c297 | French West Africa",
+   "cut": {
+    "cell": "c297",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c298 | French West Africa",
+   "cut": {
+    "cell": "c298",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c298 | Gold Coast",
+   "cut": {
+    "cell": "c298",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c299 | Mauritania",
+   "cut": {
+    "cell": "c299",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c299 | French West Africa",
+   "cut": {
+    "cell": "c299",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c302 | Nigeria",
+   "cut": {
+    "cell": "c302",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c302 | French West Africa",
+   "cut": {
+    "cell": "c302",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c303 | Congo Free State",
+   "cut": {
+    "cell": "c303",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c304 | Nigeria",
+   "cut": {
+    "cell": "c304",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c304 | Kamerun",
+   "cut": {
+    "cell": "c304",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c306 | Nigeria",
+   "cut": {
+    "cell": "c306",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c306 | French West Africa",
+   "cut": {
+    "cell": "c306",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c309 | Mauritania",
+   "cut": {
+    "cell": "c309",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c309 | French West Africa",
+   "cut": {
+    "cell": "c309",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c313 | Uganda",
+   "cut": {
+    "cell": "c313",
+    "from": [
+     "Uganda"
+    ]
+   }
+  },
+  {
+   "key": "HB c314 | Gold Coast",
+   "cut": {
+    "cell": "c314",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c314 | Togoland",
+   "cut": {
+    "cell": "c314",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c314 | French West Africa",
+   "cut": {
+    "cell": "c314",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c315 | Congo Free State",
+   "cut": {
+    "cell": "c315",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c315 | Rhodesia",
+   "cut": {
+    "cell": "c315",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c315 | German East Africa",
+   "cut": {
+    "cell": "c315",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c316 | Angola",
+   "cut": {
+    "cell": "c316",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "HB c316 | Congo Free State",
+   "cut": {
+    "cell": "c316",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c317 | French West Africa",
+   "cut": {
+    "cell": "c317",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c317 | Gold Coast",
+   "cut": {
+    "cell": "c317",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c318 | Pamir",
+   "cut": {
+    "cell": "c318",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c321 | Nigeria",
+   "cut": {
+    "cell": "c321",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c322 | Amur",
+   "cut": {
+    "cell": "c322",
+    "from": [
+     "Amur"
+    ]
+   }
+  },
+  {
+   "key": "HB c323 | Nigeria",
+   "cut": {
+    "cell": "c323",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c324 | RU Yenisei",
+   "cut": {
+    "cell": "c324",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c325 | French West Africa",
+   "cut": {
+    "cell": "c325",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c326 | Rhodesia",
+   "cut": {
+    "cell": "c326",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c326 | Bechuanaland",
+   "cut": {
+    "cell": "c326",
+    "from": [
+     "Bechuanaland"
+    ]
+   }
+  },
+  {
+   "key": "HB c328 | ID Papua",
+   "cut": {
+    "cell": "c328",
+    "from": [
+     "ID Papua"
+    ]
+   }
+  },
+  {
+   "key": "HB c329 | Merv",
+   "cut": {
+    "cell": "c329",
+    "from": [
+     "Merv"
+    ]
+   }
+  },
+  {
+   "key": "HB c331 | Nigeria",
+   "cut": {
+    "cell": "c331",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c332 | French West Africa",
+   "cut": {
+    "cell": "c332",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c333 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c333",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c334 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c334",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c335 | French West Africa",
+   "cut": {
+    "cell": "c335",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c336 | French West Africa",
+   "cut": {
+    "cell": "c336",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c338 | Taiwan",
+   "cut": {
+    "cell": "c338",
+    "from": [
+     "Taiwan"
+    ]
+   }
+  },
+  {
+   "key": "HB c339 | British East Africa",
+   "cut": {
+    "cell": "c339",
+    "from": [
+     "British East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c339 | Italian Somaliland",
+   "cut": {
+    "cell": "c339",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c340 | Pamir",
+   "cut": {
+    "cell": "c340",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c343 | French West Africa",
+   "cut": {
+    "cell": "c343",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c344 | Nigeria",
+   "cut": {
+    "cell": "c344",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c344 | French West Africa",
+   "cut": {
+    "cell": "c344",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c347 | Gold Coast",
+   "cut": {
+    "cell": "c347",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c347 | French West Africa",
+   "cut": {
+    "cell": "c347",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c348 | French West Africa",
+   "cut": {
+    "cell": "c348",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c349 | Nigeria",
+   "cut": {
+    "cell": "c349",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c350 | Togoland",
+   "cut": {
+    "cell": "c350",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c350 | French West Africa",
+   "cut": {
+    "cell": "c350",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c353 | Mauritania",
+   "cut": {
+    "cell": "c353",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c354 | French West Africa",
+   "cut": {
+    "cell": "c354",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c355 | Gold Coast",
+   "cut": {
+    "cell": "c355",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c356 | Mauritania",
+   "cut": {
+    "cell": "c356",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c358 | RU Okhotsk",
+   "cut": {
+    "cell": "c358",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "HB c358 | RU Yakutia",
+   "cut": {
+    "cell": "c358",
+    "from": [
+     "RU Yakutia"
+    ]
+   }
+  },
+  {
+   "key": "HB c360 | Nigeria",
+   "cut": {
+    "cell": "c360",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c362 | French West Africa",
+   "cut": {
+    "cell": "c362",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c363 | French West Africa",
+   "cut": {
+    "cell": "c363",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c364 | French West Africa",
+   "cut": {
+    "cell": "c364",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c365 | French West Africa",
+   "cut": {
+    "cell": "c365",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c366 | German East Africa",
+   "cut": {
+    "cell": "c366",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c367 | Nigeria",
+   "cut": {
+    "cell": "c367",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c368 | Rhodesia",
+   "cut": {
+    "cell": "c368",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c370 | French Somaliland",
+   "cut": {
+    "cell": "c370",
+    "from": [
+     "French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c371 | French Somaliland",
+   "cut": {
+    "cell": "c371",
+    "from": [
+     "French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c372 | Nigeria",
+   "cut": {
+    "cell": "c372",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c373 | Togoland",
+   "cut": {
+    "cell": "c373",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c373 | Gold Coast",
+   "cut": {
+    "cell": "c373",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c374 | French West Africa",
+   "cut": {
+    "cell": "c374",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c374 | Togoland",
+   "cut": {
+    "cell": "c374",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c375 | French West Africa",
+   "cut": {
+    "cell": "c375",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c375 | Mauritania",
+   "cut": {
+    "cell": "c375",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c376 | Mauritania",
+   "cut": {
+    "cell": "c376",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c379 | French West Africa",
+   "cut": {
+    "cell": "c379",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c380 | French West Africa",
+   "cut": {
+    "cell": "c380",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c381 | Nigeria",
+   "cut": {
+    "cell": "c381",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c382 | Gold Coast",
+   "cut": {
+    "cell": "c382",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c383 | Nigeria",
+   "cut": {
+    "cell": "c383",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c384 | French West Africa",
+   "cut": {
+    "cell": "c384",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c387 | Gold Coast",
+   "cut": {
+    "cell": "c387",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c388 | French West Africa",
+   "cut": {
+    "cell": "c388",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c389 | TD Bagirmi",
+   "cut": {
+    "cell": "c389",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "HB c390 | Togoland",
+   "cut": {
+    "cell": "c390",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c390 | French West Africa",
+   "cut": {
+    "cell": "c390",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c391 | Rhodesia",
+   "cut": {
+    "cell": "c391",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c392 | French West Africa",
+   "cut": {
+    "cell": "c392",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c393 | French West Africa",
+   "cut": {
+    "cell": "c393",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c394 | Togoland",
+   "cut": {
+    "cell": "c394",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c394 | French West Africa",
+   "cut": {
+    "cell": "c394",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c395 | French West Africa",
+   "cut": {
+    "cell": "c395",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c396 | Mauritania",
+   "cut": {
+    "cell": "c396",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c398 | Nigeria",
+   "cut": {
+    "cell": "c398",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c399 | French West Africa",
+   "cut": {
+    "cell": "c399",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c400 | Togoland",
+   "cut": {
+    "cell": "c400",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c400 | Gold Coast",
+   "cut": {
+    "cell": "c400",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c401 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "c401",
+    "from": [
+     "Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "HB c402 | French West Africa",
+   "cut": {
+    "cell": "c402",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c403 | Rhodesia",
+   "cut": {
+    "cell": "c403",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c403 | German East Africa",
+   "cut": {
+    "cell": "c403",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c404 | Gold Coast",
+   "cut": {
+    "cell": "c404",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c404 | Togoland",
+   "cut": {
+    "cell": "c404",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c405 | French West Africa",
+   "cut": {
+    "cell": "c405",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c406 | Congo Free State",
+   "cut": {
+    "cell": "c406",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c407 | Gold Coast",
+   "cut": {
+    "cell": "c407",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c408 | French West Africa",
+   "cut": {
+    "cell": "c408",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c409 | Gold Coast",
+   "cut": {
+    "cell": "c409",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c411 | Nigeria",
+   "cut": {
+    "cell": "c411",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c412 | Gold Coast",
+   "cut": {
+    "cell": "c412",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c414 | French West Africa",
+   "cut": {
+    "cell": "c414",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c415 | Congo Free State",
+   "cut": {
+    "cell": "c415",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c417 | French West Africa",
+   "cut": {
+    "cell": "c417",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c418 | Gold Coast",
+   "cut": {
+    "cell": "c418",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c419 | RU Yenisei",
+   "cut": {
+    "cell": "c419",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "HB c420 | Gold Coast",
+   "cut": {
+    "cell": "c420",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c421 | French West Africa",
+   "cut": {
+    "cell": "c421",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c422 | Nigeria",
+   "cut": {
+    "cell": "c422",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c423 | Italian Somaliland",
+   "cut": {
+    "cell": "c423",
+    "from": [
+     "Italian Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "HB c424 | Nigeria",
+   "cut": {
+    "cell": "c424",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c425 | Rhodesia",
+   "cut": {
+    "cell": "c425",
+    "from": [
+     "Rhodesia"
+    ]
+   }
+  },
+  {
+   "key": "HB c426 | Kamerun",
+   "cut": {
+    "cell": "c426",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c427 | Gold Coast",
+   "cut": {
+    "cell": "c427",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c428 | French West Africa",
+   "cut": {
+    "cell": "c428",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c428 | Togoland",
+   "cut": {
+    "cell": "c428",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c429 | Nigeria",
+   "cut": {
+    "cell": "c429",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c429 | Kamerun",
+   "cut": {
+    "cell": "c429",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c430 | Nigeria",
+   "cut": {
+    "cell": "c430",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c431 | Gold Coast",
+   "cut": {
+    "cell": "c431",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c433 | French West Africa",
+   "cut": {
+    "cell": "c433",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c434 | French West Africa",
+   "cut": {
+    "cell": "c434",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c436 | French West Africa",
+   "cut": {
+    "cell": "c436",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c437 | French West Africa",
+   "cut": {
+    "cell": "c437",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c438 | Nigeria",
+   "cut": {
+    "cell": "c438",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c439 | German East Africa",
+   "cut": {
+    "cell": "c439",
+    "from": [
+     "German East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c440 | Togoland",
+   "cut": {
+    "cell": "c440",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c441 | Nigeria",
+   "cut": {
+    "cell": "c441",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c442 | French West Africa",
+   "cut": {
+    "cell": "c442",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c443 | French West Africa",
+   "cut": {
+    "cell": "c443",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c444 | French West Africa",
+   "cut": {
+    "cell": "c444",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c446 | French West Africa",
+   "cut": {
+    "cell": "c446",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c447 | French West Africa",
+   "cut": {
+    "cell": "c447",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c448 | Pamir",
+   "cut": {
+    "cell": "c448",
+    "from": [
+     "Pamir"
+    ]
+   }
+  },
+  {
+   "key": "HB c449 | Gold Coast",
+   "cut": {
+    "cell": "c449",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c450 | Congo Free State",
+   "cut": {
+    "cell": "c450",
+    "from": [
+     "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c451 | French West Africa",
+   "cut": {
+    "cell": "c451",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c452 | Togoland",
+   "cut": {
+    "cell": "c452",
+    "from": [
+     "Togoland"
+    ]
+   }
+  },
+  {
+   "key": "HB c453 | Nigeria",
+   "cut": {
+    "cell": "c453",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c456 | French West Africa",
+   "cut": {
+    "cell": "c456",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c457 | French West Africa",
+   "cut": {
+    "cell": "c457",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c458 | French West Africa",
+   "cut": {
+    "cell": "c458",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c459 | Nigeria",
+   "cut": {
+    "cell": "c459",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c461 | French West Africa",
+   "cut": {
+    "cell": "c461",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c462 | Nigeria",
+   "cut": {
+    "cell": "c462",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c463 | Gold Coast",
+   "cut": {
+    "cell": "c463",
+    "from": [
+     "Gold Coast"
+    ]
+   }
+  },
+  {
+   "key": "HB c464 | French West Africa",
+   "cut": {
+    "cell": "c464",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c465 | Portuguese East Africa",
+   "cut": {
+    "cell": "c465",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c466 | German East Africa",
+   "cut": {
+    "cell": "c466",
+    "from": [
+     "German East Africa"
+    ]
+   }
   }
  ],
  "1945": [

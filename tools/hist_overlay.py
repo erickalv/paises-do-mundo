@@ -162,13 +162,17 @@ for year in YEARS:
                 c = g.representative_point()
                 if x0 <= c.x <= x1 and y0 <= c.y <= y1:
                     out[k] = (g, key_index[o["key"]], a3, iso)
-    # a unit smaller than today's provinces, cut out with its shape from one of the old maps ("cut": {"map": year, "name": NAME} or {"bbox": [x0, y0, x1, y1]}, "adm0": [only these countries of today], "iso": [only these provinces], "iso_not": [provinces left alone], "from": [only land of these units]})
+    # a unit smaller than today's provinces, cut out with its shape from one of the old maps ("cut": {"map": year, "name": NAME} or {"bbox": [x0, y0, x1, y1]} or {"cell": ID of hist-cells.json}, "adm0": [only these countries of today], "iso": [only these provinces], "iso_not": [provinces left alone], "from": [only land of these units]})
     for o in OVR.get(str(year), []):
         if "cut" in o:
             c = o["cut"]
             if "bbox" in c:
                 from shapely.geometry import box
                 shp = box(*c["bbox"])
+            elif "cell" in c:  # a cell of the overlay of several old maps (hist-cells.json, written by gen-hbgaps.py)
+                if "cells" not in HB_CACHE:
+                    HB_CACHE["cells"] = {k: polys_only(shape(g)) for k, g in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hist-cells.json"))).items()}
+                shp = HB_CACHE["cells"][c["cell"]]
             else:
               if c["map"] not in HB_CACHE:
                   HB_CACHE[c["map"]] = json.load(open(f"dl/hb/world_{hbfile(c['map'])}.geojson"))

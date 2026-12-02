@@ -5,6 +5,7 @@
 import { SA_NATIVES } from "./hist-sa.mjs";
 import { NA_NATIVES } from "./hist-na.mjs";
 import { AU_NATIVES } from "./hist-au.mjs";
+import { HB_GAPS } from "./hist-gaps.mjs";
 const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, ...e }));
 const named = (y0, y1, key, name, flag = "blank") => perYear(y0, y1, { r: { [key]: name }, f: { [key]: flag }, o: { [key]: null } });
 const join = (y0, y1, root, ...keys) => perYear(y0, y1, { m: [null, null, [root, ...keys]] });
@@ -186,13 +187,15 @@ const PUNJAB = [
 // inca do mapa de 1530; na Pampa, Patagônia, Araucanía e Uruguai seguem indígenas até a conquista (anos e fontes em
 // gen-natives.py); América do Norte do mapa de 1600, de 1400 a 1599, onde o nosso mapa não tem nome. Nos outros anos cada
 // pedaço volta à unidade de onde saiu. Austrália: nações aborígenes do mapa de 1700 até a colônia de cada estado.
+// África e Ásia: Estados e povos do historical-basemaps onde o nosso mapa não tem nome (gen-hbgaps.py, anos em hbpol.py).
 // Pedaços com o mesmo nome viram uma unidade só.
 const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
-  for (const [key, parent, rng] of [...SA_NATIVES, ...NA_NATIVES, ...AU_NATIVES]) {
-    const name = rng.find(([a, b]) => a <= y && y <= b)?.[2];
-    if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
+  for (const [key, parent, rng] of [...SA_NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS]) {
+    const hit = rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
+    if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
+    else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
     else { if (!byParent.has(parent)) byParent.set(parent, []); byParent.get(parent).push(key); }
   }
   for (const [parent, keys] of byParent) SAN.push({ y, y1: y, m: [null, null, [parent, ...keys]] });
