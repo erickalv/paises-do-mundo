@@ -274,6 +274,7 @@ fun reportContext(model: AppModel, host: GlobeHost, ctx: Context): String = buil
         if (picks.isNotEmpty()) appendLine("- Tocado: " + picks.joinToString("; ") { p -> p.name + (p.owner?.let { " (pertence a $it)" } ?: "") })
         val on = buildList {
             if (model.night) add("noturno")
+            if (model.atlas) add("estilo atlas")
             add("cores ${model.colorMode.label}")
             if (model.approx) add("fronteiras aproximadas")
             if (model.showCities) add("cidades")

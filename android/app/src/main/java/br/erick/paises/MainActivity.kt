@@ -131,6 +131,7 @@ class MainActivity : ComponentActivity() {
             override fun cities() = model.cities()
             override fun events() = model.events()
             override fun labelMode() = model.labelMode()
+            override fun atlas() = model.atlasOn()
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
                 if (model.mode == Mode.HISTORY) { model.historyTap(sx, sy, host); host.redraw(); return }
@@ -369,6 +370,7 @@ private fun LayersPanel(model: AppModel, top: Dp) {
                 .padding(horizontal = 16.dp, vertical = 12.dp),
         ) {
             Text("Visual", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp)
+            ToggleRow("Estilo atlas (claro)", model.atlas) { model.toggleAtlas() }
             ToggleRow("Modo noturno", model.night) { model.toggleNight() }
             Text("Cores", color = TextC, fontSize = 15.sp, modifier = Modifier.padding(top = 6.dp, bottom = 8.dp))
             Row(

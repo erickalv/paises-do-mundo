@@ -102,7 +102,13 @@ private val TERR_COLORS = intArrayOf(
     0xFFC9B79C.toInt(), 0xFFA8C3A0.toInt(), 0xFF9FB8C8.toInt(), 0xFFD3A8A0.toInt(), 0xFFB7A8C9.toInt(), 0xFF8FBFB5.toInt(),
     0xFFA9B58A.toInt(), 0xFFC79FB4.toInt(), 0xFF9DA9D1.toInt(), 0xFFCFA98F.toInt(), 0xFFB5C9D6.toInt(), 0xFFBFA6A0.toInt(),
 )
-private fun terrColor(key: String, night: Boolean): Int {
+/** atlas style of the History tab: lighter pastels, as in printed atlases (no yellow either) */
+private val ATLAS_COLORS = intArrayOf(
+    0xFFF3C6C1.toInt(), 0xFFC9E4C5.toInt(), 0xFFD3C8E8.toInt(), 0xFFFAD4B8.toInt(), 0xFFBFDDF0.toInt(), 0xFFF2C4DA.toInt(),
+    0xFFDCE8C4.toInt(), 0xFFE5CBE8.toInt(), 0xFFC6CDEB.toInt(), 0xFFF6D9C6.toInt(), 0xFFC1E3DD.toInt(), 0xFFE3D3CB.toInt(),
+)
+private fun terrColor(key: String, night: Boolean, atlas: Boolean = false): Int {
+    if (atlas) return ATLAS_COLORS[Math.floorMod(key.hashCode(), ATLAS_COLORS.size)]
     val c = TERR_COLORS[Math.floorMod(key.hashCode(), TERR_COLORS.size)]
     if (!night) return c
     fun ch(sh: Int) = (((c shr sh) and 0xFF) * 0.5f).toInt()
@@ -115,6 +121,9 @@ const val EVENT_SPAN = 25
 private const val N_LAND = 0xFF3A4150.toInt()
 private const val N_DIM = 0xFF1C2028.toInt()
 private const val N_LO = 0xFF2E333D.toInt()
+/** atlas style of the History tab: light land and light grey for land with no information (same values as A_* in GlobeRenderer) */
+private const val A_LAND = 0xFFEDE8DE.toInt()
+private const val A_DIM = 0xFFD2CEC6.toInt()
 
 /** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
 class Category(val group: String, val label: String, val test: (GeoData, String, Int) -> Boolean) {
@@ -181,7 +190,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun toggleHistLabels() { histLabels = !histLabels; prefs.edit().putBoolean("histLabels", histLabels).apply() }
     /** History tab: dark globe */
     var night by mutableStateOf(prefs.getBoolean("night", false))
-    fun toggleNight() { night = !night; prefs.edit().putBoolean("night", night).apply(); styleVersion++ }
+    fun toggleNight() { night = !night; if (night && atlas) { atlas = false; prefs.edit().putBoolean("atlas", false).apply() }; prefs.edit().putBoolean("night", night).apply(); styleVersion++ }
+    /** History tab: light atlas style (pastel colour per territory, teal sea, thin white borders); off with the night mode */
+    var atlas by mutableStateOf(prefs.getBoolean("atlas", false))
+    fun toggleAtlas() { atlas = !atlas; if (atlas && night) { night = false; prefs.edit().putBoolean("night", false).apply() }; prefs.edit().putBoolean("atlas", atlas).apply(); styleVersion++ }
+    /** atlas style is on and shown (History tab only) */
+    fun atlasOn() = mode == Mode.HISTORY && atlas && !night
     /** History tab: colour of the land (neutral, one colour per territory, or the colour of the power that rules it) */
     var colorMode by mutableStateOf(ColorMode.entries.getOrNull(prefs.getInt("colorMode", 0)) ?: ColorMode.NEUTRAL)
     fun pickColorMode(m: ColorMode) { colorMode = m; prefs.edit().putInt("colorMode", m.ordinal).apply(); styleVersion++ }
@@ -564,7 +578,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private val powerKey = java.util.IdentityHashMap<YearUnit, String>()
 
     /** colour of each named unit of the year for "por território" / "por potência" (colonies take the colour of who rules them) */
-    private fun unitColors(info: YearInfo, night: Boolean): Map<Int, Int> {
+    private fun unitColors(info: YearInfo, night: Boolean, atlas: Boolean): Map<Int, Int> {
         val out = HashMap<Int, Int>()
         val us = info.units
         val sovereign = us.filter { it.name.isNotEmpty() && it.owner == null }
@@ -578,7 +592,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                     if (rl.isNotEmpty()) sovereign.firstOrNull { rules(it, u, rl) }?.name ?: rl.first() else u.name
                 }
             }
-            out[i] = terrColor(key, night)
+            out[i] = terrColor(key, night, atlas)
         }
         return out
     }
@@ -586,6 +600,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     // ---------- globe style ----------
     private fun colorOf(e: Entity): Int = when {
         mode == Mode.HISTORY && night -> N_LAND
+        atlasOn() -> A_LAND
         mode != Mode.GAME -> LAND
         e.id in foundSet -> FOUND
         e.region !in selected -> DIM
@@ -596,7 +611,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun style(dotEntities: IntArray): Style {
         val n = data.pieceIds.size
         val nt = mode == Mode.HISTORY && night
-        val dim = if (nt) N_DIM else DIM; val lo = if (nt) N_LO else LO; val land = if (nt) N_LAND else LAND
+        val at = atlasOn()
+        val dim = if (nt) N_DIM else if (at) A_DIM else DIM; val lo = if (nt) N_LO else LO; val land = if (nt) N_LAND else if (at) A_LAND else LAND
+        // the atlas style always colours by territory (or by power when that is chosen)
+        val cm = if (at && colorMode == ColorMode.NEUTRAL) ColorMode.TERRITORY else colorMode
         val pal = ByteArray(n * 4)
         val units = ByteArray(n * 4)
         val info = if (mode == Mode.HISTORY) data.yearInfo(year) else null
@@ -610,7 +628,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         val subPieces = if (info != null && info.snap < 0 && subCodes.isNotEmpty()) info.unitOfPiece.indices.filter { info.unitOfPiece[it] in subCodes }.toSet() else emptySet()
         val fcol = if (info != null && filters.isNotEmpty()) filterColors(info) else null
-        val ucol = if (info != null && fcol == null && colorMode != ColorMode.NEUTRAL) unitColors(info, nt) else null
+        val ucol = if (info != null && fcol == null && cm != ColorMode.NEUTRAL) unitColors(info, nt, at) else null
         val snapUnits = info?.snapMap?.let { m -> ByteArray(m.size * 4).also { b -> for (i in m.indices) GlobeRenderer.putCode(b, i, m[i]) } }
         for (p in 0 until n) {
             val o = data.pieceOwner[p]
@@ -650,7 +668,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             .map { (c, l) -> l.toSet() to floatArrayOf(((c shr 16) and 0xFF) / 255f, ((c shr 8) and 0xFF) / 255f, (c and 0xFF) / 255f) }
             else emptyList()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, nt, mode == Mode.HISTORY && approx && approxYear(), colorFills)
+            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, nt, mode == Mode.HISTORY && approx && approxYear(), colorFills, at)
     }
 
     // ---------- labels ----------

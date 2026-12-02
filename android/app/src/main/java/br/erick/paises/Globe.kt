@@ -124,6 +124,7 @@ interface GlobeListener {
     fun cities(): List<City> = emptyList()
     fun events(): List<HistEvent> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
+    fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
 }
@@ -463,6 +464,17 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val nameSub = Paint(subText).apply { textAlign = Paint.Align.CENTER; textSize = 11f * d }
     private val nameW = LruCache<String, Float>(1500)   // width of each name, kept between frames
     private val nameSubHalo = Paint(nameSub).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
+    private val nameColor = nameText.color; private val nameSubColor = nameSub.color
+    private var atlasPaints = false
+    /** names in the atlas style: dark text with a light halo over the pastel land */
+    private fun useAtlas(on: Boolean) {
+        if (on == atlasPaints) return
+        atlasPaints = on
+        val halo = Color.parseColor(if (on) "#D9F7F5F0" else "#CC0B0F18")
+        nameText.color = if (on) Color.parseColor("#2B2A33") else nameColor
+        nameSub.color = if (on) Color.parseColor("#4A4856") else nameSubColor
+        nameHalo.color = halo; nameSubHalo.color = halo
+    }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#E39A4C") }
     private val evFillOld = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#9C7A5A") }
@@ -549,6 +561,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         if (items.isEmpty() && cities.isEmpty() && events.isEmpty()) return
         val mode = l.labelMode()
         if (mode != 2) openKey = null
+        useAtlas(mode == 2 && l.atlas())
         val R = cam.r
         val d2 = d * d
         val placed = ArrayList<FloatArray>()
