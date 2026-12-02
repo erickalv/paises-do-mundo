@@ -1,0 +1,281 @@
+# Listas conferidas em en.wikipedia (só anos) em 2/12/2026: List_of_Portuguese_monarchs (PT) e as indicadas em cada bloco. Datas "c."/"?", co-reinados e disputas sem titular único = NONE.
+PT|1139|1185|Afonso I|Rei
+PT|1185|1211|Sancho I|Rei
+PT|1211|1223|Afonso II|Rei
+PT|1223|1247|Sancho II|Rei
+PT|1248|1279|Afonso III|Rei
+PT|1279|1325|Dinis|Rei
+# List_of_Fatimid_caliphs
+FAT|909|934|Al-Mahdi Billah|Califa
+FAT|934|946|Al-Qaim|Califa
+FAT|946|953|Al-Mansur|Califa
+FAT|953|975|Al-Muizz|Califa
+FAT|975|996|Al-Aziz|Califa
+FAT|996|1021|Al-Hakim|Califa
+FAT|1021|1036|Al-Zahir|Califa
+FAT|1036|1094|Al-Mustansir|Califa
+FAT|1094|1101|Al-Mustali|Califa
+FAT|1101|1130|Al-Amir|Califa
+FAT|1130|1132|NONE|-
+FAT|1132|1149|Al-Hafiz|Califa
+FAT|1149|1154|Al-Zafir|Califa
+FAT|1154|1160|Al-Faiz|Califa
+FAT|1160|1171|Al-Adid|Califa
+# List_of_emperors_of_the_Song_dynasty
+SONG|960|976|Taizu|Imperador
+SONG|976|997|Taizong|Imperador
+SONG|997|1022|Zhenzong|Imperador
+SONG|1022|1063|Renzong|Imperador
+SONG|1063|1067|Yingzong|Imperador
+SONG|1067|1085|Shenzong|Imperador
+SONG|1085|1100|Zhezong|Imperador
+SONG|1100|1125|Huizong|Imperador
+SONG|1125|1126|NONE|-
+SONG|1126|1127|Qinzong|Imperador
+# Liao_dynasty (infobox)
+LIAO|916|926|Taizu|Imperador
+LIAO|926|947|Taizong|Imperador
+LIAO|947|951|Shizong|Imperador
+LIAO|951|969|Muzong|Imperador
+LIAO|969|982|Jingzong|Imperador
+LIAO|982|1031|Shengzong|Imperador
+LIAO|1031|1055|Xingzong|Imperador
+LIAO|1055|1101|Daozong|Imperador
+LIAO|1101|1125|Tianzuo|Imperador
+# List_of_Abbasid_caliphs
+ABB|833|842|Al-Mutasim|Califa
+ABB|842|847|Al-Watiq|Califa
+ABB|847|861|Al-Mutawakkil|Califa
+ABB|861|862|Al-Muntasir|Califa
+ABB|862|866|Al-Mustain|Califa
+ABB|866|869|Al-Mutazz|Califa
+ABB|869|870|Al-Muhtadi|Califa
+ABB|870|892|Al-Mutamid|Califa
+ABB|892|902|Al-Mutadid|Califa
+ABB|902|908|Al-Muktafi|Califa
+ABB|908|929|Al-Muqtadir|Califa
+ABB|929|932|Al-Muqtadir|Califa
+ABB|932|934|Al-Qahir|Califa
+ABB|934|940|Al-Radi|Califa
+ABB|940|944|Al-Muttaqi|Califa
+ABB|944|946|Al-Mustakfi|Califa
+ABB|946|974|Al-Muti|Califa
+ABB|974|991|Al-Tai|Califa
+ABB|991|1031|Al-Qadir|Califa
+ABB|1031|1075|Al-Qaim|Califa
+ABB|1075|1094|Al-Muqtadi|Califa
+ABB|1094|1118|Al-Mustazhir|Califa
+ABB|1118|1135|Al-Mustarshid|Califa
+ABB|1135|1136|Al-Rashid|Califa
+ABB|1136|1160|Al-Muqtafi|Califa
+ABB|1160|1170|Al-Mustanjid|Califa
+ABB|1170|1180|Al-Mustadi|Califa
+ABB|1180|1225|Al-Nasir|Califa
+ABB|1225|1226|Al-Zahir|Califa
+ABB|1226|1242|Al-Mustansir|Califa
+ABB|1242|1258|Al-Mustasim|Califa
+# List_of_rulers_of_Croatia
+CRO|835|864|NONE|-
+CRO|864|864|Zdeslav|Duque
+CRO|864|876|Domagoj|Duque
+CRO|876|878|NONE|-
+CRO|878|879|Zdeslav|Duque
+CRO|879|892|NONE|-
+CRO|892|910|Muncimir|Duque
+CRO|910|925|Tomislau|Duque
+CRO|925|928|Tomislau|Rei
+CRO|928|935|Trpimir II|Rei
+CRO|935|945|Cresimir I|Rei
+CRO|945|949|Miroslau|Rei
+CRO|949|969|Miguel Cresimir II|Rei
+CRO|969|997|Estêvão Držislav|Rei
+CRO|997|1000|Svetoslav|Rei
+CRO|1000|1020|NONE|-
+CRO|1020|1030|Cresimir III|Rei
+CRO|1030|1058|Estêvão I|Rei
+CRO|1058|1074|Pedro Cresimir IV|Rei
+CRO|1074|1102|NONE|-
+# House_of_Savoy
+SAV|1003|1048|Humberto I|Conde
+SAV|1048|1051|Amadeu I|Conde
+SAV|1051|1060|Otão|Conde
+SAV|1060|1078|Pedro I|Conde
+SAV|1078|1080|Amadeu II|Conde
+SAV|1080|1103|Humberto II|Conde
+SAV|1103|1148|Amadeu III|Conde
+SAV|1148|1189|Humberto III|Conde
+SAV|1189|1233|Tomás I|Conde
+SAV|1233|1253|Amadeu IV|Conde
+SAV|1253|1263|Bonifácio|Conde
+SAV|1263|1268|Pedro II|Conde
+SAV|1268|1285|Filipe I|Conde
+SAV|1285|1323|Amadeu V|Conde
+SAV|1323|1329|Eduardo|Conde
+SAV|1329|1343|Aimon|Conde
+# Grand_Prince_of_Kiev
+KIE|882|912|NONE|-
+KIE|912|945|Igor|Grão-príncipe
+KIE|945|962|Olga|Regente
+KIE|962|972|Sviatoslav I|Grão-príncipe
+KIE|972|980|Iaropolk I|Grão-príncipe
+KIE|980|1015|Vladimir, o Grande|Grão-príncipe
+KIE|1015|1019|Sviatopolk I|Grão-príncipe
+KIE|1019|1054|Iaroslau, o Sábio|Grão-príncipe
+KIE|1054|1073|Iziaslau I|Grão-príncipe
+KIE|1073|1076|Sviatoslav II|Grão-príncipe
+KIE|1076|1077|Vsevolod I|Grão-príncipe
+KIE|1077|1078|Iziaslau I|Grão-príncipe
+KIE|1078|1093|Vsevolod I|Grão-príncipe
+KIE|1093|1113|Sviatopolk II|Grão-príncipe
+KIE|1113|1125|Vladimir II Monômaco|Grão-príncipe
+KIE|1125|1132|Mstislau, o Grande|Grão-príncipe
+KIE|1132|1139|Iaropolk II|Grão-príncipe
+KIE|1139|1146|Vsevolod II|Grão-príncipe
+KIE|1146|1149|Iziaslau II|Grão-príncipe
+KIE|1149|1151|Iuri Dolgoruki|Grão-príncipe
+KIE|1151|1154|NONE|-
+KIE|1154|1155|Iziaslau III|Grão-príncipe
+KIE|1155|1157|Iuri Dolgoruki|Grão-príncipe
+KIE|1157|1158|Iziaslau III|Grão-príncipe
+KIE|1158|1167|Rostislau I|Grão-príncipe
+KIE|1167|1169|Mstislau II|Grão-príncipe
+KIE|1169|1169|Gleb|Grão-príncipe
+KIE|1170|1171|Gleb|Grão-príncipe
+KIE|1171|1173|Romano I|Grão-príncipe
+KIE|1173|1173|Rurik Rostislavich|Grão-príncipe
+KIE|1174|1175|Iaroslau II|Grão-príncipe
+KIE|1175|1177|Romano I|Grão-príncipe
+KIE|1177|1180|Sviatoslav III|Grão-príncipe
+KIE|1180|1182|Rurik Rostislavich|Grão-príncipe
+KIE|1182|1194|Sviatoslav III|Grão-príncipe
+KIE|1194|1202|Rurik Rostislavich|Grão-príncipe
+KIE|1202|1203|Igor III|Grão-príncipe
+KIE|1203|1206|NONE|-
+KIE|1206|1207|Vsevolod IV, o Vermelho|Grão-príncipe
+KIE|1207|1210|Rurik Rostislavich|Grão-príncipe
+KIE|1210|1212|Vsevolod IV, o Vermelho|Grão-príncipe
+KIE|1212|1214|Igor III|Grão-príncipe
+KIE|1214|1223|Mstislau III|Grão-príncipe
+KIE|1223|1235|Vladimir IV|Grão-príncipe
+KIE|1235|1236|Iziaslau IV|Grão-príncipe
+KIE|1236|1238|Iaroslau III|Grão-príncipe
+KIE|1238|1239|Miguel II|Grão-príncipe
+KIE|1239|1240|Daniel da Galícia|Grão-príncipe
+# List_of_rulers_of_Brittany
+BRE|845|851|Nominoé|Duque
+BRE|851|857|Erispoé|Rei
+BRE|857|874|Salomão|Rei
+BRE|874|888|NONE|-
+BRE|888|907|Alano I|Rei
+BRE|907|938|NONE|-
+BRE|938|952|Alano II|Duque
+BRE|952|958|Drogo|Duque
+BRE|958|981|Hoel I|Duque
+BRE|981|988|Guerech|Duque
+BRE|988|990|NONE|-
+BRE|990|992|Conan I|Duque
+BRE|992|1008|Godofredo I|Duque
+BRE|1008|1040|Alano III|Duque
+BRE|1040|1066|Conan II|Duque
+BRE|1066|1072|Hoel II|Duque
+BRE|1072|1112|Alano IV|Duque
+BRE|1112|1148|Conan III|Duque
+BRE|1148|1156|NONE|-
+BRE|1156|1166|Conan IV|Duque
+BRE|1166|1181|Constança|Duquesa
+BRE|1181|1186|Godofredo II|Duque
+BRE|1186|1196|Constança|Duquesa
+BRE|1196|1213|NONE|-
+BRE|1213|1221|Pedro I|Duque
+BRE|1221|1286|João I|Duque
+BRE|1286|1305|João II|Duque
+BRE|1305|1312|Artur II|Duque
+BRE|1312|1341|João III|Duque
+# List_of_rulers_of_Bavaria
+BAV|907|920|Arnulfo, o Mau|Duque
+BAV|920|937|NONE|-
+BAV|937|938|Eberardo|Duque
+BAV|938|947|Bertoldo|Duque
+BAV|947|955|Henrique I|Duque
+BAV|955|976|Henrique II, o Briguento|Duque
+BAV|976|982|Otão I|Duque
+BAV|982|983|NONE|-
+BAV|983|985|Henrique III|Duque
+BAV|985|995|Henrique II, o Briguento|Duque
+BAV|995|1004|Henrique IV|Duque
+BAV|1004|1009|Henrique V|Duque
+BAV|1009|1017|Henrique IV|Duque
+BAV|1017|1026|Henrique V|Duque
+BAV|1026|1042|Henrique VI|Duque
+BAV|1042|1047|Henrique VII|Duque
+BAV|1047|1049|NONE|-
+BAV|1049|1053|Conrado I|Duque
+BAV|1053|1054|Henrique VIII|Duque
+BAV|1054|1055|Conrado II|Duque
+BAV|1055|1061|Henrique VIII|Duque
+BAV|1061|1070|Otão II de Nordheim|Duque
+BAV|1070|1077|Guelfo I|Duque
+BAV|1077|1096|Henrique VIII|Duque
+BAV|1096|1101|Guelfo I|Duque
+BAV|1101|1120|Guelfo II|Duque
+BAV|1120|1126|Henrique IX, o Negro|Duque
+BAV|1126|1138|Henrique X, o Soberbo|Duque
+BAV|1138|1139|NONE|-
+BAV|1139|1141|Leopoldo|Duque
+BAV|1141|1143|NONE|-
+BAV|1143|1156|Henrique XI Jasomirgott|Duque
+BAV|1156|1180|Henrique XII, o Leão|Duque
+BAV|1180|1183|Otão I de Wittelsbach|Duque
+BAV|1183|1231|Luís I|Duque
+BAV|1231|1253|Otão II|Duque
+BAV|1253|1255|NONE|-
+# Duke_of_Normandy
+NMD|911|927|Rollo|Conde
+NMD|927|942|Guilherme I Espada Longa|Duque
+NMD|942|996|Ricardo I|Duque
+NMD|996|1026|Ricardo II|Duque
+NMD|1026|1027|Ricardo III|Duque
+NMD|1027|1035|Roberto I|Duque
+NMD|1035|1087|Guilherme II, o Conquistador|Duque
+NMD|1087|1106|Roberto II Curthose|Duque
+NMD|1106|1135|Henrique I|Duque
+NMD|1135|1144|Estêvão|Duque
+NMD|1144|1150|Godofredo Plantageneta|Duque
+NMD|1150|1189|Henrique II|Duque
+NMD|1189|1199|Ricardo, Coração de Leão|Duque
+NMD|1199|1204|João|Duque
+# Ghaznavid_dynasty
+GHZ|977|997|Sabuktigin|Emir
+GHZ|997|998|Ismail|Emir
+GHZ|998|1030|Mahmud de Gazni|Sultão
+GHZ|1030|1041|Masud I|Sultão
+GHZ|1041|1048|Maudud|Sultão
+GHZ|1048|1049|Ali|Sultão
+GHZ|1049|1052|Abd al-Rashid|Sultão
+GHZ|1052|1053|Toghrul|Sultão
+GHZ|1053|1059|Farrukh-Zad|Sultão
+GHZ|1059|1099|Ibrahim|Sultão
+GHZ|1099|1115|Masud III|Sultão
+GHZ|1115|1116|Shir-Zad|Sultão
+GHZ|1116|1117|Arslan Xá|Sultão
+GHZ|1117|1157|Bahram Xá|Sultão
+GHZ|1157|1160|Cosroes Xá|Sultão
+GHZ|1160|1186|Cosroes Malik|Sultão
+# List_of_Polish_monarchs
+PL|960|992|NONE|-
+PL|992|1025|Boleslau I, o Bravo|Duque
+PL|1025|1025|Boleslau I, o Bravo|Rei
+PL|1025|1031|Miecislau II|Rei
+PL|1031|1040|NONE|-
+PL|1040|1058|Casimiro I, o Restaurador|Duque
+PL|1058|1076|Boleslau II, o Generoso|Duque
+PL|1076|1079|Boleslau II, o Generoso|Rei
+PL|1079|1102|Ladislau I Herman|Duque
+PL|1102|1107|NONE|-
+PL|1107|1138|Boleslau III, Boca-Torta|Duque
+# List_of_margraves_and_electors_of_Brandenburg (até 1220; depois co-governos de irmãos e partilhas)
+BRM|1157|1170|Alberto, o Urso|Marquês
+BRM|1170|1184|Otão I|Marquês
+BRM|1184|1205|Otão II|Marquês
+BRM|1205|1220|Alberto II|Marquês
+BRM|1220|1356|NONE|-

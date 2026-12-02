@@ -256,3 +256,15 @@ GOR|Reino de Goryeo|800|1392
 PAG|Reino de Pagan|800|1297
 PAM|Reino de Pamplona|800|1161
 PAM|Reino de Aragão e Pamplona|1076|1133
+FAT|^Califado Fatímida$|800|1171
+SONG|^Dinastia Song \(do Norte\)$|800|1127
+LIAO|^Dinastia Liao( \((quitanos|em colapso; conquista jurchén)\))?$|800|1125
+ABB|^Califado Abássida( \((capital em Samarra|Bagdá)\))?$|800|1258
+CRO|^(Ducado|Reino) da Croácia$|800|1101
+SAV|^Condado de Saboia$|800|1299
+KIE|^(Grão-Principado de Kiev \(Rus de Kiev\)|Principado de Kiev)$|800|1240
+BAV|^Ducado da Baviera$|800|1254
+NMD|^Ducado da Normandia$|800|1204
+GHZ|^Império Gaznévida$|800|1186
+PL|^(Ducado|Reino) da Polônia \(Piastas\)$|800|1138
+BRM|^Margraviato de Brandemburgo$|800|1355
