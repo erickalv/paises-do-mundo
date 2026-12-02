@@ -295,3 +295,10 @@ GRZ|^Condado de Gorízia$|1117|1499
 AQU|^Ducado da Aquitânia$|843|1136
 RYA|^Principado de Riazã$|1129|1520
 BGC|^Condado da Borgonha$|982|1383
+TVE|^Principado de Tver$|1247|1484
+TIR|^Condado do Tirol$|1140|1362
+PTC|^Condado Portucalense$|868|1138
+TLM|^Reino Zayyanida de Tlemcen e cidades costeiras$|1235|1515
+LNA|^Reino de Lan Na$|1292|1557
+DAL|^Reino de Dali$|937|1252
+PRV|^Condado da Provença$|928|1480
