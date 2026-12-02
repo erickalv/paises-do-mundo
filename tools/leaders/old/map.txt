@@ -314,3 +314,10 @@ GUR|^Principado da Gúria$|1463|1809
 MV|^Maldivas \(reino budista\)$|1100|1152
 MJP|^Java \(Império Majapahit\)$|1293|1474
 PAR|^Malwa \(dinastia Paramara\)$|948|1304
+SONGS|^Dinastia Song do Sul$|1127|1275
+CORD|^Emirado de Córdoba$|800|928
+SAMN|^Império Samânida$|875|998
+CRET|^Emirado de Creta$|840|960
+MOSC|^Principado de Moscou$|1263|1388
+KLT|^Canato de Kalat$|1666|1874
+ARAC|^Condado de Aragão \(Reino de Pamplona\)$|840|1034
