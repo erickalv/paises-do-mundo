@@ -278,3 +278,11 @@ LXG|^Reino de Lan Xang$|1481|1707
 AHOM|^Reino Ahom \(Assam\)$|1228|1826
 ACE|^Sultanato de Aceh$|1496|1837
 FUNJ|^Sultanato Funje$|1503|1821
+ASA|^Império Axânti$|1701|1874
+SOK|^Califado de Sokoto$|1804|1874
+SEG|^Império Bambara de Segu$|1712|1861
+SON|^Império Songai$|1464|1591
+KZK|^Canato Cazaque$|1465|1847
+ADL|^Sultanato de Adal$|1415|1577
+QKH|^Canato Kara-Khitai$|1124|1218
+ALM|^Império Almorávida$|1040|1147

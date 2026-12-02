@@ -1,0 +1,76 @@
+# Listas conferidas em en.wikipedia (só anos) em 2/12/2026, página indicada em cada bloco. Datas "c."/"?", co-reinados e disputas sem titular único = NONE.
+# Sultan_of_Sokoto (a página não dá anos para Usman dan Fodio)
+SOK|1804|1817|NONE|-
+SOK|1817|1837|Muhammed Bello|Sultão
+SOK|1837|1842|Abubakar I Atiku|Sultão
+SOK|1842|1859|Ali Babba bin Bello|Sultão
+SOK|1859|1866|Ahmadu Atiku|Sultão
+SOK|1866|1867|Aliyu Karami|Sultão
+SOK|1867|1873|Ahmadu Rufai|Sultão
+SOK|1873|1877|Abubakar II Atiku na Raba|Sultão
+# Bamana_Empire
+SEG|1712|1755|Mamari Coulibaly|Faama
+SEG|1755|1757|Dinkoro Coulibaly|Faama
+SEG|1757|1757|Ali Coulibaly|Faama
+SEG|1757|1760|Ton-Mansa Dembele|Faama
+SEG|1760|1763|Kaniouba Niouma Barry|Faama
+SEG|1763|1766|Kafa Dyougou|Faama
+SEG|1766|1787|Ngolo Diarra|Faama
+SEG|1787|1790|NONE|-
+SEG|1790|1808|Mansong Diarra|Faama
+SEG|1808|1827|Da Diarra|Faama
+SEG|1827|1839|Tiefolo Diarra|Faama
+SEG|1839|1841|Nianemba Diarra|Faama
+SEG|1841|1849|Kirango-Ba Diarra|Faama
+SEG|1849|1851|Nalouma Kouma Diarra|Faama
+SEG|1851|1854|Massala Demba Diarra|Faama
+SEG|1854|1859|Torokoro Mari Diarra|Faama
+SEG|1859|1861|Ali Diarra|Faama
+# Songhai_Empire (tabela de John Stewart, African States and Rulers)
+SON|1464|1492|Sonni Ali|Rei
+SON|1492|1493|Sonni Baru|Rei
+SON|1493|1528|Áskia Maomé I|Áskia
+SON|1528|1531|Áskia Musa|Áskia
+SON|1531|1537|Áskia Maomé Benkan|Áskia
+SON|1537|1539|Áskia Ismail|Áskia
+SON|1539|1549|Áskia Ixaque I|Áskia
+SON|1549|1582|Áskia Daúde|Áskia
+SON|1582|1586|Áskia Al-Hajj|Áskia
+SON|1586|1588|Áskia Maomé Bani|Áskia
+SON|1588|1591|Áskia Ixaque II|Áskia
+# Canato Cazaque (en.wikipedia Kazakh Khanate, tabela "Kazakh Khans who ruled the three jüzes")
+KZK|1456|1473|Kerei|Cã
+KZK|1473|1480|Janibek|Cã
+KZK|1480|1511|Burunduk|Cã
+KZK|1511|1518|Qasim|Cã
+KZK|1518|1523|Muhammad|Cã
+KZK|1523|1533|Tahir|Cã
+KZK|1533|1538|NONE|-
+KZK|1538|1580|Haqnazar|Cã
+KZK|1580|1582|Shygai|Cã
+KZK|1582|1598|Tauekel|Cã
+KZK|1598|1628|Esim|Cã
+KZK|1628|1652|Salqam Jangir|Cã
+KZK|1652|1680|Bahadur|Cã
+KZK|1680|1715|Tauke|Cã
+KZK|1715|1847|NONE|-
+# Sultanato de Adal (en.wikipedia Adal Sultanate, tabela; 1415-1424 e depois de 1518 divergem infobox/texto/tabela -> vazio)
+ADL|1415|1424|NONE|-
+ADL|1424|1433|Jamal ad-Din|Sultão
+ADL|1433|1445|Shihab ad-Din Ahmad Badlay|Sultão
+ADL|1445|1472|Mahamed|Sultão
+ADL|1472|1488|Shams ad-Din|Sultão
+ADL|1488|1518|Mahamed Ashar ad-Din|Sultão
+ADL|1518|1577|NONE|-
+# Canato Kara-Khitai (en.wikipedia Qara Khitai; 1143-1178 infobox e texto divergem -> vazio)
+QKH|1124|1143|Yelu Dashi|Gurcã
+QKH|1143|1178|NONE|-
+QKH|1178|1211|Yelu Zhilugu|Gurcã
+QKH|1211|1218|Kuchlug|Gurcã
+# Império Almorávida (en.wikipedia Almoravid dynasty)
+ALM|1040|1087|NONE|-
+ALM|1087|1106|Iúçufe ibne Taxufine|Emir
+ALM|1106|1143|Ali ibne Iúçufe|Emir
+ALM|1143|1145|Taxufine ibne Ali|Emir
+ALM|1145|1146|NONE|-
+ALM|1146|1147|Ixaque ibne Ali|Emir
