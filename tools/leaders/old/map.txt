@@ -250,3 +250,9 @@ MONG|^Império Mongol \(Möngke Khan\)$|1251|1259
 LTK|^Reino da Lituânia \(Mindaugas\)$|1251|1263
 MONG|^Império Mongol \((Ögedei|Güyük) Khan\)$|1229|1247
 MONG|^Império Mongol \(Gengis Khan\)$|1206|1226
+FR|Frância Ocidental|800|986
+HU|Grão-Principado da Hungria|800|999
+GOR|Reino de Goryeo|800|1392
+PAG|Reino de Pagan|800|1297
+PAM|Reino de Pamplona|800|1161
+PAM|Reino de Aragão e Pamplona|1076|1133

@@ -1,0 +1,453 @@
+# Listas conferidas em en.wikipedia (só anos) em 2/12/2026: List_of_Navarrese_monarchs, List_of_doges_of_Venice, List_of_Burmese_monarchs,
+# List_of_monarchs_of_Korea, List_of_Scottish_monarchs, List_of_Norwegian_monarchs, List_of_French_monarchs, List_of_emperors_of_Japan, Shogun,
+# List_of_Hungarian_monarchs, List_of_Danish_monarchs, List_of_English_monarchs, List_of_Swedish_monarchs, List_of_Byzantine_emperors, List_of_monarchs_of_Georgia, List_of_Bohemian_monarchs, List_of_popes. Datas "c."/"?", co-reinados e guerras civis sem titular único = NONE.
+PAM|824|851|NONE|-
+PAM|851|882|Garcia Íñiguez|Rei
+PAM|882|905|Fortunato Garcês|Rei
+PAM|905|925|Sancho Garcês I|Rei
+PAM|925|931|Jimeno Garcês|Rei
+PAM|931|970|Garcia Sanches I|Rei
+PAM|970|994|Sancho II|Rei
+PAM|994|1000|Garcia Sanches II|Rei
+PAM|1004|1035|Sancho III, o Grande|Rei
+PAM|1035|1054|Garcia Sanches III|Rei
+PAM|1054|1076|Sancho IV|Rei
+PAM|1076|1094|Sancho V|Rei
+PAM|1094|1104|Pedro I|Rei
+PAM|1104|1134|Afonso I, o Batalhador|Rei
+PAM|1134|1150|Garcia Ramires|Rei
+PAM|1150|1194|Sancho VI|Rei
+VEN|787|804|Giovanni Galbaio|Doge
+VEN|804|811|Obelerio degli Antenori|Doge
+VEN|811|827|Agnello Participazio|Doge
+VEN|827|829|Giustiniano Participazio|Doge
+VEN|829|836|Giovanni Participazio I|Doge
+VEN|836|864|Pietro Tradonico|Doge
+VEN|864|881|Orso Participazio I|Doge
+VEN|881|887|Giovanni Participazio II|Doge
+VEN|887|887|Pietro Candiano I|Doge
+VEN|887|912|Pietro Tribuno|Doge
+VEN|912|932|Orso Participazio II|Doge
+VEN|932|939|Pietro Candiano II|Doge
+VEN|939|942|Pietro Participazio|Doge
+VEN|942|959|Pietro Candiano III|Doge
+VEN|959|976|Pietro Candiano IV|Doge
+VEN|976|978|Pietro Orseolo I|Doge
+VEN|978|979|Vitale Candiano|Doge
+VEN|979|991|Tribuno Memmo|Doge
+VEN|991|1009|Pietro Orseolo II|Doge
+VEN|1009|1026|Otto Orseolo|Doge
+VEN|1026|1030|Pietro Barbolano|Doge
+VEN|1032|1041|Domenico Flabanico|Doge
+VEN|1041|1071|Domenico Contarini I|Doge
+VEN|1071|1084|Domenico Selvo|Doge
+VEN|1084|1095|Vitale Faliero|Doge
+VEN|1095|1102|Vitale Michiel I|Doge
+VEN|1102|1117|Ordelafo Faliero|Doge
+VEN|1117|1130|Domenico Michiel|Doge
+VEN|1130|1148|Pietro Polani|Doge
+VEN|1148|1156|Domenico Morosini|Doge
+VEN|1156|1172|Vitale Michiel II|Doge
+VEN|1172|1178|Sebastiano Ziani|Doge
+VEN|1178|1192|Orio Mastropiero|Doge
+VEN|1192|1205|Enrico Dandolo|Doge
+VEN|1205|1229|Pietro Ziani|Doge
+VEN|1229|1249|Jacopo Tiepolo|Doge
+VEN|1249|1253|Marino Morosini|Doge
+VEN|1253|1268|Reniero Zeno|Doge
+VEN|1311|1312|Marino Zorzi|Doge
+VEN|1312|1328|Giovanni Soranzo|Doge
+VEN|1329|1339|Francesco Dandolo|Doge
+VEN|1339|1342|Bartolomeo Gradenigo|Doge
+PAG|849|1044|NONE|-
+PAG|1044|1077|Anawrahta|Rei
+PAG|1077|1211|NONE|-
+PAG|1211|1235|Htilominlo|Rei
+PAG|1235|1256|NONE|-
+PAG|1256|1287|Narathihapate|Rei
+PAG|1287|1289|NONE|-
+PAG|1289|1297|Kyawswa|Rei
+GOR|918|943|Taejo|Rei
+GOR|943|945|Hyejong|Rei
+GOR|945|949|Jeongjong|Rei
+GOR|949|975|Gwangjong|Rei
+GOR|975|981|Gyeongjong|Rei
+GOR|981|997|Seongjong|Rei
+GOR|997|1009|Mokjong|Rei
+GOR|1009|1031|Hyeonjong|Rei
+GOR|1031|1034|Deokjong|Rei
+GOR|1034|1046|Jeongjong|Rei
+GOR|1046|1083|Munjong|Rei
+GOR|1083|1094|Seonjong|Rei
+GOR|1094|1095|Heonjong|Rei
+GOR|1095|1105|Sukjong|Rei
+GOR|1105|1122|Yejong|Rei
+GOR|1122|1146|Injong|Rei
+GOR|1146|1170|Uijong|Rei
+GOR|1170|1197|Myeongjong|Rei
+GOR|1197|1204|Sinjong|Rei
+GOR|1204|1211|Huijong|Rei
+GOR|1211|1213|Gangjong|Rei
+GOR|1213|1259|Gojong|Rei
+GOR|1259|1274|Wonjong|Rei
+GOR|1274|1298|Chungnyeol|Rei
+GOR|1298|1298|NONE|-
+GOR|1298|1308|Chungnyeol|Rei
+GOR|1308|1313|Chungseon|Rei
+GOR|1313|1330|Chungsuk|Rei
+GOR|1330|1332|Chunghye|Rei
+GOR|1332|1339|Chungsuk|Rei
+GOR|1339|1344|Chunghye|Rei
+GOR|1344|1348|Chungmok|Rei
+GOR|1348|1351|Chungjeong|Rei
+GOR|1351|1374|Gongmin|Rei
+GOR|1374|1388|U|Rei
+GOR|1388|1389|Chang|Rei
+GOR|1389|1392|Gongyang|Rei
+SC|843|858|NONE|-
+SC|858|862|Donald I|Rei
+SC|862|877|Constantino I|Rei
+SC|877|878|Áed|Rei
+SC|878|889|NONE|-
+SC|889|900|Donald II|Rei
+SC|900|943|Constantino II|Rei
+SC|943|954|Malcolm I|Rei
+SC|954|962|Indulf|Rei
+SC|962|967|Dub|Rei
+SC|967|971|Cuilén|Rei
+SC|971|995|Kenneth II|Rei
+SC|995|997|Constantino III|Rei
+SC|997|1005|Kenneth III|Rei
+SC|1005|1034|Malcolm II|Rei
+SC|1034|1040|Duncan I|Rei
+SC|1040|1057|Macbeth|Rei
+SC|1057|1058|Lulach|Rei
+SC|1058|1093|Malcolm III|Rei
+SC|1093|1097|NONE|-
+SC|1097|1107|Edgar|Rei
+SC|1107|1124|Alexandre I|Rei
+SC|1124|1153|David I|Rei
+SC|1153|1165|Malcolm IV|Rei
+SC|1165|1214|Guilherme I, o Leão|Rei
+SC|1214|1249|Alexandre II|Rei
+NOR|872|970|NONE|-
+NOR|970|995|Haakon Sigurdsson|Jarl
+NOR|995|1000|Olavo I|Rei
+NOR|1000|1015|Érico Haakonsson|Jarl
+NOR|1015|1028|Olavo II|Rei
+NOR|1028|1029|Haakon Ericsson|Jarl
+NOR|1030|1035|Sueno Knutsson|Rei
+NOR|1035|1046|Magno I|Rei
+NOR|1046|1047|NONE|-
+NOR|1047|1066|Haroldo III|Rei
+NOR|1066|1069|NONE|-
+NOR|1069|1093|Olavo III|Rei
+NOR|1093|1095|NONE|-
+NOR|1095|1103|Magno III|Rei
+NOR|1103|1123|NONE|-
+NOR|1123|1130|Sigurdo I|Rei
+NOR|1130|1184|NONE|-
+NOR|1184|1202|Sverre|Rei
+NOR|1202|1204|Haakon III|Rei
+NOR|1204|1204|Guttorm Sigurdsson|Rei
+NOR|1204|1217|Inge II|Rei
+NOR|1217|1263|Haakon IV|Rei
+FR|843|877|Carlos II, o Calvo|Rei
+FR|877|879|Luís II, o Gago|Rei
+FR|879|882|NONE|-
+FR|882|884|Carlomano II|Rei
+FR|884|887|Carlos, o Gordo|Rei
+FR|888|898|Odo|Rei
+FR|898|922|Carlos III, o Simples|Rei
+FR|922|923|Roberto I|Rei
+FR|923|936|Rodolfo|Rei
+FR|936|954|Luís IV, de Ultramar|Rei
+FR|954|986|Lotário|Rei
+FR|986|987|Luís V|Rei
+FR|987|996|Hugo Capeto|Rei
+FR|996|1031|Roberto II, o Piedoso|Rei
+FR|1031|1060|Henrique I|Rei
+FR|1060|1108|Filipe I|Rei
+FR|1108|1137|Luís VI, o Gordo|Rei
+FR|1137|1180|Luís VII, o Jovem|Rei
+FR|1180|1223|Filipe II Augusto|Rei
+FR|1223|1226|Luís VIII, o Leão|Rei
+FR|1226|1270|Luís IX, o Santo|Rei
+JPS|833|850|Ninmyō|Imperador
+JPS|850|858|Montoku|Imperador
+JPS|858|876|Seiwa|Imperador
+JPS|876|884|Yōzei|Imperador
+JPS|884|887|Kōkō|Imperador
+JPS|887|897|Uda|Imperador
+JPS|897|930|Daigo|Imperador
+JPS|930|946|Suzaku|Imperador
+JPS|946|967|Murakami|Imperador
+JPS|967|969|Reizei|Imperador
+JPS|969|984|En'yū|Imperador
+JPS|984|986|Kazan|Imperador
+JPS|986|1011|Ichijō|Imperador
+JPS|1011|1016|Sanjō|Imperador
+JPS|1016|1036|Go-Ichijō|Imperador
+JPS|1036|1045|Go-Suzaku|Imperador
+JPS|1045|1068|Go-Reizei|Imperador
+JPS|1068|1073|Go-Sanjō|Imperador
+JPS|1073|1087|Shirakawa|Imperador
+JPS|1087|1107|Horikawa|Imperador
+JPS|1107|1123|Toba|Imperador
+JPS|1123|1142|Sutoku|Imperador
+JPS|1142|1155|Konoe|Imperador
+JPS|1155|1158|Go-Shirakawa|Imperador
+JPS|1158|1165|Nijō|Imperador
+JPS|1165|1168|Rokujō|Imperador
+JPS|1168|1180|Takakura|Imperador
+JPS|1180|1183|Antoku|Imperador
+JPS|1183|1192|Go-Toba|Imperador
+JPS|1192|1199|Minamoto no Yoritomo|Xogum
+HU|997|1000|Estêvão|Grão-príncipe
+HU|1000|1038|Estêvão I|Rei
+HU|1038|1041|Pedro Orseolo|Rei
+HU|1041|1044|Samuel Aba|Rei
+HU|1044|1046|Pedro Orseolo|Rei
+HU|1046|1060|André I|Rei
+HU|1060|1063|Bela I|Rei
+HU|1063|1074|Salomão|Rei
+HU|1074|1077|Géza I|Rei
+HU|1077|1095|Ladislau I|Rei
+HU|1095|1116|Colomano|Rei
+HU|1116|1131|Estêvão II|Rei
+HU|1131|1141|Bela II|Rei
+HU|1141|1162|Géza II|Rei
+HU|1162|1172|Estêvão III|Rei
+HU|1172|1196|Bela III|Rei
+HU|1196|1204|Emerico|Rei
+HU|1204|1205|Ladislau III|Rei
+HU|1205|1235|André II|Rei
+HU|1235|1270|Bela IV|Rei
+DK|840|986|NONE|-
+DK|986|1014|Sueno I|Rei
+DK|1014|1019|NONE|-
+DK|1019|1035|Canuto II|Rei
+DK|1035|1042|Hardacanuto|Rei
+DK|1042|1047|Magno|Rei
+DK|1047|1076|Sueno II|Rei
+DK|1076|1080|Haroldo III|Rei
+DK|1080|1086|Canuto IV|Rei
+DK|1086|1095|Olavo I|Rei
+DK|1095|1103|Érico I|Rei
+DK|1104|1134|Nicolau|Rei
+DK|1134|1137|Érico II|Rei
+DK|1137|1146|Érico III|Rei
+DK|1146|1157|NONE|-
+DK|1157|1182|Valdemar I|Rei
+DK|1182|1202|Canuto VI|Rei
+DK|1202|1241|Valdemar II|Rei
+DK|1241|1250|Érico IV|Rei
+DK|1250|1252|Abel|Rei
+DK|1252|1259|Cristóvão I|Rei
+DK|1259|1286|Érico V|Rei
+EN|924|939|Etelstano|Rei
+EN|939|946|Edmundo I|Rei
+EN|946|955|Edredo|Rei
+EN|955|959|Eduíno|Rei
+EN|959|975|Edgar|Rei
+EN|975|978|Eduardo, o Mártir|Rei
+EN|978|1016|Etelredo II|Rei
+EN|1013|1014|Sueno I|Rei
+EN|1016|1016|Edmundo II|Rei
+EN|1016|1035|Canuto|Rei
+EN|1035|1040|Haroldo I|Rei
+EN|1040|1042|Hardacanuto|Rei
+EN|1042|1066|Eduardo, o Confessor|Rei
+EN|1066|1066|Haroldo II|Rei
+EN|1066|1087|Guilherme I|Rei
+EN|1087|1100|Guilherme II|Rei
+EN|1100|1135|Henrique I|Rei
+EN|1135|1154|Estêvão|Rei
+EN|1154|1189|Henrique II|Rei
+EN|1189|1199|Ricardo I|Rei
+EN|1199|1216|João|Rei
+EN|1216|1272|Henrique III|Rei
+SE|970|1196|NONE|-
+SE|1196|1208|Suérquero II|Rei
+SE|1208|1216|Érico X|Rei
+SE|1216|1222|João I|Rei
+SE|1222|1229|Érico XI|Rei
+SE|1229|1234|Canuto II|Rei
+SE|1234|1250|Érico XI|Rei
+BYZ|797|802|Irene|Imperatriz
+BYZ|802|811|Nicéforo I|Imperador
+BYZ|811|811|Estaurácio|Imperador
+BYZ|811|813|Miguel I|Imperador
+BYZ|813|820|Leão V|Imperador
+BYZ|820|829|Miguel II|Imperador
+BYZ|829|842|Teófilo|Imperador
+BYZ|842|867|Miguel III|Imperador
+BYZ|867|886|Basílio I|Imperador
+BYZ|886|912|Leão VI|Imperador
+BYZ|912|913|Alexandre|Imperador
+BYZ|913|959|Constantino VII|Imperador
+BYZ|920|944|Romano I|Imperador
+BYZ|959|963|Romano II|Imperador
+BYZ|963|969|Nicéforo II|Imperador
+BYZ|969|976|João I|Imperador
+BYZ|976|1025|Basílio II|Imperador
+BYZ|1025|1028|Constantino VIII|Imperador
+BYZ|1028|1034|Romano III|Imperador
+BYZ|1034|1041|Miguel IV|Imperador
+BYZ|1041|1042|Miguel V|Imperador
+BYZ|1042|1055|Constantino IX|Imperador
+BYZ|1055|1056|Teodora|Imperatriz
+BYZ|1056|1057|Miguel VI|Imperador
+BYZ|1057|1059|Isaac I|Imperador
+BYZ|1059|1067|Constantino X|Imperador
+BYZ|1067|1068|Eudóxia Macrembolitissa|Imperatriz
+BYZ|1068|1071|Romano IV|Imperador
+BYZ|1071|1078|Miguel VII|Imperador
+BYZ|1078|1081|Nicéforo III|Imperador
+BYZ|1081|1118|Aleixo I|Imperador
+BYZ|1118|1143|João II|Imperador
+BYZ|1143|1180|Manuel I|Imperador
+BYZ|1180|1183|Aleixo II|Imperador
+BYZ|1183|1185|Andrônico I|Imperador
+BYZ|1185|1195|Isaac II|Imperador
+BYZ|1195|1203|Aleixo III|Imperador
+BYZ|1203|1204|Aleixo IV|Imperador
+GEO|1008|1014|Bagrat III|Rei
+GEO|1014|1027|Jorge I|Rei
+GEO|1027|1072|Bagrat IV|Rei
+GEO|1072|1089|Jorge II|Rei
+GEO|1089|1125|Davi IV, o Construtor|Rei
+GEO|1125|1154|Demétrio I|Rei
+GEO|1154|1155|Davi V|Rei
+GEO|1155|1184|Jorge III|Rei
+GEO|1184|1213|Tamar|Rainha
+GEO|1213|1223|Jorge IV|Rei
+GEO|1223|1245|Rusudan|Rainha
+GEO|1245|1247|NONE|-
+GEO|1346|1360|Davi IX|Rei
+GEO|1360|1387|Bagrat V|Rei
+GEO|1387|1393|NONE|-
+GEO|1393|1396|Jorge VII|Rei
+GEO|1396|1412|NONE|-
+GEO|1412|1442|Alexandre I|Rei
+GEO|1442|1446|Demétrio III|Rei
+BOH|870|883|Bořivoj I|Duque
+BOH|883|885|NONE|-
+BOH|885|889|Bořivoj I|Duque
+BOH|889|894|NONE|-
+BOH|894|915|Spytihněv I|Duque
+BOH|915|921|Vratislau I|Duque
+BOH|921|972|NONE|-
+BOH|972|999|Boleslau II|Duque
+BOH|999|1002|Boleslau III|Duque
+BOH|1002|1004|NONE|-
+BOH|1004|1012|Jaromír|Duque
+BOH|1012|1034|Oldřich|Duque
+BOH|1034|1035|Jaromír|Duque
+BOH|1035|1055|Bretislau I|Duque
+BOH|1055|1061|Spytihněv II|Duque
+BOH|1061|1085|Vratislau II|Duque
+BOH|1085|1092|Vratislau II|Rei
+BOH|1092|1092|Conrado I|Duque
+BOH|1092|1100|Bretislau II|Duque
+BOH|1100|1107|Bořivoj II|Duque
+BOH|1107|1109|Svatopluk|Duque
+BOH|1109|1117|Ladislau I|Duque
+BOH|1117|1120|Bořivoj II|Duque
+BOH|1120|1125|Ladislau I|Duque
+BOH|1125|1140|Soběslav I|Duque
+BOH|1140|1158|Ladislau II|Duque
+BOH|1158|1172|Ladislau II|Rei
+BOH|1172|1173|Frederico|Duque
+BOH|1173|1178|Soběslav II|Duque
+BOH|1178|1189|Frederico|Duque
+BOH|1189|1191|Conrado III|Duque
+BOH|1191|1192|Venceslau II|Duque
+BOH|1192|1193|Otacar I|Duque
+BOH|1193|1197|Henrique Bretislau|Duque
+BOH|1197|1198|Otacar I|Duque
+PAPA|795|816|Leão III|Papa
+PAPA|816|817|Estêvão IV|Papa
+PAPA|817|824|Pascoal I|Papa
+PAPA|824|827|Eugênio II|Papa
+PAPA|827|827|Valentim|Papa
+PAPA|827|844|Gregório IV|Papa
+PAPA|844|847|Sérgio II|Papa
+PAPA|847|855|Leão IV|Papa
+PAPA|855|858|Bento III|Papa
+PAPA|858|867|Nicolau I|Papa
+PAPA|867|872|Adriano II|Papa
+PAPA|872|882|João VIII|Papa
+PAPA|882|884|Marino I|Papa
+PAPA|884|885|Adriano III|Papa
+PAPA|885|891|Estêvão V|Papa
+PAPA|891|896|Formoso|Papa
+PAPA|896|896|Bonifácio VI|Papa
+PAPA|896|897|Estêvão VI|Papa
+PAPA|897|897|Romano|Papa
+PAPA|897|897|Teodoro II|Papa
+PAPA|898|900|João IX|Papa
+PAPA|900|903|Bento IV|Papa
+PAPA|903|903|Leão V|Papa
+PAPA|904|911|Sérgio III|Papa
+PAPA|911|913|Anastácio III|Papa
+PAPA|913|914|Lando|Papa
+PAPA|914|928|João X|Papa
+PAPA|928|929|Leão VI|Papa
+PAPA|929|931|Estêvão VII|Papa
+PAPA|931|935|João XI|Papa
+PAPA|936|939|Leão VII|Papa
+PAPA|939|942|Estêvão VIII|Papa
+PAPA|942|946|Marino II|Papa
+PAPA|946|955|Agapito II|Papa
+PAPA|955|963|João XII|Papa
+PAPA|963|964|NONE|-
+PAPA|964|965|Leão VIII|Papa
+PAPA|965|972|João XIII|Papa
+PAPA|973|974|Bento VI|Papa
+PAPA|974|983|Bento VII|Papa
+PAPA|983|984|João XIV|Papa
+PAPA|985|996|João XV|Papa
+PAPA|996|999|Gregório V|Papa
+PAPA|999|1003|Silvestre II|Papa
+PAPA|1003|1009|João XVIII|Papa
+PAPA|1009|1012|Sérgio IV|Papa
+PAPA|1012|1024|Bento VIII|Papa
+PAPA|1024|1032|João XIX|Papa
+PAPA|1032|1044|Bento IX|Papa
+PAPA|1045|1046|Gregório VI|Papa
+PAPA|1046|1047|Clemente II|Papa
+PAPA|1047|1048|Bento IX|Papa
+PAPA|1048|1048|Dâmaso II|Papa
+PAPA|1049|1054|Leão IX|Papa
+PAPA|1055|1057|Vítor II|Papa
+PAPA|1057|1058|Estêvão IX|Papa
+PAPA|1058|1061|Nicolau II|Papa
+PAPA|1061|1073|Alexandre II|Papa
+PAPA|1073|1085|Gregório VII|Papa
+PAPA|1086|1087|Vítor III|Papa
+PAPA|1088|1099|Urbano II|Papa
+PAPA|1099|1118|Pascoal II|Papa
+PAPA|1118|1119|Gelásio II|Papa
+PAPA|1119|1124|Calisto II|Papa
+PAPA|1124|1130|Honório II|Papa
+PAPA|1130|1143|Inocêncio II|Papa
+PAPA|1143|1144|Celestino II|Papa
+PAPA|1144|1145|Lúcio II|Papa
+PAPA|1145|1153|Eugênio III|Papa
+PAPA|1153|1154|Anastácio IV|Papa
+PAPA|1154|1159|Adriano IV|Papa
+PAPA|1159|1181|Alexandre III|Papa
+PAPA|1181|1185|Lúcio III|Papa
+PAPA|1185|1187|Urbano III|Papa
+PAPA|1187|1191|Clemente III|Papa
+PAPA|1191|1198|Celestino III|Papa
+PAPA|1198|1216|Inocêncio III|Papa
+PAPA|1216|1227|Honório III|Papa
+PAPA|1227|1241|Gregório IX|Papa
+PAPA|1241|1243|NONE|-
+PAPA|1243|1254|Inocêncio IV|Papa
+PAPA|1254|1261|Alexandre IV|Papa
+PAPA|1261|1264|Urbano IV|Papa
+PAPA|1265|1268|Clemente IV|Papa
+PAPA|1268|1271|NONE|-
