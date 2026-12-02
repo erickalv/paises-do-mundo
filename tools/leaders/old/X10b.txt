@@ -1,0 +1,333 @@
+# Listas conferidas em en.wikipedia (só anos) em 2/12/2026, página indicada em cada bloco. Datas "c."/"?", co-reinados e disputas sem titular único = NONE.
+# List_of_kings_of_Cyprus
+CYP|1192|1194|Guido de Lusignan|Senhor
+CYP|1194|1205|Amalrico I|Rei
+CYP|1205|1218|Hugo I|Rei
+CYP|1218|1253|Henrique I|Rei
+CYP|1253|1267|Hugo II|Rei
+CYP|1267|1284|Hugo III|Rei
+CYP|1284|1285|João I|Rei
+CYP|1285|1324|Henrique II|Rei
+CYP|1324|1358|Hugo IV|Rei
+CYP|1358|1359|Pedro I|Rei
+# List_of_Burmese_monarchs (Mrauk-U)
+ARK|1459|1482|Ba Saw Phyu|Rei
+ARK|1482|1492|Dawlya|Rei
+ARK|1492|1494|Ba Saw Nyo|Rei
+ARK|1494|1494|Ran Aung|Rei
+ARK|1494|1502|Salingathu|Rei
+ARK|1502|1513|Raza|Rei
+ARK|1513|1515|Gazapati|Rei
+ARK|1515|1515|Saw O|Rei
+ARK|1515|1521|Thazata|Rei
+ARK|1521|1531|Minkhaung|Rei
+ARK|1531|1554|Min Bin|Rei
+ARK|1554|1556|Dikkha|Rei
+ARK|1556|1564|Saw Hla|Rei
+ARK|1564|1572|Sekkya|Rei
+ARK|1572|1593|Phalaung|Rei
+ARK|1593|1612|Razagri|Rei
+ARK|1612|1622|Khamaung|Rei
+ARK|1622|1638|Thiri Thudhamma|Rei
+ARK|1638|1638|Sanay|Rei
+ARK|1638|1645|Narapati|Rei
+ARK|1645|1652|Thado|Rei
+ARK|1652|1674|Sanda Thudhamma|Rei
+ARK|1674|1685|Thiri Thuriya|Rei
+ARK|1685|1692|Wara Dhammaraza|Rei
+ARK|1692|1694|Muni Thudhammaraza|Rei
+ARK|1694|1696|Sanda Thuriya I|Rei
+ARK|1696|1696|Nawrahta|Rei
+ARK|1696|1697|Mayuppiya|Rei
+ARK|1697|1698|Kalamandat|Rei
+ARK|1698|1700|Naradipati I|Rei
+ARK|1700|1707|Sanda Wimala I|Rei
+ARK|1707|1710|Sanda Thuriya II|Rei
+ARK|1710|1731|Sanda Wizaya|Rei
+ARK|1731|1734|Sanda Thuriya III|Rei
+ARK|1734|1735|Naradipati II|Rei
+ARK|1735|1737|Narapawara|Rei
+ARK|1737|1738|Sanda Wizala|Rei
+ARK|1738|1743|Madarit|Rei
+ARK|1743|1761|Nara Apaya|Rei
+ARK|1761|1762|Thirithu|Rei
+ARK|1762|1764|Sanda Parama|Rei
+ARK|1764|1774|Apaya|Rei
+ARK|1774|1777|Sanda Thumana|Rei
+ARK|1777|1782|Sanda Thaditha|Rei
+ARK|1782|1785|Maha Thammada|Rei
+# Kingdom_of_Dahomey
+DAH|1600|1620|NONE|-
+DAH|1620|1645|Dakodonou|Rei
+DAH|1645|1680|Houegbadja|Rei
+DAH|1680|1708|Akaba|Rei
+DAH|1708|1740|Agaja|Rei
+DAH|1740|1774|Tegbessou|Rei
+DAH|1774|1789|Kpengla|Rei
+DAH|1790|1797|Agonglo|Rei
+DAH|1797|1818|Adandozan|Rei
+DAH|1818|1858|Guezo|Rei
+DAH|1858|1889|Glele|Rei
+# List_of_sultans_of_Brunei (antes de 1524 só datas da tradição = NONE)
+BRU|1368|1524|NONE|-
+BRU|1524|1530|Abdul Kahar|Sultão
+BRU|1530|1581|Saiful Rijal|Sultão
+BRU|1581|1582|Shah Brunei|Sultão
+BRU|1582|1598|Muhammad Hasan|Sultão
+BRU|1598|1659|Abdul Jalilul Akbar|Sultão
+BRU|1659|1660|Abdul Jalilul Jabbar|Sultão
+BRU|1660|1673|NONE|-
+BRU|1673|1690|Muhyiddin|Sultão
+BRU|1690|1710|Nasruddin|Sultão
+BRU|1710|1730|Husin Kamaluddin|Sultão
+BRU|1730|1737|Muhammad Alauddin|Sultão
+BRU|1737|1740|Husin Kamaluddin|Sultão
+BRU|1740|1778|Omar Ali Saifuddin I|Sultão
+BRU|1778|1804|Muhammad Tajuddin|Sultão
+BRU|1804|1807|Muhammad Tajuddin|Sultão
+BRU|1807|1826|Muhammad Kanzul Alam|Sultão
+BRU|1826|1828|NONE|-
+BRU|1828|1852|Omar Ali Saifuddin II|Sultão
+BRU|1852|1885|Abdul Momin|Sultão
+# Khanate_of_Kokand (tabela "Reign | Ruler")
+KOK|1709|1722|Shahrukh Biy|Biy
+KOK|1722|1734|Abd al-Rahim Biy|Biy
+KOK|1734|1751|Abd al-Karim Biy|Biy
+KOK|1751|1752|Irdana Biy|Biy
+KOK|1752|1753|Baba Biy|Biy
+KOK|1753|1769|Irdana Biy|Biy
+KOK|1769|1770|Sulayman Biy|Biy
+KOK|1770|1799|Narbuta Biy|Biy
+KOK|1799|1811|Alim Khan|Cã
+KOK|1811|1822|Muhammad Umar Khan|Cã
+KOK|1822|1842|Muhammad Ali Khan|Cã
+KOK|1842|1844|Shir Ali Khan|Cã
+KOK|1844|1844|Murad Beg Khan|Cã
+KOK|1844|1858|Muhammad Khudayar Khan|Cã
+KOK|1858|1862|Muhammad Mallya Beg Khan|Cã
+KOK|1862|1862|Shah Murad Khan|Cã
+KOK|1862|1863|Muhammad Khudayar Khan|Cã
+KOK|1863|1865|Sultan Sayyid Khan|Cã
+KOK|1865|1865|Bil Bahchi Khan|Cã
+KOK|1865|1875|Muhammad Khudayar Khan|Cã
+# List_of_Trapezuntine_emperors
+TRE|1204|1222|Aleixo I|Imperador
+TRE|1222|1235|Andrônico I|Imperador
+TRE|1235|1237|João I|Imperador
+TRE|1237|1238|NONE|-
+TRE|1238|1263|Manuel I|Imperador
+TRE|1263|1266|Andrônico II|Imperador
+TRE|1266|1280|Jorge|Imperador
+TRE|1280|1297|João II|Imperador
+TRE|1297|1330|Aleixo II|Imperador
+TRE|1330|1332|Andrônico III|Imperador
+TRE|1332|1332|Manuel II|Imperador
+TRE|1332|1340|Basílio|Imperador
+TRE|1340|1341|Irene Paleóloga|Imperatriz
+TRE|1341|1342|Ana|Imperatriz
+TRE|1342|1344|João III|Imperador
+TRE|1344|1349|Miguel|Imperador
+TRE|1349|1390|Aleixo III|Imperador
+TRE|1390|1417|Manuel III|Imperador
+TRE|1417|1429|Aleixo IV|Imperador
+# List_of_rulers_of_Kongo
+KON|1470|1509|João I|Rei
+KON|1509|1542|Afonso I|Rei
+KON|1542|1545|Pedro I|Rei
+KON|1545|1545|Francisco I|Rei
+KON|1545|1561|Diogo I|Rei
+KON|1561|1561|Afonso II|Rei
+KON|1561|1567|Bernardo I|Rei
+KON|1567|1568|Henrique I|Rei
+KON|1568|1587|Álvaro I|Rei
+KON|1587|1614|Álvaro II|Rei
+KON|1614|1615|Bernardo II|Rei
+KON|1615|1622|Álvaro III|Rei
+KON|1622|1624|Pedro II|Rei
+KON|1624|1626|Garcia I|Rei
+KON|1626|1631|Ambrósio I|Rei
+KON|1631|1636|Álvaro IV|Rei
+KON|1636|1636|Álvaro V|Rei
+KON|1636|1641|Álvaro VI|Rei
+KON|1641|1660|Garcia II|Rei
+KON|1660|1665|António I|Rei
+KON|1665|1709|NONE|-
+KON|1709|1718|Pedro IV|Rei
+KON|1718|1743|Manuel II|Rei
+KON|1743|1752|Garcia IV|Rei
+KON|1752|1763|NONE|-
+KON|1763|1764|Pedro V|Rei
+KON|1764|1778|Álvaro XI|Rei
+KON|1778|1785|José I|Rei
+KON|1785|1787|Afonso V|Rei
+KON|1787|1793|NONE|-
+KON|1793|1794|Joaquim I|Rei
+KON|1794|1803|Henrique II|Rei
+KON|1803|1830|Garcia V|Rei
+KON|1830|1842|André II|Rei
+KON|1842|1857|Henrique III|Rei
+# Doge_of_Genoa (doges perpétuos; senhorio estrangeiro = NONE)
+GEN|1339|1344|Simone Boccanegra|Doge
+GEN|1344|1350|Giovanni di Murta|Doge
+GEN|1350|1353|Giovanni Valente|Doge
+GEN|1353|1356|NONE|-
+GEN|1356|1363|Simone Boccanegra|Doge
+GEN|1363|1370|Gabriele Adorno|Doge
+GEN|1370|1378|Domenico di Campofregoso|Doge
+GEN|1378|1383|Nicolò Guarco|Doge
+GEN|1383|1384|Leonardo Montaldo|Doge
+GEN|1384|1390|Antoniotto Adorno|Doge
+GEN|1390|1391|Giacomo Fregoso|Doge
+GEN|1391|1392|Antoniotto Adorno|Doge
+GEN|1392|1393|Antoniotto Montaldo|Doge
+GEN|1393|1394|Antoniotto Montaldo|Doge
+GEN|1394|1396|Antoniotto Adorno|Doge
+GEN|1396|1413|NONE|-
+GEN|1413|1415|Giorgio Adorno|Doge
+GEN|1415|1415|Barnaba Guano|Doge
+GEN|1415|1421|Tomaso di Campofregoso|Doge
+GEN|1421|1436|NONE|-
+GEN|1436|1442|Tomaso di Campofregoso|Doge
+GEN|1443|1447|Raffaele Adorno|Doge
+GEN|1447|1448|Giano di Campofregoso|Doge
+GEN|1448|1450|Lodovico di Campofregoso|Doge
+GEN|1450|1458|Pietro di Campofregoso|Doge
+GEN|1458|1461|NONE|-
+GEN|1461|1462|Lodovico di Campofregoso|Doge
+GEN|1462|1463|Paolo Fregoso|Doge
+GEN|1463|1477|NONE|-
+GEN|1477|1477|Prospero Adorno|Doge
+GEN|1478|1483|Battista Fregoso|Doge
+GEN|1483|1488|Paolo Fregoso|Doge
+GEN|1488|1512|NONE|-
+GEN|1512|1513|Giano II di Campofregoso|Doge
+GEN|1513|1515|Ottaviano Fregoso|Doge
+GEN|1515|1522|NONE|-
+GEN|1522|1527|Antoniotto II Adorno|Doge
+GEN|1527|1528|NONE|-
+# List_of_monarchs_of_Laos (1428–1441: reis efêmeros e interregno = NONE)
+LXG|1353|1372|Fa Ngum|Rei
+LXG|1372|1416|Samsenthai|Rei
+LXG|1417|1428|Lan Kham Deng|Rei
+LXG|1428|1441|NONE|-
+LXG|1479|1485|Souvanna Banlang|Rei
+LXG|1486|1495|La Sen Thai|Rei
+LXG|1495|1500|Somphou|Rei
+LXG|1500|1520|Visoun|Rei
+LXG|1520|1548|Photisarath I|Rei
+LXG|1548|1571|Setthathirath|Rei
+LXG|1571|1572|NONE|-
+LXG|1572|1575|Sen Soulintha|Rei
+LXG|1575|1579|Voravongsa I|Rei
+LXG|1580|1582|Sen Soulintha|Rei
+LXG|1582|1583|Nakhon Noi|Rei
+LXG|1583|1591|NONE|-
+LXG|1591|1596|Nokeo Koumane|Rei
+LXG|1596|1621|Voravongsa II|Rei
+LXG|1621|1622|Oupagnouvarath|Rei
+LXG|1622|1627|Photisarath II|Rei
+LXG|1627|1633|Mon Keo|Rei
+LXG|1633|1637|Tone Kham|Rei
+LXG|1637|1638|Vichai|Rei
+LXG|1638|1694|Souligna Vongsa|Rei
+LXG|1694|1695|Tian Thala|Rei
+LXG|1695|1698|Nan Tharat|Rei
+LXG|1698|1706|Setthathirath II|Rei
+LXG|1706|1707|NONE|-
+# Ahom_dynasty (tabela dos swargadeos)
+AHOM|1228|1268|Sukaphaa|Rei
+AHOM|1268|1281|Suteuphaa|Rei
+AHOM|1281|1293|Subinphaa|Rei
+AHOM|1293|1332|Sukhaangphaa|Rei
+AHOM|1332|1364|Sukhrangpha|Rei
+AHOM|1364|1369|NONE|-
+AHOM|1369|1376|Sutuphaa|Rei
+AHOM|1376|1380|NONE|-
+AHOM|1380|1389|Tyao Khamti|Rei
+AHOM|1389|1397|NONE|-
+AHOM|1397|1407|Sudangphaa|Rei
+AHOM|1407|1422|Sujangphaa|Rei
+AHOM|1422|1439|Suphakphaa|Rei
+AHOM|1439|1488|Susenphaa|Rei
+AHOM|1488|1493|Suhenphaa|Rei
+AHOM|1493|1497|Supimphaa|Rei
+AHOM|1497|1539|Suhungmung|Rei
+AHOM|1539|1552|Suklenmung|Rei
+AHOM|1552|1603|Sukhaamphaa|Rei
+AHOM|1603|1641|Pratap Singha|Rei
+AHOM|1641|1644|Suramphaa|Rei
+AHOM|1644|1648|Sutingphaa|Rei
+AHOM|1648|1663|Jayadhwaj Singha|Rei
+AHOM|1663|1670|Supangmung|Rei
+AHOM|1670|1672|Sunyatphaa|Rei
+AHOM|1672|1674|Suklamphaa|Rei
+AHOM|1674|1675|NONE|-
+AHOM|1675|1677|Sujinphaa|Rei
+AHOM|1677|1679|Sudoiphaa|Rei
+AHOM|1679|1681|Sulikphaa|Rei
+AHOM|1681|1696|Gadadhar Singha|Rei
+AHOM|1696|1714|Rudra Singha|Rei
+AHOM|1714|1744|Siba Singha|Rei
+AHOM|1744|1751|Pramatta Singha|Rei
+AHOM|1751|1769|Rajeswar Singha|Rei
+AHOM|1769|1780|Lakshmi Singha|Rei
+AHOM|1780|1795|Gaurinath Singha|Rei
+AHOM|1795|1811|Kamaleswar Singha|Rei
+AHOM|1811|1818|Chandrakanta Singha|Rei
+AHOM|1818|1819|Purandar Singha|Rei
+AHOM|1819|1826|NONE|-
+# Aceh_Sultanate (tabela "Sultan of Aceh | Reign")
+ACE|1496|1571|NONE|-
+ACE|1571|1579|Ali Riayat Syah I|Sultão
+ACE|1579|1589|NONE|-
+ACE|1589|1604|Alauddin Riayat Syah Sayyid al-Mukammal|Sultão
+ACE|1604|1607|Ali Riayat Syah III|Sultão
+ACE|1607|1636|Iskandar Muda|Sultão
+ACE|1636|1641|Iskandar Thani|Sultão
+ACE|1641|1675|Safiatuddin Tajul Alam|Sultana
+ACE|1675|1678|Nurul Alam Naqiatuddin Syah|Sultana
+ACE|1678|1688|Inayat Zaqiatuddin Syah|Sultana
+ACE|1688|1699|Kamalat Syah|Sultana
+ACE|1699|1702|Badr ul-Alam Syarif Hasyim Jamaluddin|Sultão
+ACE|1702|1703|Perkasa Alam Syarif Lamtui|Sultão
+ACE|1703|1726|Jamal ul-Alam Badr ul-Munir|Sultão
+ACE|1726|1727|Syamsul Alam|Sultão
+ACE|1727|1735|Alauddin Ahmad Syah|Sultão
+ACE|1735|1760|Alauddin Johan Syah|Sultão
+ACE|1760|1764|Alauddin Mahmud Syah I|Sultão
+ACE|1764|1773|NONE|-
+ACE|1773|1781|Alauddin Mahmud Syah I|Sultão
+ACE|1781|1795|Alauddin Muhammad Syah|Sultão
+ACE|1795|1815|Alauddin Jauhar ul-Alam Syah|Sultão
+ACE|1815|1819|Syarif Saiful Alam Syah|Sultão
+ACE|1819|1823|Alauddin Jauhar ul-Alam Syah|Sultão
+ACE|1823|1838|Alauddin Muhammad Daud Syah I|Sultão
+# Prince_of_Achaea (co-príncipes consortes omitidos; disputas = NONE)
+ACH|1205|1209|Guilherme de Champlitte|Príncipe
+ACH|1209|1246|NONE|-
+ACH|1246|1278|Guilherme II de Villehardouin|Príncipe
+ACH|1278|1285|Carlos I de Anjou|Príncipe
+ACH|1285|1289|Carlos II de Anjou|Príncipe
+ACH|1289|1307|Isabel de Villehardouin|Princesa
+ACH|1307|1313|Filipe de Taranto|Príncipe
+ACH|1313|1318|NONE|-
+ACH|1318|1333|João de Gravina|Príncipe
+ACH|1333|1364|Roberto de Taranto|Príncipe
+ACH|1364|1396|NONE|-
+# Funj_Sultanate (lista dos sultões; anos com barra = NONE)
+FUNJ|1503|1681|NONE|-
+FUNJ|1681|1692|Unsa II|Sultão
+FUNJ|1692|1716|Badi III|Sultão
+FUNJ|1716|1719|NONE|-
+FUNJ|1719|1720|Unsa III|Sultão
+FUNJ|1720|1724|Nul|Sultão
+FUNJ|1724|1762|Badi IV|Sultão
+FUNJ|1762|1768|Nasir|Sultão
+FUNJ|1768|1769|NONE|-
+FUNJ|1769|1776|Ismail|Sultão
+FUNJ|1776|1787|Adlan II|Sultão
+FUNJ|1787|1791|NONE|-
+FUNJ|1791|1798|Badi VI|Sultão
+FUNJ|1798|1804|Ranfi|Sultão
+FUNJ|1804|1805|Agban|Sultão
+FUNJ|1805|1821|Badi VII|Sultão

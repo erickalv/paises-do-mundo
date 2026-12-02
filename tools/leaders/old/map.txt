@@ -268,3 +268,13 @@ NMD|^Ducado da Normandia$|800|1204
 GHZ|^Império Gaznévida$|800|1186
 PL|^(Ducado|Reino) da Polônia \(Piastas\)$|800|1138
 BRM|^Margraviato de Brandemburgo$|800|1355
+ARK|^Reino de Mrauk-U \(Arracão\)$|1460|1784
+DAH|^Reino do Daomé$|1600|1874
+BRU|^Brunei$|1368|1874
+KOK|^Canato de Kokand$|1709|1874
+KON|^Reino do Congo$|1492|1857
+GEN|^República de Gênova$|1339|1527
+LXG|^Reino de Lan Xang$|1481|1707
+AHOM|^Reino Ahom \(Assam\)$|1228|1826
+ACE|^Sultanato de Aceh$|1496|1837
+FUNJ|^Sultanato Funje$|1503|1821
