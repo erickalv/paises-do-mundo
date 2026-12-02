@@ -302,3 +302,15 @@ TLM|^Reino Zayyanida de Tlemcen e cidades costeiras$|1235|1515
 LNA|^Reino de Lan Na$|1292|1557
 DAL|^Reino de Dali$|937|1252
 PRV|^Condado da Provença$|928|1480
+KSH|^Reino da Caxemira$|840|1338
+SHM|^Sultanato da Caxemira$|1339|1585
+ORI|^Reino de Orissa \(dinastia Ganga oriental\)$|840|1433
+GAJ|^Reino de Orissa \(Gajapati\)$|1434|1567
+GOL|^Sultanato de Golconda$|1518|1686
+LAD|^Reino de Ladakh \(dinastia Namgyal\)$|1460|1834
+HOL|^Condado de Holstein \(Schauenburg\)$|1111|1459
+KNB|^Império de Kanem-Bornu$|840|1874
+GUR|^Principado da Gúria$|1463|1809
+MV|^Maldivas \(reino budista\)$|1100|1152
+MJP|^Java \(Império Majapahit\)$|1293|1474
+PAR|^Malwa \(dinastia Paramara\)$|948|1304
