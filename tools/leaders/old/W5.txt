@@ -39,7 +39,8 @@ LOR|940|942|NONE|-
 LOR|942|944|Otão|Duque
 LOR|944|953|Conrado|Duque
 LOR|953|959|Bruno|Duque
-LOR|959|1431|NONE|-
+LOR|959|978|Frederico I|Duque
+LOR|978|1431|NONE|-
 # Ducado da Aquitânia (en.wikipedia Duke of Aquitaine; 866-962: títulos disputados entre Auvergne, Toulouse, Poitou e Hugo, o Grande -> vazio)
 AQU|843|852|NONE|-
 AQU|852|866|Ranulfo I|Duque

@@ -329,3 +329,8 @@ AST|^Reino das Astúrias$|800|909
 ROUS|^Condado de Rossilhão$|843|1171
 MANI|^Reino de Manipur$|840|1818
 WALP|^Principado de Waldeck$|1712|1866
+WAD|^Sultanato de Wadai$|1635|1874
+DAR|^Sultanato de Darfur$|1600|1874
+BUG|^Reino de Buganda$|1530|1874
+LEON|^Reino de Leão e Condado de Castela$|910|1034
+LEON|^Reino de Leão e Castela \(Fernando I\)$|1037|1064

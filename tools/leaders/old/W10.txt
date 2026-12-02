@@ -1,0 +1,23 @@
+# Onda 10 (2/dez/2026), en.wikipedia; datas aproximadas, disputas, governos conjuntos e listas incompletas ficam vazios (NONE).
+WAD|1635|1637|Abd al-Karim|Sultão
+WAD|1637|1875|NONE|-
+DAR|1600|1838|NONE|-
+DAR|1838|1873|Muhammad al-Husayn|Sultão
+DAR|1873|1874|Ibrahim|Sultão
+DAR|1874|1875|NONE|-
+BUG|1530|1814|NONE|-
+BUG|1814|1832|Kamaanya|Kabaka (rei)
+BUG|1832|1856|Suuna II|Kabaka (rei)
+BUG|1856|1884|Muteesa I|Kabaka (rei)
+BUG|1884|1888|Mwanga II|Kabaka (rei)
+LEON|910|914|Garcia I|Rei
+LEON|914|924|Ordonho II|Rei
+LEON|924|925|Fruela II|Rei
+LEON|925|932|Afonso IV|Rei
+LEON|932|951|NONE|-
+LEON|951|956|Ordonho III|Rei
+LEON|956|966|Sancho I|Rei
+LEON|966|982|Ramiro III|Rei
+LEON|982|1037|NONE|-
+LEON|1037|1065|Fernando I|Rei
+LEON|1065|1157|NONE|-
