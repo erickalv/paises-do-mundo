@@ -506,11 +506,11 @@ export const EVENTS = {
     { y: 800, y1: 1879, r: { "French Congo": null, "Gabon": "Gabão (França)" }, f: { "Gabon": "x:fr" }, o: { "Gabon": "França" } }, // protetorado do Congo em 10/set/1880
     { y: 1880, m: ["Congo Francês", "x:fr", ["French Congo", "Gabon", "Gabon FR"]] },
     // revisão 1867–1870
-    { y: 1867, y1: 1870, r: { "Germany": "Confederação da Alemanha do Norte" }, f: { "Germany": "blank" }, o: { "Germany": null } }, // 1/jul/1867 a 31/dez/1870
+    { y: 1867, y1: 1870, r: { "Germany": "Confederação da Alemanha do Norte" }, f: { "Germany": "h:de_emp" }, o: { "Germany": null } }, // 1/jul/1867 a 31/dez/1870
     { y: 1867, y1: 1870, r: { "Kingdom of Bavaria": "Reino da Baviera", "Kingdom of Württemberg": "Reino de Württemberg", "Grand Duchy of Baden": "Grão-Ducado de Baden", "Grand Duchy of Hesse": "Grão-Ducado de Hesse" },
       f: { "Kingdom of Bavaria": "blank", "Kingdom of Württemberg": "blank", "Grand Duchy of Baden": "blank", "Grand Duchy of Hesse": "blank" },
       o: { "Kingdom of Bavaria": null, "Kingdom of Württemberg": null, "Grand Duchy of Baden": null, "Grand Duchy of Hesse": null } }, // Tratados de Novembro de 1870, em vigor em 1/jan/1871; o Alto Hesse já era da Confederação
-    { y: 1867, y1: 1870, m: ["Confederação da Alemanha do Norte", "blank", ["Germany", ...NORTH1866]] },
+    { y: 1867, y1: 1870, m: ["Confederação da Alemanha do Norte", "h:de_emp", ["Germany", ...NORTH1866]] }, // tricolor preto-branco-vermelho da constituição de 1867 (en.wikipedia Flag of Germany)
     { y: 1871, m: ["Império Alemão", "h:de_emp", ["Germany", ...NORTH1866, "Kingdom of Bavaria", "Kingdom of Württemberg", "Grand Duchy of Baden", "Grand Duchy of Hesse", "Alsace-Lorraine"]] }, // Tratado de Frankfurt, 10/mai/1871
     { y: 1648, y1: 1869, m: ["França", "x:fr", ["France", "Alsace-Lorraine"]] }, // Vestfália (1648)
     { y: 1870, y1: 1870, r: { "Alsace-Lorraine": "Alsácia-Lorena (Guerra Franco-Prussiana)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } },
