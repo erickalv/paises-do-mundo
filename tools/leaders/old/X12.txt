@@ -1,95 +1,300 @@
-OT|1389-06-16|1402-07-20|Bajazeto I|Sultão
-SE|1364-02-15|1389-02-24|Alberto de Mecklemburgo|Rei
-SE|1389-02-24|1396-07-23|Margarida I|Rainha regente
-DK|1387-08-03|1396-07-23|Margarida I|Rainha regente
-ARA|1387-01-05|1396-05-19|João I|Rei
-EN|1377-06-22|1399-09-30|Ricardo II|Rei
-MING|1368-01-23|1398-06-24|Hongwu|Imperador
-SC|1371-02-22|1390-04-19|Roberto II|Rei
-SAV|1383-03-01|1391-11-01|Amadeu VII|Conde
-MOD|1388-10-26|1393-07-30|Alberto V d'Este|Marquês
-MAM|1390-02-01|1399-06-20|Barquq|Sultão
-HAF|1370|1394|Abu al-Abbas Ahmad II|Sultão
-AYU|1388|1395|Ramesuan|Rei
-BYZ|1379-07-01|1391-02-16|João V Paleólogo|Imperador
-TEU|1391-03-12|1393-07-25|Konrad von Wallenrode|Grão-mestre
-MIL|1385-05-06|1395-05-11|Gian Galeazzo Visconti|Senhor
-BRE|1365-04-12|1399-11-01|João IV|Duque
-CYP|1382|1398-09-09|Jaime I|Rei
-JPS|1368-12-30|1395-01-01|Ashikaga Yoshimitsu|Xogum
-BOS|1377-10-26|1391-03-10|Tvrtko I|Rei
-BOS|1391-03-10|1395-09-08|Dabiša|Rei
-BOS|1395-09-08|1398|Jelena Gruba|Rainha
-WA|1386-09-23|1395-05|Mircea I, o Velho|Príncipe (voivoda)
-WA|1395-05|1397-01|Vlad I, o Usurpador|Príncipe (voivoda)
-WA|1397-01|1418-01-31|Mircea I, o Velho|Príncipe (voivoda)
-MD|1375|1391-12|Petru I Mușat|Príncipe (voivoda)
-MD|1391-12|1394-03|Romano I|Príncipe (voivoda)
-MD|1394-03|1399-11-28|Ștefan I|Príncipe (voivoda)
-MD|1399-11-28|1400-06-29|Iuga|Príncipe (voivoda)
-BAH|1378-05-21|1397-04-20|Muhammad Shah II|Sultão bahmani
-BAH|1397-11-24|1422-10-01|Taj ud-Din Firuz Shah|Sultão bahmani
-BOS|1398|1404|Estêvão Ostoja|Rei
-MD|1400-06-29|1432-01-01|Alexandre I, o Bom|Príncipe (voivoda)
-ACH|1396|1402|Pedro de San Superano|Príncipe
-ACH|1402|1404|Maria II Zaccaria|Princesa regente
-OT|1362|1389-06-15|Murade I|Sultão
-MAM|1382-11-26|1389-06-01|Barquq|Sultão
-DK|1376-05-03|1387-08-03|Olavo II|Rei
-PL|1370-11-17|1382-09-10|Luís I|Rei
-PL|1384-10-16|1386-03-04|Edviges|Rainha
-HU|1342-07-16|1382-09-10|Luís I|Rei
-HU|1382-09-17|1385-12-31|Maria|Rainha
-HU|1385-12-31|1386-02-24|Carlos II|Rei
-HU|1386-02-24|1387-03-31|Maria|Rainha
-PT|1367-01-18|1383-10-22|Fernando I|Rei
-CAS|1379-05-29|1390-10-09|João I|Rei
-ARA|1336-01-24|1387-01-05|Pedro IV|Rei
-NAV|1349-10-06|1387-01-01|Carlos II|Rei
-NAP|1381-08|1386-02-24|Carlos III|Rei
-VEN|1368-01-20|1382-06-05|Andrea Contarini|Doge
-MIL|1378-08-04|1385-05-06|Bernabò e Gian Galeazzo Visconti|Senhores
-SAV|1343-06-01|1383-03-01|Amadeu VI|Conde
-CYP|1369-01-17|1382-10-13|Pedro II|Rei
-TEU|1352-01-06|1382-06-24|Winrich von Kniprode|Grão-mestre
-TEU|1382-09-29|1390-08-20|Konrad Zöllner von Rotenstein|Grão-mestre
-MOD|1361-11-01|1388-03-26|Niccolò II d'Este|Marquês
-WA|1383|1386-09-23|Dan I|Príncipe (voivoda)
-AYU|1370|1388|Borommarachathirat I|Rei
-FR|1364-04-08|1380-09-16|Carlos V|Rei
-EN|1327-01-25|1377-06-21|Eduardo III|Rei
-SC|1329-06-07|1371-02-22|Davi II|Rei
-CAS|1369-03-23|1379-05-29|Henrique II|Rei
-DK|1340|1375-10-24|Valdemar IV|Rei
-BYZ|1341|1376-08-12|João V Paleólogo|Imperador
-BYZ|1376-08-12|1379-07-01|Andrônico IV Paleólogo|Imperador
-MIL|1354|1378-08-04|Bernabò e Galeazzo II Visconti|Senhores
-NAP|1343-01-20|1381-08|Joana I|Rainha
-BOH|1346-08-26|1378-11-29|Carlos IV|Rei
-EPI|1366|1384|Tomás Preljubović|Déspota
-EPI|1384|1385|Maria Angelina|Despina
-EPI|1385|1411|Esaú de' Buondelmonti|Déspota
-EPI|1411|1429|Carlo I Tocco|Déspota
-NOR|1355|1380-05-11|Haakon VI|Rei
-FR|1350-08-22|1364-04-08|João II|Rei
-CAS|1350-03-26|1369-03-23|Pedro I|Rei
-SE|1319|1364-02-15|Magno Eriksson|Rei
-PL|1333-03-02|1370-11-05|Casimiro III|Rei
-OT|1323|1362|Orhan|Bei
-PT|1357-05-28|1367-01-18|Pedro I|Rei
-VEN|1356|1361-07-12|Giovanni Delfino|Doge
-VEN|1361-07-16|1365-07-18|Lorenzo Celsi|Doge
-VEN|1365-07-21|1368-01-13|Marco Corner|Doge
-CYP|1359-11-24|1369-01-17|Pedro I|Rei
-JPS|1358|1367-12-28|Ashikaga Yoshiakira|Xogum
-BAH|1358-02-11|1375-04-21|Mohammed Shah I|Sultão bahmani
-MAM|1363|1377|Al-Ashraf Sha'ban|Sultão
-PT|1325-01-07|1357-05-28|Afonso IV|Rei
-NOR|1319|1355|Magno Eriksson|Rei
-VEN|1343-01-04|1354-09-07|Andrea Dandolo|Doge
-VEN|1354-09-11|1355-04-17|Marino Faliero|Doge
-VEN|1355-04-21|1356-08-08|Giovanni Gradenigo|Doge
-MIL|1349|1354-10-05|Giovanni Visconti|Senhor (arcebispo)
-JPS|1338|1358-06-07|Ashikaga Takauji|Xogum
-SRBE|1331-09-08|1355-12-20|Estêvão Dušan|Imperador
-SRBE|1355-12-20|1371-12-04|Estêvão Uroš V|Imperador
+# Onda 5 (2/dez/2026), listas da en.wikipedia; datas aproximadas, disputas e governos conjuntos ficam vazios (NONE).
+# Margraviato de Baden (en.wikipedia Margraviate of Baden; partilhado desde 1190)
+BA|1112|1130|Hermano II|Margrave
+BA|1130|1160|Hermano III|Margrave
+BA|1160|1190|Hermano IV|Margrave
+BA|1190|1453|NONE|-
+# Principado de Riazã (en.wikipedia Principality of Ryazan, lista de governantes)
+RYA|1129|1143|Sviatoslav|Príncipe
+RYA|1143|1145|Rostislav|Príncipe
+RYA|1145|1178|Gleb I|Príncipe
+RYA|1178|1180|NONE|-
+RYA|1180|1207|Romano I|Príncipe
+RYA|1207|1212|NONE|-
+RYA|1212|1217|Romano II|Príncipe
+RYA|1217|1218|Gleb II|Príncipe
+RYA|1218|1235|Ingvar I|Príncipe
+RYA|1235|1237|Iúri|Príncipe
+RYA|1237|1252|NONE|-
+RYA|1252|1258|Olegue, o Ruivo|Príncipe
+RYA|1258|1270|Romano III|Príncipe
+RYA|1270|1294|Fiódor I|Príncipe
+RYA|1294|1299|Iaroslau III|Príncipe
+RYA|1299|1301|Constantino|Príncipe
+RYA|1301|1308|Vassili I|Príncipe
+RYA|1308|1327|Ivã I|Príncipe
+RYA|1327|1342|Ivã II Korotopol|Príncipe
+RYA|1342|1344|Iaroslau IV|Príncipe
+RYA|1344|1350|Vassili II|Príncipe
+RYA|1350|1402|Olegue II|Príncipe
+RYA|1402|1427|Fiódor II|Príncipe
+RYA|1427|1456|Ivã III|Príncipe
+RYA|1456|1483|Vassili III|Príncipe
+RYA|1483|1500|Ivã IV|Príncipe
+RYA|1500|1521|Ivã V|Grão-príncipe
+# Ducado da Lorena (en.wikipedia Duke of Lorraine; 1044-1431 a tabela da Alta Lorena não veio -> vazio)
+LOR|925|939|NONE|-
+LOR|939|940|Henrique I|Duque
+LOR|940|942|NONE|-
+LOR|942|944|Otão|Duque
+LOR|944|953|Conrado|Duque
+LOR|953|959|Bruno|Duque
+LOR|959|1431|NONE|-
+# Ducado da Aquitânia (en.wikipedia Duke of Aquitaine; 866-962: títulos disputados entre Auvergne, Toulouse, Poitou e Hugo, o Grande -> vazio)
+AQU|843|852|NONE|-
+AQU|852|866|Ranulfo I|Duque
+AQU|866|962|NONE|-
+AQU|962|963|Guilherme III|Duque
+AQU|963|995|Guilherme IV|Duque
+AQU|995|1030|Guilherme V|Duque
+AQU|1030|1038|Guilherme VI|Duque
+AQU|1038|1039|Odo|Duque
+AQU|1039|1058|Guilherme VII|Duque
+AQU|1058|1086|Guilherme VIII|Duque
+AQU|1086|1127|Guilherme IX|Duque
+AQU|1127|1137|Guilherme X|Duque
+# Condado de Oldemburgo (en.wikipedia List of rulers of Oldenburg; governos conjuntos -> vazio)
+OLD|1108|1143|Elimar II|Conde
+OLD|1143|1168|Cristiano I|Conde
+OLD|1168|1209|Maurício I|Conde
+OLD|1209|1272|NONE|-
+OLD|1272|1278|Cristiano III|Conde
+OLD|1278|1302|João II|Conde
+OLD|1302|1323|NONE|-
+OLD|1323|1331|João III|Conde
+OLD|1331|1423|NONE|-
+OLD|1423|1440|Teodorico, o Afortunado|Conde
+OLD|1440|1448|Cristiano VII|Conde
+# Condado de Barcelona (en.wikipedia Count of Barcelona; governos conjuntos -> vazio)
+BCN|843|844|Bernardo I|Conde
+BCN|844|848|Sunifredo|Conde
+BCN|848|850|Guilherme|Conde
+BCN|850|852|Alerano|Conde
+BCN|852|858|Odalrico|Conde
+BCN|858|864|Unifredo|Conde
+BCN|864|865|NONE|-
+BCN|865|878|Bernardo II|Conde
+BCN|878|897|Guifré, o Cabeludo|Conde
+BCN|897|911|Borrell I|Conde
+BCN|911|947|Sunyer|Conde
+BCN|947|966|NONE|-
+BCN|966|988|Borrell II|Conde
+BCN|988|992|NONE|-
+BCN|992|1017|Raimundo Borrell|Conde
+BCN|1017|1035|Berengário Raimundo I|Conde
+BCN|1035|1076|Raimundo Berengário I|Conde
+BCN|1076|1097|NONE|-
+BCN|1097|1131|Raimundo Berengário III|Conde
+BCN|1131|1137|Raimundo Berengário IV|Conde
+# Principado-Arcebispado de Salzburgo (en.wikipedia Prince-Archbishopric of Salzburg; lista só desde 1315)
+SAL|843|1315|NONE|-
+SAL|1315|1338|Frederico III de Leibnitz|Príncipe-arcebispo
+SAL|1338|1343|Henrique de Pirnbrunn|Príncipe-arcebispo
+SAL|1343|1365|Ordulfo de Wiesseneck|Príncipe-arcebispo
+SAL|1365|1396|Pilgrim II de Puchheim|Príncipe-arcebispo
+SAL|1396|1403|Gregório Schenk de Osterwitz|Príncipe-arcebispo
+SAL|1403|1427|Eberardo III de Neuhaus|Príncipe-arcebispo
+SAL|1427|1429|Eberardo IV de Starhemberg|Príncipe-arcebispo
+SAL|1429|1441|João II de Reichensperg|Príncipe-arcebispo
+SAL|1441|1452|Frederico IV Truchsess de Emmerberg|Príncipe-arcebispo
+SAL|1452|1461|Sigismundo I de Volkersdorf|Príncipe-arcebispo
+SAL|1461|1466|Burcardo de Weissbriach|Príncipe-arcebispo
+SAL|1466|1482|Bernardo II de Rohr|Príncipe-arcebispo
+SAL|1482|1489|João III Peckenschlager|Príncipe-arcebispo
+SAL|1489|1494|Frederico V de Schallenburg|Príncipe-arcebispo
+SAL|1494|1495|Sigismundo II de Hollenegg|Príncipe-arcebispo
+SAL|1495|1519|Leonardo de Keutschach|Príncipe-arcebispo
+SAL|1519|1540|Mateus Lang de Wellenburg|Príncipe-arcebispo
+SAL|1540|1554|Ernesto da Baviera|Príncipe-arcebispo
+SAL|1554|1560|Miguel de Kuenburg|Príncipe-arcebispo
+SAL|1560|1586|João Jacó Khuen de Belasy|Príncipe-arcebispo
+SAL|1586|1587|Jorge de Kuenburg|Príncipe-arcebispo
+SAL|1587|1612|Wolf Dietrich von Raitenau|Príncipe-arcebispo
+SAL|1612|1619|Marcos Sittich de Hohenems|Príncipe-arcebispo
+SAL|1619|1654|Paris de Lodron|Príncipe-arcebispo
+SAL|1654|1668|Guidobaldo de Thun|Príncipe-arcebispo
+SAL|1668|1687|Maximiliano Gandolfo de Kuenburg|Príncipe-arcebispo
+SAL|1687|1709|João Ernesto de Thun|Príncipe-arcebispo
+SAL|1709|1727|Francisco Antônio de Harrach|Príncipe-arcebispo
+SAL|1727|1744|Leopoldo Antônio de Firmian|Príncipe-arcebispo
+SAL|1744|1747|Jacó Ernesto de Liechtenstein-Kastelkorn|Príncipe-arcebispo
+SAL|1747|1753|André Jacó de Dietrichstein|Príncipe-arcebispo
+SAL|1753|1772|Sigismundo III de Schrattenbach|Príncipe-arcebispo
+SAL|1772|1803|NONE|-
+# Margraviato de Meissen (en.wikipedia List of margraves of Meissen; disputas e governos conjuntos -> vazio)
+MEI|1089|1103|Henrique I|Margrave
+MEI|1103|1104|NONE|-
+MEI|1104|1123|Henrique II|Margrave
+MEI|1123|1124|Wiprecht|Margrave
+MEI|1124|1130|Hermano II|Margrave
+MEI|1130|1156|Conrado, o Grande|Margrave
+MEI|1156|1190|Otão, o Rico|Margrave
+MEI|1190|1195|Alberto I|Margrave
+MEI|1195|1198|NONE|-
+MEI|1198|1221|Teodorico I|Margrave
+MEI|1221|1288|Henrique III, o Ilustre|Margrave
+MEI|1288|1323|NONE|-
+MEI|1323|1349|Frederico II, o Sério|Margrave
+MEI|1349|1423|NONE|-
+# Condado de Gorízia (en.wikipedia County of Gorizia; governos conjuntos -> vazio)
+GRZ|1117|1122|NONE|-
+GRZ|1122|1142|Meinardo I|Conde
+GRZ|1142|1231|NONE|-
+GRZ|1231|1258|Meinardo III|Conde
+GRZ|1258|1271|NONE|-
+GRZ|1271|1304|Alberto I|Conde
+GRZ|1304|1327|NONE|-
+GRZ|1327|1338|Henrique IV|Conde
+GRZ|1338|1500|NONE|-
+# Reino do Camboja (en.wikipedia List of monarchs of Cambodia; antes de 877, 1001-1006 e 1327-1566 (crônicas pós-Angkor) -> vazio)
+KH|840|877|NONE|-
+KH|877|889|Indravarman I|Rei
+KH|889|910|Yasovarman I|Rei
+KH|910|923|Harshavarman I|Rei
+KH|923|928|Ishanavarman II|Rei
+KH|928|941|Jayavarman IV|Rei
+KH|941|944|Harshavarman II|Rei
+KH|944|968|Rajendravarman II|Rei
+KH|968|1001|Jayavarman V|Rei
+KH|1001|1006|NONE|-
+KH|1006|1050|Suryavarman I|Rei
+KH|1050|1066|Udayadityavarman II|Rei
+KH|1066|1080|Harshavarman III|Rei
+KH|1080|1113|NONE|-
+KH|1113|1150|Suryavarman II|Rei
+KH|1150|1156|Dharanindravarman II|Rei
+KH|1156|1165|Yasovarman II|Rei
+KH|1165|1177|Tribhuvanadityavarman|Rei
+KH|1177|1181|NONE|-
+KH|1181|1218|Jayavarman VII|Rei
+KH|1218|1243|Indravarman II|Rei
+KH|1243|1295|Jayavarman VIII|Rei
+KH|1295|1308|Indravarman III|Rei
+KH|1308|1327|Indrajayavarman|Rei
+KH|1327|1566|NONE|-
+KH|1566|1576|Paramindaraja|Rei
+KH|1576|1584|Sattha I|Rei
+KH|1584|1594|Jayajettha I|Rei
+KH|1594|1596|Rama I|Rei
+KH|1596|1597|Rama II|Rei
+KH|1597|1599|Paramaraja II|Rei
+KH|1599|1600|Paramaraja III|Rei
+KH|1600|1603|Kaev Hua I|Rei
+KH|1603|1618|Paramaraja IV|Rei
+KH|1618|1628|Jayajettha II|Rei
+KH|1628|1631|Dhammaraja II|Rei
+KH|1631|1640|Ang Tong Reachea|Rei
+KH|1640|1642|Padumaraja|Rei
+KH|1642|1658|Ramadhipati I|Rei
+KH|1658|1672|Paramaraja V|Rei
+KH|1672|1673|Jayajettha III|Rei
+KH|1673|1674|Kaev Hua II|Rei
+KH|1674|1695|NONE|-
+KH|1695|1696|Udaya I|Rei
+KH|1696|1699|Jayajettha IV|Rei
+KH|1699|1700|Parama Ramadhipati|Rei
+KH|1700|1702|Jayajettha IV|Rei
+KH|1702|1703|Dhammaraja III|Rei
+KH|1703|1706|Jayajettha IV|Rei
+KH|1706|1709|Dhammaraja III|Rei
+KH|1709|1710|NONE|-
+KH|1710|1722|Parama Ramadhipati|Rei
+KH|1722|1736|Sattha II|Rei
+KH|1736|1747|Dhammaraja III|Rei
+KH|1747|1749|NONE|-
+KH|1749|1755|Jayajettha V|Rei
+KH|1755|1758|Ramadhipati III|Rei
+KH|1758|1775|Udayaraja II|Rei
+KH|1775|1779|Ramaraja|Rei
+KH|1779|1782|Narayanaraja III|Rei
+KH|1782|1794|NONE|-
+KH|1794|1796|Narayanaraja III|Rei
+KH|1796|1806|NONE|-
+KH|1806|1834|Udayaraja III|Rei
+# Condado da Borgonha (en.wikipedia List of counts of Burgundy; governos conjuntos com consortes -> vazio)
+BGC|982|1026|Otão Guilherme|Conde
+BGC|1026|1057|Reinaldo I|Conde
+BGC|1057|1087|Guilherme I|Conde
+BGC|1087|1097|Reinaldo II|Conde
+BGC|1097|1127|NONE|-
+BGC|1127|1148|Reinaldo III|Conde
+BGC|1148|1156|Beatriz I|Condessa
+BGC|1156|1190|NONE|-
+BGC|1190|1200|Otão I|Conde
+BGC|1200|1205|Joana I|Condessa
+BGC|1205|1208|Beatriz II|Condessa
+BGC|1208|1231|NONE|-
+BGC|1231|1248|Otão III|Conde
+BGC|1248|1279|NONE|-
+BGC|1279|1303|Otão IV|Conde
+BGC|1303|1307|Joana II|Condessa
+BGC|1307|1347|NONE|-
+BGC|1347|1361|Filipe de Rouvres|Conde
+BGC|1361|1382|Margarida I|Condessa
+BGC|1382|1384|Luís de Male|Conde
+# Príncipe-Bispado de Trento (en.wikipedia Prince-Bishopric of Trent, tabela de bispos)
+TRT|1027|1055|Ulrico II|Príncipe-bispo
+TRT|1055|1065|Azzo|Príncipe-bispo
+TRT|1065|1068|NONE|-
+TRT|1068|1082|Henrique I|Príncipe-bispo
+TRT|1082|1084|Bernardo II|Príncipe-bispo
+TRT|1084|1106|Adalberto|Príncipe-bispo
+TRT|1106|1120|Gebardo|Príncipe-bispo
+TRT|1120|1124|Alberto I|Príncipe-bispo
+TRT|1124|1149|Altmann|Príncipe-bispo
+TRT|1149|1154|Arnoldo II|Príncipe-bispo
+TRT|1154|1156|Eberardo|Príncipe-bispo
+TRT|1156|1177|Alberto II|Príncipe-bispo
+TRT|1177|1183|Salomão|Príncipe-bispo
+TRT|1183|1184|NONE|-
+TRT|1184|1188|Alberto III de Madruzzo|Príncipe-bispo
+TRT|1188|1205|Conrado II de Beseno|Príncipe-bispo
+TRT|1205|1207|NONE|-
+TRT|1207|1218|Frederico Wanga|Príncipe-bispo
+TRT|1218|1219|NONE|-
+TRT|1219|1223|Alberto IV de Ravenstein|Príncipe-bispo
+TRT|1223|1232|Gerardo I Oscasali|Príncipe-bispo
+TRT|1232|1247|Aldrighetto de Castelcampo|Príncipe-bispo
+TRT|1247|1250|NONE|-
+TRT|1250|1273|Egno de Eppan|Príncipe-bispo
+TRT|1273|1289|Henrique II|Príncipe-bispo
+TRT|1289|1303|Filipe Bonacolsi|Príncipe-bispo
+TRT|1303|1307|Bartolomeu Querini|Príncipe-bispo
+TRT|1307|1310|NONE|-
+TRT|1310|1336|Henrique III de Metz|Príncipe-bispo
+TRT|1336|1338|NONE|-
+TRT|1338|1347|Nicolau Abrein|Príncipe-bispo
+TRT|1347|1348|Gerardo II de Magnoco|Príncipe-bispo
+TRT|1348|1349|João III de Pistoia|Príncipe-bispo
+TRT|1349|1362|Meinardo de Neuhaus|Príncipe-bispo
+TRT|1362|1363|NONE|-
+TRT|1363|1390|Alberto V de Ortenburg|Príncipe-bispo
+TRT|1390|1419|Jorge I de Liechtenstein|Príncipe-bispo
+TRT|1419|1424|NONE|-
+TRT|1424|1444|Alexandre da Masóvia|Príncipe-bispo
+TRT|1444|1446|NONE|-
+TRT|1446|1465|Jorge Hack|Príncipe-bispo
+TRT|1465|1486|João Hinderbach|Príncipe-bispo
+TRT|1486|1493|Ulrico de Frundsberg|Príncipe-bispo
+TRT|1493|1505|Ulrico de Liechtenstein|Príncipe-bispo
+TRT|1505|1514|Jorge de Neideck|Príncipe-bispo
+TRT|1514|1539|Bernardo Clesio|Príncipe-bispo
+TRT|1539|1567|Cristóvão Madruzzo|Príncipe-bispo
+TRT|1567|1600|Ludovico Madruzzo|Príncipe-bispo
+TRT|1600|1629|Carlos Gaudêncio Madruzzo|Príncipe-bispo
+TRT|1629|1658|Carlos Emanuel Madruzzo|Príncipe-bispo
+TRT|1658|1659|NONE|-
+TRT|1659|1665|Sigismundo Francisco da Áustria|Príncipe-bispo
+TRT|1665|1667|Ernesto Adalberto de Harrach|Príncipe-bispo
+TRT|1667|1668|NONE|-
+TRT|1668|1677|Sigismundo Afonso de Thun|Príncipe-bispo
+TRT|1677|1689|Francisco Alberti di Poja|Príncipe-bispo
+TRT|1689|1695|José Vitório Alberti di Enno|Príncipe-bispo
+TRT|1695|1696|NONE|-
+TRT|1696|1725|João Miguel de Spaur|Príncipe-bispo
+TRT|1725|1730|Antônio Domingos de Wolkenstein|Príncipe-bispo
+TRT|1730|1748|Domingos Antônio de Thun|Príncipe-bispo
+TRT|1748|1763|NONE|-
+TRT|1763|1776|Cristóvão Sizzo de Noris|Príncipe-bispo
+TRT|1776|1800|Pedro Vigílio de Thun|Príncipe-bispo
+TRT|1800|1803|NONE|-

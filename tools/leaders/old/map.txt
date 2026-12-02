@@ -286,3 +286,12 @@ KZK|^Canato Cazaque$|1465|1847
 ADL|^Sultanato de Adal$|1415|1577
 QKH|^Canato Kara-Khitai$|1124|1218
 ALM|^Império Almorávida$|1040|1147
+KH|^Reino do Camboja$|840|1833
+BCN|^Condado de Barcelona$|843|1136
+TRT|^Príncipe-Bispado de Trento$|1027|1802
+SAL|^Principado-Arcebispado de Salzburgo$|1213|1802
+MEI|^Margraviato de Meissen \(Wettin\)$|1089|1422
+GRZ|^Condado de Gorízia$|1117|1499
+AQU|^Ducado da Aquitânia$|843|1136
+RYA|^Principado de Riazã$|1129|1520
+BGC|^Condado da Borgonha$|982|1383
