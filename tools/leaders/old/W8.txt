@@ -1,0 +1,82 @@
+# Onda 8 (2/dez/2026), en.wikipedia; datas aproximadas, disputas, governos conjuntos e listas incompletas ficam vazios (NONE).
+NAV|1150|1194|Sancho VI, o Sábio|Rei
+NAV|1194|1234|Sancho VII, o Forte|Rei
+NAV|1234|1253|Teobaldo I|Rei
+NAV|1253|1270|Teobaldo II|Rei
+NAV|1270|1274|Henrique I|Rei
+SIC|1130|1154|Rogério II|Rei
+SIC|1154|1166|Guilherme I, o Mau|Rei
+SIC|1166|1189|Guilherme II, o Bom|Rei
+SIC|1189|1194|NONE|-
+SIC|1337|1342|Pedro II|Rei
+SIC|1342|1355|Luís|Rei
+SIC|1355|1377|Frederico IV, o Simples|Rei
+SIC|1377|1409|NONE|-
+BULG|836|852|Presiano I|Cã
+BULG|852|864|Bóris I|Cã
+BULG|864|889|Bóris I|Príncipe
+BULG|889|893|Vladimir Rasate|Príncipe
+BULG|1187|1197|NONE|-
+BULG|1197|1207|Kaloyan|Czar
+BULG|1207|1218|Boril|Czar
+BULG|1218|1241|Ivã Asen II|Czar
+BULG|1241|1246|Kaliman Asen I|Czar
+BULG|1246|1256|Miguel Asen I|Czar
+BULG|1256|1257|NONE|-
+VIJ|1336|1356|Harihara I|Rei
+VIJ|1356|1377|Bukka Raya I|Rei
+VIJ|1377|1404|Harihara II|Rei
+VIJ|1404|1405|Virupaksha Raya|Rei
+VIJ|1405|1406|Bukka Raya II|Rei
+VIJ|1406|1422|Deva Raya I|Rei
+VIJ|1422|1424|Vira Vijaya Bukka Raya|Rei
+VIJ|1424|1446|Deva Raya II|Rei
+HE|1264|1308|Henrique I, o Menino|Landgrave
+HE|1308|1413|NONE|-
+SONGS|1127|1162|Gaozong|Imperador
+SONGS|1162|1189|Xiaozong|Imperador
+SONGS|1189|1194|Guangzong|Imperador
+SONGS|1194|1224|Ningzong|Imperador
+SONGS|1224|1264|Lizong|Imperador
+SONGS|1264|1274|Duzong|Imperador
+SONGS|1274|1275|NONE|-
+SONGS|1275|1276|Gong|Imperador
+CORD|796|822|Al-Hakam I|Emir
+CORD|822|852|Abderramão II|Emir
+CORD|852|886|Maomé I|Emir
+CORD|886|888|Almondir|Emir
+CORD|888|912|Abdalá|Emir
+CORD|912|929|Abderramão III|Emir
+SAMN|875|892|NONE|-
+SAMN|892|907|Ismail Samani|Emir
+SAMN|907|914|Ahmad Samani|Emir
+SAMN|914|943|Nasr II|Emir
+SAMN|943|999|NONE|-
+CRET|840|940|NONE|-
+CRET|940|943|Shu'ayb II ibn Ahmad|Emir
+CRET|943|949|Ali ibn Ahmad|Emir
+CRET|949|961|Abd al-Aziz ibn Shu'ayb|Emir
+MOSC|1263|1303|Daniel|Príncipe
+MOSC|1303|1325|Iúri|Príncipe
+MOSC|1325|1340|Ivã I Kalita|Grão-príncipe
+MOSC|1340|1353|Simeão|Grão-príncipe
+MOSC|1353|1359|Ivã II|Grão-príncipe
+MOSC|1359|1389|Dmitri Donskoi|Grão-príncipe
+KLT|1666|1695|Mir Ahmad I|Cã
+KLT|1695|1697|Mehrab Khan I|Cã
+KLT|1697|1714|Samandar Khan|Cã
+KLT|1714|1716|Ahmad II|Cã
+KLT|1716|1749|NONE|-
+KLT|1749|1794|Nasir Khan I|Cã
+KLT|1794|1817|Mahmud Khan I|Cã
+KLT|1817|1839|Mehrab Khan II|Cã
+KLT|1839|1841|NONE|-
+KLT|1841|1857|Nasir Khan II|Cã
+KLT|1857|1863|Khudadad Khan|Cã
+KLT|1863|1864|NONE|-
+KLT|1864|1893|Khudadad Khan|Cã
+ARAC|833|844|Galindo Garcés|Conde
+ARAC|844|867|Galindo Aznárez I|Conde
+ARAC|867|893|Aznar Galíndez II|Conde
+ARAC|893|922|Galindo Aznárez II|Conde
+ARAC|922|1035|NONE|-

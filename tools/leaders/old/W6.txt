@@ -1,0 +1,72 @@
+# Onda 6 (2/dez/2026), en.wikipedia; datas aproximadas, disputas, governos conjuntos e listas incompletas ficam vazios (NONE).
+# Principado de Tver (Principality of Tver, infobox)
+TVE|1247|1271|Iaroslau|Príncipe
+TVE|1271|1461|NONE|-
+TVE|1461|1485|Miguel Borisovich|Grão-príncipe
+# Condado do Tirol (County of Tyrol; 1258-1361 governos conjuntos)
+TIR|1140|1165|Alberto III|Conde
+TIR|1165|1180|Bertoldo I|Conde
+TIR|1180|1181|Bertoldo II|Conde
+TIR|1181|1202|Henrique I|Conde
+TIR|1202|1253|Alberto IV|Conde
+TIR|1253|1258|Meinardo I|Conde
+TIR|1258|1361|NONE|-
+TIR|1361|1363|Meinardo III|Conde
+# Condado Portucalense (County of Portugal; datas aproximadas e a regência de D. Teresa -> vazio)
+PTC|868|873|Vímara Peres|Conde
+PTC|873|924|Lucídio Vimaranes|Conde
+PTC|924|997|NONE|-
+PTC|997|1008|Mendo Gonçalves|Conde
+PTC|1008|1015|Alvito Nunes|Conde
+PTC|1015|1017|NONE|-
+PTC|1017|1028|Nuno Alvites|Conde
+PTC|1028|1050|Mendo Nunes|Conde
+PTC|1050|1071|Nuno Mendes|Conde
+PTC|1071|1096|NONE|-
+PTC|1096|1112|Henrique de Borgonha|Conde
+PTC|1112|1139|NONE|-
+# Reino Zayyanida de Tlemcen (Kingdom of Tlemcen, infobox)
+TLM|1235|1236|NONE|-
+TLM|1236|1283|Iaguemorácene|Sultão
+TLM|1283|1318|NONE|-
+TLM|1318|1337|Abu Taxufine I|Sultão
+TLM|1337|1359|NONE|-
+TLM|1359|1389|Abu Hamu Muça II|Sultão
+TLM|1389|1468|NONE|-
+TLM|1468|1504|Abu Abdalá IV|Sultão
+TLM|1504|1516|NONE|-
+# Reino de Lan Na (infobox)
+LNA|1292|1296|NONE|-
+LNA|1296|1311|Mangrai|Rei
+LNA|1311|1441|NONE|-
+LNA|1441|1487|Tilokarat|Rei
+LNA|1487|1558|NONE|-
+# Reino de Dali (infobox; datas divergentes -> vazio)
+DAL|937|944|Duan Siping|Rei
+DAL|944|1081|NONE|-
+DAL|1081|1094|Duan Zhengming|Rei
+DAL|1094|1096|NONE|-
+DAL|1096|1108|Duan Zhengchun|Rei
+DAL|1108|1172|NONE|-
+DAL|1172|1200|Duan Zhixing|Rei
+DAL|1200|1251|NONE|-
+DAL|1251|1253|Duan Xingzhi|Rei
+# Condado da Provença (List of rulers of Provence; até 1271 condes conjuntos e partilhas -> vazio)
+PRV|928|1051|NONE|-
+PRV|1051|1062|Godofredo I|Conde
+PRV|1062|1127|NONE|-
+PRV|1127|1131|Raimundo Berengário I|Conde
+PRV|1131|1167|NONE|-
+PRV|1167|1173|Afonso I|Conde
+PRV|1173|1271|NONE|-
+PRV|1271|1285|Carlos I de Anjou|Conde
+PRV|1285|1309|Carlos II de Anjou|Conde
+PRV|1309|1343|Roberto de Anjou|Conde
+PRV|1343|1348|Joana I|Condessa
+PRV|1348|1362|NONE|-
+PRV|1362|1382|Joana I|Condessa
+PRV|1382|1384|Luís I de Anjou|Conde
+PRV|1384|1417|Luís II de Anjou|Conde
+PRV|1417|1434|Luís III de Anjou|Conde
+PRV|1434|1480|Renato de Anjou|Conde
+PRV|1480|1481|Carlos III de Anjou|Conde

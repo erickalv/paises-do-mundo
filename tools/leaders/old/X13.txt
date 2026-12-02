@@ -1,72 +1,137 @@
-# Onda 6 (2/dez/2026), en.wikipedia; datas aproximadas, disputas, governos conjuntos e listas incompletas ficam vazios (NONE).
-# Principado de Tver (Principality of Tver, infobox)
-TVE|1247|1271|Iaroslau|Príncipe
-TVE|1271|1461|NONE|-
-TVE|1461|1485|Miguel Borisovich|Grão-príncipe
-# Condado do Tirol (County of Tyrol; 1258-1361 governos conjuntos)
-TIR|1140|1165|Alberto III|Conde
-TIR|1165|1180|Bertoldo I|Conde
-TIR|1180|1181|Bertoldo II|Conde
-TIR|1181|1202|Henrique I|Conde
-TIR|1202|1253|Alberto IV|Conde
-TIR|1253|1258|Meinardo I|Conde
-TIR|1258|1361|NONE|-
-TIR|1361|1363|Meinardo III|Conde
-# Condado Portucalense (County of Portugal; datas aproximadas e a regência de D. Teresa -> vazio)
-PTC|868|873|Vímara Peres|Conde
-PTC|873|924|Lucídio Vimaranes|Conde
-PTC|924|997|NONE|-
-PTC|997|1008|Mendo Gonçalves|Conde
-PTC|1008|1015|Alvito Nunes|Conde
-PTC|1015|1017|NONE|-
-PTC|1017|1028|Nuno Alvites|Conde
-PTC|1028|1050|Mendo Nunes|Conde
-PTC|1050|1071|Nuno Mendes|Conde
-PTC|1071|1096|NONE|-
-PTC|1096|1112|Henrique de Borgonha|Conde
-PTC|1112|1139|NONE|-
-# Reino Zayyanida de Tlemcen (Kingdom of Tlemcen, infobox)
-TLM|1235|1236|NONE|-
-TLM|1236|1283|Iaguemorácene|Sultão
-TLM|1283|1318|NONE|-
-TLM|1318|1337|Abu Taxufine I|Sultão
-TLM|1337|1359|NONE|-
-TLM|1359|1389|Abu Hamu Muça II|Sultão
-TLM|1389|1468|NONE|-
-TLM|1468|1504|Abu Abdalá IV|Sultão
-TLM|1504|1516|NONE|-
-# Reino de Lan Na (infobox)
-LNA|1292|1296|NONE|-
-LNA|1296|1311|Mangrai|Rei
-LNA|1311|1441|NONE|-
-LNA|1441|1487|Tilokarat|Rei
-LNA|1487|1558|NONE|-
-# Reino de Dali (infobox; datas divergentes -> vazio)
-DAL|937|944|Duan Siping|Rei
-DAL|944|1081|NONE|-
-DAL|1081|1094|Duan Zhengming|Rei
-DAL|1094|1096|NONE|-
-DAL|1096|1108|Duan Zhengchun|Rei
-DAL|1108|1172|NONE|-
-DAL|1172|1200|Duan Zhixing|Rei
-DAL|1200|1251|NONE|-
-DAL|1251|1253|Duan Xingzhi|Rei
-# Condado da Provença (List of rulers of Provence; até 1271 condes conjuntos e partilhas -> vazio)
-PRV|928|1051|NONE|-
-PRV|1051|1062|Godofredo I|Conde
-PRV|1062|1127|NONE|-
-PRV|1127|1131|Raimundo Berengário I|Conde
-PRV|1131|1167|NONE|-
-PRV|1167|1173|Afonso I|Conde
-PRV|1173|1271|NONE|-
-PRV|1271|1285|Carlos I de Anjou|Conde
-PRV|1285|1309|Carlos II de Anjou|Conde
-PRV|1309|1343|Roberto de Anjou|Conde
-PRV|1343|1348|Joana I|Condessa
-PRV|1348|1362|NONE|-
-PRV|1362|1382|Joana I|Condessa
-PRV|1382|1384|Luís I de Anjou|Conde
-PRV|1384|1417|Luís II de Anjou|Conde
-PRV|1417|1434|Luís III de Anjou|Conde
-PRV|1434|1480|Renato de Anjou|Conde
-PRV|1480|1481|Carlos III de Anjou|Conde
+SE|1396|1438|Érico da Pomerânia|Rei
+DK|1396|1439|Érico da Pomerânia|Rei
+HU|1387|1437|Sigismundo de Luxemburgo|Rei
+HU|1437|1439|Alberto de Habsburgo|Rei
+PL|1386|1434|Vladislau II Jagelão|Rei
+BYZ|1391|1425|Manuel II Paleólogo|Imperador
+MOR|1407|1428|Teodoro II Paleólogo|Déspota
+ACH|1404|1430|Centurione II Zaccaria|Príncipe
+OT|1413|1421|Maomé I|Sultão
+ET|1430|1433|Takla Maryam|Imperador
+ET|1433|1434|Amda Iyasus|Imperador
+ET|1434|1468|Zara Yaqob|Imperador
+MAM|1422|1438|Barsbay|Sultão
+HAF|1394|1434|Abu Faris Abd al-Aziz II|Sultão haféssida
+HAF|1434|1435|Muhammad III|Sultão haféssida
+MING|1425|1435-01-31|Xuande|Imperador
+PAPA|1417-11-11|1431-02-20|Martinho V|Papa
+PT|1385|1433|João I|Rei
+PT|1433|1438-09-09|Duarte|Rei
+SC|1406|1437|Jaime I|Rei
+NAP|1414|1435|Joana II|Rainha
+DV|1428|1433|Lê Lợi (Lê Thái Tổ)|Imperador
+BR|1415|1440-09-20|Frederico I|Eleitor
+LT|1392|1430|Vitautas|Grão-Duque
+LT|1430|1432|Švitrigaila|Grão-Duque
+LT|1432|1440|Sigismundo Kęstutaitis|Grão-Duque
+BEN|1418|1433|Jalaluddin Muhammad Shah|Sultão
+GHO|1433|1435|Sayyid Ahmad I|Cã
+ARK|1429|1433|Narameikhla (Min Saw Mon)|Rei
+ARK|1433|1459|Naranu|Rei
+HAB|1404|1439|Alberto V|Duque da Áustria
+MOD|1393|1441|Niccolò III d'Este|Marquês
+MOD|1441|1450|Leonello d'Este|Marquês
+HE|1413|1458|Luís I|Landgrave
+QQ|1405|1420|Qara Yusuf|Bei qara qoyunlu
+QQ|1420|1436|Qara Iskander|Bei qara qoyunlu
+EN|1413|1422|Henrique V|Rei
+FR|1380|1422-10-21|Carlos VI|Rei
+RU|1389|1425|Basílio I|Grão-Príncipe
+MING|1402|1424|Yongle|Imperador
+MING|1424|1425|Hongxi|Imperador
+JPS|1395|1423|Ashikaga Yoshimochi|Xogum
+JPS|1423|1425|Ashikaga Yoshikazu|Xogum
+JPS|1425|1428|Ashikaga Yoshimochi|Xogum
+ET|1414|1429|Yeshaq I|Imperador
+ET|1429|1430|Andreyas|Imperador
+MAM|1412|1421|Shaykh al-Mahmudi|Sultão
+MAM|1421|1422|An-Nasir Muhammad|Sultão
+AYU|1409|1424|Intharacha|Rei
+TEU|1414|1422|Michael Küchmeister von Sternberg|Grão-Mestre
+NAV|1387|1425|Carlos III|Rei
+VEN|1414|1423|Tommaso Mocenigo|Doge
+MIL|1402|1412|Giovanni Maria Visconti|Duque
+MIL|1412|1447|Filippo Maria Visconti|Duque
+MIL|1450|1466|Francesco Sforza|Duque
+MIL|1466|1476|Galeazzo Maria Sforza|Duque
+MIL|1476|1494|Gian Galeazzo Sforza|Duque
+MIL|1494|1499|Ludovico Sforza|Duque
+BUR|1404|1419|João sem Medo|Duque
+BUR|1419|1467|Filipe, o Bom|Duque
+BUR|1467|1477|Carlos, o Temerário|Duque
+BRE|1399|1442|João V|Duque
+BRE|1442|1450|Francisco I|Duque
+BRE|1450|1457|Pedro II|Duque
+BRE|1457|1458|Artur III|Duque
+BRE|1458|1488|Francisco II|Duque
+BRE|1488|1514|Ana|Duquesa
+BOH|1378|1419|Venceslau IV|Rei
+BOH|1436|1437|Sigismundo de Luxemburgo|Rei
+BOH|1437|1439|Alberto de Habsburgo|Rei
+BOH|1453|1457|Ladislau, o Póstumo|Rei
+BOH|1458|1471|Jorge de Poděbrady|Rei
+BOH|1471|1516|Vladislau II|Rei
+CYP|1398|1432|Jano|Rei
+CYP|1432|1458|João II|Rei
+CYP|1458|1464|Carlota|Rainha
+CYP|1464|1473|Jaime II|Rei
+CYP|1473|1474|Jaime III|Rei
+CYP|1474|1489|Catarina Cornaro|Rainha
+EN|1399|1413|Henrique IV|Rei
+NAP|1386|1414|Ladislau|Rei
+VEN|1400|1413|Michele Steno|Doge
+MAM|1405|1412|An-Nasir Faraj|Sultão
+ET|1382|1413|Dawit I|Imperador
+ET|1413|1414|Tewodros I|Imperador
+MA|1398|1420|Abu Said Uthman III|Sultão
+SC|1390|1406|Roberto III|Rei
+TEU|1407|1410|Ulrich von Jungingen|Grão-Mestre
+TEU|1410|1413|Heinrich von Plauen|Grão-Mestre
+KR|1400|1418|Taejong|Rei
+DEL|1414|1421|Khizr Khan|Sultão
+DEL|1421|1434|Mubarak Shah|Sultão
+DEL|1434|1445|Muhammad Shah|Sultão
+KOT|1412|1467|Parakramabahu VI|Rei
+ARA|1396|1410|Martinho I|Rei
+ARA|1412|1416|Fernando I|Rei
+SAV|1391|1416|Amadeu VIII|Conde
+SAV|1416|1440|Amadeu VIII|Duque
+SAV|1440|1465-01-29|Luís|Duque
+GUJ|1407|1411|Muzaffar Shah I|Sultão
+GUJ|1411|1442|Ahmad Shah I|Sultão
+HO|1400|1401|Hồ Quý Ly|Imperador
+HO|1401|1407|Hồ Hán Thương|Imperador
+MIL|1395|1402|Gian Galeazzo Visconti|Duque
+TIMR|1370|1405|Timur (Tamerlão)|Emir
+SRB|1402|1427|Estêvão Lazarević|Déspota
+SRB|1427|1456|Đurađ Branković|Déspota
+MING|1398|1402|Jianwen|Imperador
+CAS|1390|1406|Henrique III|Rei
+GHO|1399|1407|Shadi Beg (Edigu de fato)|Cã
+GHO|1407|1410|Pulad (Edigu de fato)|Cã
+AYU|1395|1409|Ramrachathirat|Rei
+MAM|1399|1405|An-Nasir Faraj|Sultão
+TEU|1393|1407|Konrad von Jungingen|Grão-Mestre
+VEN|1382|1400|Antonio Venier|Doge
+MOR|1383|1407|Teodoro I Paleólogo|Déspota
+AYU|1488|1491|Borommarachathirat III|Rei
+AYU|1491|1529|Ramathibodi II|Rei
+AYU|1529|1533|Borommarachathirat IV|Rei
+AYU|1534|1546|Chairachathirat|Rei
+AYU|1546|1548|Yotfa|Rei
+AYU|1548|1564|Maha Chakkraphat|Rei
+AYU|1564|1568|Mahinthrathirat|Rei
+AYU|1568|1569|Maha Chakkraphat|Rei
+AYU|1569|1584|Maha Thammarachathirat|Rei vassalo da Birmânia
+AYU|1584|1590|Maha Thammarachathirat|Rei
+AYU|1590|1605|Naresuan|Rei
+AYU|1605|1620|Ekathotsarot|Rei
+AYU|1620|1628|Songtham|Rei
+AYU|1628|1629|Chetthathirat|Rei
+AYU|1629|1656|Prasat Thong|Rei
+AYU|1656|1688|Narai|Rei
+AYU|1688|1703|Phetracha|Rei
+AYU|1703|1709|Sanphet VIII|Rei
+AYU|1709|1733|Thai Sa|Rei
+AYU|1733|1758|Borommakot|Rei
+AYU|1758|1767|Ekkathat|Rei

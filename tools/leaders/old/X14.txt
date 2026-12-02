@@ -1,185 +1,58 @@
-# Onda 7 (2/dez/2026), en.wikipedia; datas aproximadas, disputas, governos conjuntos e listas incompletas ficam vazios (NONE).
-# Reino da Caxemira (en.wikipedia Lohara dynasty, infobox)
-KSH|840|1003|NONE|-
-KSH|1003|1028|Sangramaraja|Rei
-KSH|1028|1301|NONE|-
-KSH|1301|1320|Suhadeva|Rei
-KSH|1320|1339|NONE|-
-# Reino de Orissa (Gajapati) (en.wikipedia Gajapati Kingdom, tabela; 1472-1476 disputa com Hamvira -> vazio)
-GAJ|1434|1467|Kapilendra Deva|Rei
-GAJ|1467|1472|Purushottama Deva|Rei
-GAJ|1472|1476|NONE|-
-GAJ|1476|1497|Purushottama Deva|Rei
-GAJ|1497|1540|Prataparudra Deva|Rei
-GAJ|1540|1541|Kalua Deva|Rei
-GAJ|1541|1568|NONE|-
-# Sultanato de Golconda (en.wikipedia Qutb Shahi dynasty, tabela)
-GOL|1518|1543|Quli Qutb-ul-Mulk|Sultão
-GOL|1543|1550|Jamsheed Quli Qutb Shah|Sultão
-GOL|1550|1580|Ibrahim Quli Qutb Shah|Sultão
-GOL|1580|1612|Muhammad Quli Qutb Shah|Sultão
-GOL|1612|1626|Muhammad Qutb Shah|Sultão
-GOL|1626|1672|Abdullah Qutb Shah|Sultão
-GOL|1672|1687|Abul Hasan Qutb Shah|Sultão
-# Reino de Ladakh (dinastia Namgyal) (en.wikipedia Namgyal dynasty of Ladakh; antes de 1616 só datas aproximadas)
-LAD|1460|1616|NONE|-
-LAD|1616|1623|Sengge Namgyal|Rei
-LAD|1623|1624|Norbu Namgyal|Rei
-LAD|1624|1642|Sengge Namgyal|Rei
-LAD|1642|1647|NONE|-
-LAD|1647|1678|Deldan Namgyal|Rei
-LAD|1678|1694|NONE|-
-LAD|1694|1729|Nyima Namgyal|Rei
-LAD|1729|1739|Deskyong Namgyal|Rei
-LAD|1739|1753|Phuntsog Namgyal|Rei
-LAD|1753|1782|Tsewang Namgyal II|Rei
-LAD|1782|1802|Tseten Namgyal|Rei
-LAD|1802|1835|Tsepal Dondup Namgyal|Rei
-# Condado de Holstein (Schauenburg) (en.wikipedia Counts of Schauenburg and Holstein; depois de 1238 partilhado)
-HOL|1111|1130|Adolfo I|Conde
-HOL|1130|1137|Adolfo II|Conde
-HOL|1137|1143|NONE|-
-HOL|1143|1164|Adolfo II|Conde
-HOL|1164|1201|Adolfo III|Conde
-HOL|1201|1227|NONE|-
-HOL|1227|1238|Adolfo IV|Conde
-HOL|1238|1460|NONE|-
-# Reino de Orissa (dinastia Ganga oriental) (en.wikipedia Eastern Ganga dynasty; antes de 1238 só datas aproximadas)
-ORI|840|1238|NONE|-
-ORI|1238|1264|Narasimha Deva I|Rei
-ORI|1264|1278|Bhanu Deva I|Rei
-ORI|1278|1279|NONE|-
-ORI|1279|1306|Narasimha Deva II|Rei
-ORI|1306|1328|Bhanu Deva II|Rei
-ORI|1328|1352|Narasimha Deva III|Rei
-ORI|1352|1378|Bhanu Deva III|Rei
-ORI|1378|1414|Narasimha Deva IV|Rei
-ORI|1414|1425|NONE|-
-ORI|1425|1434|Bhanu Deva IV|Rei
-# Império de Kanem-Bornu (en.wikipedia List of mais of Kanem–Bornu; antes de 1791 só datas aproximadas; 1808-1846 o poder de fato era do xeque al-Kanemi e filho -> vazio)
-KNB|840|1791|NONE|-
-KNB|1791|1808|Ahmad Alimi|Mai
-KNB|1808|1846|NONE|-
-# xeques (en.wikipedia List of shehus of Bornu)
-KNB|1846|1853|Umar Kura|Xeque
-KNB|1853|1854|Abd ar-Rahman|Xeque
-KNB|1854|1881|Umar Kura|Xeque
-KNB|1881|1886|NONE|-
-KNB|1886|1893|Hashim|Xeque
-KNB|1893|1903|NONE|-
-# Principado da Gúria (en.wikipedia House of Gurieli, lista de príncipes; depostos/restaurados com anos sobrepostos -> vazio)
-GUR|1463|1469|NONE|-
-GUR|1469|1483|Kakhaber II|Príncipe
-GUR|1483|1512|NONE|-
-GUR|1512|1534|Mamia I|Príncipe
-GUR|1534|1564|Rostom|Príncipe
-GUR|1564|1583|Jorge II|Príncipe
-GUR|1583|1587|Vakhtang I|Príncipe
-GUR|1587|1600|Jorge II|Príncipe
-GUR|1600|1625|Mamia II|Príncipe
-GUR|1625|1639|NONE|-
-GUR|1639|1640|Vakhtang II|Príncipe
-GUR|1640|1658|Kaikhosro I|Príncipe
-GUR|1658|1659|NONE|-
-GUR|1659|1668|Demétrio|Príncipe
-GUR|1668|1669|NONE|-
-GUR|1669|1684|Jorge III|Príncipe
-GUR|1684|1685|Malakia II|Príncipe
-GUR|1685|1689|Kaikhosro II|Príncipe
-GUR|1689|1714|NONE|-
-GUR|1714|1716|Jorge IV|Príncipe
-GUR|1716|1717|Kaikhosro III|Príncipe
-GUR|1717|1726|Jorge IV|Príncipe
-GUR|1726|1756|Mamia IV|Príncipe
-GUR|1756|1758|Jorge V|Príncipe
-GUR|1758|1765|Mamia IV|Príncipe
-GUR|1765|1771|Jorge V|Príncipe
-GUR|1771|1776|Mamia IV|Príncipe
-GUR|1776|1788|Jorge V|Príncipe
-GUR|1788|1792|Simão III|Príncipe
-GUR|1792|1797|Vakhtang III|Príncipe
-GUR|1797|1809|Kaikhosro IV|Príncipe
-GUR|1809|1826|Mamia V|Príncipe
-# Sultanato da Caxemira (en.wikipedia Shah Mir dynasty, tabela; anos em conflito com o texto e depostos/restaurados -> vazio)
-SHM|1339|1342|Shamsuddin Shah|Sultão
-SHM|1342|1354|NONE|-
-SHM|1354|1373|Shihabuddin Shah|Sultão
-SHM|1373|1420|NONE|-
-SHM|1420|1470|Zain-ul-Abidin|Sultão
-SHM|1470|1472|Haider Shah|Sultão
-SHM|1472|1484|Hasan Shah|Sultão
-SHM|1484|1486|Muhammad Shah|Sultão
-SHM|1486|1537|NONE|-
-SHM|1537|1540|Shamsuddin Shah II|Sultão
-SHM|1540|1557|NONE|-
-SHM|1557|1561|Habib Shah|Sultão
-SHM|1561|1586|NONE|-
-# Maldivas antes de 1443 (en.wikipedia List of Maldivian monarchs; o resto está em MV.txt)
-MV|1100|1121|NONE|-
-MV|1121|1141|Koimala|Rei
-MV|1141|1153|Dhovemi|Rei
-MV|1153|1176|Dhovemi|Sultão
-MV|1176|1184|Muthey|Sultão
-MV|1184|1192|Ali|Sultão
-MV|1192|1198|Dinei|Sultão
-MV|1198|1213|Dihei|Sultão
-MV|1213|1232|Wadi|Sultão
-MV|1232|1257|Valla Dio|Sultão
-MV|1257|1263|Hudei|Sultão
-MV|1263|1265|Aima|Sultão
-MV|1265|1267|Hiley|Sultão
-MV|1267|1268|Kalaminja|Sultão
-MV|1268|1277|Uda|Sultão
-MV|1277|1287|Ali II|Sultão
-MV|1287|1293|Iúçufe|Sultão
-MV|1293|1301|Saladino|Sultão
-MV|1301|1306|Daúde|Sultão
-MV|1306|1340|Umar Vira|Sultão
-MV|1340|1347|Xiabadim Amade|Sultão
-MV|1347|1362|Cadija|Sultana
-MV|1362|1363|Maomé al-Jamil|Sultão
-MV|1363|1373|Cadija|Sultana
-MV|1373|1376|Abdullah Kilege|Sultão
-MV|1376|1379|Cadija|Sultana
-MV|1379|1380|Radafati|Sultana
-MV|1380|1384|Maomé I|Sultão
-MV|1384|1385|NONE|-
-MV|1385|1388|Da'inu|Sultana
-MV|1388|1398|Haçane I|Sultão
-MV|1398|1409|Huceine I|Sultão
-MV|1409|1411|Nasir al-Din al-Gulavihi|Sultão
-MV|1411|1421|Ibraim I|Sultão
-MV|1421|1443|Iúçufe II|Sultão
-# Java (Império Majapahit) (en.wikipedia Majapahit; datas divergentes e cortes rivais -> vazio)
-MJP|1293|1309|Kertarajasa Jayawardhana (Raden Wijaya)|Rei
-MJP|1309|1328|Jayanegara|Rei
-MJP|1328|1350|Tribhuwana Wijayatunggadewi|Rainha
-MJP|1350|1429|NONE|-
-MJP|1429|1447|Suhita|Rainha
-MJP|1447|1451|Kertawijaya|Rei
-MJP|1451|1453|Rajasawardhana|Rei
-MJP|1453|1456|NONE|-
-MJP|1456|1466|Girisawardhana|Rei
-MJP|1466|1468|Singhawikramawardhana|Rei
-MJP|1468|1478|NONE|-
-# Malwa (dinastia Paramara) (en.wikipedia Paramara dynasty, tabela de governantes)
-PAR|948|972|NONE|-
-PAR|972|990|Munja (Vakpatiraja II)|Rei
-PAR|990|1010|Sindhuraja|Rei
-PAR|1010|1055|Bhoja|Rei
-PAR|1055|1070|Jayasimha I|Rei
-PAR|1070|1086|Udayaditya|Rei
-PAR|1086|1094|Lakshmadeva|Rei
-PAR|1094|1133|Naravarman|Rei
-PAR|1133|1142|Yashovarman|Rei
-PAR|1142|1143|Jayavarman I|Rei
-PAR|1143|1175|NONE|-
-PAR|1175|1194|Vindhyavarman|Rei
-PAR|1194|1210|Subhatavarman|Rei
-PAR|1210|1215|Arjunavarman I|Rei
-PAR|1215|1239|NONE|-
-PAR|1239|1255|Jaitugideva|Rei
-PAR|1255|1274|Jayavarman II|Rei
-PAR|1274|1285|Arjunavarman II|Rei
-PAR|1285|1301|Bhoja II|Rei
-PAR|1301|1305|NONE|-
+BYZ|1425|1448|João VIII Paleólogo|Imperador
+MOR|1428|1449|Constantino e Tomás Paleólogo|Déspotas
+OT|1421|1444|Murade II|Sultão
+OT|1444|1446|Maomé II|Sultão
+DK|1440|1448|Cristóvão da Baviera|Rei
+SE|1438|1441|Carlos Knutsson|Regente
+SE|1441|1448|Cristóvão da Baviera|Rei
+PL|1434|1444|Vladislau III|Rei
+HU|1440|1444|Vladislau I (Vladislau III da Polônia)|Rei
+RU|1425|1446|Basílio II|Grão-Príncipe
+RU|1446|1447|Dmitri Shemyaka|Grão-Príncipe
+WA|1436|1442|Vlad II Dracul|Príncipe (voivoda)
+WA|1442|1443|Basarab II|Príncipe (voivoda)
+WA|1443|1447|Vlad II Dracul|Príncipe (voivoda)
+WA|1447|1448|Vladislau II|Príncipe (voivoda)
+MD|1435|1443|Iliaș I e Ștefan II|Príncipes (voivodas)
+MD|1443|1447|Ștefan II|Príncipe (voivoda)
+MD|1447|1448|Romano II|Príncipe (voivoda)
+MD|1448|1449|Alexandre II|Príncipe (voivoda)
+TEU|1422|1441|Paul von Rusdorf|Grão-Mestre
+TEU|1441|1449|Konrad von Erlichshausen|Grão-Mestre
+TEU|1450|1467|Ludwig von Erlichshausen|Grão-Mestre
+DV|1433|1442|Lê Thái Tông|Imperador
+LXG|1442|1480|Chakkaphat Phaen Phaeo|Rei
+RK|1439|1444|Shō Chū|Rei
+RK|1444|1449|Shō Shitatsu|Rei
+RK|1449|1454|Shō Kinpuku|Rei
+RK|1454|1460|Shō Taikyū|Rei
+RK|1460|1470|Shō Toku|Rei
+JPS|1428|1441|Ashikaga Yoshinori|Xogum
+JPS|1442|1443|Ashikaga Yoshikatsu|Xogum
+MLK|1424|1444|Muhammad Xá|Sultão de Malaca
+MLK|1444|1445|Abu Syahid Xá|Sultão de Malaca
+MLK|1445|1459|Muzaffar Xá|Sultão de Malaca
+AYU|1424|1448|Borommarachathirat II|Rei
+KAZ|1438|1445|Olugh Mokhammad|Cã de Cazã
+TIM|1405|1447|Shah Rukh|Sultão
+TIM2|1447|1452|Sultan Muhammad|Sultão
+FR|1422-10-21|1461-07-22|Carlos VII|Rei
+CAS|1406-12-25|1454-07-21|João II|Rei
+ARA|1416-04-02|1458-06-27|Afonso V|Rei
+NAP|1435|1442|René de Anjou|Rei
+NAP|1442|1458|Afonso V de Aragão|Rei
+NAP|1458|1494|Fernando I|Rei
+VEN|1423-04-15|1457-10-22|Francesco Foscari|Doge
+VEN|1457-10-30|1462-05-05|Pasquale Malipiero|Doge
+MING|1435-01-31|1449-09-22|Zhengtong (Yingzong)|Imperador
+MING|1449-09-22|1457-02-11|Jingtai|Imperador
+MING|1457-02-11|1464-02-23|Tianshun (Yingzong)|Imperador
+PAPA|1431-03-03|1447-02-23|Eugênio IV|Papa
+PAPA|1447-03-06|1455-03-24|Nicolau V|Papa
+PAPA|1455-04-08|1458-08-06|Calisto III|Papa
+PAPA|1458-08-19|1464-08-15|Pio II|Papa
+GEO|1446|1465|Jorge VIII|Rei
+JAU|1402|1440|Ibrahim Shah|Sultão
+JAU|1440|1457|Mahmud Shah|Sultão
+JAU|1457|1458|Muhammad Shah|Sultão
+JAU|1458|1479|Hussain Shah|Sultão
