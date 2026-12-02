@@ -1,0 +1,98 @@
+# Onda 9 (2/dez/2026), en.wikipedia; datas aproximadas, disputas, governos conjuntos e listas incompletas ficam vazios (NONE).
+LUCD|1815|1817|NONE|-
+LUCD|1817|1824|Maria Luísa|Duquesa
+LUCD|1824|1847|Carlos I|Duque
+SCHL|1640|1681|Filipe I|Conde
+SCHL|1681|1728|Frederico Cristiano|Conde
+SCHL|1728|1748|Alberto Volfgango|Conde
+SCHL|1748|1777|Guilherme|Conde
+SCHL|1777|1787|Filipe II|Conde
+SCHL|1787|1807|Jorge Guilherme|Conde
+SCHL|1807|1860|Jorge Guilherme|Príncipe
+SCHL|1860|1893|Adolfo I|Príncipe
+ET|1270|1285|Yekuno Amlak|Imperador
+ET|1285|1294|Yagbe'u Seyon|Imperador
+ET|1294|1295|Senfa Ared IV|Imperador
+ET|1295|1296|Hezba Asgad|Imperador
+ET|1296|1297|Qedma Asgad|Imperador
+ET|1297|1298|Jan Asgad|Imperador
+ET|1298|1299|Saba Asgad|Imperador
+ET|1299|1314|Wedem Arad|Imperador
+ET|1314|1344|Amda Seyon I|Imperador
+ET|1344|1372|Newaya Krestos|Imperador
+ET|1372|1382|Newaya Maryam|Imperador
+SCHM|1106|1130|Adolfo I|Conde
+SCHM|1130|1164|Adolfo II|Conde
+SCHM|1164|1225|Adolfo III|Conde
+SCHM|1225|1238|Adolfo IV|Conde
+SCHM|1238|1290|Gerardo I|Conde
+SCHM|1290|1315|Adolfo VI|Conde
+SCHM|1315|1354|Adolfo VII|Conde
+SCHM|1354|1370|Adolfo VIII|Conde
+SCHM|1370|1404|Otão I|Conde
+SCHM|1404|1426|Adolfo IX|Conde
+SCHM|1426|1464|Otão II|Conde
+SCHM|1464|1474|Adolfo X|Conde
+SCHM|1474|1492|Érico|Conde
+SCHM|1492|1510|Otão III|Conde
+SCHM|1510|1526|Antônio|Conde
+SCHM|1526|1527|João IV|Conde
+SCHM|1527|1531|Jobst I|Conde
+SCHM|1531|1544|João V|Conde
+SCHM|1544|1560|NONE|-
+SCHM|1560|1576|Otão IV|Conde
+SCHM|1576|1601|Adolfo XI|Conde
+SCHM|1601|1622|Ernesto|Conde
+SCHM|1622|1635|Jobst Hermann|Conde
+SCHM|1635|1640|Otão V|Conde
+BENI|1279|1504|NONE|-
+BENI|1504|1550|Esigie|Obá
+BENI|1550|1578|Orhogbua|Obá
+BENI|1578|1606|Ehengbuda|Obá
+BENI|1606|1641|Ohuan|Obá
+BENI|1641|1661|Ohenzae|Obá
+BENI|1661|1669|Akenzae|Obá
+BENI|1669|1675|Akengboi|Obá
+BENI|1675|1684|Ahenkpaye|Obá
+BENI|1684|1689|Akengbedo|Obá
+BENI|1689|1700|Oroghene|Obá
+BENI|1700|1712|Ewuakpe|Obá
+BENI|1712|1713|Ozuere|Obá
+BENI|1713|1735|Akenzua I|Obá
+AST|791|842|Afonso II, o Casto|Rei
+AST|842|850|Ramiro I|Rei
+AST|850|866|Ordonho I|Rei
+AST|866|910|Afonso III, o Magno|Rei
+ROUS|835|844|Bernardo de Septimânia|Conde
+ROUS|844|848|Sunifredo I|Conde
+ROUS|848|850|Guilherme|Conde
+ROUS|850|852|Aleran|Conde
+ROUS|852|858|Odalrico|Conde
+ROUS|858|864|Humfrido|Conde
+ROUS|864|865|NONE|-
+ROUS|865|878|Bernardo de Gótia|Conde
+ROUS|878|895|Miró, o Velho|Conde
+ROUS|895|915|Sunifredo II|Conde
+ROUS|915|931|NONE|-
+ROUS|931|991|Gausfredo I|Conde
+ROUS|991|1014|Guislaberto I|Conde
+ROUS|1014|1074|Gausfredo II|Conde
+ROUS|1074|1102|Guislaberto II|Conde
+ROUS|1102|1113|Girardo I|Conde
+ROUS|1113|1164|Gausfredo III|Conde
+ROUS|1164|1172|Girardo II|Conde
+MANI|1709|1754|NONE|-
+MANI|1754|1756|Bharat Shah|Rei
+MANI|1756|1764|Guru Shyam|Rei
+MANI|1764|1798|Bhagyachandra (Jai Singh)|Rei
+MANI|1798|1801|Rohinchandra|Rei
+MANI|1801|1806|Madhuchandra Singh|Rei
+MANI|1806|1812|Chourjit Singh|Rei
+MANI|1812|1819|Marjit Singh|Rei
+WALP|1712|1714|NONE|-
+WALP|1714|1728|Frederico Antônio Ulrico|Príncipe
+WALP|1728|1763|Carlos Augusto|Príncipe
+WALP|1763|1812|Frederico Carlos Augusto|Príncipe
+WALP|1812|1813|Jorge I|Príncipe
+WALP|1813|1845|Jorge II|Príncipe
+WALP|1845|1893|Jorge Vítor|Príncipe

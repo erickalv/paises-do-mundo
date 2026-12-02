@@ -321,3 +321,11 @@ CRET|^Emirado de Creta$|840|960
 MOSC|^Principado de Moscou$|1263|1388
 KLT|^Canato de Kalat$|1666|1874
 ARAC|^Condado de Aragão \(Reino de Pamplona\)$|840|1034
+LUCD|^Ducado de Lucca$|1815|1846
+SCHL|^(Condado|Principado) de Schaumburg-Lippe$|1647|1866
+SCHM|^Condado de Holstein-Schaumburg$|1110|1639
+BENI|^Reino do Benim$|1279|1734
+AST|^Reino das Astúrias$|800|909
+ROUS|^Condado de Rossilhão$|843|1171
+MANI|^Reino de Manipur$|840|1818
+WALP|^Principado de Waldeck$|1712|1866
