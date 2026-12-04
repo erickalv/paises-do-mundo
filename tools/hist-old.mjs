@@ -100705,6 +100705,16 @@ export const EVENTS = {
     ...perYear(840, 849, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
     ...perYear(800, 844, { r: { "FR Bretagne": "Bretanha (bretões, sob suserania franca)" }, f: { "FR Bretagne": "blank" }, o: { "FR Bretagne": null } }), /*fixo*/ // Nominoe vence em Ballon (845)
     ...perYear(800, 842, { r: { "Scotland": "Reino dos Pictos e Dál Riata" }, f: { "Scotland": "blank" }, o: { "Scotland": null } }), /*fixo*/ // Kenneth MacAlpin, 843
+    // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
+    { y: 840, f: { "San Marino": "blank", "Liechtenstein": "blank", "Andorra": "blank", "Monaco": "blank" }, o: { "San Marino": null, "Liechtenstein": null, "Andorra": null, "Monaco": null }, r: { "Monaco": "Mônaco" } },
+    { y: 840, y1: 1718, r: { "Liechtenstein": "Vaduz e Schellenberg" } }, // condado de Vaduz (1342) e senhorio de Schellenberg; principado em 23/jan/1719
+    ...perYear(840, 1262, { m: [null, "", ["Romagna", "San Marino"]] }), // estatutos mais antigos de San Marino: 1263
+    ...perYear(1739, 1739, { m: [null, "", ["Romagna", "San Marino"]] }), // ocupação do cardeal Alberoni, 17/out/1739 a 5/fev/1740
+    ...perYear(840, 1341, { m: [null, "", ["Austria Hungary", "Liechtenstein"]] }), // condado de Vaduz formado em 1342
+    ...perYear(840, 1277, { m: [null, "", ["Catalonia", "Andorra"]] }), // pariatge de 1278
+    ...perYear(1812, 1813, { m: [null, "", ["Catalonia", "Andorra"]] }), // anexada com a Catalunha pelo Império Francês (1812–1813)
+    ...perYear(840, 1418, { m: [null, "", ["Liguria", "Monaco"]] }), // suserania de Gênova; os Grimaldi compram Mônaco em 1419
+    ...perYear(1793, 1813, { m: [null, "", ["France", "Monaco"]] }), // anexado pela França de 1793 a 17/mai/1814
   ],
   1914: [
     ...ISLES[1914],
@@ -100843,6 +100853,8 @@ export const EVENTS = {
     { y: 1914, m: ["Papua e Nova Guiné (Austrália)", "x:au", ["Papua New Guinea", "Papua"]], o: { "Papua New Guinea": "Austrália" } },
     { y: 1913, y1: 1915, r: { "Darfur": "Sultanato de Darfur" }, f: { "Darfur": "blank" }, o: { "Darfur": null } },
     { y: 1916, m: ["Sudão Anglo-Egípcio", "x:gb", ["Anglo-Egyptian Sudan", "Darfur"]] }, // anexado em 1916
+    // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
+    { y: 1913, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null }, r: { "Monaco": "Mônaco" } },
   ],
   1920: [
     ...ISLES[1920],
@@ -100934,6 +100946,9 @@ export const EVENTS = {
       f: { "Guadeloupe": "x:fr", "Martinique": "x:fr", "Netherlands Antilles": "x:nl", "Samoa": "x:nz", "Tonga": "x:to", "American Samoa": "h:us48", "Niue": "x:nz",
       "Wallis and Futuna Islands": "x:fr", "United States Virgin Islands": "h:us48", "Rapa Nui": "x:cl", "Dominica": "x:gb", "Saint Lucia": "x:gb", "Antigua and Barbuda": "x:gb",
       "Saint Vincent and the Grenadines": "x:gb", "Grenada": "x:gb", "Saint Kitts and Nevis": "x:gb", "Montserrat": "x:gb", "Anguilla": "x:gb", "Saint Martin": "x:fr", "Saint Barthelemy": "x:fr" } },
+    // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
+    { y: 1920, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
+    ...perYear(1920, 1928, { m: [null, "", ["Italy", "Vatican City"]] }), // Tratado de Latrão, 11/fev/1929
   ],
   1930: [
     ...ISLES[1930],
@@ -100989,6 +101004,8 @@ export const EVENTS = {
     { y: 1930, r: { "Danzig": "Cidade Livre de Danzig (Liga das Nações)" }, f: { "Danzig": "h:danzig" }, o: { "Danzig": null } }, // forma do mapa de 1930
     { y: 1930, r: { "Ireland": "Estado Livre Irlandês", "Italy": "Reino da Itália" }, f: { "Ireland": "x:ie", "Hungary": "h:hu_k" }, o: { "Ireland": null } },
     { y: 1937, r: { "Ireland": "Irlanda" } }, // constituição de 29/dez/1937
+    // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
+    { y: 1930, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
   ],
   1938: [
     ...ISLES[1938],
@@ -101139,6 +101156,8 @@ export const EVENTS = {
     { y: 1944, m: ["Iugoslávia (governo dos partisans)", "h:yu_sfr", ["Yugoslavia", "Montenegro", "Vardar Macedonia", "Kosovo"]] }, // Belgrado 20/out/1944
     { y: 1944, m: ["Grécia", "h:gr_cross", ["Greece", "Western Thrace"]] }, // out/1944
     { y: 1939, r: { "Albania": "Albânia (ocupada pela Itália)" }, f: { "Albania": "h:it_sav" }, o: { "Albania": null } },
+    // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
+    { y: 1938, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
   ],
   1945: [
     ...ISLES[1945],
@@ -101158,6 +101177,8 @@ export const EVENTS = {
       "Saint Barthelemy": "x:fr", "Rapa Nui": "x:cl", "Bhutan": "blank", "Brunei": "h:bn06" } },
     { y: 1945, m: ["China", "x:tw", ["China", "Taiwan"]] }, // Taiwan entregue à República da China em 25/out/1945
     { y: 1945, m: ["Nigéria", "x:gb", ["Nigeria", "Benin"]] }, // o Reino do Benim foi anexado em 1897
+    // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
+    { y: 1945, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
   ],
 };
 

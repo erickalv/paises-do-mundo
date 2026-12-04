@@ -367,6 +367,42 @@
      "NOR"
     ]
    }
+  },
+  {
+   "key": "San Marino",
+   "adm0": [
+    "SMR"
+   ]
+  },
+  {
+   "key": "Liechtenstein",
+   "adm0": [
+    "LIE"
+   ]
+  },
+  {
+   "key": "Monaco",
+   "adm0": [
+    "MCO"
+   ]
+  },
+  {
+   "key": "Andorra",
+   "adm0": [
+    "AND"
+   ]
+  },
+  {
+   "key": "Vatican City",
+   "adm0": [
+    "VAT"
+   ]
+  },
+  {
+   "key": "Malaysia",
+   "iso": [
+    "MY-09"
+   ]
   }
  ],
  "1938": [
@@ -988,6 +1024,36 @@
      "NOR"
     ]
    }
+  },
+  {
+   "key": "San Marino",
+   "adm0": [
+    "SMR"
+   ]
+  },
+  {
+   "key": "Liechtenstein",
+   "adm0": [
+    "LIE"
+   ]
+  },
+  {
+   "key": "Monaco",
+   "adm0": [
+    "MCO"
+   ]
+  },
+  {
+   "key": "Vatican City",
+   "adm0": [
+    "VAT"
+   ]
+  },
+  {
+   "key": "Malaysia",
+   "iso": [
+    "MY-09"
+   ]
   }
  ],
  "labels": {
@@ -1498,6 +1564,42 @@
      "ALD"
     ]
    }
+  },
+  {
+   "key": "San Marino",
+   "adm0": [
+    "SMR"
+   ]
+  },
+  {
+   "key": "Liechtenstein",
+   "adm0": [
+    "LIE"
+   ]
+  },
+  {
+   "key": "Monaco",
+   "adm0": [
+    "MCO"
+   ]
+  },
+  {
+   "key": "Andorra",
+   "adm0": [
+    "AND"
+   ]
+  },
+  {
+   "key": "Vatican City",
+   "adm0": [
+    "VAT"
+   ]
+  },
+  {
+   "key": "Malaysia",
+   "iso": [
+    "MY-09"
+   ]
   }
  ],
  "1914": [
@@ -2233,6 +2335,36 @@
      "PG-MRL"
     ]
    }
+  },
+  {
+   "key": "San Marino",
+   "adm0": [
+    "SMR"
+   ]
+  },
+  {
+   "key": "Liechtenstein",
+   "adm0": [
+    "LIE"
+   ]
+  },
+  {
+   "key": "Monaco",
+   "adm0": [
+    "MCO"
+   ]
+  },
+  {
+   "key": "Andorra",
+   "adm0": [
+    "AND"
+   ]
+  },
+  {
+   "key": "Malaya",
+   "iso": [
+    "MY-09"
+   ]
   }
  ],
  "1900": [
@@ -7553,6 +7685,36 @@
      "IN-CH"
     ]
    }
+  },
+  {
+   "key": "San Marino",
+   "adm0": [
+    "SMR"
+   ]
+  },
+  {
+   "key": "Liechtenstein",
+   "adm0": [
+    "LIE"
+   ]
+  },
+  {
+   "key": "Monaco",
+   "adm0": [
+    "MCO"
+   ]
+  },
+  {
+   "key": "Andorra",
+   "adm0": [
+    "AND"
+   ]
+  },
+  {
+   "key": "Papal States",
+   "adm0": [
+    "VAT"
+   ]
   },
   {
    "key": "SA A'i Cofán/Kofán | Ecuador",
@@ -36573,23 +36735,6 @@
    }
   },
   {
-   "key": "AU Povos aborígenes | South Australia (UK) | AU-QLD",
-   "cut": {
-    "bbox": [
-     110,
-     -45,
-     155,
-     -9
-    ],
-    "iso": [
-     "AU-QLD"
-    ],
-    "from": [
-     "South Australia (UK)"
-    ]
-   }
-  },
-  {
    "key": "AU Povos aborígenes | Queensland (UK) | AU-QLD",
    "cut": {
     "bbox": [
@@ -36603,6 +36748,23 @@
     ],
     "from": [
      "Queensland (UK)"
+    ]
+   }
+  },
+  {
+   "key": "AU Povos aborígenes | South Australia (UK) | AU-QLD",
+   "cut": {
+    "bbox": [
+     110,
+     -45,
+     155,
+     -9
+    ],
+    "iso": [
+     "AU-QLD"
+    ],
+    "from": [
+     "South Australia (UK)"
     ]
    }
   },
@@ -36760,51 +36922,6 @@
    }
   },
   {
-   "key": "HB c0 | Kamerun",
-   "cut": {
-    "cell": "c0",
-    "from": [
-     "Kamerun"
-    ]
-   }
-  },
-  {
-   "key": "HB c0 | Nigeria",
-   "cut": {
-    "cell": "c0",
-    "from": [
-     "Nigeria"
-    ]
-   }
-  },
-  {
-   "key": "HB c0 | Portuguese East Africa",
-   "cut": {
-    "cell": "c0",
-    "from": [
-     "Portuguese East Africa"
-    ]
-   }
-  },
-  {
-   "key": "HB c0 | British Central Africa",
-   "cut": {
-    "cell": "c0",
-    "from": [
-     "British Central Africa"
-    ]
-   }
-  },
-  {
-   "key": "HB c0 | Rhodesia",
-   "cut": {
-    "cell": "c0",
-    "from": [
-     "Rhodesia"
-    ]
-   }
-  },
-  {
    "key": "HB c0 | German South-West Africa",
    "cut": {
     "cell": "c0",
@@ -36855,6 +36972,51 @@
     "cell": "c0",
     "from": [
      "French Congo"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Kamerun",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Nigeria",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Portuguese East Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Portuguese East Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | British Central Africa",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "British Central Africa"
+    ]
+   }
+  },
+  {
+   "key": "HB c0 | Rhodesia",
+   "cut": {
+    "cell": "c0",
+    "from": [
+     "Rhodesia"
     ]
    }
   },
@@ -37012,6 +37174,15 @@
    }
   },
   {
+   "key": "HB c4 | German South-West Africa",
+   "cut": {
+    "cell": "c4",
+    "from": [
+     "German South-West Africa"
+    ]
+   }
+  },
+  {
    "key": "HB c4 | Portuguese East Africa",
    "cut": {
     "cell": "c4",
@@ -37053,15 +37224,6 @@
     "cell": "c4",
     "from": [
      "Transvaal"
-    ]
-   }
-  },
-  {
-   "key": "HB c4 | German South-West Africa",
-   "cut": {
-    "cell": "c4",
-    "from": [
-     "German South-West Africa"
     ]
    }
   },
@@ -37183,11 +37345,11 @@
    }
   },
   {
-   "key": "HB c6 | Portuguese Guinea",
+   "key": "HB c6 | Nigeria",
    "cut": {
     "cell": "c6",
     "from": [
-     "Portuguese Guinea"
+     "Nigeria"
     ]
    }
   },
@@ -37201,11 +37363,11 @@
    }
   },
   {
-   "key": "HB c6 | Nigeria",
+   "key": "HB c6 | Portuguese Guinea",
    "cut": {
     "cell": "c6",
     "from": [
-     "Nigeria"
+     "Portuguese Guinea"
     ]
    }
   },
@@ -37930,20 +38092,20 @@
    }
   },
   {
-   "key": "HB c74 | Balkan",
-   "cut": {
-    "cell": "c74",
-    "from": [
-     "Balkan"
-    ]
-   }
-  },
-  {
    "key": "HB c74 | Ahal",
    "cut": {
     "cell": "c74",
     "from": [
      "Ahal"
+    ]
+   }
+  },
+  {
+   "key": "HB c74 | Balkan",
+   "cut": {
+    "cell": "c74",
+    "from": [
+     "Balkan"
     ]
    }
   },
@@ -38668,20 +38830,20 @@
    }
   },
   {
-   "key": "HB c130 | French Congo",
-   "cut": {
-    "cell": "c130",
-    "from": [
-     "French Congo"
-    ]
-   }
-  },
-  {
    "key": "HB c130 | Congo Free State",
    "cut": {
     "cell": "c130",
     "from": [
      "Congo Free State"
+    ]
+   }
+  },
+  {
+   "key": "HB c130 | French Congo",
+   "cut": {
+    "cell": "c130",
+    "from": [
+     "French Congo"
     ]
    }
   },
@@ -41881,6 +42043,36 @@
      "MNP"
     ]
    }
+  },
+  {
+   "key": "San Marino",
+   "adm0": [
+    "SMR"
+   ]
+  },
+  {
+   "key": "Liechtenstein",
+   "adm0": [
+    "LIE"
+   ]
+  },
+  {
+   "key": "Monaco",
+   "adm0": [
+    "MCO"
+   ]
+  },
+  {
+   "key": "Vatican City",
+   "adm0": [
+    "VAT"
+   ]
+  },
+  {
+   "key": "Malaysia",
+   "iso": [
+    "MY-09"
+   ]
   }
  ]
 }
