@@ -34,6 +34,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 | `hist-isles.mjs`, `hist-overrides.json` | Ilhas e correções que os mapas antigos deixam sem dono. |
 | `tri.mjs` | Triangulação de polígonos sobre a esfera. |
 | `religion/` | Religião da História: `rules.txt` (regras por nome e anos, com as fontes) e `gen-religion.py`. |
+| `events/` | Eventos da História (`assets/events.json`): eventos locais do Wikidata e o artigo da Wikipedia de cada um (ver `events/README.md`). |
 | `leaders/` | Dados de líderes: `recent.json` (2021–2026), `heads/` (chefes de Estado), `old/` (antes de 1875), `kinds.py` (tipo de território, regime e cargo). |
 
 As partes de países divididos precisam manter os mesmos pontos de fronteira dos vizinhos, senão a linha some (`restorePoints` em `build-data.mjs` e `split_regions.py`).

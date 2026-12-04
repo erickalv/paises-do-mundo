@@ -1,0 +1,18 @@
+# Eventos da História (assets/events.json)
+
+Campos: `n` nome, `y` ano (negativo = a.C.), `lat`/`lon`, `k` tipo (pol, mil, dip, soc, dis), `w` artigo da Wikipedia
+(`pt:Título` ou `en:Title`, aberto no cartão do evento), `p` em quantas Wikipedias o evento tem artigo (importância), `pl` lugar.
+
+Eventos locais vêm do Wikidata (critério conservador, ver `process.py`): um só ano com precisão de ano ou melhor,
+nome em português, lugar próprio (P625) ou do local (P276; país = capital); capital do país só para eventos políticos;
+pontos grosseiros (0,1° ou pior) ficam de fora.
+
+    python3 fetch.py Q178561 35 battle    # classe do Wikidata, mínimo de Wikipedias, nome -> raw_battle.json (WDQS: 1 consulta/min)
+    python3 ents.py                       # baixa as entidades (cache em ents/)
+    python3 process.py                    # -> local.json (junta-se depois aos 126 eventos gerais conferidos à mão)
+
+Classes usadas: golpe Q45382 (10), impeachment Q480498 (5), eleição geral Q1076105 (30), eleição presidencial Q858439 (25),
+referendo Q43109 (15), batalha Q178561 (35), revolução Q10931 (15), tratado Q131569 (25), massacre Q3199915 (35),
+atentado Q2223653 (25), terremoto Q7944 (25), assassinato Q3882219 (12), declaração de independência Q1464916 (8),
+protesto Q273120 (25), genocídio Q41207 (25), cerco Q188055 (45), rebelião Q124734 (25), desastre Q8065 (30),
+pandemia Q12184 (15), erupção Q7692360 (25), ciclone Q8092 (30).
