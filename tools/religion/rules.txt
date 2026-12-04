@@ -6,6 +6,9 @@
 # "Reformation in Germany", "Religions by country"; Pew Research Center 2010/2020 para a maioria de hoje). Datas = situação em 31/dez.
 
 # ============================================================ sem classificação (desabitado, sem dados)
+# 4/dez/2026: nomes sem país de hoje para terras antes do contato (antes "Brasil (povos indígenas)", "Angola (...)", "México (...)" etc.)
+- | * | ^(Reinos e chefias locais|Reinos e sultanatos locais|Reinos locais|Ilhas desabitadas)$
+TRA | * | ^(Eslavos e povos das estepes|Quirguizes e tribos locais|Polanos e outras tribos eslavas|Tribos fínicas|Cidades-estado nahuas e outros povos|Hegemonia tepaneca de Azcapotzalco e outros povos|Povos bantos e reinos locais|Reino do Congo e outros povos|Reinos do Congo e do Ndongo|Cidades suaílis e reinos locais|Mapuches e outros povos|Mapuches e outros povos \(Inca ao norte\)|Muíscas e outros povos indígenas|Povos indígenas \(Santa Marta espanhola desde 1525\)|Taínos|Caribes)$
 - | * | desabitad|ainda desabitado|^Antártida$|Ilha Bouvet|Ilha Heard|Ilhas Geórgia do Sul|Geórgia do Sul|Ilha de Clipperton|Bir Tawil|Recife de Scarborough|Bajo Nuevo|Ilhas Menores Distantes|Svalbard|Ilhas Kerguelen|Terras Austrais|Território Britânico do Oceano Índico|^Antártida
 - | * | ^Crimeia$|^Saara Ocidental$|Antilhas Neerlandesas|Ilhas Cocos|Ilha Christmas|Ilha Norfolk|Ilhas Pitcairn|Tokelau|Acrotíri
 

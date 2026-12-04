@@ -36,7 +36,7 @@ eras = [e for e in HIST["eras"] if e["s"] == si]
 # Canadá antes da Terra de Rupert, em 2/mai/1670, e da Colúmbia Britânica) continua com os povos do mapa de 1600
 GEN_TO = {"na": 1899}.get(REG, 1599)
 MIN_AREA = 0.4  # graus²: povos e pedaços menores ficam com a unidade de origem
-PLACE = re.compile(r"povos indígenas|outros povos|Reino de Cusco|povos$|^\?$")
+PLACE = re.compile(r"povos indígenas|outros povos|Reino de Cusco|povos$|^\?$", re.I)  # "Povos indígenas" (nome sem país de hoje)
 INCA = re.compile(r"Império Inca")
 SKIP = {"Cuba (Spain)", "Hispaniola (Spain)", "Viceroyalty of New Spain", "Polynesians", "Montana", "Athabascan", "Dutch East Indies", "Papuans"}  # colônias, ilhas de fora, retalhos
 groups = {}
@@ -118,6 +118,22 @@ GROUPS = {
     "Uruguay": (["UY-AR", "UY-SA", "UY-PA", "UY-RN", "UY-SO", "UY-CO", "UY-SJ", "UY-MO", "UY-CA", "UY-FD", "UY-FS", "UY-DU", "UY-TA", "UY-RV",
                  "UY-CL", "UY-TT", "UY-LA", "UY-MA", "UY-RO"], [[1400, 1679, None]]),
 }
+# Brasil: a terra portuguesa cresceu aos poucos (pedido do Erick, 4/dez/2026: "o território conquistado pelos portugueses foi
+# aos poucos, respeitar esse tempo"). Em cada estado de hoje ficam os povos do mapa de 1492 até o ano anterior ao primeiro
+# povoado português permanente (o resto do estado fica "Povos indígenas"). Anos da en.wikipedia (página da cidade, salvo nota):
+# SP São Vicente 22/jan/1532; BA Porto Seguro 30/jun/1534; PE Olinda 12/mar/1535; ES Vila Velha 23/mai/1535; RJ Rio de Janeiro
+# 1565 (França Antártica 1555–1567 não desenhada); AL Porto Calvo 1570 ("Alagoas"); PB Filipeia 5/ago/1585; SE São Cristóvão
+# 1591 ("Sergipe"); RN Forte dos Reis Magos, obra iniciada em 6/jan/1598; CE forte de Martim Soares Moreno, 1612 ("Fortaleza";
+# a tentativa de Pero Coelho em 1603 não durou); MA São Luís francesa desde 8/set/1612 (França Equinocial, já no mapa) e portuguesa em 1615;
+# PA Belém 12/jan/1616; PR Paranaguá 29/jul/1648; SC São Francisco do Sul 1658; AM forte de São José da Barra do Rio Negro 1669
+# ("Manaus"); MG Ribeirão do Carmo (Mariana) 16/jul/1696; PI freguesia da Mocha (Oeiras) 1697; MT Cuiabá 8/abr/1719; GO e DF
+# Vila Boa 1727 ("Goiás, Goiás"); TO Natividade 1734 (IBGE); RS Rio Grande 1737; AP Macapá 4/fev/1758; RR forte de São Joaquim
+# 1775 (a en.wikipedia "Roraima" diz 1755; ficou o ano mais tardio); RO Forte Príncipe da Beira 1776 ("Rondônia"; os postos de
+# 1753–1769 não duraram); MS Corumbá 1778. Fora: AC (Bolívia até 1903, já no mapa).
+BR_COL = {"SP": 1532, "BA": 1534, "PE": 1535, "ES": 1535, "RJ": 1565, "AL": 1570, "PB": 1585, "SE": 1591, "RN": 1598, "CE": 1612,
+          "MA": 1612, "PA": 1616, "PR": 1648, "SC": 1658, "AM": 1669, "MG": 1696, "PI": 1697, "MT": 1719, "GO": 1727, "DF": 1727,
+          "TO": 1734, "RS": 1737, "AP": 1758, "RR": 1775, "RO": 1776, "MS": 1778}
+for st, y in BR_COL.items(): GROUPS[f"BR-{st}"] = ([f"BR-{st}"], [[1400, y - 1, None]])
 if REG == "na": GROUPS = GROUPS_NA
 if REG == "au": GROUPS, REST = GROUPS_AU, "Povos aborígenes"
 adm = {}

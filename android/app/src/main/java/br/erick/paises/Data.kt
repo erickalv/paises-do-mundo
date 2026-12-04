@@ -62,6 +62,8 @@ class FillMesh(bytes: ByteArray) {
     val chunkCount: IntArray
     val lonLat: ShortArray
     val idx: ShortArray
+    /** minLon, maxLon, minLat, maxLat (1/100 degree) of each chunk */
+    private val box: FloatArray
 
     init {
         val bb = java.nio.ByteBuffer.wrap(bytes).order(java.nio.ByteOrder.LITTLE_ENDIAN)
@@ -72,12 +74,27 @@ class FillMesh(bytes: ByteArray) {
         for (c in 0 until nc) { chunkUnit[c] = bb.int; chunkVBase[c] = bb.int; chunkIBase[c] = bb.int; chunkCount[c] = bb.int }
         lonLat = ShortArray(nv * 2); bb.asShortBuffer().get(lonLat); bb.position(bb.position() + nv * 4)
         idx = ShortArray(ni); bb.asShortBuffer().get(idx)
+        // bounds of each chunk, so a lookup skips the chunks far from the point
+        box = FloatArray(nc * 4)
+        for (c in 0 until nc) {
+            var x0 = Float.MAX_VALUE; var x1 = -Float.MAX_VALUE; var y0 = Float.MAX_VALUE; var y1 = -Float.MAX_VALUE
+            val vb = chunkVBase[c]
+            for (t in chunkIBase[c] until chunkIBase[c] + chunkCount[c]) {
+                val v = vb + (idx[t].toInt() and 0xFFFF)
+                val x = lonLat[v * 2].toFloat(); val y = lonLat[v * 2 + 1].toFloat()
+                if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y
+            }
+            box[c * 4] = x0; box[c * 4 + 1] = x1; box[c * 4 + 2] = y0; box[c * 4 + 3] = y1
+        }
     }
 
     /** unit of the map at (lon, lat), or -1 */
     fun unitAt(lon: Double, lat: Double): Int {
         val y = (lat * 100).toFloat()
         for (c in chunkUnit.indices) {
+            if (y < box[c * 4 + 2] || y > box[c * 4 + 3]) continue
+            val x0 = (lon * 100).toFloat()
+            if (SHIFTS.none { sh -> x0 + sh >= box[c * 4] && x0 + sh <= box[c * 4 + 1] }) continue
             val vb = chunkVBase[c]
             var t = chunkIBase[c]
             val end = t + chunkCount[c]

@@ -465,10 +465,21 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     private fun unitAt(lon: Double, lat: Double, piece: Int): Picked? = unitAt(lon, lat, piece, year)
 
+    /** unit of old map [snap] under a point: the same in every year of that map, so walking the ruler (periodText) does not
+     *  search the triangles again for each year (that froze the app on a tap in the long eras of the 1900 map) */
+    private val snapUnitCache = HashMap<Triple<Int, Double, Double>, Int>()
+    private fun snapUnitAt(snap: Int, lon: Double, lat: Double): Int {
+        if (snapUnitCache.size > 20000) snapUnitCache.clear()
+        return snapUnitCache.getOrPut(Triple(snap, lon, lat)) { data.fill(snap).unitAt(lon, lat) }
+    }
+
+    /** small places drawn as dots that the current old map knows nothing about: hidden, and not tappable */
+    private var hiddenDots: Set<Int> = emptySet()
+
     private fun unitAt(lon: Double, lat: Double, piece: Int, y: Int): Picked? {
         val info = data.yearInfo(y)
         if (info.snap >= 0) {
-            val su = data.fill(info.snap).unitAt(lon, lat)
+            val su = snapUnitAt(info.snap, lon, lat)
             if (su < 0) return null
             val code = info.snapMap!!.getOrElse(su) { -1 }
             val u = info.units.getOrNull(code)
@@ -553,7 +564,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         // small places drawn as dots
         var bd = 22.0 * d
         for (e in data.entities) {
-            if (!e.dot) continue
+            if (!e.dot || e.index in hiddenDots) continue
             host.cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0) continue
             val dist = hypot(tmp[0] - sx, tmp[1] - sy)
@@ -686,17 +697,31 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             GlobeRenderer.putCode(units, p, code)
         }
         val dots = FloatArray(dotEntities.size * 4)
+        // old maps: the unit of the map under each dot; a dot the map knows nothing about (an island not yet reached) is hidden
+        val oldMap = info != null && info.snap >= 0
+        val hidden = HashSet<Int>()
         for ((k, ei) in dotEntities.withIndex()) {
             val fp = data.firstPieceOf[ei]
-            val c = if (fp in pickPieces) FOUND else if (fp in subPieces) SUB
+            val e = data.entities[ei]
+            val dc = if (oldMap) info!!.snapMap!!.getOrElse(snapUnitAt(info.snap, e.lon, e.lat)) { -1 } else -1
+            if (oldMap && info!!.units.getOrNull(dc)?.name.isNullOrEmpty()) hidden += ei
+            val c = if (oldMap) when {
+                    dc in pickCodes0 -> FOUND
+                    dc in subCodes -> SUB
+                    fcol != null -> fcol[dc] ?: lo
+                    ucol != null -> ucol[dc] ?: land
+                    else -> land
+                }
+                else if (fp in pickPieces) FOUND else if (fp in subPieces) SUB
                 else if (ucol != null && info!!.snap < 0) ucol[info.unitOfPiece.getOrElse(fp) { -1 }] ?: land
                 else if (fcol != null && info!!.snap < 0) fcol[info.unitOfPiece.getOrElse(fp) { -1 }] ?: lo
-                else colorOf(data.entities[ei])
+                else colorOf(e)
             dots[k * 4] = ((c shr 16) and 0xFF) / 255f; dots[k * 4 + 1] = ((c shr 8) and 0xFF) / 255f
             dots[k * 4 + 2] = (c and 0xFF) / 255f
-            // alpha 0.5 = draw the dot with a strong ring (tapped, not found yet)
-            dots[k * 4 + 3] = if (mode == Mode.GAME && data.entities[ei].id == outlineId) 0.5f else 1f
+            // alpha 0.5 = draw the dot with a strong ring (tapped, not found yet); alpha 0 = not drawn
+            dots[k * 4 + 3] = if (ei in hidden) 0f else if (mode == Mode.GAME && e.id == outlineId) 0.5f else 1f
         }
+        hiddenDots = hidden
         val sm = info?.snapMap
         val pickCodes = pks.map { it.code }.filter { it >= 0 }.toSet()
         val pickUnits = if (sm != null && pickCodes.isNotEmpty()) sm.indices.filter { sm[it] in pickCodes }.toSet() else emptySet()
