@@ -94,6 +94,28 @@ if (o !== size) throw new Error("size mismatch " + o + " " + size);
 fs.writeFileSync(OUT + "/globe.bin", buf);
 console.log("globe.bin", (size / 1048576).toFixed(2), "MB; vertices", V, "triangles", I / 3, "border segments", S);
 
+// ---------- coast.bin: coastline (arcs with land on one side only), thinned to points ≥ 0.08° apart, for the soft
+// shading of the sea along the coast in the TimeMap style. "CST1", count, then ax ay az bx by bz per segment ----------
+{
+  const cs = [];
+  for (const [k, users] of arcUse) {
+    if (users.length >= 2) continue;
+    const line = feature(topo, { type: "LineString", arcs: [k] }).geometry.coordinates;
+    let prev = line[0];
+    for (let i = 1; i < line.length; i++) {
+      const cur = line[i];
+      if (i < line.length - 1 && geoDistance(prev, cur) * 180 / Math.PI < 0.08) continue;
+      cs.push(...toXYZ(prev), ...toXYZ(cur));
+      prev = cur;
+    }
+  }
+  const n = cs.length / 6, cb = Buffer.alloc(8 + n * 24);
+  cb.write("CST1", 0); cb.writeUInt32LE(n, 4);
+  cs.forEach((v, i) => cb.writeFloatLE(v, 8 + i * 4));
+  fs.writeFileSync(OUT + "/coast.bin", cb);
+  console.log("coast.bin", (cb.length / 1048576).toFixed(2), "MB; segments", n);
+}
+
 // ---------- label points: pole of inaccessibility of the largest polygon ----------
 function unwrapRing(ring) {
   const out = []; let shift = 0, prev = null;

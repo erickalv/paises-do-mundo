@@ -136,6 +136,32 @@ val EVENT_KINDS = linkedMapOf(
     "" to ("Evento histórico" to 0xFFE39A4C.toInt()),
 )
 
+/** One person on a ruler card: [photo] = file name of the portrait on Wikimedia Commons (from the person's Wikidata item, matched
+ *  to our leader by name and dates), [wiki] = "en:Title" or "pt:Título" of the person's article */
+class LeaderPerson(val name: String, val title: String, val years: String, val photo: String?, val wiki: String?)
+/** A ruler card of the History layer (like the TimeMap atlas): the head of state and, when it is someone else, the head of government */
+class LeaderCard(val people: List<LeaderPerson>, val place: String, val lon: Double, val lat: Double, val sr: Double)
+
+/** small square portrait from Wikimedia Commons (Special:FilePath scales it on the server); null when it cannot be read */
+fun commonsThumb(file: String, px: Int): Bitmap? {
+    val enc = java.net.URLEncoder.encode(file.replace(' ', '_'), "UTF-8").replace("+", "%20")
+    var url = "https://commons.wikimedia.org/wiki/Special:FilePath/$enc?width=${px.coerceIn(48, 240)}"
+    repeat(4) {
+        val c = java.net.URL(url).openConnection() as java.net.HttpURLConnection
+        try {
+            c.instanceFollowRedirects = false
+            c.connectTimeout = 8000; c.readTimeout = 10000
+            c.setRequestProperty("User-Agent", "PaisesDoMundo/1.0 (Android; github.com/erickalv/paises-do-mundo)")
+            val code = c.responseCode
+            if (code in 300..399) { url = c.getHeaderField("Location")?.takeIf { it.startsWith("https://") } ?: return null; return@repeat }
+            if (code != 200) return null
+            val b = c.inputStream.use { it.readBytes() }
+            return BitmapFactory.decodeByteArray(b, 0, b.size)
+        } finally { c.disconnect() }
+    }
+    return null
+}
+
 interface GlobeListener {
     fun labels(): List<LabelItem>
     fun cities(): List<City> = emptyList()
@@ -143,9 +169,13 @@ interface GlobeListener {
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     fun histFlags(): Boolean = false        // History tab: a small flag above each name (option, like an atlas)
     fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
+    fun timemap(): Boolean = false          // History tab in the TimeMap style: thin dark-grey names, grey years, battles as crossed swords
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
     fun onEvent(e: HistEvent) {}
+    fun leaders(): List<LeaderCard> = emptyList()
+    fun leaderPhotos(): Boolean = true
+    fun onLeader(p: LeaderPerson, card: LeaderCard) {}
 }
 
 @SuppressLint("ViewConstructor")
@@ -384,6 +414,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         override fun onSingleTapConfirmed(e: MotionEvent): Boolean {
             labelsView.infoAt(e.x, e.y)?.let { labelsView.toggle(it); return true }
             labelsView.eventAt(e.x, e.y)?.let { listener?.onEvent(it); return true }
+            labelsView.leaderAt(e.x, e.y)?.let { (p, c) -> listener?.onLeader(p, c); return true }
             if (labelsView.inPanel(e.x, e.y)) return true
             val ll = cam.unproject(e.x.toDouble(), e.y.toDouble())
             if (ll != null) listener?.onTap(ll[0], ll[1], e.x, e.y)
@@ -465,6 +496,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     /** where the events were drawn in the last frame (tap one to open its card) */
     private val eventHits = ArrayList<Pair<RectF, HistEvent>>()
     fun eventAt(x: Float, y: Float): HistEvent? = eventHits.firstOrNull { it.first.contains(x, y) }?.second
+    /** where each person of the ruler cards was drawn in the last frame (tap one to open the article) */
+    private val leaderHits = ArrayList<Triple<RectF, LeaderPerson, LeaderCard>>()
+    fun leaderAt(x: Float, y: Float): Pair<LeaderPerson, LeaderCard>? = leaderHits.lastOrNull { it.first.contains(x, y) }?.let { it.second to it.third }
     /** key of the label whose info rows are open (it stays open while the globe turns or the year changes) */
     private var openKey: String? = null
     private val panelHits = ArrayList<RectF>()
@@ -489,15 +523,23 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val nameW = LruCache<String, Float>(1500)   // width of each name, kept between frames
     private val nameSubHalo = Paint(nameSub).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
     private val nameColor = nameText.color; private val nameSubColor = nameSub.color
-    private var atlasPaints = false
-    /** names in the atlas style: dark text with a light halo over the pastel land */
-    private fun useAtlas(on: Boolean) {
-        if (on == atlasPaints) return
-        atlasPaints = on
-        val halo = Color.parseColor(if (on) "#D9F7F5F0" else "#CC0B0F18")
-        nameText.color = if (on) Color.parseColor("#2B2A33") else nameColor
-        nameSub.color = if (on) Color.parseColor("#4A4856") else nameSubColor
+    private var look = 0
+    private val nameSize = nameText.textSize; private val nameSubSize = nameSub.textSize
+    /** names: 0 = light text with a dark halo; 1 = atlas style, dark text with a light halo over the pastel land;
+     *  2 = TimeMap style, regular dark-grey names and grey years, like that atlas */
+    private fun useLook(l: Int) {
+        if (l == look) return
+        look = l
+        val halo = Color.parseColor(when (l) { 1 -> "#D9F7F5F0"; 2 -> "#C8FBF8F2"; else -> "#CC0B0F18" })
+        nameText.color = when (l) { 1 -> Color.parseColor("#2B2A33"); 2 -> Color.parseColor("#444444"); else -> nameColor }
+        nameSub.color = when (l) { 1 -> Color.parseColor("#4A4856"); 2 -> Color.parseColor("#7A7A7A"); else -> nameSubColor }
+        nameText.typeface = if (l == 2) Typeface.DEFAULT else Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
+        nameText.textSize = if (l == 2) 12.5f * d else nameSize
+        nameSub.textSize = if (l == 2) 10.5f * d else nameSubSize
+        nameHalo.typeface = nameText.typeface; nameHalo.textSize = nameText.textSize; nameSubHalo.textSize = nameSub.textSize
         nameHalo.color = halo; nameSubHalo.color = halo
+        flagBorder.color = Color.parseColor(if (l == 2) "#33000000" else "#2A2F3A")
+        nameW.evictAll()
     }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -505,6 +547,29 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val evText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F6D9B8"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
     private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
     private val evPath = Path()
+
+    private val tmEvText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#7A2F55"); typeface = Typeface.DEFAULT }
+    private val tmEvHalo = Paint(tmEvText).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#C8FBF8F2") }
+    private val tmSword = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND; color = Color.parseColor("#8E2F5E") }
+    private val tmSwordHalo = Paint(tmSword).apply { color = Color.parseColor("#E6FBF8F2") }
+    private fun drawTmEvent(canvas: Canvas, x: Float, y: Float, battle: Boolean, col: Int, recent: Boolean) {
+        val a = if (recent) 255 else 190
+        if (battle) {
+            val r = 5.5f * d
+            for ((p, w) in listOf(tmSwordHalo to 4.2f * d, tmSword to 1.7f * d)) {
+                p.strokeWidth = w; p.alpha = if (p === tmSword) a else 230
+                canvas.drawLine(x - r, y - r, x + r, y + r, p); canvas.drawLine(x + r, y - r, x - r, y + r, p)
+                // hilts
+                canvas.drawLine(x - r - 1.5f * d, y + r - 2.8f * d, x - r + 2.8f * d, y + r + 1.5f * d, p)
+                canvas.drawLine(x + r + 1.5f * d, y + r - 2.8f * d, x + r - 2.8f * d, y + r + 1.5f * d, p)
+            }
+        } else {
+            canvas.drawCircle(x, y, 5f * d, tmSwordHalo.apply { style = Paint.Style.FILL; alpha = 230 })
+            evFill.color = col; evFill.alpha = a
+            canvas.drawCircle(x, y, 3.6f * d, evFill)
+            tmSwordHalo.style = Paint.Style.STROKE
+        }
+    }
 
     /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
@@ -521,6 +586,15 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             placed += box
             val r = 6.5f * d
             val col = (EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")).second
+            if (look == 2) {
+                // TimeMap: a battle is a pair of crossed swords, other events a small round mark; the name in dark red-purple
+                drawTmEvent(canvas, x, y, e.kind == "mil", col, e.recent)
+                eventHits += RectF(box[0] - 6 * d, box[1] - 6 * d, box[2] + 4 * d, box[3] + 6 * d) to e
+                val tx = x + 11 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
+                tmEvText.textSize = tp.textSize; tmEvText.alpha = if (e.recent) 255 else 190
+                canvas.drawText(label, tx, ty, tmEvHalo.apply { textSize = tp.textSize }); canvas.drawText(label, tx, ty, tmEvText)
+                continue
+            }
             canvas.drawCircle(x, y, r + 1.2f * d, cityRing)
             evRing.alpha = if (e.recent) 255 else 170
             canvas.drawCircle(x, y, r, evRing)
@@ -581,15 +655,16 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     override fun onDraw(canvas: Canvas) {
         val l = host.listener ?: return
         val cam = host.cam
-        infoHits.clear(); panelHits.clear(); eventHits.clear()
+        infoHits.clear(); panelHits.clear(); eventHits.clear(); leaderHits.clear()
         val items = l.labels()
         val cities = l.cities()
         val events = l.events()
-        if (items.isEmpty() && cities.isEmpty() && events.isEmpty()) return
+        val leaders = l.leaders()
+        if (items.isEmpty() && cities.isEmpty() && events.isEmpty() && leaders.isEmpty()) return
         val mode = l.labelMode()
         flagsOn = l.histFlags()
         if (mode != 2) openKey = null
-        useAtlas(mode == 2 && l.atlas())
+        useLook(if (mode != 2) 0 else if (l.timemap()) 2 else if (l.atlas()) 1 else 0)
         val R = cam.r
         val d2 = d * d
         val placed = ArrayList<FloatArray>()
@@ -717,7 +792,91 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
+        drawLeaders(canvas, leaders, placed, l.leaderPhotos())
         drawEvents(canvas, events, placed)
         drawCities(canvas, cities, placed)
+    }
+
+    // ---------- ruler cards, as in the TimeMap atlas: a white card per territory, one row per person (portrait, name, title, years)
+    private val ldBg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F7FFFFFF") }
+    private val ldShadow = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#1F000000") }
+    private val ldName = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#2A2A2A"); textSize = 12.5f * d }
+    private val ldSmall = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#7A7A7A"); textSize = 9.5f * d }
+    private val ldAvatar = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#D9D9D9") }
+    private val ldAvatarFg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F4F4") }
+    private val ldPath = Path()
+    private val ldRect = RectF()
+    private val photoPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
+    private val photoSrc = android.graphics.Rect()
+    // portraits: read on two background threads and kept for the session (null = could not be read)
+    private val photos = HashMap<String, Bitmap?>()
+    private val photoLoading = HashSet<String>()
+    private val photoExec by lazy { java.util.concurrent.Executors.newFixedThreadPool(2) }
+    private fun photo(file: String): Bitmap? {
+        synchronized(photos) {
+            if (photos.containsKey(file)) return photos[file]
+            if (photoLoading.size > 24 || !photoLoading.add(file)) return null
+        }
+        val px = (34 * d).toInt()
+        photoExec.execute {
+            val b = try { commonsThumb(file, px) } catch (_: Exception) { null }
+            synchronized(photos) { photos[file] = b; photoLoading.remove(file) }
+            if (b != null) post { invalidate() }
+        }
+        return null
+    }
+
+    private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>, withPhotos: Boolean) {
+        val cam = host.cam
+        val av = 34 * d; val pad = 5 * d; val rowH = av + 2 * d
+        for (c in cards) {   // biggest territory first
+            cam.project(c.lon, c.lat, tmp)
+            if (tmp[2] <= 0.1) continue
+            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
+            if (x < 0 || x > width || y < 0 || y > height) continue
+            val names = c.people.map { p -> if (ldName.measureText(p.name) > 140 * d) p.name.take(20).trimEnd() + "…" else p.name }
+            val titles = c.people.map { p -> if (ldSmall.measureText(p.title) > 140 * d) p.title.take(26).trimEnd() + "…" else p.title }
+            val tw = c.people.indices.maxOf { i -> maxOf(ldName.measureText(names[i]), ldSmall.measureText(titles[i]), ldSmall.measureText(c.people[i].years)) }
+            val w = pad + av + 6 * d + tw + pad * 2
+            val h = pad * 2 + rowH * c.people.size - 2 * d
+            // the card sits above the label point, with a small pointer down to it
+            val left = (x - w / 2).coerceIn(4 * d, max(4 * d, width - w - 4 * d))
+            val top = y - h - 16 * d
+            val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 8 * d)
+            if (top < 0 || placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            placed += box
+            ldRect.set(left, top + 1.5f * d, left + w, top + h + 1.5f * d)
+            canvas.drawRoundRect(ldRect, 3 * d, 3 * d, ldShadow)
+            ldRect.set(left, top, left + w, top + h)
+            canvas.drawRoundRect(ldRect, 3 * d, 3 * d, ldBg)
+            val ax = x.coerceIn(left + 10 * d, left + w - 10 * d)
+            ldPath.reset(); ldPath.moveTo(ax - 5 * d, top + h - 0.5f); ldPath.lineTo(ax + 5 * d, top + h - 0.5f); ldPath.lineTo(ax, top + h + 6 * d); ldPath.close()
+            canvas.drawPath(ldPath, ldBg)
+            c.people.forEachIndexed { i, p ->
+                val ry = top + pad + i * rowH
+                ldRect.set(left + pad, ry, left + pad + av, ry + av)
+                val pic = if (withPhotos) p.photo?.let { photo(it) } else null
+                if (pic != null) {
+                    // square crop from the top of the portrait, where the face is
+                    val side = min(pic.width, pic.height)
+                    val sx = (pic.width - side) / 2
+                    photoSrc.set(sx, 0, sx + side, side)
+                    canvas.drawBitmap(pic, photoSrc, ldRect, photoPaint)
+                } else {
+                    // no portrait: a grey silhouette, as TimeMap does
+                    canvas.drawRect(ldRect, ldAvatar)
+                    val cx = left + pad + av / 2
+                    canvas.drawCircle(cx, ry + av * 0.38f, av * 0.2f, ldAvatarFg)
+                    canvas.save(); canvas.clipRect(ldRect)
+                    ldRect.set(cx - av * 0.34f, ry + av * 0.64f, cx + av * 0.34f, ry + av * 1.25f)
+                    canvas.drawOval(ldRect, ldAvatarFg); canvas.restore()
+                }
+                val tx = left + pad + av + 6 * d
+                canvas.drawText(names[i], tx, ry + 1 * d - ldName.ascent(), ldName)
+                canvas.drawText(titles[i], tx, ry + 16 * d - ldSmall.ascent(), ldSmall)
+                canvas.drawText(p.years, tx, ry + 26 * d - ldSmall.ascent(), ldSmall)
+                leaderHits += Triple(RectF(left, ry - pad / 2, left + w, ry + rowH), p, c)
+            }
+        }
     }
 }

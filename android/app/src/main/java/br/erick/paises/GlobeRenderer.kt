@@ -38,6 +38,7 @@ class Style(
     val dashed: Boolean = false,        // History tab: borders of this map are approximate in the source and drawn dashed
     val colorFills: List<Pair<Set<Int>, FloatArray>> = emptyList(), // before 1946: units of the historical map filled with a colour (colour by territory / power)
     val atlas: Boolean = false,         // History tab: light atlas style (light background, teal sea, thin white borders)
+    val timemap: Boolean = false,       // History tab: TimeMap style (pale land, light blue sea shaded along the coast, thin soft borders)
 )
 
 class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSurfaceView.Renderer {
@@ -50,6 +51,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private var vaoLand = 0; private var landCount = 0
     private var vaoBorder = 0; private var borderCount = 0
     private var vaoGrat = 0; private var gratCount = 0
+    private var vaoCoast = 0; private var coastCount = 0
     private var vaoDot = 0; private var dotCount = 0
     private var vaoQuad = 0
     private var texPal = 0; private var texUnit = 0; private var texOwner = 0; private var texSnap = 0
@@ -71,6 +73,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         fillSnap = -1; fillVao = 0
         loadGlobe()
         buildGraticule()
+        loadCoast()
         buildDots()
         buildQuad()
         texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex()
@@ -112,8 +115,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     private fun drawFrame() {
-        val atl = style.get()?.atlas == true
-        if (atl) glClearColor(0xEE / 255f, 0xF0 / 255f, 0xF2 / 255f, 1f) else glClearColor(0f, 0f, 0f, 1f)
+        val s0 = style.get()
+        if (s0?.timemap == true) glClearColor(0xF3 / 255f, 0xF0 / 255f, 0xEA / 255f, 1f)
+        else if (s0?.atlas == true) glClearColor(0xEE / 255f, 0xF0 / 255f, 0xF2 / 255f, 1f) else glClearColor(0f, 0f, 0f, 1f)
         glClearStencil(0)
         glClear(GL_COLOR_BUFFER_BIT or GL_STENCIL_BUFFER_BIT)
         val v = view.get() ?: return
@@ -128,10 +132,16 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
         if (st == null) return
 
+        val look = if (st.night) 1 else if (st.timemap) 3 else if (st.atlas) 2 else 0
         // ocean + atmosphere
-        drawQuad(v, 0, st.night, st.atlas)
-        // graticule
-        lines(v, vaoGrat, gratCount, texOwner, 1, floatArrayOf(1f, 1f, 1f, 0.05f), 1f)
+        drawQuad(v, 0, look)
+        if (st.timemap) {
+            // TimeMap: the sea gets a soft blue band along the coast (land is drawn over its inner half)
+            if (coastCount > 0) lines(v, vaoCoast, coastCount, texOwner, 1, floatArrayOf(0x8F / 255f, 0xB8 / 255f, 0xCC / 255f, 0.30f), 26f * v.density, soft = true)
+        } else {
+            // graticule
+            lines(v, vaoGrat, gratCount, texOwner, 1, floatArrayOf(1f, 1f, 1f, 0.05f), 1f)
+        }
         // land
         glUseProgram(progLand)
         common(progLand, v)
@@ -147,20 +157,22 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             for ((us, rgb) in st.colorFills) drawFill(v, st.snap, us, rgb)
             if (st.loUnits.isNotEmpty()) drawFill(v, st.snap, st.loUnits, if (st.night) N_LO_RGB else LO_RGB)
             if (st.hiUnits.isNotEmpty()) drawFill(v, st.snap, st.hiUnits, HI_RGB)
-            if (st.unknownUnits.isNotEmpty()) drawFill(v, st.snap, st.unknownUnits, if (st.night) N_DIM_RGB else if (st.atlas) A_DIM_RGB else DIM_RGB)
+            if (st.unknownUnits.isNotEmpty()) drawFill(v, st.snap, st.unknownUnits, if (st.night) N_DIM_RGB else if (st.timemap) T_DIM_RGB else if (st.atlas) A_DIM_RGB else DIM_RGB)
             if (st.subUnits.isNotEmpty()) drawFill(v, st.snap, st.subUnits, SUB_RGB)
             if (st.pickUnits.isNotEmpty()) drawFill(v, st.snap, st.pickUnits, PICK_RGB)
         }
         glDisable(GL_STENCIL_TEST)
         // borders
+        // TimeMap: a see-through warm grey, so each border reads as a darker tone of the land on both sides
         val bc = if (st.night) floatArrayOf(168 / 255f, 176 / 255f, 194 / 255f, 0.75f)
+            else if (st.timemap) floatArrayOf(80 / 255f, 66 / 255f, 52 / 255f, 0.30f)
             else if (st.atlas) floatArrayOf(1f, 1f, 1f, 0.95f) else floatArrayOf(98 / 255f, 94 / 255f, 84 / 255f, 0.8f)
-        if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], if (st.night) 0.2f else if (st.atlas) 0.45f else 0.25f), 0.5f * v.density)
+        if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], if (st.night) 0.2f else if (st.timemap) 0.12f else if (st.atlas) 0.45f else 0.25f), 0.5f * v.density)
         if (st.snap >= 0 && st.snapUnits != null) {
             val sv = snapLines(st.snap)
-            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else if (st.atlas) 0.65f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
+            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else if (st.atlas || st.timemap) 0.7f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
         } else {
-            lines(v, vaoBorder, borderCount, texUnit, 0, bc, 0.75f * v.density)
+            lines(v, vaoBorder, borderCount, texUnit, 0, bc, (if (st.timemap) 0.7f else 0.75f) * v.density)
         }
         // strong outline of the tapped country (game)
         val ol = st.outline
@@ -182,7 +194,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glBindVertexArray(vaoDot)
         glDrawArrays(GL_POINTS, 0, dotCount)
         // shading and rim
-        drawQuad(v, 1, st.night, st.atlas)
+        drawQuad(v, 1, look)
         glBindVertexArray(0)
     }
 
@@ -222,12 +234,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUniform2f(glGetUniformLocation(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
     }
 
-    private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float = 0f) {
+    private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float = 0f, soft: Boolean = false) {
         glUseProgram(progLine)
         common(progLine, v)
         glUniform1f(glGetUniformLocation(progLine, "uWidth"), maxOf(1f, widthPx))
         glUniform1i(glGetUniformLocation(progLine, "uAlways"), always)
         glUniform1f(glGetUniformLocation(progLine, "uDash"), dashPx)
+        glUniform1i(glGetUniformLocation(progLine, "uSoft"), if (soft) 1 else 0)
         glUniform4fv(glGetUniformLocation(progLine, "uColor"), 1, color, 0)
         glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, unitTex)
         glUniform1i(glGetUniformLocation(progLine, "uUnit"), 1)
@@ -235,13 +248,14 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glDrawElements(GL_TRIANGLES, count, GL_UNSIGNED_INT, 0)
     }
 
-    private fun drawQuad(v: View3D, mode: Int, night: Boolean, atlas: Boolean) {
+    /** look: 0 default, 1 night, 2 atlas, 3 TimeMap */
+    private fun drawQuad(v: View3D, mode: Int, look: Int) {
         glUseProgram(progBg)
         glUniform1f(glGetUniformLocation(progBg, "uR"), v.r)
         glUniform2f(glGetUniformLocation(progBg, "uCenter"), v.cx, v.cy)
         glUniform2f(glGetUniformLocation(progBg, "uViewport"), v.w.toFloat(), v.h.toFloat())
         glUniform1i(glGetUniformLocation(progBg, "uMode"), mode)
-        glUniform1i(glGetUniformLocation(progBg, "uNight"), if (night) 1 else if (atlas) 2 else 0)
+        glUniform1i(glGetUniformLocation(progBg, "uNight"), look)
         glUniform1f(glGetUniformLocation(progBg, "uPx"), v.density)
         glBindVertexArray(vaoQuad)
         glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
@@ -273,6 +287,20 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val q = segmentQuads(ByteBuffer.wrap(bytes, off, ns * 28).order(ByteOrder.LITTLE_ENDIAN), ns)
         vaoBorder = lineVao(q.first, q.second)
         borderCount = q.second.size
+    }
+
+    /** Coastline segments (coast.bin), for the soft shading of the sea along the coast in the TimeMap style. */
+    private fun loadCoast() {
+        vaoCoast = 0; coastCount = 0
+        val bytes = try { ctx.assets.open("coast.bin").use { it.readBytes() } } catch (_: Exception) { return }
+        val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
+        bb.position(4)
+        val ns = bb.int
+        val segs = FloatArray(ns * 6)
+        bb.asFloatBuffer().get(segs)
+        val q = quadsOf(segs)
+        vaoCoast = lineVao(q.first, q.second)
+        coastCount = q.second.size
     }
 
     /** Border segments of a historical map, loaded the first time that map is shown. */
@@ -547,10 +575,10 @@ layout(location = 2) in float aEnd;
 layout(location = 3) in float aSide;
 layout(location = 4) in vec2 aPieces;
 uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways;
-out float vZ; out float vT;
+out float vZ; out float vT; out float vS;
 void main() {
     vec3 A = uRot * aA; vec3 B = uRot * aB;
-    vZ = min(A.z, B.z); vT = 0.0;
+    vZ = min(A.z, B.z); vT = 0.0; vS = aSide;
     if (uAlways == 0) {
         vec4 ua = texelFetch(uUnit, ivec2(int(aPieces.x + 0.5), 0), 0);
         vec4 ub = texelFetch(uUnit, ivec2(int(aPieces.y + 0.5), 0), 0);
@@ -566,8 +594,12 @@ void main() {
 }"""
         const val FS_LINE = """#version 300 es
 precision mediump float;
-uniform vec4 uColor; uniform float uDash; in float vZ; in float vT; out vec4 o;
-void main() { if (vZ < 0.0 || (uDash > 0.0 && mod(vT, uDash * 2.0) > uDash)) discard; o = uColor; }"""
+uniform vec4 uColor; uniform float uDash; uniform int uSoft; in float vZ; in float vT; in float vS; out vec4 o;
+void main() {
+    if (vZ < 0.0 || (uDash > 0.0 && mod(vT, uDash * 2.0) > uDash)) discard;
+    o = uColor;
+    if (uSoft == 1) { float f = 1.0 - abs(vS); o.a *= f * f; }   // soft band: fades out from the middle of the line
+}"""
 
         const val VS_FILL = "#version 300 es\n" + PROJ + """
 layout(location = 0) in vec2 aLL;   // lon/lat in 1/100 degree
@@ -591,6 +623,7 @@ void main() { if (vZ < 0.0) discard; o = vec4(uColor, 1.0); }"""
         val N_DIM_RGB = floatArrayOf(0x1C / 255f, 0x20 / 255f, 0x28 / 255f)  // night: same as N_DIM in AppModel
         val N_LO_RGB = floatArrayOf(0x2E / 255f, 0x33 / 255f, 0x3D / 255f)   // night: same as N_LO in AppModel
         val A_DIM_RGB = floatArrayOf(0xD2 / 255f, 0xCE / 255f, 0xC6 / 255f)  // atlas: same as A_DIM in AppModel
+        val T_DIM_RGB = floatArrayOf(0xE9 / 255f, 0xE6 / 255f, 0xDF / 255f)  // TimeMap: same as T_DIM in AppModel
 
         const val VS_DOT = "#version 300 es\n" + PROJ + """
 layout(location = 0) in vec3 aPos;
@@ -634,11 +667,13 @@ void main() {
                 ? (t < 0.55 ? mix(hex(20.0, 24.0, 33.0), hex(10.0, 13.0, 19.0), t / 0.55) : mix(hex(10.0, 13.0, 19.0), hex(3.0, 4.0, 7.0), (t - 0.55) / 0.45))
                 : uNight == 2
                 ? mix(hex(137.0, 190.0, 197.0), hex(92.0, 150.0, 162.0), t)
+                : uNight == 3
+                ? mix(hex(230.0, 241.0, 245.0), hex(205.0, 225.0, 234.0), t)
                 : (t < 0.55 ? mix(hex(38.0, 50.0, 76.0), hex(18.0, 27.0, 46.0), t / 0.55) : mix(hex(18.0, 27.0, 46.0), hex(6.0, 10.0, 20.0), (t - 0.55) / 0.45));
             o = vec4(c, 1.0);
         } else if (d < 1.1) {
-            float a = (uNight == 1 ? 0.18 : uNight == 2 ? 0.25 : 0.38) * pow(1.0 - (d - 1.0) / 0.1, 2.0);
-            o = uNight == 2 ? vec4(92.0 / 255.0, 150.0 / 255.0, 162.0 / 255.0, a) : vec4(80.0 / 255.0, 120.0 / 255.0, 1.0, a);
+            float a = (uNight == 1 ? 0.18 : uNight == 2 ? 0.25 : uNight == 3 ? 0.22 : 0.38) * pow(1.0 - (d - 1.0) / 0.1, 2.0);
+            o = uNight == 2 ? vec4(92.0 / 255.0, 150.0 / 255.0, 162.0 / 255.0, a) : uNight == 3 ? vec4(150.0 / 255.0, 190.0 / 255.0, 208.0 / 255.0, a) : vec4(80.0 / 255.0, 120.0 / 255.0, 1.0, a);
         } else discard;
     } else {
         float edge = uPx * 1.2 / uR;
@@ -649,12 +684,13 @@ void main() {
             else if (t < 0.85) c = vec4(0.0, 0.0, 0.0, 0.22 * (t - 0.5) / 0.35);
             else c = vec4(0.0, 0.0, 0.0, 0.22 + 0.28 * (t - 0.85) / 0.15);
             if (uNight == 2) c.a *= 0.45;   // atlas: flatter, like a printed map
+            if (uNight == 3) c.a *= 0.15;   // TimeMap: almost flat
             o = c;
         } else if (d < 1.0 + edge) {
             float s = clamp(((q.x) - (q.y)) / 2.8 + 0.5, 0.0, 1.0);
             vec3 c = s < 0.6 ? mix(hex(91.0, 140.0, 255.0), hex(58.0, 79.0, 184.0), s / 0.6)
                              : mix(hex(58.0, 79.0, 184.0), hex(200.0, 65.0, 79.0), (s - 0.6) / 0.4);
-            o = uNight == 2 ? vec4(hex(70.0, 120.0, 132.0), 0.8) : vec4(c, 0.9);
+            o = uNight == 2 ? vec4(hex(70.0, 120.0, 132.0), 0.8) : uNight == 3 ? vec4(hex(150.0, 178.0, 192.0), 0.6) : vec4(c, 0.9);
         } else discard;
     }
 }"""

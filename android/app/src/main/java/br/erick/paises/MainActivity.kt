@@ -135,9 +135,16 @@ class MainActivity : ComponentActivity() {
             override fun events() = model.events()
             override fun labelMode() = model.labelMode()
             override fun atlas() = model.atlasOn()
+            override fun timemap() = model.timemapOn()
             override fun histFlags() = model.mode == Mode.HISTORY && model.histFlags
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
+            override fun leaders() = model.leaders()
+            override fun leaderPhotos() = model.leaderPhotos
+            // a ruler: the same card as the events, with the person's article (kind "lead")
+            override fun onLeader(p: LeaderPerson, card: LeaderCard) {
+                if (model.mode == Mode.HISTORY) model.eventCard = HistEvent(p.name, model.year, card.lon, card.lat, true, "lead", p.wiki, "${p.title} · ${card.place}")
+            }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
                 if (model.mode == Mode.HISTORY) { model.historyTap(sx, sy, host); host.redraw(); return }
                 val id = model.tapTarget(lon, lat, sx, sy, host)
@@ -171,7 +178,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, model.timemap, model.atlas, model.night, model.showLeaders, model.leaderPhotos) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.applyStyle(model.style(host.renderer.dotEntities))
@@ -305,7 +312,7 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
         val r = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { try { wikiSummary(w) } catch (_: Exception) { null } }
         if (r == null) failed = true else sum = r
     }
-    val (kindName, kindColor) = EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
+    val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
     Box(
         Modifier.fillMaxSize().background(Color(0x66000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { onClose() },
         contentAlignment = Alignment.BottomCenter,
@@ -331,12 +338,13 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
             sum?.image?.let { img ->
                 Spacer(Modifier.height(14.dp))
                 Image(img, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,
-                    modifier = Modifier.fillMaxWidth().height(170.dp).clip(RoundedCornerShape(14.dp)))
+                    alignment = if (e.kind == "lead") Alignment.TopCenter else Alignment.Center,
+                    modifier = Modifier.fillMaxWidth().height(if (e.kind == "lead") 230.dp else 170.dp).clip(RoundedCornerShape(14.dp)))
             }
             Spacer(Modifier.height(12.dp))
             when {
                 sum != null -> Text(sum!!.extract, color = Color(0xFFD5D9E2), fontSize = 15.sp, lineHeight = 21.sp)
-                failed -> Text(if (e.wiki == null) "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = 14.sp)
+                failed -> Text(if (e.wiki == null) if (e.kind == "lead") "Sem artigo da Wikipedia ligado a esta pessoa." else "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = 14.sp)
                 else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = 14.sp)
             }
             val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
@@ -464,6 +472,7 @@ private fun LayersPanel(model: AppModel, top: Dp) {
                 .padding(horizontal = 16.dp, vertical = 12.dp),
         ) {
             Text("Visual", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp)
+            ToggleRow("Estilo TimeMap (pastel, como o OldMapsOnline)", model.timemap) { model.toggleTimemap() }
             ToggleRow("Estilo atlas (claro)", model.atlas) { model.toggleAtlas() }
             ToggleRow("Modo noturno", model.night) { model.toggleNight() }
             Text("Cores", color = TextC, fontSize = 15.sp, modifier = Modifier.padding(top = 6.dp, bottom = 8.dp))
@@ -488,6 +497,8 @@ private fun LayersPanel(model: AppModel, top: Dp) {
             ToggleRow("Cidades e ano de fundação", model.showCities) { model.toggleCities() }
             ToggleRow("Eventos históricos (últimos $EVENT_SPAN anos)", model.showEvents) { model.toggleEvents() }
             ToggleRow("Bandeiras sobre os nomes", model.histFlags) { model.toggleHistFlags() }
+            ToggleRow("Líderes (cartões com cargo e anos)", model.showLeaders) { model.toggleLeaders() }
+            if (model.showLeaders) ToggleRow("Fotos dos líderes", model.leaderPhotos) { model.toggleLeaderPhotos() }
             Spacer(Modifier.height(6.dp))
             Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
             Spacer(Modifier.height(10.dp))

@@ -173,7 +173,14 @@ class GeoData(ctx: Context) {
     }
     private fun textOf(key: String, name: String, y: Int): String? = yearTexts[key]?.get(name)?.firstOrNull { y >= it.first && y <= it.second }?.third
     fun leaderOf(name: String, y: Int): String? = textOf("l", name, y)
-    /** every [year0, year1, leader] of a unit, in order */
+    /** every [year0, year1, leader] of a unit, in order ("l" = effective leader, "h" = head of state when someone else) */
+    fun leaderSpans(name: String, key: String = "l"): List<Triple<Int, Int, String>> = yearTexts[key]?.get(name) ?: emptyList()
+    /** portrait and article of the effective leader ("lp") or of the head of state ("hp"): "Commons file|en:Title", either part may be empty */
+    fun leaderPhoto(key: String, name: String, y: Int): Pair<String?, String?> {
+        val t = textOf(key, name, y) ?: return null to null
+        val (f, w) = t.split('|', limit = 2).let { it[0] to it.getOrElse(1) { "" } }
+        return f.ifEmpty { null } to w.ifEmpty { null }
+    }
     fun kindOf(name: String, y: Int): String? = textOf("t", name, y)
     /** sistema de governo (democracia presidencialista, monarquia parlamentarista...) */
     fun systemOf(name: String, y: Int): String? = textOf("g", name, y)
