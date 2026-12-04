@@ -243,38 +243,6 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         return eventCache
     }
-    /** History tab: layer of ruler cards (who led each big territory in the chosen year), like a historical atlas */
-    var showLeaders by mutableStateOf(prefs.getBoolean("leaders", false))
-    fun toggleLeaders() { showLeaders = !showLeaders; prefs.edit().putBoolean("leaders", showLeaders).apply() }
-    private var leaderKey = Int.MIN_VALUE
-    private var leaderCache: List<LeaderCard> = emptyList()
-    /** biggest territories first (the order they are drawn in) */
-    fun leaders(): List<LeaderCard> {
-        if (mode != Mode.HISTORY || !showLeaders) return emptyList()
-        if (leaderKey != year) {
-            leaderKey = year
-            val units = data.yearInfo(year).units.filter { it.name.isNotEmpty() }.sortedByDescending { it.sr }
-            leaderCache = units.mapNotNull { u ->
-                val spans = data.leaderSpans(u.name)
-                val i = spans.indexOfFirst { year >= it.first && year <= it.second }
-                if (i < 0) return@mapNotNull null
-                val (y0, y1, who) = spans[i]
-                // spans are the 31 Dec of each year in office: the term began in y0 when the year before had someone else (or no such
-                // territory); it ended in y1 + 1 when someone else follows then. Otherwise that end of the term is not known.
-                val startKnown = (i > 0 && spans[i - 1].second == y0 - 1) || yearsByBase[splitName(u.name).first]?.none { (y0 - 1) in it } == true
-                val endKnown = i + 1 < spans.size && spans[i + 1].first == y1 + 1
-                val years = when {
-                    y1 >= data.histTo -> if (startKnown) "desde ${yearLabel(y0)}" else "no cargo em ${yearLabel(year)}"
-                    startKnown && endKnown -> "${yearLabel(y0)}–${yearLabel(y1 + 1)}"
-                    startKnown -> "desde ${yearLabel(y0)}"
-                    endKnown -> "até ${yearLabel(y1 + 1)}"
-                    else -> "no cargo em ${yearLabel(year)}"
-                }
-                LeaderCard(who, data.titleOf(u.name, year) ?: "Líder", years, u.lon, u.lat, u.sr)
-            }.take(80)
-        }
-        return leaderCache
-    }
     /** History tab: the event whose card (Wikipedia summary) is open */
     var eventCard by mutableStateOf<HistEvent?>(null)
     /** History tab: the small panel with the look of the globe and the layers */

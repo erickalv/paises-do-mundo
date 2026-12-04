@@ -174,7 +174,6 @@ class GeoData(ctx: Context) {
     private fun textOf(key: String, name: String, y: Int): String? = yearTexts[key]?.get(name)?.firstOrNull { y >= it.first && y <= it.second }?.third
     fun leaderOf(name: String, y: Int): String? = textOf("l", name, y)
     /** every [year0, year1, leader] of a unit, in order */
-    fun leaderSpans(name: String): List<Triple<Int, Int, String>> = yearTexts["l"]?.get(name) ?: emptyList()
     fun kindOf(name: String, y: Int): String? = textOf("t", name, y)
     /** sistema de governo (democracia presidencialista, monarquia parlamentarista...) */
     fun systemOf(name: String, y: Int): String? = textOf("g", name, y)

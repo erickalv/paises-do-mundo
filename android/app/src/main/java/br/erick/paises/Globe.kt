@@ -126,9 +126,6 @@ class HistEvent(
     fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio)
 }
 
-/** A ruler card of the History layer: who led the territory in the chosen year, the title and the years in office */
-class LeaderCard(val name: String, val title: String, val years: String, val lon: Double, val lat: Double, val sr: Double)
-
 /** types of events: code to (name, colour) */
 val EVENT_KINDS = linkedMapOf(
     "pol" to ("Político" to 0xFF3D8BD4.toInt()),
@@ -143,7 +140,6 @@ interface GlobeListener {
     fun labels(): List<LabelItem>
     fun cities(): List<City> = emptyList()
     fun events(): List<HistEvent> = emptyList()
-    fun leaders(): List<LeaderCard> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     fun histFlags(): Boolean = false        // History tab: a small flag above each name (option, like an atlas)
     fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
@@ -506,44 +502,6 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
     private val evRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.WHITE }
-    // ruler cards (History): a small card with the name, the title and the years in office, pointing at the territory
-    private val ldBg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F2F4F1EA") }
-    private val ldStroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = d; color = Color.parseColor("#33000000") }
-    private val ldName = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#1E2230"); textSize = 12.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
-    private val ldSmall = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#5F6472"); textSize = 10.5f * d }
-    private val ldPath = Path()
-    private val ldRect = RectF()
-
-    private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>) {
-        val cam = host.cam
-        val pad = 6 * d
-        for (c in cards) {   // already biggest territory first
-            cam.project(c.lon, c.lat, tmp)
-            if (tmp[2] <= 0.1) continue
-            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
-            if (x < 0 || x > width || y < 0 || y > height) continue
-            val name = if (ldName.measureText(c.name) > 150 * d) c.name.take(22).trimEnd() + "…" else c.name
-            val tw = maxOf(ldName.measureText(name), ldSmall.measureText(c.title), ldSmall.measureText(c.years))
-            val w = pad * 1.4f + tw + pad * 1.4f
-            val h = 38 * d + pad * 2   // three lines of text
-            // the card sits above the label point, with a small pointer down to it
-            val left = (x - w / 2).coerceIn(4 * d, max(4 * d, width - w - 4 * d))
-            val top = y - h - 22 * d
-            val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 14 * d)
-            if (top < 0 || placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
-            placed += box
-            ldRect.set(left, top, left + w, top + h)
-            canvas.drawRoundRect(ldRect, 8 * d, 8 * d, ldBg)
-            val ax = x.coerceIn(left + 12 * d, left + w - 12 * d)
-            ldPath.reset(); ldPath.moveTo(ax - 5 * d, top + h - 0.5f); ldPath.lineTo(ax + 5 * d, top + h - 0.5f); ldPath.lineTo(ax, top + h + 6 * d); ldPath.close()
-            canvas.drawPath(ldPath, ldBg)
-            canvas.drawRoundRect(ldRect, 8 * d, 8 * d, ldStroke)
-            val tx = left + pad * 1.4f
-            canvas.drawText(name, tx, top + pad - ldName.ascent(), ldName)
-            canvas.drawText(c.title, tx, top + pad + 15 * d - ldSmall.ascent(), ldSmall)
-            canvas.drawText(c.years, tx, top + pad + 27 * d - ldSmall.ascent(), ldSmall)
-        }
-    }
     private val evText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F6D9B8"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
     private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
     private val evPath = Path()
@@ -627,8 +585,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val items = l.labels()
         val cities = l.cities()
         val events = l.events()
-        val leaders = l.leaders()
-        if (items.isEmpty() && cities.isEmpty() && events.isEmpty() && leaders.isEmpty()) return
+        if (items.isEmpty() && cities.isEmpty() && events.isEmpty()) return
         val mode = l.labelMode()
         flagsOn = l.histFlags()
         if (mode != 2) openKey = null
@@ -760,7 +717,6 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
-        drawLeaders(canvas, leaders, placed)
         drawEvents(canvas, events, placed)
         drawCities(canvas, cities, placed)
     }
