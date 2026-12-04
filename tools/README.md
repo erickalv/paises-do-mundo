@@ -19,7 +19,7 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 5. `node gen-hist-flags.mjs`: bandeiras históricas.
 6. `node build-android-assets.mjs PASTA_DE_SAIDA`: grava `globe.bin`, `entities.json`, `pieces.json`, `history.json`, `hist/` e `flags/`.
 7. `python3 gen-hist-leaders.py ARCHIGOS.tsv REIGN_leader_list.csv codelist.csv`: grava `leaders.json` (líderes, cargos, tipo de território e sistema de governo).
-8. `python3 religion/gen-religion.py [--report]`: grava `religion.json` (religião de cada território de 849 em diante, pelas regras e fontes de `religion/rules.txt`).
+8. `python3 religion/gen-religion.py [--report]`: grava `religion.json` (religião de cada território de 840 em diante, pelas regras e fontes de `religion/rules.txt`; `religion/natives.txt` lista os povos indígenas das camadas hist-na/sa/au).
 
 ## Arquivos
 

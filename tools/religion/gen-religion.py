@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Religion of each territory of the History tab, year by year (849 on), into android/app/src/main/assets/religion.json.
+"""Religion of each territory of the History tab, year by year (840 on, the first year of the History ruler), into android/app/src/main/assets/religion.json.
 
 Rule (shown in the app): the religion of the STATE: its official religion, or that of the ruler/dynasty where there was
 no formal one, or that of most of the people where the state is secular. In colonies and provinces ruled from outside,
@@ -7,6 +7,7 @@ the religion of most of the local people. Occupied or disputed land keeps the re
 Where this is not clear from the sources, the territory is left out ("-").
 
 rules.txt: one rule per line, "CODE | y0-y1 | regex" (regex searched in the territory name; "*" = every year).
+In place of a regex, "@file.txt" matches the exact names listed in that file (one per line, next to rules.txt).
 The first rule that matches the name and the year wins. Sources of each block are noted in rules.txt.
 
 Usage: python3 gen-religion.py [--report]
@@ -15,7 +16,7 @@ import json, re, sys, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(HERE, '..', '..', 'android', 'app', 'src', 'main', 'assets')
-FROM = 849
+FROM = 840
 
 LABELS = {
     'CAT': 'Cristianismo católico',
@@ -56,6 +57,9 @@ def read_rules(path):
         else:
             a, b = yr.split('-')
             y0, y1 = int(a), int(b)
+        if rx.startswith('@'):
+            names = [l.strip() for l in open(os.path.join(HERE, rx[1:]), encoding='utf-8') if l.strip()]
+            rx = '^(?:' + '|'.join(re.escape(x) for x in names) + ')$'
         rules.append((code, y0, y1, re.compile(rx), n))
     return rules
 
