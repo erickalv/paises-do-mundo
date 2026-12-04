@@ -24370,6 +24370,20 @@
    }
   },
   {
+   "key": "NA Nova França (vale do São Lourenço) | Canada",
+   "cut": {
+    "map": 1650,
+    "name": "New France",
+    "buffer": 0.3,
+    "iso": [
+     "CA-QC"
+    ],
+    "from": [
+     "Canada"
+    ]
+   }
+  },
+  {
    "key": "NA Aaniiih | Louisiana N | US-MT",
    "cut": {
     "map": 1600,
@@ -24416,7 +24430,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24454,7 +24471,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24492,7 +24512,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24530,7 +24553,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24568,7 +24594,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24606,7 +24635,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24644,7 +24676,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24682,7 +24717,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24720,7 +24758,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24836,7 +24877,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24900,7 +24944,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24938,7 +24985,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -24976,7 +25026,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25014,7 +25067,36 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
+    ]
+   }
+  },
+  {
+   "key": "NA Athabaskan | Rupert's Land | CA-YT",
+   "cut": {
+    "map": 1600,
+    "name": "Athabaskan",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso": [
+     "CA-YT"
+    ]
+   }
+  },
+  {
+   "key": "NA Athabaskan | Rupert's Land | CA-NT",
+   "cut": {
+    "map": 1600,
+    "name": "Athabaskan",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso": [
+     "CA-NT"
     ]
    }
   },
@@ -25052,7 +25134,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25090,7 +25175,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25141,7 +25229,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25179,7 +25270,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25230,7 +25324,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25281,7 +25378,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25319,7 +25419,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25357,7 +25460,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25395,7 +25501,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25433,7 +25542,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25484,7 +25596,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25522,7 +25637,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25560,7 +25678,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25650,7 +25771,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25714,7 +25838,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25765,7 +25892,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25803,7 +25933,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25841,7 +25974,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25879,7 +26015,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25917,7 +26056,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25955,7 +26097,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -25993,7 +26138,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26031,7 +26179,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26069,7 +26220,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26107,7 +26261,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26145,7 +26302,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26196,7 +26356,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26234,7 +26397,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26272,7 +26438,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26310,7 +26479,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26387,7 +26559,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26425,7 +26600,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26463,7 +26641,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26501,7 +26682,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26539,7 +26723,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26616,7 +26803,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26654,7 +26844,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26692,7 +26885,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26730,45 +26926,23 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
   {
-   "key": "NA Eyaq | Rupert's Land",
+   "key": "NA Eyaq | Rupert's Land | CA-YT",
    "cut": {
     "map": 1600,
     "name": "Eyaq",
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": [
-     "US-OH",
-     "US-IN",
-     "US-MI",
-     "US-IL",
-     "US-MO",
-     "US-AR",
-     "US-WI",
-     "US-IA",
-     "US-OR",
-     "US-MN",
-     "US-UT",
-     "US-WA",
-     "US-KS",
-     "US-NE",
-     "US-CO",
-     "US-NV",
-     "US-ND",
-     "US-SD",
-     "US-ID",
-     "US-AZ",
-     "US-MT",
-     "US-WY",
-     "US-KY",
-     "US-TN",
-     "US-OK",
-     "CA-ON"
+    "iso": [
+     "CA-YT"
     ]
    }
   },
@@ -26806,7 +26980,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26883,7 +27060,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26921,7 +27101,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -26959,7 +27142,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27010,7 +27196,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27048,7 +27237,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27151,45 +27343,23 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
   {
-   "key": "NA Inupiaq | Rupert's Land",
+   "key": "NA Inupiaq | Rupert's Land | CA-YT",
    "cut": {
     "map": 1600,
     "name": "Inupiaq",
     "from": [
      "Rupert's Land"
     ],
-    "iso_not": [
-     "US-OH",
-     "US-IN",
-     "US-MI",
-     "US-IL",
-     "US-MO",
-     "US-AR",
-     "US-WI",
-     "US-IA",
-     "US-OR",
-     "US-MN",
-     "US-UT",
-     "US-WA",
-     "US-KS",
-     "US-NE",
-     "US-CO",
-     "US-NV",
-     "US-ND",
-     "US-SD",
-     "US-ID",
-     "US-AZ",
-     "US-MT",
-     "US-WY",
-     "US-KY",
-     "US-TN",
-     "US-OK",
-     "CA-ON"
+    "iso": [
+     "CA-YT"
     ]
    }
   },
@@ -27266,7 +27436,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27304,7 +27477,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27342,7 +27518,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27380,7 +27559,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27470,7 +27652,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27508,7 +27693,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27559,7 +27747,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27597,7 +27788,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27674,7 +27868,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27712,7 +27909,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27750,7 +27950,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27788,7 +27991,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27826,7 +28032,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27864,7 +28073,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27902,7 +28114,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27940,7 +28155,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -27978,7 +28196,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28055,7 +28276,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28093,7 +28317,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28131,7 +28358,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28169,45 +28399,23 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
   {
-   "key": "NA Mi'kma'ki | Canada",
+   "key": "NA Mi'kma'ki | Canada | CA-QC",
    "cut": {
     "map": 1600,
     "name": "Mi'kma'ki",
     "from": [
      "Canada"
     ],
-    "iso_not": [
-     "US-OH",
-     "US-IN",
-     "US-MI",
-     "US-IL",
-     "US-MO",
-     "US-AR",
-     "US-WI",
-     "US-IA",
-     "US-OR",
-     "US-MN",
-     "US-UT",
-     "US-WA",
-     "US-KS",
-     "US-NE",
-     "US-CO",
-     "US-NV",
-     "US-ND",
-     "US-SD",
-     "US-ID",
-     "US-AZ",
-     "US-MT",
-     "US-WY",
-     "US-KY",
-     "US-TN",
-     "US-OK",
-     "CA-ON"
+    "iso": [
+     "CA-QC"
     ]
    }
   },
@@ -28245,7 +28453,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28322,7 +28533,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28360,45 +28574,23 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
   {
-   "key": "NA Montagnais Innu | Canada",
+   "key": "NA Montagnais Innu | Canada | CA-QC",
    "cut": {
     "map": 1600,
     "name": "Montagnais Innu",
     "from": [
      "Canada"
     ],
-    "iso_not": [
-     "US-OH",
-     "US-IN",
-     "US-MI",
-     "US-IL",
-     "US-MO",
-     "US-AR",
-     "US-WI",
-     "US-IA",
-     "US-OR",
-     "US-MN",
-     "US-UT",
-     "US-WA",
-     "US-KS",
-     "US-NE",
-     "US-CO",
-     "US-NV",
-     "US-ND",
-     "US-SD",
-     "US-ID",
-     "US-AZ",
-     "US-MT",
-     "US-WY",
-     "US-KY",
-     "US-TN",
-     "US-OK",
-     "CA-ON"
+    "iso": [
+     "CA-QC"
     ]
    }
   },
@@ -28436,7 +28628,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28474,7 +28669,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28512,45 +28710,23 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
   {
-   "key": "NA Naskapi Innu | Canada",
+   "key": "NA Naskapi Innu | Canada | CA-QC",
    "cut": {
     "map": 1600,
     "name": "Naskapi Innu",
     "from": [
      "Canada"
     ],
-    "iso_not": [
-     "US-OH",
-     "US-IN",
-     "US-MI",
-     "US-IL",
-     "US-MO",
-     "US-AR",
-     "US-WI",
-     "US-IA",
-     "US-OR",
-     "US-MN",
-     "US-UT",
-     "US-WA",
-     "US-KS",
-     "US-NE",
-     "US-CO",
-     "US-NV",
-     "US-ND",
-     "US-SD",
-     "US-ID",
-     "US-AZ",
-     "US-MT",
-     "US-WY",
-     "US-KY",
-     "US-TN",
-     "US-OK",
-     "CA-ON"
+    "iso": [
+     "CA-QC"
     ]
    }
   },
@@ -28588,7 +28764,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28626,7 +28805,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28664,7 +28846,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28715,7 +28900,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28779,7 +28967,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28856,7 +29047,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -28907,7 +29101,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29075,7 +29272,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29113,7 +29313,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29164,7 +29367,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29228,7 +29434,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29266,7 +29475,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29304,7 +29516,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29355,7 +29570,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29393,7 +29611,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29431,7 +29652,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29469,7 +29693,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29572,7 +29799,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29610,7 +29840,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29700,7 +29933,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29738,7 +29974,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29776,7 +30015,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -29944,7 +30186,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30001,44 +30246,6 @@
    }
   },
   {
-   "key": "NA Subarctic forest hunter-gatherers | Canada",
-   "cut": {
-    "map": 1600,
-    "name": "Subarctic forest hunter-gatherers",
-    "from": [
-     "Canada"
-    ],
-    "iso_not": [
-     "US-OH",
-     "US-IN",
-     "US-MI",
-     "US-IL",
-     "US-MO",
-     "US-AR",
-     "US-WI",
-     "US-IA",
-     "US-OR",
-     "US-MN",
-     "US-UT",
-     "US-WA",
-     "US-KS",
-     "US-NE",
-     "US-CO",
-     "US-NV",
-     "US-ND",
-     "US-SD",
-     "US-ID",
-     "US-AZ",
-     "US-MT",
-     "US-WY",
-     "US-KY",
-     "US-TN",
-     "US-OK",
-     "CA-ON"
-    ]
-   }
-  },
-  {
    "key": "NA Subarctic forest hunter-gatherers | Canada | CA-ON",
    "cut": {
     "map": 1600,
@@ -30048,6 +30255,19 @@
     ],
     "iso": [
      "CA-ON"
+    ]
+   }
+  },
+  {
+   "key": "NA Subarctic forest hunter-gatherers | Canada | CA-QC",
+   "cut": {
+    "map": 1600,
+    "name": "Subarctic forest hunter-gatherers",
+    "from": [
+     "Canada"
+    ],
+    "iso": [
+     "CA-QC"
     ]
    }
   },
@@ -30085,7 +30305,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30123,7 +30346,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30161,7 +30387,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30199,7 +30428,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30237,7 +30469,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30275,7 +30510,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30313,7 +30551,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30351,7 +30592,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30389,7 +30633,23 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
+    ]
+   }
+  },
+  {
+   "key": "NA T'atsaot'ine | Rupert's Land | CA-NT",
+   "cut": {
+    "map": 1600,
+    "name": "T'atsaot'ine",
+    "from": [
+     "Rupert's Land"
+    ],
+    "iso": [
+     "CA-NT"
     ]
    }
   },
@@ -30427,7 +30687,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30465,7 +30728,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30503,7 +30769,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30541,7 +30810,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30592,7 +30864,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30682,7 +30957,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30720,7 +30998,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30758,7 +31039,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30796,7 +31080,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30834,7 +31121,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30872,7 +31162,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30910,7 +31203,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -30987,7 +31283,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31038,7 +31337,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31076,7 +31378,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31140,7 +31445,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31269,7 +31577,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31320,7 +31631,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31371,7 +31685,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31409,7 +31726,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31447,7 +31767,10 @@
      "US-KY",
      "US-TN",
      "US-OK",
-     "CA-ON"
+     "CA-ON",
+     "CA-QC",
+     "CA-YT",
+     "CA-NT"
     ]
    }
   },
@@ -31907,6 +32230,74 @@
     ],
     "from": [
      "Canada"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Canada | CA-QC",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "CA-QC"
+    ],
+    "from": [
+     "Canada"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | United States of America | CA-YT",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "CA-YT"
+    ],
+    "from": [
+     "United States of America"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Rupert's Land | CA-YT",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "CA-YT"
+    ],
+    "from": [
+     "Rupert's Land"
+    ]
+   }
+  },
+  {
+   "key": "NA Povos indígenas | Rupert's Land | CA-NT",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "iso": [
+     "CA-NT"
+    ],
+    "from": [
+     "Rupert's Land"
     ]
    }
   },
@@ -37062,20 +37453,20 @@
    }
   },
   {
-   "key": "HB c23 | French West Africa",
-   "cut": {
-    "cell": "c23",
-    "from": [
-     "French West Africa"
-    ]
-   }
-  },
-  {
    "key": "HB c23 | Mauritania",
    "cut": {
     "cell": "c23",
     "from": [
      "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "HB c23 | French West Africa",
+   "cut": {
+    "cell": "c23",
+    "from": [
+     "French West Africa"
     ]
    }
   },

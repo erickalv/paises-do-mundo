@@ -32,6 +32,9 @@ hb = json.load(open(f"dl/hb/world_{MAP}.geojson"))
 inca = unary_union([shape(f["geometry"]).buffer(0) for f in json.load(open("dl/hb/world_1530.geojson"))["features"] if f["properties"].get("NAME") == "Inca Empire"])
 si = [s["y"] for s in HIST["snaps"]].index(1900)
 eras = [e for e in HIST["eras"] if e["s"] == si]
+# até que ano a regra geral vale: na América do Norte, terra que o nosso mapa deixa sem nome depois de 1600 (oeste e norte do
+# Canadá antes da Terra de Rupert, em 2/mai/1670, e da Colúmbia Britânica) continua com os povos do mapa de 1600
+GEN_TO = {"na": 1899}.get(REG, 1599)
 MIN_AREA = 0.4  # graus²: povos e pedaços menores ficam com a unidade de origem
 PLACE = re.compile(r"povos indígenas|outros povos|Reino de Cusco|povos$|^\?$")
 INCA = re.compile(r"Império Inca")
@@ -74,6 +77,18 @@ GROUPS_NA = {f"US-{st}": ([f"US-{st}"], [[1400, y - 1, None]]) for st, y in NA_U
 # "Indian Territory"). Antes de 1834, os povos do mapa de 1600.
 GROUPS_NA["US-OK"] = (["US-OK"], [[1400, 1833, None], [1834, 1889, "Território Indígena (cherokees, creeks, choctaws, chickasaws, seminoles e outros)"]])
 GROUPS_NA["CA-ON"] = (["CA-ON"], [[1400, 1790, None]])  # Ontário: Alto Canadá criado em 26/dez/1791 (en.wikipedia "Upper Canada")
+# Quebec: a Nova França de fato era o vale do São Lourenço (polígono "New France" dos mapas de 1650 e 1700 do historical-basemaps);
+# alargado em 0,3° porque o polígono é grosseiro e deixa de fora Montreal (1642) e Tadoussac; o resto da província fica com os povos do mapa de 1600 até o Tratado de Paris (10/fev/1763, en.wikipedia "Treaty of Paris (1763)").
+# O vale é cortado antes (PRECUT) e fica com a unidade de origem (posto de Tadoussac em 1600, Québec fundada em 3/jul/1608, en.wikipedia
+# "Tadoussac", "Quebec City"); antes de 1600 ele tem o povo do mapa de 1600 que o cobre.
+GROUPS_NA["CA-QC"] = (["CA-QC"], [[1400, 1762, None]])
+# Yukon e Territórios do Noroeste: a Terra de Rupert era a bacia da Baía de Hudson; o vale do Mackenzie e o Yukon (bacia do Ártico
+# e do Pacífico) eram o "Território do Noroeste", só licenciado à companhia em 1821, e passaram ao Canadá em 15/jul/1870
+# (en.wikipedia "Rupert's Land", "North-Western Territory"). Lá ficam os povos do mapa de 1600 até 1869.
+GROUPS_NA["CA-YT"] = (["CA-YT"], [[1400, 1869, None]])
+GROUPS_NA["CA-NT"] = (["CA-NT"], [[1400, 1869, None]])
+PRECUT_NA = [("NA Nova França (vale do São Lourenço) | Canada", {"map": 1650, "name": "New France", "buffer": 0.3, "iso": ["CA-QC"], "from": ["Canada"]},
+              "Canada", [[1400, 1599, "Caçadores-coletores da floresta subártica"]])]
 REST = "Povos indígenas"
 # no sul do Ontário viviam wendats, neutros e outros povos que o mapa de 1600 não tem: lá a mancha subártica fica sem nome de povo
 GLABEL = {("CA-ON", "Subarctic forest hunter-gatherers"): REST}
@@ -113,6 +128,8 @@ GSHP = {g: unary_union([adm[i] for i in isos]) for g, (isos, _) in GROUPS.items(
 GSHP_ALL = unary_union(list(GSHP.values()))
 ALL_G = [i for isos, _ in GROUPS.values() for i in isos]
 entries, rows = [], []
+for k, c, parent, rr in (PRECUT_NA if REG == "na" else []):  # cortes que vêm antes dos povos
+    entries.append({"key": k, "cut": c}); rows.append([k, parent, rr])
 for n, s in sorted(groups.items()):
     share = {}
     for i in tree.query(s, predicate="intersects"):
@@ -128,7 +145,7 @@ for n, s in sorted(groups.items()):
         gen = []
         for e in eras:
             nm = e["u"][e["m"][pidx]][0] or "?"
-            for y in range(max(e["y0"], 1400), min(e["y1"], 1599) + 1):
+            for y in range(max(e["y0"], 1400), min(e["y1"], GEN_TO) + 1):
                 if PLACE.search(nm) or (INCA.search(nm) and not in_inca): gen.append(y)
         label = LABEL.get(n, n)
         pieces = [(None, s.difference(GSHP_ALL))] + [(g, s.intersection(GSHP[g])) for g in GROUPS]
