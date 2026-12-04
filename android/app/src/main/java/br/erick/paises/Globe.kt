@@ -145,6 +145,7 @@ interface GlobeListener {
     fun events(): List<HistEvent> = emptyList()
     fun leaders(): List<LeaderCard> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
+    fun histFlags(): Boolean = false        // History tab: a small flag above each name (option, like an atlas)
     fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
@@ -488,6 +489,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val nameText = Paint(text).apply { textAlign = Paint.Align.CENTER }
     private val nameHalo = Paint(nameText).apply { style = Paint.Style.STROKE; strokeWidth = 3.2f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
     private val nameSub = Paint(subText).apply { textAlign = Paint.Align.CENTER; textSize = 11f * d }
+    private var flagsOn = false
     private val nameW = LruCache<String, Float>(1500)   // width of each name, kept between frames
     private val nameSubHalo = Paint(nameSub).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
     private val nameColor = nameText.color; private val nameSubColor = nameSub.color
@@ -638,6 +640,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val leaders = l.leaders()
         if (items.isEmpty() && cities.isEmpty() && events.isEmpty() && leaders.isEmpty()) return
         val mode = l.labelMode()
+        flagsOn = l.histFlags()
         if (mode != 2) openKey = null
         useAtlas(mode == 2 && l.atlas())
         val R = cam.r
@@ -668,12 +671,19 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val lh = nameText.textSize
                 val sl = nameSub.textSize + 2 * d
                 val sh = lines.size * sl
+                val fb = if (flagsOn) flag(it.flag) else null
+                val fH = if (fb != null) 13 * d + 3 * d else 0f   // optional small flag above the name
                 val cx = tmp[0].toFloat()
-                val top = (tmp[1] - (lh + sh) / 2).toFloat()
+                val top = (tmp[1] - (lh + sh - fH) / 2).toFloat()
                 val bw = max(nw, lines.maxOfOrNull { l -> nameW.get("\u0002" + l) ?: 0f } ?: 0f)
-                val box = floatArrayOf(cx - bw / 2 - 3 * d, top - 3 * d, cx + bw / 2 + 3 * d, top + lh + sh + 3 * d)
+                val box = floatArrayOf(cx - bw / 2 - 3 * d, top - fH - 3 * d, cx + bw / 2 + 3 * d, top + lh + sh + 3 * d)
                 if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
                 placed += box
+                if (fb != null) {
+                    rect.set(cx - 9 * d, top - fH, cx + 9 * d, top - 3 * d)
+                    canvas.drawRect(rect.left - 0.6f * d, rect.top - 0.6f * d, rect.right + 0.6f * d, rect.bottom + 0.6f * d, flagBorder)
+                    canvas.drawBitmap(fb, null, rect, bmpPaint)
+                }
                 val by = top - nameText.ascent()
                 canvas.drawText(it.name, cx, by, nameHalo); canvas.drawText(it.name, cx, by, nameText)
                 lines.forEachIndexed { k, l ->

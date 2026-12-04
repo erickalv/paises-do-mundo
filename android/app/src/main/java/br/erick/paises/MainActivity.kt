@@ -136,6 +136,7 @@ class MainActivity : ComponentActivity() {
             override fun leaders() = model.leaders()
             override fun labelMode() = model.labelMode()
             override fun atlas() = model.atlasOn()
+            override fun histFlags() = model.mode == Mode.HISTORY && model.histFlags
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
@@ -171,7 +172,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.showLeaders) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.showLeaders, model.histFlags) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.applyStyle(model.style(host.renderer.dotEntities))
@@ -488,6 +489,7 @@ private fun LayersPanel(model: AppModel, top: Dp) {
             ToggleRow("Cidades e ano de fundação", model.showCities) { model.toggleCities() }
             ToggleRow("Eventos históricos (últimos $EVENT_SPAN anos)", model.showEvents) { model.toggleEvents() }
             ToggleRow("Líderes (nome, cargo e anos no cargo)", model.showLeaders) { model.toggleLeaders() }
+            ToggleRow("Bandeiras sobre os nomes", model.histFlags) { model.toggleHistFlags() }
             Spacer(Modifier.height(6.dp))
             Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
             Spacer(Modifier.height(10.dp))

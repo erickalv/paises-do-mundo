@@ -199,6 +199,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var atlas by mutableStateOf(prefs.getBoolean("atlas", false))
     fun toggleAtlas() { atlas = !atlas; if (atlas && night) { night = false; prefs.edit().putBoolean("night", false).apply() }; prefs.edit().putBoolean("atlas", atlas).apply(); styleVersion++ }
     /** atlas style is on and shown (History tab only) */
+    /** History tab: a small flag above each territory's name (an option; flags are otherwise only for the game and the tapped place) */
+    var histFlags by mutableStateOf(prefs.getBoolean("histFlags", false))
+    fun toggleHistFlags() { histFlags = !histFlags; prefs.edit().putBoolean("histFlags", histFlags).apply() }
     fun atlasOn() = mode == Mode.HISTORY && atlas && !night
     /** History tab: colour of the land (neutral, one colour per territory, or the colour of the power that rules it) */
     var colorMode by mutableStateOf(ColorMode.entries.getOrNull(prefs.getInt("colorMode", 0)) ?: ColorMode.NEUTRAL)
