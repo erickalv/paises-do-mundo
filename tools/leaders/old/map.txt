@@ -183,7 +183,7 @@ AQ|^Confederação Aq Qoyunlu$|1468|1477
 AQ|^Iraque \(Aq Qoyunlu\)$|1468|1477
 SRB|^Despotado da Sérvia$|800|1458
 BOS|^Reino da Bósnia$|800|1462
-MAM|^Sultanato Mameluco$|800|1495
+MAM|^Sultanato Mameluco$|800|1516
 DEL|^Sultanato de Délhi \(dinastia Lodi\)$|1451|1525
 BAH|^Sultanato Bahmani$|800|1481
 AYU|^Reino de Ayutthaya \(Sião\)$|800|1766
@@ -344,3 +344,5 @@ AYY|^Sultanato Aiúbida$|1171|1249
 JER|^Reino de Jerusalém$|1099|1186
 DIR|^Emirado de Diriyah \(Primeiro Estado Saudita\)$|1744|1817
 BAB|^Ducado da Áustria \(Babenberg\)$|1156|1245
+MMH|^Reino de Hanthawaddy \((Martaban|Donwun)\)$|1287|1368
+MMH|^Reino de Hanthawaddy Restaurado$|1740|1756

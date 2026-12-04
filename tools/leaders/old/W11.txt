@@ -163,3 +163,34 @@ GHO|1380-01-01|1395|Toqtamis|Cã
 GHO|1397-01-01|1399|Temur Qutlugh (Edigu de fato)|Cã
 GHO|1422-01-01|1427|Baraq|Cã
 GHO|1428-01-01|1433|Ulugh Muhammad|Cã
+# Mamelucos: Mamluk Sultanate (al-Ghawri 1501–24/ago/1516; Tumanbay II 10/out/1516–13/abr/1517)
+MAM|1501-01-01|1516-08-24|Qansuh al-Ghawri|Sultão mameluco
+MAM|1516-10-10|1517-04-13|Tumanbay II|Sultão mameluco
+# Lituânia: List of Lithuanian monarchs
+LT|1345-01-01|1377-05|Algirdas|Grão-Duque
+LT|1377-05|1381-08|Jogaila (Vladislau II Jagelão)|Grão-Duque
+LT|1381-08|1382-08-03|Kęstutis|Grão-Duque
+LT|1382-08-03|1392|Jogaila (Vladislau II Jagelão)|Grão-Duque
+# Ava e Hanthawaddy: List of Burmese monarchs
+MMA|1364-04|1367-09-03|Thado Minbya|Rei
+MMA|1367-09-05|1400-04|Swa Saw Ke|Rei
+MMA|1400-04|1400-11|Tarabya|Rei
+MMA|1400-11-25|1421-10|Minkhaung I|Rei
+MMA|1421-10|1425-08|Thihathu|Rei
+MMA|1425-11-09|1426-05-16|Kale Kye-Taung Nyo|Rei
+MMA|1426-05-16|1439-04|Mohnyin Thado|Rei
+MMA|1439-04-26|1442-01|Minye Kyawswa I|Rei
+MMH|1287-01-30|1307-01-14|Wareru|Rei
+MMH|1307-01-28|1311-03|Hkun Law|Rei
+MMH|1311-04-10|1323-09|Saw O|Rei
+MMH|1323-09-28|1330-04|Saw Zein|Rei
+MMH|1330-06|1348|Binnya E Law|Rei
+MMH|1348-01-01|1384-01-02|Binnya U|Rei
+MMH|1384-01-04|1421-12|Razadarit|Rei
+MMH|1421-12-29|1424|Binnya Dhammaraza|Rei
+MMH|1424-01-01|1446-09|Binnya Ran I|Rei
+MMH|1446-09|1451-05-30|Binnya Waru|Rei
+MMH|1451-05-30|1453-06|Binnya Kyan|Rei
+MMH|1453-06|1454-01|Leik Munhtaw|Rei
+MMH|1740-12-08|1747-01|Smim Htaw Buddhaketi|Rei
+MMH|1747-01|1757-05-06|Binnya Dala|Rei
