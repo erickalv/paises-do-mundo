@@ -506,19 +506,17 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
     private val evRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.WHITE }
-    // ruler cards (History): a small card with a portrait placeholder, the name, the title and the years in office, pointing at the territory
+    // ruler cards (History): a small card with the name, the title and the years in office, pointing at the territory
     private val ldBg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F2F4F1EA") }
     private val ldStroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = d; color = Color.parseColor("#33000000") }
     private val ldName = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#1E2230"); textSize = 12.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
     private val ldSmall = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#5F6472"); textSize = 10.5f * d }
-    private val ldAvatar = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#C9CCD3") }
-    private val ldAvatarFg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F5F7") }
     private val ldPath = Path()
     private val ldRect = RectF()
 
     private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
-        val av = 30 * d; val pad = 6 * d
+        val pad = 6 * d
         for (c in cards) {   // already biggest territory first
             cam.project(c.lon, c.lat, tmp)
             if (tmp[2] <= 0.1) continue
@@ -526,8 +524,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             if (x < 0 || x > width || y < 0 || y > height) continue
             val name = if (ldName.measureText(c.name) > 150 * d) c.name.take(22).trimEnd() + "…" else c.name
             val tw = maxOf(ldName.measureText(name), ldSmall.measureText(c.title), ldSmall.measureText(c.years))
-            val w = pad + av + pad + tw + pad * 1.4f
-            val h = av + pad * 2
+            val w = pad * 1.4f + tw + pad * 1.4f
+            val h = 38 * d + pad * 2   // three lines of text
             // the card sits above the label point, with a small pointer down to it
             val left = (x - w / 2).coerceIn(4 * d, max(4 * d, width - w - 4 * d))
             val top = y - h - 22 * d
@@ -540,15 +538,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             ldPath.reset(); ldPath.moveTo(ax - 5 * d, top + h - 0.5f); ldPath.lineTo(ax + 5 * d, top + h - 0.5f); ldPath.lineTo(ax, top + h + 6 * d); ldPath.close()
             canvas.drawPath(ldPath, ldBg)
             canvas.drawRoundRect(ldRect, 8 * d, 8 * d, ldStroke)
-            // portrait placeholder: a grey silhouette
-            ldRect.set(left + pad, top + pad, left + pad + av, top + pad + av)
-            canvas.drawRoundRect(ldRect, 4 * d, 4 * d, ldAvatar)
-            val cx = left + pad + av / 2
-            canvas.drawCircle(cx, top + pad + av * 0.38f, av * 0.2f, ldAvatarFg)
-            ldRect.set(cx - av * 0.34f, top + pad + av * 0.64f, cx + av * 0.34f, top + pad + av * 1.25f)
-            canvas.save(); canvas.clipRect(left + pad, top + pad, left + pad + av, top + pad + av)
-            canvas.drawOval(ldRect, ldAvatarFg); canvas.restore()
-            val tx = left + pad + av + pad
+            val tx = left + pad * 1.4f
             canvas.drawText(name, tx, top + pad - ldName.ascent(), ldName)
             canvas.drawText(c.title, tx, top + pad + 15 * d - ldSmall.ascent(), ldSmall)
             canvas.drawText(c.years, tx, top + pad + 27 * d - ldSmall.ascent(), ldSmall)
