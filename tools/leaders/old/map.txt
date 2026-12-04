@@ -338,3 +338,9 @@ ALMO|^Califado Almóada$|1147|1247
 ZUN|^Canato Zungar$|1680|1754
 KHO|^Canato Khoshut \(Tibete\)$|1642|1716
 HAM|^Magrebe central \(Reino Hamádida\)$|1014|1151
+CORD|^Califado de Córdoba$|929|1030
+NAS|^Emirado de Granada \(nasridas\)$|1238|1491
+AYY|^Sultanato Aiúbida$|1171|1249
+JER|^Reino de Jerusalém$|1099|1186
+DIR|^Emirado de Diriyah \(Primeiro Estado Saudita\)$|1744|1817
+BAB|^Ducado da Áustria \(Babenberg\)$|1156|1245

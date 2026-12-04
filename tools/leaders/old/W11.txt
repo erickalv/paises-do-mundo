@@ -83,3 +83,83 @@ DEL|1394-03-08|1395|Nasiruddin Mahmud Shah|Sultão
 DEL|1395-01-01|1399|NONE|-
 DEL|1489-07-17|1517-11-21|Sikandar Lodi|Sultão de Délhi
 DEL|1517-11-21|1526-04-21|Ibrahim Lodi|Sultão de Délhi
+# Califado de Córdoba: Hisham II (infobox); depois de 1009, guerra civil (fitna) até 1031
+CORD|0929-01-16|0961-10-15|Abderramão III|Califa
+CORD|0961-10-15|0976-10-16|Aláqueme II|Califa
+CORD|0976-10-16|1009-02-15|Hixame II|Califa
+CORD|1009-02-15|1031|NONE|-
+CORD|1010-07-23|1013-04-19|Hixame II|Califa
+# Granada: Nasrid dynasty (trocas no ano sem data e reinos rivais ficam vazios)
+NAS|1238-01-01|1273-01-22|Maomé I|Sultão
+NAS|1273-01-22|1302-04-08|Maomé II|Sultão
+NAS|1302-04-08|1309-03-14|Maomé III|Sultão
+NAS|1309-03-14|1314-02-08|Nasr|Sultão
+NAS|1314-02-08|1325-07-08|Ismail I|Sultão
+NAS|1325-07-08|1333-08-25|Maomé IV|Sultão
+NAS|1333-08-25|1354-10-19|Iúçufe I|Sultão
+NAS|1354-10-19|1359-08-23|Maomé V|Sultão
+NAS|1359-08-23|1360-06|Ismail II|Sultão
+NAS|1360-07-13|1362-04|Maomé VI|Sultão
+NAS|1362-04|1391-01-16|Maomé V|Sultão
+NAS|1391-01-16|1392-10-05|Iúçufe II|Sultão
+NAS|1392-10-05|1408-05-13|Maomé VII|Sultão
+NAS|1408-05-13|1417|Iúçufe III|Sultão
+NAS|1417-01-01|1419|Maomé VIII|Sultão
+NAS|1419-01-01|1427|Maomé IX|Sultão
+NAS|1427-01-01|1429|Maomé VIII|Sultão
+NAS|1429-01-01|1430|NONE|-
+NAS|1430-01-01|1445|Maomé IX|Sultão
+NAS|1445-01-01|1447|NONE|-
+NAS|1447-01-01|1453|Maomé IX|Sultão
+NAS|1453-01-01|1454|Maomé X|Sultão
+NAS|1454-01-01|1455|Saad|Sultão
+NAS|1455-01-01|1456|NONE|-
+NAS|1456-01-01|1462|Saad|Sultão
+NAS|1462-01-01|1463|Ismail IV|Sultão
+NAS|1463-01-01|1464|Saad|Sultão
+NAS|1464-01-01|1482|Abul Haçane Ali (Muley Hacém)|Sultão
+NAS|1482-01-01|1483|NONE|-
+NAS|1483-01-01|1485|Abul Haçane Ali (Muley Hacém)|Sultão
+NAS|1485-01-01|1486|Maomé XII (El Zagal)|Sultão
+NAS|1486-01-01|1490|NONE|-
+NAS|1490-01-01|1492-01-02|Maomé XI (Boabdil)|Sultão
+# Aiúbidas: Ayyubid dynasty (sultões do Egito; Saladino sultão desde 1174)
+AYY|1171-01-01|1174|NONE|-
+AYY|1174-01-01|1193|Saladino|Sultão
+AYY|1193-01-01|1198|Alaziz Otomão|Sultão
+AYY|1198-01-01|1200|Almançor Maomé|Sultão
+AYY|1200-01-01|1218|Aladil I|Sultão
+AYY|1218-01-01|1238|Alcamil|Sultão
+AYY|1238-01-01|1240|Aladil II|Sultão
+AYY|1240-01-01|1249|Assalih Aiube|Sultão
+AYY|1249-01-01|1250|NONE|-
+# Jerusalém: King of Jerusalem (governos conjuntos ficam vazios)
+JER|1099-01-01|1100|Godofredo de Bulhão|Defensor do Santo Sepulcro
+JER|1100-01-01|1118|Balduíno I|Rei
+JER|1118-01-01|1131|Balduíno II|Rei
+JER|1131-01-01|1152|NONE|-
+JER|1152-01-01|1163|Balduíno III|Rei
+JER|1163-01-01|1174|Amalrico I|Rei
+JER|1174-01-01|1185|Balduíno IV|Rei
+JER|1185-01-01|1186|Balduíno V|Rei
+JER|1186-01-01|1187|NONE|-
+# Primeiro Estado Saudita: Emirate of Diriyah
+DIR|1744-01-01|1765|Maomé ibne Saud|Emir
+DIR|1765-01-01|1803|Abdalazize ibne Maomé|Emir
+DIR|1803-01-01|1814|Saud ibne Abdalazize|Emir
+DIR|1814-01-01|1818|Abdalá ibne Saud|Emir
+# Áustria (Babenberg): House of Babenberg (Leopoldo V morreu em 31/dez/1194)
+BAB|1156-01-01|1177|Henrique II Jasomirgott|Duque
+BAB|1177-01-01|1194|Leopoldo V|Duque
+BAB|1194-01-01|1195|NONE|-
+BAB|1195-01-01|1198|Frederico I|Duque
+BAB|1198-01-01|1230|Leopoldo VI|Duque
+BAB|1230-01-01|1246|Frederico II|Duque
+# Horda de Ouro: List of khans of the Golden Horde (a própria lista diz que as datas são contraditórias; só os reinados estáveis)
+GHO|1236-01-01|1255|Batu|Cã
+GHO|1257-01-01|1266|Berke|Cã
+GHO|1357-01-01|1359|Berdi Beg|Cã
+GHO|1380-01-01|1395|Toqtamis|Cã
+GHO|1397-01-01|1399|Temur Qutlugh (Edigu de fato)|Cã
+GHO|1422-01-01|1427|Baraq|Cã
+GHO|1428-01-01|1433|Ulugh Muhammad|Cã
