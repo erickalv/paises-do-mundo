@@ -194,3 +194,26 @@ MMH|1451-05-30|1453-06|Binnya Kyan|Rei
 MMH|1453-06|1454-01|Leik Munhtaw|Rei
 MMH|1740-12-08|1747-01|Smim Htaw Buddhaketi|Rei
 MMH|1747-01|1757-05-06|Binnya Dala|Rei
+# Corásmia: Khwarazmian Empire (Tekish 1172–1200; tomou Gurganj em dez/1172, então 1172 vazio)
+KHW|1173-01-01|1200|Tekish|Xá da Corásmia
+KHW|1200-01-01|1221|Maomé II|Xá da Corásmia
+# Gúridas: Ghurid dynasty
+GHU|1149-01-01|1161|Aladim Huceine|Sultão
+GHU|1161-01-01|1163|Saifadim Maomé|Sultão
+GHU|1163-01-01|1203|Giassadim Maomé|Sultão
+GHU|1203-01-01|1206|Maomé de Gor|Sultão
+GHU|1206-01-01|1212|Giassadim Mamude|Sultão
+GHU|1212-01-01|1213|Baadim Sam III|Sultão
+GHU|1213-01-01|1214|Aladim Atsiz|Sultão
+GHU|1214-01-01|1215|Aladim Ali|Sultão
+# Samânidas: Samanid Empire (rivais em 947 e 992 ficam vazios)
+SAMN|0875-01-01|892|Nasr I|Emir
+SAMN|0943-01-01|947|Nuh I|Emir
+SAMN|0947-01-01|948|NONE|-
+SAMN|0948-01-01|954|Nuh I|Emir
+SAMN|0954-01-01|961|Abdal Malique I|Emir
+SAMN|0961-01-01|976|Mançor I|Emir
+SAMN|0976-01-01|992|Nuh II|Emir
+SAMN|0992-01-01|993|NONE|-
+SAMN|0993-01-01|997|Nuh II|Emir
+SAMN|0997-01-01|999|Mançor II|Emir

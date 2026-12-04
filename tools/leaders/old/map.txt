@@ -346,3 +346,5 @@ DIR|^Emirado de Diriyah \(Primeiro Estado Saudita\)$|1744|1817
 BAB|^Ducado da Áustria \(Babenberg\)$|1156|1245
 MMH|^Reino de Hanthawaddy \((Martaban|Donwun)\)$|1287|1368
 MMH|^Reino de Hanthawaddy Restaurado$|1740|1756
+KHW|^Império Corásmio$|1172|1219
+GHU|^Sultanato Gúrida$|1149|1215
