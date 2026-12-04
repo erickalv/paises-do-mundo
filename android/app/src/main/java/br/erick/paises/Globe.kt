@@ -116,8 +116,24 @@ class LabelItem(
  *  [yearText] replaces the plain year when the date is approximate or traditional ("c. 1100"). */
 class City(val name: String, val year: Int, val lon: Double, val lat: Double, val end: Int = Int.MAX_VALUE, val yearText: String? = null)
 
-/** A historical event of the History layer (assets/events.json, years checked on Wikipedia); [recent] = it happened in the chosen year */
-class HistEvent(val name: String, val year: Int, val lon: Double, val lat: Double, val recent: Boolean = false)
+/** A historical event of the History layer (assets/events.json, years from Wikipedia/Wikidata); [recent] = it happened in the chosen year;
+ *  [kind] = its type (EVENT_KINDS); [wiki] = "pt:Título" or "en:Title" of its Wikipedia article; [prio] = how many Wikipedias have it */
+class HistEvent(
+    val name: String, val year: Int, val lon: Double, val lat: Double, val recent: Boolean = false,
+    val kind: String = "", val wiki: String? = null, val place: String? = null, val prio: Int = 0,
+) {
+    fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio)
+}
+
+/** types of events: code to (name, colour) */
+val EVENT_KINDS = linkedMapOf(
+    "pol" to ("Político" to 0xFF3D8BD4.toInt()),
+    "mil" to ("Guerra e batalha" to 0xFFD0574E.toInt()),
+    "dip" to ("Tratado e diplomacia" to 0xFF9B72CF.toInt()),
+    "soc" to ("Revolução e sociedade" to 0xFFE58A2E.toInt()),
+    "dis" to ("Desastre" to 0xFF35A86B.toInt()),
+    "" to ("Evento histórico" to 0xFFE39A4C.toInt()),
+)
 
 interface GlobeListener {
     fun labels(): List<LabelItem>
@@ -127,6 +143,7 @@ interface GlobeListener {
     fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
+    fun onEvent(e: HistEvent) {}
 }
 
 @SuppressLint("ViewConstructor")
@@ -364,6 +381,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         }
         override fun onSingleTapConfirmed(e: MotionEvent): Boolean {
             labelsView.infoAt(e.x, e.y)?.let { labelsView.toggle(it); return true }
+            labelsView.eventAt(e.x, e.y)?.let { listener?.onEvent(it); return true }
             if (labelsView.inPanel(e.x, e.y)) return true
             val ll = cam.unproject(e.x.toDouble(), e.y.toDouble())
             if (ll != null) listener?.onTap(ll[0], ll[1], e.x, e.y)
@@ -442,6 +460,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val infoHits = ArrayList<Pair<RectF, LabelItem>>()
 
     fun infoAt(x: Float, y: Float): LabelItem? = infoHits.lastOrNull { it.first.contains(x, y) }?.second
+    /** where the events were drawn in the last frame (tap one to open its card) */
+    private val eventHits = ArrayList<Pair<RectF, HistEvent>>()
+    fun eventAt(x: Float, y: Float): HistEvent? = eventHits.firstOrNull { it.first.contains(x, y) }?.second
     /** key of the label whose info rows are open (it stays open while the globe turns or the year changes) */
     private var openKey: String? = null
     private val panelHits = ArrayList<RectF>()
@@ -476,8 +497,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         nameHalo.color = halo; nameSubHalo.color = halo
     }
 
-    private val evFill = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#E39A4C") }
-    private val evFillOld = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#9C7A5A") }
+    private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
     private val evText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F6D9B8"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
     private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
     private val evPath = Path()
@@ -485,7 +505,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
-        for (e in events) {   // already newest first
+        for (e in events) {   // already in order of importance (the chosen year first)
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
@@ -500,7 +520,10 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             canvas.drawPath(evPath, cityRing)
             val r2 = r - 1.4f * d
             evPath.reset(); evPath.moveTo(x, y - r2); evPath.lineTo(x + r2, y); evPath.lineTo(x, y + r2); evPath.lineTo(x - r2, y); evPath.close()
-            canvas.drawPath(evPath, if (e.recent) evFill else evFillOld)
+            val col = (EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")).second
+            evFill.color = if (e.recent) col else Color.argb(150, Color.red(col), Color.green(col), Color.blue(col))
+            canvas.drawPath(evPath, evFill)
+            eventHits += RectF(box[0] - 6 * d, box[1] - 6 * d, box[2] + 4 * d, box[3] + 6 * d) to e
             val tx = x + 8 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
             canvas.drawText(label, tx, ty, cityHalo.apply { textSize = tp.textSize; typeface = tp.typeface }); canvas.drawText(label, tx, ty, tp)
         }
@@ -554,7 +577,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     override fun onDraw(canvas: Canvas) {
         val l = host.listener ?: return
         val cam = host.cam
-        infoHits.clear(); panelHits.clear()
+        infoHits.clear(); panelHits.clear(); eventHits.clear()
         val items = l.labels()
         val cities = l.cities()
         val events = l.events()

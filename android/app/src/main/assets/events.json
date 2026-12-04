@@ -3,756 +3,1134 @@
 "n": "Batalha de Cadesh",
 "y": -1274,
 "lat": 34.57,
-"lon": 36.52
+"lon": 36.52,
+"k": "mil",
+"w": "pt:Batalha de Cades",
+"p": 57
 },
 {
 "n": "Batalha de Maratona",
 "y": -490,
 "lat": 38.118,
-"lon": 23.978
+"lon": 23.978,
+"k": "mil",
+"w": "pt:Batalha de Maratona",
+"p": 75
 },
 {
 "n": "Batalha das Termópilas",
 "y": -480,
 "lat": 38.796,
-"lon": 22.537
+"lon": 22.537,
+"k": "mil",
+"w": "pt:Batalha das Termópilas",
+"p": 80
 },
 {
 "n": "Batalha de Gaugamela",
 "y": -331,
 "lat": 36.56,
-"lon": 43.44
+"lon": 43.44,
+"k": "mil",
+"w": "pt:Batalha de Gaugamela",
+"p": 63
 },
 {
 "n": "Unificação da China pelos Qin",
 "y": -221,
 "lat": 34.33,
-"lon": 108.71
+"lon": 108.71,
+"k": "pol",
+"w": "pt:Guerras de unificação da China",
+"p": 20
 },
 {
 "n": "Batalha de Zama",
 "y": -202,
 "lat": 36.299,
-"lon": 9.449
+"lon": 9.449,
+"k": "mil",
+"w": "pt:Batalha de Zama",
+"p": 56
 },
 {
 "n": "Destruição de Cartago",
 "y": -146,
 "lat": 36.85,
-"lon": 10.32
+"lon": 10.32,
+"k": "mil",
+"w": "pt:Cerco de Cartago",
+"p": 26
 },
 {
 "n": "Assassinato de Júlio César",
 "y": -44,
 "lat": 41.895,
-"lon": 12.477
+"lon": 12.477,
+"k": "pol",
+"w": "pt:Assassinato de Júlio César",
+"p": 32
 },
 {
 "n": "Batalha de Áccio",
 "y": -31,
 "lat": 38.925,
-"lon": 20.725
+"lon": 20.725,
+"k": "mil",
+"w": "pt:Batalha de Áccio",
+"p": 64
 },
 {
 "n": "Erupção do Vesúvio (Pompeia)",
 "y": 79,
 "lat": 40.821,
-"lon": 14.443
+"lon": 14.443,
+"k": "dis",
+"w": "pt:Erupção do Vesúvio em 79",
+"p": 37
 },
 {
 "n": "Batalha dos Penhascos Vermelhos",
 "y": 208,
 "lat": 29.87,
-"lon": 113.63
+"lon": 113.63,
+"k": "mil",
+"w": "pt:Batalha dos Penhascos Vermelhos",
+"p": 36
 },
 {
 "n": "Concílio de Niceia",
 "y": 325,
 "lat": 40.43,
-"lon": 29.72
+"lon": 29.72,
+"k": "",
+"w": "pt:Primeiro Concílio de Niceia",
+"p": 81
 },
 {
 "n": "Batalha de Adrianópolis",
 "y": 378,
 "lat": 41.81,
-"lon": 26.5
+"lon": 26.5,
+"k": "mil",
+"w": "pt:Batalha de Adrianópolis (378)",
+"p": 50
 },
 {
 "n": "Saque de Roma pelos visigodos",
 "y": 410,
 "lat": 41.9,
-"lon": 12.5
+"lon": 12.5,
+"k": "mil",
+"w": "pt:Saque de Roma (410)",
+"p": 38
 },
 {
 "n": "Deposição de Rômulo Augústulo, fim do Império Romano do Ocidente",
 "y": 476,
 "lat": 44.42,
-"lon": 12.2
+"lon": 12.2,
+"k": "pol",
+"w": "pt:Queda do Império Romano do Ocidente",
+"p": 58
 },
 {
 "n": "Hégira de Maomé a Medina",
 "y": 622,
 "lat": 24.47,
-"lon": 39.61
+"lon": 39.61,
+"k": "",
+"w": "pt:Hégira",
+"p": 93
 },
 {
 "n": "Batalha de Poitiers (Tours)",
 "y": 732,
 "lat": 46.781,
-"lon": 0.541
+"lon": 0.541,
+"k": "mil",
+"w": "pt:Batalha de Poitiers (732)",
+"p": 65
 },
 {
 "n": "Batalha de Talas",
 "y": 751,
 "lat": 42.52,
-"lon": 72.24
+"lon": 72.24,
+"k": "mil",
+"w": "pt:Batalha de Talas",
+"p": 47
 },
 {
 "n": "Batalha de Bạch Đằng",
 "y": 938,
 "lat": 20.844,
-"lon": 106.632
+"lon": 106.632,
+"k": "mil",
+"w": "pt:Batalha do rio Bạch Dang",
+"p": 14
 },
 {
 "n": "Batalha de Lechfeld",
 "y": 955,
 "lat": 48.35,
-"lon": 10.92
+"lon": 10.92,
+"k": "mil",
+"w": "pt:Batalha de Lechfeld",
+"p": 39
 },
 {
 "n": "Fundação da dinastia Song",
 "y": 960,
 "lat": 34.8,
-"lon": 114.31
+"lon": 114.31,
+"k": "pol",
+"w": "pt:Dinastia Sung",
+"p": 97
 },
 {
 "n": "Batalha de Clontarf",
 "y": 1014,
 "lat": 53.365,
-"lon": -6.198
+"lon": -6.198,
+"k": "mil",
+"w": "en:Battle of Clontarf",
+"p": 22
 },
 {
 "n": "Cisma do Oriente (Grande Cisma)",
 "y": 1054,
 "lat": 41.008,
-"lon": 28.978
+"lon": 28.978,
+"k": "",
+"w": "pt:Grande Cisma",
+"p": 91
 },
 {
 "n": "Batalha de Hastings",
 "y": 1066,
 "lat": 50.91,
-"lon": 0.49
+"lon": 0.49,
+"k": "mil",
+"w": "pt:Batalha de Hastings",
+"p": 81
 },
 {
 "n": "Batalha de Manzikert",
 "y": 1071,
 "lat": 39.145,
-"lon": 42.539
+"lon": 42.539,
+"k": "mil",
+"w": "pt:Batalha de Manzicerta",
+"p": 63
 },
 {
 "n": "Cerco de Jerusalém (1ª Cruzada)",
 "y": 1099,
 "lat": 31.78,
-"lon": 35.23
+"lon": 35.23,
+"k": "mil",
+"w": "pt:Cerco de Jerusalém (1099)",
+"p": 48
 },
 {
 "n": "Batalha de Ourique",
 "y": 1139,
 "lat": 39.17,
-"lon": -8.76
+"lon": -8.76,
+"k": "mil",
+"w": "pt:Batalha de Ourique",
+"p": 25
 },
 {
 "n": "Tratado de Zamora, independência de Portugal",
 "y": 1143,
 "lat": 41.503,
-"lon": -5.746
+"lon": -5.746,
+"k": "dip",
+"w": "pt:Conferência de Samora",
+"p": 19
 },
 {
 "n": "Batalha de Hattin",
 "y": 1187,
 "lat": 32.804,
-"lon": 35.444
+"lon": 35.444,
+"k": "mil",
+"w": "pt:Batalha de Hatim",
+"p": 61
 },
 {
 "n": "Saque de Constantinopla (4ª Cruzada)",
 "y": 1204,
 "lat": 41.038,
-"lon": 28.945
+"lon": 28.945,
+"k": "mil",
+"w": "pt:Cerco de Constantinopla (1204)",
+"p": 37
 },
 {
 "n": "Batalha de Las Navas de Tolosa",
 "y": 1212,
 "lat": 38.284,
-"lon": -3.583
+"lon": -3.583,
+"k": "mil",
+"w": "pt:Batalha das Navas de Tolosa",
+"p": 46
 },
 {
 "n": "Magna Carta",
 "y": 1215,
 "lat": 51.44,
-"lon": -0.56
+"lon": -0.56,
+"k": "pol",
+"w": "pt:Magna Carta",
+"p": 96
 },
 {
 "n": "Batalha de Legnica",
 "y": 1241,
 "lat": 51.145,
-"lon": 16.223
+"lon": 16.223,
+"k": "mil",
+"w": "pt:Batalha de Legnica",
+"p": 42
 },
 {
 "n": "Saque de Bagdá pelos mongóis",
 "y": 1258,
 "lat": 33.35,
-"lon": 44.34
+"lon": 44.34,
+"k": "mil",
+"w": "pt:Cerco de Bagdá (1258)",
+"p": 55
 },
 {
 "n": "Batalha de Ain Jalut",
 "y": 1260,
 "lat": 32.551,
-"lon": 35.357
+"lon": 35.357,
+"k": "mil",
+"w": "pt:Batalha de Ain Jalut",
+"p": 51
 },
 {
 "n": "Batalha de Yamen",
 "y": 1279,
 "lat": 22.27,
-"lon": 113.08
+"lon": 113.08,
+"k": "mil",
+"w": "en:Battle of Yamen",
+"p": 31
 },
 {
 "n": "Peste Negra chega à Sicília",
 "y": 1347,
 "lat": 37.5,
-"lon": 14.2
+"lon": 14.2,
+"k": "dis",
+"w": "pt:Peste Negra",
+"p": 128
 },
 {
 "n": "Fundação da dinastia Ming",
 "y": 1368,
 "lat": 32.06,
-"lon": 118.8
+"lon": 118.8,
+"k": "pol",
+"w": "pt:Dinastia Ming",
+"p": 135
 },
 {
 "n": "Batalha de Kulikovo",
 "y": 1380,
 "lat": 53.66,
-"lon": 38.66
+"lon": 38.66,
+"k": "mil",
+"w": "pt:Batalha de Culicovo",
+"p": 52
 },
 {
 "n": "Batalha de Aljubarrota",
 "y": 1385,
 "lat": 39.639,
-"lon": -8.844
+"lon": -8.844,
+"k": "mil",
+"w": "pt:Batalha de Aljubarrota",
+"p": 28
 },
 {
 "n": "Batalha do Kosovo",
 "y": 1389,
 "lat": 42.718,
-"lon": 21.085
+"lon": 21.085,
+"k": "mil",
+"w": "pt:Batalha do Kosovo",
+"p": 60
 },
 {
 "n": "1ª viagem de Zheng He",
 "y": 1405,
 "lat": 31.3,
-"lon": 120.62
+"lon": 120.62,
+"k": "",
+"w": "pt:Viagens do tesouro Ming",
+"p": 24
 },
 {
 "n": "Batalha de Grunwald",
 "y": 1410,
 "lat": 53.486,
-"lon": 20.125
+"lon": 20.125,
+"k": "mil",
+"w": "pt:Batalha de Grunwald",
+"p": 69
 },
 {
 "n": "Conquista de Ceuta",
 "y": 1415,
 "lat": 35.896,
-"lon": -5.3
+"lon": -5.3,
+"k": "mil",
+"w": "pt:Conquista de Ceuta",
+"p": 19
 },
 {
 "n": "Batalha de Azincourt",
 "y": 1415,
 "lat": 50.464,
-"lon": 2.142
+"lon": 2.142,
+"k": "mil",
+"w": "pt:Batalha de Azincourt",
+"p": 59
 },
 {
 "n": "Joana d'Arc liberta Orléans",
 "y": 1429,
 "lat": 47.9,
-"lon": 1.9
+"lon": 1.9,
+"k": "mil",
+"w": "en:Battle of Orléans",
+"p": 5
 },
 {
 "n": "Queda de Constantinopla",
 "y": 1453,
 "lat": 41.03,
-"lon": 28.94
+"lon": 28.94,
+"k": "mil",
+"w": "pt:Queda de Constantinopla",
+"p": 80
 },
 {
 "n": "Queda de Granada",
 "y": 1492,
 "lat": 37.18,
-"lon": -3.6
+"lon": -3.6,
+"k": "mil",
+"w": "pt:Guerra de Granada",
+"p": 34
 },
 {
 "n": "Colombo chega à América",
 "y": 1492,
 "lat": 24.05,
-"lon": -74.48
+"lon": -74.48,
+"k": "",
+"w": "pt:Viagens de Cristóvão Colombo",
+"p": 20
 },
 {
 "n": "Tratado de Tordesilhas",
 "y": 1494,
 "lat": 41.5,
-"lon": -5.0
+"lon": -5.0,
+"k": "dip",
+"w": "pt:Tratado de Tordesilhas",
+"p": 65
 },
 {
 "n": "Vasco da Gama chega a Calicute",
 "y": 1498,
 "lat": 11.25,
-"lon": 75.78
+"lon": 75.78,
+"k": "",
+"w": "pt:Armadas da Índia",
+"p": 11
 },
 {
 "n": "Cabral chega ao Brasil",
 "y": 1500,
 "lat": -16.9,
-"lon": -39.25
+"lon": -39.25,
+"k": "",
+"w": "pt:Pedro Álvares Cabral",
+"p": 81
 },
 {
 "n": "Batalha de Chaldiran",
 "y": 1514,
 "lat": 39.089,
-"lon": 44.327
+"lon": 44.327,
+"k": "mil",
+"w": "pt:Batalha de Chaldirã",
+"p": 43
 },
 {
 "n": "Batalha de Ridaniya, conquista otomana do Egito",
 "y": 1517,
 "lat": 30.08,
-"lon": 31.3
+"lon": 31.3,
+"k": "mil",
+"w": "en:Battle of Ridaniya",
+"p": 16
 },
 {
 "n": "As 95 teses de Lutero",
 "y": 1517,
 "lat": 51.866,
-"lon": 12.646
+"lon": 12.646,
+"k": "soc",
+"w": "pt:95 Teses",
+"p": 60
 },
 {
 "n": "Queda de Tenochtitlán",
 "y": 1521,
 "lat": 19.433,
-"lon": -99.133
+"lon": -99.133,
+"k": "mil",
+"w": "pt:Cerco de Tenochtitlán",
+"p": 23
 },
 {
 "n": "Primeira Batalha de Panipat",
 "y": 1526,
 "lat": 29.402,
-"lon": 76.973
+"lon": 76.973,
+"k": "mil",
+"w": "pt:Primeira batalha de Panipate",
+"p": 46
 },
 {
 "n": "Batalha de Mohács",
 "y": 1526,
 "lat": 45.99,
-"lon": 18.68
+"lon": 18.68,
+"k": "mil",
+"w": "pt:Batalha de Mohács",
+"p": 65
 },
 {
 "n": "Cerco de Viena",
 "y": 1529,
 "lat": 48.208,
-"lon": 16.373
+"lon": 16.373,
+"k": "mil",
+"w": "pt:Primeiro Cerco Otomano a Viena",
+"p": 47
 },
 {
 "n": "Batalha de Cajamarca",
 "y": 1532,
 "lat": -7.157,
-"lon": -78.518
+"lon": -78.518,
+"k": "mil",
+"w": "pt:Batalha de Cajamarca",
+"p": 22
 },
 {
 "n": "Batalha de Talikota",
 "y": 1565,
 "lat": 16.47,
-"lon": 76.31
+"lon": 76.31,
+"k": "mil",
+"w": "pt:Batalha de Talicota",
+"p": 22
 },
 {
 "n": "Batalha de Lepanto",
 "y": 1571,
 "lat": 38.25,
-"lon": 21.25
+"lon": 21.25,
+"k": "mil",
+"w": "pt:Batalha de Lepanto",
+"p": 70
 },
 {
 "n": "Batalha de Alcácer-Quibir",
 "y": 1578,
 "lat": 35.0,
-"lon": -5.9
+"lon": -5.9,
+"k": "mil",
+"w": "pt:Batalha de Alcácer Quibir",
+"p": 33
 },
 {
 "n": "Derrota da Armada Espanhola",
 "y": 1588,
 "lat": 50.99,
-"lon": 2.13
+"lon": 2.13,
+"k": "mil",
+"w": "pt:Invencível Armada",
+"p": 69
 },
 {
 "n": "Batalha de Hansan",
 "y": 1592,
 "lat": 34.78,
-"lon": 128.48
+"lon": 128.48,
+"k": "mil",
+"w": "en:Battle of Hansan Island",
+"p": 14
 },
 {
 "n": "Batalha de Sekigahara",
 "y": 1600,
 "lat": 35.371,
-"lon": 136.462
+"lon": 136.462,
+"k": "mil",
+"w": "pt:Batalha de Sekigahara",
+"p": 47
 },
 {
 "n": "Defenestração de Praga",
 "y": 1618,
 "lat": 50.09,
-"lon": 14.4
+"lon": 14.4,
+"k": "soc",
+"w": "pt:Defenestrações de Praga",
+"p": 36
 },
 {
 "n": "Restauração da Independência de Portugal",
 "y": 1640,
 "lat": 38.71,
-"lon": -9.14
+"lon": -9.14,
+"k": "pol",
+"w": "pt:Guerra da Restauração (1640-1668)",
+"p": 33
 },
 {
 "n": "Queda de Pequim, fim dos Ming",
 "y": 1644,
 "lat": 39.9,
-"lon": 116.39
+"lon": 116.39,
+"k": "mil",
+"w": "pt:Transição de Ming para Qing",
+"p": 23
 },
 {
 "n": "Paz de Vestfália",
 "y": 1648,
 "lat": 51.96,
-"lon": 7.63
+"lon": 7.63,
+"k": "dip",
+"w": "pt:Paz de Vestfália",
+"p": 80
 },
 {
 "n": "Primeira Batalha dos Guararapes",
 "y": 1648,
 "lat": -8.15,
-"lon": -34.95
+"lon": -34.95,
+"k": "mil",
+"w": "en:First Battle of Guararapes",
+"p": 7
 },
 {
 "n": "Grande Incêndio de Londres",
 "y": 1666,
 "lat": 51.51,
-"lon": -0.086
+"lon": -0.086,
+"k": "dis",
+"w": "pt:Grande Incêndio de Londres",
+"p": 72
 },
 {
 "n": "Batalha de Viena",
 "y": 1683,
 "lat": 48.24,
-"lon": 16.34
+"lon": 16.34,
+"k": "mil",
+"w": "pt:Batalha de Viena",
+"p": 63
 },
 {
 "n": "Batalha de Poltava",
 "y": 1709,
 "lat": 49.631,
-"lon": 34.553
+"lon": 34.553,
+"k": "mil",
+"w": "pt:Batalha de Poltava",
+"p": 60
 },
 {
 "n": "Terremoto de Lisboa",
 "y": 1755,
 "lat": 38.71,
-"lon": -9.14
+"lon": -9.14,
+"k": "dis",
+"w": "pt:Sismo de Lisboa de 1755",
+"p": 59
 },
 {
 "n": "Batalha de Plassey",
 "y": 1757,
 "lat": 23.8,
-"lon": 88.25
+"lon": 88.25,
+"k": "mil",
+"w": "pt:Batalha de Plassey",
+"p": 55
 },
 {
 "n": "Terceira Batalha de Panipat",
 "y": 1761,
 "lat": 29.39,
-"lon": 76.97
+"lon": 76.97,
+"k": "mil",
+"w": "en:Third Battle of Panipat",
+"p": 38
 },
 {
 "n": "Declaração de Independência dos EUA",
 "y": 1776,
 "lat": 39.949,
-"lon": -75.15
+"lon": -75.15,
+"k": "pol",
+"w": "pt:Declaração de Independência dos Estados Unidos",
+"p": 95
 },
 {
 "n": "Cerco de Yorktown",
 "y": 1781,
 "lat": 37.231,
-"lon": -76.503
+"lon": -76.503,
+"k": "mil",
+"w": "pt:Batalha de Yorktown",
+"p": 44
 },
 {
 "n": "Tomada da Bastilha",
 "y": 1789,
 "lat": 48.853,
-"lon": 2.369
+"lon": 2.369,
+"k": "soc",
+"w": "pt:Tomada da Bastilha",
+"p": 60
 },
 {
 "n": "Independência do Haiti",
 "y": 1804,
 "lat": 19.45,
-"lon": -72.69
+"lon": -72.69,
+"k": "pol",
+"w": "pt:Declaração de Independência do Haiti",
+"p": 9
 },
 {
 "n": "Batalha de Trafalgar",
 "y": 1805,
 "lat": 36.25,
-"lon": -6.2
+"lon": -6.2,
+"k": "mil",
+"w": "pt:Batalha de Trafalgar",
+"p": 77
 },
 {
 "n": "Batalha de Austerlitz",
 "y": 1805,
 "lat": 49.128,
-"lon": 16.763
+"lon": 16.763,
+"k": "mil",
+"w": "pt:Batalha de Austerlitz",
+"p": 74
 },
 {
 "n": "Chegada da corte portuguesa ao Brasil",
 "y": 1808,
 "lat": -12.97,
-"lon": -38.51
+"lon": -38.51,
+"k": "pol",
+"w": "pt:Transferência da corte portuguesa para o Brasil",
+"p": 15
 },
 {
 "n": "Batalha de Borodino",
 "y": 1812,
 "lat": 55.52,
-"lon": 35.82
+"lon": 35.82,
+"k": "mil",
+"w": "pt:Batalha de Borodino",
+"p": 62
 },
 {
 "n": "Batalha de Waterloo",
 "y": 1815,
 "lat": 50.678,
-"lon": 4.412
+"lon": 4.412,
+"k": "mil",
+"w": "pt:Batalha de Waterloo",
+"p": 94
 },
 {
 "n": "Congresso de Viena",
 "y": 1815,
 "lat": 48.208,
-"lon": 16.373
+"lon": 16.373,
+"k": "dip",
+"w": "pt:Congresso de Viena",
+"p": 94
 },
 {
 "n": "Batalha de Boyacá",
 "y": 1819,
 "lat": 5.45,
-"lon": -73.429
+"lon": -73.429,
+"k": "mil",
+"w": "pt:Batalha de Boyacá",
+"p": 24
 },
 {
 "n": "Independência do Brasil",
 "y": 1822,
 "lat": -23.585,
-"lon": -46.609
+"lon": -46.609,
+"k": "pol",
+"w": "pt:Independência do Brasil",
+"p": 27
 },
 {
 "n": "Batalha de Ayacucho",
 "y": 1824,
 "lat": -13.04,
-"lon": -74.13
+"lon": -74.13,
+"k": "mil",
+"w": "pt:Batalha de Ayacucho",
+"p": 31
 },
 {
 "n": "Tratado de Nanquim",
 "y": 1842,
 "lat": 32.06,
-"lon": 118.8
+"lon": 118.8,
+"k": "dip",
+"w": "pt:Tratado de Nanquim",
+"p": 50
 },
 {
 "n": "Batalha de Gettysburg",
 "y": 1863,
 "lat": 39.811,
-"lon": -77.226
+"lon": -77.226,
+"k": "mil",
+"w": "pt:Batalha de Gettysburg",
+"p": 57
 },
 {
 "n": "Batalha do Riachuelo",
 "y": 1865,
 "lat": -27.562,
-"lon": -58.839
+"lon": -58.839,
+"k": "mil",
+"w": "pt:Batalha Naval do Riachuelo",
+"p": 14
 },
 {
 "n": "Restauração Meiji",
 "y": 1868,
 "lat": 35.025,
-"lon": 135.762
+"lon": 135.762,
+"k": "pol",
+"w": "pt:Restauração Meiji",
+"p": 117
 },
 {
 "n": "Inauguração do Canal de Suez",
 "y": 1869,
 "lat": 31.26,
-"lon": 32.31
+"lon": 32.31,
+"k": "",
+"w": "pt:Canal de Suez",
+"p": 170
 },
 {
 "n": "Conferência de Berlim",
 "y": 1884,
 "lat": 52.51,
-"lon": 13.38
+"lon": 13.38,
+"k": "dip",
+"w": "pt:Conferência de Berlim",
+"p": 69
 },
 {
 "n": "Lei Áurea, fim da escravidão no Brasil",
 "y": 1888,
 "lat": -22.9,
-"lon": -43.17
+"lon": -43.17,
+"k": "pol",
+"w": "pt:Lei Áurea",
+"p": 22
 },
 {
 "n": "Proclamação da República no Brasil",
 "y": 1889,
 "lat": -22.906,
-"lon": -43.176
+"lon": -43.176,
+"k": "pol",
+"w": "pt:Proclamação da República do Brasil",
+"p": 16
 },
 {
 "n": "Batalha de Adwa",
 "y": 1896,
 "lat": 14.019,
-"lon": 38.973
+"lon": 38.973,
+"k": "mil",
+"w": "pt:Batalha de Aduá",
+"p": 44
 },
 {
 "n": "Primeiro voo dos irmãos Wright",
 "y": 1903,
 "lat": 36.014,
-"lon": -75.668
+"lon": -75.668,
+"k": "",
+"w": "pt:Wright Flyer",
+"p": 43
 },
 {
 "n": "Batalha de Tsushima",
 "y": 1905,
 "lat": 34.45,
-"lon": 130.15
+"lon": 130.15,
+"k": "mil",
+"w": "pt:Batalha de Tsushima",
+"p": 52
 },
 {
 "n": "Naufrágio do Titanic",
 "y": 1912,
 "lat": 41.726,
-"lon": -49.947
+"lon": -49.947,
+"k": "dis",
+"w": "pt:Naufrágio do RMS Titanic",
+"p": 37
 },
 {
 "n": "Assassinato de Francisco Fernando em Sarajevo",
 "y": 1914,
 "lat": 43.858,
-"lon": 18.429
+"lon": 18.429,
+"k": "pol",
+"w": "pt:Atentado de Sarajevo",
+"p": 64
 },
 {
 "n": "Batalha de Verdun",
 "y": 1916,
 "lat": 49.208,
-"lon": 5.422
+"lon": 5.422,
+"k": "mil",
+"w": "pt:Batalha de Verdun",
+"p": 68
 },
 {
 "n": "Revolução de Outubro",
 "y": 1917,
 "lat": 59.94,
-"lon": 30.31
+"lon": 30.31,
+"k": "soc",
+"w": "pt:Revolução de Outubro",
+"p": 109
 },
 {
 "n": "Armistício de Compiègne, fim da 1ª Guerra",
 "y": 1918,
 "lat": 49.43,
-"lon": 2.906
+"lon": 2.906,
+"k": "dip",
+"w": "pt:Armistício de Compiègne",
+"p": 47
 },
 {
 "n": "Tratado de Versalhes",
 "y": 1919,
 "lat": 48.805,
-"lon": 2.12
+"lon": 2.12,
+"k": "dip",
+"w": "pt:Tratado de Versalhes (1919)",
+"p": 122
 },
 {
 "n": "Quebra da Bolsa de Nova York",
 "y": 1929,
 "lat": 40.706,
-"lon": -74.011
+"lon": -74.011,
+"k": "",
+"w": "pt:Quinta-Feira Negra",
+"p": 63
 },
 {
 "n": "Invasão da Polônia, início da 2ª Guerra",
 "y": 1939,
 "lat": 54.408,
-"lon": 18.671
+"lon": 18.671,
+"k": "mil",
+"w": "pt:Batalha de Westerplatte",
+"p": 36
 },
 {
 "n": "Ataque a Pearl Harbor",
 "y": 1941,
 "lat": 21.365,
-"lon": -157.95
+"lon": -157.95,
+"k": "mil",
+"w": "pt:Ataque a Pearl Harbor",
+"p": 86
 },
 {
 "n": "Desembarque na Normandia",
 "y": 1944,
 "lat": 49.34,
-"lon": -0.6
+"lon": -0.6,
+"k": "mil",
+"w": "pt:Desembarques na Normandia",
+"p": 71
 },
 {
 "n": "Bombas atômicas de Hiroshima e Nagasaki",
 "y": 1945,
 "lat": 34.395,
-"lon": 132.455
+"lon": 132.455,
+"k": "mil",
+"w": "pt:Bombardeamentos atômicos de Hiroshima e Nagasaki",
+"p": 92
 },
 {
 "n": "Partição da Índia",
 "y": 1947,
 "lat": 31.6,
-"lon": 74.57
+"lon": 74.57,
+"k": "pol",
+"w": "pt:Partição da Índia",
+"p": 76
 },
 {
 "n": "Independência de Israel",
 "y": 1948,
 "lat": 32.07,
-"lon": 34.77
+"lon": 34.77,
+"k": "pol",
+"w": "pt:Declaração de Independência do Estado de Israel",
+"p": 52
 },
 {
 "n": "Lançamento do Sputnik 1",
 "y": 1957,
 "lat": 45.92,
-"lon": 63.34
+"lon": 63.34,
+"k": "",
+"w": "pt:Sputnik-1",
+"p": 90
 },
 {
 "n": "Queda de Saigon",
 "y": 1975,
 "lat": 10.778,
-"lon": 106.696
+"lon": 106.696,
+"k": "mil",
+"w": "pt:Queda de Saigon",
+"p": 40
 },
 {
 "n": "Acidente de Chernobyl",
 "y": 1986,
 "lat": 51.39,
-"lon": 30.099
+"lon": 30.099,
+"k": "dis",
+"w": "pt:Acidente nuclear de Chernobil",
+"p": 112
 },
 {
 "n": "Queda do Muro de Berlim",
 "y": 1989,
 "lat": 52.516,
-"lon": 13.377
+"lon": 13.377,
+"k": "soc",
+"w": "pt:Queda do Muro de Berlim",
+"p": 38
 },
 {
 "n": "Protestos da Praça da Paz Celestial",
 "y": 1989,
 "lat": 39.903,
-"lon": 116.392
+"lon": 116.392,
+"k": "soc",
+"w": "pt:Massacre da Praça da Paz Celestial em 1989",
+"p": 85
 },
 {
 "n": "Dissolução da União Soviética",
 "y": 1991,
 "lat": 55.75,
-"lon": 37.62
+"lon": 37.62,
+"k": "pol",
+"w": "pt:Dissolução da União Soviética",
+"p": 85
 },
 {
 "n": "Genocídio em Ruanda",
 "y": 1994,
 "lat": -1.95,
-"lon": 30.06
+"lon": 30.06,
+"k": "soc",
+"w": "pt:Genocídio em Ruanda",
+"p": 82
 },
 {
 "n": "Ataques de 11 de setembro",
 "y": 2001,
 "lat": 40.71,
-"lon": -74.01
+"lon": -74.01,
+"k": "mil",
+"w": "pt:Ataques de 11 de setembro de 2001",
+"p": 152
 },
 {
 "n": "Tsunami do Oceano Índico",
 "y": 2004,
 "lat": 3.316,
-"lon": 95.854
+"lon": 95.854,
+"k": "dis",
+"w": "pt:Sismo e tsunâmi do oceano Índico de 2004",
+"p": 83
 },
 {
 "n": "Acidente nuclear de Fukushima",
 "y": 2011,
 "lat": 37.421,
-"lon": 141.033
+"lon": 141.033,
+"k": "dis",
+"w": "pt:Acidente nuclear de Fukushima I",
+"p": 66
 },
 {
 "n": "Início da pandemia de COVID-19 em Wuhan",
 "y": 2019,
 "lat": 30.62,
-"lon": 114.258
+"lon": 114.258,
+"k": "dis",
+"w": "pt:Pandemia de COVID-19",
+"p": 170
 },
 {
 "n": "Invasão russa da Ucrânia",
 "y": 2022,
 "lat": 50.45,
-"lon": 30.52
+"lon": 30.52,
+"k": "mil",
+"w": "pt:Invasão da Ucrânia pela Rússia (2022–presente)",
+"p": 150
 }
 ]

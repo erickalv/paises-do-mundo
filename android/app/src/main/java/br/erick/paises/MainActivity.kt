@@ -10,6 +10,8 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.layout.fillMaxHeight
@@ -120,7 +122,8 @@ class MainActivity : ComponentActivity() {
         } catch (_: Exception) { emptyList() }
         val events = try {
             val a = org.json.JSONArray(assets.open("events.json").bufferedReader().use { it.readText() })
-            List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat")) } }
+            List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
+                kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p")) } }
         } catch (_: Exception) { emptyList() }
         model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE), cities, events)
         model.restore()
@@ -133,6 +136,7 @@ class MainActivity : ComponentActivity() {
             override fun labelMode() = model.labelMode()
             override fun atlas() = model.atlasOn()
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
+            override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
                 if (model.mode == Mode.HISTORY) { model.historyTap(sx, sy, host); host.redraw(); return }
                 val id = model.tapTarget(lon, lat, sx, sy, host)
@@ -185,6 +189,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             model.dialog != null -> model.dialog = null
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
+            model.eventCard != null -> model.eventCard = null
             model.info != null -> model.info = null
             model.mode == Mode.GAME -> model.requestQuit()
             else -> model.mode = Mode.START
@@ -243,6 +248,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             if (model.mode == Mode.HISTORY && model.filters.isNotEmpty()) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.layersOpen) LayersPanel(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.sideOpen) SidePanel(model, host)
+            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e) { model.eventCard = null } }
         } else {
             GameHud(model, Modifier.onGloballyPositioned { topY = it.boundsInRoot().bottom }) {
                 ReportButton(reporter) { reporter.start(host, reportContext(model, host, ctx)) }
@@ -256,6 +262,93 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         model.dialog?.let { d -> DialogOverlay(model, d) }
         reporter.draft?.let { d -> ReportSheet(reporter, d) }
         reporter.problem?.let { p -> ProblemDialog(reporter, p) }
+    }
+}
+
+// ---------------------------------------------------------------- History: event card
+private class WikiSummary(val title: String, val extract: String, val image: ImageBitmap?, val url: String)
+
+/** summary of a Wikipedia article ("pt:Title" or "en:Title"): text and picture, read from the Wikipedia REST API */
+private fun wikiSummary(wiki: String): WikiSummary? {
+    val lang = wiki.substringBefore(':', "en")
+    val title = wiki.substringAfter(':')
+    val enc = java.net.URLEncoder.encode(title.replace(' ', '_'), "UTF-8").replace("+", "%20").replace("%2F", "/")
+    fun get(url: String): ByteArray? {
+        val c = java.net.URL(url).openConnection() as java.net.HttpURLConnection
+        return try {
+            c.connectTimeout = 8000; c.readTimeout = 10000
+            c.setRequestProperty("User-Agent", "PaisesDoMundo/1.0 (Android; github.com/erickalv/paises-do-mundo)")
+            c.setRequestProperty("Accept", "application/json")
+            if (c.responseCode != 200) null else c.inputStream.use { it.readBytes() }
+        } finally { c.disconnect() }
+    }
+    val body = get("https://$lang.wikipedia.org/api/rest_v1/page/summary/$enc") ?: return null
+    val j = org.json.JSONObject(String(body, Charsets.UTF_8))
+    val img = j.optJSONObject("thumbnail")?.optString("source")?.takeIf { it.startsWith("https://") }?.let { src ->
+        try { get(src)?.let { b -> android.graphics.BitmapFactory.decodeByteArray(b, 0, b.size)?.asImageBitmap() } } catch (_: Exception) { null }
+    }
+    val page = j.optJSONObject("content_urls")?.optJSONObject("mobile")?.optString("page")?.takeIf { it.startsWith("https://") }
+        ?: "https://$lang.m.wikipedia.org/wiki/$enc"
+    return WikiSummary(j.optString("title", title), j.optString("extract"), img, page)
+}
+
+/** card of a tapped event: kind, name, place and year, and the summary of its Wikipedia article */
+@Composable
+private fun EventCard(e: HistEvent, onClose: () -> Unit) {
+    val ctx = LocalContext.current
+    var sum by remember(e) { mutableStateOf<WikiSummary?>(null) }
+    var failed by remember(e) { mutableStateOf(false) }
+    LaunchedEffect(e) {
+        val w = e.wiki
+        if (w == null) { failed = true; return@LaunchedEffect }
+        val r = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { try { wikiSummary(w) } catch (_: Exception) { null } }
+        if (r == null) failed = true else sum = r
+    }
+    val (kindName, kindColor) = EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
+    Box(
+        Modifier.fillMaxSize().background(Color(0x66000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { onClose() },
+        contentAlignment = Alignment.BottomCenter,
+    ) {
+        Column(
+            Modifier.navigationBarsPadding().padding(12.dp).widthIn(max = 480.dp).fillMaxWidth().heightIn(max = 560.dp)
+                .clip(RoundedCornerShape(22.dp)).background(Sheet).border(1.dp, Line, RoundedCornerShape(22.dp))
+                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
+                .verticalScroll(rememberScrollState()).padding(18.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.size(10.dp).clip(CircleShape).background(Color(kindColor)))
+                Spacer(Modifier.width(8.dp))
+                Text(kindName.uppercase(), color = Color(kindColor), fontSize = 12.sp, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                Box(Modifier.size(32.dp).clip(CircleShape).background(Surface).clickable { onClose() }, contentAlignment = Alignment.Center) {
+                    Text("✕", color = Muted, fontSize = 15.sp)
+                }
+            }
+            Spacer(Modifier.height(8.dp))
+            Text(e.name, color = TextC, fontSize = 21.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(4.dp))
+            Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = 14.sp)
+            sum?.image?.let { img ->
+                Spacer(Modifier.height(14.dp))
+                Image(img, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,
+                    modifier = Modifier.fillMaxWidth().height(170.dp).clip(RoundedCornerShape(14.dp)))
+            }
+            Spacer(Modifier.height(12.dp))
+            when {
+                sum != null -> Text(sum!!.extract, color = Color(0xFFD5D9E2), fontSize = 15.sp, lineHeight = 21.sp)
+                failed -> Text(if (e.wiki == null) "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = 14.sp)
+                else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = 14.sp)
+            }
+            val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
+            if (url != null) {
+                Spacer(Modifier.height(16.dp))
+                Box(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Surface2)
+                        .clickable { try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) } catch (_: Exception) {} }
+                        .padding(vertical = 12.dp),
+                    contentAlignment = Alignment.Center,
+                ) { Text("Ler na Wikipedia", color = Gold, fontSize = 15.sp, fontWeight = FontWeight.Bold) }
+            }
+        }
     }
 }
 

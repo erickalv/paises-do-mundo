@@ -117,6 +117,8 @@ private fun terrColor(key: String, night: Boolean, atlas: Boolean = false): Int 
 private const val MISSED = 0xFFE58F7E.toInt()
 /** an event stays on the map for this many years (the year itself included) */
 const val EVENT_SPAN = 25
+/** at most this many events are offered to the globe at once (the most important; the globe then drops the ones that overlap) */
+const val MAX_EVENTS = 160
 /** night mode of the History tab: dark land (same values as N_* in GlobeRenderer) */
 private const val N_LAND = 0xFF3A4150.toInt()
 private const val N_DIM = 0xFF1C2028.toInt()
@@ -221,7 +223,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
     private var eventKey = Int.MIN_VALUE
     private var eventCache: List<HistEvent> = emptyList()
-    /** sorted newest first (the order they are drawn in) */
+    /** sorted this year's first, then by importance, then newest (the order they are drawn in: earlier ones win the room) */
     fun events(): List<HistEvent> {
         if (mode != Mode.HISTORY || !showEvents) return emptyList()
         if (eventKey != year) {
@@ -230,10 +232,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val stop = if (year < data.yearlyFrom) rulerStops.firstOrNull { year in it } else null
             val span = stop ?: (year - EVENT_SPAN + 1)..year
             eventCache = allEvents.filter { it.year in span }
-                .map { HistEvent(it.name, it.year, it.lon, it.lat, if (stop != null) true else it.year == year) }.sortedByDescending { it.year }
+                .map { it.at(if (stop != null) true else it.year == year) }
+                .sortedWith(compareByDescending<HistEvent> { it.recent }.thenByDescending { it.prio }.thenByDescending { it.year })
+                .take(MAX_EVENTS)
         }
         return eventCache
     }
+    /** History tab: the event whose card (Wikipedia summary) is open */
+    var eventCard by mutableStateOf<HistEvent?>(null)
     /** History tab: the small panel with the look of the globe and the layers */
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */
