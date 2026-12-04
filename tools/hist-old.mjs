@@ -100715,6 +100715,33 @@ export const EVENTS = {
     ...perYear(1812, 1813, { m: [null, "", ["Catalonia", "Andorra"]] }), // anexada com a Catalunha pelo Império Francês (1812–1813)
     ...perYear(840, 1418, { m: [null, "", ["Liguria", "Monaco"]] }), // suserania de Gênova; os Grimaldi compram Mônaco em 1419
     ...perYear(1793, 1813, { m: [null, "", ["France", "Monaco"]] }), // anexado pela França de 1793 a 17/mai/1814
+    // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
+    { y: 840, f: { "Isle of Man": "blank", "FR Mulhouse": "blank", "IN Bidar": "blank", "IN Gulbarga": "blank", "IN Bijapur": "blank" }, o: { "Isle of Man": null, "FR Mulhouse": null, "IN Bidar": null, "IN Gulbarga": null, "IN Bijapur": null } },
+    ...perYear(840, 849, { r: { "Isle of Man": "Ilha de Man" } }),
+    ...perYear(850, 989, { r: { "Isle of Man": "Ilha de Man (reis nórdicos de Dublin)" } }), // c. 850–990
+    ...perYear(990, 1078, { r: { "Isle of Man": "Ilha de Man (condes das Órcadas)" } }),
+    ...perYear(1079, 1265, { r: { "Isle of Man": "Reino de Man e das Ilhas" } }), // Godred Crovan, c. 1079
+    ...perYear(1266, 1289, { r: { "Isle of Man": "Ilha de Man (Escócia)" } }), // Tratado de Perth, 1266
+    ...perYear(1290, 1332, { r: { "Isle of Man": "Ilha de Man (disputada entre Escócia e Inglaterra)" } }),
+    ...perYear(1333, 1764, { r: { "Isle of Man": "Senhorio de Man (sob a Coroa britânica)" }, o: { "Isle of Man": "Reino Unido" } }), // Montacute, c. 1333; Stanley 1405; Atholl até 1765
+    ...perYear(1765, 1912, { r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, o: { "Isle of Man": "Reino Unido" } }), // Revestment Act, 1765
+    ...perYear(840, 1514, { m: [null, "", ["Alsace-Lorraine", "FR Mulhouse"]] }), // cidade imperial (Decápole 1354–1515)
+    ...perYear(1515, 1797, { r: { "FR Mulhouse": "República de Mulhouse (associada à Confederação Suíça)" } }), // 1515 até o voto de 4/jan/1798
+    ...perYear(1798, 1912, { m: [null, "", ["Alsace-Lorraine", "FR Mulhouse"]] }),
+    ...perYear(840, 1346, { m: [null, "", ["Mysore", "IN Bidar", "IN Gulbarga", "IN Bijapur"]] }),
+    ...perYear(1347, 1489, { m: [null, "", ["Hyderabad", "IN Bidar", "IN Gulbarga", "IN Bijapur"]] }), // Sultanato Bahmani (1347), capital Gulbarga
+    ...perYear(1490, 1490, { m: [null, "", ["Hyderabad", "IN Gulbarga"]] }), // Bijapur toma Gulbarga em 1491
+    ...perYear(1490, 1527, { r: { "IN Bidar": "Sultanato Bahmani (Bidar)" } }), // Qasim Barid no poder de fato desde 1492; último bahmani foge em 1527
+    ...perYear(1528, 1618, { r: { "IN Bidar": "Sultanato de Bidar" } }), // anexado por Bijapur em 1619
+    ...perYear(1490, 1685, { r: { "IN Bijapur": "Sultanato de Bijapur" } }), // independente em 1490; conquista mogol em 1686
+    ...perYear(1491, 1686, { m: [null, "", ["IN Bijapur", "IN Gulbarga"]] }),
+    ...perYear(1619, 1655, { m: [null, "", ["IN Bijapur", "IN Bidar"]] }),
+    ...perYear(1656, 1686, { r: { "IN Bidar": "Bidar (Império Mogol)" } }), // tomada pelos mogóis em 1656
+    ...perYear(1686, 1686, { r: { "IN Bijapur": "Bijapur (Império Mogol)" } }),
+    ...perYear(1687, 1912, { m: [null, "", ["Hyderabad", "IN Bidar", "IN Gulbarga"]] }), // mogóis; Hyderabad do Nizam desde 1724
+    ...perYear(1687, 1759, { m: [null, "", ["Hyderabad", "IN Bijapur"]] }),
+    ...perYear(1760, 1817, { m: [null, "", ["Maratha", "IN Bijapur"]] }), // cedida ao Peshwa depois de Udgir (1760)
+    ...perYear(1818, 1912, { m: [null, "", ["Mysore", "IN Bijapur"]] }),
   ],
   1914: [
     ...ISLES[1914],
@@ -100855,6 +100882,8 @@ export const EVENTS = {
     { y: 1916, m: ["Sudão Anglo-Egípcio", "x:gb", ["Anglo-Egyptian Sudan", "Darfur"]] }, // anexado em 1916
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1913, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null }, r: { "Monaco": "Mônaco" } },
+    // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
+    { y: 1913, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1920: [
     ...ISLES[1920],
@@ -100949,6 +100978,8 @@ export const EVENTS = {
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1920, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
     ...perYear(1920, 1928, { m: [null, "", ["Italy", "Vatican City"]] }), // Tratado de Latrão, 11/fev/1929
+    // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
+    { y: 1920, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1930: [
     ...ISLES[1930],
@@ -101006,6 +101037,8 @@ export const EVENTS = {
     { y: 1937, r: { "Ireland": "Irlanda" } }, // constituição de 29/dez/1937
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1930, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
+    // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
+    { y: 1930, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1938: [
     ...ISLES[1938],
@@ -101158,6 +101191,11 @@ export const EVENTS = {
     { y: 1939, r: { "Albania": "Albânia (ocupada pela Itália)" }, f: { "Albania": "h:it_sav" }, o: { "Albania": null } },
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1938, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
+    // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
+    { y: 1938, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
+    // Kedah, Perlis, Kelantan e Terengganu: entregues pelo Japão à Tailândia em 18/out/1943, devolvidos em 1945 (Saharat Thai Doem)
+    ...perYear(1938, 1942, { m: [null, "", ["Malaysia", "Si Rat Malai"]] }),
+    ...perYear(1943, 1944, { m: [null, "", ["Siam", "Si Rat Malai"]] }),
   ],
   1945: [
     ...ISLES[1945],
@@ -101179,6 +101217,8 @@ export const EVENTS = {
     { y: 1945, m: ["Nigéria", "x:gb", ["Nigeria", "Benin"]] }, // o Reino do Benim foi anexado em 1897
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1945, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
+    // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
+    { y: 1945, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
 };
 

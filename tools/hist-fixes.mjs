@@ -189,6 +189,8 @@ const PUNJAB = [
 // pedaço volta à unidade de onde saiu. Austrália: nações aborígenes do mapa de 1700 até a colônia de cada estado.
 // África e Ásia: Estados e povos do historical-basemaps onde o nosso mapa não tem nome (gen-hbgaps.py, anos em hbpol.py).
 // Pedaços com o mesmo nome viram uma unidade só.
+// pedaços gerados que não são povos: bandeira e dono (Território do Noroeste: licença britânica à Cia. da Baía de Hudson, 1821–1870)
+const NAT_FLAG = { "Território do Noroeste (licença da Cia. da Baía de Hudson)": ["x:gb", "Reino Unido"] };
 const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
@@ -199,7 +201,7 @@ for (let y = 840; y <= 1912; y++) {
     else { if (!byParent.has(parent)) byParent.set(parent, []); byParent.get(parent).push(key); }
   }
   for (const [parent, keys] of byParent) SAN.push({ y, y1: y, m: [null, null, [parent, ...keys]] });
-  for (const [name, keys] of byName) SAN.push({ y, y1: y, r: { [keys[0]]: name }, f: { [keys[0]]: "blank" }, o: { [keys[0]]: null }, ...(keys.length > 1 ? { m: [null, null, keys] } : {}) });
+  for (const [name, keys] of byName) SAN.push({ y, y1: y, r: { [keys[0]]: name }, f: { [keys[0]]: NAT_FLAG[name]?.[0] ?? "blank" }, o: { [keys[0]]: NAT_FLAG[name]?.[1] ?? null }, ...(keys.length > 1 ? { m: [null, null, keys] } : {}) });
 }
 
 export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN];

@@ -162,13 +162,18 @@ for year in YEARS:
                 c = g.representative_point()
                 if x0 <= c.x <= x1 and y0 <= c.y <= y1:
                     out[k] = (g, key_index[o["key"]], a3, iso)
-    # a unit smaller than today's provinces, cut out with its shape from one of the old maps ("cut": {"map": year, "name": NAME, "buffer": degrees to widen it} or {"bbox": [x0, y0, x1, y1]} or {"cell": ID of hist-cells.json}, "adm0": [only these countries of today], "iso": [only these provinces], "iso_not": [provinces left alone], "from": [only land of these units]})
+    # a unit smaller than today's provinces, cut out with its shape from one of the old maps ("cut": {"map": year, "name": NAME, "buffer": degrees to widen it} or {"bbox": [x0, y0, x1, y1]} or {"cell": ID of hist-cells.json} or {"file": outline in hist-shapes/, "outside": true}, "adm0": [only these countries of today], "iso": [only these provinces], "iso_not": [provinces left alone], "from": [only land of these units]})
     for o in OVR.get(str(year), []):
         if "cut" in o:
             c = o["cut"]
             if "bbox" in c:
                 from shapely.geometry import box
                 shp = box(*c["bbox"])
+            elif "file" in c:  # a sourced outline kept in hist-shapes/ ("outside": true takes the land outside it)
+                shp = polys_only(shape(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), c["file"])))["geometry"]).buffer(0))
+                if c.get("outside"):
+                    from shapely.geometry import box
+                    shp = polys_only(box(-180, -90, 180, 90).difference(shp))
             elif "cell" in c:  # a cell of the overlay of several old maps (hist-cells.json, written by gen-hbgaps.py)
                 if "cells" not in HB_CACHE:
                     HB_CACHE["cells"] = {k: polys_only(shape(g)) for k, g in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hist-cells.json"))).items()}

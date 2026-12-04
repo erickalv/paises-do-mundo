@@ -88,7 +88,13 @@ GROUPS_NA["CA-QC"] = (["CA-QC"], [[1400, 1762, None]])
 GROUPS_NA["CA-YT"] = (["CA-YT"], [[1400, 1869, None]])
 GROUPS_NA["CA-NT"] = (["CA-NT"], [[1400, 1869, None]])
 PRECUT_NA = [("NA Nova França (vale do São Lourenço) | Canada", {"map": 1650, "name": "New France", "buffer": 0.3, "iso": ["CA-QC"], "from": ["Canada"]},
-              "Canada", [[1400, 1599, "Caçadores-coletores da floresta subártica"]])]
+              "Canada", [[1400, 1599, "Caçadores-coletores da floresta subártica"]]),
+# a Terra de Rupert do mapa vai além da bacia da Baía de Hudson (norte de Alberta e de Saskatchewan: bacias do Athabasca e do
+# Peace, que correm para o Ártico). O contorno da bacia vem do OpenHistoricalMap (relação 2831206, "Rupert's Land" 1819–1870,
+# CC0); fora dele era o "Território do Noroeste", licenciado à Cia. da Baía de Hudson em 1821 e passado ao Canadá em 15/jul/1870
+# (en.wikipedia "North-Western Territory"). Depois de 1869 o pedaço volta à unidade-mãe (Canadá desde 1870).
+             ("NA Território do Noroeste | Rupert's Land", {"file": "hist-shapes/rupert-land-1819.geojson", "outside": True, "iso": ["CA-AB", "CA-SK", "CA-MB"], "from": ["Rupert's Land"]},
+              "Rupert's Land", [[1400, 1820, "Caçadores-coletores da floresta subártica"], [1821, 1869, "Território do Noroeste (licença da Cia. da Baía de Hudson)"]])]
 REST = "Povos indígenas"
 # no sul do Ontário viviam wendats, neutros e outros povos que o mapa de 1600 não tem: lá a mancha subártica fica sem nome de povo
 GLABEL = {("CA-ON", "Subarctic forest hunter-gatherers"): REST}
@@ -134,6 +140,14 @@ BR_COL = {"SP": 1532, "BA": 1534, "PE": 1535, "ES": 1535, "RJ": 1565, "AL": 1570
           "MA": 1612, "PA": 1616, "PR": 1648, "SC": 1658, "AM": 1669, "MG": 1696, "PI": 1697, "MT": 1719, "GO": 1727, "DF": 1727,
           "TO": 1734, "RS": 1737, "AP": 1758, "RR": 1775, "RO": 1776, "MS": 1778}
 for st, y in BR_COL.items(): GROUPS[f"BR-{st}"] = ([f"BR-{st}"], [[1400, y - 1, None]])
+# Amazônia espanhola: o mapa de 1715 do historical-basemaps tem "Amazon hunter-gatherers" (sem domínio europeu) em quase todo
+# o interior; nas províncias que ficam quase inteiras nessa mancha (≥ 85%) e cuja primeira cidade permanente tem data na
+# en.wikipedia, os povos do mapa de 1492 ficam até o ano anterior a ela: Leticia, 25/abr/1867 (CO-AMA); Puerto Maldonado,
+# 10/jul/1902 (PE-MDD); Florencia, 25/dez/1902 (CO-CAQ); Cobija, 1906 (BO-N); Mitú, 1936 (CO-VAU; o mapa de 1900 vai até 1912).
+# Ficaram de fora províncias com missões ou fortes mais antigos sem data clara (Loreto, Ucayali, Guainía, Guaviare, Meta,
+# Amazonas da Venezuela, Beni) e as que a mancha de 1715 cobre por erro (Bogotá, Cusco).
+SA_AMAZ = {"CO-AMA": 1867, "PE-MDD": 1902, "CO-CAQ": 1902, "BO-N": 1906, "CO-VAU": 1936}
+for iso, y in SA_AMAZ.items(): GROUPS[iso] = ([iso], [[1400, y - 1, None]])
 if REG == "na": GROUPS = GROUPS_NA
 if REG == "au": GROUPS, REST = GROUPS_AU, "Povos aborígenes"
 adm = {}

@@ -1,6 +1,7 @@
 // Gerado por gen-natives.py: povos nativos da América do Norte do mapa de 1600 do historical-basemaps (chave, unidade de origem, [ano inicial, ano final, nome]).
 export const NA_NATIVES = [
   ["NA Nova França (vale do São Lourenço) | Canada", "Canada", [[1400, 1599, "Caçadores-coletores da floresta subártica"]]],
+  ["NA Território do Noroeste | Rupert's Land", "Rupert's Land", [[1400, 1820, "Caçadores-coletores da floresta subártica"], [1821, 1869, "Território do Noroeste (licença da Cia. da Baía de Hudson)"]]],
   ["NA Aaniiih | Louisiana N | US-MT", "Louisiana N", [[1400, 1863, "Aaniiih"]]],
   ["NA Aaniiih | Rupert's Land", "Rupert's Land", [[1400, 1669, "Aaniiih"]]],
   ["NA Abnaki | United States of America", "United States of America", [[1400, 1606, "Abenakis"]]],
