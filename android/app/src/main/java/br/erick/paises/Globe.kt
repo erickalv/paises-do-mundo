@@ -110,6 +110,7 @@ class LabelItem(
     val sr: Double, val dot: Boolean, val top: Boolean, val missed: Boolean,
     val sub: String? = null,      // second line (History: who the place belongs to)
     val info: List<Pair<String, String>>? = null,   // History: rows shown when the label's arrow is opened
+    val years: String? = null,    // History: the years the territory has this name ("1822–1889"), under the name
 )
 
 /** A city of the History layer: shown from the year it was founded until [end] (destroyed or abandoned);
@@ -125,6 +126,9 @@ class HistEvent(
     fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio)
 }
 
+/** A ruler card of the History layer: who led the territory in the chosen year, the title and the years in office */
+class LeaderCard(val name: String, val title: String, val years: String, val lon: Double, val lat: Double, val sr: Double)
+
 /** types of events: code to (name, colour) */
 val EVENT_KINDS = linkedMapOf(
     "pol" to ("Político" to 0xFF3D8BD4.toInt()),
@@ -139,6 +143,7 @@ interface GlobeListener {
     fun labels(): List<LabelItem>
     fun cities(): List<City> = emptyList()
     fun events(): List<HistEvent> = emptyList()
+    fun leaders(): List<LeaderCard> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
@@ -498,6 +503,55 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val evRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.WHITE }
+    // ruler cards (History): a small card with a portrait placeholder, the name, the title and the years in office, pointing at the territory
+    private val ldBg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F2F4F1EA") }
+    private val ldStroke = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = d; color = Color.parseColor("#33000000") }
+    private val ldName = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#1E2230"); textSize = 12.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
+    private val ldSmall = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#5F6472"); textSize = 10.5f * d }
+    private val ldAvatar = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#C9CCD3") }
+    private val ldAvatarFg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F5F7") }
+    private val ldPath = Path()
+    private val ldRect = RectF()
+
+    private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>) {
+        val cam = host.cam
+        val av = 30 * d; val pad = 6 * d
+        for (c in cards) {   // already biggest territory first
+            cam.project(c.lon, c.lat, tmp)
+            if (tmp[2] <= 0.1) continue
+            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
+            if (x < 0 || x > width || y < 0 || y > height) continue
+            val name = if (ldName.measureText(c.name) > 150 * d) c.name.take(22).trimEnd() + "…" else c.name
+            val tw = maxOf(ldName.measureText(name), ldSmall.measureText(c.title), ldSmall.measureText(c.years))
+            val w = pad + av + pad + tw + pad * 1.4f
+            val h = av + pad * 2
+            // the card sits above the label point, with a small pointer down to it
+            val left = (x - w / 2).coerceIn(4 * d, max(4 * d, width - w - 4 * d))
+            val top = y - h - 22 * d
+            val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 14 * d)
+            if (top < 0 || placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            placed += box
+            ldRect.set(left, top, left + w, top + h)
+            canvas.drawRoundRect(ldRect, 8 * d, 8 * d, ldBg)
+            val ax = x.coerceIn(left + 12 * d, left + w - 12 * d)
+            ldPath.reset(); ldPath.moveTo(ax - 5 * d, top + h - 0.5f); ldPath.lineTo(ax + 5 * d, top + h - 0.5f); ldPath.lineTo(ax, top + h + 6 * d); ldPath.close()
+            canvas.drawPath(ldPath, ldBg)
+            canvas.drawRoundRect(ldRect, 8 * d, 8 * d, ldStroke)
+            // portrait placeholder: a grey silhouette
+            ldRect.set(left + pad, top + pad, left + pad + av, top + pad + av)
+            canvas.drawRoundRect(ldRect, 4 * d, 4 * d, ldAvatar)
+            val cx = left + pad + av / 2
+            canvas.drawCircle(cx, top + pad + av * 0.38f, av * 0.2f, ldAvatarFg)
+            ldRect.set(cx - av * 0.34f, top + pad + av * 0.64f, cx + av * 0.34f, top + pad + av * 1.25f)
+            canvas.save(); canvas.clipRect(left + pad, top + pad, left + pad + av, top + pad + av)
+            canvas.drawOval(ldRect, ldAvatarFg); canvas.restore()
+            val tx = left + pad + av + pad
+            canvas.drawText(name, tx, top + pad - ldName.ascent(), ldName)
+            canvas.drawText(c.title, tx, top + pad + 15 * d - ldSmall.ascent(), ldSmall)
+            canvas.drawText(c.years, tx, top + pad + 27 * d - ldSmall.ascent(), ldSmall)
+        }
+    }
     private val evText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F6D9B8"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
     private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
     private val evPath = Path()
@@ -512,19 +566,19 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             if (x < 0 || x > width || y < 0 || y > height) continue
             val label = "${yearLabel(e.year)} · ${e.name}"
             val tp = if (e.recent) evText else evTextOld
-            val box = floatArrayOf(x - 6 * d, y - 8 * d, x + 10 * d + tp.measureText(label), y + 8 * d)
+            val box = floatArrayOf(x - 8 * d, y - 9 * d, x + 13 * d + tp.measureText(label), y + 9 * d)
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
-            val r = 5.5f * d
-            evPath.reset(); evPath.moveTo(x, y - r); evPath.lineTo(x + r, y); evPath.lineTo(x, y + r); evPath.lineTo(x - r, y); evPath.close()
-            canvas.drawPath(evPath, cityRing)
-            val r2 = r - 1.4f * d
-            evPath.reset(); evPath.moveTo(x, y - r2); evPath.lineTo(x + r2, y); evPath.lineTo(x, y + r2); evPath.lineTo(x - r2, y); evPath.close()
+            val r = 6.5f * d
             val col = (EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")).second
-            evFill.color = if (e.recent) col else Color.argb(150, Color.red(col), Color.green(col), Color.blue(col))
-            canvas.drawPath(evPath, evFill)
+            canvas.drawCircle(x, y, r + 1.2f * d, cityRing)
+            evRing.alpha = if (e.recent) 255 else 170
+            canvas.drawCircle(x, y, r, evRing)
+            evFill.color = if (e.recent) col else Color.argb(170, Color.red(col), Color.green(col), Color.blue(col))
+            canvas.drawCircle(x, y, r - 1.6f * d, evFill)
+            canvas.drawCircle(x, y, 1.8f * d, evRing)
             eventHits += RectF(box[0] - 6 * d, box[1] - 6 * d, box[2] + 4 * d, box[3] + 6 * d) to e
-            val tx = x + 8 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
+            val tx = x + 11 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
             canvas.drawText(label, tx, ty, cityHalo.apply { textSize = tp.textSize; typeface = tp.typeface }); canvas.drawText(label, tx, ty, tp)
         }
         cityHalo.textSize = cityText.textSize; cityHalo.typeface = cityText.typeface
@@ -581,7 +635,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val items = l.labels()
         val cities = l.cities()
         val events = l.events()
-        if (items.isEmpty() && cities.isEmpty() && events.isEmpty()) return
+        val leaders = l.leaders()
+        if (items.isEmpty() && cities.isEmpty() && events.isEmpty() && leaders.isEmpty()) return
         val mode = l.labelMode()
         if (mode != 2) openKey = null
         useAtlas(mode == 2 && l.atlas())
@@ -606,22 +661,24 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val r0 = sqrt(it.sr / PI) * R
                 val nw = nameW.get(it.name) ?: nameText.measureText(it.name).also { v -> nameW.put(it.name, v) }
                 if (it.dot || nw + 8 * d > r0 * 1.8) continue
-                val sub = it.sub
-                val sw = if (sub == null) 0f else nameSub.measureText(sub)
-                val showSub = sub != null && sw + 8 * d <= r0 * 1.8
+                // second and third lines (a note from the name, then its years), each only when it fits
+                val lines = listOfNotNull(it.sub, it.years).filter { l ->
+                    (nameW.get("\u0002" + l) ?: nameSub.measureText(l).also { v -> nameW.put("\u0002" + l, v) }) + 8 * d <= r0 * 1.8
+                }
                 val lh = nameText.textSize
-                val sh = if (showSub) nameSub.textSize + 2 * d else 0f
+                val sl = nameSub.textSize + 2 * d
+                val sh = lines.size * sl
                 val cx = tmp[0].toFloat()
                 val top = (tmp[1] - (lh + sh) / 2).toFloat()
-                val bw = max(nw, if (showSub) sw else 0f)
+                val bw = max(nw, lines.maxOfOrNull { l -> nameW.get("\u0002" + l) ?: 0f } ?: 0f)
                 val box = floatArrayOf(cx - bw / 2 - 3 * d, top - 3 * d, cx + bw / 2 + 3 * d, top + lh + sh + 3 * d)
                 if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
                 placed += box
                 val by = top - nameText.ascent()
                 canvas.drawText(it.name, cx, by, nameHalo); canvas.drawText(it.name, cx, by, nameText)
-                if (showSub && sub != null) {
-                    val sy = top + lh + 2 * d - nameSub.ascent()
-                    canvas.drawText(sub, cx, sy, nameSubHalo); canvas.drawText(sub, cx, sy, nameSub)
+                lines.forEachIndexed { k, l ->
+                    val sy = top + lh + 2 * d + k * sl - nameSub.ascent()
+                    canvas.drawText(l, cx, sy, nameSubHalo); canvas.drawText(l, cx, sy, nameSub)
                 }
                 continue
             }
@@ -703,6 +760,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
+        drawLeaders(canvas, leaders, placed)
         drawEvents(canvas, events, placed)
         drawCities(canvas, cities, placed)
     }

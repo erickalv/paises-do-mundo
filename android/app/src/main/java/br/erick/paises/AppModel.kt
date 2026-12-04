@@ -119,6 +119,8 @@ private const val MISSED = 0xFFE58F7E.toInt()
 const val EVENT_SPAN = 25
 /** at most this many events are offered to the globe at once (the most important; the globe then drops the ones that overlap) */
 const val MAX_EVENTS = 160
+/** names of peoples and unnamed lands: no years under them */
+private val GENERIC = Regex("^(Povos|Caçadores|Terras|Tribos|Clãs|Nômades|Pastores|Agricultores)|[Pp]ovos|indígenas|nativos|tribos")
 /** night mode of the History tab: dark land (same values as N_* in GlobeRenderer) */
 private const val N_LAND = 0xFF3A4150.toInt()
 private const val N_DIM = 0xFF1C2028.toInt()
@@ -237,6 +239,38 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                 .take(MAX_EVENTS)
         }
         return eventCache
+    }
+    /** History tab: layer of ruler cards (who led each big territory in the chosen year), like a historical atlas */
+    var showLeaders by mutableStateOf(prefs.getBoolean("leaders", false))
+    fun toggleLeaders() { showLeaders = !showLeaders; prefs.edit().putBoolean("leaders", showLeaders).apply() }
+    private var leaderKey = Int.MIN_VALUE
+    private var leaderCache: List<LeaderCard> = emptyList()
+    /** biggest territories first (the order they are drawn in) */
+    fun leaders(): List<LeaderCard> {
+        if (mode != Mode.HISTORY || !showLeaders) return emptyList()
+        if (leaderKey != year) {
+            leaderKey = year
+            val units = data.yearInfo(year).units.filter { it.name.isNotEmpty() }.sortedByDescending { it.sr }
+            leaderCache = units.mapNotNull { u ->
+                val spans = data.leaderSpans(u.name)
+                val i = spans.indexOfFirst { year >= it.first && year <= it.second }
+                if (i < 0) return@mapNotNull null
+                val (y0, y1, who) = spans[i]
+                // spans are the 31 Dec of each year in office: the term began in y0 when the year before had someone else (or no such
+                // territory); it ended in y1 + 1 when someone else follows then. Otherwise that end of the term is not known.
+                val startKnown = (i > 0 && spans[i - 1].second == y0 - 1) || yearsByBase[splitName(u.name).first]?.none { (y0 - 1) in it } == true
+                val endKnown = i + 1 < spans.size && spans[i + 1].first == y1 + 1
+                val years = when {
+                    y1 >= data.histTo -> if (startKnown) "desde ${yearLabel(y0)}" else "no cargo em ${yearLabel(year)}"
+                    startKnown && endKnown -> "${yearLabel(y0)}–${yearLabel(y1 + 1)}"
+                    startKnown -> "desde ${yearLabel(y0)}"
+                    endKnown -> "até ${yearLabel(y1 + 1)}"
+                    else -> "no cargo em ${yearLabel(year)}"
+                }
+                LeaderCard(who, data.titleOf(u.name, year) ?: "Líder", years, u.lon, u.lat, u.sr)
+            }.take(80)
+        }
+        return leaderCache
     }
     /** History tab: the event whose card (Wikipedia summary) is open */
     var eventCard by mutableStateOf<HistEvent?>(null)
@@ -691,6 +725,35 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         return n.substring(0, i) to n.substring(i + 2, n.length - 1).replaceFirstChar { it.uppercaseChar() }
     }
 
+    /** History label: the years the map gives this name around the chosen year, like an atlas ("1822–1889", "1949–", "até 1806").
+     *  A start the map cannot vouch for (the old maps, the first year of the ruler, the first year of today's map) is left out;
+     *  generic names (peoples, "Povos indígenas") get no years. The years follow the name without its note in brackets. */
+    private val yearsByBase: Map<String, List<IntRange>> by lazy {
+        val m = HashMap<String, ArrayList<IntRange>>()
+        for (t in data.territories) m.getOrPut(splitName(t.name).first) { ArrayList() } += t.years
+        m.mapValues { (_, l) ->
+            val out = ArrayList<IntRange>()
+            for (r in l.sortedBy { it.first }) {
+                val last = out.lastOrNull()
+                if (last != null && r.first <= last.last + 1) out[out.size - 1] = last.first..maxOf(last.last, r.last) else out += r
+            }
+            out
+        }
+    }
+    private fun yearsOf(name: String): String? {
+        if (GENERIC.containsMatchIn(name)) return null
+        val r = yearsByBase[splitName(name).first]?.firstOrNull { year in it } ?: return null
+        val startKnown = r.first > data.yearlyFrom && r.first != data.modernFrom
+        val ongoing = r.last >= data.histTo
+        return when {
+            startKnown && ongoing -> "${yearLabel(r.first)}–"
+            startKnown && r.first == r.last -> yearLabel(r.first)
+            startKnown -> "${yearLabel(r.first)}–${yearLabel(r.last)}"
+            !ongoing && r.last >= data.yearlyFrom -> "até ${yearLabel(r.last)}"
+            else -> null
+        }
+    }
+
     private var labelKey: Triple<Int, Int, Boolean>? = null
     private var labelCache: List<LabelItem> = emptyList()
 
@@ -724,7 +787,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                 val pickedCodes = pks.map { it.second.code }.toSet()
                 if (histLabels) info.units.filterIndexed { i, u -> u.name.isNotEmpty() && i !in pickedCodes }
                     .sortedWith(compareByDescending<YearUnit> { it.historical }.thenByDescending { it.sr })
-                    .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note) }
+                    .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it.name)) }
                 labelKey = key; labelCache = out
                 return out
             }
