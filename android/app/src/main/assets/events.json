@@ -108,10 +108,34 @@
 "lon": 72.24
 },
 {
+"n": "Batalha de Bạch Đằng",
+"y": 938,
+"lat": 20.844,
+"lon": 106.632
+},
+{
+"n": "Batalha de Lechfeld",
+"y": 955,
+"lat": 48.35,
+"lon": 10.92
+},
+{
 "n": "Fundação da dinastia Song",
 "y": 960,
 "lat": 34.8,
 "lon": 114.31
+},
+{
+"n": "Batalha de Clontarf",
+"y": 1014,
+"lat": 53.365,
+"lon": -6.198
+},
+{
+"n": "Cisma do Oriente (Grande Cisma)",
+"y": 1054,
+"lat": 41.008,
+"lon": 28.978
 },
 {
 "n": "Batalha de Hastings",
@@ -120,10 +144,46 @@
 "lon": 0.49
 },
 {
+"n": "Batalha de Manzikert",
+"y": 1071,
+"lat": 39.145,
+"lon": 42.539
+},
+{
 "n": "Cerco de Jerusalém (1ª Cruzada)",
 "y": 1099,
 "lat": 31.78,
 "lon": 35.23
+},
+{
+"n": "Batalha de Ourique",
+"y": 1139,
+"lat": 39.17,
+"lon": -8.76
+},
+{
+"n": "Tratado de Zamora, independência de Portugal",
+"y": 1143,
+"lat": 41.503,
+"lon": -5.746
+},
+{
+"n": "Batalha de Hattin",
+"y": 1187,
+"lat": 32.804,
+"lon": 35.444
+},
+{
+"n": "Saque de Constantinopla (4ª Cruzada)",
+"y": 1204,
+"lat": 41.038,
+"lon": 28.945
+},
+{
+"n": "Batalha de Las Navas de Tolosa",
+"y": 1212,
+"lat": 38.284,
+"lon": -3.583
 },
 {
 "n": "Magna Carta",
@@ -132,10 +192,22 @@
 "lon": -0.56
 },
 {
+"n": "Batalha de Legnica",
+"y": 1241,
+"lat": 51.145,
+"lon": 16.223
+},
+{
 "n": "Saque de Bagdá pelos mongóis",
 "y": 1258,
 "lat": 33.35,
 "lon": 44.34
+},
+{
+"n": "Batalha de Ain Jalut",
+"y": 1260,
+"lat": 32.551,
+"lon": 35.357
 },
 {
 "n": "Batalha de Yamen",
@@ -156,10 +228,52 @@
 "lon": 118.8
 },
 {
+"n": "Batalha de Kulikovo",
+"y": 1380,
+"lat": 53.66,
+"lon": 38.66
+},
+{
+"n": "Batalha de Aljubarrota",
+"y": 1385,
+"lat": 39.639,
+"lon": -8.844
+},
+{
+"n": "Batalha do Kosovo",
+"y": 1389,
+"lat": 42.718,
+"lon": 21.085
+},
+{
 "n": "1ª viagem de Zheng He",
 "y": 1405,
 "lat": 31.3,
 "lon": 120.62
+},
+{
+"n": "Batalha de Grunwald",
+"y": 1410,
+"lat": 53.486,
+"lon": 20.125
+},
+{
+"n": "Conquista de Ceuta",
+"y": 1415,
+"lat": 35.896,
+"lon": -5.3
+},
+{
+"n": "Batalha de Azincourt",
+"y": 1415,
+"lat": 50.464,
+"lon": 2.142
+},
+{
+"n": "Joana d'Arc liberta Orléans",
+"y": 1429,
+"lat": 47.9,
+"lon": 1.9
 },
 {
 "n": "Queda de Constantinopla",
@@ -198,10 +312,70 @@
 "lon": -39.25
 },
 {
+"n": "Batalha de Chaldiran",
+"y": 1514,
+"lat": 39.089,
+"lon": 44.327
+},
+{
+"n": "Batalha de Ridaniya, conquista otomana do Egito",
+"y": 1517,
+"lat": 30.08,
+"lon": 31.3
+},
+{
+"n": "As 95 teses de Lutero",
+"y": 1517,
+"lat": 51.866,
+"lon": 12.646
+},
+{
+"n": "Queda de Tenochtitlán",
+"y": 1521,
+"lat": 19.433,
+"lon": -99.133
+},
+{
+"n": "Primeira Batalha de Panipat",
+"y": 1526,
+"lat": 29.402,
+"lon": 76.973
+},
+{
+"n": "Batalha de Mohács",
+"y": 1526,
+"lat": 45.99,
+"lon": 18.68
+},
+{
+"n": "Cerco de Viena",
+"y": 1529,
+"lat": 48.208,
+"lon": 16.373
+},
+{
+"n": "Batalha de Cajamarca",
+"y": 1532,
+"lat": -7.157,
+"lon": -78.518
+},
+{
+"n": "Batalha de Talikota",
+"y": 1565,
+"lat": 16.47,
+"lon": 76.31
+},
+{
 "n": "Batalha de Lepanto",
 "y": 1571,
 "lat": 38.25,
 "lon": 21.25
+},
+{
+"n": "Batalha de Alcácer-Quibir",
+"y": 1578,
+"lat": 35.0,
+"lon": -5.9
 },
 {
 "n": "Derrota da Armada Espanhola",
@@ -210,10 +384,28 @@
 "lon": 2.13
 },
 {
+"n": "Batalha de Hansan",
+"y": 1592,
+"lat": 34.78,
+"lon": 128.48
+},
+{
+"n": "Batalha de Sekigahara",
+"y": 1600,
+"lat": 35.371,
+"lon": 136.462
+},
+{
 "n": "Defenestração de Praga",
 "y": 1618,
 "lat": 50.09,
 "lon": 14.4
+},
+{
+"n": "Restauração da Independência de Portugal",
+"y": 1640,
+"lat": 38.71,
+"lon": -9.14
 },
 {
 "n": "Queda de Pequim, fim dos Ming",
@@ -228,10 +420,34 @@
 "lon": 7.63
 },
 {
+"n": "Primeira Batalha dos Guararapes",
+"y": 1648,
+"lat": -8.15,
+"lon": -34.95
+},
+{
+"n": "Grande Incêndio de Londres",
+"y": 1666,
+"lat": 51.51,
+"lon": -0.086
+},
+{
 "n": "Batalha de Viena",
 "y": 1683,
 "lat": 48.24,
 "lon": 16.34
+},
+{
+"n": "Batalha de Poltava",
+"y": 1709,
+"lat": 49.631,
+"lon": 34.553
+},
+{
+"n": "Terremoto de Lisboa",
+"y": 1755,
+"lat": 38.71,
+"lon": -9.14
 },
 {
 "n": "Batalha de Plassey",
@@ -240,10 +456,22 @@
 "lon": 88.25
 },
 {
+"n": "Terceira Batalha de Panipat",
+"y": 1761,
+"lat": 29.39,
+"lon": 76.97
+},
+{
 "n": "Declaração de Independência dos EUA",
 "y": 1776,
 "lat": 39.949,
 "lon": -75.15
+},
+{
+"n": "Cerco de Yorktown",
+"y": 1781,
+"lat": 37.231,
+"lon": -76.503
 },
 {
 "n": "Tomada da Bastilha",
@@ -252,10 +480,52 @@
 "lon": 2.369
 },
 {
+"n": "Independência do Haiti",
+"y": 1804,
+"lat": 19.45,
+"lon": -72.69
+},
+{
+"n": "Batalha de Trafalgar",
+"y": 1805,
+"lat": 36.25,
+"lon": -6.2
+},
+{
+"n": "Batalha de Austerlitz",
+"y": 1805,
+"lat": 49.128,
+"lon": 16.763
+},
+{
+"n": "Chegada da corte portuguesa ao Brasil",
+"y": 1808,
+"lat": -12.97,
+"lon": -38.51
+},
+{
+"n": "Batalha de Borodino",
+"y": 1812,
+"lat": 55.52,
+"lon": 35.82
+},
+{
 "n": "Batalha de Waterloo",
 "y": 1815,
 "lat": 50.678,
 "lon": 4.412
+},
+{
+"n": "Congresso de Viena",
+"y": 1815,
+"lat": 48.208,
+"lon": 16.373
+},
+{
+"n": "Batalha de Boyacá",
+"y": 1819,
+"lat": 5.45,
+"lon": -73.429
 },
 {
 "n": "Independência do Brasil",
@@ -276,10 +546,34 @@
 "lon": 118.8
 },
 {
+"n": "Batalha de Gettysburg",
+"y": 1863,
+"lat": 39.811,
+"lon": -77.226
+},
+{
+"n": "Batalha do Riachuelo",
+"y": 1865,
+"lat": -27.562,
+"lon": -58.839
+},
+{
 "n": "Restauração Meiji",
 "y": 1868,
 "lat": 35.025,
 "lon": 135.762
+},
+{
+"n": "Inauguração do Canal de Suez",
+"y": 1869,
+"lat": 31.26,
+"lon": 32.31
+},
+{
+"n": "Conferência de Berlim",
+"y": 1884,
+"lat": 52.51,
+"lon": 13.38
 },
 {
 "n": "Lei Áurea, fim da escravidão no Brasil",
@@ -288,16 +582,88 @@
 "lon": -43.17
 },
 {
+"n": "Proclamação da República no Brasil",
+"y": 1889,
+"lat": -22.906,
+"lon": -43.176
+},
+{
+"n": "Batalha de Adwa",
+"y": 1896,
+"lat": 14.019,
+"lon": 38.973
+},
+{
+"n": "Primeiro voo dos irmãos Wright",
+"y": 1903,
+"lat": 36.014,
+"lon": -75.668
+},
+{
+"n": "Batalha de Tsushima",
+"y": 1905,
+"lat": 34.45,
+"lon": 130.15
+},
+{
+"n": "Naufrágio do Titanic",
+"y": 1912,
+"lat": 41.726,
+"lon": -49.947
+},
+{
 "n": "Assassinato de Francisco Fernando em Sarajevo",
 "y": 1914,
 "lat": 43.858,
 "lon": 18.429
 },
 {
+"n": "Batalha de Verdun",
+"y": 1916,
+"lat": 49.208,
+"lon": 5.422
+},
+{
 "n": "Revolução de Outubro",
 "y": 1917,
 "lat": 59.94,
 "lon": 30.31
+},
+{
+"n": "Armistício de Compiègne, fim da 1ª Guerra",
+"y": 1918,
+"lat": 49.43,
+"lon": 2.906
+},
+{
+"n": "Tratado de Versalhes",
+"y": 1919,
+"lat": 48.805,
+"lon": 2.12
+},
+{
+"n": "Quebra da Bolsa de Nova York",
+"y": 1929,
+"lat": 40.706,
+"lon": -74.011
+},
+{
+"n": "Invasão da Polônia, início da 2ª Guerra",
+"y": 1939,
+"lat": 54.408,
+"lon": 18.671
+},
+{
+"n": "Ataque a Pearl Harbor",
+"y": 1941,
+"lat": 21.365,
+"lon": -157.95
+},
+{
+"n": "Desembarque na Normandia",
+"y": 1944,
+"lat": 49.34,
+"lon": -0.6
 },
 {
 "n": "Bombas atômicas de Hiroshima e Nagasaki",
@@ -312,15 +678,81 @@
 "lon": 74.57
 },
 {
+"n": "Independência de Israel",
+"y": 1948,
+"lat": 32.07,
+"lon": 34.77
+},
+{
+"n": "Lançamento do Sputnik 1",
+"y": 1957,
+"lat": 45.92,
+"lon": 63.34
+},
+{
+"n": "Queda de Saigon",
+"y": 1975,
+"lat": 10.778,
+"lon": 106.696
+},
+{
+"n": "Acidente de Chernobyl",
+"y": 1986,
+"lat": 51.39,
+"lon": 30.099
+},
+{
 "n": "Queda do Muro de Berlim",
 "y": 1989,
 "lat": 52.516,
 "lon": 13.377
 },
 {
+"n": "Protestos da Praça da Paz Celestial",
+"y": 1989,
+"lat": 39.903,
+"lon": 116.392
+},
+{
+"n": "Dissolução da União Soviética",
+"y": 1991,
+"lat": 55.75,
+"lon": 37.62
+},
+{
+"n": "Genocídio em Ruanda",
+"y": 1994,
+"lat": -1.95,
+"lon": 30.06
+},
+{
 "n": "Ataques de 11 de setembro",
 "y": 2001,
 "lat": 40.71,
 "lon": -74.01
+},
+{
+"n": "Tsunami do Oceano Índico",
+"y": 2004,
+"lat": 3.316,
+"lon": 95.854
+},
+{
+"n": "Acidente nuclear de Fukushima",
+"y": 2011,
+"lat": 37.421,
+"lon": 141.033
+},
+{
+"n": "Início da pandemia de COVID-19 em Wuhan",
+"y": 2019,
+"lat": 30.62,
+"lon": 114.258
+},
+{
+"n": "Invasão russa da Ucrânia",
+"y": 2022,
+"lat": 50.45,
+"lon": 30.52
 }
 ]
