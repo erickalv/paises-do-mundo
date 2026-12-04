@@ -184,7 +184,7 @@ AQ|^Iraque \(Aq Qoyunlu\)$|1468|1477
 SRB|^Despotado da Sérvia$|800|1458
 BOS|^Reino da Bósnia$|800|1462
 MAM|^Sultanato Mameluco$|800|1495
-DEL|^Sultanato de Délhi \(dinastia Lodi\)$|1451|1488
+DEL|^Sultanato de Délhi \(dinastia Lodi\)$|1451|1525
 BAH|^Sultanato Bahmani$|800|1481
 AYU|^Reino de Ayutthaya \(Sião\)$|800|1766
 DV|^Đại Việt \(dinastia Lê\)$|800|1496
@@ -334,3 +334,7 @@ DAR|^Sultanato de Darfur$|1600|1874
 BUG|^Reino de Buganda$|1530|1874
 LEON|^Reino de Leão e Condado de Castela$|910|1034
 LEON|^Reino de Leão e Castela \(Fernando I\)$|1037|1064
+ALMO|^Califado Almóada$|1147|1247
+ZUN|^Canato Zungar$|1680|1754
+KHO|^Canato Khoshut \(Tibete\)$|1642|1716
+HAM|^Magrebe central \(Reino Hamádida\)$|1014|1151

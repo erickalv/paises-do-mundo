@@ -1,0 +1,85 @@
+# Onda 11 (4/dez/2026), en.wikipedia (listas de governantes); ano de troca = quem reinava em 31/dez; disputas e datas incertas ficam vazias (NONE).
+# Pagan: List of Burmese monarchs
+PAG|1077-04-11|1084-04-21|Sawlu|Rei
+PAG|1084-04-21|1112|Kyansittha|Rei
+PAG|1112-01-01|1113|NONE|-
+PAG|1113-01-01|1167|Alaungsithu (Sithu I)|Rei
+PAG|1167-01-01|1171-02|Narathu|Rei
+PAG|1171-02|1174-05|Naratheinkha|Rei
+PAG|1174-05|1211-08-18|Narapatisithu (Sithu II)|Rei
+PAG|1235-07-19|1251-05|Kyaswa|Rei
+PAG|1251-05|1256-05-06|Uzana|Rei
+# Tlemcen: Zayyanid dynasty
+TLM|1283-03|1304-06-06|Abu Saíde Otomão I|Sultão
+TLM|1304-06-06|1308-04-14|Abu Ziane I|Sultão
+TLM|1308-04-14|1318-07-22|Abu Hamu Muça I|Sultão
+TLM|1389-01-01|1393-05-29|Abu Taxufine II|Sultão
+TLM|1393-05-29|1393-11|NONE|-
+TLM|1393-11|1397|Abu Ziane II|Sultão
+TLM|1397-01-01|1398|NONE|-
+TLM|1398-01-01|1400|Abu Maomé I|Sultão
+TLM|1400-01-01|1401|NONE|-
+TLM|1401-01-01|1411|Abu Abdalá I|Sultão
+TLM|1411-01-01|1412-11|Saíde I|Sultão
+TLM|1412-11|1424-05|Abu Malique I|Sultão
+TLM|1424-05|1427|Abu Abdalá II|Sultão
+TLM|1427-01-01|1430|NONE|-
+TLM|1430-01-01|1462-01|Abu Abás Amade I|Sultão
+TLM|1462-02|1468|Abu Abdalá III|Sultão
+TLM|1504-01-01|1517|Abu Abdalá V|Sultão
+# Califado Almóada: List of rulers of Morocco + Muhammad al-Nasir
+ALMO|1147-01-01|1163|Abdal Mumine|Califa
+ALMO|1163-01-01|1184|Abu Iacube Iúçufe|Califa
+ALMO|1184-01-01|1199|Iacube Almançor|Califa
+ALMO|1199-01-25|1213|Maomé Anácer|Califa
+ALMO|1213-01-01|1214|NONE|-
+ALMO|1214-01-01|1224|Iúçufe II|Califa
+ALMO|1224-09|1227-10-04|Abdalá Aladil|Califa
+ALMO|1227-01-01|1236|NONE|-
+ALMO|1236-01-01|1242|Abdal Uahide II (Arraxide)|Califa
+ALMO|1242-01-01|1243|NONE|-
+ALMO|1243-01-01|1248|Açaíde|Califa
+# Canato Zungar: Dzungar Khanate
+ZUN|1671-01-01|1697|Galdan Boshugtu|Cã
+ZUN|1697-01-01|1727|Tsewang Rabtan|Cã
+ZUN|1727-01-01|1745|Galdan Tseren|Cã
+ZUN|1745-01-01|1746|NONE|-
+ZUN|1746-01-01|1750|Tsewang Dorji Namjal|Cã
+ZUN|1750-01-01|1751|NONE|-
+ZUN|1751-01-01|1753|Lama Dorji|Cã
+ZUN|1753-01-01|1755|Dawachi|Cã
+# Canato Khoshut: Khoshut Khanate (Dayan Khan até 1668; Tenzin Dalai Khan com início divergente)
+KHO|1642-01-01|1655|Güshi Khan|Cã
+KHO|1655-01-01|1668|Dayan Khan|Cã
+KHO|1668-01-01|1671|NONE|-
+KHO|1671-01-01|1696|Tenzin Dalai Khan|Cã
+KHO|1696-01-01|1697|NONE|-
+KHO|1697-01-01|1717|Lhazang Khan|Cã
+# Hamádidas: Hammadid dynasty
+HAM|1014-01-01|1015|NONE|-
+HAM|1015-01-01|1028|Hamade ibne Bologuine|Emir
+HAM|1028-01-01|1054|Caíde ibne Hamade|Emir
+HAM|1054-01-01|1055|Mucine|Emir
+HAM|1055-01-01|1062|Bologuine ibne Maomé|Emir
+HAM|1062-01-01|1088|Anácer ibne Alenas|Emir
+HAM|1088-01-01|1105|Almançor|Emir
+HAM|1105-01-01|1121|Abdalazize|Emir
+HAM|1121-01-01|1152|Iáia ibne Abdalazize|Emir
+# Délhi: List of sultans of Delhi
+DELM|1206-06-25|1210-11-14|Qutb ud-Din Aibak|Sultão
+DELM|1210-12|1211-06|Aram Shah|Sultão
+DELM|1211-06|1236-04-30|Iltutmish|Sultão
+DELM|1236-04-30|1236-11-19|Ruknuddin Firuz|Sultão
+DELM|1236-11|1240-04-20|Razia|Sultana
+DELM|1240-04-20|1242-05-15|Muizuddin Bahram|Sultão
+DELM|1242-05|1246-06-10|Alauddin Masud|Sultão
+DELM|1246-06-10|1266-02-18|Nasiruddin Mahmud|Sultão
+DELK|1316-04-14|1320-05-01|Qutbuddin Mubarak Shah|Sultão
+DEL|1351-03-23|1388-09-20|Firuz Shah Tughlaq|Sultão
+DEL|1388-09-20|1389-03-14|Tughluq Khan|Sultão
+DEL|1389-03-15|1390-08-31|Abu Bakr Shah|Sultão
+DEL|1390-08-31|1394-01-20|Nasiruddin Muhammad Shah|Sultão
+DEL|1394-03-08|1395|Nasiruddin Mahmud Shah|Sultão
+DEL|1395-01-01|1399|NONE|-
+DEL|1489-07-17|1517-11-21|Sikandar Lodi|Sultão de Délhi
+DEL|1517-11-21|1526-04-21|Ibrahim Lodi|Sultão de Délhi
