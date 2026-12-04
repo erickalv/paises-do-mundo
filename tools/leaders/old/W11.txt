@@ -217,3 +217,9 @@ SAMN|0976-01-01|992|Nuh II|Emir
 SAMN|0992-01-01|993|NONE|-
 SAMN|0993-01-01|997|Nuh II|Emir
 SAMN|0997-01-01|999|Mançor II|Emir
+# Vladimir: Grand Principality of Vladimir (Andrei morto em 1174; 1174–1175 vazios; Constantino entre os dois reinados de Iuri II)
+VLA|1157-01-01|1174|André Bogoliubski|Grão-príncipe
+VLA|1176-01-01|1212|Vsevolod III|Grão-príncipe
+VLA|1212-01-01|1216|Iuri II|Grão-príncipe
+VLA|1216-01-01|1218|Constantino|Grão-príncipe
+VLA|1218-01-01|1238|Iuri II|Grão-príncipe
