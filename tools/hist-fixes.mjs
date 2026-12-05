@@ -195,15 +195,27 @@ const NAT_FLAG = { "Território do Noroeste (licença da Cia. da Baía de Hudson
 const LOWKEYS = new Set(SA_LOWLAND.map(([k]) => k));
 // Roraima: o mapa de 1900 do historical-basemaps põe o norte de Roraima na Venezuela; Cliopatria e OHM (e a fronteira de
 // 1859) o dão ao Brasil. Depois do forte de São Joaquim (1775) esses povos seguem o resto de Roraima ("Maranhao").
-const REPARENT = (key, y) => (key.endsWith(" | Venezuela | BR-RR") && y >= 1775 ? "Maranhao" : null);
+// Oeste do Rio Grande do Sul (Sete Povos das Missões e Campanha): espanhol até a conquista portuguesa de 1801 (Cliopatria e
+// OHM; Guerra de 1801); a forma (hist-shapes/rs-espanhol-ate-1801.geojson) separa de cada povo a parte " | esp". O mapa de
+// 1900 põe povos do noroeste gaúcho na Argentina: depois de 1737 ficam com o resto do estado.
+const RS_ESP = new Set(["SA Charrúa | Rio Grande do Sul | BR-RS", "SA Mbya | Rio Grande do Sul | BR-RS", "SA Tekohá (Guarani) | Argentina | BR-RS",
+  "SA Kaingang | Rio Grande do Sul | BR-RS", "SA Tekohá (Guarani) | Rio Grande do Sul | BR-RS", "SA Povos indígenas | Argentina | BR-RS"]);
+const REPARENT = (key, y) => {
+  if (key.endsWith(" | Venezuela | BR-RR") && y >= 1775) return "Maranhao";
+  const esp = key.endsWith(" | esp"), base = esp ? key.slice(0, -6) : key;
+  if (esp && y >= 1737 && y <= 1800) return "Liga Federal";
+  if (base.endsWith(" | Argentina | BR-RS") && y >= 1737) return "Rio Grande do Sul";
+  return null;
+};
+const NATIVES = [...SA_NATIVES, ...SA_NATIVES.filter(([k]) => RS_ESP.has(k)).map(([k, p, r]) => [k + " | esp", p, r])];
 const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
-  for (const [key, parent, rng] of [...SA_NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS]) {
+  for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS]) {
     const hit = rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
     if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
     else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
-    else { const p = LOWKEYS.has(key) && y < 1400 ? `SA fora do Inca | ${parent}` : REPARENT(key, y) ?? parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND
+    else { const p = LOWKEYS.has(key.replace(/ \| esp$/, "")) && y < 1400 ? `SA fora do Inca | ${parent}` : REPARENT(key, y) ?? parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND
   }
   for (const [parent, keys] of byParent) SAN.push({ y, y1: y, m: [null, null, [parent, ...keys]] });
   for (const [name, keys] of byName) SAN.push({ y, y1: y, r: { [keys[0]]: name }, f: { [keys[0]]: NAT_FLAG[name]?.[0] ?? "blank" }, o: { [keys[0]]: NAT_FLAG[name]?.[1] ?? null }, ...(keys.length > 1 ? { m: [null, null, keys] } : {}) });
@@ -250,6 +262,24 @@ const ARCTIC = [
   ...join(1880, 1912, "Canada", "CA Arctic"),
 ];
 
+// Prússia Real (Pomerélia com Danzig, e Elbląg/Malbork): coroa polonesa da Segunda Paz de Thorn (1466) à Primeira Partilha
+// (1772); Danzig polonesa até a Segunda Partilha (1793). Distrito do Netze (Bydgoszcz): prussiano desde 1772. O mapa de 1900
+// deixava Danzig e Elbląg na Prússia desde sempre e o Netze na Polônia até 1793. Formas: Cliopatria ∩ OHM (hist-shapes).
+const PRUSSIA_R = [
+  ...join(840, 1465, "Royal Prussia", "PL Danzig", "PL Pomerelia"),
+  ...join(1466, 1771, "Royal Prussia", "PL Danzig", "PL Pomerelia", "PL Elblag"),
+  ...join(1772, 1792, "Posen", "PL Danzig"),
+  ...join(1772, 1912, "Germany", "PL Pomerelia"),
+  ...join(1793, 1806, "Germany", "PL Danzig"),
+  ...named(1807, 1813, "PL Danzig", "Cidade Livre de Danzig (sob proteção francesa)"), // Tilsit, 9/jul/1807; rendição em 2/jan/1814 (OHM)
+  ...join(1814, 1912, "Germany", "PL Danzig"),
+  ...join(840, 1465, "East Prussia", "PL Elblag"),
+  ...join(1772, 1912, "East Prussia", "PL Elblag"),
+  ...join(840, 1771, "Posen", "DE Netze"),
+  ...join(1772, 1792, "Royal Prussia", "DE Netze"),
+  ...join(1793, 1912, "Posen", "DE Netze"),
+];
+
 const DOURO = [
   ...join(840, 939, "ES Andalusia", "ES Douro Sul"),
   ...join(940, 1912, "Spain", "ES Douro Sul"),
@@ -257,4 +287,4 @@ const DOURO = [
   ...join(911, 1912, "Spain", "ES Soria"),
 ];
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC];
+export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R];

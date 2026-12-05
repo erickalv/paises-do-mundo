@@ -2579,6 +2579,24 @@
      82
     ]
    }
+  },
+  {
+   "key": "DE Neukamerun",
+   "cut": {
+    "file": "hist-shapes/neukamerun-1911-1916.geojson",
+    "from": [
+     "French Equatorial Africa"
+    ]
+   }
+  },
+  {
+   "key": "TR Kars 1914",
+   "cut": {
+    "file": "hist-shapes/kars-batumi-1878-1918.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
   }
  ],
  "1900": [
@@ -49744,6 +49762,96 @@
      60,
      -50,
      84
+    ]
+   }
+  },
+  {
+   "key": "SA Charrúa | Rio Grande do Sul | BR-RS | esp",
+   "cut": {
+    "file": "hist-shapes/rs-espanhol-ate-1801.geojson",
+    "from": [
+     "SA Charrúa | Rio Grande do Sul | BR-RS"
+    ]
+   }
+  },
+  {
+   "key": "SA Mbya | Rio Grande do Sul | BR-RS | esp",
+   "cut": {
+    "file": "hist-shapes/rs-espanhol-ate-1801.geojson",
+    "from": [
+     "SA Mbya | Rio Grande do Sul | BR-RS"
+    ]
+   }
+  },
+  {
+   "key": "SA Tekohá (Guarani) | Argentina | BR-RS | esp",
+   "cut": {
+    "file": "hist-shapes/rs-espanhol-ate-1801.geojson",
+    "from": [
+     "SA Tekohá (Guarani) | Argentina | BR-RS"
+    ]
+   }
+  },
+  {
+   "key": "SA Kaingang | Rio Grande do Sul | BR-RS | esp",
+   "cut": {
+    "file": "hist-shapes/rs-espanhol-ate-1801.geojson",
+    "from": [
+     "SA Kaingang | Rio Grande do Sul | BR-RS"
+    ]
+   }
+  },
+  {
+   "key": "SA Tekohá (Guarani) | Rio Grande do Sul | BR-RS | esp",
+   "cut": {
+    "file": "hist-shapes/rs-espanhol-ate-1801.geojson",
+    "from": [
+     "SA Tekohá (Guarani) | Rio Grande do Sul | BR-RS"
+    ]
+   }
+  },
+  {
+   "key": "SA Povos indígenas | Argentina | BR-RS | esp",
+   "cut": {
+    "file": "hist-shapes/rs-espanhol-ate-1801.geojson",
+    "from": [
+     "SA Povos indígenas | Argentina | BR-RS"
+    ]
+   }
+  },
+  {
+   "key": "PL Danzig",
+   "cut": {
+    "file": "hist-shapes/danzig-1772-1793.geojson",
+    "from": [
+     "Germany"
+    ]
+   }
+  },
+  {
+   "key": "PL Pomerelia",
+   "cut": {
+    "file": "hist-shapes/pl-1466-1772.geojson",
+    "from": [
+     "Germany"
+    ]
+   }
+  },
+  {
+   "key": "PL Elblag",
+   "cut": {
+    "file": "hist-shapes/pl-1466-1772.geojson",
+    "from": [
+     "East Prussia"
+    ]
+   }
+  },
+  {
+   "key": "DE Netze",
+   "cut": {
+    "file": "hist-shapes/netze-1772-1793.geojson",
+    "from": [
+     "Posen"
     ]
    }
   }

@@ -12,6 +12,7 @@ is checked against the historical-basemaps maps just before and after that year:
 Run after a build (it reads PASTA/history.json): python3 fix_enclaves.py PASTA [relatorio.tsv]. Then build again; run it
 again until nothing changes (a piece given away can leave another one stray).
 """
+import re
 import json, os, sys
 from collections import Counter, defaultdict
 import numpy as np
@@ -30,6 +31,8 @@ OUT = sys.argv[1]
 REPORT = sys.argv[2] if len(sys.argv) > 2 else None
 
 
+# keys placed by hand from checked sources (hist-fixes.mjs with shapes in hist-shapes/): never moved
+PROTECT = re.compile(r"^(PL |DE Neukamerun|DE Netze|FR Comtat|TR |CA Arctic|ES Douro|ES Soria)| \| esp$")
 def rast(pairs):
     return rasterize(pairs, out_shape=(H, W), transform=T, fill=0, dtype="int32")
 
@@ -239,6 +242,9 @@ for si, snap in enumerate(h["snaps"]):
                         if verdict[0] == "viz" and not all(is_part[u] for u in comp) and not blank:
                             report.append((y, sy, names[r], [keys[u] for u in parts], "?viz", "", "", names[verdict[3]]))
                             continue  # a whole unit of the 1900 map (not a stray piece of one) only moves on the old map's word
+                        if all(PROTECT.search(keys[u]) for u in parts):
+                            report.append((y, sy, names[r], [keys[u] for u in parts], "fixo", "", "", ""))
+                            continue  # placed by hand from checked sources (hist-fixes.mjs, hist-shapes/)
                         n_era = verdict[3]
                         # target: the neighbouring snapshot unit of that era unit with the longest shared border, not a piece if possible
                         cand = [(not is_part[v_], n_, v_) for v_, n_ in nb.items() if m[v_] == n_era]
@@ -260,6 +266,8 @@ path = os.path.join(HERE, "hist-enclaves.json")
 old = json.load(open(path)) if os.path.exists(path) else {}
 for sy, d in old.items():
     for k, spans in d.items():
+        if PROTECT.search(k):
+            continue
         cur = result.setdefault(sy, {}).setdefault(k, [])
         for a, b, q in spans:
             yrs = {y for s in cur for y in range(s[0], s[1] + 1)}

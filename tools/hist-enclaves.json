@@ -6563,6 +6563,11 @@
 "SA Charrúa | Liga Federal"
 ],
 [
+1737,
+1800,
+"SA Povos indígenas | Argentina | BR-RS | esp"
+],
+[
 1815,
 1819,
 "SA Mbya | Liga Federal"
@@ -7253,9 +7258,24 @@
 "SA Mbya | Liga Federal"
 ],
 [
+1401,
+1499,
+"SA Povos indígenas | Rio Grande do Sul | BR-RS"
+],
+[
 1500,
-1620,
+1532,
 "SA Mbya | Liga Federal"
+],
+[
+1533,
+1695,
+"SA Povos indígenas | Rio Grande do Sul | BR-RS"
+],
+[
+1700,
+1736,
+"SA Povos indígenas | Rio Grande do Sul | BR-RS"
 ]
 ],
 "SA Uru | Tarapaca": [
@@ -7634,27 +7654,6 @@
 1583,
 1600,
 "LV Livonia"
-]
-],
-"TR Cilicia": [
-[
-1071,
-1079,
-"Ottoman Empire"
-]
-],
-"TR Hatay": [
-[
-1071,
-1079,
-"Ottoman Empire"
-]
-],
-"TR Urfa": [
-[
-1071,
-1084,
-"TR Diyarbakir"
 ]
 ],
 "Tacna and Arica": [

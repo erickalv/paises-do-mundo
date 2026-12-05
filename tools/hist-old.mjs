@@ -100836,6 +100836,14 @@ export const EVENTS = {
     { y: 1914, r: { "Egypt": "Sultanato do Egito" }, f: { "Egypt": "h:eg_khed" }, o: { "Egypt": "protetorado britânico" } }, // dez/1914
     { y: 1914, r: { "Togoland": "Togolândia (ocupação francesa e britânica)" }, f: { "Togoland": "blank" }, o: { "Togoland": null } }, // ago/1914
     { y: 1916, r: { "Kamerun": "Camarões (ocupação francesa e britânica)" }, f: { "Kamerun": "blank" }, o: { "Kamerun": null } }, // fev/1916
+    // Neukamerun: cedido pela França em 4/nov/1911 (Tratado de Fez/Berlim), volta à África Equatorial Francesa com a ocupação
+    // (fev/1916). Forma: OHM (Kamerun 1911–1916 menos Kamerun 1884–1911), conferida com a Cliopatria.
+    { y: 1913, y1: 1915, m: [null, null, ["Kamerun", "DE Neukamerun"]] },
+    { y: 1916, m: [null, null, ["French Equatorial Africa", "DE Neukamerun"]] },
+    // Kars, Ardahan e Artvin (oblasts de Kars e Batumi): russos de Berlim (1878) a Brest-Litovsk (1918); o mapa de 1914 do
+    // historical-basemaps os deixa otomanos. Forma: OHM ∩ Cliopatria. 1918–1919 ficam como estavam (fontes divergem).
+    { y: 1913, y1: 1917, m: [null, null, ["Georgia", "TR Kars 1914"]] },
+    { y: 1918, m: [null, null, ["Ottoman Empire", "TR Kars 1914"]] },
     { y: 1915, r: { "German South-West Africa": "Sudoeste Africano (ocupação sul-africana)" }, f: { "German South-West Africa": "h:za_red" }, o: { "German South-West Africa": null } }, // jul/1915
     { y: 1913, y1: 1915, m: ["África Oriental Alemã", "h:de_emp", ["German E. Africa (Tanganyika)", "Rwanda", "Burundi"]] },
     { y: 1916, y1: 1916, r: { "German E. Africa (Tanganyika)": "África Oriental Alemã (parcialmente ocupada)" }, f: { "German E. Africa (Tanganyika)": "blank" }, o: { "German E. Africa (Tanganyika)": null } },
