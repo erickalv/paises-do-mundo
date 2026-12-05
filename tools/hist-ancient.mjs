@@ -1,6 +1,6 @@
 // Mapas antigos do historical-basemaps (123.000 a.C. a 800 d.C.), mostrados como estão na fonte, um por parada da régua.
 // Ano negativo = a.C. (−500 = 500 a.C.; não há ano 0). Cada mapa vale do seu ano até o ano anterior ao mapa seguinte;
-// o de 800 vai até 839 (a partir de 840 vale o mapa revisado ano a ano, hist-old.mjs).
+// o último vai até OPEN_FROM − 1 (dali em diante vale o mapa revisado ano a ano, hist-old.mjs e hist-early.mjs).
 // Nomes: tradução dos nomes da fonte (NAME). Sem nome na fonte = território sem nome (o app mostra "Região sem nome").
 // Correções conferidas (nomes fora de época, erros de digitação da fonte) ficam em FIX_OLD, com a fonte em comentário.
 

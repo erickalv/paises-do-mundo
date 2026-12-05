@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Religion of each territory of the History tab, year by year (840 on, the first year of the History ruler), into android/app/src/main/assets/religion.json.
+"""Religion of each territory of the History tab, year by year (from the first year of the History ruler, OPEN_FROM), into android/app/src/main/assets/religion.json.
 
 Rule (shown in the app): the religion of the STATE: its official religion, or that of the ruler/dynasty where there was
 no formal one, or that of most of the people where the state is secular. In colonies and provinces ruled from outside,
@@ -15,8 +15,9 @@ Usage: python3 gen-religion.py [--report]
 import json, re, sys, os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ASSETS = os.path.join(HERE, '..', '..', 'android', 'app', 'src', 'main', 'assets')
-FROM = 840
+ASSETS = os.environ.get('HIST_ASSETS') or os.path.join(HERE, '..', '..', 'android', 'app', 'src', 'main', 'assets')
+# first year of the History ruler (OPEN_FROM in hist-modern.mjs; HIST_OPEN overrides it, as in the build)
+FROM = int(os.environ.get('HIST_OPEN') or re.search(r'OPEN_FROM = .*?(\d+);', open(os.path.join(HERE, '..', 'hist-modern.mjs'), encoding='utf-8').read()).group(1))
 
 LABELS = {
     'CAT': 'Cristianismo católico',
