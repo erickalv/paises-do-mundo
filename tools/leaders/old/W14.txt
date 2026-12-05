@@ -1,0 +1,62 @@
+# Onda 14 (5/dez/2026): anos 500–599 (e visigodos até 711), en.wikipedia (List of Byzantine emperors, List of popes, Visigothic
+# Kingdom, Ostrogothic Kingdom, Vandal Kingdom, Kingdom of the Burgundians, Clovis I, Chlothar I, List of kings of the Lombards,
+# Sasanian Empire, List of emperors of Japan). Ano de troca = quem reinava em 31/dez.
+BYZ|491|518|Anastácio I|Imperador
+BYZ|518|527|Justino I|Imperador
+BYZ|527|565|Justiniano I|Imperador
+BYZ|565|578|Justino II|Imperador
+BYZ|578|582|Tibério II Constantino|Imperador
+PAPA|579|590|Pelágio II|Papa
+SAS|498|531|Cavades I|Xá
+SAS|531|579|Cosroes I|Xá
+SAS|579|590|Hormisdas IV|Xá
+SAS|590|591|Vararanes VI|Xá
+VIS|484|507|Alarico II|Rei
+VIS|507|511|Gesaleico|Rei
+VIS|511|526|Teodorico, o Grande|Rei
+VIS|526|531|Amalarico|Rei
+VIS|531|548|Têudis|Rei
+VIS|548|549|Teudiselo|Rei
+VIS|549|554|Ágila I|Rei
+VIS|554|568|Atanagildo|Rei
+VIS|568|572|Liúva I|Rei
+VIS|572|586|Leovigildo|Rei
+VIS|586|601|Recaredo I|Rei
+VIS|601|603|Liúva II|Rei
+VIS|603|610|Viterico|Rei
+VIS|610|612|Gundemaro|Rei
+VIS|612|621|Sisebuto|Rei
+VIS|621|631|Suíntila|Rei
+VIS|631|636|Sisenando|Rei
+VIS|636|639|Chintila|Rei
+VIS|639|642|Tulga|Rei
+VIS|642|653|Chindasvinto|Rei
+VIS|653|672|Recesvinto|Rei
+VIS|672|680|Vamba|Rei
+VIS|680|687|Ervígio|Rei
+VIS|687|702|Égica|Rei
+VIS|702|710|Vitiza|Rei
+VIS|710|711|Rodrigo|Rei
+OSTRO|493|526|Teodorico, o Grande|Rei
+OSTRO|526|534|Atalarico|Rei
+OSTRO|534|536|Teodato|Rei
+VAN|496|523|Trasamundo|Rei
+VAN|523|530|Hilderico|Rei
+VAN|530|534|Gelimer|Rei
+BURG|473|516|Gundebaldo|Rei
+BURG|516|524|Sigismundo|Rei
+BURG|524|534|Godomar|Rei
+FRK|481|511|Clóvis I|Rei
+FRK|558|561|Clotário I|Rei
+LOMB|568|572|Alboíno|Rei
+LOMB|572|574|Clefo|Rei
+LOMB|584|590|Autário|Rei
+LOMB|590|616|Agilulfo|Rei
+JPS|498|506|Buretsu|Imperador
+JPS|507|531|Keitai|Imperador
+JPS|531|535|Ankan|Imperador
+JPS|535|539|Senka|Imperador
+JPS|539|571|Kinmei|Imperador
+JPS|572|585|Bidatsu|Imperador
+JPS|585|587|Yōmei|Imperador
+JPS|587|592|Sushun|Imperador

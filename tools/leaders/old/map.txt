@@ -87,7 +87,7 @@ MD|Principado da Moldávia( \(.*\))?|800|1858
 WA|Principado da Valáquia( \(.*\))?|800|1858
 RO|Principados Unidos.*|1859|1865
 RO|Romênia|1856|1874
-JPS|Japão \(.*\)|600|1867
+JPS|Japão \(.*\)|500|1867
 TH|Sião|1782|1874
 CL|Chile( \((Pátria Velha|governo patriota)\))?|1810|1874
 PE|Peru( \(.*\))?|1821|1874
@@ -190,7 +190,7 @@ AYU|^Reino de Ayutthaya \(Sião\)$|800|1766
 DV|^Đại Việt \(dinastia Lê\)$|800|1496
 MA|^Sultanato Merínida \(Marrocos\)$|800|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1414|1450
-BYZ|^Império Bizantino$|600|1453
+BYZ|^Império Bizantino$|500|1453
 TRE|^Império de Trebizonda$|800|1461
 KAR|^Beilhique de Karaman.*|800|1487
 CAN|^Beilhique de Candar.*|800|1461
@@ -349,12 +349,17 @@ MMH|^Reino de Hanthawaddy Restaurado$|1740|1756
 KHW|^Império Corásmio$|1172|1219
 GHU|^Sultanato Gúrida$|1149|1215
 VLA|^Grão-Principado de Vladimir$|1157|1237
-PAPA|^Ducado de Roma \(papado.*|600|755
+PAPA|^Ducado de Roma \(papado.*|500|755
 OMY|^Califado Omíada \(.*|661|749
 FRK|^Reino dos Francos.*|700|799
 FRK|^Império Carolíngio \((Carlos Magno|Luís, o Piedoso)\)$|800|839
-LOMB|^Reino dos Lombardos$|600|773
+LOMB|^Reino dos Lombardos$|500|773
 TANG|^Dinastia (Tang|Zhou \(Wu Zetian\))( \(guerras de unificação\))?$|618|858
 RASH|^Califado Ortodoxo.*|632|660
-SUI|^Dinastia Sui.*|600|618
-SAS|^Império Sassânida$|600|651
+SUI|^Dinastia Sui.*|500|618
+SAS|^Império Sassânida$|500|651
+VIS|^Reino Visigodo.*|500|711
+OSTRO|^Reino Ostrogodo.*|500|535
+VAN|^Reino dos Vândalos.*|500|533
+BURG|^Reino dos Burgúndios$|500|533
+FRK|^Reino dos Francos \((Clóvis I|Clotário I)\)$|500|560

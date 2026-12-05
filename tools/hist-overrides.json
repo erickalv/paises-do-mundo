@@ -44919,6 +44919,36 @@
    }
   },
   {
+   "key": "FR Burgundy",
+   "take": {
+    "from": "France",
+    "iso": [
+     "FR-21",
+     "FR-71",
+     "FR-69",
+     "FR-01",
+     "FR-38",
+     "FR-26",
+     "FR-42",
+     "FR-52",
+     "FR-05",
+     "FR-84"
+    ]
+   }
+  },
+  {
+   "key": "ES Galicia",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-C",
+     "ES-LU",
+     "ES-OR",
+     "ES-PO"
+    ]
+   }
+  },
+  {
    "key": "CA Arctic",
    "take": {
     "from": "_none",

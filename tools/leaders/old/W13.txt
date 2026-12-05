@@ -49,5 +49,5 @@ TANG|618|626|Gaozu|Imperador
 TANG|626|649|Taizong|Imperador
 TANG|649|683|Gaozong|Imperador
 TANG|684|690|Ruizong (regência de Wu Zetian)|Imperador
-SAS|590|628|Cosroes II|Xá
+SAS|591|628|Cosroes II|Xá
 SAS|632|651|Isdigerdes III|Xá
