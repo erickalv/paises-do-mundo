@@ -145,7 +145,9 @@ class LeaderCard(val people: List<LeaderPerson>, val place: String, val lon: Dou
 /** small square portrait from Wikimedia Commons (Special:FilePath scales it on the server); null when it cannot be read */
 fun commonsThumb(file: String, px: Int): Bitmap? {
     val enc = java.net.URLEncoder.encode(file.replace(' ', '_'), "UTF-8").replace("+", "%20")
-    var url = "https://commons.wikimedia.org/wiki/Special:FilePath/$enc?width=${px.coerceIn(48, 240)}"
+    // Wikimedia only serves thumbnails at its standard widths ("thumbnail steps"); any other width gets HTTP 429
+    val w = if (px <= 120) 120 else 250
+    var url = "https://commons.wikimedia.org/wiki/Special:FilePath/$enc?width=$w"
     repeat(4) {
         val c = java.net.URL(url).openConnection() as java.net.HttpURLConnection
         try {
@@ -153,7 +155,7 @@ fun commonsThumb(file: String, px: Int): Bitmap? {
             c.connectTimeout = 8000; c.readTimeout = 10000
             c.setRequestProperty("User-Agent", "PaisesDoMundo/1.0 (Android; github.com/erickalv/paises-do-mundo)")
             val code = c.responseCode
-            if (code in 300..399) { url = c.getHeaderField("Location")?.takeIf { it.startsWith("https://") } ?: return null; return@repeat }
+            if (code in 300..399) { url = c.getHeaderField("Location")?.let { java.net.URL(java.net.URL(url), it).toString() }?.takeIf { it.startsWith("https://") } ?: return null; return@repeat }
             if (code != 200) return null
             val b = c.inputStream.use { it.readBytes() }
             return BitmapFactory.decodeByteArray(b, 0, b.size)
@@ -808,19 +810,24 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val ldRect = RectF()
     private val photoPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
     private val photoSrc = android.graphics.Rect()
-    // portraits: read on two background threads and kept for the session (null = could not be read)
+    // portraits: read on two background threads and kept for the session (null = could not be read; tried again after 2 minutes)
     private val photos = HashMap<String, Bitmap?>()
+    private val photoFailedAt = HashMap<String, Long>()
     private val photoLoading = HashSet<String>()
     private val photoExec by lazy { java.util.concurrent.Executors.newFixedThreadPool(2) }
     private fun photo(file: String): Bitmap? {
         synchronized(photos) {
-            if (photos.containsKey(file)) return photos[file]
+            if (photos.containsKey(file)) {
+                val b = photos[file]
+                if (b != null || android.os.SystemClock.elapsedRealtime() - (photoFailedAt[file] ?: 0L) < 120_000L) return b
+                photos.remove(file)
+            }
             if (photoLoading.size > 24 || !photoLoading.add(file)) return null
         }
         val px = (34 * d).toInt()
         photoExec.execute {
             val b = try { commonsThumb(file, px) } catch (_: Exception) { null }
-            synchronized(photos) { photos[file] = b; photoLoading.remove(file) }
+            synchronized(photos) { photos[file] = b; photoLoading.remove(file); if (b == null) photoFailedAt[file] = android.os.SystemClock.elapsedRealtime() }
             if (b != null) post { invalidate() }
         }
         return null
