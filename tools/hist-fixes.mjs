@@ -193,6 +193,9 @@ const PUNJAB = [
 // pedaços gerados que não são povos: bandeira e dono (Território do Noroeste: licença britânica à Cia. da Baía de Hudson, 1821–1870)
 const NAT_FLAG = { "Território do Noroeste (licença da Cia. da Baía de Hudson)": ["x:gb", "Reino Unido"] };
 const LOWKEYS = new Set(SA_LOWLAND.map(([k]) => k));
+// Roraima: o mapa de 1900 do historical-basemaps põe o norte de Roraima na Venezuela; Cliopatria e OHM (e a fronteira de
+// 1859) o dão ao Brasil. Depois do forte de São Joaquim (1775) esses povos seguem o resto de Roraima ("Maranhao").
+const REPARENT = (key, y) => (key.endsWith(" | Venezuela | BR-RR") && y >= 1775 ? "Maranhao" : null);
 const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
@@ -200,7 +203,7 @@ for (let y = 840; y <= 1912; y++) {
     const hit = rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
     if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
     else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
-    else { const p = LOWKEYS.has(key) && y < 1400 ? `SA fora do Inca | ${parent}` : parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND
+    else { const p = LOWKEYS.has(key) && y < 1400 ? `SA fora do Inca | ${parent}` : REPARENT(key, y) ?? parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND
   }
   for (const [parent, keys] of byParent) SAN.push({ y, y1: y, m: [null, null, [parent, ...keys]] });
   for (const [name, keys] of byName) SAN.push({ y, y1: y, r: { [keys[0]]: name }, f: { [keys[0]]: NAT_FLAG[name]?.[0] ?? "blank" }, o: { [keys[0]]: NAT_FLAG[name]?.[1] ?? null }, ...(keys.length > 1 ? { m: [null, null, keys] } : {}) });
@@ -240,6 +243,13 @@ const LOWLAND = [
 // Simancas (939) e o repovoamento de Salamanca, Ledesma e Sepúlveda (940); Sória até 910. Historical-basemaps, Cliopatria e
 // OHM concordam no mapa de 900 (Wikipedia: Battle of Simancas, Repopulation of the Iberian Peninsula). Antes o mapa as
 // punha nas Astúrias desde 840.
+// Arquipélago Ártico do Canadá (sem polígono nos mapas do historical-basemaps): britânico sem administração até a
+// transferência ao Canadá em 1/set/1880 (en.wikipedia Arctic Archipelago; OHM). Antes, sem dono no mapa.
+const ARCTIC = [
+  ...join(840, 1879, "_none", "CA Arctic"),
+  ...join(1880, 1912, "Canada", "CA Arctic"),
+];
+
 const DOURO = [
   ...join(840, 939, "ES Andalusia", "ES Douro Sul"),
   ...join(940, 1912, "Spain", "ES Douro Sul"),
@@ -247,4 +257,4 @@ const DOURO = [
   ...join(911, 1912, "Spain", "ES Soria"),
 ];
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND];
+export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC];

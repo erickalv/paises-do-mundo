@@ -425,6 +425,36 @@
     "CM-NW",
     "CM-SW"
    ]
+  },
+  {
+   "key": "Canada",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "CAN"
+    ],
+    "bbox": [
+     -141,
+     60,
+     -50,
+     84
+    ]
+   }
+  },
+  {
+   "key": "White Russia",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "RUS"
+    ],
+    "bbox": [
+     40,
+     77,
+     110,
+     82
+    ]
+   }
   }
  ],
  "1938": [
@@ -1101,6 +1131,36 @@
     "CM-NW",
     "CM-SW"
    ]
+  },
+  {
+   "key": "Canada",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "CAN"
+    ],
+    "bbox": [
+     -141,
+     60,
+     -50,
+     84
+    ]
+   }
+  },
+  {
+   "key": "USSR",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "RUS"
+    ],
+    "bbox": [
+     40,
+     77,
+     110,
+     82
+    ]
+   }
   }
  ],
  "labels": {
@@ -1669,6 +1729,55 @@
     "CM-NW",
     "CM-SW"
    ]
+  },
+  {
+   "key": "TR Imbros 1920",
+   "take": {
+    "from": "_null_158",
+    "iso": [
+     "TR-17"
+    ],
+    "bbox": [
+     25.5,
+     39.6,
+     26.2,
+     40.4
+    ]
+   }
+  },
+  {
+   "key": "TR Izmit 1920",
+   "take": {
+    "from": "_null_158",
+    "iso": [
+     "TR-41",
+     "TR-77"
+    ]
+   }
+  },
+  {
+   "key": "TR Bosforo 1920",
+   "take": {
+    "from": "_null_158",
+    "iso": [
+     "TR-34"
+    ]
+   }
+  },
+  {
+   "key": "Canada",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "CAN"
+    ],
+    "bbox": [
+     -141,
+     60,
+     -50,
+     84
+    ]
+   }
   }
  ],
  "1914": [
@@ -2440,6 +2549,36 @@
    "adm0": [
     "IMN"
    ]
+  },
+  {
+   "key": "Canada",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "CAN"
+    ],
+    "bbox": [
+     -141,
+     60,
+     -50,
+     84
+    ]
+   }
+  },
+  {
+   "key": "Russian Empire",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "RUS"
+    ],
+    "bbox": [
+     85,
+     77,
+     110,
+     82
+    ]
+   }
   }
  ],
  "1900": [
@@ -49572,6 +49711,41 @@
      "Bolivia"
     ]
    }
+  },
+  {
+   "key": "ES Douro Sul",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-AV",
+     "ES-SG",
+     "ES-SA"
+    ]
+   }
+  },
+  {
+   "key": "ES Soria",
+   "take": {
+    "from": "Spain",
+    "iso": [
+     "ES-SO"
+    ]
+   }
+  },
+  {
+   "key": "CA Arctic",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "CAN"
+    ],
+    "bbox": [
+     -141,
+     60,
+     -50,
+     84
+    ]
+   }
   }
  ],
  "1945": [
@@ -49832,6 +50006,36 @@
    "iso": [
     "CA-NL"
    ]
+  },
+  {
+   "key": "Canada",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "CAN"
+    ],
+    "bbox": [
+     -141,
+     60,
+     -50,
+     84
+    ]
+   }
+  },
+  {
+   "key": "USSR",
+   "take": {
+    "from": "_none",
+    "adm0": [
+     "RUS"
+    ],
+    "bbox": [
+     40,
+     77,
+     110,
+     82
+    ]
+   }
   }
  ]
 }

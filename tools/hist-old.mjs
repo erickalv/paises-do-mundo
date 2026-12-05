@@ -194,7 +194,7 @@ export const EVENTS = {
     { y: 800, y1: 1757, m: [null, null, ["Xinjiang", "Tuva"]] }, // canatos Khotgoid e Zungar (1634–1758)
     { y: 1911, y1: 1911, m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Tibet", "Tuva"]] },
     { y: 1911, r: { "Mongolia": "Mongólia (Canato de Bogd)" }, f: { "Mongolia": "h:mn_bogd" }, o: { "Mongolia": null } }, // dez/1911
-    { y: 1912, r: { "Manchu Empire": "República da China", "Tibet": "Tibete", "Tuva": null }, f: { "Manchu Empire": "h:cn_5", "Tibet": "blank" }, o: { "Manchu Empire": null, "Tibet": null } },
+    { y: 1912, r: { "Manchu Empire": "República da China", "Tibet": "Tibete", "Tuva": "República de Uriankhai" }, f: { "Manchu Empire": "h:cn_5", "Tibet": "blank", "Tuva": "blank" }, o: { "Manchu Empire": null, "Tibet": null, "Tuva": null } }, // Uriankhai: república de 1/dez/1911 a abr/1914 (en.wikipedia Uryankhay Republic; Cliopatria e OHM)
     { y: 800, m: ["Império Russo", "x:ru", ["Russian Empire", "central Asian khanates"]] },
     // Oriente Médio
     { y: 1821, y1: 1831, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Hasa", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir"]] },
@@ -100871,10 +100871,11 @@ export const EVENTS = {
       "Wallis and Futuna Islands": "x:fr", "Rapa Nui": "x:cl", "Dominica": "x:gb", "Saint Lucia": "x:gb", "Antigua and Barbuda": "x:gb",
       "Saint Vincent and the Grenadines": "x:gb", "Grenada": "x:gb", "Saint Kitts and Nevis": "x:gb", "Montserrat": "x:gb", "Anguilla": "x:gb", "Saint Martin": "x:fr", "Saint Barthelemy": "x:fr" } },
     // 1913 (mapa de 1914, antes da guerra)
-    { y: 1913, y1: 1913, r: { "Tuva": null, "Albania": "Albânia", "Kuwait": "Kuwait", "Cyprus": "Chipre (administração britânica)", "Egypt": "Quedivato do Egito",
+    { y: 1913, y1: 1913, r: { "Tuva": "República de Uriankhai", "Albania": "Albânia", "Kuwait": "Kuwait", "Cyprus": "Chipre (administração britânica)", "Egypt": "Quedivato do Egito",
       "Micronesia": "Micronésia Alemã", "Samoa": "Samoa Alemã", "Papua New Guinea": "Nova Guiné Alemã", "Abyssinia": "Abissínia" },
       f: { "Albania": "blank", "Kuwait": "blank", "Egypt": "h:eg_khed", "Micronesia": "h:de_emp", "Samoa": "h:de_emp", "Papua New Guinea": "h:de_emp", "Abyssinia": "h:eth97" },
       o: { "Albania": null, "Kuwait": null, "Cyprus": null, "Egypt": "ocupação britânica", "Micronesia": "Império Alemão", "Samoa": "Império Alemão", "Papua New Guinea": "Império Alemão" } },
+    { y: 1913, y1: 1913, f: { "Tuva": "blank" }, o: { "Tuva": null } }, // República de Uriankhai (até abr/1914)
     { y: 1913, y1: 1913, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Syria", "Lebanon", "Palestine", "Jordan", "Hejaz", "North Yemen", "Mesopotamia"]] },
     { y: 1913, y1: 1913, r: { "Papua": "Território de Papua (Austrália)" }, f: { "Papua": "x:au" }, o: { "Papua": "Austrália" } },
     { y: 1913, y1: 1913, m: ["França", "x:fr", ["France", "Occupied France"]] },
@@ -100943,9 +100944,18 @@ export const EVENTS = {
     // Turquia
     { y: 1920, y1: 1922, r: { "Ottoman Sultanate": "Turquia (governo de Ancara)", "_null_152": "Constantinopla (ocupação aliada)" }, f: { "_null_152": "blank" } },
     { y: 1920, y1: 1921, r: { "Smyrna zone": "Esmirna e Trácia Oriental (ocupação grega)" }, f: { "Smyrna zone": "h:gr_cross" }, o: { "Smyrna zone": null } },
-    { y: 1920, y1: 1921, m: ["Turquia (governo de Ancara)", "x:tr", ["Ottoman Sultanate", "Italian Anatolia"]] },
-    { y: 1922, y1: 1922, m: ["Turquia (governo de Ancara)", "x:tr", ["Ottoman Sultanate", "Italian Anatolia", "Smyrna zone"]] }, // Esmirna retomada em set/1922
-    { y: 1923, m: ["Turquia", "x:tr", ["Ottoman Sultanate", "Italian Anatolia", "Smyrna zone", "_null_152"]] }, // república em 29/out/1923
+    // Bursa, Balıkesir, Çanakkale, Yalova e İzmit (sem nome no mapa de 1920 do historical-basemaps, "_null_158"): ocupação
+    // grega desde jul/1920 (en.wikipedia Greco-Turkish War, İzmit massacres; Cliopatria); gregos saem de İzmit e Yalova em
+    // jun/1921 e do resto em set/1922. Lado asiático de Istambul com Constantinopla (ocupação aliada até out/1923).
+    // Imbros e Tênedos: gregas de 1912 a Lausanne (1923).
+    { y: 1920, y1: 1920, m: ["Esmirna e Trácia Oriental (ocupação grega)", "h:gr_cross", ["Smyrna zone", "_null_158", "TR Izmit 1920", "TR Imbros 1920"]] },
+    { y: 1921, y1: 1921, m: ["Esmirna e Trácia Oriental (ocupação grega)", "h:gr_cross", ["Smyrna zone", "_null_158", "TR Imbros 1920"]] },
+    { y: 1920, y1: 1922, m: ["Constantinopla (ocupação aliada)", "blank", ["_null_152", "TR Bosforo 1920"]] },
+    { y: 1922, y1: 1922, m: ["Grécia", "h:gr_cross", ["Greece", "TR Imbros 1920"]] },
+    { y: 1920, y1: 1920, m: ["Turquia (governo de Ancara)", "x:tr", ["Ottoman Sultanate", "Italian Anatolia"]] },
+    { y: 1921, y1: 1921, m: ["Turquia (governo de Ancara)", "x:tr", ["Ottoman Sultanate", "Italian Anatolia", "TR Izmit 1920"]] },
+    { y: 1922, y1: 1922, m: ["Turquia (governo de Ancara)", "x:tr", ["Ottoman Sultanate", "Italian Anatolia", "Smyrna zone", "_null_158", "TR Izmit 1920"]] }, // Esmirna retomada em set/1922
+    { y: 1923, m: ["Turquia", "x:tr", ["Ottoman Sultanate", "Italian Anatolia", "Smyrna zone", "_null_152", "_null_158", "TR Izmit 1920", "TR Imbros 1920", "TR Bosforo 1920"]] }, // república em 29/out/1923
     // África
     { y: 1920, y1: 1921, r: { "Egypt": "Sultanato do Egito" }, f: { "Egypt": "h:eg_khed" }, o: { "Egypt": "protetorado britânico" } },
     { y: 1922, r: { "Egypt": "Reino do Egito" }, f: { "Egypt": "h:eg_k" }, o: { "Egypt": null } }, // 28/fev/1922
