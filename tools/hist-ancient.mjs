@@ -228,7 +228,25 @@ const MORE = {
   800: [...gone("Beothuk")], // W Beothuk: cultura formada c. 1500 d.C.
 };
 for (const [y, l] of Object.entries(MORE)) FIX_OLD[y].push(...l);
+// fronteiras corrigidas pela Cliopatria onde o historical-basemaps erra (formas: gen-ancient-borders.py; ver tools/README)
+// W: Partia toma a Mesopotâmia em 141 a.C. e os selêucidas ficam só na Síria; Osroena reino cliente (132 a.C.–214 d.C.); fronteira romana no
+// Eufrates até Trajano/Severo; Paz de Nísibis (299); Wei do Norte com Xuzhou desde 466; Aquitânia e Provença visigodas até 507/508; Sicília
+// ostrogoda desde 491; Dara/Tur Abdin romanos; Espoleto lombardo desde c. 576; Ligúria bizantina até 643; Bética visigoda desde 584 (Spania só
+// no litoral); Armênia romana pelo tratado de 591 e omíada na década de 690; Panônia franca depois de 796; Nanzhao e Pala fora do Tibete.
+const BORDERS = {
+  [-100]: [into("ANT partia-bc100", "Parthia")],
+  [-1]: [into("ANT partia-bc1", "Parthian Empire"), rn("ANT osroena-bc1", "Reino de Osroena")],
+  [100]: [into("ANT partia-100", "Parthian Empire"), rn("ANT osroena-100", "Reino de Osroena")],
+  [200]: [into("ANT partia-200", "Parthian Empire"), rn("ANT osroena-200", "Reino de Osroena")],
+  [300]: [into("ANT roma-mesopotamia-300", "Rome (Diocletianus)")],
+  [500]: [into("ANT wei-500", "Toba Wei"), into("ANT visigodos-aquitania-500", "Visigoths"), into("ANT visigodos-provenca-500", "Visigoths"), into("ANT ostrogodos-sicilia-500", "Ostrogoths"), into("ANT bizancio-mesopotamia-500", "Eastern Roman Empire")],
+  [600]: [into("ANT lombardos-600", "Lombard principalities"), into("ANT bizancio-liguria-600", "Eastern Roman Empire"), into("ANT visigodos-betica-600", "Visigothic Kingdom"), into("ANT bizancio-armenia-600", "Eastern Roman Empire")],
+  [700]: [into("ANT lombardos-700", "Lombard principalities"), into("ANT omiadas-armenia-700", "Umayyad Caliphate")],
+  [800]: [into("ANT francos-panonia-800", "Carolingian Empire"), into("ANT nanzhao-800", "Nan Chao"), into("ANT pala-800", "Palas")],
+};
+for (const [y, l] of Object.entries(BORDERS)) FIX_OLD[y].push(...l);
 // "pertence a" por mapa: chave da fonte -> dono, só onde a subordinação política está confirmada
 export const OWN_OLD = {
   [-1]: { "Judea": "Império Romano" }, // cliente de Roma
+  200: { "ANT osroena-200": "Império Romano" }, // W Osroene: cliente romano, província em 214
 };

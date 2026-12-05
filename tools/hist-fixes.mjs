@@ -193,6 +193,7 @@ const PUNJAB = [
 // pedaços gerados que não são povos: bandeira e dono (Território do Noroeste: licença britânica à Cia. da Baía de Hudson, 1821–1870)
 const NAT_FLAG = { "Território do Noroeste (licença da Cia. da Baía de Hudson)": ["x:gb", "Reino Unido"] };
 const LOWKEYS = new Set(SA_LOWLAND.map(([k]) => k));
+const NATKEYS = new Set([...SA_NATIVES, ...NA_NATIVES, ...AU_NATIVES].map(([k]) => k));
 // Roraima: o mapa de 1900 do historical-basemaps põe o norte de Roraima na Venezuela; Cliopatria e OHM (e a fronteira de
 // 1859) o dão ao Brasil. Depois do forte de São Joaquim (1775) esses povos seguem o resto de Roraima ("Maranhao").
 // Oeste do Rio Grande do Sul (Sete Povos das Missões e Campanha): espanhol até a conquista portuguesa de 1801 (Cliopatria e
@@ -212,7 +213,10 @@ const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
   for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS]) {
-    const hit = rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
+    // povos nativos (SA/NA/AU): o primeiro trecho começa em 1400 (mapas de 1492/1600/1700); antes disso valem os mesmos povos,
+    // para o mapa não mudar de 1399 para 1400 (pedido do Erick, 5/dez). Os Estados do mapa (astecas, incas etc.) não são desta camada.
+    const first = rng[0], early = y < 1400 && NATKEYS.has(key.replace(/ \| esp$/, "")) && first[0] === 1400 ? first : null;
+    const hit = early ?? rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
     if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
     else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
     else { const p = LOWKEYS.has(key.replace(/ \| esp$/, "")) && y < 1400 ? `SA fora do Inca | ${parent}` : REPARENT(key, y) ?? parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND

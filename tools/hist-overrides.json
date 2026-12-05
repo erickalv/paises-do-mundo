@@ -50181,5 +50181,221 @@
     ]
    }
   }
+ ],
+ "-100": [
+  {
+   "key": "ANT partia-bc100",
+   "cut": {
+    "file": "hist-shapes/antigos/partia-bc100.geojson",
+    "from": [
+     "Seleucid Kingdom"
+    ]
+   }
+  }
+ ],
+ "-1": [
+  {
+   "key": "ANT partia-bc1",
+   "cut": {
+    "file": "hist-shapes/antigos/partia-bc1.geojson",
+    "from": [
+     "Roman Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT osroena-bc1",
+   "cut": {
+    "file": "hist-shapes/antigos/osroena-bc1.geojson",
+    "from": [
+     "Roman Empire"
+    ]
+   }
+  }
+ ],
+ "100": [
+  {
+   "key": "ANT partia-100",
+   "cut": {
+    "file": "hist-shapes/antigos/partia-100.geojson",
+    "from": [
+     "Roman Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT osroena-100",
+   "cut": {
+    "file": "hist-shapes/antigos/osroena-100.geojson",
+    "from": [
+     "Roman Empire"
+    ]
+   }
+  }
+ ],
+ "200": [
+  {
+   "key": "ANT partia-200",
+   "cut": {
+    "file": "hist-shapes/antigos/partia-200.geojson",
+    "from": [
+     "Roman Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT osroena-200",
+   "cut": {
+    "file": "hist-shapes/antigos/osroena-200.geojson",
+    "from": [
+     "Roman Empire"
+    ]
+   }
+  }
+ ],
+ "300": [
+  {
+   "key": "ANT roma-mesopotamia-300",
+   "cut": {
+    "file": "hist-shapes/antigos/roma-mesopotamia-300.geojson",
+    "from": [
+     "Parthian Empire"
+    ]
+   }
+  }
+ ],
+ "500": [
+  {
+   "key": "ANT wei-500",
+   "cut": {
+    "file": "hist-shapes/antigos/wei-500.geojson",
+    "from": [
+     "Jin Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT visigodos-aquitania-500",
+   "cut": {
+    "file": "hist-shapes/antigos/visigodos-aquitania-500.geojson",
+    "from": [
+     "Franks"
+    ]
+   }
+  },
+  {
+   "key": "ANT visigodos-provenca-500",
+   "cut": {
+    "file": "hist-shapes/antigos/visigodos-provenca-500.geojson",
+    "from": [
+     "Ostrogoths"
+    ]
+   }
+  },
+  {
+   "key": "ANT ostrogodos-sicilia-500",
+   "cut": {
+    "file": "hist-shapes/antigos/ostrogodos-sicilia-500.geojson",
+    "from": [
+     "Vandals"
+    ]
+   }
+  },
+  {
+   "key": "ANT bizancio-mesopotamia-500",
+   "cut": {
+    "file": "hist-shapes/antigos/bizancio-mesopotamia-500.geojson",
+    "from": [
+     "Sasanian Empire"
+    ]
+   }
+  }
+ ],
+ "600": [
+  {
+   "key": "ANT lombardos-600",
+   "cut": {
+    "file": "hist-shapes/antigos/lombardos-600.geojson",
+    "from": [
+     "Eastern Roman Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT bizancio-liguria-600",
+   "cut": {
+    "file": "hist-shapes/antigos/bizancio-liguria-600.geojson",
+    "from": [
+     "Lombard principalities"
+    ]
+   }
+  },
+  {
+   "key": "ANT visigodos-betica-600",
+   "cut": {
+    "file": "hist-shapes/antigos/visigodos-betica-600.geojson",
+    "from": [
+     "Eastern Roman Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT bizancio-armenia-600",
+   "cut": {
+    "file": "hist-shapes/antigos/bizancio-armenia-600.geojson",
+    "from": [
+     "Sasanian Empire"
+    ]
+   }
+  }
+ ],
+ "700": [
+  {
+   "key": "ANT lombardos-700",
+   "cut": {
+    "file": "hist-shapes/antigos/lombardos-700.geojson",
+    "from": [
+     "Eastern Roman Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT omiadas-armenia-700",
+   "cut": {
+    "file": "hist-shapes/antigos/omiadas-armenia-700.geojson",
+    "from": [
+     "Eastern Roman Empire"
+    ]
+   }
+  }
+ ],
+ "800": [
+  {
+   "key": "ANT francos-panonia-800",
+   "cut": {
+    "file": "hist-shapes/antigos/francos-panonia-800.geojson",
+    "from": [
+     "Slavonic tribes"
+    ]
+   }
+  },
+  {
+   "key": "ANT nanzhao-800",
+   "cut": {
+    "file": "hist-shapes/antigos/nanzhao-800.geojson",
+    "from": [
+     "Tibetan Empire"
+    ]
+   }
+  },
+  {
+   "key": "ANT pala-800",
+   "cut": {
+    "file": "hist-shapes/antigos/pala-800.geojson",
+    "from": [
+     "Tibetan Empire"
+    ]
+   }
+  }
  ]
 }
