@@ -101000,6 +101000,12 @@ export const EVENTS = {
     ...perYear(1920, 1928, { m: [null, "", ["Italy", "Vatican City"]] }), // Tratado de Latrão, 11/fev/1929
     // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
     { y: 1920, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
+    // ilhas sem polígono no mapa do historical-basemaps (sem dono antes): seguem o país de hoje, salvo onde dito (Cliopatria e OHM)
+    { y: 1920, m: [null, null, ["Italy", "_null_148"]] },
+    { y: 1920, m: [null, null, ["United Kingdom of Great Britain and Ireland", "_null_162", "_null_163", "_null_164", "_null_161", "_null_165", "_null_166", "_null_167", "_null_168", "_null_171", "_null_169", "_null_170", "_null_172", "_null_173", "_null_174", "_null_175", "_null_176", "_null_177", "_null_178", "_null_179"]] },
+    { y: 1920, m: [null, null, ["USSR", "_null_184", "_null_186", "_null_187", "_null_188", "_null_191", "_null_190", "_null_194", "_null_185", "_null_193", "_null_195"]] },
+    { y: 1920, m: [null, null, ["Sweden", "_null_143", "_null_142"]] },
+    { y: 1920, m: [null, null, ["Yugoslavia", "HR Krk"]] }, // Krk e Rab: Tratado de Rapallo (12/nov/1920)
   ],
   1930: [
     { y: 1930, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
@@ -101060,6 +101066,12 @@ export const EVENTS = {
     { y: 1930, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Andorra": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Andorra": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
     // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
     { y: 1930, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
+    // ilhas sem polígono no mapa do historical-basemaps (sem dono antes): seguem o país de hoje, salvo onde dito (Cliopatria e OHM)
+    { y: 1930, m: [null, null, ["Italy", "_null_48"]] },
+    { y: 1930, m: [null, null, ["United Kingdom of Great Britain and Ireland", "_null_39", "_null_38", "_null_37", "_null_40", "_null_36", "_null_35", "_null_34", "_null_33", "_null_30", "_null_32", "_null_31", "_null_29", "_null_28", "_null_27", "_null_26", "_null_25", "_null_24", "_null_23", "_null_22"]] },
+    { y: 1930, m: [null, null, ["Dodecanese Islands", "_null_192", "_null_193"]] },
+    { y: 1930, m: [null, null, ["Sweden", "_null_53", "_null_54"]] },
+    { y: 1930, m: [null, null, ["Yugoslavia", "HR Krk"]] },
   ],
   1938: [
     { y: 1938, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
@@ -101218,6 +101230,15 @@ export const EVENTS = {
     // Kedah, Perlis, Kelantan e Terengganu: entregues pelo Japão à Tailândia em 18/out/1943, devolvidos em 1945 (Saharat Thai Doem)
     ...perYear(1938, 1942, { m: [null, "", ["Malaysia", "Si Rat Malai"]] }),
     ...perYear(1943, 1944, { m: [null, "", ["Siam", "Si Rat Malai"]] }),
+    // ilhas sem polígono no mapa do historical-basemaps (sem dono antes): seguem o país de hoje, salvo onde dito (Cliopatria e OHM)
+    { y: 1938, m: [null, null, ["Germany", "_null_183"]] },
+    { y: 1938, m: [null, null, ["Australia", "_null_192", "_null_224", "_null_225"]] },
+    { y: 1938, m: [null, null, ["United Kingdom", "_null_162", "_null_163", "_null_164", "_null_161", "_null_165", "_null_166", "_null_167", "_null_168", "_null_171", "_null_169", "_null_170", "_null_172", "_null_173", "_null_174", "_null_175", "_null_176", "_null_177", "_null_178", "_null_179"]] },
+    { y: 1938, m: [null, null, ["United States", "_null_241"]] },
+    { y: 1938, m: [null, null, ["Aland", "_null_187", "_null_188", "_null_190", "_null_189", "_null_186"]] },
+    { y: 1938, m: [null, null, ["Estonia", "_null_184", "_null_185"]] },
+    { y: 1938, m: ["Ilhas Salomão Britânicas (protetorado)", "x:gb", ["_null_193", "_null_195", "_null_194", "_null_196", "_null_198", "_null_207", "_null_197", "_null_199", "_null_200", "_null_201", "_null_202", "_null_203", "_null_204", "_null_209", "_null_208", "_null_210", "_null_211", "_null_214", "_null_215", "_null_205", "_null_213", "_null_206", "_null_217", "_null_219", "_null_220", "_null_221", "_null_223", "_null_222", "_null_212", "_null_218", "_null_216", "_null_226", "_null_227"]], o: { "_null_193": "Reino Unido" } },
+    { y: 1938, m: [null, null, ["_null_238", "_null_234", "_null_235", "_null_236", "_null_237", "_null_232", "_null_233", "_null_239"]] },
   ],
   1945: [
     ...ISLES[1945],
@@ -101241,6 +101262,15 @@ export const EVENTS = {
     { y: 1945, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
     // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
     { y: 1945, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
+    // ilhas sem polígono no mapa do historical-basemaps (sem dono antes): seguem o país de hoje, salvo onde dito (Cliopatria e OHM)
+    { y: 1945, m: [null, null, ["Japan (USA)", "_null_216", "_null_202", "_null_204", "_null_203", "_null_201", "_null_206", "_null_213", "_null_212", "_null_215", "_null_214", "_null_200"]] },
+    { y: 1945, m: [null, null, ["Korea (USA)", "_null_217"]] },
+    { y: 1945, m: [null, null, ["United Kingdom", "_null_180", "_null_181", "_null_182", "_null_179", "_null_183", "_null_184", "_null_185", "_null_186", "_null_189", "_null_187", "_null_188", "_null_190", "_null_191", "_null_192", "_null_193", "_null_194", "_null_195", "_null_196", "_null_197"]] },
+    { y: 1945, m: [null, null, ["Greece", "_null_141", "_null_142"]] },
+    { y: 1945, m: [null, null, ["Sweden", "_null_164", "_null_163"]] },
+    { y: 1945, m: [null, null, ["Denmark", "_null_198"]] },
+    { y: 1945, m: ["Ilhas Ryukyu (governo militar dos EUA)", "x:us", ["_null_207", "_null_210", "_null_209", "_null_208", "_null_211"]], o: { "_null_207": "Estados Unidos" } }, // Okinawa: abr–jun/1945
+    { y: 1945, r: { "GR Dodecaneso 1945": "Dodecaneso (administração militar britânica)" }, f: { "GR Dodecaneso 1945": "x:gb" }, o: { "GR Dodecaneso 1945": "Reino Unido" } }, // rendição alemã em mai/1945; Grécia em 1947
   ],
 };
 
