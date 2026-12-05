@@ -209,11 +209,10 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
 
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
             Column(
-                Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 20.dp).padding(top = 20.dp)
+                // no title: the bar sits right under the status bar, so the globe gets the most room
+                Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 20.dp).padding(top = 6.dp)
                     .onGloballyPositioned { topY = it.boundsInRoot().bottom }
             ) {
-                Text("Países do Mundo", color = TextC, fontSize = 26.sp, fontWeight = FontWeight.Medium)
-                Spacer(Modifier.height(14.dp))
                 Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                     Row(
                         Modifier.clip(RoundedCornerShape(22.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(22.dp)).padding(4.dp),
@@ -896,7 +895,7 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
     LaunchedEffect(Unit) { while (true) { now = model.elapsed(); delay(250) } }
     LaunchedEffect(model.found.size) { model.save() }
     Row(
-        modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp).padding(top = 18.dp),
+        modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp).padding(top = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Row(

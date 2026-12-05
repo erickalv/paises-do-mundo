@@ -121,8 +121,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     private fun drawFrame() {
         val s0 = style.get()
-        if (s0?.timemap == true) glClearColor(0xF3 / 255f, 0xF0 / 255f, 0xEA / 255f, 1f)
-        else if (s0?.atlas == true) glClearColor(0xEE / 255f, 0xF0 / 255f, 0xF2 / 255f, 1f) else glClearColor(0f, 0f, 0f, 1f)
+        if (s0?.timemap == true) glClearColor(0xE6 / 255f, 0xE2 / 255f, 0xDA / 255f, 1f)
+        else if (s0?.atlas == true) glClearColor(0xE2 / 255f, 0xE4 / 255f, 0xE7 / 255f, 1f) else glClearColor(0f, 0f, 0f, 1f)
         glClearStencil(0)
         glClear(GL_COLOR_BUFFER_BIT or GL_STENCIL_BUFFER_BIT)
         val v = view.get() ?: return
@@ -775,6 +775,12 @@ void main() {
             else c = vec4(0.0, 0.0, 0.0, 0.22 + 0.28 * (t - 0.85) / 0.15);
             if (uNight == 2) c.a *= 0.45;   // atlas: flatter, like a printed map
             if (uNight == 3) c.a *= 0.15;   // TimeMap: almost flat
+            if (uNight == 2 || uNight == 3) {
+                // light styles: the whole globe a little darker (reported as too light); black veil k under the shading
+                float k = 0.08;
+                float a = c.a + k * (1.0 - c.a);
+                c = vec4(c.rgb * c.a / max(a, 0.0001), a);
+            }
             o = c;
         } else if (d < 1.0 + edge) {
             float s = clamp(((q.x) - (q.y)) / 2.8 + 0.5, 0.0, 1.0);
