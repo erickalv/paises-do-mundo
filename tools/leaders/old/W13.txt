@@ -1,0 +1,53 @@
+# Onda 13 (5/dez/2026): anos 600–699, en.wikipedia (List of popes, List of Byzantine emperors, List of caliphs,
+# List of emperors of Japan, List of kings of the Lombards, Sui/Tang emperors, List of Sasanian monarchs).
+# Ano de troca = quem reinava em 31/dez.
+PAPA|590|604|Gregório I|Papa
+PAPA|604|606|Sabiniano|Papa
+PAPA|608|615|Bonifácio IV|Papa
+PAPA|615|618|Adeodato I|Papa
+PAPA|619|625|Bonifácio V|Papa
+PAPA|625|638|Honório I|Papa
+PAPA|640|642|João IV|Papa
+PAPA|642|649|Teodoro I|Papa
+PAPA|649|654|Martinho I|Papa
+PAPA|654|657|Eugênio I|Papa
+PAPA|657|672|Vitaliano|Papa
+PAPA|672|676|Adeodato II|Papa
+PAPA|676|678|Dono|Papa
+PAPA|678|681|Agatão|Papa
+PAPA|682|683|Leão II|Papa
+PAPA|684|685|Bento II|Papa
+PAPA|685|686|João V|Papa
+PAPA|686|687|Cónon|Papa
+BYZ|582|602|Maurício|Imperador
+BYZ|602|610|Focas|Imperador
+BYZ|610|641|Heráclio|Imperador
+BYZ|641|668|Constante II|Imperador
+BYZ|668|685|Constantino IV|Imperador
+BYZ|685|695|Justiniano II|Imperador
+BYZ|695|698|Leôncio|Imperador
+RASH|632|634|Abu Bakr|Califa
+RASH|634|644|Omar|Califa
+RASH|644|656|Otomão|Califa
+RASH|656|661|Ali|Califa
+OMY|661|680|Moávia I|Califa
+OMY|680|683|Iázide I|Califa
+OMY|684|685|Maruane I|Califa
+JPS|593|628|Suiko|Imperatriz
+JPS|629|641|Jomei|Imperador
+JPS|642|645|Kōgyoku|Imperatriz
+JPS|645|654|Kōtoku|Imperador
+JPS|655|661|Saimei|Imperatriz
+JPS|662|672|Tenji|Imperador
+JPS|673|686|Tenmu|Imperador
+JPS|687|697|Jitō|Imperatriz
+LOMB|671|688|Pertarito|Rei
+LOMB|688|700|Cuniperto|Rei
+SUI|581|604|Wen|Imperador
+SUI|604|618|Yang|Imperador
+TANG|618|626|Gaozu|Imperador
+TANG|626|649|Taizong|Imperador
+TANG|649|683|Gaozong|Imperador
+TANG|684|690|Ruizong (regência de Wu Zetian)|Imperador
+SAS|590|628|Cosroes II|Xá
+SAS|632|651|Isdigerdes III|Xá
