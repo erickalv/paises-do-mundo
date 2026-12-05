@@ -6,8 +6,8 @@ borders of a year always close, follow the real coastline and never run over the
 Output: data/android/frag_<year>.geojson with properties u (unit index, same order as hist-old.mjs;
 land no unit covers goes to an extra last unit "_none").
 """
-import json, shapely, os, re, sys, time
-from shapely.geometry import shape, mapping
+import json, math, shapely, os, re, sys, time
+from shapely.geometry import shape, mapping, Polygon, MultiPolygon
 from shapely.strtree import STRtree
 from shapely.validation import make_valid
 from shapely.ops import unary_union
@@ -35,6 +35,21 @@ def polys_only(g):
         return g
     parts = [p for p in getattr(g, "geoms", []) if p.geom_type in ("Polygon", "MultiPolygon")]
     return unary_union(parts) if parts else None
+
+def drop_slivers(g):
+    """Drops the zero-area parts and holes that the cuts leave behind (area ~1e-15 but up to 13 deg long): the app draws
+    their outline as a loose border line inside one unit (issues #8, #11). A part also goes when it is a hair-thin strip
+    (area < 1e-6 and 4*pi*area/length^2 < 0.001)."""
+    def ok(p):
+        a = p.area
+        return a >= 1e-9 and not (a < 1e-6 and 4 * math.pi * a / p.length ** 2 < 0.001)
+    keep = []
+    for p in getattr(g, "geoms", [g]):
+        if p.geom_type != "Polygon" or not ok(p): continue
+        holes = [r for r in p.interiors if Polygon(r).area >= 1e-9]
+        keep.append(Polygon(p.exterior, holes) if len(holes) != len(p.interiors) else p)
+    if not keep: return None
+    return keep[0] if len(keep) == 1 else MultiPolygon(keep)
 
 def split_parts(out, keys, NONE):
     """Each separate land piece of a unit that borders another unit becomes its own key "KEY#ISO" (ISO = province of today holding most of it) (the biggest piece keeps
@@ -253,6 +268,7 @@ for year in YEARS:
             out = new
     if any(u == NONE for _, u, _, _ in out):
         keys.append("_none")
+    out = [(g2, u, a3, iso) for g, u, a3, iso in out for g2 in [drop_slivers(g)] if g2 is not None]
     if year >= 840:
         out = split_parts(out, keys, NONE)
     feats = [{"type": "Feature", "properties": {"u": u}, "geometry": mapping(g)} for g, u, _, _ in out]

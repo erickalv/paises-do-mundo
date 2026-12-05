@@ -264,9 +264,11 @@ const LOWLAND = [
 // punha nas Astúrias desde 840.
 // Arquipélago Ártico do Canadá (sem polígono nos mapas do historical-basemaps): britânico sem administração até a
 // transferência ao Canadá em 1/set/1880 (en.wikipedia Arctic Archipelago; OHM). Antes, sem dono no mapa.
+// Ilhas do Arquipélago Ártico (sem Baffin e as ilhas da baía de Hudson; hist-shapes/arctic-islands.geojson): o mapa de 1900 as punha
+// na Terra de Rupert, que era só a bacia da baía de Hudson (carta de 1670); sem dono até a transferência ao Canadá em 1880.
 const ARCTIC = [
-  ...join(600, 1879, "_none", "CA Arctic"),
-  ...join(1880, 1912, "Canada", "CA Arctic"),
+  ...join(600, 1879, "_none", "CA Arctic", "CA Arctic Islands"),
+  ...join(1880, 1912, "Canada", "CA Arctic", "CA Arctic Islands"),
 ];
 
 // Prússia Real (Pomerélia com Danzig, e Elbląg/Malbork): coroa polonesa da Segunda Paz de Thorn (1466) à Primeira Partilha
@@ -294,4 +296,13 @@ const DOURO = [
   ...join(911, 1912, "Spain", "ES Soria"),
 ];
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R];
+// Estepe cazaque e Sibéria ocidental (chaves "Kazakh Middle" e "RU Sibir"): o mapa dizia "cãs chinguisidas rivais" de 1219 a
+// 1427, mas historical-basemaps (1279, 1300), Cliopatria e a en.wikipedia põem o lugar no Império Mongol e depois na Horda de
+// Ouro (ala esquerda/Horda Branca, parte da Horda de Ouro; reunificada por Tokhtamysh em 1378; Tokhtamysh derrotado por Timur
+// em 1395–1396). Achado pela varredura ano a ano (5/dez). Cliopatria: Mongol Empire 1227–1293, Golden Horde 1294–1362.
+const KZ_STEPPE = [
+  ...perYear(1219, 1226, { m: ["Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)", "blank", ["Kazakh Middle", "RU Sibir"]], o: { "Kazakh Middle": null } }),
+  ...join(1227, 1241, "Mongolia", "Kazakh Middle", "RU Sibir"),
+  ...join(1242, 1395, "RU Astrakhan", "Kazakh Middle", "RU Sibir"),
+];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R];

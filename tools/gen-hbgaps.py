@@ -83,14 +83,30 @@ def inside(rngs, y):
     return rngs is None or any(a <= y <= b for a, b in rngs)
 
 
+def bridge(d):
+    """Povos e grupos genéricos (POL sem anos) não somem nem aparecem só porque um mapa vizinho deixou o lugar sem nome:
+    o nome segue pelos mapas seguintes sem nome e vale para trás desde o começo da régua quando nenhum mapa anterior dá
+    nome ao lugar (pedido do Erick, 5/dez: nada de saltos sem motivo de um ano para o outro)."""
+    d = dict(d); last = None
+    for M in MAPS:
+        n = d.get(M)
+        if n: last = n if not POL[n][2] else None
+        elif last: d[M] = last
+    first = next((d[M] for M in MAPS if d.get(M)), None)
+    if first and not POL[first][2]: d["start"] = first
+    return d
+
+
 def labels(d):
     vec = {}
+    d = bridge(d)
     for i, M in enumerate(MAPS):
         n = d.get(M)
         if not n: continue
         lab, rngs, _ = POL[n]
         end = (MAPS[i + 1] - 1) if i + 1 < len(MAPS) else Y1
-        for y in range(max(M, Y0), min(end, Y1) + 1):
+        start = Y0 if d.get("start") == n and not any(d.get(m) or any_name(m, d["_pt"]) for m in MAPS[:i]) else M
+        for y in range(max(start, Y0), min(end, Y1) + 1):
             if inside(rngs, y): vec[y] = lab
     # a state shows from its checked start, before the first map that has it (with that map's shape)
     seen = set()
@@ -99,12 +115,28 @@ def labels(d):
         if not n or POL[n][0] in seen: continue
         lab, rngs, state = POL[n]; seen.add(lab)
         if not state: continue
+        # ...mas não por cima de um mapa anterior que dá outro nome ao lugar (mesmo fora de POL: a Horda Branca de 1400 não
+        # volta para 1225 onde os mapas de 1279 e 1300 desenham a Horda de Ouro)
+        floor = Y0
+        for M2 in reversed(MAPS[:i]):
+            if d.get(M2) or any_name(M2, d["_pt"]):
+                floor = MAPS[MAPS.index(M2) + 1]; break
         y = M - 1
-        while y >= Y0 and y not in vec and inside(rngs, y): vec[y] = lab; y -= 1
+        while y >= floor and y not in vec and inside(rngs, y): vec[y] = lab; y -= 1
     return vec
 
+_named = {}
+def any_name(M, pt):
+    """o ponto tem algum nome (qualquer um) no mapa M do historical-basemaps"""
+    if M not in _named:
+        gs = [fix(shape(f["geometry"])) for f in json.load(open(f"dl/hb/world_{M}.geojson"))["features"]
+              if f["geometry"] and (f["properties"].get("NAME") or "").strip() not in ("", "?")]
+        _named[M] = (STRtree(gs), gs)
+    t, gs = _named[M]
+    return any(gs[j].contains(pt) for j in t.query(pt))
 merged = {}
 for g, d in cells:
+    d = {**d, "_pt": g.representative_point()}
     vec = labels(d)
     if not vec: continue
     k = json.dumps(sorted(vec.items()))

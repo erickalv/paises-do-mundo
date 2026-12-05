@@ -85,6 +85,7 @@ POL = {
     "Great Khanate": ("Dinastia Yuan", [[1271, 1368]], True),       # Yuan dynasty: 1271–1368
     "Chagatai Khanate": ("Canato de Chagatai", [[1266, 1347]], True),  # independente 1266–1347
     "White Horde": ("Horda Branca", [[1225, 1446]], True),          # White Horde: c. 1225–1446
+    "Khanate of the Golden Horde": ("Horda de Ouro", [[1242, 1395]], True),  # Golden Horde: 1242 (volta de Batu); Tokhtamysh derrotado por Timur em 1395 (en.wikipedia "Golden Horde", "White Horde": reunificada por Tokhtamysh em 1378)
     "Oirat Confederation": ("Confederação Oirate", [[1399, 1634]], True),  # Four Oirat: 1399–1634
     "Quazaq Khanate": ("Canato Cazaque", [[1465, 1847]], True),     # Kazakh Khanate: c. 1465–1847
     "Khiva Khanate": ("Canato de Khiva", [[1511, 1920]], True),     # Khanate of Khiva: 1511–1920

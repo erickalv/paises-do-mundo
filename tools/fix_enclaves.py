@@ -32,6 +32,11 @@ REPORT = sys.argv[2] if len(sys.argv) > 2 else None
 
 
 # keys placed by hand from checked sources (hist-fixes.mjs with shapes in hist-shapes/): never moved
+# povos nativos (gen-natives.py): "Povos indígenas"/"Povos aborígenes" é o resto sem nome de cada lugar, não um Estado, então
+# pedaços separados são normais; e um povo nunca vai para a colônia vizinha só porque a Cliopatria/OHM desenham a reivindicação
+# colonial por cima (reporte #10: bolsões de povos na Amazônia colombiana e peruana em 1816)
+GENERIC = re.compile(r"^(Povos indígenas|Povos aborígenes)$")
+NATIVE = re.compile(r"^(SA|NA|AU) ")
 PROTECT = re.compile(r"^(PL |DE Neukamerun|DE Netze|FR Comtat|TR |CA Arctic|ES Douro|ES Soria)| \| esp$")
 def rast(pairs):
     return rasterize(pairs, out_shape=(H, W), transform=T, fill=0, dtype="int32")
@@ -163,7 +168,7 @@ for si, snap in enumerate(h["snaps"]):
                     if u < len(m):
                         members[m[u]].append(u)
                 for r, mem in members.items():
-                    if not names[r] or len(mem) < 2:
+                    if not names[r] or len(mem) < 2 or GENERIC.match(names[r]):
                         continue
                     ms = set(mem); seen, comps = set(), []
                     for s0 in mem:
@@ -249,6 +254,9 @@ for si, snap in enumerate(h["snaps"]):
                         # target: the neighbouring snapshot unit of that era unit with the longest shared border, not a piece if possible
                         cand = [(not is_part[v_], n_, v_) for v_, n_ in nb.items() if m[v_] == n_era]
                         q = max(cand)[2]
+                        if all(NATIVE.match(keys[u]) for u in parts) and not NATIVE.match(keys[q]):
+                            report.append((y, sy, names[r], [keys[u] for u in parts], "nativo", "", "", names[n_era]))
+                            continue
                         for u in parts:
                             dec[keys[u]] = keys[q]
                             report.append((y, sy, names[r], keys[u], verdict[0], verdict[1] or "", verdict[2] or "", names[n_era]))
@@ -268,6 +276,8 @@ for sy, d in old.items():
     for k, spans in d.items():
         if PROTECT.search(k):
             continue
+        if NATIVE.match(k):  # povo nativo nunca vai para a colônia vizinha (decisões antigas assim caem)
+            spans = [sp for sp in spans if NATIVE.match(sp[2])]
         cur = result.setdefault(sy, {}).setdefault(k, [])
         for a, b, q in spans:
             yrs = {y for s in cur for y in range(s[0], s[1] + 1)}

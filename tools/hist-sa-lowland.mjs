@@ -150,7 +150,6 @@ export const SA_LOWLAND = [
   ["SA Wallmapu (Mapuche) | Argentina", "Argentina"],
   ["SA Wallmapu (Mapuche) | Argentina | Neuquen", "Argentina"],
   ["SA Wallmapu (Mapuche) | Argentina | Pampa", "Argentina"],
-  ["SA Wallmapu (Mapuche) | Argentina | Patagonia", "Argentina"],
   ["SA Waorani | Ecuador", "Ecuador"],
   ["SA Weenhayek/Wichí | Argentina", "Argentina"],
   ["SA Weenhayek/Wichí | Argentina | Chaco", "Argentina"],
