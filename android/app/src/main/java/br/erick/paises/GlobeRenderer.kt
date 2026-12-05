@@ -48,10 +48,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     private var progBg = 0; private var progLand = 0; private var progLine = 0; private var progDot = 0; private var progFill = 0
     private var fillSnap = -1; private var fillVao = 0; private var fillCount = 0; private val fillBufs = IntArray(2)
+    // all the colour fills of a historical map in one draw: absolute indices and the unit of each vertex, colour from a texture
+    private var progFillU = 0; private var allSnap = -1; private var allVao = 0; private var allCount = 0; private val allBufs = IntArray(3)
+    private var texFillPal = 0; private var fillPalSrc: List<Pair<Set<Int>, FloatArray>>? = null; private var fillPalSnap = -1
+    private var texCoast = 0
     private var vaoLand = 0; private var landCount = 0
     private var vaoBorder = 0; private var borderCount = 0
     private var vaoGrat = 0; private var gratCount = 0
-    private var vaoCoast = 0; private var coastCount = 0
     private var vaoDot = 0; private var dotCount = 0
     private var vaoQuad = 0
     private var texPal = 0; private var texUnit = 0; private var texOwner = 0; private var texSnap = 0
@@ -70,13 +73,15 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progLine = program(VS_LINE, FS_LINE)
         progDot = program(VS_DOT, FS_DOT)
         progFill = program(VS_FILL, FS_FILL)
+        progFillU = program(VS_FILLU, FS_FILLU)
+        allSnap = -1; allVao = 0; fillPalSrc = null; fillPalSnap = -1
         fillSnap = -1; fillVao = 0
         loadGlobe()
         buildGraticule()
-        loadCoast()
         buildDots()
         buildQuad()
-        texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex()
+        texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texFillPal = makeTex()
+        texCoast = loadCoastTex()
         snapVaos.clear()
         outlineSrc = null; outlineVao = 0; outlineCount = 0
         // static owner mapping (today's borders)
@@ -135,10 +140,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val look = if (st.night) 1 else if (st.timemap) 3 else if (st.atlas) 2 else 0
         // ocean + atmosphere
         drawQuad(v, 0, look)
-        if (st.timemap) {
-            // TimeMap: the sea gets a soft blue band along the coast (land is drawn over its inner half)
-            if (coastCount > 0) lines(v, vaoCoast, coastCount, texOwner, 1, floatArrayOf(0x8F / 255f, 0xB8 / 255f, 0xCC / 255f, 0.30f), 26f * v.density, soft = true)
-        } else {
+        if (!st.timemap) {
             // graticule
             lines(v, vaoGrat, gratCount, texOwner, 1, floatArrayOf(1f, 1f, 1f, 0.05f), 1f)
         }
@@ -154,7 +156,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glDrawElements(GL_TRIANGLES, landCount, GL_UNSIGNED_INT, 0)
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
-            for ((us, rgb) in st.colorFills) drawFill(v, st.snap, us, rgb)
+            if (st.colorFills.isNotEmpty()) drawColorFills(v, st.snap, st.colorFills)
             if (st.loUnits.isNotEmpty()) drawFill(v, st.snap, st.loUnits, if (st.night) N_LO_RGB else LO_RGB)
             if (st.hiUnits.isNotEmpty()) drawFill(v, st.snap, st.hiUnits, HI_RGB)
             if (st.unknownUnits.isNotEmpty()) drawFill(v, st.snap, st.unknownUnits, if (st.night) N_DIM_RGB else if (st.timemap) T_DIM_RGB else if (st.atlas) A_DIM_RGB else DIM_RGB)
@@ -163,16 +165,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
         glDisable(GL_STENCIL_TEST)
         // borders
+        // TimeMap: zoomed out (whole globe) the borders get thinner and lighter, so small states don't turn into dark clutter
+        val tz = ((v.r / v.density - 200f) / 500f).coerceIn(0f, 1f)
         // TimeMap: a see-through warm grey, so each border reads as a darker tone of the land on both sides
         val bc = if (st.night) floatArrayOf(168 / 255f, 176 / 255f, 194 / 255f, 0.75f)
-            else if (st.timemap) floatArrayOf(80 / 255f, 66 / 255f, 52 / 255f, 0.30f)
+            else if (st.timemap) floatArrayOf(80 / 255f, 66 / 255f, 52 / 255f, 0.14f + 0.16f * tz)
             else if (st.atlas) floatArrayOf(1f, 1f, 1f, 0.95f) else floatArrayOf(98 / 255f, 94 / 255f, 84 / 255f, 0.8f)
-        if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], if (st.night) 0.2f else if (st.timemap) 0.12f else if (st.atlas) 0.45f else 0.25f), 0.5f * v.density)
+        if (st.faintToday && (!st.timemap || tz > 0.05f)) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], if (st.night) 0.2f else if (st.timemap) 0.12f * tz else if (st.atlas) 0.45f else 0.25f), 0.5f * v.density)
         if (st.snap >= 0 && st.snapUnits != null) {
             val sv = snapLines(st.snap)
-            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else if (st.atlas || st.timemap) 0.7f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
+            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else if (st.timemap) 0.45f + 0.3f * tz else if (st.atlas) 0.7f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
         } else {
-            lines(v, vaoBorder, borderCount, texUnit, 0, bc, (if (st.timemap) 0.7f else 0.75f) * v.density)
+            lines(v, vaoBorder, borderCount, texUnit, 0, bc, (if (st.timemap) 0.45f + 0.3f * tz else 0.75f) * v.density)
         }
         // strong outline of the tapped country (game)
         val ol = st.outline
@@ -196,6 +200,76 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         // shading and rim
         drawQuad(v, 1, look)
         glBindVertexArray(0)
+    }
+
+    /** Colour fills of a historical map (by territory, by power, categories) in a single draw call: each vertex knows its unit and
+     *  the colour comes from a small texture (alpha 0 = not filled). Drawing chunk by chunk and colour by colour cost thousands of
+     *  draw calls per frame. */
+    private fun drawColorFills(v: View3D, snap: Int, fills: List<Pair<Set<Int>, FloatArray>>) {
+        val m = data.fill(snap)
+        if (allSnap != snap) {
+            if (allVao != 0) { glDeleteVertexArrays(1, intArrayOf(allVao), 0); glDeleteBuffers(3, allBufs, 0); allVao = 0 }
+            val unitOf = FloatArray(m.lonLat.size / 2)
+            val abs = IntArray(m.idx.size)
+            for (c in m.chunkUnit.indices) {
+                val vb = m.chunkVBase[c]
+                for (t in m.chunkIBase[c] until m.chunkIBase[c] + m.chunkCount[c]) {
+                    val vi = vb + (m.idx[t].toInt() and 0xFFFF)
+                    abs[t] = vi; unitOf[vi] = m.chunkUnit[c].toFloat()
+                }
+            }
+            allVao = genVao()
+            glBindVertexArray(allVao)
+            val vb = ByteBuffer.allocateDirect(m.lonLat.size * 2).order(ByteOrder.nativeOrder())
+            vb.asShortBuffer().put(m.lonLat); vb.position(0)
+            allBufs[0] = vbo(vb, m.lonLat.size * 2)
+            glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 4, 0)
+            allBufs[1] = vbo(floatBuf(unitOf), unitOf.size * 4)
+            glEnableVertexAttribArray(1); glVertexAttribPointer(1, 1, GL_FLOAT, false, 4, 0)
+            val ib = ByteBuffer.allocateDirect(abs.size * 4).order(ByteOrder.nativeOrder())
+            ib.asIntBuffer().put(abs); ib.position(0)
+            val a = IntArray(1); glGenBuffers(1, a, 0); allBufs[2] = a[0]
+            glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, a[0]); glBufferData(GL_ELEMENT_ARRAY_BUFFER, abs.size * 4, ib, GL_STATIC_DRAW)
+            allCount = abs.size
+            allSnap = snap
+            glBindVertexArray(0)
+        }
+        if (fills !== fillPalSrc || fillPalSnap != snap) {
+            // colour per unit, in rows of 1024 units
+            val n = (m.chunkUnit.maxOrNull() ?: 0) + 1
+            val rows = (n + 1023) / 1024
+            val px = ByteArray(1024 * rows * 4)
+            for ((us, rgb) in fills) for (u in us) if (u < n) {
+                px[u * 4] = (rgb[0] * 255f + 0.5f).toInt().toByte(); px[u * 4 + 1] = (rgb[1] * 255f + 0.5f).toInt().toByte()
+                px[u * 4 + 2] = (rgb[2] * 255f + 0.5f).toInt().toByte(); px[u * 4 + 3] = 0xFF.toByte()
+            }
+            glBindTexture(GL_TEXTURE_2D, texFillPal)
+            glPixelStorei(GL_UNPACK_ALIGNMENT, 1)
+            val b = ByteBuffer.allocateDirect(px.size).order(ByteOrder.nativeOrder()); b.put(px); b.position(0)
+            glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, 1024, rows, 0, GL_RGBA, GL_UNSIGNED_BYTE, b)
+            fillPalSrc = fills; fillPalSnap = snap
+        }
+        glUseProgram(progFillU)
+        common(progFillU, v)
+        glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texFillPal)
+        glUniform1i(glGetUniformLocation(progFillU, "uFillPal"), 0)
+        glBindVertexArray(allVao)
+        glDrawElements(GL_TRIANGLES, allCount, GL_UNSIGNED_INT, 0)
+    }
+
+    /** coast.png: R = closeness of the coast at sea, G = closeness of the coast on land (baked by tools/bake-coast.py) */
+    private fun loadCoastTex(): Int {
+        val bmp = try { ctx.assets.open("coast.png").use { android.graphics.BitmapFactory.decodeStream(it, null, android.graphics.BitmapFactory.Options().apply { inPreferredConfig = android.graphics.Bitmap.Config.ARGB_8888; inScaled = false }) } } catch (_: Exception) { null } ?: return 0
+        val a = IntArray(1); glGenTextures(1, a, 0)
+        glBindTexture(GL_TEXTURE_2D, a[0])
+        android.opengl.GLUtils.texImage2D(GL_TEXTURE_2D, 0, bmp, 0)
+        bmp.recycle()
+        glGenerateMipmap(GL_TEXTURE_2D)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_LINEAR)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_REPEAT)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE)
+        return a[0]
     }
 
     /** Yellow fill of the tapped unit of a historical map: only the chunks of that unit are drawn. */
@@ -257,6 +331,10 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUniform1i(glGetUniformLocation(progBg, "uMode"), mode)
         glUniform1i(glGetUniformLocation(progBg, "uNight"), look)
         glUniform1f(glGetUniformLocation(progBg, "uPx"), v.density)
+        glUniformMatrix3fv(glGetUniformLocation(progBg, "uRot"), 1, false, v.rot, 0)
+        glActiveTexture(GL_TEXTURE2); glBindTexture(GL_TEXTURE_2D, texCoast)
+        glUniform1i(glGetUniformLocation(progBg, "uCoast"), 2)
+        glUniform1i(glGetUniformLocation(progBg, "uHasCoast"), if (texCoast != 0) 1 else 0)
         glBindVertexArray(vaoQuad)
         glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
     }
@@ -287,20 +365,6 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val q = segmentQuads(ByteBuffer.wrap(bytes, off, ns * 28).order(ByteOrder.LITTLE_ENDIAN), ns)
         vaoBorder = lineVao(q.first, q.second)
         borderCount = q.second.size
-    }
-
-    /** Coastline segments (coast.bin), for the soft shading of the sea along the coast in the TimeMap style. */
-    private fun loadCoast() {
-        vaoCoast = 0; coastCount = 0
-        val bytes = try { ctx.assets.open("coast.bin").use { it.readBytes() } } catch (_: Exception) { return }
-        val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
-        bb.position(4)
-        val ns = bb.int
-        val segs = FloatArray(ns * 6)
-        bb.asFloatBuffer().get(segs)
-        val q = quadsOf(segs)
-        vaoCoast = lineVao(q.first, q.second)
-        coastCount = q.second.size
     }
 
     /** Border segments of a historical map, loaded the first time that map is shown. */
@@ -615,6 +679,23 @@ precision mediump float;
 in float vZ; out vec4 o;
 uniform vec3 uColor;
 void main() { if (vZ < 0.0) discard; o = vec4(uColor, 1.0); }"""
+        const val VS_FILLU = "#version 300 es\n" + PROJ + """
+layout(location = 0) in vec2 aLL;   // lon/lat in 1/100 degree
+layout(location = 1) in float aUnit;
+uniform sampler2D uFillPal;
+out float vZ; out vec4 vColor;
+void main() {
+    float lon = radians(aLL.x * 0.01); float lat = radians(aLL.y * 0.01);
+    vec3 p = uRot * vec3(cos(lat) * sin(lon), sin(lat), cos(lat) * cos(lon));
+    vZ = p.z;
+    int u = int(aUnit + 0.5);
+    vColor = texelFetch(uFillPal, ivec2(u % 1024, u / 1024), 0);
+    gl_Position = vColor.a < 0.5 ? vec4(3.0, 3.0, 0.0, 1.0) : toClip(toScreen(p));
+}"""
+        const val FS_FILLU = """#version 300 es
+precision mediump float;
+in float vZ; in vec4 vColor; out vec4 o;
+void main() { if (vZ < 0.0) discard; o = vec4(vColor.rgb, 1.0); }"""
         val PICK_RGB = floatArrayOf(230 / 255f, 198 / 255f, 110 / 255f)  // same yellow as FOUND in AppModel
         val SUB_RGB = floatArrayOf(232 / 255f, 216 / 255f, 166 / 255f)  // same as SUB in AppModel
         val HI_RGB = floatArrayOf(0x5F / 255f, 0xA8 / 255f, 0xA0 / 255f)  // same as HI in AppModel: territory in the chosen filter
@@ -654,6 +735,7 @@ void main() { gl_Position = vec4(aPos, 0.0, 1.0); }"""
         const val FS_BG = """#version 300 es
 precision highp float;
 uniform float uR; uniform vec2 uCenter; uniform vec2 uViewport; uniform int uMode; uniform float uPx; uniform int uNight;
+uniform mat3 uRot; uniform sampler2D uCoast; uniform int uHasCoast;
 out vec4 o;
 vec3 hex(float r, float g, float b) { return vec3(r, g, b) / 255.0; }
 void main() {
@@ -668,8 +750,16 @@ void main() {
                 : uNight == 2
                 ? mix(hex(137.0, 190.0, 197.0), hex(92.0, 150.0, 162.0), t)
                 : uNight == 3
-                ? mix(hex(230.0, 241.0, 245.0), hex(205.0, 225.0, 234.0), t)
+                ? mix(hex(222.0, 236.0, 242.0), hex(208.0, 227.0, 236.0), t)
                 : (t < 0.55 ? mix(hex(38.0, 50.0, 76.0), hex(18.0, 27.0, 46.0), t / 0.55) : mix(hex(18.0, 27.0, 46.0), hex(6.0, 10.0, 20.0), (t - 0.55) / 0.45));
+            if (uNight == 3 && uHasCoast == 1) {
+                // TimeMap: the sea is a little deeper blue near the coast, fading out over a few degrees (baked in coast.png)
+                vec3 w = transpose(uRot) * vec3(q.x, -q.y, sqrt(max(0.0, 1.0 - d * d)));
+                vec2 uv = vec2(atan(w.x, w.z) / 6.2831853 + 0.5, 0.5 - asin(clamp(w.y, -1.0, 1.0)) / 3.1415927);
+                float lod = max(0.0, log2(326.0 / max(uR, 1.0)));   // 2048 texels around = 326 per radian; uR pixels per radian
+                float f = textureLod(uCoast, uv, lod).r;
+                c = mix(c, hex(170.0, 204.0, 222.0), 0.55 * f);
+            }
             o = vec4(c, 1.0);
         } else if (d < 1.1) {
             float a = (uNight == 1 ? 0.18 : uNight == 2 ? 0.25 : uNight == 3 ? 0.22 : 0.38) * pow(1.0 - (d - 1.0) / 0.1, 2.0);
