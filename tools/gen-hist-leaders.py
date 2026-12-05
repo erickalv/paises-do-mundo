@@ -298,3 +298,5 @@ for name, runs in cargo.items():
             if h and h[0] != ld: addrun(head, name, y, h[0]); addrun(headc, name, y, h[1])
 json.dump({"l": out, "t": typ, "c": cargo, "g": sysg, "h": head, "hc": headc}, open(A + "leaders.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print("unidades com líder:", len(out), "trechos:", sum(len(v) for v in out.values()))
+# retratos e artigos dos líderes (leaders/people.json)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "leaders")); import add_photos; add_photos.add(A + "leaders.json")
