@@ -5,7 +5,7 @@ export const MODERN_FROM = 1946;
 // primeiro ano liberado na régua do app: vai descendo conforme a revisão ano a ano avança. Daqui para frente vale o mapa
 // revisado ano a ano (hist-old.mjs); antes, os mapas antigos (hist-ancient.mjs). HIST_OPEN=ano (variável de ambiente)
 // abre mais anos só para conferir um build local durante a revisão.
-export const OPEN_FROM = process.env.HIST_OPEN ? +process.env.HIST_OPEN : 800;
+export const OPEN_FROM = process.env.HIST_OPEN ? +process.env.HIST_OPEN : 700;
 export const ROWS = [
   // ---------------- Europe
   ["GEROCC", "Alemanha (ocupada pelos Aliados)", "blank", 1946, 1948, ["DEU", "DEU~E"]],

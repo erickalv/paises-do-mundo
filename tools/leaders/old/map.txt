@@ -87,7 +87,7 @@ MD|Principado da Moldávia( \(.*\))?|800|1858
 WA|Principado da Valáquia( \(.*\))?|800|1858
 RO|Principados Unidos.*|1859|1865
 RO|Romênia|1856|1874
-JPS|Japão \(.*\)|800|1867
+JPS|Japão \(.*\)|700|1867
 TH|Sião|1782|1874
 CL|Chile( \((Pátria Velha|governo patriota)\))?|1810|1874
 PE|Peru( \(.*\))?|1821|1874
@@ -119,7 +119,7 @@ BA|Margraviato de Baden|1771|1802
 BA|Eleitorado de Baden|1803|1805
 BA|Grão-Ducado de Baden|1806|1874
 EN|Reino da Irlanda|1542|1800
-PAPA|Estados Papais( \(papa refugiado em Gaeta\))?|800|1869
+PAPA|Estados Papais( \(papa refugiado em Gaeta\))?|756|1869
 RK|Reino de Ryukyu|800|1871
 BUK|Canato de Bukhara|1501|1784
 WU|Condado de Württemberg|1482|1494
@@ -190,7 +190,7 @@ AYU|^Reino de Ayutthaya \(Sião\)$|800|1766
 DV|^Đại Việt \(dinastia Lê\)$|800|1496
 MA|^Sultanato Merínida \(Marrocos\)$|800|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1414|1450
-BYZ|^Império Bizantino$|800|1453
+BYZ|^Império Bizantino$|700|1453
 TRE|^Império de Trebizonda$|800|1461
 KAR|^Beilhique de Karaman.*|800|1487
 CAN|^Beilhique de Candar.*|800|1461
@@ -259,7 +259,7 @@ PAM|Reino de Aragão e Pamplona|1076|1133
 FAT|^Califado Fatímida$|800|1171
 SONG|^Dinastia Song \(do Norte\)$|800|1127
 LIAO|^Dinastia Liao( \((quitanos|em colapso; conquista jurchén)\))?$|800|1125
-ABB|^Califado Abássida( \((capital em Samarra|Bagdá)\))?$|800|1258
+ABB|^Califado Abássida( \((capital em (Samarra|Bagdá)|sede em Kufa e Anbar)\))?$|749|1258
 CRO|^(Ducado|Reino) da Croácia$|800|1101
 SAV|^Condado de Saboia$|800|1299
 KIE|^(Grão-Principado de Kiev \(Rus de Kiev\)|Principado de Kiev)$|800|1240
@@ -315,7 +315,7 @@ MV|^Maldivas \(reino budista\)$|1100|1152
 MJP|^Java \(Império Majapahit\)$|1293|1474
 PAR|^Malwa \(dinastia Paramara\)$|948|1304
 SONGS|^Dinastia Song do Sul$|1127|1275
-CORD|^Emirado de Córdoba$|800|928
+CORD|^Emirado de Córdoba$|756|928
 SAMN|^Império Samânida$|875|998
 CRET|^Emirado de Creta$|840|960
 MOSC|^Principado de Moscou$|1263|1388
@@ -325,7 +325,7 @@ LUCD|^Ducado de Lucca$|1815|1846
 SCHL|^(Condado|Principado) de Schaumburg-Lippe$|1647|1866
 SCHM|^Condado de Holstein-Schaumburg$|1110|1639
 BENI|^Reino do Benim$|1279|1734
-AST|^Reino das Astúrias$|800|909
+AST|^Reino das Astúrias$|718|909
 ROUS|^Condado de Rossilhão$|843|1171
 MANI|^Reino de Manipur$|840|1818
 WALP|^Principado de Waldeck$|1712|1866
@@ -349,3 +349,9 @@ MMH|^Reino de Hanthawaddy Restaurado$|1740|1756
 KHW|^Império Corásmio$|1172|1219
 GHU|^Sultanato Gúrida$|1149|1215
 VLA|^Grão-Principado de Vladimir$|1157|1237
+PAPA|^Ducado de Roma \(papado.*|700|755
+OMY|^Califado Omíada \(.*|700|749
+FRK|^Reino dos Francos.*|700|799
+FRK|^Império Carolíngio \((Carlos Magno|Luís, o Piedoso)\)$|800|839
+LOMB|^Reino dos Lombardos$|700|773
+TANG|^Dinastia (Tang|Zhou \(Wu Zetian\))$|700|858

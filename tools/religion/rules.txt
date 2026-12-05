@@ -22,6 +22,21 @@ CAT | 831-832 | ^Morávia \(morávios
 TRA | 700-830 | ^Morávia \(morávios
 HIN | 700-821 | ^Norte da Índia \(xás turcos
 SUN | 700-839 | ^Sind \(governadores abássidas
+# anos 700–799: francos, lombardos, visigodos, Bizâncio na Itália e Carantânia cristãos (Christianization of the Franks etc.;
+# Carantânia batizada desde c. 750, Christianization of Carantania); frísios, saxões, ávaros e búlgaros pagãos; omíadas sunitas
+CAT | 700-799 | ^Reino dos Francos|^Ducado da Alamânia|^Ducado da Baviera \(Agilolfingos|^Bretanha \(reinos bretões|^Ducado da Aquitânia|^Septimânia|^Reino dos Lombardos|^Córsega \(Império Bizantino|^Ducado de Espoleto \(lombardo|^Exarcado de Ravena|^Ducado de Roma|^Reino Visigodo|^Tudmir|^Galícia, Astúrias e Cantábria|^Centro e norte de Portugal
+CAT | 750-787 | ^Carantânia
+TRA | 700-749 | ^Carantânia
+TRA | 700-799 | ^Frísia \(frísios|^Saxônia \(saxões|^Canato Ávaro|^Segundo Canato Turco
+TRA | 700-839 | ^Cidades-estado mesoamericanas
+- | 700-836 | ^Macedônia \(esclavínias
+- | 700-800 | ^Baixo Reno \(francos\) e Vestfália|^Carníola \(eslavos\) e Ístria|^Croácia Panônica|^Catalunha \(disputada|^Macedônia \(esclavínias|^Iêmen \(governadores omíadas|^Sogdiana|^Sind \(conquista omíada|^Ifríquia \(carijitas|^Magrebe central \(tribos berberes|^Marrocos \((tribos berberes|berguatas)|^Turquestão Oriental \(Protetorado|^Turquestão Oriental \(Anxi|^Liaodong \(Protetorado|^Yunnan \(seis zhaos|^Bengala \(reinos locais|^Java \(Kalingga|^Malwa \(reinos locais
+SUN | 700-799 | ^Al-Andalus|^Egito \(Califado Omíada|^Califado Omíada|^Iraque \(Califado Omíada|^Pérsia \((Califado Omíada|revolução abássida)|^Transoxiana \((Califado Omíada|disputada entre omíadas|revolução abássida)|^Sind \(governadores omíadas|^Ifríquia \((Califado Omíada|fihridas|Califado Abássida)|^Marrocos \(Califado Omíada
+CHI | 700-799 | ^Dinastia Zhou \(Wu Zetian|^Yan \(rebelião de An Lushan|^Gansu e Ningxia \(dinastia Tang
+HIN | 700-799 | ^Sind \(dinastia Chach|^Norte da Índia \(xás turcos em Gandara; Kanauj|^Decão \(Chalukyas de Badami|^Sul da Índia \(Chalukyas, Pallavas
+BUD | 700-839 | ^Srivijaya$
+- | 700-839 | ^Planalto Shan \(povos locais|^Estepe cazaque e Sibéria ocidental \(povos turcos
+SUN | 700-839 | ^Alta Mesopotâmia \(Califado|^Arrã e Shirvan \(Califado
 # caquetíos antes dos espanhóis (antes casavam com a regra protestante de Curaçao)
 TRA | * | \(caquetíos\)
 

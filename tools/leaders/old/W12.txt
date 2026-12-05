@@ -1,0 +1,90 @@
+# Onda 12 (5/dez/2026): anos 700–839, en.wikipedia (List of Byzantine emperors, List of popes, List of caliphs, List of emperors
+# of Japan, List of emperors of the Tang dynasty, List of Frankish kings, List of kings of the Lombards, List of Asturian monarchs).
+# Ano de troca = quem reinava em 31/dez.
+BYZ|698|705|Tibério III|Imperador
+BYZ|705|711|Justiniano II|Imperador
+BYZ|711|713|Filípico|Imperador
+BYZ|713|715|Anastácio II|Imperador
+BYZ|715|717|Teodósio III|Imperador
+BYZ|717|741|Leão III|Imperador
+BYZ|741|775|Constantino V|Imperador
+BYZ|775|780|Leão IV|Imperador
+BYZ|780|797|Constantino VI|Imperador
+PAPA|687|701|Sérgio I|Papa
+PAPA|701|705|João VI|Papa
+PAPA|705|707|João VII|Papa
+PAPA|708|715|Constantino|Papa
+PAPA|715|731|Gregório II|Papa
+PAPA|731|741|Gregório III|Papa
+PAPA|741|752|Zacarias|Papa
+PAPA|752|757|Estêvão II|Papa
+PAPA|757|767|Paulo I|Papa
+PAPA|768|772|Estêvão III|Papa
+PAPA|772|795|Adriano I|Papa
+OMY|685|705|Abd al-Malik|Califa
+OMY|705|715|Al-Walid I|Califa
+OMY|715|717|Sulayman|Califa
+OMY|717|720|Omar II|Califa
+OMY|720|724|Yazid II|Califa
+OMY|724|743|Hisham|Califa
+OMY|743|744|Al-Walid II|Califa
+OMY|744|750|Marwan II|Califa
+ABB|749|754|Al-Saffah|Califa
+ABB|754|775|Al-Mansur|Califa
+ABB|775|785|Al-Mahdi|Califa
+ABB|785|786|Al-Hadi|Califa
+ABB|786|809|Harun al-Rashid|Califa
+ABB|809|813|Al-Amin|Califa
+ABB|813|833|Al-Ma'mun|Califa
+JPS|697|707|Monmu|Imperador
+JPS|707|715|Genmei|Imperatriz
+JPS|715|724|Genshō|Imperatriz
+JPS|724|749|Shōmu|Imperador
+JPS|749|758|Kōken|Imperatriz
+JPS|758|764|Junnin|Imperador
+JPS|764|770|Shōtoku|Imperatriz
+JPS|770|781|Kōnin|Imperador
+JPS|781|806|Kanmu|Imperador
+JPS|806|809|Heizei|Imperador
+JPS|809|823|Saga|Imperador
+JPS|823|833|Junna|Imperador
+TANG|690|705|Wu Zetian|Imperatriz
+TANG|705|710|Zhongzong|Imperador
+TANG|710|712|Ruizong|Imperador
+TANG|712|756|Xuanzong|Imperador
+TANG|756|762|Suzong|Imperador
+TANG|762|779|Daizong|Imperador
+TANG|779|805|Dezong|Imperador
+TANG|805|820|Xianzong|Imperador
+TANG|820|824|Muzong|Imperador
+TANG|824|827|Jingzong|Imperador
+TANG|827|840|Wenzong|Imperador
+TANG|840|846|Wuzong|Imperador
+TANG|846|859|Xuanzong II|Imperador
+FRK|695|711|Childeberto III|Rei
+FRK|711|715|Dagoberto III|Rei
+FRK|715|721|Quilperico II|Rei
+FRK|721|737|Teodorico IV|Rei
+FRK|737|741|Carlos Martel|Prefeito do palácio
+FRK|741|743|Carlomano e Pepino, o Breve|Prefeitos do palácio
+FRK|743|751|Quilderico III|Rei
+FRK|751|768|Pepino, o Breve|Rei
+FRK|768|771|Carlos Magno e Carlomano|Reis
+FRK|771|800|Carlos Magno|Rei
+FRK|800|814|Carlos Magno|Imperador
+FRK|814|840|Luís, o Piedoso|Imperador
+LOMB|701|712|Ariperto II|Rei
+LOMB|712|744|Liutprando|Rei
+LOMB|744|749|Ratchis|Rei
+LOMB|749|756|Astolfo|Rei
+LOMB|756|774|Desidério|Rei
+AST|718|737|Pelágio|Rei
+AST|737|739|Fávila|Rei
+AST|739|757|Afonso I|Rei
+AST|757|768|Fruela I|Rei
+AST|768|774|Aurélio|Rei
+AST|774|783|Silo|Rei
+AST|783|788|Mauregato|Rei
+AST|788|791|Bermudo I|Rei
+CORD|756|788|Abd al-Rahman I|Emir
+CORD|788|796|Hisham I|Emir

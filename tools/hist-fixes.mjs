@@ -133,7 +133,10 @@ const ANGEVIN = [
   ...named(1151, 1153, ANJ, "Condado de Anjou (Henrique Plantageneta)"),
   ...own(1154, 1202, ANJ, "Anjou, Maine e Touraine (Inglaterra)"),
   ...join(1203, 1912, "France", ANJ),
-  ...join(700, 1151, "France", POI),
+  ...join(768, 1151, "France", POI),
+  // Aquitânia (Odo, Hunaldo, Waifer) até 768 e Septimânia até 759: chaves tiradas de France (hist-early.mjs cuida de antes)
+  ...join(768, 1912, "France", "FR Aquitaine"),
+  ...join(759, 1912, "France", "FR Septimania"),
   ...named(1152, 1153, POI, "Condado de Poitou (Leonor e Henrique Plantageneta)"),
   ...own(1154, 1223, POI, "Poitou (Inglaterra)"),
   ...join(1224, 1912, "France", POI),
@@ -285,9 +288,9 @@ const PRUSSIA_R = [
 ];
 
 const DOURO = [
-  ...join(700, 939, "ES Andalusia", "ES Douro Sul"),
+  ...join(714, 939, "ES Andalusia", "ES Douro Sul"),
   ...join(940, 1912, "Spain", "ES Douro Sul"),
-  ...join(700, 910, "ES Andalusia", "ES Soria"),
+  ...join(714, 910, "ES Andalusia", "ES Soria"),
   ...join(911, 1912, "Spain", "ES Soria"),
 ];
 
