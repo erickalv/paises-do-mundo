@@ -24,7 +24,7 @@ OVR_PATH = "hist-overrides.json"
 raw = open(OVR_PATH).read(); OVR = json.loads(raw)
 OVR["1900"] = [o for o in OVR["1900"] if not o["key"].startswith(PFX)]
 frag = json.load(open("data/android/frag_1900.geojson"))
-keys = frag["keys"] + ["_none"]
+keys = [re.sub(r"#[^#]*$", "", k) for k in frag["keys"]] + ["_none"]  # pieces "KEY#ISO" (hist_overlay.py split_parts) count as KEY
 assert not any(k.startswith(PFX) for k in keys), f"rode hist_overlay.py 1900 sem as chaves {PFX}antes"
 fg = [shape(f["geometry"]) for f in frag["features"]]; fu = [f["properties"]["u"] for f in frag["features"]]
 tree = STRtree(fg)

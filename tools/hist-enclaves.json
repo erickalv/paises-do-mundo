@@ -1,0 +1,6350 @@
+{
+"1900": {
+"AU Australian aboriginal hunter-gatherers | South Australia (UK) | AU-SA": [
+[
+1835,
+1835,
+"AU Mirning | South Australia (UK) | AU-SA"
+]
+],
+"AU Kurnai | Victoria (UK) | AU-VIC#AU-VIC": [
+[
+1600,
+1800,
+"AU Boonwurrung | Victoria (UK) | AU-VIC#AU-VIC"
+]
+],
+"AU Nakako | South Australia (UK) | AU-WA": [
+[
+1829,
+1835,
+"AU Pitjantjatjara | South Australia (UK) | AU-NT"
+]
+],
+"AU Ngalea | South Australia (UK) | AU-WA": [
+[
+1829,
+1835,
+"AU Pitjantjatjara | South Australia (UK) | AU-NT"
+]
+],
+"AU Pintupi | Northern Territory (UK) | AU-WA": [
+[
+1829,
+1835,
+"AU Pitjantjatjara | South Australia (UK) | AU-NT"
+],
+[
+1836,
+1862,
+"AU Pintupi | Northern Territory (UK) | AU-NT"
+]
+],
+"AU Povos aborígenes | New South Wales (UK) | AU-ACT": [
+[
+1600,
+1787,
+"AU Ngambri | New South Wales (UK) | AU-NSW"
+]
+],
+"AU Povos aborígenes | Northern Territory (UK) | AU-WA": [
+[
+1829,
+1835,
+"AU Pitjantjatjara | South Australia (UK) | AU-NT"
+],
+[
+1836,
+1862,
+"AU Pintupi | Northern Territory (UK) | AU-NT"
+]
+],
+"AU Povos aborígenes | South Australia (UK) | AU-WA": [
+[
+1829,
+1835,
+"AU Pitjantjatjara | South Australia (UK) | AU-NT"
+]
+],
+"AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC": [
+[
+1400,
+1834,
+"AU Boonwurrung | Victoria (UK) | AU-VIC#AU-VIC-2"
+]
+],
+"AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC-2": [
+[
+1600,
+1800,
+"AU Boonwurrung | Victoria (UK) | AU-VIC#AU-VIC"
+]
+],
+"AU Povos aborígenes | _null_150 | AU-TAS": [
+[
+1400,
+1802,
+"AU Tasmanian hunter-gatherers | _null_150 | AU-TAS"
+]
+],
+"AU Povos aborígenes | _null_150 | AU-TAS#AU-TAS": [
+[
+1400,
+1802,
+"AU Tasmanian hunter-gatherers | _null_150 | AU-TAS#AU-TAS"
+]
+],
+"Achaea#GR-G": [
+[
+1204,
+1459,
+"Greece"
+],
+[
+1685,
+1714,
+"Greece"
+]
+],
+"Adjara": [
+[
+1877,
+1877,
+"Guria"
+]
+],
+"Aegean Islands": [
+[
+1329,
+1345,
+"Ottoman Empire"
+],
+[
+1912,
+1912,
+"Ottoman Empire"
+]
+],
+"Alsace-Lorraine": [
+[
+1648,
+1677,
+"Rhine Left"
+]
+],
+"Andorra": [
+[
+1137,
+1148,
+"ES Lleida"
+]
+],
+"Angola#AO-CAB": [
+[
+1891,
+1900,
+"HB c0 | Congo Free State"
+]
+],
+"Argentina": [
+[
+1438,
+1491,
+"SA Diaguita | Argentina"
+],
+[
+1492,
+1499,
+"SA Qom | Argentina | Chaco"
+],
+[
+1500,
+1532,
+"SA Moqoit | Argentina"
+]
+],
+"Argentina#AR-A": [
+[
+1438,
+1532,
+"SA Kolla | Argentina"
+]
+],
+"Argentina#AR-V": [
+[
+901,
+1399,
+"SA Selk'nam | Chile"
+],
+[
+1400,
+1532,
+"SA Selk'nam | Argentina"
+],
+[
+1533,
+1649,
+"SA Selk'nam | Chile"
+]
+],
+"Argentina#AR-V-2": [
+[
+901,
+1399,
+"SA Selk'nam | Chile"
+],
+[
+1400,
+1532,
+"SA Selk'nam | Argentina"
+],
+[
+1533,
+1649,
+"SA Selk'nam | Chile"
+]
+],
+"Argentina#PY-12": [
+[
+1438,
+1491,
+"SA Tekohá (Guarani) | Liga Federal"
+],
+[
+1492,
+1499,
+"SA Qom | Argentina | Chaco"
+],
+[
+1500,
+1532,
+"SA Tekohá (Guarani) | Liga Federal"
+]
+],
+"Asir": [
+[
+1715,
+1782,
+"North Yemen"
+],
+[
+1783,
+1815,
+"HB c5 | Arabia"
+]
+],
+"Austria Hungary#AT-8": [
+[
+1688,
+1700,
+"Kingdom of Bavaria"
+]
+],
+"Austria Hungary#BA-SRP": [
+[
+840,
+999,
+"Bosnia-Herzegovina"
+],
+[
+1000,
+1526,
+"HR Croatia"
+]
+],
+"Austria Hungary#BA-SRP-2": [
+[
+840,
+1526,
+"HR Croatia"
+]
+],
+"Austria Hungary#CH-AI": [
+[
+1000,
+1000,
+"Switzerland"
+],
+[
+1492,
+1912,
+"Switzerland"
+]
+],
+"Austria Hungary#IT-GO": [
+[
+843,
+900,
+"Gorizia"
+]
+],
+"Austria Hungary#PL-SL": [
+[
+840,
+1018,
+"CZ Moravia"
+],
+[
+1019,
+1099,
+"Kraków"
+],
+[
+1100,
+1250,
+"CZ Moravia"
+],
+[
+1276,
+1278,
+"CZ Moravia"
+],
+[
+1279,
+1279,
+"Kraków"
+]
+],
+"Austria Hungary#RO-AR": [
+[
+840,
+1685,
+"Transylvania"
+]
+],
+"Austria Hungary#RO-NT": [
+[
+840,
+999,
+"Transylvania"
+],
+[
+1000,
+1099,
+"Romania"
+],
+[
+1100,
+1491,
+"Transylvania"
+],
+[
+1492,
+1685,
+"Romania"
+]
+],
+"Azerbaijani khanates": [
+[
+1813,
+1814,
+"Erivan"
+],
+[
+1815,
+1858,
+"Persia"
+]
+],
+"Azerbaijani khanates#AZ-QAZ": [
+[
+840,
+1200,
+"Erivan"
+],
+[
+1635,
+1635,
+"Erivan"
+],
+[
+1813,
+1827,
+"Erivan"
+],
+[
+1828,
+1858,
+"Persia"
+]
+],
+"Azerbaijani khanates#AZ-QAZ-2": [
+[
+840,
+1200,
+"Erivan"
+],
+[
+1635,
+1635,
+"Erivan"
+],
+[
+1813,
+1827,
+"Erivan"
+],
+[
+1828,
+1858,
+"Persia"
+]
+],
+"Balkh": [
+[
+1736,
+1737,
+"Afghanistan"
+]
+],
+"Bay of Kotor": [
+[
+1420,
+1462,
+"Montenegro 1878 gains"
+],
+[
+1463,
+1495,
+"Montenegro#ME-06"
+],
+[
+1496,
+1515,
+"Bosnia-Herzegovina"
+],
+[
+1516,
+1714,
+"Montenegro#ME-06"
+],
+[
+1716,
+1805,
+"Montenegro#ME-06"
+],
+[
+1807,
+1807,
+"Montenegro#ME-06"
+],
+[
+1808,
+1879,
+"Bosnia-Herzegovina"
+],
+[
+1880,
+1907,
+"Montenegro 1878 gains"
+]
+],
+"Bessarabia#MD-GA": [
+[
+1856,
+1877,
+"Southern Bessarabia"
+]
+],
+"Bessarabia#MD-GA-2": [
+[
+1856,
+1877,
+"Southern Bessarabia"
+]
+],
+"Bolivia": [
+[
+1400,
+1437,
+"SA Povos indígenas | Kingdom of Brazil | BR-RO"
+]
+],
+"Bolivia#BR-AC": [
+[
+1400,
+1532,
+"SA Povos indígenas | Bolivia | BO-N"
+],
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"Bolivian Litoral": [
+[
+1400,
+1437,
+"SA Chango | Bolivian Litoral"
+]
+],
+"British Raj#-99-X06~": [
+[
+840,
+848,
+"Xinjiang"
+],
+[
+849,
+1278,
+"IN Ladakh"
+],
+[
+1279,
+1500,
+"Xinjiang"
+],
+[
+1783,
+1799,
+"IN Ladakh"
+],
+[
+1800,
+1814,
+"Kashmir"
+],
+[
+1815,
+1815,
+"IN Ladakh"
+]
+],
+"British Raj#IN-AR": [
+[
+840,
+999,
+"Assam"
+],
+[
+1000,
+1814,
+"Tibet"
+],
+[
+1815,
+1815,
+"Assam"
+]
+],
+"British Raj#IN-DH": [
+[
+840,
+1199,
+"Maratha"
+],
+[
+1200,
+1300,
+"IN Gujarat"
+],
+[
+1492,
+1572,
+"IN Gujarat"
+],
+[
+1803,
+1815,
+"Maratha"
+]
+],
+"British Raj#IN-DH-2": [
+[
+840,
+1303,
+"IN Gujarat"
+],
+[
+1398,
+1572,
+"IN Gujarat"
+],
+[
+1803,
+1815,
+"Maratha"
+]
+],
+"British Raj#IN-DH-3": [
+[
+840,
+900,
+"IN Gujarat"
+],
+[
+1100,
+1300,
+"IN Gujarat"
+],
+[
+1492,
+1572,
+"IN Gujarat"
+],
+[
+1803,
+1815,
+"Maratha"
+]
+],
+"British Raj#IN-ML": [
+[
+840,
+1100,
+"Bengal Subah"
+],
+[
+1192,
+1205,
+"Bengal Subah"
+],
+[
+1279,
+1491,
+"Assam"
+],
+[
+1492,
+1539,
+"Bengal Subah"
+],
+[
+1554,
+1575,
+"Bengal Subah"
+],
+[
+1783,
+1783,
+"Bengal Subah"
+]
+],
+"British Raj#IN-MZ": [
+[
+840,
+999,
+"Bengal Subah"
+],
+[
+1000,
+1199,
+"Assam"
+],
+[
+1200,
+1529,
+"Upper Burma"
+],
+[
+1530,
+1539,
+"Bengal Subah"
+],
+[
+1554,
+1575,
+"Bengal Subah"
+],
+[
+1717,
+1802,
+"Upper Burma"
+]
+],
+"British Raj#IN-SK": [
+[
+840,
+999,
+"Nepal"
+],
+[
+1000,
+1278,
+"Bhutan"
+],
+[
+1279,
+1491,
+"Nepal"
+],
+[
+1492,
+1499,
+"Bhutan"
+],
+[
+1500,
+1529,
+"Nepal"
+],
+[
+1530,
+1539,
+"Bengal Subah"
+],
+[
+1554,
+1575,
+"Bengal Subah"
+],
+[
+1717,
+1802,
+"Bhutan"
+]
+],
+"British Raj#NP-NA": [
+[
+840,
+1100,
+"Nepal"
+],
+[
+1192,
+1199,
+"Nepal"
+],
+[
+1200,
+1200,
+"Bengal Subah"
+],
+[
+1530,
+1539,
+"Bengal Subah"
+],
+[
+1554,
+1575,
+"Bengal Subah"
+],
+[
+1783,
+1783,
+"Bengal Subah"
+]
+],
+"British Raj#PK-TA": [
+[
+1783,
+1814,
+"Peshawar"
+],
+[
+1815,
+1815,
+"Punjab"
+]
+],
+"CN Henan#CN-HE": [
+[
+1000,
+1126,
+"Manchu Empire"
+]
+],
+"CZ Moravia": [
+[
+999,
+999,
+"Bohemia"
+],
+[
+1000,
+1000,
+"AT Niederosterreich"
+]
+],
+"Calais": [
+[
+1558,
+1658,
+"Artois"
+]
+],
+"Canada#US-AK": [
+[
+1541,
+1543,
+"NA Inupiaq | Russian America"
+],
+[
+1600,
+1800,
+"NA Inupiaq | Russian America"
+]
+],
+"Carnatic#IN-TN": [
+[
+840,
+1800,
+"Andhra"
+]
+],
+"Chile#CL-AI-3": [
+[
+1400,
+1540,
+"SA Aónikenk (Tehuelche) | Chile"
+]
+],
+"Chile#CL-BI": [
+[
+1400,
+1400,
+"SA Wallmapu (Mapuche) | Chile"
+],
+[
+1492,
+1492,
+"SA Wallmapu (Mapuche) | Chile"
+],
+[
+1500,
+1540,
+"SA Wallmapu (Mapuche) | Chile"
+]
+],
+"Chile#CL-CO": [
+[
+1400,
+1540,
+"SA Diaguita | Chile"
+]
+],
+"Chile#CL-LL-2": [
+[
+1400,
+1540,
+"SA Chono | Chile#CL-LL-4"
+]
+],
+"Chile#CL-LL-3": [
+[
+1492,
+1492,
+"SA Chono | Chile#CL-LL-2"
+]
+],
+"Chile#CL-LR": [
+[
+1400,
+1400,
+"SA Wallmapu (Mapuche) | Chile"
+],
+[
+1492,
+1492,
+"SA Wallmapu (Mapuche) | Chile"
+],
+[
+1500,
+1540,
+"SA Wallmapu (Mapuche) | Chile"
+]
+],
+"Chile#CL-MA-3": [
+[
+1400,
+1540,
+"SA Yagán | Chile"
+]
+],
+"Colombia#CO-ARA": [
+[
+1400,
+1537,
+"SA Guahibo/Hiwi | Colombia"
+]
+],
+"Colombia#CO-CAU": [
+[
+1400,
+1537,
+"SA Emberá/Eperara/Épera | Colombia#CO-CAU-2"
+]
+],
+"Colombia#CO-CHO": [
+[
+1400,
+1537,
+"SA Emberá Dobidá | Colombia#CO-CHO"
+]
+],
+"Colombia#CO-COR": [
+[
+1400,
+1537,
+"SA Emberá Katío/Eyabida | Colombia"
+]
+],
+"Colombia#CO-GUA": [
+[
+1400,
+1491,
+"SA Povos indígenas | Colombia | BR-AM"
+],
+[
+1492,
+1499,
+"SA Baré | Venezuela"
+],
+[
+1500,
+1537,
+"SA Povos indígenas | Colombia | BR-AM"
+]
+],
+"Colombia#CO-LAG": [
+[
+1400,
+1537,
+"SA Wayúu | Colombia"
+]
+],
+"Colombia#PE-LOR": [
+[
+1400,
+1537,
+"SA Magüta/Ticuna | Colombia | CO-AMA"
+]
+],
+"Confederate States#US-AL": [
+[
+1607,
+1715,
+"NA Naniaho | Florida"
+]
+],
+"Confederate States#US-VA-2": [
+[
+1861,
+1864,
+"United States of America#US-MD"
+]
+],
+"Confederate States#US-VA-3": [
+[
+1861,
+1864,
+"United States of America#US-MD-2"
+]
+],
+"Confederate States#US-VA-4": [
+[
+1861,
+1864,
+"United States of America#US-MD-2"
+]
+],
+"Confederate States#US-VA-5": [
+[
+1861,
+1864,
+"United States of America#US-MD-2"
+]
+],
+"Dalmatia": [
+[
+1501,
+1699,
+"Bosnia-Herzegovina"
+],
+[
+1700,
+1700,
+"Illyria"
+],
+[
+1783,
+1796,
+"Illyria"
+],
+[
+1805,
+1808,
+"Illyria"
+],
+[
+1809,
+1812,
+"Austria Hungary"
+]
+],
+"Denmark#DE-SH": [
+[
+840,
+1912,
+"Duchy of Schleswig#DE-SH-2"
+]
+],
+"Denmark#DE-SH-2": [
+[
+840,
+1912,
+"Duchy of Schleswig#DE-SH"
+]
+],
+"Dubrovnik": [
+[
+1808,
+1879,
+"Bosnia-Herzegovina"
+],
+[
+1880,
+1907,
+"Montenegro 1878 gains"
+]
+],
+"Dubrovnik#HR-19": [
+[
+1800,
+1800,
+"Dalmatia"
+],
+[
+1808,
+1808,
+"Illyria"
+],
+[
+1809,
+1812,
+"Austria Hungary"
+]
+],
+"Duchy of Holstein": [
+[
+1203,
+1215,
+"Germany"
+],
+[
+1216,
+1222,
+"Kingdom of Hanover"
+]
+],
+"Duchy of Holstein#DE-NI": [
+[
+1203,
+1222,
+"Bremen-Verden"
+],
+[
+1650,
+1700,
+"Bremen-Verden"
+]
+],
+"Duchy of Parma": [
+[
+1512,
+1514,
+"Duchy of Modena"
+],
+[
+1521,
+1529,
+"Duchy of Modena"
+],
+[
+1530,
+1534,
+"Lombardy"
+]
+],
+"Duchy of Schleswig#DE-SH-2": [
+[
+1864,
+1864,
+"Denmark#DE-SH"
+],
+[
+1866,
+1900,
+"Denmark#DE-SH"
+]
+],
+"ES Navarra#ES-NA": [
+[
+1279,
+1500,
+"ES Zaragoza"
+]
+],
+"ES Navarra#ES-NA-2": [
+[
+1279,
+1500,
+"ES Zaragoza"
+]
+],
+"ES Tortosa": [
+[
+1081,
+1089,
+"Valencia"
+]
+],
+"Ecuador#EC-E": [
+[
+1400,
+1532,
+"SA Emberá/Eperara/Épera | Ecuador#EC-E"
+]
+],
+"Ecuador#EC-G": [
+[
+1400,
+1437,
+"SA Manteño-Huancavilca | Ecuador#EC-G"
+]
+],
+"Ecuador#EC-SE": [
+[
+1400,
+1437,
+"SA Manteño-Huancavilca | Ecuador"
+]
+],
+"Egyptian Syria": [
+[
+1174,
+1186,
+"IQ North"
+],
+[
+1229,
+1243,
+"IQ North"
+]
+],
+"Epirus": [
+[
+1912,
+1912,
+"Thessaly"
+]
+],
+"Erivan": [
+[
+1045,
+1064,
+"Kars Oblast"
+],
+[
+1828,
+1858,
+"Persia"
+]
+],
+"Erivan#AM-GR": [
+[
+1045,
+1200,
+"Azerbaijani khanates"
+],
+[
+1530,
+1537,
+"Azerbaijani khanates"
+],
+[
+1604,
+1605,
+"Azerbaijani khanates"
+],
+[
+1724,
+1734,
+"Azerbaijani khanates"
+],
+[
+1828,
+1858,
+"Persia"
+]
+],
+"France#ES-GI": [
+[
+1200,
+1275,
+"Catalonia"
+],
+[
+1276,
+1278,
+"Roussillon"
+],
+[
+1279,
+1462,
+"Catalonia"
+],
+[
+1493,
+1650,
+"Catalonia"
+]
+],
+"France#ES-GI-2": [
+[
+1200,
+1462,
+"Roussillon"
+],
+[
+1493,
+1650,
+"Roussillon"
+]
+],
+"France#FR-90": [
+[
+843,
+1647,
+"Franche-Comte"
+],
+[
+1648,
+1677,
+"Rhine Left"
+]
+],
+"Free City of Hamburg": [
+[
+1216,
+1222,
+"Kingdom of Hanover"
+]
+],
+"Free City of Lübeck": [
+[
+1203,
+1222,
+"Mecklenburg-Strelitz"
+]
+],
+"French Flanders#FR-59": [
+[
+843,
+1200,
+"Artois"
+]
+],
+"French India#IN-PY-3": [
+[
+1673,
+1800,
+"Andhra"
+]
+],
+"French Indochina#TH-23": [
+[
+840,
+1278,
+"Rattanakosin Kingdom"
+],
+[
+1279,
+1399,
+"Cambodia"
+],
+[
+1400,
+1880,
+"Rattanakosin Kingdom"
+]
+],
+"French Indochina#TH-34": [
+[
+840,
+999,
+"Siamese Laos"
+],
+[
+1000,
+1399,
+"Rattanakosin Kingdom"
+],
+[
+1400,
+1880,
+"Siamese Laos"
+]
+],
+"French Indochina#TH-43": [
+[
+840,
+1000,
+"Rattanakosin Kingdom"
+],
+[
+1001,
+1200,
+"Siamese Laos"
+],
+[
+1492,
+1649,
+"Rattanakosin Kingdom"
+],
+[
+1650,
+1778,
+"Siamese Laos"
+],
+[
+1779,
+1880,
+"Rattanakosin Kingdom"
+]
+],
+"French Indochina#TH-55": [
+[
+840,
+999,
+"Sainyabuli"
+],
+[
+1000,
+1099,
+"Lan Na"
+],
+[
+1100,
+1278,
+"Sainyabuli"
+],
+[
+1279,
+1491,
+"Lan Na"
+],
+[
+1492,
+1599,
+"Sainyabuli"
+],
+[
+1600,
+1649,
+"Lan Na"
+],
+[
+1650,
+1880,
+"Sainyabuli"
+]
+],
+"French Indochina#VN-30": [
+[
+840,
+1400,
+"VN Panduranga"
+]
+],
+"Germany#DE-MV": [
+[
+840,
+1814,
+"SwPom#DE-MV"
+]
+],
+"Germany#LT-KL": [
+[
+840,
+1099,
+"East Prussia"
+],
+[
+1100,
+1200,
+"Lithuania GD"
+],
+[
+1201,
+1529,
+"East Prussia"
+],
+[
+1530,
+1649,
+"Lithuania GD"
+],
+[
+1650,
+1656,
+"East Prussia"
+]
+],
+"Germany#LT-KL-2": [
+[
+840,
+1099,
+"East Prussia"
+],
+[
+1100,
+1200,
+"Lithuania GD"
+],
+[
+1201,
+1529,
+"East Prussia"
+],
+[
+1530,
+1649,
+"Lithuania GD"
+],
+[
+1650,
+1656,
+"East Prussia"
+]
+],
+"Germany#PL-SL": [
+[
+1100,
+1279,
+"Silesia"
+],
+[
+1715,
+1741,
+"Silesia"
+]
+],
+"Gibraltar": [
+[
+1013,
+1090,
+"ES Andalusia"
+],
+[
+1145,
+1461,
+"ES Andalusia"
+]
+],
+"Gorizia": [
+[
+1809,
+1812,
+"Austria Hungary"
+]
+],
+"Grand Duchy of Oldenburg#DE-SH": [
+[
+1000,
+1199,
+"Free City of Lübeck"
+],
+[
+1200,
+1200,
+"Duchy of Holstein"
+],
+[
+1715,
+1715,
+"Duchy of Holstein"
+],
+[
+1810,
+1810,
+"Duchy of Holstein"
+]
+],
+"Greece#GR-G": [
+[
+1393,
+1400,
+"Morea"
+]
+],
+"Greece#GR-L": [
+[
+1204,
+1279,
+"Tinos#GR-L"
+],
+[
+1393,
+1400,
+"Tinos#GR-L"
+]
+],
+"Guria": [
+[
+1829,
+1858,
+"Persia"
+]
+],
+"HB c0 | Angola#AO-CAB": [
+[
+1891,
+1900,
+"HB c0 | Congo Free State"
+]
+],
+"HB c0 | British Central Africa#MW-LK": [
+[
+1891,
+1912,
+"HB c0 | Portuguese East Africa"
+]
+],
+"HB c0 | British Central Africa#MW-LK-2": [
+[
+1891,
+1912,
+"HB c0 | Portuguese East Africa"
+]
+],
+"HB c163 | French West Africa": [
+[
+1650,
+1714,
+"HB c76 | French West Africa"
+],
+[
+1716,
+1800,
+"HB c362 | French West Africa"
+]
+],
+"HB c184 | Anglo-Egyptian Sudan": [
+[
+1366,
+1491,
+"HB c66 | Anglo-Egyptian Sudan"
+]
+],
+"HB c208 | Mauritania": [
+[
+1900,
+1900,
+"HB c208 | French West Africa"
+]
+],
+"HB c220 | French West Africa": [
+[
+1650,
+1714,
+"HB c76 | French West Africa"
+],
+[
+1716,
+1800,
+"HB c362 | French West Africa"
+]
+],
+"HB c292 | Gold Coast": [
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c292 | Gold Coast#GH-EP": [
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c292 | Togoland": [
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c350 | French West Africa": [
+[
+1600,
+1782,
+"HB c268 | Togoland"
+],
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c350 | Togoland": [
+[
+1600,
+1782,
+"HB c268 | Togoland"
+],
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c387 | Gold Coast": [
+[
+1815,
+1879,
+"Gold Coast GB"
+]
+],
+"HB c392 | French West Africa": [
+[
+1650,
+1714,
+"HB c76 | French West Africa"
+],
+[
+1716,
+1800,
+"HB c362 | French West Africa"
+]
+],
+"HB c404 | Gold Coast": [
+[
+1701,
+1714,
+"Gold Coast"
+]
+],
+"HB c404 | Togoland": [
+[
+1701,
+1714,
+"Gold Coast"
+]
+],
+"HB c412 | Gold Coast": [
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c427 | Gold Coast": [
+[
+1836,
+1879,
+"Gold Coast GB"
+]
+],
+"HB c431 | Gold Coast": [
+[
+1815,
+1879,
+"Gold Coast GB"
+]
+],
+"HB c440 | Togoland": [
+[
+1701,
+1714,
+"Togoland"
+],
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c452 | Togoland": [
+[
+1600,
+1782,
+"HB c268 | Togoland"
+],
+[
+1801,
+1814,
+"HB c268 | Togoland"
+]
+],
+"HB c74 | Ahal": [
+[
+1530,
+1650,
+"HB c33 | Ahal"
+]
+],
+"Hejaz": [
+[
+1815,
+1817,
+"Asir"
+],
+[
+1818,
+1839,
+"HB c5 | Hail"
+]
+],
+"Herat": [
+[
+840,
+900,
+"Persia"
+],
+[
+1208,
+1219,
+"Afghanistan"
+],
+[
+1279,
+1300,
+"Afghanistan"
+],
+[
+1588,
+1594,
+"Afghanistan"
+],
+[
+1595,
+1597,
+"Persia"
+]
+],
+"ID Lesser Sundas#ID-NT": [
+[
+840,
+1400,
+"Portuguese Timor"
+],
+[
+1815,
+1815,
+"Portuguese Timor"
+]
+],
+"IN Gujarat": [
+[
+1803,
+1815,
+"Maratha"
+]
+],
+"Illyria": [
+[
+1809,
+1812,
+"Austria Hungary"
+]
+],
+"Imereti": [
+[
+1810,
+1812,
+"Azerbaijani khanates"
+],
+[
+1813,
+1814,
+"Erivan"
+],
+[
+1815,
+1858,
+"Persia"
+]
+],
+"India": [
+[
+849,
+1491,
+"Persia"
+],
+[
+1492,
+1591,
+"PK Balochistan"
+],
+[
+1649,
+1649,
+"PK Balochistan"
+],
+[
+1650,
+1899,
+"Persia"
+],
+[
+1901,
+1912,
+"Persia"
+]
+],
+"Ionian Islands": [
+[
+1500,
+1796,
+"Greece"
+]
+],
+"Italy#CH-VS": [
+[
+840,
+842,
+"Valais"
+],
+[
+843,
+999,
+"Novara"
+],
+[
+1000,
+1491,
+"Valais"
+],
+[
+1492,
+1529,
+"Piedmont"
+],
+[
+1530,
+1534,
+"Valais"
+],
+[
+1545,
+1649,
+"Duchy of Parma"
+],
+[
+1706,
+1707,
+"Valais"
+],
+[
+1717,
+1719,
+"Valais"
+],
+[
+1798,
+1800,
+"Valais"
+]
+],
+"Italy#IT-BZ": [
+[
+840,
+999,
+"Switzerland"
+],
+[
+1000,
+1278,
+"Lombardy"
+],
+[
+1279,
+1491,
+"Switzerland"
+],
+[
+1492,
+1534,
+"Venetia"
+],
+[
+1545,
+1649,
+"Duchy of Parma"
+],
+[
+1706,
+1707,
+"Venetia"
+],
+[
+1717,
+1797,
+"Venetia"
+],
+[
+1798,
+1802,
+"Switzerland"
+],
+[
+1803,
+1804,
+"Trentino"
+],
+[
+1805,
+1815,
+"Lombardy"
+]
+],
+"Italy#IT-PV": [
+[
+840,
+842,
+"Piedmont"
+],
+[
+843,
+1534,
+"Lombardy"
+],
+[
+1545,
+1649,
+"Duchy of Parma"
+],
+[
+1706,
+1707,
+"Lombardy"
+],
+[
+1717,
+1719,
+"Lombardy"
+],
+[
+1798,
+1813,
+"Piedmont"
+]
+],
+"Italy#IT-TN": [
+[
+840,
+1534,
+"Venetia"
+],
+[
+1545,
+1649,
+"Duchy of Parma"
+],
+[
+1706,
+1707,
+"Venetia"
+],
+[
+1717,
+1815,
+"Venetia"
+]
+],
+"Italy#SI-006": [
+[
+840,
+842,
+"Illyria"
+],
+[
+843,
+1707,
+"Venetia"
+],
+[
+1717,
+1797,
+"Venetia"
+],
+[
+1798,
+1804,
+"Illyria"
+],
+[
+1805,
+1813,
+"Venetia"
+],
+[
+1814,
+1815,
+"Illyria"
+]
+],
+"Italy#SI-007": [
+[
+840,
+1707,
+"Gorizia"
+],
+[
+1717,
+1782,
+"Gorizia"
+],
+[
+1783,
+1797,
+"Venetia"
+],
+[
+1798,
+1804,
+"Gorizia"
+],
+[
+1805,
+1813,
+"Venetia"
+],
+[
+1814,
+1815,
+"Gorizia"
+]
+],
+"JO Jordan": [
+[
+1229,
+1243,
+"IQ North"
+]
+],
+"Kartli-Kakheti": [
+[
+1801,
+1812,
+"Azerbaijani khanates"
+],
+[
+1813,
+1814,
+"Erivan"
+],
+[
+1815,
+1858,
+"Persia"
+]
+],
+"Kingdom of Bavaria#DE-SN": [
+[
+1715,
+1800,
+"Bohemia"
+]
+],
+"Kingdom of Brazil": [
+[
+1532,
+1615,
+"SA Povos indígenas | Maranhao | BR-AM"
+],
+[
+1621,
+1715,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"Kingdom of Hanover#DE-HB": [
+[
+1700,
+1714,
+"Bremen-Verden"
+]
+],
+"Kraków": [
+[
+1783,
+1794,
+"Galicia 1772"
+],
+[
+1809,
+1814,
+"Galicia 1772"
+]
+],
+"Liga Federal": [
+[
+1438,
+1491,
+"SA Tekohá (Guarani) | Liga Federal"
+],
+[
+1492,
+1499,
+"SA Qom | Argentina | Chaco"
+],
+[
+1500,
+1532,
+"SA Tekohá (Guarani) | Liga Federal"
+]
+],
+"Lima": [
+[
+1400,
+1437,
+"SA Chimú | Peru"
+]
+],
+"Lima#PE-LIM": [
+[
+1400,
+1437,
+"SA Wari | Lima"
+]
+],
+"Lombardy": [
+[
+1545,
+1649,
+"Duchy of Parma"
+]
+],
+"Malaya#BN-TE": [
+[
+840,
+1000,
+"Sarawak"
+],
+[
+1200,
+1600,
+"Sarawak"
+]
+],
+"Malaya#ID-KB": [
+[
+840,
+1000,
+"ID Borneo"
+],
+[
+1200,
+1600,
+"ID Borneo"
+]
+],
+"Malaya#ID-KI": [
+[
+840,
+1000,
+"HB c40 | North Borneo#MY-12"
+],
+[
+1200,
+1600,
+"HB c40 | North Borneo#MY-12"
+]
+],
+"Manchu Empire#BT-GA": [
+[
+840,
+1719,
+"Tibet"
+]
+],
+"Manchu Empire#IN-AR": [
+[
+840,
+1715,
+"Tibet"
+]
+],
+"Manchu Empire#IN-LA": [
+[
+840,
+848,
+"Tibet"
+],
+[
+849,
+1719,
+"IN Ladakh"
+]
+],
+"Manchu Empire#IN-SK": [
+[
+840,
+1529,
+"Tibet"
+],
+[
+1530,
+1591,
+"Bhutan"
+],
+[
+1592,
+1648,
+"British Raj#IN-SK"
+],
+[
+1649,
+1719,
+"Bhutan"
+]
+],
+"Manchu Empire#RU-BU": [
+[
+840,
+1000,
+"Mongolia"
+],
+[
+1492,
+1690,
+"Mongolia"
+]
+],
+"Manchu Empire#RU-KYA": [
+[
+840,
+879,
+"Tuva"
+],
+[
+880,
+999,
+"HB c136 | RU Yenisei"
+],
+[
+1000,
+1100,
+"Tuva"
+],
+[
+1492,
+1649,
+"Tuva"
+],
+[
+1650,
+1714,
+"HB c136 | RU Yenisei"
+],
+[
+1715,
+1715,
+"Tuva"
+]
+],
+"Manchu Empire#RU-ZAB": [
+[
+840,
+937,
+"Mongolia"
+],
+[
+1492,
+1643,
+"RU Transbaikal"
+]
+],
+"Manchu Empire#VN-09": [
+[
+938,
+999,
+"CN Guangxi"
+],
+[
+1000,
+1200,
+"French Indochina"
+],
+[
+1650,
+1658,
+"CN Guangxi"
+],
+[
+1674,
+1679,
+"CN Guangxi"
+]
+],
+"Mexico#MX-BCN": [
+[
+1400,
+1400,
+"NA Cochimí | Mexico"
+],
+[
+1401,
+1499,
+"NA Kamia | Mexico"
+],
+[
+1500,
+1518,
+"NA Cochimí | Mexico"
+]
+],
+"Mexico#MX-BCN-2": [
+[
+1400,
+1518,
+"NA Guachimis | Mexico#MX-BCN"
+]
+],
+"Mexico#MX-BCS": [
+[
+1400,
+1518,
+"NA Cochimí | Mexico"
+]
+],
+"Mexico#MX-BCS-2": [
+[
+1400,
+1518,
+"NA Cochimí | Mexico#MX-BCS-2"
+]
+],
+"Mexico#MX-SON-2": [
+[
+1400,
+1518,
+"NA Papago | Mexico"
+]
+],
+"Mexico#MX-SON-3": [
+[
+1400,
+1518,
+"NA Cahitas | Mexico#MX-SON"
+]
+],
+"Monaco": [
+[
+843,
+1418,
+"Nice"
+]
+],
+"Montenegro#ME-06": [
+[
+1715,
+1715,
+"Montenegro 1878 gains"
+]
+],
+"NA Apache | United States of America": [
+[
+1607,
+1649,
+"NA Apache | Texas"
+],
+[
+1650,
+1815,
+"NA Apache | Mexico"
+]
+],
+"NA Apache | United States of America#MX-COA": [
+[
+1607,
+1649,
+"NA Coahuiltec | Texas"
+],
+[
+1650,
+1689,
+"NA Mescalero | Texas"
+],
+[
+1690,
+1693,
+"NA Apache | Mexico"
+],
+[
+1694,
+1714,
+"NA Mescalero | Texas"
+],
+[
+1715,
+1815,
+"NA Apache | Mexico"
+]
+],
+"NA Assiniboin | United States of America": [
+[
+1607,
+1669,
+"NA Assiniboin | Rupert's Land"
+],
+[
+1670,
+1800,
+"NA Assiniboin | Louisiana N | US-ND"
+]
+],
+"NA Atakapa | Louisiana S#US-LA": [
+[
+1400,
+1491,
+"Louisiana S#US-LA"
+]
+],
+"NA Athabaskan | Rupert's Land | CA-NT#CA-NT": [
+[
+1400,
+1869,
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-8"
+]
+],
+"NA Cahitas | Mexico#MX-SON": [
+[
+1400,
+1492,
+"Mexico#MX-SON-3"
+]
+],
+"NA Cochimí | Mexico#MX-BCS": [
+[
+1400,
+1518,
+"Mexico#MX-BCS"
+]
+],
+"NA Cochimí | Mexico#MX-BCS-2": [
+[
+1400,
+1492,
+"Mexico#MX-BCS-2"
+]
+],
+"NA Delaware | New Netherland#US-NY": [
+[
+1530,
+1613,
+"New Netherland#US-NY"
+]
+],
+"NA Eyaq | Canada": [
+[
+1600,
+1762,
+"NA Eyaq | Russian America"
+]
+],
+"NA Eyaq | Russian America#US-AK-10": [
+[
+1400,
+1491,
+"Russian America#US-AK-15"
+]
+],
+"NA Eyaq | Russian America#US-AK-8": [
+[
+1400,
+1491,
+"Russian America#US-AK-13"
+]
+],
+"NA Guachimis | Mexico#MX-BCN": [
+[
+1400,
+1518,
+"Mexico#MX-BCN-2"
+]
+],
+"NA Naniaho | Confederate States#US-AL": [
+[
+1607,
+1715,
+"NA Naniaho | Florida"
+]
+],
+"NA Naniaho | Florida#US-FL": [
+[
+1400,
+1563,
+"NA Chatot | Florida"
+]
+],
+"NA Nova França (vale do São Lourenço) | Canada#CA-QC-3": [
+[
+1650,
+1715,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC#CA-QC-3"
+]
+],
+"NA Papago | Mexico#MX-SON": [
+[
+1400,
+1400,
+"Mexico#MX-SON-2"
+],
+[
+1401,
+1499,
+"NA Yuma | Mexico#MX-SON"
+],
+[
+1500,
+1500,
+"Mexico#MX-SON-2"
+],
+[
+1501,
+1518,
+"NA Yuma | Mexico#MX-SON"
+]
+],
+"NA Povos indígenas | Canada | CA-ON": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | Canada | CA-ON#CA-ON": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | Canada | CA-QC": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | Canada | CA-QC#CA-QC": [
+[
+1400,
+1491,
+"NA Mi'kma'ki | Canada | CA-QC"
+],
+[
+1492,
+1529,
+"NA Abnaki | Canada"
+],
+[
+1530,
+1606,
+"NA Pennacook | United States of America"
+],
+[
+1607,
+1762,
+"NA Mi'kma'ki | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | Confederate States | US-TN": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+]
+],
+"NA Povos indígenas | Louisiana N | US-IA": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1790,
+1811,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1812,
+1837,
+"NA Omaha | Louisiana N | US-NE"
+]
+],
+"NA Povos indígenas | Louisiana N | US-KS": [
+[
+1400,
+1491,
+"NA Ute | Mexican Cession | US-CO"
+],
+[
+1493,
+1529,
+"NA Ute | Mexican Cession | US-CO"
+],
+[
+1601,
+1782,
+"NA Comanche | Louisiana N | US-OK"
+],
+[
+1783,
+1814,
+"NA Ute | Mexican Cession | US-CO"
+],
+[
+1815,
+1853,
+"NA Navaho | New Mexico"
+]
+],
+"NA Povos indígenas | Louisiana N | US-MO": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1790,
+1811,
+"NA Oto | Louisiana N | US-NE"
+]
+],
+"NA Povos indígenas | Louisiana N | US-MT": [
+[
+1400,
+1491,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1493,
+1529,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1815,
+1847,
+"United States of America#CA-BC"
+],
+[
+1848,
+1852,
+"NA Povos indígenas | Oregon | US-OR"
+],
+[
+1853,
+1863,
+"NA Flathead | Louisiana N | US-MT"
+]
+],
+"NA Povos indígenas | Louisiana N | US-ND": [
+[
+1400,
+1529,
+"NA Assiniboin | Louisiana N | US-ND"
+],
+[
+1530,
+1714,
+"NA Santee | United States of America | US-MN"
+],
+[
+1715,
+1782,
+"NA Crow | Louisiana N | US-MT"
+],
+[
+1783,
+1860,
+"NA Assiniboin | Louisiana N | US-ND"
+]
+],
+"NA Povos indígenas | Louisiana N | US-NE": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1790,
+1811,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1812,
+1853,
+"NA Omaha | Louisiana N | US-NE"
+]
+],
+"NA Povos indígenas | Louisiana N | US-OK": [
+[
+1400,
+1499,
+"NA Comanche | Louisiana N | US-OK"
+],
+[
+1500,
+1782,
+"NA Arapaho | Mexican Cession | US-CO"
+],
+[
+1783,
+1833,
+"NA Comanche | Louisiana N | US-OK"
+]
+],
+"NA Povos indígenas | Louisiana N | US-SD": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1790,
+1811,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1812,
+1860,
+"NA Omaha | Louisiana N | US-NE"
+]
+],
+"NA Povos indígenas | Louisiana N | US-WY": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1790,
+1811,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1812,
+1853,
+"NA Omaha | Louisiana N | US-NE"
+],
+[
+1854,
+1867,
+"NA Teton | Louisiana N | US-NE"
+]
+],
+"NA Povos indígenas | Louisiana S | US-AR": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1789,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1790,
+1811,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1812,
+1814,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1815,
+1818,
+"NA Chickasaw | Confederate States | US-TN"
+]
+],
+"NA Povos indígenas | Mexican Cession | US-CO": [
+[
+1400,
+1491,
+"NA Ute | Mexican Cession | US-CO"
+],
+[
+1493,
+1529,
+"NA Ute | Mexican Cession | US-CO"
+],
+[
+1601,
+1782,
+"NA Comanche | Louisiana N | US-OK"
+],
+[
+1783,
+1814,
+"NA Ute | Mexican Cession | US-CO"
+],
+[
+1815,
+1853,
+"NA Navaho | New Mexico"
+],
+[
+1854,
+1860,
+"NA Ute | Mexican Cession | US-CO"
+]
+],
+"NA Povos indígenas | Mexican Cession | US-NV": [
+[
+1400,
+1491,
+"NA Northern Paiute | Mexican Cession | US-NV"
+],
+[
+1493,
+1529,
+"NA Yavapai | New Mexico | US-AZ"
+],
+[
+1530,
+1597,
+"NA Zuni | New Mexico"
+],
+[
+1601,
+1847,
+"Alta California"
+],
+[
+1848,
+1860,
+"NA Yavapai | New Mexico | US-AZ"
+]
+],
+"NA Povos indígenas | Mexican Cession | US-UT": [
+[
+1401,
+1499,
+"NA Ute | Mexican Cession | US-UT"
+],
+[
+1501,
+1649,
+"NA Navaho | New Mexico | US-AZ"
+],
+[
+1716,
+1849,
+"NA Navaho | New Mexico | US-AZ"
+]
+],
+"NA Povos indígenas | New Mexico | US-AZ": [
+[
+1400,
+1491,
+"NA Northern Paiute | Mexican Cession | US-NV"
+],
+[
+1493,
+1529,
+"NA Yavapai | New Mexico | US-AZ"
+],
+[
+1530,
+1597,
+"NA Zuni | New Mexico"
+],
+[
+1601,
+1847,
+"Alta California"
+],
+[
+1848,
+1862,
+"NA Yavapai | New Mexico | US-AZ"
+]
+],
+"NA Povos indígenas | Old Northwest | US-IL": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+],
+[
+1791,
+1804,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1805,
+1808,
+"NA Povos indígenas | Old Northwest | US-MI"
+]
+],
+"NA Povos indígenas | Old Northwest | US-IN": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+],
+[
+1791,
+1799,
+"NA Menomini | Old Northwest | US-MI"
+]
+],
+"NA Povos indígenas | Old Northwest | US-MI": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+],
+[
+1791,
+1804,
+"NA Menomini | Old Northwest | US-MI"
+]
+],
+"NA Povos indígenas | Old Northwest | US-OH": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | Old Northwest | US-WI": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+],
+[
+1791,
+1804,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1805,
+1835,
+"NA Povos indígenas | Old Northwest | US-MI"
+]
+],
+"NA Povos indígenas | Oregon | US-ID": [
+[
+1400,
+1491,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1493,
+1529,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1815,
+1847,
+"United States of America#CA-BC"
+],
+[
+1848,
+1852,
+"NA Povos indígenas | Oregon | US-OR"
+],
+[
+1853,
+1862,
+"NA Flathead | Louisiana N | US-MT"
+]
+],
+"NA Povos indígenas | Oregon | US-OR": [
+[
+1400,
+1491,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1493,
+1529,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1815,
+1847,
+"United States of America#CA-BC"
+]
+],
+"NA Povos indígenas | Oregon | US-WA": [
+[
+1400,
+1491,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1493,
+1529,
+"NA Kalapuya | Oregon | US-OR"
+],
+[
+1815,
+1847,
+"United States of America#CA-BC"
+],
+[
+1848,
+1852,
+"NA Povos indígenas | Oregon | US-OR"
+]
+],
+"NA Povos indígenas | Oregon | US-WA#US-WA": [
+[
+1805,
+1912,
+"British Columbia"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT": [
+[
+1400,
+1491,
+"NA T'atsaot'ine | Rupert's Land | CA-NT"
+],
+[
+1493,
+1529,
+"NA T'atsaot'ine | Rupert's Land | CA-NT"
+],
+[
+1530,
+1615,
+"NA Athabaskan | Rupert's Land | CA-NT"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT": [
+[
+1400,
+1491,
+"Rupert's Land#CA-NU"
+],
+[
+1493,
+1529,
+"Rupert's Land#CA-NU"
+],
+[
+1670,
+1800,
+"Rupert's Land#CA-NU"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-2": [
+[
+1493,
+1529,
+"Rupert's Land#CA-NU-4"
+],
+[
+1670,
+1800,
+"Rupert's Land#CA-NU-4"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-3": [
+[
+1670,
+1800,
+"Rupert's Land#CA-NU-7"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-4": [
+[
+1400,
+1491,
+"Rupert's Land#CA-NU"
+],
+[
+1493,
+1529,
+"Rupert's Land#CA-NU"
+],
+[
+1670,
+1800,
+"Rupert's Land#CA-NU"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-5": [
+[
+1493,
+1529,
+"Rupert's Land#CA-NU-4"
+],
+[
+1670,
+1800,
+"Rupert's Land#CA-NU-4"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-6": [
+[
+1400,
+1491,
+"Rupert's Land#CA-NU"
+],
+[
+1493,
+1529,
+"Rupert's Land#CA-NU"
+],
+[
+1670,
+1800,
+"Rupert's Land#CA-NU"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-7": [
+[
+1400,
+1491,
+"Rupert's Land#CA-NU"
+],
+[
+1493,
+1529,
+"Rupert's Land#CA-NU"
+],
+[
+1670,
+1800,
+"Rupert's Land#CA-NU"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-8": [
+[
+1400,
+1869,
+"NA Athabaskan | Rupert's Land | CA-NT#CA-NT"
+]
+],
+"NA Povos indígenas | Rupert's Land | CA-YT": [
+[
+1400,
+1491,
+"NA T'atsaot'ine | Rupert's Land | CA-NT"
+],
+[
+1493,
+1529,
+"NA T'atsaot'ine | Rupert's Land | CA-NT"
+],
+[
+1530,
+1615,
+"NA Athabaskan | Rupert's Land | CA-NT"
+]
+],
+"NA Povos indígenas | United States of America | CA-ON": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | United States of America | CA-YT": [
+[
+1493,
+1529,
+"NA Eyaq | Russian America"
+],
+[
+1530,
+1782,
+"NA Athabaskan | Rupert's Land | CA-YT"
+],
+[
+1801,
+1869,
+"NA Athabaskan | Russian America"
+]
+],
+"NA Povos indígenas | United States of America | US-KY": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Povos indígenas | United States of America | US-KY#US-KY": [
+[
+1400,
+1491,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1492,
+1499,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1500,
+1529,
+"NA Oto | Louisiana N | US-NE"
+],
+[
+1716,
+1776,
+"NA Quapaw | Louisiana S | US-AR"
+],
+[
+1777,
+1789,
+"NA Quapaw | Louisiana N | US-MO"
+]
+],
+"NA Povos indígenas | United States of America | US-MN": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+],
+[
+1791,
+1804,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1805,
+1835,
+"NA Povos indígenas | Old Northwest | US-MI"
+],
+[
+1836,
+1848,
+"NA Povos indígenas | Old Northwest | US-WI"
+]
+],
+"NA Subarctic forest hunter-gatherers | Canada | CA-ON": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Subarctic forest hunter-gatherers | Canada | CA-ON#CA-ON": [
+[
+1400,
+1491,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1493,
+1529,
+"NA Menomini | Old Northwest | US-MI"
+],
+[
+1531,
+1649,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC#CA-QC-2": [
+[
+1650,
+1762,
+"NA Nova França (vale do São Lourenço) | Canada#CA-QC-2"
+]
+],
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC#CA-QC-3": [
+[
+1650,
+1762,
+"NA Nova França (vale do São Lourenço) | Canada#CA-QC-3"
+]
+],
+"NA Subarctic forest hunter-gatherers | Rupert's Land#CA-NU": [
+[
+1670,
+1869,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"NA Suspiaq | Russian America#US-AK-7": [
+[
+1492,
+1492,
+"Russian America#US-AK-20"
+]
+],
+"NA Yuma | Mexico#MX-SON": [
+[
+1400,
+1400,
+"NA Papago | Mexico#MX-SON"
+],
+[
+1500,
+1500,
+"NA Papago | Mexico#MX-SON"
+]
+],
+"Nova Scotia#CA-NS": [
+[
+1604,
+1762,
+"Cape Breton#CA-NS"
+]
+],
+"Nova Scotia#CA-NS-2": [
+[
+1604,
+1762,
+"Cape Breton"
+]
+],
+"Novara": [
+[
+1545,
+1649,
+"Duchy of Parma"
+]
+],
+"Oman#OM-MU": [
+[
+1000,
+1912,
+"Trucial Oman"
+]
+],
+"Oman#OM-MU-2": [
+[
+1000,
+1715,
+"Trucial Oman"
+],
+[
+1880,
+1900,
+"Trucial Oman"
+]
+],
+"Ottoman Empire#AM-SH": [
+[
+840,
+1044,
+"Erivan"
+],
+[
+1045,
+1064,
+"Kars Oblast"
+]
+],
+"Ottoman Empire#SA-10": [
+[
+840,
+1516,
+"HB c5 | Arabia"
+],
+[
+1715,
+1782,
+"North Yemen"
+],
+[
+1783,
+1815,
+"HB c5 | Arabia"
+]
+],
+"Ottoman Empire#TR-17": [
+[
+1279,
+1300,
+"East Thrace"
+]
+],
+"Ottoman Empire#TR-73": [
+[
+840,
+1020,
+"TR Diyarbakir"
+]
+],
+"PS Palestine": [
+[
+1229,
+1243,
+"IQ North"
+]
+],
+"Paraguay": [
+[
+1438,
+1491,
+"SA Tekohá (Guarani) | Liga Federal"
+],
+[
+1492,
+1499,
+"SA Qom | Argentina | Chaco"
+],
+[
+1500,
+1532,
+"SA Tekohá (Guarani) | Liga Federal"
+]
+],
+"Paraguay#PY-15": [
+[
+1438,
+1532,
+"SA Maká | Paraguay"
+]
+],
+"Persia#RU-DA": [
+[
+840,
+1200,
+"RU N Caucasus"
+],
+[
+1530,
+1537,
+"Azerbaijani khanates"
+],
+[
+1578,
+1605,
+"Azerbaijani khanates"
+],
+[
+1783,
+1800,
+"Azerbaijani khanates"
+]
+],
+"Persia#TR-30": [
+[
+840,
+999,
+"West Persia"
+],
+[
+1000,
+1020,
+"TR Van"
+],
+[
+1021,
+1200,
+"West Persia"
+]
+],
+"Persia#TR-76": [
+[
+840,
+1044,
+"Erivan"
+],
+[
+1045,
+1064,
+"Kars Oblast"
+]
+],
+"Persian Caspian": [
+[
+1210,
+1219,
+"Persia"
+]
+],
+"Peru#PE-ANC": [
+[
+1400,
+1437,
+"SA Chimú | Peru"
+]
+],
+"Peru#PE-ARE": [
+[
+1400,
+1437,
+"SA Wari | Peru"
+]
+],
+"Peru#PE-PUN": [
+[
+1400,
+1437,
+"SA Povos indígenas | Kingdom of Brazil | BR-RO"
+]
+],
+"Portugal#ES-H": [
+[
+1000,
+1146,
+"PT South"
+],
+[
+1200,
+1200,
+"PT South"
+]
+],
+"Portuguese Timor#TL-OE": [
+[
+840,
+1400,
+"ID Lesser Sundas#ID-NT"
+],
+[
+1815,
+1815,
+"ID Lesser Sundas#ID-NT"
+]
+],
+"RU North#RU-ARK": [
+[
+1100,
+1135,
+"Russian Empire"
+],
+[
+1200,
+1200,
+"Russian Empire"
+]
+],
+"RU Ryazan": [
+[
+884,
+900,
+"RU Chernozem"
+],
+[
+1101,
+1128,
+"RU Chernozem"
+]
+],
+"RU Ryazan#RU-RYA": [
+[
+884,
+1128,
+"RU Middle Volga"
+],
+[
+1200,
+1200,
+"RU Middle Volga"
+]
+],
+"Romania#RO-AB": [
+[
+840,
+1500,
+"Transylvania"
+]
+],
+"Romania#RO-CS": [
+[
+840,
+1491,
+"Banat"
+],
+[
+1492,
+1500,
+"Oltenia"
+]
+],
+"Royal Prussia": [
+[
+1308,
+1453,
+"Posen"
+]
+],
+"Royal Prussia#PL-WN": [
+[
+1100,
+1199,
+"Congress Poland"
+],
+[
+1200,
+1200,
+"East Prussia"
+]
+],
+"Rupert's Land#CA-NU": [
+[
+1670,
+1800,
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT"
+]
+],
+"Rupert's Land#CA-NU-10": [
+[
+1670,
+1869,
+"NA Povos indígenas | Canada | CA-QC"
+]
+],
+"Rupert's Land#CA-NU-16": [
+[
+1670,
+1869,
+"NA Subarctic forest hunter-gatherers | Canada | CA-QC"
+]
+],
+"Rupert's Land#CA-NU-4": [
+[
+1670,
+1800,
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-2"
+]
+],
+"Rupert's Land#CA-NU-7": [
+[
+1670,
+1869,
+"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-3"
+]
+],
+"Russian Empire#-99-X05~": [
+[
+840,
+1815,
+"Lower Syr"
+]
+],
+"Russian Empire#AF-BAL": [
+[
+840,
+1502,
+"Bukhara"
+],
+[
+1503,
+1505,
+"Balkh"
+],
+[
+1506,
+1509,
+"Bukhara"
+],
+[
+1510,
+1512,
+"Balkh"
+],
+[
+1513,
+1782,
+"Bukhara"
+],
+[
+1783,
+1814,
+"Balkh"
+],
+[
+1815,
+1815,
+"Bukhara"
+]
+],
+"Russian Empire#AF-BDS": [
+[
+840,
+1000,
+"Balkh"
+],
+[
+1001,
+1207,
+"HB c172 | Pamir"
+],
+[
+1208,
+1219,
+"Balkh"
+],
+[
+1220,
+1399,
+"HB c172 | Pamir"
+],
+[
+1400,
+1491,
+"Balkh"
+],
+[
+1492,
+1500,
+"HB c172 | Pamir"
+],
+[
+1501,
+1502,
+"Pamir"
+],
+[
+1503,
+1505,
+"HB c172 | Pamir"
+],
+[
+1506,
+1509,
+"Pamir"
+],
+[
+1510,
+1512,
+"HB c172 | Pamir"
+],
+[
+1513,
+1529,
+"Pamir"
+],
+[
+1530,
+1599,
+"Balkh"
+],
+[
+1600,
+1631,
+"HB c172 | Pamir"
+],
+[
+1650,
+1746,
+"HB c172 | Pamir"
+],
+[
+1747,
+1750,
+"Balkh"
+],
+[
+1751,
+1782,
+"HB c172 | Pamir"
+],
+[
+1783,
+1814,
+"Balkh"
+],
+[
+1815,
+1815,
+"HB c172 | Pamir"
+]
+],
+"Russian Empire#AZ-QUS": [
+[
+840,
+999,
+"RU N Caucasus"
+],
+[
+1000,
+1099,
+"Azerbaijani khanates"
+],
+[
+1100,
+1100,
+"RU N Caucasus"
+],
+[
+1101,
+1491,
+"Azerbaijani khanates"
+],
+[
+1492,
+1715,
+"RU N Caucasus"
+],
+[
+1813,
+1814,
+"Erivan"
+],
+[
+1815,
+1858,
+"Persia"
+]
+],
+"Russian Empire#CN-HL": [
+[
+840,
+1099,
+"CN Manchuria"
+],
+[
+1100,
+1199,
+"HB c2 | Amur"
+],
+[
+1200,
+1205,
+"CN Manchuria"
+],
+[
+1206,
+1368,
+"HB c2 | Amur"
+],
+[
+1369,
+1646,
+"CN Manchuria"
+]
+],
+"Russian Empire#CN-XJ": [
+[
+840,
+1218,
+"Xinjiang"
+],
+[
+1219,
+1219,
+"Kazakh Middle"
+],
+[
+1220,
+1529,
+"Xinjiang"
+],
+[
+1530,
+1599,
+"Kazakh Middle"
+],
+[
+1600,
+1631,
+"Xinjiang"
+],
+[
+1650,
+1758,
+"Xinjiang"
+],
+[
+1759,
+1782,
+"North Kyrgyz"
+],
+[
+1783,
+1814,
+"Xinjiang"
+],
+[
+1815,
+1815,
+"Semirechye"
+]
+],
+"Russian Empire#GE-SJ": [
+[
+840,
+1199,
+"Samtskhe"
+],
+[
+1200,
+1278,
+"Kars Oblast"
+],
+[
+1279,
+1599,
+"Imereti"
+],
+[
+1600,
+1715,
+"Samtskhe"
+],
+[
+1810,
+1812,
+"Azerbaijani khanates"
+],
+[
+1813,
+1814,
+"Erivan"
+],
+[
+1815,
+1858,
+"Persia"
+]
+],
+"Russian Empire#KP-13": [
+[
+840,
+1199,
+"HB c11 | Ussuri"
+],
+[
+1200,
+1205,
+"Korea"
+],
+[
+1206,
+1270,
+"HB c11 | Ussuri"
+],
+[
+1271,
+1500,
+"Korea"
+],
+[
+1501,
+1800,
+"HB c11 | Ussuri"
+]
+],
+"Russian Empire#MD-BD": [
+[
+840,
+999,
+"Bessarabia"
+],
+[
+1000,
+1000,
+"Yedisan"
+],
+[
+1001,
+1278,
+"Bessarabia"
+],
+[
+1279,
+1399,
+"Yedisan"
+],
+[
+1400,
+1529,
+"Bessarabia"
+],
+[
+1530,
+1714,
+"Yedisan"
+],
+[
+1715,
+1715,
+"Hetmanate R"
+]
+],
+"Russian Empire#PL-SL": [
+[
+840,
+1800,
+"Congress Poland"
+]
+],
+"Russian Empire#SE-BD": [
+[
+840,
+999,
+"Sweden–Norway"
+],
+[
+1000,
+1800,
+"Finland"
+]
+],
+"Russian Empire#TM-A": [
+[
+840,
+999,
+"Khiva"
+],
+[
+1000,
+1380,
+"HB c74 | Ahal"
+],
+[
+1381,
+1446,
+"Khiva"
+],
+[
+1447,
+1458,
+"HB c74 | Ahal"
+],
+[
+1459,
+1468,
+"Khiva"
+],
+[
+1469,
+1510,
+"HB c74 | Ahal"
+],
+[
+1511,
+1739,
+"Khiva"
+],
+[
+1740,
+1746,
+"HB c74 | Ahal"
+],
+[
+1747,
+1782,
+"Khiva"
+],
+[
+1783,
+1815,
+"HB c74 | Ahal"
+]
+],
+"Russian Empire#UA-61": [
+[
+840,
+900,
+"Tarnopol"
+],
+[
+1200,
+1200,
+"Tarnopol"
+],
+[
+1400,
+1568,
+"Tarnopol"
+],
+[
+1569,
+1782,
+"Right-bank Ukraine"
+],
+[
+1783,
+1792,
+"Tarnopol"
+]
+],
+"SA Ashaninka | Bolivia": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Aymara | Tarapaca": [
+[
+1884,
+1900,
+"SA Chango | Tacna and Arica"
+]
+],
+"SA Aónikenk (Tehuelche) | Argentina": [
+[
+1541,
+1649,
+"SA Aónikenk (Tehuelche) | Chile"
+]
+],
+"SA Aónikenk (Tehuelche) | Chile#CL-MA": [
+[
+1400,
+1540,
+"SA Selk'nam | Chile"
+]
+],
+"SA Caribbean hunter-gatherers | Venezuela | BR-PA": [
+[
+1700,
+1715,
+"SA Povos indígenas | Maranhao | BR-PA"
+]
+],
+"SA Chango | Tarapaca": [
+[
+1884,
+1900,
+"SA Chango | Tacna and Arica"
+]
+],
+"SA Chono | Chile#CL-LL": [
+[
+1492,
+1492,
+"Chile#CL-LL"
+]
+],
+"SA Chono | Chile#CL-LL-2": [
+[
+1492,
+1492,
+"Chile#CL-LL-3"
+]
+],
+"SA Chono | Chile#CL-LL-3": [
+[
+1492,
+1492,
+"Chile#CL-AI"
+]
+],
+"SA Chono | Chile#CL-LL-4": [
+[
+1400,
+1540,
+"Chile#CL-LL-2"
+]
+],
+"SA Emberá Katío/Eyabida | Colombia#CO-CUN": [
+[
+1400,
+1537,
+"SA Emberá Chamí | Colombia"
+]
+],
+"SA Emberá/Eperara/Épera | Colombia#CO-BOL": [
+[
+1400,
+1400,
+"SA Emberá Chamí | Colombia"
+],
+[
+1401,
+1499,
+"SA Zenú | Colombia"
+],
+[
+1500,
+1537,
+"SA Emberá Chamí | Colombia"
+]
+],
+"SA Emberá/Eperara/Épera | Colombia#CO-CAU": [
+[
+1400,
+1537,
+"SA Eperara Siapidara | Colombia#CO-CAU-2"
+]
+],
+"SA Emberá/Eperara/Épera | Colombia#CO-CAU-2": [
+[
+1400,
+1400,
+"Colombia#CO-CAU"
+],
+[
+1500,
+1537,
+"Colombia#CO-CAU"
+]
+],
+"SA Emberá/Eperara/Épera | Colombia#CO-CHO": [
+[
+1400,
+1537,
+"SA Emberá | Panama"
+]
+],
+"SA Emberá/Eperara/Épera | Colombia#CO-CHO-2": [
+[
+1400,
+1537,
+"SA Emberá Dobidá | Colombia#CO-CHO"
+]
+],
+"SA Emberá/Eperara/Épera | Colombia#CO-CUN": [
+[
+1400,
+1537,
+"SA Emberá Chamí | Colombia"
+]
+],
+"SA Emberá/Eperara/Épera | Panama": [
+[
+1501,
+1509,
+"Panama"
+]
+],
+"SA Emberá/Eperara/Épera | Panama#PA-5": [
+[
+1501,
+1509,
+"Panama"
+]
+],
+"SA Emberá/Eperara/Épera | Panama#PA-EM": [
+[
+1501,
+1509,
+"Panama"
+]
+],
+"SA Eperara Siapidara | Colombia#CO-CAU": [
+[
+1400,
+1537,
+"SA Emberá/Eperara/Épera | Colombia"
+]
+],
+"SA Eperara Siapidara | Colombia#CO-CAU-2": [
+[
+1400,
+1537,
+"SA Emberá/Eperara/Épera | Colombia#CO-CAU"
+]
+],
+"SA Eperara Siapidara | Colombia#CO-HUI": [
+[
+1400,
+1400,
+"SA Emberá/Eperara/Épera | Colombia"
+],
+[
+1401,
+1499,
+"SA Nasa | Colombia"
+],
+[
+1500,
+1537,
+"SA Emberá/Eperara/Épera | Colombia"
+]
+],
+"SA Huni Kuin | Bolivia": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Huni Kuin | Kingdom of Brazil": [
+[
+1532,
+1615,
+"SA Povos indígenas | Maranhao | BR-AM"
+],
+[
+1621,
+1715,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Kaingang | Kingdom of Brazil | BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Kalina/Kariña | British Guiana#SR-NI": [
+[
+1400,
+1526,
+"SA Lokono (Arawak) | Dutch Guiana"
+]
+],
+"SA Kalina/Kariña | Dutch Guiana": [
+[
+1400,
+1526,
+"SA Lokono (Arawak) | Dutch Guiana"
+]
+],
+"SA Kalina/Kariña | Dutch Guiana#FR-GF": [
+[
+1650,
+1715,
+"SA Kalina/Kariña | French Guiana"
+]
+],
+"SA Karijona | Colombia | CO-AMA": [
+[
+1401,
+1499,
+"SA Juhup-Yuju/Yuhupdëh | Colombia | CO-VAU"
+]
+],
+"SA Kichwa del Río Napo | Peru": [
+[
+1401,
+1499,
+"SA Yihamwo (Yagua) | Peru"
+]
+],
+"SA Kichwa | Ecuador#EC-L": [
+[
+1400,
+1437,
+"SA Paltas | Ecuador"
+]
+],
+"SA Madija | Bolivia": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Madija | Kingdom of Brazil": [
+[
+1532,
+1615,
+"SA Povos indígenas | Maranhao | BR-AM"
+],
+[
+1621,
+1715,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Manteño-Huancavilca | Ecuador#EC-G": [
+[
+1400,
+1400,
+"Ecuador#EC-G"
+]
+],
+"SA Mashco Piro | Bolivia": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Mashco Piro | Bolivia#BR-AC": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Mbya | Kingdom of Brazil | BR-MS": [
+[
+1650,
+1715,
+"SA Mbya | Paraguay"
+]
+],
+"SA Mbya | Kingdom of Brazil | BR-PR#BR-PR": [
+[
+1400,
+1400,
+"SA Povos indígenas | Kingdom of Brazil | BR-PR#BR-PR"
+],
+[
+1500,
+1647,
+"SA Povos indígenas | Kingdom of Brazil | BR-PR#BR-PR"
+]
+],
+"SA Mbya | Kingdom of Brazil | BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Mbya | Kingdom of Brazil | BR-SP#BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Mbya | Kingdom of Brazil | BR-SP#BR-SP-2": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Ofaié | Kingdom of Brazil | BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Pemón | Venezuela#GY-PT": [
+[
+1400,
+1400,
+"SA Patamona/Ingarikó | Venezuela"
+],
+[
+1401,
+1499,
+"SA Macuxi | Venezuela"
+],
+[
+1500,
+1526,
+"SA Patamona/Ingarikó | Venezuela"
+]
+],
+"SA Pemón | Venezuela#GY-UD": [
+[
+1400,
+1400,
+"SA Patamona/Ingarikó | Venezuela"
+],
+[
+1401,
+1499,
+"SA Macuxi | Venezuela"
+],
+[
+1500,
+1526,
+"SA Patamona/Ingarikó | Venezuela"
+]
+],
+"SA Povos indígenas | Argentina | BR-RS": [
+[
+1400,
+1532,
+"SA Charrúa | Liga Federal"
+],
+[
+1533,
+1679,
+"SA Charrúa | Rio Grande do Sul | BR-RS"
+],
+[
+1701,
+1736,
+"SA Charrúa | Liga Federal"
+]
+],
+"SA Povos indígenas | Argentina | Chaco": [
+[
+1400,
+1491,
+"SA Weenhayek/Wichí | Argentina | Chaco"
+],
+[
+1492,
+1499,
+"SA Vilela | Argentina"
+],
+[
+1500,
+1532,
+"SA Weenhayek/Wichí | Argentina | Chaco"
+],
+[
+1533,
+1599,
+"SA Vilela | Argentina"
+]
+],
+"SA Povos indígenas | Argentina | Pampa": [
+[
+1400,
+1599,
+"SA Günün a atük (Günün a küna) | Argentina | Pampa"
+]
+],
+"SA Povos indígenas | Argentina | Patagonia": [
+[
+1400,
+1599,
+"SA Aónikenk (Tehuelche) | Argentina | Patagonia"
+]
+],
+"SA Povos indígenas | Argentina | Patagonia#AR-Z": [
+[
+1400,
+1599,
+"SA Aónikenk (Tehuelche) | Argentina | Patagonia"
+]
+],
+"SA Povos indígenas | Argentina | Uruguay": [
+[
+1400,
+1679,
+"SA Bohanes | Uruguay | Uruguay"
+]
+],
+"SA Povos indígenas | Bolivia | BO-N": [
+[
+1719,
+1775,
+"SA Povos indígenas | Maranhao | BR-AM"
+],
+[
+1776,
+1810,
+"SA Pacahuara | Bolivia | BO-N"
+],
+[
+1811,
+1901,
+"Bolivia"
+]
+],
+"SA Povos indígenas | Bolivia | BR-MS": [
+[
+1400,
+1532,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MS"
+],
+[
+1533,
+1777,
+"SA Ishir Ybytoso | Bolivia"
+]
+],
+"SA Povos indígenas | Bolivia | PE-MDD": [
+[
+1401,
+1499,
+"SA Esse ejja | Bolivia | PE-MDD"
+],
+[
+1500,
+1529,
+"Peru#PE-PUN"
+],
+[
+1701,
+1782,
+"SA Harakbut | Peru | PE-MDD"
+],
+[
+1783,
+1879,
+"Peru#PE-PUN"
+],
+[
+1880,
+1901,
+"SA Esse ejja | Bolivia | PE-MDD"
+]
+],
+"SA Povos indígenas | Chile | Araucania": [
+[
+1400,
+1400,
+"SA Wallmapu (Mapuche) | Chile"
+],
+[
+1492,
+1492,
+"SA Wallmapu (Mapuche) | Chile"
+],
+[
+1500,
+1540,
+"SA Wallmapu (Mapuche) | Chile"
+]
+],
+"SA Povos indígenas | Chile | Neuquen": [
+[
+1400,
+1499,
+"SA Wallmapu (Mapuche) | Argentina | Neuquen"
+],
+[
+1501,
+1540,
+"SA Wallmapu (Mapuche) | Argentina | Neuquen"
+],
+[
+1599,
+1599,
+"SA Wallmapu (Mapuche) | Chile | Araucania"
+]
+],
+"SA Povos indígenas | Colombia | CO-AMA": [
+[
+1701,
+1738,
+"SA Karijona | Colombia | CO-CAQ"
+],
+[
+1739,
+1776,
+"Colombia"
+],
+[
+1777,
+1782,
+"SA Karijona | Colombia | CO-CAQ"
+],
+[
+1783,
+1866,
+"Colombia"
+]
+],
+"SA Povos indígenas | Colombia | CO-CAQ": [
+[
+1701,
+1738,
+"SA Karijona | Colombia | CO-CAQ"
+],
+[
+1739,
+1776,
+"Colombia"
+],
+[
+1777,
+1782,
+"SA Karijona | Colombia | CO-CAQ"
+],
+[
+1783,
+1869,
+"Colombia"
+]
+],
+"SA Povos indígenas | Colombia | CO-VAU": [
+[
+1701,
+1738,
+"SA Karijona | Colombia | CO-CAQ"
+],
+[
+1739,
+1776,
+"Colombia"
+],
+[
+1777,
+1782,
+"SA Karijona | Colombia | CO-CAQ"
+],
+[
+1783,
+1869,
+"Colombia"
+]
+],
+"SA Povos indígenas | Dutch Brazil | BR-AL": [
+[
+1535,
+1569,
+"SA Povos indígenas | Dutch Brazil | BR-PE"
+]
+],
+"SA Povos indígenas | French Guiana | BR-AP": [
+[
+1616,
+1757,
+"SA Lokono (Arawak) | Maranhao | BR-AP"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-DF": [
+[
+1719,
+1726,
+"SA Ãwa | Kingdom of Brazil | BR-TO"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-ES": [
+[
+1534,
+1534,
+"SA Puri | Kingdom of Brazil | BR-ES"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-GO": [
+[
+1719,
+1726,
+"SA Ãwa | Kingdom of Brazil | BR-TO"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-MS": [
+[
+1719,
+1726,
+"SA Ãwa | Kingdom of Brazil | BR-TO"
+],
+[
+1727,
+1777,
+"SA Boe | Kingdom of Brazil | BR-MS"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-PR": [
+[
+1400,
+1647,
+"SA Mbya | Kingdom of Brazil | BR-PR"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-PR#BR-PR": [
+[
+1400,
+1647,
+"SA Mbya | Kingdom of Brazil | BR-PR"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-RJ": [
+[
+1400,
+1564,
+"SA Puri | Kingdom of Brazil | BR-RJ"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-RO": [
+[
+1719,
+1775,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-SC": [
+[
+1400,
+1657,
+"SA Mbya | Kingdom of Brazil | BR-SC"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-SC#BR-SC": [
+[
+1400,
+1657,
+"SA Mbya | Kingdom of Brazil | BR-SC"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-SE": [
+[
+1535,
+1569,
+"SA Povos indígenas | Dutch Brazil | BR-PE"
+],
+[
+1570,
+1590,
+"SA Povos indígenas | Bahia | BR-BA"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-SP#BR-SP": [
+[
+1400,
+1531,
+"SA Mbya | Kingdom of Brazil | BR-SP#BR-SP"
+],
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-SP#BR-SP-2": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | BR-TO": [
+[
+1719,
+1726,
+"SA Ãwa | Kingdom of Brazil | BR-TO"
+],
+[
+1727,
+1733,
+"SA Povos indígenas | Maranhao | BR-MA"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | Uruguay": [
+[
+1400,
+1491,
+"SA Charrúa | Rio Grande do Sul | BR-RS"
+],
+[
+1493,
+1679,
+"SA Charrúa | Rio Grande do Sul | BR-RS"
+],
+[
+1701,
+1715,
+"SA Charrúa | Uruguay | Uruguay"
+]
+],
+"SA Povos indígenas | Kingdom of Brazil | Uruguay#UY-RV": [
+[
+1400,
+1715,
+"SA Charrúa | Rio Grande do Sul | BR-RS"
+]
+],
+"SA Povos indígenas | Maranhao | BR-AP": [
+[
+1616,
+1757,
+"SA Lokono (Arawak) | Maranhao | BR-AP"
+]
+],
+"SA Povos indígenas | Maranhao | BR-RR": [
+[
+1696,
+1774,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Povos indígenas | Paraguay | Chaco": [
+[
+1400,
+1491,
+"SA Qom | Argentina | Chaco"
+],
+[
+1493,
+1532,
+"SA Qom | Argentina | Chaco"
+],
+[
+1533,
+1599,
+"SA Maká | Paraguay"
+]
+],
+"SA Povos indígenas | Peru | PE-MDD": [
+[
+1401,
+1499,
+"SA Esse ejja | Bolivia | PE-MDD"
+],
+[
+1500,
+1529,
+"Peru#PE-PUN"
+],
+[
+1701,
+1782,
+"SA Harakbut | Peru | PE-MDD"
+],
+[
+1783,
+1879,
+"Peru#PE-PUN"
+],
+[
+1880,
+1901,
+"SA Esse ejja | Bolivia | PE-MDD"
+]
+],
+"SA Povos indígenas | Rio Grande do Sul | BR-RS": [
+[
+1400,
+1695,
+"SA Mbya | Rio Grande do Sul | BR-RS"
+],
+[
+1700,
+1736,
+"SA Mbya | Rio Grande do Sul | BR-RS"
+]
+],
+"SA Povos indígenas | Uruguay | Uruguay": [
+[
+1400,
+1679,
+"SA Charrúa | Uruguay | Uruguay"
+]
+],
+"SA Povos indígenas | Uruguay | Uruguay#UY-CO": [
+[
+1400,
+1679,
+"SA Charrúa | Uruguay | Uruguay"
+]
+],
+"SA Povos indígenas | Uruguay | Uruguay#UY-MA": [
+[
+1400,
+1679,
+"SA Charrúa | Uruguay | Uruguay"
+]
+],
+"SA Povos indígenas | Uruguay | Uruguay#UY-RO": [
+[
+1400,
+1679,
+"SA Charrúa | Uruguay | Uruguay"
+]
+],
+"SA Povos indígenas | Venezuela | BR-PA": [
+[
+1700,
+1715,
+"SA Povos indígenas | Maranhao | BR-PA"
+]
+],
+"SA Povos indígenas | Venezuela | BR-RR": [
+[
+1696,
+1774,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Puri | Kingdom of Brazil | BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Quechua | Argentina": [
+[
+1400,
+1437,
+"SA Chichas | Argentina"
+],
+[
+1438,
+1491,
+"SA Diaguita | Argentina"
+],
+[
+1492,
+1499,
+"SA Qom | Argentina | Chaco"
+],
+[
+1500,
+1532,
+"SA Moqoit | Argentina"
+]
+],
+"SA Quechua | Tacna and Arica": [
+[
+1400,
+1437,
+"SA Aymara | Tacna and Arica"
+]
+],
+"SA Quechua | Tarapaca": [
+[
+1400,
+1437,
+"SA Aymara | Tarapaca"
+],
+[
+1884,
+1900,
+"SA Chango | Tacna and Arica"
+]
+],
+"SA Sapara | Ecuador#EC-Y": [
+[
+1400,
+1400,
+"SA Kichwa (Amazónico) | Ecuador"
+],
+[
+1500,
+1532,
+"SA Kichwa (Amazónico) | Ecuador"
+]
+],
+"SA Selk'nam | Argentina": [
+[
+901,
+1399,
+"SA Selk'nam | Chile"
+],
+[
+1533,
+1649,
+"SA Selk'nam | Chile"
+]
+],
+"SA Selk'nam | Argentina#AR-V": [
+[
+901,
+1399,
+"SA Selk'nam | Chile"
+],
+[
+1533,
+1649,
+"SA Selk'nam | Chile"
+]
+],
+"SA Selk'nam | Chile#CL-MA": [
+[
+1400,
+1540,
+"SA Aónikenk (Tehuelche) | Chile"
+]
+],
+"SA Shawanaua | Kingdom of Brazil": [
+[
+1532,
+1615,
+"SA Povos indígenas | Maranhao | BR-AM"
+],
+[
+1621,
+1715,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Tekohá (Guarani) | Argentina | BR-RS": [
+[
+1650,
+1700,
+"SA Mbya | Rio Grande do Sul | BR-RS"
+]
+],
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-ES": [
+[
+1534,
+1534,
+"SA Povos indígenas | Kingdom of Brazil | BR-ES"
+]
+],
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-SP": [
+[
+1534,
+1564,
+"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+]
+],
+"SA Tekohá (Guarani) | Rio Grande do Sul | BR-RS": [
+[
+1650,
+1700,
+"SA Mbya | Rio Grande do Sul | BR-RS"
+]
+],
+"SA Uru | Tarapaca": [
+[
+1884,
+1900,
+"SA Chango | Tacna and Arica"
+]
+],
+"SA Wallmapu (Mapuche) | Argentina": [
+[
+1400,
+1400,
+"SA Günün a atük (Günün a küna) | Argentina"
+],
+[
+1500,
+1532,
+"SA Günün a atük (Günün a küna) | Argentina"
+]
+],
+"SA Wallmapu (Mapuche) | Argentina#AR-D": [
+[
+1400,
+1400,
+"SA Rankülche | Argentina"
+],
+[
+1500,
+1532,
+"SA Rankülche | Argentina"
+]
+],
+"SA Wapishana/Wapixana | British Guiana#GY-PT": [
+[
+1400,
+1400,
+"SA Macuxi | British Guiana"
+],
+[
+1500,
+1526,
+"SA Macuxi | British Guiana"
+]
+],
+"SA Wapishana/Wapixana | Venezuela#GY-PT": [
+[
+1400,
+1400,
+"SA Macuxi | British Guiana"
+],
+[
+1500,
+1526,
+"SA Macuxi | British Guiana"
+]
+],
+"SA Warao | Venezuela#VE-N": [
+[
+1400,
+1526,
+"Venezuela#VE-N"
+]
+],
+"SA Wari | Peru#PE-LAM": [
+[
+1400,
+1437,
+"SA Chimú | Peru"
+]
+],
+"SA Wari | Peru#PE-PIU": [
+[
+1400,
+1437,
+"SA Chimú | Peru"
+]
+],
+"SA Yagán | Chile#CL-MA": [
+[
+1400,
+1540,
+"Chile#CL-MA-2"
+]
+],
+"SA Yagán | Chile#CL-MA-2": [
+[
+1492,
+1492,
+"SA Selk'nam | Chile"
+]
+],
+"SA Yaminawá | Bolivia": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Yaminawá | Bolivia#PE-UCA": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Yaminawá | Kingdom of Brazil": [
+[
+1532,
+1615,
+"SA Povos indígenas | Maranhao | BR-AM"
+],
+[
+1621,
+1715,
+"SA Povos indígenas | Maranhao | BR-AM"
+]
+],
+"SA Yine | Bolivia": [
+[
+1776,
+1782,
+"Kingdom of Brazil"
+],
+[
+1783,
+1810,
+"SA Amahuaca | Peru"
+]
+],
+"SA Zenú | Colombia#CO-COR": [
+[
+1400,
+1400,
+"SA Emberá Katío/Eyabida | Colombia"
+],
+[
+1500,
+1500,
+"SA Emberá Katío/Eyabida | Colombia"
+]
+],
+"Samtskhe": [
+[
+1829,
+1858,
+"Persia"
+]
+],
+"Serbia#RS-04": [
+[
+840,
+1400,
+"Habsburg Serbia"
+],
+[
+1717,
+1717,
+"Banat"
+],
+[
+1718,
+1738,
+"Habsburg Serbia"
+]
+],
+"Spain#-99-X13~": [
+[
+840,
+1912,
+"Cuba"
+]
+],
+"Spain#-99-X13~-2": [
+[
+840,
+1912,
+"Cuba"
+]
+],
+"Spain#ES-AB": [
+[
+1000,
+1084,
+"ES Toledo"
+]
+],
+"Spain#ES-CE": [
+[
+840,
+1912,
+"Morocco"
+]
+],
+"State of Buenos Aires": [
+[
+1438,
+1491,
+"SA Tekohá (Guarani) | Liga Federal"
+],
+[
+1492,
+1499,
+"SA Qom | Argentina | Chaco"
+],
+[
+1500,
+1532,
+"SA Tekohá (Guarani) | Liga Federal"
+]
+],
+"SwPom South#DE-MV-2": [
+[
+840,
+1650,
+"Germany"
+],
+[
+1720,
+1814,
+"SwPom#DE-MV"
+]
+],
+"SwPom#DE-MV": [
+[
+840,
+1650,
+"Germany"
+]
+],
+"Swedish Baltic": [
+[
+1583,
+1600,
+"LV Livonia"
+]
+],
+"TR Cilicia": [
+[
+1071,
+1079,
+"Ottoman Empire"
+]
+],
+"TR Hatay": [
+[
+1071,
+1079,
+"Ottoman Empire"
+],
+[
+1080,
+1083,
+"TR Cilicia"
+]
+],
+"TR Urfa": [
+[
+1071,
+1084,
+"TR Diyarbakir"
+],
+[
+1174,
+1186,
+"IQ North"
+],
+[
+1229,
+1243,
+"IQ North"
+]
+],
+"Tacna and Arica": [
+[
+1400,
+1437,
+"SA Wari | Peru"
+]
+],
+"Tacna and Arica#CL-AP": [
+[
+1400,
+1437,
+"SA Chango | Tarapaca"
+]
+],
+"Tarapaca": [
+[
+1400,
+1437,
+"SA Chango | Tarapaca"
+],
+[
+1884,
+1900,
+"SA Chango | Tacna and Arica"
+]
+],
+"Tashkent#UZ-SI": [
+[
+840,
+1100,
+"Khujand"
+],
+[
+1279,
+1708,
+"Khujand"
+],
+[
+1709,
+1715,
+"Samarkand"
+],
+[
+1723,
+1745,
+"Samarkand"
+]
+],
+"Tinos#GR-L": [
+[
+1204,
+1206,
+"Greece#GR-L"
+],
+[
+1405,
+1714,
+"Greece#GR-L"
+]
+],
+"Trebizond": [
+[
+1071,
+1184,
+"Ottoman Empire"
+]
+],
+"Tuscany#IT-AR": [
+[
+840,
+842,
+"Romagna"
+],
+[
+1492,
+1815,
+"Romagna"
+]
+],
+"Tuva": [
+[
+840,
+879,
+"HB c136 | RU Irkutsk"
+],
+[
+880,
+999,
+"HB c195 | RU Yenisei"
+],
+[
+1000,
+1000,
+"Mongolia"
+],
+[
+1141,
+1199,
+"RU Altai"
+],
+[
+1200,
+1218,
+"Mongolia"
+],
+[
+1220,
+1400,
+"Mongolia"
+],
+[
+1700,
+1700,
+"HB c195 | RU Yenisei"
+]
+],
+"Tyrol": [
+[
+1688,
+1700,
+"Kingdom of Bavaria"
+]
+],
+"UA Donbas": [
+[
+840,
+848,
+"RU Kuban"
+]
+],
+"UA Kharkiv": [
+[
+840,
+848,
+"RU Kuban"
+]
+],
+"UA Kherson": [
+[
+840,
+848,
+"RU Kuban"
+]
+],
+"UA Kherson#UA-65": [
+[
+840,
+848,
+"RU Kuban"
+],
+[
+1362,
+1774,
+"UA Zaporozhia"
+]
+],
+"UA Kirovohrad": [
+[
+840,
+848,
+"RU Kuban"
+]
+],
+"UA Sumy": [
+[
+840,
+848,
+"RU Kuban"
+]
+],
+"UA Zaporozhia": [
+[
+840,
+848,
+"RU Kuban"
+]
+],
+"Umbria#IT-PG": [
+[
+840,
+842,
+"Marche and Umbria"
+],
+[
+1100,
+1197,
+"Marche and Umbria"
+],
+[
+1809,
+1813,
+"Marche and Umbria"
+]
+],
+"United States of America#CA-BC": [
+[
+1607,
+1782,
+"NA Eyaq | Russian America"
+],
+[
+1783,
+1800,
+"British Columbia"
+]
+],
+"United States of America#CA-MB": [
+[
+1607,
+1669,
+"NA Assiniboin | Rupert's Land"
+],
+[
+1670,
+1800,
+"NA Assiniboin | Louisiana N | US-ND"
+]
+],
+"United States of America#CA-SK": [
+[
+1607,
+1669,
+"NA Assiniboin | Rupert's Land"
+],
+[
+1670,
+1800,
+"NA Assiniboin | Louisiana N | US-ND"
+]
+],
+"United States of America#MX-CHH": [
+[
+1607,
+1649,
+"NA Apache | Texas"
+],
+[
+1650,
+1815,
+"NA Apache | Mexico"
+]
+],
+"United States of America#MX-COA": [
+[
+1607,
+1649,
+"NA Coahuiltec | Texas"
+],
+[
+1650,
+1689,
+"NA Mescalero | Texas"
+],
+[
+1690,
+1693,
+"NA Apache | Mexico"
+],
+[
+1694,
+1714,
+"NA Mescalero | Texas"
+],
+[
+1715,
+1815,
+"NA Apache | Mexico"
+]
+],
+"United States of America#US-MD": [
+[
+1861,
+1864,
+"Confederate States#US-VA-2"
+]
+],
+"United States of America#US-MD-2": [
+[
+1861,
+1864,
+"Confederate States#US-VA-5"
+]
+],
+"United States of America#US-MD-3": [
+[
+1614,
+1663,
+"New Sweden"
+],
+[
+1673,
+1673,
+"New Sweden"
+]
+],
+"Venezuela#GY-MA": [
+[
+1400,
+1491,
+"British Guiana"
+],
+[
+1493,
+1526,
+"British Guiana"
+]
+],
+"Venezuela#GY-PT": [
+[
+1400,
+1526,
+"SA Patamona/Ingarikó | British Guiana"
+]
+],
+"Venezuela#VE-L": [
+[
+1492,
+1492,
+"SA Timotes | Venezuela"
+]
+],
+"Venezuela#VE-N": [
+[
+1400,
+1526,
+"SA Warao | Venezuela"
+]
+],
+"Venezuela#VE-V": [
+[
+1400,
+1400,
+"SA Wayúu | Venezuela"
+],
+[
+1401,
+1499,
+"SA Yukpa | Colombia"
+],
+[
+1500,
+1526,
+"SA Wayúu | Venezuela"
+]
+],
+"Venezuela#VE-Y": [
+[
+1400,
+1526,
+"SA Warao | Venezuela"
+]
+],
+"Venice": [
+[
+1401,
+1404,
+"Venetia"
+]
+],
+"Venice#IT-VE": [
+[
+1000,
+1404,
+"Venetia"
+]
+],
+"West Persia": [
+[
+1357,
+1357,
+"Persia"
+]
+],
+"Western Cochinchina": [
+[
+1861,
+1866,
+"Cambodia"
+]
+],
+"Yedisan": [
+[
+840,
+848,
+"Romania"
+],
+[
+1480,
+1491,
+"UA Kherson"
+],
+[
+1492,
+1500,
+"Romania"
+],
+[
+1783,
+1787,
+"UA Kherson"
+]
+],
+"_null_154": [
+[
+843,
+1268,
+"Illyria"
+],
+[
+1276,
+1334,
+"Illyria"
+]
+],
+"_null_164": [
+[
+840,
+1282,
+"GB Wales"
+]
+],
+"_null_166": [
+[
+840,
+1652,
+"Scotland"
+],
+[
+1660,
+1706,
+"Scotland"
+]
+],
+"_null_167": [
+[
+840,
+1652,
+"Scotland"
+],
+[
+1660,
+1706,
+"Scotland"
+]
+]
+},
+"1914": {
+"Austro-Hungarian Empire#CH-AI": [
+[
+1913,
+1919,
+"Switzerland"
+]
+],
+"French West Africa#CI-13": [
+[
+1913,
+1919,
+"Gold Coast"
+]
+],
+"Muscat and Oman#OM-MU": [
+[
+1913,
+1914,
+"Trucial States"
+]
+],
+"Sakhalin (RU)": [
+[
+1915,
+1919,
+"Empire of Japan#RU-SAK"
+]
+],
+"Spain#ES-CE": [
+[
+1913,
+1919,
+"Spanish Morocco"
+]
+],
+"United States#US-WA": [
+[
+1913,
+1919,
+"Canada"
+]
+],
+"_null_163": [
+[
+1913,
+1919,
+"Ottoman Empire"
+]
+]
+},
+"1920": {
+"Armenia#AM-GR": [
+[
+1920,
+1921,
+"Azerbaijan"
+]
+],
+"Austria#CH-AI": [
+[
+1920,
+1929,
+"Switzerland"
+]
+],
+"French West Africa#CI-13": [
+[
+1920,
+1929,
+"Ghana"
+]
+],
+"North Sakhalin": [
+[
+1925,
+1929,
+"Empire of Japan#RU-SAK"
+]
+],
+"Spain#ES-CE": [
+[
+1920,
+1929,
+"Morocco"
+]
+],
+"USSR#MD-CAM": [
+[
+1920,
+1920,
+"Ukraine"
+]
+],
+"USSR#MD-GRI": [
+[
+1920,
+1920,
+"Ukraine"
+]
+],
+"USSR#MD-SD": [
+[
+1920,
+1920,
+"Ukraine"
+]
+],
+"USSR#MD-SO": [
+[
+1920,
+1920,
+"Ukraine"
+]
+],
+"USSR#RU-PRI": [
+[
+1920,
+1921,
+"Far Eastern SSR"
+]
+],
+"USSR#RU-YEV": [
+[
+1920,
+1921,
+"Far Eastern SSR"
+]
+],
+"United States#US-WA": [
+[
+1920,
+1929,
+"Canada"
+]
+]
+},
+"1930": {
+"Austria#CH-AI": [
+[
+1930,
+1937,
+"Switzerland"
+]
+],
+"East Prussia": [
+[
+1931,
+1937,
+"Poland"
+]
+],
+"Finland#RU-LEN": [
+[
+1930,
+1937,
+"White Russia#RU-LEN"
+]
+],
+"French West Africa#CI-13": [
+[
+1930,
+1937,
+"Ghana"
+]
+],
+"Greece#GR-L-2": [
+[
+1930,
+1937,
+"Dodecanese Islands#GR-L"
+]
+],
+"Spain#ES-CE": [
+[
+1930,
+1937,
+"Morocco"
+]
+],
+"United States#US-WA": [
+[
+1930,
+1937,
+"Canada"
+]
+],
+"White Russia#RU-LEN": [
+[
+1930,
+1937,
+"Finland#RU-LEN"
+]
+]
+},
+"1938": {
+"Danzig": [
+[
+1939,
+1944,
+"Poland"
+]
+],
+"France#CH-BS": [
+[
+1940,
+1943,
+"Switzerland"
+]
+],
+"French West Africa#CI-13": [
+[
+1938,
+1944,
+"Gold Coast"
+]
+],
+"Germany#CH-AI": [
+[
+1938,
+1944,
+"Switzerland"
+]
+],
+"India": [
+[
+1938,
+1944,
+"Muscat and Oman#OM-MU"
+]
+],
+"Netherlands#BE-VLI": [
+[
+1944,
+1944,
+"Belgium"
+]
+],
+"Spain#ES-CE": [
+[
+1938,
+1944,
+"Morocco (France)"
+]
+],
+"Ukrainian SSR#UA-65": [
+[
+1943,
+1943,
+"Ukrainian SSR east"
+]
+],
+"United States#US-WA": [
+[
+1938,
+1944,
+"Canada"
+]
+],
+"Yemen (UK)#YE-AD": [
+[
+1938,
+1944,
+"Yemen"
+]
+],
+"Yemen (UK)#YE-BA": [
+[
+1938,
+1944,
+"Yemen"
+]
+],
+"Yemen (UK)#YE-LA": [
+[
+1938,
+1944,
+"Hejaz#YE-SN"
+]
+]
+},
+"1945": {
+"Austria#CH-AI": [
+[
+1945,
+1945,
+"Switzerland"
+]
+],
+"Ivory Coast#CI-13": [
+[
+1945,
+1945,
+"Gold Coast"
+]
+],
+"Spain#ES-CE": [
+[
+1945,
+1945,
+"Morocco"
+]
+],
+"United States#US-WA": [
+[
+1945,
+1945,
+"Canada"
+]
+]
+}
+}

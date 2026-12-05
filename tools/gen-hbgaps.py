@@ -12,7 +12,7 @@ hist-overrides.json. Regras:
 - só nos anos em que a unidade do nosso mapa naquele lugar não tem nome; se o nosso mapa já tem uma unidade com o mesmo
   nome naquele ano, o pedaço se junta a ela.
 """
-import json, sys, os
+import json, re, sys, os
 from shapely.geometry import shape, mapping
 from shapely.strtree import STRtree
 from shapely.ops import unary_union
@@ -25,7 +25,7 @@ HIST = load_history(sys.argv[1])
 raw = open("hist-overrides.json").read(); OVR = json.loads(raw)
 OVR["1900"] = [o for o in OVR["1900"] if not o["key"].startswith("HB ")]
 frag = json.load(open("data/android/frag_1900.geojson"))
-keys = frag["keys"] + ["_none"]
+keys = [re.sub(r"#[^#]*$", "", k) for k in frag["keys"]] + ["_none"]  # pieces "KEY#ISO" (hist_overlay.py split_parts) count as KEY
 assert not any(k.startswith("HB ") for k in keys), "rode hist_overlay.py 1900 sem as chaves HB antes"
 fg = [shape(f["geometry"]) for f in frag["features"]]; fu = [f["properties"]["u"] for f in frag["features"]]
 tree = STRtree(fg)

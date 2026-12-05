@@ -36,6 +36,54 @@ def polys_only(g):
     parts = [p for p in getattr(g, "geoms", []) if p.geom_type in ("Polygon", "MultiPolygon")]
     return unary_union(parts) if parts else None
 
+def split_parts(out, keys, NONE):
+    """Each separate land piece of a unit that borders another unit becomes its own key "KEY#ISO" (ISO = province of today holding most of it) (the biggest piece keeps
+    KEY), appended after the other keys. hist-old.mjs joins the parts back to KEY, so nothing changes by itself; it lets
+    hist-enclaves.json give a stray piece to the unit around it in the years when the piece did not belong with KEY."""
+    from collections import defaultdict
+    geoms = [g for g, _, _, _ in out]
+    tree = STRtree(geoms)
+    nb = defaultdict(set)  # fragment -> touching fragments
+    for i, g in enumerate(geoms):
+        for j in tree.query(g.buffer(1e-6), predicate="intersects"):
+            # pieces that only touch at a corner are not neighbours
+            if j != i and j not in nb[i] and g.buffer(1e-6).intersection(geoms[j].buffer(1e-6)).area > 1e-8:
+                nb[i].add(int(j)); nb[int(j)].add(i)
+    by_u = defaultdict(list)
+    for i, (_, u, _, _) in enumerate(out):
+        by_u[u].append(i)
+    n_parts = 0
+    for u in sorted(by_u):
+        if u == NONE: continue
+        frs = set(by_u[u]); seen, comps = set(), []
+        for s in by_u[u]:
+            if s in seen: continue
+            comp, stack = [], [s]; seen.add(s)
+            while stack:
+                a = stack.pop(); comp.append(a)
+                for b in nb[a]:
+                    if b in frs and b not in seen: seen.add(b); stack.append(b)
+            comps.append(comp)
+        if len(comps) < 2: continue
+        comps.sort(key=lambda c: -sum(geoms[i].area for i in c))
+        used = set()
+        for comp in comps[1:]:
+            if not any(out[b][1] != u for a in comp for b in nb[a]):
+                continue  # an island of its own: stays with KEY
+            n_parts += 1
+            # named after the province of today that holds most of it, so the name stays when other pieces change
+            big = max(comp, key=lambda i: geoms[i].area)
+            nm = f"{keys[u]}#{out[big][3] or out[big][2]}"
+            k = 2
+            while nm in used:
+                nm = f"{keys[u]}#{out[big][3] or out[big][2]}-{k}"; k += 1
+            used.add(nm)
+            pk = len(keys); keys.append(nm)
+            for i in comp:
+                g, _, a3, iso = out[i]; out[i] = (g, pk, a3, iso)
+    print("  parts", n_parts, flush=True)
+    return out
+
 t0 = time.time()
 adm = json.load(open("dl/admin1.geojson"))
 OVR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hist-overrides.json")))
@@ -205,6 +253,8 @@ for year in YEARS:
             out = new
     if any(u == NONE for _, u, _, _ in out):
         keys.append("_none")
+    if year >= 840:
+        out = split_parts(out, keys, NONE)
     feats = [{"type": "Feature", "properties": {"u": u}, "geometry": mapping(g)} for g, u, _, _ in out]
     json.dump({"type": "FeatureCollection", "keys": keys, "features": feats}, open(f"data/android/frag_{year}.geojson", "w"))
     print(year, "units", len(keys), "fragments", len(feats), "split provinces", split_count, round(time.time() - t1, 1), "s", flush=True)

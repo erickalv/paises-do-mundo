@@ -17,6 +17,7 @@ import { ANCIENT, hbFile, TR_OLD, FIX_OLD, OWN_OLD } from "./hist-ancient.mjs";
 
 // units the old maps lack, made of today's provinces (same list and order as hist_overlay.py)
 const OVR = JSON.parse(fs.readFileSync(new URL("./hist-overrides.json", import.meta.url), "utf8"));
+const ENCLAVES = fs.existsSync(new URL("./hist-enclaves.json", import.meta.url)) ? JSON.parse(fs.readFileSync(new URL("./hist-enclaves.json", import.meta.url), "utf8")) : {};
 const inRing = (pt, ring) => {
   let c = false;
   for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
@@ -101272,8 +101273,14 @@ export function buildSnapshots(OUT) {
     }
     // border segments between different units, from the map rebuilt on today's provinces (hist_overlay.py)
     const frag = JSON.parse(fs.readFileSync(`data/android/frag_${sy}.geojson`, "utf8"));
-    if (frag.keys.length === keys.length + 1 && frag.keys[keys.length] === "_none") {
+    if (frag.keys[keys.length] === "_none") {
       keys.push("_none"); units.push({ key: "_none", subj: "", sr: 0, ll: [0, 0] });
+    }
+    // separate pieces of a unit ("KEY#n", hist_overlay.py split_parts): joined back to KEY in buildEras unless hist-enclaves.json says otherwise
+    for (const k of frag.keys.slice(keys.length)) {
+      const b = k.replace(/#[^#]*$/, "");
+      if (b === k || !keyIndex.has(b)) break;
+      keyIndex.set(k, keys.length); keys.push(k); units.push({ key: k, subj: units[keyIndex.get(b)].subj, sr: 0, ll: null, base: keyIndex.get(b) });
     }
     if (frag.keys.length !== keys.length || frag.keys.some((k, i) => k !== keys[i])) throw new Error("unit order differs in " + sy);
     const landSr = new Array(keys.length).fill(0);
@@ -101403,10 +101410,10 @@ export function buildEras(snaps) {
     }
     for (let y = sn.p0; y <= (ancient ? sn.p0 : sn.p1); y++) {
       const idx = new Map(sn.units.map((u, i) => [u.key, i]));
-      const unitOf = sn.units.map((_, i) => i);            // snapshot unit -> group root
-      const name = sn.units.map((u) => (u.key.startsWith("_null_") || u.key === "_none" ? null : u.key === "__UKNL" ? "Reino Unido dos Países Baixos"
+      const unitOf = sn.units.map((u, i) => u.base ?? i);  // snapshot unit -> group root (a separate piece "KEY#n" starts in KEY)
+      const name = sn.units.map((u) => (u.key.startsWith("_null_") || u.key === "_none" || u.base !== undefined ? null : u.key === "__UKNL" ? "Reino Unido dos Países Baixos"
         : ancient ? (TR_OLD[u.key] ?? (missing.add(sn.sy + ": no translation " + u.key), u.key)) : translate(u.key)));
-      const flag = sn.units.map((u) => (u.key === "__UKNL" ? "x:nl" : ancient ? "blank" : flagFor(u.key, u.subj, y)));
+      const flag = sn.units.map((u) => (u.key === "__UKNL" ? "x:nl" : ancient || u.base !== undefined ? "blank" : flagFor(u.key, u.subj, y)));
       const root = (i) => { while (unitOf[i] !== i) i = unitOf[i]; return i; };
       const own = sn.units.map(() => undefined);
       for (const e of evs) {
@@ -101422,6 +101429,39 @@ export function buildEras(snaps) {
           unitOf[r0] = r0;
           if (e.m[0] !== null) { name[r0] = e.m[0]; flag[r0] = e.m[1]; } // m com nome null: só junta, mantém nome e bandeira da raiz
         }
+      }
+      // stray pieces given to the unit around them (hist-enclaves.json, written by fix_enclaves.py from the old maps)
+      const moves = [];
+      for (const [k, spans] of Object.entries(ENCLAVES[sn.sy] || {})) {
+        if (!idx.has(k)) { missing.add(sn.sy + ": enclave " + k); continue; }
+        const sp = spans.find(([a, b]) => a <= y && y <= b);
+        if (!sp) continue;
+        if (!idx.has(sp[2])) { missing.add(sn.sy + ": enclave target " + sp[2]); continue; }
+        moves.push([idx.get(k), idx.get(sp[2])]);
+      }
+      // first take every moved unit out of its group: the rest of the group stays together (under its old root, or
+      // under another member that carries the group's name, flag and owner when the root itself moves)
+      if (moves.length) {
+        const moved = new Set(moves.map(([ki]) => ki));
+        const rep = new Map();
+        const r0 = sn.units.map((_, i) => root(i));
+        sn.units.forEach((_, i) => {
+          if (moved.has(i)) return;
+          const g = r0[i];
+          if (!rep.has(g)) {
+            const nr = moved.has(g) ? i : g;
+            if (nr !== g) { name[nr] = name[g]; flag[nr] = flag[g]; own[nr] = own[g]; }
+            rep.set(g, nr);
+          }
+        });
+        sn.units.forEach((_, i) => { if (!moved.has(i)) unitOf[i] = rep.get(r0[i]); });
+        for (const ki of moved) unitOf[ki] = ki;
+      }
+      // then point each at its target itself (not at the target's group now), so a target that also moves takes it along
+      for (const [ki, t] of moves) {
+        let w = t, cyc = false;
+        while (true) { if (w === ki) { cyc = true; break; } if (unitOf[w] === w) break; w = unitOf[w]; }
+        if (!cyc) unitOf[ki] = t;
       }
       // collapse to era units
       const roots = [...new Set(sn.units.map((_, i) => root(i)))];
