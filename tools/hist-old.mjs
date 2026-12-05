@@ -100887,6 +100887,7 @@ export const EVENTS = {
     { y: 1913, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1920: [
+    { y: 1920, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
     ...ISLES[1920],
     { y: 1920, r: { "Danzig": "Cidade Livre de Danzig (Liga das Nações)" }, f: { "Danzig": "h:danzig" }, o: { "Danzig": null } }, // 15/nov/1920 (forma do mapa de 1930)
     // revisão 1920–1929 (situação em 31/dez). Unidades novas vêm de hist-overrides.json.
@@ -100983,6 +100984,7 @@ export const EVENTS = {
     { y: 1920, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1930: [
+    { y: 1930, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
     ...ISLES[1930],
     // revisão 1935–1937 (situação em 31/dez); vale também para 1930–1934, ainda não revisados. Unidades novas vêm de hist-overrides.json.
     ...perYear(1930, 1937, { r: { "Grenada": "Granada", "Saint Vincent and the Grenadines": "São Vicente" }, f: { "Grenada": "x:gb", "Saint Vincent and the Grenadines": "x:gb" }, o: { "Grenada": "Reino Unido", "Saint Vincent and the Grenadines": "Reino Unido" } }), /*fixo*/ // colônias britânicas desde 1783 (Wikipedia)
@@ -101042,6 +101044,7 @@ export const EVENTS = {
     { y: 1930, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1938: [
+    { y: 1938, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
     ...ISLES[1938],
     // revisão 1938–1944 (situação em 31/dez de cada ano). Unidades novas vêm de hist-overrides.json.
     { y: 1938, f: { "Cambodia": "x:fr", "Cochin China": "x:fr" } },
@@ -101215,7 +101218,7 @@ export const EVENTS = {
       "Grenada": "x:gb", "Saint Kitts and Nevis": "x:gb", "Montserrat": "x:gb", "Anguilla": "x:gb", "Netherlands Antilles": "x:nl", "Saint Martin": "x:fr",
       "Saint Barthelemy": "x:fr", "Rapa Nui": "x:cl", "Bhutan": "blank", "Brunei": "h:bn06" } },
     { y: 1945, m: ["China", "x:tw", ["China", "Taiwan"]] }, // Taiwan entregue à República da China em 25/out/1945
-    { y: 1945, m: ["Nigéria", "x:gb", ["Nigeria", "Benin"]] }, // o Reino do Benim foi anexado em 1897
+    { y: 1945, r: { "Benin": "Daomé" }, f: { "Benin": "x:fr" }, o: { "Benin": "França" } }, // "Benin" do mapa de 1945 é o Daomé (colônia francesa na África Ocidental Francesa), não o antigo Reino do Benim; OHM e Cliopatria: French West Africa
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1945, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
     // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
@@ -101318,10 +101321,11 @@ export function buildSnapshots(OUT) {
       const walk = (a) => { if (Array.isArray(a)) a.forEach(walk); else { const k = a < 0 ? ~a : a; if (!use.has(k)) use.set(k, new Set()); use.get(k).add(u); } };
       walk(gm.arcs || []);
     });
-    const seg = [];
+    const seg = [], adjSet = new Set();
     for (const [k, us] of use) {
       if (us.size !== 2) continue;
       const [ua, ub] = [...us];
+      adjSet.add(Math.min(ua, ub) * 65536 + Math.max(ua, ub));
       const line = feature(t, { type: "LineString", arcs: [k] }).geometry.coordinates;
       for (let i = 0; i < line.length - 1; i++) {
         const a = line[i], b = line[i + 1];
@@ -101375,7 +101379,7 @@ export function buildSnapshots(OUT) {
       buf.writeUInt16LE(seg[s * 8 + 6], o); o += 2; buf.writeUInt16LE(seg[s * 8 + 7], o); o += 2;
     }
     fs.writeFileSync(`${OUT}/hist/s${sy}.bin`, buf);
-    out.push({ sy, p0, p1, units, S });
+    out.push({ sy, p0, p1, units, S, adj: [...adjSet].map((v) => [Math.floor(v / 65536), v % 65536]) });
     console.log("snapshot", sy, "units", units.length, "segments", S);
   }
   return out;
@@ -101462,6 +101466,16 @@ export function buildEras(snaps) {
         let w = t, cyc = false;
         while (true) { if (w === ki) { cyc = true; break; } if (unitOf[w] === w) break; w = unitOf[w]; }
         if (!cyc) unitOf[ki] = t;
+      }
+      // neighbouring units that show exactly the same (name, flag, owner) become one: no border between two "Povos indígenas"
+      for (let pass = 0; pass < 3; pass++) {
+        let changed = false;
+        for (const [a, b] of sn.adj) {
+          const ra = root(a), rb = root(b);
+          if (ra === rb || !name[ra] || name[ra] !== name[rb] || flag[ra] !== flag[rb] || (own[ra] ?? null) !== (own[rb] ?? null)) continue;
+          unitOf[rb] = ra; changed = true;
+        }
+        if (!changed) break;
       }
       // collapse to era units
       const roots = [...new Set(sn.units.map((_, i) => root(i)))];

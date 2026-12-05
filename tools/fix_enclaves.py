@@ -4,7 +4,8 @@ The years 840-1912 are drawn on the 1900 map, so a 1900 unit that is renamed or 
 can leave a piece of it far from the rest (a piece of "Russian Empire" in Turkmenistan going with Rostov-Suzdal in 1000).
 hist_overlay.py makes each such piece its own key "KEY#ISO". For every year, a piece cut off from the rest of its unit
 is checked against the historical-basemaps maps just before and after that year:
-- if the old map puts the piece in the same state as the main body of its unit, it is a real exclave and stays;
+- if the old map (or the Cliopatria or OpenHistoricalMap, when given) puts the piece in the same state as the main body of
+  its unit, it is a real exclave and stays;
 - if the old map puts it in the same state as a neighbouring unit, it goes to that unit ("hb");
 - otherwise, if one neighbour holds most of its land border and the old map does not put it with its own unit, it goes
   to that neighbour ("viz").
@@ -53,6 +54,40 @@ def hb(y):
     return _hb[y]
 
 
+# other independent maps (optional): a piece that one of them puts with the rest of its unit stays
+# CLIO=cliopatria.geojson (github.com/Seshat-Global-History-Databank/cliopatria), OHM=polys.jsonl (OpenHistoricalMap
+# countries, one JSON per line with "s", "e" dates and "g" geometry); read every 10 years
+_src = {}
+def _date(t, end=False):
+    if not t: return None
+    try:
+        neg = t.startswith("-"); p = t.lstrip("-").split("-"); y = int(p[0]); y = -y if neg else y
+        return y + ((int(p[1]) - 1) / 12 if len(p) > 1 and p[1] else 0)
+    except Exception: return None
+_feats = {}
+def other(name, y):
+    if (name, y) in _src: return _src[(name, y)]
+    if name not in _feats:
+        path = os.environ.get(name.upper())
+        if not path: _feats[name] = None
+        elif name == "clio":
+            _feats[name] = [(f["geometry"], f["properties"]["Name"], f["properties"]["FromYear"], f["properties"]["ToYear"] + 1) for f in json.load(open(path))["features"] if f.get("geometry") and f["properties"].get("Type") == "POLITY"]
+        else:
+            _feats[name] = []
+            for l in open(path):
+                r = json.loads(l); s0, e0 = _date(r["s"]), _date(r["e"])
+                if s0 is not None: _feats[name].append((r["g"], r.get("name_en") or r.get("name") or str(r["id"]), s0, e0 if e0 is not None else 1e9))
+    if _feats[name] is None:
+        _src[(name, y)] = None; return None
+    t = y + 0.999
+    sel = [(g, n) for g, n, a, b in _feats[name] if a <= t < b]
+    sel.sort(key=lambda gn: -shape(gn[0]).area)
+    keys = sorted({n for _, n in sel}); ix = {n: i + 1 for i, n in enumerate(keys)}
+    if len(_src) >= 6:  # a 0.05° grid is ~100 MB: keep only the last few years
+        for k in list(_src)[:len(_src) - 5]: del _src[k]
+    _src[(name, y)] = (rast([(g, ix[n]) for g, n in sel]) if sel else np.zeros((H, W), np.int32), keys)
+    return _src[(name, y)]
+
 h = load_history(f"{OUT}/history.json")
 result, report = {}, []
 for si, snap in enumerate(h["snaps"]):
@@ -93,10 +128,12 @@ for si, snap in enumerate(h["snaps"]):
     area = {u: len(cells[u]) for u in cells}
     is_part = {u: "#" in k for u, k in enumerate(keys)}
 
-    def hb_mode(units, y):
+    def hb_mode(units, y, src=None):
         if y is None:
             return None, 0
-        a, hk = hb(y)
+        a, hk = hb(y) if src is None else (other(src, y) or (None, None))
+        if a is None:
+            return None, 0
         v = a.ravel()[np.concatenate([cells[u] for u in units])]
         v = v[v > 0]
         if len(v) == 0:
@@ -160,11 +197,22 @@ for si, snap in enumerate(h["snaps"]):
                         for v_, n_ in nb.items():
                             by_era[m[v_]] += n_
                         verdict = None
+                        # a map supports keeping the piece only when it puts the piece with the rest of its unit AND not also
+                        # with the unit around it (when one state of the old map covers all three, it says nothing)
+                        around = members[by_era.most_common(1)[0][0]]
                         for hy in (prev, nxt):
                             hc, share = hb_mode(comp, hy)
                             hm, _ = hb_mode(main, hy)
-                            if hc is not None and hc == hm:
+                            if hc is not None and hc == hm and hc != hb_mode(around, hy)[0]:
                                 verdict = ("keep", hy, hc); break
+                        if verdict is None:
+                            for src in ("clio", "ohm"):
+                                for oy in sorted({y // 10 * 10, -(-y // 10) * 10}):
+                                    oc, _ = hb_mode(comp, oy, src)
+                                    if oc is not None and oc == hb_mode(main, oy, src)[0] and oc != hb_mode(around, oy, src)[0]:
+                                        verdict = ("keep", oy, f"{src}:{oc}"); break
+                                if verdict:
+                                    break
                         if verdict is None:
                             for hy in (prev, nxt):
                                 hc, share = hb_mode(comp, hy)

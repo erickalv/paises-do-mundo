@@ -409,6 +409,22 @@
    "adm0": [
     "IMN"
    ]
+  },
+  {
+   "key": "Republic of Turkey",
+   "take": {
+    "from": "Armenia",
+    "adm0": [
+     "TUR"
+    ]
+   }
+  },
+  {
+   "key": "Southern Cameroon",
+   "iso": [
+    "CM-NW",
+    "CM-SW"
+   ]
   }
  ],
  "1938": [
@@ -1069,6 +1085,22 @@
     "MY-03",
     "MY-11"
    ]
+  },
+  {
+   "key": "Turkey",
+   "take": {
+    "from": "Armenia",
+    "adm0": [
+     "TUR"
+    ]
+   }
+  },
+  {
+   "key": "Southern Cameroon",
+   "iso": [
+    "CM-NW",
+    "CM-SW"
+   ]
   }
  ],
  "labels": {
@@ -1620,6 +1652,22 @@
    "key": "Isle of Man",
    "adm0": [
     "IMN"
+   ]
+  },
+  {
+   "key": "Ottoman Sultanate",
+   "take": {
+    "from": "Armenia",
+    "adm0": [
+     "TUR"
+    ]
+   }
+  },
+  {
+   "key": "Southern Cameroon",
+   "iso": [
+    "CM-NW",
+    "CM-SW"
    ]
   }
  ],
@@ -49427,6 +49475,103 @@
      "German East Africa"
     ]
    }
+  },
+  {
+   "key": "FR Comtat",
+   "cut": {
+    "file": "hist-shapes/comtat-venaissin.geojson",
+    "from": [
+     "France"
+    ]
+   }
+  },
+  {
+   "key": "British Guiana",
+   "take": {
+    "from": "Venezuela",
+    "adm0": [
+     "GUY"
+    ]
+   }
+  },
+  {
+   "key": "PL Warmia",
+   "cut": {
+    "file": "hist-shapes/warmia-1466-1772.geojson",
+    "from": [
+     "East Prussia"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | Argentina",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "Argentina"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | Liga Federal",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "Liga Federal"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | State of Buenos Aires",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "State of Buenos Aires"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | Paraguay",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "Paraguay"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | Peru",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "Peru"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | Ecuador",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "Ecuador"
+    ]
+   }
+  },
+  {
+   "key": "SA fora do Inca | Bolivia",
+   "cut": {
+    "file": "hist-shapes/inca-1530.geojson",
+    "outside": true,
+    "from": [
+     "Bolivia"
+    ]
+   }
   }
  ],
  "1945": [
@@ -49680,6 +49825,12 @@
    "key": "Isle of Man",
    "adm0": [
     "IMN"
+   ]
+  },
+  {
+   "key": "Dominion of Newfoundland",
+   "iso": [
+    "CA-NL"
    ]
   }
  ]

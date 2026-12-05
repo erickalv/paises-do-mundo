@@ -6,6 +6,7 @@ import { SA_NATIVES } from "./hist-sa.mjs";
 import { NA_NATIVES } from "./hist-na.mjs";
 import { AU_NATIVES } from "./hist-au.mjs";
 import { HB_GAPS } from "./hist-gaps.mjs";
+import { SA_LOWLAND, SA_LOWLAND_BASE } from "./hist-sa-lowland.mjs";
 const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, ...e }));
 const named = (y0, y1, key, name, flag = "blank") => perYear(y0, y1, { r: { [key]: name }, f: { [key]: flag }, o: { [key]: null } });
 const join = (y0, y1, root, ...keys) => perYear(y0, y1, { m: [null, null, [root, ...keys]] });
@@ -191,6 +192,7 @@ const PUNJAB = [
 // Pedaços com o mesmo nome viram uma unidade só.
 // pedaços gerados que não são povos: bandeira e dono (Território do Noroeste: licença britânica à Cia. da Baía de Hudson, 1821–1870)
 const NAT_FLAG = { "Território do Noroeste (licença da Cia. da Baía de Hudson)": ["x:gb", "Reino Unido"] };
+const LOWKEYS = new Set(SA_LOWLAND.map(([k]) => k));
 const SAN = [];
 for (let y = 840; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
@@ -198,10 +200,51 @@ for (let y = 840; y <= 1912; y++) {
     const hit = rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
     if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
     else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
-    else { if (!byParent.has(parent)) byParent.set(parent, []); byParent.get(parent).push(key); }
+    else { const p = LOWKEYS.has(key) && y < 1400 ? `SA fora do Inca | ${parent}` : parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND
   }
   for (const [parent, keys] of byParent) SAN.push({ y, y1: y, m: [null, null, [parent, ...keys]] });
   for (const [name, keys] of byName) SAN.push({ y, y1: y, r: { [keys[0]]: name }, f: { [keys[0]]: NAT_FLAG[name]?.[0] ?? "blank" }, o: { [keys[0]]: NAT_FLAG[name]?.[1] ?? null }, ...(keys.length > 1 ? { m: [null, null, keys] } : {}) });
 }
 
-export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN];
+
+// Condado Venaissino e Avinhão, enclave papal na Provença: papal desde 1274 (legado de Afonso de Poitiers, 1271), Avinhão
+// comprada em 1348, ocupações francesas em 1663 e 1768–1774, anexado pela França em 14/set/1791 (Wikipedia: Comtat Venaissin).
+// Forma: Cliopatria (hist-shapes/comtat-venaissin.geojson); OHM e Cliopatria mostram a fronteira, o mapa de 1900 não.
+const PAPAL = "Estados Papais";
+const COMTAT = [
+  ...join(840, 1273, "France", "FR Comtat"),
+  ...perYear(1274, 1347, { r: { "FR Comtat": "Condado Venaissino (Estados Papais)" }, f: { "FR Comtat": "blank" }, o: { "FR Comtat": PAPAL } }),
+  ...perYear(1348, 1790, { r: { "FR Comtat": "Avinhão e Condado Venaissino (Estados Papais)" }, f: { "FR Comtat": "blank" }, o: { "FR Comtat": PAPAL } }),
+  ...[1663, 1768, 1769, 1770, 1771, 1772, 1773].flatMap((y) => perYear(y, y, { r: { "FR Comtat": "Avinhão e Condado Venaissino (ocupação francesa)" }, o: { "FR Comtat": "França" } })),
+  ...join(1791, 1912, "France", "FR Comtat"),
+];
+
+// Vármia (Príncipe-Bispado) e o resto da Prússia Real a leste do Vístula: coroa polonesa da Segunda Paz de Thorn (1466)
+// à Primeira Partilha (1772) (Wikipedia: Prince-Bishopric of Warmia, Royal Prussia). A chave "East Prussia" do mapa de 1900
+// cobria tudo como Prússia. Forma: Cliopatria e OHM (hist-shapes/warmia-1466-1772.geojson).
+const WARMIA = [
+  ...join(840, 1465, "East Prussia", "PL Warmia"),
+  ...join(1466, 1771, "Royal Prussia", "PL Warmia"),
+  ...join(1772, 1912, "East Prussia", "PL Warmia"),
+];
+
+// Am. do Sul antes da conquista: terra fora do Império Inca de 1530 (hist-shapes/inca-1530.geojson) não é Cusco nem Inca.
+// Os restos das chaves Argentina, Peru, Bolívia etc. no Chaco, Corrientes, Beni, Acre e Loreto (chaves "SA fora do Inca | X")
+// se chamam "Povos indígenas" até 1532; antes de 1400 os povos de hist-sa.mjs fora da área inca vão com eles
+// (hist-sa-lowland.mjs, gerado por gen-sa-lowland.py; aplicado no laço SAN acima). De 1533 em diante tudo volta à unidade de origem, como antes.
+const LOWLAND = [
+  ...SA_LOWLAND_BASE.flatMap((k) => [...named(840, 1532, `SA fora do Inca | ${k}`, "Povos indígenas"), ...join(1533, 1912, k, `SA fora do Inca | ${k}`)]),
+];
+
+// Sul do Douro: Ávila, Segóvia e Salamanca eram terra de Córdoba (emirado, califado desde 929) até a vitória leonesa em
+// Simancas (939) e o repovoamento de Salamanca, Ledesma e Sepúlveda (940); Sória até 910. Historical-basemaps, Cliopatria e
+// OHM concordam no mapa de 900 (Wikipedia: Battle of Simancas, Repopulation of the Iberian Peninsula). Antes o mapa as
+// punha nas Astúrias desde 840.
+const DOURO = [
+  ...join(840, 939, "ES Andalusia", "ES Douro Sul"),
+  ...join(940, 1912, "Spain", "ES Douro Sul"),
+  ...join(840, 910, "ES Andalusia", "ES Soria"),
+  ...join(911, 1912, "Spain", "ES Soria"),
+];
+
+export const FIX1900 = [...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND];
