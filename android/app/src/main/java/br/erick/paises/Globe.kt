@@ -143,25 +143,48 @@ class LeaderPerson(val name: String, val title: String, val years: String, val p
 class LeaderCard(val people: List<LeaderPerson>, val place: String, val lon: Double, val lat: Double, val sr: Double)
 
 /** small square portrait from Wikimedia Commons (Special:FilePath scales it on the server); null when it cannot be read */
-fun commonsThumb(file: String, px: Int): Bitmap? {
-    val enc = java.net.URLEncoder.encode(file.replace(' ', '_'), "UTF-8").replace("+", "%20")
-    // Wikimedia only serves thumbnails at its standard widths ("thumbnail steps"); any other width gets HTTP 429
-    val w = if (px <= 120) 120 else 250
-    var url = "https://commons.wikimedia.org/wiki/Special:FilePath/$enc?width=$w"
+private fun md5hex(t: String): String =
+    java.security.MessageDigest.getInstance("MD5").digest(t.toByteArray(Charsets.UTF_8)).joinToString("") { "%02x".format(it.toInt() and 0xFF) }
+
+private fun httpBytes(url0: String): ByteArray? {
+    var url = url0
     repeat(4) {
         val c = java.net.URL(url).openConnection() as java.net.HttpURLConnection
         try {
             c.instanceFollowRedirects = false
-            c.connectTimeout = 8000; c.readTimeout = 10000
+            c.connectTimeout = 6000; c.readTimeout = 8000
             c.setRequestProperty("User-Agent", "PaisesDoMundo/1.0 (Android; github.com/erickalv/paises-do-mundo)")
             val code = c.responseCode
             if (code in 300..399) { url = c.getHeaderField("Location")?.let { java.net.URL(java.net.URL(url), it).toString() }?.takeIf { it.startsWith("https://") } ?: return null; return@repeat }
             if (code != 200) return null
-            val b = c.inputStream.use { it.readBytes() }
-            return BitmapFactory.decodeByteArray(b, 0, b.size)
+            return c.inputStream.use { it.readBytes() }
         } finally { c.disconnect() }
     }
     return null
+}
+
+/** Portrait from Wikimedia Commons, kept on disk (cacheDir/lp) so it shows at once the next time. The thumbnail is read straight
+ *  from upload.wikimedia.org (its path comes from the MD5 of the file name), which saves the redirect of Special:FilePath; that
+ *  one is still the fallback. Only the standard thumbnail widths are served (other widths get HTTP 429). */
+fun commonsThumb(file: String, px: Int, cacheDir: java.io.File?): Bitmap? {
+    val name = file.replace(' ', '_')
+    val h = md5hex(name)
+    val disk = cacheDir?.let { java.io.File(it, "lp/$h") }
+    if (disk != null && disk.isFile) BitmapFactory.decodeFile(disk.path)?.let { return it }
+    val w = if (px <= 120) 120 else 250
+    val enc = java.net.URLEncoder.encode(name, "UTF-8").replace("+", "%20")
+    val ext = name.substringAfterLast('.', "").lowercase()
+    val suffix = when (ext) { "svg" -> ".png"; "tif", "tiff" -> ".jpg"; "jpg", "jpeg", "png", "gif", "webp" -> ""; else -> null }
+    val direct = suffix?.let { "https://upload.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h.substring(0, 2)}/$enc/${w}px-$enc$it" }
+    var bytes = direct?.let { try { httpBytes(it) } catch (_: Exception) { null } }
+    var bmp = bytes?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
+    if (bmp == null) {
+        // small originals have no thumbnail of that width; Special:FilePath then gives the original
+        bytes = try { httpBytes("https://commons.wikimedia.org/wiki/Special:FilePath/$enc?width=$w") } catch (_: Exception) { null }
+        bmp = bytes?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
+    }
+    if (bmp != null && bytes != null && disk != null) try { disk.parentFile?.mkdirs(); disk.writeBytes(bytes) } catch (_: Exception) {}
+    return bmp
 }
 
 interface GlobeListener {
@@ -810,11 +833,13 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val ldRect = RectF()
     private val photoPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
     private val photoSrc = android.graphics.Rect()
-    // portraits: read on two background threads and kept for the session (null = could not be read; tried again after 2 minutes)
+    // portraits: read on six background threads, kept in memory for the session and on disk between sessions
+    // (null = could not be read; tried again after 2 minutes); a portrait fades in when it arrives
     private val photos = HashMap<String, Bitmap?>()
     private val photoFailedAt = HashMap<String, Long>()
+    private val photoShownAt = HashMap<String, Long>()
     private val photoLoading = HashSet<String>()
-    private val photoExec by lazy { java.util.concurrent.Executors.newFixedThreadPool(2) }
+    private val photoExec by lazy { java.util.concurrent.Executors.newFixedThreadPool(6) }
     private fun photo(file: String): Bitmap? {
         synchronized(photos) {
             if (photos.containsKey(file)) {
@@ -822,20 +847,47 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 if (b != null || android.os.SystemClock.elapsedRealtime() - (photoFailedAt[file] ?: 0L) < 120_000L) return b
                 photos.remove(file)
             }
-            if (photoLoading.size > 24 || !photoLoading.add(file)) return null
+            if (photos.size > 600) { photos.clear(); photoShownAt.clear() }
+            if (!photoLoading.add(file)) return null
         }
         val px = (34 * d).toInt()
+        val dir = context.cacheDir
         photoExec.execute {
-            val b = try { commonsThumb(file, px) } catch (_: Exception) { null }
+            val b = try { commonsThumb(file, px, dir) } catch (_: Exception) { null }
             synchronized(photos) { photos[file] = b; photoLoading.remove(file); if (b == null) photoFailedAt[file] = android.os.SystemClock.elapsedRealtime() }
             if (b != null) post { invalidate() }
         }
         return null
     }
 
+    /** 0..255: a portrait fades in over 250 ms the first time it is drawn */
+    private fun photoAlpha(file: String): Int {
+        val now = android.os.SystemClock.uptimeMillis()
+        val t0 = photoShownAt.getOrPut(file) { now }
+        val a = ((now - t0) / 250f).coerceIn(0f, 1f)
+        if (a < 1f) postInvalidateOnAnimation()
+        return (a * 255).toInt()
+    }
+
+    /** no portrait (or not read yet): a silhouette in warm greys, as TimeMap does; while loading it is a shade lighter */
+    private fun drawSilhouette(canvas: Canvas, x: Float, y: Float, av: Float, loading: Boolean) {
+        ldRect.set(x, y, x + av, y + av)
+        ldAvatar.color = if (loading) 0xFFE4DFD6.toInt() else 0xFFCFC8BC.toInt()
+        ldAvatarFg.color = if (loading) 0xFFF1EDE6.toInt() else 0xFFEDE8E0.toInt()
+        canvas.drawRect(ldRect, ldAvatar)
+        val cx = x + av / 2
+        canvas.drawCircle(cx, y + av * 0.38f, av * 0.2f, ldAvatarFg)
+        canvas.save(); canvas.clipRect(ldRect)
+        ldRect.set(cx - av * 0.34f, y + av * 0.64f, cx + av * 0.34f, y + av * 1.25f)
+        canvas.drawOval(ldRect, ldAvatarFg); canvas.restore()
+        ldRect.set(x, y, x + av, y + av)
+    }
+
     private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>, withPhotos: Boolean) {
         val cam = host.cam
         val av = 34 * d; val pad = 5 * d; val rowH = av + 2 * d
+        // ask for every portrait of the year at once (also cards hidden now), so they are ready when the map moves
+        if (withPhotos) for (c in cards) for (p in c.people) p.photo?.let { photo(it) }
         for (c in cards) {   // biggest territory first
             cam.project(c.lon, c.lat, tmp)
             if (tmp[2] <= 0.1) continue
@@ -863,20 +915,14 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val ry = top + pad + i * rowH
                 ldRect.set(left + pad, ry, left + pad + av, ry + av)
                 val pic = if (withPhotos) p.photo?.let { photo(it) } else null
+                if (pic == null || photoAlpha(p.photo!!) < 255) drawSilhouette(canvas, left + pad, ry, av, withPhotos && p.photo != null)
                 if (pic != null) {
+                    photoPaint.alpha = photoAlpha(p.photo!!)
                     // square crop from the top of the portrait, where the face is
                     val side = min(pic.width, pic.height)
                     val sx = (pic.width - side) / 2
                     photoSrc.set(sx, 0, sx + side, side)
                     canvas.drawBitmap(pic, photoSrc, ldRect, photoPaint)
-                } else {
-                    // no portrait: a grey silhouette, as TimeMap does
-                    canvas.drawRect(ldRect, ldAvatar)
-                    val cx = left + pad + av / 2
-                    canvas.drawCircle(cx, ry + av * 0.38f, av * 0.2f, ldAvatarFg)
-                    canvas.save(); canvas.clipRect(ldRect)
-                    ldRect.set(cx - av * 0.34f, ry + av * 0.64f, cx + av * 0.34f, ry + av * 1.25f)
-                    canvas.drawOval(ldRect, ldAvatarFg); canvas.restore()
                 }
                 val tx = left + pad + av + 6 * d
                 canvas.drawText(names[i], tx, ry + 1 * d - ldName.ascent(), ldName)
