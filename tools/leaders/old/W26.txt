@@ -1,0 +1,14 @@
+# Onda 26 (9/dez/2026): anos 699–600 a.C., en.wikipedia (Neo-Assyrian Empire, Neo-Babylonian Empire, Twenty-sixth Dynasty of Egypt,
+# Median kingdom, King of Rome). Ano de troca = quem reinava em 31/dez. Reis de Roma: datas tradicionais (Lívio).
+ASY|-705|-681|Senaqueribe|Rei
+ASY|-681|-669|Esarhaddon|Rei
+ASY|-669|-631|Assurbanípal|Rei
+ASY|-631|-627|NONE|-
+ASY|-627|-612|Sin-shar-ishkun|Rei
+ASY|-612|-609|Assur-ubalite II|Rei
+BAB|-626|-605|Nabopolassar|Rei
+EGS|-664|-610|Psamético I|Faraó
+EGS|-610|-595|Necho II|Faraó
+ROK|-715|-673|Numa Pompílio|Rei (datas tradicionais)
+ROK|-673|-642|Túlio Hostílio|Rei (datas tradicionais)
+ROK|-642|-616|Anco Márcio|Rei (datas tradicionais)
