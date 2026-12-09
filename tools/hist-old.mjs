@@ -143,7 +143,7 @@ export const EVENTS = {
     { y: 1847, m: ["Grão-Ducado da Toscana", "blank", ["Tuscany", "Lucca"]] }, // Lucca unida à Toscana em 1847
     { y: 1848, m: ["México", "x:mx", ["Mexico", "Yucatan"]] }, // Yucatán volta ao México em 17/ago/1848
     // Américas e Pacífico
-    { y: 100, r: { "Kingdom of Brazil": "Brasil", "Kingdom of Hawaii": "Havaí (EUA)", "Puerto Rico": "Porto Rico (EUA)", "Guam": "Guam", "American Samoa": "Samoa Americana",
+    { y: 1, r: { "Kingdom of Brazil": "Brasil", "Kingdom of Hawaii": "Havaí (EUA)", "Puerto Rico": "Porto Rico (EUA)", "Guam": "Guam", "American Samoa": "Samoa Americana",
       "Philippines": "Filipinas (EUA)", "United States Virgin Islands": "Índias Ocidentais Dinamarquesas", "Samoa": "Samoa Alemã", "Micronesia": "Micronésia Alemã",
       "Papua New Guinea": "Nova Guiné Alemã", "Tonga": "Tonga (protetorado britânico)", "Wallis and Futuna Islands": "Wallis e Futuna", "Rapa Nui": "Rapa Nui (Chile)",
       "Guadeloupe": "Guadalupe", "Netherlands Antilles": "Curaçao e dependências", "Canada": "Canadá", "United States of America": "Estados Unidos" },
@@ -153,39 +153,39 @@ export const EVENTS = {
       "Saint Martin": "x:fr", "Saint Barthelemy": "x:fr" },
       o: { "Kingdom of Brazil": null, "Kingdom of Hawaii": "Estados Unidos", "Puerto Rico": "Estados Unidos", "Guam": "Estados Unidos", "American Samoa": "Estados Unidos",
       "United States Virgin Islands": "Dinamarca", "Samoa": "Império Alemão", "Micronesia": "Império Alemão", "Papua New Guinea": "Império Alemão" } },
-    { y: 100, y1: 1907, f: { "Kingdom of Hawaii": "h:us45", "Puerto Rico": "h:us45", "Guam": "h:us45", "American Samoa": "h:us45", "Philippines": "h:us45" } }, // 45 estrelas até 4/jul/1908
+    { y: 1, y1: 1907, f: { "Kingdom of Hawaii": "h:us45", "Puerto Rico": "h:us45", "Guam": "h:us45", "American Samoa": "h:us45", "Philippines": "h:us45" } }, // 45 estrelas até 4/jul/1908
     { y: 1908, y1: 1911, f: { "Kingdom of Hawaii": "h:us46", "Puerto Rico": "h:us46", "Guam": "h:us46", "American Samoa": "h:us46", "Philippines": "h:us46" } },
     { y: 1912, f: { "Kingdom of Hawaii": "h:us48", "Puerto Rico": "h:us48", "Guam": "h:us48", "American Samoa": "h:us48", "Philippines": "h:us48" } },
-    { y: 100, r: { "Cuba": "Cuba", "British West Indies": "Índias Ocidentais Britânicas", "Martinique": "Martinica" }, f: { "Cuba": "x:cu", "British West Indies": "x:gb", "Martinique": "x:fr" },
+    { y: 1, r: { "Cuba": "Cuba", "British West Indies": "Índias Ocidentais Britânicas", "Martinique": "Martinica" }, f: { "Cuba": "x:cu", "British West Indies": "x:gb", "Martinique": "x:fr" },
       o: { "Cuba": null, "British West Indies": "Reino Unido", "Martinique": "França" } },
-    { y: 100, y1: 1901, r: { "Cuba": "Cuba (ocupação americana)" }, f: { "Cuba": "h:us45" }, o: { "Cuba": null } }, // até 20/mai/1902
+    { y: 1, y1: 1901, r: { "Cuba": "Cuba (ocupação americana)" }, f: { "Cuba": "h:us45" }, o: { "Cuba": null } }, // até 20/mai/1902
     { y: 1906, y1: 1907, r: { "Cuba": "Cuba (ocupação americana)" }, f: { "Cuba": "h:us45" }, o: { "Cuba": null } }, // set/1906 a jan/1909
     { y: 1908, y1: 1908, r: { "Cuba": "Cuba (ocupação americana)" }, f: { "Cuba": "h:us46" }, o: { "Cuba": null } },
     { y: 1821, y1: 1902, m: ["Colômbia", "x:co", ["Colombia", "Panama"]] },
     { y: 1903, r: { "Panama": "Panamá" }, f: { "Panama": "x:pa" }, o: { "Panama": null } }, // 3/nov/1903
-    { y: 100, y1: 1906, r: { "Newfoundland": "Terra Nova" }, f: { "Newfoundland": "x:gb" }, o: { "Newfoundland": "Reino Unido" } },
+    { y: 1, y1: 1906, r: { "Newfoundland": "Terra Nova" }, f: { "Newfoundland": "x:gb" }, o: { "Newfoundland": "Reino Unido" } },
     { y: 1907, r: { "Newfoundland": "Domínio da Terra Nova" }, f: { "Newfoundland": "x:gb" }, o: { "Newfoundland": null } }, // 26/set/1907
-    { y: 100, y1: 1900, f: { "Niue": "x:gb" }, o: { "Niue": "Reino Unido" } },
+    { y: 1, y1: 1900, f: { "Niue": "x:gb" }, o: { "Niue": "Reino Unido" } },
     { y: 1901, f: { "Niue": "x:nz" }, o: { "Niue": "Nova Zelândia" } }, // anexada pela Nova Zelândia em 1901
     // Austrália, Nova Zelândia e Papua
-    { y: 100, y1: 1862, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "Northern Territory (UK)"]] }, // Território do Norte anexado à Austrália Meridional em jul/1863
+    { y: 1, y1: 1862, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "Northern Territory (UK)"]] }, // Território do Norte anexado à Austrália Meridional em jul/1863
     { y: 1863, y1: 1900, m: ["Austrália Meridional (britânica)", "x:gb", ["South Australia (UK)", "Northern Territory (UK)"]] },
     { y: 1856, y1: 1900, r: { "_null_150": "Tasmânia (britânica)" }, f: { "_null_150": "x:gb" }, o: { "_null_150": "Reino Unido" } },
     { y: 1901, m: ["Austrália", "x:au", ["Western Australia (UK)", "Queensland (UK)", "Northern Territory (UK)", "South Australia (UK)", "New South Wales (UK)", "Victoria (UK)", "_null_150"]], o: { "Western Australia (UK)": null } }, // federação em 1/jan/1901
-    { y: 100, y1: 1901, r: { "New Zealand": "Nova Zelândia" }, f: { "New Zealand": "x:gb" }, o: { "New Zealand": "Reino Unido" } },
+    { y: 1, y1: 1901, r: { "New Zealand": "Nova Zelândia" }, f: { "New Zealand": "x:gb" }, o: { "New Zealand": "Reino Unido" } },
     { y: 1902, y1: 1906, r: { "New Zealand": "Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": "Reino Unido" } }, // bandeira de 1902
     { y: 1907, r: { "New Zealand": "Domínio da Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": null } }, // 26/set/1907
-    { y: 100, y1: 1905, r: { "Papua": "Nova Guiné Britânica" }, f: { "Papua": "x:gb" }, o: { "Papua": "Reino Unido" } },
+    { y: 1, y1: 1905, r: { "Papua": "Nova Guiné Britânica" }, f: { "Papua": "x:gb" }, o: { "Papua": "Reino Unido" } },
     { y: 1906, r: { "Papua": "Território de Papua (Austrália)" }, f: { "Papua": "x:au" }, o: { "Papua": "Austrália" } }, // 1/set/1906
     // Ásia
-    { y: 100, m: ["Império do Japão", "x:jp", ["Imperial Japan", "_null_185", "_null_186", "_null_187", "_null_188", "_null_189", "_null_190", "_null_191", "_null_192", "_null_193", "_null_194", "_null_195", "_null_196", "_null_197", "_null_198", "_null_199", "_null_200", "_null_201"]] },
-    { y: 100, r: { "Taiwan": "Taiwan (Japão)", "Bhutan": "Butão", "Goa": "Goa (Índia Portuguesa)", "French India": "Índia Francesa", "Portuguese Timor": "Timor Português",
+    { y: 1, m: ["Império do Japão", "x:jp", ["Imperial Japan", "_null_185", "_null_186", "_null_187", "_null_188", "_null_189", "_null_190", "_null_191", "_null_192", "_null_193", "_null_194", "_null_195", "_null_196", "_null_197", "_null_198", "_null_199", "_null_200", "_null_201"]] },
+    { y: 1, r: { "Taiwan": "Taiwan (Japão)", "Bhutan": "Butão", "Goa": "Goa (Índia Portuguesa)", "French India": "Índia Francesa", "Portuguese Timor": "Timor Português",
       "Macau": "Macau", "Maldives": "Maldivas (protetorado britânico)", "Rattanakosin Kingdom": "Sião" },
       f: { "Taiwan": "x:jp", "Bhutan": "blank", "Afghanistan": "h:af_black", "French India": "x:fr", "Maldives": "x:gb" }, o: { "Taiwan": "Japão" } },
-    { y: 100, m: ["Índia Britânica", "x:gb", ["British Raj", "India"]] },
-    { y: 100, y1: 1905, f: { "Brunei": "h:bn_y" } }, // amarela lisa até 1906
+    { y: 1, m: ["Índia Britânica", "x:gb", ["British Raj", "India"]] },
+    { y: 1, y1: 1905, f: { "Brunei": "h:bn_y" } }, // amarela lisa até 1906
     { y: 1906, f: { "Brunei": "h:bn06" } },
-    { y: 100, y1: 1904, r: { "Korea": "Império Coreano" }, f: { "Korea": "x:kr" }, o: { "Korea": null } },
+    { y: 1, y1: 1904, r: { "Korea": "Império Coreano" }, f: { "Korea": "x:kr" }, o: { "Korea": null } },
     { y: 1905, y1: 1909, r: { "Korea": "Império Coreano (protetorado japonês)" }, f: { "Korea": "x:kr" }, o: { "Korea": null } }, // nov/1905
     { y: 1910, r: { "Korea": "Coreia (Japão)" }, f: { "Korea": "x:jp" }, o: { "Korea": "Japão" } }, // 29/ago/1910
     { y: 1720, y1: 1910, /*fixo*/ m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Mongolia", "Tibet"]] }, // zungares expulsos do Tibete em 1720
@@ -196,11 +196,11 @@ export const EVENTS = {
     { y: 1646, /*fixo*/ m: [null, null, ["Manchu Empire", "CN Fujian"]] }, // Fuzhou em 17/out/1646
     { y: 1650, /*fixo*/ m: [null, null, ["Manchu Empire", "CN Hubei", "CN Jiangxi", "CN Guangdong"]] }, // Huguang, Jiangxi e Cantão retomados em 1649–1650 (Cantão em 24/nov/1650)
     { y: 1758, y1: 1910, m: [null, null, ["Manchu Empire", "Tuva"]] }, // Tuva sob os Qing de 1758 a 1911
-    { y: 100, y1: 1757, m: [null, null, ["Xinjiang", "Tuva"]] }, // canatos Khotgoid e Zungar (1634–1758)
+    { y: 1, y1: 1757, m: [null, null, ["Xinjiang", "Tuva"]] }, // canatos Khotgoid e Zungar (1634–1758)
     { y: 1911, y1: 1911, m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Tibet", "Tuva"]] },
     { y: 1911, r: { "Mongolia": "Mongólia (Canato de Bogd)" }, f: { "Mongolia": "h:mn_bogd" }, o: { "Mongolia": null } }, // dez/1911
     { y: 1912, r: { "Manchu Empire": "República da China", "Tibet": "Tibete", "Tuva": "República de Uriankhai" }, f: { "Manchu Empire": "h:cn_5", "Tibet": "blank", "Tuva": "blank" }, o: { "Manchu Empire": null, "Tibet": null, "Tuva": null } }, // Uriankhai: república de 1/dez/1911 a abr/1914 (en.wikipedia Uryankhay Republic; Cliopatria e OHM)
-    { y: 100, m: ["Império Russo", "x:ru", ["Russian Empire", "central Asian khanates"]] },
+    { y: 1, m: ["Império Russo", "x:ru", ["Russian Empire", "central Asian khanates"]] },
     // Oriente Médio
     { y: 1821, y1: 1831, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Hasa", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir"]] },
     { y: 1818, y1: 1820, m: ["Império Otomano", "blank", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Hasa", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159", "Asir", "Greece"]] }, // Hasa tomada por Ibrahim Paxá após a queda de Diriyah (1818)
@@ -208,14 +208,14 @@ export const EVENTS = {
     ...perYear(1517, 1522, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "Asir", "Greece"]] }), /*fixo*/ // Rodes rende-se em 20/dez/1522; Cavaleiros partem em 1/jan/1523
     { y: 1430, y1: 1459, /*fixo*/ m: ["Despotado da Moreia", "blank", ["Morea", "Achaea"]], o: { "Morea": null } }, // Tomás e Demétrio Paleólogo (1449–1460); Mistra tomada em 29/mai/1460; portos venezianos (Modon, Coron, Náuplia, Argos) não separados
     { y: 1453, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Constantinople"]] }, // Constantinopla tomada em 29/mai/1453
-    { y: 100, y1: 1452, /*fixo*/ r: { "Constantinople": "Império Bizantino" }, f: { "Constantinople": "blank" }, o: { "Constantinople": null } }, // Constantino XI (1449–1453); fronteira aproximada (província de Istambul)
+    { y: 1, y1: 1452, /*fixo*/ r: { "Constantinople": "Império Bizantino" }, f: { "Constantinople": "blank" }, o: { "Constantinople": null } }, // Constantino XI (1449–1453); fronteira aproximada (província de Istambul)
     { y: 1461, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Trebizond"]] }, // Trebizonda rende-se em 15/ago/1461
     { y: 1204, y1: 1460, /*fixo*/ r: { "Trebizond": "Império de Trebizonda" }, f: { "Trebizond": "blank" }, o: { "Trebizond": null } }, // João IV (1429–1459), Davi (1459–1461); fronteira aproximada
     { y: 1461, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Candar"]] }, // Sinope tomada por Maomé II em 1461
-    { y: 100, y1: 1460, /*fixo*/ r: { "Candar": "Beilhique de Candar (Isfendiyáridas)" }, f: { "Candar": "blank" }, o: { "Candar": null } }, // Kastamonu e Sinope; Ismail Bei (1443–1461)
+    { y: 1, y1: 1460, /*fixo*/ r: { "Candar": "Beilhique de Candar (Isfendiyáridas)" }, f: { "Candar": "blank" }, o: { "Candar": null } }, // Kastamonu e Sinope; Ismail Bei (1443–1461)
     { y: 1468, y1: 1912, /*fixo*/ m: [null, null, ["Ottoman Empire", "Karaman"]] }, // Konya anexada em 1468; o beilhique só acaba em 1487 (resistência nas montanhas, não separada)
-    { y: 100, y1: 1467, /*fixo*/ r: { "Karaman": "Beilhique de Karaman (Caramânidas)" }, f: { "Karaman": "blank" }, o: { "Karaman": null } }, // Konya; fronteira aproximada
-    ...perYear(100, 1516, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), /*fixo*/
+    { y: 1, y1: 1467, /*fixo*/ r: { "Karaman": "Beilhique de Karaman (Caramânidas)" }, f: { "Karaman": "blank" }, o: { "Karaman": null } }, // Konya; fronteira aproximada
+    ...perYear(1, 1516, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), /*fixo*/
     ...perYear(1369, 1516, { m: ["Império Otomano", "blank", ["Ottoman Empire", "East Thrace"]] }), /*fixo*/ // Adrianópolis: 1369 segundo a maioria dos autores modernos
     ...perYear(1371, 1516, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Western Thrace"]] }), /*fixo*/ // após Maritsa (1371) // Síria e Egito mamelucos até 1516–1517
     ...perYear(1387, 1402, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Ottoman Macedonia"]] }), /*fixo*/ // Tessalônica otomana de abr/1387 a 1403
@@ -237,27 +237,27 @@ export const EVENTS = {
     { y: 1902, y1: 1903, r: { "Riyadh": "Emirado de Riad" }, f: { "Riyadh": "x:sa" } },
     { y: 1904, r: { "Hail": "Emirado de Jabal Shammar" }, f: { "Hail": "blank" } },
     { y: 1904, m: ["Emirado de Riad", "x:sa", ["Riyadh", "Qassim"]] }, // Qassim em 1904–1906
-    { y: 100, r: { "Arabia": null, "Kuwait": "Kuwait", "Bahrain": "Bahrein (protetorado britânico)", "Qatar": "Catar", "Trucial Oman": "Estados da Trégua (protetorado britânico)",
+    { y: 1, r: { "Arabia": null, "Kuwait": "Kuwait", "Bahrain": "Bahrein (protetorado britânico)", "Qatar": "Catar", "Trucial Oman": "Estados da Trégua (protetorado britânico)",
       "Oman": "Mascate e Omã", "Aden": "Áden e protetorados (britânicos)", "Cyprus": "Chipre (administração britânica)", "Malta": "Malta", "Gibraltar": "Gibraltar" },
       f: { "Kuwait": "x:tr", "Bahrain": "x:gb", "Qatar": "blank", "Trucial Oman": "h:trucial", "Oman": "h:om_red", "Aden": "x:gb", "Cyprus": "x:gb", "Malta": "x:gb", "Gibraltar": "x:gb" },
       o: { "Kuwait": null, "Qatar": null, "Trucial Oman": null, "Oman": null, "Cyprus": null } },
     // Europa
-    { y: 100, r: { "Germany": "Império Alemão", "Italy": "Reino da Itália", "Austria Hungary": "Áustria-Hungria", "Faroe Islands": "Ilhas Faroé", "Channel Islands": "Ilhas do Canal",
+    { y: 1, r: { "Germany": "Império Alemão", "Italy": "Reino da Itália", "Austria Hungary": "Áustria-Hungria", "Faroe Islands": "Ilhas Faroé", "Channel Islands": "Ilhas do Canal",
       "Finland": "Grão-Ducado da Finlândia" },
       f: { "Faroe Islands": "x:dk", "Channel Islands": "x:gb", "Finland": "x:ru" }, o: { "Finland": "Império Russo" } },
-    { y: 100, m: ["Reino Unido", "x:gb", ["United Kingdom of Great Britain and Ireland", "_null_164", "_null_165", "_null_166", "_null_167", "_null_168", "_null_169", "_null_170", "_null_171", "_null_172", "_null_173", "_null_174", "_null_175", "_null_176", "_null_177", "_null_178", "_null_179", "_null_180", "_null_181", "_null_182", "_null_184"]] },
-    { y: 100, m: ["Suécia", "x:se", ["Sweden–Norway", "_null_149"]] },
-    { y: 100, y1: 1904, r: { "Sweden–Norway": "Suécia (em união com a Noruega)", "Norway": "Noruega (em união com a Suécia)" }, f: { "Sweden–Norway": "h:se_union", "Norway": "x:no" }, o: { "Norway": null } }, // Noruega tirou a marca da união da bandeira em 1899; a Suécia manteve até 1905
+    { y: 1, m: ["Reino Unido", "x:gb", ["United Kingdom of Great Britain and Ireland", "_null_164", "_null_165", "_null_166", "_null_167", "_null_168", "_null_169", "_null_170", "_null_171", "_null_172", "_null_173", "_null_174", "_null_175", "_null_176", "_null_177", "_null_178", "_null_179", "_null_180", "_null_181", "_null_182", "_null_184"]] },
+    { y: 1, m: ["Suécia", "x:se", ["Sweden–Norway", "_null_149"]] },
+    { y: 1, y1: 1904, r: { "Sweden–Norway": "Suécia (em união com a Noruega)", "Norway": "Noruega (em união com a Suécia)" }, f: { "Sweden–Norway": "h:se_union", "Norway": "x:no" }, o: { "Norway": null } }, // Noruega tirou a marca da união da bandeira em 1899; a Suécia manteve até 1905
     { y: 1905, r: { "Sweden–Norway": "Suécia", "Norway": "Noruega" }, f: { "Sweden–Norway": "x:se", "Norway": "x:no" }, o: { "Norway": null } }, // jun–out/1905
     { y: 1808, y1: 1909, r: { "Portugal": "Reino de Portugal" } },
-    { y: 100, y1: 1909, f: { "Portuguese East Africa": "h:pt_mon", "Portuguese Guinea": "h:pt_mon", "Cape Verde": "h:pt_mon", "Sao Tome": "h:pt_mon", "Goa": "h:pt_mon", "Macau": "h:pt_mon", "Portuguese Timor": "h:pt_mon", "Angola": "h:pt_mon" } },
+    { y: 1, y1: 1909, f: { "Portuguese East Africa": "h:pt_mon", "Portuguese Guinea": "h:pt_mon", "Cape Verde": "h:pt_mon", "Sao Tome": "h:pt_mon", "Goa": "h:pt_mon", "Macau": "h:pt_mon", "Portuguese Timor": "h:pt_mon", "Angola": "h:pt_mon" } },
     { y: 1910, f: { "Portuguese East Africa": "x:pt", "Portuguese Guinea": "x:pt", "Cape Verde": "x:pt", "Sao Tome": "x:pt", "Goa": "x:pt", "Macau": "x:pt", "Portuguese Timor": "x:pt", "Angola": "x:pt" } }, // república em 5/out/1910
     { y: 1878, y1: 1907, r: { "Bosnia-Herzegovina": "Bósnia e Herzegovina (ocupação austro-húngara)" }, f: { "Bosnia-Herzegovina": "h:at_hab" }, o: { "Bosnia-Herzegovina": null } },
     { y: 1908, m: ["Áustria-Hungria", "h:at_hab", ["Austria Hungary", "Bosnia-Herzegovina", "_null_154"]] }, // anexada em out/1908
-    { y: 100, y1: 1907, m: ["Áustria-Hungria", "h:at_hab", ["Austria Hungary", "_null_154"]] },
+    { y: 1, y1: 1907, m: ["Áustria-Hungria", "h:at_hab", ["Austria Hungary", "_null_154"]] },
     { y: 1878, y1: 1907, r: { "Bulgaria": "Principado da Bulgária" }, f: { "Bulgaria": "x:bg" } },
     { y: 1908, r: { "Bulgaria": "Bulgária" }, f: { "Bulgaria": "x:bg" } }, // independência em 5/out/1908
-    { y: 100, y1: 1909, r: { "Montenegro": "Principado de Montenegro" } },
+    { y: 1, y1: 1909, r: { "Montenegro": "Principado de Montenegro" } },
     { y: 1910, r: { "Montenegro": "Reino de Montenegro" } }, // 28/ago/1910
     { y: 1898, y1: 1911, /*fixo*/ r: { "Crete": "Estado de Creta" }, f: { "Crete": "h:cretan" }, o: { "Crete": null } },
     // Guerra dos Bálcãs (31/dez/1912)
@@ -270,7 +270,7 @@ export const EVENTS = {
     // África
     { y: 1911, y1: 1911, r: { "Libya": "Líbia (guerra ítalo-turca)" }, f: { "Libya": "blank" }, o: { "Libya": null } },
     { y: 1912, r: { "Libya": "Líbia Italiana" }, f: { "Libya": "h:it_sav" }, o: { "Libya": "Itália" } }, // Tratado de Ouchy, out/1912
-    { y: 100, r: { "Egypt": "Quedivato do Egito", "Darfur": "Sultanato de Darfur", "Anglo-Egyptian Sudan": "Sudão Anglo-Egípcio", "Algeria": "Argélia (França)", "Tunisia": "Tunísia (protetorado francês)",
+    { y: 1, r: { "Egypt": "Quedivato do Egito", "Darfur": "Sultanato de Darfur", "Anglo-Egyptian Sudan": "Sudão Anglo-Egípcio", "Algeria": "Argélia (França)", "Tunisia": "Tunísia (protetorado francês)",
       "Rio de Oro": "Rio de Oro (Espanha)", "French West Africa": "África Ocidental Francesa", "Gambia": "Gâmbia", "Sierra Leone": "Serra Leoa", "Portuguese Guinea": "Guiné Portuguesa",
       "Liberia": "Libéria", "Gold Coast": "Costa do Ouro", "Togoland": "Togolândia", "Nigeria": "Nigéria", "Kamerun": "Camarões Alemão", "Spanish Guinea": "Guiné Espanhola",
       "Angola": "Angola", "German South-West Africa": "Sudoeste Africano Alemão", "Cape Colony": "Colônia do Cabo", "Natal": "Colônia de Natal", "Basutoland": "Basutolândia",
@@ -291,96 +291,96 @@ export const EVENTS = {
       "Rhodesia": "Reino Unido", "Portuguese East Africa": "Portugal", "German East Africa": "Império Alemão", "British East Africa": "Reino Unido", "Uganda": "Reino Unido",
       "Zanzibar": "Reino Unido", "Ethiopia": null, "Eritrea": "Itália", "French Somaliland": "França", "British Somaliland": "Reino Unido", "Italian Somaliland": "Itália",
       "Madagascar": "França", "Comoros": "França", "Reunion": "França", "Mauritius": "Reino Unido", "Seychelles": "Reino Unido", "Cape Verde": "Portugal", "Sao Tome": "Portugal" } },
-    { y: 100, y1: 1911, r: { "Morocco": "Marrocos" }, f: { "Morocco": "h:ma_red" }, o: { "Morocco": null } },
+    { y: 1, y1: 1911, r: { "Morocco": "Marrocos" }, f: { "Morocco": "h:ma_red" }, o: { "Morocco": null } },
     { y: 1912, r: { "Morocco": "Marrocos (protetorado francês)" }, f: { "Morocco": "x:fr" }, o: { "Morocco": "França" } }, // 30/mar/1912
-    { y: 100, y1: 1902, r: { "Mauritania": null } }, // emirados mouros (pendente)
+    { y: 1, y1: 1902, r: { "Mauritania": null } }, // emirados mouros (pendente)
     { y: 1903, m: ["África Ocidental Francesa", "x:fr", ["French West Africa", "Mauritania"]] }, // protetorado em 1903
-    { y: 100, y1: 1909, r: { "French Congo": "Congo Francês" }, f: { "French Congo": "x:fr" }, o: { "French Congo": "França" } },
+    { y: 1, y1: 1909, r: { "French Congo": "Congo Francês" }, f: { "French Congo": "x:fr" }, o: { "French Congo": "França" } },
     { y: 1910, r: { "French Congo": "África Equatorial Francesa" }, f: { "French Congo": "x:fr" }, o: { "French Congo": "França" } }, // jan/1910
-    { y: 100, y1: 1907, r: { "Congo Free State": "Estado Livre do Congo" }, f: { "Congo Free State": "h:cfs" }, o: { "Congo Free State": null } },
+    { y: 1, y1: 1907, r: { "Congo Free State": "Estado Livre do Congo" }, f: { "Congo Free State": "h:cfs" }, o: { "Congo Free State": null } },
     { y: 1908, r: { "Congo Free State": "Congo Belga" }, f: { "Congo Free State": "x:be" }, o: { "Congo Free State": "Bélgica" } }, // 15/nov/1908
-    { y: 100, y1: 1901, r: { "Transvaal": "Transvaal (Guerra dos Bôeres)", "Orange Free State": "Estado Livre de Orange (Guerra dos Bôeres)" },
+    { y: 1, y1: 1901, r: { "Transvaal": "Transvaal (Guerra dos Bôeres)", "Orange Free State": "Estado Livre de Orange (Guerra dos Bôeres)" },
       f: { "Transvaal": "blank", "Orange Free State": "blank" }, o: { "Transvaal": null, "Orange Free State": null } }, // anexados em 1900; guerra até 31/mai/1902
     { y: 1902, y1: 1909, r: { "Transvaal": "Colônia do Transvaal", "Orange Free State": "Colônia do Rio Orange" }, f: { "Transvaal": "x:gb", "Orange Free State": "x:gb" },
       o: { "Transvaal": "Reino Unido", "Orange Free State": "Reino Unido" } },
     { y: 1910, m: ["União Sul-Africana", "h:za_red", ["Cape Colony", "Natal", "Zululand", "Transvaal", "Orange Free State"]], o: { "Cape Colony": null } }, // 31/mai/1910
-    { y: 100, y1: 1902, r: { "Swaziland": "Suazilândia" }, f: { "Swaziland": "blank" }, o: { "Swaziland": null } },
+    { y: 1, y1: 1902, r: { "Swaziland": "Suazilândia" }, f: { "Swaziland": "blank" }, o: { "Swaziland": null } },
     { y: 1903, r: { "Swaziland": "Suazilândia (protetorado britânico)" }, f: { "Swaziland": "x:gb" }, o: { "Swaziland": null } },
-    { y: 100, y1: 1906, r: { "British Central Africa": "África Central Britânica" }, f: { "British Central Africa": "x:gb" }, o: { "British Central Africa": "Reino Unido" } },
+    { y: 1, y1: 1906, r: { "British Central Africa": "África Central Britânica" }, f: { "British Central Africa": "x:gb" }, o: { "British Central Africa": "Reino Unido" } },
     { y: 1907, r: { "British Central Africa": "Niassalândia" }, f: { "British Central Africa": "x:gb" }, o: { "British Central Africa": "Reino Unido" } },
     // revisão 1885–1899 (situação em 31/dez; fontes: Wikipedia)
     { y: 1894, y1: 1897, r: { "Kingdom of Hawaii": "República do Havaí" }, f: { "Kingdom of Hawaii": "h:hawaii" }, o: { "Kingdom of Hawaii": null } }, // 4/jul/1894 a 12/ago/1898; manteve a bandeira do reino
-    { y: 100, y1: 1897, r: { "Guam": "Guam (Espanha)", "Puerto Rico": "Porto Rico (Espanha)", "Cuba": "Cuba (Espanha)", "Philippines": "Filipinas (Espanha)" },
+    { y: 1, y1: 1897, r: { "Guam": "Guam (Espanha)", "Puerto Rico": "Porto Rico (Espanha)", "Cuba": "Cuba (Espanha)", "Philippines": "Filipinas (Espanha)" },
       f: { "Guam": "x:es", "Puerto Rico": "x:es", "Cuba": "x:es", "Philippines": "x:es" }, o: { "Guam": "Espanha", "Puerto Rico": "Espanha", "Cuba": "Espanha", "Philippines": "Espanha" } },
     { y: 1898, y1: 1898, r: { "Puerto Rico": "Porto Rico (ocupação americana)", "Cuba": "Cuba (Guerra Hispano-Americana)", "Philippines": "Filipinas (Revolução Filipina)" },
       f: { "Puerto Rico": "h:us45", "Cuba": "blank", "Philippines": "blank" }, o: { "Puerto Rico": null, "Cuba": null, "Philippines": null } }, // Tratado de Paris assinado em 10/dez/1898, em vigor em 11/abr/1899
     { y: 1898, y1: 1898, r: { "Guam": "Guam (ocupação americana)" }, o: { "Guam": null } }, // rendeu-se em 20/jun/1898
-    { y: 100, y1: 1898, r: { "Micronesia": "Carolinas e Marianas (Espanha)" }, f: { "Micronesia": "x:es" }, o: { "Micronesia": "Espanha" } }, // vendidas à Alemanha pelo tratado de 12/fev/1899
-    { y: 100, y1: 1899, m: ["Samoa", "blank", ["Samoa", "American Samoa"]], o: { "Samoa": null } }, // partilha só em 1900
-    { y: 100, y1: 1899, r: { "Niue": "Niue", "Tonga": "Reino de Tonga" }, f: { "Niue": "blank", "Tonga": "x:to" }, o: { "Niue": null, "Tonga": null } }, // protetorados britânicos em 1900
-    { y: 100, y1: 1896, r: { "Korea": "Reino de Joseon" }, f: { "Korea": "x:kr" }, o: { "Korea": null } }, // Império Coreano em 13/out/1897; taegukgi oficial desde 1883
-    { y: 100, y1: 1897, f: { "Norway": "h:no_union", "Sweden–Norway": "h:se_union" } },
+    { y: 1, y1: 1898, r: { "Micronesia": "Carolinas e Marianas (Espanha)" }, f: { "Micronesia": "x:es" }, o: { "Micronesia": "Espanha" } }, // vendidas à Alemanha pelo tratado de 12/fev/1899
+    { y: 1, y1: 1899, m: ["Samoa", "blank", ["Samoa", "American Samoa"]], o: { "Samoa": null } }, // partilha só em 1900
+    { y: 1, y1: 1899, r: { "Niue": "Niue", "Tonga": "Reino de Tonga" }, f: { "Niue": "blank", "Tonga": "x:to" }, o: { "Niue": null, "Tonga": null } }, // protetorados britânicos em 1900
+    { y: 1, y1: 1896, r: { "Korea": "Reino de Joseon" }, f: { "Korea": "x:kr" }, o: { "Korea": null } }, // Império Coreano em 13/out/1897; taegukgi oficial desde 1883
+    { y: 1, y1: 1897, f: { "Norway": "h:no_union", "Sweden–Norway": "h:se_union" } },
     { y: 1898, y1: 1898, f: { "Norway": "h:no_union" } }, // lei de 10/dez/1898; a bandeira "pura" foi hasteada a partir de 1899
     { y: 1840, y1: 1896, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Crete"]] },
     { y: 1897, y1: 1897, r: { "Crete": "Creta (ocupação das Grandes Potências)" }, f: { "Crete": "blank" }, o: { "Crete": null } }, // revolta e ocupação em mar–abr/1897; Estado de Creta proclamado em 9/dez/1898
     { y: 1883, y1: 1897, m: ["Estado Mahdista", "blank", ["Anglo-Egyptian Sudan", "Darfur"]], o: { "Anglo-Egyptian Sudan": null } },
     { y: 1898, y1: 1898, r: { "Anglo-Egyptian Sudan": "Sudão (ocupação anglo-egípcia)" }, f: { "Anglo-Egyptian Sudan": "x:gb" }, o: { "Anglo-Egyptian Sudan": null } }, // Omdurman 2/set/1898; convenção de 18/jan/1899
-    { y: 100, y1: 1896, f: { "Ethiopia": "blank" } }, // primeira bandeira oficial em 11/out/1897
+    { y: 1, y1: 1896, f: { "Ethiopia": "blank" } }, // primeira bandeira oficial em 11/out/1897
     { y: 1895, y1: 1895, r: { "Madagascar": "Reino Merina (invasão francesa)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } },
     { y: 1896, y1: 1896, r: { "Madagascar": "Madagascar (protetorado francês)" } }, // anexada em 1897
-    { y: 100, y1: 1899, r: { "Nigeria": "Costa do Níger, Lagos e Cia. Real do Níger (britânicos)" } }, // protetorados da Nigéria em 1/jan/1900
-    { y: 100, y1: 1899, r: { "Transvaal": "Transvaal (República Sul-Africana)", "Orange Free State": "Estado Livre de Orange" },
+    { y: 1, y1: 1899, r: { "Nigeria": "Costa do Níger, Lagos e Cia. Real do Níger (britânicos)" } }, // protetorados da Nigéria em 1/jan/1900
+    { y: 1, y1: 1899, r: { "Transvaal": "Transvaal (República Sul-Africana)", "Orange Free State": "Estado Livre de Orange" },
       f: { "Transvaal": "h:transvaal", "Orange Free State": "h:ofs" }, o: { "Transvaal": null, "Orange Free State": null } }, // Guerra dos Bôeres desde 11/out/1899; anexados em 1900
     { y: 1894, y1: 1898, r: { "Swaziland": "Suazilândia (protetorado do Transvaal)" }, f: { "Swaziland": "blank" }, o: { "Swaziland": "Transvaal (República Sul-Africana)" } }, // convenção de 1894 até out/1899
-    { y: 100, y1: 1892, r: { "Kingdom of Hawaii": "Reino do Havaí" }, f: { "Kingdom of Hawaii": "h:hawaii" }, o: { "Kingdom of Hawaii": null } },
+    { y: 1, y1: 1892, r: { "Kingdom of Hawaii": "Reino do Havaí" }, f: { "Kingdom of Hawaii": "h:hawaii" }, o: { "Kingdom of Hawaii": null } },
     { y: 1893, y1: 1893, r: { "Kingdom of Hawaii": "Havaí (Governo Provisório)" }, f: { "Kingdom of Hawaii": "h:hawaii" }, o: { "Kingdom of Hawaii": null } }, // monarquia derrubada em 17/jan/1893
-    { y: 100, y1: 1894, r: { "Madagascar": "Reino Merina (protetorado reivindicado pela França)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } }, // protetorado desde 1882 (Wikipedia); monarquia até 1897
-    { y: 100, y1: 1893, r: { "Swaziland": "Suazilândia" }, f: { "Swaziland": "blank" }, o: { "Swaziland": null } }, // convenção de dez/1894 a pôs sob o Transvaal
+    { y: 1, y1: 1894, r: { "Madagascar": "Reino Merina (protetorado reivindicado pela França)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } }, // protetorado desde 1882 (Wikipedia); monarquia até 1897
+    { y: 1, y1: 1893, r: { "Swaziland": "Suazilândia" }, f: { "Swaziland": "blank" }, o: { "Swaziland": null } }, // convenção de dez/1894 a pôs sob o Transvaal
     { y: 1683, y1: 1894, /*fixo*/ m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Taiwan"]] }, // Tungning rende-se em 5/set/1683 // Tratado de Shimonoseki, 17/abr/1895
     { y: 1891, y1: 1892, r: { "Uganda": "Uganda (Cia. Imperial Britânica da África Oriental)" } }, // tratado de 1891 // a companhia saiu em 31/mar/1893; protetorado em 18/jun/1894
-    { y: 100, y1: 1894, r: { "British East Africa": "África Oriental Britânica (Cia. Imperial Britânica da África Oriental)" } }, // protetorado em 1/jul/1895
-    { y: 100, y1: 1894, r: { "French West Africa": "Colônias francesas da África Ocidental" } }, // federação criada em 27/out/1895
-    { y: 100, y1: 1894, r: { "Rhodesia": "Territórios da Companhia Britânica da África do Sul" } }, // nome Rodésia adotado em 1895
-    { y: 100, y1: 1898, r: { "Marshall Islands": "Ilhas Marshall (protetorado alemão)" }, f: { "Marshall Islands": "h:de_emp" }, o: { "Marshall Islands": "Império Alemão" } }, // 1885
+    { y: 1, y1: 1894, r: { "British East Africa": "África Oriental Britânica (Cia. Imperial Britânica da África Oriental)" } }, // protetorado em 1/jul/1895
+    { y: 1, y1: 1894, r: { "French West Africa": "Colônias francesas da África Ocidental" } }, // federação criada em 27/out/1895
+    { y: 1, y1: 1894, r: { "Rhodesia": "Territórios da Companhia Britânica da África do Sul" } }, // nome Rodésia adotado em 1895
+    { y: 1, y1: 1898, r: { "Marshall Islands": "Ilhas Marshall (protetorado alemão)" }, f: { "Marshall Islands": "h:de_emp" }, o: { "Marshall Islands": "Império Alemão" } }, // 1885
     { y: 1899, m: ["Micronésia Alemã", "h:de_emp", ["Micronesia", "Marshall Islands"]] },
     // Axanti: império até a ocupação britânica de jan/1896, protetorado em 1897, colônia anexada à Costa do Ouro em 1/jan/1902
     { y: 1701, y1: 1895, /*fixo*/ r: { "Ashanti": "Império Axanti" }, f: { "Ashanti": "blank" }, o: { "Ashanti": null } },
     { y: 1896, y1: 1901, r: { "Ashanti": "Axanti (protetorado britânico)" }, f: { "Ashanti": "x:gb" }, o: { "Ashanti": "Reino Unido" } },
     { y: 1902, m: ["Costa do Ouro", "x:gb", ["Gold Coast", "Gold Coast GB", "Ashanti"]] },
     // 1885–1889
-    { y: 100, y1: 1890, r: { "Hail": "Emirado de Jabal Shammar", "Riyadh": "Emirado de Négede", "Qassim": null }, f: { "Hail": "blank", "Riyadh": "blank" }, o: { "Hail": null, "Riyadh": null } },
-    { y: 100, y1: 1888, r: { "Kingdom of Brazil": "Império do Brasil" }, f: { "Kingdom of Brazil": "h:br_emp" }, o: { "Kingdom of Brazil": null } }, // república em 15/nov/1889, bandeira em 19/nov/1889
+    { y: 1, y1: 1890, r: { "Hail": "Emirado de Jabal Shammar", "Riyadh": "Emirado de Négede", "Qassim": null }, f: { "Hail": "blank", "Riyadh": "blank" }, o: { "Hail": null, "Riyadh": null } },
+    { y: 1, y1: 1888, r: { "Kingdom of Brazil": "Império do Brasil" }, f: { "Kingdom of Brazil": "h:br_emp" }, o: { "Kingdom of Brazil": null } }, // república em 15/nov/1889, bandeira em 19/nov/1889
     { y: 1861, y1: 1885, r: { "Colombia": "Estados Unidos da Colômbia" } }, // República da Colômbia em 1886
-    { y: 100, y1: 1886, r: { "French Indochina": "Cochinchina, Aname, Tonquim e Camboja (França)" } }, // União Indochinesa em 17/out/1887
-    { y: 100, y1: 1886, r: { "Wallis and Futuna Islands": "Wallis e Futuna" }, f: { "Wallis and Futuna Islands": "blank" }, o: { "Wallis and Futuna Islands": null } }, // protetorado em 5/abr/1887
-    { y: 100, y1: 1889, r: { "Zanzibar": "Sultanato de Zanzibar" }, f: { "Zanzibar": "h:zanzibar" }, o: { "Zanzibar": null } }, // protetorado britânico em 1890
-    { y: 100, y1: 1889, r: { "Eritrea": "Possessões italianas do Mar Vermelho" } }, // colônia da Eritreia em 1/jan/1890
-    { y: 100, y1: 1888, r: { "Italian Somaliland": null } }, // protetorados de 1889
-    { y: 100, y1: 1888, r: { "Rhodesia": null, "British Central Africa": null } }, // carta da BSAC em 20/dez/1889; protetorado proclamado em 1889
-    { y: 100, y1: 1887, r: { "British East Africa": null } }, // carta da IBEAC em 6/set/1888
-    { y: 100, y1: 1890, r: { "Uganda": null } },
-    { y: 100, y1: 1892, r: { "Nigeria": "Rios do Petróleo, Lagos e Cia. do Níger (britânicos)" } }, // Costa do Níger desde 12/mai/1893
+    { y: 1, y1: 1886, r: { "French Indochina": "Cochinchina, Aname, Tonquim e Camboja (França)" } }, // União Indochinesa em 17/out/1887
+    { y: 1, y1: 1886, r: { "Wallis and Futuna Islands": "Wallis e Futuna" }, f: { "Wallis and Futuna Islands": "blank" }, o: { "Wallis and Futuna Islands": null } }, // protetorado em 5/abr/1887
+    { y: 1, y1: 1889, r: { "Zanzibar": "Sultanato de Zanzibar" }, f: { "Zanzibar": "h:zanzibar" }, o: { "Zanzibar": null } }, // protetorado britânico em 1890
+    { y: 1, y1: 1889, r: { "Eritrea": "Possessões italianas do Mar Vermelho" } }, // colônia da Eritreia em 1/jan/1890
+    { y: 1, y1: 1888, r: { "Italian Somaliland": null } }, // protetorados de 1889
+    { y: 1, y1: 1888, r: { "Rhodesia": null, "British Central Africa": null } }, // carta da BSAC em 20/dez/1889; protetorado proclamado em 1889
+    { y: 1, y1: 1887, r: { "British East Africa": null } }, // carta da IBEAC em 6/set/1888
+    { y: 1, y1: 1890, r: { "Uganda": null } },
+    { y: 1, y1: 1892, r: { "Nigeria": "Rios do Petróleo, Lagos e Cia. do Níger (britânicos)" } }, // Costa do Níger desde 12/mai/1893
     // revisão 1880–1884 (mapa de 1900; situação em 31/dez; fontes: Wikipedia). Unidades novas em hist-overrides.json.
     // Bálcãs
     { y: 1878, y1: 1884, r: { "Eastern Rumelia": "Rumélia Oriental (província autônoma otomana)" }, f: { "Eastern Rumelia": "blank" }, o: { "Eastern Rumelia": "Império Otomano" } }, // Tratado de Berlim, 13/jul/1878
     { y: 1885, y1: 1907, m: ["Principado da Bulgária", "x:bg", ["Bulgaria", "Eastern Rumelia"]] }, // união de fato em 6/set/1885
     { y: 1908, m: ["Bulgária", "x:bg", ["Bulgaria", "Eastern Rumelia"]] },
-    { y: 100, y1: 1392, m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }, // Convenção de Constantinopla, 2/jul/1881
+    { y: 1, y1: 1392, m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }, // Convenção de Constantinopla, 2/jul/1881
     { y: 1393, y1: 1880, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Thessaly"]] }, // Convenção de Constantinopla, 2/jul/1881
     { y: 1881, m: ["Grécia", "h:gr_cross", ["Greece", "Thessaly"]] },
     // Birmânia
-    { y: 100, y1: 1884, r: { "Upper Burma": "Reino da Birmânia", "Shan States": "Estados Shan" }, f: { "Upper Burma": "blank", "Shan States": "blank" }, o: { "Upper Burma": null, "Shan States": null } }, // anexado em 29/nov/1885
+    { y: 1, y1: 1884, r: { "Upper Burma": "Reino da Birmânia", "Shan States": "Estados Shan" }, f: { "Upper Burma": "blank", "Shan States": "blank" }, o: { "Upper Burma": null, "Shan States": null } }, // anexado em 29/nov/1885
     { y: 1885, m: ["Índia Britânica", "x:gb", ["British Raj", "Upper Burma", "Shan States"]] },
-    { y: 100, y1: 1891, r: { "Karenni": "Estados Karenni" }, f: { "Karenni": "blank" }, o: { "Karenni": null } }, // independência garantida em 1875; tributários da Birmânia Britânica em 1892
+    { y: 1, y1: 1891, r: { "Karenni": "Estados Karenni" }, f: { "Karenni": "blank" }, o: { "Karenni": null } }, // independência garantida em 1875; tributários da Birmânia Britânica em 1892
     { y: 1892, m: ["Índia Britânica", "x:gb", ["British Raj", "Karenni"]] },
     // Indochina e Sião
-    { y: 100, y1: 1882, r: { "French Indochina": "Đại Nam (Vietnã)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } },
+    { y: 1, y1: 1882, r: { "French Indochina": "Đại Nam (Vietnã)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } },
     { y: 1883, y1: 1884, r: { "French Indochina": "Aname e Tonquim (protetorado francês)" }, f: { "French Indochina": "x:fr" }, o: { "French Indochina": "França" } }, // Tratado Harmand, 25/ago/1883; Patenôtre, 6/jun/1884
-    { y: 100, y1: 1884, r: { "Cochinchina": "Cochinchina Francesa", "Cambodia": "Camboja (protetorado francês)" }, f: { "Cochinchina": "x:fr", "Cambodia": "x:fr" }, o: { "Cochinchina": "França", "Cambodia": "França" } },
+    { y: 1, y1: 1884, r: { "Cochinchina": "Cochinchina Francesa", "Cambodia": "Camboja (protetorado francês)" }, f: { "Cochinchina": "x:fr", "Cambodia": "x:fr" }, o: { "Cochinchina": "França", "Cambodia": "França" } },
     { y: 1885, y1: 1886, m: ["Cochinchina, Aname, Tonquim e Camboja (França)", "x:fr", ["French Indochina", "Cochinchina", "Western Cochinchina", "Cambodia"]], o: { "French Indochina": "França" } },
     { y: 1887, m: ["Indochina Francesa", "x:fr", ["French Indochina", "Cochinchina", "Western Cochinchina", "Cambodia"]], o: { "French Indochina": "França" } },
-    { y: 100, y1: 1778, m: ["Sião", "h:th_el", ["Rattanakosin Kingdom", "Inner Cambodia"]] }, // Vientiane, Luang Prabang e Champasak vassalos do Sião só em 1778–1779
-    { y: 100, y1: 1778, m: ["Reinos laosianos (Luang Prabang, Vientiane e Champasak)", "blank", ["Siamese Laos", "Sainyabuli"]] }, // Vientiane e Luang Prabang vassalos da Birmânia desde 1765; Champasak independente
+    { y: 1, y1: 1778, m: ["Sião", "h:th_el", ["Rattanakosin Kingdom", "Inner Cambodia"]] }, // Vientiane, Luang Prabang e Champasak vassalos do Sião só em 1778–1779
+    { y: 1, y1: 1778, m: ["Reinos laosianos (Luang Prabang, Vientiane e Champasak)", "blank", ["Siamese Laos", "Sainyabuli"]] }, // Vientiane e Luang Prabang vassalos da Birmânia desde 1765; Champasak independente
     { y: 1779, y1: 1892, m: ["Sião", "h:th_el", ["Rattanakosin Kingdom", "Siamese Laos", "Sainyabuli", "Inner Cambodia"]] }, // margem leste do Mekong cedida em 3/out/1893
     { y: 1893, m: ["Indochina Francesa", "x:fr", ["French Indochina", "Siamese Laos"]] },
     { y: 1893, y1: 1903, m: ["Sião", "h:th_el", ["Rattanakosin Kingdom", "Sainyabuli", "Inner Cambodia"]] }, // margem direita cedida pelo tratado de 13/fev/1904
@@ -388,59 +388,59 @@ export const EVENTS = {
     { y: 1904, y1: 1906, m: ["Sião", "h:th_el", ["Rattanakosin Kingdom", "Inner Cambodia"]] }, // Battambang, Siem Reap e Sisophon cedidas em 23/mar/1907
     { y: 1907, m: ["Indochina Francesa", "x:fr", ["French Indochina", "Inner Cambodia"]] },
     // Malásia e Bornéu
-    { y: 100, y1: 1908, r: { "Siamese Malay States": "Kedah, Perlis, Kelantan e Terengganu (tributários do Sião)" }, f: { "Siamese Malay States": "blank" }, o: { "Siamese Malay States": null } }, // Tratado Anglo-Siamês, 10/mar/1909
+    { y: 1, y1: 1908, r: { "Siamese Malay States": "Kedah, Perlis, Kelantan e Terengganu (tributários do Sião)" }, f: { "Siamese Malay States": "blank" }, o: { "Siamese Malay States": null } }, // Tratado Anglo-Siamês, 10/mar/1909
     { y: 1909, m: ["Malaia", "x:gb", ["Malaya", "Siamese Malay States"]] },
-    { y: 100, y1: 1887, r: { "Sarawak": "Raj de Sarawak" }, f: { "Sarawak": "blank" }, o: { "Sarawak": null } },
+    { y: 1, y1: 1887, r: { "Sarawak": "Raj de Sarawak" }, f: { "Sarawak": "blank" }, o: { "Sarawak": null } },
     { y: 1888, r: { "Sarawak": "Sarawak (protetorado britânico)" }, f: { "Sarawak": "blank" }, o: { "Sarawak": null } }, // 14/jun/1888
-    { y: 100, y1: 1880, r: { "North Borneo": null } }, // carta régia de 1/nov/1881
+    { y: 1, y1: 1880, r: { "North Borneo": null } }, // carta régia de 1/nov/1881
     { y: 1881, y1: 1887, r: { "North Borneo": "Bornéu do Norte (Cia. Britânica de Bornéu do Norte)" }, f: { "North Borneo": "blank" }, o: { "North Borneo": null } },
     { y: 1888, r: { "North Borneo": "Bornéu do Norte (protetorado britânico)" }, f: { "North Borneo": "blank" }, o: { "North Borneo": null } }, // 12/mai/1888
     // Ásia Central
-    { y: 100, y1: 1880, r: { "Ahal": null } }, // Geok Tepe tomada em 1881
+    { y: 1, y1: 1880, r: { "Ahal": null } }, // Geok Tepe tomada em 1881
     { y: 1881, m: ["Império Russo", "x:ru", ["Russian Empire", "Ahal"]] },
-    { y: 100, y1: 1883, r: { "Merv": null } }, // oásis ocupado em 1884
+    { y: 1, y1: 1883, r: { "Merv": null } }, // oásis ocupado em 1884
     { y: 1884, m: ["Império Russo", "x:ru", ["Russian Empire", "Merv"]] },
-    { y: 100, y1: 1882, f: { "Korea": "blank" } }, // taegukgi promulgada em 27/jan/1883
+    { y: 1, y1: 1882, f: { "Korea": "blank" } }, // taegukgi promulgada em 27/jan/1883
     // Guerra do Pacífico
-    { y: 100, y1: 1883, r: { "Tacna and Arica": "Tacna e Arica (ocupadas pelo Chile)", "Tarapaca": "Tarapacá (ocupada pelo Chile)" }, f: { "Tacna and Arica": "x:cl", "Tarapaca": "x:cl" }, o: { "Tacna and Arica": null, "Tarapaca": null } },
+    { y: 1, y1: 1883, r: { "Tacna and Arica": "Tacna e Arica (ocupadas pelo Chile)", "Tarapaca": "Tarapacá (ocupada pelo Chile)" }, f: { "Tacna and Arica": "x:cl", "Tarapaca": "x:cl" }, o: { "Tacna and Arica": null, "Tarapaca": null } },
     { y: 1884, r: { "Tacna and Arica": "Tacna e Arica (administração chilena)" }, f: { "Tacna and Arica": "x:cl" }, o: { "Tacna and Arica": null } }, // Tratado de Ancón (20/out/1883, ratificado em 1884); Tacna voltou ao Peru em 1929
     { y: 1884, m: ["Chile", "x:cl", ["Chile", "Tarapaca"]] },
-    { y: 100, y1: 1883, r: { "Bolivian Litoral": "Litoral boliviano (ocupado pelo Chile)" }, f: { "Bolivian Litoral": "x:cl" }, o: { "Bolivian Litoral": null } },
+    { y: 1, y1: 1883, r: { "Bolivian Litoral": "Litoral boliviano (ocupado pelo Chile)" }, f: { "Bolivian Litoral": "x:cl" }, o: { "Bolivian Litoral": null } },
     { y: 1884, y1: 1904, r: { "Bolivian Litoral": "Litoral boliviano (administração chilena)" }, f: { "Bolivian Litoral": "x:cl" }, o: { "Bolivian Litoral": null } }, // trégua de Valparaíso, 4/abr/1884; tratado de 20/out/1904, ratificado em 10/mar/1905
     { y: 1905, m: ["Chile", "x:cl", ["Chile", "Bolivian Litoral"]] },
     { y: 1881, y1: 1882, r: { "Lima": "Lima (ocupada pelo Chile)" }, f: { "Lima": "x:cl" }, o: { "Lima": null } }, // 17/jan/1881 a 23/out/1883
-    { y: 100, y1: 1880, m: ["Peru", "x:pe", ["Peru", "Lima"]] },
+    { y: 1, y1: 1880, m: ["Peru", "x:pe", ["Peru", "Lima"]] },
     { y: 1883, m: ["Peru", "x:pe", ["Peru", "Lima"]] },
     // África
-    { y: 100, y1: 1881, o: { "Egypt": null } }, // ocupação britânica em set/1882
+    { y: 1, y1: 1881, o: { "Egypt": null } }, // ocupação britânica em set/1882
     { y: 1874, y1: 1882, m: ["Sudão Egípcio", "h:eg_khed", ["Anglo-Egyptian Sudan", "Darfur"]], o: { "Anglo-Egyptian Sudan": "Quedivato do Egito" } },
     { y: 1883, y1: 1884, m: ["Sudão (Guerra Mahdista)", "blank", ["Anglo-Egyptian Sudan", "Darfur"]], o: { "Anglo-Egyptian Sudan": null } }, // Hicks destruído em nov/1883; Cartum caiu em 26/jan/1885
-    { y: 100, y1: 1880, r: { "Tunisia": "Beilhique de Túnis" }, f: { "Tunisia": "x:tn" }, o: { "Tunisia": null } }, // Tratado do Bardo, 12/mai/1881
-    { y: 100, y1: 1880, r: { "Transvaal": "Transvaal (Primeira Guerra dos Bôeres)" }, f: { "Transvaal": "blank" }, o: { "Transvaal": null } }, // anexado em 1877; guerra desde 16/dez/1880
+    { y: 1, y1: 1880, r: { "Tunisia": "Beilhique de Túnis" }, f: { "Tunisia": "x:tn" }, o: { "Tunisia": null } }, // Tratado do Bardo, 12/mai/1881
+    { y: 1, y1: 1880, r: { "Transvaal": "Transvaal (Primeira Guerra dos Bôeres)" }, f: { "Transvaal": "blank" }, o: { "Transvaal": null } }, // anexado em 1877; guerra desde 16/dez/1880
     { y: 1881, y1: 1883, r: { "Transvaal": "Transvaal (República Sul-Africana, suserania britânica)" }, f: { "Transvaal": "h:transvaal" }, o: { "Transvaal": null } }, // Convenção de Pretória, 3/ago/1881; de Londres, 1884
-    { y: 100, y1: 1867, r: { "Basutoland": "Reino Basoto" }, f: { "Basutoland": "blank" }, o: { "Basutoland": null } },
+    { y: 1, y1: 1867, r: { "Basutoland": "Reino Basoto" }, f: { "Basutoland": "blank" }, o: { "Basutoland": null } },
     { y: 1868, y1: 1870, r: { "Basutoland": "Basutolândia (protetorado britânico)" }, f: { "Basutoland": "x:gb" }, o: { "Basutoland": "Reino Unido" } }, // proclamação de 12/mar/1868
     { y: 1871, y1: 1883, r: { "Basutoland": "Basutolândia (Colônia do Cabo)" }, f: { "Basutoland": "x:gb" }, o: { "Basutoland": "Colônia do Cabo" } }, // colônia da coroa em 18/mar/1884
-    { y: 100, y1: 1884, r: { "Bechuanaland": null } }, // protetorado em 31/mar/1885
-    { y: 100, y1: 1882, r: { "Madagascar": "Reino Merina" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } },
+    { y: 1, y1: 1884, r: { "Bechuanaland": null } }, // protetorado em 31/mar/1885
+    { y: 1, y1: 1882, r: { "Madagascar": "Reino Merina" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } },
     { y: 1883, y1: 1884, r: { "Madagascar": "Reino Merina (Guerra Franco-Hova)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } }, // dez/1883 a 17/dez/1885
-    { y: 100, y1: 1883, r: { "Togoland": null, "Kamerun": null, "German South-West Africa": null, "Papua New Guinea": null, "Papua": null, "British Somaliland": null, "Rio de Oro": null, "Nigeria": null, "Congo Free State": null } }, // protetorados de 1884
+    { y: 1, y1: 1883, r: { "Togoland": null, "Kamerun": null, "German South-West Africa": null, "Papua New Guinea": null, "Papua": null, "British Somaliland": null, "Rio de Oro": null, "Nigeria": null, "Congo Free State": null } }, // protetorados de 1884
     { y: 1884, y1: 1884, r: { "Congo Free State": "Associação Internacional do Congo" }, f: { "Congo Free State": "blank" }, o: { "Congo Free State": null } }, // reconhecida pela Alemanha em 8/nov/1884; Estado Livre em 1885
-    { y: 100, y1: 1884, r: { "German East Africa": null, "Marshall Islands": null, "Eritrea": null } }, // 1885 (Assab italiana e Massaua egípcia até 1885)
-    { y: 100, y1: 1861, r: { "French Somaliland": null } },
+    { y: 1, y1: 1884, r: { "German East Africa": null, "Marshall Islands": null, "Eritrea": null } }, // 1885 (Assab italiana e Massaua egípcia até 1885)
+    { y: 1, y1: 1861, r: { "French Somaliland": null } },
     { y: 1862, y1: 1883, r: { "French Somaliland": "Obock (França)" } }, // colônia estabelecida em 20/mai/1884
     // revisão 1878–1879 (após o Congresso de Berlim, 13/jul/1878)
-    { y: 100, y1: 1878, r: { "Bulgaria": "Principado da Bulgária (administração provisória russa)", "Eastern Rumelia": "Rumélia Oriental (administração provisória russa)" },
+    { y: 1, y1: 1878, r: { "Bulgaria": "Principado da Bulgária (administração provisória russa)", "Eastern Rumelia": "Rumélia Oriental (administração provisória russa)" },
       f: { "Bulgaria": "blank", "Eastern Rumelia": "blank" }, o: { "Bulgaria": null, "Eastern Rumelia": null } }, // até jun/1879; bandeira de 1879
     { y: 1877, y1: 1879, r: { "Transvaal": "Transvaal (anexado pelo Reino Unido)" }, f: { "Transvaal": "x:gb" }, o: { "Transvaal": "Reino Unido" } }, // 12/abr/1877; Vierkleur suspensa até ago/1881
     { y: 1872, y1: 1878, r: { "Ryukyu": "Domínio de Ryukyu" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": "Império do Japão" } }, // domínio desde 1872; Prefeitura de Okinawa em 1879
     { y: 1879, m: ["Império do Japão", "x:jp", ["Imperial Japan", "Ryukyu"]] },
-    { y: 100, y1: 1879, r: { "French Polynesia": "Reino do Taiti (protetorado francês)" }, f: { "French Polynesia": "blank" }, o: { "French Polynesia": "França" } }, // anexado em 29/jun/1880
+    { y: 1, y1: 1879, r: { "French Polynesia": "Reino do Taiti (protetorado francês)" }, f: { "French Polynesia": "blank" }, o: { "French Polynesia": "França" } }, // anexado em 29/jun/1880
     { y: 1880, r: { "French Polynesia": "Estabelecimentos Franceses da Oceania" }, f: { "French Polynesia": "x:fr" }, o: { "French Polynesia": "França" } },
     { y: 1878, y1: 1879, r: { "Afghanistan": "Afeganistão (Segunda Guerra Anglo-Afegã)" }, o: { "Afghanistan": null } }, // nov/1878 a 1881; Cabul ocupada em out/1879
-    { y: 100, y1: 1896, f: { "Afghanistan": "blank" } }, // bandeira negra com emblema introduzida em 1897
-    { y: 100, y1: 1879, m: ["Peru", "x:pe", ["Peru", "Tacna and Arica"]] },
-    { y: 100, y1: 1878, m: ["Peru", "x:pe", ["Peru", "Tarapaca"]] }, // campanha de Tarapacá, nov–dez/1879
+    { y: 1, y1: 1896, f: { "Afghanistan": "blank" } }, // bandeira negra com emblema introduzida em 1897
+    { y: 1, y1: 1879, m: ["Peru", "x:pe", ["Peru", "Tacna and Arica"]] },
+    { y: 1, y1: 1878, m: ["Peru", "x:pe", ["Peru", "Tarapaca"]] }, // campanha de Tarapacá, nov–dez/1879
     ...yearly(1825, 1835, "Bolívia", "Bolivia", ["Bolivia", "Bolivian Litoral"]),
     ...yearly(1839, 1878, "Bolívia", "Bolivia", ["Bolivia", "Bolivian Litoral"]), // independência em 6/ago/1825; bandeira só em 1851
     { y: 1811, y1: 1824, m: ["Alto Peru (realistas)", "x:es", ["Bolivia", "Bolivian Litoral"]], o: { "Bolivia": "Espanha" } }, // Olañeta até abr/1825 // Antofagasta ocupada em 14/fev/1879
@@ -448,34 +448,34 @@ export const EVENTS = {
     { y: 1571, y1: 1876, /*fixo*/ m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }, // Famagusta rendida em 1/ago/1571
     ...perYear(1463, 1570, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Bosnia-Herzegovina", "Serbia 1878 gains", "Montenegro 1878 gains", "Niksic", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/
     ...perYear(1363, 1392, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Eastern Rumelia", "Kars Oblast"]] }), /*fixo*/ // Tarnovo cai em 17/jul/1393
-    ...perYear(100, 1064, { m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }), /*fixo*/ // Kars à parte até 1064
+    ...perYear(1, 1064, { m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }), /*fixo*/ // Kars à parte até 1064
     ...perYear(1065, 1362, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Kars Oblast"]] }), /*fixo*/ // Tarnovo cai em 17/jul/1393 // Filipópolis tomada em 1363
     ...perYear(1386, 1392, { m: [null, null, ["Ottoman Empire", "Serbia 1878 gains"]] }), /*fixo*/
     ...perYear(1393, 1462, { m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bulgaria", "Eastern Rumelia", "Serbia 1878 gains", "Northern Dobruja", "Kars Oblast"]] }), /*fixo*/ // Reino da Bósnia até a execução de Estêvão Tomašević (25/mai/1463)
-    ...perYear(100, 1462, { r: { "Bosnia-Herzegovina": "Reino da Bósnia" }, f: { "Bosnia-Herzegovina": "blank" }, o: { "Bosnia-Herzegovina": null } }), /*fixo*/
+    ...perYear(1, 1462, { r: { "Bosnia-Herzegovina": "Reino da Bósnia" }, f: { "Bosnia-Herzegovina": "blank" }, o: { "Bosnia-Herzegovina": null } }), /*fixo*/
     { y: 1877, y1: 1877, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Bosnia-Herzegovina", "Cyprus", "Serbia 1878 gains", "Montenegro 1878 gains", "Northern Dobruja", "Adjara"]] }, // Guerra Russo-Turca desde 24/abr/1877
     { y: 1877, y1: 1877, m: ["Bulgária (Guerra Russo-Turca)", "blank", ["Bulgaria", "Eastern Rumelia"]], o: { "Bulgaria": null } }, // Plevna caiu em 10/dez/1877
     { y: 1877, y1: 1877, r: { "Kars Oblast": "Kars e Ardahan (ocupados pela Rússia)" }, f: { "Kars Oblast": "x:ru" }, o: { "Kars Oblast": null } }, // Kars caiu em 18/nov/1877
     { y: 1877, y1: 1877, m: ["Principado de Montenegro", "blank", ["Montenegro", "Niksic"]] }, // Nikšić tomada em 24/set/1877
     { y: 1878, m: ["Principado de Montenegro", "blank", ["Montenegro", "Niksic", "Montenegro 1878 gains"]] }, // Nikšić, Kolašin, Podgorica, Bar etc.
-    { y: 100, y1: 1570, m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }, // Ulcinj entregue a Montenegro em nov/1880
+    { y: 1, y1: 1570, m: ["Império Otomano", "x:tr", ["Ottoman Empire"]] }, // Ulcinj entregue a Montenegro em nov/1880
     { y: 1571, y1: 1879, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Ulcinj"]] }, // Ulcinj entregue a Montenegro em nov/1880
     { y: 1880, m: ["Principado de Montenegro", "blank", ["Montenegro", "Ulcinj"]] },
     { y: 1878, m: ["Sérvia", "h:rs_old", ["Serbia", "Serbia 1878 gains"]] }, // distritos de Niš, Pirot, Toplica e Vranje
-    { y: 100, y1: 1877, f: { "Serbia": "blank" } }, // tricolor com brasão e quatro estrelas (suserania otomana) até 1878
+    { y: 1, y1: 1877, f: { "Serbia": "blank" } }, // tricolor com brasão e quatro estrelas (suserania otomana) até 1878
     { y: 1878, m: ["Romênia", "x:ro", ["Romania", "Northern Dobruja"]] },
     { y: 1856, y1: 1877, m: ["Romênia", "x:ro", ["Romania", "Southern Bessarabia"]] }, // sul da Bessarábia moldava/romena de 1856 a 1878
     { y: 1878, m: ["Império Russo", "x:ru", ["Russian Empire", "Adjara"]] },
-    { y: 100, y1: 1876, r: { "Transvaal": "Transvaal (República Sul-Africana)" }, f: { "Transvaal": "h:transvaal" }, o: { "Transvaal": null } },
+    { y: 1, y1: 1876, r: { "Transvaal": "Transvaal (República Sul-Africana)" }, f: { "Transvaal": "h:transvaal" }, o: { "Transvaal": null } },
     { y: 1874, y1: 1874, f: { "Transvaal": "blank" } }, // bandeira de Burgers, 24/out/1874 a 10/mai/1875
-    { y: 100, y1: 1871, r: { "Ryukyu": "Reino de Ryukyu" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }, // tributário da China e vassalo de Satsuma; domínio em 16/out/1872
-    { y: 100, y1: 1870, r: { "Fiji": null } },
+    { y: 1, y1: 1871, r: { "Ryukyu": "Reino de Ryukyu" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }, // tributário da China e vassalo de Satsuma; domínio em 16/out/1872
+    { y: 1, y1: 1870, r: { "Fiji": null } },
     { y: 1871, y1: 1873, r: { "Fiji": "Reino de Fiji" }, f: { "Fiji": "blank" }, o: { "Fiji": null } }, // 5/jun/1871 a 10/out/1874
-    { y: 100, y1: 1872, r: { "Prince Edward Island": "Ilha do Príncipe Eduardo" }, f: { "Prince Edward Island": "x:gb" }, o: { "Prince Edward Island": "Reino Unido" } }, // Confederação em 1/jul/1873
+    { y: 1, y1: 1872, r: { "Prince Edward Island": "Ilha do Príncipe Eduardo" }, f: { "Prince Edward Island": "x:gb" }, o: { "Prince Edward Island": "Reino Unido" } }, // Confederação em 1/jul/1873
     { y: 1873, m: ["Canadá", "h:ca_red", ["Canada", "Prince Edward Island"]] },
     { y: 1864, y1: 1876, r: { "Xinjiang": "Yettishar (Emirado de Kashgar)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }, // Kashgar retomada pelos Qing em 18/dez/1877
     { y: 1877, m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Xinjiang"]] },
-    { y: 100, y1: 1722, m: ["Canatos cazaques", "blank", ["Kazakh Middle", "Kazakh Junior", "Lower Syr", "Syr", "Tashkent"]], o: { "Kazakh Middle": null } }, // Tashkent cazaque 1598–1723
+    { y: 1, y1: 1722, m: ["Canatos cazaques", "blank", ["Kazakh Middle", "Kazakh Junior", "Lower Syr", "Syr", "Tashkent"]], o: { "Kazakh Middle": null } }, // Tashkent cazaque 1598–1723
     { y: 1723, y1: 1730, m: ["Canatos cazaques", "blank", ["Kazakh Middle", "Kazakh Junior", "Lower Syr"]], o: { "Kazakh Middle": null } },
     { y: 1731, y1: 1821, m: ["Canatos cazaques (sob proteção russa)", "blank", ["Kazakh Middle", "Kazakh Junior", "Lower Syr"]], o: { "Kazakh Middle": null } }, // zhuzes Júnior (out/1731) e Médio (dez/1731) juram lealdade à Rússia
     { y: 1822, y1: 1823, m: ["Zhuz Júnior cazaque (sob proteção russa)", "blank", ["Kazakh Junior", "Lower Syr"]], o: { "Kazakh Junior": null } },
@@ -483,7 +483,7 @@ export const EVENTS = {
     { y: 1824, m: [null, null, ["Russian Empire", "Kazakh Junior"]] }, // Carta dos quirguizes de Orenburg (1824)
     { y: 1824, y1: 1852, r: { "Lower Syr": "Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand)" }, f: { "Lower Syr": "blank" }, o: { "Lower Syr": null } },
     { y: 1853, m: [null, null, ["Russian Empire", "Lower Syr"]] }, // Ak-Mechet tomada em 1853
-    { y: 100, y1: 1745, m: [null, null, ["Xinjiang", "Semirechye", "North Kyrgyz"]] }, // zungares controlaram Jetisu e Tashkent até 1745
+    { y: 1, y1: 1745, m: [null, null, ["Xinjiang", "Semirechye", "North Kyrgyz"]] }, // zungares controlaram Jetisu e Tashkent até 1745
     { y: 1723, y1: 1745, m: [null, null, ["Xinjiang", "Tashkent", "Syr"]] },
     { y: 1746, y1: 1846, r: { "Semirechye": "Zhuz Sênior cazaque" }, f: { "Semirechye": "blank" }, o: { "Semirechye": null } }, // só plenamente sujeito à Rússia em 1846
     { y: 1847, m: [null, null, ["Russian Empire", "Semirechye"]] }, // Kopal fundada em 1847; Verny em 1854
@@ -497,19 +497,19 @@ export const EVENTS = {
     { y: 1865, m: [null, null, ["Russian Empire", "Tashkent"]] }, // tomada em mai/1865
     { y: 1709, y1: 1865, /*fixo*/ m: [null, null, ["Kokand", "Khujand"]] },
     { y: 1866, m: [null, null, ["Russian Empire", "Khujand"]] },
-    { y: 100, y1: 1894, r: { "Pamir": null } }, // acordo anglo-russo do Pamir, 1895
+    { y: 1, y1: 1894, r: { "Pamir": null } }, // acordo anglo-russo do Pamir, 1895
     { y: 1895, m: [null, null, ["Russian Empire", "Pamir"]] },
-    { y: 100, y1: 1868, r: { "Balkan": null } }, // Krasnovodsk fundada em 1869
+    { y: 1, y1: 1868, r: { "Balkan": null } }, // Krasnovodsk fundada em 1869
     { y: 1869, m: [null, null, ["Russian Empire", "Balkan"]] },
     { y: 1709, y1: 1875, /*fixo*/ r: { "Kokand": "Canato de Kokand" }, f: { "Kokand": "blank" }, o: { "Kokand": null } }, // abolido pela Rússia em 1876
     { y: 1876, m: ["Império Russo", "x:ru", ["Russian Empire", "Kokand"]] },
-    { y: 100, y1: 1872, r: { "Khiva": "Canato de Khiva" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }, // protetorado russo em 12/ago/1873
+    { y: 1, y1: 1872, r: { "Khiva": "Canato de Khiva" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }, // protetorado russo em 12/ago/1873
     { y: 1873, r: { "Khiva": "Canato de Khiva (protetorado russo)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } },
-    { y: 100, y1: 1873, r: { "Aceh": "Sultanato de Aceh" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }, // Banda Aceh tomada em jan/1874
+    { y: 1, y1: 1873, r: { "Aceh": "Sultanato de Aceh" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }, // Banda Aceh tomada em jan/1874
     { y: 1874, m: ["Índias Orientais Holandesas", "x:nl", ["Netherlands Indies", "Aceh"]] },
-    { y: 100, y1: 1866, r: { "Anglo-Egyptian Sudan": "Sudão Egípcio" }, f: { "Anglo-Egyptian Sudan": "h:eg_khed" }, o: { "Anglo-Egyptian Sudan": "Egito (eialete otomano)" } },
+    { y: 1, y1: 1866, r: { "Anglo-Egyptian Sudan": "Sudão Egípcio" }, f: { "Anglo-Egyptian Sudan": "h:eg_khed" }, o: { "Anglo-Egyptian Sudan": "Egito (eialete otomano)" } },
     { y: 1867, y1: 1873, r: { "Anglo-Egyptian Sudan": "Sudão Egípcio" }, f: { "Anglo-Egyptian Sudan": "h:eg_khed" }, o: { "Anglo-Egyptian Sudan": "Quedivato do Egito" } }, // Darfur conquistado em 1874
-    { y: 100, y1: 1879, r: { "French Congo": null, "Gabon": "Gabão (França)" }, f: { "Gabon": "x:fr" }, o: { "Gabon": "França" } }, // protetorado do Congo em 10/set/1880
+    { y: 1, y1: 1879, r: { "French Congo": null, "Gabon": "Gabão (França)" }, f: { "Gabon": "x:fr" }, o: { "Gabon": "França" } }, // protetorado do Congo em 10/set/1880
     { y: 1880, m: ["Congo Francês", "x:fr", ["French Congo", "Gabon", "Gabon FR"]] },
     // revisão 1867–1870
     { y: 1867, y1: 1870, r: { "Germany": "Confederação da Alemanha do Norte" }, f: { "Germany": "h:de_emp" }, o: { "Germany": null } }, // 1/jul/1867 a 31/dez/1870
@@ -520,26 +520,26 @@ export const EVENTS = {
     { y: 1871, m: ["Império Alemão", "h:de_emp", ["Germany", ...NORTH1866, "Kingdom of Bavaria", "Kingdom of Württemberg", "Grand Duchy of Baden", "Grand Duchy of Hesse", "Alsace-Lorraine"]] }, // Tratado de Frankfurt, 10/mai/1871
     { y: 1648, y1: 1869, m: ["França", "x:fr", ["France", "Alsace-Lorraine"]] }, // Vestfália (1648)
     { y: 1870, y1: 1870, r: { "Alsace-Lorraine": "Alsácia-Lorena (Guerra Franco-Prussiana)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } },
-    { y: 100, y1: 1869, r: { "Papal States": "Estados Papais" }, f: { "Papal States": "blank" }, o: { "Papal States": null } }, // Roma tomada em 20/set/1870
+    { y: 1, y1: 1869, r: { "Papal States": "Estados Papais" }, f: { "Papal States": "blank" }, o: { "Papal States": null } }, // Roma tomada em 20/set/1870
     { y: 1870, m: ["Reino da Itália", "h:it_sav", ["Italy", "Papal States"]] },
     { y: 1867, y1: 1869, r: { "Rupert's Land": "Terra de Rupert (Cia. da Baía de Hudson)" }, f: { "Rupert's Land": "x:gb" }, o: { "Rupert's Land": "Reino Unido" } }, // transferida ao Canadá em 15/jul/1870
     { y: 1870, m: ["Canadá", "h:ca_red", ["Canada", "Rupert's Land"]] },
-    { y: 100, y1: 1870, r: { "British Columbia": "Colônia da Colúmbia Britânica" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // província em 20/jul/1871
+    { y: 1, y1: 1870, r: { "British Columbia": "Colônia da Colúmbia Britânica" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // província em 20/jul/1871
     { y: 1871, m: ["Canadá", "h:ca_red", ["Canada", "British Columbia"]] },
     { y: 1864, y1: 1868, r: { "Paraguay": "Paraguai (Guerra do Paraguai)" } },
     { y: 1869, y1: 1869, r: { "Paraguay": "Paraguai (Guerra do Paraguai, Assunção ocupada)" } }, // Assunção ocupada em 1/jan/1869; López morto em 1/mar/1870
     { y: 1867, y1: 1867, m: ["Império do Japão", "x:jp", ["Imperial Japan", "Ezo"]] },
     { y: 1868, y1: 1868, r: { "Ezo": "Ezo (forças do antigo xogunato)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }, // Hakodate tomada em dez/1868; República de Ezo de jan a jun/1869
     { y: 1869, m: ["Império do Japão", "x:jp", ["Imperial Japan", "Ezo"]] },
-    { y: 100, y1: 1784, r: { "Bukhara": "Canato de Bukhara" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }, // ataliqs manghit desde 1747
+    { y: 1, y1: 1784, r: { "Bukhara": "Canato de Bukhara" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }, // ataliqs manghit desde 1747
     { y: 1785, y1: 1872, r: { "Bukhara": "Emirado de Bukhara" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }, // emirado manghit desde 1785
     { y: 1873, r: { "Bukhara": "Emirado de Bukhara (protetorado russo)" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }, // 1873
-    { y: 100, y1: 1784, m: ["Canato de Bukhara", "blank", ["Bukhara", "Samarkand"]] },
+    { y: 1, y1: 1784, m: ["Canato de Bukhara", "blank", ["Bukhara", "Samarkand"]] },
     { y: 1785, y1: 1867, m: ["Emirado de Bukhara", "blank", ["Bukhara", "Samarkand"]] },
     { y: 1868, m: ["Império Russo", "x:ru", ["Russian Empire", "Samarkand"]] }, // Samarcanda anexada em 1868
     // revisão 1861–1866 (fontes: Wikipedia)
     { y: 1701, y1: 1865, /*fixo*/ r: { "Germany": "Reino da Prússia" }, f: { "Germany": "blank" }, o: { "Germany": null } },
-    { y: 100, y1: 1866, r: { "Kingdom of Bavaria": "Reino da Baviera", "Kingdom of Württemberg": "Reino de Württemberg", "Grand Duchy of Baden": "Grão-Ducado de Baden", "Grand Duchy of Hesse": "Grão-Ducado de Hesse",
+    { y: 1, y1: 1866, r: { "Kingdom of Bavaria": "Reino da Baviera", "Kingdom of Württemberg": "Reino de Württemberg", "Grand Duchy of Baden": "Grão-Ducado de Baden", "Grand Duchy of Hesse": "Grão-Ducado de Hesse",
       "Kingdom of Saxony": "Reino da Saxônia", "Mecklenburg-Schwerin": "Grão-Ducado de Mecklemburgo-Schwerin", "Mecklenburg-Strelitz": "Grão-Ducado de Mecklemburgo-Strelitz", "Grand Duchy of Oldenburg": "Grão-Ducado de Oldemburgo",
       "Duchy of Brunswick": "Ducado de Brunsvique", "Thuringian states": "Estados da Turíngia", "Anhalt": "Anhalt", "Lippe": "Principado de Lippe", "Schaumburg-Lippe": "Principado de Schaumburg-Lippe", "Waldeck": "Principado de Waldeck",
       "Free City of Hamburg": "Cidade Livre de Hamburgo", "Free City of Bremen": "Cidade Livre de Bremen", "Free City of Lübeck": "Cidade Livre de Lübeck" },
@@ -547,10 +547,10 @@ export const EVENTS = {
       "Grand Duchy of Oldenburg": "blank", "Duchy of Brunswick": "blank", "Thuringian states": "blank", "Anhalt": "blank", "Lippe": "blank", "Schaumburg-Lippe": "blank", "Waldeck": "blank", "Free City of Hamburg": "blank", "Free City of Bremen": "blank", "Free City of Lübeck": "blank" },
       o: { "Kingdom of Bavaria": null, "Kingdom of Württemberg": null, "Grand Duchy of Baden": null, "Grand Duchy of Hesse": null, "Kingdom of Saxony": null, "Mecklenburg-Schwerin": null, "Mecklenburg-Strelitz": null, "Grand Duchy of Oldenburg": null,
       "Duchy of Brunswick": null, "Thuringian states": null, "Anhalt": null, "Lippe": null, "Schaumburg-Lippe": null, "Waldeck": null, "Free City of Hamburg": null, "Free City of Bremen": null, "Free City of Lübeck": null } }, // Confederação Germânica até 1866
-    { y: 100, y1: 1865, r: { "Kingdom of Hanover": "Reino de Hanôver", "Electorate of Hesse": "Eleitorado de Hesse", "Duchy of Nassau": "Ducado de Nassau" }, f: { "Kingdom of Hanover": "blank", "Electorate of Hesse": "blank", "Duchy of Nassau": "blank" },
+    { y: 1, y1: 1865, r: { "Kingdom of Hanover": "Reino de Hanôver", "Electorate of Hesse": "Eleitorado de Hesse", "Duchy of Nassau": "Ducado de Nassau" }, f: { "Kingdom of Hanover": "blank", "Electorate of Hesse": "blank", "Duchy of Nassau": "blank" },
       o: { "Kingdom of Hanover": null, "Electorate of Hesse": null, "Duchy of Nassau": null } }, // anexados pela Prússia em 1866
     { y: 1866, y1: 1866, m: ["Reino da Prússia", "blank", ["Germany", "Kingdom of Hanover", "Electorate of Hesse", "Duchy of Nassau", "Duchy of Schleswig", "Duchy of Holstein"]], o: { "Germany": null } }, // Guerra Austro-Prussiana, 14/jun a 22/jul/1866; Paz de Praga, 23/ago/1866
-    { y: 100, y1: 1863, r: { "Duchy of Schleswig": "Ducado de Schleswig (Dinamarca)", "Duchy of Holstein": "Ducado de Holstein (Dinamarca)" }, f: { "Duchy of Schleswig": "x:dk", "Duchy of Holstein": "x:dk" },
+    { y: 1, y1: 1863, r: { "Duchy of Schleswig": "Ducado de Schleswig (Dinamarca)", "Duchy of Holstein": "Ducado de Holstein (Dinamarca)" }, f: { "Duchy of Schleswig": "x:dk", "Duchy of Holstein": "x:dk" },
       o: { "Duchy of Schleswig": "Dinamarca", "Duchy of Holstein": "Dinamarca" } }, // Segunda Guerra do Schleswig, 1/fev a 30/out/1864
     { y: 1864, y1: 1864, m: ["Schleswig-Holstein (condomínio austro-prussiano)", "blank", ["Duchy of Schleswig", "Duchy of Holstein"]], o: { "Duchy of Schleswig": null } }, // Tratado de Viena, 30/out/1864
     { y: 1865, y1: 1865, r: { "Duchy of Schleswig": "Schleswig (administração prussiana)", "Duchy of Holstein": "Holstein (administração austríaca)" }, f: { "Duchy of Schleswig": "blank", "Duchy of Holstein": "blank" },
@@ -563,11 +563,11 @@ export const EVENTS = {
     { y: 1866, m: ["Reino da Itália", "h:it_sav", ["Italy", "Venetia", "Venice"]] },
     { y: 1815, y1: 1863, r: { "Ionian Islands": "Estados Unidos das Ilhas Jônicas (protetorado britânico)" }, f: { "Ionian Islands": "x:gb" }, o: { "Ionian Islands": null } }, // unidas à Grécia em mai–jun/1864
     { y: 1864, m: ["Grécia", "h:gr_cross", ["Greece", "Ionian Islands"]] },
-    { y: 100, y1: 1861, r: { "Romania": "Principados Unidos da Moldávia e Valáquia" }, f: { "Romania": "h:ro_up" } }, // união pessoal em fev/1859; formal em fev/1862
+    { y: 1, y1: 1861, r: { "Romania": "Principados Unidos da Moldávia e Valáquia" }, f: { "Romania": "h:ro_up" } }, // união pessoal em fev/1859; formal em fev/1862
     { y: 1862, y1: 1865, r: { "Romania": "Principados Unidos (Romênia)" }, f: { "Romania": "h:ro_up" } }, // nome Romênia pela constituição de jul/1866
     { y: 1866, y1: 1866, f: { "Romania": "h:ro_up" } }, // faixas verticais desde 26/mar/1867
     { y: 1517, y1: 1866, /*fixo*/ r: { "Egypt": "Egito (eialete otomano)" }, o: { "Egypt": null } }, // Cairo tomado em jan/1517 // título de quediva em 8/jun/1867
-    { y: 100, y1: 1864, r: { "Confederate States": "Estados Confederados da América" }, f: { "Confederate States": "blank" }, o: { "Confederate States": null } }, // 8/fev/1861 a mai/1865
+    { y: 1, y1: 1864, r: { "Confederate States": "Estados Confederados da América" }, f: { "Confederate States": "blank" }, o: { "Confederate States": null } }, // 8/fev/1861 a mai/1865
     { y: 1865, y1: 1866, m: ["Estados Unidos", "h:us36", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
     { y: 1867, y1: 1876, m: ["Estados Unidos", "h:us37", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
     { y: 1877, y1: 1889, m: ["Estados Unidos", "h:us38", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
@@ -576,9 +576,9 @@ export const EVENTS = {
     { y: 1896, y1: 1907, m: ["Estados Unidos", "h:us45", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
     { y: 1908, y1: 1911, m: ["Estados Unidos", "h:us46", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
     { y: 1912, y1: 1912, m: ["Estados Unidos", "h:us48", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
-    { y: 100, y1: 1866, r: { "Russian America": "América Russa" }, f: { "Russian America": "x:ru" }, o: { "Russian America": "Império Russo" } }, // transferida aos EUA em 18/out/1867
+    { y: 1, y1: 1866, r: { "Russian America": "América Russa" }, f: { "Russian America": "x:ru" }, o: { "Russian America": "Império Russo" } }, // transferida aos EUA em 18/out/1867
     { y: 1721, /*fixo*/ m: [null, null, ["Russian Empire", "Swedish Baltic"]] }, // Estônia e Livônia cedidas pela Suécia em Nystad (10/set/1721)
-    { y: 100, y1: 1783, r: { "Russian America": null } }, // primeiro assentamento permanente em Three Saints Bay, 1784
+    { y: 1, y1: 1783, r: { "Russian America": null } }, // primeiro assentamento permanente em Three Saints Bay, 1784
     { y: 1867, y1: 1876, m: ["Estados Unidos", "h:us37", ["United States of America", "Russian America"]] },
     { y: 1877, y1: 1889, m: ["Estados Unidos", "h:us38", ["United States of America", "Russian America"]] },
     { y: 1890, y1: 1890, m: ["Estados Unidos", "h:us43", ["United States of America", "Russian America"]] },
@@ -586,28 +586,28 @@ export const EVENTS = {
     { y: 1896, y1: 1907, m: ["Estados Unidos", "h:us45", ["United States of America", "Russian America"]] },
     { y: 1908, y1: 1911, m: ["Estados Unidos", "h:us46", ["United States of America", "Russian America"]] },
     { y: 1912, y1: 1912, m: ["Estados Unidos", "h:us48", ["United States of America", "Russian America"]] },
-    { y: 100, y1: 1866, r: { "Canada": "Província do Canadá", "Nova Scotia": "Nova Escócia", "New Brunswick": "Nova Brunswick" }, f: { "Canada": "x:gb", "Nova Scotia": "x:gb", "New Brunswick": "x:gb" },
+    { y: 1, y1: 1866, r: { "Canada": "Província do Canadá", "Nova Scotia": "Nova Escócia", "New Brunswick": "Nova Brunswick" }, f: { "Canada": "x:gb", "Nova Scotia": "x:gb", "New Brunswick": "x:gb" },
       o: { "Canada": "Reino Unido", "Nova Scotia": "Reino Unido", "New Brunswick": "Reino Unido" } }, // Confederação em 1/jul/1867
     { y: 1867, m: ["Canadá", "h:ca_red", ["Canada", "Nova Scotia", "New Brunswick"]] },
     { y: 1867, y1: 1867, f: { "Canada": "x:gb" } },
-    { y: 100, y1: 1865, r: { "British Columbia": "Colônias da Colúmbia Britânica e da Ilha de Vancouver" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // unidas em 1866
-    { y: 100, y1: 1861, r: { "Mexico": "México" } },
+    { y: 1, y1: 1865, r: { "British Columbia": "Colônias da Colúmbia Britânica e da Ilha de Vancouver" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // unidas em 1866
+    { y: 1, y1: 1861, r: { "Mexico": "México" } },
     { y: 1862, y1: 1862, r: { "Mexico": "México (intervenção francesa)" } }, // tropas francesas desde dez/1861
     { y: 1863, y1: 1863, r: { "Mexico": "México (intervenção francesa; Regência do Império)" }, f: { "Mexico": "blank" } }, // Cidade do México tomada em jun/1863; regência em 11/jul/1863
     { y: 1864, y1: 1866, r: { "Mexico": "Segundo Império Mexicano" }, f: { "Mexico": "blank" }, o: { "Mexico": null } }, // Maximiliano aceitou a coroa em 10/abr/1864; fuzilado em 19/jun/1867
-    { y: 100, y1: 1862, r: { "Dominican Republic": "São Domingos (Espanha)" }, f: { "Dominican Republic": "x:es" }, o: { "Dominican Republic": "Espanha" } }, // anexação anunciada em 18/mar/1861
+    { y: 1, y1: 1862, r: { "Dominican Republic": "São Domingos (Espanha)" }, f: { "Dominican Republic": "x:es" }, o: { "Dominican Republic": "Espanha" } }, // anexação anunciada em 18/mar/1861
     { y: 1863, y1: 1864, r: { "Dominican Republic": "São Domingos (Guerra da Restauração)" }, f: { "Dominican Republic": "blank" }, o: { "Dominican Republic": null } }, // 16/ago/1863 a 15/jul/1865
-    { y: 100, y1: 1866, m: ["Japão (xogunato Tokugawa)", "x:jp", ["Imperial Japan"]] }, // Ezo à parte (ainus) salvo 1807–1820 e 1855–1866
+    { y: 1, y1: 1866, m: ["Japão (xogunato Tokugawa)", "x:jp", ["Imperial Japan"]] }, // Ezo à parte (ainus) salvo 1807–1820 e 1855–1866
     { y: 1867, y1: 1867, r: { "Imperial Japan": "Japão (xogunato Tokugawa)" } }, // Restauração Meiji em 3/jan/1868
     { y: 1757, y1: 1866, m: ["Đại Nam (Vietnã)", "blank", ["French Indochina", "Western Cochinchina"]] }, // províncias ocidentais anexadas pela França em 1867
-    { y: 100, y1: 1861, r: { "Cochinchina": "Cochinchina (ocupação francesa)" }, o: { "Cochinchina": null } }, // Tratado de Saigon, 5/jun/1862
+    { y: 1, y1: 1861, r: { "Cochinchina": "Cochinchina (ocupação francesa)" }, o: { "Cochinchina": null } }, // Tratado de Saigon, 5/jun/1862
     { y: 1867, y1: 1884, m: ["Cochinchina Francesa", "x:fr", ["Cochinchina", "Western Cochinchina"]] },
-    { y: 100, y1: 1862, r: { "Cambodia": "Camboja (vassalo do Sião)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": null } }, // protetorado francês em 11/ago/1863
-    { y: 100, y1: 1862, r: { "Herat": "Emirado de Herat" }, f: { "Herat": "blank" }, o: { "Herat": null } }, // tomado pelos Barakzai em 27/mai/1863
+    { y: 1, y1: 1862, r: { "Cambodia": "Camboja (vassalo do Sião)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": null } }, // protetorado francês em 11/ago/1863
+    { y: 1, y1: 1862, r: { "Herat": "Emirado de Herat" }, f: { "Herat": "blank" }, o: { "Herat": null } }, // tomado pelos Barakzai em 27/mai/1863
     { y: 1863, m: ["Afeganistão", "blank", ["Afghanistan", "Herat"]] },
     { y: 1759, y1: 1863, m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Xinjiang"]] }, // Bacia do Tarim pacificada em 1759
     { y: 1755, y1: 1758, r: { "Xinjiang": "Zungária e Bacia do Tarim (guerra Qing–Zungar)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }, // Ili tomada em 1755; revolta de Amursana; batalhas de 1758
-    { y: 100, y1: 1754, r: { "Xinjiang": "Canato Zungar" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }, // Bacia do Tarim conquistada pelos zungares em 1680–1688 // Yettishar desde 12/nov/1864
+    { y: 1, y1: 1754, r: { "Xinjiang": "Canato Zungar" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }, // Bacia do Tarim conquistada pelos zungares em 1680–1688 // Yettishar desde 12/nov/1864
     // erros do mapa de 1900 corrigidos para 1878–1912
     { y: 1815, y1: 1827, m: ["Império Russo", "x:ru", ["Russian Empire", "Russian Caucasus", "Bessarabia", "Congress Poland"]] },
     { y: 1828, y1: 1829, m: ["Império Russo", "x:ru", ["Russian Empire", "Russian Caucasus", "Bessarabia", "Erivan", "Congress Poland"]] }, // Turkmenchay, 2/fev/1828
@@ -617,64 +617,64 @@ export const EVENTS = {
     { y: 1867, m: ["Áustria-Hungria", "h:at_hab", ["Austria Hungary", "Bay of Kotor", "Kraków"]] }, // Boca de Kotor na Dalmácia austríaca até 1918
     // revisão 1856–1860 (situação em 31/dez)
     // Itália
-    { y: 100, y1: 1860, r: { "Italy": "Reino da Sardenha" }, f: { "Italy": "h:it_sav" }, o: { "Italy": null } },
+    { y: 1, y1: 1860, r: { "Italy": "Reino da Sardenha" }, f: { "Italy": "h:it_sav" }, o: { "Italy": null } },
     { y: 1814, y1: 1859, m: ["Reino da Sardenha", "h:it_sav", ["Italy", "Savoy and Nice"]] },
     { y: 1814, y1: 1858, m: ["Império Austríaco", "h:at_hab", ["Austria Hungary", "Lombardy"]] }, // Reino Lombardo-Vêneto
-    { y: 100, y1: 1858, r: { "Duchy of Parma": "Ducado de Parma", "Duchy of Modena": "Ducado de Módena", "Tuscany": "Grão-Ducado da Toscana" }, f: { "Duchy of Parma": "blank", "Duchy of Modena": "blank", "Tuscany": "blank" }, o: { "Duchy of Parma": null, "Duchy of Modena": null, "Tuscany": null } },
+    { y: 1, y1: 1858, r: { "Duchy of Parma": "Ducado de Parma", "Duchy of Modena": "Ducado de Módena", "Tuscany": "Grão-Ducado da Toscana" }, f: { "Duchy of Parma": "blank", "Duchy of Modena": "blank", "Tuscany": "blank" }, o: { "Duchy of Parma": null, "Duchy of Modena": null, "Tuscany": null } },
     { y: 1814, y1: 1858, m: ["Estados Papais", "blank", ["Papal States", "Romagna", "Marche and Umbria"]] },
     { y: 1859, y1: 1859, m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria"]] },
     { y: 1859, y1: 1859, m: ["Províncias Unidas da Itália Central", "blank", ["Tuscany", "Duchy of Parma", "Duchy of Modena", "Romagna"]], o: { "Tuscany": null } }, // Toscana, Parma, Módena e Legações papais, dez/1859
-    { y: 100, y1: 1859, r: { "Two Sicilies": "Reino das Duas Sicílias" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }, // Gaeta resistiu até fev/1861 (não mostrado)
+    { y: 1, y1: 1859, r: { "Two Sicilies": "Reino das Duas Sicílias" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }, // Gaeta resistiu até fev/1861 (não mostrado)
     // Moldávia e Valáquia (vassalos otomanos); sul da Bessarábia moldavo pelo Tratado de Paris (1856)
-    { y: 100, y1: 1858, r: { "Romania": "Principado da Moldávia", "Wallachia": "Principado da Valáquia" }, f: { "Romania": "blank", "Wallachia": "blank" }, o: { "Romania": null, "Wallachia": null } },
+    { y: 1, y1: 1858, r: { "Romania": "Principado da Moldávia", "Wallachia": "Principado da Valáquia" }, f: { "Romania": "blank", "Wallachia": "blank" }, o: { "Romania": null, "Wallachia": null } },
     // Extremo Oriente
     { y: 1644, y1: 1857, /*fixo*/ m: ["Império Qing", "h:cn_qing", ["Manchu Empire", "Amur", "Ussuri"]] },
     { y: 1858, y1: 1859, r: { "Ussuri": "Região do Ussuri (condomínio russo-chinês)" }, f: { "Ussuri": "blank" }, o: { "Ussuri": null } }, // Aigun: administração conjunta até a Convenção de Pequim
-    { y: 100, y1: 1874, r: { "Sakhalin": "Sacalina (indivisa entre Rússia e Japão)" }, f: { "Sakhalin": "blank" }, o: { "Sakhalin": null } }, // Shimoda (1855) não definiu Sacalina
+    { y: 1, y1: 1874, r: { "Sakhalin": "Sacalina (indivisa entre Rússia e Japão)" }, f: { "Sakhalin": "blank" }, o: { "Sakhalin": null } }, // Shimoda (1855) não definiu Sacalina
     // Estados Unidos (bandeira de 31, 32 e 33 estrelas)
     { y: 1851, y1: 1857, m: ["Estados Unidos", "h:us31", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
     { y: 1858, y1: 1858, m: ["Estados Unidos", "h:us32", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] },
     { y: 1859, y1: 1860, m: ["Estados Unidos", "h:us33", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]] }, // Carolina do Sul declarou secessão em 20/dez/1860 (Confederação só em fev/1861)
-    { y: 100, y1: 1857, r: { "British Columbia": "Ilha de Vancouver e Nova Caledônia (britânicas)" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // colônia da Colúmbia Britânica em ago/1858
+    { y: 1, y1: 1857, r: { "British Columbia": "Ilha de Vancouver e Nova Caledônia (britânicas)" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // colônia da Colúmbia Britânica em ago/1858
     { y: 1858, y1: 1859, r: { "Mexico": "México (Guerra da Reforma)" } }, // liberais vencem em Calpulalpan, 22/dez/1860
-    { y: 100, y1: 1860, r: { "Dominican Republic": "República Dominicana" }, f: { "Dominican Republic": "blank" }, o: { "Dominican Republic": null } },
+    { y: 1, y1: 1860, r: { "Dominican Republic": "República Dominicana" }, f: { "Dominican Republic": "blank" }, o: { "Dominican Republic": null } },
     { y: 1849, y1: 1858, r: { "Haiti": "Império do Haiti" } }, // Faustin I abdicou em 15/jan/1859
     { y: 1831, y1: 1857, r: { "Colombia": "República de Nova Granada" }, f: { "Colombia": "blank" } },
     { y: 1858, y1: 1860, r: { "Colombia": "Confederação Granadina" }, f: { "Colombia": "blank" } }, // constituição de 22/mai/1858; bandeira atual em 26/nov/1861
     { y: 1831, y1: 1860, r: { "Argentina": "Confederação Argentina", "State of Buenos Aires": "Estado de Buenos Aires" }, f: { "State of Buenos Aires": "blank" }, o: { "State of Buenos Aires": null } }, // separado desde 11/set/1852
     // Ásia
     { y: 1803, y1: 1857, r: { "British Raj": "Índia (Companhia Britânica das Índias Orientais)" }, f: { "British Raj": "blank" }, o: { "British Raj": "Reino Unido" } }, // Coroa assume em 1/nov/1858
-    { y: 100, y1: 1802, r: { "British Raj": "Império Mogol" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }, // Delhi tomada pelos britânicos em 11/set/1803
+    { y: 1, y1: 1802, r: { "British Raj": "Império Mogol" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }, // Delhi tomada pelos britânicos em 11/set/1803
     { y: 1717, y1: 1756, /*fixo*/ r: { "Bengal Subah": "Nababado de Bengala" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }, // nababos hereditários desde 1717; Plassey, 23/jun/1757
     { y: 1757, y1: 1802, /*fixo*/ r: { "Bengal Subah": "Índia (Companhia Britânica das Índias Orientais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": "Reino Unido" } },
     { y: 1803, m: [null, null, ["British Raj", "Bengal Subah", "Orissa", "Andhra", "Hyderabad", "Mysore", "Carnatic", "Travancore"]] },
     { y: 1751, y1: 1802, /*fixo*/ m: [null, null, ["Maratha", "Orissa"]] }, // controle marata de fato; incorporada formalmente em 1752
     { y: 1724, y1: 1797, r: { "Hyderabad": "Estado de Hyderabad (Nizam)" }, f: { "Hyderabad": "blank" }, o: { "Hyderabad": null } }, // fundado em 31/jul/1724
-    { y: 100, y1: 1767, m: [null, null, ["Hyderabad", "Andhra"]] }, // Circars do Norte cedidos aos britânicos em 1768 (Tratado de Masulipatam)
+    { y: 1, y1: 1767, m: [null, null, ["Hyderabad", "Andhra"]] }, // Circars do Norte cedidos aos britânicos em 1768 (Tratado de Masulipatam)
     { y: 1768, y1: 1802, m: [null, null, ["Bengal Subah", "Andhra"]] },
     { y: 1798, y1: 1802, m: [null, null, ["Bengal Subah", "Hyderabad"]] }, // aliança subsidiária
-    { y: 100, y1: 1798, r: { "Mysore": "Reino de Mysore" }, f: { "Mysore": "blank" }, o: { "Mysore": null } }, // Tipu morto em 1799; aliança subsidiária
+    { y: 1, y1: 1798, r: { "Mysore": "Reino de Mysore" }, f: { "Mysore": "blank" }, o: { "Mysore": null } }, // Tipu morto em 1799; aliança subsidiária
     { y: 1799, y1: 1802, m: [null, null, ["Bengal Subah", "Mysore"]] },
-    { y: 100, y1: 1800, r: { "Carnatic": "Nababado do Carnático (Arcot)" }, f: { "Carnatic": "blank" }, o: { "Carnatic": null } }, // independente desde 1710; Tratado do Carnático, 26/jul/1801
+    { y: 1, y1: 1800, r: { "Carnatic": "Nababado do Carnático (Arcot)" }, f: { "Carnatic": "blank" }, o: { "Carnatic": null } }, // independente desde 1710; Tratado do Carnático, 26/jul/1801
     { y: 1801, y1: 1802, m: [null, null, ["Bengal Subah", "Carnatic"]] },
-    { y: 100, y1: 1728, r: { "Travancore": "Reinos de Kerala (Venad, Cochim e Calicute)" }, f: { "Travancore": "blank" }, o: { "Travancore": null } }, // Marthanda Varma funda Travancore a partir de Venad em 1729
+    { y: 1, y1: 1728, r: { "Travancore": "Reinos de Kerala (Venad, Cochim e Calicute)" }, f: { "Travancore": "blank" }, o: { "Travancore": null } }, // Marthanda Varma funda Travancore a partir de Venad em 1729
     { y: 1729, y1: 1794, /*fixo*/ r: { "Travancore": "Reino de Travancore" }, f: { "Travancore": "blank" }, o: { "Travancore": null } }, // fundado c. 1729; aliança subsidiária em 1795
     { y: 1795, y1: 1802, m: [null, null, ["Bengal Subah", "Travancore"]] },
     { y: 1856, y1: 1856, r: { "Herat": "Herat (ocupação persa)" }, f: { "Herat": "h:ir_old" }, o: { "Herat": "Pérsia" } }, // tomada em out/1856; devolvida pelo Tratado de Paris (mar/1857)
     { y: 1757, y1: 1860, m: ["Đại Nam (Vietnã)", "blank", ["French Indochina", "Western Cochinchina", "Cochinchina"]] },
     { y: 1698, y1: 1756, m: ["Đại Nam (Vietnã)", "blank", ["French Indochina", "Cochinchina"]] }, // franceses só em Saigon (1859–1860)
     // Oceania
-    { y: 100, y1: 1858, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "Northern Territory (UK)", "Queensland (UK)"]] }, // Queensland separada em 10/dez/1859
-    { y: 100, y1: 1874, f: { "Tonga": "blank" } }, // bandeira adotada em 4/nov/1875
-    { y: 100, y1: 1856, f: { "Transvaal": "blank", "Orange Free State": "blank" } }, // Vierkleur hasteada em 6/jan/1857; bandeira do Estado Livre em 23/fev/1857
+    { y: 1, y1: 1858, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "Northern Territory (UK)", "Queensland (UK)"]] }, // Queensland separada em 10/dez/1859
+    { y: 1, y1: 1874, f: { "Tonga": "blank" } }, // bandeira adotada em 4/nov/1875
+    { y: 1, y1: 1856, f: { "Transvaal": "blank", "Orange Free State": "blank" } }, // Vierkleur hasteada em 6/jan/1857; bandeira do Estado Livre em 23/fev/1857
     // revisão 1841–1845 (situação em 31/dez)
     ...yearly(1821, 1844, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]), // Flórida transferida pelo Tratado Adams–Onís (em vigor em 22/fev/1821)
     ...yearly(1803, 1820, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S"]),
-    ...yearly(100, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
+    ...yearly(1, 1802, "Estados Unidos", "United States of America", ["United States of America", "Confederate States"]),
     ...yearly(1845, 1845, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas"]), // Texas anexado em 29/dez/1845
     ...yearly(1846, 1847, "Estados Unidos", "United States of America", ["United States of America", "Confederate States", "Louisiana N", "Louisiana S", "Texas", "Oregon"]), // Tratado do Oregon, 15/jun/1846
     { y: 1836, y1: 1844, r: { "Texas": "República do Texas" }, f: { "Texas": "h:texas" }, o: { "Texas": null } }, // Lone Star Flag de 1839
-    { y: 100, y1: 1845, r: { "Oregon": "Oregon (ocupação conjunta EUA–Reino Unido)" }, f: { "Oregon": "blank" }, o: { "Oregon": null } }, // convenção de 1818
+    { y: 1, y1: 1845, r: { "Oregon": "Oregon (ocupação conjunta EUA–Reino Unido)" }, f: { "Oregon": "blank" }, o: { "Oregon": null } }, // convenção de 1818
     { y: 1823, y1: 1834, m: ["México", "x:mx", ["Mexico", "Mexican Cession", "Alta California", "New Mexico", "Yucatan", "Texas"]] }, // Iturbide abdica em 19/mar/1823
     { y: 1821, y1: 1821, m: ["Império Mexicano", "blank", ["Mexico", "Mexican Cession", "Alta California", "New Mexico", "Yucatan", "Texas"]] }, // independência em 27/set/1821
     { y: 1822, y1: 1822, m: ["Império Mexicano", "blank", ["Mexico", "Mexican Cession", "Alta California", "New Mexico", "Yucatan", "Texas", "Guatemala", "El Salvador", "Honduras", "Nicaragua", "Costa Rica"]] }, // América Central anexada em jan/1822
@@ -683,9 +683,9 @@ export const EVENTS = {
     { y: 1843, y1: 1845, m: ["México", "x:mx", ["Mexico", "Mexican Cession", "Alta California", "New Mexico", "Yucatan"]] }, // convênios de dez/1843
     { y: 1841, y1: 1842, r: { "Yucatan": "República de Yucatán" }, f: { "Yucatan": "blank" }, o: { "Yucatan": null } }, // independência em 16/mar e 1/out/1841
     { y: 1822, y1: 1843, m: ["Haiti", "x:ht", ["Haiti", "Dominican Republic"]] }, // independência dominicana em 27/fev/1844
-    { y: 100, y1: 1842, r: { "Natal": "República de Natália" }, f: { "Natal": "blank" }, o: { "Natal": null } }, // anexada pelos britânicos em 12/mai/1843
+    { y: 1, y1: 1842, r: { "Natal": "República de Natália" }, f: { "Natal": "blank" }, o: { "Natal": null } }, // anexada pelos britânicos em 12/mai/1843
     { y: 1783, y1: 1842, r: { "Sind": "Amirados do Sind (Talpur)" }, f: { "Sind": "blank" }, o: { "Sind": null } }, // Miani e Hyderabad, fev–mar/1843
-    { y: 100, y1: 1782, r: { "Sind": "Sind (dinastia Kalhora)" }, f: { "Sind": "blank" }, o: { "Sind": null } }, // vassala do Império Durrani desde 1748–1750; Talpur desde 1783
+    { y: 1, y1: 1782, r: { "Sind": "Sind (dinastia Kalhora)" }, f: { "Sind": "blank" }, o: { "Sind": null } }, // vassala do Império Durrani desde 1748–1750; Talpur desde 1783
     { y: 1843, y1: 1845, m: ["Índia (Companhia Britânica das Índias Orientais)", "blank", ["British Raj", "Sind"]] },
     { y: 1846, y1: 1848, m: ["Índia (Companhia Britânica das Índias Orientais)", "blank", ["British Raj", "Sind", "Kashmir"]] }, // Caxemira a Gulab Singh, 16/mar/1846
     { y: 1819, y1: 1833, m: ["Império Sikh", "blank", ["Punjab", "Kashmir"]] }, // Shopian, 3/jul/1819
@@ -700,8 +700,8 @@ export const EVENTS = {
     { y: 1834, y1: 1853, r: { "Maryland": "Maryland na Libéria (colônia)" }, f: { "Maryland": "blank" }, o: { "Maryland": null } }, // colônia desde 12/fev/1834
     { y: 1854, y1: 1856, r: { "Maryland": "República de Maryland" }, f: { "Maryland": "blank" }, o: { "Maryland": null } }, // independência em 29/mai/1854
     { y: 1857, m: ["Libéria", "x:lr", ["Liberia", "Maryland"]] }, // anexada pela Libéria em 1857
-    { y: 100, y1: 1844, f: { "Kingdom of Hawaii": "blank" } },
-    { y: 100, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } }, // bandeira de crescente e estrela de cinco pontas adotada em 1844 // bandeira de 8 listras oficializada em 25/mai/1845
+    { y: 1, y1: 1844, f: { "Kingdom of Hawaii": "blank" } },
+    { y: 1, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } }, // bandeira de crescente e estrela de cinco pontas adotada em 1844 // bandeira de 8 listras oficializada em 25/mai/1845
     // revisão 1806 (situação em 31/dez; fontes: Wikipedia)
     { y: 1806, y1: 1806, r: { "Ionian Islands": "República Septinsular (protetorado russo)", "Dominican Republic": "Santo Domingo (França)", "Senegal FR": "Senegal (França)", "Portugal": "Reino de Portugal",
       "Dubrovnik": "República de Ragusa (ocupação francesa)", "Bay of Kotor": "Boca de Kotor (ocupação russa)", "Tuscany": "Reino da Etrúria", "Electorate of Hesse": "Eleitorado de Hesse (ocupação francesa)", "Duchy of Brunswick": "Principado de Brunsvique-Wolfenbüttel",
@@ -715,13 +715,13 @@ export const EVENTS = {
       "Dubrovnik": "República de Ragusa (ocupação francesa)" },
       f: { "Ionian Islands": "x:fr", "Dominican Republic": "x:fr", "Senegal FR": "x:fr", "Portugal": "x:fr", "Dubrovnik": "x:fr" },
       o: { "Ionian Islands": "França", "Dominican Republic": "França", "Senegal FR": "França", "Portugal": null, "Dubrovnik": null } }, // Junot em Lisboa em 30/nov/1807; Ragusa ocupada em 26/mai/1806 e anexada à Itália em 31/jan/1808; colônia da Coroa em 1/jan/1808
-    { y: 100, y1: 1807, m: ["Estado do Brasil (Portugal)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": "Portugal" } }, // a corte partiu de Lisboa em nov/1807 e chegou em 1808
+    { y: 1, y1: 1807, m: ["Estado do Brasil (Portugal)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": "Portugal" } }, // a corte partiu de Lisboa em nov/1807 e chegou em 1808
     // revisão 1808 (situação em 31/dez; fontes: Wikipedia)
-    { y: 100, y1: 1808, m: ["Império Russo", "x:ru", ["Russian Empire", "Russian Caucasus"]] }, // Tarnopol austríaco até Schönbrunn (14/out/1809)
+    { y: 1, y1: 1808, m: ["Império Russo", "x:ru", ["Russian Empire", "Russian Caucasus"]] }, // Tarnopol austríaco até Schönbrunn (14/out/1809)
     { y: 1808, y1: 1808, r: { "Finland": "Finlândia (ocupação russa)", "Ionian Islands": "Ilhas Jônicas (França)", "Dominican Republic": "Santo Domingo (França)", "Senegal FR": "Senegal (França)" },
       f: { "Finland": "x:ru", "Ionian Islands": "x:fr", "Dominican Republic": "x:fr", "Senegal FR": "x:fr" }, o: { "Finland": null, "Ionian Islands": "França", "Dominican Republic": "França", "Senegal FR": "França" } }, // Rússia ocupou a Finlândia até nov/1808 (Olkijoki, 19/nov); cessão em 17/set/1809; Jônicas cedidas à França em 1807; Ferrand voltou à cidade após Palo Hincado (7/nov/1808)
     // revisão 1809 (situação em 31/dez; fontes: Wikipedia)
-    { y: 100, y1: 1809, r: { "Serbia": "Sérvia (Primeira Revolta Sérvia)", "Spain": "Espanha (Guerra Peninsular)", "Venezuela": "Capitania-Geral da Venezuela (Espanha)", "Chile": "Capitania-Geral do Chile (Espanha)",
+    { y: 1, y1: 1809, r: { "Serbia": "Sérvia (Primeira Revolta Sérvia)", "Spain": "Espanha (Guerra Peninsular)", "Venezuela": "Capitania-Geral da Venezuela (Espanha)", "Chile": "Capitania-Geral do Chile (Espanha)",
       "Netherlands": "Reino da Holanda", "Netherlands Indies": "Índias Orientais Holandesas", "Valais": "República do Valais", "Grand Duchy of Oldenburg": "Ducado de Oldemburgo", "Kingdom of Hanover": "Hanôver (ocupação francesa)",
       "Kingdom of Haiti": "Estado do Haiti (Christophe)", "Haiti": "República do Haiti", "Guadeloupe": "Guadalupe", "Reunion": "Reunião", "Mauritius": "Maurício (Ilha de França)", "Malta": "Malta (protetorado britânico)" },
       f: { "Serbia": "blank", "Venezuela": "x:es", "Chile": "x:es", "Netherlands": "blank", "Netherlands Indies": "blank", "Valais": "blank", "Grand Duchy of Oldenburg": "blank", "Kingdom of Hanover": "x:fr", "Kingdom of Haiti": "blank",
@@ -759,25 +759,25 @@ export const EVENTS = {
     { y: 1813, y1: 1814, m: ["Ducado de Varsóvia (ocupação russa)", "x:ru", ["Congress Poland", "Kraków", "Posen"]], o: { "Congress Poland": null } }, // ocupado desde jan/1813; dividido em 9/jun/1815
     { y: 1812, y1: 1814, m: ["Império Russo", "x:ru", ["Russian Empire", "Russian Caucasus", "Bessarabia", "Tarnopol"]] }, // Tratado de Gulistão, 24/out/1813
     { y: 1813, y1: 1814, r: { "Kingdom of Saxony": "Reino da Saxônia (administração prussiana)" }, o: { "Kingdom of Saxony": null } }, // perde 60% do território em 1815
-    { y: 100, y1: 1814, r: { "Two Sicilies": "Reino de Nápoles (Joaquim Murat)", "Sicily": "Reino da Sicília (Bourbon)" }, f: { "Two Sicilies": "blank", "Sicily": "blank" }, o: { "Two Sicilies": null, "Sicily": null } }, // Tolentino, 3/mai/1815
+    { y: 1, y1: 1814, r: { "Two Sicilies": "Reino de Nápoles (Joaquim Murat)", "Sicily": "Reino da Sicília (Bourbon)" }, f: { "Two Sicilies": "blank", "Sicily": "blank" }, o: { "Two Sicilies": null, "Sicily": null } }, // Tolentino, 3/mai/1815
     { y: 1809, y1: 1814, r: { "Ionian Islands": "Ilhas Jônicas (ocupação britânica)" }, f: { "Ionian Islands": "x:gb" }, o: { "Ionian Islands": null } }, // protetorado em 5–9/nov/1815
     { y: 1813, y1: 1814, m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }, // Sérvia reconquistada em out/1813; segunda revolta em abr/1815
-    { y: 100, y1: 1814, f: { "Ceylon": "x:gb" }, o: { "Ceylon": "Reino Unido" } },
-    { y: 100, y1: 1814, r: { "Kandy": "Reino de Kandy" }, f: { "Kandy": "blank" }, o: { "Kandy": null } }, // Kandy tomada em 14/fev/1815
+    { y: 1, y1: 1814, f: { "Ceylon": "x:gb" }, o: { "Ceylon": "Reino Unido" } },
+    { y: 1, y1: 1814, r: { "Kandy": "Reino de Kandy" }, f: { "Kandy": "blank" }, o: { "Kandy": null } }, // Kandy tomada em 14/fev/1815
     // revisão 1815 (situação em 31/dez; fontes: Wikipedia)
     { y: 1814, y1: 1815, r: { "Venezuela": "Capitania-Geral da Venezuela (Espanha)" }, f: { "Venezuela": "x:es" }, o: { "Venezuela": "Espanha" } }, // Caracas retomada pelos realistas em 16/jul/1814
     { y: 1542, y1: 1815, m: ["Vice-Reino de Nova Granada (Espanha)", "x:es", ["Panama", "Ecuador"]], o: { "Panama": "Espanha" } },
     { y: 1811, y1: 1815, r: { "Colombia": "Províncias Unidas de Nova Granada" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }, // 1810–1816; Cartagena cai em 6/dez/1815
-    { y: 100, y1: 1815, f: { "Argentina": "blank" } }, // bandeira adotada pelo Congresso de Tucumán em 1816
+    { y: 1, y1: 1815, f: { "Argentina": "blank" } }, // bandeira adotada pelo Congresso de Tucumán em 1816
     { y: 1815, y1: 1815, m: ["Liga Federal (Artigas)", "blank", ["Liga Federal", "Uruguay"]], o: { "Liga Federal": null } }, // Artigas controla Montevidéu desde 1815
     { y: 1816, y1: 1819, r: { "Liga Federal": "Liga Federal (Artigas)" }, f: { "Liga Federal": "blank" }, o: { "Liga Federal": null } }, // 1815–1820
     { y: 1814, y1: 1815, r: { "Nepal": "Nepal (Guerra Anglo-Nepalesa)" } }, // 1/nov/1814 a 4/mar/1816 (Tratado de Sugauli ratificado)
     { y: 1811, y1: 1815, r: { "Netherlands Indies": "Índias Orientais Holandesas (ocupação britânica)" }, f: { "Netherlands Indies": "x:gb" }, o: { "Netherlands Indies": null } }, // Java devolvida aos holandeses em 1816
     // revisão 1816–1820 (situação em 31/dez; fontes: Wikipedia)
-    { y: 100, y1: 1843, f: { "Ottoman Empire": "blank" } }, // bandeira atual em 1844
+    { y: 1, y1: 1843, f: { "Ottoman Empire": "blank" } }, // bandeira atual em 1844
     { y: 1821, y1: 1843, f: { "Ottoman Empire": "blank" } },
-    { y: 100, y1: 1820, r: { "Florida": "Flórida (Espanha)" }, f: { "Florida": "x:es" }, o: { "Florida": "Espanha" } }, // Tratado Adams–Onís, 22/fev/1819, em vigor em 22/fev/1821
-    { y: 100, y1: 1817, r: { "Oregon": "País do Oregon (disputado)" }, f: { "Oregon": "blank" }, o: { "Oregon": null } }, // Tratado de 1818 (20/out/1818): ocupação conjunta
+    { y: 1, y1: 1820, r: { "Florida": "Flórida (Espanha)" }, f: { "Florida": "x:es" }, o: { "Florida": "Espanha" } }, // Tratado Adams–Onís, 22/fev/1819, em vigor em 22/fev/1821
+    { y: 1, y1: 1817, r: { "Oregon": "País do Oregon (disputado)" }, f: { "Oregon": "blank" }, o: { "Oregon": null } }, // Tratado de 1818 (20/out/1818): ocupação conjunta
     ...perYear(1521, 1534, { r: { "Mexico": "Nova Espanha (Espanha)" }, f: { "Mexico": "x:es" }, o: { "Mexico": "Espanha" } }), /*fixo*/ // Tenochtitlan cai em 13/ago/1521; vice-reino em 1535
     ...perYear(1535, 1545, { r: { "Mexico": "Vice-Reino da Nova Espanha (Espanha)" }, f: { "Mexico": "x:es" }, o: { "Mexico": "Espanha" } }), /*fixo*/
     ...perYear(1546, 1597, { m: ["Vice-Reino da Nova Espanha (Espanha)", "x:es", ["Mexico", "Yucatan"]], o: { "Mexico": "Espanha" } }), /*fixo*/ // conquista do Iucatã concluída em 1546
@@ -788,28 +788,28 @@ export const EVENTS = {
     { y: 1694, y1: 1715, /*fixo*/ m: ["Vice-Reino da Nova Espanha (Espanha)", "x:es", ["Mexico", "Yucatan", "New Mexico"]], o: { "Mexico": "Espanha" } },
     { y: 1716, y1: 1768, /*fixo*/ m: ["Vice-Reino da Nova Espanha (Espanha)", "x:es", ["Mexico", "Yucatan", "New Mexico", "Texas"]], o: { "Mexico": "Espanha" } }, // missões do Texas restabelecidas em 1716
     { y: 1769, y1: 1820, /*fixo*/ m: ["Vice-Reino da Nova Espanha (Espanha)", "x:es", ["Mexico", "Yucatan", "New Mexico", "Texas", "Alta California"]], o: { "Mexico": "Espanha" } }, // San Diego, 1769
-    ...perYear(100, 1820, { r: { "Mexican Cession": null } }), /*fixo*/ // Nevada, Utah e Colorado sem presença espanhola efetiva
-    ...perYear(100, 1768, { r: { "Alta California": null } }), /*fixo*/
-    ...perYear(100, 1689, { r: { "Texas": null } }), /*fixo*/
+    ...perYear(1, 1820, { r: { "Mexican Cession": null } }), /*fixo*/ // Nevada, Utah e Colorado sem presença espanhola efetiva
+    ...perYear(1, 1768, { r: { "Alta California": null } }), /*fixo*/
+    ...perYear(1, 1689, { r: { "Texas": null } }), /*fixo*/
     ...perYear(1694, 1715, { r: { "Texas": null } }), /*fixo*/
-    ...perYear(100, 1597, { r: { "New Mexico": null } }), /*fixo*/
+    ...perYear(1, 1597, { r: { "New Mexico": null } }), /*fixo*/
     ...perYear(1680, 1691, { r: { "New Mexico": "Novo México (Revolta dos Pueblos)" }, f: { "New Mexico": "blank" }, o: { "New Mexico": null } }), /*fixo*/
     ...perYear(1542, 1545, { r: { "Yucatan": "Iucatã (conquista espanhola em curso)" }, f: { "Yucatan": "blank" }, o: { "Yucatan": null } }), /*fixo*/ // Mérida fundada em 1542
-    ...perYear(100, 1541, { r: { "Yucatan": "Iucatã (estados maias)" }, f: { "Yucatan": "blank" }, o: { "Yucatan": null } }), /*fixo*/
+    ...perYear(1, 1541, { r: { "Yucatan": "Iucatã (estados maias)" }, f: { "Yucatan": "blank" }, o: { "Yucatan": null } }), /*fixo*/
     ...perYear(1519, 1520, { r: { "Mexico": "Império Asteca (disputado; invasão espanhola)" }, f: { "Mexico": "blank" }, o: { "Mexico": null } }), /*fixo*/ // Cortés desembarca em 1519
-    ...perYear(100, 1518, { r: { "Mexico": "Império Asteca e outros povos" }, f: { "Mexico": "blank" }, o: { "Mexico": null } }), /*fixo*/
+    ...perYear(1, 1518, { r: { "Mexico": "Império Asteca e outros povos" }, f: { "Mexico": "blank" }, o: { "Mexico": null } }), /*fixo*/
     { y: 1563, y1: 1820, /*fixo*/ m: ["Capitania-Geral da Guatemala (Espanha)", "x:es", ["Guatemala", "El Salvador", "Honduras", "Nicaragua", "Costa Rica"]], o: { "Guatemala": "Espanha" } }, // Cartago (Costa Rica) fundada em 1563
     { y: 1543, y1: 1562, /*fixo*/ m: ["Capitania-Geral da Guatemala (Espanha)", "x:es", ["Guatemala", "El Salvador", "Honduras", "Nicaragua"]], o: { "Guatemala": "Espanha" } }, // Audiência dos Confins, 1543
     ...perYear(1524, 1542, { m: ["Governações da Guatemala, Honduras e Nicarágua (Espanha)", "x:es", ["Guatemala", "El Salvador", "Honduras", "Nicaragua"]], o: { "Guatemala": "Espanha" } }), /*fixo*/ // Alvarado na Guatemala e Nicarágua conquistada em 1524
     ...perYear(1524, 1562, { r: { "Costa Rica": "Povos indígenas" }, f: { "Costa Rica": "blank" }, o: { "Costa Rica": null } }), /*fixo*/
-    ...perYear(100, 1523, { m: ["América Central (estados maias e outros povos indígenas)", "blank", ["Guatemala", "El Salvador", "Honduras", "Nicaragua", "Costa Rica"]], o: { "Guatemala": null } }), /*fixo*/
+    ...perYear(1, 1523, { m: ["América Central (estados maias e outros povos indígenas)", "blank", ["Guatemala", "El Salvador", "Honduras", "Nicaragua", "Costa Rica"]], o: { "Guatemala": null } }), /*fixo*/
     { y: 1809, y1: 1820, r: { "Dominican Republic": "Santo Domingo (Espanha)" }, f: { "Dominican Republic": "x:es" }, o: { "Dominican Republic": "Espanha" } },
     { y: 1811, y1: 1819, r: { "Kingdom of Haiti": "Reino do Haiti (Henrique I)", "Haiti": "República do Haiti" }, f: { "Kingdom of Haiti": "blank" }, o: { "Kingdom of Haiti": null } }, // reino proclamado em 28/mar/1811, no norte
     { y: 1816, y1: 1818, m: ["Vice-Reino de Nova Granada (Espanha)", "x:es", ["Colombia", "Panama", "Ecuador"]], o: { "Colombia": "Espanha" } }, // Bogotá retomada em 6/mai/1816
     { y: 1819, y1: 1820, m: ["Real Audiência de Quito e Panamá (Espanha)", "x:es", ["Ecuador", "Panama"]], o: { "Ecuador": "Espanha" } },
     { y: 1819, y1: 1820, r: { "Colombia": "República da Colômbia (Nova Granada)" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }, // Boyacá, 7/ago/1819; Congresso de Angostura
     { y: 1816, y1: 1820, r: { "Venezuela": "Venezuela (Guerra de Independência)" }, f: { "Venezuela": "blank" }, o: { "Venezuela": null } }, // Carabobo só em 24/jun/1821
-    { y: 100, y1: 1820, r: { "Peru": "Vice-Reino do Peru (Espanha)" }, f: { "Peru": "x:es" }, o: { "Peru": "Espanha" } }, // San Martín desembarca em set/1820
+    { y: 1, y1: 1820, r: { "Peru": "Vice-Reino do Peru (Espanha)" }, f: { "Peru": "x:es" }, o: { "Peru": "Espanha" } }, // San Martín desembarca em set/1820
     { y: 1814, y1: 1816, r: { "Chile": "Capitania-Geral do Chile (Espanha)" }, f: { "Chile": "x:es" }, o: { "Chile": "Espanha" } }, // Reconquista 1814–1817; Chacabuco em 12/fev/1817
     { y: 1817, y1: 1817, r: { "Chile": "Chile (governo patriota)" }, o: { "Chile": null } }, // independência em 12/fev/1818; bandeira atual em 18/out/1817
     { y: 1816, y1: 1817, f: { "Argentina": "h:ar_ns" } }, // Congresso de Tucumán (9/jul/1816); sol de maio em 1818
@@ -818,41 +818,41 @@ export const EVENTS = {
     { y: 1815, y1: 1820, m: ["Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]] },
     { y: 1816, y1: 1816, r: { "Uruguay": "Banda Oriental (Artigas; invasão luso-brasileira)" }, f: { "Uruguay": "blank" }, o: { "Uruguay": null } },
     { y: 1817, y1: 1820, r: { "Uruguay": "Banda Oriental (ocupação luso-brasileira)" }, f: { "Uruguay": "blank" }, o: { "Uruguay": null } }, // anexada como Cisplatina em 1821
-    { y: 100, y1: 1820, r: { "Anglo-Egyptian Sudan": null } }, // invasão egípcia a partir de jul/1820; Sennar em 14/jun/1821
+    { y: 1, y1: 1820, r: { "Anglo-Egyptian Sudan": null } }, // invasão egípcia a partir de jul/1820; Sennar em 14/jun/1821
     { y: 1809, y1: 1816, r: { "Senegal FR": "Senegal (britânico)" }, f: { "Senegal FR": "x:gb" }, o: { "Senegal FR": "Reino Unido" } }, // devolvido à França em 1817
-    { y: 100, y1: 1819, r: { "Zululand": null } }, // Shaka desde 1816; Mhlatuze em 1820
+    { y: 1, y1: 1819, r: { "Zululand": null } }, // Shaka desde 1816; Mhlatuze em 1820
     { y: 1796, y1: 1817, /*fixo*/ m: ["Emirado de Diriyah (Primeiro Estado Saudita)", "blank", ["Riyadh", "Qassim", "Hail", "Hasa"]], o: { "Riyadh": null } }, // fim do emirado de Bani Khalid em 1796
     { y: 1744, y1: 1795, /*fixo*/ m: ["Emirado de Diriyah (Primeiro Estado Saudita)", "blank", ["Riyadh", "Qassim", "Hail"]], o: { "Riyadh": null } }, // fundado em 1744 (Qassim e Hail sem data checada) // Diriyah rende-se em 1818
     { y: 1818, y1: 1819, m: ["Négede (ocupação egípcia)", "h:eg_khed", ["Riyadh", "Qassim"]], o: { "Riyadh": null } }, // Ibrahim Paxá volta ao Egito em dez/1819
     { y: 1752, y1: 1818, /*fixo*/ r: { "Kashmir": "Caxemira (Império Durrani)" }, f: { "Kashmir": "blank" }, o: { "Kashmir": null } },
-    { y: 100, y1: 1816, r: { "Maratha": "Confederação Maratha" }, f: { "Maratha": "blank" }, o: { "Maratha": null } },
+    { y: 1, y1: 1816, r: { "Maratha": "Confederação Maratha" }, f: { "Maratha": "blank" }, o: { "Maratha": null } },
     { y: 1817, y1: 1817, r: { "Maratha": "Confederação Maratha (Terceira Guerra Anglo-Maratha)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }, // 5/nov/1817 a 9/abr/1819
     { y: 1818, m: ["Índia (Companhia Britânica das Índias Orientais)", "blank", ["British Raj", "Maratha"]] }, // Baji Rao II rende-se em 3/jun/1818
     { y: 1785, y1: 1818, m: ["Reino da Birmânia", "blank", ["Upper Burma", "Pegu", "Arakan", "Tenasserim"]] }, // Mrauk-U conquistada em 2/jan/1785
     { y: 1760, y1: 1784, m: ["Reino da Birmânia", "blank", ["Upper Burma", "Pegu", "Tenasserim"]] }, // Tavoy tomada em dez/1759; litoral inteiro até 1765
     { y: 1757, y1: 1759, m: ["Reino da Birmânia", "blank", ["Upper Burma", "Pegu"]] }, // Pegu cai em 6/mai/1757
-    { y: 100, y1: 1759, m: [null, null, ["Rattanakosin Kingdom", "Tenasserim"]] }, // Mergui e o sul de Tenasserim siameses até 1759–1760
-    { y: 100, y1: 1784, r: { "Arakan": "Reino de Mrauk-U (Arracão)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }, // independente desde 1437 (vassalo de Bengala até 1531)
+    { y: 1, y1: 1759, m: [null, null, ["Rattanakosin Kingdom", "Tenasserim"]] }, // Mergui e o sul de Tenasserim siameses até 1759–1760
+    { y: 1, y1: 1784, r: { "Arakan": "Reino de Mrauk-U (Arracão)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }, // independente desde 1437 (vassalo de Bengala até 1531)
     ...perYear(1752, 1756, { r: { "Upper Burma": "Reino de Konbaung (Birmânia)", "Pegu": "Reino de Hanthawaddy Restaurado" }, f: { "Upper Burma": "blank", "Pegu": "blank" }, o: { "Upper Burma": null, "Pegu": null } }), /*fixo*/ // Konbaung domina a Alta Birmânia em dez/1753
     { y: 1740, y1: 1751, r: { "Upper Burma": "Reino de Toungoo (Ava)", "Pegu": "Reino de Hanthawaddy Restaurado" }, f: { "Upper Burma": "blank", "Pegu": "blank" }, o: { "Upper Burma": null, "Pegu": null } }, // Hanthawaddy restaurado em 29/nov/1740; Ava cai em mar/1752
     { y: 1555, y1: 1739, /*fixo*/ m: ["Reino de Toungoo (Birmânia)", "blank", ["Upper Burma", "Pegu"]], o: { "Upper Burma": null } }, // Ava tomada por Bayinnaung em jan/1555
     ...perYear(1541, 1554, { r: { "Pegu": "Reino de Toungoo (Birmânia)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Martaban cai em 1541
     ...perYear(1534, 1540, { r: { "Pegu": "Pegu (disputado; guerra Toungoo–Hanthawaddy)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // guerra de 1534–1541
-    ...perYear(100, 1533, { r: { "Pegu": "Reino de Hanthawaddy (Pegu)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/
+    ...perYear(1, 1533, { r: { "Pegu": "Reino de Hanthawaddy (Pegu)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/
     ...perYear(1527, 1554, { r: { "Upper Burma": "Ava (Confederação dos Estados Shan)" }, f: { "Upper Burma": "blank" }, o: { "Upper Burma": null } }), /*fixo*/ // Ava tomada pelos shans em 1527
-    ...perYear(100, 1526, { r: { "Upper Burma": "Reino de Ava" }, f: { "Upper Burma": "blank" }, o: { "Upper Burma": null } }), /*fixo*/ // toda a Birmânia sob Toungoo antes da revolta mon de 1740
+    ...perYear(1, 1526, { r: { "Upper Burma": "Reino de Ava" }, f: { "Upper Burma": "blank" }, o: { "Upper Burma": null } }), /*fixo*/ // toda a Birmânia sob Toungoo antes da revolta mon de 1740
     { y: 1819, y1: 1820, m: ["Reino da Birmânia", "blank", ["Upper Burma", "Pegu", "Arakan", "Tenasserim", "Manipur"]] }, // Manipur conquistado em 1819
-    { y: 100, y1: 1818, r: { "Manipur": "Reino de Manipur" }, f: { "Manipur": "blank" }, o: { "Manipur": null } },
+    { y: 1, y1: 1818, r: { "Manipur": "Reino de Manipur" }, f: { "Manipur": "blank" }, o: { "Manipur": null } },
     { y: 1228, y1: 1820, /*fixo*/ r: { "Assam": "Reino Ahom (Assam)" }, f: { "Assam": "blank" }, o: { "Assam": null } }, // invasões birmanesas em 1817 e 1819; controle birmanês de 1821 a 1825
     // revisão 1821–1825 (situação em 31/dez)
-    { y: 100, y1: 1887, r: { "Rapa Nui": null } },
+    { y: 1, y1: 1887, r: { "Rapa Nui": null } },
     { y: 1824, y1: 1824, f: { "Peru": "blank" } }, // bandeira atual em 25/fev/1825 // anexada pelo Chile em 9/set/1888
     { y: 1825, y1: 1855, r: { "_null_150": "Terra de Van Diemen (britânica)" }, f: { "_null_150": "x:gb" }, o: { "_null_150": "Reino Unido" } }, // colônia em 3/dez/1825; Tasmânia em 1/jan/1856
-    { y: 100, y1: 1824, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "_null_150"]] },
+    { y: 1, y1: 1824, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "_null_150"]] },
     { y: 1821, y1: 1823, r: { "Peru": "Peru (Guerra de Independência)" }, f: { "Peru": "blank" }, o: { "Peru": null } }, // realistas na serra; Ayacucho em 9/dez/1824
     { y: 1821, y1: 1821, r: { "Dominican Republic": "Haiti Espanhol (independência efêmera)" }, f: { "Dominican Republic": "blank" }, o: { "Dominican Republic": null } }, // 1/dez/1821 a 9/fev/1822
     { y: 1815, y1: 1821, r: { "Portugal": "Reino Unido de Portugal, Brasil e Algarves" } },
-    { y: 100, y1: 1821, r: { "Liberia": null } }, // Cabo Mesurado adquirido em dez/1821
+    { y: 1, y1: 1821, r: { "Liberia": null } }, // Cabo Mesurado adquirido em dez/1821
     { y: 1821, y1: 1821, f: { "Greece": "blank" } },
     { y: 1821, y1: 1824, m: ["Reino da Birmânia", "blank", ["Upper Burma", "Pegu", "Assam", "Manipur", "Arakan", "Tenasserim"]] }, // Assam sob a Birmânia de 1821 a 1825
     { y: 1824, y1: 1824, r: { "Upper Burma": "Reino da Birmânia (Primeira Guerra Anglo-Birmanesa)" } },
@@ -862,7 +862,7 @@ export const EVENTS = {
     { y: 1826, m: ["Índia (Companhia Britânica das Índias Orientais)", "blank", ["British Raj", "Assam", "Manipur", "Arakan", "Tenasserim"]] },
     // revisão 1826–1830 (situação em 31/dez)
     { y: 1669, y1: 1829, /*fixo*/ m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Crete"]] }, // Cândia rende-se em set/1669 // Creta entregue a Muhammad Ali em 1830
-    { y: 100, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } },
+    { y: 1, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } },
     { y: 1822, y1: 1829, m: ["Grã-Colômbia", "blank", ["Colombia", "Panama", "Venezuela", "Ecuador"]] }, // Quito e Guayaquil em 1822
     { y: 1821, y1: 1821, m: ["Grã-Colômbia", "blank", ["Colombia", "Panama", "Venezuela"]] }, // Panamá adere em 28/nov/1821
     { y: 1821, y1: 1821, r: { "Ecuador": "Real Audiência de Quito (Espanha)" }, f: { "Ecuador": "x:es" }, o: { "Ecuador": "Espanha" } }, // Pichincha em 24/mai/1822
@@ -885,45 +885,45 @@ export const EVENTS = {
     { y: 1900, m: ["Argélia (França)", "x:fr", ["Algeria", "Algeria FR"]] },
     // África antes da partilha: colônias com a forma do mapa de 1880, interior sem dono no mapa
     { y: 1817, r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } },
-    { y: 100, y1: 1894, r: { "French West Africa": null } }, // federação em 27/out/1895
+    { y: 1, y1: 1894, r: { "French West Africa": null } }, // federação em 27/out/1895
     { y: 1895, m: ["África Ocidental Francesa", "x:fr", ["French West Africa", "Senegal FR"]] },
-    { y: 100, r: { "Angola PT": "Angola (Portugal)", "Mozambique PT": "Moçambique (Portugal)", "Portuguese Guinea PT": "Guiné Portuguesa" }, f: { "Angola PT": "h:pt_mon", "Mozambique PT": "h:pt_mon", "Portuguese Guinea PT": "h:pt_mon" },
+    { y: 1, r: { "Angola PT": "Angola (Portugal)", "Mozambique PT": "Moçambique (Portugal)", "Portuguese Guinea PT": "Guiné Portuguesa" }, f: { "Angola PT": "h:pt_mon", "Mozambique PT": "h:pt_mon", "Portuguese Guinea PT": "h:pt_mon" },
       o: { "Angola PT": "Portugal", "Mozambique PT": "Portugal", "Portuguese Guinea PT": "Portugal" } },
-    { y: 100, y1: 1890, r: { "Angola": null, "Portuguese East Africa": null } }, // tratado anglo-português de 11/jun/1891
+    { y: 1, y1: 1890, r: { "Angola": null, "Portuguese East Africa": null } }, // tratado anglo-português de 11/jun/1891
     { y: 1891, m: ["Angola", "h:pt_mon", ["Angola", "Angola PT"]] },
     { y: 1891, m: ["Moçambique", "h:pt_mon", ["Portuguese East Africa", "Mozambique PT"]] },
-    { y: 100, y1: 1885, r: { "Portuguese Guinea": null } }, // convenção franco-portuguesa de 1886
+    { y: 1, y1: 1885, r: { "Portuguese Guinea": null } }, // convenção franco-portuguesa de 1886
     { y: 1886, m: ["Guiné Portuguesa", "h:pt_mon", ["Portuguese Guinea", "Portuguese Guinea PT"]] },
-    { y: 100, y1: 1833, f: { "Angola PT": "blank", "Mozambique PT": "blank", "Portuguese Guinea PT": "blank", "Cape Verde": "blank", "Sao Tome": "blank", "Goa": "blank", "Macau": "blank", "Portuguese Timor": "blank" } }, // bandeira azul e branca só em 1834
-    { y: 100, y1: 1842, r: { "Gabon FR": null } }, // posto francês de Fort d'Aumale em 1843
+    { y: 1, y1: 1833, f: { "Angola PT": "blank", "Mozambique PT": "blank", "Portuguese Guinea PT": "blank", "Cape Verde": "blank", "Sao Tome": "blank", "Goa": "blank", "Macau": "blank", "Portuguese Timor": "blank" } }, // bandeira azul e branca só em 1834
+    { y: 1, y1: 1842, r: { "Gabon FR": null } }, // posto francês de Fort d'Aumale em 1843
     { y: 1843, y1: 1879, r: { "Gabon FR": "Gabão (França)" }, f: { "Gabon FR": "x:fr" }, o: { "Gabon FR": "França" } },
-    { y: 100, y1: 1879, r: { "Gabon": null } },
-    { y: 100, r: { "Gold Coast GB": "Costa do Ouro", "Sierra Leone GB": "Serra Leoa" }, f: { "Gold Coast GB": "x:gb", "Sierra Leone GB": "x:gb" }, o: { "Gold Coast GB": "Reino Unido", "Sierra Leone GB": "Reino Unido" } },
-    { y: 100, y1: 1900, r: { "Gold Coast": null } }, // Territórios do Norte em 1901
+    { y: 1, y1: 1879, r: { "Gabon": null } },
+    { y: 1, r: { "Gold Coast GB": "Costa do Ouro", "Sierra Leone GB": "Serra Leoa" }, f: { "Gold Coast GB": "x:gb", "Sierra Leone GB": "x:gb" }, o: { "Gold Coast GB": "Reino Unido", "Sierra Leone GB": "Reino Unido" } },
+    { y: 1, y1: 1900, r: { "Gold Coast": null } }, // Territórios do Norte em 1901
     { y: 1901, y1: 1901, m: ["Costa do Ouro", "x:gb", ["Gold Coast", "Gold Coast GB"]] },
-    { y: 100, y1: 1895, r: { "Sierra Leone": null } }, // protetorado em 1896
+    { y: 1, y1: 1895, r: { "Sierra Leone": null } }, // protetorado em 1896
     { y: 1896, m: ["Serra Leoa", "x:gb", ["Sierra Leone", "Sierra Leone GB"]] },
     { y: 1747, y1: 1826, r: { "Erivan": "Canatos de Erivã e Nakhchivan (Pérsia)" }, f: { "Erivan": "blank" }, o: { "Erivan": "Pérsia" } },
     { y: 1827, y1: 1827, r: { "Erivan": "Canatos de Erivã e Nakhchivan (ocupação russa)" }, f: { "Erivan": "x:ru" }, o: { "Erivan": null } }, // Erivã tomada em set/1827
     { y: 1830, y1: 1830, r: { "Congress Poland": "Reino da Polônia (Revolta de Novembro)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }, // governo nacional em Varsóvia; ofensiva russa em fev/1831
     { y: 1828, y1: 1830, r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" } }, // guerra russo-turca de 1828–29; Tratado de Adrianópolis
-    { y: 100, y1: 1828, r: { "Western Australia (UK)": null } }, // Fremantle reivindica a costa oeste em 2/mai/1829; colônia em 17/jun/1829
+    { y: 1, y1: 1828, r: { "Western Australia (UK)": null } }, // Fremantle reivindica a costa oeste em 2/mai/1829; colônia em 17/jun/1829
     // revisão 1831–1835 (situação em 31/dez)
     ...yearly(1825, 1834, "Império do Brasil", "Kingdom of Brazil", ["Kingdom of Brazil", "Rio Grande do Sul"]),
     ...yearly(1822, 1824, "Império do Brasil", "Kingdom of Brazil", ["Kingdom of Brazil", "Rio Grande do Sul", "Uruguay"]), // independência em 7/set/1822; Cisplatina
     { y: 1821, y1: 1821, m: ["Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul", "Uruguay"]] }, // Cisplatina incorporada em 18/jul/1821 // Farrapos tomam Porto Alegre em 20/set/1835
     { y: 1835, y1: 1835, r: { "Texas": "Texas (Revolução do Texas)" }, f: { "Texas": "blank" }, o: { "Texas": null } }, // sem guarnição mexicana desde dez/1835
-    { y: 100, y1: 1833, r: { "Peshawar": "Peshawar (sardares barakzais)" }, f: { "Peshawar": "blank" }, o: { "Peshawar": null } },
+    { y: 1, y1: 1833, r: { "Peshawar": "Peshawar (sardares barakzais)" }, f: { "Peshawar": "blank" }, o: { "Peshawar": null } },
     { y: 1846, y1: 1848, m: ["Império Sikh", "blank", ["Punjab", "Peshawar"]] },
-    { y: 100, y1: 1833, r: { "Maryland": null } }, // colônia fundada em 12/fev/1834
-    { y: 100, y1: 1833, r: { "Cambodia": "Reino do Camboja" }, f: { "Cambodia": "blank" }, o: { "Cambodia": null } }, // rebaixado a província vietnamita em 1834
+    { y: 1, y1: 1833, r: { "Maryland": null } }, // colônia fundada em 12/fev/1834
+    { y: 1, y1: 1833, r: { "Cambodia": "Reino do Camboja" }, f: { "Cambodia": "blank" }, o: { "Cambodia": null } }, // rebaixado a província vietnamita em 1834
     { y: 1711, y1: 1834, /*fixo*/ r: { "Libya": "Paxalato de Trípoli (dinastia Caramanli)" }, f: { "Libya": "blank" }, o: { "Libya": null } }, // Ali II deposto em 26/mai/1835
     { y: 1832, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } }, // as fusões otomanas de 1832 e 1835 repõem a bandeira
     { y: 1835, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } },
     { y: 1829, y1: 1831, r: { "Greece": "Estado Helênico" } }, // Reino da Grécia em 7/mai/1832
     { y: 1828, y1: 1831, r: { "Portugal": "Portugal (reinado de D. Miguel)" }, f: { "Portugal": "blank" } }, // D. Miguel mantinha a bandeira branca de D. João VI
     { y: 1832, y1: 1833, r: { "Portugal": "Portugal (Guerras Liberais)" }, f: { "Portugal": "blank" } }, // Lisboa tomada em 24/jul/1833; Évora-Monte em 26/mai/1834
-    { y: 100, y1: 1835, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "South Australia (UK)"]] }, // província da Austrália Meridional proclamada em 28/dez/1836
+    { y: 1, y1: 1835, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "South Australia (UK)"]] }, // província da Austrália Meridional proclamada em 28/dez/1836
     // revisão 1836–1840 (situação em 31/dez)
     { y: 1836, y1: 1838, f: { "Texas": "blank" } }, // independência em 2/mar/1836; Lone Star Flag em 1839
     { y: 1840, y1: 1840, r: { "Yucatan": "Yucatán (rebelião federalista)" }, f: { "Yucatan": "blank" }, o: { "Yucatan": null } }, // independência formal em 1841
@@ -938,11 +938,11 @@ export const EVENTS = {
     { y: 1838, y1: 1838, m: ["Confederação Peru-Boliviana (Guerra da Confederação)", "blank", ["Peru", "Bolivia", "Bolivian Litoral"]] }, // dissolvida em 25/ago/1839
     { y: 1833, y1: 1839, r: { "Spain": "Espanha (Primeira Guerra Carlista)" } }, // desde 29/set/1833; Convenção de Vergara em 31/ago/1839; fim em jul/1840
     { y: 1840, y1: 1843, f: { "Ottoman Empire": "blank", "Kuwait": "blank" } }, // a fusão otomana de 1840 repõe a bandeira
-    { y: 100, y1: 1840, r: { "Canada": "Alto e Baixo Canadá (britânicos)" } }, // Província do Canadá em 10/fev/1841
-    { y: 100, y1: 1839, r: { "New Zealand": "Nova Zelândia (maoris)" }, f: { "New Zealand": "blank" }, o: { "New Zealand": null } }, // soberania britânica em 21/mai/1840
+    { y: 1, y1: 1840, r: { "Canada": "Alto e Baixo Canadá (britânicos)" } }, // Província do Canadá em 10/fev/1841
+    { y: 1, y1: 1839, r: { "New Zealand": "Nova Zelândia (maoris)" }, f: { "New Zealand": "blank" }, o: { "New Zealand": null } }, // soberania britânica em 21/mai/1840
     { y: 1840, y1: 1840, r: { "New Zealand": "Nova Zelândia (parte de Nova Gales do Sul)" }, f: { "New Zealand": "x:gb" }, o: { "New Zealand": "Reino Unido" } }, // colônia separada em 3/mai/1841
-    { y: 100, y1: 1838, r: { "Natal": null } }, // República de Natália em 12/out/1839
-    { y: 100, y1: 1837, r: { "Transvaal": null } }, // ndebeles de Mzilikazi expulsos pelos voortrekkers em nov/1837
+    { y: 1, y1: 1838, r: { "Natal": null } }, // República de Natália em 12/out/1839
+    { y: 1, y1: 1837, r: { "Transvaal": null } }, // ndebeles de Mzilikazi expulsos pelos voortrekkers em nov/1837
     { y: 1820, y1: 1878, r: { "Zululand": "Reino Zulu" }, f: { "Zululand": "blank" }, o: { "Zululand": null } },
     { y: 1879, y1: 1886, r: { "Zululand": "Zululândia (chefaturas após a Guerra Anglo-Zulu)" }, f: { "Zululand": "blank" }, o: { "Zululand": null } }, // rei deposto em 28/ago/1879
     { y: 1887, y1: 1896, r: { "Zululand": "Zululândia (britânica)" }, f: { "Zululand": "x:gb" }, o: { "Zululand": "Reino Unido" } }, // anexada em 1887
@@ -950,14 +950,14 @@ export const EVENTS = {
     { y: 1822, y1: 1838, r: { "Liberia": "Libéria (colônia da Sociedade Americana de Colonização)" }, f: { "Liberia": "blank" }, o: { "Liberia": null } }, // Commonwealth em 1839
     { y: 1839, y1: 1840, r: { "Afghanistan": "Afeganistão (Primeira Guerra Anglo-Afegã)" }, o: { "Afghanistan": null } }, // Cabul ocupada em ago/1839
     { y: 1651, y1: 1840, /*fixo*/ m: ["Império Qing", "blank", ["Manchu Empire", "Hong Kong"]] },
-    { y: 100, y1: 1840, m: ["Brunei", "h:bn_y", ["Brunei", "Sarawak"]] }, // Sarawak a James Brooke em 24/set/1841
+    { y: 1, y1: 1840, m: ["Brunei", "h:bn_y", ["Brunei", "Sarawak"]] }, // Sarawak a James Brooke em 24/set/1841
     { y: 1834, y1: 1838, r: { "Cambodia": "Camboja (província vietnamita de Trấn Tây)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": "Vietnã (dinastia Nguyễn)" } }, // nome Đại Nam desde 1839
     { y: 1839, y1: 1840, r: { "Cambodia": "Camboja (província vietnamita de Trấn Tây)" }, f: { "Cambodia": "blank" }, o: { "Cambodia": "Đại Nam" } }, // 1835; retirada vietnamita em 1841
     { y: 1832, y1: 1839, m: ["Egito (eialete otomano)", "h:eg_khed", ["Egypt", "Egyptian Syria", "Lebanon", "Hejaz", "Crete"]] }, // Acre tomada em mai/1832
     { y: 1830, y1: 1831, m: ["Egito (eialete otomano)", "h:eg_khed", ["Egypt", "Hejaz", "Crete"]] },
     { y: 1813, y1: 1829, m: ["Egito (eialete otomano)", "h:eg_khed", ["Egypt", "Hejaz"]] }, // Medina retomada no fim de 1812; Meca em jan/1813 // guerra com o sultão desde 10/out/1831 // Muhammad Ali aceita a retirada em 27/nov/1840
-    { y: 100, y1: 1838, m: ["Sultanatos do Sul da Arábia", "blank", ["South Arabia", "Aden"]] }, // Áden tomada pelos britânicos em jan/1839
-    { y: 100, y1: 1885, r: { "South Arabia": "Sultanatos do Sul da Arábia" }, f: { "South Arabia": "blank" }, o: { "South Arabia": null } },
+    { y: 1, y1: 1838, m: ["Sultanatos do Sul da Arábia", "blank", ["South Arabia", "Aden"]] }, // Áden tomada pelos britânicos em jan/1839
+    { y: 1, y1: 1885, r: { "South Arabia": "Sultanatos do Sul da Arábia" }, f: { "South Arabia": "blank" }, o: { "South Arabia": null } },
     { y: 1839, y1: 1885, r: { "Aden": "Áden (britânica)" }, f: { "Aden": "x:gb" }, o: { "Aden": "Reino Unido" } }, // primeiro tratado formal de proteção em 1886
     { y: 1886, m: ["Áden e protetorados (britânicos)", "x:gb", ["Aden", "South Arabia"]] },
     // revisão 1846–1850 (situação em 31/dez)
@@ -971,28 +971,28 @@ export const EVENTS = {
     { y: 1846, y1: 1847, m: ["México", "x:mx", ["Mexico", "Mexican Cession"]] },
     { y: 1847, y1: 1847, r: { "Mexico": "México (capital ocupada pelos EUA)" } }, // Cidade do México tomada em set/1847
     { y: 1846, y1: 1847, r: { "Yucatan": "República de Yucatán" }, f: { "Yucatan": "blank" }, o: { "Yucatan": null } }, // independente desde 1/jan/1846
-    { y: 100, y1: 1859, r: { "Mosquito Coast": "Costa dos Mosquitos (protetorado britânico)" }, f: { "Mosquito Coast": "blank" }, o: { "Mosquito Coast": "Reino Unido" } }, // protetorado de 1844 a 1860
+    { y: 1, y1: 1859, r: { "Mosquito Coast": "Costa dos Mosquitos (protetorado britânico)" }, f: { "Mosquito Coast": "blank" }, o: { "Mosquito Coast": "Reino Unido" } }, // protetorado de 1844 a 1860
     { y: 1761, y1: 1848, r: { "Punjab": "Império Sikh" }, f: { "Punjab": "blank" }, o: { "Punjab": null } }, // sob regência britânica desde 1846 (Tratado de Lahore)
     { y: 1848, y1: 1848, r: { "Hungary": "Reino da Hungria (revolução de 1848)", "Sicily": "Reino da Sicília (revolução de 1848)", "Venice": "República de San Marco" }, f: { "Hungary": "blank", "Sicily": "blank", "Venice": "blank" }, o: { "Hungary": null, "Sicily": null, "Venice": null } }, // Pest tomada em 5/jan/1849
     { y: 1848, y1: 1848, r: { "Papal States": "Estados Papais (papa refugiado em Gaeta)" } },
-    { y: 100, y1: 1846, r: { "Lucca": "Ducado de Lucca" }, f: { "Lucca": "blank" }, o: { "Lucca": null } },
+    { y: 1, y1: 1846, r: { "Lucca": "Ducado de Lucca" }, f: { "Lucca": "blank" }, o: { "Lucca": null } },
     { y: 1848, y1: 1850, r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa e otomana)" }, f: { "Romania": "x:ru", "Wallachia": "blank" } }, // abr/1848 e set/1848 até 1851
     { y: 1848, y1: 1848, r: { "Duchy of Schleswig": "Schleswig (Primeira Guerra do Schleswig)", "Duchy of Holstein": "Holstein (governo provisório de Schleswig-Holstein)" }, f: { "Duchy of Schleswig": "blank", "Duchy of Holstein": "blank" }, o: { "Duchy of Schleswig": null, "Duchy of Holstein": null } },
     { y: 1849, y1: 1849, r: { "Duchy of Schleswig": "Schleswig (comissão mista do armistício)", "Duchy of Holstein": "Holstein (lugar-tenência alemã)" }, f: { "Duchy of Schleswig": "blank", "Duchy of Holstein": "blank" }, o: { "Duchy of Schleswig": null, "Duchy of Holstein": null } }, // armistício de 10/jul/1849
     { y: 1850, y1: 1850, r: { "Duchy of Holstein": "Holstein (governo de Schleswig-Holstein)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }, // exército dissolvido em 1/abr/1851
     { y: 1839, y1: 1846, r: { "Liberia": "Commonwealth da Libéria (Sociedade Americana de Colonização)" }, f: { "Liberia": "blank" } }, // independência em 26/jul/1847, bandeira em 24/ago/1847
-    { y: 100, y1: 1850, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "Victoria (UK)"]] }, // Vitória separada em 1/jul/1851
+    { y: 1, y1: 1850, m: ["Nova Gales do Sul (britânica)", "x:gb", ["New South Wales (UK)", "Victoria (UK)"]] }, // Vitória separada em 1/jul/1851
     { y: 1836, y1: 1847, r: { "Orange Free State": "Transorângia (bôeres e griquas)" }, f: { "Orange Free State": "blank" }, o: { "Orange Free State": null } }, // Grande Jornada desde 1835–1836
-    { y: 100, y1: 1835, r: { "Orange Free State": "Transorângia (griquas)" }, f: { "Orange Free State": "blank" }, o: { "Orange Free State": null } }, // Soberania do Rio Orange em 3/fev/1848
+    { y: 1, y1: 1835, r: { "Orange Free State": "Transorângia (griquas)" }, f: { "Orange Free State": "blank" }, o: { "Orange Free State": null } }, // Soberania do Rio Orange em 3/fev/1848
     { y: 1831, y1: 1850, m: ["Confederação Argentina", "blank", ["Argentina", "State of Buenos Aires", "Liga Federal"]] }, // Rosas
     { y: 1839, y1: 1850, r: { "Uruguay": "Uruguai (Guerra Grande)" } },
     { y: 1820, y1: 1848, r: { "Haiti": "Haiti" } }, // Faustin I imperador em ago/1849
-    { y: 100, y1: 1848, r: { "British Columbia": "Nova Caledônia e Colúmbia (Cia. da Baía de Hudson)" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // colônia da Ilha de Vancouver em 1849
+    { y: 1, y1: 1848, r: { "British Columbia": "Nova Caledônia e Colúmbia (Cia. da Baía de Hudson)" }, f: { "British Columbia": "x:gb" }, o: { "British Columbia": "Reino Unido" } }, // colônia da Ilha de Vancouver em 1849
     // revisão 1851–1855 (situação em 31/dez)
     { y: 1812, y1: 1855, m: ["Império Russo", "x:ru", ["Russian Empire", "Southern Bessarabia"]] }, // sul da Bessarábia devolvido à Moldávia pelo Tratado de Paris (1856)
     { y: 1853, y1: 1853, r: { "Romania": "Principado da Moldávia (ocupação russa)", "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Romania": "x:ru", "Wallachia": "x:ru" } }, // jul/1853 a jul/1854
     { y: 1854, y1: 1855, r: { "Romania": "Principado da Moldávia (ocupação austríaca)", "Wallachia": "Principado da Valáquia (ocupação austríaca)" }, f: { "Romania": "h:at_hab", "Wallachia": "h:at_hab" } }, // administração austríaca neutra (1854–1856)
-    { y: 100, y1: 1851, r: { "Montenegro": "Príncipe-Bispado de Montenegro" } }, // principado secular em 13/mar/1852
+    { y: 1, y1: 1851, r: { "Montenegro": "Príncipe-Bispado de Montenegro" } }, // principado secular em 13/mar/1852
     { y: 1848, y1: 1853, r: { "Orange Free State": "Soberania do Rio Orange (britânica)" }, f: { "Orange Free State": "x:gb" }, o: { "Orange Free State": "Reino Unido" } }, // Estado Livre em 23/fev/1854
     { y: 1838, y1: 1851, r: { "Transvaal": "Transvaal (bôeres, independência não reconhecida)" }, f: { "Transvaal": "blank" }, o: { "Transvaal": null } }, // Convenção do Rio Sand, 17/jan/1852
     { y: 1851, y1: 1851, m: ["Confederação Argentina (guerra civil)", "blank", ["Argentina", "State of Buenos Aires", "Liga Federal"]] },
@@ -1002,25 +1002,25 @@ export const EVENTS = {
     { y: 1722, y1: 1855, r: { "Oudh": "Reino de Awadh" }, f: { "Oudh": "blank" }, o: { "Oudh": null } },
     // bandeiras e situações fixas do mapa de 1900 corrigidas para 1816–1899 (fontes: Wikipedia)
     ...perYear(1814, 1829, { f: { "France": "h:fr_bourbon", "Martinique": "h:fr_bourbon", "Guadeloupe": "h:fr_bourbon", "French India": "h:fr_bourbon", "Senegal FR": "h:fr_bourbon", "Reunion": "h:fr_bourbon", "Saint Martin": "h:fr_bourbon", "Saint Pierre and Miquelon": "h:fr_bourbon", "French Guiana": "h:fr_bourbon" } }), // bandeira branca da Restauração até jul/1830
-    ...perYear(100, 1840, { f: { "Switzerland": "blank" } }), // bandeira federal das tropas a partir de 1841
-    ...perYear(100, 1844, { f: { "Luxembourg": "blank" } }), // tricolor fixada em 12/jun/1845
-    ...perYear(100, 1830, { f: { "Tunisia": "blank" } }), // aprovada em 1831
-    ...perYear(100, 1853, { f: { "Imperial Japan": "blank" } }), // navios japoneses com o Hinomaru a partir de 1854
-    ...perYear(100, 1854, { f: { "Rattanakosin Kingdom": "blank" } }), // bandeira do elefante oficial em 1855
-    ...perYear(100, 1843, { f: { "Sweden–Norway": "blank" } }),
+    ...perYear(1, 1840, { f: { "Switzerland": "blank" } }), // bandeira federal das tropas a partir de 1841
+    ...perYear(1, 1844, { f: { "Luxembourg": "blank" } }), // tricolor fixada em 12/jun/1845
+    ...perYear(1, 1830, { f: { "Tunisia": "blank" } }), // aprovada em 1831
+    ...perYear(1, 1853, { f: { "Imperial Japan": "blank" } }), // navios japoneses com o Hinomaru a partir de 1854
+    ...perYear(1, 1854, { f: { "Rattanakosin Kingdom": "blank" } }), // bandeira do elefante oficial em 1855
+    ...perYear(1, 1843, { f: { "Sweden–Norway": "blank" } }),
     ...perYear(1814, 1843, { f: { "Norway": "blank" } }), // marca da união em 20/jun/1844
-    ...perYear(100, 1847, { f: { "Italy": "blank" } }), // tricolor com o escudo de Saboia em mar/1848
+    ...perYear(1, 1847, { f: { "Italy": "blank" } }), // tricolor com o escudo de Saboia em mar/1848
     ...perYear(1698, 1855, { m: ["Mascate e Omã", "h:om_red", ["Oman", "Sultanate of Zanzibar", "Zanzibar"]] }), /*fixo*/ // Forte Jesus (Mombaça) tomado pelos omanis em 13/dez/1698; Zanzibar e Omã separados em 19/out/1856
-    ...perYear(100, 1840, { r: { "Comoros": "Sultanatos das Comores" }, f: { "Comoros": "blank" }, o: { "Comoros": null } }),
+    ...perYear(1, 1840, { r: { "Comoros": "Sultanatos das Comores" }, f: { "Comoros": "blank" }, o: { "Comoros": null } }),
     ...perYear(1841, 1885, { r: { "Comoros": "Sultanatos das Comores (Mayotte francesa desde 1841)" }, f: { "Comoros": "blank" }, o: { "Comoros": null } }), // protetorado em 1886–1887
-    ...perYear(100, 1843, { r: { "Saint Barthelemy": "São Bartolomeu (Suécia)" }, f: { "Saint Barthelemy": "blank" }, o: { "Saint Barthelemy": "Suécia" } }), // sueca de 1784 a 16/mar/1878
+    ...perYear(1, 1843, { r: { "Saint Barthelemy": "São Bartolomeu (Suécia)" }, f: { "Saint Barthelemy": "blank" }, o: { "Saint Barthelemy": "Suécia" } }), // sueca de 1784 a 16/mar/1878
     ...perYear(1844, 1877, { r: { "Saint Barthelemy": "São Bartolomeu (Suécia)" }, f: { "Saint Barthelemy": "h:se_union" }, o: { "Saint Barthelemy": "Suécia" } }),
-    ...perYear(100, 1841, { r: { "French Polynesia": "Reino do Taiti" }, f: { "French Polynesia": "blank" }, o: { "French Polynesia": null } }), // protetorado francês em 1842
-    ...perYear(100, 1819, { r: { "Trucial Oman": "Xeicados da costa do Golfo Pérsico" }, f: { "Trucial Oman": "blank" }, o: { "Trucial Oman": null } }), // Tratado Marítimo Geral, 8/jan/1820
+    ...perYear(1, 1841, { r: { "French Polynesia": "Reino do Taiti" }, f: { "French Polynesia": "blank" }, o: { "French Polynesia": null } }), // protetorado francês em 1842
+    ...perYear(1, 1819, { r: { "Trucial Oman": "Xeicados da costa do Golfo Pérsico" }, f: { "Trucial Oman": "blank" }, o: { "Trucial Oman": null } }), // Tratado Marítimo Geral, 8/jan/1820
     ...perYear(1820, 1891, { r: { "Trucial Oman": "Estados da Trégua (tratados com o Reino Unido)" }, f: { "Trucial Oman": "blank" }, o: { "Trucial Oman": null } }), // Acordo Exclusivo em mar/1892
-    ...perYear(100, 1879, { r: { "Bahrain": "Bahrein" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), // acordos de 1880 e 1892 selam o protetorado
-    ...perYear(100, 1886, { r: { "Maldives": "Sultanato das Maldivas" }, f: { "Maldives": "blank" }, o: { "Maldives": null } }), // protetorado em 1887
-    ...perYear(100, 1843, { r: { "Mosquito Coast": "Reino Mosquito" }, f: { "Mosquito Coast": "blank" }, o: { "Mosquito Coast": null } }), // protetorado britânico de 1844 a 1860
+    ...perYear(1, 1879, { r: { "Bahrain": "Bahrein" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), // acordos de 1880 e 1892 selam o protetorado
+    ...perYear(1, 1886, { r: { "Maldives": "Sultanato das Maldivas" }, f: { "Maldives": "blank" }, o: { "Maldives": null } }), // protetorado em 1887
+    ...perYear(1, 1843, { r: { "Mosquito Coast": "Reino Mosquito" }, f: { "Mosquito Coast": "blank" }, o: { "Mosquito Coast": null } }), // protetorado britânico de 1844 a 1860
     ...perYear(1809, 1816, { r: { "French Guiana": "Guiana Francesa (ocupação luso-brasileira)" }, f: { "French Guiana": "blank" }, o: { "French Guiana": null } }), // jan/1809 a 8/nov/1817
     ...perYear(1813, 1813, { r: { "Reunion": "Reunião (ocupação britânica)", "Guadeloupe": "Guadalupe (ocupação britânica)" }, f: { "Reunion": "x:gb", "Guadeloupe": "x:gb" }, o: { "Reunion": null, "Guadeloupe": null } }), // devolvidas pelo Tratado de Paris de 1814
     ...perYear(1809, 1814, { r: { "Martinique": "Martinica (ocupação britânica)", "Netherlands Antilles": "Curaçao (ocupação britânica)", "United States Virgin Islands": "Índias Ocidentais Dinamarquesas (ocupação britânica)" }, f: { "Martinique": "x:gb", "Netherlands Antilles": "x:gb", "United States Virgin Islands": "x:gb" }, o: { "Martinique": null, "Netherlands Antilles": null, "United States Virgin Islands": null } }), // Martinica até 1815; Curaçao até 1815; Índias dinamarquesas até 20/nov/1815
@@ -1029,7 +1029,7 @@ export const EVENTS = {
     ...perYear(1813, 1813, { m: ["Reino da Itália (napoleônico)", "blank", ["Lombardy", "Venetia", "Venice", "Duchy of Modena", "Romagna", "Marche and Umbria", "Trentino", "Novara"]], o: { "Lombardy": null } }), // Eugênio; armistício em fev/1814
     ...perYear(1380, 1813, { m: ["Dinamarca-Noruega", "x:dk", ["Denmark", "Norway"]] }), // Tratado de Kiel, 14/jan/1814
     ...perYear(1812, 1814, { r: { "United States of America": "Estados Unidos (Guerra de 1812)" } }), // 18/jun/1812 a 17/fev/1815
-    ...perYear(100, 1813, { r: { "Sweden–Norway": "Suécia" } }), // união com a Noruega em 4/nov/1814
+    ...perYear(1, 1813, { r: { "Sweden–Norway": "Suécia" } }), // união com a Noruega em 4/nov/1814
     ...perYear(1812, 1812, { m: ["Império Francês", "x:fr", ["France", "Belgium", "Luxembourg", "Rhine Left", "Palatinate", "Piedmont", "Liguria", "Savoy and Nice", "Duchy of Parma", "Tuscany", "Lucca", "Papal States", "Umbria", "Catalonia", "Netherlands", "Grand Duchy of Oldenburg", "Free City of Bremen", "Free City of Hamburg", "Free City of Lübeck", "Illyria", "Dalmatia", "Gorizia", "Dubrovnik", "Bay of Kotor", "Valais", "Geneva"]], o: { "France": null } }), // Holanda (9/jul/1810), departamentos hanseáticos (13/dez/1810), Valais (dez/1810), Províncias Ilírias (1809); NRW aprox. (Roer e Lippe franceses, Berg satélite)
     ...perYear(1812, 1812, { m: ["Reino da Itália (napoleônico)", "blank", ["Lombardy", "Venetia", "Venice", "Duchy of Modena", "Romagna", "Marche and Umbria", "Trentino", "Novara"]], o: { "Lombardy": null } }),
     ...perYear(1811, 1811, { m: ["Império Francês", "x:fr", ["France", "Belgium", "Luxembourg", "Rhine Left", "Palatinate", "Piedmont", "Liguria", "Savoy and Nice", "Duchy of Parma", "Tuscany", "Lucca", "Papal States", "Umbria", "Netherlands", "Grand Duchy of Oldenburg", "Free City of Bremen", "Free City of Hamburg", "Free City of Lübeck", "Illyria", "Dalmatia", "Gorizia", "Dubrovnik", "Bay of Kotor", "Valais", "Geneva"]], o: { "France": null } }), // Catalunha anexada em 1812
@@ -1051,12 +1051,12 @@ export const EVENTS = {
     ...perYear(1734, 1758, { m: ["Reinos de Nápoles e Sicília (Carlos de Bourbon)", "blank", ["Two Sicilies", "Sicily"]], o: { "Two Sicilies": null } }), // conquistados por Carlos de Espanha em 1734; rei da Espanha em 1759
     ...perYear(1759, 1805, { m: ["Reinos de Nápoles e Sicília (Fernando IV)", "blank", ["Two Sicilies", "Sicily"]], o: { "Two Sicilies": null } }), // José Bonaparte rei em 30/mar/1806
     ...perYear(1804, 1805, { m: ["Império do Haiti (Jacques I)", "blank", ["Haiti", "Kingdom of Haiti"]], o: { "Haiti": null } }), // Dessalines morto em 17/out/1806
-    ...perYear(100, 1805, { m: ["Principado da Moldávia", "blank", ["Romania", "Bessarabia", "Southern Bessarabia"]], o: { "Romania": null } }), // tropas russas só com a guerra de 1806
-    ...perYear(100, 1805, { r: { "Ionian Islands": "República Septinsular (protetorado russo)", "Dominican Republic": "Santo Domingo (França)", "Senegal FR": "Senegal (França)", "Portugal": "Reino de Portugal",
+    ...perYear(1, 1805, { m: ["Principado da Moldávia", "blank", ["Romania", "Bessarabia", "Southern Bessarabia"]], o: { "Romania": null } }), // tropas russas só com a guerra de 1806
+    ...perYear(1, 1805, { r: { "Ionian Islands": "República Septinsular (protetorado russo)", "Dominican Republic": "Santo Domingo (França)", "Senegal FR": "Senegal (França)", "Portugal": "Reino de Portugal",
       "Tuscany": "Reino da Etrúria", "Duchy of Brunswick": "Principado de Brunsvique-Wolfenbüttel", "Netherlands Antilles": "Curaçao (República Batava)", "United States Virgin Islands": "Índias Ocidentais Dinamarquesas" },
       f: { "Ionian Islands": "blank", "Dominican Republic": "x:fr", "Senegal FR": "x:fr", "Portugal": "blank", "Tuscany": "blank", "Duchy of Brunswick": "blank", "Netherlands Antilles": "blank", "United States Virgin Islands": "x:dk" },
       o: { "Ionian Islands": null, "Dominican Republic": "França", "Senegal FR": "França", "Portugal": null, "Tuscany": null, "Duchy of Brunswick": null, "United States Virgin Islands": "Dinamarca" } }),
-    ...perYear(100, 1805, { r: { "Romania": "Principado da Moldávia", "Wallachia": "Principado da Valáquia", "Netherlands": "República Batava", "Kingdom of Bavaria": "Eleitorado da Baviera", "Kingdom of Württemberg": "Eleitorado de Württemberg",
+    ...perYear(1, 1805, { r: { "Romania": "Principado da Moldávia", "Wallachia": "Principado da Valáquia", "Netherlands": "República Batava", "Kingdom of Bavaria": "Eleitorado da Baviera", "Kingdom of Württemberg": "Eleitorado de Württemberg",
       "Grand Duchy of Baden": "Eleitorado de Baden", "Kingdom of Saxony": "Eleitorado da Saxônia", "Grand Duchy of Hesse": "Landgraviato de Hesse-Darmstadt", "Duchy of Nassau": "Principados de Nassau", "Electorate of Hesse": "Eleitorado de Hesse",
       "Kingdom of Hanover": "Eleitorado de Hanôver", "Dubrovnik": "República de Ragusa", "Cape Colony": "Colônia do Cabo (República Batava)" },
       f: { "Romania": "blank", "Wallachia": "blank", "Netherlands": "blank", "Electorate of Hesse": "blank", "Kingdom of Hanover": "blank", "Dubrovnik": "blank", "Cape Colony": "blank" },
@@ -1066,23 +1066,23 @@ export const EVENTS = {
     ...perYear(756, 1197, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria"]], o: { "Papal States": null } }),
     ...perYear(1198, 1807, { m: ["Estados Papais", "blank", ["Papal States", "Umbria", "Marche and Umbria"]], o: { "Papal States": null } }), /*fixo*/ // Espoleto submetido a Inocêncio III em 1198 // bandeira amarela e vermelha sem descrição exata
     ...perYear(1714, 1807, { m: ["Espanha", "x:es", ["Spain", "Catalonia"]] }), /*fixo*/ // aliada da França até 1808; Barcelona caiu em 11/set/1714
-    ...perYear(100, 1807, { r: { "Sierra Leone GB": "Serra Leoa (assentamento de Freetown)" }, f: { "Sierra Leone GB": "blank" }, o: { "Sierra Leone GB": null } }), // colônia da Coroa em 1/jan/1808
+    ...perYear(1, 1807, { r: { "Sierra Leone GB": "Serra Leoa (assentamento de Freetown)" }, f: { "Sierra Leone GB": "blank" }, o: { "Sierra Leone GB": null } }), // colônia da Coroa em 1/jan/1808
     // nomes anacrônicos corrigidos (fontes: Wikipedia)
-    ...perYear(100, 1844, { r: { "Tonga": "Tonga (guerra civil)" } }), // guerra civil desde 1799; reino unificado em 1845
-    ...perYear(100, 1821, { r: { "Basutoland": null } }), // Moshoeshoe rei em 1822
-    ...perYear(100, 1817, { r: { "Peshawar": "Peshawar" } }), // sardares barakzais só depois de 1818 (pendente)
+    ...perYear(1, 1844, { r: { "Tonga": "Tonga (guerra civil)" } }), // guerra civil desde 1799; reino unificado em 1845
+    ...perYear(1, 1821, { r: { "Basutoland": null } }), // Moshoeshoe rei em 1822
+    ...perYear(1, 1817, { r: { "Peshawar": "Peshawar" } }), // sardares barakzais só depois de 1818 (pendente)
     ...perYear(1805, 1820, { r: { "British Columbia": "Nova Caledônia (postos de peles britânicos)" } }), // postos de Simon Fraser desde 1805; fusão com a Cia. da Baía de Hudson em 1821
     ...perYear(1806, 1807, { r: { "Two Sicilies": "Reino de Nápoles (José Bonaparte)" } }), // 30/mar/1806 a 6/jun/1808; Murat desde 1/ago/1808
-    ...perYear(100, 1809, { r: { "Seychelles": "Seicheles (França)" }, f: { "Seychelles": "x:fr" }, o: { "Seychelles": "França" } }), // britânicas desde dez/1810
+    ...perYear(1, 1809, { r: { "Seychelles": "Seicheles (França)" }, f: { "Seychelles": "x:fr" }, o: { "Seychelles": "França" } }), // britânicas desde dez/1810
     ...perYear(1803, 1813, { r: { "British Guiana": "Demerara-Essequibo e Berbice (ocupação britânica)" }, f: { "British Guiana": "x:gb" }, o: { "British Guiana": null } }), // colônias holandesas tomadas em 1803; cedidas em 1814
     ...perYear(1814, 1830, { r: { "British Guiana": "Demerara-Essequibo e Berbice (britânicas)" } }), // Guiana Britânica em 21/jul/1831
     ...perYear(1803, 1813, { r: { "Saint Pierre and Miquelon": "Saint-Pierre e Miquelon (ocupação britânica)" }, f: { "Saint Pierre and Miquelon": "x:gb" }, o: { "Saint Pierre and Miquelon": null } }), // retomadas em 1803; devolvidas pelo Tratado de Paris de 1814
     ...perYear(1803, 1815, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // ago/1803 a 26/set/1816
-    ...perYear(100, 1814, { r: { "Gambia": null } }), // presença britânica desde 1815–1816
-    ...perYear(100, 1861, { r: { "Belize": "Assentamento de Belize (britânico)" } }), // colônia de Honduras Britânica em 12/mai/1862
-    ...perYear(100, 1814, { r: { "Mecklenburg-Schwerin": "Ducado de Mecklemburgo-Schwerin", "Mecklenburg-Strelitz": "Ducado de Mecklemburgo-Strelitz" } }), // grão-ducados no Congresso de Viena (1815)
-    ...perYear(100, 1838, { r: { "French Indochina": "Vietnã (dinastia Nguyễn)" } }), // nome Việt Nam desde 1804; Đại Nam em 1839
-    ...perYear(100, 1841, { r: { "Siamese Malay States": "Kedah, Kelantan e Terengganu (tributários do Sião)" } }), // Perlis separado de Kedah em 1842
+    ...perYear(1, 1814, { r: { "Gambia": null } }), // presença britânica desde 1815–1816
+    ...perYear(1, 1861, { r: { "Belize": "Assentamento de Belize (britânico)" } }), // colônia de Honduras Britânica em 12/mai/1862
+    ...perYear(1, 1814, { r: { "Mecklenburg-Schwerin": "Ducado de Mecklemburgo-Schwerin", "Mecklenburg-Strelitz": "Ducado de Mecklemburgo-Strelitz" } }), // grão-ducados no Congresso de Viena (1815)
+    ...perYear(1, 1838, { r: { "French Indochina": "Vietnã (dinastia Nguyễn)" } }), // nome Việt Nam desde 1804; Đại Nam em 1839
+    ...perYear(1, 1841, { r: { "Siamese Malay States": "Kedah, Kelantan e Terengganu (tributários do Sião)" } }), // Perlis separado de Kedah em 1842
     ...perYear(1818, 1835, { r: { "Hail": "Ha'il" } }), // Emirado de Jabal Shammar fundado em 1836
     ...perYear(1820, 1823, { r: { "Riyadh": "Négede (ocupação egípcia)" }, f: { "Riyadh": "h:eg_khed" } }), // Turki retoma Riad das forças otomano-egípcias em 1824
     ...perYear(1838, 1840, { r: { "Riyadh": "Négede (ocupação egípcia; Khalid bin Saud)" }, f: { "Riyadh": "h:eg_khed" } }), // Faisal preso em 1838; retirada após a Convenção de Londres (1840)
@@ -1099,7 +1099,7 @@ export const EVENTS = {
     { y: 1713, /*fixo*/ m: [null, null, ["Savoy and Nice", "Nice"]] }, // Condado de Nice ocupado pela França em 1691–1697 e 1707–1713
     { y: 1698, y1: 1702, /*fixo*/ m: [null, null, ["Savoy and Nice", "Nice"]] },
     { y: 1703, y1: 1704, /*fixo*/ m: [null, null, ["Piedmont", "Nice"]] }, // Saboia ocupada pela França desde 1703; Nice sitiada a partir de 15/mar/1705
-    { y: 100, y1: 1690, /*fixo*/ m: [null, null, ["Savoy and Nice", "Nice"]] },
+    { y: 1, y1: 1690, /*fixo*/ m: [null, null, ["Savoy and Nice", "Nice"]] },
     { y: 1555, y1: 1737, /*fixo*/ m: [null, null, ["British Raj", "Kabul"]] }, // Kabul Subah mogol; Nader Xá tomou Cabul em 1738
     { y: 1738, /*fixo*/ m: [null, null, ["Afghanistan", "Kabul"]] },
     { y: 1513, y1: 1645, /*fixo*/ m: [null, null, ["Bukhara", "Balkh"]] },
@@ -1134,7 +1134,7 @@ export const EVENTS = {
     { y: 1723, y1: 1733, /*fixo*/ r: { "Persian Caspian": "Gilan, Mazandaran e Astarabad (ocupação russa)" }, f: { "Persian Caspian": "x:ru" }, o: { "Persian Caspian": null } }, // Rasht tomada em mar/1723
     { y: 1766, /*fixo*/ m: [null, null, ["France", "Lorraine"]] }, // anexada pela França com a morte de Estanislau, 23/fev/1766
     { y: 1733, y1: 1736, r: { "Lorraine": "Ducado da Lorena (ocupação francesa)" }, f: { "Lorraine": "h:fr_bourbon" }, o: { "Lorraine": null } }, // invadido pela França em out/1733
-    { y: 100, y1: 1732, /*fixo*/ r: { "Lorraine": "Ducado da Lorena" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }, // Francisco Estêvão duque desde 1729
+    { y: 1, y1: 1732, /*fixo*/ r: { "Lorraine": "Ducado da Lorena" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }, // Francisco Estêvão duque desde 1729
     { y: 1737, y1: 1765, r: { "Lorraine": "Ducado da Lorena e Bar (Estanislau Leszczyński)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }, // Tratado de Viena; Estanislau duque desde 1737
     { y: 1809, m: [null, null, ["Finland", "Kymmene"]] }, // Velha Finlândia unida ao Grão-Ducado em 1812
     ...perYear(1805, 1808, { m: ["Reino da Baviera", "blank", ["Kingdom of Bavaria", "Tyrol", "Trentino"]] }),
@@ -1148,8 +1148,8 @@ export const EVENTS = {
     ...perYear(1808, 1811, { m: ["Espanha (Guerra Peninsular)", "x:es", ["Spain", "Catalonia"]] }), // Catalunha anexada à França só em 1812
     ...perYear(1806, 1811, { r: { "Wallachia": "Principado da Valáquia (ocupação russa)" }, f: { "Wallachia": "x:ru" }, o: { "Wallachia": null } }),
     ...perYear(1810, 1812, { r: { "Reunion": "Reunião (ocupação britânica)", "Guadeloupe": "Guadalupe (ocupação britânica)", "Malta": "Malta (protetorado britânico)" }, f: { "Reunion": "x:gb", "Guadeloupe": "x:gb", "Malta": "x:gb" }, o: { "Reunion": null, "Guadeloupe": null, "Malta": null } }), // Malta colônia em 1813
-    ...perYear(100, 1812, { r: { "Austria Hungary": "Império Austríaco" } }),
-    ...perYear(100, 1805, { r: { "Kingdom of Bavaria": "Eleitorado da Baviera" } }), // rei em 1/jan/1806
+    ...perYear(1, 1812, { r: { "Austria Hungary": "Império Austríaco" } }),
+    ...perYear(1, 1805, { r: { "Kingdom of Bavaria": "Eleitorado da Baviera" } }), // rei em 1/jan/1806
     ...perYear(1802, 1804, { m: ["Império Francês", "x:fr", ["France", "Belgium", "Luxembourg", "Rhine Left", "Palatinate", "Piedmont", "Savoy and Nice", "Duchy of Parma", "Geneva"]], o: { "France": null } }), // Império proclamado em 18/mai/1804; Piemonte anexado em 1802
     // revisão 1804 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1802, 1804, { m: ["República Italiana", "blank", ["Lombardy", "Duchy of Modena", "Romagna", "Novara"]], o: { "Lombardy": null } }), // 1802–1805; reino proclamado em 17/mar/1805
@@ -1160,13 +1160,13 @@ export const EVENTS = {
     // revisão 1803 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1803, 1803, { m: ["Saint-Domingue (exército de Dessalines)", "blank", ["Haiti", "Kingdom of Haiti"]], o: { "Haiti": null } }), // Vertières (18/nov/1803); franceses evacuam o Cabo em 30/nov/1803; independência em 1/jan/1804
     ...perYear(1791, 1803, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Serbia"]] }), // Primeira Revolta Sérvia em 14/fev/1804
-    ...perYear(100, 1803, { r: { "France": "República Francesa (Consulado)", "Austria Hungary": "Monarquia de Habsburgo", "Dutch Guiana": "Suriname (República Batava)" },
+    ...perYear(1, 1803, { r: { "France": "República Francesa (Consulado)", "Austria Hungary": "Monarquia de Habsburgo", "Dutch Guiana": "Suriname (República Batava)" },
       f: { "Dutch Guiana": "blank" }, o: { "Dutch Guiana": "República Batava" } }), // Império Francês em 18/mai/1804; Império Austríaco em 11/ago/1804; Suriname britânico de 1804 a 1816
     ...perYear(1722, 1817, { r: { "Oudh": "Awadh (nababos)" } }), // Ghazi-ud-Din Haidar rei (badshah) em out/1818–1819
     // revisão 1802 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1767, 1802, { m: ["Luisiana (Espanha)", "x:es", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": "Espanha" } }), // entregue à França em 30/nov/1803 e aos EUA em 20/dez/1803
     ...perYear(1802, 1802, { m: ["Saint-Domingue (guerra de independência)", "blank", ["Haiti", "Kingdom of Haiti"]], o: { "Haiti": null } }), // expedição de Leclerc (morto em 1/nov/1802); Pétion, Christophe e Dessalines desertam em out/1802
-    ...perYear(100, 1802, { r: { "Switzerland": "República Helvética", "Salzburg": "Principado-Arcebispado de Salzburgo", "Kingdom of Hanover": "Eleitorado de Hanôver", "Kingdom of Württemberg": "Ducado de Württemberg",
+    ...perYear(1, 1802, { r: { "Switzerland": "República Helvética", "Salzburg": "Principado-Arcebispado de Salzburgo", "Kingdom of Hanover": "Eleitorado de Hanôver", "Kingdom of Württemberg": "Ducado de Württemberg",
       "Grand Duchy of Baden": "Margraviato de Baden", "Electorate of Hesse": "Landgraviato de Hesse-Kassel", "Cape Colony": "Colônia do Cabo (ocupação britânica)", "British Guiana": "Demerara-Essequibo e Berbice (República Batava)" },
       f: { "Switzerland": "blank", "Kingdom of Hanover": "blank", "Cape Colony": "x:gb", "British Guiana": "blank" }, o: { "Kingdom of Hanover": null, "Cape Colony": null, "British Guiana": "República Batava" } }), // Ato de Mediação em 19/fev/1803; eleitorados de Baden, Württemberg, Hesse e Salzburgo em 1803; Hanôver invadido em 26/mai/1803; Cabo devolvido em 1803; Paz de Amiens (25/mar/1802)
     // revisão 1801 (situação em 31/dez; fontes: Wikipedia)
@@ -1182,7 +1182,7 @@ export const EVENTS = {
     // revisão 1800 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1798, 1800, { m: ["República Francesa (Consulado)", "x:fr", ["France", "Belgium", "Luxembourg", "Rhine Left", "Palatinate", "Savoy and Nice", "Geneva"]], o: { "France": null } }), // Parma cedida em 21/mar/1801
     ...perYear(1800, 1800, { m: ["Saint-Domingue (governo de Toussaint Louverture)", "blank", ["Haiti", "Kingdom of Haiti"]], o: { "Haiti": null } }), // Santo Domingo tomado em jan/1801
-    ...perYear(100, 1800, { r: { "Martinique": "Martinica (ocupação britânica)", "Dutch Guiana": "Suriname (ocupação britânica)", "British Guiana": "Demerara-Essequibo e Berbice (ocupação britânica)", "French India": "Índia Francesa (ocupação britânica)",
+    ...perYear(1, 1800, { r: { "Martinique": "Martinica (ocupação britânica)", "Dutch Guiana": "Suriname (ocupação britânica)", "British Guiana": "Demerara-Essequibo e Berbice (ocupação britânica)", "French India": "Índia Francesa (ocupação britânica)",
       "United Kingdom of Great Britain and Ireland": "Reino da Grã-Bretanha", "Ireland": "Reino da Irlanda", "Dominican Republic": "Santo Domingo (Espanha)", "Egypt": "Egito (ocupação francesa)",
       "Tuscany": "Grão-Ducado da Toscana", "Lucca": "Lucca (ocupação francesa)", "Duchy of Parma": "Ducado de Parma" },
       f: { "Martinique": "x:gb", "Dutch Guiana": "x:gb", "British Guiana": "x:gb", "French India": "x:gb", "United Kingdom of Great Britain and Ireland": "h:gb1707", "Ireland": "blank", "Dominican Republic": "x:es", "Egypt": "x:fr",
@@ -1200,20 +1200,20 @@ export const EVENTS = {
     ...perYear(1747, 1761, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": null } }), // independência de fato após a morte de Nader Xá
     ...perYear(1735, 1746, /*fixo*/ { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // reconquistados por Nader no verão de 1735; vassalos otomanos em 1723–1735
     ...perYear(1801, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Kartli-Kakheti"]] }), // decreto de anexação em 18/dez/1800, confirmado em 12/set/1801
-    ...perYear(100, 1803, { r: { "Imereti": "Reino de Imereti" }, f: { "Imereti": "blank" }, o: { "Imereti": null } }),
+    ...perYear(1, 1803, { r: { "Imereti": "Reino de Imereti" }, f: { "Imereti": "blank" }, o: { "Imereti": null } }),
     ...perYear(1804, 1809, { r: { "Imereti": "Reino de Imereti (vassalo russo)" }, f: { "Imereti": "blank" }, o: { "Imereti": null } }),
     ...perYear(1810, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Imereti"]] }), // vassalo em 25/abr/1804; anexado em 20/fev/1810
-    ...perYear(100, 1802, { r: { "Mingrelia": "Principado da Mingrélia" }, f: { "Mingrelia": "blank" }, o: { "Mingrelia": null } }),
+    ...perYear(1, 1802, { r: { "Mingrelia": "Principado da Mingrélia" }, f: { "Mingrelia": "blank" }, o: { "Mingrelia": null } }),
     ...perYear(1803, 1866, { r: { "Mingrelia": "Principado da Mingrélia (vassalo russo)" }, f: { "Mingrelia": "blank" }, o: { "Mingrelia": null } }),
     ...perYear(1867, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Mingrelia"]] }), // vassalo em 1803; anexado em 4/jan/1867
-    ...perYear(100, 1809, { r: { "Guria": "Principado da Gúria" }, f: { "Guria": "blank" }, o: { "Guria": null } }),
+    ...perYear(1, 1809, { r: { "Guria": "Principado da Gúria" }, f: { "Guria": "blank" }, o: { "Guria": null } }),
     ...perYear(1810, 1828, { r: { "Guria": "Principado da Gúria (vassalo russo)" }, f: { "Guria": "blank" }, o: { "Guria": null } }),
     ...perYear(1829, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Guria"]] }), // suserania russa em 19/jun/1810; anexado em 2/set/1829
-    ...perYear(100, 1809, { r: { "Abkhazia": "Principado da Abecásia" }, f: { "Abkhazia": "blank" }, o: { "Abkhazia": null } }),
+    ...perYear(1, 1809, { r: { "Abkhazia": "Principado da Abecásia" }, f: { "Abkhazia": "blank" }, o: { "Abkhazia": null } }),
     ...perYear(1810, 1863, { r: { "Abkhazia": "Principado da Abecásia (vassalo russo)" }, f: { "Abkhazia": "blank" }, o: { "Abkhazia": null } }),
     ...perYear(1864, 1912, { m: ["Império Russo", "x:ru", ["Russian Empire", "Abkhazia"]] }), // Sukhum tomada em 2/jul/1810; absorvido em 1864
     ...perYear(1578, 1828, { m: ["Império Otomano", "blank", ["Ottoman Empire", "Samtskhe"]] }), /*fixo*/ // alvo da expansão otomana a partir de 1578 (Wikipedia: House of Jaqeli)
-    ...perYear(100, 1577, { r: { "Samtskhe": "Atabegado de Samtskhe (Jaqeli)" }, f: { "Samtskhe": "blank" }, o: { "Samtskhe": null } }), /*fixo*/ // de fato independente desde 1268
+    ...perYear(1, 1577, { r: { "Samtskhe": "Atabegado de Samtskhe (Jaqeli)" }, f: { "Samtskhe": "blank" }, o: { "Samtskhe": null } }), /*fixo*/ // de fato independente desde 1268
     ...perYear(1463, 1546, { m: [null, null, ["Guria", "Adjara"]] }), /*fixo*/ // Batumi com os Gurieli após a fragmentação; parte da Gúria em 1535
     ...perYear(1547, 1563, { m: [null, null, ["Ottoman Empire", "Adjara"]] }), /*fixo*/ // tomada pelos otomanos em 1547
     ...perYear(1564, 1581, { m: [null, null, ["Guria", "Adjara"]] }), /*fixo*/ // Rostom Gurieli retoma em 1564; otomana de novo em 1582
@@ -1239,7 +1239,7 @@ export const EVENTS = {
     ...perYear(1752, 1817, { m: ["Império Durrani", "blank", ["Afghanistan", "Peshawar", "Kashmir"]], o: { "Afghanistan": null } }), // Peshawar capital durrani (1776–1823)
     ...perYear(1818, 1818, { m: ["Império Durrani", "blank", ["Afghanistan", "Kashmir"]], o: { "Afghanistan": null } }), // Caxemira perdida para os sikhs em Shopian (1819)
     ...perYear(1819, 1822, { r: { "Afghanistan": "Império Durrani" } }), // queda de Cabul em mar/1823
-    ...perYear(100, 1801, { r: { "French Indochina": "Vietnã (guerra entre Tây Sơn e Nguyễn)" } }), // Nguyễn Ánh toma Đông Kinh em 18/jun/1802
+    ...perYear(1, 1801, { r: { "French Indochina": "Vietnã (guerra entre Tây Sơn e Nguyễn)" } }), // Nguyễn Ánh toma Đông Kinh em 18/jun/1802
     // revisão 1797 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1797, 1797, { m: ["República Francesa (Diretório)", "x:fr", ["France", "Belgium", "Luxembourg", "Rhine Left", "Palatinate", "Savoy and Nice"]], o: { "France": null } }), // Genebra anexada em 15/abr/1798
     ...perYear(1797, 1797, { m: ["Monarquia de Habsburgo", "h:at_hab", ["Austria Hungary", "Hungary", "Tarnopol", "Illyria", "Gorizia", "Kraków", "Tyrol", "Dalmatia", "Bay of Kotor"]] }), // Campo Formio, 17/out/1797
@@ -1252,10 +1252,10 @@ export const EVENTS = {
       "Dutch Guiana": "Suriname (República Batava)", "Punjab": "Confederação Sikh", "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)" },
       f: { "Malta": "blank", "Ionian Islands": "x:fr", "Lucca": "blank", "Tuscany": "blank", "Dutch Guiana": "blank", "Punjab": "blank", "Geneva": "blank", "Egypt": "blank" },
       o: { "Malta": null, "Ionian Islands": "França", "Lucca": null, "Tuscany": null, "Dutch Guiana": "República Batava", "Punjab": null, "Geneva": null, "Egypt": "Império Otomano" } }), // Malta tomada por Napoleão em jun/1798; Jônicas francesas desde jun/1797; Egito invadido em jul/1798
-    ...perYear(100, 1802, { r: { "Hejaz": "Xerifado de Meca (Império Otomano)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": "Império Otomano" } }),
+    ...perYear(1, 1802, { r: { "Hejaz": "Xerifado de Meca (Império Otomano)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": "Império Otomano" } }),
     ...perYear(1803, 1811, { r: { "Hejaz": "Xerifado de Meca (vassalo saudita)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), // Meca tomada em 1803; Meca e Medina sob controle saudita em 1805
     ...perYear(1812, 1812, { r: { "Hejaz": "Hejaz (disputado: Medina retomada pelo Egito)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), // Meca retomada em jan/1813
-    ...perYear(100, 1825, { f: { "Anglo-Egyptian Sudan": "blank", "Riyadh": "blank" } }),
+    ...perYear(1, 1825, { f: { "Anglo-Egyptian Sudan": "blank", "Riyadh": "blank" } }),
     ...perYear(1802, 1825, { f: { "Egypt": "blank" } }), // bandeira vermelha de Muhammad Ali datada de 1826 na Wikipedia
     // revisão 1796 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1796, 1796, { m: ["República Francesa (Diretório)", "x:fr", ["France", "Belgium", "Luxembourg", "Rhine Left", "Palatinate", "Savoy and Nice"]], o: { "France": null } }), // margem esquerda do Reno ocupada desde o fim de 1794; Córsega retomada em 19/out/1796
@@ -1294,7 +1294,7 @@ export const EVENTS = {
     ...perYear(1796, 1801, { m: [null, null, ["British West Indies", "Saint Lucia"]] }),
     ...perYear(1802, 1802, { r: { "Saint Lucia": "Santa Lúcia (França)" }, f: { "Saint Lucia": "x:fr" }, o: { "Saint Lucia": "França" } }), // devolvida em Amiens (1802); retomada em 1803
     ...perYear(1803, 1912, { m: [null, null, ["British West Indies", "Saint Lucia"]] }),
-    ...perYear(100, 1796, { r: { "Liguria": "República de Gênova", "Lucca": "República de Lucca", "Salzburg": "Principado-Arcebispado de Salzburgo", "Kingdom of Hanover": "Eleitorado de Hanôver", "British Columbia": null }, f: { "Liguria": "h:genoa", "Lucca": "blank", "Salzburg": "blank", "Kingdom of Hanover": "blank" }, o: { "Liguria": null, "Lucca": null, "Salzburg": null, "Kingdom of Hanover": null } }), // República Lígure em 14/jun/1797
+    ...perYear(1, 1796, { r: { "Liguria": "República de Gênova", "Lucca": "República de Lucca", "Salzburg": "Principado-Arcebispado de Salzburgo", "Kingdom of Hanover": "Eleitorado de Hanôver", "British Columbia": null }, f: { "Liguria": "h:genoa", "Lucca": "blank", "Salzburg": "blank", "Kingdom of Hanover": "blank" }, o: { "Liguria": null, "Lucca": null, "Salzburg": null, "Kingdom of Hanover": null } }), // República Lígure em 14/jun/1797
     // revisão 1794 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1794, 1794, { m: ["República Francesa (Convenção Nacional)", "x:fr", ["France", "Rhine Left", "Palatinate", "Savoy and Nice"]], o: { "France": null } }), // Diretório em 3/nov/1795; margem esquerda do Reno ocupada no fim do outono de 1794
     ...perYear(1794, 1794, { m: ["Países Baixos Austríacos (ocupação francesa)", "x:fr", ["Belgium"]], o: { "Belgium": null } }), // tomados após Fleurus (1794); anexados em 1/out/1795
@@ -1416,7 +1416,7 @@ export const EVENTS = {
         "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
         "Punjab": null, "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
     ...perYear(1790, 1790, { r: { "Serbia": "Sérvia (ocupação austríaca)", "Canada": "Província de Quebec (britânica)" }, f: { "Serbia": "h:at_hab", "Canada": "x:gb" }, o: { "Serbia": null, "Canada": "Reino Unido" } }), // Sérvia ocupada pelos Habsburgo (1788–1791), devolvida em Sistova (4/ago/1791); Alto e Baixo Canadá em 26/dez/1791
-    ...perYear(100, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
+    ...perYear(1, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     // revisão 1789 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
     ...perYear(1789, 1789, { m: ["Reino da França", "x:fr", ["France", "Corsica"]], o: { "France": null } }), // bandeira real não única antes da tricolor de 24/out/1790
@@ -1716,7 +1716,7 @@ export const EVENTS = {
       "British Guiana": "Demerara-Essequibo e Berbice (ocupação britânica)", "Crimea": "Canato da Crimeia", "Florida": "Flórida Oriental (britânica)" },
       f: { "Grenada": "x:fr", "Saint Vincent": "x:fr", "Tobago": "x:fr", "French India": "x:gb", "British Guiana": "x:gb", "Crimea": "blank", "Florida": "x:gb" },
       o: { "Grenada": null, "Saint Vincent": null, "Tobago": null, "French India": null, "British Guiana": null, "Crimea": null, "Florida": "Reino Unido" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
-    ...perYear(100, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
+    ...perYear(1, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
     // revisão 1780 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
     ...perYear(1780, 1780, { m: ["Reino da França", "x:fr", ["France", "Corsica"]], o: { "France": null } }), 
@@ -2455,7 +2455,7 @@ export const EVENTS = {
     { y: 1775, m: [null, null, ["Rattanakosin Kingdom", "Lan Na"]] }, // Chiang Mai tomada pelos siameses em 15/jan/1775
     { y: 1763, y1: 1774, /*fixo*/ r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // quarto período de domínio birmanês, 1763–1774
     { y: 1767, y1: 1769, /*fixo*/ r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } },
-    { y: 100, y1: 1766, r: { "Rattanakosin Kingdom": "Reino de Ayutthaya (Sião)" } }, // Ayutthaya cai em abr/1767
+    { y: 1, y1: 1766, r: { "Rattanakosin Kingdom": "Reino de Ayutthaya (Sião)" } }, // Ayutthaya cai em abr/1767
     { y: 1727, y1: 1762, /*fixo*/ r: { "Lan Na": "Lan Na (Chiang Mai)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }, // fora do domínio birmanês entre 1727 e 1763 // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
     { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
     { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
@@ -2903,7 +2903,7 @@ export const EVENTS = {
       f: { "Martinique": "x:gb", "Guadeloupe": "x:gb", "Saint Lucia": "x:gb", "Grenada": "x:gb", "Saint Vincent": "x:gb", "Dominica": "x:gb", "Tobago": "blank", "Minorca": "x:fr" },
       o: { "Martinique": null, "Guadeloupe": null, "Saint Lucia": null, "Grenada": null, "Saint Vincent": null, "Dominica": null, "Tobago": null, "Minorca": null } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761), Martinica (fev/1762), Santa Lúcia, Granada e São Vicente (26/fev–3/mar/1762); Tobago neutra 1679–1763; Minorca francesa desde 1756
     ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
-    ...perYear(100, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
     ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
     // revisão 1761 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
@@ -2980,7 +2980,7 @@ export const EVENTS = {
     ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
     ...perYear(1761, 1761, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
     ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
-    ...perYear(100, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
     ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
     ...perYear(1761, 1761, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe (ocupação britânica)", "Saint Lucia": "Santa Lúcia (França)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (ocupação britânica)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (ocupação francesa)" },
       f: { "Martinique": "x:fr", "Guadeloupe": "x:gb", "Saint Lucia": "x:fr", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:gb", "Tobago": "blank", "Minorca": "x:fr" },
@@ -3060,7 +3060,7 @@ export const EVENTS = {
     ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
     ...perYear(1760, 1760, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
     ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
-    ...perYear(100, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
     ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
     ...perYear(1760, 1760, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe (ocupação britânica)", "Saint Lucia": "Santa Lúcia (França)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (ocupação francesa)" },
       f: { "Martinique": "x:fr", "Guadeloupe": "x:gb", "Saint Lucia": "x:fr", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:fr" },
@@ -3141,7 +3141,7 @@ export const EVENTS = {
     ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
     ...perYear(1759, 1759, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
     ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
-    ...perYear(100, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
     ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
     ...perYear(1759, 1759, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe (ocupação britânica)", "Saint Lucia": "Santa Lúcia (França)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (ocupação francesa)" },
       f: { "Martinique": "x:fr", "Guadeloupe": "x:gb", "Saint Lucia": "x:fr", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:fr" },
@@ -3222,7 +3222,7 @@ export const EVENTS = {
     ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
     ...perYear(1758, 1758, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
     ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
-    ...perYear(100, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
+    ...perYear(1, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
     ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
     ...perYear(1758, 1758, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (França)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (ocupação francesa)" },
       f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "x:fr", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:fr" },
@@ -98502,19 +98502,19 @@ export const EVENTS = {
     ...perYear(841, 841, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
     // revisão 840 (situação em 31/dez; fontes: Wikipedia)
     ...perYear(1790, 1791, { r: { "Yedisan": "Yedisan (ocupação russa)" }, f: { "Yedisan": "x:ru" }, o: { "Yedisan": null } }), // Ochakov tomada em 6/dez/1788; trégua em 31/jul/1791
-    ...perYear(100, 840, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
-    ...perYear(100, 840, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
-    ...perYear(100, 840, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
-    ...perYear(100, 840, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(100, 840, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
-    ...perYear(100, 840, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
-    ...perYear(100, 840, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
-    ...perYear(100, 840, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
+    ...perYear(1, 840, { m: ["Reino da França", "x:fr", ["France"]], o: { "France": null } }), 
+    ...perYear(1, 840, { m: ["Renânia e Palatinado (estados do Sacro Império)", "blank", ["Rhine Left", "Palatinate"]], o: { "Rhine Left": null } }),
+    ...perYear(1, 840, { m: ["Reino da Prússia", "blank", ["Germany"]], o: { "Germany": null } }),
+    ...perYear(1, 840, { m: ["Reino da Polônia", "blank", ["Congress Poland", "Posen"]], o: { "Congress Poland": null } }), ...perYear(1, 840, { m: ["Grão-Ducado da Lituânia", "blank", ["Lithuania GD", "East Belarus"]], o: { "Lithuania GD": null } }), // União de Lublin, 1/jul/1569 
+    ...perYear(1, 840, { m: [null, null, ["British Raj", "Punjab"]] }), // Caxemira durrani em 1752; Punjab cedido aos durranis em 1749
+    ...perYear(1, 840, { m: [null, null, ["British Raj", "Peshawar"]] }), // Cabul e Peshawar tomadas por Nader Xá em 1738
+    ...perYear(1, 840, { m: ["República de Veneza", "blank", ["Venice"]], o: { "Venice": null } }), // Moreia veneziana de 1699 (Karlowitz) a 1715
     ...perYear(756, 840, { m: ["Estados Papais", "blank", ["Papal States", "Marche and Umbria", "Romagna"]], o: { "Papal States": null } }),
-    ...perYear(100, 840, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
-    ...perYear(100, 840, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
-    ...perYear(100, 840, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
-    ...perYear(100, 840, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
-    ...perYear(100, 840, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
+    ...perYear(1, 840, { m: ["Ducado de Saboia", "h:it_sav", ["Piedmont"]], o: { "Piedmont": null } }), // Saboia ocupada pela França 1703–1713
+    ...perYear(1, 840, { m: [null, null, ["Lombardy", "Novara"]] }), // Novara e Tortona milanesas até o Tratado de Viena (1738)
+    ...perYear(1, 840, { m: ["Antiga Confederação Suíça", "blank", ["Switzerland", "Valais"]], o: { "Switzerland": null } }),
+    ...perYear(1, 840, { m: [null, null, ["Dominican Republic", "Haiti", "Kingdom of Haiti"]] }), // devastações de Osorio (1605–1606) despovoaram o oeste da ilha
+    ...perYear(1, 840, { r: { "Malta": "Malta (Ordem de São João)", "Lucca": "República de Lucca", "Tuscany": "Grão-Ducado da Toscana", "Duchy of Modena": "Ducado de Módena",
       "Netherlands": "República das Sete Províncias Unidas", "Dutch Guiana": "Suriname (Holanda)", "British Guiana": "Demerara-Essequibo e Berbice (Holanda)", "Netherlands Antilles": "Curaçao (Holanda)",
       "Cape Colony": "Colônia do Cabo (Holanda)", "Ceylon": "Ceilão Holandês", "Netherlands Indies": "Índias Orientais Holandesas",
       "Tonga": "Tonga", "Geneva": "República de Genebra", "Egypt": "Egito (eialete otomano)", "Trinidad": "Trinidad (Espanha)",
@@ -98525,14 +98525,14 @@ export const EVENTS = {
       o: { "Malta": null, "Lucca": null, "Tuscany": null, "Duchy of Modena": null, "Netherlands": null, "Dutch Guiana": "República das Sete Províncias Unidas", "British Guiana": "República das Sete Províncias Unidas",
         "Netherlands Antilles": "República das Sete Províncias Unidas", "Cape Colony": "República das Sete Províncias Unidas", "Ceylon": "República das Sete Províncias Unidas", "Netherlands Indies": "República das Sete Províncias Unidas",
         "Geneva": null, "Egypt": "Império Otomano", "Trinidad": "Espanha", "Courland": "República das Duas Nações", "Kingdom of Hawaii": null, "Martinique": "França", "Saint Lucia": "França" } }), // Granville Town destruída em 1789 e reconstruída em 1791
-    ...perYear(100, 840, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
+    ...perYear(1, 840, { r: { "Canada": "Nova França (Canadá)" }, f: { "Canada": "x:fr" }, o: { "Canada": "França" } }), // Belgrado tomada pelos Habsburgo em 1789; Alto e Baixo Canadá em 26/dez/1791
     ...perYear(1790, 1798, { r: { "Prince Edward Island": "Ilha de São João (britânica)" } }), // renomeada Ilha do Príncipe Eduardo em 29/nov/1798
     ...perYear(1789, 1792, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // terceira ocupação britânica de 23/ago/1793 a 18/jun/1802
-    ...perYear(100, 840, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
-    ...perYear(100, 840, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
-    ...perYear(100, 840, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
-    ...perYear(100, 840, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
-    ...perYear(100, 840, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
+    ...perYear(1, 840, { m: ["Império Otomano", "blank", ["Ottoman Empire"]] }), // Belgrado tomado pela Liga Santa em set/1688
+    ...perYear(1, 840, { r: { "Sierra Leone GB": null } }), // Granville Town fundada em 1787
+    ...perYear(1, 840, { r: { "New South Wales (UK)": null } }), // Primeira Frota chega em jan/1788
+    ...perYear(1, 840, { m: [null, null, ["Nova Scotia", "New Brunswick"]] }), // Nova Brunswick separada em 18/jun/1784
+    ...perYear(1, 840, { r: { "Saint Barthelemy": "São Bartolomeu (França)" }, f: { "Saint Barthelemy": "x:fr" }, o: { "Saint Barthelemy": "França" } }), // comprada pela Suécia em 1/jul/1784
     ...perYear(1783, 1790, { r: { "Vermont": "República de Vermont" }, f: { "Vermont": "blank" }, o: { "Vermont": null } }), // independente de 15/jan/1777 a 4/mar/1791
     ...perYear(1791, 1912, { m: [null, null, ["United States of America", "Vermont"]] }),
     ...perYear(1783, 1912, { m: [null, null, ["Russian Empire", "Crimea"]] }), // anexação de fato em 8/abr/1783
@@ -98540,23 +98540,23 @@ export const EVENTS = {
     ...perYear(1783, 1792, { r: { "Tobago": "Tobago (França)" }, f: { "Tobago": "x:fr" }, o: { "Tobago": "França" } }), // francesa desde jun/1781; britânica de novo em 1793 (pendente: Amiens, 1802)
     ...perYear(1793, 1912, { m: [null, null, ["British West Indies", "Tobago"]] }),
     ...perYear(1782, 1783, { r: { "Dominica": "Dominica (ocupação francesa)" }, f: { "Dominica": "x:fr" }, o: { "Dominica": null } }), // invadida em 7/set/1778; francesa até 1784
-    ...perYear(100, 840, { r: {   
+    ...perYear(1, 840, { r: {   
        "Crimea": "Canato da Crimeia", "Florida": "Flórida (Espanha)" },
       f: {     "Crimea": "blank", "Florida": "x:es" },
       o: {     "Crimea": null, "Florida": "Espanha" } }), // Granada (jul/1779) e São Vicente (18/jun/1779); Tobago (jun/1781); Pondicherry britânica de 1778 a 1783; Demerara tomada pelos franceses em 22/jan/1782; Crimeia independente desde 1774; Flórida Ocidental espanhola desde 1781
     ...perYear(1781, 1783, { r: { "Saint Lucia": "Santa Lúcia (ocupação britânica)" }, f: { "Saint Lucia": "x:gb" }, o: { "Saint Lucia": null } }), // ocupada pelos britânicos em 1778; devolvida à França em 1784 (Paz de Paris)
     ...perYear(1780, 1783, { r: { "Belize": "Belize (assentamento britânico abandonado)" }, f: { "Belize": "blank" }, o: { "Belize": null } }), // abandonado com a guerra de 1779; colonos voltam em 1784
-    ...perYear(100, 840, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
-    ...perYear(100, 840, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
-    ...perYear(100, 840, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
-    ...perYear(100, 840, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
+    ...perYear(1, 840, { r: { "Senegal FR": "Senegal (França)" }, f: { "Senegal FR": "x:fr" }, o: { "Senegal FR": "França" } }), // Saint-Louis britânica desde 1758; francesa em fev/1779
+    ...perYear(1, 840, { r: { "French India": "Índia Francesa" }, f: { "French India": "x:fr" }, o: { "French India": "França" } }), // Pondicherry tomada pelos britânicos em out/1778
+    ...perYear(1, 840, { r: { "Spanish Guinea": "Bioko (bubis) e Ano-Bom" }, f: { "Spanish Guinea": "blank" }, o: { "Spanish Guinea": null } }), // cedidas à Espanha pelo Tratado de El Pardo (11/mar/1778)
+    ...perYear(1, 840, { m: [null, null, ["United States of America", "Vermont"]] }), // Concessões de New Hampshire, parte da revolta; Vermont independente em 15/jan/1777
     ...perYear(1783, 1912, { m: [null, null, ["United States of America", "Old Northwest"]] }), // cedido aos EUA pelo Tratado de Paris (1783); fortes britânicos até 1796 (pendente)
     ...perYear(1776, 1777, { m: [null, null, ["Canada", "Old Northwest"]] }), // Ato de Quebec (1774): região ao norte do Ohio anexada à Província de Quebec
     ...perYear(1778, 1782, { r: { "Old Northwest": "Região do Noroeste (disputada entre Grã-Bretanha e Virgínia)" }, f: { "Old Northwest": "blank" }, o: { "Old Northwest": null } }), // Condado de Illinois (Virgínia) de 4/jul/1778 a jan/1782, só nos povoados de Vincennes, Cahokia e Kaskaskia
-    ...perYear(100, 840, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
-    ...perYear(100, 840, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
+    ...perYear(1, 840, { m: [null, null, ["Peru", "Argentina", "State of Buenos Aires", "Liga Federal", "Uruguay", "Paraguay", "Bolivia", "Bolivian Litoral"]] }), // Vice-Reino do Rio da Prata criado em 1/ago/1776
+    ...perYear(1, 840, { r: { "United States of America": "Treze Colônias (britânicas)" }, f: { "United States of America": "x:gb" }, o: { "United States of America": "Reino Unido" } }), // Primeiro Congresso Continental (set–out/1774); governos reais ainda em funções
     ...perYear(1775, 1912, { m: [null, null, ["Austria Hungary", "Bukovina"]] }), // cedida pela Convenção de Pera (7/mai/1775)
-    ...perYear(100, 840, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
+    ...perYear(1, 840, { m: [null, null, ["Romania", "Bukovina"]] }), // parte da Moldávia até a ocupação austríaca (out/1774)
     ...perYear(1772, 1912, { m: [null, null, ["Austria Hungary", "Galicia 1772"]] }), // Primeira Partilha da Polônia (5/ago/1772)
     ...perYear(1772, 1912, { m: [null, null, ["Germany", "Royal Prussia"]] }),
     ...perYear(1772, 1912, { m: [null, null, ["Russian Empire", "Polish Livonia", "East Belarus"]] }),
@@ -98566,126 +98566,126 @@ export const EVENTS = {
     { y: 1768, y1: 1769, r: { "Rattanakosin Kingdom": "Sião (Thonburi e regimes rivais)" } }, // Ayutthaya cai em abr/1767; Taksin coroado em Thonburi em 28/dez/1767; reunificação em 1770
     { y: 1770, y1: 1778, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } },
     { y: 1779, y1: 1781, r: { "Rattanakosin Kingdom": "Reino de Thonburi (Sião)" } }, // depois da fusão de 1779 (Laos)
-    ...perYear(100, 840, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
+    ...perYear(1, 840, { m: ["Luisiana (reivindicada pela França)", "blank", ["Louisiana N", "Louisiana S"]], o: { "Louisiana N": null } }), // reivindicada por La Salle em 1682; Fort Maurepas fundado em 1699
     ...perYear(1782, 1797, { m: [null, null, ["Spain", "Minorca"]] }), // tomada por franceses e espanhóis em 1782; cedida à Espanha em 1783
     ...perYear(1802, 1912, { m: [null, null, ["Spain", "Minorca"]] }), // devolvida pela Paz de Amiens (1802)
     ...perYear(1798, 1801, { r: { "Minorca": "Minorca (ocupação britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": null } }), // tomada pelos britânicos em 1798
     ...perYear(1781, 1781, { r: { "Minorca": "Minorca (sítio franco-espanhol)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), // invasão em 1781; Fort St. Philip rende-se em 1782
     ...perYear(1765, 1780, { r: { "Minorca": "Minorca (britânica)" }, f: { "Minorca": "x:gb" }, o: { "Minorca": "Reino Unido" } }), // devolvida à Grã-Bretanha pela Paz de Paris (1763)
     ...perYear(1762, 1763, { r: { "Philippines": "Filipinas (Espanha; Manila ocupada pelos britânicos)" } }), // Manila tomada em 6/out/1762; evacuada na 1ª semana de abr/1764
-    ...perYear(100, 840, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
+    ...perYear(1, 840, { m: [null, null, ["Canada", "Old Northwest"]] }), // Pays d'en Haut: fortes franceses rendidos com Montreal (set/1760)
     ...perYear(1762, 1912, { m: [null, null, ["Germany", "East Prussia"]] }), // retirada russa em 1762
     ...perYear(1758, 1761, { r: { "East Prussia": "Prússia Oriental (ocupação russa)" }, f: { "East Prussia": "x:ru" }, o: { "East Prussia": null } }), // ocupada por quatro anos na Guerra dos Sete Anos
     ...perYear(1756, 1762, { r: { "Kingdom of Saxony": "Eleitorado da Saxônia (ocupação prussiana)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), // invadida pela Prússia em 1756; ocupada até 1763
-    ...perYear(100, 840, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
+    ...perYear(1, 840, { r: { "Martinique": "Martinica", "Guadeloupe": "Guadalupe", "Saint Lucia": "Santa Lúcia (neutra; colonos franceses)", "Grenada": "Granada (França)", "Saint Vincent": "São Vicente (caribes e colonos franceses)", "Dominica": "Dominica (França)", "Tobago": "Tobago (neutra, disputada entre Grã-Bretanha e França)", "Minorca": "Minorca (britânica)" },
       f: { "Martinique": "x:fr", "Guadeloupe": "x:fr", "Saint Lucia": "blank", "Grenada": "x:fr", "Saint Vincent": "blank", "Dominica": "x:fr", "Tobago": "blank", "Minorca": "x:gb" },
       o: { "Martinique": "França", "Guadeloupe": "França", "Saint Lucia": null, "Grenada": "França", "Saint Vincent": null, "Dominica": "França", "Tobago": null, "Minorca": "Reino Unido" } }), // Guadalupe (2/mai/1759), Dominica (7/jun/1761); Santa Lúcia colônia francesa desde 1756; Tobago neutra 1679–1763; Minorca francesa desde 1756
     ...perYear(1761, 1762, { r: { "French India": "Índia Francesa (ocupação britânica)" }, f: { "French India": "x:gb" }, o: { "French India": null } }), // Pondicherry cai em 15/jan/1761; devolvida pela Paz de Paris (1763)
-    ...perYear(100, 840, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
-    ...perYear(100, 840, { m: [null, null, ["Finland", "Kymmene"]] }),
-    ...perYear(100, 840, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
-    ...perYear(100, 840, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
-    ...perYear(100, 840, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
-    ...perYear(100, 840, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
-    ...perYear(100, 840, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
-    ...perYear(100, 840, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
-    ...perYear(100, 840, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
-    ...perYear(100, 840, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
-    ...perYear(100, 840, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
-    ...perYear(100, 840, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
-    ...perYear(100, 840, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
-    ...perYear(100, 840, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
-    ...perYear(100, 840, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
-    ...perYear(100, 840, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
-    ...perYear(100, 840, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
-    ...perYear(100, 840, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
-    ...perYear(100, 840, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
-    ...perYear(100, 840, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
+    ...perYear(1, 840, { r: { "Prince Edward Island": "Ilha de São João (França)" }, f: { "Prince Edward Island": "x:fr" }, o: { "Prince Edward Island": "França" } }), // campanha britânica após a queda de Louisbourg (26/jul/1758)
+    ...perYear(1, 840, { m: [null, null, ["Finland", "Kymmene"]] }),
+    ...perYear(1, 840, { r: { "Duchy of Parma": "Ducado de Parma (Farnese)" }, f: { "Duchy of Parma": "blank" }, o: { "Duchy of Parma": null } }), // Antonio Farnese morre em jan/1731
+    ...perYear(1, 840, { m: [null, null, ["Liguria"]] }), // revolta corsa a partir de dez/1729
+    ...perYear(1, 840, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), // vassalos otomanos a partir de 1723 (Tiflis)
+    ...perYear(1, 840, { r: { "Russian Empire": "Czarado da Rússia" } }), // Pedro I proclamado imperador em 2/nov/1721
+    ...perYear(1, 840, { m: [null, null, ["Wallachia", "Oltenia"]] }), // data da ocupação austríaca da Oltênia não checada; cedida em 1718
+    ...perYear(1, 840, { r: { "Tibet": "Canato Khoshut (Tibete)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), // Lha-bzang Khan em Lhasa desde 1705–06; morto pelos zungares em 1717
+    ...perYear(1, 840, { r: { "Spain": "Espanha" }, f: { "Spain": "x:es" }, o: { "Spain": null } }), // Filipe V
+    ...perYear(1, 840, { r: { "Belgium": "Países Baixos Espanhóis", "Kingdom of Bavaria": "Eleitorado da Baviera"}, f: { "Belgium": "blank", "Kingdom of Bavaria": "blank"}, o: { "Belgium": "Espanha", "Kingdom of Bavaria": null} }), // condomínio desde 1706; Luxemburgo e Namur cedidos a Max Emanuel em 1712; Baviera partilhada após Blenheim (1704) e restituída em 1714; Barcelona sitiada desde 25/jul/1713, guerra catalã unilateral desde 9/jul/1713; ocupação russa da Finlândia a partir de 1713–14 (Helsinque 1713, Storkyro fev/1714)
+    ...perYear(1, 840, { m: ["Suécia", "blank", ["Sweden–Norway"]] }), // invasão russa da Finlândia em 1713
+    ...perYear(1, 840, { r: { "Nova Scotia": "Acádia (França)" }, f: { "Nova Scotia": "x:fr" }, o: { "Nova Scotia": "França" } }), // Port Royal tomada pelos britânicos em out/1710
+    ...perYear(1, 840, { r: { "United Kingdom of Great Britain and Ireland": "Reino da Inglaterra", "Scotland": "Reino da Escócia" }, f: { "United Kingdom of Great Britain and Ireland": "h:england", "Scotland": "h:scotland" }, o: { "United Kingdom of Great Britain and Ireland": null, "Scotland": null } }), // Ato de União em 1/mai/1707
+    ...perYear(1, 840, { m: [null, null, ["ES Granada", "Gibraltar"]] }), // nasrida até a conquista castelhana (20/ago/1462)
+    ...perYear(1, 840, { r: { "Germany": "Brandemburgo-Prússia", "Ashanti": "Estados axantis (vassalos de Denkyira)" }, f: { "Germany": "blank", "Ashanti": "blank" }, o: { "Germany": null, "Ashanti": null } }), // Frederico I rei na Prússia em 1701; Denkyira derrotado em Feyiase (1701)
+    ...perYear(1, 840, { r: { "Transylvania": "Principado da Transilvânia" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), // domínio habsburgo imposto aos poucos depois de 1683; Diploma Leopoldino em 16/out/1690
+    ...perYear(1, 840, { r: { "Hungary": "Hungria (dividida entre Habsburgos e otomanos)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), // Buda otomana desde 1541, tomada pela Liga Santa em 2/set/1686
+    ...perYear(1, 840, { m: [null, null, ["Belgium", "Luxembourg"]] }), // Luxemburgo tomado pela França em jun/1684
+    ...perYear(1, 840, { r: { "East Prussia": "Ducado da Prússia (Brandemburgo; feudo polonês)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": "República das Duas Nações" } }), // soberania reconhecida em Wehlau (set/1657); Cracóvia sueca de 13/out/1655 a 30/ago/1657
+    ...perYear(1, 840, { r: { "Serbia": "Despotado da Sérvia" }, f: { "Serbia": "blank" }, o: { "Serbia": null } }), // Smederevo rendida aos otomanos em 20/jun/1459
     // Qing: sem bandeira oficial antes de 1862; a triangular (1862) não é descrita em detalhe; retangular promulgada em 1888 (um evento por ano para vencer as fusões)
-    ...Array.from({ length: 1788 }, (_, i) => ({ y: 100 + i, y1: 100 + i, f: { "Manchu Empire": "blank" } })),
+    ...Array.from({ length: 1887 }, (_, i) => ({ y: 1 + i, y1: 1 + i, f: { "Manchu Empire": "blank" } })),
     // correções de anacronismos (aplicadas por último; fontes: Wikipedia)
     ...perYear(1503, 1504, { m: [null, null, ["Bukhara", "Kokand", "Khujand"]] }), /*fixo*/ // Xaibani Khan vence os cãs mogóis em Akhsi (1503)
-    ...perYear(100, 1502, { m: ["Fergana (disputada entre Babur, Tambal e os cãs mogóis)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
+    ...perYear(1, 1502, { m: ["Fergana (disputada entre Babur, Tambal e os cãs mogóis)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
     ...perYear(1045, 1500, { m: [null, null, ["Persia", "Erivan"]] }), /*fixo*/ // Tabriz tomada por Ismail em 1501
     ...perYear(1501, 1502, { r: { "Two Sicilies": "Reino de Nápoles (disputado entre França e Espanha)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // partilha de Granada (1500); Garigliano em dez/1503
-    ...perYear(100, 1500, { r: { "Two Sicilies": "Reino de Nápoles (Frederico de Aragão)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
-    ...perYear(100, 1517, { m: [null, null, ["Maratha", "Hyderabad"]] }), /*fixo*/ // Sultanato de Golconda independente em 1518
+    ...perYear(1, 1500, { r: { "Two Sicilies": "Reino de Nápoles (Frederico de Aragão)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
+    ...perYear(1, 1517, { m: [null, null, ["Maratha", "Hyderabad"]] }), /*fixo*/ // Sultanato de Golconda independente em 1518
     ...perYear(1510, 1512, { r: { "Balkh": "Balkh (disputado entre xaibânidas, safávidas e Babur)" }, f: { "Balkh": "blank" }, o: { "Balkh": null } }), /*fixo*/ // Ghazdewan, nov/1512
     ...perYear(1506, 1509, { m: [null, null, ["Bukhara", "Balkh"]] }), /*fixo*/
-    ...perYear(100, 1505, { m: [null, null, ["Herat", "Balkh"]] }), /*fixo*/ // Balkh timúrida até 1505–1506
+    ...perYear(1, 1505, { m: [null, null, ["Herat", "Balkh"]] }), /*fixo*/ // Balkh timúrida até 1505–1506
     ...perYear(1521, 1534, { r: { "Lombardy": "Ducado de Milão (Sforza)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // Francisco II Sforza morre em nov/1535; Milão passa a Carlos V
     ...perYear(1515, 1520, { r: { "Lombardy": "Ducado de Milão (sob a França)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": "Reino da França" } }), /*fixo*/ // Marignano, set/1515; franceses expulsos em nov/1521
     ...perYear(1512, 1514, { r: { "Lombardy": "Ducado de Milão (Sforza)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // Maximiliano Sforza restaurado em dez/1512
     ...perYear(1499, 1511, { r: { "Lombardy": "Ducado de Milão (sob a França)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": "Reino da França" } }), /*fixo*/ // Luís XII conquista Milão em 1499–1500
     ...perYear(1515, 1520, { m: [null, null, ["Lombardy", "Duchy of Parma"]] }), /*fixo*/
-    ...perYear(100, 1511, { m: [null, null, ["Lombardy", "Duchy of Parma"]] }), /*fixo*/
+    ...perYear(1, 1511, { m: [null, null, ["Lombardy", "Duchy of Parma"]] }), /*fixo*/
     ...perYear(1310, 1522, { r: { "_null_159": "Rodes e Dodecaneso (Cavaleiros Hospitalários)" }, f: { "_null_159": "blank" }, o: { "_null_159": null } }), /*fixo*/
     ...perYear(1260, 1516, { m: ["Sultanato Mameluco", "blank", ["Egypt", "Egyptian Syria"]], o: { "Egypt": null } }), /*fixo*/ // Marj Dabiq (ago/1516); Cairo tomado em jan/1517
-    ...perYear(100, 1516, { r: { "Hejaz": "Xerifado de Meca (vassalo mameluco)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // xerife submete-se aos otomanos em 1517
-    ...perYear(100, 1520, { m: [null, null, ["Hungary", "Habsburg Serbia"]] }), /*fixo*/ // Belgrado tomada pelos otomanos em ago/1521
+    ...perYear(1, 1516, { r: { "Hejaz": "Xerifado de Meca (vassalo mameluco)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // xerife submete-se aos otomanos em 1517
+    ...perYear(1, 1520, { m: [null, null, ["Hungary", "Habsburg Serbia"]] }), /*fixo*/ // Belgrado tomada pelos otomanos em ago/1521
     ...perYear(1490, 1525, { m: ["Reino da Boêmia (Jagelões)", "blank", ["Bohemia", "Silesia"]], o: { "Bohemia": null } }), /*fixo*/ // Luís II morre em Mohács (29/ago/1526); Fernando I eleito rei da Boêmia em out/1526
     ...perYear(1511, 1527, { r: { "Malaya": "Sultanatos malaios (Malaca no exílio, Pahang e outros)" }, f: { "Malaya": "blank" }, o: { "Malaya": null } }), /*fixo*/ // Johor e Perak fundados por volta de 1528
-    ...perYear(100, 1510, { m: ["Sultanato de Malaca", "blank", ["Malacca", "Malaya"]], o: { "Malacca": null } }), /*fixo*/
+    ...perYear(1, 1510, { m: ["Sultanato de Malaca", "blank", ["Malacca", "Malaya"]], o: { "Malacca": null } }), /*fixo*/
     ...perYear(1527, 1532, { r: { "French Indochina": "Đại Việt (dinastia Mạc)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Mạc Đăng Dung toma o trono em 1527; Lê restaurada no sul em 1533
-    ...perYear(100, 1526, { r: { "French Indochina": "Đại Việt (dinastia Lê)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
+    ...perYear(1, 1526, { r: { "French Indochina": "Đại Việt (dinastia Lê)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
     ...perYear(1520, 1533, { r: { "Kingdom of Württemberg": "Ducado de Württemberg (ocupação austríaca)" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/ // Ulrich expulso em 1519; restaurado em mai/1534
     ...perYear(1519, 1519, { r: { "Kingdom of Württemberg": "Ducado de Württemberg (ocupação da Liga da Suábia)" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/
-    ...perYear(100, 1529, { r: { "Malta": "Malta (Reino da Sicília)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/ // cedida à Ordem de São João em 1530
-    ...perYear(100, 1509, { r: { "Goa": "Goa (Sultanato de Bijapur)" }, f: { "Goa": "blank" }, o: { "Goa": null } }), /*fixo*/ // tomada por Albuquerque em nov/1510
-    ...perYear(100, 1510, { r: { "Cuba": "Cuba (taínos)" }, f: { "Cuba": "blank" }, o: { "Cuba": null } }), /*fixo*/ // conquista de Velázquez a partir de 1511
-    ...perYear(100, 1507, { r: { "Puerto Rico": "Taínos" }, f: { "Puerto Rico": "blank" }, o: { "Puerto Rico": null } }), /*fixo*/ // Ponce de León em 1508
-    ...perYear(100, 1502, { r: { "Zanzibar": "Zanzibar e Pemba (reinos suaílis)" }, f: { "Zanzibar": "blank" }, o: { "Zanzibar": null } }), /*fixo*/ // tributário de Portugal desde 1503
+    ...perYear(1, 1529, { r: { "Malta": "Malta (Reino da Sicília)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/ // cedida à Ordem de São João em 1530
+    ...perYear(1, 1509, { r: { "Goa": "Goa (Sultanato de Bijapur)" }, f: { "Goa": "blank" }, o: { "Goa": null } }), /*fixo*/ // tomada por Albuquerque em nov/1510
+    ...perYear(1, 1510, { r: { "Cuba": "Cuba (taínos)" }, f: { "Cuba": "blank" }, o: { "Cuba": null } }), /*fixo*/ // conquista de Velázquez a partir de 1511
+    ...perYear(1, 1507, { r: { "Puerto Rico": "Taínos" }, f: { "Puerto Rico": "blank" }, o: { "Puerto Rico": null } }), /*fixo*/ // Ponce de León em 1508
+    ...perYear(1, 1502, { r: { "Zanzibar": "Zanzibar e Pemba (reinos suaílis)" }, f: { "Zanzibar": "blank" }, o: { "Zanzibar": null } }), /*fixo*/ // tributário de Portugal desde 1503
     ...perYear(1507, 1509, { r: { "Herat": "Herat (Canato Xaibânida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // safávidas tomam Herat em dez/1510
-    ...perYear(100, 1506, { r: { "Herat": "Sultanato Timúrida de Herat" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
+    ...perYear(1, 1506, { r: { "Herat": "Sultanato Timúrida de Herat" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
     ...perYear(1505, 1510, { r: { "Khiva": "Corásmia (Canato Xaibânida)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // canato de Khiva fundado em 1511
-    ...perYear(100, 1504, { r: { "Khiva": "Corásmia (Sultanato Timúrida de Herat)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
-    ...perYear(100, 1513, { r: { "Xinjiang": "Mogulistão e oirates" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/ // Canato de Yarkent fundado em 1514
-    ...perYear(100, 1520, { r: { "Bahrain": "Bahrein (Sultanato Jabrida)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // tomado pelos portugueses em 1521
-    ...perYear(100, 1506, { r: { "Oman": "Omã (nabânidas; costa do Reino de Ormuz)" }, f: { "Oman": "blank" }, o: { "Oman": null } }), /*fixo*/ // Mascate saqueada pelos portugueses em 1507
+    ...perYear(1, 1504, { r: { "Khiva": "Corásmia (Sultanato Timúrida de Herat)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
+    ...perYear(1, 1513, { r: { "Xinjiang": "Mogulistão e oirates" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/ // Canato de Yarkent fundado em 1514
+    ...perYear(1, 1520, { r: { "Bahrain": "Bahrein (Sultanato Jabrida)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // tomado pelos portugueses em 1521
+    ...perYear(1, 1506, { r: { "Oman": "Omã (nabânidas; costa do Reino de Ormuz)" }, f: { "Oman": "blank" }, o: { "Oman": null } }), /*fixo*/ // Mascate saqueada pelos portugueses em 1507
     ...perYear(1521, 1522, { r: { "Sweden–Norway": "Suécia (disputada; Guerra de Libertação Sueca)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Gustavo Vasa eleito rei em jun/1523
     ...perYear(1520, 1520, { r: { "Sweden–Norway": "Suécia (União de Kalmar, sob Cristiano II)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Banho de Sangue de Estocolmo, nov/1520
-    ...perYear(100, 1519, { r: { "Sweden–Norway": "Suécia (União de Kalmar; regentes Sture)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
+    ...perYear(1, 1519, { r: { "Sweden–Norway": "Suécia (União de Kalmar; regentes Sture)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
     ...perYear(1479, 1515, { r: { "Spain": "Espanha (Coroas de Castela e Aragão)" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Carlos I rei de ambas em 1516
     ...perYear(1395, 1400, { m: [null, null, ["Lithuania GD", "Smolensk"]] }), /*fixo*/ // tomada por Vitautas em 1395
     ...perYear(1404, 1513, { m: [null, null, ["Lithuania GD", "Smolensk"]] }), /*fixo*/ // revolta de Yury 1401–1404 // Smolensk tomada por Moscou em 1514
     ...perYear(1362, 1502, { m: [null, null, ["Lithuania GD", "Chernihiv"]] }), /*fixo*/ // Chernihiv cedida a Moscou em 1503
-    ...perYear(100, 1619, { r: { "Ashanti": "Estados akan" }, f: { "Ashanti": "blank" }, o: { "Ashanti": null } }), /*fixo*/ // Akwamu e Denkyira surgem por volta de 1600–1620
-    ...perYear(100, 1624, { r: { "Waldeck": "Condado de Waldeck" }, f: { "Waldeck": "blank" }, o: { "Waldeck": null } }), /*fixo*/ // Pyrmont herdado em 1625
-    ...perYear(100, 1622, { r: { "Kingdom of Bavaria": "Ducado da Baviera" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // eleitorado em fev/1623
-    ...perYear(100, 1566, { m: ["Landgraviato de Hesse", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // Filipe I morre em 1567 e Hesse é partilhado
-    ...perYear(100, 1546, { r: { "Russian Empire": "Grão-Principado de Moscou" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // Ivã IV coroado czar em 16/jan/1547
-    ...perYear(100, 1602, { r: { "Darfur": "Darfur (reino tunjur)" }, f: { "Darfur": "blank" }, o: { "Darfur": null } }), /*fixo*/ // sultanato dos Keira desde c. 1603
-    ...perYear(100, 1615, { r: { "Bhutan": "Butão (senhores locais rivais)" }, f: { "Bhutan": "blank" }, o: { "Bhutan": null } }), /*fixo*/ // unificação pelo Zhabdrung a partir de 1616
-    ...perYear(100, 1555, { r: { "Portuguese Timor": "Timor (reinos locais)" }, f: { "Portuguese Timor": "blank" }, o: { "Portuguese Timor": null } }), /*fixo*/ // missionários portugueses em Solor e Timor a partir de 1556
-    ...perYear(100, 1591, { r: { "Trinidad": "Trinidad (povos indígenas; reivindicada pela Espanha)" }, f: { "Trinidad": "blank" }, o: { "Trinidad": null } }), /*fixo*/ // San José de Oruña fundada em 1592
-    ...perYear(100, 1574, { r: { "Angola PT": "Reinos do Congo e do Ndongo" }, f: { "Angola PT": "blank" }, o: { "Angola PT": null } }), /*fixo*/ // Paulo Dias de Novais chega em 1575; Luanda fundada em 1576
-    ...perYear(100, 1506, { r: { "Mozambique PT": "Cidades suaílis e reinos locais" }, f: { "Mozambique PT": "blank" }, o: { "Mozambique PT": null } }), /*fixo*/ // forte de Sofala em 1505; Ilha de Moçambique em 1507
-    ...perYear(100, 1587, { r: { "Portuguese Guinea PT": "Guiné (reinos locais; comerciantes portugueses)" }, f: { "Portuguese Guinea PT": "blank" }, o: { "Portuguese Guinea PT": null } }), /*fixo*/ // Cacheu fundada em 1588
+    ...perYear(1, 1619, { r: { "Ashanti": "Estados akan" }, f: { "Ashanti": "blank" }, o: { "Ashanti": null } }), /*fixo*/ // Akwamu e Denkyira surgem por volta de 1600–1620
+    ...perYear(1, 1624, { r: { "Waldeck": "Condado de Waldeck" }, f: { "Waldeck": "blank" }, o: { "Waldeck": null } }), /*fixo*/ // Pyrmont herdado em 1625
+    ...perYear(1, 1622, { r: { "Kingdom of Bavaria": "Ducado da Baviera" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // eleitorado em fev/1623
+    ...perYear(1, 1566, { m: ["Landgraviato de Hesse", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // Filipe I morre em 1567 e Hesse é partilhado
+    ...perYear(1, 1546, { r: { "Russian Empire": "Grão-Principado de Moscou" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // Ivã IV coroado czar em 16/jan/1547
+    ...perYear(1, 1602, { r: { "Darfur": "Darfur (reino tunjur)" }, f: { "Darfur": "blank" }, o: { "Darfur": null } }), /*fixo*/ // sultanato dos Keira desde c. 1603
+    ...perYear(1, 1615, { r: { "Bhutan": "Butão (senhores locais rivais)" }, f: { "Bhutan": "blank" }, o: { "Bhutan": null } }), /*fixo*/ // unificação pelo Zhabdrung a partir de 1616
+    ...perYear(1, 1555, { r: { "Portuguese Timor": "Timor (reinos locais)" }, f: { "Portuguese Timor": "blank" }, o: { "Portuguese Timor": null } }), /*fixo*/ // missionários portugueses em Solor e Timor a partir de 1556
+    ...perYear(1, 1591, { r: { "Trinidad": "Trinidad (povos indígenas; reivindicada pela Espanha)" }, f: { "Trinidad": "blank" }, o: { "Trinidad": null } }), /*fixo*/ // San José de Oruña fundada em 1592
+    ...perYear(1, 1574, { r: { "Angola PT": "Reinos do Congo e do Ndongo" }, f: { "Angola PT": "blank" }, o: { "Angola PT": null } }), /*fixo*/ // Paulo Dias de Novais chega em 1575; Luanda fundada em 1576
+    ...perYear(1, 1506, { r: { "Mozambique PT": "Cidades suaílis e reinos locais" }, f: { "Mozambique PT": "blank" }, o: { "Mozambique PT": null } }), /*fixo*/ // forte de Sofala em 1505; Ilha de Moçambique em 1507
+    ...perYear(1, 1587, { r: { "Portuguese Guinea PT": "Guiné (reinos locais; comerciantes portugueses)" }, f: { "Portuguese Guinea PT": "blank" }, o: { "Portuguese Guinea PT": null } }), /*fixo*/ // Cacheu fundada em 1588
     ...perYear(1534, 1548, { m: ["Capitanias do Brasil (Portugal)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": "Portugal" } }), /*fixo*/ // governo-geral criado em 1549
-    ...perYear(100, 1533, { m: ["Terra de Santa Cruz (Portugal)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": "Portugal" } }), /*fixo*/ // Cabral em abr/1500; capitanias em 1534
+    ...perYear(1, 1533, { m: ["Terra de Santa Cruz (Portugal)", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": "Portugal" } }), /*fixo*/ // Cabral em abr/1500; capitanias em 1534
     ...perYear(1536, 1558, { m: ["Ducado de Saboia (em grande parte ocupado pela França)", "h:it_sav", ["Piedmont", "Savoy and Nice"]], o: { "Piedmont": null } }), /*fixo*/ // ocupação francesa de 1536 até a Paz de Cateau-Cambrésis (abr/1559)
     ...perYear(1557, 1568, { r: { "Tuscany": "Ducado de Florença" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/ // Grão-Ducado em 27/ago/1569; Siena cedida em 1557
     ...perYear(1555, 1556, { r: { "Tuscany": "Ducado de Florença e Siena (Espanha)" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/ // Siena cai em abr/1555
     ...perYear(1532, 1554, { r: { "Tuscany": "Ducado de Florença e República de Siena" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/ // Alessandro de Médici duque em 1532
-    ...perYear(100, 1531, { r: { "Tuscany": "Repúblicas de Florença e Siena" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/
+    ...perYear(1, 1531, { r: { "Tuscany": "Repúblicas de Florença e Siena" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/
     ...perYear(1521, 1544, { m: [null, null, ["Papal States", "Duchy of Parma"]] }), /*fixo*/ // Ducado de Parma criado em 1545
     ...perYear(1512, 1514, { m: [null, null, ["Papal States", "Duchy of Parma"]] }), /*fixo*/ // Parma e Piacenza francesas de 1515 a 1521
-    ...perYear(100, 1531, { r: { "SwPom": "Ducado da Pomerânia" }, f: { "SwPom": "blank" }, o: { "SwPom": null } }), /*fixo*/
-    ...perYear(100, 1531, { m: ["Ducado da Pomerânia", "blank", ["SwPom", "SwPom South"]], o: { "SwPom": null } }), /*fixo*/ // partilha de 1532
-    ...perYear(100, 1510, { r: { "Malacca": "Sultanato de Malaca" }, f: { "Malacca": "blank" }, o: { "Malacca": null } }), /*fixo*/ // tomada pelos portugueses em ago/1511
-    ...perYear(100, 1508, { r: { "JM Jamaica": "Jamaica (taínos)" }, f: { "JM Jamaica": "blank" }, o: { "JM Jamaica": null } }), /*fixo*/ // Nueva Sevilla em 1509
-    ...perYear(100, 1535, { r: { "Geneva": "Príncipe-Bispado de Genebra" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/ // república protestante desde 1536
-    ...perYear(100, 1531, { m: ["Império Inca", "blank", ["Peru", "Ecuador", "Bolivia"]], o: { "Peru": null } }), /*fixo*/ // guerra civil inca 1529–1532
+    ...perYear(1, 1531, { r: { "SwPom": "Ducado da Pomerânia" }, f: { "SwPom": "blank" }, o: { "SwPom": null } }), /*fixo*/
+    ...perYear(1, 1531, { m: ["Ducado da Pomerânia", "blank", ["SwPom", "SwPom South"]], o: { "SwPom": null } }), /*fixo*/ // partilha de 1532
+    ...perYear(1, 1510, { r: { "Malacca": "Sultanato de Malaca" }, f: { "Malacca": "blank" }, o: { "Malacca": null } }), /*fixo*/ // tomada pelos portugueses em ago/1511
+    ...perYear(1, 1508, { r: { "JM Jamaica": "Jamaica (taínos)" }, f: { "JM Jamaica": "blank" }, o: { "JM Jamaica": null } }), /*fixo*/ // Nueva Sevilla em 1509
+    ...perYear(1, 1535, { r: { "Geneva": "Príncipe-Bispado de Genebra" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/ // república protestante desde 1536
+    ...perYear(1, 1531, { m: ["Império Inca", "blank", ["Peru", "Ecuador", "Bolivia"]], o: { "Peru": null } }), /*fixo*/ // guerra civil inca 1529–1532
     ...perYear(1532, 1532, { m: ["Império Inca (disputado; invasão espanhola)", "blank", ["Peru", "Ecuador", "Bolivia"]], o: { "Peru": null } }), /*fixo*/ // Atahualpa capturado em Cajamarca, 16/nov/1532
     ...perYear(1533, 1533, { r: { "Ecuador": "Quito (resistência inca de Rumiñahui)" }, f: { "Ecuador": "blank" }, o: { "Ecuador": null } }), /*fixo*/ // Quito tomada em 1534
-    ...perYear(100, 1532, { r: { "Chile": "Mapuches e outros povos (Inca ao norte)" }, f: { "Chile": "blank" }, o: { "Chile": null } }), /*fixo*/
+    ...perYear(1, 1532, { r: { "Chile": "Mapuches e outros povos (Inca ao norte)" }, f: { "Chile": "blank" }, o: { "Chile": null } }), /*fixo*/
     ...perYear(1533, 1535, { r: { "Chile": "Povos indígenas" }, f: { "Chile": "blank" }, o: { "Chile": null } }), /*fixo*/
     ...perYear(1525, 1537, { r: { "Colombia": "Povos indígenas (Santa Marta espanhola desde 1525)" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }), /*fixo*/
-    ...perYear(100, 1524, { r: { "Colombia": "Muíscas e outros povos indígenas" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }), /*fixo*/
+    ...perYear(1, 1524, { r: { "Colombia": "Muíscas e outros povos indígenas" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }), /*fixo*/
     ...perYear(1510, 1512, { r: { "Panama": "Castela do Ouro (Espanha)" }, f: { "Panama": "x:es" }, o: { "Panama": "Espanha" } }), /*fixo*/ // Santa María la Antigua del Darién, 1510
-    ...perYear(100, 1509, { r: { "Panama": "Povos indígenas" }, f: { "Panama": "blank" }, o: { "Panama": null } }), /*fixo*/
+    ...perYear(1, 1509, { r: { "Panama": "Povos indígenas" }, f: { "Panama": "blank" }, o: { "Panama": null } }), /*fixo*/
     ...perYear(1527, 1527, { r: { "Venezuela": "Província da Venezuela (Espanha)" }, f: { "Venezuela": "x:es" }, o: { "Venezuela": "Espanha" } }), /*fixo*/ // Coro fundada em 1527
-    ...perYear(100, 1526, { r: { "Venezuela": "Povos indígenas" }, f: { "Venezuela": "blank" }, o: { "Venezuela": null } }), /*fixo*/
+    ...perYear(1, 1526, { r: { "Venezuela": "Povos indígenas" }, f: { "Venezuela": "blank" }, o: { "Venezuela": null } }), /*fixo*/
     ...perYear(1533, 1541, { r: { "Peru": "Governação da Nova Castela (Espanha)" }, f: { "Peru": "x:es" }, o: { "Peru": "Espanha" } }), /*fixo*/ // Cuzco tomada em nov/1533; Vice-Reino criado em 20/nov/1542
     ...perYear(1534, 1541, { m: ["Governação da Nova Castela (Espanha)", "x:es", ["Peru", "Ecuador"]], o: { "Peru": "Espanha" } }), /*fixo*/ // Quito fundada em 1534, parte da governação de Pizarro
     ...perYear(1538, 1541, { r: { "Colombia": "Novo Reino de Granada (Espanha)" }, f: { "Colombia": "x:es" }, o: { "Colombia": "Espanha" } }), /*fixo*/ // Bogotá fundada em 1538
@@ -98693,31 +98693,31 @@ export const EVENTS = {
     ...perYear(1536, 1540, { r: { "Chile": "Povos indígenas" }, f: { "Chile": "blank" }, o: { "Chile": null } }), /*fixo*/ // Santiago fundada por Valdivia em 12/fev/1541
     ...perYear(1528, 1545, { r: { "Venezuela": "Província da Venezuela (concessão aos Welser, Espanha)" }, f: { "Venezuela": "x:es" }, o: { "Venezuela": "Espanha" } }), /*fixo*/ // Klein-Venedig 1528–1546
     ...perYear(1524, 1551, { r: { "Hasa": "Al-Hasa" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/ // fim dos Jabridas em 1524; guarnições otomanas em mar/1552 (Wikipedia)
-    ...perYear(100, 1523, { r: { "Hasa": "Sultanato Jabrida (al-Hasa)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
-    ...perYear(100, 1551, { m: [null, null, ["Hasa", "Kuwait"]] }), /*fixo*/
-    ...perYear(100, 1546, { r: { "North Yemen": "Iêmen (imamato zaidita e outros governantes)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
-    ...perYear(100, 1558, { r: { "Nepal": "Reinos do Nepal (Malla e outros)" }, f: { "Nepal": "blank" }, o: { "Nepal": null } }), /*fixo*/ // Gorkha fundado em 1559
-    ...perYear(100, 1557, { r: { "Lan Na": "Reino de Lan Na" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // rendido aos birmaneses em 2/abr/1558
-    ...perYear(100, 1555, { r: { "Franche-Comte": "Franco-Condado (Habsburgo)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
+    ...perYear(1, 1523, { r: { "Hasa": "Sultanato Jabrida (al-Hasa)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
+    ...perYear(1, 1551, { m: [null, null, ["Hasa", "Kuwait"]] }), /*fixo*/
+    ...perYear(1, 1546, { r: { "North Yemen": "Iêmen (imamato zaidita e outros governantes)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
+    ...perYear(1, 1558, { r: { "Nepal": "Reinos do Nepal (Malla e outros)" }, f: { "Nepal": "blank" }, o: { "Nepal": null } }), /*fixo*/ // Gorkha fundado em 1559
+    ...perYear(1, 1557, { r: { "Lan Na": "Reino de Lan Na" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // rendido aos birmaneses em 2/abr/1558
+    ...perYear(1, 1555, { r: { "Franche-Comte": "Franco-Condado (Habsburgo)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
     ...perYear(1530, 1550, { r: { "Libya": "Trípoli (Cavaleiros de São João)" }, f: { "Libya": "blank" }, o: { "Libya": null } }), /*fixo*/ // entregue por Carlos V à Ordem em 1530; tomada pelos otomanos em ago/1551
     ...perYear(1510, 1529, { r: { "Libya": "Trípoli (Espanha)" }, f: { "Libya": "blank" }, o: { "Libya": "Espanha" } }), /*fixo*/ // conquistada por Pedro Navarro em jul/1510
-    ...perYear(100, 1509, { r: { "Libya": "Tripolitânia (haféssidas)" }, f: { "Libya": "blank" }, o: { "Libya": null } }), /*fixo*/
+    ...perYear(1, 1509, { r: { "Libya": "Tripolitânia (haféssidas)" }, f: { "Libya": "blank" }, o: { "Libya": null } }), /*fixo*/
     ...perYear(1525, 1548, { r: { "Morocco": "Marrocos (dividido entre os wattássidas de Fez e os saadianos de Marrakech)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Fez tomada pelos saadianos em jan/1549
-    ...perYear(100, 1524, { r: { "Morocco": "Sultanato Wattássida (Marrocos)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // saadianos em Marrakech desde 1524–1525
+    ...perYear(1, 1524, { r: { "Morocco": "Sultanato Wattássida (Marrocos)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // saadianos em Marrakech desde 1524–1525
     ...perYear(1529, 1543, { r: { "Ethiopia": "Abissínia (disputada; invasão do Sultanato de Adal)" }, f: { "Ethiopia": "blank" }, o: { "Ethiopia": null } }), /*fixo*/ // Shimbra Kure (1529); Wayna Daga (fev/1543)
-    ...perYear(100, 1541, { r: { "Ireland": "Senhorio da Irlanda (Inglaterra)" }, f: { "Ireland": "blank" }, o: { "Ireland": "Reino da Inglaterra" } }), /*fixo*/ // Reino da Irlanda proclamado em 1542
+    ...perYear(1, 1541, { r: { "Ireland": "Senhorio da Irlanda (Inglaterra)" }, f: { "Ireland": "blank" }, o: { "Ireland": "Reino da Inglaterra" } }), /*fixo*/ // Reino da Irlanda proclamado em 1542
     ...perYear(1526, 1540, { m: [null, null, ["Hungary", "Upper Hungary", "Transylvania", "Banat"]] }), /*fixo*/ // Buda tomada pelos otomanos em ago/1541
     ...perYear(1526, 1540, { r: { "Hungary": "Reino da Hungria (disputado entre João Zápolya e Fernando I)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/ // Mohács, 29/ago/1526
-    ...perYear(100, 1525, { m: [null, null, ["Hungary", "Upper Hungary", "Transylvania", "Banat"]] }), /*fixo*/
-    ...perYear(100, 1525, { r: { "Hungary": "Reino da Hungria" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
+    ...perYear(1, 1525, { m: [null, null, ["Hungary", "Upper Hungary", "Transylvania", "Banat"]] }), /*fixo*/
+    ...perYear(1, 1525, { r: { "Hungary": "Reino da Hungria" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
     ...perYear(1440, 1441, { r: { "Hungary": "Reino da Hungria (guerra de sucessão)" } }), /*fixo*/ // Vladislau I contra Isabel e Ladislau V; paz de Győr em dez/1442
     ...perYear(1541, 1551, { m: [null, null, ["Transylvania", "Banat"]] }), /*fixo*/ // Temesvár tomada pelos otomanos em 1552
     ...perYear(1501, 1537, { r: { "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh (safávida)" }, f: { "Azerbaijani khanates": "blank" }, o: { "Azerbaijani khanates": null } }), /*fixo*/ // Shirvan anexado pelos safávidas em 1538
-    ...perYear(100, 1500, { r: { "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh (Aq Qoyunlu)" }, f: { "Azerbaijani khanates": "blank" }, o: { "Azerbaijani khanates": null } }), /*fixo*/
+    ...perYear(1, 1500, { r: { "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh (Aq Qoyunlu)" }, f: { "Azerbaijani khanates": "blank" }, o: { "Azerbaijani khanates": null } }), /*fixo*/
     ...perYear(1508, 1533, { m: [null, null, ["Persia", "IQ Baghdad"]] }), /*fixo*/ // Bagdá safávida de 1508 a 1534
-    ...perYear(100, 1507, { r: { "IQ Baghdad": "Iraque (Aq Qoyunlu)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
-    ...perYear(100, 1500, { r: { "Persia": "Confederação Aq Qoyunlu" }, f: { "Persia": "blank" } }), /*fixo*/ // Ismail I tomou Tabriz em jul/1501
-    ...perYear(100, 1467, { r: { "Persia": "Confederação Qara Qoyunlu", "IQ Baghdad": "Iraque (Qara Qoyunlu)", "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh (Qara Qoyunlu)" } }), /*fixo*/ // Jahan Shah morto em 10/nov/1467; Uzun Hasan conquista o Irã e o Iraque em 1468
+    ...perYear(1, 1507, { r: { "IQ Baghdad": "Iraque (Aq Qoyunlu)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
+    ...perYear(1, 1500, { r: { "Persia": "Confederação Aq Qoyunlu" }, f: { "Persia": "blank" } }), /*fixo*/ // Ismail I tomou Tabriz em jul/1501
+    ...perYear(1, 1467, { r: { "Persia": "Confederação Qara Qoyunlu", "IQ Baghdad": "Iraque (Qara Qoyunlu)", "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh (Qara Qoyunlu)" } }), /*fixo*/ // Jahan Shah morto em 10/nov/1467; Uzun Hasan conquista o Irã e o Iraque em 1468
     ...perYear(1555, 1557, { m: [null, null, ["British Raj", "Afghanistan"]] }), /*fixo*/ // Kandahar safávida de 1558 a 1595
     ...perYear(1540, 1554, { m: [null, null, ["Kabul", "Afghanistan"]] }), /*fixo*/
     ...perYear(1540, 1554, { r: { "Kabul": "Cabul e Kandahar (mogóis, sob Kamran e Humayun)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/ // Humayun derrotado em Kannauj, 17/mai/1540
@@ -98728,82 +98728,82 @@ export const EVENTS = {
     ...perYear(1522, 1525, { m: [null, null, ["Kabul", "Afghanistan"]] }), /*fixo*/ // Kandahar tomada por Babur em 1522
     ...perYear(1504, 1525, { r: { "Kabul": "Cabul (Babur)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/ // Babur tomou Cabul em 1504
     ...perYear(1501, 1503, { r: { "Kabul": "Cabul (dinastia Arghun)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
-    ...perYear(100, 1500, { r: { "Kabul": "Cabul (timúridas)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
-    ...perYear(100, 1506, { r: { "Afghanistan": "Kandahar (timúridas)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // dinastia Arghun só a partir de Dhu'l-Nun Beg, governador nomeado por Husayn Bayqara (Herat); Wikipedia: Arghun dynasty
+    ...perYear(1, 1500, { r: { "Kabul": "Cabul (timúridas)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
+    ...perYear(1, 1506, { r: { "Afghanistan": "Kandahar (timúridas)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // dinastia Arghun só a partir de Dhu'l-Nun Beg, governador nomeado por Husayn Bayqara (Herat); Wikipedia: Arghun dynasty
     ...perYear(1507, 1521, { r: { "Afghanistan": "Kandahar (dinastia Arghun)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/
     ...perYear(1540, 1554, { r: { "British Raj": "Império Suri" } }), /*fixo*/ // Sher Shah coroado em 17/mai/1540; Humayun venceu em Sirhind (22/jun/1555)
     ...perYear(1526, 1539, { r: { "British Raj": "Império Mogol" } }), /*fixo*/ // Panipat, 21/abr/1526
-    ...perYear(100, 1525, { r: { "British Raj": "Sultanato de Délhi (dinastia Lodi)" } }), /*fixo*/
-    ...perYear(100, 1450, { r: { "British Raj": "Sultanato de Délhi (dinastia Sayyid)" } }), /*fixo*/ // Bahlul Lodi tomou Délhi em 19/abr/1451
+    ...perYear(1, 1525, { r: { "British Raj": "Sultanato de Délhi (dinastia Lodi)" } }), /*fixo*/
+    ...perYear(1, 1450, { r: { "British Raj": "Sultanato de Délhi (dinastia Sayyid)" } }), /*fixo*/ // Bahlul Lodi tomou Délhi em 19/abr/1451
     ...perYear(1540, 1553, { m: [null, null, ["British Raj", "Bengal Subah"]] }), /*fixo*/
     ...perYear(1539, 1539, { r: { "Bengal Subah": "Bengala (Sher Shah Suri)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Chausa, jun/1539
     ...perYear(1538, 1538, { r: { "Bengal Subah": "Bengala (disputada entre Sher Shah e Humayun)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Gaur tomada por Sher Shah em abr/1538 e por Humayun em set/1538
     ...perYear(1554, 1563, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Muhammad Shahi)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/
-    ...perYear(100, 1537, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Hussain Shahi)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/
+    ...perYear(1, 1537, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Hussain Shahi)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/
     ...perYear(1542, 1554, { m: [null, null, ["British Raj", "IN Malwa"]] }), /*fixo*/ // campanha de Sher Shah em Malwa, 1542
-    ...perYear(100, 1564, { r: { "Tibet": "Tibete (Rinpungpa)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/ // Tsangpa desde 1565
+    ...perYear(1, 1564, { r: { "Tibet": "Tibete (Rinpungpa)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/ // Tsangpa desde 1565
     ...perYear(1555, 1561, { r: { "IN Malwa": "Sultanato de Malwa" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
-    ...perYear(100, 1541, { r: { "IN Malwa": "Sultanato de Malwa" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/ // conquistado por Akbar em 1561–1562
+    ...perYear(1, 1541, { r: { "IN Malwa": "Sultanato de Malwa" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/ // conquistado por Akbar em 1561–1562
     ...perYear(1561, 1582, { r: { "Swedish Baltic": "Estônia (disputada; Guerra da Livônia; Reval sueca desde 1561)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/ // Narva e Dorpat russas de 1558 a 1581–1582; Trégua de Plussa, 1583
-    ...perYear(100, 1560, { m: [null, null, ["LV Livonia", "Polish Livonia"]] }), /*fixo*/
+    ...perYear(1, 1560, { m: [null, null, ["LV Livonia", "Polish Livonia"]] }), /*fixo*/
     ...perYear(1267, 1560, { m: [null, null, ["LV Livonia", "Courland"]] }), /*fixo*/
     ...perYear(1227, 1237, { m: [null, null, ["LV Livonia", "Swedish Baltic"]] }), /*fixo*/
     ...perYear(1347, 1560, { m: [null, null, ["LV Livonia", "Swedish Baltic"]] }), /*fixo*/ // Confederação da Livônia dissolvida em 1561
     ...perYear(1572, 1578, { r: { "Netherlands": "Holanda e Zelândia (revolta contra a Espanha)" }, f: { "Netherlands": "blank" }, o: { "Netherlands": null } }), /*fixo*/ // Brielle tomada pelos Mendigos do Mar em 1/abr/1572
     ...perYear(734, 1571, { m: [null, null, ["Belgium", "Netherlands"]] }), /*fixo*/
     ...perYear(1556, 1575, { r: { "Belgium": "Países Baixos Espanhóis" }, f: { "Belgium": "blank" }, o: { "Belgium": "Espanha" } }), /*fixo*/ // abdicação de Carlos V em 1555–1556
-    ...perYear(100, 1555, { r: { "Belgium": "Países Baixos dos Habsburgo" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/
+    ...perYear(1, 1555, { r: { "Belgium": "Países Baixos dos Habsburgo" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/
     ...perYear(1541, 1569, { r: { "Transylvania": "Reino da Hungria Oriental (vassalo otomano)" }, f: { "Transylvania": "blank" }, o: { "Transylvania": "Império Otomano" } }), /*fixo*/ // Tratado de Speyer (1570): João Sigismundo príncipe da Transilvânia
     ...perYear(1525, 1568, { o: { "East Prussia": "Reino da Polônia" } }), /*fixo*/
     ...perYear(1561, 1568, { o: { "Courland": "Grão-Ducado da Lituânia" } }), /*fixo*/ // Pacto de Vilnius, 1561
-    ...perYear(100, 1567, { r: { "IN Rajputana": "Reinos rajputes (Mewar, Marwar, Amber e outros)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/
+    ...perYear(1, 1567, { r: { "IN Rajputana": "Reinos rajputes (Mewar, Marwar, Amber e outros)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/
     ...perYear(1568, 1614, { r: { "IN Rajputana": "Reinos rajputes (disputados; Mewar resiste aos mogóis)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/ // Chittorgarh tomada em 1567–1568; Amar Singh I rendeu-se em 1615
     { y: 1615, y1: 1751, /*fixo*/ m: [null, null, ["British Raj", "IN Rajputana"]] }, // 1752–1817 tributários dos maratas (hist-fixes.mjs)
-    ...perYear(100, 1564, { m: ["Império de Vijayanagara", "blank", ["Carnatic", "Mysore"]], o: { "Carnatic": null } }), /*fixo*/ // batalha de Talikota, 1565
-    ...perYear(100, 1564, { r: { "Philippines": "Reinos e sultanatos locais" }, f: { "Philippines": "blank" }, o: { "Philippines": null } }), /*fixo*/ // Legazpi em Cebu em 1565; Manila em 1571
+    ...perYear(1, 1564, { m: ["Império de Vijayanagara", "blank", ["Carnatic", "Mysore"]], o: { "Carnatic": null } }), /*fixo*/ // batalha de Talikota, 1565
+    ...perYear(1, 1564, { r: { "Philippines": "Reinos e sultanatos locais" }, f: { "Philippines": "blank" }, o: { "Philippines": null } }), /*fixo*/ // Legazpi em Cebu em 1565; Manila em 1571
     ...perYear(1564, 1564, { r: { "Florida": "Flórida (Forte Caroline, colônia francesa)" }, f: { "Florida": "blank" }, o: { "Florida": null } }), /*fixo*/ // Fort Caroline destruído por Menéndez em set/1565; Santo Agostinho fundada em 1565
-    ...perYear(100, 1563, { r: { "Florida": null } }), /*fixo*/
-    ...perYear(100, 1556, { m: [null, null, ["CN Guangdong", "Macau"]] }), /*fixo*/ // portugueses em Macau desde 1557
+    ...perYear(1, 1563, { r: { "Florida": null } }), /*fixo*/
+    ...perYear(1, 1556, { m: [null, null, ["CN Guangdong", "Macau"]] }), /*fixo*/ // portugueses em Macau desde 1557
     ...perYear(1570, 1570, { r: { "Cyprus": "Chipre (disputado; invasão otomana)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // Nicósia caiu em 9/set/1570; Famagusta resistiu até ago/1571
-    ...perYear(100, 1569, { r: { "Cyprus": "Reino de Chipre (Veneza)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": "República de Veneza" } }), /*fixo*/ // veneziano desde 1489
+    ...perYear(1, 1569, { r: { "Cyprus": "Reino de Chipre (Veneza)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": "República de Veneza" } }), /*fixo*/ // veneziano desde 1489
     ...perYear(1574, 1575, { r: { "Bengal Subah": "Bengala (disputada; conquista mogol do sultanato Karrani)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Tanda tomada em 25/set/1574; Daud Khan morto após Rajmahal, 12/jul/1576
     ...perYear(1574, 1575, { r: { "Orissa": "Orissa (sultanato Karrani)" }, f: { "Orissa": "blank" }, o: { "Orissa": null } }), /*fixo*/
     ...perYear(1564, 1573, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Karrani)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Orissa anexada em 1568
-    ...perYear(100, 1567, { r: { "Orissa": "Reino de Orissa (Gajapati)" }, f: { "Orissa": "blank" }, o: { "Orissa": null } }), /*fixo*/
-    ...perYear(100, 1585, { r: { "Kashmir": "Sultanato da Caxemira" }, f: { "Kashmir": "blank" }, o: { "Kashmir": null } }), /*fixo*/ // anexado pelos mogóis em 1586 (Yusuf Shah Chak levado a Akbar em abr/1586)
+    ...perYear(1, 1567, { r: { "Orissa": "Reino de Orissa (Gajapati)" }, f: { "Orissa": "blank" }, o: { "Orissa": null } }), /*fixo*/
+    ...perYear(1, 1585, { r: { "Kashmir": "Sultanato da Caxemira" }, f: { "Kashmir": "blank" }, o: { "Kashmir": null } }), /*fixo*/ // anexado pelos mogóis em 1586 (Yusuf Shah Chak levado a Akbar em abr/1586)
     ...perYear(1576, 1591, { r: { "Orissa": "Orissa (chefes afegãos)" }, f: { "Orissa": "blank" }, o: { "Orissa": null } }), /*fixo*/ // Qutlu Khan Lohani e Nasir Khan; conquista mogol concluída em 1592
     ...perYear(1574, 1612, { r: { "Tunisia": "Túnis (eialete otomano)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": "Império Otomano" } }), /*fixo*/ // La Goleta e Túnis tomadas em ago–set/1574; beis muraditas desde 1613
     ...perYear(1573, 1573, { r: { "Tunisia": "Reino Haféssida de Túnis (vassalo da Espanha)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // Dom João da Áustria retomou Túnis em out/1573
     ...perYear(1569, 1572, { r: { "Tunisia": "Túnis (ocupação otomana)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // tomada por Uluj Ali em 1569
     ...perYear(1535, 1568, { r: { "Tunisia": "Reino Haféssida de Túnis (vassalo da Espanha)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // Carlos V restaurou Hasan em 1535
-    ...perYear(100, 1533, { r: { "Tunisia": "Reino Haféssida de Túnis" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/
+    ...perYear(1, 1533, { r: { "Tunisia": "Reino Haféssida de Túnis" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/
     ...perYear(1534, 1534, { r: { "Tunisia": "Túnis (ocupação otomana)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // Barba-Ruiva tomou Túnis em ago/1534
-    ...perYear(100, 1572, { r: { "IN Gujarat": "Sultanato de Guzerate" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // conquista mogol concluída em 1573
+    ...perYear(1, 1572, { r: { "IN Gujarat": "Sultanato de Guzerate" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // conquista mogol concluída em 1573
     { y: 1573, /*fixo*/ m: [null, null, ["British Raj", "IN Gujarat"]] },
     ...perYear(1236, 1437, { m: [null, null, ["RU Astrakhan", "RU Kazan"]] }), /*fixo*/ // Canato de Cazã fundado por Ulugh Muhammad em 1438
     ...perYear(1438, 1551, { r: { "RU Kazan": "Canato de Cazã" }, f: { "RU Kazan": "blank" }, o: { "RU Kazan": null } }), /*fixo*/
     { y: 1552, /*fixo*/ m: [null, null, ["Russian Empire", "RU Kazan"]] }, // Cazã tomada por Ivã IV em out/1552
-    ...perYear(100, 1440, { m: [null, null, ["RU Astrakhan", "Crimea"]] }), /*fixo*/ // Canato da Crimeia fundado em 1441 (Hacı I Giray)
+    ...perYear(1, 1440, { m: [null, null, ["RU Astrakhan", "Crimea"]] }), /*fixo*/ // Canato da Crimeia fundado em 1441 (Hacı I Giray)
     ...perYear(1435, 1465, { r: { "RU Astrakhan": "Grande Horda" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // Canato de Astracã fundado em 1466; a Grande Horda (Sarai) dura até 1502, não separada depois de 1466
-    ...perYear(100, 1434, { r: { "RU Astrakhan": "Horda de Ouro" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // Küchük Muhammad cã em 1435
+    ...perYear(1, 1434, { r: { "RU Astrakhan": "Horda de Ouro" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // Küchük Muhammad cã em 1435
     ...perYear(1466, 1555, { r: { "RU Astrakhan": "Canato de Astracã" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/
     { y: 1556, /*fixo*/ m: [null, null, ["Russian Empire", "RU Astrakhan"]] }, // anexado em 1556
-    ...perYear(100, 1556, { r: { "RU Bashkiria": "Bashkíria (tribos bashkires)" }, f: { "RU Bashkiria": "blank" }, o: { "RU Bashkiria": null } }), /*fixo*/
+    ...perYear(1, 1556, { r: { "RU Bashkiria": "Bashkíria (tribos bashkires)" }, f: { "RU Bashkiria": "blank" }, o: { "RU Bashkiria": null } }), /*fixo*/
     { y: 1557, /*fixo*/ m: [null, null, ["Russian Empire", "RU Bashkiria"]] }, // bashkires aceitam a suserania russa (1554–1557)
     ...perYear(1480, 1556, { r: { "RU Nogai": "Horda Nogai" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/ // Wikipedia: Nogai Horde, estabelecida em 1480
-    ...perYear(100, 1479, { r: { "RU Nogai": "Mangits (beis nogais da dinastia de Edigu)" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/ // Edigu fundou a dinastia nogai na década de 1390; a Horda Nogai como Estado só em 1480
+    ...perYear(1, 1479, { r: { "RU Nogai": "Mangits (beis nogais da dinastia de Edigu)" }, f: { "RU Nogai": "blank" }, o: { "RU Nogai": null } }), /*fixo*/ // Edigu fundou a dinastia nogai na década de 1390; a Horda Nogai como Estado só em 1480
     { y: 1557, /*fixo*/ m: [null, null, ["Russian Empire", "RU Nogai"]] }, // Grande Horda Nogai vassala de Moscou desde 1557
     ...perYear(1568, 1589, { r: { "Imperial Japan": "Japão (unificação por Oda Nobunaga e Toyotomi Hideyoshi)" } }), /*fixo*/ // Nobunaga em Quioto em 1568; cerco de Odawara em 1590
-    ...perYear(100, 1466, { r: { "Imperial Japan": "Japão (xogunato Ashikaga)" } }), /*fixo*/ // período Sengoku a partir da Guerra Ōnin (1467)
+    ...perYear(1, 1466, { r: { "Imperial Japan": "Japão (xogunato Ashikaga)" } }), /*fixo*/ // período Sengoku a partir da Guerra Ōnin (1467)
     ...perYear(1467, 1567, { r: { "Imperial Japan": "Japão (período Sengoku)" } }), /*fixo*/
     ...perYear(1510, 1587, { m: [null, null, ["Persia", "Herat"]] }), /*fixo*/ // Herat safávida desde 1510; tomada pelos uzbeques em 1588
-    ...perYear(100, 1586, { r: { "ID Java": "Java (reinos e sultanatos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/
+    ...perYear(1, 1586, { r: { "ID Java": "Java (reinos e sultanatos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/
     ...perYear(1582, 1582, { m: [null, null, ["Congress Poland", "LV Livonia"]] }), /*fixo*/ // Trégua de Jam Zapolski, jan/1582
     ...perYear(1558, 1581, { r: { "LV Livonia": "Livônia (disputada; Guerra da Livônia)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // invasão russa em 1558; Confederação dissolvida em 1561
-    ...perYear(100, 1557, { r: { "LV Livonia": "Confederação da Livônia" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/
+    ...perYear(1, 1557, { r: { "LV Livonia": "Confederação da Livônia" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/
     ...perYear(1502, 1582, { r: { "Newfoundland": "Terra Nova (pesqueiros sazonais europeus)" }, f: { "Newfoundland": "blank" }, o: { "Newfoundland": null } }), /*fixo*/ // posse tomada por Humphrey Gilbert em 1583
     ...perYear(1478, 1580, { m: [null, null, ["Russian Empire", "RU Ingria"]] }), /*fixo*/ // Ivangorod e Koporye tomadas pelos suecos em 1581
-    ...perYear(100, 1579, { r: { "Portugal": "Reino de Portugal" } }), /*fixo*/ // anexado por Filipe II após Alcântara (ago/1580)
+    ...perYear(1, 1579, { r: { "Portugal": "Reino de Portugal" } }), /*fixo*/ // anexado por Filipe II após Alcântara (ago/1580)
     ...perYear(1581, 1587, { r: { "Netherlands": "Províncias Unidas (revolta contra a Espanha)" }, f: { "Netherlands": "blank" }, o: { "Netherlands": null } }), /*fixo*/ // Ato de Abjuração em 26/jul/1581; república desde 1588
     ...perYear(1579, 1580, { r: { "Netherlands": "União de Utrecht (revolta contra a Espanha)" }, f: { "Netherlands": "blank" }, o: { "Netherlands": null } }), /*fixo*/ // União de Utrecht, 23/jan/1579
     ...perYear(1576, 1584, { r: { "Belgium": "Países Baixos Espanhóis (disputados; revolta holandesa)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/ // Antuérpia retomada por Farnese em ago/1585
@@ -98814,39 +98814,39 @@ export const EVENTS = {
     ...perYear(1501, 1577, { m: [null, null, ["Persia", "Erivan"]] }), /*fixo*/
     ...perYear(1578, 1589, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (disputados; guerra otomano-safávida)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Tiflis tomada pelos otomanos em ago/1578
     ...perYear(1555, 1577, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos da Pérsia)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Pérsia" } }), /*fixo*/ // Paz de Amásia, 1555
-    ...perYear(100, 1581, { r: { "RU Sibir": "Canato de Sibir" }, f: { "RU Sibir": "blank" }, o: { "RU Sibir": null } }), /*fixo*/
+    ...perYear(1, 1581, { r: { "RU Sibir": "Canato de Sibir" }, f: { "RU Sibir": "blank" }, o: { "RU Sibir": null } }), /*fixo*/
     ...perYear(1428, 1467, { m: ["Canato Uzbeque (Abu'l-Khayr)", "blank", ["Kazakh Middle", "RU Sibir"]], o: { "Kazakh Middle": null } }), /*fixo*/ // Abu'l-Khayr Khan 1428–1468 (capital Sighnaq desde 1446); Ibak independente em Chimgi-Tura em 1468; Canato Cazaque (1465) não separado até 1468
     ...perYear(1582, 1597, { r: { "RU Sibir": "Canato de Sibir (disputado; conquista russa)" }, f: { "RU Sibir": "blank" }, o: { "RU Sibir": null } }), /*fixo*/ // Qashliq tomada por Yermak em 26/out/1582; Tyumen (1586), Tobolsk (1587)
     { y: 1598, /*fixo*/ m: [null, null, ["Russian Empire", "RU Sibir"]] }, // Kuchum derrotado em ago/1598
-    ...perYear(100, 1603, { r: { "RU Tomsk": null } }), /*fixo*/ // Tomsk fundada em 1604
+    ...perYear(1, 1603, { r: { "RU Tomsk": null } }), /*fixo*/ // Tomsk fundada em 1604
     { y: 1604, /*fixo*/ m: [null, null, ["Russian Empire", "RU Tomsk"]] },
-    ...perYear(100, 1618, { r: { "RU Yenisei": null } }), /*fixo*/ // Yeniseysk em 1619; Krasnoyarsk em 1628
+    ...perYear(1, 1618, { r: { "RU Yenisei": null } }), /*fixo*/ // Yeniseysk em 1619; Krasnoyarsk em 1628
     { y: 1619, /*fixo*/ m: [null, null, ["Russian Empire", "RU Yenisei"]] },
-    ...perYear(100, 1629, { r: { "RU Irkutsk": null } }), /*fixo*/ // Ilimsk em 1630; Bratsk em 1631
+    ...perYear(1, 1629, { r: { "RU Irkutsk": null } }), /*fixo*/ // Ilimsk em 1630; Bratsk em 1631
     { y: 1630, /*fixo*/ m: [null, null, ["Russian Empire", "RU Irkutsk"]] },
-    ...perYear(100, 1631, { r: { "RU Yakutia": null } }), /*fixo*/ // Yakutsk fundada por Beketov em 1632
+    ...perYear(1, 1631, { r: { "RU Yakutia": null } }), /*fixo*/ // Yakutsk fundada por Beketov em 1632
     { y: 1632, /*fixo*/ m: [null, null, ["Russian Empire", "RU Yakutia"]] },
-    ...perYear(100, 1646, { r: { "RU Okhotsk": null } }), /*fixo*/ // Okhotsk fundada por Moskvitin em 1647
+    ...perYear(1, 1646, { r: { "RU Okhotsk": null } }), /*fixo*/ // Okhotsk fundada por Moskvitin em 1647
     { y: 1647, /*fixo*/ m: [null, null, ["Russian Empire", "RU Okhotsk"]] },
     ...perYear(1594, 1596, { r: { "Ceylon": "Reino de Kotte (Dharmapala, sob proteção portuguesa)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Sitawaka saqueada em 1594; Kotte cedido a Portugal com a morte de Dharmapala, 27/mai/1597
     ...perYear(1565, 1593, { r: { "Ceylon": "Ceilão (disputado; Sitawaka contra Kotte e os portugueses)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Kotte abandonada em 1565; Dharmapala em Colombo
     ...perYear(1538, 1564, { r: { "Ceylon": "Reinos de Kotte (aliado dos portugueses) e Sitawaka" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Raigama anexada por Sitawaka em 1538
     ...perYear(1521, 1537, { r: { "Ceylon": "Reinos de Kotte, Sitawaka e Raigama" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // partilha de Vijayabahu, 1521
-    ...perYear(100, 1520, { r: { "Ceylon": "Reino de Kotte" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/
-    ...perYear(100, 1468, { m: [null, null, ["Ceylon", "Kandy"]] }), /*fixo*/ // Reino de Kandy fundado em 1469 (Wikipedia: Kingdom of Kandy)
+    ...perYear(1, 1520, { r: { "Ceylon": "Reino de Kotte" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/
+    ...perYear(1, 1468, { m: [null, null, ["Ceylon", "Kandy"]] }), /*fixo*/ // Reino de Kandy fundado em 1469 (Wikipedia: Kingdom of Kandy)
     ...perYear(1554, 1590, { r: { "Sind": "Sind (dinastia Tarkhan)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/ // Baixo Sind conquistado pelos mogóis em 1591
     ...perYear(1520, 1553, { r: { "Sind": "Sind (dinastia Arghun)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/ // Thatta saqueada por Shah Beg em 1520
-    ...perYear(100, 1519, { r: { "Sind": "Sind (dinastia Samma)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/
+    ...perYear(1, 1519, { r: { "Sind": "Sind (dinastia Samma)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/
     ...perYear(1575, 1595, { r: { "Maratha": "Decão ocidental (dividido entre Ahmadnagar e Bijapur)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Berar anexado por Ahmadnagar em 1574; cedido aos mogóis em 1596
     ...perYear(1518, 1574, { r: { "Maratha": "Decão ocidental (dividido entre Ahmadnagar, Bijapur e Berar)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
-    ...perYear(100, 1517, { r: { "Maratha": "Decão ocidental (sultanato bahmani em desintegração)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
+    ...perYear(1, 1517, { r: { "Maratha": "Decão ocidental (sultanato bahmani em desintegração)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
     ...perYear(1571, 1596, { r: { "North Yemen": "Iêmen (eialete otomano)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": "Império Otomano" } }), /*fixo*/ // revolta de al-Qasim em 1597
     ...perYear(1567, 1570, { r: { "North Yemen": "Iêmen (disputado; revolta zaidita de al-Mutahhar)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
     ...perYear(1547, 1566, { r: { "North Yemen": "Iêmen (eialete otomano)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": "Império Otomano" } }), /*fixo*/
     ...perYear(1581, 1589, { r: { "RU Ingria": "Íngria (ocupação sueca)" }, f: { "RU Ingria": "blank" }, o: { "RU Ingria": null } }), /*fixo*/ // Ivangorod, Yam e Koporye suecas de 1581 até a guerra de 1590
     ...perYear(1544, 1599, { r: { "Canada": null } }), /*fixo*/ // Charlesbourg-Royal abandonado em 1543; posto de Tadoussac em 1600
     ...perYear(1541, 1543, { r: { "Canada": "Nova França (Charlesbourg-Royal)" }, f: { "Canada": "h:fr_bourbon" }, o: { "Canada": "França" } }), /*fixo*/ // Cartier e Roberval, 1541–1543
-    ...perYear(100, 1540, { r: { "Canada": null } }), /*fixo*/
+    ...perYear(1, 1540, { r: { "Canada": null } }), /*fixo*/
     ...perYear(1558, 1595, { r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // Mae Ku rendeu-se em 2/abr/1558; independência em 1596
     ...perYear(1592, 1597, { r: { "Korea": "Reino de Joseon (disputado; invasão japonesa)" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/ // Guerra Imjin, 23/mai/1592 – 16/dez/1598
     ...perYear(1533, 1591, { r: { "French Indochina": "Đại Việt (disputado; dinastia Mạc no norte e Lê restaurada no sul)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Thăng Long retomada pelos Lê/Trịnh em 1592
@@ -98854,8 +98854,8 @@ export const EVENTS = {
     ...perYear(1599, 1599, { r: { "Transylvania": "Principado da Transilvânia (Miguel, o Valente, governador imperial)" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), /*fixo*/ // batalha de Sellenberk, 28/out/1599
     ...perYear(1595, 1598, { r: { "Transylvania": "Principado da Transilvânia (aliado dos Habsburgo)" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), /*fixo*/ // Segismundo Báthory na Liga Santa desde 1595
     ...perYear(1570, 1594, { r: { "Transylvania": "Principado da Transilvânia (vassalo otomano)" }, f: { "Transylvania": "blank" }, o: { "Transylvania": "Império Otomano" } }), /*fixo*/
-    ...perYear(100, 1597, { r: { "Duchy of Modena": "Ducado de Ferrara, Módena e Reggio (Este)" } }), /*fixo*/ // Ferrara devolvida aos Estados Papais em 1598
-    ...perYear(100, 1629, { r: { "Mosquito Coast": "Costa dos Mosquitos (misquitos)" }, f: { "Mosquito Coast": "blank" }, o: { "Mosquito Coast": null } }), /*fixo*/ // entidade de organização incerta no início do séc. XVII; contato inglês desde c. 1630
+    ...perYear(1, 1597, { r: { "Duchy of Modena": "Ducado de Ferrara, Módena e Reggio (Este)" } }), /*fixo*/ // Ferrara devolvida aos Estados Papais em 1598
+    ...perYear(1, 1629, { r: { "Mosquito Coast": "Costa dos Mosquitos (misquitos)" }, f: { "Mosquito Coast": "blank" }, o: { "Mosquito Coast": null } }), /*fixo*/ // entidade de organização incerta no início do séc. XVII; contato inglês desde c. 1630
     ...perYear(1521, 1601, { r: { "Bahrain": "Bahrein (Reino de Ormuz, vassalo de Portugal)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // domínio português de 1521 a 1602
     ...perYear(1600, 1604, { r: { "Transylvania": "Principado da Transilvânia (disputado; controlado pelos Habsburgo)" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), /*fixo*/ // Miguel, o Valente (1599–1600) e Giorgio Basta em nome de Rodolfo II (1600–1604)
     ...perYear(1605, 1605, { r: { "Transylvania": "Principado da Transilvânia (revolta de Bocskai)" }, f: { "Transylvania": "blank" }, o: { "Transylvania": null } }), /*fixo*/ // Bocskai eleito príncipe em 21/fev/1605
@@ -98866,9 +98866,9 @@ export const EVENTS = {
     ...perYear(1603, 1603, { r: { "Erivan": "Erivã (disputada; cerco persa)" }, f: { "Erivan": "blank" }, o: { "Erivan": null } }), /*fixo*/ // cerco desde 15/nov/1603; tomada em jun/1604
     ...perYear(1604, 1605, { m: [null, null, ["Ottoman Empire", "Azerbaijani khanates"]] }), /*fixo*/ // Shirvan reconquistado pelos safávidas em jun/1606
     ...perYear(1590, 1602, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti (vassalos otomanos)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": "Império Otomano" } }), /*fixo*/ // Tbilisi tomada pelos safávidas em 1603
-    ...perYear(100, 1606, { r: { "United States of America": null } }), /*fixo*/ // Jamestown fundada em mai/1607
+    ...perYear(1, 1606, { r: { "United States of America": null } }), /*fixo*/ // Jamestown fundada em mai/1607
     ...perYear(1583, 1609, { r: { "Newfoundland": "Terra Nova (pesqueiros sazonais; reivindicada pela Inglaterra)" }, f: { "Newfoundland": "blank" }, o: { "Newfoundland": null } }), /*fixo*/ // colônia de Cuper's Cove em 1610
-    ...perYear(100, 1603, { r: { "Nova Scotia": null, "Cape Breton": null } }), /*fixo*/ // ilha de Sainte-Croix em 1604; Port-Royal em 1605
+    ...perYear(1, 1603, { r: { "Nova Scotia": null, "Cape Breton": null } }), /*fixo*/ // ilha de Sainte-Croix em 1604; Port-Royal em 1605
     ...perYear(1607, 1609, { r: { "Nova Scotia": "Acádia (micmacs; reivindicada pela França)" }, f: { "Nova Scotia": "blank" }, o: { "Nova Scotia": null } }), /*fixo*/ // Port-Royal abandonada no verão de 1607; restabelecida em 1610
     ...perYear(1600, 1607, { r: { "Canada": "Nova França (posto de Tadoussac)" } }), /*fixo*/ // Quebec fundada em jul/1608
     ...perYear(1610, 1611, { r: { "Russian Empire": "Czarado da Rússia (Tempo das Dificuldades; Moscou ocupada pela Polônia-Lituânia)" } }), /*fixo*/ // guarnição polonesa no Kremlin de set/1610 a nov/1612
@@ -98876,8 +98876,8 @@ export const EVENTS = {
     ...perYear(1620, 1669, { r: { "Ashanti": "Estados akan (Denkyira, Akwamu e outros)" }, f: { "Ashanti": "blank" }, o: { "Ashanti": null } }), /*fixo*/ // Kumasi e a união axanti só a partir de c. 1670
     ...perYear(1569, 1617, { r: { "Germany": "Eleitorado de Brandemburgo", "East Prussia": "Ducado da Prússia (feudo polonês)" }, f: { "Germany": "blank", "East Prussia": "blank" }, o: { "Germany": null, "East Prussia": "República das Duas Nações" } }), /*fixo*/
     ...perYear(1525, 1568, { r: { "Germany": "Eleitorado de Brandemburgo", "East Prussia": "Ducado da Prússia (feudo polonês)" }, f: { "Germany": "blank", "East Prussia": "blank" }, o: { "Germany": null, "East Prussia": "Reino da Polônia" } }), /*fixo*/
-    ...perYear(100, 1524, { r: { "Germany": "Eleitorado de Brandemburgo", "East Prussia": "Estado da Ordem Teutônica (vassalo da Polônia)" }, f: { "Germany": "blank", "East Prussia": "blank" }, o: { "Germany": null, "East Prussia": null } }), /*fixo*/ // secularizado em abr/1525 (Tratado de Cracóvia) // Prússia herdada pelo eleitor João Sigismundo em ago/1618
-    ...perYear(100, 1465, { r: { "East Prussia": "Estado da Ordem Teutônica" } }), /*fixo*/ // vassalo da Polônia pela Segunda Paz de Thorn (19/out/1466)
+    ...perYear(1, 1524, { r: { "Germany": "Eleitorado de Brandemburgo", "East Prussia": "Estado da Ordem Teutônica (vassalo da Polônia)" }, f: { "Germany": "blank", "East Prussia": "blank" }, o: { "Germany": null, "East Prussia": null } }), /*fixo*/ // secularizado em abr/1525 (Tratado de Cracóvia) // Prússia herdada pelo eleitor João Sigismundo em ago/1618
+    ...perYear(1, 1465, { r: { "East Prussia": "Estado da Ordem Teutônica" } }), /*fixo*/ // vassalo da Polônia pela Segunda Paz de Thorn (19/out/1466)
     ...perYear(1590, 1611, { m: [null, null, ["Russian Empire", "RU Ingria"]] }), /*fixo*/
     ...perYear(1612, 1616, { r: { "RU Ingria": "Íngria (ocupação sueca)" }, f: { "RU Ingria": "blank" }, o: { "RU Ingria": null } }), /*fixo*/ // Ivangorod, Yam e Koporye tomadas em 1612
     ...perYear(1617, 1702, { m: [null, null, ["Sweden–Norway", "RU Ingria"]] }), /*fixo*/ // Tratado de Stolbovo, 27/fev/1617
@@ -98887,13 +98887,13 @@ export const EVENTS = {
     ...perYear(1611, 1616, { r: { "RU Novgorod": "Novgorod (ocupação sueca)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // tomada em jul/1611; devolvida em Stolbovo (1617)
     { y: 1617, /*fixo*/ m: [null, null, ["Russian Empire", "RU Novgorod"]] },
     ...perYear(938, 1620, { m: [null, null, ["Manchu Empire", "CN Liaodong"]] }), // Dezesseis Prefeituras cedidas aos Liao em 938 /*fixo*/ // Liaodong ming até a conquista de Nurhaci (Shenyang e Liaoyang, 1621)
-    ...perYear(100, 1611, { m: [null, null, ["Kingdom of Brazil", "Maranhao"]] }), /*fixo*/
+    ...perYear(1, 1611, { m: [null, null, ["Kingdom of Brazil", "Maranhao"]] }), /*fixo*/
     ...perYear(1615, 1620, { m: [null, null, ["Kingdom of Brazil", "Maranhao"]] }), /*fixo*/ // Estado do Maranhão criado em 1621
     ...perYear(1612, 1614, { r: { "Maranhao": "França Equinocial (São Luís)" }, f: { "Maranhao": "h:fr_bourbon" }, o: { "Maranhao": "França" } }), /*fixo*/ // fundada em set/1612; rendida aos portugueses em nov/1615
     ...perYear(1583, 1620, { m: [null, null, ["Congress Poland", "LV Livonia"]] }), /*fixo*/ // Riga tomada pelos suecos em set/1621
     ...perYear(1621, 1624, { r: { "LV Livonia": "Livônia (disputada; Riga sueca desde 1621)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // resto da Livônia conquistado em 1625–1626
     { y: 1625, /*fixo*/ m: [null, null, ["Swedish Baltic", "LV Livonia"]] },
-    ...perYear(100, 1623, { r: { "Saint Kitts and Nevis": null }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/ // Thomas Warner funda a colônia inglesa em jan/1624
+    ...perYear(1, 1623, { r: { "Saint Kitts and Nevis": null }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/ // Thomas Warner funda a colônia inglesa em jan/1624
     ...perYear(1624, 1624, { r: { "Saint Kitts and Nevis": "São Cristóvão (Inglaterra)" }, f: { "Saint Kitts and Nevis": "h:england" }, o: { "Saint Kitts and Nevis": "Reino da Inglaterra" } }), /*fixo*/
     ...perYear(1625, 1627, { r: { "Saint Kitts and Nevis": "São Cristóvão (dividida entre Inglaterra e França)" }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/ // franceses de d'Esnambuc em 1625; partilha de 1627
     ...perYear(1628, 1665, { r: { "Saint Kitts and Nevis": "São Cristóvão (dividida entre Inglaterra e França) e Névis (Inglaterra)" }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/ // Névis colonizada em 1628
@@ -98903,21 +98903,21 @@ export const EVENTS = {
     ...perYear(1697, 1701, { r: { "Saint Kitts and Nevis": "São Cristóvão (dividida entre Inglaterra e França) e Névis (Inglaterra)" }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/
     ...perYear(1707, 1712, { r: { "Saint Kitts and Nevis": "São Cristóvão (parte francesa ocupada pela Grã-Bretanha) e Névis" }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/
     ...perYear(1702, 1706, { r: { "Saint Kitts and Nevis": "São Cristóvão (parte francesa ocupada pela Inglaterra) e Névis" }, f: { "Saint Kitts and Nevis": "blank" }, o: { "Saint Kitts and Nevis": null } }), /*fixo*/ // cedida à Grã-Bretanha em Utrecht (1713)
-    ...perYear(100, 1626, { r: { "British West Indies": null }, f: { "British West Indies": "blank" }, o: { "British West Indies": null } }), /*fixo*/ // Barbados colonizada em fev/1627
+    ...perYear(1, 1626, { r: { "British West Indies": null }, f: { "British West Indies": "blank" }, o: { "British West Indies": null } }), /*fixo*/ // Barbados colonizada em fev/1627
     ...perYear(1509, 1654, { r: { "JM Jamaica": "Jamaica (Espanha)" }, f: { "JM Jamaica": "blank" }, o: { "JM Jamaica": "Espanha" } }), /*fixo*/
     ...perYear(1655, 1659, { r: { "JM Jamaica": "Jamaica (ocupação inglesa)" }, f: { "JM Jamaica": "h:england" }, o: { "JM Jamaica": null } }), /*fixo*/ // invasão inglesa em mai/1655; espanhóis expulsos em 1660
     { y: 1660, /*fixo*/ m: [null, null, ["British West Indies", "JM Jamaica"]] }, // cedida pelo Tratado de Madri (1670)
-    ...perYear(100, 1669, { r: { "KY Cayman": null }, f: { "KY Cayman": "blank" }, o: { "KY Cayman": null } }), /*fixo*/
+    ...perYear(1, 1669, { r: { "KY Cayman": null }, f: { "KY Cayman": "blank" }, o: { "KY Cayman": null } }), /*fixo*/
     { y: 1670, /*fixo*/ m: [null, null, ["British West Indies", "KY Cayman"]] }, // Tratado de Madri (1670)
-    ...perYear(100, 1680, { r: { "TC Turks": null }, f: { "TC Turks": "blank" }, o: { "TC Turks": null } }), /*fixo*/
+    ...perYear(1, 1680, { r: { "TC Turks": null }, f: { "TC Turks": "blank" }, o: { "TC Turks": null } }), /*fixo*/
     { y: 1681, /*fixo*/ m: [null, null, ["British West Indies", "TC Turks"]] }, // salineiros das Bermudas desde 1681
-    ...perYear(100, 1647, { r: { "VG Virgin": null }, f: { "VG Virgin": "blank" }, o: { "VG Virgin": null } }), /*fixo*/
+    ...perYear(1, 1647, { r: { "VG Virgin": null }, f: { "VG Virgin": "blank" }, o: { "VG Virgin": null } }), /*fixo*/
     ...perYear(1648, 1671, { r: { "VG Virgin": "Tortola (Holanda)" }, f: { "VG Virgin": "blank" }, o: { "VG Virgin": "República das Sete Províncias Unidas" } }), /*fixo*/ // holandeses de 1648; ingleses em 1672
     { y: 1672, /*fixo*/ m: [null, null, ["British West Indies", "VG Virgin"]] },
     ...perYear(1629, 1631, { r: { "Canada": "Nova França (ocupação inglesa)" }, f: { "Canada": "h:england" }, o: { "Canada": null } }), /*fixo*/ // Quebec rendida aos Kirke em jul/1629; devolvida em jul/1632 (Saint-Germain-en-Laye)
     ...perYear(1629, 1631, { r: { "Nova Scotia": "Acádia (disputada; colônia escocesa de Port-Royal)" }, f: { "Nova Scotia": "blank" }, o: { "Nova Scotia": null } }), /*fixo*/ // Charles Fort escocês de 1629 a 1632
-    ...perYear(100, 1631, { r: { "Antigua and Barbuda": null }, f: { "Antigua and Barbuda": "blank" }, o: { "Antigua and Barbuda": null } }), /*fixo*/ // colonos ingleses de São Cristóvão em 1632
-    ...perYear(100, 1631, { r: { "Montserrat": null }, f: { "Montserrat": "blank" }, o: { "Montserrat": null } }), /*fixo*/ // colonos irlandeses e ingleses em 1632
+    ...perYear(1, 1631, { r: { "Antigua and Barbuda": null }, f: { "Antigua and Barbuda": "blank" }, o: { "Antigua and Barbuda": null } }), /*fixo*/ // colonos ingleses de São Cristóvão em 1632
+    ...perYear(1, 1631, { r: { "Montserrat": null }, f: { "Montserrat": "blank" }, o: { "Montserrat": null } }), /*fixo*/ // colonos irlandeses e ingleses em 1632
     ...perYear(1527, 1633, { r: { "Netherlands Antilles": "Curaçao, Aruba e Bonaire (Espanha)" }, f: { "Netherlands Antilles": "blank" }, o: { "Netherlands Antilles": "Espanha" } }), /*fixo*/ // tomadas pela Companhia das Índias Ocidentais em ago/1634
     ...perYear(1597, 1628, { r: { "North Yemen": "Iêmen (eialete otomano; revolta zaidita)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": "Império Otomano" } }), /*fixo*/ // al-Mansur al-Qasim em armas desde 1597
     ...perYear(1629, 1635, { r: { "North Yemen": "Iêmen (disputado; qasímidas contra os otomanos)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/ // Sanaa qasímida em 1629; otomanos deixam o Iêmen em 1635–1636
@@ -98929,35 +98929,35 @@ export const EVENTS = {
     ...perYear(1647, 1647, { r: { "Two Sicilies": "Nápoles (disputado; República Napolitana)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // revolta de Masaniello em jul/1647; república em 22/out/1647; Espanha retoma a cidade em abr/1648
     ...perYear(1641, 1647, { r: { "Angola PT": "Angola (disputada; Luanda holandesa, Massangano portuguesa)" }, f: { "Angola PT": "blank" }, o: { "Angola PT": null } }), /*fixo*/ // Luanda tomada pelos holandeses em ago/1641; retomada em ago/1648
     ...perYear(1641, 1647, { r: { "Sao Tome": "São Tomé e Príncipe (disputado; ocupação holandesa)" }, f: { "Sao Tome": "blank" }, o: { "Sao Tome": null } }), /*fixo*/ // holandeses de out/1641 a 1648
-    ...perYear(100, 1630, { r: { "Saint Martin": null }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": null } }), /*fixo*/
+    ...perYear(1, 1630, { r: { "Saint Martin": null }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": null } }), /*fixo*/
     ...perYear(1631, 1632, { r: { "Saint Martin": "São Martinho (Holanda)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "República das Sete Províncias Unidas" } }), /*fixo*/ // forte holandês de 1631; tomado pela Espanha em 1633
-    ...perYear(100, 1634, { r: { "Guadeloupe": "Caribes" }, f: { "Guadeloupe": "blank" }, o: { "Guadeloupe": null } }), /*fixo*/ // colonos franceses em jun/1635
-    ...perYear(100, 1634, { r: { "Martinique": "Caribes" }, f: { "Martinique": "blank" }, o: { "Martinique": null } }), /*fixo*/ // Saint-Pierre fundada em set/1635
-    ...perYear(100, 1642, { r: { "French Guiana": null }, f: { "French Guiana": "blank" }, o: { "French Guiana": null } }), /*fixo*/ // Caiena fundada em 1643
+    ...perYear(1, 1634, { r: { "Guadeloupe": "Caribes" }, f: { "Guadeloupe": "blank" }, o: { "Guadeloupe": null } }), /*fixo*/ // colonos franceses em jun/1635
+    ...perYear(1, 1634, { r: { "Martinique": "Caribes" }, f: { "Martinique": "blank" }, o: { "Martinique": null } }), /*fixo*/ // Saint-Pierre fundada em set/1635
+    ...perYear(1, 1642, { r: { "French Guiana": null }, f: { "French Guiana": "blank" }, o: { "French Guiana": null } }), /*fixo*/ // Caiena fundada em 1643
     ...perYear(1633, 1647, { r: { "Saint Martin": "São Martinho (Espanha)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "Espanha" } }), /*fixo*/ // ocupação espanhola de 1633 a jan/1648; Tratado de Concórdia em 23/mar/1648
-    ...perYear(100, 1647, { r: { "Saint Barthelemy": null }, f: { "Saint Barthelemy": "blank" }, o: { "Saint Barthelemy": null } }), /*fixo*/ // colonos franceses de São Cristóvão em 1648
-    ...perYear(100, 1647, { r: { "Bahamas": null }, f: { "Bahamas": "blank" }, o: { "Bahamas": null } }), /*fixo*/ // Eleutheran Adventurers em 1648
-    ...perYear(100, 1649, { r: { "Anguilla": null }, f: { "Anguilla": "blank" }, o: { "Anguilla": null } }), /*fixo*/ // colonos ingleses de São Cristóvão em 1650
-    ...perYear(100, 1849, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses, britânicos e dinamarqueses)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/ // Costa do Ouro Holandesa 1598–1872; dinamarquesa 1658–1850
+    ...perYear(1, 1647, { r: { "Saint Barthelemy": null }, f: { "Saint Barthelemy": "blank" }, o: { "Saint Barthelemy": null } }), /*fixo*/ // colonos franceses de São Cristóvão em 1648
+    ...perYear(1, 1647, { r: { "Bahamas": null }, f: { "Bahamas": "blank" }, o: { "Bahamas": null } }), /*fixo*/ // Eleutheran Adventurers em 1648
+    ...perYear(1, 1649, { r: { "Anguilla": null }, f: { "Anguilla": "blank" }, o: { "Anguilla": null } }), /*fixo*/ // colonos ingleses de São Cristóvão em 1650
+    ...perYear(1, 1849, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses, britânicos e dinamarqueses)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/ // Costa do Ouro Holandesa 1598–1872; dinamarquesa 1658–1850
     ...perYear(1850, 1871, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses e britânicos)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/ // fortes holandeses comprados pelos britânicos em 1871–1872
-    ...perYear(100, 1611, { r: { "Gold Coast GB": "Costa do Ouro (fortes portugueses)" } }), /*fixo*/ // forte Nassau (Mouri) construído em 1611–1612
+    ...perYear(1, 1611, { r: { "Gold Coast GB": "Costa do Ouro (fortes portugueses)" } }), /*fixo*/ // forte Nassau (Mouri) construído em 1611–1612
     ...perYear(1612, 1630, { r: { "Gold Coast GB": "Costa do Ouro (fortes portugueses e holandeses)" } }), /*fixo*/ // Elmina portuguesa até 1637; Mouri holandês desde 1612
     ...perYear(1631, 1641, { r: { "Gold Coast GB": "Costa do Ouro (fortes portugueses, holandeses e ingleses)" } }), /*fixo*/ // Kormantin inglês desde 1631; Axim portuguesa até 1642
-    ...perYear(100, 1641, { r: { "Reunion": null }, f: { "Reunion": "blank" }, o: { "Reunion": null } }), /*fixo*/
-    ...perYear(100, 1649, { r: { "Dutch Guiana": null }, f: { "Dutch Guiana": "blank" }, o: { "Dutch Guiana": null } }), /*fixo*/ // colônia de Willoughby fundada em 1650
-    ...perYear(100, 1649, { r: { "Grenada": "Caribes" }, f: { "Grenada": "blank" }, o: { "Grenada": null } }), /*fixo*/ // du Parquet desembarca em mar/1650
-    ...perYear(100, 1649, { r: { "Saint Lucia": "Caribes" }, f: { "Saint Lucia": "blank" }, o: { "Saint Lucia": null } }), /*fixo*/ // colonos franceses desde 1650
+    ...perYear(1, 1641, { r: { "Reunion": null }, f: { "Reunion": "blank" }, o: { "Reunion": null } }), /*fixo*/
+    ...perYear(1, 1649, { r: { "Dutch Guiana": null }, f: { "Dutch Guiana": "blank" }, o: { "Dutch Guiana": null } }), /*fixo*/ // colônia de Willoughby fundada em 1650
+    ...perYear(1, 1649, { r: { "Grenada": "Caribes" }, f: { "Grenada": "blank" }, o: { "Grenada": null } }), /*fixo*/ // du Parquet desembarca em mar/1650
+    ...perYear(1, 1649, { r: { "Saint Lucia": "Caribes" }, f: { "Saint Lucia": "blank" }, o: { "Saint Lucia": null } }), /*fixo*/ // colonos franceses desde 1650
     ...perYear(1642, 1649, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses e ingleses)" } }), /*fixo*/ // Axim tomada dos portugueses em 1642; Carlsborg sueco em 1650
     ...perYear(1806, 1806, { r: { "NRW": "Vestfália e Baixo Reno (Berg e terras prussianas ocupadas pela França)" }, f: { "NRW": "blank" }, o: { "NRW": null } }), /*fixo*/
     ...perYear(1807, 1809, { r: { "NRW": "Vestfália e Baixo Reno (Grão-Ducado de Berg, Reino da Vestfália e outros)" }, f: { "NRW": "blank" }, o: { "NRW": null } }), /*fixo*/
     ...perYear(1810, 1812, { r: { "NRW": "Vestfália e Baixo Reno (dividida entre Berg, a França e o Reino da Vestfália)" }, f: { "NRW": "blank" }, o: { "NRW": null } }), /*fixo*/ // Berg 15/mar/1806; Vestfália ago/1807; departamento da Lippe francês 13/dez/1810
-    ...perYear(100, 1696, { r: { "RU Kamchatka": null }, f: { "RU Kamchatka": "blank" }, o: { "RU Kamchatka": null } }), /*fixo*/
+    ...perYear(1, 1696, { r: { "RU Kamchatka": null }, f: { "RU Kamchatka": "blank" }, o: { "RU Kamchatka": null } }), /*fixo*/
     ...perYear(1697, 1755, { r: { "RU Kamchatka": "Kamchatka (conquista russa em curso)" }, f: { "RU Kamchatka": "blank" }, o: { "RU Kamchatka": null } }), /*fixo*/
     { y: 1756, /*fixo*/ m: [null, null, ["Russian Empire", "RU Kamchatka"]] }, // conquista concluída em meados do séc. XVIII
-    ...perYear(100, 1648, { r: { "RU Chukotka": null }, f: { "RU Chukotka": "blank" }, o: { "RU Chukotka": null } }), /*fixo*/
+    ...perYear(1, 1648, { r: { "RU Chukotka": null }, f: { "RU Chukotka": "blank" }, o: { "RU Chukotka": null } }), /*fixo*/
     ...perYear(1649, 1777, { r: { "RU Chukotka": "Chukotka (tchuktchis independentes)" }, f: { "RU Chukotka": "blank" }, o: { "RU Chukotka": null } }), /*fixo*/
     { y: 1778, /*fixo*/ m: [null, null, ["Russian Empire", "RU Chukotka"]] }, // tratado com os tchuktchis, 1778
-    ...perYear(100, 1652, { r: { "RU Transbaikal": "Transbaikália (buriates e evenques)" }, f: { "RU Transbaikal": "blank" }, o: { "RU Transbaikal": null } }), /*fixo*/
+    ...perYear(1, 1652, { r: { "RU Transbaikal": "Transbaikália (buriates e evenques)" }, f: { "RU Transbaikal": "blank" }, o: { "RU Transbaikal": null } }), /*fixo*/
     { y: 1653, /*fixo*/ m: [null, null, ["Russian Empire", "RU Transbaikal"]] },
     ...perYear(1511, 1640, { r: { "Malacca": "Malaca (Portugal)" }, f: { "Malacca": "blank" }, o: { "Malacca": "Portugal" } }), /*fixo*/
     ...perYear(1641, 1794, { r: { "Malacca": "Malaca (Holanda)" }, f: { "Malacca": "blank" }, o: { "Malacca": "República das Sete Províncias Unidas" } }), /*fixo*/
@@ -98966,25 +98966,25 @@ export const EVENTS = {
     ...perYear(1818, 1824, { r: { "Malacca": "Malaca (Holanda)" }, f: { "Malacca": "x:nl" }, o: { "Malacca": "Reino Unido dos Países Baixos" } }), /*fixo*/
     ...perYear(1825, 1879, { r: { "Malacca": "Malaca (Reino Unido)" }, f: { "Malacca": "x:gb" }, o: { "Malacca": "Reino Unido" } }), /*fixo*/
     { y: 1880, /*fixo*/ m: [null, null, ["Malaya", "Malacca"]] }, // holandesa 14/jan/1641; britânica ago/1795–set/1818 e desde 1825
-    ...perYear(100, 1618, { m: [null, null, ["ID Java", "Netherlands Indies"]] }), /*fixo*/
+    ...perYear(1, 1618, { m: [null, null, ["ID Java", "Netherlands Indies"]] }), /*fixo*/
     { y: 1619, /*fixo*/ m: [null, null, ["Netherlands Indies", "ID Maluku"]] }, // Batávia em 30/mai/1619
     { y: 1749, /*fixo*/ m: [null, null, ["Netherlands Indies", "ID Java"]] }, // Mataram cede a soberania em 11/dez/1749
-    ...perYear(100, 1799, { m: [null, null, ["Malaya", "ID Riau Islands"]] }), /*fixo*/
+    ...perYear(1, 1799, { m: [null, null, ["Malaya", "ID Riau Islands"]] }), /*fixo*/
     { y: 1800, /*fixo*/ m: [null, null, ["Netherlands Indies", "ID Sulawesi", "ID Sumatra", "ID Riau Islands", "ID Borneo", "ID Lesser Sundas", "ID Papua"]] },
     ...perYear(1587, 1618, { r: { "ID Java": "Java (Mataram, Banten e outros)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/
     ...perYear(1619, 1679, { r: { "ID Java": "Java (Mataram, Banten e outros; Batávia holandesa)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/
     ...perYear(1680, 1748, { r: { "ID Java": "Java (Mataram e Banten, sob influência da VOC)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/
-    ...perYear(100, 1609, { r: { "ID Maluku": "Molucas (Ternate, Tidore e outros)" }, f: { "ID Maluku": "blank" }, o: { "ID Maluku": null } }), /*fixo*/
+    ...perYear(1, 1609, { r: { "ID Maluku": "Molucas (Ternate, Tidore e outros)" }, f: { "ID Maluku": "blank" }, o: { "ID Maluku": null } }), /*fixo*/
     ...perYear(1610, 1618, { r: { "ID Maluku": "Molucas (sede da VOC em Ambon; Ternate, Tidore e outros)" }, f: { "ID Maluku": "blank" }, o: { "ID Maluku": null } }), /*fixo*/
-    ...perYear(100, 1667, { r: { "ID Sulawesi": "Celebes (Gowa-Tallo e outros reinos)" }, f: { "ID Sulawesi": "blank" }, o: { "ID Sulawesi": null } }), /*fixo*/
+    ...perYear(1, 1667, { r: { "ID Sulawesi": "Celebes (Gowa-Tallo e outros reinos)" }, f: { "ID Sulawesi": "blank" }, o: { "ID Sulawesi": null } }), /*fixo*/
     ...perYear(1668, 1799, { r: { "ID Sulawesi": "Celebes (reinos locais; Makassar holandesa)" }, f: { "ID Sulawesi": "blank" }, o: { "ID Sulawesi": null } }), /*fixo*/
-    ...perYear(100, 1659, { r: { "ID Sumatra": "Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)" }, f: { "ID Sumatra": "blank" }, o: { "ID Sumatra": null } }), /*fixo*/
+    ...perYear(1, 1659, { r: { "ID Sumatra": "Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)" }, f: { "ID Sumatra": "blank" }, o: { "ID Sumatra": null } }), /*fixo*/
     ...perYear(1660, 1799, { r: { "ID Sumatra": "Sumatra (reinos locais; portos da VOC)" }, f: { "ID Sumatra": "blank" }, o: { "ID Sumatra": null } }), /*fixo*/
-    ...perYear(100, 1799, { r: { "ID Borneo": "Bornéu (sultanatos locais, como Banjarmasin e Kutai)" }, f: { "ID Borneo": "blank" }, o: { "ID Borneo": null } }), /*fixo*/
-    ...perYear(100, 1799, { r: { "ID Lesser Sundas": "Pequenas Ilhas da Sonda (reinos locais)" }, f: { "ID Lesser Sundas": "blank" }, o: { "ID Lesser Sundas": null } }), /*fixo*/
-    ...perYear(100, 1799, { r: { "ID Papua": null }, f: { "ID Papua": "blank" }, o: { "ID Papua": null } }), /*fixo*/
-    ...perYear(100, 1805, { r: { "NRW": "Vestfália e Baixo Reno (estados do Sacro Império)" }, f: { "NRW": "blank" }, o: { "NRW": null } }), /*fixo*/ // Cleves, Mark e Ravensberg brandemburgueses (1614/1666); Renânia e Vestfália prussianas em 1815
-    ...perYear(100, 1802, { r: { "Trentino": "Príncipe-Bispado de Trento" }, f: { "Trentino": "blank" }, o: { "Trentino": null } }), /*fixo*/ // secularizado e anexado à Áustria em 1803
+    ...perYear(1, 1799, { r: { "ID Borneo": "Bornéu (sultanatos locais, como Banjarmasin e Kutai)" }, f: { "ID Borneo": "blank" }, o: { "ID Borneo": null } }), /*fixo*/
+    ...perYear(1, 1799, { r: { "ID Lesser Sundas": "Pequenas Ilhas da Sonda (reinos locais)" }, f: { "ID Lesser Sundas": "blank" }, o: { "ID Lesser Sundas": null } }), /*fixo*/
+    ...perYear(1, 1799, { r: { "ID Papua": null }, f: { "ID Papua": "blank" }, o: { "ID Papua": null } }), /*fixo*/
+    ...perYear(1, 1805, { r: { "NRW": "Vestfália e Baixo Reno (estados do Sacro Império)" }, f: { "NRW": "blank" }, o: { "NRW": null } }), /*fixo*/ // Cleves, Mark e Ravensberg brandemburgueses (1614/1666); Renânia e Vestfália prussianas em 1815
+    ...perYear(1, 1802, { r: { "Trentino": "Príncipe-Bispado de Trento" }, f: { "Trentino": "blank" }, o: { "Trentino": null } }), /*fixo*/ // secularizado e anexado à Áustria em 1803
     ...perYear(1479, 1639, { m: [null, null, ["Spain", "Catalonia"]] }), /*fixo*/
     ...perYear(1493, 1640, { m: [null, null, ["Spain", "Roussillon"]] }), /*fixo*/ // Tratado de Barcelona (jan/1493)
     ...perYear(1640, 1640, { r: { "Catalonia": "Catalunha (disputada; revolta dos Segadores)" }, f: { "Catalonia": "blank" }, o: { "Catalonia": null } }), /*fixo*/ // Corpus de Sangue em 7/jun/1640; República Catalã em jan/1641
@@ -99002,7 +99002,7 @@ export const EVENTS = {
     ...perYear(1627, 1640, { r: { "Morocco": "Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // morte de Zidan em 1627
     ...perYear(1641, 1658, { r: { "Morocco": "Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Dila em Fez desde 1641
     ...perYear(1659, 1667, { r: { "Morocco": "Marrocos (dividido entre Dila, os alauitas e outros)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // último saadiano morto em 1659; Dila anexada pelos alauitas em 1668
-    ...perYear(100, 1627, { r: { "Tobago": "Tobago (caribes)" }, f: { "Tobago": "blank" }, o: { "Tobago": null } }), /*fixo*/
+    ...perYear(1, 1627, { r: { "Tobago": "Tobago (caribes)" }, f: { "Tobago": "blank" }, o: { "Tobago": null } }), /*fixo*/
     ...perYear(1628, 1636, { r: { "Tobago": "Tobago (colônia holandesa de Nova Walcheren)" }, f: { "Tobago": "blank" }, o: { "Tobago": "República das Sete Províncias Unidas" } }), /*fixo*/ // colonos zelandeses de 1628; destruída por espanhóis e caribes em 1637
     ...perYear(1637, 1653, { r: { "Tobago": "Tobago (caribes)" }, f: { "Tobago": "blank" }, o: { "Tobago": null } }), /*fixo*/ // colônia holandesa tomada pelos espanhóis em dez/1636
     ...perYear(1666, 1666, { r: { "Tobago": "Tobago (disputada; ataques ingleses e franceses)" }, f: { "Tobago": "blank" }, o: { "Tobago": null } }), /*fixo*/
@@ -99010,12 +99010,12 @@ export const EVENTS = {
     ...perYear(1672, 1675, { r: { "Tobago": "Tobago (disputada entre Holanda e Inglaterra)" }, f: { "Tobago": "blank" }, o: { "Tobago": null } }), /*fixo*/ // tomada por barbadianos na Terceira Guerra Anglo-Holandesa
     ...perYear(1676, 1677, { r: { "Tobago": "Tobago (Holanda)" }, f: { "Tobago": "blank" }, o: { "Tobago": "República das Sete Províncias Unidas" } }), /*fixo*/ // nova colônia em 1676; ataque francês em mar/1677
     ...perYear(1678, 1747, { r: { "Tobago": "Tobago (caribes; reivindicada pela Grã-Bretanha e pela França)" }, f: { "Tobago": "blank" }, o: { "Tobago": null } }), /*fixo*/ // destruída pelos franceses em 1678; neutra em 1748
-    ...perYear(100, 1671, { r: { "United States Virgin Islands": null }, f: { "United States Virgin Islands": "blank" }, o: { "United States Virgin Islands": null } }), /*fixo*/ // St. Thomas dinamarquesa em 25/mai/1672
+    ...perYear(1, 1671, { r: { "United States Virgin Islands": null }, f: { "United States Virgin Islands": "blank" }, o: { "United States Virgin Islands": null } }), /*fixo*/ // St. Thomas dinamarquesa em 25/mai/1672
     ...perYear(1682, 1716, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses, britânicos, dinamarqueses e brandemburgueses)" } }), /*fixo*/ // Groß Friedrichsburg 1682–1717
     ...perYear(1654, 1669, { r: { "Nova Scotia": "Acádia (ocupação inglesa)" }, f: { "Nova Scotia": "h:england" }, o: { "Nova Scotia": null } }), /*fixo*/ // Sedgwick em Port Royal (1654); devolvida em 1670
     ...perYear(1690, 1696, { r: { "Nova Scotia": "Acádia (disputada entre França e Inglaterra)" }, f: { "Nova Scotia": "blank" }, o: { "Nova Scotia": null } }), /*fixo*/ // Phips tomou Port Royal em 1690; Ryswick (1697)
-    ...perYear(100, 1712, { m: [null, null, ["Nova Scotia", "Prince Edward Island"]] }), /*fixo*/ // Isle Saint-Jean estabelecida em 1713
-    ...perYear(100, 1661, { r: { "Belize": null }, f: { "Belize": "blank" }, o: { "Belize": null } }), /*fixo*/ // corte regular de madeira entre 1662 e 1670
+    ...perYear(1, 1712, { m: [null, null, ["Nova Scotia", "Prince Edward Island"]] }), /*fixo*/ // Isle Saint-Jean estabelecida em 1713
+    ...perYear(1, 1661, { r: { "Belize": null }, f: { "Belize": "blank" }, o: { "Belize": null } }), /*fixo*/ // corte regular de madeira entre 1662 e 1670
     ...perYear(1642, 1664, { r: { "Reunion": "Ilha Bourbon (França; sem colonos)" }, f: { "Reunion": "h:fr_bourbon" }, o: { "Reunion": "França" } }), /*fixo*/ // reivindicada em 1642; colonização em 1665
     ...perYear(1665, 1792, { r: { "Reunion": "Ilha Bourbon (França)" }, f: { "Reunion": "h:fr_bourbon" }, o: { "Reunion": "França" } }), /*fixo*/
     ...perYear(1806, 1809, { r: { "Reunion": "Ilha Bonaparte (França)" } }), /*fixo*/
@@ -99025,7 +99025,7 @@ export const EVENTS = {
     { y: 1738, /*fixo*/ m: [null, null, ["Maratha", "IN Malwa"]] }, // Tratado de Bhopal, 7/jan/1738
     { y: 1755, /*fixo*/ m: [null, null, ["Maratha", "IN Gondwana"]] }, // Chanda, Chhattisgarh e Sambalpur anexados por Raghoji I entre 1745 e 1755
     ...perYear(1562, 1737, { m: [null, null, ["British Raj", "IN Malwa"]] }), /*fixo*/
-    ...perYear(100, 1744, { r: { "IN Gondwana": "Chhattisgarh (reinos locais)" }, f: { "IN Gondwana": "blank" }, o: { "IN Gondwana": null } }), /*fixo*/
+    ...perYear(1, 1744, { r: { "IN Gondwana": "Chhattisgarh (reinos locais)" }, f: { "IN Gondwana": "blank" }, o: { "IN Gondwana": null } }), /*fixo*/
     ...perYear(1745, 1754, { r: { "IN Gondwana": "Chhattisgarh (disputado; conquista dos Bhonsles de Nagpur)" }, f: { "IN Gondwana": "blank" }, o: { "IN Gondwana": null } }), /*fixo*/
     ...perYear(1596, 1635, { r: { "Maratha": "Decão ocidental (dividido entre Ahmadnagar, Bijapur e os mogóis)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Ahmadnagar extinto em 1636
     ...perYear(1636, 1645, { r: { "Maratha": "Decão ocidental (dividido entre mogóis e Bijapur)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Shivaji toma Torna em 1646
@@ -99046,30 +99046,30 @@ export const EVENTS = {
     ...perYear(1710, 1735, { r: { "Carnatic": "Tâmil Nadu (dividido entre o Nababado do Carnático, Madurai e Thanjavur)" }, f: { "Carnatic": "blank" }, o: { "Carnatic": null } }), /*fixo*/ // Saadatullah Khan independente em 1710; nayaks de Madurai até 1736
     ...perYear(1591, 1700, { m: [null, null, ["British Raj", "Sind"]] }), /*fixo*/
     ...perYear(1701, 1736, { r: { "Sind": "Sind (Kalhoras, sob suserania mogol)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/ // Yar Muhammad Kalhoro subahdar em 1701; separação dos mogóis em 1737
-    ...perYear(100, 1672, { r: { "French India": null }, f: { "French India": "blank" }, o: { "French India": null } }), /*fixo*/ // Pondicherry adquirida em 1673
-    ...perYear(100, 1669, { r: { "Rupert's Land": null }, f: { "Rupert's Land": "blank" }, o: { "Rupert's Land": null } }), /*fixo*/ // carta da Cia. da Baía de Hudson em 2/mai/1670
-    ...perYear(100, 1651, { r: { "Cape Colony": null }, f: { "Cape Colony": "blank" }, o: { "Cape Colony": null } }), /*fixo*/ // fundada em 1652
+    ...perYear(1, 1672, { r: { "French India": null }, f: { "French India": "blank" }, o: { "French India": null } }), /*fixo*/ // Pondicherry adquirida em 1673
+    ...perYear(1, 1669, { r: { "Rupert's Land": null }, f: { "Rupert's Land": "blank" }, o: { "Rupert's Land": null } }), /*fixo*/ // carta da Cia. da Baía de Hudson em 2/mai/1670
+    ...perYear(1, 1651, { r: { "Cape Colony": null }, f: { "Cape Colony": "blank" }, o: { "Cape Colony": null } }), /*fixo*/ // fundada em 1652
     ...perYear(1650, 1666, { r: { "Dutch Guiana": "Suriname (Inglaterra)" }, f: { "Dutch Guiana": "h:england" }, o: { "Dutch Guiana": "Reino da Inglaterra" } }), /*fixo*/ // fundada por Lord Willoughby em 1650
     ...perYear(1667, 1667, { r: { "Dutch Guiana": "Suriname (disputado entre Holanda e Inglaterra)" }, f: { "Dutch Guiana": "blank" }, o: { "Dutch Guiana": null } }), /*fixo*/ // tomado por Crijnssen em 1667; retomado pelos ingleses cinco meses depois
-    ...perYear(100, 1657, { r: { "Senegal FR": null }, f: { "Senegal FR": "blank" }, o: { "Senegal FR": null } }), /*fixo*/ // entreposto transferido para Ndar (Saint-Louis) em 1658–1660
-    ...perYear(100, 1667, { r: { "Guam": null }, f: { "Guam": "blank" }, o: { "Guam": null } }), /*fixo*/ // San Vitores em Hagåtña, 15/jun/1668
-    ...perYear(100, 1693, { r: { "Micronesia": null }, f: { "Micronesia": "blank" }, o: { "Micronesia": null } }), /*fixo*/ // Saipan tomada em 1694
+    ...perYear(1, 1657, { r: { "Senegal FR": null }, f: { "Senegal FR": "blank" }, o: { "Senegal FR": null } }), /*fixo*/ // entreposto transferido para Ndar (Saint-Louis) em 1658–1660
+    ...perYear(1, 1667, { r: { "Guam": null }, f: { "Guam": "blank" }, o: { "Guam": null } }), /*fixo*/ // San Vitores em Hagåtña, 15/jun/1668
+    ...perYear(1, 1693, { r: { "Micronesia": null }, f: { "Micronesia": "blank" }, o: { "Micronesia": null } }), /*fixo*/ // Saipan tomada em 1694
     ...perYear(1606, 1658, { r: { "Haiti": "Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)" }, f: { "Haiti": "blank" }, o: { "Haiti": null } }), /*fixo*/
     ...perYear(1659, 1664, { r: { "Haiti": "Tortuga (França) e Hispaniola ocidental (bucaneiros)" }, f: { "Haiti": "blank" }, o: { "Haiti": null } }), /*fixo*/ // Tortuga oficializada em 1659
     ...perYear(1665, 1696, { r: { "Haiti": "Saint-Domingue (França; não reconhecido pela Espanha)" }, f: { "Haiti": "h:fr_bourbon" }, o: { "Haiti": "França" } }), /*fixo*/ // reconhecido em Ryswick (1697)
-    ...perYear(100, 1706, { r: { "Siamese Laos": "Reino de Lan Xang" }, f: { "Siamese Laos": "blank" }, o: { "Siamese Laos": null } }), /*fixo*/ // divisão em 1707
+    ...perYear(1, 1706, { r: { "Siamese Laos": "Reino de Lan Xang" }, f: { "Siamese Laos": "blank" }, o: { "Siamese Laos": null } }), /*fixo*/ // divisão em 1707
     ...perYear(1707, 1712, { r: { "Siamese Laos": "Reinos laosianos (Luang Prabang e Vientiane)" }, f: { "Siamese Laos": "blank" }, o: { "Siamese Laos": null } }), /*fixo*/
-    ...perYear(100, 1691, { r: { "Kingdom of Hanover": "Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/
+    ...perYear(1, 1691, { r: { "Kingdom of Hanover": "Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/
     ...perYear(1692, 1704, { r: { "Kingdom of Hanover": "Eleitorado de Hanôver e Principado de Lüneburg" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // eleitor em 1692; herda Lüneburg-Celle em 1705
     ...perYear(1621, 1694, { r: { "Mecklenburg-Strelitz": "Ducado de Mecklemburgo-Güstrow" }, f: { "Mecklenburg-Strelitz": "blank" }, o: { "Mecklenburg-Strelitz": null } }), /*fixo*/
-    ...perYear(100, 1620, { m: ["Ducado de Mecklemburgo", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // partilha entre Schwerin e Güstrow em 1621
+    ...perYear(1, 1620, { m: ["Ducado de Mecklemburgo", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // partilha entre Schwerin e Güstrow em 1621
     ...perYear(1621, 1627, { r: { "Mecklenburg-Schwerin": "Ducado de Mecklemburgo-Schwerin" }, f: { "Mecklenburg-Schwerin": "blank" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/
     ...perYear(1628, 1630, { m: ["Ducado de Mecklemburgo (Wallenstein)", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // duques depostos em 1628; restaurados pelos suecos em 1631
     ...perYear(1695, 1700, { r: { "Mecklenburg-Strelitz": "Mecklemburgo-Güstrow (sucessão disputada)" }, f: { "Mecklenburg-Strelitz": "blank" }, o: { "Mecklenburg-Strelitz": null } }), /*fixo*/ // Gustavo Adolfo morre em 1695; Tratado de Hamburgo, 8/mar/1701
-    ...perYear(100, 1639, { r: { "Schaumburg-Lippe": "Condado de Holstein-Schaumburg" }, f: { "Schaumburg-Lippe": "blank" }, o: { "Schaumburg-Lippe": null } }), /*fixo*/ // Otto V morre sem herdeiros em 1640
+    ...perYear(1, 1639, { r: { "Schaumburg-Lippe": "Condado de Holstein-Schaumburg" }, f: { "Schaumburg-Lippe": "blank" }, o: { "Schaumburg-Lippe": null } }), /*fixo*/ // Otto V morre sem herdeiros em 1640
     ...perYear(1640, 1646, { r: { "Schaumburg-Lippe": "Condado de Schaumburg (sucessão disputada)" }, f: { "Schaumburg-Lippe": "blank" }, o: { "Schaumburg-Lippe": null } }), /*fixo*/ // partilha entre Hesse-Kassel, Lippe e Brunsvique-Lüneburg em 1647
     ...perYear(1647, 1806, { r: { "Schaumburg-Lippe": "Condado de Schaumburg-Lippe" }, f: { "Schaumburg-Lippe": "blank" }, o: { "Schaumburg-Lippe": null } }), /*fixo*/ // principado em 1807
-    ...perYear(100, 1788, { r: { "Lippe": "Condado de Lippe" }, f: { "Lippe": "blank" }, o: { "Lippe": null } }), /*fixo*/ // principado em 1789
+    ...perYear(1, 1788, { r: { "Lippe": "Condado de Lippe" }, f: { "Lippe": "blank" }, o: { "Lippe": null } }), /*fixo*/ // principado em 1789
     ...perYear(1625, 1711, { r: { "Waldeck": "Condado de Waldeck e Pyrmont" }, f: { "Waldeck": "blank" }, o: { "Waldeck": null } }), /*fixo*/ // principado em 6/jan/1712
     ...perYear(1650, 1657, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses, ingleses e suecos)" } }), /*fixo*/ // Carlsborg sueco desde 22/abr/1650
     ...perYear(1658, 1659, { r: { "Gold Coast GB": "Costa do Ouro (fortes holandeses, ingleses e dinamarqueses)" } }), /*fixo*/ // Carlsborg tomado em 27/jan/1658
@@ -99092,7 +99092,7 @@ export const EVENTS = {
     ...perYear(1812, 1812, { r: { "SwPom": "Pomerânia Sueca (ocupação francesa)" }, f: { "SwPom": "x:fr" }, o: { "SwPom": null } }), /*fixo*/
     ...perYear(1813, 1814, { r: { "SwPom": "Pomerânia Sueca" }, f: { "SwPom": "blank" }, o: { "SwPom": "Suécia" } }), /*fixo*/ // cedida à Dinamarca em Kiel (14/jan/1814), sem posse
     { y: 1815, /*fixo*/ m: [null, null, ["Germany", "SwPom"]] }, // entregue à Prússia em 23/out/1815
-    ...perYear(100, 1644, { r: { "Bremen-Verden": "Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // administrador Frederico da Dinamarca até 1645
+    ...perYear(1, 1644, { r: { "Bremen-Verden": "Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // administrador Frederico da Dinamarca até 1645
     ...perYear(1648, 1674, { r: { "Bremen-Verden": "Bremen-Verden (Suécia)" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": "Suécia" } }), /*fixo*/ // Brömsebro, 13/ago/1645; secularizados em 1648
     ...perYear(1675, 1675, { r: { "Bremen-Verden": "Bremen-Verden (disputado; invasão aliada)" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // campanha de 15/set/1675 a 13/ago/1676
     ...perYear(1676, 1679, { r: { "Bremen-Verden": "Bremen-Verden (ocupação aliada)" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // evacuado em jan–mar/1680
@@ -99100,17 +99100,17 @@ export const EVENTS = {
     ...perYear(1712, 1714, { r: { "Bremen-Verden": "Bremen-Verden (ocupação dinamarquesa)" }, f: { "Bremen-Verden": "x:dk" }, o: { "Bremen-Verden": null } }), /*fixo*/
     { y: 1715, /*fixo*/ m: [null, null, ["Kingdom of Hanover", "Bremen-Verden"]] }, // vendido a Hanôver em 1715
     // China, Mongólia e Tibete 1600–1661 (fontes: Wikipedia — Southern Ming, Xi dynasty, Li Dingguo, Li Zicheng, Mongolia under Qing rule, Dzungar–Qing Wars, Khoshut Khanate, Upper Mongols)
-    ...perYear(100, 1650, { m: [null, null, ["CN Guangdong", "Hong Kong"]] }), /*fixo*/
+    ...perYear(1, 1650, { m: [null, null, ["CN Guangdong", "Hong Kong"]] }), /*fixo*/
     ...perYear(1279, 1643, { m: ["Dinastia Ming", "blank", ["Manchu Empire", "CN Shaanxi", "CN Hubei", "CN Jiangnan", "CN Fujian", "CN Jiangxi", "CN Guangdong", "CN Sichuan", "CN Hunan", "CN Guangxi", "Feudatories Hunan", "Three Feudatories"]], o: { "Manchu Empire": null } }), /*fixo*/
     ...perYear(1621, 1643, { m: [null, null, ["CN Manchuria", "CN Liaodong"]] }), /*fixo*/ // Shenyang e Liaoyang tomadas em 1621
     ...perYear(1635, 1643, { m: [null, null, ["CN Manchuria", "CN Inner Mongolia"]] }), /*fixo*/ // Ejei Khan rende-se a Hong Taiji em 1635
-    ...perYear(100, 1615, { r: { "CN Manchuria": "Tribos jurchéns" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/
+    ...perYear(1, 1615, { r: { "CN Manchuria": "Tribos jurchéns" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/
     ...perYear(1616, 1635, { r: { "CN Manchuria": "Jin Posterior" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/ // Nurhaci, 1616; Qing desde 14/mai/1636
     ...perYear(1636, 1643, { r: { "CN Manchuria": "Império Qing" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/
-    ...perYear(100, 1633, { r: { "CN Inner Mongolia": "Yuan do Norte (mongóis do sul)" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/
+    ...perYear(1, 1633, { r: { "CN Inner Mongolia": "Yuan do Norte (mongóis do sul)" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/
     ...perYear(1634, 1634, { r: { "CN Inner Mongolia": "Mongóis do sul (disputado; conquista do Jin Posterior)" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/ // morte de Ligdan Khan em 1634
-    ...perYear(100, 1643, { r: { "Amur": null, "Ussuri": null } }), /*fixo*/
-    ...perYear(100, 1649, { f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
+    ...perYear(1, 1643, { r: { "Amur": null, "Ussuri": null } }), /*fixo*/
+    ...perYear(1, 1649, { f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
     ...perYear(1644, 1690, { r: { "Manchu Empire": "Império Qing" }, o: { "Manchu Empire": null } }), /*fixo*/ // Pequim tomada em 6/jun/1644
     ...perYear(1644, 1644, { r: { "CN Shaanxi": "Dinastia Shun (Li Zicheng)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // entronizado em Xi'an em 8/fev/1644
     ...perYear(1644, 1649, { r: { "CN Hubei": "Hubei (disputado)" }, f: { "CN Hubei": "blank" }, o: { "CN Hubei": null } }), /*fixo*/
@@ -99137,17 +99137,17 @@ export const EVENTS = {
     ...perYear(1653, 1657, { m: ["Ming do Sul (Yongli)", "blank", ["Feudatories Hunan", "Three Feudatories"]], o: { "Feudatories Hunan": null } }), /*fixo*/ // Sun Kewang rende-se aos Qing em dez/1657
     ...perYear(1658, 1658, { r: { "Feudatories Hunan": "Guizhou (disputado)" }, f: { "Feudatories Hunan": "blank" }, o: { "Feudatories Hunan": null } }), /*fixo*/ // Zunyi tomada em 1658; campanha Qing no fim de 1658
     ...perYear(1658, 1658, { r: { "Three Feudatories": "Ming do Sul (Yongli)" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/
-    ...perYear(100, 1687, { r: { "Mongolia": "Mongóis Khalkha" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/
+    ...perYear(1, 1687, { r: { "Mongolia": "Mongóis Khalkha" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/
     ...perYear(1688, 1690, { r: { "Mongolia": "Khalkha (ocupação zungar)" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/ // Olgoi Nor (1688); khans khalkhas refugiados em Hohhot
     ...perYear(1514, 1633, { r: { "Xinjiang": "Oirates e Canato de Yarkent" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/
     ...perYear(1634, 1679, { r: { "Xinjiang": "Canato Zungar e Canato de Yarkent" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/ // Bacia do Tarim conquistada pelos zungares a partir de 1680
     ...perYear(1565, 1641, { r: { "Tibet": "Tibete (Tsangpa)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/ // Güshi Khan proclamado cã do Tibete em 13/abr/1642
-    ...perYear(100, 1636, { r: { "CN Kokonor": "Kokonor (mongóis)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/
+    ...perYear(1, 1636, { r: { "CN Kokonor": "Kokonor (mongóis)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/
     ...perYear(1637, 1641, { r: { "CN Kokonor": "Kokonor (Khoshut, Güshi Khan)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/ // morte de Choghtu
     ...perYear(1642, 1716, { m: [null, null, ["Tibet", "CN Kokonor"]] }), /*fixo*/ // Canato Khoshut (1642–1717)
     ...perYear(1717, 1723, { r: { "CN Kokonor": "Kokonor (mongóis Khoshut)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/
-    ...perYear(100, 1629, { m: [null, null, ["Kingdom of Brazil", "Dutch Brazil"]] }), /*fixo*/
-    ...perYear(100, 1623, { m: [null, null, ["Kingdom of Brazil", "Bahia"]] }), /*fixo*/
+    ...perYear(1, 1629, { m: [null, null, ["Kingdom of Brazil", "Dutch Brazil"]] }), /*fixo*/
+    ...perYear(1, 1623, { m: [null, null, ["Kingdom of Brazil", "Bahia"]] }), /*fixo*/
     ...perYear(1625, 1653, { m: [null, null, ["Kingdom of Brazil", "Bahia"]] }), /*fixo*/
     ...perYear(1624, 1624, { r: { "Bahia": "Bahia (ocupação holandesa)" }, f: { "Bahia": "blank" }, o: { "Bahia": null } }), /*fixo*/ // Salvador tomada em 8/mai/1624, retomada em 30/abr/1625
     ...perYear(1630, 1633, { r: { "Dutch Brazil": "Pernambuco (disputado; Recife e Olinda holandesas)" }, f: { "Dutch Brazil": "blank" }, o: { "Dutch Brazil": null } }), /*fixo*/ // Olinda e Recife tomadas em fev–mar/1630
@@ -99159,7 +99159,7 @@ export const EVENTS = {
     ...perYear(1514, 1610, { m: [null, null, ["Russian Empire", "Smolensk"]] }), /*fixo*/ // tomada pela Polônia-Lituânia em 1611
     ...perYear(1611, 1653, { m: [null, null, ["Lithuania GD", "Smolensk"]] }), /*fixo*/
     ...perYear(1503, 1617, { m: [null, null, ["Russian Empire", "Chernihiv"]] }), /*fixo*/ // Chernihiv cedida à Polônia-Lituânia na trégua de Deulino (dez/1618)
-    ...perYear(100, 1617, { m: [null, null, ["Right-bank Ukraine", "Hetmanate L", "Hetmanate R"]] }), /*fixo*/
+    ...perYear(1, 1617, { m: [null, null, ["Right-bank Ukraine", "Hetmanate L", "Hetmanate R"]] }), /*fixo*/
     ...perYear(1618, 1647, { m: [null, null, ["Right-bank Ukraine", "Chernihiv", "Hetmanate L", "Hetmanate R"]] }), /*fixo*/
     ...perYear(1648, 1666, { m: ["Hetmanato Cossaco", "blank", ["Hetmanate L", "Hetmanate R", "Chernihiv"]], o: { "Hetmanate L": null } }), /*fixo*/ // Khmelnytsky em Kiev no Natal de 1648; Zboriv (18/ago/1649); Pereiaslav (1654); dividido em Andrusovo (1667)
     ...perYear(1653, 1659, { m: ["Commonwealth da Inglaterra, Escócia e Irlanda", "blank", ["United Kingdom of Great Britain and Ireland", "Scotland", "Ireland"]], o: { "United Kingdom of Great Britain and Ireland": null } }), /*fixo*/ // união da Escócia (12/abr/1654) e Irlanda subjugada (27/set/1653); Restauração em mai/1660
@@ -99171,25 +99171,25 @@ export const EVENTS = {
     ...perYear(1652, 1652, { r: { "Ireland": "Irlanda (ocupação inglesa)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/ // Galway cai em 1652; guerrilha até 1653
     ...perYear(1641, 1641, { r: { "Ireland": "Irlanda (disputada; rebelião irlandesa de 1641)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/ // rebelião em 23/out/1641
     ...perYear(1642, 1648, { r: { "Ireland": "Irlanda (dividida; dois terços com a Confederação de Kilkenny)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/ // Irlanda Confederada, 1642–1652
-    ...perYear(100, 1637, { r: { "Mauritius": null } }), /*fixo*/ // primeira colônia holandesa em 1638
+    ...perYear(1, 1637, { r: { "Mauritius": null } }), /*fixo*/ // primeira colônia holandesa em 1638
     ...perYear(1638, 1657, { r: { "Mauritius": "Maurício (Holanda)" }, f: { "Mauritius": "blank" }, o: { "Mauritius": "República das Sete Províncias Unidas" } }), /*fixo*/
     ...perYear(1658, 1663, { r: { "Mauritius": null } }), /*fixo*/ // abandonada pelos holandeses em 1658; reocupada em 1664
-    ...perYear(100, 1643, { m: [null, null, ["Denmark", "Scania"]] }), /*fixo*/
+    ...perYear(1, 1643, { m: [null, null, ["Denmark", "Scania"]] }), /*fixo*/
     ...perYear(1645, 1657, { m: [null, null, ["Denmark", "Scania"]] }), /*fixo*/ // Escânia e Blekinge dinamarquesas até Roskilde
-    ...perYear(100, 1643, { m: [null, null, ["Denmark", "Halland"]] }), /*fixo*/
+    ...perYear(1, 1643, { m: [null, null, ["Denmark", "Halland"]] }), /*fixo*/
     ...perYear(1644, 1644, { r: { "Scania": "Escânia e Blekinge (disputadas; ocupação sueca, exceto Malmö e Kristianstad)", "Halland": "Halland (ocupação sueca)", "Denmark": "Dinamarca-Noruega (Jutlândia ocupada pela Suécia)" },
       f: { "Scania": "blank", "Halland": "blank", "Denmark": "x:dk" }, o: { "Scania": null, "Halland": null, "Denmark": null } }), /*fixo*/ // Guerra de Torstenson: Horn ocupa a Escânia em fev/1644; Wrangel retoma a Jutlândia em set/1644
     ...perYear(1361, 1644, { m: [null, null, ["Denmark", "SE Gotland"]] }), /*fixo*/ // Jämtland norueguesa e Gotland dinamarquesa até Brömsebro
     { y: 1645, /*fixo*/ m: [null, null, ["Sweden–Norway", "SE Gotland", "SE Jamtland"]] }, // Paz de Brömsebro, 13/ago/1645
     ...perYear(1645, 1657, { r: { "Halland": "Halland (arrendado à Suécia)" }, f: { "Halland": "blank" }, o: { "Halland": "Suécia" } }), /*fixo*/ // arrendado por 30 anos em Brömsebro (1645)
-    ...perYear(100, 1657, { m: [null, null, ["Norway", "Trondelag"]] }), /*fixo*/
+    ...perYear(1, 1657, { m: [null, null, ["Norway", "Trondelag"]] }), /*fixo*/
     ...perYear(1658, 1659, { m: [null, null, ["Sweden–Norway", "Trondelag"]] }), /*fixo*/ // cedido em Roskilde, devolvido em 1660
     ...perYear(1552, 1668, { m: ["Lahsa (eialete otomano)", "blank", ["Hasa", "Kuwait"]], o: { "Hasa": "Império Otomano" } }), /*fixo*/ // os Bani Khalid expulsam os otomanos em 1669–1670
-    ...perYear(100, 1666, { r: { "Grand Duchy of Oldenburg": "Condado de Oldemburgo" }, f: { "Grand Duchy of Oldenburg": "blank" }, o: { "Grand Duchy of Oldenburg": null } }), /*fixo*/ // Antônio Günther morre em 1667; condados passam à Dinamarca
+    ...perYear(1, 1666, { r: { "Grand Duchy of Oldenburg": "Condado de Oldemburgo" }, f: { "Grand Duchy of Oldenburg": "blank" }, o: { "Grand Duchy of Oldenburg": null } }), /*fixo*/ // Antônio Günther morre em 1667; condados passam à Dinamarca
     ...perYear(1212, 1644, { m: [null, null, ["Venice", "Crete"]] }), /*fixo*/ // Reino de Cândia veneziano
     ...perYear(1645, 1647, { r: { "Crete": "Creta (disputada; invasão otomana)" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Chania tomada em ago/1645, Rethymno em nov/1646; cerco de Cândia desde mai/1648
     ...perYear(1648, 1668, { r: { "Crete": "Creta (disputada; Cândia veneziana sitiada pelos otomanos)" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Guerra de Creta, 1645–1669
-    ...perYear(100, 1623, { r: { "Taiwan": null } }), /*fixo*/ // Forte Zeelandia em 1624
+    ...perYear(1, 1623, { r: { "Taiwan": null } }), /*fixo*/ // Forte Zeelandia em 1624
     ...perYear(1661, 1661, { r: { "Taiwan": "Formosa (disputada; Forte Zeelandia holandês sitiado por Koxinga)" }, f: { "Taiwan": "blank" }, o: { "Taiwan": null } }), /*fixo*/ // cerco de abr/1661 a fev/1662
     ...perYear(1624, 1660, { r: { "Taiwan": "Formosa Holandesa" }, f: { "Taiwan": "blank" }, o: { "Taiwan": "República das Sete Províncias Unidas" } }), /*fixo*/ // feitoria holandesa no sudoeste de 1624 a 1662
     ...perYear(1626, 1641, { r: { "Taiwan": "Formosa (holandesa no sudoeste; espanhola no norte)" }, f: { "Taiwan": "blank" }, o: { "Taiwan": null } }), /*fixo*/ // Formosa Espanhola (Keelung e Tamsui) de 1626 a ago/1642
@@ -99202,16 +99202,16 @@ export const EVENTS = {
     ...perYear(1680, 1680, { m: ["Grande Zhou (Wu Shifan, Yunnan)", "blank", ["Three Feudatories"]], o: { "Three Feudatories": null } }), /*fixo*/ // Hunan, Guizhou, Guangxi e Sichuan retomados pelos Qing em 1680
     ...perYear(1680, 1680, { m: [null, null, ["Manchu Empire", "Feudatories Hunan", "CN Sichuan", "CN Hunan", "CN Guangxi"]] }), /*fixo*/
     ...perYear(1664, 1672, { m: [null, null, ["United States of America", "New Netherland", "New Sweden"]] }), /*fixo*/ // Nova Amsterdã tomada pelos ingleses em 27/ago/1664
-    ...perYear(100, 1637, { m: [null, null, ["New Netherland", "New Sweden"]] }), /*fixo*/
+    ...perYear(1, 1637, { m: [null, null, ["New Netherland", "New Sweden"]] }), /*fixo*/
     ...perYear(1655, 1663, { m: [null, null, ["New Netherland", "New Sweden"]] }), /*fixo*/ // Nova Suécia conquistada pelos holandeses (Fort Christina, 15/set/1655)
     ...perYear(1673, 1673, { m: [null, null, ["New Netherland", "New Sweden"]] }), /*fixo*/
-    ...perYear(100, 1613, { r: { "New Netherland": null } }), /*fixo*/ // primeiros colonos holandeses em 1614
+    ...perYear(1, 1613, { r: { "New Netherland": null } }), /*fixo*/ // primeiros colonos holandeses em 1614
     ...perYear(1614, 1663, { r: { "New Netherland": "Nova Holanda (Holanda)" }, f: { "New Netherland": "blank" }, o: { "New Netherland": "República das Sete Províncias Unidas" } }), /*fixo*/ // província desde 1624
     ...perYear(1673, 1673, { r: { "New Netherland": "Nova Holanda (Holanda)" }, f: { "New Netherland": "blank" }, o: { "New Netherland": "República das Sete Províncias Unidas" } }), /*fixo*/ // retomada pelos holandeses em 9/ago/1673
     ...perYear(1638, 1654, { r: { "New Sweden": "Nova Suécia" }, f: { "New Sweden": "blank" }, o: { "New Sweden": "Suécia" } }), /*fixo*/ // Fort Christina fundado em 1638
-    ...perYear(100, 1671, { m: [null, null, ["Netherlands", "Dutch East"]] }), /*fixo*/
+    ...perYear(1, 1671, { m: [null, null, ["Netherlands", "Dutch East"]] }), /*fixo*/
     ...perYear(1672, 1672, { r: { "Dutch East": "Utrecht, Guéldria e Overijssel (ocupação francesa e de Münster)" }, f: { "Dutch East": "x:fr" }, o: { "Dutch East": null } }), /*fixo*/ // Arnhem e Zutphen tomadas em 12/jun/1672; Overijssel rendida a Münster em jul/1672
-    ...perYear(100, 1666, { m: [null, null, ["Belgium", "French Flanders"]] }), /*fixo*/
+    ...perYear(1, 1666, { m: [null, null, ["Belgium", "French Flanders"]] }), /*fixo*/
     ...perYear(1667, 1677, { r: { "French Flanders": "Flandres valona (parcialmente ocupada pela França)" }, f: { "French Flanders": "blank" }, o: { "French Flanders": null } }), /*fixo*/ // Lille e Douai francesas desde 1667–1668 (Aix-la-Chapelle); Cambrai e Valenciennes espanholas até 1678
     ...perYear(1493, 1658, { m: [null, null, ["Belgium", "Artois"]] }), /*fixo*/ // Tratado de Senlis (mai/1493)
     ...perYear(1493, 1640, { m: [null, null, ["Spain", "Roussillon"]] }), /*fixo*/ // Tratado de Barcelona (jan/1493)
@@ -99229,9 +99229,9 @@ export const EVENTS = {
     ...perYear(1633, 1660, { r: { "Lorraine": "Ducado da Lorena (ocupação francesa)" }, f: { "Lorraine": "x:fr" }, o: { "Lorraine": null } }), /*fixo*/ // Nancy ocupada em set/1633; Carlos IV restaurado em 1661
     ...perYear(1670, 1697, { r: { "Lorraine": "Ducado da Lorena (ocupação francesa)" }, f: { "Lorraine": "x:fr" }, o: { "Lorraine": null } }), /*fixo*/ // invadido em 1670; devolvido pelo Tratado de Ryswick (1697)
     ...perYear(1693, 1698, { r: { "French India": "Pondicherry (ocupação holandesa)" }, f: { "French India": "blank" }, o: { "French India": null } }), /*fixo*/ // ocupação holandesa set/1693–set/1699
-    ...perYear(100, 1681, { r: { "Louisiana N": null, "Louisiana S": null } }), /*fixo*/ // reivindicada por La Salle em 1682
+    ...perYear(1, 1681, { r: { "Louisiana N": null, "Louisiana S": null } }), /*fixo*/ // reivindicada por La Salle em 1682
     ...perYear(1690, 1695, { r: { "Savoy and Nice": "Ducado de Saboia (ocupação francesa)" }, f: { "Savoy and Nice": "x:fr" }, o: { "Savoy and Nice": null } }), /*fixo*/ // ocupado pela França 1690–1696 (Wikipedia, Duchy of Savoy); Tratado de Turim em 29/ago/1696
-    ...perYear(100, 1647, { r: { "Bahamas": null } }), /*fixo*/ // primeiro assentamento inglês permanente em Eleuthera (1648)
+    ...perYear(1, 1647, { r: { "Bahamas": null } }), /*fixo*/ // primeiro assentamento inglês permanente em Eleuthera (1648)
     ...perYear(1684, 1685, { r: { "Bahamas": null } }), /*fixo*/ // assentamentos queimados pelos espanhóis em 1684 e abandonados; New Providence recolonizada em 1686
     ...perYear(1706, 1717, { r: { "Bahamas": "Bahamas (sem governo; república de corsários e piratas)" }, f: { "Bahamas": "blank" }, o: { "Bahamas": null } }), /*fixo*/ // Nassau saqueada em 1703 e 1706; governo restaurado por Woodes Rogers em jul/1718
     ...perYear(1552, 1715, { m: [null, null, ["Ottoman Empire", "Banat"]] }), /*fixo*/ // eialete otomano de Temesvár até a conquista austríaca (out/1716)
@@ -99241,17 +99241,17 @@ export const EVENTS = {
     ...perYear(1505, 1708, { m: [null, null, ["Bukhara", "Kokand", "Khujand"]] }), /*fixo*/ // Shahrukh Biy funda o canato de Kokand em 1709
     ...perYear(1588, 1597, { m: [null, null, ["Bukhara", "Herat"]] }), /*fixo*/ // Herat uzbeque de 1588 até a batalha de 9/ago/1598
     ...perYear(1598, 1715, { m: [null, null, ["Persia", "Herat"]] }), /*fixo*/ // revolta abdali em Herat em 1716
-    ...perYear(100, 1755, { r: { "Seychelles": null } }), /*fixo*/ // posse francesa em 1756
+    ...perYear(1, 1755, { r: { "Seychelles": null } }), /*fixo*/ // posse francesa em 1756
     ...perYear(1710, 1714, { r: { "Mauritius": null } }), /*fixo*/ // holandeses saíram em 1710; posse francesa em 20/set/1715
     ...perYear(1713, 1762, { r: { "Saint Pierre and Miquelon": "Saint-Pierre e Miquelon (britânica)" }, f: { "Saint Pierre and Miquelon": "x:gb" }, o: { "Saint Pierre and Miquelon": "Reino da Grã-Bretanha" } }), /*fixo*/ // cedidas em Utrecht (1713); devolvidas em 1763
-    ...perYear(100, 1787, { r: { "French Polynesia": "Taiti e ilhas da Polinésia (chefias rivais)" }, f: { "French Polynesia": "blank" }, o: { "French Polynesia": null } }), /*fixo*/ // Reino do Taiti fundado por Pōmare I em 1788/91
+    ...perYear(1, 1787, { r: { "French Polynesia": "Taiti e ilhas da Polinésia (chefias rivais)" }, f: { "French Polynesia": "blank" }, o: { "French Polynesia": null } }), /*fixo*/ // Reino do Taiti fundado por Pōmare I em 1788/91
     ...perYear(1559, 1767, { r: { "Nepal": "Reinos do Nepal (Malla, Gorkha e outros)" }, f: { "Nepal": "blank" }, o: { "Nepal": null } }), /*fixo*/ // unificação por Prithvi Narayan Shah em 25/set/1768
     ...perYear(1596, 1613, { r: { "Lan Na": "Lan Na (sob suserania de Ayutthaya)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // Nawrata Minsaw vassalo de Naresuan; Chiang Mai retomada pelos birmaneses em 1614
     ...perYear(1614, 1726, { r: { "Lan Na": "Lan Na (vassalo da Birmânia)" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // Chiang Mai revoltou-se em 1727
     ...perYear(1627, 1672, { r: { "French Indochina": "Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // guerra Trịnh–Nguyễn, 1627–1672
     ...perYear(1592, 1626, { r: { "French Indochina": "Đại Việt (dinastia Lê; senhores Trịnh no norte e Nguyễn no sul)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
     ...perYear(1673, 1770, { r: { "French Indochina": "Đại Việt (dinastia Lê; senhores Trịnh no norte e Nguyễn no sul)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // revolta Tây Sơn em 1771
-    ...perYear(100, 1743, { r: { "Riyadh": null, "Qassim": null, "Hail": null } }), /*fixo*/ // Emirado de Diriyah desde 1744
+    ...perYear(1, 1743, { r: { "Riyadh": null, "Qassim": null, "Hail": null } }), /*fixo*/ // Emirado de Diriyah desde 1744
     ...perYear(1669, 1795, { r: { "Hasa": "Emirado de Bani Khalid (Hasa e Qatif)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/ // 1669–1796
     ...perYear(1669, 1751, { m: [null, null, ["Hasa", "Kuwait"]] }), /*fixo*/ // xeques de Bani Khalid; Al Sabah desde 1752
     ...perYear(1602, 1716, { m: [null, null, ["Persia", "Bahrain"]] }), /*fixo*/ // Bahrein safávida de 1602 a 1717
@@ -99266,18 +99266,18 @@ export const EVENTS = {
     ...perYear(1542, 1716, { m: [null, null, ["Peru", "Colombia", "Panama", "Ecuador"]] }), /*fixo*/ // Vice-Reino do Peru criado em 20/nov/1542; // Vice-Reino de Nova Granada criado em 27/mai/1717
     ...perYear(1724, 1738, { m: [null, null, ["Peru", "Colombia", "Panama", "Ecuador"]] }), /*fixo*/ // suprimido em 5/nov/1723; restabelecido em 20/ago/1739
     ...perYear(1607, 1731, { r: { "United States of America": "Colônias britânicas da América do Norte" } }), /*fixo*/ // Geórgia (13ª colônia) em 1732
-    ...perYear(100, 1744, { r: { "Swaziland": null } }), /*fixo*/ // reino suazi fundado em meados do séc. XVIII (Ngwane III)
-    ...perYear(100, 1799, { r: { "Orange Free State": null } }), /*fixo*/ // Klaarwater/Griquatown no início do séc. XIX
-    ...perYear(100, 1788, { r: { "Oregon": null } }), /*fixo*/ // disputa a partir da crise de Nootka (1789–1794)
-    ...perYear(100, 1854, { r: { "Sakhalin": null } }), /*fixo*/ // condomínio russo-japonês só no Tratado de Shimoda (1855)
+    ...perYear(1, 1744, { r: { "Swaziland": null } }), /*fixo*/ // reino suazi fundado em meados do séc. XVIII (Ngwane III)
+    ...perYear(1, 1799, { r: { "Orange Free State": null } }), /*fixo*/ // Klaarwater/Griquatown no início do séc. XIX
+    ...perYear(1, 1788, { r: { "Oregon": null } }), /*fixo*/ // disputa a partir da crise de Nootka (1789–1794)
+    ...perYear(1, 1854, { r: { "Sakhalin": null } }), /*fixo*/ // condomínio russo-japonês só no Tratado de Shimoda (1855)
     ...perYear(1600, 1809, { r: { "Madagascar": "Reinos de Madagascar (merinas, sakalavas e outros)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } }), /*fixo*/ // Andrianampoinimerina desde 1787; Radama I (1810–1828) quase unificou a ilha
     ...perYear(1667, 1773, { r: { "Grand Duchy of Oldenburg": "Condados de Oldemburgo e Delmenhorst (Dinamarca)" }, f: { "Grand Duchy of Oldenburg": "x:dk" }, o: { "Grand Duchy of Oldenburg": "Dinamarca" } }), /*fixo*/ // união pessoal 1667–1773; ducado em 1774
     ...perYear(1544, 1772, { r: { "Duchy of Holstein": "Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }), /*fixo*/ // Tratado de Tsarskoye Selo (1773)
     ...perYear(1660, 1689, { r: { "Dominica": "Dominica (neutra; caribes)" }, f: { "Dominica": "blank" }, o: { "Dominica": null } }), /*fixo*/ // deixada aos caribes pelo tratado anglo-francês de 1660
-    ...perYear(100, 1659, { r: { "Dominica": "Caribes" }, f: { "Dominica": "blank" }, o: { "Dominica": null } }), /*fixo*/
+    ...perYear(1, 1659, { r: { "Dominica": "Caribes" }, f: { "Dominica": "blank" }, o: { "Dominica": null } }), /*fixo*/
     ...perYear(1690, 1726, { r: { "Dominica": "Dominica (neutra; colonos franceses)" }, f: { "Dominica": "blank" }, o: { "Dominica": null } }), /*fixo*/ // neutra pelo tratado de 1660; colonos franceses desde 1690; colônia francesa formal em 1727
-    ...perYear(100, 1718, { r: { "Saint Vincent": "São Vicente (caribes)" }, f: { "Saint Vincent": "blank" }, o: { "Saint Vincent": null } }), /*fixo*/ // franceses em Barrouallie em 1719
-    ...perYear(100, 1720, { r: { "Greenland": "Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/ // colonização de Hans Egede em 1721
+    ...perYear(1, 1718, { r: { "Saint Vincent": "São Vicente (caribes)" }, f: { "Saint Vincent": "blank" }, o: { "Saint Vincent": null } }), /*fixo*/ // franceses em Barrouallie em 1719
+    ...perYear(1, 1720, { r: { "Greenland": "Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/ // colonização de Hans Egede em 1721
     ...perYear(1528, 1879, { r: { "Malaya": "Sultanatos malaios (Johor, Perak, Pahang e outros)" } }), /*fixo*/
     ...perYear(1621, 1750, { r: { "Maranhao": "Estado do Maranhão (Portugal)" }, f: { "Maranhao": "blank" }, o: { "Maranhao": "Portugal" } }), /*fixo*/ // criado em 1621, capital São Luís
     ...perYear(1641, 1643, { r: { "Maranhao": "Estado do Maranhão (disputado; São Luís holandesa)" }, f: { "Maranhao": "blank" }, o: { "Maranhao": null } }), /*fixo*/ // São Luís tomada pelos holandeses em nov/1641; evacuada em fev/1644
@@ -99294,56 +99294,56 @@ export const EVENTS = {
     ...perYear(1691, 1697, { r: { "Nice": "Condado de Nice (ocupação francesa)" }, f: { "Nice": "x:fr" }, o: { "Nice": null } }), /*fixo*/ // 1691–1697
     ...perYear(1747, 1750, { r: { "Balkh": "Balkh (Haji Khan, canato de Maimana)" }, f: { "Balkh": "blank" }, o: { "Balkh": null } }), /*fixo*/ // independência declarada em 1747
     ...perYear(1664, 1709, { r: { "Mauritius": "Maurício (Holanda)" }, f: { "Mauritius": "blank" }, o: { "Mauritius": "República das Sete Províncias Unidas" } }), /*fixo*/ // holandeses em 1638–1658 e 1664–1710
-    ...perYear(100, 1615, { r: { "British Guiana": null } }), /*fixo*/ // forte holandês de Kyk-over-al em 1616
+    ...perYear(1, 1615, { r: { "British Guiana": null } }), /*fixo*/ // forte holandês de Kyk-over-al em 1616
     ...perYear(1616, 1626, { r: { "British Guiana": "Essequibo (Holanda)" }, f: { "British Guiana": "blank" }, o: { "British Guiana": "República das Sete Províncias Unidas" } }), /*fixo*/ // Berbice fundada por Van Peere em 1627
     ...perYear(1627, 1744, { r: { "British Guiana": "Essequibo e Berbice (Holanda)" } }), /*fixo*/ // Demerara fundada em 1745
-    ...perYear(100, 1599, { r: { "Madagascar": "Madagascar (reinos e chefias locais)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } }), /*fixo*/ // reino sakalava surge por volta de 1600
-    ...perYear(100, 1526, { r: { "Netherlands Antilles": "Curaçao, Aruba e Bonaire (caquetíos)" }, f: { "Netherlands Antilles": "blank" }, o: { "Netherlands Antilles": null } }), /*fixo*/ // colonização espanhola de Curaçao em 1527
-    ...perYear(100, 1501, { r: { "Newfoundland": "Terra Nova (beotucos)" }, f: { "Newfoundland": "blank" }, o: { "Newfoundland": null } }), /*fixo*/ // viagens de Corte-Real (1500–1501)
-    ...perYear(100, 1554, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // suserania safávida a partir da Paz de Amasya (1555)
+    ...perYear(1, 1599, { r: { "Madagascar": "Madagascar (reinos e chefias locais)" }, f: { "Madagascar": "blank" }, o: { "Madagascar": null } }), /*fixo*/ // reino sakalava surge por volta de 1600
+    ...perYear(1, 1526, { r: { "Netherlands Antilles": "Curaçao, Aruba e Bonaire (caquetíos)" }, f: { "Netherlands Antilles": "blank" }, o: { "Netherlands Antilles": null } }), /*fixo*/ // colonização espanhola de Curaçao em 1527
+    ...perYear(1, 1501, { r: { "Newfoundland": "Terra Nova (beotucos)" }, f: { "Newfoundland": "blank" }, o: { "Newfoundland": null } }), /*fixo*/ // viagens de Corte-Real (1500–1501)
+    ...perYear(1, 1554, { r: { "Kartli-Kakheti": "Reinos de Kartli e Kakheti" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // suserania safávida a partir da Paz de Amasya (1555)
     ...perYear(1496, 1515, { m: [null, null, ["Ottoman Empire", "Montenegro"]] }), /*fixo*/ // Zeta anexada pelos otomanos (1496–1499); príncipe-bispado a partir de 1516
-    ...perYear(100, 1499, { m: ["Povos indígenas", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": null } }), /*fixo*/ // Cabral chega em abr/1500
-    ...perYear(100, 1499, { r: { "Bukhara": "Transoxiana (timúridas)" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }), /*fixo*/ // Xaibani Khan toma Bukhara e Samarcanda em 1500
+    ...perYear(1, 1499, { m: ["Povos indígenas", "blank", ["Kingdom of Brazil", "Rio Grande do Sul"]], o: { "Kingdom of Brazil": null } }), /*fixo*/ // Cabral chega em abr/1500
+    ...perYear(1, 1499, { r: { "Bukhara": "Transoxiana (timúridas)" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }), /*fixo*/ // Xaibani Khan toma Bukhara e Samarcanda em 1500
     ...perYear(1500, 1500, { r: { "Bukhara": "Transoxiana (disputada entre Xaibani Khan e Babur)" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }), /*fixo*/ // Babur retoma Samarcanda no outono de 1500
-    ...perYear(100, 1497, { m: ["Fergana (timúridas)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
+    ...perYear(1, 1497, { m: ["Fergana (timúridas)", "blank", ["Kokand", "Khujand"]], o: { "Kokand": null } }), /*fixo*/
     ...perYear(1459, 1468, { m: ["Império Timúrida (Abu Sa'id)", "blank", ["Herat", "Bukhara", "Kokand", "Khujand", "Kabul", "Khiva"]], o: { "Herat": null } }), /*fixo*/ // Abu Sa'id reina de Herat a Samarcanda de 1459 até morrer em fev/1469; depois o império se divide
     ...perYear(1497, 1500, { r: { "Sweden–Norway": "Suécia (União de Kalmar, sob João I)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // João I coroado em 1497; deposto em 1501
     ...perYear(1441, 1447, { r: { "Sweden–Norway": "Suécia (União de Kalmar)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Cristóvão da Baviera, outono de 1441 a 6/jan/1448
     ...perYear(1438, 1440, { r: { "Sweden–Norway": "Suécia (regência)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // regência de Carlos Knutsson, out/1438 a 1440
-    ...perYear(100, 1437, { r: { "Sweden–Norway": "Suécia (União de Kalmar)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Érico da Pomerânia; revolta de Engelbrekt 1434–1436
+    ...perYear(1, 1437, { r: { "Sweden–Norway": "Suécia (União de Kalmar)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Érico da Pomerânia; revolta de Engelbrekt 1434–1436
     ...perYear(1448, 1456, { r: { "Sweden–Norway": "Reino da Suécia" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Carlos VIII Knutsson rei de 20/jun/1448 a 24/fev/1457
     ...perYear(1457, 1463, { r: { "Sweden–Norway": "Suécia (União de Kalmar)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Cristiano I de 23/jun/1457 a 23/jun/1464
     ...perYear(1464, 1466, { r: { "Sweden–Norway": "Suécia (regência)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // regências de Kettil Karlsson Vasa, Jöns Bengtsson e Erik Axelsson
     ...perYear(1467, 1469, { r: { "Sweden–Norway": "Reino da Suécia" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/ // Carlos VIII de 12/nov/1467 a 15/mai/1470
     ...perYear(1470, 1496, { r: { "Sweden–Norway": "Suécia (União de Kalmar; regente Sten Sture)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
-    ...perYear(100, 1499, { m: ["Landgraviatos de Hesse-Kassel e Hesse-Marburg", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // reunidos por Guilherme II em 1500
+    ...perYear(1, 1499, { m: ["Landgraviatos de Hesse-Kassel e Hesse-Marburg", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // reunidos por Guilherme II em 1500
     ...perYear(1496, 1500, { r: { "Two Sicilies": "Reino de Nápoles (Frederico de Aragão)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Frederico rei desde out/1496
     ...perYear(1495, 1495, { r: { "Two Sicilies": "Reino de Nápoles (disputado; invasão de Carlos VIII)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Carlos VIII entra em Nápoles em fev/1495
-    ...perYear(100, 1494, { r: { "Two Sicilies": "Reino de Nápoles" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
+    ...perYear(1, 1494, { r: { "Two Sicilies": "Reino de Nápoles" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
     ...perYear(1435, 1441, { r: { "Two Sicilies": "Reino de Nápoles (René de Anjou; guerra com Afonso de Aragão)" } }), /*fixo*/ // Joana II morre em fev/1435; Afonso V conquista Nápoles em 1442
-    ...perYear(100, 1492, { m: [null, null, ["France", "Artois"]] }), /*fixo*/
+    ...perYear(1, 1492, { m: [null, null, ["France", "Artois"]] }), /*fixo*/
     ...perYear(1463, 1492, { m: [null, null, ["France", "Roussillon"]] }), /*fixo*/ // ocupado pela França até 1493 // Artois e Rossilhão devolvidos em 1493
     ...perYear(1439, 1443, { m: [null, null, ["Ottoman Empire", "Serbia"]] }), /*fixo*/ // Smederevo cai em 18/ago/1439, Novo Brdo em 27/jun/1441; restaurado pela Paz de Szeged (1444)
     ...perYear(1439, 1441, { r: { "Montenegro": "Zeta (Despotado da Sérvia)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/ // única parte livre do Despotado; últimas cidades tomadas em mar/1442
     ...perYear(1442, 1443, { r: { "Montenegro": "Zeta (disputada entre Veneza e Stjepan Vukčić)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/
     ...perYear(1444, 1450, { m: [null, null, ["Serbia", "Montenegro"]] }), /*fixo*/ // Zeta com o Despotado da Sérvia até 1451 (partes tomadas por Veneza e Kosača não separadas)
     ...perYear(1451, 1495, { r: { "Montenegro": "Principado de Zeta (Crnojević)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/ // Zeta cai sob os otomanos em 1496
-    ...perYear(100, 1493, { r: { "Bengal Subah": "Sultanato de Bengala (sultões habshis)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Alauddin Hussain Shah desde 1494
-    ...perYear(100, 1495, { r: { "Aceh": "Norte de Sumatra (Samudera Pasai e outros)" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }), /*fixo*/ // Sultanato de Aceh fundado c. 1496
-    ...perYear(100, 1494, { r: { "Kingdom of Württemberg": "Condado de Württemberg" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/ // ducado em 1495
-    ...perYear(100, 1504, { r: { "Kingdom of Bavaria": "Ducados da Baviera (Munique e Landshut)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // reunidos após a Guerra de Landshut (1505)
+    ...perYear(1, 1493, { r: { "Bengal Subah": "Sultanato de Bengala (sultões habshis)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Alauddin Hussain Shah desde 1494
+    ...perYear(1, 1495, { r: { "Aceh": "Norte de Sumatra (Samudera Pasai e outros)" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }), /*fixo*/ // Sultanato de Aceh fundado c. 1496
+    ...perYear(1, 1494, { r: { "Kingdom of Württemberg": "Condado de Württemberg" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/ // ducado em 1495
+    ...perYear(1, 1504, { r: { "Kingdom of Bavaria": "Ducados da Baviera (Munique e Landshut)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // reunidos após a Guerra de Landshut (1505)
     ...perYear(1450, 1498, { r: { "Lombardy": "Ducado de Milão (Sforza)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // Luís XII toma Milão em set/1499
     ...perYear(1447, 1449, { r: { "Lombardy": "República Ambrosiana (Milão)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // Filipe Maria Visconti morre em 13/ago/1447; Sforza duque em 25/mar/1450; Lodi e Piacenza com Veneza, Pavia com Sforza (não separados)
-    ...perYear(100, 1446, { r: { "Lombardy": "Ducado de Milão (Visconti)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // Filipe Maria Visconti, duque de 16/mai/1412 a 13/ago/1447
+    ...perYear(1, 1446, { r: { "Lombardy": "Ducado de Milão (Visconti)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // Filipe Maria Visconti, duque de 16/mai/1412 a 13/ago/1447
     // Guerra dos Cem Anos: Normandia (FR-14, 27, 50, 61, 76) e Guiena (FR-33, 40), fronteiras aproximadas
     ...perYear(1330, 1462, { m: ["Reino da Geórgia", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], o: { "Kartli-Kakheti": null } }), /*fixo*/ // Batalha de Chikhori (ago/1463): Bagrat coroado rei de Imereti; Abecásia e Gúria a partir de 1463
-    ...perYear(100, 1478, { r: { "Oudh": "Sultanato de Jaunpur (dinastia Sharqi)" }, f: { "Oudh": "blank" }, o: { "Oudh": null } }), /*fixo*/ // 1394–1479 (Bahlul Lodi vence Hussain Shah em 1479); fronteira aproximada (Awadh); Bihar não separado
+    ...perYear(1, 1478, { r: { "Oudh": "Sultanato de Jaunpur (dinastia Sharqi)" }, f: { "Oudh": "blank" }, o: { "Oudh": null } }), /*fixo*/ // 1394–1479 (Bahlul Lodi vence Hussain Shah em 1479); fronteira aproximada (Awadh); Bihar não separado
     ...perYear(1558, 1912, { m: [null, null, ["France", "Calais"]] }), /*fixo*/ // Calais retomada pelos franceses em jan/1558
     ...perYear(1347, 1557, { r: { "Calais": "Pale de Calais (Inglaterra)" }, f: { "Calais": "h:england" }, o: { "Calais": "Reino da Inglaterra" } }), /*fixo*/ // inglesa desde 1347; fronteira aproximada
-    ...perYear(100, 1429, { r: { "Achaea": "Principado da Acaia (Centurione II Zaccaria)", "Morea": "Despotado da Moreia" }, f: { "Achaea": "blank", "Morea": "blank" }, o: { "Achaea": null, "Morea": null } }), /*fixo*/ // Despotas tomam o centro da Acaia em 1430; Glarentza com Carlo Tocco desde 1421 (não separada)
-    ...perYear(100, 1437, { m: ["Andes (Reino de Cusco e outros povos)", "blank", ["Peru", "Ecuador", "Bolivia"]], o: { "Peru": null } }), /*fixo*/ // vitória sobre os chancas c. 1438: início do Império Inca
+    ...perYear(1, 1429, { r: { "Achaea": "Principado da Acaia (Centurione II Zaccaria)", "Morea": "Despotado da Moreia" }, f: { "Achaea": "blank", "Morea": "blank" }, o: { "Achaea": null, "Morea": null } }), /*fixo*/ // Despotas tomam o centro da Acaia em 1430; Glarentza com Carlo Tocco desde 1421 (não separada)
+    ...perYear(1, 1437, { m: ["Andes (Reino de Cusco e outros povos)", "blank", ["Peru", "Ecuador", "Bolivia"]], o: { "Peru": null } }), /*fixo*/ // vitória sobre os chancas c. 1438: início do Império Inca
     ...perYear(1429, 1429, { r: { "Arakan": "Reino de Arracão (Narameikhla; vassalo de Bengala)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }), /*fixo*/ // restaurado em 18/abr/1429; Mrauk-U fundada em 1430
-    ...perYear(100, 1428, { r: { "Arakan": "Arracão (Launggyet)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }), /*fixo*/
+    ...perYear(1, 1428, { r: { "Arakan": "Arracão (Launggyet)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }), /*fixo*/
     // Irã 1440–1451: Qara Qoyunlu só no oeste (Tabriz); Pérsia central timúrida até 1451 (Jahan Shah toma Isfahan e Shiraz em 1452–1453)
     ...perYear(1410, 1451, { r: { "West Persia": "Confederação Qara Qoyunlu" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/
     ...perYear(1409, 1446, { m: ["Império Timúrida (Shah Rukh)", "blank", ["Herat", "Persia", "Khiva", "Bukhara", "Kokand", "Khujand", "Kabul", "Afghanistan"]], o: { "Herat": null } }), /*fixo*/ // Shah Rukh morre em 13/mar/1447; Transoxiana governada por Ulugh Beg
@@ -99352,61 +99352,61 @@ export const EVENTS = {
     ...perYear(1450, 1912, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/ // Cherbourg entregue em 12/ago/1450
     ...perYear(1449, 1449, { r: { "Normandy": "Normandia (reconquista francesa em curso)" }, f: { "Normandy": "blank" }, o: { "Normandy": null } }), /*fixo*/ // guerra declarada em 31/jul/1449; Rouen em 29/out/1449; Caen, Bayeux, Falaise e Cherbourg ainda ingleses no inverno
     ...perYear(1419, 1448, { r: { "Normandy": "Normandia (Inglaterra)" }, f: { "Normandy": "h:england" }, o: { "Normandy": "Reino da Inglaterra" } }), /*fixo*/
-    ...perYear(100, 910, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/
+    ...perYear(1, 910, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/
     ...perYear(1204, 1418, { m: [null, null, ["France", "Normandy"]] }), /*fixo*/ // Rouen cai em jan/1419: toda a Normandia inglesa; leste perdido no fim de 1435 e retomado em 1436–1442 (não separado)
     ...perYear(1436, 1912, { m: [null, null, ["France", "Paris"]] }), /*fixo*/ // guarnição inglesa sai de Paris em 17/abr/1436
     ...perYear(1420, 1435, { r: { "Paris": "Paris (Inglaterra)" }, f: { "Paris": "h:england" }, o: { "Paris": "Reino da Inglaterra" } }), /*fixo*/ // Tratado de Troyes (1420); fronteira aproximada (Seine)
-    ...perYear(100, 1419, { m: [null, null, ["France", "Paris"]] }), /*fixo*/
+    ...perYear(1, 1419, { m: [null, null, ["France", "Paris"]] }), /*fixo*/
     ...perYear(1451, 1451, { m: [null, null, ["France", "Guyenne"]] }), /*fixo*/ // Bordeaux rende-se em 30/jun/1451
     ...perYear(1453, 1912, { m: [null, null, ["France", "Guyenne"]] }), /*fixo*/ // Castillon (17/jul/1453); Bordeaux rende-se em 19/out/1453
     ...perYear(1440, 1450, { r: { "Guyenne": "Guiena (Inglaterra)" }, f: { "Guyenne": "h:england" }, o: { "Guyenne": "Reino da Inglaterra" } }), /*fixo*/
     ...perYear(1452, 1452, { r: { "Guyenne": "Guiena (Inglaterra)" }, f: { "Guyenne": "h:england" }, o: { "Guyenne": "Reino da Inglaterra" } }), /*fixo*/ // Talbot retoma Bordeaux em 23/out/1452
-    ...perYear(100, 1439, { r: { "Guyenne": "Guiena (Inglaterra)" }, f: { "Guyenne": "h:england" }, o: { "Guyenne": "Reino da Inglaterra" } }), /*fixo*/ // pendente conferir extensão antes de 1440
-    ...perYear(100, 1497, { r: { "Trinidad": "Povos indígenas" }, f: { "Trinidad": "blank" }, o: { "Trinidad": null } }), /*fixo*/ // Colombo em jul/1498
+    ...perYear(1, 1439, { r: { "Guyenne": "Guiena (Inglaterra)" }, f: { "Guyenne": "h:england" }, o: { "Guyenne": "Reino da Inglaterra" } }), /*fixo*/ // pendente conferir extensão antes de 1440
+    ...perYear(1, 1497, { r: { "Trinidad": "Povos indígenas" }, f: { "Trinidad": "blank" }, o: { "Trinidad": null } }), /*fixo*/ // Colombo em jul/1498
     ...perYear(1494, 1495, { m: ["La Española (Espanha; La Isabela)", "blank", ["Dominican Republic", "Haiti"]], o: { "Dominican Republic": "Espanha" } }), /*fixo*/ // La Isabela fundada em jan/1494; Santo Domingo em 1496
-    ...perYear(100, 1493, { m: ["Hispaniola (cacicados taínos)", "blank", ["Dominican Republic", "Haiti"]], o: { "Dominican Republic": null } }), /*fixo*/
-    ...perYear(100, 1511, { r: { "ES Navarra": "Reino de Navarra" }, f: { "ES Navarra": "blank" }, o: { "ES Navarra": null } }), /*fixo*/ // Alta Navarra conquistada por Castela em jul/1512
+    ...perYear(1, 1493, { m: ["Hispaniola (cacicados taínos)", "blank", ["Dominican Republic", "Haiti"]], o: { "Dominican Republic": null } }), /*fixo*/
+    ...perYear(1, 1511, { r: { "ES Navarra": "Reino de Navarra" }, f: { "ES Navarra": "blank" }, o: { "ES Navarra": null } }), /*fixo*/ // Alta Navarra conquistada por Castela em jul/1512
     ...perYear(1512, 1912, { m: [null, null, ["Spain", "ES Navarra"]] }), /*fixo*/
-    ...perYear(100, 1491, { r: { "ES Granada": "Emirado de Granada (nasridas)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // Granada rende-se em 2/jan/1492
+    ...perYear(1, 1491, { r: { "ES Granada": "Emirado de Granada (nasridas)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // Granada rende-se em 2/jan/1492
     ...perYear(1492, 1912, { m: [null, null, ["Spain", "ES Granada"]] }), /*fixo*/
     ...perYear(1485, 1489, { r: { "AT Niederosterreich": "Baixa Áustria (ocupação húngara)" }, f: { "AT Niederosterreich": "blank" }, o: { "AT Niederosterreich": null } }), /*fixo*/ // Viena tomada por Matias Corvino em 1485, Wiener Neustadt em 1487; recuperada após a morte dele (6/abr/1490)
     ...perYear(1490, 1912, { m: [null, null, ["Austria Hungary", "AT Niederosterreich"]] }), /*fixo*/
     ...perYear(796, 1484, { m: [null, null, ["Austria Hungary", "AT Niederosterreich"]] }), /*fixo*/
-    ...perYear(100, 1478, { r: { "Spain": "Coroa de Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando II rei de Aragão em jan/1479: união com Castela
+    ...perYear(1, 1478, { r: { "Spain": "Coroa de Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando II rei de Aragão em jan/1479: união com Castela
     ...perYear(1409, 1478, { m: ["Coroa de Aragão", "blank", ["ES Aragon", "Catalonia", "Valencia", "Majorca", "Minorca", "Italy", "Sicily"]], o: { "ES Aragon": null } }), /*fixo*/ // João II de Aragão (morto em 19/jan/1479)
     ...perYear(1343, 1408, { m: ["Coroa de Aragão", "blank", ["ES Aragon", "Catalonia", "Valencia", "Majorca", "Minorca", "Italy"]], o: { "ES Aragon": null } }), /*fixo*/ // Sicília unida a Aragão com Martinho I em 1409
     ...perYear(1479, 1912, { m: [null, null, ["Spain", "ES Aragon"]] }), /*fixo*/
     ...perYear(1458, 1470, { r: { "Bohemia": "Reino da Boêmia (Jorge de Poděbrady)" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/
-    ...perYear(100, 1457, { r: { "Bohemia": "Reino da Boêmia" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Ladislau, o Póstumo (coroado em 1453, morto em 23/nov/1457); Jorge de Poděbrady eleito em 2/mar/1458 // eleito em 1458, morto em 22/mar/1471
+    ...perYear(1, 1457, { r: { "Bohemia": "Reino da Boêmia" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Ladislau, o Póstumo (coroado em 1453, morto em 23/nov/1457); Jorge de Poděbrady eleito em 2/mar/1458 // eleito em 1458, morto em 22/mar/1471
     ...perYear(1329, 1468, { m: [null, null, ["Bohemia", "Silesia"]] }), /*fixo*/ // Silésia na Coroa da Boêmia até passar a Matias Corvino (1469)
-    ...perYear(100, 1476, { r: { "Belgium": "Estado Borgonhês (Valois-Borgonha)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/ // Carlos, o Temerário, morto em Nancy em 5/jan/1477
+    ...perYear(1, 1476, { r: { "Belgium": "Estado Borgonhês (Valois-Borgonha)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/ // Carlos, o Temerário, morto em Nancy em 5/jan/1477
     ...perYear(1384, 1476, { m: [null, null, ["Belgium", "Franche-Comte"]] }), // Filipe, o Audaz, conde da Borgonha em 1384 /*fixo*/
     ...perYear(1475, 1475, { m: [null, null, ["Belgium", "Lorraine"]] }), /*fixo*/ // Nancy tomada em 30/nov/1475; retomada por René II em out/1476
     ...perYear(1477, 1478, { r: { "Franche-Comte": "Franco-Condado (disputado; invasão francesa)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/ // invadido por Luís XI em 1477; conquista completa em 1479
-    ...perYear(100, 1472, { r: { "Cyprus": "Reino de Chipre (Lusignan)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // Jaime II morre em jul/1473
-    ...perYear(100, 1477, { r: { "RU Novgorod": "República de Novgorod" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // anexada por Ivã III em jan/1478
-    ...perYear(100, 1469, { r: { "Sao Tome": "Ilhas desabitadas" }, f: { "Sao Tome": "blank" }, o: { "Sao Tome": null } }), /*fixo*/ // São Tomé descoberta em 21/dez/1470
-    ...perYear(100, 1480, { m: ["Condado da Provença", "blank", ["FR Provence", "Grasse"]], o: { "FR Provence": null, "Grasse": null } }), /*fixo*/ // Carlos IV do Maine deixa a Provença a Luís XI e morre em 11/dez/1481
+    ...perYear(1, 1472, { r: { "Cyprus": "Reino de Chipre (Lusignan)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // Jaime II morre em jul/1473
+    ...perYear(1, 1477, { r: { "RU Novgorod": "República de Novgorod" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // anexada por Ivã III em jan/1478
+    ...perYear(1, 1469, { r: { "Sao Tome": "Ilhas desabitadas" }, f: { "Sao Tome": "blank" }, o: { "Sao Tome": null } }), /*fixo*/ // São Tomé descoberta em 21/dez/1470
+    ...perYear(1, 1480, { m: ["Condado da Provença", "blank", ["FR Provence", "Grasse"]], o: { "FR Provence": null, "Grasse": null } }), /*fixo*/ // Carlos IV do Maine deixa a Provença a Luís XI e morre em 11/dez/1481
     ...perYear(1481, 1912, { m: [null, null, ["France", "FR Provence"]] }), /*fixo*/
     ...perYear(1491, 1531, { r: { "FR Bretagne": "Ducado da Bretanha (união pessoal com a França)" }, f: { "FR Bretagne": "blank" }, o: { "FR Bretagne": null } }), /*fixo*/ // Ana casa-se com Carlos VIII em dez/1491; união formal em 1532
-    ...perYear(100, 1490, { r: { "FR Bretagne": "Ducado da Bretanha" }, f: { "FR Bretagne": "blank" }, o: { "FR Bretagne": null } }), /*fixo*/
+    ...perYear(1, 1490, { r: { "FR Bretagne": "Ducado da Bretanha" }, f: { "FR Bretagne": "blank" }, o: { "FR Bretagne": null } }), /*fixo*/
     ...perYear(1532, 1912, { m: [null, null, ["France", "FR Bretagne"]] }), /*fixo*/
     ...perYear(1473, 1488, { r: { "Cyprus": "Reino de Chipre (Lusignan, sob controle veneziano)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // Catarina Cornaro cede a ilha a Veneza em fev/1489
-    ...perYear(100, 1488, { m: [null, null, ["ES Granada", "ES Almeria"]] }), /*fixo*/ // Almería rende-se em dez/1489
+    ...perYear(1, 1488, { m: [null, null, ["ES Granada", "ES Almeria"]] }), /*fixo*/ // Almería rende-se em dez/1489
     ...perYear(1489, 1912, { m: [null, null, ["Spain", "ES Almeria"]] }), /*fixo*/
     ...perYear(624, 1486, { m: [null, null, ["ES Granada", "ES Malaga"]] }), /*fixo*/ // Málaga tomada em ago/1487
     ...perYear(1487, 1912, { m: [null, null, ["Spain", "ES Malaga"]] }), /*fixo*/
     ...perYear(1469, 1489, { m: [null, null, ["Hungary", "Silesia"]] }), /*fixo*/ // Silésia e Morávia com Matias Corvino desde 1469 (Paz de Olomouc, 1479) até 1490
     ...perYear(1479, 1492, { r: { "Franche-Comte": "Franco-Condado (ocupação francesa)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/ // ocupado por Luís XI em 1479; devolvido em Senlis (1493)
-    ...perYear(100, 1489, { r: { "Maratha": "Sultanato Bahmani" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Ahmadnagar, Bijapur e Berar independentes em 1490
+    ...perYear(1, 1489, { r: { "Maratha": "Sultanato Bahmani" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Ahmadnagar, Bijapur e Berar independentes em 1490
     ...perYear(1415, 1434, { r: { "Bengal Subah": "Sultanato de Bengala (casa de Ganesha)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Jalaluddin Muhammad Shah (1415–1416, 1418–1433), Shamsuddin Ahmad Shah (1433–1435)
     ...perYear(1435, 1486, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Ilyas Shahi)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // golpe habshi em 1487
-    ...perYear(100, 1481, { r: { "Gold Coast GB": "Costa do Ouro (estados akan)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/ // São Jorge da Mina fundado em 1482
+    ...perYear(1, 1481, { r: { "Gold Coast GB": "Costa do Ouro (estados akan)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/ // São Jorge da Mina fundado em 1482
     ...perYear(1469, 1489, { r: { "Goa": "Goa (Sultanato Bahmani)" } }), /*fixo*/ // conquistada aos Vijayanagara em 1469; Bijapur independente em 1490
-    ...perYear(100, 1468, { r: { "Goa": "Goa (Império de Vijayanagara)" } }), /*fixo*/
+    ...perYear(1, 1468, { r: { "Goa": "Goa (Império de Vijayanagara)" } }), /*fixo*/
     ...perYear(1465, 1471, { r: { "Morocco": "Marrocos (disputado após a revolta de Fez de 1465)" } }), /*fixo*/ // Abd al-Haqq II morto em 1465; wattássidas desde 1472
-    ...perYear(100, 1464, { r: { "Morocco": "Sultanato Merínida (Marrocos)" } }), /*fixo*/
-    ...perYear(100, 1470, { r: { "Duchy of Modena": "Marquesado de Ferrara e Ducado de Módena e Reggio (Este)" } }), /*fixo*/ // Borso feito duque de Ferrara em 1471
+    ...perYear(1, 1464, { r: { "Morocco": "Sultanato Merínida (Marrocos)" } }), /*fixo*/
+    ...perYear(1, 1470, { r: { "Duchy of Modena": "Marquesado de Ferrara e Ducado de Módena e Reggio (Este)" } }), /*fixo*/ // Borso feito duque de Ferrara em 1471
     ...perYear(1470, 1492, { r: { "Sao Tome": "São Tomé e Príncipe (descobertas por Portugal; povoamento a partir de 1493)" }, f: { "Sao Tome": "blank" }, o: { "Sao Tome": null } }), /*fixo*/
     ...perYear(1471, 1489, { r: { "Bohemia": "Reino da Boêmia (Jagelões)" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Vladislau II rei desde 1471
     // revisão 1400–1409
@@ -99416,7 +99416,7 @@ export const EVENTS = {
     ...perYear(1405, 1408, { m: ["Império Timúrida (guerra de sucessão)", "blank", ["Herat", "Persia", "Persian Caspian", "Khiva", "Bukhara", "Kokand", "Khujand", "Kabul", "Afghanistan"]], o: { "Herat": null } }), /*fixo*/ // Khalil Sultan em Samarcanda; Xá Rukh em Herat; Samarcanda tomada por Xá Rukh em 13/mai/1409
     ...perYear(1405, 1409, { r: { "West Persia": "Azerbaijão (disputado entre timúridas, jalayiridas e Qara Qoyunlu)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // Miran Shah morto em 1408
     ...perYear(1405, 1410, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/ // Ahmad Jalayir morto por Qara Yusuf em 1410; Bagdá capital jalayirida até 1411
-    ...perYear(100, 1401, { r: { "Serbia": "Principado da Sérvia (vassalo otomano)" } }), /*fixo*/ // Estêvão Lazarević déspota em 1402
+    ...perYear(1, 1401, { r: { "Serbia": "Principado da Sérvia (vassalo otomano)" } }), /*fixo*/ // Estêvão Lazarević déspota em 1402
     ...perYear(1400, 1405, { r: { "French Indochina": "Đại Ngu (dinastia Hồ)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Hồ Quý Ly em 1400
     ...perYear(1406, 1406, { r: { "French Indochina": "Đại Ngu (invasão Ming)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Ming entram em 19/nov/1406; Hồ capturados em 16/jun/1407
     ...perYear(1400, 1401, { m: [null, null, ["Ottoman Empire", "Karaman", "Candar"]] }), /*fixo*/ // anexados por Bajazeto I nos anos 1390; restaurados por Timur após Ancara (1402)
@@ -99425,43 +99425,43 @@ export const EVENTS = {
     ...perYear(1400, 1413, { r: { "British Raj": "Sultanato de Délhi (Tughlaq e Daulat Khan Lodi)" } }), /*fixo*/ // Khizr Khan toma Délhi em 28/mai/1414
     ...perYear(1410, 1411, { r: { "ES Aragon": "Coroa de Aragão (interregno)" } }), /*fixo*/ // Martinho I morre em 31/mai/1410; Compromisso de Caspe (jun/1412)
     ...perYear(1412, 1449, { r: { "Ceylon": "Ceilão (Reino de Kotte; Reino de Jaffna ao norte)" } }), /*fixo*/ // Jaffna conquistada por Parakramabahu VI em 1450
-    ...perYear(100, 1411, { r: { "Ceylon": "Ceilão (Reino de Gampola; Reino de Jaffna ao norte)" } }), /*fixo*/ // capital mudada de Gampola em 1412
+    ...perYear(1, 1411, { r: { "Ceylon": "Ceilão (Reino de Gampola; Reino de Jaffna ao norte)" } }), /*fixo*/ // capital mudada de Gampola em 1412
     ...perYear(1417, 1418, { r: { "Normandy": "Normandia (conquista inglesa em curso)" }, f: { "Normandy": "blank" }, o: { "Normandy": null } }), /*fixo*/ // Henrique V desembarca em ago/1417; Rouen cai em jan/1419
-    ...perYear(100, 1416, { r: { "Papal States": "Estados Papais (Cisma do Ocidente)" } }), /*fixo*/ // Martinho V eleito em nov/1417
-    ...perYear(100, 1414, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Ilyas Shahi)" } }), /*fixo*/ // casa de Ganesha a partir de 1415
-    ...perYear(100, 1415, { r: { "Piedmont": "Condado de Saboia" } }), /*fixo*/ // Amadeu VIII feito duque em 1416
-    ...perYear(100, 1446, { r: { "Kingdom of Bavaria": "Ducados da Baviera (Munique, Landshut e outros)" } }), /*fixo*/ // Baviera-Straubing até 1425 e Baviera-Ingolstadt até 1447
+    ...perYear(1, 1416, { r: { "Papal States": "Estados Papais (Cisma do Ocidente)" } }), /*fixo*/ // Martinho V eleito em nov/1417
+    ...perYear(1, 1414, { r: { "Bengal Subah": "Sultanato de Bengala (dinastia Ilyas Shahi)" } }), /*fixo*/ // casa de Ganesha a partir de 1415
+    ...perYear(1, 1415, { r: { "Piedmont": "Condado de Saboia" } }), /*fixo*/ // Amadeu VIII feito duque em 1416
+    ...perYear(1, 1446, { r: { "Kingdom of Bavaria": "Ducados da Baviera (Munique, Landshut e outros)" } }), /*fixo*/ // Baviera-Straubing até 1425 e Baviera-Ingolstadt até 1447
     // revisão 1420–1429
     ...perYear(1429, 1440, { r: { "Ryukyu": "Reino de Ryukyu" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }), /*fixo*/ // Shō Hashi unifica Okinawa (Nanzan em 1429, segundo Sai On)
     ...perYear(1416, 1428, { r: { "Ryukyu": "Okinawa (reinos de Chūzan e Nanzan)" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }), /*fixo*/ // Hokuzan conquistado em 1416 (Sai On)
-    ...perYear(100, 1415, { r: { "Ryukyu": "Okinawa (reinos de Chūzan, Nanzan e Hokuzan)" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }), /*fixo*/
+    ...perYear(1, 1415, { r: { "Ryukyu": "Okinawa (reinos de Chūzan, Nanzan e Hokuzan)" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }), /*fixo*/
     ...perYear(1418, 1427, { r: { "French Indochina": "Jiaozhi (domínio Ming; revolta de Lê Lợi)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": "Dinastia Ming" } }), /*fixo*/ // dinastia Lê em abr/1428
     ...perYear(1407, 1417, { r: { "French Indochina": "Jiaozhi (domínio Ming)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": "Dinastia Ming" } }), /*fixo*/ // província criada em jul/1407
     ...perYear(1420, 1435, { r: { "Bohemia": "Reino da Boêmia (guerras hussitas)" } }), /*fixo*/ // Lipany em 30/mai/1434; Sigismundo aceito em Jihlava (1436)
-    ...perYear(100, 1427, { r: { "Mexico": "Hegemonia tepaneca de Azcapotzalco e outros povos" } }), /*fixo*/ // Tríplice Aliança derruba Maxtla em 1428
-    ...perYear(100, 1427, { m: ["Estepe cazaque e Sibéria ocidental (cãs chinguisidas rivais)", "blank", ["Kazakh Middle", "RU Sibir"]], o: { "Kazakh Middle": null } }), /*fixo*/ // Abu'l-Khayr cã em 1428
+    ...perYear(1, 1427, { r: { "Mexico": "Hegemonia tepaneca de Azcapotzalco e outros povos" } }), /*fixo*/ // Tríplice Aliança derruba Maxtla em 1428
+    ...perYear(1, 1427, { m: ["Estepe cazaque e Sibéria ocidental (cãs chinguisidas rivais)", "blank", ["Kazakh Middle", "RU Sibir"]], o: { "Kazakh Middle": null } }), /*fixo*/ // Abu'l-Khayr cã em 1428
     // revisão 1430–1439
     ...perYear(1421, 1438, { m: [null, null, ["Serbia", "Montenegro"]] }), /*fixo*/ // Balša III passa Zeta a Estêvão Lazarević em 1421
-    ...perYear(100, 1420, { r: { "Montenegro": "Senhorio de Zeta (Balšić)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/
-    ...perYear(100, 1459, { r: { "Duchy of Holstein": "Condado de Holstein (Schauenburg)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }), /*fixo*/ // Adolfo VIII morre em 1459
+    ...perYear(1, 1420, { r: { "Montenegro": "Senhorio de Zeta (Balšić)" }, f: { "Montenegro": "blank" }, o: { "Montenegro": null } }), /*fixo*/
+    ...perYear(1, 1459, { r: { "Duchy of Holstein": "Condado de Holstein (Schauenburg)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }), /*fixo*/ // Adolfo VIII morre em 1459
     ...perYear(1460, 1473, { r: { "Duchy of Holstein": "Condado de Holstein (Dinamarca)" } }), /*fixo*/ // Tratado de Ribe (mar/1460); ducado em 1474
-    ...perYear(100, 1409, { r: { "Duchy of Schleswig": "Ducado de Schleswig (Schauenburg)" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/ // feudo hereditário da coroa dinamarquesa desde 1386
+    ...perYear(1, 1409, { r: { "Duchy of Schleswig": "Ducado de Schleswig (Schauenburg)" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/ // feudo hereditário da coroa dinamarquesa desde 1386
     ...perYear(1410, 1431, { r: { "Duchy of Schleswig": "Ducado de Schleswig (guerra entre Dinamarca e Holstein)" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/ // guerra desde 1410; paz em 1432
     ...perYear(1432, 1459, { r: { "Duchy of Schleswig": "Ducado de Schleswig (Schauenburg)" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/ // Cristiano I duque em 1460
-    ...perYear(100, 1455, { r: { "Cape Verde": "Ilhas desabitadas" }, f: { "Cape Verde": "blank" }, o: { "Cape Verde": null } }), /*fixo*/ // descoberto em 1456
+    ...perYear(1, 1455, { r: { "Cape Verde": "Ilhas desabitadas" }, f: { "Cape Verde": "blank" }, o: { "Cape Verde": null } }), /*fixo*/ // descoberto em 1456
     ...perYear(1456, 1461, { r: { "Cape Verde": "Cabo Verde (Portugal; ainda desabitado)" }, f: { "Cape Verde": "blank" }, o: { "Cape Verde": "Portugal" } }), /*fixo*/ // Ribeira Grande fundada em 1462
-    ...perYear(100, 1433, { r: { "Portuguese Guinea PT": "Reinos locais" } }), /*fixo*/ // portugueses passam o Cabo Bojador em 1434
-    ...perYear(100, 1433, { r: { "Orissa": "Reino de Orissa (dinastia Ganga oriental)" } }), /*fixo*/ // Kapilendra Deva funda o Império Gajapati em 1434
-    ...perYear(100, 1480, { r: { "Tibet": "Tibete (dinastia Phagmodrupa)" } }), /*fixo*/ // Rinpungpa depõem Kunga Lekpa em 1481
-    ...perYear(100, 1474, { r: { "ID Java": "Java (Império Majapahit)" } }), /*fixo*/ // Sultanato de Demak fundado em 1475
+    ...perYear(1, 1433, { r: { "Portuguese Guinea PT": "Reinos locais" } }), /*fixo*/ // portugueses passam o Cabo Bojador em 1434
+    ...perYear(1, 1433, { r: { "Orissa": "Reino de Orissa (dinastia Ganga oriental)" } }), /*fixo*/ // Kapilendra Deva funda o Império Gajapati em 1434
+    ...perYear(1, 1480, { r: { "Tibet": "Tibete (dinastia Phagmodrupa)" } }), /*fixo*/ // Rinpungpa depõem Kunga Lekpa em 1481
+    ...perYear(1, 1474, { r: { "ID Java": "Java (Império Majapahit)" } }), /*fixo*/ // Sultanato de Demak fundado em 1475
     ...perYear(1475, 1526, { r: { "ID Java": "Java (Majapahit e Sultanato de Demak)" } }), /*fixo*/ // queda de Daha em 1527
-    ...perYear(100, 1457, { m: ["Landgraviato de Hesse", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // partilhado em 1458
-    ...perYear(100, 1451, { r: { "Duchy of Modena": "Marquesado de Ferrara, Módena e Reggio (Este)" } }), /*fixo*/ // Borso duque de Módena e Reggio em 1452
-    ...perYear(100, 1517, { r: { "Angola PT": "Reino do Congo e outros povos" } }), /*fixo*/ // Ndongo registrado a partir de 1518
-    ...perYear(100, 1499, { r: { "ID Sulawesi": "Celebes (reinos locais)" } }), /*fixo*/
-    ...perYear(100, 1525, { r: { "ID Borneo": "Bornéu (reinos locais)" } }), /*fixo*/
-    ...perYear(100, 1499, { f: { "Brunei": "blank" } }), /*fixo*/ // sem fonte para bandeira tão antiga
-    ...perYear(100, 1525, { r: { "Austria Hungary": "Terras dos Habsburgo (Áustria)" } }), /*fixo*/ // "Monarquia de Habsburgo" só após 1526
+    ...perYear(1, 1457, { m: ["Landgraviato de Hesse", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // partilhado em 1458
+    ...perYear(1, 1451, { r: { "Duchy of Modena": "Marquesado de Ferrara, Módena e Reggio (Este)" } }), /*fixo*/ // Borso duque de Módena e Reggio em 1452
+    ...perYear(1, 1517, { r: { "Angola PT": "Reino do Congo e outros povos" } }), /*fixo*/ // Ndongo registrado a partir de 1518
+    ...perYear(1, 1499, { r: { "ID Sulawesi": "Celebes (reinos locais)" } }), /*fixo*/
+    ...perYear(1, 1525, { r: { "ID Borneo": "Bornéu (reinos locais)" } }), /*fixo*/
+    ...perYear(1, 1499, { f: { "Brunei": "blank" } }), /*fixo*/ // sem fonte para bandeira tão antiga
+    ...perYear(1, 1525, { r: { "Austria Hungary": "Terras dos Habsburgo (Áustria)" } }), /*fixo*/ // "Monarquia de Habsburgo" só após 1526
     ...perYear(1396, 1408, { r: { "Liguria": "República de Gênova (senhorio do rei da França)" } }), /*fixo*/ // Carlos VI "difensor del comune" 1396; revolta de 1409
     // revisão 1390–1399
     ...perYear(1390, 1391, { m: ["Império Timúrida (Timur)", "blank", ["Herat", "West Persia", "Khiva", "Bukhara", "Kokand", "Khujand", "Kabul", "Afghanistan"]], o: { "Herat": null } }), /*fixo*/
@@ -99472,113 +99472,113 @@ export const EVENTS = {
     ...perYear(1390, 1391, { r: { "Persian Caspian": "Mazandaran (sayyids marashis)" }, f: { "Persian Caspian": "blank" }, o: { "Persian Caspian": null } }), /*fixo*/
     ...perYear(1390, 1392, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
     ...perYear(1394, 1399, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
-    ...perYear(100, 1399, { r: { "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh" } }), /*fixo*/
+    ...perYear(1, 1399, { r: { "Azerbaijani khanates": "Shirvan (xirvanxás) e Karabakh" } }), /*fixo*/
     ...perYear(1391, 1396, { m: [null, null, ["Ottoman Empire", "Candar"]] }), /*fixo*/ // Kastamonu tomada por Bajazeto I em 1391; Isfendiyar vassalo em Sinop
     ...perYear(1397, 1399, { m: [null, null, ["Ottoman Empire", "Karaman", "Candar"]] }), /*fixo*/ // Konya tomada e Alaattin Ali executado em 1397
-    ...perYear(100, 1399, { r: { "French Indochina": "Đại Việt (dinastia Trần)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Hồ Quý Ly toma o trono em 1400
-    ...perYear(100, 1399, { r: { "British Raj": "Sultanato de Délhi (dinastia Tughlaq)" } }), /*fixo*/ // Délhi saqueada por Timur em dez/1398
-    ...perYear(100, 1393, { m: [null, null, ["British Raj", "Oudh"]] }), /*fixo*/ // Malik Sarwar em Jaunpur desde mai/1394
+    ...perYear(1, 1399, { r: { "French Indochina": "Đại Việt (dinastia Trần)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Hồ Quý Ly toma o trono em 1400
+    ...perYear(1, 1399, { r: { "British Raj": "Sultanato de Délhi (dinastia Tughlaq)" } }), /*fixo*/ // Délhi saqueada por Timur em dez/1398
+    ...perYear(1, 1393, { m: [null, null, ["British Raj", "Oudh"]] }), /*fixo*/ // Malik Sarwar em Jaunpur desde mai/1394
     ...perYear(1305, 1391, { m: [null, null, ["British Raj", "IN Malwa"]] }), /*fixo*/ // Dilawar Khan independente de fato desde 1392
     ...perYear(1304, 1397, { m: [null, null, ["British Raj", "IN Gujarat"]] }), /*fixo*/ // Zafar Khan governador desde 1391
-    ...perYear(100, 1399, { m: ["Península Malaia (reinos locais)", "blank", ["Malacca", "Malaya"]], r: { "Malacca": "Península Malaia (reinos locais)" } }), /*fixo*/ // Malaca fundada por volta de 1400
-    ...perYear(100, 1391, { r: { "Korea": "Reino de Goryeo" } }), /*fixo*/ // abdicação de Gongyang em 12/jul/1392
-    ...perYear(100, 1391, { r: { "Imperial Japan": "Japão (Cortes do Norte e do Sul; xogunato Ashikaga)" } }), /*fixo*/ // reunificação em 11/ago/1392
-    ...perYear(100, 1394, { r: { "Lombardy": "Senhorio de Milão (Visconti)" } }), /*fixo*/ // Gian Galeazzo duque em mai/1395
+    ...perYear(1, 1399, { m: ["Península Malaia (reinos locais)", "blank", ["Malacca", "Malaya"]], r: { "Malacca": "Península Malaia (reinos locais)" } }), /*fixo*/ // Malaca fundada por volta de 1400
+    ...perYear(1, 1391, { r: { "Korea": "Reino de Goryeo" } }), /*fixo*/ // abdicação de Gongyang em 12/jul/1392
+    ...perYear(1, 1391, { r: { "Imperial Japan": "Japão (Cortes do Norte e do Sul; xogunato Ashikaga)" } }), /*fixo*/ // reunificação em 11/ago/1392
+    ...perYear(1, 1394, { r: { "Lombardy": "Senhorio de Milão (Visconti)" } }), /*fixo*/ // Gian Galeazzo duque em mai/1395
     ...perYear(1389, 1396, { r: { "Sweden–Norway": "Reino da Suécia (Margarida I)" } }), /*fixo*/ // União de Kalmar em 17/jun/1397
     ...perYear(1364, 1388, { r: { "Sweden–Norway": "Reino da Suécia (Alberto de Mecklemburgo)" } }), /*fixo*/ // derrotado por Margarida em 1389
     ...perYear(1356, 1392, { r: { "Bulgaria": "Bulgária (tsarados de Tarnovo e Vidin)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // Vidin até 1396
-    ...perYear(100, 1394, { r: { "Smolensk": "Principado de Smolensk" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
+    ...perYear(1, 1394, { r: { "Smolensk": "Principado de Smolensk" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
     ...perYear(1401, 1403, { r: { "Smolensk": "Principado de Smolensk (Yury)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
     ...perYear(1386, 1395, { r: { "Achaea": "Principado da Acaia (Companhia Navarra)" } }), /*fixo*/
     ...perYear(1396, 1401, { r: { "Achaea": "Principado da Acaia (Pedro de San Superano)" } }), /*fixo*/
     ...perYear(1402, 1403, { r: { "Achaea": "Principado da Acaia (Maria II Zaccaria)" } }), /*fixo*/ // Centurione II príncipe em 1404
-    ...perYear(100, 1416, { r: { "Bahrain": "Bahrein (dinastia Jarwanida)", "Hasa": "Al-Hasa e Qatif (dinastia Jarwanida)" } }), /*fixo*/ // Jabridas a partir de 1417
-    ...perYear(100, 1527, { r: { "Lippe": "Senhorio de Lippe" } }), /*fixo*/ // condado imperial em 1528/1529
-    ...perYear(100, 1434, { r: { "LV Livonia": "Livônia (Terra Mariana: Ordem Livoniana e bispados)" } }), /*fixo*/ // confederação assinada em Walk em 4/dez/1435
-    ...perYear(100, 1404, { r: { "Philippines": "Reinos e chefias locais" } }), /*fixo*/ // Sultanato de Sulu fundado em 17/nov/1405
+    ...perYear(1, 1416, { r: { "Bahrain": "Bahrein (dinastia Jarwanida)", "Hasa": "Al-Hasa e Qatif (dinastia Jarwanida)" } }), /*fixo*/ // Jabridas a partir de 1417
+    ...perYear(1, 1527, { r: { "Lippe": "Senhorio de Lippe" } }), /*fixo*/ // condado imperial em 1528/1529
+    ...perYear(1, 1434, { r: { "LV Livonia": "Livônia (Terra Mariana: Ordem Livoniana e bispados)" } }), /*fixo*/ // confederação assinada em Walk em 4/dez/1435
+    ...perYear(1, 1404, { r: { "Philippines": "Reinos e chefias locais" } }), /*fixo*/ // Sultanato de Sulu fundado em 17/nov/1405
     // revisão 1380–1389
     ...perYear(1380, 1380, { m: ["Império Timúrida (Timur)", "blank", ["Khiva", "Bukhara", "Kokand", "Khujand"]], o: { "Khiva": null } }), /*fixo*/
     ...perYear(1380, 1380, { r: { "Herat": "Herat (dinastia Kart)", "Kabul": "Cabul", "Afghanistan": "Kandahar" }, f: { "Herat": "blank", "Kabul": "blank", "Afghanistan": "blank" }, o: { "Herat": null, "Kabul": null, "Afghanistan": null } }), /*fixo*/ // Herat tomada por Timur em 1381
     ...perYear(1381, 1385, { m: ["Império Timúrida (Timur)", "blank", ["Khiva", "Bukhara", "Kokand", "Khujand", "Herat", "Kabul", "Afghanistan"]], o: { "Khiva": null } }), /*fixo*/
     ...perYear(1386, 1389, { m: ["Império Timúrida (Timur)", "blank", ["Khiva", "Bukhara", "Kokand", "Khujand", "Herat", "Kabul", "Afghanistan", "West Persia"]], o: { "Khiva": null } }), /*fixo*/ // Tabriz tomada por Timur em 1386
-    ...perYear(100, 1389, { r: { "Persia": "Pérsia (príncipes muzaffáridas)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
-    ...perYear(100, 1389, { r: { "Persian Caspian": "Mazandaran (sayyids marashis)" }, f: { "Persian Caspian": "blank" }, o: { "Persian Caspian": null } }), /*fixo*/
+    ...perYear(1, 1389, { r: { "Persia": "Pérsia (príncipes muzaffáridas)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
+    ...perYear(1, 1389, { r: { "Persian Caspian": "Mazandaran (sayyids marashis)" }, f: { "Persian Caspian": "blank" }, o: { "Persian Caspian": null } }), /*fixo*/
     ...perYear(1380, 1385, { m: ["Sultanato Jalayirida", "blank", ["IQ Baghdad", "West Persia"]], o: { "IQ Baghdad": null } }), /*fixo*/ // Bagdá e Tabriz
     ...perYear(1386, 1389, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
     ...perYear(1371, 1389, { r: { "Serbia": "Principado da Sérvia (Sérvia Morávia)" } }), /*fixo*/ // Milica aceita a suserania otomana no verão de 1390
     ...perYear(1383, 1384, { r: { "Portugal": "Reino de Portugal (interregno)" } }), /*fixo*/ // João I aclamado em 6/abr/1385
     ...perYear(1382, 1383, { r: { "Congress Poland": "Reino da Polônia (interregno)" } }), /*fixo*/ // Edviges coroada em 16/out/1384
-    ...perYear(100, 1385, { r: { "Achaea": "Principado da Acaia" } }), /*fixo*/
-    ...perYear(100, 1383, { r: { "Belgium": "Países Baixos (Flandres, Brabante, Holanda e outros)" } }), /*fixo*/ // Flandres herdada por Filipe, o Audaz, em jan/1384
+    ...perYear(1, 1385, { r: { "Achaea": "Principado da Acaia" } }), /*fixo*/
+    ...perYear(1, 1383, { r: { "Belgium": "Países Baixos (Flandres, Brabante, Holanda e outros)" } }), /*fixo*/ // Flandres herdada por Filipe, o Audaz, em jan/1384
     ...perYear(1384, 1427, { r: { "Belgium": "Países Baixos (Flandres borgonhesa, Brabante, Holanda e outros)" } }), /*fixo*/ // Hainaut e Holanda em 1428 (Delft), Brabante em 1430
     // revisão 1370–1379 e Bálcãs
     ...perYear(1261, 1386, { m: [null, null, ["Constantinople", "Ottoman Macedonia"]] }), /*fixo*/ // Tessalônica bizantina até abr/1387
     ...perYear(1403, 1422, { m: [null, null, ["Constantinople", "Ottoman Macedonia"]] }), /*fixo*/ // devolvida pelo Tratado de Galípoli (1403)
     ...perYear(1423, 1429, { r: { "Ottoman Macedonia": "Tessalônica (Veneza)" }, f: { "Ottoman Macedonia": "h:venice" }, o: { "Ottoman Macedonia": "República de Veneza" } }), /*fixo*/ // entregue a Veneza em set/1423
-    ...perYear(100, 1429, { r: { "Epirus": "Despotado do Epiro" }, f: { "Epirus": "blank" }, o: { "Epirus": null } }), /*fixo*/
-    ...perYear(100, 1384, { r: { "Albania": "Principados albaneses" }, f: { "Albania": "blank" }, o: { "Albania": null } }), /*fixo*/
+    ...perYear(1, 1429, { r: { "Epirus": "Despotado do Epiro" }, f: { "Epirus": "blank" }, o: { "Epirus": null } }), /*fixo*/
+    ...perYear(1, 1384, { r: { "Albania": "Principados albaneses" }, f: { "Albania": "blank" }, o: { "Albania": null } }), /*fixo*/
     ...perYear(1385, 1416, { r: { "Albania": "Principados albaneses (vassalos otomanos)" }, f: { "Albania": "blank" }, o: { "Albania": null } }), /*fixo*/ // batalha de Savra (1385)
     ...perYear(1371, 1394, { r: { "Kosovo and Macedonia": "Kosovo e Macedônia (senhores sérvios; vassalos otomanos)" }, f: { "Kosovo and Macedonia": "blank" }, o: { "Kosovo and Macedonia": null } }), /*fixo*/ // vassalos após Maritsa (1371)
-    ...perYear(100, 1392, { r: { "Greece": "Grécia central (Tessália e Ducado de Atenas)" }, f: { "Greece": "blank" }, o: { "Greece": null } }), /*fixo*/
+    ...perYear(1, 1392, { r: { "Greece": "Grécia central (Tessália e Ducado de Atenas)" }, f: { "Greece": "blank" }, o: { "Greece": null } }), /*fixo*/
     ...perYear(1354, 1461, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos dos Gattilusi, Quios genovesa)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/
     ...perYear(1373, 1462, { m: [null, null, ["Bosnia-Herzegovina", "Ottoman Sandzak"]] }), /*fixo*/ // Polimlje tomado por Tvrtko em 1373
     ...perYear(1371, 1372, { m: [null, null, ["Serbia", "Ottoman Sandzak"]] }), /*fixo*/
     ...perYear(1371, 1385, { m: [null, null, ["Serbia", "Serbia 1878 gains"]] }), /*fixo*/ // Niš tomada pelos otomanos em 1386
-    ...perYear(100, 1516, { r: { "Asir": "Asir (tribos locais)" }, f: { "Asir": "blank" }, o: { "Asir": null } }), /*fixo*/
+    ...perYear(1, 1516, { r: { "Asir": "Asir (tribos locais)" }, f: { "Asir": "blank" }, o: { "Asir": null } }), /*fixo*/
     ...perYear(1370, 1370, { m: ["Império Sérvio (Uroš V)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains"]], r: { "Serbia": "Império Sérvio (Uroš V)" } }), /*fixo*/ // Maritsa em 26/set/1371; Uroš V morto em dez/1371
-    ...perYear(100, 1379, { r: { "Denmark": "Reino da Dinamarca", "Norway": "Reino da Noruega", "Greenland": "Groenlândia (inuítes; colônias nórdicas da Noruega)" }, f: { "Denmark": "x:dk", "Norway": "blank" }, o: { "Denmark": null, "Norway": null } }), /*fixo*/ // Olavo II herda a Noruega em 1380
-    ...perYear(100, 1408, { r: { "Sicily": "Reino da Sicília" }, f: { "Sicily": "blank" }, o: { "Sicily": null } }), /*fixo*/ // união com Aragão em 1409
-    ...perYear(100, 1376, { r: { "Papal States": "Estados Papais (papa em Avinhão)" } }), /*fixo*/ // Gregório XI volta a Roma em jan/1377
+    ...perYear(1, 1379, { r: { "Denmark": "Reino da Dinamarca", "Norway": "Reino da Noruega", "Greenland": "Groenlândia (inuítes; colônias nórdicas da Noruega)" }, f: { "Denmark": "x:dk", "Norway": "blank" }, o: { "Denmark": null, "Norway": null } }), /*fixo*/ // Olavo II herda a Noruega em 1380
+    ...perYear(1, 1408, { r: { "Sicily": "Reino da Sicília" }, f: { "Sicily": "blank" }, o: { "Sicily": null } }), /*fixo*/ // união com Aragão em 1409
+    ...perYear(1, 1376, { r: { "Papal States": "Estados Papais (papa em Avinhão)" } }), /*fixo*/ // Gregório XI volta a Roma em jan/1377
     ...perYear(1377, 1377, { r: { "Papal States": "Estados Papais" } }), /*fixo*/ // cisma a partir de set/1378
-    ...perYear(100, 1376, { r: { "Bosnia-Herzegovina": "Banato da Bósnia" } }), /*fixo*/ // Tvrtko coroado rei em 1377
-    ...perYear(100, 1379, { r: { "RU Astrakhan": "Horda de Ouro (Grande Desordem)" } }), /*fixo*/ // Tokhtamysh vence Mamai em 1380
+    ...perYear(1, 1376, { r: { "Bosnia-Herzegovina": "Banato da Bósnia" } }), /*fixo*/ // Tvrtko coroado rei em 1377
+    ...perYear(1, 1379, { r: { "RU Astrakhan": "Horda de Ouro (Grande Desordem)" } }), /*fixo*/ // Tokhtamysh vence Mamai em 1380
     ...perYear(1370, 1378, { m: ["Império Timúrida (Timur)", "blank", ["Bukhara", "Kokand", "Khujand"]], o: { "Bukhara": null } }), /*fixo*/ // Timur emir em Balkh em abr/1370
     ...perYear(1379, 1379, { m: ["Império Timúrida (Timur)", "blank", ["Khiva", "Bukhara", "Kokand", "Khujand"]], o: { "Khiva": null } }), /*fixo*/ // Urgench tomada em 1379
-    ...perYear(100, 1378, { r: { "Khiva": "Corásmia (dinastia Sufi)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
-    ...perYear(100, 1379, { r: { "Herat": "Herat (dinastia Kart)", "Kabul": "Cabul", "Afghanistan": "Kandahar" }, f: { "Herat": "blank", "Kabul": "blank", "Afghanistan": "blank" }, o: { "Herat": null, "Kabul": null, "Afghanistan": null } }), /*fixo*/
-    ...perYear(100, 1379, { r: { "Persia": "Pérsia (príncipes muzaffáridas)", "Persian Caspian": "Mazandaran (sayyids marashis)" }, f: { "Persia": "blank", "Persian Caspian": "blank" }, o: { "Persia": null, "Persian Caspian": null } }), /*fixo*/
+    ...perYear(1, 1378, { r: { "Khiva": "Corásmia (dinastia Sufi)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
+    ...perYear(1, 1379, { r: { "Herat": "Herat (dinastia Kart)", "Kabul": "Cabul", "Afghanistan": "Kandahar" }, f: { "Herat": "blank", "Kabul": "blank", "Afghanistan": "blank" }, o: { "Herat": null, "Kabul": null, "Afghanistan": null } }), /*fixo*/
+    ...perYear(1, 1379, { r: { "Persia": "Pérsia (príncipes muzaffáridas)", "Persian Caspian": "Mazandaran (sayyids marashis)" }, f: { "Persia": "blank", "Persian Caspian": "blank" }, o: { "Persia": null, "Persian Caspian": null } }), /*fixo*/
     ...perYear(1360, 1379, { m: ["Sultanato Jalayirida", "blank", ["IQ Baghdad", "West Persia"]], o: { "IQ Baghdad": null } }), /*fixo*/
     ...perYear(1358, 1358, { m: ["Sultanato Jalayirida", "blank", ["IQ Baghdad", "West Persia"]], o: { "IQ Baghdad": null } }), /*fixo*/ // Uways toma Tabriz em ago/1358
-    ...perYear(100, 1395, { m: [null, null, ["RU Astrakhan", "RU Nogai"]] }), /*fixo*/ // Edigu soberano entre o Volga e o Ural em 1396
-    ...perYear(100, 1379, { f: { "Faroe Islands": "blank", "Iceland": "blank" } }), /*fixo*/ // ilhas da coroa norueguesa
+    ...perYear(1, 1395, { m: [null, null, ["RU Astrakhan", "RU Nogai"]] }), /*fixo*/ // Edigu soberano entre o Volga e o Ural em 1396
+    ...perYear(1, 1379, { f: { "Faroe Islands": "blank", "Iceland": "blank" } }), /*fixo*/ // ilhas da coroa norueguesa
     // revisão 1360–1369
-    ...perYear(100, 1499, { r: { "Gorizia": "Condado de Gorízia" }, f: { "Gorizia": "blank" }, o: { "Gorizia": null } }), /*fixo*/ // herdado por Maximiliano I em 1500
-    ...perYear(100, 1362, { r: { "Tyrol": "Condado do Tirol" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/ // legado a Rodolfo IV em 1363
-    ...perYear(100, 1368, { r: { "East Thrace": "Trácia oriental (Adrianópolis; bizantinos e otomanos)" }, f: { "East Thrace": "blank" }, o: { "East Thrace": null } }), /*fixo*/ // data da conquista discutida (1361–1369)
-    ...perYear(100, 1370, { r: { "Western Thrace": "Trácia ocidental (senhores sérvios e bizantinos)" }, f: { "Western Thrace": "blank" }, o: { "Western Thrace": null } }), /*fixo*/
-    ...perYear(100, 1362, { m: [null, null, ["Bulgaria", "Eastern Rumelia"]] }), /*fixo*/
+    ...perYear(1, 1499, { r: { "Gorizia": "Condado de Gorízia" }, f: { "Gorizia": "blank" }, o: { "Gorizia": null } }), /*fixo*/ // herdado por Maximiliano I em 1500
+    ...perYear(1, 1362, { r: { "Tyrol": "Condado do Tirol" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/ // legado a Rodolfo IV em 1363
+    ...perYear(1, 1368, { r: { "East Thrace": "Trácia oriental (Adrianópolis; bizantinos e otomanos)" }, f: { "East Thrace": "blank" }, o: { "East Thrace": null } }), /*fixo*/ // data da conquista discutida (1361–1369)
+    ...perYear(1, 1370, { r: { "Western Thrace": "Trácia ocidental (senhores sérvios e bizantinos)" }, f: { "Western Thrace": "blank" }, o: { "Western Thrace": null } }), /*fixo*/
+    ...perYear(1, 1362, { m: [null, null, ["Bulgaria", "Eastern Rumelia"]] }), /*fixo*/
     ...perYear(960, 1369, { m: ["Império Sérvio (Uroš V)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains"]], r: { "Serbia": "Império Sérvio (Uroš V)" } }), /*fixo*/
-    ...perYear(100, 1367, { r: { "Manchu Empire": "China (fim da dinastia Yuan; Turbantes Vermelhos)", "CN Inner Mongolia": "Mongólia (dinastia Yuan)" } }), /*fixo*/ // Dadu tomada pelos Ming em set/1368
+    ...perYear(1, 1367, { r: { "Manchu Empire": "China (fim da dinastia Yuan; Turbantes Vermelhos)", "CN Inner Mongolia": "Mongólia (dinastia Yuan)" } }), /*fixo*/ // Dadu tomada pelos Ming em set/1368
     ...perYear(1220, 1369, { m: ["Transoxiana (Ulus de Chagatai; emires rivais)", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Transoxiana (Ulus de Chagatai; emires rivais)" }, o: { "Bukhara": null } }), /*fixo*/ // Timur emir em Balkh em abr/1370
-    ...perYear(100, 1369, { r: { "Goa": "Goa (Sultanato Bahmani)" } }), /*fixo*/ // Vijayanagara retoma Goa em 1370
-    ...perYear(100, 1370, { r: { "Mexico": "Cidades-estado nahuas e outros povos" } }), /*fixo*/ // Tezozomoc em Azcapotzalco a partir dos anos 1370
-    ...perYear(100, 1389, { r: { "Angola PT": "Povos bantos e reinos locais" } }), /*fixo*/ // Reino do Congo fundado por volta de 1390
-    ...perYear(100, 1363, { r: { "Sweden–Norway": "Reino da Suécia (Magno Eriksson)" } }), /*fixo*/ // Alberto de Mecklemburgo rei em fev/1364
+    ...perYear(1, 1369, { r: { "Goa": "Goa (Sultanato Bahmani)" } }), /*fixo*/ // Vijayanagara retoma Goa em 1370
+    ...perYear(1, 1370, { r: { "Mexico": "Cidades-estado nahuas e outros povos" } }), /*fixo*/ // Tezozomoc em Azcapotzalco a partir dos anos 1370
+    ...perYear(1, 1389, { r: { "Angola PT": "Povos bantos e reinos locais" } }), /*fixo*/ // Reino do Congo fundado por volta de 1390
+    ...perYear(1, 1363, { r: { "Sweden–Norway": "Reino da Suécia (Magno Eriksson)" } }), /*fixo*/ // Alberto de Mecklemburgo rei em fev/1364
     ...perYear(1366, 1368, { r: { "Spain": "Coroa de Castela (guerra civil)" } }), /*fixo*/ // Pedro I morto em Montiel em 23/mar/1369
     ...perYear(1367, 1369, { r: { "Papal States": "Estados Papais" } }), /*fixo*/ // Urbano V em Roma de out/1367 a set/1370
-    ...perYear(100, 1363, { r: { "Upper Burma": "Alta Birmânia (reinos de Pinya e Sagaing)" } }), /*fixo*/ // Reino de Ava fundado em 1364
+    ...perYear(1, 1363, { r: { "Upper Burma": "Alta Birmânia (reinos de Pinya e Sagaing)" } }), /*fixo*/ // Reino de Ava fundado em 1364
     ...perYear(1342, 1368, { r: { "Lucca": "Lucca (sob Pisa)" } }), /*fixo*/ // libertada por Carlos IV em 1369
     // revisão 1350–1359
-    ...perYear(100, 1356, { r: { "West Persia": "Azerbaijão (Chobanidas)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // Malek Ashraf; Tabriz tomada pela Horda de Ouro em 1357
+    ...perYear(1, 1356, { r: { "West Persia": "Azerbaijão (Chobanidas)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // Malek Ashraf; Tabriz tomada pela Horda de Ouro em 1357
     ...perYear(1357, 1357, { m: [null, null, ["RU Astrakhan", "West Persia"]] }), /*fixo*/ // Jani Beg em Tabriz
     ...perYear(1359, 1359, { r: { "West Persia": "Azerbaijão (disputado entre Akhi Juq, muzaffáridas e jalayiridas)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/
-    ...perYear(100, 1357, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
+    ...perYear(1, 1357, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
     ...perYear(1359, 1359, { r: { "IQ Baghdad": "Iraque (Sultanato Jalayirida)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/
-    ...perYear(100, 1352, { r: { "Persia": "Pérsia (injuidas em Fars e Isfahan; muzaffáridas em Kerman e Yazd)" } }), /*fixo*/ // cerco de Shiraz em 1353
+    ...perYear(1, 1352, { r: { "Persia": "Pérsia (injuidas em Fars e Isfahan; muzaffáridas em Kerman e Yazd)" } }), /*fixo*/ // cerco de Shiraz em 1353
     ...perYear(1353, 1356, { r: { "Persia": "Pérsia (muzaffáridas; injuidas em Isfahan)" } }), /*fixo*/ // Isfahan tomada em 1357
-    ...perYear(100, 1358, { r: { "Persian Caspian": "Mazandaran (senhores locais)" } }), /*fixo*/ // marashis a partir de 1359
-    ...perYear(100, 1350, { r: { "Rattanakosin Kingdom": "Sião central (Suphanburi e Lavo)" } }), /*fixo*/ // Ayutthaya fundada em 4/mar/1351
-    ...perYear(100, 1352, { r: { "Siamese Laos": "Laos (Muang Sua, Vientiane e outros)" } }), /*fixo*/ // Fa Ngum coroado em 1353
-    ...perYear(100, 1351, { r: { "Bengal Subah": "Bengala (Ilyas Shah em Lakhnauti e Satgaon; Sonargaon)" } }), /*fixo*/ // Sonargaon tomada em 1352
-    ...perYear(100, 1350, { r: { "Sind": "Sind (dinastia Soomra)" } }), /*fixo*/
-    ...perYear(100, 1353, { r: { "Tibet": "Tibete (Sakya, sob os Yuan)" } }), /*fixo*/ // Changchub Gyaltsen em 1354
+    ...perYear(1, 1358, { r: { "Persian Caspian": "Mazandaran (senhores locais)" } }), /*fixo*/ // marashis a partir de 1359
+    ...perYear(1, 1350, { r: { "Rattanakosin Kingdom": "Sião central (Suphanburi e Lavo)" } }), /*fixo*/ // Ayutthaya fundada em 4/mar/1351
+    ...perYear(1, 1352, { r: { "Siamese Laos": "Laos (Muang Sua, Vientiane e outros)" } }), /*fixo*/ // Fa Ngum coroado em 1353
+    ...perYear(1, 1351, { r: { "Bengal Subah": "Bengala (Ilyas Shah em Lakhnauti e Satgaon; Sonargaon)" } }), /*fixo*/ // Sonargaon tomada em 1352
+    ...perYear(1, 1350, { r: { "Sind": "Sind (dinastia Soomra)" } }), /*fixo*/
+    ...perYear(1, 1353, { r: { "Tibet": "Tibete (Sakya, sob os Yuan)" } }), /*fixo*/ // Changchub Gyaltsen em 1354
     ...perYear(1346, 1358, { r: { "Romania": "Moldávia (marca húngara)" } }), /*fixo*/ // Bogdan I independente em 1359
     ...perYear(1352, 1358, { m: [null, null, ["Morocco", "Algeria"]] }), /*fixo*/ // segunda ocupação merínida de Tlemcen
     ...perYear(1234, 1350, { m: ["Dinastia Yuan", "blank", ["Manchu Empire", "CN Inner Mongolia"]], r: { "Manchu Empire": "Dinastia Yuan" } }), /*fixo*/ // Turbantes Vermelhos a partir de 1351
     ...perYear(1348, 1355, { m: ["Império Sérvio (Estêvão Dušan)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Albania", "Epirus", "Montenegro"]], r: { "Serbia": "Império Sérvio (Estêvão Dušan)" } }), /*fixo*/ // Dušan morto em dez/1355
     ...perYear(1356, 1359, { m: [null, null, ["Serbia", "Montenegro"]] }), /*fixo*/ // Balšić em Zeta a partir dos anos 1360
-    ...perYear(100, 1355, { r: { "Bulgaria": "Império Búlgaro (Ivan Alexandre)" } }), /*fixo*/ // Vidin separado em 1356
-    ...perYear(100, 1358, { r: { "RU Astrakhan": "Horda de Ouro" } }), /*fixo*/ // Grande Desordem a partir de 1359
+    ...perYear(1, 1355, { r: { "Bulgaria": "Império Búlgaro (Ivan Alexandre)" } }), /*fixo*/ // Vidin separado em 1356
+    ...perYear(1, 1358, { r: { "RU Astrakhan": "Horda de Ouro" } }), /*fixo*/ // Grande Desordem a partir de 1359
     ...perYear(1341, 1363, { r: { "FR Bretagne": "Ducado da Bretanha (guerra de sucessão)" } }), /*fixo*/ // Auray, 1364
     ...perYear(1353, 1355, { r: { "Liguria": "República de Gênova (senhorio dos Visconti)" } }), /*fixo*/
     // revisão 1340–1349
@@ -99587,84 +99587,84 @@ export const EVENTS = {
     ...perYear(1343, 1343, { r: { "Roussillon": "Reino de Maiorca (Rossilhão e Cerdanha)" }, f: { "Roussillon": "blank" }, o: { "Roussillon": null } }), /*fixo*/ // Rossilhão tomado por Aragão em 1344
     ...perYear(1344, 1461, { m: [null, null, ["ES Aragon", "Roussillon"]] }), /*fixo*/
     ...perYear(1462, 1462, { r: { "Roussillon": "Rossilhão (penhorado à França; guerra civil catalã)" }, f: { "Roussillon": "blank" }, o: { "Roussillon": null } }), /*fixo*/
-    ...perYear(100, 1346, { m: [null, null, ["France", "Calais"]] }), /*fixo*/ // Calais tomada pelos ingleses em ago/1347
+    ...perYear(1, 1346, { m: [null, null, ["France", "Calais"]] }), /*fixo*/ // Calais tomada pelos ingleses em ago/1347
     ...perYear(1346, 1347, { m: ["Império Sérvio (Estêvão Dušan)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Albania", "Montenegro"]], r: { "Serbia": "Império Sérvio (Estêvão Dušan)" } }), /*fixo*/ // coroado em 16/abr/1346; Epiro tomado em 1348
     ...perYear(1345, 1345, { m: ["Reino da Sérvia", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Albania", "Montenegro"]], r: { "Serbia": "Reino da Sérvia" } }), /*fixo*/ // Albânia toda sérvia em 1343–1345
     ...perYear(1282, 1344, { m: ["Reino da Sérvia", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Reino da Sérvia" } }), /*fixo*/
     ...perYear(1217, 1281, { m: ["Reino da Sérvia", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Reino da Sérvia" } }), /*fixo*/ // Estêvão coroado rei em 1217
     ...perYear(960, 1216, { m: ["Grão-Principado da Sérvia", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Grão-Principado da Sérvia" } }), /*fixo*/
-    ...perYear(100, 1344, { r: { "Albania": "Albânia (angevinos, bizantinos e senhores locais)" } }), /*fixo*/
-    ...perYear(100, 1348, { r: { "Morea": "Moreia bizantina (Mistra)" } }), /*fixo*/ // despotado criado em 1349
+    ...perYear(1, 1344, { r: { "Albania": "Albânia (angevinos, bizantinos e senhores locais)" } }), /*fixo*/
+    ...perYear(1, 1348, { r: { "Morea": "Moreia bizantina (Mistra)" } }), /*fixo*/ // despotado criado em 1349
     ...perYear(1346, 1353, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos bizantina, Quios genovesa)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/ // Quios tomada por Simone Vignoso em 1346; Lesbos aos Gattilusi em 1354
     ...perYear(1329, 1345, { m: [null, null, ["Constantinople", "Aegean Islands"]] }), /*fixo*/ // Quios bizantina de 1329 a 1346
-    ...perYear(100, 1328, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos bizantina, Quios dos Zaccaria)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/
+    ...perYear(1, 1328, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos bizantina, Quios dos Zaccaria)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/
     ...perYear(1341, 1346, { r: { "Constantinople": "Império Bizantino (guerra civil)" } }), /*fixo*/ // guerra civil de 1341–1347
     ...perYear(1337, 1346, { m: [null, null, ["Morocco", "Algeria"]] }), /*fixo*/ // primeira ocupação merínida de Tlemcen (mai/1337 a 1348)
     ...perYear(1347, 1347, { m: [null, null, ["Morocco", "Algeria", "Tunisia"]] }), /*fixo*/ // Túnis tomada em set/1347; derrota de Kairouan em abr/1348
     ...perYear(1317, 1345, { m: [null, null, ["British Raj", "Maratha"]] }), /*fixo*/ // revolta do Decão a partir de set/1346
     ...perYear(1346, 1346, { r: { "Maratha": "Decão (revolta dos amires contra o Sultanato de Délhi)" } }), /*fixo*/ // Bahman Shah coroado em 3/ago/1347
-    ...perYear(100, 1346, { r: { "Goa": "Goa" } }), /*fixo*/
+    ...perYear(1, 1346, { r: { "Goa": "Goa" } }), /*fixo*/
     ...perYear(1220, 1346, { m: ["Canato de Chagatai", "blank", ["Bukhara", "Kokand", "Khujand", "Xinjiang"]], r: { "Bukhara": "Canato de Chagatai", "Xinjiang": "Canato de Chagatai" } }), /*fixo*/ // Mogulistão independente em 1347
     ...perYear(1338, 1341, { r: { "Bengal Subah": "Bengala (sultanatos rivais de Lakhnauti, Satgaon e Sonargaon)" } }), /*fixo*/ // Ilyas Shah tomou Lakhnauti em 1342
-    ...perYear(100, 1337, { r: { "Bengal Subah": "Bengala (governadores do Sultanato de Délhi)" } }), /*fixo*/
-    ...perYear(100, 1340, { r: { "Ceylon": "Ceilão (Reino de Dambadeniya, em Kurunegala; Reino de Jaffna ao norte)" } }), /*fixo*/ // capital mudada para Gampola em 1341
-    ...perYear(100, 1345, { r: { "Romania": "Moldávia (Horda de Ouro)" } }), /*fixo*/ // tártaros derrotados pela Hungria em fev/1345; Dragoș, 1346
-    ...perYear(100, 1340, { r: { "FR Bretagne": "Ducado da Bretanha" } }), /*fixo*/
+    ...perYear(1, 1337, { r: { "Bengal Subah": "Bengala (governadores do Sultanato de Délhi)" } }), /*fixo*/
+    ...perYear(1, 1340, { r: { "Ceylon": "Ceilão (Reino de Dambadeniya, em Kurunegala; Reino de Jaffna ao norte)" } }), /*fixo*/ // capital mudada para Gampola em 1341
+    ...perYear(1, 1345, { r: { "Romania": "Moldávia (Horda de Ouro)" } }), /*fixo*/ // tártaros derrotados pela Hungria em fev/1345; Dragoș, 1346
+    ...perYear(1, 1340, { r: { "FR Bretagne": "Ducado da Bretanha" } }), /*fixo*/
     // revisão 1330–1339
     ...perYear(1258, 1334, { m: ["Ilcanato", "blank", ["Persia", "West Persia", "IQ Baghdad"]], r: { "Persia": "Ilcanato", "West Persia": "Ilcanato", "IQ Baghdad": "Ilcanato" } }), /*fixo*/ // Abu Sa'id morto em 30/nov/1335
     ...perYear(1335, 1337, { m: ["Ilcanato (guerra de sucessão)", "blank", ["West Persia", "IQ Baghdad"]], r: { "West Persia": "Ilcanato (guerra de sucessão)", "IQ Baghdad": "Ilcanato (guerra de sucessão)" } }), /*fixo*/ // Arpa Ke'un, Musa, Muhammad; Hasan Kuchak em Tabriz em 1338
     ...perYear(1335, 1339, { r: { "Persia": "Pérsia (injuidas em Fars; muzaffáridas em Yazd)" } }), /*fixo*/ // Kerman muzaffárida no fim de 1340
     ...perYear(1340, 1341, { r: { "Persia": "Pérsia (injuidas em Fars; muzaffáridas em Kerman e Yazd)" } }), /*fixo*/ // Isfahan injuida em 1342
-    ...perYear(100, 1332, { r: { "Imperial Japan": "Japão (xogunato Kamakura)" } }), /*fixo*/ // cerco de Kamakura em mai/1333
+    ...perYear(1, 1332, { r: { "Imperial Japan": "Japão (xogunato Kamakura)" } }), /*fixo*/ // cerco de Kamakura em mai/1333
     ...perYear(1333, 1335, { r: { "Imperial Japan": "Japão (Restauração Kenmu)" } }), /*fixo*/ // Takauji em Kyoto em fev/1336
     ...perYear(1332, 1339, { r: { "Denmark": "Dinamarca (interregno; condes de Holstein)" }, f: { "Denmark": "blank" } }), /*fixo*/ // Cristóvão II morto em 2/ago/1332; Gerhard III morto em abr/1340
-    ...perYear(100, 1335, { m: ["Sul da Índia (Império Hoysala e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Império Hoysala e outros reinos)" } }), /*fixo*/ // Harihara I a partir de 18/abr/1336
-    ...perYear(100, 1338, { r: { "Kashmir": "Reino da Caxemira" } }), /*fixo*/ // Shah Mir coroado em 4/jul/1339
-    ...perYear(100, 1330, { r: { "Bulgaria": "Império Búlgaro" } }), /*fixo*/ // Ivan Alexandre a partir de 1331
+    ...perYear(1, 1335, { m: ["Sul da Índia (Império Hoysala e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Império Hoysala e outros reinos)" } }), /*fixo*/ // Harihara I a partir de 18/abr/1336
+    ...perYear(1, 1338, { r: { "Kashmir": "Reino da Caxemira" } }), /*fixo*/ // Shah Mir coroado em 4/jul/1339
+    ...perYear(1, 1330, { r: { "Bulgaria": "Império Búlgaro" } }), /*fixo*/ // Ivan Alexandre a partir de 1331
     // revisão 1320–1329
     ...perYear(1238, 1323, { m: ["Coroa de Aragão", "blank", ["ES Aragon", "Catalonia", "Valencia"]], o: { "ES Aragon": null } }), /*fixo*/ // Pisa rendeu-se após Lucocisterna (fev/1324)
     ...perYear(1323, 1323, { r: { "Italy": "Sardenha (conquista aragonesa)" }, f: { "Italy": "blank" }, o: { "Italy": null } }), /*fixo*/ // frota aragonesa partiu em 31/mai/1323
-    ...perYear(100, 1322, { r: { "Italy": "Sardenha (Pisa, Juizado de Arborea e famílias genovesas)" }, f: { "Italy": "blank" }, o: { "Italy": null } }), /*fixo*/
+    ...perYear(1, 1322, { r: { "Italy": "Sardenha (Pisa, Juizado de Arborea e famílias genovesas)" }, f: { "Italy": "blank" }, o: { "Italy": null } }), /*fixo*/
     ...perYear(1321, 1321, { r: { "Constantinople": "Império Bizantino (guerra civil)" } }), /*fixo*/ // partilha de 6/jun/1321; paz de Epibates em 17/jul/1322
     ...perYear(1327, 1327, { r: { "Constantinople": "Império Bizantino (guerra civil)" } }), /*fixo*/ // Andrônico II abdicou em mai/1328
-    ...perYear(100, 1319, { r: { "British Raj": "Sultanato de Délhi (dinastia Khalji)" } }), /*fixo*/ // Ghiyath al-Din Tughluq proclamado em 6/set/1320
+    ...perYear(1, 1319, { r: { "British Raj": "Sultanato de Délhi (dinastia Khalji)" } }), /*fixo*/ // Ghiyath al-Din Tughluq proclamado em 6/set/1320
     ...perYear(1322, 1323, { r: { "Bengal Subah": "Bengala (guerra entre os filhos de Shamsuddin Firuz Shah)" } }), /*fixo*/
-    ...perYear(100, 1321, { r: { "Bengal Subah": "Bengala (Sultanato de Lakhnauti)" } }), /*fixo*/ // Shamsuddin Firuz Shah morto em 1322
+    ...perYear(1, 1321, { r: { "Bengal Subah": "Bengala (Sultanato de Lakhnauti)" } }), /*fixo*/ // Shamsuddin Firuz Shah morto em 1322
     // revisão 1310–1319
     ...perYear(1308, 1316, { r: { "Maratha": "Reino Yadava de Devagiri (tributário do Sultanato de Délhi)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // anexado pelos Khalji em 1317
-    ...perYear(100, 1307, { r: { "Maratha": "Reino Yadava de Devagiri" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // campanha de Malik Kafur em 1307
+    ...perYear(1, 1307, { r: { "Maratha": "Reino Yadava de Devagiri" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // campanha de Malik Kafur em 1307
     ...perYear(1306, 1319, { r: { "Congress Poland": "Polônia (ducados; Ladislau I, duque de Cracóvia)" } }), /*fixo*/ // coroado rei em 20/jan/1320
     ...perYear(1302, 1310, { r: { "Lombardy": "Senhorio de Milão (Della Torre)" } }), /*fixo*/ // Matteo Visconti de volta em 6/jan/1311
-    ...perYear(100, 1308, { r: { "Papal States": "Estados Papais" } }), /*fixo*/ // cúria em Avinhão em 9/mar/1309
+    ...perYear(1, 1308, { r: { "Papal States": "Estados Papais" } }), /*fixo*/ // cúria em Avinhão em 9/mar/1309
     // revisão 1300–1309
     ...perYear(1306, 1309, { r: { "_null_159": "Rodes e Dodecaneso (conquista hospitalária)" }, f: { "_null_159": "blank" }, o: { "_null_159": null } }), /*fixo*/ // desembarque em jun/1306; cidade de Rodes tomada em 15/ago/1310
-    ...perYear(100, 1305, { r: { "_null_159": "Rodes e Dodecaneso (Império Bizantino)" }, f: { "_null_159": "blank" }, o: { "_null_159": null } }), /*fixo*/
-    ...perYear(100, 1304, { r: { "IN Malwa": "Malwa (dinastia Paramara)" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
-    ...perYear(100, 1303, { r: { "IN Gujarat": "Gujarat (dinastia Vaghela)" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // anexado em 1304
+    ...perYear(1, 1305, { r: { "_null_159": "Rodes e Dodecaneso (Império Bizantino)" }, f: { "_null_159": "blank" }, o: { "_null_159": null } }), /*fixo*/
+    ...perYear(1, 1304, { r: { "IN Malwa": "Malwa (dinastia Paramara)" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
+    ...perYear(1, 1303, { r: { "IN Gujarat": "Gujarat (dinastia Vaghela)" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // anexado em 1304
     ...perYear(1304, 1305, { r: { "Scotland": "Escócia (submetida a Eduardo I da Inglaterra)" }, f: { "Scotland": "blank" }, o: { "Scotland": null } }), /*fixo*/ // submissão de fev/1304; Roberto I coroado em 1306
     ...perYear(1297, 1303, { r: { "Scotland": "Reino da Escócia (guardiões; guerra contra a Inglaterra)" } }), /*fixo*/
     // revisão 1290–1299
     ...perYear(1296, 1296, { r: { "Scotland": "Escócia (conquistada por Eduardo I da Inglaterra)" }, f: { "Scotland": "blank" }, o: { "Scotland": null } }), /*fixo*/ // Dunbar (27/abr/1296); João Balliol abdicou em 10/jul/1296
     ...perYear(1290, 1291, { r: { "Scotland": "Reino da Escócia (interregno; guardiões)" } }), /*fixo*/ // Balliol entronizado em 30/nov/1292
-    ...perYear(100, 1307, { m: ["Anatólia (Sultanato de Rum, vassalo do Ilcanato, e beilhiques turcomanos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum, vassalo do Ilcanato, e beilhiques turcomanos)" }, f: { "Ottoman Empire": "blank" } }), /*fixo*/ // Mesud II, último sultão de Rum, morto em 1308; beilhique de Osman desde c. 1299
+    ...perYear(1, 1307, { m: ["Anatólia (Sultanato de Rum, vassalo do Ilcanato, e beilhiques turcomanos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum, vassalo do Ilcanato, e beilhiques turcomanos)" }, f: { "Ottoman Empire": "blank" } }), /*fixo*/ // Mesud II, último sultão de Rum, morto em 1308; beilhique de Osman desde c. 1299
     ...perYear(1292, 1292, { r: { "ID Java": "Java (Kediri de Jayakatwang)" } }), /*fixo*/ // Singhasari caiu em 1292; Raden Wijaya coroado em 12/nov/1293
-    ...perYear(100, 1291, { r: { "ID Java": "Java (Reino de Singhasari)" } }), /*fixo*/
+    ...perYear(1, 1291, { r: { "ID Java": "Java (Reino de Singhasari)" } }), /*fixo*/
     ...perYear(1313, 1314, { r: { "Upper Burma": "Alta Birmânia (Reino de Pinya)" } }), /*fixo*/ // Pinya fundada em 7/fev/1313; Sagaing separada em 15/mai/1315
     ...perYear(1297, 1312, { r: { "Upper Burma": "Alta Birmânia (Reino de Myinsaing)" } }), /*fixo*/ // Kyawswa deposto em 17/dez/1297
     ...perYear(1287, 1296, { r: { "Upper Burma": "Alta Birmânia (fim do Reino de Pagan; invasões mongóis)" } }), /*fixo*/ // Narathihapate assassinado em 1/jul/1287
-    ...perYear(100, 1286, { r: { "Upper Burma": "Reino de Pagan" } }), /*fixo*/
+    ...perYear(1, 1286, { r: { "Upper Burma": "Reino de Pagan" } }), /*fixo*/
     ...perYear(1294, 1302, { r: { "Guyenne": "Guiena (ocupação francesa)" }, f: { "Guyenne": "h:fr_lys" }, o: { "Guyenne": "Reino da França" } }), /*fixo*/ // confiscada em 19/mai/1294; devolvida pelo Tratado de Paris (20/mai/1303)
-    ...perYear(100, 1291, { r: { "Lan Na": "Ngoenyang (Mangrai) e Hariphunchai" } }), /*fixo*/ // Hariphunchai tomada em 1292; Chiang Mai fundada em 1296
-    ...perYear(100, 1290, { m: ["Suíça (terras do Sacro Império)", "blank", ["Switzerland", "Valais"]], r: { "Switzerland": "Suíça (terras do Sacro Império)" }, o: { "Switzerland": null } }), /*fixo*/ // Carta Federal de ago/1291
+    ...perYear(1, 1291, { r: { "Lan Na": "Ngoenyang (Mangrai) e Hariphunchai" } }), /*fixo*/ // Hariphunchai tomada em 1292; Chiang Mai fundada em 1296
+    ...perYear(1, 1290, { m: ["Suíça (terras do Sacro Império)", "blank", ["Switzerland", "Valais"]], r: { "Switzerland": "Suíça (terras do Sacro Império)" }, o: { "Switzerland": null } }), /*fixo*/ // Carta Federal de ago/1291
     ...perYear(1296, 1299, { r: { "Congress Poland": "Polônia (ducados; grão-duques de Cracóvia)" } }), /*fixo*/ // Venceslau II rei em 1300
-    ...perYear(100, 1294, { r: { "Congress Poland": "Polônia (ducados; grão-duques de Cracóvia)" } }), /*fixo*/ // Przemysł II rei em 1295–1296
-    ...perYear(100, 1289, { r: { "British Raj": "Sultanato de Délhi (dinastia mameluca)" } }), /*fixo*/ // Jalal-ud-Din Khalji coroado em 13/jun/1290
+    ...perYear(1, 1294, { r: { "Congress Poland": "Polônia (ducados; grão-duques de Cracóvia)" } }), /*fixo*/ // Przemysł II rei em 1295–1296
+    ...perYear(1, 1289, { r: { "British Raj": "Sultanato de Délhi (dinastia mameluca)" } }), /*fixo*/ // Jalal-ud-Din Khalji coroado em 13/jun/1290
     // revisão 1280–1289
-    ...perYear(100, 1281, { m: ["Reino da Sicília (Carlos I de Anjou)", "blank", ["Two Sicilies", "Sicily"]], r: { "Two Sicilies": "Reino da Sicília (Carlos I de Anjou)", "Sicily": "Reino da Sicília (Carlos I de Anjou)" }, o: { "Two Sicilies": null } }), /*fixo*/ // Vésperas Sicilianas (30/mar/1282); Pedro III coroado em Palermo em 4/set/1282
+    ...perYear(1, 1281, { m: ["Reino da Sicília (Carlos I de Anjou)", "blank", ["Two Sicilies", "Sicily"]], r: { "Two Sicilies": "Reino da Sicília (Carlos I de Anjou)", "Sicily": "Reino da Sicília (Carlos I de Anjou)" }, o: { "Two Sicilies": null } }), /*fixo*/ // Vésperas Sicilianas (30/mar/1282); Pedro III coroado em Palermo em 4/set/1282
     ...perYear(1276, 1281, { r: { "Austria Hungary": "Áustria e Estíria (Rodolfo I de Habsburgo, rei dos romanos)" }, f: { "Austria Hungary": "blank" } }), /*fixo*/ // Marchfeld (1278); Alberto e Rodolfo II investidos em 1282
     ...perYear(1286, 1294, { m: [null, null, ["ES Aragon", "Majorca"]] }), /*fixo*/ // Afonso III de Aragão tomou Maiorca em 1286; Tratado de Anagni (1295)
     ...perYear(1287, 1294, { m: [null, null, ["ES Aragon", "Minorca"]] }), /*fixo*/ // Minorca conquistada em 1287
-    ...perYear(100, 1286, { r: { "Minorca": "Minorca (muçulmana)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), /*fixo*/
+    ...perYear(1, 1286, { r: { "Minorca": "Minorca (muçulmana)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), /*fixo*/
     ...perYear(1286, 1294, { r: { "Roussillon": "Reino de Maiorca (Rossilhão e Cerdanha)" }, f: { "Roussillon": "blank" }, o: { "Roussillon": null } }), /*fixo*/
     ...perYear(1276, 1285, { m: ["Reino de Maiorca", "blank", ["Majorca", "Roussillon"]], r: { "Majorca": "Reino de Maiorca" }, f: { "Majorca": "blank" }, o: { "Majorca": null, "Roussillon": null } }), /*fixo*/ // Jaime II de Maiorca desde 1276
     // revisão 1270–1279
@@ -99676,32 +99676,32 @@ export const EVENTS = {
     ...perYear(1276, 1278, { m: ["Song do Sul (lealistas; disputado com os Yuan)", "blank", ["CN Fujian", "CN Guangdong", "CN Guangxi"]], o: { "CN Fujian": null } }), /*fixo*/ // Duanzong em Fuzhou, depois Zhao Bing; Yamen em 19/mar/1279
     ...perYear(1271, 1278, { r: { "Manchu Empire": "Dinastia Yuan" }, f: { "Manchu Empire": "blank" } }), /*fixo*/ // Kublai funda a dinastia Yuan em 1271
     ...perYear(1264, 1270, { r: { "Manchu Empire": "Império Mongol (Kublai Khan)" }, f: { "Manchu Empire": "blank" } }), /*fixo*/ // antes da proclamação da dinastia Yuan (1271)
-    ...perYear(100, 1318, { r: { "Sweden–Norway": "Reino da Suécia" } }), /*fixo*/ // Magno Eriksson só desde 1319
-    ...perYear(100, 1422, { r: { "Kingdom of Saxony": "Margraviato de Meissen (Wettin)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // eleitorado saxão passa aos Wettin de Meissen em 1423
-    ...perYear(100, 1268, { r: { "Kingdom of Hanover": "Ducado de Brunsvique-Lüneburg" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // partilha de 1269
+    ...perYear(1, 1318, { r: { "Sweden–Norway": "Reino da Suécia" } }), /*fixo*/ // Magno Eriksson só desde 1319
+    ...perYear(1, 1422, { r: { "Kingdom of Saxony": "Margraviato de Meissen (Wettin)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // eleitorado saxão passa aos Wettin de Meissen em 1423
+    ...perYear(1, 1268, { r: { "Kingdom of Hanover": "Ducado de Brunsvique-Lüneburg" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // partilha de 1269
     ...perYear(1269, 1372, { r: { "Kingdom of Hanover": "Principado de Lüneburg" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/
     ...perYear(1373, 1387, { r: { "Kingdom of Hanover": "Principado de Lüneburg (Ascânios)" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/
     ...perYear(1388, 1431, { r: { "Kingdom of Hanover": "Principado de Lüneburg" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // Calenberg criado em 1432
-    ...perYear(100, 1360, { r: { "Khiva": "Corásmia (Horda de Ouro ao norte, Chagatai ao sul)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // sufidas por volta de 1361
+    ...perYear(1, 1360, { r: { "Khiva": "Corásmia (Horda de Ouro ao norte, Chagatai ao sul)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // sufidas por volta de 1361
     ...perYear(1227, 1308, { r: { "Candar": "Beilhique dos Chobanidas (Kastamonu)" }, f: { "Candar": "blank" }, o: { "Candar": null } }), /*fixo*/ // Candar toma Kastamonu em 1309
     ...perYear(1234, 1350, { m: [null, null, ["Manchu Empire", "Mongolia"]] }), /*fixo*/ // Mongólia sob Kublai e os Yuan
     ...perYear(1351, 1367, { m: [null, null, ["CN Inner Mongolia", "Mongolia"]] }), /*fixo*/
     ...perYear(1368, 1482, { m: ["Yuan do Norte", "blank", ["CN Inner Mongolia", "Mongolia"]], o: { "CN Inner Mongolia": null } }), /*fixo*/ // Khalkha como tümen só com Dayan Khan
-    ...perYear(100, 1469, { r: { "Chile": "Mapuches e outros povos" }, f: { "Chile": "blank" }, o: { "Chile": null } }), /*fixo*/ // conquista inca na década de 1470
-    ...perYear(100, 1313, { r: { "Ryukyu": "Okinawa (chefias locais)" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }), /*fixo*/ // período Sanzan desde 1314
-    ...perYear(100, 1303, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos e Quios bizantinas)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/ // Quios dos Zaccaria desde 1304
+    ...perYear(1, 1469, { r: { "Chile": "Mapuches e outros povos" }, f: { "Chile": "blank" }, o: { "Chile": null } }), /*fixo*/ // conquista inca na década de 1470
+    ...perYear(1, 1313, { r: { "Ryukyu": "Okinawa (chefias locais)" }, f: { "Ryukyu": "blank" }, o: { "Ryukyu": null } }), /*fixo*/ // período Sanzan desde 1314
+    ...perYear(1, 1303, { r: { "Aegean Islands": "Ilhas do Egeu (Lesbos e Quios bizantinas)" }, f: { "Aegean Islands": "blank" }, o: { "Aegean Islands": null } }), /*fixo*/ // Quios dos Zaccaria desde 1304
     ...perYear(1261, 1340, { m: [null, null, ["Constantinople", "East Thrace", "Western Thrace"]] }), /*fixo*/ // Trácia bizantina antes da guerra civil de 1341
     ...perYear(1341, 1351, { m: [null, null, ["Constantinople", "East Thrace"]] }), /*fixo*/ // otomanos na Europa só desde 1352
     ...perYear(1057, 1286, { m: [null, null, ["Upper Burma", "Pegu"]] }), /*fixo*/ // Baixa Birmânia sob Pagan
     ...perYear(1287, 1363, { r: { "Pegu": "Reino de Hanthawaddy (Martaban)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Wareru, 1287
     ...perYear(1364, 1368, { r: { "Pegu": "Reino de Hanthawaddy (Donwun)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Pegu capital desde 1369
     ...perYear(1253, 1309, { r: { "Bahrain": "Bahrein (dinastia Usfurida)", "Hasa": "Al-Hasa e Qatif (dinastia Usfurida)" } }), /*fixo*/ // Jarwanidas desde 1310
-    ...perYear(100, 1309, { r: { "Wallachia": "Valáquia (voivodados locais)" }, f: { "Wallachia": "blank" }, o: { "Wallachia": null } }), /*fixo*/ // Basarab I por volta de 1310
+    ...perYear(1, 1309, { r: { "Wallachia": "Valáquia (voivodados locais)" }, f: { "Wallachia": "blank" }, o: { "Wallachia": null } }), /*fixo*/ // Basarab I por volta de 1310
     ...perYear(1310, 1329, { r: { "Wallachia": "Principado da Valáquia (vassalo da Hungria)" }, f: { "Wallachia": "blank" }, o: { "Wallachia": null } }), /*fixo*/ // Posada, nov/1330
     ...perYear(1259, 1276, { r: { "Lombardy": "Senhorio de Milão (Della Torre)" } }), /*fixo*/ // Desio, 21/jan/1277
-    ...perYear(100, 1385, { r: { "Duchy of Schleswig": "Ducado de Schleswig" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/
+    ...perYear(1, 1385, { r: { "Duchy of Schleswig": "Ducado de Schleswig" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/
     // revisão 1220–1229
-    ...perYear(100, 1203, { m: [null, null, ["Constantinople", "Ottoman Macedonia"]] }), /*fixo*/
+    ...perYear(1, 1203, { m: [null, null, ["Constantinople", "Ottoman Macedonia"]] }), /*fixo*/
     ...perYear(1204, 1223, { r: { "Ottoman Macedonia": "Reino de Tessalônica (latino)" }, f: { "Ottoman Macedonia": "blank" }, o: { "Ottoman Macedonia": null } }), /*fixo*/ // tomado pelo Epiro em 1224
     ...perYear(1224, 1229, { r: { "Ottoman Macedonia": "Império de Tessalônica (Comnenos Ducas)" }, f: { "Ottoman Macedonia": "blank" }, o: { "Ottoman Macedonia": null } }), /*fixo*/
     ...perYear(1230, 1237, { r: { "Ottoman Macedonia": "Império de Tessalônica (vassalo da Bulgária)" }, f: { "Ottoman Macedonia": "blank" }, o: { "Ottoman Macedonia": null } }), /*fixo*/ // Klokotnitsa (1230)
@@ -99710,51 +99710,51 @@ export const EVENTS = {
     ...perYear(1246, 1260, { m: ["Macedônia (Império de Niceia)", "blank", ["Ottoman Macedonia"]], r: { "Ottoman Macedonia": "Macedônia (Império de Niceia)" }, f: { "Ottoman Macedonia": "blank" }, o: { "Ottoman Macedonia": null } }), /*fixo*/ // Tessalônica anexada por Niceia em 1246
     ...perYear(1227, 1228, { r: { "Mongolia": "Império Mongol (regência de Tolui)" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/ // Gengis Khan morto em 1227; Ögedei eleito em 13/set/1229
     ...perYear(1206, 1226, { r: { "Mongolia": "Império Mongol (Gengis Khan)" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/
-    ...perYear(100, 1226, { m: [null, null, ["Ottoman Empire", "Candar"]] }), /*fixo*/ // Chobanidas em Kastamonu desde 1227
+    ...perYear(1, 1226, { m: [null, null, ["Ottoman Empire", "Candar"]] }), /*fixo*/ // Chobanidas em Kastamonu desde 1227
     ...perYear(1225, 1230, { m: ["Pérsia (Jalal al-Din Khwarazmshah)", "blank", ["Persia", "West Persia"]], r: { "Persia": "Pérsia (Jalal al-Din Khwarazmshah)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Tabriz tomada em 25/jul/1225
     ...perYear(1220, 1224, { r: { "Persia": "Pérsia (colapso do Império Corásmio; invasão mongol)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
-    ...perYear(100, 1224, { r: { "West Persia": "Atabegado do Azerbaijão (Eldiguzidas)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // destronados por Jalal al-Din em 1225
+    ...perYear(1, 1224, { r: { "West Persia": "Atabegado do Azerbaijão (Eldiguzidas)" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // destronados por Jalal al-Din em 1225
     ...perYear(1172, 1231, { m: [null, null, ["ES Aragon", "Roussillon"]] }), // legado a Afonso II de Aragão em 1172 /*fixo*/
     // revisão 1230–1239
     ...perYear(1137, 1237, { m: ["Coroa de Aragão", "blank", ["ES Aragon", "Catalonia"]], o: { "ES Aragon": null } }), /*fixo*/ // Valência tomada por Jaime I em 1238
     ...perYear(1229, 1237, { r: { "Valencia": "Taifa de Valência (Zayyan ibn Mardanish)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // capitulação em 28/set/1238
-    ...perYear(100, 1228, { r: { "Valencia": "Valência (almóadas)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
+    ...perYear(1, 1228, { r: { "Valencia": "Valência (almóadas)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
     ...perYear(1230, 1231, { r: { "Majorca": "Maiorca (conquista aragonesa)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/ // Palma cai em 1229; resistência até 1231–1232
-    ...perYear(100, 1229, { r: { "Majorca": "Maiorca (muçulmana)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/
-    ...perYear(100, 1237, { r: { "ES Granada": "Granada (al-Andalus muçulmano)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // Ibn al-Ahmar toma Granada em 1238
+    ...perYear(1, 1229, { r: { "Majorca": "Maiorca (muçulmana)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/
+    ...perYear(1, 1237, { r: { "ES Granada": "Granada (al-Andalus muçulmano)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // Ibn al-Ahmar toma Granada em 1238
     ...perYear(1240, 1361, { r: { "Chernihiv": "Principado de Chernigov (vassalo da Horda de Ouro)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/
-    ...perYear(100, 1239, { r: { "Chernihiv": "Principado de Chernigov" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // saqueado pelos mongóis em 1239
+    ...perYear(1, 1239, { r: { "Chernihiv": "Principado de Chernigov" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // saqueado pelos mongóis em 1239
     ...perYear(1238, 1262, { r: { "Russian Empire": "Grão-Principado de Vladimir (vassalo dos mongóis)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // Vladimir tomada em fev/1238
-    ...perYear(100, 1235, { r: { "RU Kazan": "Bulgária do Volga" }, f: { "RU Kazan": "blank" }, o: { "RU Kazan": null } }), /*fixo*/ // conquistada pelos mongóis em 1236
+    ...perYear(1, 1235, { r: { "RU Kazan": "Bulgária do Volga" }, f: { "RU Kazan": "blank" }, o: { "RU Kazan": null } }), /*fixo*/ // conquistada pelos mongóis em 1236
     ...perYear(1215, 1233, { r: { "Manchu Empire": "China setentrional (dinastia Jin, em guerra com os mongóis)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // fim dos Jin em 9/fev/1234
     ...perYear(1229, 1233, { r: { "Mongolia": "Império Mongol (Ögedei Khan)" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/
     ...perYear(1230, 1230, { r: { "Persia": "Pérsia (Jalal al-Din Khwarazmshah; invasão mongol)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Jalal al-Din morto em 15/ago/1231
     ...perYear(1230, 1276, { r: { "East Prussia": "Estado da Ordem Teutônica (conquista da Prússia)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": null } }), /*fixo*/ // cruzada desde 1230
-    ...perYear(100, 1229, { r: { "East Prussia": "Prússia (prussianos antigos)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": null } }), /*fixo*/
-    ...perYear(100, 1236, { r: { "LV Livonia": "Livônia (Irmãos Livonianos da Espada e bispados)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // Saule (22/set/1236); Ordem Livoniana desde 1237
-    ...perYear(100, 1247, { r: { "Morocco": "Califado Almóada" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // merínidas tomam Fez em 1248
-    ...perYear(100, 1355, { r: { "Germany": "Margraviato de Brandemburgo" } }), /*fixo*/ // eleitores fixados pela Bula de Ouro de 1356
-    ...perYear(100, 1271, { r: { "Albania": "Albânia" }, f: { "Albania": "blank" }, o: { "Albania": null } }), /*fixo*/ // Reino angevino da Albânia desde 1272
-    ...perYear(100, 1260, { r: { "Greenland": "Groenlândia (inuítes e colônias nórdicas)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/
-    ...perYear(100, 1258, { m: [null, null, ["Kartli-Kakheti", "Samtskhe"]] }), /*fixo*/ // Samtskhe na Geórgia unida
+    ...perYear(1, 1229, { r: { "East Prussia": "Prússia (prussianos antigos)" }, f: { "East Prussia": "blank" }, o: { "East Prussia": null } }), /*fixo*/
+    ...perYear(1, 1236, { r: { "LV Livonia": "Livônia (Irmãos Livonianos da Espada e bispados)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // Saule (22/set/1236); Ordem Livoniana desde 1237
+    ...perYear(1, 1247, { r: { "Morocco": "Califado Almóada" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // merínidas tomam Fez em 1248
+    ...perYear(1, 1355, { r: { "Germany": "Margraviato de Brandemburgo" } }), /*fixo*/ // eleitores fixados pela Bula de Ouro de 1356
+    ...perYear(1, 1271, { r: { "Albania": "Albânia" }, f: { "Albania": "blank" }, o: { "Albania": null } }), /*fixo*/ // Reino angevino da Albânia desde 1272
+    ...perYear(1, 1260, { r: { "Greenland": "Groenlândia (inuítes e colônias nórdicas)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/
+    ...perYear(1, 1258, { m: [null, null, ["Kartli-Kakheti", "Samtskhe"]] }), /*fixo*/ // Samtskhe na Geórgia unida
     // revisão 1240–1249
-    ...perYear(100, 1252, { r: { "Bahrain": "Bahrein (Emirado Uyunida)", "Hasa": "Al-Hasa e Qatif (Emirado Uyunida)" } }), /*fixo*/ // usfuridas desde 1253
+    ...perYear(1, 1252, { r: { "Bahrain": "Bahrein (Emirado Uyunida)", "Hasa": "Al-Hasa e Qatif (Emirado Uyunida)" } }), /*fixo*/ // usfuridas desde 1253
     ...perYear(1246, 1247, { r: { "Manchu Empire": "Império Mongol (Güyük Khan)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // 24/ago/1246 a 20/abr/1248
     ...perYear(1242, 1245, { r: { "Manchu Empire": "Império Mongol (regência de Töregene)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
     ...perYear(1241, 1241, { r: { "Manchu Empire": "Império Mongol (interregno)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // Ögedei morto em 11/dez/1241
     ...perYear(1234, 1240, { r: { "Manchu Empire": "Império Mongol (Ögedei Khan)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
-    ...perYear(100, 1245, { r: { "Austria Hungary": "Ducado da Áustria (Babenberg)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // Frederico II morto no Leitha (15/jun/1246)
-    ...perYear(100, 1242, { m: ["Anatólia (Sultanato de Rum e beilhiques turcomanos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum e beilhiques turcomanos)" }, f: { "Ottoman Empire": "blank" } }), /*fixo*/ // Köse Dağ, 26/jun/1243
+    ...perYear(1, 1245, { r: { "Austria Hungary": "Ducado da Áustria (Babenberg)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // Frederico II morto no Leitha (15/jun/1246)
+    ...perYear(1, 1242, { m: ["Anatólia (Sultanato de Rum e beilhiques turcomanos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum e beilhiques turcomanos)" }, f: { "Ottoman Empire": "blank" } }), /*fixo*/ // Köse Dağ, 26/jun/1243
     ...perYear(1241, 1241, { r: { "Hungary": "Reino da Hungria (invasão mongol)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/ // retirada a partir de mar/1242
-    ...perYear(100, 1246, { r: { "Tibet": "Tibete" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
-    ...perYear(100, 1244, { r: { "Herat": "Herat (domínio mongol)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // dinastia Kart desde 1245
+    ...perYear(1, 1246, { r: { "Tibet": "Tibete" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
+    ...perYear(1, 1244, { r: { "Herat": "Herat (domínio mongol)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // dinastia Kart desde 1245
     // revisão 1250–1259 (Rutênia, Lituânia e Pomerélia)
-    ...perYear(100, 1258, { r: { "Lombardy": "Comuna de Milão" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // senhorio dos Della Torre desde 1259
-    ...perYear(100, 1257, { r: { "Two Sicilies": "Reino da Sicília (Hohenstaufen)", "Sicily": "Reino da Sicília (Hohenstaufen)" } }), /*fixo*/ // Manfredo coroado em 10/ago/1258
-    ...perYear(100, 1257, { m: ["Reino da Sicília (Hohenstaufen)", "blank", ["Two Sicilies", "Sicily"]] }), /*fixo*/
+    ...perYear(1, 1258, { r: { "Lombardy": "Comuna de Milão" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/ // senhorio dos Della Torre desde 1259
+    ...perYear(1, 1257, { r: { "Two Sicilies": "Reino da Sicília (Hohenstaufen)", "Sicily": "Reino da Sicília (Hohenstaufen)" } }), /*fixo*/ // Manfredo coroado em 10/ago/1258
+    ...perYear(1, 1257, { m: ["Reino da Sicília (Hohenstaufen)", "blank", ["Two Sicilies", "Sicily"]] }), /*fixo*/
     ...perYear(1246, 1250, { r: { "Austria Hungary": "Ducado da Áustria (vacante; guerra de sucessão dos Babenberg)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/
     ...perYear(1251, 1259, { m: ["Reino da Boêmia (Otacar II, com a Áustria)", "blank", ["Bohemia", "Austria Hungary"]], o: { "Bohemia": null } }), /*fixo*/ // Otacar aclamado duque da Áustria em 1251
-    ...perYear(100, 1257, { r: { "IQ Baghdad": "Califado Abássida (Bagdá)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/ // Bagdá tomada em 10/fev/1258
+    ...perYear(1, 1257, { r: { "IQ Baghdad": "Califado Abássida (Bagdá)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/ // Bagdá tomada em 10/fev/1258
     ...perYear(1256, 1257, { m: ["Ilcanato", "blank", ["Persia", "West Persia"]], r: { "Persia": "Ilcanato", "West Persia": "Ilcanato" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Hulagu desde 1256
     ...perYear(1231, 1255, { m: ["Pérsia (domínio do Império Mongol)", "blank", ["Persia", "West Persia"]], r: { "Persia": "Pérsia (domínio do Império Mongol)", "West Persia": "Pérsia (domínio do Império Mongol)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
     ...perYear(1243, 1255, { m: ["Anatólia (Sultanato de Rum, vassalo do Império Mongol, e beilhiques turcomanos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum, vassalo do Império Mongol, e beilhiques turcomanos)" }, f: { "Ottoman Empire": "blank" } }), /*fixo*/
@@ -99763,53 +99763,53 @@ export const EVENTS = {
     ...perYear(1174, 1249, { m: ["Sultanato Aiúbida", "blank", ["Egypt", "Egyptian Syria"]], r: { "Egypt": "Sultanato Aiúbida" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/
     ...perYear(1251, 1259, { r: { "Manchu Empire": "Império Mongol (Möngke Khan)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // 1/jul/1251 a 11/ago/1259
     ...perYear(1248, 1250, { r: { "Manchu Empire": "Império Mongol (regência de Oghul Qaimish)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
-    ...perYear(100, 1252, { r: { "Three Feudatories": "Reino de Dali" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/ // conquistado pelos mongóis em 1253
+    ...perYear(1, 1252, { r: { "Three Feudatories": "Reino de Dali" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/ // conquistado pelos mongóis em 1253
     ...perYear(1251, 1263, { m: ["Reino da Lituânia (Mindaugas)", "blank", ["Lithuania GD"]], r: { "Lithuania GD": "Reino da Lituânia (Mindaugas)" } }), /*fixo*/ // 17/jul/1251 a 12/set/1263
     ...perYear(1263, 1388, { r: { "Russian Empire": "Principado de Moscou" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // grão-principado desde 1389
-    ...perYear(100, 1237, { r: { "Russian Empire": "Grão-Principado de Vladimir" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // Moscou separada com Daniel (1263)
-    ...perYear(100, 1268, { r: { "Hejaz": "Xerifado de Meca" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // khutbah em nome de Baybars em abr/1269
+    ...perYear(1, 1237, { r: { "Russian Empire": "Grão-Principado de Vladimir" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // Moscou separada com Daniel (1263)
+    ...perYear(1, 1268, { r: { "Hejaz": "Xerifado de Meca" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // khutbah em nome de Baybars em abr/1269
     ...perYear(1247, 1263, { m: ["Hesse (Guerra de Sucessão da Turíngia)", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/ // landgraviato desde 1264
-    ...perYear(100, 1246, { m: ["Hesse (Landgraviato da Turíngia)", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/
-    ...perYear(100, 1254, { r: { "Kingdom of Bavaria": "Ducado da Baviera" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // partilha de 1255
-    ...perYear(100, 1260, { r: { "Lan Na": "Ngoenyang e Hariphunchai" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // Mangrai rei em 1261
-    ...perYear(100, 1266, { r: { "Aceh": "Norte de Sumatra (reinos locais)" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }), /*fixo*/ // Samudera Pasai fundado em 1267
-    ...perYear(100, 1239, { r: { "Right-bank Ukraine": "Principado de Kiev" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/
-    ...perYear(100, 1239, { m: [null, null, ["Right-bank Ukraine", "Podolia"]] }), /*fixo*/
+    ...perYear(1, 1246, { m: ["Hesse (Landgraviato da Turíngia)", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], o: { "Electorate of Hesse": null } }), /*fixo*/
+    ...perYear(1, 1254, { r: { "Kingdom of Bavaria": "Ducado da Baviera" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // partilha de 1255
+    ...perYear(1, 1260, { r: { "Lan Na": "Ngoenyang e Hariphunchai" }, f: { "Lan Na": "blank" }, o: { "Lan Na": null } }), /*fixo*/ // Mangrai rei em 1261
+    ...perYear(1, 1266, { r: { "Aceh": "Norte de Sumatra (reinos locais)" }, f: { "Aceh": "blank" }, o: { "Aceh": null } }), /*fixo*/ // Samudera Pasai fundado em 1267
+    ...perYear(1, 1239, { r: { "Right-bank Ukraine": "Principado de Kiev" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/
+    ...perYear(1, 1239, { m: [null, null, ["Right-bank Ukraine", "Podolia"]] }), /*fixo*/
     ...perYear(1240, 1361, { r: { "Right-bank Ukraine": "Principado de Kiev e terras rutenas (vassalos da Horda de Ouro)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/ // Águas Azuis (1362/1363)
     ...perYear(1240, 1362, { r: { "Podolia": "Podólia (Horda de Ouro)" }, f: { "Podolia": "blank" }, o: { "Podolia": null } }), /*fixo*/
     ...perYear(1363, 1393, { r: { "Podolia": "Ducado da Podólia (Koriatovych, sob a Lituânia)" }, f: { "Podolia": "blank" }, o: { "Podolia": null } }), /*fixo*/
-    ...perYear(100, 1252, { m: ["Principado da Galícia–Volínia", "blank", ["West Volhynia", "Tarnopol"]], o: { "West Volhynia": null } }), /*fixo*/
+    ...perYear(1, 1252, { m: ["Principado da Galícia–Volínia", "blank", ["West Volhynia", "Tarnopol"]], o: { "West Volhynia": null } }), /*fixo*/
     ...perYear(1253, 1323, { m: ["Reino da Galícia–Volínia (Rutênia)", "blank", ["West Volhynia", "Tarnopol"]], o: { "West Volhynia": null } }), /*fixo*/ // Daniel coroado em 1253; Volínia com Liubartas depois de 1323
     ...perYear(1324, 1339, { r: { "Tarnopol": "Reino da Galícia–Volínia (Rutênia)" }, f: { "Tarnopol": "blank" }, o: { "Tarnopol": null } }), /*fixo*/
     ...perYear(1340, 1349, { r: { "Tarnopol": "Galícia (disputada entre a Polônia e a Lituânia)" }, f: { "Tarnopol": "blank" }, o: { "Tarnopol": null } }), /*fixo*/ // anexada por Casimiro III em 1349
-    ...perYear(100, 1325, { r: { "Minsk region": "Principado de Minsk" }, f: { "Minsk region": "blank" }, o: { "Minsk region": null } }), /*fixo*/ // anexação lituana de fato em 1326
-    ...perYear(100, 1293, { r: { "Royal Prussia": "Pomerélia (Samboridas)" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/ // Przemysł II em 1294
+    ...perYear(1, 1325, { r: { "Minsk region": "Principado de Minsk" }, f: { "Minsk region": "blank" }, o: { "Minsk region": null } }), /*fixo*/ // anexação lituana de fato em 1326
+    ...perYear(1, 1293, { r: { "Royal Prussia": "Pomerélia (Samboridas)" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/ // Przemysł II em 1294
     ...perYear(1308, 1453, { m: [null, null, ["East Prussia", "Royal Prussia"]] }), /*fixo*/ // Danzig tomada em 13/nov/1308
     ...perYear(1454, 1465, { r: { "Royal Prussia": "Prússia Real (disputada; Guerra dos Treze Anos)" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/ // Segunda Paz de Thorn (out/1466)
     // revisão 1260–1269
     ...perYear(1260, 1263, { r: { "Manchu Empire": "Império Mongol (Kublai Khan; guerra civil com Ariq Böke)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // Ariq Böke se rende em 1264
     ...perYear(1247, 1270, { r: { "Tibet": "Tibete (Sakya, sob os mongóis)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
-    ...perYear(100, 1334, { r: { "Illyria": "Carníola" }, f: { "Illyria": "blank" }, o: { "Illyria": null } }), /*fixo*/ // habsburga desde 1335
+    ...perYear(1, 1334, { r: { "Illyria": "Carníola" }, f: { "Illyria": "blank" }, o: { "Illyria": null } }), /*fixo*/ // habsburga desde 1335
     ...perYear(1260, 1268, { m: ["Reino da Boêmia (Otacar II, com Áustria e Estíria)", "blank", ["Bohemia", "Austria Hungary"]], o: { "Bohemia": null } }), /*fixo*/ // Estíria desde 1260 (Kressenbrunn); Caríntia e Carníola em 1269
     ...perYear(1204, 1260, { r: { "Constantinople": "Império Latino de Constantinopla" }, f: { "Constantinople": "blank" }, o: { "Constantinople": null } }), /*fixo*/ // retomada por Niceia em 25/jul/1261
-    ...perYear(100, 1260, { r: { "East Thrace": "Trácia oriental" }, f: { "East Thrace": "blank" }, o: { "East Thrace": null } }), /*fixo*/
-    ...perYear(100, 1260, { r: { "Western Thrace": "Trácia ocidental" }, f: { "Western Thrace": "blank" }, o: { "Western Thrace": null } }), /*fixo*/
-    ...perYear(100, 1260, { m: [null, null, ["Achaea", "Morea"]] }), /*fixo*/ // Mistra, Maina e Monemvasia cedidas no fim de 1261
+    ...perYear(1, 1260, { r: { "East Thrace": "Trácia oriental" }, f: { "East Thrace": "blank" }, o: { "East Thrace": null } }), /*fixo*/
+    ...perYear(1, 1260, { r: { "Western Thrace": "Trácia ocidental" }, f: { "Western Thrace": "blank" }, o: { "Western Thrace": null } }), /*fixo*/
+    ...perYear(1, 1260, { m: [null, null, ["Achaea", "Morea"]] }), /*fixo*/ // Mistra, Maina e Monemvasia cedidas no fim de 1261
     ...perYear(1258, 1265, { r: { "Two Sicilies": "Reino da Sicília (Manfredo)", "Sicily": "Reino da Sicília (Manfredo)" } }), /*fixo*/ // Benevento, 26/fev/1266
     ...perYear(1258, 1265, { m: ["Reino da Sicília (Manfredo)", "blank", ["Two Sicilies", "Sicily"]] }), /*fixo*/
     ...perYear(1248, 1268, { r: { "Morocco": "Marrocos (merínidas em Fez; almóadas em Marrakesh)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Marrakesh tomada em 1269
-    ...perYear(100, 1261, { r: { "Iceland": "Comunidade Islandesa" }, f: { "Iceland": "blank" }, o: { "Iceland": null } }), /*fixo*/ // Antigo Pacto com a Noruega (1262–1264)
+    ...perYear(1, 1261, { r: { "Iceland": "Comunidade Islandesa" }, f: { "Iceland": "blank" }, o: { "Iceland": null } }), /*fixo*/ // Antigo Pacto com a Noruega (1262–1264)
     ...perYear(1262, 1263, { r: { "Iceland": "Islândia (submissão à Noruega)" }, f: { "Iceland": "blank" }, o: { "Iceland": null } }), /*fixo*/
-    ...perYear(100, 1268, { m: [null, null, ["Kingdom of Hanover", "Duchy of Brunswick"]] }), /*fixo*/ // partilha de 1269
+    ...perYear(1, 1268, { m: [null, null, ["Kingdom of Hanover", "Duchy of Brunswick"]] }), /*fixo*/ // partilha de 1269
     ...perYear(1269, 1290, { r: { "Duchy of Brunswick": "Principado de Brunsvique" }, f: { "Duchy of Brunswick": "blank" }, o: { "Duchy of Brunswick": null } }), /*fixo*/ // divisão de 1291
-    ...perYear(100, 1258, { m: ["Reino da Geórgia", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], o: { "Kartli-Kakheti": null } }), /*fixo*/
+    ...perYear(1, 1258, { m: ["Reino da Geórgia", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], o: { "Kartli-Kakheti": null } }), /*fixo*/
     ...perYear(1259, 1329, { m: ["Reino da Geórgia Ocidental (Imereti)", "blank", ["Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], o: { "Imereti": null } }), /*fixo*/ // Davi VI Narin em Kutaisi (1259); Jorge V anexa em 1330
     ...perYear(1259, 1329, { r: { "Kartli-Kakheti": "Reino da Geórgia (vassalo do Ilcanato)" }, f: { "Kartli-Kakheti": "blank" }, o: { "Kartli-Kakheti": null } }), /*fixo*/
     ...perYear(1269, 1275, { m: ["Reino da Boêmia (Otacar II, com Áustria, Estíria, Caríntia e Carníola)", "blank", ["Bohemia", "Austria Hungary", "Illyria"]], o: { "Bohemia": null } }), /*fixo*/ // Caríntia e Carníola desde 1269; renúncia em nov/1276
-    ...perYear(100, 1328, { r: { "Silesia": "Ducados da Silésia (Piastas)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/ // vassalos da Boêmia em 1327–1329; Trentschin (1335)
+    ...perYear(1, 1328, { r: { "Silesia": "Ducados da Silésia (Piastas)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/ // vassalos da Boêmia em 1327–1329; Trentschin (1335)
     ...perYear(1232, 1275, { m: [null, null, ["ES Aragon", "Majorca", "Roussillon"]] }), /*fixo*/ // Maiorca conquistada por Jaime I (1229–1232); Reino de Maiorca à parte desde 1276
     // revisão 1210–1219
-    ...perYear(100, 1219, { r: { "Khiva": "Império Corásmio" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // Maomé II; invasão mongol em 1219–1221
+    ...perYear(1, 1219, { r: { "Khiva": "Império Corásmio" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // Maomé II; invasão mongol em 1219–1221
     ...perYear(1211, 1219, { m: ["Império Corásmio", "blank", ["Khiva", "Bukhara"]], r: { "Khiva": "Império Corásmio", "Bukhara": "Império Corásmio" }, o: { "Khiva": null } }), /*fixo*/ // Transoxiana anexada em 1211–1212
     ...perYear(1208, 1219, { m: ["Império Corásmio", "blank", ["Khiva", "Herat"]], r: { "Khiva": "Império Corásmio", "Herat": "Império Corásmio" }, o: { "Khiva": null } }), /*fixo*/ // Herat tomada em jul/1208
     ...perYear(1210, 1219, { m: ["Império Corásmio", "blank", ["Khiva", "Persian Caspian"]], r: { "Khiva": "Império Corásmio", "Persian Caspian": "Império Corásmio" }, o: { "Khiva": null } }), /*fixo*/ // Mazandaran anexado em 1210
@@ -99820,34 +99820,34 @@ export const EVENTS = {
     ...perYear(1141, 1210, { m: ["Canato Kara-Khitai", "blank", ["Xinjiang", "Kokand", "Khujand", "Bukhara"]], r: { "Xinjiang": "Canato Kara-Khitai", "Kokand": "Canato Kara-Khitai", "Khujand": "Canato Kara-Khitai", "Bukhara": "Canato Kara-Khitai" }, o: { "Xinjiang": null } }), /*fixo*/
     ...perYear(1211, 1218, { m: ["Canato Kara-Khitai (Kuchlug)", "blank", ["Xinjiang", "Kokand", "Khujand"]], r: { "Xinjiang": "Canato Kara-Khitai (Kuchlug)", "Kokand": "Canato Kara-Khitai (Kuchlug)", "Khujand": "Canato Kara-Khitai (Kuchlug)" }, o: { "Xinjiang": null } }), /*fixo*/ // Kuchlug morto pelos mongóis em 1218
     ...perYear(1219, 1219, { m: ["Império Mongol (Gengis Khan)", "blank", ["Mongolia", "Xinjiang", "Kokand", "Khujand"]], r: { "Mongolia": "Império Mongol (Gengis Khan)", "Xinjiang": "Império Mongol (Gengis Khan)", "Kokand": "Império Mongol (Gengis Khan)", "Khujand": "Império Mongol (Gengis Khan)" }, o: { "Mongolia": null } }), /*fixo*/
-    ...perYear(100, 1216, { r: { "Persia": "Pérsia (atabegados locais; Eldiguzidas no Iraque Persa)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
+    ...perYear(1, 1216, { r: { "Persia": "Pérsia (atabegados locais; Eldiguzidas no Iraque Persa)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/
     ...perYear(1217, 1219, { r: { "Persia": "Pérsia (Iraque Persa sob a Corásmia; atabegados locais no sul)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Iraque Persa corásmio no fim de 1217
-    ...perYear(100, 1235, { r: { "RU Astrakhan": "Cumânia (cumanos e quipchaques)" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // conquista mongol 1236–1241
-    ...perYear(100, 1240, { r: { "Romania": "Moldávia (cumanos)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
-    ...perYear(100, 1218, { m: ["Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)", "blank", ["Kazakh Middle", "RU Sibir"]], r: { "Kazakh Middle": "Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)", "RU Sibir": "Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)" }, o: { "Kazakh Middle": null } }), /*fixo*/
-    ...perYear(100, 1224, { r: { "French Indochina": "Đại Việt (dinastia Lý)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // trono passa aos Trần em 1225
-    ...perYear(100, 1221, { r: { "ID Java": "Java (Reino de Kediri)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Ken Arok vence em Ganter (1222)
+    ...perYear(1, 1235, { r: { "RU Astrakhan": "Cumânia (cumanos e quipchaques)" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // conquista mongol 1236–1241
+    ...perYear(1, 1240, { r: { "Romania": "Moldávia (cumanos)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
+    ...perYear(1, 1218, { m: ["Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)", "blank", ["Kazakh Middle", "RU Sibir"]], r: { "Kazakh Middle": "Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)", "RU Sibir": "Estepe cazaque e Sibéria ocidental (quipchaques e povos locais)" }, o: { "Kazakh Middle": null } }), /*fixo*/
+    ...perYear(1, 1224, { r: { "French Indochina": "Đại Việt (dinastia Lý)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // trono passa aos Trần em 1225
+    ...perYear(1, 1221, { r: { "ID Java": "Java (Reino de Kediri)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Ken Arok vence em Ganter (1222)
     ...perYear(1160, 1228, { m: ["Califado Almóada", "blank", ["Morocco", "Tunisia"]], r: { "Morocco": "Califado Almóada", "Tunisia": "Califado Almóada" }, o: { "Morocco": null } }), /*fixo*/ // haféssidas independentes em 1229
     ...perYear(1152, 1234, { m: ["Califado Almóada", "blank", ["Morocco", "Algeria", "Algeria FR"]], r: { "Morocco": "Califado Almóada", "Algeria": "Califado Almóada", "Algeria FR": "Califado Almóada" }, o: { "Morocco": null } }), /*fixo*/ // Reino de Tlemcen desde 1235
-    ...perYear(100, 1400, { r: { "Libya": "Tripolitânia" }, f: { "Libya": "blank" }, o: { "Libya": null } }), /*fixo*/ // Trípoli haféssida só em 1401
-    ...perYear(100, 1243, { r: { "IN Gujarat": "Gujarat (dinastia Chaulukya)" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // Vaghelas desde 1244
-    ...perYear(100, 1227, { r: { "Assam": "Assam (reinos locais)" }, f: { "Assam": "blank" }, o: { "Assam": null } }), /*fixo*/ // Sukaphaa funda o reino Ahom em 1228
-    ...perYear(100, 1229, { r: { "Spain": "Reinos de Castela e de Leão" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // unidos por Fernando III em 1230
+    ...perYear(1, 1400, { r: { "Libya": "Tripolitânia" }, f: { "Libya": "blank" }, o: { "Libya": null } }), /*fixo*/ // Trípoli haféssida só em 1401
+    ...perYear(1, 1243, { r: { "IN Gujarat": "Gujarat (dinastia Chaulukya)" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // Vaghelas desde 1244
+    ...perYear(1, 1227, { r: { "Assam": "Assam (reinos locais)" }, f: { "Assam": "blank" }, o: { "Assam": null } }), /*fixo*/ // Sukaphaa funda o reino Ahom em 1228
+    ...perYear(1, 1229, { r: { "Spain": "Reinos de Castela e de Leão" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // unidos por Fernando III em 1230
     ...perYear(1203, 1222, { m: ["Reino da Dinamarca", "blank", ["Denmark", "Duchy of Holstein", "Free City of Lübeck"]], r: { "Denmark": "Reino da Dinamarca", "Duchy of Holstein": "Reino da Dinamarca", "Free City of Lübeck": "Reino da Dinamarca" }, o: { "Denmark": null } }), /*fixo*/ // Valdemar II; preso em 1223
     ...perYear(1216, 1222, { m: ["Reino da Dinamarca", "blank", ["Denmark", "Free City of Hamburg"]], r: { "Denmark": "Reino da Dinamarca", "Free City of Hamburg": "Reino da Dinamarca" }, o: { "Denmark": null } }), /*fixo*/
     ...perYear(1223, 1226, { r: { "Duchy of Holstein": "Condado de Holstein (disputado com a Dinamarca)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }), /*fixo*/ // Mölln (1225), Bornhöved (22/jul/1227)
     ...perYear(1223, 1226, { r: { "Free City of Lübeck": "Lübeck (disputado com a Dinamarca)" }, f: { "Free City of Lübeck": "blank" }, o: { "Free City of Lübeck": null } }), /*fixo*/
     ...perYear(1223, 1226, { r: { "Free City of Hamburg": "Hamburgo (disputado com a Dinamarca)" }, f: { "Free City of Hamburg": "blank" }, o: { "Free City of Hamburg": null } }), /*fixo*/
-    ...perYear(100, 1202, { r: { "Free City of Lübeck": "Lübeck" }, f: { "Free City of Lübeck": "blank" }, o: { "Free City of Lübeck": null } }), /*fixo*/
-    ...perYear(100, 1215, { r: { "Free City of Hamburg": "Hamburgo" }, f: { "Free City of Hamburg": "blank" }, o: { "Free City of Hamburg": null } }), /*fixo*/
+    ...perYear(1, 1202, { r: { "Free City of Lübeck": "Lübeck" }, f: { "Free City of Lübeck": "blank" }, o: { "Free City of Lübeck": null } }), /*fixo*/
+    ...perYear(1, 1215, { r: { "Free City of Hamburg": "Hamburgo" }, f: { "Free City of Hamburg": "blank" }, o: { "Free City of Hamburg": null } }), /*fixo*/
     // revisão 1200–1209
-    ...perYear(100, 1203, { m: ["Império Bizantino", "blank", ["Constantinople", "Ottoman Macedonia", "East Thrace", "Western Thrace", "Epirus", "Achaea", "Greece", "Trebizond"]], r: { "Constantinople": "Império Bizantino", "Ottoman Macedonia": "Império Bizantino", "East Thrace": "Império Bizantino", "Western Thrace": "Império Bizantino", "Epirus": "Império Bizantino", "Achaea": "Império Bizantino", "Greece": "Império Bizantino", "Trebizond": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // Quarta Cruzada toma Constantinopla em 12/abr/1204
+    ...perYear(1, 1203, { m: ["Império Bizantino", "blank", ["Constantinople", "Ottoman Macedonia", "East Thrace", "Western Thrace", "Epirus", "Achaea", "Greece", "Trebizond"]], r: { "Constantinople": "Império Bizantino", "Ottoman Macedonia": "Império Bizantino", "East Thrace": "Império Bizantino", "Western Thrace": "Império Bizantino", "Epirus": "Império Bizantino", "Achaea": "Império Bizantino", "Greece": "Império Bizantino", "Trebizond": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // Quarta Cruzada toma Constantinopla em 12/abr/1204
     ...perYear(1204, 1204, { r: { "Epirus": "Epiro (senhores locais)" }, f: { "Epirus": "blank" }, o: { "Epirus": null } }), /*fixo*/ // Miguel I Comneno Ducas funda o Estado epirota em 1205
     ...perYear(1204, 1204, { r: { "Achaea": "Peloponeso (senhores locais)" }, f: { "Achaea": "blank" }, o: { "Achaea": null } }), /*fixo*/ // Principado da Acaia desde 1205
     ...perYear(1204, 1204, { r: { "Greece": "Grécia central (senhores locais)" }, f: { "Greece": "blank" }, o: { "Greece": null } }), /*fixo*/
-    ...perYear(100, 1205, { r: { "Mongolia": "Tribos mongóis" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/ // Temujin proclamado Gengis Khan em 1206
+    ...perYear(1, 1205, { r: { "Mongolia": "Tribos mongóis" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/ // Temujin proclamado Gengis Khan em 1206
     ...perYear(1192, 1205, { m: ["Sultanato Gúrida", "blank", ["Herat", "Kabul", "Afghanistan", "British Raj"]], r: { "Herat": "Sultanato Gúrida", "Kabul": "Sultanato Gúrida", "Afghanistan": "Sultanato Gúrida", "British Raj": "Sultanato Gúrida" }, o: { "Herat": null } }), /*fixo*/ // Maomé de Ghor morto em 15/mar/1206; Aibak em Délhi
-    ...perYear(100, 1202, { r: { "Majorca": "Maiorca (Banu Ghaniya)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/ // conquistada pelos almóadas em 1203
+    ...perYear(1, 1202, { r: { "Majorca": "Maiorca (Banu Ghaniya)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/ // conquistada pelos almóadas em 1203
     ...perYear(1203, 1228, { r: { "Majorca": "Maiorca (Califado Almóada)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/
     // revisão 1190–1199
     ...perYear(1187, 1191, { r: { "British Raj": "Norte da Índia (Chahamanas e outros reinos rajputes)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // segunda batalha de Tarain (1192)
@@ -99855,54 +99855,54 @@ export const EVENTS = {
     ...perYear(1130, 1189, { m: ["Reino da Sicília", "blank", ["Two Sicilies", "Sicily"]], r: { "Two Sicilies": "Reino da Sicília", "Sicily": "Reino da Sicília" }, o: { "Two Sicilies": null } }), /*fixo*/
     ...perYear(1185, 1190, { r: { "Cyprus": "Chipre (Isaac Comneno)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // conquistado por Ricardo I em mai/1191
     ...perYear(1191, 1191, { r: { "Cyprus": "Chipre (Cavaleiros Templários)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // vendido por Ricardo I; Guido de Lusignan desde 1192
-    ...perYear(100, 1193, { r: { "Persia": "Pérsia (Sultanato Seljúcida do Iraque; atabegados locais)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Tughril III morto em mar/1194
+    ...perYear(1, 1193, { r: { "Persia": "Pérsia (Sultanato Seljúcida do Iraque; atabegados locais)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Tughril III morto em mar/1194
     ...perYear(1194, 1194, { r: { "Persia": "Pérsia (Iraque Persa sob a Corásmia; atabegados locais no sul)" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // Iraque Persa corásmio em jun/1194
-    ...perYear(100, 1197, { r: { "Bohemia": "Ducado da Boêmia" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // reino desde 1198 (Otacar I)
+    ...perYear(1, 1197, { r: { "Bohemia": "Ducado da Boêmia" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // reino desde 1198 (Otacar I)
     // revisão 1180–1189
     ...perYear(1019, 1184, { m: ["Império Bizantino", "blank", ["Constantinople", "Bulgaria", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Bulgaria": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // revolta de Asen e Pedro em 26/out/1185; Isaac Comneno em Chipre em 1185
     ...perYear(1185, 1186, { r: { "Bulgaria": "Bulgária (revolta de Asen e Pedro)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // trégua de 1187
-    ...perYear(100, 1184, { r: { "Imperial Japan": "Japão (corte de Heian; Guerra Genpei desde 1180)" }, f: { "Imperial Japan": "blank" }, o: { "Imperial Japan": null } }), /*fixo*/ // Dan-no-ura em 1185; xogunato Kamakura
-    ...perYear(100, 1185, { r: { "British Raj": "Norte da Índia (gaznévidas no Punjab; Chahamanas e outros reinos rajputes)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // Lahore gúrida em 1186
+    ...perYear(1, 1184, { r: { "Imperial Japan": "Japão (corte de Heian; Guerra Genpei desde 1180)" }, f: { "Imperial Japan": "blank" }, o: { "Imperial Japan": null } }), /*fixo*/ // Dan-no-ura em 1185; xogunato Kamakura
+    ...perYear(1, 1185, { r: { "British Raj": "Norte da Índia (gaznévidas no Punjab; Chahamanas e outros reinos rajputes)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // Lahore gúrida em 1186
     ...perYear(1186, 1191, { r: { "British Raj": "Norte da Índia (Punjab gúrida; Chahamanas e outros reinos rajputes)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/
     // revisão 1170–1179
     ...perYear(1171, 1173, { r: { "Egypt": "Sultanato Aiúbida" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/ // Saladino abole o califado fatímida em 17/set/1171
-    ...perYear(100, 1170, { r: { "Egypt": "Califado Fatímida" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/ // Saladino vizir desde 1169
+    ...perYear(1, 1170, { r: { "Egypt": "Califado Fatímida" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/ // Saladino vizir desde 1169
     ...perYear(1154, 1173, { m: ["Síria (Zengidas)", "blank", ["Egyptian Syria"]], r: { "Egyptian Syria": "Síria (Zengidas)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Saladino toma Damasco em 1174 e Alepo em 1183
     ...perYear(1128, 1153, { m: ["Síria (Búridas em Damasco; Zengidas em Alepo)", "blank", ["Egyptian Syria"]], r: { "Egyptian Syria": "Síria (Búridas em Damasco; Zengidas em Alepo)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Nur ad-Din toma Damasco em 1154
-    ...perYear(100, 1200, { r: { "LV Livonia": "Livônia (livônios e latgalianos pagãos)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // Riga fundada em 1201
+    ...perYear(1, 1200, { r: { "LV Livonia": "Livônia (livônios e latgalianos pagãos)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // Riga fundada em 1201
     ...perYear(1201, 1201, { r: { "LV Livonia": "Livônia (Riga do bispo Alberto e povos locais)" }, f: { "LV Livonia": "blank" }, o: { "LV Livonia": null } }), /*fixo*/ // Irmãos Livonianos da Espada fundados em 1202
-    ...perYear(100, 1168, { r: { "Ireland": "Irlanda (reinos gaélicos)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/
+    ...perYear(1, 1168, { r: { "Ireland": "Irlanda (reinos gaélicos)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/
     ...perYear(1169, 1170, { r: { "Ireland": "Irlanda (reinos gaélicos; invasão anglo-normanda)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/ // mercenários anglo-normandos desde mai/1169
     ...perYear(1171, 1176, { r: { "Ireland": "Irlanda (reinos gaélicos; senhores anglo-normandos sob Henrique II)" }, f: { "Ireland": "blank" }, o: { "Ireland": null } }), /*fixo*/ // Henrique II desembarca em out/1171; Senhorio criado em mai/1177
     // revisão 1160–1169
     ...perYear(1173, 1174, { m: ["Sultanato Gúrida", "blank", ["Kabul", "Afghanistan"]], r: { "Kabul": "Sultanato Gúrida", "Afghanistan": "Sultanato Gúrida" }, o: { "Kabul": null } }), /*fixo*/ // Gazni tomada aos oguzes em 1173; Herat em 1175
-    ...perYear(100, 1172, { r: { "Afghanistan": "Sultanato Gúrida" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // Ghiyath al-Din desde 1163
-    ...perYear(100, 1174, { r: { "Herat": "Herat (domínio seljúcida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
-    ...perYear(100, 1172, { r: { "Kabul": "Gazni e Cabul (gaznévidas e turcos oguzes)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
+    ...perYear(1, 1172, { r: { "Afghanistan": "Sultanato Gúrida" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // Ghiyath al-Din desde 1163
+    ...perYear(1, 1174, { r: { "Herat": "Herat (domínio seljúcida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
+    ...perYear(1, 1172, { r: { "Kabul": "Gazni e Cabul (gaznévidas e turcos oguzes)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
     ...perYear(1159, 1159, { r: { "Tunisia": "Ifríquia (conquista almóada; Mahdia normanda)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // Túnis almóada em 1159; Mahdia em jan/1160
     ...perYear(1148, 1158, { r: { "Tunisia": "Ifríquia (Reino normando da África)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // Mahdia normanda desde 22/jun/1148
-    ...perYear(100, 1147, { r: { "Tunisia": "Ifríquia" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/
+    ...perYear(1, 1147, { r: { "Tunisia": "Ifríquia" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/
     ...perYear(1146, 1157, { r: { "Libya": "Tripolitânia (Reino normando da África)" }, f: { "Libya": "blank" }, o: { "Libya": null } }), /*fixo*/ // Trípoli normanda de 1146 a 1158
     ...perYear(1126, 1156, { r: { "Spain": "Reino de Leão e Castela (Afonso VII)" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Afonso VII morre em 21/ago/1157; reinos divididos
     // revisão 1150–1159
-    ...perYear(100, 1151, { m: ["Magrebe central (Reino Hamádida)", "blank", ["Algeria", "Algeria FR"]], r: { "Algeria": "Magrebe central (Reino Hamádida)", "Algeria FR": "Magrebe central (Reino Hamádida)" }, o: { "Algeria": null } }), /*fixo*/ // Béjaïa almóada em ago/1152
-    ...perYear(100, 1146, { r: { "Morocco": "Império Almorávida" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Marrakesh almóada em 1147
-    ...perYear(100, 1155, { r: { "Austria Hungary": "Marca da Áustria (Babenberg)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // ducado pelo Privilegium Minus, 17/set/1156
+    ...perYear(1, 1151, { m: ["Magrebe central (Reino Hamádida)", "blank", ["Algeria", "Algeria FR"]], r: { "Algeria": "Magrebe central (Reino Hamádida)", "Algeria FR": "Magrebe central (Reino Hamádida)" }, o: { "Algeria": null } }), /*fixo*/ // Béjaïa almóada em ago/1152
+    ...perYear(1, 1146, { r: { "Morocco": "Império Almorávida" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Marrakesh almóada em 1147
+    ...perYear(1, 1155, { r: { "Austria Hungary": "Marca da Áustria (Babenberg)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // ducado pelo Privilegium Minus, 17/set/1156
     ...perYear(1152, 1153, { r: { "Guyenne": "Ducado da Aquitânia (Henrique Plantageneta e Leonor)" }, f: { "Guyenne": "blank" }, o: { "Guyenne": null } }), /*fixo*/ // casamento em 1152; Henrique II rei da Inglaterra em 25/out/1154
     ...perYear(1137, 1151, { r: { "Guyenne": "Ducado da Aquitânia (Leonor e Luís VII da França)" }, f: { "Guyenne": "blank" }, o: { "Guyenne": null } }), /*fixo*/ // casamento em 1137
-    ...perYear(100, 1136, { r: { "Guyenne": "Ducado da Aquitânia" }, f: { "Guyenne": "blank" }, o: { "Guyenne": null } }), /*fixo*/
+    ...perYear(1, 1136, { r: { "Guyenne": "Ducado da Aquitânia" }, f: { "Guyenne": "blank" }, o: { "Guyenne": null } }), /*fixo*/
     // revisão 1140–1149
-    ...perYear(100, 1138, { r: { "Portugal": "Condado Portucalense" }, f: { "Portugal": "blank" }, o: { "Portugal": null } }), /*fixo*/ // Afonso Henriques rei em Ourique (25/jul/1139); Zamora (1143)
-    ...perYear(100, 1136, { r: { "ES Aragon": "Reino de Aragão" }, f: { "ES Aragon": "blank" }, o: { "ES Aragon": null } }), /*fixo*/ // união com Barcelona em 1137
-    ...perYear(100, 1136, { r: { "Catalonia": "Condado de Barcelona" }, f: { "Catalonia": "blank" }, o: { "Catalonia": null } }), /*fixo*/
-    ...perYear(100, 1140, { m: ["Canato Caracânida Ocidental (vassalo seljúcida)", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Canato Caracânida Ocidental (vassalo seljúcida)", "Kokand": "Canato Caracânida Ocidental (vassalo seljúcida)", "Khujand": "Canato Caracânida Ocidental (vassalo seljúcida)" }, o: { "Bukhara": null } }), /*fixo*/ // Qatwan, 9/set/1141
-    ...perYear(100, 1140, { r: { "Xinjiang": "Canato Kara-Khitai" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/
+    ...perYear(1, 1138, { r: { "Portugal": "Condado Portucalense" }, f: { "Portugal": "blank" }, o: { "Portugal": null } }), /*fixo*/ // Afonso Henriques rei em Ourique (25/jul/1139); Zamora (1143)
+    ...perYear(1, 1136, { r: { "ES Aragon": "Reino de Aragão" }, f: { "ES Aragon": "blank" }, o: { "ES Aragon": null } }), /*fixo*/ // união com Barcelona em 1137
+    ...perYear(1, 1136, { r: { "Catalonia": "Condado de Barcelona" }, f: { "Catalonia": "blank" }, o: { "Catalonia": null } }), /*fixo*/
+    ...perYear(1, 1140, { m: ["Canato Caracânida Ocidental (vassalo seljúcida)", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Canato Caracânida Ocidental (vassalo seljúcida)", "Kokand": "Canato Caracânida Ocidental (vassalo seljúcida)", "Khujand": "Canato Caracânida Ocidental (vassalo seljúcida)" }, o: { "Bukhara": null } }), /*fixo*/ // Qatwan, 9/set/1141
+    ...perYear(1, 1140, { r: { "Xinjiang": "Canato Kara-Khitai" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/
     ...perYear(1141, 1171, { r: { "Khiva": "Corásmia (vassala do Kara-Khitai)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // Tekish desde 1172
-    ...perYear(100, 1140, { r: { "Khiva": "Corásmia (vassala seljúcida)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
+    ...perYear(1, 1140, { r: { "Khiva": "Corásmia (vassala seljúcida)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
     // revisão 1130–1139
     ...perYear(1127, 1129, { m: ["Sicília, Apúlia e Calábria (Rogério II)", "blank", ["Two Sicilies", "Sicily"]], r: { "Two Sicilies": "Sicília, Apúlia e Calábria (Rogério II)", "Sicily": "Sicília, Apúlia e Calábria (Rogério II)" }, o: { "Two Sicilies": null } }), /*fixo*/ // Rogério II coroado rei em Palermo no Natal de 1130
-    ...perYear(100, 1126, { r: { "Sicily": "Condado da Sicília" }, f: { "Sicily": "blank" }, o: { "Sicily": null } }), /*fixo*/ // herança de Guilherme II de Apúlia em jul/1127
-    ...perYear(100, 1126, { r: { "Two Sicilies": "Ducado da Apúlia e Calábria" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
+    ...perYear(1, 1126, { r: { "Sicily": "Condado da Sicília" }, f: { "Sicily": "blank" }, o: { "Sicily": null } }), /*fixo*/ // herança de Guilherme II de Apúlia em jul/1127
+    ...perYear(1, 1126, { r: { "Two Sicilies": "Ducado da Apúlia e Calábria" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
     // revisão 1120–1129 (China)
     ...perYear(938, 1121, { m: ["Dinastia Liao (quitanos)", "blank", ["Manchu Empire", "CN Inner Mongolia"]], r: { "Manchu Empire": "Dinastia Liao (quitanos)", "CN Inner Mongolia": "Dinastia Liao (quitanos)" }, o: { "Manchu Empire": null } }), /*fixo*/ // guerras Jin–Liao desde 1114
     ...perYear(1122, 1124, { m: ["Dinastia Liao (em colapso; conquista jurchén)", "blank", ["Manchu Empire", "CN Inner Mongolia"]], r: { "Manchu Empire": "Dinastia Liao (em colapso; conquista jurchén)", "CN Inner Mongolia": "Dinastia Liao (em colapso; conquista jurchén)" }, o: { "Manchu Empire": null } }), /*fixo*/ // capitais Ocidental e do Sul tomadas em 1122
@@ -99911,18 +99911,18 @@ export const EVENTS = {
     ...perYear(1115, 1124, { r: { "CN Manchuria": "Dinastia Jin (jurchéns)" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/ // fundada por Aguda em 28/jan/1115
     ...perYear(965, 1126, { m: ["Dinastia Song (do Norte)", "blank", ["CN Hubei", "CN Sichuan"]], r: { "CN Hubei": "Dinastia Song (do Norte)", "CN Sichuan": "Dinastia Song (do Norte)" }, o: { "CN Hubei": null } }), /*fixo*/ // Kaifeng cai em 9/jan/1127
     ...perYear(1127, 1235, { m: ["Dinastia Song do Sul", "blank", ["CN Hubei", "CN Sichuan"]], r: { "CN Hubei": "Dinastia Song do Sul", "CN Sichuan": "Dinastia Song do Sul" }, o: { "CN Hubei": null } }), /*fixo*/
-    ...perYear(100, 1209, { r: { "CN Shaanxi": "Xia Ocidental (tangutes)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // dinastia de 1038 a 1227
+    ...perYear(1, 1209, { r: { "CN Shaanxi": "Xia Ocidental (tangutes)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // dinastia de 1038 a 1227
     ...perYear(1210, 1226, { r: { "CN Shaanxi": "Xia Ocidental (vassalo mongol)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // submissão em 1210; destruído em 1227
     ...perYear(1227, 1233, { r: { "CN Shaanxi": "Antigo Xia Ocidental (Império Mongol)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(1236, 1278, { r: { "CN Sichuan": "Sichuan (disputado entre os Song e os mongóis)" }, f: { "CN Sichuan": "blank" }, o: { "CN Sichuan": null } }), /*fixo*/ // Chengdu mongol em 1241; fortalezas song até 1279
-    ...perYear(100, 1252, { r: { "Feudatories Hunan": "Guizhou" }, f: { "Feudatories Hunan": "blank" }, o: { "Feudatories Hunan": null } }), /*fixo*/
+    ...perYear(1, 1252, { r: { "Feudatories Hunan": "Guizhou" }, f: { "Feudatories Hunan": "blank" }, o: { "Feudatories Hunan": null } }), /*fixo*/
     // revisão 1110–1119
-    ...perYear(100, 1123, { r: { "Xinjiang": "Turquestão Oriental (Caracânidas orientais e uigures de Qocho)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/ // Yelü Dashi funda o Kara-Khitai em 1124
-    ...perYear(100, 1137, { r: { "Congress Poland": "Ducado da Polônia (Piastas)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Boleslau III morre em 1138; testamento divide o país
+    ...perYear(1, 1123, { r: { "Xinjiang": "Turquestão Oriental (Caracânidas orientais e uigures de Qocho)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/ // Yelü Dashi funda o Kara-Khitai em 1124
+    ...perYear(1, 1137, { r: { "Congress Poland": "Ducado da Polônia (Piastas)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Boleslau III morre em 1138; testamento divide o país
     ...perYear(1104, 1127, { m: ["Síria (Búridas em Damasco e emires locais)", "blank", ["Egyptian Syria"]], r: { "Egyptian Syria": "Síria (Búridas em Damasco e emires locais)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Zengi toma Alepo em 1128
-    ...perYear(100, 1103, { m: ["Síria (emires locais)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (emires locais)", "Lebanon": "Síria (emires locais)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Búridas em Damasco desde 1104
-    ...perYear(100, 1306, { m: [null, null, ["Ottoman Empire", "Karaman"]] }), /*fixo*/ // Konya capital do Sultanato de Rum (1097–1308); Caramânidas c. 1255, Konya caramânida desde 1307–1308
-    ...perYear(100, 1242, { m: ["Anatólia (Sultanato de Rum e emirados turcos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum e emirados turcos)" }, o: { "Ottoman Empire": null } }), /*fixo*/ // beilhiques depois de Köse Dağ (1243)
+    ...perYear(1, 1103, { m: ["Síria (emires locais)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (emires locais)", "Lebanon": "Síria (emires locais)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Búridas em Damasco desde 1104
+    ...perYear(1, 1306, { m: [null, null, ["Ottoman Empire", "Karaman"]] }), /*fixo*/ // Konya capital do Sultanato de Rum (1097–1308); Caramânidas c. 1255, Konya caramânida desde 1307–1308
+    ...perYear(1, 1242, { m: ["Anatólia (Sultanato de Rum e emirados turcos)", "blank", ["Ottoman Empire"]], r: { "Ottoman Empire": "Anatólia (Sultanato de Rum e emirados turcos)" }, o: { "Ottoman Empire": null } }), /*fixo*/ // beilhiques depois de Köse Dağ (1243)
     // revisão 1100–1109
     ...perYear(1076, 1133, { m: ["Reino de Aragão e Pamplona", "blank", ["ES Aragon", "ES Navarra"]], r: { "ES Aragon": "Reino de Aragão e Pamplona", "ES Navarra": "Reino de Aragão e Pamplona" }, o: { "ES Aragon": null } }), /*fixo*/ // união de 1076 a 1134; García Ramírez rei de Navarra em 1134
     ...perYear(1099, 1101, { r: { "Valencia": "Valência (Jimena, viúva do Cid)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // almorávidas entram em Valência em 5/mai/1102
@@ -99934,125 +99934,125 @@ export const EVENTS = {
     ...perYear(1086, 1091, { r: { "Valencia": "Taifa de Valência (al-Qadir, vassalo de Castela)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
     ...perYear(1076, 1085, { r: { "Valencia": "Taifa de Valência" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
     ...perYear(1090, 1144, { m: ["Império Almorávida", "blank", ["Morocco", "ES Granada"]], r: { "Morocco": "Império Almorávida", "ES Granada": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // Granada e Málaga em 1090; Sevilha e Almería em 1091
-    ...perYear(100, 1089, { r: { "ES Granada": "Taifa de Granada" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/
+    ...perYear(1, 1089, { r: { "ES Granada": "Taifa de Granada" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/
     // revisão 1080–1089
     ...perYear(1072, 1125, { r: { "Spain": "Reino de Leão e Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Afonso VI rei de Castela em 1072; Toledo tomada em mai/1085
     ...perYear(1064, 1075, { r: { "Valencia": "Valência (Taifa de Toledo)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // anexada por al-Mamun em 1064; morto em 1075
-    ...perYear(100, 1063, { r: { "Valencia": "Taifa de Valência" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
+    ...perYear(1, 1063, { r: { "Valencia": "Taifa de Valência" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
     // revisão 1070–1079
-    ...perYear(100, 1070, { m: ["Império Bizantino", "blank", ["Constantinople", "Ottoman Empire", "Karaman"]], r: { "Constantinople": "Império Bizantino", "Ottoman Empire": "Império Bizantino", "Karaman": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // Manzikert, ago/1071
+    ...perYear(1, 1070, { m: ["Império Bizantino", "blank", ["Constantinople", "Ottoman Empire", "Karaman"]], r: { "Constantinople": "Império Bizantino", "Ottoman Empire": "Império Bizantino", "Karaman": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // Manzikert, ago/1071
     ...perYear(1071, 1076, { m: ["Anatólia (bizantina, sob invasão turca após Manzikert)", "blank", ["Ottoman Empire", "Karaman"]], r: { "Ottoman Empire": "Anatólia (bizantina, sob invasão turca após Manzikert)", "Karaman": "Anatólia (bizantina, sob invasão turca após Manzikert)" }, o: { "Ottoman Empire": null } }), /*fixo*/ // Solimão ibn Qutalmish sultão de Rum desde 1077
     ...perYear(1065, 1071, { r: { "Spain": "Reinos de Castela (Sancho II) e Leão (Afonso VI)" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // partilha de Fernando I (1065); Sancho rei de Leão em jan/1072
-    ...perYear(100, 1075, { r: { "ES Navarra": "Reino de Pamplona" }, f: { "ES Navarra": "blank" }, o: { "ES Navarra": null } }), /*fixo*/
+    ...perYear(1, 1075, { r: { "ES Navarra": "Reino de Pamplona" }, f: { "ES Navarra": "blank" }, o: { "ES Navarra": null } }), /*fixo*/
     ...perYear(1134, 1161, { r: { "ES Navarra": "Reino de Pamplona" }, f: { "ES Navarra": "blank" }, o: { "ES Navarra": null } }), /*fixo*/ // título de rei de Navarra com Sancho VI (1162)
     ...perYear(1071, 1095, { r: { "Portugal": "Portucale (sob os reis de Leão e Castela)" }, f: { "Portugal": "blank" }, o: { "Portugal": null } }), /*fixo*/ // Nuno Mendes morto em 1071; Henrique de Borgonha conde em 1096
-    ...perYear(100, 1146, { r: { "Majorca": "Maiorca (muçulmana)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/
+    ...perYear(1, 1146, { r: { "Majorca": "Maiorca (muçulmana)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/
     ...perYear(1025, 1030, { r: { "Congress Poland": "Reino da Polônia (Piastas)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // coroações de 1025; Mieszko II foge em 1031
     ...perYear(1076, 1078, { r: { "Congress Poland": "Reino da Polônia (Piastas)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Boleslau II coroado em dez/1076; exilado em 1079
-    ...perYear(100, 1126, { r: { "Malta": "Malta (muçulmana)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/ // conquista de Rogério II em 1127
+    ...perYear(1, 1126, { r: { "Malta": "Malta (muçulmana)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/ // conquista de Rogério II em 1127
     ...perYear(1127, 1129, { r: { "Malta": "Malta (Sicília normanda)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/
-    ...perYear(100, 1096, { r: { "Lombardy": "Milão (Reino da Itália)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/
-    ...perYear(100, 1114, { r: { "Tuscany": "Marca da Toscana" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/ // Matilde de Canossa morre em 1115
-    ...perYear(100, 1114, { r: { "Lucca": "Lucca (Marca da Toscana)" }, f: { "Lucca": "blank" }, o: { "Lucca": null } }), /*fixo*/
-    ...perYear(100, 1098, { r: { "Liguria": "Gênova (Reino da Itália)" }, f: { "Liguria": "blank" }, o: { "Liguria": null } }), /*fixo*/ // compagna de 1099
-    ...perYear(100, 1114, { r: { "Duchy of Modena": "Ferrara, Módena e Reggio (terras dos Canossa)" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/
+    ...perYear(1, 1096, { r: { "Lombardy": "Milão (Reino da Itália)" }, f: { "Lombardy": "blank" }, o: { "Lombardy": null } }), /*fixo*/
+    ...perYear(1, 1114, { r: { "Tuscany": "Marca da Toscana" }, f: { "Tuscany": "blank" }, o: { "Tuscany": null } }), /*fixo*/ // Matilde de Canossa morre em 1115
+    ...perYear(1, 1114, { r: { "Lucca": "Lucca (Marca da Toscana)" }, f: { "Lucca": "blank" }, o: { "Lucca": null } }), /*fixo*/
+    ...perYear(1, 1098, { r: { "Liguria": "Gênova (Reino da Itália)" }, f: { "Liguria": "blank" }, o: { "Liguria": null } }), /*fixo*/ // compagna de 1099
+    ...perYear(1, 1114, { r: { "Duchy of Modena": "Ferrara, Módena e Reggio (terras dos Canossa)" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/
     ...perYear(1115, 1239, { r: { "Duchy of Modena": "Comunas de Ferrara, Módena e Reggio" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/
-    ...perYear(100, 1139, { r: { "Tyrol": "Tirol (terras do Sacro Império)" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/
-    ...perYear(100, 1116, { r: { "Gorizia": "Gorízia (terras do Sacro Império)" }, f: { "Gorizia": "blank" }, o: { "Gorizia": null } }), /*fixo*/
-    ...perYear(100, 1091, { r: { "Kingdom of Württemberg": "Württemberg (Suábia)" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/
-    ...perYear(100, 1111, { r: { "Grand Duchy of Baden": "Baden (Suábia)" }, f: { "Grand Duchy of Baden": "blank" }, o: { "Grand Duchy of Baden": null } }), /*fixo*/
-    ...perYear(100, 1179, { r: { "Waldeck": "Waldeck (terras do Sacro Império)" }, f: { "Waldeck": "blank" }, o: { "Waldeck": null } }), /*fixo*/
-    ...perYear(100, 1107, { r: { "Grand Duchy of Oldenburg": "Oldemburgo (terras do Sacro Império)" }, f: { "Grand Duchy of Oldenburg": "blank" }, o: { "Grand Duchy of Oldenburg": null } }), /*fixo*/
-    ...perYear(100, 1110, { r: { "Duchy of Holstein": "Holstein (Ducado da Saxônia)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }), /*fixo*/ // Adolfo I de Schauenburg conde em 1111
-    ...perYear(100, 1109, { r: { "Schaumburg-Lippe": "Schaumburg (terras do Sacro Império)" }, f: { "Schaumburg-Lippe": "blank" }, o: { "Schaumburg-Lippe": null } }), /*fixo*/
-    ...perYear(100, 1088, { r: { "Kingdom of Saxony": "Marca de Meissen" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // Henrique I de Wettin em 1089
-    ...perYear(100, 1159, { r: { "Duchy of Nassau": "Nassau (terras do Sacro Império)" }, f: { "Duchy of Nassau": "blank" }, o: { "Duchy of Nassau": null } }), /*fixo*/
-    ...perYear(100, 1122, { r: { "Lippe": "Lippe (terras do Sacro Império)" }, f: { "Lippe": "blank" }, o: { "Lippe": null } }), /*fixo*/
-    ...perYear(100, 1114, { r: { "Duchy of Schleswig": "Schleswig (Reino da Dinamarca)" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/ // Canuto Lavard em 1115
-    ...perYear(100, 1156, { r: { "Germany": "Terras dos eslavos polábios" }, f: { "Germany": "blank" }, o: { "Germany": null } }), /*fixo*/ // Alberto, o Urso, margrave de Brandemburgo em 1157
-    ...perYear(100, 1234, { r: { "Kingdom of Hanover": "Brunsvique e Lüneburg (terras saxãs)" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // ducado criado em 1235
-    ...perYear(100, 1166, { m: ["Obotritas (eslavos polábios)", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], r: { "Mecklenburg-Schwerin": "Obotritas (eslavos polábios)", "Mecklenburg-Strelitz": "Obotritas (eslavos polábios)" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // Pribislau senhor de Mecklemburgo em 1167
+    ...perYear(1, 1139, { r: { "Tyrol": "Tirol (terras do Sacro Império)" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/
+    ...perYear(1, 1116, { r: { "Gorizia": "Gorízia (terras do Sacro Império)" }, f: { "Gorizia": "blank" }, o: { "Gorizia": null } }), /*fixo*/
+    ...perYear(1, 1091, { r: { "Kingdom of Württemberg": "Württemberg (Suábia)" }, f: { "Kingdom of Württemberg": "blank" }, o: { "Kingdom of Württemberg": null } }), /*fixo*/
+    ...perYear(1, 1111, { r: { "Grand Duchy of Baden": "Baden (Suábia)" }, f: { "Grand Duchy of Baden": "blank" }, o: { "Grand Duchy of Baden": null } }), /*fixo*/
+    ...perYear(1, 1179, { r: { "Waldeck": "Waldeck (terras do Sacro Império)" }, f: { "Waldeck": "blank" }, o: { "Waldeck": null } }), /*fixo*/
+    ...perYear(1, 1107, { r: { "Grand Duchy of Oldenburg": "Oldemburgo (terras do Sacro Império)" }, f: { "Grand Duchy of Oldenburg": "blank" }, o: { "Grand Duchy of Oldenburg": null } }), /*fixo*/
+    ...perYear(1, 1110, { r: { "Duchy of Holstein": "Holstein (Ducado da Saxônia)" }, f: { "Duchy of Holstein": "blank" }, o: { "Duchy of Holstein": null } }), /*fixo*/ // Adolfo I de Schauenburg conde em 1111
+    ...perYear(1, 1109, { r: { "Schaumburg-Lippe": "Schaumburg (terras do Sacro Império)" }, f: { "Schaumburg-Lippe": "blank" }, o: { "Schaumburg-Lippe": null } }), /*fixo*/
+    ...perYear(1, 1088, { r: { "Kingdom of Saxony": "Marca de Meissen" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // Henrique I de Wettin em 1089
+    ...perYear(1, 1159, { r: { "Duchy of Nassau": "Nassau (terras do Sacro Império)" }, f: { "Duchy of Nassau": "blank" }, o: { "Duchy of Nassau": null } }), /*fixo*/
+    ...perYear(1, 1122, { r: { "Lippe": "Lippe (terras do Sacro Império)" }, f: { "Lippe": "blank" }, o: { "Lippe": null } }), /*fixo*/
+    ...perYear(1, 1114, { r: { "Duchy of Schleswig": "Schleswig (Reino da Dinamarca)" }, f: { "Duchy of Schleswig": "blank" }, o: { "Duchy of Schleswig": null } }), /*fixo*/ // Canuto Lavard em 1115
+    ...perYear(1, 1156, { r: { "Germany": "Terras dos eslavos polábios" }, f: { "Germany": "blank" }, o: { "Germany": null } }), /*fixo*/ // Alberto, o Urso, margrave de Brandemburgo em 1157
+    ...perYear(1, 1234, { r: { "Kingdom of Hanover": "Brunsvique e Lüneburg (terras saxãs)" }, f: { "Kingdom of Hanover": "blank" }, o: { "Kingdom of Hanover": null } }), /*fixo*/ // ducado criado em 1235
+    ...perYear(1, 1166, { m: ["Obotritas (eslavos polábios)", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], r: { "Mecklenburg-Schwerin": "Obotritas (eslavos polábios)", "Mecklenburg-Strelitz": "Obotritas (eslavos polábios)" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // Pribislau senhor de Mecklemburgo em 1167
     ...perYear(1167, 1346, { m: ["Senhorio de Mecklemburgo", "blank", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]], r: { "Mecklenburg-Schwerin": "Senhorio de Mecklemburgo", "Mecklenburg-Strelitz": "Senhorio de Mecklemburgo" }, o: { "Mecklenburg-Schwerin": null } }), /*fixo*/ // ducado em 1348
-    ...perYear(100, 1120, { m: ["Pomerânia (pomeranos eslavos)", "blank", ["SwPom", "SwPom South"]], r: { "SwPom": "Pomerânia (pomeranos eslavos)", "SwPom South": "Pomerânia (pomeranos eslavos)" }, o: { "SwPom": null } }), /*fixo*/ // Vartislau I
-    ...perYear(100, 1179, { r: { "Royal Prussia": "Pomerélia" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/
-    ...perYear(100, 1130, { m: ["Hesse (condados do Sacro Império)", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], r: { "Electorate of Hesse": "Hesse (condados do Sacro Império)", "Grand Duchy of Hesse": "Hesse (condados do Sacro Império)" }, o: { "Electorate of Hesse": null } }), /*fixo*/ // landgraves ludovíngios desde 1131
-    ...perYear(100, 1135, { r: { "RU Novgorod": "Principado de Novgorod (Rus de Kiev)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // república desde 1136
-    ...perYear(100, 1156, { r: { "Russian Empire": "Rostov-Suzdal (Rus de Kiev)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // André Bogoliubski em Vladimir em 1157
-    ...perYear(100, 1124, { r: { "Smolensk": "Smolensk (Rus de Kiev)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
-    ...perYear(100, 1198, { m: ["Principados da Galícia e da Volínia (Rus)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Principados da Galícia e da Volínia (Rus)", "Tarnopol": "Principados da Galícia e da Volínia (Rus)" }, o: { "West Volhynia": null } }), /*fixo*/ // unidos por Romano em 1199
-    ...perYear(100, 1235, { m: ["Lituânia e Rus ocidental (tribos bálticas e principados rutenos)", "blank", ["Lithuania GD", "East Belarus"]], r: { "Lithuania GD": "Lituânia e Rus ocidental (tribos bálticas e principados rutenos)", "East Belarus": "Lituânia e Rus ocidental (tribos bálticas e principados rutenos)" }, o: { "Lithuania GD": null } }), /*fixo*/
-    ...perYear(100, 1153, { r: { "Bosnia-Herzegovina": "Bósnia" }, f: { "Bosnia-Herzegovina": "blank" }, o: { "Bosnia-Herzegovina": null } }), /*fixo*/ // bano Borić em 1154
-    ...perYear(100, 1118, { r: { "Persia": "Pérsia" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // sultanato seljúcida do Iraque desde 1119
-    ...perYear(100, 1135, { r: { "West Persia": "Azerbaijão iraniano" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // Eldiguz atabegue desde c. 1136
-    ...perYear(100, 1162, { r: { "Kabul": "Gazni e Cabul (Império Gaznévida)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/ // oguzes em Gazni em c. 1163
-    ...perYear(100, 1148, { r: { "Afghanistan": "Gur (chefes gúridas)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // título de sultão com Ala al-Din Husayn
-    ...perYear(100, 1039, { r: { "Herat": "Herat (Império Gaznévida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // seljúcidas em Dandanaqan, 1040
-    ...perYear(100, 1088, { m: ["Canato Caracânida", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Canato Caracânida", "Kokand": "Canato Caracânida", "Khujand": "Canato Caracânida" }, o: { "Bukhara": null } }), /*fixo*/ // Maliquexá toma Samarcanda em 1089
-    ...perYear(100, 1042, { r: { "Khiva": "Corásmia" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
-    ...perYear(100, 1077, { r: { "Bahrain": "Bahrein (Qarmatas)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // uyunidas desde 1077
-    ...perYear(100, 1077, { r: { "Hasa": "Al-Hasa e Qatif (Qarmatas)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
-    ...perYear(100, 1153, { r: { "Oman": "Omã (governantes locais)" }, f: { "Oman": "blank" }, o: { "Oman": null } }), /*fixo*/
-    ...perYear(100, 1226, { r: { "CN Kokonor": "Kokonor (tribos tibetanas)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/
-    ...perYear(100, 1204, { r: { "Bengal Subah": "Bengala (reinos locais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Bakhtiyar Khalji
-    ...perYear(100, 1219, { r: { "Ceylon": "Ceilão (reinos locais)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Dambadeniya desde 1220
-    ...perYear(100, 1186, { r: { "Maratha": "Decão (Império Chalukya Ocidental)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Yadavas independentes em 1187
-    ...perYear(100, 1186, { m: ["Sul da Índia (Chalukyas Ocidentais, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Chalukyas Ocidentais, Cholas e outros reinos)", "Mysore": "Sul da Índia (Chalukyas Ocidentais, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
-    ...perYear(100, 1200, { r: { "Nepal": "Reinos do Nepal" }, f: { "Nepal": "blank" }, o: { "Nepal": null } }), /*fixo*/ // dinastia Malla desde 1201
-    ...perYear(100, 1299, { r: { "IN Rajputana": "Reinos rajputes (Mewar e outros)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/
-    ...perYear(100, 1299, { r: { "Travancore": "Reinos de Kerala" }, f: { "Travancore": "blank" }, o: { "Travancore": null } }), /*fixo*/
-    ...perYear(100, 1152, { r: { "Maldives": "Maldivas (reino budista)" }, f: { "Maldives": "blank" }, o: { "Maldives": null } }), /*fixo*/ // conversão ao islã em 1153
-    ...perYear(100, 1250, { r: { "Arakan": "Arracão (reinos locais)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }), /*fixo*/ // Launggyet desde 1251
-    ...perYear(100, 1256, { r: { "ID Maluku": "Molucas (chefias locais)" }, f: { "ID Maluku": "blank" }, o: { "ID Maluku": null } }), /*fixo*/ // Ternate c. 1257
-    ...perYear(100, 1291, { r: { "Siamese Malay States": "Kedah, Kelantan e Terengganu (reinos malaios locais)" }, f: { "Siamese Malay States": "blank" }, o: { "Siamese Malay States": null } }), /*fixo*/
-    ...perYear(100, 1799, { r: { "Karenni": "Karenni (povos karen)" }, f: { "Karenni": "blank" }, o: { "Karenni": null } }), /*fixo*/
-    ...perYear(100, 1179, { r: { "Imperial Japan": "Japão (corte de Heian)" }, f: { "Imperial Japan": "blank" }, o: { "Imperial Japan": null } }), /*fixo*/ // Guerra Genpei desde 1180
-    ...perYear(100, 1499, { r: { "Comoros": "Comores (chefias locais)" }, f: { "Comoros": "blank" }, o: { "Comoros": null } }), /*fixo*/
-    ...perYear(100, 1299, { r: { "Ashanti": "Povos akan" }, f: { "Ashanti": "blank" }, o: { "Ashanti": null } }), /*fixo*/
-    ...perYear(100, 1299, { r: { "Gold Coast GB": "Costa do Ouro (povos akan)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/
-    ...perYear(100, 1399, { r: { "Darfur": "Darfur (reinos locais)" }, f: { "Darfur": "blank" }, o: { "Darfur": null } }), /*fixo*/
-    ...perYear(100, 1199, { m: ["Andes (povos indígenas)", "blank", ["Peru", "Ecuador", "Bolivia"]], r: { "Peru": "Andes (povos indígenas)", "Ecuador": "Andes (povos indígenas)", "Bolivia": "Andes (povos indígenas)" }, o: { "Peru": null } }), /*fixo*/ // Reino de Cusco c. 1200
+    ...perYear(1, 1120, { m: ["Pomerânia (pomeranos eslavos)", "blank", ["SwPom", "SwPom South"]], r: { "SwPom": "Pomerânia (pomeranos eslavos)", "SwPom South": "Pomerânia (pomeranos eslavos)" }, o: { "SwPom": null } }), /*fixo*/ // Vartislau I
+    ...perYear(1, 1179, { r: { "Royal Prussia": "Pomerélia" }, f: { "Royal Prussia": "blank" }, o: { "Royal Prussia": null } }), /*fixo*/
+    ...perYear(1, 1130, { m: ["Hesse (condados do Sacro Império)", "blank", ["Electorate of Hesse", "Grand Duchy of Hesse"]], r: { "Electorate of Hesse": "Hesse (condados do Sacro Império)", "Grand Duchy of Hesse": "Hesse (condados do Sacro Império)" }, o: { "Electorate of Hesse": null } }), /*fixo*/ // landgraves ludovíngios desde 1131
+    ...perYear(1, 1135, { r: { "RU Novgorod": "Principado de Novgorod (Rus de Kiev)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // república desde 1136
+    ...perYear(1, 1156, { r: { "Russian Empire": "Rostov-Suzdal (Rus de Kiev)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/ // André Bogoliubski em Vladimir em 1157
+    ...perYear(1, 1124, { r: { "Smolensk": "Smolensk (Rus de Kiev)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
+    ...perYear(1, 1198, { m: ["Principados da Galícia e da Volínia (Rus)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Principados da Galícia e da Volínia (Rus)", "Tarnopol": "Principados da Galícia e da Volínia (Rus)" }, o: { "West Volhynia": null } }), /*fixo*/ // unidos por Romano em 1199
+    ...perYear(1, 1235, { m: ["Lituânia e Rus ocidental (tribos bálticas e principados rutenos)", "blank", ["Lithuania GD", "East Belarus"]], r: { "Lithuania GD": "Lituânia e Rus ocidental (tribos bálticas e principados rutenos)", "East Belarus": "Lituânia e Rus ocidental (tribos bálticas e principados rutenos)" }, o: { "Lithuania GD": null } }), /*fixo*/
+    ...perYear(1, 1153, { r: { "Bosnia-Herzegovina": "Bósnia" }, f: { "Bosnia-Herzegovina": "blank" }, o: { "Bosnia-Herzegovina": null } }), /*fixo*/ // bano Borić em 1154
+    ...perYear(1, 1118, { r: { "Persia": "Pérsia" }, f: { "Persia": "blank" }, o: { "Persia": null } }), /*fixo*/ // sultanato seljúcida do Iraque desde 1119
+    ...perYear(1, 1135, { r: { "West Persia": "Azerbaijão iraniano" }, f: { "West Persia": "blank" }, o: { "West Persia": null } }), /*fixo*/ // Eldiguz atabegue desde c. 1136
+    ...perYear(1, 1162, { r: { "Kabul": "Gazni e Cabul (Império Gaznévida)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/ // oguzes em Gazni em c. 1163
+    ...perYear(1, 1148, { r: { "Afghanistan": "Gur (chefes gúridas)" }, f: { "Afghanistan": "blank" }, o: { "Afghanistan": null } }), /*fixo*/ // título de sultão com Ala al-Din Husayn
+    ...perYear(1, 1039, { r: { "Herat": "Herat (Império Gaznévida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // seljúcidas em Dandanaqan, 1040
+    ...perYear(1, 1088, { m: ["Canato Caracânida", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Canato Caracânida", "Kokand": "Canato Caracânida", "Khujand": "Canato Caracânida" }, o: { "Bukhara": null } }), /*fixo*/ // Maliquexá toma Samarcanda em 1089
+    ...perYear(1, 1042, { r: { "Khiva": "Corásmia" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
+    ...perYear(1, 1077, { r: { "Bahrain": "Bahrein (Qarmatas)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // uyunidas desde 1077
+    ...perYear(1, 1077, { r: { "Hasa": "Al-Hasa e Qatif (Qarmatas)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
+    ...perYear(1, 1153, { r: { "Oman": "Omã (governantes locais)" }, f: { "Oman": "blank" }, o: { "Oman": null } }), /*fixo*/
+    ...perYear(1, 1226, { r: { "CN Kokonor": "Kokonor (tribos tibetanas)" }, f: { "CN Kokonor": "blank" }, o: { "CN Kokonor": null } }), /*fixo*/
+    ...perYear(1, 1204, { r: { "Bengal Subah": "Bengala (reinos locais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/ // Bakhtiyar Khalji
+    ...perYear(1, 1219, { r: { "Ceylon": "Ceilão (reinos locais)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Dambadeniya desde 1220
+    ...perYear(1, 1186, { r: { "Maratha": "Decão (Império Chalukya Ocidental)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/ // Yadavas independentes em 1187
+    ...perYear(1, 1186, { m: ["Sul da Índia (Chalukyas Ocidentais, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Chalukyas Ocidentais, Cholas e outros reinos)", "Mysore": "Sul da Índia (Chalukyas Ocidentais, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
+    ...perYear(1, 1200, { r: { "Nepal": "Reinos do Nepal" }, f: { "Nepal": "blank" }, o: { "Nepal": null } }), /*fixo*/ // dinastia Malla desde 1201
+    ...perYear(1, 1299, { r: { "IN Rajputana": "Reinos rajputes (Mewar e outros)" }, f: { "IN Rajputana": "blank" }, o: { "IN Rajputana": null } }), /*fixo*/
+    ...perYear(1, 1299, { r: { "Travancore": "Reinos de Kerala" }, f: { "Travancore": "blank" }, o: { "Travancore": null } }), /*fixo*/
+    ...perYear(1, 1152, { r: { "Maldives": "Maldivas (reino budista)" }, f: { "Maldives": "blank" }, o: { "Maldives": null } }), /*fixo*/ // conversão ao islã em 1153
+    ...perYear(1, 1250, { r: { "Arakan": "Arracão (reinos locais)" }, f: { "Arakan": "blank" }, o: { "Arakan": null } }), /*fixo*/ // Launggyet desde 1251
+    ...perYear(1, 1256, { r: { "ID Maluku": "Molucas (chefias locais)" }, f: { "ID Maluku": "blank" }, o: { "ID Maluku": null } }), /*fixo*/ // Ternate c. 1257
+    ...perYear(1, 1291, { r: { "Siamese Malay States": "Kedah, Kelantan e Terengganu (reinos malaios locais)" }, f: { "Siamese Malay States": "blank" }, o: { "Siamese Malay States": null } }), /*fixo*/
+    ...perYear(1, 1799, { r: { "Karenni": "Karenni (povos karen)" }, f: { "Karenni": "blank" }, o: { "Karenni": null } }), /*fixo*/
+    ...perYear(1, 1179, { r: { "Imperial Japan": "Japão (corte de Heian)" }, f: { "Imperial Japan": "blank" }, o: { "Imperial Japan": null } }), /*fixo*/ // Guerra Genpei desde 1180
+    ...perYear(1, 1499, { r: { "Comoros": "Comores (chefias locais)" }, f: { "Comoros": "blank" }, o: { "Comoros": null } }), /*fixo*/
+    ...perYear(1, 1299, { r: { "Ashanti": "Povos akan" }, f: { "Ashanti": "blank" }, o: { "Ashanti": null } }), /*fixo*/
+    ...perYear(1, 1299, { r: { "Gold Coast GB": "Costa do Ouro (povos akan)" }, f: { "Gold Coast GB": "blank" }, o: { "Gold Coast GB": null } }), /*fixo*/
+    ...perYear(1, 1399, { r: { "Darfur": "Darfur (reinos locais)" }, f: { "Darfur": "blank" }, o: { "Darfur": null } }), /*fixo*/
+    ...perYear(1, 1199, { m: ["Andes (povos indígenas)", "blank", ["Peru", "Ecuador", "Bolivia"]], r: { "Peru": "Andes (povos indígenas)", "Ecuador": "Andes (povos indígenas)", "Bolivia": "Andes (povos indígenas)" }, o: { "Peru": null } }), /*fixo*/ // Reino de Cusco c. 1200
     // revisão 1060–1069
     ...perYear(1037, 1064, { r: { "Spain": "Reino de Leão e Castela (Fernando I)" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando I rei de Leão em 1037; partilha em dez/1065
     ...perYear(1065, 1070, { r: { "Portugal": "Condado Portucalense (Reino da Galiza de García II)" }, f: { "Portugal": "blank" }, o: { "Portugal": null } }), /*fixo*/
-    ...perYear(100, 1058, { r: { "Two Sicilies": "Sul da Itália (bizantinos e lombardos) e Sicília muçulmana" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Roberto Guiscardo duque em 1059
+    ...perYear(1, 1058, { r: { "Two Sicilies": "Sul da Itália (bizantinos e lombardos) e Sicília muçulmana" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Roberto Guiscardo duque em 1059
     ...perYear(1059, 1090, { r: { "Two Sicilies": "Ducado da Apúlia e Calábria (normandos) e Sicília em conquista" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/ // Messina 1061, Palermo 1072, Noto 1091
     ...perYear(1091, 1126, { r: { "Two Sicilies": "Ducado da Apúlia e Calábria e Condado da Sicília (normandos)" }, f: { "Two Sicilies": "blank" }, o: { "Two Sicilies": null } }), /*fixo*/
     ...perYear(1025, 1075, { m: ["Síria (domínio fatímida; Mirdássidas em Alepo)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (domínio fatímida; Mirdássidas em Alepo)", "Lebanon": "Síria (domínio fatímida; Mirdássidas em Alepo)" }, o: { "Egyptian Syria": null } }), /*fixo*/ // Atsiz toma Damasco em 1076
     ...perYear(1076, 1103, { m: ["Síria (seljúcidas e emires locais)", "blank", ["Egyptian Syria", "Lebanon"]], r: { "Egyptian Syria": "Síria (seljúcidas e emires locais)", "Lebanon": "Síria (seljúcidas e emires locais)" }, o: { "Egyptian Syria": null } }), /*fixo*/
     // revisão 1050–1059
-    ...perYear(100, 1018, { r: { "ID Java": "Java (reinos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
+    ...perYear(1, 1018, { r: { "ID Java": "Java (reinos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
     ...perYear(1019, 1044, { r: { "ID Java": "Java (Reino de Kahuripan, de Airlangga)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // partilha entre Janggala e Kediri em 1045
-    ...perYear(100, 1057, { r: { "Morocco": "Marrocos (zenatas, berguatas e outros)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // almorávidas tomam Aghmat em 1058
-    ...perYear(100, 1054, { r: { "RU Astrakhan": "Estepe pôntica (pechenegues e oguzes)" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // cumanos chegam à fronteira da Rus em c. 1055
-    ...perYear(100, 1054, { r: { "Romania": "Moldávia (pechenegues)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
-    ...perYear(100, 1037, { r: { "CN Shaanxi": "Tangutes (Dingnan, vassalos dos Song e dos Liao)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // Li Yuanhao imperador do Xia Ocidental em 1038
-    ...perYear(100, 1008, { r: { "French Indochina": "Đại Việt (dinastia Lê anterior)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Lý Công Uẩn em 1009
+    ...perYear(1, 1057, { r: { "Morocco": "Marrocos (zenatas, berguatas e outros)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // almorávidas tomam Aghmat em 1058
+    ...perYear(1, 1054, { r: { "RU Astrakhan": "Estepe pôntica (pechenegues e oguzes)" }, f: { "RU Astrakhan": "blank" }, o: { "RU Astrakhan": null } }), /*fixo*/ // cumanos chegam à fronteira da Rus em c. 1055
+    ...perYear(1, 1054, { r: { "Romania": "Moldávia (pechenegues)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
+    ...perYear(1, 1037, { r: { "CN Shaanxi": "Tangutes (Dingnan, vassalos dos Song e dos Liao)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // Li Yuanhao imperador do Xia Ocidental em 1038
+    ...perYear(1, 1008, { r: { "French Indochina": "Đại Việt (dinastia Lê anterior)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Lý Công Uẩn em 1009
     // revisão 1040–1049
-    ...perYear(100, 1025, { r: { "Chernihiv": "Chernigov (Rus de Kiev)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // Mstislav recebe a margem esquerda do Dniepre em 1026
+    ...perYear(1, 1025, { r: { "Chernihiv": "Chernigov (Rus de Kiev)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // Mstislav recebe a margem esquerda do Dniepre em 1026
     ...perYear(1036, 1053, { r: { "Chernihiv": "Chernigov (Rus de Kiev)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // Mstislav morre em 1036; Sviatoslav príncipe em 1054
-    ...perYear(100, 1030, { r: { "Spain": "Reino de Leão, Condado de Castela e Califado de Córdoba" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // califado abolido em 1031
+    ...perYear(1, 1030, { r: { "Spain": "Reino de Leão, Condado de Castela e Califado de Córdoba" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // califado abolido em 1031
     ...perYear(1031, 1034, { r: { "Spain": "Reino de Leão, Condado de Castela e taifas muçulmanas" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/
     ...perYear(1035, 1036, { r: { "Spain": "Reinos de Leão e de Castela e taifas muçulmanas" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando I rei de Castela em 1035, de Leão em 1037
-    ...perYear(100, 1009, { r: { "Valencia": "Valência (Califado de Córdoba)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // taifa desde c. 1010
-    ...perYear(100, 1012, { r: { "ES Granada": "Granada (Califado de Córdoba)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // taifa zírida desde 1013
+    ...perYear(1, 1009, { r: { "Valencia": "Valência (Califado de Córdoba)" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // taifa desde c. 1010
+    ...perYear(1, 1012, { r: { "ES Granada": "Granada (Califado de Córdoba)" }, f: { "ES Granada": "blank" }, o: { "ES Granada": null } }), /*fixo*/ // taifa zírida desde 1013
     // revisão 1030–1039
-    ...perYear(100, 1053, { r: { "Right-bank Ukraine": "Grão-Principado de Kiev (Rus de Kiev)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/ // Iaroslau, o Sábio, morre em 1054
+    ...perYear(1, 1053, { r: { "Right-bank Ukraine": "Grão-Principado de Kiev (Rus de Kiev)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/ // Iaroslau, o Sábio, morre em 1054
     ...perYear(965, 1018, { m: ["Império Bizantino", "blank", ["Constantinople", "Cyprus"]], r: { "Constantinople": "Império Bizantino", "Cyprus": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/
-    ...perYear(100, 1018, { r: { "Bulgaria": "Bulgária (disputada entre Bizâncio e o Império Búlgaro)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // Basílio II completa a conquista em 1018
+    ...perYear(1, 1018, { r: { "Bulgaria": "Bulgária (disputada entre Bizâncio e o Império Búlgaro)" }, f: { "Bulgaria": "blank" }, o: { "Bulgaria": null } }), /*fixo*/ // Basílio II completa a conquista em 1018
     ...perYear(960, 1018, { m: ["Império Búlgaro de Samuel e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Império Búlgaro de Samuel e principados sérvios", "Kosovo and Macedonia": "Império Búlgaro de Samuel e principados sérvios", "Ottoman Sandzak": "Império Búlgaro de Samuel e principados sérvios", "Serbia 1878 gains": "Império Búlgaro de Samuel e principados sérvios", "Montenegro": "Império Búlgaro de Samuel e principados sérvios", "MK North": "Império Búlgaro de Samuel e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/ // Ohrid tomada em 1018
     ...perYear(1019, 1090, { m: ["Kosovo bizantino e principados sérvios (Dóclea e Raška)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Kosovo and Macedonia": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Ottoman Sandzak": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Serbia 1878 gains": "Kosovo bizantino e principados sérvios (Dóclea e Raška)", "Montenegro": "Kosovo bizantino e principados sérvios (Dóclea e Raška)" }, o: { "Serbia": null } }), /*fixo*/ // Vukan grão-príncipe de Raška c. 1091
-    ...perYear(100, 1034, { r: { "ES Aragon": "Condado de Aragão (Reino de Pamplona)" }, f: { "ES Aragon": "blank" }, o: { "ES Aragon": null } }), /*fixo*/ // Ramiro I rei de Aragão em 1035
+    ...perYear(1, 1034, { r: { "ES Aragon": "Condado de Aragão (Reino de Pamplona)" }, f: { "ES Aragon": "blank" }, o: { "ES Aragon": null } }), /*fixo*/ // Ramiro I rei de Aragão em 1035
     ...perYear(1031, 1038, { r: { "Congress Poland": "Polônia (crise dinástica e revolta pagã)" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Casimiro I restaurado em 1039
     // revisão 1020–1029
-    ...perYear(100, 1025, { r: { "British Raj": "Norte da Índia (Hindu Shahis no Punjab; Pratiharas, Chahamanas e outros reinos)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // fim dos Hindu Shahis em 1026
-    ...perYear(100, 1025, { r: { "Sind": "Sind (emirados locais)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/
+    ...perYear(1, 1025, { r: { "British Raj": "Norte da Índia (Hindu Shahis no Punjab; Pratiharas, Chahamanas e outros reinos)" }, f: { "British Raj": "blank" }, o: { "British Raj": null } }), /*fixo*/ // fim dos Hindu Shahis em 1026
+    ...perYear(1, 1025, { r: { "Sind": "Sind (emirados locais)" }, f: { "Sind": "blank" }, o: { "Sind": null } }), /*fixo*/
     // revisão 1010–1019
-    ...perYear(100, 1069, { r: { "Ceylon": "Ceilão (domínio Chola no norte; Ruhuna ao sul)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Vijayabahu I expulsa os Cholas em 1070
-    ...perYear(100, 1016, { r: { "Khiva": "Corásmia (Mamúnidas)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // conquista gaznévida em 1017
+    ...perYear(1, 1069, { r: { "Ceylon": "Ceilão (domínio Chola no norte; Ruhuna ao sul)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // Vijayabahu I expulsa os Cholas em 1070
+    ...perYear(1, 1016, { r: { "Khiva": "Corásmia (Mamúnidas)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // conquista gaznévida em 1017
     ...perYear(1017, 1040, { r: { "Khiva": "Corásmia (gaznévida)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/
     // revisão 1000–1009
-    ...perYear(100, 1007, { m: ["Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Imereti": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Mingrelia": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Guria": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Abkhazia": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Adjara": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Bagrat III rei da Geórgia unida em 1008
-    ...perYear(100, 1015, { r: { "ID Java": "Java (Reino de Medang)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
+    ...perYear(1, 1007, { m: ["Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Imereti": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Mingrelia": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Guria": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Abkhazia": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)", "Adjara": "Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Bagrat III rei da Geórgia unida em 1008
+    ...perYear(1, 1015, { r: { "ID Java": "Java (Reino de Medang)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // Medang destruído em 1016
     // revisão geral (nov/2026)
     ...perYear(1006, 1018, { r: { "ID Java": "Java (reinos locais)" }, f: { "ID Java": "blank" }, o: { "ID Java": null } }), /*fixo*/ // capital de Medang destruída em 1006 (Wurawari); Airlangga em 1019
     ...perYear(1024, 1035, { r: { "Chernihiv": "Principado de Chernigov (Mstislav)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // Listven, 1024; Mstislav morre em 1036
@@ -100060,10 +100060,10 @@ export const EVENTS = {
     ...perYear(1801, 1801, { r: { "Saint Martin": "São Martinho (ocupação britânica)" }, f: { "Saint Martin": "x:gb" }, o: { "Saint Martin": null } }), /*fixo*/ // 24/mar/1801 a 27/nov/1802
     ...perYear(1802, 1802, { r: { "Saint Martin": "São Martinho (República Batava)" }, f: { "Saint Martin": "blank" }, o: { "Saint Martin": "República Batava" } }), /*fixo*/ // ocupação holandesa até 1803
     ...perYear(1810, 1814, { r: { "Saint Martin": "São Martinho (ocupação britânica)" }, f: { "Saint Martin": "x:gb" }, o: { "Saint Martin": null } }), /*fixo*/ // 14/fev/1810 a 24/jan/1815 (worldstatesmen)
-    ...perYear(100, 1185, { r: { "Free City of Bremen": "Bremen (cidade do arcebispado)" }, f: { "Free City of Bremen": "blank" }, o: { "Free City of Bremen": null } }), /*fixo*/ // privilégio de Gelnhausen em 1186
-    ...perYear(100, 1204, { r: { "Dubrovnik": "Ragusa (comuna dálmata)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/
+    ...perYear(1, 1185, { r: { "Free City of Bremen": "Bremen (cidade do arcebispado)" }, f: { "Free City of Bremen": "blank" }, o: { "Free City of Bremen": null } }), /*fixo*/ // privilégio de Gelnhausen em 1186
+    ...perYear(1, 1204, { r: { "Dubrovnik": "Ragusa (comuna dálmata)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/
     ...perYear(1205, 1357, { r: { "Dubrovnik": "Ragusa (comuna sob suserania veneziana)" }, f: { "Dubrovnik": "blank" }, o: { "Dubrovnik": null } }), /*fixo*/ // Tratado de Zadar, 1358
-    ...perYear(100, 1394, { m: ["Sul da Arábia (Hadramaute, Áden e tribos locais)", "blank", ["South Arabia", "Aden"]], r: { "South Arabia": "Sul da Arábia (Hadramaute, Áden e tribos locais)", "Aden": "Sul da Arábia (Hadramaute, Áden e tribos locais)" }, o: { "South Arabia": null } }), /*fixo*/ // sultanato Kathiri c. 1395
+    ...perYear(1, 1394, { m: ["Sul da Arábia (Hadramaute, Áden e tribos locais)", "blank", ["South Arabia", "Aden"]], r: { "South Arabia": "Sul da Arábia (Hadramaute, Áden e tribos locais)", "Aden": "Sul da Arábia (Hadramaute, Áden e tribos locais)" }, o: { "South Arabia": null } }), /*fixo*/ // sultanato Kathiri c. 1395
     ...perYear(1091, 1180, { m: ["Grão-Principado da Sérvia (vassalo de Bizâncio)", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro"]], r: { "Serbia": "Grão-Principado da Sérvia (vassalo de Bizâncio)", "Kosovo and Macedonia": "Grão-Principado da Sérvia (vassalo de Bizâncio)", "Ottoman Sandzak": "Grão-Principado da Sérvia (vassalo de Bizâncio)", "Serbia 1878 gains": "Grão-Principado da Sérvia (vassalo de Bizâncio)", "Montenegro": "Grão-Principado da Sérvia (vassalo de Bizâncio)" }, o: { "Serbia": null } }), /*fixo*/ // Vukan grão-príncipe em 1091/1092; suserania bizantina até 1180
     ...perYear(1019, 1185, { m: ["Império Bizantino", "blank", ["Constantinople", "MK North"]], r: { "Constantinople": "Império Bizantino", "MK North": "Império Bizantino" }, o: { "Constantinople": null } }), /*fixo*/ // Basílio II em 1018; revolta dos Asen em 1185
     ...perYear(1186, 1281, { r: { "MK North": "Macedônia (disputada entre Bizâncio, Bulgária e Epiro)" }, f: { "MK North": "blank" }, o: { "MK North": null } }), /*fixo*/ // Milutin toma Escópia a partir de 1282
@@ -100089,7 +100089,7 @@ export const EVENTS = {
     ...perYear(1011, 1012, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo", "ES Zaragoza", "ES Granada"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba", "ES Zaragoza": "Califado de Córdoba", "ES Granada": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
     ...perYear(1013, 1017, { m: ["Califado de Córdoba", "blank", ["ES Andalusia", "ES Toledo"]], r: { "ES Andalusia": "Califado de Córdoba", "ES Toledo": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
     ...perYear(1018, 1030, { m: ["Califado de Córdoba", "blank", ["ES Andalusia"]], r: { "ES Andalusia": "Califado de Córdoba" }, o: { "ES Andalusia": null } }), /*fixo*/
-    ...perYear(100, 1034, { r: { "Spain": "Reino de Leão e Condado de Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando I rei de Castela em 1035
+    ...perYear(1, 1034, { r: { "Spain": "Reino de Leão e Condado de Castela" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // Fernando I rei de Castela em 1035
     ...perYear(1018, 1084, { r: { "ES Toledo": "Taifa de Toledo" }, f: { "ES Toledo": "blank" }, o: { "ES Toledo": null } }), /*fixo*/ // taifa de fato desde 1018
     ...perYear(1064, 1075, { m: ["Taifa de Toledo", "blank", ["ES Toledo", "Valencia"]], r: { "ES Toledo": "Taifa de Toledo", "Valencia": "Taifa de Toledo" }, o: { "ES Toledo": null } }), /*fixo*/ // Valência tomada por al-Mamun em 1064; al-Mamun morre em 1075
     ...perYear(1085, 1912, { m: [null, null, ["Spain", "ES Toledo"]] }), /*fixo*/ // Toledo cede a Afonso VI em 6/mai/1085
@@ -100125,35 +100125,35 @@ export const EVENTS = {
     ...perYear(1110, 1117, { m: ["Império Almorávida", "blank", ["Morocco", "ES Zaragoza"]], r: { "Morocco": "Império Almorávida", "ES Zaragoza": "Império Almorávida" }, o: { "Morocco": null } }), /*fixo*/ // anexada pelos almorávidas em 1110
     ...perYear(1118, 1912, { m: [null, null, ["ES Aragon", "ES Zaragoza"]] }), /*fixo*/ // Saragoça aragonesa em 1118
     // revisão 990–999 (e nomes antigos que vinham de 1000–1142)
-    ...perYear(100, 1013, { m: ["Magrebe central (Ziridas e tribos berberes)", "blank", ["Algeria", "Algeria FR"]], r: { "Algeria": "Magrebe central (Ziridas e tribos berberes)", "Algeria FR": "Magrebe central (Ziridas e tribos berberes)" }, o: { "Algeria": null } }), /*fixo*/ // Hammad governador desde 987/989; independência hamádida em 1014
-    ...perYear(100, 1072, { r: { "Italy": "Sardenha (juízes locais)" }, f: { "Italy": "blank" }, o: { "Italy": null } }), /*fixo*/ // quatro juizados atestados só em 1073; Pisa e Gênova no séc. XI
-    ...perYear(100, 951, { r: { "Trentino": "Trento (Reino da Itália)" }, f: { "Trentino": "blank" }, o: { "Trentino": null } }), /*fixo*/
+    ...perYear(1, 1013, { m: ["Magrebe central (Ziridas e tribos berberes)", "blank", ["Algeria", "Algeria FR"]], r: { "Algeria": "Magrebe central (Ziridas e tribos berberes)", "Algeria FR": "Magrebe central (Ziridas e tribos berberes)" }, o: { "Algeria": null } }), /*fixo*/ // Hammad governador desde 987/989; independência hamádida em 1014
+    ...perYear(1, 1072, { r: { "Italy": "Sardenha (juízes locais)" }, f: { "Italy": "blank" }, o: { "Italy": null } }), /*fixo*/ // quatro juizados atestados só em 1073; Pisa e Gênova no séc. XI
+    ...perYear(1, 951, { r: { "Trentino": "Trento (Reino da Itália)" }, f: { "Trentino": "blank" }, o: { "Trentino": null } }), /*fixo*/
     ...perYear(952, 1026, { r: { "Trentino": "Trento (Marca de Verona)" }, f: { "Trentino": "blank" }, o: { "Trentino": null } }), /*fixo*/ // príncipe-bispado criado em 1027
-    ...perYear(100, 950, { r: { "Piedmont": "Piemonte (Reino da Itália)" }, f: { "Piedmont": "blank" }, o: { "Piedmont": null } }), /*fixo*/
+    ...perYear(1, 950, { r: { "Piedmont": "Piemonte (Reino da Itália)" }, f: { "Piedmont": "blank" }, o: { "Piedmont": null } }), /*fixo*/
     ...perYear(951, 1091, { r: { "Piedmont": "Marca de Turim (Arduínicos)" }, f: { "Piedmont": "blank" }, o: { "Piedmont": null } }), /*fixo*/ // marca dissolvida com a morte de Adelaide em 1091
-    ...perYear(100, 1100, { r: { "Minsk region": "Minsk (Principado de Polotsk)" }, f: { "Minsk region": "blank" }, o: { "Minsk region": null } }), /*fixo*/ // principado de Minsk desde 1101
-    ...perYear(100, 989, { r: { "Silesia": "Silésia (tribos eslavas)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/
+    ...perYear(1, 1100, { r: { "Minsk region": "Minsk (Principado de Polotsk)" }, f: { "Minsk region": "blank" }, o: { "Minsk region": null } }), /*fixo*/ // principado de Minsk desde 1101
+    ...perYear(1, 989, { r: { "Silesia": "Silésia (tribos eslavas)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/
     ...perYear(990, 1137, { r: { "Silesia": "Silésia (Polônia dos Piastas)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/ // conquistada por Mieszko I em 990; Ducado da Silésia desde 1138
-    ...perYear(100, 985, { r: { "Greenland": "Groenlândia (cultura Dorset)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/
+    ...perYear(1, 985, { r: { "Greenland": "Groenlândia (cultura Dorset)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/
     ...perYear(986, 1199, { r: { "Greenland": "Groenlândia (cultura Dorset e colônias nórdicas)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/ // colônias nórdicas depois de 986
     ...perYear(1200, 1260, { r: { "Greenland": "Groenlândia (Dorset, inuítes e colônias nórdicas)" }, f: { "Greenland": "blank" }, o: { "Greenland": null } }), /*fixo*/ // thules chegam por volta de 1200
-    ...perYear(100, 1142, { r: { "Free City of Lübeck": "Wagria (eslavos polábios)" }, f: { "Free City of Lübeck": "blank" }, o: { "Free City of Lübeck": null } }), /*fixo*/ // Lübeck fundada em 1143
-    ...perYear(100, 999, { r: { "Hungary": "Grão-Principado da Hungria" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/ // coroação de Estêvão em 25/dez/1000
-    ...perYear(100, 998, { m: ["Império Samânida", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Império Samânida", "Kokand": "Império Samânida", "Khujand": "Império Samânida" }, o: { "Bukhara": null } }), /*fixo*/ // Bukhara caracânida em 999
-    ...perYear(100, 998, { r: { "Herat": "Herat (Império Samânida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // Coraçone gaznévida na partilha de 999
-    ...perYear(100, 994, { r: { "Khiva": "Corásmia (xás afríguidas, vassalos dos samânidas)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // mamúnidas em 995
-    ...perYear(100, 992, { r: { "Ceylon": "Ceilão (Reino de Anuradhapura)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // invasão chola em 993
+    ...perYear(1, 1142, { r: { "Free City of Lübeck": "Wagria (eslavos polábios)" }, f: { "Free City of Lübeck": "blank" }, o: { "Free City of Lübeck": null } }), /*fixo*/ // Lübeck fundada em 1143
+    ...perYear(1, 999, { r: { "Hungary": "Grão-Principado da Hungria" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/ // coroação de Estêvão em 25/dez/1000
+    ...perYear(1, 998, { m: ["Império Samânida", "blank", ["Bukhara", "Kokand", "Khujand"]], r: { "Bukhara": "Império Samânida", "Kokand": "Império Samânida", "Khujand": "Império Samânida" }, o: { "Bukhara": null } }), /*fixo*/ // Bukhara caracânida em 999
+    ...perYear(1, 998, { r: { "Herat": "Herat (Império Samânida)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/ // Coraçone gaznévida na partilha de 999
+    ...perYear(1, 994, { r: { "Khiva": "Corásmia (xás afríguidas, vassalos dos samânidas)" }, f: { "Khiva": "blank" }, o: { "Khiva": null } }), /*fixo*/ // mamúnidas em 995
+    ...perYear(1, 992, { r: { "Ceylon": "Ceilão (Reino de Anuradhapura)" }, f: { "Ceylon": "blank" }, o: { "Ceylon": null } }), /*fixo*/ // invasão chola em 993
     ...perYear(978, 993, { m: ["Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)", "Imereti": "Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)", "Mingrelia": "Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)", "Guria": "Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)", "Abkhazia": "Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)", "Adjara": "Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/ // Gurgen rei da Ibéria em 994
-    ...perYear(100, 977, { m: ["Reinos georgianos (Abecásia e Ibéria)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reinos georgianos (Abecásia e Ibéria)", "Imereti": "Reinos georgianos (Abecásia e Ibéria)", "Mingrelia": "Reinos georgianos (Abecásia e Ibéria)", "Guria": "Reinos georgianos (Abecásia e Ibéria)", "Abkhazia": "Reinos georgianos (Abecásia e Ibéria)", "Adjara": "Reinos georgianos (Abecásia e Ibéria)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/
+    ...perYear(1, 977, { m: ["Reinos georgianos (Abecásia e Ibéria)", "blank", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]], r: { "Kartli-Kakheti": "Reinos georgianos (Abecásia e Ibéria)", "Imereti": "Reinos georgianos (Abecásia e Ibéria)", "Mingrelia": "Reinos georgianos (Abecásia e Ibéria)", "Guria": "Reinos georgianos (Abecásia e Ibéria)", "Abkhazia": "Reinos georgianos (Abecásia e Ibéria)", "Adjara": "Reinos georgianos (Abecásia e Ibéria)" }, o: { "Kartli-Kakheti": null } }), /*fixo*/
     // revisão 980–989
-    ...perYear(100, 1017, { m: [null, null, ["Tarnopol", "UA Galicia"]] }), /*fixo*/ // Cidades de Cherven: Rus em 981, Polônia 1018–1031 e c. 1069–1085 (Cherven Cities)
+    ...perYear(1, 1017, { m: [null, null, ["Tarnopol", "UA Galicia"]] }), /*fixo*/ // Cidades de Cherven: Rus em 981, Polônia 1018–1031 e c. 1069–1085 (Cherven Cities)
     ...perYear(1031, 1068, { m: [null, null, ["Tarnopol", "UA Galicia"]] }), /*fixo*/ // Cidades de Cherven: Rus em 981, Polônia 1018–1031 e c. 1069–1085 (Cherven Cities)
     ...perYear(1085, 1339, { m: [null, null, ["Tarnopol", "UA Galicia"]] }), /*fixo*/ // Cidades de Cherven: Rus em 981, Polônia 1018–1031 e c. 1069–1085 (Cherven Cities)
     ...perYear(1018, 1030, { m: [null, null, ["Galicia 1772", "UA Galicia"]] }), /*fixo*/
     ...perYear(1069, 1084, { m: [null, null, ["Galicia 1772", "UA Galicia"]] }), /*fixo*/
     ...perYear(1340, 1349, { m: [null, null, ["Tarnopol", "UA Galicia"]] }), /*fixo*/ // Galícia disputada até a anexação de 1349
     ...perYear(1350, 1912, { m: [null, null, ["Galicia 1772", "UA Galicia"]] }), /*fixo*/ // anexada por Casimiro III em 1349
-    ...perYear(100, 980, { m: ["Volínia e Galícia oriental (eslavos orientais)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Volínia e Galícia oriental (eslavos orientais)", "Tarnopol": "Volínia e Galícia oriental (eslavos orientais)" }, o: { "West Volhynia": null } }), /*fixo*/
+    ...perYear(1, 980, { m: ["Volínia e Galícia oriental (eslavos orientais)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Volínia e Galícia oriental (eslavos orientais)", "Tarnopol": "Volínia e Galícia oriental (eslavos orientais)" }, o: { "West Volhynia": null } }), /*fixo*/
     ...perYear(981, 1017, { m: ["Volínia e Cidades de Cherven (Rus de Kiev)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Volínia e Cidades de Cherven (Rus de Kiev)", "Tarnopol": "Volínia e Cidades de Cherven (Rus de Kiev)" }, o: { "West Volhynia": null } }), /*fixo*/ // Vladimir toma as Cidades de Cherven em 981
     ...perYear(1018, 1030, { m: ["Volínia (Rus de Kiev)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Volínia (Rus de Kiev)", "Tarnopol": "Volínia (Rus de Kiev)" }, o: { "West Volhynia": null } }), /*fixo*/
     ...perYear(1031, 1068, { m: ["Volínia e Cidades de Cherven (Rus de Kiev)", "blank", ["West Volhynia", "Tarnopol"]], r: { "West Volhynia": "Volínia e Cidades de Cherven (Rus de Kiev)", "Tarnopol": "Volínia e Cidades de Cherven (Rus de Kiev)" }, o: { "West Volhynia": null } }), /*fixo*/
@@ -100177,7 +100177,7 @@ export const EVENTS = {
     ...perYear(978, 979, { m: [null, null, ["CN Hubei", "CN Zhejiang", "CN Fujian"]] }), /*fixo*/
     ...perYear(970, 974, { r: { "CN Fujian": "Fujian (Fuzhou de Wuyue, Jianzhou do Tang do Sul e Qingyuan de Chen Hongjin)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
     ...perYear(975, 977, { r: { "CN Fujian": "Fujian (Fuzhou de Wuyue e Qingyuan de Chen Hongjin)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/ // Chen Hongjin entrega Quanzhou e Zhangzhou aos Song em 977
-    ...perYear(100, 1068, { m: ["Reino de Champa", "blank", ["VN Bo Chinh", "VN Thuan Hoa", "VN Quang Nam", "VN Vijaya", "VN Phu Yen", "VN Khanh Hoa", "VN Panduranga"]], r: { "VN Bo Chinh": "Reino de Champa", "VN Thuan Hoa": "Reino de Champa", "VN Quang Nam": "Reino de Champa", "VN Vijaya": "Reino de Champa", "VN Phu Yen": "Reino de Champa", "VN Khanh Hoa": "Reino de Champa", "VN Panduranga": "Reino de Champa" }, o: { "VN Bo Chinh": null } }), /*fixo*/ // 1069: três províncias do norte (Quảng Bình)
+    ...perYear(1, 1068, { m: ["Reino de Champa", "blank", ["VN Bo Chinh", "VN Thuan Hoa", "VN Quang Nam", "VN Vijaya", "VN Phu Yen", "VN Khanh Hoa", "VN Panduranga"]], r: { "VN Bo Chinh": "Reino de Champa", "VN Thuan Hoa": "Reino de Champa", "VN Quang Nam": "Reino de Champa", "VN Vijaya": "Reino de Champa", "VN Phu Yen": "Reino de Champa", "VN Khanh Hoa": "Reino de Champa", "VN Panduranga": "Reino de Champa" }, o: { "VN Bo Chinh": null } }), /*fixo*/ // 1069: três províncias do norte (Quảng Bình)
     ...perYear(1069, 1305, { m: ["Reino de Champa", "blank", ["VN Thuan Hoa", "VN Quang Nam", "VN Vijaya", "VN Phu Yen", "VN Khanh Hoa", "VN Panduranga"]], r: { "VN Thuan Hoa": "Reino de Champa", "VN Quang Nam": "Reino de Champa", "VN Vijaya": "Reino de Champa", "VN Phu Yen": "Reino de Champa", "VN Khanh Hoa": "Reino de Champa", "VN Panduranga": "Reino de Champa" }, o: { "VN Thuan Hoa": null } }), /*fixo*/ // 1306: Ô e Lý (Quảng Trị, Huế, Đà Nẵng) pelo casamento de Huyền Trân
     ...perYear(1069, 1305, { m: [null, null, ["French Indochina", "VN Bo Chinh"]] }), /*fixo*/
     ...perYear(1306, 1401, { m: ["Reino de Champa", "blank", ["VN Quang Nam", "VN Vijaya", "VN Phu Yen", "VN Khanh Hoa", "VN Panduranga"]], r: { "VN Quang Nam": "Reino de Champa", "VN Vijaya": "Reino de Champa", "VN Phu Yen": "Reino de Champa", "VN Khanh Hoa": "Reino de Champa", "VN Panduranga": "Reino de Champa" }, o: { "VN Quang Nam": null } }), /*fixo*/ // 1402: cessão aos Hồ
@@ -100204,7 +100204,7 @@ export const EVENTS = {
     ...perYear(971, 975, { m: ["Bulgária ocidental (Cometopuli) e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Bulgária ocidental (Cometopuli) e principados sérvios", "Kosovo and Macedonia": "Bulgária ocidental (Cometopuli) e principados sérvios", "Ottoman Sandzak": "Bulgária ocidental (Cometopuli) e principados sérvios", "Serbia 1878 gains": "Bulgária ocidental (Cometopuli) e principados sérvios", "Montenegro": "Bulgária ocidental (Cometopuli) e principados sérvios", "MK North": "Bulgária ocidental (Cometopuli) e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/ // ofensiva dos Cometopuli em 976
     ...perYear(969, 970, { m: ["Bulgária ocidental (elites locais) e principados sérvios", "blank", ["Serbia", "Kosovo and Macedonia", "Ottoman Sandzak", "Serbia 1878 gains", "Montenegro", "MK North"]], r: { "Serbia": "Bulgária ocidental (elites locais) e principados sérvios", "Kosovo and Macedonia": "Bulgária ocidental (elites locais) e principados sérvios", "Ottoman Sandzak": "Bulgária ocidental (elites locais) e principados sérvios", "Serbia 1878 gains": "Bulgária ocidental (elites locais) e principados sérvios", "Montenegro": "Bulgária ocidental (elites locais) e principados sérvios", "MK North": "Bulgária ocidental (elites locais) e principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
     // Japão: Ezo ainu e 1590–1602
-    ...perYear(100, 1589, { r: { "Ezo": "Ezo (ainus)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
+    ...perYear(1, 1589, { r: { "Ezo": "Ezo (ainus)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
     ...perYear(1590, 1798, { r: { "Ezo": "Ezo (ainus; domínio Matsumae no sul)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/ // Matsumae reconhecido por Hideyoshi em 1590
     ...perYear(1799, 1806, { r: { "Ezo": "Ezo (ainus; leste sob o xogunato desde 1799)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
     ...perYear(1807, 1820, { m: [null, null, ["Imperial Japan", "Ezo"]] }), /*fixo*/ // Ezo ocidental também sob o xogunato em 1807; devolvido aos Matsumae em 1821
@@ -100213,35 +100213,35 @@ export const EVENTS = {
     ...perYear(1590, 1599, { r: { "Imperial Japan": "Japão (regime Toyotomi)" } }), /*fixo*/ // unificação completa em 1590 (Odawara)
     ...perYear(1600, 1602, { r: { "Imperial Japan": "Japão (Tokugawa Ieyasu, depois de Sekigahara)" } }), /*fixo*/ // xogunato Tokugawa em 1603
     // Iraque, Jordânia, Armênia, Vaspurakan e Diyar Bakr (antes seguiam a Anatólia)
-    ...perYear(100, 1533, { m: [null, null, ["IQ Baghdad", "IQ North"]] }), /*fixo*/ // norte e sul do Iraque com Bagdá até a conquista otomana de 1534
+    ...perYear(1, 1533, { m: [null, null, ["IQ Baghdad", "IQ North"]] }), /*fixo*/ // norte e sul do Iraque com Bagdá até a conquista otomana de 1534
     ...perYear(1534, 1912, { m: [null, null, ["Ottoman Empire", "IQ North"]] }), /*fixo*/
-    ...perYear(100, 1114, { m: [null, null, ["Egyptian Syria", "JO Jordan"]] }), /*fixo*/
+    ...perYear(1, 1114, { m: [null, null, ["Egyptian Syria", "JO Jordan"]] }), /*fixo*/
     ...perYear(1188, 1912, { m: [null, null, ["Egyptian Syria", "JO Jordan"]] }), /*fixo*/
-    ...perYear(100, 907, { r: { "TR Van": "Vaspurakan (príncipes Artsruni)" }, f: { "TR Van": "blank" }, o: { "TR Van": null } }), /*fixo*/
+    ...perYear(1, 907, { r: { "TR Van": "Vaspurakan (príncipes Artsruni)" }, f: { "TR Van": "blank" }, o: { "TR Van": null } }), /*fixo*/
     ...perYear(908, 1020, { r: { "TR Van": "Reino de Vaspurakan (Artsruni)" }, f: { "TR Van": "blank" }, o: { "TR Van": null } }), /*fixo*/ // cedido a Bizâncio em 1021
     ...perYear(1021, 1912, { m: [null, null, ["Ottoman Empire", "TR Van"]] }), /*fixo*/
-    ...perYear(100, 982, { r: { "TR Diyarbakir": "Diyar Bakr (emires hamdânidas e buídas)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/
+    ...perYear(1, 982, { r: { "TR Diyarbakir": "Diyar Bakr (emires hamdânidas e buídas)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/
     ...perYear(983, 1084, { r: { "TR Diyarbakir": "Emirado Marwânida (Diyar Bakr)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/ // Badh toma Mayyafariqin em 983; seljúcidas em 1085
     ...perYear(1085, 1912, { m: [null, null, ["Ottoman Empire", "TR Diyarbakir"]] }), /*fixo*/
-    ...perYear(100, 1044, { m: ["Armênia (reinos bagrátidas e emirado de Dvin)", "blank", ["Kars Oblast", "Erivan"]], r: { "Kars Oblast": "Armênia (reinos bagrátidas e emirado de Dvin)", "Erivan": "Armênia (reinos bagrátidas e emirado de Dvin)" }, o: { "Kars Oblast": null } }), /*fixo*/ // Ani entregue a Bizâncio em 1045
+    ...perYear(1, 1044, { m: ["Armênia (reinos bagrátidas e emirado de Dvin)", "blank", ["Kars Oblast", "Erivan"]], r: { "Kars Oblast": "Armênia (reinos bagrátidas e emirado de Dvin)", "Erivan": "Armênia (reinos bagrátidas e emirado de Dvin)" }, o: { "Kars Oblast": null } }), /*fixo*/ // Ani entregue a Bizâncio em 1045
     ...perYear(1045, 1063, { r: { "Kars Oblast": "Ani (Império Bizantino) e Reino de Kars" }, f: { "Kars Oblast": "blank" }, o: { "Kars Oblast": null } }), /*fixo*/
     ...perYear(1064, 1064, { r: { "Kars Oblast": "Ani (seljúcida) e Reino de Kars" }, f: { "Kars Oblast": "blank" }, o: { "Kars Oblast": null } }), /*fixo*/ // Kars cedida a Bizâncio em 1065 e logo tomada pelos seljúcidas
     // revisão 960–969 (e Creta, Cilícia, Antioquia, Tessália, Dobruja, Montenegro, Yedisan, Shaanxi)
-    ...perYear(100, 1392, { m: [null, null, ["Greece", "Thessaly"]] }), /*fixo*/ // Tessália otomana em 1393
-    ...perYear(100, 1392, { m: [null, null, ["Bulgaria", "Northern Dobruja"]] }), /*fixo*/
-    ...perYear(100, 1462, { m: [null, null, ["Montenegro", "Niksic", "Montenegro 1878 gains"]] }), /*fixo*/
-    ...perYear(100, 1570, { m: [null, null, ["Montenegro", "Ulcinj"]] }), /*fixo*/ // Ulcinj otomana em 1571
-    ...perYear(100, 1412, { m: [null, null, ["Crimea", "Yedisan"]] }), /*fixo*/ // estepe pôntica
+    ...perYear(1, 1392, { m: [null, null, ["Greece", "Thessaly"]] }), /*fixo*/ // Tessália otomana em 1393
+    ...perYear(1, 1392, { m: [null, null, ["Bulgaria", "Northern Dobruja"]] }), /*fixo*/
+    ...perYear(1, 1462, { m: [null, null, ["Montenegro", "Niksic", "Montenegro 1878 gains"]] }), /*fixo*/
+    ...perYear(1, 1570, { m: [null, null, ["Montenegro", "Ulcinj"]] }), /*fixo*/ // Ulcinj otomana em 1571
+    ...perYear(1, 1412, { m: [null, null, ["Crimea", "Yedisan"]] }), /*fixo*/ // estepe pôntica
     ...perYear(1413, 1479, { m: [null, null, ["Right-bank Ukraine", "Yedisan"]] }), /*fixo*/ // Khadjibey lituano no início do séc. XV (1413); otomano em 1480
-    ...perYear(100, 960, { r: { "Crete": "Emirado de Creta" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Chandax tomada pelos bizantinos em 6/mar/961
+    ...perYear(1, 960, { r: { "Crete": "Emirado de Creta" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // Chandax tomada pelos bizantinos em 6/mar/961
     ...perYear(961, 1203, { m: [null, null, ["Constantinople", "Crete"]] }), /*fixo*/
     ...perYear(1204, 1211, { r: { "Crete": "Creta (disputada entre Veneza e Enrico Pescatore, conde de Malta)" }, f: { "Crete": "blank" }, o: { "Crete": null } }), /*fixo*/ // comprada por Veneza em 1204; Pescatore expulso em 1212
-    ...perYear(100, 964, { r: { "Cyprus": "Chipre (bizantinos e árabes)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // ocupada pelos bizantinos em 965
+    ...perYear(1, 964, { r: { "Cyprus": "Chipre (bizantinos e árabes)" }, f: { "Cyprus": "blank" }, o: { "Cyprus": null } }), /*fixo*/ // ocupada pelos bizantinos em 965
     ...perYear(965, 1079, { m: [null, null, ["Constantinople", "TR Cilicia"]] }), /*fixo*/ // Tarso e Mopsuéstia em 965
-    ...perYear(100, 964, { m: [null, null, ["Egyptian Syria", "TR Cilicia"]] }), /*fixo*/
+    ...perYear(1, 964, { m: [null, null, ["Egyptian Syria", "TR Cilicia"]] }), /*fixo*/
     ...perYear(1375, 1912, { m: [null, null, ["Egyptian Syria", "TR Cilicia"]] }), /*fixo*/ // Sis tomada pelos mamelucos em 13/abr/1375
     ...perYear(970, 1083, { m: [null, null, ["Constantinople", "TR Hatay"]] }), /*fixo*/ // Antioquia retomada c. 970
-    ...perYear(100, 969, { m: [null, null, ["Egyptian Syria", "TR Hatay"]] }), /*fixo*/
+    ...perYear(1, 969, { m: [null, null, ["Egyptian Syria", "TR Hatay"]] }), /*fixo*/
     ...perYear(1084, 1097, { m: [null, null, ["Egyptian Syria", "TR Hatay"]] }), /*fixo*/ // seljúcidas em 1084
     ...perYear(1268, 1912, { m: [null, null, ["Egyptian Syria", "TR Hatay"]] }), /*fixo*/ // Baibars toma Antioquia em 1268
     ...perYear(960, 962, { r: { "CN Henan": "Dinastia Song (do Norte)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/ // fundada em fev/960
@@ -100273,13 +100273,13 @@ export const EVENTS = {
     ...perYear(965, 979, { m: ["Pequena Polônia (Boêmia) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (Boêmia) e eslavos orientais", "West Galicia": "Pequena Polônia (Boêmia) e eslavos orientais", "Galicia 1772": "Pequena Polônia (Boêmia) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/ // Boleslau I ocupa Cracóvia em 965
     ...perYear(965, 989, { r: { "Silesia": "Silésia (Boêmia)" }, f: { "Silesia": "blank" }, o: { "Silesia": null } }), /*fixo*/ // Boleslau I estende-se à Alta Silésia em 965
     ...perYear(955, 975, { m: ["Marca Oriental (Ducado da Baviera)", "blank", ["Austria Hungary", "_null_154", "AT Niederosterreich"]], r: { "Austria Hungary": "Marca Oriental (Ducado da Baviera)", "_null_154": "Marca Oriental (Ducado da Baviera)", "AT Niederosterreich": "Marca Oriental (Ducado da Baviera)" }, o: { "Austria Hungary": null } }), /*fixo*/ // Babenbergs desde 976
-    ...perYear(100, 964, { r: { "Kingdom of Saxony": "Terras dos sorábios (eslavos)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // Marca de Meissen em 965
+    ...perYear(1, 964, { r: { "Kingdom of Saxony": "Terras dos sorábios (eslavos)" }, f: { "Kingdom of Saxony": "blank" }, o: { "Kingdom of Saxony": null } }), /*fixo*/ // Marca de Meissen em 965
     ...perYear(952, 961, { r: {"Switzerland": "Suíça (terras do Reino da Germânia)", "Valais": "Suíça (terras do Reino da Germânia)", "Palatinate": "Renânia e Palatinado (estados do Reino da Germânia)", "Rhine Left": "Renânia e Palatinado (estados do Reino da Germânia)", "Grand Duchy of Hesse": "Hesse (condados do Reino da Germânia)", "Electorate of Hesse": "Hesse (condados do Reino da Germânia)", "Duchy of Nassau": "Nassau (terras do Reino da Germânia)", "Grand Duchy of Oldenburg": "Oldemburgo (terras do Reino da Germânia)", "Lippe": "Lippe (terras do Reino da Germânia)", "Schaumburg-Lippe": "Schaumburg (terras do Reino da Germânia)", "Waldeck": "Waldeck (terras do Reino da Germânia)", "NRW": "Vestfália e Baixo Reno (estados do Reino da Germânia)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Marca de Verona)"} }), /*fixo*/ // Oto I coroado imperador em 2/fev/962
     // Estados cruzados, Armênia Cilícia e Edessa
     ...perYear(1098, 1267, { r: { "TR Hatay": "Principado de Antioquia" }, f: { "TR Hatay": "blank" }, o: { "TR Hatay": null } }), /*fixo*/ // Boemundo entra em Antioquia em 2/jun/1098
     ...perYear(1080, 1197, { r: { "TR Cilicia": "Principado Armênio da Cilícia (Rubênidas)" }, f: { "TR Cilicia": "blank" }, o: { "TR Cilicia": null } }), /*fixo*/ // revolta de Rubem I em 1080; Bizâncio retoma a planície em 1137
     ...perYear(1198, 1374, { r: { "TR Cilicia": "Reino Armênio da Cilícia" }, f: { "TR Cilicia": "blank" }, o: { "TR Cilicia": null } }), /*fixo*/ // Leão I coroado em 6/jan/1198
-    ...perYear(100, 1030, { m: [null, null, ["TR Diyarbakir", "TR Urfa"]] }), /*fixo*/
+    ...perYear(1, 1030, { m: [null, null, ["TR Diyarbakir", "TR Urfa"]] }), /*fixo*/
     ...perYear(1031, 1086, { m: [null, null, ["Constantinople", "TR Urfa"]] }), /*fixo*/
     ...perYear(1087, 1097, { m: [null, null, ["Egyptian Syria", "TR Urfa"]] }), /*fixo*/
     ...perYear(1098, 1143, { r: { "TR Urfa": "Condado de Edessa" }, f: { "TR Urfa": "blank" }, o: { "TR Urfa": null } }), /*fixo*/ // Edessa cai diante dos zênguidas em 1144
@@ -100288,7 +100288,7 @@ export const EVENTS = {
     ...perYear(1099, 1114, { m: ["Reino de Jerusalém", "blank", ["IL Coast", "IL Jerusalem", "PS Palestine"]], r: { "IL Coast": "Reino de Jerusalém", "IL Jerusalem": "Reino de Jerusalém", "PS Palestine": "Reino de Jerusalém" }, o: { "IL Coast": null } }), /*fixo*/ // Jerusalém tomada em 15/jul/1099
     ...perYear(1115, 1186, { m: ["Reino de Jerusalém", "blank", ["IL Coast", "IL Jerusalem", "PS Palestine", "JO Jordan"]], r: { "IL Coast": "Reino de Jerusalém", "IL Jerusalem": "Reino de Jerusalém", "PS Palestine": "Reino de Jerusalém", "JO Jordan": "Reino de Jerusalém" }, o: { "IL Coast": null } }), /*fixo*/ // Montreal (Transjordânia) desde 1115; Hattin em 4/jul/1187
     ...perYear(1187, 1187, { r: { "JO Jordan": "Transjordânia (Kerak sitiada por Saladino)" }, f: { "JO Jordan": "blank" }, o: { "JO Jordan": null } }), /*fixo*/
-    ...perYear(100, 1098, { m: [null, null, ["Egyptian Syria", "IL Coast", "IL Jerusalem", "PS Palestine"]] }), /*fixo*/
+    ...perYear(1, 1098, { m: [null, null, ["Egyptian Syria", "IL Coast", "IL Jerusalem", "PS Palestine"]] }), /*fixo*/
     ...perYear(1187, 1190, { m: [null, null, ["Egyptian Syria", "IL Coast", "IL Jerusalem", "PS Palestine"]] }), /*fixo*/ // sobra Tiro (Conrado de Montferrat)
     ...perYear(1191, 1290, { r: { "IL Coast": "Reino de Jerusalém (Acre e costa)" }, f: { "IL Coast": "blank" }, o: { "IL Coast": null } }), /*fixo*/ // trégua de 1192; Acre cai em 1291
     ...perYear(1191, 1228, { m: [null, null, ["Egyptian Syria", "IL Jerusalem", "PS Palestine"]] }), /*fixo*/
@@ -100316,7 +100316,7 @@ export const EVENTS = {
     ...perYear(950, 959, { r: { "CN Fujian": "Fujian (Fuzhou de Wuyue, Jianzhou do Tang do Sul e Quanzhou)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
     ...perYear(950, 959, { r: { "CN Shaanxi": "Tangutes (Dingnan)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(944, 949, { r: { "French Indochina": "Vietnã (Dương Tam Kha)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // deposto em 950
-    ...perYear(100, 959, { r: { "Kabul": "Gazni e Cabul (governantes locais)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
+    ...perYear(1, 959, { r: { "Kabul": "Gazni e Cabul (governantes locais)" }, f: { "Kabul": "blank" }, o: { "Kabul": null } }), /*fixo*/
     ...perYear(950, 959, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
     ...perYear(940, 946, { m: ["Jin Posterior (Cinco Dinastias)", "blank", ["CN Henan", "CN Shanxi"]], r: { "CN Henan": "Jin Posterior (Cinco Dinastias)", "CN Shanxi": "Jin Posterior (Cinco Dinastias)" }, o: { "CN Henan": null } }), /*fixo*/ // rendição a Liao em 11/jan/947
     ...perYear(947, 949, { m: ["Han Posterior (Cinco Dinastias)", "blank", ["CN Henan", "CN Shanxi"]], r: { "CN Henan": "Han Posterior (Cinco Dinastias)", "CN Shanxi": "Han Posterior (Cinco Dinastias)" }, o: { "CN Henan": null } }), /*fixo*/ // proclamado em Taiyuan em 10/mar/947
@@ -100335,7 +100335,7 @@ export const EVENTS = {
     ...perYear(796, 954, { m: ["Áustria (Ducado da Baviera; leste do Enns sob os magiares)", "blank", ["Austria Hungary", "_null_154", "AT Niederosterreich"]], r: { "Austria Hungary": "Áustria (Ducado da Baviera; leste do Enns sob os magiares)", "_null_154": "Áustria (Ducado da Baviera; leste do Enns sob os magiares)", "AT Niederosterreich": "Áustria (Ducado da Baviera; leste do Enns sob os magiares)" }, o: { "Austria Hungary": null } }), /*fixo*/ // Lechfeld em ago/955
     ...perYear(940, 972, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
     ...perYear(940, 972, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/ // Takkolam em 949
-    ...perYear(100, 959, { r: { "Congress Poland": "Polanos e outras tribos eslavas" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Mieszko I por volta de 960
+    ...perYear(1, 959, { r: { "Congress Poland": "Polanos e outras tribos eslavas" }, f: { "Congress Poland": "blank" }, o: { "Congress Poland": null } }), /*fixo*/ // Mieszko I por volta de 960
     ...perYear(940, 951, { r: {"Switzerland": "Suíça (terras do Reino da Germânia)", "Valais": "Suíça (terras do Reino da Germânia)", "Palatinate": "Renânia e Palatinado (estados do Reino da Germânia)", "Rhine Left": "Renânia e Palatinado (estados do Reino da Germânia)", "Grand Duchy of Hesse": "Hesse (condados do Reino da Germânia)", "Electorate of Hesse": "Hesse (condados do Reino da Germânia)", "Duchy of Nassau": "Nassau (terras do Reino da Germânia)", "Grand Duchy of Oldenburg": "Oldemburgo (terras do Reino da Germânia)", "Lippe": "Lippe (terras do Reino da Germânia)", "Schaumburg-Lippe": "Schaumburg (terras do Reino da Germânia)", "Waldeck": "Waldeck (terras do Reino da Germânia)", "NRW": "Vestfália e Baixo Reno (estados do Reino da Germânia)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
     ...perYear(930, 935, { m: ["Tang Posterior (Cinco Dinastias)", "blank", ["CN Henan", "CN Shanxi"]], r: { "CN Henan": "Tang Posterior (Cinco Dinastias)", "CN Shanxi": "Tang Posterior (Cinco Dinastias)" }, o: { "CN Henan": null } }), /*fixo*/
     ...perYear(936, 936, { m: ["Tang Posterior e Jin Posterior (guerra de Shi Jingtang)", "blank", ["CN Henan", "CN Shanxi"]], r: { "CN Henan": "Tang Posterior e Jin Posterior (guerra de Shi Jingtang)", "CN Shanxi": "Tang Posterior e Jin Posterior (guerra de Shi Jingtang)" }, o: { "CN Henan": null } }), /*fixo*/ // Li Congke morre em jan/937
@@ -100361,12 +100361,12 @@ export const EVENTS = {
     ...perYear(930, 939, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
     ...perYear(930, 939, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
     ...perYear(930, 939, { r: {"Switzerland": "Suíça (terras do Reino da Germânia)", "Valais": "Suíça (terras do Reino da Germânia)", "Palatinate": "Renânia e Palatinado (estados do Reino da Germânia)", "Rhine Left": "Renânia e Palatinado (estados do Reino da Germânia)", "Grand Duchy of Hesse": "Hesse (condados do Reino da Germânia)", "Electorate of Hesse": "Hesse (condados do Reino da Germânia)", "Duchy of Nassau": "Nassau (terras do Reino da Germânia)", "Grand Duchy of Oldenburg": "Oldemburgo (terras do Reino da Germânia)", "Lippe": "Lippe (terras do Reino da Germânia)", "Schaumburg-Lippe": "Schaumburg (terras do Reino da Germânia)", "Waldeck": "Waldeck (terras do Reino da Germânia)", "NRW": "Vestfália e Baixo Reno (estados do Reino da Germânia)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
-    ...perYear(100, 1697, { m: [null, null, ["Cambodia", "Cochinchina", "Western Cochinchina"]] }), /*fixo*/ // prefeitura de Gia Định criada em 1698
+    ...perYear(1, 1697, { m: [null, null, ["Cambodia", "Cochinchina", "Western Cochinchina"]] }), /*fixo*/ // prefeitura de Gia Định criada em 1698
     ...perYear(1698, 1756, { m: [null, null, ["Cambodia", "Western Cochinchina"]] }), /*fixo*/ // Mạc Thiên Tứ recebe as prefeituras cambojanas em 1757
-    ...perYear(100, 936, { r: { "Three Feudatories": "Yunnan (Dachanghe, Datianxing e Dayining, sucessores de Nanzhao)" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/ // Reino de Dali fundado em 937
-    ...perYear(100, 939, { r: { "IN Gujarat": "Gujarat (reinos locais)" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // Mularaja Chaulukya por volta de 940
+    ...perYear(1, 936, { r: { "Three Feudatories": "Yunnan (Dachanghe, Datianxing e Dayining, sucessores de Nanzhao)" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/ // Reino de Dali fundado em 937
+    ...perYear(1, 939, { r: { "IN Gujarat": "Gujarat (reinos locais)" }, f: { "IN Gujarat": "blank" }, o: { "IN Gujarat": null } }), /*fixo*/ // Mularaja Chaulukya por volta de 940
     ...perYear(837, 923, { m: ["Império Búlgaro (Simeão I)", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro (Simeão I)", "Kosovo and Macedonia": "Império Búlgaro (Simeão I)", "MK North": "Império Búlgaro (Simeão I)", "Serbia 1878 gains": "Império Búlgaro (Simeão I)" }, o: { "Bulgaria": null } }), /*fixo*/
-    ...perYear(100, 923, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
+    ...perYear(1, 923, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
     ...perYear(924, 926, { m: ["Império Búlgaro (Simeão I)", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains", "Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Bulgaria": "Império Búlgaro (Simeão I)", "Kosovo and Macedonia": "Império Búlgaro (Simeão I)", "MK North": "Império Búlgaro (Simeão I)", "Serbia 1878 gains": "Império Búlgaro (Simeão I)", "Serbia": "Império Búlgaro (Simeão I)", "Ottoman Sandzak": "Império Búlgaro (Simeão I)", "Montenegro": "Império Búlgaro (Simeão I)" }, o: { "Bulgaria": null } }), /*fixo*/ // Sérvia anexada no fim de 924
     ...perYear(927, 932, { m: ["Império Búlgaro (Pedro I)", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains", "Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Bulgaria": "Império Búlgaro (Pedro I)", "Kosovo and Macedonia": "Império Búlgaro (Pedro I)", "MK North": "Império Búlgaro (Pedro I)", "Serbia 1878 gains": "Império Búlgaro (Pedro I)", "Serbia": "Império Búlgaro (Pedro I)", "Ottoman Sandzak": "Império Búlgaro (Pedro I)", "Montenegro": "Império Búlgaro (Pedro I)" }, o: { "Bulgaria": null } }), /*fixo*/ // Simeão morre em mai/927
     ...perYear(933, 959, { m: ["Império Búlgaro (Pedro I)", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro (Pedro I)", "Kosovo and Macedonia": "Império Búlgaro (Pedro I)", "MK North": "Império Búlgaro (Pedro I)", "Serbia 1878 gains": "Império Búlgaro (Pedro I)" }, o: { "Bulgaria": null } }), /*fixo*/
@@ -100385,94 +100385,94 @@ export const EVENTS = {
     ...perYear(920, 929, { r: { "CN Fujian": "Reino de Min" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
     ...perYear(920, 929, { r: { "CN Shaanxi": "Tangutes (Dingnan)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(905, 929, { r: { "French Indochina": "Vietnã (Tĩnh Hải quân, clã Khúc)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Han do Sul toma Đại La em 930
-    ...perYear(100, 929, { r: { "Korea": "Coreia (Três Reinos Posteriores)" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/
+    ...perYear(1, 929, { r: { "Korea": "Coreia (Três Reinos Posteriores)" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/
     ...perYear(920, 928, { r: { "Valencia": "Emirado de Córdoba" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/ // califado proclamado em jan/929
-    ...perYear(100, 934, { r: { "Egypt": "Egito (governadores abássidas)" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/
+    ...perYear(1, 934, { r: { "Egypt": "Egito (governadores abássidas)" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/
     ...perYear(920, 929, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
     ...perYear(920, 929, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
     ...perYear(920, 929, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
     ...perYear(920, 929, { r: {"Switzerland": "Suíça (terras do Reino da Germânia)", "Valais": "Suíça (terras do Reino da Germânia)", "Palatinate": "Renânia e Palatinado (estados do Reino da Germânia)", "Rhine Left": "Renânia e Palatinado (estados do Reino da Germânia)", "Grand Duchy of Hesse": "Hesse (condados do Reino da Germânia)", "Electorate of Hesse": "Hesse (condados do Reino da Germânia)", "Duchy of Nassau": "Nassau (terras do Reino da Germânia)", "Grand Duchy of Oldenburg": "Oldemburgo (terras do Reino da Germânia)", "Lippe": "Lippe (terras do Reino da Germânia)", "Schaumburg-Lippe": "Schaumburg (terras do Reino da Germânia)", "Waldeck": "Waldeck (terras do Reino da Germânia)", "NRW": "Vestfália e Baixo Reno (estados do Reino da Germânia)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
-    ...perYear(100, 951, { r: { "Venetia": "Vêneto (Reino da Itália)" }, f: { "Venetia": "blank" }, o: { "Venetia": null } }), /*fixo*/
+    ...perYear(1, 951, { r: { "Venetia": "Vêneto (Reino da Itália)" }, f: { "Venetia": "blank" }, o: { "Venetia": null } }), /*fixo*/
     ...perYear(952, 1404, { r: { "Venetia": "Vêneto (Marca de Verona, comunas e senhorios)" }, f: { "Venetia": "blank" }, o: { "Venetia": null } }), /*fixo*/ // Pádua, Verona e Vicenza venezianas na guerra de 1404–1405
-    ...perYear(100, 1419, { r: { "Bay of Kotor": "Kotor (cidade dálmata)" }, f: { "Bay of Kotor": "blank" }, o: { "Bay of Kotor": null } }), /*fixo*/ // veneziana desde 1420
-    ...perYear(100, 1184, { m: [null, null, ["Constantinople", "Ionian Islands"]] }), /*fixo*/
+    ...perYear(1, 1419, { r: { "Bay of Kotor": "Kotor (cidade dálmata)" }, f: { "Bay of Kotor": "blank" }, o: { "Bay of Kotor": null } }), /*fixo*/ // veneziana desde 1420
+    ...perYear(1, 1184, { m: [null, null, ["Constantinople", "Ionian Islands"]] }), /*fixo*/
     ...perYear(1185, 1385, { r: { "Ionian Islands": "Ilhas Jônicas (Condado palatino de Cefalônia e Zante, e Corfu)" }, f: { "Ionian Islands": "blank" }, o: { "Ionian Islands": null } }), /*fixo*/
     ...perYear(1386, 1478, { r: { "Ionian Islands": "Ilhas Jônicas (Corfu veneziana; Cefalônia e Zante dos Tocco)" }, f: { "Ionian Islands": "blank" }, o: { "Ionian Islands": null } }), /*fixo*/ // Corfu veneziana em 13/fev/1386
     ...perYear(1479, 1499, { r: { "Ionian Islands": "Ilhas Jônicas (Corfu e Zante venezianas; Cefalônia otomana)" }, f: { "Ionian Islands": "blank" }, o: { "Ionian Islands": null } }), /*fixo*/ // Cefalônia tomada em 24/dez/1500
-    ...perYear(100, 1206, { m: [null, null, ["Constantinople", "Tinos"]] }), /*fixo*/
-    ...perYear(100, 924, { r: { "HR Croatia": "Ducado da Croácia" }, f: { "HR Croatia": "blank" }, o: { "HR Croatia": null } }), /*fixo*/
+    ...perYear(1, 1206, { m: [null, null, ["Constantinople", "Tinos"]] }), /*fixo*/
+    ...perYear(1, 924, { r: { "HR Croatia": "Ducado da Croácia" }, f: { "HR Croatia": "blank" }, o: { "HR Croatia": null } }), /*fixo*/
     ...perYear(925, 1101, { r: { "HR Croatia": "Reino da Croácia" }, f: { "HR Croatia": "blank" }, o: { "HR Croatia": null } }), /*fixo*/ // Tomislav rei em 925
     ...perYear(1102, 1526, { m: [null, null, ["Hungary", "HR Croatia"]] }), /*fixo*/ // Colomano rei da Croácia em 1102
     ...perYear(1527, 1912, { m: [null, null, ["Austria Hungary", "HR Croatia"]] }), /*fixo*/ // Cetin, 1/jan/1527
-    ...perYear(100, 922, { r: { "Dalmatia": "Dalmácia (cidades bizantinas e Ducado da Croácia)" }, f: { "Dalmatia": "blank" }, o: { "Dalmatia": null } }), /*fixo*/
+    ...perYear(1, 922, { r: { "Dalmatia": "Dalmácia (cidades bizantinas e Ducado da Croácia)" }, f: { "Dalmatia": "blank" }, o: { "Dalmatia": null } }), /*fixo*/
     ...perYear(923, 1104, { m: [null, null, ["HR Croatia", "Dalmatia"]] }), /*fixo*/ // Tomislav recebe as cidades por volta de 923
     ...perYear(1105, 1115, { m: [null, null, ["Hungary", "Dalmatia"]] }), /*fixo*/ // Colomano toma as cidades em 1105
     ...perYear(1116, 1357, { r: { "Dalmatia": "Dalmácia (disputada entre Veneza e a Hungria)" }, f: { "Dalmatia": "blank" }, o: { "Dalmatia": null } }), /*fixo*/
     ...perYear(1358, 1408, { m: [null, null, ["Hungary", "Dalmatia"]] }), /*fixo*/ // Tratado de Zadar, 18/fev/1358
-    ...perYear(100, 906, { r: { "CZ Moravia": "Grande Morávia" }, f: { "CZ Moravia": "blank" }, o: { "CZ Moravia": null } }), /*fixo*/ // destruída pelos magiares em 906/907
+    ...perYear(1, 906, { r: { "CZ Moravia": "Grande Morávia" }, f: { "CZ Moravia": "blank" }, o: { "CZ Moravia": null } }), /*fixo*/ // destruída pelos magiares em 906/907
     ...perYear(907, 998, { m: [null, null, ["Bohemia", "CZ Moravia"]] }), /*fixo*/
     ...perYear(999, 1018, { m: [null, null, ["Congress Poland", "CZ Moravia"]] }), /*fixo*/ // Boleslau I da Polônia, 999–1019
     ...perYear(1019, 1468, { m: [null, null, ["Bohemia", "CZ Moravia"]] }), /*fixo*/
     ...perYear(1469, 1489, { m: [null, null, ["Hungary", "CZ Moravia"]] }), /*fixo*/ // Matias Corvino
     ...perYear(1490, 1912, { m: [null, null, ["Bohemia", "CZ Moravia"]] }), /*fixo*/
-    ...perYear(100, 1912, { m: [null, null, ["Hungary", "RS Vojvodina"]] }), /*fixo*/
-    ...perYear(100, 1912, { m: [null, null, ["Upper Hungary", "UA Zakarpattia"]] }), /*fixo*/
-    ...perYear(100, 925, { r: { "CN Manchuria": "Balhae" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/ // conquistado pelos quitanos em 926
+    ...perYear(1, 1912, { m: [null, null, ["Hungary", "RS Vojvodina"]] }), /*fixo*/
+    ...perYear(1, 1912, { m: [null, null, ["Upper Hungary", "UA Zakarpattia"]] }), /*fixo*/
+    ...perYear(1, 925, { r: { "CN Manchuria": "Balhae" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/ // conquistado pelos quitanos em 926
     ...perYear(926, 928, { r: { "CN Manchuria": "Dongdan (reino vassalo dos quitanos)" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/ // transferido para Liaoyang em 929
-    ...perYear(100, 915, { r: { "CN Inner Mongolia": "Quitanos" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/ // Abaoji imperador em 916
-    ...perYear(100, 906, { r: { "CN Henan": "Dinastia Tang (domínio de Zhu Wen)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/ // Liang Posterior em 907
+    ...perYear(1, 915, { r: { "CN Inner Mongolia": "Quitanos" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/ // Abaoji imperador em 916
+    ...perYear(1, 906, { r: { "CN Henan": "Dinastia Tang (domínio de Zhu Wen)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/ // Liang Posterior em 907
     ...perYear(907, 919, { r: { "CN Henan": "Liang Posterior (Cinco Dinastias)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/
-    ...perYear(100, 919, { r: { "CN Shanxi": "Jin (Li Keyong e Li Cunxu)" }, f: { "CN Shanxi": "blank" }, o: { "CN Shanxi": null } }), /*fixo*/
-    ...perYear(100, 906, { r: { "CN Sichuan": "Sichuan (governadores da dinastia Tang)" }, f: { "CN Sichuan": "blank" }, o: { "CN Sichuan": null } }), /*fixo*/
+    ...perYear(1, 919, { r: { "CN Shanxi": "Jin (Li Keyong e Li Cunxu)" }, f: { "CN Shanxi": "blank" }, o: { "CN Shanxi": null } }), /*fixo*/
+    ...perYear(1, 906, { r: { "CN Sichuan": "Sichuan (governadores da dinastia Tang)" }, f: { "CN Sichuan": "blank" }, o: { "CN Sichuan": null } }), /*fixo*/
     ...perYear(907, 919, { r: { "CN Sichuan": "Shu Anterior" }, f: { "CN Sichuan": "blank" }, o: { "CN Sichuan": null } }), /*fixo*/ // Wang Jian imperador em 907
-    ...perYear(100, 901, { m: ["Huainan e Jiangxi (governadores da dinastia Tang)", "blank", ["CN Jiangnan", "CN Jiangxi"]], r: { "CN Jiangnan": "Huainan e Jiangxi (governadores da dinastia Tang)", "CN Jiangxi": "Huainan e Jiangxi (governadores da dinastia Tang)" }, o: { "CN Jiangnan": null } }), /*fixo*/
+    ...perYear(1, 901, { m: ["Huainan e Jiangxi (governadores da dinastia Tang)", "blank", ["CN Jiangnan", "CN Jiangxi"]], r: { "CN Jiangnan": "Huainan e Jiangxi (governadores da dinastia Tang)", "CN Jiangxi": "Huainan e Jiangxi (governadores da dinastia Tang)" }, o: { "CN Jiangnan": null } }), /*fixo*/
     ...perYear(902, 919, { m: ["Reino de Wu (Yang)", "blank", ["CN Jiangnan", "CN Jiangxi"]], r: { "CN Jiangnan": "Reino de Wu (Yang)", "CN Jiangxi": "Reino de Wu (Yang)" }, o: { "CN Jiangnan": null } }), /*fixo*/
-    ...perYear(100, 906, { r: { "CN Hunan": "Hunan (governadores da dinastia Tang)" }, f: { "CN Hunan": "blank" }, o: { "CN Hunan": null } }), /*fixo*/
+    ...perYear(1, 906, { r: { "CN Hunan": "Hunan (governadores da dinastia Tang)" }, f: { "CN Hunan": "blank" }, o: { "CN Hunan": null } }), /*fixo*/
     ...perYear(907, 919, { r: { "CN Hunan": "Reino de Chu (Ma)" }, f: { "CN Hunan": "blank" }, o: { "CN Hunan": null } }), /*fixo*/ // Ma Yin príncipe de Chu em 907
-    ...perYear(100, 906, { r: { "CN Zhejiang": "Zhejiang (governadores da dinastia Tang)" }, f: { "CN Zhejiang": "blank" }, o: { "CN Zhejiang": null } }), /*fixo*/
+    ...perYear(1, 906, { r: { "CN Zhejiang": "Zhejiang (governadores da dinastia Tang)" }, f: { "CN Zhejiang": "blank" }, o: { "CN Zhejiang": null } }), /*fixo*/
     ...perYear(907, 919, { r: { "CN Zhejiang": "Reino de Wuyue" }, f: { "CN Zhejiang": "blank" }, o: { "CN Zhejiang": null } }), /*fixo*/ // Qian Liu príncipe em 907
-    ...perYear(100, 908, { r: { "CN Fujian": "Fujian (governadores locais)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
+    ...perYear(1, 908, { r: { "CN Fujian": "Fujian (governadores locais)" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/
     ...perYear(909, 919, { r: { "CN Fujian": "Reino de Min" }, f: { "CN Fujian": "blank" }, o: { "CN Fujian": null } }), /*fixo*/ // Wang Shenzhi príncipe de Min em 909
-    ...perYear(100, 916, { m: ["Lingnan (governadores locais)", "blank", ["CN Guangdong", "CN Guangxi"]], r: { "CN Guangdong": "Lingnan (governadores locais)", "CN Guangxi": "Lingnan (governadores locais)" }, o: { "CN Guangdong": null } }), /*fixo*/
+    ...perYear(1, 916, { m: ["Lingnan (governadores locais)", "blank", ["CN Guangdong", "CN Guangxi"]], r: { "CN Guangdong": "Lingnan (governadores locais)", "CN Guangxi": "Lingnan (governadores locais)" }, o: { "CN Guangdong": null } }), /*fixo*/
     ...perYear(917, 917, { m: ["Grande Yue (Liu Yan)", "blank", ["CN Guangdong", "CN Guangxi"]], r: { "CN Guangdong": "Grande Yue (Liu Yan)", "CN Guangxi": "Grande Yue (Liu Yan)" }, o: { "CN Guangdong": null } }), /*fixo*/ // renomeado Han do Sul em 918
     ...perYear(918, 919, { m: ["Han do Sul", "blank", ["CN Guangdong", "CN Guangxi"]], r: { "CN Guangdong": "Han do Sul", "CN Guangxi": "Han do Sul" }, o: { "CN Guangdong": null } }), /*fixo*/
-    ...perYear(100, 919, { r: { "CN Hubei": "Jingnan (governadores locais)" }, f: { "CN Hubei": "blank" }, o: { "CN Hubei": null } }), /*fixo*/
-    ...perYear(100, 919, { r: { "CN Shaanxi": "Tangutes (Dingnan)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
-    ...perYear(100, 904, { r: { "French Indochina": "Vietnã (Tĩnh Hải quân, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Khúc Thừa Dụ em 905
-    ...perYear(100, 936, { r: { "Three Feudatories": "Yunnan (Nanzhao e reinos sucessores)" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/
+    ...perYear(1, 919, { r: { "CN Hubei": "Jingnan (governadores locais)" }, f: { "CN Hubei": "blank" }, o: { "CN Hubei": null } }), /*fixo*/
+    ...perYear(1, 919, { r: { "CN Shaanxi": "Tangutes (Dingnan)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
+    ...perYear(1, 904, { r: { "French Indochina": "Vietnã (Tĩnh Hải quân, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/ // Khúc Thừa Dụ em 905
+    ...perYear(1, 936, { r: { "Three Feudatories": "Yunnan (Nanzhao e reinos sucessores)" }, f: { "Three Feudatories": "blank" }, o: { "Three Feudatories": null } }), /*fixo*/
     ...perYear(878, 904, { m: ["Egito e Síria (Tulúnidas)", "blank", ["Egypt", "Egyptian Syria"]], r: { "Egypt": "Egito e Síria (Tulúnidas)", "Egyptian Syria": "Egito e Síria (Tulúnidas)" }, o: { "Egypt": null } }), /*fixo*/ // fim dos tulúnidas em 905
-    ...perYear(100, 908, { r: { "Tunisia": "Ifríquia (Aglábidas)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // fatímidas em 909
-    ...perYear(100, 908, { r: { "Algeria": "Magrebe central (Rustâmidas e tribos berberes)" }, f: { "Algeria": "blank" }, o: { "Algeria": null } }), /*fixo*/ // Tahert tomada pelos fatímidas em 909
-    ...perYear(100, 919, { r: { "Valencia": "Emirado de Córdoba" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
-    ...perYear(100, 909, { r: { "Spain": "Reino das Astúrias" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // capital em León desde 910
-    ...perYear(100, 910, { r: { "Lorraine": "Lotaríngia (Frância Oriental)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/
+    ...perYear(1, 908, { r: { "Tunisia": "Ifríquia (Aglábidas)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/ // fatímidas em 909
+    ...perYear(1, 908, { r: { "Algeria": "Magrebe central (Rustâmidas e tribos berberes)" }, f: { "Algeria": "blank" }, o: { "Algeria": null } }), /*fixo*/ // Tahert tomada pelos fatímidas em 909
+    ...perYear(1, 919, { r: { "Valencia": "Emirado de Córdoba" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
+    ...perYear(1, 909, { r: { "Spain": "Reino das Astúrias" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/ // capital em León desde 910
+    ...perYear(1, 910, { r: { "Lorraine": "Lotaríngia (Frância Oriental)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/
     ...perYear(911, 924, { r: { "Lorraine": "Lotaríngia (Frância Ocidental)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/ // Henrique I em 925
-    ...perYear(100, 919, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
-    ...perYear(100, 919, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
-    ...perYear(100, 919, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
-    ...perYear(100, 919, { r: { "Korea": "Coreia (Três Reinos Posteriores)" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/
-    ...perYear(100, 918, { r: {"Switzerland": "Suíça (terras da Frância Oriental)", "Valais": "Suíça (terras da Frância Oriental)", "Palatinate": "Renânia e Palatinado (estados da Frância Oriental)", "Rhine Left": "Renânia e Palatinado (estados da Frância Oriental)", "Grand Duchy of Hesse": "Hesse (condados da Frância Oriental)", "Electorate of Hesse": "Hesse (condados da Frância Oriental)", "Duchy of Nassau": "Nassau (terras da Frância Oriental)", "Grand Duchy of Oldenburg": "Oldemburgo (terras da Frância Oriental)", "Lippe": "Lippe (terras da Frância Oriental)", "Schaumburg-Lippe": "Schaumburg (terras da Frância Oriental)", "Waldeck": "Waldeck (terras da Frância Oriental)", "NRW": "Vestfália e Baixo Reno (estados da Frância Oriental)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
-    ...perYear(100, 944, { r: { "TR Diyarbakir": "Diyar Bakr (emires locais)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/ // buídas só desde 945
-    ...perYear(100, 1248, { r: { "Finland": "Tribos fínicas" }, f: { "Finland": "blank" }, o: { "Finland": null } }), /*fixo*/ // Finlândia Própria e Tavástia suecas desde 1249
-    ...perYear(100, 929, { r: { "Corsica": "Córsega (Marca da Toscana; ataques sarracenos)" }, f: { "Corsica": "blank" }, o: { "Corsica": null } }), /*fixo*/
+    ...perYear(1, 919, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
+    ...perYear(1, 919, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
+    ...perYear(1, 919, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
+    ...perYear(1, 919, { r: { "Korea": "Coreia (Três Reinos Posteriores)" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/
+    ...perYear(1, 918, { r: {"Switzerland": "Suíça (terras da Frância Oriental)", "Valais": "Suíça (terras da Frância Oriental)", "Palatinate": "Renânia e Palatinado (estados da Frância Oriental)", "Rhine Left": "Renânia e Palatinado (estados da Frância Oriental)", "Grand Duchy of Hesse": "Hesse (condados da Frância Oriental)", "Electorate of Hesse": "Hesse (condados da Frância Oriental)", "Duchy of Nassau": "Nassau (terras da Frância Oriental)", "Grand Duchy of Oldenburg": "Oldemburgo (terras da Frância Oriental)", "Lippe": "Lippe (terras da Frância Oriental)", "Schaumburg-Lippe": "Schaumburg (terras da Frância Oriental)", "Waldeck": "Waldeck (terras da Frância Oriental)", "NRW": "Vestfália e Baixo Reno (estados da Frância Oriental)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
+    ...perYear(1, 944, { r: { "TR Diyarbakir": "Diyar Bakr (emires locais)" }, f: { "TR Diyarbakir": "blank" }, o: { "TR Diyarbakir": null } }), /*fixo*/ // buídas só desde 945
+    ...perYear(1, 1248, { r: { "Finland": "Tribos fínicas" }, f: { "Finland": "blank" }, o: { "Finland": null } }), /*fixo*/ // Finlândia Própria e Tavástia suecas desde 1249
+    ...perYear(1, 929, { r: { "Corsica": "Córsega (Marca da Toscana; ataques sarracenos)" }, f: { "Corsica": "blank" }, o: { "Corsica": null } }), /*fixo*/
     ...perYear(930, 1076, { r: { "Corsica": "Córsega (senhores locais e marqueses da Toscana)" }, f: { "Corsica": "blank" }, o: { "Corsica": null } }), /*fixo*/
     ...perYear(1077, 1194, { r: { "Corsica": "Córsega (papado e Pisa)" }, f: { "Corsica": "blank" }, o: { "Corsica": null } }), /*fixo*/ // legado papal em 1077; juízes pisanos
     ...perYear(1195, 1297, { r: { "Corsica": "Córsega (disputada entre Pisa, Gênova e senhores locais)" }, f: { "Corsica": "blank" }, o: { "Corsica": null } }), /*fixo*/ // Gênova toma Bonifacio em 1195
     ...perYear(1298, 1346, { r: { "Corsica": "Córsega (reino concedido a Aragão; senhores locais)" }, f: { "Corsica": "blank" }, o: { "Corsica": null } }), /*fixo*/ // Terra di Comune oferece a soberania a Gênova em 1347
-    ...perYear(100, 887, { r: { "Savoy and Nice": "Saboia e Nice (reinos francos)" }, f: { "Savoy and Nice": "blank" }, o: { "Savoy and Nice": null } }), /*fixo*/
+    ...perYear(1, 887, { r: { "Savoy and Nice": "Saboia e Nice (reinos francos)" }, f: { "Savoy and Nice": "blank" }, o: { "Savoy and Nice": null } }), /*fixo*/
     ...perYear(888, 1002, { r: { "Savoy and Nice": "Saboia e Nice (reinos da Borgonha e da Provença)" }, f: { "Savoy and Nice": "blank" }, o: { "Savoy and Nice": null } }), /*fixo*/
     ...perYear(1003, 1091, { r: { "Savoy and Nice": "Condado de Saboia" }, f: { "Savoy and Nice": "blank" }, o: { "Savoy and Nice": null } }), /*fixo*/ // Humberto I; Turim herdada em 1091
-    ...perYear(100, 1156, { r: { "Altmark": "Altmark (terras saxãs)" }, f: { "Altmark": "blank" }, o: { "Altmark": null } }), /*fixo*/
+    ...perYear(1, 1156, { r: { "Altmark": "Altmark (terras saxãs)" }, f: { "Altmark": "blank" }, o: { "Altmark": null } }), /*fixo*/
     ...perYear(866, 926, { r: { "United Kingdom of Great Britain and Ireland": "Inglaterra (reinos anglo-saxões e Danelaw)" }, f: { "United Kingdom of Great Britain and Ireland": "blank" }, o: { "United Kingdom of Great Britain and Ireland": null } }), /*fixo*/ // Eamont Bridge, 12/jul/927
-    ...perYear(100, 865, { r: { "United Kingdom of Great Britain and Ireland": "Inglaterra (reinos anglo-saxões)" }, f: { "United Kingdom of Great Britain and Ireland": "blank" }, o: { "United Kingdom of Great Britain and Ireland": null } }), /*fixo*/
-    ...perYear(100, 873, { r: { "Iceland": "Islândia (desabitada)" }, f: { "Iceland": "blank" }, o: { "Iceland": null } }), /*fixo*/ // colonização desde 874
+    ...perYear(1, 865, { r: { "United Kingdom of Great Britain and Ireland": "Inglaterra (reinos anglo-saxões)" }, f: { "United Kingdom of Great Britain and Ireland": "blank" }, o: { "United Kingdom of Great Britain and Ireland": null } }), /*fixo*/
+    ...perYear(1, 873, { r: { "Iceland": "Islândia (desabitada)" }, f: { "Iceland": "blank" }, o: { "Iceland": null } }), /*fixo*/ // colonização desde 874
     ...perYear(874, 929, { r: { "Iceland": "Islândia (colonos nórdicos)" }, f: { "Iceland": "blank" }, o: { "Iceland": null } }), /*fixo*/ // Althing em 930
     ...perYear(892, 899, { r: { "Korea": "Coreia (Silla e revolta de Gyeon Hwon)" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/ // Gyeon Hwon toma Mujinju em 892
-    ...perYear(100, 891, { r: { "Korea": "Silla Unificada" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/
+    ...perYear(1, 891, { r: { "Korea": "Silla Unificada" }, f: { "Korea": "blank" }, o: { "Korea": null } }), /*fixo*/
     ...perYear(890, 894, { r: { "Hungary": "Bacia dos Cárpatos (Bulgária, Frância Oriental e Grande Morávia)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
     ...perYear(895, 899, { r: { "Hungary": "Bacia dos Cárpatos (conquista magiar)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
     ...perYear(833, 906, { r: { "CZ Moravia": "Grande Morávia" }, f: { "CZ Moravia": "blank" }, o: { "CZ Moravia": null } }), /*fixo*/
-    ...perYear(100, 832, { r: { "CZ Moravia": "Morávia (Principado da Morávia)" }, f: { "CZ Moravia": "blank" }, o: { "CZ Moravia": null } }), /*fixo*/
+    ...perYear(1, 832, { r: { "CZ Moravia": "Morávia (Principado da Morávia)" }, f: { "CZ Moravia": "blank" }, o: { "CZ Moravia": null } }), /*fixo*/
     ...perYear(878, 899, { m: ["Egito e Síria (Tulúnidas)", "blank", ["Egypt", "Egyptian Syria"]], r: { "Egypt": "Egito e Síria (Tulúnidas)", "Egyptian Syria": "Egito e Síria (Tulúnidas)" }, o: { "Egypt": null } }), /*fixo*/ // Síria tomada em 878
     ...perYear(890, 899, { r: { "CN Henan": "Dinastia Tang (governadores militares rivais)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/
     ...perYear(890, 899, { r: { "CN Shanxi": "Hedong (Li Keyong)" }, f: { "CN Shanxi": "blank" }, o: { "CN Shanxi": null } }), /*fixo*/
@@ -100485,12 +100485,12 @@ export const EVENTS = {
     ...perYear(890, 899, { r: { "CN Hubei": "Jingnan (governadores locais)" }, f: { "CN Hubei": "blank" }, o: { "CN Hubei": null } }), /*fixo*/
     ...perYear(890, 899, { r: { "CN Shaanxi": "Tangutes (Dingnan)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(890, 899, { r: { "French Indochina": "Vietnã (Tĩnh Hải quân, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
-    ...perYear(100, 925, { r: { "CN Manchuria": "Balhae" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/
-    ...perYear(100, 915, { r: { "CN Inner Mongolia": "Quitanos" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/
-    ...perYear(100, 908, { r: { "Tunisia": "Ifríquia (Aglábidas)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/
-    ...perYear(100, 908, { r: { "Algeria": "Magrebe central (Rustâmidas e tribos berberes)" }, f: { "Algeria": "blank" }, o: { "Algeria": null } }), /*fixo*/
-    ...perYear(100, 919, { r: { "Valencia": "Emirado de Córdoba" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
-    ...perYear(100, 909, { r: { "Spain": "Reino das Astúrias" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/
+    ...perYear(1, 925, { r: { "CN Manchuria": "Balhae" }, f: { "CN Manchuria": "blank" }, o: { "CN Manchuria": null } }), /*fixo*/
+    ...perYear(1, 915, { r: { "CN Inner Mongolia": "Quitanos" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/
+    ...perYear(1, 908, { r: { "Tunisia": "Ifríquia (Aglábidas)" }, f: { "Tunisia": "blank" }, o: { "Tunisia": null } }), /*fixo*/
+    ...perYear(1, 908, { r: { "Algeria": "Magrebe central (Rustâmidas e tribos berberes)" }, f: { "Algeria": "blank" }, o: { "Algeria": null } }), /*fixo*/
+    ...perYear(1, 919, { r: { "Valencia": "Emirado de Córdoba" }, f: { "Valencia": "blank" }, o: { "Valencia": null } }), /*fixo*/
+    ...perYear(1, 909, { r: { "Spain": "Reino das Astúrias" }, f: { "Spain": "blank" }, o: { "Spain": null } }), /*fixo*/
     ...perYear(890, 894, { r: { "Lorraine": "Lotaríngia (Frância Oriental)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/
     ...perYear(895, 899, { r: { "Lorraine": "Reino da Lotaríngia (Zwentibold)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/ // Zwentibold rei 895–900
     ...perYear(890, 899, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
@@ -100499,57 +100499,57 @@ export const EVENTS = {
     ...perYear(890, 892, { m: ["Império Búlgaro", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro", "Kosovo and Macedonia": "Império Búlgaro", "MK North": "Império Búlgaro", "Serbia 1878 gains": "Império Búlgaro" }, o: { "Bulgaria": null } }), /*fixo*/ // Simeão I desde 893
     ...perYear(893, 899, { m: ["Império Búlgaro (Simeão I)", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro (Simeão I)", "Kosovo and Macedonia": "Império Búlgaro (Simeão I)", "MK North": "Império Búlgaro (Simeão I)", "Serbia 1878 gains": "Império Búlgaro (Simeão I)" }, o: { "Bulgaria": null } }), /*fixo*/
     ...perYear(890, 899, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
-    ...perYear(100, 924, { r: { "HR Croatia": "Ducado da Croácia" }, f: { "HR Croatia": "blank" }, o: { "HR Croatia": null } }), /*fixo*/
+    ...perYear(1, 924, { r: { "HR Croatia": "Ducado da Croácia" }, f: { "HR Croatia": "blank" }, o: { "HR Croatia": null } }), /*fixo*/
     ...perYear(890, 899, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
     ...perYear(890, 899, { r: {"Switzerland": "Suíça (terras da Frância Oriental)", "Valais": "Suíça (terras da Frância Oriental)", "Palatinate": "Renânia e Palatinado (estados da Frância Oriental)", "Rhine Left": "Renânia e Palatinado (estados da Frância Oriental)", "Grand Duchy of Hesse": "Hesse (condados da Frância Oriental)", "Electorate of Hesse": "Hesse (condados da Frância Oriental)", "Duchy of Nassau": "Nassau (terras da Frância Oriental)", "Grand Duchy of Oldenburg": "Oldemburgo (terras da Frância Oriental)", "Lippe": "Lippe (terras da Frância Oriental)", "Schaumburg-Lippe": "Schaumburg (terras da Frância Oriental)", "Waldeck": "Waldeck (terras da Frância Oriental)", "NRW": "Vestfália e Baixo Reno (estados da Frância Oriental)", "Tyrol": "Tirol (Ducado da Baviera)", "Gorizia": "Gorízia (Reino da Itália)"} }), /*fixo*/
-    ...perYear(100, 842, { r: { "Alsace-Lorraine": "Alsácia e Metz (Império Carolíngio)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
+    ...perYear(1, 842, { r: { "Alsace-Lorraine": "Alsácia e Metz (Império Carolíngio)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
     ...perYear(843, 961, { r: { "Alsace-Lorraine": "Alsácia e Metz (reinos francos)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
     ...perYear(962, 1551, { r: { "Alsace-Lorraine": "Alsácia e Metz (Sacro Império)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/
     ...perYear(1552, 1647, { r: { "Alsace-Lorraine": "Alsácia (Sacro Império) e Metz (França)" }, f: { "Alsace-Lorraine": "blank" }, o: { "Alsace-Lorraine": null } }), /*fixo*/ // Três Bispados ocupados em 1552; Alsácia à França em Vestfália (1648)
-    ...perYear(100, 887, { r: { "Franche-Comte": "Franco-Condado (reinos francos)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
+    ...perYear(1, 887, { r: { "Franche-Comte": "Franco-Condado (reinos francos)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
     ...perYear(888, 981, { r: { "Franche-Comte": "Franco-Condado (Reino da Borgonha)" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
     ...perYear(982, 1383, { r: { "Franche-Comte": "Condado da Borgonha" }, f: { "Franche-Comte": "blank" }, o: { "Franche-Comte": null } }), /*fixo*/
     ...perYear(911, 1203, { r: { "Normandy": "Ducado da Normandia" }, f: { "Normandy": "blank" }, o: { "Normandy": null } }), /*fixo*/ // Saint-Clair-sur-Epte (911); conquistada por Filipe II em 1204
-    ...perYear(100, 1171, { r: { "Roussillon": "Condado de Rossilhão" }, f: { "Roussillon": "blank" }, o: { "Roussillon": null } }), /*fixo*/
-    ...perYear(100, 1130, { r: { "Thuringian states": "Turíngia (terras francas)" }, f: { "Thuringian states": "blank" }, o: { "Thuringian states": null } }), /*fixo*/
-    ...perYear(100, 1211, { r: { "Anhalt": "Anhalt (terras saxãs)" }, f: { "Anhalt": "blank" }, o: { "Anhalt": null } }), /*fixo*/
-    ...perYear(100, 1179, { r: { "Bremen-Verden": "Bremen e Verden (terras saxãs)" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // principado eclesiástico desde 1180
-    ...perYear(100, 1212, { r: { "Salzburg": "Arcebispado de Salzburgo" }, f: { "Salzburg": "blank" }, o: { "Salzburg": null } }), /*fixo*/
-    ...perYear(100, 887, { r: { "Geneva": "Genebra (reinos francos)" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/
+    ...perYear(1, 1171, { r: { "Roussillon": "Condado de Rossilhão" }, f: { "Roussillon": "blank" }, o: { "Roussillon": null } }), /*fixo*/
+    ...perYear(1, 1130, { r: { "Thuringian states": "Turíngia (terras francas)" }, f: { "Thuringian states": "blank" }, o: { "Thuringian states": null } }), /*fixo*/
+    ...perYear(1, 1211, { r: { "Anhalt": "Anhalt (terras saxãs)" }, f: { "Anhalt": "blank" }, o: { "Anhalt": null } }), /*fixo*/
+    ...perYear(1, 1179, { r: { "Bremen-Verden": "Bremen e Verden (terras saxãs)" }, f: { "Bremen-Verden": "blank" }, o: { "Bremen-Verden": null } }), /*fixo*/ // principado eclesiástico desde 1180
+    ...perYear(1, 1212, { r: { "Salzburg": "Arcebispado de Salzburgo" }, f: { "Salzburg": "blank" }, o: { "Salzburg": null } }), /*fixo*/
+    ...perYear(1, 887, { r: { "Geneva": "Genebra (reinos francos)" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/
     ...perYear(888, 1031, { r: { "Geneva": "Genebra (Reino da Borgonha)" }, f: { "Geneva": "blank" }, o: { "Geneva": null } }), /*fixo*/
-    ...perYear(100, 921, { r: { "Belgium": "Países Baixos (terras francas e frísias)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/
-    ...perYear(100, 949, { r: { "Duchy of Modena": "Ferrara, Módena e Reggio (Reino da Itália)" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/ // Canossa desde meados do séc. X
-    ...perYear(100, 901, { r: { "Majorca": "Maiorca (cristã)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/ // conquistada por Córdoba em 902
-    ...perYear(100, 901, { r: { "Minorca": "Minorca (cristã)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), /*fixo*/
+    ...perYear(1, 921, { r: { "Belgium": "Países Baixos (terras francas e frísias)" }, f: { "Belgium": "blank" }, o: { "Belgium": null } }), /*fixo*/
+    ...perYear(1, 949, { r: { "Duchy of Modena": "Ferrara, Módena e Reggio (Reino da Itália)" }, f: { "Duchy of Modena": "blank" }, o: { "Duchy of Modena": null } }), /*fixo*/ // Canossa desde meados do séc. X
+    ...perYear(1, 901, { r: { "Majorca": "Maiorca (cristã)" }, f: { "Majorca": "blank" }, o: { "Majorca": null } }), /*fixo*/ // conquistada por Córdoba em 902
+    ...perYear(1, 901, { r: { "Minorca": "Minorca (cristã)" }, f: { "Minorca": "blank" }, o: { "Minorca": null } }), /*fixo*/
     ...perYear(843, 986, { r: { "France": "Frância Ocidental" }, f: { "France": "blank" }, o: { "France": null } }), /*fixo*/ // Hugo Capeto rei em 987
     ...perYear(890, 927, { r: { "FR Provence": "Reino da Provença (Luís, o Cego)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
     ...perYear(888, 889, { r: { "FR Provence": "Provença (regência de Ermengarda)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
     ...perYear(879, 887, { r: { "FR Provence": "Reino da Provença (Bosão)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
-    ...perYear(100, 966, { r: { "Hejaz": "Hejaz (Meca e Medina)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // Xerifado de Meca desde 967
-    ...perYear(100, 898, { r: { "Bahrain": "Bahrein (tribos árabes)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // Qarmatas desde 899
-    ...perYear(100, 898, { r: { "Hasa": "Al-Hasa e Qatif (tribos árabes)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
-    ...perYear(100, 818, { r: { "North Yemen": "Iêmen (governadores abássidas)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
+    ...perYear(1, 966, { r: { "Hejaz": "Hejaz (Meca e Medina)" }, f: { "Hejaz": "blank" }, o: { "Hejaz": null } }), /*fixo*/ // Xerifado de Meca desde 967
+    ...perYear(1, 898, { r: { "Bahrain": "Bahrein (tribos árabes)" }, f: { "Bahrain": "blank" }, o: { "Bahrain": null } }), /*fixo*/ // Qarmatas desde 899
+    ...perYear(1, 898, { r: { "Hasa": "Al-Hasa e Qatif (tribos árabes)" }, f: { "Hasa": "blank" }, o: { "Hasa": null } }), /*fixo*/
+    ...perYear(1, 818, { r: { "North Yemen": "Iêmen (governadores abássidas)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
     ...perYear(819, 846, { r: { "North Yemen": "Iêmen (Ziyádidas e governadores abássidas)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/
     ...perYear(847, 896, { r: { "North Yemen": "Iêmen (Ziyádidas, Yufíridas e outros governantes)" }, f: { "North Yemen": "blank" }, o: { "North Yemen": null } }), /*fixo*/ // imamato zaidita desde 897
-    ...perYear(100, 884, { r: { "Erivan": "Principado da Armênia (Califado Abássida)" }, f: { "Erivan": "blank" }, o: { "Erivan": null } }), /*fixo*/ // Ashot I rei em 885
-    ...perYear(100, 841, { r: { "Tibet": "Império Tibetano" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
+    ...perYear(1, 884, { r: { "Erivan": "Principado da Armênia (Califado Abássida)" }, f: { "Erivan": "blank" }, o: { "Erivan": null } }), /*fixo*/ // Ashot I rei em 885
+    ...perYear(1, 841, { r: { "Tibet": "Império Tibetano" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
     ...perYear(842, 1246, { r: { "Tibet": "Tibete (era da fragmentação)" }, f: { "Tibet": "blank" }, o: { "Tibet": null } }), /*fixo*/
-    ...perYear(100, 1279, { r: { "New Zealand": "Ilhas desabitadas" }, f: { "New Zealand": "blank" }, o: { "New Zealand": null } }), /*fixo*/
-    ...perYear(100, 1199, { r: { "Ezo": "Ezo (culturas Satsumon e Okhotsk)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
-    ...perYear(100, 1069, { r: { "Bengal Subah": "Bengala (Império Pala e reinos locais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/
-    ...perYear(100, 947, { r: { "IN Malwa": "Malwa (Paramaras, vassalos dos Rashtrakutas)" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
+    ...perYear(1, 1279, { r: { "New Zealand": "Ilhas desabitadas" }, f: { "New Zealand": "blank" }, o: { "New Zealand": null } }), /*fixo*/
+    ...perYear(1, 1199, { r: { "Ezo": "Ezo (culturas Satsumon e Okhotsk)" }, f: { "Ezo": "blank" }, o: { "Ezo": null } }), /*fixo*/
+    ...perYear(1, 1069, { r: { "Bengal Subah": "Bengala (Império Pala e reinos locais)" }, f: { "Bengal Subah": "blank" }, o: { "Bengal Subah": null } }), /*fixo*/
+    ...perYear(1, 947, { r: { "IN Malwa": "Malwa (Paramaras, vassalos dos Rashtrakutas)" }, f: { "IN Malwa": "blank" }, o: { "IN Malwa": null } }), /*fixo*/
     ...perYear(880, 893, { r: { "CN Shaanxi": "Gansu e Ningxia (tangutes, tibetanos e circuito de Guiyi)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(894, 1027, { r: { "CN Shaanxi": "Gansu e Ningxia (tangutes, uigures de Ganzhou e circuito de Guiyi)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(880, 894, { m: ["Canato Cázaro (magiares a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (magiares a oeste)", "RU Nogai": "Canato Cázaro (magiares a oeste)", "Crimea": "Canato Cázaro (magiares a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/
     ...perYear(895, 959, { m: ["Canato Cázaro (pechenegues a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (pechenegues a oeste)", "RU Nogai": "Canato Cázaro (pechenegues a oeste)", "Crimea": "Canato Cázaro (pechenegues a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/
     ...perYear(880, 894, { r: { "Romania": "Moldávia (magiares de Etelköz)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
-    ...perYear(100, 894, { r: { "Wallachia": "Valáquia (Império Búlgaro)" }, f: { "Wallachia": "blank" }, o: { "Wallachia": null } }), /*fixo*/
-    ...perYear(100, 842, { r: { "Kingdom of Bavaria": "Baviera (Império Carolíngio)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/
+    ...perYear(1, 894, { r: { "Wallachia": "Valáquia (Império Búlgaro)" }, f: { "Wallachia": "blank" }, o: { "Wallachia": null } }), /*fixo*/
+    ...perYear(1, 842, { r: { "Kingdom of Bavaria": "Baviera (Império Carolíngio)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/
     ...perYear(843, 906, { r: { "Kingdom of Bavaria": "Baviera (Frância Oriental)" }, f: { "Kingdom of Bavaria": "blank" }, o: { "Kingdom of Bavaria": null } }), /*fixo*/ // ducado de Arnulfo desde 907
-    ...perYear(100, 906, { r: { "Tyrol": "Tirol (Baviera)" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/
-    ...perYear(100, 906, { r: { "Austria Hungary": "Áustria (Marca Oriental da Baviera)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // magiares a leste do Enns após Pressburg (907)
-    ...perYear(100, 871, { r: { "Norway": "Noruega (pequenos reinos)" }, f: { "Norway": "blank" }, o: { "Norway": null } }), /*fixo*/ // Hafrsfjord, c. 872
-    ...perYear(100, 869, { r: { "Bohemia": "Boêmia (tribos eslavas)" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Bořivoj I duque c. 870
+    ...perYear(1, 906, { r: { "Tyrol": "Tirol (Baviera)" }, f: { "Tyrol": "blank" }, o: { "Tyrol": null } }), /*fixo*/
+    ...perYear(1, 906, { r: { "Austria Hungary": "Áustria (Marca Oriental da Baviera)" }, f: { "Austria Hungary": "blank" }, o: { "Austria Hungary": null } }), /*fixo*/ // magiares a leste do Enns após Pressburg (907)
+    ...perYear(1, 871, { r: { "Norway": "Noruega (pequenos reinos)" }, f: { "Norway": "blank" }, o: { "Norway": null } }), /*fixo*/ // Hafrsfjord, c. 872
+    ...perYear(1, 869, { r: { "Bohemia": "Boêmia (tribos eslavas)" }, f: { "Bohemia": "blank" }, o: { "Bohemia": null } }), /*fixo*/ // Bořivoj I duque c. 870
     ...perYear(880, 889, { r: { "Hungary": "Bacia dos Cárpatos (Bulgária, Frância Oriental e Grande Morávia)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
     ...perYear(880, 883, { r: { "CN Henan": "Dinastia Tang (rebelião de Huang Chao)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/ // Huang Chao morto em 884
     ...perYear(884, 889, { r: { "CN Henan": "Dinastia Tang (governadores militares rivais)" }, f: { "CN Henan": "blank" }, o: { "CN Henan": null } }), /*fixo*/
@@ -100574,72 +100574,72 @@ export const EVENTS = {
     ...perYear(880, 881, { r: { "Smolensk": "Smolensk (krivichos)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
     ...perYear(880, 883, { r: { "Chernihiv": "Severianos (tributários dos cázaros)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/ // submetidos por Oleg em 884
     ...perYear(880, 881, { r: { "Russian Empire": "Rostov (Rus de Novgorod)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/
-    ...perYear(100, 883, { r: { "RU Ryazan": "Riazã e Murom (eslavos orientais e povos fínicos)" }, f: { "RU Ryazan": "blank" }, o: { "RU Ryazan": null } }), /*fixo*/
-    ...perYear(100, 1858, { r: { "RU N Caucasus": "Cáucaso do Norte (povos das montanhas e Daguestão)" }, f: { "RU N Caucasus": "blank" }, o: { "RU N Caucasus": null } }), /*fixo*/
+    ...perYear(1, 883, { r: { "RU Ryazan": "Riazã e Murom (eslavos orientais e povos fínicos)" }, f: { "RU Ryazan": "blank" }, o: { "RU Ryazan": null } }), /*fixo*/
+    ...perYear(1, 1858, { r: { "RU N Caucasus": "Cáucaso do Norte (povos das montanhas e Daguestão)" }, f: { "RU N Caucasus": "blank" }, o: { "RU N Caucasus": null } }), /*fixo*/
     { y: 1859, /*fixo*/ m: [null, null, ["Russian Empire", "RU N Caucasus"]] }, // Imamato do Cáucaso rendido em 1859
-    ...perYear(100, 1863, { r: { "RU Circassia": "Circássia (adigues)" }, f: { "RU Circassia": "blank" }, o: { "RU Circassia": null } }), /*fixo*/
+    ...perYear(1, 1863, { r: { "RU Circassia": "Circássia (adigues)" }, f: { "RU Circassia": "blank" }, o: { "RU Circassia": null } }), /*fixo*/
     { y: 1864, /*fixo*/ m: [null, null, ["Russian Empire", "RU Circassia"]] }, // fim da guerra russo-circassiana, 1864
-    ...perYear(100, 1556, { m: [null, null, ["RU Nogai", "RU Kuban"]] }), /*fixo*/
+    ...perYear(1, 1556, { m: [null, null, ["RU Nogai", "RU Kuban"]] }), /*fixo*/
     ...perYear(1557, 1782, { r: { "RU Kuban": "Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)" }, f: { "RU Kuban": "blank" }, o: { "RU Kuban": null } }), /*fixo*/
     { y: 1783, /*fixo*/ m: [null, null, ["Russian Empire", "RU Kuban"]] }, // anexação da Crimeia e do Kuban, 1783
-    ...perYear(100, 1502, { m: [null, null, ["Chernihiv", "RU Severia"]] }), /*fixo*/
+    ...perYear(1, 1502, { m: [null, null, ["Chernihiv", "RU Severia"]] }), /*fixo*/
     { y: 1503, /*fixo*/ m: [null, null, ["Russian Empire", "RU Severia"]] }, // trégua de 1503
-    ...perYear(100, 1238, { r: { "RU Chernozem": "Estepe do Alto Don" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
+    ...perYear(1, 1238, { r: { "RU Chernozem": "Estepe do Alto Don" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
     ...perYear(1239, 1501, { r: { "RU Chernozem": "Estepe do Alto Don (Horda de Ouro)" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
     ...perYear(1502, 1584, { r: { "RU Chernozem": "Campos Selvagens (estepe)" }, f: { "RU Chernozem": "blank" }, o: { "RU Chernozem": null } }), /*fixo*/
     { y: 1585, /*fixo*/ m: [null, null, ["Russian Empire", "RU Chernozem"]] }, // Voronej fundada em 1585
-    ...perYear(100, 1551, { m: [null, null, ["RU Kazan", "RU Middle Volga"]] }), /*fixo*/
+    ...perYear(1, 1551, { m: [null, null, ["RU Kazan", "RU Middle Volga"]] }), /*fixo*/
     { y: 1552, /*fixo*/ m: [null, null, ["Russian Empire", "RU Middle Volga"]] },
     ...perYear(1247, 1484, { r: { "RU Tver": "Principado de Tver" }, f: { "RU Tver": "blank" }, o: { "RU Tver": null } }), /*fixo*/
     { y: 1485, /*fixo*/ m: [null, null, ["Russian Empire", "RU Tver"]] }, // anexado por Ivã III em 1485
     ...perYear(884, 1128, { m: [null, null, ["Chernihiv", "RU Ryazan"]] }), /*fixo*/
     ...perYear(1129, 1520, { r: { "RU Ryazan": "Principado de Riazã" }, f: { "RU Ryazan": "blank" }, o: { "RU Ryazan": null } }), /*fixo*/
     { y: 1521, /*fixo*/ m: [null, null, ["Russian Empire", "RU Ryazan"]] }, // anexado por Vasili III em 1521
-    ...perYear(100, 1477, { m: [null, null, ["RU Novgorod", "RU Ingria"]] }), /*fixo*/ // terra de Novgorod
-    ...perYear(100, 1710, { r: { "North Kurils": "Curilas do Norte (ainus)" }, f: { "North Kurils": "blank" }, o: { "North Kurils": null } }), /*fixo*/
-    ...perYear(100, 1471, { r: { "RU Urals": "Pérmia e Urais (povos fino-úgricos)" }, f: { "RU Urals": "blank" }, o: { "RU Urals": null } }), /*fixo*/
+    ...perYear(1, 1477, { m: [null, null, ["RU Novgorod", "RU Ingria"]] }), /*fixo*/ // terra de Novgorod
+    ...perYear(1, 1710, { r: { "North Kurils": "Curilas do Norte (ainus)" }, f: { "North Kurils": "blank" }, o: { "North Kurils": null } }), /*fixo*/
+    ...perYear(1, 1471, { r: { "RU Urals": "Pérmia e Urais (povos fino-úgricos)" }, f: { "RU Urals": "blank" }, o: { "RU Urals": null } }), /*fixo*/
     ...perYear(1472, 1581, { r: { "RU Urals": "Pérmia e Urais (Moscou, Canato da Sibéria e povos locais)" }, f: { "RU Urals": "blank" }, o: { "RU Urals": null } }), /*fixo*/ // Grande Pérmia anexada em 1472
     { y: 1582, /*fixo*/ m: [null, null, ["Russian Empire", "RU Urals"]] },
-    ...perYear(100, 1135, { r: { "RU North": "Norte da Rússia (povos fínicos e sami)" }, f: { "RU North": "blank" }, o: { "RU North": null } }), /*fixo*/
+    ...perYear(1, 1135, { r: { "RU North": "Norte da Rússia (povos fínicos e sami)" }, f: { "RU North": "blank" }, o: { "RU North": null } }), /*fixo*/
     ...perYear(1136, 1477, { m: [null, null, ["RU Novgorod", "RU North"]] }), /*fixo*/
     { y: 1478, /*fixo*/ m: [null, null, ["Russian Empire", "RU North"]] },
-    ...perYear(100, 1755, { r: { "RU Altai": "Altai (povos turcos e mongóis)" }, f: { "RU Altai": "blank" }, o: { "RU Altai": null } }), /*fixo*/
+    ...perYear(1, 1755, { r: { "RU Altai": "Altai (povos turcos e mongóis)" }, f: { "RU Altai": "blank" }, o: { "RU Altai": null } }), /*fixo*/
     { y: 1756, /*fixo*/ m: [null, null, ["Russian Empire", "RU Altai"]] },
-    ...perYear(100, 1347, { m: [null, null, ["RU Novgorod", "RU Pskov"]] }), /*fixo*/
+    ...perYear(1, 1347, { m: [null, null, ["RU Novgorod", "RU Pskov"]] }), /*fixo*/
     ...perYear(1348, 1509, { r: { "RU Pskov": "República de Pskov" }, f: { "RU Pskov": "blank" }, o: { "RU Pskov": null } }), /*fixo*/ // Bolotovo, 1348
     { y: 1510, /*fixo*/ m: [null, null, ["Russian Empire", "RU Pskov"]] }, // anexada por Vasili III em 1510
-    ...perYear(100, 1197, { r: { "Umbria": "Ducado de Espoleto" }, f: { "Umbria": "blank" }, o: { "Umbria": null } }), /*fixo*/ // submetido ao papa em 1198
-    ...perYear(100, 1207, { r: { "Swedish Baltic": "Estônia (estonianos)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/
+    ...perYear(1, 1197, { r: { "Umbria": "Ducado de Espoleto" }, f: { "Umbria": "blank" }, o: { "Umbria": null } }), /*fixo*/ // submetido ao papa em 1198
+    ...perYear(1, 1207, { r: { "Swedish Baltic": "Estônia (estonianos)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/
     ...perYear(1208, 1226, { r: { "Swedish Baltic": "Estônia (cruzadas livoniana e dinamarquesa)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/ // Lyndanisse (1219)
     ...perYear(1238, 1346, { r: { "Swedish Baltic": "Estônia (Ducado da Estônia dinamarquês e bispado de Dorpat)" }, f: { "Swedish Baltic": "blank" }, o: { "Swedish Baltic": null } }), /*fixo*/ // Stensby (1238); vendida à Ordem Teutônica em 1346
-    ...perYear(100, 1266, { r: { "Courland": "Curlândia e Semigália (curonianos e semigálios)" }, f: { "Courland": "blank" }, o: { "Courland": null } }), /*fixo*/ // Curlândia submetida em 1267
-    ...perYear(100, 1360, { r: { "SE Gotland": "Gotlândia (gutes)" }, f: { "SE Gotland": "blank" }, o: { "SE Gotland": null } }), /*fixo*/ // Valdemar IV toma Visby em 1361
-    ...perYear(100, 1177, { r: { "SE Jamtland": "Jämtland (jamtes)" }, f: { "SE Jamtland": "blank" }, o: { "SE Jamtland": null } }), /*fixo*/
+    ...perYear(1, 1266, { r: { "Courland": "Curlândia e Semigália (curonianos e semigálios)" }, f: { "Courland": "blank" }, o: { "Courland": null } }), /*fixo*/ // Curlândia submetida em 1267
+    ...perYear(1, 1360, { r: { "SE Gotland": "Gotlândia (gutes)" }, f: { "SE Gotland": "blank" }, o: { "SE Gotland": null } }), /*fixo*/ // Valdemar IV toma Visby em 1361
+    ...perYear(1, 1177, { r: { "SE Jamtland": "Jämtland (jamtes)" }, f: { "SE Jamtland": "blank" }, o: { "SE Jamtland": null } }), /*fixo*/
     ...perYear(1178, 1644, { m: [null, null, ["Norway", "SE Jamtland"]] }), /*fixo*/ // Jämtland norueguesa desde Sverre; sueca em Brömsebro (1645)
-    ...perYear(100, 1056, { r: { "Pegu": "Baixa Birmânia (reinos mons, como Thaton)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Anawrahta toma Thaton em 1057
-    ...perYear(100, 969, { r: { "Sweden–Norway": "Suécia (suíones e gautas)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
-    ...perYear(100, 1066, { r: { "GB Wales": "Gales (reinos galeses)" }, f: { "GB Wales": "blank" }, o: { "GB Wales": null } }), /*fixo*/
+    ...perYear(1, 1056, { r: { "Pegu": "Baixa Birmânia (reinos mons, como Thaton)" }, f: { "Pegu": "blank" }, o: { "Pegu": null } }), /*fixo*/ // Anawrahta toma Thaton em 1057
+    ...perYear(1, 969, { r: { "Sweden–Norway": "Suécia (suíones e gautas)" }, f: { "Sweden–Norway": "blank" }, o: { "Sweden–Norway": null } }), /*fixo*/
+    ...perYear(1, 1066, { r: { "GB Wales": "Gales (reinos galeses)" }, f: { "GB Wales": "blank" }, o: { "GB Wales": null } }), /*fixo*/
     ...perYear(1067, 1282, { r: { "GB Wales": "Gales (principados galeses e Marcas normandas)" }, f: { "GB Wales": "blank" }, o: { "GB Wales": null } }), /*fixo*/ // conquista eduardiana, 1282–83
     { y: 1283, /*fixo*/ m: [null, null, ["United Kingdom of Great Britain and Ireland", "GB Wales"]] }, // Estatuto de Rhuddlan (1284)
-    ...perYear(100, 1246, { m: [null, null, ["Russian Empire", "RU Tver"]] }), /*fixo*/
+    ...perYear(1, 1246, { m: [null, null, ["Russian Empire", "RU Tver"]] }), /*fixo*/
     ...perYear(1763, 1858, { r: { "RU N Caucasus": "Cáucaso do Norte (povos das montanhas e Daguestão; linha de fortes russa)" }, f: { "RU N Caucasus": "blank" }, o: { "RU N Caucasus": null } }), /*fixo*/ // Mozdok fundada em 1763
-    ...perYear(100, 894, { r: { "Manchu Empire": "Youzhou (circuito de Lulong, dinastia Tang)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
+    ...perYear(1, 894, { r: { "Manchu Empire": "Youzhou (circuito de Lulong, dinastia Tang)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/
     ...perYear(895, 910, { r: { "Manchu Empire": "Youzhou (Liu Rengong e Liu Shouguang)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // Liu Rengong toma Youzhou em 895
     ...perYear(911, 913, { r: { "Manchu Empire": "Yan (Liu Shouguang)" }, f: { "Manchu Empire": "blank" }, o: { "Manchu Empire": null } }), /*fixo*/ // Yan, 911–913
     ...perYear(914, 922, { m: [null, null, ["CN Shanxi", "Manchu Empire"]] }), /*fixo*/ // Jin de Li Cunxu
     ...perYear(923, 937, { m: [null, null, ["CN Henan", "Manchu Empire"]] }), /*fixo*/ // Tang Posterior e Jin Posterior
-    ...perYear(100, 867, { r: { "Egypt": "Egito (Califado Abássida)" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/
+    ...perYear(1, 867, { r: { "Egypt": "Egito (Califado Abássida)" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/
     ...perYear(868, 877, { r: { "Egypt": "Egito (Tulúnidas)" }, f: { "Egypt": "blank" }, o: { "Egypt": null } }), /*fixo*/ // Ahmad ibn Tulun governador em 868; Síria tomada em 878
-    ...perYear(100, 877, { r: { "Egyptian Syria": "Síria (Califado Abássida)" }, f: { "Egyptian Syria": "blank" }, o: { "Egyptian Syria": null } }), /*fixo*/
+    ...perYear(1, 877, { r: { "Egyptian Syria": "Síria (Califado Abássida)" }, f: { "Egyptian Syria": "blank" }, o: { "Egyptian Syria": null } }), /*fixo*/
     ...perYear(836, 891, { r: { "IQ Baghdad": "Califado Abássida (capital em Samarra)" }, f: { "IQ Baghdad": "blank" }, o: { "IQ Baghdad": null } }), /*fixo*/ // volta a Bagdá em 892
-    ...perYear(100, 916, { r: { "Morocco": "Marrocos (Idríssidas, berguatas e outros)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Idríssidas em Fez desde 789
-    ...perYear(100, 832, { r: { "Hungary": "Bacia dos Cárpatos (Frância e Bulgária; restos dos ávaros)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
+    ...perYear(1, 916, { r: { "Morocco": "Marrocos (Idríssidas, berguatas e outros)" }, f: { "Morocco": "blank" }, o: { "Morocco": null } }), /*fixo*/ // Idríssidas em Fez desde 789
+    ...perYear(1, 832, { r: { "Hungary": "Bacia dos Cárpatos (Frância e Bulgária; restos dos ávaros)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
     ...perYear(833, 879, { r: { "Hungary": "Bacia dos Cárpatos (Bulgária, Frância Oriental e Grande Morávia)" }, f: { "Hungary": "blank" }, o: { "Hungary": null } }), /*fixo*/
     ...perYear(870, 879, { r: { "Romania": "Moldávia (magiares de Etelköz)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
     ...perYear(870, 879, { m: ["Canato Cázaro (magiares a oeste)", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro (magiares a oeste)", "RU Nogai": "Canato Cázaro (magiares a oeste)", "Crimea": "Canato Cázaro (magiares a oeste)" }, o: { "RU Astrakhan": null } }), /*fixo*/
     ...perYear(855, 869, { r: { "Lorraine": "Reino da Lotaríngia (Lotário II)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/
     ...perYear(870, 879, { r: { "Lorraine": "Lotaríngia (dividida entre Frância Ocidental e Oriental)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/ // Meerssen (870); Ribemont (880)
-    ...perYear(100, 878, { r: { "FR Provence": "Provença (reinos francos)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
+    ...perYear(1, 878, { r: { "FR Provence": "Provença (reinos francos)" }, f: { "FR Provence": "blank" }, o: { "FR Provence": null } }), /*fixo*/
     ...perYear(862, 879, { r: { "Right-bank Ukraine": "Kiev (Askold e Dir)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/
     ...perYear(862, 878, { r: { "RU Novgorod": "Rus de Novgorod (Rurik)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/
     ...perYear(879, 879, { r: { "RU Novgorod": "Rus de Novgorod (Oleg)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/
@@ -100656,14 +100656,14 @@ export const EVENTS = {
     ...perYear(870, 879, { m: ["Império Búlgaro", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro", "Kosovo and Macedonia": "Império Búlgaro", "MK North": "Império Búlgaro", "Serbia 1878 gains": "Império Búlgaro" }, o: { "Bulgaria": null } }), /*fixo*/
     ...perYear(870, 879, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
     ...perYear(870, 879, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
-    ...perYear(100, 918, { r: { "CN Liaodong": "Liaodong (Balhae e povos locais)" }, f: { "CN Liaodong": "blank" }, o: { "CN Liaodong": null } }), /*fixo*/
+    ...perYear(1, 918, { r: { "CN Liaodong": "Liaodong (Balhae e povos locais)" }, f: { "CN Liaodong": "blank" }, o: { "CN Liaodong": null } }), /*fixo*/
     ...perYear(919, 937, { m: [null, null, ["CN Inner Mongolia", "CN Liaodong"]] }), /*fixo*/ // Abaoji reconstrói Liaoyang em 919
     ...perYear(916, 937, { r: { "CN Inner Mongolia": "Dinastia Liao (quitanos)" }, f: { "CN Inner Mongolia": "blank" }, o: { "CN Inner Mongolia": null } }), /*fixo*/ // Abaoji imperador em 916
-    ...perYear(100, 861, { r: { "RU Novgorod": "Novgorod (eslovenos do Ilmen)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // Rurik em Novgorod em 862
-    ...perYear(100, 861, { r: { "Right-bank Ukraine": "Kiev (polianos, tributários dos cázaros)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/
-    ...perYear(100, 861, { r: { "Russian Empire": "Rostov (merianos e eslavos orientais)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/
-    ...perYear(100, 869, { r: { "Smolensk": "Smolensk (krivichos)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
-    ...perYear(100, 869, { r: { "Chernihiv": "Severianos (tributários dos cázaros)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/
+    ...perYear(1, 861, { r: { "RU Novgorod": "Novgorod (eslovenos do Ilmen)" }, f: { "RU Novgorod": "blank" }, o: { "RU Novgorod": null } }), /*fixo*/ // Rurik em Novgorod em 862
+    ...perYear(1, 861, { r: { "Right-bank Ukraine": "Kiev (polianos, tributários dos cázaros)" }, f: { "Right-bank Ukraine": "blank" }, o: { "Right-bank Ukraine": null } }), /*fixo*/
+    ...perYear(1, 861, { r: { "Russian Empire": "Rostov (merianos e eslavos orientais)" }, f: { "Russian Empire": "blank" }, o: { "Russian Empire": null } }), /*fixo*/
+    ...perYear(1, 869, { r: { "Smolensk": "Smolensk (krivichos)" }, f: { "Smolensk": "blank" }, o: { "Smolensk": null } }), /*fixo*/
+    ...perYear(1, 869, { r: { "Chernihiv": "Severianos (tributários dos cázaros)" }, f: { "Chernihiv": "blank" }, o: { "Chernihiv": null } }), /*fixo*/
     ...perYear(860, 869, { m: ["Dinastia Tang", "blank", ["CN Henan", "CN Guanzhong", "CN Shanxi", "CN Sichuan", "CN Hunan", "CN Zhejiang", "CN Fujian", "CN Guangdong", "CN Guangxi", "CN Hubei", "CN Jiangnan", "CN Jiangxi"]], r: { "CN Henan": "Dinastia Tang", "CN Guanzhong": "Dinastia Tang", "CN Shanxi": "Dinastia Tang", "CN Sichuan": "Dinastia Tang", "CN Hunan": "Dinastia Tang", "CN Zhejiang": "Dinastia Tang", "CN Fujian": "Dinastia Tang", "CN Guangdong": "Dinastia Tang", "CN Guangxi": "Dinastia Tang", "CN Hubei": "Dinastia Tang", "CN Jiangnan": "Dinastia Tang", "CN Jiangxi": "Dinastia Tang" }, o: { "CN Henan": null } }), /*fixo*/
     ...perYear(860, 869, { r: { "CN Shaanxi": "Gansu e Ningxia (tangutes, tibetanos e circuito de Guiyi)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
     ...perYear(860, 862, { r: { "French Indochina": "Vietnã (Protetorado de Annam, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
@@ -100671,23 +100671,23 @@ export const EVENTS = {
     ...perYear(866, 869, { r: { "French Indochina": "Vietnã (Tĩnh Hải quân, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
     ...perYear(860, 869, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
     ...perYear(860, 869, { r: { "Romania": "Moldávia (magiares de Etelköz)" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
-    ...perYear(100, 869, { m: ["Canato Cázaro", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro", "RU Nogai": "Canato Cázaro", "Crimea": "Canato Cázaro" }, o: { "RU Astrakhan": null } }), /*fixo*/
+    ...perYear(1, 869, { m: ["Canato Cázaro", "blank", ["RU Astrakhan", "RU Nogai", "Crimea"]], r: { "RU Astrakhan": "Canato Cázaro", "RU Nogai": "Canato Cázaro", "Crimea": "Canato Cázaro" }, o: { "RU Astrakhan": null } }), /*fixo*/
     ...perYear(860, 869, { m: ["Império Búlgaro", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro", "Kosovo and Macedonia": "Império Búlgaro", "MK North": "Império Búlgaro", "Serbia 1878 gains": "Império Búlgaro" }, o: { "Bulgaria": null } }), /*fixo*/
     ...perYear(860, 869, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
     ...perYear(860, 869, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
     ...perYear(860, 869, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
     ...perYear(860, 869, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
-    ...perYear(100, 869, { r: { "Malta": "Malta (bizantina)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/ // conquistada pelos aglábidas em 870
-    ...perYear(100, 867, { r: { "Portugal": "Entre-Douro-e-Minho (fronteira entre Astúrias e Córdoba)" }, f: { "Portugal": "blank" }, o: { "Portugal": null } }), /*fixo*/ // Vímara Peres toma Portucale em 868
+    ...perYear(1, 869, { r: { "Malta": "Malta (bizantina)" }, f: { "Malta": "blank" }, o: { "Malta": null } }), /*fixo*/ // conquistada pelos aglábidas em 870
+    ...perYear(1, 867, { r: { "Portugal": "Entre-Douro-e-Minho (fronteira entre Astúrias e Córdoba)" }, f: { "Portugal": "blank" }, o: { "Portugal": null } }), /*fixo*/ // Vímara Peres toma Portucale em 868
     ...perYear(850, 859, { m: ["Dinastia Tang", "blank", ["CN Henan", "CN Guanzhong", "CN Shanxi", "CN Sichuan", "CN Hunan", "CN Zhejiang", "CN Fujian", "CN Guangdong", "CN Guangxi", "CN Hubei", "CN Jiangnan", "CN Jiangxi"]], r: { "CN Henan": "Dinastia Tang", "CN Guanzhong": "Dinastia Tang", "CN Shanxi": "Dinastia Tang", "CN Sichuan": "Dinastia Tang", "CN Hunan": "Dinastia Tang", "CN Zhejiang": "Dinastia Tang", "CN Fujian": "Dinastia Tang", "CN Guangdong": "Dinastia Tang", "CN Guangxi": "Dinastia Tang", "CN Hubei": "Dinastia Tang", "CN Jiangnan": "Dinastia Tang", "CN Jiangxi": "Dinastia Tang" }, o: { "CN Henan": null } }), /*fixo*/
-    ...perYear(100, 847, { r: { "CN Shaanxi": "Gansu e Ningxia (Império Tibetano e dinastia Tang)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // revolta de Zhang Yichao em 848
+    ...perYear(1, 847, { r: { "CN Shaanxi": "Gansu e Ningxia (Império Tibetano e dinastia Tang)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/ // revolta de Zhang Yichao em 848
     ...perYear(848, 859, { r: { "CN Shaanxi": "Gansu e Ningxia (tangutes, tibetanos e circuito de Guiyi)" }, f: { "CN Shaanxi": "blank" }, o: { "CN Shaanxi": null } }), /*fixo*/
-    ...perYear(100, 859, { r: { "French Indochina": "Vietnã (Protetorado de Annam, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
-    ...perYear(100, 848, { r: { "Upper Burma": "Alta Birmânia (cidades-estado pyu)" }, f: { "Upper Burma": "blank" }, o: { "Upper Burma": null } }), /*fixo*/ // Pagan fundada em 849
-    ...perYear(100, 859, { r: { "Romania": "Eslavos e povos das estepes" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
-    ...perYear(100, 839, { r: { "Mongolia": "Canato Uigur" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/ // destruído pelos quirguizes em 840
+    ...perYear(1, 859, { r: { "French Indochina": "Vietnã (Protetorado de Annam, dinastia Tang)" }, f: { "French Indochina": "blank" }, o: { "French Indochina": null } }), /*fixo*/
+    ...perYear(1, 848, { r: { "Upper Burma": "Alta Birmânia (cidades-estado pyu)" }, f: { "Upper Burma": "blank" }, o: { "Upper Burma": null } }), /*fixo*/ // Pagan fundada em 849
+    ...perYear(1, 859, { r: { "Romania": "Eslavos e povos das estepes" }, f: { "Romania": "blank" }, o: { "Romania": null } }), /*fixo*/
+    ...perYear(1, 839, { r: { "Mongolia": "Canato Uigur" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/ // destruído pelos quirguizes em 840
     ...perYear(840, 923, { r: { "Mongolia": "Quirguizes e tribos locais" }, f: { "Mongolia": "blank" }, o: { "Mongolia": null } }), /*fixo*/
-    ...perYear(100, 839, { r: { "Xinjiang": "Turquestão Oriental (Canato Uigur, Tibete e carlucos)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/
+    ...perYear(1, 839, { r: { "Xinjiang": "Turquestão Oriental (Canato Uigur, Tibete e carlucos)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/
     ...perYear(840, 855, { r: { "Xinjiang": "Turquestão Oriental (Caracânidas e uigures)" }, f: { "Xinjiang": "blank" }, o: { "Xinjiang": null } }), /*fixo*/ // Reino uigur de Qocho desde 856
     ...perYear(850, 859, { m: ["Império Búlgaro", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro", "Kosovo and Macedonia": "Império Búlgaro", "MK North": "Império Búlgaro", "Serbia 1878 gains": "Império Búlgaro" }, o: { "Bulgaria": null } }), /*fixo*/
     ...perYear(850, 859, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
@@ -100697,34 +100697,34 @@ export const EVENTS = {
     ...perYear(850, 859, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
     ...perYear(843, 854, { r: { "Lorraine": "Frância Média (Lotário I)" }, f: { "Lorraine": "blank" }, o: { "Lorraine": null } }), /*fixo*/ // Tratado de Verdun (843)
     ...perYear(819, 874, { r: { "Bukhara": "Transoxiana (governadores samânidas)" }, f: { "Bukhara": "blank" }, o: { "Bukhara": null } }), /*fixo*/ // Nasr I investido de toda a Transoxiana em 875
-    ...perYear(100, 881, { r: { "Lithuania GD": "Lituânia e Rus ocidental (tribos bálticas e eslavas orientais)" }, f: { "Lithuania GD": "blank" }, o: { "Lithuania GD": null } }), /*fixo*/
-    ...perYear(100, 861, { r: { "Minsk region": "Minsk (krivichos e dregovichos)" }, f: { "Minsk region": "blank" }, o: { "Minsk region": null } }), /*fixo*/ // Polotsk citada em 862
+    ...perYear(1, 881, { r: { "Lithuania GD": "Lituânia e Rus ocidental (tribos bálticas e eslavas orientais)" }, f: { "Lithuania GD": "blank" }, o: { "Lithuania GD": null } }), /*fixo*/
+    ...perYear(1, 861, { r: { "Minsk region": "Minsk (krivichos e dregovichos)" }, f: { "Minsk region": "blank" }, o: { "Minsk region": null } }), /*fixo*/ // Polotsk citada em 862
     ...perYear(800, 800, { m: ["Império Carolíngio (Carlos Magno)", "blank", ["France", "Artois", "Calais", "Normandy", "Paris", "Guyenne", "FR Provence", "Grasse", "Alsace-Lorraine", "Lorraine", "Franche-Comte", "Savoy and Nice", "Nice", "Geneva", "Switzerland", "Valais", "Belgium", "Dutch East", "French Flanders", "Luxembourg", "Netherlands", "Palatinate", "Rhine Left", "Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "NRW", "Waldeck", "Lippe", "Schaumburg-Lippe", "Grand Duchy of Oldenburg", "Bremen-Verden", "Free City of Bremen", "Free City of Hamburg", "Duchy of Brunswick", "Kingdom of Hanover", "Thuringian states", "Kingdom of Bavaria", "Tyrol", "Salzburg", "Austria Hungary", "AT Niederosterreich", "Grand Duchy of Baden", "Kingdom of Württemberg", "Lombardy", "Novara", "Duchy of Parma", "Piedmont", "Liguria", "Venetia", "Trentino", "Gorizia", "Tuscany", "Lucca", "Duchy of Modena", "Umbria", "Corsica", "Roussillon", "Illyria"]], r: { "France": "Império Carolíngio (Carlos Magno)", "Artois": "Império Carolíngio (Carlos Magno)", "Calais": "Império Carolíngio (Carlos Magno)", "Normandy": "Império Carolíngio (Carlos Magno)", "Paris": "Império Carolíngio (Carlos Magno)", "Guyenne": "Império Carolíngio (Carlos Magno)", "FR Provence": "Império Carolíngio (Carlos Magno)", "Grasse": "Império Carolíngio (Carlos Magno)", "Alsace-Lorraine": "Império Carolíngio (Carlos Magno)", "Lorraine": "Império Carolíngio (Carlos Magno)", "Franche-Comte": "Império Carolíngio (Carlos Magno)", "Savoy and Nice": "Império Carolíngio (Carlos Magno)", "Nice": "Império Carolíngio (Carlos Magno)", "Geneva": "Império Carolíngio (Carlos Magno)", "Switzerland": "Império Carolíngio (Carlos Magno)", "Valais": "Império Carolíngio (Carlos Magno)", "Belgium": "Império Carolíngio (Carlos Magno)", "Dutch East": "Império Carolíngio (Carlos Magno)", "French Flanders": "Império Carolíngio (Carlos Magno)", "Luxembourg": "Império Carolíngio (Carlos Magno)", "Netherlands": "Império Carolíngio (Carlos Magno)", "Palatinate": "Império Carolíngio (Carlos Magno)", "Rhine Left": "Império Carolíngio (Carlos Magno)", "Grand Duchy of Hesse": "Império Carolíngio (Carlos Magno)", "Electorate of Hesse": "Império Carolíngio (Carlos Magno)", "Duchy of Nassau": "Império Carolíngio (Carlos Magno)", "NRW": "Império Carolíngio (Carlos Magno)", "Waldeck": "Império Carolíngio (Carlos Magno)", "Lippe": "Império Carolíngio (Carlos Magno)", "Schaumburg-Lippe": "Império Carolíngio (Carlos Magno)", "Grand Duchy of Oldenburg": "Império Carolíngio (Carlos Magno)", "Bremen-Verden": "Império Carolíngio (Carlos Magno)", "Free City of Bremen": "Império Carolíngio (Carlos Magno)", "Free City of Hamburg": "Império Carolíngio (Carlos Magno)", "Duchy of Brunswick": "Império Carolíngio (Carlos Magno)", "Kingdom of Hanover": "Império Carolíngio (Carlos Magno)", "Thuringian states": "Império Carolíngio (Carlos Magno)", "Kingdom of Bavaria": "Império Carolíngio (Carlos Magno)", "Tyrol": "Império Carolíngio (Carlos Magno)", "Salzburg": "Império Carolíngio (Carlos Magno)", "Austria Hungary": "Império Carolíngio (Carlos Magno)", "AT Niederosterreich": "Império Carolíngio (Carlos Magno)", "Grand Duchy of Baden": "Império Carolíngio (Carlos Magno)", "Kingdom of Württemberg": "Império Carolíngio (Carlos Magno)", "Lombardy": "Império Carolíngio (Carlos Magno)", "Novara": "Império Carolíngio (Carlos Magno)", "Duchy of Parma": "Império Carolíngio (Carlos Magno)", "Piedmont": "Império Carolíngio (Carlos Magno)", "Liguria": "Império Carolíngio (Carlos Magno)", "Venetia": "Império Carolíngio (Carlos Magno)", "Trentino": "Império Carolíngio (Carlos Magno)", "Gorizia": "Império Carolíngio (Carlos Magno)", "Tuscany": "Império Carolíngio (Carlos Magno)", "Lucca": "Império Carolíngio (Carlos Magno)", "Duchy of Modena": "Império Carolíngio (Carlos Magno)", "Umbria": "Império Carolíngio (Carlos Magno)", "Corsica": "Império Carolíngio (Carlos Magno)", "Roussillon": "Império Carolíngio (Carlos Magno)", "Illyria": "Império Carolíngio (Carlos Magno)" }, o: { "France": null } }), /*fixo*/ // Barcelona só em 801 (Siege of Barcelona)
     ...perYear(801, 813, { m: ["Império Carolíngio (Carlos Magno)", "blank", ["France", "Artois", "Calais", "Normandy", "Paris", "Guyenne", "FR Provence", "Grasse", "Alsace-Lorraine", "Lorraine", "Franche-Comte", "Savoy and Nice", "Nice", "Geneva", "Switzerland", "Valais", "Belgium", "Dutch East", "French Flanders", "Luxembourg", "Netherlands", "Palatinate", "Rhine Left", "Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "NRW", "Waldeck", "Lippe", "Schaumburg-Lippe", "Grand Duchy of Oldenburg", "Bremen-Verden", "Free City of Bremen", "Free City of Hamburg", "Duchy of Brunswick", "Kingdom of Hanover", "Thuringian states", "Kingdom of Bavaria", "Tyrol", "Salzburg", "Austria Hungary", "AT Niederosterreich", "Grand Duchy of Baden", "Kingdom of Württemberg", "Lombardy", "Novara", "Duchy of Parma", "Piedmont", "Liguria", "Venetia", "Trentino", "Gorizia", "Tuscany", "Lucca", "Duchy of Modena", "Umbria", "Corsica", "Catalonia", "Roussillon", "Illyria"]], r: { "France": "Império Carolíngio (Carlos Magno)", "Artois": "Império Carolíngio (Carlos Magno)", "Calais": "Império Carolíngio (Carlos Magno)", "Normandy": "Império Carolíngio (Carlos Magno)", "Paris": "Império Carolíngio (Carlos Magno)", "Guyenne": "Império Carolíngio (Carlos Magno)", "FR Provence": "Império Carolíngio (Carlos Magno)", "Grasse": "Império Carolíngio (Carlos Magno)", "Alsace-Lorraine": "Império Carolíngio (Carlos Magno)", "Lorraine": "Império Carolíngio (Carlos Magno)", "Franche-Comte": "Império Carolíngio (Carlos Magno)", "Savoy and Nice": "Império Carolíngio (Carlos Magno)", "Nice": "Império Carolíngio (Carlos Magno)", "Geneva": "Império Carolíngio (Carlos Magno)", "Switzerland": "Império Carolíngio (Carlos Magno)", "Valais": "Império Carolíngio (Carlos Magno)", "Belgium": "Império Carolíngio (Carlos Magno)", "Dutch East": "Império Carolíngio (Carlos Magno)", "French Flanders": "Império Carolíngio (Carlos Magno)", "Luxembourg": "Império Carolíngio (Carlos Magno)", "Netherlands": "Império Carolíngio (Carlos Magno)", "Palatinate": "Império Carolíngio (Carlos Magno)", "Rhine Left": "Império Carolíngio (Carlos Magno)", "Grand Duchy of Hesse": "Império Carolíngio (Carlos Magno)", "Electorate of Hesse": "Império Carolíngio (Carlos Magno)", "Duchy of Nassau": "Império Carolíngio (Carlos Magno)", "NRW": "Império Carolíngio (Carlos Magno)", "Waldeck": "Império Carolíngio (Carlos Magno)", "Lippe": "Império Carolíngio (Carlos Magno)", "Schaumburg-Lippe": "Império Carolíngio (Carlos Magno)", "Grand Duchy of Oldenburg": "Império Carolíngio (Carlos Magno)", "Bremen-Verden": "Império Carolíngio (Carlos Magno)", "Free City of Bremen": "Império Carolíngio (Carlos Magno)", "Free City of Hamburg": "Império Carolíngio (Carlos Magno)", "Duchy of Brunswick": "Império Carolíngio (Carlos Magno)", "Kingdom of Hanover": "Império Carolíngio (Carlos Magno)", "Thuringian states": "Império Carolíngio (Carlos Magno)", "Kingdom of Bavaria": "Império Carolíngio (Carlos Magno)", "Tyrol": "Império Carolíngio (Carlos Magno)", "Salzburg": "Império Carolíngio (Carlos Magno)", "Austria Hungary": "Império Carolíngio (Carlos Magno)", "AT Niederosterreich": "Império Carolíngio (Carlos Magno)", "Grand Duchy of Baden": "Império Carolíngio (Carlos Magno)", "Kingdom of Württemberg": "Império Carolíngio (Carlos Magno)", "Lombardy": "Império Carolíngio (Carlos Magno)", "Novara": "Império Carolíngio (Carlos Magno)", "Duchy of Parma": "Império Carolíngio (Carlos Magno)", "Piedmont": "Império Carolíngio (Carlos Magno)", "Liguria": "Império Carolíngio (Carlos Magno)", "Venetia": "Império Carolíngio (Carlos Magno)", "Trentino": "Império Carolíngio (Carlos Magno)", "Gorizia": "Império Carolíngio (Carlos Magno)", "Tuscany": "Império Carolíngio (Carlos Magno)", "Lucca": "Império Carolíngio (Carlos Magno)", "Duchy of Modena": "Império Carolíngio (Carlos Magno)", "Umbria": "Império Carolíngio (Carlos Magno)", "Corsica": "Império Carolíngio (Carlos Magno)", "Catalonia": "Império Carolíngio (Carlos Magno)", "Roussillon": "Império Carolíngio (Carlos Magno)", "Illyria": "Império Carolíngio (Carlos Magno)" }, o: { "France": null } }), /*fixo*/ // Carlos Magno imperador em 25/dez/800; morre em jan/814
     ...perYear(814, 839, { m: ["Império Carolíngio (Luís, o Piedoso)", "blank", ["France", "Artois", "Calais", "Normandy", "Paris", "Guyenne", "FR Provence", "Grasse", "Alsace-Lorraine", "Lorraine", "Franche-Comte", "Savoy and Nice", "Nice", "Geneva", "Switzerland", "Valais", "Belgium", "Dutch East", "French Flanders", "Luxembourg", "Netherlands", "Palatinate", "Rhine Left", "Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "NRW", "Waldeck", "Lippe", "Schaumburg-Lippe", "Grand Duchy of Oldenburg", "Bremen-Verden", "Free City of Bremen", "Free City of Hamburg", "Duchy of Brunswick", "Kingdom of Hanover", "Thuringian states", "Kingdom of Bavaria", "Tyrol", "Salzburg", "Austria Hungary", "AT Niederosterreich", "Grand Duchy of Baden", "Kingdom of Württemberg", "Lombardy", "Novara", "Duchy of Parma", "Piedmont", "Liguria", "Venetia", "Trentino", "Gorizia", "Tuscany", "Lucca", "Duchy of Modena", "Umbria", "Corsica", "Catalonia", "Roussillon", "Illyria"]], r: { "France": "Império Carolíngio (Luís, o Piedoso)", "Artois": "Império Carolíngio (Luís, o Piedoso)", "Calais": "Império Carolíngio (Luís, o Piedoso)", "Normandy": "Império Carolíngio (Luís, o Piedoso)", "Paris": "Império Carolíngio (Luís, o Piedoso)", "Guyenne": "Império Carolíngio (Luís, o Piedoso)", "FR Provence": "Império Carolíngio (Luís, o Piedoso)", "Grasse": "Império Carolíngio (Luís, o Piedoso)", "Alsace-Lorraine": "Império Carolíngio (Luís, o Piedoso)", "Lorraine": "Império Carolíngio (Luís, o Piedoso)", "Franche-Comte": "Império Carolíngio (Luís, o Piedoso)", "Savoy and Nice": "Império Carolíngio (Luís, o Piedoso)", "Nice": "Império Carolíngio (Luís, o Piedoso)", "Geneva": "Império Carolíngio (Luís, o Piedoso)", "Switzerland": "Império Carolíngio (Luís, o Piedoso)", "Valais": "Império Carolíngio (Luís, o Piedoso)", "Belgium": "Império Carolíngio (Luís, o Piedoso)", "Dutch East": "Império Carolíngio (Luís, o Piedoso)", "French Flanders": "Império Carolíngio (Luís, o Piedoso)", "Luxembourg": "Império Carolíngio (Luís, o Piedoso)", "Netherlands": "Império Carolíngio (Luís, o Piedoso)", "Palatinate": "Império Carolíngio (Luís, o Piedoso)", "Rhine Left": "Império Carolíngio (Luís, o Piedoso)", "Grand Duchy of Hesse": "Império Carolíngio (Luís, o Piedoso)", "Electorate of Hesse": "Império Carolíngio (Luís, o Piedoso)", "Duchy of Nassau": "Império Carolíngio (Luís, o Piedoso)", "NRW": "Império Carolíngio (Luís, o Piedoso)", "Waldeck": "Império Carolíngio (Luís, o Piedoso)", "Lippe": "Império Carolíngio (Luís, o Piedoso)", "Schaumburg-Lippe": "Império Carolíngio (Luís, o Piedoso)", "Grand Duchy of Oldenburg": "Império Carolíngio (Luís, o Piedoso)", "Bremen-Verden": "Império Carolíngio (Luís, o Piedoso)", "Free City of Bremen": "Império Carolíngio (Luís, o Piedoso)", "Free City of Hamburg": "Império Carolíngio (Luís, o Piedoso)", "Duchy of Brunswick": "Império Carolíngio (Luís, o Piedoso)", "Kingdom of Hanover": "Império Carolíngio (Luís, o Piedoso)", "Thuringian states": "Império Carolíngio (Luís, o Piedoso)", "Kingdom of Bavaria": "Império Carolíngio (Luís, o Piedoso)", "Tyrol": "Império Carolíngio (Luís, o Piedoso)", "Salzburg": "Império Carolíngio (Luís, o Piedoso)", "Austria Hungary": "Império Carolíngio (Luís, o Piedoso)", "AT Niederosterreich": "Império Carolíngio (Luís, o Piedoso)", "Grand Duchy of Baden": "Império Carolíngio (Luís, o Piedoso)", "Kingdom of Württemberg": "Império Carolíngio (Luís, o Piedoso)", "Lombardy": "Império Carolíngio (Luís, o Piedoso)", "Novara": "Império Carolíngio (Luís, o Piedoso)", "Duchy of Parma": "Império Carolíngio (Luís, o Piedoso)", "Piedmont": "Império Carolíngio (Luís, o Piedoso)", "Liguria": "Império Carolíngio (Luís, o Piedoso)", "Venetia": "Império Carolíngio (Luís, o Piedoso)", "Trentino": "Império Carolíngio (Luís, o Piedoso)", "Gorizia": "Império Carolíngio (Luís, o Piedoso)", "Tuscany": "Império Carolíngio (Luís, o Piedoso)", "Lucca": "Império Carolíngio (Luís, o Piedoso)", "Duchy of Modena": "Império Carolíngio (Luís, o Piedoso)", "Umbria": "Império Carolíngio (Luís, o Piedoso)", "Corsica": "Império Carolíngio (Luís, o Piedoso)", "Catalonia": "Império Carolíngio (Luís, o Piedoso)", "Roussillon": "Império Carolíngio (Luís, o Piedoso)", "Illyria": "Império Carolíngio (Luís, o Piedoso)" }, o: { "France": null } }), /*fixo*/ // Luís morre em jun/840
     ...perYear(840, 842, { m: ["Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "blank", ["France", "Artois", "Calais", "Normandy", "Paris", "Guyenne", "FR Provence", "Grasse", "Alsace-Lorraine", "Lorraine", "Franche-Comte", "Savoy and Nice", "Nice", "Geneva", "Switzerland", "Valais", "Belgium", "Dutch East", "French Flanders", "Luxembourg", "Netherlands", "Palatinate", "Rhine Left", "Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "NRW", "Waldeck", "Lippe", "Schaumburg-Lippe", "Grand Duchy of Oldenburg", "Bremen-Verden", "Free City of Bremen", "Free City of Hamburg", "Duchy of Brunswick", "Kingdom of Hanover", "Thuringian states", "Kingdom of Bavaria", "Tyrol", "Salzburg", "Austria Hungary", "AT Niederosterreich", "Grand Duchy of Baden", "Kingdom of Württemberg", "Lombardy", "Novara", "Duchy of Parma", "Piedmont", "Liguria", "Venetia", "Trentino", "Gorizia", "Tuscany", "Lucca", "Duchy of Modena", "Umbria", "Corsica", "Catalonia", "Roussillon", "Illyria"]], r: { "France": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Artois": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Calais": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Normandy": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Paris": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Guyenne": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "FR Provence": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Grasse": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Alsace-Lorraine": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Lorraine": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Franche-Comte": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Savoy and Nice": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Nice": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Geneva": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Switzerland": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Valais": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Belgium": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Dutch East": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "French Flanders": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Luxembourg": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Netherlands": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Palatinate": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Rhine Left": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Grand Duchy of Hesse": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Electorate of Hesse": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Duchy of Nassau": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "NRW": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Waldeck": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Lippe": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Schaumburg-Lippe": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Grand Duchy of Oldenburg": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Bremen-Verden": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Free City of Bremen": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Free City of Hamburg": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Duchy of Brunswick": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Kingdom of Hanover": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Thuringian states": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Kingdom of Bavaria": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Tyrol": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Salzburg": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Austria Hungary": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "AT Niederosterreich": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Grand Duchy of Baden": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Kingdom of Württemberg": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Lombardy": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Novara": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Duchy of Parma": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Piedmont": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Liguria": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Venetia": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Trentino": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Gorizia": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Tuscany": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Lucca": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Duchy of Modena": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Umbria": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Corsica": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Catalonia": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Roussillon": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)", "Illyria": "Império Carolíngio (guerra entre os filhos de Luís, o Piedoso)" }, o: { "France": null } }), /*fixo*/ // Tratado de Verdun, ago/843
     ...perYear(763, 849, { m: ["Dinastia Tang", "blank", ["CN Henan", "CN Guanzhong", "CN Shanxi", "CN Sichuan", "CN Hunan", "CN Zhejiang", "CN Fujian", "CN Guangdong", "CN Guangxi", "CN Hubei", "CN Jiangnan", "CN Jiangxi"]], r: { "CN Henan": "Dinastia Tang", "CN Guanzhong": "Dinastia Tang", "CN Shanxi": "Dinastia Tang", "CN Sichuan": "Dinastia Tang", "CN Hunan": "Dinastia Tang", "CN Zhejiang": "Dinastia Tang", "CN Fujian": "Dinastia Tang", "CN Guangdong": "Dinastia Tang", "CN Guangxi": "Dinastia Tang", "CN Hubei": "Dinastia Tang", "CN Jiangnan": "Dinastia Tang", "CN Jiangxi": "Dinastia Tang" }, o: { "CN Henan": null } }), /*fixo*/
     ...perYear(837, 849, { m: ["Império Búlgaro", "blank", ["Bulgaria", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains"]], r: { "Bulgaria": "Império Búlgaro", "Kosovo and Macedonia": "Império Búlgaro", "MK North": "Império Búlgaro", "Serbia 1878 gains": "Império Búlgaro" }, o: { "Bulgaria": null } }), /*fixo*/
-    ...perYear(100, 849, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
-    ...perYear(100, 849, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
-    ...perYear(100, 849, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
-    ...perYear(100, 849, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
-    ...perYear(100, 849, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
-    ...perYear(100, 844, { r: { "FR Bretagne": "Bretanha (bretões, sob suserania franca)" }, f: { "FR Bretagne": "blank" }, o: { "FR Bretagne": null } }), /*fixo*/ // Nominoe vence em Ballon (845)
-    ...perYear(100, 842, { r: { "Scotland": "Reino dos Pictos e Dál Riata" }, f: { "Scotland": "blank" }, o: { "Scotland": null } }), /*fixo*/ // Kenneth MacAlpin, 843
+    ...perYear(1, 849, { m: ["Principados sérvios", "blank", ["Serbia", "Ottoman Sandzak", "Montenegro"]], r: { "Serbia": "Principados sérvios", "Ottoman Sandzak": "Principados sérvios", "Montenegro": "Principados sérvios" }, o: { "Serbia": null } }), /*fixo*/
+    ...perYear(1, 849, { m: ["Pequena Polônia (vistulanos) e eslavos orientais", "blank", ["Kraków", "West Galicia", "Galicia 1772"]], r: { "Kraków": "Pequena Polônia (vistulanos) e eslavos orientais", "West Galicia": "Pequena Polônia (vistulanos) e eslavos orientais", "Galicia 1772": "Pequena Polônia (vistulanos) e eslavos orientais" }, o: { "Kraków": null } }), /*fixo*/
+    ...perYear(1, 849, { r: { "Maratha": "Decão (Império Rashtrakuta)" }, f: { "Maratha": "blank" }, o: { "Maratha": null } }), /*fixo*/
+    ...perYear(1, 849, { m: ["Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "blank", ["Carnatic", "Mysore"]], r: { "Carnatic": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)", "Mysore": "Sul da Índia (Rashtrakutas, Cholas e outros reinos)" }, o: { "Carnatic": null } }), /*fixo*/
+    ...perYear(1, 849, { r: { "Herat": "Herat (Coraçone)" }, f: { "Herat": "blank" }, o: { "Herat": null } }), /*fixo*/
+    ...perYear(1, 844, { r: { "FR Bretagne": "Bretanha (bretões, sob suserania franca)" }, f: { "FR Bretagne": "blank" }, o: { "FR Bretagne": null } }), /*fixo*/ // Nominoe vence em Ballon (845)
+    ...perYear(1, 842, { r: { "Scotland": "Reino dos Pictos e Dál Riata" }, f: { "Scotland": "blank" }, o: { "Scotland": null } }), /*fixo*/ // Kenneth MacAlpin, 843
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
-    { y: 100, f: { "San Marino": "blank", "Liechtenstein": "blank", "Andorra": "blank", "Monaco": "blank" }, o: { "San Marino": null, "Liechtenstein": null, "Andorra": null, "Monaco": null }, r: { "Monaco": "Mônaco" } },
-    { y: 100, y1: 1718, r: { "Liechtenstein": "Vaduz e Schellenberg" } }, // condado de Vaduz (1342) e senhorio de Schellenberg; principado em 23/jan/1719
-    ...perYear(100, 1262, { m: [null, "", ["Romagna", "San Marino"]] }), // estatutos mais antigos de San Marino: 1263
+    { y: 1, f: { "San Marino": "blank", "Liechtenstein": "blank", "Andorra": "blank", "Monaco": "blank" }, o: { "San Marino": null, "Liechtenstein": null, "Andorra": null, "Monaco": null }, r: { "Monaco": "Mônaco" } },
+    { y: 1, y1: 1718, r: { "Liechtenstein": "Vaduz e Schellenberg" } }, // condado de Vaduz (1342) e senhorio de Schellenberg; principado em 23/jan/1719
+    ...perYear(1, 1262, { m: [null, "", ["Romagna", "San Marino"]] }), // estatutos mais antigos de San Marino: 1263
     ...perYear(1739, 1739, { m: [null, "", ["Romagna", "San Marino"]] }), // ocupação do cardeal Alberoni, 17/out/1739 a 5/fev/1740
-    ...perYear(100, 1341, { m: [null, "", ["Austria Hungary", "Liechtenstein"]] }), // condado de Vaduz formado em 1342
-    ...perYear(100, 1277, { m: [null, "", ["Catalonia", "Andorra"]] }), // pariatge de 1278
+    ...perYear(1, 1341, { m: [null, "", ["Austria Hungary", "Liechtenstein"]] }), // condado de Vaduz formado em 1342
+    ...perYear(1, 1277, { m: [null, "", ["Catalonia", "Andorra"]] }), // pariatge de 1278
     ...perYear(1812, 1813, { m: [null, "", ["Catalonia", "Andorra"]] }), // anexada com a Catalunha pelo Império Francês (1812–1813)
-    ...perYear(100, 1418, { m: [null, "", ["Liguria", "Monaco"]] }), // suserania de Gênova; os Grimaldi compram Mônaco em 1419
+    ...perYear(1, 1418, { m: [null, "", ["Liguria", "Monaco"]] }), // suserania de Gênova; os Grimaldi compram Mônaco em 1419
     ...perYear(1793, 1813, { m: [null, "", ["France", "Monaco"]] }), // anexado pela França de 1793 a 17/mai/1814
     // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
-    { y: 100, f: { "Isle of Man": "blank", "FR Mulhouse": "blank", "IN Bidar": "blank", "IN Gulbarga": "blank", "IN Bijapur": "blank" }, o: { "Isle of Man": null, "FR Mulhouse": null, "IN Bidar": null, "IN Gulbarga": null, "IN Bijapur": null } },
-    ...perYear(100, 849, { r: { "Isle of Man": "Ilha de Man" } }),
+    { y: 1, f: { "Isle of Man": "blank", "FR Mulhouse": "blank", "IN Bidar": "blank", "IN Gulbarga": "blank", "IN Bijapur": "blank" }, o: { "Isle of Man": null, "FR Mulhouse": null, "IN Bidar": null, "IN Gulbarga": null, "IN Bijapur": null } },
+    ...perYear(1, 849, { r: { "Isle of Man": "Ilha de Man" } }),
     ...perYear(850, 989, { r: { "Isle of Man": "Ilha de Man (reis nórdicos de Dublin)" } }), // c. 850–990
     ...perYear(990, 1078, { r: { "Isle of Man": "Ilha de Man (condes das Órcadas)" } }),
     ...perYear(1079, 1265, { r: { "Isle of Man": "Reino de Man e das Ilhas" } }), // Godred Crovan, c. 1079
@@ -100732,10 +100732,10 @@ export const EVENTS = {
     ...perYear(1290, 1332, { r: { "Isle of Man": "Ilha de Man (disputada entre Escócia e Inglaterra)" } }),
     ...perYear(1333, 1764, { r: { "Isle of Man": "Senhorio de Man (sob a Coroa britânica)" }, o: { "Isle of Man": "Reino Unido" } }), // Montacute, c. 1333; Stanley 1405; Atholl até 1765
     ...perYear(1765, 1912, { r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, o: { "Isle of Man": "Reino Unido" } }), // Revestment Act, 1765
-    ...perYear(100, 1514, { m: [null, "", ["Alsace-Lorraine", "FR Mulhouse"]] }), // cidade imperial (Decápole 1354–1515)
+    ...perYear(1, 1514, { m: [null, "", ["Alsace-Lorraine", "FR Mulhouse"]] }), // cidade imperial (Decápole 1354–1515)
     ...perYear(1515, 1797, { r: { "FR Mulhouse": "República de Mulhouse (associada à Confederação Suíça)" } }), // 1515 até o voto de 4/jan/1798
     ...perYear(1798, 1912, { m: [null, "", ["Alsace-Lorraine", "FR Mulhouse"]] }),
-    ...perYear(100, 1346, { m: [null, "", ["Mysore", "IN Bidar", "IN Gulbarga", "IN Bijapur"]] }),
+    ...perYear(1, 1346, { m: [null, "", ["Mysore", "IN Bidar", "IN Gulbarga", "IN Bijapur"]] }),
     ...perYear(1347, 1489, { m: [null, "", ["Hyderabad", "IN Bidar", "IN Gulbarga", "IN Bijapur"]] }), // Sultanato Bahmani (1347), capital Gulbarga
     ...perYear(1490, 1490, { m: [null, "", ["Hyderabad", "IN Gulbarga"]] }), // Bijapur toma Gulbarga em 1491
     ...perYear(1490, 1527, { r: { "IN Bidar": "Sultanato Bahmani (Bidar)" } }), // Qasim Barid no poder de fato desde 1492; último bahmani foge em 1527

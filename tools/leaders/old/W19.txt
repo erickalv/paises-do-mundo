@@ -1,0 +1,20 @@
+# Onda 19 (9/dez/2026): anos 1–99, en.wikipedia (List of Roman emperors, List of emperors of the Han dynasty, Xin dynasty, Vologases I of Parthia).
+# Ano de troca = quem reinava em 31/dez.
+ROM|1|14|Augusto|Imperador
+ROM|14|37|Tibério|Imperador
+ROM|37|41|Calígula|Imperador
+ROM|41|54|Cláudio|Imperador
+ROM|54|68|Nero|Imperador
+ROM|68|69|Galba|Imperador
+ROM|69|79|Vespasiano|Imperador
+ROM|79|81|Tito|Imperador
+ROM|81|96|Domiciano|Imperador
+ROM|96|98|Nerva|Imperador
+PAR|51|78|Vologases I|Rei dos reis
+HAN|1|6|Ping de Han|Imperador
+HAN|6|9|Ruzi Ying (regente: Wang Mang)|Imperador
+XIN|9|23|Wang Mang|Imperador
+HAN|25|57|Guangwu de Han|Imperador
+HAN|57|75|Ming de Han|Imperador
+HAN|75|88|Zhang de Han|Imperador
+HAN|88|106|He de Han|Imperador
