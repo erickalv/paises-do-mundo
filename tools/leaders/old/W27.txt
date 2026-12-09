@@ -1,0 +1,13 @@
+# Onda 27 (9/dez/2026): anos 799–700 a.C., en.wikipedia (Neo-Assyrian Empire, King of Rome, Western Zhou). Ano de troca = quem reinava
+# em 31/dez. Reis de Roma: datas tradicionais (Lívio).
+ASY|-811|-783|Adad-nirari III|Rei
+ASY|-783|-773|Salmanasar IV|Rei
+ASY|-773|-755|Assur-dan III|Rei
+ASY|-755|-745|Assur-nirari V|Rei
+ASY|-745|-727|Tiglate-Pileser III|Rei
+ASY|-727|-722|Salmanasar V|Rei
+ASY|-722|-705|Sargão II|Rei
+ROK|-753|-716|Rômulo|Rei (datas tradicionais)
+ROK|-716|-715|NONE|-
+ZHO|-827|-782|Xuan de Zhou|Rei
+ZHO|-782|-771|You de Zhou|Rei

@@ -1,0 +1,7 @@
+# Onda 28 (9/dez/2026): anos 899–800 a.C., en.wikipedia (Neo-Assyrian Empire, Western Zhou). Ano de troca = quem reinava em 31/dez.
+ASY|-911|-891|Adad-nirari II|Rei
+ASY|-891|-884|Tukulti-Ninurta II|Rei
+ASY|-884|-859|Assurnasirpal II|Rei
+ASY|-859|-824|Salmanasar III|Rei
+ASY|-824|-811|Shamshi-Adad V|Rei
+ZHO|-841|-828|Regência Gonghe|Regência
