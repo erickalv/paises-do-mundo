@@ -53472,6 +53472,36 @@
      37.5
     ]
    }
+  },
+  {
+   "key": "BF Niger 1932",
+   "take": {
+    "from": "Burkina Faso",
+    "iso": [
+     "BF-GNA",
+     "BF-GOU",
+     "BF-KMD",
+     "BF-KMP",
+     "BF-TAP",
+     "BF-OUD",
+     "BF-SEN",
+     "BF-YAG",
+     "BF-SOM"
+    ]
+   }
+  },
+  {
+   "key": "BF Soudan 1932",
+   "take": {
+    "from": "Burkina Faso",
+    "iso": [
+     "BF-YAT",
+     "BF-LOR",
+     "BF-ZON",
+     "BF-SOR",
+     "BF-KOS"
+    ]
+   }
   }
  ],
  "-100": [

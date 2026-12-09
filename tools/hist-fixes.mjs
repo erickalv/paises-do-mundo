@@ -217,13 +217,18 @@ const REPARENT = (key, y) => {
 };
 const NATIVES = [...SA_NATIVES, ...SA_NATIVES.filter(([k]) => RS_ESP.has(k)).map(([k, p, r]) => [k + " | esp", p, r])];
 const SAN = [];
+const JN = []; // chaves CL: juntar à unidade de mesmo nome no fim do ano (buildEras, hist-old.mjs)
 for (let y = -699; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
   for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS, ...CLIO_GAPS]) {
     // povos nativos (SA/NA/AU): o primeiro trecho começa em 1400 (mapas de 1492/1600/1700); antes disso valem os mesmos povos,
     // para o mapa não mudar de 1399 para 1400 (pedido do Erick, 5/dez). Os Estados do mapa (astecas, incas etc.) não são desta camada.
     const first = rng[0], early = y < 1400 && NATKEYS.has(key.replace(/ \| esp$/, "")) && first[0] === 1400 ? first : null;
-    const hit = early ?? rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = hit?.[3];
+    // chaves CL (gen-cliogaps.py): o alvo gravado é a chave que tinha o mesmo nome no build em que o gerador rodou, e muda de
+    // dono quando o mapa muda (ex.: "Império Mongol" na Ásia Central virou "Grão-Principado de Vladimir"); então só o nome vale:
+    // o buildEras (hist-old.mjs) junta a chave, no fim de cada ano, à unidade que então tiver esse nome (evento jn)
+    const hit = early ?? rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = key.startsWith("CL ") ? undefined : hit?.[3];
+    if (key.startsWith("CL ") && name) JN.push({ y, y1: y, jn: [key, name] });
     if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
     else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
     else { const p = LOWKEYS.has(key.replace(/ \| esp$/, "")) && y < 1400 ? `SA fora do Inca | ${parent}` : REPARENT(key, y) ?? parent; if (!byParent.has(p)) byParent.set(p, []); byParent.get(p).push(key); } // povos fora da área inca: ver LOWLAND
@@ -309,4 +314,4 @@ const KZ_STEPPE = [
   ...join(1227, 1241, "Mongolia", "Kazakh Middle", "RU Sibir"),
   ...join(1242, 1395, "RU Astrakhan", "Kazakh Middle", "RU Sibir"),
 ];
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...JN];

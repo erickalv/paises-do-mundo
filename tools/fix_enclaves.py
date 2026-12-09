@@ -37,7 +37,7 @@ REPORT = sys.argv[2] if len(sys.argv) > 2 else None
 # colonial por cima (reporte #10: bolsões de povos na Amazônia colombiana e peruana em 1816)
 GENERIC = re.compile(r"^(Povos indígenas|Povos aborígenes)$")
 NATIVE = re.compile(r"^(SA|NA|AU) ")
-PROTECT = re.compile(r"^(PL |DE Neukamerun|DE Netze|FR Comtat|TR |CA Arctic|ES Douro|ES Soria)| \| esp$")
+PROTECT = re.compile(r"^(CL |PL |DE Neukamerun|DE Netze|FR Comtat|TR |CA Arctic|ES Douro|ES Soria)| \| esp$")
 def rast(pairs):
     return rasterize(pairs, out_shape=(H, W), transform=T, fill=0, dtype="int32")
 
@@ -269,6 +269,24 @@ for si, snap in enumerate(h["snaps"]):
                     sp.append([y, y, q])
     print(sy, "pieces", len(result.get(str(sy), {})), flush=True)
 
+def smooth(spans, K=2, drop=True):
+    """tira piscas: junta brechas de até K anos entre dois trechos com o mesmo destino e apaga trechos de até K anos
+    soltos (sem decisão no ano antes e no ano depois), que fazem a peça ir e voltar sem fonte"""
+    out = []
+    for a, b, q in spans:
+        if out and out[-1][2] == q and a - out[-1][1] - 1 <= K:
+            out[-1][1] = b
+        else:
+            out.append([a, b, q])
+    keep = []
+    for i, (a, b, q) in enumerate(out):
+        before = i > 0 and out[i - 1][1] == a - 1
+        after = i + 1 < len(out) and out[i + 1][0] == b + 1
+        if drop and b - a + 1 <= K and not before and not after:
+            continue
+        keep.append([a, b, q])
+    return keep
+
 # keep what an earlier run decided for pieces this run no longer sees as stray (they are no longer stray because of it)
 path = os.path.join(HERE, "hist-enclaves.json")
 old = json.load(open(path)) if os.path.exists(path) else {}
@@ -291,7 +309,13 @@ for sy, d in old.items():
                 merged[-1][1] = b
             else:
                 merged.append([a, b, q])
-        d2 = result[sy]; d2[k] = merged
+        d2 = result[sy]; d2[k] = smooth(merged, drop=sy == "1900")  # outros snapshots cobrem poucos anos
+for sy, d in result.items():
+    for k in list(d):
+        if PROTECT.search(k):
+            del d[k]; continue
+        d[k] = smooth(sorted(d[k]), drop=sy == "1900")
+        if not d[k]: del d[k]
 json.dump({sy: dict(sorted(d.items())) for sy, d in sorted(result.items())}, open(path, "w"), ensure_ascii=False, indent=0)
 if REPORT:
     with open(REPORT, "w") as f:

@@ -101251,6 +101251,12 @@ export const EVENTS = {
     { y: 1945, f: { "Israel": "x:gb" }, r: { "Burma": "Birmânia (britânica)" } },
     { y: 1945, f: { "Burma": "x:gb" } },
     { y: 1945, m: ["Índia Britânica", "x:gb", ["India", "Pakistan", "Bangladesh"]] },
+    // Alto Volta extinto de 5/set/1932 a 4/set/1947 (fr.wikipedia "Haute-Volta (colonie)"): Fada N'Gourma e Dori ao Níger,
+    // Ouahigouya, Tougan e a margem esquerda do Volta Negro ao Sudão Francês, o resto (Ouagadougou, Bobo-Dioulasso etc.) à Costa do Marfim
+    { y: 1945, m: [null, null, ["Ivory Coast", "Burkina Faso"]] }, { y: 1945, m: [null, null, ["Niger", "BF Niger 1932"]] }, { y: 1945, m: [null, null, ["Mali", "BF Soudan 1932"]] },
+    // mesmos nomes das colônias de 1946 em diante (hist-modern.mjs)
+    { y: 1945, r: { "Mauritania": "Mauritânia (França)", "Niger": "Níger (França)", "Senegal": "Senegal (França)", "Ivory Coast": "Costa do Marfim (França)",
+      "Central African Republic": "Ubangui-Chari (França)", "Gabon": "Gabão (França)", "Chad": "Chade (França)", "Congo": "Congo Francês" } },
     // revisão 1945 (situação em 31/dez/1945)
     { y: 1945, r: { "Mongolia": "República Popular da Mongólia", "Egypt": "Reino do Egito", "Ethiopia": "Império da Etiópia", "Manchuria": "Manchúria (ocupação soviética)", "Somalia": "Somália (adm. britânica)",
       "Saar Protectorate": "Sarre (ocupação francesa)", "Rhodesia": "Rodésia do Sul", "Guyana": "Guiana Britânica", "Dutch Guinea": "Nova Guiné Holandesa",
@@ -101263,7 +101269,7 @@ export const EVENTS = {
       "Grenada": "x:gb", "Saint Kitts and Nevis": "x:gb", "Montserrat": "x:gb", "Anguilla": "x:gb", "Netherlands Antilles": "x:nl", "Saint Martin": "x:fr",
       "Saint Barthelemy": "x:fr", "Rapa Nui": "x:cl", "Bhutan": "blank", "Brunei": "h:bn06" } },
     { y: 1945, m: ["China", "x:tw", ["China", "Taiwan"]] }, // Taiwan entregue à República da China em 25/out/1945
-    { y: 1945, r: { "Benin": "Daomé" }, f: { "Benin": "x:fr" }, o: { "Benin": "França" } }, // "Benin" do mapa de 1945 é o Daomé (colônia francesa na África Ocidental Francesa), não o antigo Reino do Benim; OHM e Cliopatria: French West Africa
+    { y: 1945, r: { "Benin": "Daomé (França)" }, f: { "Benin": "x:fr" }, o: { "Benin": "França" } }, // "Benin" do mapa de 1945 é o Daomé (colônia francesa na África Ocidental Francesa), não o antigo Reino do Benim; OHM e Cliopatria: French West Africa
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1945, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
     // cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia: History of the Isle of Man, Republic of Mulhouse, Bidar Sultanate, Bijapur Sultanate, Kalaburagi
@@ -101491,6 +101497,23 @@ export function buildEras(snaps) {
           unitOf[r0] = r0;
           if (e.m[0] !== null) { name[r0] = e.m[0]; flag[r0] = e.m[1]; } // m com nome null: só junta, mantém nome e bandeira da raiz
         }
+      }
+      // chaves CL (hist-clio.mjs): no fim do ano vão para a unidade que tiver o nome conferido (a vizinha, se houver; senão a maior)
+      let byNm = null;
+      for (const e of evs) {
+        if (!e.jn || e.y > ey || (e.y1 !== undefined && e.y1 < ey) || !idx.has(e.jn[0])) continue;
+        if (!byNm) {
+          byNm = new Map();
+          sn.units.forEach((_, i) => { const r = root(i); if (r === i && name[r]) { if (!byNm.has(name[r])) byNm.set(name[r], []); byNm.get(name[r]).push(r); } });
+          if (!sn.nb) { sn.nb = sn.units.map(() => []); for (const [a, b] of sn.adj) { sn.nb[a].push(b); sn.nb[b].push(a); } }
+        }
+        const ki = idx.get(e.jn[0]), rk = root(ki);
+        const cand = (byNm.get(e.jn[1]) || []).filter((r) => r !== rk && root(r) === r);
+        if (!cand.length) continue;
+        const nbr = new Set(sn.nb[ki].map(root));
+        const near = cand.filter((r) => nbr.has(r));
+        const pool = near.length ? near : cand;
+        unitOf[rk] = pool.reduce((a, b) => (sn.units[b].sr > sn.units[a].sr ? b : a));
       }
       // stray pieces given to the unit around them (hist-enclaves.json, written by fix_enclaves.py from the old maps)
       const moves = [];

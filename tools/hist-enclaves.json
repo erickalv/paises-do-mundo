@@ -17,11 +17,6 @@
 840,
 1530,
 "AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC-2"
-],
-[
-1815,
-1815,
-"AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC-2"
 ]
 ],
 "AU Boonwurrung | Victoria (UK) | AU-VIC#AU-VIC-2": [
@@ -29,16 +24,21 @@
 840,
 1530,
 "AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC"
-],
-[
-1815,
-1815,
-"AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC"
 ]
 ],
 "AU Kurnai | Victoria (UK) | AU-VIC#AU-VIC": [
 [
 840,
+1814,
+"AU Boonwurrung | Victoria (UK) | AU-VIC#AU-VIC"
+],
+[
+1815,
+1815,
+"AU Povos aborígenes | Victoria (UK) | AU-VIC#AU-VIC-2"
+],
+[
+1816,
 1834,
 "AU Boonwurrung | Victoria (UK) | AU-VIC#AU-VIC"
 ]
@@ -128,6 +128,11 @@
 ],
 "Achaea#GR-G": [
 [
+-499,
+-147,
+"Greece"
+],
+[
 1204,
 1402,
 "Greece"
@@ -153,20 +158,6 @@
 "Greece"
 ]
 ],
-"Adjara": [
-[
-1877,
-1877,
-"Guria"
-]
-],
-"Alta California": [
-[
-1848,
-1849,
-"NA Northern Paiute | Mexican Cession | US-NV"
-]
-],
 "Andorra": [
 [
 1013,
@@ -176,7 +167,7 @@
 ],
 "Anhalt": [
 [
-100,
+-499,
 531,
 "Altmark"
 ]
@@ -209,11 +200,6 @@
 ],
 [
 1491,
-1491,
-"SA Diaguita | Argentina"
-],
-[
-1493,
 1532,
 "SA Diaguita | Argentina"
 ]
@@ -260,11 +246,6 @@
 1279,
 1362,
 "Switzerland"
-],
-[
-1490,
-1490,
-"Kingdom of Bavaria"
 ]
 ],
 "Austria Hungary#BA-SRP": [
@@ -453,11 +434,6 @@
 "Erivan"
 ],
 [
-1603,
-1603,
-"Erivan"
-],
-[
 1747,
 1800,
 "Erivan"
@@ -490,21 +466,9 @@
 "Erivan"
 ],
 [
-1603,
-1603,
-"Erivan"
-],
-[
 1747,
 1800,
 "Erivan"
-]
-],
-"Balkh": [
-[
-1451,
-1451,
-"Bukhara"
 ]
 ],
 "Bessarabia#MD-GA": [
@@ -603,11 +567,6 @@
 [
 1815,
 1820,
-"Assam"
-],
-[
-1825,
-1825,
 "Assam"
 ]
 ],
@@ -727,11 +686,6 @@
 1554,
 1560,
 "Bengal Subah"
-],
-[
-1783,
-1783,
-"Bengal Subah"
 ]
 ],
 "British Raj#IN-MZ": [
@@ -832,6 +786,26 @@
 ],
 "British Raj#PK-TA": [
 [
+-499,
+-400,
+"Afghanistan"
+],
+[
+-399,
+-327,
+"Peshawar"
+],
+[
+-326,
+-324,
+"Afghanistan"
+],
+[
+-323,
+-317,
+"Peshawar"
+],
+[
 1749,
 1760,
 "Peshawar"
@@ -852,2338 +826,6 @@
 "Peshawar"
 ]
 ],
-"CL k0 | HB c108 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c108 | RU Okhotsk": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c3 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c3 | RU Okhotsk": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c304 | Amur": [
-[
-1279,
-1293,
-"HB c16 | Amur"
-],
-[
-1294,
-1350,
-"CN Manchuria"
-],
-[
-1351,
-1368,
-"HB c16 | Amur"
-]
-],
-"CL k0 | HB c4 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c4 | RU Okhotsk": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c76 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | HB c76 | RU Okhotsk": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k0 | RU Irkutsk": [
-[
-1227,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k0 | RU Okhotsk": [
-[
-1227,
-1233,
-"RU Okhotsk"
-],
-[
-1271,
-1278,
-"RU Okhotsk"
-],
-[
-1294,
-1350,
-"CN Manchuria"
-],
-[
-1351,
-1368,
-"RU Okhotsk"
-]
-],
-"CL k0 | RU Yakutia": [
-[
-1227,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k0 | RU Yenisei": [
-[
-1227,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k100 | HB c33 | Merv": [
-[
-840,
-869,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k101 | HB c58 | Balkan": [
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-]
-],
-"CL k102 | HB c33 | Merv": [
-[
-840,
-874,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k103 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k104 | HB c22 | Eritrea#ER-SK": [
-[
-1700,
-1768,
-"HB c22 | Eritrea"
-],
-[
-1769,
-1814,
-"CL k48 | HB c22 | Eritrea"
-]
-],
-"CL k105 | HB c20 | Pamir": [
-[
-1234,
-1270,
-"Bukhara"
-],
-[
-1348,
-1351,
-"Bukhara"
-],
-[
-1447,
-1458,
-"Bukhara"
-],
-[
-1469,
-1474,
-"Bukhara"
-],
-[
-1815,
-1815,
-"Bukhara"
-]
-],
-"CL k13 | HB c25 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k13 | HB c27 | RU Tomsk": [
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k13 | HB c40 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k14 | HB c411 | French West Africa": [
-[
-1809,
-1814,
-"HB c411 | French West Africa"
-]
-],
-"CL k16 | HB c25 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k18 | Portuguese Guinea#GW-TO": [
-[
-1492,
-1499,
-"Portuguese Guinea"
-]
-],
-"CL k2 | HB c1 | RU Irkutsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | HB c25 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | HB c25 | RU Yenisei": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | HB c27 | RU Tomsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | HB c27 | RU Yenisei": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | HB c85 | RU Irkutsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | RU Irkutsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | RU Tomsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k2 | RU Yenisei": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k21 | French West Africa#SN-FK": [
-[
-1236,
-1278,
-"HB c92 | Senegal FR"
-]
-],
-"CL k22 | HB c126 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k22 | HB c225 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-],
-[
-1815,
-1879,
-"HB c225 | Ahal"
-]
-],
-"CL k22 | HB c58 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1001,
-1033,
-"HB c58 | Balkan"
-],
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k23 | Balkan": [
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-],
-[
-1791,
-1799,
-"CL k23 | HB c79 | Balkan"
-]
-],
-"CL k23 | HB c106 | Balkan": [
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1359,
-1362,
-"Kazakh Junior"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k23 | HB c126 | Balkan": [
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k23 | HB c58 | Balkan": [
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k23 | HB c79 | Balkan": [
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1359,
-1362,
-"Kazakh Junior"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k24 | HB c188 | RU Yenisei": [
-[
-1396,
-1399,
-"RU Altai"
-]
-],
-"CL k24 | HB c25 | RU Yenisei": [
-[
-1200,
-1218,
-"RU Altai"
-],
-[
-1220,
-1278,
-"RU Altai"
-],
-[
-1396,
-1399,
-"RU Altai"
-]
-],
-"CL k24 | HB c51 | RU Tomsk": [
-[
-1396,
-1399,
-"RU Altai"
-]
-],
-"CL k24 | HB c51 | RU Yenisei": [
-[
-1396,
-1399,
-"RU Altai"
-]
-],
-"CL k25 | HB c25 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k25 | HB c40 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k25 | HB c54 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k3 | HB c2 | Anglo-Egyptian Sudan": [
-[
-500,
-1100,
-"HB c31 | Anglo-Egyptian Sudan"
-],
-[
-1200,
-1278,
-"HB c31 | Anglo-Egyptian Sudan"
-],
-[
-1501,
-1529,
-"HB c31 | Anglo-Egyptian Sudan"
-]
-],
-"CL k3 | HB c31 | Anglo-Egyptian Sudan": [
-[
-500,
-1100,
-"HB c31 | Anglo-Egyptian Sudan"
-],
-[
-1200,
-1278,
-"HB c31 | Anglo-Egyptian Sudan"
-],
-[
-1501,
-1529,
-"HB c31 | Anglo-Egyptian Sudan"
-]
-],
-"CL k30 | HB c40 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k36 | HB c25 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k36 | HB c27 | RU Tomsk": [
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k36 | HB c40 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k38 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k38 | HB c33 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k39 | HB c108 | RU Irkutsk": [
-[
-1201,
-1278,
-"CL k39 | HB c4 | RU Irkutsk"
-]
-],
-"CL k39 | HB c76 | RU Irkutsk": [
-[
-1201,
-1278,
-"CL k39 | HB c4 | RU Irkutsk"
-]
-],
-"CL k4 | HB c1 | RU Irkutsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k4 | HB c27 | RU Yenisei": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k4 | HB c85 | RU Irkutsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k4 | HB c85 | RU Yenisei": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k4 | RU Irkutsk": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1351,
-1368,
-"CL k2 | RU Yenisei"
-]
-],
-"CL k4 | RU Yenisei": [
-[
-1220,
-1230,
-"RU Yenisei"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1351,
-1368,
-"CL k2 | RU Yenisei"
-]
-],
-"CL k45 | HB c33 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k47 | HB c33 | Ahal": [
-[
-840,
-874,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k47 | HB c33 | Merv": [
-[
-840,
-874,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k49 | HB c53 | Balkan": [
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1359,
-1362,
-"Kazakh Junior"
-],
-[
-1400,
-1446,
-"Kazakh Junior"
-]
-],
-"CL k49 | HB c79 | Balkan": [
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1359,
-1362,
-"Kazakh Junior"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k5 | Nigeria#NG-KO": [
-[
-1805,
-1814,
-"HB c384 | Nigeria"
-]
-],
-"CL k5 | Nigeria#NG-NI": [
-[
-1809,
-1810,
-"HB c432 | Nigeria"
-]
-],
-"CL k5 | Nigeria#NG-ZA": [
-[
-1805,
-1808,
-"CL k5 | HB c83 | Nigeria"
-]
-],
-"CL k50 | HB c20 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k51 | HB c254 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-]
-],
-"CL k51 | HB c331 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-]
-],
-"CL k51 | HB c379 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-]
-],
-"CL k51 | HB c443 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-]
-],
-"CL k53 | HB c126 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k53 | HB c58 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1001,
-1033,
-"HB c58 | Balkan"
-],
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k54 | HB c190 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k54 | HB c20 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k55 | HB c190 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k55 | HB c20 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k55 | HB c254 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-]
-],
-"CL k55 | HB c443 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-]
-],
-"CL k57 | HB c225 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-],
-[
-1815,
-1879,
-"HB c225 | Ahal"
-]
-],
-"CL k57 | HB c316 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k57 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k6 | French West Africa#ML-4": [
-[
-1475,
-1491,
-"HB c228 | French West Africa"
-]
-],
-"CL k6 | HB c201 | Mauritania": [
-[
-1900,
-1902,
-"CL k6 | HB c201 | French West Africa"
-]
-],
-"CL k60 | Hail": [
-[
-840,
-1098,
-"Hejaz"
-]
-],
-"CL k62 | HB c27 | RU Tomsk": [
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k62 | RU Tomsk": [
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k63 | HB c126 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k63 | HB c140 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k63 | HB c268 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1001,
-1033,
-"CL k69 | HB c268 | Balkan"
-],
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k66 | HB c225 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-],
-[
-1815,
-1879,
-"HB c225 | Ahal"
-]
-],
-"CL k67 | HB c126 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k67 | HB c58 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1001,
-1033,
-"HB c58 | Balkan"
-],
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k68 | HB c316 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k68 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k68 | HB c33 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k69 | HB c140 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k69 | HB c268 | Balkan": [
-[
-840,
-910,
-"HB c58 | Balkan"
-],
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1335,
-1343,
-"HB c58 | Balkan"
-]
-],
-"CL k7 | HB c3 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k7 | HB c3 | RU Okhotsk": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k7 | HB c3 | Ussuri": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k7 | RU Okhotsk": [
-[
-1227,
-1233,
-"RU Okhotsk"
-],
-[
-1271,
-1278,
-"RU Okhotsk"
-],
-[
-1294,
-1350,
-"CN Manchuria"
-],
-[
-1351,
-1368,
-"RU Okhotsk"
-]
-],
-"CL k70 | HB c58 | Balkan": [
-[
-1200,
-1207,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1211,
-1218,
-"CL k23 | HB c79 | Balkan"
-],
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k70 | HB c79 | Balkan": [
-[
-1234,
-1258,
-"Balkan"
-],
-[
-1359,
-1362,
-"Kazakh Junior"
-],
-[
-1400,
-1401,
-"HB c79 | Balkan"
-]
-],
-"CL k71 | HB c20 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1447,
-1458,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k73 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k74 | HB c33 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k75 | HB c33 | Merv": [
-[
-840,
-869,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k76 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k77 | HB c33 | Merv": [
-[
-840,
-869,
-"HB c33 | Ahal"
-],
-[
-884,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k79 | HB c225 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-],
-[
-1815,
-1879,
-"HB c225 | Ahal"
-]
-],
-"CL k8 | HB c12 | Ussuri": [
-[
-1227,
-1278,
-"Ussuri"
-],
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k8 | HB c3 | Ussuri": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k8 | Ussuri": [
-[
-1227,
-1278,
-"Ussuri"
-],
-[
-1279,
-1293,
-"CL k8 | HB c3 | Ussuri"
-],
-[
-1294,
-1350,
-"CN Manchuria"
-],
-[
-1351,
-1368,
-"CL k8 | HB c3 | Ussuri"
-]
-],
-"CL k80 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k82 | HB c33 | Ahal": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k82 | HB c33 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k83 | HB c33 | Merv": [
-[
-840,
-874,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k84 | HB c33 | Merv": [
-[
-840,
-869,
-"HB c33 | Ahal"
-],
-[
-876,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k85 | HB c40 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k85 | HB c54 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k86 | HB c4 | RU Irkutsk": [
-[
-1402,
-1439,
-"RU Transbaikal"
-],
-[
-1468,
-1499,
-"RU Transbaikal"
-]
-],
-"CL k87 | HB c40 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k87 | HB c54 | RU Tomsk": [
-[
-1200,
-1210,
-"RU Altai"
-],
-[
-1231,
-1233,
-"HB c40 | RU Tomsk"
-],
-[
-1396,
-1399,
-"HB c40 | RU Tomsk"
-]
-],
-"CL k89 | HB c22 | Eritrea#ER-DU": [
-[
-1700,
-1768,
-"HB c22 | Eritrea"
-]
-],
-"CL k90 | HB c31 | Anglo-Egyptian Sudan": [
-[
-500,
-1100,
-"HB c31 | Anglo-Egyptian Sudan"
-],
-[
-1200,
-1278,
-"HB c31 | Anglo-Egyptian Sudan"
-],
-[
-1501,
-1529,
-"HB c31 | Anglo-Egyptian Sudan"
-]
-],
-"CL k91 | HB c190 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-],
-[
-1815,
-1815,
-"HB c20 | Pamir"
-]
-],
-"CL k91 | HB c331 | Pamir": [
-[
-1211,
-1218,
-"HB c20 | Pamir"
-],
-[
-1260,
-1270,
-"HB c20 | Pamir"
-]
-],
-"CL k93 | HB c33 | Merv": [
-[
-840,
-897,
-"HB c33 | Ahal"
-],
-[
-1190,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
-"CL k94 | Hail": [
-[
-840,
-877,
-"Hejaz"
-],
-[
-911,
-1098,
-"Hejaz"
-]
-],
-"CL k98 | HB c3 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k98 | HB c4 | Amur": [
-[
-1279,
-1350,
-"CN Manchuria"
-]
-],
-"CL k99 | HB c33 | Merv": [
-[
-840,
-874,
-"HB c33 | Ahal"
-],
-[
-884,
-885,
-"HB c33 | Ahal"
-],
-[
-896,
-897,
-"HB c33 | Ahal"
-],
-[
-1202,
-1207,
-"HB c33 | Ahal"
-],
-[
-1234,
-1258,
-"HB c33 | Ahal"
-],
-[
-1335,
-1337,
-"HB c33 | Ahal"
-]
-],
 "CN Henan#CN-HE": [
 [
 840,
@@ -3194,20 +836,6 @@
 1000,
 1126,
 "Manchu Empire"
-]
-],
-"CN Shanxi": [
-[
-756,
-756,
-"CN Henan"
-]
-],
-"CZ Moravia": [
-[
-1000,
-1000,
-"AT Niederosterreich"
 ]
 ],
 "Calais": [
@@ -3238,11 +866,6 @@
 [
 1220,
 1240,
-"Andhra"
-],
-[
-1330,
-1330,
 "Andhra"
 ],
 [
@@ -3284,12 +907,7 @@
 ],
 "Chile#CL-LL-2": [
 [
-100,
-1532,
-"Chile#CL-LL"
-],
-[
-1533,
+-499,
 1540,
 "SA Chono | Chile#CL-LL-4"
 ]
@@ -3435,6 +1053,16 @@
 ],
 "Dalmatia": [
 [
+-499,
+-169,
+"Bosnia-Herzegovina"
+],
+[
+-99,
+-34,
+"Bosnia-Herzegovina"
+],
+[
 980,
 992,
 "Bosnia-Herzegovina"
@@ -3493,6 +1121,16 @@
 ],
 "Dubrovnik#HR-19": [
 [
+-499,
+-169,
+"Bosnia-Herzegovina"
+],
+[
+-99,
+-34,
+"Bosnia-Herzegovina"
+],
+[
 1000,
 1180,
 "Bosnia-Herzegovina"
@@ -3506,16 +1144,6 @@
 1492,
 1500,
 "Bosnia-Herzegovina"
-],
-[
-1700,
-1700,
-"Bosnia-Herzegovina"
-],
-[
-1800,
-1800,
-"Dalmatia"
 ]
 ],
 "Duchy of Holstein": [
@@ -3533,11 +1161,6 @@
 "Duchy of Holstein#DE-NI": [
 [
 840,
-841,
-"Bremen-Verden"
-],
-[
-843,
 1700,
 "Bremen-Verden"
 ]
@@ -3557,11 +1180,6 @@
 ],
 [
 1460,
-1529,
-"Denmark#DE-SH"
-],
-[
-1531,
 1620,
 "Denmark#DE-SH"
 ],
@@ -3574,63 +1192,6 @@
 1781,
 1800,
 "Denmark#DE-SH"
-]
-],
-"ES Almeria": [
-[
-1090,
-1090,
-"ES Andalusia"
-],
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"ES Andalusia": [
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"ES Extremadura": [
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"ES Granada": [
-[
-1090,
-1090,
-"ES Andalusia"
-],
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"ES Malaga": [
-[
-1090,
-1090,
-"ES Andalusia"
-],
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"ES Murcia": [
-[
-1140,
-1140,
-"ES Toledo"
 ]
 ],
 "ES Navarra#ES-NA": [
@@ -3662,13 +1223,6 @@
 "ES Zaragoza"
 ]
 ],
-"ES Toledo#ES-M": [
-[
-711,
-712,
-"ES Douro Sul"
-]
-],
 "ES Tortosa": [
 [
 1081,
@@ -3678,16 +1232,14 @@
 ],
 "East Thrace": [
 [
-1369,
-1370,
-"Western Thrace"
-]
+-499,
+-479,
+"Ottoman Macedonia"
 ],
-"Eastern Rumelia": [
 [
-1369,
-1370,
-"Western Thrace"
+-332,
+-330,
+"Thessaly"
 ]
 ],
 "Ecuador#EC-E": [
@@ -3736,11 +1288,6 @@
 ],
 [
 1335,
-1356,
-"Azerbaijani khanates"
-],
-[
-1358,
 1392,
 "Azerbaijani khanates"
 ],
@@ -3795,6 +1342,11 @@
 ]
 ],
 "France#ES-GI": [
+[
+-499,
+-219,
+"Catalonia"
+],
 [
 660,
 718,
@@ -4037,7 +1589,7 @@
 ],
 "Germany#DE-MV": [
 [
-100,
+-499,
 810,
 "Germany"
 ],
@@ -4092,11 +1644,6 @@
 1530,
 1620,
 "Lithuania GD"
-],
-[
-1640,
-1640,
-"Lithuania GD"
 ]
 ],
 "Germany#LT-KL-2": [
@@ -4123,11 +1670,6 @@
 [
 1530,
 1620,
-"Lithuania GD"
-],
-[
-1640,
-1640,
 "Lithuania GD"
 ]
 ],
@@ -4185,23 +1727,8 @@
 "ES Andalusia"
 ],
 [
-1140,
-1140,
-"ES Toledo"
-],
-[
 1145,
 1230,
-"ES Andalusia"
-],
-[
-1260,
-1260,
-"ES Andalusia"
-],
-[
-1300,
-1300,
 "ES Andalusia"
 ]
 ],
@@ -4219,11 +1746,6 @@
 [
 1200,
 1450,
-"Duchy of Holstein"
-],
-[
-1630,
-1630,
 "Duchy of Holstein"
 ],
 [
@@ -4258,13 +1780,13 @@
 ],
 "Greece#GR-G": [
 [
-1204,
-1459,
+-499,
+-147,
 "Morea"
 ],
 [
-1685,
-1686,
+1204,
+1459,
 "Morea"
 ]
 ],
@@ -4283,13 +1805,6 @@
 1360,
 1400,
 "Tinos#GR-L"
-]
-],
-"HB c0 | Bechuanaland": [
-[
-1884,
-1884,
-"HB c198 | Rhodesia"
 ]
 ],
 "HB c0 | British Central Africa#MW-LK": [
@@ -4334,13 +1849,6 @@
 "Mozambique PT"
 ]
 ],
-"HB c0 | Rhodesia#ZW-MN": [
-[
-1884,
-1884,
-"HB c198 | Rhodesia"
-]
-],
 "HB c1 | RU Irkutsk": [
 [
 1279,
@@ -4374,12 +1882,12 @@
 [
 1211,
 1218,
-"CL k23 | HB c79 | Balkan"
+"CL k23 | HB c106 | Balkan"
 ],
 [
 1359,
 1362,
-"Kazakh Junior"
+"CL k23 | HB c106 | Balkan"
 ]
 ],
 "HB c108 | Amur": [
@@ -4392,6 +1900,11 @@
 "HB c108 | RU Irkutsk": [
 [
 1201,
+1205,
+"CL k39 | HB c4 | RU Irkutsk"
+],
+[
+1206,
 1278,
 "HB c4 | RU Irkutsk"
 ],
@@ -4507,11 +2020,6 @@
 1211,
 1218,
 "Bukhara"
-],
-[
-1815,
-1815,
-"HB c254 | Pamir"
 ]
 ],
 "HB c2 | Anglo-Egyptian Sudan": [
@@ -4560,11 +2068,6 @@
 1211,
 1218,
 "Bukhara"
-],
-[
-1815,
-1815,
-"HB c254 | Pamir"
 ]
 ],
 "HB c200 | Gold Coast#GH-NP": [
@@ -4606,7 +2109,7 @@
 [
 1815,
 1879,
-"HB c33 | Ahal"
+"CL k57 | HB c33 | Ahal"
 ]
 ],
 "HB c236 | Gold Coast": [
@@ -4617,11 +2120,6 @@
 ],
 [
 1601,
-1714,
-"Ashanti"
-],
-[
-1716,
 1900,
 "Ashanti"
 ]
@@ -4643,6 +2141,11 @@
 "HB c25 | RU Tomsk": [
 [
 1200,
+1200,
+"CL k25 | HB c25 | RU Tomsk"
+],
+[
+1201,
 1210,
 "RU Altai"
 ]
@@ -4689,7 +2192,7 @@
 ],
 "HB c276 | French West Africa#CI-13": [
 [
-840,
+-299,
 900,
 "French West Africa#CI-13"
 ],
@@ -4712,11 +2215,6 @@
 ],
 [
 1650,
-1714,
-"Ashanti"
-],
-[
-1716,
 1879,
 "Ashanti"
 ]
@@ -4729,11 +2227,6 @@
 ]
 ],
 "HB c277 | Gold Coast#GH-EP": [
-[
-1530,
-1599,
-"Gold Coast"
-],
 [
 1801,
 1814,
@@ -4749,7 +2242,7 @@
 ],
 "HB c28 | Papua New Guinea#PG-WBK": [
 [
-840,
+-299,
 999,
 "Papua New Guinea#PG-WBK"
 ],
@@ -4757,20 +2250,6 @@
 1401,
 1883,
 "Papua New Guinea#PG-WBK"
-]
-],
-"HB c285 | French West Africa": [
-[
-1809,
-1814,
-"HB c352 | Nigeria"
-]
-],
-"HB c285 | Nigeria": [
-[
-1809,
-1814,
-"HB c352 | Nigeria"
 ]
 ],
 "HB c3 | Amur": [
@@ -4810,7 +2289,7 @@
 ],
 "HB c3 | Ussuri#RU-PRI": [
 [
-840,
+-299,
 915,
 "Ussuri#RU-PRI"
 ]
@@ -4878,27 +2357,8 @@
 ],
 [
 1650,
-1714,
-"Ashanti"
-],
-[
-1716,
 1900,
 "Ashanti"
-]
-],
-"HB c330 | French West Africa": [
-[
-1809,
-1814,
-"HB c352 | Nigeria"
-]
-],
-"HB c330 | Nigeria": [
-[
-1809,
-1814,
-"HB c352 | Nigeria"
 ]
 ],
 "HB c331 | Pamir": [
@@ -4952,18 +2412,8 @@
 ],
 "HB c38 | North Borneo#MY-12": [
 [
-1100,
-1100,
-"Malaya#ID-KI"
-],
-[
 1650,
 1700,
-"Malaya#ID-KI"
-],
-[
-1880,
-1880,
 "Malaya#ID-KI"
 ]
 ],
@@ -5024,6 +2474,11 @@
 "HB c40 | RU Tomsk": [
 [
 1200,
+1200,
+"CL k36 | HB c40 | RU Tomsk"
+],
+[
+1201,
 1210,
 "RU Altai"
 ]
@@ -5039,7 +2494,7 @@
 [
 1809,
 1814,
-"French West Africa"
+"CL k14 | French West Africa"
 ]
 ],
 "HB c429 | Togoland": [
@@ -5088,21 +2543,7 @@
 [
 1809,
 1814,
-"French West Africa"
-]
-],
-"HB c457 | Nigeria": [
-[
-1809,
-1814,
-"HB c352 | Nigeria"
-]
-],
-"HB c459 | French West Africa": [
-[
-1809,
-1814,
-"HB c352 | Nigeria"
+"CL k14 | French West Africa"
 ]
 ],
 "HB c461 | Nigeria": [
@@ -5134,13 +2575,6 @@
 1701,
 1814,
 "HB c93 | Italian Somaliland"
-]
-],
-"HB c5 | Natal": [
-[
-1838,
-1838,
-"HB c77 | Natal"
 ]
 ],
 "HB c5 | Portuguese East Africa": [
@@ -5179,6 +2613,11 @@
 "HB c54 | RU Tomsk": [
 [
 1200,
+1200,
+"CL k87 | HB c54 | RU Tomsk"
+],
+[
+1201,
 1210,
 "RU Altai"
 ]
@@ -5266,21 +2705,11 @@
 1801,
 1820,
 "HB c7 | Sierra Leone GB"
-],
-[
-1895,
-1895,
-"HB c7 | Liberia"
 ]
 ],
 "HB c7 | Sierra Leone#SL-W": [
 [
 1787,
-1788,
-"HB c7 | Sierra Leone GB"
-],
-[
-1791,
 1895,
 "HB c7 | Sierra Leone GB"
 ]
@@ -5309,6 +2738,11 @@
 "HB c76 | RU Irkutsk": [
 [
 1201,
+1205,
+"CL k39 | HB c4 | RU Irkutsk"
+],
+[
+1206,
 1278,
 "HB c4 | RU Irkutsk"
 ],
@@ -5321,8 +2755,13 @@
 "HB c76 | RU Okhotsk": [
 [
 1279,
+1293,
+"CL k0 | HB c76 | RU Okhotsk"
+],
+[
+1294,
 1350,
-"CN Manchuria"
+"CL k0 | RU Okhotsk"
 ]
 ],
 "HB c79 | Balkan": [
@@ -5364,11 +2803,6 @@
 [
 1380,
 1400,
-"Sweden–Norway"
-],
-[
-1500,
-1500,
 "Sweden–Norway"
 ]
 ],
@@ -5412,11 +2846,6 @@
 ],
 [
 1447,
-1450,
-"Afghanistan"
-],
-[
-1452,
 1505,
 "Afghanistan"
 ],
@@ -5445,11 +2874,6 @@
 ],
 "IN Gujarat": [
 [
-1304,
-1304,
-"Maratha"
-],
-[
 1392,
 1397,
 "Maratha"
@@ -5468,6 +2892,26 @@
 ]
 ],
 "India": [
+[
+-329,
+-326,
+"PK Balochistan"
+],
+[
+-323,
+-316,
+"Persia"
+],
+[
+-315,
+-313,
+"PK Balochistan"
+],
+[
+-312,
+-304,
+"Persia"
+],
 [
 849,
 960,
@@ -5500,13 +2944,15 @@
 ],
 [
 1650,
-1899,
-"Persia"
-],
-[
-1901,
 1912,
 "Persia"
+]
+],
+"Ionian Islands": [
+[
+-229,
+-147,
+"Greece"
 ]
 ],
 "Italy#CH-VS": [
@@ -5536,18 +2982,8 @@
 "Valais"
 ],
 [
-1706,
-1707,
-"Valais"
-],
-[
 1717,
 1719,
-"Valais"
-],
-[
-1800,
-1800,
 "Valais"
 ]
 ],
@@ -5570,11 +3006,6 @@
 [
 1492,
 1520,
-"Venetia"
-],
-[
-1706,
-1707,
 "Venetia"
 ],
 [
@@ -5618,22 +3049,12 @@
 1798,
 1801,
 "Piedmont"
-],
-[
-1810,
-1810,
-"Piedmont"
 ]
 ],
 "Italy#IT-TN": [
 [
 840,
 1534,
-"Venetia"
-],
-[
-1706,
-1707,
 "Venetia"
 ],
 [
@@ -5706,6 +3127,13 @@
 "Gorizia"
 ]
 ],
+"Kabul": [
+[
+-323,
+-304,
+"Afghanistan"
+]
+],
 "Kartli-Kakheti": [
 [
 1801,
@@ -5722,7 +3150,7 @@
 ],
 "Kingdom of Bavaria#DE-SN": [
 [
-100,
+-15,
 475,
 "Germany"
 ],
@@ -5749,6 +3177,13 @@
 843,
 1714,
 "Bremen-Verden"
+]
+],
+"Kosovo and Macedonia": [
+[
+-332,
+-330,
+"Thessaly"
 ]
 ],
 "Liechtenstein": [
@@ -5785,6 +3220,20 @@
 840,
 1437,
 "SA Wari | Lima"
+]
+],
+"Lucca": [
+[
+-499,
+-207,
+"Tuscany"
+]
+],
+"MK North": [
+[
+-332,
+-330,
+"Thessaly"
 ]
 ],
 "Malaya#BN-TE": [
@@ -5835,22 +3284,12 @@
 840,
 1719,
 "Tibet"
-],
-[
-1912,
-1912,
-"Tibet"
 ]
 ],
 "Manchu Empire#IN-AR": [
 [
 840,
 1719,
-"Tibet"
-],
-[
-1912,
-1912,
 "Tibet"
 ]
 ],
@@ -5906,11 +3345,6 @@
 1649,
 1719,
 "Bhutan"
-],
-[
-1912,
-1912,
-"Tibet"
 ]
 ],
 "Manchu Empire#RU-BU": [
@@ -5927,11 +3361,6 @@
 [
 1351,
 1690,
-"Mongolia"
-],
-[
-1911,
-1912,
 "Mongolia"
 ]
 ],
@@ -5983,16 +3412,6 @@
 ],
 [
 1632,
-1699,
-"CL k12 | HB c129 | RU Yenisei"
-],
-[
-1700,
-1700,
-"Tuva"
-],
-[
-1701,
 1714,
 "CL k12 | HB c129 | RU Yenisei"
 ],
@@ -6102,6 +3521,11 @@
 ],
 "Monaco": [
 [
+-499,
+-122,
+"Nice"
+],
+[
 260,
 273,
 "Nice"
@@ -6109,11 +3533,6 @@
 [
 443,
 492,
-"Nice"
-],
-[
-570,
-570,
 "Nice"
 ],
 [
@@ -6142,13 +3561,6 @@
 1227,
 1233,
 "CN Inner Mongolia"
-]
-],
-"Montenegro": [
-[
-1371,
-1372,
-"Ottoman Sandzak"
 ]
 ],
 "Montenegro#ME-01": [
@@ -6214,18 +3626,6 @@
 1670,
 1800,
 "NA Assiniboin | Louisiana N | US-ND"
-]
-],
-"NA Athabaskan | Rupert's Land | CA-NT#CA-NT": [
-[
-840,
-1660,
-"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-8"
-],
-[
-1669,
-1869,
-"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-8"
 ]
 ],
 "NA Eyaq | Canada": [
@@ -6327,11 +3727,6 @@
 840,
 1400,
 "NA Papago | Mexico#MX-SON"
-],
-[
-1500,
-1500,
-"NA Papago | Mexico#MX-SON"
 ]
 ],
 "Netherlands Indies": [
@@ -6356,11 +3751,6 @@
 "Nice": [
 [
 443,
-458,
-"Piedmont"
-],
-[
-461,
 530,
 "Piedmont"
 ],
@@ -6461,6 +3851,26 @@
 ],
 "Ottoman Empire#TR-17": [
 [
+-499,
+-479,
+"Ottoman Macedonia"
+],
+[
+-478,
+-335,
+"East Thrace"
+],
+[
+-332,
+-330,
+"Thessaly"
+],
+[
+-323,
+-200,
+"East Thrace"
+],
+[
 1071,
 1079,
 "East Thrace"
@@ -6468,16 +3878,6 @@
 [
 1185,
 1350,
-"East Thrace"
-],
-[
-1369,
-1370,
-"Western Thrace"
-],
-[
-1912,
-1912,
 "East Thrace"
 ]
 ],
@@ -6488,30 +3888,18 @@
 "TR Diyarbakir"
 ]
 ],
+"Ottoman Macedonia": [
+[
+-332,
+-330,
+"Thessaly"
+]
+],
 "PT Lisbon": [
 [
 1009,
 1093,
 "PT South"
-],
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"PT South": [
-[
-1140,
-1140,
-"ES Toledo"
-]
-],
-"Panama": [
-[
-1810,
-1810,
-"SA Emberá Dobidá | Colombia"
 ]
 ],
 "Persia#RU-DA": [
@@ -6524,11 +3912,6 @@
 1130,
 1200,
 "RU N Caucasus"
-],
-[
-1530,
-1530,
-"Azerbaijani khanates"
 ],
 [
 1590,
@@ -6556,6 +3939,11 @@
 1335,
 1356,
 "West Persia"
+],
+[
+1357,
+1357,
+"Persia"
 ],
 [
 1358,
@@ -6591,11 +3979,6 @@
 ],
 [
 1335,
-1356,
-"Azerbaijani khanates"
-],
-[
-1358,
 1392,
 "Azerbaijani khanates"
 ],
@@ -6609,11 +3992,6 @@
 [
 1210,
 1219,
-"Persia"
-],
-[
-1392,
-1392,
 "Persia"
 ]
 ],
@@ -6681,11 +4059,6 @@
 840,
 1550,
 "ID Lesser Sundas#ID-NT"
-],
-[
-1640,
-1640,
-"ID Lesser Sundas#ID-NT"
 ]
 ],
 "RU Astrakhan": [
@@ -6716,16 +4089,6 @@
 [
 840,
 1128,
-"RU Middle Volga"
-],
-[
-1200,
-1200,
-"RU Middle Volga"
-],
-[
-1400,
-1400,
 "RU Middle Volga"
 ]
 ],
@@ -6763,18 +4126,6 @@
 1610,
 1650,
 "Banat"
-],
-[
-1715,
-1715,
-"Banat"
-]
-],
-"Roussillon": [
-[
-1640,
-1640,
-"Catalonia"
 ]
 ],
 "Royal Prussia": [
@@ -6794,13 +4145,6 @@
 1200,
 1200,
 "East Prussia"
-]
-],
-"Rupert's Land#CA-NU": [
-[
-1670,
-1869,
-"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT"
 ]
 ],
 "Rupert's Land#CA-NU-10": [
@@ -6839,26 +4183,9 @@
 "NA T'atsaot'ine | Rupert's Land#CA-NU-12"
 ]
 ],
-"Rupert's Land#CA-NU-4": [
-[
-1670,
-1869,
-"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-2"
-]
-],
 "Rupert's Land#CA-NU-7": [
 [
 1670,
-1760,
-"NA Povos indígenas | Canada | CA-QC"
-],
-[
-1761,
-1762,
-"NA Povos indígenas | Rupert's Land | CA-NT#CA-NT-3"
-],
-[
-1763,
 1869,
 "NA Povos indígenas | Canada | CA-QC"
 ]
@@ -6950,6 +4277,16 @@
 ],
 [
 1400,
+1450,
+"Balkh"
+],
+[
+1451,
+1451,
+"Bukhara"
+],
+[
+1452,
 1491,
 "Balkh"
 ],
@@ -7134,9 +4471,19 @@
 ],
 "Russian Empire#KP-13": [
 [
-840,
-1199,
+-299,
+915,
+"CL k8 | HB c12 | Ussuri"
+],
+[
+916,
+1125,
 "HB c12 | Ussuri"
+],
+[
+1126,
+1199,
+"CL k8 | HB c12 | Ussuri"
 ],
 [
 1200,
@@ -7145,18 +4492,18 @@
 ],
 [
 1206,
-1230,
-"HB c12 | Ussuri"
+1226,
+"CL k8 | HB c12 | Ussuri"
 ],
 [
-1234,
-1270,
+1227,
+1230,
 "Ussuri"
 ],
 [
-1271,
+1234,
 1278,
-"HB c12 | Ussuri"
+"Ussuri"
 ],
 [
 1279,
@@ -7165,6 +4512,11 @@
 ],
 [
 1501,
+1643,
+"CL k8 | HB c12 | Ussuri"
+],
+[
+1644,
 1800,
 "HB c12 | Ussuri"
 ]
@@ -7226,11 +4578,6 @@
 1807,
 1814,
 "Congress Poland"
-],
-[
-1830,
-1830,
-"Congress Poland"
 ]
 ],
 "Russian Empire#SE-BD": [
@@ -7258,8 +4605,58 @@
 ],
 [
 1000,
-1380,
+1186,
 "HB c225 | Ahal"
+],
+[
+1187,
+1189,
+"CL k22 | HB c225 | Ahal"
+],
+[
+1190,
+1207,
+"Ahal"
+],
+[
+1208,
+1210,
+"Khiva"
+],
+[
+1211,
+1219,
+"Ahal"
+],
+[
+1220,
+1230,
+"CL k22 | HB c225 | Ahal"
+],
+[
+1231,
+1233,
+"HB c126 | Balkan"
+],
+[
+1234,
+1258,
+"Balkan"
+],
+[
+1259,
+1334,
+"CL k22 | HB c225 | Ahal"
+],
+[
+1335,
+1337,
+"HB c33 | Ahal"
+],
+[
+1338,
+1380,
+"CL k22 | HB c225 | Ahal"
 ],
 [
 1381,
@@ -7269,7 +4666,7 @@
 [
 1447,
 1458,
-"HB c225 | Ahal"
+"CL k22 | HB c225 | Ahal"
 ],
 [
 1459,
@@ -7278,11 +4675,21 @@
 ],
 [
 1469,
-1529,
-"HB c225 | Ahal"
+1511,
+"CL k22 | HB c225 | Ahal"
 ],
 [
-1530,
+1512,
+1525,
+"Khiva"
+],
+[
+1526,
+1528,
+"CL k22 | HB c225 | Ahal"
+],
+[
+1529,
 1739,
 "Khiva"
 ],
@@ -7298,8 +4705,13 @@
 ],
 [
 1783,
-1868,
+1814,
 "HB c225 | Ahal"
+],
+[
+1815,
+1868,
+"CL k22 | HB c225 | Ahal"
 ]
 ],
 "Russian Empire#UA-61": [
@@ -7365,15 +4777,6 @@
 "SA Povos indígenas | Maranhao | BR-PA"
 ]
 ],
-"SA Chono | Chile#CL-LL": [],
-"SA Chono | Chile#CL-LL-3": [
-[
-1492,
-1492,
-"SA Wallmapu (Mapuche) | Chile#CL-LL"
-]
-],
-"SA Chono | Chile#CL-LL-4": [],
 "SA Emberá Katío/Eyabida | Colombia#CO-CUN": [
 [
 840,
@@ -7597,13 +5000,6 @@
 "SA Povos indígenas | Argentina | BR-RS | esp"
 ]
 ],
-"SA Povos indígenas | Argentina | Uruguay": [
-[
-1815,
-1815,
-"SA Bohanes | Uruguay | Uruguay"
-]
-],
 "SA Povos indígenas | Chile | Araucania": [
 [
 840,
@@ -7682,11 +5078,6 @@
 "SA Quechua | Argentina": [
 [
 840,
-1491,
-"SA Chichas | Argentina"
-],
-[
-1493,
 1532,
 "SA Chichas | Argentina"
 ]
@@ -7771,7 +5162,7 @@
 [
 1534,
 1540,
-"SA Tekohá (Guarani) | Kingdom of Brazil | BR-MG"
+"SA Kaingang | Kingdom of Brazil | BR-SP"
 ]
 ],
 "SA Tekohá (Guarani) | Liga Federal": [
@@ -7888,11 +5279,6 @@
 "Savoy and Nice#FR-06": [
 [
 443,
-458,
-"Piedmont"
-],
-[
-461,
 530,
 "Piedmont"
 ],
@@ -7906,11 +5292,6 @@
 [
 1380,
 1400,
-"Sweden–Norway"
-],
-[
-1500,
-1500,
 "Sweden–Norway"
 ]
 ],
@@ -7941,11 +5322,6 @@
 1220,
 1320,
 "Habsburg Serbia"
-],
-[
-1717,
-1717,
-"Banat"
 ],
 [
 1720,
@@ -8009,7 +5385,7 @@
 ],
 "SwPom South#DE-MV-2": [
 [
-100,
+-499,
 810,
 "Germany"
 ],
@@ -8041,7 +5417,7 @@
 ],
 "SwPom#DE-MV": [
 [
-100,
+-499,
 810,
 "Germany"
 ],
@@ -8204,11 +5580,6 @@
 ],
 [
 1200,
-1218,
-"Mongolia"
-],
-[
-1220,
 1226,
 "Mongolia"
 ],
@@ -8219,25 +5590,8 @@
 ],
 [
 1234,
-1529,
-"Mongolia"
-],
-[
-1531,
 1690,
 "Mongolia"
-],
-[
-1700,
-1700,
-"HB c188 | RU Yenisei"
-]
-],
-"Tyrol": [
-[
-1490,
-1490,
-"Kingdom of Bavaria"
 ]
 ],
 "Tyrol#AT-7": [
@@ -8297,11 +5651,6 @@
 [
 1520,
 1530,
-"UA Zaporozhia"
-],
-[
-1774,
-1774,
 "UA Zaporozhia"
 ]
 ],
@@ -8459,21 +5808,14 @@
 1638,
 1663,
 "New Sweden"
-],
-[
-1673,
-1673,
-"New Sweden"
-]
-],
-"Valencia": [
-[
-1140,
-1140,
-"ES Toledo"
 ]
 ],
 "Valencia#ES-V": [
+[
+-499,
+-200,
+"ES Zaragoza"
+],
 [
 1010,
 1060,
@@ -8492,11 +5834,6 @@
 [
 1220,
 1237,
-"ES Zaragoza"
-],
-[
-1705,
-1706,
 "ES Zaragoza"
 ]
 ],
@@ -8572,11 +5909,6 @@
 ],
 "West Persia": [
 [
-1357,
-1357,
-"Persia"
-],
-[
 1386,
 1392,
 "Persia"
@@ -8587,6 +5919,18 @@
 1861,
 1866,
 "Cambodia"
+]
+],
+"Western Thrace": [
+[
+-499,
+-479,
+"Ottoman Macedonia"
+],
+[
+-332,
+-330,
+"Thessaly"
 ]
 ],
 "Yedisan": [

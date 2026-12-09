@@ -165,8 +165,9 @@ export const ROWS = [
   ["MLI0", "Sudão Francês", F, 1946, 1959, ["MLI"]],
   ["MLI60", null, "h:ml59", 1960, 1960, ["MLI"]], // kanaga tirada em 1/mar/1961
   ["GIN0", "Guiné Francesa", F, 1946, 1957, ["GIN"]],
-  ["CIV0", "Costa do Marfim (França)", F, 1946, 1959, ["CIV"]],
-  ["BFA0", "Alto Volta (França)", F, 1946, 1959, ["BFA"]],
+  ["CIV46", "Costa do Marfim (França)", F, 1946, 1946, ["CIV", "BFA"]], // 1946: Alto Volta ainda repartido (só a peça inteira; a maior parte era da Costa do Marfim)
+  ["CIV0", "Costa do Marfim (França)", F, 1947, 1959, ["CIV"]],
+  ["BFA0", "Alto Volta (França)", F, 1947, 1959, ["BFA"]], // recriado em 4/set/1947
   ["BFA1", "Alto Volta", "h:hv", 1960, 1983, ["BFA"]],
   ["NER0", "Níger (França)", F, 1946, 1959, ["NER"]],
   ["BEN0", "Daomé (França)", F, 1946, 1959, ["BEN"]],
