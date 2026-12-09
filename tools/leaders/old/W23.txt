@@ -1,0 +1,24 @@
+# Onda 23 (9/dez/2026): anos 399–300 a.C., en.wikipedia (Achaemenid Empire, Qin (state), Argead dynasty, Wars of the Diadochi,
+# Ptolemy I Soter, Seleucus I Nicator, Antigonus I Monophthalmus, Chandragupta Maurya). Ano de troca = quem reinava em 31/dez.
+ACH|-405|-358|Artaxerxes II|Rei dos reis
+ACH|-358|-338|Artaxerxes III|Rei dos reis
+ACH|-338|-336|Artaxerxes IV (Arses)|Rei dos reis
+ACH|-336|-330|Dario III|Rei dos reis
+MAK|-359|-336|Filipe II|Rei
+MAK|-336|-323|Alexandre III, o Grande|Rei
+MAK|-323|-317|Filipe III Arrideu|Rei
+MAK|-317|-310|Alexandre IV|Rei
+MAK|-310|-305|Cassandro|Regente
+PTO|-323|-305|Ptolomeu (futuro Ptolomeu I)|Sátrapa
+SEL|-312|-305|Seleuco (futuro Seleuco I)|Sátrapa
+ANT|-319|-306|Antígono Monoftalmo|Estratego da Ásia
+ANT|-306|-301|Antígono I Monoftalmo (com Demétrio)|Rei
+QIN|-399|-387|Hui II de Qin|Duque
+QIN|-387|-385|Chuzi II de Qin|Duque
+QIN|-385|-362|Xian de Qin|Duque
+QIN|-362|-338|Xiao de Qin|Duque
+QIN|-338|-325|Huiwen de Qin|Duque
+QIN|-325|-311|Huiwen de Qin|Rei
+QIN|-311|-307|Wu de Qin|Rei
+QIN|-307|-306|NONE|-
+MAU|-321|-305|Chandragupta Máuria|Imperador
