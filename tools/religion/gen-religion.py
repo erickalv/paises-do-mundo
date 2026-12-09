@@ -17,7 +17,7 @@ import json, re, sys, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.environ.get('HIST_ASSETS') or os.path.join(HERE, '..', '..', 'android', 'app', 'src', 'main', 'assets')
 # first year of the History ruler (OPEN_FROM in hist-modern.mjs; HIST_OPEN overrides it, as in the build)
-FROM = int(os.environ.get('HIST_OPEN') or re.search(r'OPEN_FROM = .*?(\d+);', open(os.path.join(HERE, '..', 'hist-modern.mjs'), encoding='utf-8').read()).group(1))
+FROM = int(os.environ.get('HIST_OPEN') or re.search(r'OPEN_FROM = .*?(-?\d+);', open(os.path.join(HERE, '..', 'hist-modern.mjs'), encoding='utf-8').read()).group(1))
 
 LABELS = {
     'CAT': 'Cristianismo católico',
@@ -56,7 +56,7 @@ def read_rules(path):
         if yr == '*':
             y0, y1 = -9999, 9999
         else:
-            a, b = yr.split('-')
+            a, b = re.fullmatch(r'(-?\d+)-(-?\d+)', yr).groups()  # anos a.C. negativos: "-99--1"
             y0, y1 = int(a), int(b)
         if rx.startswith('@'):
             names = [l.strip() for l in open(os.path.join(HERE, rx[1:]), encoding='utf-8') if l.strip()]

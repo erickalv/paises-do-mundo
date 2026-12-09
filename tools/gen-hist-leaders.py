@@ -94,16 +94,17 @@ BAD = re.compile(r"ocupa|protetorado|mandato|fantoche|colônia|Liga das Nações
 OLDDIR = ROOT + "/tools/leaders/old/"
 OLDR = {}  # STATE -> [(início, fim, nome, cargo)]
 def pad4(d):
-    """ano com 4 dígitos ("976" -> "0976"), para comparar as datas como texto"""
-    y, sep, rest = d.partition("-")
-    return (y.zfill(4) + sep + rest) if y.isdigit() else d
+    """data "ano[-mm-dd]" (ano negativo = a.C.: "-44-03-15") -> (ano, "mm-dd"), para comparar as datas também antes de Cristo"""
+    if not d: return None
+    neg = d.startswith("-"); y, sep, rest = (d[1:] if neg else d).partition("-")
+    return (-int(y) if neg else int(y), rest)
 for fn in sorted(os.listdir(OLDDIR)):
     if not fn.endswith(".txt") or fn == "map.txt": continue
     for ln in open(OLDDIR + fn, encoding="utf-8"):
         ln = ln.strip()
         if not ln or ln.startswith("#"): continue
         st, a, b, nm, t = ln.replace("?", "").split("|")
-        OLDR.setdefault(st, []).append((pad4(a), pad4(b) or "9999", nm, t))
+        OLDR.setdefault(st, []).append((pad4(a), pad4(b) or (9999, ""), nm, t))
 OLDMAP = []
 for ln in open(OLDDIR + "map.txt", encoding="utf-8"):
     ln = ln.strip()
@@ -112,7 +113,7 @@ for ln in open(OLDDIR + "map.txt", encoding="utf-8"):
     OLDMAP.append((st, re.compile(rx + "$"), int(a), int(b)))
 def oldlead(name, y):
     """quem governava em 31/dez/y, pelas listas antigas: (nome, cargo)"""
-    dd = "%04d-12-31" % y
+    dd = (y, "12-31")
     for st, rx, a, b in OLDMAP:
         if a <= y <= b and rx.match(name):
             best = None

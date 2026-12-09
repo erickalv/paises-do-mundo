@@ -399,7 +399,7 @@ class GeoData(ctx: Context) {
 
 /** a year as people write it: −500 → "500 a.C.", −123000 → "123.000 a.C." */
 fun yearLabel(y: Int): String {
-    val a = kotlin.math.abs(y)
+    val a = if (y == 0) 1 else kotlin.math.abs(y)  // não há ano 0: o fim em "0" (−1 + 1) é o ano 1
     val n = if (a >= 10000) "%,d".format(java.util.Locale("pt", "BR"), a) else "$a"
     return if (y < 0) "$n a.C." else n
 }

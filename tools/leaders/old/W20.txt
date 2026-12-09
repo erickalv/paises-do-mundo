@@ -1,0 +1,22 @@
+# Onda 20 (9/dez/2026): anos 99 a.C.–1 a.C. (negativos), en.wikipedia (List of emperors of the Han dynasty, Ptolemaic dynasty,
+# Tigranes the Great, Burebista, Parthian Empire). Ano de troca = quem reinava em 31/dez.
+ROM|-27|14|Augusto|Imperador
+HAN|-141|-87|Wu de Han|Imperador
+HAN|-87|-74|Zhao de Han|Imperador
+HAN|-74|-49|Xuan de Han|Imperador
+HAN|-49|-33|Yuan de Han|Imperador
+HAN|-33|-7|Cheng de Han|Imperador
+HAN|-7|-1|Ai de Han|Imperador
+HAN|-1|6|Ping de Han|Imperador
+PTO|-107|-88|Ptolomeu X Alexandre I|Rei
+PTO|-88|-81|Ptolomeu IX Sóter|Rei
+PTO|-81|-80|Berenice III|Rainha
+PTO|-80|-58|Ptolomeu XII Auleta|Rei
+PTO|-58|-55|Berenice IV|Rainha
+PTO|-55|-51|Ptolomeu XII Auleta|Rei
+PTO|-51|-30|Cleópatra VII|Rainha
+ARX|-95|-55|Tigranes, o Grande|Rei
+DAC|-60|-44|Burebista|Rei
+PAR|-57|-38|Orodes II|Rei dos reis
+PAR|-38|-2|Fraates IV|Rei dos reis
+PAR|-2|4|Fraates V|Rei dos reis

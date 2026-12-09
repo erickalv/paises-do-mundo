@@ -538,10 +538,19 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     /** History ruler: one stop per old map before the yearly years, then one item per year */
     val rulerStops: List<IntRange> by lazy { steps.filter { it.first < data.yearlyFrom } }
-    val rulerSize: Int get() = rulerStops.size + (data.histTo - data.yearlyFrom + 1)
-    fun rulerYear(i: Int): Int = if (i < rulerStops.size) rulerStops[i].first else data.yearlyFrom + (i - rulerStops.size)
+    /** there is no year 0: when the yearly years start before Christ, the ruler goes from 1 BC (−1) straight to AD 1 */
+    private val skipsZero: Boolean get() = data.yearlyFrom < 0 && data.histTo > 0
+    val rulerSize: Int get() = rulerStops.size + (data.histTo - data.yearlyFrom + 1) - (if (skipsZero) 1 else 0)
+    fun rulerYear(i: Int): Int {
+        if (i < rulerStops.size) return rulerStops[i].first
+        val y = data.yearlyFrom + (i - rulerStops.size)
+        return if (skipsZero && y >= 0) y + 1 else y
+    }
     fun rulerIndex(y: Int): Int {
-        if (y >= data.yearlyFrom) return rulerStops.size + (minOf(y, data.histTo) - data.yearlyFrom)
+        if (y >= data.yearlyFrom) {
+            val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
+            return rulerStops.size + (yy - data.yearlyFrom) - (if (skipsZero && yy > 0) 1 else 0)
+        }
         val k = rulerStops.indexOfFirst { y in it }
         return if (k >= 0) k else if (y < data.histFrom) 0 else rulerStops.size
     }
