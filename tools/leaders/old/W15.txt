@@ -1,0 +1,47 @@
+# Onda 15 (5/dez/2026): anos 400–499, en.wikipedia (List of Roman emperors, List of Byzantine emperors, Visigothic Kingdom,
+# Vandal Kingdom, Odoacer, Attila, Gupta Empire, List of Sasanian monarchs). Ano de troca = quem reinava em 31/dez.
+WROM|395|423|Honório|Imperador
+WROM|423|425|João (usurpador)|Imperador
+WROM|425|455|Valentiniano III|Imperador
+WROM|455|456|Avito|Imperador
+WROM|457|461|Majoriano|Imperador
+WROM|461|465|Líbio Severo|Imperador
+WROM|467|472|Antêmio|Imperador
+WROM|472|473|Olíbrio|Imperador
+WROM|473|474|Glicério|Imperador
+WROM|474|475|Júlio Nepos|Imperador
+WROM|475|476|Rômulo Augusto|Imperador
+BYZ|395|408|Arcádio|Imperador
+BYZ|408|450|Teodósio II|Imperador
+BYZ|450|457|Marciano|Imperador
+BYZ|457|474|Leão I|Imperador
+BYZ|474|475|Zenão|Imperador
+BYZ|475|476|Basilisco|Imperador
+BYZ|476|491|Zenão|Imperador
+ODO|476|493|Odoacro|Rei
+HUN|434|445|Bleda e Átila|Reis
+HUN|445|453|Átila|Rei
+GUP|375|415|Chandragupta II|Imperador
+GUP|415|455|Kumaragupta I|Imperador
+GUP|455|467|Skandagupta|Imperador
+GUP|467|473|Purugupta|Imperador
+GUP|473|476|Kumaragupta II|Imperador
+GUP|476|495|Budagupta|Imperador
+SAS|399|420|Isdigerdes I|Xá
+SAS|420|438|Vararanes V|Xá
+SAS|438|457|Isdigerdes II|Xá
+SAS|457|459|Hormisdas III|Xá
+SAS|459|484|Perozes I|Xá
+SAS|484|488|Balas|Xá
+SAS|488|496|Cavades I|Xá
+SAS|496|498|Zamasfes|Xá
+VIS|395|410|Alarico I|Rei
+VIS|410|415|Ataulfo|Rei
+VIS|415|418|Vália|Rei
+VIS|418|451|Teodorico I|Rei
+VIS|451|453|Turismundo|Rei
+VIS|453|466|Teodorico II|Rei
+VIS|466|484|Eurico|Rei
+VAN|428|477|Genserico|Rei
+VAN|477|484|Hunerico|Rei
+VAN|484|496|Guntamundo|Rei
