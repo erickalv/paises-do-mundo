@@ -1,0 +1,43 @@
+# Onda 17 (9/dez/2026): anos 200–299, en.wikipedia (List of Roman emperors, Gallic Empire, Palmyrene Empire, List of Sasanian
+# monarchs, Three Kingdoms, Jin dynasty (266–420)). Ano de troca = quem reinava em 31/dez.
+ROM|193|211|Septímio Severo|Imperador
+ROM|211|217|Caracala|Imperador
+ROM|217|218|Macrino|Imperador
+ROM|218|222|Heliogábalo|Imperador
+ROM|222|235|Severo Alexandre|Imperador
+ROM|235|238|Maximino Trácio|Imperador
+ROM|238|244|Gordiano III|Imperador
+ROM|244|249|Filipe, o Árabe|Imperador
+ROM|249|251|Décio|Imperador
+ROM|251|253|Treboniano Galo|Imperador
+ROM|253|260|Valeriano e Galieno|Imperadores
+ROM|260|268|Galieno|Imperador
+ROM|268|270|Cláudio II|Imperador
+ROM|270|275|Aureliano|Imperador
+ROM|275|276|Tácito|Imperador
+ROM|276|282|Probo|Imperador
+ROM|282|283|Caro|Imperador
+ROM|283|284|Carino e Numeriano|Imperadores
+ROM|284|305|Diocleciano|Imperador
+GAL|260|269|Póstumo|Imperador
+GAL|271|274|Tétrico I|Imperador
+PALM|270|272|Zenóbia (por Vabalato)|Rainha
+SAS|224|242|Ardashir I|Xá
+SAS|242|270|Sapor I|Xá
+SAS|270|271|Hormisdas I|Xá
+SAS|271|274|Vararanes I|Xá
+SAS|274|293|Vararanes II|Xá
+SAS|293|302|Narses|Xá
+CWEI|220|226|Cao Pi|Imperador
+CWEI|226|239|Cao Rui|Imperador
+CWEI|239|254|Cao Fang|Imperador
+CWEI|254|260|Cao Mao|Imperador
+CWEI|260|266|Cao Huan|Imperador
+SHU|221|223|Liu Bei|Imperador
+SHU|223|263|Liu Shan|Imperador
+WU|229|252|Sun Quan|Imperador
+WU|252|258|Sun Liang|Imperador
+WU|258|264|Sun Xiu|Imperador
+WU|264|280|Sun Hao|Imperador
+JIN|266|290|Wu de Jin|Imperador
+JIN|290|307|Hui de Jin|Imperador
