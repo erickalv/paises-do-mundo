@@ -1,0 +1,26 @@
+# Onda 16 (9/dez/2026): anos 300–399, en.wikipedia (List of Roman emperors, List of Sasanian monarchs, Gupta Empire,
+# Arsacid dynasty of Armenia). Ano de troca = quem reinava em 31/dez.
+ROM|284|305|Diocleciano|Imperador
+ROM|324|337|Constantino I|Imperador
+ROM|353|361|Constâncio II|Imperador
+ROM|361|363|Juliano|Imperador
+ROM|363|364|Joviano|Imperador
+ROM|394|395|Teodósio I|Imperador
+WROM|364|375|Valentiniano I|Imperador
+WROM|375|383|Graciano|Imperador
+WROM|383|392|Valentiniano II|Imperador
+WROM|392|394|Eugênio (usurpador)|Imperador
+BYZ|364|378|Valente|Imperador
+BYZ|379|395|Teodósio I|Imperador
+SAS|302|309|Hormisdas II|Xá
+SAS|309|379|Sapor II|Xá
+SAS|379|383|Artaxes II|Xá
+SAS|383|388|Sapor III|Xá
+SAS|388|399|Vararanes IV|Xá
+GUP|335|375|Samudragupta|Imperador
+ARM|298|330|Tirídates III|Rei
+ARM|330|339|Cosroes III|Rei
+ARM|339|350|Tigranes VII|Rei
+ARM|350|368|Arsaces II|Rei
+ARM|370|374|Pap|Rei
+ARM|374|378|Varasdates|Rei
