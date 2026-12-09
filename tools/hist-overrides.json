@@ -50164,6 +50164,3012 @@
      "German East Africa"
     ]
    }
+  },
+  {
+   "key": "CL k0 | HB c4 | Amur",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c4 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c42 | RU Irkutsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c42 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c42 | RU Yakutia",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c42 | RU Yakutia"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | RU Irkutsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c3 | Amur",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c3 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c3 | RU Okhotsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c3 | RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c76 | RU Okhotsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c76 | RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c4 | RU Okhotsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c4 | RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c108 | RU Okhotsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c108 | RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c108 | Amur",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c108 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c76 | Amur",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c76 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | RU Okhotsk",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | RU Yakutia",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "RU Yakutia"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | RU Yenisei",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k0 | HB c304 | Amur",
+   "cut": {
+    "cell": "k0",
+    "from": [
+     "HB c304 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c42 | RU Irkutsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c42 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | RU Irkutsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c25 | RU Yenisei",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c25 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c25 | RU Tomsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c25 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c1 | RU Irkutsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c1 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c85 | RU Irkutsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c85 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c27 | RU Tomsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c27 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | HB c27 | RU Yenisei",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "HB c27 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | RU Tomsk",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k2 | RU Yenisei",
+   "cut": {
+    "cell": "k2",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c81 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c81 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c244 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c244 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c207 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c207 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c22 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c22 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c100 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c100 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c171 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c171 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c264 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c264 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c2 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c2 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c31 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c31 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c36 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c36 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c72 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c72 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c262 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c262 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c389 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c389 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c324 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c324 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c197 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c197 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k3 | HB c197 | Eritrea",
+   "cut": {
+    "cell": "k3",
+    "from": [
+     "HB c197 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | RU Irkutsk",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c237 | RU Irkutsk",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c237 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c61 | RU Yenisei",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c61 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c61 | RU Irkutsk",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c61 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c1 | RU Irkutsk",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c1 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c85 | RU Irkutsk",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c85 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c85 | RU Yenisei",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c85 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | HB c27 | RU Yenisei",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "HB c27 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k4 | RU Yenisei",
+   "cut": {
+    "cell": "k4",
+    "from": [
+     "RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c160 | Kamerun",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c160 | Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c160 | Nigeria",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c160 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | Nigeria",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c135 | Nigeria",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c135 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c83 | Nigeria",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c83 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c78 | Nigeria",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c78 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c78 | French West Africa",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c78 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k5 | HB c125 | Nigeria",
+   "cut": {
+    "cell": "k5",
+    "from": [
+     "HB c125 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c230 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c230 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c142 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c142 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c341 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c341 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c310 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c310 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c92 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c92 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c206 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c206 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c110 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c110 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c201 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c201 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c92 | Senegal FR",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c92 | Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c183 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c183 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c101 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c101 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c201 | Mauritania",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c201 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c101 | Senegal FR",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c101 | Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c110 | Senegal FR",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c110 | Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c101 | Mauritania",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c101 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c323 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c323 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c252 | French West Africa",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c252 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c183 | Mauritania",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c183 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k6 | HB c98 | Mauritania",
+   "cut": {
+    "cell": "k6",
+    "from": [
+     "HB c98 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k7 | HB c3 | Ussuri",
+   "cut": {
+    "cell": "k7",
+    "from": [
+     "HB c3 | Ussuri"
+    ]
+   }
+  },
+  {
+   "key": "CL k7 | HB c3 | Amur",
+   "cut": {
+    "cell": "k7",
+    "from": [
+     "HB c3 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k7 | HB c3 | RU Okhotsk",
+   "cut": {
+    "cell": "k7",
+    "from": [
+     "HB c3 | RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k7 | RU Okhotsk",
+   "cut": {
+    "cell": "k7",
+    "from": [
+     "RU Okhotsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k8 | Ussuri",
+   "cut": {
+    "cell": "k8",
+    "from": [
+     "Ussuri"
+    ]
+   }
+  },
+  {
+   "key": "CL k8 | HB c12 | Ussuri",
+   "cut": {
+    "cell": "k8",
+    "from": [
+     "HB c12 | Ussuri"
+    ]
+   }
+  },
+  {
+   "key": "CL k8 | HB c3 | Ussuri",
+   "cut": {
+    "cell": "k8",
+    "from": [
+     "HB c3 | Ussuri"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c68 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c68 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c296 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c296 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c255 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c255 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c230 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c230 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c92 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c92 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c310 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c310 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c142 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c142 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c341 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c341 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c249 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c249 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c350 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c350 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k9 | HB c206 | French West Africa",
+   "cut": {
+    "cell": "k9",
+    "from": [
+     "HB c206 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k10 | HB c36 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k10",
+    "from": [
+     "HB c36 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k10 | HB c72 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k10",
+    "from": [
+     "HB c72 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k10 | HB c63 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k10",
+    "from": [
+     "HB c63 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k10 | HB c196 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k10",
+    "from": [
+     "HB c196 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k11 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k11",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k11 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k11",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c407 | RU Yenisei",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c407 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c309 | RU Yenisei",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c309 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c88 | RU Yenisei",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c88 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c129 | RU Yenisei",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c129 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c11 | RU Irkutsk",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c11 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c51 | RU Yenisei",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c51 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c129 | RU Irkutsk",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c129 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c237 | RU Irkutsk",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c237 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c61 | RU Yenisei",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c61 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k12 | HB c61 | RU Irkutsk",
+   "cut": {
+    "cell": "k12",
+    "from": [
+     "HB c61 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k13 | HB c25 | RU Tomsk",
+   "cut": {
+    "cell": "k13",
+    "from": [
+     "HB c25 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k13 | HB c40 | RU Tomsk",
+   "cut": {
+    "cell": "k13",
+    "from": [
+     "HB c40 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k13 | HB c27 | RU Tomsk",
+   "cut": {
+    "cell": "k13",
+    "from": [
+     "HB c27 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c0 | Kamerun",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c0 | Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c415 | Kamerun",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c415 | Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c160 | Kamerun",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c160 | Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c160 | Nigeria",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c160 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c371 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c371 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c116 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c116 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c71 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c71 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c411 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c411 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c396 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c396 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k14 | HB c446 | French West Africa",
+   "cut": {
+    "cell": "k14",
+    "from": [
+     "HB c446 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k15 | HB c116 | French West Africa",
+   "cut": {
+    "cell": "k15",
+    "from": [
+     "HB c116 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k15 | HB c71 | French West Africa",
+   "cut": {
+    "cell": "k15",
+    "from": [
+     "HB c71 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k15 | HB c115 | French West Africa",
+   "cut": {
+    "cell": "k15",
+    "from": [
+     "HB c115 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k16 | HB c25 | RU Tomsk",
+   "cut": {
+    "cell": "k16",
+    "from": [
+     "HB c25 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c142 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c142 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c228 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c228 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c323 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c323 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c97 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c97 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c252 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c252 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c167 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c167 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c361 | French West Africa",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c361 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c252 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c252 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c361 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c361 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c183 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c183 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c167 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c167 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c98 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c98 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c362 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c362 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k17 | HB c343 | Mauritania",
+   "cut": {
+    "cell": "k17",
+    "from": [
+     "HB c343 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k18 | HB c68 | French West Africa",
+   "cut": {
+    "cell": "k18",
+    "from": [
+     "HB c68 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k18 | Portuguese Guinea",
+   "cut": {
+    "cell": "k18",
+    "from": [
+     "Portuguese Guinea"
+    ]
+   }
+  },
+  {
+   "key": "CL k18 | HB c296 | French West Africa",
+   "cut": {
+    "cell": "k18",
+    "from": [
+     "HB c296 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k18 | HB c68 | Portuguese Guinea",
+   "cut": {
+    "cell": "k18",
+    "from": [
+     "HB c68 | Portuguese Guinea"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c221 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c221 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c389 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c389 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c262 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c262 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c324 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c324 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c63 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c63 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c325 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c325 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c72 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c72 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k19 | HB c178 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k19",
+    "from": [
+     "HB c178 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c97 | French West Africa",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c97 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c167 | French West Africa",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c167 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c167 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c167 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c283 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c283 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c362 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c362 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c343 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c343 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c283 | French West Africa",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c283 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c98 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c98 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c115 | French West Africa",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c115 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c115 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c115 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c340 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c340 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k20 | HB c101 | Mauritania",
+   "cut": {
+    "cell": "k20",
+    "from": [
+     "HB c101 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k21 | French West Africa",
+   "cut": {
+    "cell": "k21",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k21 | HB c98 | Mauritania",
+   "cut": {
+    "cell": "k21",
+    "from": [
+     "HB c98 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k22 | HB c225 | Ahal",
+   "cut": {
+    "cell": "k22",
+    "from": [
+     "HB c225 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k22 | HB c126 | Balkan",
+   "cut": {
+    "cell": "k22",
+    "from": [
+     "HB c126 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k22 | HB c58 | Balkan",
+   "cut": {
+    "cell": "k22",
+    "from": [
+     "HB c58 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k23 | HB c126 | Balkan",
+   "cut": {
+    "cell": "k23",
+    "from": [
+     "HB c126 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k23 | HB c58 | Balkan",
+   "cut": {
+    "cell": "k23",
+    "from": [
+     "HB c58 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k23 | Balkan",
+   "cut": {
+    "cell": "k23",
+    "from": [
+     "Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k23 | HB c106 | Balkan",
+   "cut": {
+    "cell": "k23",
+    "from": [
+     "HB c106 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k23 | HB c79 | Balkan",
+   "cut": {
+    "cell": "k23",
+    "from": [
+     "HB c79 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k24 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k24",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k24 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k24",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k24 | HB c188 | RU Yenisei",
+   "cut": {
+    "cell": "k24",
+    "from": [
+     "HB c188 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k24 | HB c25 | RU Yenisei",
+   "cut": {
+    "cell": "k24",
+    "from": [
+     "HB c25 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k24 | HB c51 | RU Yenisei",
+   "cut": {
+    "cell": "k24",
+    "from": [
+     "HB c51 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k24 | HB c51 | RU Tomsk",
+   "cut": {
+    "cell": "k24",
+    "from": [
+     "HB c51 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k25 | HB c54 | RU Tomsk",
+   "cut": {
+    "cell": "k25",
+    "from": [
+     "HB c54 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k25 | HB c25 | RU Tomsk",
+   "cut": {
+    "cell": "k25",
+    "from": [
+     "HB c25 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k25 | HB c40 | RU Tomsk",
+   "cut": {
+    "cell": "k25",
+    "from": [
+     "HB c40 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k26 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k26",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k26 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k26",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k26 | HB c129 | RU Irkutsk",
+   "cut": {
+    "cell": "k26",
+    "from": [
+     "HB c129 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k26 | HB c237 | RU Irkutsk",
+   "cut": {
+    "cell": "k26",
+    "from": [
+     "HB c237 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k26 | HB c61 | RU Irkutsk",
+   "cut": {
+    "cell": "k26",
+    "from": [
+     "HB c61 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | French West Africa",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c125 | Nigeria",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c125 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | TD Bagirmi",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "TD Bagirmi"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | TD Kanem",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c145 | TD Kanem",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c145 | TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c307 | French West Africa",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c307 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c382 | French West Africa",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c382 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c406 | French West Africa",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c406 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c145 | French West Africa",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c145 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k27 | HB c74 | French West Africa",
+   "cut": {
+    "cell": "k27",
+    "from": [
+     "HB c74 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k28 | HB c114 | Senegal FR",
+   "cut": {
+    "cell": "k28",
+    "from": [
+     "HB c114 | Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "CL k28 | HB c114 | Mauritania",
+   "cut": {
+    "cell": "k28",
+    "from": [
+     "HB c114 | Mauritania"
+    ]
+   }
+  },
+  {
+   "key": "CL k29 | HB c97 | French West Africa",
+   "cut": {
+    "cell": "k29",
+    "from": [
+     "HB c97 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k29 | HB c115 | French West Africa",
+   "cut": {
+    "cell": "k29",
+    "from": [
+     "HB c115 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k29 | HB c71 | French West Africa",
+   "cut": {
+    "cell": "k29",
+    "from": [
+     "HB c71 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k30 | HB c40 | RU Tomsk",
+   "cut": {
+    "cell": "k30",
+    "from": [
+     "HB c40 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k31 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k31",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k32 | HB c68 | French West Africa",
+   "cut": {
+    "cell": "k32",
+    "from": [
+     "HB c68 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k32 | HB c92 | French West Africa",
+   "cut": {
+    "cell": "k32",
+    "from": [
+     "HB c92 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k32 | HB c68 | Gambia",
+   "cut": {
+    "cell": "k32",
+    "from": [
+     "HB c68 | Gambia"
+    ]
+   }
+  },
+  {
+   "key": "CL k32 | HB c92 | Gambia",
+   "cut": {
+    "cell": "k32",
+    "from": [
+     "HB c92 | Gambia"
+    ]
+   }
+  },
+  {
+   "key": "CL k32 | HB c92 | Senegal FR",
+   "cut": {
+    "cell": "k32",
+    "from": [
+     "HB c92 | Senegal FR"
+    ]
+   }
+  },
+  {
+   "key": "CL k32 | HB c110 | French West Africa",
+   "cut": {
+    "cell": "k32",
+    "from": [
+     "HB c110 | French West Africa"
+    ]
+   }
+  },
+  {
+   "key": "CL k34 | HB c125 | TD South",
+   "cut": {
+    "cell": "k34",
+    "from": [
+     "HB c125 | TD South"
+    ]
+   }
+  },
+  {
+   "key": "CL k34 | HB c125 | Kamerun",
+   "cut": {
+    "cell": "k34",
+    "from": [
+     "HB c125 | Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "CL k34 | HB c125 | Nigeria",
+   "cut": {
+    "cell": "k34",
+    "from": [
+     "HB c125 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | HB c60 | British Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "HB c60 | British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | HB c185 | British Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "HB c185 | British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | HB c185 | French Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "HB c185 | French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | HB c367 | French Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "HB c367 | French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | HB c356 | French Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "HB c356 | French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | French Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k35 | HB c161 | French Somaliland",
+   "cut": {
+    "cell": "k35",
+    "from": [
+     "HB c161 | French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k36 | HB c25 | RU Tomsk",
+   "cut": {
+    "cell": "k36",
+    "from": [
+     "HB c25 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k36 | HB c40 | RU Tomsk",
+   "cut": {
+    "cell": "k36",
+    "from": [
+     "HB c40 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k36 | HB c27 | RU Tomsk",
+   "cut": {
+    "cell": "k36",
+    "from": [
+     "HB c27 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k37 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k37",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k38 | HB c33 | Merv",
+   "cut": {
+    "cell": "k38",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k38 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k38",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k39 | HB c108 | RU Irkutsk",
+   "cut": {
+    "cell": "k39",
+    "from": [
+     "HB c108 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k39 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k39",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k39 | HB c76 | RU Irkutsk",
+   "cut": {
+    "cell": "k39",
+    "from": [
+     "HB c76 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k39 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k39",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k41 | HB c61 | RU Yenisei",
+   "cut": {
+    "cell": "k41",
+    "from": [
+     "HB c61 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k42 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k42",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k43 | HB c161 | Eritrea",
+   "cut": {
+    "cell": "k43",
+    "from": [
+     "HB c161 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k43 | Eritrea",
+   "cut": {
+    "cell": "k43",
+    "from": [
+     "Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k43 | HB c90 | Eritrea",
+   "cut": {
+    "cell": "k43",
+    "from": [
+     "HB c90 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k43 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k43",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k45 | HB c33 | Merv",
+   "cut": {
+    "cell": "k45",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k46 | Nigeria",
+   "cut": {
+    "cell": "k46",
+    "from": [
+     "Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k47 | HB c33 | Merv",
+   "cut": {
+    "cell": "k47",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k47 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k47",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k48 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k48",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k49 | HB c79 | Balkan",
+   "cut": {
+    "cell": "k49",
+    "from": [
+     "HB c79 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k49 | HB c53 | Balkan",
+   "cut": {
+    "cell": "k49",
+    "from": [
+     "HB c53 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k50 | HB c20 | Pamir",
+   "cut": {
+    "cell": "k50",
+    "from": [
+     "HB c20 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k51 | HB c379 | Pamir",
+   "cut": {
+    "cell": "k51",
+    "from": [
+     "HB c379 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k51 | HB c331 | Pamir",
+   "cut": {
+    "cell": "k51",
+    "from": [
+     "HB c331 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k51 | HB c254 | Pamir",
+   "cut": {
+    "cell": "k51",
+    "from": [
+     "HB c254 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k51 | HB c443 | Pamir",
+   "cut": {
+    "cell": "k51",
+    "from": [
+     "HB c443 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k52 | HB c188 | RU Yenisei",
+   "cut": {
+    "cell": "k52",
+    "from": [
+     "HB c188 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k52 | HB c309 | RU Yenisei",
+   "cut": {
+    "cell": "k52",
+    "from": [
+     "HB c309 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k52 | HB c51 | RU Yenisei",
+   "cut": {
+    "cell": "k52",
+    "from": [
+     "HB c51 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k53 | HB c126 | Balkan",
+   "cut": {
+    "cell": "k53",
+    "from": [
+     "HB c126 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k53 | HB c58 | Balkan",
+   "cut": {
+    "cell": "k53",
+    "from": [
+     "HB c58 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k54 | HB c190 | Pamir",
+   "cut": {
+    "cell": "k54",
+    "from": [
+     "HB c190 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k54 | HB c20 | Pamir",
+   "cut": {
+    "cell": "k54",
+    "from": [
+     "HB c20 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k55 | HB c190 | Pamir",
+   "cut": {
+    "cell": "k55",
+    "from": [
+     "HB c190 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k55 | HB c254 | Pamir",
+   "cut": {
+    "cell": "k55",
+    "from": [
+     "HB c254 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k55 | HB c443 | Pamir",
+   "cut": {
+    "cell": "k55",
+    "from": [
+     "HB c443 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k55 | HB c20 | Pamir",
+   "cut": {
+    "cell": "k55",
+    "from": [
+     "HB c20 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k56 | HB c188 | RU Yenisei",
+   "cut": {
+    "cell": "k56",
+    "from": [
+     "HB c188 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k56 | HB c51 | RU Yenisei",
+   "cut": {
+    "cell": "k56",
+    "from": [
+     "HB c51 | RU Yenisei"
+    ]
+   }
+  },
+  {
+   "key": "CL k57 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k57",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k57 | HB c316 | Merv",
+   "cut": {
+    "cell": "k57",
+    "from": [
+     "HB c316 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k57 | HB c225 | Ahal",
+   "cut": {
+    "cell": "k57",
+    "from": [
+     "HB c225 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k58 | HB c185 | British Somaliland",
+   "cut": {
+    "cell": "k58",
+    "from": [
+     "HB c185 | British Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k59 | HB c161 | French Somaliland",
+   "cut": {
+    "cell": "k59",
+    "from": [
+     "HB c161 | French Somaliland"
+    ]
+   }
+  },
+  {
+   "key": "CL k59 | HB c161 | Eritrea",
+   "cut": {
+    "cell": "k59",
+    "from": [
+     "HB c161 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k60 | Hail",
+   "cut": {
+    "cell": "k60",
+    "from": [
+     "Hail"
+    ]
+   }
+  },
+  {
+   "key": "CL k61 | HB c271 | Nigeria",
+   "cut": {
+    "cell": "k61",
+    "from": [
+     "HB c271 | Nigeria"
+    ]
+   }
+  },
+  {
+   "key": "CL k62 | HB c27 | RU Tomsk",
+   "cut": {
+    "cell": "k62",
+    "from": [
+     "HB c27 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k62 | RU Tomsk",
+   "cut": {
+    "cell": "k62",
+    "from": [
+     "RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k63 | HB c268 | Balkan",
+   "cut": {
+    "cell": "k63",
+    "from": [
+     "HB c268 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k63 | HB c140 | Balkan",
+   "cut": {
+    "cell": "k63",
+    "from": [
+     "HB c140 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k63 | HB c126 | Balkan",
+   "cut": {
+    "cell": "k63",
+    "from": [
+     "HB c126 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k64 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k64",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k64 | HB c3 | RU Irkutsk",
+   "cut": {
+    "cell": "k64",
+    "from": [
+     "HB c3 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k66 | HB c225 | Ahal",
+   "cut": {
+    "cell": "k66",
+    "from": [
+     "HB c225 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k67 | HB c126 | Balkan",
+   "cut": {
+    "cell": "k67",
+    "from": [
+     "HB c126 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k67 | HB c58 | Balkan",
+   "cut": {
+    "cell": "k67",
+    "from": [
+     "HB c58 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k68 | HB c33 | Merv",
+   "cut": {
+    "cell": "k68",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k68 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k68",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k68 | HB c316 | Merv",
+   "cut": {
+    "cell": "k68",
+    "from": [
+     "HB c316 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k69 | HB c268 | Balkan",
+   "cut": {
+    "cell": "k69",
+    "from": [
+     "HB c268 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k69 | HB c140 | Balkan",
+   "cut": {
+    "cell": "k69",
+    "from": [
+     "HB c140 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k70 | HB c58 | Balkan",
+   "cut": {
+    "cell": "k70",
+    "from": [
+     "HB c58 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k70 | HB c79 | Balkan",
+   "cut": {
+    "cell": "k70",
+    "from": [
+     "HB c79 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k71 | HB c20 | Pamir",
+   "cut": {
+    "cell": "k71",
+    "from": [
+     "HB c20 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k73 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k73",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k74 | HB c33 | Merv",
+   "cut": {
+    "cell": "k74",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k75 | HB c33 | Merv",
+   "cut": {
+    "cell": "k75",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k76 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k76",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k77 | HB c33 | Merv",
+   "cut": {
+    "cell": "k77",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k79 | HB c225 | Ahal",
+   "cut": {
+    "cell": "k79",
+    "from": [
+     "HB c225 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k80 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k80",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k82 | HB c33 | Merv",
+   "cut": {
+    "cell": "k82",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k82 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k82",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k83 | HB c33 | Merv",
+   "cut": {
+    "cell": "k83",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k84 | HB c33 | Merv",
+   "cut": {
+    "cell": "k84",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k85 | HB c54 | RU Tomsk",
+   "cut": {
+    "cell": "k85",
+    "from": [
+     "HB c54 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k85 | HB c40 | RU Tomsk",
+   "cut": {
+    "cell": "k85",
+    "from": [
+     "HB c40 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k86 | HB c4 | RU Irkutsk",
+   "cut": {
+    "cell": "k86",
+    "from": [
+     "HB c4 | RU Irkutsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k87 | HB c54 | RU Tomsk",
+   "cut": {
+    "cell": "k87",
+    "from": [
+     "HB c54 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k87 | HB c40 | RU Tomsk",
+   "cut": {
+    "cell": "k87",
+    "from": [
+     "HB c40 | RU Tomsk"
+    ]
+   }
+  },
+  {
+   "key": "CL k88 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k88",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k89 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k89",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k90 | HB c31 | Anglo-Egyptian Sudan",
+   "cut": {
+    "cell": "k90",
+    "from": [
+     "HB c31 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "CL k91 | HB c331 | Pamir",
+   "cut": {
+    "cell": "k91",
+    "from": [
+     "HB c331 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k91 | HB c190 | Pamir",
+   "cut": {
+    "cell": "k91",
+    "from": [
+     "HB c190 | Pamir"
+    ]
+   }
+  },
+  {
+   "key": "CL k93 | HB c33 | Merv",
+   "cut": {
+    "cell": "k93",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k94 | Hail",
+   "cut": {
+    "cell": "k94",
+    "from": [
+     "Hail"
+    ]
+   }
+  },
+  {
+   "key": "CL k96 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k96",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k97 | Kamerun",
+   "cut": {
+    "cell": "k97",
+    "from": [
+     "Kamerun"
+    ]
+   }
+  },
+  {
+   "key": "CL k97 | TD Kanem",
+   "cut": {
+    "cell": "k97",
+    "from": [
+     "TD Kanem"
+    ]
+   }
+  },
+  {
+   "key": "CL k98 | HB c4 | Amur",
+   "cut": {
+    "cell": "k98",
+    "from": [
+     "HB c4 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k98 | HB c3 | Amur",
+   "cut": {
+    "cell": "k98",
+    "from": [
+     "HB c3 | Amur"
+    ]
+   }
+  },
+  {
+   "key": "CL k99 | HB c33 | Merv",
+   "cut": {
+    "cell": "k99",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k100 | HB c33 | Merv",
+   "cut": {
+    "cell": "k100",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k101 | HB c58 | Balkan",
+   "cut": {
+    "cell": "k101",
+    "from": [
+     "HB c58 | Balkan"
+    ]
+   }
+  },
+  {
+   "key": "CL k102 | HB c33 | Merv",
+   "cut": {
+    "cell": "k102",
+    "from": [
+     "HB c33 | Merv"
+    ]
+   }
+  },
+  {
+   "key": "CL k103 | HB c33 | Ahal",
+   "cut": {
+    "cell": "k103",
+    "from": [
+     "HB c33 | Ahal"
+    ]
+   }
+  },
+  {
+   "key": "CL k104 | HB c22 | Eritrea",
+   "cut": {
+    "cell": "k104",
+    "from": [
+     "HB c22 | Eritrea"
+    ]
+   }
+  },
+  {
+   "key": "CL k105 | HB c20 | Pamir",
+   "cut": {
+    "cell": "k105",
+    "from": [
+     "HB c20 | Pamir"
+    ]
+   }
   }
  ],
  "1945": [

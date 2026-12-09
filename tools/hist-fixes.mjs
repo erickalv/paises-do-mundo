@@ -6,6 +6,7 @@ import { SA_NATIVES } from "./hist-sa.mjs";
 import { NA_NATIVES } from "./hist-na.mjs";
 import { AU_NATIVES } from "./hist-au.mjs";
 import { HB_GAPS } from "./hist-gaps.mjs";
+import { CLIO_GAPS } from "./hist-clio.mjs";
 import { SA_LOWLAND, SA_LOWLAND_BASE } from "./hist-sa-lowland.mjs";
 const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, ...e }));
 const named = (y0, y1, key, name, flag = "blank") => perYear(y0, y1, { r: { [key]: name }, f: { [key]: flag }, o: { [key]: null } });
@@ -218,7 +219,7 @@ const NATIVES = [...SA_NATIVES, ...SA_NATIVES.filter(([k]) => RS_ESP.has(k)).map
 const SAN = [];
 for (let y = 100; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
-  for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS]) {
+  for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS, ...CLIO_GAPS]) {
     // povos nativos (SA/NA/AU): o primeiro trecho começa em 1400 (mapas de 1492/1600/1700); antes disso valem os mesmos povos,
     // para o mapa não mudar de 1399 para 1400 (pedido do Erick, 5/dez). Os Estados do mapa (astecas, incas etc.) não são desta camada.
     const first = rng[0], early = y < 1400 && NATKEYS.has(key.replace(/ \| esp$/, "")) && first[0] === 1400 ? first : null;

@@ -239,7 +239,10 @@ for year in YEARS:
                     shp = polys_only(box(-180, -90, 180, 90).difference(shp))
             elif "cell" in c:  # a cell of the overlay of several old maps (hist-cells.json, written by gen-hbgaps.py)
                 if "cells" not in HB_CACHE:
-                    HB_CACHE["cells"] = {k: polys_only(shape(g)) for k, g in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "hist-cells.json"))).items()}
+                    HB_CACHE["cells"] = {}
+                    for fn in ("hist-cells.json", "hist-cells-clio.json"):  # células "k..." = gen-cliogaps.py
+                        fp = os.path.join(os.path.dirname(os.path.abspath(__file__)), fn)
+                        if os.path.exists(fp): HB_CACHE["cells"].update({k: polys_only(shape(g)) for k, g in json.load(open(fp)).items()})
                 shp = HB_CACHE["cells"][c["cell"]]
             else:
               if c["map"] not in HB_CACHE:
