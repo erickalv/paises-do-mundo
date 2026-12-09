@@ -139,9 +139,99 @@ private const val T_LAND = 0xFFF2EEE6.toInt()
 private const val T_DIM = 0xFFE9E6DF.toInt()
 
 /** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
-class Category(val group: String, val label: String, val test: (GeoData, String, Int) -> Boolean) {
+class Category(val group: String, val label: String, val unitTest: ((YearUnit) -> Boolean)? = null, val test: (GeoData, String, Int) -> Boolean) {
     val id get() = "$group|$label"
+    /** true when [u], a unit of [year], is in this category */
+    fun matches(data: GeoData, u: YearUnit, year: Int): Boolean = unitTest?.invoke(u) ?: test(data, u.name, year)
 }
+
+/** The classification lists are generic (Erick, 9/dez/2026): variants go into their base category ("Canatos mongóis" -> "Canato",
+ *  "Ditadura de Metaxas" -> "Regime personalista"). Only the category changes: the panel of a territory keeps its own text. */
+private val GENERIC_KIND: Map<String, String> = buildMap {
+    fun m(v: String, vararg ks: String) = ks.forEach { put(it, v) }
+    // forms of state
+    m("Canato", "Canato e confederação tribal", "Canatos mongóis")
+    m("Condado", "Condado da Dinamarca", "Condados governados pelo rei da Dinamarca")
+    m("Ducado", "Ducado governado pelo rei da Dinamarca", "Ducado sob domínio francês", "Ducado vassalo")
+    m("Principado", "Coprincipado", "Principado sob domínio francês", "Principados", "Ducados e principados")
+    m("Grão-ducado", "Grão-ducado autônomo")
+    m("Emirado", "Emirado Islâmico", "Xeicados")
+    m("Federação", "Federação Indochinesa", "Federação Malaia")
+    m("Império", "Império rebelde")
+    m("Reino", "Reino rebelde")
+    m("Reinos e chefias locais", "Reinos locais")
+    m("Monarquia", "Domínios dos Habsburgo", "Monarquia federal eletiva", "Monarquia parlamentar eletiva")
+    m("Monarquia da Commonwealth", "Monarquia federal da Commonwealth")
+    m("República", "República Islâmica", "República sob suserania britânica")
+    m("Sultanato", "Sultanatos locais", "Sultanatos locais e colônia holandesa", "Sultanatos vassalos")
+    m("Estado independente", "Cidade-estado", "Estado", "Estado espanhol", "Estado islâmico", "Estado pessoal do rei Leopoldo II")
+    // dependencies and situations (who rules them: the group "Territórios controlados por")
+    m("Colônia", "Assentamento colonial", "Colônia autogovernada", "Colônia autônoma", "Colônia em guerra civil", "Província colonial", "Governação")
+    m("Tribos e chefias locais", "Chefias locais", "Chefias afegãs", "Chefias griquas", "Território tribal", "Tribos mongóis", "Tribos quirguizes")
+    m("Coletividade ultramarina", "Coletividade sui generis", "Coletividade territorial")
+    m("Território ultramarino", "Território britânico ultramarino", "Territórios insulares", "Território não incorporado", "Commonwealth",
+        "Municípios especiais", "Propriedade do Estado francês", "Zona do canal", "Área de base soberana")
+    m("Território dependente", "Dependência", "Dependência da Coroa britânica", "Território dependente britânico", "Território", "Território externo",
+        "Território anexado", "Território anexado à Colônia do Cabo", "Território arrendado", "Possessão britânica", "Possessão dos Habsburgo espanhóis",
+        "Possessão francesa", "Possessão italiana", "Possessão sueca no Sacro Império", "Possessão veneziana", "Praça-forte espanhola",
+        "Parte do Grão-Ducado da Finlândia", "Parte do Reino da Sicília", "Parte do Sultanato de Bijapur", "Território de Sher Shah Suri", "Território mogol")
+    m("Província", "Províncias", "Província autônoma", "Província autônoma de fato", "Região administrativa especial", "Região autônoma")
+    m("Estado vassalo", "Estado autônomo sob suserania otomana", "Quedivato", "Hetmanato", "Regência")
+    m("Eialete", "Paxalato")
+    m("Condomínio", "Condomínio anglo-egípcio", "Condomínio franco-britânico")
+    m("Estado associado", "Estado livre associado")
+    m("Território de companhia comercial", "Território da Companhia Britânica da África do Sul")
+    m("Território administrado", "Governo árabe", "Território sob administração militar britânica")
+    m("Território em guerra", "Território austracista", "Território sitiado", "Resistência inca")
+    m("Território em revolta", "Território rebelde")
+    m("Território dividido", "Estados do Sacro Império")
+    m("Território sem soberano definido", "Território de bucaneiros", "Pesqueiros sazonais", "Terra não reivindicada", "Ilhas desabitadas")
+    m("Território reivindicado", "Reserva indígena")
+}
+private val GENERIC_SYS: Map<String, String> = buildMap {
+    fun m(v: String, vararg ks: String) = ks.forEach { put(it, v) }
+    m("Monarquia constitucional", "Monarquia dual", "Monarquia")
+    m("Regime personalista", "Ditadura de Antonescu", "Ditadura de Gómez", "Ditadura de Metaxas", "Ditadura de Porfirio Díaz",
+        "Ditadura de Primo de Rivera", "Ditadura de Reza Xá", "Ditadura de Trujillo", "Ditadura dos Somoza", "Ditadura franquista",
+        "Ditadura do Estado Novo", "Regime autoritário (Sanacja)", "Regime autoritário de Päts", "Regime autoritário de Smetona",
+        "Regime autoritário de Ulmanis", "Regência autoritária de Horthy")
+    m("Ditadura fascista", "Ditadura austrofascista", "Ditadura nazista")
+    m("Ditadura real", "Ditadura real de Carol II")
+    m("Governo provisório", "Governo provisório e constitucional de Vargas", "Governo revolucionário")
+    m("Partido único", "Partido único do Kuomintang")
+}
+
+/** "Territórios controlados por": the powers, each with the names it has as a ruler in the data (owner text, "(ocupação britânica)"...) */
+private val POWERS: List<Pair<String, Set<String>>> = listOf(
+    "Reino Unido e Inglaterra" to setOf("Reino Unido", "Reino da Grã-Bretanha", "Grã-Bretanha", "Reino da Inglaterra", "Inglaterra",
+        "Commonwealth da Inglaterra", "Commonwealth da Inglaterra, Escócia e Irlanda"),
+    "Espanha" to setOf("Espanha"),
+    "França" to setOf("França", "Reino da França", "República Francesa", "Império Francês", "França de Vichy"),
+    "Portugal" to setOf("Portugal", "Reino Unido de Portugal, Brasil e Algarves"),
+    "Países Baixos" to setOf("Países Baixos", "Holanda", "República das Sete Províncias Unidas", "República Batava", "Reino da Holanda",
+        "Reino Unido dos Países Baixos"),
+    "Dinamarca" to setOf("Dinamarca", "Dinamarca-Noruega"),
+    "Suécia" to setOf("Suécia"),
+    "Império Otomano" to setOf("Império Otomano"),
+    "Rússia e União Soviética" to setOf("Rússia", "Império Russo", "Czarado da Rússia", "União Soviética"),
+    "Alemanha" to setOf("Alemanha", "Império Alemão"),
+    "Monarquia de Habsburgo e Áustria" to setOf("Monarquia de Habsburgo", "Império Austríaco", "Áustria", "Áustria-Hungria"),
+    "Itália" to setOf("Itália"),
+    "Estados Unidos" to setOf("Estados Unidos", "EUA"),
+    "Japão" to setOf("Japão", "Império do Japão"),
+    "Bélgica" to setOf("Bélgica"),
+    "Polônia-Lituânia" to setOf("República das Duas Nações", "Polônia-Lituânia", "Reino da Polônia", "Grão-Ducado da Lituânia"),
+    "Estados Papais" to setOf("Estados Papais"),
+    "República de Veneza" to setOf("República de Veneza"),
+    "Pérsia" to setOf("Pérsia"),
+    "Egito" to setOf("Egito", "Egito (eialete otomano)", "Quedivato do Egito"),
+    "China" to setOf("China", "República da China", "Dinastia Ming"),
+    "Império Bizantino" to setOf("Império Bizantino"),
+    "Império Romano" to setOf("Império Romano"),
+    "Austrália" to setOf("Austrália"),
+    "Nova Zelândia" to setOf("Nova Zelândia"),
+    "África do Sul" to setOf("União Sul-Africana", "África do Sul", "Colônia do Cabo"),
+)
 
 private val FORM_RE = Regex("^(República|Reino|Império|Sultanato|Emirado|Canato|Principado|Grão-|Ducado|Condado|Eleitorado|Landgraviato|Margraviato|" +
     "Senhorio|Xerifado|Califado|Imamato|Nababado|Xogunato|Confederação|Federação|Monarquia|Czarado|Despotado|Estado papal|Estado de ordem|" +
@@ -169,10 +259,13 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(big, "Ocupados, em guerra ou disputados") { d, n, y -> WAR_RE.containsMatchIn(t(d, n, y)) },
     )
     // "Colônia (entreposto português)" and "Colônia" are one category
-    fun base(v: String) = v.substringBefore(" (").trim()
-    val ts = data.valuesOf("t").map { base(it) }.toSortedSet(); val gs = data.valuesOf("g")
+    fun base(v: String) = v.substringBefore(" (").trim().let { GENERIC_KIND[it] ?: it }
+    fun sys(v: String) = GENERIC_SYS[v] ?: v
+    val ts = data.valuesOf("t").map { base(it) }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
     fun byT(grp: String, v: String) = Category(grp, v) { d, n, y -> d.kindOf(n, y)?.let { base(it) } == v }
-    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y) == v }
+    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sys(it) } == v }
+    val ctl = "Territórios controlados por"
+    val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
     val rel = "Religião"
     val rs = data.religionValues()
@@ -186,6 +279,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         rel to rels,
         "Forma de Estado" to ts.filter { FORM_RE.containsMatchIn(it) }.map { byT("Forma de Estado", it) },
         "Dependência e situação" to ts.filter { !FORM_RE.containsMatchIn(it) }.map { byT("Dependência e situação", it) },
+        ctl to ctls,
         "Sistema de governo" to gs.filter { SYS_RE.containsMatchIn(it) }.map { byG("Sistema de governo", it) },
         "Regime" to gs.filter { !SYS_RE.containsMatchIn(it) }.map { byG("Regime", it) },
     ).filter { it.second.isNotEmpty() }
@@ -661,12 +755,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val out = HashMap<Int, Int>()
         for (f in filters) {
             val c = colorOf(f)
-            for (i in info.units.indices) if (i !in out && info.units[i].name.isNotEmpty() && f.test(data, info.units[i].name, year)) out[i] = c
+            for (i in info.units.indices) if (i !in out && info.units[i].name.isNotEmpty() && f.matches(data, info.units[i], year)) out[i] = c
         }
         return out
     }
     /** how many units of the year are in category [f] */
-    fun filterCount(f: Category): Int = if (mode != Mode.HISTORY) 0 else data.yearInfo(year).units.count { it.name.isNotEmpty() && f.test(data, it.name, year) }
+    fun filterCount(f: Category): Int = if (mode != Mode.HISTORY) 0 else data.yearInfo(year).units.count { it.name.isNotEmpty() && f.matches(data, it, year) }
 
     private val powerKey = java.util.IdentityHashMap<YearUnit, String>()
 
