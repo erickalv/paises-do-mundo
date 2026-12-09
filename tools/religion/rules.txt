@@ -638,3 +638,18 @@ TRA | * | ^Estados acãs$|^Império Axânti$|^Império Bambara de Segu$|^Impéri
 # 840–848 (régua aberta em 840)
 CAT | -599-848 | ^Bretanha \(bretões, sob suserania franca\)|^Império Carolíngio \(guerra entre os filhos|^Reino dos Pictos e Dál Riata
 - | -599-841 | ^Império Tibetano$
+
+# ============================================================ territórios novos (9/dez/2026)
+CAT | * | ^Avinhão e Condado Venaissino \(ocupação francesa\)|^Cidade do Vaticano$|^Reino de Man e das Ilhas$|^Vaduz e Schellenberg$
+# Man segue a Inglaterra (Ato de Supremacia 1534; Maria I 1554–58; Elizabeth 1559)
+CAT | 1333-1533 | ^Senhorio de Man
+PROT | 1534-1553 | ^Senhorio de Man
+CAT | 1554-1558 | ^Senhorio de Man
+PROT | * | ^Senhorio de Man
+# Mulhouse: adota a Reforma na década de 1520 (data exata não conferida)
+CAT | 1515-1522 | ^República de Mulhouse
+- | 1523-1529 | ^República de Mulhouse
+PROT | * | ^República de Mulhouse
+# terra de povos indígenas sob licença comercial: maioria local
+TRA | * | ^Território do Noroeste \(licença da Cia\. da Baía de Hudson\)
+- | * | ^Ilhas Ryukyu \(governo militar|^Sultanato de Bidar$
