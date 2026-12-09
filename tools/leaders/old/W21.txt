@@ -1,0 +1,25 @@
+# Onda 21 (9/dez/2026): anos 199–100 a.C., en.wikipedia (List of emperors of the Han dynasty, Ptolemaic dynasty, Seleucid Empire,
+# Parthian Empire). Ano de troca = quem reinava em 31/dez.
+HAN|-202|-195|Gaozu de Han|Imperador
+HAN|-195|-188|Hui de Han|Imperador
+HAN|-188|-184|Qianshao de Han (regente: imperatriz Lü)|Imperador
+HAN|-184|-180|Houshao de Han (regente: imperatriz Lü)|Imperador
+HAN|-180|-157|Wen de Han|Imperador
+HAN|-157|-141|Jing de Han|Imperador
+PTO|-203|-181|Ptolomeu V Epifânio|Rei
+PTO|-181|-145|Ptolomeu VI Filómetor|Rei
+PTO|-145|-116|Ptolomeu VIII Fiscão|Rei
+PTO|-116|-107|Ptolomeu IX Sóter|Rei
+SEL|-223|-187|Antíoco III, o Grande|Rei
+SEL|-187|-175|Seleuco IV|Rei
+SEL|-175|-164|Antíoco IV Epifânio|Rei
+SEL|-164|-161|Antíoco V|Rei
+SEL|-161|-150|Demétrio I|Rei
+SEL|-150|-145|Alexandre Balas|Rei
+SEL|-145|-139|Demétrio II|Rei
+SEL|-139|-129|Antíoco VII|Rei
+SEL|-129|-64|NONE|-
+PAR|-171|-132|Mitrídates I|Rei dos reis
+PAR|-132|-127|Fraates II|Rei dos reis
+PAR|-127|-124|Artabano I|Rei dos reis
+PAR|-124|-91|Mitrídates II|Rei dos reis
