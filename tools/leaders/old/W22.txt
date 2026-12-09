@@ -1,0 +1,31 @@
+# Onda 22 (9/dez/2026): anos 299–200 a.C., en.wikipedia (Maurya Empire, Qin (state), Qin dynasty, Seleucid Empire, Ptolemaic dynasty,
+# Antigonid dynasty). Ano de troca = quem reinava em 31/dez.
+MAU|-305|-298|Chandragupta Máuria|Imperador
+MAU|-298|-272|Bindusara|Imperador
+MAU|-272|-268|NONE|-
+MAU|-268|-232|Asoka|Imperador
+QIN|-306|-251|Zhaoxiang de Qin|Rei
+QIN|-251|-250|Xiaowen de Qin|Rei
+QIN|-250|-247|Zhuangxiang de Qin|Rei
+QIN|-247|-221|Ying Zheng|Rei
+QIN|-221|-210|Qin Shi Huang|Imperador
+QIN|-210|-207|Qin Er Shi|Imperador
+QIN|-207|-206|Ziying|Rei
+PTO|-305|-283|Ptolomeu I Sóter|Rei
+PTO|-283|-246|Ptolomeu II Filadelfo|Rei
+PTO|-246|-222|Ptolomeu III Evérgeta|Rei
+PTO|-222|-204|Ptolomeu IV Filópator|Rei
+PTO|-204|-203|Ptolomeu V Epifânio|Rei
+SEL|-305|-281|Seleuco I Nicátor|Rei
+SEL|-281|-261|Antíoco I Sóter|Rei
+SEL|-261|-246|Antíoco II Teos|Rei
+SEL|-246|-225|Seleuco II Calínico|Rei
+SEL|-225|-223|Seleuco III Cerauno|Rei
+MAK|-305|-297|Cassandro|Rei
+MAK|-297|-294|NONE|-
+MAK|-294|-288|Demétrio I Poliorcetes|Rei
+MAK|-288|-277|NONE|-
+MAK|-277|-239|Antígono II Gônatas|Rei
+MAK|-239|-229|Demétrio II|Rei
+MAK|-229|-221|Antígono III Dóson|Rei
+MAK|-221|-199|Filipe V|Rei
