@@ -1,0 +1,14 @@
+# Onda 18 (9/dez/2026): anos 100–199, en.wikipedia (List of Roman emperors, Parthian Empire, Eastern Han dynasty).
+# Ano de troca = quem reinava em 31/dez.
+ROM|98|117|Trajano|Imperador
+ROM|117|138|Adriano|Imperador
+ROM|138|161|Antonino Pio|Imperador
+ROM|161|180|Marco Aurélio|Imperador
+ROM|180|192|Cômodo|Imperador
+PAR|147|191|Vologases IV|Rei dos reis
+PAR|191|208|Vologases V|Rei dos reis
+HAN|106|125|An de Han|Imperador
+HAN|125|144|Shun de Han|Imperador
+HAN|146|168|Huan de Han|Imperador
+HAN|168|189|Ling de Han|Imperador
+HAN|189|220|Xian de Han|Imperador

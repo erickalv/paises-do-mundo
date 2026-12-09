@@ -15,21 +15,21 @@ const merge = (y0, y1, name, keys, owner = null) => perYear(y0, y1, { m: [name, 
 export const EARLY_RENAME = [
   // Kanem: o nome Kanem-Bornu é do séc. XIV em diante (Kanem Empire, c. 700–1387)
   ["Império de Kanem-Bornu", 700, 839, "Império de Kanem"],
-  ["Império de Kanem-Bornu", 200, 699, "Lago Chade (povos locais)"], // Kanem c. 700 (Kanem Empire),
+  ["Império de Kanem-Bornu", 100, 699, "Lago Chade (povos locais)"], // Kanem c. 700 (Kanem Empire),
   // Canato Caracânida só desde 840 (Kara-Khanid Khanate); antes, no Pamir, povos locais
-  ["Canato Caracânida", 200, 839, "Pamir (povos locais)"],
+  ["Canato Caracânida", 100, 839, "Pamir (povos locais)"],
   // Chimor (Chimú) só c. 900–1470 (Chimor); antes, na costa do Peru, Moche (c. 100–700), Lima e, depois, os wari (Wari Empire)
-  ["Chimú", 200, 699, "Costa do Peru (Moche, Lima e outros povos)"],
+  ["Chimú", 100, 699, "Costa do Peru (Moche, Lima e outros povos)"],
   ["Chimú", 700, 839, "Costa do Peru (povos locais e Império Wari)"],
   // Wari c. 500–1000 (Wari Empire)
-  ["Wari", 200, 499, "Andes centrais (povos indígenas)"],
+  ["Wari", 100, 499, "Andes centrais (povos indígenas)"],
   // Núbia: Kush (Meroé) até c. 350, conquistado por Axum (Kingdom of Kush); Macúria e Alódia só como reinos cristãos do séc. VI
   // em diante (Makuria, Alodia); Takrur c. 800 (Takrur)
-  ["Reino da Macúria", 200, 349, "Reino de Kush (Meroé)"],
+  ["Reino da Macúria", 100, 349, "Reino de Kush (Meroé)"],
   ["Reino da Macúria", 350, 499, "Núbia (reinos pós-meroíticos)"],
-  ["Reino de Alódia", 200, 349, "Reino de Kush (Meroé)"],
+  ["Reino de Alódia", 100, 349, "Reino de Kush (Meroé)"],
   ["Reino de Alódia", 350, 499, "Núbia (reinos pós-meroíticos)"],
-  ["Reino de Tekrur", 200, 799, "Vale do Senegal (povos locais)"],
+  ["Reino de Tekrur", 100, 799, "Vale do Senegal (povos locais)"],
 ];
 
 export const EARLY = [
@@ -40,7 +40,7 @@ export const EARLY = [
   ...named(665, 821, "Kabul", "Cabul e Zabulistão (xás turcos e zumbis)"),
   ...named(822, 869, "Kabul", "Cabul e Zabulistão (xás hindus e zumbis)"),
   // Grande Morávia: Mojmir I toma Nitra e expulsa Pribina por volta de 833 (Great Moravia); antes, principado dos morávios
-  ...named(200, 832, "CZ Moravia", "Morávia (morávios)"),
+  ...named(100, 832, "CZ Moravia", "Morávia (morávios)"),
   // a Frância Oriental só existe desde o Tratado de Verdun (843)
   ...named(833, 842, "Hungary", "Bacia dos Cárpatos (Bulgária, Império Carolíngio e Grande Morávia)"),
   // Sicília: desembarque aglábida em Mazara em jun/827, Palermo em set/831 (Muslim conquest of Sicily)
@@ -48,7 +48,7 @@ export const EARLY = [
   ...named(571, 826, "Two Sicilies", "Sul da Itália (bizantinos e lombardos) e Sicília bizantina"),
   // Creta: tomada pelos exilados andalusinos em 824 ou 827/828 (Emirate of Crete)
   ...named(824, 827, "Crete", "Creta (disputada entre bizantinos e exilados andalusinos)"),
-  ...join(200, 823, "Ottoman Empire", "Crete"),
+  ...join(100, 823, "Ottoman Empire", "Crete"),
   // ---------------- rodada 800–829 (e nomes que desciam de 840 em diante)
   // Pérsia e Coraçone: governadores abássidas; Tahir governador do Coraçone em 821 (Tahirid dynasty)
   ...named(750, 820, "Persia", "Pérsia (Califado Abássida)"),
@@ -83,13 +83,13 @@ export const EARLY = [
   // Holstein (Nordalbíngia): Bornhöved (798) e terras dadas aos obotritas; Esesfeld (809) e Heiligen (811) (Nordalbingia)
   ...named(809, 842, "Duchy of Holstein", "Holstein (Nordalbíngia, Império Carolíngio)"),
   ...named(798, 808, "Duchy of Holstein", "Holstein (obotritas, aliados dos francos)"),
-  ...named(200, 797, "Duchy of Holstein", "Holstein (saxões nordalbíngios)"),
+  ...named(100, 797, "Duchy of Holstein", "Holstein (saxões nordalbíngios)"),
   // Sardenha: separação de fato de Bizâncio a partir de 827 (Byzantine Sardinia); antes, arcontado bizantino
   ...named(534, 826, "Italy", "Sardenha (arcontado bizantino)"),
   // Camboja: Jayavarman II proclamado em 802 (Khmer Empire); antes, os reinos de Chenla
   ...named(627, 801, "Cambodia", "Camboja (reinos de Chenla)"),
   // Havaí: chegada dos polinésios entre 940 e 1200 (Settlement of Hawaii); antes, desabitado
-  ...named(200, 939, "Kingdom of Hawaii", "Ilhas Havaianas (desabitadas)"),
+  ...named(100, 939, "Kingdom of Hawaii", "Ilhas Havaianas (desabitadas)"),
   // Sind: governadores abássidas até os Habbaridas (854)
   ...named(750, 839, "Sind", "Sind (governadores abássidas)"),
 
@@ -127,20 +127,20 @@ export const EARLY = [
     }
     return out;
   })(),
-  ...merge(200, 733, "Frísia (frísios; terras francas ao sul)", ["Netherlands", "Dutch East"]),
+  ...merge(100, 733, "Frísia (frísios; terras francas ao sul)", ["Netherlands", "Dutch East"]),
   ...merge(506, 745, "Ducado da Alamânia", ["Kingdom of Württemberg", "Grand Duchy of Baden"]),
-  ...merge(200, 784, "Saxônia (saxões)", ["Kingdom of Hanover", "Duchy of Brunswick", "Bremen-Verden", "Free City of Bremen",
+  ...merge(100, 784, "Saxônia (saxões)", ["Kingdom of Hanover", "Duchy of Brunswick", "Bremen-Verden", "Free City of Bremen",
     "Free City of Hamburg", "Grand Duchy of Oldenburg", "Lippe", "Schaumburg-Lippe", "Altmark"]),
-  ...named(200, 784, "NRW", "Baixo Reno (francos) e Vestfália (saxões)"),
+  ...named(100, 784, "NRW", "Baixo Reno (francos) e Vestfália (saxões)"),
   ...merge(555, 787, "Ducado da Baviera (Agilolfingos)", ["Kingdom of Bavaria", "Tyrol", "Salzburg"]),
   // Carantânia sob a Baviera desde c. 743 (Carantania); Ístria bizantina até 788 (March of Istria)
   ...named(590, 742, "Austria Hungary", "Carantânia (eslavos; Alta Áustria bávara)"),
   ...named(743, 787, "Austria Hungary", "Carantânia (eslavos, sob a Baviera; Alta Áustria bávara)"),
   ...named(568, 787, "Illyria", "Carníola (eslavos) e Ístria (Império Bizantino)"),
   ...named(568, 795, "Hungary", "Canato Ávaro"),
-  ...join(200, 795, "Hungary", "AT Niederosterreich"),
+  ...join(100, 795, "Hungary", "AT Niederosterreich"),
   ...named(568, 795, "HR Croatia", "Croácia Panônica (eslavos, sob os ávaros)"),
-  ...named(200, 798, "FR Bretagne", "Bretanha (reinos bretões)"), // submissão em 799 (Brittany (administrative region): history)
+  ...named(100, 798, "FR Bretagne", "Bretanha (reinos bretões)"), // submissão em 799 (Brittany (administrative region): history)
   // Aquitânia: Odo, Hunaldo e Waifer; guerra com Pepino de 760 a 768 (Duchy of Aquitaine, Waifer)
   ...merge(660, 759, "Ducado da Aquitânia", ["FR Aquitaine", "Guyenne", "FR Poitou"]),
   ...merge(760, 767, "Ducado da Aquitânia (em guerra com Pepino, o Breve)", ["FR Aquitaine", "Guyenne", "FR Poitou"]),
@@ -240,7 +240,7 @@ export const EARLY = [
   ...named(761, 799, "Tunisia", "Ifríquia (Califado Abássida)"),
   ...named(700, 739, "Algeria", "Magrebe central (tribos berberes, sob os omíadas)"),
   ...named(740, 776, "Algeria", "Magrebe central (tribos berberes)"),
-  ...named(200, 707, "Morocco", "Marrocos (tribos berberes)"),
+  ...named(100, 707, "Morocco", "Marrocos (tribos berberes)"),
   ...named(708, 739, "Morocco", "Marrocos (Califado Omíada)"),
   ...named(740, 756, "Morocco", "Marrocos (berguatas e tribos berberes)"),
   ...named(757, 787, "Morocco", "Marrocos (berguatas, midráridas e tribos berberes)"),
@@ -263,7 +263,7 @@ export const EARLY = [
     return out;
   })(),
   ...named(668, 760, "CN Liaodong", "Liaodong (Protetorado de Andong, dinastia Tang)"),
-  ...named(200, 736, "Three Feudatories", "Yunnan (seis zhaos)"), // Nanzhao unifica os seis zhaos em 737–738 (Nanzhao)
+  ...named(100, 736, "Three Feudatories", "Yunnan (seis zhaos)"), // Nanzhao unifica os seis zhaos em 737–738 (Nanzhao)
   ...named(694, 709, "Imperial Japan", "Japão (corte de Fujiwara)"), // Nara 710, Nagaoka 784, Heian 794
   ...named(710, 783, "Imperial Japan", "Japão (corte de Nara)"),
   ...named(784, 793, "Imperial Japan", "Japão (corte de Nagaoka)"),
@@ -273,17 +273,17 @@ export const EARLY = [
   ...named(590, 752, "Mysore", "Sul da Índia (Chalukyas, Pallavas e Pandyas)"),
   ...named(626, 749, "Bengal Subah", "Bengala (reinos locais)"),
   // Sudeste Asiático: Medang desde 732 (inscrição de Canggal); Srivijaya, séc. VII–XI (Srivijaya)
-  ...named(200, 731, "ID Java", "Java (Kalingga e Sunda)"),
+  ...named(100, 731, "ID Java", "Java (Kalingga e Sunda)"),
   ...named(671, 839, "ID Sumatra", "Srivijaya"),
   // Mesoamérica depois de Teotihuacan (Epiclassic): Xochicalco, Cacaxtla, Cholula, El Tajín, Monte Albán
-  ...named(200, 839, "Mexico", "Cidades-estado mesoamericanas e outros povos"),
+  ...named(100, 839, "Mexico", "Cidades-estado mesoamericanas e outros povos"),
   // Bulgária: Zagore cedida a Tervel (c. 705–716); expansão para a Macedônia só com Presiano (ver acima)
   // Sião central: cultura Dvaravati (séc. VI–XI) e Lavo (desde c. 648); Suphanburi só depois (Dvaravati, Lavo Kingdom)
-  ...named(200, 999, "Rattanakosin Kingdom", "Sião central (Dvaravati e Lavo)"),
+  ...named(100, 999, "Rattanakosin Kingdom", "Sião central (Dvaravati e Lavo)"),
   // Planalto Shan: os shans chegam depois do séc. X (Shan States)
-  ...named(200, 839, "Shan States", "Planalto Shan (povos locais)"),
+  ...named(100, 839, "Shan States", "Planalto Shan (povos locais)"),
   // estepe: quipchaques só em meados do séc. IX (Kimek–Kipchak confederation); antes, turgueses, oguzes e outros
-  ...named(200, 839, "Kazakh Middle", "Estepe cazaque e Sibéria ocidental (povos turcos)"),
+  ...named(100, 839, "Kazakh Middle", "Estepe cazaque e Sibéria ocidental (povos turcos)"),
   // Jazira e Arrã: províncias dos califas (Al-Jazira (caliphal province), Arran (Caucasus)); xirvanxás iazídidas só em 861
   ...named(661, 749, "TR Diyarbakir", "Alta Mesopotâmia (Califado Omíada)"),
   ...named(750, 839, "TR Diyarbakir", "Alta Mesopotâmia (Califado Abássida)"),
@@ -324,7 +324,7 @@ export const EARLY = [
   ...named(656, 660, "IQ Baghdad", "Califado Ortodoxo (Ali, em Kufa)"),
   ...named(661, 683, "IQ Baghdad", "Iraque (Califado Omíada)"),
   ...named(684, 690, "IQ Baghdad", "Iraque (segunda fitna)"),
-  ...named(200, 621, "Hejaz", "Hejaz (tribos árabes; Meca)"),
+  ...named(100, 621, "Hejaz", "Hejaz (tribos árabes; Meca)"),
   ...named(622, 629, "Hejaz", "Hejaz (Maomé em Medina; Meca coraixita)"),
   ...named(630, 631, "Hejaz", "Arábia (Estado de Maomé em Medina)"),
   ...named(632, 655, "Hejaz", "Califado Ortodoxo (capital em Medina)"),
@@ -338,7 +338,7 @@ export const EARLY = [
   ...merge(653, 660, "Principado da Armênia (Califado Ortodoxo)", ["Kars Oblast", "Erivan"]),
   ...named(252, 642, "Azerbaijani khanates", "Albânia caucasiana (Império Sassânida)"),
   ...named(643, 699, "Azerbaijani khanates", "Albânia caucasiana (príncipes mirânidas, sob os árabes)"),
-  ...merge(200, 699, "Reinos georgianos (Lázica, Abecásia e Ibéria)", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]),
+  ...merge(100, 699, "Reinos georgianos (Lázica, Abecásia e Ibéria)", ["Kartli-Kakheti", "Imereti", "Mingrelia", "Guria", "Abkhazia", "Adjara"]),
   ...named(625, 704, "Balkh", "Tocaristão (iabgus turcos)"), // Balkh tomada por Qutayba em 705 (Balkh)
   ...named(600, 664, "Kabul", "Cabul e Zabulistão (reinos locais)"), // xás turcos desde 665 (Turk Shahis)
   // Magrebe: Exarcado da África; Cairuão fundada em 670; Kusaila (683–688); Cartago árabe em 695, bizantina em 697, árabe em 698
@@ -395,8 +395,8 @@ export const EARLY = [
   ...merge(581, 631, "Estepe pôntica (Canato Turco Ocidental)", ["RU Astrakhan", "RU Nogai", "Crimea"]),
   ...merge(632, 667, "Antiga Grande Bulgária e cázaros", ["RU Astrakhan", "RU Nogai", "Crimea"]),
   ...named(400, 699, "Right-bank Ukraine", "Kiev (polianos)"),
-  ...named(200, 699, "Chernihiv", "Severianos"),
-  ...named(200, 699, "RU Kazan", "Médio Volga (povos fino-úgricos)"),
+  ...named(100, 699, "Chernihiv", "Severianos"),
+  ...named(100, 699, "RU Kazan", "Médio Volga (povos fino-úgricos)"),
   // Ásia central e oriental: Canato Turco Oriental até 630; Xueyantuo (628–646); domínio Tang (647–681); Segundo Canato Turco
   // em 682; Gaochang anexado em 640 e Anxi; Tibete toma as quatro guarnições (670–692); Tuyuhun conquistado pelo Tibete em 663
   // (Eastern Turkic Khaganate, Xueyantuo, Protectorate General to Pacify the West, Tuyuhun)
@@ -406,7 +406,7 @@ export const EARLY = [
   ...named(581, 639, "Xinjiang", "Turquestão Oriental (cidades-oásis sob o Canato Turco Ocidental)"),
   ...named(640, 669, "Xinjiang", "Turquestão Oriental (Protetorado de Anxi, dinastia Tang)"),
   ...named(670, 691, "Xinjiang", "Turquestão Oriental (disputado entre o Tibete e a dinastia Tang)"),
-  ...named(200, 617, "Tibet", "Tibete (Yarlung e outros reinos)"),
+  ...named(100, 617, "Tibet", "Tibete (Yarlung e outros reinos)"),
   ...named(284, 662, "CN Kokonor", "Tuyuhun"),
   ...named(581, 617, "CN Shaanxi", "Gansu e Ningxia (dinastia Sui)"),
   // China: Sui até 618 (revoltas desde 613); Tang em 618, unificação até 628; Wu Zetian (Zhou) desde 690 (Sui dynasty)
@@ -419,10 +419,12 @@ export const EARLY = [
     return out;
   })(),
   // Coreia: Baekje cai em 660, Goguryeo em 668; guerra Silla–Tang até 676; Balhae em 698 (Three Kingdoms of Korea)
-  ...named(200, 659, "Korea", "Três Reinos da Coreia (Goguryeo, Baekje e Silla)"),
+  ...named(300, 659, "Korea", "Três Reinos da Coreia (Goguryeo, Baekje e Silla)"),
+  ...named(100, 299, "Korea", "Coreia (Goguryeo, Samhan e comandarias chinesas)"), // Lelang cai em 313 (Lelang Commandery)
   ...named(660, 667, "Korea", "Coreia (Silla, Goguryeo e ocupação Tang de Baekje)"),
   ...named(668, 675, "Korea", "Coreia (Silla e dinastia Tang)"),
-  ...named(200, 667, "CN Manchuria", "Goguryeo e povos mohe"),
+  ...named(300, 667, "CN Manchuria", "Goguryeo e povos mohe"),
+  ...named(100, 299, "CN Manchuria", "Manchúria (Buyeo, Goguryeo e outros povos)"),
   ...named(668, 697, "CN Manchuria", "Manchúria (Protetorado de Andong, dinastia Tang, e mohes)"),
   ...named(404, 667, "CN Liaodong", "Liaodong (Goguryeo)"),
   // Japão: Naniwa (645–654), Ōtsu (667–672), Fujiwara (694) (Asuka period)
@@ -439,11 +441,11 @@ export const EARLY = [
   ...named(642, 654, "Maratha", "Decão (Chalukyas de Badami; ocupação pallava)"),
   ...named(590, 625, "Bengal Subah", "Bengala (Reino de Gauda)"),
   ...named(489, 631, "Sind", "Sind (dinastia Rai)"),
-  ...named(200, 670, "ID Sumatra", "Sumatra (reinos locais)"), // Srivijaya c. 671
-  ...named(200, 626, "Cambodia", "Camboja (Funan e Chenla)"),
-  ...named(200, 648, "Cyprus", "Chipre (Império Bizantino)"), // ataques árabes desde 649; condomínio em 688 (Arab–Byzantine condominium in Cyprus)
-  ...named(200, 697, "Siamese Laos", "Laos (povos locais)"), // Muang Sua c. 698 (Lan Xang: history)
-  ...named(200, 662, "Lan Na", "Norte da Tailândia (povos locais)"), // Hariphunchai c. 663 (Hariphunchai)
+  ...named(100, 670, "ID Sumatra", "Sumatra (reinos locais)"), // Srivijaya c. 671
+  ...named(100, 626, "Cambodia", "Camboja (Funan e Chenla)"),
+  ...named(100, 648, "Cyprus", "Chipre (Império Bizantino)"), // ataques árabes desde 649; condomínio em 688 (Arab–Byzantine condominium in Cyprus)
+  ...named(100, 697, "Siamese Laos", "Laos (povos locais)"), // Muang Sua c. 698 (Lan Xang: history)
+  ...named(100, 662, "Lan Na", "Norte da Tailândia (povos locais)"), // Hariphunchai c. 663 (Hariphunchai)
 
   // ---------------- rodadas 500–599
   // Ocidente: Vouillé (507) dá a Aquitânia a Clóvis; Provença ostrogoda (508–536), cedida aos francos por Vitiges; Burgúndios
@@ -535,7 +537,7 @@ export const EARLY = [
   // Ásia central: Canato Rourano até 552; Primeiro Canato Turco (552), dividido em 581; heftalitas destruídos por turcos e
   // sassânidas c. 560 (Rouran Khaganate, First Turkic Khaganate, Hephthalite Empire, Alchon Huns)
   ...named(330, 551, "Mongolia", "Canato Rourano"),
-  ...named(200, 329, "Mongolia", "Mongólia (xianbeis)"), // Rouran desde c. 330 (Rouran Khaganate)
+  ...named(100, 329, "Mongolia", "Mongólia (xianbeis)"), // Rouran desde c. 330 (Rouran Khaganate)
   ...named(552, 580, "Mongolia", "Primeiro Canato Turco"),
   ...named(500, 559, "Xinjiang", "Turquestão Oriental (cidades-oásis sob heftalitas e rouranos)"),
   ...named(560, 580, "Xinjiang", "Turquestão Oriental (cidades-oásis sob o Primeiro Canato Turco)"),
@@ -546,13 +548,13 @@ export const EARLY = [
   // Índia: Guptas em declínio, hunos alchon (Toramana, Mihirakula); Chalukyas de Badami desde Pulakeshin I (543); Pandyas c. 590
   ...named(500, 549, "India", "Norte da Índia (Guptas tardios e hunos alchon)"),
   ...named(225, 542, "Maratha", "Decão (Vakatakas e Kadambas)"),
-  ...named(200, 589, "Mysore", "Sul da Índia (Pallavas, Kadambas e Kalabhras)"),
+  ...named(100, 589, "Mysore", "Sul da Índia (Pallavas, Kadambas e Kalabhras)"),
   ...named(500, 589, "Bengal Subah", "Bengala (Guptas tardios e reinos locais)"),
   // Arábia e África: Himiar até a invasão axumita (525); Abraha; Iêmen sassânida c. 570 (Himyarite Kingdom, Abraha)
-  ...named(200, 524, "North Yemen", "Reino de Himiar"),
+  ...named(100, 524, "North Yemen", "Reino de Himiar"),
   ...named(525, 530, "North Yemen", "Iêmen (Reino de Axum)"),
   ...named(531, 569, "North Yemen", "Iêmen (Abraha e sucessores, de origem axumita)"),
-  ...named(200, 839, "Ethiopia", "Reino de Axum"), // Kingdom of Aksum (c. 100–c. 940)
+  ...named(100, 839, "Ethiopia", "Reino de Axum"), // Kingdom of Aksum (c. 100–c. 940)
   // China: Wei do Norte dividida em 534–535; Qi do Norte (550), Zhou do Norte (557) que toma Qi (577); no sul Qi (até 502),
   // Liang (502–557; Hou Jing 548–552; Sichuan para Wei Ocidental em 553), Chen (557–589); Liang Ocidental (555–587); Sui em 581,
   // unifica em 589 (Northern and Southern dynasties)
@@ -735,11 +737,11 @@ export const EARLY = [
     return out;
   })(),
   ...merge(250, 399, "Francos (fora do limes)", ["Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "Waldeck"]),
-  ...merge(200, 399, "Turíngia (hermúnduros e outros povos germânicos)", ["Thuringian states", "Kingdom of Saxony", "Anhalt"]),
+  ...merge(100, 399, "Turíngia (hermúnduros e outros povos germânicos)", ["Thuringian states", "Kingdom of Saxony", "Anhalt"]),
   ...merge(287, 386, "Reino da Armênia (arsácidas)", ["Kars Oblast", "Erivan"]), // partilha de 387 (Arsacid dynasty of Armenia)
   // Godos (tervíngios na Dácia, greutungos de Ermanarico) até os hunos (c. 370–376); alanos e sármatas na estepe (Goths, Huns)
   ...merge(238, 375, "Godos (tervíngios e greutungos)", ["Wallachia", "Romania", "Right-bank Ukraine"]),
-  ...merge(200, 369, "Estepe pôntica (alanos e sármatas)", ["RU Astrakhan", "RU Nogai", "Crimea"]),
+  ...merge(100, 369, "Estepe pôntica (alanos e sármatas)", ["RU Astrakhan", "RU Nogai", "Crimea"]),
   ...merge(370, 375, "Hunos", ["RU Astrakhan", "RU Nogai", "Crimea"]),
   ...merge(376, 399, "Hunos", ["RU Astrakhan", "RU Nogai", "Crimea", "Wallachia", "Romania", "Right-bank Ukraine"]),
   ...named(300, 399, "Hungary", "Bacia dos Cárpatos (Panônia romana, sármatas e godos)"),
@@ -749,15 +751,16 @@ export const EARLY = [
   ...merge(360, 399, "Reino Quidarita", ["Balkh", "Bukhara", "Samarkand", "Kokand", "Khujand"]),
   ...named(230, 359, "Kabul", "Cabul e Zabulistão (cuchano-sassânidas e cuchanes)"),
   ...named(360, 399, "Kabul", "Cabul e Zabulistão (quidaritas)"),
-  ...named(200, 399, "Kashmir", "Caxemira (reis locais)"),
-  ...named(200, 399, "Xinjiang", "Turquestão Oriental (cidades-oásis)"),
+  ...named(100, 399, "Kashmir", "Caxemira (reis locais)"),
+  ...named(150, 399, "Xinjiang", "Turquestão Oriental (cidades-oásis)"),
+  ...named(100, 149, "Xinjiang", "Turquestão Oriental (Protetorado das Regiões Ocidentais, dinastia Han)"),
   ...named(300, 334, "India", "Norte da Índia (Guptas, cuchanes e outros reinos)"),
-  ...named(200, 334, "Bengal Subah", "Bengala (reinos locais)"),
+  ...named(100, 334, "Bengal Subah", "Bengala (reinos locais)"),
   ...merge(335, 399, "Império Gupta", ["India", "Bengal Subah"]),
-  ...merge(200, 394, "Sátrapas Ocidentais", ["IN Malwa", "IN Gujarat"]),
+  ...merge(100, 394, "Sátrapas Ocidentais", ["IN Malwa", "IN Gujarat"]),
   ...join(395, 399, "India", "IN Malwa"),
   ...named(395, 399, "IN Gujarat", "Sátrapas Ocidentais"),
-  ...named(200, 399, "Sind", "Sind (reinos locais)"),
+  ...named(100, 399, "Sind", "Sind (reinos locais)"),
   // China: Guerra dos Oito Príncipes (291–306) e revolta dos Cinco Bárbaros; Luoyang (311) e Chang'an (316) caem; Jin Oriental
   // em Jiankang (317); no norte Han Zhao, Zhao Posterior (319–351), Yan Anterior, Qin Anterior (unifica o norte em 376; Fei em 383),
   // Yan Posterior e Qin Posterior; Wei do Norte toma Hebei em 397; Cheng Han em Sichuan (304–347) (Sixteen Kingdoms)
@@ -785,29 +788,29 @@ export const EARLY = [
     return out;
   })(),
   ...named(238, 403, "CN Liaodong", "Liaodong (xianbeis Murong e Qin Anterior)"), // Goguryeo toma Liaodong em 404
-  ...named(200, 399, "French Indochina", "Vietnã (Jiaozhou, sob dinastias chinesas)"),
+  ...named(100, 399, "French Indochina", "Vietnã (Jiaozhou, sob dinastias chinesas)"),
   // Eslavos só se espalham pela Europa central e oriental nos séc. V–VI (Early Slavs); antes, povos germânicos, bálticos e fínicos;
   // dinamarqueses só no séc. VI (Danes); jutos e anglos na Jutlândia até a migração para a Britânia
-  ...merge(200, 499, "Alto Volga (merianos e outros povos fínicos)", ["central Asian khanates", "Russian Empire", "Russian Caucasus", "RU Tver"]),
-  ...merge(200, 499, "Lituânia e Bielorrússia (tribos bálticas)", ["Lithuania GD", "East Belarus"]),
-  ...merge(200, 499, "Novgorod (povos fínicos)", ["RU Ingria", "RU Novgorod", "RU Pskov"]),
-  ...merge(200, 499, "Polônia (povos germânicos e eslavos primitivos)", ["Congress Poland", "Posen", "DE Netze"]),
-  ...merge(200, 499, "Severia (povos bálticos e outros)", ["Chernihiv", "RU Severia"]),
-  ...merge(200, 499, "Terras germânicas entre o Elba e o Oder", ["Germany"]),
-  ...merge(200, 499, "Volínia e Galícia oriental (povos germânicos e eslavos primitivos)", ["West Volhynia", "Tarnopol", "UA Galicia"]),
-  ...merge(200, 499, "Pequena Polônia (povos germânicos e outros)", ["Kraków", "Galicia 1772", "West Galicia"]),
-  ...merge(200, 499, "Dinamarca (jutos, anglos e dânios)", ["Denmark", "Scania", "Halland"]),
-  ...merge(200, 499, "Boêmia (marcomanos e outros povos germânicos)", ["Bohemia"]),
-  ...merge(200, 499, "Smolensk (povos bálticos)", ["Smolensk"]),
-  ...merge(200, 499, "Minsk (povos bálticos)", ["Minsk region"]),
-  ...merge(200, 499, "Riazã e Murom (povos fínicos)", ["RU Ryazan"]),
-  ...merge(200, 499, "Silésia (povos germânicos)", ["Silesia"]),
-  ...merge(200, 499, "Morávia (quados e outros povos germânicos)", ["CZ Moravia"]),
-  ...merge(200, 499, "Pomerélia (povos germânicos)", ["Royal Prussia", "PL Danzig", "PL Pomerelia"]),
-  ...merge(200, 499, "Mecklemburgo (povos germânicos)", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]),
-  ...merge(200, 499, "Pomerânia (rúgios e outros povos germânicos)", ["SwPom South", "SwPom"]),
-  ...merge(200, 499, "Schleswig (anglos)", ["Duchy of Schleswig"]),
-  ...merge(200, 499, "Wagria (povos germânicos)", ["Free City of Lübeck"]),
+  ...merge(100, 499, "Alto Volga (merianos e outros povos fínicos)", ["central Asian khanates", "Russian Empire", "Russian Caucasus", "RU Tver"]),
+  ...merge(100, 499, "Lituânia e Bielorrússia (tribos bálticas)", ["Lithuania GD", "East Belarus"]),
+  ...merge(100, 499, "Novgorod (povos fínicos)", ["RU Ingria", "RU Novgorod", "RU Pskov"]),
+  ...merge(100, 499, "Polônia (povos germânicos e eslavos primitivos)", ["Congress Poland", "Posen", "DE Netze"]),
+  ...merge(100, 499, "Severia (povos bálticos e outros)", ["Chernihiv", "RU Severia"]),
+  ...merge(100, 499, "Terras germânicas entre o Elba e o Oder", ["Germany"]),
+  ...merge(100, 499, "Volínia e Galícia oriental (povos germânicos e eslavos primitivos)", ["West Volhynia", "Tarnopol", "UA Galicia"]),
+  ...merge(100, 499, "Pequena Polônia (povos germânicos e outros)", ["Kraków", "Galicia 1772", "West Galicia"]),
+  ...merge(100, 499, "Dinamarca (jutos, anglos e dânios)", ["Denmark", "Scania", "Halland"]),
+  ...merge(100, 499, "Boêmia (marcomanos e outros povos germânicos)", ["Bohemia"]),
+  ...merge(100, 499, "Smolensk (povos bálticos)", ["Smolensk"]),
+  ...merge(100, 499, "Minsk (povos bálticos)", ["Minsk region"]),
+  ...merge(100, 499, "Riazã e Murom (povos fínicos)", ["RU Ryazan"]),
+  ...merge(100, 499, "Silésia (povos germânicos)", ["Silesia"]),
+  ...merge(100, 499, "Morávia (quados e outros povos germânicos)", ["CZ Moravia"]),
+  ...merge(100, 499, "Pomerélia (povos germânicos)", ["Royal Prussia", "PL Danzig", "PL Pomerelia"]),
+  ...merge(100, 499, "Mecklemburgo (povos germânicos)", ["Mecklenburg-Schwerin", "Mecklenburg-Strelitz"]),
+  ...merge(100, 499, "Pomerânia (rúgios e outros povos germânicos)", ["SwPom South", "SwPom"]),
+  ...merge(100, 499, "Schleswig (anglos)", ["Duchy of Schleswig"]),
+  ...merge(100, 499, "Wagria (povos germânicos)", ["Free City of Lübeck"]),
   ...merge(454, 499, "Ucrânia ocidental (povos germânicos e eslavos primitivos)", ["Right-bank Ukraine", "Podolia", "Hetmanate L", "Hetmanate R"]),
 
   // ---------------- rodadas 200–299
@@ -841,26 +844,28 @@ export const EARLY = [
     }
     return out;
   })(),
-  ...named(200, 270, "Hungary", "Bacia dos Cárpatos (Panônia e Dácia romanas, sármatas)", "Império Romano"),
+  ...named(106, 270, "Hungary", "Bacia dos Cárpatos (Panônia e Dácia romanas, sármatas)", "Império Romano"),
+  ...named(100, 105, "Hungary", "Bacia dos Cárpatos (Panônia romana, Reino da Dácia e sármatas)"), // Dácia romana em 106 (Trajan's Dacian Wars)
   ...named(271, 299, "Hungary", "Bacia dos Cárpatos (Panônia romana, sármatas e godos)"),
-  ...merge(200, 237, "Dácios livres (carpos) e sármatas", ["Wallachia", "Romania", "Right-bank Ukraine"]),
-  ...merge(200, 249, "Hesse (catos e outros povos germânicos)", ["Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "Waldeck"]),
+  ...merge(100, 237, "Dácios livres (carpos) e sármatas", ["Wallachia", "Romania", "Right-bank Ukraine"]),
+  ...merge(100, 249, "Hesse (catos e outros povos germânicos)", ["Grand Duchy of Hesse", "Electorate of Hesse", "Duchy of Nassau", "Waldeck"]),
   // Pérsia: Ardashir I derrota Artabano IV (224) e é coroado (226); Sapor I toma a Armênia (252) e a Albânia; Tirídates III
   // restaurado c. 287 (Parthian Empire, Sasanian Empire, Arsacid dynasty of Armenia)
-  ...merge(200, 223, "Império Parta", ["Persia", "IQ Baghdad", "West Persia"]),
+  ...merge(100, 223, "Império Parta", ["Persia", "IQ Baghdad", "West Persia"]),
   ...merge(224, 225, "Pérsia (Ardashir I contra os partos)", ["Persia", "IQ Baghdad", "West Persia"]),
-  ...merge(200, 251, "Reino da Armênia (arsácidas)", ["Kars Oblast", "Erivan"]),
+  ...merge(100, 251, "Reino da Armênia (arsácidas)", ["Kars Oblast", "Erivan"]),
   ...merge(252, 286, "Armênia (Império Sassânida)", ["Kars Oblast", "Erivan"]),
-  ...named(200, 251, "Azerbaijani khanates", "Albânia caucasiana (reis arsácidas)"),
+  ...named(100, 251, "Azerbaijani khanates", "Albânia caucasiana (reis arsácidas)"),
   // Ásia central e Índia: Império Cuchano (Vasudeva I, m. c. 225); cuchano-sassânidas na Bactriana (c. 230); Satavahanas até
   // c. 225; Afríguidas na Corásmia desde 305 (Kushan Empire, Satavahana dynasty, Afrighids)
-  ...merge(200, 229, "Império Cuchano", ["Balkh", "Bukhara", "Samarkand", "Kokand", "Khujand", "Kabul"]),
-  ...named(200, 299, "India", "Norte da Índia (cuchanes e reinos locais)"),
-  ...named(200, 224, "Maratha", "Império Satavahana"),
-  ...named(200, 304, "Khiva", "Corásmia (reis locais)"),
-  ...named(200, 499, "Kazakh Middle", "Estepe cazaque (cangjus, usuns e outros povos)"),
-  ...named(200, 283, "CN Kokonor", "Qinghai (qiangues)"),
-  ...named(200, 249, "Imperial Japan", "Japão (Yamatai e outros reinos)"),
+  ...merge(100, 229, "Império Cuchano", ["Balkh", "Bukhara", "Samarkand", "Kokand", "Khujand", "Kabul"]),
+  ...named(100, 299, "India", "Norte da Índia (cuchanes e reinos locais)"),
+  ...named(100, 224, "Maratha", "Império Satavahana"),
+  ...named(100, 304, "Khiva", "Corásmia (reis locais)"),
+  ...named(100, 499, "Kazakh Middle", "Estepe cazaque (cangjus, usuns e outros povos)"),
+  ...named(100, 283, "CN Kokonor", "Qinghai (qiangues)"),
+  ...named(189, 249, "Imperial Japan", "Japão (Yamatai e outros reinos)"),
+  ...named(100, 188, "Imperial Japan", "Japão (reinos de Wa)"), // Himiko c. 189 (Himiko)
   // China: fim dos Han Orientais (senhores da guerra; Xian abdica em 220); Três Reinos: Wei (220), Shu Han (221), Wu (222); Wei
   // toma Liaodong dos Gongsun (238) e Shu (263); Jin (266) conquista Wu (280) (End of the Han dynasty, Three Kingdoms)
   ...(() => {
@@ -879,5 +884,51 @@ export const EARLY = [
     }
     return out;
   })(),
-  ...named(200, 237, "CN Liaodong", "Liaodong (clã Gongsun)"),
+  ...named(189, 237, "CN Liaodong", "Liaodong (clã Gongsun)"),
+
+  // ---------------- rodadas 100–199
+  // Roma: Trajano (Dácia em 106; Armênia 114–117 e Mesopotâmia 116–117), Adriano, Antonino Pio, Marco Aurélio, Cômodo; ano dos
+  // cinco imperadores (193) e guerras de Severo contra Níger (193–194) e Albino (195–197) (Nerva–Antonine dynasty, Trajan's Parthian
+  // campaign, Year of the Five Emperors)
+  ...(() => {
+    const out = [];
+    const ALL = ["France", "Paris", "Normandy", "Calais", "FR Anjou", "Artois", "Belgium", "French Flanders", "Luxembourg", "Alsace-Lorraine", "Lorraine",
+      "Rhine Left", "Palatinate", "Savoy and Nice", "Nice", "Geneva", "Valais", "Switzerland", "FR Burgundy", "FR Comtat", "Franche-Comte",
+      "FR Provence", "Grasse", "FR Aquitaine", "Guyenne", "FR Poitou", "FR Septimania", "Roussillon", "FR Bretagne",
+      "United Kingdom of Great Britain and Ireland", "GB Wales",
+      "Spain", "ES Galicia", "Portugal", "PT Lisbon", "PT South", "ES Andalusia", "Gibraltar", "ES Granada", "ES Malaga", "ES Almeria", "ES Toledo",
+      "ES Extremadura", "ES Murcia", "Valencia", "ES Zaragoza", "ES Lleida", "ES Tortosa", "ES Navarra", "ES Aragon", "ES Douro Sul", "ES Soria", "Catalonia", "Andorra",
+      "Lombardy", "Novara", "Duchy of Parma", "Piedmont", "Venetia", "Trentino", "Gorizia", "Tuscany", "Lucca", "Duchy of Modena",
+      "Liguria", "Venice", "Romagna", "Marche and Umbria", "Papal States", "Umbria", "Two Sicilies", "Sicily", "Illyria", "Austria Hungary",
+      "Kingdom of Bavaria", "Tyrol", "Salzburg", "Dalmatia", "Bosnia-Herzegovina", "HR Croatia", "Tunisia", "Algeria", "Italy", "Corsica", "Majorca", "Minorca",
+      "Ottoman Empire", "Libya", "TR Diyarbakir", "Bulgaria", "Eastern Rumelia", "Northern Dobruja", "Kosovo and Macedonia", "MK North", "Serbia 1878 gains",
+      "Serbia", "Montenegro", "Ottoman Sandzak", "Niksic", "Montenegro 1878 gains", "Ulcinj", "Albania", "Cyprus", "Egyptian Syria", "Egypt",
+      "Kingdom of Württemberg", "Grand Duchy of Baden"];
+    const N = [[100, 192, "Império Romano (dinastia nerva-antonina)"], [193, 194, "Império Romano (guerra civil: Septímio Severo e Pescênio Níger)"],
+      [195, 197, "Império Romano (guerra civil: Septímio Severo e Clódio Albino)"], [198, 199, "Império Romano (dinastia severiana)"]];
+    for (let y = 100; y <= 199; y++) {
+      const k = [...ALL];
+      if (y >= 114 && y <= 117) k.push("Kars Oblast", "Erivan");
+      if (y === 116) k.push("IQ Baghdad");
+      out.push(...merge(y, y, N.find(([a, b]) => a <= y && y <= b)[2], k));
+    }
+    return out;
+  })(),
+  ...merge(100, 113, "Reino da Armênia (arsácidas)", ["Kars Oblast", "Erivan"]),
+  ...merge(118, 199, "Reino da Armênia (arsácidas)", ["Kars Oblast", "Erivan"]),
+  ...merge(100, 115, "Império Parta", ["Persia", "IQ Baghdad", "West Persia"]),
+  ...merge(116, 116, "Império Parta", ["Persia", "West Persia"]),
+  ...merge(117, 199, "Império Parta", ["Persia", "IQ Baghdad", "West Persia"]),
+  ...merge(100, 105, "Dácia (Decébalo) e sármatas", ["Wallachia", "Romania", "Right-bank Ukraine"]),
+  ...named(100, 299, "Scotland", "Caledônia (caledônios e outros povos)"),
+  ...named(300, 499, "Scotland", "Caledônia (pictos e outros povos)"),
+  // China: Han Oriental; Turbantes Amarelos (184) e senhores da guerra depois de Dong Zhuo (189–190) (Eastern Han dynasty)
+  ...(() => {
+    const out = [];
+    const K = ["Manchu Empire", "CN Henan", "CN Shanxi", "CN Guanzhong", "CN Shaanxi", "CN Sichuan", "CN Jiangnan", "CN Zhejiang", "CN Fujian", "CN Jiangxi",
+      "CN Hunan", "CN Guangdong", "CN Guangxi", "Hong Kong", "Macau", "CN Hubei"];
+    for (let y = 100; y <= 199; y++)
+      out.push(...merge(y, y, y <= 183 ? "Dinastia Han Oriental" : y <= 189 ? "Dinastia Han Oriental (Turbantes Amarelos)" : "Dinastia Han Oriental (senhores da guerra)", y <= 188 ? [...K, "CN Liaodong"] : K));
+    return out;
+  })(),
 ];
