@@ -1,0 +1,16 @@
+# Onda 25 (9/dez/2026): anos 599–500 a.C., en.wikipedia (Achaemenid Empire, Median kingdom, Neo-Babylonian Empire, Twenty-sixth Dynasty
+# of Egypt, King of Rome). Ano de troca = quem reinava em 31/dez. Reis de Roma: datas tradicionais (Lívio).
+ACH|-550|-530|Ciro II, o Grande|Rei dos reis
+ACH|-530|-522|Cambises II|Rei dos reis
+MED|-625|-585|Ciaxares|Rei
+MED|-585|-550|Astíages|Rei
+BAB|-605|-562|Nabucodonosor II|Rei
+BAB|-562|-560|Amel-Marduk|Rei
+BAB|-560|-556|Neriglissar|Rei
+BAB|-556|-539|Nabonido|Rei
+EGS|-595|-589|Psamético II|Faraó
+EGS|-589|-570|Apriés|Faraó
+EGS|-570|-526|Amásis II|Faraó
+ROK|-616|-579|Tarquínio Prisco|Rei (datas tradicionais)
+ROK|-579|-535|Sérvio Túlio|Rei (datas tradicionais)
+ROK|-535|-509|Tarquínio, o Soberbo|Rei (datas tradicionais)
