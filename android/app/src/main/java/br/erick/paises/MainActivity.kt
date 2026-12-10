@@ -819,14 +819,14 @@ private fun HistoryPanel(model: AppModel) {
                 items(n) { i ->
                     val y = model.rulerYear(i)
                     val m = Modifier.clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { go(i) }
-                    if (i < nStops) StopTick(y, m) else Tick(y, m)
+                    if (i < nStops) StopTick(y, m) else Tick(y, model.rulerStep(y), m)
                 }
             }
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(32.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
         }
         // old borders come from interpreted historical maps (fixed height, so the sheet does not jump while the year changes)
         Text(
-            if (model.year < model.data.modernFrom) "Fronteiras antigas: interpretação aproximada" else "",
+            if (model.year < model.yearByYearFrom) "Datas e fronteiras aproximadas" else if (model.year < model.data.modernFrom) "Fronteiras antigas: interpretação aproximada" else "",
             color = Muted, fontSize = 11.sp, maxLines = 1, textAlign = TextAlign.Center, modifier = Modifier.height(15.dp),
         )
     }
@@ -872,9 +872,10 @@ private val AGES = listOf(
 )
 
 @Composable
-private fun Tick(y: Int, modifier: Modifier) {
+private fun Tick(y: Int, step: Int, modifier: Modifier) {
     Box(modifier.width(16.dp).height(58.dp)) {
-        val big = y % 10 == 0; val mid = y % 5 == 0
+        // one tick per stop: a year, or 10 or 100 years where the ruler goes in bigger steps (a label every 5 stops, a tall tick every 10)
+        val big = y % (10 * step) == 0; val mid = y % (5 * step) == 0
         Box(
             Modifier.align(Alignment.TopCenter).padding(top = 6.dp).width(if (big) 2.dp else 1.dp)
                 .height(if (big) 24.dp else if (mid) 18.dp else 12.dp)
@@ -882,7 +883,7 @@ private fun Tick(y: Int, modifier: Modifier) {
         )
         if (mid) Text(
             "$y", color = Muted, fontSize = 12.sp, softWrap = false,
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).width(40.dp),
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).width(48.dp),
             textAlign = TextAlign.Center,
         )
     }

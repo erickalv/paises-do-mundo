@@ -151,8 +151,11 @@ class GeoData(ctx: Context) {
     val hist: List<HistRow>
     /** first year of the History ruler (negative = BC: −500 is 500 BC); before [yearlyFrom] the ruler has one stop per old map */
     val histFrom: Int
-    /** first year the ruler shows one by one */
+    /** first year the ruler shows after the old maps (from here on the map is the one reviewed year by year) */
     val yearlyFrom: Int
+    /** stretches of the ruler with a step longer than a year, as [first year, last year, step] (history.json "steps"):
+     *  each stop stands for its whole step (e.g. −1100 = 1100–1091 BC) */
+    val rulerSteps: List<IntArray>
     val histTo: Int
     val modernFrom: Int
     val snapYears: IntArray
@@ -277,6 +280,7 @@ class GeoData(ctx: Context) {
 
         val hj = org.json.JSONObject(ctx.assets.open("history.json").bufferedReader().readText())
         histFrom = hj.getInt("from"); yearlyFrom = hj.optInt("open", histFrom); histTo = hj.getInt("to"); modernFrom = hj.getInt("modernFrom")
+        rulerSteps = hj.optJSONArray("steps")?.let { a -> List(a.length()) { k -> a.getJSONArray(k).let { intArrayOf(it.getInt(0), it.getInt(1), it.getInt(2)) } } }.orEmpty()
         val sj = hj.getJSONArray("snaps")
         snapYears = IntArray(sj.length()) { sj.getJSONObject(it).getInt("y") }
         val ej2 = hj.getJSONArray("eras")

@@ -11,7 +11,7 @@ import { triangulate, polysOf } from "./tri.mjs";
 import { feature } from "topojson-client";
 import { geoArea, geoBounds, geoInterpolate, geoDistance } from "d3-geo";
 import polylabel from "polylabel";
-import { ROWS, MODERN_FROM, OPEN_FROM } from "./hist-modern.mjs";
+import { ROWS, MODERN_FROM, OPEN_FROM, STEPS } from "./hist-modern.mjs";
 import { buildSnapshots, buildEras } from "./hist-old.mjs";
 import { modernOwner, SOVEREIGN } from "./hist-names.mjs";
 
@@ -160,7 +160,7 @@ const cEras = eras.map((e) => {
   lastM.set(e.s, e.m);
   return o;
 });
-fs.writeFileSync(OUT + "/history.json", JSON.stringify({ from: snaps[0].sy, open: OPEN_FROM, to: 2026, modernFrom: MODERN_FROM, units: rows, snaps: snaps.map((s) => ({ y: s.sy, n: s.units.length })), U, eras: cEras }));
+fs.writeFileSync(OUT + "/history.json", JSON.stringify({ from: snaps[0].sy, open: OPEN_FROM, steps: STEPS, to: 2026, modernFrom: MODERN_FROM, units: rows, snaps: snaps.map((s) => ({ y: s.sy, n: s.units.length })), U, eras: cEras }));
 
 // ---------- flags as PNG ----------
 const tmp = "/tmp/flag.svg";

@@ -346,8 +346,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (mode != Mode.HISTORY || !showEvents) return emptyList()
         if (eventKey != year) {
             eventKey = year
-            // an old map stands for many years: its stop shows the events of all of them, all bright
-            val stop = if (year < data.yearlyFrom) rulerStops.firstOrNull { year in it } else null
+            // an old map or a stop of 10 or 100 years stands for many years: it shows the events of all of them, all bright
+            val stop = rulerItems[rulerIndex(year)].takeIf { it.last > it.first && year in it }
             val span = stop ?: (year - EVENT_SPAN + 1)..year
             eventCache = allEvents.filter { it.year in span }
                 .map { it.at(if (stop != null) true else it.year == year) }
@@ -634,19 +634,31 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     val rulerStops: List<IntRange> by lazy { steps.filter { it.first < data.yearlyFrom } }
     /** there is no year 0: when the yearly years start before Christ, the ruler goes from 1 BC (−1) straight to AD 1 */
     private val skipsZero: Boolean get() = data.yearlyFrom < 0 && data.histTo > 0
-    val rulerSize: Int get() = rulerStops.size + (data.histTo - data.yearlyFrom + 1) - (if (skipsZero) 1 else 0)
-    fun rulerYear(i: Int): Int {
-        if (i < rulerStops.size) return rulerStops[i].first
-        val y = data.yearlyFrom + (i - rulerStops.size)
-        return if (skipsZero && y >= 0) y + 1 else y
-    }
-    fun rulerIndex(y: Int): Int {
-        if (y >= data.yearlyFrom) {
-            val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
-            return rulerStops.size + (yy - data.yearlyFrom) - (if (skipsZero && yy > 0) 1 else 0)
+    /** every item of the ruler and the years it stands for: the old maps, then the stops of 10 or 100 years (data.rulerSteps), then one per year */
+    val rulerItems: List<IntRange> by lazy {
+        val out = ArrayList<IntRange>(rulerStops)
+        var y = data.yearlyFrom
+        while (y <= data.histTo) {
+            val st = data.rulerSteps.firstOrNull { y >= it[0] && y <= it[1] }
+            val end = if (st == null) y else minOf(y - Math.floorMod(y - st[0], st[2]) + st[2] - 1, st[1])
+            if (!(skipsZero && y == 0)) out += y..end
+            y = end + 1
         }
-        val k = rulerStops.indexOfFirst { y in it }
-        return if (k >= 0) k else if (y < data.histFrom) 0 else rulerStops.size
+        out
+    }
+    /** step of the ruler item that holds year [y]: 1 for one year, 10 or 100 in the stretches of data.rulerSteps */
+    fun rulerStep(y: Int): Int = data.rulerSteps.firstOrNull { y >= it[0] && y <= it[1] }?.get(2) ?: 1
+    /** first year that the ruler shows one by one (after the stops of 10 or 100 years) */
+    val yearByYearFrom: Int get() = maxOf(data.yearlyFrom, (data.rulerSteps.maxOfOrNull { it[1] } ?: Int.MIN_VALUE) + 1)
+    val rulerSize: Int get() = rulerItems.size
+    fun rulerYear(i: Int): Int = rulerItems[i.coerceIn(0, rulerItems.size - 1)].first
+    fun rulerIndex(y: Int): Int {
+        val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
+        if (yy < data.histFrom) return 0
+        // last item that starts at or before the year
+        var lo = 0; var hi = rulerItems.size - 1
+        while (lo < hi) { val mid = (lo + hi + 1) / 2; if (rulerItems[mid].first <= yy) lo = mid else hi = mid - 1 }
+        return lo
     }
 
     /** name at a point → the years it keeps that name, so moving the ruler does not search again */

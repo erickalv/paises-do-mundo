@@ -5,7 +5,12 @@ export const MODERN_FROM = 1946;
 // primeiro ano liberado na régua do app: vai descendo conforme a revisão ano a ano avança. Daqui para frente vale o mapa
 // revisado ano a ano (hist-old.mjs); antes, os mapas antigos (hist-ancient.mjs). HIST_OPEN=ano (variável de ambiente)
 // abre mais anos só para conferir um build local durante a revisão.
-export const OPEN_FROM = process.env.HIST_OPEN ? +process.env.HIST_OPEN : -999;
+export const OPEN_FROM = process.env.HIST_OPEN ? +process.env.HIST_OPEN : -1100;
+// trechos da régua com passo maior que 1 ano (decisão do Erick, 9/dez/2026): de 3000 a 1001 a.C. de 10 em 10 anos, de 10.000 a 3001 a.C.
+// de 100 em 100; cada parada vale para todo o passo (ex.: −1100 = 1100–1091 a.C.). Só a parte a partir de OPEN_FROM vale.
+export const STEPS = [[-10000, -3001, 100], [-3000, -1001, 10]].filter(([, b]) => b >= OPEN_FROM).map(([a, b, s]) => [Math.max(a, OPEN_FROM), b, s]);
+/** [passo, último ano da parada] do ano y (passo 1 fora dos trechos de STEPS) */
+export const stepAt = (y) => { for (const [a, b, s] of STEPS) if (y >= a && y <= b) return [s, Math.min(y - ((y - a) % s) + s - 1, b)]; return [1, y]; };
 export const ROWS = [
   // ---------------- Europe
   ["GEROCC", "Alemanha (ocupada pelos Aliados)", "blank", 1946, 1948, ["DEU", "DEU~E"]],

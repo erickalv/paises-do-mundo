@@ -1,0 +1,9 @@
+# Onda 30 (10/dez/2026): 1100–1013 a.C. (régua de 10 em 10 anos), en.wikipedia (List of Assyrian kings). Ano de troca = quem reinava em 31/dez.
+ASM|-1114|-1076|Tiglate-Pileser I|Rei
+ASM|-1076|-1074|Asharid-apal-Ekur|Rei
+ASM|-1074|-1056|Assur-bel-kala|Rei
+ASM|-1056|-1054|Eriba-Adad II|Rei
+ASM|-1054|-1050|Shamshi-Adad IV|Rei
+ASM|-1050|-1031|Assurnasirpal I|Rei
+ASM|-1031|-1019|Salmanasar II|Rei
+ASM|-1019|-1013|Assur-nirari IV|Rei
