@@ -1,0 +1,4 @@
+# Onda 39 (10/dez/2026): 2000–1901 a.C. (régua de 10 em 10 anos), en.wikipedia (Twelfth Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+EGM|-1991|-1962|Amenemés I|Faraó
+EGM|-1962|-1926|Sesóstris I|Faraó
+EGM|-1926|-1897|Amenemés II|Faraó
