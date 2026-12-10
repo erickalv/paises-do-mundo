@@ -1,0 +1,6 @@
+# Onda 32 (10/dez/2026): 1300–1201 a.C. (régua de 10 em 10 anos), en.wikipedia (List of Assyrian kings; Nineteenth Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+ASM|-1305|-1274|Adad-nirari I|Rei
+ASM|-1274|-1243|Salmanasar I|Rei
+EGN|-1290|-1279|Seti I|Faraó
+EGN|-1279|-1213|Ramessés II|Faraó
+EGN|-1213|-1203|Merneptá|Faraó
