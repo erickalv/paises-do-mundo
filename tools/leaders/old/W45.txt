@@ -1,0 +1,6 @@
+# Onda 45 (10/dez/2026): 2600–2501 a.C. (régua de 10 em 10 anos), en.wikipedia (Fourth Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+EG4|-2613|-2589|Snefru|Faraó
+EG4|-2589|-2566|Quéops (Khufu)|Faraó
+EG4|-2566|-2558|Djedefré|Faraó
+EG4|-2558|-2532|Quéfren (Khafre)|Faraó
+EG4|-2532|-2503|Miquerinos (Menkauré)|Faraó

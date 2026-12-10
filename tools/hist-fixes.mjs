@@ -20,7 +20,7 @@ const join = (y0, y1, root, ...keys) => perYear(y0, y1, { m: [null, null, [root,
 const STEPPE = "Campos Selvagens (estepe)";
 const UA = [
   // antes de 849: como era (dentro de "Russian Empire")
-  ...join(-2500, 848, "Russian Empire", "UA Sumy", "UA Kharkiv", "UA Donbas", "UA Zaporozhia", "UA Kirovohrad", "UA Kherson"),
+  ...join(-2600, 848, "Russian Empire", "UA Sumy", "UA Kharkiv", "UA Donbas", "UA Zaporozhia", "UA Kirovohrad", "UA Kherson"),
   // Sumy (Putyvl, Severia) acompanha Chernihiv
   ...join(849, 1912, "Chernihiv", "UA Sumy"),
   // Kharkiv: estepe até 1361; Lituânia depois de Águas Azuis (1362) até Vorskla (1399); Campos Selvagens; Czarado desde 1654
@@ -80,7 +80,7 @@ const BALO = [
 // (invasão de Zorawar Singh, vassalo dos sikhs, em 1834–1835); Jammu and Kashmir (princely state) (Ladakh incluído, 1846).
 const LAD = "IN Ladakh";
 const LADAKH = [
-  ...join(-2500, 848, "Kashmir", LAD),
+  ...join(-2600, 848, "Kashmir", LAD),
   ...join(849, 929, "Tibet", LAD),
   ...named(930, 1459, LAD, "Reino de Maryul (Ladakh)"),
   ...named(1460, 1834, LAD, "Reino de Ladakh (dinastia Namgyal)"),
@@ -90,7 +90,7 @@ const LADAKH = [
 // Alxa (oeste da Mongólia Interior), que aparecia como Liao e Jin no tempo do Xia Ocidental. Fontes (en.wikipedia): Western Xia
 // (Hexi e Ordos); Khara-Khoto (cidade tangute no Alxa); a Cliopatria e o atlas põem o Alxa no Xia Ocidental.
 const ALXA = [
-  ...join(-2500, 1031, "CN Inner Mongolia", "CN Alxa"),
+  ...join(-2600, 1031, "CN Inner Mongolia", "CN Alxa"),
   ...join(1032, 1233, "CN Shaanxi", "CN Alxa"),
   ...join(1234, 1912, "CN Inner Mongolia", "CN Alxa"),
 ];
@@ -111,7 +111,7 @@ const UK = "IN Uttarakhand";
 // "the first and the last attack by Muslim rulers" foi o dos rohillas em 1744); Garhwal Kingdom (Ajay Pal une os principados em 1358).
 // Nenhuma das fontes traz domínio de Délhi; o tributo aos mogóis só aparece no infobox de Garhwal (1655), então fica fora do nome.
 const UTTAR = [
-  ...join(-2500, 848, "British Raj", UK),
+  ...join(-2600, 848, "British Raj", UK),
   ...named(849, 1064, UK, "Reino Katyuri"),
   ...named(1065, 1357, UK, "Kumaon (dinastia Chand) e principados de Garhwal"),
   ...named(1358, 1789, UK, "Reinos de Garhwal e Kumaon"),
@@ -130,7 +130,7 @@ const UTTAR = [
 const ANJ = "FR Anjou", POI = "FR Poitou";
 const own = (y0, y1, key, name) => perYear(y0, y1, { r: { [key]: name }, f: { [key]: "h:england" }, o: { [key]: "Reino da Inglaterra" } });
 const ANGEVIN = [
-  ...join(-2500, 1150, "France", ANJ),
+  ...join(-2600, 1150, "France", ANJ),
   ...named(1151, 1153, ANJ, "Condado de Anjou (Henrique Plantageneta)"),
   ...own(1154, 1202, ANJ, "Anjou, Maine e Touraine (Inglaterra)"),
   ...join(1203, 1912, "France", ANJ),
@@ -156,7 +156,7 @@ const ANGEVIN = [
 const TDK = "TD Kanem", TDB = "TD Bagirmi", TDW = "TD Wadai", TDN = "TD North", TDS = "TD South";
 const unnamed = (y0, y1, ...keys) => perYear(y0, y1, { r: { [TDS]: null }, f: { [TDS]: "blank" }, o: { [TDS]: null }, m: [null, null, [TDS, ...keys]] });
 const CHAD = [
-  ...join(-2500, 848, "French Congo", TDK, TDB, TDW, TDN, TDS),
+  ...join(-2600, 848, "French Congo", TDK, TDB, TDW, TDN, TDS),
   ...named(849, 1379, TDK, "Império de Kanem"),
   ...named(1380, 1499, TDK, "Kanem (dinastia bilala)"),
   ...named(1500, 1629, TDK, "Kanem (bilalas, vassalos de Bornu)"),
@@ -237,7 +237,7 @@ for (let y = 1447; y <= 1603; y++) {
 
 const SAN = [];
 const JN = []; // chaves CL: juntar à unidade de mesmo nome no fim do ano (buildEras, hist-old.mjs)
-for (let y = -2500; y <= 1912; y++) {
+for (let y = -2600; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
   for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS, ...CLIO_GAPS]) {
     if (inSib(key, y)) continue; // ver SIB
@@ -274,7 +274,7 @@ const COMTAT = [
 // à Primeira Partilha (1772) (Wikipedia: Prince-Bishopric of Warmia, Royal Prussia). A chave "East Prussia" do mapa de 1900
 // cobria tudo como Prússia. Forma: Cliopatria e OHM (hist-shapes/warmia-1466-1772.geojson).
 const WARMIA = [
-  ...join(-2500, 1465, "East Prussia", "PL Warmia"),
+  ...join(-2600, 1465, "East Prussia", "PL Warmia"),
   ...join(1466, 1771, "Royal Prussia", "PL Warmia"),
   ...join(1772, 1912, "East Prussia", "PL Warmia"),
 ];
@@ -284,7 +284,7 @@ const WARMIA = [
 // se chamam "Povos indígenas" até 1532; antes de 1400 os povos de hist-sa.mjs fora da área inca vão com eles
 // (hist-sa-lowland.mjs, gerado por gen-sa-lowland.py; aplicado no laço SAN acima). De 1533 em diante tudo volta à unidade de origem, como antes.
 const LOWLAND = [
-  ...SA_LOWLAND_BASE.flatMap((k) => [...named(-2500, 1532, `SA fora do Inca | ${k}`, "Povos indígenas"), ...join(1533, 1912, k, `SA fora do Inca | ${k}`)]),
+  ...SA_LOWLAND_BASE.flatMap((k) => [...named(-2600, 1532, `SA fora do Inca | ${k}`, "Povos indígenas"), ...join(1533, 1912, k, `SA fora do Inca | ${k}`)]),
 ];
 
 // Sul do Douro: Ávila, Segóvia e Salamanca eram terra de Córdoba (emirado, califado desde 929) até a vitória leonesa em
@@ -296,7 +296,7 @@ const LOWLAND = [
 // Ilhas do Arquipélago Ártico (sem Baffin e as ilhas da baía de Hudson; hist-shapes/arctic-islands.geojson): o mapa de 1900 as punha
 // na Terra de Rupert, que era só a bacia da baía de Hudson (carta de 1670); sem dono até a transferência ao Canadá em 1880.
 const ARCTIC = [
-  ...join(-2500, 1879, "_none", "CA Arctic", "CA Arctic Islands"),
+  ...join(-2600, 1879, "_none", "CA Arctic", "CA Arctic Islands"),
   ...join(1880, 1912, "Canada", "CA Arctic", "CA Arctic Islands"),
 ];
 
@@ -304,16 +304,16 @@ const ARCTIC = [
 // (1772); Danzig polonesa até a Segunda Partilha (1793). Distrito do Netze (Bydgoszcz): prussiano desde 1772. O mapa de 1900
 // deixava Danzig e Elbląg na Prússia desde sempre e o Netze na Polônia até 1793. Formas: Cliopatria ∩ OHM (hist-shapes).
 const PRUSSIA_R = [
-  ...join(-2500, 1465, "Royal Prussia", "PL Danzig", "PL Pomerelia"),
+  ...join(-2600, 1465, "Royal Prussia", "PL Danzig", "PL Pomerelia"),
   ...join(1466, 1771, "Royal Prussia", "PL Danzig", "PL Pomerelia", "PL Elblag"),
   ...join(1772, 1792, "Posen", "PL Danzig"),
   ...join(1772, 1912, "Germany", "PL Pomerelia"),
   ...join(1793, 1806, "Germany", "PL Danzig"),
   ...named(1807, 1813, "PL Danzig", "Cidade Livre de Danzig (sob proteção francesa)"), // Tilsit, 9/jul/1807; rendição em 2/jan/1814 (OHM)
   ...join(1814, 1912, "Germany", "PL Danzig"),
-  ...join(-2500, 1465, "East Prussia", "PL Elblag"),
+  ...join(-2600, 1465, "East Prussia", "PL Elblag"),
   ...join(1772, 1912, "East Prussia", "PL Elblag"),
-  ...join(-2500, 1771, "Posen", "DE Netze"),
+  ...join(-2600, 1771, "Posen", "DE Netze"),
   ...join(1772, 1792, "Royal Prussia", "DE Netze"),
   ...join(1793, 1912, "Posen", "DE Netze"),
 ];
@@ -356,7 +356,7 @@ const MERV = [
 // "Conquista del Chaco"). Forma: hist-shapes/chaco-salado.geojson (rio Salado do Natural Earth; a oeste, meridiano 64 O,
 // aproximado). Antes as linhas retas das divisas de hoje (Salta, Santiago del Estero, Santa Fe) faziam a fronteira (issue #9).
 const CHACO_SALADO = [
-  ...perYear(-2500, 1599, { m: ["Povos indígenas", "blank", ["AR Chaco Salado"]], o: { "AR Chaco Salado": null } }),
+  ...perYear(-2600, 1599, { m: ["Povos indígenas", "blank", ["AR Chaco Salado"]], o: { "AR Chaco Salado": null } }),
   ...join(1600, 1916, "SA Qom | Argentina | Chaco", "AR Chaco Salado"),
 ];
 
