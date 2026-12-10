@@ -693,6 +693,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val R = cam.r
         val d2 = d * d
         val placed = ArrayList<FloatArray>()
+        ownLabel.clear()
         val fw = 24 * d; val fh = 18 * d; val pad = 6 * d; val gap = 7 * d
         for (it in items) {
             cam.project(it.lon, it.lat, tmp)
@@ -725,6 +726,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val bw = max(nw, lines.maxOfOrNull { l -> nameW.get("\u0002" + l) ?: 0f } ?: 0f)
                 val box = floatArrayOf(cx - bw / 2 - 3 * d, top - fH - 3 * d, cx + bw / 2 + 3 * d, top + lh + sh + 3 * d)
                 if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+                ownLabel[it.lon to it.lat] = placed.size
                 placed += box
                 if (fb != null) {
                     rect.set(cx - 9 * d, top - fH, cx + 9 * d, top - 3 * d)
@@ -883,6 +885,10 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         ldRect.set(x, y, x + av, y + av)
     }
 
+    /** History: index in "placed" of the name drawn inside each territory, by its label point, so the ruler card of that
+     *  territory sits just above its own name (and flag) instead of being hidden by it */
+    private val ownLabel = HashMap<Pair<Double, Double>, Int>()
+
     private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>, withPhotos: Boolean) {
         val cam = host.cam
         val av = 34 * d; val pad = 5 * d; val rowH = av + 2 * d
@@ -891,8 +897,11 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         for (c in cards) {   // biggest territory first
             cam.project(c.lon, c.lat, tmp)
             if (tmp[2] <= 0.1) continue
-            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
-            if (x < 0 || x > width || y < 0 || y > height) continue
+            val x = tmp[0].toFloat()
+            if (x < 0 || x > width || tmp[1] < 0 || tmp[1] > height) continue
+            val own = ownLabel[c.lon to c.lat]
+            // with its name on the map, the card's pointer touches the top of that name (or flag)
+            val y = if (own != null) placed[own][1] + 8 * d else tmp[1].toFloat()
             val names = c.people.map { p -> if (ldName.measureText(p.name) > 140 * d) p.name.take(20).trimEnd() + "…" else p.name }
             val titles = c.people.map { p -> if (ldSmall.measureText(p.title) > 140 * d) p.title.take(26).trimEnd() + "…" else p.title }
             val tw = c.people.indices.maxOf { i -> maxOf(ldName.measureText(names[i]), ldSmall.measureText(titles[i]), ldSmall.measureText(c.people[i].years)) }
@@ -902,7 +911,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val left = (x - w / 2).coerceIn(4 * d, max(4 * d, width - w - 4 * d))
             val top = y - h - 16 * d
             val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 8 * d)
-            if (top < 0 || placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            if (top < 0 || placed.withIndex().any { (k, b) -> k != own && box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
             ldRect.set(left, top + 1.5f * d, left + w, top + h + 1.5f * d)
             canvas.drawRoundRect(ldRect, 3 * d, 3 * d, ldShadow)

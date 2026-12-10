@@ -319,9 +319,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History tab: colour of the land (neutral, one colour per territory, or the colour of the power that rules it) */
     var colorMode by mutableStateOf(ColorMode.entries.getOrNull(prefs.getInt("colorMode", 0)) ?: ColorMode.NEUTRAL)
     fun pickColorMode(m: ColorMode) { colorMode = m; prefs.edit().putInt("colorMode", m.ordinal).apply(); styleVersion++ }
-    /** History tab: draw dashed the borders that the source map marks as approximate */
-    var approx by mutableStateOf(prefs.getBoolean("approx", false))
-    fun toggleApprox() { approx = !approx; prefs.edit().putBoolean("approx", approx).apply(); styleVersion++ }
+    // History tab: borders that the source map marks as approximate are always drawn dashed (approxYear)
     /** true when the map of the year has approximate borders in the source: historical-basemaps marks every border of
      *  its maps before 1900 (used here up to 1899) with BORDERPRECISION 1 and every border from 1900 on with 3 */
     fun approxYear(y: Int = year): Boolean { val i = data.yearInfo(y); return i.snap >= 0 && data.snapYears[i.snap] < 1900 }
@@ -359,9 +357,6 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History tab: ruler cards on the map, as in the TimeMap atlas (head of state and head of government, title, years, portrait) */
     var showLeaders by mutableStateOf(prefs.getBoolean("leaders", false))
     fun toggleLeaders() { showLeaders = !showLeaders; prefs.edit().putBoolean("leaders", showLeaders).apply() }
-    /** the portraits on the ruler cards (read from Wikimedia Commons when shown) */
-    var leaderPhotos by mutableStateOf(prefs.getBoolean("leaderPhotos", true))
-    fun toggleLeaderPhotos() { leaderPhotos = !leaderPhotos; prefs.edit().putBoolean("leaderPhotos", leaderPhotos).apply() }
     private var leaderKey = Int.MIN_VALUE
     private var leaderCache: List<LeaderCard> = emptyList()
     /** biggest territories first (the order they are drawn in) */
@@ -883,7 +878,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             .map { (c, l) -> l.toSet() to floatArrayOf(((c shr 16) and 0xFF) / 255f, ((c shr 8) and 0xFF) / 255f, (c and 0xFF) / 255f) }
             else emptyList()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, nt, mode == Mode.HISTORY && approx && approxYear(), colorFills, at, tm)
+            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, nt, mode == Mode.HISTORY && approxYear(), colorFills, at, tm)
     }
 
     // ---------- labels ----------

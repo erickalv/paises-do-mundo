@@ -276,7 +276,6 @@ fun reportContext(model: AppModel, host: GlobeHost, ctx: Context): String = buil
             if (model.night) add("noturno")
             if (model.atlas) add("estilo atlas")
             add("cores ${model.colorMode.label}")
-            if (model.approx) add("fronteiras aproximadas")
             if (model.showCities) add("cidades")
             if (model.showEvents) add("eventos")
             add(if (model.histLabels) "rótulos ligados" else "rótulos desligados")

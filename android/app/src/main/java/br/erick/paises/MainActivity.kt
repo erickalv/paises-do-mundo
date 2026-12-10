@@ -160,7 +160,6 @@ class MainActivity : ComponentActivity() {
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
             override fun leaders() = model.leaders()
-            override fun leaderPhotos() = model.leaderPhotos
             // a ruler: the same card as the events, with the person's article (kind "lead")
             override fun onLeader(p: LeaderPerson, card: LeaderCard) {
                 if (model.mode == Mode.HISTORY) model.eventCard = HistEvent(p.name, model.year, card.lon, card.lat, true, "lead", p.wiki, "${p.title} · ${card.place}")
@@ -200,7 +199,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, model.timemap, model.atlas, model.night, model.showLeaders, model.leaderPhotos) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, model.timemap, model.atlas, model.night, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.applyStyle(model.style(host.renderer.dotEntities))
@@ -513,13 +512,11 @@ private fun LayersPanel(model: AppModel, top: Dp) {
             if (model.filters.isNotEmpty() && model.colorMode != ColorMode.NEUTRAL)
                 Text("A classificação ativa tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
             Spacer(Modifier.height(4.dp))
-            ToggleRow("Fronteiras aproximadas tracejadas", model.approx) { model.toggleApprox() }
             Text("Camadas", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp, modifier = Modifier.padding(top = 8.dp))
             ToggleRow("Cidades e ano de fundação", model.showCities) { model.toggleCities() }
             ToggleRow("Eventos históricos (últimos $EVENT_SPAN anos)", model.showEvents) { model.toggleEvents() }
             ToggleRow("Bandeiras sobre os nomes", model.histFlags) { model.toggleHistFlags() }
-            ToggleRow("Líderes (cartões com cargo e anos)", model.showLeaders) { model.toggleLeaders() }
-            if (model.showLeaders) ToggleRow("Fotos dos líderes", model.leaderPhotos) { model.toggleLeaderPhotos() }
+            ToggleRow("Líderes (cartões com foto, cargo e anos)", model.showLeaders) { model.toggleLeaders() }
             Spacer(Modifier.height(6.dp))
             Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
             Spacer(Modifier.height(10.dp))
