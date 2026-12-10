@@ -101520,6 +101520,7 @@ export function buildEras(snaps) {
       // stray pieces given to the unit around them (hist-enclaves.json, written by fix_enclaves.py from the old maps)
       const moves = [];
       for (const [k, spans] of Object.entries(ENCLAVES[sn.sy] || {})) {
+        if (process.env.NO_WHOLE_ENC && !k.includes("#") && !/^(HB|CL|SA|NA|AU) /.test(k)) continue; // só para conferir (fix_enclaves: unidades inteiras)
         if (!idx.has(k)) { missing.add(sn.sy + ": enclave " + k); continue; }
         // anos antes do primeiro que o fix_enclaves.py decidiu (840) seguem a decisão desse ano
         const sp = spans.find(([a, b]) => a <= ey && ey <= b) ?? (ey < ENC_FROM ? spans.find(([a, b]) => a <= ENC_FROM && ENC_FROM <= b) : undefined);

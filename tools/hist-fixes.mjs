@@ -216,11 +216,26 @@ const REPARENT = (key, y) => {
   return null;
 };
 const NATIVES = [...SA_NATIVES, ...SA_NATIVES.filter(([k]) => RS_ESP.has(k)).map(([k, p, r]) => [k + " | esp", p, r])];
+// Médio Ob e Tom (Narym, Tomsk) de 1447 até a chegada russa: nem o Canato de Sibir (a Cliopatria o estende até aqui, mas a
+// Wikipedia o põe no Tobol e no Irtysh, com a "Horda Malhada" como vizinha a leste) nem os oirates (historical-basemaps
+// 1492–1529; eles viviam na Zungária e no Altai). Wikipedia: Khanate of Sibir, Piebald Horde (confederação de selkups e kets
+// nas bacias do Ob e do Tom no séc. XVI). Issue #19. Chaves e anos sem nome tirados do build de 10/dez.
+const SIB_NAME = "Selkups, kets e outros povos do Ob e do Tom";
+const SIB_KEYS = [["CL k13 | HB c25 | RU Tomsk", [[1447, 1603]]], ["CL k13 | HB c27 | RU Tomsk", [[1447, 1603]]], ["CL k2 | HB c27 | RU Tomsk", [[1447, 1603]]], ["CL k2 | RU Tomsk", [[1447, 1603]]], ["CL k36 | HB c25 | RU Tomsk", [[1492, 1529], [1588, 1603]]], ["CL k36 | HB c27 | RU Tomsk", [[1492, 1529], [1588, 1603]]], ["CL k36 | HB c40 | RU Tomsk", [[1588, 1603]]], ["CL k62 | HB c27 | RU Tomsk", [[1447, 1603]]], ["CL k62 | RU Tomsk", [[1447, 1603]]], ["HB c27 | RU Tomsk", [[1447, 1603]]], ["HB c40 | RU Tomsk", [[1447, 1603]]], ["HB c51 | RU Tomsk", [[1447, 1603]]], ["HB c8 | RU Tomsk", [[1447, 1603]]], ["RU Tomsk", [[1447, 1603]]]];
+const SIB = [];
+const inSib = (k, y) => y >= 1447 && y <= 1603 && SIB_KEYS.some(([kk, sp]) => kk === k && sp.some(([a, b]) => a <= y && y <= b));
+for (let y = 1447; y <= 1603; y++) {
+  const ks = SIB_KEYS.filter(([, sp]) => sp.some(([a, b]) => a <= y && y <= b)).map(([k]) => k);
+  if (ks.length) SIB.push({ y, y1: y, m: [SIB_NAME, "blank", ks] });
+}
+
+
 const SAN = [];
 const JN = []; // chaves CL: juntar à unidade de mesmo nome no fim do ano (buildEras, hist-old.mjs)
 for (let y = -1100; y <= 1912; y++) {
   const byParent = new Map(), byName = new Map();
   for (const [key, parent, rng] of [...NATIVES, ...NA_NATIVES, ...AU_NATIVES, ...HB_GAPS, ...CLIO_GAPS]) {
+    if (inSib(key, y)) continue; // ver SIB
     // povos nativos (SA/NA/AU): o primeiro trecho começa em 1400 (mapas de 1492/1600/1700); antes disso valem os mesmos povos,
     // para o mapa não mudar de 1399 para 1400 (pedido do Erick, 5/dez). Os Estados do mapa (astecas, incas etc.) não são desta camada.
     const first = rng[0], early = y < 1400 && NATKEYS.has(key.replace(/ \| esp$/, "")) && first[0] === 1400 ? first : null;
@@ -314,4 +329,39 @@ const KZ_STEPPE = [
   ...join(1227, 1241, "Mongolia", "Kazakh Middle", "RU Sibir"),
   ...join(1242, 1395, "RU Astrakhan", "Kazakh Middle", "RU Sibir"),
 ];
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...JN];
+// Merv e Ahal (Turcomenistão): anos que o mapa deixava sem nome e a Wikipedia ("Merv") data: "By 1380, Merv belonged to the
+// empire of Timur"; "In 1505, the Uzbeks occupied Merv" (o Canato Xaibânida, aqui Canato de Bukhara) e "Five years later, Shah
+// Ismail I ... expelled them" (1510); depois da morte de Ismail (1524) "the region became a dependency of Khiva". Cliopatria:
+// timúridas desde 1385, xaibânidas 1507. 1344–1379 fica sem nome: nenhuma fonte diz quem tinha Merv. Issue #17.
+const MERV_KEYS = ["Ahal", "Merv", "HB c23 | Merv", "HB c33 | Merv", "HB c33 | Ahal", "HB c225 | Ahal", "HB c316 | Merv", "CL k22 | HB c225 | Ahal",
+  "CL k38 | HB c33 | Merv", "CL k38 | HB c33 | Ahal", "CL k45 | HB c33 | Merv", "CL k47 | HB c33 | Merv", "CL k47 | HB c33 | Ahal", "CL k57 | HB c33 | Ahal",
+  "CL k57 | HB c316 | Merv", "CL k57 | HB c225 | Ahal", "CL k66 | HB c225 | Ahal", "CL k68 | HB c33 | Merv", "CL k68 | HB c33 | Ahal", "CL k68 | HB c316 | Merv",
+  "CL k73 | HB c33 | Ahal", "CL k74 | HB c33 | Merv", "CL k75 | HB c33 | Merv", "CL k76 | HB c33 | Ahal", "CL k77 | HB c33 | Merv", "CL k79 | HB c225 | Ahal",
+  "CL k80 | HB c33 | Ahal", "CL k82 | HB c33 | Merv", "CL k82 | HB c33 | Ahal", "CL k83 | HB c33 | Merv", "CL k84 | HB c33 | Merv", "CL k93 | HB c33 | Merv",
+  "CL k99 | HB c33 | Merv", "CL k100 | HB c33 | Merv", "CL k102 | HB c33 | Merv", "CL k103 | HB c33 | Ahal"];
+const MERV = [
+  ...join(1380, 1384, "Samarkand", ...MERV_KEYS),
+  ...join(1507, 1509, "Bukhara", ...MERV_KEYS),
+  ...join(1510, 1511, "Persia", ...MERV_KEYS),
+  ...join(1526, 1528, "Khiva", ...MERV_KEYS),
+];
+
+// Gran Chaco fora das províncias do Chaco e de Formosa: a terra indígena ia até o rio Salado ("la región comprendida entre los
+// ríos Pilcomayo, Paraguay, Paraná y Salado se hallaba habitada a fines del siglo XIX por los pueblos indígenas", es.wikipedia
+// "Conquista del Chaco"). Forma: hist-shapes/chaco-salado.geojson (rio Salado do Natural Earth; a oeste, meridiano 64 O,
+// aproximado). Antes as linhas retas das divisas de hoje (Salta, Santiago del Estero, Santa Fe) faziam a fronteira (issue #9).
+const CHACO_SALADO = [
+  ...perYear(-1100, 1599, { m: ["Povos indígenas", "blank", ["AR Chaco Salado"]], o: { "AR Chaco Salado": null } }),
+  ...join(1600, 1916, "SA Qom | Argentina | Chaco", "AR Chaco Salado"),
+];
+
+// Erivan (Yerevan) depois do Ilcanato: ia com a Pérsia dos injuidas e muzaffáridas, que nunca chegaram lá. Segue o Azerbaijão
+// (chave West Persia: chobânidas, Horda de Ouro em 1357, jalayiridas) até Timur (1393), e a Confederação Qara Qoyunlu
+// em 1410–1414 (Cliopatria: chobânidas 1344–1362, jalayiridas, Qara Qoyunlu; Wikipedia: Chobanids, Jalayirid Sultanate,
+// Qara Qoyunlu). Issue #23.
+const ERIVAN = [
+  ...perYear(1335, 1392, { mv: ["Erivan", "West Persia"] }),
+  ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
+];
+
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...JN];

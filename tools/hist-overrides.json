@@ -45018,6 +45018,48 @@
    }
   },
   {
+   "key": "AR Chaco Salado",
+   "cut": {
+    "file": "hist-shapes/chaco-salado.geojson",
+    "from": [
+     "Argentina",
+     "SA fora do Inca | Argentina",
+     "SA Abipones | Argentina",
+     "SA Aónikenk (Tehuelche) | Argentina",
+     "SA Chané | Argentina",
+     "SA Chichas | Argentina",
+     "SA Diaguita | Argentina",
+     "SA Günün a atük (Günün a küna) | Argentina",
+     "SA Henîa-Kamiare | Argentina",
+     "SA Huarpe | Argentina",
+     "SA Iogys | Argentina",
+     "SA Kolla | Argentina",
+     "SA Kolla-Atacameño | Argentina",
+     "SA Lickanantay | Argentina",
+     "SA Lule | Argentina",
+     "SA Moqoit | Argentina",
+     "SA Ocloya | Argentina",
+     "SA Omaguaca | Argentina",
+     "SA Quechua | Argentina",
+     "SA Rankülche | Argentina",
+     "SA Sanavirones | Argentina",
+     "SA Selk'nam | Argentina",
+     "SA Tapieté/Guaraní-Ñandeva | Argentina",
+     "SA Tastil | Argentina",
+     "SA Tekohá (Guarani) | Argentina",
+     "SA Tilian | Argentina",
+     "SA Toara | Argentina",
+     "SA Tonokoté | Argentina",
+     "SA Uru | Argentina",
+     "SA Vilela | Argentina",
+     "SA Wallmapu (Mapuche) | Argentina",
+     "SA Weenhayek | Argentina",
+     "SA Weenhayek/Wichí | Argentina",
+     "SA fora do Inca | Argentina"
+    ]
+   }
+  },
+  {
    "key": "PL Danzig",
    "cut": {
     "file": "hist-shapes/danzig-1772-1793.geojson",

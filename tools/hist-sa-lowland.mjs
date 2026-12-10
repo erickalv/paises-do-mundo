@@ -146,7 +146,6 @@ export const SA_LOWLAND = [
   ["SA Tekohá (Guarani) | Paraguay", "Paraguay"],
   ["SA Toba-Lengua | Paraguay", "Paraguay"],
   ["SA Tonokoté | Argentina", "Argentina"],
-  ["SA Vilela | Argentina", "Argentina"],
   ["SA Wallmapu (Mapuche) | Argentina", "Argentina"],
   ["SA Wallmapu (Mapuche) | Argentina | Neuquen", "Argentina"],
   ["SA Wallmapu (Mapuche) | Argentina | Pampa", "Argentina"],

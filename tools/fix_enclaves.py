@@ -37,7 +37,8 @@ REPORT = sys.argv[2] if len(sys.argv) > 2 else None
 # colonial por cima (reporte #10: bolsões de povos na Amazônia colombiana e peruana em 1816)
 GENERIC = re.compile(r"^(Povos indígenas|Povos aborígenes)$")
 NATIVE = re.compile(r"^(SA|NA|AU) ")
-PROTECT = re.compile(r"^(CL |PL |DE Neukamerun|DE Netze|FR Comtat|TR |CA Arctic|ES Douro|ES Soria)| \| esp$")
+WHOLE_FIXED = ["Andorra", "Asir", "Calais", "Constantinople", "Crimea", "Denmark", "Duchy of Holstein", "Duchy of Parma", "ES Tortosa", "Erivan", "Feudatories Hunan", "Three Feudatories", "Free City of Hamburg", "Free City of Lübeck", "Gibraltar", "Greece", "Thessaly", "Halland", "Scania", "Hejaz", "Herat", "IN Gujarat", "Imereti", "Kartli-Kakheti", "India", "Liechtenstein", "Manchu Empire", "Netherlands Indies", "Nice", "Orissa", "PT Lisbon", "Polish Livonia", "RU Astrakhan", "RU Ryazan", "Royal Prussia", "Serbia 1878 gains", "Swedish Baltic", "Trebizond", "West Persia", "Western Cochinchina"]  # unidades inteiras com nome conferido à mão: o mapa antigo não as tira (issue #22)
+PROTECT = re.compile(r"^(AR Chaco|CL |PL |DE Neukamerun|DE Netze|FR Comtat|TR |CA Arctic|ES Douro|ES Soria)| \| esp$|^(" + "|".join(map(re.escape, WHOLE_FIXED)) + ")$")
 def rast(pairs):
     return rasterize(pairs, out_shape=(H, W), transform=T, fill=0, dtype="int32")
 
