@@ -15,6 +15,7 @@ import { ROWS, MODERN_FROM, OPEN_FROM, STEPS } from "./hist-modern.mjs";
 import { buildSnapshots, buildEras } from "./hist-old.mjs";
 import { modernOwner, SOVEREIGN } from "./hist-names.mjs";
 import { compactEras } from "./hist-compact.mjs";
+import { packAll } from "./pack-assets.mjs";
 
 const OUT = process.argv[2] || "/home/claude/paises-do-mundo/android/app/src/main/assets";
 fs.mkdirSync(OUT + "/flags", { recursive: true });
@@ -165,3 +166,6 @@ for (const [k, svg] of Object.entries(hflags)) render(svg, `${OUT}/flags/h_${k}.
 console.log("flags", Object.keys(flags).length + Object.keys(hflags).length);
 const missingFlags = [...flagRefs].filter((r) => r !== "blank" && !(r.startsWith("x:") ? flags[r.slice(2)] : hflags[r.slice(2)]));
 if (missingFlags.length) console.warn("MISSING FLAGS:", missingFlags.join(" "));
+
+// ---------- smaller geometry files for the APK (pack-assets.mjs; bake-coast.py reads them with packed.py) ----------
+packAll(OUT);

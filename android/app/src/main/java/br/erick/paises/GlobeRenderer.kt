@@ -58,7 +58,15 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private var vaoDot = 0; private var dotCount = 0
     private var vaoQuad = 0
     private var texPal = 0; private var texUnit = 0; private var texOwner = 0; private var texSnap = 0
-    private val snapVaos = HashMap<Int, IntArray>()   // snap index -> (vao, index count)
+    // snap index -> (vao, segment count, buffer); only the last few maps stay on the GPU
+    private val snapVaos = object : LinkedHashMap<Int, IntArray>(8, 0.75f, true) {
+        override fun removeEldestEntry(e: MutableMap.MutableEntry<Int, IntArray>?): Boolean {
+            if (size <= 4 || e == null) return false
+            glDeleteVertexArrays(1, intArrayOf(e.value[0]), 0); glDeleteBuffers(1, intArrayOf(e.value[2]), 0)
+            return true
+        }
+    }
+    private var cornerBuf = 0   // the 4 corners of every border quad (end 0/1, side −1/1), shared by all the instanced lines
     private var dotColorBuf = 0
     private var outlineSrc: FloatArray? = null; private var outlineVao = 0; private var outlineCount = 0
     private val outlineBufs = IntArray(2)
@@ -76,13 +84,14 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progFillU = program(VS_FILLU, FS_FILLU)
         allSnap = -1; allVao = 0; fillPalSrc = null; fillPalSnap = -1
         fillSnap = -1; fillVao = 0
+        snapVaos.clear()
+        cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
         buildGraticule()
         buildDots()
         buildQuad()
         texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texFillPal = makeTex()
         texCoast = loadCoastTex()
-        snapVaos.clear()
         outlineSrc = null; outlineVao = 0; outlineCount = 0
         // static owner mapping (today's borders)
         val own = ByteArray(nPieces * 4)
@@ -181,11 +190,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         // strong outline of the tapped country (game)
         val ol = st.outline
         if (ol !== outlineSrc) {
-            if (outlineVao != 0) { glDeleteVertexArrays(1, intArrayOf(outlineVao), 0); glDeleteBuffers(2, outlineBufs, 0); outlineVao = 0; outlineCount = 0 }
+            if (outlineVao != 0) { glDeleteVertexArrays(1, intArrayOf(outlineVao), 0); glDeleteBuffers(1, outlineBufs, 0); outlineVao = 0; outlineCount = 0 }
             if (ol != null && ol.isNotEmpty()) {
-                val q = quadsOf(ol)
-                outlineVao = lineVao(q.first, q.second, outlineBufs)
-                outlineCount = q.second.size
+                val q = segsOf(ol)
+                outlineVao = lineVao(q, outlineBufs)
+                outlineCount = q.n
             }
             outlineSrc = ol
         }
@@ -319,7 +328,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, unitTex)
         glUniform1i(glGetUniformLocation(progLine, "uUnit"), 1)
         glBindVertexArray(vao)
-        glDrawElements(GL_TRIANGLES, count, GL_UNSIGNED_INT, 0)
+        glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, count)   // count = segments: one quad each
     }
 
     /** look: 0 default, 1 night, 2 atlas, 3 TimeMap */
@@ -341,80 +350,36 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     // ---------- geometry ----------
     private fun loadGlobe() {
-        val bytes = ctx.assets.open("globe.bin").use { it.readBytes() }
-        val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
-        bb.position(4)
-        val nv = bb.int; val ni = bb.int; val ns = bb.int
-        var off = 16
-        val posBuf = slice(bytes, off, nv * 12); off += nv * 12
-        val pidBytes = ByteArray(nv * 2); System.arraycopy(bytes, off, pidBytes, 0, nv * 2); off += nv * 2
-        if (nv % 2 == 1) off += 2
-        val idxBuf = slice(bytes, off, ni * 4); off += ni * 4
-        // piece ids -> floats
-        val pid = ByteBuffer.wrap(pidBytes).order(ByteOrder.LITTLE_ENDIAN).asShortBuffer()
-        val pidF = FloatArray(nv) { (pid.get(it).toInt() and 0xFFFF).toFloat() }
-        hit = HitData(bytes, 16, nv, off - ni * 4, ni, pidF)
+        val g = Pack.globe(ctx.assets.open("globe.bin").use { it.readBytes() })
+        val pidF = FloatArray(g.nv) { (g.piece[it].toInt() and 0xFFFF).toFloat() }
+        hit = HitData(FloatArray(g.nv * 3) { g.pos[it] / 32767f }, g.idx, pidF)
 
         vaoLand = genVao()
         glBindVertexArray(vaoLand)
-        vbo(posBuf, nv * 12); attrib(0, 3, 12, 0)
-        vbo(floatBuf(pidF), nv * 4); attrib(1, 1, 4, 0)
-        ebo(idxBuf, ni * 4)
-        landCount = ni
+        vbo(shortBuf(g.pos), g.nv * 6)
+        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 3, GL_SHORT, true, 6, 0)
+        vbo(floatBuf(pidF), g.nv * 4); attrib(1, 1, 4, 0)
+        ebo(intBuf(g.idx), g.ni * 4)
+        landCount = g.ni
 
-        val q = segmentQuads(ByteBuffer.wrap(bytes, off, ns * 28).order(ByteOrder.LITTLE_ENDIAN), ns)
-        vaoBorder = lineVao(q.first, q.second)
-        borderCount = q.second.size
+        vaoBorder = lineVao(g.segs)
+        borderCount = g.segs.n
     }
 
-    /** Border segments of a historical map, loaded the first time that map is shown. */
-    private fun snapLines(si: Int): IntArray = snapVaos.getOrPut(si) {
-        val bytes = ctx.assets.open("hist/s${data.snapYears[si]}.bin").use { it.readBytes() }
-        val bb = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
-        bb.position(4)
-        val ns = bb.int
-        val q = segmentQuads(ByteBuffer.wrap(bytes, 8, ns * 28).order(ByteOrder.LITTLE_ENDIAN), ns)
-        intArrayOf(lineVao(q.first, q.second), q.second.size)
+    /** Border segments of a historical map, loaded the first time that map is shown (the 4 most recent stay loaded). */
+    private fun snapLines(si: Int): IntArray = snapVaos[si] ?: run {
+        val sg = Pack.segs(ctx.assets.open("hist/s${data.snapYears[si]}.bin").use { it.readBytes() })
+        val bufs = IntArray(1)
+        val vao = lineVao(sg, bufs)
+        intArrayOf(vao, sg.n, bufs[0]).also { snapVaos[si] = it }
     }
 
-    /** Each segment becomes a quad (4 vertices) widened on screen by the line shader. */
-    private fun segmentQuads(segs: ByteBuffer, ns: Int): Pair<FloatArray, IntArray> {
-        val verts = FloatArray(ns * 4 * 10)
-        val idx = IntArray(ns * 6)
-        for (s in 0 until ns) {
-            val ax = segs.float; val ay = segs.float; val az = segs.float
-            val bx = segs.float; val by = segs.float; val bz = segs.float
-            val pa = (segs.short.toInt() and 0xFFFF).toFloat(); val pb = (segs.short.toInt() and 0xFFFF).toFloat()
-            for (k in 0 until 4) {
-                val o = (s * 4 + k) * 10
-                verts[o] = ax; verts[o + 1] = ay; verts[o + 2] = az
-                verts[o + 3] = bx; verts[o + 4] = by; verts[o + 5] = bz
-                verts[o + 6] = if (k < 2) 0f else 1f
-                verts[o + 7] = if (k % 2 == 0) -1f else 1f
-                verts[o + 8] = pa; verts[o + 9] = pb
-            }
-            val b = s * 4; val i = s * 6
-            idx[i] = b; idx[i + 1] = b + 1; idx[i + 2] = b + 2; idx[i + 3] = b + 1; idx[i + 4] = b + 3; idx[i + 5] = b + 2
-        }
-        return verts to idx
-    }
-
-    /** Quads for plain segments (6 floats each), drawn without the unit check. */
-    private fun quadsOf(segs: FloatArray): Pair<FloatArray, IntArray> {
-        val ns = segs.size / 6
-        val verts = FloatArray(ns * 40)
-        val idx = IntArray(ns * 6)
-        for (s in 0 until ns) {
-            for (k in 0 until 4) {
-                val o = (s * 4 + k) * 10
-                System.arraycopy(segs, s * 6, verts, o, 6)
-                verts[o + 6] = if (k < 2) 0f else 1f
-                verts[o + 7] = if (k % 2 == 0) -1f else 1f
-            }
-            val b = s * 4; val i = s * 6
-            idx[i] = b; idx[i + 1] = b + 1; idx[i + 2] = b + 2; idx[i + 3] = b + 1; idx[i + 4] = b + 3; idx[i + 5] = b + 2
-        }
-        return verts to idx
+    /** Segments given as floats (ax ay az bx by bz ...) on the unit sphere, drawn without the unit check. */
+    private fun segsOf(f: FloatArray): Pack.Segs {
+        val n = f.size / 6
+        val s = ShortArray(n * 8)
+        for (i in 0 until n) for (k in 0 until 6) s[i * 8 + k] = Pack.q16(f[i * 6 + k])
+        return Pack.Segs(n, s)
     }
 
     private fun buildGraticule() {
@@ -425,20 +390,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
         for (lon in -180 until 180 step 10) for (lat in -80 until 80 step 2) segs += xyz(lon.toDouble(), lat.toDouble()) + xyz(lon.toDouble(), lat + 2.0)
         for (lat in -80..80 step 10) for (lon in -180 until 180 step 2) segs += xyz(lon.toDouble(), lat.toDouble()) + xyz(lon + 2.0, lat.toDouble())
-        val verts = FloatArray(segs.size * 40)
-        val idx = IntArray(segs.size * 6)
-        segs.forEachIndexed { s, a ->
-            for (k in 0 until 4) {
-                val o = (s * 4 + k) * 10
-                System.arraycopy(a, 0, verts, o, 6)
-                verts[o + 6] = if (k < 2) 0f else 1f
-                verts[o + 7] = if (k % 2 == 0) -1f else 1f
-            }
-            val b = s * 4; val i = s * 6
-            idx[i] = b; idx[i + 1] = b + 1; idx[i + 2] = b + 2; idx[i + 3] = b + 1; idx[i + 4] = b + 3; idx[i + 5] = b + 2
-        }
-        vaoGrat = lineVao(verts, idx)
-        gratCount = idx.size
+        val sg = segsOf(FloatArray(segs.size * 6).also { f -> segs.forEachIndexed { i, a -> System.arraycopy(a, 0, f, i * 6, 6) } })
+        vaoGrat = lineVao(sg)
+        gratCount = sg.n
     }
 
     private fun buildDots() {
@@ -463,26 +417,29 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         vbo(floatBuf(floatArrayOf(-1f, -1f, 1f, -1f, -1f, 1f, 1f, 1f)), 32); attrib(0, 2, 8, 0)
     }
 
-    /** bufs, if given, receives the two buffer names so they can be deleted later. */
-    private fun lineVao(verts: FloatArray, idx: IntArray, bufs: IntArray? = null): Int {
+    /** Instanced border lines: one instance per segment (A, B as normalized shorts, the two pieces as unsigned shorts),
+     *  widened on screen into a quad by the line shader from the shared corners. [bufs], if given, receives the buffer name. */
+    private fun lineVao(sg: Pack.Segs, bufs: IntArray? = null): Int {
         val vao = genVao()
         glBindVertexArray(vao)
-        val vb = vbo(floatBuf(verts), verts.size * 4)
-        attrib(0, 3, 40, 0); attrib(1, 3, 40, 12); attrib(2, 1, 40, 24); attrib(3, 1, 40, 28); attrib(4, 2, 40, 32)
-        val eb = ebo(intBuf(idx), idx.size * 4)
+        glBindBuffer(GL_ARRAY_BUFFER, cornerBuf)
+        attrib(2, 1, 8, 0); attrib(3, 1, 8, 4)
+        val vb = vbo(shortBuf(sg.data), sg.data.size * 2)
+        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 3, GL_SHORT, true, 16, 0); glVertexAttribDivisor(0, 1)
+        glEnableVertexAttribArray(1); glVertexAttribPointer(1, 3, GL_SHORT, true, 16, 6); glVertexAttribDivisor(1, 1)
+        glEnableVertexAttribArray(4); glVertexAttribPointer(4, 2, GL_UNSIGNED_SHORT, false, 16, 12); glVertexAttribDivisor(4, 1)
         glBindVertexArray(0)
-        bufs?.let { it[0] = vb; it[1] = eb }
+        bufs?.let { it[0] = vb }
         return vao
     }
 
     // ---------- CPU copy for hit testing (tap on a country) ----------
-    class HitData(val bytes: ByteArray, val posOff: Int, val nv: Int, val idxOff: Int, val ni: Int, val piece: FloatArray) {
-        private val pos = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
+    class HitData(private val pos: FloatArray, private val idx: IntArray, val piece: FloatArray) {
+        private val ni = idx.size
         fun pieceAt(x: Double, y: Double, z: Double, allowed: (Int) -> Boolean): Int {
-            val ib = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
             var t = 0
             while (t < ni) {
-                val a = ib.getInt(idxOff + t * 4); val b = ib.getInt(idxOff + t * 4 + 4); val c = ib.getInt(idxOff + t * 4 + 8)
+                val a = idx[t]; val b = idx[t + 1]; val c = idx[t + 2]
                 t += 3
                 val p = piece[a].toInt()
                 if (!allowed(p)) continue
@@ -496,7 +453,6 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
          * Returns segments as ax ay az bx by bz.
          */
         fun outline(allowed: (Int) -> Boolean): FloatArray {
-            val ib = ByteBuffer.wrap(bytes).order(ByteOrder.LITTLE_ENDIAN)
             fun vkey(i: Int): Long {
                 val x = Math.round(v(i, 0) * 1e6) + 1048576; val y = Math.round(v(i, 1) * 1e6) + 1048576; val z = Math.round(v(i, 2) * 1e6) + 1048576
                 return (x shl 42) or (y shl 21) or z
@@ -504,10 +460,10 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             val pairs = HashMap<Pair<Long, Long>, IntArray>()   // edge -> (uses, vertex a, vertex b)
             var t = 0
             while (t < ni) {
-                val p = piece[ib.getInt(idxOff + t * 4)].toInt()
+                val p = piece[idx[t]].toInt()
                 if (allowed(p)) {
                     for (k in 0 until 3) {
-                        val a = ib.getInt(idxOff + (t + k) * 4); val b = ib.getInt(idxOff + (t + (k + 1) % 3) * 4)
+                        val a = idx[t + k]; val b = idx[t + (k + 1) % 3]
                         val ka = vkey(a); val kb = vkey(b)
                         val key = if (ka < kb) Pair(ka, kb) else Pair(kb, ka)
                         val e = pairs[key]
@@ -528,7 +484,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             }
             return out.toFloatArray()
         }
-        private fun v(i: Int, k: Int) = pos.getFloat(posOff + i * 12 + k * 4).toDouble()
+        private fun v(i: Int, k: Int) = pos[i * 3 + k].toDouble()
         private fun inside(a: Int, b: Int, c: Int, x: Double, y: Double, z: Double): Boolean {
             val ax = v(a, 0); val ay = v(a, 1); val az = v(a, 2)
             val bx = v(b, 0); val by = v(b, 1); val bz = v(b, 2)
@@ -546,13 +502,12 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     @Volatile var hit: HitData? = null
 
     // ---------- GL helpers ----------
-    private fun slice(bytes: ByteArray, off: Int, len: Int): ByteBuffer {
-        val b = ByteBuffer.allocateDirect(len).order(ByteOrder.nativeOrder())
-        // data is little endian; Android devices are little endian too
-        b.put(bytes, off, len); b.position(0); return b
-    }
     private fun floatBuf(a: FloatArray): FloatBuffer {
         val b = ByteBuffer.allocateDirect(a.size * 4).order(ByteOrder.nativeOrder()).asFloatBuffer()
+        b.put(a); b.position(0); return b
+    }
+    private fun shortBuf(a: ShortArray): java.nio.ShortBuffer {
+        val b = ByteBuffer.allocateDirect(a.size * 2).order(ByteOrder.nativeOrder()).asShortBuffer()
         b.put(a); b.position(0); return b
     }
     private fun intBuf(a: IntArray): IntBuffer {

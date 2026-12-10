@@ -70,14 +70,13 @@ class FillMesh(bytes: ByteArray) {
     private val box: FloatArray
 
     init {
-        val bb = java.nio.ByteBuffer.wrap(bytes).order(java.nio.ByteOrder.LITTLE_ENDIAN)
-        bb.position(4)
-        nv = bb.int; ni = bb.int
-        val nc = bb.int
-        chunkUnit = IntArray(nc); chunkVBase = IntArray(nc); chunkIBase = IntArray(nc); chunkCount = IntArray(nc)
-        for (c in 0 until nc) { chunkUnit[c] = bb.int; chunkVBase[c] = bb.int; chunkIBase[c] = bb.int; chunkCount[c] = bb.int }
-        lonLat = ShortArray(nv * 2); bb.asShortBuffer().get(lonLat); bb.position(bb.position() + nv * 4)
-        idx = ShortArray(ni); bb.asShortBuffer().get(idx)
+        val f = Pack.fill(bytes)   // FIL3 (packed) or FIL2
+        nv = f.nv; ni = f.ni
+        val nc = f.chunks.size / 4
+        chunkUnit = IntArray(nc) { f.chunks[it * 4] }; chunkVBase = IntArray(nc) { f.chunks[it * 4 + 1] }
+        chunkIBase = IntArray(nc) { f.chunks[it * 4 + 2] }; chunkCount = IntArray(nc) { f.chunks[it * 4 + 3] }
+        lonLat = f.lonLat
+        idx = f.idx
         // bounds of each chunk, so a lookup skips the chunks far from the point
         box = FloatArray(nc * 4)
         for (c in 0 until nc) {

@@ -6,11 +6,10 @@ from PIL import Image, ImageDraw
 from scipy import ndimage
 import os
 A = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../android/app/src/main/assets/')
-b = open(A + 'globe.bin','rb').read()
-nv, ni, ns = struct.unpack_from('<III', b, 4)
-pos = np.frombuffer(b, '<f4', nv*3, 16).reshape(-1,3)
-off = 16 + nv*12 + nv*2 + (2 if nv % 2 else 0)
-idx = np.frombuffer(b, '<u4', ni, off).reshape(-1,3)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from packed import read_globe
+pos, _, idx = read_globe(A + 'globe.bin')
+idx = idx.reshape(-1, 3)
 W, H = 4096, 2048
 lon = np.degrees(np.arctan2(pos[:,0], pos[:,2])); lat = np.degrees(np.arcsin(np.clip(pos[:,1],-1,1)))
 X = (lon + 180) / 360 * W; Y = (90 - lat) / 180 * H
