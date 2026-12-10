@@ -1,0 +1,5 @@
+# Onda 41 (10/dez/2026): 2200–2101 a.C. (régua de 10 em 10 anos), en.wikipedia (Akkadian Empire, lista de reis, cronologia média). Ano de troca = quem reinava em 31/dez.
+AKK|-2254|-2217|Naram-Sin|Rei
+AKK|-2217|-2192|Shar-Kali-Sharri|Rei
+AKK|-2189|-2168|Dudu|Rei
+AKK|-2168|-2154|Shu-Turul|Rei
