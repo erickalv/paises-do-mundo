@@ -1,0 +1,10 @@
+# Onda 33 (10/dez/2026): 1400–1301 a.C. (régua de 10 em 10 anos), en.wikipedia (List of Assyrian kings; Eighteenth Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+ASM|-1363|-1328|Assur-uballit I|Rei
+ASM|-1328|-1318|Enlil-nirari|Rei
+ASM|-1318|-1306|Arik-den-ili|Rei
+EGD|-1391|-1353|Amenófis III|Faraó
+EGD|-1353|-1336|Aquenáton|Faraó
+EGD|-1332|-1323|Tutancâmon|Faraó
+EGD|-1323|-1319|Ay|Faraó
+EGD|-1319|-1292|Horemheb|Faraó
+EGN|-1292|-1290|Ramessés I|Faraó
