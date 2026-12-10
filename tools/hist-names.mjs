@@ -37,7 +37,7 @@ export const TR = {
   "New Zealand": "Nova Zelândia", "Māori": "Maori", "Maori": "Maori", "Ottoman Sultanate": "Império Otomano", "Patagonian shellfish and marine mammal hunters": "Povos da Patagônia",
   "Yugoslavia": "Iugoslávia", "Kong Empire": "Império Kong", "Ghana": "Costa do Ouro", "Gold Coast": "Costa do Ouro", "Victoria (UK)": "Vitória (britânica)", "Philippines": "Filipinas", "Laos": "Laos",
   "United Kingdom": "Reino Unido", "Zanzibar": "Zanzibar", "Korea": "Coreia", "Tripolitana (UK Lybia)": "Tripolitânia (adm. britânica)", "Rwanda": "Ruanda", "Nepal": "Nepal", "Senegal": "Senegal",
-  "Guyana": "Guiana", "British Guiana": "Guiana Britânica", "Guiana": "Guiana Holandesa", "Burundi": "Burundi", "Syria": "Síria", "Nizam's Dominions": "Hyderabad (Nizam)", "Cambodia": "Camboja",
+  "Guyana": "Guiana Britânica", "British Guiana": "Guiana Britânica", "Guiana": "Guiana Holandesa", "Burundi": "Burundi", "Syria": "Síria", "Nizam's Dominions": "Hyderabad (Nizam)", "Cambodia": "Camboja",
   "First Samori Empire": "Império de Samori", "Second Samori Empire": "Império de Samori", "Bokhara Khanate": "Emirado de Bucara", "Asante": "Império Axanti", "Bulgaria": "Bulgária", "Uruguay": "Uruguai",
   "Rio De Oro": "Rio de Oro (Espanha)", "Armenia": "Armênia", "Tunisia": "Tunísia (protetorado francês)", "Dutch Guiana": "Guiana Holandesa", "Suriname": "Guiana Holandesa", "Merina Kingdom": "Reino Merina", "Greece": "Grécia",
   "Australian aboriginal hunter-gatherers": "Povos aborígenes", "Czechoslovakia": "Tchecoslováquia", "Dutch settlements": "Assentamentos holandeses", "Korea (USSR)": "Coreia (ocupação soviética)",

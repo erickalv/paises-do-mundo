@@ -233,6 +233,9 @@ for (const [id, gs] of groups) {
     split("IND", "IND~GA", unionOf(a1(["IN-GA"])));
     split("CAN", "CAN~NL", unionOf(a1(["CA-NL"])));
     split("JPN", "JPN~O", unionOf(a1(["JP-47"])));
+    // Tibete de fato independente até 1950 (hist-modern TIB); Saara Espanhol inteiro até 1975 (a peça do Marrocos inclui o oeste do Saara Ocidental)
+    split("CHN", "CHN~T", unionOf(a1(["CN-XZ"])));
+    split("MAR", "MAR~S", unionOf(a1(["MA-15", "MA-16"])));
     const sinai = [[[32.31, 31.7], [32.31, 31.25], [32.33, 30.6], [32.42, 30.3], [32.55, 29.97], [32.7, 29.6], [33.2, 28.8], [33.6, 28.1], [34.2, 27.6], [34.5, 27.3], [36, 27.3], [36, 31.7], [32.31, 31.7]]];
     split("EGY", "EGY~S", [sinai]);
   }

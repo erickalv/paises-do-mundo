@@ -96,6 +96,14 @@ export const EVENTS = {
   ],
   1900: [
     ...ISLES[1900],
+    // costura com o mapa de 1914 (issue #26): o polígono da Bolívia no mapa de 1900 entra no Acre, em Madre de Dios e no Atacama
+    // Acre: Bolívia até o Tratado de Petrópolis (17/nov/1903); Madre de Dios/Ucayali: Peru pelo tratado Polo–Bustamante (17/set/1909);
+    // Atacama (CL-AT, ao sul do paralelo 24° S da fronteira de 1866): chileno desde a colônia (Copiapó)
+    { y: -2200, y1: 1903, m: [null, null, ["SA Ashaninka | Bolivia", "BR Acre"]] }, { y: 1904, m: [null, null, ["Kingdom of Brazil", "BR Acre"]] },
+    { y: -2200, y1: 1908, m: [null, null, ["SA Ashaninka | Bolivia", "PE Bolivia 1909"]] }, { y: 1909, m: [null, null, ["Peru", "PE Bolivia 1909"]] },
+    { y: -2200, y1: 1540, m: [null, null, ["SA Kolla-Atacameño | Bolivia", "CL Atacama"]] }, { y: 1541, m: [null, null, ["Chile", "CL Atacama"]] },
+    // sul de Sacalina (Karafuto) japonês desde o Tratado de Portsmouth (5/set/1905), ao sul do paralelo 50° N
+    { y: -2200, y1: 1904, m: [null, null, ["Sakhalin", "RU Karafuto"]] }, { y: 1905, m: [null, null, ["Imperial Japan", "RU Karafuto"]] },
     // revisão 1846–1912 (situação em 31/dez); 1846–1899 usam o mapa de 1900 com os eventos abaixo; 1913 usa o mapa de 1914. Unidades novas vêm de hist-overrides.json.
     { y: 1801, m: ["Reino Unido", "x:gb", ["United Kingdom of Great Britain and Ireland", "Ireland"]] }, // Atos de União em vigor em 1/jan/1801
     { y: 1821, m: ["Estados Confederados da América", "blank", ["Confederate States", "Florida"]] }, // Flórida espanhola até 1820
@@ -100751,7 +100759,16 @@ export const EVENTS = {
     ...perYear(1818, 1912, { m: [null, "", ["Mysore", "IN Bijapur"]] }),
   ],
   1914: [
+    { y: 1913, r: { "New Zealand": "Domínio da Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": null } }, // domínio desde 26/set/1907
     ...ISLES[1914],
+    // costura com 1912/1920 (varredura de dez/2026, issue #25): a Córsega segue francesa; as duas Somálias com as fronteiras de hoje
+    // (o polígono do mapa de 1914 troca Bari e Awdal); Bukhara e Khiva seguem protetorados russos até 1920
+    { y: 1913, m: [null, null, ["France", "FR Corsica 1914"]] },
+    // Tacna e Arica: administração chilena de 1884 até o Tratado de Lima (1929: Tacna ao Peru, Arica ao Chile)
+    { y: 1913, m: ["Tacna e Arica (administração chilena)", "x:cl", ["CL Arica 1914", "PE Tacna 1914"]] },
+    { y: 1913, y1: 1918, r: { "Montenegro": "Reino de Montenegro" } }, // anexado à Sérvia em 26/nov/1918
+    { y: 1913, m: [null, null, ["Italian Somaliland", "SO Bari 1914"]] }, { y: 1913, m: [null, null, ["British Somaliland", "SO Awdal 1914"]] },
+    { y: 1913, r: { "Khiva": "Canato de Khiva (protetorado russo)", "Bukhara": "Emirado de Bukhara (protetorado russo)" }, f: { "Khiva": "blank", "Bukhara": "blank" }, o: { "Khiva": null, "Bukhara": null } },
     // revisão 1914–1919 (situação em 31/dez). Unidades novas vêm de hist-overrides.json.
     // Rússia
     { y: 1913, y1: 1914, m: ["Império Russo", "x:ru", RU14] },
@@ -100902,6 +100919,15 @@ export const EVENTS = {
     { y: 1913, r: { "Isle of Man": "Ilha de Man (dependência da Coroa britânica)" }, f: { "Isle of Man": "blank" }, o: { "Isle of Man": "Reino Unido" } },
   ],
   1920: [
+    { y: 1920, r: { "New Zealand": "Domínio da Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": null } }, // domínio desde 26/set/1907
+    // Khiva: República Popular Soviética de Corásmia desde fev/1920; Bukhara: República Popular Soviética de Bukhara desde out/1920;
+    // as duas entram na URSS com a delimitação nacional de out/1924 (en.wikipedia: Khorezm/Bukharan People's Soviet Republic)
+    { y: 1920, y1: 1923, r: { "Khiva": "República Popular Soviética de Corásmia", "Bukhara": "República Popular Soviética de Bukhara" }, f: { "Khiva": "blank", "Bukhara": "blank" }, o: { "Khiva": null, "Bukhara": null } },
+    { y: 1924, m: [null, null, ["USSR", "Khiva", "Bukhara"]] },
+    { y: 1920, y1: 1928, m: ["Tacna e Arica (administração chilena)", "x:cl", ["CL Arica 1920", "PE Tacna 1920"]] },
+    { y: 1929, m: [null, null, ["Peru", "PE Tacna 1920"]] }, { y: 1929, m: [null, null, ["Chile", "CL Arica 1920"]] },
+    // Jubalândia (Oltre Giuba): britânica (Quênia) até a cessão à Itália em 29/jun/1925; aproximada por Jubbada Hoose e Gedo
+    { y: 1920, y1: 1924, m: [null, null, ["Kenya", "SO Jubaland 1920"]] }, { y: 1925, m: [null, null, ["Italian Somaliland", "SO Jubaland 1920"]] },
     { y: 1920, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
     ...ISLES[1920],
     { y: 1920, r: { "Danzig": "Cidade Livre de Danzig (Liga das Nações)" }, f: { "Danzig": "h:danzig" }, o: { "Danzig": null } }, // 15/nov/1920 (forma do mapa de 1930)
@@ -101014,6 +101040,7 @@ export const EVENTS = {
     { y: 1920, m: [null, null, ["Yugoslavia", "HR Krk"]] }, // Krk e Rab: Tratado de Rapallo (12/nov/1920)
   ],
   1930: [
+    { y: 1930, r: { "New Zealand": "Domínio da Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": null } }, // domínio desde 26/set/1907
     { y: 1930, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
     ...ISLES[1930],
     // revisão 1935–1937 (situação em 31/dez); vale também para 1930–1934, ainda não revisados. Unidades novas vêm de hist-overrides.json.
@@ -101080,6 +101107,10 @@ export const EVENTS = {
     { y: 1930, m: [null, null, ["Yugoslavia", "HR Krk"]] },
   ],
   1938: [
+    { y: 1938, r: { "New Zealand": "Domínio da Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": null } }, // domínio desde 26/set/1907
+    // Áden e protetorados (sul do Iêmen de hoje) eram britânicos; o mapa de 1938 põe quase tudo no Iêmen (issue #24)
+    { y: 1938, r: { "YE Aden 1938": "Áden e protetorados (britânicos)", "Yemen": "Reino Mutawakkilita do Iêmen" }, f: { "YE Aden 1938": "x:gb", "Yemen": "h:yem_k" }, o: { "YE Aden 1938": "Reino Unido", "Yemen": null } },
+    { y: 1938, m: [null, null, ["YE Aden 1938", "Yemen (UK)"]] },
     { y: 1938, r: { "Southern Cameroon": "Camarões Britânicos" }, f: { "Southern Cameroon": "x:gb" }, o: { "Southern Cameroon": "Reino Unido" } }, // sudoeste e noroeste de Camarões: ocupação britânica em 1916, mandato britânico desde 1922 (Wikipedia: British Cameroons; OHM e Cliopatria)
     ...ISLES[1938],
     // revisão 1938–1944 (situação em 31/dez de cada ano). Unidades novas vêm de hist-overrides.json.
@@ -101247,7 +101278,18 @@ export const EVENTS = {
     { y: 1938, m: [null, null, ["_null_238", "_null_234", "_null_235", "_null_236", "_null_237", "_null_232", "_null_233", "_null_239"]] },
   ],
   1945: [
+    { y: 1945, r: { "New Zealand": "Domínio da Nova Zelândia" }, f: { "New Zealand": "x:nz" }, o: { "New Zealand": null } }, // domínio desde 26/set/1907
     ...ISLES[1945],
+    // costura 1944/1946 (issue #24): mesmos nomes de 1944 e de 1946 (hist-modern.mjs) onde nada mudou em 1945
+    { y: 1945, r: { "YE Aden 1945": "Áden e protetorados (britânicos)", "Yemen": "Reino Mutawakkilita do Iêmen", "Iraq": "Reino do Iraque", "Oman": "Mascate e Omã",
+      "Cameroon": "Camarões (França)", "Eritrea": "Eritreia (adm. britânica)", "Western Sahara": "Saara Espanhol", "Thailand": "Sião", "Greenland": "Groenlândia",
+      "Indonesia": "Índias Orientais Holandesas" },
+      f: { "YE Aden 1945": "x:gb", "Yemen": "h:yem_k", "Greenland": "x:dk", "Indonesia": "x:nl" },
+      o: { "YE Aden 1945": "Reino Unido", "Yemen": null, "Greenland": "Dinamarca", "Indonesia": "Países Baixos" } }, // Sião de 9/set/1945 a 11/mai/1949
+    { y: 1945, m: ["Ruanda-Urundi (Bélgica)", "x:be", ["Rwanda", "Burundi"]] },
+    { y: 1945, m: ["Líbia (adm. britânica e francesa)", "x:gb", ["Cyraneica (UK Lybia)", "Tripolitana (UK Lybia)", "Fezzan (Frech Lybia)"]] },
+    { y: 1945, m: [null, null, ["Saudi Arabia", "SA Jizan Najran 1945"]] },
+    { y: 1945, m: [null, null, ["Somalia", "SO Bari 1945"]] }, { y: 1945, m: [null, null, ["British Somaliland", "SO Awdal 1945"]] },
     { y: 1945, f: { "Israel": "x:gb" }, r: { "Burma": "Birmânia (britânica)" } },
     { y: 1945, f: { "Burma": "x:gb" } },
     { y: 1945, m: ["Índia Britânica", "x:gb", ["India", "Pakistan", "Bangladesh"]] },
@@ -101268,7 +101310,7 @@ export const EVENTS = {
       "Turks and Caicos Islands": "x:gb", "Dominica": "x:gb", "Saint Lucia": "x:gb", "Antigua and Barbuda": "x:gb", "Saint Vincent and the Grenadines": "x:gb",
       "Grenada": "x:gb", "Saint Kitts and Nevis": "x:gb", "Montserrat": "x:gb", "Anguilla": "x:gb", "Netherlands Antilles": "x:nl", "Saint Martin": "x:fr",
       "Saint Barthelemy": "x:fr", "Rapa Nui": "x:cl", "Bhutan": "blank", "Brunei": "h:bn06" } },
-    { y: 1945, m: ["China", "x:tw", ["China", "Taiwan"]] }, // Taiwan entregue à República da China em 25/out/1945
+    { y: 1945, m: ["República da China", "x:tw", ["China", "Taiwan"]] }, // Taiwan entregue à República da China em 25/out/1945
     { y: 1945, r: { "Benin": "Daomé (França)" }, f: { "Benin": "x:fr" }, o: { "Benin": "França" } }, // "Benin" do mapa de 1945 é o Daomé (colônia francesa na África Ocidental Francesa), não o antigo Reino do Benim; OHM e Cliopatria: French West Africa
     // microestados: cruzamento com o OpenHistoricalMap (dez/2026), datas da en.wikipedia (History of San Marino/Liechtenstein/Andorra/Monaco); unidades de hist-overrides.json
     { y: 1945, f: { "San Marino": "blank", "Liechtenstein": "blank", "Monaco": "blank", "Vatican City": "x:va" }, o: { "San Marino": null, "Liechtenstein": null, "Monaco": null, "Vatican City": null }, r: { "Monaco": "Mônaco", "Vatican City": "Cidade do Vaticano" } },
@@ -101527,6 +101569,11 @@ export function buildEras(snaps) {
         if (!sp) continue;
         if (!idx.has(sp[2])) { missing.add(sn.sy + ": enclave target " + sp[2]); continue; }
         moves.push([idx.get(k), idx.get(sp[2])]);
+      }
+      // movimentos postos à mão (evento mv: [chave, alvo]), aplicados como os de hist-enclaves.json: a chave sai do grupo dela
+      for (const e of evs) {
+        if (!e.mv || e.y > ey || (e.y1 !== undefined && e.y1 < ey)) continue;
+        if (idx.has(e.mv[0]) && idx.has(e.mv[1])) moves.push([idx.get(e.mv[0]), idx.get(e.mv[1])]);
       }
       // first take every moved unit out of its group: the rest of the group stays together (under its old root, or
       // under another member that carries the group's name, flag and owner when the root itself moves)

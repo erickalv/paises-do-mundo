@@ -1173,6 +1173,24 @@
      82
     ]
    }
+  },
+  {
+   "key": "YE Aden 1938",
+   "take": {
+    "from": [
+     "Yemen",
+     "Yemen (UK)"
+    ],
+    "iso": [
+     "YE-AD",
+     "YE-LA",
+     "YE-AB",
+     "YE-SH",
+     "YE-HD",
+     "YE-MR",
+     "YE-DA"
+    ]
+   }
   }
  ],
  "labels": {
@@ -1800,6 +1818,67 @@
      44.6,
      15.2,
      45.4
+    ]
+   }
+  },
+  {
+   "key": "Khiva",
+   "take": {
+    "from": "USSR",
+    "iso": [
+     "UZ-XO",
+     "UZ-QR",
+     "TM-D"
+    ]
+   }
+  },
+  {
+   "key": "Bukhara",
+   "take": {
+    "from": "USSR",
+    "iso": [
+     "UZ-BU",
+     "UZ-NW",
+     "UZ-QA",
+     "UZ-SU",
+     "TM-L",
+     "TJ-KT",
+     "TJ-DU",
+     "TJ-X01~"
+    ]
+   }
+  },
+  {
+   "key": "SO Jubaland 1920",
+   "take": {
+    "from": "Italian Somaliland",
+    "iso": [
+     "SO-JH",
+     "SO-GE"
+    ]
+   }
+  },
+  {
+   "key": "PE Tacna 1920",
+   "take": {
+    "from": [
+     "Peru",
+     "Chile"
+    ],
+    "iso": [
+     "PE-TAC"
+    ]
+   }
+  },
+  {
+   "key": "CL Arica 1920",
+   "take": {
+    "from": [
+     "Peru",
+     "Chile"
+    ],
+    "iso": [
+     "CL-AP"
     ]
    }
   }
@@ -2619,6 +2698,85 @@
     "file": "hist-shapes/kars-batumi-1878-1918.geojson",
     "from": [
      "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "FR Corsica 1914",
+   "take": {
+    "from": "Kingdom of Italy",
+    "iso": [
+     "FR-2A",
+     "FR-2B"
+    ]
+   }
+  },
+  {
+   "key": "SO Bari 1914",
+   "take": {
+    "from": "British Somaliland",
+    "adm0": [
+     "SOM"
+    ]
+   }
+  },
+  {
+   "key": "SO Awdal 1914",
+   "take": {
+    "from": "Italian Somaliland",
+    "adm0": [
+     "SOL"
+    ]
+   }
+  },
+  {
+   "key": "Khiva",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UZ-XO",
+     "UZ-QR",
+     "TM-D"
+    ]
+   }
+  },
+  {
+   "key": "Bukhara",
+   "take": {
+    "from": "Russian Empire",
+    "iso": [
+     "UZ-BU",
+     "UZ-NW",
+     "UZ-QA",
+     "UZ-SU",
+     "TM-L",
+     "TJ-KT",
+     "TJ-DU",
+     "TJ-X01~"
+    ]
+   }
+  },
+  {
+   "key": "PE Tacna 1914",
+   "take": {
+    "from": [
+     "Peru",
+     "Chile"
+    ],
+    "iso": [
+     "PE-TAC"
+    ]
+   }
+  },
+  {
+   "key": "CL Arica 1914",
+   "take": {
+    "from": [
+     "Peru",
+     "Chile"
+    ],
+    "iso": [
+     "CL-AP"
     ]
    }
   }
@@ -53212,6 +53370,232 @@
      "HB c20 | Pamir"
     ]
    }
+  },
+  {
+   "key": "BR Acre",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "from": [
+     "SA Araona | Bolivia",
+     "SA Ashaninka | Bolivia",
+     "SA Asheninka | Bolivia",
+     "SA Aymara | Bolivia",
+     "SA Ayoreo | Bolivia",
+     "SA Baure | Bolivia",
+     "SA Bia Mbyá | Bolivia",
+     "SA Cayubaba | Bolivia",
+     "SA Chango | Bolivia",
+     "SA Chané | Bolivia",
+     "SA Charka | Bolivia",
+     "SA Chichas | Bolivia",
+     "SA Chiquitano | Bolivia",
+     "SA Diaguita | Bolivia",
+     "SA Ecuana | Bolivia",
+     "SA Enlhet-Enenlhet | Bolivia",
+     "SA Esse ejja | Bolivia",
+     "SA Guaná | Bolivia",
+     "SA Guarasugwe | Bolivia",
+     "SA Guarayo | Bolivia",
+     "SA Huni Kuin | Bolivia",
+     "SA Ishir Ybytoso | Bolivia",
+     "SA Itonama | Bolivia",
+     "SA Kallawaya | Bolivia",
+     "SA Karanka | Bolivia",
+     "SA Killaka Asanajaqi | Bolivia",
+     "SA Kolla | Bolivia",
+     "SA Kolla-Atacameño | Bolivia",
+     "SA Leco | Bolivia",
+     "SA Lickanantay | Bolivia",
+     "SA Lipi | Bolivia",
+     "SA Lumnanas | Bolivia",
+     "SA Madija | Bolivia",
+     "SA Mashco Piro | Bolivia",
+     "SA Mojeño | Bolivia",
+     "SA Mosetén | Bolivia",
+     "SA Movima | Bolivia",
+     "SA Nivaclé | Bolivia",
+     "SA No'iria | Bolivia",
+     "SA Pacahuara | Bolivia",
+     "SA Pakajaqi | Bolivia",
+     "SA Qhara Qhara | Bolivia",
+     "SA Quechua | Bolivia",
+     "SA Sirionó | Bolivia",
+     "SA Sura | Bolivia",
+     "SA Tacana | Bolivia",
+     "SA Tapieté/Guaraní-Ñandeva | Bolivia",
+     "SA Tekohá (Guarani) | Bolivia",
+     "SA Uru | Bolivia",
+     "SA Weenhayek | Bolivia",
+     "SA Weenhayek/Wichí | Bolivia",
+     "SA Wisijsa | Bolivia",
+     "SA Yaminawá | Bolivia",
+     "SA Yine | Bolivia",
+     "SA Yuracaré | Bolivia",
+     "SA fora do Inca | Bolivia"
+    ],
+    "adm0": [
+     "BRA"
+    ]
+   }
+  },
+  {
+   "key": "PE Bolivia 1909",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "from": [
+     "SA Araona | Bolivia",
+     "SA Ashaninka | Bolivia",
+     "SA Asheninka | Bolivia",
+     "SA Aymara | Bolivia",
+     "SA Ayoreo | Bolivia",
+     "SA Baure | Bolivia",
+     "SA Bia Mbyá | Bolivia",
+     "SA Cayubaba | Bolivia",
+     "SA Chango | Bolivia",
+     "SA Chané | Bolivia",
+     "SA Charka | Bolivia",
+     "SA Chichas | Bolivia",
+     "SA Chiquitano | Bolivia",
+     "SA Diaguita | Bolivia",
+     "SA Ecuana | Bolivia",
+     "SA Enlhet-Enenlhet | Bolivia",
+     "SA Esse ejja | Bolivia",
+     "SA Guaná | Bolivia",
+     "SA Guarasugwe | Bolivia",
+     "SA Guarayo | Bolivia",
+     "SA Huni Kuin | Bolivia",
+     "SA Ishir Ybytoso | Bolivia",
+     "SA Itonama | Bolivia",
+     "SA Kallawaya | Bolivia",
+     "SA Karanka | Bolivia",
+     "SA Killaka Asanajaqi | Bolivia",
+     "SA Kolla | Bolivia",
+     "SA Kolla-Atacameño | Bolivia",
+     "SA Leco | Bolivia",
+     "SA Lickanantay | Bolivia",
+     "SA Lipi | Bolivia",
+     "SA Lumnanas | Bolivia",
+     "SA Madija | Bolivia",
+     "SA Mashco Piro | Bolivia",
+     "SA Mojeño | Bolivia",
+     "SA Mosetén | Bolivia",
+     "SA Movima | Bolivia",
+     "SA Nivaclé | Bolivia",
+     "SA No'iria | Bolivia",
+     "SA Pacahuara | Bolivia",
+     "SA Pakajaqi | Bolivia",
+     "SA Qhara Qhara | Bolivia",
+     "SA Quechua | Bolivia",
+     "SA Sirionó | Bolivia",
+     "SA Sura | Bolivia",
+     "SA Tacana | Bolivia",
+     "SA Tapieté/Guaraní-Ñandeva | Bolivia",
+     "SA Tekohá (Guarani) | Bolivia",
+     "SA Uru | Bolivia",
+     "SA Weenhayek | Bolivia",
+     "SA Weenhayek/Wichí | Bolivia",
+     "SA Wisijsa | Bolivia",
+     "SA Yaminawá | Bolivia",
+     "SA Yine | Bolivia",
+     "SA Yuracaré | Bolivia",
+     "SA fora do Inca | Bolivia"
+    ],
+    "adm0": [
+     "PER"
+    ]
+   }
+  },
+  {
+   "key": "CL Atacama",
+   "cut": {
+    "bbox": [
+     -180,
+     -90,
+     180,
+     90
+    ],
+    "from": [
+     "SA Araona | Bolivia",
+     "SA Ashaninka | Bolivia",
+     "SA Asheninka | Bolivia",
+     "SA Aymara | Bolivia",
+     "SA Ayoreo | Bolivia",
+     "SA Baure | Bolivia",
+     "SA Bia Mbyá | Bolivia",
+     "SA Cayubaba | Bolivia",
+     "SA Chango | Bolivia",
+     "SA Chané | Bolivia",
+     "SA Charka | Bolivia",
+     "SA Chichas | Bolivia",
+     "SA Chiquitano | Bolivia",
+     "SA Diaguita | Bolivia",
+     "SA Ecuana | Bolivia",
+     "SA Enlhet-Enenlhet | Bolivia",
+     "SA Esse ejja | Bolivia",
+     "SA Guaná | Bolivia",
+     "SA Guarasugwe | Bolivia",
+     "SA Guarayo | Bolivia",
+     "SA Huni Kuin | Bolivia",
+     "SA Ishir Ybytoso | Bolivia",
+     "SA Itonama | Bolivia",
+     "SA Kallawaya | Bolivia",
+     "SA Karanka | Bolivia",
+     "SA Killaka Asanajaqi | Bolivia",
+     "SA Kolla | Bolivia",
+     "SA Kolla-Atacameño | Bolivia",
+     "SA Leco | Bolivia",
+     "SA Lickanantay | Bolivia",
+     "SA Lipi | Bolivia",
+     "SA Lumnanas | Bolivia",
+     "SA Madija | Bolivia",
+     "SA Mashco Piro | Bolivia",
+     "SA Mojeño | Bolivia",
+     "SA Mosetén | Bolivia",
+     "SA Movima | Bolivia",
+     "SA Nivaclé | Bolivia",
+     "SA No'iria | Bolivia",
+     "SA Pacahuara | Bolivia",
+     "SA Pakajaqi | Bolivia",
+     "SA Qhara Qhara | Bolivia",
+     "SA Quechua | Bolivia",
+     "SA Sirionó | Bolivia",
+     "SA Sura | Bolivia",
+     "SA Tacana | Bolivia",
+     "SA Tapieté/Guaraní-Ñandeva | Bolivia",
+     "SA Tekohá (Guarani) | Bolivia",
+     "SA Uru | Bolivia",
+     "SA Weenhayek | Bolivia",
+     "SA Weenhayek/Wichí | Bolivia",
+     "SA Wisijsa | Bolivia",
+     "SA Yaminawá | Bolivia",
+     "SA Yine | Bolivia",
+     "SA Yuracaré | Bolivia",
+     "SA fora do Inca | Bolivia"
+    ],
+    "iso": [
+     "CL-AT"
+    ]
+   }
+  },
+  {
+   "key": "RU Karafuto",
+   "cut": {
+    "file": "hist-shapes/karafuto-1905.geojson",
+    "from": [
+     "Sakhalin",
+     "HB c48 | Sakhalin"
+    ]
+   }
   }
  ],
  "1945": [
@@ -53542,6 +53926,58 @@
      "BF-ZON",
      "BF-SOR",
      "BF-KOS"
+    ]
+   }
+  },
+  {
+   "key": "YE Aden 1945",
+   "take": {
+    "from": "Yemen",
+    "iso": [
+     "YE-AD",
+     "YE-LA",
+     "YE-AB",
+     "YE-SH",
+     "YE-HD",
+     "YE-MR",
+     "YE-DA"
+    ]
+   }
+  },
+  {
+   "key": "SA Jizan Najran 1945",
+   "take": {
+    "from": "Yemen",
+    "iso": [
+     "SA-09",
+     "SA-10"
+    ]
+   }
+  },
+  {
+   "key": "SO Bari 1945",
+   "take": {
+    "from": "British Somaliland",
+    "adm0": [
+     "SOM"
+    ]
+   }
+  },
+  {
+   "key": "SO Awdal 1945",
+   "take": {
+    "from": "Somalia",
+    "adm0": [
+     "SOL"
+    ]
+   }
+  },
+  {
+   "key": "Greenland",
+   "take": {
+    "from": "Denmark",
+    "adm0": [
+     "GRL"
     ]
    }
   }

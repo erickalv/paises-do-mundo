@@ -60,7 +60,8 @@ export const ROWS = [
   // ---------------- Asia
   ["KORUS", "Coreia (ocupação americana)", "h:us48", 1946, 1947, ["KOR"]],
   ["KORSU", "Coreia (ocupação soviética)", "h:su", 1946, 1947, ["PRK"]],
-  ["ROC", "China (República)", "x:tw", 1946, 1948, ["CHN", "TWN"]],
+  ["ROC", "República da China", "x:tw", 1946, 1948, ["CHN", "TWN"]],
+  ["TIB", "Tibete", "blank", 1946, 1950, ["CHN~T"]], // de fato independente até a invasão de out/1950 (Chamdo) e o acordo de mai/1951
   ["JPNOCC", "Japão (ocupação americana)", "x:jp", 1946, 1951, ["JPN"]],
   ["OKI", "Okinawa (adm. americana)", "h:us48", 1946, 1958, ["JPN~O"]],
   ["OKI59", "Okinawa (adm. americana)", "h:us49", 1959, 1959, ["JPN~O"]],
@@ -163,7 +164,7 @@ export const ROWS = [
   ["TUN0", "Tunísia (protetorado francês)", F, 1946, 1955, ["TUN"]],
   ["DZA0", "Argélia (França)", F, 1946, 1961, ["DZA"]],
   ["MAR0", "Marrocos (protetorado francês)", F, 1946, 1955, ["MAR"]],
-  ["ESH0", "Saara Espanhol", ES, 1946, 1975, ["ESH"]],
+  ["ESH0", "Saara Espanhol", ES, 1946, 1975, ["ESH", "MAR~S"]], // MAR~S: oeste do Saara Ocidental (Laayoune, Dakhla), dentro da peça de hoje do Marrocos
   ["MRT0", "Mauritânia (França)", F, 1946, 1959, ["MRT"]],
   ["MRT1", null, "h:mr_old", 1960, 2016, ["MRT"]],
   ["SEN0", "Senegal (França)", F, 1946, 1959, ["SEN"]],

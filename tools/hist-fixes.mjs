@@ -210,6 +210,11 @@ const RS_ESP = new Set(["SA Charrúa | Rio Grande do Sul | BR-RS", "SA Mbya | Ri
   "SA Kaingang | Rio Grande do Sul | BR-RS", "SA Tekohá (Guarani) | Rio Grande do Sul | BR-RS", "SA Povos indígenas | Argentina | BR-RS"]);
 const REPARENT = (key, y) => {
   if (key.endsWith(" | Venezuela | BR-RR") && y >= 1775) return "Maranhao";
+  // issue #26: o polígono da Venezuela/Colômbia do mapa de 1900 entra no Pará e no Amazonas; portugueses no Marajó desde o séc. XVII,
+  // no Solimões desde a expulsão das missões de Samuel Fritz (1709–1710), no médio Rio Negro desde Mariuá/Barcelos (1728)
+  if (key.endsWith(" | Venezuela | BR-PA")) return "Maranhao";
+  if (key.endsWith(" | Venezuela | BR-AM") && y >= 1728) return "Maranhao";
+  if (key.endsWith(" | Colombia | BR-AM") && y >= 1710) return "Maranhao";
   const esp = key.endsWith(" | esp"), base = esp ? key.slice(0, -6) : key;
   if (esp && y >= 1737 && y <= 1800) return "Liga Federal";
   if (base.endsWith(" | Argentina | BR-RS") && y >= 1737) return "Rio Grande do Sul";

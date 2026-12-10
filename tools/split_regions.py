@@ -28,6 +28,8 @@ REGIONS = {
     "IND~GA": ("IND", ["IN-GA"], []),
     "CAN~NL": ("CAN", ["CA-NL"], []),
     "JPN~O": ("JPN", ["JP-47"], []),
+    "CHN~T": ("CHN", ["CN-XZ"], []),
+    "MAR~S": ("MAR", ["MA-15", "MA-16"], []),
 }
 
 out = {}
