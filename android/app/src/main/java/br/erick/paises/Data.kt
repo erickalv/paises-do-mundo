@@ -49,7 +49,11 @@ class YearUnit(
  *  snap/snapMap: before 1946, which historical map is used and the unit code of each of its units. */
 class YearInfo(val unitOfPiece: IntArray, val units: List<YearUnit>, val snap: Int = -1, val snapMap: IntArray? = null)
 
-class Era(val y0: Int, val y1: Int, val snap: Int, val units: List<YearUnit>, val map: IntArray)
+/** An era of an old map: years [y0]..[y1] drawn with historical map [snap]. Its units are built on demand (GeoData.yearInfo). */
+class Era(val y0: Int, val y1: Int, val snap: Int)
+
+/** A unit row of history.json "U", shared by every era that has that unit. */
+class URow(val name: String, val flag: String, val lon: Double, val lat: Double, val sr: Double, val owner: String?)
 
 /** Fill shapes of one historical map (hist/f<year>.bin): triangles in lon/lat (1/100 degree), in chunks
  *  that each belong to one unit of the map. Drawn to highlight a tapped unit, and used to find what was tapped. */
@@ -160,6 +164,12 @@ class GeoData(ctx: Context) {
     val modernFrom: Int
     val snapYears: IntArray
     val eras: List<Era>
+    /** rows of history.json "U" */
+    private val uRows: Array<URow>
+    /** per era: the full row list (first era of a snapshot and every CHECKPOINT eras), else the changes from era [eraPrev] */
+    private val eraG: Array<IntArray?>
+    private val eraGd: Array<IntArray?>
+    private val eraPrev: IntArray
     /** leaders.json: per unit name, as [year0, year1, text] on 31 Dec: the effective leader ("l") and title ("c"), the form of state ("t"),
      *  the system of government ("g") and, where it is a different person, the head of state ("h") and title ("hc") */
     private val yearTexts: Map<String, Map<String, List<Triple<Int, Int, String>>>> by lazy {
@@ -223,7 +233,15 @@ class GeoData(ctx: Context) {
             yrs.getOrPut(name) { ArrayList() } += r
             if (flag != "blank" || name !in flags) flags[name] = flag
         }
-        for (e in eras) for (u in e.units) add(u.name, u.flag, maxOf(e.y0, histFrom)..minOf(e.y1, modernFrom - 1, histTo))
+        // rows of each era, walking the changes in order (no era is kept in memory)
+        val cur = HashMap<Int, IntArray>()
+        val stamp = IntArray(uRows.size) { -1 }
+        for ((k, e) in eras.withIndex()) {
+            val g = eraG[k]?.copyOf() ?: cur.getValue(e.snap).also { a -> val d = eraGd[k]!!; var j = 0; while (j + 1 < d.size) { a[d[j]] = d[j + 1]; j += 2 } }
+            cur[e.snap] = g
+            val r = maxOf(e.y0, histFrom)..minOf(e.y1, modernFrom - 1, histTo)
+            for (row in g) if (stamp[row] != k) { stamp[row] = k; val u = uRows[row]; add(u.name, u.flag, r) }
+        }
         for (h in hist) h.name?.let { add(it, h.flag, maxOf(h.y0, modernFrom)..minOf(h.y1, histTo)) }
         // countries of today's map: present in the modern years unless a historical row covers them
         for (e in entities) add(e.name, e.flag, maxOf(modernFrom, histFrom)..histTo)
@@ -283,34 +301,49 @@ class GeoData(ctx: Context) {
         rulerSteps = hj.optJSONArray("steps")?.let { a -> List(a.length()) { k -> a.getJSONArray(k).let { intArrayOf(it.getInt(0), it.getInt(1), it.getInt(2)) } } }.orEmpty()
         val sj = hj.getJSONArray("snaps")
         snapYears = IntArray(sj.length()) { sj.getJSONObject(it).getInt("y") }
-        val ej2 = hj.getJSONArray("eras")
-        // compact eras: unit rows in the table "U" (each era lists indices), and "md" = [index, value, ...] changes of m
-        // from the previous era of the same snapshot (see tools/build-android-assets.mjs)
+        // compact eras (tools/hist-compact.mjs): unit rows in the table "U"; each era gives the row of every unit of its
+        // snapshot map, in full ("g") or as [index, row, ...] changes ("gd") from the previous era of the same snapshot.
+        // Only the changes are kept, with a full copy every CHECKPOINT eras of a snapshot; an era is rebuilt when shown.
         val uTable = hj.getJSONArray("U")
-        val lastM = HashMap<Int, IntArray>()
-        eras = List(ej2.length()) { k ->
+        uRows = Array(uTable.length()) { i ->
+            val u = uTable.getJSONArray(i)
+            URow(if (u.isNull(0)) "" else u.getString(0), u.getString(1), u.getDouble(2), u.getDouble(3), u.getDouble(4),
+                if (u.length() > 5 && !u.isNull(5)) u.getString(5) else null)
+        }
+        val ej2 = hj.getJSONArray("eras")
+        val n = ej2.length()
+        eraG = arrayOfNulls(n); eraGd = arrayOfNulls(n); eraPrev = IntArray(n) { -1 }
+        val cur = HashMap<Int, IntArray>(); val lastK = HashMap<Int, Int>(); val since = HashMap<Int, Int>()
+        val oldM = HashMap<Int, IntArray>()
+        eras = List(n) { k ->
             val o = ej2.getJSONObject(k)
-            val us = o.getJSONArray("u"); val s = o.getInt("s")
-            val m: IntArray = if (o.has("md")) {
-                val md = o.getJSONArray("md"); val a = lastM.getValue(s).copyOf()
+            val s = o.getInt("s")
+            if (o.has("u")) {
+                // older form ("u" = rows of the era's units, "m"/"md" = unit of every map unit), still written by a stale script
+                val us = o.getJSONArray("u")
+                val m: IntArray = if (o.has("md")) {
+                    val md = o.getJSONArray("md"); val x = oldM.getValue(s).copyOf()
+                    var j = 0
+                    while (j + 1 < md.length()) { x[md.getInt(j)] = md.getInt(j + 1); j += 2 }
+                    x
+                } else { val mp = o.getJSONArray("m"); IntArray(mp.length()) { mp.getInt(it) } }
+                oldM[s] = m
+                val g = IntArray(m.size) { us.getInt(m[it]) }
+                eraG[k] = g; cur[s] = g.copyOf(); since[s] = 0
+            } else if (o.has("g")) {
+                val a = o.getJSONArray("g"); val g = IntArray(a.length()) { a.getInt(it) }
+                eraG[k] = g; cur[s] = g.copyOf(); since[s] = 0
+            } else {
+                val a = o.getJSONArray("gd"); val d = IntArray(a.length()) { a.getInt(it) }
+                eraGd[k] = d; eraPrev[k] = lastK.getValue(s)
+                val g = cur.getValue(s)
                 var j = 0
-                while (j + 1 < md.length()) { a[md.getInt(j)] = md.getInt(j + 1); j += 2 }
-                a
-            } else { val mp = o.getJSONArray("m"); IntArray(mp.length()) { mp.getInt(it) } }
-            lastM[s] = m
-            Era(
-                o.getInt("y0"), o.getInt("y1"), s,
-                List(us.length()) { i ->
-                    val u = uTable.getJSONArray(us.getInt(i))
-                    YearUnit(
-                        key = "e$k.$i", name = if (u.isNull(0)) "" else u.getString(0), flag = u.getString(1),
-                        lon = u.getDouble(2), lat = u.getDouble(3), members = emptyList(), historical = true,
-                        sr = u.getDouble(4), dot = false, code = i,
-                        owner = if (u.length() > 5 && !u.isNull(5)) u.getString(5) else null,
-                    )
-                },
-                m,
-            )
+                while (j + 1 < d.size) { g[d[j]] = d[j + 1]; j += 2 }
+                val c = since.getValue(s) + 1
+                if (c >= CHECKPOINT) { eraG[k] = g.copyOf(); since[s] = 0 } else since[s] = c
+            }
+            lastK[s] = k
+            Era(o.getInt("y0"), o.getInt("y1"), s)
         }
         val units = hj.getJSONArray("units")
         hist = List(units.length()) { k ->
@@ -348,13 +381,47 @@ class GeoData(ctx: Context) {
     /** fill shapes of historical map number [snap] (loaded on first use) */
     fun fill(snap: Int): FillMesh = synchronized(fills) { fills.get(snap) }
 
-    private val yearCache = HashMap<Int, YearInfo>()
+    /** row of "U" of every unit of the snapshot map of era [k] */
+    private fun eraRows(k: Int): IntArray {
+        eraG[k]?.let { return it }
+        val chain = ArrayList<Int>()
+        var b = k
+        while (eraG[b] == null) { chain += b; b = eraPrev[b] }
+        val g = eraG[b]!!.copyOf()
+        for (i in chain.indices.reversed()) { val d = eraGd[chain[i]]!!; var j = 0; while (j + 1 < d.size) { g[d[j]] = d[j + 1]; j += 2 } }
+        return g
+    }
 
-    fun yearInfo(y: Int): YearInfo = yearCache.getOrPut(y) {
-        if (y < modernFrom) {
-            val era = eras.first { y >= it.y0 && y <= it.y1 }
-            return@getOrPut YearInfo(IntArray(0), era.units, era.snap, era.map)
+    /** units of era [k], numbered in order of first use on its map */
+    private fun eraInfo(k: Int): YearInfo {
+        val g = eraRows(k)
+        val code = HashMap<Int, Int>()
+        val units = ArrayList<YearUnit>()
+        val map = IntArray(g.size) { i ->
+            val r = g[i]
+            code.getOrPut(r) {
+                val u = uRows[r]
+                units += YearUnit(key = "u$r", name = u.name, flag = u.flag, lon = u.lon, lat = u.lat, members = emptyList(), historical = true,
+                    sr = u.sr, dot = false, code = units.size, owner = u.owner)
+                units.size - 1
+            }
         }
+        return YearInfo(IntArray(0), units, eras[k].snap, map)
+    }
+
+    /** recent years only: walking the whole ruler must not keep every era in memory */
+    private val yearCache = object : android.util.LruCache<Int, YearInfo>(48) {
+        override fun create(key: Int): YearInfo = buildYear(key)
+    }
+
+    /** era k is cached under −1 − k, the years of today's map under the year */
+    fun yearInfo(y: Int): YearInfo = synchronized(yearCache) {
+        yearCache.get(if (y < modernFrom) -1 - eras.indexOfFirst { y >= it.y0 && y <= it.y1 }.also { require(it >= 0) { "no era for $y" } } else y)
+    }
+
+    private fun buildYear(key: Int): YearInfo {
+        if (key < 0) return eraInfo(-1 - key)
+        val y = key
         val unitKeyOf = HashMap<String, String>()
         val rows = LinkedHashMap<String, Triple<HistRow?, Entity?, List<String>>>()
         for (h in hist) {
@@ -397,8 +464,10 @@ class GeoData(ctx: Context) {
                 else -> codeOf.getValue(unitKeyOf.getValue(entities[owner].id))
             }
         }
-        YearInfo(unitOfPiece, units)
+        return YearInfo(unitOfPiece, units)
     }
+
+    private companion object { const val CHECKPOINT = 24 }
 }
 
 /** a year as people write it: −500 → "500 a.C.", −123000 → "123.000 a.C." */

@@ -111,10 +111,26 @@ class MainActivity : ComponentActivity() {
     private lateinit var model: AppModel
     private lateinit var reporter: Reporter
 
+    /** true once the data is read and the globe exists (the data is read on a background thread when the app opens) */
+    private var ready = false
+    private var resumed = false
+
     override fun onCreate(savedInstanceState: Bundle?) {
         Reporter.installCrashHandler(applicationContext)
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        // the window shows the background colour at once; the data is read off the main thread so the app never freezes opening
+        setContent { Box(Modifier.fillMaxSize().background(Color.Black)) }
+        val main = Handler(Looper.getMainLooper())
+        Thread {
+            val loaded = try { load() } catch (t: Throwable) { main.post { throw t }; return@Thread }
+            main.post { if (!isDestroyed) start(loaded.first, loaded.second, loaded.third) }
+            // what the first tap in the History tab needs (leaders, search list): read now, still in the background
+            try { loaded.first.leaderOf("", 0); loaded.first.territories } catch (_: Exception) {}
+        }.start()
+    }
+
+    private fun load(): Triple<GeoData, List<City>, List<HistEvent>> {
         val data = GeoData(this)
         val cities = try {
             val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
@@ -125,6 +141,10 @@ class MainActivity : ComponentActivity() {
             List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
                 kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p")) } }
         } catch (_: Exception) { emptyList() }
+        return Triple(data, cities, events)
+    }
+
+    private fun start(data: GeoData, cities: List<City>, events: List<HistEvent>) {
         model = AppModel(data, getSharedPreferences("paises", Context.MODE_PRIVATE), cities, events)
         model.restore()
         host = GlobeHost(this, data)
@@ -164,10 +184,12 @@ class MainActivity : ComponentActivity() {
         Reporter.liveState = { reportContext(model, host, this) }
         reporter.checkProblems()
         setContent { App(model, host, reporter) }
+        ready = true
+        if (resumed) { host.onResume(); model.resume(); host.kick() }
     }
 
-    override fun onResume() { super.onResume(); host.onResume(); model.resume(); host.kick() }
-    override fun onPause() { model.pause(); host.onPause(); super.onPause() }
+    override fun onResume() { super.onResume(); resumed = true; if (ready) { host.onResume(); model.resume(); host.kick() } }
+    override fun onPause() { resumed = false; if (ready) { model.pause(); host.onPause() }; super.onPause() }
 }
 
 @Composable

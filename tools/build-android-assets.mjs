@@ -14,6 +14,7 @@ import polylabel from "polylabel";
 import { ROWS, MODERN_FROM, OPEN_FROM, STEPS } from "./hist-modern.mjs";
 import { buildSnapshots, buildEras } from "./hist-old.mjs";
 import { modernOwner, SOVEREIGN } from "./hist-names.mjs";
+import { compactEras } from "./hist-compact.mjs";
 
 const OUT = process.argv[2] || "/home/claude/paises-do-mundo/android/app/src/main/assets";
 fs.mkdirSync(OUT + "/flags", { recursive: true });
@@ -150,16 +151,8 @@ const rows = ROWS.map((u) => {
 const snaps = buildSnapshots(OUT);
 const eras = buildEras(snaps);
 const flagRefs = new Set([...rows.map((r) => r[2]), ...eras.flatMap((e) => e.u.map((u) => u[1]))]);
-// compact eras: every distinct unit row once in U (eras list indices into it); m of an era is given as changes ("md":
-// [index, value, ...]) from the previous era of the same snapshot. Readers: Data.kt and expand_history() in the Python tools.
-const U = [], uIdx = new Map(), lastM = new Map();
-const cEras = eras.map((e) => {
-  const o = { y0: e.y0, y1: e.y1, s: e.s, u: e.u.map((u) => { const k = JSON.stringify(u); if (!uIdx.has(k)) { uIdx.set(k, U.length); U.push(u); } return uIdx.get(k); }) };
-  const p = lastM.get(e.s);
-  if (p && p.length === e.m.length) { o.md = []; e.m.forEach((v, i) => { if (v !== p[i]) o.md.push(i, v); }); } else o.m = e.m;
-  lastM.set(e.s, e.m);
-  return o;
-});
+// compact eras: see hist-compact.mjs (readers: Data.kt and load_history() in histjson.py)
+const { U, eras: cEras } = compactEras(eras);
 fs.writeFileSync(OUT + "/history.json", JSON.stringify({ from: snaps[0].sy, open: OPEN_FROM, steps: STEPS, to: 2026, modernFrom: MODERN_FROM, units: rows, snaps: snaps.map((s) => ({ y: s.sy, n: s.units.length })), U, eras: cEras }));
 
 // ---------- flags as PNG ----------
