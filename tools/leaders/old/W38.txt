@@ -1,0 +1,10 @@
+# Onda 38 (10/dez/2026): 1900–1801 a.C. (régua de 10 em 10 anos), en.wikipedia (Twelfth Dynasty of Egypt; First Babylonian dynasty, cronologia média). Ano de troca = quem reinava em 31/dez.
+EGM|-1897|-1878|Sesóstris II|Faraó
+EGM|-1878|-1839|Sesóstris III|Faraó
+EGM|-1839|-1814|Amenemés III|Faraó
+EGM|-1814|-1806|Amenemés IV|Faraó
+EGM|-1806|-1802|Sobekneferu|Faraó
+BAO|-1894|-1880|Sumu-abum|Rei
+BAO|-1880|-1844|Sumu-la-El|Rei
+BAO|-1844|-1830|Sabium|Rei
+BAO|-1830|-1812|Apil-Sin|Rei
