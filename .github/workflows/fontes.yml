@@ -1,0 +1,31 @@
+name: Fontes dos dados
+
+on:
+  push:
+    branches: [main]
+    paths: ["tools/fontes-publicar.sh", ".github/workflows/fontes.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: fontes
+
+jobs:
+  fontes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar as fontes
+        run: bash tools/fontes-publicar.sh up
+      - name: Publicar no release "fontes"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view fontes >/dev/null 2>&1 || gh release create fontes --prerelease --latest=false \
+            --title "Fontes dos dados (não é versão do app)" \
+            --notes "Cópia fixa das fontes externas dos scripts de tools/. Baixe com tools/fontes.sh (ver tools/README.md)."
+          gh release upload fontes up/* --clobber
+          gh release download fontes --pattern '*' --dir all --skip-existing || true
+          (cd all && rm -f SHA256SUMS && sha256sum * > SHA256SUMS)
+          gh release upload fontes all/SHA256SUMS --clobber

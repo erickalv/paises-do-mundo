@@ -1,14 +1,41 @@
 # tools
 
-Scripts que geram os dados do app Android (`android/app/src/main/assets`). Rodam numa pasta de trabalho com:
+Scripts que geram os dados do app Android (`android/app/src/main/assets`). Rodam numa pasta de trabalho (padrão `/home/user/work`) com links para os arquivos de `tools/`.
 
-- pacotes npm: world-atlas, world-countries, flag-icons 7.6, d3-geo, topojson-*, polyclip-ts, earcut, polylabel, svgo;
-- Python 3 com Shapely;
-- `dl/admin1.geojson`: Natural Earth admin-1 10m;
-- `dl/hb/world_ANO.geojson`: mapas de [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0);
-- `rsvg-convert` (bandeiras em PNG).
+## Sessão nova
 
-Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
+```
+bash tools/fontes.sh            # ou: bash tools/fontes.sh PASTA
+export NODE_OPTIONS="--preserve-symlinks --preserve-symlinks-main --max-old-space-size=12288"
+cd /home/user/work
+```
+
+`fontes.sh` instala `rsvg-convert` e o Python de `requirements.txt` (shapely 2.0.6: a 2.2 quebra `split_regions.py`), os pacotes npm fixos de `package-lock.json` (`npm ci`), cria os links e baixa do release [`fontes`](https://github.com/erickalv/paises-do-mundo/releases/tag/fontes), conferindo `SHA256SUMS`:
+
+| Arquivo na pasta | Fonte |
+|---|---|
+| `dl/hb/world_ANO.geojson` | [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0), commit fixo |
+| `dl/admin1.geojson` | Natural Earth admin-1 10m (natural-earth-vector, = v5.1.2) |
+| `dl/cliopatria.geojson` | [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) (CC BY 4.0) |
+| `dl/ohm-polys.jsonl` | OpenHistoricalMap (ODbL), polígonos com datas, baixados por overpass em 5/dez/2026 |
+| `dl/reign/` | REIGN (OEF Research): `REIGN_2021_8.csv`, `leader_list_8_21.csv` |
+
+Archigos não está no release (o site bloqueia a sessão): ver `leaders/` para o método sem ele.
+
+Para trocar a versão de uma fonte: mude o commit em `fontes-publicar.sh` e dê push; o workflow "Fontes dos dados" baixa de novo e republica o release. O OHM não tem versão na origem: grave o arquivo novo como `ohm-polys.jsonl.gz` no branch `fontes-ohm` e rode o workflow (Actions → Fontes dos dados → Run workflow).
+
+Arquivo novo em `tools/`: rode `fontes.sh` de novo (só cria os links que faltam). Antes de um build, confira com `ls -la` que nenhum arquivo de `tools/` virou cópia na pasta de trabalho (`sed -i` num link troca o link por cópia).
+
+## Push em main
+
+Duas frentes podem estar publicando ao mesmo tempo, e o build da História leva de 20 a 60 minutos. Para nenhuma perder o trabalho da outra, quem vai publicar dados gerados usa a trava (`trava.sh`, branch `trava` no GitHub):
+
+1. `bash tools/trava.sh pegar "nome da frente"` antes de começar o build que vai ser publicado. Se der `OCUPADA`, siga editando as fontes e tente de novo depois (não compile para publicar).
+2. Com a trava: `git fetch --depth=50 origin main`, rebase dos seus commits (só das fontes, sem os assets gerados), build completo, commit dos assets, `git -c push.negotiate=true push`.
+3. Esperar o CI do APK (`gh run watch`) e então `bash tools/trava.sh soltar`. Solte também se desistir.
+4. Trava com mais de 3 h é de sessão que caiu: `bash tools/trava.sh forcar "nome da frente"`.
+
+Mudança só de código Kotlin, documentação ou `tools/` que não muda os assets não precisa de trava: basta rebase antes do push. No rebase, conflito em arquivo gerado (`history.json`, `hist/`, `leaders.json`, `religion.json`) se resolve gerando de novo, nunca à mão; e confira `religion/rules.txt` por marcas de conflito, que às vezes ficam sem aparecer como conflito.
 
 ## Ordem
 
@@ -26,6 +53,8 @@ Essas fontes não ficam no repositório: baixe de novo numa sessão nova.
 
 | Arquivo | O que faz |
 |---|---|
+| `fontes.sh`, `fontes-publicar.sh`, `package.json`, `requirements.txt` | Preparar a pasta de trabalho e publicar o release `fontes` (ver "Sessão nova"). |
+| `trava.sh` | Trava de push em main (ver "Push em main"). |
 | `hist-modern.mjs` | Unidades de 1946 a 2026, feitas de peças modernas. |
 | `hist-old.mjs` | Eventos antes de 1946: renomeações, bandeiras, fusões, ano a ano. |
 | `hist-early.mjs` | Anos antes de 840 no mapa revisado ano a ano (rodadas por década, de trás para frente, com a Cliopatria, o OpenHistoricalMap e o historical-basemaps; anos da Wikipedia). Vêm por último e vencem no mesmo ano. A régua abre em `OPEN_FROM` (`hist-modern.mjs`); `HIST_OPEN=ano node build-android-assets.mjs PASTA` abre mais anos só para conferir um build local. Os dados (pisos de `perYear`, `hist-gaps.mjs`, `hist-isles.mjs`, `hist-fixes.mjs`) já descem até 700. As chaves `FR Aquitaine` e `FR Septimania` (tiradas de France em `hist-overrides.json`) só existem para a Aquitânia (até 767) e a Septimânia (até 758); depois `hist-fixes.mjs` as junta à França. Depois de mudar `OPEN_FROM`: `religion/gen-religion.py` e os líderes antes de 840. |

@@ -1,0 +1,16 @@
+{
+  "name": "paises-do-mundo-tools",
+  "private": true,
+  "description": "Pacotes npm dos scripts de dados (instalados por fontes.sh)",
+  "dependencies": {
+    "d3-geo": "3.1.2",
+    "earcut": "3.2.4",
+    "flag-icons": "7.6.0",
+    "polylabel": "2.1.0",
+    "topojson-client": "3.1.0",
+    "topojson-server": "3.0.1",
+    "topojson-simplify": "3.0.3",
+    "world-atlas": "2.0.2",
+    "world-countries": "5.1.0"
+  }
+}

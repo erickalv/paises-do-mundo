@@ -1,0 +1,6 @@
+# Python dos scripts de dados (instalado por fontes.sh). shapely 2.2 quebra split_regions.py.
+shapely==2.0.6
+rasterio
+numpy
+scipy
+pillow
