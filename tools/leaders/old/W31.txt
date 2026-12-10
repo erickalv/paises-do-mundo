@@ -1,0 +1,8 @@
+# Onda 31 (10/dez/2026): 1200–1101 a.C. (régua de 10 em 10 anos), en.wikipedia (List of Assyrian kings). Ano de troca = quem reinava em 31/dez.
+ASM|-1243|-1207|Tukulti-Ninurta I|Rei
+ASM|-1207|-1203|Assur-nadin-apli|Rei
+ASM|-1203|-1197|Assur-nirari III|Rei
+ASM|-1197|-1192|Enlil-kudurri-usur|Rei
+ASM|-1192|-1179|Ninurta-apal-Ekur|Rei
+ASM|-1179|-1133|Assur-dan I|Rei
+ASM|-1133|-1114|Assur-resh-ishi I|Rei
