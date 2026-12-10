@@ -1,0 +1,7 @@
+# Onda 34 (10/dez/2026): 1500–1401 a.C. (régua de 10 em 10 anos), en.wikipedia (Eighteenth Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+EGD|-1506|-1493|Tutmés I|Faraó
+EGD|-1493|-1479|Tutmés II|Faraó
+EGD|-1479|-1458|Hatshepsut|Faraó
+EGD|-1458|-1425|Tutmés III|Faraó
+EGD|-1425|-1401|Amenófis II|Faraó
+EGD|-1401|-1391|Tutmés IV|Faraó

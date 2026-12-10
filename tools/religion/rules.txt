@@ -7,172 +7,175 @@
 
 TRA | 1447-1603 | ^Selkups, kets e outros povos do Ob
 # ============================================================ anos antes de 840 (rodadas de dez/2026; vêm antes das outras regras)
+# 1500–1401 a.C.: Hatti, Kizzuwatna, Síria amorita, Canaã, Creta minoica: religiões tradicionais; Índia védica antiga sem classificação (como a védica tardia)
+TRA | -1500--1401 | ^Reino Hitita$|^Kizzuwatna$|^Síria \(reinos amoritas|^Canaã \(cidades-estado|^Canaã costeira \(cidades-estado|^Creta \(civilização minoica\)$
+- | -1500--1101 | ^Norte da Índia \(povos locais e tribos indo-arianas\)$|^Gandara \(tribos indo-arianas\)$|^Punjab \(tribos védicas\)$
 # 1400–1301 a.C.: Mitanni, Assíria vassala, Síria e Egito da dinastia XVIII (Atonismo de Aquenáton fica como tradicional): religiões tradicionais
-TRA | -1400--1301 | ^Reino de Mitanni$|^Hanigalbat|^Assíria \(vassala|^Síria \(Ugarit, Qatna|^Egito \(Novo Império, dinastia XVIII\)$
+TRA | -1500--1301 | ^Reino de Mitanni$|^Hanigalbat|^Assíria \(vassala|^Síria \(Ugarit, Qatna|^Egito \(Novo Império, dinastia XVIII\)$
 # 1300–1201 a.C.: Hanigalbat, Babilônia sob a Assíria, Egito da dinastia XIX: religiões tradicionais
-TRA | -1400--1201 | ^Hanigalbat|^Babilônia \(sob a Assíria|^Egito \(Novo Império, dinastia XIX\)$
+TRA | -1500--1201 | ^Hanigalbat|^Babilônia \(sob a Assíria|^Egito \(Novo Império, dinastia XIX\)$
 # 1200–1101 a.C.: hititas, Síria, cassitas, Canaã e Grécia micênica: religiões tradicionais
-TRA | -1400--951 | ^Império Hitita$|^Síria \(Ugarit|^Síria \(reinos neo-hititas|^Babilônia \(dinastia cassita\)$|^Canaã|^Cidades filisteias e tribos de Canaã$|^Grécia micênica|^Grécia \(período pós-palacial|^Peloponeso \(|^Creta \(micênicos
+TRA | -1500--951 | ^Império Hitita$|^Síria \(Ugarit|^Síria \(reinos neo-hititas|^Babilônia \(dinastia cassita\)$|^Canaã|^Cidades filisteias e tribos de Canaã$|^Grécia micênica|^Grécia \(período pós-palacial|^Peloponeso \(|^Creta \(micênicos
 # 1100–1001 a.C.: Egito, Núbia, Shang, Canaã e nomes genéricos: religiões tradicionais
-TRA | -1400--1 | ^Egito \(Novo Império\)$|^Núbia \(|^Reino de Kush \(Napata\)$|^Canaã \(tribos israelitas\)$|^Cidades filisteias e tribos|^Dinastia Shang$|^Zhou \(vassalo dos Shang\)$|^Japão \(cultura Jōmon\)$|^Planalto iraniano \(Elam|\(cultura dos Campos de Urnas\)$|\(povos trácios\)$|\(povos ilírios\)$|\(povos itálicos\)$|^Etrúria \(cultura protovilanoviana\)$|^Sardenha \(cultura nurágica\)$|^Sicília \(sicanos|^Ilhas Jônicas \(povos gregos\)$|^Epiro \(povos epirotas\)$|^Numídia \(povos líbios\)$|^Gália do Sul \(lígures e outros povos\)$|^Iucatã \(povos maias\)$|^América Central \(povos indígenas\)$|^Shaanxi \(rongs
-TRA | -1400--1 | ^(Assam|Etiópia|Galécia|Goa|Médio Yangtzé|Múrcia|Ponto|Shanxi|Vale do Pó|Valência) \(povos locais\)$
+TRA | -1500--1 | ^Egito \(Novo Império\)$|^Núbia \(|^Reino de Kush \(Napata\)$|^Canaã \(tribos israelitas\)$|^Cidades filisteias e tribos|^Dinastia Shang$|^Zhou \(vassalo dos Shang\)$|^Japão \(cultura Jōmon\)$|^Planalto iraniano \(Elam|\(cultura dos Campos de Urnas\)$|\(povos trácios\)$|\(povos ilírios\)$|\(povos itálicos\)$|^Etrúria \(cultura protovilanoviana\)$|^Sardenha \(cultura nurágica\)$|^Sicília \(sicanos|^Ilhas Jônicas \(povos gregos\)$|^Epiro \(povos epirotas\)$|^Numídia \(povos líbios\)$|^Gália do Sul \(lígures e outros povos\)$|^Iucatã \(povos maias\)$|^América Central \(povos indígenas\)$|^Shaanxi \(rongs
+TRA | -1500--1 | ^(Assam|Etiópia|Galécia|Goa|Médio Yangtzé|Múrcia|Ponto|Shanxi|Vale do Pó|Valência) \(povos locais\)$
 # anos 999–900 a.C.: Assíria média, Babilônia e arameus: religiões tradicionais
-TRA | -1400--700 | ^Assíria \(Império Médio Assírio\)$|^Babilônia$|^Arameus
-TRA | -1400-0 | ^Boêmia \(povos locais\)$|^Britânia \(povos da Idade do Bronze\)$|\(Idade do Bronze nórdica\)$|\(cultura lusaciana\)$|^Frísia \(povos locais\)$|^Java \(povos locais\)$|^Rodes \(cidade|^Tibete \(povos locais\)$|^Timor \(povos locais\)$
+TRA | -1500--700 | ^Assíria \(Império Médio Assírio\)$|^Babilônia$|^Arameus
+TRA | -1500-0 | ^Boêmia \(povos locais\)$|^Britânia \(povos da Idade do Bronze\)$|\(Idade do Bronze nórdica\)$|\(cultura lusaciana\)$|^Frísia \(povos locais\)$|^Java \(povos locais\)$|^Rodes \(cidade|^Tibete \(povos locais\)$|^Timor \(povos locais\)$
 # anos 899–800 a.C.: religiões tradicionais
-TRA | -1400--800 | ^Nairi \(povos|^Urartu$|^Tunísia \(líbios|^Grécia \(Idade das Trevas
+TRA | -1500--800 | ^Nairi \(povos|^Urartu$|^Tunísia \(líbios|^Grécia \(Idade das Trevas
 # anos 799–700 a.C.: religiões tradicionais (assíria, aramaica, fenícia, egípcia, anatólia, latina, chinesa); Judá e Israel: religião israelita antiga (sem classificação)
-TRA | -1400--700 | ^Síria \(reinos arameus|^Fenícia \(cidades|^Egito \(Terceiro Período|^Anatólia \(Frígia, reinos neo|^Bósforo \(trácios\)|^Lácio \(latinos|^Sicília \(sículos|^Sul da Itália \(povos itálicos|^Macedônia \(povos macedônios|^Estepe pôntica \(cimérios|^Vale do Wei|^Qin \(marca
-CHI | -1400--700 | ^Dinastia Zhou Ocidental
-- | -1400--700 | ^Reino de Israel|^Reinos de Israel e Judá|^Samaria \(província assíria\) e Reino de Judá|^Reino de Judá|^Norte da Índia \(reinos védicos|^Gandara \(reinos védicos
+TRA | -1500--700 | ^Síria \(reinos arameus|^Fenícia \(cidades|^Egito \(Terceiro Período|^Anatólia \(Frígia, reinos neo|^Bósforo \(trácios\)|^Lácio \(latinos|^Sicília \(sículos|^Sul da Itália \(povos itálicos|^Macedônia \(povos macedônios|^Estepe pôntica \(cimérios|^Vale do Wei|^Qin \(marca
+CHI | -1500--700 | ^Dinastia Zhou Ocidental
+- | -1500--700 | ^Reino de Israel|^Reinos de Israel e Judá|^Samaria \(província assíria\) e Reino de Judá|^Reino de Judá|^Norte da Índia \(reinos védicos|^Gandara \(reinos védicos
 # anos 699–600 a.C.: religiões tradicionais (assíria, babilônica, egípcia, anatólia, grega, cita); medos sem classificação
-TRA | -1400--600 | ^Império Neoassírio|^Império Neobabilônico$|^Egito \(dinastia|^Anatólia \(Lídia, Frígia|^Bósforo \(trácios|^Líbia \(tribos líbias|^Gália do Sul \(gauleses e lígures|^Estepe pôntica \(citas
-- | -1400--600 | ^Medos, persas e outros povos iranianos
+TRA | -1500--600 | ^Império Neoassírio|^Império Neobabilônico$|^Egito \(dinastia|^Anatólia \(Lídia, Frígia|^Bósforo \(trácios|^Líbia \(tribos líbias|^Gália do Sul \(gauleses e lígures|^Estepe pôntica \(citas
+- | -1500--600 | ^Medos, persas e outros povos iranianos
 # anos 599–500 a.C.: religiões tradicionais (mesopotâmica, egípcia, lídia, grega, romana, púnica); Medos e Aquemênidas sem classificação
-TRA | -1400--500 | ^Urartu$|^Anatólia \(Reino da Lídia|^Império Neobabilônico|^Egito \(dinastia saíta|^Chipre \(reinos locais|^Trácia|^Reino da Macedônia|^Mésia e Trácia|^Reino de Roma$|^Sardenha \(nurágicos|^Sul da Hispânia \(Tartessos|^Grécia \(|^Estepe pôntica \(citas\) e colônias
-- | -1400--500 | ^Império Medo$|^Báctria e Sogdiana \(povos iranianos|^Aracósia e Paropamisadas \(povos|^Gandara \(mahajanapada|^Sind \(reinos locais
-TRA | -1400--1 | ^Japão \(culturas Jōmon
+TRA | -1500--500 | ^Urartu$|^Anatólia \(Reino da Lídia|^Império Neobabilônico|^Egito \(dinastia saíta|^Chipre \(reinos locais|^Trácia|^Reino da Macedônia|^Mésia e Trácia|^Reino de Roma$|^Sardenha \(nurágicos|^Sul da Hispânia \(Tartessos|^Grécia \(|^Estepe pôntica \(citas\) e colônias
+- | -1500--500 | ^Império Medo$|^Báctria e Sogdiana \(povos iranianos|^Aracósia e Paropamisadas \(povos|^Gandara \(mahajanapada|^Sind \(reinos locais
+TRA | -1500--1 | ^Japão \(culturas Jōmon
 # anos 499–400 a.C.: religiões tradicionais (grega, macedônia, egípcia, trácia, cita); China = religião tradicional chinesa
-TRA | -1400--400 | ^Reino da Macedônia \(vassalo|^Grécia \(|^Egito \(Amirteu|^Estepe pôntica \(citas\) e colônias|^Bacia dos Cárpatos \(panônios|^Romanha \(etruscos|^Vale do Pó \(etruscos|^Ceilão \(reinos cingaleses
-- | -1400--400 | ^Punjab \(reinos locais
-CHI | -1400--400 | ^Reino de (Wu|Yue|Chu)$|^Estado de Jin|^Reinos de Zhao, Han e Wei|^Planície Central \(Jin
+TRA | -1500--400 | ^Reino da Macedônia \(vassalo|^Grécia \(|^Egito \(Amirteu|^Estepe pôntica \(citas\) e colônias|^Bacia dos Cárpatos \(panônios|^Romanha \(etruscos|^Vale do Pó \(etruscos|^Ceilão \(reinos cingaleses
+- | -1500--400 | ^Punjab \(reinos locais
+CHI | -1500--400 | ^Reino de (Wu|Yue|Chu)$|^Estado de Jin|^Reinos de Zhao, Han e Wei|^Planície Central \(Jin
 # anos 399–300 a.C.: religiões tradicionais (grega, romana, púnica, celta, egípcia, macedônia); Aquemênidas (zoroastrismo do rei, Estado multirreligioso) e Máurias sem classificação
-TRA | -1400--300 | ^Império de Alexandre|^Reino da Macedônia$|^Egito \(faraós|^Egito \(Ptolomeu|^Anatólia \(sátrapas|^Síria \(sátrapa|^Babilônia \(sátrapas|^Irã \(sátrapas|^Báctria e Sogdiana \(sátrapas|^Paropamisadas|^Domínio de Antígono|^Reino de Antígono|^Chipre \(reinos locais|^Trácia ocidental \(reino odrísio|^Reino Odrísio|^Mésia e Trácia|^Grécia \(|^Epiro \(reino dos molossos|^Cirenaica \(ptolomaica\) e Tripol|^Úmbria \(úmbrios|^Piceno|^Dácia \(getas e dácios\) e citas|^Estepe pôntica \(citas\) e Reino|^Cólquida e Ibéria
-- | -1400--300 | ^Império Aquemênida|^Satrapias indianas|^Média Atropatene|^Armênia \(orôntidas\)$|^Norte da Índia \(|^Gandara e Punjab|^Gujarate e Malwa \(reinos|^Rajastão|^Bengala|^Chhattisgarh|^Decão|^Estepe cazaque \(sacas|^Fujian \(povos|^Minyue|^Yunnan \(povos locais\)$|^Povos nômades da Mongólia|^Donghus
-CHI | -1400--300 | ^Reino de (Qin|Chu|Yue)$|^Reinos de Shu e Ba|^Reinos de Wei
+TRA | -1500--300 | ^Império de Alexandre|^Reino da Macedônia$|^Egito \(faraós|^Egito \(Ptolomeu|^Anatólia \(sátrapas|^Síria \(sátrapa|^Babilônia \(sátrapas|^Irã \(sátrapas|^Báctria e Sogdiana \(sátrapas|^Paropamisadas|^Domínio de Antígono|^Reino de Antígono|^Chipre \(reinos locais|^Trácia ocidental \(reino odrísio|^Reino Odrísio|^Mésia e Trácia|^Grécia \(|^Epiro \(reino dos molossos|^Cirenaica \(ptolomaica\) e Tripol|^Úmbria \(úmbrios|^Piceno|^Dácia \(getas e dácios\) e citas|^Estepe pôntica \(citas\) e Reino|^Cólquida e Ibéria
+- | -1500--300 | ^Império Aquemênida|^Satrapias indianas|^Média Atropatene|^Armênia \(orôntidas\)$|^Norte da Índia \(|^Gandara e Punjab|^Gujarate e Malwa \(reinos|^Rajastão|^Bengala|^Chhattisgarh|^Decão|^Estepe cazaque \(sacas|^Fujian \(povos|^Minyue|^Yunnan \(povos locais\)$|^Povos nômades da Mongólia|^Donghus
+CHI | -1500--300 | ^Reino de (Qin|Chu|Yue)$|^Reinos de Shu e Ba|^Reinos de Wei
 # anos 299–200 a.C.: religiões tradicionais (romana, púnica, grega, celta, ibérica, helenística); Máurias e partos sem classificação (Asoka budista, mas Estado misto); China = religião tradicional chinesa
-TRA | -1400--200 | ^República Romana|^Cartago$|^Etrúria \(cidades|^Gália Cisalpina|^Sul da Itália \(samnitas|^Sicília \(Siracusa|^Córsega \(povos locais\)$|^Ilhas Jônicas \(Corcira|^Ligúria \(lígures|^Vêneto \(vênetos|^Trentino \(récios|^Ístria e Carso|^Iberos do|^Sul da Hispânia \(turdetanos|^Récia e Nórica \(récios e celtas|^Ilíria \(reinos ilírios|^Reino de Lisímaco|^Trácia \(reinos trácios|^Reino do Epiro$|^Peloponeso \(Esparta|^Anatólia \((Reino de Lisímaco|selêucidas, Pérgamo)|^Ponto \(cidades gregas|^Numídia \(massílios|^Mauritânia \(mauros|^Cirenaica \(cidades gregas\) e Tripol|^Chipre \(Demétrio
-- | -1400-839 | ^Costa oriental do Cáspio
-- | -1400--200 | ^Império Máuria$|^Kalinga$|^Reino Parta$|^Cabul \(reis locais|^Kalinga \(reis locais|^Sind \(reinos locais|^Chhattisgarh \(reinos locais|^Bengala \(reinos locais|^Norte do Vietnã \(povos lạc|^Manchúria \(donghus|^Turquestão Oriental \(cidades-estado do Tarim e sacas|^Xiongnus|^Lingnan \(
-CHI | -1400--200 | ^Reino de (Qin|Chu|Yan|Zhao)$|^Reinos de Wei|^Dinastia Qin$|^China \(guerra Chu
+TRA | -1500--200 | ^República Romana|^Cartago$|^Etrúria \(cidades|^Gália Cisalpina|^Sul da Itália \(samnitas|^Sicília \(Siracusa|^Córsega \(povos locais\)$|^Ilhas Jônicas \(Corcira|^Ligúria \(lígures|^Vêneto \(vênetos|^Trentino \(récios|^Ístria e Carso|^Iberos do|^Sul da Hispânia \(turdetanos|^Récia e Nórica \(récios e celtas|^Ilíria \(reinos ilírios|^Reino de Lisímaco|^Trácia \(reinos trácios|^Reino do Epiro$|^Peloponeso \(Esparta|^Anatólia \((Reino de Lisímaco|selêucidas, Pérgamo)|^Ponto \(cidades gregas|^Numídia \(massílios|^Mauritânia \(mauros|^Cirenaica \(cidades gregas\) e Tripol|^Chipre \(Demétrio
+- | -1500-839 | ^Costa oriental do Cáspio
+- | -1500--200 | ^Império Máuria$|^Kalinga$|^Reino Parta$|^Cabul \(reis locais|^Kalinga \(reis locais|^Sind \(reinos locais|^Chhattisgarh \(reinos locais|^Bengala \(reinos locais|^Norte do Vietnã \(povos lạc|^Manchúria \(donghus|^Turquestão Oriental \(cidades-estado do Tarim e sacas|^Xiongnus|^Lingnan \(
+CHI | -1500--200 | ^Reino de (Qin|Chu|Yan|Zhao)$|^Reinos de Wei|^Dinastia Qin$|^China \(guerra Chu
 # anos 199–100 a.C.: religiões tradicionais (romana, grega, púnica, celta, ibérica, iraniana dos partos sem religião de Estado clara)
-TRA | -1400--100 | ^Gália Cisalpina|^Hispânia interior|^Ilhas Baleares \(povos|^Gália do Sul \(Massália|^Reino Ilírio|^Dalmácia \(dálmatas e cidades|^Reino da Macedônia$|^Macedônia \(quatro repúblicas|^Epiro \(Liga|^Grécia \(Liga Etólia|^Liga Aqueia|^Bizâncio \(cidade grega|^Anatólia \((Pérgamo|província romana)|^Reino do Ponto$|^Sofena|^Cartago$|^Cirenaica \(ptolomaica|^Armênia \(orôntidas|^Reinos georgianos \(Cólquida|^Estepe pôntica \(citas|^Albânia caucasiana \(reis locais|^Reino de Sabá|^Reino Greco-Bactriano|^Nanyue|^Âu Lạc|^Minyue|^Reino de Dian|^Gojoseon|^Centro do Vietnã \(cultura
-TRA | -1400-499 | ^Povos da Sibéria oriental$|^Sofena \(reino\)
-- | -1400--100 | ^Norte da Índia \(Império (Máuria|Shunga)|^Gujarate e Malwa \(reinos locais|^Decão \(reinos locais|^Vietnã \(Jiaozhou
+TRA | -1500--100 | ^Gália Cisalpina|^Hispânia interior|^Ilhas Baleares \(povos|^Gália do Sul \(Massália|^Reino Ilírio|^Dalmácia \(dálmatas e cidades|^Reino da Macedônia$|^Macedônia \(quatro repúblicas|^Epiro \(Liga|^Grécia \(Liga Etólia|^Liga Aqueia|^Bizâncio \(cidade grega|^Anatólia \((Pérgamo|província romana)|^Reino do Ponto$|^Sofena|^Cartago$|^Cirenaica \(ptolomaica|^Armênia \(orôntidas|^Reinos georgianos \(Cólquida|^Estepe pôntica \(citas|^Albânia caucasiana \(reis locais|^Reino de Sabá|^Reino Greco-Bactriano|^Nanyue|^Âu Lạc|^Minyue|^Reino de Dian|^Gojoseon|^Centro do Vietnã \(cultura
+TRA | -1500-499 | ^Povos da Sibéria oriental$|^Sofena \(reino\)
+- | -1500--100 | ^Norte da Índia \(Império (Máuria|Shunga)|^Gujarate e Malwa \(reinos locais|^Decão \(reinos locais|^Vietnã \(Jiaozhou
 # anos 99 a.C.–1 a.C. (negativos): religiões tradicionais (romana, grega, egípcia, celta, trácia, dácia, berbere)
-TRA | -1400-0 | ^República Romana|^Gália \(povos gauleses|^Récia e Nórica \(récios|^Galécia \(galaicos|^Ilírico interior|^Mésia e Trácia|^Reino da Numídia|^Reino da Mauritânia$|^Cirenaica \(cidades|^Creta \(cidades|^Reino Ptolemaico|^Império Selêucida|^Reino da Armênia \((artáxidas|Tigranes)|^Reino da Dácia \(Burebista|^Dácia \(getas|^Boêmia \(boios|^Morávia \(celtas|^Bacia dos Cárpatos \(celtas|^Bacia dos Cárpatos \(Panônia romana, dácios
-TRA | -1400-394 | ^Rodes \(república aliada|^Ezo \(cultura|^Sacalina \(povos locais|^Bornéu do norte \(povos|^Catar \(tribos|^Costa do Golfo Pérsico \(tribos|^Manipur \(meiteis
-TRA | -1400-699 | ^Costa oriental africana \(povos locais|^Zanzibar e Pemba \(povos locais|^Costa de Moçambique \(povos locais
-CHI | -1400-0 | ^Dinastia Han Ocidental
-- | -1400-839 | ^Goa \(reinos locais|^Polinésia oriental \(povoamento|^Rinan \(comandaria|^Niue \(desabitada|^Ilhas Faroé \(desabitadas|^Turquestão Oriental \(cidades-estado do Tarim, sob|^Norte da Índia \(indo-gregos|^Coreia \(comandarias chinesas, Buyeo|^Manchúria \(Buyeo e outros|^Etiópia \(reinos pré-axumitas|^Camboja \(povos locais|^Costa dos Mosquitos \(povos indígenas|^Curilas do Norte \(povos locais
+TRA | -1500-0 | ^República Romana|^Gália \(povos gauleses|^Récia e Nórica \(récios|^Galécia \(galaicos|^Ilírico interior|^Mésia e Trácia|^Reino da Numídia|^Reino da Mauritânia$|^Cirenaica \(cidades|^Creta \(cidades|^Reino Ptolemaico|^Império Selêucida|^Reino da Armênia \((artáxidas|Tigranes)|^Reino da Dácia \(Burebista|^Dácia \(getas|^Boêmia \(boios|^Morávia \(celtas|^Bacia dos Cárpatos \(celtas|^Bacia dos Cárpatos \(Panônia romana, dácios
+TRA | -1500-394 | ^Rodes \(república aliada|^Ezo \(cultura|^Sacalina \(povos locais|^Bornéu do norte \(povos|^Catar \(tribos|^Costa do Golfo Pérsico \(tribos|^Manipur \(meiteis
+TRA | -1500-699 | ^Costa oriental africana \(povos locais|^Zanzibar e Pemba \(povos locais|^Costa de Moçambique \(povos locais
+CHI | -1500-0 | ^Dinastia Han Ocidental
+- | -1500-839 | ^Goa \(reinos locais|^Polinésia oriental \(povoamento|^Rinan \(comandaria|^Niue \(desabitada|^Ilhas Faroé \(desabitadas|^Turquestão Oriental \(cidades-estado do Tarim, sob|^Norte da Índia \(indo-gregos|^Coreia \(comandarias chinesas, Buyeo|^Manchúria \(Buyeo e outros|^Etiópia \(reinos pré-axumitas|^Camboja \(povos locais|^Costa dos Mosquitos \(povos indígenas|^Curilas do Norte \(povos locais
 # anos 1–99: Roma (religião romana tradicional), dácios, bretões e germânicos com religiões tradicionais; Xin e Han como as dinastias
 # chinesas seguintes; xiongnus, iuechis e indo-citas sem religião de Estado clara
-TRA | -1400-99 | ^Império Romano|^Britânia \(reinos e tribos dos bretões|^Gales \(tribos dos bretões|^Dácia e sármatas|^Reino da Mauritânia|^Sudoeste da Germânia|^Baixa Saxônia|^Holstein \(povos|^Frísia \(frísios e outros|^Baixo Reno e Vestfália \(povos
-CHI | -1400-99 | ^Dinastia Han|^Dinastia Xin|^China \(guerra civil após|^Chengjia
-TRA | -1400-499 | ^Baixa Saxônia \(queruscos|^Holstein \(povos germânicos|^Frísia \(frísios e outros|^Baixo Reno e Vestfália \(povos|^Dinamarca \(anglos, jutos|^Xianbeis e wuhuans
-HB | -1400-549 | ^Camboja \(Funan\)
+TRA | -1500-99 | ^Império Romano|^Britânia \(reinos e tribos dos bretões|^Gales \(tribos dos bretões|^Dácia e sármatas|^Reino da Mauritânia|^Sudoeste da Germânia|^Baixa Saxônia|^Holstein \(povos|^Frísia \(frísios e outros|^Baixo Reno e Vestfália \(povos
+CHI | -1500-99 | ^Dinastia Han|^Dinastia Xin|^China \(guerra civil após|^Chengjia
+TRA | -1500-499 | ^Baixa Saxônia \(queruscos|^Holstein \(povos germânicos|^Frísia \(frísios e outros|^Baixo Reno e Vestfália \(povos|^Dinamarca \(anglos, jutos|^Xianbeis e wuhuans
+HB | -1500-549 | ^Camboja \(Funan\)
 HIN | 358-668 | ^Java \(Tarumanagara
-- | -1400-599 | ^Kalinga \(chefes locais|^Rajastão \(reinos locais|^Yunnan \(povos locais e comandarias
-- | -1400-99 | ^Império Xiongnu|^Xiongnus|^Báctria e Sogdiana \(iuechis|^Gujarate e Malwa \(indo-citas|^Norte da Índia \(indo-|^Revolta das irmãs|^Turquestão Oriental \(cidades-estado
+- | -1500-599 | ^Kalinga \(chefes locais|^Rajastão \(reinos locais|^Yunnan \(povos locais e comandarias
+- | -1500-99 | ^Império Xiongnu|^Xiongnus|^Báctria e Sogdiana \(iuechis|^Gujarate e Malwa \(indo-citas|^Norte da Índia \(indo-|^Revolta das irmãs|^Turquestão Oriental \(cidades-estado
 # anos 100–199 e correções de conversão: Armênia cristã desde c. 301, Ibéria (Geórgia) c. 337, Axum com Ezana c. 330, Himiar
 # monoteísta/judaico c. 380, Goguryeo budista em 372, Irlanda depois de Patrício (c. 432), pictos depois de Columba (563),
 # anglo-saxões a partir de 597 (Christianization of Armenia/Iberia, Ezana of Axum, Himyarite Kingdom, Buddhism in Korea,
 # Christianisation of Anglo-Saxon England)
-TRA | -1400-199 | ^Império Romano|^Dácia \(Decébalo|^Caledônia
-- | -1400-199 | ^Império Parta
-CHI | -1400-199 | ^Dinastia Han Oriental
-TRA | -1400-300 | ^Reino da Armênia
-TRA | -1400-336 | ^Reinos georgianos
-TRA | -1400-329 | ^Reino de Axum
-TRA | -1400-379 | ^Reino de Himiar
-TRA | -1400-371 | ^Três Reinos da Coreia|^Coreia \(Goguryeo, Samhan|^Manchúria \(Buyeo
-TRA | -1400-431 | ^Irlanda \(reinos gaélicos
-TRA | -1400-562 | ^Caledônia|^Reino dos Pictos
-TRA | -1400-599 | ^Inglaterra \(reinos anglo-saxões|^Britânia \(romano-bretões e anglo
+TRA | -1500-199 | ^Império Romano|^Dácia \(Decébalo|^Caledônia
+- | -1500-199 | ^Império Parta
+CHI | -1500-199 | ^Dinastia Han Oriental
+TRA | -1500-300 | ^Reino da Armênia
+TRA | -1500-336 | ^Reinos georgianos
+TRA | -1500-329 | ^Reino de Axum
+TRA | -1500-379 | ^Reino de Himiar
+TRA | -1500-371 | ^Três Reinos da Coreia|^Coreia \(Goguryeo, Samhan|^Manchúria \(Buyeo
+TRA | -1500-431 | ^Irlanda \(reinos gaélicos
+TRA | -1500-562 | ^Caledônia|^Reino dos Pictos
+TRA | -1500-599 | ^Inglaterra \(reinos anglo-saxões|^Britânia \(romano-bretões e anglo
 # anos 200–299: Roma, Gália e Palmira com a religião romana tradicional; partos sem religião de Estado clara; Sassânidas
 # zoroastristas (sem código aqui); Han, Wei, Shu e Wu como as dinastias chinesas seguintes
-TRA | -1400-299 | ^Império Romano|^Império Gálico|^Império de Palmira|^Dácios livres|^Hesse \(catos
-- | -1400-299 | ^Império Parta|^Pérsia \(Ardashir|^Armênia \(Império Sassânida|^Albânia caucasiana \(reis|^Império Cuchano|^Norte da Índia \(cuchanes|^Corásmia \(reis|^Estepe cazaque \(cangjus|^Qinghai|^Liaodong \(clã|^Bacia dos Cárpatos \(Panônia e Dácia
-HIN | -1400-299 | ^Império Satavahana
-CHI | -1400-299 | ^Dinastia Han Oriental|^Cao Wei|^Shu|^Wu (Oriental|\(Sun)
+TRA | -1500-299 | ^Império Romano|^Império Gálico|^Império de Palmira|^Dácios livres|^Hesse \(catos
+- | -1500-299 | ^Império Parta|^Pérsia \(Ardashir|^Armênia \(Império Sassânida|^Albânia caucasiana \(reis|^Império Cuchano|^Norte da Índia \(cuchanes|^Corásmia \(reis|^Estepe cazaque \(cangjus|^Qinghai|^Liaodong \(clã|^Bacia dos Cárpatos \(Panônia e Dácia
+HIN | -1500-299 | ^Império Satavahana
+CHI | -1500-299 | ^Dinastia Han Oriental|^Cao Wei|^Shu|^Wu (Oriental|\(Sun)
 # anos 300–399: religião romana tradicional até Constantino (Milvio, 312); cristianismo depois, salvo Juliano (361–363);
 # Teodósio I faz do cristianismo niceno a religião do Estado (Édito de Tessalônica, 380); Armênia cristã desde c. 301
 # (Constantine the Great and Christianity, Julian (emperor), Edict of Thessalonica, Christianization of Armenia)
-TRA | -1400-311 | ^Império Romano
+TRA | -1500-311 | ^Império Romano
 TRA | 361-362 | ^Império Romano
 CRI | 312-394 | ^Império Romano
-MIA | -1400-386 | ^Reino da Armênia \(arsácidas
-TRA | -1400-399 | ^Francos \(fora|^Turíngia \(hermúnduros|^Godos \(|^Estepe pôntica \(alanos|^Hunos$|^Bacia dos Cárpatos \(Panônia romana|^Mongólia \(xianbeis
-- | -1400-399 | ^Tocaristão e Sogdiana|^Cabul e Zabulistão \((cuchano|quidaritas\))|^Turquestão Oriental \(cidades-oásis\)|^Bengala \(reinos locais|^Sátrapas Ocidentais|^Liaodong \(xianbeis
-HIN | -1400-399 | ^Norte da Índia \(Guptas, cuchanes
-CHI | -1400-399 | ^Dinastia Jin|^China setentrional|^Han Zhao|^Zhao Posterior|^Yan (Anterior|Posterior)|^Qin (Anterior|Posterior)|^Liang Anterior|^Cheng Han
-TRA | -1400-349 | ^Reino de Kush
-TRA | -1400-499 | ^Alto Volga \(merianos|^Lituânia e Bielorrússia \(tribos|^Novgorod \(povos fínicos|^Polônia \(povos germânicos|^Severia \(povos|^Terras germânicas entre|^Volínia e Galícia oriental \(povos|^Pequena Polônia \(povos|^Dinamarca \(jutos|^Boêmia \(marcomanos|^Smolensk \(povos|^Minsk \(povos|^Riazã e Murom \(povos fínicos|^Silésia \(povos|^Morávia \(quados|^Pomerélia \(povos|^Mecklemburgo \(povos|^Pomerânia \(rúgios|^Schleswig \(anglos|^Wagria \(povos|^Ucrânia ocidental \(povos
-- | -1400-799 | ^Núbia \(reinos pós|^Vale do Senegal \(povos
+MIA | -1500-386 | ^Reino da Armênia \(arsácidas
+TRA | -1500-399 | ^Francos \(fora|^Turíngia \(hermúnduros|^Godos \(|^Estepe pôntica \(alanos|^Hunos$|^Bacia dos Cárpatos \(Panônia romana|^Mongólia \(xianbeis
+- | -1500-399 | ^Tocaristão e Sogdiana|^Cabul e Zabulistão \((cuchano|quidaritas\))|^Turquestão Oriental \(cidades-oásis\)|^Bengala \(reinos locais|^Sátrapas Ocidentais|^Liaodong \(xianbeis
+HIN | -1500-399 | ^Norte da Índia \(Guptas, cuchanes
+CHI | -1500-399 | ^Dinastia Jin|^China setentrional|^Han Zhao|^Zhao Posterior|^Yan (Anterior|Posterior)|^Qin (Anterior|Posterior)|^Liang Anterior|^Cheng Han
+TRA | -1500-349 | ^Reino de Kush
+TRA | -1500-499 | ^Alto Volga \(merianos|^Lituânia e Bielorrússia \(tribos|^Novgorod \(povos fínicos|^Polônia \(povos germânicos|^Severia \(povos|^Terras germânicas entre|^Volínia e Galícia oriental \(povos|^Pequena Polônia \(povos|^Dinamarca \(jutos|^Boêmia \(marcomanos|^Smolensk \(povos|^Minsk \(povos|^Riazã e Murom \(povos fínicos|^Silésia \(povos|^Morávia \(quados|^Pomerélia \(povos|^Mecklemburgo \(povos|^Pomerânia \(rúgios|^Schleswig \(anglos|^Wagria \(povos|^Ucrânia ocidental \(povos
+- | -1500-799 | ^Núbia \(reinos pós|^Vale do Senegal \(povos
 # anos 400–499: Roma cristã (ocidente latino católico, oriente ortodoxo, como Bizâncio); Clóvis batizado c. 496–508 (Clovis I);
 # hunos e alamanos pagãos; Odoacro ariano; Guptas hindus (Gupta Empire)
-CAT | -1400-499 | ^Império Romano do Ocidente|^Domínio de Soissons|^Dalmácia \(Marcelino|^Armórica
-ORT | -1400-499 | ^Império Romano do Oriente|^Chipre \(Império Romano
-TRA | -1400-495 | ^Reino dos Francos \(Clóvis I|^Francos sálios
-TRA | -1400-499 | ^Hunos|^Império Huno|^Valáquia \(povos germânicos|^Estepe pôntica \(hunos
-- | -1400-499 | ^Reino de Odoacro|^Hispânia \(vândalos|^Magrebe central \(vândalos|^Reino Quidarita|^Cabul e Zabulistão \(quidaritas|^Caxemira \(reis locais|^Britânia \(romano|^Récia e Nórica
-HIN | -1400-499 | ^Império Gupta|^Sind \(reinos locais
-TRA | -1400-839 | ^Costa do Peru \(|^Andes centrais \(povos
+CAT | -1500-499 | ^Império Romano do Ocidente|^Domínio de Soissons|^Dalmácia \(Marcelino|^Armórica
+ORT | -1500-499 | ^Império Romano do Oriente|^Chipre \(Império Romano
+TRA | -1500-495 | ^Reino dos Francos \(Clóvis I|^Francos sálios
+TRA | -1500-499 | ^Hunos|^Império Huno|^Valáquia \(povos germânicos|^Estepe pôntica \(hunos
+- | -1500-499 | ^Reino de Odoacro|^Hispânia \(vândalos|^Magrebe central \(vândalos|^Reino Quidarita|^Cabul e Zabulistão \(quidaritas|^Caxemira \(reis locais|^Britânia \(romano|^Récia e Nórica
+HIN | -1500-499 | ^Império Gupta|^Sind \(reinos locais
+TRA | -1500-839 | ^Costa do Peru \(|^Andes centrais \(povos
 - | 700-704 | ^Tocaristão \(iabgus
-CHI | -1400-499 | ^Dinastia (Jin Oriental|Liu Song)|^Chu \(Huan|^Qin Posterior|^Xia \(Helian|^Shu Ocidental|^Gansu \(Liang
+CHI | -1500-499 | ^Dinastia (Jin Oriental|Liu Song)|^Chu \(Huan|^Qin Posterior|^Xia \(Helian|^Shu Ocidental|^Gansu \(Liang
 # anos 500–599: ostrogodos, vândalos, gépidas, lombardos e visigodos (até Recaredo, 587) arianos, sem código próprio (Arianism;
 # Third Council of Toledo); burgúndios católicos desde Sigismundo (516); suevos católicos c. 560 (Kingdom of the Suebi); Himiar
 # com reis judeus (Himyarite Kingdom); Axum e Abraha cristãos miafisitas; ocidente latino sob Bizâncio católico como acima
-- | -1400-599 | ^Reino Ostrogodo|^Itália \(Guerra Gótica|^Sul da Itália \(Reino Ostrogodo|^Reino dos Vândalos|^Panônia e Dácia|^Reino dos Lombardos|^Récia e Nórica|^Nórica|^Carníola \(lombardos|^Império Heftalita|^Tocaristão|^Cabul e Zabulistão \(hunos|^Caxemira \(hunos|^Turquestão Oriental|^Vietnã \(Jiaozhou
-- | -1400-586 | ^Reino Visigodo
-- | -1400-601 | ^Vạn Xuân
-- | -1400-515 | ^Reino dos Burgúndios
+- | -1500-599 | ^Reino Ostrogodo|^Itália \(Guerra Gótica|^Sul da Itália \(Reino Ostrogodo|^Reino dos Vândalos|^Panônia e Dácia|^Reino dos Lombardos|^Récia e Nórica|^Nórica|^Carníola \(lombardos|^Império Heftalita|^Tocaristão|^Cabul e Zabulistão \(hunos|^Caxemira \(hunos|^Turquestão Oriental|^Vietnã \(Jiaozhou
+- | -1500-586 | ^Reino Visigodo
+- | -1500-601 | ^Vạn Xuân
+- | -1500-515 | ^Reino dos Burgúndios
 CAT | 516-533 | ^Reino dos Burgúndios
-- | -1400-559 | ^Reino Suevo
+- | -1500-559 | ^Reino Suevo
 CAT | 560-584 | ^Reino Suevo
-CAT | -1400-599 | ^Itália \(Império Bizantino|^África \(prefeitura pretoriana|^Reinos francos \(filhos
-TRA | -1400-599 | ^Reino da Turíngia|^Alamânia \(alamanos|^Valáquia \(esclavenos|^Estepe pôntica|^Canato Rourano|^Primeiro Canato Turco
-HIN | -1400-599 | ^Norte da Índia \(Guptas tardios|^Decão \(Vakatakas|^Sul da Índia \(Pallavas, Kadambas|^Bengala \(Guptas tardios
-JUD | -1400-524 | ^Reino de Himiar
-MIA | -1400-839 | ^Iêmen \((Reino de Axum|Abraha)|^Reino de Axum
-CHI | -1400-599 | ^Dinastia (Qi do Sul|Liang|Chen|Wei do Norte|Wei Oriental|Wei Ocidental|Qi do Norte|Zhou do Norte)|^Liang Ocidental
+CAT | -1500-599 | ^Itália \(Império Bizantino|^África \(prefeitura pretoriana|^Reinos francos \(filhos
+TRA | -1500-599 | ^Reino da Turíngia|^Alamânia \(alamanos|^Valáquia \(esclavenos|^Estepe pôntica|^Canato Rourano|^Primeiro Canato Turco
+HIN | -1500-599 | ^Norte da Índia \(Guptas tardios|^Decão \(Vakatakas|^Sul da Índia \(Pallavas, Kadambas|^Bengala \(Guptas tardios
+JUD | -1500-524 | ^Reino de Himiar
+MIA | -1500-839 | ^Iêmen \((Reino de Axum|Abraha)|^Reino de Axum
+CHI | -1500-599 | ^Dinastia (Qi do Sul|Liang|Chen|Wei do Norte|Wei Oriental|Wei Ocidental|Qi do Norte|Zhou do Norte)|^Liang Ocidental
 ORT | 600-839 | ^Albânia \(Dirráquio
 TRA | 600-839 | ^Bósnia \(eslavos
 # Uigures: maniqueísmo religião do Estado desde Bögü Qaghan (762) (Uyghur Khaganate); Tibete: budismo religião do Estado
 # com Trisong Detsen (779) (Trisong Detsen); Mojmir e os morávios batizados em 831 (Great Moravia); Chenla: hinduísmo e
 # budismo (Chenla); xás turcos e zumbis: budismo, hinduísmo e o culto de Zun (Turk Shahis), sem classificação.
-ORT | -1400-839 | ^Creta \(disputada entre bizantinos
-CAT | -1400-839 | ^Império Carolíngio|^Reino dos Francos|^Pamplona \(bascos|^Sardenha \(arcontado
-TRA | -1400-839 | ^Holstein \((obotritas|saxões)
-- | -1400-869 | ^Cabul e Zabulistão|^Pamir \(povos locais|^Iêmen \(governadores abássidas
+ORT | -1500-839 | ^Creta \(disputada entre bizantinos
+CAT | -1500-839 | ^Império Carolíngio|^Reino dos Francos|^Pamplona \(bascos|^Sardenha \(arcontado
+TRA | -1500-839 | ^Holstein \((obotritas|saxões)
+- | -1500-869 | ^Cabul e Zabulistão|^Pamir \(povos locais|^Iêmen \(governadores abássidas
 - | 762-839 | ^Canato Uigur
-TRA | -1400-761 | ^Canato Uigur
+TRA | -1500-761 | ^Canato Uigur
 BUD | 779-839 | ^Império Tibetano
-- | -1400-778 | ^Império Tibetano
-HB | -1400-801 | ^Camboja \(reinos de Chenla
+- | -1500-778 | ^Império Tibetano
+HB | -1500-801 | ^Camboja \(reinos de Chenla
 CAT | 831-832 | ^Morávia \(morávios
-TRA | -1400-830 | ^Morávia \(morávios
-HIN | -1400-821 | ^Norte da Índia \(xás turcos
-SUN | -1400-839 | ^Sind \(governadores abássidas
+TRA | -1500-830 | ^Morávia \(morávios
+HIN | -1500-821 | ^Norte da Índia \(xás turcos
+SUN | -1500-839 | ^Sind \(governadores abássidas
 # anos 700–799: francos, lombardos, visigodos, Bizâncio na Itália e Carantânia cristãos (Christianization of the Franks etc.;
 # Carantânia batizada desde c. 750, Christianization of Carantania); frísios, saxões, ávaros e búlgaros pagãos; omíadas sunitas
-CAT | -1400-799 | ^Reino dos Francos|^Ducado da Alamânia|^Ducado da Baviera \(Agilolfingos|^Bretanha \(reinos bretões|^Ducado da Aquitânia|^Septimânia|^Reino dos Lombardos|^Córsega \(Império Bizantino|^Ducado de Espoleto \(lombardo|^Exarcado de Ravena|^Ducado de Roma|^Reino Visigodo|^Tudmir|^Galícia, Astúrias e Cantábria|^Centro e norte de Portugal
+CAT | -1500-799 | ^Reino dos Francos|^Ducado da Alamânia|^Ducado da Baviera \(Agilolfingos|^Bretanha \(reinos bretões|^Ducado da Aquitânia|^Septimânia|^Reino dos Lombardos|^Córsega \(Império Bizantino|^Ducado de Espoleto \(lombardo|^Exarcado de Ravena|^Ducado de Roma|^Reino Visigodo|^Tudmir|^Galícia, Astúrias e Cantábria|^Centro e norte de Portugal
 CAT | 750-787 | ^Carantânia
-TRA | -1400-749 | ^Carantânia
-TRA | -1400-799 | ^Frísia \(frísios|^Saxônia \(saxões|^Canato Ávaro|^Segundo Canato Turco
-TRA | -1400-839 | ^Cidades-estado mesoamericanas
-- | -1400-836 | ^Macedônia \(esclavínias
-- | -1400-800 | ^Baixo Reno \(francos\) e Vestfália|^Carníola \(eslavos\) e Ístria|^Croácia Panônica|^Catalunha \(disputada|^Macedônia \(esclavínias|^Iêmen \(governadores omíadas|^Sogdiana|^Sind \(conquista omíada|^Ifríquia \(carijitas|^Magrebe central \(tribos berberes|^Marrocos \((tribos berberes|berguatas)|^Turquestão Oriental \(Protetorado|^Turquestão Oriental \(Anxi|^Liaodong \(Protetorado|^Yunnan \(seis zhaos|^Bengala \(reinos locais|^Java \(Kalingga|^Malwa \(reinos locais
-SUN | -1400-799 | ^Al-Andalus|^Egito \(Califado Omíada|^Califado Omíada|^Iraque \(Califado Omíada|^Pérsia \((Califado Omíada|revolução abássida)|^Transoxiana \((Califado Omíada|disputada entre omíadas|revolução abássida)|^Sind \(governadores omíadas|^Ifríquia \((Califado Omíada|fihridas|Califado Abássida)|^Marrocos \(Califado Omíada
-CHI | -1400-799 | ^Dinastia Zhou \(Wu Zetian|^Yan \(rebelião de An Lushan|^Gansu e Ningxia \(dinastia Tang
-HIN | -1400-799 | ^Sind \(dinastia Chach|^Norte da Índia \(xás turcos em Gandara; Kanauj|^Decão \(Chalukyas de Badami|^Sul da Índia \(Chalukyas, Pallavas
-BUD | -1400-839 | ^Srivijaya$
-- | -1400-839 | ^Planalto Shan \(povos locais|^Estepe cazaque e Sibéria ocidental \(povos turcos
-SUN | -1400-839 | ^Alta Mesopotâmia \(Califado|^Arrã e Shirvan \(Califado
+TRA | -1500-749 | ^Carantânia
+TRA | -1500-799 | ^Frísia \(frísios|^Saxônia \(saxões|^Canato Ávaro|^Segundo Canato Turco
+TRA | -1500-839 | ^Cidades-estado mesoamericanas
+- | -1500-836 | ^Macedônia \(esclavínias
+- | -1500-800 | ^Baixo Reno \(francos\) e Vestfália|^Carníola \(eslavos\) e Ístria|^Croácia Panônica|^Catalunha \(disputada|^Macedônia \(esclavínias|^Iêmen \(governadores omíadas|^Sogdiana|^Sind \(conquista omíada|^Ifríquia \(carijitas|^Magrebe central \(tribos berberes|^Marrocos \((tribos berberes|berguatas)|^Turquestão Oriental \(Protetorado|^Turquestão Oriental \(Anxi|^Liaodong \(Protetorado|^Yunnan \(seis zhaos|^Bengala \(reinos locais|^Java \(Kalingga|^Malwa \(reinos locais
+SUN | -1500-799 | ^Al-Andalus|^Egito \(Califado Omíada|^Califado Omíada|^Iraque \(Califado Omíada|^Pérsia \((Califado Omíada|revolução abássida)|^Transoxiana \((Califado Omíada|disputada entre omíadas|revolução abássida)|^Sind \(governadores omíadas|^Ifríquia \((Califado Omíada|fihridas|Califado Abássida)|^Marrocos \(Califado Omíada
+CHI | -1500-799 | ^Dinastia Zhou \(Wu Zetian|^Yan \(rebelião de An Lushan|^Gansu e Ningxia \(dinastia Tang
+HIN | -1500-799 | ^Sind \(dinastia Chach|^Norte da Índia \(xás turcos em Gandara; Kanauj|^Decão \(Chalukyas de Badami|^Sul da Índia \(Chalukyas, Pallavas
+BUD | -1500-839 | ^Srivijaya$
+- | -1500-839 | ^Planalto Shan \(povos locais|^Estepe cazaque e Sibéria ocidental \(povos turcos
+SUN | -1500-839 | ^Alta Mesopotâmia \(Califado|^Arrã e Shirvan \(Califado
 # anos 600–699: Pérsia sassânida zoroastrista (sem classificação aqui); Califado Ortodoxo sunita; ocidente latino sob Bizâncio
 # católico como os francos; Coreia dos Três Reinos budista (Buddhism in Korea)
-- | -1400-699 | ^Império Sassânida|^Pérsia \(conquista árabe|^Iêmen \(província sassânida|^Hejaz \(Maomé em Medina|^Albânia caucasiana|^Tocaristão|^Cabul e Zabulistão \(reinos locais|^Ifríquia \((disputada|Kusaila)|^Magrebe central \(reinos berberes|^Mongólia \(Protetorado de Anbei|^Turquestão Oriental \((cidades-oásis|disputado)|^Tibete \(Yarlung|^Tuyuhun|^Goguryeo e povos mohe|^Manchúria \(Protetorado de Andong|^Liaodong \(Goguryeo|^Vietnã \(Jiaozhou|^Sind \(dinastia Rai|^Síria \(conquista árabe|^Egito \(conquista árabe|^Iraque \(conquista árabe
-SUN | -1400-699 | Califado Ortodoxo|^Arábia \(Estado de Maomé|^Iêmen \(governador persa convertido|^Iraque \((Califado Omíada|segunda fitna)|^Hejaz \(Ibn al-Zubayr
-TRA | -1400-699 | ^Hejaz \(tribos árabes|^Mésia \(tribos eslavas|^Valáquia \(eslavos e ávaros|^Estepe pôntica|^Antiga Grande Bulgária|^Severianos$|^Médio Volga|^Canato Turco Oriental|^Xueyantuo|^Lago Chade
-CAT | -1400-699 | ^Reinos francos|^Exarcado da África|^Spania|^Ligúria \(Império Bizantino|^Venécia marítima
-MIA | -1400-699 | ^Armênia \((partilhada|disputada)
-ORT | -1400-699 | ^Reinos georgianos
-CHI | -1400-699 | ^Dinastia Sui|^Gansu e Ningxia \(dinastia Sui
-BUD | -1400-699 | ^Três Reinos da Coreia|^Coreia \(Silla
-HIN | -1400-699 | ^Norte da Índia \((reinos sucessores|Império de Harsha|reinos locais)|^Bengala \(Reino de Gauda
-HB | -1400-626 | ^Camboja \(Funan e Chenla
-- | -1400-697 | ^Laos \(povos locais|^Norte da Tailândia \(povos locais
-ORT | -1400-648 | ^Chipre \(Império Bizantino
+- | -1500-699 | ^Império Sassânida|^Pérsia \(conquista árabe|^Iêmen \(província sassânida|^Hejaz \(Maomé em Medina|^Albânia caucasiana|^Tocaristão|^Cabul e Zabulistão \(reinos locais|^Ifríquia \((disputada|Kusaila)|^Magrebe central \(reinos berberes|^Mongólia \(Protetorado de Anbei|^Turquestão Oriental \((cidades-oásis|disputado)|^Tibete \(Yarlung|^Tuyuhun|^Goguryeo e povos mohe|^Manchúria \(Protetorado de Andong|^Liaodong \(Goguryeo|^Vietnã \(Jiaozhou|^Sind \(dinastia Rai|^Síria \(conquista árabe|^Egito \(conquista árabe|^Iraque \(conquista árabe
+SUN | -1500-699 | Califado Ortodoxo|^Arábia \(Estado de Maomé|^Iêmen \(governador persa convertido|^Iraque \((Califado Omíada|segunda fitna)|^Hejaz \(Ibn al-Zubayr
+TRA | -1500-699 | ^Hejaz \(tribos árabes|^Mésia \(tribos eslavas|^Valáquia \(eslavos e ávaros|^Estepe pôntica|^Antiga Grande Bulgária|^Severianos$|^Médio Volga|^Canato Turco Oriental|^Xueyantuo|^Lago Chade
+CAT | -1500-699 | ^Reinos francos|^Exarcado da África|^Spania|^Ligúria \(Império Bizantino|^Venécia marítima
+MIA | -1500-699 | ^Armênia \((partilhada|disputada)
+ORT | -1500-699 | ^Reinos georgianos
+CHI | -1500-699 | ^Dinastia Sui|^Gansu e Ningxia \(dinastia Sui
+BUD | -1500-699 | ^Três Reinos da Coreia|^Coreia \(Silla
+HIN | -1500-699 | ^Norte da Índia \((reinos sucessores|Império de Harsha|reinos locais)|^Bengala \(Reino de Gauda
+HB | -1500-626 | ^Camboja \(Funan e Chenla
+- | -1500-697 | ^Laos \(povos locais|^Norte da Tailândia \(povos locais
+ORT | -1500-648 | ^Chipre \(Império Bizantino
 # caquetíos antes dos espanhóis (antes casavam com a regra protestante de Curaçao)
 TRA | * | \(caquetíos\)
 
@@ -195,32 +198,32 @@ CRI | 1966-2026 | ^Guiana$
 CRI | * | ^Granada \(britânica|^Belize$|^Palau$|^Polinésia Francesa$|Estabelecimentos Franceses da Oceania|^Samoa Americana$|^Samoa Ocidental|^Fiji$|^Nauru$|^Países Baixos Caribenhos$|^Sint Maarten$|^Ilhas Malvinas$|^Trinidad e Tobago|^Guiana$|^Suriname$|^Bielorrússia$|^Sudão do Sul$
 CRI | 1946-2026 | ^Granada$|^Honduras$|^Guatemala$
 - | * | ^Granada$|^Fiji \(
-TRA | -1400-1844 | ^Tonga$
+TRA | -1500-1844 | ^Tonga$
 PROT | * | Transvaal|Estado Livre de Orange|República de Natália|^Tonga$|Reino de Tonga
-TRA | -1400-1845 | ^Niue$
+TRA | -1500-1845 | ^Niue$
 PROT | 1846-1945 | ^Niue$
 CRI | 1946-2026 | ^Niue$
-TRA | -1400-1841 | ^Wallis e Futuna
+TRA | -1500-1841 | ^Wallis e Futuna
 CAT | 1842-2026 | ^Wallis e Futuna
-TRA | -1400-1829 | ^Samoa$
+TRA | -1500-1829 | ^Samoa$
 - | 1830-1899 | ^Samoa$
 CRI | 1900-2026 | ^Samoa$
-TRA | -1400-1818 | ^Reino do Taiti
+TRA | -1500-1818 | ^Reino do Taiti
 PROT | 1819-9999 | ^Reino do Taiti
-TRA | -1400-1818 | ^Reino do Havaí
+TRA | -1500-1818 | ^Reino do Havaí
 - | 1819-1839 | ^Reino do Havaí
 PROT | 1840-9999 | ^Reino do Havaí
-TRA | -1400-1868 | ^Reino Merina
+TRA | -1500-1868 | ^Reino Merina
 PROT | 1869-9999 | ^Reino Merina
-TRA | -1400-999 | Ilhas Faroé
+TRA | -1500-999 | Ilhas Faroé
 XII | 909-971 | ^Ifríquia$|^Tripolitânia$
 - | 972-1047 | ^Ifríquia$|^Tripolitânia$
 - | 895-1246 | Valáquia \(voivodados
-- | -1400-1099 | Zanzibar e Pemba \(reinos suaílis\)
-- | -1400-1367 | ^Brunei$
-- | -1400-1867 | ^Catar$
-- | -1400-1899 | ^Senegal \(França
-- | -1400-1121 | Ducado da Pomerânia
+- | -1500-1099 | Zanzibar e Pemba \(reinos suaílis\)
+- | -1500-1367 | ^Brunei$
+- | -1500-1867 | ^Catar$
+- | -1500-1899 | ^Senegal \(França
+- | -1500-1121 | Ducado da Pomerânia
 PROT | 1776-2007 | ^Estados Unidos$
 CRI | 2008-2026 | ^Estados Unidos$
 PROT | 1867-1955 | ^Canadá$
@@ -298,8 +301,8 @@ CHI | 1945-1948 | ^China$|^China \(República\)
 CRI | 1918-1944 | Reino dos Sérvios|^Iugoslávia
 ORT | 1992-2002 | ^Iugoslávia
 CRI | * | Reino da Vestfália
-TRA | -1400-999 | Ilhas Faroé \d|^Ilhas Faroé$
-TRA | -1400-965 | Ducado da Polônia
+TRA | -1500-999 | Ilhas Faroé \d|^Ilhas Faroé$
+TRA | -1500-965 | Ducado da Polônia
 TRA | 1262-1263 | Reino da Lituânia \(Mindaugas
 SUN | 1948-1966 | ^Palestina$
 CAT | 1641-1647 | São Tomé e Príncipe \(disputado
@@ -312,7 +315,7 @@ ORT | * | Império Bizantino|bizantin[ao]|Império de Trebizonda|Despotado do Ep
 CAT | * | Império Latino|Reino de Tessalônica \(latino\)|Principado da Acaia|Grécia central|Peloponeso \(senhores locais\)|Trácia (oriental|ocidental)$|Epiro \(senhores locais\)|Ilhas Jônicas \((Condado|Corfu)|Ilhas do Egeu \((Lesbos dos|Lesbos bizantina, Quios dos)|Rodes e Dodecaneso \((Cavaleiros|conquista hosp)|Tessalônica \(Veneza\)
 ORT | * | Ilhas do Egeu \(Lesbos e Quios bizantinas\)|Ilhas do Egeu \(Lesbos bizantina, Quios genovesa\)
 # Bulgária cristã desde 864 (Christianization of Bulgaria: "late autumn of 864")
-TRA | -1400-863 | ^Império Búlgaro|Valáquia \(Império Búlgaro\)|Bacia dos Cárpatos
+TRA | -1500-863 | ^Império Búlgaro|Valáquia \(Império Búlgaro\)|Bacia dos Cárpatos
 ORT | 864-9999 | ^Império Búlgaro|Bulgária (ocidental|oriental|\(disputada|\(revolta|\(tsarados)|Valáquia \(Império Búlgaro\)
 ORT | 1396-1878 | ^Bulgária
 # Sérvia: "a Christian nation by 870"
@@ -325,13 +328,13 @@ ORT | * | ^Principado da Valáquia|^Principado da Moldávia|^Principados Unidos|
 SUN | 1878-1907 | ^Bósnia e Herzegovina \(ocupação
 CAT | * | ^Reino da Croácia|^Ducado da Croácia|^Dalmácia|^Ragusa|^República de Ragusa|^Kotor|Boca de Kotor
 # Albânia medieval: misto (católicos ao norte, ortodoxos ao sul) → sem classificação; Albânia independente 1912–1945: maioria muçulmana (~70%), sem religião oficial
-- | -1400-1911 | ^Albânia|^Principados albaneses
+- | -1500-1911 | ^Albânia|^Principados albaneses
 SUN | 1912-1966 | ^Albânia|^Principado da Albânia
 SUN | 1991-2026 | ^Albânia$
 
 # ============================================================ RUS, RÚSSIA, UCRÂNIA, BÁLTICO
 # Rus de Kiev: cristianização c. 988 (o ano é discutido) → 988
-TRA | -1400-987 | ^Kiev|Grão-Principado de Kiev|Principado de Novgorod \(Rus|^Rus de Novgorod|^Novgorod \(eslovenos|^Smolensk|^Minsk|^Rostov|Rostov-Suzdal|Chernigov \(Rus|Severianos|Riazã e Murom|Volínia|Lituânia e Rus ocidental \(tribos bálticas e eslavas
+TRA | -1500-987 | ^Kiev|Grão-Principado de Kiev|Principado de Novgorod \(Rus|^Rus de Novgorod|^Novgorod \(eslovenos|^Smolensk|^Minsk|^Rostov|Rostov-Suzdal|Chernigov \(Rus|Severianos|Riazã e Murom|Volínia|Lituânia e Rus ocidental \(tribos bálticas e eslavas
 ORT | 988-9999 | Grão-Principado de Kiev|Principado de Kiev|Principado de Novgorod|República de Novgorod|República de Pskov|^Smolensk|Principado de Smolensk|^Minsk|Principado de Minsk|Rostov-Suzdal|Chernigov|Principado de Chernigov|Volínia|Grão-Principado de Vladimir|Principado de Moscou|Grão-Principado de Moscou|Principado de Tver|Principado de Riazã|Principados da Galícia|Principado da Galícia|Reino da Galícia–Volínia|Ducado da Podólia|Czarado da Rússia|^Império Russo|^Rússia \(guerra civil\)|Novgorod \(ocupação sueca\)|Hetmanato Cossaco|Pequena Polônia \(Boêmia\) e Cidades de Cherven|Kiev e terras rutenas
 ORT | 1917-1921 | República Popular Ucraniana|República Popular da Ucrânia Ocidental|^Ucrânia \(guerra civil\)|Bielorrússia ocidental
 - | * | ^Galícia \(disputada|Lituânia e Rus ocidental \(tribos bálticas e principados|Podólia \(Horda
@@ -348,7 +351,7 @@ ORT | * | ^Íngria \(ocupação russa|Prússia Oriental \(ocupação russa
 
 # ============================================================ ESTEPES, MONGÓIS, TURCOS DA ÁSIA CENTRAL
 # Volga: Islã como religião de Estado em 922 (Volga Bulgaria)
-TRA | -1400-921 | Bulgária do Volga
+TRA | -1500-921 | Bulgária do Volga
 SUN | 922-9999 | Bulgária do Volga
 # Cázaros: conversão da elite ao judaísmo debatida (data incerta) → sem classificação
 - | * | Canato Cázaro
@@ -365,7 +368,7 @@ SUN | 1295-9999 | ^Ilcanato
 SUN | 1326-9999 | Canato de Chagatai|Transoxiana|Mogulistão|Corásmia \(Horda de Ouro ao norte, Chagatai
 SUN | * | Império Timúrida|Pérsia timúrida|Sultanato Timúrida|timúridas|Canato de Bukhara|Emirado de Bukhara|Canato de Khiva|Canato de Kokand|Estado de Tashkent|Tashkent \(disputado|Médio Syr Darya|Baixo Syr Darya|Quirguizes do norte|Fergana|Corásmia|Canato Xaibânida|xaibânid|Yettishar|Império Corásmio
 # Caracânidas: islamizados no séc. X (Satuq Bughra Khan, c. 934); estados budistas/maniqueus uigures em Qocho → região mista
-TRA | -1400-933 | ^Canato Caracânida
+TRA | -1500-933 | ^Canato Caracânida
 SUN | * | ^Canato Caracânida
 - | * | Turquestão Oriental|Canato Kara-Khitai|Oirates|Canato Zungar|Zungária|Khalkha|Mongólia \(dinastia Yuan|Yuan do Norte|Estepe cazaque|Mongóis do sul
 # Budismo tibetano na Mongólia desde 1578/1586 (Altan Khan, Abtai Khan) — misto antes; Canato de Bogd (teocracia budista, Bogd Khan)
@@ -382,7 +385,7 @@ MIA | 1991-2026 | ^Armênia$
 ORT | * | Reinos georgianos|Reino da Abecásia|Reino da Geórgia|Reino de Imereti|Reinos de Kartli|Reino de Kartli|Principado da Gúria|Principado da Mingrélia|Atabegado de Samtskhe|^Geórgia$|^Geórgia \(
 - | * | Principado da Abecásia
 # Pérsia: Taíridas/Safáridas/Samânidas sunitas; Buídas xiitas (934–1055) no oeste; seljúcidas sunitas; ilcânidas; Safávidas xiitas duodecimanos desde 1501 (Ismail I)
-SUN | -1400-933 | ^Pérsia$
+SUN | -1500-933 | ^Pérsia$
 XII | 934-1054 | ^Pérsia$
 SUN | 1055-1500 | ^Pérsia
 XII | 1501-9999 | ^Pérsia|^Irã$|Canatos de Erivã|Canatos do Azerbaijão|Azerbaijão \(ocupações|Gilan, Mazandaran|Oeste da Pérsia|Erivã|Azerbaijão setentrional|Shirvan \(xirvanxás\) e Karabakh \(safávida
@@ -439,7 +442,7 @@ SUN | * | Sultanato das Maldivas|^Maldivas
 BUD | * | Reino de Pagan|Alta Birmânia|Baixa Birmânia|Reino de Ava|Ava \(Confederação|Reino de Hanthawaddy|Pegu|Reino de Toungoo|Reino de Konbaung|Reino da Birmânia|^Birmânia|Estado da Birmânia|^Mianmar$|Arracão|Reino de Mrauk-U|Reino de Arracão|Tenasserim|Estados Shan|Lan Na|Ngoenyang|Reino de Lan Xang|Reinos laosianos|^Laos|Reino do Laos|Sião|Reino de Ayutthaya|Reino de Thonburi|^Tailândia$|Camboja \(vassalo|Camboja \(protetorado|^Camboja$|República Khmer
 - | * | Karenni|Estados Karenni|Sião central
 # Khmer: hinduísmo; Jayavarman VII budista (1181–1218), Indravarman II budista (até 1243), Jayavarman VIII xivaísta (1243–1295), Indravarman III teravada (1295)
-HIN | -1400-1180 | Reino do Camboja
+HIN | -1500-1180 | Reino do Camboja
 BUD | 1181-1242 | Reino do Camboja
 HIN | 1243-1294 | Reino do Camboja
 BUD | 1295-9999 | Reino do Camboja
@@ -473,12 +476,12 @@ JAP | * | ^Japão|Império do Japão|Domínio de Ryukyu|Reino de Ryukyu|Okinawa|
 
 # ============================================================ EUROPA OCIDENTAL E CENTRAL (católica até a Reforma)
 # Escandinávia: Dinamarca cristã (Haroldo, "around 960"/c. 965); Noruega (Olavo Tryggvason c. 995, Santo Olavo); Suécia (c. 1000, paganismo até 1080s); Islândia 1000
-TRA | -1400-964 | ^Reino da Dinamarca|Schleswig \(Reino da Dinamarca
+TRA | -1500-964 | ^Reino da Dinamarca|Schleswig \(Reino da Dinamarca
 CAT | 965-1535 | ^Reino da Dinamarca|Schleswig \(Reino da Dinamarca|^Dinamarca-Noruega|^Dinamarca \(interregno
 PROT | 1536-9999 | ^Dinamarca|Escânia|Halland|^Islândia|Reino da Islândia|^Noruega|Ilhas Faroé|Groenlândia$|^Groenlândia \(inuítes; reivindicada|Índias Ocidentais Dinamarquesas|Ilhas Virgens Americanas
-TRA | -1400-1029 | ^Noruega \(pequenos|^Reino da Noruega
+TRA | -1500-1029 | ^Noruega \(pequenos|^Reino da Noruega
 CAT | 1030-1535 | ^Reino da Noruega
-TRA | -1400-873 | ^Islândia
+TRA | -1500-873 | ^Islândia
 TRA | 874-999 | ^Islândia \(colonos|^Comunidade Islandesa
 CAT | 1000-1549 | ^Comunidade Islandesa|^Islândia
 CAT | 986-1379 | ^Groenlândia \((Dorset|cultura Dorset e|inuítes; colônias)
@@ -490,37 +493,37 @@ CAT | 1087-1526 | ^Reino da Suécia|^Suécia
 PROT | 1527-9999 | ^Suécia|^Reino da Suécia|Nova Suécia|Pomerânia Sueca|Bremen-Verden \((Suécia|ocupação sueca)|São Bartolomeu \(Suécia|Grão-Ducado da Finlândia|^Finlândia|Ilhas Åland
 CAT | 1249-1526 | ^Finlândia
 # Reforma: Prússia 1525; Dinamarca-Noruega 1536; Suécia 1527 (Västerås; oficial em 1593); Saxônia eleitoral 1525; Hesse 1526; Brandemburgo 1539; Württemberg 1534; Pomerânia 1534; Mecklemburgo 1549
-CAT | -1400-1524 | Eleitorado da Saxônia|Margraviato de Meissen|Marca de Meissen
+CAT | -1500-1524 | Eleitorado da Saxônia|Margraviato de Meissen|Marca de Meissen
 PROT | 1525-9999 | Eleitorado da Saxônia|Reino da Saxônia
-CAT | -1400-1538 | Brandemburgo|Altmark \(terras saxãs\)$
+CAT | -1500-1538 | Brandemburgo|Altmark \(terras saxãs\)$
 PROT | 1539-9999 | Brandemburgo|Reino da Prússia|^Prússia$|Confederação da Alemanha do Norte|^Império Alemão|^Alemanha$|^Alemanha \(
-CAT | -1400-1525 | Hesse|Landgraviato de Hesse
+CAT | -1500-1525 | Hesse|Landgraviato de Hesse
 PROT | 1526-9999 | Hesse
-CAT | -1400-1533 | Württemberg
+CAT | -1500-1533 | Württemberg
 PROT | 1534-9999 | Württemberg
 CAT | 1121-1533 | Ducado da Pomerânia|Ducados da Pomerânia
 PROT | 1534-9999 | Ducado da Pomerânia|Ducados da Pomerânia|^Pomerânia \(ocupação
 CAT | 1167-1548 | Mecklemburgo
 PROT | 1549-9999 | Mecklemburgo
-CAT | -1400-1526 | Lüneburg|Brunsvique
+CAT | -1500-1526 | Lüneburg|Brunsvique
 PROT | 1527-9999 | Principado de Lüneburg
 CAT | 1527-1567 | Brunsvique-Wolfenbüttel
 PROT | 1568-9999 | Brunsvique|Hanôver
-CAT | -1400-1535 | Schleswig|Holstein|Oldemburgo|Delmenhorst|Lippe|Schaumburg|Waldeck|Nassau|Anhalt|Turíngia|Bremen|Hamburgo|Lübeck
+CAT | -1500-1535 | Schleswig|Holstein|Oldemburgo|Delmenhorst|Lippe|Schaumburg|Waldeck|Nassau|Anhalt|Turíngia|Bremen|Hamburgo|Lübeck
 PROT | 1536-9999 | Schleswig|Holstein|Oldemburgo|Delmenhorst|Lippe|Schaumburg|Waldeck|Anhalt|Turíngia|Bremen|Hamburgo|Lübeck
 - | 1536-9999 | Nassau
 CAT | * | Baviera|Salzburgo|Trento|Tirol|Áustria|Habsburgo|Monarquia de Habsburgo|Império Austríaco|Áustria-Hungria|Estíria|Carníola|Gorízia|Marca Oriental|Marca da Áustria|Baixa Áustria|Frância|Lotaríngia|Reino da Lotaríngia|Sacro Império|Germânia|Suábia|Baden|Arcebispado|Ducado da Lorena|Alsácia|Bremen e Verden \(terras|Ducados da Silésia|^Silésia|Protetorado da Boêmia
 - | 1806-1870 | Grão-Ducado de Baden|Eleitorado de Baden
 # Estados coletivos do Sacro Império depois da Reforma: mistos
-CAT | -1400-1529 | Renânia e Palatinado|Vestfália e Baixo Reno
+CAT | -1500-1529 | Renânia e Palatinado|Vestfália e Baixo Reno
 CRI | 1530-9999 | Renânia e Palatinado|Vestfália e Baixo Reno|Estados do Sacro Império
 CRI | 1871-2026 | ^Suíça$
 CRI | 1529-1870 | ^Suíça|^Antiga Confederação Suíça|^República Helvética|República do Valais
-CAT | -1400-1528 | ^Suíça|^Antiga Confederação Suíça
-CAT | -1400-1535 | Genebra
+CAT | -1500-1528 | ^Suíça|^Antiga Confederação Suíça
+CAT | -1500-1535 | Genebra
 PROT | 1536-9999 | República de Genebra|^Genebra
 # Boêmia: Bořivoj I batizado c. 883; hussitas (utraquistas) 1420–1620 → sem classificação 1420–1620
-TRA | -1400-869 | Boêmia \(tribos
+TRA | -1500-869 | Boêmia \(tribos
 - | 870-882 | Ducado da Boêmia
 CAT | 883-1419 | Ducado da Boêmia|Reino da Boêmia|^Silésia \(Boêmia|Pequena Polônia \(Boêmia\) e eslavos
 - | 1420-1620 | Reino da Boêmia|Confederação Boêmia|^Boêmia
@@ -530,7 +533,7 @@ CAT | 1918-1959 | Tchecoslováquia
 - | 1990-2026 | Tchecoslováquia|República Tcheca|^Tchéquia$
 CAT | * | ^Eslováquia
 # Polônia: batismo de Mieszko I em 966
-TRA | -1400-965 | ^Polônia \(polanos|Pomerélia$
+TRA | -1500-965 | ^Polônia \(polanos|Pomerélia$
 CAT | 966-9999 | Ducado da Polônia|Reino da Polônia|^Polônia|Coroa da Polônia|República das Duas Nações|Cidade Livre de Cracóvia|Ducado de Varsóvia|^Cracóvia|^Silésia \(Polônia|Pomerélia|Prússia Real|Leste da Polônia|Ducado de Varsóvia
 # Hungria: Estêvão I (rei em 1000, coroado 1000/1001)
 TRA | 895-999 | Grão-Principado da Hungria|Bacia dos Cárpatos \(conquista
@@ -551,18 +554,18 @@ CAT | 1801-1945 | República Francesa|Império Francês|^França
 CAT | 1944-1944 | ^França \(Governo Provisório
 CAT | * | ^França de Vichy|Norte da França|Alsácia-Mosela|Alsácia-Lorena
 # Países Baixos: Revolta; Igreja Reformada pública nas Províncias Unidas; sul católico
-CAT | -1400-1580 | Países Baixos|Holanda e Zelândia|União de Utrecht|Províncias Unidas \(revolta
+CAT | -1500-1580 | Países Baixos|Holanda e Zelândia|União de Utrecht|Províncias Unidas \(revolta
 PROT | 1581-1794 | República das Sete Províncias Unidas|Províncias Unidas \(revolta|Utrecht, Guéldria
 CAT | * | Países Baixos Espanhóis|Países Baixos Austríacos|Estados Belgas|^Bélgica|Sul dos Países Baixos|^Luxemburgo
 - | 1795-1945 | República Batava|Reino da Holanda|Principado Soberano dos Países Baixos|Reino Unido dos Países Baixos|^Países Baixos$|^Países Baixos \(ocupados
 CRI | 1946-1999 | ^Países Baixos$
 CAT | 1946-2026 | ^Bélgica$|^Luxemburgo$
 # Inglaterra (reinos anglo-saxões cristãos desde o séc. VII): Ato de Supremacia 1534; Maria I restaura Roma (1554); Elizabeth 1559
-CAT | -1400-1533 | ^Inglaterra|^Reino da Inglaterra|^Gales|^Senhorio da Irlanda|^Ilhas do Canal|^Ilha de Man
+CAT | -1500-1533 | ^Inglaterra|^Reino da Inglaterra|^Gales|^Senhorio da Irlanda|^Ilhas do Canal|^Ilha de Man
 PROT | 1534-1553 | ^Reino da Inglaterra|^Inglaterra|^Ilhas do Canal|^Ilha de Man|^Senhorio da Irlanda
 CAT | 1554-1558 | ^Reino da Inglaterra|^Inglaterra|^Ilhas do Canal|^Ilha de Man
 PROT | 1559-9999 | ^Reino da Inglaterra|^Inglaterra|^Commonwealth da Inglaterra|Reino da Grã-Bretanha|^Reino Unido|Ilhas do Canal|Ilha de Man|^Gibraltar|Guernsey|Jersey
-CAT | -1400-1559 | Reino da Escócia|^Escócia
+CAT | -1500-1559 | Reino da Escócia|^Escócia
 PROT | 1560-9999 | Reino da Escócia|^Escócia
 # Irlanda: Igreja da Irlanda (anglicana) estabelecida 1537–1871, maioria católica; Estado de fato do rei
 PROT | 1542-1870 | Reino da Irlanda
@@ -637,13 +640,13 @@ BUD | * | ^Reino de Ladakh|^Reino de Maryul
 SIK | * | ^Estados sikhs de Malwa
 # África (Wikipedia de cada Estado; data de conversão do governante)
 MIA | * | ^Reino da Macúria$|^Reino de Alódia$
-TRA | -1400-1074 | ^Império de Kanem|^Império de Kanem-Bornu
+TRA | -1500-1074 | ^Império de Kanem|^Império de Kanem-Bornu
 - | 1075-1085 | ^Império de Kanem|^Império de Kanem-Bornu
 SUN | * | ^Império de Kanem|^Império de Kanem-Bornu
 - | * | ^Kanem \((dinastia bilala|bilalas)
-TRA | -1400-1075 | ^Império do Gana$
+TRA | -1500-1075 | ^Império do Gana$
 - | * | ^Império do Gana$
-- | -1400-1039 | ^Reino de Tekrur$
+- | -1500-1039 | ^Reino de Tekrur$
 SUN | * | ^Reino de Tekrur$
 - | 1235-1259 | ^Império do Mali$
 SUN | * | ^Império do Mali$
@@ -658,8 +661,8 @@ TRA | 1500-1628 | ^Reino de Mutapa$
 - | * | ^Reino de Mutapa$|^Estados de Borgu$
 TRA | * | ^Estados acãs$|^Império Axânti$|^Império Bambara de Segu$|^Império Luba$|^Império Lunda$|^Império Rozvi$|^Império de Oió$|^Reino Kuba$|^Reino Lozi|^Reino Tio|^Reino Yeke|^Reino de Ankole$|^Reino de Bunyoro$|^Reino de Kazembe$|^Reino de Mirambo|^Reino do Benim$|^Reino do Ndongo$|^Reino do Zimbábue$|^Reinos mossis$
 # 840–848 (régua aberta em 840)
-CAT | -1400-848 | ^Bretanha \(bretões, sob suserania franca\)|^Império Carolíngio \(guerra entre os filhos|^Reino dos Pictos e Dál Riata
-- | -1400-841 | ^Império Tibetano$
+CAT | -1500-848 | ^Bretanha \(bretões, sob suserania franca\)|^Império Carolíngio \(guerra entre os filhos|^Reino dos Pictos e Dál Riata
+- | -1500-841 | ^Império Tibetano$
 
 # ============================================================ territórios novos (9/dez/2026)
 CAT | * | ^Avinhão e Condado Venaissino \(ocupação francesa\)|^Cidade do Vaticano$|^Reino de Man e das Ilhas$|^Vaduz e Schellenberg$
