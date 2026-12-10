@@ -1,0 +1,9 @@
+# Onda 40 (10/dez/2026): 2100–2001 a.C. (régua de 10 em 10 anos), en.wikipedia (Third Dynasty of Ur, cronologia média; Eleventh Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+UR3|-2112|-2095|Ur-Nammu|Rei
+UR3|-2095|-2047|Shulgi|Rei
+UR3|-2047|-2038|Amar-Sin|Rei
+UR3|-2038|-2029|Shu-Sin|Rei
+UR3|-2029|-2004|Ibbi-Sin|Rei
+EGX|-2061|-2010|Mentuhotep II|Faraó
+EGX|-2010|-1998|Mentuhotep III|Faraó
+EGX|-1998|-1991|Mentuhotep IV|Faraó
