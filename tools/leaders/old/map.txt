@@ -87,7 +87,7 @@ MD|Principado da Moldávia( \(.*\))?|800|1858
 WA|Principado da Valáquia( \(.*\))?|800|1858
 RO|Principados Unidos.*|1859|1865
 RO|Romênia|1856|1874
-JPS|Japão \(.*\)|-2200|1867
+JPS|Japão \(.*\)|-2300|1867
 TH|Sião|1782|1874
 CL|Chile( \((Pátria Velha|governo patriota)\))?|1810|1874
 PE|Peru( \(.*\))?|1821|1874
@@ -190,7 +190,7 @@ AYU|^Reino de Ayutthaya \(Sião\)$|800|1766
 DV|^Đại Việt \(dinastia Lê\)$|800|1496
 MA|^Sultanato Merínida \(Marrocos\)$|800|1464
 DEL|^Sultanato de Délhi \(dinastia Sayyid\)$|1414|1450
-BYZ|^Império Bizantino$|-2200|1453
+BYZ|^Império Bizantino$|-2300|1453
 TRE|^Império de Trebizonda$|800|1461
 KAR|^Beilhique de Karaman.*|800|1487
 CAN|^Beilhique de Candar.*|800|1461
@@ -349,66 +349,67 @@ MMH|^Reino de Hanthawaddy Restaurado$|1740|1756
 KHW|^Império Corásmio$|1172|1219
 GHU|^Sultanato Gúrida$|1149|1215
 VLA|^Grão-Principado de Vladimir$|1157|1237
-PAPA|^Ducado de Roma \(papado.*|-2200|755
+PAPA|^Ducado de Roma \(papado.*|-2300|755
 OMY|^Califado Omíada \(.*|661|749
 FRK|^Reino dos Francos.*|700|799
 FRK|^Império Carolíngio \((Carlos Magno|Luís, o Piedoso)\)$|800|839
-LOMB|^Reino dos Lombardos$|-2200|773
+LOMB|^Reino dos Lombardos$|-2300|773
 TANG|^Dinastia (Tang|Zhou \(Wu Zetian\))( \(guerras de unificação\))?$|618|858
 RASH|^Califado Ortodoxo.*|632|660
-SUI|^Dinastia Sui.*|-2200|618
-SAS|^Império Sassânida$|-2200|651
-VIS|^Reino Visigodo.*|-2200|711
-OSTRO|^Reino Ostrogodo.*|-2200|535
-VAN|^Reino dos Vândalos.*|-2200|533
-BURG|^Reino dos Burgúndios$|-2200|533
-FRK|^Reino dos Francos \((Clóvis I|Clotário I)\)$|-2200|560
-WROM|^Império Romano do Ocidente$|-2200|475
-BYZ|^Império Romano do Oriente$|-2200|499
+SUI|^Dinastia Sui.*|-2300|618
+SAS|^Império Sassânida$|-2300|651
+VIS|^Reino Visigodo.*|-2300|711
+OSTRO|^Reino Ostrogodo.*|-2300|535
+VAN|^Reino dos Vândalos.*|-2300|533
+BURG|^Reino dos Burgúndios$|-2300|533
+FRK|^Reino dos Francos \((Clóvis I|Clotário I)\)$|-2300|560
+WROM|^Império Romano do Ocidente$|-2300|475
+BYZ|^Império Romano do Oriente$|-2300|499
 ODO|^Reino de Odoacro.*|476|492
 HUN|^Império Huno.*|434|453
-GUP|^Império Gupta$|-2200|499
-ROM|^Império Romano \((Tetrarquia|Constantino, o Grande|Constâncio II|Juliano|Joviano|Teodósio I)\)$|-2200|394
-ARM|^Reino da Armênia \(arsácidas\)$|-2200|386
-ROM|^Império Romano \((dinastia severiana|crise do século III|Diocleciano)\)$|-2200|299
+GUP|^Império Gupta$|-2300|499
+ROM|^Império Romano \((Tetrarquia|Constantino, o Grande|Constâncio II|Juliano|Joviano|Teodósio I)\)$|-2300|394
+ARM|^Reino da Armênia \(arsácidas\)$|-2300|386
+ROM|^Império Romano \((dinastia severiana|crise do século III|Diocleciano)\)$|-2300|299
 GAL|^Império Gálico$|260|273
 PALM|^Império de Palmira.*|270|272
 CWEI|^Cao Wei$|220|265
 SHU|^Shu Han$|221|263
 WU|^Wu Oriental$|222|279
 JIN|^Dinastia Jin Ocidental$|266|316
-ROM|^Império Romano \((dinastia nerva-antonina|dinastia severiana)\)$|-2200|199
-PAR|^Império Parta$|-2200|223
-HAN|^Dinastia Han Oriental.*|-2200|219
-ROM|^Império Romano \((dinastia júlio-claudiana|guerra civil: ano dos quatro imperadores|dinastia flaviana|dinastia nerva-antonina)\)$|-2200|99
-PAR|^Império Parta$|-2200|99
-HAN|^Dinastia Han (Ocidental|Oriental).*|-2200|99
+ROM|^Império Romano \((dinastia nerva-antonina|dinastia severiana)\)$|-2300|199
+PAR|^Império Parta$|-2300|223
+HAN|^Dinastia Han Oriental.*|-2300|219
+ROM|^Império Romano \((dinastia júlio-claudiana|guerra civil: ano dos quatro imperadores|dinastia flaviana|dinastia nerva-antonina)\)$|-2300|99
+PAR|^Império Parta$|-2300|99
+HAN|^Dinastia Han (Ocidental|Oriental).*|-2300|99
 XIN|^Dinastia Xin \(Wang Mang\)$|9|22
 ROM|^Império Romano \(dinastia júlio-claudiana\)$|-27|-1
-PTO|^Reino Ptolemaico$|-2200|-31
-ARX|^Reino da Armênia \((artáxidas|Tigranes, o Grande)\)$|-2200|-1
+PTO|^Reino Ptolemaico$|-2300|-31
+ARX|^Reino da Armênia \((artáxidas|Tigranes, o Grande)\)$|-2300|-1
 DAC|^Reino da Dácia \(Burebista\)$|-60|-44
-SEL|^Império Selêucida$|-2200|-65
-MAU|^Império Máuria$|-2200|-232
-QIN|^(Reino de Qin|Dinastia Qin)$|-2200|-207
-MAK|^Reino da Macedônia$|-2200|-200
-ACH|^Império Aquemênida( \(Dario III\))?$|-2200|-330
+SEL|^Império Selêucida$|-2300|-65
+MAU|^Império Máuria$|-2300|-232
+QIN|^(Reino de Qin|Dinastia Qin)$|-2300|-207
+MAK|^Reino da Macedônia$|-2300|-200
+ACH|^Império Aquemênida( \(Dario III\))?$|-2300|-330
 MAK|^Império de Alexandre, o Grande$|-334|-324
 PTO|^Egito \(Ptolomeu, sátrapa\)$|-323|-306
 ANT|^(Domínio|Reino) de Antígono Monoftalmo$|-319|-302
-MED|^Império Medo$|-2200|-551
-BAB|^Império Neobabilônico$|-2200|-540
-EGS|^Egito \(dinastia saíta\)$|-2200|-526
-ROK|^Reino de Roma$|-2200|-510
-ASY|^Império Neoassírio.*|-2200|-610
+MED|^Império Medo$|-2300|-551
+BAB|^Império Neobabilônico$|-2300|-540
+EGS|^Egito \(dinastia saíta\)$|-2300|-526
+ROK|^Reino de Roma$|-2300|-510
+ASY|^Império Neoassírio.*|-2300|-610
 EGS|^Egito \(dinastia saíta(, vassala da Assíria|; Necho II)\)$|-663|-605
-ZHO|^Dinastia Zhou Ocidental$|-2200|-771
-ASM|^Assíria \(Império Médio Assírio\)$|-2200|-912
-EGN|^Egito \(Novo Império, dinastia XIX\)$|-2200|-1201
-EGD|^Egito \(Novo Império, dinastia XVIII\)$|-2200|-1293
-BAO|^Babilônia \(dinastia amorita.*|-2200|-1596
+ZHO|^Dinastia Zhou Ocidental$|-2300|-771
+ASM|^Assíria \(Império Médio Assírio\)$|-2300|-912
+EGN|^Egito \(Novo Império, dinastia XIX\)$|-2300|-1201
+EGD|^Egito \(Novo Império, dinastia XVIII\)$|-2300|-1293
+BAO|^Babilônia \(dinastia amorita.*|-2300|-1596
 ASU|^Reino da Alta Mesopotâmia \(Shamshi-Adad I\)$|-1808|-1777
-EGM|^Egito \(Médio Império, dinastia XII\)$|-2200|-1803
+EGM|^Egito \(Médio Império, dinastia XII\)$|-2300|-1803
 UR3|^Terceira Dinastia de Ur$|-2112|-2005
 EGX|^Egito \(Médio Império, dinastia XI\)$|-2055|-1992
-AKK|^Império Acádio$|-2200|-2155
+AKK|^Império Acádio$|-2300|-2155
+EG6|^Egito \(Antigo Império, dinastia VI\)$|-2300|-2182

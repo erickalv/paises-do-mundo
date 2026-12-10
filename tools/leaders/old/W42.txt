@@ -1,0 +1,8 @@
+# Onda 42 (10/dez/2026): 2300–2201 a.C. (régua de 10 em 10 anos), en.wikipedia (Akkadian Empire, cronologia média; Sixth Dynasty of Egypt). Ano de troca = quem reinava em 31/dez.
+AKK|-2334|-2278|Sargão da Acádia|Rei
+AKK|-2278|-2269|Rimush|Rei
+AKK|-2269|-2254|Manishtushu|Rei
+AKK|-2254|-2217|Naram-Sin|Rei
+EG6|-2332|-2283|Pepi I|Faraó
+EG6|-2283|-2278|Merenré I|Faraó
+EG6|-2278|-2184|Pepi II|Faraó
