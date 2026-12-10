@@ -1,0 +1,5 @@
+# Onda 29 (10/dez/2026): anos 999–900 a.C., en.wikipedia (Middle Assyrian Empire, List of Assyrian kings). Ano de troca = quem reinava em 31/dez.
+ASM|-1013|-972|Assur-rabi II|Rei
+ASM|-972|-967|Assur-resh-ishi II|Rei
+ASM|-967|-935|Tiglate-Pileser II|Rei
+ASM|-935|-912|Assur-dan II|Rei
