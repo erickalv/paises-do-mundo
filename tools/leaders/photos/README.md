@@ -16,3 +16,7 @@ Regra (decide.py): só vale se houver exatamente UM humano com esse nome que est
 no máximo 90 anos e ocupou algum cargo ou título nobre (P39/P97) em datas que cruzam o trecho (±1 ano). Ambíguo ou
 sem candidato fica vazio. add_photos.py descarta imagens que não são retrato (moedas, selos, túmulos, assinaturas...).
 A action API da Wikimedia dá 429 nesta rede; por isso tudo passa pelo WDQS (POST).
+
+Terceira passada (11/dez/2026, issue #12): `pass3.py` (cand3/) e `decide3.py LEADERS.json` para os trechos ainda sem retrato.
+Aceita quem tem cargo ou título (P39/P97) mesmo sem datas, e na Antiguidade quem só tem morte ou floruit (P1317) compatível
+com o trecho; continua exigindo um único candidato. Só acrescenta ao people.json.
