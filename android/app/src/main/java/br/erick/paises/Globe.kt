@@ -702,29 +702,60 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             if (tmp[0] < 0 || tmp[0] > width || tmp[1] < 0 || tmp[1] > height) continue
             if (mode == 2 && angularDistance(it.lon, it.lat, cam.lon0, cam.lat0) > 1.2) continue
             val px = it.sr * R * R
-            if (!it.top) {
+            // History: small islands and tiny territories get their name beside the point, once zoomed in a little
+            val tiny = mode == 2 && !it.top && (it.dot || sqrt(it.sr / PI) * R < 9 * d)
+            if (tiny && cam.zoom <= 2.0) continue
+            if (!it.top && !tiny) {
                 val min = 120 * d2
                 val dotOk = it.dot && cam.zoom > 2.0
                 if (px < min && !dotOk && !(mode == 2 && it.missed && px > 25 * d2)) continue
             }
             if (mode == 2 && !it.top) {
-                // History: the name inside the territory, without flag (flags are for the game), and only when it fits
+                // History: the name inside the territory, without flag (flags are for the game, or the option), and only when
+                // it fits; a long name may run a little past the borders or take two lines, and a tiny territory has it beside
                 val r0 = sqrt(it.sr / PI) * R
-                val nw = nameW.get(it.name) ?: nameText.measureText(it.name).also { v -> nameW.put(it.name, v) }
-                if (it.dot || nw + 8 * d > r0 * 1.8) continue
-                // second and third lines (a note from the name, then its years), each only when it fits
-                val lines = listOfNotNull(it.sub, it.years).filter { l ->
-                    (nameW.get("\u0002" + l) ?: nameSub.measureText(l).also { v -> nameW.put("\u0002" + l, v) }) + 8 * d <= r0 * 1.8
-                }
-                val lh = nameText.textSize
-                val sl = nameSub.textSize + 2 * d
-                val sh = lines.size * sl
+                val fitW = r0 * 2.4
+                fun wOf(t: String, p: Paint, k: String) = nameW.get(k + t) ?: p.measureText(t).also { v -> nameW.put(k + t, v) }
+                val nw = wOf(it.name, nameText, "")
                 val fb = if (flagsOn) flag(it.flag) else null
+                val lh = nameText.textSize
+                if (tiny) {
+                    val fwS = if (fb != null) 18 * d + 4 * d else 0f
+                    val x0 = (tmp[0] + 9 * d).toFloat()
+                    val cy = tmp[1].toFloat()
+                    val box = floatArrayOf(x0 - 2 * d, cy - lh / 2 - 3 * d, x0 + fwS + nw + 3 * d, cy + lh / 2 + 3 * d)
+                    if (box[2] > width) continue
+                    if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+                    ownLabel[it.lon to it.lat] = placed.size
+                    placed += box
+                    if (fb != null) {
+                        rect.set(x0, cy - 6.5f * d, x0 + 18 * d, cy + 6.5f * d)
+                        canvas.drawRect(rect.left - 0.6f * d, rect.top - 0.6f * d, rect.right + 0.6f * d, rect.bottom + 0.6f * d, flagBorder)
+                        canvas.drawBitmap(fb, null, rect, bmpPaint)
+                    }
+                    val tx = x0 + fwS + nw / 2
+                    val by = cy - (nameText.descent() + nameText.ascent()) / 2
+                    canvas.drawText(it.name, tx, by, nameHalo); canvas.drawText(it.name, tx, by, nameText)
+                    continue
+                }
+                var names = listOf(it.name)
+                if (nw + 8 * d > fitW) {
+                    // two lines, broken at the space nearest the middle
+                    val sp = it.name.indices.filter { i -> it.name[i] == ' ' }.minByOrNull { i -> abs(i - it.name.length / 2) } ?: continue
+                    val two = listOf(it.name.substring(0, sp), it.name.substring(sp + 1))
+                    if (two.any { l -> wOf(l, nameText, "") + 8 * d > fitW }) continue
+                    names = two
+                }
+                // second and third lines (a note from the name, then its years), each only when it fits
+                val lines = listOfNotNull(it.sub, it.years).filter { l -> wOf(l, nameSub, "\u0002") + 8 * d <= fitW }
+                val sl = nameSub.textSize + 2 * d
+                val nh = lh + (names.size - 1) * (lh + 1 * d)
+                val sh = lines.size * sl
                 val fH = if (fb != null) 13 * d + 3 * d else 0f   // optional small flag above the name
                 val cx = tmp[0].toFloat()
-                val top = (tmp[1] - (lh + sh - fH) / 2).toFloat()
-                val bw = max(nw, lines.maxOfOrNull { l -> nameW.get("\u0002" + l) ?: 0f } ?: 0f)
-                val box = floatArrayOf(cx - bw / 2 - 3 * d, top - fH - 3 * d, cx + bw / 2 + 3 * d, top + lh + sh + 3 * d)
+                val top = (tmp[1] - (nh + sh - fH) / 2).toFloat()
+                val bw = max(names.maxOf { l -> wOf(l, nameText, "") }, lines.maxOfOrNull { l -> wOf(l, nameSub, "\u0002") } ?: 0f)
+                val box = floatArrayOf(cx - bw / 2 - 3 * d, top - fH - 3 * d, cx + bw / 2 + 3 * d, top + nh + sh + 3 * d)
                 if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
                 ownLabel[it.lon to it.lat] = placed.size
                 placed += box
@@ -733,10 +764,12 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                     canvas.drawRect(rect.left - 0.6f * d, rect.top - 0.6f * d, rect.right + 0.6f * d, rect.bottom + 0.6f * d, flagBorder)
                     canvas.drawBitmap(fb, null, rect, bmpPaint)
                 }
-                val by = top - nameText.ascent()
-                canvas.drawText(it.name, cx, by, nameHalo); canvas.drawText(it.name, cx, by, nameText)
+                names.forEachIndexed { k, l ->
+                    val by = top + k * (lh + 1 * d) - nameText.ascent()
+                    canvas.drawText(l, cx, by, nameHalo); canvas.drawText(l, cx, by, nameText)
+                }
                 lines.forEachIndexed { k, l ->
-                    val sy = top + lh + 2 * d + k * sl - nameSub.ascent()
+                    val sy = top + nh + 2 * d + k * sl - nameSub.ascent()
                     canvas.drawText(l, cx, sy, nameSubHalo); canvas.drawText(l, cx, sy, nameSub)
                 }
                 continue
