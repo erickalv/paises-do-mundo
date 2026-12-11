@@ -220,7 +220,13 @@ const REPARENT = (key, y) => {
   if (base.endsWith(" | Argentina | BR-RS") && y >= 1737) return "Rio Grande do Sul";
   return null;
 };
-const NATIVES = [...SA_NATIVES, ...SA_NATIVES.filter(([k]) => RS_ESP.has(k)).map(([k, p, r]) => [k + " | esp", p, r])];
+// Guianas (issue #33): os povos do mapa de 1492 seguem até o ano anterior à primeira colônia que o nosso mapa já desenha
+// (en.wikipedia: Kyk-Over-Al/Essequibo 1616, Willoughbyland/Suriname 1650, Cayenne 1643), não só até 1599; o resto de cada
+// colônia sem povo do mapa de 1492 fica "Povos indígenas" até lá
+const GUIANA_COL = { "British Guiana": 1616, "Dutch Guiana": 1650, "French Guiana": 1643 };
+const guianaSpan = ([k, p, r]) => (GUIANA_COL[p] && r.length && r[r.length - 1][1] === 1599 ? [k, p, [...r.slice(0, -1), [r[r.length - 1][0], GUIANA_COL[p] - 1, r[r.length - 1][2]]]] : [k, p, r]);
+const GUIANA = Object.entries(GUIANA_COL).flatMap(([k, y]) => perYear(-3000, y - 1, { r: { [k]: "Povos indígenas" }, f: { [k]: "blank" }, o: { [k]: null } }));
+const NATIVES = [...SA_NATIVES.map(guianaSpan), ...SA_NATIVES.filter(([k]) => RS_ESP.has(k)).map(([k, p, r]) => [k + " | esp", p, r])];
 // Médio Ob e Tom (Narym, Tomsk) de 1447 até a chegada russa: nem o Canato de Sibir (a Cliopatria o estende até aqui, mas a
 // Wikipedia o põe no Tobol e no Irtysh, com a "Horda Malhada" como vizinha a leste) nem os oirates (historical-basemaps
 // 1492–1529; eles viviam na Zungária e no Altai). Wikipedia: Khanate of Sibir, Piebald Horde (confederação de selkups e kets
@@ -350,6 +356,21 @@ const MERV = [
   ...join(1510, 1511, "Persia", ...MERV_KEYS),
   ...join(1526, 1528, "Khiva", ...MERV_KEYS),
 ];
+// Ahal e Merv de 1187 a 1334 (varredura de dez/2026: sem nome de 1187 a 1379 em Ahal): Corásmia desde a tomada de Nishapur por
+// Tekish (1187; Cliopatria: Khwarezmid Dynasty em Ahal desde 1187), conquista mongol (1220–21) e Ilcanato (1256–1335), com a
+// chave Persia, que já tem esses nomes (en.wikipedia: Khwarazmian Empire, Mongol conquest of the Khwarazmian Empire, Ilkhanate)
+for (let y = 1187; y <= 1219; y++) for (const k of MERV_KEYS) JN.push({ y, y1: y, jn: [k, "Império Corásmio"] });
+MERV.push(...join(1220, 1334, "Persia", ...MERV_KEYS));
+// Reino de Kaabu (en.wikipedia "Kaabu": 1537–1867), no leste da Guiné-Bissau; antes e depois fica sem nome (Mali em declínio, Fuladu)
+const KAABU_KEYS = ["CL k18 | HB c68 | Portuguese Guinea", "HB c68 | Portuguese Guinea"];
+// Reino de Butua (Torwa), no sudoeste do Zimbábue (Khami), "c. 1450–1683" até a conquista rozvi (en.wikipedia "Kingdom of Butua";
+// OpenHistoricalMap: Kingdom of Torwa); só nos anos em que a terra estava sem nome
+const BUTUA_KEYS = ["HB c121 | Rhodesia", "HB c239 | Rhodesia"];
+const AFR_GAPS = [
+  ...perYear(1537, 1867, { m: ["Reino de Kaabu", "blank", KAABU_KEYS], o: { [KAABU_KEYS[0]]: null } }),
+  ...perYear(1492, 1499, { m: ["Reino de Butua (Torwa)", "blank", BUTUA_KEYS], o: { [BUTUA_KEYS[0]]: null } }),
+  ...perYear(1530, 1682, { m: ["Reino de Butua (Torwa)", "blank", BUTUA_KEYS], o: { [BUTUA_KEYS[0]]: null } }),
+];
 
 // Gran Chaco fora das províncias do Chaco e de Formosa: a terra indígena ia até o rio Salado ("la región comprendida entre los
 // ríos Pilcomayo, Paraguay, Paraná y Salado se hallaba habitada a fines del siglo XIX por los pueblos indígenas", es.wikipedia
@@ -369,4 +390,4 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...JN];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
