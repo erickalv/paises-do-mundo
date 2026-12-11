@@ -416,3 +416,8 @@ EG6|^Egito \(Antigo Império, dinastia VI\)$|-3000|-2182
 SUL|^Suméria \(Lugal-zage-si de Uruk\)$|-2358|-2335
 EG5|^Egito \(Antigo Império, dinastia V\)$|-3000|-2346
 EG4|^Egito \(Antigo Império, dinastia IV\)$|-3000|-2495
+EG3|^Egito \(Novo Império\)$|-1200|-1061
+EG3|^Egito \(Terceiro Período Intermediário\)$|-1060|-721
+EG3|^Egito \(dinastia XXV, núbia\)$|-720|-672
+EG3|^Egito \(Amirteu, dinastia XXVIII\)$|-404|-400
+EG3|^Egito \(faraós das dinastias XXIX e XXX\)$|-399|-344

@@ -1,0 +1,41 @@
+# Egito, dinastias XIX (fim) a XXX: en.wikipedia "List of pharaohs" (datas de Hornung, Krauss e Warburton 2006 / Payraudeau 2020),
+# nomes em português da pt.wikipedia. Reinados incertos ficam NONE (Amenemnisu; Sisaque IIa–c e 873–865 a.C.; 731–720 a.C.).
+EG3|-1203|-1198|Seti II|Faraó
+EG3|-1198|-1192|Siptá|Faraó
+EG3|-1192|-1190|Tausert|Faraó
+EG3|-1190|-1187|Setenaquete|Faraó
+EG3|-1187|-1156|Ramessés III|Faraó
+EG3|-1156|-1149|Ramessés IV|Faraó
+EG3|-1149|-1145|Ramessés V|Faraó
+EG3|-1145|-1138|Ramessés VI|Faraó
+EG3|-1138|-1130|Ramessés VII|Faraó
+EG3|-1130|-1129|Ramessés VIII|Faraó
+EG3|-1129|-1110|Ramessés IX|Faraó
+EG3|-1110|-1106|Ramessés X|Faraó
+EG3|-1106|-1076|Ramessés XI|Faraó
+EG3|-1076|-1051|Esmendes|Faraó
+EG3|-1051|-1002|Psusenés I|Faraó
+EG3|-1002|-992|Amenemopé|Faraó
+EG3|-992|-986|Osocor, o Velho|Faraó
+EG3|-986|-967|Siamom|Faraó
+EG3|-967|-943|Psusenés II|Faraó
+EG3|-943|-922|Sisaque I|Faraó
+EG3|-922|-887|Osocor I|Faraó
+EG3|-887|-873|Taquelote I|Faraó
+EG3|-873|-865|NONE|Faraó
+EG3|-865|-830|Osocor II|Faraó
+EG3|-830|-791|Sisaque III|Faraó
+EG3|-791|-778|Sisaque IV|Faraó
+EG3|-778|-769|Pami|Faraó
+EG3|-769|-731|Sisaque V|Faraó
+EG3|-731|-720|NONE|Faraó
+EG3|-720|-713|Piiê|Faraó
+EG3|-713|-705|Xabataca|Faraó
+EG3|-705|-690|Xabaca|Faraó
+EG3|-690|-664|Taraca|Faraó
+EG3|-404|-399|Amirteu|Faraó
+EG3|-399|-393|Neferites I|Faraó
+EG3|-393|-380|Acoris|Faraó
+EG3|-380|-362|Nectanebo I|Faraó
+EG3|-362|-360|Teos|Faraó
+EG3|-360|-342|Nectanebo II|Faraó

@@ -613,3 +613,44 @@ def dep_kind(name, y):
     for p, a, b, t in DEP:
         if a <= y <= b and p.search(name): return t
     return None
+
+# ---------- antes de 840: tipo só pelo nome, com regras próprias (#31, 11/dez/2026) ----------
+# As regras de cima são dos séculos IX–XXI (FORM, MONARCHY_MODERN, "Estado independente" de reserva) e erram na Antiguidade
+# ("Japão (cultura Jōmon)" virava Estado independente, "Domínio de Antígono" Domínio britânico). Aqui só vale o que o nome
+# diz sem dúvida; o resto fica sem tipo (não conferido).
+ANCIENT_FROM = 840
+ANCIENT = [(re.compile(p, re.I), t) for p, t in [
+    (r"guerra civil", "País em guerra civil"),
+    (r"\bdisputad", "Território disputado"),
+    (r"\b(revolta|rebelião|revolução|insurreição)\b", "Território em revolta"),
+    (r"\bguerra\b", "Território em guerra"),
+    (r"\bocupa(ção|da|do)\b", "Território ocupado"),
+    (r"\bprotetorado\b", "Protetorado"),
+    (r"\b(vassal[oa]s?|tributári[oa]s?|suserania)\b", "Estado vassalo"),
+    (r"\b(província|satrapia|sátrapa)\b", "Província"),
+    (r"\bdesabitad[oa]s?\b", "Território desabitado"),
+    (r"\breinos (locais|e chefias)|\bcidades-estados?\b|\be outros reinos\b|\breinos [a-záéíóú]+s\b", "Reinos e chefias locais"),
+    (r"\b(povos|tribos|chefias|cacicados|clãs|culturas?|caçadores|coletores|agricultores|pastores|nômades)\b", "Povos indígenas e chefias locais"),
+    (r"^impérios?\b", "Império"),
+    (r"^reinos?\b", "Reino"),
+    (r"^república\b", "República"),
+    (r"^califado\b", "Califado"),
+    (r"^canato\b|\bhorda\b", "Canato"),
+    (r"^emirado\b", "Emirado"),
+    (r"^grão-principado\b", "Grão-principado"),
+    (r"^principados?\b", "Principado"),
+    (r"^ducados?\b", "Ducado"),
+    (r"^condados?\b", "Condado"),
+    (r"^confederação\b", "Confederação"),
+    (r"^estados papais\b", "Estado papal (teocracia)"),
+]]
+
+def ancient_kind(name, own, y):
+    """tipo de território antes de 840, ou None"""
+    for p, t in ANCIENT:
+        if p.search(name): return t
+    b = base(name)
+    if re.match(r"^dinastia\b", b, re.I): return "Império" if y >= -221 else "Reino"   # China: imperadores desde Qin (221 a.C.)
+    if b == "Egito" and y < -30 and not own: return "Reino"   # faraós (Antigo, Médio e Novo Reino; en.wikipedia "Ancient Egypt")
+    if own: return "Território dependente"
+    return None

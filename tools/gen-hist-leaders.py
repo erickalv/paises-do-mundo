@@ -236,6 +236,7 @@ CADJ = re.compile(r"\((britânic|francês|francesa|holandês|holandesa|portugu|e
 VASSAL = re.compile(r"vassal|tribut|feudo|suserania|sob proteção", re.I)
 def ktype(name, own, y, c, ll):
     lon, lat = ll
+    if y < kinds.ANCIENT_FROM: return kinds.ancient_kind(name, own, y)
     t = ttype(name, own, y)
     if t in ("País independente", "Domínio britânico"):
         if t == "Domínio britânico": return t
