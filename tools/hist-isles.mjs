@@ -2,6 +2,8 @@
 // fontes: Wikipedia (New Caledonia, British Solomon Islands, Territorial evolution of the British Empire, List of French possessions and colonies)
 export const ISLES = {
   1900: [
+    // Svalbard sem Estado até o tratado (em vigor em 14/ago/1925); Jan Mayen da Noruega de jure em 27/fev/1930 (Wikipedia: Svalbard Treaty, Jan Mayen)
+    {"y": -2800, "y1": 1912, "r": {"Svalbard": null, "Jan Mayen": null}, "f": {"Svalbard": "blank", "Jan Mayen": "blank"}, "o": {"Svalbard": null, "Jan Mayen": null}},
     {"y": -2800, "y1": 1912, "r": {"Falkland Islands": null}},
     {"y": 1764, "y1": 1765, "r": {"Falkland Islands": "Ilhas Malvinas (França)"}, "f": {"Falkland Islands": "x:fr"}, "o": {"Falkland Islands": "França"}},
     {"y": 1766, "y1": 1766, "r": {"Falkland Islands": "Ilhas Malvinas (disputadas entre França e Grã-Bretanha)"}, "f": {"Falkland Islands": "blank"}, "o": {"Falkland Islands": null}},
@@ -31,6 +33,7 @@ export const ISLES = {
     {"y": 1892, "y1": 1912, "r": {"Gilbert Islands": "Ilhas Gilbert e Ellice (britânicas)"}, "f": {"Gilbert Islands": "x:gb"}, "o": {"Gilbert Islands": "Reino Unido"}},
   ],
   1914: [
+    {"y": 1913, "y1": 1919, "r": {"Svalbard": null, "Jan Mayen": null}, "f": {"Svalbard": "blank", "Jan Mayen": "blank"}, "o": {"Svalbard": null, "Jan Mayen": null}},
     {"y": 1913, "y1": 1919, "r": {"Falkland Islands": null}},
     {"y": 1913, "y1": 1919, "r": {"Falkland Islands": "Ilhas Malvinas (britânicas)"}, "f": {"Falkland Islands": "x:gb"}, "o": {"Falkland Islands": "Reino Unido"}},
     {"y": 1913, "y1": 1919, "r": {"New Caledonia": null}},
@@ -58,6 +61,9 @@ export const ISLES = {
     {"y": 1917, "y1": 1919, "r": {"Aland": "Ilhas Åland (Finlândia)"}, "f": {"Aland": "x:fi"}, "o": {"Aland": "Finlândia"}},
   ],
   1920: [
+    {"y": 1920, "y1": 1924, "r": {"Svalbard": null}, "f": {"Svalbard": "blank"}, "o": {"Svalbard": null}},
+    {"y": 1925, "y1": 1929, "r": {"Svalbard": "Svalbard (Noruega)"}, "f": {"Svalbard": "x:no"}, "o": {"Svalbard": "Noruega"}},
+    {"y": 1920, "y1": 1929, "r": {"Jan Mayen": null}, "f": {"Jan Mayen": "blank"}, "o": {"Jan Mayen": null}},
     {"y": 1920, "y1": 1929, "r": {"Falkland Islands": null}},
     {"y": 1920, "y1": 1929, "r": {"Falkland Islands": "Ilhas Malvinas (britânicas)"}, "f": {"Falkland Islands": "x:gb"}, "o": {"Falkland Islands": "Reino Unido"}},
     {"y": 1920, "y1": 1929, "r": {"New Caledonia": null}},
@@ -88,6 +94,7 @@ export const ISLES = {
     {"y": 1920, "y1": 1929, "r": {"Aland": "Ilhas Åland (Finlândia)"}, "f": {"Aland": "x:fi"}, "o": {"Aland": "Finlândia"}},
   ],
   1930: [
+    {"y": 1930, "y1": 1937, "r": {"Jan Mayen": "Jan Mayen (Noruega)"}, "f": {"Jan Mayen": "x:no"}, "o": {"Jan Mayen": "Noruega"}},
     {"y": 1930, "y1": 1937, "r": {"Falkland Islands": null}},
     {"y": 1930, "y1": 1937, "r": {"Falkland Islands": "Ilhas Malvinas (britânicas)"}, "f": {"Falkland Islands": "x:gb"}, "o": {"Falkland Islands": "Reino Unido"}},
     {"y": 1930, "y1": 1937, "r": {"New Caledonia": null}},
@@ -120,6 +127,7 @@ export const ISLES = {
     {"y": 1930, "y1": 1937, "r": {"Svalbard": "Svalbard (Noruega)"}, "f": {"Svalbard": "x:no"}, "o": {"Svalbard": "Noruega"}},
   ],
   1938: [
+    {"y": 1938, "y1": 1944, "r": {"Jan Mayen": "Jan Mayen (Noruega)"}, "f": {"Jan Mayen": "x:no"}, "o": {"Jan Mayen": "Noruega"}},
     {"y": 1938, "y1": 1944, "r": {"Falkland Islands": null}},
     {"y": 1938, "y1": 1944, "r": {"Falkland Islands": "Ilhas Malvinas (britânicas)"}, "f": {"Falkland Islands": "x:gb"}, "o": {"Falkland Islands": "Reino Unido"}},
     {"y": 1938, "y1": 1944, "r": {"French Polynesia": null}},
@@ -140,6 +148,7 @@ export const ISLES = {
     {"y": 1938, "y1": 1944, "r": {"Svalbard": "Svalbard (Noruega)"}, "f": {"Svalbard": "x:no"}, "o": {"Svalbard": "Noruega"}},
   ],
   1945: [
+    {"y": 1945, "y1": 1945, "r": {"Jan Mayen": "Jan Mayen (Noruega)"}, "f": {"Jan Mayen": "x:no"}, "o": {"Jan Mayen": "Noruega"}},
     {"y": 1945, "y1": 1945, "r": {"Falkland Islands": null}},
     {"y": 1945, "y1": 1945, "r": {"Falkland Islands": "Ilhas Malvinas (britânicas)"}, "f": {"Falkland Islands": "x:gb"}, "o": {"Falkland Islands": "Reino Unido"}},
     {"y": 1945, "y1": 1945, "r": {"New Caledonia": null}},

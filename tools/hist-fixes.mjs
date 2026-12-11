@@ -359,8 +359,11 @@ const MERV = [
 // Ahal e Merv de 1187 a 1334 (varredura de dez/2026: sem nome de 1187 a 1379 em Ahal): Corásmia desde a tomada de Nishapur por
 // Tekish (1187; Cliopatria: Khwarezmid Dynasty em Ahal desde 1187), conquista mongol (1220–21) e Ilcanato (1256–1335), com a
 // chave Persia, que já tem esses nomes (en.wikipedia: Khwarazmian Empire, Mongol conquest of the Khwarazmian Empire, Ilkhanate)
-for (let y = 1187; y <= 1219; y++) for (const k of MERV_KEYS) JN.push({ y, y1: y, jn: [k, "Império Corásmio"] });
-MERV.push(...join(1220, 1334, "Persia", ...MERV_KEYS));
+// as chaves CL ficam de fora nos anos em que hist-clio.mjs já lhes dá nome (senão a junção leva a unidade vizinha junto)
+const CL_YEARS = new Map(CLIO_GAPS.map(([k, , rng]) => [k, rng]));
+const freeIn = (k, y) => !(CL_YEARS.get(k) || []).some(([a, b]) => a <= y && y <= b);
+for (let y = 1187; y <= 1219; y++) for (const k of MERV_KEYS) if (freeIn(k, y)) JN.push({ y, y1: y, jn: [k, "Império Corásmio"] });
+for (let y = 1220; y <= 1334; y++) MERV.push(...join(y, y, "Persia", ...MERV_KEYS.filter((k) => freeIn(k, y))));
 // Reino de Kaabu (en.wikipedia "Kaabu": 1537–1867), no leste da Guiné-Bissau; antes e depois fica sem nome (Mali em declínio, Fuladu)
 const KAABU_KEYS = ["CL k18 | HB c68 | Portuguese Guinea", "HB c68 | Portuguese Guinea"];
 // Reino de Butua (Torwa), no sudoeste do Zimbábue (Khami), "c. 1450–1683" até a conquista rozvi (en.wikipedia "Kingdom of Butua";

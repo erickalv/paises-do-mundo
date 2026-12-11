@@ -360,11 +360,29 @@
    }
   },
   {
+   "key": "Jan Mayen",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "bbox": [
+     -9.5,
+     70.5,
+     -7.5,
+     71.5
+    ]
+   }
+  },
+  {
    "key": "Svalbard",
    "take": {
-    "from": "_none",
-    "adm0": [
-     "NOR"
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "iso": [
+     "NO-21"
     ]
    }
   },
@@ -1081,11 +1099,29 @@
    }
   },
   {
+   "key": "Jan Mayen",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "bbox": [
+     -9.5,
+     70.5,
+     -7.5,
+     71.5
+    ]
+   }
+  },
+  {
    "key": "Svalbard",
    "take": {
-    "from": "_none",
-    "adm0": [
-     "NOR"
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "iso": [
+     "NO-21"
     ]
    }
   },
@@ -1879,6 +1915,33 @@
     ],
     "iso": [
      "CL-AP"
+    ]
+   }
+  },
+  {
+   "key": "Jan Mayen",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "bbox": [
+     -9.5,
+     70.5,
+     -7.5,
+     71.5
+    ]
+   }
+  },
+  {
+   "key": "Svalbard",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "iso": [
+     "NO-21"
     ]
    }
   }
@@ -2777,6 +2840,33 @@
     ],
     "iso": [
      "CL-AP"
+    ]
+   }
+  },
+  {
+   "key": "Jan Mayen",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "bbox": [
+     -9.5,
+     70.5,
+     -7.5,
+     71.5
+    ]
+   }
+  },
+  {
+   "key": "Svalbard",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "iso": [
+     "NO-21"
     ]
    }
   }
@@ -53596,6 +53686,27 @@
      "HB c48 | Sakhalin"
     ]
    }
+  },
+  {
+   "key": "Svalbard",
+   "take": {
+    "from": "Norway",
+    "iso": [
+     "NO-21"
+    ]
+   }
+  },
+  {
+   "key": "Jan Mayen",
+   "take": {
+    "from": "Norway",
+    "bbox": [
+     -9.5,
+     70.5,
+     -7.5,
+     71.5
+    ]
+   }
   }
  ],
  "1945": [
@@ -53708,11 +53819,29 @@
    }
   },
   {
+   "key": "Jan Mayen",
+   "take": {
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "bbox": [
+     -9.5,
+     70.5,
+     -7.5,
+     71.5
+    ]
+   }
+  },
+  {
    "key": "Svalbard",
    "take": {
-    "from": "_none",
-    "adm0": [
-     "NOR"
+    "from": [
+     "_none",
+     "Norway"
+    ],
+    "iso": [
+     "NO-21"
     ]
    }
   },
