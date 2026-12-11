@@ -53707,6 +53707,90 @@
      71.5
     ]
    }
+  },
+  {
+   "key": "SD Nubia | HB c196 | Anglo-Egyptian Sudan",
+   "cut": {
+    "bbox": [
+     29.8,
+     19.8,
+     31.8,
+     22.3
+    ],
+    "from": [
+     "HB c196 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "SD Nubia | CL k10 | HB c196 | Anglo-Egyptian Sudan",
+   "cut": {
+    "bbox": [
+     29.8,
+     19.8,
+     31.8,
+     22.3
+    ],
+    "from": [
+     "CL k10 | HB c196 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "SD Nubia | HB c36 | Anglo-Egyptian Sudan",
+   "cut": {
+    "bbox": [
+     29.8,
+     19.8,
+     31.8,
+     22.3
+    ],
+    "from": [
+     "HB c36 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "SD Nubia | CL k10 | HB c36 | Anglo-Egyptian Sudan",
+   "cut": {
+    "bbox": [
+     29.8,
+     19.8,
+     31.8,
+     22.3
+    ],
+    "from": [
+     "CL k10 | HB c36 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "SD Nubia | CL k10 | HB c63 | Anglo-Egyptian Sudan",
+   "cut": {
+    "bbox": [
+     29.8,
+     19.8,
+     31.8,
+     22.3
+    ],
+    "from": [
+     "CL k10 | HB c63 | Anglo-Egyptian Sudan"
+    ]
+   }
+  },
+  {
+   "key": "SD Nubia | HB c63 | Anglo-Egyptian Sudan",
+   "cut": {
+    "bbox": [
+     29.8,
+     19.8,
+     31.8,
+     22.3
+    ],
+    "from": [
+     "HB c63 | Anglo-Egyptian Sudan"
+    ]
+   }
   }
  ],
  "1945": [

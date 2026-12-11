@@ -360,7 +360,7 @@ const MERV = [
 // Tekish (1187; Cliopatria: Khwarezmid Dynasty em Ahal desde 1187), conquista mongol (1220–21) e Ilcanato (1256–1335), com a
 // chave Persia, que já tem esses nomes (en.wikipedia: Khwarazmian Empire, Mongol conquest of the Khwarazmian Empire, Ilkhanate)
 // as chaves CL ficam de fora nos anos em que hist-clio.mjs já lhes dá nome (senão a junção leva a unidade vizinha junto)
-const CL_YEARS = new Map(CLIO_GAPS.map(([k, , rng]) => [k, rng]));
+const CL_YEARS = new Map([...HB_GAPS, ...CLIO_GAPS].map(([k, , rng]) => [k, rng]));
 const freeIn = (k, y) => !(CL_YEARS.get(k) || []).some(([a, b]) => a <= y && y <= b);
 for (let y = 1187; y <= 1219; y++) for (const k of MERV_KEYS) if (freeIn(k, y)) JN.push({ y, y1: y, jn: [k, "Império Corásmio"] });
 for (let y = 1220; y <= 1334; y++) MERV.push(...join(y, y, "Persia", ...MERV_KEYS.filter((k) => freeIn(k, y))));
@@ -369,7 +369,25 @@ const KAABU_KEYS = ["CL k18 | HB c68 | Portuguese Guinea", "HB c68 | Portuguese 
 // Reino de Butua (Torwa), no sudoeste do Zimbábue (Khami), "c. 1450–1683" até a conquista rozvi (en.wikipedia "Kingdom of Butua";
 // OpenHistoricalMap: Kingdom of Torwa); só nos anos em que a terra estava sem nome
 const BUTUA_KEYS = ["HB c121 | Rhodesia", "HB c239 | Rhodesia"];
+// Norte do Sudão (issue #36; en.wikipedia "Funj Sultanate"): o sultanato (1504–1821) ia até Dongola (1523) e, no auge, da Terceira
+// Catarata para o sul; Dongola caiu para os Shaykiyya por volta de 1782. Ao norte da catarata, os otomanos (Qasr Ibrim até 1570,
+// "fourteen years later" na Terceira Catarata; Hannik, 1585, logo ao sul dela, virou a fronteira) até a conquista egípcia de 1820–21.
+// Corte em 19,8° N no vale (chaves "SD Nubia | X" em hist-overrides.json); o resto das células do hb, que ele mesmo dá ao Funje em
+// 1783–1814, fica Funje de 1504 a 1781 nos anos sem outro nome.
+const NUBIA_SRC = ["HB c196 | Anglo-Egyptian Sudan", "CL k10 | HB c196 | Anglo-Egyptian Sudan", "HB c36 | Anglo-Egyptian Sudan",
+  "CL k10 | HB c36 | Anglo-Egyptian Sudan", "CL k10 | HB c63 | Anglo-Egyptian Sudan", "HB c63 | Anglo-Egyptian Sudan"];
+const FUNJ_KEYS = ["HB c63 | Anglo-Egyptian Sudan", "CL k10 | HB c63 | Anglo-Egyptian Sudan", "HB c196 | Anglo-Egyptian Sudan",
+  "CL k10 | HB c196 | Anglo-Egyptian Sudan", "HB c178 | Anglo-Egyptian Sudan"];
+for (let y = 1504; y <= 1781; y++) for (const k of FUNJ_KEYS) if (freeIn(k, y)) JN.push({ y, y1: y, jn: [k, "Sultanato Funje"] });
+// 1504–1583 ao norte da catarata: nenhuma fonte diz de quem era (o Funje "as far north as Dongola"), fica sem nome
+const NUBIA = NUBIA_SRC.flatMap((k) => [...join(-3000, 1503, k, `SD Nubia | ${k}`), ...join(1821, 1912, k, `SD Nubia | ${k}`),
+  { y: 1504, y1: 1583, r: { [`SD Nubia | ${k}`]: null }, f: { [`SD Nubia | ${k}`]: "blank" }, o: { [`SD Nubia | ${k}`]: null } }]);
+// 1798–1800: a ocupação francesa parou em Assuã/Filas, a Baixa Núbia ficou com os cachefes (sem nome aqui)
+const NUBIA_K = NUBIA_SRC.map((k) => `SD Nubia | ${k}`);
+NUBIA.push(...join(1584, 1797, "Egypt", ...NUBIA_K), ...join(1801, 1820, "Egypt", ...NUBIA_K),
+  ...NUBIA_K.map((k) => ({ y: 1798, y1: 1800, r: { [k]: null }, f: { [k]: "blank" }, o: { [k]: null } })));
 const AFR_GAPS = [
+  ...NUBIA,
   ...perYear(1537, 1867, { m: ["Reino de Kaabu", "blank", KAABU_KEYS], o: { [KAABU_KEYS[0]]: null } }),
   ...perYear(1492, 1499, { m: ["Reino de Butua (Torwa)", "blank", BUTUA_KEYS], o: { [BUTUA_KEYS[0]]: null } }),
   ...perYear(1530, 1682, { m: ["Reino de Butua (Torwa)", "blank", BUTUA_KEYS], o: { [BUTUA_KEYS[0]]: null } }),
