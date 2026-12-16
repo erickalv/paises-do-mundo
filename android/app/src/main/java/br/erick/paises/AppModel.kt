@@ -22,11 +22,8 @@ sealed class DialogKind {
 /** softer yellow: colonies, dependencies and occupied land of a selected country (History tab) */
 private const val UNKNOWN = "Sem informação neste mapa"
 /** filter by category (History tab): the territories outside every chosen category */
-/** colours of the chosen categories (several at once), no yellow, which marks the tapped territory; same as CAT_COLORS in MainActivity */
-val CAT_COLORS = intArrayOf(
-    0xFF5FA8A0.toInt(), 0xFFD9765F.toInt(), 0xFF5B8FD6.toInt(), 0xFF9B7BD1.toInt(),
-    0xFF7FB069.toInt(), 0xFFC96BA8.toInt(), 0xFF4FC3D9.toInt(), 0xFFA0704B.toInt(),
-)
+/** how many categories can be coloured at once (the colours are the theme's: Theme.cats) */
+const val MAX_CATS = 8
 
 /** Who rules a unit, read from its owner text and name: "Reino Unido", "protetorado britânico", "(ocupação alemã)"... */
 private val RULER_ADJ = mapOf(
@@ -346,6 +343,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** tab of the side panel: 0 = search, 1 = colours by category */
     var sideTab by mutableStateOf(1)
     var optionsOpen by mutableStateOf(false)
+    /** page of Opções shown inside it; null = the main list */
+    var optionsPage by mutableStateOf<OptionsPage?>(null)
     /** the years are running on their own */
     var playing by mutableStateOf(false)
 
@@ -359,13 +358,13 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var filters by mutableStateOf<List<Category>>(emptyList())
     /** colour of each chosen category; it keeps its colour when another one is removed */
     private val catColor = HashMap<String, Int>()
-    fun colorOf(c: Category): Int = catColor[c.id] ?: CAT_COLORS[0]
+    fun colorOf(c: Category): Int = ui.cats[catColor[c.id] ?: 0]
     fun isOn(c: Category) = filters.any { it.id == c.id }
     fun toggleFilter(c: Category) {
         if (isOn(c)) { filters = filters.filter { it.id != c.id }; catColor.remove(c.id); return }
-        if (filters.size >= CAT_COLORS.size) return
+        if (filters.size >= MAX_CATS) return
         val used = catColor.values.toSet()
-        catColor[c.id] = CAT_COLORS.first { it !in used }
+        catColor[c.id] = (0 until MAX_CATS).first { it !in used }
         filters = filters + c
     }
     fun clearFilters() { filters = emptyList(); catColor.clear() }

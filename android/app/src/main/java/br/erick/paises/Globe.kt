@@ -562,6 +562,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         evText.color = t.event; evTextOld.color = (t.event and 0x00FFFFFF) or (0xCC shl 24)
         flagBorder.color = if (t.light) 0x33000000 else Color.parseColor("#2A2F3A")
         strokeTop.color = (t.accent and 0x00FFFFFF) or (0x88 shl 24)
+        // ruler cards: the same paper and ink as the rest of the app
+        ldBg.color = (t.sheet and 0x00FFFFFF) or (0xF7 shl 24); ldName.color = t.text; ldSmall.color = t.muted
     }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -880,8 +882,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     /** no portrait (or not read yet): a silhouette in warm greys, as TimeMap does; while loading it is a shade lighter */
     private fun drawSilhouette(canvas: Canvas, x: Float, y: Float, av: Float, loading: Boolean) {
         ldRect.set(x, y, x + av, y + av)
-        ldAvatar.color = if (loading) 0xFFE4DFD6.toInt() else 0xFFCFC8BC.toInt()
-        ldAvatarFg.color = if (loading) 0xFFF1EDE6.toInt() else 0xFFEDE8E0.toInt()
+        val t = ui
+        ldAvatar.color = if (loading) t.surf else t.surf2
+        ldAvatarFg.color = (t.muted and 0x00FFFFFF) or ((if (loading) 0x40 else 0x80) shl 24)
         canvas.drawRect(ldRect, ldAvatar)
         val cx = x + av / 2
         canvas.drawCircle(cx, y + av * 0.38f, av * 0.2f, ldAvatarFg)

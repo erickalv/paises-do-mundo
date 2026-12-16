@@ -27,6 +27,9 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.ScrollState
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -100,7 +103,7 @@ fun NavBar(model: AppModel) {
     Row(Modifier.fillMaxWidth().background(Sheet).swallow().navigationBarsPadding().height(60.dp)) {
         NavItem("Jogar", model.mode == Mode.START && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
         NavItem("História", model.mode == Mode.HISTORY && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
-        NavItem("Opções", model.optionsOpen, Modifier.weight(1f), ::sliders) { model.playing = false; model.optionsOpen = true }
+        NavItem("Opções", model.optionsOpen, Modifier.weight(1f), ::sliders) { model.playing = false; model.optionsPage = null; model.optionsOpen = true }
     }
 }
 
@@ -347,49 +350,102 @@ fun PlaceCard(model: AppModel) {
     }
 }
 
-// ---------------------------------------------------------------- Opções (whole screen)
+// ---------------------------------------------------------------- Opções (whole screen), as the settings of a phone
+enum class OptionsPage(val title: String) { THEME("Tema"), LAYERS("Camadas do globo"), ABOUT("Sobre") }
+
 @Composable
 fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
+    val page = model.optionsPage
     Column(Modifier.fillMaxSize().background(Bg).swallow()) {
-        Column(Modifier.weight(1f).fillMaxWidth().statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 16.dp)) {
-            Text("Opções", color = TextC, fontSize = 26.sp, fontWeight = FontWeight.Bold)
-            Section("Tema")
-            for (t in THEMES) ThemeRow(t, ui.id == t.id) { model.pickTheme(t) }
-            Section("Ajuda")
-            Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable(onClick = onReport).padding(vertical = 10.dp)) {
-                Text("Reportar um problema", color = TextC, fontSize = 15.sp)
-                Text("Envia a tela e os dados", color = Muted, fontSize = 12.sp)
+        Column(Modifier.weight(1f).fillMaxWidth().statusBarsPadding()) {
+            if (page != null) Box(
+                Modifier.padding(start = 8.dp, top = 8.dp).size(44.dp).clip(CircleShape).clickable { model.optionsPage = null }.semantics { contentDescription = "Voltar" },
+                contentAlignment = Alignment.Center,
+            ) { Ico(22.dp, TextC) { chevron(it, false) } }
+            Text(page?.title ?: "Opções", color = TextC, fontSize = 30.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 24.dp, end = 24.dp, top = if (page == null) 36.dp else 4.dp, bottom = 16.dp))
+            // each page starts at its top
+            val scroll = remember(page) { ScrollState(0) }
+            Column(Modifier.weight(1f).fillMaxWidth().verticalScroll(scroll).padding(start = 16.dp, end = 16.dp, bottom = 16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                when (page) {
+                    null -> {
+                        Group {
+                            SettingRow("Tema", ui.name, ::palette) { model.optionsPage = OptionsPage.THEME }
+                            Divider()
+                            val on = listOfNotNull(
+                                "Nomes".takeIf { model.histLabels }, "Cidades".takeIf { model.showCities }, "Eventos".takeIf { model.showEvents },
+                                "Líderes".takeIf { model.showLeaders }, "Bandeiras".takeIf { model.histFlags },
+                            )
+                            SettingRow("Camadas do globo", if (on.isEmpty()) "Nenhuma ligada" else on.joinToString(", "), ::layers) { model.optionsPage = OptionsPage.LAYERS }
+                        }
+                        Group {
+                            SettingRow("Reportar um problema", "Envia a tela e os dados", ::bubble, arrow = false, onClick = onReport)
+                            Divider()
+                            SettingRow("Sobre", "Mapas, foto de satélite e versão", ::info) { model.optionsPage = OptionsPage.ABOUT }
+                        }
+                    }
+                    OptionsPage.THEME -> Group { for ((k, t) in THEMES.withIndex()) { if (k > 0) Divider(); ThemeRow(t, ui.id == t.id) { model.pickTheme(t) } } }
+                    OptionsPage.LAYERS -> {
+                        Group {
+                            Column(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
+                                ToggleRow("Nomes dos territórios", model.histLabels) { model.toggleHistLabels() }
+                                ToggleRow("Cidades", model.showCities) { model.toggleCities() }
+                                ToggleRow("Eventos", model.showEvents) { model.toggleEvents() }
+                                ToggleRow("Líderes", model.showLeaders) { model.toggleLeaders() }
+                                ToggleRow("Bandeiras", model.histFlags) { model.toggleHistFlags() }
+                            }
+                        }
+                        Note("Valem para a tela História.")
+                    }
+                    OptionsPage.ABOUT -> {
+                        val ctx = LocalContext.current
+                        val version = remember { try { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName } catch (_: Exception) { null } }
+                        Note("As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.")
+                        Note("Foto de satélite: Blue Marble, NASA Earth Observatory.")
+                        if (version != null) Note("Versão $version")
+                    }
+                }
             }
-            Section("Sobre os mapas")
-            Text(
-                "As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.",
-                color = Muted, fontSize = 13.sp, lineHeight = 18.sp,
-            )
-            Text("Foto de satélite: Blue Marble, NASA Earth Observatory.", color = Muted, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(top = 8.dp))
         }
         NavBar(model)
     }
 }
 
-/** one theme: a small globe in its colours, the name, and a ring around the chosen one */
+/** a card holding related rows */
 @Composable
-private fun ThemeRow(t: Theme, on: Boolean, onClick: () -> Unit) {
-    val shape = ButtonShape
-    Row(
-        Modifier.fillMaxWidth().padding(vertical = 3.dp).clip(shape).background(if (on) Surface2 else Surface)
-            .clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.size(34.dp).clip(CircleShape).background(Color(t.sea0)), contentAlignment = Alignment.Center) {
-            Row { for (k in 0..2) Box(Modifier.size(width = 7.dp, height = (16 - k * 3).dp).background(Color(t.land[k]).copy(alpha = 1f))) }
-        }
-        Spacer(Modifier.width(12.dp))
-        Text(t.name, color = TextC, fontSize = 15.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, modifier = Modifier.weight(1f))
-        if (on) Ico(18.dp, Gold) { check(it) }
-    }
+private fun Group(content: @Composable ColumnScope.() -> Unit) {
+    Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(ui.radius.dp)).background(Sheet), content = content)
 }
 
 @Composable
-private fun Section(title: String) {
-    Text(title, color = Gold, fontSize = 13.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 20.dp, bottom = 6.dp))
+private fun Divider() = Box(Modifier.fillMaxWidth().padding(start = 68.dp).height(1.dp).background(Line.copy(alpha = .6f)))
+
+@Composable
+private fun Note(text: String) = Text(text, color = Muted, fontSize = 14.sp, lineHeight = 20.sp, modifier = Modifier.padding(horizontal = 8.dp))
+
+@Composable
+private fun SettingRow(title: String, summary: String, icon: (Float) -> Path, arrow: Boolean = true, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 68.dp).clickable(onClick = onClick).padding(horizontal = 14.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(40.dp).clip(CircleShape).background(Surface2), contentAlignment = Alignment.Center) { Ico(21.dp, Gold) { icon(it) } }
+        Spacer(Modifier.width(14.dp))
+        Column(Modifier.weight(1f)) {
+            Text(title, color = TextC, fontSize = 16.sp, fontWeight = FontWeight.Medium)
+            Text(summary, color = Muted, fontSize = 13.sp, lineHeight = 17.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        }
+        if (arrow) Ico(16.dp, Muted) { chevron(it, true) }
+    }
 }
+
+/** one theme: a small globe in its colours, the name, and a mark on the chosen one */
+@Composable
+private fun ThemeRow(t: Theme, on: Boolean, onClick: () -> Unit) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 64.dp).clickable(onClick = onClick).padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(38.dp).clip(CircleShape).background(Color(t.sea0)), contentAlignment = Alignment.Center) {
+            Row { for (k in 0..2) Box(Modifier.size(width = 8.dp, height = (18 - k * 3).dp).background(Color(t.land[k]).copy(alpha = 1f))) }
+        }
+        Spacer(Modifier.width(14.dp))
+        Text(t.name, color = TextC, fontSize = 16.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, modifier = Modifier.weight(1f))
+        if (on) Ico(20.dp, Gold) { check(it) }
+    }
+}
+
+private fun info(s: Float) = pathOf(s) { circle(12f, 12f, 9f, it); m(12f, 11f, it); l(12f, 16.5f, it); m(12f, 7.6f, it); l(12f, 7.7f, it) }

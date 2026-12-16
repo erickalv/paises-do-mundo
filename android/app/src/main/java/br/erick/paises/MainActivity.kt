@@ -108,7 +108,6 @@ internal val Cta get() = Color(ui.accent)
 private val Ok = Color(0xFF7FCB8A)
 private val Warn = Color(0xFFE6B35C)
 private val Err = Color(0xFFE5736B)
-private val LoC = Color(0xFF9C988E)
 
 class MainActivity : ComponentActivity() {
     private lateinit var host: GlobeHost
@@ -221,7 +220,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             reporter.draft != null -> reporter.draft = null
             reporter.problem != null -> reporter.problem = null
             model.dialog != null -> model.dialog = null
-            model.optionsOpen -> model.optionsOpen = false
+            model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
             model.eventCard != null -> model.eventCard = null
@@ -483,7 +482,7 @@ private fun FilterKey(model: AppModel, top: Dp) {
         ) {
             for (f in model.filters) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.size(12.dp).clip(CircleShape).background(Color(model.colorOf(f))))
+                    Box(Modifier.size(12.dp).clip(CircleShape).background(Color(model.colorOf(f) or 0xFF000000.toInt())))
                     Spacer(Modifier.width(8.dp))
                     Column(Modifier.widthIn(max = 230.dp)) {
                         Text(f.label, color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -593,7 +592,7 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                 }
             } else {
                 val groups = remember { categoryGroups(model.data) }
-                Text("Toque nas categorias para colorir no mapa os territórios de cada uma (até ${CAT_COLORS.size} ao mesmo tempo, cada uma com sua cor). " +
+                Text("Toque nas categorias para colorir no mapa os territórios de cada uma (até ${MAX_CATS} ao mesmo tempo, cada uma com sua cor). " +
                     "Um território em mais de uma fica com a cor da primeira escolhida. As cores continuam ao mudar o ano.",
                     color = Muted, fontSize = 12.sp, modifier = Modifier.padding(start = 4.dp, end = 4.dp, bottom = 8.dp))
                 LazyColumn(Modifier.fillMaxWidth().weight(1f)) {
@@ -614,8 +613,8 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                         val isOpen = open[g] ?: (g == groups.first().first || cats.any { model.isOn(it) })
                         if (isOpen) items(cats, key = { "c:$g:${it.label}" }) { c ->
                             val on = model.isOn(c)
-                            val full = !on && model.filters.size >= CAT_COLORS.size
-                            val col = if (on) Color(model.colorOf(c)) else LoC
+                            val full = !on && model.filters.size >= MAX_CATS
+                            val col = if (on) Color(model.colorOf(c) or 0xFF000000.toInt()) else Muted
                             Row(
                                 Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(enabled = !full) { model.toggleFilter(c) }
                                     .padding(start = 14.dp, end = 8.dp, top = 10.dp, bottom = 10.dp),
@@ -938,7 +937,7 @@ internal fun palette(s: Float) = pathOf(s) {
     circle(7.6f, 11.2f, 1.1f, it); circle(10f, 7.2f, 1.1f, it); circle(14.6f, 7.2f, 1.1f, it); circle(17.4f, 10.4f, 1.1f, it)
 }
 /** speech bubble with "!": Reportar */
-private fun bubble(s: Float) = pathOf(s) {
+internal fun bubble(s: Float) = pathOf(s) {
     m(5f, 4f, it); l(19f, 4f, it); quadraticBezierTo(21f * it, 4f * it, 21f * it, 6f * it); l(21f, 15f, it)
     quadraticBezierTo(21f * it, 17f * it, 19f * it, 17f * it); l(10f, 17f, it); l(6f, 21f, it); l(6f, 17f, it); l(5f, 17f, it)
     quadraticBezierTo(3f * it, 17f * it, 3f * it, 15f * it); l(3f, 6f, it); quadraticBezierTo(3f * it, 4f * it, 5f * it, 4f * it); close()
