@@ -92,16 +92,19 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
-internal val Bg = Color(0xFF000000)
-internal val Surface = Color(0xFF121826)
-internal val Surface2 = Color(0xFF22324F)
-internal val Sheet = Color(0xFF121A29)
-internal val Line = Color(0xFF2A3346)
-internal val Line2 = Color(0xFF4A5E85)
-internal val TextC = Color(0xFFF2EEE4)
-internal val Muted = Color(0xFF8D95A8)
-internal val Gold = Color(0xFFE6C66E)
-internal val Cta = Color(0xFFE8DFC6)
+// colours of the theme in use (see Themes.kt)
+internal val Bg get() = Color(ui.bg)
+internal val Surface get() = Color(ui.surf)
+internal val Surface2 get() = Color(ui.surf2)
+internal val Sheet get() = Color(ui.sheet)
+internal val Line get() = Color(ui.line)
+internal val Line2 get() = Color(ui.line2)
+internal val TextC get() = Color(ui.text)
+internal val Muted get() = Color(ui.muted)
+internal val Ink get() = Color(ui.ink)
+internal val Gold get() = Color(ui.accent)
+internal val OnGold get() = Color(ui.onAccent)
+internal val Cta get() = Color(ui.accent)
 private val Ok = Color(0xFF7FCB8A)
 private val Warn = Color(0xFFE6B35C)
 private val Err = Color(0xFFE5736B)
@@ -121,7 +124,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
         // the window shows the background colour at once; the data is read off the main thread so the app never freezes opening
-        setContent { Box(Modifier.fillMaxSize().background(Color.Black)) }
+        ui = themeById(getSharedPreferences("paises", Context.MODE_PRIVATE).getString("theme", null))
+        setContent { Box(Modifier.fillMaxSize().background(Bg)) }
         val main = Handler(Looper.getMainLooper())
         Thread {
             val loaded = try { load() } catch (t: Throwable) { main.post { throw t }; return@Thread }
@@ -155,8 +159,6 @@ class MainActivity : ComponentActivity() {
             override fun cities() = model.cities()
             override fun events() = model.events()
             override fun labelMode() = model.labelMode()
-            override fun atlas() = model.atlasOn()
-            override fun timemap() = model.timemapOn()
             override fun histFlags() = model.mode == Mode.HISTORY && model.histFlags
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
@@ -200,7 +202,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, model.timemap, model.atlas, model.night, model.showLeaders) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, ui, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47
@@ -342,7 +344,7 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
             }
             Spacer(Modifier.height(12.dp))
             when {
-                sum != null -> Text(sum!!.extract, color = Color(0xFFD5D9E2), fontSize = 15.sp, lineHeight = 21.sp)
+                sum != null -> Text(sum!!.extract, color = Ink, fontSize = 15.sp, lineHeight = 21.sp)
                 failed -> Text(if (e.wiki == null) if (e.kind == "lead") "Sem artigo da Wikipedia ligado a esta pessoa." else "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = 14.sp)
                 else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = 14.sp)
             }
@@ -364,10 +366,10 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
 @Composable
 private fun ReportButton(reporter: Reporter, onClick: () -> Unit) {
     Box(
-        Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, Color(0xFF232B3D), CircleShape)
+        Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape)
             .clickable(enabled = !reporter.busy, onClick = onClick),
         contentAlignment = Alignment.Center,
-    ) { Ico(22.dp, if (reporter.busy) Gold else Color(0xFFC9D1E0)) { s -> bubble(s) } }
+    ) { Ico(22.dp, if (reporter.busy) Gold else Ink) { s -> bubble(s) } }
 }
 
 /** the print just taken, the state of the app and a comment; "Enviar" opens the new issue on GitHub */
@@ -383,7 +385,7 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
         contentAlignment = Alignment.BottomCenter,
     ) {
         Column(
-            Modifier.fillMaxWidth().imePadding().navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(22.dp)).background(Color(0xFF141B2A))
+            Modifier.fillMaxWidth().imePadding().navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(22.dp)).background(Sheet)
                 .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(18.dp),
         ) {
             Text("Reportar", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
@@ -399,7 +401,7 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
                 Box(
                     Modifier.weight(1f).height(150.dp).clip(RoundedCornerShape(12.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(12.dp)).padding(10.dp),
                 ) {
-                    if (text.isEmpty()) Text("O que está errado? (opcional)", color = Color(0xFF7A8296), fontSize = 15.sp)
+                    if (text.isEmpty()) Text("O que está errado? (opcional)", color = Muted, fontSize = 15.sp)
                     BasicTextField(
                         value = text, onValueChange = { text = it },
                         textStyle = TextStyle(color = TextC, fontSize = 15.sp),
@@ -413,7 +415,7 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
                 modifier = Modifier.padding(top = 10.dp).clickable { showCtx = !showCtx })
             if (showCtx) {
                 LazyColumn(Modifier.fillMaxWidth().heightIn(max = 160.dp).padding(top = 6.dp)) {
-                    item { Text(d.context, color = Color(0xFFB4BBCA), fontSize = 12.sp) }
+                    item { Text(d.context, color = Muted, fontSize = 12.sp) }
                 }
             }
             Spacer(Modifier.height(14.dp))
@@ -431,18 +433,18 @@ private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
         contentAlignment = Alignment.Center,
     ) {
         Column(
-            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Color(0xFF141B2A))
+            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Sheet)
                 .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Text(p.kind, color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
             Spacer(Modifier.height(8.dp))
-            Text("Enviar o relatório do erro?", color = Color(0xFFB4BBCA), fontSize = 15.sp, textAlign = TextAlign.Center)
+            Text("Enviar o relatório do erro?", color = Muted, fontSize = 15.sp, textAlign = TextAlign.Center)
             Spacer(Modifier.height(14.dp))
             Box(
                 Modifier.fillMaxWidth().height(90.dp).clip(RoundedCornerShape(12.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(12.dp)).padding(10.dp),
             ) {
-                if (text.isEmpty()) Text("O que você estava fazendo? (opcional)", color = Color(0xFF7A8296), fontSize = 15.sp)
+                if (text.isEmpty()) Text("O que você estava fazendo? (opcional)", color = Muted, fontSize = 15.sp)
                 BasicTextField(
                     value = text, onValueChange = { text = it },
                     textStyle = TextStyle(color = TextC, fontSize = 15.sp),
@@ -462,7 +464,7 @@ internal fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(onClick = onClick).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(label, color = TextC, fontSize = 15.sp, modifier = Modifier.weight(1f))
         Box(Modifier.width(40.dp).height(24.dp).clip(CircleShape).background(if (on) Gold else Surface2).padding(3.dp)) {
-            Box(Modifier.size(18.dp).align(if (on) Alignment.CenterEnd else Alignment.CenterStart).clip(CircleShape).background(if (on) Color(0xFF15181F) else TextC))
+            Box(Modifier.size(18.dp).align(if (on) Alignment.CenterEnd else Alignment.CenterStart).clip(CircleShape).background(if (on) OnGold else TextC))
         }
     }
 }
@@ -473,7 +475,7 @@ internal fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
 private fun FilterKey(model: AppModel, top: Dp) {
     Box(Modifier.fillMaxWidth().padding(top = top + 8.dp), contentAlignment = Alignment.TopCenter) {
         Column(
-            Modifier.padding(horizontal = 20.dp).clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(18.dp))
+            Modifier.padding(horizontal = 20.dp).clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(18.dp))
                 .padding(start = 12.dp, end = 4.dp, top = 4.dp, bottom = 4.dp),
         ) {
             for (f in model.filters) {
@@ -487,7 +489,7 @@ private fun FilterKey(model: AppModel, top: Dp) {
                     }
                     Spacer(Modifier.width(4.dp))
                     Box(Modifier.size(30.dp).clip(CircleShape).clickable { model.toggleFilter(f) }, contentAlignment = Alignment.Center) {
-                        Ico(14.dp, Color(0xFFC9D1E0)) { s -> close(s) }
+                        Ico(14.dp, Ink) { s -> close(s) }
                     }
                 }
             }
@@ -538,12 +540,12 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(if (tab == 1) "Classificar" else "Buscar território", color = TextC, fontSize = 21.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                 Box(Modifier.size(40.dp).clip(CircleShape).clickable { model.sideOpen = false }, contentAlignment = Alignment.Center) {
-                    Ico(18.dp, Color(0xFFC9D1E0)) { s -> close(s) }
+                    Ico(18.dp, Ink) { s -> close(s) }
                 }
             }
             Spacer(Modifier.height(10.dp))
             Row(
-                Modifier.clip(RoundedCornerShape(22.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(22.dp)).padding(4.dp),
+                Modifier.clip(RoundedCornerShape(22.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(22.dp)).padding(4.dp),
                 horizontalArrangement = Arrangement.spacedBy(4.dp),
             ) {
                 TabButton("Classificar", tab == 1) { tab = 1 }
@@ -558,7 +560,7 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                     Ico(18.dp, Muted) { s -> search(s) }
                     Spacer(Modifier.width(8.dp))
                     Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-                        if (q.isEmpty()) Text("Nome do território…", color = Color(0xFF7A8296), fontSize = 16.sp)
+                        if (q.isEmpty()) Text("Nome do território…", color = Muted, fontSize = 16.sp)
                         BasicTextField(
                             value = q, onValueChange = { q = it }, singleLine = true,
                             textStyle = TextStyle(color = TextC, fontSize = 16.sp), cursorBrush = SolidColor(Gold),
@@ -626,7 +628,7 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                             ) {
                                 Box(Modifier.size(14.dp).clip(CircleShape).background(if (on) col else Color.Transparent).border(1.5.dp, col.copy(alpha = if (full) .4f else 1f), CircleShape))
                                 Spacer(Modifier.width(10.dp))
-                                Text(c.label, color = if (on) TextC else Color(0xFFC9D1E0), fontSize = 14.sp, modifier = Modifier.weight(1f))
+                                Text(c.label, color = if (on) TextC else Ink, fontSize = 14.sp, modifier = Modifier.weight(1f))
                             }
                         }
                     }
@@ -655,7 +657,7 @@ private fun StartSheet(model: AppModel) {
     ) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
             Text("Escolher regiões", color = TextC, fontSize = 19.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
-            Text(if (total == model.data.entities.size) "$total países e territórios" else "$total selecionados", color = Color(0xFF9AA3B5), fontSize = 14.sp)
+            Text(if (total == model.data.entities.size) "$total países e territórios" else "$total selecionados", color = Muted, fontSize = 14.sp)
         }
         Spacer(Modifier.height(16.dp))
         val chips = REGIONS.map { (r, name) -> Triple(name, model.data.entities.count { it.region == r }, r) } + Triple("Todas", model.data.entities.size, "*")
@@ -675,18 +677,18 @@ private fun StartSheet(model: AppModel) {
                     .clickable(enabled = enabled) { model.start(true) },
                 horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
             ) {
-                Ico(20.dp, Color(0xFFD5DBE7)) { s -> book(s) }
+                Ico(20.dp, TextC) { s -> book(s) }
                 Spacer(Modifier.width(10.dp))
-                Text("Treino", color = Color(0xFFD5DBE7).copy(alpha = if (enabled) 1f else .45f), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
+                Text("Treino", color = TextC.copy(alpha = if (enabled) 1f else .45f), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
             }
             Row(
                 Modifier.weight(1.35f).height(58.dp).clip(CircleShape).background(Cta.copy(alpha = if (enabled) 1f else .45f))
                     .clickable(enabled = enabled) { model.start(false) },
                 horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
             ) {
-                Ico(16.dp, Color(0xFF15181F), fill = true) { s -> play(s) }
+                Ico(16.dp, OnGold, fill = true) { s -> play(s) }
                 Spacer(Modifier.width(12.dp))
-                Text("INICIAR", color = Color(0xFF15181F), fontSize = 17.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.4.sp)
+                Text("INICIAR", color = OnGold, fontSize = 17.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.4.sp)
             }
         }
     }
@@ -700,10 +702,10 @@ private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onCl
             .border(1.5.dp, if (on) Line2 else Line, shape).clickable(onClick = onClick).padding(horizontal = 14.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, Color(0xFFE8ECF4)) { s -> check(s) } }
+        Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, TextC) { s -> check(s) } }
         Spacer(Modifier.width(10.dp))
-        Text(name, color = if (on) Color(0xFFE8ECF4) else Muted, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
-        Text("$count", color = if (on) Color(0xFFC9D1E0) else Color(0xFF5D6577), fontSize = 15.sp)
+        Text(name, color = if (on) TextC else Muted, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
+        Text("$count", color = if (on) Ink else Muted.copy(alpha = .6f), fontSize = 15.sp)
     }
 }
 
@@ -746,7 +748,7 @@ internal fun Tick(y: Int, step: Int, modifier: Modifier) {
         Box(
             Modifier.align(Alignment.TopCenter).padding(top = 4.dp).width(if (big) 2.dp else 1.dp)
                 .height(if (big) 18.dp else if (mid) 14.dp else 9.dp)
-                .background(if (big) Muted else if (mid) Color(0xFF5D6987) else Color(0xFF3D4863))
+                .background(if (big) Muted else if (mid) Muted else Line2)
         )
         if (mid) Text(
             yearLabel(y), color = Muted, fontSize = 12.sp, softWrap = false, maxLines = 1,
@@ -768,7 +770,7 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Row(
-            Modifier.height(46.dp).clip(CircleShape).background(Surface).border(1.dp, Color(0xFF232B3D), CircleShape).padding(horizontal = 16.dp),
+            Modifier.height(46.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape).padding(horizontal = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Box(Modifier.size(8.dp).clip(CircleShape).background(Gold))
@@ -779,7 +781,7 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
                 Text("  · treino", color = Muted, fontSize = 14.sp)
             } else {
                 Spacer(Modifier.width(12.dp))
-                Box(Modifier.width(1.dp).height(22.dp).background(Color(0xFF2C3447)))
+                Box(Modifier.width(1.dp).height(22.dp).background(Line))
                 Spacer(Modifier.width(12.dp))
                 Ico(18.dp, Muted) { s -> timer(s) }
                 Spacer(Modifier.width(8.dp))
@@ -790,16 +792,16 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         extra()
         if (model.practice) {
             Box(
-                Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.revealed) Gold else Color(0xFF232B3D), CircleShape)
+                Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.revealed) Gold else Line, CircleShape)
                     .clickable { model.toggleReveal() },
                 contentAlignment = Alignment.Center,
-            ) { if (model.revealed) Ico(22.dp, Gold) { s -> eyeOpen(s) } else Ico(22.dp, Color(0xFFC9D1E0)) { s -> eyeClosed(s) } }
+            ) { if (model.revealed) Ico(22.dp, Gold) { s -> eyeOpen(s) } else Ico(22.dp, Ink) { s -> eyeClosed(s) } }
             Spacer(Modifier.width(10.dp))
         }
         Box(
-            Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, Color(0xFF232B3D), CircleShape).clickable { model.requestQuit() },
+            Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape).clickable { model.requestQuit() },
             contentAlignment = Alignment.Center,
-        ) { Ico(20.dp, Color(0xFFC9D1E0)) { s -> close(s) } }
+        ) { Ico(20.dp, Ink) { s -> close(s) } }
     }
 }
 
@@ -838,7 +840,7 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
             Ico(20.dp, Muted) { s -> search(s) }
             Spacer(Modifier.width(10.dp))
             Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-                if (text.isEmpty()) Text(if (model.revealed) "Toque no olho para recomeçar" else "Digite um país…", color = Color(0xFF7A8296), fontSize = 17.sp)
+                if (text.isEmpty()) Text(if (model.revealed) "Toque no olho para recomeçar" else "Digite um país…", color = Muted, fontSize = 17.sp)
                 BasicTextField(
                     value = text,
                     onValueChange = { text = it },
@@ -852,7 +854,7 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
                 )
             }
             Box(Modifier.size(44.dp).clip(CircleShape).background(Gold).clickable { submit() }, contentAlignment = Alignment.Center) {
-                Ico(20.dp, Color(0xFF1A1A1A)) { s -> arrow(s) }
+                Ico(20.dp, OnGold) { s -> arrow(s) }
             }
         }
     }
@@ -865,7 +867,7 @@ private fun DialogOverlay(model: AppModel, d: DialogKind) {
         contentAlignment = Alignment.Center,
     ) {
         Column(
-            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Color(0xFF141B2A))
+            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Sheet)
                 .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
@@ -873,14 +875,14 @@ private fun DialogOverlay(model: AppModel, d: DialogKind) {
                 DialogKind.ConfirmQuit -> {
                     Text("Encerrar partida?", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(8.dp))
-                    Text("Você encontrou ${model.found.size} de ${model.selectedTotal()}. O progresso desta partida será apagado.", color = Color(0xFFB4BBCA), fontSize = 15.sp, textAlign = TextAlign.Center)
+                    Text("Você encontrou ${model.found.size} de ${model.selectedTotal()}. O progresso desta partida será apagado.", color = Muted, fontSize = 15.sp, textAlign = TextAlign.Center)
                     Spacer(Modifier.height(20.dp))
                     DialogButtons("Continuar", { model.dialog = null }, "Encerrar") { model.dialog = null; model.endGame() }
                 }
                 is DialogKind.Finished -> {
                     Text("Você encontrou todos!", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(8.dp))
-                    Text("${d.total} países e territórios", color = Color(0xFFB4BBCA), fontSize = 15.sp)
+                    Text("${d.total} países e territórios", color = Muted, fontSize = 15.sp)
                     d.timeMs?.let { Text(fmt(it), color = Gold, fontSize = 40.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(vertical = 6.dp)) }
                     Spacer(Modifier.height(16.dp))
                     DialogButtons("Ver o globo", { model.dialog = null }, "Jogar de novo") { model.dialog = null; model.endGame() }
@@ -897,7 +899,7 @@ private fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit
             Text(a, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         }
         Box(Modifier.weight(1f).height(48.dp).clip(CircleShape).background(Cta).clickable(onClick = onB), contentAlignment = Alignment.Center) {
-            Text(b, color = Color(0xFF15181F), fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+            Text(b, color = OnGold, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         }
     }
 }
@@ -923,7 +925,7 @@ internal fun Path.l(x: Float, y: Float, s: Float) = lineTo(x * s, y * s)
 internal fun Path.circle(cx: Float, cy: Float, r: Float, s: Float) =
     addOval(androidx.compose.ui.geometry.Rect(Offset((cx - r) * s, (cy - r) * s), androidx.compose.ui.geometry.Size(2 * r * s, 2 * r * s)))
 
-private fun check(s: Float) = pathOf(s) { m(4.5f, 12.5f, it); l(9.5f, 17.5f, it); l(19.5f, 7f, it) }
+internal fun check(s: Float) = pathOf(s) { m(4.5f, 12.5f, it); l(9.5f, 17.5f, it); l(19.5f, 7f, it) }
 internal fun close(s: Float) = pathOf(s) { m(6f, 6f, it); l(18f, 18f, it); m(18f, 6f, it); l(6f, 18f, it) }
 internal fun play(s: Float) = pathOf(s) { m(5f, 3f, it); l(21f, 12f, it); l(5f, 21f, it); close() }
 private fun arrow(s: Float) = pathOf(s) { m(5f, 12f, it); l(19f, 12f, it); m(13f, 6f, it); l(19f, 12f, it); l(13f, 18f, it) }

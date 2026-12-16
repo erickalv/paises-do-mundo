@@ -61,10 +61,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlin.math.roundToInt
 
-private val Edge = Color(0xFF232B3D)
-private val Ink = Color(0xFFC9D1E0)
-private val OnGold = Color(0xFF15181F)
-private val TopRound = RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp)
+private val TopRound get() = RoundedCornerShape(topStart = ui.radius.dp, topEnd = ui.radius.dp)
 
 private fun clock(s: Float) = pathOf(s) { circle(12f, 12f, 9f, it); m(12f, 7f, it); l(12f, 12f, it); l(15.5f, 14f, it) }
 private fun sliders(s: Float) = pathOf(s) {
@@ -118,10 +115,10 @@ fun SideButtons(model: AppModel, modifier: Modifier) {
 
 @Composable
 private fun SideButton(label: String, on: Boolean, icon: (Float) -> Path, onClick: () -> Unit) {
-    val shape = RoundedCornerShape(16.dp)
+    val shape = RoundedCornerShape(minOf(ui.radius, 16).dp)
     Column(
         Modifier.size(width = 56.dp, height = 50.dp).clip(shape).background(Sheet.copy(alpha = .9f))
-            .border(1.dp, if (on) Gold else Edge, shape).clickable(onClick = onClick),
+            .border(1.dp, if (on) Gold else Line, shape).clickable(onClick = onClick),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
     ) {
         Ico(20.dp, if (on) Gold else Ink) { icon(it) }
@@ -170,7 +167,7 @@ fun TimeBar(model: AppModel) {
     Column(Modifier.fillMaxWidth().clip(TopRound).background(Sheet).swallow().padding(top = 6.dp)) {
         Box(Modifier.fillMaxWidth().padding(horizontal = 10.dp)) {
             Box(
-                Modifier.align(Alignment.CenterStart).size(48.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.playing) Gold else Edge, CircleShape)
+                Modifier.align(Alignment.CenterStart).size(48.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.playing) Gold else Line, CircleShape)
                     .semantics { contentDescription = if (model.playing) "Parar os anos" else "Passar os anos" }
                     .clickable {
                         // at the last year "play" starts again from the first one
@@ -252,7 +249,7 @@ fun LayersBar(model: AppModel) {
 private fun Layer(label: String, on: Boolean, icon: (Float) -> Path, onClick: () -> Unit) {
     Column(Modifier.width(64.dp).clip(RoundedCornerShape(12.dp)).clickable(onClick = onClick), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(
-            Modifier.size(48.dp).clip(CircleShape).background(if (on) Gold else Surface).border(1.dp, if (on) Gold else Edge, CircleShape),
+            Modifier.size(48.dp).clip(CircleShape).background(if (on) Gold else Surface).border(1.dp, if (on) Gold else Line, CircleShape),
             contentAlignment = Alignment.Center,
         ) { Ico(22.dp, if (on) OnGold else Ink) { icon(it) } }
         Spacer(Modifier.height(4.dp))
@@ -316,7 +313,7 @@ fun PlaceCard(model: AppModel, host: GlobeHost) {
                     // the first name of the ruler has no known start
                     val from = if (r.y0 <= data.histFrom) "antes" else yearLabel(r.y0)
                     Column(Modifier.width(104.dp).clickable { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
-                        Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Edge))
+                        Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Line))
                         Text(from, color = if (i == now) Gold else TextC, fontSize = 12.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 3.dp))
                         Text(r.name, color = Muted, fontSize = 11.sp, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
                     }
@@ -329,16 +326,14 @@ fun PlaceCard(model: AppModel, host: GlobeHost) {
 // ---------------------------------------------------------------- Opções (whole screen)
 @Composable
 fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
-    Column(Modifier.fillMaxSize().background(Color(0xFF0B0F18)).swallow()) {
+    Column(Modifier.fillMaxSize().background(Bg).swallow()) {
         Column(Modifier.weight(1f).fillMaxWidth().statusBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 20.dp, vertical = 16.dp)) {
             Text("Opções", color = TextC, fontSize = 26.sp, fontWeight = FontWeight.Bold)
-            Section("Aparência da História")
-            ToggleRow("Estilo TimeMap (pastel, como o OldMapsOnline)", model.timemap) { model.toggleTimemap() }
-            ToggleRow("Estilo atlas (claro)", model.atlas) { model.toggleAtlas() }
-            ToggleRow("Modo noturno", model.night) { model.toggleNight() }
+            Section("Tema")
+            for (t in THEMES) ThemeRow(t, ui.id == t.id) { model.pickTheme(t) }
             Section("Cor dos territórios")
             Row(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Edge, RoundedCornerShape(18.dp)).padding(3.dp),
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(18.dp)).padding(3.dp),
                 horizontalArrangement = Arrangement.spacedBy(3.dp),
             ) {
                 for (m in ColorMode.entries) {
@@ -359,8 +354,27 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                 "As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.",
                 color = Muted, fontSize = 13.sp, lineHeight = 18.sp,
             )
+            Text("Foto de satélite: Blue Marble, NASA Earth Observatory.", color = Muted, fontSize = 13.sp, lineHeight = 18.sp, modifier = Modifier.padding(top = 8.dp))
         }
         NavBar(model)
+    }
+}
+
+/** one theme: a small globe in its colours, the name, and a ring around the chosen one */
+@Composable
+private fun ThemeRow(t: Theme, on: Boolean, onClick: () -> Unit) {
+    val shape = RoundedCornerShape(12.dp)
+    Row(
+        Modifier.fillMaxWidth().padding(vertical = 3.dp).clip(shape).background(Surface).border(if (on) 2.dp else 1.dp, if (on) Gold else Line, shape)
+            .clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(Modifier.size(34.dp).clip(CircleShape).background(Color(t.sea0)), contentAlignment = Alignment.Center) {
+            Row { for (k in 0..2) Box(Modifier.size(width = 7.dp, height = (16 - k * 3).dp).background(Color(t.land[k]).copy(alpha = 1f))) }
+        }
+        Spacer(Modifier.width(12.dp))
+        Text(t.name, color = TextC, fontSize = 15.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, modifier = Modifier.weight(1f))
+        if (on) Ico(18.dp, Gold) { check(it) }
     }
 }
 

@@ -193,8 +193,6 @@ interface GlobeListener {
     fun events(): List<HistEvent> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     fun histFlags(): Boolean = false        // History tab: a small flag above each name (option, like an atlas)
-    fun atlas(): Boolean = false            // History tab in the light atlas style: dark names with a light halo
-    fun timemap(): Boolean = false          // History tab in the TimeMap style: thin dark-grey names, grey years, battles as crossed swords
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
     fun onEvent(e: HistEvent) {}
@@ -550,24 +548,20 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private var flagsOn = false
     private val nameW = LruCache<String, Float>(1500)   // width of each name, kept between frames
     private val nameSubHalo = Paint(nameSub).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
-    private val nameColor = nameText.color; private val nameSubColor = nameSub.color
-    private var look = 0
     private val nameSize = nameText.textSize; private val nameSubSize = nameSub.textSize
-    /** names: 0 = light text with a dark halo; 1 = atlas style, dark text with a light halo over the pastel land;
-     *  2 = TimeMap style, regular dark-grey names and grey years, like that atlas */
-    private fun useLook(l: Int) {
-        if (l == look) return
-        look = l
-        val halo = Color.parseColor(when (l) { 1 -> "#D9F7F5F0"; 2 -> "#C8FBF8F2"; else -> "#CC0B0F18" })
-        nameText.color = when (l) { 1 -> Color.parseColor("#2B2A33"); 2 -> Color.parseColor("#444444"); else -> nameColor }
-        nameSub.color = when (l) { 1 -> Color.parseColor("#4A4856"); 2 -> Color.parseColor("#7A7A7A"); else -> nameSubColor }
-        nameText.typeface = if (l == 2) Typeface.DEFAULT else Typeface.create(Typeface.DEFAULT, Typeface.BOLD)
-        nameText.textSize = if (l == 2) 12.5f * d else nameSize
-        nameSub.textSize = if (l == 2) 10.5f * d else nameSubSize
-        nameHalo.typeface = nameText.typeface; nameHalo.textSize = nameText.textSize; nameSubHalo.textSize = nameSub.textSize
-        nameHalo.color = halo; nameSubHalo.color = halo
-        flagBorder.color = Color.parseColor(if (l == 2) "#33000000" else "#2A2F3A")
-        nameW.evictAll()
+    private var look: Theme? = null
+    /** the colours of names, boxes, cities and events follow the theme */
+    private fun useLook(t: Theme) {
+        if (t === look) return
+        look = t
+        nameText.color = t.label; nameSub.color = t.labelSub
+        nameHalo.color = t.halo; nameSubHalo.color = t.halo
+        bg.color = (t.sheet and 0x00FFFFFF) or (0xEE shl 24); stroke.color = t.line; sep.color = t.line
+        text.color = t.text; subText.color = t.muted; rowKey.color = t.muted; rowVal.color = t.ink; chevron.color = t.muted
+        cityText.color = t.label; cityYear.color = t.labelSub; cityHalo.color = t.halo; cityYearHalo.color = t.halo
+        evText.color = t.event; evTextOld.color = (t.event and 0x00FFFFFF) or (0xCC shl 24)
+        flagBorder.color = if (t.light) 0x33000000 else Color.parseColor("#2A2F3A")
+        strokeTop.color = (t.accent and 0x00FFFFFF) or (0x88 shl 24)
     }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -575,29 +569,6 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val evText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F6D9B8"); textSize = 11.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
     private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
     private val evPath = Path()
-
-    private val tmEvText = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#7A2F55"); typeface = Typeface.DEFAULT }
-    private val tmEvHalo = Paint(tmEvText).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#C8FBF8F2") }
-    private val tmSword = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND; color = Color.parseColor("#8E2F5E") }
-    private val tmSwordHalo = Paint(tmSword).apply { color = Color.parseColor("#E6FBF8F2") }
-    private fun drawTmEvent(canvas: Canvas, x: Float, y: Float, battle: Boolean, col: Int, recent: Boolean) {
-        val a = if (recent) 255 else 190
-        if (battle) {
-            val r = 5.5f * d
-            for ((p, w) in listOf(tmSwordHalo to 4.2f * d, tmSword to 1.7f * d)) {
-                p.strokeWidth = w; p.alpha = if (p === tmSword) a else 230
-                canvas.drawLine(x - r, y - r, x + r, y + r, p); canvas.drawLine(x + r, y - r, x - r, y + r, p)
-                // hilts
-                canvas.drawLine(x - r - 1.5f * d, y + r - 2.8f * d, x - r + 2.8f * d, y + r + 1.5f * d, p)
-                canvas.drawLine(x + r + 1.5f * d, y + r - 2.8f * d, x + r - 2.8f * d, y + r + 1.5f * d, p)
-            }
-        } else {
-            canvas.drawCircle(x, y, 5f * d, tmSwordHalo.apply { style = Paint.Style.FILL; alpha = 230 })
-            evFill.color = col; evFill.alpha = a
-            canvas.drawCircle(x, y, 3.6f * d, evFill)
-            tmSwordHalo.style = Paint.Style.STROKE
-        }
-    }
 
     /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
     /** the text written beside a point ends on the screen and (almost) on the globe */
@@ -621,15 +592,6 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             placed += box
             val r = 6.5f * d
             val col = (EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")).second
-            if (look == 2) {
-                // TimeMap: a battle is a pair of crossed swords, other events a small round mark; the name in dark red-purple
-                drawTmEvent(canvas, x, y, e.kind == "mil", col, e.recent)
-                eventHits += RectF(box[0] - 6 * d, box[1] - 6 * d, box[2] + 4 * d, box[3] + 6 * d) to e
-                val tx = x + 11 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
-                tmEvText.textSize = tp.textSize; tmEvText.alpha = if (e.recent) 255 else 190
-                canvas.drawText(label, tx, ty, tmEvHalo.apply { textSize = tp.textSize }); canvas.drawText(label, tx, ty, tmEvText)
-                continue
-            }
             canvas.drawCircle(x, y, r + 1.2f * d, cityRing)
             evRing.alpha = if (e.recent) 255 else 170
             canvas.drawCircle(x, y, r, evRing)
@@ -700,7 +662,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val mode = l.labelMode()
         flagsOn = l.histFlags()
         if (mode != 2) openKey = null
-        useLook(if (mode != 2) 0 else if (l.timemap()) 2 else if (l.atlas()) 1 else 0)
+        useLook(ui)
         val R = cam.r
         val d2 = d * d
         val placed = ArrayList<FloatArray>()

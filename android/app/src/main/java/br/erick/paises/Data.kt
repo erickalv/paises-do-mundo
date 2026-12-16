@@ -476,7 +476,11 @@ class GeoData(ctx: Context) {
         var last = ""
         fun add(y: Int, name: String, flag: String, owner: String?) {
             val base = name.substringBefore(" (").trim()
-            if (base.isNotEmpty() && base != last) out += Reign(y, base, flag, owner)
+            if (base != last) {
+                if (base.isNotEmpty()) out += Reign(y, base, flag, owner)
+                // a gap is shown as such, so the name before it does not seem to last until the next one
+                else if (out.isNotEmpty()) out += Reign(y, "Sem informação", "blank", null)
+            }
             last = base
         }
         val unitAt = HashMap<Int, Int>()
@@ -488,12 +492,12 @@ class GeoData(ctx: Context) {
             if (y > minOf(e.y1, modernFrom - 1, histTo)) continue
             val su = unitAt.getOrPut(e.snap) { fill(e.snap).unitAt(lon, lat) }
             val row = g.getOrNull(su)
-            if (row == null) last = "" else uRows[row].let { add(y, it.name, it.flag, it.owner) }
+            if (row == null) add(y, "", "blank", null) else uRows[row].let { add(y, it.name, it.flag, it.owner) }
         }
         if (piece >= 0) for (y in maxOf(modernFrom, histFrom)..histTo) {
             val info = yearInfo(y)
             val u = info.units.getOrNull(info.unitOfPiece.getOrElse(piece) { -1 })
-            if (u == null) last = "" else add(y, u.name, u.flag, u.owner)
+            add(y, u?.name.orEmpty(), u?.flag ?: "blank", u?.owner)
         }
         return out
     }
