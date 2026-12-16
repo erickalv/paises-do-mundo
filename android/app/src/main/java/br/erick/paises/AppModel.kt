@@ -249,6 +249,12 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
 class AppModel(val data: GeoData, private val prefs: SharedPreferences, private val allCities: List<City> = emptyList(), private val allEvents: List<HistEvent> = emptyList()) {
     var mode by mutableStateOf(Mode.START)
     var selected by mutableStateOf(REGIONS.map { it.first }.toSet())
+    /** how far the game goes: index in LEVELS */
+    var level by mutableStateOf(prefs.getInt("level", 0).coerceIn(0, LEVELS.lastIndex))
+        private set
+    fun pickLevel(l: Int) { level = l; prefs.edit().putInt("level", l).apply() }
+    /** the places of this game: in a chosen region and within the level */
+    fun plays(e: Entity) = e.region in selected && levelOf(e.id) <= level
     val found = mutableStateListOf<String>()
     private val foundSet = HashSet<String>()
     var practice by mutableStateOf(false)
@@ -406,7 +412,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private var running = false
 
     fun elapsed(): Long = elapsedBase + if (running) SystemClock.elapsedRealtime() - runStart else 0L
-    fun selectedTotal() = data.entities.count { it.region in selected }
+    fun selectedTotal() = data.entities.count { plays(it) }
+    fun countOf(region: String?) = data.entities.count { (region == null || it.region == region) && levelOf(it.id) <= level }
     fun isFound(id: String) = id in foundSet
 
     // ---------- start / game flow ----------
@@ -442,7 +449,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (t.isEmpty()) return null
         val e = data.resolve(t)
         if (e == null) { toast = ToastMsg("Não encontrei “$t”", ToastKind.ERR); return null }
-        if (e.region !in selected) { toast = ToastMsg("${e.name} não está nas regiões escolhidas", ToastKind.WARN); return null }
+        if (!plays(e)) { toast = ToastMsg(if (e.region !in selected) "${e.name} não está nas regiões escolhidas" else "${e.name} não entra no nível ${LEVELS[level].name}", ToastKind.WARN); return null }
         if (e.id in foundSet) {
             toast = ToastMsg("Você já encontrou ${e.name}", ToastKind.WARN)
             pinned = e.id; pinnedUntil = SystemClock.elapsedRealtime() + 3500
@@ -499,7 +506,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun tapTarget(lon: Double, lat: Double, sx: Float, sy: Float, host: GlobeHost): String? {
         if (mode != Mode.GAME) return null
         // any country of the chosen regions: a found one shows its name, one not found yet gets its outline drawn
-        val cand = data.entities.filter { it.region in selected }.map { it.id }.toSet()
+        val cand = data.entities.filter { plays(it) }.map { it.id }.toSet()
         if (cand.isEmpty()) return null
         val d = host.resources.displayMetrics.density
         val tmp = DoubleArray(3)
@@ -754,7 +761,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private fun colorOf(e: Entity): Int = when {
         mode != Mode.GAME -> ui.neutral
         e.id in foundSet -> ui.pick
-        e.region !in selected -> ui.dim
+        !plays(e) -> ui.dim
         revealed -> MISSED
         else -> ui.neutral
     }
@@ -906,7 +913,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                 val pin = if (pinned != null && now < pinnedUntil) pinned else null
                 val recent = if (!revealed && now < recentUntil) found.lastOrNull() else null
                 // while playing only the latest find (for a moment) and tapped countries are labelled
-                val pool = if (revealed) data.entities.filter { it.region in selected }.map { it.id } else emptyList()
+                val pool = if (revealed) data.entities.filter { plays(it) }.map { it.id } else emptyList()
                 val out = ArrayList<LabelItem>()
                 fun add(id: String, top: Boolean) {
                     val e = data.byId.getValue(id)
@@ -926,7 +933,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun save() {
         if (mode != Mode.GAME) return
         val o = JSONObject()
-            .put("selected", JSONArray(selected.toList()))
+            .put("selected", JSONArray(selected.toList())).put("level", level)
             .put("found", JSONArray(found.toList()))
             .put("elapsed", elapsed())
             .put("finished", finished).put("practice", practice).put("revealed", revealed)
@@ -939,6 +946,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val o = JSONObject(s)
             val sel = o.getJSONArray("selected")
             selected = List(sel.length()) { sel.getString(it) }.toSet()
+            // a game saved before the levels had every place
+            level = o.optInt("level", LEVELS.lastIndex)
             val f = o.getJSONArray("found")
             found.clear(); foundSet.clear()
             for (i in 0 until f.length()) { val id = f.getString(i); if (data.byId.containsKey(id)) { found += id; foundSet += id } }

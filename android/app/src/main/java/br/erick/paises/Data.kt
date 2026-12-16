@@ -133,6 +133,36 @@ val REGIONS = listOf(
 )
 
 /** Islands of the open ocean, played as their own region ("Sete Mares") instead of their continent. */
+// ---------------------------------------------------------------- levels of the game
+/** states that are not UN members: the two UN observers, and three recognised by only part of the members */
+private val OTHER_STATES = setOf("VAT", "PSE", "TWN", "UNK", "ESH")
+/** places with no permanent population: they only come at the last level */
+private val UNINHABITED = setOf("ATA", "ATF", "BVT", "HMD", "SGS", "IOT", "UMI", "CLP", "BJN", "BIR", "SCB")
+/** dependencies and territories with people living there; what is in none of these lists is one of the 193 UN members */
+private val DEPENDENCIES = setOf(
+    "ABW", "AIA", "ALA", "ASM", "BLM", "SHN", "BMU", "BES", "CCK", "COK", "CUW", "CXR", "CYM", "FLK", "FRO", "GGY", "GIB", "GLP",
+    "GRL", "GUF", "GUM", "HKG", "IMN", "JEY", "MAC", "MAF", "MNP", "MSR", "MTQ", "MYT", "NCL", "NFK", "NIU", "PCN", "PRI", "PYF",
+    "REU", "SJM", "SPM", "SXM", "TCA", "TKL", "VGB", "VIR", "WLF", "AKR",
+)
+
+/** a level of the game: it has every place of the levels before it */
+class Level(val name: String, val about: String)
+
+val LEVELS = listOf(
+    Level("ONU", "Os países membros da ONU"),
+    Level("Estados", "Mais Vaticano, Palestina, Taiwan, Kosovo e Saara Ocidental"),
+    Level("Habitados", "Mais territórios e dependências com população"),
+    Level("Tudo", "Mais lugares sem população permanente"),
+)
+
+/** the first level that has this place */
+fun levelOf(id: String): Int = when (id) {
+    in OTHER_STATES -> 1
+    in DEPENDENCIES -> 2
+    in UNINHABITED -> 3
+    else -> 0
+}
+
 private val SEVEN_SEAS = setOf("MDV", "MUS", "BVT", "SGS", "ATF", "SHN", "SYC", "CLP", "HMD", "IOT")
 
 object Names {

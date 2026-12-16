@@ -1,5 +1,9 @@
 package br.erick.paises
 
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.foundation.selection.selectable
@@ -192,7 +196,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
     LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, ui, model.showLeaders) { host.redraw() }
-    LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
+    LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47
         if (model.mode != Mode.HISTORY) model.playing = false
@@ -422,27 +426,40 @@ internal fun flagImage(ref: String): ImageBitmap? {
 }
 
 // ---------------------------------------------------------------- start screen
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun StartSheet(model: AppModel) {
     val total = model.selectedTotal()
-    Column(
-        Modifier.sheet().padding(start = Space.l, end = Space.l, top = Space.l, bottom = Space.m)
-    ) {
+    Column(Modifier.sheet().padding(start = Space.l, end = Space.l, top = Space.l, bottom = Space.m)) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
-            Text("Escolher regiões", color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-            Text(if (total == model.data.entities.size) "$total países e territórios" else "$total selecionados", color = Muted, fontSize = Type.note)
+            Text("Novo jogo", color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+            Text(if (total == 1) "1 lugar" else "$total lugares", color = Muted, fontSize = Type.note)
         }
-        Spacer(Modifier.height(16.dp))
-        val chips = REGIONS.map { (r, name) -> Triple(name, model.data.entities.count { it.region == r }, r) } + Triple("Todas", model.data.entities.size, "*")
-        for (row in chips.chunked(2)) {
-            Row(Modifier.fillMaxWidth().padding(bottom = 10.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                for ((name, count, r) in row) {
-                    val on = if (r == "*") model.allRegions else !model.allRegions && r in model.selected
-                    Chip(name, count, on, Modifier.weight(1f)) { if (r == "*") model.pickAllRegions() else model.toggleRegion(r) }
+        Spacer(Modifier.height(Space.m))
+        // how many places: each level adds to the one before
+        Row(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface).padding(3.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+            for ((i, l) in LEVELS.withIndex()) {
+                val on = model.level == i
+                val n = model.data.entities.count { levelOf(it.id) <= i }
+                Column(
+                    Modifier.weight(1f).heightIn(min = Sizes.button).clip(ButtonShape).background(if (on) Gold else Color.Transparent)
+                        .selectable(selected = on, role = Role.RadioButton) { model.pickLevel(i) }.padding(vertical = 5.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+                ) {
+                    Text(l.name, color = if (on) OnGold else TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                    Text("$n", color = if (on) OnGold else Muted, fontSize = Type.caption, maxLines = 1)
                 }
             }
         }
-        Spacer(Modifier.height(8.dp))
+        Text(LEVELS[model.level].about, color = Muted, fontSize = Type.caption, modifier = Modifier.padding(start = Space.xs, top = 6.dp, bottom = Space.m))
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(Space.s), verticalArrangement = Arrangement.spacedBy(Space.s)) {
+            Pill("Todas", model.allRegions) { model.pickAllRegions() }
+            for ((r, name) in REGIONS) {
+                val count = model.countOf(r)
+                Pill(name.replace("América do ", "Am. "), !model.allRegions && r in model.selected, count > 0 || (!model.allRegions && r in model.selected)) { model.toggleRegion(r) }
+            }
+        }
+        Spacer(Modifier.height(Space.l))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             val enabled = total > 0
             ActionButton("Treino", primary = false, modifier = Modifier.weight(1f), enabled = enabled, height = Sizes.buttonBig,
@@ -453,17 +470,14 @@ private fun StartSheet(model: AppModel) {
     }
 }
 
+/** a small choice that is on or off */
 @Composable
-private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onClick: () -> Unit) {
-    Row(
-        modifier.heightIn(min = 50.dp).clip(ButtonShape).background(if (on) Surface2 else Surface).selectable(selected = on, onClick = onClick).padding(horizontal = 14.dp, vertical = 6.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, Gold) { s -> check(s) } }
-        Spacer(Modifier.width(10.dp))
-        Text(name, color = TextC, fontSize = Type.body, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
-        Text("$count", color = if (on) Ink else Muted, fontSize = Type.body)
-    }
+private fun Pill(name: String, on: Boolean, enabled: Boolean = true, onClick: () -> Unit) {
+    Box(
+        Modifier.height(Sizes.touch).clip(CircleShape).background(if (on) Gold else Surface2)
+            .toggleable(value = on, enabled = enabled, role = Role.Checkbox) { onClick() }.padding(horizontal = 14.dp),
+        contentAlignment = Alignment.Center,
+    ) { Text(name, color = if (on) OnGold else if (enabled) TextC else Muted.copy(alpha = .6f), fontSize = Type.note, fontWeight = FontWeight.Medium, maxLines = 1) }
 }
 
 /** width of an old map's stop on the History ruler */
