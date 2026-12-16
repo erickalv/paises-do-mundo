@@ -34,7 +34,7 @@ val THEMES: List<Theme> = listOf(
         sea0 = c(0xFFC8E4F2), sea1 = c(0xFFAED3E8), grid = c(0x80FFFFFF),
         land = cs(0xFFF4B6A6, 0xFFCBE3A4, 0xFFF7DC92, 0xFFC4BDEA, 0xFFA9DCC9, 0xFFF3C3DC, 0xFFE8D3AE, 0xFFFFC58F),
         neutral = c(0xFFE4E2DA), dim = c(0xFFB9B7B0), lo = c(0xFFCFCCC4), pick = c(0xFFFFAB00), sub = c(0xFFFFD777),
-        border = c(0xD96D6A75), glow = c(0xFF8FB6D8), rim = c(0xFF8FB6D8), shade = 0.4f,
+        border = c(0x8C6D6A75), glow = c(0xFF8FB6D8), rim = c(0xFF8FB6D8), shade = 0.4f,
         label = c(0xFF1B2430), labelSub = c(0xFF4A4856), halo = c(0xD9FFFFFF), event = c(0xFF6B3A12),
     ),
     Theme(
@@ -44,7 +44,7 @@ val THEMES: List<Theme> = listOf(
         sea0 = c(0xFF125A68), sea1 = c(0xFF0A404B), grid = c(0x267FD6D0),
         land = cs(0xFFE8C98F, 0xFFD98B6C, 0xFFC2D3A0, 0xFFEADFBD, 0xFFD9A35B, 0xFFB7C9C2, 0xFFCF7F74, 0xFFA9B77A),
         neutral = c(0xFF8FAAA6), dim = c(0xFF33555A), lo = c(0xFF5F7F80), pick = c(0xFFFFC93C), sub = c(0xFFF7E3A1),
-        border = c(0xCC06262C), glow = c(0xFF35C3C0), rim = c(0xFF7FE3DC), shade = 0.7f,
+        border = c(0x8006262C), glow = c(0xFF35C3C0), rim = c(0xFF7FE3DC), shade = 0.7f,
         label = c(0xFF10262A), labelSub = c(0xFF2D4449), halo = c(0xD9FFF6E4), event = c(0xFF5A2E0C),
     ),
     Theme(
@@ -54,7 +54,7 @@ val THEMES: List<Theme> = listOf(
         sea0 = c(0xFF0A2647), sea1 = c(0xFF061A33), grid = c(0x00000000),
         land = cs(0x80E8A08C, 0x80B4D27A, 0x80F0D064, 0x80AB9EE0, 0x8074CDB0, 0x80EA98C8, 0x80D8B478, 0x80FF9F55),
         neutral = c(0x00D8DCE0), dim = c(0x99000000), lo = c(0x80000000), pick = c(0xCCFFC94D), sub = c(0x99FFE08A),
-        border = c(0xB3FFFFFF), glow = c(0xFF4F9DFF), rim = c(0xFFA8D4FF), shade = 0.6f,
+        border = c(0x73FFFFFF), glow = c(0xFF4F9DFF), rim = c(0xFFA8D4FF), shade = 0.6f,
         label = c(0xFFFFFFFF), labelSub = c(0xFFDBE3EA), halo = c(0xD9000000), event = c(0xFFF6D9B8),
         photo = "earth.jpg", fillAlpha = 0.5f,
     ),
@@ -65,7 +65,7 @@ val THEMES: List<Theme> = listOf(
         sea0 = c(0xFF254A75), sea1 = c(0xFF1A3354), grid = c(0x249FB6D4),
         land = cs(0xFFD9DEE6, 0xFFA9BBD1, 0xFF8EA6C2, 0xFFC2B8A3, 0xFF9DB4A8, 0xFFB9ADC0, 0xFFCBD3C0, 0xFF7F9AB8),
         neutral = c(0xFFAEB9C9), dim = c(0xFF4A586E), lo = c(0xFF7D889B), pick = c(0xFFF2B01E), sub = c(0xFFF6D887),
-        border = c(0xD91F3A5C), glow = c(0xFF5B7699), rim = c(0xFF14467C), shade = 0.6f,
+        border = c(0x801F3A5C), glow = c(0xFF5B7699), rim = c(0xFF14467C), shade = 0.6f,
         label = c(0xFF0F1E33), labelSub = c(0xFF33445C), halo = c(0xD9FFFFFF), event = c(0xFF6B3A12),
     ),
     Theme(
@@ -75,7 +75,7 @@ val THEMES: List<Theme> = listOf(
         sea0 = c(0xFFD6CEAE), sea1 = c(0xFFC5BC98), grid = c(0x407C6A45),
         land = cs(0xFFD99A76, 0xFFB3B06F, 0xFFE0C068, 0xFFA98F9F, 0xFF8FAE96, 0xFFC97F6A, 0xFFD8B98A, 0xFFB9925A),
         neutral = c(0xFFE4D6AE), dim = c(0xFFB0A27E), lo = c(0xFFC4B48E), pick = c(0xFFF2B705), sub = c(0xFFF5D476),
-        border = c(0xD94A3518), glow = c(0xFF6B5230), rim = c(0xFF4A3518), shade = 0.5f,
+        border = c(0x804A3518), glow = c(0xFF6B5230), rim = c(0xFF4A3518), shade = 0.5f,
         label = c(0xFF2B1D0A), labelSub = c(0xFF4A3518), halo = c(0xCCF0E4C6), event = c(0xFF6B2410),
     ),
 )

@@ -43,6 +43,9 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.input.pointer.pointerInput
@@ -60,6 +63,13 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import kotlin.math.roundToInt
+
+/** the shape of every button: the theme's corner, never rounder than 16 */
+internal val ButtonShape get() = RoundedCornerShape(minOf(ui.radius, 16).dp)
+/** the sheet colour without its transparency (a shadow would show through it) */
+internal val Solid get() = Color(ui.sheet or 0xFF000000.toInt())
+/** a floating button: a soft shadow and a solid fill, no outline */
+internal fun Modifier.raised(shape: Shape, fill: Color = Solid, height: Dp = 4.dp) = this.shadow(height, shape).clip(shape).background(fill)
 
 private val TopRound get() = RoundedCornerShape(topStart = ui.radius.dp, topEnd = ui.radius.dp)
 
@@ -87,7 +97,7 @@ private fun Modifier.swallow() = this.pointerInput(Unit) { detectTapGestures { }
 // ---------------------------------------------------------------- bottom navigation
 @Composable
 fun NavBar(model: AppModel) {
-    Row(Modifier.fillMaxWidth().background(Sheet).swallow().navigationBarsPadding().height(56.dp)) {
+    Row(Modifier.fillMaxWidth().background(Sheet).swallow().navigationBarsPadding().height(60.dp)) {
         NavItem("Jogar", model.mode == Mode.START && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
         NavItem("História", model.mode == Mode.HISTORY && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
         NavItem("Opções", model.optionsOpen, Modifier.weight(1f), ::sliders) { model.playing = false; model.optionsOpen = true }
@@ -96,39 +106,42 @@ fun NavBar(model: AppModel) {
 
 @Composable
 private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float) -> Path, onClick: () -> Unit) {
-    Row(modifier.height(56.dp).clickable(onClick = onClick), horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically) {
-        Ico(20.dp, if (on) Gold else Muted) { icon(it) }
-        Spacer(Modifier.width(6.dp))
-        Text(label, color = if (on) Gold else Muted, fontSize = 13.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, maxLines = 1)
+    Column(
+        modifier.height(60.dp).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null, onClick = onClick),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+    ) {
+        Box(Modifier.size(width = 60.dp, height = 30.dp).clip(CircleShape).background(if (on) Surface2 else Color.Transparent), contentAlignment = Alignment.Center) {
+            Ico(20.dp, if (on) Gold else Muted) { icon(it) }
+        }
+        Text(label, color = if (on) TextC else Muted, fontSize = 12.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, maxLines = 1)
     }
 }
 
 // ---------------------------------------------------------------- floating buttons of the History screen
 @Composable
 fun SideButtons(model: AppModel, modifier: Modifier) {
-    Column(modifier.statusBarsPadding().padding(top = 8.dp, end = 10.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    Column(modifier.statusBarsPadding().padding(top = 8.dp, end = 10.dp).raised(ButtonShape).padding(4.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
         SideButton("Buscar", false, ::search) { model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
-        SideButton("Camadas", model.layersOpen, ::layers) { if (model.cardPick() != null) { model.closeCard(); model.layersOpen = true } else model.layersOpen = !model.layersOpen }
+        SideButton("Camadas", model.layersOpen, ::layers) { model.layersOpen = !model.layersOpen }
         SideButton("Cores", model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideTab = 1; model.sideOpen = true }
     }
 }
 
 @Composable
 private fun SideButton(label: String, on: Boolean, icon: (Float) -> Path, onClick: () -> Unit) {
-    val shape = RoundedCornerShape(minOf(ui.radius, 16).dp)
     Column(
-        Modifier.size(width = 56.dp, height = 50.dp).clip(shape).background(Sheet.copy(alpha = .9f))
-            .border(1.dp, if (on) Gold else Line, shape).clickable(onClick = onClick),
+        Modifier.size(width = 54.dp, height = 52.dp).clip(ButtonShape).background(if (on) Surface2 else Color.Transparent).clickable(onClick = onClick),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
     ) {
-        Ico(20.dp, if (on) Gold else Ink) { icon(it) }
-        Text(label, color = if (on) Gold else Ink, fontSize = 10.sp, maxLines = 1)
+        Ico(21.dp, if (on) Gold else Ink) { icon(it) }
+        Spacer(Modifier.height(2.dp))
+        Text(label, color = if (on) TextC else Muted, fontSize = 10.sp, maxLines = 1)
     }
 }
 
 // ---------------------------------------------------------------- the time bar: year and fixed ruler
 @Composable
-fun TimeBar(model: AppModel) {
+fun TimeBar(model: AppModel, joined: Boolean = false) {
     val n = model.rulerSize
     val nStops = model.rulerStops.size
     val density = LocalDensity.current
@@ -164,10 +177,11 @@ fun TimeBar(model: AppModel) {
         }
     }
 
-    Column(Modifier.fillMaxWidth().clip(TopRound).background(Sheet).swallow().padding(top = 6.dp)) {
+    Column(Modifier.fillMaxWidth().then(if (joined) Modifier else Modifier.clip(TopRound)).background(Sheet).swallow().padding(top = 6.dp)) {
+        if (joined) Box(Modifier.fillMaxWidth().padding(start = 16.dp, end = 16.dp, bottom = 6.dp).height(1.dp).background(Line))
         Box(Modifier.fillMaxWidth().padding(horizontal = 10.dp)) {
             Box(
-                Modifier.align(Alignment.CenterStart).size(48.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.playing) Gold else Line, CircleShape)
+                Modifier.align(Alignment.CenterStart).size(46.dp).raised(CircleShape, Gold)
                     .semantics { contentDescription = if (model.playing) "Parar os anos" else "Passar os anos" }
                     .clickable {
                         // at the last year "play" starts again from the first one
@@ -175,7 +189,7 @@ fun TimeBar(model: AppModel) {
                         else model.playing = !model.playing
                     },
                 contentAlignment = Alignment.Center,
-            ) { if (model.playing) Ico(18.dp, Gold) { pause(it) } else Ico(16.dp, Ink) { play(it) } }
+            ) { if (model.playing) Ico(18.dp, OnGold) { pause(it) } else Ico(15.dp, OnGold, fill = true) { play(it) } }
             Row(Modifier.align(Alignment.Center), verticalAlignment = Alignment.CenterVertically) {
                 StepButton(right = false) { big -> model.playing = false; go(model.rulerIndex(model.year) - if (big) 10 else 1) }
                 val label = yearLabel(model.year)
@@ -210,7 +224,7 @@ private fun StepButton(right: Boolean, step: (big: Boolean) -> Unit) {
     val scope = rememberCoroutineScope()
     val current by rememberUpdatedState(step)
     Box(
-        Modifier.size(48.dp).clip(CircleShape)
+        Modifier.size(44.dp).clip(CircleShape).background(Surface)
             .semantics { contentDescription = if (right) "Próximo ano" else "Ano anterior" }
             .pointerInput(right) {
                 detectTapGestures(onPress = {
@@ -249,7 +263,7 @@ fun LayersBar(model: AppModel) {
 private fun Layer(label: String, on: Boolean, icon: (Float) -> Path, onClick: () -> Unit) {
     Column(Modifier.width(64.dp).clip(RoundedCornerShape(12.dp)).clickable(onClick = onClick), horizontalAlignment = Alignment.CenterHorizontally) {
         Box(
-            Modifier.size(48.dp).clip(CircleShape).background(if (on) Gold else Surface).border(1.dp, if (on) Gold else Line, CircleShape),
+            Modifier.size(48.dp).clip(CircleShape).background(if (on) Gold else Surface2),
             contentAlignment = Alignment.Center,
         ) { Ico(22.dp, if (on) OnGold else Ink) { icon(it) } }
         Spacer(Modifier.height(4.dp))
@@ -259,63 +273,73 @@ private fun Layer(label: String, on: Boolean, icon: (Float) -> Path, onClick: ()
 
 // ---------------------------------------------------------------- card of the tapped place
 @Composable
-fun PlaceCard(model: AppModel, host: GlobeHost) {
+fun PlaceCard(model: AppModel) {
     val (point, pk) = model.cardPick() ?: return
     val year = model.year
     val data = model.data
     // never more than about a third of the screen, so the globe stays in sight
-    val maxH = (LocalConfiguration.current.screenHeightDp * 0.36f).dp
+    val maxH = (LocalConfiguration.current.screenHeightDp * 0.32f).dp
+    var more by remember { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
-    LaunchedEffect(point) { reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
+    LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
 
     val owner = pk.owner
-    val rows = listOfNotNull(
+    val main = listOfNotNull(
         data.kindOf(pk.name, year)?.let { "Forma de Estado" to it },
         data.systemOf(pk.name, year)?.let { "Sistema de governo" to it },
         owner?.let { if (it.first().isLowerCase()) "Situação" to it.replaceFirstChar { c -> c.uppercaseChar() } else "Pertence a" to it },
+    )
+    val rest = listOfNotNull(
         data.headOf(pk.name, year)?.let { (data.headTitleOf(pk.name, year) ?: "Chefe de Estado") to it },
         data.leaderOf(pk.name, year)?.let { (data.titleOf(pk.name, year) ?: "Líder") to it },
         data.religionOf(pk.name, year)?.let { "Religião" to it },
         pk.period?.let { "No mapa" to it },
     )
+    val rows = if (more) main + rest else main
 
-    Column(Modifier.fillMaxWidth().clip(TopRound).background(Sheet).swallow().heightIn(max = maxH).padding(start = 16.dp, end = 10.dp, top = 8.dp, bottom = 8.dp)) {
+    Column(Modifier.fillMaxWidth().clip(TopRound).background(Sheet).swallow().heightIn(max = maxH).padding(start = 16.dp, end = 10.dp, top = 6.dp, bottom = 4.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             val img = flagImage(pk.flag)
             if (img != null) { Image(img, null, Modifier.size(width = 30.dp, height = 21.dp).clip(RoundedCornerShape(3.dp))); Spacer(Modifier.width(10.dp)) }
             Column(Modifier.weight(1f)) {
-                val base = pk.name.substringBefore(" (")
+                val base = pk.name.substringBefore(" (").ifEmpty { "Sem informação neste ano" }
                 val note = if (base != pk.name) pk.name.substringAfter(" (").removeSuffix(")").replaceFirstChar { it.uppercaseChar() } else null
                 Text(base, color = TextC, fontSize = 18.sp, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis, lineHeight = 21.sp)
-                Text(listOfNotNull("em ${yearLabel(year)}", note).joinToString(" · "), color = Muted, fontSize = 12.sp, lineHeight = 15.sp)
+                if (note != null) Text(note, color = Muted, fontSize = 12.sp, lineHeight = 15.sp)
             }
+            Box(Modifier.height(36.dp).clip(ButtonShape).background(Surface2).clickable { more = !more }.padding(horizontal = 12.dp), contentAlignment = Alignment.Center) {
+                Text(if (more) "Menos" else "Mais", color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+            }
+            Spacer(Modifier.width(4.dp))
             Box(Modifier.size(44.dp).clip(CircleShape).clickable { model.closeCard() }.semantics { contentDescription = "Fechar" }, contentAlignment = Alignment.Center) {
                 Ico(18.dp, Ink) { close(it) }
             }
         }
         // who ruled here stays in sight; the rows above it scroll
         Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()).padding(end = 6.dp)) {
-            for ((k, v) in rows) Row(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+            for ((k, v) in rows) Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
                 Text(k, color = Muted, fontSize = 13.sp, modifier = Modifier.weight(.44f))
                 Text(v, color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.56f), textAlign = TextAlign.End)
             }
         }
-        Text("Quem governou aqui", color = TextC, fontSize = 13.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 6.dp, bottom = 6.dp))
-        val list = reigns
-        if (list == null) Text("Procurando…", color = Muted, fontSize = 12.sp, modifier = Modifier.height(48.dp))
-        else {
-            val now = list.indexOfLast { it.y0 <= year }
-            val state = rememberLazyListState()
-            LaunchedEffect(now, list) { if (now >= 0) state.scrollToItem((now - 1).coerceAtLeast(0)) }
-            LazyRow(state = state, horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.height(52.dp)) {
-                items(list.size) { i ->
-                    val r = list[i]
-                    // the first name of the ruler has no known start
-                    val from = if (r.y0 <= data.histFrom) "antes" else yearLabel(r.y0)
-                    Column(Modifier.width(104.dp).clickable { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
-                        Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Line))
-                        Text(from, color = if (i == now) Gold else TextC, fontSize = 12.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 3.dp))
-                        Text(r.name, color = Muted, fontSize = 11.sp, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+        if (more) {
+            Text("Quem governou aqui", color = TextC, fontSize = 13.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 6.dp, bottom = 6.dp))
+            val list = reigns
+            if (list == null) Text("Procurando…", color = Muted, fontSize = 12.sp, modifier = Modifier.height(48.dp))
+            else {
+                val now = list.indexOfLast { it.y0 <= year }
+                val state = rememberLazyListState()
+                LaunchedEffect(now, list) { if (now >= 0) state.scrollToItem((now - 1).coerceAtLeast(0)) }
+                LazyRow(state = state, horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.height(52.dp)) {
+                    items(list.size) { i ->
+                        val r = list[i]
+                        // the first name of the ruler has no known start
+                        val from = if (r.y0 <= data.histFrom) "antes" else yearLabel(r.y0)
+                        Column(Modifier.width(104.dp).clickable { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
+                            Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Line))
+                            Text(from, color = if (i == now) Gold else TextC, fontSize = 12.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 3.dp))
+                            Text(r.name, color = Muted, fontSize = 11.sp, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
+                        }
                     }
                 }
             }
@@ -331,19 +355,6 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
             Text("Opções", color = TextC, fontSize = 26.sp, fontWeight = FontWeight.Bold)
             Section("Tema")
             for (t in THEMES) ThemeRow(t, ui.id == t.id) { model.pickTheme(t) }
-            Section("Cor dos territórios")
-            Row(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(18.dp)).padding(3.dp),
-                horizontalArrangement = Arrangement.spacedBy(3.dp),
-            ) {
-                for (m in ColorMode.entries) {
-                    val on = model.colorMode == m
-                    Box(
-                        Modifier.weight(1f).height(44.dp).clip(RoundedCornerShape(15.dp)).background(if (on) Surface2 else Color.Transparent).clickable { model.pickColorMode(m) },
-                        contentAlignment = Alignment.Center,
-                    ) { Text(m.label, color = if (on) TextC else Muted, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1) }
-                }
-            }
             Section("Ajuda")
             Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable(onClick = onReport).padding(vertical = 10.dp)) {
                 Text("Reportar um problema", color = TextC, fontSize = 15.sp)
@@ -363,9 +374,9 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
 /** one theme: a small globe in its colours, the name, and a ring around the chosen one */
 @Composable
 private fun ThemeRow(t: Theme, on: Boolean, onClick: () -> Unit) {
-    val shape = RoundedCornerShape(12.dp)
+    val shape = ButtonShape
     Row(
-        Modifier.fillMaxWidth().padding(vertical = 3.dp).clip(shape).background(Surface).border(if (on) 2.dp else 1.dp, if (on) Gold else Line, shape)
+        Modifier.fillMaxWidth().padding(vertical = 3.dp).clip(shape).background(if (on) Surface2 else Surface)
             .clickable(onClick = onClick).padding(horizontal = 12.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

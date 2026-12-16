@@ -172,13 +172,16 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
         glDisable(GL_STENCIL_TEST)
         // borders
-        val bc = rgba(th.border)
+        // zoomed out (whole globe) the borders are thinner and lighter, so small states don't turn into dark clutter
+        val tz = ((v.r / v.density - 200f) / 500f).coerceIn(0f, 1f)
+        val bc = rgba(th.border).also { it[3] *= 0.65f + 0.35f * tz }
+        val bw = (0.45f + 0.3f * tz) * v.density
         if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], bc[3] * 0.3f), 0.5f * v.density)
         if (st.snap >= 0 && st.snapUnits != null) {
             val sv = snapLines(st.snap)
-            lines(v, sv[0], sv[1], texSnap, 0, bc, (if (st.dashed) 1.1f else 0.75f) * v.density, if (st.dashed) 4f * v.density else 0f)
+            lines(v, sv[0], sv[1], texSnap, 0, bc, if (st.dashed) 0.8f * v.density else bw, if (st.dashed) 4f * v.density else 0f)
         } else {
-            lines(v, vaoBorder, borderCount, texUnit, 0, bc, 0.75f * v.density)
+            lines(v, vaoBorder, borderCount, texUnit, 0, bc, bw)
         }
         // strong outline of the tapped country (game)
         val ol = st.outline
@@ -191,12 +194,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             }
             outlineSrc = ol
         }
-        if (outlineCount > 0) lines(v, outlineVao, outlineCount, texOwner, 1, rgba(th.label), 2.4f * v.density)
+        if (outlineCount > 0) lines(v, outlineVao, outlineCount, texOwner, 1, rgba(th.label), 1.8f * v.density)
         // dots for tiny places
         glUseProgram(progDot)
         common(progDot, v)
         glUniform1f(glGetUniformLocation(progDot, "uSize"), (2f * (3.2f + minOf(3f, v.zoom * 0.12f)) + 2f) * v.density)
         glUniform1f(glGetUniformLocation(progDot, "uHide"), 600f * v.density * v.density)
+        glUniform4fv(glGetUniformLocation(progDot, "uRing"), 1, rgba(th.border), 0)
         glBindVertexArray(vaoDot)
         glDrawArrays(GL_POINTS, 0, dotCount)
         // shading and rim
@@ -681,11 +685,12 @@ void main() {
         const val FS_DOT = """#version 300 es
 precision mediump float;
 in vec4 vColor; out vec4 o;
+uniform vec4 uRing;
 void main() {
     float r = length(gl_PointCoord - vec2(0.5)) * 2.0;
     if (r > 1.0) discard;
     if (vColor.a < 0.99) o = r > 0.55 ? vec4(0.96, 0.96, 0.98, 1.0) : vec4(vColor.rgb, 1.0);   // tapped: strong ring
-    else o = r > 0.72 ? vec4(0.043, 0.063, 0.125, 1.0) : vec4(vColor.rgb, 1.0);
+    else o = r > 0.74 ? uRing : vec4(vColor.rgb, 1.0);
 }"""
 
         const val VS_QUAD = """#version 300 es
@@ -726,7 +731,7 @@ void main() {
             c.a *= uShade;
             o = c;
         } else if (d < 1.0 + edge) {
-            o = vec4(uRim, 0.8);
+            o = vec4(uRim, 0.45);
         } else discard;
     }
 }"""

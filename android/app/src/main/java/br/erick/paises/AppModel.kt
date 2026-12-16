@@ -89,9 +89,6 @@ private fun rules(ruler: YearUnit, u: YearUnit, rl: List<String> = rulersOf(u)):
     return rl.any { t -> same(t) || RULER_ALIAS[t]?.any { a -> same(a) || n.startsWith("$a,") } == true }
 }
 
-/** History tab: how the land is coloured */
-enum class ColorMode(val label: String) { NEUTRAL("Neutras"), TERRITORY("Por território"), POWER("Por potência") }
-
 private fun terrColor(key: String): Int = ui.land[Math.floorMod(key.hashCode(), ui.land.size)]
 private const val MISSED = 0xFFE58F7E.toInt()
 /** an event stays on the map for this many years (the year itself included) */
@@ -261,12 +258,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var histFlags by mutableStateOf(prefs.getBoolean("histFlags", false))
     fun toggleHistFlags() { histFlags = !histFlags; prefs.edit().putBoolean("histFlags", histFlags).apply() }
     /** History tab: colour of the land (neutral, one colour per territory, or the colour of the power that rules it) */
-    // over the satellite photo the land starts uncoloured; on the other themes it starts coloured by territory
-    private fun colorKey() = if (ui.photo != null) "colorModeSat" else "colorMode"
-    private fun savedColorMode() = ColorMode.entries.getOrNull(prefs.getInt(colorKey(), if (ui.photo != null) 0 else 1)) ?: ColorMode.TERRITORY
-    var colorMode by mutableStateOf(run { ui = themeById(prefs.getString("theme", null)); savedColorMode() })
-    fun pickColorMode(m: ColorMode) { colorMode = m; prefs.edit().putInt(colorKey(), m.ordinal).apply(); styleVersion++ }
-    fun pickTheme(t: Theme) { ui = t; prefs.edit().putString("theme", t.id).apply(); colorMode = savedColorMode(); styleVersion++ }
+    init { ui = themeById(prefs.getString("theme", null)) }
+    /** History tab: one colour per territory; over the satellite photo the land stays as in the photo */
+    private val colorLand get() = ui.photo == null
+    fun pickTheme(t: Theme) { ui = t; prefs.edit().putString("theme", t.id).apply(); styleVersion++ }
     // History tab: borders that the source map marks as approximate are always drawn dashed (approxYear)
     /** true when the map of the year has approximate borders in the source: historical-basemaps marks every border of
      *  its maps before 1900 (used here up to 1899) with BORDERPRECISION 1 and every border from 1900 on with 3 */
@@ -734,24 +729,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** how many units of the year are in category [f] */
     fun filterCount(f: Category): Int = if (mode != Mode.HISTORY) 0 else data.yearInfo(year).units.count { it.name.isNotEmpty() && f.matches(data, it, year) }
 
-    private val powerKey = java.util.IdentityHashMap<YearUnit, String>()
 
     /** colour of each named unit of the year for "por território" / "por potência" (colonies take the colour of who rules them) */
     private fun unitColors(info: YearInfo): Map<Int, Int> {
         val out = HashMap<Int, Int>()
         val us = info.units
-        val sovereign = us.filter { it.name.isNotEmpty() && it.owner == null }
         for ((i, u) in us.withIndex()) {
             if (u.name.isEmpty()) continue
-            var key = u.name
-            if (colorMode == ColorMode.POWER) {
-                // who rules a unit only depends on the units of its own year, so it is worked out once per unit
-                key = powerKey.getOrPut(u) {
-                    val rl = rulersOf(u)
-                    if (rl.isNotEmpty()) sovereign.firstOrNull { rules(it, u, rl) }?.name ?: rl.first() else u.name
-                }
-            }
-            out[i] = terrColor(key)
+            out[i] = terrColor(u.name)
         }
         return out
     }
@@ -769,7 +754,6 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val n = data.pieceIds.size
         val theme = ui
         val dim = theme.dim; val lo = theme.lo; val land = theme.neutral
-        val cm = colorMode
         val pal = ByteArray(n * 4)
         val units = ByteArray(n * 4)
         val info = if (mode == Mode.HISTORY) data.yearInfo(year) else null
@@ -783,7 +767,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         val subPieces = if (info != null && info.snap < 0 && subCodes.isNotEmpty()) info.unitOfPiece.indices.filter { info.unitOfPiece[it] in subCodes }.toSet() else emptySet()
         val fcol = if (info != null && filters.isNotEmpty()) filterColors(info) else null
-        val ucol = if (info != null && fcol == null && cm != ColorMode.NEUTRAL) unitColors(info) else null
+        val ucol = if (info != null && fcol == null && colorLand) unitColors(info) else null
         val snapUnits = info?.snapMap?.let { m -> ByteArray(m.size * 4).also { b -> for (i in m.indices) GlobeRenderer.putCode(b, i, m[i]) } }
         for (p in 0 until n) {
             val o = data.pieceOwner[p]

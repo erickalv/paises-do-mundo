@@ -244,9 +244,12 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
                         model.mode == Mode.START -> StartSheet(model)
-                        model.cardPick() != null -> PlaceCard(model, host)
                         model.layersOpen -> LayersBar(model)
-                        else -> TimeBar(model)
+                        else -> Column {
+                            val card = model.cardPick() != null
+                            if (card) PlaceCard(model)
+                            TimeBar(model, joined = card)
+                        }
                     }
                 }
                 NavBar(model)
@@ -366,7 +369,7 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
 @Composable
 private fun ReportButton(reporter: Reporter, onClick: () -> Unit) {
     Box(
-        Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape)
+        Modifier.size(46.dp).raised(CircleShape)
             .clickable(enabled = !reporter.busy, onClick = onClick),
         contentAlignment = Alignment.Center,
     ) { Ico(22.dp, if (reporter.busy) Gold else Ink) { s -> bubble(s) } }
@@ -525,7 +528,7 @@ private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
 /** side panel of the History tab: colour the territories by category (several at once), or search every territory that ever appears on the map */
 @Composable
 private fun SidePanel(model: AppModel, host: GlobeHost) {
-    var tab by remember { mutableStateOf(model.sideTab) }
+    val tab = model.sideTab
     var q by remember { mutableStateOf("") }
     val open = remember { mutableStateMapOf<String, Boolean>() }
     Box(
@@ -538,23 +541,15 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
                 .statusBarsPadding().navigationBarsPadding().imePadding().padding(start = 16.dp, end = 12.dp, top = 16.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(if (tab == 1) "Classificar" else "Buscar território", color = TextC, fontSize = 21.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+                Text(if (tab == 1) "Cores por categoria" else "Buscar território", color = TextC, fontSize = 21.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
                 Box(Modifier.size(40.dp).clip(CircleShape).clickable { model.sideOpen = false }, contentAlignment = Alignment.Center) {
                     Ico(18.dp, Ink) { s -> close(s) }
                 }
             }
-            Spacer(Modifier.height(10.dp))
-            Row(
-                Modifier.clip(RoundedCornerShape(22.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(22.dp)).padding(4.dp),
-                horizontalArrangement = Arrangement.spacedBy(4.dp),
-            ) {
-                TabButton("Classificar", tab == 1) { tab = 1 }
-                TabButton("Buscar", tab == 0) { tab = 0 }
-            }
             Spacer(Modifier.height(12.dp))
             if (tab == 0) {
                 Row(
-                    Modifier.fillMaxWidth().height(48.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape).padding(horizontal = 14.dp),
+                    Modifier.fillMaxWidth().height(48.dp).clip(ButtonShape).background(Surface).padding(horizontal = 14.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Ico(18.dp, Muted) { s -> search(s) }
@@ -640,15 +635,6 @@ private fun SidePanel(model: AppModel, host: GlobeHost) {
 
 // ---------------------------------------------------------------- start screen
 @Composable
-private fun TabButton(label: String, on: Boolean, onClick: () -> Unit) {
-    Box(
-        Modifier.height(36.dp).clip(RoundedCornerShape(18.dp)).background(if (on) Surface2 else Color.Transparent)
-            .clickable(onClick = onClick).padding(horizontal = 14.dp),
-        contentAlignment = Alignment.Center,
-    ) { Text(label, color = if (on) TextC else Muted, fontWeight = FontWeight.SemiBold, fontSize = 14.sp) }
-}
-
-@Composable
 private fun StartSheet(model: AppModel) {
     val total = model.selectedTotal()
     Column(
@@ -673,7 +659,7 @@ private fun StartSheet(model: AppModel) {
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             val enabled = total > 0
             Row(
-                Modifier.weight(1f).height(58.dp).clip(CircleShape).border(1.5.dp, Line2, CircleShape)
+                Modifier.weight(1f).height(56.dp).clip(ButtonShape).background(Surface2)
                     .clickable(enabled = enabled) { model.start(true) },
                 horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -682,7 +668,7 @@ private fun StartSheet(model: AppModel) {
                 Text("Treino", color = TextC.copy(alpha = if (enabled) 1f else .45f), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
             }
             Row(
-                Modifier.weight(1.35f).height(58.dp).clip(CircleShape).background(Cta.copy(alpha = if (enabled) 1f else .45f))
+                Modifier.weight(1.35f).height(56.dp).raised(ButtonShape, Cta.copy(alpha = if (enabled) 1f else .45f), if (enabled) 4.dp else 0.dp)
                     .clickable(enabled = enabled) { model.start(false) },
                 horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
             ) {
@@ -696,13 +682,11 @@ private fun StartSheet(model: AppModel) {
 
 @Composable
 private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onClick: () -> Unit) {
-    val shape = RoundedCornerShape(14.dp)
     Row(
-        modifier.heightIn(min = 52.dp).clip(shape).background(if (on) Surface2 else Color.Transparent)
-            .border(1.5.dp, if (on) Line2 else Line, shape).clickable(onClick = onClick).padding(horizontal = 14.dp, vertical = 6.dp),
+        modifier.heightIn(min = 50.dp).clip(ButtonShape).background(if (on) Surface2 else Surface).clickable(onClick = onClick).padding(horizontal = 14.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, TextC) { s -> check(s) } }
+        Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, Gold) { s -> check(s) } }
         Spacer(Modifier.width(10.dp))
         Text(name, color = if (on) TextC else Muted, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
         Text("$count", color = if (on) Ink else Muted.copy(alpha = .6f), fontSize = 15.sp)
@@ -770,7 +754,7 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Row(
-            Modifier.height(46.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape).padding(horizontal = 16.dp),
+            Modifier.height(46.dp).raised(CircleShape).padding(horizontal = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Box(Modifier.size(8.dp).clip(CircleShape).background(Gold))
@@ -792,14 +776,14 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         extra()
         if (model.practice) {
             Box(
-                Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.revealed) Gold else Line, CircleShape)
+                Modifier.size(46.dp).raised(CircleShape, if (model.revealed) Surface2 else Solid)
                     .clickable { model.toggleReveal() },
                 contentAlignment = Alignment.Center,
             ) { if (model.revealed) Ico(22.dp, Gold) { s -> eyeOpen(s) } else Ico(22.dp, Ink) { s -> eyeClosed(s) } }
             Spacer(Modifier.width(10.dp))
         }
         Box(
-            Modifier.size(46.dp).clip(CircleShape).background(Surface).border(1.dp, Line, CircleShape).clickable { model.requestQuit() },
+            Modifier.size(46.dp).raised(CircleShape).clickable { model.requestQuit() },
             contentAlignment = Alignment.Center,
         ) { Ico(20.dp, Ink) { s -> close(s) } }
     }
@@ -834,7 +818,7 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
         }
         val border = when (t?.kind) { ToastKind.OK -> Ok; ToastKind.WARN -> Warn; ToastKind.ERR -> Err; null -> Line }
         Row(
-            Modifier.fillMaxWidth().height(60.dp).clip(CircleShape).background(Surface).border(1.5.dp, border, CircleShape).padding(start = 18.dp, end = 8.dp),
+            Modifier.fillMaxWidth().height(60.dp).raised(CircleShape).then(if (t != null) Modifier.border(1.5.dp, border, CircleShape) else Modifier).padding(start = 18.dp, end = 8.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             Ico(20.dp, Muted) { s -> search(s) }
@@ -895,10 +879,10 @@ private fun DialogOverlay(model: AppModel, d: DialogKind) {
 @Composable
 private fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Box(Modifier.weight(1f).height(48.dp).clip(CircleShape).border(1.5.dp, Line, CircleShape).clickable(onClick = onA), contentAlignment = Alignment.Center) {
+        Box(Modifier.weight(1f).height(48.dp).clip(ButtonShape).background(Surface2).clickable(onClick = onA), contentAlignment = Alignment.Center) {
             Text(a, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         }
-        Box(Modifier.weight(1f).height(48.dp).clip(CircleShape).background(Cta).clickable(onClick = onB), contentAlignment = Alignment.Center) {
+        Box(Modifier.weight(1f).height(48.dp).clip(ButtonShape).background(Cta).clickable(onClick = onB), contentAlignment = Alignment.Center) {
             Text(b, color = OnGold, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
         }
     }
@@ -915,7 +899,7 @@ internal fun Ico(size: Dp, color: Color, fill: Boolean = false, draw: DrawScope.
     Canvas(Modifier.size(size)) {
         val s = this.size.width / 24f
         val p = draw(s)
-        if (fill) drawPath(p, color) else drawPath(p, color, style = Stroke(width = 2.2f * s, cap = StrokeCap.Round, join = StrokeJoin.Round))
+        if (fill) drawPath(p, color) else drawPath(p, color, style = Stroke(width = 2f * s, cap = StrokeCap.Round, join = StrokeJoin.Round))
     }
 }
 
