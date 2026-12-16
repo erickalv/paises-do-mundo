@@ -42,7 +42,7 @@ Mudança só de código Kotlin, documentação ou `tools/` que não muda os asse
 1. `python3 split_regions.py`: regiões de corte das partes históricas de países de hoje (DEU~E, YEM~S, VNM~S...).
 2. `ANDROID=1 node build-data.mjs`: países e peças modernas.
 3. `python3 hist_overlay.py`: mapas históricos refeitos sobre as províncias de hoje.
-4. `python3 fill_overlay.py`: formas usadas para pintar de amarelo a unidade tocada na História.
+4. `python3 fill_overlay.py`: formas de preenchimento de cada unidade nos mapas antigos (cor da unidade e amarelo ao tocar). Cada forma cresce 0,01° (OVERLAP) para que o arredondamento a 1/100° não abra rachaduras claras entre vizinhas (#41). Só o preenchimento mudou? `node refill.mjs PASTA_DOS_ASSETS ANOS...` refaz hist/f<ano>.bin sem o build de 1 h (as unidades têm de vir da mesma rodada de hist_overlay.py dos assets).
 5. `node gen-hist-flags.mjs`: bandeiras históricas.
 6. `node build-android-assets.mjs PASTA_DE_SAIDA`: grava `globe.bin`, `entities.json`, `pieces.json`, `history.json`, `hist/` e `flags/`. O `history.json` guarda as eras dos mapas antigos na forma compacta de `hist-compact.mjs` (linhas `U` com número fixo e só as mudanças de cada era); os scripts Python leem com `load_history()` de `histjson.py`. No fim, `pack-assets.mjs` compacta `globe.bin` e `hist/*.bin` (coordenadas em 16 bits, diferenças em planos de bytes; o app lê em `Pack.kt`, o Python em `packed.py`); rodar sozinho: `node pack-assets.mjs PASTA`.
 6b. Só quando mudar o mapa de 1900 (chaves, overrides): `python3 fix_enclaves.py PASTA_DE_SAIDA relatorio.tsv`, depois o passo 6 de novo; repetir até o script dizer `decisions 0`.

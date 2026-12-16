@@ -14,6 +14,10 @@ import shapely
 
 YEARS = [int(a) for a in sys.argv[1:]] or [-123000, -10000, -8000, -5000, -4000, -3000, -2000, -1500, -1000, -700, -500, -400, -323, -300, -200, -100, -1, 100, 200, 300, 400, 500, 600, 700, 800, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945]
 GROW, TOL = 0.1, 0.02
+# Neighbouring fills overlap by this much (deg). The app stores the fill vertices in 1/100 degree: the rounding can open a hairline
+# crack (up to ~0.014 deg wide) between two units that share a border, which showed as a light line (issue #41). Opaque
+# fills hide an overlap this small under the border line, and a crack would show.
+OVERLAP = 0.01
 
 def polys(g):
     g = make_valid(g)
@@ -40,6 +44,9 @@ for year in YEARS:
         others = unary_union([geoms[i] for i in near if frags[i][1] != u]).simplify(TOL, preserve_topology=True).buffer(0)
         sea = grown.difference(others) if not others.is_empty else grown
         fill = polys(unary_union([sea, own]).simplify(TOL, preserve_topology=True))
+        if fill is None or fill.is_empty:
+            continue
+        fill = polys(fill.buffer(OVERLAP, quad_segs=1, join_style="mitre", mitre_limit=2.0).simplify(OVERLAP * 0.3, preserve_topology=True))
         if fill is None or fill.is_empty:
             continue
         out.append({"type": "Feature", "properties": {"u": u}, "geometry": mapping(fill)})
