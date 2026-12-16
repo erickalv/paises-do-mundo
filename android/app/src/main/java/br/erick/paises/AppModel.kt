@@ -297,19 +297,24 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun toggleHistLabels() { histLabels = !histLabels; prefs.edit().putBoolean("histLabels", histLabels).apply() }
     /** History tab: dark globe */
     var night by mutableStateOf(prefs.getBoolean("night", false))
-    fun toggleNight() { night = !night; if (night && atlas) { atlas = false; prefs.edit().putBoolean("atlas", false).apply() }; if (night && timemap) { timemap = false; prefs.edit().putBoolean("timemap", false).apply() }; prefs.edit().putBoolean("night", night).apply(); styleVersion++ }
+    fun toggleNight() { night = !night; prefs.edit().remove("nightBack").apply(); if (night && atlas) { atlas = false; prefs.edit().putBoolean("atlas", false).apply() }; if (night && timemap) { timemap = false; prefs.edit().putBoolean("timemap", false).apply() }; prefs.edit().putBoolean("night", night).apply(); styleVersion++ }
     /** History tab: light atlas style (pastel colour per territory, teal sea, thin white borders); off with the night mode */
     var atlas by mutableStateOf(prefs.getBoolean("atlas", false))
-    fun toggleAtlas() { atlas = !atlas; if (atlas && night) { night = false; prefs.edit().putBoolean("night", false).apply() }; if (atlas && timemap) { timemap = false; prefs.edit().putBoolean("timemap", false).apply() }; prefs.edit().putBoolean("atlas", atlas).apply(); styleVersion++ }
+    fun toggleAtlas() { atlas = !atlas; if (atlas) leaveNight() else restoreNight(); if (atlas && timemap) { timemap = false; prefs.edit().putBoolean("timemap", false).apply() }; prefs.edit().putBoolean("atlas", atlas).apply(); styleVersion++ }
     /** History tab: the look of the TimeMap world history atlas (OldMapsOnline): very pale land coloured by power, light blue sea
      *  shaded along the coast, thin borders, dark names with the years and the flag above; off with the night mode and the atlas style */
     var timemap by mutableStateOf(prefs.getBoolean("timemap", false))
     fun toggleTimemap() {
         timemap = !timemap
         val e = prefs.edit().putBoolean("timemap", timemap)
-        if (timemap) { night = false; atlas = false; histFlags = true; e.putBoolean("night", false).putBoolean("atlas", false).putBoolean("histFlags", true) }
-        e.apply(); styleVersion++
+        if (timemap) { leaveNight(); atlas = false; histFlags = true; e.putBoolean("atlas", false).putBoolean("histFlags", true) }
+        e.apply()
+        if (!timemap) restoreNight()
+        styleVersion++
     }
+    /** a light style turns the night mode off, and leaving the light styles turns it back on */
+    private fun leaveNight() { if (night) { night = false; prefs.edit().putBoolean("night", false).putBoolean("nightBack", true).apply() } }
+    private fun restoreNight() { if (prefs.getBoolean("nightBack", false)) { night = true; prefs.edit().putBoolean("night", true).remove("nightBack").apply() } }
     fun timemapOn() = mode == Mode.HISTORY && timemap && !night
     /** atlas style is on and shown (History tab only) */
     /** History tab: a small flag above each territory's name (an option; flags are otherwise only for the game and the tapped place) */

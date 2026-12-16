@@ -597,6 +597,12 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     }
 
     /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
+    /** the text written beside a point ends on the screen and (almost) on the globe */
+    private fun onGlobe(right: Float, y: Float): Boolean {
+        val cam = host.cam
+        return right <= width && hypot(right - cam.cx, y - cam.cy) <= cam.r + 12 * d
+    }
+
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
         for (e in events) {   // already in order of importance (the chosen year first)
@@ -607,6 +613,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val label = "${yearLabel(e.year)} · ${e.name}"
             val tp = if (e.recent) evText else evTextOld
             val box = floatArrayOf(x - 8 * d, y - 9 * d, x + 13 * d + tp.measureText(label), y + 9 * d)
+            if (!onGlobe(box[2], y)) continue
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
             val r = 6.5f * d
@@ -644,6 +651,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val yr = c.yearText ?: yearLabel(c.year)
             val w = 4 * d + cityText.measureText(c.name) + 4 * d + cityYear.measureText(yr)
             val box = floatArrayOf(x - 4 * d, y - 8 * d, x + 6 * d + w, y + 8 * d)
+            if (!onGlobe(box[2], y)) continue
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
             canvas.drawCircle(x, y, 3.6f * d, cityRing)
@@ -927,7 +935,11 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val av = 34 * d; val pad = 5 * d; val rowH = av + 2 * d
         // ask for every portrait of the year at once (also cards hidden now), so they are ready when the map moves
         if (withPhotos) for (c in cards) for (p in c.people) p.photo?.let { photo(it) }
+        // only a few cards on the whole globe, more as the map gets closer
+        val maxCards = (4 * cam.zoom * cam.zoom).toInt().coerceAtLeast(4)
+        var shown = 0
         for (c in cards) {   // biggest territory first
+            if (shown >= maxCards) break
             cam.project(c.lon, c.lat, tmp)
             if (tmp[2] <= 0.1) continue
             val x = tmp[0].toFloat()
@@ -946,6 +958,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 8 * d)
             if (top < 0 || placed.withIndex().any { (k, b) -> k != own && box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
+            shown++
             ldRect.set(left, top + 1.5f * d, left + w, top + h + 1.5f * d)
             canvas.drawRoundRect(ldRect, 3 * d, 3 * d, ldShadow)
             ldRect.set(left, top, left + w, top + h)

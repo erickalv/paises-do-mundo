@@ -14,6 +14,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.layout.requiredWidth
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.ui.graphics.ImageBitmap
@@ -283,7 +284,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 Spacer(Modifier.width(10.dp))
             }
             Box(Modifier.align(Alignment.BottomCenter).onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
-                SearchArea(model)
+                SearchArea(model, host)
             }
         }
 
@@ -901,8 +902,9 @@ private fun Tick(y: Int, step: Int, modifier: Modifier) {
                 .background(if (big) Muted else if (mid) Color(0xFF5D6987) else Color(0xFF3D4863))
         )
         if (mid) Text(
-            "$y", color = Muted, fontSize = 12.sp, softWrap = false,
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).width(48.dp),
+            yearLabel(y), color = Muted, fontSize = 12.sp, softWrap = false, maxLines = 1,
+            // the tick is 16 dp wide: without "required" the year was cut to 3 digits
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).requiredWidth(72.dp),
             textAlign = TextAlign.Center,
         )
     }
@@ -955,7 +957,7 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
 }
 
 @Composable
-private fun SearchArea(model: AppModel) {
+private fun SearchArea(model: AppModel, host: GlobeHost) {
     var text by remember { mutableStateOf("") }
     val focus = remember { FocusRequester() }
     val t = model.toast
@@ -963,7 +965,7 @@ private fun SearchArea(model: AppModel) {
     LaunchedEffect(model.revealed) { if (!model.revealed) try { focus.requestFocus() } catch (_: Exception) {} }
 
     fun submit() {
-        model.submit(text)
+        model.submit(text)?.let { host.flyTo(it.lon, it.lat, host.cam.zoom) }
         val kind = model.toast?.kind
         if (kind == ToastKind.OK || kind == ToastKind.WARN) text = ""
     }
