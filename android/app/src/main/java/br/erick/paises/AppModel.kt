@@ -86,6 +86,11 @@ private fun rules(ruler: YearUnit, u: YearUnit, rl: List<String> = rulersOf(u)):
     return rl.any { t -> same(t) || RULER_ALIAS[t]?.any { a -> same(a) || n.startsWith("$a,") } == true }
 }
 
+/** 1260–1294: the four khanates (Yuan, Golden Horde, Ilkhanate, Chagatai) were parts of one Mongol Empire (issue #40, Erick, 14/dez):
+ *  they share a colour and "pertence a Império Mongol". Wikipedia: Mongol Empire (after Möngke's death in 1259 it split into four, nominally under the Great Khan). */
+private val MONGOL_KHANATES = setOf("Dinastia Yuan", "Horda de Ouro", "Ilcanato", "Canato de Chagatai")
+private fun mongolOwner(name: String, year: Int): String? = if (year in 1260..1294 && name in MONGOL_KHANATES) "Império Mongol" else null
+
 private fun terrColor(key: String): Int = ui.land[Math.floorMod(key.hashCode(), ui.land.size)]
 private const val MISSED = 0xFFE58F7E.toInt()
 /** an event stays on the map for this many years (the year itself included) */
@@ -564,13 +569,13 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val code = info.snapMap!!.getOrElse(su) { -1 }
             val u = info.units.getOrNull(code)
             return if (u == null || u.name.isEmpty()) Picked(UNKNOWN, "blank", null, code, emptySet())
-            else Picked(u.name, u.flag, u.owner, code, emptySet())
+            else Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, emptySet())
         }
         if (piece < 0) return null
         val code = info.unitOfPiece.getOrElse(piece) { -1 }
         val u = info.units.getOrNull(code) ?: return null
         val pieces = info.unitOfPiece.indices.filter { info.unitOfPiece[it] == code }.toSet()
-        return Picked(u.name, u.flag, u.owner, code, pieces)
+        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, pieces)
     }
 
     /** Years of the History ruler grouped in steps that show the same map: one per era before 1946, one per year after. */
@@ -740,7 +745,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val us = info.units
         for ((i, u) in us.withIndex()) {
             if (u.name.isEmpty()) continue
-            out[i] = terrColor(u.name)
+            out[i] = terrColor(mongolOwner(u.name, year) ?: u.name)
         }
         return out
     }
