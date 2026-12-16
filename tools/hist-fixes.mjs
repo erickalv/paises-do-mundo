@@ -241,6 +241,15 @@ for (let y = 1447; y <= 1603; y++) {
 }
 
 
+// Turcomenistão (Merv, Ahal, Balkan): o hb de 1000 dá ao Império Gaznévida e o gerador estendeu até 1186, mas os seljúcidas tomaram
+// Merv em 1037 (en.wikipedia "Merv"; Cliopatria: Seljuk desde 1037; OHM: Seljuk Empire 1037–1186). Depois da morte de Sanjar (1157),
+// nômades turcomanos, gúridas (Merv, 1192) e corásmios (1204): sem nome até 1186 (1187 em diante: MERV, abaixo).
+const TURK_KEYS = ["HB c23 | Merv", "HB c33 | Merv", "HB c33 | Ahal", "HB c126 | Balkan", "HB c140 | Balkan", "HB c225 | Ahal", "HB c316 | Merv"];
+// Kanem: as células do hb ao sul e ao norte de "TD Kanem" (Bahr el Ghazal) tinham "Kanem-Bornu" só até 1278 e depois ficavam
+// sem nome (OHM: Kanem–Bornu Empire até 1379); vão com TD Kanem nos anos em que ela tem nome (CHAD, acima)
+const KANEM_CELLS = ["HB c157 | TD South", "HB c157 | TD North"];
+// [chaves, de, até, nome (null = sem nome), chave à qual juntar]
+const HB_FIX = [[TURK_KEYS, 1037, 1156, "Império Seljúcida"], [TURK_KEYS, 1157, 1186, null], [KANEM_CELLS, 849, 1629, "Império de Kanem", "TD Kanem"]];
 const SAN = [];
 const JN = []; // chaves CL: juntar à unidade de mesmo nome no fim do ano (buildEras, hist-old.mjs)
 for (let y = -3100; y <= 1912; y++) {
@@ -253,7 +262,8 @@ for (let y = -3100; y <= 1912; y++) {
     // chaves CL (gen-cliogaps.py): o alvo gravado é a chave que tinha o mesmo nome no build em que o gerador rodou, e muda de
     // dono quando o mapa muda (ex.: "Império Mongol" na Ásia Central virou "Grão-Principado de Vladimir"); então só o nome vale:
     // o buildEras (hist-old.mjs) junta a chave, no fim de cada ano, à unidade que então tiver esse nome (evento jn)
-    const hit = early ?? rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = key.startsWith("CL ") ? undefined : hit?.[3];
+    const fx = HB_FIX.find(([ks, a, b]) => a <= y && y <= b && ks.includes(key));
+    const hit = fx ? (fx[3] ? [fx[1], fx[2], fx[3], fx[4]] : undefined) : early ?? rng.find(([a, b]) => a <= y && y <= b), name = hit?.[2], tgt = key.startsWith("CL ") ? undefined : hit?.[3];
     if (key.startsWith("CL ") && name) JN.push({ y, y1: y, jn: [key, name] });
     if (tgt) { if (!byParent.has(tgt)) byParent.set(tgt, []); byParent.get(tgt).push(key); } // same name as a unit of our map: join it
     else if (name) { if (!byName.has(name)) byName.set(name, []); byName.get(name).push(key); }
@@ -386,6 +396,8 @@ const NUBIA = NUBIA_SRC.flatMap((k) => [...join(-3100, 1503, k, `SD Nubia | ${k}
 const NUBIA_K = NUBIA_SRC.map((k) => `SD Nubia | ${k}`);
 NUBIA.push(...join(1584, 1797, "Egypt", ...NUBIA_K), ...join(1801, 1820, "Egypt", ...NUBIA_K),
   ...NUBIA_K.map((k) => ({ y: 1798, y1: 1800, r: { [k]: null }, f: { [k]: "blank" }, o: { [k]: null } })));
+// antes de 1537, Kaabu era "an imperial military province of the Mali Empire" (en.wikipedia "Kaabu"; Cliopatria: Mali Empire até 1536)
+for (let y = 1500; y <= 1536; y++) for (const k of KAABU_KEYS) if (freeIn(k, y)) JN.push({ y, y1: y, jn: [k, "Império do Mali"] });
 const AFR_GAPS = [
   ...NUBIA,
   ...perYear(1537, 1867, { m: ["Reino de Kaabu", "blank", KAABU_KEYS], o: { [KAABU_KEYS[0]]: null } }),
