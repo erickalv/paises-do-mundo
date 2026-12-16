@@ -1,5 +1,6 @@
 package br.erick.paises
 
+import androidx.compose.runtime.mutableFloatStateOf
 import android.content.SharedPreferences
 import android.os.SystemClock
 import androidx.compose.runtime.getValue
@@ -417,7 +418,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
-    fun closeCard() { picks.clear(); picksVersion++; styleVersion++ }
+    fun closeCard() { picks.clear(); follow = null; picksVersion++; styleVersion++ }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())
@@ -616,24 +617,73 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val known get() = name.isNotEmpty() && name != UNKNOWN
         /** second line of the title: the period of the name, or when an unknown place first shows up */
         var period: String? = null
+        /** where its name sits on the map of the year (a followed territory moves away from the tapped point) */
+        var at: DoubleArray? = null
     }
 
-    private var pickCacheKey: Pair<Int, Int>? = null
-    private var pickCache: List<Pair<DoubleArray, Picked>> = emptyList()
 
-    /** The selected units in the current year, one per unit (first tap point wins), with the point where each was tapped. */
-    fun picked(): List<Pair<DoubleArray, Picked>> {
-        val key = year to picksVersion
-        if (key == pickCacheKey) return pickCache
-        pickCacheKey = key
+    private val pickCache = HashMap<Triple<Int, Int, Pair<DoubleArray, String>?>, List<Pair<DoubleArray, Picked>>>()
+
+    /** The selected units in year [y], one per unit (first tap point wins), with the point where each was tapped. */
+    fun picked(y: Int = year): List<Pair<DoubleArray, Picked>> {
+        val key = Triple(y, picksVersion, follow)
+        pickCache[key]?.let { return it }
         val out = ArrayList<Pair<DoubleArray, Picked>>()
         for (p in picks) {
-            val pk = unitAt(p[0], p[1], p[2].toInt()) ?: continue
-            if (out.none { it.second.code == pk.code && it.second.name == pk.name }) { pk.period = periodText(p, pk); out += p to pk }
+            val byName = if (p === follow?.first) unitNamed(follow!!.second, p, y) else null
+            val pk = byName ?: unitAt(p[0], p[1], p[2].toInt(), y) ?: continue
+            val same = out.indexOfFirst { it.second.code == pk.code && it.second.name == pk.name }
+            if (same >= 0 && p !== follow?.first) continue
+            if (same >= 0) out.removeAt(same)
+            pk.period = if (byName == null) periodText(p, pk, y) else null
+            out += p to pk
         }
-        pickCache = out
+        if (pickCache.size >= 4) pickCache.clear()
+        pickCache[key] = out
         return out
     }
+
+    private fun resolve(p: DoubleArray, y: Int): Picked? =
+        (if (p === follow?.first) unitNamed(follow!!.second, p, y) else null) ?: unitAt(p[0], p[1], p[2].toInt(), y)
+
+    /** peoples and unnamed lands repeat their names all over the map: they cannot be followed */
+    fun canFollow(name: String) = !GENERIC.containsMatchIn(name)
+
+    // ---------- follow a territory ----------
+    /** the tapped point being followed and the name followed: that name wherever it goes on the map, and in the years
+     *  without it whoever holds the tapped point */
+    var follow by mutableStateOf<Pair<DoubleArray, String>?>(null)
+        private set
+    fun toggleFollow(p: DoubleArray, name: String) {
+        follow = if (follow?.first === p) null else p to name.substringBefore(" (")
+        picksVersion++; styleVersion++
+    }
+    /** where the camera goes for the followed territory in the current year */
+    fun followTarget(): DoubleArray? {
+        val f = follow ?: return null
+        if (picks.none { it === f.first }) { follow = null; return null }
+        return picked().firstOrNull { it.first === f.first }?.second?.at
+    }
+    private fun unitNamed(name: String, near: DoubleArray, y: Int): Picked? {
+        val info = data.yearInfo(y)
+        val used = (info.snapMap ?: info.unitOfPiece).toHashSet()
+        val u = info.units.filterIndexed { i, u -> i in used && u.name.substringBefore(" (") == name }
+            .minByOrNull { angularDistance(it.lon, it.lat, near[0], near[1]) } ?: return null
+        val pieces = if (info.snap >= 0) emptySet() else info.unitOfPiece.indices.filter { info.unitOfPiece[it] == u.code }.toSet()
+        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), u.code, pieces).also { it.at = doubleArrayOf(u.lon, u.lat) }
+    }
+
+    // ---------- compare two years ----------
+    /** the year frozen on the left of the curtain; the ruler moves the right side */
+    var compareYear by mutableStateOf<Int?>(null)
+    /** where the curtain is, as a fraction of the width */
+    var split by mutableFloatStateOf(0.5f)
+    fun toggleCompare() { compareYear = if (compareYear == null) year else null; split = 0.5f }
+
+    // ---------- speed of the passing years ----------
+    var speed by mutableIntStateOf(prefs.getInt("speed", 1).coerceIn(0, SPEEDS.lastIndex))
+        private set
+    fun nextSpeed() { speed = (speed + 1) % SPEEDS.size; prefs.edit().putInt("speed", speed).apply() }
 
     private fun unitAt(lon: Double, lat: Double, piece: Int): Picked? = unitAt(lon, lat, piece, year)
 
@@ -656,13 +706,13 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val code = info.snapMap!!.getOrElse(su) { -1 }
             val u = info.units.getOrNull(code)
             return if (u == null || u.name.isEmpty()) Picked(UNKNOWN, "blank", null, code, emptySet())
-            else Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, emptySet())
+            else Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, emptySet()).also { it.at = doubleArrayOf(u.lon, u.lat) }
         }
         if (piece < 0) return null
         val code = info.unitOfPiece.getOrElse(piece) { -1 }
         val u = info.units.getOrNull(code) ?: return null
         val pieces = info.unitOfPiece.indices.filter { info.unitOfPiece[it] == code }.toSet()
-        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, pieces)
+        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, pieces).also { if (follow != null) it.at = doubleArrayOf(u.lon, u.lat) }
     }
 
     /** Years of the History ruler grouped in steps that show the same map: one per era before 1946, one per year after. */
@@ -714,7 +764,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     private fun nameAt(p: DoubleArray, y: Int): String = unitAt(p[0], p[1], p[2].toInt(), y)?.takeIf { it.known }?.name ?: ""
 
-    private fun periodText(p: DoubleArray, pk: Picked): String? {
+    private fun periodText(p: DoubleArray, pk: Picked, year: Int): String? {
         val i0 = steps.indexOfFirst { year in it }
         if (i0 < 0) return null
         if (!pk.known) {
@@ -776,9 +826,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         else {
             val now = unitAt(at[0], at[1], piece)
             // tapping a selected unit again unselects it (every tap that falls on it); otherwise it is added
-            val same = picks.filter { p -> unitAt(p[0], p[1], p[2].toInt()).let { it != null && now != null && it.code == now.code && it.name == now.name } }
+            val same = picks.filter { p -> resolve(p, year).let { it != null && now != null && it.code == now.code && it.name == now.name } }
             if (same.isNotEmpty()) picks.removeAll(same.toSet())
-            else picks += doubleArrayOf(at[0], at[1], piece.toDouble())
+            else { picks += doubleArrayOf(at[0], at[1], piece.toDouble()); follow = null }   // a new choice ends the following
         }
         picksVersion++
         styleVersion++
@@ -814,7 +864,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
 
     /** colour of each unit of the year that is in one of the chosen categories (the first chosen wins) */
-    private fun filterColors(info: YearInfo): Map<Int, Int> {
+    private fun filterColors(info: YearInfo, year: Int): Map<Int, Int> {
         val out = HashMap<Int, Int>()
         for (f in filters) {
             val c = colorOf(f)
@@ -827,7 +877,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
 
     /** colour of each named unit of the year for "por território" / "por potência" (colonies take the colour of who rules them) */
-    private fun unitColors(info: YearInfo): Map<Int, Int> {
+    private fun unitColors(info: YearInfo, year: Int): Map<Int, Int> {
         val out = HashMap<Int, Int>()
         val us = info.units
         for ((i, u) in us.withIndex()) {
@@ -846,14 +896,16 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         else -> ui.neutral
     }
 
-    fun style(dotEntities: IntArray): Style {
+    /** colours and borders of the globe; [at] and [main] = false are for the left side of the curtain */
+    fun style(dotEntities: IntArray, at: Int = this.year, main: Boolean = true): Style {
         val n = data.pieceIds.size
         val theme = ui
         val dim = theme.dim; val lo = theme.lo; val land = theme.neutral
         val pal = ByteArray(n * 4)
         val units = ByteArray(n * 4)
+        val year = at
         val info = if (mode == Mode.HISTORY) data.yearInfo(year) else null
-        val pks = if (mode == Mode.HISTORY) picked().map { it.second } else emptyList()
+        val pks = if (mode == Mode.HISTORY) picked(year).map { it.second } else emptyList()
         val pickPieces = HashSet<Int>().also { set -> pks.forEach { set.addAll(it.pieces) } }
         // colonies and occupied land of the selected countries get a softer yellow
         val pickCodes0 = pks.map { it.code }.filter { it >= 0 }.toSet()
@@ -862,8 +914,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             info.units.indices.filter { i -> i !in pickCodes0 && info.units[i].name.isNotEmpty() && rulers.any { r -> rules(r, info.units[i]) } }.toSet()
         }
         val subPieces = if (info != null && info.snap < 0 && subCodes.isNotEmpty()) info.unitOfPiece.indices.filter { info.unitOfPiece[it] in subCodes }.toSet() else emptySet()
-        val fcol = if (info != null && filters.isNotEmpty()) filterColors(info) else null
-        val ucol = if (info != null && fcol == null && colorLand) unitColors(info) else null
+        val fcol = if (info != null && filters.isNotEmpty()) filterColors(info, year) else null
+        val ucol = if (info != null && fcol == null && colorLand) unitColors(info, year) else null
         val snapUnits = info?.snapMap?.let { m -> ByteArray(m.size * 4).also { b -> for (i in m.indices) GlobeRenderer.putCode(b, i, m[i]) } }
         for (p in 0 until n) {
             val o = data.pieceOwner[p]
@@ -902,7 +954,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             // alpha 0.5 = draw the dot with a strong ring (tapped, not found yet); alpha 0 = not drawn
             dots[k * 4 + 3] = if (ei in hidden) 0f else if (mode == Mode.GAME && e.id == outlineId) 0.5f else 1f
         }
-        hiddenDots = hidden
+        if (main) hiddenDots = hidden
         val sm = info?.snapMap
         val pickCodes = pks.map { it.code }.filter { it >= 0 }.toSet()
         val pickUnits = if (sm != null && pickCodes.isNotEmpty()) sm.indices.filter { sm[it] in pickCodes }.toSet() else emptySet()
@@ -917,7 +969,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             .map { (c, l) -> l.toSet() to floatArrayOf(((c shr 16) and 0xFF) / 255f, ((c shr 8) and 0xFF) / 255f, (c and 0xFF) / 255f) }
             else emptyList()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, mode == Mode.HISTORY && approxYear(), colorFills, theme)
+            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, mode == Mode.HISTORY && approxYear(year), colorFills, theme)
     }
 
     // ---------- labels ----------
@@ -949,7 +1001,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             out
         }
     }
-    private fun yearsOf(name: String): String? {
+    private fun yearsOf(name: String, year: Int): String? {
         if (GENERIC.containsMatchIn(name)) return null
         val r = yearsByBase[splitName(name).first]?.firstOrNull { year in it } ?: return null
         val startKnown = r.first > data.yearlyFrom && r.first != data.modernFrom
@@ -963,31 +1015,36 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
     }
 
-    private var labelKey: Triple<Int, Int, Boolean>? = null
-    private var labelCache: List<LabelItem> = emptyList()
+    private val labelCache = HashMap<List<Any?>, List<LabelItem>>()
+
+    /** History: the names on the map of year [y] */
+    fun historyLabels(y: Int): List<LabelItem> {
+        // asked for on every frame of the globe: built again only when the year, the selection or the switch change
+        val key = listOf(y, picksVersion, histLabels, follow)
+        labelCache[key]?.let { return it }
+        val info = data.yearInfo(y)
+        val out = ArrayList<LabelItem>()
+        val pks = picked(y)
+        // a selected unit's title moves to where it was tapped (and comes back when it is unselected); a followed one
+        // takes the title with it
+        pks.forEachIndexed { i, (p, pk) ->
+            val at = pk.at?.takeIf { p === follow?.first } ?: p
+            // the card says the rest: the label on the globe is only the name
+            out += LabelItem("pick$i", splitName(pk.name).first, pk.flag, at[0], at[1], 0.0, true, top = true, missed = false)
+        }
+        val pickedCodes = pks.map { it.second.code }.toSet()
+        if (histLabels) info.units.filterIndexed { i, u -> u.name.isNotEmpty() && i !in pickedCodes }
+            .sortedWith(compareByDescending<YearUnit> { it.historical }.thenByDescending { it.sr })
+            .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it.name, y)) }
+        if (labelCache.size >= 4) labelCache.clear()
+        labelCache[key] = out
+        return out
+    }
 
     fun labels(): List<LabelItem> {
         when (mode) {
             Mode.START -> return emptyList()
-            Mode.HISTORY -> {
-                // asked for on every frame of the globe: built again only when the year, the selection or the switch change
-                val key = Triple(year, picksVersion, histLabels)
-                if (key == labelKey) return labelCache
-                val info = data.yearInfo(year)
-                val out = ArrayList<LabelItem>()
-                val pks = picked()
-                // a selected unit's title moves to where it was tapped (and comes back when it is unselected)
-                pks.forEachIndexed { i, (p, pk) ->
-                    // the card says the rest: the label on the globe is only the name
-                    out += LabelItem("pick$i", splitName(pk.name).first, pk.flag, p[0], p[1], 0.0, true, top = true, missed = false)
-                }
-                val pickedCodes = pks.map { it.second.code }.toSet()
-                if (histLabels) info.units.filterIndexed { i, u -> u.name.isNotEmpty() && i !in pickedCodes }
-                    .sortedWith(compareByDescending<YearUnit> { it.historical }.thenByDescending { it.sr })
-                    .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it.name)) }
-                labelKey = key; labelCache = out
-                return out
-            }
+            Mode.HISTORY -> return historyLabels(year)
             Mode.GAME -> {
                 val now = SystemClock.elapsedRealtime()
                 val pin = if (pinned != null && now < pinnedUntil) pinned else null

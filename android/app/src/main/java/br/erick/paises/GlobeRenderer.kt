@@ -43,11 +43,15 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     val view = AtomicReference<View3D?>(null)
     val style = AtomicReference<Style?>(null)
     private var styleUploaded: Style? = null
+    /** comparing two years: the map left of [split] (a fraction of the width); [style] is drawn on the right */
+    val before = AtomicReference<Style?>(null)
+    @Volatile var split = 0.5f
 
     private var progBg = 0; private var progLand = 0; private var progLine = 0; private var progDot = 0; private var progFill = 0
-    private var fillSnap = -1; private var fillVao = 0; private var fillCount = 0; private val fillBufs = IntArray(2)
+    // per historical map: vao and buffers of its fills; the last few stay loaded (two years side by side use two)
+    private val fillVaos = vaoCache()
     // all the colour fills of a historical map in one draw: absolute indices and the unit of each vertex, colour from a texture
-    private var progFillU = 0; private var allSnap = -1; private var allVao = 0; private var allCount = 0; private val allBufs = IntArray(3)
+    private var progFillU = 0; private val allVaos = vaoCache()
     private var texFillPal = 0; private var fillPalSrc: List<Pair<Set<Int>, FloatArray>>? = null; private var fillPalSnap = -1
     private var texPhoto = 0
     private var photoName: String? = null
@@ -71,6 +75,14 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             return true
         }
     }
+    /** snap index -> [vao, count, buffers...] */
+    private fun vaoCache() = object : LinkedHashMap<Int, IntArray>(8, 0.75f, true) {
+        override fun removeEldestEntry(e: MutableMap.MutableEntry<Int, IntArray>?): Boolean {
+            if (size <= 3 || e == null) return false
+            glDeleteVertexArrays(1, intArrayOf(e.value[0]), 0); glDeleteBuffers(e.value.size - 2, e.value, 2)
+            return true
+        }
+    }
     private var cornerBuf = 0   // the 4 corners of every border quad (end 0/1, side −1/1), shared by all the instanced lines
     private var dotColorBuf = 0
     private var outlineSrc: FloatArray? = null; private var outlineVao = 0; private var outlineCount = 0
@@ -87,8 +99,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progDot = program(VS_DOT, FS_DOT)
         progFill = program(VS_FILL, FS_FILL)
         progFillU = program(VS_FILLU, FS_FILLU)
-        allSnap = -1; allVao = 0; fillPalSrc = null; fillPalSnap = -1
-        fillSnap = -1; fillVao = 0
+        fillPalSrc = null; fillPalSnap = -1
+        fillVaos.clear(); allVaos.clear()
         snapVaos.clear()
         cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
@@ -139,8 +151,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glClearStencil(0)
         glClear(GL_COLOR_BUFFER_BIT or GL_STENCIL_BUFFER_BIT)
         val v = view.get() ?: return
-        val st = style.get()
-        if (st != null && st !== styleUploaded) {
+        val st = style.get() ?: return
+        val left = before.get()
+        if (left == null) { drawScene(v, st); return }
+        val x = (split * v.w).toInt()
+        glEnable(GL_SCISSOR_TEST)
+        glScissor(0, 0, x, v.h); drawScene(v, left)
+        glScissor(x, 0, v.w - x, v.h); drawScene(v, st)
+        glDisable(GL_SCISSOR_TEST)
+    }
+
+    private fun drawScene(v: View3D, st: Style) {
+        if (st !== styleUploaded) {
             uploadTex(texPal, st.palette)
             uploadTex(texUnit, st.units)
             st.snapUnits?.let { uploadTex(texSnap, it) }
@@ -148,7 +170,6 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             glBufferSubData(GL_ARRAY_BUFFER, 0, st.dotColors.size * 4, floatBuf(st.dotColors))
             styleUploaded = st
         }
-        if (st == null) return
 
         val th = st.theme
         usePhoto(th.photo)
@@ -219,8 +240,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
      *  draw calls per frame. */
     private fun drawColorFills(v: View3D, snap: Int, fills: List<Pair<Set<Int>, FloatArray>>, alpha: Float) {
         val m = data.fill(snap)
-        if (allSnap != snap) {
-            if (allVao != 0) { glDeleteVertexArrays(1, intArrayOf(allVao), 0); glDeleteBuffers(3, allBufs, 0); allVao = 0 }
+        val all = allVaos[snap] ?: run {
+            val allBufs = IntArray(3)
             val unitOf = FloatArray(m.lonLat.size / 2)
             val abs = IntArray(m.idx.size)
             for (c in m.chunkUnit.indices) {
@@ -230,7 +251,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
                     abs[t] = vi; unitOf[vi] = m.chunkUnit[c].toFloat()
                 }
             }
-            allVao = genVao()
+            val allVao = genVao()
             glBindVertexArray(allVao)
             val vb = ByteBuffer.allocateDirect(m.lonLat.size * 2).order(ByteOrder.nativeOrder())
             vb.asShortBuffer().put(m.lonLat); vb.position(0)
@@ -242,9 +263,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             ib.asIntBuffer().put(abs); ib.position(0)
             val a = IntArray(1); glGenBuffers(1, a, 0); allBufs[2] = a[0]
             glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, a[0]); glBufferData(GL_ELEMENT_ARRAY_BUFFER, abs.size * 4, ib, GL_STATIC_DRAW)
-            allCount = abs.size
-            allSnap = snap
             glBindVertexArray(0)
+            intArrayOf(allVao, abs.size, allBufs[0], allBufs[1], allBufs[2]).also { allVaos[snap] = it }
         }
         if (fills !== fillPalSrc || fillPalSnap != snap) {
             // colour per unit, in rows of 1024 units
@@ -266,8 +286,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texFillPal)
         glUniform1i(glGetUniformLocation(progFillU, "uFillPal"), 0)
         glUniform1f(glGetUniformLocation(progFillU, "uAlpha"), alpha)
-        glBindVertexArray(allVao)
-        glDrawElements(GL_TRIANGLES, allCount, GL_UNSIGNED_INT, 0)
+        glBindVertexArray(all[0])
+        glDrawElements(GL_TRIANGLES, all[1], GL_UNSIGNED_INT, 0)
     }
 
     private fun useDetail(v: View3D, on: Boolean) {
@@ -319,9 +339,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     /** Yellow fill of the tapped unit of a historical map: only the chunks of that unit are drawn. */
     private fun drawFill(v: View3D, snap: Int, units: Set<Int>, rgb: FloatArray) {
         val m = data.fill(snap)
-        if (fillSnap != snap) {
-            if (fillVao != 0) { glDeleteVertexArrays(1, intArrayOf(fillVao), 0); glDeleteBuffers(2, fillBufs, 0); fillVao = 0 }
-            fillVao = genVao()
+        val fill = fillVaos[snap] ?: run {
+            val fillBufs = IntArray(2)
+            val fillVao = genVao()
             glBindVertexArray(fillVao)
             val vb = ByteBuffer.allocateDirect(m.lonLat.size * 2).order(ByteOrder.nativeOrder())
             vb.asShortBuffer().put(m.lonLat); vb.position(0)
@@ -331,13 +351,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             ib.asShortBuffer().put(m.idx); ib.position(0)
             val a = IntArray(1); glGenBuffers(1, a, 0); fillBufs[1] = a[0]
             glBindBuffer(GL_ELEMENT_ARRAY_BUFFER, a[0]); glBufferData(GL_ELEMENT_ARRAY_BUFFER, m.idx.size * 2, ib, GL_STATIC_DRAW)
-            fillSnap = snap
+            intArrayOf(fillVao, 0, fillBufs[0], fillBufs[1]).also { fillVaos[snap] = it }
         }
         glUseProgram(progFill)
         common(progFill, v)
         glUniform4f(glGetUniformLocation(progFill, "uColor"), rgb[0], rgb[1], rgb[2], if (rgb.size > 3) rgb[3] else 1f)
-        glBindVertexArray(fillVao)
-        glBindBuffer(GL_ARRAY_BUFFER, fillBufs[0])
+        glBindVertexArray(fill[0])
+        glBindBuffer(GL_ARRAY_BUFFER, fill[2])
         for (c in m.chunkUnit.indices) {
             if (m.chunkUnit[c] !in units) continue
             glVertexAttribPointer(0, 2, GL_SHORT, false, 4, m.chunkVBase[c] * 4)

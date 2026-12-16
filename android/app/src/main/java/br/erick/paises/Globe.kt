@@ -193,6 +193,8 @@ interface GlobeListener {
     fun cities(): List<City> = emptyList()
     fun events(): List<HistEvent> = emptyList()
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
+    /** comparing two years: names of the left side and where the curtain is (fraction of the width), else null */
+    fun before(): Pair<List<LabelItem>, Float>? = null
     fun histFlags(): Boolean = false        // History tab: a small flag above each name (option, like an atlas)
     fun onTap(lon: Double, lat: Double, sx: Float, sy: Float)
     fun onInfo(item: LabelItem) {}
@@ -374,10 +376,12 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
 
     fun pauseAutoRotate(ms: Long) { autoResumeAt = System.currentTimeMillis() + ms }
 
-    fun flyTo(lon: Double, lat: Double, zoom: Double, durMs: Long? = null) {
+    fun followTo(lon: Double, lat: Double) = flyTo(lon, lat, fly?.z1 ?: cam.zoom, 400, jump = false)
+
+    fun flyTo(lon: Double, lat: Double, zoom: Double, durMs: Long? = null, jump: Boolean = true) {
         val dist = angularDistance(cam.lon0, cam.lat0, lon, lat)
         val t0 = System.nanoTime() / 1_000_000
-        fly = Fly(t0, durMs ?: min(1500.0, 600 + dist * 420).toLong(), cam.lon0, cam.lat0, lon, lat, cam.zoom, zoom, min(0.45, dist / PI * 0.7))
+        fly = Fly(t0, durMs ?: min(1500.0, 600 + dist * 420).toLong(), cam.lon0, cam.lat0, lon, lat, cam.zoom, zoom, if (jump) min(0.45, dist / PI * 0.7) else 0.0)
         inertiaVx = 0.0; inertiaVy = 0.0
         pauseAutoRotate(5000)
         kick()
@@ -721,13 +725,32 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     override fun onDraw(canvas: Canvas) {
         val l = host.listener ?: return
-        val cam = host.cam
         infoHits.clear(); panelHits.clear(); eventHits.clear(); leaderHits.clear()
-        val items = l.labels()
-        val cities = l.cities()
-        val events = l.events()
-        val leaders = l.leaders()
-        if (items.isEmpty() && cities.isEmpty() && events.isEmpty() && leaders.isEmpty()) return
+        val left = l.before()
+        if (left == null) { drawMap(canvas, l, l.labels(), l.cities(), l.events(), l.leaders()); return }
+        fun keep(from: IntArray, lo: Float, hi: Float) {
+            fun <T> cut(list: ArrayList<T>, start: Int, box: (T) -> RectF) {
+                val kept = list.drop(start).filter { box(it).centerX() in lo..hi }
+                while (list.size > start) list.removeAt(list.size - 1)
+                list.addAll(kept)
+            }
+            cut(infoHits, from[0]) { it.first }; cut(panelHits, from[1]) { it }; cut(eventHits, from[2]) { it.first }; cut(leaderHits, from[3]) { it.first }
+        }
+        fun marks() = intArrayOf(infoHits.size, panelHits.size, eventHits.size, leaderHits.size)
+        // two years side by side: each side only its own names (cities, events and rulers follow the ruler, on the right)
+        val x = left.second * width
+        canvas.save(); canvas.clipRect(0f, 0f, x, height.toFloat())
+        var from = marks()
+        drawMap(canvas, l, left.first, emptyList(), emptyList(), emptyList())
+        keep(from, 0f, x); from = marks()
+        canvas.restore(); canvas.save(); canvas.clipRect(x, 0f, width.toFloat(), height.toFloat())
+        drawMap(canvas, l, l.labels(), l.cities(), l.events(), l.leaders())
+        keep(from, x, width.toFloat())
+        canvas.restore()
+    }
+
+    private fun drawMap(canvas: Canvas, l: GlobeListener, items: List<LabelItem>, cities: List<City>, events: List<HistEvent>, leaders: List<LeaderCard>) {
+        val cam = host.cam
         val mode = l.labelMode()
         flagsOn = l.histFlags()
         if (mode != 2) openKey = null

@@ -149,6 +149,7 @@ class MainActivity : ComponentActivity() {
         val handler = Handler(Looper.getMainLooper())
         host.listener = object : GlobeListener {
             override fun labels() = model.labels()
+            override fun before() = model.compareYear?.takeIf { model.mode == Mode.HISTORY }?.let { model.historyLabels(it) to model.split }
             override fun cities() = model.cities()
             override fun events() = model.events()
             override fun labelMode() = model.labelMode()
@@ -207,8 +208,19 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47
-        if (model.mode != Mode.HISTORY) model.playing = false
+        if (model.mode != Mode.HISTORY) { model.playing = false; model.compareYear = null }
         host.applyStyle(model.style(host.renderer.dotEntities))
+    }
+    // the left side of the curtain does not change with the ruler
+    LaunchedEffect(model.styleVersion, model.mode, model.compareYear) {
+        host.renderer.before.set(model.compareYear?.takeIf { model.mode == Mode.HISTORY }?.let { model.style(host.renderer.dotEntities, it, main = false) })
+        host.redraw()
+    }
+    LaunchedEffect(model.split) { host.renderer.split = model.split; host.redraw() }
+    // a followed territory: the globe goes with it
+    LaunchedEffect(model.year, model.follow) {
+        val to = model.followTarget() ?: return@LaunchedEffect
+        if (angularDistance(host.cam.lon0, host.cam.lat0, to[0], to[1]) > 0.02) host.followTo(to[0], to[1])
     }
     LaunchedEffect(topY, bottomY) { host.setInsets(topY, bottomY) }
     // the globe is drawn again when the high resolution photo arrives or goes
@@ -244,6 +256,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
             // no header: only the status bar above the globe, so it gets the most room
             Box(Modifier.fillMaxWidth().statusBarsPadding().height(1.dp).onGloballyPositioned { topY = it.boundsInRoot().bottom })
+            if (model.mode == Mode.HISTORY && !model.layersOpen && !model.sideOpen) Curtain(model, topY, bottomY)
             if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd))
             if (model.mode == Mode.HISTORY && model.filters.isNotEmpty() && !model.sideOpen) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
             Column(Modifier.align(Alignment.BottomCenter)) {

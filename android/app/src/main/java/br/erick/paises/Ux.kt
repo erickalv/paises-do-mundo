@@ -1,5 +1,20 @@
 package br.erick.paises
 
+import androidx.compose.foundation.focusable
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onKeyEvent
+import androidx.compose.ui.input.key.type
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.draggable
+import androidx.compose.foundation.gestures.rememberDraggableState
+import androidx.compose.foundation.layout.offset
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.ProgressBarRangeInfo
+import androidx.compose.ui.semantics.progressBarRangeInfo
+import androidx.compose.ui.semantics.setProgress
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.onClick
@@ -83,6 +98,50 @@ private fun world(s: Float) = pathOf(s) {
     circle(12f, 12f, 9f, it); m(3f, 12f, it); l(21f, 12f, it)
     m(12f, 3f, it); quadraticBezierTo(20f * it, 12f * it, 12f * it, 21f * it); quadraticBezierTo(4f * it, 12f * it, 12f * it, 3f * it)
 }
+private fun curtain(s: Float) = pathOf(s) { m(3f, 5f, it); l(21f, 5f, it); l(21f, 19f, it); l(3f, 19f, it); close(); m(12f, 3f, it); l(12f, 21f, it) }
+internal val SPEEDS = listOf(0.5f, 1f, 2f, 4f)
+private fun speedText(v: Float) = (if (v < 1f) "0,5" else "${v.toInt()}") + "×"
+
+/** the line between the two years, dragged by its handle, with the year of each side on top */
+@Composable
+fun Curtain(model: AppModel, top: Float, bottom: Float) {
+    val old = model.compareYear ?: return
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val w = constraints.maxWidth.toFloat()
+        val density = LocalDensity.current
+        val x = model.split * w
+        val dp = with(density) { x.toDp() }
+        val end = with(density) { bottom.toDp() }
+        Box(Modifier.offset(x = dp - 1.dp).width(2.dp).height(end).background(Gold))
+        fun move(to: Float) { model.split = to.coerceIn(0.25f, 0.75f) }
+        Box(
+            Modifier.offset(x = dp - 24.dp, y = with(density) { ((top + bottom) / 2).toDp() } - 24.dp).size(48.dp).raised(CircleShape, Gold)
+                .semantics {
+                    contentDescription = "Divisão entre os dois anos"
+                    progressBarRangeInfo = ProgressBarRangeInfo(model.split, 0.25f..0.75f)
+                    stateDescription = "${(model.split * 100).roundToInt()}% da tela: ${yearLabel(old)} à esquerda, ${yearLabel(model.year)} à direita"
+                    setProgress { move(it); true }
+                }
+                .onKeyEvent { e ->
+                    val step = when (e.key) { Key.DirectionLeft -> -0.05f; Key.DirectionRight -> 0.05f; else -> return@onKeyEvent false }
+                    if (e.type == KeyEventType.KeyDown) move(model.split + step)
+                    true
+                }
+                .focusable()
+                .draggable(rememberDraggableState { d -> move(model.split + d / w) }, Orientation.Horizontal),
+            contentAlignment = Alignment.Center,
+        ) { Row { Ico(16.dp, OnGold) { chevron(it, false) }; Ico(16.dp, OnGold) { chevron(it, true) } } }
+        @Composable
+        fun chip(y: Int, side: String, m: Modifier) = Text(
+            yearLabel(y), color = TextC, fontSize = Type.note, fontWeight = FontWeight.Bold, maxLines = 1,
+            modifier = m.raised(CircleShape, Sheet).padding(horizontal = 12.dp, vertical = 6.dp).semantics { contentDescription = "$side: ${yearLabel(y)}" },
+        )
+        val low = end - 44.dp
+        Box(Modifier.offset(y = low).width(dp - 6.dp), contentAlignment = Alignment.TopEnd) { chip(old, "Lado esquerdo", Modifier) }
+        chip(model.year, "Lado direito", Modifier.offset(x = dp + 6.dp, y = low))
+    }
+}
+
 private fun pause(s: Float) = pathOf(s) { m(8f, 5f, it); l(8f, 19f, it); m(16f, 5f, it); l(16f, 19f, it) }
 private fun city(s: Float) = pathOf(s) { m(4f, 21f, it); l(4f, 10f, it); l(11f, 10f, it); l(11f, 21f, it); m(11f, 21f, it); l(11f, 4f, it); l(20f, 4f, it); l(20f, 21f, it); m(2f, 21f, it); l(22f, 21f, it) }
 private fun star(s: Float) = pathOf(s) {
@@ -123,6 +182,7 @@ fun SideButtons(model: AppModel, modifier: Modifier) {
         SideButton("Buscar", null, ::search) { model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
         SideButton("Camadas", model.layersOpen, ::layers) { model.sideOpen = false; model.layersOpen = !model.layersOpen }
         SideButton("Categorias", (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
+        SideButton("Comparar", model.compareYear != null, ::curtain) { model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
     }
 }
 
@@ -174,7 +234,7 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
             val i = model.rulerIndex(model.year)
             if (i >= n - 1) { model.playing = false; break }
             state.scrollToItem(i + 1, offsetOf(i + 1))
-            delay(700)
+            delay((700 / SPEEDS[model.speed]).toLong())
         }
     }
 
@@ -191,6 +251,13 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
                     },
                 contentAlignment = Alignment.Center,
             ) { if (model.playing) Ico(18.dp, OnGold) { pause(it) } else Ico(15.dp, OnGold, fill = true) { play(it) } }
+            val speed = speedText(SPEEDS[model.speed])
+            Box(
+                Modifier.align(Alignment.CenterEnd).size(46.dp).raised(CircleShape, Surface)
+                    .semantics { contentDescription = "Velocidade dos anos"; stateDescription = speed }
+                    .clickable(role = Role.Button, onClickLabel = "mudar a velocidade") { model.nextSpeed() },
+                contentAlignment = Alignment.Center,
+            ) { Text(speed, color = TextC, fontSize = Type.note, fontWeight = FontWeight.Bold, modifier = Modifier.clearAndSetSemantics {}) }
             Row(Modifier.align(Alignment.Center), verticalAlignment = Alignment.CenterVertically) {
                 StepButton(right = false) { big -> model.playing = false; go(model.rulerIndex(model.year) - if (big) 10 else 1) }
                 val label = yearLabel(model.year)
@@ -304,6 +371,11 @@ fun PlaceCard(model: AppModel) {
                 val note = if (base != pk.name) pk.name.substringAfter(" (").removeSuffix(")").replaceFirstChar { it.uppercaseChar() } else null
                 Text(base, color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis, lineHeight = 21.sp)
                 if (note != null) Text(note, color = Muted, fontSize = Type.caption, lineHeight = 15.sp)
+            }
+            val on = model.follow?.first === point
+            if (on || pk.known && model.canFollow(pk.name)) {
+                SmallButton(if (on) "Seguindo" else "Seguir") { model.toggleFollow(point, pk.name) }
+                Spacer(Modifier.width(Space.xs))
             }
             SmallButton(if (more) "Menos" else "Mais") { more = !more }
             Spacer(Modifier.width(Space.xs))
