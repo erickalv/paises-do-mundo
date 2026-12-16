@@ -2,6 +2,21 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
+    id("io.sentry.android.gradle")
+}
+
+// Sobe o mapping.txt (R8) para o Sentry só quando o token existe (CI com o secret SENTRY_AUTH_TOKEN).
+val sentryToken = System.getenv("SENTRY_AUTH_TOKEN")
+sentry {
+    org.set("erick-ge")
+    projectName.set("paises-do-mundo")
+    url.set("https://de.sentry.io/")
+    autoUploadProguardMapping.set(!sentryToken.isNullOrEmpty())
+    uploadNativeSymbols.set(false)
+    includeSourceContext.set(false)
+    autoInstallation.enabled.set(false)
+    tracingInstrumentation.enabled.set(false)
+    includeDependenciesReport.set(false)
 }
 
 val buildNumber = (System.getenv("BUILD_NUMBER") ?: "1").toInt()
