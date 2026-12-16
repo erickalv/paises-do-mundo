@@ -405,8 +405,13 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun isFound(id: String) = id in foundSet
 
     // ---------- start / game flow ----------
-    fun toggleRegion(r: String) { selected = if (r in selected) selected - r else selected + r }
-    fun toggleAll() { selected = if (selected.size == REGIONS.size) emptySet() else REGIONS.map { it.first }.toSet() }
+    val allRegions get() = selected.size == REGIONS.size
+    /** from "all", a tap keeps only that region; after that it adds or takes away; with none left, all again */
+    fun toggleRegion(r: String) {
+        val next = when { allRegions -> setOf(r); r in selected -> selected - r; else -> selected + r }
+        selected = next.ifEmpty { REGIONS.map { it.first }.toSet() }
+    }
+    fun pickAllRegions() { selected = REGIONS.map { it.first }.toSet() }
 
     fun start(isPractice: Boolean) {
         practice = isPractice; revealed = false; finished = false

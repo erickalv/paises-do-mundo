@@ -490,8 +490,8 @@ private fun StartSheet(model: AppModel) {
         for (row in chips.chunked(2)) {
             Row(Modifier.fillMaxWidth().padding(bottom = 10.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 for ((name, count, r) in row) {
-                    val on = if (r == "*") model.selected.size == REGIONS.size else r in model.selected
-                    Chip(name, count, on, Modifier.weight(1f)) { if (r == "*") model.toggleAll() else model.toggleRegion(r) }
+                    val on = if (r == "*") model.allRegions else !model.allRegions && r in model.selected
+                    Chip(name, count, on, Modifier.weight(1f)) { if (r == "*") model.pickAllRegions() else model.toggleRegion(r) }
                 }
             }
         }
@@ -528,8 +528,8 @@ private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onCl
     ) {
         Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, Gold) { s -> check(s) } }
         Spacer(Modifier.width(10.dp))
-        Text(name, color = if (on) TextC else Muted, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
-        Text("$count", color = if (on) Ink else Muted.copy(alpha = .6f), fontSize = 15.sp)
+        Text(name, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
+        Text("$count", color = if (on) Ink else Muted, fontSize = 15.sp)
     }
 }
 

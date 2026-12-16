@@ -15,7 +15,7 @@ import android.util.LruCache
 import android.view.Choreographer
 import android.view.GestureDetector
 import android.view.MotionEvent
-import android.view.ScaleGestureDetector
+import android.view.ViewConfiguration
 import android.view.View
 import android.widget.FrameLayout
 import javax.microedition.khronos.egl.EGL10
@@ -354,7 +354,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
                 anim = true
             } else if (hypot(inertiaVx, inertiaVy) > 0.01 && !touching) {
                 rotateBy(inertiaVx * dt, inertiaVy * dt)
-                val decay = 0.94.pow(dt / 16)
+                val decay = 0.955.pow(dt / 16)
                 inertiaVx *= decay; inertiaVy *= decay
                 anim = true
             } else if (autoRotate && !touching && System.currentTimeMillis() > autoResumeAt) {
@@ -410,31 +410,62 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         return doubleArrayOf(Math.toDegrees(atan2(x, z)), Math.toDegrees(asin(y.coerceIn(-1.0, 1.0))))
     }
 
+    /** moves the globe with the finger: sideways it turns faster near the poles, so the point stays under it */
     private fun rotateBy(dx: Double, dy: Double) {
         val k = 180 / PI / cam.r
-        cam.lon0 -= dx * k
+        cam.lon0 -= dx * k / max(0.35, cos(Math.toRadians(cam.lat0)))
         cam.lat0 = (cam.lat0 + dy * k).coerceIn(-89.0, 89.0)
     }
 
     // ---------- gestures ----------
-    private val scale = ScaleGestureDetector(context, object : ScaleGestureDetector.SimpleOnScaleGestureListener() {
-        override fun onScale(d: ScaleGestureDetector): Boolean {
-            cam.zoom = (cam.zoom * d.scaleFactor).coerceIn(0.8, MAX_ZOOM)
-            return true
+    private val slop = ViewConfiguration.get(context).scaledTouchSlop.toFloat()
+    /** the last two-finger frame: distance and middle point */
+    private var span = 0f
+    private var midX = 0f
+    private var midY = 0f
+    /** this touch had two fingers: no drag, fling or tap from what is left of it */
+    private var multi = false
+    private var twoTapAt = 0L
+    private var twoTapTravel = 0f
+    /** double tap held and dragged: one-finger zoom */
+    private var holdY = 0f
+    private var holdZoom = 1.0
+    private var holdDragged = false
+
+    /** zooms by [f] keeping the place under (x0, y0) under (x1, y1), so the globe follows the fingers */
+    private fun zoomAt(f: Double, x0: Double, y0: Double, x1: Double, y1: Double) {
+        cam.update()
+        val near = hypot(x0 - cam.cx, y0 - cam.cy) < cam.r * 0.8
+        val ll = if (near) cam.unproject(x0, y0) else null
+        cam.zoom = (cam.zoom * f).coerceIn(0.8, MAX_ZOOM)
+        if (ll == null) { rotateBy(x1 - x0, y1 - y0); return }
+        val p = DoubleArray(3)
+        repeat(3) {
+            cam.update()
+            cam.project(ll[0], ll[1], p)
+            if (p[2] > 0) rotateBy(x1 - p[0], y1 - p[1])
         }
-    })
+    }
+
+    private fun zoomStep(x: Float, y: Float, f: Double) {
+        val ll = cam.unproject(x.toDouble(), y.toDouble()) ?: doubleArrayOf(cam.lon0, cam.lat0)
+        flyTo(ll[0], ll[1], (cam.zoom * f).coerceIn(0.8, MAX_ZOOM), 350)
+    }
+
     private val gestures = GestureDetector(context, object : GestureDetector.SimpleOnGestureListener() {
         override fun onDown(e: MotionEvent): Boolean {
             fly = null; inertiaVx = 0.0; inertiaVy = 0.0
             return true
         }
         override fun onScroll(e1: MotionEvent?, e2: MotionEvent, dx: Float, dy: Float): Boolean {
-            rotateBy(-dx.toDouble(), -dy.toDouble())
+            if (!multi) rotateBy(-dx.toDouble(), -dy.toDouble())
             return true
         }
         override fun onFling(e1: MotionEvent?, e2: MotionEvent, vx: Float, vy: Float): Boolean {
-            if (e2.pointerCount > 1) return false
-            inertiaVx = vx / 1000.0; inertiaVy = vy / 1000.0
+            if (multi) return false
+            val top = 6000.0 * resources.displayMetrics.density / 2.75
+            val k = min(1.0, top / max(1.0, hypot(vx.toDouble(), vy.toDouble()))) / 1000.0
+            inertiaVx = vx * k; inertiaVy = vy * k
             return true
         }
         override fun onSingleTapConfirmed(e: MotionEvent): Boolean {
@@ -446,12 +477,46 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
             if (ll != null) listener?.onTap(ll[0], ll[1], e.x, e.y)
             return true
         }
-        override fun onDoubleTap(e: MotionEvent): Boolean {
-            val ll = cam.unproject(e.x.toDouble(), e.y.toDouble()) ?: return true
-            flyTo(ll[0], ll[1], (cam.zoom * 1.8).coerceIn(0.8, MAX_ZOOM), 450)
+        override fun onDoubleTapEvent(e: MotionEvent): Boolean {
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN -> { holdY = e.y; holdZoom = cam.zoom; holdDragged = false }
+                MotionEvent.ACTION_MOVE -> {
+                    if (!holdDragged && abs(e.y - holdY) > slop) holdDragged = true
+                    // down zooms in, up zooms out
+                    if (holdDragged && !multi) cam.zoom = (holdZoom * exp((e.y - holdY) / (140.0 * resources.displayMetrics.density))).coerceIn(0.8, MAX_ZOOM)
+                }
+                MotionEvent.ACTION_UP -> if (!holdDragged && !multi) zoomStep(e.x, e.y, 2.0)
+            }
             return true
         }
-    })
+    }).apply { setIsLongpressEnabled(false) }
+
+    /** pinch: our own, since the system one ignores fingers that start close together */
+    private fun pinch(ev: MotionEvent) {
+        if (ev.actionMasked == MotionEvent.ACTION_DOWN) { multi = false; span = 0f; return }
+        if (ev.actionMasked == MotionEvent.ACTION_UP) {
+            // a short tap with two fingers zooms out
+            if (multi && ev.eventTime - twoTapAt < 250 && twoTapTravel < slop * 2) zoomStep(midX, midY, 0.5)
+            return
+        }
+        // the fingers still down after this event
+        val lifted = if (ev.actionMasked == MotionEvent.ACTION_POINTER_UP) ev.actionIndex else -1
+        val down = (0 until ev.pointerCount).filter { it != lifted }.take(2)
+        if (down.size < 2) { span = 0f; return }
+        val (a, b) = down
+        val x = (ev.getX(a) + ev.getX(b)) / 2
+        val y = (ev.getY(a) + ev.getY(b)) / 2
+        val s = hypot(ev.getX(a) - ev.getX(b), ev.getY(a) - ev.getY(b))
+        if (!multi) { multi = true; twoTapAt = ev.eventTime; twoTapTravel = 0f; span = 0f; midX = x; midY = y }
+        if (ev.actionMasked == MotionEvent.ACTION_MOVE && span > 0f && s > 0f) {
+            twoTapTravel += abs(s - span) + hypot(x - midX, y - midY)
+            zoomAt((s / span).toDouble(), midX.toDouble(), midY.toDouble(), x.toDouble(), y.toDouble())
+        }
+        // fingers changing: start measuring again, so nothing jumps
+        span = if (ev.actionMasked == MotionEvent.ACTION_MOVE) s else 0f
+        if (span == 0f && ev.actionMasked == MotionEvent.ACTION_POINTER_DOWN) span = s
+        if (lifted < 0) { midX = x; midY = y }
+    }
 
     @SuppressLint("ClickableViewAccessibility")
     override fun onTouchEvent(ev: MotionEvent): Boolean {
@@ -459,7 +524,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
             MotionEvent.ACTION_DOWN -> { touching = true; autoResumeAt = Long.MAX_VALUE }
             MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> { touching = false; autoResumeAt = System.currentTimeMillis() + 4000 }
         }
-        scale.onTouchEvent(ev)
+        pinch(ev)
         gestures.onTouchEvent(ev)
         kick()
         return true
