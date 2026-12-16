@@ -164,6 +164,14 @@ class MainActivity : ComponentActivity() {
                 if (model.mode == Mode.HISTORY) { model.sideOpen = false; model.layersOpen = false; model.historyTap(sx, sy, host); host.redraw(); return }
                 val id = model.tapTarget(lon, lat, sx, sy, host)
                 if (id == null) { model.clearOutline(); return }
+                val right = if (model.quiz != Quiz.NAMES && !model.revealed) model.tapAnswer(id, sx, sy, host) else null
+                if (model.quiz != Quiz.NAMES && model.target != null && !model.revealed && (right != null || !model.isFound(id))) {
+                    // wrong: the tapped place gets its outline, so it is clear which one was taken
+                    val e = model.guess(right ?: id)
+                    if (e == null) model.outlineOf(id, host.renderer.hit) else if (e.id != id) host.flyTo(e.lon, e.lat, host.cam.zoom)
+                    host.redraw(); handler.postDelayed({ host.redraw() }, 2600)
+                    return
+                }
                 if (!model.isFound(id) && !model.revealed) { model.outlineOf(id, host.renderer.hit); return }
                 model.clearOutline()
                 model.pinned = id
@@ -417,13 +425,15 @@ private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
 }
 
 @Composable
-internal fun flagImage(ref: String): ImageBitmap? {
+internal fun flagImage(ref: String, big: Boolean = false): ImageBitmap? {
     val ctx = LocalContext.current
-    return remember(ref) {
-        if (ref == "blank") null else try {
-            val file = if (ref.startsWith("x:")) "flags/x_${ref.substring(2)}.png" else "flags/h_${ref.substring(2)}.png"
-            ctx.assets.open(file).use { android.graphics.BitmapFactory.decodeStream(it) }?.asImageBitmap()
-        } catch (_: Exception) { null }
+    return remember(ref, big) {
+        if (ref == "blank") null else {
+            val name = (if (ref.startsWith("x:")) "x_" else "h_") + ref.substring(2) + ".png"
+            fun read(dir: String) = try { ctx.assets.open("$dir/$name").use { android.graphics.BitmapFactory.decodeStream(it) }?.asImageBitmap() } catch (_: Exception) { null }
+            // flags-big has today's flags only (tools/gen-flags-big.py)
+            (if (big) read("flags-big") else null) ?: read("flags")
+        }
     }
 }
 
@@ -438,21 +448,10 @@ private fun StartSheet(model: AppModel) {
             Text(if (total == 1) "1 lugar" else "$total lugares", color = Muted, fontSize = Type.note)
         }
         Spacer(Modifier.height(Space.m))
+        Segments(Quiz.entries.map { it.label to null }, model.quiz.ordinal) { model.pickQuiz(Quiz.entries[it]) }
+        Spacer(Modifier.height(Space.s))
         // how many places: each level adds to the one before
-        Row(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface).padding(3.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
-            for ((i, l) in LEVELS.withIndex()) {
-                val on = model.level == i
-                val n = model.data.entities.count { levelOf(it.id) <= i }
-                Column(
-                    Modifier.weight(1f).heightIn(min = Sizes.button).clip(ButtonShape).background(if (on) Gold else Color.Transparent)
-                        .selectable(selected = on, role = Role.RadioButton) { model.pickLevel(i) }.padding(vertical = 5.dp),
-                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
-                ) {
-                    Text(l.name, color = if (on) OnGold else TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1)
-                    Text("$n", color = if (on) OnGold else Muted, fontSize = Type.caption, maxLines = 1)
-                }
-            }
-        }
+        Segments(LEVELS.mapIndexed { i, l -> l.name to "${model.countAt(i)}" }, model.level) { model.pickLevel(it) }
         Text(LEVELS[model.level].about, color = Muted, fontSize = Type.caption, modifier = Modifier.padding(start = Space.xs, top = 6.dp, bottom = Space.m))
         FlowRow(horizontalArrangement = Arrangement.spacedBy(Space.s), verticalArrangement = Arrangement.spacedBy(Space.s)) {
             Pill("Todas", model.allRegions) { model.pickAllRegions() }
@@ -468,6 +467,24 @@ private fun StartSheet(model: AppModel) {
                 icon = { Ico(20.dp, TextC) { s -> book(s) } }) { model.start(true) }
             ActionButton("INICIAR", primary = true, modifier = Modifier.weight(1.35f), enabled = enabled, height = Sizes.buttonBig,
                 icon = { Ico(16.dp, OnGold, fill = true) { s -> play(s) } }) { model.start(false) }
+        }
+    }
+}
+
+/** one choice out of a few, side by side */
+@Composable
+private fun Segments(items: List<Pair<String, String?>>, selected: Int, onPick: (Int) -> Unit) {
+    Row(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface).padding(3.dp).selectableGroup(), horizontalArrangement = Arrangement.spacedBy(3.dp)) {
+        for ((i, item) in items.withIndex()) {
+            val on = selected == i
+            Column(
+                Modifier.weight(1f).heightIn(min = Sizes.button).clip(ButtonShape).background(if (on) Gold else Color.Transparent)
+                    .selectable(selected = on, role = Role.RadioButton) { onPick(i) }.padding(vertical = 5.dp),
+                horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+            ) {
+                Text(item.first, color = if (on) OnGold else TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                item.second?.let { Text(it, color = if (on) OnGold else Muted, fontSize = Type.caption, maxLines = 1) }
+            }
         }
     }
 }
@@ -563,7 +580,8 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         }
         Spacer(Modifier.weight(1f))
         extra()
-        if (model.practice) {
+        // clue games have "Resposta" on the clue instead of showing every name
+        if (model.practice && model.quiz == Quiz.NAMES) {
             Box(
                 Modifier.size(46.dp).raised(CircleShape, if (model.revealed) Surface2 else Solid)
                     .clickable(role = Role.Button) { model.toggleReveal() }.semantics { contentDescription = if (model.revealed) "Esconder os países" else "Mostrar os países" },
@@ -584,6 +602,8 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
     val focus = remember { FocusRequester() }
     val t = model.toast
     LaunchedEffect(t?.id) { if (t != null) { delay(2200); if (model.toast === t) model.toast = null } }
+    // what was typed for one clue does not stay for the next
+    LaunchedEffect(model.target) { text = "" }
     LaunchedEffect(model.revealed) { if (!model.revealed) try { focus.requestFocus() } catch (_: Exception) {} }
 
     fun submit() {
@@ -604,6 +624,7 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
                 Text(t.text, color = TextC, fontSize = Type.note, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center)
             }
         }
+        if (model.quiz != Quiz.NAMES && !model.revealed) ClueCard(model, host)
         val border = when (t?.kind) { ToastKind.OK -> Ok; ToastKind.WARN -> Warn; ToastKind.ERR -> Err; null -> Color.Transparent }
         Row(
             Modifier.fillMaxWidth().height(60.dp).raised(CircleShape).then(if (t != null) Modifier.border(1.5.dp, border, CircleShape) else Modifier).padding(start = 18.dp, end = 8.dp),
@@ -612,11 +633,11 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
             Ico(20.dp, Muted) { s -> search(s) }
             Spacer(Modifier.width(10.dp))
             Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-                if (text.isEmpty()) Text(if (model.revealed) "Toque no olho para recomeçar" else "Digite um país…", color = Muted, fontSize = Type.heading)
+                if (text.isEmpty()) Text(when { model.revealed -> "Toque no olho para recomeçar"; model.finished -> "Você achou todos"; model.quiz == Quiz.NAMES -> "Digite um país…"; else -> "Digite ou toque no mapa" }, color = Muted, fontSize = Type.heading)
                 BasicTextField(
                     value = text,
                     onValueChange = { text = it },
-                    enabled = !model.revealed,
+                    enabled = !model.revealed && !model.finished,
                     singleLine = true,
                     textStyle = TextStyle(color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Medium),
                     cursorBrush = SolidColor(Gold),

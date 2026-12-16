@@ -253,8 +253,62 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var level by mutableStateOf(prefs.getInt("level", 0).coerceIn(0, LEVELS.lastIndex))
         private set
     fun pickLevel(l: Int) { level = l; prefs.edit().putInt("level", l).apply() }
-    /** the places of this game: in a chosen region and within the level */
-    fun plays(e: Entity) = e.region in selected && levelOf(e.id) <= level
+    /** what the game asks for */
+    var quiz by mutableStateOf(Quiz.entries.getOrElse(prefs.getInt("quiz", 0)) { Quiz.NAMES })
+        private set
+    fun pickQuiz(q: Quiz) { quiz = q; prefs.edit().putInt("quiz", q.ordinal).apply() }
+    /** whether this way of playing has a clue for the place */
+    private fun asks(e: Entity) = when (quiz) {
+        Quiz.NAMES -> true
+        Quiz.FLAGS -> e.flag != "blank" && e.id !in SAME_FLAG
+        Quiz.CAPITALS -> e.id in data.capitals
+        Quiz.SHAPES -> !e.dot
+    }
+    /** the places of this game: in a chosen region, within the level and with a clue */
+    fun plays(e: Entity) = e.region in selected && levelOf(e.id) <= level && asks(e)
+    fun countAt(l: Int) = data.entities.count { levelOf(it.id) <= l && asks(it) }
+    /** clue games: the place asked now, and the ones still to come (the first is the one asked) */
+    var target by mutableStateOf<String?>(null)
+        private set
+    private val queue = ArrayDeque<String>()
+    /** counts the clues shown */
+    var clueNo by mutableIntStateOf(0)
+        private set
+    private fun ask() { target = queue.firstOrNull(); clueNo++; clearOutline() }   // no outline left from the last clue
+    /** the answer for the clue: the small dot under the finger or the land under it, whichever is right */
+    fun tapAnswer(dotOrLand: String, sx: Float, sy: Float, host: GlobeHost): String? {
+        val asked = target ?: return null
+        return listOfNotNull(dotOrLand, landAt(sx, sy, host, data.entities.filter { plays(it) }.map { it.id }.toSet()))
+            .firstOrNull { answers(asked, data.byId.getValue(it)) }
+    }
+    private fun deal(order: List<String> = emptyList()) {
+        queue.clear()
+        if (quiz != Quiz.NAMES) {
+            val left = data.entities.filter { plays(it) && it.id !in foundSet }.map { it.id }.toSet()
+            // a saved game keeps its order; what it did not have goes to the end
+            queue.addAll(order.filter { it in left })
+            queue.addAll((left - queue.toSet()).shuffled())
+        }
+        ask()
+    }
+    /** leaves this one for later */
+    fun skip() {
+        if (queue.size > 1) queue.addLast(queue.removeFirst())
+        ask()
+        toast = null
+        save()
+    }
+    /** practice: says which place it was and goes to the next */
+    fun answer(): Entity? {
+        val e = data.byId[target] ?: return null
+        skip()
+        toast = ToastMsg("Era ${e.name}", ToastKind.WARN)
+        pinned = e.id; pinnedUntil = SystemClock.elapsedRealtime() + 3500
+        return e
+    }
+    private fun answers(asked: String, e: Entity) = e.id == asked ||
+        (quiz == Quiz.FLAGS && TWIN_FLAGS.any { asked in it && e.id in it }) ||
+        (quiz == Quiz.CAPITALS && data.capitals[e.id] == data.capitals[asked])
     val found = mutableStateListOf<String>()
     private val foundSet = HashSet<String>()
     var practice by mutableStateOf(false)
@@ -413,7 +467,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     fun elapsed(): Long = elapsedBase + if (running) SystemClock.elapsedRealtime() - runStart else 0L
     fun selectedTotal() = data.entities.count { plays(it) }
-    fun countOf(region: String?) = data.entities.count { (region == null || it.region == region) && levelOf(it.id) <= level }
+    fun countOf(region: String?) = data.entities.count { (region == null || it.region == region) && levelOf(it.id) <= level && asks(it) }
     fun isFound(id: String) = id in foundSet
 
     // ---------- start / game flow ----------
@@ -429,6 +483,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         practice = isPractice; revealed = false; finished = false
         found.clear(); foundSet.clear(); pinned = null; outlineId = null; outline = null
         elapsedBase = 0; runStart = SystemClock.elapsedRealtime(); running = !isPractice
+        toast = null
+        deal()
         mode = Mode.GAME
         styleVersion++
         save()
@@ -437,6 +493,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun endGame() {
         running = false; finished = false; practice = false; revealed = false
         found.clear(); foundSet.clear(); pinned = null; outlineId = null; outline = null
+        queue.clear(); target = null
         mode = Mode.START
         styleVersion++
         prefs.edit().remove("game").apply()
@@ -447,8 +504,25 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (revealed) return null
         val t = text.trim()
         if (t.isEmpty()) return null
-        val e = data.resolve(t)
+        var e = data.resolve(t)
         if (e == null) { toast = ToastMsg("Não encontrei “$t”", ToastKind.ERR); return null }
+        if (quiz != Quiz.NAMES) {
+            val asked = target ?: return null
+            if (!answers(asked, e)) { toast = ToastMsg("Não é ${e.name}", ToastKind.WARN); return null }
+            e = data.byId.getValue(asked)
+        }
+        return take(e)
+    }
+
+    /** clue games: the player tapped [id] on the map as the answer; the place asked, when it is right */
+    fun guess(id: String): Entity? {
+        val asked = target ?: return null
+        if (!answers(asked, data.byId.getValue(id))) { toast = ToastMsg("Não é esse", ToastKind.WARN); return null }
+        return take(data.byId.getValue(asked))
+    }
+
+    /** a right answer (or one already given): marks [e] and goes on */
+    private fun take(e: Entity): Entity? {
         if (!plays(e)) { toast = ToastMsg(if (e.region !in selected) "${e.name} não está nas regiões escolhidas" else "${e.name} não entra no nível ${LEVELS[level].name}", ToastKind.WARN); return null }
         if (e.id in foundSet) {
             toast = ToastMsg("Você já encontrou ${e.name}", ToastKind.WARN)
@@ -456,6 +530,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             return e
         }
         found += e.id; foundSet += e.id
+        if (quiz != Quiz.NAMES) { queue.remove(e.id); ask() }
         if (outlineId == e.id) { outlineId = null; outline = null }
         recentUntil = SystemClock.elapsedRealtime() + 2500
         toast = ToastMsg(e.name, ToastKind.OK)
@@ -475,6 +550,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             toast = if (miss > 0) ToastMsg("Faltaram $miss", ToastKind.WARN) else ToastMsg("Você acertou todos!", ToastKind.OK)
         } else {
             revealed = false; found.clear(); foundSet.clear(); finished = false; pinned = null
+            deal()
             toast = null
         }
         styleVersion++
@@ -520,7 +596,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val dist = hypot(tmp[0] - sx, tmp[1] - sy)
             if (dist < bd) { bd = dist; best = id }
         }
-        if (best != null) return best
+        return best ?: landAt(sx, sy, host, cand)
+    }
+
+    /** the place of [cand] whose land is under the finger */
+    private fun landAt(sx: Float, sy: Float, host: GlobeHost, cand: Set<String>): String? {
         val xyz = host.cam.unprojectXYZ(sx.toDouble(), sy.toDouble()) ?: return null
         val hit = host.renderer.hit ?: return null
         val p = hit.pieceAt(xyz[0], xyz[1], xyz[2]) { piece ->
@@ -934,6 +1014,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (mode != Mode.GAME) return
         val o = JSONObject()
             .put("selected", JSONArray(selected.toList())).put("level", level)
+            .put("quiz", quiz.name).put("queue", JSONArray(queue.toList()))
             .put("found", JSONArray(found.toList()))
             .put("elapsed", elapsed())
             .put("finished", finished).put("practice", practice).put("revealed", revealed)
@@ -953,6 +1034,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             for (i in 0 until f.length()) { val id = f.getString(i); if (data.byId.containsKey(id)) { found += id; foundSet += id } }
             elapsedBase = o.optLong("elapsed", 0)
             finished = o.optBoolean("finished"); practice = o.optBoolean("practice"); revealed = o.optBoolean("revealed")
+            quiz = Quiz.entries.firstOrNull { it.name == o.optString("quiz") } ?: Quiz.NAMES
+            val q = o.optJSONArray("queue")
+            deal(if (q == null) emptyList() else List(q.length()) { q.getString(it) })
             running = !finished && !practice; runStart = SystemClock.elapsedRealtime()
             mode = Mode.GAME
             styleVersion++

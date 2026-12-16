@@ -179,6 +179,11 @@ fun ownerOf(id: String) = if (id.contains('~')) id.substringBefore('~') else id
 
 class GeoData(ctx: Context) {
     private val appCtx: Context = ctx.applicationContext
+    /** capital of each place asked in "Capitais" (assets/capitals.json, tools/gen-capitals.py) */
+    val capitals: Map<String, String> by lazy {
+        val o = org.json.JSONObject(appCtx.assets.open("capitals.json").bufferedReader().use { it.readText() })
+        o.keys().asSequence().associateWith { o.getString(it) }
+    }
     val entities: List<Entity>
     val byId: Map<String, Entity>
     val pieceIds: List<String>
