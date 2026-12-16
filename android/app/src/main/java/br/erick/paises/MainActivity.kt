@@ -1,5 +1,12 @@
 package br.erick.paises
 
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.LiveRegionMode
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import android.content.Context
 import android.os.Bundle
 import android.os.Handler
@@ -91,23 +98,6 @@ import androidx.compose.material3.Text
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
-
-// colours of the theme in use (see Themes.kt)
-internal val Bg get() = Color(ui.bg)
-internal val Surface get() = Color(ui.surf)
-internal val Surface2 get() = Color(ui.surf2)
-internal val Sheet get() = Color(ui.sheet)
-internal val Line get() = Color(ui.line)
-internal val Line2 get() = Color(ui.line2)
-internal val TextC get() = Color(ui.text)
-internal val Muted get() = Color(ui.muted)
-internal val Ink get() = Color(ui.ink)
-internal val Gold get() = Color(ui.accent)
-internal val OnGold get() = Color(ui.onAccent)
-internal val Cta get() = Color(ui.accent)
-private val Ok = Color(0xFF7FCB8A)
-private val Warn = Color(0xFFE6B35C)
-private val Err = Color(0xFFE5736B)
 
 class MainActivity : ComponentActivity() {
     private lateinit var host: GlobeHost
@@ -234,6 +224,9 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     Box(Modifier.fillMaxSize().background(Bg)) {
         AndroidView(factory = { host }, modifier = Modifier.fillMaxSize())
 
+        val modal = model.dialog != null || reporter.draft != null || reporter.problem != null
+        val page = model.optionsOpen || (model.mode == Mode.HISTORY && ((model.sideOpen && model.sideTab == 0) || model.eventCard != null))
+        Box(Modifier.fillMaxSize().then(if (modal || page) Modifier.clearAndSetSemantics {} else Modifier)) {
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
             // no header: only the status bar above the globe, so it gets the most room
             Box(Modifier.fillMaxWidth().statusBarsPadding().height(1.dp).onGloballyPositioned { topY = it.boundsInRoot().bottom })
@@ -254,13 +247,6 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 }
                 NavBar(model)
             }
-            if (model.mode == Mode.HISTORY && model.sideOpen && model.sideTab == 0) SearchScreen(model, host)
-            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e) { model.eventCard = null } }
-            if (model.optionsOpen) OptionsScreen(model) {
-                model.optionsOpen = false
-                // the print of the report must show the screen behind the options, not the options
-                scope.launch { delay(350); reporter.start(host, reportContext(model, host, ctx)) }
-            }
         } else {
             GameHud(model, Modifier.onGloballyPositioned { topY = it.boundsInRoot().bottom }) {
                 ReportButton(reporter) { reporter.start(host, reportContext(model, host, ctx)) }
@@ -268,6 +254,16 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             }
             Box(Modifier.align(Alignment.BottomCenter).onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                 SearchArea(model, host)
+            }
+        }
+        }
+        if (model.mode == Mode.START || model.mode == Mode.HISTORY) Box(Modifier.fillMaxSize().then(if (modal) Modifier.clearAndSetSemantics {} else Modifier)) {
+            if (model.mode == Mode.HISTORY && model.sideOpen && model.sideTab == 0) SearchScreen(model, host)
+            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e) { model.eventCard = null } }
+            if (model.optionsOpen) OptionsScreen(model) {
+                model.optionsOpen = false
+                // the print of the report must show the screen behind the options, not the options
+                scope.launch { delay(350); reporter.start(host, reportContext(model, host, ctx)) }
             }
         }
 
@@ -317,28 +313,18 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
         if (r == null) failed = true else sum = r
     }
     val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
-    Box(
-        Modifier.fillMaxSize().background(Color(0x66000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { onClose() },
-        contentAlignment = Alignment.BottomCenter,
-    ) {
-        Column(
-            Modifier.navigationBarsPadding().padding(12.dp).widthIn(max = 480.dp).fillMaxWidth().heightIn(max = 560.dp)
-                .clip(RoundedCornerShape(22.dp)).background(Sheet).border(1.dp, Line, RoundedCornerShape(22.dp))
-                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
-                .verticalScroll(rememberScrollState()).padding(18.dp),
-        ) {
+    Modal(Alignment.BottomCenter, onClose, Modifier.navigationBarsPadding().padding(Space.m).heightIn(max = 560.dp)) {
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(18.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(10.dp).clip(CircleShape).background(Color(kindColor)))
-                Spacer(Modifier.width(8.dp))
-                Text(kindName.uppercase(), color = Color(kindColor), fontSize = 12.sp, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-                Box(Modifier.size(32.dp).clip(CircleShape).background(Surface).clickable { onClose() }, contentAlignment = Alignment.Center) {
-                    Text("✕", color = Muted, fontSize = 15.sp)
-                }
+                Spacer(Modifier.width(Space.s))
+                Text(kindName, color = TextC, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                IconAction("Fechar", onClose) { close(it) }
             }
             Spacer(Modifier.height(8.dp))
-            Text(e.name, color = TextC, fontSize = 21.sp, fontWeight = FontWeight.Bold)
+            Text(e.name, color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(4.dp))
-            Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = 14.sp)
+            Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
             sum?.image?.let { img ->
                 Spacer(Modifier.height(14.dp))
                 Image(img, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,
@@ -347,19 +333,16 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
             }
             Spacer(Modifier.height(12.dp))
             when {
-                sum != null -> Text(sum!!.extract, color = Ink, fontSize = 15.sp, lineHeight = 21.sp)
-                failed -> Text(if (e.wiki == null) if (e.kind == "lead") "Sem artigo da Wikipedia ligado a esta pessoa." else "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = 14.sp)
-                else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = 14.sp)
+                sum != null -> Text(sum!!.extract, color = Ink, fontSize = Type.body, lineHeight = 21.sp)
+                failed -> Text(if (e.wiki == null) if (e.kind == "lead") "Sem artigo da Wikipedia ligado a esta pessoa." else "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = Type.note)
+                else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = Type.note)
             }
             val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
             if (url != null) {
                 Spacer(Modifier.height(16.dp))
-                Box(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Surface2)
-                        .clickable { try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) } catch (_: Exception) {} }
-                        .padding(vertical = 12.dp),
-                    contentAlignment = Alignment.Center,
-                ) { Text("Ler na Wikipedia", color = Gold, fontSize = 15.sp, fontWeight = FontWeight.Bold) }
+                ActionButton("Ler na Wikipedia", primary = false, modifier = Modifier.fillMaxWidth()) {
+                    try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) } catch (_: Exception) {}
+                }
             }
         }
     }
@@ -370,7 +353,7 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
 private fun ReportButton(reporter: Reporter, onClick: () -> Unit) {
     Box(
         Modifier.size(46.dp).raised(CircleShape)
-            .clickable(enabled = !reporter.busy, onClick = onClick),
+            .clickable(enabled = !reporter.busy, onClick = onClick).semantics { contentDescription = "Reportar um problema" },
         contentAlignment = Alignment.Center,
     ) { Ico(22.dp, if (reporter.busy) Gold else Ink) { s -> bubble(s) } }
 }
@@ -383,42 +366,25 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
     val focus = remember { FocusRequester() }
     LaunchedEffect(Unit) { try { focus.requestFocus() } catch (_: Exception) {} }
     val shot = remember(d) { d.shot?.asImageBitmap() }
-    Box(
-        Modifier.fillMaxSize().background(Color(0xAA000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
-        contentAlignment = Alignment.BottomCenter,
-    ) {
-        Column(
-            Modifier.fillMaxWidth().imePadding().navigationBarsPadding().padding(12.dp).clip(RoundedCornerShape(22.dp)).background(Sheet)
-                .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(18.dp),
-        ) {
-            Text("Reportar", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+    Modal(Alignment.BottomCenter, modifier = Modifier.imePadding().navigationBarsPadding().padding(Space.m)) {
+        Column(Modifier.fillMaxWidth().padding(18.dp)) {
+            Text("Reportar", color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(4.dp))
             Text("Vai para o GitHub do app com o print e a situação da tela.",
-                color = Muted, fontSize = 13.sp)
+                color = Muted, fontSize = Type.label)
             Spacer(Modifier.height(12.dp))
             Row {
                 if (shot != null) {
-                    Image(shot, null, Modifier.height(150.dp).widthIn(max = 90.dp).clip(RoundedCornerShape(10.dp)).border(1.dp, Line, RoundedCornerShape(10.dp)))
+                    Image(shot, null, Modifier.height(150.dp).widthIn(max = 90.dp).clip(ButtonShape))
                     Spacer(Modifier.width(12.dp))
                 }
-                Box(
-                    Modifier.weight(1f).height(150.dp).clip(RoundedCornerShape(12.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(12.dp)).padding(10.dp),
-                ) {
-                    if (text.isEmpty()) Text("O que está errado? (opcional)", color = Muted, fontSize = 15.sp)
-                    BasicTextField(
-                        value = text, onValueChange = { text = it },
-                        textStyle = TextStyle(color = TextC, fontSize = 15.sp),
-                        cursorBrush = SolidColor(Gold),
-                        keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
-                        modifier = Modifier.fillMaxSize().focusRequester(focus),
-                    )
-                }
+                TextArea(text, { text = it }, "O que está errado? (opcional)", Modifier.weight(1f).height(150.dp), Modifier.focusRequester(focus))
             }
-            Text(if (showCtx) "Ocultar dados enviados" else "Ver dados enviados", color = Gold, fontSize = 13.sp,
-                modifier = Modifier.padding(top = 10.dp).clickable { showCtx = !showCtx })
+            Text(if (showCtx) "Ocultar dados enviados" else "Ver dados enviados", color = Gold, fontSize = Type.label,
+                modifier = Modifier.clickable { showCtx = !showCtx }.padding(vertical = Space.m))
             if (showCtx) {
                 LazyColumn(Modifier.fillMaxWidth().heightIn(max = 160.dp).padding(top = 6.dp)) {
-                    item { Text(d.context, color = Muted, fontSize = 12.sp) }
+                    item { Text(d.context, color = Muted, fontSize = Type.caption) }
                 }
             }
             Spacer(Modifier.height(14.dp))
@@ -431,31 +397,13 @@ private fun ReportSheet(reporter: Reporter, d: ReportDraft) {
 @Composable
 private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
     var text by remember { mutableStateOf("") }
-    Box(
-        Modifier.fillMaxSize().background(Color(0xAA000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
-        contentAlignment = Alignment.Center,
-    ) {
-        Column(
-            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Sheet)
-                .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
-            Text(p.kind, color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
+    Modal(Alignment.Center, modifier = Modifier.padding(Space.xl)) {
+        Column(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(p.kind, color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center)
             Spacer(Modifier.height(8.dp))
-            Text("Enviar o relatório do erro?", color = Muted, fontSize = 15.sp, textAlign = TextAlign.Center)
+            Text("Enviar o relatório do erro?", color = Muted, fontSize = Type.body, textAlign = TextAlign.Center)
             Spacer(Modifier.height(14.dp))
-            Box(
-                Modifier.fillMaxWidth().height(90.dp).clip(RoundedCornerShape(12.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(12.dp)).padding(10.dp),
-            ) {
-                if (text.isEmpty()) Text("O que você estava fazendo? (opcional)", color = Muted, fontSize = 15.sp)
-                BasicTextField(
-                    value = text, onValueChange = { text = it },
-                    textStyle = TextStyle(color = TextC, fontSize = 15.sp),
-                    cursorBrush = SolidColor(Gold),
-                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Sentences),
-                    modifier = Modifier.fillMaxSize(),
-                )
-            }
+            TextArea(text, { text = it }, "O que você estava fazendo? (opcional)", Modifier.fillMaxWidth().height(90.dp))
             Spacer(Modifier.height(16.dp))
             DialogButtons("Agora não", { reporter.problem = null }, "Enviar") { reporter.sendProblem(p, text) }
         }
@@ -478,12 +426,11 @@ internal fun flagImage(ref: String): ImageBitmap? {
 private fun StartSheet(model: AppModel) {
     val total = model.selectedTotal()
     Column(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)).background(Sheet)
-            .padding(start = 18.dp, end = 18.dp, top = 22.dp, bottom = 14.dp)
+        Modifier.sheet().padding(start = Space.l, end = Space.l, top = Space.l, bottom = Space.m)
     ) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
-            Text("Escolher regiões", color = TextC, fontSize = 19.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
-            Text(if (total == model.data.entities.size) "$total países e territórios" else "$total selecionados", color = Muted, fontSize = 14.sp)
+            Text("Escolher regiões", color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+            Text(if (total == model.data.entities.size) "$total países e territórios" else "$total selecionados", color = Muted, fontSize = Type.note)
         }
         Spacer(Modifier.height(16.dp))
         val chips = REGIONS.map { (r, name) -> Triple(name, model.data.entities.count { it.region == r }, r) } + Triple("Todas", model.data.entities.size, "*")
@@ -498,24 +445,10 @@ private fun StartSheet(model: AppModel) {
         Spacer(Modifier.height(8.dp))
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
             val enabled = total > 0
-            Row(
-                Modifier.weight(1f).height(56.dp).clip(ButtonShape).background(Surface2)
-                    .clickable(enabled = enabled) { model.start(true) },
-                horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Ico(20.dp, TextC) { s -> book(s) }
-                Spacer(Modifier.width(10.dp))
-                Text("Treino", color = TextC.copy(alpha = if (enabled) 1f else .45f), fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
-            }
-            Row(
-                Modifier.weight(1.35f).height(56.dp).raised(ButtonShape, Cta.copy(alpha = if (enabled) 1f else .45f), if (enabled) 4.dp else 0.dp)
-                    .clickable(enabled = enabled) { model.start(false) },
-                horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Ico(16.dp, OnGold, fill = true) { s -> play(s) }
-                Spacer(Modifier.width(12.dp))
-                Text("INICIAR", color = OnGold, fontSize = 17.sp, fontWeight = FontWeight.Bold, letterSpacing = 1.4.sp)
-            }
+            ActionButton("Treino", primary = false, modifier = Modifier.weight(1f), enabled = enabled, height = Sizes.buttonBig,
+                icon = { Ico(20.dp, TextC) { s -> book(s) } }) { model.start(true) }
+            ActionButton("INICIAR", primary = true, modifier = Modifier.weight(1.35f), enabled = enabled, height = Sizes.buttonBig,
+                icon = { Ico(16.dp, OnGold, fill = true) { s -> play(s) } }) { model.start(false) }
         }
     }
 }
@@ -523,13 +456,13 @@ private fun StartSheet(model: AppModel) {
 @Composable
 private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onClick: () -> Unit) {
     Row(
-        modifier.heightIn(min = 50.dp).clip(ButtonShape).background(if (on) Surface2 else Surface).clickable(onClick = onClick).padding(horizontal = 14.dp, vertical = 6.dp),
+        modifier.heightIn(min = 50.dp).clip(ButtonShape).background(if (on) Surface2 else Surface).selectable(selected = on, onClick = onClick).padding(horizontal = 14.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Box(Modifier.size(18.dp)) { if (on) Ico(18.dp, Gold) { s -> check(s) } }
         Spacer(Modifier.width(10.dp))
-        Text(name, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
-        Text("$count", color = if (on) Ink else Muted, fontSize = 15.sp)
+        Text(name, color = TextC, fontSize = Type.body, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f), lineHeight = 18.sp)
+        Text("$count", color = if (on) Ink else Muted, fontSize = Type.body)
     }
 }
 
@@ -542,7 +475,7 @@ internal fun StopTick(y: Int, modifier: Modifier) {
     Box(modifier.width(STOP_W).height(44.dp)) {
         Box(Modifier.align(Alignment.TopCenter).padding(top = 4.dp).width(2.dp).height(18.dp).background(Muted))
         Text(
-            yearLabel(y), color = Muted, fontSize = 11.sp, softWrap = false, maxLines = 1,
+            yearLabel(y), color = Muted, fontSize = Type.micro, softWrap = false, maxLines = 1,
             modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).width(STOP_W),
             textAlign = TextAlign.Center,
         )
@@ -575,7 +508,7 @@ internal fun Tick(y: Int, step: Int, modifier: Modifier) {
                 .background(if (big) Muted else if (mid) Muted else Line2)
         )
         if (mid) Text(
-            yearLabel(y), color = Muted, fontSize = 12.sp, softWrap = false, maxLines = 1,
+            yearLabel(y), color = Muted, fontSize = Type.caption, softWrap = false, maxLines = 1,
             // the tick is 16 dp wide: without "required" the year was cut to 3 digits
             modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).requiredWidth(72.dp),
             textAlign = TextAlign.Center,
@@ -599,17 +532,17 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         ) {
             Box(Modifier.size(8.dp).clip(CircleShape).background(Gold))
             Spacer(Modifier.width(12.dp))
-            Text("${model.found.size}", color = TextC, fontWeight = FontWeight.SemiBold, fontSize = 16.sp)
-            Text(" / ${model.selectedTotal()}", color = Muted, fontWeight = FontWeight.Medium, fontSize = 16.sp)
+            Text("${model.found.size}", color = TextC, fontWeight = FontWeight.SemiBold, fontSize = Type.row)
+            Text(" / ${model.selectedTotal()}", color = Muted, fontWeight = FontWeight.Medium, fontSize = Type.row)
             if (model.practice) {
-                Text("  · treino", color = Muted, fontSize = 14.sp)
+                Text("  · treino", color = Muted, fontSize = Type.note)
             } else {
                 Spacer(Modifier.width(12.dp))
                 Box(Modifier.width(1.dp).height(22.dp).background(Line))
                 Spacer(Modifier.width(12.dp))
                 Ico(18.dp, Muted) { s -> timer(s) }
                 Spacer(Modifier.width(8.dp))
-                Text(fmt(now), color = TextC, fontWeight = FontWeight.SemiBold, fontSize = 16.sp)
+                Text(fmt(now), color = TextC, fontWeight = FontWeight.SemiBold, fontSize = Type.row)
             }
         }
         Spacer(Modifier.weight(1f))
@@ -617,13 +550,13 @@ private fun GameHud(model: AppModel, modifier: Modifier, extra: @Composable () -
         if (model.practice) {
             Box(
                 Modifier.size(46.dp).raised(CircleShape, if (model.revealed) Surface2 else Solid)
-                    .clickable { model.toggleReveal() },
+                    .clickable(role = Role.Button) { model.toggleReveal() }.semantics { contentDescription = if (model.revealed) "Esconder os países" else "Mostrar os países" },
                 contentAlignment = Alignment.Center,
             ) { if (model.revealed) Ico(22.dp, Gold) { s -> eyeOpen(s) } else Ico(22.dp, Ink) { s -> eyeClosed(s) } }
             Spacer(Modifier.width(10.dp))
         }
         Box(
-            Modifier.size(46.dp).raised(CircleShape).clickable { model.requestQuit() },
+            Modifier.size(46.dp).raised(CircleShape).clickable(role = Role.Button) { model.requestQuit() }.semantics { contentDescription = "Encerrar a partida" },
             contentAlignment = Alignment.Center,
         ) { Ico(20.dp, Ink) { s -> close(s) } }
     }
@@ -645,18 +578,17 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
 
     Column(Modifier.fillMaxWidth().imePadding().navigationBarsPadding().padding(start = 16.dp, end = 16.dp, bottom = 16.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         if (t != null) {
-            val (fg, line) = when (t.kind) {
-                ToastKind.OK -> Color(0xFFBDE6C3) to Color(0xFF2E5136)
-                ToastKind.WARN -> Color(0xFFF0D49A) to Color(0xFF5A4A2A)
-                ToastKind.ERR -> Color(0xFFF2B5B0) to Color(0xFF5A2F33)
+            val mark = when (t.kind) { ToastKind.OK -> Ok; ToastKind.WARN -> Warn; ToastKind.ERR -> Err }
+            Row(
+                Modifier.padding(bottom = 10.dp).raised(ButtonShape).padding(horizontal = 14.dp, vertical = 10.dp).semantics { liveRegion = LiveRegionMode.Polite },
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Box(Modifier.size(10.dp).clip(CircleShape).background(mark))
+                Spacer(Modifier.width(Space.s))
+                Text(t.text, color = TextC, fontSize = Type.note, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center)
             }
-            Text(
-                t.text, color = fg, fontSize = 14.sp, fontWeight = FontWeight.Medium, textAlign = TextAlign.Center,
-                modifier = Modifier.padding(bottom = 10.dp).clip(RoundedCornerShape(12.dp)).background(Color(0xFF1A2133))
-                    .border(1.dp, line, RoundedCornerShape(12.dp)).padding(horizontal = 14.dp, vertical = 8.dp),
-            )
         }
-        val border = when (t?.kind) { ToastKind.OK -> Ok; ToastKind.WARN -> Warn; ToastKind.ERR -> Err; null -> Line }
+        val border = when (t?.kind) { ToastKind.OK -> Ok; ToastKind.WARN -> Warn; ToastKind.ERR -> Err; null -> Color.Transparent }
         Row(
             Modifier.fillMaxWidth().height(60.dp).raised(CircleShape).then(if (t != null) Modifier.border(1.5.dp, border, CircleShape) else Modifier).padding(start = 18.dp, end = 8.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -664,20 +596,20 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
             Ico(20.dp, Muted) { s -> search(s) }
             Spacer(Modifier.width(10.dp))
             Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-                if (text.isEmpty()) Text(if (model.revealed) "Toque no olho para recomeçar" else "Digite um país…", color = Muted, fontSize = 17.sp)
+                if (text.isEmpty()) Text(if (model.revealed) "Toque no olho para recomeçar" else "Digite um país…", color = Muted, fontSize = Type.heading)
                 BasicTextField(
                     value = text,
                     onValueChange = { text = it },
                     enabled = !model.revealed,
                     singleLine = true,
-                    textStyle = TextStyle(color = TextC, fontSize = 17.sp, fontWeight = FontWeight.Medium),
+                    textStyle = TextStyle(color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Medium),
                     cursorBrush = SolidColor(Gold),
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, autoCorrectEnabled = false, imeAction = ImeAction.Go),
                     keyboardActions = KeyboardActions(onGo = { submit() }, onDone = { submit() }),
                     modifier = Modifier.fillMaxWidth().focusRequester(focus),
                 )
             }
-            Box(Modifier.size(44.dp).clip(CircleShape).background(Gold).clickable { submit() }, contentAlignment = Alignment.Center) {
+            Box(Modifier.size(44.dp).clip(CircleShape).background(Gold).clickable { submit() }.semantics { contentDescription = "Enviar" }, contentAlignment = Alignment.Center) {
                 Ico(20.dp, OnGold) { s -> arrow(s) }
             }
         }
@@ -686,28 +618,21 @@ private fun SearchArea(model: AppModel, host: GlobeHost) {
 
 @Composable
 private fun DialogOverlay(model: AppModel, d: DialogKind) {
-    Box(
-        Modifier.fillMaxSize().background(Color(0xAA000000)).clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {},
-        contentAlignment = Alignment.Center,
-    ) {
-        Column(
-            Modifier.padding(24.dp).widthIn(max = 360.dp).fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(Sheet)
-                .border(1.dp, Line, RoundedCornerShape(22.dp)).padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp),
-            horizontalAlignment = Alignment.CenterHorizontally,
-        ) {
+    Modal(Alignment.Center, modifier = Modifier.padding(Space.xl)) {
+        Column(Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 24.dp, bottom = 18.dp), horizontalAlignment = Alignment.CenterHorizontally) {
             when (d) {
                 DialogKind.ConfirmQuit -> {
-                    Text("Encerrar partida?", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                    Text("Encerrar partida?", color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(8.dp))
-                    Text("Você encontrou ${model.found.size} de ${model.selectedTotal()}. O progresso desta partida será apagado.", color = Muted, fontSize = 15.sp, textAlign = TextAlign.Center)
+                    Text("Você encontrou ${model.found.size} de ${model.selectedTotal()}. O progresso desta partida será apagado.", color = Muted, fontSize = Type.body, textAlign = TextAlign.Center)
                     Spacer(Modifier.height(20.dp))
                     DialogButtons("Continuar", { model.dialog = null }, "Encerrar") { model.dialog = null; model.endGame() }
                 }
                 is DialogKind.Finished -> {
-                    Text("Você encontrou todos!", color = TextC, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                    Text("Você encontrou todos!", color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.height(8.dp))
-                    Text("${d.total} países e territórios", color = Muted, fontSize = 15.sp)
-                    d.timeMs?.let { Text(fmt(it), color = Gold, fontSize = 40.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(vertical = 6.dp)) }
+                    Text("${d.total} países e territórios", color = Muted, fontSize = Type.body)
+                    d.timeMs?.let { Text(fmt(it), color = Gold, fontSize = Type.timer, fontWeight = FontWeight.Bold, modifier = Modifier.padding(vertical = 6.dp)) }
                     Spacer(Modifier.height(16.dp))
                     DialogButtons("Ver o globo", { model.dialog = null }, "Jogar de novo") { model.dialog = null; model.endGame() }
                 }
@@ -719,12 +644,8 @@ private fun DialogOverlay(model: AppModel, d: DialogKind) {
 @Composable
 private fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-        Box(Modifier.weight(1f).height(48.dp).clip(ButtonShape).background(Surface2).clickable(onClick = onA), contentAlignment = Alignment.Center) {
-            Text(a, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-        }
-        Box(Modifier.weight(1f).height(48.dp).clip(ButtonShape).background(Cta).clickable(onClick = onB), contentAlignment = Alignment.Center) {
-            Text(b, color = OnGold, fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
-        }
+        ActionButton(a, primary = false, modifier = Modifier.weight(1f), onClick = onA)
+        ActionButton(b, primary = true, modifier = Modifier.weight(1f), onClick = onB)
     }
 }
 

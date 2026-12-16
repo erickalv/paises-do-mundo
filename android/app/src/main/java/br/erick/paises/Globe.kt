@@ -1,5 +1,6 @@
 package br.erick.paises
 
+import android.animation.ValueAnimator
 import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.Bitmap
@@ -357,7 +358,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
                 val decay = 0.955.pow(dt / 16)
                 inertiaVx *= decay; inertiaVy *= decay
                 anim = true
-            } else if (autoRotate && !touching && System.currentTimeMillis() > autoResumeAt) {
+            } else if (autoRotate && ValueAnimator.areAnimatorsEnabled() && !touching && System.currentTimeMillis() > autoResumeAt) {
                 cam.lon0 -= dt * 0.006
                 anim = true
             }

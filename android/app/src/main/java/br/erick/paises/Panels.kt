@@ -1,5 +1,8 @@
 package br.erick.paises
 
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.ui.semantics.Role
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -82,11 +85,7 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
         if (nq.isEmpty()) all else all.filter { nq in it.norm }.sortedBy { if (it.norm.startsWith(nq)) 0 else 1 }
     }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
-        Box(
-            Modifier.padding(start = 8.dp, top = 8.dp).size(44.dp).clip(CircleShape).clickable { model.sideOpen = false }.semantics { contentDescription = "Voltar" },
-            contentAlignment = Alignment.Center,
-        ) { Ico(22.dp, TextC) { chevron(it, false) } }
-        Text("Buscar", color = TextC, fontSize = 30.sp, fontWeight = FontWeight.Bold, modifier = Modifier.padding(start = 24.dp, top = 4.dp, bottom = 14.dp))
+        PageHeader("Buscar") { model.sideOpen = false }
         Row(
             Modifier.padding(horizontal = 16.dp).fillMaxWidth().height(52.dp).raised(ButtonShape).padding(start = 16.dp, end = 6.dp),
             verticalAlignment = Alignment.CenterVertically,
@@ -94,21 +93,21 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
             Ico(20.dp, Gold) { search(it) }
             Spacer(Modifier.width(12.dp))
             Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-                if (q.isEmpty()) Text("Nome do território", color = Muted, fontSize = 16.sp)
+                if (q.isEmpty()) Text("Nome do território", color = Muted, fontSize = Type.row)
                 BasicTextField(
                     value = q, onValueChange = { q = it }, singleLine = true,
-                    textStyle = TextStyle(color = TextC, fontSize = 16.sp), cursorBrush = SolidColor(Gold),
+                    textStyle = TextStyle(color = TextC, fontSize = Type.row), cursorBrush = SolidColor(Gold),
                     keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, autoCorrectEnabled = false, imeAction = ImeAction.Search),
                     modifier = Modifier.fillMaxWidth(),
                 )
             }
-            if (q.isNotEmpty()) Box(Modifier.size(40.dp).clip(CircleShape).clickable { q = "" }.semantics { contentDescription = "Apagar" }, contentAlignment = Alignment.Center) {
+            if (q.isNotEmpty()) Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable { q = "" }.semantics { contentDescription = "Apagar" }, contentAlignment = Alignment.Center) {
                 Ico(16.dp, Muted) { close(it) }
             }
         }
         Text(
             if (list.isEmpty()) "Nenhum território com esse nome" else "${list.size} territórios",
-            color = Muted, fontSize = 13.sp, modifier = Modifier.padding(start = 24.dp, top = 12.dp, bottom = 8.dp),
+            color = Muted, fontSize = Type.label, modifier = Modifier.padding(start = 24.dp, top = 12.dp, bottom = 8.dp),
         )
         LazyColumn(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 16.dp)) {
             itemsIndexed(list, key = { _, t -> t.name }) { i, t ->
@@ -120,12 +119,12 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
                         Box(Modifier.size(40.dp).clip(CircleShape).background(Surface2), contentAlignment = Alignment.Center) {
                             val img = flagImage(t.flag)
                             if (img != null) Image(img, null, Modifier.size(width = 28.dp, height = 20.dp).clip(RoundedCornerShape(3.dp)))
-                            else Text(t.name.take(1), color = Gold, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                            else Text(t.name.take(1), color = Gold, fontSize = Type.row, fontWeight = FontWeight.Bold)
                         }
                         Spacer(Modifier.width(14.dp))
                         Column(Modifier.weight(1f)) {
-                            Text(t.name, color = TextC, fontSize = 16.sp, fontWeight = FontWeight.Medium, lineHeight = 20.sp)
-                            Text(yearsText(t, model.data.histFrom, model.data.histTo), color = Muted, fontSize = 13.sp, lineHeight = 17.sp)
+                            Text(t.name, color = TextC, fontSize = Type.row, fontWeight = FontWeight.Medium, lineHeight = 20.sp)
+                            Text(yearsText(t, model.data.histFrom, model.data.histTo), color = Muted, fontSize = Type.label, lineHeight = 17.sp)
                         }
                     }
                     if (i < list.size - 1) Box(Modifier.fillMaxWidth().padding(start = 68.dp).height(1.dp).background(Line.copy(alpha = .6f)))
@@ -143,17 +142,12 @@ fun ColorsSheet(model: AppModel) {
     val cats = groups.firstOrNull { it.first == group }?.second ?: groups.first().second
     val maxH = (LocalConfiguration.current.screenHeightDp * 0.46f).dp
     Column(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = ui.radius.dp, topEnd = ui.radius.dp)).background(Sheet).swallow()
+        Modifier.sheet()
             .heightIn(max = maxH).padding(top = 6.dp),
     ) {
-        Row(Modifier.padding(start = 16.dp, end = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text("Cores por categoria", color = TextC, fontSize = 17.sp, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
-            if (model.filters.isNotEmpty()) Box(Modifier.height(36.dp).clip(ButtonShape).background(Surface2).clickable { model.clearFilters() }.padding(horizontal = 12.dp), contentAlignment = Alignment.Center) {
-                Text("Limpar", color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
-            }
-            Spacer(Modifier.width(4.dp))
-            Box(Modifier.size(44.dp).clip(CircleShape).clickable { model.sideOpen = false }.semantics { contentDescription = "Fechar" }, contentAlignment = Alignment.Center) {
-                Ico(18.dp, Ink) { close(it) }
+        Box(Modifier.padding(start = 16.dp, end = 8.dp)) {
+            SheetHeader("Categorias", { model.sideOpen = false }) {
+                if (model.filters.isNotEmpty()) SmallButton("Limpar") { model.clearFilters() }
             }
         }
         Row(Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -162,10 +156,10 @@ fun ColorsSheet(model: AppModel) {
                 // a dot on a group that has something chosen in it
                 val used = list.any { model.isOn(it) }
                 Row(
-                    Modifier.height(36.dp).clip(ButtonShape).background(if (on) Gold else Surface2).clickable { group = g }.padding(horizontal = 14.dp),
+                    Modifier.height(Sizes.touch).clip(ButtonShape).background(if (on) Gold else Surface2).selectable(selected = on) { group = g }.padding(horizontal = 14.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
-                    Text(g, color = if (on) OnGold else TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+                    Text(g, color = if (on) OnGold else TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1)
                     if (used) { Spacer(Modifier.width(6.dp)); Box(Modifier.size(7.dp).clip(CircleShape).background(if (on) OnGold else Gold)) }
                 }
             }
@@ -177,7 +171,7 @@ fun ColorsSheet(model: AppModel) {
                 val on = model.isOn(c)
                 val full = !on && model.filters.size >= MAX_CATS
                 Row(
-                    Modifier.fillMaxWidth().heightIn(min = 48.dp).clickable(enabled = !full) { model.toggleFilter(c) }.padding(horizontal = 16.dp, vertical = 6.dp),
+                    Modifier.fillMaxWidth().heightIn(min = 48.dp).toggleable(value = on, enabled = !full, role = Role.Checkbox) { model.toggleFilter(c) }.padding(horizontal = 16.dp, vertical = 6.dp),
                     verticalAlignment = Alignment.CenterVertically,
                 ) {
                     Box(
@@ -185,8 +179,8 @@ fun ColorsSheet(model: AppModel) {
                         contentAlignment = Alignment.Center,
                     ) { if (on) Ico(14.dp, Color.White) { check(it) } }
                     Spacer(Modifier.width(14.dp))
-                    Text(c.label, color = if (full) Muted else TextC, fontSize = 15.sp, fontWeight = if (on) FontWeight.Bold else FontWeight.Normal, modifier = Modifier.weight(1f))
-                    if (on) model.filterCount(c).let { n -> Text(if (n == 0) "nenhum" else "$n", color = Muted, fontSize = 13.sp) }
+                    Text(c.label, color = if (full) Muted else TextC, fontSize = Type.body, fontWeight = if (on) FontWeight.Bold else FontWeight.Normal, modifier = Modifier.weight(1f))
+                    if (on) model.filterCount(c).let { n -> Text(if (n == 0) "nenhum" else "$n", color = Muted, fontSize = Type.label) }
                 }
             }
         }
@@ -198,13 +192,13 @@ fun ColorsSheet(model: AppModel) {
 fun FilterKey(model: AppModel, top: Dp) {
     Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 260.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         for (f in model.filters) {
-            Row(Modifier.height(36.dp).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.height(Sizes.touch).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(12.dp).clip(CircleShape).background(opaque(model.colorOf(f))))
                 Spacer(Modifier.width(8.dp))
-                Text(f.label, color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
+                Text(f.label, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
                 Spacer(Modifier.width(6.dp))
-                Text("${model.filterCount(f)}", color = Muted, fontSize = 12.sp, maxLines = 1)
-                Box(Modifier.size(32.dp).clip(CircleShape).clickable { model.toggleFilter(f) }.semantics { contentDescription = "Tirar ${f.label}" }, contentAlignment = Alignment.Center) {
+                Text("${model.filterCount(f)}", color = Muted, fontSize = Type.caption, maxLines = 1)
+                Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable { model.toggleFilter(f) }.semantics { contentDescription = "Tirar ${f.label}" }, contentAlignment = Alignment.Center) {
                     Ico(12.dp, Muted) { close(it) }
                 }
             }
