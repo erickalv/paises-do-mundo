@@ -680,6 +680,22 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var split by mutableFloatStateOf(0.5f)
     fun toggleCompare() { compareYear = if (compareYear == null) year else null; split = 0.5f }
 
+    // ---------- buttons at the side of the globe ----------
+    var hiddenButtons by mutableStateOf(SideTool.entries.filter { prefs.getBoolean("hide_${it.name}", false) }.toSet())
+        private set
+    /** a hidden button takes what it had open or switched on with it: there would be no way to undo it */
+    fun showButton(t: SideTool, show: Boolean) {
+        hiddenButtons = if (show) hiddenButtons - t else hiddenButtons + t
+        prefs.edit().putBoolean("hide_${t.name}", !show).apply()
+        if (show) return
+        when (t) {
+            SideTool.SEARCH -> if (sideTab == 0) sideOpen = false
+            SideTool.LAYERS -> layersOpen = false
+            SideTool.CATEGORIES -> { if (sideTab == 1) sideOpen = false; clearFilters(); styleVersion++ }
+            SideTool.COMPARE -> compareYear = null
+        }
+    }
+
     // ---------- speed of the passing years ----------
     var speed by mutableIntStateOf(prefs.getInt("speed", 1).coerceIn(0, SPEEDS.lastIndex))
         private set

@@ -1,5 +1,7 @@
 package br.erick.paises
 
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Switch
 import androidx.compose.foundation.focusable
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
@@ -179,10 +181,11 @@ private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float
 @Composable
 fun SideButtons(model: AppModel, modifier: Modifier) {
     Column(modifier.statusBarsPadding().padding(top = Space.s, end = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        SideButton("Buscar", null, ::search) { model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
-        SideButton("Camadas", model.layersOpen, ::layers) { model.sideOpen = false; model.layersOpen = !model.layersOpen }
-        SideButton("Categorias", (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
-        SideButton("Comparar", model.compareYear != null, ::curtain) { model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
+        fun shown(t: SideTool) = t !in model.hiddenButtons
+        if (shown(SideTool.SEARCH)) SideButton(SideTool.SEARCH.label, null, ::search) { model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
+        if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.sideOpen = false; model.layersOpen = !model.layersOpen }
+        if (shown(SideTool.CATEGORIES)) SideButton(SideTool.CATEGORIES.label, (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
+        if (shown(SideTool.COMPARE)) SideButton(SideTool.COMPARE.label, model.compareYear != null, ::curtain) { model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
     }
 }
 
@@ -251,13 +254,15 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
                     },
                 contentAlignment = Alignment.Center,
             ) { if (model.playing) Ico(18.dp, OnGold) { pause(it) } else Ico(15.dp, OnGold, fill = true) { play(it) } }
-            val speed = speedText(SPEEDS[model.speed])
-            Box(
-                Modifier.align(Alignment.CenterEnd).size(46.dp).raised(CircleShape, Surface)
-                    .semantics { contentDescription = "Velocidade dos anos"; stateDescription = speed }
-                    .clickable(role = Role.Button, onClickLabel = "mudar a velocidade") { model.nextSpeed() },
-                contentAlignment = Alignment.Center,
-            ) { Text(speed, color = TextC, fontSize = Type.note, fontWeight = FontWeight.Bold, modifier = Modifier.clearAndSetSemantics {}) }
+            if (model.playing) {
+                val speed = speedText(SPEEDS[model.speed])
+                Box(
+                    Modifier.align(Alignment.CenterEnd).size(46.dp).raised(CircleShape, Surface)
+                        .semantics { contentDescription = "Velocidade dos anos"; stateDescription = speed }
+                        .clickable(role = Role.Button, onClickLabel = "mudar a velocidade") { model.nextSpeed() },
+                    contentAlignment = Alignment.Center,
+                ) { Text(speed, color = TextC, fontSize = Type.note, fontWeight = FontWeight.Bold, modifier = Modifier.clearAndSetSemantics {}) }
+            }
             Row(Modifier.align(Alignment.Center), verticalAlignment = Alignment.CenterVertically) {
                 StepButton(right = false) { big -> model.playing = false; go(model.rulerIndex(model.year) - if (big) 10 else 1) }
                 val label = yearLabel(model.year)
@@ -414,7 +419,15 @@ fun PlaceCard(model: AppModel) {
 }
 
 // ---------------------------------------------------------------- Opções (whole screen), as the settings of a phone
-enum class OptionsPage(val title: String) { THEME("Tema"), ABOUT("Sobre") }
+enum class OptionsPage(val title: String) { THEME("Tema"), BUTTONS("Botões laterais"), ABOUT("Sobre") }
+
+/** the buttons at the side of the History globe, which the player may hide */
+enum class SideTool(val label: String, val note: String) {
+    SEARCH("Buscar", "Achar um território"),
+    LAYERS("Camadas", "Nomes, cidades, eventos e líderes"),
+    CATEGORIES("Categorias", "Colorir por forma de Estado e outras"),
+    COMPARE("Comparar", "Dois anos lado a lado"),
+}
 
 @Composable
 fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
@@ -429,6 +442,9 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                     null -> {
                         Group {
                             SettingRow("Tema", ui.name, ::palette) { model.optionsPage = OptionsPage.THEME }
+                            RowDivider()
+                            val on = SideTool.entries.filter { it !in model.hiddenButtons }
+                            SettingRow("Botões laterais", if (on.isEmpty()) "Nenhum" else on.joinToString { it.label }, ::layers) { model.optionsPage = OptionsPage.BUTTONS }
                         }
                         Group {
                             SettingRow("Reportar um problema", "Envia a tela e os dados", ::bubble, arrow = false, onClick = onReport)
@@ -441,6 +457,15 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             if (k > 0) RowDivider()
                             ThemeRow(t, ui.id == t.id) { model.pickTheme(t) }
                             if (t.photo != null) HdRow()
+                        }
+                    }
+                    OptionsPage.BUTTONS -> {
+                        Note("Botões que aparecem ao lado do globo, na História.")
+                        Group {
+                            for ((k, t) in SideTool.entries.withIndex()) {
+                                if (k > 0) RowDivider()
+                                SwitchRow(t.label, t.note, t !in model.hiddenButtons) { model.showButton(t, it) }
+                            }
                         }
                     }
                     OptionsPage.ABOUT -> {
@@ -470,6 +495,19 @@ private fun SettingRow(title: String, summary: String, icon: (Float) -> Path, ar
             Text(summary, color = Muted, fontSize = Type.label, lineHeight = 17.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
         }
         if (arrow) Ico(16.dp, Muted) { chevron(it, true) }
+    }
+}
+
+/** an option that is on or off; the whole row switches it */
+@Composable
+private fun SwitchRow(title: String, summary: String, on: Boolean, set: (Boolean) -> Unit) {
+    Row(Modifier.fillMaxWidth().heightIn(min = 68.dp).toggleable(value = on, role = Role.Switch, onValueChange = set).padding(horizontal = 16.dp, vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f).padding(end = Space.m)) {
+            Text(title, color = TextC, fontSize = Type.row, fontWeight = FontWeight.Medium)
+            Text(summary, color = Muted, fontSize = Type.label, lineHeight = 17.sp)
+        }
+        Switch(checked = on, onCheckedChange = null, colors = SwitchDefaults.colors(
+            checkedTrackColor = Gold, checkedThumbColor = OnGold, uncheckedTrackColor = Surface2, uncheckedThumbColor = Muted, uncheckedBorderColor = Muted))
     }
 }
 
