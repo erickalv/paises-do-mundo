@@ -348,7 +348,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** the years are running on their own */
     var playing by mutableStateOf(false)
 
-    fun showJogar() { optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
+    fun showJogar() { sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null

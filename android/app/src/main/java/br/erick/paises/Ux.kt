@@ -95,7 +95,7 @@ private fun person(s: Float) = pathOf(s) { circle(12f, 8f, 4f, it); m(4f, 21f, i
 private fun pennant(s: Float) = pathOf(s) { m(5f, 21f, it); l(5f, 4f, it); l(18f, 4f, it); l(15f, 8f, it); l(18f, 12f, it); l(5f, 12f, it) }
 private fun letters(s: Float) = pathOf(s) { m(5f, 18f, it); l(12f, 5f, it); l(19f, 18f, it); m(8f, 13f, it); l(16f, 13f, it) }
 
-private fun Modifier.swallow() = this.pointerInput(Unit) { detectTapGestures { } }
+internal fun Modifier.swallow() = this.pointerInput(Unit) { detectTapGestures { } }
 
 // ---------------------------------------------------------------- bottom navigation
 @Composable
@@ -125,8 +125,8 @@ private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float
 fun SideButtons(model: AppModel, modifier: Modifier) {
     Column(modifier.statusBarsPadding().padding(top = 8.dp, end = 10.dp).raised(ButtonShape).padding(4.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
         SideButton("Buscar", false, ::search) { model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
-        SideButton("Camadas", model.layersOpen, ::layers) { model.layersOpen = !model.layersOpen }
-        SideButton("Cores", model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideTab = 1; model.sideOpen = true }
+        SideButton("Camadas", model.layersOpen, ::layers) { model.sideOpen = false; model.layersOpen = !model.layersOpen }
+        SideButton("Cores", (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
     }
 }
 
@@ -351,7 +351,7 @@ fun PlaceCard(model: AppModel) {
 }
 
 // ---------------------------------------------------------------- Opções (whole screen), as the settings of a phone
-enum class OptionsPage(val title: String) { THEME("Tema"), LAYERS("Camadas do globo"), ABOUT("Sobre") }
+enum class OptionsPage(val title: String) { THEME("Tema"), ABOUT("Sobre") }
 
 @Composable
 fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
@@ -370,12 +370,6 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                     null -> {
                         Group {
                             SettingRow("Tema", ui.name, ::palette) { model.optionsPage = OptionsPage.THEME }
-                            Divider()
-                            val on = listOfNotNull(
-                                "Nomes".takeIf { model.histLabels }, "Cidades".takeIf { model.showCities }, "Eventos".takeIf { model.showEvents },
-                                "Líderes".takeIf { model.showLeaders }, "Bandeiras".takeIf { model.histFlags },
-                            )
-                            SettingRow("Camadas do globo", if (on.isEmpty()) "Nenhuma ligada" else on.joinToString(", "), ::layers) { model.optionsPage = OptionsPage.LAYERS }
                         }
                         Group {
                             SettingRow("Reportar um problema", "Envia a tela e os dados", ::bubble, arrow = false, onClick = onReport)
@@ -384,18 +378,6 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                         }
                     }
                     OptionsPage.THEME -> Group { for ((k, t) in THEMES.withIndex()) { if (k > 0) Divider(); ThemeRow(t, ui.id == t.id) { model.pickTheme(t) } } }
-                    OptionsPage.LAYERS -> {
-                        Group {
-                            Column(Modifier.padding(horizontal = 16.dp, vertical = 4.dp)) {
-                                ToggleRow("Nomes dos territórios", model.histLabels) { model.toggleHistLabels() }
-                                ToggleRow("Cidades", model.showCities) { model.toggleCities() }
-                                ToggleRow("Eventos", model.showEvents) { model.toggleEvents() }
-                                ToggleRow("Líderes", model.showLeaders) { model.toggleLeaders() }
-                                ToggleRow("Bandeiras", model.histFlags) { model.toggleHistFlags() }
-                            }
-                        }
-                        Note("Valem para a tela História.")
-                    }
                     OptionsPage.ABOUT -> {
                         val ctx = LocalContext.current
                         val version = remember { try { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName } catch (_: Exception) { null } }

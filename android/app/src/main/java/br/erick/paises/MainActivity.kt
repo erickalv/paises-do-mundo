@@ -167,7 +167,7 @@ class MainActivity : ComponentActivity() {
                 if (model.mode == Mode.HISTORY) model.eventCard = HistEvent(p.name, model.year, card.lon, card.lat, true, "lead", p.wiki, "${p.title} · ${card.place}")
             }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
-                if (model.mode == Mode.HISTORY) { model.historyTap(sx, sy, host); host.redraw(); return }
+                if (model.mode == Mode.HISTORY) { model.sideOpen = false; model.layersOpen = false; model.historyTap(sx, sy, host); host.redraw(); return }
                 val id = model.tapTarget(lon, lat, sx, sy, host)
                 if (id == null) { model.clearOutline(); return }
                 if (!model.isFound(id) && !model.revealed) { model.outlineOf(id, host.renderer.hit); return }
@@ -238,12 +238,13 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             // no header: only the status bar above the globe, so it gets the most room
             Box(Modifier.fillMaxWidth().statusBarsPadding().height(1.dp).onGloballyPositioned { topY = it.boundsInRoot().bottom })
             if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd))
-            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty()) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
+            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty() && !model.sideOpen) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
             Column(Modifier.align(Alignment.BottomCenter)) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
                         model.mode == Mode.START -> StartSheet(model)
                         model.layersOpen -> LayersBar(model)
+                        model.sideOpen && model.sideTab == 1 -> ColorsSheet(model)
                         else -> Column {
                             val card = model.cardPick() != null
                             if (card) PlaceCard(model)
@@ -253,7 +254,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 }
                 NavBar(model)
             }
-            if (model.mode == Mode.HISTORY && model.sideOpen) SidePanel(model, host)
+            if (model.mode == Mode.HISTORY && model.sideOpen && model.sideTab == 0) SearchScreen(model, host)
             if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e) { model.eventCard = null } }
             if (model.optionsOpen) OptionsScreen(model) {
                 model.optionsOpen = false
@@ -462,47 +463,6 @@ private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
 }
 
 @Composable
-internal fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
-    Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(onClick = onClick).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
-        Text(label, color = TextC, fontSize = 15.sp, modifier = Modifier.weight(1f))
-        Box(Modifier.width(40.dp).height(24.dp).clip(CircleShape).background(if (on) Gold else Surface2).padding(3.dp)) {
-            Box(Modifier.size(18.dp).align(if (on) Alignment.CenterEnd else Alignment.CenterStart).clip(CircleShape).background(if (on) OnGold else TextC))
-        }
-    }
-}
-
-// ---------------------------------------------------------------- History: search and filter
-/** the chosen categories, under the header: colour, name, how many territories this year, and a button to take each one off */
-@Composable
-private fun FilterKey(model: AppModel, top: Dp) {
-    Box(Modifier.fillMaxWidth().padding(top = top + 8.dp), contentAlignment = Alignment.TopCenter) {
-        Column(
-            Modifier.padding(horizontal = 20.dp).clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Line, RoundedCornerShape(18.dp))
-                .padding(start = 12.dp, end = 4.dp, top = 4.dp, bottom = 4.dp),
-        ) {
-            for (f in model.filters) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Box(Modifier.size(12.dp).clip(CircleShape).background(Color(model.colorOf(f) or 0xFF000000.toInt())))
-                    Spacer(Modifier.width(8.dp))
-                    Column(Modifier.widthIn(max = 230.dp)) {
-                        Text(f.label, color = TextC, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis)
-                        val n = model.filterCount(f)
-                        Text("${f.group} · ${if (n == 0) "nenhum" else n} em ${yearLabel(model.year)}", color = Muted, fontSize = 11.sp, maxLines = 1)
-                    }
-                    Spacer(Modifier.width(4.dp))
-                    Box(Modifier.size(30.dp).clip(CircleShape).clickable { model.toggleFilter(f) }, contentAlignment = Alignment.Center) {
-                        Ico(14.dp, Ink) { s -> close(s) }
-                    }
-                }
-            }
-            if (model.filters.size > 1)
-                Text("Limpar tudo", color = Gold, fontSize = 12.sp, fontWeight = FontWeight.SemiBold,
-                    modifier = Modifier.clip(RoundedCornerShape(8.dp)).clickable { model.clearFilters() }.padding(horizontal = 4.dp, vertical = 6.dp))
-        }
-    }
-}
-
-@Composable
 internal fun flagImage(ref: String): ImageBitmap? {
     val ctx = LocalContext.current
     return remember(ref) {
@@ -510,125 +470,6 @@ internal fun flagImage(ref: String): ImageBitmap? {
             val file = if (ref.startsWith("x:")) "flags/x_${ref.substring(2)}.png" else "flags/h_${ref.substring(2)}.png"
             ctx.assets.open(file).use { android.graphics.BitmapFactory.decodeStream(it) }?.asImageBitmap()
         } catch (_: Exception) { null }
-    }
-}
-
-private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
-    fun one(r: IntRange) = when {
-        r.first <= from && r.last >= to -> "todo o período"
-        r.last >= to -> "desde ${if (r.first <= from) "antes de ${yearLabel(from)}" else yearLabel(r.first)}"
-        r.first == r.last -> yearLabel(r.first)
-        else -> "${if (r.first <= from) "antes de ${yearLabel(from)}" else yearLabel(r.first)}–${yearLabel(r.last)}"
-    }
-    val l = t.years.take(3).joinToString(", ") { one(it) }
-    return if (t.years.size > 3) "$l…" else l
-}
-
-/** side panel of the History tab: colour the territories by category (several at once), or search every territory that ever appears on the map */
-@Composable
-private fun SidePanel(model: AppModel, host: GlobeHost) {
-    val tab = model.sideTab
-    var q by remember { mutableStateOf("") }
-    val open = remember { mutableStateMapOf<String, Boolean>() }
-    Box(
-        Modifier.fillMaxSize().background(Color(0x99000000))
-            .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { model.sideOpen = false },
-    ) {
-        Column(
-            Modifier.align(Alignment.CenterEnd).fillMaxHeight().widthIn(max = 360.dp).fillMaxWidth(0.88f).background(Sheet)
-                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
-                .statusBarsPadding().navigationBarsPadding().imePadding().padding(start = 16.dp, end = 12.dp, top = 16.dp),
-        ) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(if (tab == 1) "Cores por categoria" else "Buscar território", color = TextC, fontSize = 21.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
-                Box(Modifier.size(40.dp).clip(CircleShape).clickable { model.sideOpen = false }, contentAlignment = Alignment.Center) {
-                    Ico(18.dp, Ink) { s -> close(s) }
-                }
-            }
-            Spacer(Modifier.height(12.dp))
-            if (tab == 0) {
-                Row(
-                    Modifier.fillMaxWidth().height(48.dp).clip(ButtonShape).background(Surface).padding(horizontal = 14.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Ico(18.dp, Muted) { s -> search(s) }
-                    Spacer(Modifier.width(8.dp))
-                    Box(Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
-                        if (q.isEmpty()) Text("Nome do território…", color = Muted, fontSize = 16.sp)
-                        BasicTextField(
-                            value = q, onValueChange = { q = it }, singleLine = true,
-                            textStyle = TextStyle(color = TextC, fontSize = 16.sp), cursorBrush = SolidColor(Gold),
-                            keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.Words, autoCorrectEnabled = false, imeAction = ImeAction.Search),
-                            modifier = Modifier.fillMaxWidth(),
-                        )
-                    }
-                }
-                Spacer(Modifier.height(8.dp))
-                val all = model.data.territories
-                val nq = normSearch(q.trim())
-                val list = remember(nq) {
-                    if (nq.isEmpty()) all else all.filter { nq in it.norm }.sortedBy { if (it.norm.startsWith(nq)) 0 else 1 }
-                }
-                Text("${list.size} territórios", color = Muted, fontSize = 12.sp, modifier = Modifier.padding(start = 4.dp, bottom = 4.dp))
-                LazyColumn(Modifier.fillMaxWidth().weight(1f)) {
-                    items(list, key = { it.name }) { t ->
-                        Row(
-                            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).clickable { model.sideOpen = false; model.goToTerritory(t, host) }
-                                .padding(horizontal = 6.dp, vertical = 9.dp),
-                            verticalAlignment = Alignment.CenterVertically,
-                        ) {
-                            // no flag: nothing, not an empty frame
-                            val img = flagImage(t.flag)
-                            Box(Modifier.size(width = 28.dp, height = 20.dp).clip(RoundedCornerShape(3.dp))) {
-                                if (img != null) Image(img, null, Modifier.fillMaxSize())
-                            }
-                            Spacer(Modifier.width(10.dp))
-                            Column(Modifier.weight(1f)) {
-                                Text(t.name, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.Medium)
-                                Text(yearsText(t, model.data.histFrom, model.data.histTo), color = Muted, fontSize = 12.sp)
-                            }
-                        }
-                    }
-                }
-            } else {
-                val groups = remember { categoryGroups(model.data) }
-                Text("Toque nas categorias para colorir no mapa os territórios de cada uma (até ${MAX_CATS} ao mesmo tempo, cada uma com sua cor). " +
-                    "Um território em mais de uma fica com a cor da primeira escolhida. As cores continuam ao mudar o ano.",
-                    color = Muted, fontSize = 12.sp, modifier = Modifier.padding(start = 4.dp, end = 4.dp, bottom = 8.dp))
-                LazyColumn(Modifier.fillMaxWidth().weight(1f)) {
-                    for ((g, cats) in groups) {
-                        item(key = "g:$g") {
-                            val isOpen = open[g] ?: (g == groups.first().first || cats.any { model.isOn(it) })
-                            Row(
-                                Modifier.fillMaxWidth().padding(top = 6.dp).clip(RoundedCornerShape(12.dp)).background(Surface)
-                                    .clickable { open[g] = !isOpen }.padding(horizontal = 12.dp, vertical = 12.dp),
-                                verticalAlignment = Alignment.CenterVertically,
-                            ) {
-                                Text(g, color = TextC, fontSize = 15.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
-                                Text("${cats.size}", color = Muted, fontSize = 13.sp)
-                                Spacer(Modifier.width(8.dp))
-                                Ico(16.dp, Muted) { s -> chevron(s, !isOpen) }
-                            }
-                        }
-                        val isOpen = open[g] ?: (g == groups.first().first || cats.any { model.isOn(it) })
-                        if (isOpen) items(cats, key = { "c:$g:${it.label}" }) { c ->
-                            val on = model.isOn(c)
-                            val full = !on && model.filters.size >= MAX_CATS
-                            val col = if (on) Color(model.colorOf(c) or 0xFF000000.toInt()) else Muted
-                            Row(
-                                Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(enabled = !full) { model.toggleFilter(c) }
-                                    .padding(start = 14.dp, end = 8.dp, top = 10.dp, bottom = 10.dp),
-                                verticalAlignment = Alignment.CenterVertically,
-                            ) {
-                                Box(Modifier.size(14.dp).clip(CircleShape).background(if (on) col else Color.Transparent).border(1.5.dp, col.copy(alpha = if (full) .4f else 1f), CircleShape))
-                                Spacer(Modifier.width(10.dp))
-                                Text(c.label, color = if (on) TextC else Ink, fontSize = 14.sp, modifier = Modifier.weight(1f))
-                            }
-                        }
-                    }
-                }
-            }
-        }
     }
 }
 
