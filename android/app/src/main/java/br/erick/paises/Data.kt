@@ -45,6 +45,9 @@ class YearUnit(
     val owner: String? = null,    // who the unit belongs to (colonies, dependencies, occupied land)
 )
 
+/** who a point belonged to from year [y0] on */
+class Reign(val y0: Int, val name: String, val flag: String, val owner: String?)
+
 /** unitOfPiece: unit code of each piece of today's map (1946–2026).
  *  snap/snapMap: before 1946, which historical map is used and the unit code of each of its units. */
 class YearInfo(val unitOfPiece: IntArray, val units: List<YearUnit>, val snap: Int = -1, val snapMap: IntArray? = null)
@@ -464,6 +467,35 @@ class GeoData(ctx: Context) {
             }
         }
         return YearInfo(unitOfPiece, units)
+    }
+
+    /** "Quem governou aqui": the names a point has had along the whole ruler; consecutive years with one name are one entry.
+     *  Walks the eras itself (building the units of every year would be too slow); call it off the main thread. */
+    fun timeline(lon: Double, lat: Double, piece: Int): List<Reign> {
+        val out = ArrayList<Reign>()
+        var last = ""
+        fun add(y: Int, name: String, flag: String, owner: String?) {
+            val base = name.substringBefore(" (").trim()
+            if (base.isNotEmpty() && base != last) out += Reign(y, base, flag, owner)
+            last = base
+        }
+        val unitAt = HashMap<Int, Int>()
+        val cur = HashMap<Int, IntArray>()
+        for ((k, e) in eras.withIndex()) {
+            val g = eraG[k]?.copyOf() ?: cur.getValue(e.snap).also { a -> val d = eraGd[k]!!; var j = 0; while (j + 1 < d.size) { a[d[j]] = d[j + 1]; j += 2 } }
+            cur[e.snap] = g
+            val y = maxOf(e.y0, histFrom)
+            if (y > minOf(e.y1, modernFrom - 1, histTo)) continue
+            val su = unitAt.getOrPut(e.snap) { fill(e.snap).unitAt(lon, lat) }
+            val row = g.getOrNull(su)
+            if (row == null) last = "" else uRows[row].let { add(y, it.name, it.flag, it.owner) }
+        }
+        if (piece >= 0) for (y in maxOf(modernFrom, histFrom)..histTo) {
+            val info = yearInfo(y)
+            val u = info.units.getOrNull(info.unitOfPiece.getOrElse(piece) { -1 })
+            if (u == null) last = "" else add(y, u.name, u.flag, u.owner)
+        }
+        return out
     }
 
     private companion object { const val CHECKPOINT = 24 }

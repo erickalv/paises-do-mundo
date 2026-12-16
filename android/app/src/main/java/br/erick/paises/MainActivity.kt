@@ -92,16 +92,16 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
-private val Bg = Color(0xFF000000)
-private val Surface = Color(0xFF121826)
-private val Surface2 = Color(0xFF22324F)
-private val Sheet = Color(0xFF121A29)
-private val Line = Color(0xFF2A3346)
-private val Line2 = Color(0xFF4A5E85)
-private val TextC = Color(0xFFF2EEE4)
-private val Muted = Color(0xFF8D95A8)
-private val Gold = Color(0xFFE6C66E)
-private val Cta = Color(0xFFE8DFC6)
+internal val Bg = Color(0xFF000000)
+internal val Surface = Color(0xFF121826)
+internal val Surface2 = Color(0xFF22324F)
+internal val Sheet = Color(0xFF121A29)
+internal val Line = Color(0xFF2A3346)
+internal val Line2 = Color(0xFF4A5E85)
+internal val TextC = Color(0xFFF2EEE4)
+internal val Muted = Color(0xFF8D95A8)
+internal val Gold = Color(0xFFE6C66E)
+internal val Cta = Color(0xFFE8DFC6)
 private val Ok = Color(0xFF7FCB8A)
 private val Warn = Color(0xFFE6B35C)
 private val Err = Color(0xFFE5736B)
@@ -203,6 +203,8 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, model.timemap, model.atlas, model.night, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
+        host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47
+        if (model.mode != Mode.HISTORY) model.playing = false
         host.applyStyle(model.style(host.renderer.dotEntities))
     }
     LaunchedEffect(topY, bottomY) { host.setInsets(topY, bottomY) }
@@ -212,14 +214,16 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     LaunchedEffect(model.filters) { model.styleVersion++ }
     // last state kept on disk: a freeze is only found when the app opens again
     LaunchedEffect(model.mode, model.year, model.info) { delay(1500); try { reporter.saveState(reportContext(model, host, ctx)) } catch (_: Exception) {} }
-    BackHandler(enabled = model.mode != Mode.START || model.dialog != null || reporter.draft != null || reporter.problem != null) {
+    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || reporter.draft != null || reporter.problem != null) {
         when {
             reporter.draft != null -> reporter.draft = null
             reporter.problem != null -> reporter.problem = null
             model.dialog != null -> model.dialog = null
+            model.optionsOpen -> model.optionsOpen = false
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
             model.eventCard != null -> model.eventCard = null
+            model.cardPick() != null -> model.closeCard()
             model.info != null -> model.info = null
             model.mode == Mode.GAME -> model.requestQuit()
             else -> model.mode = Mode.START
@@ -230,54 +234,28 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         AndroidView(factory = { host }, modifier = Modifier.fillMaxSize())
 
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
-            Column(
-                // no title: the bar sits right under the status bar, so the globe gets the most room
-                Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 20.dp).padding(top = 6.dp)
-                    .onGloballyPositioned { topY = it.boundsInRoot().bottom }
-            ) {
-                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-                    Row(
-                        Modifier.clip(RoundedCornerShape(22.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(22.dp)).padding(4.dp),
-                        horizontalArrangement = Arrangement.spacedBy(4.dp),
-                    ) {
-                        TabButton("Jogar", model.mode == Mode.START) { model.mode = Mode.START; model.clearPicks(); model.styleVersion++ }
-                        TabButton("História", model.mode == Mode.HISTORY) { model.mode = Mode.HISTORY; model.styleVersion++ }
-                    }
-                    Spacer(Modifier.weight(1f))
-                    ReportButton(reporter) { reporter.start(host, reportContext(model, host, ctx)) }
-                    Spacer(Modifier.width(8.dp))
-                    if (model.mode == Mode.HISTORY) {
-                        // palette: side panel to colour the territories by category (the search of every territory is its second tab)
-                        val any = model.filters.isNotEmpty()
-                        Box(
-                            Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, if (any) Gold else Color(0xFF232B3D), CircleShape)
-                                .clickable { model.sideOpen = true },
-                            contentAlignment = Alignment.Center,
-                        ) { Ico(22.dp, if (any) Gold else Color(0xFFC9D1E0)) { s -> palette(s) } }
-                        Spacer(Modifier.width(8.dp))
-                        // layers: look of the globe and what is drawn on it
-                        Box(
-                            Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, if (model.layersOpen) Gold else Color(0xFF232B3D), CircleShape)
-                                .clickable { model.layersOpen = !model.layersOpen },
-                            contentAlignment = Alignment.Center,
-                        ) { Ico(22.dp, if (model.layersOpen) Gold else Color(0xFFC9D1E0)) { s -> layers(s) } }
-                        Spacer(Modifier.width(8.dp))
-                        val on = model.histLabels
-                        Box(
-                            Modifier.size(44.dp).clip(CircleShape).background(Surface).border(1.dp, if (on) Gold else Color(0xFF232B3D), CircleShape)
-                                .clickable { model.toggleHistLabels() },
-                            contentAlignment = Alignment.Center,
-                        ) { if (on) Ico(22.dp, Gold) { s -> eyeOpen(s) } else Ico(22.dp, Color(0xFFC9D1E0)) { s -> eyeClosed(s) } }
+            // no header: only the status bar above the globe, so it gets the most room
+            Box(Modifier.fillMaxWidth().statusBarsPadding().height(1.dp).onGloballyPositioned { topY = it.boundsInRoot().bottom })
+            if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd))
+            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty()) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
+            Column(Modifier.align(Alignment.BottomCenter)) {
+                Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
+                    when {
+                        model.mode == Mode.START -> StartSheet(model)
+                        model.cardPick() != null -> PlaceCard(model, host)
+                        model.layersOpen -> LayersBar(model)
+                        else -> TimeBar(model)
                     }
                 }
+                NavBar(model)
             }
-            Box(Modifier.align(Alignment.BottomCenter).onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
-                if (model.mode == Mode.START) StartSheet(model) else HistoryPanel(model)
-            }
-            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty()) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
-            if (model.mode == Mode.HISTORY && model.layersOpen) LayersPanel(model, with(LocalDensity.current) { topY.toDp() })
             if (model.mode == Mode.HISTORY && model.sideOpen) SidePanel(model, host)
             if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e) { model.eventCard = null } }
+            if (model.optionsOpen) OptionsScreen(model) {
+                model.optionsOpen = false
+                // the print of the report must show the screen behind the options, not the options
+                scope.launch { delay(350); reporter.start(host, reportContext(model, host, ctx)) }
+            }
         } else {
             GameHud(model, Modifier.onGloballyPositioned { topY = it.boundsInRoot().bottom }) {
                 ReportButton(reporter) { reporter.start(host, reportContext(model, host, ctx)) }
@@ -479,58 +457,8 @@ private fun ProblemDialog(reporter: Reporter, p: ProblemReport) {
     }
 }
 
-// ---------------------------------------------------------------- History: layers
-/** small panel under the header: look of the globe and the layers drawn on it; a tap outside closes it */
 @Composable
-private fun LayersPanel(model: AppModel, top: Dp) {
-    Box(
-        Modifier.fillMaxSize().clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { model.layersOpen = false },
-    ) {
-        Column(
-            Modifier.align(Alignment.TopEnd).padding(top = top + 8.dp, end = 16.dp).widthIn(max = 300.dp).fillMaxWidth(0.85f)
-                .clip(RoundedCornerShape(20.dp)).background(Sheet).border(1.dp, Line, RoundedCornerShape(20.dp))
-                .clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) {}
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-        ) {
-            Text("Visual", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp)
-            ToggleRow("Estilo TimeMap (pastel, como o OldMapsOnline)", model.timemap) { model.toggleTimemap() }
-            ToggleRow("Estilo atlas (claro)", model.atlas) { model.toggleAtlas() }
-            ToggleRow("Modo noturno", model.night) { model.toggleNight() }
-            Text("Cores", color = TextC, fontSize = 15.sp, modifier = Modifier.padding(top = 6.dp, bottom = 8.dp))
-            Row(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Surface).border(1.dp, Color(0xFF232B3D), RoundedCornerShape(18.dp)).padding(3.dp),
-                horizontalArrangement = Arrangement.spacedBy(3.dp),
-            ) {
-                for (m in ColorMode.entries) {
-                    val on = model.colorMode == m
-                    Box(
-                        Modifier.weight(1f).height(34.dp).clip(RoundedCornerShape(15.dp)).background(if (on) Surface2 else Color.Transparent)
-                            .clickable { model.pickColorMode(m) },
-                        contentAlignment = Alignment.Center,
-                    ) { Text(m.label, color = if (on) TextC else Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, maxLines = 1) }
-                }
-            }
-            if (model.filters.isNotEmpty() && model.colorMode != ColorMode.NEUTRAL)
-                Text("A classificação ativa tem prioridade sobre as cores.", color = Muted, fontSize = 11.sp, modifier = Modifier.padding(top = 6.dp))
-            Spacer(Modifier.height(4.dp))
-            Text("Camadas", color = Muted, fontSize = 12.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 0.6.sp, modifier = Modifier.padding(top = 8.dp))
-            ToggleRow("Cidades e ano de fundação", model.showCities) { model.toggleCities() }
-            ToggleRow("Eventos históricos (últimos $EVENT_SPAN anos)", model.showEvents) { model.toggleEvents() }
-            ToggleRow("Bandeiras sobre os nomes", model.histFlags) { model.toggleHistFlags() }
-            ToggleRow("Líderes (cartões com foto, cargo e anos)", model.showLeaders) { model.toggleLeaders() }
-            Spacer(Modifier.height(6.dp))
-            Box(Modifier.fillMaxWidth().height(1.dp).background(Line))
-            Spacer(Modifier.height(10.dp))
-            Text(
-                "As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.",
-                color = Muted, fontSize = 12.sp, lineHeight = 16.sp,
-            )
-        }
-    }
-}
-
-@Composable
-private fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
+internal fun ToggleRow(label: String, on: Boolean, onClick: () -> Unit) {
     Row(Modifier.fillMaxWidth().clip(RoundedCornerShape(10.dp)).clickable(onClick = onClick).padding(vertical = 10.dp), verticalAlignment = Alignment.CenterVertically) {
         Text(label, color = TextC, fontSize = 15.sp, modifier = Modifier.weight(1f))
         Box(Modifier.width(40.dp).height(24.dp).clip(CircleShape).background(if (on) Gold else Surface2).padding(3.dp)) {
@@ -571,7 +499,7 @@ private fun FilterKey(model: AppModel, top: Dp) {
 }
 
 @Composable
-private fun flagImage(ref: String): ImageBitmap? {
+internal fun flagImage(ref: String): ImageBitmap? {
     val ctx = LocalContext.current
     return remember(ref) {
         if (ref == "blank") null else try {
@@ -595,7 +523,7 @@ private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
 /** side panel of the History tab: colour the territories by category (several at once), or search every territory that ever appears on the map */
 @Composable
 private fun SidePanel(model: AppModel, host: GlobeHost) {
-    var tab by remember { mutableStateOf(1) }
+    var tab by remember { mutableStateOf(model.sideTab) }
     var q by remember { mutableStateOf("") }
     val open = remember { mutableStateMapOf<String, Boolean>() }
     Box(
@@ -723,7 +651,7 @@ private fun StartSheet(model: AppModel) {
     val total = model.selectedTotal()
     Column(
         Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)).background(Sheet)
-            .navigationBarsPadding().padding(start = 18.dp, end = 18.dp, top = 22.dp, bottom = 18.dp)
+            .padding(start = 18.dp, end = 18.dp, top = 22.dp, bottom = 14.dp)
     ) {
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
             Text("Escolher regiões", color = TextC, fontSize = 19.sp, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
@@ -779,98 +707,17 @@ private fun Chip(name: String, count: Int, on: Boolean, modifier: Modifier, onCl
     }
 }
 
-// ---------------------------------------------------------------- history
-@Composable
-private fun HistoryPanel(model: AppModel) {
-    val n = model.rulerSize
-    val nStops = model.rulerStops.size
-    val density = LocalDensity.current
-    val stopPx = with(density) { (STOP_W - 16.dp).toPx() / 2 }.roundToInt()
-    // an old map's stop is wider than a year: scrolled by half the difference, its tick sits under the marker
-    fun offsetOf(i: Int) = if (i < nStops) stopPx else 0
-    val state = rememberLazyListState(initialFirstVisibleItemIndex = model.rulerIndex(model.year), initialFirstVisibleItemScrollOffset = offsetOf(model.rulerIndex(model.year)))
-    val fling = rememberSnapFlingBehavior(lazyListState = state)
-    val scope = rememberCoroutineScope()
-
-    LaunchedEffect(state) {
-        // the item whose centre is nearest the marker (the middle of the ruler)
-        snapshotFlow {
-            val li = state.layoutInfo
-            val c = (li.viewportStartOffset + li.viewportEndOffset) / 2
-            li.visibleItemsInfo.minByOrNull { kotlin.math.abs(it.offset + it.size / 2 - c) }?.index
-        }.collect { i ->
-            if (i == null) return@collect
-            val y = model.rulerYear(i.coerceIn(0, n - 1))
-            if (y != model.year) model.year = y
-        }
-    }
-    LaunchedEffect(model.jumpTo) { model.jumpTo?.let { val i = model.rulerIndex(it); state.scrollToItem(i, offsetOf(i)); model.jumpTo = null } }
-    fun go(i0: Int) = scope.launch { val i = i0.coerceIn(0, n - 1); state.animateScrollToItem(i, offsetOf(i)) }
-    fun jump(i0: Int) = scope.launch { val i = i0.coerceIn(0, n - 1); state.scrollToItem(i, offsetOf(i)) }   // no animation through 100 years
-    /** 100 years back or forward; among the old maps, at least one map */
-    fun jumpYears(d: Int) {
-        val cur = model.rulerIndex(model.year)
-        var i = model.rulerIndex(model.year + d)
-        if (i == cur) i += if (d > 0) 1 else -1
-        jump(i)
-    }
-
-    Column(
-        Modifier.fillMaxWidth().clip(RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp)).background(Sheet)
-            .navigationBarsPadding().padding(top = 14.dp, bottom = 16.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-    ) {
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            // double arrows jump 100 years, single arrows 1 year
-            RoundButton(double = true) { jumpYears(-100) }
-            RoundButton { go(model.rulerIndex(model.year) - 1) }
-            val label = yearLabel(model.year)
-            Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.widthIn(min = 112.dp)) {
-                Text(ageName(model.year).uppercase(), color = Muted, fontSize = 10.sp, letterSpacing = 1.5.sp, maxLines = 1)
-                Text(label, color = TextC, fontSize = if (label.length > 8) 26.sp else if (label.length > 5) 32.sp else 40.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
-            }
-            RoundButton(right = true) { go(model.rulerIndex(model.year) + 1) }
-            RoundButton(right = true, double = true) { jumpYears(100) }
-        }
-        Spacer(Modifier.height(6.dp))
-        BoxWithConstraints(Modifier.fillMaxWidth()) {
-            val half = maxWidth / 2 - 8.dp
-            LazyRow(state = state, flingBehavior = fling, contentPadding = PaddingValues(horizontal = half), modifier = Modifier.fillMaxWidth()) {
-                items(n) { i ->
-                    val y = model.rulerYear(i)
-                    val m = Modifier.clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { go(i) }
-                    if (i < nStops) StopTick(y, m) else Tick(y, model.rulerStep(y), m)
-                }
-            }
-            Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(32.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
-        }
-        // old borders come from interpreted historical maps (fixed height, so the sheet does not jump while the year changes)
-        Text(
-            if (model.year < model.yearByYearFrom) "Datas e fronteiras aproximadas" else if (model.year < model.data.modernFrom) "Fronteiras antigas: interpretação aproximada" else "",
-            color = Muted, fontSize = 11.sp, maxLines = 1, textAlign = TextAlign.Center, modifier = Modifier.height(15.dp),
-        )
-    }
-}
-
-@Composable
-private fun RoundButton(right: Boolean = false, double: Boolean = false, onClick: () -> Unit) {
-    Box(
-        Modifier.size(if (double) 40.dp else 46.dp).clip(CircleShape).background(Surface).border(1.dp, Color(0xFF232B3D), CircleShape).clickable(onClick = onClick),
-        contentAlignment = Alignment.Center,
-    ) { Ico(20.dp, Color(0xFFC9D1E0)) { s -> if (double) chevron2(s, right) else chevron(s, right) } }
-}
-
 /** width of an old map's stop on the History ruler */
-private val STOP_W = 72.dp
+internal val STOP_W = 72.dp
 
 /** an old map on the History ruler: a tall tick and its year */
 @Composable
-private fun StopTick(y: Int, modifier: Modifier) {
-    Box(modifier.width(STOP_W).height(58.dp)) {
-        Box(Modifier.align(Alignment.TopCenter).padding(top = 6.dp).width(2.dp).height(24.dp).background(Muted))
+internal fun StopTick(y: Int, modifier: Modifier) {
+    Box(modifier.width(STOP_W).height(44.dp)) {
+        Box(Modifier.align(Alignment.TopCenter).padding(top = 4.dp).width(2.dp).height(18.dp).background(Muted))
         Text(
             yearLabel(y), color = Muted, fontSize = 11.sp, softWrap = false, maxLines = 1,
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).width(STOP_W),
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).width(STOP_W),
             textAlign = TextAlign.Center,
         )
     }
@@ -892,19 +739,19 @@ private val AGES = listOf(
 )
 
 @Composable
-private fun Tick(y: Int, step: Int, modifier: Modifier) {
-    Box(modifier.width(16.dp).height(58.dp)) {
+internal fun Tick(y: Int, step: Int, modifier: Modifier) {
+    Box(modifier.width(16.dp).height(44.dp)) {
         // one tick per stop: a year, or 10 or 100 years where the ruler goes in bigger steps (a label every 5 stops, a tall tick every 10)
         val big = y % (10 * step) == 0; val mid = y % (5 * step) == 0
         Box(
-            Modifier.align(Alignment.TopCenter).padding(top = 6.dp).width(if (big) 2.dp else 1.dp)
-                .height(if (big) 24.dp else if (mid) 18.dp else 12.dp)
+            Modifier.align(Alignment.TopCenter).padding(top = 4.dp).width(if (big) 2.dp else 1.dp)
+                .height(if (big) 18.dp else if (mid) 14.dp else 9.dp)
                 .background(if (big) Muted else if (mid) Color(0xFF5D6987) else Color(0xFF3D4863))
         )
         if (mid) Text(
             yearLabel(y), color = Muted, fontSize = 12.sp, softWrap = false, maxLines = 1,
             // the tick is 16 dp wide: without "required" the year was cut to 3 digits
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 34.dp).requiredWidth(72.dp),
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).requiredWidth(72.dp),
             textAlign = TextAlign.Center,
         )
     }
@@ -1062,7 +909,7 @@ private fun fmt(ms: Long): String {
 
 // ---------------------------------------------------------------- tiny icons (drawn, no icon library)
 @Composable
-private fun Ico(size: Dp, color: Color, fill: Boolean = false, draw: DrawScope.(Float) -> Path) {
+internal fun Ico(size: Dp, color: Color, fill: Boolean = false, draw: DrawScope.(Float) -> Path) {
     Canvas(Modifier.size(size)) {
         val s = this.size.width / 24f
         val p = draw(s)
@@ -1070,28 +917,28 @@ private fun Ico(size: Dp, color: Color, fill: Boolean = false, draw: DrawScope.(
     }
 }
 
-private fun pathOf(s: Float, block: Path.(Float) -> Unit) = Path().apply { block(s) }
-private fun Path.m(x: Float, y: Float, s: Float) = moveTo(x * s, y * s)
-private fun Path.l(x: Float, y: Float, s: Float) = lineTo(x * s, y * s)
-private fun Path.circle(cx: Float, cy: Float, r: Float, s: Float) =
+internal fun pathOf(s: Float, block: Path.(Float) -> Unit) = Path().apply { block(s) }
+internal fun Path.m(x: Float, y: Float, s: Float) = moveTo(x * s, y * s)
+internal fun Path.l(x: Float, y: Float, s: Float) = lineTo(x * s, y * s)
+internal fun Path.circle(cx: Float, cy: Float, r: Float, s: Float) =
     addOval(androidx.compose.ui.geometry.Rect(Offset((cx - r) * s, (cy - r) * s), androidx.compose.ui.geometry.Size(2 * r * s, 2 * r * s)))
 
 private fun check(s: Float) = pathOf(s) { m(4.5f, 12.5f, it); l(9.5f, 17.5f, it); l(19.5f, 7f, it) }
-private fun close(s: Float) = pathOf(s) { m(6f, 6f, it); l(18f, 18f, it); m(18f, 6f, it); l(6f, 18f, it) }
-private fun play(s: Float) = pathOf(s) { m(5f, 3f, it); l(21f, 12f, it); l(5f, 21f, it); close() }
+internal fun close(s: Float) = pathOf(s) { m(6f, 6f, it); l(18f, 18f, it); m(18f, 6f, it); l(6f, 18f, it) }
+internal fun play(s: Float) = pathOf(s) { m(5f, 3f, it); l(21f, 12f, it); l(5f, 21f, it); close() }
 private fun arrow(s: Float) = pathOf(s) { m(5f, 12f, it); l(19f, 12f, it); m(13f, 6f, it); l(19f, 12f, it); l(13f, 18f, it) }
-private fun chevron(s: Float, right: Boolean) = pathOf(s) { if (right) { m(9f, 5f, it); l(16f, 12f, it); l(9f, 19f, it) } else { m(15f, 5f, it); l(8f, 12f, it); l(15f, 19f, it) } }
+internal fun chevron(s: Float, right: Boolean) = pathOf(s) { if (right) { m(9f, 5f, it); l(16f, 12f, it); l(9f, 19f, it) } else { m(15f, 5f, it); l(8f, 12f, it); l(15f, 19f, it) } }
 private fun chevron2(s: Float, right: Boolean) = pathOf(s) {
     if (right) { m(5f, 5f, it); l(12f, 12f, it); l(5f, 19f, it); m(12f, 5f, it); l(19f, 12f, it); l(12f, 19f, it) }
     else { m(19f, 5f, it); l(12f, 12f, it); l(19f, 19f, it); m(12f, 5f, it); l(5f, 12f, it); l(12f, 19f, it) }
 }
-private fun layers(s: Float) = pathOf(s) {
+internal fun layers(s: Float) = pathOf(s) {
     m(12f, 3.5f, it); l(21f, 8.5f, it); l(12f, 13.5f, it); l(3f, 8.5f, it); close()
     m(3f, 12.5f, it); l(12f, 17.5f, it); l(21f, 12.5f, it)
     m(3f, 16.5f, it); l(12f, 21.5f, it); l(21f, 16.5f, it)
 }
 /** painter's palette: the classification (colour the territories by category) */
-private fun palette(s: Float) = pathOf(s) {
+internal fun palette(s: Float) = pathOf(s) {
     m(12f, 3f, it)
     cubicTo(6.5f * it, 3f * it, 3f * it, 7f * it, 3f * it, 12f * it)
     cubicTo(3f * it, 17f * it, 7f * it, 21f * it, 12f * it, 21f * it)
@@ -1111,7 +958,7 @@ private fun bubble(s: Float) = pathOf(s) {
     quadraticBezierTo(3f * it, 17f * it, 3f * it, 15f * it); l(3f, 6f, it); quadraticBezierTo(3f * it, 4f * it, 5f * it, 4f * it); close()
     m(12f, 7.5f, it); l(12f, 11.5f, it); m(12f, 14f, it); l(12f, 14.1f, it)
 }
-private fun search(s: Float) = pathOf(s) { circle(10.5f, 10.5f, 6.5f, it); m(15.5f, 15.5f, it); l(21f, 21f, it) }
+internal fun search(s: Float) = pathOf(s) { circle(10.5f, 10.5f, 6.5f, it); m(15.5f, 15.5f, it); l(21f, 21f, it) }
 private fun timer(s: Float) = pathOf(s) { circle(12f, 13.5f, 7.5f, it); m(12f, 13.5f, it); l(12f, 9f, it); m(9.5f, 2.5f, it); l(14.5f, 2.5f, it) }
 private fun book(s: Float) = pathOf(s) { m(4f, 19.5f, it); l(4f, 5f, it); quadraticBezierTo(4f * it, 3.5f * it, 5.5f * it, 3.5f * it); l(19f, 3.5f, it); l(19f, 18.5f, it); l(5.5f, 18.5f, it); quadraticBezierTo(4f * it, 18.5f * it, 4f * it, 20f * it); quadraticBezierTo(4f * it, 21.5f * it, 5.5f * it, 21.5f * it); l(19f, 21.5f, it) }
 private fun eyeOpen(s: Float) = pathOf(s) {

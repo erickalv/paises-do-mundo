@@ -117,7 +117,7 @@ private fun terrColor(key: String, night: Boolean, atlas: Boolean = false, tm: B
     if (atlas) return ATLAS_COLORS[Math.floorMod(key.hashCode(), ATLAS_COLORS.size)]
     val c = TERR_COLORS[Math.floorMod(key.hashCode(), TERR_COLORS.size)]
     if (!night) return c
-    fun ch(sh: Int) = (((c shr sh) and 0xFF) * 0.5f).toInt()
+    fun ch(sh: Int) = (((c shr sh) and 0xFF) * 0.74f).toInt()
     return (0xFF shl 24) or (ch(16) shl 16) or (ch(8) shl 8) or ch(0)
 }
 private const val MISSED = 0xFFE58F7E.toInt()
@@ -405,6 +405,17 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var layersOpen by mutableStateOf(false)
     /** History tab: side panel with the search of every territory and the filter by category */
     var sideOpen by mutableStateOf(false)
+    /** tab of the side panel: 0 = search, 1 = colours by category */
+    var sideTab by mutableStateOf(1)
+    var optionsOpen by mutableStateOf(false)
+    /** the years are running on their own */
+    var playing by mutableStateOf(false)
+
+    fun showJogar() { optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
+    fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
+    /** the place of the card: the last one tapped */
+    fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
+    fun closeCard() { picks.clear(); picksVersion++; styleVersion++ }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())
@@ -433,7 +444,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     /** History tab: the points the user tapped (lon, lat, piece); the units there (in the chosen year) are painted yellow */
     private val picks = ArrayList<DoubleArray>()
-    private var picksVersion = 0
+    private var picksState by mutableIntStateOf(0)
+    private var picksVersion: Int
+        get() = picksState
+        set(v) { picksState = v }
     fun clearPicks() { picks.clear(); picksVersion++ }
 
     /** Game: a country not found yet that the user tapped; its outline is drawn strong */
@@ -753,7 +767,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         for (y in years.take(400)) {
             val info = data.yearInfo(y)
             val u = info.units.firstOrNull { it.name == t.name } ?: continue
-            val piece = if (info.snap >= 0) -1 else info.unitOfPiece.indexOfFirst { it == u.code }
+            val piece = if (info.snap >= 0) {
+                val l = Math.toRadians(u.lon); val p = Math.toRadians(u.lat)
+                host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
+            } else info.unitOfPiece.indexOfFirst { it == u.code }
             if (y != year) { year = y; jumpTo = y }
             picks.clear(); picks += doubleArrayOf(u.lon, u.lat, piece.toDouble())
             picksVersion++; styleVersion++
@@ -944,20 +961,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                 val pks = picked()
                 // a selected unit's title moves to where it was tapped (and comes back when it is unselected)
                 pks.forEachIndexed { i, (p, pk) ->
-                    val own = pk.owner?.let { if (it.first().isLowerCase()) it.replaceFirstChar { c -> c.uppercaseChar() } else "pertence a $it" }
-                    val rows = listOfNotNull(
-                        data.kindOf(pk.name, year)?.let { "Tipo" to it },
-                        data.systemOf(pk.name, year)?.let { "Sistema de governo" to it },
-                        data.religionOf(pk.name, year)?.let { "Religião" to it },
-                        pk.owner?.let { if (it.first().isLowerCase()) "Situação" to it.replaceFirstChar { c -> c.uppercaseChar() } else "Pertence a" to it },
-                        data.headOf(pk.name, year)?.let { (data.headTitleOf(pk.name, year) ?: "Chefe de Estado") to it },
-                        data.leaderOf(pk.name, year)?.let { (data.titleOf(pk.name, year) ?: "Líder") to it },
-                        pk.period?.let { "Período" to it },
-                    )
-                    val (base, note) = splitName(pk.name)
-                    out += LabelItem("pick$i", base, pk.flag, p[0], p[1], 0.0, true, top = true, missed = false,
-                        sub = listOfNotNull(note, own, pk.period).joinToString("\n").ifEmpty { null },
-                        info = rows.ifEmpty { null })
+                    // the card says the rest: the label on the globe is only the name
+                    out += LabelItem("pick$i", splitName(pk.name).first, pk.flag, p[0], p[1], 0.0, true, top = true, missed = false)
                 }
                 val pickedCodes = pks.map { it.second.code }.toSet()
                 if (histLabels) info.units.filterIndexed { i, u -> u.name.isNotEmpty() && i !in pickedCodes }

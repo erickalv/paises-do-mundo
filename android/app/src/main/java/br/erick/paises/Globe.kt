@@ -213,6 +213,9 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
     private val density = resources.displayMetrics.density
 
     var autoRotate = true
+    /** radius of the globe as a share of the screen width (above 0.5 it bleeds past the sides) */
+    var widthFill = 0.47
+        set(v) { if (v != field) { field = v; relayout(false) } }
     private var autoResumeAt = 0L
     private var topInset = 0f
     private var bottomInset = 0f
@@ -249,7 +252,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         if (cam.w <= 1) return
         val bottom = if (bottomInset > topInset + 160 * density) bottomInset else cam.h.toFloat()
         val avail = max(120f * density, bottom - topInset)
-        cam.baseR = min(cam.w * 0.47, avail * 0.47.toDouble())
+        cam.baseR = min(cam.w * widthFill, avail * 0.49.toDouble())
         cam.cx = cam.w / 2.0
         cyTarget = topInset + avail / 2.0
         if (snap) cam.cy = cyTarget
