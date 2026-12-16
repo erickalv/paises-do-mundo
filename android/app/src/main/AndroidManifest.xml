@@ -11,6 +11,11 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:label="Países do Mundo"
         android:theme="@style/Theme.Paises">
+        <!-- Sentry: erros, tracing (5%) e logs. Não envia dados pessoais. -->
+        <meta-data android:name="io.sentry.dsn" android:value="https://651b3df75cc7bffc574398a9d163aa5d@o4512595056852992.ingest.de.sentry.io/4512612739776592" />
+        <meta-data android:name="io.sentry.traces.sample-rate" android:value="0.05" />
+        <meta-data android:name="io.sentry.logs.enabled" android:value="true" />
+        <meta-data android:name="io.sentry.send-default-pii" android:value="false" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
