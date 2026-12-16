@@ -1,5 +1,7 @@
 package br.erick.paises
 
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
 import androidx.compose.foundation.selection.selectable
@@ -362,7 +364,13 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             SettingRow("Sobre", "Mapas, foto de satélite e versão", ::info) { model.optionsPage = OptionsPage.ABOUT }
                         }
                     }
-                    OptionsPage.THEME -> Group { for ((k, t) in THEMES.withIndex()) { if (k > 0) RowDivider(); ThemeRow(t, ui.id == t.id) { model.pickTheme(t) } } }
+                    OptionsPage.THEME -> Group {
+                        for ((k, t) in THEMES.withIndex()) {
+                            if (k > 0) RowDivider()
+                            ThemeRow(t, ui.id == t.id) { model.pickTheme(t) }
+                            if (t.photo != null) HdRow()
+                        }
+                    }
                     OptionsPage.ABOUT -> {
                         val ctx = LocalContext.current
                         val version = remember { try { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName } catch (_: Exception) { null } }
@@ -403,6 +411,31 @@ private fun ThemeRow(t: Theme, on: Boolean, onClick: () -> Unit) {
         Spacer(Modifier.width(14.dp))
         Text(t.name, color = TextC, fontSize = Type.row, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, modifier = Modifier.weight(1f))
         if (on) Ico(20.dp, Gold) { check(it) }
+    }
+}
+
+/** under the satellite theme: get (or remove) the photo in high resolution */
+@Composable
+private fun HdRow() {
+    val ctx = LocalContext.current
+    LaunchedEffect(Unit) { SatHd.init(ctx) }
+    val st = SatHd.state
+    val (note, action) = when (st) {
+        is HdState.Absent -> "Mais nítido ao aproximar; baixa $HD_MB MB uma vez" to "Baixar"
+        is HdState.Downloading -> "Baixando… ${st.percent}%" to null
+        is HdState.Preparing -> "Preparando… ${st.percent}%" to null
+        is HdState.Ready -> "Instalada; funciona sem internet" to "Apagar"
+        is HdState.Failed -> st.why to "Baixar"
+    }
+    Row(Modifier.fillMaxWidth().padding(start = 68.dp, end = Space.m, bottom = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Column(Modifier.weight(1f).padding(end = Space.s)) {
+            Text("Foto em alta resolução", color = TextC, fontSize = Type.note, fontWeight = FontWeight.Medium)
+            // TalkBack says when it finishes or fails, not every per cent
+            Text(note, color = if (st is HdState.Failed) Err else Muted, fontSize = Type.caption, lineHeight = 16.sp,
+                modifier = if (st is HdState.Ready || st is HdState.Failed) Modifier.semantics { liveRegion = LiveRegionMode.Polite } else Modifier)
+        }
+        val spoken = if (action == "Apagar") "Apagar a foto em alta resolução" else "Baixar a foto em alta resolução, $HD_MB megabytes"
+        if (action != null) SmallButton(action, Modifier.semantics { contentDescription = spoken }) { if (st is HdState.Ready) SatHd.remove(ctx) else SatHd.download(ctx) }
     }
 }
 

@@ -203,6 +203,8 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         host.applyStyle(model.style(host.renderer.dotEntities))
     }
     LaunchedEffect(topY, bottomY) { host.setInsets(topY, bottomY) }
+    // the globe is drawn again when the high resolution photo arrives or goes
+    LaunchedEffect(SatHd.state) { host.redraw() }
     // the label of a country just found disappears after a moment
     LaunchedEffect(model.toast?.id) { if (model.toast != null) { delay(2700); host.redraw() } }
 

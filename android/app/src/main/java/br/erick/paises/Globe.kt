@@ -225,6 +225,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         gl.setEGLConfigChooser(MsaaChooser())
         gl.preserveEGLContextOnPause = true
         gl.setRenderer(renderer)
+        renderer.requestRender = { gl.requestRender() }
         gl.renderMode = GLSurfaceView.RENDERMODE_WHEN_DIRTY
         addView(gl, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))
         addView(labelsView, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.MATCH_PARENT))

@@ -52,6 +52,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private var texPhoto = 0
     private var photoName: String? = null
     private var photoTexels = 1f   // texels of the photo per radian of longitude
+    /** high resolution piece of the photo, when downloaded and zoomed in */
+    var requestRender: () -> Unit = {}
+    private val detail = DetailLoader(ctx) { requestRender() }
+    private var texDetail = 0
+    private var detailAt: Detail? = null
     private var vaoLand = 0; private var landCount = 0
     private var vaoBorder = 0; private var borderCount = 0
     private var vaoGrat = 0; private var gratCount = 0
@@ -91,7 +96,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         buildDots()
         buildQuad()
         texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texFillPal = makeTex()
-        texPhoto = 0; photoName = null
+        texPhoto = 0; photoName = null; texDetail = 0; detailAt = null; detail.reset()
         outlineSrc = null; outlineVao = 0; outlineCount = 0
         // static owner mapping (today's borders)
         val own = ByteArray(nPieces * 4)
@@ -147,6 +152,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
         val th = st.theme
         usePhoto(th.photo)
+        useDetail(v, th.photo != null && SatHd.installed(ctx))
         // ocean + atmosphere (with the satellite photo of the whole Earth, when the theme has it)
         drawQuad(v, 0, th)
         // graticule
@@ -264,6 +270,26 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glDrawElements(GL_TRIANGLES, allCount, GL_UNSIGNED_INT, 0)
     }
 
+    private fun useDetail(v: View3D, on: Boolean) {
+        if (!on) {
+            if (texDetail != 0) { glDeleteTextures(1, intArrayOf(texDetail), 0); texDetail = 0; detailAt = null; detail.reset() }
+            return
+        }
+        val d = detail.update(v) ?: return
+        if (texDetail == 0) { val a = IntArray(1); glGenTextures(1, a, 0); texDetail = a[0] }
+        glBindTexture(GL_TEXTURE_2D, texDetail)
+        android.opengl.GLUtils.texImage2D(GL_TEXTURE_2D, 0, d.bmp, 0)
+        glGenerateMipmap(GL_TEXTURE_2D)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MIN_FILTER, GL_LINEAR_MIPMAP_LINEAR)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_MAG_FILTER, GL_LINEAR)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_S, GL_CLAMP_TO_EDGE)
+        glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE)
+        detailAt = d
+        detailTexels = d.bmp.width / (d.du * 6.2831853f)
+        d.bmp.recycle()
+    }
+    private var detailTexels = 1f
+
     /** satellite photo (equirectangular), read only while a theme that uses it is shown */
     private fun usePhoto(name: String?) {
         if (name == photoName) return
@@ -359,6 +385,12 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUniform1i(glGetUniformLocation(progBg, "uPhoto"), 2)
         glUniform1i(glGetUniformLocation(progBg, "uHasPhoto"), if (texPhoto != 0) 1 else 0)
         glUniform1f(glGetUniformLocation(progBg, "uTexels"), photoTexels)
+        val d = detailAt
+        glActiveTexture(GL_TEXTURE3); glBindTexture(GL_TEXTURE_2D, texDetail)
+        glUniform1i(glGetUniformLocation(progBg, "uDetail"), 3)
+        glUniform1i(glGetUniformLocation(progBg, "uHasDetail"), if (d != null && texDetail != 0 && detail.visible) 1 else 0)
+        if (d != null) glUniform4f(glGetUniformLocation(progBg, "uWin"), d.u, d.v, d.du, d.dv)
+        glUniform1f(glGetUniformLocation(progBg, "uDetTexels"), detailTexels)
         glBindVertexArray(vaoQuad)
         glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
     }
@@ -700,6 +732,7 @@ void main() { gl_Position = vec4(aPos, 0.0, 1.0); }"""
 precision highp float;
 uniform float uR; uniform vec2 uCenter; uniform vec2 uViewport; uniform int uMode; uniform float uPx;
 uniform mat3 uRot; uniform sampler2D uPhoto; uniform int uHasPhoto; uniform float uTexels;
+uniform sampler2D uDetail; uniform int uHasDetail; uniform vec4 uWin; uniform float uDetTexels;
 uniform vec3 uSea0; uniform vec3 uSea1; uniform vec3 uGlow; uniform vec3 uRim; uniform float uShade;
 out vec4 o;
 void main() {
@@ -715,6 +748,11 @@ void main() {
                 vec2 uv = vec2(atan(w.x, w.z) / 6.2831853 + 0.5, 0.5 - asin(clamp(w.y, -1.0, 1.0)) / 3.1415927);
                 // mip level from the zoom: the automatic one breaks where the longitude wraps around
                 c = textureLod(uPhoto, uv, max(0.0, log2(uTexels / max(uR, 1.0)))).rgb;
+                if (uHasDetail == 1) {
+                    // longitude wraps around: measure from the left edge of the window
+                    vec2 t = vec2(fract(uv.x - uWin.x) / uWin.z, (uv.y - uWin.y) / uWin.w);
+                    if (t.x <= 1.0 && t.y >= 0.0 && t.y <= 1.0) c = textureLod(uDetail, t, max(0.0, log2(uDetTexels / max(uR, 1.0)))).rgb;
+                }
             }
             o = vec4(c, 1.0);
         } else if (d < 1.1) {

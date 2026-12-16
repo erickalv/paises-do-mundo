@@ -168,8 +168,8 @@ internal fun SheetHeader(title: String, onClose: () -> Unit, extra: @Composable 
 // ---------------------------------------------------------------- buttons and fields
 /** a small tonal button, next to a title */
 @Composable
-internal fun SmallButton(text: String, onClick: () -> Unit) {
-    Box(Modifier.heightIn(min = Sizes.touch).clip(ButtonShape).background(Surface2).clickable(role = Role.Button, onClick = onClick).padding(horizontal = Space.m), contentAlignment = Alignment.Center) {
+internal fun SmallButton(text: String, modifier: Modifier = Modifier, onClick: () -> Unit) {
+    Box(modifier.heightIn(min = Sizes.touch).clip(ButtonShape).background(Surface2).clickable(role = Role.Button, onClick = onClick).padding(horizontal = Space.m), contentAlignment = Alignment.Center) {
         Text(text, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold)
     }
 }
