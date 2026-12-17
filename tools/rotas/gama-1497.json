@@ -1,0 +1,48 @@
+{
+ "nome": "Primeira viagem de Vasco da Gama à Índia",
+ "fonte": "en.wikipedia.org/wiki/Vasco_da_Gama (datas); coordenadas dos lugares pelo Wikidata. Trechos sem data na página ficam sem ponto.",
+ "pontos": [
+  {
+   "data": "1497-07-08",
+   "lugar": "Lisboa",
+   "lat": 38.708,
+   "lon": -9.139,
+   "aprox": false
+  },
+  {
+   "data": "1498-03-02",
+   "lugar": "Ilha de Moçambique",
+   "lat": -15.037,
+   "lon": 40.733,
+   "aprox": false
+  },
+  {
+   "data": "1498-04-07",
+   "lugar": "Mombaça",
+   "lat": -4.05,
+   "lon": 39.667,
+   "aprox": false
+  },
+  {
+   "data": "1498-04-14",
+   "lugar": "Melinde",
+   "lat": -3.219,
+   "lon": 40.117,
+   "aprox": false
+  },
+  {
+   "data": "1498-05-20",
+   "lugar": "Calecute (Kappadu)",
+   "lat": 11.248,
+   "lon": 75.78,
+   "aprox": true
+  },
+  {
+   "data": "1499-08-29",
+   "lugar": "Lisboa (chegada de Gama; Barros)",
+   "lat": 38.708,
+   "lon": -9.139,
+   "aprox": false
+  }
+ ]
+}
