@@ -376,12 +376,10 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
 
     fun pauseAutoRotate(ms: Long) { autoResumeAt = System.currentTimeMillis() + ms }
 
-    fun followTo(lon: Double, lat: Double) = flyTo(lon, lat, fly?.z1 ?: cam.zoom, 400, jump = false)
-
-    fun flyTo(lon: Double, lat: Double, zoom: Double, durMs: Long? = null, jump: Boolean = true) {
+    fun flyTo(lon: Double, lat: Double, zoom: Double, durMs: Long? = null) {
         val dist = angularDistance(cam.lon0, cam.lat0, lon, lat)
         val t0 = System.nanoTime() / 1_000_000
-        fly = Fly(t0, durMs ?: min(1500.0, 600 + dist * 420).toLong(), cam.lon0, cam.lat0, lon, lat, cam.zoom, zoom, if (jump) min(0.45, dist / PI * 0.7) else 0.0)
+        fly = Fly(t0, durMs ?: min(1500.0, 600 + dist * 420).toLong(), cam.lon0, cam.lat0, lon, lat, cam.zoom, zoom, min(0.45, dist / PI * 0.7))
         inertiaVx = 0.0; inertiaVy = 0.0
         pauseAutoRotate(5000)
         kick()

@@ -217,11 +217,6 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         host.redraw()
     }
     LaunchedEffect(model.split) { host.renderer.split = model.split; host.redraw() }
-    // a followed territory: the globe goes with it
-    LaunchedEffect(model.year, model.follow) {
-        val to = model.followTarget() ?: return@LaunchedEffect
-        if (angularDistance(host.cam.lon0, host.cam.lat0, to[0], to[1]) > 0.02) host.followTo(to[0], to[1])
-    }
     LaunchedEffect(topY, bottomY) { host.setInsets(topY, bottomY) }
     // the globe is drawn again when the high resolution photo arrives or goes
     LaunchedEffect(SatHd.state) { host.redraw() }

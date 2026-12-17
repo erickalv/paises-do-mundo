@@ -418,7 +418,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
-    fun closeCard() { picks.clear(); follow = null; picksVersion++; styleVersion++ }
+    fun closeCard() { picks.clear(); picksVersion++; styleVersion++ }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())
@@ -617,61 +617,25 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val known get() = name.isNotEmpty() && name != UNKNOWN
         /** second line of the title: the period of the name, or when an unknown place first shows up */
         var period: String? = null
-        /** where its name sits on the map of the year (a followed territory moves away from the tapped point) */
-        var at: DoubleArray? = null
     }
 
 
-    private val pickCache = HashMap<Triple<Int, Int, Pair<DoubleArray, String>?>, List<Pair<DoubleArray, Picked>>>()
+    private val pickCache = HashMap<Pair<Int, Int>, List<Pair<DoubleArray, Picked>>>()
 
     /** The selected units in year [y], one per unit (first tap point wins), with the point where each was tapped. */
     fun picked(y: Int = year): List<Pair<DoubleArray, Picked>> {
-        val key = Triple(y, picksVersion, follow)
+        val key = y to picksVersion
         pickCache[key]?.let { return it }
         val out = ArrayList<Pair<DoubleArray, Picked>>()
         for (p in picks) {
-            val byName = if (p === follow?.first) unitNamed(follow!!.second, p, y) else null
-            val pk = byName ?: unitAt(p[0], p[1], p[2].toInt(), y) ?: continue
-            val same = out.indexOfFirst { it.second.code == pk.code && it.second.name == pk.name }
-            if (same >= 0 && p !== follow?.first) continue
-            if (same >= 0) out.removeAt(same)
-            pk.period = if (byName == null) periodText(p, pk, y) else null
-            out += p to pk
+            val pk = unitAt(p[0], p[1], p[2].toInt(), y) ?: continue
+            if (out.none { it.second.code == pk.code && it.second.name == pk.name }) { pk.period = periodText(p, pk, y); out += p to pk }
         }
         if (pickCache.size >= 4) pickCache.clear()
         pickCache[key] = out
         return out
     }
 
-    private fun resolve(p: DoubleArray, y: Int): Picked? =
-        (if (p === follow?.first) unitNamed(follow!!.second, p, y) else null) ?: unitAt(p[0], p[1], p[2].toInt(), y)
-
-    /** peoples and unnamed lands repeat their names all over the map: they cannot be followed */
-    fun canFollow(name: String) = !GENERIC.containsMatchIn(name)
-
-    // ---------- follow a territory ----------
-    /** the tapped point being followed and the name followed: that name wherever it goes on the map, and in the years
-     *  without it whoever holds the tapped point */
-    var follow by mutableStateOf<Pair<DoubleArray, String>?>(null)
-        private set
-    fun toggleFollow(p: DoubleArray, name: String) {
-        follow = if (follow?.first === p) null else p to name.substringBefore(" (")
-        picksVersion++; styleVersion++
-    }
-    /** where the camera goes for the followed territory in the current year */
-    fun followTarget(): DoubleArray? {
-        val f = follow ?: return null
-        if (picks.none { it === f.first }) { follow = null; return null }
-        return picked().firstOrNull { it.first === f.first }?.second?.at
-    }
-    private fun unitNamed(name: String, near: DoubleArray, y: Int): Picked? {
-        val info = data.yearInfo(y)
-        val used = (info.snapMap ?: info.unitOfPiece).toHashSet()
-        val u = info.units.filterIndexed { i, u -> i in used && u.name.substringBefore(" (") == name }
-            .minByOrNull { angularDistance(it.lon, it.lat, near[0], near[1]) } ?: return null
-        val pieces = if (info.snap >= 0) emptySet() else info.unitOfPiece.indices.filter { info.unitOfPiece[it] == u.code }.toSet()
-        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), u.code, pieces).also { it.at = doubleArrayOf(u.lon, u.lat) }
-    }
 
     // ---------- compare two years ----------
     /** the year frozen on the left of the curtain; the ruler moves the right side */
@@ -722,13 +686,13 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val code = info.snapMap!!.getOrElse(su) { -1 }
             val u = info.units.getOrNull(code)
             return if (u == null || u.name.isEmpty()) Picked(UNKNOWN, "blank", null, code, emptySet())
-            else Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, emptySet()).also { it.at = doubleArrayOf(u.lon, u.lat) }
+            else Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, emptySet())
         }
         if (piece < 0) return null
         val code = info.unitOfPiece.getOrElse(piece) { -1 }
         val u = info.units.getOrNull(code) ?: return null
         val pieces = info.unitOfPiece.indices.filter { info.unitOfPiece[it] == code }.toSet()
-        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, pieces).also { if (follow != null) it.at = doubleArrayOf(u.lon, u.lat) }
+        return Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, pieces)
     }
 
     /** Years of the History ruler grouped in steps that show the same map: one per era before 1946, one per year after. */
@@ -842,9 +806,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         else {
             val now = unitAt(at[0], at[1], piece)
             // tapping a selected unit again unselects it (every tap that falls on it); otherwise it is added
-            val same = picks.filter { p -> resolve(p, year).let { it != null && now != null && it.code == now.code && it.name == now.name } }
+            val same = picks.filter { p -> unitAt(p[0], p[1], p[2].toInt(), year).let { it != null && now != null && it.code == now.code && it.name == now.name } }
             if (same.isNotEmpty()) picks.removeAll(same.toSet())
-            else { picks += doubleArrayOf(at[0], at[1], piece.toDouble()); follow = null }   // a new choice ends the following
+            else picks += doubleArrayOf(at[0], at[1], piece.toDouble())
         }
         picksVersion++
         styleVersion++
@@ -1036,17 +1000,15 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History: the names on the map of year [y] */
     fun historyLabels(y: Int): List<LabelItem> {
         // asked for on every frame of the globe: built again only when the year, the selection or the switch change
-        val key = listOf(y, picksVersion, histLabels, follow)
+        val key = listOf(y, picksVersion, histLabels)
         labelCache[key]?.let { return it }
         val info = data.yearInfo(y)
         val out = ArrayList<LabelItem>()
         val pks = picked(y)
-        // a selected unit's title moves to where it was tapped (and comes back when it is unselected); a followed one
-        // takes the title with it
+        // a selected unit's title moves to where it was tapped (and comes back when it is unselected)
         pks.forEachIndexed { i, (p, pk) ->
-            val at = pk.at?.takeIf { p === follow?.first } ?: p
             // the card says the rest: the label on the globe is only the name
-            out += LabelItem("pick$i", splitName(pk.name).first, pk.flag, at[0], at[1], 0.0, true, top = true, missed = false)
+            out += LabelItem("pick$i", splitName(pk.name).first, pk.flag, p[0], p[1], 0.0, true, top = true, missed = false)
         }
         val pickedCodes = pks.map { it.second.code }.toSet()
         if (histLabels) info.units.filterIndexed { i, u -> u.name.isNotEmpty() && i !in pickedCodes }

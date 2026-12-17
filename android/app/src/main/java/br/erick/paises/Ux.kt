@@ -377,11 +377,6 @@ fun PlaceCard(model: AppModel) {
                 Text(base, color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis, lineHeight = 21.sp)
                 if (note != null) Text(note, color = Muted, fontSize = Type.caption, lineHeight = 15.sp)
             }
-            val on = model.follow?.first === point
-            if (on || pk.known && model.canFollow(pk.name)) {
-                SmallButton(if (on) "Seguindo" else "Seguir") { model.toggleFollow(point, pk.name) }
-                Spacer(Modifier.width(Space.xs))
-            }
             SmallButton(if (more) "Menos" else "Mais") { more = !more }
             Spacer(Modifier.width(Space.xs))
             IconAction("Fechar", { model.closeCard() }) { close(it) }
