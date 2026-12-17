@@ -18,6 +18,60 @@
 "p": 57
 },
 {
+"n": "Batalha de Chengpu",
+"y": -631,
+"lat": 34.671,
+"lon": 114.529,
+"k": "mil",
+"w": "pt:Batalha de Chengpu",
+"p": 17
+},
+{
+"n": "Batalha de Nínive",
+"y": -611,
+"lat": 36.359,
+"lon": 43.153,
+"k": "mil",
+"w": "pt:Batalha de Nínive (612 a.C.)",
+"p": 24
+},
+{
+"n": "Batalha de Megido (609 a.C.)",
+"y": -608,
+"lat": 32.583,
+"lon": 35.183,
+"k": "mil",
+"w": "pt:Batalha de Megido (609 a.C.)",
+"p": 28
+},
+{
+"n": "Batalha de Carquemis",
+"y": -604,
+"lat": 36.83,
+"lon": 38.015,
+"k": "mil",
+"w": "pt:Batalha de Carquemis",
+"p": 29
+},
+{
+"n": "Batalha de Ptéria",
+"y": -546,
+"lat": 39.917,
+"lon": 35.333,
+"k": "mil",
+"w": "pt:Batalha de Ptéria",
+"p": 24
+},
+{
+"n": "Batalha do Lago Regilo",
+"y": -496,
+"lat": 41.882,
+"lon": 12.697,
+"k": "mil",
+"w": "pt:Batalha do Lago Regilo",
+"p": 24
+},
+{
 "n": "Batalha de Maratona",
 "y": -490,
 "lat": 38.118,
@@ -65,6 +119,69 @@
 "p": 38
 },
 {
+"n": "Batalha de Hímera",
+"y": -479,
+"lat": 37.972,
+"lon": 13.811,
+"k": "mil",
+"w": "pt:Batalha de Hímera (480 a.C.)",
+"p": 26
+},
+{
+"n": "Batalha do Crêmera",
+"y": -476,
+"lat": 42.029,
+"lon": 12.425,
+"k": "mil",
+"w": "pt:Batalha do Crêmera",
+"p": 16
+},
+{
+"n": "Batalha de Enofita",
+"y": -456,
+"lat": 38.3,
+"lon": 23.633,
+"k": "mil",
+"w": "pt:Batalha de Enófita",
+"p": 15
+},
+{
+"n": "Batalha de Coroneia",
+"y": -446,
+"lat": 38.35,
+"lon": 22.967,
+"k": "mil",
+"w": "pt:Batalha de Coroneia (447 a.C.)",
+"p": 19
+},
+{
+"n": "Batalha de Esfactéria",
+"y": -424,
+"lat": 36.93,
+"lon": 21.666,
+"k": "mil",
+"w": "pt:Batalha de Esfactéria",
+"p": 21
+},
+{
+"n": "Batalha de Délio",
+"y": -423,
+"lat": 38.348,
+"lon": 23.649,
+"k": "mil",
+"w": "pt:Batalha de Délio",
+"p": 22
+},
+{
+"n": "Batalha de Anfípolis",
+"y": -421,
+"lat": 40.824,
+"lon": 23.847,
+"k": "mil",
+"w": "pt:Batalha de Anfípolis",
+"p": 21
+},
+{
 "n": "Golpe ateniense de 411 a.C.",
 "y": -411,
 "lat": 37.984,
@@ -73,6 +190,78 @@
 "w": "pt:Golpe ateniense de 411 a.C.",
 "p": 22,
 "pl": "Atenas"
+},
+{
+"n": "Batalha de Cinossema",
+"y": -410,
+"lat": 40.142,
+"lon": 26.388,
+"k": "mil",
+"w": "pt:Batalha de Cinossema",
+"p": 13
+},
+{
+"n": "Batalha de Selino",
+"y": -408,
+"lat": 37.584,
+"lon": 12.825,
+"k": "mil",
+"w": "pt:Batalha de Selino",
+"p": 14
+},
+{
+"n": "Batalha de Egospótamos",
+"y": -404,
+"lat": 40.25,
+"lon": 26.55,
+"k": "mil",
+"w": "pt:Batalha de Egospótamo",
+"p": 33
+},
+{
+"n": "Batalha de Cunaxa",
+"y": -400,
+"lat": 33.325,
+"lon": 44.08,
+"k": "mil",
+"w": "pt:Batalha de Cunaxa",
+"p": 32
+},
+{
+"n": "Batalha de Haliarto",
+"y": -394,
+"lat": 38.379,
+"lon": 23.088,
+"k": "mil",
+"w": "pt:Batalha de Haliarto",
+"p": 15
+},
+{
+"n": "Batalha de Cnido",
+"y": -393,
+"lat": 36.686,
+"lon": 27.375,
+"k": "mil",
+"w": "pt:Batalha de Cnido",
+"p": 21
+},
+{
+"n": "Batalha de Nemeia",
+"y": -393,
+"lat": 37.809,
+"lon": 22.71,
+"k": "mil",
+"w": "pt:Batalha de Nemeia",
+"p": 17
+},
+{
+"n": "Batalha de Lequeo",
+"y": -390,
+"lat": 37.934,
+"lon": 22.884,
+"k": "mil",
+"w": "pt:Batalha de Lequeu",
+"p": 18
 },
 {
 "n": "Paz de Antálcidas",
@@ -85,6 +274,15 @@
 "pl": "Susa"
 },
 {
+"n": "Batalha de Tegira",
+"y": -374,
+"lat": 38.534,
+"lon": 22.958,
+"k": "mil",
+"w": "pt:Batalha de Tegira",
+"p": 15
+},
+{
 "n": "Batalha de Leuctra",
 "y": -371,
 "lat": 38.266,
@@ -92,6 +290,15 @@
 "k": "mil",
 "w": "pt:Batalha de Leuctra",
 "p": 40
+},
+{
+"n": "Batalha de Mantineia",
+"y": -361,
+"lat": 37.6,
+"lon": 22.4,
+"k": "mil",
+"w": "pt:Batalha de Mantineia (362 a.C.)",
+"p": 24
 },
 {
 "n": "Batalha de Queroneia",
@@ -151,6 +358,51 @@
 "pl": "Babilónia"
 },
 {
+"n": "Batalha de Crannon",
+"y": -321,
+"lat": 39.517,
+"lon": 22.35,
+"k": "mil",
+"w": "pt:Batalha de Cranão",
+"p": 16
+},
+{
+"n": "Batalha das Forcas Caudinas",
+"y": -320,
+"lat": 41.15,
+"lon": 14.533,
+"k": "mil",
+"w": "pt:Batalha das Forcas Caudinas",
+"p": 24
+},
+{
+"n": "Batalha de Lautulas",
+"y": -314,
+"lat": 41.283,
+"lon": 13.25,
+"k": "mil",
+"w": "pt:Batalha de Láutulas",
+"p": 16
+},
+{
+"n": "Batalha do Lago Vadimo",
+"y": -309,
+"lat": 42.484,
+"lon": 12.323,
+"k": "mil",
+"w": "pt:Batalha do Lago Vadimo (310 a.C.)",
+"p": 16
+},
+{
+"n": "Batalha de Boviano",
+"y": -304,
+"lat": 41.483,
+"lon": 14.467,
+"k": "mil",
+"w": "pt:Batalha de Boviano",
+"p": 13
+},
+{
 "n": "Batalha de Ipso",
 "y": -301,
 "lat": 38.95,
@@ -159,6 +411,87 @@
 "w": "pt:Batalha de Ipso",
 "p": 36,
 "pl": "Turquia"
+},
+{
+"n": "Batalha de Camerino",
+"y": -294,
+"lat": 43.14,
+"lon": 13.069,
+"k": "mil",
+"w": "pt:Batalha de Camerino",
+"p": 11
+},
+{
+"n": "Batalha de Sentino",
+"y": -294,
+"lat": 43.416,
+"lon": 12.854,
+"k": "mil",
+"w": "pt:Batalha de Sentino",
+"p": 24
+},
+{
+"n": "Batalha de Arrécio",
+"y": -282,
+"lat": 43.463,
+"lon": 11.883,
+"k": "mil",
+"w": "pt:Batalha de Arrécio",
+"p": 15
+},
+{
+"n": "Batalha do Lago Vadimo",
+"y": -282,
+"lat": 42.484,
+"lon": 12.323,
+"k": "mil",
+"w": "pt:Batalha do Lago Vadimo (283 a.C.)",
+"p": 14
+},
+{
+"n": "Batalha de Benevento",
+"y": -274,
+"lat": 41.133,
+"lon": 14.783,
+"k": "mil",
+"w": "pt:Batalha de Benevento (275 a.C.)",
+"p": 31
+},
+{
+"n": "Batalha de Messana",
+"y": -263,
+"lat": 38.18,
+"lon": 15.561,
+"k": "mil",
+"w": "pt:Batalha de Messana",
+"p": 21
+},
+{
+"n": "Batalha de Mylae",
+"y": -259,
+"lat": 38.217,
+"lon": 15.233,
+"k": "mil",
+"w": "pt:Batalha de Milas",
+"p": 29
+},
+{
+"n": "Batalha do Cabo Ecnomo",
+"y": -255,
+"lat": 37.05,
+"lon": 13.9,
+"k": "mil",
+"w": "pt:Batalha do Cabo Ecnomo",
+"p": 32
+},
+{
+"n": "Batalha de Panormo",
+"y": -250,
+"lat": 38.117,
+"lon": 13.367,
+"k": "mil",
+"w": "pt:Batalha de Panormo (250 a.C.)",
+"p": 19
 },
 {
 "n": "Guerra dos Mercenários",
@@ -171,6 +504,33 @@
 "pl": "Cartago"
 },
 {
+"n": "Batalha das Ilhas Égadas",
+"y": -240,
+"lat": 37.967,
+"lon": 12.2,
+"k": "mil",
+"w": "pt:Batalha das Ilhas Égadas",
+"p": 28
+},
+{
+"n": "Batalha de Fésulas",
+"y": -224,
+"lat": 43.46,
+"lon": 12.386,
+"k": "mil",
+"w": "pt:Batalha de Fésulas (225 a.C.)",
+"p": 9
+},
+{
+"n": "Batalha de Telamão",
+"y": -224,
+"lat": 42.555,
+"lon": 11.133,
+"k": "mil",
+"w": "pt:Batalha de Telamão",
+"p": 22
+},
+{
 "n": "Unificação da China pelos Qin",
 "y": -221,
 "lat": 34.33,
@@ -178,6 +538,15 @@
 "k": "pol",
 "w": "pt:Guerras de unificação da China",
 "p": 20
+},
+{
+"n": "Batalha de Clastídio",
+"y": -221,
+"lat": 45.017,
+"lon": 9.133,
+"k": "mil",
+"w": "pt:Batalha de Clastídio",
+"p": 14
 },
 {
 "n": "Batalha do Trébia",
@@ -209,6 +578,141 @@
 "p": 66
 },
 {
+"n": "Batalha de Ráfia",
+"y": -216,
+"lat": 31.289,
+"lon": 34.252,
+"k": "mil",
+"w": "pt:Batalha de Ráfia",
+"p": 29
+},
+{
+"n": "Batalha do rio Ebro",
+"y": -216,
+"lat": 40.72,
+"lon": 0.863,
+"k": "mil",
+"w": "pt:Batalha do rio Ebro",
+"p": 17
+},
+{
+"n": "Batalha de Nola",
+"y": -215,
+"lat": 40.926,
+"lon": 14.527,
+"k": "mil",
+"w": "pt:Batalha de Nola (216 a.C.)",
+"p": 17
+},
+{
+"n": "Batalha de Nola",
+"y": -214,
+"lat": 40.926,
+"lon": 14.527,
+"k": "mil",
+"w": "pt:Batalha de Nola (215 a.C.)",
+"p": 16
+},
+{
+"n": "Batalha de Benevento",
+"y": -213,
+"lat": 41.133,
+"lon": 14.783,
+"k": "mil",
+"w": "pt:Batalha de Benevento (214 a.C.)",
+"p": 14
+},
+{
+"n": "Batalha de Cápua",
+"y": -211,
+"lat": 41.083,
+"lon": 14.25,
+"k": "mil",
+"w": "pt:Batalha de Cápua (212 a.C.)",
+"p": 15
+},
+{
+"n": "Batalha do Silaro",
+"y": -211,
+"lat": 40.482,
+"lon": 14.943,
+"k": "mil",
+"w": "pt:Batalha do Silaro",
+"p": 18
+},
+{
+"n": "Batalha de Cápua",
+"y": -210,
+"lat": 41.083,
+"lon": 14.25,
+"k": "mil",
+"w": "pt:Batalha de Cápua (211 a.C.)",
+"p": 16
+},
+{
+"n": "Batalha do Bétis Superior",
+"y": -210,
+"lat": 36.783,
+"lon": -6.35,
+"k": "mil",
+"w": "pt:Batalha do Bétis Superior",
+"p": 21
+},
+{
+"n": "Batalha de Nova Cartago",
+"y": -208,
+"lat": 37.6,
+"lon": -0.983,
+"k": "mil",
+"w": "pt:Batalha de Nova Cartago (209 a.C.)",
+"p": 21
+},
+{
+"n": "Batalha de Grumentum",
+"y": -206,
+"lat": 40.284,
+"lon": 15.906,
+"k": "mil",
+"w": "pt:Batalha de Grumento",
+"p": 17
+},
+{
+"n": "Batalha de Mantineia",
+"y": -206,
+"lat": 37.6,
+"lon": 22.4,
+"k": "mil",
+"w": "pt:Batalha de Mantineia (207 a.C.)",
+"p": 14
+},
+{
+"n": "Batalha do Metauro",
+"y": -206,
+"lat": 43.782,
+"lon": 13.015,
+"k": "mil",
+"w": "pt:Batalha do Metauro",
+"p": 28
+},
+{
+"n": "Batalha de Ilipa",
+"y": -205,
+"lat": 37.549,
+"lon": -5.936,
+"k": "mil",
+"w": "pt:Batalha de Ilipa",
+"p": 27
+},
+{
+"n": "Batalha de Crotona",
+"y": -203,
+"lat": 39.083,
+"lon": 17.117,
+"k": "mil",
+"w": "pt:Batalha de Crotona",
+"p": 16
+},
+{
 "n": "Batalha de Zama",
 "y": -202,
 "lat": 36.299,
@@ -216,6 +720,24 @@
 "k": "mil",
 "w": "pt:Batalha de Zama",
 "p": 56
+},
+{
+"n": "Batalha de Lade (201 a.C.)",
+"y": -200,
+"lat": 37.53,
+"lon": 27.278,
+"k": "mil",
+"w": "pt:Batalha de Lade (201 a.C.)",
+"p": 11
+},
+{
+"n": "Batalha de Cremona",
+"y": -199,
+"lat": 45.133,
+"lon": 10.033,
+"k": "mil",
+"w": "pt:Batalha de Cremona (200 a.C.)",
+"p": 11
 },
 {
 "n": "Batalha de Cinoscéfalos",
@@ -228,6 +750,24 @@
 "pl": "Grécia"
 },
 {
+"n": "Batalha do Aoo",
+"y": -197,
+"lat": 40.643,
+"lon": 19.317,
+"k": "mil",
+"w": "pt:Batalha do Aoo (198 a.C.)",
+"p": 14
+},
+{
+"n": "Batalha de Mutina",
+"y": -192,
+"lat": 44.65,
+"lon": 10.933,
+"k": "mil",
+"w": "pt:Batalha de Mutina (193 a.C.)",
+"p": 8
+},
+{
 "n": "Batalha de Magnésia",
 "y": -190,
 "lat": 38.612,
@@ -236,6 +776,24 @@
 "w": "pt:Batalha de Magnésia",
 "p": 35,
 "pl": "Manisa"
+},
+{
+"n": "Batalha de Termópilas",
+"y": -190,
+"lat": 38.8,
+"lon": 22.533,
+"k": "mil",
+"w": "pt:Batalha de Termópilas (191 a.C.)",
+"p": 24
+},
+{
+"n": "Batalha do Eurimedonte",
+"y": -189,
+"lat": 36.83,
+"lon": 31.173,
+"k": "mil",
+"w": "pt:Batalha do Eurimedonte (190 a.C.)",
+"p": 18
 },
 {
 "n": "Tratado de Apameia",
@@ -267,6 +825,15 @@
 "p": 26
 },
 {
+"n": "Batalha de Corinto",
+"y": -145,
+"lat": 37.905,
+"lon": 22.88,
+"k": "mil",
+"w": "pt:Batalha de Corinto (146 a.C.)",
+"p": 24
+},
+{
 "n": "Primeira Guerra Servil",
 "y": -135,
 "lat": 38.116,
@@ -277,6 +844,159 @@
 "pl": "Sicília"
 },
 {
+"n": "Batalha de Sutul",
+"y": -109,
+"lat": 36.467,
+"lon": 7.433,
+"k": "mil",
+"w": "pt:Batalha de Sutul",
+"p": 9
+},
+{
+"n": "Batalha do Mutul",
+"y": -107,
+"lat": 36.291,
+"lon": 8.675,
+"k": "mil",
+"w": "pt:Batalha do Mutul",
+"p": 11
+},
+{
+"n": "Batalha de Arausio",
+"y": -104,
+"lat": 44.138,
+"lon": 4.809,
+"k": "mil",
+"w": "pt:Batalha de Aráusio",
+"p": 29
+},
+{
+"n": "Batalha de Aquae Sextiae",
+"y": -101,
+"lat": 43.531,
+"lon": 5.454,
+"k": "mil",
+"w": "pt:Batalha de Águas Sêxtias",
+"p": 25
+},
+{
+"n": "Batalha de Vercelas",
+"y": -100,
+"lat": 45.317,
+"lon": 8.417,
+"k": "mil",
+"w": "pt:Batalha de Vercelas",
+"p": 25
+},
+{
+"n": "Batalha de Ásculo",
+"y": -88,
+"lat": 41.995,
+"lon": 13.547,
+"k": "mil",
+"w": "pt:Batalha de Ásculo (89 a.C.)",
+"p": 12
+},
+{
+"n": "Batalha do Lago Fucino",
+"y": -88,
+"lat": 41.995,
+"lon": 13.547,
+"k": "mil",
+"w": "pt:Batalha do Lago Fucino",
+"p": 10
+},
+{
+"n": "Batalha de Orcômeno",
+"y": -85,
+"lat": 38.48,
+"lon": 22.98,
+"k": "mil",
+"w": "pt:Batalha de Orcômeno",
+"p": 15
+},
+{
+"n": "Batalha de Queroneia",
+"y": -85,
+"lat": 38.501,
+"lon": 22.864,
+"k": "mil",
+"w": "pt:Batalha de Queroneia (86 a.C.)",
+"p": 23
+},
+{
+"n": "Batalha de Tênedos",
+"y": -85,
+"lat": 39.817,
+"lon": 26.05,
+"k": "mil",
+"w": "pt:Batalha de Tênedos (85 a.C.)",
+"p": 10
+},
+{
+"n": "Batalha da Porta Colina",
+"y": -81,
+"lat": 41.907,
+"lon": 12.499,
+"k": "mil",
+"w": "pt:Batalha da Porta Colina (82 a.C.)",
+"p": 17
+},
+{
+"n": "Batalha de Calcedónia",
+"y": -73,
+"lat": 40.983,
+"lon": 29.033,
+"k": "mil",
+"w": "pt:Batalha de Calcedônia (74 a.C.)",
+"p": 9
+},
+{
+"n": "Cerco de Cízico",
+"y": -72,
+"lat": 40.4,
+"lon": 27.8,
+"k": "mil",
+"w": "pt:Cerco de Cízico",
+"p": 10
+},
+{
+"n": "Batalha de Cabira",
+"y": -71,
+"lat": 40.583,
+"lon": 36.967,
+"k": "mil",
+"w": "pt:Batalha de Cabira",
+"p": 11
+},
+{
+"n": "Batalha de Tigranocerta",
+"y": -68,
+"lat": 38.142,
+"lon": 41.001,
+"k": "mil",
+"w": "pt:Batalha de Tigranocerta",
+"p": 26
+},
+{
+"n": "Batalha de Artaxata",
+"y": -67,
+"lat": 39.885,
+"lon": 44.576,
+"k": "mil",
+"w": "pt:Batalha de Artaxata",
+"p": 19
+},
+{
+"n": "Batalha de Zela",
+"y": -66,
+"lat": 40.3,
+"lon": 35.883,
+"k": "mil",
+"w": "pt:Batalha de Zela (67 a.C.)",
+"p": 8
+},
+{
 "n": "Segunda Conspiração Catilinária",
 "y": -63,
 "lat": 41.892,
@@ -285,6 +1005,33 @@
 "w": "pt:Segunda Conspiração Catilinária",
 "p": 28,
 "pl": "Roma Antiga"
+},
+{
+"n": "Batalha de Arar",
+"y": -57,
+"lat": 45.727,
+"lon": 4.818,
+"k": "mil",
+"w": "pt:Batalha de Arar",
+"p": 22
+},
+{
+"n": "Batalha de Bibracte",
+"y": -57,
+"lat": 46.917,
+"lon": 4.033,
+"k": "mil",
+"w": "pt:Batalha de Bibracte",
+"p": 26
+},
+{
+"n": "Batalha do Golfo de Morbihan",
+"y": -55,
+"lat": 47.5,
+"lon": -2.867,
+"k": "mil",
+"w": "pt:Batalha do Golfo de Morbihan",
+"p": 13
 },
 {
 "n": "Batalha de Carras",
@@ -316,6 +1063,60 @@
 "pl": "Grécia"
 },
 {
+"n": "Batalha de Útica",
+"y": -48,
+"lat": 37.058,
+"lon": 10.063,
+"k": "mil",
+"w": "pt:Batalha de Útica (49 a.C.)",
+"p": 10
+},
+{
+"n": "Batalha do rio Bagradas",
+"y": -48,
+"lat": 36.88,
+"lon": 9.965,
+"k": "mil",
+"w": "pt:Batalha do rio Bagradas (49 a.C.)",
+"p": 13
+},
+{
+"n": "Batalha de Nicópolis",
+"y": -47,
+"lat": 40.3,
+"lon": 37.833,
+"k": "mil",
+"w": "pt:Batalha de Nicópolis (48 a.C.)",
+"p": 11
+},
+{
+"n": "Batalha de Zela",
+"y": -46,
+"lat": 40.3,
+"lon": 35.883,
+"k": "mil",
+"w": "pt:Batalha de Zela (47 a.C.)",
+"p": 27
+},
+{
+"n": "Batalha do Nilo",
+"y": -46,
+"lat": 30.9,
+"lon": 31.117,
+"k": "mil",
+"w": "pt:Batalha do Nilo (47 a.C.)",
+"p": 16
+},
+{
+"n": "Batalha de Tapso",
+"y": -45,
+"lat": 35.624,
+"lon": 11.048,
+"k": "mil",
+"w": "pt:Batalha de Tapso",
+"p": 31
+},
+{
 "n": "Assassinato de Júlio César",
 "y": -44,
 "lat": 41.895,
@@ -333,6 +1134,24 @@
 "w": "pt:Batalha de Filipos",
 "p": 38,
 "pl": "Grécia"
+},
+{
+"n": "Batalha do Monte Gíndaro",
+"y": -37,
+"lat": 36.395,
+"lon": 36.689,
+"k": "mil",
+"w": "pt:Batalha do Monte Gíndaro",
+"p": 14
+},
+{
+"n": "Batalha de Nauloco",
+"y": -35,
+"lat": 38.25,
+"lon": 15.65,
+"k": "mil",
+"w": "pt:Batalha de Nauloco",
+"p": 19
 },
 {
 "n": "Batalha de Áccio",
@@ -354,6 +1173,33 @@
 "pl": "Alemanha"
 },
 {
+"n": "Batalha de Kunyang",
+"y": 23,
+"lat": 33.627,
+"lon": 113.357,
+"k": "mil",
+"w": "pt:Batalha de Kunyang",
+"p": 12
+},
+{
+"n": "Batalha do Medway",
+"y": 43,
+"lat": 51.44,
+"lon": 0.742,
+"k": "mil",
+"w": "pt:Batalha do Medway",
+"p": 18
+},
+{
+"n": "Batalha de Caer Caradoc",
+"y": 50,
+"lat": 52.553,
+"lon": -2.773,
+"k": "mil",
+"w": "pt:Batalha de Caer Caradoc",
+"p": 10
+},
+{
 "n": "Erupção do Vesúvio (Pompeia)",
 "y": 79,
 "lat": 40.821,
@@ -361,6 +1207,24 @@
 "k": "dis",
 "w": "pt:Erupção do Vesúvio em 79",
 "p": 37
+},
+{
+"n": "Batalha de Monte Gráupio",
+"y": 84,
+"lat": 56.917,
+"lon": -3.0,
+"k": "mil",
+"w": "pt:Batalha de Monte Gráupio",
+"p": 31
+},
+{
+"n": "Segunda Batalha de Tapas",
+"y": 101,
+"lat": 45.506,
+"lon": 22.725,
+"k": "mil",
+"w": "pt:Segunda Batalha de Tapas",
+"p": 15
 },
 {
 "n": "Terceira guerra judaico-romana",
@@ -383,6 +1247,42 @@
 "pl": "Dinastia Han"
 },
 {
+"n": "Batalha de Cízico",
+"y": 193,
+"lat": 40.38,
+"lon": 27.89,
+"k": "mil",
+"w": "pt:Batalha de Cízico (193)",
+"p": 11
+},
+{
+"n": "Batalha de Isso",
+"y": 194,
+"lat": 36.838,
+"lon": 36.164,
+"k": "mil",
+"w": "pt:Batalha de Isso (194)",
+"p": 16
+},
+{
+"n": "Batalha de Lugdunum",
+"y": 197,
+"lat": 45.76,
+"lon": 4.85,
+"k": "mil",
+"w": "pt:Batalha de Lugduno",
+"p": 22
+},
+{
+"n": "Batalha de Guandu",
+"y": 200,
+"lat": 34.907,
+"lon": 114.62,
+"k": "mil",
+"w": "pt:Batalha de Guandu",
+"p": 25
+},
+{
 "n": "Batalha dos Penhascos Vermelhos",
 "y": 208,
 "lat": 29.87,
@@ -390,6 +1290,24 @@
 "k": "mil",
 "w": "pt:Batalha dos Penhascos Vermelhos",
 "p": 36
+},
+{
+"n": "Batalha de Resena",
+"y": 243,
+"lat": 36.85,
+"lon": 40.067,
+"k": "mil",
+"w": "pt:Batalha de Resena",
+"p": 16
+},
+{
+"n": "Batalha de Misiche",
+"y": 244,
+"lat": 33.364,
+"lon": 43.797,
+"k": "mil",
+"w": "pt:Batalha de Misique",
+"p": 15
 },
 {
 "n": "Batalha de Edessa",
@@ -402,6 +1320,42 @@
 "pl": "Edessa"
 },
 {
+"n": "Batalha do Lago Benaco",
+"y": 268,
+"lat": 45.581,
+"lon": 10.621,
+"k": "mil",
+"w": "pt:Batalha do Lago Benaco",
+"p": 16
+},
+{
+"n": "Batalha de Placência",
+"y": 271,
+"lat": 45.05,
+"lon": 9.7,
+"k": "mil",
+"w": "pt:Batalha de Placência (271)",
+"p": 14
+},
+{
+"n": "Batalha de Ticino",
+"y": 271,
+"lat": 45.183,
+"lon": 9.15,
+"k": "mil",
+"w": "pt:Batalha de Ticino (271)",
+"p": 14
+},
+{
+"n": "Batalha de Immae",
+"y": 272,
+"lat": 36.238,
+"lon": 36.569,
+"k": "mil",
+"w": "pt:Batalha de Imas",
+"p": 12
+},
+{
 "n": "Batalha da Ponte Mílvia",
 "y": 312,
 "lat": 41.936,
@@ -412,6 +1366,60 @@
 "pl": "Império Romano"
 },
 {
+"n": "Batalha de Turim",
+"y": 312,
+"lat": 45.067,
+"lon": 7.7,
+"k": "mil",
+"w": "pt:Batalha de Turim (312)",
+"p": 13
+},
+{
+"n": "Batalha de Verona",
+"y": 312,
+"lat": 45.433,
+"lon": 10.983,
+"k": "mil",
+"w": "pt:Batalha de Verona (312)",
+"p": 13
+},
+{
+"n": "Batalha de Tzíralo",
+"y": 313,
+"lat": 41.15,
+"lon": 27.8,
+"k": "mil",
+"w": "pt:Batalha de Tzíralo",
+"p": 12
+},
+{
+"n": "Batalha de Adrianópolis",
+"y": 324,
+"lat": 41.67,
+"lon": 26.525,
+"k": "mil",
+"w": "pt:Batalha de Adrianópolis (324)",
+"p": 28
+},
+{
+"n": "Batalha de Crisópolis",
+"y": 324,
+"lat": 41.015,
+"lon": 29.03,
+"k": "mil",
+"w": "pt:Batalha de Crisópolis",
+"p": 24
+},
+{
+"n": "Batalha do Helesponto",
+"y": 324,
+"lat": 40.2,
+"lon": 26.4,
+"k": "mil",
+"w": "pt:Batalha do Helesponto",
+"p": 19
+},
+{
 "n": "Concílio de Niceia",
 "y": 325,
 "lat": 40.43,
@@ -419,6 +1427,33 @@
 "k": "",
 "w": "pt:Primeiro Concílio de Niceia",
 "p": 81
+},
+{
+"n": "Batalha de Mursa Major",
+"y": 351,
+"lat": 45.56,
+"lon": 18.67,
+"k": "mil",
+"w": "pt:Batalha de Mursa Maior",
+"p": 17
+},
+{
+"n": "Batalha de Monte Seleuco",
+"y": 353,
+"lat": 44.46,
+"lon": 5.736,
+"k": "mil",
+"w": "pt:Batalha de Monte Seleuco",
+"p": 15
+},
+{
+"n": "Batalha de Ctesifonte",
+"y": 363,
+"lat": 33.1,
+"lon": 44.583,
+"k": "mil",
+"w": "pt:Batalha de Ctesifonte (363)",
+"p": 17
 },
 {
 "n": "Batalha de Adrianópolis",
@@ -448,6 +1483,15 @@
 "p": 38
 },
 {
+"n": "Batalha de Ravena",
+"y": 432,
+"lat": 44.417,
+"lon": 12.2,
+"k": "mil",
+"w": "pt:Batalha de Ravena (432)",
+"p": 9
+},
+{
 "n": "Batalha dos Campos Cataláunicos",
 "y": 451,
 "lat": 49,
@@ -457,6 +1501,15 @@
 "p": 58
 },
 {
+"n": "Batalha de Bolia",
+"y": 469,
+"lat": 47.683,
+"lon": 18.05,
+"k": "mil",
+"w": "pt:Batalha de Bolia",
+"p": 11
+},
+{
 "n": "Deposição de Rômulo Augústulo, fim do Império Romano do Ocidente",
 "y": 476,
 "lat": 44.42,
@@ -464,6 +1517,15 @@
 "k": "pol",
 "w": "pt:Queda do Império Romano do Ocidente",
 "p": 58
+},
+{
+"n": "Batalha de Soissons",
+"y": 486,
+"lat": 49.382,
+"lon": 3.324,
+"k": "mil",
+"w": "pt:Batalha de Soissons",
+"p": 23
 },
 {
 "n": "Batalha de Vouillé",
@@ -476,6 +1538,24 @@
 "pl": "França"
 },
 {
+"n": "Batalha de Dara",
+"y": 530,
+"lat": 37.18,
+"lon": 40.955,
+"k": "mil",
+"w": "pt:Batalha de Dara",
+"p": 29
+},
+{
+"n": "Batalha de Calínico (531)",
+"y": 531,
+"lat": 35.95,
+"lon": 39.017,
+"k": "mil",
+"w": "pt:Batalha de Calínico (531)",
+"p": 21
+},
+{
 "n": "Revolta de Nica",
 "y": 532,
 "lat": 41.012,
@@ -484,6 +1564,60 @@
 "w": "pt:Revolta de Nica",
 "p": 48,
 "pl": "Constantinopla"
+},
+{
+"n": "Batalha de Ad Decimum",
+"y": 533,
+"lat": 36.765,
+"lon": 10.225,
+"k": "mil",
+"w": "pt:Batalha de Ad Decimum",
+"p": 27
+},
+{
+"n": "Saque de Roma",
+"y": 546,
+"lat": 41.886,
+"lon": 12.509,
+"k": "mil",
+"w": "pt:Saque de Roma (546)",
+"p": 18
+},
+{
+"n": "Batalha de Tagina",
+"y": 552,
+"lat": 43.233,
+"lon": 12.783,
+"k": "mil",
+"w": "pt:Batalha de Tagina",
+"p": 27
+},
+{
+"n": "Batalha de Di Car",
+"y": 609,
+"lat": 30.108,
+"lon": 44.945,
+"k": "mil",
+"w": "pt:Batalha de Di Car",
+"p": 21
+},
+{
+"n": "Batalha de Chester",
+"y": 615,
+"lat": 53.167,
+"lon": -2.886,
+"k": "mil",
+"w": "pt:Batalha de Chester",
+"p": 17
+},
+{
+"n": "Batalha de Hulao",
+"y": 621,
+"lat": 34.844,
+"lon": 113.206,
+"k": "mil",
+"w": "pt:Batalha de Hulao",
+"p": 11
 },
 {
 "n": "Hégira de Maomé a Medina",
@@ -563,6 +1697,24 @@
 "pl": "Jordânia"
 },
 {
+"n": "Batalha de Heavenfield",
+"y": 634,
+"lat": 55.02,
+"lon": -2.1,
+"k": "mil",
+"w": "pt:Batalha de Heavenfield",
+"p": 14
+},
+{
+"n": "Cerco de Damasco",
+"y": 634,
+"lat": 33.513,
+"lon": 36.292,
+"k": "mil",
+"w": "pt:Cerco de Damasco (634)",
+"p": 27
+},
+{
 "n": "Batalha de Jarmuque",
 "y": 636,
 "lat": 32.814,
@@ -581,6 +1733,15 @@
 "p": 42
 },
 {
+"n": "Batalha de Heliópolis (640)",
+"y": 640,
+"lat": 30.129,
+"lon": 31.289,
+"k": "mil",
+"w": "pt:Batalha de Heliópolis (640)",
+"p": 18
+},
+{
 "n": "Incidente de Isshi",
 "y": 645,
 "lat": 34.473,
@@ -589,6 +1750,15 @@
 "w": "pt:Incidente de Isshi",
 "p": 17,
 "pl": "Japão"
+},
+{
+"n": "Cerco de Ansi",
+"y": 645,
+"lat": 40.781,
+"lon": 122.778,
+"k": "mil",
+"w": "pt:Cerco de Ansi",
+"p": 9
 },
 {
 "n": "Batalha do Camelo",
@@ -630,6 +1800,24 @@
 "pl": "Iraque"
 },
 {
+"n": "Batalha de Cartago",
+"y": 698,
+"lat": 36.853,
+"lon": 10.323,
+"k": "mil",
+"w": "pt:Batalha de Cartago (698)",
+"p": 16
+},
+{
+"n": "Batalha de Anquíalo",
+"y": 708,
+"lat": 42.55,
+"lon": 27.65,
+"k": "mil",
+"w": "pt:Batalha de Anquíalo (708)",
+"p": 23
+},
+{
 "n": "Batalha de Guadalete",
 "y": 711,
 "lat": 40.24,
@@ -649,6 +1837,15 @@
 "p": 45
 },
 {
+"n": "Batalha de Tolosa",
+"y": 721,
+"lat": 43.6,
+"lon": 1.45,
+"k": "mil",
+"w": "pt:Batalha de Tolosa (721)",
+"p": 31
+},
+{
 "n": "Batalha de Poitiers (Tours)",
 "y": 732,
 "lat": 46.781,
@@ -656,6 +1853,15 @@
 "k": "mil",
 "w": "pt:Batalha de Poitiers (732)",
 "p": 65
+},
+{
+"n": "Batalha de Zab",
+"y": 750,
+"lat": 35.991,
+"lon": 43.344,
+"k": "mil",
+"w": "pt:Batalha do Zabe",
+"p": 29
 },
 {
 "n": "Batalha de Talas",
@@ -677,6 +1883,15 @@
 "pl": "Quierzy"
 },
 {
+"n": "Batalha de Anquialo",
+"y": 763,
+"lat": 42.55,
+"lon": 27.65,
+"k": "mil",
+"w": "pt:Batalha de Anquíalo (763)",
+"p": 15
+},
+{
 "n": "Batalha de Roncesvales",
 "y": 778,
 "lat": 42.989,
@@ -684,6 +1899,33 @@
 "k": "mil",
 "w": "pt:Batalha de Roncesvales",
 "p": 35
+},
+{
+"n": "Batalha de Marcela",
+"y": 792,
+"lat": 42.638,
+"lon": 26.897,
+"k": "mil",
+"w": "pt:Batalha de Marcela",
+"p": 13
+},
+{
+"n": "Batalha de Versinikia",
+"y": 813,
+"lat": 41.667,
+"lon": 26.567,
+"k": "mil",
+"w": "pt:Batalha de Versinícias",
+"p": 19
+},
+{
+"n": "Batalha de Fontenay-en-Puisaye",
+"y": 841,
+"lat": 47.65,
+"lon": 3.3,
+"k": "mil",
+"w": "pt:Batalha de Fontenay-en-Puisaye",
+"p": 18
 },
 {
 "n": "Tratado de Verdun",
@@ -696,6 +1938,15 @@
 "pl": "Verdun"
 },
 {
+"n": "Batalha de Ostia",
+"y": 849,
+"lat": 41.75,
+"lon": 12.283,
+"k": "mil",
+"w": "pt:Batalha de Ostia",
+"p": 17
+},
+{
 "n": "Tratado de Meersen",
 "y": 870,
 "lat": 50.886,
@@ -706,6 +1957,87 @@
 "pl": "Lotaríngia"
 },
 {
+"n": "Batalha de Ashdown",
+"y": 871,
+"lat": 51.535,
+"lon": -1.23,
+"k": "mil",
+"w": "pt:Batalha de Ashdown",
+"p": 15
+},
+{
+"n": "Batalha de Basing",
+"y": 871,
+"lat": 51.27,
+"lon": -1.047,
+"k": "mil",
+"w": "pt:Batalha de Basing",
+"p": 10
+},
+{
+"n": "Batalha de Englefield",
+"y": 871,
+"lat": 51.444,
+"lon": -1.1,
+"k": "mil",
+"w": "pt:Batalha de Englefield",
+"p": 12
+},
+{
+"n": "Batalha de Andernach (876)",
+"y": 876,
+"lat": 50.439,
+"lon": 7.406,
+"k": "mil",
+"w": "pt:Batalha de Andernach (876)",
+"p": 9
+},
+{
+"n": "Batalha de Ethandun",
+"y": 878,
+"lat": 51.44,
+"lon": -2.242,
+"k": "mil",
+"w": "pt:Batalha de Ethandun",
+"p": 26
+},
+{
+"n": "Batalha de Saucourt-en-Vimeu",
+"y": 881,
+"lat": 50.082,
+"lon": 1.599,
+"k": "mil",
+"w": "pt:Batalha de Saucourt-en-Vimeu",
+"p": 11
+},
+{
+"n": "Batalha de Corbridge",
+"y": 918,
+"lat": 54.974,
+"lon": -2.017,
+"k": "mil",
+"w": "pt:Batalha de Corbridge",
+"p": 8
+},
+{
+"n": "Batalha de Valdejunquera",
+"y": 920,
+"lat": 42.754,
+"lon": -1.933,
+"k": "mil",
+"w": "pt:Batalha do Val de Junqueira",
+"p": 10
+},
+{
+"n": "Batalha de Brunanburh",
+"y": 937,
+"lat": 53.796,
+"lon": -2.257,
+"k": "mil",
+"w": "pt:Batalha de Brunanburh",
+"p": 25
+},
+{
 "n": "Batalha de Bạch Đằng",
 "y": 938,
 "lat": 20.844,
@@ -713,6 +2045,15 @@
 "k": "mil",
 "w": "pt:Batalha do rio Bạch Dang",
 "p": 14
+},
+{
+"n": "Batalha de Simancas",
+"y": 939,
+"lat": 41.6,
+"lon": -4.817,
+"k": "mil",
+"w": "pt:Batalha de Simancas",
+"p": 21
 },
 {
 "n": "Batalha de Lechfeld",
@@ -733,6 +2074,42 @@
 "p": 97
 },
 {
+"n": "Batalha de Arcadiópolis",
+"y": 970,
+"lat": 41.4,
+"lon": 27.35,
+"k": "mil",
+"w": "pt:Batalha de Arcadiópolis (970)",
+"p": 20
+},
+{
+"n": "Batalha de Cedynia",
+"y": 972,
+"lat": 53.25,
+"lon": 14.483,
+"k": "mil",
+"w": "pt:Batalha de Cedynia",
+"p": 17
+},
+{
+"n": "Batalha de Maldon",
+"y": 991,
+"lat": 51.715,
+"lon": 0.701,
+"k": "mil",
+"w": "pt:Batalha de Maldon",
+"p": 22
+},
+{
+"n": "Batalha de Svolder",
+"y": 1000,
+"lat": 54.417,
+"lon": 13.4,
+"k": "mil",
+"w": "pt:Batalha de Svolder",
+"p": 31
+},
+{
 "n": "Batalha de Clídio",
 "y": 1014,
 "lat": 41.367,
@@ -751,6 +2128,51 @@
 "p": 22
 },
 {
+"n": "Batalha de Nesjar",
+"y": 1016,
+"lat": 58.992,
+"lon": 9.827,
+"k": "mil",
+"w": "pt:Batalha de Nesjar",
+"p": 11
+},
+{
+"n": "Batalha de Stiklestad",
+"y": 1030,
+"lat": 63.797,
+"lon": 11.567,
+"k": "mil",
+"w": "pt:Batalha de Stiklestad",
+"p": 27
+},
+{
+"n": "Batalha de Dandanaqan",
+"y": 1040,
+"lat": 37.392,
+"lon": 61.345,
+"k": "mil",
+"w": "pt:Batalha de Dandanacã",
+"p": 26
+},
+{
+"n": "Batalha de Olivento",
+"y": 1041,
+"lat": 41.051,
+"lon": 15.753,
+"k": "mil",
+"w": "pt:Batalha de Olivento",
+"p": 9
+},
+{
+"n": "Batalha de Civitate",
+"y": 1053,
+"lat": 41.733,
+"lon": 15.267,
+"k": "mil",
+"w": "pt:Batalha de Civitate",
+"p": 24
+},
+{
 "n": "Cisma do Oriente (Grande Cisma)",
 "y": 1054,
 "lat": 41.008,
@@ -758,6 +2180,15 @@
 "k": "",
 "w": "pt:Grande Cisma",
 "p": 91
+},
+{
+"n": "Batalha de Mortemer",
+"y": 1054,
+"lat": 49.752,
+"lon": 1.551,
+"k": "mil",
+"w": "pt:Batalha de Mortemer",
+"p": 9
 },
 {
 "n": "Batalha de Hastings",
@@ -787,6 +2218,24 @@
 "p": 63
 },
 {
+"n": "Batalha de Cassel",
+"y": 1071,
+"lat": 50.801,
+"lon": 2.488,
+"k": "mil",
+"w": "pt:Batalha de Cassel (1071)",
+"p": 19
+},
+{
+"n": "Batalha de Dirráquio",
+"y": 1081,
+"lat": 41.3,
+"lon": 19.5,
+"k": "mil",
+"w": "pt:Batalha de Dirráquio (1081)",
+"p": 31
+},
+{
 "n": "Batalha de Zalaca",
 "y": 1086,
 "lat": 38.923,
@@ -795,6 +2244,15 @@
 "w": "pt:Batalha de Zalaca",
 "p": 44,
 "pl": "Espanha"
+},
+{
+"n": "Batalha de Civetot",
+"y": 1096,
+"lat": 40.432,
+"lon": 29.156,
+"k": "mil",
+"w": "pt:Batalha de Cibotos",
+"p": 17
 },
 {
 "n": "Batalha de Dorileia",
@@ -825,6 +2283,24 @@
 "pl": "Califado Fatímida"
 },
 {
+"n": "Batalha de Melitene",
+"y": 1100,
+"lat": 38.35,
+"lon": 38.3,
+"k": "mil",
+"w": "pt:Batalha de Melitene",
+"p": 18
+},
+{
+"n": "Batalha de Harã",
+"y": 1104,
+"lat": 36.867,
+"lon": 39.033,
+"k": "mil",
+"w": "pt:Batalha de Harã",
+"p": 30
+},
+{
 "n": "Tratado de Devol",
 "y": 1108,
 "lat": 40.627,
@@ -832,6 +2308,15 @@
 "k": "dip",
 "w": "pt:Tratado de Devol",
 "p": 26
+},
+{
+"n": "Batalha de Filomélio",
+"y": 1116,
+"lat": 38.358,
+"lon": 31.416,
+"k": "mil",
+"w": "pt:Batalha de Filomélio",
+"p": 13
 },
 {
 "n": "Sismo de Alepo de 1138",
@@ -852,6 +2337,24 @@
 "p": 25
 },
 {
+"n": "Batalha de Ourique",
+"y": 1139,
+"lat": 37.65,
+"lon": -8.217,
+"k": "mil",
+"w": "pt:Batalha de Ourique",
+"p": 26
+},
+{
+"n": "Batalha de Lincoln (1141)",
+"y": 1141,
+"lat": 53.235,
+"lon": -0.555,
+"k": "mil",
+"w": "pt:Batalha de Lincoln (1141)",
+"p": 16
+},
+{
 "n": "Tratado de Zamora, independência de Portugal",
 "y": 1143,
 "lat": 41.503,
@@ -859,6 +2362,60 @@
 "k": "dip",
 "w": "pt:Conferência de Samora",
 "p": 19
+},
+{
+"n": "Cerco de Damasco",
+"y": 1148,
+"lat": 33.512,
+"lon": 36.298,
+"k": "mil",
+"w": "pt:Cerco de Damasco (1148)",
+"p": 25
+},
+{
+"n": "Batalha de Inab",
+"y": 1149,
+"lat": 36.518,
+"lon": 36.954,
+"k": "mil",
+"w": "pt:Batalha de Inabe",
+"p": 22
+},
+{
+"n": "Cerco de Ascalão (1153)",
+"y": 1153,
+"lat": 31.666,
+"lon": 34.566,
+"k": "mil",
+"w": "pt:Cerco de Ascalão (1153)",
+"p": 21
+},
+{
+"n": "Batalha de Grathe Hede",
+"y": 1157,
+"lat": 56.268,
+"lon": 9.341,
+"k": "mil",
+"w": "pt:Batalha de Grathe Hede",
+"p": 9
+},
+{
+"n": "Batalha de Caishi",
+"y": 1161,
+"lat": 31.7,
+"lon": 118.44,
+"k": "mil",
+"w": "pt:Batalha de Caishi",
+"p": 14
+},
+{
+"n": "Batalha de Legnano",
+"y": 1176,
+"lat": 45.603,
+"lon": 8.909,
+"k": "mil",
+"w": "pt:Batalha de Legnano",
+"p": 32
 },
 {
 "n": "Batalha de Monte Gisardo",
@@ -869,6 +2426,96 @@
 "w": "pt:Batalha de Monte Gisardo",
 "p": 37,
 "pl": "Palestina"
+},
+{
+"n": "Batalha de Fujikawa",
+"y": 1180,
+"lat": 35.159,
+"lon": 138.696,
+"k": "mil",
+"w": "pt:Batalha de Fujikawa",
+"p": 14
+},
+{
+"n": "Batalha de Ishibashiyama",
+"y": 1180,
+"lat": 35.221,
+"lon": 139.14,
+"k": "mil",
+"w": "pt:Batalha de Ishibashiyama",
+"p": 15
+},
+{
+"n": "Batalha de Sunomatagawa",
+"y": 1181,
+"lat": 35.353,
+"lon": 136.684,
+"k": "mil",
+"w": "pt:Batalha de Sunomatagawa",
+"p": 13
+},
+{
+"n": "Batalha de Kurikara",
+"y": 1183,
+"lat": 36.662,
+"lon": 136.821,
+"k": "mil",
+"w": "pt:Batalha de Kurikara",
+"p": 15
+},
+{
+"n": "Batalha de Mizushima",
+"y": 1183,
+"lat": 34.583,
+"lon": 133.767,
+"k": "mil",
+"w": "pt:Batalha de Mizushima",
+"p": 11
+},
+{
+"n": "Batalha de Awazu",
+"y": 1184,
+"lat": 34.981,
+"lon": 135.898,
+"k": "mil",
+"w": "pt:Batalha de Awazu",
+"p": 13
+},
+{
+"n": "Batalha de Ichi-no-Tani",
+"y": 1184,
+"lat": 34.64,
+"lon": 135.105,
+"k": "mil",
+"w": "pt:Batalha de Ichi-no-Tani",
+"p": 15
+},
+{
+"n": "Batalha de Uji (1184)",
+"y": 1184,
+"lat": 34.89,
+"lon": 135.809,
+"k": "mil",
+"w": "pt:Batalha de Uji (1184)",
+"p": 14
+},
+{
+"n": "Batalha de Dan no Ura",
+"y": 1185,
+"lat": 33.965,
+"lon": 130.957,
+"k": "mil",
+"w": "pt:Batalha de Dan no Ura",
+"p": 24
+},
+{
+"n": "Batalha de Yashima",
+"y": 1185,
+"lat": 34.346,
+"lon": 134.122,
+"k": "mil",
+"w": "pt:Batalha de Yashima",
+"p": 16
 },
 {
 "n": "Batalha de Hattin",
@@ -900,6 +2547,15 @@
 "pl": "Império Aiúbida"
 },
 {
+"n": "Batalha de Alarcos",
+"y": 1195,
+"lat": 38.953,
+"lon": -4.0,
+"k": "mil",
+"w": "pt:Batalha de Alarcos",
+"p": 26
+},
+{
 "n": "Saque de Constantinopla (4ª Cruzada)",
 "y": 1204,
 "lat": 41.038,
@@ -907,6 +2563,15 @@
 "k": "mil",
 "w": "pt:Cerco de Constantinopla (1204)",
 "p": 37
+},
+{
+"n": "Batalha de Adrianópolis",
+"y": 1205,
+"lat": 41.667,
+"lon": 26.567,
+"k": "mil",
+"w": "pt:Batalha de Adrianópolis (1205)",
+"p": 26
 },
 {
 "n": "Batalha de Las Navas de Tolosa",
@@ -918,6 +2583,24 @@
 "p": 46
 },
 {
+"n": "Batalha de Muret",
+"y": 1213,
+"lat": 43.461,
+"lon": 1.327,
+"k": "mil",
+"w": "pt:Batalha de Muret",
+"p": 24
+},
+{
+"n": "Batalha de Bouvines",
+"y": 1214,
+"lat": 50.58,
+"lon": 3.225,
+"k": "mil",
+"w": "pt:Batalha de Bouvines",
+"p": 33
+},
+{
 "n": "Magna Carta",
 "y": 1215,
 "lat": 51.44,
@@ -925,6 +2608,15 @@
 "k": "pol",
 "w": "pt:Magna Carta",
 "p": 96
+},
+{
+"n": "Batalha de Lincoln (1217)",
+"y": 1217,
+"lat": 53.233,
+"lon": -0.539,
+"k": "mil",
+"w": "pt:Batalha de Lincoln (1217)",
+"p": 16
 },
 {
 "n": "Batalha do Rio Kalka",
@@ -935,6 +2627,42 @@
 "w": "pt:Batalha do Rio Kalka",
 "p": 49,
 "pl": "Rússia"
+},
+{
+"n": "Batalha de Klokotnitsa",
+"y": 1230,
+"lat": 41.983,
+"lon": 25.5,
+"k": "mil",
+"w": "pt:Batalha de Klokotnitsa",
+"p": 21
+},
+{
+"n": "Batalha de Kirina",
+"y": 1235,
+"lat": 12.306,
+"lon": -8.152,
+"k": "mil",
+"w": "pt:Batalha de Quirina",
+"p": 12
+},
+{
+"n": "Batalha de Cortenuova",
+"y": 1237,
+"lat": 45.533,
+"lon": 9.783,
+"k": "mil",
+"w": "pt:Batalha de Cortenuova",
+"p": 12
+},
+{
+"n": "Batalha do Rio Sit",
+"y": 1238,
+"lat": 58.069,
+"lon": 37.852,
+"k": "mil",
+"w": "pt:Batalha do Rio Sit",
+"p": 19
 },
 {
 "n": "Batalha de Legnica",
@@ -966,6 +2694,24 @@
 "pl": "Terra da Novogárdia"
 },
 {
+"n": "Batalha de Taillebourg",
+"y": 1242,
+"lat": 45.83,
+"lon": -0.65,
+"k": "mil",
+"w": "pt:Batalha de Taillebourg",
+"p": 12
+},
+{
+"n": "Batalha de Fariskur (1250)",
+"y": 1250,
+"lat": 31.33,
+"lon": 31.715,
+"k": "mil",
+"w": "pt:Batalha de Fariskur (1250)",
+"p": 23
+},
+{
 "n": "Saque de Bagdá pelos mongóis",
 "y": 1258,
 "lat": 33.35,
@@ -994,6 +2740,60 @@
 "p": 51
 },
 {
+"n": "Batalha de Durbe",
+"y": 1260,
+"lat": 56.595,
+"lon": 21.35,
+"k": "mil",
+"w": "pt:Batalha de Durbe",
+"p": 26
+},
+{
+"n": "Batalha de Montaperti",
+"y": 1260,
+"lat": 43.315,
+"lon": 11.439,
+"k": "mil",
+"w": "pt:Batalha de Montaperti",
+"p": 20
+},
+{
+"n": "Batalha de Macriplagi",
+"y": 1263,
+"lat": 37.17,
+"lon": 22.0,
+"k": "mil",
+"w": "pt:Batalha de Macriplagi",
+"p": 9
+},
+{
+"n": "Batalha de Prinitza",
+"y": 1263,
+"lat": 37.67,
+"lon": 21.5,
+"k": "mil",
+"w": "pt:Batalha de Prinitza",
+"p": 9
+},
+{
+"n": "Batalha de Lewes",
+"y": 1264,
+"lat": 50.879,
+"lon": -0.014,
+"k": "mil",
+"w": "pt:Batalha de Lewes",
+"p": 18
+},
+{
+"n": "Batalha de Evesham",
+"y": 1265,
+"lat": 52.108,
+"lon": -1.946,
+"k": "mil",
+"w": "pt:Batalha de Evesham",
+"p": 24
+},
+{
 "n": "Tratado de Perth",
 "y": 1266,
 "lat": 56.396,
@@ -1002,6 +2802,33 @@
 "w": "pt:Tratado de Perth",
 "p": 25,
 "pl": "Perth"
+},
+{
+"n": "Batalha de Benevento",
+"y": 1266,
+"lat": 41.134,
+"lon": 14.773,
+"k": "mil",
+"w": "pt:Batalha de Benevento (1266)",
+"p": 28
+},
+{
+"n": "Batalha de Trapani",
+"y": 1266,
+"lat": 38.025,
+"lon": 12.51,
+"k": "mil",
+"w": "pt:Batalha de Trapani",
+"p": 8
+},
+{
+"n": "Batalha de Tagliacozzo",
+"y": 1268,
+"lat": 42.066,
+"lon": 13.257,
+"k": "mil",
+"w": "pt:Batalha de Tagliacozzo",
+"p": 17
 },
 {
 "n": "Oitava Cruzada",
@@ -1014,6 +2841,24 @@
 "pl": "Tunes"
 },
 {
+"n": "Batalha de Karuse",
+"y": 1270,
+"lat": 58.5,
+"lon": 23.5,
+"k": "mil",
+"w": "pt:Batalha de Karuse",
+"p": 14
+},
+{
+"n": "Batalha de Marchfeld",
+"y": 1278,
+"lat": 48.482,
+"lon": 16.877,
+"k": "mil",
+"w": "pt:Batalha de Marchfeld",
+"p": 25
+},
+{
 "n": "Batalha de Yamen",
 "y": 1279,
 "lat": 22.27,
@@ -1021,6 +2866,33 @@
 "k": "mil",
 "w": "en:Battle of Yamen",
 "p": 31
+},
+{
+"n": "Batalha de Meloria",
+"y": 1284,
+"lat": 43.317,
+"lon": 9.976,
+"k": "mil",
+"w": "pt:Batalha de Meloria (1284)",
+"p": 19
+},
+{
+"n": "Batalha do Golfo de Nápoles",
+"y": 1284,
+"lat": 40.7,
+"lon": 14.483,
+"k": "mil",
+"w": "pt:Batalha do Golfo de Nápoles",
+"p": 11
+},
+{
+"n": "Batalha de Worringen",
+"y": 1288,
+"lat": 51.042,
+"lon": 6.888,
+"k": "mil",
+"w": "pt:Batalha de Worringen",
+"p": 23
 },
 {
 "n": "Cerco de Acre",
@@ -1061,6 +2933,24 @@
 "pl": "Bélgica"
 },
 {
+"n": "Batalha de Methven",
+"y": 1306,
+"lat": 56.42,
+"lon": -3.582,
+"k": "mil",
+"w": "pt:Batalha de Methven",
+"p": 14
+},
+{
+"n": "Batalha de Gammelsdorf",
+"y": 1313,
+"lat": 48.55,
+"lon": 11.945,
+"k": "mil",
+"w": "pt:Batalha de Gammelsdorf",
+"p": 10
+},
+{
 "n": "Batalha de Bannockburn",
 "y": 1314,
 "lat": 56.093,
@@ -1070,6 +2960,15 @@
 "p": 50
 },
 {
+"n": "batalha de Morgarten",
+"y": 1315,
+"lat": 47.09,
+"lon": 8.633,
+"k": "mil",
+"w": "pt:Batalha de Morgarten",
+"p": 27
+},
+{
 "n": "Tratado de Nöteborg",
 "y": 1323,
 "lat": 59.954,
@@ -1077,6 +2976,24 @@
 "k": "dip",
 "w": "pt:Tratado de Nöteborg",
 "p": 30
+},
+{
+"n": "Batalha de Cassel (1328)",
+"y": 1328,
+"lat": 50.8,
+"lon": 2.487,
+"k": "mil",
+"w": "pt:Batalha de Cassel (1328)",
+"p": 13
+},
+{
+"n": "Batalha de Halidon Hill",
+"y": 1333,
+"lat": 55.788,
+"lon": -2.05,
+"k": "mil",
+"w": "pt:Batalha de Halidon Hill",
+"p": 22
 },
 {
 "n": "Batalha de Sluys",
@@ -1107,6 +3024,24 @@
 "p": 128
 },
 {
+"n": "Batalha de Winchelsea",
+"y": 1350,
+"lat": 50.88,
+"lon": 0.81,
+"k": "mil",
+"w": "pt:Batalha de Winchelsea",
+"p": 16
+},
+{
+"n": "Queda de Galípoli",
+"y": 1354,
+"lat": 40.413,
+"lon": 26.671,
+"k": "mil",
+"w": "pt:Queda de Galípoli",
+"p": 21
+},
+{
 "n": "Batalha de Poitiers",
 "y": 1356,
 "lat": 46.522,
@@ -1125,6 +3060,33 @@
 "w": "pt:Tratado de Brétigny",
 "p": 32,
 "pl": "França"
+},
+{
+"n": "Batalha de Visby",
+"y": 1361,
+"lat": 57.634,
+"lon": 18.299,
+"k": "mil",
+"w": "pt:Batalha de Visby",
+"p": 14
+},
+{
+"n": "Batalha de Auray",
+"y": 1364,
+"lat": 47.669,
+"lon": -2.981,
+"k": "mil",
+"w": "pt:Batalha de Auray",
+"p": 26
+},
+{
+"n": "Batalha de Cocherel",
+"y": 1364,
+"lat": 49.059,
+"lon": 1.342,
+"k": "mil",
+"w": "pt:Batalha de Cocherel",
+"p": 13
 },
 {
 "n": "Fundação da dinastia Ming",
@@ -1165,6 +3127,15 @@
 "pl": "Inglaterra"
 },
 {
+"n": "Batalha dos Atoleiros",
+"y": 1384,
+"lat": 39.021,
+"lon": -7.626,
+"k": "mil",
+"w": "pt:Batalha dos Atoleiros",
+"p": 13
+},
+{
 "n": "Batalha de Aljubarrota",
 "y": 1385,
 "lat": 39.639,
@@ -1182,6 +3153,15 @@
 "w": "pt:União de Krewo",
 "p": 28,
 "pl": "Bielorrússia"
+},
+{
+"n": "Batalha de Sempach",
+"y": 1386,
+"lat": 47.146,
+"lon": 8.213,
+"k": "mil",
+"w": "pt:Batalha de Sempach",
+"p": 20
 },
 {
 "n": "Batalha do Kosovo",
@@ -1210,6 +3190,15 @@
 "w": "pt:Batalha de Ancara",
 "p": 54,
 "pl": "Turquia"
+},
+{
+"n": "Batalha de Shrewsbury",
+"y": 1403,
+"lat": 52.748,
+"lon": -2.719,
+"k": "mil",
+"w": "pt:Batalha de Shrewsbury",
+"p": 15
 },
 {
 "n": "1ª viagem de Zheng He",
@@ -1248,6 +3237,42 @@
 "p": 19
 },
 {
+"n": "Batalha de Gallipoli (1416)",
+"y": 1416,
+"lat": 40.45,
+"lon": 26.8,
+"k": "mil",
+"w": "pt:Batalha de Galípoli (1416)",
+"p": 13
+},
+{
+"n": "Batalha de Arbedo",
+"y": 1422,
+"lat": 46.21,
+"lon": 9.04,
+"k": "mil",
+"w": "pt:Batalha de Arbedo",
+"p": 14
+},
+{
+"n": "Batalha de Cravant",
+"y": 1423,
+"lat": 47.684,
+"lon": 3.692,
+"k": "mil",
+"w": "pt:Batalha de Cravant",
+"p": 13
+},
+{
+"n": "Batalha de Verneuil",
+"y": 1424,
+"lat": 48.755,
+"lon": 0.94,
+"k": "mil",
+"w": "pt:Batalha de Verneuil",
+"p": 19
+},
+{
 "n": "Cerco de Orleães",
 "y": 1428,
 "lat": 47.902,
@@ -1276,6 +3301,15 @@
 "p": 47
 },
 {
+"n": "Batalha de Olmedo",
+"y": 1445,
+"lat": 41.287,
+"lon": -4.687,
+"k": "mil",
+"w": "pt:Batalha de Olmedo",
+"p": 8
+},
+{
 "n": "Segunda Batalha do Kosovo",
 "y": 1448,
 "lat": 42.63,
@@ -1283,6 +3317,24 @@
 "k": "mil",
 "w": "pt:Segunda Batalha do Kosovo",
 "p": 33
+},
+{
+"n": "Crise Tumu",
+"y": 1449,
+"lat": 40.383,
+"lon": 115.6,
+"k": "mil",
+"w": "pt:Crise Tumu",
+"p": 20
+},
+{
+"n": "Batalha de Formigny",
+"y": 1450,
+"lat": 49.337,
+"lon": -0.898,
+"k": "mil",
+"w": "pt:Batalha de Formigny",
+"p": 26
 },
 {
 "n": "Queda de Constantinopla",
@@ -1294,6 +3346,24 @@
 "p": 80
 },
 {
+"n": "Batalha de Castillon",
+"y": 1453,
+"lat": 44.852,
+"lon": -0.019,
+"k": "mil",
+"w": "pt:Batalha de Castillon",
+"p": 33
+},
+{
+"n": "Primeira Batalha de St. Albans",
+"y": 1455,
+"lat": 51.749,
+"lon": 0.339,
+"k": "mil",
+"w": "pt:Primeira Batalha de St. Albans",
+"p": 28
+},
+{
 "n": "Cerco de Belgrado",
 "y": 1456,
 "lat": 44.817,
@@ -1303,6 +3373,96 @@
 "p": 43
 },
 {
+"n": "Batalha de Northampton",
+"y": 1460,
+"lat": 52.223,
+"lon": -0.884,
+"k": "mil",
+"w": "pt:Batalha de Northampton",
+"p": 22
+},
+{
+"n": "Batalha de Wakefield",
+"y": 1460,
+"lat": 53.68,
+"lon": -1.492,
+"k": "mil",
+"w": "pt:Batalha de Wakefield",
+"p": 26
+},
+{
+"n": "Batalha de Towton",
+"y": 1461,
+"lat": 53.84,
+"lon": -1.268,
+"k": "mil",
+"w": "pt:Batalha de Towton",
+"p": 30
+},
+{
+"n": "Batalha de Hedgeley Moor",
+"y": 1464,
+"lat": 55.471,
+"lon": -1.924,
+"k": "mil",
+"w": "pt:Batalha de Hedgeley Moor",
+"p": 17
+},
+{
+"n": "Batalha de Hexham",
+"y": 1464,
+"lat": 54.97,
+"lon": -2.1,
+"k": "mil",
+"w": "pt:Batalha de Hexham",
+"p": 18
+},
+{
+"n": "Batalha de Barnet",
+"y": 1471,
+"lat": 51.666,
+"lon": -0.199,
+"k": "mil",
+"w": "pt:Batalha de Barnet",
+"p": 28
+},
+{
+"n": "Batalha de Brunkeberg",
+"y": 1471,
+"lat": 59.329,
+"lon": 18.069,
+"k": "mil",
+"w": "pt:Batalha de Brunkeberg",
+"p": 15
+},
+{
+"n": "Batalha de Morat",
+"y": 1476,
+"lat": 46.933,
+"lon": 7.117,
+"k": "mil",
+"w": "pt:Batalha de Morat",
+"p": 21
+},
+{
+"n": "Batalha de Toro",
+"y": 1476,
+"lat": 41.496,
+"lon": -5.444,
+"k": "mil",
+"w": "pt:Batalha de Toro",
+"p": 12
+},
+{
+"n": "Grande Stand no rio Ugra",
+"y": 1480,
+"lat": 54.567,
+"lon": 36.05,
+"k": "mil",
+"w": "pt:Grande Stand no rio Ugra",
+"p": 29
+},
+{
 "n": "Batalha de Bosworth Field",
 "y": 1485,
 "lat": 52.591,
@@ -1310,6 +3470,15 @@
 "k": "mil",
 "w": "pt:Batalha de Bosworth Field",
 "p": 45
+},
+{
+"n": "Batalha de Stoke Field",
+"y": 1487,
+"lat": 53.035,
+"lon": -0.888,
+"k": "mil",
+"w": "pt:Batalha de Stoke Field",
+"p": 20
 },
 {
 "n": "Queda de Granada",
@@ -1348,6 +3517,15 @@
 "p": 11
 },
 {
+"n": "Batalha de Dornach",
+"y": 1499,
+"lat": 47.483,
+"lon": 7.617,
+"k": "mil",
+"w": "pt:Batalha de Dornach",
+"p": 16
+},
+{
 "n": "Cabral chega ao Brasil",
 "y": 1500,
 "lat": -16.9,
@@ -1357,6 +3535,69 @@
 "p": 81
 },
 {
+"n": "Batalha de Hemmingstedt",
+"y": 1500,
+"lat": 54.147,
+"lon": 9.072,
+"k": "mil",
+"w": "pt:Batalha de Hemmingstedt",
+"p": 12
+},
+{
+"n": "Batalha de Agnadello",
+"y": 1509,
+"lat": 45.45,
+"lon": 9.567,
+"k": "mil",
+"w": "pt:Batalha de Agnadello",
+"p": 20
+},
+{
+"n": "Batalha de Diu",
+"y": 1509,
+"lat": 20.0,
+"lon": 71.0,
+"k": "mil",
+"w": "pt:Batalha de Diu",
+"p": 27
+},
+{
+"n": "Batalha de Ravena",
+"y": 1512,
+"lat": 44.417,
+"lon": 12.2,
+"k": "mil",
+"w": "pt:Batalha de Ravena (1512)",
+"p": 21
+},
+{
+"n": "Batalha das Esporas",
+"y": 1513,
+"lat": 50.575,
+"lon": 2.236,
+"k": "mil",
+"w": "pt:Batalha das Esporas",
+"p": 15
+},
+{
+"n": "Batalha de Flodden",
+"y": 1513,
+"lat": 55.627,
+"lon": -2.175,
+"k": "mil",
+"w": "pt:Batalha de Flodden",
+"p": 25
+},
+{
+"n": "Batalha de Novara (1513)",
+"y": 1513,
+"lat": 45.435,
+"lon": 8.72,
+"k": "mil",
+"w": "pt:Batalha de Novara (1513)",
+"p": 17
+},
+{
 "n": "Batalha de Chaldiran",
 "y": 1514,
 "lat": 39.089,
@@ -1364,6 +3605,15 @@
 "k": "mil",
 "w": "pt:Batalha de Chaldirã",
 "p": 43
+},
+{
+"n": "Batalha de Orsha",
+"y": 1514,
+"lat": 54.5,
+"lon": 30.383,
+"k": "mil",
+"w": "pt:Batalha de Orsha",
+"p": 27
 },
 {
 "n": "Batalha de Marignano",
@@ -1423,6 +3673,15 @@
 "p": 23
 },
 {
+"n": "Batalha de Mactán",
+"y": 1521,
+"lat": 10.311,
+"lon": 124.015,
+"k": "mil",
+"w": "pt:Batalha de Mactán",
+"p": 26
+},
+{
 "n": "Batalha de Rodes",
 "y": 1522,
 "lat": 36.167,
@@ -1431,6 +3690,15 @@
 "w": "pt:Batalha de Rodes",
 "p": 34,
 "pl": "Grécia"
+},
+{
+"n": "Batalha de Bicocca",
+"y": 1522,
+"lat": 45.518,
+"lon": 9.21,
+"k": "mil",
+"w": "pt:Batalha de Bicocca",
+"p": 21
 },
 {
 "n": "Batalha de Pavia",
@@ -1488,6 +3756,15 @@
 "pl": "Cambrai"
 },
 {
+"n": "Batalha de Landriano",
+"y": 1529,
+"lat": 45.317,
+"lon": 9.267,
+"k": "mil",
+"w": "pt:Batalha de Landriano",
+"p": 9
+},
+{
 "n": "Batalha de Cajamarca",
 "y": 1532,
 "lat": -7.157,
@@ -1505,6 +3782,33 @@
 "w": "pt:Rebelião de Münster",
 "p": 26,
 "pl": "Münster"
+},
+{
+"n": "Batalha de Preveza",
+"y": 1538,
+"lat": 38.959,
+"lon": 20.75,
+"k": "mil",
+"w": "pt:Batalha de Preveza",
+"p": 36
+},
+{
+"n": "Batalha de Ceresole",
+"y": 1544,
+"lat": 44.805,
+"lon": 7.845,
+"k": "mil",
+"w": "pt:Batalha de Ceresole",
+"p": 18
+},
+{
+"n": "Batalha de Pinkie",
+"y": 1547,
+"lat": 55.935,
+"lon": -3.03,
+"k": "mil",
+"w": "pt:Batalha de Pinkie",
+"p": 13
 },
 {
 "n": "Paz de Augsburgo",
@@ -1527,6 +3831,24 @@
 "pl": "Dinastia Ming"
 },
 {
+"n": "Batalha de St. Quentin",
+"y": 1557,
+"lat": 49.85,
+"lon": 3.29,
+"k": "mil",
+"w": "pt:Batalha de St. Quentin",
+"p": 17
+},
+{
+"n": "Batalha de Gravelines (1558)",
+"y": 1558,
+"lat": 50.987,
+"lon": 2.128,
+"k": "mil",
+"w": "pt:Batalha de Gravelines (1558)",
+"p": 8
+},
+{
 "n": "Tratados de Cateau-Cambrésis",
 "y": 1559,
 "lat": 50.105,
@@ -1535,6 +3857,15 @@
 "w": "pt:Tratados de Cateau-Cambrésis",
 "p": 29,
 "pl": "Le Cateau-Cambrésis"
+},
+{
+"n": "Batalha de Okehazama",
+"y": 1560,
+"lat": 35.06,
+"lon": 136.981,
+"k": "mil",
+"w": "pt:Batalha de Okehazama",
+"p": 28
 },
 {
 "n": "Cerco de Malta",
@@ -1553,6 +3884,15 @@
 "k": "mil",
 "w": "pt:Batalha de Talicota",
 "p": 22
+},
+{
+"n": "Batalha de Jemmingen",
+"y": 1568,
+"lat": 53.25,
+"lon": 7.383,
+"k": "mil",
+"w": "pt:Batalha de Jemmingen",
+"p": 15
 },
 {
 "n": "União de Lublin",
@@ -1582,6 +3922,24 @@
 "w": "pt:Massacre da noite de São Bartolomeu",
 "p": 70,
 "pl": "Reino da França"
+},
+{
+"n": "Batalha de Nagashino",
+"y": 1575,
+"lat": 34.921,
+"lon": 137.525,
+"k": "mil",
+"w": "pt:Batalha de Nagashino",
+"p": 30
+},
+{
+"n": "Batalha de Tukaroi",
+"y": 1575,
+"lat": 22.433,
+"lon": 87.333,
+"k": "mil",
+"w": "pt:Batalha de Tukaroi",
+"p": 8
 },
 {
 "n": "Batalha de Alcácer-Quibir",
@@ -1632,6 +3990,24 @@
 "pl": "Japão"
 },
 {
+"n": "Batalha de Yamazaki",
+"y": 1582,
+"lat": 34.907,
+"lon": 135.691,
+"k": "mil",
+"w": "pt:Batalha de Yamazaki",
+"p": 21
+},
+{
+"n": "Batalha de Zutphen",
+"y": 1586,
+"lat": 52.148,
+"lon": 6.205,
+"k": "mil",
+"w": "pt:Batalha de Zutphen",
+"p": 12
+},
+{
 "n": "Derrota da Armada Espanhola",
 "y": 1588,
 "lat": 50.99,
@@ -1650,6 +4026,33 @@
 "p": 14
 },
 {
+"n": "Batalha do Rio Imjin",
+"y": 1592,
+"lat": 37.783,
+"lon": 126.667,
+"k": "mil",
+"w": "pt:Batalha do Rio Imjin",
+"p": 11
+},
+{
+"n": "Batalha de Keresztes",
+"y": 1596,
+"lat": 47.825,
+"lon": 20.688,
+"k": "mil",
+"w": "pt:Batalha de Keresztes",
+"p": 20
+},
+{
+"n": "Batalha de Noryang",
+"y": 1598,
+"lat": 34.945,
+"lon": 127.876,
+"k": "mil",
+"w": "pt:Batalha de Noryang",
+"p": 18
+},
+{
 "n": "Batalha de Sekigahara",
 "y": 1600,
 "lat": 35.371,
@@ -1657,6 +4060,24 @@
 "k": "mil",
 "w": "pt:Batalha de Sekigahara",
 "p": 47
+},
+{
+"n": "Batalha de Gibraltar",
+"y": 1607,
+"lat": 36.139,
+"lon": -5.399,
+"k": "mil",
+"w": "pt:Batalha de Gibraltar",
+"p": 19
+},
+{
+"n": "Batalha de Klushino",
+"y": 1610,
+"lat": 55.657,
+"lon": 34.93,
+"k": "mil",
+"w": "pt:Batalha de Klushino",
+"p": 24
 },
 {
 "n": "Tratado de Stolbovo",
@@ -1684,6 +4105,33 @@
 "k": "mil",
 "w": "pt:Batalha da Montanha Branca",
 "p": 50
+},
+{
+"n": "Batalha de Fleurus",
+"y": 1622,
+"lat": 50.483,
+"lon": 4.55,
+"k": "mil",
+"w": "pt:Batalha de Fleurus",
+"p": 14
+},
+{
+"n": "Batalha de Lutter am Barenberge",
+"y": 1626,
+"lat": 51.967,
+"lon": 10.239,
+"k": "mil",
+"w": "pt:Batalha de Lutter am Barenberge",
+"p": 24
+},
+{
+"n": "Batalha de Oliwa",
+"y": 1627,
+"lat": 54.352,
+"lon": 18.647,
+"k": "mil",
+"w": "pt:Batalha de Oliwa",
+"p": 14
 },
 {
 "n": "Tratado de Altmark",
@@ -1725,6 +4173,15 @@
 "pl": "Castelo de Praga"
 },
 {
+"n": "Batalha de Wittstock",
+"y": 1636,
+"lat": 53.164,
+"lon": 12.486,
+"k": "mil",
+"w": "pt:Batalha de Wittstock",
+"p": 14
+},
+{
 "n": "Rebelião de Shimabara",
 "y": 1637,
 "lat": 32.75,
@@ -1733,6 +4190,15 @@
 "w": "pt:Rebelião de Shimabara",
 "p": 37,
 "pl": "Península de Shimabara"
+},
+{
+"n": "Batalha das Dunas",
+"y": 1639,
+"lat": 51.2,
+"lon": 1.5,
+"k": "mil",
+"w": "pt:Batalha das Dunas",
+"p": 16
 },
 {
 "n": "Restauração da Independência de Portugal",
@@ -1754,6 +4220,24 @@
 "pl": "Principado da Catalunha"
 },
 {
+"n": "Batalha de Turnham Green",
+"y": 1642,
+"lat": 51.492,
+"lon": -0.266,
+"k": "mil",
+"w": "pt:Batalha de Turnham Green",
+"p": 8
+},
+{
+"n": "Primeira Batalha de Newbury",
+"y": 1643,
+"lat": 51.382,
+"lon": -1.34,
+"k": "mil",
+"w": "pt:Primeira Batalha de Newbury",
+"p": 10
+},
+{
 "n": "Queda de Pequim, fim dos Ming",
 "y": 1644,
 "lat": 39.9,
@@ -1761,6 +4245,42 @@
 "k": "mil",
 "w": "pt:Transição de Ming para Qing",
 "p": 23
+},
+{
+"n": "Batalha de Marston Moor",
+"y": 1644,
+"lat": 53.962,
+"lon": -1.254,
+"k": "mil",
+"w": "pt:Batalha de Marston Moor",
+"p": 25
+},
+{
+"n": "Batalha de Montijo",
+"y": 1644,
+"lat": 38.89,
+"lon": -6.6,
+"k": "mil",
+"w": "pt:Batalha de Montijo",
+"p": 9
+},
+{
+"n": "Batalha de Jankau",
+"y": 1645,
+"lat": 49.65,
+"lon": 14.729,
+"k": "mil",
+"w": "pt:Batalha de Jankau",
+"p": 15
+},
+{
+"n": "Batalha de Naseby",
+"y": 1645,
+"lat": 52.416,
+"lon": -0.995,
+"k": "mil",
+"w": "pt:Batalha de Naseby",
+"p": 29
 },
 {
 "n": "Paz de Vestfália",
@@ -1791,6 +4311,15 @@
 "p": 7
 },
 {
+"n": "Batalha de Lens",
+"y": 1648,
+"lat": 50.432,
+"lon": 2.833,
+"k": "mil",
+"w": "pt:Batalha de Lens",
+"p": 16
+},
+{
 "n": "Tratado de Zboriv",
 "y": 1649,
 "lat": 49.662,
@@ -1801,6 +4330,87 @@
 "pl": "Zboriv"
 },
 {
+"n": "Batalha de Dunbar (1650)",
+"y": 1650,
+"lat": 55.984,
+"lon": -2.484,
+"k": "mil",
+"w": "pt:Batalha de Dunbar (1650)",
+"p": 18
+},
+{
+"n": "Batalha de Inverkeithing",
+"y": 1651,
+"lat": 56.048,
+"lon": -3.416,
+"k": "mil",
+"w": "pt:Batalha de Inverkeithing",
+"p": 9
+},
+{
+"n": "Batalha de Worcester",
+"y": 1651,
+"lat": 52.189,
+"lon": -2.221,
+"k": "mil",
+"w": "pt:Batalha de Worcester",
+"p": 26
+},
+{
+"n": "Batalha de Dungeness",
+"y": 1652,
+"lat": 50.998,
+"lon": 0.994,
+"k": "mil",
+"w": "pt:Batalha de Dungeness",
+"p": 12
+},
+{
+"n": "Batalha de Elba",
+"y": 1652,
+"lat": 42.75,
+"lon": 10.23,
+"k": "mil",
+"w": "pt:Batalha de Elba",
+"p": 8
+},
+{
+"n": "Batalha de Goodwin Sands",
+"y": 1652,
+"lat": 51.274,
+"lon": 1.508,
+"k": "mil",
+"w": "pt:Batalha de Goodwin Sands",
+"p": 14
+},
+{
+"n": "Batalha de Kentish Knock",
+"y": 1652,
+"lat": 51.5,
+"lon": 1.2,
+"k": "mil",
+"w": "pt:Batalha de Kentish Knock",
+"p": 11
+},
+{
+"n": "Batalha de Plymouth",
+"y": 1652,
+"lat": 49.964,
+"lon": -4.21,
+"k": "mil",
+"w": "pt:Batalha de Plymouth",
+"p": 13
+},
+{
+"n": "Batalha de Portland",
+"y": 1653,
+"lat": 50.4,
+"lon": -2.5,
+"k": "mil",
+"w": "pt:Batalha de Portland",
+"p": 15
+},
+{
 "n": "Tratado de Pereslávia",
 "y": 1654,
 "lat": 50.065,
@@ -1809,6 +4419,15 @@
 "w": "pt:Tratado de Pereslávia",
 "p": 41,
 "pl": "Pereiaslave"
+},
+{
+"n": "Batalha de Varsóvia",
+"y": 1656,
+"lat": 52.232,
+"lon": 21.008,
+"k": "mil",
+"w": "pt:Batalha de Varsóvia (1656)",
+"p": 21
 },
 {
 "n": "Tratado de Roskilde",
@@ -1831,6 +4450,15 @@
 "pl": "Ucrânia"
 },
 {
+"n": "Batalha do Sund",
+"y": 1658,
+"lat": 55.75,
+"lon": 12.75,
+"k": "mil",
+"w": "pt:Batalha do Sund",
+"p": 15
+},
+{
 "n": "Tratado dos Pirenéus",
 "y": 1659,
 "lat": 43.343,
@@ -1839,6 +4467,15 @@
 "w": "pt:Tratado dos Pirenéus",
 "p": 41,
 "pl": "Ilha dos Faisões"
+},
+{
+"n": "Batalha de Konotop",
+"y": 1659,
+"lat": 51.222,
+"lon": 33.158,
+"k": "mil",
+"w": "pt:Batalha de Konotop",
+"p": 21
 },
 {
 "n": "Tratado de Oliva",
@@ -1871,6 +4508,24 @@
 "pl": "Vasvár"
 },
 {
+"n": "Batalha de Lowestoft",
+"y": 1665,
+"lat": 52.483,
+"lon": 2.917,
+"k": "mil",
+"w": "pt:Batalha de Lowestoft",
+"p": 15
+},
+{
+"n": "Batalha de Montes Claros",
+"y": 1665,
+"lat": 38.764,
+"lon": -7.472,
+"k": "mil",
+"w": "pt:Batalha de Montes Claros",
+"p": 8
+},
+{
 "n": "Grande Incêndio de Londres",
 "y": 1666,
 "lat": 51.51,
@@ -1890,6 +4545,78 @@
 "pl": "Breda"
 },
 {
+"n": "Batalha de Solebay",
+"y": 1672,
+"lat": 52.4,
+"lon": 1.8,
+"k": "mil",
+"w": "pt:Batalha de Solebay",
+"p": 17
+},
+{
+"n": "Batalha de Texel",
+"y": 1673,
+"lat": 53.15,
+"lon": 4.6,
+"k": "mil",
+"w": "pt:Batalha de Texel",
+"p": 14
+},
+{
+"n": "Batalha de Seneffe",
+"y": 1674,
+"lat": 50.529,
+"lon": 4.26,
+"k": "mil",
+"w": "pt:Batalha de Seneffe",
+"p": 19
+},
+{
+"n": "Batalha de Turckheim",
+"y": 1675,
+"lat": 48.086,
+"lon": 7.27,
+"k": "mil",
+"w": "pt:Batalha de Turckheim",
+"p": 16
+},
+{
+"n": "Batalha de Agosta",
+"y": 1676,
+"lat": 37.25,
+"lon": 15.35,
+"k": "mil",
+"w": "pt:Batalha de Agosta",
+"p": 13
+},
+{
+"n": "Batalha de Lund",
+"y": 1676,
+"lat": 55.721,
+"lon": 13.179,
+"k": "mil",
+"w": "pt:Batalha de Lund",
+"p": 19
+},
+{
+"n": "Batalha de Stromboli",
+"y": 1676,
+"lat": 38.538,
+"lon": 14.424,
+"k": "mil",
+"w": "pt:Batalha de Stromboli",
+"p": 12
+},
+{
+"n": "Batalha de Cassel",
+"y": 1677,
+"lat": 50.801,
+"lon": 2.488,
+"k": "mil",
+"w": "pt:Batalha de Cassel (1677)",
+"p": 18
+},
+{
 "n": "Batalha de Viena",
 "y": 1683,
 "lat": 48.24,
@@ -1897,6 +4624,33 @@
 "k": "mil",
 "w": "pt:Batalha de Viena",
 "p": 63
+},
+{
+"n": "Batalha de Penghu",
+"y": 1683,
+"lat": 23.39,
+"lon": 119.53,
+"k": "mil",
+"w": "pt:Batalha de Penghu",
+"p": 10
+},
+{
+"n": "Batalha de Sedgemoor",
+"y": 1685,
+"lat": 51.116,
+"lon": -2.928,
+"k": "mil",
+"w": "pt:Batalha de Sedgemoor",
+"p": 12
+},
+{
+"n": "Cerco de Buda (1686)",
+"y": 1686,
+"lat": 47.467,
+"lon": 19.05,
+"k": "mil",
+"w": "pt:Cerco de Buda (1686)",
+"p": 24
 },
 {
 "n": "Batalha de Mohács",
@@ -1919,6 +4673,15 @@
 "pl": "Nerchinsk"
 },
 {
+"n": "Batalha de Killiecrankie",
+"y": 1689,
+"lat": 56.751,
+"lon": -3.785,
+"k": "mil",
+"w": "pt:Batalha de Killiecrankie",
+"p": 13
+},
+{
 "n": "Batalha do Boyne",
 "y": 1690,
 "lat": 53.723,
@@ -1926,6 +4689,42 @@
 "k": "mil",
 "w": "pt:Batalha do Boyne",
 "p": 38
+},
+{
+"n": "Batalha de Beachy Head (1690)",
+"y": 1690,
+"lat": 50.737,
+"lon": 0.248,
+"k": "mil",
+"w": "pt:Batalha de Beachy Head (1690)",
+"p": 17
+},
+{
+"n": "Batalha de Fleurus",
+"y": 1690,
+"lat": 50.483,
+"lon": 4.55,
+"k": "mil",
+"w": "pt:Batalha de Fleurus (1690)",
+"p": 18
+},
+{
+"n": "Batalha de Slankamen",
+"y": 1691,
+"lat": 45.133,
+"lon": 20.233,
+"k": "mil",
+"w": "pt:Batalha de Slankamen",
+"p": 26
+},
+{
+"n": "Batalha de Marsaglia",
+"y": 1693,
+"lat": 44.45,
+"lon": 7.967,
+"k": "mil",
+"w": "pt:Batalha de Marsaglia",
+"p": 12
 },
 {
 "n": "Batalha de Zenta",
@@ -1965,6 +4764,24 @@
 "p": 41
 },
 {
+"n": "Batalha de Chiari",
+"y": 1701,
+"lat": 45.533,
+"lon": 9.933,
+"k": "mil",
+"w": "pt:Batalha de Chiari",
+"p": 19
+},
+{
+"n": "Batalha de Rande",
+"y": 1702,
+"lat": 42.275,
+"lon": -8.675,
+"k": "mil",
+"w": "pt:Batalha de Vigo",
+"p": 24
+},
+{
 "n": "Batalha de Blenheim",
 "y": 1704,
 "lat": 48.645,
@@ -1973,6 +4790,24 @@
 "w": "pt:Batalha de Blenheim",
 "p": 39,
 "pl": "Alemanha"
+},
+{
+"n": "Batalha de Ramillies",
+"y": 1706,
+"lat": 50.636,
+"lon": 4.915,
+"k": "mil",
+"w": "pt:Batalha de Ramillies",
+"p": 26
+},
+{
+"n": "Cerco de Turim",
+"y": 1706,
+"lat": 45.071,
+"lon": 7.674,
+"k": "mil",
+"w": "pt:Cerco de Turim",
+"p": 25
 },
 {
 "n": "Erupção do Monte Fuji de 1707",
@@ -1985,6 +4820,24 @@
 "pl": "Monte Fuji"
 },
 {
+"n": "Batalha de Lesnaya",
+"y": 1708,
+"lat": 53.542,
+"lon": 30.915,
+"k": "mil",
+"w": "pt:Batalha de Lesnaya",
+"p": 30
+},
+{
+"n": "Batalha de Oudenaarde",
+"y": 1708,
+"lat": 50.83,
+"lon": 3.6,
+"k": "mil",
+"w": "pt:Batalha de Oudenaarde",
+"p": 26
+},
+{
 "n": "Batalha de Poltava",
 "y": 1709,
 "lat": 49.631,
@@ -1992,6 +4845,42 @@
 "k": "mil",
 "w": "pt:Batalha de Poltava",
 "p": 60
+},
+{
+"n": "Batalha de Malplaquet",
+"y": 1709,
+"lat": 50.336,
+"lon": 3.876,
+"k": "mil",
+"w": "pt:Batalha de Malplaquet",
+"p": 31
+},
+{
+"n": "Batalha de Almenar",
+"y": 1710,
+"lat": 41.796,
+"lon": 0.569,
+"k": "mil",
+"w": "pt:Batalha de Almenar",
+"p": 16
+},
+{
+"n": "Batalha de Saragoça",
+"y": 1710,
+"lat": 41.609,
+"lon": -0.89,
+"k": "mil",
+"w": "pt:Batalha de Saragoça",
+"p": 16
+},
+{
+"n": "Batalha de Villaviciosa",
+"y": 1710,
+"lat": 40.786,
+"lon": -2.836,
+"k": "mil",
+"w": "pt:Batalha de Villaviciosa",
+"p": 19
 },
 {
 "n": "Tratado de Utreque",
@@ -2014,6 +4903,24 @@
 "pl": "Rastatt"
 },
 {
+"n": "Batalha de Sheriffmuir",
+"y": 1715,
+"lat": 56.195,
+"lon": -3.91,
+"k": "mil",
+"w": "pt:Batalha de Sheriffmuir",
+"p": 14
+},
+{
+"n": "Batalha de Dynekilen",
+"y": 1716,
+"lat": 59.008,
+"lon": 11.222,
+"k": "mil",
+"w": "pt:Batalha de Dynekilen",
+"p": 12
+},
+{
 "n": "Tratado de Passarowitz",
 "y": 1718,
 "lat": 44.62,
@@ -2022,6 +4929,15 @@
 "w": "pt:Tratado de Passarowitz",
 "p": 42,
 "pl": "Požarevac"
+},
+{
+"n": "Batalha de Glen Shiel",
+"y": 1719,
+"lat": 57.166,
+"lon": -5.317,
+"k": "mil",
+"w": "pt:Batalha de Glen Shiel",
+"p": 17
 },
 {
 "n": "Tratado de Nystad",
@@ -2064,6 +4980,24 @@
 "pl": "Sérvia"
 },
 {
+"n": "Batalha de Karnal",
+"y": 1739,
+"lat": 29.725,
+"lon": 77.07,
+"k": "mil",
+"w": "pt:Batalha de Karnal",
+"p": 21
+},
+{
+"n": "Batalha de Mollwitz",
+"y": 1741,
+"lat": 50.85,
+"lon": 17.41,
+"k": "mil",
+"w": "pt:Batalha de Mollwitz",
+"p": 25
+},
+{
 "n": "Tratado de Åbo",
 "y": 1743,
 "lat": 60.452,
@@ -2072,6 +5006,24 @@
 "w": "pt:Tratado de Åbo",
 "p": 26,
 "pl": "Turku"
+},
+{
+"n": "Batalha de Dettingen",
+"y": 1743,
+"lat": 50.041,
+"lon": 9.036,
+"k": "mil",
+"w": "pt:Batalha de Dettingen",
+"p": 24
+},
+{
+"n": "Batalha de Hohenfriedberg",
+"y": 1745,
+"lat": 50.959,
+"lon": 16.294,
+"k": "mil",
+"w": "pt:Batalha de Hohenfriedberg",
+"p": 23
 },
 {
 "n": "Batalha de Culloden",
@@ -2093,6 +5045,15 @@
 "pl": "Escócia"
 },
 {
+"n": "Batalha de Rocoux",
+"y": 1746,
+"lat": 50.676,
+"lon": 5.546,
+"k": "mil",
+"w": "pt:Batalha de Rocourt",
+"p": 20
+},
+{
 "n": "Tratado de Aquisgrão",
 "y": 1748,
 "lat": 50.776,
@@ -2112,6 +5073,24 @@
 "p": 59
 },
 {
+"n": "Batalha de Lobositz",
+"y": 1756,
+"lat": 50.513,
+"lon": 14.033,
+"k": "mil",
+"w": "pt:Batalha de Lobositz",
+"p": 21
+},
+{
+"n": "Batalha do Forte Bull",
+"y": 1756,
+"lat": 43.224,
+"lon": -75.502,
+"k": "mil",
+"w": "pt:Batalha de Fort Bull",
+"p": 12
+},
+{
 "n": "Batalha de Plassey",
 "y": 1757,
 "lat": 23.8,
@@ -2119,6 +5098,87 @@
 "k": "mil",
 "w": "pt:Batalha de Plassey",
 "p": 55
+},
+{
+"n": "Batalha de Hastenbeck",
+"y": 1757,
+"lat": 52.081,
+"lon": 9.417,
+"k": "mil",
+"w": "pt:Batalha de Hastenbeck",
+"p": 20
+},
+{
+"n": "Batalha de Leuthen",
+"y": 1757,
+"lat": 51.152,
+"lon": 16.753,
+"k": "mil",
+"w": "pt:Batalha de Leuthen",
+"p": 28
+},
+{
+"n": "Batalha de Praga",
+"y": 1757,
+"lat": 50.076,
+"lon": 14.557,
+"k": "mil",
+"w": "pt:Batalha de Praga",
+"p": 26
+},
+{
+"n": "Batalha de Hochkirch",
+"y": 1758,
+"lat": 51.149,
+"lon": 14.57,
+"k": "mil",
+"w": "pt:Batalha de Hochkirch",
+"p": 23
+},
+{
+"n": "Batalha de Zorndorf",
+"y": 1758,
+"lat": 52.672,
+"lon": 14.654,
+"k": "mil",
+"w": "pt:Batalha de Zorndorf",
+"p": 27
+},
+{
+"n": "Batalha da Baía de Quiberon",
+"y": 1759,
+"lat": 47.517,
+"lon": -3.0,
+"k": "mil",
+"w": "pt:Batalha da Baía de Quiberon",
+"p": 18
+},
+{
+"n": "Batalha de Kunersdorf",
+"y": 1759,
+"lat": 52.353,
+"lon": 14.613,
+"k": "mil",
+"w": "pt:Batalha de Kunersdorf",
+"p": 29
+},
+{
+"n": "Batalha de Minden",
+"y": 1759,
+"lat": 52.328,
+"lon": 8.891,
+"k": "mil",
+"w": "pt:Batalha de Minden",
+"p": 17
+},
+{
+"n": "Cerco de Kolberg (Guerra dos Sete Anos)",
+"y": 1759,
+"lat": 54.175,
+"lon": 15.575,
+"k": "mil",
+"w": "pt:Cerco de Kolberg (Guerra dos Sete Anos)",
+"p": 14
 },
 {
 "n": "Terceira Batalha de Panipat",
@@ -2168,6 +5228,15 @@
 "w": "pt:Massacre de Boston",
 "p": 41,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Larga",
+"y": 1770,
+"lat": 46.654,
+"lon": 29.246,
+"k": "mil",
+"w": "pt:Batalha de Larga",
+"p": 17
 },
 {
 "n": "Golpe de Estado de Gustav III",
@@ -2228,6 +5297,42 @@
 "p": 37
 },
 {
+"n": "Batalha da Grande Ponte",
+"y": 1775,
+"lat": 36.721,
+"lon": -76.239,
+"k": "mil",
+"w": "pt:Batalha da Grande Ponte",
+"p": 9
+},
+{
+"n": "Batalha de Machias",
+"y": 1775,
+"lat": 44.684,
+"lon": -67.383,
+"k": "mil",
+"w": "pt:Batalha de Machias",
+"p": 10
+},
+{
+"n": "Batalha do Quebec",
+"y": 1775,
+"lat": 46.815,
+"lon": -71.202,
+"k": "mil",
+"w": "pt:Batalha de Quebec",
+"p": 24
+},
+{
+"n": "Captura do Forte Ticonderoga",
+"y": 1775,
+"lat": 43.841,
+"lon": -73.388,
+"k": "mil",
+"w": "pt:Captura do Forte Ticonderoga",
+"p": 19
+},
+{
 "n": "Declaração de Independência dos EUA",
 "y": 1776,
 "lat": 39.949,
@@ -2235,6 +5340,42 @@
 "k": "pol",
 "w": "pt:Declaração de Independência dos Estados Unidos",
 "p": 95
+},
+{
+"n": "Batalha de Harlem Heights",
+"y": 1776,
+"lat": 40.812,
+"lon": -73.964,
+"k": "mil",
+"w": "pt:Batalha de Harlem Heights",
+"p": 16
+},
+{
+"n": "Batalha de Long Island",
+"y": 1776,
+"lat": 40.665,
+"lon": -73.981,
+"k": "mil",
+"w": "pt:Batalha de Long Island",
+"p": 34
+},
+{
+"n": "Batalha de White Plains",
+"y": 1776,
+"lat": 41.03,
+"lon": -73.78,
+"k": "mil",
+"w": "pt:Batalha de White Plains",
+"p": 18
+},
+{
+"n": "batalha de Trenton",
+"y": 1776,
+"lat": 40.226,
+"lon": -74.765,
+"k": "mil",
+"w": "pt:Batalha de Trenton",
+"p": 33
 },
 {
 "n": "Batalha de Saratoga",
@@ -2247,6 +5388,96 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Brandywine",
+"y": 1777,
+"lat": 39.872,
+"lon": -75.59,
+"k": "mil",
+"w": "pt:Batalha de Brandywine",
+"p": 27
+},
+{
+"n": "batalha de Princeton",
+"y": 1777,
+"lat": 40.33,
+"lon": -74.675,
+"k": "mil",
+"w": "pt:Batalha de Princeton",
+"p": 28
+},
+{
+"n": "Batalha de Monmouth",
+"y": 1778,
+"lat": 40.259,
+"lon": -74.275,
+"k": "mil",
+"w": "pt:Batalha de Monmouth",
+"p": 24
+},
+{
+"n": "Batalha de Rhode Island",
+"y": 1778,
+"lat": 41.596,
+"lon": -71.263,
+"k": "mil",
+"w": "pt:Batalha de Rhode Island",
+"p": 10
+},
+{
+"n": "Batalha de Granada (1779)",
+"y": 1779,
+"lat": 12.05,
+"lon": -61.75,
+"k": "mil",
+"w": "pt:Batalha de Granada (1779)",
+"p": 13
+},
+{
+"n": "Batalha de Stony Point",
+"y": 1779,
+"lat": 41.242,
+"lon": -73.974,
+"k": "mil",
+"w": "pt:Batalha de Stony Point",
+"p": 9
+},
+{
+"n": "Batalha da Martinica",
+"y": 1780,
+"lat": 15.0,
+"lon": -61.75,
+"k": "mil",
+"w": "pt:Batalha da Martinica (1780)",
+"p": 9
+},
+{
+"n": "Batalha de Camden",
+"y": 1780,
+"lat": 34.365,
+"lon": -80.614,
+"k": "mil",
+"w": "pt:Batalha de Camden",
+"p": 20
+},
+{
+"n": "Batalha de Waxhaws",
+"y": 1780,
+"lat": 34.742,
+"lon": -80.626,
+"k": "mil",
+"w": "pt:Batalha de Waxhaws",
+"p": 14
+},
+{
+"n": "Batalha do Cabo de São Vicente",
+"y": 1780,
+"lat": 36.818,
+"lon": -8.564,
+"k": "mil",
+"w": "pt:Batalha do Cabo de São Vicente (1780)",
+"p": 17
+},
+{
 "n": "Cerco de Yorktown",
 "y": 1781,
 "lat": 37.231,
@@ -2254,6 +5485,15 @@
 "k": "mil",
 "w": "pt:Batalha de Yorktown",
 "p": 44
+},
+{
+"n": "Batalha de Cowpens",
+"y": 1781,
+"lat": 35.137,
+"lon": -81.816,
+"k": "mil",
+"w": "pt:Batalha de Cowpens",
+"p": 19
 },
 {
 "n": "Tratado de Paris",
@@ -2354,6 +5594,15 @@
 "pl": "Svishtov"
 },
 {
+"n": "Derrota de St. Clair",
+"y": 1791,
+"lat": 40.357,
+"lon": -84.763,
+"k": "mil",
+"w": "pt:Derrota de St. Clair",
+"p": 11
+},
+{
 "n": "Batalha de Valmy",
 "y": 1792,
 "lat": 49.08,
@@ -2384,6 +5633,15 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Jemappes",
+"y": 1792,
+"lat": 50.456,
+"lon": 3.889,
+"k": "mil",
+"w": "pt:Batalha de Jemappes",
+"p": 24
+},
+{
 "n": "Guerra da Vendeia",
 "y": 1793,
 "lat": 46.67,
@@ -2392,6 +5650,78 @@
 "w": "pt:Guerra da Vendeia",
 "p": 50,
 "pl": "Vendeia"
+},
+{
+"n": "Batalha de Hondschoote",
+"y": 1793,
+"lat": 50.98,
+"lon": 2.586,
+"k": "mil",
+"w": "pt:Batalha de Hondschoote",
+"p": 14
+},
+{
+"n": "Batalha de Neerwinden",
+"y": 1793,
+"lat": 50.767,
+"lon": 5.05,
+"k": "mil",
+"w": "pt:Batalha de Neerwinden (1793)",
+"p": 21
+},
+{
+"n": "Batalha de Trouillas",
+"y": 1793,
+"lat": 42.612,
+"lon": 2.809,
+"k": "mil",
+"w": "pt:Batalha de Trouillas",
+"p": 9
+},
+{
+"n": "Batalha de Wattignies",
+"y": 1793,
+"lat": 50.201,
+"lon": 4.013,
+"k": "mil",
+"w": "pt:Batalha de Wattignies",
+"p": 14
+},
+{
+"n": "Batalha de Fallen Timbers",
+"y": 1794,
+"lat": 41.544,
+"lon": -83.698,
+"k": "mil",
+"w": "pt:Batalha de Fallen Timbers",
+"p": 16
+},
+{
+"n": "Batalha de Fleurus",
+"y": 1794,
+"lat": 50.483,
+"lon": 4.533,
+"k": "mil",
+"w": "pt:Batalha de Fleurus (1794)",
+"p": 29
+},
+{
+"n": "Batalha de Maciejowice",
+"y": 1794,
+"lat": 51.706,
+"lon": 21.605,
+"k": "mil",
+"w": "pt:Batalha de Maciejowice",
+"p": 13
+},
+{
+"n": "Batalha de Tourcoing",
+"y": 1794,
+"lat": 50.732,
+"lon": 3.155,
+"k": "mil",
+"w": "pt:Batalha de Tourcoing",
+"p": 11
 },
 {
 "n": "Revolta de 13 de Vendemiário",
@@ -2412,6 +5742,60 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1796",
 "p": 32,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Bassano",
+"y": 1796,
+"lat": 45.767,
+"lon": 11.737,
+"k": "mil",
+"w": "pt:Batalha de Bassano",
+"p": 10
+},
+{
+"n": "Batalha de Castiglione",
+"y": 1796,
+"lat": 45.383,
+"lon": 10.483,
+"k": "mil",
+"w": "pt:Batalha de Castiglione",
+"p": 17
+},
+{
+"n": "Batalha de Lodi",
+"y": 1796,
+"lat": 45.319,
+"lon": 9.509,
+"k": "mil",
+"w": "pt:Batalha de Lodi",
+"p": 31
+},
+{
+"n": "Batalha de Mondovi",
+"y": 1796,
+"lat": 44.383,
+"lon": 7.817,
+"k": "mil",
+"w": "pt:Batalha de Mondovi",
+"p": 18
+},
+{
+"n": "Batalha de Montenotte",
+"y": 1796,
+"lat": 44.399,
+"lon": 8.276,
+"k": "mil",
+"w": "pt:Batalha de Montenotte",
+"p": 20
+},
+{
+"n": "Batalha de Schliengen",
+"y": 1796,
+"lat": 47.756,
+"lon": 7.577,
+"k": "mil",
+"w": "pt:Batalha de Schliengen",
+"p": 9
 },
 {
 "n": "Golpe de 18 de Frutidor",
@@ -2464,6 +5848,33 @@
 "pl": "Primeira República Francesa"
 },
 {
+"n": "Batalha de Bergen",
+"y": 1799,
+"lat": 52.67,
+"lon": 4.7,
+"k": "mil",
+"w": "pt:Batalha de Bergen",
+"p": 10
+},
+{
+"n": "Batalha de Castricum",
+"y": 1799,
+"lat": 52.543,
+"lon": 4.654,
+"k": "mil",
+"w": "pt:Batalha de Castricum",
+"p": 13
+},
+{
+"n": "Batalha de Ostrach",
+"y": 1799,
+"lat": 47.95,
+"lon": 9.383,
+"k": "mil",
+"w": "pt:Batalha de Ostrach",
+"p": 9
+},
+{
 "n": "Batalha de Marengo",
 "y": 1800,
 "lat": 44.883,
@@ -2484,6 +5895,15 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Heliopolis (1800)",
+"y": 1800,
+"lat": 30.167,
+"lon": 31.333,
+"k": "mil",
+"w": "pt:Batalha de Heliopolis (1800)",
+"p": 14
+},
+{
 "n": "Tratado de Lunéville",
 "y": 1801,
 "lat": 48.589,
@@ -2492,6 +5912,24 @@
 "w": "pt:Tratado de Lunéville",
 "p": 37,
 "pl": "Lunéville"
+},
+{
+"n": "Batalha de Alexandria (1801)",
+"y": 1801,
+"lat": 31.22,
+"lon": 29.95,
+"k": "mil",
+"w": "pt:Batalha de Alexandria (1801)",
+"p": 14
+},
+{
+"n": "Batalha de Assaye",
+"y": 1803,
+"lat": 20.235,
+"lon": 75.89,
+"k": "mil",
+"w": "pt:Batalha de Assaye",
+"p": 15
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 1804",
@@ -2541,6 +5979,42 @@
 "pl": "Bratislava"
 },
 {
+"n": "Batalha de Elchingen",
+"y": 1805,
+"lat": 48.454,
+"lon": 10.091,
+"k": "mil",
+"w": "pt:Batalha de Elchingen",
+"p": 15
+},
+{
+"n": "Batalha de Haslach-Jungingen",
+"y": 1805,
+"lat": 48.4,
+"lon": 9.98,
+"k": "mil",
+"w": "pt:Batalha de Haslach-Jungingen",
+"p": 12
+},
+{
+"n": "Batalha de Ulm",
+"y": 1805,
+"lat": 48.383,
+"lon": 9.983,
+"k": "mil",
+"w": "pt:Batalha de Ulm",
+"p": 34
+},
+{
+"n": "Batalha de Wertingen",
+"y": 1805,
+"lat": 48.556,
+"lon": 10.679,
+"k": "mil",
+"w": "pt:Batalha de Wertingen",
+"p": 11
+},
+{
 "n": "Batalha de Jena–Auerstedt",
 "y": 1806,
 "lat": 50.95,
@@ -2549,6 +6023,15 @@
 "w": "pt:Batalha de Jena–Auerstedt",
 "p": 47,
 "pl": "Alemanha"
+},
+{
+"n": "Batalha de Golymin",
+"y": 1806,
+"lat": 52.817,
+"lon": 20.867,
+"k": "mil",
+"w": "pt:Batalha de Golymin",
+"p": 14
 },
 {
 "n": "Tratados de Tilsit",
@@ -2590,6 +6073,15 @@
 "pl": "Constantinopla"
 },
 {
+"n": "Segunda Batalha de Copenhague",
+"y": 1807,
+"lat": 55.667,
+"lon": 12.567,
+"k": "mil",
+"w": "pt:Segunda Batalha de Copenhague",
+"p": 27
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1808",
 "y": 1808,
 "lat": 38.895,
@@ -2619,6 +6111,33 @@
 "p": 15
 },
 {
+"n": "Batalha de Oravais",
+"y": 1808,
+"lat": 63.283,
+"lon": 22.375,
+"k": "mil",
+"w": "pt:Batalha de Oravais",
+"p": 8
+},
+{
+"n": "Batalha do Vimeiro",
+"y": 1808,
+"lat": 39.176,
+"lon": -9.316,
+"k": "mil",
+"w": "pt:Batalha do Vimeiro",
+"p": 17
+},
+{
+"n": "Combate de Évora",
+"y": 1808,
+"lat": 38.571,
+"lon": -7.909,
+"k": "mil",
+"w": "pt:Combate de Évora",
+"p": 9
+},
+{
 "n": "Batalha de Wagram",
 "y": 1809,
 "lat": 48.296,
@@ -2646,6 +6165,42 @@
 "w": "pt:Golpe de Estado de 1809 na Suécia",
 "p": 12,
 "pl": "Suécia"
+},
+{
+"n": "Batalha de Abensberg",
+"y": 1809,
+"lat": 48.809,
+"lon": 11.864,
+"k": "mil",
+"w": "pt:Batalha de Abensberg",
+"p": 18
+},
+{
+"n": "Batalha de Landshut",
+"y": 1809,
+"lat": 48.539,
+"lon": 12.151,
+"k": "mil",
+"w": "pt:Batalha de Landshut",
+"p": 15
+},
+{
+"n": "Batalha de Ratisbon",
+"y": 1809,
+"lat": 49.017,
+"lon": 12.1,
+"k": "mil",
+"w": "pt:Batalha de Ratisbona",
+"p": 15
+},
+{
+"n": "Batalha do Carvalho d'Este",
+"y": 1809,
+"lat": 41.544,
+"lon": -8.422,
+"k": "mil",
+"w": "pt:Batalha do Carvalho d'Este",
+"p": 8
 },
 {
 "n": "Revolução de Maio",
@@ -2678,6 +6233,15 @@
 "pl": "Colômbia"
 },
 {
+"n": "Batalha do Buçaco",
+"y": 1810,
+"lat": 40.344,
+"lon": -8.338,
+"k": "mil",
+"w": "pt:Batalha do Buçaco",
+"p": 11
+},
+{
 "n": "Ata da Declaração de Independência da Venezuela",
 "y": 1811,
 "lat": 10.506,
@@ -2686,6 +6250,42 @@
 "w": "pt:Ata da Declaração de Independência da Venezuela",
 "p": 14,
 "pl": "Venezuela"
+},
+{
+"n": "Batalha de Barrosa",
+"y": 1811,
+"lat": 36.337,
+"lon": -6.157,
+"k": "mil",
+"w": "pt:Batalha de Barrosa",
+"p": 11
+},
+{
+"n": "Batalha de Lissa",
+"y": 1811,
+"lat": 43.089,
+"lon": 16.172,
+"k": "mil",
+"w": "pt:Batalha de Lissa (1811)",
+"p": 16
+},
+{
+"n": "Batalha de Tippecanoe",
+"y": 1811,
+"lat": 40.507,
+"lon": -86.844,
+"k": "mil",
+"w": "pt:Batalha de Tippecanoe",
+"p": 21
+},
+{
+"n": "Primeiro Cerco de Badajoz",
+"y": 1811,
+"lat": 38.895,
+"lon": -6.98,
+"k": "mil",
+"w": "pt:Batalha de Gévora",
+"p": 13
 },
 {
 "n": "Batalha de Borodino",
@@ -2726,6 +6326,24 @@
 "pl": "Reino Unido da Grã-Bretanha e Irlanda"
 },
 {
+"n": "Batalha de Queenston Heights",
+"y": 1812,
+"lat": 43.162,
+"lon": -79.051,
+"k": "mil",
+"w": "pt:Batalha de Queenston Heights",
+"p": 18
+},
+{
+"n": "Batalha de Smolensk",
+"y": 1812,
+"lat": 54.783,
+"lon": 32.05,
+"k": "mil",
+"w": "pt:Batalha de Smolensk (1812)",
+"p": 31
+},
+{
 "n": "Batalha das Nações",
 "y": 1813,
 "lat": 51.312,
@@ -2752,6 +6370,78 @@
 "w": "pt:Ata solene da declaração de independência da América Setentrional",
 "p": 9,
 "pl": "México"
+},
+{
+"n": "Batalha de Castalla",
+"y": 1813,
+"lat": 38.6,
+"lon": -0.667,
+"k": "mil",
+"w": "pt:Batalha de Castalla",
+"p": 8
+},
+{
+"n": "Batalha de Gidá",
+"y": 1813,
+"lat": 21.543,
+"lon": 39.323,
+"k": "mil",
+"w": "pt:Batalha de Gidá (1813)",
+"p": 10
+},
+{
+"n": "Batalha de San Marcial",
+"y": 1813,
+"lat": 43.328,
+"lon": -1.761,
+"k": "mil",
+"w": "pt:Batalha de San Marcial",
+"p": 10
+},
+{
+"n": "Batalha de Stoney Creek",
+"y": 1813,
+"lat": 43.218,
+"lon": -79.764,
+"k": "mil",
+"w": "pt:Batalha de Stoney Creek",
+"p": 8
+},
+{
+"n": "Batalha de Vitória",
+"y": 1813,
+"lat": 42.85,
+"lon": -2.683,
+"k": "mil",
+"w": "pt:Batalha de Vitória",
+"p": 31
+},
+{
+"n": "Batalha do Bidasoa",
+"y": 1813,
+"lat": 43.31,
+"lon": -1.703,
+"k": "mil",
+"w": "pt:Batalha do Bidasoa",
+"p": 9
+},
+{
+"n": "Batalha do Lago Erie",
+"y": 1813,
+"lat": 41.662,
+"lon": -82.825,
+"k": "mil",
+"w": "pt:Batalha do Lago Erie",
+"p": 18
+},
+{
+"n": "Batalha do Tâmisa (1813)",
+"y": 1813,
+"lat": 42.562,
+"lon": -81.931,
+"k": "mil",
+"w": "pt:Batalha do Tâmisa (1813)",
+"p": 18
 },
 {
 "n": "Tratado de Paris",
@@ -2782,6 +6472,51 @@
 "w": "pt:Tratado de Fontainebleau (1814)",
 "p": 31,
 "pl": "Palácio de Fontainebleau"
+},
+{
+"n": "Batalha de Baltimore",
+"y": 1814,
+"lat": 39.263,
+"lon": -76.58,
+"k": "mil",
+"w": "pt:Batalha de Baltimore",
+"p": 17
+},
+{
+"n": "Batalha de Champaubert",
+"y": 1814,
+"lat": 48.881,
+"lon": 3.776,
+"k": "mil",
+"w": "pt:Batalha de Champaubert",
+"p": 19
+},
+{
+"n": "Batalha de Orthez",
+"y": 1814,
+"lat": 43.505,
+"lon": -0.776,
+"k": "mil",
+"w": "pt:Batalha de Orthez",
+"p": 9
+},
+{
+"n": "Batalha de Toulouse",
+"y": 1814,
+"lat": 43.604,
+"lon": 1.444,
+"k": "mil",
+"w": "pt:Batalha de Toulouse (1814)",
+"p": 15
+},
+{
+"n": "Batalha de Vauchamps",
+"y": 1814,
+"lat": 48.881,
+"lon": 3.616,
+"k": "mil",
+"w": "pt:Batalha de Vauchamps",
+"p": 13
 },
 {
 "n": "Batalha de Waterloo",
@@ -2842,6 +6577,15 @@
 "pl": "Índias Orientais Holandesas"
 },
 {
+"n": "Batalha de Tolentino",
+"y": 1815,
+"lat": 43.214,
+"lon": 13.291,
+"k": "mil",
+"w": "pt:Batalha de Tolentino",
+"p": 20
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1816",
 "y": 1816,
 "lat": 38.895,
@@ -2850,6 +6594,24 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1816",
 "p": 29,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Chacabuco",
+"y": 1817,
+"lat": -32.993,
+"lon": -70.684,
+"k": "mil",
+"w": "pt:Batalha de Chacabuco",
+"p": 21
+},
+{
+"n": "Batalha de Maipú",
+"y": 1818,
+"lat": -33.501,
+"lon": -70.772,
+"k": "mil",
+"w": "pt:Batalha de Maipú",
+"p": 23
 },
 {
 "n": "Massacre de Peterloo",
@@ -2911,6 +6673,24 @@
 "pl": "México"
 },
 {
+"n": "Batalha de Carabobo",
+"y": 1821,
+"lat": 10.005,
+"lon": -68.166,
+"k": "mil",
+"w": "pt:Batalha de Carabobo (1821)",
+"p": 18
+},
+{
+"n": "Batalha de Gravia Inn",
+"y": 1821,
+"lat": 38.671,
+"lon": 22.429,
+"k": "mil",
+"w": "pt:Batalha do caravançarai de Gravia",
+"p": 15
+},
+{
 "n": "Independência do Brasil",
 "y": 1822,
 "lat": -23.585,
@@ -2918,6 +6698,15 @@
 "k": "pol",
 "w": "pt:Independência do Brasil",
 "p": 27
+},
+{
+"n": "Batalha de Pichincha",
+"y": 1822,
+"lat": -0.219,
+"lon": -78.527,
+"k": "mil",
+"w": "pt:Batalha de Pichincha",
+"p": 17
 },
 {
 "n": "Batalha de Ayacucho",
@@ -2937,6 +6726,24 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1824",
 "p": 28,
 "pl": "Estados Unidos"
+},
+{
+"n": "Destruição de Psara",
+"y": 1824,
+"lat": 38.569,
+"lon": 25.585,
+"k": "mil",
+"w": "pt:Destruição de Psara",
+"p": 16
+},
+{
+"n": "Massacre de Kasos",
+"y": 1824,
+"lat": 35.406,
+"lon": 26.916,
+"k": "mil",
+"w": "pt:Massacre de Kasos",
+"p": 8
 },
 {
 "n": "Revolta Dezembrista",
@@ -3017,6 +6824,15 @@
 "pl": "Paris"
 },
 {
+"n": "Batalha de Goliad",
+"y": 1835,
+"lat": 28.647,
+"lon": -97.382,
+"k": "mil",
+"w": "pt:Batalha de Goliad",
+"p": 12
+},
+{
 "n": "Batalha do Álamo",
 "y": 1836,
 "lat": 29.426,
@@ -3045,6 +6861,24 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1836",
 "p": 27,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Coleto",
+"y": 1836,
+"lat": 28.686,
+"lon": -97.233,
+"k": "mil",
+"w": "pt:Batalha de Coleto",
+"p": 10
+},
+{
+"n": "Batalha de San Patricio",
+"y": 1836,
+"lat": 27.959,
+"lon": -97.773,
+"k": "mil",
+"w": "pt:Batalha de San Patricio",
+"p": 12
 },
 {
 "n": "Tratado de Londres",
@@ -3086,6 +6920,15 @@
 "pl": "Reino da Grécia"
 },
 {
+"n": "Cerco de Montevidéu",
+"y": 1843,
+"lat": -34.867,
+"lon": -56.167,
+"k": "mil",
+"w": "pt:Cerco de Montevidéu (1843–1851)",
+"p": 11
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1844",
 "y": 1844,
 "lat": 38.895,
@@ -3094,6 +6937,87 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1844",
 "p": 26,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Monterrei",
+"y": 1846,
+"lat": 25.682,
+"lon": -100.311,
+"k": "mil",
+"w": "pt:Batalha de Monterrei",
+"p": 17
+},
+{
+"n": "Batalha de Palo Alto",
+"y": 1846,
+"lat": 26.02,
+"lon": -97.465,
+"k": "mil",
+"w": "pt:Batalha de Palo Alto",
+"p": 16
+},
+{
+"n": "Batalha de Sobraon",
+"y": 1846,
+"lat": 31.183,
+"lon": 74.85,
+"k": "mil",
+"w": "pt:Batalha de Sobraon",
+"p": 14
+},
+{
+"n": "Batalha de Buena Vista",
+"y": 1847,
+"lat": 25.337,
+"lon": -101.046,
+"k": "mil",
+"w": "pt:Batalha de Buena Vista",
+"p": 14
+},
+{
+"n": "Batalha de Cerro Gordo",
+"y": 1847,
+"lat": 19.53,
+"lon": -96.91,
+"k": "mil",
+"w": "pt:Batalha de Cerro Gordo",
+"p": 10
+},
+{
+"n": "Batalha de Chapultepec",
+"y": 1847,
+"lat": 19.421,
+"lon": -99.182,
+"k": "mil",
+"w": "pt:Batalha de Chapultepec",
+"p": 19
+},
+{
+"n": "Batalha de Churubusco",
+"y": 1847,
+"lat": 19.356,
+"lon": -99.149,
+"k": "mil",
+"w": "pt:Batalha de Churubusco",
+"p": 12
+},
+{
+"n": "Batalha de Molino del Rey",
+"y": 1847,
+"lat": 19.419,
+"lon": -99.191,
+"k": "mil",
+"w": "pt:Batalha de Molino del Rey",
+"p": 11
+},
+{
+"n": "Cerco de Veracruz",
+"y": 1847,
+"lat": 19.19,
+"lon": -96.153,
+"k": "mil",
+"w": "pt:Cerco de Veracruz",
+"p": 15
 },
 {
 "n": "Revolução francesa de 1848",
@@ -3175,6 +7099,15 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Monte Caseros",
+"y": 1852,
+"lat": -34.603,
+"lon": -58.612,
+"k": "mil",
+"w": "pt:Batalha de Monte Caseros",
+"p": 16
+},
+{
 "n": "Compra Gadsden",
 "y": 1853,
 "lat": 33.1,
@@ -3182,6 +7115,15 @@
 "k": "dip",
 "w": "pt:Compra Gadsden",
 "p": 37
+},
+{
+"n": "Batalha de Sinop",
+"y": 1853,
+"lat": 42.02,
+"lon": 35.15,
+"k": "mil",
+"w": "pt:Batalha de Sinope",
+"p": 33
 },
 {
 "n": "Batalha de Balaclava",
@@ -3212,6 +7154,24 @@
 "w": "pt:Tratado de Shimoda",
 "p": 27,
 "pl": "Shimoda"
+},
+{
+"n": "Batalha de Kinburn",
+"y": 1855,
+"lat": 46.602,
+"lon": 31.498,
+"k": "mil",
+"w": "pt:Batalha de Kinburn (1855)",
+"p": 15
+},
+{
+"n": "Cerco de Kars",
+"y": 1855,
+"lat": 40.617,
+"lon": 43.1,
+"k": "mil",
+"w": "pt:Cerco de Carse",
+"p": 16
 },
 {
 "n": "Tratado de Paris",
@@ -3263,6 +7223,33 @@
 "pl": "Itália"
 },
 {
+"n": "Batalha de Magenta",
+"y": 1859,
+"lat": 45.456,
+"lon": 8.802,
+"k": "mil",
+"w": "pt:Batalha de Magenta",
+"p": 28
+},
+{
+"n": "Batalha de Palestro",
+"y": 1859,
+"lat": 45.312,
+"lon": 8.546,
+"k": "mil",
+"w": "pt:Batalha de Palestro",
+"p": 12
+},
+{
+"n": "Batalha de Varese",
+"y": 1859,
+"lat": 45.809,
+"lon": 8.848,
+"k": "mil",
+"w": "pt:Batalha de Varese",
+"p": 11
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1860",
 "y": 1860,
 "lat": 38.895,
@@ -3293,6 +7280,24 @@
 "pl": "Japão"
 },
 {
+"n": "Batalha de Castelfidardo",
+"y": 1860,
+"lat": 43.217,
+"lon": 13.383,
+"k": "mil",
+"w": "pt:Batalha de Castelfidardo",
+"p": 14
+},
+{
+"n": "Batalha dos Castillejos",
+"y": 1860,
+"lat": 35.846,
+"lon": -5.388,
+"k": "mil",
+"w": "pt:Batalha dos Castillejos",
+"p": 8
+},
+{
 "n": "Batalha de Forte Sumter",
 "y": 1861,
 "lat": 32.752,
@@ -3313,6 +7318,24 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Big Bethel",
+"y": 1861,
+"lat": 37.094,
+"lon": -76.425,
+"k": "mil",
+"w": "pt:Batalha de Big Bethel",
+"p": 13
+},
+{
+"n": "Batalha de Wilson's Creek",
+"y": 1861,
+"lat": 37.1,
+"lon": -93.407,
+"k": "mil",
+"w": "pt:Batalha de Wilson's Creek",
+"p": 20
+},
+{
 "n": "Batalha de Antietam",
 "y": 1862,
 "lat": 39.473,
@@ -3330,6 +7353,15 @@
 "k": "mil",
 "w": "pt:Revolta Dungan",
 "p": 28
+},
+{
+"n": "Batalha de Puebla",
+"y": 1862,
+"lat": 19.05,
+"lon": -98.208,
+"k": "mil",
+"w": "pt:Batalha de Puebla",
+"p": 31
 },
 {
 "n": "Batalha de Gettysburg",
@@ -3359,6 +7391,24 @@
 "w": "pt:Distúrbios do recrutamento em Nova York",
 "p": 27,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Chickamauga",
+"y": 1863,
+"lat": 34.918,
+"lon": -85.261,
+"k": "mil",
+"w": "pt:Batalha de Chickamauga",
+"p": 28
+},
+{
+"n": "Massacre de Lawrence",
+"y": 1863,
+"lat": 38.964,
+"lon": -95.236,
+"k": "mil",
+"w": "pt:Massacre de Lawrence",
+"p": 10
 },
 {
 "n": "Primeira Convenção de Genebra",
@@ -3391,6 +7441,60 @@
 "pl": "Viena"
 },
 {
+"n": "Batalha da Cratera",
+"y": 1864,
+"lat": 37.218,
+"lon": -77.378,
+"k": "mil",
+"w": "pt:Batalha da Cratera",
+"p": 14
+},
+{
+"n": "Batalha da Igreja de Ezra",
+"y": 1864,
+"lat": 33.753,
+"lon": -84.439,
+"k": "mil",
+"w": "pt:Batalha da Igreja de Ezra",
+"p": 9
+},
+{
+"n": "Batalha da Montanha Cloyd",
+"y": 1864,
+"lat": 37.175,
+"lon": -80.709,
+"k": "mil",
+"w": "pt:Batalha da Montanha Cloyd",
+"p": 8
+},
+{
+"n": "Batalha de Atlanta",
+"y": 1864,
+"lat": 33.746,
+"lon": -84.349,
+"k": "mil",
+"w": "pt:Batalha de Atlanta",
+"p": 19
+},
+{
+"n": "Batalha de Franklin",
+"y": 1864,
+"lat": 35.917,
+"lon": -86.873,
+"k": "mil",
+"w": "pt:Batalha de Franklin",
+"p": 16
+},
+{
+"n": "Batalha de Westport",
+"y": 1864,
+"lat": 39.03,
+"lon": -94.594,
+"k": "mil",
+"w": "pt:Batalha de Westport",
+"p": 12
+},
+{
 "n": "Assassinato de Abraham Lincoln",
 "y": 1865,
 "lat": 38.896,
@@ -3407,6 +7511,24 @@
 "lon": -58.839,
 "k": "mil",
 "w": "pt:Batalha Naval do Riachuelo",
+"p": 14
+},
+{
+"n": "Batalha de Appomattox Court House",
+"y": 1865,
+"lat": 37.377,
+"lon": -78.796,
+"k": "mil",
+"w": "pt:Batalha de Appomattox Court House",
+"p": 26
+},
+{
+"n": "Batalha de Bentonville",
+"y": 1865,
+"lat": 35.306,
+"lon": -78.323,
+"k": "mil",
+"w": "pt:Batalha de Bentonville",
 "p": 14
 },
 {
@@ -3427,6 +7549,15 @@
 "w": "pt:Paz de Praga (1866)",
 "p": 31,
 "pl": "Praga"
+},
+{
+"n": "Batalha de Callao",
+"y": 1866,
+"lat": -12.048,
+"lon": -77.154,
+"k": "mil",
+"w": "pt:Batalha do Callao",
+"p": 11
 },
 {
 "n": "Compra do Alasca",
@@ -3488,6 +7619,15 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Toba-Fushimi",
+"y": 1868,
+"lat": 35.012,
+"lon": 135.768,
+"k": "mil",
+"w": "pt:Batalha de Toba-Fushimi",
+"p": 25
+},
+{
 "n": "Inauguração do Canal de Suez",
 "y": 1869,
 "lat": 31.26,
@@ -3505,6 +7645,15 @@
 "w": "pt:Batalha de Sedan",
 "p": 46,
 "pl": "França"
+},
+{
+"n": "Batalha de Cerro Corá",
+"y": 1870,
+"lat": -22.652,
+"lon": -56.025,
+"k": "mil",
+"w": "pt:Batalha de Cerro Corá",
+"p": 12
 },
 {
 "n": "Comuna de Paris",
@@ -3586,6 +7735,15 @@
 "pl": "Ilha Ganghwa"
 },
 {
+"n": "Batalha de Shiroyama",
+"y": 1877,
+"lat": 31.597,
+"lon": 130.55,
+"k": "mil",
+"w": "pt:Batalha de Shiroyama",
+"p": 25
+},
+{
 "n": "Tratado de Santo Estêvão",
 "y": 1878,
 "lat": 40.959,
@@ -3616,6 +7774,24 @@
 "pl": "Reino Zulu"
 },
 {
+"n": "Batalha Naval de Iquique",
+"y": 1879,
+"lat": -20.202,
+"lon": -70.156,
+"k": "mil",
+"w": "pt:Batalha Naval de Iquique",
+"p": 16
+},
+{
+"n": "Combate Naval de Angamos",
+"y": 1879,
+"lat": -23.033,
+"lon": -70.592,
+"k": "mil",
+"w": "pt:Combate Naval de Angamos",
+"p": 14
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1880",
 "y": 1880,
 "lat": 38.895,
@@ -3624,6 +7800,24 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1880",
 "p": 26,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Candaar",
+"y": 1880,
+"lat": 31.617,
+"lon": 65.717,
+"k": "mil",
+"w": "pt:Batalha de Candaar (1880)",
+"p": 8
+},
+{
+"n": "Batalha do Alto da Aliança",
+"y": 1880,
+"lat": -18.0,
+"lon": -70.294,
+"k": "mil",
+"w": "pt:Batalha do Alto da Aliança",
+"p": 11
 },
 {
 "n": "Assassinato de James A. Garfield",
@@ -3644,6 +7838,15 @@
 "w": "pt:Assassinato de Alexandre II da Rússia",
 "p": 19,
 "pl": "Império Russo"
+},
+{
+"n": "Batalha de Tel el-Kebir",
+"y": 1882,
+"lat": 30.667,
+"lon": 31.933,
+"k": "mil",
+"w": "pt:Batalha de Tel el-Kebir",
+"p": 17
 },
 {
 "n": "Erupção do Krakatoa em 1883",
@@ -3693,6 +7896,15 @@
 "w": "en:Kapsin Coup",
 "p": 18,
 "pl": "Dinastia Joseon"
+},
+{
+"n": "Batalha de Abu Klea",
+"y": 1885,
+"lat": 16.983,
+"lon": 33.3,
+"k": "mil",
+"w": "pt:Batalha de Abu Klea",
+"p": 14
 },
 {
 "n": "Revolta de Haymarket",
@@ -3891,6 +8103,78 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Batalha de Manila",
+"y": 1898,
+"lat": 14.583,
+"lon": 121.0,
+"k": "mil",
+"w": "pt:Batalha de Manila (1898)",
+"p": 9
+},
+{
+"n": "Batalha de Ondurmã",
+"y": 1898,
+"lat": 15.752,
+"lon": 32.52,
+"k": "mil",
+"w": "pt:Batalha de Ondurmã",
+"p": 30
+},
+{
+"n": "Batalha de San Juan Hill",
+"y": 1898,
+"lat": 20.021,
+"lon": -75.796,
+"k": "mil",
+"w": "pt:Batalha de San Juan Hill",
+"p": 10
+},
+{
+"n": "Batalha de Santiago de Cuba",
+"y": 1898,
+"lat": 19.96,
+"lon": -75.875,
+"k": "mil",
+"w": "pt:Batalha de Santiago de Cuba",
+"p": 15
+},
+{
+"n": "Captura de Guam",
+"y": 1898,
+"lat": 13.467,
+"lon": 144.691,
+"k": "mil",
+"w": "pt:Captura de Guam",
+"p": 8
+},
+{
+"n": "Batalha de Colenso",
+"y": 1899,
+"lat": -28.734,
+"lon": 29.823,
+"k": "mil",
+"w": "pt:Batalha de Colenso",
+"p": 14
+},
+{
+"n": "Batalha de Magersfontein",
+"y": 1899,
+"lat": -28.969,
+"lon": 24.698,
+"k": "mil",
+"w": "pt:Batalha de Magersfontein",
+"p": 17
+},
+{
+"n": "Batalha de Tirad Pass",
+"y": 1899,
+"lat": 17.142,
+"lon": 120.629,
+"k": "mil",
+"w": "pt:Batalha do passo de Tirad",
+"p": 11
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1900",
 "y": 1900,
 "lat": 38.895,
@@ -3948,6 +8232,24 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1904",
 "p": 27,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha da Baía de Chemulpo",
+"y": 1904,
+"lat": 37.347,
+"lon": 126.523,
+"k": "mil",
+"w": "pt:Batalha da Baía de Chemulpo",
+"p": 19
+},
+{
+"n": "Batalha de Port Arthur",
+"y": 1904,
+"lat": 38.775,
+"lon": 121.265,
+"k": "mil",
+"w": "pt:Batalha de Port Arthur",
+"p": 28
 },
 {
 "n": "Revolução Russa de 1905",
@@ -4114,6 +8416,15 @@
 "k": "mil",
 "w": "pt:Revolta de Wuchang",
 "p": 35
+},
+{
+"n": "Batalha de Tobruk",
+"y": 1911,
+"lat": 32.076,
+"lon": 23.961,
+"k": "mil",
+"w": "pt:Batalha de Tobruque (1911)",
+"p": 10
 },
 {
 "n": "Naufrágio do Titanic",
@@ -4284,6 +8595,33 @@
 "pl": "Turquia"
 },
 {
+"n": "Ataque a Scarborough, Hartlepool e Whitby",
+"y": 1914,
+"lat": 54.277,
+"lon": 0.402,
+"k": "mil",
+"w": "pt:Ataque a Scarborough, Hartlepool e Whitby",
+"p": 19
+},
+{
+"n": "Batalha de Coronel",
+"y": 1914,
+"lat": -36.984,
+"lon": -73.814,
+"k": "mil",
+"w": "pt:Batalha de Coronel",
+"p": 34
+},
+{
+"n": "Batalha de Gumbinnen",
+"y": 1914,
+"lat": 54.6,
+"lon": 22.2,
+"k": "mil",
+"w": "pt:Batalha de Gumbinnen",
+"p": 27
+},
+{
 "n": "Tratado de Londres",
 "y": 1915,
 "lat": 51.507,
@@ -4311,6 +8649,15 @@
 "k": "mil",
 "w": "pt:Resistência de Vã",
 "p": 27
+},
+{
+"n": "Terceira Batalha do Isonzo",
+"y": 1915,
+"lat": 45.857,
+"lon": 13.4,
+"k": "mil",
+"w": "pt:Terceira Batalha do Isonzo",
+"p": 17
 },
 {
 "n": "Batalha de Verdun",
@@ -4369,6 +8716,33 @@
 "w": "pt:Eleição presidencial nos Estados Unidos em 1916",
 "p": 26,
 "pl": "Estados Unidos"
+},
+{
+"n": "Batalha de Asiago",
+"y": 1916,
+"lat": 45.902,
+"lon": 11.509,
+"k": "mil",
+"w": "pt:Batalha de Asiago",
+"p": 24
+},
+{
+"n": "Batalha de Katia",
+"y": 1916,
+"lat": 30.967,
+"lon": 32.75,
+"k": "mil",
+"w": "pt:Batalha de Katia",
+"p": 9
+},
+{
+"n": "Batalha de Magdhaba",
+"y": 1916,
+"lat": 30.89,
+"lon": 34.02,
+"k": "mil",
+"w": "pt:Batalha de Magdhaba",
+"p": 12
 },
 {
 "n": "Revolução Russa de 1917",
@@ -4448,6 +8822,24 @@
 "w": "pt:Restauração Manchu",
 "p": 15,
 "pl": "Pequim"
+},
+{
+"n": "Batalha de Bersebá",
+"y": 1917,
+"lat": 31.25,
+"lon": 34.8,
+"k": "mil",
+"w": "pt:Batalha de Bersebá",
+"p": 19
+},
+{
+"n": "Batalha de Rafa",
+"y": 1917,
+"lat": 31.265,
+"lon": 34.235,
+"k": "mil",
+"w": "pt:Batalha de Rafa",
+"p": 10
 },
 {
 "n": "Tratado de Brest-Litovski",
@@ -4554,6 +8946,24 @@
 "lon": 30.516,
 "k": "dip",
 "w": "pt:Ato de Unificação",
+"p": 23
+},
+{
+"n": "Batalha de Alepo (1918)",
+"y": 1918,
+"lat": 36.226,
+"lon": 37.155,
+"k": "mil",
+"w": "pt:Batalha de Alepo (1918)",
+"p": 8
+},
+{
+"n": "Batalha de Megido",
+"y": 1918,
+"lat": 32.4,
+"lon": 34.883,
+"k": "mil",
+"w": "pt:Batalha de Megido (1918)",
 "p": 23
 },
 {
@@ -5380,6 +9790,24 @@
 "pl": "Reino Unido"
 },
 {
+"n": "Batalha de Maiorca",
+"y": 1936,
+"lat": 39.617,
+"lon": 2.983,
+"k": "mil",
+"w": "pt:Batalha de Maiorca",
+"p": 13
+},
+{
+"n": "Batalha de Talavera de la Reina",
+"y": 1936,
+"lat": 39.958,
+"lon": -4.833,
+"k": "mil",
+"w": "pt:Batalha de Talavera de la Reina",
+"p": 11
+},
+{
 "n": "Massacre de Nanquim",
 "y": 1937,
 "lat": 32.038,
@@ -5409,6 +9837,42 @@
 "pl": "Taiwan"
 },
 {
+"n": "Batalha de Guadalajara",
+"y": 1937,
+"lat": 40.633,
+"lon": -3.167,
+"k": "mil",
+"w": "pt:Batalha de Guadalajara",
+"p": 21
+},
+{
+"n": "Batalha de Jarama",
+"y": 1937,
+"lat": 40.218,
+"lon": -3.504,
+"k": "mil",
+"w": "pt:Batalha de Jarama",
+"p": 18
+},
+{
+"n": "Batalha de Santander",
+"y": 1937,
+"lat": 43.45,
+"lon": -3.8,
+"k": "mil",
+"w": "pt:Batalha de Santander",
+"p": 13
+},
+{
+"n": "Batalha do Cabo de Cherchell",
+"y": 1937,
+"lat": 36.907,
+"lon": 2.203,
+"k": "mil",
+"w": "pt:Batalha do Cabo de Cherchell",
+"p": 10
+},
+{
 "n": "Acordo de Munique",
 "y": 1938,
 "lat": 48.146,
@@ -5436,6 +9900,15 @@
 "k": "mil",
 "w": "pt:Batalha do Lago Khasan",
 "p": 34
+},
+{
+"n": "Batalha de Wuhan",
+"y": 1938,
+"lat": 30.567,
+"lon": 114.267,
+"k": "mil",
+"w": "pt:Batalha de Wuhan",
+"p": 25
 },
 {
 "n": "Pacto Molotov-Ribbentrop",
@@ -5595,6 +10068,24 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Ataque a Mers-el-Kébir",
+"y": 1940,
+"lat": 35.719,
+"lon": -0.689,
+"k": "mil",
+"w": "pt:Ataque a Mers-el-Kébir",
+"p": 32
+},
+{
+"n": "Batalha da Calábria",
+"y": 1940,
+"lat": 37.667,
+"lon": 17.333,
+"k": "mil",
+"w": "pt:Batalha da Calábria",
+"p": 23
+},
+{
 "n": "Ataque a Pearl Harbor",
 "y": 1941,
 "lat": 21.365,
@@ -5724,6 +10215,33 @@
 "pl": "Reino do Iraque"
 },
 {
+"n": "Batalha de Palmira (1941)",
+"y": 1941,
+"lat": 34.55,
+"lon": 38.283,
+"k": "mil",
+"w": "pt:Batalha de Palmira (1941)",
+"p": 10
+},
+{
+"n": "Operação Strafgericht",
+"y": 1941,
+"lat": 44.817,
+"lon": 20.467,
+"k": "mil",
+"w": "pt:Operação Strafgericht",
+"p": 24
+},
+{
+"n": "Última batalha do Bismarck",
+"y": 1941,
+"lat": 48.167,
+"lon": -16.2,
+"k": "mil",
+"w": "pt:Última batalha do Bismarck",
+"p": 18
+},
+{
 "n": "Batalha de Stalingrado",
 "y": 1942,
 "lat": 48.715,
@@ -5822,6 +10340,42 @@
 "pl": "Washington, D.C."
 },
 {
+"n": "Batalha da Ilha Savo",
+"y": 1942,
+"lat": -9.133,
+"lon": 159.817,
+"k": "mil",
+"w": "pt:Batalha da Ilha Savo",
+"p": 29
+},
+{
+"n": "Batalha da Ponte Sittang",
+"y": 1942,
+"lat": 17.367,
+"lon": 96.883,
+"k": "mil",
+"w": "pt:Batalha da Ponte Sittang",
+"p": 8
+},
+{
+"n": "Batalha de Tassafaronga",
+"y": 1942,
+"lat": -9.2,
+"lon": 159.833,
+"k": "mil",
+"w": "pt:Batalha de Tassafaronga",
+"p": 24
+},
+{
+"n": "Batalha do Tenaru",
+"y": 1942,
+"lat": -9.422,
+"lon": 160.067,
+"k": "mil",
+"w": "pt:Batalha do Tenaru",
+"p": 23
+},
+{
 "n": "Batalha de Kursk",
 "y": 1943,
 "lat": 51.7,
@@ -5908,6 +10462,33 @@
 "w": "pt:Revolução de 43",
 "p": 13,
 "pl": "Argentina"
+},
+{
+"n": "Batalha de Arawe",
+"y": 1943,
+"lat": -6.154,
+"lon": 149.037,
+"k": "mil",
+"w": "pt:Batalha de Arawe",
+"p": 14
+},
+{
+"n": "Batalha de Kiev (1943)",
+"y": 1943,
+"lat": 50.45,
+"lon": 30.523,
+"k": "mil",
+"w": "pt:Batalha de Kiev (1943)",
+"p": 29
+},
+{
+"n": "Batalha de Smolensk",
+"y": 1943,
+"lat": 54.783,
+"lon": 32.05,
+"k": "mil",
+"w": "pt:Batalha de Smolensk (1943)",
+"p": 32
 },
 {
 "n": "Desembarque na Normandia",
@@ -6077,6 +10658,24 @@
 "pl": "Bulgária"
 },
 {
+"n": "Batalha de Guam",
+"y": 1944,
+"lat": 13.403,
+"lon": 144.663,
+"k": "mil",
+"w": "pt:Batalha de Guam (1944)",
+"p": 31
+},
+{
+"n": "Batalha de Kohima",
+"y": 1944,
+"lat": 25.668,
+"lon": 94.103,
+"k": "mil",
+"w": "pt:Batalha de Coimá",
+"p": 32
+},
+{
 "n": "Bombas atômicas de Hiroshima e Nagasaki",
 "y": 1945,
 "lat": 34.395,
@@ -6220,6 +10819,42 @@
 "w": "pt:Incidente de Kyūjō",
 "p": 21,
 "pl": "Kōkyo"
+},
+{
+"n": "Batalha de Balikpapan",
+"y": 1945,
+"lat": -1.273,
+"lon": 116.849,
+"k": "mil",
+"w": "pt:Batalha de Balikpapan (1945)",
+"p": 11
+},
+{
+"n": "Batalha de Manila",
+"y": 1945,
+"lat": 14.583,
+"lon": 120.967,
+"k": "mil",
+"w": "pt:Batalha de Manila (1945)",
+"p": 31
+},
+{
+"n": "Batalha de Tarakan (1945)",
+"y": 1945,
+"lat": 3.35,
+"lon": 117.567,
+"k": "mil",
+"w": "pt:Batalha de Tarakan (1945)",
+"p": 14
+},
+{
+"n": "Bolsão do Ruhr",
+"y": 1945,
+"lat": 51.467,
+"lon": 7.55,
+"k": "mil",
+"w": "pt:Bolsão do Ruhr",
+"p": 26
 },
 {
 "n": "Referendo institucional italiano de 1946",

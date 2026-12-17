@@ -16,3 +16,6 @@ referendo Q43109 (15), batalha Q178561 (35), revolução Q10931 (15), tratado Q1
 atentado Q2223653 (25), terremoto Q7944 (25), assassinato Q3882219 (12), declaração de independência Q1464916 (8),
 protesto Q273120 (25), genocídio Q41207 (25), cerco Q188055 (45), rebelião Q124734 (25), desastre Q8065 (30),
 pandemia Q12184 (15), erupção Q7692360 (25), ciclone Q8092 (30).
+
+## Batalhas do HCED (17/dez/2026)
++515 eventos "mil" (events.json: 1268 -> 1783). Fonte: HCED (Harvard Dataverse, doi:10.7910/DVN/6ZFC0V, CC0) casada com Wikidata (batalhas com >=8 Wikipedias, consulta em wd-batalhas-query.py, CC0): mesmo nome (en), ano +-1 ano e <=1,5 grau; só entram as com artigo na Wikipedia em português; sem duplicar eventos "mil" a <1 grau e +-1 ano. Faltam ~100 itens que levaram 429 na busca de títulos e batalhas sem página em pt.
