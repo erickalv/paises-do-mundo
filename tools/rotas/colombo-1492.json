@@ -1,0 +1,62 @@
+{
+ "nome": "Primeira viagem de Colombo",
+ "fonte": "en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus (datas e lugares); coordenadas dos lugares pelo Wikidata (CC0). Cuba e Hispaniola = centro da ilha/país, aproximado; Guanahani = San Salvador (identificação disputada).",
+ "pontos": [
+  {
+   "data": "1492-08-03",
+   "lugar": "Palos de la Frontera",
+   "lat": 37.228,
+   "lon": -6.893,
+   "aprox": false
+  },
+  {
+   "data": "1492-09-06",
+   "lugar": "San Sebastián de La Gomera",
+   "lat": 28.092,
+   "lon": -17.11,
+   "aprox": false
+  },
+  {
+   "data": "1492-10-12",
+   "lugar": "Guanahani (San Salvador, Bahamas)",
+   "lat": 24.035,
+   "lon": -74.498,
+   "aprox": true
+  },
+  {
+   "data": "1492-10-28",
+   "lugar": "Cuba",
+   "lat": 22.0,
+   "lon": -79.5,
+   "aprox": true
+  },
+  {
+   "data": "1492-12-06",
+   "lugar": "Hispaniola",
+   "lat": 19.0,
+   "lon": -71.0,
+   "aprox": true
+  },
+  {
+   "data": "1493-02-17",
+   "lugar": "Ilha de Santa Maria (Açores)",
+   "lat": 36.973,
+   "lon": -25.095,
+   "aprox": false
+  },
+  {
+   "data": "1493-03-04",
+   "lugar": "Lisboa",
+   "lat": 38.708,
+   "lon": -9.139,
+   "aprox": false
+  },
+  {
+   "data": "1493-03-15",
+   "lugar": "Palos de la Frontera",
+   "lat": 37.228,
+   "lon": -6.893,
+   "aprox": false
+  }
+ ]
+}
