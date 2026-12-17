@@ -1,5 +1,14 @@
 [
 {
+"n": "Youngest Toba eruption",
+"y": -7186,
+"lat": 2.567,
+"lon": 98.883,
+"k": "dis",
+"w": "en:Youngest Toba eruption",
+"p": 17
+},
+{
 "n": "Morte de Seneferu",
 "y": -2608,
 "lat": 27.0,
@@ -34,6 +43,15 @@
 "k": "pes",
 "w": "pt:Hamurabi",
 "p": 127
+},
+{
+"n": "Erupção minoica",
+"y": -1600,
+"lat": 36.41,
+"lon": 25.4,
+"k": "dis",
+"w": "pt:Erupção minoica",
+"p": 34
 },
 {
 "n": "Nascimento de Amen-hotep I",
@@ -3278,6 +3296,15 @@
 "w": "pt:Joviano",
 "p": 64,
 "d": "02-17"
+},
+{
+"n": "Sismo de Creta de 365",
+"y": 365,
+"lat": 35.0,
+"lon": 23.0,
+"k": "dis",
+"w": "pt:Sismo de Creta de 365",
+"p": 25
 },
 {
 "n": "Nascimento de Valentiniano II",
@@ -9407,6 +9434,15 @@
 "d": "10-21"
 },
 {
+"n": "Erupção do Samalas de 1257",
+"y": 1257,
+"lat": -8.41,
+"lon": 116.408,
+"k": "dis",
+"w": "pt:Erupção do Samalas de 1257",
+"p": 16
+},
+{
 "n": "Saque de Bagdá pelos mongóis",
 "y": 1258,
 "lat": 33.35,
@@ -13526,6 +13562,15 @@
 "d": "04-21"
 },
 {
+"n": "Sismo de Istambul de 1509",
+"y": 1509,
+"lat": 40.8,
+"lon": 28.1,
+"k": "dis",
+"w": "pt:Sismo de Istambul de 1509",
+"p": 20
+},
+{
 "n": "Morte de Catarina Cornaro",
 "y": 1510,
 "lat": 45.44,
@@ -16835,6 +16880,15 @@
 "d": "05-22"
 },
 {
+"n": "1667 Dubrovnik earthquake",
+"y": 1667,
+"lat": 42.6,
+"lon": 18.1,
+"k": "dis",
+"w": "pt:Sismo de Dubrovnik de 1667",
+"p": 20
+},
+{
 "n": "Morte de Papa Clemente IX",
 "y": 1669,
 "lat": 41.893,
@@ -17374,6 +17428,15 @@
 "d": "02-07"
 },
 {
+"n": "Sismo de Val di Noto de 1693",
+"y": 1693,
+"lat": 37.14,
+"lon": 15.013,
+"k": "dis",
+"w": "pt:Sismo de Val di Noto de 1693",
+"p": 20
+},
+{
 "n": "Batalha de Camaret",
 "y": 1694,
 "lat": 48.277,
@@ -17792,6 +17855,15 @@
 "w": "pt:Auranguezebe",
 "p": 96,
 "d": "03-03"
+},
+{
+"n": "Sismo de Hōei de 1707",
+"y": 1707,
+"lat": 33.2,
+"lon": 135.9,
+"k": "dis",
+"w": "pt:Sismo de Hōei de 1707",
+"p": 20
 },
 {
 "n": "Batalha de Lesnaya",
@@ -28725,6 +28797,15 @@
 "d": "10-08"
 },
 {
+"n": "Terramoto de Liubliana de 1895",
+"y": 1895,
+"lat": 46.1,
+"lon": 14.5,
+"k": "dis",
+"w": "pt:Terramoto de Liubliana de 1895",
+"p": 21
+},
+{
 "n": "Revolução Filipina",
 "y": 1896,
 "lat": 14.596,
@@ -32705,6 +32786,15 @@
 "d": "04-20"
 },
 {
+"n": "1920 Haiyuan earthquake",
+"y": 1920,
+"lat": 36.5,
+"lon": 105.7,
+"k": "dis",
+"w": "en:1920 Haiyuan earthquake",
+"p": 24
+},
+{
 "n": "Revolta de Kronstadt",
 "y": 1921,
 "lat": 60.013,
@@ -33139,6 +33229,15 @@
 "w": "en:Chauri Chaura incident",
 "p": 19,
 "d": "02-04"
+},
+{
+"n": "Marcha sobre Roma",
+"y": 1922,
+"lat": 41.893,
+"lon": 12.483,
+"k": "soc",
+"w": "pt:Marcha sobre Roma",
+"p": 48
 },
 {
 "n": "Tratado de Lausanne",
@@ -35719,6 +35818,15 @@
 "p": 65
 },
 {
+"n": "1934 Bihar earthquake",
+"y": 1934,
+"lat": 27.55,
+"lon": 87.09,
+"k": "dis",
+"w": "en:1934 Nepal–India earthquake",
+"p": 21
+},
+{
 "n": "Intentona Comunista",
 "y": 1935,
 "lat": -15.794,
@@ -36932,6 +37040,15 @@
 "k": "mil",
 "w": "pt:Guerra de Inverno",
 "p": 93
+},
+{
+"n": "Erzincan earthquake of 1939",
+"y": 1939,
+"lat": 39.77,
+"lon": 39.53,
+"k": "dis",
+"w": "en:1939 Erzincan earthquake",
+"p": 24
 },
 {
 "n": "Batalha da Grã-Bretanha",
