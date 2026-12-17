@@ -331,13 +331,20 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun approxYear(y: Int = year): Boolean { val i = data.yearInfo(y); return i.snap >= 0 && data.snapYears[i.snap] < 1900 }
     /** History tab: layer of cities, each shown from the year it was founded (assets/cities.json, years checked on Wikipedia) */
     var showCities by mutableStateOf(prefs.getBoolean("cities", false))
-    fun toggleCities() { showCities = !showCities; prefs.edit().putBoolean("cities", showCities).apply() }
+    fun toggleCities() { showCities = !showCities; prefs.edit().putBoolean("cities", showCities).apply(); cityKey = Int.MIN_VALUE }
     // the layers are asked for on every frame of the globe: the lists are kept while the year stays the same
     private var cityKey = Int.MIN_VALUE
     private var cityCache: List<City> = emptyList()
+    /** History tab: ancient places of the Pleiades gazetteer (settlements, ports, forts, temples...), shown for the period they are attested */
+    var showPlaces by mutableStateOf(prefs.getBoolean("places", false))
+    fun togglePlaces() { showPlaces = !showPlaces; prefs.edit().putBoolean("places", showPlaces).apply(); cityKey = Int.MIN_VALUE }
     fun cities(): List<City> {
-        if (mode != Mode.HISTORY || !showCities) return emptyList()
-        if (cityKey != year) { cityKey = year; cityCache = allCities.filter { it.year <= year && year <= it.end } }
+        if (mode != Mode.HISTORY || !(showCities || showPlaces)) return emptyList()
+        if (cityKey != year) {
+            cityKey = year
+            // cities first: they win the room when labels overlap
+            cityCache = allCities.filter { (if (it.place) showPlaces else showCities) && it.year <= year && year <= it.end }.sortedBy { it.place }
+        }
         return cityCache
     }
     /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one (on an old map's stop, the years of that map) */

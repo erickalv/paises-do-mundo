@@ -354,6 +354,7 @@ fun LayersBar(model: AppModel) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Layer("Nomes", model.histLabels, ::letters) { model.toggleHistLabels() }
             Layer("Cidades", model.showCities, ::city) { model.toggleCities() }
+            Layer("Lugares", model.showPlaces, ::city) { model.togglePlaces() }
             Layer("Eventos", model.showEvents, ::star) { model.toggleEvents() }
             Layer("Líderes", model.showLeaders, ::person) { model.toggleLeaders() }
             Layer("Bandeiras", model.histFlags, ::pennant) { model.toggleHistFlags() }
@@ -385,7 +386,7 @@ fun LayersBar(model: AppModel) {
 
 @Composable
 private fun Layer(label: String, on: Boolean, icon: (Float) -> Path, onClick: () -> Unit) {
-    Column(Modifier.width(64.dp).clip(ButtonShape).toggleable(value = on, role = Role.Switch) { onClick() }, horizontalAlignment = Alignment.CenterHorizontally) {
+    Column(Modifier.width(56.dp).clip(ButtonShape).toggleable(value = on, role = Role.Switch) { onClick() }, horizontalAlignment = Alignment.CenterHorizontally) {
         Box(
             Modifier.size(48.dp).clip(CircleShape).background(if (on) Gold else Surface2),
             contentAlignment = Alignment.Center,
@@ -523,6 +524,7 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                         val version = remember { try { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName } catch (_: Exception) { null } }
                         Note("As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.")
                         Note("Foto de satélite: Blue Marble, NASA Earth Observatory.")
+                        Note("Lugares antigos: Pleiades (pleiades.stoa.org), AWMC e ISAW, licença CC BY 3.0. Mostrados só pelo período em que o lugar é atestado, não pelo ano de fundação.")
                         if (version != null) Note("Versão $version")
                     }
                 }

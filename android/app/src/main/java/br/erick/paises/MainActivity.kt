@@ -134,13 +134,18 @@ class MainActivity : ComponentActivity() {
             val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"), it.optInt("y1", Int.MAX_VALUE), it.optString("t").ifEmpty { null }) } }
         } catch (_: Exception) { emptyList() }
+        val places = try {
+            val a = org.json.JSONArray(assets.open("places.json").bufferedReader().use { it.readText() })
+            List(a.length()) { i -> a.getJSONObject(i).let { o -> City(o.getString("n"), o.getInt("a"), o.getDouble("lon"), o.getDouble("lat"), o.getInt("b"),
+                "${o.getString("t")} · atestado ${yearLabel(o.getInt("a"))}–${yearLabel(o.getInt("b"))}", place = true) } }
+        } catch (_: Exception) { emptyList() }
         val events = try {
             val a = org.json.JSONArray(assets.open("events.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
                 kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p"),
                 day = it.optString("d").let { d -> if (d.length == 5) (d.substring(0, 2).toIntOrNull() ?: 0) * 100 + (d.substring(3).toIntOrNull() ?: 0) else 0 }) } }
         } catch (_: Exception) { emptyList() }
-        return Triple(data, cities, events)
+        return Triple(data, cities + places, events)
     }
 
     private fun start(data: GeoData, cities: List<City>, events: List<HistEvent>) {
@@ -206,7 +211,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.eventDetail, model.hiddenKinds, model.histFlags, ui, model.showLeaders) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showPlaces, model.showEvents, model.eventDetail, model.hiddenKinds, model.histFlags, ui, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47

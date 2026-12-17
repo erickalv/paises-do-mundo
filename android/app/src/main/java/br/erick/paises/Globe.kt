@@ -116,7 +116,7 @@ class LabelItem(
 
 /** A city of the History layer: shown from the year it was founded until [end] (destroyed or abandoned);
  *  [yearText] replaces the plain year when the date is approximate or traditional ("c. 1100"). */
-class City(val name: String, val year: Int, val lon: Double, val lat: Double, val end: Int = Int.MAX_VALUE, val yearText: String? = null)
+class City(val name: String, val year: Int, val lon: Double, val lat: Double, val end: Int = Int.MAX_VALUE, val yearText: String? = null, val place: Boolean = false)
 
 /** A historical event of the History layer (assets/events.json, years from Wikipedia/Wikidata); [recent] = it happened in the chosen year;
  *  [kind] = its type (EVENT_KINDS); [wiki] = "pt:Título" or "en:Title" of its Wikipedia article; [prio] = how many Wikipedias have it */
@@ -692,6 +692,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private fun drawCities(canvas: Canvas, cities: List<City>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
         for (c in cities) {
+            if (c.place && cam.zoom < 2.0) continue   // ancient places (Pleiades) only show when zoomed in
             cam.project(c.lon, c.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
