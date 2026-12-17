@@ -45944,6 +45944,15 @@
    }
   },
   {
+   "key": "GB Strathclyde",
+   "cut": {
+    "file": "hist-shapes/strathclyde-870.geojson",
+    "from": [
+     "Scotland"
+    ]
+   }
+  },
+  {
    "key": "British Guiana",
    "take": {
     "from": "Venezuela",

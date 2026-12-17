@@ -286,6 +286,15 @@ const COMTAT = [
   ...join(1791, 1912, "France", "FR Comtat"),
 ];
 
+// Reino de Strathclyde (Alt Clud): reino britônico no sudoeste da Escócia, independente até ser absorvido pelo reino de Alba
+// por volta de 1018 (Wikipedia: Kingdom of Strathclyde; Batalha de Carham). Cliopatria dá o território 870–959 e OHM o
+// reino separado da Escócia; o mapa-base o fundia na Escócia. Só a parte hoje escocesa (corte de "Scotland").
+const STRATH = [
+  ...join(-3100, 849, "Scotland", "GB Strathclyde"),
+  ...perYear(850, 1018, { r: { "GB Strathclyde": "Reino de Strathclyde (Alt Clud)" }, f: { "GB Strathclyde": "blank" }, o: { "GB Strathclyde": null } }),
+  ...join(1019, 1912, "Scotland", "GB Strathclyde"),
+];
+
 // Vármia (Príncipe-Bispado) e o resto da Prússia Real a leste do Vístula: coroa polonesa da Segunda Paz de Thorn (1466)
 // à Primeira Partilha (1772) (Wikipedia: Prince-Bishopric of Warmia, Royal Prussia). A chave "East Prussia" do mapa de 1900
 // cobria tudo como Prússia. Forma: Cliopatria e OHM (hist-shapes/warmia-1466-1772.geojson).
@@ -427,4 +436,4 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
