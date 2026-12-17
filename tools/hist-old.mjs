@@ -100948,7 +100948,7 @@ export const EVENTS = {
     { y: 1920, y1: 1924, r: { "North Sakhalin": "Sacalina do Norte (ocupação japonesa)" }, f: { "North Sakhalin": "x:jp" }, o: { "North Sakhalin": null } },
     { y: 1925, m: ["União Soviética", "h:su", ["USSR", "North Sakhalin"]] },
     { y: 1920, y1: 1920, r: { "Tuva": null } }, // 1920: disputada (pendente)
-    { y: 1921, r: { "Tuva": "República Popular de Tuva" }, f: { "Tuva": "blank" } }, // 14/ago/1921
+    { y: 1921, r: { "Tuva": "República Popular de Tuva" }, f: { "Tuva": "h:tuva21" } }, // 14/ago/1921; bandeira reconstruída de Tannu Tuva (Commons), confirmada pelo Erick em 17/dez
     { y: 1926, f: { "Tuva": "h:tuva_arms" } }, // constituição de 24/nov/1926: vermelha com brasão (simplificado)
     { y: 1920, y1: 1920, r: { "Mongolia": "Mongólia (ocupação chinesa)" }, f: { "Mongolia": "h:cn_5" }, o: { "Mongolia": null } },
     { y: 1921, f: { "Kuwait": "h:kw21" } }, // shahada acrescentada em 1921
