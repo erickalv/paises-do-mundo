@@ -346,6 +346,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** level of detail of the events (0 few ... 4 all): the globe drops the ones with fewer Wikipedias than [EVENT_MIN_PRIO] says, and the zoom lowers that bar */
     var eventDetail by mutableIntStateOf(prefs.getInt("eventDetail", 3).coerceIn(0, 4))
     fun chooseEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
+    /** kinds of event the person switched off in the layers sheet */
+    var hiddenKinds by mutableStateOf((prefs.getString("evHidden", "") ?: "").split(',').filter { it.isNotEmpty() }.map { if (it == "_") "" else it }.toSet())
+        private set
+    fun toggleKind(k: String) {
+        hiddenKinds = if (k in hiddenKinds) hiddenKinds - k else hiddenKinds + k
+        prefs.edit().putString("evHidden", hiddenKinds.joinToString(",") { it.ifEmpty { "_" } }).apply()
+        eventKey = Int.MIN_VALUE
+    }
     private var eventKey = Int.MIN_VALUE
     private var eventCache: List<HistEvent> = emptyList()
     /** sorted this year's first, then by importance, then newest (the order they are drawn in: earlier ones win the room) */
@@ -356,7 +364,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             // an old map or a stop of 10 or 100 years stands for many years: it shows the events of all of them, all bright
             val stop = rulerItems[rulerIndex(year)].takeIf { it.last > it.first && year in it }
             val span = stop ?: (year - EVENT_SPAN + 1)..year
-            eventCache = allEvents.filter { it.year in span }
+            eventCache = allEvents.filter { it.year in span && it.kind !in hiddenKinds }
                 .map { it.at(if (stop != null) true else it.year == year) }
                 .sortedWith(compareByDescending<HistEvent> { it.recent }.thenByDescending { it.prio }.thenByDescending { it.year })
                 .take(MAX_EVENTS)

@@ -206,7 +206,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.eventDetail, model.histFlags, ui, model.showLeaders) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.eventDetail, model.hiddenKinds, model.histFlags, ui, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47
@@ -340,7 +340,9 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
     }
     val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
     Modal(Alignment.BottomCenter, onClose, Modifier.navigationBarsPadding().padding(Space.m).heightIn(max = 560.dp)) {
-        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(18.dp)) {
+        val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
+        Column(Modifier.fillMaxWidth().padding(18.dp)) {
+        Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(10.dp).clip(CircleShape).background(Color(kindColor)))
                 Spacer(Modifier.width(Space.s))
@@ -363,9 +365,10 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
                 failed -> Text(if (e.wiki == null) if (e.kind == "lead") "Sem artigo da Wikipedia ligado a esta pessoa." else "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = Type.note)
                 else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = Type.note)
             }
-            val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
+        }
+            // the button stays in view: the summary above scrolls, it does not
             if (url != null) {
-                Spacer(Modifier.height(16.dp))
+                Spacer(Modifier.height(12.dp))
                 ActionButton("Ler na Wikipedia", primary = false, modifier = Modifier.fillMaxWidth()) {
                     try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) } catch (_: Exception) {}
                 }

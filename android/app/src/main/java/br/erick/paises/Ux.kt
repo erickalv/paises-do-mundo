@@ -368,6 +368,17 @@ fun LayersBar(model: AppModel) {
                     colors = SliderDefaults.colors(thumbColor = Gold, activeTrackColor = Gold),
                 )
             }
+            // which kinds of event show: one chip per kind
+            LazyRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                items(EVENT_KINDS.entries.toList()) { (k, v) ->
+                    val on = k !in model.hiddenKinds
+                    Row(
+                        Modifier.heightIn(min = 44.dp).clip(RoundedCornerShape(22.dp)).background(if (on) Gold else Surface2)
+                            .toggleable(value = on, role = Role.Switch) { model.toggleKind(k) }.padding(horizontal = 14.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) { Text(v.first, color = if (on) OnGold else Muted, fontSize = Type.caption, maxLines = 1) }
+                }
+            }
         }
     }
 }

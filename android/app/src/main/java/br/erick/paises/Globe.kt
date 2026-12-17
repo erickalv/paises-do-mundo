@@ -140,6 +140,9 @@ val EVENT_KINDS = linkedMapOf(
     "dip" to ("Tratado e diplomacia" to 0xFF9B72CF.toInt()),
     "soc" to ("Revolução e sociedade" to 0xFFE58A2E.toInt()),
     "dis" to ("Desastre" to 0xFF35A86B.toInt()),
+    "pes" to ("Pessoa" to 0xFFC9B037.toInt()),
+    "des" to ("Descoberta e invenção" to 0xFF2FB5B0.toInt()),
+    "obr" to ("Obra e construção" to 0xFF8C7B6B.toInt()),
     "" to ("Evento histórico" to 0xFFE39A4C.toInt()),
 )
 
@@ -668,6 +671,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val tp = if (e.recent) evText else evTextOld
             val box = floatArrayOf(x - 8 * d, y - 9 * d, x + 13 * d + tp.measureText(label), y + 9 * d)
             if (!onGlobe(box[2], y)) continue
+            if (box[2] > width - 76 * d && y < 440 * d) continue   // would slide under the buttons at the side of the globe
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
             val r = 6.5f * d
