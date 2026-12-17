@@ -1,55 +1,103 @@
-# Países do Mundo
+<div align="center">
 
-App Android com um globo 3D interativo para aprender os 255 países e territórios do mundo e ver como as fronteiras mudaram ao longo da história.
+# 🌍 Países do Mundo
 
-**Baixar o APK:** https://github.com/erickalv/paises-do-mundo/releases/download/apk/paises-do-mundo.apk
+**Aprenda os países num globo 3D e viaje pela história das fronteiras, de 2500 a.C. até 2026.**
 
-## O app
+[![Baixar APK](https://img.shields.io/badge/Baixar-APK-3DDC84?logo=android&logoColor=white&style=for-the-badge)](https://github.com/erickalv/paises-do-mundo/releases/download/apk/paises-do-mundo.apk)
+[![Build](https://github.com/erickalv/paises-do-mundo/actions/workflows/android.yml/badge.svg)](https://github.com/erickalv/paises-do-mundo/actions/workflows/android.yml)
+![Android 8+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-2.1-7F52FF?logo=kotlin&logoColor=white)
+![OpenGL ES 3.0](https://img.shields.io/badge/OpenGL%20ES-3.0-5586A4)
 
-### Jogar
-- Escolha as regiões (Europa, Ásia, África, Oceania, América do Norte, América do Sul, Antártida, Sete Mares ou todas) e toque em **INICIAR**.
-- Digite o nome de um país na barra de baixo e confirme: ele fica dourado no globo e mostra a bandeira e o nome por um instante.
-- O placar mostra quantos foram encontrados e o cronômetro.
-- **Treino:** sem cronômetro; o botão do olho revela todos (os que faltaram em salmão) e, tocado de novo, recomeça do zero.
-- Tocar num país já encontrado mostra o nome dele por alguns segundos.
+<img src="docs/img/telas.jpg" alt="Telas do app: cartão do país, ano antigo, opções e jogo" width="900">
 
-### História
-- Régua de anos embaixo (cada ano mostra a situação em 31 de dezembro), indo da Idade Média até 2026, com setas para andar de 1 em 1 ou de 100 em 100 anos.
-- Mudam as fronteiras, os nomes e as bandeiras; as fronteiras de hoje aparecem bem fracas por baixo.
-- Tocar num lugar pinta a unidade de amarelo e mostra bandeira, nome, tipo de território, sistema de governo, a quem pertence, chefe de Estado e chefe de governo. O destaque acompanha a troca de ano.
-- A barra lateral **Territórios** tem busca por todos os territórios de toda a história e filtros por categoria (forma de Estado, sistema de governo, etc.) que destacam no mapa os territórios de cada uma.
-- Territórios disputados aparecem como "Disputado (controlado por X)". Os dados seguem o governo de fato de cada ano e são conferidos em fontes como Wikipedia e Flags of the World.
+</div>
 
-## Estrutura do repositório
+## Instalar
+
+1. No celular Android (8.0 ou mais novo), abra o [APK](https://github.com/erickalv/paises-do-mundo/releases/download/apk/paises-do-mundo.apk).
+2. Permita a instalação de apps desta fonte, se o Android pedir.
+
+O APK é recompilado automaticamente a cada mudança no app e fica sempre no mesmo endereço.
+
+## Jogar
+
+Escolha as regiões (Europa, Ásia, África, Oceania, América do Norte, América do Sul, Antártida, Sete Mares ou Todas), um modo e toque em **INICIAR**. São 255 países e territórios.
+
+| Modo | O que fazer |
+|---|---|
+| **Nomes** | Digite o nome do país que você vê no globo. |
+| **Bandeiras** | Descubra o país a partir da bandeira. |
+| **Capitais** | Descubra o país a partir da capital. |
+| **Contornos** | Descubra o país a partir do formato. |
+
+- Acertou? O país fica dourado no globo e mostra bandeira e nome.
+- **Treino:** sem cronômetro; o olho revela os que faltam (em salmão).
+- Tocar num país já encontrado mostra o nome dele.
+
+## História
+
+Uma régua de **~2500 a.C. a 2026**, com a situação de cada ano em 31 de dezembro: ano a ano desde ~1000 a.C. e em passos maiores (10, 100 anos) mais para trás. Mudam fronteiras, nomes e bandeiras.
+
+- ▶ **Play:** passa os anos sozinho, com velocidade ajustável.
+- **Tocar num lugar** mostra bandeira, nome, tipo de território, governo, a quem pertence, líderes e religião, com a linha do tempo de quem governou ali.
+- **Botões laterais:**
+  - **Buscar**: acha qualquer território de toda a história.
+  - **Camadas**: liga e desliga nomes, cidades, eventos, líderes e bandeiras.
+  - **Categorias**: colore o mapa por forma de Estado, sistema de governo, religião e outras.
+  - **Comparar**: dois anos lado a lado.
+  - Você escolhe quais botões aparecem em *Opções → Botões laterais*.
+- Cores: neutras, por território ou por potência.
+- Fronteiras incertas aparecem tracejadas (aproximadas) e disputados como "Disputado (controlado por X)".
+
+## Temas
+
+<img src="docs/img/temas.jpg" alt="Os cinco temas: Atlas, Oceano, Satélite, Marinho e Pergaminho" width="900">
+
+**Atlas** (padrão), **Oceano**, **Satélite**, **Marinho** e **Pergaminho**, em *Opções → Tema*.
+
+## Reportar um erro
+
+Achou algo errado num mapa, nome ou bandeira? Use o botão **Reportar** (balão "!"): ele envia a tela e os dados e abre uma issue aqui no GitHub. Se o app travar, ele oferece enviar o relatório na próxima abertura.
+
+## Sobre os dados
+
+- **Super conservador:** só entra o que foi conferido em fontes citadas (Wikipedia, Flags of the World, historical-basemaps, Cliopatria, OpenHistoricalMap). Sem fonte, fica um nome genérico.
+- Mostra o governo **de fato** de cada ano.
+- As fronteiras antigas são **aproximadas**: mapas históricos interpretados e ajustados às províncias de hoje.
+- Erros achados viram [issues com o rótulo `revisão`](https://github.com/erickalv/paises-do-mundo/labels/revis%C3%A3o), fechadas quando a correção é publicada.
+
+## Para desenvolvedores
 
 | Pasta | O que tem |
 |---|---|
 | `android/` | Projeto do app (Gradle). Código em `app/src/main/java/br/erick/paises`, dados gerados em `app/src/main/assets`. |
-| `tools/` | Scripts que geram os dados do app (mapas, história, bandeiras, líderes). Ver [tools/README.md](tools/README.md). |
-| `docs/` | Documentação e referências dos dados históricos. |
-| `.github/workflows/android.yml` | Compila o APK a cada push em `android/` e publica no release `apk`. |
+| `tools/` | Scripts que geram os dados (mapas, história, bandeiras, líderes). Guia em [tools/README.md](tools/README.md). |
+| `docs/` | Referências, fontes e varreduras dos dados históricos. |
+| `.github/workflows/` | `android.yml` compila e publica o APK; `fontes.yml` publica as fontes dos dados. |
 
-### Código (`android/app/src/main/java/br/erick/paises`)
-- **Data.kt**: lê os assets (países, peças, história, formas de preenchimento, líderes) e responde o que existe em cada ano.
-- **GlobeRenderer.kt**: desenho do globo em OpenGL ES 3.0 (terra, fronteiras, pontos para lugares pequenos, destaque amarelo da História).
-- **Globe.kt**: câmera, gestos, animação e rótulos.
-- **AppModel.kt**: estado do jogo e da História, estilo do globo, rótulos, toques e filtros.
-- **MainActivity.kt**: interface em Jetpack Compose.
+**Código** (`br/erick/paises`): `Data.kt` (assets), `GlobeRenderer.kt` (OpenGL), `Globe.kt` (câmera, gestos, rótulos), `AppModel.kt` (estado), `Quiz.kt` (modos de jogo), `Themes.kt` e `Design.kt` (temas e design system), `Ux.kt` e `Panels.kt` (interface em Compose), `Report.kt` (Reportar).
 
-Kotlin 2.1, AGP 8.7, minSdk 26, compileSdk 35. O APK é assinado com `android/app/app.keystore`.
+Kotlin 2.1, AGP 8.7, minSdk 26, compileSdk 35, OpenGL ES 3.0 e Jetpack Compose. O APK é assinado com `android/app/app.keystore`.
 
-## Compilar
-
-O GitHub Actions compila e publica o APK sozinho a cada push. Localmente, com o Android SDK instalado:
+**Compilar** (precisa do Android SDK e JDK 17):
 
 ```
 cd android
 ./gradlew assembleRelease
 ```
 
-## Créditos
+Os dados são gerados por `tools/` (veja o guia lá); o GitHub Actions faz o resto.
 
-- Mapa atual: [Natural Earth](https://www.naturalearthdata.com/) (via world-atlas e admin-1 10m).
-- Mapas históricos: [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0).
-- Bandeiras atuais: [flag-icons](https://github.com/lipis/flag-icons). Dados dos países: [world-countries](https://github.com/mledoze/countries).
+## Fontes e licenças
+
+- Mapa atual: [Natural Earth](https://www.naturalearthdata.com/) (domínio público; via world-atlas e admin-1 10m).
+- Mapas históricos: [historical-basemaps](https://github.com/aourednik/historical-basemaps) (GPL-3.0), [Cliopatria](https://github.com/Seshat-Global-History-Databank/cliopatria) e [OpenHistoricalMap](https://www.openhistoricalmap.org/) (ODbL).
+- Bandeiras atuais: [flag-icons](https://github.com/lipis/flag-icons); bandeiras históricas conforme [Flags of the World](https://www.crwflags.com/fotw/flags/) e Wikimedia Commons.
+- Dados dos países: [world-countries](https://github.com/mledoze/countries).
 - Líderes: Archigos 4.1, REIGN (OEF Research) e Wikipedia.
+- Foto de satélite do tema Satélite: Blue Marble, NASA Earth Observatory.
+- Lista completa de páginas consultadas: [docs/referencias.md](docs/referencias.md).
+
+Os mapas históricos derivados do historical-basemaps seguem a GPL-3.0.
