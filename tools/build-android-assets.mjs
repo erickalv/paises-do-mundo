@@ -58,6 +58,11 @@ geoms.forEach((g, pi) => {
   const walk = (a) => { if (Array.isArray(a)) a.forEach(walk); else { const k = a < 0 ? ~a : a; if (!arcUse.has(k)) arcUse.set(k, []); arcUse.get(k).push(pi); } };
   walk(g.arcs || []);
 });
+/** point at fraction t on the straight lon/lat line from a to b (the short way round the antimeridian) */
+function lonLatInterpolate(a, b) {
+  const dl = ((b[0] - a[0] + 540) % 360) - 180;
+  return (t) => [a[0] + dl * t, a[1] + (b[1] - a[1]) * t];
+}
 const seg = []; // ax ay az bx by bz pa pb
 for (const [k, users] of arcUse) {
   if (users.length < 2) continue; // coastline
@@ -67,7 +72,7 @@ for (const [k, users] of arcUse) {
   for (let i = 0; i < line.length - 1; i++) {
     const a = line[i], b = line[i + 1];
     const n = Math.max(1, Math.ceil((geoDistance(a, b) * 180) / Math.PI / 1.0));
-    const it = geoInterpolate(a, b);
+    const it = lonLatInterpolate(a, b); // straight in lon/lat like the land and fill triangles (a parallel such as the 49th stays a parallel)
     let prev = a;
     for (let s = 1; s <= n; s++) {
       const cur = s === n ? b : it(s / n);

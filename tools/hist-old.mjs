@@ -101438,7 +101438,8 @@ export function buildSnapshots(OUT) {
         const d = geoDistance(a, b);
         if (d > 0.5) continue; // skip broken long jumps
         const n = Math.max(1, Math.ceil((d * R2D) / 1.0));
-        const it = geoInterpolate(a, b);
+        const dl = ((b[0] - a[0] + 540) % 360) - 180;
+        const it = (t) => [a[0] + dl * t, a[1] + (b[1] - a[1]) * t]; // straight in lon/lat like the fill triangles (a parallel stays a parallel)
         let prev = a;
         for (let s = 1; s <= n; s++) { const cur = s === n ? b : it(s / n); seg.push(...toXYZ(prev), ...toXYZ(cur), ua, ub); prev = cur; }
       }
