@@ -97,7 +97,7 @@ private const val MISSED = 0xFFE58F7E.toInt()
 /** an event stays on the map for this many years (the year itself included) */
 const val EVENT_SPAN = 25
 /** at most this many events are offered to the globe at once (the most important; the globe then drops the ones that overlap) */
-const val MAX_EVENTS = 160
+const val MAX_EVENTS = 400
 /** names of peoples and unnamed lands: no years under them */
 private val GENERIC = Regex("^(Povos|Caçadores|Terras|Tribos|Clãs|Nômades|Pastores|Agricultores)|[Pp]ovos|indígenas|nativos|tribos")
 /** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
@@ -343,6 +343,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one (on an old map's stop, the years of that map) */
     var showEvents by mutableStateOf(prefs.getBoolean("events", false))
     fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
+    /** level of detail of the events (0 few ... 4 all): the globe drops the ones with fewer Wikipedias than [EVENT_MIN_PRIO] says, and the zoom lowers that bar */
+    var eventDetail by mutableIntStateOf(prefs.getInt("eventDetail", 3).coerceIn(0, 4))
+    fun setEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
     private var eventKey = Int.MIN_VALUE
     private var eventCache: List<HistEvent> = emptyList()
     /** sorted this year's first, then by importance, then newest (the order they are drawn in: earlier ones win the room) */

@@ -152,6 +152,7 @@ class MainActivity : ComponentActivity() {
             override fun before() = model.compareYear?.takeIf { model.mode == Mode.HISTORY }?.let { model.historyLabels(it) to model.split }
             override fun cities() = model.cities()
             override fun events() = model.events()
+            override fun eventDetail() = model.eventDetail
             override fun labelMode() = model.labelMode()
             override fun histFlags() = model.mode == Mode.HISTORY && model.histFlags
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
@@ -204,7 +205,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
-    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.histFlags, ui, model.showLeaders) { host.redraw() }
+    LaunchedEffect(model.histLabels, model.showCities, model.showEvents, model.eventDetail, model.histFlags, ui, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
         host.widthFill = if (model.mode == Mode.HISTORY) 0.54 else 0.47

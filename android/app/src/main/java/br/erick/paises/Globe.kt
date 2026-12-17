@@ -127,6 +127,10 @@ class HistEvent(
     fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio)
 }
 
+/** by level of detail (0 few ... 4 all): fewest Wikipedias an event needs at zoom 1; zooming in divides it, so the closer the view the more events show */
+val EVENT_MIN_PRIO = intArrayOf(60, 40, 25, 12, 0)
+val EVENT_DETAIL_NAMES = arrayOf("Poucos", "Alguns", "Médios", "Muitos", "Todos")
+
 /** types of events: code to (name, colour) */
 val EVENT_KINDS = linkedMapOf(
     "pol" to ("Político" to 0xFF3D8BD4.toInt()),
@@ -192,6 +196,7 @@ interface GlobeListener {
     fun labels(): List<LabelItem>
     fun cities(): List<City> = emptyList()
     fun events(): List<HistEvent> = emptyList()
+    fun eventDetail(): Int = 3
     fun labelMode(): Int                    // 0 game, 1 revealed (practice), 2 history
     /** comparing two years: names of the left side and where the curtain is (fraction of the width), else null */
     fun before(): Pair<List<LabelItem>, Float>? = null
@@ -650,7 +655,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
+        val minPrio = EVENT_MIN_PRIO[(host.listener?.eventDetail() ?: 3).coerceIn(0, 4)] / cam.zoom.coerceAtLeast(1.0)
         for (e in events) {   // already in order of importance (the chosen year first)
+            if (e.prio < minPrio) continue
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
