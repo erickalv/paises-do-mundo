@@ -318,7 +318,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var histLabels by mutableStateOf(prefs.getBoolean("histLabels", true))
     fun toggleHistLabels() { histLabels = !histLabels; prefs.edit().putBoolean("histLabels", histLabels).apply() }
     /** History tab: a small flag above each territory's name (an option; flags are otherwise only for the game and the tapped place) */
-    var histFlags by mutableStateOf(prefs.getBoolean("histFlags", false))
+    var histFlags by mutableStateOf(prefs.getBoolean("histFlags", true))
     fun toggleHistFlags() { histFlags = !histFlags; prefs.edit().putBoolean("histFlags", histFlags).apply() }
     /** History tab: colour of the land (neutral, one colour per territory, or the colour of the power that rules it) */
     init { ui = themeById(prefs.getString("theme", null)) }
@@ -347,7 +347,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var eventDetail by mutableIntStateOf(prefs.getInt("eventDetail", 3).coerceIn(0, 4))
     fun chooseEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
     /** kinds of event the person switched off in the layers sheet */
-    var hiddenKinds by mutableStateOf((prefs.getString("evHidden", "") ?: "").split(',').filter { it.isNotEmpty() }.map { if (it == "_") "" else it }.toSet())
+    var hiddenKinds by mutableStateOf((prefs.getString("evHidden", "pes,esp") ?: "").split(',').filter { it.isNotEmpty() }.map { if (it == "_") "" else it }.toSet())
         private set
     fun toggleKind(k: String) {
         hiddenKinds = if (k in hiddenKinds) hiddenKinds - k else hiddenKinds + k
