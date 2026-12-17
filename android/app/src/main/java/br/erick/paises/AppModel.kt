@@ -347,7 +347,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var eventDetail by mutableIntStateOf(prefs.getInt("eventDetail", 3).coerceIn(0, 4))
     fun chooseEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
     /** kinds of event the person switched off in the layers sheet */
-    var hiddenKinds by mutableStateOf((prefs.getString("evHidden", "pes,esp") ?: "").split(',').filter { it.isNotEmpty() }.map { if (it == "_") "" else it }.toSet())
+    var hiddenKinds by mutableStateOf((prefs.getString("evHidden", "pol,mil,dip,soc,dis,pes,esp,_") ?: "").split(',').filter { it.isNotEmpty() }.map { if (it == "_") "" else it }.toSet())
         private set
     fun toggleKind(k: String) {
         hiddenKinds = if (k in hiddenKinds) hiddenKinds - k else hiddenKinds + k
