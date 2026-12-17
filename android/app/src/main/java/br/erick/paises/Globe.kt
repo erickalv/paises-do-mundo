@@ -141,8 +141,7 @@ val EVENT_KINDS = linkedMapOf(
     "soc" to ("Revolução e sociedade" to 0xFFE58A2E.toInt()),
     "dis" to ("Desastre" to 0xFF35A86B.toInt()),
     "pes" to ("Pessoa" to 0xFFC9B037.toInt()),
-    "des" to ("Descoberta e invenção" to 0xFF2FB5B0.toInt()),
-    "obr" to ("Obra e construção" to 0xFF8C7B6B.toInt()),
+    "esp" to ("Esporte e Olimpíadas" to 0xFF2FB5B0.toInt()),
     "" to ("Evento histórico" to 0xFFE39A4C.toInt()),
 )
 
