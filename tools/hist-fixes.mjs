@@ -374,6 +374,10 @@ const CL_YEARS = new Map([...HB_GAPS, ...CLIO_GAPS].map(([k, , rng]) => [k, rng]
 const freeIn = (k, y) => !(CL_YEARS.get(k) || []).some(([a, b]) => a <= y && y <= b);
 for (let y = 1187; y <= 1219; y++) for (const k of MERV_KEYS) if (freeIn(k, y)) JN.push({ y, y1: y, jn: [k, "Império Corásmio"] });
 for (let y = 1220; y <= 1334; y++) MERV.push(...join(y, y, "Persia", ...MERV_KEYS.filter((k) => freeIn(k, y))));
+// Merv sem nome onde hb, Cliopatria e OHM dão o mesmo Estado (varredura de dez/2026, issue #45): Pérsia de Nader Xá 1736–1748
+// (hb "Safavid Empire", Cliopatria "Afsharid Iran", OHM "Afsharid Empire"); só a chave CL que cobre o ponto 61,5 E 37,4. (O Califado
+// Abássida 840–897 em 61,4 E 36,9 já tinha nome por hist-clio.mjs: o vazio da varredura estava em outra célula, não achada.)
+for (let y = 1736; y <= 1748; y++) if (freeIn("CL k38 | HB c33 | Merv", y)) JN.push({ y, y1: y, jn: ["CL k38 | HB c33 | Merv", "Pérsia"] });
 // Reino de Kaabu (en.wikipedia "Kaabu": 1537–1867), no leste da Guiné-Bissau; antes e depois fica sem nome (Mali em declínio, Fuladu)
 const KAABU_KEYS = ["CL k18 | HB c68 | Portuguese Guinea", "HB c68 | Portuguese Guinea"];
 // Reino de Butua (Torwa), no sudoeste do Zimbábue (Khami), "c. 1450–1683" até a conquista rozvi (en.wikipedia "Kingdom of Butua";
