@@ -345,7 +345,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
     /** level of detail of the events (0 few ... 4 all): the globe drops the ones with fewer Wikipedias than [EVENT_MIN_PRIO] says, and the zoom lowers that bar */
     var eventDetail by mutableIntStateOf(prefs.getInt("eventDetail", 3).coerceIn(0, 4))
-    fun setEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
+    fun chooseEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
     private var eventKey = Int.MIN_VALUE
     private var eventCache: List<HistEvent> = emptyList()
     /** sorted this year's first, then by importance, then newest (the order they are drawn in: earlier ones win the room) */

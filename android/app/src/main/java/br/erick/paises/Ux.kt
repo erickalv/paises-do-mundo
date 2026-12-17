@@ -333,7 +333,7 @@ fun LayersBar(model: AppModel) {
             Row(Modifier.fillMaxWidth().padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
                 Text("Eventos: ${EVENT_DETAIL_NAMES[model.eventDetail]}", color = TextC, fontSize = Type.caption, modifier = Modifier.width(110.dp))
                 Slider(
-                    value = model.eventDetail.toFloat(), onValueChange = { model.setEventDetail(Math.round(it)) },
+                    value = model.eventDetail.toFloat(), onValueChange = { model.chooseEventDetail(Math.round(it)) },
                     valueRange = 0f..4f, steps = 3, modifier = Modifier.weight(1f).semantics { contentDescription = "Nível de detalhe dos eventos"; stateDescription = EVENT_DETAIL_NAMES[model.eventDetail] },
                     colors = SliderDefaults.colors(thumbColor = Gold, activeTrackColor = Gold),
                 )
