@@ -101132,6 +101132,7 @@ export const EVENTS = {
       "Gibraltar": "x:gb", "Macau": "x:pt", "Goa": "x:pt", "French India": "x:fr", "Portuguese Timor": "x:pt", "Maldives": "x:gb", "Andaman and Nicobar": "x:gb", "Burma": "x:gb",
       "Bhutan": "blank", "Brunei": "h:bn06" } },
     { y: 1938, y1: 1944, r: { "Mongolia": "República Popular da Mongólia" } },
+    { y: 1930, y1: 1939, f: { "Mongolia": "h:mn30" } }, // 1930–40: vermelha em cauda de andorinha com faixa azul e círculo creme com o soyombo (FOTW mn, museu da Mongólia; Commons; simplificada)
     { y: 1940, y1: 1944, f: { "Mongolia": "h:mn40" } }, { y: 1945, f: { "Mongolia": "h:mn_old" } }, // 1940: vermelha com emblema (simplificado); nova em 10/jul/1945
     { y: 1938, y1: 1938, r: { "Hatay": "Estado de Hatay" }, f: { "Hatay": "h:hatay" } }, // 2/set/1938 a jun/1939
     { y: 1939, m: ["Turquia", "x:tr", ["Turkey", "Hatay"]] },
