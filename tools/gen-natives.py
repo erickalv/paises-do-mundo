@@ -144,9 +144,11 @@ for st, y in BR_COL.items(): GROUPS[f"BR-{st}"] = ([f"BR-{st}"], [[1400, y - 1, 
 # o interior; nas províncias que ficam quase inteiras nessa mancha (≥ 85%) e cuja primeira cidade permanente tem data na
 # en.wikipedia, os povos do mapa de 1492 ficam até o ano anterior a ela: Leticia, 25/abr/1867 (CO-AMA); Puerto Maldonado,
 # 10/jul/1902 (PE-MDD); Florencia, 25/dez/1902 (CO-CAQ); Cobija, 1906 (BO-N); Mitú, 1936 (CO-VAU; o mapa de 1900 vai até 1912).
-# Ficaram de fora províncias com missões ou fortes mais antigos sem data clara (Loreto, Ucayali, Guainía, Guaviare, Meta,
-# Amazonas da Venezuela, Beni) e as que a mancha de 1715 cobre por erro (Bogotá, Cusco).
-SA_AMAZ = {"CO-AMA": 1867, "PE-MDD": 1902, "CO-CAQ": 1902, "BO-N": 1906, "CO-VAU": 1936}
+# 16/dez (#43), com data na en.wikipedia (mesmo sem a mancha de 1715): Napo, Baeza fundada em 14/mai/1559 (Archidona 1560);
+# Loreto, San Francisco de Borja, ata de 9/dez/1619 e fundação completa em 1634 (usado 1634); Beni, missão de Loreto 1682
+# (Trinidad 1686). Sem data única na Wikipedia, ficaram de fora: Ucayali (Pucallpa "anos 1840" ou 1888), Guaviare, Meta (San
+# Martín sem data), Pastaza, Orellana, Sucumbíos, Guainía e Amazonas da Venezuela, além das que a mancha de 1715 cobre por erro.
+SA_AMAZ = {"CO-AMA": 1867, "PE-MDD": 1902, "CO-CAQ": 1902, "BO-N": 1906, "CO-VAU": 1936, "EC-N": 1559, "PE-LOR": 1634, "BO-B": 1682}
 for iso, y in SA_AMAZ.items(): GROUPS[iso] = ([iso], [[1400, y - 1, None]])
 if REG == "na": GROUPS = GROUPS_NA
 if REG == "au": GROUPS, REST = GROUPS_AU, "Povos aborígenes"
