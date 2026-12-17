@@ -49,6 +49,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.ScrollState
@@ -184,10 +186,11 @@ private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float
 fun SideButtons(model: AppModel, modifier: Modifier) {
     Column(modifier.statusBarsPadding().padding(top = Space.s, end = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         fun shown(t: SideTool) = t !in model.hiddenButtons
-        if (shown(SideTool.SEARCH)) SideButton(SideTool.SEARCH.label, null, ::search) { model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
-        if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.sideOpen = false; model.layersOpen = !model.layersOpen }
-        if (shown(SideTool.CATEGORIES)) SideButton(SideTool.CATEGORIES.label, (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
-        if (shown(SideTool.COMPARE)) SideButton(SideTool.COMPARE.label, model.compareYear != null, ::curtain) { model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
+        if (shown(SideTool.SEARCH)) SideButton(SideTool.SEARCH.label, null, ::search) { model.todayOpen = false; model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
+        if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.todayOpen = false; model.sideOpen = false; model.layersOpen = !model.layersOpen }
+        if (shown(SideTool.CATEGORIES)) SideButton(SideTool.CATEGORIES.label, (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.todayOpen = false; model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
+        if (shown(SideTool.COMPARE)) SideButton(SideTool.COMPARE.label, model.compareYear != null, ::curtain) { model.todayOpen = false; model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
+        if (shown(SideTool.TODAY)) SideButton(SideTool.TODAY.label, model.todayOpen, ::star) { model.sideOpen = false; model.layersOpen = false; model.todayOpen = !model.todayOpen }
     }
 }
 
@@ -316,6 +319,33 @@ private fun StepButton(right: Boolean, step: (big: Boolean) -> Unit) {
     ) { Ico(22.dp, Ink) { chevron(it, right) } }
 }
 
+// ---------------------------------------------------------------- "Hoje na história": events of today's day and month
+private val MONTHS = arrayOf("janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro")
+
+@Composable
+fun TodayPanel(model: AppModel, host: GlobeHost) {
+    val d = remember { java.time.LocalDate.now() }
+    val list = remember(d) { model.todayEvents(d) }
+    Column(Modifier.sheet().padding(start = 12.dp, end = 8.dp, top = 6.dp, bottom = 12.dp)) {
+        SheetHeader("Hoje na história · ${d.dayOfMonth} de ${MONTHS[d.monthValue - 1]}", { model.todayOpen = false })
+        if (list.isEmpty()) {
+            Text("Ainda não há eventos com esta data.", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(vertical = 8.dp))
+        } else {
+            LazyColumn(Modifier.fillMaxWidth().heightIn(max = 300.dp)) {
+                items(list) { e ->
+                    Row(
+                        Modifier.fillMaxWidth().heightIn(min = 48.dp).clickable(role = Role.Button) { model.openTodayEvent(e, host) }.padding(vertical = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Text(yearLabel(e.year), color = Gold, fontSize = Type.caption, fontWeight = FontWeight.Bold, modifier = Modifier.width(84.dp))
+                        Text(e.name, color = TextC, fontSize = Type.caption, modifier = Modifier.weight(1f))
+                    }
+                }
+            }
+        }
+    }
+}
+
 // ---------------------------------------------------------------- layers: a bar of icons
 @Composable
 fun LayersBar(model: AppModel) {
@@ -435,6 +465,7 @@ enum class SideTool(val label: String, val note: String) {
     LAYERS("Camadas", "Nomes, cidades, eventos e líderes"),
     CATEGORIES("Categorias", "Colorir por forma de Estado e outras"),
     COMPARE("Comparar", "Dois anos lado a lado"),
+    TODAY("Hoje", "O que aconteceu neste dia, em qualquer ano"),
 }
 
 @Composable

@@ -403,6 +403,18 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val (photo, wiki) = data.leaderPhoto(if (key == "h") "hp" else "lp", unit, year)
         return LeaderPerson(who, title, years, photo, wiki)
     }
+    /** History tab: the sheet "Hoje na história" (events of today's day and month, any year) */
+    var todayOpen by mutableStateOf(false)
+    fun todayEvents(d: java.time.LocalDate): List<HistEvent> {
+        val key = d.monthValue * 100 + d.dayOfMonth
+        return allEvents.filter { it.day == key }.sortedByDescending { it.prio }.take(80).sortedBy { it.year }
+    }
+    fun openTodayEvent(e: HistEvent, host: GlobeHost) {
+        todayOpen = false
+        if (e.year != year) { year = e.year; jumpTo = e.year }
+        eventCard = e.at(true)
+        host.flyTo(e.lon, e.lat, host.cam.zoom)
+    }
     /** History tab: the event whose card (Wikipedia summary) is open */
     var eventCard by mutableStateOf<HistEvent?>(null)
     /** History tab: the small panel with the look of the globe and the layers */
@@ -417,7 +429,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** the years are running on their own */
     var playing by mutableStateOf(false)
 
-    fun showJogar() { sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
+    fun showJogar() { todayOpen = false; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
@@ -660,6 +672,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             SideTool.LAYERS -> layersOpen = false
             SideTool.CATEGORIES -> { if (sideTab == 1) sideOpen = false; clearFilters(); styleVersion++ }
             SideTool.COMPARE -> compareYear = null
+            SideTool.TODAY -> todayOpen = false
         }
     }
 

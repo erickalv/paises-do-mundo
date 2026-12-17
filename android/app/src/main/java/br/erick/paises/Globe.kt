@@ -123,8 +123,10 @@ class City(val name: String, val year: Int, val lon: Double, val lat: Double, va
 class HistEvent(
     val name: String, val year: Int, val lon: Double, val lat: Double, val recent: Boolean = false,
     val kind: String = "", val wiki: String? = null, val place: String? = null, val prio: Int = 0,
+    /** day of the year as month * 100 + day (0 = not known) */
+    val day: Int = 0,
 ) {
-    fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio)
+    fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day)
 }
 
 /** by level of detail (0 few ... 4 all): fewest Wikipedias an event needs at zoom 1; zooming in divides it, so the closer the view the more events show */

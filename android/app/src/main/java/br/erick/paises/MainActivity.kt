@@ -137,7 +137,8 @@ class MainActivity : ComponentActivity() {
         val events = try {
             val a = org.json.JSONArray(assets.open("events.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
-                kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p")) } }
+                kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p"),
+                day = it.optString("d").let { d -> if (d.length == 5) (d.substring(0, 2).toIntOrNull() ?: 0) * 100 + (d.substring(3).toIntOrNull() ?: 0) else 0 }) } }
         } catch (_: Exception) { emptyList() }
         return Triple(data, cities, events)
     }
@@ -233,6 +234,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             reporter.problem != null -> reporter.problem = null
             model.dialog != null -> model.dialog = null
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
+            model.todayOpen -> model.todayOpen = false
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
             model.eventCard != null -> model.eventCard = null
@@ -259,6 +261,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
                         model.mode == Mode.START -> StartSheet(model)
+                        model.todayOpen -> TodayPanel(model, host)
                         model.layersOpen -> LayersBar(model)
                         model.sideOpen && model.sideTab == 1 -> ColorsSheet(model)
                         else -> Column {
