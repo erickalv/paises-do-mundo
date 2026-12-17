@@ -197,7 +197,7 @@ TRA | * | \(caquetíos\)
 # 4/dez/2026: nomes sem país de hoje para terras antes do contato (antes "Brasil (povos indígenas)", "Angola (...)", "México (...)" etc.)
 - | * | ^(Reinos e chefias locais|Reinos e sultanatos locais|Reinos locais|Ilhas desabitadas)$
 TRA | * | ^(Eslavos e povos das estepes|Quirguizes e tribos locais|Polanos e outras tribos eslavas|Tribos fínicas|Cidades-estado nahuas e outros povos|Hegemonia tepaneca de Azcapotzalco e outros povos|Povos bantos e reinos locais|Reino do Congo e outros povos|Reinos do Congo e do Ndongo|Cidades suaílis e reinos locais|Mapuches e outros povos|Mapuches e outros povos \(Inca ao norte\)|Muíscas e outros povos indígenas|Povos indígenas \(Santa Marta espanhola desde 1525\)|Taínos|Caribes)$
-- | * | desabitad|ainda desabitado|^Antártida$|Ilha Bouvet|Ilha Heard|Ilhas Geórgia do Sul|Geórgia do Sul|Ilha de Clipperton|Bir Tawil|Recife de Scarborough|Bajo Nuevo|Ilhas Menores Distantes|Svalbard|Ilhas Kerguelen|Terras Austrais|Território Britânico do Oceano Índico|^Antártida
+- | * | desabitad|ainda desabitado|^Antártida$|Ilha Bouvet|Ilha Heard|Ilhas Geórgia do Sul|Geórgia do Sul|Ilha de Clipperton|Bir Tawil|Recife de Scarborough|Bajo Nuevo|Ilhas Menores Distantes|Svalbard|Jan Mayen|Ilhas Kerguelen|Terras Austrais|Território Britânico do Oceano Índico|^Antártida
 - | * | ^Crimeia$|^Saara Ocidental$|Antilhas Neerlandesas|Ilhas Cocos|Ilha Christmas|Ilha Norfolk|Ilhas Pitcairn|Tokelau|Acrotíri
 
 # ============================================================ correções pontuais (precedência; revisão caso a caso de 30/nov/2026)
@@ -692,3 +692,10 @@ PROT | * | ^República de Mulhouse
 # terra de povos indígenas sob licença comercial: maioria local
 TRA | * | ^Território do Noroeste \(licença da Cia\. da Baía de Hudson\)
 - | * | ^Ilhas Ryukyu \(governo militar|^Sultanato de Bidar$
+# 17/dez/2026 (casos sem regra da varredura): Kaabu (en.wikipedia "Kaabu": "explicitly a non-Islamic state", religião tradicional africana) e Butua
+# (en.wikipedia "Kingdom of Butua": religião tradicional kalanga, culto aos antepassados vadzimu) = religiões tradicionais; República Popular
+# Soviética de Bukhara (en.wikipedia: art. 26 da constituição, nenhuma lei podia contradizer os princípios fundamentais do islã; sem política
+# ateia) = islã sunita; Jan Mayen sem habitantes permanentes como Svalbard (regra "-", acima).
+TRA | 1537-1867 | ^Reino de Kaabu$
+TRA | 1492-1682 | ^Reino de Butua
+SUN | 1920-1923 | ^República Popular Soviética de Bukhara
