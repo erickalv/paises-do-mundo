@@ -9,6 +9,15 @@
 "p": 60
 },
 {
+"n": "Terceira dinastia de Ur",
+"y": -2112,
+"lat": 30.96,
+"lon": 46.1,
+"k": "pol",
+"w": "pt:Terceira dinastia de Ur",
+"p": 49
+},
+{
 "n": "Nascimento de Hamurabi",
 "y": -1809,
 "lat": 32.5,
@@ -43,6 +52,15 @@
 "k": "pes",
 "w": "pt:Hatshepsut",
 "p": 99
+},
+{
+"n": "período da cerâmica Mumun",
+"y": -1500,
+"lat": 37.0,
+"lon": 127.5,
+"k": "",
+"w": "en:Mumun pottery period",
+"p": 18
 },
 {
 "n": "Batalha de Megido",
@@ -117,6 +135,15 @@
 "p": 52
 },
 {
+"n": "Chorrera Culture",
+"y": -1300,
+"lat": -2.0,
+"lon": -80.0,
+"k": "",
+"w": "en:Chorrera culture",
+"p": 10
+},
+{
 "n": "Morte de Seti I",
 "y": -1278,
 "lat": 29.8,
@@ -133,6 +160,24 @@
 "k": "mil",
 "w": "pt:Batalha de Cades",
 "p": 57
+},
+{
+"n": "Colapso da Idade do Bronze",
+"y": -1200,
+"lat": 35.0,
+"lon": 30.0,
+"k": "",
+"w": "pt:Colapso da Idade do Bronze",
+"p": 45
+},
+{
+"n": "Sa Huynh Culture",
+"y": -1000,
+"lat": 15.2,
+"lon": 108.9,
+"k": "",
+"w": "en:Sa Huỳnh culture",
+"p": 18
 },
 {
 "n": "Nascimento de Numa Pompílio",
@@ -264,6 +309,15 @@
 "d": "08-08"
 },
 {
+"n": "Jardins Suspensos da Babilónia",
+"y": -600,
+"lat": 32.54,
+"lon": 44.42,
+"k": "",
+"w": "pt:Jardins Suspensos da Babilónia",
+"p": 100
+},
+{
 "n": "Morte de Tarquínio Prisco",
 "y": -577,
 "lat": 41.893,
@@ -343,6 +397,15 @@
 "k": "pes",
 "w": "pt:Xerxes I",
 "p": 94
+},
+{
+"n": "Pazyryk",
+"y": -500,
+"lat": 50.433,
+"lon": 87.65,
+"k": "",
+"w": "pt:Pazyryk",
+"p": 32
 },
 {
 "n": "Batalha do Lago Regilo",
@@ -489,6 +552,15 @@
 "k": "mil",
 "w": "en:Battle of Potidaea",
 "p": 22
+},
+{
+"n": "Peste de Atenas",
+"y": -430,
+"lat": 37.98,
+"lon": 23.73,
+"k": "",
+"w": "pt:Peste de Atenas",
+"p": 31
 },
 {
 "n": "Batalha de Naupactus",
@@ -1182,6 +1254,15 @@
 "p": 21
 },
 {
+"n": "Guerra de Kalinga",
+"y": -261,
+"lat": 20.5,
+"lon": 85.5,
+"k": "mil",
+"w": "pt:Guerra de Calinga",
+"p": 29
+},
+{
 "n": "Morte de Antíoco I Sóter",
 "y": -260,
 "lat": 35.217,
@@ -1639,6 +1720,15 @@
 "w": "pt:Batalha de Pidna",
 "p": 34,
 "pl": "Grécia"
+},
+{
+"n": "Revolta Macabeia",
+"y": -167,
+"lat": 31.78,
+"lon": 35.23,
+"k": "soc",
+"w": "pt:Revolta Hasmoniana",
+"p": 43
 },
 {
 "n": "Morte de Antíoco IV Epifânio",
@@ -3016,6 +3106,15 @@
 "k": "pes",
 "w": "pt:Diocleciano",
 "p": 97
+},
+{
+"n": "Édito de Milão",
+"y": 313,
+"lat": 45.464,
+"lon": 9.19,
+"k": "soc",
+"w": "pt:Édito de Milão",
+"p": 70
 },
 {
 "n": "Nascimento de Constâncio II",
@@ -5033,6 +5132,15 @@
 "p": 66
 },
 {
+"n": "Rebelião de An Lushuan",
+"y": 755,
+"lat": 35.862,
+"lon": 104.195,
+"k": "",
+"w": "pt:Rebelião de An Lushan",
+"p": 40
+},
+{
 "n": "Doação de Pepino",
 "y": 756,
 "lat": 49.571,
@@ -5701,6 +5809,15 @@
 "k": "pes",
 "w": "pt:Aedh da Escócia",
 "p": 46
+},
+{
+"n": "Tratado de Wedmore",
+"y": 878,
+"lat": 51.233,
+"lon": -2.9,
+"k": "",
+"w": "pt:Tratado de Wedmore",
+"p": 16
 },
 {
 "n": "Morte de Luís II de França",
@@ -6383,6 +6500,15 @@
 "k": "pes",
 "w": "pt:Papa Bento VIII",
 "p": 75
+},
+{
+"n": "Battle of Tara",
+"y": 980,
+"lat": 53.579,
+"lon": -6.612,
+"k": "mil",
+"w": "en:Battle of Tara (Ireland)",
+"p": 5
 },
 {
 "n": "Nascimento de Teodora",
@@ -7271,6 +7397,16 @@
 "w": "pt:Fernando I de Leão",
 "p": 45,
 "d": "01-02"
+},
+{
+"n": "Conquista normanda da Inglaterra",
+"y": 1066,
+"lat": 50.91,
+"lon": 0.59,
+"k": "mil",
+"w": "pt:Conquista normanda da Inglaterra",
+"p": 68,
+"d": "10-14"
 },
 {
 "n": "Morte de Constantino X",
@@ -8987,6 +9123,15 @@
 "d": "03-16"
 },
 {
+"n": "Invasões mongóis da Coreia",
+"y": 1231,
+"lat": 37.0,
+"lon": 127.5,
+"k": "",
+"w": "pt:Invasões mongóis da Coreia",
+"p": 22
+},
+{
 "n": "Nascimento de Manfredo da Sicília",
 "y": 1232,
 "lat": 40.967,
@@ -9625,6 +9770,15 @@
 "w": "pt:Roberto I da Escócia",
 "p": 75,
 "d": "07-18"
+},
+{
+"n": "Invasões mongóis do Japão",
+"y": 1274,
+"lat": 36.205,
+"lon": 138.253,
+"k": "mil",
+"w": "pt:Invasão Mongol no Japão",
+"p": 50
 },
 {
 "n": "Morte de Papa Gregório X",
@@ -10592,6 +10746,15 @@
 "w": "pt:Joana II de Navarra",
 "p": 42,
 "d": "10-14"
+},
+{
+"n": "Black Death in Norway",
+"y": 1349,
+"lat": 60.472,
+"lon": 8.469,
+"k": "",
+"w": "en:Black Death in Norway",
+"p": 3
 },
 {
 "n": "Batalha de Winchelsea",
@@ -12594,6 +12757,15 @@
 "d": "06-24"
 },
 {
+"n": "Guerra de Ōnin",
+"y": 1467,
+"lat": 36.205,
+"lon": 138.253,
+"k": "",
+"w": "pt:Guerra de Ōnin",
+"p": 34
+},
+{
 "n": "Nascimento de Manuel I de Portugal",
 "y": 1469,
 "lat": 38.755,
@@ -13029,6 +13201,26 @@
 "w": "pt:Papa Inocêncio VIII",
 "p": 83,
 "d": "08-03"
+},
+{
+"n": "Decreto de Alhambra",
+"y": 1492,
+"lat": 40.464,
+"lon": -3.749,
+"k": "",
+"w": "pt:Decreto de Alhambra",
+"p": 45,
+"d": "03-31"
+},
+{
+"n": "expulsão de judeus da Espanha",
+"y": 1492,
+"lat": 40.464,
+"lon": -3.749,
+"k": "",
+"w": "pt:Expulsão de judeus da Espanha",
+"p": 25,
+"d": "03-31"
 },
 {
 "n": "Morte de Frederico III, Sacro Imperador Romano-Germânico",
@@ -13604,6 +13796,16 @@
 "d": "10-02"
 },
 {
+"n": "Noite Triste",
+"y": 1520,
+"lat": 19.433,
+"lon": -99.133,
+"k": "mil",
+"w": "pt:Noite Triste",
+"p": 30,
+"d": "06-30"
+},
+{
 "n": "Guerra de Libertação da Suécia",
 "y": 1521,
 "lat": 64.78,
@@ -13812,6 +14014,15 @@
 "w": "pt:Batalha de Landriano",
 "p": 9,
 "d": "06-21"
+},
+{
+"n": "Guerra dos Dois Irmãos",
+"y": 1529,
+"lat": -13.532,
+"lon": -71.968,
+"k": "mil",
+"w": "pt:Guerra dos Dois Irmãos",
+"p": 17
 },
 {
 "n": "Batalha de Obertyn",
@@ -15063,6 +15274,15 @@
 "d": "09-13"
 },
 {
+"n": "Tempo de Dificuldades",
+"y": 1598,
+"lat": 61.524,
+"lon": 105.319,
+"k": "",
+"w": "pt:Tempo de Dificuldades",
+"p": 43
+},
+{
 "n": "Nascimento de Papa Alexandre VII",
 "y": 1599,
 "lat": 43.318,
@@ -15130,6 +15350,16 @@
 "w": "pt:Isabel I de Inglaterra",
 "p": 194,
 "d": "04-03"
+},
+{
+"n": "União das Coroas",
+"y": 1603,
+"lat": 51.507,
+"lon": -0.128,
+"k": "pol",
+"w": "pt:União das Coroas",
+"p": 25,
+"d": "03-24"
 },
 {
 "n": "Batalha de Weissenstein",
@@ -15367,6 +15597,15 @@
 "w": "pt:Wanli",
 "p": 47,
 "d": "08-18"
+},
+{
+"n": "Colônia de Plymouth",
+"y": 1620,
+"lat": 41.958,
+"lon": -70.667,
+"k": "",
+"w": "pt:Colônia de Plymouth",
+"p": 45
 },
 {
 "n": "Morte de Papa Paulo V",
@@ -16704,6 +16943,15 @@
 "d": "03-21"
 },
 {
+"n": "King Philip's War",
+"y": 1675,
+"lat": 41.9,
+"lon": -71.3,
+"k": "mil",
+"w": "en:King Philip's War",
+"p": 31
+},
+{
 "n": "Batalha de Agosta",
 "y": 1676,
 "lat": 37.25,
@@ -16790,6 +17038,15 @@
 "k": "pes",
 "w": "pt:Yongzheng",
 "p": 48
+},
+{
+"n": "Pueblo Revolt",
+"y": 1680,
+"lat": 35.687,
+"lon": -105.938,
+"k": "soc",
+"w": "en:Pueblo Revolt",
+"p": 19
 },
 {
 "n": "Morte de Teodoro III da Rússia",
@@ -16941,6 +17198,16 @@
 "p": 53
 },
 {
+"n": "Revolução Gloriosa",
+"y": 1688,
+"lat": 51.507,
+"lon": -0.128,
+"k": "pol",
+"w": "pt:Revolução Gloriosa",
+"p": 66,
+"d": "11-05"
+},
+{
 "n": "Tratado de Nerchinsk",
 "y": 1689,
 "lat": 51.983,
@@ -17057,6 +17324,15 @@
 "w": "pt:Solimão II",
 "p": 72,
 "d": "06-22"
+},
+{
+"n": "Bruxas de Salém",
+"y": 1692,
+"lat": 37.09,
+"lon": -95.713,
+"k": "",
+"w": "pt:Bruxas de Salém",
+"p": 53
 },
 {
 "n": "Batalha de Marsaglia",
@@ -17294,6 +17570,15 @@
 "w": "pt:Carlos Emanuel III da Sardenha",
 "p": 50,
 "d": "04-27"
+},
+{
+"n": "Guerra da Sucessão Espanhola",
+"y": 1701,
+"lat": 40.464,
+"lon": -3.749,
+"k": "mil",
+"w": "pt:Guerra da Sucessão Espanhola",
+"p": 78
 },
 {
 "n": "Batalha de Rande",
@@ -18553,6 +18838,15 @@
 "w": "pt:Mamude I",
 "p": 69,
 "d": "12-13"
+},
+{
+"n": "Guerra Franco-Indígena",
+"y": 1754,
+"lat": 37.09,
+"lon": -95.713,
+"k": "mil",
+"w": "pt:Guerra Franco-Indígena",
+"p": 56
 },
 {
 "n": "Terremoto de Lisboa",
@@ -20340,6 +20634,16 @@
 "d": "03-30"
 },
 {
+"n": "execução de Luís XVI",
+"y": 1793,
+"lat": 48.857,
+"lon": 2.352,
+"k": "pol",
+"w": "pt:Execução de Luís XVI",
+"p": 22,
+"d": "01-21"
+},
+{
 "n": "Batalha de Fallen Timbers",
 "y": 1794,
 "lat": 41.544,
@@ -20849,6 +21153,16 @@
 "p": 8
 },
 {
+"n": "Compra da Luisiana",
+"y": 1803,
+"lat": 37.09,
+"lon": -95.713,
+"k": "",
+"w": "pt:Compra da Luisiana",
+"p": 61,
+"d": "04-30"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1804",
 "y": 1804,
 "lat": 38.895,
@@ -20896,6 +21210,24 @@
 "w": "pt:Mongkut",
 "p": 59,
 "d": "10-18"
+},
+{
+"n": "Expedição de Lewis e Clark",
+"y": 1804,
+"lat": 37.09,
+"lon": -95.713,
+"k": "",
+"w": "pt:Expedição de Lewis e Clark",
+"p": 49
+},
+{
+"n": "Califado de Sokoto",
+"y": 1804,
+"lat": 13.062,
+"lon": 5.234,
+"k": "pol",
+"w": "pt:Califado de Socoto",
+"p": 41
 },
 {
 "n": "Batalha de Trafalgar",
@@ -21261,6 +21593,26 @@
 "d": "11-17"
 },
 {
+"n": "Guerra Peninsular",
+"y": 1808,
+"lat": 40.464,
+"lon": -3.749,
+"k": "mil",
+"w": "pt:Guerra Peninsular",
+"p": 67,
+"d": "05-02"
+},
+{
+"n": "Rum Rebellion",
+"y": 1808,
+"lat": -33.869,
+"lon": 151.209,
+"k": "soc",
+"w": "en:Rum Rebellion",
+"p": 15,
+"d": "01-26"
+},
+{
 "n": "Batalha de Wagram",
 "y": 1809,
 "lat": 48.296,
@@ -21485,6 +21837,16 @@
 "p": 8
 },
 {
+"n": "Guerra da Independência do México",
+"y": 1810,
+"lat": 21.156,
+"lon": -100.931,
+"k": "soc",
+"w": "pt:Guerra da Independência do México",
+"p": 54,
+"d": "09-16"
+},
+{
 "n": "Ata da Declaração de Independência da Venezuela",
 "y": 1811,
 "lat": 10.506,
@@ -21651,6 +22013,25 @@
 "k": "mil",
 "w": "en:Battle of Chashniki",
 "p": 8
+},
+{
+"n": "Constituição de Cádis",
+"y": 1812,
+"lat": 40.464,
+"lon": -3.749,
+"k": "pol",
+"w": "pt:Constituição de Cádis",
+"p": 30,
+"d": "03-19"
+},
+{
+"n": "Guerra anglo-americana de 1812",
+"y": 1812,
+"lat": 37.09,
+"lon": -95.713,
+"k": "mil",
+"w": "pt:Guerra Anglo-Americana de 1812",
+"p": 89
 },
 {
 "n": "Batalha das Nações",
@@ -22011,6 +22392,16 @@
 "pl": "Estados Unidos"
 },
 {
+"n": "Declaration of Independence",
+"y": 1816,
+"lat": -38.416,
+"lon": -63.617,
+"k": "pol",
+"w": "en:Declaration of Independence (painting)",
+"p": 17,
+"d": "07-09"
+},
+{
 "n": "Batalha de Chacabuco",
 "y": 1817,
 "lat": -32.993,
@@ -22231,6 +22622,15 @@
 "d": "09-02"
 },
 {
+"n": "Compromisso do Missouri",
+"y": 1820,
+"lat": 37.09,
+"lon": -95.713,
+"k": "",
+"w": "pt:Compromisso do Missouri",
+"p": 34
+},
+{
 "n": "Tratado de Adams-Onís",
 "y": 1821,
 "lat": 38.895,
@@ -22301,6 +22701,16 @@
 "w": "pt:Napoleão Bonaparte",
 "p": 289,
 "d": "05-05"
+},
+{
+"n": "Tratado de Córdoba",
+"y": 1821,
+"lat": 23.634,
+"lon": -102.553,
+"k": "pol",
+"w": "pt:Tratado de Córdoba",
+"p": 16,
+"d": "08-24"
 },
 {
 "n": "Independência do Brasil",
@@ -22389,6 +22799,15 @@
 "d": "08-20"
 },
 {
+"n": "Doutrina Monroe",
+"y": 1823,
+"lat": 38.907,
+"lon": -77.037,
+"k": "",
+"w": "pt:Doutrina Monroe",
+"p": 71
+},
+{
 "n": "Batalha de Ayacucho",
 "y": 1824,
 "lat": -13.04,
@@ -22457,6 +22876,15 @@
 "w": "pt:Buddha Loetla Nabhalai",
 "p": 45,
 "d": "07-21"
+},
+{
+"n": "Anglo-Ashanti Wars",
+"y": 1824,
+"lat": 6.689,
+"lon": -1.624,
+"k": "mil",
+"w": "en:Anglo-Ashanti wars",
+"p": 13
 },
 {
 "n": "Revolta Dezembrista",
@@ -22687,6 +23115,16 @@
 "d": "01-21"
 },
 {
+"n": "Colônia do Rio Swan",
+"y": 1829,
+"lat": -31.951,
+"lon": 115.861,
+"k": "",
+"w": "pt:Colônia do Rio Swan",
+"p": 16,
+"d": "06-02"
+},
+{
 "n": "Revolução de Julho",
 "y": 1830,
 "lat": 48.857,
@@ -22866,6 +23304,15 @@
 "d": "06-06"
 },
 {
+"n": "Reform Act 1832",
+"y": 1832,
+"lat": 55.378,
+"lon": -3.436,
+"k": "",
+"w": "pt:Reform Act 1832",
+"p": 24
+},
+{
 "n": "Morte de Fernando VII de Espanha",
 "y": 1833,
 "lat": 40.418,
@@ -22884,6 +23331,16 @@
 "w": "pt:Benjamin Harrison",
 "p": 137,
 "d": "08-20"
+},
+{
+"n": "Pinjarra Massacre",
+"y": 1834,
+"lat": -32.628,
+"lon": 115.873,
+"k": "",
+"w": "en:Pinjarra massacre",
+"p": 7,
+"d": "10-28"
 },
 {
 "n": "Batalha de Goliad",
@@ -23226,6 +23683,16 @@
 "d": "04-20"
 },
 {
+"n": "Primeira Guerra do Ópio",
+"y": 1839,
+"lat": 22.396,
+"lon": 114.109,
+"k": "mil",
+"w": "pt:Primeira Guerra do Ópio",
+"p": 78,
+"d": "09-04"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1840",
 "y": 1840,
 "lat": 38.895,
@@ -23273,6 +23740,16 @@
 "w": "pt:Kuroda Kiyotaka",
 "p": 44,
 "d": "11-09"
+},
+{
+"n": "Tratado de Waitangi",
+"y": 1840,
+"lat": -35.264,
+"lon": 174.092,
+"k": "pol",
+"w": "pt:Tratado de Waitangi",
+"p": 51,
+"d": "02-06"
 },
 {
 "n": "Nascimento de Wilfrid Laurier",
@@ -23594,6 +24071,15 @@
 "d": "05-30"
 },
 {
+"n": "Guerras da Nova Zelândia",
+"y": 1845,
+"lat": -40.901,
+"lon": 174.886,
+"k": "mil",
+"w": "pt:Guerras da Nova Zelândia",
+"p": 26
+},
+{
 "n": "Batalha de Monterrei",
 "y": 1846,
 "lat": 25.682,
@@ -23622,6 +24108,15 @@
 "w": "pt:Batalha de Sobraon",
 "p": 14,
 "d": "02-10"
+},
+{
+"n": "Guerra Mexicano-Americana",
+"y": 1846,
+"lat": 19.433,
+"lon": -99.133,
+"k": "mil",
+"w": "pt:Guerra Mexicano-Americana",
+"p": 76
 },
 {
 "n": "Batalha de Buena Vista",
@@ -23855,6 +24350,35 @@
 "d": "07-07"
 },
 {
+"n": "Corrida do ouro na Califórnia",
+"y": 1848,
+"lat": 38.8,
+"lon": -120.89,
+"k": "",
+"w": "pt:Corrida do ouro na Califórnia",
+"p": 53,
+"d": "01-24"
+},
+{
+"n": "Primeira Guerra do Schleswig",
+"y": 1848,
+"lat": 56.264,
+"lon": 9.502,
+"k": "mil",
+"w": "pt:Primeira Guerra do Eslésvico",
+"p": 36
+},
+{
+"n": "Declaração de Seneca Falls",
+"y": 1848,
+"lat": 37.09,
+"lon": -95.713,
+"k": "",
+"w": "pt:Convenção de Seneca Falls",
+"p": 34,
+"d": "07-19"
+},
+{
 "n": "Batalha de Isaszeg",
 "y": 1849,
 "lat": 47.533,
@@ -23981,6 +24505,24 @@
 "w": "pt:Daoguang",
 "p": 47,
 "d": "02-25"
+},
+{
+"n": "Compromisso de 1850",
+"y": 1850,
+"lat": 38.907,
+"lon": -77.037,
+"k": "",
+"w": "pt:Compromisso de 1850",
+"p": 28
+},
+{
+"n": "Rebelião Taiping",
+"y": 1850,
+"lat": 23.129,
+"lon": 113.264,
+"k": "",
+"w": "pt:Rebelião Taiping",
+"p": 67
 },
 {
 "n": "Golpe de Estado na França em 1851",
@@ -24204,6 +24746,16 @@
 "d": "08-22"
 },
 {
+"n": "Eureka Stockade",
+"y": 1854,
+"lat": -25.274,
+"lon": 133.775,
+"k": "",
+"w": "en:Eureka Stockade (fortification)",
+"p": 1,
+"d": "12-03"
+},
+{
 "n": "Tratado de Shimoda",
 "y": 1855,
 "lat": 34.68,
@@ -24374,6 +24926,16 @@
 "w": "pt:William Howard Taft",
 "p": 148,
 "d": "09-15"
+},
+{
+"n": "Caso Dred Scott",
+"y": 1857,
+"lat": 37.09,
+"lon": -95.713,
+"k": "",
+"w": "pt:Caso Dred Scott",
+"p": 29,
+"d": "03-06"
 },
 {
 "n": "Tratado de Aigun",
@@ -24626,6 +25188,16 @@
 "w": "pt:Hjalmar Branting",
 "p": 65,
 "d": "11-23"
+},
+{
+"n": "Burke and Wills Expedition",
+"y": 1860,
+"lat": -37.814,
+"lon": 144.963,
+"k": "",
+"w": "en:Burke and Wills expedition",
+"p": 15,
+"d": "08-20"
 },
 {
 "n": "Batalha de Forte Sumter",
@@ -25097,6 +25669,16 @@
 "d": "08-01"
 },
 {
+"n": "Proclamação de Emancipação",
+"y": 1863,
+"lat": 38.907,
+"lon": -77.037,
+"k": "pol",
+"w": "pt:Proclamação de Emancipação",
+"p": 55,
+"d": "01-01"
+},
+{
 "n": "Primeira Convenção de Genebra",
 "y": 1864,
 "lat": 46.2,
@@ -25235,6 +25817,15 @@
 "w": "pt:Maximiliano II da Baviera",
 "p": 50,
 "d": "03-10"
+},
+{
+"n": "Guerra dos Ducados do Elba",
+"y": 1864,
+"lat": 56.264,
+"lon": 9.502,
+"k": "mil",
+"w": "pt:Guerra dos Ducados do Elba",
+"p": 51
 },
 {
 "n": "Assassinato de Abraham Lincoln",
@@ -25476,6 +26067,16 @@
 "d": "10-02"
 },
 {
+"n": "Confederação do Canadá",
+"y": 1867,
+"lat": 56.13,
+"lon": -106.347,
+"k": "pol",
+"w": "pt:Confederação do Canadá",
+"p": 31,
+"d": "07-01"
+},
+{
 "n": "Restauração Meiji",
 "y": 1868,
 "lat": 35.025,
@@ -25597,6 +26198,15 @@
 "d": "02-29"
 },
 {
+"n": "Guerra Boshin",
+"y": 1868,
+"lat": 36.205,
+"lon": 138.253,
+"k": "",
+"w": "pt:Guerra Boshin",
+"p": 53
+},
+{
 "n": "Inauguração do Canal de Suez",
 "y": 1869,
 "lat": 31.26,
@@ -25653,6 +26263,15 @@
 "k": "pes",
 "w": "pt:Fuade I do Egito",
 "p": 51
+},
+{
+"n": "Rebelião do Rio Vermelho",
+"y": 1869,
+"lat": 56.13,
+"lon": -106.347,
+"k": "pol",
+"w": "pt:Rebelião do Rio Vermelho",
+"p": 15
 },
 {
 "n": "Batalha de Sedan",
@@ -25802,6 +26421,15 @@
 "d": "01-06"
 },
 {
+"n": "Gilded Age",
+"y": 1870,
+"lat": 20.594,
+"lon": 78.963,
+"k": "",
+"w": "pt:Gilded Age",
+"p": 37
+},
+{
 "n": "Comuna de Paris",
 "y": 1871,
 "lat": 48.857,
@@ -25889,6 +26517,15 @@
 "w": "pt:Friedrich Ebert",
 "p": 79,
 "d": "02-04"
+},
+{
+"n": "Missão Iwakura",
+"y": 1871,
+"lat": 36.205,
+"lon": 138.253,
+"k": "",
+"w": "pt:Missão Iwakura",
+"p": 25
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 1872",
@@ -26592,6 +27229,16 @@
 "d": "03-22"
 },
 {
+"n": "Siege of Glenrowan",
+"y": 1880,
+"lat": -36.458,
+"lon": 146.217,
+"k": "",
+"w": "en:Siege of Glenrowan",
+"p": 2,
+"d": "06-28"
+},
+{
 "n": "Assassinato de James A. Garfield",
 "y": 1881,
 "lat": 38.892,
@@ -26688,6 +27335,15 @@
 "k": "pes",
 "w": "pt:Mustafa Kemal Atatürk",
 "p": 253
+},
+{
+"n": "Guerra Mahdista",
+"y": 1881,
+"lat": 12.863,
+"lon": 30.218,
+"k": "",
+"w": "pt:Guerra Madista",
+"p": 42
 },
 {
 "n": "Batalha de Tel el-Kebir",
@@ -27923,6 +28579,15 @@
 "d": "04-17"
 },
 {
+"n": "Caso Dreyfus",
+"y": 1894,
+"lat": 46.228,
+"lon": 2.214,
+"k": "",
+"w": "pt:Caso Dreyfus",
+"p": 65
+},
+{
 "n": "Tratado de Shimonoseki",
 "y": 1895,
 "lat": 33.959,
@@ -28181,6 +28846,15 @@
 "d": "04-06"
 },
 {
+"n": "Corrida do Ouro de Klondike",
+"y": 1896,
+"lat": 56.13,
+"lon": -106.347,
+"k": "",
+"w": "pt:Corrida do Ouro de Klondike",
+"p": 45
+},
+{
 "n": "Batalha de Saragarhi",
 "y": 1897,
 "lat": 33.555,
@@ -28258,6 +28932,16 @@
 "w": "pt:Antonio Cánovas del Castillo",
 "p": 41,
 "d": "08-08"
+},
+{
+"n": "Primeiro Congresso Sionista",
+"y": 1897,
+"lat": 47.56,
+"lon": 7.589,
+"k": "pol",
+"w": "pt:Primeiro Congresso Sionista",
+"p": 23,
+"d": "08-29"
 },
 {
 "n": "Tratado de Paris",
@@ -28379,6 +29063,15 @@
 "w": "pt:Golda Meir",
 "p": 140,
 "d": "05-03"
+},
+{
+"n": "Guerra Hispano-Americana",
+"y": 1898,
+"lat": 23.114,
+"lon": -82.367,
+"k": "mil",
+"w": "pt:Guerra Hispano-Americana",
+"p": 89
 },
 {
 "n": "Batalha de Colenso",
@@ -28647,6 +29340,16 @@
 "w": "pt:Jogos Olímpicos de Verão de 1900",
 "p": 94,
 "d": "05-14"
+},
+{
+"n": "Levante dos Boxers",
+"y": 1900,
+"lat": 39.904,
+"lon": 116.407,
+"k": "soc",
+"w": "pt:Rebelião dos Boxers",
+"p": 79,
+"d": "11-02"
 },
 {
 "n": "Assassinato de William McKinley",
@@ -29167,6 +29870,15 @@
 "w": "pt:Adolfo, Grão-Duque de Luxemburgo",
 "p": 42,
 "d": "11-17"
+},
+{
+"n": "Rebelião Maji Maji",
+"y": 1905,
+"lat": -8.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Rebelião Maji Maji",
+"p": 29
 },
 {
 "n": "Sismo de São Francisco de 1906",
@@ -29770,6 +30482,24 @@
 "w": "pt:Adolfo López Mateos",
 "p": 44,
 "d": "05-26"
+},
+{
+"n": "Treaty of Punakha",
+"y": 1910,
+"lat": 27.583,
+"lon": 89.867,
+"k": "",
+"w": "en:Treaty of Punakha",
+"p": 7
+},
+{
+"n": "União Sul-Africana",
+"y": 1910,
+"lat": -25.748,
+"lon": 28.229,
+"k": "pol",
+"w": "pt:União Sul-Africana",
+"p": 64
 },
 {
 "n": "Revolta de Wuchang",
@@ -30583,6 +31313,15 @@
 "d": "03-20"
 },
 {
+"n": "Battle of Celaya",
+"y": 1915,
+"lat": 20.528,
+"lon": -100.816,
+"k": "mil",
+"w": "en:Battle of Celaya",
+"p": 6
+},
+{
 "n": "Batalha de Verdun",
 "y": 1916,
 "lat": 49.208,
@@ -30862,6 +31601,26 @@
 "d": "11-21"
 },
 {
+"n": "Batalha de Fromelles",
+"y": 1916,
+"lat": 50.6,
+"lon": -2.85,
+"k": "mil",
+"w": "pt:Batalha de Fromelles",
+"p": 10,
+"d": "07-19"
+},
+{
+"n": "Battle of Pozieres",
+"y": 1916,
+"lat": 50.033,
+"lon": 2.733,
+"k": "mil",
+"w": "en:Battle of Pozières",
+"p": 7,
+"d": "07-23"
+},
+{
 "n": "Revolução Russa de 1917",
 "y": 1917,
 "lat": 59.95,
@@ -31035,6 +31794,26 @@
 "w": "pt:Yahya Khan",
 "p": 65,
 "d": "02-04"
+},
+{
+"n": "Declaração de Balfour",
+"y": 1917,
+"lat": 51.507,
+"lon": -0.128,
+"k": "pol",
+"w": "pt:Declaração Balfour (1917)",
+"p": 87,
+"d": "11-02"
+},
+{
+"n": "Batalha de Vimy",
+"y": 1917,
+"lat": 56.13,
+"lon": -106.347,
+"k": "mil",
+"w": "pt:Batalha de Vimy",
+"p": 31,
+"d": "04-09"
 },
 {
 "n": "Tratado de Brest-Litovski",
@@ -31373,6 +32152,24 @@
 "d": "07-17"
 },
 {
+"n": "Guerra Civil Finlandesa",
+"y": 1918,
+"lat": 61.924,
+"lon": 25.748,
+"k": "",
+"w": "pt:Guerra Civil Finlandesa",
+"p": 60
+},
+{
+"n": "gripe de 1918",
+"y": 1918,
+"lat": 40.417,
+"lon": -3.704,
+"k": "",
+"w": "pt:Gripe espanhola",
+"p": 103
+},
+{
 "n": "Tratado de Versalhes",
 "y": 1919,
 "lat": 48.805,
@@ -31626,6 +32423,26 @@
 "w": "pt:Giulio Andreotti",
 "p": 87,
 "d": "01-14"
+},
+{
+"n": "Massacre de Jallianwala Bagh",
+"y": 1919,
+"lat": 31.634,
+"lon": 74.872,
+"k": "",
+"w": "pt:Massacre de Jallianwala Bagh",
+"p": 60,
+"d": "04-13"
+},
+{
+"n": "Movimento Primeiro de Março",
+"y": 1919,
+"lat": 37.0,
+"lon": 127.5,
+"k": "",
+"w": "pt:Movimento Primeiro de Março",
+"p": 30,
+"d": "03-01"
 },
 {
 "n": "Tratado de Trianon",
@@ -32112,6 +32929,16 @@
 "d": "08-28"
 },
 {
+"n": "Força Aérea Real Australiana",
+"y": 1921,
+"lat": -37.933,
+"lon": 144.75,
+"k": "mil",
+"w": "pt:Real Força Aérea Australiana",
+"p": 35,
+"d": "03-31"
+},
+{
 "n": "Tratado de Rapallo",
 "y": 1922,
 "lat": 44.336,
@@ -32293,6 +33120,25 @@
 "w": "pt:Yitzhak Rabin",
 "p": 116,
 "d": "03-01"
+},
+{
+"n": "Washington Naval Conference",
+"y": 1922,
+"lat": 38.907,
+"lon": -77.037,
+"k": "",
+"w": "en:Washington Naval Conference",
+"p": 37
+},
+{
+"n": "Chauri Chaura Incident",
+"y": 1922,
+"lat": 26.683,
+"lon": 83.517,
+"k": "",
+"w": "en:Chauri Chaura incident",
+"p": 19,
+"d": "02-04"
 },
 {
 "n": "Tratado de Lausanne",
@@ -33217,6 +34063,16 @@
 "d": "04-24"
 },
 {
+"n": "Declaração Balfour de 1926",
+"y": 1926,
+"lat": 56.13,
+"lon": -106.347,
+"k": "pol",
+"w": "pt:Declaração Balfour de 1926",
+"p": 25,
+"d": "11-18"
+},
+{
 "n": "Revolta de Nanchang",
 "y": 1927,
 "lat": 28.684,
@@ -33307,6 +34163,15 @@
 "w": "pt:Olof Palme",
 "p": 90,
 "d": "01-30"
+},
+{
+"n": "Tratado de Jeddah",
+"y": 1927,
+"lat": 23.886,
+"lon": 45.079,
+"k": "",
+"w": "pt:Tratado de Gidá (1927)",
+"p": 16
 },
 {
 "n": "Pacto Kellogg-Briand",
@@ -33945,6 +34810,25 @@
 "d": "06-28"
 },
 {
+"n": "Yên Bái Mutiny",
+"y": 1930,
+"lat": 14.058,
+"lon": 108.277,
+"k": "",
+"w": "en:Yên Bái mutiny",
+"p": 9
+},
+{
+"n": "Marcha do Sal",
+"y": 1930,
+"lat": 20.922,
+"lon": 72.75,
+"k": "",
+"w": "pt:Marcha do Sal",
+"p": 51,
+"d": "03-12"
+},
+{
 "n": "Incidente de Outubro",
 "y": 1931,
 "lat": 35.689,
@@ -34156,6 +35040,26 @@
 "d": "12-01"
 },
 {
+"n": "Invasão japonesa da Manchúria",
+"y": 1931,
+"lat": 36.205,
+"lon": 138.253,
+"k": "",
+"w": "pt:Invasão japonesa da Manchúria",
+"p": 37,
+"d": "09-18"
+},
+{
+"n": "Incidente de Mukden",
+"y": 1931,
+"lat": 36.205,
+"lon": 138.253,
+"k": "",
+"w": "pt:Incidente de Mukden",
+"p": 55,
+"d": "09-18"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1932",
 "y": 1932,
 "lat": 38.895,
@@ -34339,6 +35243,15 @@
 "w": "pt:Jogos Olímpicos de Verão de 1932",
 "p": 82,
 "d": "07-30"
+},
+{
+"n": "Guerra do Chaco",
+"y": 1932,
+"lat": -21.0,
+"lon": -60.0,
+"k": "mil",
+"w": "pt:Guerra do Chaco",
+"p": 50
 },
 {
 "n": "Convenção de Montevidéu",
@@ -34797,6 +35710,15 @@
 "d": "06-30"
 },
 {
+"n": "Grande Marcha",
+"y": 1934,
+"lat": 32.0,
+"lon": 110.0,
+"k": "",
+"w": "pt:Grande Marcha",
+"p": 65
+},
+{
 "n": "Intentona Comunista",
 "y": 1935,
 "lat": -15.794,
@@ -34896,6 +35818,16 @@
 "w": "pt:Hifikepunye Pohamba",
 "p": 50,
 "d": "08-18"
+},
+{
+"n": "Social Security Act",
+"y": 1935,
+"lat": 20.594,
+"lon": 78.963,
+"k": "",
+"w": "en:Social Security Act",
+"p": 11,
+"d": "08-14"
 },
 {
 "n": "Pacto Anticomintern",
@@ -35191,6 +36123,16 @@
 "w": "pt:Jogos Olímpicos de Inverno de 1936",
 "p": 72,
 "d": "02-06"
+},
+{
+"n": "Guerra Civil Espanhola",
+"y": 1936,
+"lat": 40.464,
+"lon": -3.749,
+"k": "",
+"w": "pt:Guerra Civil Espanhola",
+"p": 129,
+"d": "07-17"
 },
 {
 "n": "Massacre de Nanquim",
@@ -35973,6 +36915,25 @@
 "d": "07-15"
 },
 {
+"n": "Espanha Franquista",
+"y": 1939,
+"lat": 40.464,
+"lon": -3.749,
+"k": "",
+"w": "pt:Espanha Franquista",
+"p": 57,
+"d": "04-01"
+},
+{
+"n": "Guerra de Inverno",
+"y": 1939,
+"lat": 61.924,
+"lon": 25.748,
+"k": "mil",
+"w": "pt:Guerra de Inverno",
+"p": 93
+},
+{
 "n": "Batalha da Grã-Bretanha",
 "y": 1940,
 "lat": 51.507,
@@ -36674,6 +37635,24 @@
 "d": "10-22"
 },
 {
+"n": "Guerra da Continuação",
+"y": 1941,
+"lat": 61.924,
+"lon": 25.748,
+"k": "mil",
+"w": "pt:Guerra da Continuação",
+"p": 50
+},
+{
+"n": "Japanese Occupation of Malaya",
+"y": 1941,
+"lat": 4.21,
+"lon": 101.976,
+"k": "",
+"w": "en:Japanese occupation of Malaya",
+"p": 17
+},
+{
 "n": "Batalha de Stalingrado",
 "y": 1942,
 "lat": 48.715,
@@ -37108,6 +38087,35 @@
 "w": "pt:Iolu Abil",
 "p": 41,
 "d": "02-17"
+},
+{
+"n": "Batalha da Baía Milne",
+"y": 1942,
+"lat": -10.3,
+"lon": 150.45,
+"k": "mil",
+"w": "pt:Batalha da Baía Milne",
+"p": 19,
+"d": "08-25"
+},
+{
+"n": "Movimento Quit India",
+"y": 1942,
+"lat": 19.076,
+"lon": 72.878,
+"k": "",
+"w": "pt:Movimento Quit India",
+"p": 35,
+"d": "08-08"
+},
+{
+"n": "Campanha de Kokoda Track",
+"y": 1942,
+"lat": -25.274,
+"lon": 133.775,
+"k": "mil",
+"w": "pt:Campanha da Trilha de Kokoda",
+"p": 22
 },
 {
 "n": "Batalha de Kursk",
@@ -37858,6 +38866,24 @@
 "d": "03-29"
 },
 {
+"n": "Crise de conscrição de 1944",
+"y": 1944,
+"lat": 20.594,
+"lon": 78.963,
+"k": "pol",
+"w": "pt:Crise de conscrição de 1944",
+"p": 7
+},
+{
+"n": "Guerra da Lapónia",
+"y": 1944,
+"lat": 61.924,
+"lon": 25.748,
+"k": "mil",
+"w": "pt:Guerra da Lapônia",
+"p": 53
+},
+{
 "n": "Bombas atômicas de Hiroshima e Nagasaki",
 "y": 1945,
 "lat": 34.395,
@@ -38353,6 +39379,26 @@
 "k": "pes",
 "w": "pt:Levon Ter-Petrosyan",
 "p": 56
+},
+{
+"n": "Conferência de Ialta",
+"y": 1945,
+"lat": 61.524,
+"lon": 105.319,
+"k": "",
+"w": "pt:Conferência de Ialta",
+"p": 91,
+"d": "02-04"
+},
+{
+"n": "Libertação do campo de concentração de Auschwitz",
+"y": 1945,
+"lat": 50.034,
+"lon": 19.178,
+"k": "mil",
+"w": "pt:Libertação do campo de concentração de Auschwitz",
+"p": 13,
+"d": "01-27"
 },
 {
 "n": "Referendo institucional italiano de 1946",
