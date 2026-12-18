@@ -45944,6 +45944,15 @@
    }
   },
   {
+   "key": "FR Arles",
+   "cut": {
+    "file": "hist-shapes/arles-960.geojson",
+    "from": [
+     "FR Burgundy"
+    ]
+   }
+  },
+  {
    "key": "GB Strathclyde",
    "cut": {
     "file": "hist-shapes/strathclyde-870.geojson",

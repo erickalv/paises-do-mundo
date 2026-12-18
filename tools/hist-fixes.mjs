@@ -295,6 +295,16 @@ const STRATH = [
   ...join(1019, 1912, "Scotland", "GB Strathclyde"),
 ];
 
+// Reino da Borgonha (Arles): a Borgonha a leste do Saône foi reino independente de 933 (união da Alta e Baixa Borgonha por Rodolfo II)
+// até a morte de Rodolfo III em 1032, quando passou ao Sacro Império (Wikipedia: Kingdom of Burgundy; Kingdom of Arles).
+// Cliopatria e OHM mostram o reino; o mapa-base deixava essa parte como Frância Ocidental/França. Forma: Cliopatria (Arles 960).
+// Fora desse intervalo a peça segue a chave "FR Burgundy" de que foi cortada.
+const ARLES = [
+  ...join(-3100, 932, "FR Burgundy", "FR Arles"),
+  ...join(933, 1031, "Franche-Comte", "FR Arles"),
+  ...join(1032, 1912, "FR Burgundy", "FR Arles"),
+];
+
 // Vármia (Príncipe-Bispado) e o resto da Prússia Real a leste do Vístula: coroa polonesa da Segunda Paz de Thorn (1466)
 // à Primeira Partilha (1772) (Wikipedia: Prince-Bishopric of Warmia, Royal Prussia). A chave "East Prussia" do mapa de 1900
 // cobria tudo como Prússia. Forma: Cliopatria e OHM (hist-shapes/warmia-1466-1772.geojson).
@@ -436,4 +446,4 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
