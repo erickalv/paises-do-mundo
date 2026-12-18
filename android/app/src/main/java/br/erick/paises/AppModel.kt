@@ -350,7 +350,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** History tab: layer of historical events of the last [EVENT_SPAN] years up to the chosen one (on an old map's stop, the years of that map) */
     var showEvents by mutableStateOf(prefs.getBoolean("events", false))
     fun toggleEvents() { showEvents = !showEvents; prefs.edit().putBoolean("events", showEvents).apply() }
-    /** level of detail of the events (0 few ... 4 all): the globe drops the ones with fewer Wikipedias than [EVENT_MIN_PRIO] says, and the zoom lowers that bar */
+    /** level of detail (0 few ... 4 all): how many events the globe shows (more the closer the view), and from which zoom cities and places */
     var eventDetail by mutableIntStateOf(prefs.getInt("eventDetail", 3).coerceIn(0, 4))
     fun chooseEventDetail(v: Int) { eventDetail = v.coerceIn(0, 4); prefs.edit().putInt("eventDetail", eventDetail).apply() }
     /** kinds of event the person switched off in the layers sheet */
@@ -363,7 +363,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
     private var eventKey = Int.MIN_VALUE
     private var eventCache: List<HistEvent> = emptyList()
-    /** sorted this year's first, then by importance, then newest (the order they are drawn in: earlier ones win the room) */
+    /** sorted by importance, the chosen year's counting more, then newest (the order they are drawn in: earlier ones win the room) */
     fun events(): List<HistEvent> {
         if (mode != Mode.HISTORY || !showEvents) return emptyList()
         if (eventKey != year) {
@@ -373,8 +373,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val span = stop ?: (year - EVENT_SPAN + 1)..year
             eventCache = allEvents.filter { it.year in span && it.kind !in hiddenKinds }
                 .map { it.at(recent = stop != null || it.year == year, chosen = stop == null && it.year == year) }
-                .sortedWith(compareByDescending<HistEvent> { it.recent }.thenByDescending { it.prio }.thenByDescending { it.year })
+                // over the cap, none of the chosen year is left out; then by importance (below "Todos" the globe keeps only the first ones)
+                .sortedWith(compareByDescending<HistEvent> { it.chosen }.thenByDescending { it.score })
                 .take(MAX_EVENTS)
+                .sortedWith(compareByDescending<HistEvent> { it.score }.thenByDescending { it.year })
         }
         return eventCache
     }

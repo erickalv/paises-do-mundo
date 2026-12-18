@@ -128,11 +128,16 @@ class HistEvent(
     /** it is of the very year on the ruler (on a stop of many years every event is [recent], but none of them is this) */
     val chosen: Boolean = false,
 ) {
+    /** how much it weighs on the globe: its reach (Wikipedias), twice in the chosen year, half for a birth or death */
+    val score get() = prio * (if (chosen) 2 else 1) / (if (kind == "pes") 2 else 1)
     fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
 }
 
-/** by level of detail (0 few ... 4 all): fewest Wikipedias an event needs at zoom 1; zooming in divides it, so the closer the view the more events show */
-val EVENT_MIN_PRIO = intArrayOf(60, 40, 25, 12, 0)
+/** by level of detail (0 few ... 4 all), at zoom 1: the lowest [HistEvent.score] that shows (low levels only what matters to
+ *  the whole world, high ones also what matters to a country or a region) and how many at most, so the map is not crowded.
+ *  Zooming in lowers the first and raises the second (by the square of the zoom). "Todos" has neither */
+private val EVENT_MIN_SCORE = intArrayOf(60, 42, 22, 14, 0)
+private val EVENT_MAX_SHOWN = intArrayOf(6, 10, 18, 35, Int.MAX_VALUE)
 val EVENT_DETAIL_NAMES = arrayOf("Poucos", "Alguns", "Médios", "Muitos", "Todos")
 /** the same ruler for the cities and the ancient places: the zoom from which they show, by level of detail */
 private val CITY_MIN_ZOOM = doubleArrayOf(2.0, 1.4, 0.0, 0.0, 0.0)
@@ -787,10 +792,14 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>, solid: ArrayList<FloatArray>) {
         val cam = host.cam
-        val minPrio = EVENT_MIN_PRIO[(host.listener?.eventDetail() ?: 3).coerceIn(0, 4)] / cam.zoom.coerceAtLeast(1.0)
+        val level = (host.listener?.eventDetail() ?: 3).coerceIn(0, 4)
+        val zoom = cam.zoom.coerceAtLeast(1.0)
+        val max = (EVENT_MAX_SHOWN[level] * zoom * zoom).coerceAtMost(Int.MAX_VALUE.toDouble()).toInt()
+        val minScore = EVENT_MIN_SCORE[level] / zoom
+        var shown = 0
         for (e in events) {   // already in order of importance (the chosen year first)
-            // what happened in the chosen year shows from farther: a third of the bar (the independence of a country, say)
-            if (e.prio < (if (e.chosen) minPrio / 3 else minPrio)) continue
+            if (shown >= max) break
+            if (e.score < minScore) continue
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
@@ -801,13 +810,15 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             // the text goes beside the point; an important event whose place is taken (a territory name, say) also tries under,
             // over and to the left of it, so it is not lost at a far zoom. One of the chosen year keeps its point even over a
             // territory name (not over a card or another event), and if no place is left for the text the point alone stays, to be tapped
-            val important = e.chosen || e.prio >= 25
+            val important = e.chosen || e.prio >= 25 || level == 4
             val dot = floatArrayOf(x - 8 * d, y - 8 * d, x + 8 * d, y + 8 * d)
             fun taken(r: FloatArray, by: List<FloatArray> = placed) = by.any { p -> r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1] }
             var tx = 0f; var cy = 0f
             var box: FloatArray? = null
             var text = false
-            if (taken(dot, if (e.chosen) solid else placed)) continue
+            // at "Muitos" the points also go over territory names; at "Todos" they may still half cover one another
+            val h = if (level == 4) 3.5f * d else 8 * d
+            if (taken(floatArrayOf(x - h, y - h, x + h, y + h), if (e.chosen || level >= 3) solid else placed)) continue
             for (k in 0 until if (important) EVENT_SPOTS.size else 1) {
                 val (side, rows) = EVENT_SPOTS[k]
                 val cx = when (side) { 1 -> x + 11 * d; -1 -> x - 11 * d - tw; else -> x - tw / 2 }
@@ -823,11 +834,13 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 break
             }
             if (box == null) {
-                if (!e.chosen || !onGlobe(dot[2], y) || (dot[2] > width - 76 * d && dot[1] < 440 * d)) continue
+                // with no room for the text the point alone stays: for the chosen year, and for any event from "Médios" up
+                if (!(e.chosen || level >= 2) || !onGlobe(dot[2], y) || (dot[2] > width - 76 * d && dot[1] < 440 * d)) continue
                 box = dot
             }
             placed += dot; solid += dot
-            val r = 6.5f * d
+            shown++
+            val r = if (text || e.chosen) 6.5f * d else 5f * d   // a point on its own is smaller, so a crowd stays readable
             val col = (EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")).second
             canvas.drawCircle(x, y, r + 1.2f * d, cityRing)
             evRing.alpha = if (e.recent) 255 else 170
