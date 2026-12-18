@@ -618,6 +618,10 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val cityYear = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#C9C2B0"); textSize = 10f * d }
     private val cityYearHalo = Paint(cityYear).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
     private val cityDot = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F4F2") }
+    private val placeFill = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#E0A94B") }
+    private val placeShape = Path()
+    private val placeText = Paint(cityText).apply { typeface = Typeface.create(Typeface.DEFAULT, Typeface.ITALIC) }
+    private val placeHalo = Paint(placeText).apply { style = Paint.Style.STROKE; strokeWidth = 3f * d; strokeJoin = Paint.Join.ROUND; color = Color.parseColor("#CC0B0F18") }
     private val cityRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#15181F") }
     // History: names written inside their territory, without flag or box
     private val nameText = Paint(text).apply { textAlign = Paint.Align.CENTER }
@@ -636,7 +640,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         nameHalo.color = t.halo; nameSubHalo.color = t.halo
         bg.color = (t.sheet and 0x00FFFFFF) or (0xEE shl 24); stroke.color = t.line; sep.color = t.line
         text.color = t.text; subText.color = t.muted; rowKey.color = t.muted; rowVal.color = t.ink; chevron.color = t.muted
-        cityText.color = t.label; cityYear.color = t.labelSub; cityHalo.color = t.halo; cityYearHalo.color = t.halo
+        cityText.color = t.label; cityYear.color = t.labelSub; cityHalo.color = t.halo; cityYearHalo.color = t.halo; placeText.color = t.label; placeHalo.color = t.halo
         evText.color = t.event; evTextOld.color = (t.event and 0x00FFFFFF) or (0xCC shl 24)
         flagBorder.color = if (t.light) 0x33000000 else Color.parseColor("#2A2F3A")
         strokeTop.color = (t.accent and 0x00FFFFFF) or (0x88 shl 24)
@@ -698,16 +702,24 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
             if (x < 0 || x > width || y < 0 || y > height) continue
             val yr = c.yearText ?: yearLabel(c.year)
-            val w = 4 * d + cityText.measureText(c.name) + 4 * d + cityYear.measureText(yr)
+            val w = 4 * d + (if (c.place) placeText else cityText).measureText(c.name) + 4 * d + cityYear.measureText(yr)
             val box = floatArrayOf(x - 4 * d, y - 8 * d, x + 6 * d + w, y + 8 * d)
             if (!onGlobe(box[2], y)) continue
             if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
-            canvas.drawCircle(x, y, 3.6f * d, cityRing)
-            canvas.drawCircle(x, y, 2.4f * d, cityDot)
+            if (c.place) {
+                // ancient place: a gold diamond with an italic name, so it is not taken for a city (round white dot)
+                val r = 4.6f * d
+                placeShape.rewind(); placeShape.moveTo(x, y - r); placeShape.lineTo(x + r, y); placeShape.lineTo(x, y + r); placeShape.lineTo(x - r, y); placeShape.close()
+                canvas.drawPath(placeShape, cityRing); canvas.save(); canvas.scale(0.72f, 0.72f, x, y); canvas.drawPath(placeShape, placeFill); canvas.restore()
+            } else {
+                canvas.drawCircle(x, y, 3.6f * d, cityRing)
+                canvas.drawCircle(x, y, 2.4f * d, cityDot)
+            }
             val tx = x + 6 * d; val ty = y - (cityText.descent() + cityText.ascent()) / 2
-            canvas.drawText(c.name, tx, ty, cityHalo); canvas.drawText(c.name, tx, ty, cityText)
-            val yx = tx + cityText.measureText(c.name) + 4 * d
+            val nt = if (c.place) placeText else cityText; val nh = if (c.place) placeHalo else cityHalo
+            canvas.drawText(c.name, tx, ty, nh); canvas.drawText(c.name, tx, ty, nt)
+            val yx = tx + nt.measureText(c.name) + 4 * d
             canvas.drawText(yr, yx, ty, cityYearHalo); canvas.drawText(yr, yx, ty, cityYear)
         }
     }

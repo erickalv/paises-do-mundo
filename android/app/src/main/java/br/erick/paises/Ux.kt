@@ -150,6 +150,8 @@ fun Curtain(model: AppModel, top: Float, bottom: Float) {
 
 private fun pause(s: Float) = pathOf(s) { m(8f, 5f, it); l(8f, 19f, it); m(16f, 5f, it); l(16f, 19f, it) }
 private fun city(s: Float) = pathOf(s) { m(4f, 21f, it); l(4f, 10f, it); l(11f, 10f, it); l(11f, 21f, it); m(11f, 21f, it); l(11f, 4f, it); l(20f, 4f, it); l(20f, 21f, it); m(2f, 21f, it); l(22f, 21f, it) }
+/** ancient places: a temple (pediment on columns), unlike the city skyline */
+private fun temple(s: Float) = pathOf(s) { m(3f, 10f, it); l(12f, 3f, it); l(21f, 10f, it); l(3f, 10f, it); m(6f, 10f, it); l(6f, 19f, it); m(10f, 10f, it); l(10f, 19f, it); m(14f, 10f, it); l(14f, 19f, it); m(18f, 10f, it); l(18f, 19f, it); m(3f, 21f, it); l(21f, 21f, it) }
 private fun star(s: Float) = pathOf(s) {
     m(12f, 3f, it); l(14.6f, 8.8f, it); l(21f, 9.5f, it); l(16.2f, 13.8f, it); l(17.5f, 20f, it)
     l(12f, 16.8f, it); l(6.5f, 20f, it); l(7.8f, 13.8f, it); l(3f, 9.5f, it); l(9.4f, 8.8f, it); close()
@@ -354,7 +356,7 @@ fun LayersBar(model: AppModel) {
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
             Layer("Nomes", model.histLabels, ::letters) { model.toggleHistLabels() }
             Layer("Cidades", model.showCities, ::city) { model.toggleCities() }
-            Layer("Lugares", model.showPlaces, ::city) { model.togglePlaces() }
+            Layer("Lugares", model.showPlaces, ::temple) { model.togglePlaces() }
             Layer("Eventos", model.showEvents, ::star) { model.toggleEvents() }
             Layer("Líderes", model.showLeaders, ::person) { model.toggleLeaders() }
             Layer("Bandeiras", model.histFlags, ::pennant) { model.toggleHistFlags() }
