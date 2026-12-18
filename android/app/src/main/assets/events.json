@@ -1,5 +1,122 @@
 [
 {
+"n": "Início: II dinastia egípcia",
+"y": -2889,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:II dinastia egípcia",
+"p": 53
+},
+{
+"n": "Fundação: Tiro",
+"y": -2749,
+"lat": 33.27,
+"lon": 35.2,
+"k": "soc",
+"w": "pt:Tiro",
+"p": 104
+},
+{
+"n": "Fundação: Império Antigo",
+"y": -2706,
+"lat": 29.84,
+"lon": 31.25,
+"k": "pol",
+"w": "pt:Império Antigo",
+"p": 73
+},
+{
+"n": "Início: III dinastia egípcia",
+"y": -2685,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:III dinastia egípcia",
+"p": 54
+},
+{
+"n": "Início: IV dinastia egípcia",
+"y": -2612,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:IV dinastia egípcia",
+"p": 52
+},
+{
+"n": "Início: V dinastia egípcia",
+"y": -2497,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:V dinastia egípcia",
+"p": 53
+},
+{
+"n": "Início: VI dinastia egípcia",
+"y": -2344,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:VI dinastia egípcia",
+"p": 51
+},
+{
+"n": "Fundação: Império Acádio",
+"y": -2333,
+"lat": 33.1,
+"lon": 44.1,
+"k": "pol",
+"w": "pt:Império Acádio",
+"p": 91
+},
+{
+"n": "Fundação: Gojoseon",
+"y": -2332,
+"lat": 39.02,
+"lon": 125.75,
+"k": "pol",
+"w": "pt:Período Gojoseon",
+"p": 52
+},
+{
+"n": "Início: VII dinastia egípcia",
+"y": -2180,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:VII dinastia egípcia",
+"p": 43
+},
+{
+"n": "Fundação: Reino de Cuxe",
+"y": -2179,
+"lat": 17.18,
+"lon": 33.83,
+"k": "pol",
+"w": "pt:Reino de Cuxe",
+"p": 63
+},
+{
+"n": "Início: IX dinastia egípcia",
+"y": -2159,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:IX dinastia egípcia",
+"p": 42
+},
+{
+"n": "Início: XI dinastia egípcia",
+"y": -2149,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XI dinastia egípcia",
+"p": 44
+},
+{
 "n": "Terceira dinastia de Ur",
 "y": -2112,
 "lat": 30.96,
@@ -7,6 +124,60 @@
 "k": "pol",
 "w": "pt:Terceira dinastia de Ur",
 "p": 49
+},
+{
+"n": "Fundação: Dinastia Xia",
+"y": -2069,
+"lat": 34.46,
+"lon": 113.03,
+"k": "pol",
+"w": "pt:Dinastia Xia",
+"p": 88
+},
+{
+"n": "Início: X dinastia egípcia",
+"y": -2049,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:X dinastia egípcia",
+"p": 43
+},
+{
+"n": "Fundação: Império Médio",
+"y": -2039,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:Império Médio",
+"p": 62
+},
+{
+"n": "Fundação: Assíria",
+"y": -2024,
+"lat": 36.0,
+"lon": 43.3,
+"k": "pol",
+"w": "pt:Assíria",
+"p": 117
+},
+{
+"n": "Início: XII dinastia egípcia",
+"y": -1990,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XII dinastia egípcia",
+"p": 46
+},
+{
+"n": "Fundação: Babilónia",
+"y": -1893,
+"lat": 32.54,
+"lon": 44.42,
+"k": "soc",
+"w": "pt:Babilónia",
+"p": 127
 },
 {
 "n": "Nascimento de Hamurabi",
@@ -27,6 +198,33 @@
 "p": 127
 },
 {
+"n": "Fundação: Mitanni",
+"y": -1649,
+"lat": 36.84,
+"lon": 40.07,
+"k": "pol",
+"w": "pt:Mitani",
+"p": 79
+},
+{
+"n": "Início: XV dinastia egípcia",
+"y": -1649,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XV dinastia egípcia",
+"p": 44
+},
+{
+"n": "Início: XVI dinastia egípcia",
+"y": -1649,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XVI dinastia egípcia",
+"p": 40
+},
+{
 "n": "Erupção minoica",
 "y": -1600,
 "lat": 36.41,
@@ -34,6 +232,24 @@
 "k": "dis",
 "w": "pt:Erupção minoica",
 "p": 34
+},
+{
+"n": "Início: XVII dinastia egípcia",
+"y": -1579,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XVII dinastia egípcia",
+"p": 43
+},
+{
+"n": "Início: XVIII dinastia egípcia",
+"y": -1549,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XVIII dinastia egípcia",
+"p": 58
 },
 {
 "n": "período da cerâmica Mumun",
@@ -54,6 +270,15 @@
 "p": 37
 },
 {
+"n": "Fundação: Amarna",
+"y": -1352,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Amarna",
+"p": 58
+},
+{
 "n": "Nascimento de Tutancámon",
 "y": -1342,
 "lat": 27.662,
@@ -72,6 +297,15 @@
 "p": 114
 },
 {
+"n": "Fundação: Carquemis",
+"y": -1320,
+"lat": 36.83,
+"lon": 38.02,
+"k": "pol",
+"w": "pt:Carquemis",
+"p": 44
+},
+{
 "n": "Chorrera Culture",
 "y": -1300,
 "lat": -2.0,
@@ -81,6 +315,24 @@
 "p": 10
 },
 {
+"n": "Início: XIX dinastia egípcia",
+"y": -1291,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XIX dinastia egípcia",
+"p": 52
+},
+{
+"n": "Fundação: Pi-Ramsés",
+"y": -1277,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Pi-Ramessés",
+"p": 36
+},
+{
 "n": "Batalha de Cadesh",
 "y": -1274,
 "lat": 34.57,
@@ -88,6 +340,15 @@
 "k": "mil",
 "w": "pt:Batalha de Cades",
 "p": 57
+},
+{
+"n": "Construção: Abu Simbel",
+"y": -1273,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Abul-Simbel",
+"p": 94
 },
 {
 "n": "Batalha de Niria",
@@ -108,6 +369,15 @@
 "p": 45
 },
 {
+"n": "Início: XX dinastia egípcia",
+"y": -1188,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XX dinastia egípcia",
+"p": 50
+},
+{
 "n": "Batalha de Djahy",
 "y": -1177,
 "lat": 32.767,
@@ -115,6 +385,42 @@
 "k": "",
 "w": "pt:Batalha de Djahy",
 "p": 16
+},
+{
+"n": "Fundação: Filisteia",
+"y": -1174,
+"lat": 31.0,
+"lon": 35.0,
+"k": "pol",
+"w": "pt:Filisteia",
+"p": 30
+},
+{
+"n": "Início: XXI dinastia egípcia",
+"y": -1076,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXI dinastia egípcia",
+"p": 47
+},
+{
+"n": "Fundação: Reino de Israel e Judá",
+"y": -1049,
+"lat": 31.54,
+"lon": 35.1,
+"k": "pol",
+"w": "pt:Monarquia unida de Israel",
+"p": 61
+},
+{
+"n": "Fundação: Dinastia Zhou",
+"y": -1045,
+"lat": 40.0,
+"lon": 110.0,
+"k": "pol",
+"w": "pt:Dinastia Chou",
+"p": 92
 },
 {
 "n": "Sa Huynh Culture",
@@ -126,6 +432,42 @@
 "p": 18
 },
 {
+"n": "Início: XXII dinastia egípcia",
+"y": -944,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXII dinastia egípcia",
+"p": 45
+},
+{
+"n": "Fundação: Reino de Israel",
+"y": -929,
+"lat": 32.28,
+"lon": 35.2,
+"k": "pol",
+"w": "pt:Reino de Israel",
+"p": 66
+},
+{
+"n": "Fundação: Reino de Judá",
+"y": -929,
+"lat": 31.53,
+"lon": 35.1,
+"k": "pol",
+"w": "pt:Reino de Judá",
+"p": 86
+},
+{
+"n": "Fundação: Império Neoassírio",
+"y": -910,
+"lat": 35.46,
+"lon": 43.26,
+"k": "pol",
+"w": "pt:Império Neoassírio",
+"p": 62
+},
+{
 "n": "Batalha de Carcar",
 "y": -852,
 "lat": 35.743,
@@ -133,6 +475,33 @@
 "k": "",
 "w": "pt:Batalha de Carcar",
 "p": 26
+},
+{
+"n": "Início: XXIII dinastia egípcia",
+"y": -817,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXIII dinastia egípcia",
+"p": 42
+},
+{
+"n": "Fundação: Macedónia Antiga",
+"y": -807,
+"lat": 38.83,
+"lon": 27.19,
+"k": "pol",
+"w": "pt:Macedónia Antiga",
+"p": 103
+},
+{
+"n": "Início: XXV dinastia egípcia",
+"y": -746,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXV dinastia egípcia",
+"p": 43
 },
 {
 "n": "Guerra siro-efraimita",
@@ -144,6 +513,24 @@
 "p": 15
 },
 {
+"n": "Início: XXIV dinastia egípcia",
+"y": -726,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXIV dinastia egípcia",
+"p": 40
+},
+{
+"n": "Fundação: Império Chu",
+"y": -721,
+"lat": 30.42,
+"lon": 112.17,
+"k": "pol",
+"w": "pt:Reino de Chu",
+"p": 47
+},
+{
 "n": "Cerco de Jerusalém",
 "y": -700,
 "lat": 31.768,
@@ -153,6 +540,51 @@
 "p": 18
 },
 {
+"n": "Fundação: Calcedônia",
+"y": -679,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Calcedônia (cidade)",
+"p": 44
+},
+{
+"n": "Fundação: Império Medo",
+"y": -677,
+"lat": 34.81,
+"lon": 48.52,
+"k": "pol",
+"w": "pt:Império Medo",
+"p": 43
+},
+{
+"n": "Fundação: Bizâncio",
+"y": -666,
+"lat": 41.01,
+"lon": 28.98,
+"k": "soc",
+"w": "pt:Bizâncio",
+"p": 78
+},
+{
+"n": "Início: XXVI dinastia egípcia",
+"y": -663,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXVI dinastia egípcia",
+"p": 45
+},
+{
+"n": "Início: Casa Imperial do Japão",
+"y": -659,
+"lat": 35.0,
+"lon": 136.0,
+"k": "pol",
+"w": "pt:Casa Imperial do Japão",
+"p": 42
+},
+{
 "n": "Batalha de Chengpu",
 "y": -631,
 "lat": 34.671,
@@ -160,6 +592,24 @@
 "k": "mil",
 "w": "pt:Batalha de Chengpu",
 "p": 17
+},
+{
+"n": "Fundação: Cirene",
+"y": -629,
+"lat": 27.0,
+"lon": 17.0,
+"k": "soc",
+"w": "pt:Cirene (cidade)",
+"p": 75
+},
+{
+"n": "Fundação: Segundo Império Babilônico",
+"y": -625,
+"lat": 32.54,
+"lon": 44.42,
+"k": "pol",
+"w": "pt:Império Neobabilônico",
+"p": 59
 },
 {
 "n": "Batalha de Nínive",
@@ -226,6 +676,15 @@
 "d": "05-22"
 },
 {
+"n": "Fundação: Heracleia Pôntica",
+"y": -557,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Heracleia Pôntica",
+"p": 32
+},
+{
 "n": "Revolta Persa",
 "y": -552,
 "lat": 30.0,
@@ -233,6 +692,33 @@
 "k": "",
 "w": "pt:Conflito medo-persa",
 "p": 17
+},
+{
+"n": "Fundação: Reino da Armênia",
+"y": -552,
+"lat": 38.14,
+"lon": 41.0,
+"k": "pol",
+"w": "pt:Reino da Armênia (Antiguidade)",
+"p": 60
+},
+{
+"n": "Fundação: Império Aquemênida",
+"y": -549,
+"lat": 34.81,
+"lon": 48.52,
+"k": "pol",
+"w": "pt:Império Aquemênida",
+"p": 113
+},
+{
+"n": "Fundação: Pérsia",
+"y": -549,
+"lat": 35.69,
+"lon": 51.39,
+"k": "pol",
+"w": "pt:Pérsia",
+"p": 84
 },
 {
 "n": "Batalha de Ptéria",
@@ -260,6 +746,15 @@
 "k": "mil",
 "w": "en:Battle of Pelusium",
 "p": 24
+},
+{
+"n": "Início: XXVII dinastia egípcia",
+"y": -524,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXVII dinastia egípcia",
+"p": 37
 },
 {
 "n": "Pazyryk",
@@ -399,6 +894,15 @@
 "p": 20
 },
 {
+"n": "Fundação: Reino Odrísio",
+"y": -459,
+"lat": 41.98,
+"lon": 25.71,
+"k": "pol",
+"w": "pt:Reino Odrísio",
+"p": 37
+},
+{
 "n": "Batalha de Enofita",
 "y": -456,
 "lat": 38.3,
@@ -424,6 +928,15 @@
 "k": "mil",
 "w": "pt:Guerra Sâmia",
 "p": 17
+},
+{
+"n": "Fundação: Reino do Bósforo",
+"y": -436,
+"lat": 45.35,
+"lon": 36.47,
+"k": "pol",
+"w": "pt:Reino do Bósforo",
+"p": 53
 },
 {
 "n": "Batalha de Potidaea",
@@ -562,6 +1075,33 @@
 "p": 33
 },
 {
+"n": "Início: XXVIII dinastia egípcia",
+"y": -403,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXVIII dinastia egípcia",
+"p": 34
+},
+{
+"n": "Fundação: Wei",
+"y": -402,
+"lat": 34.8,
+"lon": 114.35,
+"k": "pol",
+"w": "pt:Reino de Wei",
+"p": 31
+},
+{
+"n": "Fundação: Zhao",
+"y": -402,
+"lat": 36.57,
+"lon": 114.44,
+"k": "pol",
+"w": "pt:Reino de Chao",
+"p": 32
+},
+{
 "n": "Batalha de Cunaxa",
 "y": -400,
 "lat": 33.325,
@@ -569,6 +1109,15 @@
 "k": "mil",
 "w": "pt:Batalha de Cunaxa",
 "p": 32
+},
+{
+"n": "Início: XXIX dinastia egípcia",
+"y": -397,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXIX dinastia egípcia",
+"p": 38
 },
 {
 "n": "Batalha de Haliarto",
@@ -617,6 +1166,15 @@
 "pl": "Susa"
 },
 {
+"n": "Início: XXX dinastia egípcia",
+"y": -379,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXX dinastia egípcia",
+"p": 43
+},
+{
 "n": "Batalha de Naxos",
 "y": -375,
 "lat": 37.107,
@@ -662,6 +1220,24 @@
 "p": 24
 },
 {
+"n": "Fundação: Mausoléu de Halicarnasso",
+"y": -350,
+"lat": 37.04,
+"lon": 27.42,
+"k": "soc",
+"w": "pt:Mausoléu de Halicarnasso",
+"p": 90
+},
+{
+"n": "Fundação: Império Nanda",
+"y": -344,
+"lat": 25.61,
+"lon": 85.14,
+"k": "pol",
+"w": "pt:Império Nanda",
+"p": 34
+},
+{
 "n": "Guerras Samnitas",
 "y": -342,
 "lat": 41.432,
@@ -669,6 +1245,15 @@
 "k": "mil",
 "w": "pt:Guerras Samnitas",
 "p": 45
+},
+{
+"n": "Início: XXXI dinastia egípcia",
+"y": -342,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:XXXI dinastia egípcia",
+"p": 32
 },
 {
 "n": "Batalha de Mount Gaurus",
@@ -773,6 +1358,15 @@
 "p": 18
 },
 {
+"n": "Fundação: Alexandria",
+"y": -330,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Alexandria",
+"p": 178
+},
+{
 "n": "Batalha de Jaxartes",
 "y": -328,
 "lat": 40.283,
@@ -810,6 +1404,24 @@
 "pl": "Babilónia"
 },
 {
+"n": "Construção: Templo de Ártemis",
+"y": -322,
+"lat": 37.95,
+"lon": 27.36,
+"k": "soc",
+"w": "pt:Templo de Ártemis",
+"p": 94
+},
+{
+"n": "Fundação: Atropatene",
+"y": -322,
+"lat": 37.01,
+"lon": 46.19,
+"k": "pol",
+"w": "pt:Atropatene",
+"p": 53
+},
+{
 "n": "Batalha de Crannon",
 "y": -321,
 "lat": 39.517,
@@ -826,6 +1438,24 @@
 "k": "mil",
 "w": "en:Battle of Amorgos",
 "p": 8
+},
+{
+"n": "Fundação: Bitínia",
+"y": -321,
+"lat": 39.0,
+"lon": 36.0,
+"k": "pol",
+"w": "pt:Bitínia",
+"p": 70
+},
+{
+"n": "Fundação: Império Máuria",
+"y": -321,
+"lat": 25.61,
+"lon": 85.14,
+"k": "pol",
+"w": "pt:Império Máuria",
+"p": 96
 },
 {
 "n": "Batalha das Forcas Caudinas",
@@ -855,6 +1485,15 @@
 "p": 21
 },
 {
+"n": "Fundação: Império Selêucida",
+"y": -311,
+"lat": 33.14,
+"lon": 44.52,
+"k": "pol",
+"w": "pt:Império Selêucida",
+"p": 96
+},
+{
 "n": "Batalha do Lago Vadimo",
 "y": -309,
 "lat": 42.484,
@@ -882,6 +1521,24 @@
 "p": 13
 },
 {
+"n": "Fundação: Egito ptolemaico",
+"y": -304,
+"lat": 31.2,
+"lon": 29.89,
+"k": "pol",
+"w": "pt:Reino Ptolemaico",
+"p": 59
+},
+{
+"n": "Início: Dinastia ptolemaica",
+"y": -304,
+"lat": 29.8,
+"lon": 31.3,
+"k": "pol",
+"w": "pt:Dinastia ptolemaica",
+"p": 79
+},
+{
 "n": "Batalha de Ipso",
 "y": -301,
 "lat": 38.95,
@@ -890,6 +1547,15 @@
 "w": "pt:Batalha de Ipso",
 "p": 36,
 "pl": "Turquia"
+},
+{
+"n": "Fundação: Ibéria",
+"y": -298,
+"lat": 41.44,
+"lon": 43.24,
+"k": "pol",
+"w": "pt:Reino da Ibéria",
+"p": 64
 },
 {
 "n": "Batalha de Camerino",
@@ -910,6 +1576,15 @@
 "p": 24
 },
 {
+"n": "Construção: Serapeu de Alexandria",
+"y": -286,
+"lat": 31.18,
+"lon": 29.9,
+"k": "soc",
+"w": "pt:Serapeu de Alexandria",
+"p": 25
+},
+{
 "n": "Batalha de Arrécio",
 "y": -282,
 "lat": 43.463,
@@ -928,6 +1603,24 @@
 "p": 14
 },
 {
+"n": "Fundação: Reino de Pérgamo",
+"y": -281,
+"lat": 39.13,
+"lon": 27.18,
+"k": "pol",
+"w": "pt:Reino de Pérgamo",
+"p": 30
+},
+{
+"n": "Início: Dinastia Atálida",
+"y": -281,
+"lat": 39.13,
+"lon": 27.18,
+"k": "pol",
+"w": "pt:Dinastia atálida",
+"p": 40
+},
+{
 "n": "Batalha de Corupédio",
 "y": -280,
 "lat": 40.0,
@@ -935,6 +1628,15 @@
 "k": "",
 "w": "pt:Batalha de Corupédio",
 "p": 29
+},
+{
+"n": "Fundação: Reino do Ponto",
+"y": -280,
+"lat": 40.65,
+"lon": 35.83,
+"k": "pol",
+"w": "pt:Reino do Ponto",
+"p": 45
 },
 {
 "n": "Batalha de Heraclea",
@@ -998,6 +1700,15 @@
 "k": "mil",
 "w": "pt:Guerras Púnicas",
 "p": 84
+},
+{
+"n": "Fundação: Nicomédia",
+"y": -263,
+"lat": 40.5,
+"lon": 31.0,
+"k": "soc",
+"w": "pt:Nicomédia",
+"p": 46
 },
 {
 "n": "Guerra de Kalinga",
@@ -1072,6 +1783,24 @@
 "p": 19
 },
 {
+"n": "Fundação: Reino Greco-Báctrio",
+"y": -249,
+"lat": 37.17,
+"lon": 69.41,
+"k": "pol",
+"w": "pt:Reino Greco-Báctrio",
+"p": 53
+},
+{
+"n": "Fundação: Império Parta",
+"y": -246,
+"lat": 33.09,
+"lon": 44.58,
+"k": "pol",
+"w": "pt:Império Parta",
+"p": 99
+},
+{
 "n": "Guerra dos Mercenários",
 "y": -240,
 "lat": 36.853,
@@ -1089,6 +1818,15 @@
 "k": "mil",
 "w": "pt:Batalha das Ilhas Égadas",
 "p": 28
+},
+{
+"n": "Fundação: Dinastia Satavana",
+"y": -229,
+"lat": 16.57,
+"lon": 80.36,
+"k": "pol",
+"w": "pt:Império Satavana",
+"p": 46
 },
 {
 "n": "Batalha de Fésulas",
@@ -1125,6 +1863,15 @@
 "k": "mil",
 "w": "pt:Batalha de Clastídio",
 "p": 14
+},
+{
+"n": "Fundação: Dinastia Chin",
+"y": -220,
+"lat": 34.41,
+"lon": 108.86,
+"k": "pol",
+"w": "pt:Dinastia Chin",
+"p": 102
 },
 {
 "n": "Batalha do Trébia",
@@ -1327,6 +2074,15 @@
 "p": 27
 },
 {
+"n": "Fundação: Dinastia Han",
+"y": -205,
+"lat": 34.31,
+"lon": 108.86,
+"k": "pol",
+"w": "pt:Dinastia Han",
+"p": 134
+},
+{
 "n": "Guerra Cretense (205-200 a.C.)",
 "y": -204,
 "lat": 35.31,
@@ -1484,6 +2240,33 @@
 "pl": "Apameia"
 },
 {
+"n": "Início: Dinastia artaxíada",
+"y": -188,
+"lat": 38.5,
+"lon": 43.42,
+"k": "pol",
+"w": "pt:Dinastia artaxíada",
+"p": 32
+},
+{
+"n": "Fundação: Império Sunga",
+"y": -184,
+"lat": 25.61,
+"lon": 85.14,
+"k": "pol",
+"w": "pt:Império Sunga",
+"p": 47
+},
+{
+"n": "Fundação: Indo-gregos",
+"y": -179,
+"lat": 34.99,
+"lon": 69.31,
+"k": "pol",
+"w": "pt:Reino Indo-Grego",
+"p": 64
+},
+{
 "n": "Batalha de Pidna",
 "y": -168,
 "lat": 40.251,
@@ -1503,6 +2286,15 @@
 "p": 43
 },
 {
+"n": "Fundação: Comagena",
+"y": -162,
+"lat": 37.58,
+"lon": 38.48,
+"k": "pol",
+"w": "pt:Reino de Comagena",
+"p": 42
+},
+{
 "n": "Batalha de Adasa",
 "y": -160,
 "lat": 31.833,
@@ -1510,6 +2302,15 @@
 "k": "mil",
 "w": "en:Battle of Adasa",
 "p": 8
+},
+{
+"n": "Fundação: Torre de David",
+"y": -149,
+"lat": 31.0,
+"lon": 35.0,
+"k": "soc",
+"w": "pt:Torre de David",
+"p": 34
 },
 {
 "n": "Terceira guerra púnica",
@@ -1549,6 +2350,15 @@
 "pl": "Sicília"
 },
 {
+"n": "Fundação: Osroena",
+"y": -131,
+"lat": 37.16,
+"lon": 38.79,
+"k": "pol",
+"w": "pt:Osroena",
+"p": 47
+},
+{
 "n": "Guerra de Jugurta",
 "y": -110,
 "lat": 35.5,
@@ -1565,6 +2375,15 @@
 "k": "mil",
 "w": "pt:Batalha de Sutul",
 "p": 9
+},
+{
+"n": "Fundação: Himyar",
+"y": -109,
+"lat": 14.21,
+"lon": 44.4,
+"k": "pol",
+"w": "pt:Reino Himiarita",
+"p": 49
 },
 {
 "n": "Batalha do Mutul",
@@ -1685,6 +2504,15 @@
 "d": "-1--3"
 },
 {
+"n": "Fundação: Tigranocerta",
+"y": -77,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Tigranocerta",
+"p": 37
+},
+{
 "n": "Batalha de Calcedónia",
 "y": -73,
 "lat": 40.983,
@@ -1796,6 +2624,15 @@
 "p": 18
 },
 {
+"n": "Fundação: Dácia",
+"y": -59,
+"lat": 46.0,
+"lon": 25.0,
+"k": "pol",
+"w": "pt:Dácia",
+"p": 59
+},
+{
 "n": "Batalha de Arar",
 "y": -57,
 "lat": 45.727,
@@ -1821,6 +2658,15 @@
 "k": "mil",
 "w": "pt:Guerras da Gália",
 "p": 60
+},
+{
+"n": "Fundação: Silla",
+"y": -56,
+"lat": 35.85,
+"lon": 129.22,
+"k": "pol",
+"w": "pt:Silla (Coreia)",
+"p": 70
 },
 {
 "n": "Batalha do Golfo de Morbihan",
@@ -1990,6 +2836,15 @@
 "p": 14
 },
 {
+"n": "Fundação: Koguryo",
+"y": -36,
+"lat": 41.33,
+"lon": 125.41,
+"k": "pol",
+"w": "pt:Koguryo",
+"p": 66
+},
+{
 "n": "Batalha de Nauloco",
 "y": -35,
 "lat": 38.25,
@@ -2036,6 +2891,24 @@
 "d": "08-10"
 },
 {
+"n": "Fundação: Império Romano",
+"y": -26,
+"lat": 41.01,
+"lon": 28.98,
+"k": "pol",
+"w": "pt:Império Romano",
+"p": 210
+},
+{
+"n": "Fundação: Baekje",
+"y": -17,
+"lat": 37.53,
+"lon": 127.12,
+"k": "pol",
+"w": "pt:Baekje",
+"p": 62
+},
+{
 "n": "Nascimento de Cláudio",
 "y": -9,
 "lat": 45.76,
@@ -2066,6 +2939,15 @@
 "d": "11-16"
 },
 {
+"n": "Fundação: Dinastia Xin",
+"y": 9,
+"lat": 34.31,
+"lon": 108.86,
+"k": "pol",
+"w": "pt:Dinastia Xin",
+"p": 57
+},
+{
 "n": "Nascimento de Calígula",
 "y": 12,
 "lat": 41.448,
@@ -2074,6 +2956,15 @@
 "w": "pt:Calígula",
 "p": 132,
 "d": "08-29"
+},
+{
+"n": "Fundação: Igrejas Rupestres de Ivanovo",
+"y": 13,
+"lat": 42.75,
+"lon": 25.5,
+"k": "soc",
+"w": "pt:Igrejas Rupestres de Ivanovo",
+"p": 44
 },
 {
 "n": "Morte de Augusto",
@@ -2086,6 +2977,15 @@
 "d": "08-17"
 },
 {
+"n": "Construção: Templo de Bel",
+"y": 17,
+"lat": 35.22,
+"lon": 38.58,
+"k": "soc",
+"w": "pt:Templo de Bel",
+"p": 34
+},
+{
 "n": "Batalha de Kunyang",
 "y": 23,
 "lat": 33.627,
@@ -2093,6 +2993,15 @@
 "k": "mil",
 "w": "pt:Batalha de Kunyang",
 "p": 12
+},
+{
+"n": "Fundação: Império dos Kushana",
+"y": 30,
+"lat": 34.93,
+"lon": 69.23,
+"k": "pol",
+"w": "pt:Império Cuchana",
+"p": 90
 },
 {
 "n": "Nascimento de Nero",
@@ -2123,6 +3032,15 @@
 "w": "pt:Calígula",
 "p": 132,
 "d": "01-22"
+},
+{
+"n": "Fundação: Confederação Gaya",
+"y": 42,
+"lat": 35.16,
+"lon": 128.23,
+"k": "pol",
+"w": "pt:Confederação Gaya",
+"p": 39
 },
 {
 "n": "Batalha do Medway",
@@ -2190,6 +3108,15 @@
 "p": 63
 },
 {
+"n": "Início: Dinastia arsácida da Arménia",
+"y": 66,
+"lat": 38.5,
+"lon": 43.42,
+"k": "pol",
+"w": "pt:Dinastia arsácida da Arménia",
+"p": 34
+},
+{
 "n": "Morte de Nero",
 "y": 68,
 "lat": 41.893,
@@ -2207,6 +3134,15 @@
 "k": "mil",
 "w": "pt:Ano dos quatro imperadores",
 "p": 62
+},
+{
+"n": "Construção: Templo do Cavalo Branco",
+"y": 68,
+"lat": 35.84,
+"lon": 103.45,
+"k": "soc",
+"w": "pt:Templo do Cavalo Branco",
+"p": 29
 },
 {
 "n": "Destruição de Jerusalém",
@@ -2257,6 +3193,15 @@
 "p": 31
 },
 {
+"n": "Fundação: Império do Gana",
+"y": 100,
+"lat": 15.76,
+"lon": -7.97,
+"k": "pol",
+"w": "pt:Império do Gana",
+"p": 68
+},
+{
 "n": "Segunda Batalha de Tapas",
 "y": 101,
 "lat": 45.506,
@@ -2303,6 +3248,15 @@
 "w": "pt:Adriano",
 "p": 113,
 "d": "07-09"
+},
+{
+"n": "Fundação: Băile Herculane",
+"y": 153,
+"lat": 46.0,
+"lon": 25.0,
+"k": "soc",
+"w": "pt:Băile Herculane",
+"p": 38
 },
 {
 "n": "Guerra romano-parta de 161–166",
@@ -2407,6 +3361,33 @@
 "p": 21
 },
 {
+"n": "Fundação: Cao Wei",
+"y": 220,
+"lat": 34.66,
+"lon": 112.42,
+"k": "pol",
+"w": "pt:Cao Wei",
+"p": 52
+},
+{
+"n": "Início: Gassânidas",
+"y": 220,
+"lat": 33.0,
+"lon": 36.01,
+"k": "pol",
+"w": "pt:Gassânidas",
+"p": 51
+},
+{
+"n": "Fundação: Shu Han",
+"y": 221,
+"lat": 30.66,
+"lon": 104.06,
+"k": "pol",
+"w": "pt:Reino de Shu",
+"p": 48
+},
+{
 "n": "Batalha de Hormusgã",
 "y": 224,
 "lat": 32.05,
@@ -2417,6 +3398,15 @@
 "d": "04-28"
 },
 {
+"n": "Fundação: Império Sassânida",
+"y": 224,
+"lat": 29.98,
+"lon": 52.91,
+"k": "pol",
+"w": "pt:Império Sassânida",
+"p": 108
+},
+{
 "n": "Guerras romano-partas",
 "y": 226,
 "lat": 33.7,
@@ -2424,6 +3414,15 @@
 "k": "mil",
 "w": "pt:Guerras romano-partas",
 "p": 30
+},
+{
+"n": "Fundação: Wu Oriental",
+"y": 229,
+"lat": 30.4,
+"lon": 114.88,
+"k": "pol",
+"w": "pt:Wu Oriental",
+"p": 53
 },
 {
 "n": "Batalha de Resena",
@@ -2454,6 +3453,15 @@
 "pl": "Edessa"
 },
 {
+"n": "Fundação: Dinastia Jin",
+"y": 266,
+"lat": 34.66,
+"lon": 112.42,
+"k": "pol",
+"w": "pt:Dinastia Jin (265-420)",
+"p": 71
+},
+{
 "n": "Batalha do Lago Benaco",
 "y": 268,
 "lat": 45.581,
@@ -2461,6 +3469,15 @@
 "k": "mil",
 "w": "pt:Batalha do Lago Benaco",
 "p": 16
+},
+{
+"n": "Fundação: Império de Palmira",
+"y": 270,
+"lat": 34.55,
+"lon": 38.27,
+"k": "pol",
+"w": "pt:Império de Palmira",
+"p": 46
 },
 {
 "n": "Batalha de Placência",
@@ -2497,6 +3514,42 @@
 "k": "mil",
 "w": "pt:Batalha de Imas",
 "p": 12
+},
+{
+"n": "Fundação: Império Palava",
+"y": 275,
+"lat": 12.83,
+"lon": 79.71,
+"k": "pol",
+"w": "pt:Império Palava",
+"p": 47
+},
+{
+"n": "Fundação: Tuyuhun",
+"y": 285,
+"lat": 37.03,
+"lon": 99.58,
+"k": "pol",
+"w": "pt:Tuyuhun",
+"p": 30
+},
+{
+"n": "Fundação: Império Bizantino",
+"y": 286,
+"lat": 41.01,
+"lon": 28.98,
+"k": "pol",
+"w": "pt:Império Bizantino",
+"p": 192
+},
+{
+"n": "Construção: Catedral de Echmiatsin",
+"y": 303,
+"lat": 40.38,
+"lon": 44.95,
+"k": "soc",
+"w": "pt:Catedral de Echemiazim",
+"p": 49
 },
 {
 "n": "Batalha da Ponte Mílvia",
@@ -2556,6 +3609,24 @@
 "p": 17
 },
 {
+"n": "Fundação: Chao Posterior",
+"y": 319,
+"lat": 36.27,
+"lon": 114.4,
+"k": "pol",
+"w": "pt:Chao Posterior",
+"p": 30
+},
+{
+"n": "Fundação: Dinastia Gupta",
+"y": 320,
+"lat": 25.61,
+"lon": 85.14,
+"k": "pol",
+"w": "pt:Império Gupta",
+"p": 120
+},
+{
 "n": "Batalha de Adrianópolis",
 "y": 324,
 "lat": 41.67,
@@ -2594,6 +3665,33 @@
 "p": 81
 },
 {
+"n": "Fundação: Canato Rouran",
+"y": 330,
+"lat": 47.56,
+"lon": 102.83,
+"k": "pol",
+"w": "pt:Canato Rourano",
+"p": 52
+},
+{
+"n": "Fundação: Constantinopla",
+"y": 330,
+"lat": 41.01,
+"lon": 28.98,
+"k": "soc",
+"w": "pt:Constantinopla",
+"p": 130
+},
+{
+"n": "Construção: Santo Sepulcro",
+"y": 335,
+"lat": 32.0,
+"lon": 35.25,
+"k": "soc",
+"w": "pt:Santo Sepulcro",
+"p": 77
+},
+{
 "n": "Batalha de Mursa Major",
 "y": 351,
 "lat": 45.56,
@@ -2620,6 +3718,15 @@
 "k": "mil",
 "w": "pt:Cerco de Amida (359)",
 "p": 16
+},
+{
+"n": "Fundação: Basílica de Santa Sofia",
+"y": 360,
+"lat": 41.01,
+"lon": 28.98,
+"k": "soc",
+"w": "pt:Santa Sofia",
+"p": 152
 },
 {
 "n": "Batalha de Ctesifonte",
@@ -2678,6 +3785,15 @@
 "p": 24
 },
 {
+"n": "Fundação: Dinastia Wei do Norte",
+"y": 386,
+"lat": 40.08,
+"lon": 113.28,
+"k": "pol",
+"w": "pt:Dinastia Wei do Norte",
+"p": 36
+},
+{
 "n": "Batalha do Frígido",
 "y": 394,
 "lat": 45.876,
@@ -2706,6 +3822,15 @@
 "p": 13
 },
 {
+"n": "Fundação: Império Heftalita",
+"y": 408,
+"lat": 36.76,
+"lon": 66.9,
+"k": "pol",
+"w": "pt:Império Heftalita",
+"p": 63
+},
+{
 "n": "Saque de Roma pelos visigodos",
 "y": 410,
 "lat": 41.9,
@@ -2714,6 +3839,15 @@
 "w": "pt:Saque de Roma (410)",
 "p": 38,
 "d": "08-25"
+},
+{
+"n": "Fundação: Universidade de Constantinopla",
+"y": 425,
+"lat": 41.01,
+"lon": 28.98,
+"k": "soc",
+"w": "pt:Universidade de Constantinopla",
+"p": 35
 },
 {
 "n": "Batalha de Ravena",
@@ -2789,6 +3923,15 @@
 "p": 9
 },
 {
+"n": "Construção: Templo de Confúcio de Qufu",
+"y": 478,
+"lat": 35.84,
+"lon": 103.45,
+"k": "soc",
+"w": "pt:Templo de Confúcio (Qufu)",
+"p": 30
+},
+{
 "n": "Nascimento de Justiniano I",
 "y": 482,
 "lat": 41.898,
@@ -2806,6 +3949,15 @@
 "k": "mil",
 "w": "pt:Batalha de Soissons",
 "p": 23
+},
+{
+"n": "Construção: Mosteiro suspenso",
+"y": 491,
+"lat": 35.84,
+"lon": 103.45,
+"k": "soc",
+"w": "pt:Mosteiro suspenso",
+"p": 34
 },
 {
 "n": "Guerra Isauriana",
@@ -2852,6 +4004,15 @@
 "k": "mil",
 "w": "pt:Guerra Ibérica",
 "p": 23
+},
+{
+"n": "Construção: Igreja de São Sérgio e São Baco",
+"y": 526,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Igreja de São Sérgio e São Baco",
+"p": 36
 },
 {
 "n": "Batalha de Dara",
@@ -2929,6 +4090,15 @@
 "p": 49
 },
 {
+"n": "Fundação: Wei Ocidental",
+"y": 535,
+"lat": 34.31,
+"lon": 108.86,
+"k": "pol",
+"w": "pt:Wei Ocidental",
+"p": 33
+},
+{
 "n": "Nascimento de Papa Gregório I",
 "y": 540,
 "lat": 41.893,
@@ -2947,6 +4117,15 @@
 "p": 12
 },
 {
+"n": "Fundação: Chalukya",
+"y": 543,
+"lat": 17.87,
+"lon": 76.95,
+"k": "pol",
+"w": "pt:Império Chaluquia",
+"p": 47
+},
+{
 "n": "Saque de Roma",
 "y": 546,
 "lat": 41.886,
@@ -2956,6 +4135,33 @@
 "p": 18
 },
 {
+"n": "Fundação: Dinastia Qi do Norte",
+"y": 550,
+"lat": 36.27,
+"lon": 114.4,
+"k": "pol",
+"w": "pt:Dinastia Chi do Norte",
+"p": 30
+},
+{
+"n": "Fundação: Reino Chenla",
+"y": 550,
+"lat": 12.87,
+"lon": 105.04,
+"k": "pol",
+"w": "pt:Reino de Chenla",
+"p": 37
+},
+{
+"n": "Fundação: Primeiro canato turco",
+"y": 551,
+"lat": 42.8,
+"lon": 75.27,
+"k": "pol",
+"w": "pt:Primeiro Canato Turco",
+"p": 51
+},
+{
 "n": "Batalha de Tagina",
 "y": 552,
 "lat": 43.233,
@@ -2963,6 +4169,15 @@
 "k": "mil",
 "w": "pt:Batalha de Tagina",
 "p": 27
+},
+{
+"n": "Fundação: Göktürks",
+"y": 552,
+"lat": 47.43,
+"lon": 102.66,
+"k": "pol",
+"w": "pt:Goturcos",
+"p": 59
 },
 {
 "n": "Morte de Justiniano I",
@@ -3001,6 +4216,24 @@
 "p": 18
 },
 {
+"n": "Fundação: Canato Turco Ocidental",
+"y": 581,
+"lat": 42.8,
+"lon": 75.27,
+"k": "pol",
+"w": "pt:Grão-Canato Turco Ocidental",
+"p": 36
+},
+{
+"n": "Fundação: Dinastia Sui",
+"y": 581,
+"lat": 34.31,
+"lon": 108.86,
+"k": "pol",
+"w": "pt:Dinastia Sui",
+"p": 82
+},
+{
 "n": "Batalha de Solacon",
 "y": 586,
 "lat": 37.183,
@@ -3017,6 +4250,15 @@
 "k": "mil",
 "w": "en:Battle of Martyropolis (588)",
 "p": 8
+},
+{
+"n": "Construção: Shitennō-ji",
+"y": 593,
+"lat": 34.65,
+"lon": 135.52,
+"k": "soc",
+"w": "pt:Shitennō-ji",
+"p": 31
 },
 {
 "n": "Guerra Goguryeo-Sui",
@@ -3057,6 +4299,15 @@
 "d": "03-15"
 },
 {
+"n": "Construção: Horyu-ji",
+"y": 607,
+"lat": 34.61,
+"lon": 135.73,
+"k": "soc",
+"w": "pt:Horyu-ji",
+"p": 54
+},
+{
 "n": "Batalha de Di Car",
 "y": 609,
 "lat": 30.108,
@@ -3091,6 +4342,24 @@
 "k": "mil",
 "w": "pt:Batalha de Chester",
 "p": 17
+},
+{
+"n": "Fundação: Dinastia Tang",
+"y": 618,
+"lat": 34.27,
+"lon": 108.9,
+"k": "pol",
+"w": "pt:Dinastia Tang",
+"p": 129
+},
+{
+"n": "Fundação: Império do Tibete",
+"y": 618,
+"lat": 29.65,
+"lon": 91.14,
+"k": "pol",
+"w": "pt:Império Tibetano",
+"p": 54
 },
 {
 "n": "Batalha de Hulao",
@@ -3238,6 +4507,24 @@
 "p": 36
 },
 {
+"n": "Fundação: Antiga Grande Bulgária",
+"y": 632,
+"lat": 48.0,
+"lon": 42.0,
+"k": "pol",
+"w": "pt:Antiga Grande Bulgária",
+"p": 49
+},
+{
+"n": "Fundação: Califado Rashidun",
+"y": 632,
+"lat": 32.03,
+"lon": 44.4,
+"k": "pol",
+"w": "pt:Califado Ortodoxo",
+"p": 77
+},
+{
 "n": "Batalha de Ullais",
 "y": 633,
 "lat": 31.618,
@@ -3349,6 +4636,24 @@
 "p": 21
 },
 {
+"n": "Construção: Palácio de Potala",
+"y": 637,
+"lat": 29.66,
+"lon": 91.12,
+"k": "soc",
+"w": "pt:Palácio de Potala",
+"p": 87
+},
+{
+"n": "Construção: Jokhang",
+"y": 639,
+"lat": 29.65,
+"lon": 91.13,
+"k": "soc",
+"w": "pt:Jokhang",
+"p": 40
+},
+{
 "n": "Batalha de Heliópolis (640)",
 "y": 640,
 "lat": 30.129,
@@ -3407,6 +4712,15 @@
 "d": "06-23"
 },
 {
+"n": "Construção: Templo Sensoji",
+"y": 645,
+"lat": 35.71,
+"lon": 139.8,
+"k": "soc",
+"w": "pt:Templo Sensoji",
+"p": 32
+},
+{
 "n": "Conquista muçulmana do Norte de África",
 "y": 647,
 "lat": 30.0,
@@ -3414,6 +4728,15 @@
 "k": "mil",
 "w": "pt:Conquista muçulmana do Magrebe",
 "p": 34
+},
+{
+"n": "Fundação: Srivijaya",
+"y": 650,
+"lat": -2.98,
+"lon": 104.76,
+"k": "pol",
+"w": "pt:Império Serivijaia",
+"p": 70
 },
 {
 "n": "Batalha do Camelo",
@@ -3485,6 +4808,24 @@
 "p": 152
 },
 {
+"n": "Fundação: Califado Omíada",
+"y": 661,
+"lat": 36.87,
+"lon": 39.02,
+"k": "pol",
+"w": "pt:Califado Omíada",
+"p": 91
+},
+{
+"n": "Fundação: Reino de Sonda",
+"y": 669,
+"lat": -2.0,
+"lon": 118.0,
+"k": "pol",
+"w": "pt:Reino de Sonda",
+"p": 30
+},
+{
 "n": "Guerra Jinshin",
 "y": 672,
 "lat": 35.211,
@@ -3513,6 +4854,15 @@
 "p": 37
 },
 {
+"n": "Construção: Kyo-o-gokoku-ji",
+"y": 676,
+"lat": 34.98,
+"lon": 135.75,
+"k": "soc",
+"w": "pt:Kyo-o-gokoku-ji",
+"p": 30
+},
+{
 "n": "Batalha de Carbala",
 "y": 680,
 "lat": 32.615,
@@ -3522,6 +4872,24 @@
 "p": 62,
 "pl": "Iraque",
 "d": "10-10"
+},
+{
+"n": "Construção: Yakushi-ji",
+"y": 680,
+"lat": 34.67,
+"lon": 135.78,
+"k": "soc",
+"w": "pt:Yakushi-ji",
+"p": 29
+},
+{
+"n": "Fundação: Primeiro Império Búlgaro",
+"y": 681,
+"lat": 43.36,
+"lon": 27.13,
+"k": "pol",
+"w": "pt:Primeiro Império Búlgaro",
+"p": 70
 },
 {
 "n": "Cerco de Meca (683)",
@@ -3598,6 +4966,24 @@
 "p": 16
 },
 {
+"n": "Fundação: Balhae",
+"y": 698,
+"lat": 42.71,
+"lon": 129.14,
+"k": "pol",
+"w": "pt:Balhae",
+"p": 50
+},
+{
+"n": "Fundação: Ifriqiya",
+"y": 703,
+"lat": 33.32,
+"lon": 44.37,
+"k": "pol",
+"w": "pt:Ifríquia",
+"p": 48
+},
+{
 "n": "Cerco de Tiana",
 "y": 707,
 "lat": 37.848,
@@ -3614,6 +5000,15 @@
 "k": "mil",
 "w": "pt:Batalha de Anquíalo (708)",
 "p": 23
+},
+{
+"n": "Construção: Kofuku-ji",
+"y": 710,
+"lat": 34.68,
+"lon": 135.83,
+"k": "soc",
+"w": "pt:Kofuku-ji",
+"p": 29
 },
 {
 "n": "Batalha de Guadalete",
@@ -3643,6 +5038,15 @@
 "k": "mil",
 "w": "pt:Invasão muçulmana da Península Ibérica",
 "p": 47
+},
+{
+"n": "Fundação: reino de Mataram",
+"y": 716,
+"lat": -2.0,
+"lon": 118.0,
+"k": "pol",
+"w": "pt:Reino de Matarão",
+"p": 35
 },
 {
 "n": "Cerco de Constantinopla",
@@ -3712,6 +5116,24 @@
 "d": "10-14"
 },
 {
+"n": "Fundação: Universidade Ez-Zitouna",
+"y": 737,
+"lat": 34.0,
+"lon": 10.0,
+"k": "soc",
+"w": "pt:Universidade Ez-Zitouna",
+"p": 21
+},
+{
+"n": "Fundação: Nanchao",
+"y": 738,
+"lat": 25.68,
+"lon": 100.3,
+"k": "pol",
+"w": "pt:Nanzhao",
+"p": 36
+},
+{
 "n": "Revolta Berbere",
 "y": 739,
 "lat": 30.0,
@@ -3728,6 +5150,15 @@
 "k": "",
 "w": "pt:Batalha de Acroino",
 "p": 25
+},
+{
+"n": "Fundação: Grão-Canato Uigur",
+"y": 744,
+"lat": 47.43,
+"lon": 102.66,
+"k": "pol",
+"w": "pt:Grão-Canato Uigur",
+"p": 57
 },
 {
 "n": "Nascimento de Carlos Magno",
@@ -3750,6 +5181,33 @@
 "d": "01-29"
 },
 {
+"n": "Fundação: Califado Abássida",
+"y": 750,
+"lat": 34.2,
+"lon": 43.89,
+"k": "pol",
+"w": "pt:Califado Abássida",
+"p": 127
+},
+{
+"n": "Fundação: Império Pala",
+"y": 750,
+"lat": 25.61,
+"lon": 85.14,
+"k": "pol",
+"w": "pt:Império Pala",
+"p": 49
+},
+{
+"n": "Início: Banu Abas",
+"y": 750,
+"lat": 30.08,
+"lon": 31.37,
+"k": "pol",
+"w": "pt:Dinastia abássida",
+"p": 53
+},
+{
 "n": "Batalha de Talas",
 "y": 751,
 "lat": 42.52,
@@ -3757,6 +5215,15 @@
 "k": "mil",
 "w": "pt:Batalha de Talas",
 "p": 47
+},
+{
+"n": "Construção: Tōdai-ji",
+"y": 752,
+"lat": 34.69,
+"lon": 135.84,
+"k": "soc",
+"w": "pt:Tōdai-ji",
+"p": 44
 },
 {
 "n": "Rebelião de An Lushuan",
@@ -3788,6 +5255,24 @@
 "d": "07-04"
 },
 {
+"n": "Fundação: Reino Rustamida",
+"y": 767,
+"lat": 35.37,
+"lon": 1.32,
+"k": "pol",
+"w": "pt:Reino Rustâmida",
+"p": 36
+},
+{
+"n": "Construção: Kailasa",
+"y": 773,
+"lat": 22.8,
+"lon": 83.0,
+"k": "soc",
+"w": "pt:Templo de Kailasa",
+"p": 35
+},
+{
 "n": "Batalha de Roncesvales",
 "y": 778,
 "lat": 42.989,
@@ -3798,6 +5283,33 @@
 "d": "08-19"
 },
 {
+"n": "Fundação: Reino da Abecásia",
+"y": 778,
+"lat": 42.0,
+"lon": 44.0,
+"k": "pol",
+"w": "pt:Reino da Abecásia",
+"p": 37
+},
+{
+"n": "Construção: Enryaku-ji",
+"y": 788,
+"lat": 35.07,
+"lon": 135.84,
+"k": "soc",
+"w": "pt:Enryaku-ji",
+"p": 32
+},
+{
+"n": "Fundação: Califado Idríssida",
+"y": 788,
+"lat": 32.0,
+"lon": -6.0,
+"k": "pol",
+"w": "pt:Emirado Idríssida",
+"p": 53
+},
+{
 "n": "Batalha de Marcela",
 "y": 792,
 "lat": 42.638,
@@ -3805,6 +5317,33 @@
 "k": "mil",
 "w": "pt:Batalha de Marcela",
 "p": 13
+},
+{
+"n": "Fundação: Emirado Aglábida",
+"y": 800,
+"lat": 35.68,
+"lon": 10.1,
+"k": "pol",
+"w": "pt:Emirado Aglábida",
+"p": 56
+},
+{
+"n": "Construção: Angkor Wat",
+"y": 802,
+"lat": 12.5,
+"lon": 105.0,
+"k": "soc",
+"w": "pt:Angkor Wat",
+"p": 140
+},
+{
+"n": "Fundação: Império Khmer",
+"y": 802,
+"lat": 13.41,
+"lon": 103.87,
+"k": "pol",
+"w": "pt:Império Quemer",
+"p": 82
 },
 {
 "n": "Batalha de Versinikia",
@@ -3817,6 +5356,15 @@
 "d": "06-26"
 },
 {
+"n": "Início: Dinastia Bagrationi",
+"y": 813,
+"lat": 42.0,
+"lon": 44.0,
+"k": "pol",
+"w": "pt:Dinastia Bagrationi",
+"p": 40
+},
+{
 "n": "Morte de Carlos Magno",
 "y": 814,
 "lat": 50.776,
@@ -3825,6 +5373,24 @@
 "w": "pt:Carlos Magno",
 "p": 191,
 "d": "02-01"
+},
+{
+"n": "Fundação: Império Samânida",
+"y": 819,
+"lat": 34.0,
+"lon": 66.0,
+"k": "pol",
+"w": "pt:Império Samânida",
+"p": 35
+},
+{
+"n": "Início: Império Taírida",
+"y": 821,
+"lat": 36.21,
+"lon": 58.8,
+"k": "pol",
+"w": "pt:Império Taírida",
+"p": 50
 },
 {
 "n": "Batalha de Ellendun",
@@ -3854,6 +5420,15 @@
 "w": "pt:Saque de Amório",
 "p": 23,
 "d": "08-05"
+},
+{
+"n": "Fundação: Canato Caracânida",
+"y": 840,
+"lat": 42.75,
+"lon": 75.25,
+"k": "pol",
+"w": "pt:Canato Caracânida",
+"p": 52
 },
 {
 "n": "Batalha de Fontenay-en-Puisaye",
@@ -3894,6 +5469,42 @@
 "p": 17
 },
 {
+"n": "Fundação: Reino de Pagan",
+"y": 849,
+"lat": 21.17,
+"lon": 94.86,
+"k": "pol",
+"w": "pt:Reino de Pagã",
+"p": 46
+},
+{
+"n": "Construção: Conjunto de Prambanan",
+"y": 850,
+"lat": -2.0,
+"lon": 118.0,
+"k": "soc",
+"w": "pt:Prambanan",
+"p": 75
+},
+{
+"n": "Fundação: Dóclea",
+"y": 854,
+"lat": 41.01,
+"lon": 28.98,
+"k": "pol",
+"w": "pt:Dóclea",
+"p": 32
+},
+{
+"n": "Fundação: Universidade Al Quaraouiyine",
+"y": 859,
+"lat": 33.32,
+"lon": 44.37,
+"k": "soc",
+"w": "pt:Universidade al Quaraouiyine",
+"p": 68
+},
+{
 "n": "Guerra rus'-bizantina de 860",
 "y": 860,
 "lat": 41.0,
@@ -3920,6 +5531,15 @@
 "k": "mil",
 "w": "en:Battle of York (867)",
 "p": 8
+},
+{
+"n": "Início: Tulúnidas",
+"y": 868,
+"lat": 30.02,
+"lon": 31.23,
+"k": "pol",
+"w": "pt:Reino Tulúnida",
+"p": 40
 },
 {
 "n": "Rebelião dos Zanj",
@@ -4010,6 +5630,33 @@
 "d": "08-03"
 },
 {
+"n": "Fundação: Principado de Kiev",
+"y": 882,
+"lat": 50.45,
+"lon": 30.52,
+"k": "pol",
+"w": "pt:Rússia de Kiev",
+"p": 98
+},
+{
+"n": "Fundação: Reino da Armênia (Idade Média)",
+"y": 884,
+"lat": 40.2,
+"lon": 43.65,
+"k": "pol",
+"w": "pt:Reino da Armênia (Idade Média)",
+"p": 39
+},
+{
+"n": "Fundação: Dinastia hamedânida",
+"y": 890,
+"lat": 36.2,
+"lon": 37.16,
+"k": "pol",
+"w": "pt:Dinastia hamedânida (Alta Mesopotâmia)",
+"p": 38
+},
+{
 "n": "Batalha de Bulgarófigo",
 "y": 896,
 "lat": 41.433,
@@ -4028,6 +5675,15 @@
 "p": 16
 },
 {
+"n": "Fundação: Califado Fatímida",
+"y": 909,
+"lat": 30.04,
+"lon": 31.24,
+"k": "pol",
+"w": "pt:Califado Fatímida",
+"p": 82
+},
+{
 "n": "Batalha de Tettenhall",
 "y": 910,
 "lat": 52.583,
@@ -4037,6 +5693,15 @@
 "p": 11
 },
 {
+"n": "Fundação: Dinastia Liao",
+"y": 916,
+"lat": 43.96,
+"lon": 119.39,
+"k": "pol",
+"w": "pt:Dinastia Liao",
+"p": 60
+},
+{
 "n": "Batalha de Corbridge",
 "y": 918,
 "lat": 54.974,
@@ -4044,6 +5709,15 @@
 "k": "mil",
 "w": "pt:Batalha de Corbridge",
 "p": 8
+},
+{
+"n": "Fundação: Goryeo",
+"y": 918,
+"lat": 37.71,
+"lon": 126.44,
+"k": "pol",
+"w": "pt:Goryeo",
+"p": 61
 },
 {
 "n": "Batalha de Valdejunquera",
@@ -4065,6 +5739,33 @@
 "p": 13
 },
 {
+"n": "Fundação: Califado de Córdova",
+"y": 929,
+"lat": 32.0,
+"lon": -6.0,
+"k": "pol",
+"w": "pt:Califado de Córdova",
+"p": 71
+},
+{
+"n": "Fundação: Dinastia Buyida",
+"y": 934,
+"lat": 29.61,
+"lon": 52.53,
+"k": "pol",
+"w": "pt:Império Buída",
+"p": 52
+},
+{
+"n": "Fundação: Reino Iquíxida",
+"y": 935,
+"lat": 30.0,
+"lon": 31.24,
+"k": "pol",
+"w": "pt:Reino Iquíxida",
+"p": 41
+},
+{
 "n": "Batalha de Brunanburh",
 "y": 937,
 "lat": 53.796,
@@ -4072,6 +5773,15 @@
 "k": "mil",
 "w": "pt:Batalha de Brunanburh",
 "p": 25
+},
+{
+"n": "Fundação: Reino de Dali",
+"y": 937,
+"lat": 25.68,
+"lon": 100.3,
+"k": "pol",
+"w": "pt:Reino de Dali",
+"p": 38
 },
 {
 "n": "Batalha de Bạch Đằng",
@@ -4100,6 +5810,15 @@
 "k": "mil",
 "w": "pt:Guerra rus'-bizantina de 941",
 "p": 21
+},
+{
+"n": "Fundação: Zhou Tardio",
+"y": 951,
+"lat": 34.8,
+"lon": 114.34,
+"k": "pol",
+"w": "pt:Zhou Tardio",
+"p": 32
 },
 {
 "n": "Batalha de Lechfeld",
@@ -4131,6 +5850,24 @@
 "d": "11-13"
 },
 {
+"n": "Fundação: Império Gaznévida",
+"y": 962,
+"lat": 33.55,
+"lon": 68.42,
+"k": "pol",
+"w": "pt:Império Gasnévida",
+"p": 45
+},
+{
+"n": "Fundação: Cairo",
+"y": 969,
+"lat": 30.04,
+"lon": 31.24,
+"k": "soc",
+"w": "pt:Cairo",
+"p": 262
+},
+{
 "n": "Batalha de Arcadiópolis",
 "y": 970,
 "lat": 41.4,
@@ -4150,6 +5887,15 @@
 "d": "06-29"
 },
 {
+"n": "Fundação: Reino Zírida",
+"y": 972,
+"lat": 35.94,
+"lon": 3.24,
+"k": "pol",
+"w": "pt:Reino Zírida",
+"p": 38
+},
+{
 "n": "Battle of Tara",
 "y": 980,
 "lat": 53.579,
@@ -4157,6 +5903,24 @@
 "k": "mil",
 "w": "en:Battle of Tara (Ireland)",
 "p": 5
+},
+{
+"n": "Fundação: Principado de Chernigov",
+"y": 988,
+"lat": 51.49,
+"lon": 31.29,
+"k": "pol",
+"w": "pt:Principado de Czernicóvia",
+"p": 31
+},
+{
+"n": "Fundação: Universidade de Sankore",
+"y": 988,
+"lat": 17.0,
+"lon": -4.0,
+"k": "soc",
+"w": "pt:Universidade de Sancoré",
+"p": 28
 },
 {
 "n": "Batalha de Maldon",
@@ -4187,6 +5951,42 @@
 "p": 13
 },
 {
+"n": "Construção: Beni Hammad",
+"y": 1007,
+"lat": 28.0,
+"lon": 1.0,
+"k": "soc",
+"w": "pt:Calate dos Banu Hamade",
+"p": 51
+},
+{
+"n": "Fundação: Reino da Geórgia",
+"y": 1008,
+"lat": 41.72,
+"lon": 44.79,
+"k": "pol",
+"w": "pt:Reino da Geórgia",
+"p": 54
+},
+{
+"n": "Construção: Templo de Rajarajeswaram",
+"y": 1010,
+"lat": 22.8,
+"lon": 83.0,
+"k": "soc",
+"w": "pt:Templo de Brihadisvara",
+"p": 56
+},
+{
+"n": "Construção: Catedral de Santa Sofia de Kiev",
+"y": 1011,
+"lat": 49.0,
+"lon": 32.0,
+"k": "soc",
+"w": "pt:Catedral de Santa Sofia de Kiev",
+"p": 65
+},
+{
 "n": "Batalha de Clídio",
 "y": 1014,
 "lat": 41.367,
@@ -4205,6 +6005,15 @@
 "w": "en:Battle of Clontarf",
 "p": 22,
 "d": "04-29"
+},
+{
+"n": "Fundação: Hamaditas",
+"y": 1014,
+"lat": 35.81,
+"lon": 4.79,
+"k": "pol",
+"w": "pt:Reino Hamádida",
+"p": 33
 },
 {
 "n": "Batalha de Nesjar",
@@ -4255,6 +6064,33 @@
 "d": "08-14"
 },
 {
+"n": "Construção: Krak des Chevaliers",
+"y": 1031,
+"lat": 35.22,
+"lon": 38.58,
+"k": "soc",
+"w": "pt:Fortaleza dos Cavaleiros",
+"p": 78
+},
+{
+"n": "Fundação: Império Seljúcida",
+"y": 1037,
+"lat": 35.6,
+"lon": 51.43,
+"k": "pol",
+"w": "pt:Império Seljúcida",
+"p": 82
+},
+{
+"n": "Fundação: Império Tangut",
+"y": 1038,
+"lat": 38.48,
+"lon": 106.22,
+"k": "pol",
+"w": "pt:Império Tangute",
+"p": 60
+},
+{
 "n": "Batalha de Dandanaqan",
 "y": 1040,
 "lat": 37.392,
@@ -4263,6 +6099,15 @@
 "w": "pt:Batalha de Dandanacã",
 "p": 26,
 "d": "05-29"
+},
+{
+"n": "Fundação: Império Almorávida",
+"y": 1040,
+"lat": 31.42,
+"lon": -7.8,
+"k": "pol",
+"w": "pt:Império Almorávida",
+"p": 77
 },
 {
 "n": "Batalha de Olivento",
@@ -4301,6 +6146,15 @@
 "k": "mil",
 "w": "pt:Guerra Zenkunen",
 "p": 15
+},
+{
+"n": "Construção: Byōdō-in",
+"y": 1052,
+"lat": 34.89,
+"lon": 135.81,
+"k": "soc",
+"w": "pt:Byōdō-in",
+"p": 37
 },
 {
 "n": "Batalha de Civitate",
@@ -4347,6 +6201,24 @@
 "k": "mil",
 "w": "pt:Cerco de Manzicerta",
 "p": 15
+},
+{
+"n": "Construção: Baphuon",
+"y": 1060,
+"lat": 12.5,
+"lon": 105.0,
+"k": "soc",
+"w": "pt:Baphuon",
+"p": 33
+},
+{
+"n": "Construção: Margat",
+"y": 1062,
+"lat": 35.22,
+"lon": 38.58,
+"k": "soc",
+"w": "pt:Margate",
+"p": 31
 },
 {
 "n": "Batalha de Graus",
@@ -4408,6 +6280,42 @@
 "d": "02-28"
 },
 {
+"n": "Fundação: Emirado Danismêndida",
+"y": 1071,
+"lat": 39.75,
+"lon": 37.02,
+"k": "pol",
+"w": "pt:Emirado Danismêndida",
+"p": 43
+},
+{
+"n": "Fundação: Império Corásmio",
+"y": 1077,
+"lat": 36.21,
+"lon": 58.8,
+"k": "pol",
+"w": "pt:Império Corásmio",
+"p": 55
+},
+{
+"n": "Fundação: Sultanato de Rum",
+"y": 1077,
+"lat": 40.43,
+"lon": 29.72,
+"k": "pol",
+"w": "pt:Sultanato de Rum",
+"p": 75
+},
+{
+"n": "Fundação: Reino Arménio da Cilícia",
+"y": 1080,
+"lat": 37.0,
+"lon": 35.5,
+"k": "pol",
+"w": "pt:Reino Arménio da Cilícia",
+"p": 52
+},
+{
 "n": "Batalha de Dirráquio",
 "y": 1081,
 "lat": 41.3,
@@ -4416,6 +6324,15 @@
 "w": "pt:Batalha de Dirráquio (1081)",
 "p": 31,
 "d": "10-24"
+},
+{
+"n": "Início: Dinastia Comnena",
+"y": 1081,
+"lat": 41.01,
+"lon": 39.73,
+"k": "pol",
+"w": "pt:Dinastia comnena",
+"p": 48
 },
 {
 "n": "Batalha de Zalaca",
@@ -4534,6 +6451,15 @@
 "d": "06-25"
 },
 {
+"n": "Fundação: Principado de Riazã",
+"y": 1097,
+"lat": 54.4,
+"lon": 40.43,
+"k": "pol",
+"w": "pt:Principado de Riazã",
+"p": 33
+},
+{
 "n": "Cerco de Ma'arrat al-Numan",
 "y": 1098,
 "lat": 35.643,
@@ -4541,6 +6467,24 @@
 "k": "mil",
 "w": "pt:Cerco de Maarate Anumane",
 "p": 24
+},
+{
+"n": "Fundação: Condado de Edessa",
+"y": 1098,
+"lat": 37.18,
+"lon": 38.78,
+"k": "pol",
+"w": "pt:Condado de Edessa",
+"p": 52
+},
+{
+"n": "Fundação: Principado de Antioquia",
+"y": 1098,
+"lat": 36.2,
+"lon": 36.15,
+"k": "pol",
+"w": "pt:Principado de Antioquia",
+"p": 51
 },
 {
 "n": "Cerco de Jerusalém (1ª Cruzada)",
@@ -4562,6 +6506,15 @@
 "p": 36,
 "pl": "Califado Fatímida",
 "d": "08-18"
+},
+{
+"n": "Fundação: Reino de Jerusalém",
+"y": 1099,
+"lat": 35.22,
+"lon": 38.58,
+"k": "pol",
+"w": "pt:Reino de Jerusalém",
+"p": 77
 },
 {
 "n": "Batalha de Melitene",
@@ -4598,6 +6551,24 @@
 "k": "",
 "w": "pt:Batalha de Ramla (1102)",
 "p": 17
+},
+{
+"n": "Fundação: Condado de Trípoli",
+"y": 1102,
+"lat": 34.44,
+"lon": 35.83,
+"k": "pol",
+"w": "pt:Condado de Trípoli",
+"p": 50
+},
+{
+"n": "Fundação: Dinastia ortóquida",
+"y": 1102,
+"lat": 37.73,
+"lon": 41.42,
+"k": "pol",
+"w": "pt:Dinastia ortóquida",
+"p": 33
 },
 {
 "n": "Batalha de Harã",
@@ -4658,6 +6629,15 @@
 "d": "09-21"
 },
 {
+"n": "Fundação: Dinastia Jin",
+"y": 1115,
+"lat": 34.79,
+"lon": 114.35,
+"k": "pol",
+"w": "pt:Dinastia Jin (1115-1234)",
+"p": 62
+},
+{
 "n": "Batalha de Filomélio",
 "y": 1116,
 "lat": 38.358,
@@ -4696,6 +6676,24 @@
 "d": "08-19"
 },
 {
+"n": "Fundação: Califado Almóada",
+"y": 1121,
+"lat": 30.98,
+"lon": -8.23,
+"k": "pol",
+"w": "pt:Califado Almóada",
+"p": 47
+},
+{
+"n": "Fundação: Canato Caraquitai",
+"y": 1124,
+"lat": 42.75,
+"lon": 75.25,
+"k": "pol",
+"w": "pt:Canato Caraquitai",
+"p": 48
+},
+{
 "n": "Batalha de Azaz",
 "y": 1125,
 "lat": 36.179,
@@ -4714,6 +6712,24 @@
 "p": 16
 },
 {
+"n": "Fundação: Principado de Vladimir-Súzdal",
+"y": 1125,
+"lat": 56.13,
+"lon": 40.41,
+"k": "pol",
+"w": "pt:Principado de Vladimir-Susdália",
+"p": 63
+},
+{
+"n": "Fundação: Zengidas",
+"y": 1127,
+"lat": 36.34,
+"lon": 43.13,
+"k": "pol",
+"w": "pt:Zênguidas",
+"p": 47
+},
+{
 "n": "Batalha de Fraga",
 "y": 1134,
 "lat": 41.521,
@@ -4721,6 +6737,24 @@
 "k": "mil",
 "w": "en:Battle of Fraga",
 "p": 16
+},
+{
+"n": "Construção: Mesquita de Zeyrek",
+"y": 1136,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Mesquita de Zeyrek",
+"p": 31
+},
+{
+"n": "Fundação: República de Novgorod",
+"y": 1136,
+"lat": 58.52,
+"lon": 31.28,
+"k": "pol",
+"w": "pt:República da Novogárdia",
+"p": 66
 },
 {
 "n": "Sismo de Alepo de 1138",
@@ -4909,6 +6943,24 @@
 "d": "08-12"
 },
 {
+"n": "Fundação: Império do Benim",
+"y": 1170,
+"lat": 6.32,
+"lon": 5.61,
+"k": "pol",
+"w": "pt:Império do Benim",
+"p": 45
+},
+{
+"n": "Fundação: Império Aiúbida",
+"y": 1171,
+"lat": 30.04,
+"lon": 31.24,
+"k": "pol",
+"w": "pt:Dinastia Aiúbida",
+"p": 74
+},
+{
 "n": "Batalha de Legnano",
 "y": 1176,
 "lat": 45.603,
@@ -5079,6 +7131,24 @@
 "d": "03-29"
 },
 {
+"n": "Construção: Banteay Kdei",
+"y": 1185,
+"lat": 12.5,
+"lon": 105.0,
+"k": "soc",
+"w": "pt:Banteay Kdei",
+"p": 25
+},
+{
+"n": "Fundação: Segundo Império Búlgaro",
+"y": 1185,
+"lat": 43.07,
+"lon": 25.65,
+"k": "pol",
+"w": "pt:Segundo Império Búlgaro",
+"p": 60
+},
+{
 "n": "Batalha de Hattin",
 "y": 1187,
 "lat": 32.804,
@@ -5141,6 +7211,15 @@
 "d": "09-09"
 },
 {
+"n": "Fundação: Reino do Chipre",
+"y": 1192,
+"lat": 35.17,
+"lon": 33.37,
+"k": "pol",
+"w": "pt:Reino do Chipre",
+"p": 52
+},
+{
 "n": "Batalha de Arcadiopolis",
 "y": 1194,
 "lat": 41.44,
@@ -5189,6 +7268,15 @@
 "d": "04-13"
 },
 {
+"n": "Construção: Templo de Meenakshi Amman",
+"y": 1200,
+"lat": 22.8,
+"lon": 83.0,
+"k": "soc",
+"w": "pt:Templo de Meenakshi Amman",
+"p": 46
+},
+{
 "n": "Quarta Cruzada",
 "y": 1202,
 "lat": 42.0,
@@ -5218,6 +7306,33 @@
 "d": "04-20"
 },
 {
+"n": "Fundação: Império Latino",
+"y": 1204,
+"lat": 41.01,
+"lon": 28.98,
+"k": "pol",
+"w": "pt:Império Latino",
+"p": 80
+},
+{
+"n": "Fundação: Império de Niceia",
+"y": 1204,
+"lat": 40.43,
+"lon": 29.72,
+"k": "pol",
+"w": "pt:Império de Niceia",
+"p": 69
+},
+{
+"n": "Fundação: Império de Trebizonda",
+"y": 1204,
+"lat": 41.01,
+"lon": 39.72,
+"k": "pol",
+"w": "pt:Império de Trebizonda",
+"p": 68
+},
+{
 "n": "Batalha de Adrianópolis",
 "y": 1205,
 "lat": 41.667,
@@ -5235,6 +7350,51 @@
 "k": "mil",
 "w": "pt:Conquistas e invasões mongóis",
 "p": 44
+},
+{
+"n": "Fundação: Império Mongol",
+"y": 1206,
+"lat": 39.93,
+"lon": 116.4,
+"k": "pol",
+"w": "pt:Império Mongol",
+"p": 144
+},
+{
+"n": "Fundação: Sultanato de Déli",
+"y": 1206,
+"lat": 28.05,
+"lon": 79.12,
+"k": "pol",
+"w": "pt:Sultanato de Deli",
+"p": 80
+},
+{
+"n": "Início: Dinastia escrava (Deli)",
+"y": 1206,
+"lat": 28.67,
+"lon": 77.22,
+"k": "pol",
+"w": "pt:Dinastia mameluca (Deli)",
+"p": 47
+},
+{
+"n": "Fundação: Ducado de Naxos",
+"y": 1207,
+"lat": 37.1,
+"lon": 25.38,
+"k": "pol",
+"w": "pt:Ducado de Naxos",
+"p": 33
+},
+{
+"n": "Fundação: Terra Mariana",
+"y": 1207,
+"lat": 57.0,
+"lon": 25.0,
+"k": "pol",
+"w": "pt:Terra Mariana",
+"p": 39
 },
 {
 "n": "Cruzada albigense",
@@ -5295,6 +7455,24 @@
 "p": 15
 },
 {
+"n": "Construção: Geghard",
+"y": 1215,
+"lat": 40.38,
+"lon": 44.95,
+"k": "soc",
+"w": "pt:Mosteiro de Guelarde",
+"p": 54
+},
+{
+"n": "Fundação: Império Merínida",
+"y": 1215,
+"lat": 32.0,
+"lon": -6.0,
+"k": "pol",
+"w": "pt:Império Merínida",
+"p": 53
+},
+{
 "n": "Invasão mongol da Ásia Central",
 "y": 1216,
 "lat": 45.3,
@@ -5350,6 +7528,15 @@
 "p": 20
 },
 {
+"n": "Fundação: Caracórum",
+"y": 1220,
+"lat": 46.0,
+"lon": 105.0,
+"k": "soc",
+"w": "pt:Caracórum (cidade)",
+"p": 59
+},
+{
 "n": "Guerra Jōkyū",
 "y": 1221,
 "lat": 35.012,
@@ -5370,6 +7557,24 @@
 "d": "06-07"
 },
 {
+"n": "Fundação: Canato de Chagatai",
+"y": 1225,
+"lat": 44.24,
+"lon": 80.53,
+"k": "pol",
+"w": "pt:Canato de Chagatai",
+"p": 66
+},
+{
+"n": "Fundação: Dinastia Trần",
+"y": 1226,
+"lat": 21.02,
+"lon": 105.84,
+"k": "pol",
+"w": "pt:Dinastia Trần",
+"p": 33
+},
+{
 "n": "Morte de Gengis Khan",
 "y": 1227,
 "lat": 38.485,
@@ -5380,6 +7585,24 @@
 "d": "09-01"
 },
 {
+"n": "Fundação: Horda Branca",
+"y": 1227,
+"lat": 40.0,
+"lon": 65.0,
+"k": "pol",
+"w": "pt:Canato da Horda Branca",
+"p": 30
+},
+{
+"n": "Fundação: Universidade de Al Mustansiriya",
+"y": 1227,
+"lat": 33.37,
+"lon": 44.4,
+"k": "soc",
+"w": "pt:Universidade Almostanceria",
+"p": 23
+},
+{
 "n": "Sexta Cruzada",
 "y": 1228,
 "lat": 35.0,
@@ -5387,6 +7610,15 @@
 "k": "mil",
 "w": "pt:Sexta Cruzada",
 "p": 53
+},
+{
+"n": "Fundação: Ahom kingdom",
+"y": 1228,
+"lat": 26.93,
+"lon": 94.75,
+"k": "pol",
+"w": "pt:Reino Ahom",
+"p": 33
 },
 {
 "n": "Batalha de Klokotnitsa",
@@ -5426,6 +7658,33 @@
 "p": 17
 },
 {
+"n": "Fundação: Império do Mali",
+"y": 1235,
+"lat": 11.93,
+"lon": -8.42,
+"k": "pol",
+"w": "pt:Império do Mali",
+"p": 104
+},
+{
+"n": "Fundação: Grão-Ducado da Lituânia",
+"y": 1236,
+"lat": 54.69,
+"lon": 25.28,
+"k": "pol",
+"w": "pt:Grão-Ducado da Lituânia",
+"p": 80
+},
+{
+"n": "Início: Zianidas",
+"y": 1236,
+"lat": 34.88,
+"lon": -1.32,
+"k": "pol",
+"w": "pt:Ziânidas",
+"p": 30
+},
+{
 "n": "Batalha de Cortenuova",
 "y": 1237,
 "lat": 45.533,
@@ -5444,6 +7703,24 @@
 "w": "pt:Batalha do Rio Sit",
 "p": 19,
 "d": "03-11"
+},
+{
+"n": "Construção: Hagia Sophia de Trabzon",
+"y": 1238,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Santa Sofia (Trebizonda)",
+"p": 29
+},
+{
+"n": "Fundação: Reino de Sukhothai",
+"y": 1238,
+"lat": 16.82,
+"lon": 100.26,
+"k": "pol",
+"w": "pt:Reino de Sucotai",
+"p": 38
 },
 {
 "n": "Cruzada dos Barões",
@@ -5507,6 +7784,15 @@
 "d": "07-03"
 },
 {
+"n": "Fundação: Canato da Horda Dourada",
+"y": 1243,
+"lat": 52.0,
+"lon": 60.0,
+"k": "pol",
+"w": "pt:Canato da Horda Dourada",
+"p": 98
+},
+{
 "n": "Cerco de Jerusalém (1244)",
 "y": 1244,
 "lat": 31.783,
@@ -5515,6 +7801,15 @@
 "w": "pt:Cerco de Jerusalém (1244)",
 "p": 27,
 "d": "07-22"
+},
+{
+"n": "Fundação: Principado de Tver",
+"y": 1247,
+"lat": 56.86,
+"lon": 35.92,
+"k": "pol",
+"w": "pt:Principado da Tuéria",
+"p": 30
 },
 {
 "n": "Sétima Cruzada",
@@ -5536,6 +7831,33 @@
 "d": "04-06"
 },
 {
+"n": "Fundação: Sultanato Mameluco do Cairo",
+"y": 1250,
+"lat": 30.04,
+"lon": 31.24,
+"k": "pol",
+"w": "pt:Sultanato Mameluco do Cairo",
+"p": 72
+},
+{
+"n": "Início: Dinastia Bahri",
+"y": 1250,
+"lat": 30.08,
+"lon": 31.37,
+"k": "pol",
+"w": "pt:Dinastia bárida",
+"p": 33
+},
+{
+"n": "Construção: Kōtoku-in",
+"y": 1252,
+"lat": 35.32,
+"lon": 139.54,
+"k": "soc",
+"w": "pt:Kōtoku-in",
+"p": 44
+},
+{
 "n": "Batalha de Adrianople",
 "y": 1254,
 "lat": 41.667,
@@ -5545,6 +7867,15 @@
 "p": 9
 },
 {
+"n": "Fundação: Beilhique de Karaman",
+"y": 1255,
+"lat": 37.18,
+"lon": 33.22,
+"k": "pol",
+"w": "pt:Beilhique da Caramânia",
+"p": 38
+},
+{
 "n": "Guerra de São Sabas",
 "y": 1256,
 "lat": 32.928,
@@ -5552,6 +7883,15 @@
 "k": "mil",
 "w": "pt:Guerra de São Sabas",
 "p": 15
+},
+{
+"n": "Fundação: Ilcanato",
+"y": 1256,
+"lat": 37.39,
+"lon": 46.24,
+"k": "pol",
+"w": "pt:Ilcanato",
+"p": 76
 },
 {
 "n": "Erupção do Samalas de 1257",
@@ -5623,6 +7963,15 @@
 "d": "09-04"
 },
 {
+"n": "Fundação: Reino de Imereti",
+"y": 1260,
+"lat": 42.27,
+"lon": 42.71,
+"k": "pol",
+"w": "pt:Reino de Imerícia",
+"p": 41
+},
+{
 "n": "Batalha de Macriplagi",
 "y": 1263,
 "lat": 37.17,
@@ -5648,6 +7997,15 @@
 "k": "mil",
 "w": "en:Battle of Largs",
 "p": 16
+},
+{
+"n": "Fundação: Grão-Principado de Moscou",
+"y": 1263,
+"lat": 55.75,
+"lon": 37.62,
+"k": "pol",
+"w": "pt:Grão-Principado de Moscou",
+"p": 76
 },
 {
 "n": "Batalha de Lewes",
@@ -5710,6 +8068,15 @@
 "d": "06-30"
 },
 {
+"n": "Fundação: Pacém",
+"y": 1267,
+"lat": 5.13,
+"lon": 97.2,
+"k": "pol",
+"w": "pt:Sultanato de Pacém",
+"p": 32
+},
+{
 "n": "Batalha de Tagliacozzo",
 "y": 1268,
 "lat": 42.066,
@@ -5741,6 +8108,24 @@
 "d": "03-02"
 },
 {
+"n": "Fundação: Império Etíope",
+"y": 1270,
+"lat": 12.6,
+"lon": 37.47,
+"k": "pol",
+"w": "pt:Império Etíope",
+"p": 71
+},
+{
+"n": "Início: Dinastia salomónica",
+"y": 1270,
+"lat": 12.6,
+"lon": 37.47,
+"k": "pol",
+"w": "pt:Dinastia salomónica",
+"p": 34
+},
+{
 "n": "Nona Cruzada",
 "y": 1271,
 "lat": 32.8,
@@ -5748,6 +8133,15 @@
 "k": "mil",
 "w": "pt:Nona Cruzada",
 "p": 50
+},
+{
+"n": "Fundação: Yuan",
+"y": 1271,
+"lat": 39.93,
+"lon": 116.4,
+"k": "pol",
+"w": "pt:Dinastia Yuan",
+"p": 104
 },
 {
 "n": "Invasões mongóis do Japão",
@@ -5817,6 +8211,15 @@
 "d": "06-12"
 },
 {
+"n": "Fundação: Sultanato de Ifat",
+"y": 1285,
+"lat": 11.35,
+"lon": 43.47,
+"k": "pol",
+"w": "pt:Sultanato de Ifate",
+"p": 32
+},
+{
 "n": "Batalha de Worringen",
 "y": 1288,
 "lat": 51.042,
@@ -5836,6 +8239,15 @@
 "p": 8
 },
 {
+"n": "Construção: Castelo de Bran",
+"y": 1289,
+"lat": 46.0,
+"lon": 25.0,
+"k": "soc",
+"w": "pt:Castelo de Bran",
+"p": 50
+},
+{
 "n": "Cerco de Acre",
 "y": 1291,
 "lat": 32.933,
@@ -5845,6 +8257,24 @@
 "p": 35,
 "pl": "Reino de Jerusalém",
 "d": "04-11"
+},
+{
+"n": "Fundação: Lanna",
+"y": 1292,
+"lat": 20.28,
+"lon": 100.08,
+"k": "pol",
+"w": "pt:Lanna",
+"p": 34
+},
+{
+"n": "Fundação: Império Majapahit",
+"y": 1293,
+"lat": -7.55,
+"lon": 112.37,
+"k": "pol",
+"w": "pt:Império de Majapait",
+"p": 70
 },
 {
 "n": "Saque de Berwick",
@@ -5901,6 +8331,24 @@
 "k": "mil",
 "w": "en:Battle of Kili",
 "p": 9
+},
+{
+"n": "Fundação: Império Otomano",
+"y": 1299,
+"lat": 41.35,
+"lon": 26.5,
+"k": "pol",
+"w": "pt:Império Otomano",
+"p": 213
+},
+{
+"n": "Início: Dinastia Otomana",
+"y": 1299,
+"lat": 41.0,
+"lon": 29.0,
+"k": "pol",
+"w": "pt:Dinastia otomana",
+"p": 60
 },
 {
 "n": "Batalha de Courtrai",
@@ -5982,6 +8430,15 @@
 "d": "11-23"
 },
 {
+"n": "Fundação: Maramureș",
+"y": 1320,
+"lat": 46.0,
+"lon": 25.0,
+"k": "pol",
+"w": "pt:Maramureș",
+"p": 42
+},
+{
 "n": "Guerra civil bizantina de 1321-1328",
 "y": 1321,
 "lat": 42.0,
@@ -6019,6 +8476,15 @@
 "d": "08-20"
 },
 {
+"n": "Construção: Fortaleza de Khotyn",
+"y": 1325,
+"lat": 48.52,
+"lon": 26.5,
+"k": "soc",
+"w": "pt:Fortaleza de Khotyn",
+"p": 44
+},
+{
 "n": "Batalha de Cassel (1328)",
 "y": 1328,
 "lat": 50.8,
@@ -6038,6 +8504,24 @@
 "p": 24
 },
 {
+"n": "Construção: Castelo de Riga",
+"y": 1330,
+"lat": 57.0,
+"lon": 25.0,
+"k": "soc",
+"w": "pt:Castelo de Riga",
+"p": 41
+},
+{
+"n": "Fundação: Principado da Valáquia",
+"y": 1330,
+"lat": 45.27,
+"lon": 25.05,
+"k": "pol",
+"w": "pt:Principado da Valáquia",
+"p": 33
+},
+{
 "n": "Batalha de Halidon Hill",
 "y": 1333,
 "lat": 55.788,
@@ -6046,6 +8530,24 @@
 "w": "pt:Batalha de Halidon Hill",
 "p": 22,
 "d": "07-27"
+},
+{
+"n": "Fundação: Restauração Kemmu",
+"y": 1333,
+"lat": 35.0,
+"lon": 136.0,
+"k": "pol",
+"w": "pt:Restauração Kemmu",
+"p": 37
+},
+{
+"n": "Fundação: Jalayirids",
+"y": 1335,
+"lat": 38.07,
+"lon": 46.3,
+"k": "pol",
+"w": "pt:Sultanato Jalaírida",
+"p": 39
 },
 {
 "n": "Batalha de Minatogawa",
@@ -6066,6 +8568,24 @@
 "p": 10
 },
 {
+"n": "Fundação: Reino de Bisnaga",
+"y": 1336,
+"lat": 22.8,
+"lon": 83.0,
+"k": "pol",
+"w": "pt:Reino de Bisnaga",
+"p": 69
+},
+{
+"n": "Fundação: Shogunato Ashikaga",
+"y": 1336,
+"lat": 35.0,
+"lon": 135.77,
+"k": "pol",
+"w": "pt:Xogunato Ashikaga",
+"p": 38
+},
+{
 "n": "Guerra dos Cem Anos",
 "y": 1337,
 "lat": 47.0,
@@ -6074,6 +8594,15 @@
 "w": "pt:Guerra dos Cem Anos",
 "p": 128,
 "d": "06-01"
+},
+{
+"n": "Construção: Kyōto Gosho",
+"y": 1337,
+"lat": 35.0,
+"lon": 136.0,
+"k": "soc",
+"w": "pt:Kyōto Gosho",
+"p": 33
 },
 {
 "n": "Batalha de Laupen",
@@ -6161,6 +8690,15 @@
 "p": 18
 },
 {
+"n": "Fundação: Principado da Moldávia",
+"y": 1346,
+"lat": 47.42,
+"lon": 26.22,
+"k": "pol",
+"w": "pt:Principado da Moldávia",
+"p": 60
+},
+{
 "n": "Peste Negra chega à Sicília",
 "y": 1347,
 "lat": 37.5,
@@ -6168,6 +8706,42 @@
 "k": "dis",
 "w": "pt:Peste Negra",
 "p": 128
+},
+{
+"n": "Construção: Castelo de Himeji",
+"y": 1347,
+"lat": 35.0,
+"lon": 136.0,
+"k": "soc",
+"w": "pt:Castelo de Himeji",
+"p": 79
+},
+{
+"n": "Fundação: Mogulistão",
+"y": 1347,
+"lat": 44.24,
+"lon": 80.53,
+"k": "pol",
+"w": "pt:Mogulistão",
+"p": 38
+},
+{
+"n": "Fundação: Sultanato de Bahmani",
+"y": 1347,
+"lat": 17.9,
+"lon": 77.55,
+"k": "pol",
+"w": "pt:Sultanato Bâmani",
+"p": 43
+},
+{
+"n": "Fundação: República de Pskov",
+"y": 1348,
+"lat": 57.82,
+"lon": 28.33,
+"k": "pol",
+"w": "pt:República de Pskov",
+"p": 35
 },
 {
 "n": "Black Death in Norway",
@@ -6179,6 +8753,15 @@
 "p": 3
 },
 {
+"n": "Fundação: Torre de Gálata",
+"y": 1349,
+"lat": 41.03,
+"lon": 28.97,
+"k": "soc",
+"w": "pt:Torre de Gálata",
+"p": 59
+},
+{
 "n": "Batalha de Winchelsea",
 "y": 1350,
 "lat": 50.88,
@@ -6187,6 +8770,15 @@
 "w": "pt:Batalha de Winchelsea",
 "p": 16,
 "d": "09-06"
+},
+{
+"n": "Fundação: Reino de Ayutthaya",
+"y": 1350,
+"lat": 14.35,
+"lon": 100.56,
+"k": "pol",
+"w": "pt:Reino de Aiutaia",
+"p": 55
 },
 {
 "n": "Rebelião dos Turbantes Vermelhos",
@@ -6223,6 +8815,15 @@
 "k": "mil",
 "w": "pt:Guerras otomanas na Europa",
 "p": 45
+},
+{
+"n": "Fundação: Lan Xang",
+"y": 1354,
+"lat": 19.89,
+"lon": 102.13,
+"k": "pol",
+"w": "pt:Lan Xang",
+"p": 47
 },
 {
 "n": "Batalha de Poitiers",
@@ -6314,6 +8915,24 @@
 "p": 135
 },
 {
+"n": "Fundação: Império do Brunei",
+"y": 1368,
+"lat": 4.88,
+"lon": 114.96,
+"k": "pol",
+"w": "pt:Império do Brunei",
+"p": 32
+},
+{
+"n": "Fundação: Yuan do Norte",
+"y": 1368,
+"lat": 42.36,
+"lon": 116.19,
+"k": "pol",
+"w": "pt:Yuan do Norte",
+"p": 32
+},
+{
 "n": "Batalha de Montiel",
 "y": 1369,
 "lat": 39.0,
@@ -6330,6 +8949,24 @@
 "k": "mil",
 "w": "en:Battle of Pontvallain",
 "p": 8
+},
+{
+"n": "Fundação: Império Timúrida",
+"y": 1370,
+"lat": 34.34,
+"lon": 62.2,
+"k": "pol",
+"w": "pt:Império Timúrida",
+"p": 83
+},
+{
+"n": "Início: Dinastia Timúrida",
+"y": 1370,
+"lat": 34.34,
+"lon": 62.2,
+"k": "pol",
+"w": "pt:Dinastia Timúrida",
+"p": 39
 },
 {
 "n": "Batalha de Maritsa",
@@ -6350,6 +8987,24 @@
 "k": "mil",
 "w": "en:Battle of La Rochelle",
 "p": 20
+},
+{
+"n": "Fundação: Confederação do Cordeiro Negro",
+"y": 1375,
+"lat": 39.03,
+"lon": 43.36,
+"k": "pol",
+"w": "pt:Confederação do Cordeiro Negro",
+"p": 60
+},
+{
+"n": "Fundação: Confederação do Cordeiro Branco",
+"y": 1378,
+"lat": 37.91,
+"lon": 40.24,
+"k": "pol",
+"w": "pt:Confederação do Cordeiro Branco",
+"p": 58
 },
 {
 "n": "Batalha de Kulikovo",
@@ -6373,6 +9028,15 @@
 "d": "06-07"
 },
 {
+"n": "Construção: Passagem de Shanhai",
+"y": 1381,
+"lat": 40.01,
+"lon": 119.75,
+"k": "soc",
+"w": "pt:Passagem de Shanhai",
+"p": 43
+},
+{
 "n": "Batalha de Roosebeke",
 "y": 1382,
 "lat": 50.93,
@@ -6380,6 +9044,15 @@
 "k": "mil",
 "w": "en:Battle of Roosebeke",
 "p": 12
+},
+{
+"n": "Construção: Igreja Negra",
+"y": 1383,
+"lat": 46.0,
+"lon": 25.0,
+"k": "soc",
+"w": "pt:Igreja Negra",
+"p": 29
 },
 {
 "n": "Batalha dos Atoleiros",
@@ -6452,6 +9125,33 @@
 "d": "07-09"
 },
 {
+"n": "Fundação: Dinastia Joseon",
+"y": 1392,
+"lat": 37.58,
+"lon": 127.0,
+"k": "pol",
+"w": "pt:Dinastia Joseon",
+"p": 83
+},
+{
+"n": "Fundação: Anadoluhisarı",
+"y": 1393,
+"lat": 41.08,
+"lon": 29.07,
+"k": "soc",
+"w": "pt:Anadoluhisarı",
+"p": 33
+},
+{
+"n": "Fundação: Reino do Congo",
+"y": 1395,
+"lat": -6.27,
+"lon": 14.25,
+"k": "pol",
+"w": "pt:Reino do Congo",
+"p": 54
+},
+{
 "n": "Batalha de Nicópolis",
 "y": 1396,
 "lat": 43.706,
@@ -6470,6 +9170,42 @@
 "w": "pt:Guerras Otomano-Venezianas",
 "p": 34,
 "d": "10-03"
+},
+{
+"n": "Construção: Kinkaku-ji",
+"y": 1397,
+"lat": 35.04,
+"lon": 135.73,
+"k": "soc",
+"w": "pt:Kinkaku-ji",
+"p": 62
+},
+{
+"n": "Fundação: Reino de Mysore",
+"y": 1399,
+"lat": 12.42,
+"lon": 76.69,
+"k": "pol",
+"w": "pt:Reino de Maiçor",
+"p": 53
+},
+{
+"n": "Fundação: Império de Oyo",
+"y": 1400,
+"lat": 7.84,
+"lon": 3.94,
+"k": "pol",
+"w": "pt:Império de Oió",
+"p": 42
+},
+{
+"n": "Fundação: Sultanato de Malaca",
+"y": 1400,
+"lat": 2.19,
+"lon": 102.25,
+"k": "pol",
+"w": "pt:Sultanato de Malaca",
+"p": 49
 },
 {
 "n": "Batalha de Ancara",
@@ -6511,6 +9247,15 @@
 "p": 24
 },
 {
+"n": "Fundação: Sultanato de Sulu",
+"y": 1405,
+"lat": 6.05,
+"lon": 121.0,
+"k": "pol",
+"w": "pt:Sultanato de Sulu",
+"p": 40
+},
+{
 "n": "Batalha de Grunwald",
 "y": 1410,
 "lat": 53.486,
@@ -6550,6 +9295,15 @@
 "d": "08-30"
 },
 {
+"n": "Fundação: Sultanato de Adal",
+"y": 1415,
+"lat": 11.35,
+"lon": 43.47,
+"k": "pol",
+"w": "pt:Sultanato de Adal",
+"p": 36
+},
+{
 "n": "Batalha de Gallipoli (1416)",
 "y": 1416,
 "lat": 40.45,
@@ -6558,6 +9312,15 @@
 "w": "pt:Batalha de Galípoli (1416)",
 "p": 13,
 "d": "06-07"
+},
+{
+"n": "Construção: Drepung",
+"y": 1416,
+"lat": 29.68,
+"lon": 91.05,
+"k": "soc",
+"w": "pt:Drepung",
+"p": 31
 },
 {
 "n": "Guerras Hussitas",
@@ -6577,6 +9340,24 @@
 "k": "mil",
 "w": "en:Battle of Sudoměř",
 "p": 11
+},
+{
+"n": "Construção: Cidade Proibida",
+"y": 1420,
+"lat": 35.84,
+"lon": 103.45,
+"k": "soc",
+"w": "pt:Cidade Proibida",
+"p": 108
+},
+{
+"n": "Fundação: Buganda",
+"y": 1420,
+"lat": 0.33,
+"lon": 32.42,
+"k": "pol",
+"w": "pt:Reino de Buganda",
+"p": 43
 },
 {
 "n": "Batalha de Baugé",
@@ -6636,6 +9417,15 @@
 "p": 11
 },
 {
+"n": "Fundação: Circássia",
+"y": 1427,
+"lat": 43.59,
+"lon": 39.72,
+"k": "pol",
+"w": "pt:Circássia",
+"p": 56
+},
+{
 "n": "Cerco de Orleães",
 "y": 1428,
 "lat": 47.902,
@@ -6654,6 +9444,24 @@
 "k": "mil",
 "w": "en:Battle of Orléans",
 "p": 5
+},
+{
+"n": "Fundação: Reino de Ryukyu",
+"y": 1429,
+"lat": 26.22,
+"lon": 127.72,
+"k": "pol",
+"w": "pt:Reino de Ryukyu",
+"p": 55
+},
+{
+"n": "Fundação: Império Monomotapa",
+"y": 1430,
+"lat": -20.31,
+"lon": 30.9,
+"k": "pol",
+"w": "pt:Império Monomotapa",
+"p": 49
 },
 {
 "n": "Nascimento de Papa Alexandre VI",
@@ -6684,6 +9492,15 @@
 "p": 13
 },
 {
+"n": "Fundação: Canato de Cazã",
+"y": 1438,
+"lat": 55.78,
+"lon": 49.15,
+"k": "pol",
+"w": "pt:Canato de Cazã",
+"p": 70
+},
+{
 "n": "Batalha de Anghiari",
 "y": 1440,
 "lat": 43.547,
@@ -6691,6 +9508,33 @@
 "k": "mil",
 "w": "en:Battle of Anghiari",
 "p": 12
+},
+{
+"n": "Construção: Castelo de Corvin",
+"y": 1440,
+"lat": 46.0,
+"lon": 25.0,
+"k": "soc",
+"w": "pt:Castelo de Corvin",
+"p": 36
+},
+{
+"n": "Fundação: Horda Nogai",
+"y": 1440,
+"lat": 47.5,
+"lon": 51.73,
+"k": "pol",
+"w": "pt:Horda Nogai",
+"p": 45
+},
+{
+"n": "Fundação: Canato da Crimeia",
+"y": 1441,
+"lat": 44.75,
+"lon": 33.91,
+"k": "pol",
+"w": "pt:Canato da Crimeia",
+"p": 87
 },
 {
 "n": "Batalha de Varna",
@@ -6761,6 +9605,33 @@
 "d": "04-15"
 },
 {
+"n": "Construção: Ryōan-ji",
+"y": 1450,
+"lat": 35.03,
+"lon": 135.72,
+"k": "soc",
+"w": "pt:Ryōan-ji",
+"p": 32
+},
+{
+"n": "Fundação: Rumelihisarı",
+"y": 1451,
+"lat": 41.08,
+"lon": 29.06,
+"k": "soc",
+"w": "pt:Rumelihisarı",
+"p": 35
+},
+{
+"n": "Início: Dinastia Lodi",
+"y": 1451,
+"lat": 28.67,
+"lon": 77.22,
+"k": "pol",
+"w": "pt:Dinastia Lodi",
+"p": 43
+},
+{
 "n": "Queda de Constantinopla",
 "y": 1453,
 "lat": 41.03,
@@ -6779,6 +9650,15 @@
 "w": "pt:Batalha de Castillon",
 "p": 33,
 "d": "07-17"
+},
+{
+"n": "Fundação: Universidade de Istambul",
+"y": 1453,
+"lat": 41.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Universidade de Istambul",
+"p": 61
 },
 {
 "n": "Batalha de Chojnice",
@@ -6867,6 +9747,15 @@
 "p": 10
 },
 {
+"n": "Construção: Palácio de Topkapı",
+"y": 1460,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Palácio de Topkapı",
+"p": 79
+},
+{
 "n": "Batalha de Towton",
 "y": 1461,
 "lat": 53.84,
@@ -6904,6 +9793,51 @@
 "w": "pt:Batalha de Hexham",
 "p": 18,
 "d": "05-15"
+},
+{
+"n": "Fundação: Império Songhai",
+"y": 1464,
+"lat": 16.27,
+"lon": -0.05,
+"k": "pol",
+"w": "pt:Império Songai",
+"p": 64
+},
+{
+"n": "Fundação: Canato Cazaque",
+"y": 1465,
+"lat": 44.16,
+"lon": 66.96,
+"k": "pol",
+"w": "pt:Canato Cazaque",
+"p": 54
+},
+{
+"n": "Fundação: Reino da Cachétia",
+"y": 1465,
+"lat": 41.92,
+"lon": 45.48,
+"k": "pol",
+"w": "pt:Reino da Caquécia",
+"p": 30
+},
+{
+"n": "Fundação: Canato de Astracã",
+"y": 1466,
+"lat": 46.44,
+"lon": 47.97,
+"k": "pol",
+"w": "pt:Canato de Astracã",
+"p": 53
+},
+{
+"n": "Fundação: Reino de Cártlia",
+"y": 1466,
+"lat": 41.72,
+"lon": 44.79,
+"k": "pol",
+"w": "pt:Reino da Cártlia",
+"p": 31
 },
 {
 "n": "Batalha de Baia",
@@ -6969,6 +9903,15 @@
 "k": "mil",
 "w": "en:Battle of Shelon",
 "p": 21
+},
+{
+"n": "Fundação: Oatácidas",
+"y": 1472,
+"lat": 32.0,
+"lon": -6.0,
+"k": "pol",
+"w": "pt:Sultanato Oatácida",
+"p": 40
 },
 {
 "n": "Batalha de Otlukbeli",
@@ -7037,6 +9980,15 @@
 "p": 29
 },
 {
+"n": "Construção: Fort São Jorge da Mina",
+"y": 1482,
+"lat": 5.08,
+"lon": -1.35,
+"k": "soc",
+"w": "pt:Castelo de São Jorge da Mina",
+"p": 35
+},
+{
 "n": "Batalha de Bosworth Field",
 "y": 1485,
 "lat": 52.591,
@@ -7045,6 +9997,15 @@
 "w": "pt:Batalha de Bosworth Field",
 "p": 45,
 "d": "08-22"
+},
+{
+"n": "Fundação: Dinastia Taungû",
+"y": 1485,
+"lat": 18.93,
+"lon": 96.43,
+"k": "pol",
+"w": "pt:Dinastia Taungû",
+"p": 36
 },
 {
 "n": "Batalha de Stoke Field",
@@ -7057,6 +10018,15 @@
 "d": "06-16"
 },
 {
+"n": "Construção: Palácio das Facetas",
+"y": 1487,
+"lat": 55.75,
+"lon": 37.62,
+"k": "soc",
+"w": "pt:Palácio das Facetas",
+"p": 22
+},
+{
 "n": "Batalha de Sauchieburn",
 "y": 1488,
 "lat": 56.067,
@@ -7064,6 +10034,42 @@
 "k": "mil",
 "w": "en:Battle of Sauchieburn",
 "p": 8
+},
+{
+"n": "Construção: Catedral da Anunciação",
+"y": 1489,
+"lat": 55.75,
+"lon": 37.62,
+"k": "soc",
+"w": "pt:Catedral da Anunciação (Moscovo)",
+"p": 32
+},
+{
+"n": "Construção: Ginkaku-ji",
+"y": 1490,
+"lat": 35.03,
+"lon": 135.8,
+"k": "soc",
+"w": "pt:Ginkaku-ji",
+"p": 33
+},
+{
+"n": "Fundação: Canato da Sibéria",
+"y": 1490,
+"lat": 58.15,
+"lon": 68.52,
+"k": "pol",
+"w": "pt:Canato da Sibéria",
+"p": 64
+},
+{
+"n": "Fundação: Sultanato de Bijapur",
+"y": 1490,
+"lat": 16.82,
+"lon": 75.72,
+"k": "pol",
+"w": "pt:Sultanato de Bijapur",
+"p": 41
 },
 {
 "n": "Nascimento de Henrique VIII de Inglaterra",
@@ -7151,6 +10157,15 @@
 "p": 19
 },
 {
+"n": "Fundação: Sultanato de Achém",
+"y": 1496,
+"lat": 5.55,
+"lon": 95.32,
+"k": "pol",
+"w": "pt:Sultanato de Achém",
+"p": 41
+},
+{
 "n": "Vasco da Gama chega a Calicute",
 "y": 1498,
 "lat": 11.25,
@@ -7215,6 +10230,15 @@
 "w": "pt:Carlos V do Sacro Império Romano-Germânico",
 "p": 128,
 "d": "03-05"
+},
+{
+"n": "Fundação: Canato de Bucara",
+"y": 1500,
+"lat": 39.77,
+"lon": 64.43,
+"k": "pol",
+"w": "pt:Canato de Bucara",
+"p": 57
 },
 {
 "n": "Batalha de Cerignola",
