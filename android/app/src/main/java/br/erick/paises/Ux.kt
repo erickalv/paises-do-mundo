@@ -482,7 +482,7 @@ enum class SideTool(val label: String, val note: String) {
     CATEGORIES("Categorias", "Colorir por forma de Estado e outras"),
     COMPARE("Comparar", "Dois anos lado a lado"),
     TODAY("Hoje", "O que aconteceu neste dia, em qualquer ano"),
-    ROUTES("Viagens", "Rotas animadas: Colombo, Vasco da Gama, Magalhães, Alexandre, Marco Polo, Zheng He"),
+    ROUTES("Viagens", "Rotas animadas de grandes viagens, de Alexandre a Amundsen"),
 }
 
 @Composable
@@ -627,7 +627,7 @@ fun RoutesPanel(model: AppModel, host: GlobeHost) {
                         Spacer(Modifier.width(12.dp))
                         Column(Modifier.weight(1f)) {
                             Text(r.name, color = TextC, fontSize = Type.body, fontWeight = FontWeight.SemiBold)
-                            Text("${r.span} · ${r.pts.size} paradas", color = Muted, fontSize = Type.label)
+                            Text("${r.span} · ${r.stops.size} paradas", color = Muted, fontSize = Type.label)
                         }
                     }
                 }
@@ -640,9 +640,10 @@ fun RoutesPanel(model: AppModel, host: GlobeHost) {
 @Composable
 fun VoyageBar(model: AppModel, host: GlobeHost) {
     val r = model.voyage ?: return
-    val stop = model.voyageStop.coerceIn(0, r.pts.lastIndex)
-    val p = r.pts[stop]
-    val done = stop >= r.pts.lastIndex
+    val at = model.voyageStop.coerceIn(0, r.pts.lastIndex)
+    val stop = (r.pts.take(at + 1).count { it.name.isNotEmpty() } - 1).coerceAtLeast(0)
+    val p = r.stops[stop]
+    val done = at >= r.pts.lastIndex
     val where = (if (done) "Fim: " else "") + p.name + (p.year?.let { " · ${yearLabel(it)}" } ?: "")
     Column(Modifier.fillMaxWidth().clip(SheetShape).background(Sheet).swallow().padding(start = 16.dp, end = 10.dp, top = 8.dp, bottom = 8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
@@ -656,7 +657,7 @@ fun VoyageBar(model: AppModel, host: GlobeHost) {
         }
         // a screen reader hears the end of the voyage (every stop would talk over it); the stops stay readable on the line below
         Text(
-            "Parada ${stop + 1} de ${r.pts.size}: $where", color = TextC, fontSize = Type.body,
+            "Parada ${stop + 1} de ${r.stops.size}: $where", color = TextC, fontSize = Type.body,
             modifier = Modifier.padding(top = 4.dp, bottom = 2.dp).semantics { if (done) liveRegion = LiveRegionMode.Polite },
         )
         Text("Linhas retas entre as paradas: o percurso exato não é mostrado.", color = Muted, fontSize = Type.label)

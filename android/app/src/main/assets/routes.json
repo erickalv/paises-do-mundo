@@ -1,290 +1,5 @@
 [
  {
-  "id": "colombo",
-  "name": "Colombo, primeira viagem",
-  "y0": 1492,
-  "y1": 1493,
-  "w": "en:Voyages of Christopher Columbus",
-  "c": "#B3412E",
-  "src": "en:Voyages of Christopher Columbus (saída de Palos em 3/ago/1492; San Salvador em 12/out/1492; volta em 1493)",
-  "p": [
-   {
-    "n": "Palos de la Frontera",
-    "y": 1492,
-    "lat": 37.2283,
-    "lon": -6.8944,
-    "w": "en:Palos de la Frontera"
-   },
-   {
-    "n": "Las Palmas",
-    "y": 1492,
-    "lat": 28.1258,
-    "lon": -15.4353,
-    "w": "en:Las Palmas"
-   },
-   {
-    "n": "Ilha de San Salvador",
-    "y": 1492,
-    "lat": 24.035,
-    "lon": -74.4975,
-    "w": "en:San Salvador Island"
-   },
-   {
-    "n": "Môle-Saint-Nicolas",
-    "y": 1492,
-    "lat": 19.8047,
-    "lon": -73.375,
-    "w": "en:Môle-Saint-Nicolas"
-   },
-   {
-    "n": "La Navidad",
-    "y": 1492,
-    "lat": 19.6906,
-    "lon": -72.0158,
-    "w": "en:La Navidad"
-   },
-   {
-    "n": "Ilha de Santa Maria (Açores)",
-    "y": 1493,
-    "lat": 36.9747,
-    "lon": -25.0947,
-    "w": "en:Santa Maria Island"
-   },
-   {
-    "n": "Lisboa",
-    "y": 1493,
-    "lat": 38.7253,
-    "lon": -9.15,
-    "w": "en:Lisbon"
-   },
-   {
-    "n": "Palos de la Frontera",
-    "y": 1493,
-    "lat": 37.2283,
-    "lon": -6.8944,
-    "w": "en:Palos de la Frontera"
-   }
-  ]
- },
- {
-  "id": "gama",
-  "name": "Vasco da Gama, rumo à Índia",
-  "y0": 1497,
-  "y1": 1499,
-  "w": "en:Vasco da Gama",
-  "c": "#2E7F6B",
-  "src": "en:Vasco da Gama (Lisboa jul/1497; Calecute mai/1498; volta em 1499)",
-  "p": [
-   {
-    "n": "Lisboa",
-    "y": 1497,
-    "lat": 38.7253,
-    "lon": -9.15,
-    "w": "en:Lisbon"
-   },
-   {
-    "n": "Santiago (Cabo Verde)",
-    "y": 1497,
-    "lat": 15.0667,
-    "lon": -23.6333,
-    "w": "en:Santiago, Cape Verde"
-   },
-   {
-    "n": "Cabo da Boa Esperança",
-    "y": 1497,
-    "lat": -34.3581,
-    "lon": 18.4756,
-    "w": "en:Cape of Good Hope"
-   },
-   {
-    "n": "Mossel Bay",
-    "y": 1497,
-    "lat": -34.1833,
-    "lon": 22.1333,
-    "w": "en:Mossel Bay"
-   },
-   {
-    "n": "Ilha de Moçambique",
-    "y": 1498,
-    "lat": -15.0367,
-    "lon": 40.7328,
-    "w": "en:Island of Mozambique"
-   },
-   {
-    "n": "Mombaça",
-    "y": 1498,
-    "lat": -4.05,
-    "lon": 39.6667,
-    "w": "en:Mombasa"
-   },
-   {
-    "n": "Melinde",
-    "y": 1498,
-    "lat": -3.2236,
-    "lon": 40.13,
-    "w": "en:Malindi"
-   },
-   {
-    "n": "Calecute",
-    "y": 1498,
-    "lat": 11.2489,
-    "lon": 75.7839,
-    "w": "en:Kozhikode"
-   },
-   {
-    "n": "Melinde",
-    "y": 1499,
-    "lat": -3.2236,
-    "lon": 40.13,
-    "w": "en:Malindi"
-   },
-   {
-    "n": "Ilha de Moçambique",
-    "y": 1499,
-    "lat": -15.0367,
-    "lon": 40.7328,
-    "w": "en:Island of Mozambique"
-   },
-   {
-    "n": "Cabo da Boa Esperança",
-    "y": 1499,
-    "lat": -34.3581,
-    "lon": 18.4756,
-    "w": "en:Cape of Good Hope"
-   },
-   {
-    "n": "Santiago (Cabo Verde)",
-    "y": 1499,
-    "lat": 15.0667,
-    "lon": -23.6333,
-    "w": "en:Santiago, Cape Verde"
-   },
-   {
-    "n": "Lisboa",
-    "y": 1499,
-    "lat": 38.7253,
-    "lon": -9.15,
-    "w": "en:Lisbon"
-   }
-  ]
- },
- {
-  "id": "magalhaes",
-  "name": "Magalhães e Elcano, volta ao mundo",
-  "y0": 1519,
-  "y1": 1522,
-  "w": "en:Magellan expedition",
-  "c": "#3D6FB6",
-  "src": "en:Magellan expedition (Sanlúcar set/1519; estreito out–nov/1520; Guam mar/1521; Cebu abr/1521; volta set/1522)",
-  "p": [
-   {
-    "n": "Sanlúcar de Barrameda",
-    "y": 1519,
-    "lat": 36.7667,
-    "lon": -6.35,
-    "w": "en:Sanlúcar de Barrameda"
-   },
-   {
-    "n": "Tenerife",
-    "y": 1519,
-    "lat": 28.2686,
-    "lon": -16.6056,
-    "w": "en:Tenerife"
-   },
-   {
-    "n": "Rio de Janeiro",
-    "y": 1519,
-    "lat": -22.9111,
-    "lon": -43.2056,
-    "w": "en:Rio de Janeiro"
-   },
-   {
-    "n": "Puerto San Julián",
-    "y": 1520,
-    "lat": -49.3,
-    "lon": -67.7167,
-    "w": "en:Puerto San Julián"
-   },
-   {
-    "n": "Cabo Virgenes (entrada do estreito)",
-    "y": 1520,
-    "lat": -52.3333,
-    "lon": -68.3542,
-    "w": "en:Cape Virgenes"
-   },
-   {
-    "n": "Ilha Desolación (saída do estreito)",
-    "y": 1520,
-    "lat": -53.1,
-    "lon": -73.9,
-    "w": "en:Desolación Island"
-   },
-   {
-    "n": "Guam",
-    "y": 1521,
-    "lat": 13.5,
-    "lon": 144.8,
-    "w": "en:Guam"
-   },
-   {
-    "n": "Cebu",
-    "y": 1521,
-    "lat": 10.32,
-    "lon": 123.75,
-    "w": "en:Cebu"
-   },
-   {
-    "n": "Mactan",
-    "y": 1521,
-    "lat": 10.3,
-    "lon": 123.9667,
-    "w": "en:Mactan"
-   },
-   {
-    "n": "Brunei",
-    "y": 1521,
-    "lat": 4.5,
-    "lon": 114.6667,
-    "w": "en:Brunei"
-   },
-   {
-    "n": "Tidore",
-    "y": 1521,
-    "lat": 0.6833,
-    "lon": 127.4,
-    "w": "en:Tidore"
-   },
-   {
-    "n": "Timor",
-    "y": 1522,
-    "lat": -9.2333,
-    "lon": 124.9333,
-    "w": "en:Timor"
-   },
-   {
-    "n": "Cabo da Boa Esperança",
-    "y": 1522,
-    "lat": -34.3581,
-    "lon": 18.4756,
-    "w": "en:Cape of Good Hope"
-   },
-   {
-    "n": "Santiago (Cabo Verde)",
-    "y": 1522,
-    "lat": 15.0667,
-    "lon": -23.6333,
-    "w": "en:Santiago, Cape Verde"
-   },
-   {
-    "n": "Sanlúcar de Barrameda",
-    "y": 1522,
-    "lat": 36.7667,
-    "lon": -6.35,
-    "w": "en:Sanlúcar de Barrameda"
-   }
-  ]
- },
- {
   "id": "alexandre",
   "name": "Alexandre, o Grande: campanha na Ásia",
   "y0": -334,
@@ -295,129 +10,165 @@
   "p": [
    {
     "n": "Pela",
-    "y": -334,
     "lat": 40.7547,
     "lon": 22.521,
-    "w": "en:Pella"
+    "w": "en:Pella",
+    "y": -334
    },
    {
     "n": "Górdio",
-    "y": -333,
     "lat": 39.6504,
     "lon": 31.9782,
-    "w": "en:Gordion"
+    "w": "en:Gordion",
+    "y": -333
    },
    {
     "n": "Isso",
-    "y": -333,
     "lat": 36.7525,
     "lon": 36.1923,
-    "w": "en:Battle of Issus"
+    "w": "en:Battle of Issus",
+    "y": -333
    },
    {
     "n": "Tiro",
-    "y": -332,
     "lat": 33.2708,
     "lon": 35.1961,
-    "w": "en:Tyre, Lebanon"
+    "w": "en:Tyre, Lebanon",
+    "y": -332
    },
    {
     "n": "Gaza",
-    "y": -332,
     "lat": 31.5075,
     "lon": 34.4597,
-    "w": "en:Gaza City"
+    "w": "en:Gaza City",
+    "y": -332
    },
    {
     "n": "Alexandria",
-    "y": -331,
     "lat": 31.1975,
     "lon": 29.8925,
-    "w": "en:Alexandria"
+    "w": "en:Alexandria",
+    "y": -331
    },
    {
     "n": "Gaugamela",
-    "y": -331,
     "lat": 36.56,
     "lon": 43.44,
-    "w": "en:Battle of Gaugamela"
+    "w": "en:Battle of Gaugamela",
+    "y": -331
    },
    {
     "n": "Babilônia",
-    "y": -331,
     "lat": 32.5425,
     "lon": 44.4211,
-    "w": "en:Babylon"
+    "w": "en:Babylon",
+    "y": -331
    },
    {
     "n": "Susa",
-    "y": -331,
     "lat": 32.1906,
     "lon": 48.2578,
-    "w": "en:Susa"
+    "w": "en:Susa",
+    "y": -331
    },
    {
     "n": "Persépolis",
-    "y": -330,
     "lat": 29.935,
     "lon": 52.89,
-    "w": "en:Persepolis"
+    "w": "en:Persepolis",
+    "y": -330
    },
    {
     "n": "Ecbátana",
-    "y": -330,
     "lat": 34.7983,
     "lon": 48.5147,
-    "w": "en:Hamadan"
+    "w": "en:Hamadan",
+    "y": -330
    },
    {
     "n": "Bactra",
-    "y": -329,
     "lat": 36.7581,
     "lon": 66.8981,
-    "w": "en:Balkh"
+    "w": "en:Balkh",
+    "y": -329
    },
    {
     "n": "Samarcanda",
-    "y": -329,
     "lat": 39.6547,
     "lon": 66.9758,
-    "w": "en:Samarkand"
+    "w": "en:Samarkand",
+    "y": -329
    },
    {
     "n": "Alexandria Eschate",
-    "y": -329,
     "lat": 40.2794,
     "lon": 69.6319,
-    "w": "en:Khujand"
+    "w": "en:Khujand",
+    "y": -329
    },
    {
     "n": "Taxila",
-    "y": -326,
     "lat": 33.7458,
     "lon": 72.7875,
-    "w": "en:Taxila"
+    "w": "en:Taxila",
+    "y": -326
    },
    {
     "n": "Hidaspes",
-    "y": -326,
     "lat": 32.8278,
     "lon": 73.6389,
-    "w": "en:Battle of the Hydaspes"
+    "w": "en:Battle of the Hydaspes",
+    "y": -326
    },
    {
     "n": "Susa",
-    "y": -324,
     "lat": 32.1906,
     "lon": 48.2578,
-    "w": "en:Susa"
+    "w": "en:Susa",
+    "y": -324
    },
    {
     "n": "Babilônia",
-    "y": -323,
     "lat": 32.5425,
     "lon": 44.4211,
-    "w": "en:Babylon"
+    "w": "en:Babylon",
+    "y": -323
+   }
+  ]
+ },
+ {
+  "id": "leif",
+  "name": "Leif Eriksson, rumo à América do Norte",
+  "y0": 1000,
+  "y1": 1000,
+  "w": "en:Leif Erikson",
+  "c": "#4A6B7C",
+  "src": "en:Leif Erikson e en:Vinland (c. 1000; a identificação de Helluland, Markland e Vinland é a mais aceita, não certa)",
+  "p": [
+   {
+    "n": "Brattahlíð (Groenlândia)",
+    "lat": 61.1497,
+    "lon": -45.5147,
+    "w": "en:Qassiarsuk",
+    "y": 1000
+   },
+   {
+    "n": "Helluland (provável: Ilha de Baffin)",
+    "lat": 68,
+    "lon": -70,
+    "w": "en:Baffin Island"
+   },
+   {
+    "n": "Markland (provável: Labrador)",
+    "lat": 54,
+    "lon": -62,
+    "w": "en:Labrador"
+   },
+   {
+    "n": "Vinland (sítio nórdico de L'Anse aux Meadows)",
+    "lat": 51.5964,
+    "lon": -55.5333,
+    "w": "en:L'Anse aux Meadows"
    }
   ]
  },
@@ -432,17 +183,17 @@
   "p": [
    {
     "n": "Veneza",
-    "y": 1271,
     "lat": 45.4375,
     "lon": 12.3358,
-    "w": "en:Venice"
+    "w": "en:Venice",
+    "y": 1271
    },
    {
     "n": "Acre",
-    "y": 1271,
     "lat": 32.9278,
     "lon": 35.0817,
-    "w": "en:Acre, Israel"
+    "w": "en:Acre, Israel",
+    "y": 1271
    },
    {
     "n": "Tabriz",
@@ -476,10 +227,10 @@
    },
    {
     "n": "Shangdu",
-    "y": 1275,
     "lat": 42.358,
     "lon": 116.1852,
-    "w": "en:Shangdu"
+    "w": "en:Shangdu",
+    "y": 1275
    },
    {
     "n": "Pequim",
@@ -489,10 +240,10 @@
    },
    {
     "n": "Quanzhou",
-    "y": 1291,
     "lat": 24.8744,
     "lon": 118.6757,
-    "w": "en:Quanzhou"
+    "w": "en:Quanzhou",
+    "y": 1291
    },
    {
     "n": "Estreito de Malaca",
@@ -508,24 +259,24 @@
    },
    {
     "n": "Ormuz",
-    "y": 1293,
     "lat": 27.0675,
     "lon": 56.46,
-    "w": "en:Hormuz Island"
+    "w": "en:Hormuz Island",
+    "y": 1293
    },
    {
     "n": "Trebizonda",
-    "y": 1295,
     "lat": 41.005,
     "lon": 39.7225,
-    "w": "en:Trabzon"
+    "w": "en:Trabzon",
+    "y": 1295
    },
    {
     "n": "Veneza",
-    "y": 1295,
     "lat": 45.4375,
     "lon": 12.3358,
-    "w": "en:Venice"
+    "w": "en:Venice",
+    "y": 1295
    }
   ]
  },
@@ -540,17 +291,17 @@
   "p": [
    {
     "n": "Nanquim",
-    "y": 1405,
     "lat": 32.0608,
     "lon": 118.7789,
-    "w": "en:Nanjing"
+    "w": "en:Nanjing",
+    "y": 1405
    },
    {
     "n": "Taicang",
-    "y": 1405,
     "lat": 31.564,
     "lon": 121.174,
-    "w": "en:Taicang"
+    "w": "en:Taicang",
+    "y": 1405
    },
    {
     "n": "Quy Nhơn (Champa)",
@@ -611,6 +362,946 @@
     "lat": -3.2236,
     "lon": 40.13,
     "w": "en:Malindi"
+   }
+  ]
+ },
+ {
+  "id": "dias",
+  "name": "Bartolomeu Dias, contorna a África",
+  "y0": 1487,
+  "y1": 1488,
+  "w": "en:Bartolomeu Dias",
+  "c": "#2F6E91",
+  "src": "en:Bartolomeu Dias (saída de Lisboa em 1487; Mossel Bay em fev/1488; volta a Lisboa em dez/1488)",
+  "p": [
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1487
+   },
+   {
+    "n": "",
+    "lat": 22,
+    "lon": -18
+   },
+   {
+    "n": "",
+    "lat": 12,
+    "lon": -18
+   },
+   {
+    "n": "",
+    "lat": 0,
+    "lon": -8
+   },
+   {
+    "n": "Lüderitz",
+    "lat": -26.6458,
+    "lon": 15.1539,
+    "w": "en:Lüderitz",
+    "y": 1487
+   },
+   {
+    "n": "",
+    "lat": -37,
+    "lon": 15
+   },
+   {
+    "n": "Mossel Bay",
+    "lat": -34.1833,
+    "lon": 22.1333,
+    "w": "en:Mossel Bay",
+    "y": 1488
+   },
+   {
+    "n": "Great Fish River (ponto de retorno)",
+    "lat": -33.4928,
+    "lon": 27.1311,
+    "w": "en:Great Fish River",
+    "y": 1488
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope",
+    "y": 1488
+   },
+   {
+    "n": "",
+    "lat": 0,
+    "lon": -8
+   },
+   {
+    "n": "",
+    "lat": 14,
+    "lon": -20
+   },
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1488
+   }
+  ]
+ },
+ {
+  "id": "colombo",
+  "name": "Colombo, primeira viagem",
+  "y0": 1492,
+  "y1": 1493,
+  "w": "en:Voyages of Christopher Columbus",
+  "c": "#B3412E",
+  "src": "en:Voyages of Christopher Columbus (saída de Palos em 3/ago/1492; San Salvador em 12/out/1492; volta em 1493)",
+  "p": [
+   {
+    "n": "Palos de la Frontera",
+    "lat": 37.2283,
+    "lon": -6.8944,
+    "w": "en:Palos de la Frontera",
+    "y": 1492
+   },
+   {
+    "n": "Las Palmas",
+    "lat": 28.1258,
+    "lon": -15.4353,
+    "w": "en:Las Palmas",
+    "y": 1492
+   },
+   {
+    "n": "Ilha de San Salvador",
+    "lat": 24.035,
+    "lon": -74.4975,
+    "w": "en:San Salvador Island",
+    "y": 1492
+   },
+   {
+    "n": "Môle-Saint-Nicolas",
+    "lat": 19.8047,
+    "lon": -73.375,
+    "w": "en:Môle-Saint-Nicolas",
+    "y": 1492
+   },
+   {
+    "n": "La Navidad",
+    "lat": 19.6906,
+    "lon": -72.0158,
+    "w": "en:La Navidad",
+    "y": 1492
+   },
+   {
+    "n": "Ilha de Santa Maria (Açores)",
+    "lat": 36.9747,
+    "lon": -25.0947,
+    "w": "en:Santa Maria Island",
+    "y": 1493
+   },
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1493
+   },
+   {
+    "n": "Palos de la Frontera",
+    "lat": 37.2283,
+    "lon": -6.8944,
+    "w": "en:Palos de la Frontera",
+    "y": 1493
+   }
+  ]
+ },
+ {
+  "id": "gama",
+  "name": "Vasco da Gama, rumo à Índia",
+  "y0": 1497,
+  "y1": 1499,
+  "w": "en:Vasco da Gama",
+  "c": "#2E7F6B",
+  "src": "en:Vasco da Gama (Lisboa jul/1497; Calecute mai/1498; volta em 1499)",
+  "p": [
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1497
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde",
+    "y": 1497
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope",
+    "y": 1497
+   },
+   {
+    "n": "Mossel Bay",
+    "lat": -34.1833,
+    "lon": 22.1333,
+    "w": "en:Mossel Bay",
+    "y": 1497
+   },
+   {
+    "n": "Ilha de Moçambique",
+    "lat": -15.0367,
+    "lon": 40.7328,
+    "w": "en:Island of Mozambique",
+    "y": 1498
+   },
+   {
+    "n": "Mombaça",
+    "lat": -4.05,
+    "lon": 39.6667,
+    "w": "en:Mombasa",
+    "y": 1498
+   },
+   {
+    "n": "Melinde",
+    "lat": -3.2236,
+    "lon": 40.13,
+    "w": "en:Malindi",
+    "y": 1498
+   },
+   {
+    "n": "Calecute",
+    "lat": 11.2489,
+    "lon": 75.7839,
+    "w": "en:Kozhikode",
+    "y": 1498
+   },
+   {
+    "n": "Melinde",
+    "lat": -3.2236,
+    "lon": 40.13,
+    "w": "en:Malindi",
+    "y": 1499
+   },
+   {
+    "n": "Ilha de Moçambique",
+    "lat": -15.0367,
+    "lon": 40.7328,
+    "w": "en:Island of Mozambique",
+    "y": 1499
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope",
+    "y": 1499
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde",
+    "y": 1499
+   },
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1499
+   }
+  ]
+ },
+ {
+  "id": "cabral",
+  "name": "Cabral, do Brasil à Índia",
+  "y0": 1500,
+  "y1": 1501,
+  "w": "en:Pedro Álvares Cabral",
+  "c": "#2E8B57",
+  "src": "en:Pedro Álvares Cabral e en:Second Portuguese India Armada (saída em mar/1500; Brasil em abr/1500; Calecute em set/1500; volta em 1501)",
+  "p": [
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1500
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde",
+    "y": 1500
+   },
+   {
+    "n": "Porto Seguro",
+    "lat": -16.4333,
+    "lon": -39.0833,
+    "w": "en:Porto Seguro",
+    "y": 1500
+   },
+   {
+    "n": "",
+    "lat": -35,
+    "lon": -15
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope",
+    "y": 1500
+   },
+   {
+    "n": "",
+    "lat": -30,
+    "lon": 36
+   },
+   {
+    "n": "Ilha de Moçambique",
+    "lat": -15.0367,
+    "lon": 40.7328,
+    "w": "en:Island of Mozambique",
+    "y": 1500
+   },
+   {
+    "n": "Quíloa",
+    "lat": -8.96,
+    "lon": 39.5128,
+    "w": "en:Kilwa Kisiwani",
+    "y": 1500
+   },
+   {
+    "n": "Melinde",
+    "lat": -3.2236,
+    "lon": 40.13,
+    "w": "en:Malindi",
+    "y": 1500
+   },
+   {
+    "n": "Calecute",
+    "lat": 11.2489,
+    "lon": 75.7839,
+    "w": "en:Kozhikode",
+    "y": 1500
+   },
+   {
+    "n": "Cochim",
+    "lat": 9.9312,
+    "lon": 76.2673,
+    "w": "en:Kochi",
+    "y": 1500
+   },
+   {
+    "n": "Cananor",
+    "lat": 11.8745,
+    "lon": 75.3704,
+    "w": "en:Kannur",
+    "y": 1501
+   },
+   {
+    "n": "Ilha de Moçambique",
+    "lat": -15.0367,
+    "lon": 40.7328,
+    "w": "en:Island of Mozambique",
+    "y": 1501
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope",
+    "y": 1501
+   },
+   {
+    "n": "",
+    "lat": 0,
+    "lon": -8
+   },
+   {
+    "n": "",
+    "lat": 14,
+    "lon": -20
+   },
+   {
+    "n": "Lisboa",
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon",
+    "y": 1501
+   }
+  ]
+ },
+ {
+  "id": "magalhaes",
+  "name": "Magalhães e Elcano, volta ao mundo",
+  "y0": 1519,
+  "y1": 1522,
+  "w": "en:Magellan expedition",
+  "c": "#3D6FB6",
+  "src": "en:Magellan expedition (Sanlúcar set/1519; estreito out–nov/1520; Guam mar/1521; Cebu abr/1521; volta set/1522)",
+  "p": [
+   {
+    "n": "Sanlúcar de Barrameda",
+    "lat": 36.7667,
+    "lon": -6.35,
+    "w": "en:Sanlúcar de Barrameda",
+    "y": 1519
+   },
+   {
+    "n": "Tenerife",
+    "lat": 28.2686,
+    "lon": -16.6056,
+    "w": "en:Tenerife",
+    "y": 1519
+   },
+   {
+    "n": "Rio de Janeiro",
+    "lat": -22.9111,
+    "lon": -43.2056,
+    "w": "en:Rio de Janeiro",
+    "y": 1519
+   },
+   {
+    "n": "Puerto San Julián",
+    "lat": -49.3,
+    "lon": -67.7167,
+    "w": "en:Puerto San Julián",
+    "y": 1520
+   },
+   {
+    "n": "Cabo Virgenes (entrada do estreito)",
+    "lat": -52.3333,
+    "lon": -68.3542,
+    "w": "en:Cape Virgenes",
+    "y": 1520
+   },
+   {
+    "n": "Ilha Desolación (saída do estreito)",
+    "lat": -53.1,
+    "lon": -73.9,
+    "w": "en:Desolación Island",
+    "y": 1520
+   },
+   {
+    "n": "Guam",
+    "lat": 13.5,
+    "lon": 144.8,
+    "w": "en:Guam",
+    "y": 1521
+   },
+   {
+    "n": "Cebu",
+    "lat": 10.32,
+    "lon": 123.75,
+    "w": "en:Cebu",
+    "y": 1521
+   },
+   {
+    "n": "Mactan",
+    "lat": 10.3,
+    "lon": 123.9667,
+    "w": "en:Mactan",
+    "y": 1521
+   },
+   {
+    "n": "Brunei",
+    "lat": 4.5,
+    "lon": 114.6667,
+    "w": "en:Brunei",
+    "y": 1521
+   },
+   {
+    "n": "Tidore",
+    "lat": 0.6833,
+    "lon": 127.4,
+    "w": "en:Tidore",
+    "y": 1521
+   },
+   {
+    "n": "Timor",
+    "lat": -9.2333,
+    "lon": 124.9333,
+    "w": "en:Timor",
+    "y": 1522
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope",
+    "y": 1522
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde",
+    "y": 1522
+   },
+   {
+    "n": "Sanlúcar de Barrameda",
+    "lat": 36.7667,
+    "lon": -6.35,
+    "w": "en:Sanlúcar de Barrameda",
+    "y": 1522
+   }
+  ]
+ },
+ {
+  "id": "cook1",
+  "name": "James Cook, primeira viagem",
+  "y0": 1768,
+  "y1": 1771,
+  "w": "en:First voyage of James Cook",
+  "c": "#1F4E79",
+  "src": "en:First voyage of James Cook (Plymouth ago/1768; Taiti 1769; Botany Bay abr/1770; volta jul/1771)",
+  "p": [
+   {
+    "n": "Plymouth",
+    "lat": 50.3714,
+    "lon": -4.1422,
+    "w": "en:Plymouth",
+    "y": 1768
+   },
+   {
+    "n": "Madeira",
+    "lat": 32.75,
+    "lon": -17,
+    "w": "en:Madeira",
+    "y": 1768
+   },
+   {
+    "n": "Rio de Janeiro",
+    "lat": -22.9111,
+    "lon": -43.2056,
+    "w": "en:Rio de Janeiro",
+    "y": 1768
+   },
+   {
+    "n": "Cabo Horn",
+    "lat": -55.98,
+    "lon": -67.2892,
+    "w": "en:Cape Horn",
+    "y": 1769
+   },
+   {
+    "n": "Taiti",
+    "lat": -17.6667,
+    "lon": -149.4167,
+    "w": "en:Tahiti",
+    "y": 1769
+   },
+   {
+    "n": "Nova Zelândia (Poverty Bay)",
+    "lat": -38.72,
+    "lon": 177.99,
+    "w": "en:Poverty Bay",
+    "y": 1769
+   },
+   {
+    "n": "Botany Bay",
+    "lat": -33.9997,
+    "lon": 151.2331,
+    "w": "en:Botany Bay",
+    "y": 1770
+   },
+   {
+    "n": "Cooktown",
+    "lat": -15.4722,
+    "lon": 145.2522,
+    "w": "en:Cooktown, Queensland",
+    "y": 1770
+   },
+   {
+    "n": "",
+    "lat": -10.5,
+    "lon": 142.5
+   },
+   {
+    "n": "Batávia (Jacarta)",
+    "lat": -6.18,
+    "lon": 106.83,
+    "w": "en:Jakarta",
+    "y": 1770
+   },
+   {
+    "n": "Cidade do Cabo",
+    "lat": -33.9253,
+    "lon": 18.4239,
+    "w": "en:Cape Town",
+    "y": 1771
+   },
+   {
+    "n": "Santa Helena",
+    "lat": -15.965,
+    "lon": -5.715,
+    "w": "en:Saint Helena",
+    "y": 1771
+   },
+   {
+    "n": "",
+    "lat": 30,
+    "lon": -30
+   },
+   {
+    "n": "Deal (Inglaterra)",
+    "lat": 51.2226,
+    "lon": 1.4006,
+    "w": "en:Deal, Kent",
+    "y": 1771
+   }
+  ]
+ },
+ {
+  "id": "cook2",
+  "name": "James Cook, segunda viagem",
+  "y0": 1772,
+  "y1": 1775,
+  "w": "en:Second voyage of James Cook",
+  "c": "#6B4E9B",
+  "src": "en:Second voyage of James Cook (Plymouth jul/1772; primeira travessia do Círculo Polar Antártico em jan/1773; volta jul/1775)",
+  "p": [
+   {
+    "n": "Plymouth",
+    "lat": 50.3714,
+    "lon": -4.1422,
+    "w": "en:Plymouth",
+    "y": 1772
+   },
+   {
+    "n": "",
+    "lat": 10,
+    "lon": -20
+   },
+   {
+    "n": "Cidade do Cabo",
+    "lat": -33.9253,
+    "lon": 18.4239,
+    "w": "en:Cape Town",
+    "y": 1772
+   },
+   {
+    "n": "",
+    "lat": -66,
+    "lon": 40
+   },
+   {
+    "n": "",
+    "lat": -55,
+    "lon": 110
+   },
+   {
+    "n": "Dusky Sound (Nova Zelândia)",
+    "lat": -45.7492,
+    "lon": 166.7866,
+    "w": "en:Dusky Sound",
+    "y": 1773
+   },
+   {
+    "n": "Taiti",
+    "lat": -17.6667,
+    "lon": -149.4167,
+    "w": "en:Tahiti",
+    "y": 1773
+   },
+   {
+    "n": "Tongatapu",
+    "lat": -21.2114,
+    "lon": -175.1531,
+    "w": "en:Tongatapu",
+    "y": 1773
+   },
+   {
+    "n": "",
+    "lat": -42,
+    "lon": 178
+   },
+   {
+    "n": "",
+    "lat": -68,
+    "lon": -120
+   },
+   {
+    "n": "Ilha de Páscoa",
+    "lat": -27.12,
+    "lon": -109.35,
+    "w": "en:Easter Island",
+    "y": 1774
+   },
+   {
+    "n": "Ilhas Marquesas",
+    "lat": -8.9,
+    "lon": -139.6,
+    "w": "en:Marquesas Islands",
+    "y": 1774
+   },
+   {
+    "n": "Taiti",
+    "lat": -17.6667,
+    "lon": -149.4167,
+    "w": "en:Tahiti",
+    "y": 1774
+   },
+   {
+    "n": "Vanuatu",
+    "lat": -17,
+    "lon": 168,
+    "w": "en:Vanuatu",
+    "y": 1774
+   },
+   {
+    "n": "Nova Caledônia",
+    "lat": -21.25,
+    "lon": 165.3,
+    "w": "en:New Caledonia",
+    "y": 1774
+   },
+   {
+    "n": "",
+    "lat": -45,
+    "lon": 178
+   },
+   {
+    "n": "",
+    "lat": -55,
+    "lon": -120
+   },
+   {
+    "n": "Cabo Horn",
+    "lat": -55.98,
+    "lon": -67.2892,
+    "w": "en:Cape Horn",
+    "y": 1774
+   },
+   {
+    "n": "Geórgia do Sul",
+    "lat": -54.4,
+    "lon": -36.7,
+    "w": "en:South Georgia",
+    "y": 1775
+   },
+   {
+    "n": "Cidade do Cabo",
+    "lat": -33.9253,
+    "lon": 18.4239,
+    "w": "en:Cape Town",
+    "y": 1775
+   },
+   {
+    "n": "",
+    "lat": 20,
+    "lon": -30
+   },
+   {
+    "n": "Spithead (Inglaterra)",
+    "lat": 50.7514,
+    "lon": -1.1367,
+    "w": "en:Spithead",
+    "y": 1775
+   }
+  ]
+ },
+ {
+  "id": "cook3",
+  "name": "James Cook, terceira viagem",
+  "y0": 1776,
+  "y1": 1779,
+  "w": "en:Third voyage of James Cook",
+  "c": "#8C3B3B",
+  "src": "en:Third voyage of James Cook (Plymouth jul/1776; Havaí 1778; Estreito de Bering 1778; Cook morre em Kealakekua em fev/1779)",
+  "p": [
+   {
+    "n": "Plymouth",
+    "lat": 50.3714,
+    "lon": -4.1422,
+    "w": "en:Plymouth",
+    "y": 1776
+   },
+   {
+    "n": "",
+    "lat": 0,
+    "lon": -25
+   },
+   {
+    "n": "Cidade do Cabo",
+    "lat": -33.9253,
+    "lon": 18.4239,
+    "w": "en:Cape Town",
+    "y": 1776
+   },
+   {
+    "n": "Ilhas Kerguelen",
+    "lat": -49.25,
+    "lon": 69.15,
+    "w": "en:Kerguelen Islands",
+    "y": 1776
+   },
+   {
+    "n": "Adventure Bay (Tasmânia)",
+    "lat": -43.3667,
+    "lon": 147.3333,
+    "w": "en:Adventure Bay, Tasmania",
+    "y": 1777
+   },
+   {
+    "n": "Queen Charlotte Sound",
+    "lat": -41.25,
+    "lon": 174.0159,
+    "w": "en:Queen Charlotte Sound / Tōtaranui",
+    "y": 1777
+   },
+   {
+    "n": "Tongatapu",
+    "lat": -21.2114,
+    "lon": -175.1531,
+    "w": "en:Tongatapu",
+    "y": 1777
+   },
+   {
+    "n": "Taiti",
+    "lat": -17.6667,
+    "lon": -149.4167,
+    "w": "en:Tahiti",
+    "y": 1777
+   },
+   {
+    "n": "Kauai (Havaí)",
+    "lat": 22.07,
+    "lon": -159.4975,
+    "w": "en:Kauaʻi",
+    "y": 1778
+   },
+   {
+    "n": "Nootka Sound",
+    "lat": 49.6833,
+    "lon": -126.55,
+    "w": "en:Nootka Sound",
+    "y": 1778
+   },
+   {
+    "n": "",
+    "lat": 52,
+    "lon": -170
+   },
+   {
+    "n": "Estreito de Bering",
+    "lat": 65.75,
+    "lon": -168.9769,
+    "w": "en:Bering Strait",
+    "y": 1778
+   },
+   {
+    "n": "",
+    "lat": 52,
+    "lon": -170
+   },
+   {
+    "n": "Baía de Kealakekua",
+    "lat": 19.476,
+    "lon": -155.927,
+    "w": "en:Kealakekua Bay",
+    "y": 1779
+   }
+  ]
+ },
+ {
+  "id": "amundsen",
+  "name": "Amundsen, até o Polo Sul",
+  "y0": 1910,
+  "y1": 1912,
+  "w": "en:Amundsen's South Pole expedition",
+  "c": "#3B7F8C",
+  "src": "en:Amundsen's South Pole expedition (Funchal set/1910; Baía das Baleias jan/1911; Polo Sul 14/dez/1911; Hobart mar/1912)",
+  "p": [
+   {
+    "n": "Oslo (então Christiania)",
+    "lat": 59.9133,
+    "lon": 10.7389,
+    "w": "en:Oslo",
+    "y": 1910
+   },
+   {
+    "n": "",
+    "lat": 57,
+    "lon": 3
+   },
+   {
+    "n": "",
+    "lat": 49,
+    "lon": -8
+   },
+   {
+    "n": "Funchal (Madeira)",
+    "lat": 32.65,
+    "lon": -16.9167,
+    "w": "en:Funchal",
+    "y": 1910
+   },
+   {
+    "n": "",
+    "lat": 0,
+    "lon": -28
+   },
+   {
+    "n": "",
+    "lat": -35,
+    "lon": -20
+   },
+   {
+    "n": "",
+    "lat": -48,
+    "lon": 20
+   },
+   {
+    "n": "",
+    "lat": -55,
+    "lon": 90
+   },
+   {
+    "n": "",
+    "lat": -62,
+    "lon": 160
+   },
+   {
+    "n": "Baía das Baleias (base Framheim)",
+    "lat": -78.5,
+    "lon": -164.3333,
+    "w": "en:Bay of Whales",
+    "y": 1911
+   },
+   {
+    "n": "Polo Sul",
+    "lat": -90,
+    "lon": 0,
+    "w": "en:South Pole",
+    "y": 1911
+   },
+   {
+    "n": "Baía das Baleias (base Framheim)",
+    "lat": -78.5,
+    "lon": -164.3333,
+    "w": "en:Bay of Whales",
+    "y": 1912
+   },
+   {
+    "n": "",
+    "lat": -60,
+    "lon": 160
+   },
+   {
+    "n": "Hobart",
+    "lat": -42.8806,
+    "lon": 147.325,
+    "w": "en:Hobart",
+    "y": 1912
    }
   ]
  }

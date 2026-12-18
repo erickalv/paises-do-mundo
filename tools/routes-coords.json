@@ -303,5 +303,210 @@
 45.4375,
 12.3358,
 "Venice"
+],
+"Adventure Bay, Tasmania": [
+-43.3667,
+147.3333,
+"Adventure Bay, Tasmania"
+],
+"Baffin Island": [
+68,
+-70,
+"Baffin Island"
+],
+"Bay of Whales": [
+-78.5,
+-164.3333,
+"Bay of Whales"
+],
+"Bering Strait": [
+65.75,
+-168.9769,
+"Bering Strait"
+],
+"Botany Bay": [
+-33.9997,
+151.2331,
+"Botany Bay"
+],
+"Cape Horn": [
+-55.98,
+-67.2892,
+"Cape Horn"
+],
+"Cape Town": [
+-33.9253,
+18.4239,
+"Cape Town"
+],
+"Cooktown, Queensland": [
+-15.4722,
+145.2522,
+"Cooktown, Queensland"
+],
+"Deal, Kent": [
+51.2226,
+1.4006,
+"Deal, Kent"
+],
+"Dusky Sound": [
+-45.7492,
+166.7866,
+"Dusky Sound"
+],
+"Easter Island": [
+-27.12,
+-109.35,
+"Easter Island"
+],
+"Funchal": [
+32.65,
+-16.9167,
+"Funchal"
+],
+"Great Fish River": [
+-33.4928,
+27.1311,
+"Great Fish River"
+],
+"Hobart": [
+-42.8806,
+147.325,
+"Hobart"
+],
+"Jakarta": [
+-6.18,
+106.83,
+"Jakarta"
+],
+"Kannur": [
+11.8745,
+75.3704,
+"Kannur"
+],
+"Kauai": [
+22.07,
+-159.4975,
+"Kauaʻi"
+],
+"Kealakekua Bay": [
+19.476,
+-155.927,
+"Kealakekua Bay"
+],
+"Kerguelen Islands": [
+-49.25,
+69.15,
+"Kerguelen Islands"
+],
+"Kilwa Kisiwani": [
+-8.96,
+39.5128,
+"Kilwa Kisiwani"
+],
+"Kochi": [
+9.9312,
+76.2673,
+"Kochi"
+],
+"L'Anse aux Meadows": [
+51.5964,
+-55.5333,
+"L'Anse aux Meadows"
+],
+"Labrador": [
+54,
+-62,
+"Labrador"
+],
+"Lüderitz": [
+-26.6458,
+15.1539,
+"Lüderitz"
+],
+"Madeira": [
+32.75,
+-17,
+"Madeira"
+],
+"Marquesas Islands": [
+-8.9,
+-139.6,
+"Marquesas Islands"
+],
+"New Caledonia": [
+-21.25,
+165.3,
+"New Caledonia"
+],
+"Nootka Sound": [
+49.6833,
+-126.55,
+"Nootka Sound"
+],
+"Oslo": [
+59.9133,
+10.7389,
+"Oslo"
+],
+"Plymouth": [
+50.3714,
+-4.1422,
+"Plymouth"
+],
+"Porto Seguro": [
+-16.4333,
+-39.0833,
+"Porto Seguro"
+],
+"Poverty Bay": [
+-38.72,
+177.99,
+"Poverty Bay"
+],
+"Qassiarsuk": [
+61.1497,
+-45.5147,
+"Qassiarsuk"
+],
+"Queen Charlotte Sound (New Zealand)": [
+-41.25,
+174.0159,
+"Queen Charlotte Sound / Tōtaranui"
+],
+"Saint Helena": [
+-15.965,
+-5.715,
+"Saint Helena"
+],
+"South Georgia Island": [
+-54.4,
+-36.7,
+"South Georgia"
+],
+"South Pole": [
+-90,
+0,
+"South Pole"
+],
+"Spithead": [
+50.7514,
+-1.1367,
+"Spithead"
+],
+"Tahiti": [
+-17.6667,
+-149.4167,
+"Tahiti"
+],
+"Tongatapu": [
+-21.2114,
+-175.1531,
+"Tongatapu"
+],
+"Vanuatu": [
+-17,
+168,
+"Vanuatu"
 ]
 }

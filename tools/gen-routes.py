@@ -10,7 +10,45 @@ As linhas do app ligam os pontos em círculo máximo (o percurso exato entre ele
 import json, sys, time, urllib.parse, urllib.request, os
 
 # (rótulo em português, título na en.wikipedia, ano ou None)
+# VIA(lon, lat): ponto só de desenho, sem nome nem parada, para a linha reta não atravessar continentes
+def VIA(lon, lat): return (None, (lat, lon), None)
+
 ROUTES = [
+ dict(id="leif", name="Leif Eriksson, rumo à América do Norte", y0=1000, y1=1000, wiki="en:Leif Erikson", color="#4A6B7C",
+  src="en:Leif Erikson e en:Vinland (c. 1000; a identificação de Helluland, Markland e Vinland é a mais aceita, não certa)",
+  pts=[("Brattahlíð (Groenlândia)","Qassiarsuk",1000),("Helluland (provável: Ilha de Baffin)","Baffin Island",None),
+       ("Markland (provável: Labrador)","Labrador",None),("Vinland (sítio nórdico de L'Anse aux Meadows)","L'Anse aux Meadows",None)]),
+ dict(id="dias", name="Bartolomeu Dias, contorna a África", y0=1487, y1=1488, wiki="en:Bartolomeu Dias", color="#2F6E91",
+  src="en:Bartolomeu Dias (saída de Lisboa em 1487; Mossel Bay em fev/1488; volta a Lisboa em dez/1488)",
+  pts=[("Lisboa","Lisbon",1487),VIA(-18,22),VIA(-18,12),VIA(-8,0),("Lüderitz","Lüderitz",1487),VIA(15,-37),("Mossel Bay","Mossel Bay",1488),("Great Fish River (ponto de retorno)","Great Fish River",1488),
+       ("Cabo da Boa Esperança","Cape of Good Hope",1488),VIA(-8,0),VIA(-20,14),("Lisboa","Lisbon",1488)]),
+ dict(id="cabral", name="Cabral, do Brasil à Índia", y0=1500, y1=1501, wiki="en:Pedro Álvares Cabral", color="#2E8B57",
+  src="en:Pedro Álvares Cabral e en:Second Portuguese India Armada (saída em mar/1500; Brasil em abr/1500; Calecute em set/1500; volta em 1501)",
+  pts=[("Lisboa","Lisbon",1500),("Santiago (Cabo Verde)","Santiago, Cape Verde",1500),("Porto Seguro","Porto Seguro",1500),
+       VIA(-15,-35),("Cabo da Boa Esperança","Cape of Good Hope",1500),VIA(36,-30),("Ilha de Moçambique","Mozambique Island",1500),("Quíloa","Kilwa Kisiwani",1500),
+       ("Melinde","Malindi",1500),("Calecute","Kozhikode",1500),("Cochim","Kochi",1500),("Cananor","Kannur",1501),
+       ("Ilha de Moçambique","Mozambique Island",1501),("Cabo da Boa Esperança","Cape of Good Hope",1501),VIA(-8,0),VIA(-20,14),("Lisboa","Lisbon",1501)]),
+ dict(id="cook1", name="James Cook, primeira viagem", y0=1768, y1=1771, wiki="en:First voyage of James Cook", color="#1F4E79",
+  src="en:First voyage of James Cook (Plymouth ago/1768; Taiti 1769; Botany Bay abr/1770; volta jul/1771)",
+  pts=[("Plymouth","Plymouth",1768),("Madeira","Madeira",1768),("Rio de Janeiro","Rio de Janeiro",1768),("Cabo Horn","Cape Horn",1769),
+       ("Taiti","Tahiti",1769),("Nova Zelândia (Poverty Bay)","Poverty Bay",1769),("Botany Bay","Botany Bay",1770),("Cooktown","Cooktown, Queensland",1770),
+       VIA(142.5,-10.5),("Batávia (Jacarta)","Jakarta",1770),("Cidade do Cabo","Cape Town",1771),("Santa Helena","Saint Helena",1771),VIA(-30,30),("Deal (Inglaterra)","Deal, Kent",1771)]),
+ dict(id="cook2", name="James Cook, segunda viagem", y0=1772, y1=1775, wiki="en:Second voyage of James Cook", color="#6B4E9B",
+  src="en:Second voyage of James Cook (Plymouth jul/1772; primeira travessia do Círculo Polar Antártico em jan/1773; volta jul/1775)",
+  pts=[("Plymouth","Plymouth",1772),VIA(-20,10),("Cidade do Cabo","Cape Town",1772),VIA(40,-66),VIA(110,-55),("Dusky Sound (Nova Zelândia)","Dusky Sound",1773),
+       ("Taiti","Tahiti",1773),("Tongatapu","Tongatapu",1773),VIA(178,-42),VIA(-120,-68),("Ilha de Páscoa","Easter Island",1774),("Ilhas Marquesas","Marquesas Islands",1774),
+       ("Taiti","Tahiti",1774),("Vanuatu","Vanuatu",1774),("Nova Caledônia","New Caledonia",1774),VIA(178,-45),VIA(-120,-55),("Cabo Horn","Cape Horn",1774),
+       ("Geórgia do Sul","South Georgia Island",1775),("Cidade do Cabo","Cape Town",1775),VIA(-30,20),("Spithead (Inglaterra)","Spithead",1775)]),
+ dict(id="cook3", name="James Cook, terceira viagem", y0=1776, y1=1779, wiki="en:Third voyage of James Cook", color="#8C3B3B",
+  src="en:Third voyage of James Cook (Plymouth jul/1776; Havaí 1778; Estreito de Bering 1778; Cook morre em Kealakekua em fev/1779)",
+  pts=[("Plymouth","Plymouth",1776),VIA(-25,0),("Cidade do Cabo","Cape Town",1776),("Ilhas Kerguelen","Kerguelen Islands",1776),
+       ("Adventure Bay (Tasmânia)","Adventure Bay, Tasmania",1777),("Queen Charlotte Sound","Queen Charlotte Sound (New Zealand)",1777),
+       ("Tongatapu","Tongatapu",1777),("Taiti","Tahiti",1777),("Kauai (Havaí)","Kauai",1778),("Nootka Sound","Nootka Sound",1778),
+       VIA(-170,52),("Estreito de Bering","Bering Strait",1778),VIA(-170,52),("Baía de Kealakekua","Kealakekua Bay",1779)]),
+ dict(id="amundsen", name="Amundsen, até o Polo Sul", y0=1910, y1=1912, wiki="en:Amundsen's South Pole expedition", color="#3B7F8C",
+  src="en:Amundsen's South Pole expedition (Funchal set/1910; Baía das Baleias jan/1911; Polo Sul 14/dez/1911; Hobart mar/1912)",
+  pts=[("Oslo (então Christiania)","Oslo",1910),VIA(3,57),VIA(-8,49),("Funchal (Madeira)","Funchal",1910),VIA(-28,0),VIA(-20,-35),VIA(20,-48),VIA(90,-55),VIA(160,-62),
+       ("Baía das Baleias (base Framheim)","Bay of Whales",1911),("Polo Sul","South Pole",1911),("Baía das Baleias (base Framheim)","Bay of Whales",1912),VIA(160,-60),("Hobart","Hobart",1912)]),
  dict(id="colombo", name="Colombo, primeira viagem", y0=1492, y1=1493, wiki="en:Voyages of Christopher Columbus", color="#B3412E",
   src="en:Voyages of Christopher Columbus (saída de Palos em 3/ago/1492; San Salvador em 12/out/1492; volta em 1493)",
   pts=[("Palos de la Frontera","Palos de la Frontera",1492),("Las Palmas","Las Palmas de Gran Canaria",1492),
@@ -74,16 +112,21 @@ def fetch(titles):
     return out
 
 cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
-need = sorted({t for r in ROUTES for _, t, _ in r["pts"] if t not in cache})
+need = sorted({t for r in ROUTES for n, t, _ in r["pts"] if n and t not in cache})
 if need:
     for t, v in fetch(need).items(): cache[t] = v
     json.dump(cache, open(CACHE, "w"), ensure_ascii=False, indent=0)
-bad = [t for t in {t for r in ROUTES for _, t, _ in r["pts"]} if not cache.get(t)]
+bad = [t for t in {t for r in ROUTES for n, t, _ in r["pts"] if n} if not cache.get(t)]
 if bad: sys.exit("sem coordenada na en.wikipedia: %s" % bad)
 
+def point(n, t, y):
+    if not n: return dict(n="", lat=t[0], lon=t[1])
+    d = dict(n=n, lat=cache[t][0], lon=cache[t][1], w="en:" + cache[t][2])
+    if y is not None: d["y"] = y
+    return d
+
 res = []
-for r in ROUTES:
-    res.append(dict(id=r["id"], name=r["name"], y0=r["y0"], y1=r["y1"], w=r["wiki"], c=r["color"], src=r["src"],
-        p=[dict(n=n, y=y, lat=cache[t][0], lon=cache[t][1], w="en:" + cache[t][2]) if y is not None else dict(n=n, lat=cache[t][0], lon=cache[t][1], w="en:" + cache[t][2]) for n, t, y in r["pts"]]))
+for r in sorted(ROUTES, key=lambda r: r["y0"]):
+    res.append(dict(id=r["id"], name=r["name"], y0=r["y0"], y1=r["y1"], w=r["wiki"], c=r["color"], src=r["src"], p=[point(*q) for q in r["pts"]]))
 json.dump(res, open(OUT, "w"), ensure_ascii=False, indent=1)
-print("rotas:", len(res), "pontos:", sum(len(r["p"]) for r in res))
+print("rotas:", len(res), "paradas:", sum(1 for r in res for p in r["p"] if p["n"]))

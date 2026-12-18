@@ -16,6 +16,8 @@ class VoyageRoute(
     val id: String, val name: String, val y0: Int, val y1: Int, val wiki: String?, val color: Int, val source: String,
     val pts: List<VoyagePoint>,
 ) {
+    /** the named places; a point without a name only bends the line so it does not cross a continent */
+    val stops: List<VoyagePoint> = pts.filter { it.name.isNotEmpty() }
     val span: String get() = if (y0 == y1) yearLabel(y0) else "${yearLabel(y0)}–${yearLabel(y1)}"
 }
 

@@ -739,6 +739,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         vText.color = ui.label; vTextHalo.color = ui.halo
         for (i in 0..reached) {
             val p = run.route.pts[i]
+            if (p.name.isEmpty()) continue
             cam.project(p.lon, p.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
