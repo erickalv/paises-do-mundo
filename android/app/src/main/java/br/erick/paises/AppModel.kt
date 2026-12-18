@@ -372,7 +372,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val stop = rulerItems[rulerIndex(year)].takeIf { it.last > it.first && year in it }
             val span = stop ?: (year - EVENT_SPAN + 1)..year
             eventCache = allEvents.filter { it.year in span && it.kind !in hiddenKinds }
-                .map { it.at(if (stop != null) true else it.year == year) }
+                .map { it.at(recent = stop != null || it.year == year, chosen = stop == null && it.year == year) }
                 .sortedWith(compareByDescending<HistEvent> { it.recent }.thenByDescending { it.prio }.thenByDescending { it.year })
                 .take(MAX_EVENTS)
         }

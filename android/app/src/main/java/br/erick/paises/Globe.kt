@@ -125,14 +125,21 @@ class HistEvent(
     val kind: String = "", val wiki: String? = null, val place: String? = null, val prio: Int = 0,
     /** day of the year as month * 100 + day (0 = not known) */
     val day: Int = 0,
+    /** it is of the very year on the ruler (on a stop of many years every event is [recent], but none of them is this) */
+    val chosen: Boolean = false,
 ) {
-    fun at(recent: Boolean) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day)
+    fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
 }
 
 /** by level of detail (0 few ... 4 all): fewest Wikipedias an event needs at zoom 1; zooming in divides it, so the closer the view the more events show */
 val EVENT_MIN_PRIO = intArrayOf(60, 40, 25, 12, 0)
 val EVENT_DETAIL_NAMES = arrayOf("Poucos", "Alguns", "Médios", "Muitos", "Todos")
+/** the same ruler for the cities and the ancient places: the zoom from which they show, by level of detail */
+private val CITY_MIN_ZOOM = doubleArrayOf(2.0, 1.4, 0.0, 0.0, 0.0)
+private val PLACE_MIN_ZOOM = doubleArrayOf(3.0, 2.4, 1.8, 1.3, 0.0)
 
+/** places an event text tries, in order: side of the point (1 right, -1 left, 0 centred) and rows of 17 dp under (+) or over (-) it */
+private val EVENT_SPOTS = listOf(1 to 0, 0 to 1, 0 to -1, -1 to 0, 1 to 1, -1 to 1, 1 to -1, -1 to -1, 0 to 2, 0 to -2)
 /** types of events: code to (name, colour) */
 val EVENT_KINDS = linkedMapOf(
     "pol" to ("Político" to 0xFF3D8BD4.toInt()),
@@ -778,22 +785,48 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         return right <= width && hypot(right - cam.cx, y - cam.cy) <= cam.r + 12 * d
     }
 
-    private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>) {
+    private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>, solid: ArrayList<FloatArray>) {
         val cam = host.cam
         val minPrio = EVENT_MIN_PRIO[(host.listener?.eventDetail() ?: 3).coerceIn(0, 4)] / cam.zoom.coerceAtLeast(1.0)
         for (e in events) {   // already in order of importance (the chosen year first)
-            if (e.prio < minPrio) continue
+            // what happened in the chosen year shows from farther: a third of the bar (the independence of a country, say)
+            if (e.prio < (if (e.chosen) minPrio / 3 else minPrio)) continue
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
             if (x < 0 || x > width || y < 0 || y > height) continue
             val label = "${yearLabel(e.year)} · ${e.name}"
             val tp = if (e.recent) evText else evTextOld
-            val box = floatArrayOf(x - 8 * d, y - 9 * d, x + 13 * d + tp.measureText(label), y + 9 * d)
-            if (!onGlobe(box[2], y)) continue
-            if (box[2] > width - 76 * d && y < 440 * d) continue   // would slide under the buttons at the side of the globe
-            if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
-            placed += box
+            val tw = tp.measureText(label)
+            // the text goes beside the point; an important event whose place is taken (a territory name, say) also tries under,
+            // over and to the left of it, so it is not lost at a far zoom. One of the chosen year keeps its point even over a
+            // territory name (not over a card or another event), and if no place is left for the text the point alone stays, to be tapped
+            val important = e.chosen || e.prio >= 25
+            val dot = floatArrayOf(x - 8 * d, y - 8 * d, x + 8 * d, y + 8 * d)
+            fun taken(r: FloatArray, by: List<FloatArray> = placed) = by.any { p -> r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1] }
+            var tx = 0f; var cy = 0f
+            var box: FloatArray? = null
+            var text = false
+            if (taken(dot, if (e.chosen) solid else placed)) continue
+            for (k in 0 until if (important) EVENT_SPOTS.size else 1) {
+                val (side, rows) = EVENT_SPOTS[k]
+                val cx = when (side) { 1 -> x + 11 * d; -1 -> x - 11 * d - tw; else -> x - tw / 2 }
+                val my = y + rows * 17 * d
+                val txt = floatArrayOf(cx - 2 * d, my - 9 * d, cx + tw + 2 * d, my + 9 * d)
+                val b = floatArrayOf(min(dot[0], txt[0]), min(dot[1], txt[1]), max(dot[2], txt[2]), max(dot[3], txt[3]))
+                if (b[0] < 0 || b[1] < 0 || b[3] > height || !onGlobe(cx, my) || !onGlobe(cx + tw, my)) continue
+                if (b[2] > width - 76 * d && b[1] < 440 * d) continue   // would slide under the buttons at the side of the globe
+                // only the dot and the text themselves count against the others, not the empty corner between them
+                if (taken(txt)) continue
+                placed += txt; solid += txt
+                tx = cx; cy = my; box = txt; text = true
+                break
+            }
+            if (box == null) {
+                if (!e.chosen || !onGlobe(dot[2], y) || (dot[2] > width - 76 * d && dot[1] < 440 * d)) continue
+                box = dot
+            }
+            placed += dot; solid += dot
             val r = 6.5f * d
             val col = (EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")).second
             canvas.drawCircle(x, y, r + 1.2f * d, cityRing)
@@ -802,9 +835,11 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             evFill.color = if (e.recent) col else Color.argb(170, Color.red(col), Color.green(col), Color.blue(col))
             canvas.drawCircle(x, y, r - 1.6f * d, evFill)
             canvas.drawCircle(x, y, 1.8f * d, evRing)
-            eventHits += RectF(box[0] - 6 * d, box[1] - 6 * d, box[2] + 4 * d, box[3] + 6 * d) to e
-            val tx = x + 11 * d; val ty = y - (tp.descent() + tp.ascent()) / 2
-            canvas.drawText(label, tx, ty, cityHalo.apply { textSize = tp.textSize; typeface = tp.typeface }); canvas.drawText(label, tx, ty, tp)
+            // the point and the text are tapped apart: the corner between them may hold another event
+            eventHits += RectF(x - 14 * d, y - 14 * d, x + 14 * d, y + 14 * d) to e
+            if (text) eventHits += RectF(box[0] - 2 * d, box[1] - 5 * d, box[2] + 4 * d, box[3] + 5 * d) to e
+            val ty = cy - (tp.descent() + tp.ascent()) / 2
+            if (text) { canvas.drawText(label, tx, ty, cityHalo.apply { textSize = tp.textSize; typeface = tp.typeface }); canvas.drawText(label, tx, ty, tp) }
         }
         cityHalo.textSize = cityText.textSize; cityHalo.typeface = cityText.typeface
     }
@@ -812,8 +847,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     /** cities of the History layer: a dot, the name and the year of founding, skipped where a label already is */
     private fun drawCities(canvas: Canvas, cities: List<City>, placed: ArrayList<FloatArray>) {
         val cam = host.cam
+        val level = (host.listener?.eventDetail() ?: 3).coerceIn(0, 4)
         for (c in cities) {
-            if (c.place && cam.zoom < 2.0) continue   // ancient places (Pleiades) only show when zoomed in
+            if (cam.zoom < (if (c.place) PLACE_MIN_ZOOM else CITY_MIN_ZOOM)[level]) continue
             cam.project(c.lon, c.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
@@ -1058,9 +1094,13 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
+        val territoryNames = placed.size
         if (mode == 2 && l.hasVoyage()) host.voyage?.let { drawVoyageStops(canvas, it, placed) }
         drawLeaders(canvas, leaders, placed, l.leaderPhotos())
-        drawEvents(canvas, events, placed)
+        // what no event point may cover: the open info box, the voyage stops, the ruler cards
+        val solid = ArrayList<FloatArray>(placed.subList(territoryNames, placed.size))
+        for (r in panelHits) solid += floatArrayOf(r.left, r.top, r.right, r.bottom)
+        drawEvents(canvas, events, placed, solid)
         drawCities(canvas, cities, placed)
     }
 

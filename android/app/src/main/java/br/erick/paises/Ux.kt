@@ -363,16 +363,19 @@ fun LayersBar(model: AppModel) {
             Layer("Líderes", model.showLeaders, ::person) { model.toggleLeaders() }
             Layer("Bandeiras", model.histFlags, ::pennant) { model.toggleHistFlags() }
         }
-        if (model.showEvents) {
+        if (model.showEvents || model.showCities || model.showPlaces) {
             Spacer(Modifier.height(10.dp))
             Row(Modifier.fillMaxWidth().padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text("Eventos: ${EVENT_DETAIL_NAMES[model.eventDetail]}", color = TextC, fontSize = Type.caption, modifier = Modifier.width(110.dp))
+                Text("Detalhe: ${EVENT_DETAIL_NAMES[model.eventDetail]}", color = TextC, fontSize = Type.caption, modifier = Modifier.width(110.dp))
                 Slider(
                     value = model.eventDetail.toFloat(), onValueChange = { model.chooseEventDetail(Math.round(it)) },
-                    valueRange = 0f..4f, steps = 3, modifier = Modifier.weight(1f).semantics { contentDescription = "Nível de detalhe dos eventos"; stateDescription = EVENT_DETAIL_NAMES[model.eventDetail] },
+                    valueRange = 0f..4f, steps = 3, modifier = Modifier.weight(1f).semantics { contentDescription = "Nível de detalhe de eventos, cidades e lugares"; stateDescription = EVENT_DETAIL_NAMES[model.eventDetail] },
                     colors = SliderDefaults.colors(thumbColor = Gold, activeTrackColor = Gold),
                 )
             }
+        }
+        if (model.showEvents) {
+            Spacer(Modifier.height(4.dp))
             // which kinds of event show: one chip per kind
             LazyRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 items(EVENT_KINDS.entries.toList()) { (k, v) ->

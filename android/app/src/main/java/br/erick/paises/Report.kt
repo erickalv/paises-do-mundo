@@ -276,6 +276,8 @@ fun reportContext(model: AppModel, host: GlobeHost, ctx: Context): String = buil
             add("tema ${ui.name}")
             if (model.showCities) add("cidades")
             if (model.showEvents) add("eventos")
+            if (model.showPlaces) add("lugares")
+            add("detalhe ${EVENT_DETAIL_NAMES[model.eventDetail]}")
             add(if (model.histLabels) "rótulos ligados" else "rótulos desligados")
         }
         appendLine("- Camadas: ${on.joinToString(", ")}")
