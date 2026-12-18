@@ -332,6 +332,8 @@ F.tuva41 = svg(`<rect width="640" height="480" fill="#D52B1E"/><text x="40" y="1
 F.tuva43 = svg(`<rect width="640" height="480" fill="#D52B1E"/><text x="40" y="130" font-family="DejaVu Sans" font-weight="bold" font-size="110" fill="#FFD700">ТАР</text>`);
 // Catar 1936–49: grená com faixa branca serrilhada (sem os losangos e o nome)
 F.qa36 = svg(`<rect width="640" height="480" fill="#8A1538"/><path d="M0 0H200${Array.from({length: 9}, (_, i) => `L270 ${(i + 0.5) * 480 / 9}L200 ${(i + 1) * 480 / 9}`).join("")}H0Z" fill="#fff"/>`);
+// Emirado de Jabal Shammar / Hail 1836–1921: vermelha com crescente e estrela de oito pontas amarelos (Commons "Flag of the Emirate of Ha'il", item da Wikidata Q5362837)
+F.hail = svg(`<g transform="scale(0.8828 0.96)"><defs><path id="hs" d="m 0,-75 -30,80 h 60 z" fill="#f8c420"/></defs><rect width="725" height="500" fill="#e30a17"/><circle cx="320" cy="250" r="220" fill="#f8c420"/><circle cx="360" cy="250" r="210" fill="#e30a17"/><g transform="translate(590,120)"><use xlink:href="#hs" transform="rotate(0)"/><use xlink:href="#hs" transform="rotate(45)"/><use xlink:href="#hs" transform="rotate(90)"/><use xlink:href="#hs" transform="rotate(135)"/><use xlink:href="#hs" transform="rotate(180)"/><use xlink:href="#hs" transform="rotate(225)"/><use xlink:href="#hs" transform="rotate(270)"/><use xlink:href="#hs" transform="rotate(315)"/></g></g>`);
 // Finlândia dez/1917–mai/1918: vermelha com leão dourado (leão simplificado, desenho aproximado)
 {
   const lion = inner("lk");
