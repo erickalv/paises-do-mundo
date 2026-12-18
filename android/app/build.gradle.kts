@@ -29,7 +29,7 @@ android {
         applicationId = "br.erick.paises"
         minSdk = 26
         targetSdk = 35
-        versionCode = buildNumber
+        versionCode = 10000 + buildNumber   // above the local test builds once installed on the phone (up to 9003), so the CI APK installs over them
         versionName = "1.0.$buildNumber"
     }
 
