@@ -21,6 +21,7 @@ INC|1438|1471|Pachacuti|Sapa Inca
 INC|1471|1493|Túpac Inca Yupanqui|Sapa Inca
 INC|1493|1527|Huayna Cápac|Sapa Inca
 INC|1527|1532|Huáscar|Sapa Inca
+INC|1532|1533|Atahualpa|Sapa Inca
 MAR|1720-04-17|1740-04-28|Baji Rao I|Peshwa
 MAR|1740-08|1761-06-23|Balaji Baji Rao (Nana Saheb)|Peshwa
 MAR|1761-06-23|1772-11-18|Madhavrao I|Peshwa

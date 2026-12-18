@@ -157,6 +157,7 @@ HAN|Eleitorado de Hanôver( e Principado de Lüneburg)?|1692|1805
 HAN|Reino de Hanôver|1814|1865
 NAV|Reino de Navarra|800|1511
 INC|Império Inca|800|1531
+INC|Império Inca \(disputado; invasão espanhola\)|1532|1532
 MAR|Confederação Maratha|1740|1816
 ZUL|Reino Zulu|1820|1874
 DUR|Império Durrani|1747|1822
