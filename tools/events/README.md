@@ -20,5 +20,5 @@ pandemia Q12184 (15), erupção Q7692360 (25), ciclone Q8092 (30).
 ## Batalhas do HCED (17/dez/2026)
 +515 eventos "mil" (events.json: 1268 -> 1783). Fonte: HCED (Harvard Dataverse, doi:10.7910/DVN/6ZFC0V, CC0) casada com Wikidata (batalhas com >=8 Wikipedias, consulta em wd-batalhas-query.py, CC0): mesmo nome (en), ano +-1 ano e <=1,5 grau; só entram as com artigo na Wikipedia em português; sem duplicar eventos "mil" a <1 grau e +-1 ano. Faltam ~100 itens que levaram 429 na busca de títulos e batalhas sem página em pt.
 
-## Marcos nacionais do Brasil (18/dez)
-Eventos do Brasil (colônia, império, república) foram conferidos pelo título do artigo na pt.wikipedia (Wikidata) e as datas pelas páginas. Como o número de Wikipedias subavalia marcos nacionais, os 19 maiores (descobrimento, Inconfidência, Independência, República, Lei Áurea...) têm p mínimo 45 e os demais p mínimo 25.
+## Marcos nacionais (regra do Erick, 18/dez)
+Detalhe baixo = só eventos de impacto internacional (p alto). Marcos nacionais ou regionais (Inconfidência Mineira etc.) ficam na faixa de detalhe alto: p entre 18 e 24 (aparecem nos níveis "Muitos" e "Todos"), sem sobrecarregar. Eventos do Brasil conferidos pelo título do artigo na pt.wikipedia (Wikidata). Listas por país: seguir a mesma regra.
