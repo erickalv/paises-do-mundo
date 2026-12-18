@@ -142,11 +142,17 @@ class MainActivity : ComponentActivity() {
         } catch (_: Exception) { emptyList() }
         val events = try {
             val a = org.json.JSONArray(assets.open("events.json").bufferedReader().use { it.readText() })
-            List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
+            List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(withoutYear(it.getString("n"), it.getInt("y")), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
                 kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p"),
                 day = it.optString("d").let { d -> if (d.length == 5) (d.substring(0, 2).toIntOrNull() ?: 0) * 100 + (d.substring(3).toIntOrNull() ?: 0) else 0 }) } }
         } catch (_: Exception) { emptyList() }
         return Triple(data, cities + places, events)
+    }
+
+    /** the year is always shown beside an event's name: drop it from the end of the name ("… em 1926", "… (217)") */
+    private fun withoutYear(name: String, year: Int): String {
+        val y = if (year < 0) "${-year} a\\.C\\." else "$year"
+        return name.replace(Regex("""(\s+em\s+$y|\s*\($y\))$"""), "").ifBlank { name }
     }
 
     private fun start(data: GeoData, cities: List<City>, events: List<HistEvent>) {
