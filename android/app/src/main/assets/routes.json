@@ -1,0 +1,617 @@
+[
+ {
+  "id": "colombo",
+  "name": "Colombo, primeira viagem",
+  "y0": 1492,
+  "y1": 1493,
+  "w": "en:Voyages of Christopher Columbus",
+  "c": "#B3412E",
+  "src": "en:Voyages of Christopher Columbus (saída de Palos em 3/ago/1492; San Salvador em 12/out/1492; volta em 1493)",
+  "p": [
+   {
+    "n": "Palos de la Frontera",
+    "y": 1492,
+    "lat": 37.2283,
+    "lon": -6.8944,
+    "w": "en:Palos de la Frontera"
+   },
+   {
+    "n": "Las Palmas",
+    "y": 1492,
+    "lat": 28.1258,
+    "lon": -15.4353,
+    "w": "en:Las Palmas"
+   },
+   {
+    "n": "Ilha de San Salvador",
+    "y": 1492,
+    "lat": 24.035,
+    "lon": -74.4975,
+    "w": "en:San Salvador Island"
+   },
+   {
+    "n": "Môle-Saint-Nicolas",
+    "y": 1492,
+    "lat": 19.8047,
+    "lon": -73.375,
+    "w": "en:Môle-Saint-Nicolas"
+   },
+   {
+    "n": "La Navidad",
+    "y": 1492,
+    "lat": 19.6906,
+    "lon": -72.0158,
+    "w": "en:La Navidad"
+   },
+   {
+    "n": "Ilha de Santa Maria (Açores)",
+    "y": 1493,
+    "lat": 36.9747,
+    "lon": -25.0947,
+    "w": "en:Santa Maria Island"
+   },
+   {
+    "n": "Lisboa",
+    "y": 1493,
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon"
+   },
+   {
+    "n": "Palos de la Frontera",
+    "y": 1493,
+    "lat": 37.2283,
+    "lon": -6.8944,
+    "w": "en:Palos de la Frontera"
+   }
+  ]
+ },
+ {
+  "id": "gama",
+  "name": "Vasco da Gama, rumo à Índia",
+  "y0": 1497,
+  "y1": 1499,
+  "w": "en:Vasco da Gama",
+  "c": "#2E7F6B",
+  "src": "en:Vasco da Gama (Lisboa jul/1497; Calecute mai/1498; volta em 1499)",
+  "p": [
+   {
+    "n": "Lisboa",
+    "y": 1497,
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon"
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "y": 1497,
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde"
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "y": 1497,
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope"
+   },
+   {
+    "n": "Mossel Bay",
+    "y": 1497,
+    "lat": -34.1833,
+    "lon": 22.1333,
+    "w": "en:Mossel Bay"
+   },
+   {
+    "n": "Ilha de Moçambique",
+    "y": 1498,
+    "lat": -15.0367,
+    "lon": 40.7328,
+    "w": "en:Island of Mozambique"
+   },
+   {
+    "n": "Mombaça",
+    "y": 1498,
+    "lat": -4.05,
+    "lon": 39.6667,
+    "w": "en:Mombasa"
+   },
+   {
+    "n": "Melinde",
+    "y": 1498,
+    "lat": -3.2236,
+    "lon": 40.13,
+    "w": "en:Malindi"
+   },
+   {
+    "n": "Calecute",
+    "y": 1498,
+    "lat": 11.2489,
+    "lon": 75.7839,
+    "w": "en:Kozhikode"
+   },
+   {
+    "n": "Melinde",
+    "y": 1499,
+    "lat": -3.2236,
+    "lon": 40.13,
+    "w": "en:Malindi"
+   },
+   {
+    "n": "Ilha de Moçambique",
+    "y": 1499,
+    "lat": -15.0367,
+    "lon": 40.7328,
+    "w": "en:Island of Mozambique"
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "y": 1499,
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope"
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "y": 1499,
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde"
+   },
+   {
+    "n": "Lisboa",
+    "y": 1499,
+    "lat": 38.7253,
+    "lon": -9.15,
+    "w": "en:Lisbon"
+   }
+  ]
+ },
+ {
+  "id": "magalhaes",
+  "name": "Magalhães e Elcano, volta ao mundo",
+  "y0": 1519,
+  "y1": 1522,
+  "w": "en:Magellan expedition",
+  "c": "#3D6FB6",
+  "src": "en:Magellan expedition (Sanlúcar set/1519; estreito out–nov/1520; Guam mar/1521; Cebu abr/1521; volta set/1522)",
+  "p": [
+   {
+    "n": "Sanlúcar de Barrameda",
+    "y": 1519,
+    "lat": 36.7667,
+    "lon": -6.35,
+    "w": "en:Sanlúcar de Barrameda"
+   },
+   {
+    "n": "Tenerife",
+    "y": 1519,
+    "lat": 28.2686,
+    "lon": -16.6056,
+    "w": "en:Tenerife"
+   },
+   {
+    "n": "Rio de Janeiro",
+    "y": 1519,
+    "lat": -22.9111,
+    "lon": -43.2056,
+    "w": "en:Rio de Janeiro"
+   },
+   {
+    "n": "Puerto San Julián",
+    "y": 1520,
+    "lat": -49.3,
+    "lon": -67.7167,
+    "w": "en:Puerto San Julián"
+   },
+   {
+    "n": "Cabo Virgenes (entrada do estreito)",
+    "y": 1520,
+    "lat": -52.3333,
+    "lon": -68.3542,
+    "w": "en:Cape Virgenes"
+   },
+   {
+    "n": "Ilha Desolación (saída do estreito)",
+    "y": 1520,
+    "lat": -53.1,
+    "lon": -73.9,
+    "w": "en:Desolación Island"
+   },
+   {
+    "n": "Guam",
+    "y": 1521,
+    "lat": 13.5,
+    "lon": 144.8,
+    "w": "en:Guam"
+   },
+   {
+    "n": "Cebu",
+    "y": 1521,
+    "lat": 10.32,
+    "lon": 123.75,
+    "w": "en:Cebu"
+   },
+   {
+    "n": "Mactan",
+    "y": 1521,
+    "lat": 10.3,
+    "lon": 123.9667,
+    "w": "en:Mactan"
+   },
+   {
+    "n": "Brunei",
+    "y": 1521,
+    "lat": 4.5,
+    "lon": 114.6667,
+    "w": "en:Brunei"
+   },
+   {
+    "n": "Tidore",
+    "y": 1521,
+    "lat": 0.6833,
+    "lon": 127.4,
+    "w": "en:Tidore"
+   },
+   {
+    "n": "Timor",
+    "y": 1522,
+    "lat": -9.2333,
+    "lon": 124.9333,
+    "w": "en:Timor"
+   },
+   {
+    "n": "Cabo da Boa Esperança",
+    "y": 1522,
+    "lat": -34.3581,
+    "lon": 18.4756,
+    "w": "en:Cape of Good Hope"
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "y": 1522,
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde"
+   },
+   {
+    "n": "Sanlúcar de Barrameda",
+    "y": 1522,
+    "lat": 36.7667,
+    "lon": -6.35,
+    "w": "en:Sanlúcar de Barrameda"
+   }
+  ]
+ },
+ {
+  "id": "alexandre",
+  "name": "Alexandre, o Grande: campanha na Ásia",
+  "y0": -334,
+  "y1": -323,
+  "w": "en:Alexander the Great",
+  "c": "#8A6A1F",
+  "src": "en:Alexander the Great (travessia em 334 a.C.; Isso 333; Tiro 332; Gaugamela 331; Persépolis 330; Hidaspes 326; morte em Babilônia 323)",
+  "p": [
+   {
+    "n": "Pela",
+    "y": -334,
+    "lat": 40.7547,
+    "lon": 22.521,
+    "w": "en:Pella"
+   },
+   {
+    "n": "Górdio",
+    "y": -333,
+    "lat": 39.6504,
+    "lon": 31.9782,
+    "w": "en:Gordion"
+   },
+   {
+    "n": "Isso",
+    "y": -333,
+    "lat": 36.7525,
+    "lon": 36.1923,
+    "w": "en:Battle of Issus"
+   },
+   {
+    "n": "Tiro",
+    "y": -332,
+    "lat": 33.2708,
+    "lon": 35.1961,
+    "w": "en:Tyre, Lebanon"
+   },
+   {
+    "n": "Gaza",
+    "y": -332,
+    "lat": 31.5075,
+    "lon": 34.4597,
+    "w": "en:Gaza City"
+   },
+   {
+    "n": "Alexandria",
+    "y": -331,
+    "lat": 31.1975,
+    "lon": 29.8925,
+    "w": "en:Alexandria"
+   },
+   {
+    "n": "Gaugamela",
+    "y": -331,
+    "lat": 36.56,
+    "lon": 43.44,
+    "w": "en:Battle of Gaugamela"
+   },
+   {
+    "n": "Babilônia",
+    "y": -331,
+    "lat": 32.5425,
+    "lon": 44.4211,
+    "w": "en:Babylon"
+   },
+   {
+    "n": "Susa",
+    "y": -331,
+    "lat": 32.1906,
+    "lon": 48.2578,
+    "w": "en:Susa"
+   },
+   {
+    "n": "Persépolis",
+    "y": -330,
+    "lat": 29.935,
+    "lon": 52.89,
+    "w": "en:Persepolis"
+   },
+   {
+    "n": "Ecbátana",
+    "y": -330,
+    "lat": 34.7983,
+    "lon": 48.5147,
+    "w": "en:Hamadan"
+   },
+   {
+    "n": "Bactra",
+    "y": -329,
+    "lat": 36.7581,
+    "lon": 66.8981,
+    "w": "en:Balkh"
+   },
+   {
+    "n": "Samarcanda",
+    "y": -329,
+    "lat": 39.6547,
+    "lon": 66.9758,
+    "w": "en:Samarkand"
+   },
+   {
+    "n": "Alexandria Eschate",
+    "y": -329,
+    "lat": 40.2794,
+    "lon": 69.6319,
+    "w": "en:Khujand"
+   },
+   {
+    "n": "Taxila",
+    "y": -326,
+    "lat": 33.7458,
+    "lon": 72.7875,
+    "w": "en:Taxila"
+   },
+   {
+    "n": "Hidaspes",
+    "y": -326,
+    "lat": 32.8278,
+    "lon": 73.6389,
+    "w": "en:Battle of the Hydaspes"
+   },
+   {
+    "n": "Susa",
+    "y": -324,
+    "lat": 32.1906,
+    "lon": 48.2578,
+    "w": "en:Susa"
+   },
+   {
+    "n": "Babilônia",
+    "y": -323,
+    "lat": 32.5425,
+    "lon": 44.4211,
+    "w": "en:Babylon"
+   }
+  ]
+ },
+ {
+  "id": "polo",
+  "name": "Marco Polo, de Veneza à China",
+  "y0": 1271,
+  "y1": 1295,
+  "w": "en:Marco Polo",
+  "c": "#7E5A7E",
+  "src": "en:Marco Polo (partida de Veneza em 1271; Shangdu em 1275; saída da China em 1291; volta a Veneza em 1295)",
+  "p": [
+   {
+    "n": "Veneza",
+    "y": 1271,
+    "lat": 45.4375,
+    "lon": 12.3358,
+    "w": "en:Venice"
+   },
+   {
+    "n": "Acre",
+    "y": 1271,
+    "lat": 32.9278,
+    "lon": 35.0817,
+    "w": "en:Acre, Israel"
+   },
+   {
+    "n": "Tabriz",
+    "lat": 38.0667,
+    "lon": 46.3,
+    "w": "en:Tabriz"
+   },
+   {
+    "n": "Ormuz",
+    "lat": 27.0675,
+    "lon": 56.46,
+    "w": "en:Hormuz Island"
+   },
+   {
+    "n": "Balkh",
+    "lat": 36.7581,
+    "lon": 66.8981,
+    "w": "en:Balkh"
+   },
+   {
+    "n": "Kashgar",
+    "lat": 39.4681,
+    "lon": 75.9938,
+    "w": "en:Kashgar"
+   },
+   {
+    "n": "Dunhuang",
+    "lat": 40.1411,
+    "lon": 94.6639,
+    "w": "en:Dunhuang"
+   },
+   {
+    "n": "Shangdu",
+    "y": 1275,
+    "lat": 42.358,
+    "lon": 116.1852,
+    "w": "en:Shangdu"
+   },
+   {
+    "n": "Pequim",
+    "lat": 39.9067,
+    "lon": 116.3975,
+    "w": "en:Beijing"
+   },
+   {
+    "n": "Quanzhou",
+    "y": 1291,
+    "lat": 24.8744,
+    "lon": 118.6757,
+    "w": "en:Quanzhou"
+   },
+   {
+    "n": "Estreito de Malaca",
+    "lat": 2.1944,
+    "lon": 102.2486,
+    "w": "en:Malacca City"
+   },
+   {
+    "n": "Ceilão (Galle)",
+    "lat": 6.0328,
+    "lon": 80.2156,
+    "w": "en:Galle"
+   },
+   {
+    "n": "Ormuz",
+    "y": 1293,
+    "lat": 27.0675,
+    "lon": 56.46,
+    "w": "en:Hormuz Island"
+   },
+   {
+    "n": "Trebizonda",
+    "y": 1295,
+    "lat": 41.005,
+    "lon": 39.7225,
+    "w": "en:Trabzon"
+   },
+   {
+    "n": "Veneza",
+    "y": 1295,
+    "lat": 45.4375,
+    "lon": 12.3358,
+    "w": "en:Venice"
+   }
+  ]
+ },
+ {
+  "id": "zhenghe",
+  "name": "Zheng He, viagens do Tesouro (Ming)",
+  "y0": 1405,
+  "y1": 1433,
+  "w": "en:Ming treasure voyages",
+  "c": "#B0528F",
+  "src": "en:Ming treasure voyages (sete viagens, 1405–1433; primeira até Calecute; Ormuz e costa da África nas viagens seguintes)",
+  "p": [
+   {
+    "n": "Nanquim",
+    "y": 1405,
+    "lat": 32.0608,
+    "lon": 118.7789,
+    "w": "en:Nanjing"
+   },
+   {
+    "n": "Taicang",
+    "y": 1405,
+    "lat": 31.564,
+    "lon": 121.174,
+    "w": "en:Taicang"
+   },
+   {
+    "n": "Quy Nhơn (Champa)",
+    "lat": 13.7667,
+    "lon": 109.2333,
+    "w": "en:Quy Nhơn"
+   },
+   {
+    "n": "Surabaia",
+    "lat": -7.2458,
+    "lon": 112.7378,
+    "w": "en:Surabaya"
+   },
+   {
+    "n": "Palembang",
+    "lat": -2.9861,
+    "lon": 104.7556,
+    "w": "en:Palembang"
+   },
+   {
+    "n": "Malaca",
+    "lat": 2.1944,
+    "lon": 102.2486,
+    "w": "en:Malacca City"
+   },
+   {
+    "n": "Galle",
+    "lat": 6.0328,
+    "lon": 80.2156,
+    "w": "en:Galle"
+   },
+   {
+    "n": "Calecute",
+    "lat": 11.2489,
+    "lon": 75.7839,
+    "w": "en:Kozhikode"
+   },
+   {
+    "n": "Ormuz",
+    "lat": 27.0675,
+    "lon": 56.46,
+    "w": "en:Hormuz Island"
+   },
+   {
+    "n": "Áden",
+    "lat": 12.8,
+    "lon": 45.0333,
+    "w": "en:Aden"
+   },
+   {
+    "n": "Mogadíscio",
+    "lat": 2.0392,
+    "lon": 45.3419,
+    "w": "en:Mogadishu"
+   },
+   {
+    "n": "Melinde",
+    "lat": -3.2236,
+    "lon": 40.13,
+    "w": "en:Malindi"
+   }
+  ]
+ }
+]

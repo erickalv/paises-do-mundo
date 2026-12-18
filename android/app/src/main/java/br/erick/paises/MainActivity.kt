@@ -121,6 +121,7 @@ class MainActivity : ComponentActivity() {
         setContent { Box(Modifier.fillMaxSize().background(Bg)) }
         val main = Handler(Looper.getMainLooper())
         Thread {
+            VOYAGES = loadVoyages(this)
             val loaded = try { load() } catch (t: Throwable) { main.post { throw t }; return@Thread }
             main.post { if (!isDestroyed) start(loaded.first, loaded.second, loaded.third) }
             // what the first tap in the History tab needs (leaders, search list): read now, still in the background
@@ -162,6 +163,8 @@ class MainActivity : ComponentActivity() {
             override fun labelMode() = model.labelMode()
             override fun histFlags() = model.mode == Mode.HISTORY && model.histFlags
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
+            override fun hasVoyage() = model.voyage != null
+            override fun onVoyageStop(i: Int) { if (model.voyage != null) model.voyageStop = i }
             override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
             override fun leaders() = model.leaders()
             // a ruler: the same card as the events, with the person's article (kind "lead")
@@ -240,9 +243,11 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             model.dialog != null -> model.dialog = null
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
             model.todayOpen -> model.todayOpen = false
+            model.routesOpen -> model.routesOpen = false
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
             model.eventCard != null -> model.eventCard = null
+            model.voyage != null -> model.endVoyage(host)
             model.cardPick() != null -> model.closeCard()
             model.info != null -> model.info = null
             model.mode == Mode.GAME -> model.requestQuit()
@@ -267,11 +272,12 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                     when {
                         model.mode == Mode.START -> StartSheet(model)
                         model.todayOpen -> TodayPanel(model, host)
+                        model.routesOpen -> RoutesPanel(model, host)
                         model.layersOpen -> LayersBar(model)
                         model.sideOpen && model.sideTab == 1 -> ColorsSheet(model)
                         else -> Column {
                             val card = model.cardPick() != null
-                            if (card) PlaceCard(model)
+                            if (model.voyage != null) VoyageBar(model, host) else if (card) PlaceCard(model)
                             TimeBar(model, joined = card)
                         }
                     }
@@ -340,7 +346,15 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
     LaunchedEffect(e) {
         val w = e.wiki
         if (w == null) { failed = true; return@LaunchedEffect }
-        val r = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) { try { wikiSummary(w) } catch (_: Exception) { null } }
+        val r = kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+            var got: WikiSummary? = null
+            for (attempt in 0..1) {   // the first read on a cold connection sometimes fails: one more try
+                got = try { wikiSummary(w) } catch (_: Exception) { null }
+                if (got != null) break
+                if (attempt == 0) kotlinx.coroutines.delay(800)
+            }
+            got
+        }
         if (r == null) failed = true else sum = r
     }
     val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")

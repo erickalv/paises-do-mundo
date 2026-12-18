@@ -211,6 +211,10 @@ interface GlobeListener {
     fun leaders(): List<LeaderCard> = emptyList()
     fun leaderPhotos(): Boolean = true
     fun onLeader(p: LeaderPerson, card: LeaderCard) {}
+    /** a voyage on the globe reached its stop number [i] (0 = the start) */
+    fun onVoyageStop(i: Int) {}
+    /** the model still has a voyage open (else the globe drops its own) */
+    fun hasVoyage(): Boolean = false
 }
 
 @SuppressLint("ViewConstructor")
@@ -370,9 +374,25 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
                 val decay = 0.955.pow(dt / 16)
                 inertiaVx *= decay; inertiaVy *= decay
                 anim = true
-            } else if (autoRotate && ValueAnimator.areAnimatorsEnabled() && !touching && System.currentTimeMillis() > autoResumeAt) {
+            } else if (autoRotate && voyage == null && ValueAnimator.areAnimatorsEnabled() && !touching && System.currentTimeMillis() > autoResumeAt) {
                 cam.lon0 -= dt * 0.006
                 anim = true
+            }
+            if (voyage != null && (listener?.labelMode() != 2 || listener?.hasVoyage() != true)) { voyage = null; voyageStop = -1 }   // left the History tab
+            val v = voyage
+            if (v != null) {
+                val t = voyageNow()
+                val st = if (t < v.t0) 0 else v.stop(t)
+                if (st != voyageStop) { voyageStop = st; listener?.onVoyageStop(st) }
+                if (!v.finished(t)) {
+                    anim = true
+                    if (f == null && !touching && t >= v.t0) {
+                        // the camera glides after the ship
+                        val pos = v.position(t)
+                        val c = greatCircle(cam.lon0, cam.lat0, pos[0], pos[1], min(1.0, 0.05 * dt / 16))
+                        cam.lon0 = c[0]; cam.lat0 = c[1]
+                    }
+                }
             }
             redraw()
             if (anim || touching) Choreographer.getInstance().postFrameCallback(this) else { running = false; lastFrame = 0 }
@@ -384,6 +404,25 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
     }
 
     fun pauseAutoRotate(ms: Long) { autoResumeAt = System.currentTimeMillis() + ms }
+
+    // ---------- voyages (History tab): a route drawn stop by stop, the camera following the ship ----------
+    var voyage: VoyageRun? = null
+        private set
+    private var voyageStop = -1
+    fun voyageNow() = System.nanoTime() / 1_000_000
+
+    fun startVoyage(route: VoyageRoute) {
+        val first = route.pts.first()
+        val animate = ValueAnimator.areAnimatorsEnabled()
+        // a moment for the camera to arrive at the first stop before the ship leaves
+        voyage = VoyageRun(route, voyageNow() + if (animate) 1100 else 0, animate)
+        voyageStop = -1
+        inertiaVx = 0.0; inertiaVy = 0.0
+        flyTo(first.lon, first.lat, 1.6)
+        kick(); redraw()
+    }
+
+    fun stopVoyage() { voyage = null; voyageStop = -1; redraw() }
 
     fun flyTo(lon: Double, lat: Double, zoom: Double, durMs: Long? = null) {
         val dist = angularDistance(cam.lon0, cam.lat0, lon, lat)
@@ -654,6 +693,83 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
     private val evTextOld = Paint(evText).apply { color = Color.parseColor("#CDBBA6"); typeface = Typeface.DEFAULT }
     private val evPath = Path()
 
+    // voyages: dashed route in the colour of the voyage, a dot and a name on each stop reached, and the ship
+    private val vHalo = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = 6 * d; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND }
+    private val vLine = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE; strokeWidth = 3 * d; strokeCap = Paint.Cap.ROUND; strokeJoin = Paint.Join.ROUND
+        pathEffect = android.graphics.DashPathEffect(floatArrayOf(9 * d, 6 * d), 0f)
+    }
+    private val vFill = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val vRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.WHITE }
+    private val vText = Paint(Paint.ANTI_ALIAS_FLAG).apply { textSize = 12.5f * d; typeface = Typeface.create(Typeface.DEFAULT, Typeface.BOLD) }
+    private val vTextHalo = Paint(vText).apply { style = Paint.Style.STROKE; strokeWidth = 3 * d; strokeJoin = Paint.Join.ROUND }
+    private val vPath = Path()
+    private fun ease(f: Double) = f * f * (3 - 2 * f)
+
+    private fun drawVoyageLine(canvas: Canvas, run: VoyageRun) {
+        val cam = host.cam
+        val pr = run.progress(host.voyageNow())
+        if (pr <= 0.0) return
+        val full = pr.toInt()
+        vPath.rewind()
+        var pen = false
+        for (i in 0 until run.legs) {
+            val tEnd = if (i < full) 1.0 else if (i == full) (if (run.animate) ease(pr - i) else 1.0) else break
+            if (tEnd <= 0.0) break
+            val a = run.route.pts[i]; val b = run.route.pts[i + 1]
+            val n = Math.ceil(arcDeg(a.lon, a.lat, b.lon, b.lat) / 2.0).toInt().coerceIn(4, 120)
+            val last = Math.ceil(n * tEnd).toInt().coerceAtLeast(1)
+            for (k in 0..last) {
+                val c = greatCircle(a.lon, a.lat, b.lon, b.lat, min(tEnd, k.toDouble() / n))
+                cam.project(c[0], c[1], tmp)
+                if (tmp[2] <= 0.0) { pen = false; continue }
+                if (!pen) { vPath.moveTo(tmp[0].toFloat(), tmp[1].toFloat()); pen = true } else vPath.lineTo(tmp[0].toFloat(), tmp[1].toFloat())
+            }
+        }
+        vHalo.color = (ui.halo and 0x00FFFFFF) or (0xB0 shl 24)
+        vLine.color = run.route.color
+        canvas.drawPath(vPath, vHalo)
+        canvas.drawPath(vPath, vLine)
+    }
+
+    private fun drawVoyageStops(canvas: Canvas, run: VoyageRun, placed: ArrayList<FloatArray>) {
+        val cam = host.cam
+        val now = host.voyageNow()
+        val reached = run.stop(now)
+        vText.color = ui.label; vTextHalo.color = ui.halo
+        for (i in 0..reached) {
+            val p = run.route.pts[i]
+            cam.project(p.lon, p.lat, tmp)
+            if (tmp[2] <= 0.05) continue
+            val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
+            if (x < 0 || x > width || y < 0 || y > height) continue
+            val label = if (p.year != null) "${p.name} · ${yearLabel(p.year)}" else p.name
+            val box = floatArrayOf(x - 7 * d, y - 9 * d, x + 11 * d + vText.measureText(label), y + 9 * d)
+            if (!onGlobe(box[2], y)) continue
+            if (box[2] > width - 76 * d && y < 340 * d) continue   // not under the buttons at the side
+            canvas.drawCircle(x, y, 5.6f * d, vRing)
+            vFill.color = run.route.color
+            canvas.drawCircle(x, y, 3.9f * d, vFill)
+            if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            placed += box
+            val ty = y - (vText.descent() + vText.ascent()) / 2
+            canvas.drawText(label, x + 10 * d, ty, vTextHalo)
+            canvas.drawText(label, x + 10 * d, ty, vText)
+        }
+        // the ship, on top of everything
+        if (!run.finished(now) || !run.animate) {
+            val pos = if (run.animate) run.position(now) else run.route.pts.last().let { doubleArrayOf(it.lon, it.lat) }
+            cam.project(pos[0], pos[1], tmp)
+            if (tmp[2] > 0.0) {
+                vFill.color = Color.parseColor("#F2B705")
+                canvas.drawCircle(tmp[0].toFloat(), tmp[1].toFloat(), 9 * d, vRing)
+                canvas.drawCircle(tmp[0].toFloat(), tmp[1].toFloat(), 7 * d, vFill)
+                vFill.color = Color.parseColor("#33240F")
+                canvas.drawCircle(tmp[0].toFloat(), tmp[1].toFloat(), 2.6f * d, vFill)
+            }
+        }
+    }
+
     /** events of the History layer: a diamond, the year and the name; events of the chosen year are brighter */
     /** the text written beside a point ends on the screen and (almost) on the globe */
     private fun onGlobe(right: Float, y: Float): Boolean {
@@ -782,6 +898,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val d2 = d * d
         val placed = ArrayList<FloatArray>()
         ownLabel.clear()
+        if (mode == 2 && l.hasVoyage()) host.voyage?.let { drawVoyageLine(canvas, it) }
         val fw = 24 * d; val fh = 18 * d; val pad = 6 * d; val gap = 7 * d
         for (it in items) {
             cam.project(it.lon, it.lat, tmp)
@@ -940,6 +1057,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 }
             }
         }
+        if (mode == 2 && l.hasVoyage()) host.voyage?.let { drawVoyageStops(canvas, it, placed) }
         drawLeaders(canvas, leaders, placed, l.leaderPhotos())
         drawEvents(canvas, events, placed)
         drawCities(canvas, cities, placed)
@@ -1034,8 +1152,10 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val w = pad + av + 6 * d + tw + pad * 2
             val h = pad * 2 + rowH * c.people.size - 2 * d
             // the card sits above the label point, with a small pointer down to it
-            val left = (x - w / 2).coerceIn(4 * d, max(4 * d, width - w - 4 * d))
             val top = y - h - 16 * d
+            // under the buttons at the side of the globe: a card that high stays to their left
+            val rightEdge = if (top < 340 * d) width - 80 * d else width - 4 * d
+            val left = (x - w / 2).coerceIn(4 * d, max(4 * d, rightEdge - w))
             val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 8 * d)
             if (top < 0 || placed.withIndex().any { (k, b) -> k != own && box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box

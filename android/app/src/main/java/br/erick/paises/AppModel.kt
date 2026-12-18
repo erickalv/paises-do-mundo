@@ -430,6 +430,18 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         eventCard = e.at(true)
         host.flyTo(e.lon, e.lat, host.cam.zoom)
     }
+    /** History tab: the sheet "Viagens" (journeys drawn on the globe) and the one being played */
+    var routesOpen by mutableStateOf(false)
+    var voyage by mutableStateOf<VoyageRoute?>(null)
+    /** the stop of the voyage reached so far (0 = the start) */
+    var voyageStop by mutableIntStateOf(0)
+    fun startVoyage(r: VoyageRoute, host: GlobeHost) {
+        routesOpen = false; playing = false; eventCard = null
+        if (year != r.y0) { year = r.y0; jumpTo = r.y0 }
+        voyage = r; voyageStop = 0
+        host.startVoyage(r)
+    }
+    fun endVoyage(host: GlobeHost) { voyage = null; voyageStop = 0; host.stopVoyage() }
     /** History tab: the event whose card (Wikipedia summary) is open */
     var eventCard by mutableStateOf<HistEvent?>(null)
     /** History tab: the small panel with the look of the globe and the layers */
@@ -444,7 +456,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** the years are running on their own */
     var playing by mutableStateOf(false)
 
-    fun showJogar() { todayOpen = false; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
+    fun showJogar() { todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
@@ -688,6 +700,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             SideTool.CATEGORIES -> { if (sideTab == 1) sideOpen = false; clearFilters(); styleVersion++ }
             SideTool.COMPARE -> compareYear = null
             SideTool.TODAY -> todayOpen = false
+            SideTool.ROUTES -> routesOpen = false
         }
     }
 

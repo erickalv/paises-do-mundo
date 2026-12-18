@@ -152,6 +152,7 @@ private fun pause(s: Float) = pathOf(s) { m(8f, 5f, it); l(8f, 19f, it); m(16f, 
 private fun city(s: Float) = pathOf(s) { m(4f, 21f, it); l(4f, 10f, it); l(11f, 10f, it); l(11f, 21f, it); m(11f, 21f, it); l(11f, 4f, it); l(20f, 4f, it); l(20f, 21f, it); m(2f, 21f, it); l(22f, 21f, it) }
 /** ancient places: a temple (pediment on columns), unlike the city skyline */
 private fun temple(s: Float) = pathOf(s) { m(3f, 10f, it); l(12f, 3f, it); l(21f, 10f, it); l(3f, 10f, it); m(6f, 10f, it); l(6f, 19f, it); m(10f, 10f, it); l(10f, 19f, it); m(14f, 10f, it); l(14f, 19f, it); m(18f, 10f, it); l(18f, 19f, it); m(3f, 21f, it); l(21f, 21f, it) }
+private fun route(s: Float) = pathOf(s) { m(5f, 19f, it); cubicTo(5f * it, 8f * it, 19f * it, 16f * it, 19f * it, 5f * it); circle(5f, 19f, 2f, it); circle(19f, 5f, 2f, it) }
 private fun star(s: Float) = pathOf(s) {
     m(12f, 3f, it); l(14.6f, 8.8f, it); l(21f, 9.5f, it); l(16.2f, 13.8f, it); l(17.5f, 20f, it)
     l(12f, 16.8f, it); l(6.5f, 20f, it); l(7.8f, 13.8f, it); l(3f, 9.5f, it); l(9.4f, 8.8f, it); close()
@@ -188,11 +189,12 @@ private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float
 fun SideButtons(model: AppModel, modifier: Modifier) {
     Column(modifier.statusBarsPadding().padding(top = Space.s, end = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
         fun shown(t: SideTool) = t !in model.hiddenButtons
-        if (shown(SideTool.SEARCH)) SideButton(SideTool.SEARCH.label, null, ::search) { model.todayOpen = false; model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
-        if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.todayOpen = false; model.sideOpen = false; model.layersOpen = !model.layersOpen }
-        if (shown(SideTool.CATEGORIES)) SideButton(SideTool.CATEGORIES.label, (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.todayOpen = false; model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
-        if (shown(SideTool.COMPARE)) SideButton(SideTool.COMPARE.label, model.compareYear != null, ::curtain) { model.todayOpen = false; model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
-        if (shown(SideTool.TODAY)) SideButton(SideTool.TODAY.label, model.todayOpen, ::star) { model.sideOpen = false; model.layersOpen = false; model.todayOpen = !model.todayOpen }
+        if (shown(SideTool.SEARCH)) SideButton(SideTool.SEARCH.label, null, ::search) { model.todayOpen = false; model.routesOpen = false; model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
+        if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.todayOpen = false; model.routesOpen = false; model.sideOpen = false; model.layersOpen = !model.layersOpen }
+        if (shown(SideTool.CATEGORIES)) SideButton(SideTool.CATEGORIES.label, (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.todayOpen = false; model.routesOpen = false; model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
+        if (shown(SideTool.COMPARE)) SideButton(SideTool.COMPARE.label, model.compareYear != null, ::curtain) { model.todayOpen = false; model.routesOpen = false; model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
+        if (shown(SideTool.TODAY)) SideButton(SideTool.TODAY.label, model.todayOpen, ::star) { model.sideOpen = false; model.layersOpen = false; model.routesOpen = false; model.todayOpen = !model.todayOpen }
+        if (shown(SideTool.ROUTES)) SideButton(SideTool.ROUTES.label, model.routesOpen || model.voyage != null, ::route) { model.sideOpen = false; model.layersOpen = false; model.todayOpen = false; model.routesOpen = !model.routesOpen }
     }
 }
 
@@ -480,6 +482,7 @@ enum class SideTool(val label: String, val note: String) {
     CATEGORIES("Categorias", "Colorir por forma de Estado e outras"),
     COMPARE("Comparar", "Dois anos lado a lado"),
     TODAY("Hoje", "O que aconteceu neste dia, em qualquer ano"),
+    ROUTES("Viagens", "Rotas animadas: Colombo, Vasco da Gama, Magalhães, Alexandre, Marco Polo, Zheng He"),
 }
 
 @Composable
@@ -604,3 +607,62 @@ private fun HdRow() {
 }
 
 private fun info(s: Float) = pathOf(s) { circle(12f, 12f, 9f, it); m(12f, 11f, it); l(12f, 16.5f, it); m(12f, 7.6f, it); l(12f, 7.7f, it) }
+
+// ---------------------------------------------------------------- "Viagens": journeys drawn on the globe, stop by stop
+@Composable
+fun RoutesPanel(model: AppModel, host: GlobeHost) {
+    Column(Modifier.sheet().padding(start = 12.dp, end = 8.dp, top = 6.dp, bottom = 12.dp)) {
+        SheetHeader("Viagens na história", { model.routesOpen = false })
+        if (VOYAGES.isEmpty()) {
+            Text("Não foi possível ler as viagens.", color = Muted, fontSize = Type.note, modifier = Modifier.padding(vertical = 8.dp))
+        } else {
+            LazyColumn(Modifier.fillMaxWidth().heightIn(max = 300.dp)) {
+                items(VOYAGES) { r ->
+                    Row(
+                        Modifier.fillMaxWidth().heightIn(min = 56.dp).clickable(role = Role.Button, onClickLabel = "Ver a viagem") { model.startVoyage(r, host) }
+                            .semantics(mergeDescendants = true) { contentDescription = "${r.name}, ${r.span}" }.padding(vertical = 6.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Box(Modifier.size(14.dp).clip(CircleShape).background(Color(r.color)))
+                        Spacer(Modifier.width(12.dp))
+                        Column(Modifier.weight(1f)) {
+                            Text(r.name, color = TextC, fontSize = Type.body, fontWeight = FontWeight.SemiBold)
+                            Text("${r.span} · ${r.pts.size} paradas", color = Muted, fontSize = Type.label)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+/** the voyage being played: where it is, replay, the Wikipedia article and close */
+@Composable
+fun VoyageBar(model: AppModel, host: GlobeHost) {
+    val r = model.voyage ?: return
+    val stop = model.voyageStop.coerceIn(0, r.pts.lastIndex)
+    val p = r.pts[stop]
+    val done = stop >= r.pts.lastIndex
+    val where = (if (done) "Fim: " else "") + p.name + (p.year?.let { " · ${yearLabel(it)}" } ?: "")
+    Column(Modifier.fillMaxWidth().clip(SheetShape).background(Sheet).swallow().padding(start = 16.dp, end = 10.dp, top = 8.dp, bottom = 8.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(14.dp).clip(CircleShape).background(Color(r.color)))
+            Spacer(Modifier.width(10.dp))
+            Column(Modifier.weight(1f)) {
+                Text(r.name, color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold)
+                Text(r.span, color = Muted, fontSize = Type.label)
+            }
+            IconAction("Fechar a viagem", { model.endVoyage(host) }) { close(it) }
+        }
+        // a screen reader hears the end of the voyage (every stop would talk over it); the stops stay readable on the line below
+        Text(
+            "Parada ${stop + 1} de ${r.pts.size}: $where", color = TextC, fontSize = Type.body,
+            modifier = Modifier.padding(top = 4.dp, bottom = 2.dp).semantics { if (done) liveRegion = LiveRegionMode.Polite },
+        )
+        Text("Linhas retas entre as paradas: o percurso exato não é mostrado.", color = Muted, fontSize = Type.label)
+        Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            SmallButton("Rever") { model.startVoyage(r, host) }
+            r.wiki?.let { w -> SmallButton("Ler na Wikipedia") { model.eventCard = HistEvent(r.name, r.y0, p.lon, p.lat, true, "", w, r.span) } }
+        }
+    }
+}
