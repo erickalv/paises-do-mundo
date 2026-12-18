@@ -241,10 +241,10 @@ export const EVENTS = {
     { y: 1911, y1: 1911, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Hejaz", "Hasa", "North Yemen", "Albania", "Kosovo and Macedonia", "Ottoman Sandzak", "Ottoman Macedonia", "Epirus", "Western Thrace", "East Thrace", "Aegean Islands", "_null_159"]] },
     { y: 1912, m: ["Império Otomano", "x:tr", ["Ottoman Empire", "Egyptian Syria", "Lebanon", "Hejaz", "Hasa", "North Yemen", "Epirus"]] }, // Janina cercada até mar/1913
     { y: 1911, r: { "Asir": "Emirado Idríssida de Asir" }, f: { "Asir": "h:asir09" }, o: { "Asir": null } },
-    { y: 1891, y1: 1901, m: ["Emirado de Jabal Shammar", "blank", ["Hail", "Riyadh", "Qassim"]] }, // Batalha de Mulayda, 21/jan/1891
-    { y: 1902, y1: 1903, m: ["Emirado de Jabal Shammar", "blank", ["Hail", "Qassim"]] }, // Riad tomada por Ibn Saud em jan/1902
+    { y: 1891, y1: 1901, m: ["Emirado de Jabal Shammar", "h:hail", ["Hail", "Riyadh", "Qassim"]] }, // Batalha de Mulayda, 21/jan/1891
+    { y: 1902, y1: 1903, m: ["Emirado de Jabal Shammar", "h:hail", ["Hail", "Qassim"]] }, // Riad tomada por Ibn Saud em jan/1902
     { y: 1902, y1: 1903, r: { "Riyadh": "Emirado de Riad" }, f: { "Riyadh": "x:sa" } },
-    { y: 1904, r: { "Hail": "Emirado de Jabal Shammar" }, f: { "Hail": "blank" } },
+    { y: 1904, r: { "Hail": "Emirado de Jabal Shammar" }, f: { "Hail": "h:hail" } },
     { y: 1904, m: ["Emirado de Riad", "x:sa", ["Riyadh", "Qassim"]] }, // Qassim em 1904–1906
     { y: -3100, r: { "Arabia": null, "Kuwait": "Kuwait", "Bahrain": "Bahrein (protetorado britânico)", "Qatar": "Catar", "Trucial Oman": "Estados da Trégua (protetorado britânico)",
       "Oman": "Mascate e Omã", "Aden": "Áden e protetorados (britânicos)", "Cyprus": "Chipre (administração britânica)", "Malta": "Malta", "Gibraltar": "Gibraltar" },
@@ -357,7 +357,8 @@ export const EVENTS = {
     { y: 1896, y1: 1901, r: { "Ashanti": "Axanti (protetorado britânico)" }, f: { "Ashanti": "x:gb" }, o: { "Ashanti": "Reino Unido" } },
     { y: 1902, m: ["Costa do Ouro", "x:gb", ["Gold Coast", "Gold Coast GB", "Ashanti"]] },
     // 1885–1889
-    { y: -3100, y1: 1890, r: { "Hail": "Emirado de Jabal Shammar", "Riyadh": "Emirado de Négede", "Qassim": null }, f: { "Hail": "blank", "Riyadh": "blank" }, o: { "Hail": null, "Riyadh": null } },
+    { y: -3100, y1: 1835, r: { "Hail": "Emirado de Jabal Shammar", "Riyadh": "Emirado de Négede", "Qassim": null }, f: { "Hail": "blank", "Riyadh": "blank" }, o: { "Hail": null, "Riyadh": null } },
+    { y: 1836, y1: 1890, r: { "Hail": "Emirado de Jabal Shammar", "Riyadh": "Emirado de Négede", "Qassim": null }, f: { "Hail": "h:hail", "Riyadh": "blank" }, o: { "Hail": null, "Riyadh": null } },
     { y: -3100, y1: 1888, r: { "Kingdom of Brazil": "Império do Brasil" }, f: { "Kingdom of Brazil": "h:br_emp" }, o: { "Kingdom of Brazil": null } }, // república em 15/nov/1889, bandeira em 19/nov/1889
     { y: 1861, y1: 1885, r: { "Colombia": "Estados Unidos da Colômbia" } }, // República da Colômbia em 1886
     { y: -3100, y1: 1886, r: { "French Indochina": "Cochinchina, Aname, Tonquim e Camboja (França)" } }, // União Indochinesa em 17/out/1887
@@ -1092,7 +1093,7 @@ export const EVENTS = {
     ...perYear(-3100, 1814, { r: { "Mecklenburg-Schwerin": "Ducado de Mecklemburgo-Schwerin", "Mecklenburg-Strelitz": "Ducado de Mecklemburgo-Strelitz" } }), // grão-ducados no Congresso de Viena (1815)
     ...perYear(-3100, 1838, { r: { "French Indochina": "Vietnã (dinastia Nguyễn)" } }), // nome Việt Nam desde 1804; Đại Nam em 1839
     ...perYear(-3100, 1841, { r: { "Siamese Malay States": "Kedah, Kelantan e Terengganu (tributários do Sião)" } }), // Perlis separado de Kedah em 1842
-    ...perYear(1818, 1835, { r: { "Hail": "Ha'il" } }), // Emirado de Jabal Shammar fundado em 1836
+    ...perYear(1818, 1835, { r: { "Hail": "Ha'il" } }), ...perYear(1836, 1890, { f: { "Hail": "h:hail" } }), // Emirado de Jabal Shammar fundado em 1836
     ...perYear(1820, 1823, { r: { "Riyadh": "Négede (ocupação egípcia)" }, f: { "Riyadh": "h:eg_khed" } }), // Turki retoma Riad das forças otomano-egípcias em 1824
     ...perYear(1838, 1840, { r: { "Riyadh": "Négede (ocupação egípcia; Khalid bin Saud)" }, f: { "Riyadh": "h:eg_khed" } }), // Faisal preso em 1838; retirada após a Convenção de Londres (1840)
     ...perYear(1829, 1831, { r: { "Western Australia (UK)": "Colônia do Rio Swan (britânica)" } }), // 17/jun/1829; Austrália Ocidental em 6/fev/1832
@@ -100850,7 +100851,7 @@ export const EVENTS = {
     { y: 1913, r: { "Asir": "Emirado Idríssida de Asir", "Hail": "Emirado de Jabal Shammar", "Arabia (Nejd)": "Emirado de Négede e Hasa", "Kuwait": "Kuwait (protetorado britânico)",
       "Bahrain": "Bahrein (protetorado britânico)", "Trucial States": "Estados da Trégua (protetorado britânico)", "Aden": "Áden e protetorados (britânicos)", "Muscat and Oman": "Mascate e Omã",
       "Cyprus": "Chipre", "Malta": "Malta", "Gibraltar": "Gibraltar" },
-      f: { "Asir": "h:asir09", "Hail": "blank", "Arabia (Nejd)": "x:sa", "Kuwait": "h:kw14", "Bahrain": "x:gb", "Trucial States": "h:trucial", "Aden": "x:gb", "Muscat and Oman": "h:om_red",
+      f: { "Asir": "h:asir09", "Hail": "h:hail", "Arabia (Nejd)": "x:sa", "Kuwait": "h:kw14", "Bahrain": "x:gb", "Trucial States": "h:trucial", "Aden": "x:gb", "Muscat and Oman": "h:om_red",
       "Cyprus": "x:gb", "Malta": "x:gb", "Gibraltar": "x:gb" },
       o: { "Asir": null, "Hail": null, "Arabia (Nejd)": null, "Muscat and Oman": null, "Trucial States": null } },
     { y: 1913, r: { "British Protectorate": null } }, // sobra no Rub al-Khali, sem fronteira definida
@@ -100977,8 +100978,8 @@ export const EVENTS = {
     { y: 1920, m: ["Reino Mutawakkilita do Iêmen", "h:yem_k", ["North Yemen", "Yemen"]] }, // independente desde 30/out/1918
     { y: 1920, y1: 1929, r: { "Asir": "Emirado Idríssida de Asir" }, f: { "Asir": "h:asir09" } }, { y: 1927, y1: 1929, f: { "Asir": "h:asir27" } },
     { y: 1920, y1: 1924, r: { "Hejaz": "Reino de Hejaz" }, f: { "Hejaz": "h:hejaz" } },
-    { y: 1920, y1: 1920, r: { "Hail": "Emirado de Jabal Shammar", "Emirate of Bin Shal'an": "Emirado de Négede e Hasa" }, f: { "Hail": "blank", "Emirate of Bin Shal'an": "x:sa" } },
-    { y: 1920, y1: 1920, m: ["Emirado de Jabal Shammar", "blank", ["Hail", "_null_153"]] },
+    { y: 1920, y1: 1920, r: { "Hail": "Emirado de Jabal Shammar", "Emirate of Bin Shal'an": "Emirado de Négede e Hasa" }, f: { "Hail": "h:hail", "Emirate of Bin Shal'an": "x:sa" } },
+    { y: 1920, y1: 1920, m: ["Emirado de Jabal Shammar", "h:hail", ["Hail", "_null_153"]] },
     { y: 1921, y1: 1924, m: ["Sultanato de Négede", "x:sa", ["Emirate of Bin Shal'an", "Hail", "_null_153"]] }, // Hail tomado em 2/nov/1921
     { y: 1925, y1: 1925, m: ["Sultanato de Négede", "x:sa", ["Emirate of Bin Shal'an", "Hail", "_null_153", "Hejaz"]] }, // Hejaz conquistado em dez/1925
     { y: 1926, m: ["Reino de Hejaz e Négede", "x:sa", ["Hejaz", "Emirate of Bin Shal'an", "Hail", "_null_153"]] }, // 8/jan/1926

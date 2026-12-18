@@ -45998,6 +45998,33 @@
    }
   },
   {
+   "key": "ET Ifat",
+   "cut": {
+    "file": "hist-shapes/etiopia-zi.geojson",
+    "from": [
+     "Ethiopia"
+    ]
+   }
+  },
+  {
+   "key": "ET Adal",
+   "cut": {
+    "file": "hist-shapes/etiopia-za.geojson",
+    "from": [
+     "Ethiopia"
+    ]
+   }
+  },
+  {
+   "key": "ET Adal II",
+   "cut": {
+    "file": "hist-shapes/etiopia-zb.geojson",
+    "from": [
+     "Ethiopia"
+    ]
+   }
+  },
+  {
    "key": "British Guiana",
    "take": {
     "from": "Venezuela",

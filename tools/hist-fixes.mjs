@@ -315,6 +315,24 @@ const SARD = SARD_J.flatMap(([n, a, b, nome]) => {
   return [...join(-3100, a - 1, "Italy", k), ...perYear(a, b, { r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } }), ...join(b + 1, 1912, "Italy", k)];
 });
 
+// Sultanatos de Ifat (1285–1415) e Adal (1415–1577), no leste do atual território etíope: o mapa-base os tratava como Abissínia.
+// Fontes: Wikipedia (Ifat Sultanate; Adal Sultanate; Conquista abissínia / guerra abissínio-adalita: Adal ocupa grande parte da
+// Etiópia em 1529–1543); Cliopatria e OHM os desenham. Formas da Cliopatria (Ifat 1333, Adal 1415 e Adal 1534), em três peças sem
+// sobreposição; a de 1415 vale para todo o período de Adal (aproximação). Fora disso as peças voltam à chave "Ethiopia".
+const ETH_SUL = (k, a, b, nome) => ({ r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } });
+const ETH = [
+  ...join(-3100, 1284, "Ethiopia", "ET Ifat"),
+  ...perYear(1285, 1414, ETH_SUL("ET Ifat", 1285, 1414, "Sultanato de Ifat")),
+  ...perYear(1415, 1577, ETH_SUL("ET Ifat", 1415, 1577, "Sultanato de Adal")),
+  ...join(1578, 1912, "Ethiopia", "ET Ifat"),
+  ...join(-3100, 1414, "Ethiopia", "ET Adal"),
+  ...perYear(1415, 1577, ETH_SUL("ET Adal", 1415, 1577, "Sultanato de Adal")),
+  ...join(1578, 1912, "Ethiopia", "ET Adal"),
+  ...join(-3100, 1533, "Ethiopia", "ET Adal II"),
+  ...perYear(1534, 1546, ETH_SUL("ET Adal II", 1534, 1546, "Sultanato de Adal")),
+  ...join(1547, 1912, "Ethiopia", "ET Adal II"),
+];
+
 // Vármia (Príncipe-Bispado) e o resto da Prússia Real a leste do Vístula: coroa polonesa da Segunda Paz de Thorn (1466)
 // à Primeira Partilha (1772) (Wikipedia: Prince-Bishopric of Warmia, Royal Prussia). A chave "East Prussia" do mapa de 1900
 // cobria tudo como Prússia. Forma: Cliopatria e OHM (hist-shapes/warmia-1466-1772.geojson).
@@ -456,4 +474,4 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...SARD, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
