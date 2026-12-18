@@ -1213,6 +1213,276 @@
   ]
  },
  {
+  "id": "darwin",
+  "name": "Darwin no HMS Beagle",
+  "y0": 1831,
+  "y1": 1836,
+  "w": "en:Second voyage of HMS Beagle",
+  "c": "#5B7F2B",
+  "src": "en:Second voyage of HMS Beagle (Plymouth dez/1831; Galápagos set–out/1835; volta a Falmouth out/1836)",
+  "p": [
+   {
+    "n": "Plymouth",
+    "lat": 50.3714,
+    "lon": -4.1422,
+    "w": "en:Plymouth",
+    "y": 1831
+   },
+   {
+    "n": "Santiago (Cabo Verde)",
+    "lat": 15.0667,
+    "lon": -23.6333,
+    "w": "en:Santiago, Cape Verde",
+    "y": 1832
+   },
+   {
+    "n": "Salvador",
+    "lat": -12.9747,
+    "lon": -38.4767,
+    "w": "en:Salvador, Bahia",
+    "y": 1832
+   },
+   {
+    "n": "",
+    "lat": -18,
+    "lon": -36
+   },
+   {
+    "n": "Rio de Janeiro",
+    "lat": -22.9111,
+    "lon": -43.2056,
+    "w": "en:Rio de Janeiro",
+    "y": 1832
+   },
+   {
+    "n": "",
+    "lat": -33,
+    "lon": -50
+   },
+   {
+    "n": "Montevidéu",
+    "lat": -34.9056,
+    "lon": -56.1842,
+    "w": "en:Montevideo",
+    "y": 1832
+   },
+   {
+    "n": "",
+    "lat": -39.5,
+    "lon": -57
+   },
+   {
+    "n": "Bahía Blanca",
+    "lat": -38.7167,
+    "lon": -62.2667,
+    "w": "en:Bahía Blanca",
+    "y": 1832
+   },
+   {
+    "n": "",
+    "lat": -52,
+    "lon": -63
+   },
+   {
+    "n": "Terra do Fogo",
+    "lat": -54,
+    "lon": -70,
+    "w": "en:Tierra del Fuego",
+    "y": 1832
+   },
+   {
+    "n": "Ilhas Malvinas",
+    "lat": -51.73,
+    "lon": -59.22,
+    "w": "en:Falkland Islands",
+    "y": 1833
+   },
+   {
+    "n": "",
+    "lat": -52.4,
+    "lon": -68
+   },
+   {
+    "n": "",
+    "lat": -52.6,
+    "lon": -69.5
+   },
+   {
+    "n": "",
+    "lat": -53.3,
+    "lon": -70.7
+   },
+   {
+    "n": "",
+    "lat": -53.9,
+    "lon": -71.8
+   },
+   {
+    "n": "",
+    "lat": -52.7,
+    "lon": -74.8
+   },
+   {
+    "n": "",
+    "lat": -52,
+    "lon": -76
+   },
+   {
+    "n": "",
+    "lat": -44,
+    "lon": -76
+   },
+   {
+    "n": "Valparaíso",
+    "lat": -33.0461,
+    "lon": -71.6197,
+    "w": "en:Valparaíso",
+    "y": 1834
+   },
+   {
+    "n": "Ilha de Chiloé",
+    "lat": -42.6767,
+    "lon": -73.9933,
+    "w": "en:Chiloé Island",
+    "y": 1834
+   },
+   {
+    "n": "Valdivia",
+    "lat": -39.8139,
+    "lon": -73.2458,
+    "w": "en:Valdivia",
+    "y": 1835
+   },
+   {
+    "n": "Concepción",
+    "lat": -36.8282,
+    "lon": -73.0514,
+    "w": "en:Concepción, Chile",
+    "y": 1835
+   },
+   {
+    "n": "Callao (Lima)",
+    "lat": -12.0522,
+    "lon": -77.1392,
+    "w": "en:Callao",
+    "y": 1835
+   },
+   {
+    "n": "Ilhas Galápagos",
+    "lat": -0.5,
+    "lon": -90.5,
+    "w": "en:Galápagos Islands",
+    "y": 1835
+   },
+   {
+    "n": "Taiti",
+    "lat": -17.6667,
+    "lon": -149.4167,
+    "w": "en:Tahiti",
+    "y": 1835
+   },
+   {
+    "n": "Bay of Islands (Nova Zelândia)",
+    "lat": -35.2,
+    "lon": 174.1667,
+    "w": "en:Bay of Islands",
+    "y": 1835
+   },
+   {
+    "n": "Sydney",
+    "lat": -33.8678,
+    "lon": 151.21,
+    "w": "en:Sydney",
+    "y": 1836
+   },
+   {
+    "n": "Hobart",
+    "lat": -42.8806,
+    "lon": 147.325,
+    "w": "en:Hobart",
+    "y": 1836
+   },
+   {
+    "n": "King George Sound",
+    "lat": -35.0333,
+    "lon": 117.9333,
+    "w": "en:King George Sound",
+    "y": 1836
+   },
+   {
+    "n": "Ilhas Cocos (Keeling)",
+    "lat": -12.1175,
+    "lon": 96.895,
+    "w": "en:Cocos (Keeling) Islands",
+    "y": 1836
+   },
+   {
+    "n": "Maurício",
+    "lat": -20.2,
+    "lon": 57.5,
+    "w": "en:Mauritius",
+    "y": 1836
+   },
+   {
+    "n": "",
+    "lat": -30,
+    "lon": 48
+   },
+   {
+    "n": "Cidade do Cabo",
+    "lat": -33.9253,
+    "lon": 18.4239,
+    "w": "en:Cape Town",
+    "y": 1836
+   },
+   {
+    "n": "Santa Helena",
+    "lat": -15.965,
+    "lon": -5.715,
+    "w": "en:Saint Helena",
+    "y": 1836
+   },
+   {
+    "n": "Ilha de Ascensão",
+    "lat": -7.9333,
+    "lon": -14.3667,
+    "w": "en:Ascension Island",
+    "y": 1836
+   },
+   {
+    "n": "Salvador",
+    "lat": -12.9747,
+    "lon": -38.4767,
+    "w": "en:Salvador, Bahia",
+    "y": 1836
+   },
+   {
+    "n": "",
+    "lat": -10,
+    "lon": -33
+   },
+   {
+    "n": "",
+    "lat": -3,
+    "lon": -32
+   },
+   {
+    "n": "Açores (Terceira)",
+    "lat": 38.7278,
+    "lon": -27.2133,
+    "w": "en:Terceira Island",
+    "y": 1836
+   },
+   {
+    "n": "Falmouth (Inglaterra)",
+    "lat": 50.15,
+    "lon": -5.07,
+    "w": "en:Falmouth, Cornwall",
+    "y": 1836
+   }
+  ]
+ },
+ {
   "id": "amundsen",
   "name": "Amundsen, até o Polo Sul",
   "y0": 1910,
