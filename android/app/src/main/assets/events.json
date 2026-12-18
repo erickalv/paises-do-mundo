@@ -45,6 +45,15 @@
 "p": 52
 },
 {
+"n": "Construção: Pirâmide de Quéops",
+"y": -2559,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Pirâmide de Quéops",
+"p": 127
+},
+{
 "n": "Início: V dinastia egípcia",
 "y": -2497,
 "lat": 29.8,
@@ -3552,6 +3561,15 @@
 "p": 192
 },
 {
+"n": "Construção: Mosteiro de Santo Antônio (Egito)",
+"y": 298,
+"lat": 28.92,
+"lon": 32.35,
+"k": "soc",
+"w": "pt:Mosteiro de Santo Antônio (Egito)",
+"p": 28
+},
+{
 "n": "Construção: Catedral de Echmiatsin",
 "y": 303,
 "lat": 40.38,
@@ -3672,6 +3690,15 @@
 "k": "",
 "w": "pt:Primeiro Concílio de Niceia",
 "p": 81
+},
+{
+"n": "Construção: Basílica da Natividade",
+"y": 327,
+"lat": 32.0,
+"lon": 35.25,
+"k": "soc",
+"w": "pt:Basílica da Natividade",
+"p": 62
 },
 {
 "n": "Fundação: Canato Rouran",
@@ -3801,6 +3828,15 @@
 "k": "pol",
 "w": "pt:Dinastia Wei do Norte",
 "p": 36
+},
+{
+"n": "Construção: Mosteiro de Sumela",
+"y": 386,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Mosteiro de Sumela",
+"p": 35
 },
 {
 "n": "Batalha do Frígido",
@@ -3985,6 +4021,15 @@
 "k": "mil",
 "w": "pt:Guerra de Albaçus",
 "p": 16
+},
+{
+"n": "Construção: Shaolin",
+"y": 495,
+"lat": 34.51,
+"lon": 112.94,
+"k": "soc",
+"w": "pt:Shaolin",
+"p": 61
 },
 {
 "n": "Guerra Anastácia",
@@ -4389,6 +4434,24 @@
 "w": "pt:Hégira",
 "p": 93,
 "d": "09-23"
+},
+{
+"n": "Construção: Mesquita de Quba",
+"y": 622,
+"lat": 23.72,
+"lon": 44.12,
+"k": "soc",
+"w": "pt:Mesquita de Cuba",
+"p": 61
+},
+{
+"n": "Construção: Al-Masjid an-Nabawi",
+"y": 622,
+"lat": 23.72,
+"lon": 44.12,
+"k": "soc",
+"w": "pt:Mesquita do Profeta",
+"p": 86
 },
 {
 "n": "Batalha de Badre",
@@ -4835,6 +4898,15 @@
 "p": 30
 },
 {
+"n": "Construção: Grande Mesquita de Cairuão",
+"y": 670,
+"lat": 35.68,
+"lon": 10.1,
+"k": "soc",
+"w": "pt:Grande Mesquita de Cairuão",
+"p": 45
+},
+{
 "n": "Guerra Jinshin",
 "y": 672,
 "lat": 35.211,
@@ -4948,6 +5020,15 @@
 "p": 15
 },
 {
+"n": "Construção: Cúpula da Rocha",
+"y": 691,
+"lat": 32.0,
+"lon": 35.25,
+"k": "soc",
+"w": "pt:Cúpula da Rocha",
+"p": 87
+},
+{
 "n": "Cerco de Meca (692)",
 "y": 692,
 "lat": 21.417,
@@ -4993,6 +5074,15 @@
 "p": 48
 },
 {
+"n": "Construção: Mesquita dos Omíadas",
+"y": 706,
+"lat": 35.22,
+"lon": 38.58,
+"k": "soc",
+"w": "pt:Mesquita dos Omíadas",
+"p": 78
+},
+{
 "n": "Cerco de Tiana",
 "y": 707,
 "lat": 37.848,
@@ -5018,6 +5108,15 @@
 "k": "soc",
 "w": "pt:Kofuku-ji",
 "p": 29
+},
+{
+"n": "Construção: Mesquita de Al-Aqsa",
+"y": 710,
+"lat": 32.0,
+"lon": 35.25,
+"k": "soc",
+"w": "pt:Mesquita de Al-Aqsa",
+"p": 103
 },
 {
 "n": "Batalha de Guadalete",
@@ -5469,6 +5568,15 @@
 "p": 10
 },
 {
+"n": "Construção: Grande Mesquita de Samarra",
+"y": 848,
+"lat": 33.0,
+"lon": 43.0,
+"k": "soc",
+"w": "pt:Grande Mesquita de Samarra",
+"p": 43
+},
+{
 "n": "Batalha de Ostia",
 "y": 849,
 "lat": 41.75,
@@ -5666,6 +5774,15 @@
 "p": 38
 },
 {
+"n": "Construção: Mausoléu Samânida",
+"y": 892,
+"lat": 41.0,
+"lon": 66.0,
+"k": "soc",
+"w": "pt:Mausoléu Samânida",
+"p": 32
+},
+{
 "n": "Batalha de Bulgarófigo",
 "y": 896,
 "lat": 41.433,
@@ -5821,6 +5938,15 @@
 "p": 21
 },
 {
+"n": "Construção: Mosteiro de Rila",
+"y": 946,
+"lat": 42.75,
+"lon": 25.5,
+"k": "soc",
+"w": "pt:Mosteiro de Rila",
+"p": 51
+},
+{
 "n": "Fundação: Zhou Tardio",
 "y": 951,
 "lat": 34.8,
@@ -5886,6 +6012,15 @@
 "p": 20
 },
 {
+"n": "Construção: Mesquita de al-Azhar",
+"y": 971,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Mesquita de Alazar",
+"p": 41
+},
+{
 "n": "Batalha de Cedynia",
 "y": 972,
 "lat": 53.25,
@@ -5903,6 +6038,15 @@
 "k": "pol",
 "w": "pt:Reino Zírida",
 "p": 38
+},
+{
+"n": "Construção: Santuário do Imã Ali",
+"y": 977,
+"lat": 32.0,
+"lon": 44.31,
+"k": "soc",
+"w": "pt:Santuário do Imã Ali",
+"p": 52
 },
 {
 "n": "Battle of Tara",
@@ -5960,6 +6104,15 @@
 "p": 13
 },
 {
+"n": "Construção: Gonbad-e Qābus",
+"y": 1006,
+"lat": 37.26,
+"lon": 55.17,
+"k": "soc",
+"w": "pt:Gonbad-e Qābus (torre)",
+"p": 41
+},
+{
 "n": "Construção: Beni Hammad",
 "y": 1007,
 "lat": 28.0,
@@ -5994,6 +6147,15 @@
 "k": "soc",
 "w": "pt:Catedral de Santa Sofia de Kiev",
 "p": 65
+},
+{
+"n": "Construção: Mesquita de al-Hakim",
+"y": 1013,
+"lat": 30.05,
+"lon": 31.26,
+"k": "soc",
+"w": "pt:Mesquita de Aláqueme",
+"p": 26
 },
 {
 "n": "Batalha de Clídio",
@@ -6155,6 +6317,15 @@
 "k": "mil",
 "w": "pt:Guerra Zenkunen",
 "p": 15
+},
+{
+"n": "Construção: Monastério de Kiev-Petchersk",
+"y": 1051,
+"lat": 49.0,
+"lon": 32.0,
+"k": "soc",
+"w": "pt:Mosteiro de Kiev-Petchersk",
+"p": 68
 },
 {
 "n": "Construção: Byōdō-in",
@@ -6469,6 +6640,15 @@
 "p": 33
 },
 {
+"n": "Construção: Grande Mesquita de Argel",
+"y": 1097,
+"lat": 28.0,
+"lon": 1.0,
+"k": "soc",
+"w": "pt:Grande Mesquita de Argel",
+"p": 28
+},
+{
 "n": "Cerco de Ma'arrat al-Numan",
 "y": 1098,
 "lat": 35.643,
@@ -6600,6 +6780,15 @@
 "d": "09-03"
 },
 {
+"n": "Construção: Mosteiro de Ghélati",
+"y": 1106,
+"lat": 42.0,
+"lon": 44.0,
+"k": "soc",
+"w": "pt:Mosteiro de Guelati",
+"p": 54
+},
+{
 "n": "Tratado de Devol",
 "y": 1108,
 "lat": 40.627,
@@ -6617,6 +6806,15 @@
 "w": "pt:Cerco de Sídon",
 "p": 16,
 "d": "10-26"
+},
+{
+"n": "Construção: Torre de Leandro",
+"y": 1110,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Torre de Leandro",
+"p": 45
 },
 {
 "n": "Batalha de Welfesholz",
@@ -6843,6 +7041,15 @@
 "p": 75
 },
 {
+"n": "Construção: Mesquita de Koutoubia",
+"y": 1147,
+"lat": 31.62,
+"lon": -7.99,
+"k": "soc",
+"w": "pt:Mesquita Cutubia",
+"p": 43
+},
+{
 "n": "Cerco de Damasco",
 "y": 1148,
 "lat": 33.512,
@@ -6871,6 +7078,15 @@
 "w": "pt:Batalha de Inabe",
 "p": 22,
 "d": "07-06"
+},
+{
+"n": "Construção: Capela da Ascensão (Jerusalém)",
+"y": 1150,
+"lat": 31.78,
+"lon": 35.24,
+"k": "soc",
+"w": "pt:Capela da Ascensão (Jerusalém)",
+"p": 28
 },
 {
 "n": "Cerco de Ascalão (1153)",
@@ -6968,6 +7184,15 @@
 "k": "pol",
 "w": "pt:Dinastia Aiúbida",
 "p": 74
+},
+{
+"n": "Construção: Grande Mesquita de Al-Nuri",
+"y": 1172,
+"lat": 36.34,
+"lon": 43.13,
+"k": "soc",
+"w": "pt:Grande Mesquita de Nuri (Moçul)",
+"p": 34
 },
 {
 "n": "Batalha de Legnano",
@@ -7628,6 +7853,15 @@
 "k": "pol",
 "w": "pt:Reino Ahom",
 "p": 33
+},
+{
+"n": "Construção: Grande Mesquita de Divriği",
+"y": 1229,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Grande Mesquita e Hospital de Divrigi",
+"p": 41
 },
 {
 "n": "Batalha de Klokotnitsa",
@@ -8409,6 +8643,15 @@
 "d": "06-27"
 },
 {
+"n": "Construção: Mesquita Abu al-Abbas al-Mursi",
+"y": 1307,
+"lat": 27.0,
+"lon": 29.0,
+"k": "soc",
+"w": "pt:Mesquita de Abu Alabás Almurci",
+"p": 28
+},
+{
 "n": "Batalha de Gammelsdorf",
 "y": 1313,
 "lat": 48.55,
@@ -8494,6 +8737,15 @@
 "p": 44
 },
 {
+"n": "Construção: Mesquita de Arap",
+"y": 1325,
+"lat": 41.02,
+"lon": 28.97,
+"k": "soc",
+"w": "pt:Mesquita Árabe",
+"p": 25
+},
+{
 "n": "Batalha de Cassel (1328)",
 "y": 1328,
 "lat": 50.8,
@@ -8548,6 +8800,15 @@
 "k": "pol",
 "w": "pt:Restauração Kemmu",
 "p": 37
+},
+{
+"n": "Construção: Conjunto do Khānegāh e do Santuário do Xeque Safi al-Din",
+"y": 1334,
+"lat": 38.25,
+"lon": 48.29,
+"k": "soc",
+"w": "pt:Conjunto do Canega e do Santuário do Xeque Safiadim",
+"p": 42
 },
 {
 "n": "Fundação: Jalayirids",
@@ -8677,6 +8938,15 @@
 "k": "mil",
 "w": "en:Battle of Auberoche",
 "p": 14
+},
+{
+"n": "Construção: Convento Smolny",
+"y": 1345,
+"lat": 58.65,
+"lon": 70.12,
+"k": "soc",
+"w": "pt:Convento Smolny",
+"p": 27
 },
 {
 "n": "Batalha de Crécy",
@@ -9114,6 +9384,15 @@
 "d": "07-09"
 },
 {
+"n": "Construção: Catedral de Vilnius",
+"y": 1387,
+"lat": 54.69,
+"lon": 25.29,
+"k": "soc",
+"w": "pt:Catedral de Vilnius",
+"p": 35
+},
+{
 "n": "Batalha do Kosovo",
 "y": 1389,
 "lat": 42.718,
@@ -9190,6 +9469,15 @@
 "p": 62
 },
 {
+"n": "Construção: Mosteiro de Ferapontov",
+"y": 1398,
+"lat": 59.96,
+"lon": 38.57,
+"k": "soc",
+"w": "pt:Mosteiro de Ferapontov",
+"p": 39
+},
+{
 "n": "Fundação: Reino de Mysore",
 "y": 1399,
 "lat": 12.42,
@@ -9237,6 +9525,15 @@
 "p": 8
 },
 {
+"n": "Construção: Mesquita Velha",
+"y": 1402,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Mesquita Velha",
+"p": 25
+},
+{
 "n": "Batalha de Shrewsbury",
 "y": 1403,
 "lat": 52.748,
@@ -9245,6 +9542,24 @@
 "w": "pt:Batalha de Shrewsbury",
 "p": 15,
 "d": "07-30"
+},
+{
+"n": "Construção: Mausoléu de Tamerlão",
+"y": 1403,
+"lat": 41.0,
+"lon": 66.0,
+"k": "soc",
+"w": "pt:Mausoléu de Tamerlão",
+"p": 47
+},
+{
+"n": "Construção: Mesquita de Bibi Hanim",
+"y": 1404,
+"lat": 41.0,
+"lon": 66.0,
+"k": "soc",
+"w": "pt:Mesquita de Bibi Hanim",
+"p": 43
 },
 {
 "n": "1ª viagem de Zheng He",
@@ -9510,6 +9825,15 @@
 "p": 70
 },
 {
+"n": "Construção: Mesquita Üç Şerefeli",
+"y": 1438,
+"lat": 39.0,
+"lon": 36.0,
+"k": "soc",
+"w": "pt:Mesquita Üç Şerefeli",
+"p": 25
+},
+{
 "n": "Batalha de Anghiari",
 "y": 1440,
 "lat": 43.547,
@@ -9727,6 +10051,24 @@
 "p": 15
 },
 {
+"n": "Construção: Castelo Edo",
+"y": 1457,
+"lat": 35.69,
+"lon": 139.75,
+"k": "soc",
+"w": "pt:Castelo Edo",
+"p": 40
+},
+{
+"n": "Construção: Mesquita de Eyüp Sultan",
+"y": 1458,
+"lat": 41.05,
+"lon": 28.93,
+"k": "soc",
+"w": "pt:Mesquita de Eyüp Sultan",
+"p": 29
+},
+{
 "n": "Batalha de Northampton",
 "y": 1460,
 "lat": 52.223,
@@ -9813,6 +10155,15 @@
 "p": 64
 },
 {
+"n": "Construção: Mesquita de Fatih",
+"y": 1464,
+"lat": 41.02,
+"lon": 28.95,
+"k": "soc",
+"w": "pt:Mesquita do Conquistador",
+"p": 39
+},
+{
 "n": "Fundação: Canato Cazaque",
 "y": 1465,
 "lat": 44.16,
@@ -9829,6 +10180,15 @@
 "k": "pol",
 "w": "pt:Reino da Caquécia",
 "p": 30
+},
+{
+"n": "Construção: Mesquita Azul",
+"y": 1465,
+"lat": 32.0,
+"lon": 53.0,
+"k": "soc",
+"w": "pt:Mesquita Azul (Tabriz)",
+"p": 34
 },
 {
 "n": "Fundação: Canato de Astracã",
@@ -10164,6 +10524,15 @@
 "k": "mil",
 "w": "en:Battle of Fornovo",
 "p": 19
+},
+{
+"n": "Construção: Túmulo de Askia",
+"y": 1495,
+"lat": 17.0,
+"lon": -4.0,
+"k": "soc",
+"w": "pt:Túmulo de Ásquia",
+"p": 55
 },
 {
 "n": "Fundação: Sultanato de Achém",
