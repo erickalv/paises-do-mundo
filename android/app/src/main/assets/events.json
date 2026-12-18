@@ -11384,6 +11384,15 @@
 "p": 10
 },
 {
+"n": "Willem Janszoon chega à Austrália (cabo York)",
+"y": 1606,
+"lat": -13.9,
+"lon": 141.6,
+"k": "pol",
+"w": "pt:Descoberta da Austrália",
+"p": 25
+},
+{
 "n": "Batalha de Gibraltar",
 "y": 1607,
 "lat": 36.139,
@@ -11775,6 +11784,15 @@
 "k": "mil",
 "w": "pt:Guerra Civil Inglesa",
 "p": 100
+},
+{
+"n": "Abel Tasman avista a Tasmânia",
+"y": 1642,
+"lat": -42.0,
+"lon": 147.0,
+"k": "pol",
+"w": "pt:Abel Tasman",
+"p": 40
 },
 {
 "n": "Primeira Batalha de Newbury",
@@ -14068,6 +14086,16 @@
 "p": 18
 },
 {
+"n": "Cook desembarca na baía de Botany (Austrália)",
+"y": 1770,
+"lat": -34.0,
+"lon": 151.23,
+"k": "pol",
+"w": "pt:Primeira viagem de James Cook",
+"p": 30,
+"d": "04-29"
+},
+{
 "n": "Golpe de Estado de Gustav III",
 "y": 1772,
 "lat": 59.329,
@@ -14698,6 +14726,16 @@
 "k": "mil",
 "w": "pt:Guerra Sino-Nepalesa",
 "p": 21
+},
+{
+"n": "Chegada da Primeira Frota a Sydney",
+"y": 1788,
+"lat": -33.86,
+"lon": 151.21,
+"k": "pol",
+"w": "pt:Primeira Frota",
+"p": 30,
+"d": "01-26"
 },
 {
 "n": "Revolução Francesa",
@@ -16218,6 +16256,15 @@
 "k": "mil",
 "w": "pt:Guerra de Tecumseh",
 "p": 16
+},
+{
+"n": "Kamehameha I unifica o Havaí",
+"y": 1810,
+"lat": 21.31,
+"lon": -157.86,
+"k": "pol",
+"w": "pt:Kamehameha I",
+"p": 40
 },
 {
 "n": "Ata da Declaração de Independência da Venezuela",
@@ -20961,6 +21008,16 @@
 "p": 35
 },
 {
+"n": "Anexação do Havaí pelos Estados Unidos",
+"y": 1898,
+"lat": 21.31,
+"lon": -157.86,
+"k": "pol",
+"w": "pt:Anexação do Havaí",
+"p": 30,
+"d": "07-07"
+},
+{
 "n": "Batalha de Colenso",
 "y": 1899,
 "lat": -28.734,
@@ -21128,6 +21185,16 @@
 "w": "pt:Benjamin Harrison",
 "p": 137,
 "d": "03-13"
+},
+{
+"n": "Federação da Austrália",
+"y": 1901,
+"lat": -33.87,
+"lon": 151.21,
+"k": "pol",
+"w": "pt:Federação da Austrália",
+"p": 30,
+"d": "01-01"
 },
 {
 "n": "Primeiro voo dos irmãos Wright",
@@ -25818,6 +25885,24 @@
 "w": "pt:Batalha de Madagascar",
 "p": 32,
 "d": "05-05"
+},
+{
+"n": "Batalha de Guadalcanal",
+"y": 1942,
+"lat": -9.6,
+"lon": 160.2,
+"k": "mil",
+"w": "pt:Batalha de Guadalcanal",
+"p": 60
+},
+{
+"n": "Campanha da Nova Guiné",
+"y": 1942,
+"lat": -6.0,
+"lon": 147.0,
+"k": "mil",
+"w": "pt:Campanha da Nova Guiné",
+"p": 30
 },
 {
 "n": "Batalha de Kursk",
