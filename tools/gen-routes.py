@@ -94,10 +94,60 @@ ROUTES = [
   pts=[("Nanquim","Nanjing",1405),("Taicang","Taicang",1405),("Quy Nhơn (Champa)","Quy Nhon",None),("Surabaia","Surabaya",None),
        ("Palembang","Palembang",None),("Malaca","Malacca City",None),("Galle","Galle",None),("Calecute","Kozhikode",None),
        ("Ormuz","Hormuz Island",None),("Áden","Aden",None),("Mogadíscio","Mogadishu",None),("Melinde","Malindi",None)]),
+ dict(id="anibal", name="Aníbal, dos Alpes a Canas", y0=-218, y1=-216, wiki="en:Hannibal", color="#7A4A2B",
+  src="en:Hannibal e en:Second Punic War (Sagunto em 218 a.C.; travessia dos Alpes no outono de 218; Ticino e Trébia em 218; Trasimeno em 217; Canas em 216; o passo exato dos Alpes é disputado, por isso só há pontos de desenho)",
+  pts=[("Cartagena (Qart Hadasht)","Cartagena, Spain",-218),("Sagunto","Sagunto",-218),VIA(2.9,42.7),VIA(4.7,44.0),VIA(6.9,45.1),
+       ("Rio Ticino (batalha do Ticino, local exato incerto)","Ticino (river)",-218),("Rio Trébia (batalha da Trébia)","Trebbia",-218),("Lago Trasimeno","Battle of Lake Trasimene",-217),("Canas","Battle of Cannae",-216)]),
+ dict(id="xuanzang", name="Xuanzang, da China à Índia", y0=629, y1=645, wiki="en:Xuanzang", color="#B5852B",
+  src="en:Xuanzang (partida de Chang'an por volta de 629, ou 627 em outras versões; Turfan em 630; Índia; volta a Chang'an em 645)",
+  pts=[("Chang'an (Xi'an)","Xi'an",629),("Dunhuang","Dunhuang",None),("Turfan","Turpan",630),("Samarcanda","Samarkand",None),("Balkh","Balkh",None),
+       ("Bamiyan","Bamyan, Afghanistan",None),("Srinagar","Srinagar",None),("Nalanda (distrito)","Nalanda district",None),("Kanchipuram","Kanchipuram",None),
+       ("Nalanda (distrito)","Nalanda district",None),("Khotan","Hotan",None),("Dunhuang","Dunhuang",None),("Chang'an (Xi'an)","Xi'an",645)]),
+ dict(id="ibnbattuta", name="Ibn Battuta, 30 anos de viagens", y0=1325, y1=1354, wiki="en:Ibn Battuta", color="#2F8F83",
+  src="en:Ibn Battuta (saída de Tânger em 14/jun/1325; Quanzhou em 1345; volta a Tânger em 1349; Mali e Tombuctu; Fez em 1354; as datas das paradas intermediárias variam entre as fontes)",
+  pts=[("Tânger","Tangier",1325),("Túnis","Tunis",None),("Alexandria","Alexandria",None),("Cairo","Cairo",None),("Damasco","Damascus",None),("Meca","Mecca",None),
+       ("Bagdá","Baghdad",None),("Áden","Aden",None),("Mogadíscio","Mogadishu",None),("Quíloa","Kilwa Kisiwani",None),VIA(46,-2),VIA(53,10),VIA(60,20),("Ormuz","Hormuz Island",None),
+       ("Constantinopla (Istambul)","Istanbul",None),("Bucara","Bukhara",None),("Balkh","Balkh",None),("Délhi","Delhi",None),("Calecute","Kozhikode",None),
+       ("Samudra Pasai (atual Lhokseumawe)","Lhokseumawe",None),("Quanzhou","Quanzhou",1345),VIA(105,5),VIA(104,1.5),VIA(95,5.5),VIA(80,5),VIA(60,18),("Ormuz","Hormuz Island",None),("Damasco","Damascus",1348),("Alexandria","Alexandria",None),("Túnis","Tunis",None),("Tânger","Tangier",1349),("Sijilmassa","Sijilmasa",None),
+       ("Walata","Oualata",None),("Tombuctu","Timbuktu",None),("Fez","Fez, Morocco",1354)]),
+ dict(id="cortes", name="Cortés, rumo a Tenochtitlán", y0=1519, y1=1521, wiki="en:Hernán Cortés", color="#A33F4F",
+  src="en:Hernán Cortés e en:Spanish conquest of the Aztec Empire (Cozumel fev/1519; Veracruz abr/1519; Tenochtitlán nov/1519; Otumba jul/1520; queda de Tenochtitlán em ago/1521)",
+  pts=[("Havana","Havana",1519),("Cozumel","Cozumel",1519),("Veracruz","Veracruz, Veracruz",1519),("Tlaxcala","Tlaxcala City",1519),("Cholula","Cholula, Puebla",1519),
+       ("Tenochtitlán","Tenochtitlan",1519),("Otumba","Battle of Otumba",1520),("Tlaxcala","Tlaxcala City",1520),("Tenochtitlán","Tenochtitlan",1521)]),
+ dict(id="pizarro", name="Pizarro, rumo ao Império Inca", y0=1531, y1=1535, wiki="en:Francisco Pizarro", color="#6E5B2E",
+  src="en:Francisco Pizarro e en:Spanish conquest of the Inca Empire (saída do Panamá em 1531; Tumbes e Piura em 1532; Cajamarca em nov/1532; Cusco em 1533; fundação de Lima em jan/1535)",
+  pts=[("Panamá","Panama City",1531),("Tumbes","Tumbes, Peru",1532),("Piura","Piura",1532),("Cajamarca","Cajamarca",1532),("Cusco","Cusco",1533),("Lima","Lima",1535)]),
+ dict(id="lewisclark", name="Lewis e Clark, até o Pacífico", y0=1804, y1=1806, wiki="en:Lewis and Clark Expedition", color="#4C7A3A",
+  src="en:Lewis and Clark Expedition (saída de St. Louis em mai/1804; Fort Mandan no inverno 1804–05; Fort Clatsop em dez/1805; volta a St. Louis em set/1806)",
+  pts=[("St. Louis","St. Louis",1804),("Fort Mandan","Fort Mandan",1804),("Great Falls","Great Falls, Montana",1805),("Three Forks","Three Forks, Montana",1805),
+       ("Passo de Lemhi","Lemhi Pass",1805),("Fort Clatsop","Fort Clatsop",1805),("Fort Mandan","Fort Mandan",1806),("St. Louis","St. Louis",1806)]),
+ dict(id="napoleao", name="Napoleão na Rússia", y0=1812, y1=1812, wiki="en:French invasion of Russia", color="#3A4F8F",
+  src="en:French invasion of Russia (travessia do Niemen em 24/jun/1812; Smolensk em ago; Borodino em 7/set; Moscou em set; retirada pelo mesmo caminho)",
+  pts=[("Kovno (Kaunas)","Kaunas",1812),("Vilna (Vilnius)","Vilnius",1812),("Smolensk","Smolensk",1812),("Borodino","Borodino (village), Mozhaysky District, Moscow Oblast",1812),("Moscou","Moscow",1812),
+       ("Smolensk","Smolensk",1812),("Vilna (Vilnius)","Vilnius",1812),("Kovno (Kaunas)","Kaunas",1812)]),
 ]
 
 OUT = os.path.join(os.path.dirname(__file__), "..", "android", "app", "src", "main", "assets", "routes.json")
 CACHE = os.path.join(os.path.dirname(__file__), "routes-coords.json")
+
+def fetch_rest(titles):
+    """quando a API do MediaWiki limita o IP (429): o resumo REST da página traz a mesma coordenada do artigo"""
+    out = {}
+    for t in titles:
+        u = "https://en.wikipedia.org/api/rest_v1/page/summary/" + urllib.parse.quote(t.replace(" ", "_"), safe="")
+        r = urllib.request.Request(u, headers={"User-Agent": "PaisesDoMundo-tools/1.0 (github.com/erickalv/paises-do-mundo)"})
+        d = None
+        for attempt in range(6):
+            try:
+                d = json.load(urllib.request.urlopen(r, timeout=30)); break
+            except Exception as ex:
+                print("retry", t, ex, file=sys.stderr); time.sleep(15 * (attempt + 1))
+        if d is None:
+            out[t] = None; continue
+        c = d.get("coordinates")
+        out[t] = (round(c["lat"], 4), round(c["lon"], 4), d["title"]) if c else None
+        time.sleep(4)
+    return out
 
 def fetch(titles):
     out = {}
@@ -111,7 +161,7 @@ def fetch(titles):
             except Exception as ex:
                 print("retry", ex, file=sys.stderr); time.sleep(10 * (attempt + 1))
         else:
-            sys.exit("falha na API")
+            return fetch_rest(titles)
         norm = {x["from"]: x["to"] for x in d["query"].get("normalized", [])}
         red = {x["from"]: x["to"] for x in d["query"].get("redirects", [])}
         pages = {p["title"]: p for p in d["query"]["pages"].values()}

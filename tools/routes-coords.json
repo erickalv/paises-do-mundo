@@ -603,5 +603,270 @@
 -33.0461,
 -71.6197,
 "Valparaíso"
+],
+"Baghdad": [
+33.3153,
+44.3661,
+"Baghdad"
+],
+"Bamyan, Afghanistan": [
+34.825,
+67.8333,
+"Bamyan"
+],
+"Battle of Berezina": null,
+"Battle of Borodino": null,
+"Battle of Cannae": [
+41.3064,
+16.1325,
+"Battle of Cannae"
+],
+"Battle of Lake Trasimene": [
+43.1975,
+12.085,
+"Battle of Lake Trasimene"
+],
+"Battle of Otumba": [
+19.6969,
+-98.7547,
+"Battle of Otumba"
+],
+"Battle of the Ticinus": null,
+"Battle of the Trebia": [
+44.9885,
+9.5674,
+"Battle of the Trebia"
+],
+"Bukhara": [
+39.7667,
+64.4231,
+"Bukhara"
+],
+"Cairo": [
+30.0444,
+31.2358,
+"Cairo"
+],
+"Cajamarca": [
+-7.1575,
+-78.5175,
+"Cajamarca"
+],
+"Cartagena, Spain": [
+37.6019,
+-0.9842,
+"Cartagena, Spain"
+],
+"Cholula, Puebla": [
+19.0633,
+-98.3064,
+"Cholula, Puebla"
+],
+"Cozumel": [
+20.42,
+-86.92,
+"Cozumel"
+],
+"Cusco": [
+-13.5169,
+-71.9786,
+"Cusco"
+],
+"Damascus": [
+33.5131,
+36.3094,
+"Damascus"
+],
+"Delhi": [
+28.61,
+77.23,
+"Delhi"
+],
+"Fez, Morocco": [
+34.0433,
+-5.0033,
+"Fez, Morocco"
+],
+"Fort Clatsop": [
+46.1336,
+-123.8803,
+"Fort Clatsop"
+],
+"Fort Mandan": [
+47.2981,
+-101.0872,
+"Fort Mandan"
+],
+"Great Falls, Montana": [
+47.4917,
+-111.2892,
+"Great Falls, Montana"
+],
+"Havana": [
+23.1367,
+-82.3589,
+"Havana"
+],
+"Hotan": [
+37.1167,
+79.9167,
+"Hotan"
+],
+"Istanbul": [
+41.0136,
+28.955,
+"Istanbul"
+],
+"Kanchipuram": [
+12.832,
+79.7037,
+"Kanchipuram"
+],
+"Kaunas": [
+54.8972,
+23.8861,
+"Kaunas"
+],
+"Lemhi Pass": [
+44.9742,
+-113.445,
+"Lemhi Pass"
+],
+"Lima": [
+-12.06,
+-77.0375,
+"Lima"
+],
+"Mecca": [
+21.4225,
+39.8233,
+"Mecca"
+],
+"Moscow": [
+55.7558,
+37.6178,
+"Moscow"
+],
+"Nalanda": null,
+"Oualata": [
+17.3,
+-7.025,
+"Oualata"
+],
+"Panama City": [
+8.9711,
+-79.5347,
+"Panama City"
+],
+"Piura": [
+-5.2,
+-80.6333,
+"Piura"
+],
+"Sagunto": [
+39.68,
+-0.2783,
+"Sagunto"
+],
+"Samudra Pasai Sultanate": null,
+"Sijilmasa": [
+31.28,
+-4.28,
+"Sijilmasa"
+],
+"Smolensk": [
+54.7828,
+32.0453,
+"Smolensk"
+],
+"Srinagar": [
+34.09,
+74.79,
+"Srinagar"
+],
+"St. Louis": [
+38.6272,
+-90.1978,
+"St. Louis"
+],
+"Tangier": [
+35.7767,
+-5.8039,
+"Tangier"
+],
+"Tenochtitlan": [
+19.4333,
+-99.1333,
+"Tenochtitlan"
+],
+"Three Forks, Montana": [
+45.8806,
+-111.5628,
+"Three Forks, Montana"
+],
+"Timbuktu": [
+16.7758,
+-3.0094,
+"Timbuktu"
+],
+"Tlaxcala City": [
+19.3125,
+-98.24,
+"Tlaxcala (city)"
+],
+"Tumbes, Peru": [
+-3.5708,
+-80.4597,
+"Tumbes, Peru"
+],
+"Tunis": [
+36.8064,
+10.1817,
+"Tunis"
+],
+"Turpan": [
+42.9512,
+89.1895,
+"Turpan"
+],
+"Veracruz, Veracruz": [
+19.1903,
+-96.1533,
+"Veracruz (city)"
+],
+"Vilnius": [
+54.6872,
+25.28,
+"Vilnius"
+],
+"Xi'an": [
+34.2611,
+108.9422,
+"Xi'an"
+],
+"Borodino (village), Mozhaysky District, Moscow Oblast": [
+55.5333,
+35.8167,
+"Borodino (village), Mozhaysky District, Moscow Oblast"
+],
+"Lhokseumawe": [
+5.1881,
+97.1403,
+"Lhokseumawe"
+],
+"Nalanda district": [
+25.2,
+85.52,
+"Nalanda district"
+],
+"Ticino (river)": [
+45.1439,
+9.2367,
+"Ticino (river)"
+],
+"Trebbia": [
+45.0702,
+9.6849,
+"Trebbia"
 ]
 }

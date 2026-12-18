@@ -137,6 +137,166 @@
   ]
  },
  {
+  "id": "anibal",
+  "name": "Aníbal, dos Alpes a Canas",
+  "y0": -218,
+  "y1": -216,
+  "w": "en:Hannibal",
+  "c": "#7A4A2B",
+  "src": "en:Hannibal e en:Second Punic War (Sagunto em 218 a.C.; travessia dos Alpes no outono de 218; Ticino e Trébia em 218; Trasimeno em 217; Canas em 216; o passo exato dos Alpes é disputado, por isso só há pontos de desenho)",
+  "p": [
+   {
+    "n": "Cartagena (Qart Hadasht)",
+    "lat": 37.6019,
+    "lon": -0.9842,
+    "w": "en:Cartagena, Spain",
+    "y": -218
+   },
+   {
+    "n": "Sagunto",
+    "lat": 39.68,
+    "lon": -0.2783,
+    "w": "en:Sagunto",
+    "y": -218
+   },
+   {
+    "n": "",
+    "lat": 42.7,
+    "lon": 2.9
+   },
+   {
+    "n": "",
+    "lat": 44.0,
+    "lon": 4.7
+   },
+   {
+    "n": "",
+    "lat": 45.1,
+    "lon": 6.9
+   },
+   {
+    "n": "Rio Ticino (batalha do Ticino, local exato incerto)",
+    "lat": 45.1439,
+    "lon": 9.2367,
+    "w": "en:Ticino (river)",
+    "y": -218
+   },
+   {
+    "n": "Rio Trébia (batalha da Trébia)",
+    "lat": 45.0702,
+    "lon": 9.6849,
+    "w": "en:Trebbia",
+    "y": -218
+   },
+   {
+    "n": "Lago Trasimeno",
+    "lat": 43.1975,
+    "lon": 12.085,
+    "w": "en:Battle of Lake Trasimene",
+    "y": -217
+   },
+   {
+    "n": "Canas",
+    "lat": 41.3064,
+    "lon": 16.1325,
+    "w": "en:Battle of Cannae",
+    "y": -216
+   }
+  ]
+ },
+ {
+  "id": "xuanzang",
+  "name": "Xuanzang, da China à Índia",
+  "y0": 629,
+  "y1": 645,
+  "w": "en:Xuanzang",
+  "c": "#B5852B",
+  "src": "en:Xuanzang (partida de Chang'an por volta de 629, ou 627 em outras versões; Turfan em 630; Índia; volta a Chang'an em 645)",
+  "p": [
+   {
+    "n": "Chang'an (Xi'an)",
+    "lat": 34.2611,
+    "lon": 108.9422,
+    "w": "en:Xi'an",
+    "y": 629
+   },
+   {
+    "n": "Dunhuang",
+    "lat": 40.1411,
+    "lon": 94.6639,
+    "w": "en:Dunhuang"
+   },
+   {
+    "n": "Turfan",
+    "lat": 42.9512,
+    "lon": 89.1895,
+    "w": "en:Turpan",
+    "y": 630
+   },
+   {
+    "n": "Samarcanda",
+    "lat": 39.6547,
+    "lon": 66.9758,
+    "w": "en:Samarkand"
+   },
+   {
+    "n": "Balkh",
+    "lat": 36.7581,
+    "lon": 66.8981,
+    "w": "en:Balkh"
+   },
+   {
+    "n": "Bamiyan",
+    "lat": 34.825,
+    "lon": 67.8333,
+    "w": "en:Bamyan"
+   },
+   {
+    "n": "Srinagar",
+    "lat": 34.09,
+    "lon": 74.79,
+    "w": "en:Srinagar"
+   },
+   {
+    "n": "Nalanda (distrito)",
+    "lat": 25.2,
+    "lon": 85.52,
+    "w": "en:Nalanda district"
+   },
+   {
+    "n": "Kanchipuram",
+    "lat": 12.832,
+    "lon": 79.7037,
+    "w": "en:Kanchipuram"
+   },
+   {
+    "n": "Nalanda (distrito)",
+    "lat": 25.2,
+    "lon": 85.52,
+    "w": "en:Nalanda district"
+   },
+   {
+    "n": "Khotan",
+    "lat": 37.1167,
+    "lon": 79.9167,
+    "w": "en:Hotan"
+   },
+   {
+    "n": "Dunhuang",
+    "lat": 40.1411,
+    "lon": 94.6639,
+    "w": "en:Dunhuang"
+   },
+   {
+    "n": "Chang'an (Xi'an)",
+    "lat": 34.2611,
+    "lon": 108.9422,
+    "w": "en:Xi'an",
+    "y": 645
+   }
+  ]
+ },
+ {
   "id": "leif",
   "name": "Leif Eriksson, rumo à América do Norte",
   "y0": 1000,
@@ -277,6 +437,224 @@
     "lon": 12.3358,
     "w": "en:Venice",
     "y": 1295
+   }
+  ]
+ },
+ {
+  "id": "ibnbattuta",
+  "name": "Ibn Battuta, 30 anos de viagens",
+  "y0": 1325,
+  "y1": 1354,
+  "w": "en:Ibn Battuta",
+  "c": "#2F8F83",
+  "src": "en:Ibn Battuta (saída de Tânger em 14/jun/1325; Quanzhou em 1345; volta a Tânger em 1349; Mali e Tombuctu; Fez em 1354; as datas das paradas intermediárias variam entre as fontes)",
+  "p": [
+   {
+    "n": "Tânger",
+    "lat": 35.7767,
+    "lon": -5.8039,
+    "w": "en:Tangier",
+    "y": 1325
+   },
+   {
+    "n": "Túnis",
+    "lat": 36.8064,
+    "lon": 10.1817,
+    "w": "en:Tunis"
+   },
+   {
+    "n": "Alexandria",
+    "lat": 31.1975,
+    "lon": 29.8925,
+    "w": "en:Alexandria"
+   },
+   {
+    "n": "Cairo",
+    "lat": 30.0444,
+    "lon": 31.2358,
+    "w": "en:Cairo"
+   },
+   {
+    "n": "Damasco",
+    "lat": 33.5131,
+    "lon": 36.3094,
+    "w": "en:Damascus"
+   },
+   {
+    "n": "Meca",
+    "lat": 21.4225,
+    "lon": 39.8233,
+    "w": "en:Mecca"
+   },
+   {
+    "n": "Bagdá",
+    "lat": 33.3153,
+    "lon": 44.3661,
+    "w": "en:Baghdad"
+   },
+   {
+    "n": "Áden",
+    "lat": 12.8,
+    "lon": 45.0333,
+    "w": "en:Aden"
+   },
+   {
+    "n": "Mogadíscio",
+    "lat": 2.0392,
+    "lon": 45.3419,
+    "w": "en:Mogadishu"
+   },
+   {
+    "n": "Quíloa",
+    "lat": -8.96,
+    "lon": 39.5128,
+    "w": "en:Kilwa Kisiwani"
+   },
+   {
+    "n": "",
+    "lat": -2,
+    "lon": 46
+   },
+   {
+    "n": "",
+    "lat": 10,
+    "lon": 53
+   },
+   {
+    "n": "",
+    "lat": 20,
+    "lon": 60
+   },
+   {
+    "n": "Ormuz",
+    "lat": 27.0675,
+    "lon": 56.46,
+    "w": "en:Hormuz Island"
+   },
+   {
+    "n": "Constantinopla (Istambul)",
+    "lat": 41.0136,
+    "lon": 28.955,
+    "w": "en:Istanbul"
+   },
+   {
+    "n": "Bucara",
+    "lat": 39.7667,
+    "lon": 64.4231,
+    "w": "en:Bukhara"
+   },
+   {
+    "n": "Balkh",
+    "lat": 36.7581,
+    "lon": 66.8981,
+    "w": "en:Balkh"
+   },
+   {
+    "n": "Délhi",
+    "lat": 28.61,
+    "lon": 77.23,
+    "w": "en:Delhi"
+   },
+   {
+    "n": "Calecute",
+    "lat": 11.2489,
+    "lon": 75.7839,
+    "w": "en:Kozhikode"
+   },
+   {
+    "n": "Samudra Pasai (atual Lhokseumawe)",
+    "lat": 5.1881,
+    "lon": 97.1403,
+    "w": "en:Lhokseumawe"
+   },
+   {
+    "n": "Quanzhou",
+    "lat": 24.8744,
+    "lon": 118.6757,
+    "w": "en:Quanzhou",
+    "y": 1345
+   },
+   {
+    "n": "",
+    "lat": 5,
+    "lon": 105
+   },
+   {
+    "n": "",
+    "lat": 1.5,
+    "lon": 104
+   },
+   {
+    "n": "",
+    "lat": 5.5,
+    "lon": 95
+   },
+   {
+    "n": "",
+    "lat": 5,
+    "lon": 80
+   },
+   {
+    "n": "",
+    "lat": 18,
+    "lon": 60
+   },
+   {
+    "n": "Ormuz",
+    "lat": 27.0675,
+    "lon": 56.46,
+    "w": "en:Hormuz Island"
+   },
+   {
+    "n": "Damasco",
+    "lat": 33.5131,
+    "lon": 36.3094,
+    "w": "en:Damascus",
+    "y": 1348
+   },
+   {
+    "n": "Alexandria",
+    "lat": 31.1975,
+    "lon": 29.8925,
+    "w": "en:Alexandria"
+   },
+   {
+    "n": "Túnis",
+    "lat": 36.8064,
+    "lon": 10.1817,
+    "w": "en:Tunis"
+   },
+   {
+    "n": "Tânger",
+    "lat": 35.7767,
+    "lon": -5.8039,
+    "w": "en:Tangier",
+    "y": 1349
+   },
+   {
+    "n": "Sijilmassa",
+    "lat": 31.28,
+    "lon": -4.28,
+    "w": "en:Sijilmasa"
+   },
+   {
+    "n": "Walata",
+    "lat": 17.3,
+    "lon": -7.025,
+    "w": "en:Oualata"
+   },
+   {
+    "n": "Tombuctu",
+    "lat": 16.7758,
+    "lon": -3.0094,
+    "w": "en:Timbuktu"
+   },
+   {
+    "n": "Fez",
+    "lat": 34.0433,
+    "lon": -5.0033,
+    "w": "en:Fez, Morocco",
+    "y": 1354
    }
   ]
  },
@@ -856,6 +1234,133 @@
   ]
  },
  {
+  "id": "cortes",
+  "name": "Cortés, rumo a Tenochtitlán",
+  "y0": 1519,
+  "y1": 1521,
+  "w": "en:Hernán Cortés",
+  "c": "#A33F4F",
+  "src": "en:Hernán Cortés e en:Spanish conquest of the Aztec Empire (Cozumel fev/1519; Veracruz abr/1519; Tenochtitlán nov/1519; Otumba jul/1520; queda de Tenochtitlán em ago/1521)",
+  "p": [
+   {
+    "n": "Havana",
+    "lat": 23.1367,
+    "lon": -82.3589,
+    "w": "en:Havana",
+    "y": 1519
+   },
+   {
+    "n": "Cozumel",
+    "lat": 20.42,
+    "lon": -86.92,
+    "w": "en:Cozumel",
+    "y": 1519
+   },
+   {
+    "n": "Veracruz",
+    "lat": 19.1903,
+    "lon": -96.1533,
+    "w": "en:Veracruz (city)",
+    "y": 1519
+   },
+   {
+    "n": "Tlaxcala",
+    "lat": 19.3125,
+    "lon": -98.24,
+    "w": "en:Tlaxcala (city)",
+    "y": 1519
+   },
+   {
+    "n": "Cholula",
+    "lat": 19.0633,
+    "lon": -98.3064,
+    "w": "en:Cholula, Puebla",
+    "y": 1519
+   },
+   {
+    "n": "Tenochtitlán",
+    "lat": 19.4333,
+    "lon": -99.1333,
+    "w": "en:Tenochtitlan",
+    "y": 1519
+   },
+   {
+    "n": "Otumba",
+    "lat": 19.6969,
+    "lon": -98.7547,
+    "w": "en:Battle of Otumba",
+    "y": 1520
+   },
+   {
+    "n": "Tlaxcala",
+    "lat": 19.3125,
+    "lon": -98.24,
+    "w": "en:Tlaxcala (city)",
+    "y": 1520
+   },
+   {
+    "n": "Tenochtitlán",
+    "lat": 19.4333,
+    "lon": -99.1333,
+    "w": "en:Tenochtitlan",
+    "y": 1521
+   }
+  ]
+ },
+ {
+  "id": "pizarro",
+  "name": "Pizarro, rumo ao Império Inca",
+  "y0": 1531,
+  "y1": 1535,
+  "w": "en:Francisco Pizarro",
+  "c": "#6E5B2E",
+  "src": "en:Francisco Pizarro e en:Spanish conquest of the Inca Empire (saída do Panamá em 1531; Tumbes e Piura em 1532; Cajamarca em nov/1532; Cusco em 1533; fundação de Lima em jan/1535)",
+  "p": [
+   {
+    "n": "Panamá",
+    "lat": 8.9711,
+    "lon": -79.5347,
+    "w": "en:Panama City",
+    "y": 1531
+   },
+   {
+    "n": "Tumbes",
+    "lat": -3.5708,
+    "lon": -80.4597,
+    "w": "en:Tumbes, Peru",
+    "y": 1532
+   },
+   {
+    "n": "Piura",
+    "lat": -5.2,
+    "lon": -80.6333,
+    "w": "en:Piura",
+    "y": 1532
+   },
+   {
+    "n": "Cajamarca",
+    "lat": -7.1575,
+    "lon": -78.5175,
+    "w": "en:Cajamarca",
+    "y": 1532
+   },
+   {
+    "n": "Cusco",
+    "lat": -13.5169,
+    "lon": -71.9786,
+    "w": "en:Cusco",
+    "y": 1533
+   },
+   {
+    "n": "Lima",
+    "lat": -12.06,
+    "lon": -77.0375,
+    "w": "en:Lima",
+    "y": 1535
+   }
+  ]
+ },
+ {
   "id": "cook1",
   "name": "James Cook, primeira viagem",
   "y0": 1768,
@@ -1209,6 +1714,140 @@
     "lon": -155.927,
     "w": "en:Kealakekua Bay",
     "y": 1779
+   }
+  ]
+ },
+ {
+  "id": "lewisclark",
+  "name": "Lewis e Clark, até o Pacífico",
+  "y0": 1804,
+  "y1": 1806,
+  "w": "en:Lewis and Clark Expedition",
+  "c": "#4C7A3A",
+  "src": "en:Lewis and Clark Expedition (saída de St. Louis em mai/1804; Fort Mandan no inverno 1804–05; Fort Clatsop em dez/1805; volta a St. Louis em set/1806)",
+  "p": [
+   {
+    "n": "St. Louis",
+    "lat": 38.6272,
+    "lon": -90.1978,
+    "w": "en:St. Louis",
+    "y": 1804
+   },
+   {
+    "n": "Fort Mandan",
+    "lat": 47.2981,
+    "lon": -101.0872,
+    "w": "en:Fort Mandan",
+    "y": 1804
+   },
+   {
+    "n": "Great Falls",
+    "lat": 47.4917,
+    "lon": -111.2892,
+    "w": "en:Great Falls, Montana",
+    "y": 1805
+   },
+   {
+    "n": "Three Forks",
+    "lat": 45.8806,
+    "lon": -111.5628,
+    "w": "en:Three Forks, Montana",
+    "y": 1805
+   },
+   {
+    "n": "Passo de Lemhi",
+    "lat": 44.9742,
+    "lon": -113.445,
+    "w": "en:Lemhi Pass",
+    "y": 1805
+   },
+   {
+    "n": "Fort Clatsop",
+    "lat": 46.1336,
+    "lon": -123.8803,
+    "w": "en:Fort Clatsop",
+    "y": 1805
+   },
+   {
+    "n": "Fort Mandan",
+    "lat": 47.2981,
+    "lon": -101.0872,
+    "w": "en:Fort Mandan",
+    "y": 1806
+   },
+   {
+    "n": "St. Louis",
+    "lat": 38.6272,
+    "lon": -90.1978,
+    "w": "en:St. Louis",
+    "y": 1806
+   }
+  ]
+ },
+ {
+  "id": "napoleao",
+  "name": "Napoleão na Rússia",
+  "y0": 1812,
+  "y1": 1812,
+  "w": "en:French invasion of Russia",
+  "c": "#3A4F8F",
+  "src": "en:French invasion of Russia (travessia do Niemen em 24/jun/1812; Smolensk em ago; Borodino em 7/set; Moscou em set; retirada pelo mesmo caminho)",
+  "p": [
+   {
+    "n": "Kovno (Kaunas)",
+    "lat": 54.8972,
+    "lon": 23.8861,
+    "w": "en:Kaunas",
+    "y": 1812
+   },
+   {
+    "n": "Vilna (Vilnius)",
+    "lat": 54.6872,
+    "lon": 25.28,
+    "w": "en:Vilnius",
+    "y": 1812
+   },
+   {
+    "n": "Smolensk",
+    "lat": 54.7828,
+    "lon": 32.0453,
+    "w": "en:Smolensk",
+    "y": 1812
+   },
+   {
+    "n": "Borodino",
+    "lat": 55.5333,
+    "lon": 35.8167,
+    "w": "en:Borodino (village), Mozhaysky District, Moscow Oblast",
+    "y": 1812
+   },
+   {
+    "n": "Moscou",
+    "lat": 55.7558,
+    "lon": 37.6178,
+    "w": "en:Moscow",
+    "y": 1812
+   },
+   {
+    "n": "Smolensk",
+    "lat": 54.7828,
+    "lon": 32.0453,
+    "w": "en:Smolensk",
+    "y": 1812
+   },
+   {
+    "n": "Vilna (Vilnius)",
+    "lat": 54.6872,
+    "lon": 25.28,
+    "w": "en:Vilnius",
+    "y": 1812
+   },
+   {
+    "n": "Kovno (Kaunas)",
+    "lat": 54.8972,
+    "lon": 23.8861,
+    "w": "en:Kaunas",
+    "y": 1812
    }
   ]
  },
