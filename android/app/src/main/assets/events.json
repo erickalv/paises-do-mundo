@@ -10619,6 +10619,16 @@
 "p": 57
 },
 {
+"n": "Descobrimento do Brasil",
+"y": 1500,
+"lat": -16.44,
+"lon": -39.06,
+"k": "pol",
+"w": "pt:Descobrimento do Brasil",
+"p": 45,
+"d": "04-22"
+},
+{
 "n": "Batalha de Cerignola",
 "y": 1503,
 "lat": 41.267,
@@ -11183,6 +11193,16 @@
 "k": "mil",
 "w": "en:Battle of Tucapel",
 "p": 8
+},
+{
+"n": "Fundação de São Paulo",
+"y": 1554,
+"lat": -23.55,
+"lon": -46.63,
+"k": "soc",
+"w": "pt:Fundação de São Paulo",
+"p": 25,
+"d": "01-25"
 },
 {
 "n": "Paz de Augsburgo",
@@ -11922,6 +11942,15 @@
 "p": 10
 },
 {
+"n": "Captura da Bahia",
+"y": 1624,
+"lat": -12.98,
+"lon": -38.49,
+"k": "pol",
+"w": "pt:Captura da Bahia",
+"p": 25
+},
+{
 "n": "Guerra Anglo-Espanhola de 1625–1630",
 "y": 1625,
 "lat": 0.0,
@@ -11930,6 +11959,15 @@
 "w": "pt:Guerra Anglo-Espanhola (1625–1630)",
 "p": 17,
 "d": "11-01"
+},
+{
+"n": "Restauração da Bahia",
+"y": 1625,
+"lat": -12.97,
+"lon": -38.51,
+"k": "mil",
+"w": "pt:Jornada dos Vassalos",
+"p": 25
 },
 {
 "n": "Batalha de Lutter am Barenberge",
@@ -11989,6 +12027,15 @@
 "d": "09-26"
 },
 {
+"n": "Brasil Holandês",
+"y": 1630,
+"lat": -8.05,
+"lon": -34.88,
+"k": "pol",
+"w": "pt:Nova Holanda",
+"p": 45
+},
+{
 "n": "Batalha de Breitenfeld",
 "y": 1631,
 "lat": 51.4,
@@ -12007,6 +12054,15 @@
 "k": "mil",
 "w": "en:Battle of Werben",
 "p": 14
+},
+{
+"n": "Batalha Naval de Abrolhos",
+"y": 1631,
+"lat": -18.03,
+"lon": -38.67,
+"k": "mil",
+"w": "pt:Batalha Naval dos Abrolhos",
+"p": 25
 },
 {
 "n": "Batalha de Lützen",
@@ -12135,6 +12191,24 @@
 "k": "mil",
 "w": "en:Battle of Newburn",
 "p": 8
+},
+{
+"n": "Batalha de M'Bororé",
+"y": 1641,
+"lat": -27.72,
+"lon": -54.92,
+"k": "mil",
+"w": "pt:Batalha de M'Bororé",
+"p": 25
+},
+{
+"n": "Aclamação de Amador Bueno",
+"y": 1641,
+"lat": -23.55,
+"lon": -46.63,
+"k": "pol",
+"w": "pt:Aclamação de Amador Bueno",
+"p": 25
 },
 {
 "n": "Batalha de Turnham Green",
@@ -12278,6 +12352,24 @@
 "w": "pt:Guerra de Creta (1645–1669)",
 "p": 36,
 "d": "06-23"
+},
+{
+"n": "Insurreição Pernambucana",
+"y": 1645,
+"lat": -8.05,
+"lon": -34.9,
+"k": "mil",
+"w": "pt:Insurreição Pernambucana",
+"p": 25
+},
+{
+"n": "Batalha do Monte das Tabocas",
+"y": 1645,
+"lat": -8.13,
+"lon": -35.31,
+"k": "mil",
+"w": "pt:Batalha do Monte das Tabocas",
+"p": 25
 },
 {
 "n": "Batalha de Benburb",
@@ -13094,6 +13186,16 @@
 "p": 10
 },
 {
+"n": "Quilombo dos Palmares",
+"y": 1695,
+"lat": -9.0,
+"lon": -36.0,
+"k": "pol",
+"w": "pt:Quilombo dos Palmares",
+"p": 45,
+"d": "11-20"
+},
+{
 "n": "Batalha de Zenta",
 "y": 1697,
 "lat": 45.926,
@@ -13431,6 +13533,15 @@
 "p": 14
 },
 {
+"n": "Guerra dos Mascates",
+"y": 1710,
+"lat": -8.05,
+"lon": -34.88,
+"k": "mil",
+"w": "pt:Guerra dos Mascates",
+"p": 25
+},
+{
 "n": "Batalha de Denain",
 "y": 1712,
 "lat": 50.329,
@@ -13565,6 +13676,15 @@
 "k": "mil",
 "w": "en:Battle of Grengam",
 "p": 15
+},
+{
+"n": "Revolta de Vila Rica",
+"y": 1720,
+"lat": -20.39,
+"lon": -43.5,
+"k": "pol",
+"w": "pt:Revolta de Vila Rica",
+"p": 25
 },
 {
 "n": "Tratado de Nystad",
@@ -13937,6 +14057,16 @@
 "k": "mil",
 "w": "en:Battle of Ambur",
 "p": 10
+},
+{
+"n": "Tratado de Madri (1750)",
+"y": 1750,
+"lat": 40.42,
+"lon": -3.7,
+"k": "dip",
+"w": "pt:Tratado de Madrid (1750)",
+"p": 25,
+"d": "01-13"
 },
 {
 "n": "Nascimento de James Madison",
@@ -15195,7 +15325,7 @@
 "lon": -43.5,
 "k": "soc",
 "w": "pt:Inconfidência Mineira",
-"p": 14
+"p": 45
 },
 {
 "n": "Batalha de Vyborg Bay",
@@ -15729,6 +15859,15 @@
 "w": "pt:Quase-guerra",
 "p": 32,
 "d": "07-07"
+},
+{
+"n": "Conjuração Baiana",
+"y": 1798,
+"lat": -12.97,
+"lon": -38.51,
+"k": "pol",
+"w": "pt:Conjuração Baiana",
+"p": 45
 },
 {
 "n": "Golpe de 18 de Brumário",
@@ -17237,6 +17376,16 @@
 "d": "02-12"
 },
 {
+"n": "Revolução Pernambucana de 1817",
+"y": 1817,
+"lat": -8.05,
+"lon": -34.88,
+"k": "pol",
+"w": "pt:Revolução Pernambucana",
+"p": 25,
+"d": "03-06"
+},
+{
 "n": "Batalha de Maipú",
 "y": 1818,
 "lat": -33.501,
@@ -17403,7 +17552,7 @@
 "lon": -46.609,
 "k": "pol",
 "w": "pt:Independência do Brasil",
-"p": 27,
+"p": 45,
 "d": "09-07"
 },
 {
@@ -17445,6 +17594,25 @@
 "d": "10-04"
 },
 {
+"n": "Batalha de Pirajá",
+"y": 1822,
+"lat": -12.89,
+"lon": -38.46,
+"k": "mil",
+"w": "pt:Batalha de Pirajá",
+"p": 25,
+"d": "11-08"
+},
+{
+"n": "Cerco de Salvador",
+"y": 1822,
+"lat": -12.97,
+"lon": -38.51,
+"k": "mil",
+"w": "pt:Cerco de Salvador",
+"p": 25
+},
+{
 "n": "Batalha de Karpenisi",
 "y": 1823,
 "lat": 39.056,
@@ -17470,6 +17638,16 @@
 "k": "",
 "w": "pt:Doutrina Monroe",
 "p": 71
+},
+{
+"n": "Batalha do Jenipapo",
+"y": 1823,
+"lat": -4.9,
+"lon": -42.5,
+"k": "mil",
+"w": "pt:Batalha do Jenipapo",
+"p": 25,
+"d": "03-13"
 },
 {
 "n": "Batalha de Ayacucho",
@@ -17550,6 +17728,15 @@
 "d": "08-06"
 },
 {
+"n": "Confederação do Equador",
+"y": 1824,
+"lat": -8.05,
+"lon": -34.88,
+"k": "pol",
+"w": "pt:Confederação do Equador",
+"p": 25
+},
+{
 "n": "Revolta Dezembrista",
 "y": 1825,
 "lat": 59.934,
@@ -17588,6 +17775,15 @@
 "w": "pt:Guerra da Cisplatina",
 "p": 27,
 "d": "12-10"
+},
+{
+"n": "Tratado do Rio de Janeiro (1825)",
+"y": 1825,
+"lat": -22.91,
+"lon": -43.21,
+"k": "pol",
+"w": "pt:Tratado do Rio de Janeiro (1825)",
+"p": 25
 },
 {
 "n": "Convenção de Akkerman",
@@ -17695,6 +17891,15 @@
 "k": "mil",
 "w": "pt:Guerra Russo-Turca (1828–1829)",
 "p": 45
+},
+{
+"n": "Convenção Preliminar de Paz",
+"y": 1828,
+"lat": -22.91,
+"lon": -43.21,
+"k": "pol",
+"w": "pt:Tratado do Rio de Janeiro (1828)",
+"p": 25
 },
 {
 "n": "Tratado de Adrianópolis",
@@ -17815,6 +18020,16 @@
 "p": 27
 },
 {
+"n": "Abdicação de Pedro I",
+"y": 1831,
+"lat": -22.9,
+"lon": -43.2,
+"k": "pol",
+"w": "pt:Abdicação de Pedro I do Brasil",
+"p": 45,
+"d": "04-07"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1832",
 "y": 1832,
 "lat": 38.895,
@@ -17891,7 +18106,7 @@
 "lon": -52.367,
 "k": "mil",
 "w": "pt:Guerra dos Farrapos",
-"p": 24,
+"p": 45,
 "d": "09-20"
 },
 {
@@ -18041,6 +18256,15 @@
 "d": "12-07"
 },
 {
+"n": "Sabinada",
+"y": 1837,
+"lat": -12.97,
+"lon": -38.51,
+"k": "pol",
+"w": "pt:Sabinada",
+"p": 25
+},
+{
 "n": "Batalha de Blood River",
 "y": 1838,
 "lat": -28.105,
@@ -18067,6 +18291,15 @@
 "w": "pt:Guerra dos Pastéis",
 "p": 30,
 "d": "11-27"
+},
+{
+"n": "Balaiada",
+"y": 1838,
+"lat": -5.1,
+"lon": -42.8,
+"k": "pol",
+"w": "pt:Balaiada",
+"p": 25
 },
 {
 "n": "Tratado de Londres",
@@ -18213,6 +18446,15 @@
 "w": "pt:Abdulamide II",
 "p": 104,
 "d": "09-21"
+},
+{
+"n": "Revoltas Liberais",
+"y": 1842,
+"lat": -22.03,
+"lon": -42.7,
+"k": "pol",
+"w": "pt:Revoltas liberais de 1842",
+"p": 25
 },
 {
 "n": "Revolução de 3 de setembro de 1843",
@@ -18625,6 +18867,16 @@
 "k": "",
 "w": "pt:Rebelião Taiping",
 "p": 67
+},
+{
+"n": "Lei Eusébio de Queirós",
+"y": 1850,
+"lat": -22.9,
+"lon": -43.2,
+"k": "soc",
+"w": "pt:Lei Eusébio de Queirós",
+"p": 25,
+"d": "09-04"
 },
 {
 "n": "Golpe de Estado na França em 1851",
@@ -19787,6 +20039,15 @@
 "d": "11-02"
 },
 {
+"n": "Cerco de Uruguaiana",
+"y": 1865,
+"lat": -29.75,
+"lon": -57.09,
+"k": "mil",
+"w": "pt:Cerco de Uruguaiana",
+"p": 25
+},
+{
 "n": "Batalha de Königgrätz",
 "y": 1866,
 "lat": 50.21,
@@ -19872,6 +20133,25 @@
 "w": "pt:Batalha de Estero Bellaco",
 "p": 10,
 "d": "05-02"
+},
+{
+"n": "Batalha de Tuiuti",
+"y": 1866,
+"lat": -27.1,
+"lon": -58.5,
+"k": "mil",
+"w": "pt:Batalha de Tuiuti",
+"p": 25,
+"d": "05-24"
+},
+{
+"n": "Batalha de Curupaiti",
+"y": 1866,
+"lat": -27.11,
+"lon": -58.57,
+"k": "mil",
+"w": "pt:Batalha de Curupaiti",
+"p": 25
 },
 {
 "n": "Compra do Alasca",
@@ -20033,6 +20313,24 @@
 "w": "pt:Batalha Naval de Aua",
 "p": 16,
 "d": "01-28"
+},
+{
+"n": "Batalha de Lomas Valentinas",
+"y": 1868,
+"lat": -25.59,
+"lon": -57.52,
+"k": "mil",
+"w": "pt:Batalha de Lomas Valentinas",
+"p": 25
+},
+{
+"n": "Batalha de Itororó",
+"y": 1868,
+"lat": -25.45,
+"lon": -57.53,
+"k": "mil",
+"w": "pt:Batalha de Itororó",
+"p": 25
 },
 {
 "n": "Inauguração do Canal de Suez",
@@ -20235,6 +20533,16 @@
 "k": "",
 "w": "pt:Missão Iwakura",
 "p": 25
+},
+{
+"n": "Lei do Ventre Livre",
+"y": 1871,
+"lat": -22.9,
+"lon": -43.2,
+"k": "soc",
+"w": "pt:Lei do Ventre Livre",
+"p": 25,
+"d": "09-28"
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 1872",
@@ -20891,7 +21199,7 @@
 "lon": -43.17,
 "k": "pol",
 "w": "pt:Lei Áurea",
-"p": 22
+"p": 45
 },
 {
 "n": "Proclamação da República no Brasil",
@@ -20900,7 +21208,7 @@
 "lon": -43.176,
 "k": "pol",
 "w": "pt:Proclamação da República do Brasil",
-"p": 16,
+"p": 45,
 "d": "11-15"
 },
 {
@@ -21014,7 +21322,7 @@
 "lon": -39.164,
 "k": "mil",
 "w": "pt:Guerra de Canudos",
-"p": 21
+"p": 45
 },
 {
 "n": "Revolta da Armada",
@@ -21043,6 +21351,15 @@
 "k": "mil",
 "w": "pt:Primeira Guerra de Matabele",
 "p": 24
+},
+{
+"n": "Revolução Federalista",
+"y": 1893,
+"lat": -30.0,
+"lon": -51.2,
+"k": "mil",
+"w": "pt:Revolução Federalista",
+"p": 25
 },
 {
 "n": "Massacres hamidianos",
@@ -21634,6 +21951,16 @@
 "p": 42
 },
 {
+"n": "Tratado de Petrópolis",
+"y": 1903,
+"lat": -22.5,
+"lon": -43.18,
+"k": "dip",
+"w": "pt:Tratado de Petrópolis",
+"p": 25,
+"d": "11-17"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1904",
 "y": 1904,
 "lat": 38.895,
@@ -21751,6 +22078,16 @@
 "w": "pt:Cerco de Port Arthur",
 "p": 27,
 "d": "08-01"
+},
+{
+"n": "Revolta da Vacina",
+"y": 1904,
+"lat": -22.9,
+"lon": -43.2,
+"k": "soc",
+"w": "pt:Revolta da Vacina",
+"p": 25,
+"d": "11-10"
 },
 {
 "n": "Revolução Russa de 1905",
@@ -22027,6 +22364,16 @@
 "k": "pol",
 "w": "pt:União Sul-Africana",
 "p": 64
+},
+{
+"n": "Revolta da Chibata",
+"y": 1910,
+"lat": -22.9,
+"lon": -43.2,
+"k": "pol",
+"w": "pt:Revolta da Chibata",
+"p": 25,
+"d": "11-22"
 },
 {
 "n": "Revolta de Wuchang",
@@ -23892,6 +24239,16 @@
 "d": "08-26"
 },
 {
+"n": "Semana de Arte Moderna",
+"y": 1922,
+"lat": -23.55,
+"lon": -46.64,
+"k": "soc",
+"w": "pt:Semana de Arte Moderna",
+"p": 25,
+"d": "02-13"
+},
+{
 "n": "Tratado de Lausanne",
 "y": 1923,
 "lat": 46.533,
@@ -24098,6 +24455,16 @@
 "w": "pt:Jogos Olímpicos de Inverno de 1924",
 "p": 80,
 "d": "01-25"
+},
+{
+"n": "Revolta Paulista de 1924",
+"y": 1924,
+"lat": -23.55,
+"lon": -46.63,
+"k": "mil",
+"w": "pt:Revolta Paulista de 1924",
+"p": 25,
+"d": "07-05"
 },
 {
 "n": "Tratados de Locarno",
@@ -24488,7 +24855,7 @@
 "lon": -47.883,
 "k": "pol",
 "w": "pt:Revolução de 1930",
-"p": 15,
+"p": 45,
 "pl": "Brasil"
 },
 {
@@ -25194,6 +25561,16 @@
 "k": "",
 "w": "pt:Batalha de Nanquim",
 "p": 26
+},
+{
+"n": "Estado Novo (Brasil)",
+"y": 1937,
+"lat": -22.9,
+"lon": -43.2,
+"k": "pol",
+"w": "pt:Estado Novo (Brasil)",
+"p": 45,
+"d": "11-10"
 },
 {
 "n": "Acordo de Munique",
@@ -27216,6 +27593,16 @@
 "p": 12
 },
 {
+"n": "Batalha de Monte Castelo",
+"y": 1945,
+"lat": 44.1,
+"lon": 10.9,
+"k": "mil",
+"w": "pt:Batalha de Monte Castello",
+"p": 25,
+"d": "02-21"
+},
+{
 "n": "Referendo institucional italiano de 1946",
 "y": 1946,
 "lat": 41.893,
@@ -27865,6 +28252,16 @@
 "p": 72
 },
 {
+"n": "Suicídio de Getúlio Vargas",
+"y": 1954,
+"lat": -22.9,
+"lon": -43.2,
+"k": "pol",
+"w": "pt:Morte de Getúlio Vargas",
+"p": 25,
+"d": "08-24"
+},
+{
 "n": "Tratado do Estado Austríaco",
 "y": 1955,
 "lat": 48.193,
@@ -28257,6 +28654,16 @@
 "p": 48
 },
 {
+"n": "Inauguração de Brasília",
+"y": 1960,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Inauguração de Brasília",
+"p": 45,
+"d": "04-21"
+},
+{
 "n": "Convenção de Viena sobre Relações Diplomáticas",
 "y": 1961,
 "lat": 48.208,
@@ -28559,7 +28966,7 @@
 "lon": -47.883,
 "k": "pol",
 "w": "pt:Golpe de Estado no Brasil em 1964",
-"p": 27,
+"p": 45,
 "pl": "Brasil",
 "d": "04-01"
 },
@@ -28592,6 +28999,15 @@
 "k": "",
 "w": "pt:Lei dos Direitos Civis de 1964",
 "p": 42
+},
+{
+"n": "Ditadura militar brasileira",
+"y": 1964,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Ditadura militar brasileira",
+"p": 32
 },
 {
 "n": "Tratado de Fusão",
@@ -28718,6 +29134,15 @@
 "k": "",
 "w": "pt:Revolução Cultural Chinesa",
 "p": 125
+},
+{
+"n": "Guerrilha do Araguaia",
+"y": 1966,
+"lat": -6.0,
+"lon": -48.5,
+"k": "mil",
+"w": "pt:Guerrilha do Araguaia",
+"p": 25
 },
 {
 "n": "Incidente da facção Kapsan",
@@ -28925,6 +29350,16 @@
 "w": "pt:Kolinda Grabar-Kitarović",
 "p": 109,
 "d": "04-29"
+},
+{
+"n": "Ato Institucional Número Cinco",
+"y": 1968,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Ato Institucional n.º 5",
+"p": 25,
+"d": "12-13"
 },
 {
 "n": "Rebelião de Stonewall",
@@ -29987,6 +30422,16 @@
 "d": "02-09"
 },
 {
+"n": "Diretas Já",
+"y": 1984,
+"lat": -23.55,
+"lon": -46.63,
+"k": "pol",
+"w": "pt:Diretas Já",
+"p": 45,
+"d": "04-16"
+},
+{
 "n": "Acordo de Schengen",
 "y": 1985,
 "lat": 49.47,
@@ -30047,6 +30492,16 @@
 "w": "pt:Enver Hoxha",
 "p": 104,
 "d": "04-11"
+},
+{
+"n": "Redemocratização do Brasil",
+"y": 1985,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Redemocratização do Brasil",
+"p": 25,
+"d": "03-15"
 },
 {
 "n": "Acidente de Chernobyl",
@@ -30211,6 +30666,16 @@
 "p": 85
 },
 {
+"n": "Constituição brasileira de 1988",
+"y": 1988,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Constituição brasileira de 1988",
+"p": 45,
+"d": "10-05"
+},
+{
 "n": "Protestos da Praça da Paz Celestial",
 "y": 1989,
 "lat": 39.903,
@@ -30323,6 +30788,16 @@
 "k": "pes",
 "w": "pt:Ruhollah Khomeini",
 "p": 134
+},
+{
+"n": "Eleição presidencial no Brasil em 1989",
+"y": 1989,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Eleição presidencial no Brasil em 1989",
+"p": 25,
+"d": "11-15"
 },
 {
 "n": "Janeiro Negro",
@@ -30686,6 +31161,36 @@
 "d": "05-17"
 },
 {
+"n": "Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento",
+"y": 1992,
+"lat": -22.9,
+"lon": -43.2,
+"k": "dip",
+"w": "pt:Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento",
+"p": 45,
+"d": "06-03"
+},
+{
+"n": "Impeachment de Fernando Collor de Mello",
+"y": 1992,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Impeachment de Fernando Collor",
+"p": 25,
+"d": "12-29"
+},
+{
+"n": "Massacre do Carandiru",
+"y": 1992,
+"lat": -23.5,
+"lon": -46.6,
+"k": "soc",
+"w": "pt:Massacre do Carandiru",
+"p": 25,
+"d": "10-02"
+},
+{
 "n": "Crise constitucional russa de 1993",
 "y": 1993,
 "lat": 55.751,
@@ -30736,6 +31241,15 @@
 "k": "pol",
 "w": "pt:Acordos de paz de Oslo",
 "p": 63
+},
+{
+"n": "Chacina da Candelária",
+"y": 1993,
+"lat": -22.9,
+"lon": -43.18,
+"k": "pol",
+"w": "pt:Chacina da Candelária",
+"p": 25
 },
 {
 "n": "Genocídio em Ruanda",
@@ -30800,6 +31314,16 @@
 "w": "pt:Kim Il-sung",
 "p": 162,
 "d": "07-08"
+},
+{
+"n": "Plano Real",
+"y": 1994,
+"lat": -15.79,
+"lon": -47.88,
+"k": "soc",
+"w": "pt:Plano Real",
+"p": 25,
+"d": "07-01"
 },
 {
 "n": "Massacre de Srebrenica",
@@ -31591,6 +32115,15 @@
 "k": "",
 "w": "pt:Tratado de Naivasha",
 "p": 20
+},
+{
+"n": "Crise do mensalão",
+"y": 2005,
+"lat": -15.79,
+"lon": -47.88,
+"k": "pol",
+"w": "pt:Escândalo do mensalão",
+"p": 25
 },
 {
 "n": "Plebiscito sobre a independência do Montenegro em 2006",
@@ -32820,6 +33353,26 @@
 "d": "01-11"
 },
 {
+"n": "Copa do Mundo FIFA de 2014",
+"y": 2014,
+"lat": -23.55,
+"lon": -46.63,
+"k": "esp",
+"w": "pt:Copa do Mundo FIFA de 2014",
+"p": 139,
+"d": "06-12"
+},
+{
+"n": "Operação Lava Jato",
+"y": 2014,
+"lat": -25.43,
+"lon": -49.27,
+"k": "pol",
+"w": "pt:Operação Lava Jato",
+"p": 25,
+"d": "03-17"
+},
+{
 "n": "Ataques de novembro de 2015 em Paris",
 "y": 2015,
 "lat": 48.863,
@@ -33379,6 +33932,16 @@
 "w": "pt:Shimon Peres",
 "p": 129,
 "d": "09-28"
+},
+{
+"n": "Jogos Olímpicos de Verão de 2016",
+"y": 2016,
+"lat": -22.91,
+"lon": -43.17,
+"k": "esp",
+"w": "pt:Jogos Olímpicos de Verão de 2016",
+"p": 130,
+"d": "08-05"
 },
 {
 "n": "Referendo sobre a independência da Catalunha em 2017",
