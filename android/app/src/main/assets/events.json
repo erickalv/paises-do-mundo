@@ -351,6 +351,15 @@
 "p": 94
 },
 {
+"n": "Tratado de Kadesh",
+"y": -1258,
+"lat": 29.85,
+"lon": 31.25,
+"k": "",
+"w": "pt:Tratado de Cades",
+"p": 30
+},
+{
 "n": "Batalha de Niria",
 "y": -1236,
 "lat": 35.89,
@@ -20107,6 +20116,15 @@
 "d": "01-11"
 },
 {
+"n": "Batalha de Isandhlwana",
+"y": 1879,
+"lat": -28.36,
+"lon": 30.65,
+"k": "mil",
+"w": "pt:Batalha de Isandhlwana",
+"p": 32
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1880",
 "y": 1880,
 "lat": 38.895,
@@ -23218,6 +23236,15 @@
 "w": "pt:Guerra Armeno-Azeri",
 "p": 22,
 "d": "11-28"
+},
+{
+"n": "Mandato Britânico da Mesopotâmia",
+"y": 1920,
+"lat": 33.33,
+"lon": 44.38,
+"k": "",
+"w": "pt:Mandato Britânico da Mesopotâmia",
+"p": 37
 },
 {
 "n": "Revolta de Kronstadt",
@@ -27040,6 +27067,33 @@
 "d": "11-14"
 },
 {
+"n": "Insurreição de Jeju",
+"y": 1948,
+"lat": 33.37,
+"lon": 126.53,
+"k": "",
+"w": "pt:Insurreição de Jeju",
+"p": 24
+},
+{
+"n": "Emergência Malaia",
+"y": 1948,
+"lat": 4.21,
+"lon": 101.98,
+"k": "",
+"w": "pt:Emergência Malaia",
+"p": 36
+},
+{
+"n": "Declaração Universal dos Direitos Humanos",
+"y": 1948,
+"lat": 48.86,
+"lon": 2.35,
+"k": "pol",
+"w": "pt:Declaração Universal dos Direitos Humanos",
+"p": 241
+},
+{
 "n": "Tratado do Atlântico Norte",
 "y": 1949,
 "lat": 38.895,
@@ -27112,6 +27166,15 @@
 "w": "pt:Abdullah Gül",
 "p": 115,
 "d": "10-29"
+},
+{
+"n": "Guerra da Coreia",
+"y": 1950,
+"lat": 37.0,
+"lon": 127.5,
+"k": "",
+"w": "pt:Guerra da Coreia",
+"p": 145
 },
 {
 "n": "ANZUS",
@@ -27405,6 +27468,24 @@
 "d": "11-19"
 },
 {
+"n": "Brown v. Board of Education",
+"y": 1954,
+"lat": 38.91,
+"lon": -77.04,
+"k": "",
+"w": "pt:Caso Brown contra o Conselho de Educação de Topeka",
+"p": 35
+},
+{
+"n": "Guerra da Argélia",
+"y": 1954,
+"lat": 36.75,
+"lon": 3.06,
+"k": "mil",
+"w": "pt:Guerra de Independência Argelina",
+"p": 72
+},
+{
 "n": "Tratado do Estado Austríaco",
 "y": 1955,
 "lat": 48.193,
@@ -27498,6 +27579,24 @@
 "p": 104
 },
 {
+"n": "Organização do Tratado Central",
+"y": 1955,
+"lat": 33.32,
+"lon": 44.37,
+"k": "",
+"w": "pt:Organização do Tratado Central",
+"p": 50
+},
+{
+"n": "Guerra do Vietnã",
+"y": 1955,
+"lat": 14.06,
+"lon": 108.28,
+"k": "",
+"w": "pt:Guerra do Vietnã",
+"p": 168
+},
+{
 "n": "Revolução Húngara de 1956",
 "y": 1956,
 "lat": 47.498,
@@ -27538,6 +27637,15 @@
 "w": "pt:Mahmoud Ahmadinejad",
 "p": 146,
 "d": "10-28"
+},
+{
+"n": "Guerra do Suez",
+"y": 1956,
+"lat": 30.01,
+"lon": 32.56,
+"k": "",
+"w": "pt:Crise de Suez",
+"p": 88
 },
 {
 "n": "Lançamento do Sputnik 1",
@@ -27611,6 +27719,15 @@
 "w": "pt:Olaf Scholz",
 "p": 128,
 "d": "06-14"
+},
+{
+"n": "Grande Salto Adiante",
+"y": 1958,
+"lat": 20.59,
+"lon": 78.96,
+"k": "",
+"w": "pt:Grande Salto Adiante",
+"p": 73
 },
 {
 "n": "Revolução Cubana",
@@ -27743,6 +27860,24 @@
 "d": "12-13"
 },
 {
+"n": "Revolução de Abril",
+"y": 1960,
+"lat": 37.57,
+"lon": 126.98,
+"k": "",
+"w": "pt:Revolução de Abril (Coreia do Sul)",
+"p": 26
+},
+{
+"n": "Crise do Congo",
+"y": 1960,
+"lat": -4.44,
+"lon": 15.27,
+"k": "pol",
+"w": "pt:Crise do Congo",
+"p": 48
+},
+{
 "n": "Convenção de Viena sobre Relações Diplomáticas",
 "y": 1961,
 "lat": 48.208,
@@ -27866,6 +28001,15 @@
 "w": "pt:Keir Starmer",
 "p": 125,
 "d": "09-20"
+},
+{
+"n": "Crise dos mísseis de Cuba",
+"y": 1962,
+"lat": 23.12,
+"lon": -82.39,
+"k": "",
+"w": "pt:Crise dos mísseis de Cuba",
+"p": 95
 },
 {
 "n": "Assassinato de John F. Kennedy",
@@ -28062,6 +28206,15 @@
 "d": "10-20"
 },
 {
+"n": "Lei dos Direitos Civis de 1964",
+"y": 1964,
+"lat": 20.59,
+"lon": 78.96,
+"k": "",
+"w": "pt:Lei dos Direitos Civis de 1964",
+"p": 42
+},
+{
 "n": "Tratado de Fusão",
 "y": 1965,
 "lat": 50.847,
@@ -28179,6 +28332,15 @@
 "d": "02-23"
 },
 {
+"n": "Revolução Cultural Chinesa",
+"y": 1966,
+"lat": 20.59,
+"lon": 78.96,
+"k": "",
+"w": "pt:Revolução Cultural Chinesa",
+"p": 125
+},
+{
 "n": "Incidente da facção Kapsan",
 "y": 1967,
 "lat": 39.017,
@@ -28237,6 +28399,24 @@
 "w": "pt:Mark Rutte",
 "p": 113,
 "d": "02-14"
+},
+{
+"n": "Guerra Civil da Nigéria",
+"y": 1967,
+"lat": 9.08,
+"lon": 8.68,
+"k": "",
+"w": "pt:Guerra Civil da Nigéria",
+"p": 53
+},
+{
+"n": "Guerra dos Seis Dias",
+"y": 1967,
+"lat": 31.77,
+"lon": 35.21,
+"k": "",
+"w": "pt:Guerra dos Seis Dias",
+"p": 110
 },
 {
 "n": "Massacre de Mỹ Lai",
@@ -28677,6 +28857,15 @@
 "d": "02-29"
 },
 {
+"n": "Embaixada Aborígene",
+"y": 1972,
+"lat": -35.3,
+"lon": 149.13,
+"k": "",
+"w": "pt:Embaixada Aborígene",
+"p": 12
+},
+{
 "n": "Golpe de Estado no Chile em 1973",
 "y": 1973,
 "lat": -33.438,
@@ -28751,6 +28940,15 @@
 "d": "09-11"
 },
 {
+"n": "Guerra do Yom Kipur",
+"y": 1973,
+"lat": 31.77,
+"lon": 35.21,
+"k": "",
+"w": "pt:Guerra do Yom Kippur",
+"p": 97
+},
+{
 "n": "Revolução de 25 de Abril de 1974",
 "y": 1974,
 "lat": 38.722,
@@ -28792,6 +28990,24 @@
 "w": "pt:Georges Pompidou",
 "p": 143,
 "d": "04-02"
+},
+{
+"n": "Revolução etíope de 1974",
+"y": 1974,
+"lat": 9.01,
+"lon": 38.76,
+"k": "pol",
+"w": "pt:Revolução etíope de 1974",
+"p": 9
+},
+{
+"n": "Ciclone Tracy",
+"y": 1974,
+"lat": -12.46,
+"lon": 130.85,
+"k": "dis",
+"w": "pt:Ciclone Tracy",
+"p": 14
 },
 {
 "n": "Acordos de Helsínquia",
@@ -28875,6 +29091,15 @@
 "w": "pt:Matteo Renzi",
 "p": 103,
 "d": "01-11"
+},
+{
+"n": "Guerra Civil Angolana",
+"y": 1975,
+"lat": -8.84,
+"lon": 13.29,
+"k": "mil",
+"w": "pt:Guerra Civil Angolana",
+"p": 50
 },
 {
 "n": "Sismo de Tangshan de 1976",
@@ -29033,6 +29258,24 @@
 "w": "pt:Golda Meir",
 "p": 140,
 "d": "12-08"
+},
+{
+"n": "Constituição espanhola de 1978",
+"y": 1978,
+"lat": 40.46,
+"lon": -3.75,
+"k": "pol",
+"w": "pt:Constituição espanhola de 1978",
+"p": 48
+},
+{
+"n": "Revolução Sandinista",
+"y": 1978,
+"lat": 12.11,
+"lon": -86.24,
+"k": "pol",
+"w": "pt:Revolução Sandinista",
+"p": 36
 },
 {
 "n": "Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher",
@@ -29290,6 +29533,15 @@
 "w": "pt:Kim Jong-un",
 "p": 178,
 "d": "01-08"
+},
+{
+"n": "Guerra das Malvinas",
+"y": 1982,
+"lat": -51.75,
+"lon": -59.0,
+"k": "mil",
+"w": "pt:Guerra das Malvinas",
+"p": 94
 },
 {
 "n": "Atentado contra os quartéis de Beirute em 1983",
@@ -29571,6 +29823,15 @@
 "d": "11-03"
 },
 {
+"n": "Jogos Olímpicos de Verão de 1988",
+"y": 1988,
+"lat": 37.57,
+"lon": 126.98,
+"k": "esp",
+"w": "pt:Jogos Olímpicos de Verão de 1988",
+"p": 85
+},
+{
 "n": "Protestos da Praça da Paz Celestial",
 "y": 1989,
 "lat": 39.903,
@@ -29749,6 +30010,24 @@
 "d": "03-11"
 },
 {
+"n": "Guerra do Golfo",
+"y": 1990,
+"lat": 48.02,
+"lon": 66.92,
+"k": "",
+"w": "pt:Guerra do Golfo",
+"p": 114
+},
+{
+"n": "Crise Oka",
+"y": 1990,
+"lat": 45.47,
+"lon": -74.08,
+"k": "",
+"w": "pt:Crise Oka",
+"p": 17
+},
+{
 "n": "Dissolução da União Soviética",
 "y": 1991,
 "lat": 55.75,
@@ -29921,6 +30200,15 @@
 "d": "05-21"
 },
 {
+"n": "Guerra Civil de Serra Leoa",
+"y": 1991,
+"lat": 8.48,
+"lon": -13.23,
+"k": "mil",
+"w": "pt:Guerra Civil de Serra Leoa",
+"p": 39
+},
+{
 "n": "Tratado de Maastricht",
 "y": 1992,
 "lat": 50.867,
@@ -30060,6 +30348,15 @@
 "p": 14,
 "pl": "Ganja",
 "d": "09-01"
+},
+{
+"n": "Acordos de paz de Oslo",
+"y": 1993,
+"lat": 38.91,
+"lon": -77.04,
+"k": "pol",
+"w": "pt:Acordos de paz de Oslo",
+"p": 63
 },
 {
 "n": "Genocídio em Ruanda",
@@ -30296,6 +30593,15 @@
 "d": "01-08"
 },
 {
+"n": "Primeira Guerra do Congo",
+"y": 1996,
+"lat": -1.5,
+"lon": 29.0,
+"k": "mil",
+"w": "pt:Primeira Guerra do Congo",
+"p": 45
+},
+{
 "n": "Tratado de Amesterdão",
 "y": 1997,
 "lat": 52.367,
@@ -30328,6 +30634,24 @@
 "d": "02-19"
 },
 {
+"n": "Voo Korean Air 801",
+"y": 1997,
+"lat": 13.46,
+"lon": 144.73,
+"k": "dis",
+"w": "pt:Voo Korean Air 801",
+"p": 27
+},
+{
+"n": "Voo SilkAir 185",
+"y": 1997,
+"lat": -2.46,
+"lon": 104.94,
+"k": "dis",
+"w": "pt:Voo SilkAir 185",
+"p": 29
+},
+{
 "n": "Estatuto de Roma",
 "y": 1998,
 "lat": 41.893,
@@ -30358,6 +30682,15 @@
 "w": "pt:Pol Pot",
 "p": 132,
 "d": "04-15"
+},
+{
+"n": "Acordo de Belfast",
+"y": 1998,
+"lat": 54.6,
+"lon": -5.93,
+"k": "pol",
+"w": "pt:Acordo de Belfast",
+"p": 53
 },
 {
 "n": "Sismo de Ismite de 1999",
@@ -30434,6 +30767,15 @@
 "p": 17,
 "pl": "Paquistão",
 "d": "10-12"
+},
+{
+"n": "Guerra de Kargil",
+"y": 1999,
+"lat": 30.38,
+"lon": 69.35,
+"k": "",
+"w": "pt:Guerra de Cargil",
+"p": 54
 },
 {
 "n": "Segunda Intifada",
@@ -30642,6 +30984,15 @@
 "d": "04-11"
 },
 {
+"n": "Voo China Airlines 611",
+"y": 2002,
+"lat": 23.99,
+"lon": 119.68,
+"k": "dis",
+"w": "pt:Voo China Airlines 611",
+"p": 28
+},
+{
 "n": "Revolução Rosa",
 "y": 2003,
 "lat": 41.722,
@@ -30845,6 +31196,24 @@
 "d": "08-03"
 },
 {
+"n": "Furacão Katrina",
+"y": 2005,
+"lat": 29.95,
+"lon": -90.07,
+"k": "dis",
+"w": "pt:Furacão Katrina",
+"p": 76
+},
+{
+"n": "Tratado de Naivasha",
+"y": 2005,
+"lat": 12.86,
+"lon": 30.22,
+"k": "",
+"w": "pt:Tratado de Naivasha",
+"p": 20
+},
+{
 "n": "Plebiscito sobre a independência do Montenegro em 2006",
 "y": 2006,
 "lat": 42.441,
@@ -30916,6 +31285,15 @@
 "w": "pt:Slobodan Milošević",
 "p": 106,
 "d": "03-11"
+},
+{
+"n": "Copa do Mundo FIFA de 2006",
+"y": 2006,
+"lat": 52.51,
+"lon": 13.24,
+"k": "esp",
+"w": "pt:Copa do Mundo FIFA de 2006",
+"p": 120
 },
 {
 "n": "Tratado de Lisboa",
@@ -31760,6 +32138,24 @@
 "p": 5,
 "pl": "Paraguai",
 "d": "06-21"
+},
+{
+"n": "Furacão Sandy",
+"y": 2012,
+"lat": 37.09,
+"lon": -95.71,
+"k": "dis",
+"w": "pt:Furacão Sandy",
+"p": 56
+},
+{
+"n": "Jogos Olímpicos de Verão de 2012",
+"y": 2012,
+"lat": 51.54,
+"lon": -0.02,
+"k": "esp",
+"w": "pt:Jogos Olímpicos de Verão de 2012",
+"p": 131
 },
 {
 "n": "Euromaidan",
@@ -33087,6 +33483,15 @@
 "d": "10-02"
 },
 {
+"n": "Revolução Sudanesa",
+"y": 2018,
+"lat": 12.86,
+"lon": 30.22,
+"k": "pol",
+"w": "pt:Revolução Sudanesa",
+"p": 21
+},
+{
 "n": "Início da pandemia de COVID-19 em Wuhan",
 "y": 2019,
 "lat": 30.62,
@@ -33291,6 +33696,15 @@
 "w": "pt:Mohamed Morsi",
 "p": 117,
 "d": "06-17"
+},
+{
+"n": "Ciclone Idai",
+"y": 2019,
+"lat": -20.0,
+"lon": 80.0,
+"k": "dis",
+"w": "pt:Ciclone Idai",
+"p": 26
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 2020",
@@ -33549,6 +33963,15 @@
 "w": "pt:Hosni Mubarak",
 "p": 137,
 "d": "02-25"
+},
+{
+"n": "Acordo de Juba para a Paz no Sudão",
+"y": 2020,
+"lat": 4.86,
+"lon": 31.57,
+"k": "",
+"w": "pt:Acordo de Juba para a Paz no Sudão",
+"p": 8
 },
 {
 "n": "Ataque ao Capitólio dos Estados Unidos em 2021",
