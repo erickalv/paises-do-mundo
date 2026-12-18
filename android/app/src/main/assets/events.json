@@ -13330,6 +13330,15 @@
 "p": 11
 },
 {
+"n": "Tratado de Methuen",
+"y": 1703,
+"lat": 38.71,
+"lon": -9.14,
+"k": "dip",
+"w": "pt:Tratado de Methuen",
+"p": 18
+},
+{
 "n": "Batalha de Blenheim",
 "y": 1704,
 "lat": 48.645,
@@ -15407,6 +15416,15 @@
 "d": "04-23"
 },
 {
+"n": "Constituição francesa de 1791",
+"y": 1791,
+"lat": 48.86,
+"lon": 2.35,
+"k": "pol",
+"w": "pt:Constituição Francesa de 1791",
+"p": 24
+},
+{
 "n": "Batalha de Valmy",
 "y": 1792,
 "lat": 49.08,
@@ -15668,6 +15686,15 @@
 "k": "mil",
 "w": "en:Battle of Szczekociny",
 "p": 8
+},
+{
+"n": "Tratado de Jay",
+"y": 1794,
+"lat": 38.9,
+"lon": -77.04,
+"k": "dip",
+"w": "pt:Tratado de Jay",
+"p": 24
 },
 {
 "n": "Revolta de 13 de Vendemiário",
@@ -18585,6 +18612,15 @@
 "p": 76
 },
 {
+"n": "Tratado do Oregon",
+"y": 1846,
+"lat": 38.9,
+"lon": -77.04,
+"k": "dip",
+"w": "pt:Tratado do Oregon",
+"p": 24
+},
+{
 "n": "Batalha de Buena Vista",
 "y": 1847,
 "lat": 25.337,
@@ -18795,6 +18831,15 @@
 "d": "11-06"
 },
 {
+"n": "Constituição Federal da Suíça",
+"y": 1848,
+"lat": 46.95,
+"lon": 7.45,
+"k": "pol",
+"w": "pt:Constituição Federal da Suíça",
+"p": 24
+},
+{
 "n": "Batalha de Isaszeg",
 "y": 1849,
 "lat": 47.533,
@@ -18957,6 +19002,15 @@
 "k": "mil",
 "w": "pt:Guerra da Crimeia",
 "p": 100
+},
+{
+"n": "Constituição da Argentina",
+"y": 1853,
+"lat": -34.6,
+"lon": -58.38,
+"k": "pol",
+"w": "pt:Constituição argentina",
+"p": 24
 },
 {
 "n": "Batalha de Balaclava",
@@ -20184,6 +20238,15 @@
 "w": "pt:Confederação do Canadá",
 "p": 31,
 "d": "07-01"
+},
+{
+"n": "Ato constitucional de 1867",
+"y": 1867,
+"lat": 45.42,
+"lon": -75.69,
+"k": "pol",
+"w": "pt:Lei constitucional de 1867",
+"p": 22
 },
 {
 "n": "Restauração Meiji",
@@ -21961,6 +22024,15 @@
 "d": "11-17"
 },
 {
+"n": "Tratado Hay-Bunau-Varilla",
+"y": 1903,
+"lat": 38.9,
+"lon": -77.04,
+"k": "dip",
+"w": "pt:Tratado Hay-Bunau-Varilla",
+"p": 20
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1904",
 "y": 1904,
 "lat": 38.895,
@@ -22180,6 +22252,15 @@
 "p": 50,
 "pl": "Estados Unidos",
 "d": "04-18"
+},
+{
+"n": "Constituição russa de 1906",
+"y": 1906,
+"lat": 55.75,
+"lon": 37.62,
+"k": "pol",
+"w": "pt:Constituição russa de 1906",
+"p": 20
 },
 {
 "n": "Golpe de Estado de 3 de junho de 1907",
@@ -24249,6 +24330,15 @@
 "d": "02-13"
 },
 {
+"n": "Revolução de 11 de Setembro de 1922",
+"y": 1922,
+"lat": 37.98,
+"lon": 23.73,
+"k": "pol",
+"w": "pt:Revolução de 11 de Setembro de 1922",
+"p": 15
+},
+{
 "n": "Tratado de Lausanne",
 "y": 1923,
 "lat": 46.533,
@@ -25164,6 +25254,15 @@
 "d": "01-01"
 },
 {
+"n": "Machtergreifung",
+"y": 1933,
+"lat": 52.52,
+"lon": 13.38,
+"k": "pol",
+"w": "pt:Machtergreifung",
+"p": 32
+},
+{
 "n": "Pacto de Não Agressão Alemão-Polonês",
 "y": 1934,
 "lat": 52.517,
@@ -25573,6 +25672,15 @@
 "d": "11-10"
 },
 {
+"n": "Constituição da Irlanda",
+"y": 1937,
+"lat": 53.35,
+"lon": -6.26,
+"k": "pol",
+"w": "pt:Constituição da Irlanda",
+"p": 24
+},
+{
 "n": "Acordo de Munique",
 "y": 1938,
 "lat": 48.146,
@@ -25652,6 +25760,15 @@
 "w": "pt:Batalha de Xuzhou",
 "p": 19,
 "d": "03-24"
+},
+{
+"n": "Primeira Arbitragem de Viena",
+"y": 1938,
+"lat": 48.21,
+"lon": 16.37,
+"k": "dip",
+"w": "pt:Primeira Arbitragem de Viena",
+"p": 36
 },
 {
 "n": "Pacto Molotov-Ribbentrop",
@@ -27275,6 +27392,15 @@
 "d": "04-19"
 },
 {
+"n": "Revolução Guatemalteca",
+"y": 1944,
+"lat": 14.64,
+"lon": -90.51,
+"k": "pol",
+"w": "pt:Revolução Guatemalteca",
+"p": 15
+},
+{
 "n": "Bombas atômicas de Hiroshima e Nagasaki",
 "y": 1945,
 "lat": 34.395,
@@ -27603,6 +27729,15 @@
 "d": "02-21"
 },
 {
+"n": "Constituição da Indonésia",
+"y": 1945,
+"lat": -6.18,
+"lon": 106.83,
+"k": "pol",
+"w": "pt:Constituição da Indonésia",
+"p": 20
+},
+{
 "n": "Referendo institucional italiano de 1946",
 "y": 1946,
 "lat": 41.893,
@@ -27643,6 +27778,15 @@
 "w": "pt:Carlos XVI Gustavo da Suécia",
 "p": 103,
 "d": "04-30"
+},
+{
+"n": "Constituição do Japão",
+"y": 1946,
+"lat": 35.69,
+"lon": 139.69,
+"k": "pol",
+"w": "pt:Constituição do Japão",
+"p": 24
 },
 {
 "n": "Partição da Índia",
@@ -27941,6 +28085,15 @@
 "k": "",
 "w": "pt:Guerra da Coreia",
 "p": 145
+},
+{
+"n": "Constituição da Índia",
+"y": 1950,
+"lat": 28.61,
+"lon": 77.21,
+"k": "pol",
+"w": "pt:Constituição da Índia",
+"p": 24
 },
 {
 "n": "ANZUS",
@@ -28504,6 +28657,15 @@
 "k": "",
 "w": "pt:Grande Salto Adiante",
 "p": 73
+},
+{
+"n": "Constituição da França",
+"y": 1958,
+"lat": 48.86,
+"lon": 2.35,
+"k": "pol",
+"w": "pt:Constituição da França",
+"p": 24
 },
 {
 "n": "Revolução Cubana",
@@ -29223,6 +29385,15 @@
 "p": 110
 },
 {
+"n": "Dagen H",
+"y": 1967,
+"lat": 59.33,
+"lon": 18.07,
+"k": "pol",
+"w": "pt:Dagen H",
+"p": 24
+},
+{
 "n": "Massacre de Mỹ Lai",
 "y": 1968,
 "lat": 15.178,
@@ -29680,6 +29851,15 @@
 "p": 12
 },
 {
+"n": "Constituição do Paquistão",
+"y": 1972,
+"lat": 33.7,
+"lon": 73.04,
+"k": "pol",
+"w": "pt:Constituição do Paquistão",
+"p": 24
+},
+{
 "n": "Golpe de Estado no Chile em 1973",
 "y": 1973,
 "lat": -33.438,
@@ -29916,6 +30096,15 @@
 "p": 50
 },
 {
+"n": "Constituição da Grécia",
+"y": 1975,
+"lat": 37.98,
+"lon": 23.73,
+"k": "pol",
+"w": "pt:Constituição da Grécia (1974)",
+"p": 24
+},
+{
 "n": "Sismo de Tangshan de 1976",
 "y": 1976,
 "lat": 39.664,
@@ -29968,6 +30157,15 @@
 "w": "pt:Mao Tsé-Tung",
 "p": 236,
 "d": "09-09"
+},
+{
+"n": "Processo de Reorganização Nacional",
+"y": 1976,
+"lat": -34.6,
+"lon": -58.38,
+"k": "pol",
+"w": "pt:Processo de Reorganização Nacional",
+"p": 24
 },
 {
 "n": "Golpe de Estado no Paquistão em 1977",
@@ -30296,6 +30494,15 @@
 "d": "06-27"
 },
 {
+"n": "Constituição do Chile",
+"y": 1981,
+"lat": -33.44,
+"lon": -70.65,
+"k": "pol",
+"w": "pt:Constituição do Chile",
+"p": 17
+},
+{
 "n": "Convenção das Nações Unidas sobre o Direito do Mar",
 "y": 1982,
 "lat": 18.47,
@@ -30356,6 +30563,15 @@
 "k": "mil",
 "w": "pt:Guerra das Malvinas",
 "p": 94
+},
+{
+"n": "Constituição da Turquia",
+"y": 1982,
+"lat": 39.94,
+"lon": 32.84,
+"k": "pol",
+"w": "pt:Constituição da Turquia",
+"p": 24
 },
 {
 "n": "Atentado contra os quartéis de Beirute em 1983",
@@ -30580,6 +30796,15 @@
 "d": "10-15"
 },
 {
+"n": "Revolução Cantada",
+"y": 1987,
+"lat": 54.69,
+"lon": 25.28,
+"k": "pol",
+"w": "pt:Revolução Cantada",
+"p": 46
+},
+{
 "n": "Atentado de Lockerbie",
 "y": 1988,
 "lat": 55.115,
@@ -30800,6 +31025,15 @@
 "d": "11-15"
 },
 {
+"n": "Revolução Romena de 1989",
+"y": 1989,
+"lat": 44.41,
+"lon": 26.1,
+"k": "pol",
+"w": "pt:Revolução Romena de 1989",
+"p": 51
+},
+{
 "n": "Janeiro Negro",
 "y": 1990,
 "lat": 40.373,
@@ -30880,6 +31114,15 @@
 "k": "",
 "w": "pt:Crise Oka",
 "p": 17
+},
+{
+"n": "Revolução Nepalesa de 1990",
+"y": 1990,
+"lat": 27.71,
+"lon": 85.32,
+"k": "pol",
+"w": "pt:Revolução Nepalesa de 1990",
+"p": 20
 },
 {
 "n": "Dissolução da União Soviética",
@@ -31063,6 +31306,15 @@
 "p": 39
 },
 {
+"n": "Constituição da Bulgária de 1991",
+"y": 1991,
+"lat": 42.7,
+"lon": 23.32,
+"k": "pol",
+"w": "pt:Constituição da Bulgária de 1991",
+"p": 21
+},
+{
 "n": "Tratado de Maastricht",
 "y": 1992,
 "lat": 50.867,
@@ -31189,6 +31441,15 @@
 "w": "pt:Massacre do Carandiru",
 "p": 18,
 "d": "10-02"
+},
+{
+"n": "Lei Básica da Arábia Saudita",
+"y": 1992,
+"lat": 24.64,
+"lon": 46.72,
+"k": "pol",
+"w": "pt:Lei Básica da Arábia Saudita",
+"p": 18
 },
 {
 "n": "Crise constitucional russa de 1993",
@@ -31453,6 +31714,15 @@
 "d": "11-04"
 },
 {
+"n": "Constituição do Azerbaijão",
+"y": 1995,
+"lat": 40.37,
+"lon": 49.84,
+"k": "pol",
+"w": "pt:Constituição do Azerbaijão",
+"p": 24
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1996",
 "y": 1996,
 "lat": 38.895,
@@ -31503,6 +31773,15 @@
 "k": "mil",
 "w": "pt:Primeira Guerra do Congo",
 "p": 45
+},
+{
+"n": "Constituição da Ucrânia",
+"y": 1996,
+"lat": 50.45,
+"lon": 30.52,
+"k": "pol",
+"w": "pt:Constituição da Ucrânia",
+"p": 24
 },
 {
 "n": "Tratado de Amesterdão",
@@ -31681,6 +31960,15 @@
 "p": 54
 },
 {
+"n": "Revolução Bolivariana",
+"y": 1999,
+"lat": 10.51,
+"lon": -66.91,
+"k": "pol",
+"w": "pt:Revolução Bolivariana",
+"p": 24
+},
+{
 "n": "Segunda Intifada",
 "y": 2000,
 "lat": 31.883,
@@ -31734,6 +32022,15 @@
 "p": 10,
 "pl": "Fiji",
 "d": "05-19"
+},
+{
+"n": "Constituição da Finlândia",
+"y": 2000,
+"lat": 60.17,
+"lon": 24.94,
+"k": "pol",
+"w": "pt:Constituição da Finlândia",
+"p": 24
 },
 {
 "n": "Ataques de 11 de setembro",
@@ -32034,6 +32331,15 @@
 "d": "03-07"
 },
 {
+"n": "Revolução Laranja",
+"y": 2004,
+"lat": 50.45,
+"lon": 30.52,
+"k": "pol",
+"w": "pt:Revolução Laranja",
+"p": 69
+},
+{
 "n": "Sismo de Caxemira de 2005",
 "y": 2005,
 "lat": 34.493,
@@ -32124,6 +32430,15 @@
 "k": "pol",
 "w": "pt:Escândalo do mensalão",
 "p": 18
+},
+{
+"n": "Revolução dos Cedros",
+"y": 2005,
+"lat": 33.89,
+"lon": 35.51,
+"k": "pol",
+"w": "pt:Revolução dos Cedros",
+"p": 24
 },
 {
 "n": "Plebiscito sobre a independência do Montenegro em 2006",
@@ -32675,6 +32990,15 @@
 "d": "02-18"
 },
 {
+"n": "Revoltas no Quirguistão em 2010",
+"y": 2010,
+"lat": 42.87,
+"lon": 74.57,
+"k": "pol",
+"w": "pt:Revolução Quirguiz de 2010",
+"p": 24
+},
+{
 "n": "Sismo e tsunâmi de Tohoku em 2011",
 "y": 2011,
 "lat": 38.322,
@@ -33070,6 +33394,15 @@
 "p": 131
 },
 {
+"n": "Revolução Iemenita",
+"y": 2012,
+"lat": 12.8,
+"lon": 45.03,
+"k": "pol",
+"w": "pt:Revolução Iemenita",
+"p": 24
+},
+{
 "n": "Euromaidan",
 "y": 2013,
 "lat": 50.45,
@@ -33371,6 +33704,15 @@
 "w": "pt:Operação Lava Jato",
 "p": 20,
 "d": "03-17"
+},
+{
+"n": "Revolta em Burquina Fasso em 2014",
+"y": 2014,
+"lat": 12.37,
+"lon": -1.53,
+"k": "pol",
+"w": "pt:Revolta em Burquina Fasso em 2014",
+"p": 19
 },
 {
 "n": "Ataques de novembro de 2015 em Paris",
