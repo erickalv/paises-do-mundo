@@ -45962,6 +45962,42 @@
    }
   },
   {
+   "key": "IT Sardenha Gallura",
+   "cut": {
+    "file": "hist-shapes/sardenha-gallura.geojson",
+    "from": [
+     "Italy"
+    ]
+   }
+  },
+  {
+   "key": "IT Sardenha Arborea",
+   "cut": {
+    "file": "hist-shapes/sardenha-arborea.geojson",
+    "from": [
+     "Italy"
+    ]
+   }
+  },
+  {
+   "key": "IT Sardenha Logudoro",
+   "cut": {
+    "file": "hist-shapes/sardenha-logudoro.geojson",
+    "from": [
+     "Italy"
+    ]
+   }
+  },
+  {
+   "key": "IT Sardenha Cagliari",
+   "cut": {
+    "file": "hist-shapes/sardenha-cagliari.geojson",
+    "from": [
+     "Italy"
+    ]
+   }
+  },
+  {
    "key": "British Guiana",
    "take": {
     "from": "Venezuela",

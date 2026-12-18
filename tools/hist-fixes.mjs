@@ -305,6 +305,16 @@ const ARLES = [
   ...join(1032, 1912, "FR Burgundy", "FR Arles"),
 ];
 
+// Judicatos da Sardenha: Gallura, Arborea, Logudoro (Torres) e Cagliari, quatro Estados de fato independentes desde o século IX–X
+// (Wikipedia: Judicates of Sardinia; Giudicato di Cagliari/Torres/Gallura/Arborea): o mapa-base os tratava como "Sardenha (juízes locais)".
+// Cliopatria e OHM os desenham separados (formas da Cliopatria). Fim: Cagliari 1187 (Pisa), Gallura 1209, Logudoro 1259, Arborea 1374
+// (depois a chave volta à Sardenha do mapa-base, com os nomes que ela já tinha).
+const SARD_J = [["Gallura", 900, 1209, "Judicato de Gallura"], ["Arborea", 900, 1374, "Judicato de Arborea"], ["Logudoro", 900, 1259, "Judicato de Logudoro (Torres)"], ["Cagliari", 900, 1187, "Judicato de Cagliari"]];
+const SARD = SARD_J.flatMap(([n, a, b, nome]) => {
+  const k = "IT Sardenha " + n;
+  return [...join(-3100, a - 1, "Italy", k), ...perYear(a, b, { r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } }), ...join(b + 1, 1912, "Italy", k)];
+});
+
 // Vármia (Príncipe-Bispado) e o resto da Prússia Real a leste do Vístula: coroa polonesa da Segunda Paz de Thorn (1466)
 // à Primeira Partilha (1772) (Wikipedia: Prince-Bishopric of Warmia, Royal Prussia). A chave "East Prussia" do mapa de 1900
 // cobria tudo como Prússia. Forma: Cliopatria e OHM (hist-shapes/warmia-1466-1772.geojson).
@@ -446,4 +456,4 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...SARD, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
