@@ -41,3 +41,8 @@ Esta proposta (polígonos próprios por ano, incerteza como linha solta, chave d
 
 ## Melhoria incorporada ao desenho (arestas compartilhadas)
 Em vez de cada forma guardar seu contorno inteiro, os contornos são guardados como **arestas compartilhadas** (estilo TopoJSON): a fronteira entre dois Estados vizinhos é uma só linha usada pelos dois. Evita frestas e sobreposições entre vizinhos (hoje a fonte de pedaços soltos e "slivers") e permite marcar a **certeza por aresta**, que é o que desenha a linha solta só no trecho incerto. O piloto mede se isso é mais leve e mais fiel que contornos independentes; se não for, volta a contornos independentes com a regra de "snap" nas junções.
+
+## Ajustes adicionais (de `docs/etapa1-formato.md`, mesma etapa)
+- Cada forma tem `dono` (vassalo, colônia, protetorado) e `controle` (de fato ou disputado): "Disputado (controlado por X)" vira atributo, não forma duplicada.
+- Quando a fronteira muda nasce uma forma nova ligada à anterior por `predecessor`, para nome, bandeira, líderes e religião acompanharem (etapa 7).
+- Este documento e `etapa1-formato.md` descrevem a mesma etapa; em caso de divergência vale este, e o outro deve ser fundido aqui antes de começar.
