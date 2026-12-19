@@ -1,6 +1,6 @@
 # Plano da Grande Revisão da História
 
-Status: **Etapa 1 aprovada pelo Erick (19/dez). Etapas 2 a 6 divididas em blocos menores (v2, aguardando a conferência dele). Nada foi iniciado.**
+Status: **Etapa 1 e tamanhos dos blocos aprovados pelo Erick (19/dez). Etapas 0 e 1 em andamento.**
 Escrito em 19/dez/2026.
 
 ## 1. O que é e o que o Erick pediu
@@ -97,7 +97,7 @@ Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fonte
 - 6.2 em diante: blocos de 1.000 anos de 3000 a.C. a 10.000 a.C. (100 em 100)
 - Depois: uma etapa por época do hb até 123.000 a.C., com aviso de data aproximada e fronteiras como linha solta.
 
-Se um bloco se mostrar grande demais na prática, ele é dividido de novo antes de começar, e o plano é atualizado.
+Se um bloco se mostrar grande demais na prática, ele é dividido de novo antes de começar, e o plano é atualizado. **Regra do Erick (19/dez, tamanhos de bloco aprovados):** se houver uma grande quebra de territórios (guerra, colapso, partilha, unificação) em período menor que o bloco, o bloco é quebrado em partes menores (até ano a ano) para o mapa ficar fiel.
 
 ### Etapa 7. Camadas ligadas ao mapa
 - Nomes, bandeiras, governo, líderes, religião e classificações reconferidos ao novo traçado (as regras existentes são mantidas; só o que mudar de território é refeito).
