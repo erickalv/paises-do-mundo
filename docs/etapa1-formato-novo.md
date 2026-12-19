@@ -9,6 +9,7 @@ Hoje cada ano é montado sobre as **províncias atuais** (admin-1 do Natural Ear
 1. **Camada de geometria própria por ano**: para cada ano (ou época) guardar polígonos por Estado/território, vindos direto das fontes (Cliopatria, OHM, historical-basemaps), com a fonte e a licença anotadas por polígono. As províncias atuais deixam de ser a unidade de desenho e servem só como base de recorte da costa.
 2. **Costa**: recortar cada polígono pela costa de Natural Earth (e, em eras antigas, pela costa de hb), para não haver mar pintado nem terra sem dono.
 3. **Incerteza**: cada polígono ou aresta leva um nível de certeza (conferido por 2+ fontes / fonte única / aproximado). Aproximado é desenhado como linha mais solta (tracejada ou difusa).
+4a. **Formas únicas, ano = lista de ids**: cada forma tem id, período (y0..y1), nome, tipo, dono e certeza, e é guardada **uma vez**; o ano é só a lista de ids ativos em 31/dez. Forma que não muda não é repetida a cada ano, o que evita o crescimento do pacote. Triangulação e índice por ano ficam num pacote novo (`hist2/`), lido por `Data.kt` e desenhado por `GlobeRenderer.kt`. Anos ainda não revisados seguem no formato antigo; o app aceita os dois lado a lado até a etapa 8.
 4. **Continuidade entre anos**: polígonos mantêm identidade (id do território) entre anos para o app poder animar e seguir um território; mudanças de fronteira geram versões novas do mesmo id.
 5. **Compactação**: o pacote atual (`pack-assets.mjs`, 16 bits) continua; meta de tamanho a definir no piloto (hoje hist/ ≈ 11 MB e history.json ≈ 2,2 MB).
 
@@ -32,3 +33,8 @@ Como o Xiaomi não ficará conectado:
 
 ## O que o Erick precisa aprovar
 Esta proposta (polígonos próprios por ano, incerteza como linha solta, chave de compatibilidade) e o piloto Europa 1000–1300 como primeiro passo.
+
+## Pontos de decisão do piloto
+- Tamanho: medir contra os assets atuais (hist/ ≈ 11 MB e history.json ≈ 2,2 MB) e fixar a meta depois.
+- Risco principal: custo de desenho no OpenGL com muitas formas e a leitura em Kotlin, que exigem `/code-review` e auditoria de acessibilidade.
+- Saída da etapa: piloto no harness, medida de tamanho e tempo de abertura e o texto do método.
