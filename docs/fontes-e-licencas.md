@@ -5,11 +5,12 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | Fonte | Uso no projeto | Licença | Estado |
 |---|---|---|---|
 | Cliopatria (Seshat) | Formas de Estados 3400 a.C.–2024 | CC BY 4.0 (Zenodo 13363121) | ok (16/dez), crédito na tela Sobre |
-| historical-basemaps (aourednik) | Mapas por época até -123.000 | a confirmar (o repositório não pôde ser lido da nuvem em 19/dez; a memória do projeto indica GPL-3.0) | **a confirmar antes do open source** |
-| OpenHistoricalMap | Formas e datas editadas pela comunidade | a confirmar (o site do OHM diz CC0, mas a página oficial não pôde ser lida em 19/dez) | a confirmar |
+| historical-basemaps (aourednik) | Mapas por época até -123.000 | **GPL-3.0** (LICENSE do repositório; o README não dá licença separada para os dados). Copyleft forte: redistribuir as geometrias no app pode obrigar a distribuir o app sob GPL-3.0 | **RISCO, conferido 19/dez.** Decidir antes do open source: app em GPL-3.0, só usar como conferência, ou pedir licença dupla ao autor |
+| OpenHistoricalMap | Formas e datas editadas pela comunidade | **CC0** por padrão; itens com tag `license=*` podem ser CC BY ou CC BY-SA (página de copyright do site, 19/dez) | ok; filtrar itens `license=CC BY-SA`; atribuição pedida |
 | Natural Earth | Costas e base moderna | Domínio público | ok |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
-| REIGN / Archigos | Líderes modernos | a confirmar por conjunto | a confirmar |
+| REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |
+| Archigos | Líderes 1875–2004 | sem licença formal; autor pede citação (Goemans, Gleditsch & Chiozza, JPR 46(2), 2009) | só conferência e citação; escrever aos autores |
 | HCED (Harvard Dataverse) | Batalhas | CC0 | ok (16/dez) |
 | Pleiades | Lugares antigos | CC BY | ok (16/dez), não conferido em detalhe |
 | GPlates / EarthByte | Continentes pré-históricos | CC BY 3.0 | confirmar por conjunto |
@@ -20,6 +21,6 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 Detalhes da pesquisa de 16/dez: `docs/` do projeto e `fontes-licencas-apps-inspiracao.md`.
 
 ## Pendências desta etapa
-1. Confirmar licença do historical-basemaps, OHM, REIGN e Archigos (precisa da tetis ou do laptop; a nuvem bloqueia alguns hosts).
+1. ~~Confirmar licença do hb, OHM, REIGN e Archigos~~ feito em 19/dez pelo laptop (leitura dos textos oficiais, não é parecer jurídico). Resta decidir o caso do hb (GPL-3.0).
 2. Registrar, **por traçado**, a fonte e a licença (tabela por arquivo em `tools/hist-shapes/`).
 3. Escolher a licença do app (LICENSE) levando em conta licenças com "compartilhar igual" (CC BY-SA, GPL).
