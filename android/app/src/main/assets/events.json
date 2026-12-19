@@ -9469,6 +9469,15 @@
 "p": 62
 },
 {
+"n": "União de Kalmar",
+"y": 1397,
+"lat": 56.66,
+"lon": 16.36,
+"k": "pol",
+"w": "pt:União de Kalmar",
+"p": 20
+},
+{
 "n": "Construção: Mosteiro de Ferapontov",
 "y": 1398,
 "lat": 59.96,
@@ -12191,6 +12200,16 @@
 "k": "mil",
 "w": "en:Battle of Newburn",
 "p": 8
+},
+{
+"n": "Restauração da Independência",
+"y": 1640,
+"lat": 38.71,
+"lon": -9.14,
+"k": "pol",
+"w": "pt:Restauração da Independência",
+"p": 18,
+"d": "12-01"
 },
 {
 "n": "Batalha de M'Bororé",
@@ -17503,6 +17522,15 @@
 "d": "08-07"
 },
 {
+"n": "Congresso de Angostura",
+"y": 1819,
+"lat": 8.15,
+"lon": -63.55,
+"k": "pol",
+"w": "pt:Congresso de Angostura",
+"p": 18
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1820",
 "y": 1820,
 "lat": 38.895,
@@ -18691,6 +18719,15 @@
 "w": "pt:Primeira Guerra Anglo-Sique",
 "p": 36,
 "d": "12-11"
+},
+{
+"n": "Grande fome de 1845–1849 na Irlanda",
+"y": 1845,
+"lat": 53.35,
+"lon": -6.26,
+"k": "dis",
+"w": "pt:Grande fome de 1845–1849 na Irlanda",
+"p": 18
 },
 {
 "n": "Batalha de Monterrei",
@@ -25409,6 +25446,15 @@
 "d": "10-03"
 },
 {
+"n": "Holodomor",
+"y": 1932,
+"lat": 50.45,
+"lon": 30.52,
+"k": "soc",
+"w": "pt:Holodomor",
+"p": 23
+},
+{
 "n": "Convenção de Montevidéu",
 "y": 1933,
 "lat": -34.906,
@@ -25998,6 +26044,16 @@
 "p": 36
 },
 {
+"n": "Anschluss",
+"y": 1938,
+"lat": 48.21,
+"lon": 16.37,
+"k": "pol",
+"w": "pt:Anschluss",
+"p": 19,
+"d": "03-13"
+},
+{
 "n": "Pacto Molotov-Ribbentrop",
 "y": 1939,
 "lat": 55.751,
@@ -26362,6 +26418,16 @@
 "w": "pt:Batalha do Gabão",
 "p": 24,
 "d": "11-07"
+},
+{
+"n": "Ocupação alemã da Noruega",
+"y": 1940,
+"lat": 59.91,
+"lon": 10.75,
+"k": "mil",
+"w": "pt:Ocupação alemã da Noruega",
+"p": 18,
+"d": "04-09"
 },
 {
 "n": "Ataque a Pearl Harbor",
@@ -29485,6 +29551,16 @@
 "d": "06-19"
 },
 {
+"n": "Invasão da Baía dos Porcos",
+"y": 1961,
+"lat": 22.07,
+"lon": -81.0,
+"k": "mil",
+"w": "pt:Invasão da Baía dos Porcos",
+"p": 18,
+"d": "04-20"
+},
+{
 "n": "Acordos de Évian",
 "y": 1962,
 "lat": 46.401,
@@ -30298,6 +30374,15 @@
 "w": "pt:Nauru",
 "p": 22,
 "d": "01-31"
+},
+{
+"n": "Primavera de Praga",
+"y": 1968,
+"lat": 50.08,
+"lon": 14.42,
+"k": "pol",
+"w": "pt:Primavera de Praga",
+"p": 20
 },
 {
 "n": "Rebelião de Stonewall",
@@ -32370,6 +32455,16 @@
 "w": "pt:Bielorrússia",
 "p": 22,
 "d": "08-25"
+},
+{
+"n": "Guerra Civil Iugoslava",
+"y": 1991,
+"lat": 44.8,
+"lon": 20.46,
+"k": "mil",
+"w": "pt:Guerra Civil Iugoslava",
+"p": 18,
+"d": "03-31"
 },
 {
 "n": "Tratado de Maastricht",
