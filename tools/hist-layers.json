@@ -1400,5 +1400,2464 @@
    }
   ],
   "rename": []
+ },
+ "moscou": {
+  "layers": [
+   {
+    "key": "CL46 moscou 1 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1475,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 2 @RU Tver",
+    "parents": [
+     "RU Tver"
+    ],
+    "spans": [
+     [
+      1475,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 3 @RU Ingria",
+    "parents": [
+     "RU Ingria"
+    ],
+    "spans": [
+     [
+      1475,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 4 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1482,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 5 @RU Tver",
+    "parents": [
+     "RU Tver"
+    ],
+    "spans": [
+     [
+      1482,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 6 @RU Novgorod",
+    "parents": [
+     "RU Novgorod"
+    ],
+    "spans": [
+     [
+      1482,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 7 @RU Ingria",
+    "parents": [
+     "RU Ingria"
+    ],
+    "spans": [
+     [
+      1482,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 8 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1395,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 9 @RU Tver",
+    "parents": [
+     "RU Tver"
+    ],
+    "spans": [
+     [
+      1395,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 10 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1492,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 11 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1344,
+      1388,
+      "Principado de Moscou"
+     ],
+     [
+      1389,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 12 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1305,
+      1388,
+      "Principado de Moscou"
+     ],
+     [
+      1389,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 13 @RU Tver",
+    "parents": [
+     "RU Tver"
+    ],
+    "spans": [
+     [
+      1305,
+      1388,
+      "Principado de Moscou"
+     ],
+     [
+      1389,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 14 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1487,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 15 @RU Tver",
+    "parents": [
+     "RU Tver"
+    ],
+    "spans": [
+     [
+      1487,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 16 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1463,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 17 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1402,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 moscou 18 @Russian Empire",
+    "parents": [
+     "Russian Empire"
+    ],
+    "spans": [
+     [
+      1375,
+      1388,
+      "Principado de Moscou"
+     ],
+     [
+      1389,
+      1500,
+      "Grão-Principado de Moscou"
+     ]
+    ]
+   }
+  ],
+  "rename": [
+   [
+    "Russian Empire",
+    1305,
+    1388,
+    "Rus' setentrional (principados sob a Horda de Ouro; Moscou, Vladimir, Murom e outros)"
+   ]
+  ]
+ },
+ "kuban": {
+  "layers": [
+   {
+    "key": "CL46 kuban 1 @RU Kuban",
+    "parents": [
+     "RU Kuban"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 2 @RU Severia",
+    "parents": [
+     "RU Severia"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 3 @UA Sumy",
+    "parents": [
+     "UA Sumy"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 4 @RU Chernozem",
+    "parents": [
+     "RU Chernozem"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 5 @UA Kharkiv",
+    "parents": [
+     "UA Kharkiv"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 6 @UA Donbas",
+    "parents": [
+     "UA Donbas"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 7 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1769,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 8 @RU Kuban",
+    "parents": [
+     "RU Kuban"
+    ],
+    "spans": [
+     [
+      1772,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 9 @RU N Caucasus",
+    "parents": [
+     "RU N Caucasus"
+    ],
+    "spans": [
+     [
+      1772,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 10 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1772,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 11 @RU Astrakhan",
+    "parents": [
+     "RU Astrakhan"
+    ],
+    "spans": [
+     [
+      1772,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 12 @RU N Caucasus",
+    "parents": [
+     "RU N Caucasus"
+    ],
+    "spans": [
+     [
+      1556,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 13 @RU Chernozem",
+    "parents": [
+     "RU Chernozem"
+    ],
+    "spans": [
+     [
+      1556,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 14 @Kazakh Junior",
+    "parents": [
+     "Kazakh Junior"
+    ],
+    "spans": [
+     [
+      1556,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 15 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1556,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 16 @RU Astrakhan",
+    "parents": [
+     "RU Astrakhan"
+    ],
+    "spans": [
+     [
+      1556,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 17 @RU Kuban",
+    "parents": [
+     "RU Kuban"
+    ],
+    "spans": [
+     [
+      1775,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 18 @RU N Caucasus",
+    "parents": [
+     "RU N Caucasus"
+    ],
+    "spans": [
+     [
+      1775,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 19 @UA Kharkiv",
+    "parents": [
+     "UA Kharkiv"
+    ],
+    "spans": [
+     [
+      1775,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 20 @UA Donbas",
+    "parents": [
+     "UA Donbas"
+    ],
+    "spans": [
+     [
+      1775,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 21 @UA Zaporozhia",
+    "parents": [
+     "UA Zaporozhia"
+    ],
+    "spans": [
+     [
+      1775,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 22 @Kazakh Junior",
+    "parents": [
+     "Kazakh Junior"
+    ],
+    "spans": [
+     [
+      1556,
+      1587,
+      "Horda Nogai"
+     ],
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 23 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1556,
+      1587,
+      "Horda Nogai"
+     ],
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 24 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 25 @RU Chernozem",
+    "parents": [
+     "RU Chernozem"
+    ],
+    "spans": [
+     [
+      1640,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 26 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1640,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 27 @RU Severia",
+    "parents": [
+     "RU Severia"
+    ],
+    "spans": [
+     [
+      1556,
+      1608,
+      "Czarado da Rússia"
+     ],
+     [
+      1612,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 28 @RU Chernozem",
+    "parents": [
+     "RU Chernozem"
+    ],
+    "spans": [
+     [
+      1556,
+      1608,
+      "Czarado da Rússia"
+     ],
+     [
+      1612,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 29 @RU Chernozem",
+    "parents": [
+     "RU Chernozem"
+    ],
+    "spans": [
+     [
+      1648,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 30 @RU Nogai",
+    "parents": [
+     "RU Nogai"
+    ],
+    "spans": [
+     [
+      1648,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 31 @RU Severia",
+    "parents": [
+     "RU Severia"
+    ],
+    "spans": [
+     [
+      1588,
+      1608,
+      "Czarado da Rússia"
+     ],
+     [
+      1612,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 kuban 32 @RU Chernozem",
+    "parents": [
+     "RU Chernozem"
+    ],
+    "spans": [
+     [
+      1588,
+      1608,
+      "Czarado da Rússia"
+     ],
+     [
+      1612,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1782,
+      "Império Russo"
+     ]
+    ]
+   }
+  ],
+  "rename": []
+ },
+ "amur": {
+  "layers": [
+   {
+    "key": "CL46 amur 1 @Manchu Empire#RU-BU",
+    "parents": [
+     "Manchu Empire#RU-BU"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 2 @RU Transbaikal",
+    "parents": [
+     "RU Transbaikal"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 3 @CL k0 | HB c4 | Amur",
+    "parents": [
+     "CL k0 | HB c4 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 4 @HB c16 | Amur",
+    "parents": [
+     "HB c16 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 5 @CL k0 | HB c304 | Amur",
+    "parents": [
+     "CL k0 | HB c304 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 6 @HB c16 | RU Okhotsk",
+    "parents": [
+     "HB c16 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 7 @HB c18 | RU Okhotsk",
+    "parents": [
+     "HB c18 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 8 @CL k0 | HB c108 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c108 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 9 @CL k0 | RU Okhotsk",
+    "parents": [
+     "CL k0 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 10 @RU Okhotsk",
+    "parents": [
+     "RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 11 @RU Yakutia",
+    "parents": [
+     "RU Yakutia"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 12 @HB c16 | RU Yakutia",
+    "parents": [
+     "HB c16 | RU Yakutia"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 13 @HB c18 | RU Yakutia",
+    "parents": [
+     "HB c18 | RU Yakutia"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 14 @CL k0 | HB c42 | RU Yakutia",
+    "parents": [
+     "CL k0 | HB c42 | RU Yakutia"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 15 @CL k0 | RU Yakutia",
+    "parents": [
+     "CL k0 | RU Yakutia"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 16 @CL k0 | RU Yenisei",
+    "parents": [
+     "CL k0 | RU Yenisei"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 17 @CL k2 | RU Yenisei",
+    "parents": [
+     "CL k2 | RU Yenisei"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 18 @CL k4 | RU Yenisei",
+    "parents": [
+     "CL k4 | RU Yenisei"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 19 @RU Yenisei",
+    "parents": [
+     "RU Yenisei"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 20 @CL k0 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k0 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 21 @CL k4 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k4 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 22 @CL k11 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k11 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 23 @CL k24 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k24 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 24 @CL k26 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k26 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 25 @CL k42 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k42 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 26 @CL k64 | HB c3 | RU Irkutsk",
+    "parents": [
+     "CL k64 | HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 27 @HB c3 | RU Irkutsk",
+    "parents": [
+     "HB c3 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 28 @CL k11 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k11 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 29 @CL k24 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k24 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 30 @CL k26 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k26 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 31 @CL k31 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k31 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 32 @CL k37 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k37 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 33 @CL k39 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k39 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 34 @CL k86 | HB c4 | RU Irkutsk",
+    "parents": [
+     "CL k86 | HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 35 @HB c4 | RU Irkutsk",
+    "parents": [
+     "HB c4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 36 @HB c18 | RU Irkutsk",
+    "parents": [
+     "HB c18 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 37 @CL k0 | HB c42 | RU Irkutsk",
+    "parents": [
+     "CL k0 | HB c42 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 38 @CL k2 | HB c42 | RU Irkutsk",
+    "parents": [
+     "CL k2 | HB c42 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 39 @CL k39 | HB c76 | RU Irkutsk",
+    "parents": [
+     "CL k39 | HB c76 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 40 @CL k2 | HB c85 | RU Irkutsk",
+    "parents": [
+     "CL k2 | HB c85 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 41 @CL k4 | HB c85 | RU Irkutsk",
+    "parents": [
+     "CL k4 | HB c85 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 42 @CL k39 | HB c108 | RU Irkutsk",
+    "parents": [
+     "CL k39 | HB c108 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 43 @CL k0 | RU Irkutsk",
+    "parents": [
+     "CL k0 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 44 @CL k2 | RU Irkutsk",
+    "parents": [
+     "CL k2 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 45 @CL k4 | RU Irkutsk",
+    "parents": [
+     "CL k4 | RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 46 @RU Irkutsk",
+    "parents": [
+     "RU Irkutsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 47 @Korea",
+    "parents": [
+     "Korea"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 48 @CN Inner Mongolia",
+    "parents": [
+     "CN Inner Mongolia"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 49 @Russian Empire#CN-HL",
+    "parents": [
+     "Russian Empire#CN-HL"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 50 @CN Manchuria",
+    "parents": [
+     "CN Manchuria"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 51 @CL k0 | HB c3 | Amur",
+    "parents": [
+     "CL k0 | HB c3 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 52 @CL k0 | HB c4 | Amur",
+    "parents": [
+     "CL k0 | HB c4 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 53 @CL k0 | HB c3 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c3 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 54 @CL k7 | HB c3 | RU Okhotsk",
+    "parents": [
+     "CL k7 | HB c3 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 55 @CL k0 | HB c76 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c76 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 56 @CL k0 | RU Okhotsk",
+    "parents": [
+     "CL k0 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 57 @CL k7 | RU Okhotsk",
+    "parents": [
+     "CL k7 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 58 @CL k7 | HB c3 | Ussuri",
+    "parents": [
+     "CL k7 | HB c3 | Ussuri"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 59 @CL k8 | HB c3 | Ussuri",
+    "parents": [
+     "CL k8 | HB c3 | Ussuri"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 60 @CL k8 | HB c12 | Ussuri",
+    "parents": [
+     "CL k8 | HB c12 | Ussuri"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 61 @CL k8 | Ussuri",
+    "parents": [
+     "CL k8 | Ussuri"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 62 @CN Liaodong",
+    "parents": [
+     "CN Liaodong"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 63 @CN Henan",
+    "parents": [
+     "CN Henan"
+    ],
+    "spans": [
+     [
+      1689,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 64 @Mongolia",
+    "parents": [
+     "Mongolia"
+    ],
+    "spans": [
+     [
+      1696,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 65 @CN Alxa",
+    "parents": [
+     "CN Alxa"
+    ],
+    "spans": [
+     [
+      1696,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 66 @CN Inner Mongolia",
+    "parents": [
+     "CN Inner Mongolia"
+    ],
+    "spans": [
+     [
+      1696,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 67 @Mongolia",
+    "parents": [
+     "Mongolia"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 68 @RU Transbaikal",
+    "parents": [
+     "RU Transbaikal"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 69 @CL k0 | HB c3 | Amur",
+    "parents": [
+     "CL k0 | HB c3 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 70 @CL k0 | HB c4 | Amur",
+    "parents": [
+     "CL k0 | HB c4 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 71 @HB c16 | Amur",
+    "parents": [
+     "HB c16 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 72 @HB c18 | Amur",
+    "parents": [
+     "HB c18 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 73 @CL k0 | HB c76 | Amur",
+    "parents": [
+     "CL k0 | HB c76 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 74 @CL k0 | HB c108 | Amur",
+    "parents": [
+     "CL k0 | HB c108 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 75 @CL k0 | HB c304 | Amur",
+    "parents": [
+     "CL k0 | HB c304 | Amur"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 76 @CL k0 | HB c3 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c3 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 77 @CL k0 | HB c76 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c76 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 78 @CL k0 | HB c108 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c108 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 79 @CL k0 | RU Okhotsk",
+    "parents": [
+     "CL k0 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1691,
+      1850,
+      "Império Qing"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 80 @RU Transbaikal",
+    "parents": [
+     "RU Transbaikal"
+    ],
+    "spans": [
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 81 @Manchu Empire#RU-ZAB",
+    "parents": [
+     "Manchu Empire#RU-ZAB"
+    ],
+    "spans": [
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 82 @CL k0 | HB c4 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c4 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 83 @CL k0 | HB c108 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c108 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1691,
+      1720,
+      "Czarado da Rússia"
+     ],
+     [
+      1721,
+      1850,
+      "Império Russo"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 84 @CL k0 | HB c4 | Amur",
+    "parents": [
+     "CL k0 | HB c4 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1690,
+      "Czarado da Rússia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 85 @HB c16 | Amur",
+    "parents": [
+     "HB c16 | Amur"
+    ],
+    "spans": [
+     [
+      1689,
+      1690,
+      "Czarado da Rússia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 86 @CL k0 | HB c4 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c4 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1690,
+      "Czarado da Rússia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 87 @CL k0 | HB c108 | RU Okhotsk",
+    "parents": [
+     "CL k0 | HB c108 | RU Okhotsk"
+    ],
+    "spans": [
+     [
+      1689,
+      1690,
+      "Czarado da Rússia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 amur 88 @HB c16 | RU Yakutia",
+    "parents": [
+     "HB c16 | RU Yakutia"
+    ],
+    "spans": [
+     [
+      1689,
+      1690,
+      "Czarado da Rússia"
+     ]
+    ]
+   }
+  ],
+  "rename": []
+ },
+ "sulamerica": {
+  "layers": [
+   {
+    "key": "CL46 sulamerica 1 @AR Chaco Salado",
+    "parents": [
+     "AR Chaco Salado"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Rio da Prata (Espanha)"
+     ],
+     [
+      1834,
+      1860,
+      "Confederação Argentina"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 2 @Argentina",
+    "parents": [
+     "Argentina"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Rio da Prata (Espanha)"
+     ],
+     [
+      1834,
+      1860,
+      "Confederação Argentina"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 3 @Peru",
+    "parents": [
+     "Peru"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1822,
+      1835,
+      "Peru"
+     ],
+     [
+      1840,
+      1860,
+      "Peru"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 4 @Peru#PE-ARE",
+    "parents": [
+     "Peru#PE-ARE"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1822,
+      1835,
+      "Peru"
+     ],
+     [
+      1840,
+      1860,
+      "Peru"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 5 @Ecuador",
+    "parents": [
+     "Ecuador"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 6 @AR Chaco Salado",
+    "parents": [
+     "AR Chaco Salado"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Rio da Prata (Espanha)"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 7 @BR Acre",
+    "parents": [
+     "BR Acre"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1822,
+      1824,
+      "Peru"
+     ],
+     [
+      1825,
+      1835,
+      "Bolívia"
+     ],
+     [
+      1840,
+      1860,
+      "Bolívia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 8 @Kingdom of Brazil",
+    "parents": [
+     "Kingdom of Brazil"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1822,
+      1824,
+      "Peru"
+     ],
+     [
+      1825,
+      1835,
+      "Bolívia"
+     ],
+     [
+      1840,
+      1860,
+      "Bolívia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 9 @PE Bolivia 1909",
+    "parents": [
+     "PE Bolivia 1909"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1822,
+      1824,
+      "Peru"
+     ],
+     [
+      1825,
+      1835,
+      "Bolívia"
+     ],
+     [
+      1840,
+      1860,
+      "Bolívia"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 10 @Chile#CL-CO",
+    "parents": [
+     "Chile#CL-CO"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 sulamerica 11 @PE Bolivia 1909",
+    "parents": [
+     "PE Bolivia 1909"
+    ],
+    "spans": [
+     [
+      1780,
+      1810,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1814,
+      1814,
+      "Vice-Reino do Peru (Espanha)"
+     ],
+     [
+      1822,
+      1824,
+      "Peru"
+     ]
+    ]
+   }
+  ],
+  "rename": []
  }
 }
