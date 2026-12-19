@@ -55454,6 +55454,843 @@
      "HB c63 | Anglo-Egyptian Sudan"
     ]
    }
+  },
+  {
+   "key": "CL46 anatolia 1 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-1.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 2 @Candar",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-2.geojson",
+    "from": [
+     "Candar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 3 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-3.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 4 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-4.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 5 @Candar",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-5.geojson",
+    "from": [
+     "Candar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 6 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-6.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 7 @Candar",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-7.geojson",
+    "from": [
+     "Candar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 8 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-8.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 9 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-9.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 10 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-10.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 11 @Karaman",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-11.geojson",
+    "from": [
+     "Karaman"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 12 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-12.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 13 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-13.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 14 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-14.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 15 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-15.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 16 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-16.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 anatolia 17 @Ottoman Empire",
+   "cut": {
+    "file": "hist-shapes/clio/anatolia-17.geojson",
+    "from": [
+     "Ottoman Empire"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 1 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-1.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 2 @Hyderabad",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-2.geojson",
+    "from": [
+     "Hyderabad"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 3 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-3.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 4 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-4.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 5 @Mysore",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-5.geojson",
+    "from": [
+     "Mysore"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 6 @IN Bijapur",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-6.geojson",
+    "from": [
+     "IN Bijapur"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 7 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-7.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 8 @IN Gulbarga",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-8.geojson",
+    "from": [
+     "IN Gulbarga"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 9 @IN Bijapur",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-9.geojson",
+    "from": [
+     "IN Bijapur"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 10 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-10.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 11 @Hyderabad",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-11.geojson",
+    "from": [
+     "Hyderabad"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 12 @IN Bidar",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-12.geojson",
+    "from": [
+     "IN Bidar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 13 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-13.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 14 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-14.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 15 @IN Bidar",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-15.geojson",
+    "from": [
+     "IN Bidar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 16 @IN Gulbarga",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-16.geojson",
+    "from": [
+     "IN Gulbarga"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 17 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-17.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 18 @Mysore",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-18.geojson",
+    "from": [
+     "Mysore"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 19 @IN Gulbarga",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-19.geojson",
+    "from": [
+     "IN Gulbarga"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 20 @IN Bijapur",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-20.geojson",
+    "from": [
+     "IN Bijapur"
+    ]
+   }
+  },
+  {
+   "key": "CL46 deccan 21 @Maratha",
+   "cut": {
+    "file": "hist-shapes/clio/deccan-21.geojson",
+    "from": [
+     "Maratha"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 1 @Kokand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-1.geojson",
+    "from": [
+     "Kokand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 2 @Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-2.geojson",
+    "from": [
+     "Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 3 @Tashkent",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-3.geojson",
+    "from": [
+     "Tashkent"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 4 @Kazakh Junior",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-4.geojson",
+    "from": [
+     "Kazakh Junior"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 5 @Kazakh Middle",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-5.geojson",
+    "from": [
+     "Kazakh Middle"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 6 @Lower Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-6.geojson",
+    "from": [
+     "Lower Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 7 @Semirechye",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-7.geojson",
+    "from": [
+     "Semirechye"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 8 @Kokand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-8.geojson",
+    "from": [
+     "Kokand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 9 @Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-9.geojson",
+    "from": [
+     "Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 10 @Kazakh Middle",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-10.geojson",
+    "from": [
+     "Kazakh Middle"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 11 @Semirechye",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-11.geojson",
+    "from": [
+     "Semirechye"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 12 @North Kyrgyz",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-12.geojson",
+    "from": [
+     "North Kyrgyz"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 13 @Xinjiang",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-13.geojson",
+    "from": [
+     "Xinjiang"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 14 @Xinjiang",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-14.geojson",
+    "from": [
+     "Xinjiang"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 15 @Balkh",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-15.geojson",
+    "from": [
+     "Balkh"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 16 @Xinjiang",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-16.geojson",
+    "from": [
+     "Xinjiang"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 17 @Bukhara",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-17.geojson",
+    "from": [
+     "Bukhara"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 18 @Samarkand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-18.geojson",
+    "from": [
+     "Samarkand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 19 @Khujand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-19.geojson",
+    "from": [
+     "Khujand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 20 @Bukhara",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-20.geojson",
+    "from": [
+     "Bukhara"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 21 @Khiva",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-21.geojson",
+    "from": [
+     "Khiva"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 22 @Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-22.geojson",
+    "from": [
+     "Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 23 @Kazakh Junior",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-23.geojson",
+    "from": [
+     "Kazakh Junior"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 24 @Lower Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-24.geojson",
+    "from": [
+     "Lower Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 25 @Xinjiang",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-25.geojson",
+    "from": [
+     "Xinjiang"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 26 @Kazakh Junior",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-26.geojson",
+    "from": [
+     "Kazakh Junior"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 27 @Kashmir",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-27.geojson",
+    "from": [
+     "Kashmir"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 28 @Peshawar",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-28.geojson",
+    "from": [
+     "Peshawar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 29 @Bukhara",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-29.geojson",
+    "from": [
+     "Bukhara"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 30 @Khiva",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-30.geojson",
+    "from": [
+     "Khiva"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 31 @Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-31.geojson",
+    "from": [
+     "Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 32 @Samarkand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-32.geojson",
+    "from": [
+     "Samarkand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 33 @Tashkent",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-33.geojson",
+    "from": [
+     "Tashkent"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 34 @Lower Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-34.geojson",
+    "from": [
+     "Lower Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 35 @Kokand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-35.geojson",
+    "from": [
+     "Kokand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 36 @Khujand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-36.geojson",
+    "from": [
+     "Khujand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 37 @Tashkent",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-37.geojson",
+    "from": [
+     "Tashkent"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 38 @Bukhara",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-38.geojson",
+    "from": [
+     "Bukhara"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 39 @Khiva",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-39.geojson",
+    "from": [
+     "Khiva"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 40 @Kazakh Middle",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-40.geojson",
+    "from": [
+     "Kazakh Middle"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 41 @Bukhara",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-41.geojson",
+    "from": [
+     "Bukhara"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 42 @Lower Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-42.geojson",
+    "from": [
+     "Lower Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 43 @Afghanistan",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-43.geojson",
+    "from": [
+     "Afghanistan"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 44 @Samarkand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-44.geojson",
+    "from": [
+     "Samarkand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 45 @Khujand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-45.geojson",
+    "from": [
+     "Khujand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 46 @Tashkent",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-46.geojson",
+    "from": [
+     "Tashkent"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 47 @Kokand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-47.geojson",
+    "from": [
+     "Kokand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 48 @Bukhara",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-48.geojson",
+    "from": [
+     "Bukhara"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 49 @Kokand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-49.geojson",
+    "from": [
+     "Kokand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 50 @Peshawar",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-50.geojson",
+    "from": [
+     "Peshawar"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 51 @Syr",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-51.geojson",
+    "from": [
+     "Syr"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 52 @Kazakh Middle",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-52.geojson",
+    "from": [
+     "Kazakh Middle"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 53 @Semirechye",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-53.geojson",
+    "from": [
+     "Semirechye"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 54 @Kokand",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-54.geojson",
+    "from": [
+     "Kokand"
+    ]
+   }
+  },
+  {
+   "key": "CL46 asiacentral 55 @Tashkent",
+   "cut": {
+    "file": "hist-shapes/clio/asiacentral-55.geojson",
+    "from": [
+     "Tashkent"
+    ]
+   }
   }
  ],
  "1945": [
