@@ -1,0 +1,1404 @@
+{
+ "anatolia": {
+  "layers": [
+   {
+    "key": "CL46 anatolia 1 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1304,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 2 @Candar",
+    "parents": [
+     "Candar"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1304,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 3 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1187,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 4 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 5 @Candar",
+    "parents": [
+     "Candar"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 6 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1201,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 7 @Candar",
+    "parents": [
+     "Candar"
+    ],
+    "spans": [
+     [
+      1099,
+      1201,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 8 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1249,
+      "Império Latino de Constantinopla"
+     ],
+     [
+      1250,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1332,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 9 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1110,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 10 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1191,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 11 @Karaman",
+    "parents": [
+     "Karaman"
+    ],
+    "spans": [
+     [
+      1099,
+      1191,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 12 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1146,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 13 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1249,
+      "Império Latino de Constantinopla"
+     ],
+     [
+      1250,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1325,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 14 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1313,
+      "Império Bizantino"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 15 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1304,
+      "Império Bizantino"
+     ],
+     [
+      1305,
+      1343,
+      "Império Otomano"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 16 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1187,
+      "Império Bizantino"
+     ],
+     [
+      1305,
+      1343,
+      "Império Otomano"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 anatolia 17 @Ottoman Empire",
+    "parents": [
+     "Ottoman Empire"
+    ],
+    "spans": [
+     [
+      1099,
+      1203,
+      "Império Bizantino"
+     ],
+     [
+      1204,
+      1260,
+      "Império de Niceia"
+     ],
+     [
+      1261,
+      1332,
+      "Império Bizantino"
+     ]
+    ]
+   }
+  ],
+  "rename": [
+   [
+    "Ottoman Empire",
+    1308,
+    1335,
+    "Anatólia (Ilcanato e beilhiques turcomanos)"
+   ],
+   [
+    "Ottoman Empire",
+    1336,
+    1343,
+    "Anatólia (beilhiques turcomanos)"
+   ]
+  ]
+ },
+ "deccan": {
+  "layers": [
+   {
+    "key": "CL46 deccan 1 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1573,
+      "Sultanato de Berar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 2 @Hyderabad",
+    "parents": [
+     "Hyderabad"
+    ],
+    "spans": [
+     [
+      1492,
+      1573,
+      "Sultanato de Berar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 3 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1635,
+      "Sultanato de Ahmadnagar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 4 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1669,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 5 @Mysore",
+    "parents": [
+     "Mysore"
+    ],
+    "spans": [
+     [
+      1492,
+      1669,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 6 @IN Bijapur",
+    "parents": [
+     "IN Bijapur"
+    ],
+    "spans": [
+     [
+      1492,
+      1669,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 7 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1685,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 8 @IN Gulbarga",
+    "parents": [
+     "IN Gulbarga"
+    ],
+    "spans": [
+     [
+      1492,
+      1685,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 9 @IN Bijapur",
+    "parents": [
+     "IN Bijapur"
+    ],
+    "spans": [
+     [
+      1492,
+      1685,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 10 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1618,
+      "Sultanato de Bidar"
+     ],
+     [
+      1619,
+      1658,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 11 @Hyderabad",
+    "parents": [
+     "Hyderabad"
+    ],
+    "spans": [
+     [
+      1492,
+      1618,
+      "Sultanato de Bidar"
+     ],
+     [
+      1619,
+      1658,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 12 @IN Bidar",
+    "parents": [
+     "IN Bidar"
+    ],
+    "spans": [
+     [
+      1492,
+      1618,
+      "Sultanato de Bidar"
+     ],
+     [
+      1619,
+      1658,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 13 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1661,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 14 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1619,
+      1685,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 15 @IN Bidar",
+    "parents": [
+     "IN Bidar"
+    ],
+    "spans": [
+     [
+      1619,
+      1685,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 16 @IN Gulbarga",
+    "parents": [
+     "IN Gulbarga"
+    ],
+    "spans": [
+     [
+      1619,
+      1685,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 17 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1492,
+      1599,
+      "Sultanato de Ahmadnagar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 18 @Mysore",
+    "parents": [
+     "Mysore"
+    ],
+    "spans": [
+     [
+      1521,
+      1669,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 19 @IN Gulbarga",
+    "parents": [
+     "IN Gulbarga"
+    ],
+    "spans": [
+     [
+      1521,
+      1669,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 20 @IN Bijapur",
+    "parents": [
+     "IN Bijapur"
+    ],
+    "spans": [
+     [
+      1521,
+      1669,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 deccan 21 @Maratha",
+    "parents": [
+     "Maratha"
+    ],
+    "spans": [
+     [
+      1619,
+      1661,
+      "Sultanato de Bijapur"
+     ]
+    ]
+   }
+  ],
+  "rename": []
+ },
+ "asiacentral": {
+  "layers": [
+   {
+    "key": "CL46 asiacentral 1 @Kokand",
+    "parents": [
+     "Kokand"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 2 @Syr",
+    "parents": [
+     "Syr"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 3 @Tashkent",
+    "parents": [
+     "Tashkent"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 4 @Kazakh Junior",
+    "parents": [
+     "Kazakh Junior"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 5 @Kazakh Middle",
+    "parents": [
+     "Kazakh Middle"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 6 @Lower Syr",
+    "parents": [
+     "Lower Syr"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 7 @Semirechye",
+    "parents": [
+     "Semirechye"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 8 @Kokand",
+    "parents": [
+     "Kokand"
+    ],
+    "spans": [
+     [
+      1636,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 9 @Syr",
+    "parents": [
+     "Syr"
+    ],
+    "spans": [
+     [
+      1636,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 10 @Kazakh Middle",
+    "parents": [
+     "Kazakh Middle"
+    ],
+    "spans": [
+     [
+      1636,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 11 @Semirechye",
+    "parents": [
+     "Semirechye"
+    ],
+    "spans": [
+     [
+      1636,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 12 @North Kyrgyz",
+    "parents": [
+     "North Kyrgyz"
+    ],
+    "spans": [
+     [
+      1636,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 13 @Xinjiang",
+    "parents": [
+     "Xinjiang"
+    ],
+    "spans": [
+     [
+      1636,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 14 @Xinjiang",
+    "parents": [
+     "Xinjiang"
+    ],
+    "spans": [
+     [
+      1683,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 15 @Balkh",
+    "parents": [
+     "Balkh"
+    ],
+    "spans": [
+     [
+      1687,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 16 @Xinjiang",
+    "parents": [
+     "Xinjiang"
+    ],
+    "spans": [
+     [
+      1687,
+      1755,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 17 @Bukhara",
+    "parents": [
+     "Bukhara"
+    ],
+    "spans": [
+     [
+      1530,
+      1737,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 18 @Samarkand",
+    "parents": [
+     "Samarkand"
+    ],
+    "spans": [
+     [
+      1530,
+      1737,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 19 @Khujand",
+    "parents": [
+     "Khujand"
+    ],
+    "spans": [
+     [
+      1530,
+      1737,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 20 @Bukhara",
+    "parents": [
+     "Bukhara"
+    ],
+    "spans": [
+     [
+      1530,
+      1790,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 21 @Khiva",
+    "parents": [
+     "Khiva"
+    ],
+    "spans": [
+     [
+      1530,
+      1790,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 22 @Syr",
+    "parents": [
+     "Syr"
+    ],
+    "spans": [
+     [
+      1530,
+      1790,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 23 @Kazakh Junior",
+    "parents": [
+     "Kazakh Junior"
+    ],
+    "spans": [
+     [
+      1530,
+      1790,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 24 @Lower Syr",
+    "parents": [
+     "Lower Syr"
+    ],
+    "spans": [
+     [
+      1530,
+      1790,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 25 @Xinjiang",
+    "parents": [
+     "Xinjiang"
+    ],
+    "spans": [
+     [
+      1718,
+      1720,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 26 @Kazakh Junior",
+    "parents": [
+     "Kazakh Junior"
+    ],
+    "spans": [
+     [
+      1572,
+      1820,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 27 @Kashmir",
+    "parents": [
+     "Kashmir"
+    ],
+    "spans": [
+     [
+      1588,
+      1730,
+      "Império Mogol"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 28 @Peshawar",
+    "parents": [
+     "Peshawar"
+    ],
+    "spans": [
+     [
+      1588,
+      1730,
+      "Império Mogol"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 29 @Bukhara",
+    "parents": [
+     "Bukhara"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato de Khiva"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 30 @Khiva",
+    "parents": [
+     "Khiva"
+    ],
+    "spans": [
+     [
+      1530,
+      1820,
+      "Canato de Khiva"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 31 @Syr",
+    "parents": [
+     "Syr"
+    ],
+    "spans": [
+     [
+      1530,
+      1808,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 32 @Samarkand",
+    "parents": [
+     "Samarkand"
+    ],
+    "spans": [
+     [
+      1530,
+      1808,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 33 @Tashkent",
+    "parents": [
+     "Tashkent"
+    ],
+    "spans": [
+     [
+      1530,
+      1808,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 34 @Lower Syr",
+    "parents": [
+     "Lower Syr"
+    ],
+    "spans": [
+     [
+      1530,
+      1808,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 35 @Kokand",
+    "parents": [
+     "Kokand"
+    ],
+    "spans": [
+     [
+      1530,
+      1594,
+      "Canato de Bukhara"
+     ],
+     [
+      1609,
+      1708,
+      "Canato de Bukhara"
+     ],
+     [
+      1709,
+      1820,
+      "Canato de Kokand"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 36 @Khujand",
+    "parents": [
+     "Khujand"
+    ],
+    "spans": [
+     [
+      1530,
+      1594,
+      "Canato de Bukhara"
+     ],
+     [
+      1609,
+      1708,
+      "Canato de Bukhara"
+     ],
+     [
+      1709,
+      1820,
+      "Canato de Kokand"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 37 @Tashkent",
+    "parents": [
+     "Tashkent"
+    ],
+    "spans": [
+     [
+      1530,
+      1594,
+      "Canato de Bukhara"
+     ],
+     [
+      1609,
+      1708,
+      "Canato de Bukhara"
+     ],
+     [
+      1709,
+      1820,
+      "Canato de Kokand"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 38 @Bukhara",
+    "parents": [
+     "Bukhara"
+    ],
+    "spans": [
+     [
+      1748,
+      1820,
+      "Canato de Khiva"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 39 @Khiva",
+    "parents": [
+     "Khiva"
+    ],
+    "spans": [
+     [
+      1748,
+      1820,
+      "Canato de Khiva"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 40 @Kazakh Middle",
+    "parents": [
+     "Kazakh Middle"
+    ],
+    "spans": [
+     [
+      1530,
+      1720,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 41 @Bukhara",
+    "parents": [
+     "Bukhara"
+    ],
+    "spans": [
+     [
+      1791,
+      1820,
+      "Canato de Khiva"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 42 @Lower Syr",
+    "parents": [
+     "Lower Syr"
+    ],
+    "spans": [
+     [
+      1791,
+      1820,
+      "Canato de Khiva"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 43 @Afghanistan",
+    "parents": [
+     "Afghanistan"
+    ],
+    "spans": [
+     [
+      1530,
+      1533,
+      "Império Mogol"
+     ],
+     [
+      1547,
+      1730,
+      "Império Mogol"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 44 @Samarkand",
+    "parents": [
+     "Samarkand"
+    ],
+    "spans": [
+     [
+      1530,
+      1594,
+      "Canato de Bukhara"
+     ],
+     [
+      1609,
+      1737,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 45 @Khujand",
+    "parents": [
+     "Khujand"
+    ],
+    "spans": [
+     [
+      1530,
+      1594,
+      "Canato de Bukhara"
+     ],
+     [
+      1609,
+      1737,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 46 @Tashkent",
+    "parents": [
+     "Tashkent"
+    ],
+    "spans": [
+     [
+      1530,
+      1594,
+      "Canato de Bukhara"
+     ],
+     [
+      1609,
+      1737,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 47 @Kokand",
+    "parents": [
+     "Kokand"
+    ],
+    "spans": [
+     [
+      1530,
+      1708,
+      "Canato de Bukhara"
+     ],
+     [
+      1709,
+      1820,
+      "Canato de Kokand"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 48 @Bukhara",
+    "parents": [
+     "Bukhara"
+    ],
+    "spans": [
+     [
+      1530,
+      1708,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 49 @Kokand",
+    "parents": [
+     "Kokand"
+    ],
+    "spans": [
+     [
+      1530,
+      1708,
+      "Canato de Bukhara"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 50 @Peshawar",
+    "parents": [
+     "Peshawar"
+    ],
+    "spans": [
+     [
+      1530,
+      1546,
+      "Império Mogol"
+     ],
+     [
+      1556,
+      1730,
+      "Império Mogol"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 51 @Syr",
+    "parents": [
+     "Syr"
+    ],
+    "spans": [
+     [
+      1683,
+      1686,
+      "Canato Zungar"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 52 @Kazakh Middle",
+    "parents": [
+     "Kazakh Middle"
+    ],
+    "spans": [
+     [
+      1530,
+      1635,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 53 @Semirechye",
+    "parents": [
+     "Semirechye"
+    ],
+    "spans": [
+     [
+      1530,
+      1635,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 54 @Kokand",
+    "parents": [
+     "Kokand"
+    ],
+    "spans": [
+     [
+      1595,
+      1608,
+      "Canato Cazaque"
+     ]
+    ]
+   },
+   {
+    "key": "CL46 asiacentral 55 @Tashkent",
+    "parents": [
+     "Tashkent"
+    ],
+    "spans": [
+     [
+      1595,
+      1608,
+      "Canato Cazaque"
+     ]
+    ]
+   }
+  ],
+  "rename": []
+ }
+}

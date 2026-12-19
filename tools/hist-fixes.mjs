@@ -8,6 +8,7 @@ import { AU_NATIVES } from "./hist-au.mjs";
 import { HB_GAPS } from "./hist-gaps.mjs";
 import { CLIO_GAPS } from "./hist-clio.mjs";
 import { SA_LOWLAND, SA_LOWLAND_BASE } from "./hist-sa-lowland.mjs";
+import { readFileSync } from "node:fs";
 const perYear = (y0, y1, e) => Array.from({ length: y1 - y0 + 1 }, (_, i) => ({ y: y0 + i, y1: y0 + i, ...e }));
 const named = (y0, y1, key, name, flag = "blank") => perYear(y0, y1, { r: { [key]: name }, f: { [key]: flag }, o: { [key]: null } });
 const join = (y0, y1, root, ...keys) => perYear(y0, y1, { m: [null, null, [root, ...keys]] });
@@ -474,4 +475,26 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+
+// Lotes da issue #46 (revisão das bordas 850–1945): Estados da Cliopatria cortados sobre a chave-mãe (gen-clio-layers.py grava
+// hist-layers.json e hist-shapes/clio/). Anatólia 1099–1343: Bizâncio, Niceia, Império Latino e os otomanos nascentes
+// (Cliopatria e OHM concordam; o mapa tratava o oeste da península como Sultanato de Rum até 1307 e como Império Otomano depois).
+// Fora dos anos de cada camada a chave volta para a unidade-mãe.
+const LAYERS = JSON.parse(readFileSync(new URL("./hist-layers.json", import.meta.url), "utf8"));
+const CLIO_LAYERS = Object.values(LAYERS).flatMap(({ layers, rename }) => [
+  ...layers.flatMap(({ key, parents, spans }) => {
+    const root = parents[0];
+    let from = -3100;
+    const out = [];
+    for (const [a, b, nome] of spans) {
+      if (a > from) out.push(...join(from, a - 1, root, key));
+      out.push(...perYear(a, b, { r: { [key]: nome }, f: { [key]: "blank" }, o: { [key]: null } }));
+      from = b + 1;
+    }
+    out.push(...join(from, 1912, root, key));
+    return out;
+  }),
+  ...rename.flatMap(([k, a, b, nome]) => perYear(a, b, { r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } })),
+]);
+
+export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
