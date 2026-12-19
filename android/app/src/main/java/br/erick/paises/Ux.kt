@@ -193,17 +193,18 @@ fun SideButtons(model: AppModel, modifier: Modifier) {
         if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.todayOpen = false; model.routesOpen = false; model.sideOpen = false; model.layersOpen = !model.layersOpen }
         if (shown(SideTool.CATEGORIES)) SideButton(SideTool.CATEGORIES.label, (model.sideOpen && model.sideTab == 1) || model.filters.isNotEmpty(), ::palette) { model.todayOpen = false; model.routesOpen = false; model.layersOpen = false; model.sideOpen = !(model.sideOpen && model.sideTab == 1); model.sideTab = 1 }
         if (shown(SideTool.COMPARE)) SideButton(SideTool.COMPARE.label, model.compareYear != null, ::curtain) { model.todayOpen = false; model.routesOpen = false; model.sideOpen = false; model.layersOpen = false; model.toggleCompare() }
-        if (shown(SideTool.TODAY)) SideButton(SideTool.TODAY.label, model.todayOpen, ::star) { model.sideOpen = false; model.layersOpen = false; model.routesOpen = false; model.todayOpen = !model.todayOpen }
+        if (shown(SideTool.TODAY)) SideButton(SideTool.TODAY.label, model.todayOpen, ::star, desc = "Hoje na história") { model.sideOpen = false; model.layersOpen = false; model.routesOpen = false; model.todayOpen = !model.todayOpen }
         if (shown(SideTool.ROUTES)) SideButton(SideTool.ROUTES.label, model.routesOpen || model.voyage != null, ::route) { model.sideOpen = false; model.layersOpen = false; model.todayOpen = false; model.routesOpen = !model.routesOpen }
     }
 }
 
 @Composable
-private fun SideButton(label: String, on: Boolean?, icon: (Float) -> Path, onClick: () -> Unit) {
+private fun SideButton(label: String, on: Boolean?, icon: (Float) -> Path, desc: String = label, onClick: () -> Unit) {
     Column(
         // each one is its own button, with its own shadow
         Modifier.size(width = 62.dp, height = 56.dp).raised(ButtonShape, if (on == true) Surface2 else Solid)
-            .then(if (on == null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier.selectable(selected = on, onClick = onClick)),
+            .then(if (on == null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier.selectable(selected = on, onClick = onClick))
+            .then(if (desc != label) Modifier.semantics { contentDescription = desc } else Modifier),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
     ) {
         Ico(21.dp, if (on == true) Gold else Ink) { icon(it) }

@@ -128,15 +128,15 @@ class HistEvent(
     /** it is of the very year on the ruler (on a stop of many years every event is [recent], but none of them is this) */
     val chosen: Boolean = false,
 ) {
-    /** how much it weighs on the globe: its reach (Wikipedias), 1.4 times in the chosen year (so a national landmark of p 18-24 still shows at a medium level in its own year but not at the low ones), half for a birth or death */
-    val score get() = prio * (if (chosen) 1.4 else 1.0) / (if (kind == "pes") 2 else 1)
+    /** how much it weighs on the globe: its reach (Wikipedias), twice in the chosen year when it is of international reach (p >= 25); a national landmark (p 18-24) never gets that boost, so it shows only from Muitos on (or zoomed in), half for a birth or death */
+    val score get() = prio * (if (chosen && prio >= 25) 2.0 else 1.0) / (if (kind == "pes") 2 else 1)
     fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
 }
 
 /** by level of detail (0 few ... 4 all), at zoom 1: the lowest [HistEvent.score] that shows (low levels only what matters to
  *  the whole world, high ones also what matters to a country or a region) and how many at most, so the map is not crowded.
  *  Zooming in lowers the first and raises the second (by the square of the zoom). "Todos" has neither */
-private val EVENT_MIN_SCORE = intArrayOf(60, 42, 22, 14, 0)
+private val EVENT_MIN_SCORE = intArrayOf(60, 42, 25, 14, 0)
 private val EVENT_MAX_SHOWN = intArrayOf(6, 10, 18, 35, Int.MAX_VALUE)
 val EVENT_DETAIL_NAMES = arrayOf("Poucos", "Alguns", "Médios", "Muitos", "Todos")
 /** the same ruler for the cities and the ancient places: the zoom from which they show, by level of detail */
@@ -757,17 +757,26 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
             if (x < 0 || x > width || y < 44 * d || y > height) continue
             val label = if (p.year != null) "${p.name} · ${yearLabel(p.year)}" else p.name
-            val box = floatArrayOf(x - 7 * d, y - 9 * d, x + 11 * d + vText.measureText(label), y + 9 * d)
-            if (!onGlobe(box[2], y)) continue
-            if (box[2] > width - 76 * d && y < 340 * d) continue   // not under the buttons at the side
+            val tw = vText.measureText(label)
+            // the dot of a stop always stays (the whole route is in view at the end); its name goes to the right, or to the left when the right
+            // would run off the globe or under the side buttons, and is left out only if neither fits
             canvas.drawCircle(x, y, 5.6f * d, vRing)
             vFill.color = run.route.color
             canvas.drawCircle(x, y, 3.9f * d, vFill)
-            if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
+            val rightFits = onGlobe(x + 11 * d + tw, y) && !(x + 11 * d + tw > width - 76 * d && y < 340 * d)
+            val leftFits = x - 11 * d - tw > 0 && onGlobe(x - 11 * d - tw, y)
+            val rightBox = floatArrayOf(x - 7 * d, y - 9 * d, x + 11 * d + tw, y + 9 * d)
+            val leftBox = floatArrayOf(x - 11 * d - tw, y - 9 * d, x + 7 * d, y + 9 * d)
+            fun free(b: FloatArray) = placed.none { p -> b[0] < p[2] && b[2] > p[0] && b[1] < p[3] && b[3] > p[1] }
+            val right = rightFits && free(rightBox)
+            val left = !right && leftFits && free(leftBox)
+            if (!right && !left) { placed += floatArrayOf(x - 6 * d, y - 6 * d, x + 6 * d, y + 6 * d); continue }
+            val box = if (right) rightBox else leftBox
             placed += box
             val ty = y - (vText.descent() + vText.ascent()) / 2
-            canvas.drawText(label, x + 10 * d, ty, vTextHalo)
-            canvas.drawText(label, x + 10 * d, ty, vText)
+            val tx = if (right) x + 10 * d else x - 10 * d - tw
+            canvas.drawText(label, tx, ty, vTextHalo)
+            canvas.drawText(label, tx, ty, vText)
         }
         // the ship, on top of everything
         if (!run.finished(now) || !run.animate) {
