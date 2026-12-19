@@ -534,6 +534,7 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                         Note("As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.")
                         Note("Foto de satélite: Blue Marble, NASA Earth Observatory.")
                         Note("Lugares antigos: Pleiades (pleiades.stoa.org), AWMC e ISAW, licença CC BY 3.0. Mostrados só pelo período em que o lugar é atestado, não pelo ano de fundação.")
+                        Note("Licença: app gratuito e de código aberto, sob a GNU GPL-3.0. Código-fonte e texto da licença em github.com/erickalv/paises-do-mundo. Os mapas históricos derivam do historical-basemaps (GPL-3.0).")
                         if (version != null) Note("Versão $version")
                     }
                 }
