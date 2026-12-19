@@ -1,6 +1,6 @@
 # Plano da Grande Revisão da História
 
-Status: **PROPOSTA, aguardando aprovação do Erick. Nada deste plano foi iniciado.**
+Status: **Etapa 1 aprovada pelo Erick (19/dez). Etapas 2 a 6 divididas em blocos menores (v2, aguardando a conferência dele). Nada foi iniciado.**
 Escrito em 19/dez/2026.
 
 ## 1. O que é e o que o Erick pediu
@@ -54,20 +54,50 @@ Cada etapa termina com algo conferível e publicado (ou claramente marcado como 
 - **Cuidados:** tamanho do app (pacote compacto), tempo de abertura, e o app Kotlin precisa ler o novo formato (isso exige teste no celular físico, ver seção 6).
 - **Conferência:** um recorte piloto (ex.: Europa 1000–1300) rodando no app antes de generalizar.
 
-### Etapa 2. 1946–2026 (mais fácil, fontes boas)
-- Fronteiras recentes têm dados fortes. Passa para o formato novo e confere ano a ano contra fontes.
+### Etapas 2 a 6: blocos pequenos (v2, a pedido do Erick)
 
-### Etapa 3. 1500–1945
-- Impérios coloniais, guerras mundiais, Europa e Ásia. Cliopatria + hb + OHM cruzados; divergências decididas e registradas.
+Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fontes, conferência, build, CI e publicação. Dentro de cada bloco o trabalho é dividido **por região** (Europa, Oriente Médio e Norte da África, África subsaariana, Ásia Central e Sul, Leste e Sudeste Asiático, Américas, Oceania), e um bloco só é dado como pronto quando todas as regiões passam. Períodos densos (muitos Estados e mudanças) usam blocos menores.
 
-### Etapa 4. 840–1499
-- A Idade Média, a mais difícil de cruzar: Estados pequenos, fronteiras incertas (linha solta). Aproveita os lotes já feitos (Gales, Toulouse, Sicília, Castela, etc.).
+**Etapa 2, mundo moderno (do mais fácil, fontes fortes)**
+- 2.1: 2000–2026
+- 2.2: 1975–1999
+- 2.3: 1946–1974
 
-### Etapa 5. ~2500 a.C. até 839
-- Mapa novo no ritmo combinado (ano a ano até 1000 a.C.; 10 em 10 até 2500 a.C. e 3000 a.C.).
+**Etapa 3, 1500–1945**
+- 3.1: 1919–1945 (entre guerras e 2ª Guerra)
+- 3.2: 1900–1918 (1ª Guerra)
+- 3.3: 1870–1899 (partilha da África)
+- 3.4: 1840–1869
+- 3.5: 1800–1839 (Napoleão e independências)
+- 3.6: 1750–1799
+- 3.7: 1700–1749
+- 3.8: 1650–1699
+- 3.9: 1600–1649
+- 3.10: 1550–1599
+- 3.11: 1500–1549
 
-### Etapa 6. Antes de ~2500 a.C. até o mais antigo possível
-- 10 em 10 até 3000 a.C.; 100 em 100 até 10.000 a.C.; depois por épocas (hb vai até 123.000 a.C.). Aviso de data aproximada. Fronteiras quase todas incertas: linha solta.
+**Etapa 4, 840–1499 (blocos de 50 anos; Idade Média é a mais difícil)**
+- 4.1 a 4.13: 1450–1499, 1400–1449, 1350–1399, 1300–1349, 1250–1299, 1200–1249, 1150–1199, 1100–1149, 1050–1099, 1000–1049, 950–999, 900–949, 840–899
+- Reaproveita os lotes já publicados (Gales, Toulouse, Flandres, Sicília, Castela etc.) e os revisa dentro do bloco.
+
+**Etapa 5, ~2500 a.C. até 839**
+- 5.1: 750–839
+- 5.2: 650–749
+- 5.3: 550–649
+- 5.4: 450–549
+- 5.5: 350–449
+- 5.6: 250–349
+- 5.7: 150–249
+- 5.8: 50–149
+- 5.9: 50 a.C.–49 d.C.
+- 5.10 a 5.15: blocos de 100 anos de 1000 a.C. a 51 a.C. (ano a ano), seguidos de 10 em 10 anos de 1000 a.C. a 2500 a.C., em blocos de 500 anos
+
+**Etapa 6, antes de ~2500 a.C. até o mais antigo possível**
+- 6.1: 2500–3000 a.C. (10 em 10)
+- 6.2 em diante: blocos de 1.000 anos de 3000 a.C. a 10.000 a.C. (100 em 100)
+- Depois: uma etapa por época do hb até 123.000 a.C., com aviso de data aproximada e fronteiras como linha solta.
+
+Se um bloco se mostrar grande demais na prática, ele é dividido de novo antes de começar, e o plano é atualizado.
 
 ### Etapa 7. Camadas ligadas ao mapa
 - Nomes, bandeiras, governo, líderes, religião e classificações reconferidos ao novo traçado (as regras existentes são mantidas; só o que mudar de território é refeito).
