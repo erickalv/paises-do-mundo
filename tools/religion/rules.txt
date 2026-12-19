@@ -8,6 +8,8 @@
 TRA | 1447-1603 | ^Selkups, kets e outros povos do Ob
 # ============================================================ anos antes de 840 (rodadas de dez/2026; vêm antes das outras regras)
 # 2200–2101 a.C. e nomes genéricos antigos: religiões tradicionais
+TRA | -3100--2301 | ^Báctria e Sogdiana \(povos locais\)$
+TRA | -3100-999 | ^Porto Rico \(povos arcaicos|^Hispaniola \(povos arcaicos|^Cuba \(povos arcaicos|^Jamaica \(povos arcaicos|^Pequenas Antilhas \(povos saladoides|^São Vicente \(povos saladoides|^Tobago \(povos saladoides
 TRA | -3100-0 | ^Império Acádio$|^Egito \(Antigo Império|^Egito \(Período Dinástico Arcaico|^Suméria \(|\(cultura da cerâmica cordada\)$|\(povos do Neolítico\)$|\(povos do Calcolítico\)$|\(povos da Idade do Bronze\)$|\(Neolítico tardio nórdico\)$|\(povos locais\)$|\(povos arcaicos\)$|\(povos saladoides\)$|^Dilmun \(|^Magan \(|^Groenlândia \(paleoesquimós|^Báctria e Margiana|^Canaã .*\(aldeias|^Anatólia \(cidades-estado hatianas e outros|^Henan \(cultura de Longshan\)$|^Suméria e Acádia \(|pré-nurágicos|pré-talaióticos|^Caçadores-coletores e outros povos
 # 2100–2001 a.C.: religiões tradicionais
 TRA | -3100--2001 | ^Suméria \(|^Terceira Dinastia de Ur$|^Egito \(Primeiro Período|cultura heládica antiga\)$
@@ -561,6 +563,8 @@ CAT | * | Reino das Astúrias|Reino de Leão|Reinos de Leão|Reinos de Castela|C
 
 # ============================================================ FRANÇA, PAÍSES BAIXOS, ILHAS BRITÂNICAS, ITÁLIA
 CAT | * | Reino da França|Ducado da Aquitânia|Ducado da Bretanha|Ducado da Normandia|^Normandia|Guiena|^Paris \(|Pale de Calais|Estado Borgonhês|Condado da Borgonha|Franco-Condado|Provença|Reino da Provença|Condado da Provença|Saboia|Condado de Nice|Flandres valona|Córsega|República Corsa|Reino Anglo-Corso|Ducado da Lorena e Bar
+CAT | 990-1383 | ^Condado de Toulouse|^Condado de Flandres
+BUD | 1241-1437 | ^Reino de Sukhothai
 # França: religião de Estado católica até 1791; Concordata 1801 ("religião da maioria"); laica desde 1905 → maioria católica
 - | 1792-1800 | República Francesa
 CAT | 1801-1945 | República Francesa|Império Francês|^França
@@ -587,6 +591,9 @@ CAT | * | ^Irlanda|Estado Livre Irlandês|Confederação de Kilkenny
 CAT | * | Malta \((Ordem|Reino da Sicília|Sicília normanda|bizantina|cerco)|^Malta$|^Malta \((protetorado|britânica)
 - | * | Malta \(muçulmana
 # Itália
+SUN | 831-1071 | ^Emirado da Sicília
+CAT | 849-1058 | ^Principado de Benevento|^Principado de Salerno
+- | 831-1058 | ^Sul da Itália \(bizantinos e ducados costeiros\)
 SUN | * | Emirado de Creta|Sul da Itália \(bizantinos e lombardos\) e Sicília muçulmana
 CAT | * | Estados Papais|Reino da Itália|^Itália|Marca da Toscana|Toscana|Florença|Siena|Lucca|Pisa|Gênova|República de Gênova|Lígure|Milão|Senhorio de Milão|Comuna|Ferrara|Módena|Parma|Espoleto|Vêneto|República de Veneza|^Veneza|República de San Marco|Piemonte|Marca de Turim|República Subalpina|Cisalpina|Cispadana|República Italiana|República Romana|Províncias Unidas da Itália|Reino da Sardenha|^Sardenha|Reino de Nápoles|Reinos de Nápoles|Nápoles|Reino da Sicília|^Sicília|Reino das Duas Sicílias|Ducado da Apúlia|Reino da Etrúria|Principado de Lucca|Lombardia|Friul|Trentino|República Social Italiana|Dodecaneso \((Itália|ocupação italiana)|^Vaticano$|^San Marino$|^Mônaco$|^Liechtenstein$|República Ambrosiana|Condado de Saboia|Ducado de Saboia
 ORT | * | Dodecaneso \(ocupação alemã|Creta \((disputada entre Veneza|ocupação)|Chipre \((bizantinos|Isaac|Cavaleiros)|Rodes e Dodecaneso \(Império

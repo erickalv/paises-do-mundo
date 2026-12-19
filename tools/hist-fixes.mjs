@@ -311,6 +311,64 @@ const WALES = [
   ...join(1040, 1055, "GB Gwynedd", "GB Powys"),
 ];
 
+// Condado de Toulouse (990–1270): principado de fato independente do Languedoc, vassalo nominal do rei da França; cruzada albigense
+// (1209–29), tratado de Paris/Meaux (1229): Raimundo VII mantém o condado, que passa a Afonso de Poitiers (1249) e é anexado em 1271
+// (Wikipedia: County of Toulouse). Cliopatria (Seshat) e hb (Comté de Toulouse) o desenham; o mapa-base o fundia na França. Formas da
+// Cliopatria: núcleo (1040–65) desde 990; com o acréscimo de Narbona, Rouergue e arredores desde 1066 (aproximação para todo o período).
+const TOUL = [
+  ...["FR Toulouse A", "FR Toulouse B"].flatMap((k) => [...join(-3100, 989, "France", k), ...join(1271, 1912, "France", k)]),
+  ...join(-3100, 1065, "France", "FR Toulouse B"), // antes de 1066 o acréscimo ainda é França
+  ...perYear(990, 1228, { r: { "FR Toulouse A": "Condado de Toulouse" }, f: { "FR Toulouse A": "blank" }, o: { "FR Toulouse A": null } }),
+  ...perYear(1229, 1270, { r: { "FR Toulouse A": "Condado de Toulouse (vassalo da França)" }, f: { "FR Toulouse A": "blank" }, o: { "FR Toulouse A": "Reino da França" } }),
+  ...join(1066, 1270, "FR Toulouse A", "FR Toulouse B"),
+];
+
+// Condado de Flandres (990–1383): feudo da França (oeste do Escalda) e do Império, sempre distinto do resto dos Países Baixos até a
+// herança de Filipe, o Audaz (jan/1384; ver hist-old). Cliopatria (County of Flanders 1010–1259) e hb o desenham; forma de 1188–1259
+// (Flandres sem Artois) para todo o período. As duas chaves (parte belga e parte francesa) voltam às suas raízes fora do período.
+const FLAND = [
+  ...join(-3100, 989, "Belgium", "BE Flandres"), ...join(1384, 1912, "Belgium", "BE Flandres"),
+  ...join(-3100, 989, "French Flanders", "FR Flandres"), ...join(1384, 1912, "French Flanders", "FR Flandres"),
+  ...perYear(990, 1383, { r: { "BE Flandres": "Condado de Flandres" }, f: { "BE Flandres": "blank" }, o: { "BE Flandres": null } }),
+  ...join(990, 1383, "BE Flandres", "FR Flandres"),
+];
+
+// Reino de Sukhothai (c. 1238–1438): independente até ser vassalo de Ayutthaya (1378) e anexado em 1438 (Wikipedia: Sukhothai Kingdom).
+// O mapa-base o deixava como "Sião central"/Ayutthaya. Cliopatria o desenha em 1241–1449; forma do núcleo (Sukhothai, Phitsanulok,
+// Kamphaeng Phet, Tak: 1375–1421) para todo o período, sem as conquistas de Ramkhamhaeng (disputadas).
+const SUKHO = [
+  ...join(-3100, 1240, "Rattanakosin Kingdom", "TH Sukhothai"),
+  ...perYear(1241, 1377, { r: { "TH Sukhothai": "Reino de Sukhothai" }, f: { "TH Sukhothai": "blank" }, o: { "TH Sukhothai": null } }),
+  ...perYear(1378, 1437, { r: { "TH Sukhothai": "Reino de Sukhothai (vassalo de Ayutthaya)" }, f: { "TH Sukhothai": "blank" }, o: { "TH Sukhothai": "Reino de Ayutthaya (Sião)" } }),
+  ...join(1438, 1912, "Rattanakosin Kingdom", "TH Sukhothai"),
+];
+
+// Baixa Borgonha / Reino da Provença (879–927): o reino de Bosão e Luís, o Cego incluía, além da Provença, o Viennois e o Lionês
+// (Wikipedia: Kingdom of Provence; Lower Burgundy). Cliopatria (Lower Burgundy 911–21) e hb/OHM o desenham; o mapa-base deixava
+// Lyon e Vienne na Frância Ocidental. Só a parte que ainda era "France" (o resto já é a chave "FR Provence"); junta-se a ela no período.
+const BAIXABORG = [
+  ...join(-3100, 878, "France", "FR Baixa Borgonha"),
+  ...join(879, 927, "FR Provence", "FR Baixa Borgonha"),
+  ...join(928, 1912, "France", "FR Baixa Borgonha"),
+];
+
+// Sul da Itália 831–1058: o mapa-base tinha uma peça só ("bizantinos e lombardos e Sicília muçulmana"). Emirado da Sicília (Palermo
+// 831; Noto 1091, a ilha em conquista normanda desde 1061: aqui até a queda de Palermo, 1072), Principado de Benevento (774–1077) e
+// Principado de Salerno (separado em 849), em formas da Cliopatria (Seshat); hb e OHM concordam (Duchy/Principality of Benevento,
+// Salerno, Emirate of Sicily). Salerno: núcleo desde 849 e acréscimo (Lucânia, Cilento) só até 969, quando os bizantinos o tomam;
+// o resto continua "Sul da Itália" (Catepanato bizantino, ducados de Nápoles, Gaeta e Amalfi). Antes de 831/849 e depois de 1058/1071
+// as peças voltam à chave "Two Sicilies" (normandos desde 1059).
+const SULITALIA = [
+  ...join(-3100, 830, "Two Sicilies", "IT Sicilia emirado"),
+  ...join(1072, 1912, "Two Sicilies", "IT Sicilia emirado"),
+  ...perYear(831, 1071, { r: { "IT Sicilia emirado": "Emirado da Sicília" }, f: { "IT Sicilia emirado": "blank" }, o: { "IT Sicilia emirado": null } }),
+  ...["IT Benevento", "IT Salerno A", "IT Salerno B"].flatMap((k) => [...join(-3100, 848, "Two Sicilies", k), ...join(1059, 1912, "Two Sicilies", k)]),
+  ...join(970, 1058, "Two Sicilies", "IT Salerno B"),
+  ...perYear(849, 1058, { r: { "IT Benevento": "Principado de Benevento", "IT Salerno A": "Principado de Salerno" }, f: { "IT Benevento": "blank", "IT Salerno A": "blank" }, o: { "IT Benevento": null, "IT Salerno A": null } }),
+  ...join(849, 969, "IT Salerno A", "IT Salerno B"),
+  ...perYear(831, 1058, { r: { "Two Sicilies": "Sul da Itália (bizantinos e ducados costeiros)" } }),
+];
+
 // Reino da Borgonha (Arles): a Borgonha a leste do Saône foi reino independente de 933 (união da Alta e Baixa Borgonha por Rodolfo II)
 // até a morte de Rodolfo III em 1032, quando passou ao Sacro Império (Wikipedia: Kingdom of Burgundy; Kingdom of Arles).
 // Cliopatria e OHM mostram o reino; o mapa-base deixava essa parte como Frância Ocidental/França. Forma: Cliopatria (Arles 960).
@@ -512,4 +570,4 @@ const CLIO_LAYERS = Object.values(LAYERS).flatMap(({ layers, rename }) => [
   ...rename.flatMap(([k, a, b, nome]) => perYear(a, b, { r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } })),
 ]);
 
-export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...TOUL, ...FLAND, ...SUKHO, ...BAIXABORG, ...SULITALIA, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];

@@ -21,6 +21,15 @@ export const EARLY_RENAME = [
   ["Império de Kanem-Bornu", -3100, 699, "Lago Chade (povos locais)"], // Kanem c. 700 (Kanem Empire),
   // Canato Caracânida só desde 840 (Kara-Khanid Khanate); antes, no Pamir, povos locais
   ["Canato Caracânida", -3100, 839, "Pamir (povos locais)"],
+  // Caribe: taínos (cultura ostioinoide) só c. 600–1200 d.C. e caribes insulares (Cayo) só c. 1000–1200; antes, povos arcaicos e saladoides
+  // (Wikipedia: Taíno; Island Caribs; Saladoid culture; Ostionoid culture). Cuba e Jamaica: taínos só depois de 800 (Cuba) e 650 (Jamaica).
+  ["Taínos", -3100, 599, "Porto Rico (povos arcaicos e saladoides)"],
+  ["Hispaniola (cacicados taínos)", -3100, 599, "Hispaniola (povos arcaicos e saladoides)"],
+  ["Cuba (taínos)", -3100, 839, "Cuba (povos arcaicos)"],
+  ["Jamaica (taínos)", -3100, 649, "Jamaica (povos arcaicos)"],
+  ["Caribes", -3100, 999, "Pequenas Antilhas (povos saladoides)"],
+  ["São Vicente (caribes)", -3100, 999, "São Vicente (povos saladoides)"],
+  ["Tobago (caribes)", -3100, 999, "Tobago (povos saladoides)"],
   // Chimor (Chimú) só c. 900–1470 (Chimor); antes, na costa do Peru, Moche (c. 100–700), Lima e, depois, os wari (Wari Empire)
   ["Chimú", -3100, -801, "Costa do Peru (povos locais)"], // Paracas c. 800 a.C.
   ["Chimú", -800, -100, "Costa do Peru (Paracas e outros povos)"], // Nazca c. 100 a.C.
@@ -2075,7 +2084,9 @@ export const EARLY = [
   ...named(-3100, -1001, "East Prussia", "Prússia (povos locais)"),
   ...named(-3100, -1001, "Lithuania GD", "Lituânia e Bielorrússia (povos locais)"),
   ...named(-3100, -1001, "RU Tver", "Alto Volga (povos locais)"),
-  ...named(-3100, -1701, "Balkh", "Báctria e Margiana (civilização do Oxus) e Sogdiana"),
+  // BMAC (civilização do Oxus) só c. 2300–1700 a.C. (Bactria–Margiana Archaeological Complex); antes, povos locais
+  ...named(-3100, -2301, "Balkh", "Báctria e Sogdiana (povos locais)"),
+  ...named(-2300, -1701, "Balkh", "Báctria e Margiana (civilização do Oxus) e Sogdiana"),
   ...named(-1700, -1001, "Balkh", "Báctria e Sogdiana (povos locais)"),
   ...named(-3100, -501, "CZ Moravia", "Morávia (povos locais)"),
   // Arábia: árabes atestados só em 853 a.C.; Dilmun (Bahrein) e Magan (Omã) nos textos mesopotâmicos (Dilmun; Magan)

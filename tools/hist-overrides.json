@@ -45980,6 +45980,100 @@
    }
   },
   {
+   "key": "FR Toulouse A",
+   "cut": {
+    "file": "hist-shapes/toulouse-1050.geojson",
+    "from": [
+     "France",
+     "FR Septimania",
+     "FR Aquitaine"
+    ]
+   }
+  },
+  {
+   "key": "FR Toulouse B",
+   "cut": {
+    "file": "hist-shapes/toulouse-1100-resto.geojson",
+    "from": [
+     "France",
+     "FR Septimania",
+     "FR Aquitaine"
+    ]
+   }
+  },
+  {
+   "key": "BE Flandres",
+   "cut": {
+    "file": "hist-shapes/flandres-1200.geojson",
+    "from": [
+     "Belgium"
+    ]
+   }
+  },
+  {
+   "key": "FR Flandres",
+   "cut": {
+    "file": "hist-shapes/flandres-1200.geojson",
+    "from": [
+     "French Flanders"
+    ]
+   }
+  },
+  {
+   "key": "TH Sukhothai",
+   "cut": {
+    "file": "hist-shapes/sukhothai-1400.geojson",
+    "from": [
+     "Rattanakosin Kingdom"
+    ]
+   }
+  },
+  {
+   "key": "FR Baixa Borgonha",
+   "cut": {
+    "file": "hist-shapes/baixa-borgonha-911.geojson",
+    "from": [
+     "France"
+    ]
+   }
+  },
+  {
+   "key": "IT Sicilia emirado",
+   "cut": {
+    "file": "hist-shapes/sicilia-emirado-1000.geojson",
+    "from": [
+     "Two Sicilies"
+    ]
+   }
+  },
+  {
+   "key": "IT Benevento",
+   "cut": {
+    "file": "hist-shapes/benevento-920.geojson",
+    "from": [
+     "Two Sicilies"
+    ]
+   }
+  },
+  {
+   "key": "IT Salerno A",
+   "cut": {
+    "file": "hist-shapes/salerno-1000.geojson",
+    "from": [
+     "Two Sicilies"
+    ]
+   }
+  },
+  {
+   "key": "IT Salerno B",
+   "cut": {
+    "file": "hist-shapes/salerno-880-resto.geojson",
+    "from": [
+     "Two Sicilies"
+    ]
+   }
+  },
+  {
    "key": "GB Strathclyde",
    "cut": {
     "file": "hist-shapes/strathclyde-870.geojson",
