@@ -7990,6 +7990,33 @@
    }
   },
   {
+   "key": "GB Gwynedd",
+   "cut": {
+    "file": "hist-shapes/gales-gwynedd-960.geojson",
+    "from": [
+     "GB Wales"
+    ]
+   }
+  },
+  {
+   "key": "GB Powys",
+   "cut": {
+    "file": "hist-shapes/gales-powys-960.geojson",
+    "from": [
+     "GB Wales"
+    ]
+   }
+  },
+  {
+   "key": "GB Morgannwg",
+   "cut": {
+    "file": "hist-shapes/gales-morgannwg-960.geojson",
+    "from": [
+     "GB Wales"
+    ]
+   }
+  },
+  {
    "key": "UA Sumy",
    "take": {
     "from": "Russian Empire",

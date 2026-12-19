@@ -295,6 +295,21 @@ const STRATH = [
   ...join(1019, 1912, "Scotland", "GB Strathclyde"),
 ];
 
+// Reinos galeses: Gwynedd, Powys, Seisyllwg (depois Deheubarth, 922) e Morgannwg, de fato separados no século IX–XI; o mapa-base os
+// fundia em "Gales". Wikipedia: Kingdom of Gwynedd/Powys/Seisyllwg/Deheubarth/Morgannwg; Cliopatria (Seshat) os desenha com estas
+// formas de 960, aproximadas para todo o período). Seisyllwg formado c. 872–878 (Cliopatria 878); Hywel Dda une Seisyllwg e Dyfed
+// em Deheubarth (c. 920); Gruffydd ap Llywelyn de Gwynedd toma Powys em 1039/40 (Gwynedd e Powys juntas 1040–1055) e depois todo o
+// Gales (1055–63, fica fora). A parte restante da chave "GB Wales" (sul e oeste) é Seisyllwg/Deheubarth. Antes de 878 e depois de 1055,
+// as peças voltam à chave "GB Wales" (nomes antigos do mapa-base).
+const WALES = [
+  ...["GB Gwynedd", "GB Powys", "GB Morgannwg"].flatMap((k) => join(-3100, 877, "GB Wales", k)),
+  ...["GB Gwynedd", "GB Powys", "GB Morgannwg"].flatMap((k) => join(1056, 1912, "GB Wales", k)),
+  ...perYear(878, 1055, { r: { "GB Gwynedd": "Gales (reino de Gwynedd)", "GB Powys": "Gales (reino de Powys)", "GB Morgannwg": "Gales (reino de Morgannwg)" }, f: { "GB Gwynedd": "blank", "GB Powys": "blank", "GB Morgannwg": "blank" }, o: { "GB Gwynedd": null, "GB Powys": null, "GB Morgannwg": null } }),
+  ...perYear(878, 921, { r: { "GB Wales": "Gales (reino de Seisyllwg)" } }),
+  ...perYear(922, 1055, { r: { "GB Wales": "Gales (reino de Deheubarth)" } }),
+  ...join(1040, 1055, "GB Gwynedd", "GB Powys"),
+];
+
 // Reino da Borgonha (Arles): a Borgonha a leste do Saône foi reino independente de 933 (união da Alta e Baixa Borgonha por Rodolfo II)
 // até a morte de Rodolfo III em 1032, quando passou ao Sacro Império (Wikipedia: Kingdom of Burgundy; Kingdom of Arles).
 // Cliopatria e OHM mostram o reino; o mapa-base deixava essa parte como Frância Ocidental/França. Forma: Cliopatria (Arles 960).
@@ -474,4 +489,4 @@ const ERIVAN = [
   ...perYear(1410, 1414, { mv: ["Erivan", "West Persia"] }),
 ];
 
-export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
