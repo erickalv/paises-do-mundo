@@ -8434,6 +8434,16 @@
 "p": 15
 },
 {
+"n": "Vésperas Sicilianas",
+"y": 1282,
+"lat": 38.12,
+"lon": 13.36,
+"k": "mil",
+"w": "en:Sicilian Vespers",
+"p": 22,
+"d": "03-30"
+},
+{
 "n": "Batalha de Meloria",
 "y": 1284,
 "lat": 43.317,
@@ -19251,6 +19261,16 @@
 "d": "12-03"
 },
 {
+"n": "Plano de Ayutla",
+"y": 1854,
+"lat": 17.09,
+"lon": -99.22,
+"k": "pol",
+"w": "en:Plan of Ayutla",
+"p": 22,
+"d": "03-01"
+},
+{
 "n": "Tratado de Shimoda",
 "y": 1855,
 "lat": 34.68,
@@ -20610,6 +20630,16 @@
 "k": "mil",
 "w": "pt:Batalha de Itororó",
 "p": 18
+},
+{
+"n": "Batalha de Magdala",
+"y": 1868,
+"lat": 11.6,
+"lon": 39.2,
+"k": "mil",
+"w": "en:Battle of Magdala",
+"p": 22,
+"d": "04-13"
 },
 {
 "n": "Inauguração do Canal de Suez",
@@ -22126,6 +22156,16 @@
 "w": "pt:Guerra dos Bôeres",
 "p": 40,
 "d": "10-11"
+},
+{
+"n": "Guerra dos Mil Dias",
+"y": 1899,
+"lat": 7.1,
+"lon": -73.12,
+"k": "mil",
+"w": "en:Thousand Days' War",
+"p": 22,
+"d": "10-17"
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 1900",
@@ -25027,6 +25067,16 @@
 "d": "11-18"
 },
 {
+"n": "Guerra Cristera",
+"y": 1926,
+"lat": 20.67,
+"lon": -103.35,
+"k": "mil",
+"w": "en:Cristero War",
+"p": 22,
+"d": "08-03"
+},
+{
 "n": "Revolta de Nanchang",
 "y": 1927,
 "lat": 28.684,
@@ -25513,6 +25563,16 @@
 "k": "soc",
 "w": "pt:Holodomor",
 "p": 23
+},
+{
+"n": "Revolução siamesa de 1932",
+"y": 1932,
+"lat": 13.75,
+"lon": 100.5,
+"k": "pol",
+"w": "en:Siamese revolution of 1932",
+"p": 22,
+"d": "06-24"
 },
 {
 "n": "Convenção de Montevidéu",
@@ -28475,6 +28535,16 @@
 "w": "pt:Bloqueio de Berlim",
 "p": 18,
 "d": "06-24"
+},
+{
+"n": "Bogotazo",
+"y": 1948,
+"lat": 4.71,
+"lon": -74.07,
+"k": "soc",
+"w": "en:Bogotazo",
+"p": 22,
+"d": "04-09"
 },
 {
 "n": "Tratado do Atlântico Norte",
@@ -33006,6 +33076,16 @@
 "w": "pt:Eleições gerais na África do Sul em 1994",
 "p": 18,
 "d": "04-27"
+},
+{
+"n": "Levante zapatista",
+"y": 1994,
+"lat": 16.74,
+"lon": -92.64,
+"k": "mil",
+"w": "en:Zapatista Army of National Liberation",
+"p": 22,
+"d": "01-01"
 },
 {
 "n": "Massacre de Srebrenica",
