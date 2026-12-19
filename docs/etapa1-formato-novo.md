@@ -1,0 +1,34 @@
+# Etapa 1: desenho técnico do formato novo (PROPOSTA para o Erick aprovar)
+
+Status: rascunho de 19/dez/2026. Nada implementado. A revisão completa está **parada por pedido do Erick**; isto só descreve como a etapa 1 seria feita.
+
+## O problema
+Hoje cada ano é montado sobre as **províncias atuais** (admin-1 do Natural Earth, divididas por `split_regions.py`): `hist_overlay.py` pinta cada província com o dono do ano, e cortes "cut" (`tools/hist-shapes/`) abrem exceções. Por isso o formato dos países de hoje vaza para o passado.
+
+## Proposta
+1. **Camada de geometria própria por ano**: para cada ano (ou época) guardar polígonos por Estado/território, vindos direto das fontes (Cliopatria, OHM, historical-basemaps), com a fonte e a licença anotadas por polígono. As províncias atuais deixam de ser a unidade de desenho e servem só como base de recorte da costa.
+2. **Costa**: recortar cada polígono pela costa de Natural Earth (e, em eras antigas, pela costa de hb), para não haver mar pintado nem terra sem dono.
+3. **Incerteza**: cada polígono ou aresta leva um nível de certeza (conferido por 2+ fontes / fonte única / aproximado). Aproximado é desenhado como linha mais solta (tracejada ou difusa).
+4. **Continuidade entre anos**: polígonos mantêm identidade (id do território) entre anos para o app poder animar e seguir um território; mudanças de fronteira geram versões novas do mesmo id.
+5. **Compactação**: o pacote atual (`pack-assets.mjs`, 16 bits) continua; meta de tamanho a definir no piloto (hoje hist/ ≈ 11 MB e history.json ≈ 2,2 MB).
+
+## Piloto
+Europa, 1000–1300, em formato novo, lado a lado com o atual:
+- números: área sem dono, saltos ano a ano e divergências com cada fonte, antes e depois;
+- tamanho dos arquivos e tempo de abertura;
+- imagens do **harness WebGL2** (Chrome headless, mesmos shaders e assets) mostrando antes e depois.
+
+## Sem o celular (pedido do Erick, ausência a partir de quarta)
+Como o Xiaomi não ficará conectado:
+- a etapa 1 gera os dados e valida **só no harness WebGL**;
+- o trecho Kotlin que lê o formato novo é escrito com **chave de compatibilidade**: o app continua lendo o formato atual por padrão e só usa o novo quando o asset novo existir;
+- **nada do formato novo vai para o APK de produção** sem teste no celular; o que for publicado antes disso fica como dado extra, desligado;
+- testes no Xiaomi ficam listados em `docs/testes-pendentes-xiaomi.md` para a volta dele.
+
+## Riscos e decisões que tomo sozinho (registradas em `docs/decisoes/`)
+- Fontes discordam do contorno: vale a que 2+ fontes independentes apoiam; na dúvida, o traçado menor ou linha solta.
+- Tamanho do app cresce demais: reduzir detalhe (simplificação) por era, nunca apagar território.
+- Quebra de formato: manter o formato atual funcionando até o piloto ser aprovado.
+
+## O que o Erick precisa aprovar
+Esta proposta (polígonos próprios por ano, incerteza como linha solta, chave de compatibilidade) e o piloto Europa 1000–1300 como primeiro passo.
