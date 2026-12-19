@@ -352,6 +352,9 @@ SUN | 1991-2026 | ^Albânia$
 # Rus de Kiev: cristianização c. 988 (o ano é discutido) → 988
 TRA | -3100-987 | ^Kiev|Grão-Principado de Kiev|Principado de Novgorod \(Rus|^Rus de Novgorod|^Novgorod \(eslovenos|^Smolensk|^Minsk|^Rostov|Rostov-Suzdal|Chernigov \(Rus|Severianos|Riazã e Murom|Volínia|Lituânia e Rus ocidental \(tribos bálticas e eslavas
 ORT | 988-9999 | Grão-Principado de Kiev|Principado de Kiev|Principado de Novgorod|República de Novgorod|República de Pskov|^Smolensk|Principado de Smolensk|^Minsk|Principado de Minsk|Rostov-Suzdal|Chernigov|Principado de Chernigov|Volínia|Grão-Principado de Vladimir|Principado de Moscou|Grão-Principado de Moscou|Principado de Tver|Principado de Riazã|Principados da Galícia|Principado da Galícia|Reino da Galícia–Volínia|Ducado da Podólia|Czarado da Rússia|^Império Russo|^Rússia \(guerra civil\)|Novgorod \(ocupação sueca\)|Hetmanato Cossaco|Pequena Polônia \(Boêmia\) e Cidades de Cherven|Kiev e terras rutenas
+ORT | * | ^Rus' setentrional \(principados sob a Horda de Ouro
+SUN | * | ^Anatólia \(Ilcanato e beilhiques|^Anatólia \(beilhiques turcomanos
+CAT | * | ^Condado de Castela$|^Reino de Castela$
 ORT | 1917-1921 | República Popular Ucraniana|República Popular da Ucrânia Ocidental|^Ucrânia \(guerra civil\)|Bielorrússia ocidental
 - | * | ^Galícia \(disputada|Lituânia e Rus ocidental \(tribos bálticas e principados|Podólia \(Horda
 # Lituânia pagã; Mindaugas católico 1251–1261 ("baptised in 1250 or 1251"); cristianização oficial 1387

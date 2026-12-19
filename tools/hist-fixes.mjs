@@ -369,6 +369,17 @@ const SULITALIA = [
   ...perYear(831, 1058, { r: { "Two Sicilies": "Sul da Itália (bizantinos e ducados costeiros)" } }),
 ];
 
+// León e Castela: Castela, condado de fato independente de León desde Fernán González (c. 930–970) até Fernando I (1035; Wikipedia: County of
+// Castile), e os dois reinos separados de 1157 (morte de Afonso VII) até a união definitiva por Fernando III em 1230 (Wikipedia: Kingdom of
+// Castile; Kingdom of León; Cliopatria os desenha separados). Forma da Cliopatria (Castela 1010 e 1188–1201); a chave "Spain" fica
+// "Reino de Leão". Fora desses anos as peças voltam à chave "Spain" (nomes do mapa-base).
+const LEON = [
+  ...join(-3100, 960, "Spain", "ES Condado Castela"), ...join(1035, 1912, "Spain", "ES Condado Castela"),
+  ...perYear(961, 1034, { r: { "ES Condado Castela": "Condado de Castela", "Spain": "Reino de Leão" }, f: { "ES Condado Castela": "blank" }, o: { "ES Condado Castela": null } }),
+  ...join(-3100, 1156, "Spain", "ES Reino Castela"), ...join(1230, 1912, "Spain", "ES Reino Castela"),
+  ...perYear(1157, 1229, { r: { "ES Reino Castela": "Reino de Castela", "Spain": "Reino de Leão" }, f: { "ES Reino Castela": "blank" }, o: { "ES Reino Castela": null } }),
+];
+
 // Reino da Borgonha (Arles): a Borgonha a leste do Saône foi reino independente de 933 (união da Alta e Baixa Borgonha por Rodolfo II)
 // até a morte de Rodolfo III em 1032, quando passou ao Sacro Império (Wikipedia: Kingdom of Burgundy; Kingdom of Arles).
 // Cliopatria e OHM mostram o reino; o mapa-base deixava essa parte como Frância Ocidental/França. Forma: Cliopatria (Arles 960).
@@ -570,4 +581,4 @@ const CLIO_LAYERS = Object.values(LAYERS).flatMap(({ layers, rename }) => [
   ...rename.flatMap(([k, a, b, nome]) => perYear(a, b, { r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } })),
 ]);
 
-export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...TOUL, ...FLAND, ...SUKHO, ...BAIXABORG, ...SULITALIA, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...TOUL, ...FLAND, ...SUKHO, ...BAIXABORG, ...SULITALIA, ...LEON, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];

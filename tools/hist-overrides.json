@@ -46074,6 +46074,24 @@
    }
   },
   {
+   "key": "ES Condado Castela",
+   "cut": {
+    "file": "hist-shapes/castela-condado-1010.geojson",
+    "from": [
+     "Spain"
+    ]
+   }
+  },
+  {
+   "key": "ES Reino Castela",
+   "cut": {
+    "file": "hist-shapes/castela-1200.geojson",
+    "from": [
+     "Spain"
+    ]
+   }
+  },
+  {
    "key": "GB Strathclyde",
    "cut": {
     "file": "hist-shapes/strathclyde-870.geojson",
