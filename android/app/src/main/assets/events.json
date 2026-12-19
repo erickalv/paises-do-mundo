@@ -22053,6 +22053,16 @@
 "d": "01-01"
 },
 {
+"n": "Independência: Cuba",
+"y": 1902,
+"lat": 23.133,
+"lon": -82.383,
+"k": "pol",
+"w": "pt:Cuba",
+"p": 22,
+"d": "05-20"
+},
+{
 "n": "Primeiro voo dos irmãos Wright",
 "y": 1903,
 "lat": 36.014,
@@ -22330,6 +22340,16 @@
 "w": "pt:Batalha de Mukden",
 "p": 29,
 "d": "02-19"
+},
+{
+"n": "Independência: Noruega (fim da união com a Suécia)",
+"y": 1905,
+"lat": 59.913,
+"lon": 10.752,
+"k": "pol",
+"w": "en:Dissolution of the union between Norway and Sweden",
+"p": 22,
+"d": "06-07"
 },
 {
 "n": "Sismo de São Francisco de 1906",
@@ -24436,6 +24456,16 @@
 "k": "pol",
 "w": "pt:Revolução de 11 de Setembro de 1922",
 "p": 15
+},
+{
+"n": "Estado Livre Irlandês",
+"y": 1922,
+"lat": 53.35,
+"lon": -6.26,
+"k": "pol",
+"w": "en:Irish Free State",
+"p": 22,
+"d": "12-06"
 },
 {
 "n": "Tratado de Lausanne",
@@ -28211,6 +28241,16 @@
 "w": "pt:Myanmar",
 "p": 22,
 "d": "01-04"
+},
+{
+"n": "Fundação: República da Coreia (Coreia do Sul)",
+"y": 1948,
+"lat": 37.567,
+"lon": 126.978,
+"k": "pol",
+"w": "en:History of South Korea",
+"p": 22,
+"d": "08-15"
 },
 {
 "n": "Tratado do Atlântico Norte",
@@ -32224,6 +32264,16 @@
 "d": "08-27"
 },
 {
+"n": "Independência: Bielorrússia",
+"y": 1991,
+"lat": 53.9,
+"lon": 27.567,
+"k": "pol",
+"w": "pt:Bielorrússia",
+"p": 22,
+"d": "08-25"
+},
+{
 "n": "Tratado de Maastricht",
 "y": 1992,
 "lat": 50.867,
@@ -32430,6 +32480,16 @@
 "w": "pt:Eritreia",
 "p": 22,
 "d": "05-24"
+},
+{
+"n": "Dissolução da Tchecoslováquia",
+"y": 1993,
+"lat": 50.088,
+"lon": 14.42,
+"k": "pol",
+"w": "en:Dissolution of Czechoslovakia",
+"p": 22,
+"d": "01-01"
 },
 {
 "n": "Genocídio em Ruanda",
