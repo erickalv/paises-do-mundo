@@ -234,6 +234,12 @@ const NATIVES = [...SA_NATIVES.map(guianaSpan), ...SA_NATIVES.filter(([k]) => RS
 // nas bacias do Ob e do Tom no séc. XVI). Issue #19. Chaves e anos sem nome tirados do build de 10/dez.
 const SIB_NAME = "Selkups, kets e outros povos do Ob e do Tom";
 const SIB_KEYS = [["CL k13 | HB c25 | RU Tomsk", [[1447, 1603]]], ["CL k13 | HB c27 | RU Tomsk", [[1447, 1603]]], ["CL k2 | HB c27 | RU Tomsk", [[1447, 1603]]], ["CL k2 | RU Tomsk", [[1447, 1603]]], ["CL k36 | HB c25 | RU Tomsk", [[1492, 1529], [1588, 1603]]], ["CL k36 | HB c27 | RU Tomsk", [[1492, 1529], [1588, 1603]]], ["CL k36 | HB c40 | RU Tomsk", [[1588, 1603]]], ["CL k62 | HB c27 | RU Tomsk", [[1447, 1603]]], ["CL k62 | RU Tomsk", [[1447, 1603]]], ["HB c27 | RU Tomsk", [[1447, 1603]]], ["HB c40 | RU Tomsk", [[1447, 1603]]], ["HB c51 | RU Tomsk", [[1447, 1603]]], ["HB c8 | RU Tomsk", [[1447, 1603]]], ["RU Tomsk", [[1447, 1603]]]];
+// Sibéria depois dos Yuan (1375–1618, até o Czarado aparecer): a taiga (chaves-raiz RU Yenisei, RU Yakutia, RU Irkutsk e, até a chegada do Canato de
+// Sibir, RU Tomsk) ficava sem nome quando a dinastia Yuan sai (1374, Cliopatria). historical-basemaps: "Siberians" em todos os mapas de 1300 a 1500;
+// en.wikipedia ("Indigenous peoples of Siberia": evenques, iacutos, samoiedos, kets etc.): povos sem Estado. Nome genérico, fronteira aproximada.
+const SIB_NAT = "Povos da Sibéria (evenques, iacutos, samoiedos e outros)";
+const SIB_POST = [["RU Yenisei", 1375, 1618], ["RU Yakutia", 1375, 1618], ["RU Irkutsk", 1375, 1618], ["RU Tomsk", 1375, 1446]]
+  .flatMap(([k, a, b]) => perYear(a, b, { r: { [k]: SIB_NAT }, f: { [k]: "blank" }, o: { [k]: null } }));
 const SIB = [];
 const inSib = (k, y) => y >= 1447 && y <= 1603 && SIB_KEYS.some(([kk, sp]) => kk === k && sp.some(([a, b]) => a <= y && y <= b));
 for (let y = 1447; y <= 1603; y++) {
@@ -509,6 +515,10 @@ for (let y = 1220; y <= 1334; y++) MERV.push(...join(y, y, "Persia", ...MERV_KEY
 // Merv sem nome onde hb, Cliopatria e OHM dão o mesmo Estado (varredura de dez/2026, issue #45): Pérsia de Nader Xá 1736–1748
 // (hb "Safavid Empire", Cliopatria "Afsharid Iran", OHM "Afsharid Empire"); só a chave CL que cobre o ponto 61,5 E 37,4. (O Califado
 // Abássida 840–897 em 61,4 E 36,9 já tinha nome por hist-clio.mjs: o vazio da varredura estava em outra célula, não achada.)
+// Merv e Ahal de 1344 a 1379 (vazio da varredura; issue de revisão): Dinastia Kart de Herat. Cliopatria: Kartids em Merv 1344–1384; en.wikipedia
+// "Merv": "the town became the seat of a Christian archbishopric ... under the rule of the Kartids, vassals of the Ilkhanids" e "By 1380,
+// Merv belonged to the empire of Timur" (1380–1384 já em MERV acima). 1338–1343 (Cliopatria: Ilcanato nominal) fica sem nome.
+for (let y = 1344; y <= 1379; y++) { const ks = MERV_KEYS.filter((k) => freeIn(k, y)); if (ks.length) MERV.push({ y, y1: y, m: ["Dinastia Kart (Herat)", "blank", ks] }); }
 for (let y = 1736; y <= 1748; y++) if (freeIn("CL k38 | HB c33 | Merv", y)) JN.push({ y, y1: y, jn: ["CL k38 | HB c33 | Merv", "Pérsia"] });
 // Reino de Kaabu (en.wikipedia "Kaabu": 1537–1867), no leste da Guiné-Bissau; antes e depois fica sem nome (Mali em declínio, Fuladu)
 const KAABU_KEYS = ["CL k18 | HB c68 | Portuguese Guinea", "HB c68 | Portuguese Guinea"];
@@ -534,7 +544,16 @@ NUBIA.push(...join(1584, 1797, "Egypt", ...NUBIA_K), ...join(1801, 1820, "Egypt"
   ...NUBIA_K.map((k) => ({ y: 1798, y1: 1800, r: { [k]: null }, f: { [k]: "blank" }, o: { [k]: null } })));
 // antes de 1537, Kaabu era "an imperial military province of the Mali Empire" (en.wikipedia "Kaabu"; Cliopatria: Mali Empire até 1536)
 for (let y = 1500; y <= 1536; y++) for (const k of KAABU_KEYS) if (freeIn(k, y)) JN.push({ y, y1: y, jn: [k, "Império do Mali"] });
+// Reino do Ndongo (Angola): OpenHistoricalMap "Kingdom of Ndongo" 1500–1562 e 1563–1574 (formas em hist-shapes/ndongo-*.geojson; a segunda é só a
+// parte a mais) e en.wikipedia "Kingdom of Ndongo" (1518: embaixada a Portugal; existiu até o fim do séc. XVII, conquista portuguesa de 1671).
+// Antes de 1518 e depois de 1670 as peças voltam à célula do mapa-base de onde saíram ("HB c0 | Angola", depois "Angola"). Fronteira aproximada.
+const NDONGO = ["AO Ndongo", "AO Ndongo II"].flatMap((k, i) => {
+  const a = i ? 1563 : 1518;
+  return [...join(-3100, a - 1, "HB c0 | Angola", k), ...perYear(a, 1670, { r: { [k]: "Reino do Ndongo" }, f: { [k]: "blank" }, o: { [k]: null } }),
+    ...join(1671, 1890, "HB c0 | Angola", k), ...join(1891, 1912, "Angola", k)];
+});
 const AFR_GAPS = [
+  ...NDONGO,
   ...NUBIA,
   ...perYear(1537, 1867, { m: ["Reino de Kaabu", "blank", KAABU_KEYS], o: { [KAABU_KEYS[0]]: null } }),
   ...perYear(1492, 1499, { m: ["Reino de Butua (Torwa)", "blank", BUTUA_KEYS], o: { [BUTUA_KEYS[0]]: null } }),
@@ -581,4 +600,4 @@ const CLIO_LAYERS = Object.values(LAYERS).flatMap(({ layers, rename }) => [
   ...rename.flatMap(([k, a, b, nome]) => perYear(a, b, { r: { [k]: nome }, f: { [k]: "blank" }, o: { [k]: null } })),
 ]);
 
-export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...TOUL, ...FLAND, ...SUKHO, ...BAIXABORG, ...SULITALIA, ...LEON, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
+export const FIX1900 = [...CLIO_LAYERS, ...KZ_STEPPE, ...UA, ...BALO, ...LADAKH, ...ALXA, ...RAJ, ...UTTAR, ...ANGEVIN, ...CHAD, ...PUNJAB, ...SAN, ...COMTAT, ...STRATH, ...WALES, ...TOUL, ...FLAND, ...SUKHO, ...BAIXABORG, ...SULITALIA, ...LEON, ...ARLES, ...SARD, ...ETH, ...WARMIA, ...LOWLAND, ...DOURO, ...ARCTIC, ...PRUSSIA_R, ...SIB, ...SIB_POST, ...MERV, ...CHACO_SALADO, ...ERIVAN, ...GUIANA, ...AFR_GAPS, ...JN];
