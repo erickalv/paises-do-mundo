@@ -14413,6 +14413,16 @@
 "p": 13
 },
 {
+"n": "Batalha das Planícies de Abraão",
+"y": 1759,
+"lat": 46.8,
+"lon": -71.22,
+"k": "mil",
+"w": "en:Battle of the Plains of Abraham",
+"p": 22,
+"d": "09-13"
+},
+{
 "n": "Batalha de Kloster Kampen",
 "y": 1760,
 "lat": 51.502,
@@ -20058,6 +20068,16 @@
 "w": "pt:Batalha de Camarón",
 "p": 20,
 "d": "04-30"
+},
+{
+"n": "Batalha de Gettysburg",
+"y": 1863,
+"lat": 39.82,
+"lon": -77.23,
+"k": "mil",
+"w": "en:Battle of Gettysburg",
+"p": 22,
+"d": "07-01"
 },
 {
 "n": "Primeira Convenção de Genebra",
@@ -30226,6 +30246,16 @@
 "w": "pt:Maldivas",
 "p": 22,
 "d": "07-26"
+},
+{
+"n": "Marchas de Selma a Montgomery",
+"y": 1965,
+"lat": 32.41,
+"lon": -87.02,
+"k": "soc",
+"w": "en:Selma to Montgomery marches",
+"p": 22,
+"d": "03-07"
 },
 {
 "n": "Pacto Internacional dos Direitos Civis e Políticos",
