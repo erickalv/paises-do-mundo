@@ -21,15 +21,6 @@ export const EARLY_RENAME = [
   ["Império de Kanem-Bornu", -3100, 699, "Lago Chade (povos locais)"], // Kanem c. 700 (Kanem Empire),
   // Canato Caracânida só desde 840 (Kara-Khanid Khanate); antes, no Pamir, povos locais
   ["Canato Caracânida", -3100, 839, "Pamir (povos locais)"],
-  // Caribe: taínos (cultura ostioinoide) só c. 600–1200 d.C. e caribes insulares (Cayo) só c. 1000–1200; antes, povos arcaicos e saladoides
-  // (Wikipedia: Taíno; Island Caribs; Saladoid culture; Ostionoid culture). Cuba e Jamaica: taínos só depois de 800 (Cuba) e 650 (Jamaica).
-  ["Taínos", -3100, 599, "Porto Rico (povos arcaicos e saladoides)"],
-  ["Hispaniola (cacicados taínos)", -3100, 599, "Hispaniola (povos arcaicos e saladoides)"],
-  ["Cuba (taínos)", -3100, 839, "Cuba (povos arcaicos)"],
-  ["Jamaica (taínos)", -3100, 649, "Jamaica (povos arcaicos)"],
-  ["Caribes", -3100, 999, "Pequenas Antilhas (povos saladoides)"],
-  ["São Vicente (caribes)", -3100, 999, "São Vicente (povos saladoides)"],
-  ["Tobago (caribes)", -3100, 999, "Tobago (povos saladoides)"],
   // Chimor (Chimú) só c. 900–1470 (Chimor); antes, na costa do Peru, Moche (c. 100–700), Lima e, depois, os wari (Wari Empire)
   ["Chimú", -3100, -801, "Costa do Peru (povos locais)"], // Paracas c. 800 a.C.
   ["Chimú", -800, -100, "Costa do Peru (Paracas e outros povos)"], // Nazca c. 100 a.C.
@@ -2189,4 +2180,13 @@ export const EARLY = [
   ...merge(-3100, -3001, "Anatólia (povos locais)", ["Ottoman Empire", "Karaman", "Candar", "TR Cilicia"]),
   ...named(-3100, -3001, "CN Henan", "Henan (povos locais)"),
   ...named(-3100, -3001, "Egyptian Syria", "Síria (povos locais)"),
+  // Caribe: taínos (cultura ostioinoide) só c. 600–1200 d.C. e caribes insulares (Cayo) só c. 1000–1200; antes, povos arcaicos e saladoides
+  // (Wikipedia: Taíno; Island Caribs; Saladoid culture; Ostionoid culture). Cuba: taínos só depois de 800; Jamaica depois de 650.
+  ...named(-3100, 599, "Puerto Rico", "Porto Rico (povos arcaicos e saladoides)"),
+  ...named(50, 599, "Dominican Republic", "Hispaniola (povos arcaicos e saladoides)"),
+  ...named(50, 839, "Cuba", "Cuba (povos arcaicos)"),
+  ...named(50, 649, "JM Jamaica", "Jamaica (povos arcaicos)"),
+  ...["Guadeloupe", "Martinique", "Grenada", "Saint Lucia", "Dominica"].flatMap((k) => named(50, 999, k, "Pequenas Antilhas (povos saladoides)")),
+  ...named(50, 999, "Saint Vincent", "São Vicente (povos saladoides)"),
+  ...named(50, 999, "Tobago", "Tobago (povos saladoides)"),
 ];

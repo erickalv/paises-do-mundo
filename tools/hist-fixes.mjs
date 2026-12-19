@@ -359,8 +359,8 @@ const BAIXABORG = [
 // o resto continua "Sul da Itália" (Catepanato bizantino, ducados de Nápoles, Gaeta e Amalfi). Antes de 831/849 e depois de 1058/1071
 // as peças voltam à chave "Two Sicilies" (normandos desde 1059).
 const SULITALIA = [
-  ...join(-3100, 830, "Two Sicilies", "IT Sicilia emirado"),
-  ...join(1072, 1912, "Two Sicilies", "IT Sicilia emirado"),
+  ...join(-3100, 830, "Sicily", "IT Sicilia emirado"),
+  ...join(1072, 1912, "Sicily", "IT Sicilia emirado"),
   ...perYear(831, 1071, { r: { "IT Sicilia emirado": "Emirado da Sicília" }, f: { "IT Sicilia emirado": "blank" }, o: { "IT Sicilia emirado": null } }),
   ...["IT Benevento", "IT Salerno A", "IT Salerno B"].flatMap((k) => [...join(-3100, 848, "Two Sicilies", k), ...join(1059, 1912, "Two Sicilies", k)]),
   ...join(970, 1058, "Two Sicilies", "IT Salerno B"),
