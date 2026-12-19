@@ -10953,6 +10953,16 @@
 "d": "05-11"
 },
 {
+"n": "Primeira Batalha de Panipat",
+"y": 1526,
+"lat": 29.39,
+"lon": 76.97,
+"k": "mil",
+"w": "en:First Battle of Panipat",
+"p": 22,
+"d": "04-21"
+},
+{
 "n": "Saque de Roma",
 "y": 1527,
 "lat": 41.833,
@@ -21061,6 +21071,16 @@
 "p": 32
 },
 {
+"n": "Batalha de Isandlwana",
+"y": 1879,
+"lat": -28.35,
+"lon": 30.65,
+"k": "mil",
+"w": "en:Battle of Isandlwana",
+"p": 22,
+"d": "01-22"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1880",
 "y": 1880,
 "lat": 38.895,
@@ -28656,6 +28676,16 @@
 "d": "02-06"
 },
 {
+"n": "Revolta Mau Mau",
+"y": 1952,
+"lat": -1.286,
+"lon": 36.82,
+"k": "mil",
+"w": "en:Mau Mau rebellion",
+"p": 22,
+"d": "10-20"
+},
+{
 "n": "Golpe de Estado no Irã em 1953",
 "y": 1953,
 "lat": 35.689,
@@ -28856,6 +28886,16 @@
 "w": "pt:Batalha de Điện Biên Phủ",
 "p": 18,
 "d": "03-13"
+},
+{
+"n": "Guerra da Argélia",
+"y": 1954,
+"lat": 36.75,
+"lon": 3.06,
+"k": "mil",
+"w": "en:Algerian War",
+"p": 22,
+"d": "11-01"
 },
 {
 "n": "Tratado do Estado Austríaco",
@@ -31146,6 +31186,16 @@
 "d": "04-13"
 },
 {
+"n": "Queda de Phnom Penh",
+"y": 1975,
+"lat": 11.562,
+"lon": 104.916,
+"k": "pol",
+"w": "en:Fall of Phnom Penh",
+"p": 22,
+"d": "04-17"
+},
+{
 "n": "Sismo de Tangshan de 1976",
 "y": 1976,
 "lat": 39.664,
@@ -31487,6 +31537,16 @@
 "d": "07-12"
 },
 {
+"n": "Cerco da Grande Mesquita de Meca",
+"y": 1979,
+"lat": 21.42,
+"lon": 39.83,
+"k": "mil",
+"w": "en:Grand Mosque seizure",
+"p": 22,
+"d": "11-20"
+},
+{
 "n": "Massacre de Gwangju",
 "y": 1980,
 "lat": 35.167,
@@ -31724,6 +31784,16 @@
 "p": 27,
 "pl": "Líbano",
 "d": "10-23"
+},
+{
+"n": "Julho Negro (Sri Lanka)",
+"y": 1983,
+"lat": 6.93,
+"lon": 79.85,
+"k": "soc",
+"w": "en:Black July",
+"p": 22,
+"d": "07-23"
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 1984",
@@ -32284,6 +32354,16 @@
 "w": "pt:Namíbia",
 "p": 22,
 "d": "03-21"
+},
+{
+"n": "Libertação de Nelson Mandela",
+"y": 1990,
+"lat": -33.73,
+"lon": 18.97,
+"k": "pol",
+"w": "en:Nelson Mandela",
+"p": 22,
+"d": "02-11"
 },
 {
 "n": "Dissolução da União Soviética",
@@ -33631,6 +33711,16 @@
 "p": 69
 },
 {
+"n": "Terremoto e tsunami do Oceano Índico de 2004",
+"y": 2004,
+"lat": 3.3,
+"lon": 95.98,
+"k": "dis",
+"w": "en:2004 Indian Ocean earthquake and tsunami",
+"p": 22,
+"d": "12-26"
+},
+{
 "n": "Sismo de Caxemira de 2005",
 "y": 2005,
 "lat": 34.493,
@@ -33730,6 +33820,16 @@
 "k": "pol",
 "w": "pt:Revolução dos Cedros",
 "p": 24
+},
+{
+"n": "Revolução dos Cedros (Líbano)",
+"y": 2005,
+"lat": 33.89,
+"lon": 35.5,
+"k": "pol",
+"w": "en:Cedar Revolution",
+"p": 22,
+"d": "03-14"
 },
 {
 "n": "Plebiscito sobre a independência do Montenegro em 2006",
@@ -34522,6 +34622,16 @@
 "w": "pt:Václav Havel",
 "p": 145,
 "d": "12-18"
+},
+{
+"n": "Guerra Civil Síria",
+"y": 2011,
+"lat": 32.62,
+"lon": 36.1,
+"k": "mil",
+"w": "en:Syrian civil war",
+"p": 22,
+"d": "03-15"
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 2012",
@@ -36751,6 +36861,16 @@
 "w": "pt:Abdelaziz Bouteflika",
 "p": 105,
 "d": "09-17"
+},
+{
+"n": "Queda de Cabul",
+"y": 2021,
+"lat": 34.53,
+"lon": 69.17,
+"k": "pol",
+"w": "en:Fall of Kabul (2021)",
+"p": 22,
+"d": "08-15"
 },
 {
 "n": "Invasão russa da Ucrânia",
