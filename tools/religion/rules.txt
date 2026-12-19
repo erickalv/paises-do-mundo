@@ -565,6 +565,7 @@ CAT | * | Reino das Astúrias|Reino de Leão|Reinos de Leão|Reinos de Castela|C
 CAT | * | Reino da França|Ducado da Aquitânia|Ducado da Bretanha|Ducado da Normandia|^Normandia|Guiena|^Paris \(|Pale de Calais|Estado Borgonhês|Condado da Borgonha|Franco-Condado|Provença|Reino da Provença|Condado da Provença|Saboia|Condado de Nice|Flandres valona|Córsega|República Corsa|Reino Anglo-Corso|Ducado da Lorena e Bar
 CAT | 990-1383 | ^Condado de Toulouse|^Condado de Flandres
 BUD | 1241-1437 | ^Reino de Sukhothai
+CAT | 850-1374 | ^Judicato de (Arborea|Cagliari|Gallura|Logudoro)|^Reino de Strathclyde
 # França: religião de Estado católica até 1791; Concordata 1801 ("religião da maioria"); laica desde 1905 → maioria católica
 - | 1792-1800 | República Francesa
 CAT | 1801-1945 | República Francesa|Império Francês|^França
