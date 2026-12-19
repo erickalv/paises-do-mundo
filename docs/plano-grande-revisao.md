@@ -120,7 +120,7 @@ O que **dá** para fazer sem ele: toda a parte de dados na nuvem (fontes, script
 O que **precisa** dele (por segurança, não vou decidir sozinho): aprovar a Etapa 0→1 (formato novo), qualquer coisa irreversível fora do repositório, e **teste no celular** que exija abrir o app. Se o laptop/Xiaomi estiver ligado, testes por Remote Control podem rodar com a aprovação dele pelo app Claude.
 
 Decisões automáticas que posso tomar para proteger a qualidade:
-- Divergência entre fontes: vale a que tiver 2+ fontes independentes; sem consenso, deixa **vazio ou linha solta** (nunca inventa).
+- Divergência entre fontes (regra do Erick, 19/dez): a revisão decide **sozinha**. Primeiro busca mais dados que confirmem um lado; se nada resolver, **fica com a opção mais conservadora** (a que afirma menos: vazio, linha solta ou o traçado menor) e **registra o motivo** em `docs/decisoes/`. Decisões que precisem esperar o Erick ficam marcadas como pendentes, e ele responde quando quiser.
 - Dúvida de nome, religião, governo: deixa em branco (não conferido), como já é a regra.
 - Qualquer mudança ambígua: registra em `docs/decisoes/` e segue; nada é apagado sem registro.
 
