@@ -518,7 +518,7 @@ for (let y = 1220; y <= 1334; y++) MERV.push(...join(y, y, "Persia", ...MERV_KEY
 // Merv e Ahal de 1344 a 1379 (vazio da varredura; issue de revisão): Dinastia Kart de Herat. Cliopatria: Kartids em Merv 1344–1384; en.wikipedia
 // "Merv": "the town became the seat of a Christian archbishopric ... under the rule of the Kartids, vassals of the Ilkhanids" e "By 1380,
 // Merv belonged to the empire of Timur" (1380–1384 já em MERV acima). 1338–1343 (Cliopatria: Ilcanato nominal) fica sem nome.
-for (let y = 1344; y <= 1379; y++) { const ks = MERV_KEYS.filter((k) => freeIn(k, y)); if (ks.length) MERV.push({ y, y1: y, m: ["Dinastia Kart (Herat)", "blank", ks] }); }
+for (let y = 1344; y <= 1379; y++) { const ks = MERV_KEYS.filter((k) => freeIn(k, y)); if (ks.length) MERV.push({ y, y1: y, m: ["Herat (dinastia Kart)", "blank", ks] }); }
 for (let y = 1736; y <= 1748; y++) if (freeIn("CL k38 | HB c33 | Merv", y)) JN.push({ y, y1: y, jn: ["CL k38 | HB c33 | Merv", "Pérsia"] });
 // Reino de Kaabu (en.wikipedia "Kaabu": 1537–1867), no leste da Guiné-Bissau; antes e depois fica sem nome (Mali em declínio, Fuladu)
 const KAABU_KEYS = ["CL k18 | HB c68 | Portuguese Guinea", "HB c68 | Portuguese Guinea"];
