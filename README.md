@@ -101,3 +101,7 @@ Os dados são gerados por `tools/` (veja o guia lá); o GitHub Actions faz o res
 - Lista completa de páginas consultadas: [docs/referencias.md](docs/referencias.md).
 
 Os mapas históricos derivados do historical-basemaps seguem a GPL-3.0.
+
+## Licença do app
+
+O código e os dados deste repositório são distribuídos sob a **GNU GPL v3.0** (arquivo [LICENSE](LICENSE)): uso, cópia e modificação livres; quem distribuir uma versão modificada deve manter a mesma licença e abrir o código. O app é gratuito. As licenças de cada fonte de dados ficam em [docs/fontes-e-licencas.md](docs/fontes-e-licencas.md).

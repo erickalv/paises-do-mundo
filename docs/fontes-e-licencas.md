@@ -24,3 +24,10 @@ Detalhes da pesquisa de 16/dez: `docs/` do projeto e `fontes-licencas-apps-inspi
 1. ~~Confirmar licença do hb, OHM, REIGN e Archigos~~ feito em 19/dez pelo laptop (leitura dos textos oficiais, não é parecer jurídico). Resta decidir o caso do hb (GPL-3.0).
 2. Registrar, **por traçado**, a fonte e a licença (tabela por arquivo em `tools/hist-shapes/`).
 3. Escolher a licença do app (LICENSE) levando em conta licenças com "compartilhar igual" (CC BY-SA, GPL).
+
+## Decisão de licença do app (Erick, 19/dez/2026)
+App **gratuito e aberto**, licenciado em **GPL-3.0** (arquivo `LICENSE` na raiz). Isso permite embutir as geometrias do historical-basemaps (GPL-3.0).
+Consequências a cuidar na revisão:
+- Só entram dados compatíveis com GPL-3.0: CC0, domínio público, CC BY 4.0, CC BY-SA 4.0. **Não** CC BY-NC (CShapes, Rumsey, CBDB) nem CC BY-SA 3.0.
+- O README cita o OHM como ODbL, e o site dele diz CC0 por padrão (itens com `license=` próprio): conferir qual vale por elemento antes de publicar.
+- Tela "Sobre" do app deve avisar a licença e apontar o repositório (a fazer, mudança em Kotlin).
