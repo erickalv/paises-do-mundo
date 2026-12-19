@@ -129,9 +129,12 @@ class HistEvent(
     val chosen: Boolean = false,
 ) {
     /** how much it weighs on the globe: its reach (Wikipedias), twice in the chosen year when it is of international reach (p >= 25); a national landmark (p 18-24) never gets that boost, so it shows only from Muitos on (or zoomed in), half for a birth or death */
-    val score get() = prio * (if (chosen && prio >= 25) 2.0 else 1.0) / (if (kind == "pes") 2 else 1)
+    val score get() = prio * (if (chosen && prio >= NATIONAL_PRIO) 2.0 else 1.0) / (if (kind == "pes") 2 else 1)
     fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
 }
+
+/** below this reach (Wikipedias) an event is national or regional: shown from "Muitos" on, at any zoom (the one that decides the boost of the chosen year and the room for its text too) */
+const val NATIONAL_PRIO = 25
 
 /** by level of detail (0 few ... 4 all), at zoom 1: the lowest [HistEvent.score] that shows (low levels only what matters to
  *  the whole world, high ones also what matters to a country or a region) and how many at most, so the map is not crowded.
@@ -812,6 +815,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         for (e in events) {   // already in order of importance (the chosen year first)
             if (shown >= max) break
             if (e.score < minScore) continue
+            if (level <= 2 && e.prio < NATIONAL_PRIO) continue   // up to "Médios" only what matters beyond one country, however close the zoom
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
@@ -822,7 +826,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             // the text goes beside the point; an important event whose place is taken (a territory name, say) also tries under,
             // over and to the left of it, so it is not lost at a far zoom. One of the chosen year keeps its point even over a
             // territory name (not over a card or another event), and if no place is left for the text the point alone stays, to be tapped
-            val important = e.chosen || e.prio >= 25 || level == 4
+            val important = e.chosen || e.prio >= NATIONAL_PRIO || level == 4
             val dot = floatArrayOf(x - 8 * d, y - 8 * d, x + 8 * d, y + 8 * d)
             fun taken(r: FloatArray, by: List<FloatArray> = placed) = by.any { p -> r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1] }
             var tx = 0f; var cy = 0f

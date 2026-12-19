@@ -851,10 +851,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (at == null) { picks.clear() }   // tap on the sea: clear every selection
         else {
             val now = unitAt(at[0], at[1], piece)
-            // tapping a selected unit again unselects it (every tap that falls on it); otherwise it is added
+            // tapping a selected unit again unselects it (every tap that falls on it); otherwise it replaces the selection
             val same = picks.filter { p -> unitAt(p[0], p[1], p[2].toInt(), year).let { it != null && now != null && it.code == now.code && it.name == now.name } }
             if (same.isNotEmpty()) picks.removeAll(same.toSet())
-            else picks += doubleArrayOf(at[0], at[1], piece.toDouble())
+            else if (now != null) { picks.clear(); picks += doubleArrayOf(at[0], at[1], piece.toDouble()) }   // one at a time: the card and the highlight follow the last tap
         }
         picksVersion++
         styleVersion++
