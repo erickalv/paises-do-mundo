@@ -21379,15 +21379,6 @@
 "d": "12-26"
 },
 {
-"n": "Guerra de Canudos",
-"y": 1893,
-"lat": -9.964,
-"lon": -39.164,
-"k": "mil",
-"w": "pt:Guerra de Canudos",
-"p": 21
-},
-{
 "n": "Revolta da Armada",
 "y": 1893,
 "lat": -22.911,
@@ -21484,16 +21475,6 @@
 "d": "08-01"
 },
 {
-"n": "Rogerinho saco enrreugado",
-"y": 1894,
-"lat": 15.483,
-"lon": 38.25,
-"k": "mil",
-"w": "pt:Primeira Guerra Ítalo-Etíope",
-"p": 46,
-"d": "12-15"
-},
-{
 "n": "Batalha de Lüshunkou",
 "y": 1894,
 "lat": 38.835,
@@ -21502,6 +21483,15 @@
 "w": "pt:Batalha de Lüshunkou",
 "p": 15,
 "d": "11-21"
+},
+{
+"n": "Primeira Guerra Ítalo-Etíope",
+"y": 1895,
+"lat": 15.483,
+"lon": 38.25,
+"k": "mil",
+"w": "pt:Primeira Guerra Ítalo-Etíope",
+"p": 46
 },
 {
 "n": "Tratado de Shimonoseki",
@@ -21576,6 +21566,15 @@
 "k": "mil",
 "w": "pt:Guerra de Independência Cubana",
 "p": 38
+},
+{
+"n": "Guerra de Canudos",
+"y": 1896,
+"lat": -9.964,
+"lon": -39.164,
+"k": "mil",
+"w": "pt:Guerra de Canudos",
+"p": 21
 },
 {
 "n": "Revolução Filipina",
