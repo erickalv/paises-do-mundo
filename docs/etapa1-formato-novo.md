@@ -1,6 +1,6 @@
 # Etapa 1: desenho técnico do formato novo (PROPOSTA para o Erick aprovar)
 
-Status: rascunho de 19/dez/2026. Nada implementado. A revisão completa está **parada por pedido do Erick**; isto só descreve como a etapa 1 seria feita.
+Status: desenho APROVADO pelo Erick em 19/dez/2026 (início da execução só quando ele mandar). Nada implementado. A revisão completa está **parada por pedido do Erick**; isto só descreve como a etapa 1 seria feita.
 
 ## O problema
 Hoje cada ano é montado sobre as **províncias atuais** (admin-1 do Natural Earth, divididas por `split_regions.py`): `hist_overlay.py` pinta cada província com o dono do ano, e cortes "cut" (`tools/hist-shapes/`) abrem exceções. Por isso o formato dos países de hoje vaza para o passado.
@@ -38,3 +38,6 @@ Esta proposta (polígonos próprios por ano, incerteza como linha solta, chave d
 - Tamanho: medir contra os assets atuais (hist/ ≈ 11 MB e history.json ≈ 2,2 MB) e fixar a meta depois.
 - Risco principal: custo de desenho no OpenGL com muitas formas e a leitura em Kotlin, que exigem `/code-review` e auditoria de acessibilidade.
 - Saída da etapa: piloto no harness, medida de tamanho e tempo de abertura e o texto do método.
+
+## Melhoria incorporada ao desenho (arestas compartilhadas)
+Em vez de cada forma guardar seu contorno inteiro, os contornos são guardados como **arestas compartilhadas** (estilo TopoJSON): a fronteira entre dois Estados vizinhos é uma só linha usada pelos dois. Evita frestas e sobreposições entre vizinhos (hoje a fonte de pedaços soltos e "slivers") e permite marcar a **certeza por aresta**, que é o que desenha a linha solta só no trecho incerto. O piloto mede se isso é mais leve e mais fiel que contornos independentes; se não for, volta a contornos independentes com a regra de "snap" nas junções.
