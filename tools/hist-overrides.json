@@ -47119,6 +47119,24 @@
    }
   },
   {
+   "key": "AO Ndongo",
+   "cut": {
+    "file": "hist-shapes/ndongo-1518-1562.geojson",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
+   "key": "AO Ndongo II",
+   "cut": {
+    "file": "hist-shapes/ndongo-1563-1574-extra.geojson",
+    "from": [
+     "Angola"
+    ]
+   }
+  },
+  {
    "key": "HB c0 | Kamerun",
    "cut": {
     "cell": "c0",
