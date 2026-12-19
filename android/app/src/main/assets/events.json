@@ -17251,6 +17251,16 @@
 "p": 18
 },
 {
+"n": "Tratado de Gulistão",
+"y": 1813,
+"lat": 40.4,
+"lon": 46.6,
+"k": "dip",
+"w": "en:Treaty of Gulistan",
+"p": 22,
+"d": "10-24"
+},
+{
 "n": "Tratado de Paris",
 "y": 1814,
 "lat": 48.857,
@@ -21171,6 +21181,16 @@
 "d": "01-22"
 },
 {
+"n": "Tratado de Gandamaque",
+"y": 1879,
+"lat": 34.2,
+"lon": 70.2,
+"k": "dip",
+"w": "en:Treaty of Gandamak",
+"p": 22,
+"d": "05-26"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1880",
 "y": 1880,
 "lat": 38.895,
@@ -21229,6 +21249,16 @@
 "w": "pt:Primeira Guerra dos Bôeres",
 "p": 52,
 "d": "12-20"
+},
+{
+"n": "Batalha de Maiwand",
+"y": 1880,
+"lat": 31.6,
+"lon": 65.1,
+"k": "mil",
+"w": "en:Battle of Maiwand",
+"p": 22,
+"d": "07-27"
 },
 {
 "n": "Assassinato de James A. Garfield",
@@ -23361,6 +23391,16 @@
 "d": "12-25"
 },
 {
+"n": "Genocídio Armênio",
+"y": 1915,
+"lat": 41.01,
+"lon": 28.98,
+"k": "soc",
+"w": "en:Armenian genocide",
+"p": 22,
+"d": "04-24"
+},
+{
 "n": "Batalha de Verdun",
 "y": 1916,
 "lat": 49.208,
@@ -23539,6 +23579,16 @@
 "k": "",
 "w": "pt:Revolta da Páscoa",
 "p": 61
+},
+{
+"n": "Acordo Sykes-Picot",
+"y": 1916,
+"lat": 51.5,
+"lon": -0.13,
+"k": "dip",
+"w": "en:Sykes–Picot Agreement",
+"p": 22,
+"d": "05-16"
 },
 {
 "n": "Revolução Russa de 1917",
@@ -24406,6 +24456,16 @@
 "k": "",
 "w": "pt:Mandato Britânico da Mesopotâmia",
 "p": 37
+},
+{
+"n": "Tratado de Sèvres",
+"y": 1920,
+"lat": 48.82,
+"lon": 2.21,
+"k": "dip",
+"w": "en:Treaty of Sèvres",
+"p": 22,
+"d": "08-10"
 },
 {
 "n": "Revolta de Kronstadt",
@@ -28567,6 +28627,16 @@
 "d": "04-09"
 },
 {
+"n": "Nakba",
+"y": 1948,
+"lat": 31.77,
+"lon": 35.21,
+"k": "soc",
+"w": "en:Nakba",
+"p": 22,
+"d": "05-14"
+},
+{
 "n": "Tratado do Atlântico Norte",
 "y": 1949,
 "lat": 38.895,
@@ -31707,6 +31777,16 @@
 "d": "11-20"
 },
 {
+"n": "Crise dos reféns no Irã",
+"y": 1979,
+"lat": 35.7,
+"lon": 51.42,
+"k": "dip",
+"w": "en:Iran hostage crisis",
+"p": 22,
+"d": "11-04"
+},
+{
 "n": "Massacre de Gwangju",
 "y": 1980,
 "lat": 35.167,
@@ -32280,6 +32360,16 @@
 "w": "pt:Constituição brasileira de 1988",
 "p": 27,
 "d": "10-05"
+},
+{
+"n": "Primeira Guerra de Nagorno-Karabakh",
+"y": 1988,
+"lat": 39.8,
+"lon": 46.75,
+"k": "mil",
+"w": "en:First Nagorno-Karabakh War",
+"p": 22,
+"d": "02-20"
 },
 {
 "n": "Protestos da Praça da Paz Celestial",
