@@ -16201,6 +16201,16 @@
 "d": "11-18"
 },
 {
+"n": "Compra da Louisiana",
+"y": 1803,
+"lat": 29.95,
+"lon": -90.07,
+"k": "dip",
+"w": "en:Louisiana Purchase",
+"p": 22,
+"d": "04-30"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1804",
 "y": 1804,
 "lat": 38.895,
@@ -17421,6 +17431,16 @@
 "k": "mil",
 "w": "en:Battle of Viluma",
 "p": 8
+},
+{
+"n": "Governo dos Cem Dias de Napoleão",
+"y": 1815,
+"lat": 48.86,
+"lon": 2.35,
+"k": "pol",
+"w": "en:Hundred Days",
+"p": 22,
+"d": "03-20"
 },
 {
 "n": "Eleição presidencial nos Estados Unidos em 1816",
@@ -19221,6 +19241,16 @@
 "d": "12-03"
 },
 {
+"n": "Revolta de Eureka",
+"y": 1854,
+"lat": -37.56,
+"lon": 143.86,
+"k": "mil",
+"w": "en:Eureka Rebellion",
+"p": 22,
+"d": "12-03"
+},
+{
 "n": "Tratado de Shimoda",
 "y": 1855,
 "lat": 34.68,
@@ -20276,6 +20306,16 @@
 "k": "mil",
 "w": "pt:Cerco de Uruguaiana",
 "p": 18
+},
+{
+"n": "Rebelião de Morant Bay",
+"y": 1865,
+"lat": 17.88,
+"lon": -76.4,
+"k": "mil",
+"w": "en:Morant Bay rebellion",
+"p": 22,
+"d": "10-11"
 },
 {
 "n": "Batalha de Königgrätz",
@@ -29630,6 +29670,16 @@
 "d": "09-01"
 },
 {
+"n": "Construção do Muro de Berlim",
+"y": 1961,
+"lat": 52.53,
+"lon": 13.39,
+"k": "pol",
+"w": "en:Berlin Wall",
+"p": 22,
+"d": "08-13"
+},
+{
 "n": "Acordos de Évian",
 "y": 1962,
 "lat": 46.401,
@@ -30197,6 +30247,16 @@
 "w": "pt:Golpe de Estado na Nigéria em 1966",
 "p": 18,
 "d": "01-16"
+},
+{
+"n": "Revolução Cultural",
+"y": 1966,
+"lat": 39.9,
+"lon": 116.4,
+"k": "soc",
+"w": "en:Cultural Revolution",
+"p": 22,
+"d": "05-16"
 },
 {
 "n": "Incidente da facção Kapsan",
@@ -32253,6 +32313,16 @@
 "k": "pol",
 "w": "pt:Revolução Romena de 1989",
 "p": 51
+},
+{
+"n": "Corrente Báltica",
+"y": 1989,
+"lat": 54.69,
+"lon": 25.28,
+"k": "soc",
+"w": "en:Baltic Way",
+"p": 22,
+"d": "08-23"
 },
 {
 "n": "Janeiro Negro",
