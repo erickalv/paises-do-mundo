@@ -17432,6 +17432,16 @@
 "p": 14
 },
 {
+"n": "Independência: Chile",
+"y": 1818,
+"lat": -33.438,
+"lon": -70.65,
+"k": "pol",
+"w": "pt:Chile",
+"p": 22,
+"d": "02-12"
+},
+{
 "n": "Massacre de Peterloo",
 "y": 1819,
 "lat": 53.477,
@@ -17871,6 +17881,16 @@
 "w": "pt:Bolívia",
 "p": 22,
 "d": "08-06"
+},
+{
+"n": "Independência: Uruguai",
+"y": 1825,
+"lat": -34.906,
+"lon": -56.191,
+"k": "pol",
+"w": "pt:Uruguai",
+"p": 22,
+"d": "08-25"
 },
 {
 "n": "Convenção de Akkerman",
@@ -22728,6 +22748,16 @@
 "p": 10
 },
 {
+"n": "Independência: Albânia",
+"y": 1912,
+"lat": 41.328,
+"lon": 19.818,
+"k": "pol",
+"w": "pt:Albânia",
+"p": 22,
+"d": "11-28"
+},
+{
 "n": "Tratado de Bucareste",
 "y": 1913,
 "lat": 44.413,
@@ -27130,6 +27160,16 @@
 "d": "03-16"
 },
 {
+"n": "Independência: Líbano",
+"y": 1943,
+"lat": 33.887,
+"lon": 35.513,
+"k": "pol",
+"w": "pt:Líbano",
+"p": 22,
+"d": "11-22"
+},
+{
 "n": "Desembarque na Normandia",
 "y": 1944,
 "lat": 49.34,
@@ -27827,6 +27867,16 @@
 "p": 20
 },
 {
+"n": "Independência: Indonésia",
+"y": 1945,
+"lat": -6.175,
+"lon": 106.827,
+"k": "pol",
+"w": "pt:Indonésia",
+"p": 22,
+"d": "08-17"
+},
+{
 "n": "Referendo institucional italiano de 1946",
 "y": 1946,
 "lat": 41.893,
@@ -27876,6 +27926,36 @@
 "k": "pol",
 "w": "pt:Constituição do Japão",
 "p": 24
+},
+{
+"n": "Independência: Filipinas",
+"y": 1946,
+"lat": 14.596,
+"lon": 120.977,
+"k": "pol",
+"w": "pt:Filipinas",
+"p": 22,
+"d": "07-04"
+},
+{
+"n": "Independência: Jordânia",
+"y": 1946,
+"lat": 31.95,
+"lon": 35.933,
+"k": "pol",
+"w": "pt:Jordânia",
+"p": 22,
+"d": "05-25"
+},
+{
+"n": "Independência: Síria",
+"y": 1946,
+"lat": 33.513,
+"lon": 36.292,
+"k": "pol",
+"w": "pt:Síria",
+"p": 22,
+"d": "04-17"
 },
 {
 "n": "Partição da Índia",
@@ -27938,6 +28018,26 @@
 "w": "pt:Sheikh Hasina",
 "p": 114,
 "d": "09-28"
+},
+{
+"n": "Independência: Índia",
+"y": 1947,
+"lat": 28.614,
+"lon": 77.209,
+"k": "pol",
+"w": "pt:Índia",
+"p": 22,
+"d": "08-15"
+},
+{
+"n": "Independência: Paquistão",
+"y": 1947,
+"lat": 33.699,
+"lon": 73.037,
+"k": "pol",
+"w": "pt:Paquistão",
+"p": 22,
+"d": "08-14"
 },
 {
 "n": "Independência de Israel",
@@ -28101,6 +28201,16 @@
 "w": "pt:Sri Lanka",
 "p": 22,
 "d": "02-04"
+},
+{
+"n": "Independência: Myanmar",
+"y": 1948,
+"lat": 19.747,
+"lon": 96.115,
+"k": "pol",
+"w": "pt:Myanmar",
+"p": 22,
+"d": "01-04"
 },
 {
 "n": "Tratado do Atlântico Norte",
@@ -28706,6 +28816,26 @@
 "d": "01-01"
 },
 {
+"n": "Independência: Tunísia",
+"y": 1956,
+"lat": 36.801,
+"lon": 10.18,
+"k": "pol",
+"w": "pt:Tunísia",
+"p": 22,
+"d": "03-20"
+},
+{
+"n": "Independência: Marrocos",
+"y": 1956,
+"lat": 34.021,
+"lon": -6.841,
+"k": "pol",
+"w": "pt:Marrocos",
+"p": 22,
+"d": "03-02"
+},
+{
 "n": "Lançamento do Sputnik 1",
 "y": 1957,
 "lat": 45.92,
@@ -28744,6 +28874,16 @@
 "w": "pt:Gana",
 "p": 22,
 "d": "03-06"
+},
+{
+"n": "Independência: Malásia",
+"y": 1957,
+"lat": 3.148,
+"lon": 101.695,
+"k": "pol",
+"w": "pt:Malásia",
+"p": 22,
+"d": "08-31"
 },
 {
 "n": "Revolução de 14 de Julho",
@@ -29105,6 +29245,26 @@
 "d": "10-01"
 },
 {
+"n": "Independência: Somália",
+"y": 1960,
+"lat": 2.039,
+"lon": 45.342,
+"k": "pol",
+"w": "pt:Somália",
+"p": 22,
+"d": "07-01"
+},
+{
+"n": "Independência: Chipre",
+"y": 1960,
+"lat": 35.172,
+"lon": 33.365,
+"k": "pol",
+"w": "pt:Chipre",
+"p": 22,
+"d": "08-16"
+},
+{
 "n": "Convenção de Viena sobre Relações Diplomáticas",
 "y": 1961,
 "lat": 48.208,
@@ -29175,6 +29335,16 @@
 "w": "pt:Serra Leoa",
 "p": 22,
 "d": "04-27"
+},
+{
+"n": "Independência: Kuwait",
+"y": 1961,
+"lat": 29.375,
+"lon": 47.98,
+"k": "pol",
+"w": "pt:Kuwait",
+"p": 22,
+"d": "06-19"
 },
 {
 "n": "Acordos de Évian",
@@ -29297,6 +29467,26 @@
 "w": "pt:Trindade e Tobago",
 "p": 22,
 "d": "08-31"
+},
+{
+"n": "Independência: Jamaica",
+"y": 1962,
+"lat": 17.971,
+"lon": -76.793,
+"k": "pol",
+"w": "pt:Jamaica",
+"p": 22,
+"d": "08-06"
+},
+{
+"n": "Independência: Argélia",
+"y": 1962,
+"lat": 36.776,
+"lon": 3.059,
+"k": "pol",
+"w": "pt:Argélia",
+"p": 22,
+"d": "07-05"
 },
 {
 "n": "Assassinato de John F. Kennedy",
@@ -29615,6 +29805,26 @@
 "d": "02-18"
 },
 {
+"n": "Independência: Singapura",
+"y": 1965,
+"lat": 1.3,
+"lon": 103.8,
+"k": "pol",
+"w": "pt:Singapura",
+"p": 22,
+"d": "08-09"
+},
+{
+"n": "Independência: Maldivas",
+"y": 1965,
+"lat": 4.175,
+"lon": 73.508,
+"k": "pol",
+"w": "pt:Maldivas",
+"p": 22,
+"d": "07-26"
+},
+{
 "n": "Pacto Internacional dos Direitos Civis e Políticos",
 "y": 1966,
 "lat": 40.713,
@@ -29684,6 +29894,16 @@
 "w": "pt:Guiana",
 "p": 22,
 "d": "05-26"
+},
+{
+"n": "Independência: Barbados",
+"y": 1966,
+"lat": 13.098,
+"lon": -59.617,
+"k": "pol",
+"w": "pt:Barbados",
+"p": 22,
+"d": "11-30"
 },
 {
 "n": "Incidente da facção Kapsan",
@@ -30140,6 +30360,16 @@
 "w": "pt:Nikita Khrushchov",
 "p": 171,
 "d": "09-11"
+},
+{
+"n": "Independência: Bangladesh",
+"y": 1971,
+"lat": 23.729,
+"lon": 90.394,
+"k": "pol",
+"w": "pt:Bangladesh",
+"p": 22,
+"d": "03-26"
 },
 {
 "n": "Massacre de Munique",
@@ -30614,6 +30844,16 @@
 "d": "11-25"
 },
 {
+"n": "Independência: Moçambique",
+"y": 1975,
+"lat": -25.969,
+"lon": 32.573,
+"k": "pol",
+"w": "pt:Moçambique",
+"p": 22,
+"d": "06-25"
+},
+{
 "n": "Sismo de Tangshan de 1976",
 "y": 1976,
 "lat": 39.664,
@@ -30675,6 +30915,16 @@
 "k": "pol",
 "w": "pt:Processo de Reorganização Nacional",
 "p": 24
+},
+{
+"n": "Independência: Seychelles",
+"y": 1976,
+"lat": -4.624,
+"lon": 55.454,
+"k": "pol",
+"w": "pt:Seicheles",
+"p": 22,
+"d": "06-29"
 },
 {
 "n": "Golpe de Estado no Paquistão em 1977",
@@ -31245,6 +31495,16 @@
 "w": "pt:Diretas Já",
 "p": 18,
 "d": "04-16"
+},
+{
+"n": "Independência: Brunei",
+"y": 1984,
+"lat": 4.917,
+"lon": 114.917,
+"k": "pol",
+"w": "pt:Brunei",
+"p": 22,
+"d": "01-01"
 },
 {
 "n": "Acordo de Schengen",
@@ -31932,6 +32192,36 @@
 "w": "pt:Turquemenistão",
 "p": 22,
 "d": "10-27"
+},
+{
+"n": "Independência: Ucrânia",
+"y": 1991,
+"lat": 50.45,
+"lon": 30.524,
+"k": "pol",
+"w": "pt:Ucrânia",
+"p": 22,
+"d": "08-24"
+},
+{
+"n": "Independência: Cazaquistão",
+"y": 1991,
+"lat": 51.133,
+"lon": 71.433,
+"k": "pol",
+"w": "pt:Cazaquistão",
+"p": 22,
+"d": "12-16"
+},
+{
+"n": "Independência: Moldávia",
+"y": 1991,
+"lat": 47.023,
+"lon": 28.835,
+"k": "pol",
+"w": "pt:Moldávia",
+"p": 22,
+"d": "08-27"
 },
 {
 "n": "Tratado de Maastricht",
@@ -32830,6 +33120,16 @@
 "k": "dis",
 "w": "pt:Voo China Airlines 611",
 "p": 28
+},
+{
+"n": "Independência: Timor-Leste",
+"y": 2002,
+"lat": -8.554,
+"lon": 125.578,
+"k": "pol",
+"w": "pt:Timor-Leste",
+"p": 22,
+"d": "05-20"
 },
 {
 "n": "Revolução Rosa",
