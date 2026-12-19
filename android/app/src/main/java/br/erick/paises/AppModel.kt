@@ -889,6 +889,15 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
     }
 
+    /** Goes to a region from the search before it has its own name: the year and the globe turned to it, nothing selected. */
+    fun goToRegion(y: Int, lon: Double, lat: Double, host: GlobeHost) {
+        val yy = y.coerceIn(data.histFrom, data.histTo)
+        if (yy != year) { year = yy; jumpTo = yy }
+        eventCard = null
+        picks.clear(); picksVersion++; styleVersion++
+        host.flyTo(lon, lat, maxOf(host.cam.zoom, 3.0))
+    }
+
     /** colour of each unit of the year that is in one of the chosen categories (the first chosen wins) */
     private fun filterColors(info: YearInfo, year: Int): Map<Int, Int> {
         val out = HashMap<Int, Int>()

@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -75,6 +76,16 @@ private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
     return if (t.years.size > 3) "$l…" else l
 }
 
+/** a region the search takes to before it has its own name: the map shows its peoples there until the first foundation (so no anachronistic name is put on the map) */
+private class RegionAlias(val name: String, val hint: String, val year: Int, val lon: Double, val lat: Double) {
+    val norm = normSearch(name)
+}
+private val REGION_ALIASES = listOf(
+    RegionAlias("Loreto", "Região hoje peruana: no mapa, povos indígenas até 1633 (Loreto desde 1634)", 1600, -75.0, -4.5),
+    RegionAlias("Napo", "Região hoje equatoriana: no mapa, povos indígenas até 1558 (Napo desde 1559)", 1550, -77.0, -1.0),
+    RegionAlias("Beni", "Região hoje boliviana: no mapa, povos indígenas até 1681 (Beni desde 1682)", 1650, -65.5, -14.0),
+)
+
 /** every territory that ever appears on the map */
 @Composable
 fun SearchScreen(model: AppModel, host: GlobeHost) {
@@ -84,6 +95,7 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     val list = remember(nq) {
         if (nq.isEmpty()) all else all.filter { nq in it.norm }.sortedBy { if (it.norm.startsWith(nq)) 0 else 1 }
     }
+    val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { nq in it.norm } }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
         PageHeader("Buscar") { model.sideOpen = false }
         Row(
@@ -106,10 +118,27 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
             }
         }
         Text(
-            if (list.isEmpty()) "Nenhum território com esse nome" else "${list.size} territórios",
+            if (list.isEmpty() && regs.isEmpty()) "Nenhum território com esse nome" else "${list.size + regs.size} resultados",
             color = Muted, fontSize = Type.label, modifier = Modifier.padding(start = 24.dp, top = 12.dp, bottom = 8.dp),
         )
         LazyColumn(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 16.dp)) {
+            if (regs.isNotEmpty()) items(regs, key = { "r:" + it.name }) { r ->
+                Row(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(Sheet).heightIn(min = 64.dp)
+                        .clickable(role = Role.Button, onClickLabel = "Ir para a região ${r.name}") { model.sideOpen = false; model.goToRegion(r.year, r.lon, r.lat, host) }.padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Box(Modifier.size(40.dp).clip(CircleShape).background(Surface2), contentAlignment = Alignment.Center) {
+                        Text(r.name.take(1), color = Gold, fontSize = Type.row, fontWeight = FontWeight.Bold)
+                    }
+                    Spacer(Modifier.width(14.dp))
+                    Column(Modifier.weight(1f)) {
+                        Text(r.name + " (região)", color = TextC, fontSize = Type.row, fontWeight = FontWeight.Medium, lineHeight = 20.sp)
+                        Text(r.hint, color = Muted, fontSize = Type.label, lineHeight = 17.sp)
+                    }
+                }
+                Spacer(Modifier.height(8.dp))
+            }
             itemsIndexed(list, key = { _, t -> t.name }) { i, t ->
                 Column(Modifier.fillMaxWidth().clip(cardShape(i, list.size)).background(Sheet)) {
                     Row(
