@@ -664,6 +664,7 @@ fun VoyageBar(model: AppModel, host: GlobeHost) {
             modifier = Modifier.padding(top = 4.dp, bottom = 2.dp).semantics { if (done) liveRegion = LiveRegionMode.Polite },
         )
         Text("Linhas retas entre as paradas: o percurso exato não é mostrado.", color = Muted, fontSize = Type.label)
+        if (r.stops.any { "provável" in it.name }) Text("Locais prováveis: os estudiosos não têm certeza de onde ficavam.", color = Muted, fontSize = Type.label)
         Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SmallButton("Rever") { model.startVoyage(r, host) }
             r.wiki?.let { w -> SmallButton("Ler na Wikipedia") { model.eventCard = HistEvent(r.name, r.y0, p.lon, p.lat, true, "", w, r.span) } }

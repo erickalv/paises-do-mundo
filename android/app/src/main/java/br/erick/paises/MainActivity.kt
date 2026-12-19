@@ -170,7 +170,13 @@ class MainActivity : ComponentActivity() {
             override fun histFlags() = model.mode == Mode.HISTORY && model.histFlags
             override fun onInfo(item: LabelItem) { if (model.mode == Mode.HISTORY) model.info = item }
             override fun hasVoyage() = model.voyage != null
-            override fun onVoyageStop(i: Int) { if (model.voyage != null) model.voyageStop = i }
+            override fun onVoyageStop(i: Int) {
+                val r = model.voyage ?: return
+                model.voyageStop = i
+                // the ruler and the borders follow the year of the stop (a voyage of several years, like Darwin's)
+                val y = r.pts.take(i + 1).lastOrNull { it.year != null }?.year
+                if (y != null && y != model.year && y >= data.histFrom && y <= data.histTo) { model.year = y; model.jumpTo = y }
+            }
             override fun onEvent(e: HistEvent) { if (model.mode == Mode.HISTORY) model.eventCard = e }
             override fun leaders() = model.leaders()
             // a ruler: the same card as the events, with the person's article (kind "lead")
@@ -367,8 +373,7 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
     Modal(Alignment.BottomCenter, onClose, Modifier.navigationBarsPadding().padding(Space.m).heightIn(max = 560.dp)) {
         val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
         Column(Modifier.fillMaxWidth().padding(18.dp)) {
-        Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(10.dp).clip(CircleShape).background(Color(kindColor)))
                 Spacer(Modifier.width(Space.s))
                 Text(kindName, color = TextC, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -378,6 +383,8 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
             Text(e.name, color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(4.dp))
             Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
+        // the title and the close button stay in view; the photo and the summary scroll under them
+        Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
             sum?.image?.let { img ->
                 Spacer(Modifier.height(14.dp))
                 Image(img, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,

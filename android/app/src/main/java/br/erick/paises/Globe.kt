@@ -128,8 +128,8 @@ class HistEvent(
     /** it is of the very year on the ruler (on a stop of many years every event is [recent], but none of them is this) */
     val chosen: Boolean = false,
 ) {
-    /** how much it weighs on the globe: its reach (Wikipedias), twice in the chosen year, half for a birth or death */
-    val score get() = prio * (if (chosen) 2 else 1) / (if (kind == "pes") 2 else 1)
+    /** how much it weighs on the globe: its reach (Wikipedias), 1.4 times in the chosen year (so a national landmark of p 18-24 still shows at a medium level in its own year but not at the low ones), half for a birth or death */
+    val score get() = prio * (if (chosen) 1.4 else 1.0) / (if (kind == "pes") 2 else 1)
     fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
 }
 
@@ -755,7 +755,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             cam.project(p.lon, p.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
-            if (x < 0 || x > width || y < 0 || y > height) continue
+            if (x < 0 || x > width || y < 44 * d || y > height) continue
             val label = if (p.year != null) "${p.name} · ${yearLabel(p.year)}" else p.name
             val box = floatArrayOf(x - 7 * d, y - 9 * d, x + 11 * d + vText.measureText(label), y + 9 * d)
             if (!onGlobe(box[2], y)) continue
@@ -790,6 +790,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         return right <= width && hypot(right - cam.cx, y - cam.cy) <= cam.r + 12 * d
     }
 
+    /** y below which the side buttons end (capped on short screens, so a landscape view is not emptied) */
+    private fun sideButtonsBottom() = min(520f * d, height * 0.7f)
+
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>, solid: ArrayList<FloatArray>) {
         val cam = host.cam
         val level = (host.listener?.eventDetail() ?: 3).coerceIn(0, 4)
@@ -803,7 +806,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             cam.project(e.lon, e.lat, tmp)
             if (tmp[2] <= 0.05) continue
             val x = tmp[0].toFloat(); val y = tmp[1].toFloat()
-            if (x < 0 || x > width || y < 0 || y > height) continue
+            if (x < 0 || x > width || y < 44 * d || y > height) continue
             val label = "${yearLabel(e.year)} · ${e.name}"
             val tp = if (e.recent) evText else evTextOld
             val tw = tp.measureText(label)
@@ -825,8 +828,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val my = y + rows * 17 * d
                 val txt = floatArrayOf(cx - 2 * d, my - 9 * d, cx + tw + 2 * d, my + 9 * d)
                 val b = floatArrayOf(min(dot[0], txt[0]), min(dot[1], txt[1]), max(dot[2], txt[2]), max(dot[3], txt[3]))
-                if (b[0] < 0 || b[1] < 0 || b[3] > height || !onGlobe(cx, my) || !onGlobe(cx + tw, my)) continue
-                if (b[2] > width - 76 * d && b[1] < 440 * d) continue   // would slide under the buttons at the side of the globe
+                if (b[0] < 0 || b[1] < 44 * d || b[3] > height || !onGlobe(cx, my) || !onGlobe(cx + tw, my)) continue
+                if (b[2] > width - 76 * d && b[1] < sideButtonsBottom()) continue   // would slide under the buttons at the side of the globe
                 // only the dot and the text themselves count against the others, not the empty corner between them
                 if (taken(txt)) continue
                 placed += txt; solid += txt
@@ -835,7 +838,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             }
             if (box == null) {
                 // with no room for the text the point alone stays: for the chosen year, and for any event from "Médios" up
-                if (!(e.chosen || level >= 2) || !onGlobe(dot[2], y) || (dot[2] > width - 76 * d && dot[1] < 440 * d)) continue
+                if (!(e.chosen || level >= 2) || !onGlobe(dot[2], y) || (dot[2] > width - 76 * d && dot[1] < sideButtonsBottom())) continue
                 box = dot
             }
             placed += dot; solid += dot
