@@ -26,6 +26,49 @@ MERGE_AREA = 0.8  # átomo menor que isso é absorvido pelo vizinho de linha do 
 
 # peça: (Estado na Cliopatria, y0, y1, nome na régua, prioridade: menor vence)
 SPECS = {
+    "moscou": {
+        "parents": ["Russian Empire", "RU Tver", "RU Ryazan", "RU Chernozem", "RU Severia", "RU Novgorod", "Smolensk", "RU Middle Volga", "RU Kazan", "RU Ingria"],
+        "bbox": [28, 48, 60, 62],
+        "pieces": [
+            ("Grand Principality of Moscow", 1305, 1388, "Principado de Moscou", 0, ["Principality of Moscow"]),
+            ("Grand Principality of Moscow", 1389, 1500, "Grão-Principado de Moscou", 0, ["Grand Principality of Moscow (1389-1392)", "Grand Principality of Moscow (1392-1478)", "Grand Principality of Moscow"]),
+        ],
+        "rename": [("Russian Empire", 1305, 1388, "Rus' setentrional (principados sob a Horda de Ouro; Moscou, Vladimir, Murom e outros)")],
+    },
+    "kuban": {
+        "parents": ("auto", ["SA ", "NA ", "AU ", "CL ", "HB "]),
+        "bbox": [35, 43, 48, 52],
+        "pieces": [
+            ("Tsardom of Russia", 1556, 1720, "Czarado da Rússia", 0, ["Tsardom of Russia"]),
+            ("Russian Empire", 1721, 1782, "Império Russo", 0, ["Russian Empire"]),
+            ("Nogai Horde", 1556, 1634, "Horda Nogai", 1, ["Nogai Horde"]),
+        ],
+        "rename": [],
+    },
+    "amur": {
+        "parents": ("auto", ["SA ", "NA ", "AU "]),
+        "bbox": [100, 42, 150, 62],
+        "pieces": [
+            ("Qing Dynasty", 1689, 1850, "Império Qing", 0, ["Qing"]),
+            ("Tsardom of Russia", 1689, 1720, "Czarado da Rússia", 1, ["Tsardom of Russia"]),
+            ("Russian Empire", 1721, 1850, "Império Russo", 1, ["Russian Empire"]),
+        ],
+        "rename": [],
+    },
+    "sulamerica": {
+        "parents": ("auto", ["SA ", "NA ", "AU ", "HB ", "CL "]),
+        "bbox": [-82, -35, -34, 6],
+        "pieces": [
+            ("Portuguese Empire", 1780, 1821, "Estado do Brasil (Portugal)", 0, ["Brazil State", "State of Grão-Pará and Rio Negro"]),
+            ("Spanish Empire", 1780, 1821, "Vice-Reino do Peru (Espanha)", 1, ["Viceroyalty of Peru"]),
+            ("Spanish Empire", 1780, 1821, "Vice-Reino do Rio da Prata (Espanha)", 1, ["Viceroyalty of the Río de la Plata"]),
+            ("Empire of Brazil", 1822, 1860, "Império do Brasil", 0, ["Empire of Brazil"]),
+            ("Bolivia", 1825, 1860, "Bolívia", 1, ["Bolivia"]),
+            ("Republic of Peru", 1822, 1860, "Peru", 1, ["Peru", "Republic of Peru"]),
+            ("Argentine Confederation", 1834, 1860, "Confederação Argentina", 1, ["Argentine Confederation"]),
+        ],
+        "rename": [],
+    },
     "asiacentral": {
         "parents": ["Bukhara", "Balkh", "Khiva", "Kokand", "Syr", "Samarkand", "Khujand", "Tashkent", "Kazakh Junior", "Kazakh Middle",
                     "Lower Syr", "Semirechye", "North Kyrgyz", "Xinjiang", "Kashmir", "Peshawar", "Afghanistan"],
@@ -205,6 +248,10 @@ def main():
     parent_geom = {k: unary_union(v) for k, v in parent_geom.items()}
     PARENT_GEOM.update(parent_geom)
     lots = sys.argv[4:] or list(SPECS)
+    for sp in SPECS.values():  # "parents": ("auto", prefixos a pular): toda chave do mapa de 1900 que toca a caixa
+        if isinstance(sp["parents"], tuple):
+            skip, bb = sp["parents"][1], box(*sp["bbox"])
+            sp["parents"] = [k for k, g in parent_geom.items() if not k.startswith(tuple(skip)) and not k.startswith("_") and g.intersects(bb) and g.intersection(bb).area > 0.3]
     lp = os.path.join(HERE, "hist-layers.json")
     layers_all = json.load(open(lp, encoding="utf-8")) if os.path.exists(lp) else {}
     op = os.path.join(HERE, "hist-overrides.json")
