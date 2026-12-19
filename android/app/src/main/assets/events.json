@@ -28848,6 +28848,16 @@
 "d": "08-24"
 },
 {
+"n": "Batalha de Điện Biên Phủ",
+"y": 1954,
+"lat": 21.38,
+"lon": 103.02,
+"k": "mil",
+"w": "pt:Batalha de Điện Biên Phủ",
+"p": 18,
+"d": "03-13"
+},
+{
 "n": "Tratado do Estado Austríaco",
 "y": 1955,
 "lat": 48.193,
@@ -29561,6 +29571,25 @@
 "d": "04-20"
 },
 {
+"n": "Assassinato de Patrice Lumumba",
+"y": 1961,
+"lat": -11.66,
+"lon": 27.48,
+"k": "pol",
+"w": "pt:Assassinato de Patrice Lumumba",
+"p": 18
+},
+{
+"n": "Guerra de Independência da Eritreia",
+"y": 1961,
+"lat": 15.33,
+"lon": 38.93,
+"k": "mil",
+"w": "pt:Guerra de Independência da Eritreia",
+"p": 18,
+"d": "09-01"
+},
+{
 "n": "Acordos de Évian",
 "y": 1962,
 "lat": 46.401,
@@ -30120,6 +30149,16 @@
 "d": "11-30"
 },
 {
+"n": "Golpe de Estado na Nigéria em 1966",
+"y": 1966,
+"lat": 6.45,
+"lon": 3.4,
+"k": "pol",
+"w": "pt:Golpe de Estado na Nigéria em 1966",
+"p": 18,
+"d": "01-16"
+},
+{
 "n": "Incidente da facção Kapsan",
 "y": 1967,
 "lat": 39.017,
@@ -30385,6 +30424,16 @@
 "p": 20
 },
 {
+"n": "Ofensiva do Tet",
+"y": 1968,
+"lat": 10.78,
+"lon": 106.7,
+"k": "mil",
+"w": "pt:Ofensiva do Tet",
+"p": 18,
+"d": "01-30"
+},
+{
 "n": "Rebelião de Stonewall",
 "y": 1969,
 "lat": 40.734,
@@ -30592,6 +30641,16 @@
 "k": "pol",
 "w": "pt:Bangladesh",
 "p": 22,
+"d": "03-26"
+},
+{
+"n": "Guerra de Independência de Bangladesh",
+"y": 1971,
+"lat": 23.81,
+"lon": 90.41,
+"k": "mil",
+"w": "pt:Guerra de Independência de Bangladesh",
+"p": 18,
 "d": "03-26"
 },
 {
@@ -31075,6 +31134,16 @@
 "w": "pt:Moçambique",
 "p": 22,
 "d": "06-25"
+},
+{
+"n": "Guerra Civil Libanesa",
+"y": 1975,
+"lat": 33.89,
+"lon": 35.5,
+"k": "mil",
+"w": "pt:Guerra Civil Libanesa",
+"p": 18,
+"d": "04-13"
 },
 {
 "n": "Sismo de Tangshan de 1976",
@@ -32467,6 +32536,16 @@
 "d": "03-31"
 },
 {
+"n": "Guerra Civil da Somália",
+"y": 1991,
+"lat": 2.05,
+"lon": 45.32,
+"k": "mil",
+"w": "pt:Guerra Civil da Somália",
+"p": 18,
+"d": "01-26"
+},
+{
 "n": "Tratado de Maastricht",
 "y": 1992,
 "lat": 50.867,
@@ -33447,6 +33526,16 @@
 "d": "08-16"
 },
 {
+"n": "Invasão do Iraque em 2003",
+"y": 2003,
+"lat": 33.3,
+"lon": 44.4,
+"k": "mil",
+"w": "pt:Invasão do Iraque em 2003",
+"p": 18,
+"d": "03-20"
+},
+{
 "n": "Tsunami do Oceano Índico",
 "y": 2004,
 "lat": 3.316,
@@ -34199,6 +34288,26 @@
 "k": "pol",
 "w": "pt:Revolução Quirguiz de 2010",
 "p": 24
+},
+{
+"n": "Primavera Árabe",
+"y": 2010,
+"lat": 35.04,
+"lon": 9.49,
+"k": "pol",
+"w": "pt:Primavera Árabe",
+"p": 24,
+"d": "12-17"
+},
+{
+"n": "Revolução de Jasmim",
+"y": 2010,
+"lat": 36.8,
+"lon": 10.18,
+"k": "pol",
+"w": "pt:Revolução de Jasmim",
+"p": 18,
+"d": "12-24"
 },
 {
 "n": "Sismo e tsunâmi de Tohoku em 2011",
