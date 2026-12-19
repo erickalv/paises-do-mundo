@@ -156,7 +156,11 @@ export const ROWS = [
   ["UAR", "República Árabe Unida", "h:uar", 1958, 1960, ["EGY", "SYR"], [30, 27]],
   ["UAR2", "República Árabe Unida", "h:uar", 1961, 1971, ["EGY"]],
   ["EGY1", null, "h:far", 1972, 1983, ["EGY"]],
-  ["LBYADM", "Líbia (adm. britânica e francesa)", G, 1946, 1950, ["LBY"]],
+  // Líbia sob administração dos Aliados (1943–51): Tripolitânia e Cirenaica britânicas, Fezzan-Ghadames francês; Cirenaica emirado autônomo desde 1/jun/1949
+  ["LBYTRI", "Tripolitânia (administração britânica)", G, 1946, 1950, ["LBY"], [13.5, 31.5]],
+  ["LBYCIR", "Cirenaica (administração britânica)", G, 1946, 1948, ["LBY~C"]],
+  ["LBYCIR49", "Cirenaica (emirado autônomo, administração britânica)", G, 1949, 1950, ["LBY~C"]],
+  ["LBYFEZ", "Fezzan-Ghadames (administração francesa)", F, 1946, 1950, ["LBY~F"]],
   ["LBYK", "Reino da Líbia", "h:ly_k", 1951, 1968, ["LBY"]],
   ["LBY69", null, "h:ly69", 1969, 1971, ["LBY"]],
   ["LBY1", null, "h:far", 1972, 1976, ["LBY"]],

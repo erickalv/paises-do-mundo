@@ -233,6 +233,8 @@ for (const [id, gs] of groups) {
     split("IND", "IND~GA", unionOf(a1(["IN-GA"])));
     split("CAN", "CAN~NL", unionOf(a1(["CA-NL"])));
     split("JPN", "JPN~O", unionOf(a1(["JP-47"])));
+    split("LBY", "LBY~F", unionOf(a1(["LY-GD", "LY-GT", "LY-MQ", "LY-SB", "LY-WD", "LY-WS"])));
+    split("LBY", "LBY~C", unionOf(a1(["LY-BU", "LY-AJ", "LY-KF", "LY-QB", "LY-JA", "LY-MJ", "LY-BA"])));
     // Tibete de fato independente até 1950 (hist-modern TIB); Saara Espanhol inteiro até 1975 (a peça do Marrocos inclui o oeste do Saara Ocidental)
     split("CHN", "CHN~T", unionOf(a1(["CN-XZ"])));
     split("MAR", "MAR~S", unionOf(a1(["MA-15", "MA-16"])));

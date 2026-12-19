@@ -420,6 +420,7 @@ SUN | * | Califado Abássida|Egito \((Califado Abássida|Tulúnidas|Ikhshídidas
 XII | * | Califado Fatímida|Síria \(domínio fatímida|Magrebe central \(Califado Fatímida
 # Hamdânidas xiitas (Diyar Bakr 945–982 já acima como sunita? corrigir): emires hamdânidas/buídas = xiitas
 - | * | Síria \(emires locais
+SUN | 1943-1951 | ^Cirenaica \(|^Tripolitânia \(administração|^Fezzan-Ghadames
 SUN | * | ^Império Otomano|otoman[ao]|Rumélia Oriental|Regência de Argel|Beilhique de Túnis|Paxalato de Trípoli|Tripolitânia otomana|Túnis \(|Lahsa|Al-Hasa \d|Quedivato do Egito|Sultanato do Egito|Reino do Egito|^Egito|^Síria|^Iraque|Reino do Iraque|Mesopotâmia|Transjordânia|^Jordânia|^Turquia|^Líbia|Reino da Líbia|Cirenaica|Tripolitânia \(adm|Fezã|República Árabe Unida|Constantinopla \(ocupação|Hatay|Esmirna e Trácia
 # Palestina sob mandato: maioria muçulmana sunita
 SUN | 1917-1947 | ^Palestina

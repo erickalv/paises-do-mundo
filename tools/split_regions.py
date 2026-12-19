@@ -30,6 +30,8 @@ REGIONS = {
     "JPN~O": ("JPN", ["JP-47"], []),
     "CHN~T": ("CHN", ["CN-XZ"], []),
     "MAR~S": ("MAR", ["MA-15", "MA-16"], []),
+    "LBY~F": ("LBY", ["LY-GD", "LY-GT", "LY-MQ", "LY-SB", "LY-WD", "LY-WS"], []),  # Fezzan-Ghadames (adm. francesa 1943–51)
+    "LBY~C": ("LBY", ["LY-BU", "LY-AJ", "LY-KF", "LY-QB", "LY-JA", "LY-MJ", "LY-BA"], []),  # Cirenaica (adm. britânica 1943–51)
 }
 
 out = {}
@@ -43,7 +45,7 @@ for key, (a3, codes, boxes) in REGIONS.items():
         b = shapely.segmentize(g.boundary, 0.01).intersection(clip)
         return [p for p in shapely.get_coordinates(b)]
     pr = bpts(reg, zone.buffer(0.3)); po = bpts(others, zone.buffer(0.3))
-    cells = shapely.voronoi_polygons(MultiPoint(pr + po), extend_to=zone.buffer(1).envelope)
+    cells = shapely.voronoi_polygons(MultiPoint(sorted(set((round(x, 7), round(y, 7)) for x, y in pr + po)) if key.startswith("LBY") else pr + po), extend_to=zone.buffer(1).envelope)
     cell_of = {}
     tree = shapely.STRtree(list(cells.geoms))
     own = []

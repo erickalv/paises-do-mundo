@@ -101290,7 +101290,7 @@ export const EVENTS = {
       f: { "YE Aden 1945": "x:gb", "Yemen": "h:yem_k", "Greenland": "x:dk", "Indonesia": "x:nl" },
       o: { "YE Aden 1945": "Reino Unido", "Yemen": null, "Greenland": "Dinamarca", "Indonesia": "Países Baixos" } }, // Sião de 9/set/1945 a 11/mai/1949
     { y: 1945, m: ["Ruanda-Urundi (Bélgica)", "x:be", ["Rwanda", "Burundi"]] },
-    { y: 1945, m: ["Líbia (adm. britânica e francesa)", "x:gb", ["Cyraneica (UK Lybia)", "Tripolitana (UK Lybia)", "Fezzan (Frech Lybia)"]] },
+    { y: 1945, r: { "Cyraneica (UK Lybia)": "Cirenaica (administração britânica)", "Tripolitana (UK Lybia)": "Tripolitânia (administração britânica)", "Fezzan (Frech Lybia)": "Fezzan-Ghadames (administração francesa)" }, f: { "Cyraneica (UK Lybia)": "x:gb", "Tripolitana (UK Lybia)": "x:gb", "Fezzan (Frech Lybia)": "x:fr" }, o: { "Cyraneica (UK Lybia)": null, "Tripolitana (UK Lybia)": null, "Fezzan (Frech Lybia)": null } }, // Líbia dividida entre administrações aliadas (1943–51)
     { y: 1945, m: [null, null, ["Saudi Arabia", "SA Jizan Najran 1945"]] },
     { y: 1945, m: [null, null, ["Somalia", "SO Bari 1945"]] }, { y: 1945, m: [null, null, ["British Somaliland", "SO Awdal 1945"]] },
     { y: 1945, f: { "Israel": "x:gb" }, r: { "Burma": "Birmânia (britânica)" } },
