@@ -13454,6 +13454,16 @@
 "p": 11
 },
 {
+"n": "Atos de União de 1707",
+"y": 1707,
+"lat": 51.5,
+"lon": -0.13,
+"k": "pol",
+"w": "pt:Atos de União de 1707",
+"p": 18,
+"d": "05-01"
+},
+{
 "n": "Batalha de Lesnaya",
 "y": 1708,
 "lat": 53.542,
@@ -15226,6 +15236,16 @@
 "p": 11
 },
 {
+"n": "Constituição dos Estados Unidos",
+"y": 1787,
+"lat": 39.949,
+"lon": -75.15,
+"k": "pol",
+"w": "pt:Constituição dos Estados Unidos",
+"p": 24,
+"d": "09-17"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1788–89",
 "y": 1788,
 "lat": 38.895,
@@ -15895,6 +15915,16 @@
 "k": "pol",
 "w": "pt:Conjuração Baiana",
 "p": 18
+},
+{
+"n": "Campanha do Egito",
+"y": 1798,
+"lat": 31.2,
+"lon": 29.92,
+"k": "mil",
+"w": "pt:Campanha do Egito",
+"p": 18,
+"d": "07-01"
 },
 {
 "n": "Golpe de 18 de Brumário",
@@ -16995,6 +17025,16 @@
 "k": "mil",
 "w": "pt:Guerra Anglo-Americana de 1812",
 "p": 89
+},
+{
+"n": "Invasão francesa da Rússia",
+"y": 1812,
+"lat": 54.9,
+"lon": 23.9,
+"k": "mil",
+"w": "pt:Invasão francesa da Rússia",
+"p": 19,
+"d": "06-24"
 },
 {
 "n": "Batalha das Nações",
@@ -19455,6 +19495,15 @@
 "d": "05-23"
 },
 {
+"n": "Expedição dos Mil",
+"y": 1860,
+"lat": 37.8,
+"lon": 12.44,
+"k": "mil",
+"w": "pt:Expedição dos Mil",
+"p": 18
+},
+{
 "n": "Batalha de Forte Sumter",
 "y": 1861,
 "lat": 32.752,
@@ -20688,6 +20737,16 @@
 "d": "09-28"
 },
 {
+"n": "Unificação da Alemanha",
+"y": 1871,
+"lat": 48.805,
+"lon": 2.12,
+"k": "pol",
+"w": "pt:Unificação da Alemanha",
+"p": 19,
+"d": "01-18"
+},
+{
 "n": "Eleição presidencial nos Estados Unidos em 1872",
 "y": 1872,
 "lat": 38.895,
@@ -20716,6 +20775,16 @@
 "k": "mil",
 "w": "pt:Guerra de Achém",
 "p": 22
+},
+{
+"n": "Primeira República Espanhola",
+"y": 1873,
+"lat": 40.417,
+"lon": -3.704,
+"k": "pol",
+"w": "pt:Primeira República Espanhola",
+"p": 18,
+"d": "02-11"
 },
 {
 "n": "Morte de Millard Fillmore",
@@ -23519,6 +23588,15 @@
 "d": "03-26"
 },
 {
+"n": "Revolução de Fevereiro",
+"y": 1917,
+"lat": 59.95,
+"lon": 30.317,
+"k": "pol",
+"w": "pt:Revolução de Fevereiro",
+"p": 22
+},
+{
 "n": "Tratado de Brest-Litovski",
 "y": 1918,
 "lat": 52.085,
@@ -25400,6 +25478,16 @@
 "k": "pol",
 "w": "pt:Machtergreifung",
 "p": 32
+},
+{
+"n": "Incêndio do Reichstag",
+"y": 1933,
+"lat": 52.519,
+"lon": 13.376,
+"k": "pol",
+"w": "pt:Incêndio do Reichstag",
+"p": 18,
+"d": "02-27"
 },
 {
 "n": "Pacto de Não Agressão Alemão-Polonês",
@@ -28251,6 +28339,16 @@
 "w": "en:History of South Korea",
 "p": 22,
 "d": "08-15"
+},
+{
+"n": "Bloqueio de Berlim",
+"y": 1948,
+"lat": 52.5,
+"lon": 13.28,
+"k": "dip",
+"w": "pt:Bloqueio de Berlim",
+"p": 18,
+"d": "06-24"
 },
 {
 "n": "Tratado do Atlântico Norte",
@@ -32574,6 +32672,16 @@
 "w": "pt:Palau",
 "p": 22,
 "d": "10-01"
+},
+{
+"n": "Eleições gerais na África do Sul em 1994",
+"y": 1994,
+"lat": -25.746,
+"lon": 28.188,
+"k": "pol",
+"w": "pt:Eleições gerais na África do Sul em 1994",
+"p": 18,
+"d": "04-27"
 },
 {
 "n": "Massacre de Srebrenica",
