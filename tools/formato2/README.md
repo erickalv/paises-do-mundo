@@ -19,7 +19,7 @@ Entradas: `bash tools/fontes.sh` (Cliopatria, OHM, historical-basemaps, Natural 
 | 8d | `python3 emenda.py eu3.json eu4.json` | leva até a fronteira de verdade os Estados que a janela cortava em linha reta |
 | 8e | `python3 rotulos.py eu4.json nomes.json atributos.json hist2.json` | ficha de cada entidade: lugar do nome em cada ano, área, bandeira, a quem pertence, religião, governo e líder |
 | 9 | `EARCUT=.../earcut.js node pack-tri.mjs eu4.json hist2.bin` | triangula e empacota para o app; avisa se algum contorno não fecha |
-| 10 | `node harness.mjs hist2.bin GlobeRenderer.kt PASTA 1100 1200@22,41,3200` | desenha o mesmo arquivo com os shaders do app (ano@longitude,latitude,raio) |
+| 10 | `node harness.mjs hist2.bin GlobeRenderer.kt PASTA 1100 1200@22,41,3200` | desenha o mesmo arquivo com os shaders do app (ano@longitude,latitude,raio); use o `GlobeRenderer.kt` do branch `teste-formato2` |
 
 `entidades.txt` é a peça central: uma linha por Estado ou povo, com o nome em cada fonte, o código do Wikidata e a quem pertencia em cada período.
 `measure.py`, `pilot.py`, `render.py`, `hbcmp.py` e `triple.py` são as medições da primeira rodada. `pack2.py` grava o formato "PDM2", lido por `Shapes2.kt` da main, ainda desligado.
