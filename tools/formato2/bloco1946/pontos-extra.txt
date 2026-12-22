@@ -1,0 +1,100 @@
+# região|facção em 31/dez|anos|artigos da Wikipedia (de onde vêm as coordenadas). Fontes de cada controle: docs/bloco1946/territorios.md
+# China (guerra civil): pcc = Partido Comunista
+china|pcc|1946-1948|Harbin;Qiqihar;Jiamusi;Mudanjiang;Hegang;Bei'an, Heilongjiang;Heihe;Hailar District;Manzhouli;Ulanhot;Suihua;Jixi;Yichun, Heilongjiang;Yanji;Baicheng;Changzhi;Jincheng;Handan;Xingtai;Liaocheng;Suide County;Mizhi County;Hunchun;Nehe;Fuping County, Hebei;Wutai County;Ansai, Yan'an
+china|pcc|1946-1946|Yan'an;Yantai;Weihai;Laiyang;Linyi;Rizhao;Zichang
+china|gov|1946-1946|Tonghua;Dandong;Chifeng;Shijiazhuang;Yuncheng;Tongliao;Zhuanghe;Wafangdian;Baishan, Jilin;Heze;Changtu County
+china|gov|1947-1947|Yan'an;Yantai;Weihai;Linyi;Zichang
+china|pcc|1947-1948|Tonghua;Dandong;Chifeng;Shijiazhuang;Yuncheng;Tongliao;Zhuanghe;Wafangdian;Baishan, Jilin;Laiyang;Heze;Zhangwu County;Changtu County
+china|gov|1946-1947|Shenyang;Changchun;Jilin City;Siping, Jilin;Jinzhou;Yingkou;Fushun;Chengde;Zhangjiakou;Baoding;Tangshan;Qinhuangdao;Linfen;Jinan;Weifang;Xuzhou;Huai'an;Lianyungang;Yancheng;Zhengzhou;Kaifeng;Luoyang;Shangqiu;Nanyang, Henan;Suzhou, Anhui;Jining;Tai'an;Zibo;Ulanqab
+china|pcc|1948-1948|Shenyang;Changchun;Jilin City;Siping, Jilin;Jinzhou;Yingkou;Fushun;Chengde;Zhangjiakou;Baoding;Tangshan;Qinhuangdao;Linfen;Jinan;Weifang;Xuzhou;Huai'an;Lianyungang;Yancheng;Zhengzhou;Kaifeng;Luoyang;Shangqiu;Nanyang, Henan;Suzhou, Anhui;Jining;Tai'an;Zibo;Ulanqab;Yan'an;Yantai;Weihai;Linyi;Zichang;Rizhao
+china|gov|1946-1948|Beijing;Tianjin;Taiyuan;Datong;Hohhot;Baotou;Qingdao;Xinxiang;Anyang;Yulin, Shaanxi;Xi'an;Baoji;Tianshui;Yinchuan;Lanzhou;Xining;Wuwei, Gansu;Zhangye;Jiuquan;Hami;Turpan;Ürümqi;Aksu City;Kashgar;Hotan;Korla;Golmud;Nanjing;Yangzhou;Nantong;Shanghai;Hangzhou;Hefei;Bengbu;Fuyang;Anqing;Xinyang;Zhumadian;Xiangyang;Hanzhong;Ankang;Yichang;Wuhan;Enshi City;Changsha;Hengyang;Nanchang;Ganzhou;Wenzhou;Fuzhou;Xiamen;Shantou;Guangzhou;Zhanjiang;Haikou;Nanning;Guilin;Baise;Guiyang;Zunyi;Kunming;Dali City;Xichang;Chongqing;Chengdu;Guangyuan;Kangding;Garzê Town;Ordos City;Bayannur;Alxa Left Banner;Pingliang;Qingyang, Gansu
+# Vietnã: vm = Viet Minh
+vietna|vm|1946-1953|Tuyên Quang;Hà Giang;Thanh Hóa;Vinh;Hà Tĩnh;Quảng Ngãi;Quy Nhon;Tuy Hòa;Tam Kỳ;Cà Mau;Hoài Nhơn;Con Cuông district
+vietna|vm|1946-1946|Thái Nguyên;Bắc Kạn;Cao Bằng;Lào Cai;Yên Bái;Phú Thọ;Hòa Bình;Thái Bình;Ninh Bình;Huế;Đông Hà;Đồng Hới;Hưng Yên;Phủ Lý
+vietna|fr|1947-1949|Cao Bằng;Lào Cai;Thất Khê
+vietna|vm|1947-1953|Thái Nguyên;Yên Bái;Phú Thọ
+vietna|fr|1947-1948|Bắc Kạn
+vietna|vm|1949-1953|Bắc Kạn
+vietna|vm|1947-1948|Thái Bình;Ninh Bình;Hòa Bình
+vietna|fr|1949-1949|Hòa Bình
+vietna|vm|1950-1950|Hòa Bình
+vietna|fr|1951-1951|Hòa Bình
+vietna|vm|1952-1953|Hòa Bình;Sơn La;Nghĩa Lộ
+vietna|vm|1950-1953|Cao Bằng;Lào Cai;Thất Khê;Lạng Sơn
+vietna|vm|1953-1953|Lai Châu;Tuần Giáo district;Kon Plông district
+vietna|fr|1953-1953|Điện Biên Phủ
+vietna|vm|1952-1952|Điện Biên Phủ
+vietna|fr|1946-1951|Điện Biên Phủ;Sơn La;Nghĩa Lộ
+vietna|fr|1946-1952|Lai Châu
+vietna|fr|1946-1949|Lạng Sơn
+vietna|fr|1947-1953|Huế;Đông Hà;Đồng Hới;Hưng Yên;Phủ Lý
+vietna|fr|1949-1953|Thái Bình;Ninh Bình
+vietna|fr|1946-1953|Hanoi;Haiphong;Nam Định;Hải Dương;Bắc Ninh;Bắc Giang;Việt Trì;Vĩnh Yên;Hạ Long;Móng Cái;Tiên Yên district;Da Nang;Hội An;Nha Trang;Cam Ranh;Phan Rang–Tháp Chàm;Phan Thiết;Da Lat;Buôn Ma Thuột;Pleiku;Kon Tum;An Khê;Ho Chi Minh City;Biên Hòa;Vũng Tàu;Tây Ninh;Thủ Dầu Một;Lộc Ninh;Tân An, Long An;Mỹ Tho;Bến Tre;Vĩnh Long;Cần Thơ;Sóc Trăng;Bạc Liêu;Rạch Giá;Long Xuyên;Châu Đốc;Hà Tiên;Cao Lãnh;Trà Vinh;Gia Nghĩa;Bảo Lộc
+# Laos: pl = Pathet Lao
+laos|pl|1961-1974|Xam Neua;Phongsali;Nong Het;Sepon, Laos;Viengxay District;Boun Neua;Nakai District
+laos|pl|1961-1968|Phonsavan
+laos|gov|1969-1969|Phonsavan
+laos|pl|1970-1974|Phonsavan;Attapeu;Salavan, Laos;Sekong (city);Phin District
+laos|pl|1961-1961|Vang Vieng
+laos|gov|1962-1974|Vang Vieng
+laos|gov|1961-1961|Luang Namtha;Muang Xay
+laos|pl|1962-1974|Luang Namtha;Muang Xay;Muang Sing
+laos|gov|1961-1969|Attapeu;Salavan, Laos;Sekong (city);Phin District
+laos|pl|1972-1974|Paksong
+laos|gov|1961-1971|Paksong
+laos|gov|1961-1974|Vientiane;Luang Prabang;Pakse;Savannakhet;Thakhek;Paksan;Sainyabuli;Houayxay;Champasak (town);Long Tieng;Pakbeng;Khong District;Seno, Laos;Paklay District
+# Camboja: kr = frente do Khmer Vermelho e aliados
+camboja|kr|1970-1974|Stung Treng;Kratié (town);Senmonorom;Banlung;Lumphat;Memot;Snuol;Tbeng Meanchey;Chhlong;Siem Pang;Angkor Wat;Koh Ker
+camboja|gov|1970-1974|Phnom Penh;Battambang;Siem Reap;Kampong Cham (city);Svay Rieng;Prey Veng;Takéo;Kampot (city);Sihanoukville (city);Pursat;Kampong Chhnang (city);Kampong Thom;Pailin;Sisophon;Poipet;Ta Khmau;Neak Loeung;Kampong Speu (city);Khemarak Phoumin
+camboja|kr|1973-1974|Skuon;Suong;Kep, Cambodia;Srae Ambel District;Chhuk District;Prey Chhor District;Kampong Trabaek District
+camboja|gov|1970-1972|Skuon;Kep, Cambodia
+# Vietnã do Sul: grp = Governo Revolucionário Provisório
+vietsul|grp|1972-1974|Lộc Ninh;Khe Sanh;A Lưới;Đông Hà;Gio Linh district;Bù Đốp district;Khâm Đức;Đắk Tô;Tây Giang district;Đa Krông district;Nam Giang district;Ngọc Hồi district;Sa Thầy district
+vietsul|grp|1974-1974|Bù Đăng district;Đắk Glei district;Minh Long district;Nam Trà My district
+vietsul|gov|1972-1973|Bù Đăng district;Đắk Glei district;Minh Long district
+vietsul|gov|1972-1974|Quảng Trị;Huế;Da Nang;Hội An;Tam Kỳ;Quảng Ngãi;Quy Nhon;Hoài Nhơn;Tuy Hòa;Nha Trang;Phan Rang–Tháp Chàm;Phan Thiết;Da Lat;Buôn Ma Thuột;Pleiku;Kon Tum;An Khê;Gia Nghĩa;Bảo Lộc;Bình Long;Phước Long;Ho Chi Minh City;Biên Hòa;Vũng Tàu;Tây Ninh;Thủ Dầu Một;Mỹ Tho;Cần Thơ;Vĩnh Long;Cà Mau;Rạch Giá;Mộc Hóa district;Ayun Pa;Đại Lộc district;Phú Bài;Nam Đông district
+# Birmânia
+mianmar|kok|1968-1974|Laukkai;Konkyan;Chinshwehaw
+mianmar|sr4|1971-1974|Mong La;Silu, Myanmar;Mong Pawk
+mianmar|gov|1968-1974|Kunlong;Hopang;Kutkai;Lashio;Kengtung;Mong Yang;Tangyan;Mong Khet;Mong Yawng;Tachileik;Muse, Myanmar;Hsenwi;Matman
+mianmar|gov|1968-1970|Mong La;Silu, Myanmar;Mong Pawk
+kmt|kmt|1950-1953|Mong Hsat;Mong Ton
+kmt|gov|1950-1953|Kengtung;Tachileik;Mong Hpayak;Mong Ping;Mong Pan, Shan State;Mong Nai;Mong Khet;Langkho;Mong Yawng;Takaw;Mong Pu
+# Indonésia: ri = República
+indonesia|ri|1946-1946|Cirebon;Tegal, Indonesia;Pekalongan;Purwokerto;Cilacap;Salatiga;Malang;Jember;Banyuwangi (town);Probolinggo;Pamekasan;Sumenep;Mojokerto;Sukabumi;Garut;Tasikmalaya;Cianjur;Pematangsiantar;Tanjungbalai;Baturaja;Lahat;Muara Enim;Rantau Prapat;Kebumen;Purwakarta;Bangil;Lumajang
+indonesia|nl|1947-1947|Cirebon;Tegal, Indonesia;Pekalongan;Purwokerto;Cilacap;Salatiga;Malang;Jember;Banyuwangi (town);Probolinggo;Pamekasan;Sumenep;Mojokerto;Sukabumi;Garut;Tasikmalaya;Cianjur;Pematangsiantar;Tanjungbalai;Baturaja;Lahat;Muara Enim;Purwakarta;Bangil;Lumajang;Gombong
+indonesia|ri|1946-1947|Yogyakarta;Surakarta;Madiun;Kediri (city);Blitar;Bojonegoro;Tuban;Rembang;Pati, Central Java;Kudus;Purwodadi, Grobogan;Magelang;Purworejo;Wonogiri;Pacitan;Ponorogo;Tulungagung;Serang;Pandeglang;Rangkasbitung;Banda Aceh;Langsa;Lhokseumawe;Meulaboh;Sibolga;Padang Sidempuan;Bukittinggi;Payakumbuh;Solok;Pekanbaru;Jambi City;Bengkulu;Curup;Lubuklinggau;Bandar Lampung;Kotabumi;Rengat;Bangkinang;Muara Bungo;Tapaktuan;Takengon;Krui;Mukomuko
+indonesia|nl|1946-1947|Jakarta;Bogor;Bandung;Semarang;Surabaya;Medan;Binjai;Palembang;Padang
+# Biafra
+biafra|bi|1967-1967|Onitsha;Port Harcourt;Aba, Nigeria;Owerri;Okigwe;Umuahia;Orlu, Imo;Nnewi;Awka;Uyo;Ikot Ekpene;Eket;Opobo;Abakaliki;Afikpo;Arochukwu;Degema;Awgu;Oguta
+biafra|gov|1967-1969|Enugu;Nsukka;Ogoja;Calabar;Bonny Island;Oron, Akwa Ibom;Asaba, Delta;Obudu;Ikom
+biafra|gov|1968-1969|Onitsha;Port Harcourt;Aba, Nigeria;Okigwe;Awka;Uyo;Ikot Ekpene;Eket;Opobo;Abakaliki;Afikpo;Degema;Awgu
+biafra|gov|1968-1968|Owerri
+biafra|bi|1968-1969|Orlu, Imo;Nnewi;Oguta;Uli, Nigeria
+biafra|bi|1968-1968|Umuahia;Arochukwu
+biafra|gov|1969-1969|Umuahia;Arochukwu
+biafra|bi|1969-1969|Owerri
+# Congo
+catanga|kat|1961-1961|Lubumbashi;Kolwezi;Likasi;Kipushi;Kamina;Dilolo;Sandoa;Kapanga;Bukama;Pweto;Mitwaba;Kasenga;Sakania;Moba, Democratic Republic of the Congo;Kaniama
+catanga|gov|1961-1962|Kalemie;Kabalo;Manono, Democratic Republic of the Congo;Nyunzu;Kongolo, Tanganyika;Malemba Nkulu;Kabongo
+catanga|kat|1962-1962|Kolwezi;Likasi;Dilolo;Sandoa;Kapanga;Bunkeya
+catanga|gov|1962-1962|Lubumbashi;Kipushi;Kamina;Bukama;Pweto;Mitwaba;Moba, Democratic Republic of the Congo;Kaniama;Kasenga;Sakania
+kasai|sk|1960-1961|Mbuji-Mayi;Gandajika;Mwene-Ditu
+kasai|gov|1960-1961|Kabinda, Lomami;Lusambo;Kananga;Lodja, Sankuru;Dimbelenge;Luiza;Lubao, Lomami;Katako-Kombe
+simba|sim|1964-1964|Watsa;Faradje;Aru, Democratic Republic of the Congo;Mahagi, Ituri;Bafwasende;Wamba, Democratic Republic of the Congo;Mungbere;Buta, Democratic Republic of the Congo;Aketi;Bondo, Democratic Republic of the Congo;Dungu, Democratic Republic of the Congo;Niangara;Fizi, South Kivu;Baraka, Democratic Republic of the Congo;Banalia;Ubundu;Poko, Democratic Republic of the Congo;Opala;Isiro;Mambasa
+simba|gov|1964-1964|Kisangani;Bumba, Democratic Republic of the Congo;Lisala;Kindu;Bukavu;Goma;Uvira;Butembo;Beni, Democratic Republic of the Congo;Bunia;Kalemie;Punia, Maniema;Kasongo;Kongolo, Tanganyika;Shabunda;Walikale;Lubero;Rutshuru;Ikela;Boende;Lodja, Sankuru;Kabambare;Nyunzu
+# Iêmen do Norte: roy = monarquistas do imã
+iemen|roy|1962-1964|Marib;Harib District;Al Hazm, Yemen;Razih District;Shaharah;Sirwah
+iemen|roy|1965-1968|Marib;Harib District;Al Hazm, Yemen;Razih District;Shaharah;Sirwah;Bart Al Anan District;Nihm District
+iemen|gov|1962-1968|Sanaa;Taiz;Al Hudaydah;Ibb;Dhamar, Yemen;Saada;Hajjah;Al Bayda, Yemen;Rada'a;Zabid;Al Mahwit;Mocha, Yemen;Yarim;Harad, Yemen;Khamir, Yemen;'Amran;Midi, Yemen
+# Curdistão iraquiano: pdk = Barzani
+curdos|pdk|1962-1973|Barzan;Rawandiz;Haji Omeran;Choman, Iraq;Qaladiza;Ranya;Mergasor;Amadiya;Penjwen;Soran, Iraq
+curdos|gov|1962-1974|Erbil;Sulaymaniyah;Kirkuk;Duhok;Zakho;Akre;Shaqlawa;Koy Sanjaq;Chamchamal;Halabja;Mosul;Kifri;Darbandikhan;Batifa;Dukan, Iraq
+curdos|pdk|1974-1974|Barzan;Haji Omeran;Choman, Iraq;Mergasor
+curdos|gov|1974-1974|Rawandiz;Qaladiza;Ranya;Amadiya;Penjwen
+# Cuba, 31/dez/1958: m26 = rebeldes
+cuba|m26|1958-1958|Palma Soriano;Contramaestre, Cuba;Jiguaní;Guisa, Cuba;Maffo;Buey Arriba;Bartolomé Masó, Cuba;San Luis, Santiago de Cuba;Songo-La Maya;Sagua de Tánamo;Mayarí;Placetas;Fomento, Cuba;Cabaiguán;Sancti Spíritus;Remedios, Cuba;Caibarién;Camajuaní;Yaguajay;Manicaragua;Pilón, Cuba;El Cobre, Cuba;Cueto;Pico Turquino;Tercer Frente;Segundo Frente
+cuba|gov|1958-1958|Santiago de Cuba;Guantánamo;Holguín;Bayamo;Manzanillo, Cuba;Las Tunas (city);Camagüey;Ciego de Ávila;Morón, Cuba;Cienfuegos;Santa Clara, Cuba;Sagua la Grande;Matanzas;Havana;Pinar del Río;Colón, Cuba;Baracoa;Nuevitas;Santa Cruz del Sur;Florida, Cuba;Moa, Cuba;Banes, Cuba;Gibara
+# Paquistão 1971
+sind|ind|1971-1971|Nagarparkar;Chachro
+sind|gov|1971-1971|Mithi;Umerkot;Diplo, Pakistan;Islamkot;Mirpur Khas;Badin;Khipro

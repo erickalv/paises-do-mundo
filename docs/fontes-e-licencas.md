@@ -11,6 +11,9 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | Wikipedia, mapas detalhados de guerra (módulos "detailed map") | Quem controla cada cidade, bloco 2000–2026 | CC BY-SA 4.0 (compatível com GPL-3.0) | ok (22/dez); versões exatas em `docs/bloco2000/revisoes-wikipedia.json` |
 | Wikimedia Commons, "South Africa & South West Africa Bantustans Map.svg", de DrRandomFactor | Contornos de Transkei, Bophuthatswana, Venda e Ciskei, bloco 1975–1999 | CC BY-SA 4.0 (compatível com GPL-3.0) | ok (22/dez); medidas em `tools/formato2/bloco1975/bantustoes.py` |
 | Wikipedia (artigos) e Wikidata | Datas de controle e coordenadas das cidades, bloco 1975–1999 | fatos; textos não copiados; Wikidata CC0 | ok (22/dez); versões em `docs/bloco1975/artigos-wikipedia.json` |
+| Wikipedia (artigos) e Wikidata | Datas de controle e coordenadas das cidades, bloco 1946–1974 | fatos; textos não copiados; Wikidata CC0 | ok (22/dez); versões em `docs/bloco1946/artigos-wikipedia.json` |
+| OpenHistoricalMap, 51 relações | Zonas de ocupação, protetorados e fronteiras antigas, bloco 1946–1974 | CC0 (nenhuma tem `license=*`) | ok (22/dez); ids e formas em `tools/formato2/bloco1946/ohm-formas.json` |
+| Cliopatria | Três Distritos (China, 1946–1948) | CC BY 4.0 | ok (22/dez) |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
 | REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |
 | Archigos | Líderes 1875–2004 | sem licença formal; autor pede citação (Goemans, Gleditsch & Chiozza, JPR 46(2), 2009) | só conferência e citação; escrever aos autores |

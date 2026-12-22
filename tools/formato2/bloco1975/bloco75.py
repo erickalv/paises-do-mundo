@@ -63,9 +63,9 @@ guerra(CH,[1994],lambda y:extra('chechenia',y),{'ich':'b-chechenia'},C,suav=2,mi
 E['b-chipre-norte']['nomes']=[[-9999,1982,'Estado Federado Turco de Chipre'],[1983,9999,'Chipre do Norte']]; de2000('b-chipre-norte',1975); de2000('b-chipre-onu',1975)
 de2000('b-gola',1975); de2000('b-curdistao-iraque',1991)
 SIN=adm('EGY',"Shamal Sina'","Janub Sina'") if "Janub Sina'" in ADM['EGY'] else None
-SINAI=NE['EGY'].intersection(faixa((32.33,31.4),(32.31,30.9),(32.31,30.4),(32.4,30.2),(32.56,29.95),(32.6,29.7),(33.2,28.6),(34.2,27.6),(34.6,28.2),(35.0,29.6),(34.3,31.5)))
+SINAI=NE['EGY'].intersection(faixa((32.31,31.4),(32.31,30.9),(32.32,30.75),(32.31,30.58),(32.33,30.42),(32.4,30.32),(32.53,30.23),(32.57,30.18),(32.58,30.05),(32.57,29.93),(32.5,29.85),(32.6,29.6),(33.2,28.6),(34.2,27.6),(34.6,28.2),(35.0,29.6),(34.3,31.5)))
 ent('b-sinai-egito','Sinai (parte devolvida ao Egito)','governada pelo Egito; o resto do Sinai continua ocupado por Israel',[W+'Sinai Interim Agreement',W+'Egypt–Israel peace treaty','ONU: relatório sobre a UNEF (1975)','JTA, 1979'],band='x:eg')
-FAIXA=faixa((32,31.4),(32.5,31.4),(32.47,30.9),(32.47,30.4),(32.58,30.15),(32.74,29.95),(32.85,29.6),(33.05,29.25),(33.3,28.85),(33.1,28.8),(32,29.7))
+FAIXA=faixa((32,31.4),(32.5,31.4),(32.47,30.9),(32.48,30.45),(32.7,30.25),(32.78,29.95),(32.85,29.6),(33.05,29.25),(33.3,28.85),(33.1,28.8),(32,29.7))
 poe('b-sinai-egito',1975,1978,SINAI.intersection(FAIXA),'Acordo de 1975 (linhas E e M; ONU S/11849 e seguintes): largura aproximada',0)
 OESTE=SINAI.intersection(faixa((31,32),(33.88,32),(33.88,31.1),(33.72,30.6),(33.82,30.0),(34.05,29.3),(34.2,28.6),(34.22,27.5),(31,27.5)))
 PASSOS=faixa((32.95,30.65),(33.2,30.78),(34.5,30.8),(34.5,29.7),(33.3,29.7),(33.0,30.1))

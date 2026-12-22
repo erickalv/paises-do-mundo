@@ -24,4 +24,4 @@ Entradas: `bash tools/fontes.sh` (Cliopatria, OHM, historical-basemaps, Natural 
 `entidades.txt` é a peça central: uma linha por Estado ou povo, com o nome em cada fonte, o código do Wikidata e a quem pertencia em cada período.
 `measure.py`, `pilot.py`, `render.py`, `hbcmp.py` e `triple.py` são as medições da primeira rodada. `pack2.py` grava o formato "PDM2", lido por `Shapes2.kt` da main, ainda desligado.
 
-Blocos seguintes: `bloco2000/` (2000–2026, mundo inteiro) e `bloco1975/` (1975–1999, emendado com o anterior).
+Blocos seguintes: `bloco2000/` (2000–2026, mundo inteiro) `bloco1975/` (1975–1999) e `bloco1946/` (1946–1974), cada um emendado com o anterior.
