@@ -603,7 +603,8 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
         return true
     }
 
-    /** MSAA 4x when available, so borders and coasts look smooth; a stencil buffer keeps highlights on land. */
+    /** MSAA 4x when available, so borders and coasts look smooth; a stencil buffer keeps highlights on land and a depth buffer keeps
+     *  the shapes of the new map format one above the other. */
     private class MsaaChooser : GLSurfaceView.EGLConfigChooser {
         override fun chooseConfig(egl: EGL10, display: EGLDisplay): EGLConfig {
             val EGL_OPENGL_ES3_BIT = 0x40
@@ -612,7 +613,7 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
                     EGL10.EGL_RED_SIZE, 8, EGL10.EGL_GREEN_SIZE, 8, EGL10.EGL_BLUE_SIZE, 8,
                     EGL10.EGL_RENDERABLE_TYPE, EGL_OPENGL_ES3_BIT,
                 )
-                if (stencil) attrs += listOf(EGL10.EGL_STENCIL_SIZE, 8)
+                if (stencil) attrs += listOf(EGL10.EGL_STENCIL_SIZE, 8, EGL10.EGL_DEPTH_SIZE, 16)
                 if (samples > 0) attrs += listOf(EGL10.EGL_SAMPLE_BUFFERS, 1, EGL10.EGL_SAMPLES, samples)
                 attrs += EGL10.EGL_NONE
                 val n = IntArray(1)

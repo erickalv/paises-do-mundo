@@ -12,8 +12,6 @@ import javax.microedition.khronos.egl.EGLConfig
 import javax.microedition.khronos.opengles.GL10
 import kotlin.math.abs
 import kotlin.math.cos
-import kotlin.math.hypot
-import kotlin.math.roundToInt
 import kotlin.math.sin
 
 /** What the renderer needs to know about the camera for one frame. */
@@ -52,6 +50,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     @Volatile var split = 0.5f
 
     private var progBg = 0; private var progLand = 0; private var progLine = 0; private var progDot = 0; private var progFill = 0
+    private var progFill2 = 0; private var progLine2 = 0   // new map format
     // per historical map: vao and buffers of its fills; the last few stay loaded (two years side by side use two)
     private val fillVaos = vaoCache()
     // all the colour fills of a historical map in one draw: absolute indices and the unit of each vertex, colour from a texture
@@ -103,16 +102,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progDot = program(VS_DOT, FS_DOT)
         progFill = program(VS_FILL, FS_FILL)
         progFillU = program(VS_FILLU, FS_FILLU)
+        progFill2 = program(VS_FILL2, FS_FILL2)
+        progLine2 = program(VS_LINE2, FS_LINE2)
         fillPalSrc = null; fillPalSnap = -1
         fillVaos.clear(); allVaos.clear()
-        shape2Vaos.clear(); uniforms.clear()
+        meshes2.clear(); fill2Style = null; fill2Shapes = null; uniforms.clear()
         snapVaos.clear()
         cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
         buildGraticule()
         buildDots()
         buildQuad()
-        texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texFillPal = makeTex()
+        texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texFillPal = makeTex(); texFill2 = makeTex()
         texPhoto = 0; photoName = null; texDetail = 0; detailAt = null; detail.reset()
         outlineSrc = null; outlineVao = 0; outlineCount = 0
         // static owner mapping (today's borders)
@@ -154,7 +155,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val bg = (style.get()?.theme ?: ui).bg
         glClearColor((bg shr 16 and 0xFF) / 255f, (bg shr 8 and 0xFF) / 255f, (bg and 0xFF) / 255f, 1f)
         glClearStencil(0)
-        glClear(GL_COLOR_BUFFER_BIT or GL_STENCIL_BUFFER_BIT)
+        glClear(GL_COLOR_BUFFER_BIT or GL_STENCIL_BUFFER_BIT or GL_DEPTH_BUFFER_BIT)
         val v = view.get() ?: return
         val st = style.get() ?: return
         val left = before.get()
@@ -194,14 +195,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glStencilFunc(GL_ALWAYS, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
         glDrawElements(GL_TRIANGLES, landCount, GL_UNSIGNED_INT, 0)
         // where the new format has a shape, neither the fills nor the borders of the current map are drawn
-        val new = st.year2?.let { y -> data.map2?.shapes?.filter { y in it.y0..it.y1 } }.orEmpty()
-        if (new.isNotEmpty()) {
-            glStencilMask(NEW); glStencilFunc(GL_ALWAYS, NEW, NEW)
-            glColorMask(false, false, false, false)
-            glUseProgram(progFill); common(progFill, v)
-            for (s in new) fillShape2(s, NO_COLOR)
-            glColorMask(true, true, true, true); glStencilMask(0xFF)
-        }
+        val new = st.year2?.let { y -> data.map2?.shapesAt(y) }.orEmpty()
+        if (new.isNotEmpty()) markShapes2(v, st, new)
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
             if (st.colorFills.isNotEmpty()) drawColorFills(v, st.snap, st.colorFills, th.fillAlpha)
@@ -307,105 +302,122 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     // ---------- formato novo (teste) ----------
-    /** forma -> [vao dos triângulos, vao dos lados firmes, nº deles, vao dos lados incertos, nº deles] */
-    private val shape2Vaos = HashMap<Shape2, IntArray>()
+    /** Formas de um ano num só conjunto de triângulos e num só de lados: [tris], [sides], quantos de cada e os buffers. */
+    private class Mesh2(val tris: Int, val nTris: Int, val sides: Int, val nSides: Int, val bufs: IntArray)
 
-    private fun shape2Vaos(s: Shape2) = shape2Vaos.getOrPut(s) { shape2Vao(s) }
-
-    // Um ano medieval tem mais de cem formas e até quatro desenhos por forma: a câmera e o resto que não muda entre elas vão
-    // uma vez só para cada programa (beginShapes2), e cada desenho manda apenas o que é dele.
-    private fun beginShapes2(v: View3D) {
-        glUseProgram(progFill); common(progFill, v)
-        glUseProgram(progLine); common(progLine, v)
-        glUniform1i(loc(progLine, "uSoft"), 0)
-        glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, texOwner)
-        glUniform1i(loc(progLine, "uUnit"), 1)
+    // Um ano medieval tem mais de cem formas. Em vez de uma por uma, vão todas em três desenhos: a profundidade de cada forma é a
+    // posição dela na lista (a última fica por cima) e as cores vêm de uma textura com um ponto por forma.
+    private val meshes2 = object : LinkedHashMap<List<Shape2>, Mesh2>(8, 0.75f, true) {
+        override fun removeEldestEntry(e: MutableMap.MutableEntry<List<Shape2>, Mesh2>?): Boolean {
+            if (size <= 3 || e == null) return false
+            glDeleteVertexArrays(2, intArrayOf(e.value.tris, e.value.sides), 0); glDeleteBuffers(2, e.value.bufs, 0)
+            return true
+        }
     }
+    private var texFill2 = 0; private var fill2Style: Style? = null; private var fill2Shapes: List<Shape2>? = null
 
-    /** a câmera já tem de estar no progFill */
-    private fun fillShape2(s: Shape2, c: FloatArray) {
-        glUseProgram(progFill)
-        glUniform4f(loc(progFill, "uColor"), c[0], c[1], c[2], c[3])
-        glBindVertexArray(shape2Vaos(s)[0])
-        glDrawArrays(GL_TRIANGLES, 0, s.triangles.size / 2)
-    }
+    private fun mesh2(shapes: List<Shape2>) = meshes2[shapes] ?: buildMesh2(shapes).also { meshes2[shapes] = it }
 
-    /** lados de uma forma, depois de beginShapes2; always como em lines() */
-    private fun sideLines(vao: Int, count: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float) {
-        glUseProgram(progLine)
-        glUniform1f(loc(progLine, "uWidth"), maxOf(1f, widthPx))
-        glUniform1i(loc(progLine, "uAlways"), always)
-        glUniform1f(loc(progLine, "uDash"), dashPx)
-        glUniform4fv(loc(progLine, "uColor"), 1, color, 0)
-        glBindVertexArray(vao)
-        glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, count)
-    }
-
-    /** as formas do ano, das de baixo para as de cima */
-    private fun drawShapes2(v: View3D, st: Style, shapes: List<Shape2>, border: FloatArray, width: Float) {
-        beginShapes2(v)
-        if (st.theme.photo != null) { drawShapes2OverPhoto(v, st, shapes, border, width); return }
-        for (s in shapes) {
-            val c = st.fills2[s.key] ?: s.color
-            val g = shape2Vaos(s)
-            fillShape2(s, c)
-            if (g[2] > 0) sideLines(g[1], g[2], 1, border, width, 0f)
-            if (g[4] > 0) {
-                // trecho incerto: a cor da forma apaga por baixo a linha do vizinho (cujos traços tapariam os vãos) e o tracejado vem em cima
-                sideLines(g[3], g[4], 1, c, width + 1f * v.density, 0f)
-                sideLines(g[3], g[4], 2, border, width * 1.3f, 4f * v.density)
+    private fun buildMesh2(shapes: List<Shape2>): Mesh2 {
+        // triângulos: lon, lat (1/100 de grau), número da forma e uma sobra para fechar 8 bytes
+        val nv = shapes.sumOf { it.triangles.size / 2 }
+        val t = ShortArray(nv * 4)
+        var o = 0
+        shapes.forEachIndexed { k, s ->
+            for (i in s.triangles.indices step 2) { t[o] = s.triangles[i]; t[o + 1] = s.triangles[i + 1]; t[o + 2] = k.toShort(); o += 4 }
+        }
+        // lados: as duas pontas, a distância percorrida em cada uma, o número da forma e o tipo de linha
+        val ns = shapes.sumOf { it.firm.size / 4 + it.loose.size / 2 }
+        val l = ShortArray(ns * 8)
+        o = 0
+        fun put(ll: ShortArray, run: ShortArray?, k: Int, kind: Int) {
+            for (i in ll.indices step 4) {
+                ll.copyInto(l, o, i, i + 4)
+                if (run != null) { l[o + 4] = run[i / 2]; l[o + 5] = run[i / 2 + 1] }
+                l[o + 6] = k.toShort(); l[o + 7] = kind.toShort(); o += 8
             }
         }
+        shapes.forEachIndexed { k, s -> put(s.firm, null, k, FIRM); put(s.loose, null, k, ERASE); put(s.loose, s.run, k, DASHED) }
+
+        val tris = genVao()
+        glBindVertexArray(tris)
+        val tb = vbo(shortBuf(t), t.size * 2)
+        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 8, 0)
+        glEnableVertexAttribArray(1); glVertexAttribPointer(1, 1, GL_SHORT, false, 8, 4)
+        val sides = genVao()
+        glBindVertexArray(sides)
+        glBindBuffer(GL_ARRAY_BUFFER, cornerBuf)
+        attrib(2, 1, 8, 0); attrib(3, 1, 8, 4)
+        val lb = vbo(shortBuf(l), l.size * 2)
+        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 4, GL_SHORT, false, 16, 0); glVertexAttribDivisor(0, 1)
+        glEnableVertexAttribArray(1); glVertexAttribPointer(1, 4, GL_SHORT, false, 16, 8); glVertexAttribDivisor(1, 1)
+        glBindVertexArray(0)
+        return Mesh2(tris, nv, sides, ns, intArrayOf(tb, lb))
+    }
+
+    /** textura com a cor de cada forma: a do tema ou da escolha, ou a de reserva; sobre a foto, sem cor de reserva */
+    private fun fillColors2(st: Style, shapes: List<Shape2>) {
+        if (st === fill2Style && shapes === fill2Shapes) return
+        val px = ByteArray(shapes.size * 4)
+        shapes.forEachIndexed { k, s ->
+            val c = st.fills2[s.key] ?: if (st.theme.photo != null) NO_COLOR else s.color
+            for (i in 0 until 4) px[k * 4 + i] = (c[i] * 255f + 0.5f).toInt().toByte()
+        }
+        uploadTex(texFill2, px)
+        fill2Style = st; fill2Shapes = shapes
+    }
+
+    private fun fills2(v: View3D, st: Style, shapes: List<Shape2>, step: Float) {
+        val m = mesh2(shapes)
+        glUseProgram(progFill2); common(progFill2, v)
+        glActiveTexture(GL_TEXTURE0)
+        fillColors2(st, shapes)
+        glBindTexture(GL_TEXTURE_2D, texFill2)
+        glUniform1i(loc(progFill2, "uFills"), 0)
+        glUniform1f(loc(progFill2, "uCount"), shapes.size.toFloat())
+        glUniform1f(loc(progFill2, "uStep"), step)
+        glBindVertexArray(m.tris)
+        glDrawArrays(GL_TRIANGLES, 0, m.nTris)
+    }
+
+    /** Antes do mapa atual: marca no estêncil onde há forma nova e guarda na profundidade qual fica por cima em cada ponto. */
+    private fun markShapes2(v: View3D, st: Style, shapes: List<Shape2>) {
+        glStencilMask(NEW); glStencilFunc(GL_ALWAYS, NEW, NEW)
+        glColorMask(false, false, false, false)
+        glEnable(GL_DEPTH_TEST); glDepthFunc(GL_LESS)
+        fills2(v, st, shapes, 0f)
+        glDisable(GL_DEPTH_TEST)
+        glColorMask(true, true, true, true); glStencilMask(0xFF)
+    }
+
+    /** As formas do ano, depois de markShapes2: em cada ponto pinta só a de cima, e uma linha só aparece onde nenhuma forma mais
+     *  alta a cobre. Sobre a foto de satélite as cores deixam ver o chão e as linhas vão por baixo delas. */
+    private fun drawShapes2(v: View3D, st: Style, shapes: List<Shape2>, border: FloatArray, width: Float) {
+        val photo = st.theme.photo != null
+        glEnable(GL_DEPTH_TEST)
+        if (photo) sides2(v, shapes, border, width, false)
+        // cada ponto uma vez só, mesmo onde dois triângulos da mesma forma se cruzam: a cor pode ser transparente
+        glDepthFunc(GL_LESS)
+        fills2(v, st, shapes, 0.5f)
+        if (!photo) sides2(v, shapes, border, width, true)
+        glDisable(GL_DEPTH_TEST)
         glBindVertexArray(0)
     }
 
-    /** Sobre a foto de satélite as cores deixam ver o chão: em vez de uma forma tapar a outra, vão das de cima para as de baixo
-     *  e cada uma só pinta o que nenhuma pintou ainda. */
-    private fun drawShapes2OverPhoto(v: View3D, st: Style, shapes: List<Shape2>, border: FloatArray, width: Float) {
-        glEnable(GL_STENCIL_TEST)
-        for (s in shapes.asReversed()) {
-            val g = shape2Vaos(s)
-            glStencilFunc(GL_EQUAL, 0, DONE); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
-            if (g[2] > 0) sideLines(g[1], g[2], 1, border, width, 0f)
-            if (g[4] > 0) sideLines(g[3], g[4], 2, border, width * 1.3f, 4f * v.density)
-            // pinta e marca de uma vez: a marca impede também que dois triângulos da mesma forma pintem o mesmo ponto
-            glStencilMask(DONE); glStencilFunc(GL_NOTEQUAL, DONE, DONE); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
-            fillShape2(s, st.fills2[s.key] ?: NO_COLOR)
-            glStencilMask(0xFF)
-        }
-        glDisable(GL_STENCIL_TEST)
-        glBindVertexArray(0)
-    }
-
-    private fun shape2Vao(s: Shape2): IntArray {
-        val fill = genVao()
-        glBindVertexArray(fill)
-        vbo(shortBuf(s.triangles), s.triangles.size * 2)
-        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 4, 0)
-        glBindVertexArray(0)
-        val firm = sides(s.firm)
-        val loose = sides(s.loose)
-        return intArrayOf(fill, if (firm.n > 0) lineVao(firm) else 0, firm.n, if (loose.n > 0) lineVao(loose) else 0, loose.n)
-    }
-
-    /** pares de pontos (lon, lat em 1/100 de grau) -> segmentos na esfera */
-    private fun sides(ll: ShortArray): Pack.Segs {
-        val xyz = FloatArray(ll.size / 2 * 3)
-        for (i in 0 until ll.size / 2) {
-            val l = Math.toRadians(ll[i * 2] / 100.0); val p = Math.toRadians(ll[i * 2 + 1] / 100.0)
-            xyz[i * 3] = (cos(p) * sin(l)).toFloat(); xyz[i * 3 + 1] = sin(p).toFloat(); xyz[i * 3 + 2] = (cos(p) * cos(l)).toFloat()
-        }
-        val out = segsOf(xyz)
-        // distância percorrida até cada ponta (1/100 de grau), para o tracejado seguir de um lado para o outro
-        var run = 0.0
-        for (i in 0 until out.n) {
-            val a = i * 4
-            if (i > 0 && (ll[a] != ll[a - 2] || ll[a + 1] != ll[a - 1])) run = 0.0
-            out.data[i * 8 + 6] = run.roundToInt().toShort()
-            run += hypot((ll[a + 2] - ll[a]) * cos(Math.toRadians(ll[a + 1] / 100.0)), (ll[a + 3] - ll[a + 1]).toDouble())
-            out.data[i * 8 + 7] = run.roundToInt().toShort()
-        }
-        return out
+    /** [erase]: num trecho incerto a cor da forma apaga por baixo a linha do vizinho, cujos traços tapariam os vãos do tracejado */
+    private fun sides2(v: View3D, shapes: List<Shape2>, border: FloatArray, width: Float, erase: Boolean) {
+        val m = mesh2(shapes)
+        glDepthFunc(GL_LEQUAL); glDepthMask(false)
+        glUseProgram(progLine2); common(progLine2, v)
+        glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texFill2)
+        glUniform1i(loc(progLine2, "uFills"), 0)
+        glUniform1f(loc(progLine2, "uCount"), shapes.size.toFloat())
+        glUniform4fv(loc(progLine2, "uColor"), 1, border, 0)
+        glUniform3f(loc(progLine2, "uWidths"), maxOf(1f, width), if (erase) maxOf(1f, width + v.density) else 0f, maxOf(1f, width * 1.3f))
+        glUniform1f(loc(progLine2, "uDash"), 4f * v.density)
+        glBindVertexArray(m.sides)
+        glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, m.nSides)
+        glDepthMask(true)
     }
 
     private fun useDetail(v: View3D, on: Boolean) {
@@ -750,9 +762,12 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     companion object {
-        // stencil bits: 1 = land, NEW = covered by the new format, DONE = already painted over the photo
+        // stencil bits: 1 = land, NEW = covered by the new format
         private const val NEW = 0x80
-        private const val DONE = 0x40
+        // tipos de linha do formato novo (VS_LINE2)
+        private const val FIRM = 0
+        private const val ERASE = 1
+        private const val DASHED = 2
         private val NO_COLOR = FloatArray(4)
 
         /** Encodes an integer code into 3 bytes of an RGBA texel. */
@@ -788,7 +803,7 @@ layout(location = 1) in vec3 aB;
 layout(location = 2) in float aEnd;
 layout(location = 3) in float aSide;
 layout(location = 4) in vec2 aPieces;
-uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways; uniform highp float uDash;
+uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways;
 out float vZ; out float vT; out float vS;
 void main() {
     vec3 A = uRot * aA; vec3 B = uRot * aB;
@@ -804,15 +819,11 @@ void main() {
     vec2 n = vec2(-dir.y, dir.x);
     vec2 p = mix(sa, sb, aEnd) + n * aSide * uWidth * 0.5 + dir * (aEnd * 2.0 - 1.0) * uWidth * 0.5;
     vT = aEnd * len;   // distance along the segment, in pixels (for dashes)
-    if (uAlways == 2) {   // aPieces = distance along the whole line at A and at B, in 1/100 degree: dashes run on across short segments
-        float k = uR * radians(0.01);
-        vT = mod(aPieces.x * k, uDash * 2.0) + aEnd * (aPieces.y - aPieces.x) * k;
-    }
     gl_Position = toClip(p);
 }"""
         const val FS_LINE = """#version 300 es
 precision mediump float;
-uniform vec4 uColor; uniform highp float uDash; uniform int uSoft; in float vZ; in float vT; in float vS; out vec4 o;
+uniform vec4 uColor; uniform float uDash; uniform int uSoft; in float vZ; in float vT; in float vS; out vec4 o;
 void main() {
     if (vZ < 0.0 || (uDash > 0.0 && mod(vT, uDash * 2.0) > uDash)) discard;
     o = uColor;
@@ -851,6 +862,66 @@ precision mediump float;
 in float vZ; in vec4 vColor; out vec4 o;
 uniform float uAlpha;
 void main() { if (vZ < 0.0) discard; o = vec4(vColor.rgb, uAlpha); }"""
+
+        // Formato novo: cada vértice sabe a forma dele; a profundidade é a posição dela na lista (a última fica por cima).
+        private const val SHAPE2 = """
+uniform mediump sampler2D uFills; uniform float uCount;
+vec3 onSphere(vec2 ll) {   // lon/lat in 1/100 degree
+    vec2 a = radians(ll * 0.01);
+    return uRot * vec3(cos(a.y) * sin(a.x), sin(a.y), cos(a.y) * cos(a.x));
+}
+// step = 0 for the mark, 0.5 for the colour, 1 for the sides: each just above the other, all below the next shape (step 2)
+float depthOf(float shape, float step) { return 1.0 - 2.0 * (shape * 2.0 + 1.0 + step) / (uCount * 2.0 + 2.0); }
+"""
+        const val VS_FILL2 = "#version 300 es\n" + PROJ + SHAPE2 + """
+layout(location = 0) in vec2 aLL;
+layout(location = 1) in float aShape;
+uniform float uStep;
+out float vZ; flat out vec4 vColor;
+void main() {
+    vec3 p = onSphere(aLL);
+    vZ = p.z;
+    vColor = texelFetch(uFills, ivec2(int(aShape + 0.5), 0), 0);
+    gl_Position = toClip(toScreen(p));
+    gl_Position.z = depthOf(aShape, uStep);
+}"""
+        const val FS_FILL2 = """#version 300 es
+precision mediump float;
+in float vZ; flat in vec4 vColor; out vec4 o;
+void main() { if (vZ < 0.0) discard; o = vColor; }"""
+        const val VS_LINE2 = "#version 300 es\n" + PROJ + SHAPE2 + """
+layout(location = 0) in vec4 aEnds;   // lon, lat of A and of B
+layout(location = 1) in vec4 aInfo;   // distance along the line at A and at B (1/100 degree), shape, kind (0 firm, 1 erase, 2 dashed)
+layout(location = 2) in float aEnd;
+layout(location = 3) in float aSide;
+uniform vec4 uColor; uniform vec3 uWidths; uniform highp float uDash;
+out float vZ; out float vT; flat out vec4 vColor;
+void main() {
+    int kind = int(aInfo.w + 0.5);
+    float w = uWidths[kind];
+    vec3 A = onSphere(aEnds.xy); vec3 B = onSphere(aEnds.zw);
+    vZ = min(A.z, B.z); vT = -1.0;
+    vColor = kind == 1 ? texelFetch(uFills, ivec2(int(aInfo.z + 0.5), 0), 0) : uColor;
+    if (w == 0.0 || vZ < 0.0) { gl_Position = vec4(3.0, 3.0, 0.0, 1.0); return; }
+    vec2 sa = toScreen(A); vec2 sb = toScreen(B);
+    vec2 d = sb - sa; float len = length(d);
+    vec2 dir = len > 0.0001 ? d / len : vec2(1.0, 0.0);
+    vec2 n = vec2(-dir.y, dir.x);
+    vec2 p = mix(sa, sb, aEnd) + n * aSide * w * 0.5 + dir * (aEnd * 2.0 - 1.0) * w * 0.5;
+    if (kind == 2) {   // the dashes run on across short segments
+        float k = uR * radians(0.01);
+        vT = mod(aInfo.x * k, uDash * 2.0) + aEnd * (aInfo.y - aInfo.x) * k;
+    }
+    gl_Position = toClip(p);
+    gl_Position.z = depthOf(aInfo.z, 1.0);
+}"""
+        const val FS_LINE2 = """#version 300 es
+precision mediump float;
+uniform highp float uDash; in float vZ; in highp float vT; flat in vec4 vColor; out vec4 o;
+void main() {
+    if (vZ < 0.0 || (vT >= 0.0 && mod(vT, uDash * 2.0) > uDash)) discard;
+    o = vColor;
+}"""
         val HI_RGB = floatArrayOf(0x5F / 255f, 0xA8 / 255f, 0xA0 / 255f)  // same as HI in AppModel: territory in the chosen filter
 
         const val VS_DOT = "#version 300 es\n" + PROJ + """

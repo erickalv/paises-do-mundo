@@ -5,6 +5,9 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.io.DataInputStream
 import java.io.FileNotFoundException
+import kotlin.math.cos
+import kotlin.math.hypot
+import kotlin.math.roundToInt
 
 /**
  * Formato novo do mapa da História (teste, "PDMU", ver tools/formato2/pack-tri.mjs): formas próprias com validade
@@ -33,6 +36,19 @@ class Shape2(
             if (x < a) a = x; if (x > b) b = x; if (y < c) c = y; if (y > d) d = y
         }
         lon0 = a; lon1 = b; lat0 = c; lat1 = d
+    }
+
+    /** distância percorrida pela linha solta até as pontas de cada lado (1/100 de grau), para o tracejado seguir de um para o outro */
+    val run: ShortArray by lazy {
+        val out = ShortArray(loose.size / 2)
+        var d = 0.0
+        for (i in loose.indices step 4) {
+            if (i > 0 && (loose[i] != loose[i - 2] || loose[i + 1] != loose[i - 1])) d = 0.0
+            out[i / 2] = d.roundToInt().toShort()
+            d += hypot((loose[i + 2] - loose[i]) * cos(Math.toRadians(loose[i + 1] / 100.0)), (loose[i + 3] - loose[i + 1]).toDouble())
+            out[i / 2 + 1] = d.roundToInt().toShort()
+        }
+        out
     }
 
     fun contains(lon: Double, lat: Double): Boolean {
@@ -115,6 +131,14 @@ class Map2(
     /** o mesmo, com folga de até [reach] graus, do mais perto para o mais longe: para um toque na beira, que as formas não cobrem */
     fun unitNear(lon: Double, lat: Double, y: Int, reach: Double): YearUnit? =
         NEAR.firstNotNullOfOrNull { (r, dx, dy) -> if (r > reach) null else unitAt(lon + dx, lat + dy, y) }
+
+    // a cada quadro: a mesma lista enquanto o ano não muda (dois anos lado a lado usam duas)
+    private val shapeCache = object : android.util.LruCache<Int, List<Shape2>>(4) {
+        override fun create(key: Int): List<Shape2> = shapes.filter { key in it.y0..it.y1 }
+    }
+
+    /** formas do ano, das de baixo para as de cima */
+    fun shapesAt(y: Int): List<Shape2> = shapeCache.get(y)
 
     private val unitCache = android.util.LruCache<Int, List<YearUnit>>(8)
 
