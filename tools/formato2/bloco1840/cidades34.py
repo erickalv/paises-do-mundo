@@ -259,7 +259,7 @@ Tucson -110.97 32.22|1850 México;1854 Estados Unidos
 Portland -122.68 45.52|1844 Oregon;1846 Estados Unidos
 Sitka -135.33 57.05|1840 América Russa;1866 América Russa;1867 Estados Unidos
 Victoria_BC -123.37 48.43|1849 Colônia da Ilha;1865 Colônia da Ilha;1866 Colônia da Col
-Montreal -73.57 45.5|1840 Alto e Baixo;1841 Província do Can;1867 Canadá
+Montreal -73.57 45.5|1840 Baixo Can;1841 Província do Can;1867 Canadá
 Toronto -79.38 43.65|1841 Província do Can;1867 Canadá
 Halifax -63.57 44.65|1840 Nova Esc;1866 Nova Esc;1867 Canadá
 Saint_John -66.06 45.27|1866 Nova Bruns;1867 Canadá
