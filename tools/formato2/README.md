@@ -11,9 +11,12 @@ Entradas: `bash tools/fontes.sh` (Cliopatria, OHM, historical-basemaps, Natural 
 | 4 | `python3 entidades.py` | confere que `entidades.txt` cobre todos os nomes das quatro fontes |
 | 5 | `python3 divergencias.py 10` | lista onde duas fontes discordam juntas da Cliopatria (base de `correcoes.py`) |
 | 6 | `python3 monta.py eu2.json` | corrige, data, preenche, recorta na costa e mede a certeza (~2 min, 4 processos) |
+| 6b | `python3 membros.py eu2.json eu3.json` | territórios menores dentro do Sacro Império, tirados do mapa atual |
 | 7 | `python3 medidas.py antes=A.json depois=B.json` | terra sem dono, concordância com cada fonte, saltos |
 | 8 | `python3 nomes.py nomes.json` | nome de cada entidade em cada ano |
-| 9 | `EARCUT=.../earcut.js node pack-tri.mjs eu2.json nomes.json hist2.bin` | triangula e empacota para o app; avisa se algum contorno não fecha |
+| 8b | `python3 atributos.py eu3.json nomes.json atributos.json` | religião, governo, líder e bandeira de cada entidade, do que o app já tem conferido e de `atributos.txt` |
+| 8c | `python3 vida.py eu3.json nomes.json` | compara a duração de cada Estado com o Wikidata |
+| 9 | `EARCUT=.../earcut.js node pack-tri.mjs eu3.json nomes.json hist2.bin` | triangula e empacota para o app; avisa se algum contorno não fecha |
 | 10 | `node harness.mjs hist2.bin GlobeRenderer.kt PASTA 1100 1200@22,41,3200` | desenha o mesmo arquivo com os shaders do app (ano@longitude,latitude,raio) |
 
 `entidades.txt` é a peça central: uma linha por Estado ou povo, com o nome em cada fonte, o código do Wikidata e a quem pertencia em cada período.

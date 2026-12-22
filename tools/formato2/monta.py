@@ -12,13 +12,13 @@ from shapely.geometry import Polygon, box
 from shapely.ops import unary_union
 from shapely.strtree import STRtree
 from fontes import *
-from correcoes import corrige
+from correcoes import corrige, troca
 from datas import data_tudo, _pol
 KM_FONTE=30; KM_COSTA=8; MINFILL=0.05   # km; graus²
 land=pickle.load(open(f'{PILOTO}/land.pkl','rb'))
 LSIMP=land.simplify(.01)   # só para achar os vazios; o recorte final usa a costa inteira
 # até quando o nome do hb faz sentido nos vazios da janela; fora disso vale o que as outras fontes dizem ali
-VIDA={'fatimidas':(969,1013),'buidas':(934,1055),'pechenegues':(900,1054),'cumanos':(1055,1240),'polabios':(600,1157),'prussianos':(500,1283),
+VIDA={'hamdanidas':(890,1003),'fatimidas':(969,1013),'buidas':(934,1055),'pechenegues':(900,1054),'cumanos':(1055,1240),'polabios':(600,1157),'prussianos':(500,1283),
       'curonianos':(500,1267),'balticos':(500,1236),'benevento':(774,1077),'rus':(882,1240),'armenia':(885,1064),'bulgaria1':(681,1018),'bulgaria':(1185,1396),
       'normandos-italia':(1040,1130),'almoravidas':(1040,1147),'almoadas':(1147,1269),'cordova':(929,1031),'plantageneta':(1154,1214)}
 # povos sem Estado: um reino que só os reivindicava no papel não os cobre (o mais conservador), mesmo que outra fonte o pinte ali
@@ -92,26 +92,31 @@ def terra(): return unidades()>0
 @lru_cache(1)
 def costa():
     mar=~mask(land.buffer(.0)); return distance_transform_edt(~mar,sampling=(R*111.32,R*111.32*.65)).astype(np.float32)
-def junta(D,E):
-    """o mesmo Estado com uma parte da Cliopatria e outra do hb encostada: vira uma forma só enquanto as duas valem (sem linha no meio)"""
-    por=collections.defaultdict(lambda:([],[])); out=[]
-    for s in D: por[s['e']][0].append(s)
-    for s in E: por[s['e']][1].append(s)
-    for C,P in por.values():
-        if not C or not P: out+=C+P; continue
-        lim=sorted({v for s in C+P for v in(s['y0'],s['y1']+1)}); aberto=[]
+def junta(L):
+    """partes encostadas do mesmo Estado (de fontes ou formas diferentes) viram uma forma só enquanto valem juntas, sem linha no meio"""
+    por=collections.defaultdict(list); out=[]
+    for s in L: por[s['e']].append(s)
+    for P in por.values():
+        lim=sorted({v for s in P for v in(s['y0'],s['y1']+1)}); aberto={}; perto={}
+        def toca(a,b):
+            k=(id(a),id(b))
+            if k not in perto: perto[k]=a['g'].distance(b['g'])<.04
+            return perto[k]
         for a,b in zip(lim,lim[1:]):
-            vivo=lambda L: [s for s in L if s['y0']<=a<=s['y1']]
-            q=[]; sobra=vivo(P)
-            for c in vivo(C):
-                toca=[f for f in sobra if c['g'].distance(f['g'])<.04]; sobra=[f for f in sobra if not any(f is t for t in toca)]; q.append((c,toca))
-            q+=[(f,[]) for f in sobra]; novos=[]
-            for c,t in q:
-                ch=(id(c),*sorted(id(f) for f in t)); ant=next((o for k,o in aberto if k==ch),None)
-                if ant: ant['y1']=b-1; novos.append((ch,ant)); continue
-                o=dict(c,y0=a,y1=b-1)
-                if t: o.update(g=unary_union([c['g'],*(f['g'].buffer(.02,quad_segs=1) for f in t)]),pf=unary_union([f['g'] for f in t]),ord=c['g'].area,f='Cliopatria+historical-basemaps')
-                out.append(o); novos.append((ch,o))
+            resta=[s for s in P if s['y0']<=a<=s['y1']]; novos={}
+            while resta:
+                g=[resta.pop(0)]; k=0
+                while k<len(g):
+                    x=[t for t in resta if toca(g[k],t)]; g+=x; resta=[t for t in resta if not any(t is u for u in x)]; k+=1
+                ch=frozenset(map(id,g))
+                if ch in aberto: o=aberto[ch]; o['y1']=b-1
+                else:
+                    c=[s for s in g if s['f']=='Cliopatria'] or g; f=[s for s in g if s['f']!='Cliopatria']; o=dict(max(c,key=lambda s:s['g'].area),y0=a,y1=b-1)
+                    if len(g)>1:
+                        o.update(g=unary_union([s['g'].buffer(.02,quad_segs=1) for s in g]),ord=sum(s['g'].area for s in c),r=next((s['r'] for s in c if s.get('r')),None))
+                        if f and c is not g and c!=g: o.update(pf=unary_union([s['g'] for s in f]),f='Cliopatria+historical-basemaps')
+                    out.append(o)
+                novos[ch]=o
             aberto=novos
     return out
 def fecha(s):
@@ -181,7 +186,7 @@ if __name__=='__main__':
                 if a and a['g'].symmetric_difference(g).area<.12*a['g'].area: a['y1']=y1; novo[e]=a
                 else: a=dict(e=e,n=n,y0=y,y1=y1,g=g,f='historical-basemaps',fb='hb'); E.append(a); novo[e]=a
             ab=novo
-        passo('preenchido'); T_=sorted(junta(D,E),key=lambda s:(s['y0']+s['y1'])//2)
+        passo('preenchido'); T_=sorted(junta(troca(D+E)),key=lambda s:(s['y0']+s['y1'])//2)
         nunca=_pol(land.difference(unary_union([s['g'].simplify(.005) for s in T_])))
         # em ladrilhos, para cada forma só olhar o que está perto
         lad=[q for p_ in getattr(nunca,'geoms',[nunca]) for q in ([p_] if p_.area<.5 else [p_.intersection(box(x,y,x+2,y+2)) for x in range(X0,X1,2) for y in range(Y0,Y1,2)]) if not q.is_empty and q.area>1e-5]

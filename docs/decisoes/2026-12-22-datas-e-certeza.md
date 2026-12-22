@@ -3,12 +3,12 @@
 ## Datas
 - **Problema:** a Cliopatria só muda em 38 dos 301 anos (retratos a cada ~8 anos). As datas dela são as do retrato, não as do fato.
 - **Decisão:** para cada troca de dono de 3 mil km² ou mais, procurar o ano em que o mapa atual (conferido à mão) ou o OHM fazem a mesma troca naquele lugar, entre o retrato anterior e o seguinte. Achando, a forma muda nesse ano; com as duas fontes, vale o mapa atual.
-- **Resultado:** 632 trocas, 149 com data achada. Com as duas fontes presentes elas quase sempre concordam (22 de 31 dentro de 1 ano). As outras 483 ficam na data do retrato. Registro de cada uma: `docs/piloto-etapa1/datas.json` (retrato, de, para, mil km², ano e parte da área por fonte).
+- **Resultado:** 636 trocas, 137 com data achada. Com as duas fontes presentes elas quase sempre concordam (22 de 31 dentro de 1 ano). As outras 499 ficam na data do retrato. Registro de cada uma: `docs/piloto-etapa1/datas.json` (retrato, de, para, mil km², ano e parte da área por fonte).
 - **Limite:** nas trocas sem data achada, o ano pode estar errado em até ~8 anos (17 no pior intervalo).
 
 ## Linha firme ou solta
 - Cada trecho do contorno é **firme** se fica a até 30 km da mesma fronteira em outra fonte ou a até 8 km da costa; senão é **solto** (tracejado). Trechos com menos de 40 km não trocam o estilo.
-- Resultado: 76% do comprimento é firme. 1.553 das 1.862 formas têm a posse confirmada por outra fonte em pelo menos metade da área.
+- Resultado: 75% do comprimento é firme. 1.577 das 1.877 formas têm a posse confirmada por outra fonte em pelo menos metade da área.
 
 ## Preenchimento do que a Cliopatria deixa vazio
 - Entra o historical-basemaps, com o retrato (anterior ou seguinte) que mais concorda com o mapa atual naquele ano.

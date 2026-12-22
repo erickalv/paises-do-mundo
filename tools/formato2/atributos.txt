@@ -1,0 +1,32 @@
+# Religião e forma de Estado das entidades que o mapa atual não tem com esse nome. tipo | entidades | anos | valor
+# religiao: códigos de tools/religion/rules.txt (religião do Estado ou da dinastia; povos sem Estado: a do povo). forma: texto mostrado no app.
+# Fontes: Wikipedia, ficha ou texto do artigo de cada um, lidos em 22/dez/2026 onde há comentário; o resto segue a regra geral dos reinos latinos.
+# De fora, por não estar claro: Bósnia, Dóclea, povos do Cáucaso, pechenegues e oguzes, Berguatas, Horda de Ouro, pequenos reinos nórdicos,
+# Rodes, Reino normando da África, sul da Itália bizantino, eslavos polábios depois de 1123, prussianos depois de 1230.
+# --- Estados latinos (dinastia católica)
+religiao | amalfi ampurias anjou anjou-capeto anjou-sicilia aquileia arles armagnac artois ascania auvergne berga blois bolonha-condado borgonha-ducado brabante brycheiniog bytom capua champanhe cracovia cujavia delfinado dinamarca-inglaterra foix gales galiza gasconha glogow grande-polonia gwent gwynedd hohenstaufen holanda jawor kalisz legnica luxemburgo maine mar-do-norte masovia morgannwg nevers normandos-italia opole orange osona pallars pallars-jussa pallars-sobira perigord plantageneta poitou powys powys-fadog powys-wenwynwyn raciborz rouergue sandomierz touraine urgel venaissino vermandois vexin wittelsbach wroclaw espada | * | CAT
+# senhores latinos em terra ortodoxa: vale a dinastia ("Duchy of the Archipelago": católica, povo ortodoxo)
+religiao | arquipelago atenas negroponte | * | CAT
+# --- principados russos ("Principality of Polotsk/Turov/Pereyaslavl/Jersika/Koknese": ortodoxos; Rus batizada em 988)
+religiao | rus pereiaslav polotsk turov vitebsk drutsk beloozero nijni rus-nordeste jersika koknese | * | ORT
+religiao | bulgaria1 sirmia tessalia | * | ORT
+# --- Estados muçulmanos
+religiao | rum zenguidas danismendidas emirados-anatolia nekor | * | SUN
+# Hammad troca os fatímidas pelos abássidas em 1014; os ziridas, entre 1041 e 1051 (1048-49 em Tibi)
+religiao | hamadidas | 1014-1152 | SUN
+religiao | ziridas | 1051-1152 | SUN
+religiao | buidas hamdanidas ucailidas | * | XII
+# --- povos sem Estado
+religiao | samis fino-ugricos siberianos | * | TRA
+religiao | carelios | 1000-1226 | TRA
+# Livônia: missão desde 1184, conquista a partir de 1198
+religiao | balticos curonianos | 1000-1197 | TRA
+religiao | prussianos | 1000-1230 | TRA
+# Pomerânia convertida em 1124 e 1128
+religiao | polabios | 1000-1123 | TRA
+# --- forma de Estado que o nome não diz
+forma | sri mongois seljucidas plantageneta mar-do-norte niceia bulgaria1 | * | Império
+forma | rus | * | Grão-principado
+forma | samis fino-ugricos carelios balticos curonianos prussianos siberianos polabios pechenegues | * | Povos indígenas e chefias locais
+forma | dinamarca-inglaterra | * | Reino
+forma | delfinado | * | Principado
