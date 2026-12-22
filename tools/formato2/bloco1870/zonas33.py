@@ -55,7 +55,7 @@ cada('aceh',adm('IDN','Aceh'),{'a':'Aceh (resistência do sultanato)'},P=.02)
 cada('wall',adm('CHL','Bío-Bío','La Araucanía','Los Ríos').buffer(.005).intersection(NE['CHL']),{'w':'Wallmapu (mapuches independentes)'},P=.02)
 cada('puel',NE['ARG'].intersection(box(-74,-52.7,-55,-32)),{'p':'Puelmapu (mapuches, ranqueles e tehuelches)'},P=.05,minkm2=3000)
 cada('lima',lambda y:u(y,['Peru'],'PER').intersection(box(-82,-17,-73,-4)),{'cl':'Lima e costa do Peru (ocupação chilena)'},P=.03,minkm2=300)
-CHAC=f31('Chaco Boreal (disputado por Bolívia e Paraguai)'); VOC=NE['PRY'].intersection(faixa((-57.55,-25.35),(-57.9,-25.0),(-58.6,-24.4),(-59.6,-24.0),(-60.2,-23.6),(-58.9,-23.38),(-57.55,-23.44),(-57.0,-24.2),(-57.3,-25.0)))
+CHAC=f31('Chaco Boreal (disputado por Bolívia e Paraguai)'); VOC=adm('PRY','Presidente Hayes').intersection(faixa((-57.55,-25.35),(-57.9,-25.0),(-58.6,-24.4),(-59.6,-24.0),(-60.2,-23.6),(-58.9,-23.38),(-57.55,-23.44),(-57.0,-24.2),(-57.3,-25.0)))
 poe('Chaco Boreal (disputado por Bolívia e Paraguai)',T,CHAC,WP+'Chaco War',0); poe('Villa Occidental, disputada (controlada pela Argentina)','1870-1877',VOC.intersection(NE['PRY']),WP+'Villa Hayes; Presidente Hayes Department',0)
 ORI=f31('Maynas, disputado (controlado pelo Peru)'); poe('Maynas, disputado (controlado pelo Peru)',T,ORI,WP+'Ecuadorian–Peruvian territorial dispute; OpenHistoricalMap',0)
 poe('Desterro (governo federalista)','1893',NE['BRA'].intersection(box(-48.7,-27.9,-48.3,-27.35)),WP+'Federalist Revolution; Florianópolis',0)
@@ -81,7 +81,7 @@ Z0=Z; Z=[]
 for z in Z0:
     if z[0]!='§': Z.append(z); continue
     for a,f in FR_.items():
-        g=pol(z[3].intersection(NE[a])); g=unary_union([p for p in partes(g) if km2(p)>25])
+        g=pol(z[3].intersection(NE[a])); g=unary_union([p for p in partes(limpo(g,.03) if a in('GNB','MLI','MRT') else g) if km2(p)>60])   # sem as lascas junto à fronteira do vizinho
         if not g.is_empty: Z.append([f(z[1]),z[1],z[2],g,*z[4:]])
 # --- África Central
 def dac(y):
@@ -104,7 +104,7 @@ SOLTA|={'Sultanato de Zanzibar'}
 cada('ae',dae,dict(zan='Sultanato de Zanzibar',abu='Costa suaíli (revolta de Abushiri)',mir='Reino de Mirambo (Urambo)',heh='Reino Hehe',bug='Reino de Buganda',bun='Reino de Bunyoro',tor='Reino de Toro',ank='Reino de Ankole',ibe='Uganda (Cia. Imperial Britânica da África Oriental)',uga='Uganda',egi=[('1870-1883','Sudão Egípcio'),('1884-1888','Equatória (Emin Paxá, Egito)')]),P=.04,minkm2=500)
 poe('Reino de Ruanda','1870-1896',RU,'OpenHistoricalMap; '+WP+'Kingdom of Rwanda',0); poe('Reino do Burundi','1870-1898',BU,'OpenHistoricalMap; '+WP+'Kingdom of Burundi',0)
 # --- África Austral
-def dsu(y): return NE['NAM'].union(NE['BWA']).buffer(.004) if y<=1883 else NE['BWA'] if y==1884 else BN
+def dsu(y): return NE['NAM'].union(NE['BWA']).buffer(.004).difference(WB.buffer(.01)) if y<=1883 else NE['BWA'] if y==1884 else BN
 cada('sul',dsu,dict(her='Hereros',nam='Namas e basters',ova='Reinos ovambos',tsw='Reinos tswanas'),P=.05,minkm2=1500)
 poe('Estados de Stellaland e Goshen','1882-1884',NE['ZAF'].intersection(faixa((24.0,-27.4),(24.0,-26.6),(24.5,-26.1),(25.2,-25.75),(25.65,-25.75),(25.6,-26.1),(25.3,-26.6),(24.9,-27.4))),WP+'Stellaland; State of Goshen',0)
 VEN=adm('ZAF','Limpopo').intersection(faixa((29.4,-23.25),(29.4,-22.55),(30.0,-22.35),(31.0,-22.35),(31.1,-22.9),(30.5,-23.2))); poe('Reino Venda',"1870-1897",VEN,WP+'Venda people; Makhado',0)

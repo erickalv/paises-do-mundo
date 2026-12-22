@@ -19,7 +19,10 @@ def quem(lo,la,y):
         if k: return '*'+str(u[k-1][0])
     return '-'
 # cidade lon lat | ano: começo do nome esperado (várias possibilidades com /)
-T='''Paris 2.35 48.86|1900 França;1914 França;1918 França
+T='''Arta 20.99 39.16|1900 Grécia;1911 Grécia;1913 Grécia
+Murghab 73.97 38.17|1900 Império Russo;1916 Império Russo
+Vryheid 30.79 -27.77|1902 Colônia do Transvaal;1903 Colônia de Natal
+Paris 2.35 48.86|1900 França;1914 França;1918 França
 Lille 3.06 50.63|1913 França;1914 Norte da França;1917 Norte da França;1918 França
 Reims 4.03 49.25|1914 França;1917 França
 Estrasburgo 7.75 48.58|1900 Império Alemão;1917 Império Alemão;1918 França

@@ -1,0 +1,43 @@
+# nome no mapa|primeiro ano|último ano|líder|cargo|artigo (conferido na ficha do artigo do território ou da pessoa)
+Emirado de Harar|1870|1874|Muhammad ibn Ali Abd ash-Shakur|Emir|Muhammad ibn 'Ali 'Abd ash-Shakur
+Império de Gaza|1870|1884|Umzila|Rei|Mzila
+Império de Gaza|1885|1894|Gungunhana|Rei|Gungunhana
+Império de Samori (Wassoulou)|1878|1897|Samori Touré|Almami|Samori Ture
+Reino Ndebele|1870|1892|Lobengula|Rei|Lobengula
+Reino Pedi (Sekhukhune)|1870|1878|Sekhukhune|Rei|Sekhukhune
+Reino de Mirambo (Urambo)|1871|1883|Mirambo|Rei|Mirambo
+Reino de Kaffa|1890|1896|Gaki Sherocho|Rei|Gaki Sherocho
+Reino de Kénédougou|1877|1892|Tieba Traoré|Rei|Tieba Traoré
+Reino de Kénédougou|1893|1897|Babemba Traoré|Rei|Babemba Traoré
+Bornu (domínio de Rabih)|1893|1899|Rabih az-Zubayr|Emir|Rabih az-Zubayr
+Equatória (Emin Paxá, Egito)|1884|1888|Emin Paxá|Governador|Emin Pasha
+Sultanato de Hobyo|1884|1888|Yusuf Ali Kenadid|Sultão|Yusuf Ali Kenadid
+Sultanato dos Majeerteen|1870|1888|Osman Mohamoud|Sultão|Osman Mohamoud (king)
+Griqualândia Oriental (griquas)|1870|1873|Adam Kok III|Capitão|Adam Kok III
+Nova República (Vryheid)|1884|1887|Lucas Meyer|Presidente|Lucas Johannes Meyer
+Hereros|1870|1883|Maharero|Chefe supremo|Maharero
+Sultanato de Pingnan (Yunnan)|1870|1871|Du Wenxiu|Sultão|Du Wenxiu
+Primeira República Filipina|1899|1899|Emilio Aguinaldo|Presidente|Emilio Aguinaldo
+República do Acre (Luis Gálvez)|1899|1899|Luis Gálvez|Presidente|Luis Gálvez Rodríguez de Arias
+País Basco, Navarra e interior da Catalunha (carlistas)|1873|1875|Carlos VII|Pretendente|Prince Carlos, Duke of Madrid
+Sultanato de Johor|1870|1884|Abu Bakar|Marajá|Abu Bakar of Johor
+Johor (protetorado britânico)|1885|1885|Abu Bakar|Marajá|Abu Bakar of Johor
+Johor (protetorado britânico)|1886|1894|Abu Bakar|Sultão|Abu Bakar of Johor
+Johor (protetorado britânico)|1895|1899|Ibrahim|Sultão|Ibrahim of Johor
+Sultanato de Selangor|1870|1873|Abdul Samad|Sultão|Abdul Samad of Selangor
+Selangor (protetorado britânico)|1874|1895|Abdul Samad|Sultão|Abdul Samad of Selangor
+Perak (protetorado britânico)|1874|1876|Abdullah Muhammad Shah II|Sultão|Abdullah Muhammad Shah II of Perak
+Perak (protetorado britânico)|1877|1885|Yusuf Sharifuddin Muzaffar Shah|Regente|Yusuf Sharifuddin Muzaffar Shah of Perak
+Perak (protetorado britânico)|1886|1886|Yusuf Sharifuddin Muzaffar Shah|Sultão|Yusuf Sharifuddin Muzaffar Shah of Perak
+Perak (protetorado britânico)|1887|1895|Idris Murshidul Azzam Shah|Sultão|Idris Murshidul Azzam Shah of Perak
+Principado de Samos (tributário do Império Otomano)|1870|1872|Pavlos Mousouros|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1873|1873|Konstantinos Adosidis|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1874|1878|Konstantinos Photiadis|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1879|1884|Konstantinos Adosidis|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1885|1894|Alexandros Karatheodoris|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1895|1895|Georgios Verovits|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1896|1898|Stephanos Mousouros|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1899|1899|Konstantinos Vagianis|Príncipe|Prince of Samos
+Sultanato de Hobyo (protetorado italiano)|1889|1899|Yusuf Ali Kenadid|Sultão|Yusuf Ali Kenadid
+Sultanato dos Majeerteen (protetorado italiano)|1889|1899|Osman Mohamoud|Sultão|Osman Mohamoud (king)
+Sarawak (protetorado britânico)|1888|1899|Charles Brooke|Rajá|Charles Brooke, Rajah of Sarawak

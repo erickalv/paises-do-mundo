@@ -15,10 +15,12 @@ fora(T,'LUX','Luxemburgo')
 # --- Bálcãs. O OHM deixa a Bulgária otomana até 1908 e não tem a forma do Império Otomano em 1897
 BU08=o32('Tsardom of Bulgaria',1908,'BGR'); PBU=cl('Principality of Bulgaria',1882)
 corta(T,'BGR SRB MKD KOS MNE GRC ALB BIH',None,IO,fonte=['Ottoman Empire','—'])
-corta('1878-1884','BGR',BU08,'Rumélia Oriental (província autônoma otomana)'); corta('1878-1884','BGR',PBU,'Principado da Bulgária',['Rumélia Oriental (província autônoma otomana)']); corta('1885-1899','BGR',BU08,'Principado da Bulgária')
+corta('1878-1884','BGR',BU08,'Rumélia Oriental (província autônoma otomana)'); corta('1878-1884','BGR',PBU,'Principado da Bulgária',['Rumélia Oriental (província autônoma otomana)']); corta('1878-1884','BGR',faixa((24.4,42.74),(24.9,42.72),(25.3,42.76),(25.8,42.78),(26.3,42.82),(26.7,42.86),(27.1,42.82),(27.5,42.76),(28.1,42.70),(28.8,42.70),(28.8,44.3),(24.4,44.3)),'Principado da Bulgária',['Rumélia Oriental (província autônoma otomana)'])   # a leste, a divisa seguia a crista dos Bálcãs até o cabo Emine
+corta('1885-1899','BGR',BU08,'Principado da Bulgária')
 corta('1878-1899','SRB',o32('Tsardom of Bulgaria',1908,'SRB'),'Principado da Bulgária',[IO])
 corta(T,'SRB MKD KOS',None,'Sérvia',fonte=['Principality of Serbia','Kingdom of Serbia']); corta(T,'MNE KOS SRB',None,'Principado de Montenegro',fonte=['Principality of Montenegro'])
 corta('1878-1899','BIH',None,'Bósnia e Herzegovina (ocupação austro-húngara)'); corta(T,'GRC',None,'Grécia',fonte=['Kingdom of Greece'])
+ARTA=faixa((20.975,39.17),(21.0,39.2),(21.03,39.27),(21.1,39.35),(21.3,39.35),(21.3,39.0),(21.05,39.0),(21.02,39.08),(20.975,39.13)); corta('1881-1899','GRC',ARTA,'Grécia',[IO])   # Arta é grega desde 1881, com o rio Arachthos por limite; a linha do OHM passa a leste da cidade
 corta('1897','GRC',ohm('Cretan State',1899,'GRC'),'Creta (ocupação das Grandes Potências)'); corta('1898-1899','GRC',None,'Estado de Creta',fonte=['Cretan State'])
 corta(T,'GRC',box(26.5,37.6,27.12,37.87),'Principado de Samos (tributário do Império Otomano)',[IO])
 DOB=adm('ROU','Constanta','Tulcea'); BESS=ohm('Ottoman Empire',1875,'MDA','UKR').buffer(.01)

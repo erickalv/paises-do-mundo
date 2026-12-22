@@ -30,6 +30,7 @@ corta('1912','KOS ALB',None,IO); corta('1912','GRC',None,'Grécia',fonte=['Creta
 corta('1915','KOS',None,'Montenegro (ocupação austro-húngara)',['Reino de Montenegro'])   # Peja e Gjakova caíram em dezembro de 1915; Cetinje só em janeiro
 corta('1913-1917','KOS',None,'Sérvia',fonte=['Albania','Principality of Albania'])
 corta('1912-1918','GRC',None,'Dodecaneso (ocupação italiana)',fonte=['Italian Islands of the Aegean'])
+ARTA=faixa((20.975,39.17),(21.0,39.2),(21.03,39.27),(21.1,39.35),(21.3,39.35),(21.3,39.0),(21.05,39.0),(21.02,39.08),(20.975,39.13)); corta('1900-1911','GRC',ARTA,'Grécia',[IO])   # Arta é grega desde 1881, com o rio Arachthos por limite; a linha do OHM passa a leste da cidade
 corta('1900-1911','GRC',box(26.5,37.6,27.12,37.87),'Principado de Samos (tributário do Império Otomano)',[IO])
 corta('1913-1915','BGR ROU',None,'Romênia',fonte=['Kingdom of Romania']); corta('1916-1917','BGR',None,'Dobruja do Sul (ocupação búlgara)',fonte=['Kingdom of Romania']); corta('1918','BGR',None,'Dobruja do Sul (ocupação búlgara)',fonte=['—'])
 corta('1900-1917','ROU',None,'Romênia',fonte=['Kingdom of Romania'])
@@ -52,7 +53,8 @@ corta('1918','RUS UKR',box(32.3,44.2,36.7,46.1).difference(box(32.3,46.0,33.4,47
 corta('1918','TUR',None,IO); corta('1918','GEO',None,'Geórgia'); corta('1918','ARM',None,'Armênia'); corta('1918','AZE',None,'Azerbaijão')
 corta('1918','GEO',adm('GEO','Ajaria'),'Batum (ocupação britânica)')
 AC='UZB TKM TJK KGZ KAZ'; cl=lambda n,y:unary_union([r[3] for r in CL if r[0]==n and r[1]<=y<=r[2]])
-BUK=cl('Emirate of Bukhara',1918); KHI=faixa((58.45,43.75),(58.2,43.3),(58.0,42.75),(57.35,42.4),(57.25,41.95),(57.5,41.45),(58.2,41.12),(59.2,40.92),(60.4,40.77),(61.5,40.65),(62.1,40.64),(61.9,41.05),(61.35,41.2),(60.9,41.45),(60.55,41.75),(60.2,42.1),(59.75,42.45),(59.4,42.75),(59.2,43.1),(59.1,43.7))   # margem esquerda do Amu Dária, do Aral ao deserto, com os 62.200 km² que a república herdou em 1920; a forma da Cliopatria tem 385 mil km² e inclui Merv e Asgabate, que eram da Rússia
+PAMO=faixa((70.5,36.4),(70.5,38.6),(71.9,38.75),(72.6,38.4),(72.9,37.7),(73.0,37.2),(73.4,37.6),(74.0,37.5),(74.0,36.4)); PAME=adm('TJK','Gorno-Badakhshan').difference(PAMO).difference(faixa((69.85,38.55),(69.75,39.05),(70.6,39.45),(72.2,39.45),(72.2,38.75),(71.6,38.5),(71.35,37.95),(70.5,37.95),(70.1,37.6),(69.95,38.1)))   # Pamir Oriental (Murghab): administração militar russa direta desde 1895
+BUK=cl('Emirate of Bukhara',1918).difference(PAME); KHI=faixa((58.45,43.75),(58.2,43.3),(58.0,42.75),(57.35,42.4),(57.25,41.95),(57.5,41.45),(58.2,41.12),(59.2,40.92),(60.4,40.77),(61.5,40.65),(62.1,40.64),(61.9,41.05),(61.35,41.2),(60.9,41.45),(60.55,41.75),(60.2,42.1),(59.75,42.45),(59.4,42.75),(59.2,43.1),(59.1,43.7))   # margem esquerda do Amu Dária, do Aral ao deserto, com os 62.200 km² que a república herdou em 1920; a forma da Cliopatria tem 385 mil km² e inclui Merv e Asgabate, que eram da Rússia
 corta('1900-1918',AC,BUK,'Emirado de Bukhara (protetorado russo)'); corta('1900-1918',AC,KHI,'Canato de Khiva (protetorado russo)')
 for y in ANOS:   # sem dono de Bukhara e Khiva fora da forma acima
     corta(y,AC,None,IR if y<1917 else RS,['Emirado de Bukhara (protetorado russo)','Canato de Khiva (protetorado russo)']); corta(y,AC,BUK,'Emirado de Bukhara (protetorado russo)'); corta(y,AC,KHI,'Canato de Khiva (protetorado russo)')
@@ -191,3 +193,6 @@ def forma_app(y):
     _ap[e['y0']]={n:pol(make_valid(unary_union([p.buffer(2e-4) for p in l if p.is_valid and p.area>0]))) for n,l in o.items()}; return _ap[e['y0']]
 for y in ANOS:
     for n_,g_ in forma_app(y).items(): corta(y,'COL PER BOL BRA ARG ECU VEN',g_,n_,['Colômbia','Peru','Bolívia','Brasil','Argentina','Equador','Venezuela'])
+# Distrito de Vryheid: do Transvaal até janeiro de 1903 (o OHM já o põe em Natal desde 1897)
+VRY=faixa((30.4,-27.3),(30.45,-27.9),(30.65,-28.1),(31.1,-28.15),(31.5,-27.85),(31.6,-27.3))
+for y in(1900,1901,1902): corta(y,'ZAF',VRY,next(n for n,g,_ in D[y]['ZAF'] if g.contains(Point(28.19,-25.75))),['Colônia de Natal'])
