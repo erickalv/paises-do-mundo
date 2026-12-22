@@ -1,10 +1,11 @@
 // Empacota a saída de monta.py para o app de teste (formato "PDMU", big-endian): formas com triângulos prontos,
 // lados firmes e lados incertos do contorno, em ordem (o tracejado é feito no desenho, seguindo de um lado para o outro).
-// Uso: node pack-tri.mjs FORMAS.json NOMES.json SAIDA.bin   (earcut: pasta node_modules de tools/ ou NODE_PATH)
+// Uso: node pack-tri.mjs FORMAS.json SAIDA.bin   (earcut: pasta node_modules de tools/ ou NODE_PATH)
 import fs from "node:fs";
 const { default: earcut, deviation } = await import(process.env.EARCUT ?? "earcut");
-const [inp, nomes, out] = process.argv.slice(2);
-const data = JSON.parse(fs.readFileSync(inp)), ent = JSON.parse(fs.readFileSync(nomes));
+const [inp, out, ...resto] = process.argv.slice(2);
+if (!out?.endsWith(".bin") || resto.length) throw new Error("uso: node pack-tri.mjs FORMAS.json SAIDA.bin");
+const data = JSON.parse(fs.readFileSync(inp));
 const parts = [];
 const num = (kind, v) => { const b = Buffer.alloc(kind === "u32" ? 4 : kind === "u8" ? 1 : 2); if (kind === "u32") b.writeUInt32BE(v); else if (kind === "u8") b.writeUInt8(v); else if (kind === "i16") b.writeInt16BE(v); else b.writeUInt16BE(v); parts.push(b); };
 const shorts = (a) => { const b = Buffer.alloc(a.length * 2); a.forEach((v, i) => b.writeInt16BE(Math.round(v), i * 2)); parts.push(b); };
@@ -35,8 +36,8 @@ parts.push(Buffer.from("PDMU")); num("u32", data.length);
 let ruim = 0;
 for (const s of data) {
   num("i16", s.y0); num("i16", s.y1); num("u8", s.c); tinta(s).forEach((v) => num("u8", v));
-  const ano = Math.floor((s.y0 + s.y1) / 2), nome = s.m ?? ent[s.e].nomes.find(([a, b]) => a <= ano && ano <= b)?.[2] ?? ent[s.e].pt;
-  const nb = Buffer.from(nome, "utf8"); num("u16", nb.length); parts.push(nb);
+  const nb = Buffer.from(s.m ? "m:" + s.m : s.e, "utf8");   // chave da ficha em hist2.json (rotulos.py)
+  num("u16", nb.length); parts.push(nb);
   const tris = [], firme = [], solta = [];
   s.p.forEach((poly, j) => {
     const flat = [], holes = [];
