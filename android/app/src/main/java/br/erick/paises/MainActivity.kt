@@ -144,7 +144,8 @@ class MainActivity : ComponentActivity() {
             val a = org.json.JSONArray(assets.open("events.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { HistEvent(withoutYear(it.getString("n"), it.getInt("y")), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"),
                 kind = it.optString("k"), wiki = it.optString("w").ifEmpty { null }, place = it.optString("pl").ifEmpty { null }, prio = it.optInt("p"),
-                day = it.optString("d").let { d -> if (d.length == 5) (d.substring(0, 2).toIntOrNull() ?: 0) * 100 + (d.substring(3).toIntOrNull() ?: 0) else 0 }) } }
+                day = it.optString("d").let { d -> if (d.length == 5) (d.substring(0, 2).toIntOrNull() ?: 0) * 100 + (d.substring(3).toIntOrNull() ?: 0) else 0 },
+                text = it.optString("t").ifEmpty { null }) } }
         } catch (_: Exception) { emptyList() }
         return Triple(data, cities + places, events)
     }
@@ -395,7 +396,11 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
                     modifier = Modifier.fillMaxWidth().height(if (e.kind == "lead") 230.dp else 170.dp).clip(RoundedCornerShape(14.dp)))
             }
             Spacer(Modifier.height(12.dp))
+            // the app is in Portuguese: an article that only exists in English gives the picture, not its text
+            val english = e.wiki != null && !e.wiki.startsWith("pt:")
             when {
+                e.text != null -> Text(e.text, color = Ink, fontSize = Type.body, lineHeight = 21.sp)
+                english -> Text("O artigo da Wikipedia sobre este assunto só existe em inglês.", color = Muted, fontSize = Type.note)
                 sum != null -> Text(sum!!.extract, color = Ink, fontSize = Type.body, lineHeight = 21.sp)
                 failed -> Text(if (e.wiki == null) if (e.kind == "lead") "Sem artigo da Wikipedia ligado a esta pessoa." else "Sem artigo da Wikipedia para este evento." else "Não foi possível carregar o resumo da Wikipedia (sem internet?).", color = Muted, fontSize = Type.note)
                 else -> Text("Carregando resumo da Wikipedia…", color = Muted, fontSize = Type.note)
@@ -404,7 +409,7 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
             // the button stays in view: the summary above scrolls, it does not
             if (url != null) {
                 Spacer(Modifier.height(12.dp))
-                ActionButton("Ler na Wikipedia", primary = false, modifier = Modifier.fillMaxWidth()) {
+                ActionButton(if (e.wiki?.startsWith("pt:") == false) "Ler na Wikipedia (em inglês)" else "Ler na Wikipedia", primary = false, modifier = Modifier.fillMaxWidth()) {
                     try { ctx.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW, android.net.Uri.parse(url))) } catch (_: Exception) {}
                 }
             }

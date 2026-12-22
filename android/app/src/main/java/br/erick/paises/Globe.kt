@@ -127,10 +127,12 @@ class HistEvent(
     val day: Int = 0,
     /** it is of the very year on the ruler (on a stop of many years every event is [recent], but none of them is this) */
     val chosen: Boolean = false,
+    /** summary in Portuguese, written from the article, for one that exists only in English (null = the article's own) */
+    val text: String? = null,
 ) {
     /** how much it weighs on the globe: its reach (Wikipedias), twice in the chosen year when it is of international reach (p >= 25); a national landmark (p 18-24) never gets that boost, so it shows only from Muitos on (or zoomed in), half for a birth or death */
     val score get() = prio * (if (chosen && prio >= NATIONAL_PRIO) 2.0 else 1.0) / (if (kind == "pes") 2 else 1)
-    fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
+    fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen, text)
 }
 
 /** below this reach (Wikipedias) an event is national or regional: shown from "Muitos" on, at any zoom (the one that decides the boost of the chosen year and the room for its text too) */

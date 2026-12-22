@@ -762,7 +762,7 @@
 "lat": 31.042,
 "lon": 32.545,
 "k": "mil",
-"w": "en:Battle of Pelusium",
+"w": "pt:Batalha de Pelúsio (525 a.C.)",
 "p": 24
 },
 {
@@ -1279,7 +1279,7 @@
 "lat": 40.849,
 "lon": 14.054,
 "k": "mil",
-"w": "en:Battle of Mount Gaurus",
+"w": "pt:Batalha de Monte Gauro",
 "p": 14
 },
 {
@@ -1662,7 +1662,7 @@
 "lat": 40.22,
 "lon": 16.67,
 "k": "mil",
-"w": "en:Battle of Heraclea",
+"w": "pt:Batalha de Heracleia",
 "p": 31
 },
 {
@@ -1671,7 +1671,7 @@
 "lat": 41.216,
 "lon": 15.558,
 "k": "mil",
-"w": "en:Battle of Asculum",
+"w": "pt:Batalha de Ásculo",
 "p": 29
 },
 {
@@ -2043,7 +2043,7 @@
 "lat": 38.007,
 "lon": -3.119,
 "k": "mil",
-"w": "en:Battle of Baecula",
+"w": "pt:Batalha de Bécula",
 "p": 24
 },
 {
@@ -2821,7 +2821,7 @@
 "lat": 37.55,
 "lon": -4.85,
 "k": "mil",
-"w": "en:Battle of Munda",
+"w": "pt:Batalha de Munda",
 "p": 32
 },
 {
@@ -3521,7 +3521,7 @@
 "lat": 43.833,
 "lon": 13.017,
 "k": "mil",
-"w": "en:Battle of Fano",
+"w": "pt:Batalha de Fano",
 "p": 15
 },
 {
@@ -3854,7 +3854,7 @@
 "lat": 44.7,
 "lon": 7.85,
 "k": "mil",
-"w": "en:Battle of Pollentia",
+"w": "pt:Batalha de Pollentia",
 "p": 15
 },
 {
@@ -3919,7 +3919,7 @@
 "lat": 39.339,
 "lon": 45.057,
 "k": "mil",
-"w": "en:Battle of Avarayr",
+"w": "pt:Batalha de Avarair",
 "p": 31
 },
 {
@@ -3928,7 +3928,7 @@
 "lat": 41.99,
 "lon": -5.707,
 "k": "mil",
-"w": "en:Battle of Órbigo (456)",
+"w": "pt:Batalha de Órbigo",
 "p": 13
 },
 {
@@ -5135,7 +5135,7 @@
 "lat": 36.6,
 "lon": -6.217,
 "k": "mil",
-"w": "en:Battle of Guadalete",
+"w": "pt:Batalha de Guadalete",
 "p": 44
 },
 {
@@ -6906,7 +6906,7 @@
 "lat": 36.179,
 "lon": 36.719,
 "k": "mil",
-"w": "en:Battle of Azaz (1125)",
+"w": "pt:Batalha de Azaz",
 "p": 22
 },
 {
@@ -8172,7 +8172,7 @@
 "lat": 40.817,
 "lon": 21.567,
 "k": "mil",
-"w": "en:Battle of Pelagonia",
+"w": "pt:Batalha de Pelagônia",
 "p": 24
 },
 {
@@ -8439,7 +8439,7 @@
 "lat": 38.12,
 "lon": 13.36,
 "k": "mil",
-"w": "en:Sicilian Vespers",
+"w": "pt:Vésperas sicilianas",
 "p": 22,
 "d": "03-30"
 },
@@ -9274,7 +9274,7 @@
 "lat": 46.167,
 "lon": -1.15,
 "k": "mil",
-"w": "en:Battle of La Rochelle",
+"w": "pt:Batalha de La Rochelle",
 "p": 20
 },
 {
@@ -10018,7 +10018,7 @@
 "lat": 53.7,
 "lon": 17.567,
 "k": "mil",
-"w": "en:Battle of Chojnice (1454)",
+"w": "pt:Batalha de Chojnice",
 "p": 11
 },
 {
@@ -10939,7 +10939,7 @@
 "lat": 51.356,
 "lon": 11.101,
 "k": "mil",
-"w": "en:Battle of Frankenhausen",
+"w": "pt:Batalha de Frankenhausen",
 "p": 15
 },
 {
@@ -10968,7 +10968,7 @@
 "lat": 29.39,
 "lon": 76.97,
 "k": "mil",
-"w": "en:First Battle of Panipat",
+"w": "pt:Primeira batalha de Panipate",
 "p": 22,
 "d": "04-21"
 },
@@ -11340,7 +11340,7 @@
 "lat": 48.675,
 "lon": 1.389,
 "k": "mil",
-"w": "en:Battle of Dreux",
+"w": "pt:Batalha de Dreux",
 "p": 17
 },
 {
@@ -11554,7 +11554,7 @@
 "lat": 50.55,
 "lon": 4.75,
 "k": "mil",
-"w": "en:Battle of Gembloux (1578)",
+"w": "pt:Batalha de Gembloux (1578)",
 "p": 12
 },
 {
@@ -12110,7 +12110,7 @@
 "lat": 48.678,
 "lon": 10.912,
 "k": "mil",
-"w": "en:Battle of Rain",
+"w": "pt:Batalha de Rain",
 "p": 20
 },
 {
@@ -12320,7 +12320,7 @@
 "lat": 49.919,
 "lon": 4.528,
 "k": "mil",
-"w": "en:Battle of Rocroi",
+"w": "pt:Batalha de Rocroi",
 "p": 34
 },
 {
@@ -12465,7 +12465,7 @@
 "lat": 48.4,
 "lon": 10.597,
 "k": "mil",
-"w": "en:Battle of Zusmarshausen",
+"w": "pt:Batalha de Zusmarshausen",
 "p": 14
 },
 {
@@ -12941,7 +12941,7 @@
 "lat": 56.449,
 "lon": 16.672,
 "k": "mil",
-"w": "en:Battle of Öland",
+"w": "pt:Batalha de Öland",
 "p": 17
 },
 {
@@ -13291,7 +13291,7 @@
 "lat": 45.137,
 "lon": 11.395,
 "k": "mil",
-"w": "en:Battle of Carpi",
+"w": "pt:Batalha de Carpi",
 "p": 20
 },
 {
@@ -14026,7 +14026,7 @@
 "lat": 50.569,
 "lon": 3.475,
 "k": "mil",
-"w": "en:Battle of Fontenoy",
+"w": "pt:Batalha de Fontenoy",
 "p": 32
 },
 {
@@ -14066,7 +14066,7 @@
 "lat": 45.063,
 "lon": 9.693,
 "k": "mil",
-"w": "en:Battle of Piacenza",
+"w": "pt:Batalha de Placência (1746)",
 "p": 14
 },
 {
@@ -14179,7 +14179,7 @@
 "lat": 43.415,
 "lon": -73.707,
 "k": "mil",
-"w": "en:Battle of Lake George",
+"w": "pt:Batalha do lago George",
 "p": 17
 },
 {
@@ -14267,7 +14267,7 @@
 "lat": 51.269,
 "lon": 11.894,
 "k": "mil",
-"w": "en:Battle of Rossbach",
+"w": "pt:Batalha de Rossbach",
 "p": 31
 },
 {
@@ -14418,7 +14418,7 @@
 "lat": 46.8,
 "lon": -71.22,
 "k": "mil",
-"w": "en:Battle of the Plains of Abraham",
+"w": "pt:Batalha das Planícies de Abraão",
 "p": 22,
 "d": "09-13"
 },
@@ -15014,7 +15014,7 @@
 "lat": 42.045,
 "lon": -76.733,
 "k": "mil",
-"w": "en:Battle of Newtown",
+"w": "pt:Batalha de Newtown",
 "p": 9
 },
 {
@@ -15649,7 +15649,7 @@
 "lat": 49.038,
 "lon": 7.947,
 "k": "mil",
-"w": "en:First Battle of Wissembourg",
+"w": "pt:Primeira Batalha de Wissembourg (1793)",
 "p": 8
 },
 {
@@ -15910,7 +15910,7 @@
 "lat": 52.75,
 "lon": 4.2,
 "k": "mil",
-"w": "en:Battle of Camperdown",
+"w": "pt:Batalha de Camperdown",
 "p": 17
 },
 {
@@ -16100,7 +16100,7 @@
 "lat": 48.16,
 "lon": 11.998,
 "k": "mil",
-"w": "en:Battle of Hohenlinden",
+"w": "pt:Batalha de Hohenlinden",
 "p": 29
 },
 {
@@ -16140,7 +16140,7 @@
 "lat": 55.703,
 "lon": 12.613,
 "k": "mil",
-"w": "en:Battle of Copenhagen (1801)",
+"w": "pt:Batalha de Copenhaga",
 "p": 32
 },
 {
@@ -16226,7 +16226,7 @@
 "lat": 29.95,
 "lon": -90.07,
 "k": "dip",
-"w": "en:Louisiana Purchase",
+"w": "pt:Compra da Luisiana",
 "p": 22,
 "d": "04-30"
 },
@@ -16735,7 +16735,7 @@
 "lat": 45.967,
 "lon": 12.5,
 "k": "mil",
-"w": "en:Battle of Sacile",
+"w": "pt:Batalha de Sacile",
 "p": 14
 },
 {
@@ -16744,7 +16744,7 @@
 "lat": 52.149,
 "lon": 20.915,
 "k": "mil",
-"w": "en:Battle of Raszyn (1809)",
+"w": "pt:Batalha de Raszyn",
 "p": 17
 },
 {
@@ -16771,7 +16771,7 @@
 "lat": 43.333,
 "lon": -8.412,
 "k": "mil",
-"w": "en:Battle of Corunna",
+"w": "pt:Batalha da Corunha",
 "p": 20
 },
 {
@@ -16780,7 +16780,7 @@
 "lat": 48.303,
 "lon": 14.291,
 "k": "mil",
-"w": "en:Battle of Ebelsberg",
+"w": "pt:Batalha de Ebelsberg",
 "p": 11
 },
 {
@@ -17054,7 +17054,7 @@
 "lat": 40.889,
 "lon": -5.625,
 "k": "mil",
-"w": "en:Battle of Salamanca",
+"w": "pt:Batalha de Salamanca",
 "p": 26
 },
 {
@@ -17256,7 +17256,7 @@
 "lat": 40.4,
 "lon": 46.6,
 "k": "dip",
-"w": "en:Treaty of Gulistan",
+"w": "pt:Tratado do Gulistão",
 "p": 22,
 "d": "10-24"
 },
@@ -17468,7 +17468,7 @@
 "lat": 48.86,
 "lon": 2.35,
 "k": "pol",
-"w": "en:Hundred Days",
+"w": "pt:Governo dos Cem Dias",
 "p": 22,
 "d": "03-20"
 },
@@ -19276,7 +19276,7 @@
 "lat": -37.56,
 "lon": 143.86,
 "k": "mil",
-"w": "en:Eureka Rebellion",
+"w": "pt:Eureka Stockade",
 "p": 22,
 "d": "12-03"
 },
@@ -19286,7 +19286,7 @@
 "lat": 17.09,
 "lon": -99.22,
 "k": "pol",
-"w": "en:Plan of Ayutla",
+"w": "pt:Plano de Ayutla",
 "p": 22,
 "d": "03-01"
 },
@@ -20085,7 +20085,7 @@
 "lat": 39.82,
 "lon": -77.23,
 "k": "mil",
-"w": "en:Battle of Gettysburg",
+"w": "pt:Batalha de Gettysburg",
 "p": 22,
 "d": "07-01"
 },
@@ -20363,7 +20363,7 @@
 "lat": 17.88,
 "lon": -76.4,
 "k": "mil",
-"w": "en:Morant Bay rebellion",
+"w": "pt:Revolta de Morant Bay",
 "p": 22,
 "d": "10-11"
 },
@@ -20572,7 +20572,7 @@
 "lat": 35.716,
 "lon": 139.774,
 "k": "mil",
-"w": "en:Battle of Ueno",
+"w": "pt:Batalha de Ueno",
 "p": 17
 },
 {
@@ -20667,7 +20667,7 @@
 "lat": 11.6,
 "lon": 39.2,
 "k": "mil",
-"w": "en:Battle of Magdala",
+"w": "pt:Batalha de Magdala",
 "p": 22,
 "d": "04-13"
 },
@@ -21176,7 +21176,7 @@
 "lat": -28.35,
 "lon": 30.65,
 "k": "mil",
-"w": "en:Battle of Isandlwana",
+"w": "pt:Batalha de Isandhlwana",
 "p": 22,
 "d": "01-22"
 },
@@ -21186,7 +21186,7 @@
 "lat": 34.2,
 "lon": 70.2,
 "k": "dip",
-"w": "en:Treaty of Gandamak",
+"w": "pt:Tratado de Gandamak",
 "p": 22,
 "d": "05-26"
 },
@@ -21256,7 +21256,7 @@
 "lat": 31.6,
 "lon": 65.1,
 "k": "mil",
-"w": "en:Battle of Maiwand",
+"w": "pt:Batalha de Maiwand",
 "p": 22,
 "d": "07-27"
 },
@@ -21768,7 +21768,7 @@
 "lat": 39.033,
 "lon": 125.75,
 "k": "mil",
-"w": "en:Battle of Pyongyang (1894)",
+"w": "pt:Batalha de Pyongyang",
 "p": 21
 },
 {
@@ -22213,7 +22213,7 @@
 "lat": 7.1,
 "lon": -73.12,
 "k": "mil",
-"w": "en:Thousand Days' War",
+"w": "pt:Guerra dos Mil Dias",
 "p": 22,
 "d": "10-17"
 },
@@ -22603,7 +22603,7 @@
 "lat": 59.913,
 "lon": 10.752,
 "k": "pol",
-"w": "en:Dissolution of the union between Norway and Sweden",
+"w": "pt:Dissolução da união entre Noruega e Suécia em 1905",
 "p": 22,
 "d": "06-07"
 },
@@ -23339,7 +23339,7 @@
 "lat": 54.724,
 "lon": 2.769,
 "k": "mil",
-"w": "en:Battle of Dogger Bank (1915)",
+"w": "pt:Batalha de Dogger Bank (1915)",
 "p": 27
 },
 {
@@ -23396,7 +23396,7 @@
 "lat": 41.01,
 "lon": 28.98,
 "k": "soc",
-"w": "en:Armenian genocide",
+"w": "pt:Genocídio armênio",
 "p": 22,
 "d": "04-24"
 },
@@ -23586,7 +23586,7 @@
 "lat": 51.5,
 "lon": -0.13,
 "k": "dip",
-"w": "en:Sykes–Picot Agreement",
+"w": "pt:Acordo Sykes-Picot",
 "p": 22,
 "d": "05-16"
 },
@@ -24463,7 +24463,7 @@
 "lat": 48.82,
 "lon": 2.21,
 "k": "dip",
-"w": "en:Treaty of Sèvres",
+"w": "pt:Tratado de Sèvres",
 "p": 22,
 "d": "08-10"
 },
@@ -24758,7 +24758,7 @@
 "lat": 53.35,
 "lon": -6.26,
 "k": "pol",
-"w": "en:Irish Free State",
+"w": "pt:Estado Livre Irlandês",
 "p": 22,
 "d": "12-06"
 },
@@ -25152,7 +25152,7 @@
 "lat": 20.67,
 "lon": -103.35,
 "k": "mil",
-"w": "en:Cristero War",
+"w": "pt:Guerra Cristera",
 "p": 22,
 "d": "08-03"
 },
@@ -25650,7 +25650,7 @@
 "lat": 13.75,
 "lon": 100.5,
 "k": "pol",
-"w": "en:Siamese revolution of 1932",
+"w": "pt:Revolução Siamesa de 1932",
 "p": 22,
 "d": "06-24"
 },
@@ -26310,7 +26310,7 @@
 "lat": 28.2,
 "lon": 112.967,
 "k": "mil",
-"w": "en:Battle of Changsha (1939)",
+"w": "pt:Batalha de Changsha (1939)",
 "p": 18
 },
 {
@@ -26807,7 +26807,7 @@
 "lat": 36.75,
 "lon": 10.75,
 "k": "mil",
-"w": "en:Battle of Cape Bon (1941)",
+"w": "pt:Batalha do Cabo Bon (1941)",
 "p": 16
 },
 {
@@ -27070,7 +27070,7 @@
 "lat": 28.2,
 "lon": 112.967,
 "k": "mil",
-"w": "en:Battle of Changsha (1941–1942)",
+"w": "pt:Batalha de Changsha (1941–1942)",
 "p": 17
 },
 {
@@ -27079,7 +27079,7 @@
 "lat": 14.667,
 "lon": 120.417,
 "k": "mil",
-"w": "en:Battle of Corregidor",
+"w": "pt:Batalha de Corregidor",
 "p": 19
 },
 {
@@ -28602,7 +28602,7 @@
 "lat": 37.567,
 "lon": 126.978,
 "k": "pol",
-"w": "en:History of South Korea",
+"w": "pt:História da Coreia do Sul",
 "p": 22,
 "d": "08-15"
 },
@@ -28622,7 +28622,7 @@
 "lat": 4.71,
 "lon": -74.07,
 "k": "soc",
-"w": "en:Bogotazo",
+"w": "pt:Bogotazo",
 "p": 22,
 "d": "04-09"
 },
@@ -28632,7 +28632,7 @@
 "lat": 31.77,
 "lon": 35.21,
 "k": "soc",
-"w": "en:Nakba",
+"w": "pt:Nakba",
 "p": 22,
 "d": "05-14"
 },
@@ -28881,7 +28881,7 @@
 "lat": -1.286,
 "lon": 36.82,
 "k": "mil",
-"w": "en:Mau Mau rebellion",
+"w": "pt:Revolta dos Mau-Mau",
 "p": 22,
 "d": "10-20"
 },
@@ -29093,7 +29093,7 @@
 "lat": 36.75,
 "lon": 3.06,
 "k": "mil",
-"w": "en:Algerian War",
+"w": "pt:Guerra de Independência Argelina",
 "p": 22,
 "d": "11-01"
 },
@@ -29835,7 +29835,7 @@
 "lat": 52.53,
 "lon": 13.39,
 "k": "pol",
-"w": "en:Berlin Wall",
+"w": "pt:Muro de Berlim",
 "p": 22,
 "d": "08-13"
 },
@@ -30323,7 +30323,7 @@
 "lat": 32.41,
 "lon": -87.02,
 "k": "soc",
-"w": "en:Selma to Montgomery marches",
+"w": "pt:Marchas de Selma a Montgomery",
 "p": 22,
 "d": "03-07"
 },
@@ -30424,7 +30424,7 @@
 "lat": 39.9,
 "lon": 116.4,
 "k": "soc",
-"w": "en:Cultural Revolution",
+"w": "pt:Revolução Cultural Chinesa",
 "p": 22,
 "d": "05-16"
 },
@@ -31421,7 +31421,7 @@
 "lat": 11.562,
 "lon": 104.916,
 "k": "pol",
-"w": "en:Fall of Phnom Penh",
+"w": "pt:Queda de Phnom Penh",
 "p": 22,
 "d": "04-17"
 },
@@ -31772,7 +31772,7 @@
 "lat": 21.42,
 "lon": 39.83,
 "k": "mil",
-"w": "en:Grand Mosque seizure",
+"w": "pt:Tomada da Grande Mesquita",
 "p": 22,
 "d": "11-20"
 },
@@ -31782,7 +31782,7 @@
 "lat": 35.7,
 "lon": 51.42,
 "k": "dip",
-"w": "en:Iran hostage crisis",
+"w": "pt:Crise dos reféns americanos no Irã",
 "p": 22,
 "d": "11-04"
 },
@@ -32031,7 +32031,7 @@
 "lat": 6.93,
 "lon": 79.85,
 "k": "soc",
-"w": "en:Black July",
+"w": "pt:Julho Negro",
 "p": 22,
 "d": "07-23"
 },
@@ -32367,7 +32367,7 @@
 "lat": 39.8,
 "lon": 46.75,
 "k": "mil",
-"w": "en:First Nagorno-Karabakh War",
+"w": "pt:Guerra do Alto Carabaque (1988–1994)",
 "p": 22,
 "d": "02-20"
 },
@@ -32510,7 +32510,7 @@
 "lat": 54.69,
 "lon": 25.28,
 "k": "soc",
-"w": "en:Baltic Way",
+"w": "pt:Cadeia Báltica",
 "p": 22,
 "d": "08-23"
 },
@@ -32621,7 +32621,7 @@
 "lat": -33.73,
 "lon": 18.97,
 "k": "pol",
-"w": "en:Nelson Mandela",
+"w": "pt:Nelson Mandela",
 "p": 22,
 "d": "02-11"
 },
@@ -33099,7 +33099,7 @@
 "lat": 50.088,
 "lon": 14.42,
 "k": "pol",
-"w": "en:Dissolution of Czechoslovakia",
+"w": "pt:Dissolução da Checoslováquia",
 "p": 22,
 "d": "01-01"
 },
@@ -33203,7 +33203,7 @@
 "lat": 16.74,
 "lon": -92.64,
 "k": "mil",
-"w": "en:Zapatista Army of National Liberation",
+"w": "pt:Exército Zapatista de Libertação Nacional",
 "p": 22,
 "d": "01-01"
 },
@@ -33986,7 +33986,7 @@
 "lat": 3.3,
 "lon": 95.98,
 "k": "dis",
-"w": "en:2004 Indian Ocean earthquake and tsunami",
+"w": "pt:Sismo e tsunâmi do oceano Índico de 2004",
 "p": 22,
 "d": "12-26"
 },
@@ -34097,7 +34097,7 @@
 "lat": 33.89,
 "lon": 35.5,
 "k": "pol",
-"w": "en:Cedar Revolution",
+"w": "pt:Revolução dos Cedros",
 "p": 22,
 "d": "03-14"
 },
@@ -34899,7 +34899,7 @@
 "lat": 32.62,
 "lon": 36.1,
 "k": "mil",
-"w": "en:Syrian civil war",
+"w": "pt:Guerra Civil Síria",
 "p": 22,
 "d": "03-15"
 },
@@ -37138,7 +37138,7 @@
 "lat": 34.53,
 "lon": 69.17,
 "k": "pol",
-"w": "en:Fall of Kabul (2021)",
+"w": "pt:Queda de Cabul (2021)",
 "p": 22,
 "d": "08-15"
 },
