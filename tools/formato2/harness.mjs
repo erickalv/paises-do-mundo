@@ -1,5 +1,5 @@
 // Harness WebGL2 do piloto: extrai os shaders de GlobeRenderer.kt e desenha o hist2.bin (PDMU, pack-tri.mjs).
-// node harness.mjs hist2.bin GlobeRenderer.kt PASTA ANO[@lon,lat,raio] ...
+// node harness.mjs hist2.bin GlobeRenderer.kt PASTA ANO[@lon,lat,raio] ...   (raio em pixels; D = densidade da tela, 2.75 no Xiaomi)
 import fs from "node:fs";
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
@@ -15,8 +15,10 @@ const b = fs.readFileSync(dataPath); let o = 8; if (b.toString("latin1", 0, 4) !
 const xyz = (lo, la) => { const a = lo / 100 * Math.PI / 180, c = la / 100 * Math.PI / 180; return [Math.cos(c) * Math.sin(a), Math.sin(c), Math.cos(c) * Math.cos(a)]; };
 const u32 = () => { o += 4; return b.readUInt32BE(o - 4); }, i16 = () => { o += 2; return b.readInt16BE(o - 2); }, u8 = () => b[o++];
 const shorts = () => Array.from({ length: u32() * 2 }, i16);
-const quads = (v) => { const out = []; for (let i = 0; i < v.length; i += 4) { const A = xyz(v[i], v[i + 1]), B = xyz(v[i + 2], v[i + 3]);
-  for (const [end, side] of [[0, -1], [0, 1], [1, 1], [0, -1], [1, 1], [1, -1]]) out.push(...A, ...B, end, side, 0, 0); } return out; };
+const D = +(process.env.D ?? 2);
+const quads = (v) => { const out = []; let run = 0; for (let i = 0; i < v.length; i += 4) { if (i && (v[i] !== v[i - 2] || v[i + 1] !== v[i - 1])) run = 0;
+  const de = Math.round(run), ate = Math.round(run += Math.hypot((v[i + 2] - v[i]) * Math.cos(v[i + 1] / 100 * Math.PI / 180), v[i + 3] - v[i + 1])); const A = xyz(v[i], v[i + 1]), B = xyz(v[i + 2], v[i + 3]);
+  for (const [end, side] of [[0, -1], [0, 1], [1, 1], [0, -1], [1, 1], [1, -1]]) out.push(...A, ...B, end, side, de, ate); } return out; };
 const shapes = Array.from({ length: b.readUInt32BE(4) }, () => {
   const y0 = i16(), y1 = i16(), c = u8(), rgb = [u8() / 255, u8() / 255, u8() / 255], ln = b.readUInt16BE(o); o += 2; const n = b.toString("utf8", o, o + ln); o += ln;
   const f = shorts(), a = shorts(), l = shorts(); return { y0, y1, c, rgb, n, f, a, l };
@@ -29,7 +31,7 @@ await page.setContent("<body style='margin:0'><canvas id=c width=900 height=800>
 for (const spec of years) {
   const [ys, cam] = spec.split("@"), y = +ys, [clon, clat, raio] = cam ? cam.split(",").map(Number) : [15, 52, 1150];
   const act = shapes.filter(s => s.y0 <= y && y <= s.y1).map(s => ({ rgb: s.rgb, fill: s.f, line: quads(s.a), solta: quads(s.l) }));
-  const ms = await page.evaluate(([S, act, clon, clat, raio]) => {
+  const ms = await page.evaluate(([S, act, clon, clat, raio, D]) => {
     const gl = document.getElementById("c").getContext("webgl2", { antialias: true, preserveDrawingBuffer: true });
     const prog = (v, f) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]]) { const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh); if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(sh); gl.attachShader(p, sh); } gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw gl.getProgramInfoLog(p); return p; };
     const fp = prog(S.VF, S.FF), lp = prog(S.VL, S.FL);
@@ -49,19 +51,19 @@ for (const spec of years) {
       buf(s.fill); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 8, 0);
       for (let i = 1; i < 5; i++) gl.disableVertexAttribArray(i);
       gl.drawArrays(gl.TRIANGLES, 0, s.fill.length / 2);
-      for (const [seg, w] of [[s.line, 1.4], [s.solta, 1.4 * 1.3]]) {
+      for (const [seg, w, modo, traco, cor] of [[s.line, .6 * D, 1, 0], [s.solta, 1.6 * D, 1, 0, s.rgb], [s.solta, .6 * 1.3 * D, 2, 4 * D]]) {
         if (!seg.length) continue;
         set(lp); buf(seg);
         for (const [i, n, o] of [[0, 3, 0], [1, 3, 12], [2, 1, 24], [3, 1, 28], [4, 2, 32]]) { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, gl.FLOAT, false, 40, o); }
-        gl.uniform4f(gl.getUniformLocation(lp, "uColor"), 0, 0, 0, .75);
-        gl.uniform1f(gl.getUniformLocation(lp, "uWidth"), w); gl.uniform1f(gl.getUniformLocation(lp, "uDash"), 0);
-        gl.uniform1i(gl.getUniformLocation(lp, "uAlways"), 1); gl.uniform1i(gl.getUniformLocation(lp, "uSoft"), 0);
+        gl.uniform4f(gl.getUniformLocation(lp, "uColor"), ...(cor ? [...cor, 1] : [0, 0, 0, .75]));
+        gl.uniform1f(gl.getUniformLocation(lp, "uWidth"), w); gl.uniform1f(gl.getUniformLocation(lp, "uDash"), traco);
+        gl.uniform1i(gl.getUniformLocation(lp, "uAlways"), modo); gl.uniform1i(gl.getUniformLocation(lp, "uSoft"), 0);
         gl.drawArrays(gl.TRIANGLES, 0, seg.length / 10);
       }
     }
     gl.finish();
     return performance.now() - t0;
-  }, [S, act, clon, clat, raio]);
+  }, [S, act, clon, clat, raio, D]);
   await page.screenshot({ path: `${outDir}/webgl-${spec.replace(/[^\w.-]+/g, "_")}.png` });
   console.log(spec, "formas", act.length, "desenho(ms, swiftshader)", ms.toFixed(0));
 }

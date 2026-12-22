@@ -1,11 +1,10 @@
 // Empacota a saída de monta.py para o app de teste (formato "PDMU", big-endian): formas com triângulos prontos,
-// lados firmes e traços da linha solta já cortados (o tracejado por textura quase não aparecia no celular).
+// lados firmes e lados incertos do contorno, em ordem (o tracejado é feito no desenho, seguindo de um lado para o outro).
 // Uso: node pack-tri.mjs FORMAS.json NOMES.json SAIDA.bin   (earcut: pasta node_modules de tools/ ou NODE_PATH)
 import fs from "node:fs";
 const { default: earcut, deviation } = await import(process.env.EARCUT ?? "earcut");
 const [inp, nomes, out] = process.argv.slice(2);
 const data = JSON.parse(fs.readFileSync(inp)), ent = JSON.parse(fs.readFileSync(nomes));
-const TRACO = 28, VAO = 20; // 1/100 de grau
 const parts = [];
 const num = (kind, v) => { const b = Buffer.alloc(kind === "u32" ? 4 : kind === "u8" ? 1 : 2); if (kind === "u32") b.writeUInt32BE(v); else if (kind === "u8") b.writeUInt8(v); else if (kind === "i16") b.writeInt16BE(v); else b.writeUInt16BE(v); parts.push(b); };
 const shorts = (a) => { const b = Buffer.alloc(a.length * 2); a.forEach((v, i) => b.writeInt16BE(Math.round(v), i * 2)); parts.push(b); };
@@ -22,19 +21,12 @@ const tri = (a, b, c, o, d = 0) => {
   o.push(...a, ...b, ...c);
 };
 const cor = (n, c) => { let h = 7; for (const ch of n) h = (h * 131 + ch.charCodeAt(0)) >>> 0; const base = [h, h >>> 8, h >>> 16].map((x) => ((x & 255) / 255) * 0.55 + 0.35); return (c === 2 ? base : base.map((v) => v * 0.5 + 0.5)).map((v) => Math.round(v * 255)); };
-/** separa o anel em lados firmes e traços da linha solta; k = índices em que a linha troca */
+/** separa o anel em lados firmes e incertos; k = índices em que a linha troca */
 export function lados(r, k, firme, solta) {
-  const troca = new Set(k); let s = false, acc = 0;
+  const troca = new Set(k); let s = false;
   for (let i = 0; i + 1 < r.length; i++) {
-    if (troca.has(i)) { s = !s; acc = 0; }
-    const [a, b] = [r[i], r[i + 1]];
-    if (!s) { firme.push(...a, ...b); continue; }
-    const cl = Math.cos((a[1] / 100) * Math.PI / 180), L = Math.hypot((b[0] - a[0]) * cl, b[1] - a[1]); let t = 0;
-    while (t < L - 1e-6) {
-      const fase = acc % (TRACO + VAO), on = fase < TRACO, n = Math.max(Math.min(L - t, on ? TRACO - fase : TRACO + VAO - fase), 1e-3);
-      if (on) solta.push(a[0] + (b[0] - a[0]) * t / L, a[1] + (b[1] - a[1]) * t / L, a[0] + (b[0] - a[0]) * (t + n) / L, a[1] + (b[1] - a[1]) * (t + n) / L);
-      t += n; acc += n;
-    }
+    if (troca.has(i)) s = !s;
+    (s ? solta : firme).push(...r[i], ...r[i + 1]);
   }
 }
 parts.push(Buffer.from("PDMU")); num("u32", data.length);
