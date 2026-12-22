@@ -1,0 +1,1446 @@
+Abadia Principesca de Kempten <- Eleitorado da Baviera: 2 anos 1800-1801 max 1082
+Abadia de São Brás <- Eleitorado de Baden: 3 anos 1803-1805 max 417
+Abadia de São Brás <- Margraviato de Baden: 3 anos 1800-1802 max 417
+Abissínia <- Sultanato Funje: 15 anos 1800-1814 max 713
+Abissínia <- fora: 15 anos 1800-1814 max 24942
+Alta Luisiana (administração espanhola) <- Dakotas (santees): 1 anos 1803-1803 max 15374
+Alta Luisiana (administração espanhola) <- Estados Unidos: 1 anos 1803-1803 max 398
+Alta Luisiana (administração espanhola) <- Illinois (illiniwek): 1 anos 1803-1803 max 34395
+Alta Luisiana (administração espanhola) <- Iowa: 1 anos 1803-1803 max 74341
+Alta Luisiana (administração espanhola) <- Nakotas (yanktons): 1 anos 1803-1803 max 30642
+Alta Luisiana (administração espanhola) <- Osages: 1 anos 1803-1803 max 120317
+Alta Luisiana (administração espanhola) <- Povos indígenas: 1 anos 1803-1803 max 3577
+Alta Luisiana (administração espanhola) <- Quapaw: 1 anos 1803-1803 max 13017
+Alta Luisiana (administração espanhola) <- Shoshones: 1 anos 1803-1803 max 72783
+Alto Canadá (britânico) <- Estados Unidos: 12 anos 1800-1811 max 2658
+Alto Canadá (britânico) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 2658
+Alto Canadá (britânico) <- Menomini: 5 anos 1800-1804 max 85
+Alto Canadá (britânico) <- Povos indígenas: 5 anos 1800-1804 max 809
+Alto Canadá (britânico) <- fora: 15 anos 1800-1814 max 395115
+Alto Peru (realistas) <- Capitania-Geral do Chile (Espanha): 1 anos 1814-1814 max 223
+Alto Peru (realistas) <- Chile (Pátria Velha): 3 anos 1811-1813 max 223
+Alto Peru (realistas) <- Estado do Brasil (Portugal; sede da corte): 4 anos 1811-1814 max 476
+Alto Peru (realistas) <- Províncias Unidas do Rio da Prata: 4 anos 1811-1814 max 63346
+Amirados do Sind (Talpur) <- fora: 15 anos 1800-1814 max 13835
+Amirados do Sind (Talpur) <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 678
+América Russa <- Estados Unidos: 11 anos 1801-1811 max 63
+América Russa <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 63
+América Russa <- Eyaq: 5 anos 1800-1804 max 18897
+América Russa <- Nova Caledônia (postos de peles britânicos): 10 anos 1805-1814 max 16774
+América Russa <- fora: 10 anos 1805-1814 max 2124
+Anapa (ocupação russa) <- Império Russo: 3 anos 1809-1811 max 176
+Andorra <- Império Francês: 2 anos 1812-1813 max 365
+Anggamudi <- Povos aborígenes: 15 anos 1800-1814 max 243
+Antakarinja <- Arrernte: 15 anos 1800-1814 max 110
+Antakarinja <- Luritja: 15 anos 1800-1814 max 111
+Antakarinja <- Yankuntjatjara: 15 anos 1800-1814 max 110
+Antigo Bispado da Basileia (governo-geral aliado) <- Suíça: 2 anos 1813-1814 max 1512
+Arabana <- Wangkangurru: 15 anos 1800-1814 max 440
+Arapaho <- Shoshones: 15 anos 1800-1814 max 644
+Aroostook e Madawaska (disputados por Estados Unidos e Reino Unido) <- Estados Unidos: 12 anos 1800-1811 max 11784
+Aroostook e Madawaska (disputados por Estados Unidos e Reino Unido) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 11784
+Aroostook e Madawaska (disputados por Estados Unidos e Reino Unido) <- Nova Brunswick: 15 anos 1800-1814 max 168
+Aroostook e Madawaska (disputados por Estados Unidos e Reino Unido) <- fora: 15 anos 1800-1814 max 2200
+Asir (vassalo de Diriyah) <- Egito (eialete otomano): 2 anos 1813-1814 max 14837
+Asir (vassalo de Diriyah) <- Império Otomano: 13 anos 1802-1814 max 41219
+Asir (vassalo de Diriyah) <- Tribos árabes: 11 anos 1802-1812 max 4724
+Asir (vassalo de Diriyah) <- Xerifado de Meca (Império Otomano): 1 anos 1802-1802 max 14837
+Asir (vassalo de Diriyah) <- Xerifado de Meca (vassalo saudita): 9 anos 1803-1811 max 14837
+Asir (vassalo de Diriyah) <- fora: 13 anos 1802-1814 max 15073
+Awadh (nababos) <- Confederação Maratha: 1 anos 1800-1800 max 224
+Awadh (nababos) <- fora: 4 anos 1800-1803 max 108702
+Awadh (nababos) <- Índia (Companhia Britânica das Índias Orientais): 13 anos 1800-1814 max 8773
+Baixo Canadá (britânico) <- Estados Unidos: 12 anos 1800-1811 max 87
+Baixo Canadá (britânico) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 87
+Baixo Canadá (britânico) <- Terra Nova: 15 anos 1800-1814 max 37430
+Baixo Canadá (britânico) <- fora: 15 anos 1800-1814 max 582266
+Baixo Katzenelnbogen (administração francesa) <- Ducado de Nassau: 7 anos 1806-1812 max 238
+Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) <- Canato de Khiva: 15 anos 1800-1814 max 897
+Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) <- Emirado de Bukhara: 15 anos 1800-1814 max 271
+Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) <- fora: 15 anos 1800-1814 max 204305
+Baixo e Médio Reno (administração prussiana) <- Bélgica (governo-geral provisório): 1 anos 1814-1814 max 8254
+Baixo e Médio Reno (administração prussiana) <- Principado Soberano dos Países Baixos Unidos: 1 anos 1814-1814 max 1248
+Baixo e Médio Reno (administração prussiana) <- Reino da Prússia: 1 anos 1814-1814 max 13026
+Baixo e Médio Reno (administração prussiana) <- fora: 1 anos 1814-1814 max 2562
+Bakanh <- Povos aborígenes: 15 anos 1800-1814 max 120
+Banda Oriental (Espanha) <- Estado do Brasil (Portugal; sede da corte): 1 anos 1810-1810 max 2242
+Banda Oriental (Espanha) <- Províncias Unidas do Rio da Prata: 1 anos 1810-1810 max 415
+Banda Oriental (Espanha; vice-rei Elío) <- Estado do Brasil (Portugal; sede da corte): 1 anos 1811-1811 max 2242
+Banda Oriental (Espanha; vice-rei Elío) <- Províncias Unidas do Rio da Prata: 1 anos 1811-1811 max 415
+Barasano/Panenoá <- Miranha: 15 anos 1800-1814 max 124
+Barasano/Panenoá <- Tanimuka: 15 anos 1800-1814 max 124
+Bayreuth (ocupação francesa) <- Reino da Baviera: 4 anos 1806-1809 max 2391
+Bayreuth (ocupação francesa) <- Reino da Saxônia: 4 anos 1806-1809 max 238
+Bayreuth (ocupação francesa) <- fora: 4 anos 1806-1809 max 395
+Beilhique de Túnis <- fora: 15 anos 1800-1814 max 610
+Bencoolen (britânica) <- fora: 5 anos 1806-1810 max 19912
+Bencoolen (britânica) <- Índias Orientais Holandesas: 6 anos 1800-1805 max 19912
+Bencoolen (britânica) <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 19912
+Berg (governo-geral aliado) <- Reino da Prússia: 2 anos 1813-1814 max 4048
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- Reino Merina: 5 anos 1810-1814 max 525855
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 10 anos 1800-1809 max 507882
+Bidwell <- Povos aborígenes: 15 anos 1800-1814 max 98
+Biri <- Povos aborígenes: 15 anos 1800-1814 max 928
+Boca de Kotor (união com Montenegro) <- Império Austríaco: 1 anos 1813-1813 max 366
+Bora <- Muina Murui / Murui-Muinanɨ: 15 anos 1800-1814 max 372
+Bora <- Nova Granada (juntas autônomas): 1 anos 1810-1810 max 248
+Bora <- Províncias Unidas de Nova Granada: 4 anos 1811-1814 max 248
+Bora <- Vice-Reino de Nova Granada (Espanha): 10 anos 1800-1809 max 248
+Breisgau e Ortenau (Casa de Áustria-Este) <- Ducado de Württemberg: 1 anos 1802-1802 max 166
+Breisgau e Ortenau (Casa de Áustria-Este) <- Eleitorado de Baden: 3 anos 1803-1805 max 1327
+Breisgau e Ortenau (Casa de Áustria-Este) <- Eleitorado de Württemberg: 3 anos 1803-1805 max 166
+Breisgau e Ortenau (Casa de Áustria-Este) <- Margraviato de Baden: 1 anos 1802-1802 max 1327
+Breisgau e Ortenau (Casa de Áustria-Este) <- Reino da Prússia: 4 anos 1802-1805 max 83
+Bremen (ocupação francesa) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 149
+Budjak e Khotyn (ocupação russa) <- Império Austríaco: 6 anos 1806-1811 max 577
+Budjak e Khotyn (ocupação russa) <- Império Russo: 6 anos 1806-1811 max 1625
+Budjak e Khotyn (ocupação russa) <- Principado da Moldávia (ocupação russa): 6 anos 1806-1811 max 24048
+Bundjalung <- Povos aborígenes: 15 anos 1800-1814 max 110
+Butão <- Império Qing: 15 anos 1800-1814 max 2410
+Butão <- Reino Ahom (Assam): 15 anos 1800-1814 max 8640
+Butão <- Índia (Companhia Britânica das Índias Orientais): 15 anos 1800-1814 max 6750
+Bélgica (governo-geral provisório) <- Principado Soberano dos Países Baixos Unidos: 1 anos 1814-1814 max 696
+Cabo Bretão (britânico) <- Nova Escócia: 15 anos 1800-1814 max 9952
+Caddo <- Osages: 15 anos 1800-1814 max 612
+Caddo <- Quapaw: 15 anos 1800-1814 max 102
+Cafiristão <- Império Durrani: 15 anos 1800-1814 max 8585
+Canato de Kalat <- Amirados do Sind (Talpur): 15 anos 1800-1814 max 771
+Canato de Kalat <- Império Durrani: 15 anos 1800-1814 max 4078
+Canato de Kalat <- Império Sikh: 15 anos 1800-1814 max 536
+Canato de Kalat <- fora: 15 anos 1800-1814 max 212616
+Canato de Khiva <- Emirado de Bukhara: 15 anos 1800-1814 max 564
+Canato de Khiva <- fora: 15 anos 1800-1814 max 87
+Canato de Kokand <- Emirado de Bukhara: 15 anos 1800-1814 max 476
+Canato de Kokand <- Estado de Tashkent: 8 anos 1800-1807 max 2359
+Canato de Kokand <- fora: 15 anos 1800-1814 max 13806
+Canatos de Erivã e Nakhchivan (Pérsia) <- fora: 2 anos 1804-1805 max 95
+Canatos do Azerbaijão <- Canatos de Erivã e Nakhchivan (Pérsia): 5 anos 1800-1804 max 4504
+Canatos do Azerbaijão <- Pérsia: 2 anos 1804-1805 max 386
+Canatos do Azerbaijão <- fora: 6 anos 1800-1805 max 63692
+Canatos do Azerbaijão (disputados, controlados pela Rússia) <- Canatos de Erivã e Nakhchivan (Pérsia): 8 anos 1805-1812 max 4504
+Canatos do Azerbaijão (disputados, controlados pela Rússia) <- Pérsia: 1 anos 1805-1805 max 192
+Canatos do Azerbaijão (disputados, controlados pela Rússia) <- fora: 8 anos 1805-1812 max 46229
+Canatos uzbeques e Badakhshan <- Emirado de Bukhara: 15 anos 1800-1814 max 197
+Canatos uzbeques e Badakhshan <- Império Durrani: 15 anos 1800-1814 max 158849
+Capitania-Geral da Guatemala (Espanha) <- Reino Mosquito: 15 anos 1800-1814 max 30516
+Capitania-Geral da Guatemala (Espanha) <- Vice-Reino da Nova Espanha (Espanha): 15 anos 1800-1814 max 79003
+Capitania-Geral da Venezuela (Espanha) <- Províncias Unidas de Nova Granada: 2 anos 1812-1814 max 1346
+Capitania-Geral do Chile (Espanha) <- Alto Peru (realistas): 1 anos 1814-1814 max 40166
+Capitania-Geral do Chile (Espanha) <- Vice-Reino do Rio da Prata (Espanha): 10 anos 1800-1809 max 40166
+Capitania-Geral do Chile (Espanha) <- fora: 11 anos 1800-1814 max 34238
+Ceilão <- fora: 15 anos 1800-1814 max 35505
+Chechênia e Daguestão (povos e canatos independentes) <- Canatos do Azerbaijão: 4 anos 1800-1803 max 649
+Chechênia e Daguestão (povos e canatos independentes) <- Canatos do Azerbaijão (disputados, controlados pela Rússia): 7 anos 1806-1812 max 649
+Chechênia e Daguestão (povos e canatos independentes) <- Império Russo: 15 anos 1800-1814 max 1106
+Chechênia e Daguestão (povos e canatos independentes) <- Pérsia: 15 anos 1800-1814 max 2674
+Chechênia e Daguestão (povos e canatos independentes) <- Reino de Kartli-Kakheti: 1 anos 1800-1800 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 15 anos 1800-1814 max 31964
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Colônia do Cabo: 1 anos 1814-1814 max 106
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Colônia do Cabo (República Batava): 3 anos 1803-1805 max 106
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Colônia do Cabo (ocupação britânica): 3 anos 1800-1802 max 106
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 15 anos 1800-1814 max 2159
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- fora: 8 anos 1806-1813 max 106
+Chefaturas xonas <- Povos bantos: 15 anos 1800-1814 max 74571
+Chefaturas xonas <- fora: 15 anos 1800-1814 max 128380
+Chile (Pátria Velha) <- Alto Peru (realistas): 3 anos 1811-1813 max 40166
+Chile (Pátria Velha) <- Províncias Unidas do Rio da Prata: 1 anos 1810-1810 max 40380
+Chile (Pátria Velha) <- fora: 4 anos 1810-1813 max 34345
+Cidade Livre Imperial de Mühlhausen <- fora: 2 anos 1800-1801 max 78
+Cidade Livre Imperial de Nuremberg <- Eleitorado da Baviera: 6 anos 1800-1805 max 1449
+Cidade Livre Imperial de Rothenburg <- Eleitorado da Baviera: 2 anos 1800-1801 max 565
+Cidade Livre Imperial de Rottweil <- Ducado de Württemberg: 2 anos 1800-1801 max 83
+Cidade Livre Imperial de Rottweil <- Reino da Prússia: 2 anos 1800-1801 max 248
+Cidade Livre Imperial de Ulm <- Eleitorado da Baviera: 2 anos 1800-1801 max 656
+Cidade Livre de Bremen <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 149
+Cidade Livre de Bremen <- Reino de Hanôver: 1 anos 1814-1814 max 149
+Cidade Livre de Danzig (sob proteção francesa) <- Reino da Prússia: 1 anos 1807-1807 max 361
+Cidade Livre de Lübeck <- Ducado de Oldemburgo: 6 anos 1800-1805 max 73
+Cidade Livre de Lübeck <- Reino da Prússia: 8 anos 1800-1814 max 73
+Cidade Livre de Lübeck <- fora: 2 anos 1813-1814 max 73
+Circássia (adigues) <- Império Russo: 15 anos 1800-1814 max 33109
+Circássia (adigues) <- Principado da Abecásia: 10 anos 1800-1809 max 90
+Circássia (adigues) <- Principado da Abecásia (vassalo russo): 5 anos 1810-1814 max 90
+Circássia (adigues) <- Principado da Mingrélia: 3 anos 1800-1802 max 91
+Circássia (adigues) <- Principado da Mingrélia (vassalo russo): 12 anos 1803-1814 max 91
+Circássia (adigues) <- fora: 15 anos 1800-1814 max 26384
+Clãs somalis <- Abissínia: 15 anos 1800-1814 max 268580
+Clãs somalis <- Povos bantos: 15 anos 1800-1814 max 15858
+Clãs somalis <- fora: 15 anos 1800-1814 max 464902
+Colônia do Cabo (ocupação britânica) <- fora: 8 anos 1806-1813 max 265820
+Colônia do Rio Vermelho (Assiniboia) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 242
+Colônia do Rio Vermelho (Assiniboia) <- Terra de Rupert (Cia. da Baía de Hudson): 3 anos 1812-1814 max 94649
+Colônia do Rio Vermelho (Assiniboia) <- fora: 3 anos 1812-1814 max 1764
+Colúmbia (postos de peles da Cia. do Noroeste) <- Nova Caledônia (postos de peles britânicos): 8 anos 1807-1814 max 474033
+Colúmbia (postos de peles da Cia. do Noroeste) <- Shoshones: 8 anos 1807-1814 max 76474
+Colúmbia (postos de peles da Cia. do Noroeste) <- Terra de Rupert (Cia. da Baía de Hudson): 8 anos 1807-1814 max 78
+Colúmbia (postos de peles da Cia. do Noroeste) <- fora: 8 anos 1807-1814 max 526
+Comancheria (comanches e kiowas) <- Arapaho: 15 anos 1800-1814 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 15 anos 1800-1814 max 5030
+Comancheria (comanches e kiowas) <- Kansa: 15 anos 1800-1814 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 15 anos 1800-1814 max 121902
+Comancheria (comanches e kiowas) <- Osages: 15 anos 1800-1814 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 15 anos 1800-1814 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 15 anos 1800-1814 max 4948
+Comancheria (comanches e kiowas) <- Vice-Reino da Nova Espanha (Espanha): 15 anos 1800-1814 max 297429
+Comancheria (comanches e kiowas) <- Wichita: 15 anos 1800-1814 max 19819
+Comancheria (comanches e kiowas) <- fora: 15 anos 1800-1814 max 5165
+Comunidades livres de Djaro-Belokani <- Canatos do Azerbaijão: 3 anos 1800-1802 max 3431
+Condado de Bentheim <- Eleitorado de Hanôver: 1 anos 1805-1805 max 604
+Condado de Bentheim <- Eleitorado de Hanôver (ocupação francesa): 1 anos 1804-1804 max 604
+Condado de Bentheim <- República Batava: 2 anos 1804-1805 max 76
+Condado de Bentheim <- fora: 2 anos 1804-1805 max 76
+Condado de Bentheim (penhorado a Hanôver) <- Eleitorado de Hanôver: 3 anos 1800-1802 max 604
+Condado de Bentheim (penhorado a Hanôver) <- Eleitorado de Hanôver (ocupação francesa): 1 anos 1803-1803 max 604
+Condado de Bentheim (penhorado a Hanôver) <- República Batava: 4 anos 1800-1803 max 76
+Condado de Bentheim (penhorado a Hanôver) <- fora: 2 anos 1802-1803 max 76
+Condado de Erbach <- Eleitorado da Baviera: 6 anos 1800-1805 max 481
+Condado de Löwenstein-Wertheim <- Ducado de Württemberg: 3 anos 1800-1802 max 162
+Condado de Löwenstein-Wertheim <- Eleitorado da Baviera: 6 anos 1800-1805 max 480
+Condado de Löwenstein-Wertheim <- Eleitorado de Baden: 3 anos 1803-1805 max 161
+Condado de Löwenstein-Wertheim <- Eleitorado de Württemberg: 3 anos 1803-1805 max 162
+Condado de Löwenstein-Wertheim <- Margraviato de Baden: 3 anos 1800-1802 max 161
+Condados de Isenburg <- Eleitorado da Baviera: 6 anos 1800-1805 max 317
+Condados de Isenburg <- Eleitorado de Hesse: 3 anos 1803-1805 max 474
+Condados de Isenburg <- Landgraviato de Hesse-Darmstadt: 6 anos 1800-1805 max 159
+Condados de Isenburg <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 474
+Condados de Isenburg <- Reino da Prússia: 2 anos 1800-1801 max 237
+Condados de Isenburg <- fora: 2 anos 1800-1801 max 79
+Condados de Sayn-Wittgenstein <- Eleitorado de Hesse: 3 anos 1803-1805 max 78
+Condados de Sayn-Wittgenstein <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 78
+Condados de Sayn-Wittgenstein <- fora: 6 anos 1800-1805 max 468
+Condados de Solms <- Eleitorado de Hesse: 3 anos 1803-1805 max 236
+Condados de Solms <- Landgraviato de Hesse-Darmstadt: 6 anos 1800-1805 max 394
+Condados de Solms <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 236
+Condados de Solms <- Reino da Prússia: 6 anos 1800-1805 max 157
+Confederação Maratha <- Reinos rajputes (tributários dos maratas): 15 anos 1800-1814 max 2087
+Confederação Maratha <- fora: 3 anos 1800-1802 max 274834
+Confederação Maratha <- Índia (Companhia Britânica das Índias Orientais): 15 anos 1800-1814 max 276819
+Crows <- Shoshones: 15 anos 1800-1814 max 620
+Darumbal <- Povos aborígenes: 15 anos 1800-1814 max 227
+Demerara-Essequibo e Berbice (ocupação britânica) <- Capitania-Geral da Venezuela (Espanha): 1 anos 1814-1814 max 493
+Demerara-Essequibo e Berbice (ocupação britânica) <- Estado do Brasil (Portugal; sede da corte): 1 anos 1814-1814 max 495
+Demerara-Essequibo e Berbice (ocupação britânica) <- fora: 1 anos 1814-1814 max 209576
+Dhirari <- Wangkangurru: 15 anos 1800-1814 max 329
+Dinamarca-Noruega <- Finlândia (ocupação russa): 1 anos 1808-1808 max 265
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Dinamarca-Noruega: 14 anos 1800-1813 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Finlândia (ocupação russa): 1 anos 1808-1808 max 43
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Grão-Ducado da Finlândia: 6 anos 1809-1814 max 43
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Império Russo: 15 anos 1800-1814 max 5756
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Noruega (em união com a Suécia): 1 anos 1814-1814 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Suécia: 8 anos 1800-1807 max 43
+Dja Dja Wurrung <- Povos aborígenes: 15 anos 1800-1814 max 99
+Djirbalngan <- Povos aborígenes: 15 anos 1800-1814 max 236
+Ducado de Anhalt-Bernburg <- Reino da Prússia: 2 anos 1813-1814 max 459
+Ducado de Anhalt-Bernburg <- Reino da Vestfália: 6 anos 1807-1812 max 459
+Ducado de Anhalt-Bernburg <- fora: 9 anos 1806-1814 max 996
+Ducado de Anhalt-Dessau <- Reino da Prússia: 2 anos 1813-1814 max 688
+Ducado de Anhalt-Dessau <- Reino da Vestfália: 6 anos 1807-1812 max 688
+Ducado de Anhalt-Dessau <- fora: 9 anos 1806-1814 max 842
+Ducado de Anhalt-Köthen <- Reino da Prússia: 2 anos 1813-1814 max 306
+Ducado de Anhalt-Köthen <- Reino da Vestfália: 6 anos 1807-1812 max 306
+Ducado de Anhalt-Köthen <- fora: 9 anos 1806-1814 max 766
+Ducado de Arenberg-Meppen <- Eleitorado de Hanôver: 2 anos 1802-1805 max 2247
+Ducado de Arenberg-Meppen <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 2247
+Ducado de Arenberg-Meppen <- Hanôver (ocupação francesa): 4 anos 1806-1809 max 2247
+Ducado de Arenberg-Meppen <- Reino da Holanda: 1 anos 1806-1806 max 75
+Ducado de Arenberg-Meppen <- República Batava: 4 anos 1802-1805 max 75
+Ducado de Arenberg-Meppen <- fora: 8 anos 1802-1809 max 922
+Ducado de Berg (Casa da Baviera) <- fora: 6 anos 1800-1805 max 3583
+Ducado de Brunsvique <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 838
+Ducado de Brunsvique <- Reino da Prússia: 2 anos 1813-1814 max 1825
+Ducado de Brunsvique <- Reino de Hanôver: 1 anos 1814-1814 max 838
+Ducado de Brunsvique (ocupação francesa) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 1373
+Ducado de Brunsvique (ocupação francesa) <- fora: 1 anos 1806-1806 max 2129
+Ducado de Croÿ <- fora: 4 anos 1802-1805 max 383
+Ducado de Holstein (Dinamarca) <- Eleitorado de Hanôver: 2 anos 1800-1801 max 73
+Ducado de Holstein (Dinamarca) <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 73
+Ducado de Holstein (Dinamarca) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 73
+Ducado de Holstein (Dinamarca) <- Império Francês: 2 anos 1811-1812 max 147
+Ducado de Holstein (Dinamarca) <- Reino da Vestfália: 3 anos 1810-1812 max 367
+Ducado de Holstein (Dinamarca) <- Reino de Hanôver: 1 anos 1814-1814 max 73
+Ducado de Holstein (Dinamarca) <- fora: 1 anos 1810-1810 max 147
+Ducado de Lucca (administração austríaca) <- Ducado de Módena: 1 anos 1814-1814 max 89
+Ducado de Lucca (administração austríaca) <- fora: 1 anos 1814-1814 max 982
+Ducado de Massa e Carrara <- Ducado de Módena: 1 anos 1814-1814 max 267
+Ducado de Massa e Carrara <- fora: 1 anos 1814-1814 max 89
+Ducado de Mecklemburgo-Schwerin <- Ducado de Mecklemburgo-Strelitz: 14 anos 1800-1814 max 295
+Ducado de Mecklemburgo-Schwerin <- Eleitorado de Hanôver: 4 anos 1800-1805 max 74
+Ducado de Mecklemburgo-Schwerin <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 74
+Ducado de Mecklemburgo-Schwerin <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 74
+Ducado de Mecklemburgo-Schwerin <- Hanôver (ocupação francesa): 3 anos 1807-1809 max 74
+Ducado de Mecklemburgo-Schwerin <- Reino da Prússia: 1 anos 1807-1807 max 73
+Ducado de Mecklemburgo-Schwerin <- Reino da Vestfália: 3 anos 1810-1812 max 148
+Ducado de Mecklemburgo-Schwerin <- Reino de Hanôver: 1 anos 1814-1814 max 74
+Ducado de Mecklemburgo-Schwerin (ocupação francesa) <- Ducado de Mecklemburgo-Strelitz: 1 anos 1806-1806 max 295
+Ducado de Mecklemburgo-Schwerin (ocupação francesa) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 148
+Ducado de Mecklemburgo-Schwerin (ocupação francesa) <- Pomerânia Sueca: 1 anos 1806-1806 max 72
+Ducado de Mecklemburgo-Schwerin (ocupação francesa) <- fora: 1 anos 1806-1806 max 12334
+Ducado de Mecklemburgo-Strelitz <- Cidade Livre de Lübeck: 8 anos 1800-1814 max 146
+Ducado de Mecklemburgo-Strelitz <- Ducado de Oldemburgo: 9 anos 1800-1809 max 73
+Ducado de Mecklemburgo-Strelitz <- Império Francês: 1 anos 1810-1810 max 73
+Ducado de Mecklemburgo-Strelitz <- Reino da Prússia: 14 anos 1800-1814 max 661
+Ducado de Mecklemburgo-Strelitz <- fora: 7 anos 1806-1814 max 1471
+Ducado de Módena <- fora: 1 anos 1814-1814 max 444
+Ducado de Nassau <- Eleitorado de Hesse: 2 anos 1813-1814 max 237
+Ducado de Nassau <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 237
+Ducado de Nassau <- Grão-Ducado de Hesse: 9 anos 1806-1814 max 1110
+Ducado de Nassau <- Império Francês: 8 anos 1806-1813 max 1417
+Ducado de Nassau <- Reino da Prússia: 8 anos 1807-1814 max 1811
+Ducado de Nassau <- Reino da Vestfália: 6 anos 1807-1812 max 237
+Ducado de Nassau <- fora: 1 anos 1806-1806 max 395
+Ducado de Oldemburgo <- Ducado de Holstein (Dinamarca): 7 anos 1802-1809 max 73
+Ducado de Oldemburgo <- Eleitorado de Hanôver: 2 anos 1802-1805 max 149
+Ducado de Oldemburgo <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 149
+Ducado de Oldemburgo <- Hanôver (ocupação francesa): 3 anos 1807-1809 max 149
+Ducado de Oldemburgo (ocupação holandesa) <- Ducado de Holstein (Dinamarca): 1 anos 1806-1806 max 146
+Ducado de Oldemburgo (ocupação holandesa) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 223
+Ducado de Oldemburgo (ocupação holandesa) <- fora: 1 anos 1806-1806 max 4615
+Ducado de Oldemburgo (restaurado) <- Cidade Livre de Bremen: 2 anos 1813-1814 max 74
+Ducado de Oldemburgo (restaurado) <- Ducado de Holstein (Dinamarca): 2 anos 1813-1814 max 146
+Ducado de Oldemburgo (restaurado) <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 223
+Ducado de Oldemburgo (restaurado) <- Reino da Prússia: 2 anos 1813-1814 max 148
+Ducado de Oldemburgo (restaurado) <- Reino de Hanôver: 1 anos 1814-1814 max 223
+Ducado de Oldemburgo (restaurado) <- fora: 2 anos 1813-1814 max 4619
+Ducado de Parma <- Reino da Sardenha: 2 anos 1800-1801 max 88
+Ducado de Parma <- República Cisalpina: 2 anos 1800-1801 max 176
+Ducado de Parma <- República Francesa (Consulado): 1 anos 1801-1801 max 5720
+Ducado de Parma (administração austríaca) <- Ducado de Módena: 1 anos 1814-1814 max 89
+Ducado de Parma (administração austríaca) <- Reino da Sardenha: 1 anos 1814-1814 max 88
+Ducado de Parma (administração austríaca) <- fora: 1 anos 1814-1814 max 5632
+Ducado de Saxe-Coburgo-Saalfeld <- Eleitorado da Baviera: 6 anos 1800-1805 max 237
+Ducado de Saxe-Coburgo-Saalfeld <- Reino da Baviera: 9 anos 1806-1814 max 158
+Ducado de Saxe-Coburgo-Saalfeld <- Reino da Prússia: 14 anos 1800-1814 max 157
+Ducado de Saxe-Coburgo-Saalfeld <- fora: 15 anos 1800-1814 max 552
+Ducado de Saxe-Gota-Altemburgo <- Eleitorado da Saxônia: 6 anos 1800-1805 max 312
+Ducado de Saxe-Gota-Altemburgo <- Reino da Prússia: 14 anos 1800-1814 max 781
+Ducado de Saxe-Gota-Altemburgo <- Reino da Saxônia: 7 anos 1806-1812 max 312
+Ducado de Saxe-Gota-Altemburgo <- fora: 15 anos 1800-1814 max 2345
+Ducado de Saxe-Hildburghausen <- Eleitorado da Baviera: 6 anos 1800-1805 max 237
+Ducado de Saxe-Hildburghausen <- Reino da Baviera: 9 anos 1806-1814 max 237
+Ducado de Saxe-Hildburghausen <- fora: 15 anos 1800-1814 max 395
+Ducado de Saxe-Meiningen <- Eleitorado da Baviera: 6 anos 1800-1805 max 395
+Ducado de Saxe-Meiningen <- Reino da Baviera: 9 anos 1806-1814 max 395
+Ducado de Saxe-Meiningen <- fora: 15 anos 1800-1814 max 943
+Ducado de Saxe-Weimar-Eisenach <- Reino da Prússia: 14 anos 1800-1814 max 234
+Ducado de Saxe-Weimar-Eisenach <- fora: 15 anos 1800-1814 max 1640
+Ducado de Schleswig (Dinamarca) <- Dinamarca: 1 anos 1814-1814 max 2833
+Ducado de Schleswig (Dinamarca) <- Dinamarca-Noruega: 14 anos 1800-1813 max 2833
+Ducado de Varsóvia <- Império Russo: 6 anos 1807-1812 max 8410
+Ducado de Varsóvia <- Reino da Prússia: 6 anos 1807-1812 max 3375
+Ducado de Varsóvia (ocupação russa) <- Império Russo: 2 anos 1813-1814 max 8410
+Ducado de Varsóvia (ocupação russa) <- Reino da Prússia: 2 anos 1813-1814 max 2694
+Ducado de Württemberg <- Eleitorado da Baviera: 3 anos 1800-1802 max 2041
+Ducado de Württemberg <- Margraviato de Baden: 3 anos 1800-1802 max 1462
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Muina Murui / Murui-Muinanɨ: 15 anos 1800-1814 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Nova Granada (juntas autônomas): 1 anos 1810-1810 max 371
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Povos indígenas: 15 anos 1800-1814 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Províncias Unidas de Nova Granada: 4 anos 1811-1814 max 371
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Vice-Reino de Nova Granada (Espanha): 15 anos 1800-1814 max 743
+Dyungungoo (Gubbi Gubbi) <- Povos aborígenes: 15 anos 1800-1814 max 335
+Egito (eialete otomano) <- Emirado de Diriyah (Primeiro Estado Saudita): 3 anos 1812-1814 max 8559
+Egito (eialete otomano) <- Império Otomano: 2 anos 1813-1814 max 819
+Egito (eialete otomano) <- fora: 1 anos 1812-1812 max 126422
+Eleitorado da Baviera <- Landgraviato de Hesse-Darmstadt: 2 anos 1800-1801 max 886
+Eleitorado da Baviera <- Margraviato de Baden: 2 anos 1800-1801 max 889
+Eleitorado da Baviera <- Reino da Prússia: 6 anos 1800-1805 max 1514
+Eleitorado da Baviera <- fora: 6 anos 1800-1805 max 2613
+Eleitorado da Saxônia <- Reino da Prússia: 6 anos 1800-1805 max 15693
+Eleitorado da Saxônia <- fora: 6 anos 1800-1805 max 2031
+Eleitorado de Baden <- Eleitorado da Baviera: 3 anos 1803-1805 max 331
+Eleitorado de Baden <- Eleitorado de Württemberg: 3 anos 1803-1805 max 913
+Eleitorado de Baden <- Landgraviato de Hesse-Darmstadt: 3 anos 1803-1805 max 483
+Eleitorado de Colônia <- Principado de Waldeck: 2 anos 1800-1801 max 310
+Eleitorado de Colônia <- República Francesa (Consulado): 2 anos 1800-1801 max 157
+Eleitorado de Colônia <- fora: 2 anos 1800-1801 max 4488
+Eleitorado de Hanôver <- Cidade Livre de Lübeck: 4 anos 1800-1805 max 147
+Eleitorado de Hanôver <- Ducado de Mecklemburgo-Schwerin: 4 anos 1800-1805 max 298
+Eleitorado de Hanôver <- Ducado de Mecklemburgo-Strelitz: 4 anos 1800-1805 max 221
+Eleitorado de Hanôver <- Ducado de Oldemburgo: 4 anos 1800-1805 max 297
+Eleitorado de Hanôver <- Principado de Brunsvique-Wolfenbüttel: 4 anos 1800-1805 max 692
+Eleitorado de Hanôver <- Reino da Prússia: 4 anos 1800-1805 max 2113
+Eleitorado de Hanôver <- fora: 4 anos 1800-1805 max 231
+Eleitorado de Hanôver (ocupação francesa) <- Cidade Livre de Lübeck: 2 anos 1803-1804 max 147
+Eleitorado de Hanôver (ocupação francesa) <- Ducado de Mecklemburgo-Schwerin: 2 anos 1803-1804 max 298
+Eleitorado de Hanôver (ocupação francesa) <- Ducado de Mecklemburgo-Strelitz: 2 anos 1803-1804 max 221
+Eleitorado de Hanôver (ocupação francesa) <- Ducado de Oldemburgo: 2 anos 1803-1804 max 73
+Eleitorado de Hanôver (ocupação francesa) <- Principado de Brunsvique-Wolfenbüttel: 2 anos 1803-1804 max 692
+Eleitorado de Hanôver (ocupação francesa) <- Reino da Prússia: 2 anos 1803-1804 max 2113
+Eleitorado de Hanôver (ocupação francesa) <- fora: 2 anos 1803-1804 max 231
+Eleitorado de Hanôver (restaurado) <- Cidade Livre de Bremen: 1 anos 1813-1813 max 74
+Eleitorado de Hanôver (restaurado) <- Cidade Livre de Lübeck: 1 anos 1813-1813 max 147
+Eleitorado de Hanôver (restaurado) <- Ducado de Brunsvique: 1 anos 1813-1813 max 308
+Eleitorado de Hanôver (restaurado) <- Ducado de Mecklemburgo-Schwerin: 1 anos 1813-1813 max 298
+Eleitorado de Hanôver (restaurado) <- Ducado de Mecklemburgo-Strelitz: 1 anos 1813-1813 max 221
+Eleitorado de Hanôver (restaurado) <- Reino da Prússia: 1 anos 1813-1813 max 2113
+Eleitorado de Hanôver (restaurado) <- fora: 1 anos 1813-1813 max 604
+Eleitorado de Hesse <- Eleitorado da Baviera: 3 anos 1803-1805 max 952
+Eleitorado de Hesse <- Eleitorado de Hanôver: 1 anos 1805-1805 max 843
+Eleitorado de Hesse <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 843
+Eleitorado de Hesse <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 843
+Eleitorado de Hesse <- Grão-Ducado de Hesse: 2 anos 1813-1814 max 238
+Eleitorado de Hesse <- Landgraviato de Hesse-Darmstadt: 3 anos 1803-1805 max 317
+Eleitorado de Hesse <- Principado de Waldeck: 5 anos 1803-1814 max 312
+Eleitorado de Hesse <- Reino da Baviera: 2 anos 1813-1814 max 952
+Eleitorado de Hesse <- Reino da Prússia: 5 anos 1803-1814 max 621
+Eleitorado de Hesse <- Reino de Hanôver: 1 anos 1814-1814 max 843
+Eleitorado de Hesse <- fora: 5 anos 1803-1814 max 1016
+Eleitorado de Hesse (ocupação francesa) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 843
+Eleitorado de Hesse (ocupação francesa) <- Principado de Waldeck: 1 anos 1806-1806 max 312
+Eleitorado de Hesse (ocupação francesa) <- fora: 1 anos 1806-1806 max 1714
+Eleitorado de Mogúncia <- Eleitorado da Baviera: 2 anos 1800-1801 max 2392
+Eleitorado de Mogúncia <- Eleitorado de Hanôver: 2 anos 1800-1801 max 307
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Darmstadt: 2 anos 1800-1801 max 1118
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Kassel: 2 anos 1800-1801 max 707
+Eleitorado de Mogúncia <- Margraviato de Baden: 2 anos 1800-1801 max 1047
+Eleitorado de Mogúncia <- Principado de Brunsvique-Wolfenbüttel: 2 anos 1800-1801 max 308
+Eleitorado de Mogúncia <- Principados de Nassau: 2 anos 1800-1801 max 79
+Eleitorado de Mogúncia <- Reino da Prússia: 2 anos 1800-1801 max 1162
+Eleitorado de Mogúncia <- fora: 2 anos 1800-1801 max 1013
+Eleitorado de Salzburgo <- Eleitorado da Baviera: 3 anos 1803-1805 max 4148
+Eleitorado de Salzburgo <- Império Austríaco: 2 anos 1804-1805 max 7548
+Eleitorado de Salzburgo <- Monarquia de Habsburgo: 1 anos 1803-1803 max 1091
+Eleitorado de Salzburgo <- Reino da Prússia: 1 anos 1805-1805 max 83
+Eleitorado de Tréveris <- Principados de Nassau: 2 anos 1800-1801 max 237
+Eleitorado de Tréveris <- Reino da Prússia: 2 anos 1800-1801 max 158
+Eleitorado de Tréveris <- República Francesa (Consulado): 2 anos 1800-1801 max 158
+Eleitorado de Württemberg <- Eleitorado da Baviera: 3 anos 1803-1805 max 2041
+Eleitorado de Württemberg <- Eleitorado de Baden: 3 anos 1803-1805 max 1462
+Emirado de Adrar <- Tuaregues: 15 anos 1800-1814 max 527041
+Emirado de Bukhara <- Canato de Khiva: 15 anos 1800-1814 max 1219
+Emirado de Bukhara <- Canato de Kokand: 15 anos 1800-1814 max 16173
+Emirado de Bukhara <- Império Durrani: 15 anos 1800-1814 max 591
+Emirado de Bukhara <- fora: 9 anos 1800-1808 max 2246
+Emirado de Diriyah (Primeiro Estado Saudita) <- Egito (eialete otomano): 2 anos 1813-1814 max 81165
+Emirado de Diriyah (Primeiro Estado Saudita) <- Império Otomano: 15 anos 1800-1814 max 2318
+Emirado de Diriyah (Primeiro Estado Saudita) <- Xerifado de Meca (Império Otomano): 3 anos 1800-1802 max 81165
+Emirado de Diriyah (Primeiro Estado Saudita) <- Xerifado de Meca (vassalo saudita): 9 anos 1803-1811 max 81165
+Emirado de Diriyah (Primeiro Estado Saudita) <- fora: 1 anos 1812-1812 max 81165
+Emirados mouros (Trarza, Brakna e Tagant) <- Tuaregues: 15 anos 1800-1814 max 80185
+Emirados mouros (Trarza, Brakna e Tagant) <- fora: 15 anos 1800-1814 max 21776
+Erfurt (domínio direto de Napoleão) <- fora: 4 anos 1810-1813 max 780
+Erfurt (ocupação francesa) <- fora: 1 anos 1806-1806 max 780
+Espanha <- fora: 1 anos 1814-1814 max 732
+Espanha (Guerra Peninsular) <- Império Francês: 2 anos 1812-1813 max 31226
+Estado de Tashkent <- Canato de Kokand: 8 anos 1800-1807 max 4487
+Estado de Tashkent <- Emirado de Bukhara: 8 anos 1800-1807 max 372
+Estado de Tashkent <- fora: 8 anos 1800-1807 max 122561
+Estado do Brasil (Portugal) <- Guiana Francesa: 8 anos 1800-1807 max 495
+Estado do Brasil (Portugal) <- Miranha: 8 anos 1800-1807 max 124
+Estado do Brasil (Portugal) <- Vice-Reino do Peru (Espanha): 8 anos 1800-1807 max 1236
+Estado do Brasil (Portugal) <- Vice-Reino do Rio da Prata (Espanha): 8 anos 1800-1807 max 13333
+Estado do Brasil (Portugal; sede da corte) <- Alto Peru (realistas): 4 anos 1811-1814 max 3467
+Estado do Brasil (Portugal; sede da corte) <- Guiana Francesa: 1 anos 1808-1808 max 495
+Estado do Brasil (Portugal; sede da corte) <- Guiana Francesa (ocupação luso-brasileira): 6 anos 1809-1814 max 495
+Estado do Brasil (Portugal; sede da corte) <- Miranha: 7 anos 1808-1814 max 124
+Estado do Brasil (Portugal; sede da corte) <- Províncias Unidas do Rio da Prata: 1 anos 1810-1810 max 3467
+Estado do Brasil (Portugal; sede da corte) <- Vice-Reino do Peru (Espanha): 7 anos 1808-1814 max 1236
+Estado do Brasil (Portugal; sede da corte) <- Vice-Reino do Rio da Prata (Espanha): 2 anos 1808-1809 max 1851
+Estado do Brasil (Portugal; sede da corte) <- fora: 1 anos 1814-1814 max 743
+Estado do Haiti (Christophe) <- República do Haiti: 5 anos 1806-1810 max 4688
+Estado do Haiti (Christophe) <- Santo Domingo (Espanha): 2 anos 1809-1810 max 117
+Estado do Haiti (Christophe) <- Santo Domingo (França): 3 anos 1806-1808 max 117
+Estado do Sul (Haiti; Rigaud e Borgella) <- República do Haiti: 2 anos 1810-1811 max 5292
+Estados Papais <- Ducado de Módena: 1 anos 1814-1814 max 88
+Estados Papais <- Grão-Ducado da Toscana: 1 anos 1814-1814 max 89
+Estados Papais <- Reino da Itália (napoleônico): 1 anos 1807-1807 max 179
+Estados Papais <- Reino de Nápoles (Joaquim Murat): 1 anos 1814-1814 max 91
+Estados Papais <- República Cisalpina: 1 anos 1800-1800 max 179
+Estados Papais <- fora: 6 anos 1800-1805 max 276
+Estados Unidos <- Assiniboines: 1 anos 1800-1800 max 2112
+Estados Unidos <- Dakotas (santees): 12 anos 1800-1811 max 21285
+Estados Unidos <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 2112
+Estados Unidos <- Illinois (illiniwek): 12 anos 1800-1811 max 174203
+Estados Unidos <- Iowa: 8 anos 1804-1811 max 74341
+Estados Unidos <- Menomini: 5 anos 1800-1804 max 26523
+Estados Unidos <- Nakotas (yanktons): 8 anos 1804-1811 max 30642
+Estados Unidos <- Ojíbuas: 12 anos 1800-1811 max 39221
+Estados Unidos <- Osages: 8 anos 1804-1811 max 120317
+Estados Unidos <- Povos indígenas: 12 anos 1800-1811 max 203720
+Estados Unidos <- Quapaw: 8 anos 1804-1811 max 13017
+Estados Unidos <- Shoshones: 12 anos 1800-1811 max 73225
+Estados Unidos <- Terra de Rupert (Cia. da Baía de Hudson): 15 anos 1800-1814 max 48175
+Estados Unidos <- Vice-Reino da Nova Espanha (Espanha): 12 anos 1800-1811 max 317
+Estados Unidos <- fora: 12 anos 1800-1811 max 108042
+Estados Unidos (Guerra de 1812) <- Dakotas (santees): 3 anos 1812-1814 max 21285
+Estados Unidos (Guerra de 1812) <- Iowa: 3 anos 1812-1814 max 68965
+Estados Unidos (Guerra de 1812) <- Nakotas (yanktons): 3 anos 1812-1814 max 30642
+Estados Unidos (Guerra de 1812) <- Ojíbuas: 3 anos 1812-1814 max 39221
+Estados Unidos (Guerra de 1812) <- Osages: 3 anos 1812-1814 max 44384
+Estados Unidos (Guerra de 1812) <- Povos indígenas: 3 anos 1812-1814 max 76885
+Estados Unidos (Guerra de 1812) <- Shoshones: 3 anos 1812-1814 max 73225
+Estados Unidos (Guerra de 1812) <- Vice-Reino da Nova Espanha (Espanha): 3 anos 1812-1814 max 317
+Estados Unidos (Guerra de 1812) <- fora: 3 anos 1812-1814 max 2675
+Estados do príncipe-primaz Dalberg (Frankfurt, Aschaffenburg e Ratisbona) <- Reino da Baviera: 4 anos 1806-1809 max 1991
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Ducado de Württemberg: 3 anos 1800-1802 max 1483
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado da Baviera: 6 anos 1800-1805 max 4194
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado de Baden: 3 anos 1803-1805 max 243
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado de Hanôver: 4 anos 1800-1805 max 77
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 77
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado de Württemberg: 3 anos 1803-1805 max 81
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Landgraviato de Hesse-Darmstadt: 2 anos 1800-1801 max 79
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Margraviato de Baden: 3 anos 1800-1802 max 407
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Principados de Nassau: 2 anos 1800-1801 max 237
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Reino da Prússia: 2 anos 1800-1801 max 79
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- República Batava: 2 anos 1800-1801 max 76
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- República Francesa (Consulado): 2 anos 1800-1801 max 473
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 6 anos 1800-1805 max 1156
+Ezo (ainus; administração do xogunato) <- Japão (xogunato Tokugawa): 8 anos 1807-1814 max 76562
+Finlândia (ocupação russa) <- Império Russo: 1 anos 1808-1808 max 7957
+Flathead <- Shoshones: 15 anos 1800-1814 max 87
+Flórida (Espanha) <- Estados Unidos: 12 anos 1800-1811 max 27074
+Flórida (Espanha) <- Estados Unidos (Guerra de 1812): 1 anos 1812-1812 max 15241
+Flórida (Espanha) <- Luisiana (Espanha): 3 anos 1800-1802 max 11726
+Fox <- Ojíbuas: 15 anos 1800-1814 max 175
+Fox <- Povos indígenas: 15 anos 1800-1814 max 1066
+Frankfurt (governo-geral aliado) <- Eleitorado de Hesse: 2 anos 1813-1814 max 472
+Frankfurt (governo-geral aliado) <- Reino da Baviera: 2 anos 1813-1814 max 2624
+Frankfurt (governo-geral aliado) <- Reino da Prússia: 2 anos 1813-1814 max 79
+Frankfurt (governo-geral aliado) <- fora: 2 anos 1813-1814 max 864
+Fulda (ocupação francesa) <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 472
+Fulda (ocupação francesa) <- Reino da Baviera: 4 anos 1806-1809 max 633
+Fulda (ocupação francesa) <- Reino da Prússia: 3 anos 1807-1809 max 79
+Fulda (ocupação francesa) <- Reino da Vestfália: 3 anos 1807-1809 max 472
+Fulda (ocupação francesa) <- fora: 4 anos 1806-1809 max 943
+Féénemɨnaa <- Miranha: 15 anos 1800-1814 max 619
+Féénemɨnaa <- Muina Murui / Murui-Muinanɨ: 15 anos 1800-1814 max 619
+Féénemɨnaa <- Povos indígenas: 15 anos 1800-1814 max 124
+Ganggalida <- Povos aborígenes: 15 anos 1800-1814 max 236
+Gangulu <- Povos aborígenes: 15 anos 1800-1814 max 113
+Giraiwurung <- Povos aborígenes: 15 anos 1800-1814 max 291
+Goa (Índia Portuguesa) <- Confederação Maratha: 12 anos 1803-1814 max 349
+Goa (Índia Portuguesa) <- fora: 3 anos 1800-1802 max 349
+Goa (Índia Portuguesa) <- Índia (Companhia Britânica das Índias Orientais): 15 anos 1800-1814 max 239
+Gran Chaco (qom, wichís, pilagás e outros povos) <- Províncias Unidas do Rio da Prata: 5 anos 1810-1814 max 2426
+Gran Chaco (qom, wichís, pilagás e outros povos) <- Vice-Reino do Rio da Prata (Espanha): 10 anos 1800-1809 max 124283
+Gran Chaco (qom, wichís, pilagás e outros povos) <- fora: 1 anos 1810-1810 max 121856
+Griqualândia Ocidental (griquas) <- Colônia do Cabo: 1 anos 1814-1814 max 45368
+Griqualândia Ocidental (griquas) <- Colônia do Cabo (República Batava): 2 anos 1804-1805 max 45368
+Griqualândia Ocidental (griquas) <- Povos coissãs: 11 anos 1804-1814 max 548
+Griqualândia Ocidental (griquas) <- fora: 11 anos 1804-1814 max 45801
+Grão-Ducado da Finlândia <- Império Russo: 6 anos 1809-1814 max 42318
+Grão-Ducado da Toscana <- Ducado de Módena: 1 anos 1814-1814 max 710
+Grão-Ducado da Toscana <- Estados Papais: 1 anos 1814-1814 max 892
+Grão-Ducado da Toscana <- fora: 1 anos 1814-1814 max 267
+Grão-Ducado da Toscana (ocupação francesa) <- Ducado de Parma: 1 anos 1800-1800 max 88
+Grão-Ducado da Toscana (ocupação francesa) <- Estados Papais: 1 anos 1800-1800 max 180
+Grão-Ducado da Toscana (ocupação francesa) <- República Cisalpina: 1 anos 1800-1800 max 1601
+Grão-Ducado da Toscana (ocupação francesa) <- fora: 1 anos 1800-1800 max 19275
+Grão-Ducado de Baden <- Grão-Ducado de Hesse: 9 anos 1806-1814 max 403
+Grão-Ducado de Baden <- Reino da Baviera: 9 anos 1806-1814 max 1204
+Grão-Ducado de Baden <- Reino da Prússia: 5 anos 1810-1814 max 83
+Grão-Ducado de Baden <- Reino de Württemberg: 9 anos 1806-1814 max 2077
+Grão-Ducado de Baden <- fora: 1 anos 1814-1814 max 82
+Grão-Ducado de Berg <- Ducado de Nassau: 7 anos 1806-1812 max 393
+Grão-Ducado de Berg <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 314
+Grão-Ducado de Berg <- Hanôver (ocupação francesa): 4 anos 1806-1809 max 1436
+Grão-Ducado de Berg <- Império Francês: 7 anos 1806-1812 max 157
+Grão-Ducado de Berg <- Reino da Holanda: 4 anos 1806-1809 max 151
+Grão-Ducado de Berg <- Reino da Prússia: 6 anos 1807-1812 max 154
+Grão-Ducado de Berg <- Reino da Vestfália: 6 anos 1807-1812 max 314
+Grão-Ducado de Berg <- fora: 7 anos 1806-1812 max 12722
+Grão-Ducado de Frankfurt <- Grão-Ducado de Hesse: 3 anos 1810-1812 max 238
+Grão-Ducado de Frankfurt <- Reino da Baviera: 3 anos 1810-1812 max 3576
+Grão-Ducado de Frankfurt <- Reino da Prússia: 3 anos 1810-1812 max 79
+Grão-Ducado de Frankfurt <- Reino da Vestfália: 3 anos 1810-1812 max 472
+Grão-Ducado de Frankfurt <- fora: 3 anos 1810-1812 max 864
+Grão-Ducado de Hesse <- Eleitorado de Hesse: 2 anos 1813-1814 max 2908
+Grão-Ducado de Hesse <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 2908
+Grão-Ducado de Hesse <- Principado de Waldeck: 9 anos 1806-1814 max 388
+Grão-Ducado de Hesse <- Reino da Baviera: 9 anos 1806-1814 max 720
+Grão-Ducado de Hesse <- Reino da Prússia: 2 anos 1813-1814 max 3799
+Grão-Ducado de Hesse <- Reino da Vestfália: 6 anos 1807-1812 max 2908
+Grão-Ducado de Hesse <- fora: 7 anos 1806-1812 max 4337
+Grão-Ducado de Würzburg <- Reino da Baviera: 8 anos 1806-1813 max 3594
+Grão-Ducado de Würzburg <- Reino da Prússia: 7 anos 1807-1813 max 553
+Grão-Ducado de Würzburg <- fora: 8 anos 1806-1813 max 2692
+Guadalupe (governo de Magloire Pélage) <- fora: 1 anos 1801-1801 max 714
+Gugu-Badhun <- Povos aborígenes: 15 anos 1800-1814 max 938
+Gunditjmara <- Povos aborígenes: 15 anos 1800-1814 max 98
+Guwinmal <- Povos aborígenes: 15 anos 1800-1814 max 573
+Hanau (ocupação francesa) <- Grão-Ducado de Hesse: 4 anos 1806-1809 max 238
+Hanau (ocupação francesa) <- Reino da Baviera: 4 anos 1806-1809 max 952
+Hanôver (ocupação francesa) <- Ducado de Mecklemburgo-Schwerin: 3 anos 1807-1809 max 298
+Hanôver (ocupação francesa) <- Ducado de Mecklemburgo-Strelitz: 4 anos 1806-1809 max 221
+Hanôver (ocupação francesa) <- Ducado de Oldemburgo: 3 anos 1807-1809 max 73
+Hanôver (ocupação francesa) <- Reino da Prússia: 3 anos 1807-1809 max 1575
+Hanôver (ocupação francesa) <- fora: 4 anos 1806-1809 max 4371
+Ho-Chunks (winnebagos) <- Povos indígenas: 15 anos 1800-1814 max 715
+Horda de Bukey (vassala russa) <- Império Russo: 14 anos 1801-1814 max 904
+Horda de Bukey (vassala russa) <- fora: 14 anos 1801-1814 max 134908
+Ilhas Andamão e Nicobar (povos indígenas) <- fora: 3 anos 1800-1802 max 4857
+Ilhas Andamão e Nicobar (povos indígenas) <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 15 anos 1800-1814 max 273
+Illinois (illiniwek) <- Iowa: 15 anos 1800-1814 max 929
+Illinois (illiniwek) <- Povos indígenas: 15 anos 1800-1814 max 540
+Imamato do Iêmen <- Tribos árabes: 15 anos 1800-1814 max 118
+Imamato do Iêmen <- fora: 15 anos 1800-1814 max 148926
+Império Austríaco <- Ducado de Varsóvia: 6 anos 1807-1812 max 17896
+Império Austríaco <- Ducado de Varsóvia (ocupação russa): 2 anos 1813-1814 max 478
+Império Austríaco <- Eleitorado da Baviera: 2 anos 1804-1805 max 1987
+Império Austríaco <- Eleitorado de Baden: 2 anos 1804-1805 max 250
+Império Austríaco <- Eleitorado de Württemberg: 2 anos 1804-1805 max 2073
+Império Austríaco <- Império Francês: 5 anos 1804-1812 max 428
+Império Austríaco <- Império Otomano: 4 anos 1805-1808 max 88
+Império Austríaco <- Império Russo: 9 anos 1804-1814 max 11324
+Império Austríaco <- Principado da Moldávia: 5 anos 1804-1814 max 7593
+Império Austríaco <- Principado da Moldávia (ocupação russa): 6 anos 1806-1811 max 7593
+Império Austríaco <- Principado da Valáquia: 3 anos 1804-1812 max 352
+Império Austríaco <- Principado da Valáquia (ocupação russa): 6 anos 1806-1811 max 352
+Império Austríaco <- Reino da Baviera: 4 anos 1806-1809 max 1006
+Império Austríaco <- Reino da Itália (napoleônico): 4 anos 1805-1808 max 12191
+Império Austríaco <- Reino da Prússia: 7 anos 1804-1814 max 16318
+Império Austríaco <- Reino da Sardenha: 1 anos 1814-1814 max 175
+Império Austríaco <- República Italiana: 1 anos 1804-1804 max 887
+Império Austríaco <- República de Lucca: 1 anos 1804-1804 max 89
+Império Austríaco <- fora: 10 anos 1804-1814 max 17737
+Império Durrani <- Império Sikh: 15 anos 1800-1814 max 46034
+Império Durrani <- fora: 15 anos 1800-1814 max 56616
+Império Francês <- Ducado de Mecklemburgo-Strelitz: 3 anos 1810-1812 max 221
+Império Francês <- Ducado de Nassau: 1 anos 1813-1813 max 238
+Império Francês <- Grão-Ducado de Hesse: 8 anos 1806-1813 max 1759
+Império Francês <- Império Austríaco: 1 anos 1813-1813 max 432
+Império Francês <- Landgraviato de Hesse-Darmstadt: 2 anos 1804-1805 max 1759
+Império Francês <- Principado Soberano dos Países Baixos Unidos: 1 anos 1813-1813 max 1944
+Império Francês <- Principado de Schaumburg-Lippe: 3 anos 1810-1812 max 76
+Império Francês <- Principados de Nassau: 2 anos 1804-1805 max 159
+Império Francês <- Reino da Holanda: 4 anos 1806-1809 max 1944
+Império Francês <- Reino da Itália (napoleônico): 9 anos 1805-1813 max 2198
+Império Francês <- Reino da Prússia: 4 anos 1810-1813 max 8345
+Império Francês <- Reino da Sardenha: 10 anos 1804-1813 max 964
+Império Francês <- Reino da Vestfália: 3 anos 1810-1812 max 22562
+Império Francês <- República Batava: 2 anos 1804-1805 max 1944
+Império Francês <- Suíça: 10 anos 1804-1813 max 1514
+Império Francês <- fora: 9 anos 1804-1812 max 15357
+Império Otomano <- Canatos do Azerbaijão (disputados, controlados pela Rússia): 3 anos 1810-1812 max 925
+Império Otomano <- Egito (ocupação francesa): 1 anos 1800-1800 max 66115
+Império Otomano <- Emirado de Diriyah (Primeiro Estado Saudita): 15 anos 1800-1814 max 319
+Império Otomano <- Império Austríaco: 10 anos 1804-1813 max 1028
+Império Otomano <- Império Francês: 4 anos 1809-1812 max 357
+Império Otomano <- Império Russo: 13 anos 1800-1814 max 2725
+Império Otomano <- Monarquia de Habsburgo: 4 anos 1800-1803 max 413
+Império Otomano <- Principado da Moldávia: 6 anos 1800-1805 max 24048
+Império Otomano <- Principado da Moldávia (ocupação russa): 3 anos 1806-1808 max 348
+Império Otomano <- Principado da Valáquia: 9 anos 1800-1814 max 698
+Império Otomano <- Principado da Valáquia (ocupação russa): 3 anos 1806-1808 max 698
+Império Otomano <- Príncipe-Bispado de Montenegro: 15 anos 1800-1814 max 4516
+Império Otomano <- Reino da Itália (napoleônico): 4 anos 1805-1808 max 357
+Império Otomano <- fora: 9 anos 1804-1812 max 38033
+Império Qing <- Império Durrani: 15 anos 1800-1814 max 496
+Império Qing <- Império Russo: 15 anos 1800-1814 max 176433
+Império Qing <- Reino de Joseon: 15 anos 1800-1814 max 926
+Império Qing <- Zhuz Sênior cazaque: 15 anos 1800-1814 max 512
+Império Qing <- fora: 15 anos 1800-1814 max 143909
+Império Qing <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 210
+Império Russo <- Canato de Kokand: 1 anos 1808-1808 max 94
+Império Russo <- Canatos de Erivã e Nakhchivan (Pérsia): 14 anos 1801-1814 max 12834
+Império Russo <- Canatos do Azerbaijão: 4 anos 1800-1803 max 10351
+Império Russo <- Canatos do Azerbaijão (disputados, controlados pela Rússia): 7 anos 1806-1812 max 10351
+Império Russo <- Ducado de Varsóvia: 6 anos 1807-1812 max 10366
+Império Russo <- Ducado de Varsóvia (ocupação russa): 2 anos 1813-1814 max 10366
+Império Russo <- Finlândia (ocupação russa): 1 anos 1808-1808 max 10700
+Império Russo <- Grão-Ducado da Finlândia: 3 anos 1809-1811 max 19099
+Império Russo <- Império Austríaco: 3 anos 1812-1814 max 165
+Império Russo <- Império Otomano: 10 anos 1805-1814 max 470
+Império Russo <- Império Qing: 15 anos 1800-1814 max 8986
+Império Russo <- Principado da Mingrélia (vassalo russo): 5 anos 1810-1814 max 2174
+Império Russo <- Principado da Moldávia: 3 anos 1812-1814 max 13011
+Império Russo <- Pérsia: 15 anos 1800-1814 max 6486
+Império Russo <- Reino da Prússia: 6 anos 1800-1805 max 823
+Império Russo <- Reino de Imereti: 4 anos 1800-1803 max 822
+Império Russo <- Reino de Imereti (vassalo russo): 6 anos 1804-1809 max 822
+Império Russo <- Suécia: 8 anos 1800-1807 max 10700
+Império Russo <- fora: 15 anos 1800-1814 max 204656
+Império Sikh <- Império Durrani: 15 anos 1800-1814 max 84270
+Império Sikh <- Império Qing: 15 anos 1800-1814 max 4200
+Império Sikh <- fora: 15 anos 1800-1814 max 108743
+Império Sikh <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 53984
+Iraque (mamelucos de Bagdá, vassalos otomanos) <- Emirado de Diriyah (Primeiro Estado Saudita): 15 anos 1800-1814 max 1494
+Iraque (mamelucos de Bagdá, vassalos otomanos) <- Império Otomano: 15 anos 1800-1814 max 376520
+Iraque (mamelucos de Bagdá, vassalos otomanos) <- Pérsia: 15 anos 1800-1814 max 721
+Japão (xogunato Tokugawa) <- Império Russo: 15 anos 1800-1814 max 2342
+Japão (xogunato Tokugawa) <- Reino de Ryukyu: 15 anos 1800-1814 max 437
+Jarais (Reis do Fogo e da Água) <- Vietnã (dinastia Nguyễn): 13 anos 1802-1814 max 35501
+Jarais (Reis do Fogo e da Água) <- fora: 2 anos 1800-1801 max 35862
+Jardwadjali <- Povos aborígenes: 15 anos 1800-1814 max 297
+Jaru <- Ngarti: 15 anos 1800-1814 max 468
+Jever (Império Russo) <- Ducado de Oldemburgo: 6 anos 1800-1805 max 74
+Jever (Império Russo) <- Eleitorado de Hanôver: 4 anos 1800-1805 max 74
+Jever (Império Russo) <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 74
+Jever (Império Russo) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 74
+Jever (Império Russo) <- Reino da Prússia: 6 anos 1800-1805 max 147
+Jever (Império Russo) <- fora: 1 anos 1806-1806 max 368
+Juhup-Yuju/Yuhupdëh <- Miranha: 15 anos 1800-1814 max 991
+Junta Suprema de Caracas <- Nova Granada (juntas autônomas): 1 anos 1810-1810 max 487
+Kaantju <- Povos aborígenes: 15 anos 1800-1814 max 121
+Kalkadoon <- Wakabunga: 15 anos 1800-1814 max 116
+Karategin e Darvaz (principados independentes) <- Emirado de Bukhara: 15 anos 1800-1814 max 19005
+Karategin e Darvaz (principados independentes) <- Império Durrani: 15 anos 1800-1814 max 584
+Karategin e Darvaz (principados independentes) <- fora: 15 anos 1800-1814 max 1836
+Kaurna Pangkarra <- Povos aborígenes: 15 anos 1800-1814 max 207
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 15 anos 1800-1814 max 123
+Kharan e Chagai (chefes balúchis) <- fora: 15 anos 1800-1814 max 113168
+Kichwa del Río Napo <- Muina Murui / Murui-Muinanɨ: 15 anos 1800-1814 max 124
+Kichwa del Río Napo <- Nova Granada (juntas autônomas): 1 anos 1810-1810 max 619
+Kichwa del Río Napo <- Povos indígenas: 15 anos 1800-1814 max 495
+Kichwa del Río Napo <- Províncias Unidas de Nova Granada: 4 anos 1811-1814 max 619
+Kichwa del Río Napo <- Vice-Reino de Nova Granada (Espanha): 15 anos 1800-1814 max 867
+Kija <- Ngarinyin: 15 anos 1800-1814 max 238
+Kokatha <- Yankuntjatjara: 15 anos 1800-1814 max 327
+Kooma <- Muruwari: 15 anos 1800-1814 max 217
+Kukatja <- Pintupi: 15 anos 1800-1814 max 694
+Kullilla <- Povos aborígenes: 15 anos 1800-1814 max 435
+Kunja <- Povos aborígenes: 15 anos 1800-1814 max 109
+Kurtjar <- Povos aborígenes: 15 anos 1800-1814 max 236
+Kuwait <- Império Otomano: 15 anos 1800-1814 max 107
+Landgraviato de Hesse-Darmstadt <- Eleitorado da Baviera: 4 anos 1802-1805 max 239
+Landgraviato de Hesse-Darmstadt <- Eleitorado de Baden: 3 anos 1803-1805 max 162
+Landgraviato de Hesse-Darmstadt <- Eleitorado de Hesse: 3 anos 1803-1805 max 2199
+Landgraviato de Hesse-Darmstadt <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 2199
+Landgraviato de Hesse-Darmstadt <- Margraviato de Baden: 3 anos 1800-1802 max 164
+Landgraviato de Hesse-Darmstadt <- Principado de Waldeck: 6 anos 1800-1805 max 388
+Landgraviato de Hesse-Darmstadt <- Principados de Nassau: 2 anos 1800-1801 max 80
+Landgraviato de Hesse-Darmstadt <- República Francesa (Consulado): 2 anos 1800-1801 max 82
+Landgraviato de Hesse-Darmstadt <- fora: 4 anos 1802-1805 max 3871
+Landgraviato de Hesse-Homburg <- Eleitorado de Hesse: 3 anos 1803-1805 max 79
+Landgraviato de Hesse-Homburg <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 238
+Landgraviato de Hesse-Kassel <- Eleitorado da Baviera: 3 anos 1800-1802 max 952
+Landgraviato de Hesse-Kassel <- Eleitorado de Hanôver: 3 anos 1800-1802 max 843
+Landgraviato de Hesse-Kassel <- Landgraviato de Hesse-Darmstadt: 3 anos 1800-1802 max 317
+Landgraviato de Hesse-Kassel <- Principado de Waldeck: 3 anos 1800-1802 max 312
+Landgraviato de Hesse-Kassel <- Reino da Prússia: 3 anos 1800-1802 max 698
+Landgraviato de Hesse-Kassel <- fora: 3 anos 1800-1802 max 1016
+Legações (ocupação austríaca) <- Estados Papais: 1 anos 1814-1814 max 9910
+Legações (ocupação austríaca) <- Império Austríaco: 1 anos 1814-1814 max 88
+Luisiana (Espanha) <- Dakotas (santees): 3 anos 1800-1802 max 15374
+Luisiana (Espanha) <- Estados Unidos: 3 anos 1800-1802 max 398
+Luisiana (Espanha) <- Illinois (illiniwek): 3 anos 1800-1802 max 34395
+Luisiana (Espanha) <- Iowa: 3 anos 1800-1802 max 74341
+Luisiana (Espanha) <- Nakotas (yanktons): 3 anos 1800-1802 max 30642
+Luisiana (Espanha) <- Osages: 3 anos 1800-1802 max 120317
+Luisiana (Espanha) <- Povos indígenas: 3 anos 1800-1802 max 3577
+Luisiana (Espanha) <- Quapaw: 3 anos 1800-1802 max 13017
+Luisiana (Espanha) <- Shoshones: 3 anos 1800-1802 max 72783
+Luthigh <- Povos aborígenes: 15 anos 1800-1814 max 484
+Lübeck (ocupação francesa) <- Ducado de Oldemburgo: 3 anos 1807-1809 max 73
+Lübeck (ocupação francesa) <- Reino da Prússia: 3 anos 1807-1809 max 73
+Lübeck (ocupação francesa) <- fora: 1 anos 1806-1806 max 146
+Madeira (ocupação britânica) <- Portugal (ocupação francesa): 1 anos 1807-1807 max 417
+Madeira (ocupação britânica) <- Reino de Portugal: 1 anos 1801-1801 max 417
+Maguindanao, Buayan e Lanao (sultanatos moros) <- Filipinas (Espanha): 15 anos 1800-1814 max 53234
+Marcas (ocupação napolitana) <- Estados Papais: 1 anos 1814-1814 max 9643
+Mardu <- Pintupi: 15 anos 1800-1814 max 455
+Margraviato de Baden <- Ducado de Württemberg: 1 anos 1802-1802 max 913
+Margraviato de Baden <- Eleitorado da Baviera: 1 anos 1802-1802 max 248
+Margraviato de Baden <- Landgraviato de Hesse-Darmstadt: 1 anos 1802-1802 max 483
+Marrocos <- fora: 15 anos 1800-1814 max 1274
+Martinica <- fora: 1 anos 1814-1814 max 719
+Mascate e Omã <- Emirado de Diriyah (Primeiro Estado Saudita): 15 anos 1800-1814 max 1168
+Mascate e Omã <- fora: 15 anos 1800-1814 max 123
+Mashco Piro <- Alto Peru (realistas): 4 anos 1811-1814 max 243
+Mashco Piro <- Províncias Unidas do Rio da Prata: 1 anos 1810-1810 max 122
+Mashco Piro <- Vice-Reino do Rio da Prata (Espanha): 10 anos 1800-1809 max 122
+Mashhad (afexáridas) <- Pérsia: 3 anos 1800-1802 max 17178
+Maurício (ocupação britânica) <- fora: 5 anos 1810-1814 max 1511
+Mayi-Kutuna <- Wakabunga: 15 anos 1800-1814 max 234
+Menomini <- Povos indígenas: 15 anos 1800-1814 max 260
+Missouri <- Osages: 12 anos 1800-1811 max 194
+Monarquia de Habsburgo <- Ducado de Parma: 1 anos 1800-1800 max 88
+Monarquia de Habsburgo <- Ducado de Württemberg: 3 anos 1800-1802 max 2403
+Monarquia de Habsburgo <- Eleitorado da Baviera: 4 anos 1800-1803 max 2313
+Monarquia de Habsburgo <- Eleitorado de Baden: 1 anos 1803-1803 max 250
+Monarquia de Habsburgo <- Eleitorado de Württemberg: 1 anos 1803-1803 max 2073
+Monarquia de Habsburgo <- Império Russo: 3 anos 1801-1803 max 2135
+Monarquia de Habsburgo <- Margraviato de Baden: 3 anos 1800-1802 max 1661
+Monarquia de Habsburgo <- Principado da Moldávia: 4 anos 1800-1803 max 7593
+Monarquia de Habsburgo <- Príncipe-Bispado de Trento: 3 anos 1800-1802 max 5355
+Monarquia de Habsburgo <- Reino da Prússia: 4 anos 1800-1803 max 18221
+Monarquia de Habsburgo <- Reino da Sardenha: 2 anos 1800-1801 max 439
+Monarquia de Habsburgo <- República Cisalpina: 1 anos 1801-1801 max 887
+Monarquia de Habsburgo <- República Francesa (Consulado): 3 anos 1801-1803 max 176
+Monarquia de Habsburgo <- República Helvética: 3 anos 1800-1802 max 1697
+Monarquia de Habsburgo <- República Italiana: 2 anos 1802-1803 max 887
+Monarquia de Habsburgo <- República de Lucca: 3 anos 1801-1803 max 89
+Montevidéu (realistas, sitiada) <- fora: 2 anos 1812-1813 max 509
+Médio Syr Darya (disputado entre cazaques e Kokand) <- fora: 7 anos 1808-1814 max 106830
+Nababado de Bahawalpur <- Amirados do Sind (Talpur): 15 anos 1800-1814 max 437
+Nababado de Bahawalpur <- Império Sikh: 15 anos 1800-1814 max 43619
+Nababado de Bahawalpur <- Reinos rajputes (tributários dos maratas): 15 anos 1800-1814 max 656
+Nababado de Bahawalpur <- fora: 9 anos 1800-1808 max 107
+Nababado de Bahawalpur <- Índia (Companhia Britânica das Índias Orientais): 6 anos 1809-1814 max 107
+Nababado do Carnático (Arcot) <- Índia (Companhia Britânica das Índias Orientais): 1 anos 1800-1800 max 50377
+Nakako <- Pitjantjatjara: 15 anos 1800-1814 max 221
+Narangga <- Povos aborígenes: 15 anos 1800-1814 max 101
+Nawu <- Povos aborígenes: 15 anos 1800-1814 max 208
+Negeri Sembilan <- Malaca (ocupação britânica): 15 anos 1800-1814 max 248
+Negeri Sembilan <- fora: 15 anos 1800-1814 max 6312
+Nepal <- Awadh (nababos): 13 anos 1801-1813 max 330
+Nepal <- fora: 7 anos 1800-1808 max 21110
+Nepal <- Índia (Companhia Britânica das Índias Orientais): 11 anos 1803-1813 max 13829
+Nepal (Guerra Anglo-Nepalesa) <- Awadh (nababos): 1 anos 1814-1814 max 330
+Nepal (Guerra Anglo-Nepalesa) <- Índia (Companhia Britânica das Índias Orientais): 1 anos 1814-1814 max 13829
+Ngamini <- Wangkangurru: 15 anos 1800-1814 max 111
+Ngamini <- Yarluyandi: 15 anos 1800-1814 max 4228
+Ngamini <- Yawarawarka: 15 anos 1800-1814 max 111
+Ngarrindjeri <- Povos aborígenes: 15 anos 1800-1814 max 201
+Ngatatjara <- Pintupi: 15 anos 1800-1814 max 113
+Nguburinji <- Povos aborígenes: 15 anos 1800-1814 max 118
+Nguburinji <- Wakabunga: 15 anos 1800-1814 max 352
+Ngurraiillam <- Povos aborígenes: 15 anos 1800-1814 max 300
+Ngurraiillam <- Taungurung: 15 anos 1800-1814 max 100
+Nova Brunswick <- Estados Unidos: 12 anos 1800-1811 max 2472
+Nova Brunswick <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 2472
+Nova Brunswick <- fora: 15 anos 1800-1814 max 6530
+Nova Gales do Sul (britânica) <- Arrernte: 15 anos 1800-1814 max 17636
+Nova Gales do Sul (britânica) <- Bularnu: 15 anos 1800-1814 max 12035
+Nova Gales do Sul (britânica) <- Luritja: 15 anos 1800-1814 max 3003
+Nova Gales do Sul (britânica) <- Pitjantjatjara: 15 anos 1800-1814 max 27904
+Nova Gales do Sul (britânica) <- Povos aborígenes: 15 anos 1800-1814 max 138145
+Nova Gales do Sul (britânica) <- Wakabunga: 15 anos 1800-1814 max 18444
+Nova Gales do Sul (britânica) <- Wakaya: 15 anos 1800-1814 max 4420
+Nova Gales do Sul (britânica) <- Wangkangurru: 15 anos 1800-1814 max 38240
+Nova Gales do Sul (britânica) <- Yankuntjatjara: 15 anos 1800-1814 max 51473
+Nova Granada (juntas autônomas) <- Miranha: 1 anos 1810-1810 max 16230
+Nova Granada (juntas autônomas) <- Muina Murui / Murui-Muinanɨ: 1 anos 1810-1810 max 496
+Nova Granada (juntas autônomas) <- Povos indígenas: 1 anos 1810-1810 max 8301
+Nova Granada (juntas autônomas) <- Tanimuka: 1 anos 1810-1810 max 5576
+Nukunu <- Povos aborígenes: 15 anos 1800-1814 max 104
+Nyawaygi <- Povos aborígenes: 15 anos 1800-1814 max 235
+Ojíbuas <- Estados Unidos: 12 anos 1800-1811 max 738
+Ojíbuas <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 738
+Ojíbuas <- fora: 15 anos 1800-1814 max 410
+Omaha <- Povos indígenas: 15 anos 1800-1814 max 184
+Orange-Nassau (restaurado) <- Ducado de Nassau: 2 anos 1813-1814 max 393
+Orange-Nassau (restaurado) <- Eleitorado de Hesse: 2 anos 1813-1814 max 314
+Orange-Nassau (restaurado) <- Império Francês: 1 anos 1813-1813 max 157
+Orange-Nassau (restaurado) <- Reino da Prússia: 2 anos 1813-1814 max 783
+Ordem Teutônica <- Eleitorado da Baviera: 6 anos 1800-1805 max 648
+Ordem Teutônica <- Margraviato de Baden: 2 anos 1800-1801 max 162
+Oto <- Povos indígenas: 12 anos 1800-1811 max 94
+Paiutes do norte <- Shoshones: 15 anos 1800-1814 max 1653
+Palatinado e Hesse renano (administração austro-bávara) <- Ducado de Nassau: 1 anos 1814-1814 max 317
+Palatinado e Hesse renano (administração austro-bávara) <- Grão-Ducado de Baden: 1 anos 1814-1814 max 161
+Palatinado e Hesse renano (administração austro-bávara) <- Grão-Ducado de Hesse: 1 anos 1814-1814 max 1839
+Palatinado e Hesse renano (administração austro-bávara) <- Reino da Baviera: 1 anos 1814-1814 max 6684
+Palatinado e Hesse renano (administração austro-bávara) <- Reino da Prússia: 1 anos 1814-1814 max 4561
+Paraguai <- Alto Peru (realistas): 4 anos 1811-1814 max 133939
+Paraguai <- Províncias Unidas do Rio da Prata: 4 anos 1811-1814 max 880
+Paraguai (Espanha; governador Velasco) <- Províncias Unidas do Rio da Prata: 1 anos 1810-1810 max 134933
+Parma e Placência (administração francesa) <- Império Francês: 4 anos 1804-1807 max 5720
+Parma e Placência (administração francesa) <- Reino da Sardenha: 6 anos 1802-1807 max 88
+Parma e Placência (administração francesa) <- República Francesa (Consulado): 2 anos 1802-1803 max 5720
+Parma e Placência (administração francesa) <- República Italiana: 3 anos 1802-1804 max 89
+Paxalato de Trípoli (dinastia Caramanli) <- Tuaregues: 15 anos 1800-1814 max 1843
+Paxalato de Trípoli (dinastia Caramanli) <- fora: 15 anos 1800-1814 max 1107
+Penang (Companhia Britânica das Índias Orientais) <- fora: 15 anos 1800-1814 max 494
+Pintupi <- Doolboong/Miriwoong: 15 anos 1800-1814 max 596
+Pintupi <- Povos aborígenes: 15 anos 1800-1814 max 3564
+Pirlatapa <- Povos aborígenes: 15 anos 1800-1814 max 108
+Pomerânia Sueca <- fora: 1 anos 1806-1806 max 364
+Pomerânia Sueca (ocupação francesa) <- Reino da Prússia: 1 anos 1807-1807 max 292
+Povos aborígenes <- Andegerebenha: 15 anos 1800-1814 max 1258
+Povos aborígenes <- Doolboong/Miriwoong: 15 anos 1800-1814 max 8473
+Povos aborígenes <- Gurindji: 15 anos 1800-1814 max 118
+Povos aborígenes <- Ngarti: 15 anos 1800-1814 max 20128
+Povos aborígenes <- Pintupi: 15 anos 1800-1814 max 68412
+Povos aborígenes <- Warlpiri: 15 anos 1800-1814 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 3 anos 1800-1802 max 5343
+Povos bantos <- Colônia do Cabo: 1 anos 1814-1814 max 13319
+Povos bantos <- Colônia do Cabo (República Batava): 3 anos 1803-1805 max 13319
+Povos bantos <- Colônia do Cabo (ocupação britânica): 3 anos 1800-1802 max 13319
+Povos bantos <- Povos coissãs: 15 anos 1800-1814 max 43582
+Povos bantos <- Suazilândia: 15 anos 1800-1814 max 222
+Povos bantos <- fora: 15 anos 1800-1814 max 1167033
+Povos coissãs <- Colônia do Cabo: 1 anos 1814-1814 max 218175
+Povos coissãs <- Colônia do Cabo (República Batava): 3 anos 1803-1805 max 263543
+Povos coissãs <- Colônia do Cabo (ocupação britânica): 3 anos 1800-1802 max 263543
+Povos coissãs <- Povos bantos: 15 anos 1800-1814 max 357828
+Povos coissãs <- fora: 15 anos 1800-1814 max 249579
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Império Qing: 15 anos 1800-1814 max 93549
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 15 anos 1800-1814 max 6136
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino da Birmânia: 15 anos 1800-1814 max 22290
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 15 anos 1800-1814 max 112
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 3 anos 1800-1802 max 17886
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 39288
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 15 anos 1800-1814 max 68048
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 15 anos 1800-1814 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Sultanato Funje: 15 anos 1800-1814 max 32764
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 15 anos 1800-1814 max 597288
+Povos e chefias da África Central <- Povos bantos: 15 anos 1800-1814 max 651569
+Povos e chefias da África Central <- Tuaregues: 15 anos 1800-1814 max 665032
+Povos e chefias da África Central <- fora: 15 anos 1800-1814 max 972172
+Povos e chefias da África Ocidental <- Povos bantos: 15 anos 1800-1814 max 49314
+Povos e chefias da África Ocidental <- Tuaregues: 15 anos 1800-1814 max 309490
+Povos e chefias da África Ocidental <- fora: 15 anos 1800-1814 max 2517734
+Povos e chefias da África Oriental <- Povos bantos: 15 anos 1800-1814 max 1414320
+Povos e chefias da África Oriental <- fora: 15 anos 1800-1814 max 408657
+Povos fueguinos (selknam, yámana e outros) <- Capitania-Geral do Chile (Espanha): 11 anos 1800-1814 max 92910
+Povos fueguinos (selknam, yámana e outros) <- Chile (Pátria Velha): 4 anos 1810-1813 max 92910
+Povos fueguinos (selknam, yámana e outros) <- Províncias Unidas do Rio da Prata: 5 anos 1810-1814 max 23377
+Povos fueguinos (selknam, yámana e outros) <- Puelmapu (mapuches, ranqueles e tehuelches): 15 anos 1800-1814 max 314
+Povos fueguinos (selknam, yámana e outros) <- Vice-Reino do Rio da Prata (Espanha): 10 anos 1800-1809 max 23377
+Povos indígenas <- Alto Peru (realistas): 4 anos 1811-1814 max 70031
+Povos indígenas <- Caddo: 15 anos 1800-1814 max 7378
+Povos indígenas <- Estado do Brasil (Portugal): 8 anos 1800-1807 max 291539
+Povos indígenas <- Estado do Brasil (Portugal; sede da corte): 7 anos 1808-1814 max 330740
+Povos indígenas <- Eyaq: 5 anos 1800-1804 max 11121
+Povos indígenas <- Kiowa: 15 anos 1800-1814 max 5573
+Povos indígenas <- Nova Caledônia (postos de peles britânicos): 2 anos 1805-1806 max 474033
+Povos indígenas <- Osages: 15 anos 1800-1814 max 53920
+Povos indígenas <- Povos atabascanos: 5 anos 1800-1804 max 330502
+Povos indígenas <- Províncias Unidas do Rio da Prata: 1 anos 1810-1810 max 2071
+Povos indígenas <- Shoshones: 7 anos 1800-1806 max 76474
+Povos indígenas <- Terra de Rupert (Cia. da Baía de Hudson): 2 anos 1805-1806 max 78
+Povos indígenas <- Vice-Reino de Nova Granada (Espanha): 15 anos 1800-1814 max 123
+Povos indígenas <- Vice-Reino do Peru (Espanha): 15 anos 1800-1814 max 107528
+Povos indígenas <- Vice-Reino do Rio da Prata (Espanha): 10 anos 1800-1809 max 2071
+Povos indígenas <- Yine: 15 anos 1800-1814 max 243
+Povos indígenas <- fora: 7 anos 1800-1806 max 16058
+Povos papuas <- fora: 5 anos 1806-1810 max 399037
+Povos papuas <- Índias Orientais Holandesas: 6 anos 1800-1805 max 399037
+Povos papuas <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 399037
+Povos sothos e tswanas <- Povos coissãs: 15 anos 1800-1814 max 185300
+Povos sothos e tswanas <- fora: 15 anos 1800-1814 max 129647
+Povos tswanas e coranas <- Colônia do Cabo: 1 anos 1814-1814 max 83741
+Povos tswanas e coranas <- Colônia do Cabo (República Batava): 3 anos 1803-1805 max 83741
+Povos tswanas e coranas <- Colônia do Cabo (ocupação britânica): 3 anos 1800-1802 max 83741
+Povos tswanas e coranas <- Povos coissãs: 15 anos 1800-1814 max 43289
+Povos tswanas e coranas <- fora: 8 anos 1806-1813 max 83741
+Prebostado de Ellwangen <- Eleitorado da Baviera: 2 anos 1800-1801 max 1057
+Primeira República da Venezuela <- Províncias Unidas de Nova Granada: 1 anos 1811-1811 max 487
+Principado da Abecásia <- fora: 10 anos 1800-1809 max 90
+Principado da Abecásia (vassalo russo) <- fora: 5 anos 1810-1814 max 90
+Principado da Moldávia <- Império Austríaco: 5 anos 1804-1814 max 2865
+Principado da Moldávia <- Império Russo: 3 anos 1812-1814 max 165
+Principado da Moldávia <- Monarquia de Habsburgo: 4 anos 1800-1803 max 2865
+Principado da Moldávia (ocupação russa) <- Império Austríaco: 6 anos 1806-1811 max 2865
+Principado da Valáquia <- Principado da Moldávia: 9 anos 1800-1814 max 1649
+Principado da Valáquia (ocupação russa) <- Império Otomano: 2 anos 1810-1811 max 537
+Principado da Valáquia (ocupação russa) <- Principado da Moldávia (ocupação russa): 6 anos 1806-1811 max 1649
+Principado de Anhalt-Bernburg <- Reino da Prússia: 6 anos 1800-1805 max 459
+Principado de Anhalt-Bernburg <- fora: 6 anos 1800-1805 max 460
+Principado de Anhalt-Dessau <- Reino da Prússia: 6 anos 1800-1805 max 688
+Principado de Anhalt-Dessau <- fora: 6 anos 1800-1805 max 153
+Principado de Anhalt-Köthen <- Reino da Prússia: 6 anos 1800-1805 max 306
+Principado de Anhalt-Köthen <- fora: 6 anos 1800-1805 max 460
+Principado de Aschaffenburg e Ratisbona (arquichanceler Dalberg) <- Eleitorado da Baviera: 4 anos 1802-1805 max 1991
+Principado de Brunsvique-Wolfenbüttel <- Eleitorado de Hanôver: 4 anos 1800-1805 max 1373
+Principado de Brunsvique-Wolfenbüttel <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 1373
+Principado de Brunsvique-Wolfenbüttel <- Reino da Prússia: 6 anos 1800-1805 max 1825
+Principado de Fürstenberg <- Ducado de Württemberg: 3 anos 1800-1802 max 1076
+Principado de Fürstenberg <- Eleitorado de Baden: 3 anos 1803-1805 max 830
+Principado de Fürstenberg <- Eleitorado de Württemberg: 3 anos 1803-1805 max 1076
+Principado de Fürstenberg <- Margraviato de Baden: 3 anos 1800-1802 max 830
+Principado de Hohenlohe <- Ducado de Württemberg: 3 anos 1800-1802 max 486
+Principado de Hohenlohe <- Eleitorado da Baviera: 6 anos 1800-1805 max 404
+Principado de Hohenlohe <- Eleitorado de Baden: 3 anos 1803-1805 max 81
+Principado de Hohenlohe <- Eleitorado de Württemberg: 3 anos 1803-1805 max 486
+Principado de Hohenlohe <- Margraviato de Baden: 3 anos 1800-1802 max 81
+Principado de Hohenzollern-Hechingen <- Ducado de Württemberg: 3 anos 1800-1802 max 165
+Principado de Hohenzollern-Hechingen <- Eleitorado de Württemberg: 3 anos 1803-1805 max 165
+Principado de Hohenzollern-Sigmaringen <- Ducado de Württemberg: 3 anos 1800-1802 max 744
+Principado de Hohenzollern-Sigmaringen <- Eleitorado de Württemberg: 3 anos 1803-1805 max 744
+Principado de Hohenzollern-Sigmaringen <- Reino de Württemberg: 9 anos 1806-1814 max 579
+Principado de Isenburg <- Eleitorado de Hesse: 2 anos 1813-1814 max 158
+Principado de Isenburg <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 158
+Principado de Isenburg <- Grão-Ducado de Hesse: 9 anos 1806-1814 max 239
+Principado de Isenburg <- Reino da Baviera: 9 anos 1806-1814 max 317
+Principado de Isenburg <- Reino da Vestfália: 6 anos 1807-1812 max 158
+Principado de Leiningen <- Eleitorado da Baviera: 4 anos 1802-1805 max 964
+Principado de Leiningen <- Eleitorado de Baden: 3 anos 1803-1805 max 1127
+Principado de Leiningen <- Landgraviato de Hesse-Darmstadt: 4 anos 1802-1805 max 161
+Principado de Leiningen <- Margraviato de Baden: 1 anos 1802-1802 max 1127
+Principado de Lippe <- Eleitorado de Hanôver: 4 anos 1800-1805 max 457
+Principado de Lippe <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 457
+Principado de Lippe <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 457
+Principado de Lippe <- Hanôver (ocupação francesa): 4 anos 1806-1809 max 457
+Principado de Lippe <- Reino de Hanôver: 1 anos 1814-1814 max 457
+Principado de Lucca e Piombino <- Império Francês: 6 anos 1807-1813 max 1337
+Principado de Lucca e Piombino <- Reino da Itália (napoleônico): 9 anos 1805-1813 max 445
+Principado de Nassau-Orange-Fulda <- Eleitorado da Baviera: 4 anos 1802-1805 max 554
+Principado de Nassau-Orange-Fulda <- Eleitorado de Hanôver: 2 anos 1802-1805 max 230
+Principado de Nassau-Orange-Fulda <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 230
+Principado de Nassau-Orange-Fulda <- Eleitorado de Hesse: 3 anos 1803-1805 max 472
+Principado de Nassau-Orange-Fulda <- Landgraviato de Hesse-Kassel: 1 anos 1802-1802 max 472
+Principado de Nassau-Orange-Fulda <- Reino da Prússia: 4 anos 1802-1805 max 79
+Principado de Nassau-Orange-Fulda <- fora: 4 anos 1802-1805 max 942
+Principado de Neuchâtel (Prússia) <- República Helvética: 3 anos 1800-1802 max 676
+Principado de Neuchâtel (Prússia) <- Suíça: 3 anos 1803-1805 max 676
+Principado de Neuchâtel (marechal Berthier) <- Suíça: 8 anos 1806-1813 max 676
+Principado de Piombino <- fora: 1 anos 1800-1800 max 272
+Principado de Pontecorvo (Bernadotte) <- Estados Papais: 3 anos 1806-1814 max 93
+Principado de Pontecorvo (Bernadotte) <- Estados Papais (ocupação francesa): 1 anos 1808-1808 max 93
+Principado de Pontecorvo (Bernadotte) <- Império Francês: 5 anos 1809-1813 max 93
+Principado de Reuss-Gera (linha mais nova) <- fora: 15 anos 1800-1814 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- Eleitorado da Saxônia: 6 anos 1800-1805 max 79
+Principado de Reuss-Greiz (linha mais velha) <- Reino da Saxônia: 7 anos 1806-1812 max 79
+Principado de Reuss-Greiz (linha mais velha) <- fora: 2 anos 1813-1814 max 157
+Principado de Rheina-Wolbeck (Looz-Corswarem) <- Eleitorado de Hanôver: 2 anos 1802-1805 max 301
+Principado de Rheina-Wolbeck (Looz-Corswarem) <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 301
+Principado de Rheina-Wolbeck (Looz-Corswarem) <- República Batava: 4 anos 1802-1805 max 76
+Principado de Rheina-Wolbeck (Looz-Corswarem) <- fora: 4 anos 1802-1805 max 608
+Principado de Salm <- fora: 8 anos 1802-1809 max 2139
+Principado de Schaumburg-Lippe <- Eleitorado de Hanôver: 4 anos 1800-1805 max 227
+Principado de Schaumburg-Lippe <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 227
+Principado de Schaumburg-Lippe <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 227
+Principado de Schaumburg-Lippe <- Hanôver (ocupação francesa): 4 anos 1806-1809 max 227
+Principado de Schaumburg-Lippe <- Reino de Hanôver: 1 anos 1814-1814 max 227
+Principado de Schwarzburg-Rudolstadt <- Reino da Prússia: 14 anos 1800-1814 max 464
+Principado de Schwarzburg-Rudolstadt <- Reino da Vestfália: 6 anos 1807-1812 max 77
+Principado de Schwarzburg-Rudolstadt <- fora: 15 anos 1800-1814 max 1170
+Principado de Schwarzburg-Sondershausen <- Ducado de Brunsvique: 2 anos 1813-1814 max 77
+Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbüttel: 6 anos 1800-1805 max 77
+Principado de Schwarzburg-Sondershausen <- Reino da Prússia: 14 anos 1800-1814 max 310
+Principado de Schwarzburg-Sondershausen <- fora: 15 anos 1800-1814 max 1090
+Principado de Thuận Thành (cham, vassalo do Vietnã) <- Vietnã (dinastia Nguyễn): 13 anos 1802-1814 max 5099
+Principado de Thuận Thành (cham, vassalo do Vietnã) <- fora: 2 anos 1800-1801 max 5220
+Principado de Waldeck <- Eleitorado de Hanôver: 4 anos 1800-1805 max 76
+Principado de Waldeck <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 76
+Principado de Waldeck <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 76
+Principado de Waldeck <- Eleitorado de Hesse: 5 anos 1803-1814 max 310
+Principado de Waldeck <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 310
+Principado de Waldeck <- Hanôver (ocupação francesa): 4 anos 1806-1809 max 76
+Principado de Waldeck <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 388
+Principado de Waldeck <- Reino da Prússia: 14 anos 1800-1814 max 309
+Principado de Waldeck <- Reino da Vestfália: 6 anos 1807-1812 max 310
+Principado de Waldeck <- Reino de Hanôver: 1 anos 1814-1814 max 76
+Principado de Waldeck <- fora: 1 anos 1806-1806 max 309
+Principado-Arcebispado de Salzburgo <- Monarquia de Habsburgo: 3 anos 1800-1802 max 927
+Principado-Bispado de Augsburgo <- Eleitorado da Baviera: 2 anos 1800-1801 max 3232
+Principado-Bispado de Augsburgo <- Monarquia de Habsburgo: 2 anos 1800-1801 max 84
+Principado-Bispado de Bamberg <- Eleitorado da Baviera: 2 anos 1800-1801 max 3032
+Principado-Bispado de Bamberg <- fora: 2 anos 1800-1801 max 317
+Principado-Bispado de Constança <- Ducado de Württemberg: 2 anos 1800-1801 max 417
+Principado-Bispado de Constança <- Margraviato de Baden: 2 anos 1800-1801 max 83
+Principado-Bispado de Eichstätt <- Eleitorado da Baviera: 2 anos 1800-1801 max 1219
+Principado-Bispado de Espira <- Landgraviato de Hesse-Darmstadt: 2 anos 1800-1801 max 81
+Principado-Bispado de Espira <- Margraviato de Baden: 2 anos 1800-1801 max 405
+Principado-Bispado de Estrasburgo <- Ducado de Württemberg: 2 anos 1800-1801 max 164
+Principado-Bispado de Estrasburgo <- Margraviato de Baden: 2 anos 1800-1801 max 493
+Principado-Bispado de Fulda <- Eleitorado da Baviera: 2 anos 1800-1801 max 633
+Principado-Bispado de Fulda <- Landgraviato de Hesse-Kassel: 2 anos 1800-1801 max 472
+Principado-Bispado de Fulda <- Reino da Prússia: 2 anos 1800-1801 max 79
+Principado-Bispado de Fulda <- fora: 2 anos 1800-1801 max 864
+Principado-Bispado de Hildesheim <- Eleitorado de Hanôver: 2 anos 1800-1801 max 1676
+Principado-Bispado de Hildesheim <- Reino da Prússia: 2 anos 1800-1801 max 76
+Principado-Bispado de Lübeck <- Ducado de Holstein (Dinamarca): 2 anos 1800-1801 max 146
+Principado-Bispado de Lübeck <- Ducado de Oldemburgo: 2 anos 1800-1801 max 73
+Principado-Bispado de Münster <- Ducado de Oldemburgo: 2 anos 1800-1801 max 1870
+Principado-Bispado de Münster <- Eleitorado de Hanôver: 2 anos 1800-1801 max 2850
+Principado-Bispado de Münster <- República Batava: 2 anos 1800-1801 max 75
+Principado-Bispado de Münster <- fora: 2 anos 1800-1801 max 5731
+Principado-Bispado de Osnabrück <- Ducado de Oldemburgo: 2 anos 1800-1801 max 678
+Principado-Bispado de Osnabrück <- Eleitorado de Hanôver: 2 anos 1800-1801 max 1892
+Principado-Bispado de Osnabrück <- fora: 2 anos 1800-1801 max 77
+Principado-Bispado de Paderborn <- Eleitorado de Hanôver: 2 anos 1800-1801 max 306
+Principado-Bispado de Paderborn <- Landgraviato de Hesse-Kassel: 2 anos 1800-1801 max 154
+Principado-Bispado de Paderborn <- Principado de Brunsvique-Wolfenbüttel: 2 anos 1800-1801 max 307
+Principado-Bispado de Paderborn <- Principado de Lippe: 2 anos 1800-1801 max 383
+Principado-Bispado de Paderborn <- fora: 2 anos 1800-1801 max 1307
+Principado-Bispado de Passau <- Eleitorado da Baviera: 3 anos 1800-1802 max 980
+Principado-Bispado de Würzburg <- Eleitorado da Baviera: 2 anos 1800-1801 max 3676
+Principado-Bispado de Würzburg <- Margraviato de Baden: 2 anos 1800-1801 max 161
+Principado-Bispado de Würzburg <- Reino da Prússia: 2 anos 1800-1801 max 316
+Principado-Bispado de Würzburg <- fora: 2 anos 1800-1801 max 2061
+Principados de Nassau <- Eleitorado de Hesse: 3 anos 1803-1805 max 708
+Principados de Nassau <- Império Francês: 2 anos 1804-1805 max 1336
+Principados de Nassau <- Landgraviato de Hesse-Darmstadt: 6 anos 1800-1805 max 1030
+Principados de Nassau <- Landgraviato de Hesse-Kassel: 3 anos 1800-1802 max 708
+Principados de Nassau <- Margraviato de Baden: 2 anos 1800-1801 max 165
+Principados de Nassau <- Reino da Prússia: 6 anos 1800-1805 max 395
+Principados de Nassau <- República Francesa (Consulado): 4 anos 1800-1803 max 1336
+Principados de Nassau <- fora: 6 anos 1800-1805 max 626
+Principados de Oettingen <- Eleitorado da Baviera: 6 anos 1800-1805 max 979
+Províncias Ilírias (Império Francês) <- Império Austríaco: 4 anos 1809-1812 max 10229
+Províncias Ilírias (Império Francês) <- Império Francês: 4 anos 1809-1812 max 35556
+Províncias Ilírias (Império Francês) <- Império Otomano: 4 anos 1809-1812 max 263
+Províncias Ilírias (Império Francês) <- Reino da Baviera: 4 anos 1809-1812 max 2286
+Províncias Ilírias (Império Francês) <- Reino da Itália (napoleônico): 4 anos 1809-1812 max 85
+Províncias Ilírias (ocupação austríaca) <- Império Austríaco: 1 anos 1813-1813 max 45244
+Províncias Ilírias (ocupação austríaca) <- Império Otomano: 1 anos 1813-1813 max 175
+Províncias Ilírias (ocupação austríaca) <- Reino da Baviera: 1 anos 1813-1813 max 2286
+Províncias Ilírias (ocupação austríaca) <- Reino da Itália (napoleônico): 1 anos 1813-1813 max 85
+Províncias Unidas de Nova Granada <- Miranha: 4 anos 1811-1814 max 16230
+Províncias Unidas de Nova Granada <- Muina Murui / Murui-Muinanɨ: 4 anos 1811-1814 max 496
+Províncias Unidas de Nova Granada <- Povos indígenas: 4 anos 1811-1814 max 8301
+Províncias Unidas de Nova Granada <- Tanimuka: 4 anos 1811-1814 max 5576
+Províncias Unidas do Rio da Prata <- Alto Peru (realistas): 4 anos 1811-1814 max 917
+Províncias Unidas do Rio da Prata <- Estado do Brasil (Portugal; sede da corte): 5 anos 1810-1814 max 25544
+Províncias Unidas do Rio da Prata <- Puelmapu (mapuches, ranqueles e tehuelches): 5 anos 1810-1814 max 5059
+Províncias Unidas do Rio da Prata <- fora: 3 anos 1810-1813 max 172401
+Príncipe-Bispado de Montenegro <- Boca de Kotor (ocupação russa): 1 anos 1806-1806 max 92
+Príncipe-Bispado de Montenegro <- Império Austríaco: 3 anos 1804-1814 max 92
+Príncipe-Bispado de Montenegro <- Império Francês: 4 anos 1809-1812 max 92
+Príncipe-Bispado de Montenegro <- Império Otomano: 15 anos 1800-1814 max 4012
+Príncipe-Bispado de Montenegro <- Monarquia de Habsburgo: 4 anos 1800-1803 max 92
+Príncipe-Bispado de Montenegro <- Reino da Itália (napoleônico): 3 anos 1805-1808 max 92
+Príncipe-Bispado de Trento <- Monarquia de Habsburgo: 3 anos 1800-1802 max 515
+Prússia (ocupação francesa) <- Ducado de Mecklemburgo-Schwerin: 1 anos 1807-1807 max 1857
+Prússia (ocupação francesa) <- Ducado de Mecklemburgo-Strelitz: 2 anos 1806-1807 max 2458
+Prússia (ocupação francesa) <- Ducado de Varsóvia: 1 anos 1807-1807 max 7682
+Prússia (ocupação francesa) <- Eleitorado de Hesse (ocupação francesa): 1 anos 1806-1806 max 154
+Prússia (ocupação francesa) <- Hanôver (ocupação francesa): 1 anos 1806-1806 max 5933
+Prússia (ocupação francesa) <- Império Austríaco: 1 anos 1807-1807 max 1433
+Prússia (ocupação francesa) <- Império Russo: 1 anos 1806-1806 max 13690
+Prússia (ocupação francesa) <- Pomerânia Sueca: 1 anos 1806-1806 max 73
+Prússia (ocupação francesa) <- Pomerânia Sueca (ocupação francesa): 1 anos 1807-1807 max 73
+Prússia (ocupação francesa) <- Principado de Lippe: 1 anos 1806-1806 max 688
+Prússia (ocupação francesa) <- Reino da Holanda: 1 anos 1806-1806 max 148
+Prússia (ocupação francesa) <- Reino da Prússia: 1 anos 1807-1807 max 99829
+Prússia (ocupação francesa) <- Reino da Saxônia: 1 anos 1806-1806 max 77
+Prússia (ocupação francesa) <- Reino da Vestfália: 1 anos 1807-1807 max 1966
+Prússia (ocupação francesa) <- fora: 2 anos 1806-1807 max 144768
+Puelmapu (mapuches, ranqueles e tehuelches) <- Capitania-Geral do Chile (Espanha): 11 anos 1800-1814 max 564
+Puelmapu (mapuches, ranqueles e tehuelches) <- Chile (Pátria Velha): 4 anos 1810-1813 max 564
+Puelmapu (mapuches, ranqueles e tehuelches) <- Províncias Unidas do Rio da Prata: 5 anos 1810-1814 max 411525
+Puelmapu (mapuches, ranqueles e tehuelches) <- Vice-Reino do Rio da Prata (Espanha): 10 anos 1800-1809 max 411525
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 15 anos 1800-1814 max 290
+Pérsia <- Canatos do Azerbaijão (disputados, controlados pela Rússia): 4 anos 1809-1812 max 4440
+Pérsia <- Império Durrani: 15 anos 1800-1814 max 694
+Pérsia <- Império Otomano: 15 anos 1800-1814 max 926
+Pérsia <- fora: 15 anos 1800-1814 max 18384
+Pérsia <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 16165
+Pés-Pretos <- Shoshones: 15 anos 1800-1814 max 610
+Quirguizes do Pamir Oriental <- Império Durrani: 15 anos 1800-1814 max 3143
+Quirguizes do Pamir Oriental <- fora: 15 anos 1800-1814 max 32627
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato de Kokand: 15 anos 1800-1814 max 12677
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Estado de Tashkent: 8 anos 1800-1807 max 92
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Médio Syr Darya (disputado entre cazaques e Kokand): 7 anos 1808-1814 max 11065
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- fora: 15 anos 1800-1814 max 16605
+Reino Ahom (Assam) <- fora: 3 anos 1800-1802 max 223
+Reino Ahom (Assam) <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 223
+Reino Merina <- fora: 10 anos 1800-1809 max 114557
+Reino Pondo (Pondolândia) <- Colônia do Cabo: 1 anos 1814-1814 max 9742
+Reino Pondo (Pondolândia) <- Colônia do Cabo (República Batava): 3 anos 1803-1805 max 9742
+Reino Pondo (Pondolândia) <- Colônia do Cabo (ocupação britânica): 3 anos 1800-1802 max 9742
+Reino Pondo (Pondolândia) <- fora: 8 anos 1806-1813 max 9742
+Reino da Baviera <- Império Austríaco: 9 anos 1806-1814 max 6324
+Reino da Baviera <- Reino da Itália (napoleônico): 8 anos 1806-1813 max 5860
+Reino da Baviera <- Reino da Prússia: 2 anos 1809-1814 max 553
+Reino da Baviera <- Reino de Württemberg: 4 anos 1806-1809 max 83
+Reino da Baviera <- fora: 9 anos 1806-1814 max 3168
+Reino da Birmânia <- Estados Shan: 4 anos 1800-1803 max 232
+Reino da Birmânia <- Império Qing: 15 anos 1800-1814 max 111
+Reino da Birmânia <- Sião: 4 anos 1800-1803 max 35509
+Reino da Birmânia <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 113
+Reino da Etrúria <- Reino da Itália (napoleônico): 2 anos 1805-1806 max 534
+Reino da Etrúria <- República Cisalpina: 1 anos 1801-1801 max 534
+Reino da Etrúria <- República Italiana: 3 anos 1802-1804 max 534
+Reino da Etrúria <- República de Lucca: 4 anos 1801-1804 max 89
+Reino da França (Restauração) <- Bélgica (governo-geral provisório): 1 anos 1814-1814 max 2383
+Reino da França (Restauração) <- Espanha: 1 anos 1814-1814 max 364
+Reino da França (Restauração) <- Grão-Ducado de Baden: 1 anos 1814-1814 max 81
+Reino da França (Restauração) <- Reino da Baviera: 1 anos 1814-1814 max 648
+Reino da França (Restauração) <- Reino da Prússia: 1 anos 1814-1814 max 729
+Reino da França (Restauração) <- Reino da Sardenha: 1 anos 1814-1814 max 3383
+Reino da França (Restauração) <- Suíça: 1 anos 1814-1814 max 675
+Reino da França (Restauração) <- fora: 1 anos 1814-1814 max 529226
+Reino da Holanda <- Ducado de Oldemburgo: 3 anos 1807-1809 max 147
+Reino da Holanda <- Hanôver (ocupação francesa): 3 anos 1807-1809 max 2662
+Reino da Holanda <- Reino da Prússia: 3 anos 1807-1809 max 514
+Reino da Holanda <- fora: 4 anos 1806-1809 max 229
+Reino da Itália (napoleônico) <- Eleitorado da Baviera: 1 anos 1805-1805 max 172
+Reino da Itália (napoleônico) <- Estados Papais (ocupação francesa): 1 anos 1808-1808 max 721
+Reino da Itália (napoleônico) <- Império Austríaco: 4 anos 1806-1813 max 2093
+Reino da Itália (napoleônico) <- Império Francês: 8 anos 1805-1813 max 1065
+Reino da Itália (napoleônico) <- Reino da Sardenha: 9 anos 1805-1813 max 1921
+Reino da Prússia <- Ducado de Brunsvique: 2 anos 1813-1814 max 615
+Reino da Prússia <- Ducado de Mecklemburgo-Schwerin: 13 anos 1800-1814 max 1560
+Reino da Prússia <- Ducado de Mecklemburgo-Strelitz: 13 anos 1800-1814 max 1937
+Reino da Prússia <- Ducado de Oldemburgo: 6 anos 1800-1805 max 74
+Reino da Prússia <- Ducado de Varsóvia: 6 anos 1807-1812 max 7614
+Reino da Prússia <- Ducado de Varsóvia (ocupação russa): 2 anos 1813-1814 max 7614
+Reino da Prússia <- Eleitorado da Baviera: 6 anos 1800-1805 max 6513
+Reino da Prússia <- Eleitorado da Saxônia: 6 anos 1800-1805 max 238
+Reino da Prússia <- Eleitorado de Hanôver: 4 anos 1800-1805 max 5330
+Reino da Prússia <- Eleitorado de Hanôver (ocupação francesa): 2 anos 1803-1804 max 5330
+Reino da Prússia <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 3959
+Reino da Prússia <- Eleitorado de Hesse: 3 anos 1803-1805 max 154
+Reino da Prússia <- Império Austríaco: 5 anos 1804-1808 max 1672
+Reino da Prússia <- Império Russo: 15 anos 1800-1814 max 24605
+Reino da Prússia <- Landgraviato de Hesse-Kassel: 1 anos 1802-1802 max 154
+Reino da Prússia <- Monarquia de Habsburgo: 4 anos 1800-1803 max 795
+Reino da Prússia <- Principado Soberano dos Países Baixos Unidos: 2 anos 1813-1814 max 148
+Reino da Prússia <- Principado de Brunsvique-Wolfenbüttel: 4 anos 1802-1805 max 615
+Reino da Prússia <- Principado de Lippe: 8 anos 1800-1814 max 688
+Reino da Prússia <- Principado de Schaumburg-Lippe: 2 anos 1813-1814 max 76
+Reino da Prússia <- Reino da Vestfália: 5 anos 1808-1812 max 1890
+Reino da Prússia <- Reino de Hanôver: 1 anos 1814-1814 max 3959
+Reino da Prússia <- República Batava: 6 anos 1800-1805 max 148
+Reino da Prússia <- República Francesa (Consulado): 2 anos 1800-1801 max 470
+Reino da Prússia <- fora: 14 anos 1800-1814 max 119580
+Reino da Sardenha <- fora: 1 anos 1814-1814 max 354
+Reino da Saxônia <- Reino da Prússia: 6 anos 1807-1812 max 12527
+Reino da Saxônia <- Reino da Vestfália: 6 anos 1807-1812 max 4629
+Reino da Saxônia <- fora: 7 anos 1806-1812 max 18651
+Reino da Sicília <- fora: 6 anos 1800-1805 max 25038
+Reino da Vestfália <- Ducado de Mecklemburgo-Schwerin: 3 anos 1810-1812 max 298
+Reino da Vestfália <- Ducado de Oldemburgo: 3 anos 1807-1809 max 678
+Reino da Vestfália <- Hanôver (ocupação francesa): 3 anos 1807-1809 max 8236
+Reino da Vestfália <- Principado de Lippe: 6 anos 1807-1812 max 688
+Reino da Vestfália <- Principado de Schaumburg-Lippe: 3 anos 1807-1809 max 76
+Reino da Vestfália <- Principado de Waldeck: 6 anos 1807-1812 max 312
+Reino da Vestfália <- Reino da Prússia: 6 anos 1807-1812 max 4188
+Reino da Vestfália <- fora: 6 anos 1807-1812 max 5537
+Reino de Cachar <- Reino Ahom (Assam): 15 anos 1800-1814 max 9543
+Reino de Cachar <- Reino de Manipur: 15 anos 1800-1814 max 112
+Reino de Cachar <- fora: 3 anos 1800-1802 max 112
+Reino de Cachar <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 112
+Reino de Hanôver <- Cidade Livre de Bremen: 1 anos 1814-1814 max 74
+Reino de Hanôver <- Cidade Livre de Lübeck: 1 anos 1814-1814 max 147
+Reino de Hanôver <- Ducado de Brunsvique: 1 anos 1814-1814 max 308
+Reino de Hanôver <- Ducado de Mecklemburgo-Schwerin: 1 anos 1814-1814 max 298
+Reino de Hanôver <- Ducado de Mecklemburgo-Strelitz: 1 anos 1814-1814 max 221
+Reino de Hanôver <- Reino da Prússia: 1 anos 1814-1814 max 2113
+Reino de Hanôver <- fora: 1 anos 1814-1814 max 604
+Reino de Imereti <- Principado da Mingrélia: 3 anos 1800-1802 max 2627
+Reino de Imereti <- Principado da Mingrélia (vassalo russo): 1 anos 1803-1803 max 2627
+Reino de Imereti (vassalo russo) <- Principado da Mingrélia (vassalo russo): 6 anos 1804-1809 max 2627
+Reino de Jaintia <- fora: 3 anos 1800-1802 max 4701
+Reino de Jaintia <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 4701
+Reino de Kartli-Kakheti <- Canatos de Erivã e Nakhchivan (Pérsia): 1 anos 1800-1800 max 7863
+Reino de Kartli-Kakheti <- Canatos do Azerbaijão: 1 anos 1800-1800 max 7200
+Reino de Kartli-Kakheti <- Reino de Imereti: 1 anos 1800-1800 max 640
+Reino de Kauai <- Reino do Havaí: 10 anos 1800-1809 max 1263
+Reino de Lombok (Mataram) <- fora: 5 anos 1806-1810 max 4166
+Reino de Lombok (Mataram) <- Índias Orientais Holandesas: 6 anos 1800-1805 max 4166
+Reino de Lombok (Mataram) <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 4166
+Reino de Nápoles <- Estados Papais: 6 anos 1800-1805 max 3231
+Reino de Nápoles <- fora: 6 anos 1800-1805 max 72662
+Reino de Nápoles (Joaquim Murat) <- Estados Papais: 1 anos 1814-1814 max 2773
+Reino de Nápoles (Joaquim Murat) <- Estados Papais (ocupação francesa): 1 anos 1808-1808 max 2591
+Reino de Nápoles (Joaquim Murat) <- Império Francês: 5 anos 1809-1813 max 2591
+Reino de Nápoles (José Bonaparte) <- Estados Papais: 2 anos 1806-1807 max 2591
+Reino de Siquim <- Butão: 3 anos 1800-1802 max 5384
+Reino de Siquim <- Império Qing: 15 anos 1800-1814 max 986
+Reino de Siquim <- Índia (Companhia Britânica das Índias Orientais): 15 anos 1800-1814 max 5494
+Reino de Vientiane (tributário do Sião) <- Sião: 15 anos 1800-1814 max 60602
+Reino de Vientiane (tributário do Sião) <- Vietnã (dinastia Nguyễn): 13 anos 1802-1814 max 236
+Reino de Vientiane (tributário do Sião) <- fora: 2 anos 1800-1801 max 236
+Reino de Württemberg <- Grão-Ducado de Baden: 9 anos 1806-1814 max 2113
+Reino de Württemberg <- Reino da Baviera: 9 anos 1806-1814 max 7381
+Reino de Württemberg <- Reino da Prússia: 5 anos 1810-1814 max 248
+Reino do Camboja <- Sião: 15 anos 1800-1814 max 4345
+Reino do Camboja <- fora: 2 anos 1800-1801 max 487
+Reino do Haiti (Henrique I) <- República do Haiti: 4 anos 1811-1814 max 4688
+Reino do Haiti (Henrique I) <- Santo Domingo (Espanha): 4 anos 1811-1814 max 117
+Reinos de Bali (independentes) <- fora: 5 anos 1806-1810 max 5149
+Reinos de Bali (independentes) <- Índias Orientais Holandesas: 6 anos 1800-1805 max 5149
+Reinos de Bali (independentes) <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 5149
+Reinos rajputes (tributários dos maratas) <- fora: 9 anos 1800-1808 max 1115
+Reinos rajputes (tributários dos maratas) <- Índia (Companhia Britânica das Índias Orientais): 12 anos 1803-1814 max 896
+República Batava <- fora: 6 anos 1800-1805 max 77
+República Cisalpina <- Ducado de Parma: 1 anos 1800-1800 max 88
+República Cisalpina <- Monarquia de Habsburgo: 2 anos 1800-1801 max 5507
+República Cisalpina <- Reino da Sardenha: 2 anos 1800-1801 max 2096
+República Cisalpina <- República Francesa (Consulado): 1 anos 1801-1801 max 175
+República Cisalpina <- República Helvética: 2 anos 1800-1801 max 86
+República Cisalpina <- República Subalpina (ocupação francesa): 2 anos 1800-1801 max 3969
+República Cisalpina <- República de Lucca: 1 anos 1801-1801 max 356
+República Cisalpina <- fora: 1 anos 1800-1800 max 534
+República Francesa (Consulado) <- Landgraviato de Hesse-Darmstadt: 4 anos 1800-1803 max 1839
+República Francesa (Consulado) <- Margraviato de Baden: 2 anos 1800-1801 max 80
+República Francesa (Consulado) <- Principados de Nassau: 4 anos 1800-1803 max 159
+República Francesa (Consulado) <- Reino da Sardenha: 2 anos 1802-1803 max 964
+República Francesa (Consulado) <- República Batava: 4 anos 1800-1803 max 1944
+República Francesa (Consulado) <- República Helvética: 3 anos 1800-1802 max 1681
+República Francesa (Consulado) <- Suíça: 1 anos 1803-1803 max 1514
+República Francesa (Consulado) <- fora: 4 anos 1800-1803 max 8113
+República Genovesa (restaurada; ocupação britânica) <- Reino da Sardenha: 1 anos 1814-1814 max 3547
+República Genovesa (restaurada; ocupação britânica) <- fora: 1 anos 1814-1814 max 265
+República Helvética <- Reino da Prússia: 3 anos 1800-1802 max 250
+República Helvética <- Reino da Sardenha: 2 anos 1800-1801 max 86
+República Italiana <- Império Austríaco: 1 anos 1804-1804 max 5507
+República Italiana <- Império Francês: 1 anos 1804-1804 max 175
+República Italiana <- Monarquia de Habsburgo: 2 anos 1802-1803 max 5507
+República Italiana <- Reino da Sardenha: 3 anos 1802-1804 max 1921
+República Italiana <- República Francesa (Consulado): 2 anos 1802-1803 max 175
+República Italiana <- República de Lucca: 3 anos 1802-1804 max 356
+República Lígure <- Ducado de Parma: 1 anos 1800-1800 max 176
+República Lígure <- República Francesa (Consulado): 1 anos 1801-1801 max 176
+República Subalpina (ocupação francesa) <- Reino da Sardenha: 2 anos 1800-1801 max 614
+República de Lucca <- República Cisalpina: 1 anos 1800-1800 max 89
+República de Lucca <- fora: 1 anos 1800-1800 max 982
+Salzburgo e Innviertel (administração francesa) <- Império Austríaco: 1 anos 1809-1809 max 3635
+Salzburgo e Innviertel (administração francesa) <- Reino da Baviera: 1 anos 1809-1809 max 8561
+Santo Domingo (Espanha) <- República do Haiti: 6 anos 1809-1814 max 117
+Santo Domingo (França) <- República do Haiti: 3 anos 1806-1808 max 117
+Saxônia (administração prussiana) <- Reino da Prússia: 1 anos 1814-1814 max 17962
+Saxônia (administração prussiana) <- fora: 1 anos 1814-1814 max 18544
+Saxônia (administração russa) <- Reino da Prússia: 1 anos 1813-1813 max 17962
+Saxônia (administração russa) <- fora: 1 anos 1813-1813 max 18544
+Segunda República da Venezuela <- Províncias Unidas de Nova Granada: 1 anos 1813-1813 max 487
+Shoshones <- Utes: 15 anos 1800-1814 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Império Durrani: 15 anos 1800-1814 max 17403
+Shughnan, Rushan e Wakhan (principados do Pamir) <- fora: 15 anos 1800-1814 max 7970
+Sião <- Reino do Camboja: 15 anos 1800-1814 max 30351
+Sião <- Vietnã (dinastia Nguyễn): 13 anos 1802-1814 max 118
+Sião <- fora: 2 anos 1800-1801 max 1171
+Suazilândia <- Povos coissãs: 15 anos 1800-1814 max 223
+Sultanato Funje <- Egito (eialete otomano): 14 anos 1801-1814 max 51394
+Sultanato Funje <- Tuaregues: 15 anos 1800-1814 max 270133
+Sultanato Funje <- fora: 15 anos 1800-1814 max 663990
+Sultanato de Banjar <- Brunei: 15 anos 1800-1814 max 248
+Sultanato de Banjar <- fora: 15 anos 1800-1814 max 350409
+Sultanato de Banjar <- Índias Orientais Holandesas: 6 anos 1800-1805 max 348055
+Sultanato de Banjar <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 348055
+Sultanato de Johor-Riau <- fora: 15 anos 1800-1814 max 22908
+Sultanato de Johor-Riau <- Índias Orientais Holandesas: 6 anos 1800-1805 max 3466
+Sultanato de Johor-Riau <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 3466
+Sultanato de Pahang <- Kedah, Kelantan e Terengganu (tributários do Sião): 15 anos 1800-1814 max 494
+Sultanato de Pahang <- fora: 15 anos 1800-1814 max 34870
+Sultanato de Palembang <- fora: 5 anos 1806-1810 max 84127
+Sultanato de Palembang <- Índias Orientais Holandesas: 6 anos 1800-1805 max 83880
+Sultanato de Palembang <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 83880
+Sultanato de Perak <- Kedah, Kelantan e Terengganu (tributários do Sião): 15 anos 1800-1814 max 370
+Sultanato de Perak <- fora: 15 anos 1800-1814 max 20005
+Sultanato de Selangor <- fora: 15 anos 1800-1814 max 8042
+Sultanato de Sulu <- Brunei: 15 anos 1800-1814 max 247
+Sultanato de Sulu <- Filipinas (Espanha): 15 anos 1800-1814 max 1601
+Sultanato de Sulu <- fora: 15 anos 1800-1814 max 62189
+Sultanatos do Sul da Arábia <- Emirado de Diriyah (Primeiro Estado Saudita): 15 anos 1800-1814 max 117
+Sultanatos do Sul da Arábia <- fora: 15 anos 1800-1814 max 1077
+Suriname (República Batava) <- Demerara-Essequibo e Berbice (República Batava): 1 anos 1802-1802 max 493
+Suriname (República Batava) <- Demerara-Essequibo e Berbice (ocupação britânica): 1 anos 1803-1803 max 493
+Suriname (ocupação britânica) <- Demerara-Essequibo e Berbice (ocupação britânica): 12 anos 1800-1813 max 493
+Suriname (ocupação britânica) <- fora: 1 anos 1814-1814 max 1359
+Suécia <- Finlândia (ocupação russa): 1 anos 1808-1808 max 60122
+Suécia <- Grão-Ducado da Finlândia: 5 anos 1809-1813 max 1095
+Suécia <- Império Russo: 8 anos 1800-1807 max 7957
+Suécia (em união com a Noruega) <- Grão-Ducado da Finlândia: 1 anos 1814-1814 max 1095
+Suíça <- Eleitorado da Baviera: 1 anos 1805-1805 max 85
+Suíça <- Império Austríaco: 9 anos 1805-1813 max 168
+Suíça <- Reino da Itália (napoleônico): 5 anos 1805-1813 max 85
+Suíça <- Reino da Prússia: 11 anos 1803-1814 max 250
+Suíça <- fora: 2 anos 1806-1814 max 85
+T'atsaot'ine <- Terra de Rupert (Cia. da Baía de Hudson): 15 anos 1800-1814 max 49
+Terra Nova <- fora: 15 anos 1800-1814 max 500
+Terra de Rupert (Cia. da Baía de Hudson) <- Estados Unidos: 12 anos 1800-1811 max 2933
+Terra de Rupert (Cia. da Baía de Hudson) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 2691
+Terra de Rupert (Cia. da Baía de Hudson) <- Terra Nova: 15 anos 1800-1814 max 2087
+Terra de Rupert (Cia. da Baía de Hudson) <- fora: 15 anos 1800-1814 max 1581128
+Terra neutra da Louisiana (Estados Unidos e Espanha) <- Estados Unidos: 6 anos 1806-1811 max 19640
+Terra neutra da Louisiana (Estados Unidos e Espanha) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 19640
+Território do Noroeste (postos da Cia. do Noroeste) <- Eyaq: 5 anos 1800-1804 max 69197
+Território do Noroeste (postos da Cia. do Noroeste) <- Nova Caledônia (postos de peles britânicos): 10 anos 1805-1814 max 163286
+Território do Noroeste (postos da Cia. do Noroeste) <- Povos atabascanos: 5 anos 1800-1804 max 68730
+Território do Noroeste (postos da Cia. do Noroeste) <- Terra de Rupert (Cia. da Baía de Hudson): 15 anos 1800-1814 max 414548
+Território do Noroeste (postos da Cia. do Noroeste) <- fora: 15 anos 1800-1814 max 501133
+Territórios Árticos Britânicos <- Terra de Rupert (Cia. da Baía de Hudson): 15 anos 1800-1814 max 243825
+Tihama (xarifes de Abu Arish) <- Império Otomano: 15 anos 1800-1814 max 14426
+Tihama (xarifes de Abu Arish) <- fora: 12 anos 1803-1814 max 20346
+Timor Português <- fora: 5 anos 1806-1810 max 16777
+Timor Português <- Índias Orientais Holandesas: 6 anos 1800-1805 max 16533
+Timor Português <- Índias Orientais Holandesas (ocupação britânica): 4 anos 1811-1814 max 12865
+Tirol (ocupação franco-bávara) <- Eleitorado da Baviera: 1 anos 1805-1805 max 21203
+Tirol (ocupação franco-bávara) <- Império Austríaco: 1 anos 1805-1805 max 2524
+Tirol (ocupação franco-bávara) <- Reino da Itália (napoleônico): 1 anos 1805-1805 max 2647
+Toscana (administração francesa) <- Estados Papais: 1 anos 1807-1807 max 90
+Toscana (administração francesa) <- Império Francês: 1 anos 1807-1807 max 19007
+Toscana (administração francesa) <- Principado de Lucca e Piombino: 1 anos 1807-1807 max 90
+Toscana (administração francesa) <- Reino da Itália (napoleônico): 1 anos 1807-1807 max 802
+Tribos mouras e árabes (Hodh e Azawad) <- Tuaregues: 15 anos 1800-1814 max 288248
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 15 anos 1800-1814 max 84591
+Tribos saarauis <- Marrocos: 15 anos 1800-1814 max 192069
+Tribos saarauis <- Tuaregues: 15 anos 1800-1814 max 94004
+Tribos saarauis <- fora: 15 anos 1800-1814 max 265695
+Tribos turcomanas <- Canato de Khiva: 15 anos 1800-1814 max 67782
+Tribos turcomanas <- Emirado de Bukhara: 15 anos 1800-1814 max 66679
+Tribos turcomanas <- Império Durrani: 15 anos 1800-1814 max 123621
+Tribos turcomanas <- Pérsia: 15 anos 1800-1814 max 98
+Tribos turcomanas <- fora: 15 anos 1800-1814 max 277682
+Tribos árabes <- Egito (eialete otomano): 2 anos 1813-1814 max 96246
+Tribos árabes <- Emirado de Diriyah (Primeiro Estado Saudita): 15 anos 1800-1814 max 553221
+Tribos árabes <- Império Otomano: 15 anos 1800-1814 max 75128
+Tribos árabes <- Sultanatos do Sul da Arábia: 15 anos 1800-1814 max 588
+Tribos árabes <- Xerifado de Meca (Império Otomano): 3 anos 1800-1802 max 111083
+Tribos árabes <- Xerifado de Meca (vassalo saudita): 9 anos 1803-1811 max 96246
+Tribos árabes <- fora: 15 anos 1800-1814 max 96365
+Tuaregues <- fora: 15 anos 1800-1814 max 2075236
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 15 anos 1800-1814 max 164498
+Valais (ocupação aliada) <- Reino da Sardenha: 1 anos 1813-1813 max 344
+Valais (ocupação aliada) <- Suíça: 1 anos 1813-1813 max 4204
+Vestfália (governo militar prussiano) <- Eleitorado de Hanôver (restaurado): 1 anos 1813-1813 max 3152
+Vestfália (governo militar prussiano) <- Principado Soberano dos Países Baixos Unidos: 2 anos 1813-1814 max 226
+Vestfália (governo militar prussiano) <- Reino da Prússia: 2 anos 1813-1814 max 2823
+Vestfália (governo militar prussiano) <- Reino de Hanôver: 1 anos 1814-1814 max 3152
+Vice-Reino da Nova Espanha (Espanha) <- Estados Unidos: 9 anos 1803-1811 max 19960
+Vice-Reino da Nova Espanha (Espanha) <- Estados Unidos (Guerra de 1812): 3 anos 1812-1814 max 320
+Vice-Reino da Nova Espanha (Espanha) <- Luisiana (Espanha): 3 anos 1800-1802 max 19960
+Vice-Reino da Nova Espanha (Espanha) <- Pima: 15 anos 1800-1814 max 3371
+Vice-Reino da Nova Espanha (Espanha) <- Shoshones: 15 anos 1800-1814 max 184373
+Vice-Reino de Nova Granada (Espanha) <- Miranha: 10 anos 1800-1809 max 16230
+Vice-Reino de Nova Granada (Espanha) <- Muina Murui / Murui-Muinanɨ: 15 anos 1800-1814 max 16107
+Vice-Reino de Nova Granada (Espanha) <- Nova Granada (juntas autônomas): 1 anos 1810-1810 max 176679
+Vice-Reino de Nova Granada (Espanha) <- Povos indígenas: 15 anos 1800-1814 max 8549
+Vice-Reino de Nova Granada (Espanha) <- Províncias Unidas de Nova Granada: 4 anos 1811-1814 max 176679
+Vice-Reino de Nova Granada (Espanha) <- Tanimuka: 10 anos 1800-1809 max 5576
+Vice-Reino de Nova Granada (Espanha) <- Vice-Reino do Peru (Espanha): 12 anos 1800-1814 max 31713
+Vice-Reino do Peru (Espanha) <- Alto Peru (realistas): 3 anos 1811-1813 max 16103
+Vice-Reino do Peru (Espanha) <- Nova Granada (juntas autônomas): 1 anos 1810-1810 max 6069
+Vice-Reino do Peru (Espanha) <- Províncias Unidas de Nova Granada: 4 anos 1811-1814 max 6069
+Vice-Reino do Peru (Espanha) <- Vice-Reino de Nova Granada (Espanha): 15 anos 1800-1814 max 228645
+Vice-Reino do Rio da Prata (Espanha) <- Estado do Brasil (Portugal): 8 anos 1800-1807 max 27786
+Vice-Reino do Rio da Prata (Espanha) <- Estado do Brasil (Portugal; sede da corte): 2 anos 1808-1809 max 27786
+Vice-Reino do Rio da Prata (Espanha) <- Puelmapu (mapuches, ranqueles e tehuelches): 10 anos 1800-1809 max 5059
+Vietnã (dinastia Nguyễn) <- Império Qing: 13 anos 1802-1814 max 459
+Vietnã (dinastia Nguyễn) <- Principado de Thuận Thành (cham, vassalo do Vietnã): 13 anos 1802-1814 max 3276
+Vietnã (dinastia Tây Sơn) <- Império Qing: 2 anos 1800-1801 max 2069
+Vietnã (dinastia Tây Sơn) <- Principado de Thuận Thành (cham, vassalo do Vietnã): 2 anos 1800-1801 max 3762
+Vietnã (dinastia Tây Sơn) <- fora: 2 anos 1800-1801 max 272547
+Vêneto (ocupação francesa) <- Reino da Itália (napoleônico): 1 anos 1805-1805 max 20097
+Waka Waka <- Povos aborígenes: 15 anos 1800-1814 max 110
+Wangkamana <- Andegerebenha: 15 anos 1800-1814 max 7542
+Wangkamana <- Wangkangurru: 15 anos 1800-1814 max 224
+Wangkumara <- Povos aborígenes: 15 anos 1800-1814 max 109
+Wathaurong <- Povos aborígenes: 15 anos 1800-1814 max 195
+Wergaia <- Povos aborígenes: 15 anos 1800-1814 max 304
+Wichita <- Caddo: 15 anos 1800-1814 max 103
+Wik <- Povos aborígenes: 15 anos 1800-1814 max 241
+Xeicados da costa do Golfo Pérsico <- Emirado de Diriyah (Primeiro Estado Saudita): 15 anos 1800-1814 max 456
+Xerifado de Meca (Império Otomano) <- Emirado de Diriyah (Primeiro Estado Saudita): 3 anos 1800-1802 max 8559
+Xerifado de Meca (Império Otomano) <- Império Otomano: 3 anos 1800-1802 max 465
+Xerifado de Meca (Império Otomano) <- Tribos árabes: 3 anos 1800-1802 max 355
+Xerifado de Meca (vassalo saudita) <- Emirado de Diriyah (Primeiro Estado Saudita): 9 anos 1803-1811 max 8559
+Xerifado de Meca (vassalo saudita) <- Império Otomano: 10 anos 1803-1812 max 465
+Xerifado de Meca (vassalo saudita) <- Tribos árabes: 10 anos 1803-1812 max 355
+Xerifado de Meca (vassalo saudita) <- fora: 1 anos 1812-1812 max 74572
+Xhosas e tembus (independentes) <- Colônia do Cabo: 1 anos 1814-1814 max 34374
+Xhosas e tembus (independentes) <- Colônia do Cabo (República Batava): 3 anos 1803-1805 max 43898
+Xhosas e tembus (independentes) <- Colônia do Cabo (ocupação britânica): 3 anos 1800-1802 max 43898
+Xhosas e tembus (independentes) <- Povos coissãs: 15 anos 1800-1814 max 106
+Xhosas e tembus (independentes) <- fora: 8 anos 1806-1813 max 44315
+Yaminawá <- Alto Peru (realistas): 3 anos 1811-1813 max 488
+Yandruwandha <- Povos aborígenes: 15 anos 1800-1814 max 109
+Zhuz Júnior cazaque (sob proteção russa) <- Canato de Khiva: 15 anos 1800-1814 max 87
+Zhuz Júnior cazaque (sob proteção russa) <- Império Russo: 15 anos 1800-1814 max 1296
+Zhuz Júnior cazaque (sob proteção russa) <- fora: 15 anos 1800-1814 max 514199
+Zhuz Médio cazaque (sob proteção russa) <- Império Russo: 15 anos 1800-1814 max 2091
+Zhuz Médio cazaque (sob proteção russa) <- Médio Syr Darya (disputado entre cazaques e Kokand): 7 anos 1808-1814 max 2929
+Zhuz Médio cazaque (sob proteção russa) <- fora: 15 anos 1800-1814 max 1097997
+Zhuz Sênior cazaque <- Médio Syr Darya (disputado entre cazaques e Kokand): 7 anos 1808-1814 max 98253
+Zhuz Sênior cazaque <- fora: 15 anos 1800-1814 max 146141
+Áreas tribais pashtuns e Chitral <- Império Durrani: 15 anos 1800-1814 max 83278
+Áreas tribais pashtuns e Chitral <- fora: 15 anos 1800-1814 max 2007
+Índia (Companhia Britânica das Índias Orientais) <- Awadh (nababos): 15 anos 1800-1814 max 27987
+Índia (Companhia Britânica das Índias Orientais) <- Confederação Maratha: 15 anos 1800-1814 max 195948
+Índia (Companhia Britânica das Índias Orientais) <- Império Sikh: 6 anos 1809-1814 max 2238
+Índia (Companhia Britânica das Índias Orientais) <- Nababado do Carnático (Arcot): 1 anos 1800-1800 max 49907
+Índia (Companhia Britânica das Índias Orientais) <- Nepal: 10 anos 1804-1813 max 1606
+Índia (Companhia Britânica das Índias Orientais) <- Nepal (Guerra Anglo-Nepalesa): 1 anos 1814-1814 max 862
+Índia (Companhia Britânica das Índias Orientais) <- Reino Ahom (Assam): 15 anos 1800-1814 max 6582
+Índia (Companhia Britânica das Índias Orientais) <- Reino da Birmânia: 3 anos 1800-1802 max 11342
+Índia (Companhia Britânica das Índias Orientais) <- Reinos rajputes (tributários dos maratas): 15 anos 1800-1814 max 648
+Índia (Companhia Britânica das Índias Orientais) <- fora: 9 anos 1800-1808 max 196375
+Índias Orientais Holandesas <- Brunei: 6 anos 1800-1805 max 124
+Índias Orientais Holandesas <- fora: 6 anos 1800-1805 max 4451
+Índias Orientais Holandesas (Império Francês) <- Brunei: 1 anos 1810-1810 max 619
+Índias Orientais Holandesas (Império Francês) <- Sultanato de Aceh: 1 anos 1810-1810 max 371
+Índias Orientais Holandesas (Império Francês) <- Timor Português: 1 anos 1810-1810 max 8790
+Índias Orientais Holandesas (Império Francês) <- fora: 1 anos 1810-1810 max 823177
+Índias Orientais Holandesas (Reino da Holanda) <- Brunei: 4 anos 1806-1809 max 619
+Índias Orientais Holandesas (Reino da Holanda) <- Sultanato de Aceh: 4 anos 1806-1809 max 371
+Índias Orientais Holandesas (Reino da Holanda) <- fora: 4 anos 1806-1809 max 893543
+Índias Orientais Holandesas (ocupação britânica) <- Brunei: 4 anos 1811-1814 max 124
+Índias Orientais Holandesas (ocupação britânica) <- Timor Português: 4 anos 1811-1814 max 8790
+Índias Orientais Holandesas (ocupação britânica) <- fora: 5 anos 1810-1814 max 61454
+Índias Orientais Holandesas (ocupação britânica) <- Índias Orientais Holandesas: 3 anos 1800-1802 max 100730

@@ -64,7 +64,7 @@ for y in range(1800,1814):
     dohm(y,'AUT',f|{'French Empire':ILI,'Kingdom of Bavaria':'Reino da Baviera'}); dohm(y,'SVN',f|{'French Empire':ILI,'Kingdom of Italy':KIT}); dohm(y,'HRV',f|{'French Empire':ILI,'Kingdom of Italy':KIT,'Republic of Ragusa':'República de Ragusa'})
 SAL=h(2806820); SA2=h(2809504); TIR=unary_union([h(2806830),adm('AUT','Vorarlberg')]).buffer(.003); corta('1800-1802','AUT',SAL.buffer(.002),'Principado-Arcebispado de Salzburgo'); corta('1803-1805','AUT',SA2.buffer(.002),'Eleitorado de Salzburgo')
 TOF='Tirol (ocupação franco-bávara)'; corta('1805','AUT',TIR,TOF,[AE]); corta('1806-1808','AUT',None,'Reino da Baviera',[AE],['—']); corta('1809','AUT',None,'Salzburgo e Innviertel (administração francesa)',[AE],['—']); corta('1809','AUT',TIR,'Reino da Baviera',['Salzburgo e Innviertel (administração francesa)'])
-corta('1805','SVN HRV',None,AE,[KIT]); corta('1813','AUT SVN HRV',None,ILO,[ILI]); corta('1806-1807','HRV',None,'República de Ragusa (ocupação francesa)',['República de Ragusa'])
+corta('1809','AUT',adm('AUT','Tirol'),'Reino da Baviera',[ILI]); corta('1805','SVN HRV',None,AE,[KIT]); corta('1813','AUT SVN HRV',None,ILO,[ILI]); corta('1806-1807','HRV',None,'República de Ragusa (ocupação francesa)',['República de Ragusa'])
 RAG=ohm('Republic of Ragusa',1800,'HRV').buffer(.002); corta('1813','HRV',RAG,'Ragusa (guarnição francesa)',[ILO]); corta('1811-1814','HRV',box(16.03,42.99,16.27,43.09),'Vis (base britânica)')
 # --- Itália
 IT_={'Kingdom of Naples':'Reino de Nápoles','Kingdom of Sicily':'Reino da Sicília','Kingdom of Sardinia':SAR,'Cisalpine Republic':'República Cisalpina','Italian Republic':'República Italiana','Papal States':'Estados Papais','Grand Duchy of Tuscany':'Grão-Ducado da Toscana (ocupação francesa)',
@@ -72,8 +72,8 @@ IT_={'Kingdom of Naples':'Reino de Nápoles','Kingdom of Sicily':'Reino da Sicí
 for y in range(1800,1814):
     N=AH if y<1804 else AE; dohm(y,'ITA',IT_|{k:FRN(y) for k in FRS}|{'Holy Roman Empire':N,'Austrian Empire':N,'—':N})
 SUBA=box(6,43.9,9.2,46.6); corta('1800-1801','ITA',SUBA,'República Subalpina (ocupação francesa)',[AH]); corta('1800-1802','ITA',adm('ITA','Trento'),'Príncipe-Bispado de Trento',[AH])
-corta('1808-1813','ITA',None,IFR,['Ducado de Parma']) if 0 else None; corta('1802-1807','ITA',None,'Parma e Placência (administração francesa)',['Ducado de Parma'])
-VEN=h(2832651).buffer(.002); VOF='Vêneto (ocupação francesa)'; corta('1805','ITA',VEN,VOF,[KIT]); TREN=adm('ITA','Trento','Bozen').buffer(.004); corta('1805','ITA',TREN,TOF,[AE]); corta('1806-1809','ITA',TREN,'Reino da Baviera',[AE])
+corta('1802-1807','ITA',None,'Parma e Placência (administração francesa)',['Ducado de Parma'])
+VEN=h(2832651).buffer(.002); VOF='Vêneto (ocupação francesa)'; corta('1805','ITA',VEN,VOF,[KIT]); TREN=adm('ITA','Trento','Bozen').buffer(.004); corta('1805','ITA',TREN,TOF,[AE]); corta('1806-1809','ITA',TREN.union(box(11.95,46.4,12.4,46.7)),'Reino da Baviera',[AE,KIT])
 TOSC=unary_union([ohm('Kingdom of Etruria',1804,'ITA'),ohm('Kingdom of Etruria',1802,'ITA')]).buffer(.002); corta('1807','ITA',TOSC,'Toscana (administração francesa)',[IFR])
 MARC=pol(ohm('Kingdom of Italy',1809,'ITA').difference(ohm('Kingdom of Italy',1808,'ITA').buffer(.002))).difference(TREN); corta('1808','ITA',MARC,KIT,['Estados Papais']); corta('1808','ITA',None,'Estados Papais (ocupação francesa)',['Estados Papais'])
 corta('1806-1807','ITA',None,'Reino de Nápoles (José Bonaparte)',['Reino de Nápoles']); corta('1808-1814','ITA',None,'Reino de Nápoles (Joaquim Murat)',['Reino de Nápoles']); corta('1806-1814','ITA',None,'Reino da Sicília (Bourbon)',['Reino da Sicília']); corta('1810-1813','ITA',None,ILI,[AE]); corta('1813','ITA',None,ILO,[ILI])
@@ -91,7 +91,7 @@ STET,KUS,GLO=[NE['POL'].intersection(Point(p).buffer(.09)) for p in((14.55,53.43
 for g,n,t in((STET,'Stettin (guarnição francesa)','1808-1812'),(KUS,'Küstrin (guarnição francesa)','1808-1813'),(GLO,'Glogau (guarnição francesa)','1808-1813')): corta(t,'POL',g,n,[PRU])
 # --- Ucrânia, Moldávia, Romênia
 TARN=pol(ohm('Austrian Empire',1808,'UKR').difference(ohm('Austrian Empire',1810,'UKR').buffer(.003))); corta('1810-1814','UKR',TARN,IR); HAB('1800-1803','UKR')
-R1,R2='Principado da Moldávia','Principado da Valáquia'; BESS=ohm('Ottoman Empire',1810,'MDA','UKR').buffer(.002); KHO=box(26.0,47.95,27.75,48.75); BUD=faixa((28.05,46.4),(28.6,46.55),(29.3,46.72),(29.42,46.95),(29.65,46.95),(30.9,46.4),(30.9,45.0),(28.0,45.2)); BOC='Budjak e Khotyn (ocupação russa)'
+R1,R2='Principado da Moldávia','Principado da Valáquia'; BESS=ohm('Ottoman Empire',1810,'MDA','UKR').buffer(.002); KHO=faixa((25.8,48.8),(26.0,48.08),(26.6,48.15),(27.05,48.0),(27.45,48.05),(27.75,48.3),(27.9,48.55),(28.0,48.8)); BUD=faixa((28.05,46.4),(28.6,46.55),(29.3,46.72),(29.42,46.95),(29.65,46.95),(30.9,46.4),(30.9,45.0),(28.0,45.2)); BOC='Budjak e Khotyn (ocupação russa)'
 corta('1800-1811','MDA UKR',BESS,R1); corta('1800-1811','MDA UKR',BUD.intersection(BESS),IO); corta('1800-1811','UKR MDA',KHO.intersection(BESS),IO)
 corta('1806-1811','MDA ROU',None,R1+' (ocupação russa)',[R1]); corta('1806-1811','UKR',BESS,BOC,[R1]); corta('1806-1811','MDA UKR',None,BOC,[IO]); corta('1806-1808','UKR',Point(28.84,45.35).buffer(.12),IO,[BOC]); corta('1806-1811','ROU',None,R2+' (ocupação russa)',[R2])
 corta('1809-1811','ROU',Point(27.95,45.27).buffer(.21),R2+' (ocupação russa)',[IO]); corta('1810-1811','ROU',Point(25.97,43.9).buffer(.14).union(Point(24.87,43.75).buffer(.11)),R2+' (ocupação russa)',[IO])
@@ -178,3 +178,8 @@ for y in ANOS:
         for n,g,o in D[y][a]:
             if n and n[0]=='?': _q[a,n].add(y)
 for k,v in _q.items(): print('SEM NOME',k,sorted(v),flush=True)
+
+# --- guerras: nome do ano
+ESG='Espanha (Guerra Peninsular)'; corta('1808-1813','ESP',None,ESG,['Espanha'])
+EUA='Estados Unidos'; EUG='Estados Unidos (Guerra de 1812)'; corta('1812-1814','USA',None,EUG,[EUA])
+PRUF='Prússia (ocupação francesa)'

@@ -1,0 +1,25 @@
+Nupe Kingdom|18[01]\d|8
+Zazzau|180\d|5
+Cutch State|18[01]\d|8
+Sialkot|180\d|4
+Rawalpindi|18[01]\d|4
+Gujrat, Pakistan|18[01]\d|4
+Fante people|18[01]\d|5
+Pagaruyung Kingdom|18[01]\d|6
+Kangra State|18[01]\d|5
+Bhimber|18[01]\d|4
+Rajouri|18[01]\d|4
+Jhang|18[01]\d|4
+Kasur|180\d|3
+Pakpattan|18[01]\d|3
+Rewa State|18[01]\d|4
+Panna State|18[01]\d|4
+Treaty of Fort Meigs|181\d|4
+Treaty of Edwardsville|18[01]\d|4
+Gobir|180\d|5
+Kebbi Emirate|180\d|4
+Yauri Emirate|18[01]\d|4
+Battle of Shela|18[01]\d|3
+Murad Bey|180\d|5
+Zitácuaro|181\d|4
+Misiones Orientales|180\d|4

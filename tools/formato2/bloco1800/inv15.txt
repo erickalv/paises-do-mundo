@@ -1,0 +1,633 @@
+AFG | Emirate of Kabul | 615759 | Afeganistão 23-38; Afeganistão (Primeira Guerra Anglo-Afegã) 39
+AFG | Qing | 2160 | Império Durrani 15-22
+AFG | — | 642112 | Império Durrani 15-22; Afeganistão 23-38; Afeganistão (Primeira Guerra Anglo-Afegã) 39
+AGO | Kingdom of Kakongo | 2029 | Povos bantos 15-39
+AGO | Kingdom of Kongo | 70567 | Reino do Congo 15-39
+AGO | Kingdom of Ngoyo | 871 | Povos bantos 15-39
+AGO | Portuguese Angola | 277671 | Angola (Portugal) 15-39
+AGO | — | 902735 | Povos bantos 15-39
+ALB | Ottoman Empire | 28364 | Império Otomano 15-39
+ALD | Russian Empire | 939 | Grão-Ducado da Finlândia 15-39
+AND | Andorra | 453 | Andorra 15-39
+ARE | Omani Empire | 10780 | Xeicados da costa do Golfo Pérsico 15-19; Estados da Trégua (tratados com o Reino Unido) 20-39
+ARE | Trucial States | 71406 | Estados da Trégua (tratados com o Reino Unido) 20-39
+ARE | — | 60630 | Xeicados da costa do Golfo Pérsico 15-19
+ARG | Argentine Confederation | 1968698 | Confederação Argentina 31-39
+ARG | Bolivia | 68997 | Bolívia 25-35 39
+ARG | Federal League | 265043 | Liga Federal (Artigas) 15-19
+ARG | Paraguay | 109706 | Paraguai 15-39
+ARG | Peru–Bolivian Confederation | 68996 | Confederação Peru-Boliviana 36-37; Confederação Peru-Boliviana (Guerra da Confederação) 38
+ARG | Republic of Entre Ríos | 167535 | Províncias Unidas do Rio da Prata (sem governo central) 20
+ARG | Tucumán | 263018 | Províncias Unidas do Rio da Prata (sem governo central) 20; Províncias Unidas do Rio da Prata 24
+ARG | United Provinces of the Río de la Plata | 2038216 | Províncias Unidas do Rio da Prata 15-19 21-27; Províncias Unidas do Rio da Prata (sem governo central) 20
+ARG | United Provinces of the Río de la Plata 1828-1831 | 1898136 | Províncias Unidas do Rio da Prata 28-30
+ARG | Viceroyalty of Peru | 649497 | Puelmapu (mapuches, ranqueles e tehuelches) 15-16
+ARG | — | 723334 | Puelmapu (mapuches, ranqueles e tehuelches) 17-39
+ARM | Persia | 16167 | Canatos de Erivã e Nakhchivan (Pérsia) 15-26; Canatos de Erivã e Nakhchivan (ocupação russa) 27
+ARM | Russian Empire | 29623 | Império Russo 15-39
+ATF | — | 7277 | None 15-39
+ATG | Antigua-Barbuda-Montserrat Colony | 454 | Antígua e Barbuda 16-32
+ATG | British Guiana | 454 | Antígua e Barbuda 15 33-39
+AUS | Colony of New South Wales | 5148726 | Nova Gales do Sul (britânica) 15-39
+AUS | Colony of South Australia | 989750 | Austrália Meridional (britânica) 36-39
+AUS | Colony of Van Diemen's Land | 68172 | Terra de Van Diemen (britânica) 25-39
+AUS | Colony of Western Australia | 2548537 | Austrália Ocidental (britânica) 32-39
+AUS | Swan River Colony | 2548537 | Colônia do Rio Swan (britânica) 29-31
+AUS | — | 3851515 | Povos aborígenes 15-24; Mardu 25-28
+AUT | Austrian Empire | 83949 | Império Austríaco 15-39
+AUT | — | 23985 | Império Austríaco 15
+AZE | Persia | 17013 | Pérsia 15-27
+AZE | Russian Empire | 86354 | Império Russo 15-39
+BDI | Kingdom of Burundi | 27224 | Reino de Ruanda 15-39
+BEL | Belgium | 29707 | Bélgica (Revolução Belga) 30; Bélgica 31-39
+BEL | Kingdom of Prussia | 938 | Reino da Prússia 15-39
+BEL | Kingdom of the Netherlands | 29693 | Reino Unido dos Países Baixos 15-29
+BEN | Kingdom of Dahomey | 20198 | Império de Oió 15-35; Reinos mossis 36-39
+BEN | Sokoto Caliphate | 1285 | Califado de Sokoto 15-39
+BEN | — | 95394 | Agricultores de cereais da África Ocidental 15; Reinos mossis 16-39
+BFA | — | 274501 | Reinos mossis 15-39
+BGD | Company Raj | 137556 | Índia (Companhia Britânica das Índias Orientais) 15-39
+BGR | Ottoman Empire | 112830 | Império Otomano 15-39
+BHR | Ottoman Empire | 691 | Bahrein 15-39
+BHS | Colony of the Bahamas | 12666 | Índias Ocidentais Britânicas 15-39
+BIH | Ottoman Empire | 51713 | Império Otomano 15-39
+BLR | Russian Empire | 206634 | Império Russo 15-39
+BLR | — | 504 | Império Russo 15-39
+BLZ | British Settlements on the Bay of Honduras | 6879 | Assentamento de Belize (britânico) 15-39
+BLZ | Federal Republic of Central America | 10835 | Assentamento de Belize (britânico) 24-38
+BLZ | Guatemala | 10834 | Assentamento de Belize (britânico) 39
+BLZ | Mexican Empire | 10834 | Assentamento de Belize (britânico) 22
+BLZ | Mexico | 4721 | México 24-39
+BLZ | Provisional Government of Mexico | 4715 | México 23
+BLZ | United Provinces of Central America | 10831 | Assentamento de Belize (britânico) 23
+BLZ | Viceroyalty of New Spain | 15550 | Assentamento de Belize (britânico) 15-22
+BLZ | — | 15544 | Assentamento de Belize (britânico) 21-22
+BOL | Bolivia | 1003113 | Bolívia 25-35 39
+BOL | Paraguay | 86559 | Paraguai 15-39
+BOL | Peru | 57897 | Peru (Guerra de Independência) 22-23; Peru 24-35 39
+BOL | Peru–Bolivian Confederation | 1007691 | Confederação Peru-Boliviana 36-37; Confederação Peru-Boliviana (Guerra da Confederação) 38
+BOL | Protectorate of Peru | 57897 | Peru (Guerra de Independência) 21
+BOL | United Provinces of the Río de la Plata | 949565 | Alto Peru (realistas) 15-24
+BOL | Viceroyalty of Peru | 57900 | Vice-Reino do Peru (Espanha) 15-16
+BOL | Viceroyalty of Peru (1817-1820) | 57897 | Vice-Reino do Peru (Espanha) 17-19
+BOL | Viceroyalty of Peru (1820-1821) | 57897 | Vice-Reino do Peru (Espanha) 20
+BRA | Bolivia | 406981 | Bolívia 25-35 39
+BRA | Captaincy General of Venezuela | 326 | Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves) 15-16
+BRA | Colombia | 152488 | Colômbia (Grã-Colômbia em dissolução) 30
+BRA | Ecuador | 57765 | Equador 35-39
+BRA | Ecuador State | 57768 | Equador 30-34
+BRA | Empire of Brazil | 7868452 | Império do Brasil 22-39
+BRA | Federal League | 130815 | Liga Federal (Artigas) 15-19
+BRA | Gran Colombia | 210617 | Grã-Colômbia 21-29
+BRA | New Granada | 152488 | República de Nova Granada 31-39
+BRA | Paraguay | 93982 | Paraguai 15-39
+BRA | Peru | 422300 | Peru (Guerra de Independência) 22-23; Peru 24-28
+BRA | Peru–Bolivian Confederation | 406973 | Confederação Peru-Boliviana 36-37; Confederação Peru-Boliviana (Guerra da Confederação) 38
+BRA | Protectorate of Peru | 422318 | Peru (Guerra de Independência) 21
+BRA | Rio-Grandense | 273308 | Rio Grande do Sul (Guerra dos Farrapos) 36-39
+BRA | State of Grão-Pará and Rio Negro | 2898270 | Venezuela (Guerra de Independência) 15-21
+BRA | State of Venezuela | 326 | Venezuela 30 38-39; Império do Brasil 31-37
+BRA | United Kingdom of Portugal, Brazil and the Algarves | 4955626 | Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves) 15-21
+BRA | United Provinces of the Río de la Plata | 42332 | Províncias Unidas do Rio da Prata 15-19 21-24; Províncias Unidas do Rio da Prata (sem governo central) 20
+BRA | Uruguay | 109122 | Estado Oriental do Uruguai 28-29; Uruguai 30-34; Rio Grande do Sul (Guerra dos Farrapos) 35
+BRA | Venezuela | 326 | Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves) 17-18
+BRA | Viceroyalty of New Granada | 210290 | Províncias Unidas de Nova Granada 15; Vice-Reino de Nova Granada (Espanha) 16-18; República da Colômbia (Nova Granada) 19-20
+BRA | Viceroyalty of Peru | 364278 | Vice-Reino do Peru (Espanha) 15-16
+BRA | Viceroyalty of Peru (1817-1820) | 364295 | Vice-Reino do Peru (Espanha) 17-19
+BRA | Viceroyalty of Peru (1820-1821) | 364295 | Vice-Reino do Peru (Espanha) 20
+BRA | — | 21770 | Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves) 15-21; Império do Brasil 22-39
+BRB | British Windward Islands | 447 | Índias Ocidentais Britânicas 33-39
+BRB | Colony of Barbados | 447 | Índias Ocidentais Britânicas 15-32
+BRN | Sultanate of Brunei | 5755 | Brunei 15-39
+BRT | Ottoman Empire | 1783 | None 15-20; Império Otomano 21-39
+BTN | Bhutan | 39682 | Butão 15-39
+BTN | Qing | 897 | Império Qing 15-39
+BWA | — | 582218 | Povos coissãs 15-39
+CAF | Sultanate of Dar al Kuti | 99537 | Agricultores de cereais da África Ocidental 30-39
+CAF | Turco-Egyptian Sudan | 5164 | Agricultores de cereais da África Ocidental 20; Sudão Egípcio 21-39
+CAF | — | 622285 | Agricultores de cereais da África Ocidental 15-29; Povos bantos 30-39
+CAN | British Arctic Territories | 683434 | Terra de Rupert (Cia. da Baía de Hudson) 15-39
+CAN | Colony of Cape Breton | 10731 | Nova Escócia 15-19
+CAN | Colony of New Brunswick | 79509 | Nova Brunswick 15-39
+CAN | Colony of Nova Scotia | 55129 | Nova Escócia 15-39
+CAN | Columbia District | 485780 | Nova Caledônia (postos de peles britânicos) 15-20; Nova Caledônia e Colúmbia (Cia. da Baía de Hudson) 21-39
+CAN | Crown Colony of Newfoundland | 164509 | Terra Nova 24-39
+CAN | New Caledonia | 275912 | Nova Caledônia (postos de peles britânicos) 15-20; Nova Caledônia e Colúmbia (Cia. da Baía de Hudson) 21-39
+CAN | Newfoundland Colony | 110641 | Terra Nova 15-23
+CAN | North-West Territories | 2831225 | Povos atabascanos 15-39
+CAN | Prince Edward Island Colony | 5731 | Ilha do Príncipe Eduardo 15-39
+CAN | Province of Lower Canada | 879096 | Terra Nova 15-39
+CAN | Province of Upper Canada | 397284 | Alto e Baixo Canadá (britânicos) 15-39
+CAN | Red River Colony | 97928 | Ojíbuas 15-39
+CAN | Rupert's Land | 3863222 | Terra de Rupert (Cia. da Baía de Hudson) 15-39
+CAN | Russian America | 21895 | América Russa 15-39
+CAN | United States | 50780 | Estados Unidos 15-18
+CAN | — | 164360 | Nova Caledônia (postos de peles britânicos) 15-20; Nova Caledônia e Colúmbia (Cia. da Baía de Hudson) 21-39
+CHE | Switzerland | 41420 | Suíça 15-39
+CHL | Bolivia | 129298 | Bolívia 25-35 39
+CHL | Chile | 250709 | Chile (governo patriota) 17; Chile 18-39
+CHL | Peru | 59457 | Peru (Guerra de Independência) 22-23; Peru 24-35 39
+CHL | Peru–Bolivian Confederation | 188850 | Confederação Peru-Boliviana 36-37; Confederação Peru-Boliviana (Guerra da Confederação) 38
+CHL | Protectorate of Peru | 59457 | Peru (Guerra de Independência) 21
+CHL | Tucumán | 5418 | Chile 20 24
+CHL | United Provinces of the Río de la Plata | 129308 | Alto Peru (realistas) 15-24
+CHL | Viceroyalty of Peru | 618586 | Capitania-Geral do Chile (Espanha) 15-16
+CHL | Viceroyalty of Peru (1817-1820) | 68854 | Vice-Reino do Peru (Espanha) 17-19
+CHL | Viceroyalty of Peru (1820-1821) | 68854 | Vice-Reino do Peru (Espanha) 20
+CHL | — | 325185 | Capitania-Geral do Chile (Espanha) 15-16; Chile (governo patriota) 17; Chile 18-39
+CHN | Qing | 9465147 | Império Qing 15-39
+CHN | Đại Nam | 1503 | Đại Nam (Vietnã) 39
+CHN | Đại Việt | 1503 | Vietnã (dinastia Nguyễn) 15-38
+CHN | — | 1202 | Império Qing 15-39
+CIV | — | 322871 | Serra Leoa 15-20; Agricultores de cereais da África Ocidental 21-39
+CMR | — | 467809 | Povos bantos 15-39
+CNM | Ottoman Empire | 342 | Império Otomano 15-39
+COD | Kingdom of Kakongo | 4025 | Povos bantos 15-39
+COD | Kingdom of Kongo | 18394 | Reino do Congo 15-39
+COD | Kingdom of Ngoyo | 2619 | Povos bantos 15-39
+COD | Kingdom of Rwanda | 7183 | Reino de Ankole 15-39
+COD | Turco-Egyptian Sudan | 4031 | Agricultores de cereais da África Ocidental 20; Sudão Egípcio 21-39
+COD | — | 2315310 | Povos bantos 15-39
+COG | — | 347495 | Povos bantos 15-39
+COL | Colombia | 935241 | Colômbia (Grã-Colômbia em dissolução) 30
+COL | Ecuador | 93723 | Muina Murui / Murui-Muinanɨ 35-39
+COL | Ecuador State | 208886 | Equador 30-31; Muina Murui / Murui-Muinanɨ 32-34
+COL | Gran Colombia | 1144552 | Grã-Colômbia 21-29
+COL | New Granada | 1050368 | República de Nova Granada 31-39
+COL | Peru | 109342 | Peru (Guerra de Independência) 22-23; Peru 24-28
+COL | Protectorate of Peru | 109340 | Peru (Guerra de Independência) 21
+COL | Viceroyalty of New Granada | 1144552 | Províncias Unidas de Nova Granada 15; Vice-Reino de Nova Granada (Espanha) 16-18; República da Colômbia (Nova Granada) 19-20
+COM | Sultanate of Ndzuwani | 652 | Sultanatos das Comores 15-39
+COM | — | 1031 | Sultanatos das Comores 15-39
+CPV | Portuguese Cape Verde | 3950 | Cabo Verde 15-39
+CRI | Costa Rica | 51373 | Costa Rica (fora da Federação) 29-30; Costa Rica 38-39
+CRI | Federal Republic of Central America | 51373 | República Federal da América Central 24-28 31-37
+CRI | Mexican Empire | 51373 | Império Mexicano 22
+CRI | United Provinces of Central America | 51373 | República Federal da América Central 23
+CRI | Viceroyalty of New Spain | 51373 | Capitania-Geral da Guatemala (Espanha) 15-20
+CRI | — | 51389 | Capitania-Geral da Guatemala (Espanha) 15-20; América Central (independente da Espanha) 21; Império Mexicano 22; República Federal da América Central 23-28 31-37; Costa Rica (fora da Federação) 29-30; Costa Rica 38-39
+CUB | Viceroyalty of New Spain | 110485 | Cuba (Espanha) 15-39
+CUW | — | 466 | Curaçao e dependências 15-39
+CYM | Cayman Islands | 311 | Índias Ocidentais Britânicas 15-39
+CYN | Ottoman Empire | 3327 | Império Otomano 15-39
+CYP | Ottoman Empire | 5408 | Império Otomano 15-39
+CZE | Austrian Empire | 78414 | Império Austríaco 15-39
+DEU | Baden | 15407 | Grão-Ducado de Baden 15-39
+DEU | Brunswick | 3544 | Reino da Prússia 15-39
+DEU | Denmark | 15219 | Ducado de Holstein (Dinamarca) 15-39
+DEU | Duchy of Anhalt-Bernburg | 652 | Reino da Prússia 15-39
+DEU | Duchy of Anhalt-Dessau | 877 | Reino da Prússia 15-39
+DEU | Duchy of Anhalt-Köthen | 520 | Anhalt 15-39
+DEU | Electorate of Hesse | 9211 | Eleitorado de Hesse 15-39
+DEU | Grand Duchy of Hesse | 8327 | Grão-Ducado de Hesse 15-39
+DEU | Grand Duchy of Mecklenburg-Schwerin | 12989 | Grão-Ducado de Mecklemburgo-Schwerin 15-39
+DEU | Grand Duchy of Mecklenburg-Strelitz | 2422 | Grão-Ducado de Mecklemburgo-Strelitz 15-39
+DEU | Hanover | 38975 | Reino de Hanôver 15-39
+DEU | Hohenzollern-Sigmaringen | 571 | Reino de Württemberg 15-39
+DEU | Kingdom of Bavaria | 76449 | Reino da Baviera 16-39
+DEU | Kingdom of Prussia | 110979 | Reino da Prússia 15-39
+DEU | Kingdom of Saxony | 15037 | Reino da Saxônia 15-39
+DEU | Nassau | 4825 | Ducado de Nassau 15-39
+DEU | Oldenburg | 6238 | Grão-Ducado de Oldemburgo 15-39
+DEU | Principality of Lippe | 1229 | Principado de Lippe 15-39
+DEU | Principality of Reuss-Gera | 919 | Estados da Turíngia 15-39
+DEU | Principality of Schwarzburg-Rudolstadt | 928 | Estados da Turíngia 15-39
+DEU | Principality of Schwarzburg-Sondershausen | 884 | Estados da Turíngia 15-39
+DEU | Saxe-Altenburg | 1277 | Estados da Turíngia 26-39
+DEU | Saxe-Coburg and Gotha | 2290 | Reino da Baviera 26-33; Estados da Turíngia 34-39
+DEU | Saxe-Meiningen | 2257 | Estados da Turíngia 26-39
+DEU | Saxe-Weimar-Eisenach | 3509 | Estados da Turíngia 26-39
+DEU | Schaumburg-Lippe | 358 | Reino de Hanôver 15-39
+DEU | Waldeck | 1096 | Principado de Waldeck 15-39
+DEU | Württemberg | 19894 | Reino de Württemberg 15-39
+DEU | — | 86478 | Reino da Baviera 15; Estados da Turíngia 16-25
+DJI | — | 21984 | None 15-39
+DMA | Colony of Dominica | 735 | Dominica 15-39
+DNK | Denmark | 42593 | Dinamarca 15-39
+DOM | Kingdom of Haiti | 20496 | Reino do Haiti (Henrique I) 15-19
+DOM | Republic of Haiti | 48700 | Santo Domingo (Espanha) 20; Haiti 22-39
+DOM | Republic of Spanish Haiti | 48700 | Haiti Espanhol (independência efêmera) 21
+DOM | Viceroyalty of New Spain | 28203 | Santo Domingo (Espanha) 15-19
+DZA | French Alger | 224571 | Argel (conquista francesa) 30; Argélia (França) 31-33
+DZA | French Algeria | 224571 | Argélia (França) 34-39
+DZA | Regency of Algiers | 456130 | Regência de Argel 15-29
+DZA | — | 2097230 | Regência de Argel 15-29; Tuaregues 30-39
+ECU | Ecuador | 256388 | Equador 35-39
+ECU | Ecuador State | 256388 | Equador 30-34
+ECU | Free Province of Guayaquil | 53557 | Real Audiência de Quito e Panamá (Espanha) 20; Real Audiência de Quito (Espanha) 21
+ECU | Gran Colombia | 248733 | Grã-Colômbia 21-29
+ECU | Peru | 113054 | Peru (Guerra de Independência) 22-23; Peru 24-35 39
+ECU | Protectorate of Peru | 113054 | Real Audiência de Quito (Espanha) 21
+ECU | Viceroyalty of New Granada | 248798 | Vice-Reino de Nova Granada (Espanha) 15-18; Real Audiência de Quito e Panamá (Espanha) 19-20
+ECU | Viceroyalty of Peru (1820-1821) | 344 | Vice-Reino do Peru (Espanha) 20
+ECU | — | 7754 | Vice-Reino de Nova Granada (Espanha) 15-18; Real Audiência de Quito e Panamá (Espanha) 19-20; Real Audiência de Quito (Espanha) 21; Grã-Colômbia 22-29; Equador 30-31
+EGY | Ottoman Empire | 855501 | Egito (eialete otomano) 15-39
+EGY | — | 150564 | Egito (eialete otomano) 15-39
+ERI | Turco-Egyptian Sudan | 3382 | Sultanato Funje 20; Sudão Egípcio 21-39
+ERI | — | 123274 | None 15-19; Sultanato Funje 20; Sudão Egípcio 21-39
+ESP | Spain | 507824 | Espanha 15-32; Espanha (Primeira Guerra Carlista) 33-39
+EST | Russian Empire | 45680 | Império Russo 15-39
+ETH | Turco-Egyptian Sudan | 26583 | Abissínia 20-39
+ETH | — | 1135862 | Abissínia 15-39
+FIN | Russian Empire | 332039 | Grão-Ducado da Finlândia 15-39
+FJI | — | 19036 | None 15-39
+FLK | Argentine Confederation | 11579 | None 31; Ilhas Malvinas (guarnição de Buenos Aires) 32; Ilhas Malvinas (britânicas) 33-39
+FLK | United Provinces of the Río de la Plata | 11579 | None 15-27
+FLK | United Provinces of the Río de la Plata 1828-1831 | 11579 | None 28-30
+FRA | Colony of French Guiana | 83750 | Guiana Francesa (ocupação luso-brasileira) 15-16; Guiana Francesa 17-39
+FRA | Colony of Guadelupe | 1667 | Guadalupe 16-39
+FRA | Isle Bourbon | 2595 | Ilha Bourbon (França) 15-39
+FRA | Kingdom of France | 534179 | França 15-39
+FRA | Kingdom of Sardinia | 13861 | Reino da Sardenha 15-39
+FRA | Sultanate of Maore | 397 | Sultanatos das Comores 15-31
+FRA | Sultanate of Mwali | 397 | Sultanatos das Comores 33-34
+FRA | Sultanate of Ndzuwani | 397 | Sultanatos das Comores 35
+FRA | — | 2771 | Guadalupe 15; Martinica 16-39
+FRO | Denmark | 1324 | Ilhas Faroé 15-39
+FSM | — | 638 | Carolinas e Marianas (Espanha) 15-39
+GAB | Spanish Possessions on the Gulf of Guinea | 3007 | Guiné Espanhola 15-39
+GAB | — | 258787 | Povos bantos 15-39
+GBR | United Kingdom of Great Britain and Ireland | 243480 | Reino Unido 15-39
+GEO | Ottoman Empire | 3003 | Império Otomano 15-39
+GEO | Russian Empire | 66619 | Império Russo 15-39
+GHA | Danish Gold Coast | 5869 | Costa do Ouro (fortes holandeses, britânicos e dinamarqueses) 15-39
+GHA | Gold Coast Colony | 49080 | Costa do Ouro (fortes holandeses, britânicos e dinamarqueses) 21-39
+GHA | — | 234445 | Império Axanti 15; Reinos mossis 16-39
+GIN | — | 245894 | Serra Leoa 15-20; Agricultores de cereais da África Ocidental 21-39
+GMB | Gambia Colony and Protectorate | 9994 | Gâmbia 16-39
+GMB | Kingdom of Niani | 1351 | Gâmbia 15
+GMB | Kingdom of Saloum | 490 | Gâmbia 15
+GMB | Kingdom of Wuli | 574 | Gâmbia 15-39
+GMB | — | 8149 | Gâmbia 15
+GNB | Portuguese Cape Verde | 33032 | Reino de Kaabu 15-39
+GNQ | Spanish Possessions on the Gulf of Guinea | 1279 | Guiné Espanhola 15-39
+GNQ | — | 25574 | Guiné Espanhola 15-39
+GRC | Kingdom of Greece | 47846 | Grécia 32-39
+GRC | Ottoman Empire | 129086 | Império Otomano 15-39
+GRC | United States of the Ionian Islands | 2508 | Estados Unidos das Ilhas Jônicas (protetorado britânico) 15-39
+GRD | British Windward Islands | 349 | Índias Ocidentais Britânicas 33-39
+GRD | Colony of Grenada | 349 | Índias Ocidentais Britânicas 15-32
+GRL | Denmark | 2152528 | Groenlândia 15-39
+GTM | Federal Republic of Central America | 92737 | República Federal da América Central 24-37; República Federal da América Central (em dissolução) 38; El Salvador (último Estado da Federação) 39
+GTM | Guatemala | 67335 | Guatemala 39
+GTM | Mexican Empire | 95049 | Império Mexicano 22
+GTM | Mexico | 16713 | México 24-39
+GTM | Provisional Government of Mexico | 14370 | México 23
+GTM | United Provinces of Central America | 95078 | República Federal da América Central 23
+GTM | Viceroyalty of New Spain | 109456 | Capitania-Geral da Guatemala (Espanha) 15-20
+GTM | — | 109456 | América Central (independente da Espanha) 21; Império Mexicano 22
+GUM | Captaincy General of the Philippines | 568 | Guam (Espanha) 15-39
+GUY | British Guiana | 71023 | Antígua e Barbuda 31-39
+GUY | Captaincy General of Venezuela | 141788 | Demerara-Essequibo e Berbice (britânicas) 15-16
+GUY | Colony of Berbice | 45946 | Demerara-Essequibo e Berbice (britânicas) 15-30
+GUY | Colony of Demerara-Essequibo | 24977 | Demerara-Essequibo e Berbice (britânicas) 15-30
+GUY | Gran Colombia | 141788 | Demerara-Essequibo e Berbice (britânicas) 21-29
+GUY | State of Venezuela | 141788 | Demerara-Essequibo e Berbice (britânicas) 30; Guiana Britânica 31-39
+GUY | Venezuela | 141788 | Demerara-Essequibo e Berbice (britânicas) 17-18
+GUY | — | 141791 | Demerara-Essequibo e Berbice (britânicas) 19-20
+HKG | Qing | 1041 | Império Qing 15-39
+HMD | — | 394 | None 15-39
+HND | Federal Republic of Central America | 112900 | República Federal da América Central 24-37
+HND | Honduras | 96519 | América Central (independente da Espanha) 21; Honduras 38-39
+HND | Mexican Empire | 112900 | Império Mexicano 22
+HND | United Provinces of Central America | 112900 | República Federal da América Central 23
+HND | Viceroyalty of New Spain | 112900 | Capitania-Geral da Guatemala (Espanha) 15-20
+HND | — | 16383 | Capitania-Geral da Guatemala (Espanha) 15-20; América Central (independente da Espanha) 21; Império Mexicano 22; República Federal da América Central 23-37; Honduras 38-39
+HRV | Austrian Empire | 55029 | Império Austríaco 15-39
+HTI | Kingdom of Haiti | 15700 | Reino do Haiti (Henrique I) 15-19
+HTI | Republic of Haiti | 27036 | República do Haiti 15-19; Haiti 20-39
+HTI | Republic of Spanish Haiti | 3798 | Haiti Espanhol (independência efêmera) 21
+HUN | Austrian Empire | 93162 | Império Austríaco 15-39
+IDN | British Bencoolen | 20015 | Índias Orientais Holandesas (ocupação britânica) 15; Índias Orientais Holandesas 16-23
+IDN | Dutch East Indies | 1875799 | Índias Orientais Holandesas (ocupação britânica) 15; Índias Orientais Holandesas 16-39
+IDN | Portuguese Timor | 19615 | Timor Português 15-39
+IDN | Sultanate of Banjar | 350827 | Índias Orientais Holandesas (ocupação britânica) 15; Índias Orientais Holandesas 16-29
+IMN | Isle of Man | 574 | Ilha de Man (dependência da Coroa britânica) 15-39
+IND | Awadh | 64092 | Awadh (nababos) 15-17; Reino de Awadh 18-39
+IND | Bhutan | 15600 | Butão 15-24 26-39; Assam (ocupação britânica) 25
+IND | Company Raj | 2798133 | Índia (Companhia Britânica das Índias Orientais) 15-39
+IND | Kingdom of Coorg | 4133 | Índia (Companhia Britânica das Índias Orientais) 15-33
+IND | Manipur State | 21818 | Reino de Manipur 15-18; Reino da Birmânia 19-23 26-39; Reino da Birmânia (Primeira Guerra Anglo-Birmanesa) 24; Manipur 25
+IND | Maratha Confederacy | 1102414 | Confederação Maratha 15-16; Confederação Maratha (Terceira Guerra Anglo-Maratha) 17
+IND | Portuguese India | 4182 | Goa (Índia Portuguesa) 15-39
+IND | Qing | 142137 | Reino Ahom (Assam) 15-20; Império Qing 21-39
+IND | Rajputana | 345415 | Reinos rajputes (tributários dos maratas) 15-31
+IND | Satara state | 29682 | Índia (Companhia Britânica das Índias Orientais) 18-39
+IND | — | 1395027 | Índia (Companhia Britânica das Índias Orientais) 15-18 21-39; Reino Ahom (Assam) 19-20
+IRL | United Kingdom of Great Britain and Ireland | 69324 | Reino Unido 15-39
+IRN | Persia | 1630059 | Pérsia 15-39
+IRQ | Ottoman Empire | 345006 | Império Otomano 15-39
+IRQ | — | 93809 | Império Otomano 15-39
+ISL | Denmark | 101959 | Islândia 15-39
+ISR | Ottoman Empire | 22173 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+ITA | Austrian Empire | 60634 | Império Austríaco 15-39
+ITA | Duchy of Lucca | 1088 | Ducado de Lucca 15-39
+ITA | Duchy of Modena and Reggio | 5613 | Ducado de Módena 15-39
+ITA | Duchy of Parma and Piacenza | 6024 | Ducado de Parma 15-39
+ITA | Grand Duchy of Tuscany | 21883 | Grão-Ducado da Toscana 15-39
+ITA | Kingdom of Naples | 77065 | Reino das Duas Sicílias 15
+ITA | Kingdom of Sardinia | 61160 | Reino da Sardenha 15-39
+ITA | Kingdom of Sicily | 25809 | Reino das Duas Sicílias 15
+ITA | Kingdom of the Two Sicilies | 102988 | Reino das Duas Sicílias 16-39
+ITA | Papal States | 42090 | Estados Papais 15-39
+ITA | — | 13831 | Império Austríaco 15; Reino das Duas Sicílias 16-39
+JAM | Colony of Jamaica | 11093 | Índias Ocidentais Britânicas 15-39
+JOR | Ottoman Empire | 46645 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+JOR | — | 42509 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+JPN | Ryukyu Kingdom | 2117 | Japão (xogunato Tokugawa) 15-39
+JPN | Tokugawa Shogunate | 372751 | Japão (xogunato Tokugawa) 15-39
+KAB | Kazakh Khanate | 6500 | Canatos cazaques (sob proteção russa) 15-21; Zhuz Júnior cazaque (sob proteção russa) 22-23; Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) 24-39
+KAS | Qing | 2092 | Reino de Ladakh (dinastia Namgyal) 15; Império Qing 16-34; Império Sikh 35-39
+KAZ | Emirate of Bukhara | 2405 | Emirado de Bukhara 15-39
+KAZ | Kazakh Khanate | 2069548 | Canato Cazaque 15-20; Canatos cazaques (sob proteção russa) 21; Zhuz Júnior cazaque (sob proteção russa) 22-23; Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) 24-39
+KAZ | Khanate of Khiva | 969 | Canato de Khiva 15-39
+KAZ | Qing | 458578 | Zhuz Sênior cazaque 15-39
+KAZ | Russian Empire | 146191 | Império Russo 15-39
+KAZ | — | 38132 | Canatos cazaques (sob proteção russa) 15-21; Zhuz Júnior cazaque (sob proteção russa) 22-23; Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) 24-39
+KEN | Turco-Egyptian Sudan | 929 | Agricultores de cereais da África Ocidental 20; Sudão Egípcio 21-39
+KEN | — | 590082 | Povos bantos 15-39
+KGZ | Kazakh Khanate | 13029 | Canato Cazaque 15-20; Canatos cazaques (sob proteção russa) 21; Zhuz Júnior cazaque (sob proteção russa) 22-23; Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) 24-39
+KGZ | Khanate of Kokand | 62160 | Canato de Kokand 15-39
+KGZ | Qing | 123983 | Quirguizes do norte (vale do Chu e Issyk-Kul) 15-39
+KHM | Rattanakosin Kingdom Mandala | 169696 | Reino do Camboja 15-33; Camboja (província vietnamita de Trấn Tây) 34; Sião 35-39
+KHM | Đại Nam | 103092 | Camboja (província vietnamita de Trấn Tây) 39
+KHM | Đại Việt | 103092 | Vietnã (dinastia Nguyễn) 15-34; Camboja (província vietnamita de Trấn Tây) 35-38
+KIR | — | 957 | None 15-39
+KOR | Joseon | 98761 | Reino de Joseon 15-39
+KOS | Ottoman Empire | 10920 | Império Otomano 15-39
+KWT | Ottoman Empire | 17536 | Kuwait 15-39
+LAO | Qing | 3070 | Império Qing 15-39
+LAO | Rattanakosin Kingdom Mandala | 201440 | Sião 15-39
+LAO | Đại Nam | 76826 | Đại Nam (Vietnã) 39
+LAO | Đại Việt | 76826 | Vietnã (dinastia Nguyễn) 15-38
+LAO | — | 3704 | Sião 30-39
+LBN | Ottoman Empire | 10030 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+LBR | Colony of Liberia | 95938 | Libéria (colônia da Sociedade Americana de Colonização) 22-38; Commonwealth da Libéria (Sociedade Americana de Colonização) 39
+LBR | Colony of Maryland | 2229 | Maryland na Libéria (colônia) 34-39
+LBR | — | 95938 | Serra Leoa 15-20; Agricultores de cereais da África Ocidental 21
+LBY | Ottoman Empire | 833420 | Paxalato de Trípoli (dinastia Caramanli) 15-34; Império Otomano 35-39
+LBY | — | 797535 | Paxalato de Trípoli (dinastia Caramanli) 15-34; Império Otomano 35-39
+LCA | British Windward Islands | 609 | Índias Ocidentais Britânicas 33-39
+LCA | Colony of Saint Lucia | 609 | Índias Ocidentais Britânicas 15-32
+LKA | British Ceylon | 66731 | Ceilão 15-39
+LSO | — | 30212 | Povos coissãs 15-21; Reino Basoto 22-39
+LTU | Kingdom of Prussia | 2519 | Reino da Prússia 15-39
+LTU | Russian Empire | 53881 | Império Russo 15-39
+LTU | — | 8391 | Império Russo 15-39
+LUX | Belgium | 2606 | Luxemburgo 30-38
+LUX | Kingdom of the Netherlands | 2606 | Luxemburgo 15-29 39
+LVA | Russian Empire | 64406 | Império Russo 15-39
+MAR | Alawi Sultanate | 386387 | Marrocos 15-39
+MAR | — | 207692 | Marrocos 15-39
+MDA | Russian Empire | 33193 | Império Russo 15-39
+MDG | Kingdom of Imerina | 596817 | Reino Merina 15-39
+MEX | Federal Republic of Central America | 12747 | República Federal da América Central 24-37; República Federal da América Central (em dissolução) 38; El Salvador (último Estado da Federação) 39
+MEX | Mexican Empire | 1807166 | Império Mexicano 21-22
+MEX | Mexico | 1959864 | México 24-39
+MEX | Provisional Government of Mexico | 1899768 | México 23
+MEX | United Provinces of Central America | 72350 | República Federal da América Central 23
+MEX | Viceroyalty of New Spain | 1972735 | Vice-Reino da Nova Espanha (Espanha) 15-20; Cuba (Espanha) 21-22
+MEX | — | 72290 | Vice-Reino da Nova Espanha (Espanha) 15-20; Império Mexicano 21-22; México 23-39
+MKD | Ottoman Empire | 25406 | Império Otomano 15-39
+MLI | — | 1261913 | Tuaregues 15-39
+MLT | Crown Colony of Malta | 326 | Malta 15-39
+MMR | Company Raj | 73095 | Índia (Companhia Britânica das Índias Orientais) 26-39
+MMR | Qing | 13192 | Reino da Birmânia 15-18 26-39; Império Qing 19-24; Reino da Birmânia (Primeira Guerra Anglo-Birmanesa) 25
+MMR | Rattanakosin Kingdom Mandala | 7075 | Sião 15-39
+MMR | — | 647462 | Reino da Birmânia 15-23 26-39; Reino da Birmânia (Primeira Guerra Anglo-Birmanesa) 24-25
+MNE | Austrian Empire | 647 | Império Austríaco 15-39
+MNE | Ottoman Empire | 8594 | Império Otomano 15-39
+MNE | Prince-Bishopric of Montenegro | 4503 | Império Otomano 15-39
+MNG | Qing | 1565237 | Império Qing 15-39
+MNP | Captaincy General of the Philippines | 583 | Carolinas e Marianas (Espanha) 15-39
+MOZ | Captaincy-General of Mozambique, Sofala and Rivers of Sena | 729469 | Moçambique (Portugal) 15-35
+MOZ | Province of Mozambique | 729468 | Moçambique (Portugal) 36-39
+MOZ | — | 65214 | Reino de Kazembe 15-39
+MRT | Imamate of Futa Toro | 8170 | Senegal (britânico) 15-16; Senegal (França) 17-39
+MRT | — | 1034893 | Tuaregues 15-39
+MUS | British Mauritius | 2025 | Maurício 15-39
+MWI | — | 119984 | Reino de Kazembe 15-39
+MYS | Sultanate of Brunei | 123495 | Brunei 15-39
+MYS | Sultanate of Sulu | 74330 | Sultanatos malaios 15-39
+MYS | — | 132305 | Sultanatos malaios (Johor, Perak, Pahang e outros) 15-39
+NAM | Walvis Bay Colony | 1130 | Povos coissãs 15-39
+NAM | — | 826862 | Povos coissãs 15-39
+NCL | — | 18936 | None 15-39
+NER | Sokoto Caliphate | 41875 | Califado de Sokoto 15-39
+NER | — | 1147175 | Tuaregues 15-39
+NGA | Sokoto Caliphate | 344901 | Califado de Sokoto 15-39
+NGA | — | 568848 | Califado de Sokoto 15-39
+NIC | Federal Republic of Central America | 129486 | República Federal da América Central 24-37
+NIC | Mexican Empire | 129486 | Império Mexicano 22
+NIC | Nicaragua | 129485 | Nicarágua 38-39
+NIC | United Provinces of Central America | 129486 | República Federal da América Central 23
+NIC | Viceroyalty of New Spain | 129486 | Capitania-Geral da Guatemala (Espanha) 15-20
+NIC | — | 129486 | América Central (independente da Espanha) 21
+NLD | Belgium | 1996 | Bélgica (Revolução Belga) 30; Bélgica 31-38
+NLD | Duchy of Limburg | 1996 | Países Baixos 39
+NLD | Kingdom of the Netherlands | 37042 | Reino Unido dos Países Baixos 15-29; Países Baixos 30-39
+NOR | Sweden–Norway | 318971 | Noruega (em união com a Suécia) 15-39
+NOR | — | 62400 | Noruega (em união com a Suécia) 15-39
+NPL | Nepal | 147675 | Nepal 16-39
+NPL | — | 147675 | Nepal (Guerra Anglo-Nepalesa) 15
+NZL | United Tribes of New Zealand | 268314 | Nova Zelândia (maoris) 35-39
+NZL | — | 269115 | Nova Zelândia (maoris) 15-39
+OMN | Omani Empire | 96540 | Mascate e Omã 15-39
+OMN | Sultanate of Qishn and Socotra | 21282 | Sultanatos do Sul da Arábia 15-39
+OMN | Trucial States | 322 | Mascate e Omã 20-39
+OMN | — | 195054 | Mascate e Omã 15-39
+PAK | Bahawalpur State | 44372 | Império Sikh 15-39
+PAK | Company Raj | 74403 | Império Sikh 19-33; Índia (Companhia Britânica das Índias Orientais) 34-39
+PAK | Emirate of Kabul | 80205 | Peshawar (sardares barakzais) 23-33; Império Sikh 34; Afeganistão 35-38; Afeganistão (Primeira Guerra Anglo-Afegã) 39
+PAK | Khanate of Kalat | 221109 | Canato de Kalat (vassalo do Império Durrani) 15-17; Canato de Kalat 18-39
+PAK | Persia | 383 | Canato de Kalat (vassalo do Império Durrani) 15-17; Canato de Kalat 18-39
+PAK | Qing | 23269 | Império Durrani 15-18; Império Qing 19-34; Império Sikh 35-39
+PAK | Sind Sultanate | 140441 | Amirados do Sind (Talpur) 15-39
+PAK | — | 447100 | Império Sikh 15-22 34-39; Canato de Kalat 23-33
+PAN | Colombia | 73079 | Colômbia (Grã-Colômbia em dissolução) 30
+PAN | Costa Rica | 1936 | Costa Rica (fora da Federação) 29-30; Costa Rica 38-39
+PAN | Federal Republic of Central America | 1973 | República Federal da América Central 24-28 31-37
+PAN | Gran Colombia | 73079 | Grã-Colômbia 21-29
+PAN | Mexican Empire | 1958 | Império Mexicano 22
+PAN | New Granada | 73079 | República de Nova Granada 31-39
+PAN | United Provinces of Central America | 1958 | República Federal da América Central 23
+PAN | Viceroyalty of New Granada | 73057 | Vice-Reino de Nova Granada (Espanha) 15-18; Real Audiência de Quito e Panamá (Espanha) 19-20
+PAN | Viceroyalty of New Spain | 1958 | Vice-Reino da Nova Espanha (Espanha) 15-20
+PAN | — | 1958 | Grã-Colômbia 21
+PER | Bolivia | 35634 | Bolívia 25-35 39
+PER | Ecuador | 253307 | Equador 35-39
+PER | Ecuador State | 253326 | Equador 30-34
+PER | Free Province of Guayaquil | 906 | Vice-Reino do Peru (Espanha) 20; Peru (Guerra de Independência) 21
+PER | Gran Colombia | 253299 | Grã-Colômbia 21-29
+PER | Peru | 1300382 | Peru (Guerra de Independência) 22-23; Peru 24-35 39
+PER | Peru–Bolivian Confederation | 1046969 | Confederação Peru-Boliviana 36-37; Confederação Peru-Boliviana (Guerra da Confederação) 38
+PER | Protectorate of Peru | 1300385 | Peru (Guerra de Independência) 21
+PER | Viceroyalty of New Granada | 253332 | Vice-Reino de Nova Granada (Espanha) 15-18; Real Audiência de Quito e Panamá (Espanha) 19-20
+PER | Viceroyalty of Peru | 1046944 | Vice-Reino do Peru (Espanha) 15-16
+PER | Viceroyalty of Peru (1817-1820) | 1046944 | Vice-Reino do Peru (Espanha) 17-19
+PER | Viceroyalty of Peru (1820-1821) | 1046946 | Vice-Reino do Peru (Espanha) 20
+PHL | Confederate States of Lanao | 2113 | Filipinas (Espanha) 15-39
+PHL | Spanish Philippines | 237482 | Filipinas (Espanha) 15-39
+PHL | Sultanate of Maguindanao | 52557 | Filipinas (Espanha) 15-39
+PHL | Sultanate of Sulu | 3334 | Sultanatos malaios 15-39
+PLW | — | 495 | Carolinas e Marianas (Espanha) 15-39
+PNG | — | 468440 | Povos papuas 15-39
+POL | Austrian Empire | 32363 | Império Austríaco 15-39
+POL | Kingdom of Prussia | 150660 | Reino da Prússia 15-39
+POL | Russian Empire | 10266 | Império Russo 15-29 31-39; Reino da Polônia (Revolta de Novembro) 30
+POL | — | 119532 | Império Russo 15-29 31-39; Reino da Polônia (Revolta de Novembro) 30
+PRI | Viceroyalty of New Spain | 8877 | Porto Rico (Espanha) 15-39
+PRK | Joseon | 122453 | Reino de Joseon 15-39
+PRT | Captaincy General of the Azores | 2612 | Reino Unido de Portugal, Brasil e Algarves 15-21; Reino de Portugal 22-27; Portugal (reinado de D. Miguel) 28-31
+PRT | Captaincy of Funchal | 486 | Reino Unido de Portugal, Brasil e Algarves 15-21; Reino de Portugal 22-27; Portugal (reinado de D. Miguel) 28-31; Portugal (Guerras Liberais) 32-33
+PRT | Kingdom of Portugal | 91540 | Reino de Portugal 25-27 34-39; Portugal (reinado de D. Miguel) 28-31; Portugal (Guerras Liberais) 32-33
+PRT | United Kingdom of Portugal, Brazil and the Algarves | 88108 | Reino Unido de Portugal, Brasil e Algarves 15-21; Reino de Portugal 22-24
+PRY | Paraguay | 402025 | Paraguai 15-39
+PSX | Ottoman Empire | 6093 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+PYF | — | 3365 | Reino do Taiti 15-39
+QAT | Ottoman Empire | 11198 | Catar 15-39
+ROU | Austrian Empire | 107541 | Império Austríaco 15-39
+ROU | Ottoman Empire | 128830 | Principado da Valáquia 15-27 31-39; Principado da Valáquia (ocupação russa) 28-30
+ROU | Russian Empire | 2508 | Império Russo 29-39
+RUS | Circassia | 71190 | Cáucaso do Norte (povos das montanhas e Daguestão; linha de fortes russa) 15-39
+RUS | Kazakh Khanate | 321002 | Canato Cazaque 15-20; Canatos cazaques (sob proteção russa) 21; Zhuz Júnior cazaque (sob proteção russa) 22-23; Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) 24-39
+RUS | Kingdom of Prussia | 13421 | Reino da Prússia 15-39
+RUS | Qing | 1325791 | Império Qing 15-39
+RUS | Russian Empire | 15099214 | Império Russo 15-39
+RUS | Tokugawa Shogunate | 10433 | Japão (xogunato Tokugawa) 15-39
+RUS | — | 180109 | Império Russo 15-39
+RWA | Kingdom of Rwanda | 25476 | Reino de Ankole 15-39
+SAH | — | 90952 | Tuaregues 15-39
+SAU | Ottoman Empire | 320384 | Egito (eialete otomano) 15-39
+SAU | — | 1613787 | Emirado de Diriyah (Primeiro Estado Saudita) 15-17; Império Otomano 18-39
+SDN | Ottoman Empire | 8668 | Egito (eialete otomano) 15-20; Império Otomano 21-39
+SDN | Shilluk Kingdom | 4832 | Sultanato Funje 15-21; Agricultores de cereais da África Ocidental 22-39
+SDN | Turco-Egyptian Sudan | 1455042 | Sultanato Funje 20; Sudão Egípcio 21-39
+SDN | — | 1855934 | Sultanato de Darfur 15 20; Sultanato Funje 16-19; Sudão Egípcio 21-39
+SDS | Shilluk Kingdom | 12126 | Sultanato Funje 15-21; Agricultores de cereais da África Ocidental 22-39
+SDS | Turco-Egyptian Sudan | 546786 | Agricultores de cereais da África Ocidental 20; Sudão Egípcio 21-39
+SDS | — | 619120 | Agricultores de cereais da África Ocidental 15-20; Sudão Egípcio 21-39
+SEN | Bundu | 18946 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Imamate of Futa Toro | 38881 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Baol | 7839 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Cayor | 13025 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Jolof | 20573 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Niani | 10418 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Saloum | 16426 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Sine | 1996 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Waalo | 5727 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SEN | Kingdom of Wuli | 4914 | Gâmbia 15-39
+SEN | — | 58647 | Senegal (britânico) 15-16; Senegal (França) 17-39
+SGP | — | 514 | Sultanatos malaios (Johor, Perak, Pahang e outros) 15-39
+SGS | — | 3914 | None 15-39
+SLB | — | 27379 | None 15-39
+SLE | Colony of Sierra Leone | 72079 | Serra Leoa 15-20 30-39; Agricultores de cereais da África Ocidental 21-29
+SLV | Federal Republic of Central America | 20663 | República Federal da América Central 24-37; República Federal da América Central (em dissolução) 38; El Salvador (último Estado da Federação) 39
+SLV | Mexican Empire | 20663 | Império Mexicano 22
+SLV | United Provinces of Central America | 20663 | República Federal da América Central 23
+SLV | Viceroyalty of New Spain | 20663 | Capitania-Geral da Guatemala (Espanha) 15-20
+SLV | — | 20663 | América Central (independente da Espanha) 21
+SOL | Majeerteen Sultanate | 8745 | Clãs somalis 15-39
+SOL | — | 159742 | Clãs somalis 15-39
+SOM | Majeerteen Sultanate | 100468 | Clãs somalis 15-39
+SOM | — | 374737 | Clãs somalis 15-39
+SPI | Viceroyalty of Peru | 1407 | Puelmapu (mapuches, ranqueles e tehuelches) 15-16
+SPI | — | 1407 | Puelmapu (mapuches, ranqueles e tehuelches) 17-39
+SRB | Austrian Empire | 21988 | Império Austríaco 15-39
+SRB | Ottoman Empire | 55661 | Sérvia 15-39
+STP | Portuguese São Tomé and Príncipe | 1044 | São Tomé e Príncipe 15-39
+SUR | Suriname | 146115 | Suriname (ocupação britânica) 15; Guiana Holandesa 16-39
+SVK | Austrian Empire | 48418 | Império Austríaco 15-39
+SVN | Austrian Empire | 20322 | Império Austríaco 15-39
+SWE | Sweden–Norway | 445348 | Suécia (em união com a Noruega) 15-39
+SWZ | — | 17182 | Suazilândia 15-39
+SYC | British Mauritius | 439 | Seicheles 15-39
+SYR | Ottoman Empire | 172783 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+SYR | — | 13620 | Império Otomano 15-31; Egito (eialete otomano) 32-39
+TCA | Colony of the Bahamas | 447 | Índias Ocidentais Britânicas 15-39
+TCD | Turco-Egyptian Sudan | 4996 | Sultanato de Wadai 20-39
+TCD | — | 1276462 | Tuaregues 15-39
+TGO | — | 57246 | Agricultores de cereais da África Ocidental 15; Reinos mossis 16-39
+THA | Rattanakosin Kingdom Mandala | 518304 | Sião 15-39
+TJK | Emirate of Bukhara | 67573 | Emirado de Bukhara 15-39
+TJK | Khanate of Kokand | 73734 | Canatos da Ásia Central 15-39
+TJK | Qing | 932 | Império Qing 15-39
+TKM | Emirate of Bukhara | 17703 | Emirado de Bukhara 15-39
+TKM | Khanate of Khiva | 33933 | Canato de Khiva 15-39
+TKM | — | 420026 | Canatos da Ásia Central 15-39
+TLS | Portuguese Timor | 15179 | Timor Português 15-39
+TON | — | 606 | Tonga (guerra civil) 15-39
+TTO | Colony of Trinidad | 4863 | Índias Ocidentais Britânicas 15-39
+TUN | Ottoman Empire | 156984 | Beilhique de Túnis 15-39
+TUR | Ottoman Empire | 777850 | Império Otomano 15-39
+TUR | Persia | 3566 | Canatos de Erivã e Nakhchivan (Pérsia) 15-26; Canatos de Erivã e Nakhchivan (ocupação russa) 27
+TUR | Russian Empire | 3562 | Império Russo 28-39
+TWN | Qing | 36366 | Império Qing 15-39
+TZA | — | 948598 | Povos bantos 15-39
+UGA | Kingdom of Rwanda | 7214 | Reino de Ankole 15-39
+UGA | — | 236334 | Reino de Buganda 15-39
+UKR | Austrian Empire | 64977 | Império Austríaco 15-39
+UKR | Ottoman Empire | 365 | Império Austríaco 15-39
+UKR | Russian Empire | 506343 | Império Russo 15-39
+UKR | — | 7430 | Império Austríaco 15
+URY | Empire of Brazil | 177874 | Império do Brasil 22-24; Banda Oriental (Guerra da Cisplatina) 25-27
+URY | Federal League | 177874 | Liga Federal (Artigas) 15; Banda Oriental (Artigas; invasão luso-brasileira) 16
+URY | United Kingdom of Portugal, Brazil and the Algarves | 177874 | Banda Oriental (ocupação luso-brasileira) 17-20; Reino do Brasil (Reino Unido de Portugal, Brasil e Algarves) 21
+URY | Uruguay | 177874 | Estado Oriental do Uruguai 28-29; Uruguai 30-38; Uruguai (Guerra Grande) 39
+USA | Colony of New Brunswick | 13805 | Nova Brunswick 15-39
+USA | Columbia District | 649130 | Nova Caledônia (postos de peles britânicos) 15-20; Nova Caledônia e Colúmbia (Cia. da Baía de Hudson) 21-39
+USA | Comancheria | 487598 | Kiowa 15-33; Território Indígena (cherokees, creeks, choctaws, chickasaws, seminoles e outros) 34-35; República do Texas 36-39
+USA | Hawaiian Kingdom | 16937 | Reino do Havaí 15-39
+USA | Joint Mexico-Texas Claim | 418427 | República do Texas 36-39
+USA | Louisiana Neutral Ground | 20240 | Estados Unidos 15-20
+USA | Mexican Empire | 2025910 | Império Mexicano 21-22
+USA | Mexico | 2025910 | México 24-39
+USA | Provisional Government of Mexico | 2025734 | México 23
+USA | Red River Colony | 145766 | Ojíbuas 15-18
+USA | Republic of Indian Stream | 414 | Estados Unidos 32-34
+USA | Republic of Texas | 224087 | República do Texas 36-39
+USA | Rupert's Land | 7797 | Terra de Rupert (Cia. da Baía de Hudson) 15-18
+USA | Russian America | 1502686 | América Russa 15-39
+USA | Shoshone | 183726 | Shoshones 15-39
+USA | United States | 4616134 | Estados Unidos 15-39
+USA | Viceroyalty of New Spain | 2098826 | Vice-Reino da Nova Espanha (Espanha) 15-20; Cuba (Espanha) 21-39
+USA | — | 147259 | Flórida (Espanha) 19-20
+UZB | Emirate of Bukhara | 155352 | Emirado de Bukhara 15-39
+UZB | Kazakh Khanate | 105245 | Canato Cazaque 15-20; Canatos cazaques (sob proteção russa) 21; Zhuz Júnior cazaque (sob proteção russa) 22-23; Baixo Syr Darya (disputado entre cazaques, Khiva e Kokand) 24-39
+UZB | Khanate of Khiva | 126109 | Canato de Khiva 15-39
+UZB | Khanate of Kokand | 23921 | Canato de Kokand 15-39
+UZB | — | 37620 | Canato de Khiva 15-39
+VCT | British Windward Islands | 370 | Índias Ocidentais Britânicas 33-39
+VCT | Colony of St Vincent and the Grenadines | 370 | Índias Ocidentais Britânicas 15-32
+VEN | Captaincy General of Venezuela | 919236 | Capitania-Geral da Venezuela (Espanha) 15; Venezuela (Guerra de Independência) 16
+VEN | Gran Colombia | 919236 | Grã-Colômbia 21-29
+VEN | State of Venezuela | 919236 | Venezuela 30-39
+VEN | Venezuela | 919236 | Venezuela (Guerra de Independência) 17-18
+VEN | — | 919237 | Capitania-Geral da Venezuela (Espanha) 15; Venezuela (Guerra de Independência) 16-20; Grã-Colômbia 21-29; Venezuela 30-39
+VIR | Danish West Indies | 357 | Índias Ocidentais Dinamarquesas 15-39
+VNM | J'rai | 35885 | Vietnã (dinastia Nguyễn) 15-38; Đại Nam (Vietnã) 39
+VNM | Principality of Thuận Thành | 12850 | Principado de Thuận Thành (cham, vassalo do Vietnã) 15-30
+VNM | Qing | 4926 | Império Qing 15-39
+VNM | Rattanakosin Kingdom Mandala | 5629 | Sião 15-34; Vietnã (dinastia Nguyễn) 35-38; Đại Nam (Vietnã) 39
+VNM | Đại Nam | 277396 | Đại Nam (Vietnã) 39
+VNM | Đại Việt | 277396 | Vietnã (dinastia Nguyễn) 15-38
+VNM | — | 26184 | Vietnã (dinastia Nguyễn) 15-38; Đại Nam (Vietnã) 39
+VUT | — | 12371 | None 15-39
+WSM | — | 2797 | Samoa 15-39
+YEM | Company Raj | 571 | Áden (britânica) 39
+YEM | Haushabi Sultanate | 1884 | Sultanatos do Sul da Arábia 15-39
+YEM | Ottoman Empire | 56034 | Imamato Zaidita do Iêmen (litoral perdido para os wahhabitas) 15-17; Imamato Zaidita do Iêmen (qasímidas) 18-32; Imamato Zaidita do Iêmen (litoral perdido) 33-39
+YEM | Sultanate of Lahej | 8178 | Sultanatos do Sul da Arábia 15-38
+YEM | Sultanate of Qishn and Socotra | 63118 | Sultanatos do Sul da Arábia 15-39
+YEM | — | 334225 | Sultanatos do Sul da Arábia 15-39
+ZAF | Cape Colony | 501824 | Colônia do Cabo 15-39
+ZAF | Griqualand West | 46855 | Colônia do Cabo 15-39
+ZAF | Queen Adelaide Land District | 11045 | Colônia do Cabo 35-39
+ZAF | — | 676233 | Povos coissãs 15-37; Transvaal (bôeres, independência não reconhecida) 38-39
+ZMB | Captaincy-General of Mozambique, Sofala and Rivers of Sena | 45579 | Povos bantos 15-35
+ZMB | Province of Mozambique | 45579 | Povos bantos 36-39
+ZMB | — | 711423 | Povos bantos 15-39
+ZWE | Captaincy-General of Mozambique, Sofala and Rivers of Sena | 27814 | Reino Lozi (Barotselândia) 15-35
+ZWE | Province of Mozambique | 1176 | Reino Lozi (Barotselândia) 36-39
+ZWE | Rozvi | 52756 | Reino Lozi (Barotselândia) 15-21
+ZWE | — | 390383 | Reino Lozi (Barotselândia) 15-39
