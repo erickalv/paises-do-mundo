@@ -47,3 +47,9 @@ Teste em 1100 e 1200 (`tools/formato2/arcs.py`, biblioteca `topojson` 2.2): depo
 `tools/formato2/harness.mjs DADOS.json GlobeRenderer.kt PASTA 1100 1200` extrai os shaders de preenchimento e de linha **direto do app** (`VS_FILL`, `FS_FILL`, `VS_LINE`, `FS_LINE`), triangula as formas e desenha o globo no Chrome headless. Imagens: `webgl-1100.png`, `webgl-1200.png` (tracejado = certeza baixa).
 - Preparo (triangulação de 1.593 formas): ~0,8 s no computador da nuvem; desenho de um ano (~106 formas): 12–29 ms em renderização por software (SwiftShader). Não é o tempo no celular.
 - A coordenada em 1/100 de grau é a mesma que o shader do app já lê, então o dado pode ir direto para a GPU.
+
+## Nomes ligados às formas (22/dez)
+- Ligar pelo mapa atual (a área de cada forma contra as unidades de hoje) **não serve**: erra (ex.: Fatímidas viram "Reino Hamádida") e deixa 1/3 sem nome.
+- Melhor: o código Wikidata que a Cliopatria traz em cada forma. Rótulo em português do Wikidata (`wd.py`, resultado em `names-wd.json`): **208 de 253 nomes**; os 45 sem rótulo estão em `sem-rotulo.json` (a traduzir com conferência; não invento).
+- `apply.py` gera `eu-named.json.gz`: 640 formas com um nome que o app **já usa** (religião, bandeira e líderes podem vir direto), 724 com nome novo em português (precisam de regra de religião e conferência de bandeira/líder) e 229 sem nome em português.
+- Os rótulos do Wikidata precisam de revisão (ex.: "County of Berga" → "Berga"; "Old Kingdom of Norway" → "Noruega").
