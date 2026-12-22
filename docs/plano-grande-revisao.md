@@ -70,7 +70,7 @@ Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fonte
 - 3.4: 1840–1869
 - 3.5: 1800–1839 (Napoleão e independências), em duas partes: 3.5a 1815–1839 e 3.5b 1800–1814
 - 3.6: 1750–1799, em três partes: 3.6a 1789–1799 (Revolução Francesa e fim da Polônia), 3.6b 1763–1788 (independência dos Estados Unidos, partilha da Polônia, Índia) e 3.6c 1750–1762 (Guerra dos Sete Anos)
-- 3.7: 1700–1749
+- 3.7: 1700–1749, em três partes: 3.7a 1733–1749 (sucessões da Polônia e da Áustria, Nader Xá), 3.7b 1715–1732 (fim da Grande Guerra do Norte, queda dos safávidas, Decão) e 3.7c 1700–1714 (Sucessão Espanhola e Grande Guerra do Norte)
 - 3.8: 1650–1699
 - 3.9: 1600–1649
 - 3.10: 1550–1599
