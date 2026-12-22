@@ -320,24 +320,25 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     private fun buildMesh2(shapes: List<Shape2>): Mesh2 {
         // triângulos: lon, lat (1/100 de grau), número da forma e uma sobra para fechar 8 bytes
-        val nv = shapes.sumOf { it.triangles.size / 2 }
+        val nv = shapes.sumOf { s -> s.pieces.sumOf { s.pool.corners(it) } }
         val t = ShortArray(nv * 4)
         var o = 0
         shapes.forEachIndexed { k, s ->
-            for (i in s.triangles.indices step 2) { t[o] = s.triangles[i]; t[o + 1] = s.triangles[i + 1]; t[o + 2] = k.toShort(); o += 4 }
+            for (p in s.pieces) s.pool.eachCorner(p) { lon, lat -> t[o] = lon.toShort(); t[o + 1] = lat.toShort(); t[o + 2] = k.toShort(); o += 4 }
         }
         // lados: as duas pontas, a distância percorrida em cada uma, o número da forma e o tipo de linha
-        val ns = shapes.sumOf { it.firm.size / 4 + it.loose.size / 2 }
+        val ns = shapes.sumOf { s -> s.pieces.sumOf { s.pool.firmSides(it) + 2 * s.pool.looseSides(it) } }
         val l = ShortArray(ns * 8)
         o = 0
-        fun put(ll: ShortArray, run: ShortArray?, k: Int, kind: Int) {
-            for (i in ll.indices step 4) {
-                ll.copyInto(l, o, i, i + 4)
-                if (run != null) { l[o + 4] = run[i / 2]; l[o + 5] = run[i / 2 + 1] }
+        fun put(s: Shape2, k: Int, want: Int, kind: Int, runs: ShortArray? = null) {
+            var i = 0
+            for (p in s.pieces) s.pool.eachSide(p, want) { ax, ay, bx, by ->
+                l[o] = ax.toShort(); l[o + 1] = ay.toShort(); l[o + 2] = bx.toShort(); l[o + 3] = by.toShort()
+                if (runs != null) { l[o + 4] = runs[i++]; l[o + 5] = runs[i++] }
                 l[o + 6] = k.toShort(); l[o + 7] = kind.toShort(); o += 8
             }
         }
-        shapes.forEachIndexed { k, s -> put(s.firm, null, k, FIRM); put(s.loose, null, k, ERASE); put(s.loose, s.run, k, DASHED) }
+        shapes.forEachIndexed { k, s -> put(s, k, Pieces2.FIRM, FIRM); put(s, k, Pieces2.LOOSE, ERASE); put(s, k, Pieces2.LOOSE, DASHED, s.looseRuns()) }
 
         val tris = genVao()
         glBindVertexArray(tris)
