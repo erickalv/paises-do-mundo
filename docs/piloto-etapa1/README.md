@@ -38,3 +38,7 @@ Registrado em `docs/decisoes/2026-12-22-hb-fonte-unica.md`.
 
 ## Ainda por fazer no piloto
 Arestas compartilhadas e certeza por aresta (hoje a certeza é por forma), recorte das formas da Cliopatria pela costa, uso do OHM para elevar a certeza das áreas do hb, ligação com nomes/bandeiras/líderes/religião, e leitura em Kotlin com chave de compatibilidade.
+
+## Arestas compartilhadas: resultado do experimento (22/dez)
+Teste em 1100 e 1200 (`tools/formato2/arcs.py`, biblioteca `topojson` 2.2): depois de resolver as sobreposições por prioridade, os 104–107 Estados do ano deram ~5.700–6.350 pontos como contornos independentes e **~8.100–8.300 pontos em 1.540–1.590 arcos** com arestas compartilhadas. Ou seja, **não ficou mais leve**: as bordas da Cliopatria entre vizinhos não coincidem vértice a vértice, então a topologia cria muitos arcos curtos (frestas e sobras).
+**Decisão** (regra do plano: se não for mais leve nem mais fiel, voltar para contornos independentes com "snap" nas junções): o piloto fica com **contornos independentes + prioridade de desenho**, e a certeza por forma. A topologia compartilhada fica como otimização opcional, só depois de um passo de "snap" que alinhe os vértices de vizinhos; o registro está em `docs/decisoes/2026-12-22-arestas.md`.
