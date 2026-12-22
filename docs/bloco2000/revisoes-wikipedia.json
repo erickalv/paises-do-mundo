@@ -1,0 +1,512 @@
+[
+{
+"mapa": "siria",
+"ano": 2014,
+"revisao": 640436617,
+"data": "2014-12-31"
+},
+{
+"mapa": "siria",
+"ano": 2015,
+"revisao": 697648580,
+"data": "2015-12-31"
+},
+{
+"mapa": "siria",
+"ano": 2016,
+"revisao": 757624655,
+"data": "2016-12-31"
+},
+{
+"mapa": "siria",
+"ano": 2017,
+"revisao": 817961759,
+"data": "2017-12-31"
+},
+{
+"mapa": "siria",
+"ano": 2018,
+"revisao": 876185072,
+"data": "2018-12-31"
+},
+{
+"mapa": "siria",
+"ano": 2019,
+"revisao": 932514958,
+"data": "2019-12-26"
+},
+{
+"mapa": "siria",
+"ano": 2020,
+"revisao": 985609781,
+"data": "2020-10-26"
+},
+{
+"mapa": "siria",
+"ano": 2021,
+"revisao": 1059181206,
+"data": "2021-12-07"
+},
+{
+"mapa": "siria",
+"ano": 2022,
+"revisao": 1121402070,
+"data": "2022-11-12"
+},
+{
+"mapa": "siria",
+"ano": 2023,
+"revisao": 1177925227,
+"data": "2023-09-30"
+},
+{
+"mapa": "siria",
+"ano": 2024,
+"revisao": 1266028559,
+"data": "2024-12-29"
+},
+{
+"mapa": "siria",
+"ano": 2025,
+"revisao": 1322723346,
+"data": "2025-11-17"
+},
+{
+"mapa": "siria",
+"ano": 2026,
+"revisao": 1387805534,
+"data": "2026-11-25"
+},
+{
+"mapa": "iraque",
+"ano": 2014,
+"revisao": 640431635,
+"data": "2014-12-31"
+},
+{
+"mapa": "iraque",
+"ano": 2015,
+"revisao": 697427416,
+"data": "2015-12-30"
+},
+{
+"mapa": "iraque",
+"ano": 2016,
+"revisao": 757415932,
+"data": "2016-12-30"
+},
+{
+"mapa": "iraque",
+"ano": 2017,
+"revisao": 815300401,
+"data": "2017-12-14"
+},
+{
+"mapa": "libia",
+"ano": 2014,
+"revisao": 640291514,
+"data": "2014-12-30"
+},
+{
+"mapa": "libia",
+"ano": 2015,
+"revisao": 697264515,
+"data": "2015-12-29"
+},
+{
+"mapa": "libia",
+"ano": 2016,
+"revisao": 757094040,
+"data": "2016-12-28"
+},
+{
+"mapa": "libia",
+"ano": 2017,
+"revisao": 816165667,
+"data": "2017-12-19"
+},
+{
+"mapa": "libia",
+"ano": 2018,
+"revisao": 875110401,
+"data": "2018-12-23"
+},
+{
+"mapa": "libia",
+"ano": 2019,
+"revisao": 932632738,
+"data": "2019-12-27"
+},
+{
+"mapa": "libia",
+"ano": 2020,
+"revisao": 989052203,
+"data": "2020-11-16"
+},
+{
+"mapa": "libia",
+"ano": 2021,
+"revisao": 1034337227,
+"data": "2021-07-19"
+},
+{
+"mapa": "libia",
+"ano": 2022,
+"revisao": 1120403870,
+"data": "2022-11-06"
+},
+{
+"mapa": "libia",
+"ano": 2023,
+"revisao": 1187999368,
+"data": "2023-12-02"
+},
+{
+"mapa": "libia",
+"ano": 2024,
+"revisao": 1260618367,
+"data": "2024-12-01"
+},
+{
+"mapa": "libia",
+"ano": 2025,
+"revisao": 1260618367,
+"data": "2024-12-01"
+},
+{
+"mapa": "libia",
+"ano": 2026,
+"revisao": 1353456446,
+"data": "2026-05-10"
+},
+{
+"mapa": "ucrania",
+"ano": 2022,
+"revisao": 1129960676,
+"data": "2022-12-27"
+},
+{
+"mapa": "ucrania",
+"ano": 2023,
+"revisao": 1192511586,
+"data": "2023-12-29"
+},
+{
+"mapa": "ucrania",
+"ano": 2024,
+"revisao": 1265512204,
+"data": "2024-12-27"
+},
+{
+"mapa": "ucrania",
+"ano": 2025,
+"revisao": 1329188981,
+"data": "2025-12-24"
+},
+{
+"mapa": "ucrania",
+"ano": 2026,
+"revisao": 1389522578,
+"data": "2026-12-04"
+},
+{
+"mapa": "iemen",
+"ano": 2014,
+"revisao": 639136671,
+"data": "2014-12-22"
+},
+{
+"mapa": "iemen",
+"ano": 2015,
+"revisao": 697648172,
+"data": "2015-12-31"
+},
+{
+"mapa": "iemen",
+"ano": 2016,
+"revisao": 757609632,
+"data": "2016-12-31"
+},
+{
+"mapa": "iemen",
+"ano": 2017,
+"revisao": 816917302,
+"data": "2017-12-24"
+},
+{
+"mapa": "iemen",
+"ano": 2018,
+"revisao": 875908159,
+"data": "2018-12-29"
+},
+{
+"mapa": "iemen",
+"ano": 2019,
+"revisao": 922702618,
+"data": "2019-10-23"
+},
+{
+"mapa": "iemen",
+"ano": 2020,
+"revisao": 996541773,
+"data": "2020-12-27"
+},
+{
+"mapa": "iemen",
+"ano": 2021,
+"revisao": 1062267403,
+"data": "2021-12-27"
+},
+{
+"mapa": "iemen",
+"ano": 2022,
+"revisao": 1126877615,
+"data": "2022-12-11"
+},
+{
+"mapa": "iemen",
+"ano": 2023,
+"revisao": 1167202276,
+"data": "2023-07-26"
+},
+{
+"mapa": "iemen",
+"ano": 2024,
+"revisao": 1263327395,
+"data": "2024-12-16"
+},
+{
+"mapa": "iemen",
+"ano": 2025,
+"revisao": 1329512885,
+"data": "2025-12-26"
+},
+{
+"mapa": "iemen",
+"ano": 2026,
+"revisao": 1387756188,
+"data": "2026-11-25"
+},
+{
+"mapa": "somalia",
+"ano": 2015,
+"revisao": 696957501,
+"data": "2015-12-27"
+},
+{
+"mapa": "somalia",
+"ano": 2016,
+"revisao": 756051141,
+"data": "2016-12-21"
+},
+{
+"mapa": "somalia",
+"ano": 2017,
+"revisao": 809205636,
+"data": "2017-11-07"
+},
+{
+"mapa": "somalia",
+"ano": 2018,
+"revisao": 871833535,
+"data": "2018-12-03"
+},
+{
+"mapa": "somalia",
+"ano": 2019,
+"revisao": 912933592,
+"data": "2019-08-28"
+},
+{
+"mapa": "somalia",
+"ano": 2020,
+"revisao": 994949324,
+"data": "2020-12-18"
+},
+{
+"mapa": "somalia",
+"ano": 2021,
+"revisao": 1057242764,
+"data": "2021-11-26"
+},
+{
+"mapa": "somalia",
+"ano": 2022,
+"revisao": 1128933201,
+"data": "2022-12-22"
+},
+{
+"mapa": "somalia",
+"ano": 2023,
+"revisao": 1191461179,
+"data": "2023-12-23"
+},
+{
+"mapa": "somalia",
+"ano": 2024,
+"revisao": 1263698832,
+"data": "2024-12-18"
+},
+{
+"mapa": "somalia",
+"ano": 2025,
+"revisao": 1302976785,
+"data": "2025-07-28"
+},
+{
+"mapa": "somalia",
+"ano": 2026,
+"revisao": 1358454608,
+"data": "2026-06-08"
+},
+{
+"mapa": "sudao",
+"ano": 2015,
+"revisao": 685364571,
+"data": "2015-10-12"
+},
+{
+"mapa": "sudao",
+"ano": 2016,
+"revisao": 728706852,
+"data": "2016-07-07"
+},
+{
+"mapa": "sudao",
+"ano": 2017,
+"revisao": 728706852,
+"data": "2016-07-07"
+},
+{
+"mapa": "sudao",
+"ano": 2018,
+"revisao": 859936194,
+"data": "2018-09-17"
+},
+{
+"mapa": "sudao",
+"ano": 2019,
+"revisao": 859936194,
+"data": "2018-09-17"
+},
+{
+"mapa": "sudao",
+"ano": 2020,
+"revisao": 994500578,
+"data": "2020-12-16"
+},
+{
+"mapa": "sudao",
+"ano": 2021,
+"revisao": 1006060597,
+"data": "2021-02-10"
+},
+{
+"mapa": "sudao",
+"ano": 2022,
+"revisao": 1006060597,
+"data": "2021-02-10"
+},
+{
+"mapa": "sudao23",
+"ano": 2023,
+"revisao": 1192822603,
+"data": "2023-12-31"
+},
+{
+"mapa": "sudao23",
+"ano": 2024,
+"revisao": 1265392180,
+"data": "2024-12-26"
+},
+{
+"mapa": "sudao23",
+"ano": 2025,
+"revisao": 1330471732,
+"data": "2025-12-31"
+},
+{
+"mapa": "sudao23",
+"ano": 2026,
+"revisao": 1385747157,
+"data": "2026-11-15"
+},
+{
+"mapa": "mali",
+"ano": 2020,
+"revisao": 991836561,
+"data": "2020-12-02"
+},
+{
+"mapa": "mali",
+"ano": 2021,
+"revisao": 1050998614,
+"data": "2021-10-21"
+},
+{
+"mapa": "mali",
+"ano": 2022,
+"revisao": 1120404116,
+"data": "2022-11-06"
+},
+{
+"mapa": "mianmar",
+"ano": 2023,
+"revisao": 1192848817,
+"data": "2023-12-31"
+},
+{
+"mapa": "mianmar",
+"ano": 2024,
+"revisao": 1265809180,
+"data": "2024-12-28"
+},
+{
+"mapa": "mianmar",
+"ano": 2025,
+"revisao": 1317464421,
+"data": "2025-10-18"
+},
+{
+"mapa": "mianmar",
+"ano": 2026,
+"revisao": 1391665723,
+"data": "2026-12-15"
+},
+{
+"mapa": "siria-t",
+"ano": 2012,
+"revisao": 530659722,
+"data": "2012-12-31"
+},
+{
+"mapa": "siria-t",
+"ano": 2013,
+"revisao": 588439830,
+"data": "2013-12-30"
+},
+{
+"mapa": "iraque-t",
+"ano": 2014,
+"revisao": 638950409,
+"data": "2014-12-20"
+},
+{
+"mapa": "gaza",
+"ano": 2025,
+"revisao": 1325139726,
+"data": "2025-12-01"
+},
+{
+"mapa": "gaza",
+"ano": 2026,
+"revisao": 1390263714,
+"data": "2026-12-08"
+},
+{
+"mapa": "libano",
+"ano": 2026,
+"revisao": 1356838573,
+"data": "2026-05-30"
+}
+]
