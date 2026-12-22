@@ -40,6 +40,7 @@ class Style(
     val colorFills: List<Pair<Set<Int>, FloatArray>> = emptyList(), // before 1946: units of the historical map filled with a colour (colour by territory / power)
     val theme: Theme = THEMES[0],         // colours of sea, borders and fills
     val year2: Int? = null,               // History year, for the shapes of the new map format (test)
+    val fills2: Map<String, FloatArray> = emptyMap(), // colour (RGBA) of each entity of the new format; without one it is not filled
 )
 
 class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSurfaceView.Renderer {
@@ -192,6 +193,14 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glEnable(GL_STENCIL_TEST)
         glStencilFunc(GL_ALWAYS, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
         glDrawElements(GL_TRIANGLES, landCount, GL_UNSIGNED_INT, 0)
+        // where the new format has a shape, neither the fills nor the borders of the current map are drawn
+        val new = st.year2?.let { y -> data.map2?.shapes?.filter { y in it.y0..it.y1 } }.orEmpty()
+        if (new.isNotEmpty()) {
+            glStencilMask(NEW); glStencilFunc(GL_ALWAYS, NEW, NEW)
+            glColorMask(false, false, false, false)
+            for (s in new) fillShape2(v, s, NO_COLOR)
+            glColorMask(true, true, true, true); glStencilMask(0xFF)
+        }
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
             if (st.colorFills.isNotEmpty()) drawColorFills(v, st.snap, st.colorFills, th.fillAlpha)
@@ -201,7 +210,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             if (st.subUnits.isNotEmpty()) drawFill(v, st.snap, st.subUnits, rgba(th.sub))
             if (st.pickUnits.isNotEmpty()) drawFill(v, st.snap, st.pickUnits, rgba(th.pick))
         }
-        glDisable(GL_STENCIL_TEST)
+        if (new.isEmpty()) glDisable(GL_STENCIL_TEST) else { glStencilFunc(GL_EQUAL, 0, NEW); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP) }
         // borders
         // zoomed out (whole globe) the borders are thinner and lighter, so small states don't turn into dark clutter
         val tz = ((v.r / v.density - 200f) / 500f).coerceIn(0f, 1f)
@@ -214,7 +223,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         } else {
             lines(v, vaoBorder, borderCount, texUnit, 0, bc, bw)
         }
-        drawShapes2(v, st, bc, bw)
+        glDisable(GL_STENCIL_TEST)
+        if (new.isNotEmpty()) drawShapes2(v, st, new, bc, bw)
         // strong outline of the tapped country (game)
         val ol = st.outline
         if (ol !== outlineSrc) {
@@ -296,29 +306,51 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     // ---------- formato novo (teste) ----------
-    private val shapes2: List<Shape2>? by lazy {
-        runCatching { Shapes2.load(ctx) }.onFailure { android.util.Log.e("Shapes2", "hist2.bin não lido", it) }.getOrNull()
-    }
     /** forma -> [vao dos triângulos, vao dos lados firmes, nº deles, vao dos lados incertos, nº deles] */
     private val shape2Vaos = HashMap<Shape2, IntArray>()
 
-    private fun drawShapes2(v: View3D, st: Style, border: FloatArray, width: Float) {
-        val year = st.year2 ?: return
-        val active = shapes2?.filter { year in it.y0..it.y1 } ?: return
-        for (s in active) {
-            val g = shape2Vaos.getOrPut(s) { shape2Vao(s) }
-            glUseProgram(progFill)
-            common(progFill, v)
-            glUniform4f(glGetUniformLocation(progFill, "uColor"), s.rgb[0], s.rgb[1], s.rgb[2], 1f)
-            glBindVertexArray(g[0])
-            glDrawArrays(GL_TRIANGLES, 0, s.triangles.size / 2)
+    private fun shape2Vaos(s: Shape2) = shape2Vaos.getOrPut(s) { shape2Vao(s) }
+
+    private fun fillShape2(v: View3D, s: Shape2, c: FloatArray) {
+        glUseProgram(progFill)
+        common(progFill, v)
+        glUniform4f(glGetUniformLocation(progFill, "uColor"), c[0], c[1], c[2], c[3])
+        glBindVertexArray(shape2Vaos(s)[0])
+        glDrawArrays(GL_TRIANGLES, 0, s.triangles.size / 2)
+    }
+
+    /** as formas do ano, das de baixo para as de cima */
+    private fun drawShapes2(v: View3D, st: Style, shapes: List<Shape2>, border: FloatArray, width: Float) {
+        if (st.theme.photo != null) { drawShapes2OverPhoto(v, st, shapes, border, width); return }
+        for (s in shapes) {
+            val c = st.fills2[s.key] ?: s.color
+            val g = shape2Vaos(s)
+            fillShape2(v, s, c)
             if (g[2] > 0) lines(v, g[1], g[2], texOwner, 1, border, width, 0f)
             if (g[4] > 0) {
                 // trecho incerto: a cor da forma apaga por baixo a linha do vizinho (cujos traços tapariam os vãos) e o tracejado vem em cima
-                lines(v, g[3], g[4], texOwner, 1, floatArrayOf(s.rgb[0], s.rgb[1], s.rgb[2], 1f), width + 1f * v.density)
+                lines(v, g[3], g[4], texOwner, 1, c, width + 1f * v.density)
                 lines(v, g[3], g[4], texOwner, 2, border, width * 1.3f, 4f * v.density)
             }
         }
+        glBindVertexArray(0)
+    }
+
+    /** Sobre a foto de satélite as cores deixam ver o chão: em vez de uma forma tapar a outra, vão das de cima para as de baixo
+     *  e cada uma só pinta o que nenhuma pintou ainda. */
+    private fun drawShapes2OverPhoto(v: View3D, st: Style, shapes: List<Shape2>, border: FloatArray, width: Float) {
+        glEnable(GL_STENCIL_TEST)
+        for (s in shapes.asReversed()) {
+            val g = shape2Vaos(s)
+            glStencilFunc(GL_EQUAL, 0, DONE); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
+            if (g[2] > 0) lines(v, g[1], g[2], texOwner, 1, border, width, 0f)
+            if (g[4] > 0) lines(v, g[3], g[4], texOwner, 2, border, width * 1.3f, 4f * v.density)
+            // pinta e marca de uma vez: a marca impede também que dois triângulos da mesma forma pintem o mesmo ponto
+            glStencilMask(DONE); glStencilFunc(GL_NOTEQUAL, DONE, DONE); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
+            fillShape2(v, s, st.fills2[s.key] ?: NO_COLOR)
+            glStencilMask(0xFF)
+        }
+        glDisable(GL_STENCIL_TEST)
         glBindVertexArray(0)
     }
 
@@ -690,6 +722,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     companion object {
+        // stencil bits: 1 = land, NEW = covered by the new format, DONE = already painted over the photo
+        private const val NEW = 0x80
+        private const val DONE = 0x40
+        private val NO_COLOR = FloatArray(4)
+
         /** Encodes an integer code into 3 bytes of an RGBA texel. */
         fun putCode(a: ByteArray, p: Int, code: Int) {
             a[p * 4] = (code and 0xFF).toByte(); a[p * 4 + 1] = ((code shr 8) and 0xFF).toByte()

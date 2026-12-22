@@ -219,7 +219,44 @@ class GeoData(ctx: Context) {
             }
             return m
         }
-        j.keys().asSequence().associateWith { read(j.getJSONObject(it)) }
+        val m = j.keys().asSequence().associateWith { read(j.getJSONObject(it)) }
+        val n = map2 ?: return@lazy m
+        m.mapValues { (k, v) -> if (k in listOf("t", "l", "c", "lp")) withNew(v, k, n) else v }
+    }
+
+    // ---------- formato novo (teste) ----------
+    /** o mapa no formato novo; null quando o APK não o traz */
+    val map2: Map2? by lazy { runCatching { Shapes2.load(appCtx) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
+
+    /** [old] mais os textos [key] das fichas do formato novo, só nos anos em que o nome ainda não tem nenhum */
+    private fun withNew(old: Map<String, List<Triple<Int, Int, String>>>, key: String, n: Map2): Map<String, List<Triple<Int, Int, String>>> {
+        val out = HashMap(old)
+        for (c in n.cards.values) for ((a, b, name) in c.names) for ((y0, y1, text) in c.texts[key].orEmpty()) {
+            val have = out[name].orEmpty()
+            val add = ArrayList<Triple<Int, Int, String>>()
+            for (y in maxOf(a, y0)..minOf(b, y1)) {
+                if (have.any { y >= it.first && y <= it.second }) continue
+                val last = add.lastOrNull()
+                if (last != null && last.second == y - 1) add[add.lastIndex] = Triple(last.first, y, text) else add += Triple(y, y, text)
+            }
+            if (add.isNotEmpty()) out[name] = (have + add).sortedBy { it.first }
+        }
+        return out
+    }
+
+    private val mixed = android.util.LruCache<Int, List<YearUnit>>(8)
+
+    /** Os territórios com nome no ano: os do formato novo e os do mapa atual cujo nome cai onde nenhuma forma nova cobre o chão. */
+    fun unitsOn(y: Int): List<YearUnit> {
+        val old = yearInfo(y).units.filter { it.name.isNotEmpty() }
+        val n = map2?.takeIf { y in it.years } ?: return old
+        return mixed.get(y) ?: run {
+            // um Estado que está uma parte em cada formato tem o nome só na maior
+            val outside = old.mapNotNull { n.visible(it, y) }
+            val new = n.units(y).distinctBy { it.name }.associateBy { it.name }
+            val big = outside.filter { val u = new[it.name]; u != null && it.sr >= u.sr }.mapTo(HashSet()) { it.name }
+            (outside.filter { it.name !in new || it.name in big } + new.values.filter { it.name !in big }).also { mixed.put(y, it) }
+        }
     }
     private fun textOf(key: String, name: String, y: Int): String? = yearTexts[key]?.get(name)?.firstOrNull { y >= it.first && y <= it.second }?.third
     fun leaderOf(name: String, y: Int): String? = textOf("l", name, y)
@@ -252,7 +289,7 @@ class GeoData(ctx: Context) {
                 val a = o.getJSONArray(k)
                 m[k] = List(a.length()) { i -> a.getJSONArray(i).let { Triple(it.getInt(0), it.getInt(1), it.getString(2)) } }
             }
-            m
+            map2?.let { withNew(m, "r", it) } ?: m
         } catch (_: Exception) { emptyMap() }
     }
     fun religionOf(name: String, y: Int): String? = religion[name]?.firstOrNull { y >= it.first && y <= it.second }?.third
@@ -277,11 +314,18 @@ class GeoData(ctx: Context) {
             val g = eraG[k]?.copyOf() ?: cur.getValue(e.snap).also { a -> val d = eraGd[k]!!; var j = 0; while (j + 1 < d.size) { a[d[j]] = d[j + 1]; j += 2 } }
             cur[e.snap] = g
             val r = maxOf(e.y0, histFrom)..minOf(e.y1, modernFrom - 1, histTo)
-            for (row in g) if (stamp[row] != k) { stamp[row] = k; val u = uRows[row]; add(u.name, u.flag, r) }
+            val starts = listOf(r.first) + map2?.cuts.orEmpty().filter { it > r.first && it <= r.last }
+            for (row in g) if (stamp[row] != k) {
+                stamp[row] = k
+                val u = uRows[row]
+                // o que as formas novas cobrem não aparece mais no mapa
+                for ((i, a) in starts.withIndex()) if (map2?.visible(u.name, u.lon, u.lat, a) != false) add(u.name, u.flag, a..(starts.getOrNull(i + 1)?.minus(1) ?: r.last))
+            }
         }
         for (h in hist) h.name?.let { add(it, h.flag, maxOf(h.y0, modernFrom)..minOf(h.y1, histTo)) }
         // countries of today's map: present in the modern years unless a historical row covers them
         for (e in entities) add(e.name, e.flag, maxOf(modernFrom, histFrom)..histTo)
+        map2?.let { n -> for (c in n.cards.values) for ((a, b, name) in c.names) for (r in c.years) add(name, c.flags.firstOrNull()?.third ?: "blank", maxOf(a, r.first)..minOf(b, r.last)) }
         yrs.map { (n, l) ->
             val m = ArrayList<IntRange>()
             for (r in l.sortedBy { it.first }) {
@@ -524,10 +568,16 @@ class GeoData(ctx: Context) {
             val g = eraG[k]?.copyOf() ?: cur.getValue(e.snap).also { a -> val d = eraGd[k]!!; var j = 0; while (j + 1 < d.size) { a[d[j]] = d[j + 1]; j += 2 } }
             cur[e.snap] = g
             val y = maxOf(e.y0, histFrom)
-            if (y > minOf(e.y1, modernFrom - 1, histTo)) continue
+            val end = minOf(e.y1, modernFrom - 1, histTo)
+            if (y > end) continue
             val su = unitAt.getOrPut(e.snap) { fill(e.snap).unitAt(lon, lat) }
             val row = g.getOrNull(su)
-            if (row == null) add(y, "", "blank", null) else uRows[row].let { add(y, it.name, it.flag, it.owner) }
+            // no formato novo as formas mudam também dentro do trecho de um mapa atual
+            for (yy in listOf(y) + map2?.cuts.orEmpty().filter { it > y && it <= end }) {
+                val u = map2?.unitAt(lon, lat, yy) ?: if (su < 0) map2?.unitNear(lon, lat, yy) else null
+                if (u != null) add(yy, u.name, u.flag, u.owner)
+                else if (row == null) add(yy, "", "blank", null) else uRows[row].let { add(yy, it.name, it.flag, it.owner) }
+            }
         }
         if (piece >= 0) for (y in maxOf(modernFrom, histFrom)..histTo) {
             val info = yearInfo(y)
