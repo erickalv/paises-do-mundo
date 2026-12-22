@@ -26,4 +26,4 @@ Mudou só uma cidade, um nome ou uma ficha? Rode de `roda2.py` em diante.
 | `vista31.py` | folhas de conferência: `python3 vista31.py saida.jpg 1942,-12,35,45,70` (com `*`, nome do mapa antigo) |
 | `documenta.py` | a lista em `docs/bloco1919/` |
 
-O arquivo do app é o "PDM3" (`../pecas.py`): as formas são cortadas numa grade de 2° e cada pedaço é guardado uma vez só, mesmo que sirva a muitos anos e donos.
+O arquivo do app é o "PDM4" (`../pecas.py`, `../linhas.py`): as formas são cortadas numa grade de 2° e cada pedaço é guardado uma vez só, mesmo que sirva a muitos anos e donos.

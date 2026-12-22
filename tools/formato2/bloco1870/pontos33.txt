@@ -1,0 +1,443 @@
+# região|países|facção|anos (31/dez)|cidades. Nome@lat,lon quando a cidade não está na lista do GeoNames
+# --- França, 31/12/1870 (Armies of the Loire, North and East; Siege of Paris; Siege of Belfort)
+franca|FR|al|1870-1870|Strasbourg;Metz;Nancy;Reims;Châlons-en-Champagne;Versailles;Orléans;Rouen;Amiens;Beauvais;Chartres;Troyes;Chaumont;Épinal;Bar-le-Duc;Laon;Soissons;Sedan;Verdun;Toul;Sélestat;Mulhouse;Colmar;Melun;Évreux;Blois;Vesoul;Compiègne;Saint-Quentin;Dreux;Fontainebleau;Vendôme;Montargis;Thionville;Lure
+franca|FR|fr|1870-1870|Paris;Belfort;Lille;Arras;Cambrai;Douai;Dunkerque;Calais;Abbeville;Le Havre;Dieppe;Caen;Alençon;Le Mans;Laval;Rennes;Tours;Angers;Bourges;Nevers;Dijon;Besançon;Lyon;Châteauroux;Poitiers;Auxerre;Autun;Langres;Givet;Péronne;Longwy;Dole;Gien;Mâcon;Vierzon;Bitche
+# --- Espanha: Terceira Guerra Carlista e cantão de Cartagena
+carlista|ES|c|1873-1875|Estella-Lizarra@42.67,-2.03;Durango;Azpeitia;Bergara;Elizondo@43.14,-1.52;Gernika-Lumo@43.31,-2.68;Oñati@43.03,-2.41;Alsasua@42.9,-2.17
+carlista|ES|c|1874-1875|Tolosa;Balmaseda
+carlista|ES|e|1873-1875|Bilbao;San Sebastián@43.31,-1.98;Vitoria-Gasteiz@42.85,-2.67;Pamplona@42.82,-1.64;Tudela;Logroño;Tafalla;Miranda de Ebro;Irun;Santander;Burgos;Hernani;Jaca;Portugalete@43.32,-3.02;Peralta@42.34,-1.8;Castro Urdiales@43.38,-3.22
+carlista|ES|e|1873-1873|Tolosa
+# --- Bulgária, 31/12/1877 (Siege of Plevna; Battle of Shipka Pass; Serbian–Turkish Wars)
+bulg77|BG|ru|1877-1877|Pleven;Svishtov;Nikopol;Veliko Tarnovo@43.08,25.63;Gabrovo@42.87,25.33;Lovech;Vratsa;Sevlievo;Elena;Botevgrad;Etropole;Oryahovo@43.74,23.96;Lom;Troyan;Teteven;Byala@43.46,25.73;Dryanovo
+bulg77|BG|ot|1877-1877|Sofia;Plovdiv;Vidin;Ruse;Razgrad;Shumen;Varna;Silistra;Dobrich;Burgas;Stara Zagora;Sliven;Kazanlak@42.62,25.4;Pazardzhik;Haskovo;Kyustendil;Karlovo;Targovishte;Omurtag;Belogradchik@43.63,22.68;Kardzhali@41.65,25.37;Blagoevgrad;Smolyan
+bulg77|RS|se|1877-1877|Pirot;Bela Palanka;Prokuplje;Kuršumlija@43.14,21.27
+bulg77|RS|ot|1877-1877|Niš;Vranje;Leskovac;Novi Pazar;Bosilegrad
+bulg77|RO|ru|1877-1877|Tulcea;Constanţa@44.18,28.63;Babadag;Cernavodă;Hârşova;Medgidia
+bulg77|RO|ot|1877-1877|Mangalia;Negru Vodă@43.82,28.21
+# --- Tessália, 31/12/1897 (Greco-Turkish War)
+tessalia|GR|ot|1897-1897|Larisa;Volos;Trikala@39.55,21.77;Karditsa;Farsala;Tyrnavos;Elassona;Domokos;Almyros
+tessalia|GR|gr|1897-1897|Lamia;Stylida;Karpenisi;Arta;Skiathos;Istiaia
+# --- Turquestão chinês e Gansu (Dungan Revolt; Yettishar; Qing reconquest of Xinjiang; Ili Crisis)
+xinjiang|CN|y|1870-1876|Kashgar@39.47,75.99;Hotan;Aksu@41.18,80.26;Kuqa@41.73,82.94;Korla@41.76,86.15;Shache@38.42,77.24;Yanqi@42.05,86.57;Turpan@42.95,89.18
+xinjiang|CN|y|1870-1875|Ürümqi@43.8,87.6;Manas@44.3,86.2
+xinjiang|CN|q|1870-1876|Hami;Barkol@43.6,93.0;Altay;Tacheng@46.75,82.96;Qitai@44.02,89.59;Ruoqiang@39.02,88.17
+xinjiang|CN|q|1876-1876|Ürümqi@43.8,87.6;Manas@44.3,86.2
+gansu|CN|d|1870-1870|Wuzhong@37.99,106.2;Lingwu@38.1,106.34
+gansu|CN|d|1870-1871|Linxia Chengguanzhen@35.6,103.21;Xining;Hualong@36.09,102.26;Datong@36.93,101.68
+gansu|CN|d|1870-1872|Jiuquan
+gansu|CN|q|1870-1872|Lanzhou;Xi'an@34.26,108.93;Pingliang;Tianshui;Zhangye;Wuwei;Yinchuan;Guyuan;Dingxi;Baiyin@36.54,104.17;Zhongwei;Hezuo@34.98,102.91;Longnan@33.39,104.92;Qingyang@35.98,107.87;Yumen@40.29,97.04;Dunhuang@40.14,94.66;Gonghe@36.28,100.62;Minhe@36.33,102.8;Shizuishan
+gansu|CN|q|1871-1872|Wuzhong@37.99,106.2
+gansu|CN|q|1872-1872|Linxia Chengguanzhen@35.6,103.21;Xining
+yunnan|CN|p|1870-1871|Dali@25.58,100.21;Baoshan@25.12,99.17;Tengchong@25.02,98.49;Weishan@25.23,100.3;Fengqing@24.58,99.92;Yunlong@25.89,99.37;Eryuan@26.11,99.95
+yunnan|CN|p|1872-1872|Tengchong@25.02,98.49;Yunlong@25.7,98.95;Weishan@25.23,100.3;Fengqing@24.58,99.92
+yunnan|CN|q|1870-1872|Kunming;Lijiang@26.87,100.22;Chuxiong@25.04,101.55;Qujing;Zhaotong;Pu'er@22.78,100.97;Lincang@23.88,100.09;Jianshui@23.63,102.83;Yuxi@24.36,102.54;Gejiu;Xiangyun@25.48,100.55;Heqing@26.56,100.18
+yunnan|CN|q|1872-1872|Dali@25.58,100.21;Baoshan@25.12,99.17
+# --- China, 31/12/1894 (First Sino-Japanese War)
+liao94|CN|jp|1894-1894|Jinxian@39.1,121.72;Dandong;Dalian@38.91,121.6;Lüshun;Haicheng@40.85,122.75;Fengcheng@40.45,124.07;Xiuyan;Zhuanghe@39.7,122.97;Wafangdian
+liao94|CN|q|1894-1894|Yingkou;Liaoyang@41.27,123.17;Shenyang;Jinzhou@41.11,121.14;Kuandian@40.73,124.78;Gaizhou;Benxi;Fushun
+# --- Tonquim (Tonkin campaign; Sino-French War)
+tonquim|VN|f|1883-1884|Hanoi;Haiphong;Nam Định@20.42,106.17;Sơn Tây@21.14,105.51;Hải Dương@20.94,106.33;Ninh Bình@20.25,105.97
+tonquim|VN|f|1884-1884|Bắc Ninh;Hưng Hóa@21.27,105.3;Thái Nguyên@21.59,105.85;Tuyên Quang@21.82,105.22
+tonquim|VN|c|1883-1884|Lạng Sơn@21.85,106.76;Cao Bằng@22.67,106.26;Lào Cai;Hà Giang@22.82,104.98;Bắc Kạn;Lai Châu;Yên Bái
+tonquim|VN|c|1883-1883|Bắc Ninh;Hưng Hóa@21.27,105.3;Thái Nguyên@21.59,105.85;Tuyên Quang@21.82,105.22;Bắc Giang
+# --- Afeganistão (Second Anglo-Afghan War)
+afega|AF|br|1878-1879|Jalālābād@34.43,70.45;Landi Khotal@34.1,71.1
+afega|AF|br|1879-1880|Kandahar;Spin Boldak@31.0,66.4
+afega|AF|br|1879-1879|Kabul;Gandamak@34.29,70.03
+afega|AF|af|1878-1880|Herāt;Mazār-e Sharīf@36.7,67.1;Kunduz;Ghazni;Farāh;Bāmyān;Lashkar Gāh@31.59,64.37;Fayzabad@37.12,70.58;Maymana@35.92,64.77;Gardez@33.6,69.22;Khōst@33.34,69.92;Tarinkot@32.63,65.87;Qalāt@32.11,66.91;Asadabad@34.87,71.15
+afega|AF|af|1878-1878|Kabul;Kandahar
+afega|AF|af|1880-1880|Kabul;Jalālābād@34.43,70.45
+# --- Filipinas (Philippine Revolution; Philippine–American War)
+filip99|PH|us|1899-1899|Manila;San Fernando#Central Luzon;Tarlac City;Dagupan;Vigan;Laoag;Iloilo;Cebu City;Bacolod City;Jolo;Zamboanga;Cotabato;Davao;Cabanatuan City;Tuguegarao@17.61,121.73;Aparri;Baguio;Cavite City;Angeles City
+filip99|PH|re|1899-1899|Batangas;Lucena@13.93,121.62;Naga@13.62,123.18;Legaspi@13.14,123.73;Sorsogon;Catbalogan;Tacloban@11.24,125.0;Tagbilaran City;Cagayan de Oro;Surigao;Calapan;Masbate;Boac;Lipa City;San Pablo@14.07,121.33;Daet;Puerto Princesa;Roxas City;Butuan
+# --- Aceh (Aceh War)
+aceh|ID|nl|1874-1897|Banda Aceh;Langsa;Medan;Sibolga
+aceh|ID|nl|1877-1897|Meulaboh
+aceh|ID|a|1874-1897|Sigli;Lhokseumawe;Takengon;Tapaktuan;Bireun;Blangkejeren@3.99,97.34;Calang@4.63,95.58;Lhoksukon@5.05,97.32;Jantho@5.3,95.62
+aceh|ID|a|1874-1876|Meulaboh
+# ======== ÁFRICA. x = sem Estado conhecido, ou governo da colônia desenhada por baixo
+# --- Argélia e Saara central (French conquest of Algeria; Pacification of Algeria)
+saara|DZA,DZ|fr|1870-1899|Algiers;Oran;Constantine;Laghouat;Biskra;El Bayadh;Djelfa;Tébessa;Touggourt;El Oued;Tlemcen;Bou Saâda@35.21,4.18
+saara|DZ|fr|1872-1899|Ouargla
+saara|DZ|fr|1881-1899|Aïn Sefra;Mecheria@33.55,-0.28
+saara|DZ|fr|1882-1899|Ghardaïa;Metlili Chaamba
+saara|DZ|fr|1891-1899|El Goléa@30.58,2.88
+saara|DZ|t|1870-1899|Adrar;Timimoun;I-n-Salah@27.2,2.47;Reggane;Béni Abbès@30.13,-2.17;Aoulef;Tabelbala@29.41,-3.26
+saara|DZ|s|1870-1899|Tindouf;Chenachane@26.0,-4.25;Oglat@27.5,-6.2;Hammada@28.8,-5.6
+saara|DZ|b|1870-1899|Béchar;Abadla@31.02,-2.73
+saara|DZ|b|1870-1880|Aïn Sefra
+saara|DZ|u|1870-1899|Tamanrasset;Illizi;Djanet@24.55,9.48;Bordj Omar Driss@28.15,6.82;In Guezzam@19.57,5.77;Tin Zaouatine@19.95,2.97;Arak@25.27,3.7;Bordj Badji Mokhtar@21.33,0.95;Idelès@23.82,5.92
+# --- África Ocidental
+ao|SN|fr|1870-1894|Saint-Louis;Dakar;Rufisque@14.72,-17.27;Thiès;Dagana@16.52,-15.5;Podor@16.65,-14.96;Bakel@14.9,-12.46;Kaolack;Sédhiou@12.71,-15.56;Matam@15.66,-13.26;Foundiougne;Joal-Fadiout@14.17,-16.83;Mbour@14.42,-16.96
+ao|ML|fr|1870-1879|Kayes;Médine@14.36,-11.36
+ao|SN|fr|1886-1894|Ziguinchor;Tivaouane@14.95,-16.82;Kébémer@15.37,-16.45;Louga;Mékhé
+ao|SN|fr|1890-1894|Linguère@15.39,-15.12;Dahra@15.35,-15.48
+ao|SN|fr|1877-1894|Kanel;Ouro Sogui;Thilogne@15.92,-13.58
+ao|SN|fr|1888-1894|Tambacounda;Kédougou;Kidira@14.46,-12.21;Nioro du Rip;Kaffrine;Vélingara;Kolda
+ao|SN|cay|1871-1885|Tivaouane@14.95,-16.82;Kébémer@15.37,-16.45;Louga;Mékhé
+ao|SN|fr|1870-1870|Tivaouane@14.95,-16.82;Kébémer@15.37,-16.45;Louga;Mékhé
+ao|SN|jol|1870-1889|Linguère@15.39,-15.12;Dahra@15.35,-15.48;Yang-Yang@15.58,-15.35
+ao|SN|bao|1870-1894|Diourbel;Mbacké@14.8,-15.91;Bambey@14.7,-16.46
+ao|SN|fut|1870-1876|Kanel;Ouro Sogui;Thilogne@15.92,-13.58
+ao|MR|fut|1870-1876|Kaédi;Bogué@16.59,-14.27
+ao|SN|x|1870-1887|Tambacounda;Kédougou;Kidira@14.46,-12.21;Nioro du Rip;Kaffrine;Vélingara;Kolda
+ao|SN|x|1870-1885|Ziguinchor
+ao|GN|fr|1870-1894|Boké;Boffa;Benty@9.17,-13.22
+ao|GN|fr|1887-1894|Conakry;Dubréka;Coyah;Forécariah;Kindia
+ao|GN|x|1870-1886|Conakry;Dubréka;Coyah;Forécariah
+ao|GN|fuj|1870-1895|Labé;Mamou;Pita;Dalaba;Télimélé;Tougué;Timbo@10.63,-11.83;Koubia@11.58,-11.9;Gaoual;Lélouma
+ao|GN|fuj|1870-1886|Kindia
+ao|GN|fr|1889-1894|Siguiri
+ao|GN|fr|1891-1894|Kankan;Dinguiraye;Kouroussa
+ao|GN|fr|1892-1894|Kérouané
+ao|GN|fr|1893-1894|Kissidougou;Faranah
+ao|GN|tuk|1870-1890|Dinguiraye
+ao|GN|sam|1878-1891|Kérouané;Bissandougou@9.87,-8.93
+ao|GN|sam|1881-1890|Kankan
+ao|GN|sam|1882-1890|Kouroussa
+ao|GN|sam|1884-1892|Faranah;Kissidougou
+ao|GN|sam|1882-1887|Siguiri
+ao|GN|x|1870-1877|Kérouané;Bissandougou@9.87,-8.93
+ao|GN|x|1870-1880|Kankan
+ao|GN|x|1870-1881|Kouroussa;Siguiri
+ao|GN|x|1870-1883|Faranah;Kissidougou
+ao|GN|x|1870-1899|Nzérékoré;Macenta;Guéckédou;Beyla;Lola;Koundara
+ao|GN|x|1895-1899|Kankan;Kérouané;Siguiri;Conakry;Boké;Kindia
+ao|GN|x|1896-1899|Labé;Mamou;Gaoual;Télimélé
+ao|SL|sl|1870-1895|Freetown@8.48,-13.23;Waterloo;Bonthe
+ao|SL|x|1870-1895|Bo;Kenema;Makeni;Port Loko;Moyamba;Pujehun;Kabala;Koidu;Kailahun;Magburaka;Kambia
+ao|SL|sam|1885-1892|Falaba@9.85,-11.32
+ao|ML|tuk|1870-1889|Ségou;Koniakary@14.57,-10.9
+ao|ML|tuk|1870-1890|Nioro du Sahel@15.23,-9.59;Yélimané
+ao|ML|tuk|1870-1892|Mopti;Djénné;Bandiagara;San;Ténenkou;Niafunké
+ao|ML|tuk|1870-1878|Bafoulabé
+ao|ML|tuk|1870-1888|Koundian@13.13,-10.68
+ao|ML|x|1870-1880|Kita
+ao|ML|x|1870-1882|Bamako;Kati
+ao|ML|x|1870-1889|Kolokani;Banamba;Nara
+ao|ML|x|1870-1890|Koutiala@12.39,-5.47
+ao|ML|x|1870-1881|Bougouni;Yanfolila
+ao|ML|sam|1882-1892|Bougouni;Yanfolila
+ao|ML|sd|1879-1894|Bafoulabé
+ao|ML|sd|1880-1894|Kayes;Médine@14.36,-11.36
+ao|ML|sd|1881-1894|Kita
+ao|ML|sd|1883-1894|Bamako;Kati
+ao|ML|sd|1889-1894|Koundian@13.13,-10.68
+ao|ML|sd|1890-1894|Ségou;Koniakary@14.57,-10.9;Kolokani;Banamba;Nara
+ao|ML|sd|1891-1894|Nioro du Sahel@15.23,-9.59;Yélimané;Koutiala@12.39,-5.47
+ao|ML|sd|1893-1894|Mopti;Djénné;Bandiagara;San;Ténenkou;Niafunké;Bougouni;Yanfolila
+ao|ML|sd|1894-1894|Tombouctou@16.77,-3.0;Goundam
+ao|ML|ken|1870-1897|Sikasso;Kadiolo
+ao|BF|ken|1877-1896|Orodara
+ao|ML|tua|1870-1893|Tombouctou@16.77,-3.0;Goundam
+ao|ML|tua|1870-1898|Gao;Ansongo;Bourem;Gourma-Rharous@16.88,-1.92
+ao|ML|tua|1870-1899|Kidal;Ménaka;Tessalit@20.2,1.01;Hombori@15.28,-1.7
+ao|ML|mou|1870-1899|Taoudenni@22.67,-3.98;Araouane@18.9,-3.53;Bou Djebeha@18.55,-2.75;Terhazza@23.6,-5.0
+ao|ML|x|1895-1899|Kayes;Bamako;Ségou;Mopti;Nioro du Sahel@15.23,-9.59;Tombouctou@16.77,-3.0;Koutiala@12.39,-5.47;Bougouni;Goundam;Nara
+ao|ML|x|1898-1899|Sikasso
+ao|ML|x|1899-1899|Gao
+ao|BF|mos|1870-1895|Ouagadougou;Koudougou;Kaya;Koupéla;Tenkodogo;Boulsa;Manga;Yako;Kombissiri
+ao|BF|mos|1870-1894|Ouahigouya;Gourcy
+ao|BF|x|1870-1899|Fada N'gourma;Diapaga;Gaoua;Diébougou;Dédougou;Tougan;Nouna;Pô;Djibo;Batié;Houndé;Bobo-Dioulasso;Banfora
+ao|BF|sok|1870-1896|Dori
+ao|BF|x|1897-1899|Dori;Ouagadougou;Koudougou;Kaya;Ouahigouya;Tenkodogo;Orodara
+ao|CI|fr|1870-1894|Grand-Bassam;Assinie-Mafia@5.13,-3.28;Aboisso;Dabou
+ao|CI|fr|1889-1894|Jacqueville;Grand-Lahou;Sassandra;San-Pédro;Tabou;Bondoukou
+ao|CI|fr|1893-1894|Toumodi;Tiassalé
+ao|CI|x|1870-1888|Grand-Lahou;Sassandra;San-Pédro;Tabou
+ao|CI|x|1870-1892|Toumodi;Tiassalé
+ao|CI|x|1870-1899|Bouaké;Gagnoa;Daloa;Man;Guiglo;Dimbokro;Abengourou;Soubré;Duekoué;Danané;Adzopé;Boundiali@9.52,-6.49
+ao|CI|x|1895-1899|Grand-Bassam;Sassandra;Toumodi;Tabou
+ao|CI|kon|1870-1892|Dabakala;Katiola
+ao|CI|kon|1870-1894|Kong@9.15,-4.61;Ferkessédougou;Téhini@9.6,-3.66
+ao|CI|x|1870-1880|Odienné;Touba
+ao|CI|sam|1881-1892|Odienné;Touba
+ao|CI|x|1893-1899|Odienné;Touba
+ao|CI|x|1870-1892|Séguéla;Mankono;Korhogo
+ao|CI|sam|1893-1897|Séguéla;Mankono;Dabakala;Katiola;Korhogo
+ao|CI|sam|1895-1897|Kong@9.15,-4.61;Bondoukou;Bouna;Téhini@9.6,-3.66
+ao|CI|x|1898-1899|Séguéla;Mankono;Dabakala;Korhogo;Kong@9.15,-4.61;Bondoukou;Bouna;Ferkessédougou
+ao|CI|x|1870-1894|Bouna
+ao|CI|axa|1870-1874|Bondoukou
+ao|CI|x|1875-1888|Bondoukou
+ao|GH|gc|1870-1899|Accra;Cape Coast;Sekondi-Takoradi@4.93,-1.71;Winneba;Axim;Akim Oda@5.93,-0.98;Tarkwa;Koforidua;Keta;Saltpond;Kibi;Ho@6.6,0.47;Akropong;Nsawam;Dunkwa@5.96,-1.78
+ao|GH|axa|1870-1895|Kumasi;Mampong@7.06,-1.4;Obuasi;Goaso@6.8,-2.52;Bekwai@6.45,-1.58;Ejura;Konongo;Sunyani;Agogo@6.8,-1.08;Bibiani@6.46,-2.32
+ao|GH|axb|1896-1899|Kumasi;Mampong@7.06,-1.4;Obuasi;Goaso@6.8,-2.52;Bekwai@6.45,-1.58;Ejura;Konongo;Sunyani;Agogo@6.8,-1.08;Bibiani@6.46,-2.32
+ao|GH|axa|1870-1874|Kintampo;Techiman;Salaga;Yendi;Tamale;Berekum;Atebubu@7.75,-0.98
+ao|GH|dag|1875-1896|Salaga;Yendi;Tamale;Savelugu;Walewale@10.35,-0.8;Gambaga@10.53,-0.44;Damongo@9.08,-1.82;Nalerigu@10.53,-0.37
+ao|GH|x|1870-1896|Wa;Navrongo;Bolgatanga;Bawku;Lawra@10.64,-2.89;Tumu@10.87,-1.98
+ao|GH|x|1870-1874|Walewale@10.35,-0.8;Gambaga@10.53,-0.44;Damongo@9.08,-1.82
+ao|GH|x|1875-1896|Kintampo;Techiman;Atebubu@7.75,-0.98
+ao|GH|x|1875-1895|Berekum
+ao|GH|axb|1896-1899|Berekum
+ao|GH|gc|1897-1899|Wa;Navrongo;Bolgatanga;Bawku;Tamale;Yendi;Salaga;Gambaga@10.53,-0.44;Damongo@9.08,-1.82;Kintampo;Techiman;Atebubu@7.75,-0.98;Lawra@10.64,-2.89;Tumu@10.87,-1.98
+ao|BJ|dao|1870-1891|Abomey;Bohicon;Ouidah;Allada;Cové;Savalou
+ao|BJ|dfr|1892-1894|Abomey;Bohicon;Ouidah;Allada;Cové;Savalou;Cotonou;Porto-Novo;Sakété;Savé;Dassa-Zoumé
+ao|BJ|pn|1870-1891|Porto-Novo;Cotonou
+ao|BJ|x|1870-1891|Savé;Dassa-Zoumé;Bassila;Djougou;Kétou
+ao|BJ|x|1892-1899|Djougou;Bassila
+ao|BJ|x|1870-1899|Natitingou;Tanguiéta;Kouandé@10.33,1.69
+ao|BJ|x|1895-1899|Abomey;Porto-Novo;Savalou;Savé
+ao|BJ|bog|1870-1896|Nikki;Parakou;Kandi;Bembèrèkè;Ségbana@10.93,3.69;Banikoara;Tchaourou
+ao|BJ|x|1897-1899|Nikki;Parakou;Kandi
+ao|BJ|x|1870-1899|Malanville@11.86,3.39
+ao|TG|x|1870-1883|Lomé;Aného;Kpalimé;Atakpamé;Sokodé;Kara;Sansanné-Mango@10.36,0.47;Dapaong
+ao|NE|tua|1870-1899|Agadez;Tahoua;Tchin-Tabaraden@15.9,5.8;Abalak;Iferouâne@19.09,8.39;In-Gall@16.78,6.93;Ayorou
+ao|NE|dam|1870-1898|Zinder;Mirriah;Tanout;Magaria;Matamey
+ao|NE|x|1899-1899|Zinder;Tanout;Magaria
+ao|NE|gob|1870-1899|Maradi;Tibiri@13.56,7.05;Tessaoua;Madarounfa;Dakoro
+ao|NE|x|1870-1899|Niamey;Dosso;Tillabéri;Filingué;Birni N Konni@13.8,5.25;Gaya;Dogondoutchi
+ao|NE|sok|1870-1896|Say
+ao|NE|bor|1870-1892|Diffa;Nguigmi@14.25,13.11;Gouré@13.98,10.27
+ao|NE|rab|1893-1899|Diffa;Nguigmi@14.25,13.11
+ao|NE|dam|1893-1898|Gouré@13.98,10.27
+ao|NE|x|1899-1899|Gouré@13.98,10.27
+ao|NE|tub|1870-1899|Bilma;Djado@21.02,12.3;Séguédine@20.2,12.98;Termit@15.95,11.2
+ao|NG|sok|1870-1899|Sokoto;Kano;Katsina;Hadejia;Gusau;Kaura Namoda;Daura@13.03,8.32;Dutse;Zaria;Bauchi;Gombe;Azare;Kaduna;Misau;Bida;Kontagora;Minna;Yola;Mubi;Numan;Jalingo;Ilorin;Gwandu@12.5,4.64;Birnin Kebbi;Yelwa@10.84,4.74;Keffi;Lafia;Offa;Lafiagi;Jamaare@11.67,9.92;Birnin Gwari@11.01,6.78
+ao|NG|x|1870-1899|Argungu;Jos;Pankshin;Makurdi;Wukari;Gboko@7.32,9.0;Otukpo@7.19,8.13;Shendam@8.88,9.53;Suleja;Kafanchan;Katsina-Ala;Biu@10.61,12.19;Kabba;Okene@7.55,6.24;Idah;Takum
+ao|NG|rnc|1886-1899|Lokoja;Asaba;Onitsha;Ibi@8.18,9.75;Baro@8.61,6.42;Akassa@4.32,6.06
+ao|NG|x|1870-1885|Lokoja;Asaba;Onitsha;Ibi@8.18,9.75;Baro@8.61,6.42
+ao|NG|bor|1870-1892|Maiduguri;Kukawa@12.93,13.57;Damaturu;Potiskum;Gashua;Nguru;Geidam@12.9,11.93;Bama;Monguno;Dikwa
+ao|NG|rab|1893-1899|Maiduguri;Kukawa@12.93,13.57;Damaturu;Geidam@12.9,11.93;Bama;Monguno;Dikwa;Gashua;Nguru
+ao|NG|x|1893-1899|Potiskum
+ao|NG|lag|1870-1899|Lagos;Badagry;Epe;Ikorodu;Lekki@6.43,4.1
+ao|NG|yor|1870-1892|Ibadan;Oyo;Ife@7.48,4.56;Ilesa;Abeokuta;Ogbomoso;Osogbo;Ado-Ekiti;Ondo;Iseyin;Saki;Ijebu-Ode;Iwo;Ede;Akure;Owo;Ikole@7.79,5.51
+ao|NG|lgp|1893-1899|Ibadan;Oyo;Ife@7.48,4.56;Ilesa;Abeokuta;Ogbomoso;Osogbo;Ado-Ekiti;Ondo;Iseyin;Saki;Ijebu-Ode;Iwo;Ede;Akure;Owo;Ikole@7.79,5.51
+ao|NG|ben|1870-1896|Benin City;Siluko@6.53,5.16;Uromi;Auchi;Sapele@5.95,5.75;Igbanke@6.35,6.2
+ao|NG|del|1870-1884|Bonny;Calabar;Opobo@4.51,7.54;Brass;Warri;Buguma;Nembe@4.54,6.4;Okrika;Forcados@5.36,5.43;Port Harcourt
+ao|NG|oil|1885-1899|Bonny;Calabar;Opobo@4.51,7.54;Brass;Warri;Buguma;Nembe@4.54,6.4;Okrika;Forcados@5.36,5.43;Port Harcourt;Uyo;Ikot Ekpene;Eket;Ikom;Obubra@6.08,8.33;Ughelli;Itu@5.2,7.98;Aba
+ao|NG|oil|1897-1899|Benin City;Siluko@6.53,5.16;Uromi;Auchi;Sapele@5.95,5.75;Igbanke@6.35,6.2
+ao|NG|x|1870-1899|Enugu;Owerri;Umuahia;Afikpo;Nsukka;Awka;Abakaliki;Ogoja;Okigwi
+ao|NG|x|1870-1884|Uyo;Ikot Ekpene;Ikom;Ughelli;Aba
+ao|NG|bog|1870-1897|New Bussa@9.88,4.51;Kaiama;Kishi@9.08,3.85;Wawa@9.9,4.42
+ao|NG|rnc|1898-1899|New Bussa@9.88,4.51;Kaiama;Wawa@9.9,4.42
+ao|GW|po|1870-1885|Bissau;Bolama;Cacheu;Farim;Bafatá;Buba
+ao|GW|x|1870-1885|Gabú;Catió@11.28,-15.25;Madina do Boé@11.75,-14.22;Bissorã
+# --- África Central (CMR TCD CAF GAB COG GNQ COD AGO)
+ac|CM|sok|1870-1899|Ngaoundéré@7.32,13.58;Garoua@9.3,13.4;Maroua@10.59,14.32;Tibati@6.47,12.63;Tignère@7.37,12.65;Banyo@6.75,11.82;Rey Bouba@8.67,14.18;Guider@9.93,13.95
+ac|CM|bor|1870-1892|Kousséri@12.08,15.03;Makary@12.58,14.45
+ac|CM|rab|1893-1899|Kousséri@12.08,15.03;Makary@12.58,14.45
+ac|CM|x|1870-1899|Yaoundé@3.87,11.52;Douala@4.05,9.7;Bertoua@4.58,13.68;Bafoussam@5.48,10.42;Bamenda@5.96,10.15;Kribi@2.94,9.91;Ebolowa@2.9,11.15;Yokadouma@3.51,15.05;Batouri@4.43,14.36;Foumban@5.73,10.9;Yagoua@10.34,15.23;Mokolo@10.74,13.8;Garoua Boulaï@5.88,14.55;Meiganga@6.52,14.3;Mora@11.04,14.14;Kaélé@10.1,14.45
+ac|TD|wad|1870-1899|Abéché@13.83,20.83;Ati@13.21,18.34;Oum Hadjer@13.3,19.69;Biltine@14.53,20.92;Goz Beïda@12.22,21.41;Am Timan@11.03,20.28;Am Dam@12.76,20.47;Guéréda@14.52,22.08;Mongo@12.18,18.69;Arada@15.02,20.67
+ac|TD|bag|1870-1899|Massenya@11.4,16.17;Bousso@10.48,16.72;Bokoro@12.38,17.06;Massaguet@12.48,15.44;Melfi@11.06,17.94;Moïto@12.58,16.56
+ac|TD|bor|1870-1892|N'Djamena@12.11,15.04
+ac|TD|rab|1893-1899|N'Djamena@12.11,15.04;Karal@12.84,14.77
+ac|TD|x|1870-1899|Moundou@8.57,16.09;Sarh@9.15,18.39;Doba@8.65,16.85;Koumra@8.91,17.55;Laï@9.4,16.3;Bongor@10.28,15.37;Pala@9.36,14.9;Kélo@9.31,15.81;Kyabé@9.45,18.94;Moïssala@8.34,17.77;Goré@7.92,16.63;Haraze@9.92,20.8;Baibokoum@7.75,15.68
+ac|TD|kan|1870-1899|Mao@14.12,15.31;Moussoro@13.64,16.49;Bol@13.46,14.71;Nokou@14.58,14.78;Rig Rig@14.27,14.35;Salal@14.85,17.22
+ac|TD|tub|1870-1899|Faya-Largeau@17.93,19.1;Bardaï@21.35,17.0;Fada@17.18,21.58;Aozou@21.82,17.43;Zouar@20.45,16.52;Ounianga Kébir@19.05,20.49;Koro Toro@16.08,18.5;Kouba Olanga@15.78,18.3;Bahaï@15.75,23.0
+ac|CF|x|1870-1899|Bangui@4.37,18.56;Berbérati@4.26,15.79;Bouar@5.93,15.6;Bossangoa@6.49,17.45;Bambari@5.77,20.67;Kaga-Bandoro@6.99,19.19;Bria@6.54,21.99;Mobaye@4.32,21.18;Bozoum@6.32,16.38;Sibut@5.72,19.08;Nola@3.53,16.04;Batangafo@7.3,18.29;Kembé@4.62,21.89;Paoua@7.24,16.44
+ac|CF|zan|1870-1898|Bangassou@4.74,22.82;Rafaï@4.97,23.93;Zémio@5.03,25.14;Obo@5.4,26.49;Bakouma@5.7,22.78;Djéma@6.05,25.32
+ac|CF|dku|1870-1899|Ndélé@8.41,20.65;Birao@10.28,22.79;Ouadda@8.08,22.4;Tiringoulou@9.58,22.15;Chá@9.3,20.9
+ac|CD|zan|1870-1890|Dungu@3.62,28.57;Bondo@3.81,23.68;Ango@4.03,25.87;Doruma@4.72,27.7;Poko@3.15,26.88;Niangara@3.7,27.88
+ac|SS|zan|1870-1898|Yambio@4.57,28.39;Ezo@5.07,27.47;Tambura@5.6,27.46
+ac|SS|x|1870-1898|Maridi@4.91,29.47;Wau@7.7,27.99
+ac|GA|fr|1870-1899|Libreville@0.39,9.45;Port-Gentil@-0.72,8.78
+ac|GA|fr|1876-1899|Lambaréné@-0.7,10.24
+ac|GA|x|1870-1875|Lambaréné@-0.7,10.24
+ac|GA|fr|1880-1899|Franceville@-1.63,13.58;Lastoursville@-0.82,12.71
+ac|GA|x|1870-1879|Franceville@-1.63,13.58;Lastoursville@-0.82,12.71
+ac|GA|x|1870-1884|Oyem@1.6,11.58;Makokou@0.57,12.86;Mouila@-1.87,11.06;Tchibanga@-2.93,10.98;Bitam@2.08,11.5;Mayumba@-3.43,10.65;Booué@-0.09,11.94
+ac|CG|lgo|1870-1882|Pointe-Noire@-4.78,11.86;Loango@-4.65,11.81;Madingo-Kayes@-4.43,11.69
+ac|CG|fr|1883-1899|Pointe-Noire@-4.78,11.86;Loango@-4.65,11.81;Madingo-Kayes@-4.43,11.69;Loudima@-4.12,13.08
+ac|CG|tio|1870-1879|Brazzaville@-4.26,15.28;Djambala@-2.54,14.76;Ngabé@-3.21,16.16;Gamboma@-1.87,15.86
+ac|CG|fr|1880-1899|Brazzaville@-4.26,15.28;Djambala@-2.54,14.76;Ngabé@-3.21,16.16
+ac|CG|x|1870-1882|Loudima@-4.12,13.08
+ac|CG|x|1870-1884|Ouesso@1.61,16.05;Owando@-0.48,15.9;Impfondo@1.62,18.06;Sibiti@-3.68,13.35;Mossendjo@-2.95,12.73;Makoua@0.0,15.63
+ac|AO|lgo|1870-1882|Cabinda@-5.55,12.2;Lândana@-5.22,12.13
+ac|AO|po|1883-1890|Cabinda@-5.55,12.2;Lândana@-5.22,12.13
+ac|AO|kgo|1870-1887|Mbanza Congo@-6.27,14.24;Cuimba@-6.12,14.62;Maquela do Zombo@-6.05,15.1;Nóqui@-5.86,13.43;Damba@-6.68,15.13
+ac|AO|po|1888-1890|Mbanza Congo@-6.27,14.24;Nóqui@-5.86,13.43
+ac|AO|x|1888-1890|Maquela do Zombo@-6.05,15.1;Damba@-6.68,15.13
+ac|AO|po|1870-1890|Luanda@-8.84,13.23;Benguela@-12.58,13.4;Moçâmedes@-15.2,12.15;Malanje@-9.54,16.34;Dondo@-9.69,14.42;N'dalatando@-9.3,14.91;Ambriz@-7.86,13.12;Lobito@-12.35,13.55;Sumbe@-11.2,13.84;Porto Amboim@-10.73,13.76;Calandula@-9.09,15.95;Caconda@-13.73,15.07;Quilengues@-14.08,14.08;Caxito@-8.58,13.66
+ac|AO|po|1881-1890|Lubango@-14.92,13.5;Humpata@-15.01,13.37
+ac|AO|x|1870-1880|Lubango@-14.92,13.5
+ac|AO|x|1870-1890|Uíge@-7.61,15.06;Menongue@-14.66,17.69;Luena@-11.79,19.91;Cuito Cuanavale@-15.16,19.17;Cangamba@-13.69,19.86;Negage@-7.76,15.27;Cassanje@-9.6,17.8;Mussende@-10.52,16.05;Calulo@-10.0,14.9;Cazombo@-11.89,22.89;Mavinga@-15.79,20.36;Quibala@-10.73,14.98
+ac|AO|ovi|1870-1890|Huambo@-12.78,15.74;Bailundo@-12.2,15.85;Cuíto@-12.38,16.93;Andulo@-11.48,16.7;Chinguar@-12.55,16.33;Camacupa@-12.02,17.48;Galangue@-13.6,16.0
+ac|AO|lun|1870-1886|Saurimo@-9.66,20.39;Lucapa@-8.42,20.74;Muconda@-10.6,21.32
+ac|AO|x|1887-1890|Saurimo@-9.66,20.39;Lucapa@-8.42,20.74
+ac|AO|ova|1870-1890|Ondjiva@-17.07,15.73;Namacunde@-17.3,15.85;Cuvelai@-15.67,15.8;Santa Clara@-17.3,16.2
+ac|CD|lgo|1870-1882|Tshela@-4.98,12.94;Muanda@-5.93,12.35
+ac|CD|x|1870-1883|Boma@-5.85,13.05
+ac|CD|aic|1879-1884|Matadi@-5.82,13.46
+ac|CD|aic|1881-1884|Kinshasa@-4.33,15.31;Mbanza-Ngungu@-5.25,14.86
+ac|CD|aic|1883-1884|Mbandaka@0.05,18.26;Kisangani@0.52,25.2;Lisala@2.15,21.51
+ac|CD|aic|1884-1884|Boma@-5.85,13.05;Muanda@-5.93,12.35
+ac|CD|x|1870-1880|Kinshasa@-4.33,15.31
+ac|CD|x|1870-1882|Mbandaka@0.05,18.26;Kisangani@0.52,25.2;Lisala@2.15,21.51
+ac|CD|x|1870-1899|Bandundu@-3.31,17.38;Inongo@-1.95,18.29;Kananga@-5.9,22.42;Tshikapa@-6.42,20.8;Kikwit@-5.04,18.82;Boende@-0.28,20.88;Gemena@3.25,19.77;Buta@2.79,24.73;Isiro@2.77,27.62;Bunia@1.57,30.25;Butembo@0.14,29.29;Goma@-1.68,29.22;Bukavu@-2.5,28.86;Lodja@-3.52,23.6;Kahemba@-7.28,19.0;Gbadolite@4.28,21.02;Mbuji-Mayi@-6.15,23.6;Moanda@-1.2,23.0
+ac|CD|ara|1870-1892|Kasongo@-4.43,26.67;Nyangwe@-4.22,26.18
+ac|CD|ara|1875-1892|Kindu@-2.94,25.92;Kibombo@-3.9,25.92;Kabambare@-4.7,27.7;Kirundu@-0.73,25.53;Lusangi@-4.6,27.1
+ac|CD|ara|1886-1892|Kisangani@0.52,25.2
+ac|CD|x|1893-1899|Kasongo@-4.43,26.67;Kindu@-2.94,25.92;Kisangani@0.52,25.2;Kabambare@-4.7,27.7
+ac|CD|kub|1870-1899|Mweka@-4.85,21.56;Mushenge@-4.45,21.35;Ilebo@-4.33,20.59
+ac|CD|lun|1870-1886|Kapanga@-8.35,22.58;Sandoa@-9.69,22.87;Dilolo@-10.68,22.34;Luiza@-7.2,22.42
+ac|CD|x|1887-1899|Kapanga@-8.35,22.58;Sandoa@-9.69,22.87;Dilolo@-10.68,22.34
+ac|CD|lub|1870-1888|Kamina@-8.74,25.0;Kabongo@-7.32,25.58;Malemba-Nkulu@-8.03,26.8;Kabalo@-6.05,26.91;Kinkondja@-8.18,26.43
+ac|CD|x|1889-1899|Kamina@-8.74,25.0;Kabongo@-7.32,25.58;Kabalo@-6.05,26.91
+ac|CD|yek|1870-1890|Bunkeya@-10.4,26.97;Likasi@-10.98,26.73;Lubumbashi@-11.67,27.47;Kolwezi@-10.71,25.47;Mitwaba@-8.62,27.34;Kasenga@-10.37,28.62;Pweto@-8.47,28.9
+ac|CD|x|1891-1899|Bunkeya@-10.4,26.97;Kolwezi@-10.71,25.47;Lubumbashi@-11.67,27.47
+ac|CD|x|1870-1899|Kalemie@-5.95,29.19;Moba@-7.04,29.78;Uvira@-3.4,29.14;Kabinda@-6.13,24.48
+# --- Rios Congo–Zambeze–Índico (ZMB MWI MOZ ZWE)
+az|ZM|loz|1870-1898|Mongu@-15.25,23.13;Senanga@-16.12,23.27;Kalabo@-14.99,22.68;Sesheke@-17.47,24.3;Lukulu@-14.37,23.24;Kaoma@-14.78,24.8;Livingstone@-17.84,25.85;Zambezi@-13.54,23.12;Shang'ombo@-16.32,22.1;Kazungula@-17.78,25.27;Lealui@-15.23,23.02
+az|ZM|bem|1870-1897|Kasama@-10.21,31.18;Chinsali@-10.55,32.07;Mporokoso@-9.37,30.12;Mungwi@-10.17,31.37;Luwingu@-10.26,29.93
+az|ZM|kaz|1870-1898|Mwansabombwe@-9.73,28.76;Kawambwa@-9.79,29.08;Nchelenge@-9.35,28.73;Mansa@-11.2,28.89
+az|ZM|yek|1870-1890|Chililabombwe@-12.36,27.83
+az|ZM|ngo|1870-1897|Chipata@-13.63,32.65;Chadiza@-14.07,32.44
+az|ZM|x|1870-1899|Lusaka@-15.41,28.28;Kabwe@-14.45,28.45;Ndola@-12.96,28.64;Mumbwa@-14.98,27.06;Mkushi@-13.62,29.39;Mpika@-11.83,31.45;Petauke@-14.24,31.32;Choma@-16.81,26.95;Solwezi@-12.18,26.4;Mwinilunga@-11.74,24.43;Kasempa@-13.46,25.83;Mbala@-8.84,31.37;Isoka@-10.13,32.63;Luangwa@-15.62,30.41;Kabompo@-13.59,24.2;Lundazi@-12.29,33.18
+az|MW|ngo|1870-1890|Mzimba@-11.9,33.6;Ntcheu@-14.82,34.64
+az|MW|x|1870-1890|Lilongwe@-13.97,33.79;Blantyre@-15.79,35.0;Karonga@-9.93,33.93;Mzuzu@-11.47,34.02;Nkhotakota@-12.93,34.3;Mangochi@-14.48,35.26;Zomba@-15.39,35.32;Kasungu@-13.03,33.48;Salima@-13.78,34.46
+az|MZ|po|1870-1890|Ilha de Moçambique@-15.03,40.73;Quelimane@-17.88,36.89;Beira@-19.84,34.84;Sofala@-20.16,34.72;Inhambane@-23.86,35.38;Maputo@-25.97,32.58;Tete@-16.16,33.59;Vila de Sena@-17.44,35.03;Ibo@-12.34,40.58;Pebane@-17.27,38.15;Moma@-16.76,39.22;Zumbo@-15.62,30.45;Pemba@-12.97,40.52;Marracuene@-25.74,32.67;Caia@-17.83,35.34;Mocímboa da Praia@-11.35,40.35
+az|MZ|gaz|1870-1894|Xai-Xai@-25.05,33.64;Chibuto@-24.69,33.53;Manjacaze@-24.71,33.88;Chaimite@-24.4,33.3;Massangena@-21.54,32.95;Espungabera@-20.45,32.77;Chicualacuala@-22.08,31.68;Mabalane@-23.84,32.6;Massinga@-23.33,35.38;Funhalouro@-23.08,34.39;Vilankulo@-22.0,35.32;Machaze@-20.85,33.37;Chimoio@-19.12,33.48;Manica@-18.94,32.88;Dombe@-19.97,33.4;Chókwè@-24.53,32.98;Nova Mambone@-20.98,35.02;Chigubo@-22.83,33.52
+az|MZ|x|1895-1899|Xai-Xai@-25.05,33.64;Massangena@-21.54,32.95;Manica@-18.94,32.88
+az|MZ|x|1870-1899|Nampula@-15.12,39.27;Cuamba@-14.8,36.54;Lichinga@-13.31,35.24;Montepuez@-13.13,39.0;Mueda@-11.67,39.55;Gurúè@-15.47,36.98;Mocuba@-16.84,36.99;Fíngoè@-15.17,31.88;Marrupa@-13.2,37.5;Milange@-16.1,35.77;Catandica@-18.07,33.17;Gorongosa@-18.68,34.07;Inhaminga@-18.41,35.02;Angoche@-16.23,39.91;Nipepe@-14.02,37.99;Ulongué@-14.72,34.36;Mecula@-12.06,37.67;Magude@-25.02,32.65
+az|MZ|x|1891-1899|Quelimane@-17.88,36.89;Beira@-19.84,34.84;Inhambane@-23.86,35.38;Maputo@-25.97,32.58;Tete@-16.16,33.59
+az|ZW|ndb|1870-1892|Bulawayo@-20.15,28.58;Gwanda@-20.93,29.0;Plumtree@-20.48,27.82;Lupane@-18.93,27.81;Gweru@-19.45,29.82;Shangani@-19.78,29.37;Nkayi@-19.0,28.9;Tsholotsho@-19.77,27.75;Filabusi@-20.53,29.28;Hwange@-18.36,26.5;Matobo@-20.6,28.45
+az|ZW|x|1893-1899|Bulawayo@-20.15,28.58;Gweru@-19.45,29.82;Hwange@-18.36,26.5
+az|ZW|x|1870-1899|Harare@-17.83,31.05;Mutare@-18.97,32.67;Masvingo@-20.07,30.83;Chinhoyi@-17.37,30.2;Bindura@-17.3,31.33;Kariba@-16.52,28.8;Chipinge@-20.19,32.62;Beitbridge@-22.22,30.0;Zvishavane@-20.33,30.04;Chivhu@-19.02,30.89;Gokwe@-18.2,28.93;Kadoma@-18.33,29.92;Rusape@-18.53,32.13;Mount Darwin@-16.77,31.58;Triangle@-21.03,31.45
+# --- África Oriental (KEN UGA TZA RWA BDI)
+ae|TZ|zan|1870-1887|Dar es Salaam@-6.8,39.28;Tanga@-5.07,39.1;Bagamoyo@-6.44,38.9;Pangani@-5.43,38.98;Kilwa Kivinje@-8.75,39.41;Lindi@-10.0,39.71;Mikindani@-10.28,40.11;Sadani@-6.05,38.78;Kisiju@-7.4,39.33;Mohoro@-8.13,39.17
+ae|TZ|abu|1888-1888|Tanga@-5.07,39.1;Pangani@-5.43,38.98;Kilwa Kivinje@-8.75,39.41;Lindi@-10.0,39.71;Mikindani@-10.28,40.11;Sadani@-6.05,38.78;Kisiju@-7.4,39.33;Mohoro@-8.13,39.17
+ae|TZ|x|1888-1888|Dar es Salaam@-6.8,39.28;Bagamoyo@-6.44,38.9
+ae|KE|zan|1870-1887|Mombasa@-4.05,39.67;Malindi@-3.22,40.12;Lamu@-2.27,40.9;Vanga@-4.66,39.22;Takaungu@-3.68,39.85;Pate@-2.1,41.05;Faza@-2.05,41.11
+ae|KE|x|1870-1887|Voi@-3.4,38.57;Garissa@-0.45,39.65;Hola@-1.5,40.03;Mariakani@-3.86,39.47;Kitui@-1.37,38.01;Bura@-1.1,39.95;Ijara@-1.6,40.51;Nairobi@-1.29,36.82
+ae|TZ|x|1870-1884|Tabora@-5.02,32.8;Ujiji@-4.91,29.68
+ae|TZ|mir|1871-1884|Urambo@-5.07,32.06;Kahama@-3.83,32.6;Kaliua@-5.06,31.8;Kibondo@-3.59,30.72;Uvinza@-5.1,30.39
+ae|TZ|heh|1870-1893|Iringa@-7.77,35.69;Mafinga@-8.42,35.29;Kilolo@-8.0,35.85;Pawaga@-7.4,35.4
+ae|TZ|x|1894-1899|Iringa@-7.77,35.69;Mafinga@-8.42,35.29
+ae|TZ|x|1870-1899|Dodoma@-6.17,35.74;Morogoro@-6.82,37.66;Mbeya@-8.9,33.45;Songea@-10.68,35.65;Arusha@-3.37,36.68;Moshi@-3.35,37.34;Mwanza@-2.52,32.9;Bukoba@-1.33,31.81;Singida@-4.82,34.74;Sumbawanga@-7.97,31.62;Mpanda@-6.35,31.07;Njombe@-9.33,34.77;Tunduru@-11.1,37.35;Masasi@-10.72,38.8;Liwale@-9.77,37.93;Korogwe@-5.16,38.47;Kilosa@-6.83,36.99;Mpwapwa@-6.35,36.49;Mahenge@-8.68,36.72;Kondoa@-4.9,35.78;Musoma@-1.5,33.8;Chunya@-8.53,33.42;Rungwa@-6.95,33.53;Shinyanga@-3.66,33.42;Nzega@-4.21,33.18;Handeni@-5.43,38.02;Kisarawe@-6.9,39.07;Nachingwea@-10.38,38.77;Kibaha@-6.77,38.92;Ngerengere@-6.75,38.12;Utete@-8.0,38.76
+ae|TZ|x|1885-1899|Tabora@-5.02,32.8;Kahama@-3.83,32.6;Ujiji@-4.91,29.68
+ae|UG|bug|1870-1890|Kampala@0.32,32.58;Entebbe@0.05,32.46;Masaka@-0.34,31.74;Mukono@0.35,32.76;Mityana@0.4,32.04;Mpigi@0.23,32.33;Kalangala@-0.31,32.23;Kayunga@0.7,32.89;Luwero@0.85,32.47;Kyotera@-0.62,31.52
+ae|UG|bun|1870-1893|Hoima@1.44,31.35;Masindi@1.68,31.72;Kibaale@0.78,31.07;Kiboga@0.92,31.77;Kiryandongo@1.88,32.06;Mubende@0.56,31.39;Buliisa@2.12,31.41
+ae|UG|tor|1870-1875|Fort Portal@0.67,30.27;Kyenjojo@0.61,30.64
+ae|UG|bun|1876-1890|Fort Portal@0.67,30.27;Kyenjojo@0.61,30.64
+ae|UG|ank|1870-1895|Mbarara@-0.61,30.66;Bushenyi@-0.59,30.21;Ntungamo@-0.88,30.26;Ibanda@-0.13,30.5
+ae|UG|ibe|1891-1892|Kampala@0.32,32.58;Entebbe@0.05,32.46;Masaka@-0.34,31.74;Mukono@0.35,32.76;Mityana@0.4,32.04;Mpigi@0.23,32.33;Kalangala@-0.31,32.23;Kayunga@0.7,32.89;Luwero@0.85,32.47;Kyotera@-0.62,31.52;Fort Portal@0.67,30.27;Kyenjojo@0.61,30.64
+ae|UG|uga|1893-1895|Kampala@0.32,32.58;Entebbe@0.05,32.46;Masaka@-0.34,31.74;Mukono@0.35,32.76;Mityana@0.4,32.04;Mpigi@0.23,32.33;Kalangala@-0.31,32.23;Kayunga@0.7,32.89;Luwero@0.85,32.47;Kyotera@-0.62,31.52;Fort Portal@0.67,30.27;Kyenjojo@0.61,30.64
+ae|UG|uga|1894-1895|Hoima@1.44,31.35;Masindi@1.68,31.72;Kibaale@0.78,31.07;Kiboga@0.92,31.77;Kiryandongo@1.88,32.06;Mubende@0.56,31.39;Buliisa@2.12,31.41;Jinja@0.43,33.2;Iganga@0.61,33.47
+ae|UG|egi|1872-1888|Wadelai@2.73,31.42;Dufile@3.45,31.95
+ae|UG|egi|1872-1879|Fatiko@3.0,32.35
+ae|UG|x|1870-1895|Lira@2.25,32.9;Soroti@1.71,33.61;Moroto@2.53,34.66;Mbale@1.08,34.18;Arua@3.02,30.91;Kabale@-1.25,29.99;Kasese@0.18,30.08;Kotido@2.98,34.13;Kitgum@3.28,32.88;Tororo@0.69,34.18;Pallisa@1.15,33.71;Nakasongola@1.32,32.46;Kapchorwa@1.4,34.45;Kaabong@3.48,34.15
+ae|UG|x|1870-1893|Jinja@0.43,33.2;Iganga@0.61,33.47
+# --- África Austral (NAM BWA e interior da África do Sul)
+sul|NA|her|1870-1883|Okahandja@-21.98,16.92;Omaruru@-21.42,15.95;Otjimbingwe@-22.35,16.13;Karibib@-21.94,15.83;Okakarara@-20.58,17.43;Gobabis@-22.45,18.97;Otjiwarongo@-20.46,16.65;Outjo@-20.11,16.15;Waterberg@-20.5,17.25
+sul|NA|nam|1870-1883|Windhoek@-22.56,17.08;Rehoboth@-23.32,17.08;Gibeon@-25.12,17.75;Keetmanshoop@-26.58,18.13;Bethanie@-26.5,17.16;Maltahöhe@-24.84,16.98;Warmbad@-28.45,18.73;Mariental@-24.63,17.97;Lüderitz@-26.65,15.16;Aranos@-24.13,19.1;Karasburg@-28.02,18.75;Berseba@-26.0,17.77;Sossusvlei@-24.7,15.3
+sul|NA|ova|1870-1883|Oshakati@-17.79,15.69;Ondangwa@-17.91,15.95;Eenhana@-17.47,16.33;Outapi@-17.5,14.98;Oshikango@-17.4,15.9
+sul|NA|x|1870-1883|Opuwo@-18.06,13.84;Tsumeb@-19.25,17.71;Rundu@-17.93,19.77;Katima Mulilo@-17.5,24.27;Tsumkwe@-19.59,20.5;Grootfontein@-19.57,18.12;Khorixas@-20.37,14.96;Sesfontein@-19.12,13.62;Divundu@-18.1,21.55;Mpungu@-17.67,18.23;Okaukuejo@-19.18,15.92
+sul|BW|tsw|1870-1889|Serowe@-22.39,26.71;Shoshong@-23.03,26.52;Molepolole@-24.41,25.5;Kanye@-24.98,25.35;Mochudi@-24.4,26.15;Toteng@-20.36,22.95;Maun@-19.99,23.42;Gaborone@-24.65,25.91;Palapye@-22.55,27.13;Letlhakane@-21.42,25.59;Francistown@-21.17,27.51;Lobatse@-25.22,25.68;Ramotswa@-24.87,25.87;Selebi-Phikwe@-21.98,27.84;Letlhakeng@-24.09,25.03
+sul|BW|x|1870-1889|Ghanzi@-21.7,21.65;Tshane@-24.02,21.9;Tsabong@-26.02,22.4;Gumare@-19.37,22.15;Kasane@-17.82,25.15;Nata@-20.21,26.18;Xade@-22.35,23.0;Hukuntsi@-24.0,21.78;Tsau@-20.17,22.45;Shakawe@-18.36,21.84;Bokspits@-26.9,20.7;Ncojane@-23.15,20.27;Orapa@-21.31,25.38
+sul|ZA|tsw|1870-1884|Kuruman@-27.46,23.43;Taung@-27.53,24.78;Ganyesa@-26.6,24.17;Morokweng@-26.12,23.77;Mahikeng@-25.85,25.64;Vryburg@-26.96,24.73;Setlagole@-26.29,25.12;Dithakong@-27.07,23.92
+sul|ZA|x|1870-1884|Van Zylsrus@-26.88,22.05;Askham@-26.98,20.78;Hotazel@-27.2,22.96
+guerraboer|ZA|bo|1899-1899|Pretoria@-25.75,28.19;Johannesburg@-26.2,28.05;Bloemfontein@-29.12,26.21;Colenso@-28.74,29.83;Dundee@-28.17,30.23;Newcastle@-27.76,29.93;Vryburg@-26.96,24.73;Colesberg@-30.72,25.1;Stormberg@-31.28,26.27;Burgersdorp@-31.0,26.33;Aliwal North@-30.69,26.71;Barkly East@-30.97,27.59;Taung@-27.53,24.78;Magersfontein@-28.95,24.72;Barkly West@-28.54,24.52;Douglas@-29.05,23.77;Bergville@-28.73,29.35;Griquatown@-28.85,23.25;Lady Grey@-30.71,27.21;Jamestown@-31.12,26.8;Warrenton@-28.11,24.86;Norvalspont@-30.63,25.45
+guerraboer|ZA|br|1899-1899|Kimberley@-28.74,24.77;Mahikeng@-25.85,25.64;Ladysmith@-28.56,29.78;Estcourt@-29.01,29.87;Pietermaritzburg@-29.62,30.39;Durban@-29.86,31.03;Eshowe@-28.89,31.47;Modder River@-29.03,24.63;De Aar@-30.65,24.01;Naauwpoort@-31.23,24.95;Sterkstroom@-31.55,26.55;Molteno@-31.4,26.36;Middelburg@-31.49,25.01;Queenstown@-31.9,26.88;Dordrecht@-31.37,27.05;Kokstad@-30.55,29.42;Greytown@-29.06,30.59;Prieska@-29.66,22.74;Kuruman@-27.46,23.43;Upington@-28.45,21.26;Hopetown@-29.62,24.08;Belmont@-29.42,24.36;Rensburg@-30.93,24.95;Nkandla@-28.62,31.09;Nongoma@-27.9,31.65;Maclear@-31.07,28.35;Mooi River@-29.21,29.99;Tugela Ferry@-28.75,30.45;Olifantshoek@-27.94,22.73;Frere@-28.88,29.77
+# --- Chifre da África
+ch|ET|eth|1870-1894|Adigrat@14.28,39.46
+ch|ET|eth|1896-1899|Adigrat@14.28,39.46
+ch|ET|eth|1870-1899|Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Fiche@9.8,38.73;Chagni@10.95,36.5
+ch|ET|eth|1878-1899|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78
+ch|ET|oro|1870-1877|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78
+ch|ET|eth|1882-1899|Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85
+ch|ET|oro|1870-1881|Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85
+ch|ET|eth|1886-1899|Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27
+ch|ET|oro|1870-1885|Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27
+ch|ET|eth|1887-1899|Harar@9.31,42.12;Dire Dawa@9.6,41.86;Chiro@9.08,40.87;Awash@8.98,40.17
+ch|ET|har|1870-1874|Harar@9.31,42.12;Dire Dawa@9.6,41.86
+ch|ET|egi|1875-1884|Harar@9.31,42.12;Dire Dawa@9.6,41.86;Jaldessa@9.75,42.0
+ch|ET|har|1885-1886|Harar@9.31,42.12;Dire Dawa@9.6,41.86
+ch|ET|oro|1870-1886|Chiro@9.08,40.87
+ch|ET|eth|1889-1899|Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83
+ch|ET|oro|1870-1888|Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83
+ch|ET|eth|1891-1899|Goba@7.01,39.98;Ginir@7.14,40.71;Jijiga@9.35,42.8
+ch|ET|oro|1870-1890|Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18
+ch|ET|cla|1870-1890|Jijiga@9.35,42.8
+ch|ET|eth|1893-1899|Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31
+ch|ET|sid|1870-1892|Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31
+ch|ET|eth|1894-1899|Sodo@6.86,37.76
+ch|ET|sid|1870-1893|Sodo@6.86,37.76
+ch|ET|eth|1897-1899|Bonga@7.27,36.23;Mizan Teferi@7.0,35.58;Arba Minch@6.04,37.55;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Jinka@5.78,36.57;Asosa@10.07,34.53;Gambela@8.25,34.59;Kebri Dehar@6.74,44.28;Gode@5.95,43.55;Degehabur@8.22,43.56;Werder@6.97,45.34;Filtu@5.12,40.65;Dolo@4.17,42.06;Imi@6.46,42.14;Maji@6.2,35.58;Konso@5.34,37.44;Fik@8.13,42.3;Geladi@6.97,46.42
+ch|ET|kaf|1870-1896|Bonga@7.27,36.23;Chena@7.1,35.8;Tepi@7.2,35.42
+ch|ET|sid|1870-1896|Arba Minch@6.04,37.55;Jinka@5.78,36.57;Maji@6.2,35.58;Konso@5.34,37.44;Sawla@6.3,36.88;Omorate@4.8,36.05
+ch|ET|oro|1870-1896|Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|x|1870-1896|Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
+ch|ET|cla|1870-1896|Kebri Dehar@6.74,44.28;Gode@5.95,43.55;Degehabur@8.22,43.56;Werder@6.97,45.34;Dolo@4.17,42.06;Imi@6.46,42.14;Fik@8.13,42.3;Geladi@6.97,46.42
+ch|ET|afa|1870-1895|Asaita@11.57,41.44;Mille@11.42,40.77;Serdo@11.96,41.31;Dallol@14.24,40.3;Afdera@13.2,40.85;Gewane@10.17,40.65;Eli Daar@12.07,41.88;Bure@12.6,42.2
+ch|ET|eth|1896-1899|Asaita@11.57,41.44;Dallol@14.24,40.3;Afdera@13.2,40.85;Bure@12.6,42.2
+ch|ET|it95|1895-1895|Adigrat@14.28,39.46;Senafe@14.7,39.43
+ch|ER|egi|1870-1884|Massawa@15.61,39.45;Arkiko@15.54,39.45
+ch|ER|egi|1872-1884|Keren@15.78,38.45;Nakfa@16.66,38.48
+ch|ER|eth|1885-1888|Keren@15.78,38.45
+ch|ER|eth|1870-1871|Keren@15.78,38.45
+ch|ER|eth|1870-1888|Asmara@15.33,38.93;Mendefera@14.89,38.82;Adi Keyh@14.84,39.38;Barentu@15.11,37.59
+ch|ER|sud|1870-1884|Agordat@15.55,37.88;Teseney@15.11,36.66;Karora@17.7,38.36
+ch|ER|sud|1885-1889|Agordat@15.55,37.88;Teseney@15.11,36.66;Nakfa@16.66,38.48;Karora@17.7,38.36
+ch|ER|afa|1870-1889|Tio@14.68,40.86;Edd@13.93,41.69;Beylul@13.27,42.34
+ch|ER|ita|1882-1889|Assab@13.01,42.74
+ch|ER|ita|1885-1889|Massawa@15.61,39.45;Arkiko@15.54,39.45
+ch|ER|ita|1889-1889|Keren@15.78,38.45;Asmara@15.33,38.93
+ch|ER|afa|1870-1881|Assab@13.01,42.74
+ch|DJ|afa|1870-1883|Obock@11.96,43.29;Tadjoura@11.79,42.88;Dikhil@11.1,42.37;Yoboki@11.5,42.1
+ch|DJ|cla|1870-1883|Ali Sabieh@11.16,42.71;Djibouti@11.59,43.15
+ch|SO|cla|1870-1888|Hargeisa@9.56,44.06;Burao@9.52,45.53;Erigavo@10.62,47.37;Las Anod@8.48,47.36;Beledweyne@4.74,45.2;Baidoa@3.11,43.65;Luuq@3.8,42.55;Bardera@2.34,42.28;Galkayo@6.77,47.43;Afgooye@2.14,45.12;Jowhar@2.78,45.5;Dinsoor@2.41,42.98;Borama@9.94,43.18;Afmadow@0.51,42.07;Jilib@0.49,42.77;Mareeg@3.75,47.3;Hudur@4.12,43.89;Garbaharey@3.33,42.22;Dhusamareb@5.54,46.39;Badhan@10.71,48.33;Sheikh@9.93,45.2;Buulobarde@3.85,45.57
+ch|SO|maj|1870-1888|Bosaso@11.28,49.18;Alula@11.97,50.75;Qardho@9.5,49.09;Garowe@8.41,48.48;Eyl@7.98,49.85;Bender Beyla@9.5,50.81;Hafun@10.42,51.27;Iskushuban@10.28,50.23
+ch|SO|hob|1884-1888|Hobyo@5.35,48.53;Harardhere@4.65,47.86;Wisil@5.43,48.13;Jariban@7.2,49.0
+ch|SO|maj|1870-1883|Jariban@7.2,49.0
+ch|SO|cla|1870-1883|Hobyo@5.35,48.53;Harardhere@4.65,47.86
+ch|SO|zan|1870-1888|Mogadíscio@2.04,45.34;Merca@1.72,44.77;Brava@1.11,44.03;Warsheikh@2.3,45.8;Kismayo@-0.36,42.55
+ch|SO|egi|1870-1883|Berbera@10.44,45.02;Bulhar@10.39,44.43
+ch|SO|egi|1875-1883|Zeila@11.35,43.47
+ch|SO|zei|1870-1874|Zeila@11.35,43.47
+# --- Sudão (Turkish Sudan; Mahdist War)
+sud|SD|eg|1870-1883|Berber@18.03,33.98;Atbara@17.7,33.98;Tokar@18.43,37.73
+sud|SD|eg|1870-1884|Khartoum@15.55,32.53;Sennar@13.55,33.62;Kassala@15.45,36.4;Wadi Halfa@21.8,31.35;Suakin@19.1,37.33;Shendi@16.69,33.43;Gedaref@14.04,35.38;Wad Madani@14.4,33.52;Port Sudan@19.62,37.22;Dongola@19.17,30.48;Abu Hamed@19.54,33.32;Merowe@18.48,31.82;Ed Damazin@11.79,34.36;Kosti@13.17,32.66;Singa@13.15,33.93;Ed Dueim@14.0,32.31
+sud|SD|eg|1870-1882|El Obeid@13.18,30.22;Bara@13.7,30.37;En Nahud@12.7,28.43
+sud|SD|eg|1870-1881|Talodi@10.64,30.38;Kadugli@11.01,29.72;Jebel Gedir@10.85,31.1;Abu Zabad@12.35,29.25
+sud|SD|mah|1882-1899|Talodi@10.64,30.38;Kadugli@11.01,29.72;Jebel Gedir@10.85,31.1;Abu Zabad@12.35,29.25
+sud|SD|mah|1883-1898|El Obeid@13.18,30.22;Bara@13.7,30.37;En Nahud@12.7,28.43
+sud|SD|mah|1884-1896|Berber@18.03,33.98;Atbara@17.7,33.98
+sud|SD|mah|1885-1896|Abu Hamed@19.54,33.32
+sud|SD|mah|1884-1890|Tokar@18.43,37.73
+sud|SD|mah|1885-1897|Khartoum@15.55,32.53;Sennar@13.55,33.62;Shendi@16.69,33.43;Gedaref@14.04,35.38;Wad Madani@14.4,33.52;Ed Damazin@11.79,34.36;Kosti@13.17,32.66;Singa@13.15,33.93;Ed Dueim@14.0,32.31
+sud|SD|mah|1885-1895|Dongola@19.17,30.48;Merowe@18.48,31.82
+sud|SD|mah|1885-1893|Kassala@15.45,36.4
+sud|SD|it|1894-1896|Kassala@15.45,36.4
+sud|SD|egi|1885-1897|Suakin@19.1,37.33;Wadi Halfa@21.8,31.35;Port Sudan@19.62,37.22
+sud|SD|egi|1891-1897|Tokar@18.43,37.73
+sud|SD|ang|1896-1897|Dongola@19.17,30.48;Merowe@18.48,31.82
+sud|SD|ang|1897-1897|Berber@18.03,33.98;Atbara@17.7,33.98;Abu Hamed@19.54,33.32;Kassala@15.45,36.4
+sud|SD|ang|1898-1898|Khartoum@15.55,32.53;Berber@18.03,33.98;Sennar@13.55,33.62;Kassala@15.45,36.4;Wadi Halfa@21.8,31.35;Suakin@19.1,37.33;Atbara@17.7,33.98;Shendi@16.69,33.43;Gedaref@14.04,35.38;Wad Madani@14.4,33.52;Port Sudan@19.62,37.22;Tokar@18.43,37.73;Dongola@19.17,30.48;Abu Hamed@19.54,33.32;Merowe@18.48,31.82;Ed Damazin@11.79,34.36;Kosti@13.17,32.66;Singa@13.15,33.93;Ed Dueim@14.0,32.31
+sud|SD|dar|1870-1873|El Fasher@13.63,25.35;Nyala@12.05,24.88;Geneina@13.45,22.45;Kutum@14.2,24.67;Zalingei@12.91,23.48;Ed Daein@11.46,26.13;Umm Keddada@13.6,26.69;Mellit@14.13,25.55;Buram@10.82,25.17
+sud|SD|eg|1874-1882|El Fasher@13.63,25.35;Nyala@12.05,24.88;Geneina@13.45,22.45;Kutum@14.2,24.67;Zalingei@12.91,23.48;Ed Daein@11.46,26.13;Umm Keddada@13.6,26.69;Mellit@14.13,25.55;Buram@10.82,25.17
+sud|SD|mah|1883-1897|El Fasher@13.63,25.35;Nyala@12.05,24.88;Geneina@13.45,22.45;Kutum@14.2,24.67;Zalingei@12.91,23.48;Ed Daein@11.46,26.13;Umm Keddada@13.6,26.69;Mellit@14.13,25.55;Buram@10.82,25.17
+sud|SD|dar|1898-1898|El Fasher@13.63,25.35;Nyala@12.05,24.88;Geneina@13.45,22.45;Kutum@14.2,24.67;Zalingei@12.91,23.48;Ed Daein@11.46,26.13;Umm Keddada@13.6,26.69;Mellit@14.13,25.55;Buram@10.82,25.17
+sud|SS|eg|1870-1883|Kodok@9.89,32.11;Malakal@9.53,31.66;Renk@11.75,32.8
+sud|SS|eg|1871-1888|Rejaf@4.75,31.58;Juba@4.85,31.6;Lado@5.03,31.69
+sud|SS|eg|1874-1884|Bor@6.21,31.56
+sud|SS|eg|1873-1883|Wau@7.7,27.99;Rumbek@6.8,29.68;Raga@8.46,25.68;Deim Zubeir@7.72,26.22
+sud|SS|mah|1884-1897|Renk@11.75,32.8
+sud|SS|mah|1889-1896|Rejaf@4.75,31.58
+sud|SS|ang|1898-1898|Kodok@9.89,32.11;Malakal@9.53,31.66;Renk@11.75,32.8
+sud|SS|nil|1870-1872|Wau@7.7,27.99;Rumbek@6.8,29.68;Raga@8.46,25.68
+sud|SS|nil|1884-1898|Wau@7.7,27.99;Rumbek@6.8,29.68;Raga@8.46,25.68
+sud|SS|nil|1884-1897|Kodok@9.89,32.11;Malakal@9.53,31.66
+sud|SS|nil|1870-1898|Aweil@8.77,27.4;Kuajok@8.31,27.99;Bentiu@9.23,29.8;Pibor@6.8,33.13;Akobo@7.78,33.0;Torit@4.41,32.57;Kapoeta@4.77,33.59;Nasir@8.6,33.06;Yirol@6.56,30.52;Tonj@7.27,28.68;Mvolo@6.05,29.95;Abyei@9.59,28.44;Waat@8.2,32.0;Boma@6.18,34.4
+sud|SS|nil|1885-1898|Bor@6.21,31.56
+# --- Fronteira mapuche (Ocupação da Araucanía; Conquista do Deserto) e ocupação chilena do Peru
+wall|CL|cl|1870-1882|Angol@-37.8,-72.71;Lebu@-37.61,-73.65;Cañete@-37.8,-73.4;Mulchén@-37.72,-72.24;Collipulli@-37.95,-72.43;Valdivia@-39.81,-73.24;Toltén@-39.2,-73.2;Concepción@-36.82,-73.05;Los Ángeles@-37.47,-72.35;San José de la Mariquina@-39.54,-72.96;Osorno@-40.57,-73.14;Lumaco@-38.16,-72.9;Los Lagos@-39.86,-72.81
+wall|CL|cl|1878-1882|Traiguén@-38.25,-72.67
+wall|CL|cl|1881-1882|Temuco@-38.74,-72.6;Victoria@-38.23,-72.33;Lautaro@-38.53,-72.44;Carahue@-38.71,-73.16;Nueva Imperial@-38.74,-72.95;Curacautín@-38.44,-71.89
+wall|CL|w|1870-1877|Traiguén@-38.25,-72.67
+wall|CL|w|1870-1880|Temuco@-38.74,-72.6;Victoria@-38.23,-72.33;Lautaro@-38.53,-72.44;Carahue@-38.71,-73.16;Nueva Imperial@-38.74,-72.95;Curacautín@-38.44,-71.89
+wall|CL|w|1870-1882|Villarrica@-39.28,-72.23;Pucón@-39.28,-71.95;Lonquimay@-38.45,-71.37;Loncoche@-39.37,-72.63;Pitrufquén@-38.99,-72.65;Cunco@-38.93,-72.03;Coñaripe@-39.56,-72.01;Panguipulli@-39.64,-72.33;Liucura@-38.65,-71.09
+puel|AR|ar|1870-1884|Buenos Aires@-34.6,-58.38;Tandil@-37.32,-59.13;Azul@-36.78,-59.86;Olavarría@-36.89,-60.32;Bahía Blanca@-38.72,-62.27;Junín@-34.59,-60.95;Nueve de Julio@-35.44,-60.89;Rojas@-34.2,-60.73;Venado Tuerto@-33.75,-61.97;Río Cuarto@-33.12,-64.35;Villa Mercedes@-33.68,-65.46;San Luis@-33.3,-66.34;San Rafael@-34.62,-68.33;Mendoza@-32.89,-68.84;Malargüe Norte@-34.9,-69.2;Tres Arroyos@-38.38,-60.28;Mar del Plata@-38.0,-57.55;Carmen de Patagones@-40.8,-62.98;Rawson@-43.3,-65.1;Trelew@-43.25,-65.31;Puerto Santa Cruz@-50.02,-68.52;Tapalqué@-36.35,-60.02;Dolores@-36.31,-57.68;La Carlota@-33.42,-63.3;Lincoln@-34.87,-61.53
+puel|AR|ar|1876-1884|Trenque Lauquen@-35.97,-62.73;Guaminí@-37.01,-62.42;Carhué@-37.18,-62.76;Puan@-37.54,-62.77;Italó@-34.79,-63.78
+puel|AR|ar|1879-1884|Santa Rosa@-36.62,-64.29;General Acha@-37.38,-64.6;Victorica@-36.22,-65.44;Choele Choel@-39.29,-65.66;General Roca@-39.03,-67.58;Neuquén@-38.95,-68.06;General Conesa@-40.1,-64.45;Malargüe@-35.47,-69.58;Chos Malal@-37.38,-70.27;Río Colorado@-38.99,-64.1;Santa Isabel@-36.23,-66.94;Puelén@-37.34,-67.62;Realicó@-35.04,-64.24;Quemú Quemú@-36.05,-63.56
+puel|AR|p|1870-1875|Trenque Lauquen@-35.97,-62.73;Guaminí@-37.01,-62.42;Carhué@-37.18,-62.76;Puan@-37.54,-62.77;Italó@-34.79,-63.78
+puel|AR|p|1870-1878|Santa Rosa@-36.62,-64.29;General Acha@-37.38,-64.6;Victorica@-36.22,-65.44;Choele Choel@-39.29,-65.66;General Roca@-39.03,-67.58;Neuquén@-38.95,-68.06;General Conesa@-40.1,-64.45;Malargüe@-35.47,-69.58;Chos Malal@-37.38,-70.27;Río Colorado@-38.99,-64.1;Santa Isabel@-36.23,-66.94;Puelén@-37.34,-67.62;Realicó@-35.04,-64.24;Quemú Quemú@-36.05,-63.56
+puel|AR|p|1870-1882|Junín de los Andes@-39.95,-71.07;Zapala@-38.9,-70.07;Aluminé@-39.24,-70.92;San Martín de los Andes@-40.16,-71.35;Las Lajas@-38.53,-70.37;Bariloche@-41.13,-71.31;Loncopué@-38.07,-70.61;Piedra del Águila@-40.05,-70.07
+puel|AR|ar|1883-1884|Junín de los Andes@-39.95,-71.07;Zapala@-38.9,-70.07;Aluminé@-39.24,-70.92;San Martín de los Andes@-40.16,-71.35;Las Lajas@-38.53,-70.37;Bariloche@-41.13,-71.31;Loncopué@-38.07,-70.61;Piedra del Águila@-40.05,-70.07
+puel|AR|p|1870-1884|Valcheta@-40.68,-66.15;Maquinchao@-41.25,-68.7;Ingeniero Jacobacci@-41.33,-69.55;Gastre@-42.27,-69.22;Paso de Indios@-43.86,-69.05;Esquel@-42.91,-71.32;Tecka@-43.49,-70.81;Gobernador Costa@-44.05,-70.6;Sarmiento@-45.59,-69.07;Comodoro Rivadavia@-45.87,-67.48;Perito Moreno@-46.59,-70.93;Gobernador Gregores@-48.75,-70.25;El Calafate@-50.34,-72.27;Las Heras@-46.54,-68.93;Puerto Deseado@-47.75,-65.9;San Julián@-49.31,-67.73;Río Gallegos@-51.62,-69.22;Telsen@-42.39,-66.94;El Cuy@-39.92,-68.34;Los Menucos@-40.84,-68.09;Las Plumas@-43.72,-67.28
+lima|PE|cl|1881-1882|Lima@-12.05,-77.04;Callao@-12.06,-77.13;Trujillo@-8.11,-79.03;Chiclayo@-6.77,-79.84;Chimbote@-9.07,-78.59;Pacasmayo@-7.4,-79.57;Chorrillos@-12.17,-77.02;Lurín@-12.27,-76.87;Huacho@-11.11,-77.61;Chosica@-11.94,-76.7;Chancay@-11.56,-77.27
+lima|PE|cl|1882-1882|Ica@-14.07,-75.73;Pisco@-13.71,-76.2
+lima|PE|pe|1881-1881|Ica@-14.07,-75.73;Pisco@-13.71,-76.2
+lima|PE|pe|1881-1882|Canta@-11.47,-76.62;Matucana@-11.84,-76.39;Tarma@-11.42,-75.69;Huancayo@-12.07,-75.2;Cerro de Pasco@-10.68,-76.26;Huaraz@-9.53,-77.53;Cajamarca@-7.16,-78.51;Otuzco@-7.9,-78.57;Huamachuco@-7.81,-78.05;Piura@-5.19,-80.63;Chota@-6.56,-78.65;Olmos@-5.98,-79.75;Yauyos@-12.46,-75.92;Ayacucho@-13.16,-74.22;Nazca@-14.83,-74.94;Huancavelica@-12.79,-74.98;Arequipa@-16.4,-71.54;Cañete@-13.08,-76.39;Casma@-9.47,-78.3;Barranca@-10.75,-77.76;Sihuas@-8.55,-77.63;Cajatambo@-10.47,-76.99;Churín@-10.81,-76.87
+az|AO|loz|1870-1890|Rivungo@-16.24,22.02;Lumbala N'guimbo@-14.1,21.43;Ninda@-14.9,21.4;Kalabo Oeste@-14.6,21.95
+az|AO|x|1870-1890|Mavinga@-15.79,20.36;Cangamba@-13.69,19.86;Cazombo@-11.89,22.89;Luena@-11.79,19.91;Dirico@-17.97,20.77;Lóvua@-11.6,23.5;Cuito Cuanavale@-15.16,19.17;Lucusse@-12.53,20.81
