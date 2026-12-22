@@ -5,19 +5,20 @@ import java.io.DataInputStream
 import java.io.FileNotFoundException
 
 /**
- * Formato novo do mapa da História ("PDM2", ver tools/formato2/pack2.py): formas próprias com validade em anos,
- * em vez das províncias de hoje. Chave de compatibilidade: sem o asset "hist2.bin" o app segue no formato atual.
- * Ainda não é usado pelo desenho.
+ * Formato novo do mapa da História (teste, "PDMT", ver tools/formato2/pack-tri.mjs): formas próprias com validade
+ * em anos, em vez das províncias de hoje. Sem o asset "hist2.bin" o app segue no formato atual.
  */
 class Shape2(
-    val y0: Int, val y1: Int, val certainty: Int, val name: String,
-    /** polígonos; cada um com anéis (o primeiro é o contorno, os demais furos) de pares lon, lat em 1/100 de grau */
-    val polygons: List<List<ShortArray>>,
+    val y0: Int, val y1: Int, val certainty: Int, val rgb: FloatArray, val name: String,
+    /** triângulos prontos: pares lon, lat em 1/100 de grau */
+    val triangles: ShortArray,
+    /** anéis do contorno: pares lon, lat em 1/100 de grau */
+    val rings: List<ShortArray>,
 )
 
 object Shapes2 {
     const val ASSET = "hist2.bin"
-    private const val MAGIC = 0x50444D32 // "PDM2"
+    private const val MAGIC = 0x50444D54 // "PDMT"
 
     /** null quando o asset não existe (formato atual) */
     fun load(context: Context): List<Shape2>? {
@@ -26,23 +27,28 @@ object Shapes2 {
         } catch (e: FileNotFoundException) {
             return null
         }
-        return DataInputStream(stream.buffered()).use { read(it) }
+        return DataInputStream(stream.buffered(1 shl 16)).use { read(it) }
     }
 
-    fun read(input: DataInputStream): List<Shape2> {
+    private fun shorts(input: DataInputStream, n: Int): ShortArray {
+        val b = ByteArray(n * 2)
+        input.readFully(b)
+        val out = ShortArray(n)
+        java.nio.ByteBuffer.wrap(b).asShortBuffer().get(out)
+        return out
+    }
+
+    private fun read(input: DataInputStream): List<Shape2> {
         require(input.readInt() == MAGIC) { "$ASSET: cabeçalho inválido" }
         return List(input.readInt()) {
             val y0 = input.readShort().toInt()
             val y1 = input.readShort().toInt()
             val certainty = input.readUnsignedByte()
+            val rgb = FloatArray(3) { input.readUnsignedByte() / 255f }
             val name = ByteArray(input.readUnsignedShort()).also { input.readFully(it) }.toString(Charsets.UTF_8)
-            val polygons = List(input.readUnsignedShort()) {
-                List(input.readUnsignedShort()) {
-                    val values = input.readInt() * 2
-                    ShortArray(values) { input.readShort() }
-                }
-            }
-            Shape2(y0, y1, certainty, name, polygons)
+            val triangles = shorts(input, input.readInt() * 2)
+            val rings = List(input.readInt()) { shorts(input, input.readInt() * 2) }
+            Shape2(y0, y1, certainty, rgb, name, triangles, rings)
         }
     }
 }

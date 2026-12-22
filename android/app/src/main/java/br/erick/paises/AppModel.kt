@@ -1004,7 +1004,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             .map { (c, l) -> l.toSet() to floatArrayOf(((c shr 16) and 0xFF) / 255f, ((c shr 8) and 0xFF) / 255f, (c and 0xFF) / 255f) }
             else emptyList()
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
-            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, mode == Mode.HISTORY && approxYear(year), colorFills, theme)
+            if (mode == Mode.GAME) outline else null, emptySet(), loUnits, mode == Mode.HISTORY && approxYear(year), colorFills, theme,
+            if (mode == Mode.HISTORY) year else null)
     }
 
     // ---------- labels ----------

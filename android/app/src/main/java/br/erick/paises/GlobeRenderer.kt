@@ -37,6 +37,7 @@ class Style(
     val dashed: Boolean = false,        // History tab: borders of this map are approximate in the source and drawn dashed
     val colorFills: List<Pair<Set<Int>, FloatArray>> = emptyList(), // before 1946: units of the historical map filled with a colour (colour by territory / power)
     val theme: Theme = THEMES[0],         // colours of sea, borders and fills
+    val year2: Int? = null,               // History year, for the shapes of the new map format (test)
 )
 
 class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSurfaceView.Renderer {
@@ -101,6 +102,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progFillU = program(VS_FILLU, FS_FILLU)
         fillPalSrc = null; fillPalSnap = -1
         fillVaos.clear(); allVaos.clear()
+        shape2Vaos.clear()
         snapVaos.clear()
         cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
@@ -210,6 +212,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         } else {
             lines(v, vaoBorder, borderCount, texUnit, 0, bc, bw)
         }
+        drawShapes2(v, st, bc, bw)
         // strong outline of the tapped country (game)
         val ol = st.outline
         if (ol !== outlineSrc) {
@@ -288,6 +291,47 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUniform1f(glGetUniformLocation(progFillU, "uAlpha"), alpha)
         glBindVertexArray(all[0])
         glDrawElements(GL_TRIANGLES, all[1], GL_UNSIGNED_INT, 0)
+    }
+
+    // ---------- formato novo (teste) ----------
+    private val shapes2: List<Shape2>? by lazy {
+        runCatching { Shapes2.load(ctx) }.onFailure { android.util.Log.e("Shapes2", "hist2.bin não lido", it) }.getOrNull()
+    }
+    /** forma -> [vao dos triângulos, vao das linhas, nº de segmentos] */
+    private val shape2Vaos = HashMap<Shape2, IntArray>()
+
+    private fun drawShapes2(v: View3D, st: Style, border: FloatArray, width: Float) {
+        val year = st.year2 ?: return
+        val active = shapes2?.filter { year in it.y0..it.y1 } ?: return
+        for (s in active) {
+            val g = shape2Vaos.getOrPut(s) { shape2Vao(s) }
+            glUseProgram(progFill)
+            common(progFill, v)
+            glUniform4f(glGetUniformLocation(progFill, "uColor"), s.rgb[0], s.rgb[1], s.rgb[2], 1f)
+            glBindVertexArray(g[0])
+            glDrawArrays(GL_TRIANGLES, 0, s.triangles.size / 2)
+            // certeza baixa: linha tracejada
+            lines(v, g[1], g[2], texOwner, 1, border, width, if (s.certainty == 2) 0f else 4f * v.density)
+        }
+        glBindVertexArray(0)
+    }
+
+    private fun shape2Vao(s: Shape2): IntArray {
+        val fill = genVao()
+        glBindVertexArray(fill)
+        vbo(shortBuf(s.triangles), s.triangles.size * 2)
+        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 4, 0)
+        glBindVertexArray(0)
+        val segs = ArrayList<Float>()
+        fun add(lon: Short, lat: Short) {
+            val l = Math.toRadians(lon / 100.0); val p = Math.toRadians(lat / 100.0)
+            segs.add((cos(p) * sin(l)).toFloat()); segs.add(sin(p).toFloat()); segs.add((cos(p) * cos(l)).toFloat())
+        }
+        for (r in s.rings) for (i in 0 until r.size / 2 - 1) {
+            add(r[i * 2], r[i * 2 + 1]); add(r[i * 2 + 2], r[i * 2 + 3])
+        }
+        val q = segsOf(segs.toFloatArray())
+        return intArrayOf(fill, lineVao(q), q.n)
     }
 
     private fun useDetail(v: View3D, on: Boolean) {

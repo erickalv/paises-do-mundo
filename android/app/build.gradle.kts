@@ -27,6 +27,7 @@ android {
 
     defaultConfig {
         applicationId = "br.erick.paises"
+        applicationIdSuffix = ".teste" // versão de teste instala ao lado do app normal
         minSdk = 26
         targetSdk = 35
         versionCode = 10000 + buildNumber   // above the local test builds once installed on the phone (up to 9003), so the CI APK installs over them
