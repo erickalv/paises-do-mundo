@@ -1,4 +1,4 @@
-// Harness WebGL2 do piloto: extrai os shaders de GlobeRenderer.kt e desenha o hist2.bin (PDMU, pack-tri.mjs).
+// Harness WebGL2 do piloto: extrai os shaders de GlobeRenderer.kt e desenha o hist2.bin (PDM3, pack-pecas.mjs).
 // node harness.mjs hist2.bin GlobeRenderer.kt PASTA ANO[@lon,lat,raio] ...   (raio em pixels; D = densidade da tela, 2.75 no Xiaomi)
 import fs from "node:fs";
 import { createRequire } from "node:module";
@@ -11,19 +11,31 @@ const PROJ = grab("PROJ");
 const head = "#version 300 es\n";
 const SH = grab("SHAPE2"), S = { VF: head + PROJ + SH + grab("VS_FILL2"), FF: grab("FS_FILL2"), VL: head + PROJ + SH + grab("VS_LINE2"), FL: grab("FS_LINE2") };
 const t0 = performance.now();
-const b = fs.readFileSync(dataPath); let o = 8; if (b.toString("latin1", 0, 4) !== "PDMU") throw new Error("esperava PDMU");
-const u32 = () => { o += 4; return b.readUInt32BE(o - 4); }, i16 = () => { o += 2; return b.readInt16BE(o - 2); }, u8 = () => b[o++];
-const shorts = () => Array.from({ length: u32() * 2 }, i16);
+const b = fs.readFileSync(dataPath); if (b.toString("latin1", 0, 4) !== "PDM3") throw new Error("esperava PDM3");
+let o = 36; const [G, O, NP, NV, NI, NK, NF, NR] = Array.from({ length: 8 }, (_, i) => b.readUInt32LE(4 + i * 4));
+const u8 = n => { o += n; return b.subarray(o - n, o); }, u16 = n => { const l = u8(n), h = u8(n); return Array.from({ length: n }, (_, i) => l[i] | h[i] << 8); }, i16 = n => u16(n).map(v => v << 16 >> 16);
+const u32 = n => { const l = u16(n), h = u16(n); return l.map((v, i) => (v | h[i] << 16) >>> 0); }, passos = n => { const a = Uint8Array.from(u8(n)); for (let i = 1; i < n; i++) a[i] += a[i - 1]; return a; };
+const de = (a, c) => { const r = [0]; for (const v of a) r.push(r[r.length - 1] + v * c); return r; };
 const D = +(process.env.D ?? 2);
-// lados: pontas, distância percorrida (só no tracejado), forma e tipo, como em buildMesh2
-const lados = (v, k, tipo) => { const out = []; let run = 0; for (let i = 0; i < v.length; i += 4) { if (i && (v[i] !== v[i - 2] || v[i + 1] !== v[i - 1])) run = 0;
-  const de = Math.round(run), ate = Math.round(run += Math.hypot((v[i + 2] - v[i]) * Math.cos(v[i + 1] / 100 * Math.PI / 180), v[i + 3] - v[i + 1]));
-  out.push(v[i], v[i + 1], v[i + 2], v[i + 3], tipo === 2 ? de : 0, tipo === 2 ? ate : 0, k, tipo); } return out; };
-const shapes = Array.from({ length: b.readUInt32BE(4) }, () => {
-  const y0 = i16(), y1 = i16(), c = u8(), rgb = [u8() / 255, u8() / 255, u8() / 255], ln = b.readUInt16BE(o); o += 2; const n = b.toString("utf8", o, o + ln); o += ln;
-  const f = shorts(), a = shorts(), l = shorts(); return { y0, y1, c, rgb, n, f, a, l };
-});
+const col = i16(NP), lin = i16(NP), vDe = de(u16(NP), 1), tDe = de(u16(NP), 3), vx = passos(NV), vy = passos(NV), tipo = u8(NV), tri = u16(NI);
+const chaves = Array.from({ length: NK }, () => { const n = b.readUInt16LE(o); o += 2 + n; return b.toString("utf8", o - n, o); });
+const fy0 = i16(NF), fy1 = i16(NF), fc = u8(NF), rgb = [u8(NF), u8(NF), u8(NF)], fk = u16(NF), rDe = de(u16(NF), 1), refs = u32(NR);
+let ult = 0; for (let i = 0; i < NR; i++) refs[i] = ult += refs[i] & 1 ? -((refs[i] + 1) / 2) : refs[i] / 2;
 if (o !== b.length) throw new Error("sobraram bytes");
+const shapes = fy0.map((y0, i) => ({ y0, y1: fy1[i], c: fc[i], n: chaves[fk[i]], rgb: rgb.map(c => c[i] / 255), q: refs.slice(rDe[i], rDe[i + 1]) }));
+// como em Pieces2 (Shapes2.kt): cantos dos triângulos e lados de um tipo
+const cantos = (s, k) => s.q.flatMap(p => { const X = col[p] * G + O, Y = lin[p] * G + O, t = []; for (let i = tDe[p]; i < tDe[p + 1]; i++) { const v = vDe[p] + tri[i]; t.push(X + vx[v], Y + vy[v], k, 0); } return t; });
+const lados = (s, quer) => s.q.flatMap(p => { const X = col[p] * G + O, Y = lin[p] * G + O, out = []; let ini = vDe[p];
+  for (let v = ini; v < vDe[p + 1]; v++) { const fim = tipo[v] & 4, w = fim ? ini : v + 1;
+    if ((tipo[v] & 3) === quer) out.push([X + vx[v], Y + vy[v], X + vx[w], Y + vy[w]]);
+    if (fim) ini = v + 1; } return out; });
+// como em Shape2.looseRuns: a linha cortada pela grade continua na peça vizinha
+const distancias = L => { const n = L.length, a = L.map(l => l[0] + "," + l[1]), c = L.map(l => l[2] + "," + l[3]), out = Array.from({ length: n }, () => [0, 0]), feito = [], segue = [], em = new Map();
+  const pontas = L.map((_, i) => i).filter(i => !i || a[i] !== c[i - 1]); for (const h of pontas) if (!em.has(a[h])) em.set(a[h], h);
+  for (let j = 0; j < n; j++) if (j === n - 1 || a[j + 1] !== c[j]) if (em.has(c[j])) segue[em.get(c[j])] = true;
+  for (const h of [...pontas.filter(h => !segue[h]), ...pontas]) for (let j = h, d = 0; j !== undefined && !feito[j];) { feito[j] = true; out[j][0] = Math.round(d); d += Math.hypot((L[j][2] - L[j][0]) * Math.cos(L[j][1] / 100 * Math.PI / 180), L[j][3] - L[j][1]); out[j][1] = Math.round(d); j = j + 1 < n && a[j + 1] === c[j] ? j + 1 : em.get(c[j]); }
+  return out; };
+const linhas = (s, k) => { const F = lados(s, 1), S = lados(s, 2), R = distancias(S); return [...F.flatMap(l => [...l, 0, 0, k, 0]), ...S.flatMap(l => [...l, 0, 0, k, 1]), ...S.flatMap((l, i) => [...l, ...R[i], k, 2])]; };
 const prep = performance.now() - t0;
 const browser = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 const page = await browser.newPage({ viewport: { width: 900, height: 800 } });
@@ -31,8 +43,8 @@ await page.setContent("<body style='margin:0'><canvas id=c width=900 height=800>
 for (const spec of years) {
   const [ys, cam] = spec.split("@"), y = +ys, [clon, clat, raio] = cam ? cam.split(",").map(Number) : [15, 52, 1150];
   const act = shapes.filter(s => s.y0 <= y && y <= s.y1);
-  const malha = { n: act.length, cor: act.flatMap(s => [...s.rgb.map(c => Math.round(c * 255)), 255]), tri: act.flatMap((s, k) => { const t = []; for (let i = 0; i < s.f.length; i += 2) t.push(s.f[i], s.f[i + 1], k, 0); return t; }),
-    lados: act.flatMap((s, k) => [...lados(s.a, k, 0), ...lados(s.l, k, 1), ...lados(s.l, k, 2)]) };
+  const malha = { n: act.length, cor: act.flatMap(s => [...s.rgb.map(c => Math.round(c * 255)), 255]), tri: act.flatMap(cantos),
+    lados: act.flatMap(linhas) };
   const ms = await page.evaluate(([S, M, clon, clat, raio, D]) => {
     const gl = document.getElementById("c").getContext("webgl2", { antialias: true, depth: true, preserveDrawingBuffer: true });
     const prog = (v, f) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]]) { const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh); if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(sh); gl.attachShader(p, sh); } gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw gl.getProgramInfoLog(p); return p; };

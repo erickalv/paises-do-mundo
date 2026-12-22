@@ -1,0 +1,27 @@
+# nome no mapa|primeiro ano|último ano|líder|cargo|artigo (conferido na ficha do artigo do território)
+República do Rif|1921|1925|Abd el-Krim|Presidente|Abd el-Krim
+República Soviética da China|1931|1934|Mao Tsé-Tung|Presidente do Comitê Executivo Central|Mao Zedong
+Sarawak (protetorado britânico)|1919|1940|Charles Vyner Brooke|Rajá|Charles Vyner Brooke
+Sul da Rússia (Exército Branco)|1919|1919|Anton Denikin|Comandante-chefe|Anton Denikin
+Norte da Rússia (Exército Branco)|1919|1919|Nikolai Tchaikovski|Presidente do governo provisório|Nikolai Tchaikovsky
+Sibéria e Extremo Oriente (Exército Branco)|1919|1919|Aleksandr Koltchak|Governante supremo|Alexander Kolchak
+Governo Provisório do Priamur (Exército Branco)|1921|1921|Spiridon Merkulov|Chefe do governo|Spiridon Merkulov
+República Soviética do Guilão|1920|1920|Ehsanollah Khan Dustdar|Presidente do Conselho de Comissários|Ehsanollah Khan Dustdar
+Governo Popular do Azerbaijão|1945|1945|Ja’far Pishevari|Chefe do governo|Ja'far Pishevari
+República Islâmica do Turquestão Oriental|1933|1933|Khoja Niyaz|Presidente|Khoja Niyaz
+República do Turquestão Oriental (Ili)|1944|1945|Elihan Tore|Presidente|Elihan Tore
+Mengjiang (Mongólia Interior sob o Japão)|1939|1944|Demchugdongrub|Presidente|Demchugdongrub
+Leste de Hebei (governo autônomo sob o Japão)|1935|1936|Yin Ju-keng|Presidente|Yin Ju-keng
+Governo Geral (ocupação alemã)|1939|1944|Hans Frank|Governador-geral|Hans Frank
+Fiume (governo de D’Annunzio)|1919|1919|Gabriele D’Annunzio|Comandante|Gabriele D'Annunzio
+Estado Livre de Fiume|1921|1921|Riccardo Zanella|Presidente|Riccardo Zanella
+Estado Livre de Fiume|1922|1922|Giovanni Giuriati|Presidente|Giovanni Giuriati
+Estado Livre de Fiume|1923|1923|Gaetano Giardino|Governador militar italiano|Gaetano Giardino
+Espanha nacionalista (guerra civil)|1936|1938|Francisco Franco|Chefe de Estado (ditador)|Francisco Franco
+República Espanhola (guerra civil)|1936|1936|Francisco Largo Caballero|Primeiro-ministro|Francisco Largo Caballero
+República Espanhola (guerra civil)|1937|1938|Juan Negrín|Primeiro-ministro|Juan Negrín
+Zona de Operações do Litoral Adriático (administração alemã)|1943|1944|Friedrich Rainer|Alto-comissário|Friedrich Rainer
+Zona de Operações dos Pré-Alpes (administração alemã)|1943|1944|Franz Hofer|Alto-comissário|Franz Hofer
+Sultanato de Hobyo (protetorado italiano)|1919|1924|Ali Yusuf Kenadid|Sultão|Ali Yusuf Kenadid
+Sultanato dos Majeerteen (protetorado italiano)|1919|1926|Osman Mohamoud|Sultão|Osman Mohamoud (king)
+França de Vichy (ocupada pela Alemanha)|1943|1943|Pierre Laval|Chefe do Governo|Pierre Laval

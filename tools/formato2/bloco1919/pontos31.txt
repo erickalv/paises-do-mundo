@@ -1,0 +1,179 @@
+# região|países do GeoNames|facção em 31/dez|anos|cidades (nome@lat,lon quando o GeoNames não resolve)
+# --- Frente oriental: al = ocupação alemã, ur = União Soviética, fi = ocupação finlandesa
+leste|RU,UA,BY,LV,LT,EE,MD|al|1941-1942|Tallinn;Tartu;Narva;Pskov;Luga;Velikiy Novgorod;Staraya Russa;Demyansk;Kholm@57.145,31.178;Rzhev;Vyaz’ma;Sychëvka#Smolensk;Smolensk;Roslavl’;Bryansk;Orël;Mtsensk;Bolkhov;Kursk;Belgorod;Kharkiv;Donets’k#Donetsk;Mariupol’;Taganrog;Simferopol’;Dzhankoy;Tosno;Gatchina;Peterhof@59.88,29.9;Shlissel’burg;Kirishi;Chudovo;Lyuban@59.35,31.23;Shchigry;Oboyan’;Slavyansk@48.85,37.6;Barvinkove;Artemivs’k@48.59,38.0;Horlivka;Balakliya
+leste|RU,UA,BY,LV,LT,EE,MD|al|1941-1943|Pskov;Luga;Velikiy Novgorod;Staraya Russa;Kholm@57.145,31.178;Tallinn;Tartu;Narva;Tosno;Gatchina;Peterhof@59.88,29.9;Chudovo;Riga;Daugavpils;Liepāja;Vilnius;Kaunas;Šiauliai;Minsk;Vitebsk@55.19,30.2;Polatsk;Orsha#Vitebsk;Mahilyow@53.9,30.34;Babruysk;Zhlobin;Rahachow@53.09,30.05;Baranovichi@53.13,26.01;Brest;Hrodna;Pinsk;Mazyr@52.05,29.25;Lida;Slutsk;Novosokol’niki;Ostrov;Opochka;Dno;Rivne#Rivne;Luts’k;L’viv;Ternopil’;Ivano-Frankivs’k;Drohobych;Kovel’;Vinnytsya;Khmel’nyts’kyy;Kamianets@48.68,26.59;Uman’;Kirovohrad;Kryvyi Rih@47.91,33.39;Nikopol’;Mykolayiv#Mykolaiv;Kherson;Simferopol’;Dzhankoy;Yevpatoriya;Yalta#Crimea;Berdychiv;Bila Tserkva;Novohrad-Volyns’kyy;Sarny
+leste|RU,UA,BY,LV,LT,EE,MD|al|1941-1942|Homyel@52.44,30.98;Rechytsa;Kiev;Zhytomyr;Korosten’;Chernihiv;Poltava;Cherkasy;Kremenchuk;Dnipropetrovs’k;Zaporizhzhya;Melitopol’;Sumy;Konotop;Nevel’;Haradok@55.46,29.98;Fastiv;Znamianka@48.71,32.66;Oleshky@46.62,32.72;Kakhovka;Heniches’k;Oleksandriya;Lyudinovo;Belyy@55.83,32.94
+leste|RU,UA,BY,LV,LT,EE,MD|al|1941-1941|Mozhaysk;Maloyaroslavets;Yukhnov@54.74,35.23;Medyn’;Sukhinichi;Zubtsov;Staritsa;Toropets;Andreapol’;Velikiye Luki;Velizh;Kirov@54.08,34.3
+leste|RU,UA,BY,LV,LT,EE,MD|ur|1941-1943|Saint Petersburg;Lomonosov;Tikhvin;Volkhov;Malaya Vishera;Valday;Ostashkov;Torzhok;Tver;Klin;Moscow;Tula;Serpukhov;Kaluga;Kozel’sk;Belëv;Livny;Yelets;Voronezh;Lipetsk;Ryazan’;Tambov;Saratov;Kamyshin;Astrakhan’;Groznyy;Makhachkala;Vladikavkaz;Ordzhonikidze@43.02,44.68;Tuapse;Sochi;Murmansk;Kandalaksha;Belomorsk;Segezha;Vologda;Vytegra;Volokolamsk;Balashov;Borisoglebsk;Sestroretsk@60.1,29.96;Vsevolozhsk@60.02,30.64;Toksovo@60.15,30.52;Lembolovo@60.4,30.3;Pudozh@61.81,36.53;Vytegra@61.0,36.45;Kargopol@61.5,38.95;Belomorsk@64.52,34.78;Segezha@63.74,34.31;Povenets@62.85,34.9;Plesetsk@62.71,40.3;Kalevala@65.2,31.16;Onega@63.9,38.1
+leste|RU,UA,BY,LV,LT,EE,MD|fi|1941-1943|Petrozavodsk;Medvezh’yegorsk;Olonets;Vedlozero@61.57,32.83;Rebola@63.83,30.82
+leste|RU,UA,BY,LV,LT,EE,MD|ur|1941-1941|Volgograd;Rostov-na-Donu;Luhans’k;Izyum;Sevastopol’;Kerch;Feodosiya;Krasnodar;Novorossiysk;Stavropol’;Elista;Maykop;Armavir;Staryy Oskol;Rossosh’@50.198,39.567;Millerovo#Rostov;Sal’sk;Kupiansk@49.71,37.61;Debal’tseve
+leste|RU,UA,BY,LV,LT,EE,MD|al|1942-1942|Rostov-na-Donu;Luhans’k;Izyum;Kupiansk@49.71,37.61;Debal’tseve;Sevastopol’;Kerch;Feodosiya;Krasnodar;Novorossiysk;Stavropol’;Maykop;Armavir;Pyatigorsk;Mineralnye Vody@44.21,43.14;Kislovodsk;Georgiyevsk;Nal’chik;Mozdok;Sal’sk;Morozovsk;Millerovo#Rostov;Rossosh’@50.198,39.567;Ostrogozhsk;Staryy Oskol;Gagarin;Kastornoye@51.83,38.13;Starobil’s’k
+leste|RU,UA,BY,LV,LT,EE,MD|ur|1942-1942|Volgograd;Kalach-na-Donu;Surovikino;Kotel’nikovo;Elista;Tatsinskaya@48.2,41.28;Kantemirovka;Boguchar;Mozhaysk;Maloyaroslavets;Yukhnov@54.74,35.23;Medyn’;Sukhinichi;Kirov@54.08,34.3;Zubtsov;Staritsa;Toropets;Andreapol’;Velikiye Luki;Velizh
+leste|RU,UA,BY,LV,LT,EE,MD|ur|1943-1943|Shlissel’burg;Kirishi;Demyansk;Rzhev;Vyaz’ma;Sychëvka#Smolensk;Smolensk;Roslavl’;Bryansk;Orël;Kursk;Belgorod;Kharkiv;Donets’k#Donetsk;Mariupol’;Taganrog;Rostov-na-Donu;Luhans’k;Izyum;Krasnodar;Novorossiysk;Stavropol’;Volgograd;Elista;Homyel@52.44,30.98;Rechytsa;Kiev;Zhytomyr;Korosten’;Chernihiv;Poltava;Cherkasy;Kremenchuk;Dnipropetrovs’k;Zaporizhzhya;Melitopol’;Sumy;Konotop;Nevel’;Velizh;Haradok@55.46,29.98;Fastiv;Znamianka@48.71,32.66;Oleshky@46.62,32.72;Kakhovka;Heniches’k;Oleksandriya;Velikiye Luki;Toropets;Lyudinovo;Belyy@55.83,32.94
+# --- Polônia ocupada: an = anexada ao Reich, gg = Governo Geral, bi = distrito de Bialystok
+polonia|PL|an|1939-1944|Poznań;Bydgoszcz;Toruń;Gdynia;Grudziądz;Kalisz;Łódź;Włocławek;Płock;Ciechanów;Mława;Pułtusk;Katowice;Bielsko-Biala;Sosnowiec;Żywiec;Chrzanów#Lesser;Olkusz;Oświęcim;Wieluń;Sieradz;Łęczyca;Kutno;Zawiercie;Lubliniec;Leszno#Greater;Gniezno;Konin;Ostrów Wielkopolski;Rybnik;Cieszyn;Ostrołęka@53.2,21.0;Pabianice;Suwałki;Chojnice;Starogard Gdański;Brodnica#Kuj;Kępno;Blachownia@50.86,18.75
+polonia|PL|gg|1939-1944|Warsaw;Radom;Kielce;Kraków;Tarnów;Nowy Sącz;Częstochowa;Radomsko;Piotrków Trybunalski;Tomaszów Mazowiecki;Skierniewice;Łowicz;Sochaczew;Siedlce;Lublin;Zamość;Chełm;Rzeszów;Sanok;Krosno#Sub;Jędrzejów;Miechów;Wyszków;Sokołów Podlaski;Biała Podlaska;Zakopane;Nowy Targ;Bochnia;Myślenice;Legionowo;Biłgoraj;Mielec;Opoczno;Ostrów Mazowiecka;Wołomin
+polonia|PL|bi|1941-1944|Białystok;Łomża;Grajewo;Bielsk Podlaski;Sokółka;Augustów;Zambrów;Hajnówka
+# --- Polônia em 31/dez/1944: ur = libertada (Governo Provisório), al = ainda ocupada
+polonia44|PL|ur|1944-1944|Białystok;Łomża;Siedlce;Lublin;Chełm;Zamość;Rzeszów;Przemyśl;Krosno#Sub;Sanok;Mielec;Sandomierz;Dęblin;Suwałki;Augustów;Wyszków;Mińsk Mazowiecki;Tarnobrzeg;Staszów;Ostrołęka;Wołomin;Otwock;Garwolin;Puławy;Bielsk Podlaski;Grajewo;Dębica;Stalowa Wola;Sokołów Podlaski;Biała Podlaska;Ostrów Mazowiecka
+polonia44|PL|al|1944-1944|Warsaw;Radom;Kielce;Kraków;Tarnów;Jasło;Nowy Sącz;Gorlice;Łódź;Płock;Ciechanów;Pułtusk;Mława;Poznań;Bydgoszcz;Toruń;Katowice;Częstochowa;Busko-Zdrój;Opatów#Swi;Kozienice;Grójec#Mas;Skierniewice;Piotrków Trybunalski;Nowy Dwór Mazowiecki;Maków Mazowiecki;Gdynia;Zakopane
+# --- Guerra Civil Espanhola: n = nacionalistas, r = República
+espanha|ES|n|1936-1938|A Coruña;Vigo;Lugo;Ourense;Pontevedra;León;Zamora;Salamanca#Castille;Valladolid;Burgos;Palencia;Soria;Segovia;Ávila;Logroño;Gasteiz / Vitoria;Pamplona;San Sebastián;Zaragoza;Huesca;Jaca;Calatayud;Cáceres;Plasencia;Mérida;Badajoz;Toledo;Talavera de la Reina;Sevilla;Cádiz;Huelva;Córdoba;Granada;Algeciras;Antequera;Ronda;Oviedo;Palma;Getafe;Sigüenza;Ponferrada;Astorga;Aranda de Duero;Miranda de Ebro;Trujillo;Zafra;Écija;Lucena;Peñarroya-Pueblonuevo;Navalcarnero;Leganés;Montilla;Loja;Tudela;Ibiza@38.91,1.43
+espanha|ES|r|1936-1938|Madrid;Barcelona;Valencia;Alicante;Murcia;Almería;Jaén;Albacete;Cuenca;Guadalajara;Ciudad Real;Tarragona;Girona;Pozoblanco;Andújar;Linares;Mahon@39.89,4.27;Baza;Aranjuez;Tomelloso;Reus;Igualada;Sagunto;Alcalá de Henares;Úbeda;Guadix;Lorca;Cartagena;Elche;Gandia;Requena;Tarancón;Valdepeñas;Puertollano;Almadén;Manresa;Vic;Figueres;Alcázar de San Juan;Almansa;Hellín;Colmenar Viejo;Martos
+espanha|ES|r|1936-1936|Málaga;Marbella;Motril;Bilbao;Santander;Gijón;Avilés;Torrelavega;Eibar;Reinosa;Gernika-Lumo;Laredo;Llanes;Langreo@43.3,-5.69;Mieres#Astu
+espanha|ES|n|1937-1938|Málaga;Marbella;Motril;Bilbao;Santander;Gijón;Avilés;Torrelavega;Eibar;Reinosa;Gernika-Lumo;Laredo;Llanes;Langreo@43.3,-5.69;Mieres#Astu
+espanha|ES|r|1936-1937|Lleida;Castelló de la Plana;Vinaròs;Caspe;Alcañiz;Tortosa;Tremp;Morella;Castuera;Don Benito;Barbastro;Balaguer;Sariñena;Monzón;Montalbán;Vielha
+espanha|ES|n|1938-1938|Lleida;Castelló de la Plana;Vinaròs;Caspe;Alcañiz;Tortosa;Tremp;Morella;Castuera;Don Benito;Barbastro;Balaguer;Sariñena;Monzón;Montalbán;Teruel;Vielha
+espanha|ES|n|1936-1936|Teruel
+espanha|ES|r|1937-1937|Teruel
+# --- Turquia: gr = Grécia, al = Constantinopla e Estreitos (Aliados), fr = França (Cilícia), it = Itália, tu = governos turcos
+turquia|TR|gr|1919-1921|İzmir;Manisa;Aydın;Menemen;Odemis@38.23,27.97;Tire;Ayvalık;Bergama;Akhisar@38.92,27.84
+turquia|TR|gr|1920-1921|Bursa;Balıkesir;Uşak;Alaşehir;Bandırma;Edirne;Tekirdağ;Kırklareli;Salihli;Nazilli;Gemlik;Mudanya;Çorlu;İnegöl;Gediz;Edremit#Balikesir
+turquia|TR|gr|1921-1921|Eskişehir;Kütahya;Afyonkarahisar;Bilecik;Dinar@38.07,30.16
+turquia|TR|tu|1919-1920|Eskişehir;Kütahya;Afyonkarahisar;Bilecik;Dinar@38.07,30.16
+turquia|TR|al|1919-1922|İstanbul;Çanakkale;Gelibolu;Şile;Çatalca
+turquia|TR|al|1920-1920|İzmit
+turquia|TR|tu|1921-1922|İzmit
+turquia|TR|tu|1919-1919|İzmit;Bursa;Balıkesir;Uşak;Alaşehir;Bandırma;Edirne;Tekirdağ;Kırklareli;Salihli;Nazilli;Gemlik;Mudanya;Çorlu;İnegöl;Gediz;Edremit#Balikesir
+turquia|TR|tu|1922-1922|İzmir;Manisa;Aydın;Bursa;Balıkesir;Uşak;Bandırma;Edirne;Tekirdağ;Kırklareli;Çorlu;Edremit#Balikesir;Ayvalık
+turquia|TR|fr|1919-1921|Adana;Mersin@36.8,34.63;Tarsus;Osmaniye;Dörtyol;Ceyhan
+turquia|TR|fr|1919-1919|Gaziantep;Kahramanmaraş;Şanlıurfa;Kozan;Kilis;Pozantı
+turquia|TR|fr|1920-1920|Gaziantep;Kilis
+turquia|TR|tu|1920-1922|Kahramanmaraş;Şanlıurfa;Kozan;Pozantı
+turquia|TR|tu|1921-1922|Gaziantep;Kilis
+turquia|TR|tu|1922-1922|Adana;Mersin@36.8,34.63;Tarsus;Osmaniye
+turquia|TR|it|1919-1920|Antalya;Marmaris;Bodrum;Fethiye;Kuşadası;Milas
+turquia|TR|tu|1921-1922|Antalya;Marmaris;Bodrum;Fethiye;Milas
+turquia|TR|tu|1919-1922|Ankara;Konya;Sivas;Erzurum;Denizli;Muğla;Isparta;Kayseri;Malatya;Diyarbakır;Samsun;Trabzon;Mardin;Siirt;Bitlis;Van;Erzincan;Niğde;Akşehir;Kastamonu;Zonguldak;Adapazarı;Bolu;Kırşehir;Yozgat;Çorum;Karaman;Burdur;Elazığ;Adıyaman;Tokat;Sinop;Giresun;Silifke;Mut;Elbistan;Alanya;Viranşehir;Siverek;Ereğli#Konya;Düzce;Beypazarı;Emirdağ;Polatlı
+# --- Rússia em 31/dez/1919: ve = Rússia Soviética, su = Sul (Denikin), no = Norte (Miller), si = Sibéria e Extremo Oriente (brancos), po = Polônia
+russia19|RU,UA,BY,KZ,UZ,TM,KG,TJ,LV,LT|ve|1919-1919|Saint Petersburg;Moscow;Kiev;Kharkiv;Poltava;Dnipropetrovs’k;Luhans’k;Donets’k#Donetsk;Voronezh;Kursk;Orël;Tambov;Saratov;Astrakhan’#Astrakhan;Kamyshin;Samara;Ufa;Orenburg;Yekaterinburg;Chelyabinsk;Omsk;Tomsk;Novosibirsk;Barnaul;Semey;Petropavlovsk@54.87,69.15;Kostanay;Tashkent;Samarcanda@39.65,66.96;Aktyubinsk@50.28,57.21;Kyzylorda;Ashgabat;Oral;Vologda;Kirov#Kirov;Perm;Kotlas;Velikiy Ustyug;Homyel@52.44,30.98;Mahilyow@53.9,30.34;Vitebsk@55.19,30.2;Smolensk;Zhytomyr;Chernihiv;Almaty;Bishkek;Shenkursk;Petrozavodsk;Onega;Tyumen;Tobolsk;Surgut#Khanty;Syktyvkar;Khanty-Mansiysk;Aral;Mary;Yakutsk;Daugavpils;Rēzekne;Pskov;Chernyakhiv@50.45,28.67;Kremenchuk;Sumy;Penza;Balashov;Pavlodar;Astana;Karagandy;Kokshetau;Taraz;Shymkent;Fergana;Kizilyurt@50.0,53.0
+russia19|RU,UA,BY,KZ,UZ,TM,KG,TJ,LV,LT|su|1919-1919|Rostov-na-Donu;Novocherkassk;Taganrog;Volgograd;Krasnodar;Novorossiysk;Stavropol’;Vladikavkaz;Groznyy;Makhachkala;Derbent;Simferopol’;Sevastopol’;Kherson;Odessa;Mykolayiv#Mykolaiv;Melitopol’;Mariupol’;Elista;Kerch;Sal’sk;Sochi;Uman’;Vinnytsya;Kirovohrad;Türkmenbaşy;Kryvyi Rih@47.91,33.39;Balta;Kotel’nikovo;Kizlyar#Dagestan;Zaporizhzhya
+russia19|RU,UA,BY,KZ,UZ,TM,KG,TJ,LV,LT|no|1919-1919|Arkhangel’sk;Murmansk;Kem’;Mezen’;Pinega;Severodvinsk;Kandalaksha;Belomorsk;Kholmogory;Naryan-Mar;Vorkuta
+russia19|RU,UA,BY,KZ,UZ,TM,KG,TJ,LV,LT|si|1919-1919|Krasnoyarsk;Achinsk;Kansk;Irkutsk;Bratsk;Chita;Ulan-Ude;Sretensk;Vladivostok;Khabarovsk;Blagoveshchensk#Amur;Nikolayevsk-on-Amure;Magadan;Petropavlovsk-Kamchatsky;Anadyr;Yeniseysk;Taishet@55.94,98.0;Norilsk;Kyakhta;Bodaybo;Komsomolsk-on-Amur;Tynda;Okhotsk;Ayagoz;Ucharal@46.17,80.94;Zaysan;Turukhansk@65.8,87.96;Tura@64.28,100.2
+russia19|RU,UA,BY,KZ,UZ,TM,KG,TJ,LV,LT|po|1919-1919|L’viv;Ternopil’;Ivano-Frankivs’k;Kovel’;Rivne#Rivne;Luts’k;Dubno;Kamianets@48.68,26.59;Khmel’nyts’kyy;Minsk;Vilnius;Babruysk;Slutsk;Baranovichi@53.13,26.01;Pinsk;Hrodna;Brest;Lida;Borisov@54.23,28.5;Lyepyel’@54.88,28.7;Hlybokaye;Maladzyechna;Polatsk@55.4,28.4;Novohrad-Volyns’kyy;Starokostyantyniv
+# --- Extremo Oriente 1921: pr = governo do Priamur (brancos), fe = República do Extremo Oriente
+priamur|RU|pr|1921-1921|Vladivostok;Ussuriysk;Spassk-Dal’niy;Khabarovsk;Dal’nerechensk;Nakhodka;Bikin;Volochayevka Vtoraya
+priamur|RU|fe|1921-1921|Chita;Blagoveshchensk#Amur;Ulan-Ude;Nikolayevsk-on-Amure;Svobodnyy#Amur;Belogorsk#Amur;Sretensk;Komsomolsk-on-Amur;Tynda;Arkhara;Obluchye@49.0,131.05;Birobidzhan;Sovetskaya Gavan’
+# --- Manchúria em 31/dez/1931 e Rehe em 1932
+manchuria|CN|jp|1931-1931|Shenyang;Changchun#Jilin;Jilin;Siping#Jilin;Yingkou;Dandong;Liaoyang#Liaoning;Anshan#Liaoning;Fushun;Qiqihar;Tieling#Liaoning;Liaoyuan#Jilin;Dunhua;Haicheng#Liaoning;Xinmin#Liaoning
+manchuria|CN|cn|1931-1931|Harbin;Jinzhou@41.108,121.142;Mudanjiang;Jiamusi;Heihe#Heil;Hailar;Manzhouli;Suihua;Yilan;Chaoyang@41.57,120.459;Chifeng#Inner;Chengde;Tongliao;Fuxin@42.016,121.659;Yichun#Heil;Beipiao;Bei’an@48.267,126.6;Shuangyashan;Hegang;Jixi;Shangzhi
+rehe|CN|re|1932-1932|Chengde;Chifeng#Inner;Lingyuan#Liaoning;Chaoyang@41.57,120.459;Pingquan;Beipiao;Fuxin@42.016,121.659;Kailu@43.6,121.3;Pingzhuang;Xinglong#Hebei;Kaitong@44.0,119.4
+rehe|CN|mk|1932-1932|Jinzhou@41.108,121.142;Shenyang;Tongliao;Xinmin#Liaoning;Panshan;Siping#Jilin;Baicheng#Jilin;Ulanhot;Qiqihar;Hailar;Changchun#Jilin;Huludao;Taonan@45.33,122.78;Shuangliao@43.5,123.5;Holin Gol@45.5,119.6
+# --- China: jp = ocupação japonesa, mj = Mengjiang (Mongólia Interior sob o Japão), hd = Conselho do leste de Hebei, pc = comunistas, cn = governo nacionalista
+china|CN|cn|1933-1945|Chongqing;Chengdu;Guiyang@26.58,106.72;Kunming;Xi’an@34.26,108.93;Lanzhou;Xining;Yinchuan;Hanzhong;Ankang;Enshi;Yulin#Shaanxi;Xiangyang@32.04,112.14;Nanyang#Henan;Changde@29.05,111.68;Huaihua;Baise@23.9,106.62;Nanping@26.65,118.17;Ganzhou@25.85,114.93;Ji’an#Jiangxi;Shaoguan;Meizhou@24.3,116.11;Longyan;Guangyuan;Quanzhou@24.91,118.59;Fuyang#Anhui;Lishui@28.46,119.91;Pingliang;Tianshui;Zunyi;Yibin;Luzhou@28.89,105.43;Dali@25.58,100.21;Baoshan@25.11,99.17;Lijiang@26.87,100.22;Xichang@27.9,102.26;Kangding;Garzê@31.62,100.0;Golmud;Wuwei;Zhangye;Jiuquan;Zigong;Bazhong@31.86,106.75;Shiyan@32.65,110.78;Baoji;Yushu@33.0,97.0;Ordos@39.6,109.8;Linhe@40.75,107.4
+china|CN|cn|1933-1936|Beijing;Tianjin;Baoding@38.85,115.49;Shijiazhuang@38.04,114.48;Taiyuan@37.87,112.56;Datong@40.09,113.29;Zhangjiakou;Hohhot;Baotou;Jinan@36.67,117.0;Shanghai;Suzhou#Jiangsu;Nanjing@32.06,118.78;Hangzhou;Wuhu@31.34,118.37;Xingtai@37.06,114.49;Handan;Anyang@36.1,114.33;Cangzhou;Dezhou@37.45,116.31;Yangzhou@32.4,119.44;Changzhou@31.77,119.95;Jiaxing;Huzhou;Tai’an@36.19,117.12
+china|CN|hd|1935-1936|Tangshan@39.63,118.18;Qinhuangdao;Tongzhou@39.91,116.66;Zunhua@40.19,117.97;Luanxian@39.74,118.7
+china|CN|cn|1933-1934|Tangshan@39.63,118.18;Qinhuangdao;Tongzhou@39.91,116.66;Zunhua@40.19,117.97;Luanxian@39.74,118.7
+china|CN|jp|1937-1944|Beijing;Tianjin;Baoding@38.85,115.49;Shijiazhuang@38.04,114.48;Taiyuan@37.87,112.56;Jinan@36.67,117.0;Shanghai;Suzhou#Jiangsu;Nanjing@32.06,118.78;Hangzhou;Wuhu@31.34,118.37;Xingtai@37.06,114.49;Handan;Anyang@36.1,114.33;Cangzhou;Dezhou@37.45,116.31;Yangzhou@32.4,119.44;Changzhou@31.77,119.95;Jiaxing;Huzhou;Tai’an@36.19,117.12;Tangshan@39.63,118.18;Qinhuangdao;Tongzhou@39.91,116.66;Zunhua@40.19,117.97;Luanxian@39.74,118.7;Yangquan
+china|CN|mj|1937-1944|Zhangjiakou;Datong@40.09,113.29;Hohhot;Baotou;Ulanqab@41.03,113.1;Xilinhot@43.95,116.08;Duolun@42.18,116.48
+china|CN|cn|1933-1937|Qingdao;Yantai@37.48,121.44;Weihai;Weifang;Jining#Shandong;Xuzhou@34.27,117.18;Bengbu;Kaifeng;Linfen;Yuncheng@35.02,110.99;Hefei;Anqing;Jiujiang@29.7,116.0;Wuhan;Xinyang@32.12,114.07;Xiaogan;Yueyang@29.37,113.09;Guangzhou;Foshan@23.03,113.13;Xiamen;Huangshi@30.25,115.05;Shangqiu;Nantong@32.03,120.87;Linyi@35.06,118.34;Zaozhuang;Xinxiang@35.31,113.87;Jiangmen;Luohe@33.57,114.04;Zhengzhou;Luoyang@34.68,112.45
+china|CN|jp|1938-1944|Qingdao;Yantai@37.48,121.44;Weihai;Weifang;Jining#Shandong;Xuzhou@34.27,117.18;Bengbu;Kaifeng;Linfen;Yuncheng@35.02,110.99;Hefei;Anqing;Jiujiang@29.7,116.0;Wuhan;Xinyang@32.12,114.07;Xiaogan;Yueyang@29.37,113.09;Guangzhou;Foshan@23.03,113.13;Xiamen;Huangshi@30.25,115.05;Shangqiu;Nantong@32.03,120.87;Zaozhuang;Xinxiang@35.31,113.87
+china|CN|cn|1933-1938|Nanchang;Lianyungang@34.6,119.17;Huai’an@33.5,119.13;Haikou@20.05,110.34;Shantou;Nanning;Changzhi@36.18,113.1;Sanya;Yancheng@33.36,120.16;Chaozhou;Qinzhou
+china|CN|jp|1939-1944|Nanchang;Lianyungang@34.6,119.17;Huai’an@33.5,119.13;Haikou@20.05,110.34;Shantou;Changzhi@36.18,113.1;Sanya;Chaozhou;Yancheng@33.36,120.16
+china|CN|jp|1939-1939|Nanning;Qinzhou
+china|CN|cn|1940-1943|Nanning;Qinzhou
+china|CN|cn|1933-1939|Yichang;Jingmen@31.03,112.2
+china|CN|jp|1940-1944|Yichang;Jingmen@31.03,112.2
+china|CN|cn|1933-1940|Ningbo;Shaoxing
+china|CN|jp|1941-1944|Ningbo;Shaoxing
+china|CN|cn|1933-1941|Jinhua@29.11,119.64;Tengchong@25.02,98.49;Longling@24.59,98.69
+china|CN|jp|1942-1944|Jinhua@29.11,119.64
+china|CN|jp|1942-1943|Tengchong@25.02,98.49;Longling@24.59,98.69
+china|CN|cn|1944-1944|Tengchong@25.02,98.49;Longling@24.59,98.69
+china|CN|cn|1933-1942|Zhanjiang
+china|CN|jp|1943-1944|Zhanjiang
+china|CN|cn|1938-1943|Zhengzhou;Luoyang@34.68,112.45;Luohe@33.57,114.04
+china|CN|cn|1933-1943|Xuchang;Changsha@28.2,112.97;Hengyang;Shaoyang@27.24,111.47;Guilin@25.28,110.29;Liuzhou;Wuzhou;Fuzhou#Fujian;Wenzhou;Zhumadian;Xiangtan;Yulin Guangxi@22.63,110.15;Hechi@24.69,108.08
+china|CN|jp|1944-1944|Zhengzhou;Luoyang@34.68,112.45;Luohe@33.57,114.04;Xuchang;Changsha@28.2,112.97;Hengyang;Shaoyang@27.24,111.47;Guilin@25.28,110.29;Liuzhou;Wuzhou;Fuzhou#Fujian;Wenzhou;Zhumadian;Xiangtan;Nanning;Yulin Guangxi@22.63,110.15
+china|CN|pc|1935-1945|Zichang@37.14,109.67;Zhidan@36.82,108.77;Wuqi@36.93,108.18
+china|CN|pc|1936-1945|Yan’an@36.6,109.49;Huanxian@36.57,107.31;Yanchuan@36.88,110.19;Ansai@36.86,109.33;Qingyang@36.0,107.88
+china|CN|cn|1933-1935|Yan’an@36.6,109.49;Huanxian@36.57,107.31;Qingyang@36.0,107.88
+china|CN|cn|1933-1934|Zichang@37.14,109.67;Zhidan@36.82,108.77
+china|CN|cn|1935-1945|Luochuan@35.76,109.43;Dingbian@37.59,107.59;Tongchuan@35.08,109.08;Guyuan;Suide@37.5,110.26
+china|CN|cn|1945-1945|Jinzhou@41.108,121.142;Shanhaiguan@40.0,119.75;Huludao@40.72,120.84;Nanjing@32.06,118.78;Shanghai;Beijing;Tianjin;Baoding@38.85,115.49;Shijiazhuang@38.04,114.48;Taiyuan@37.87,112.56;Datong@40.09,113.29;Hohhot;Baotou;Jinan@36.67,117.0;Hangzhou;Wuhu@31.34,118.37;Anyang@36.1,114.33;Tangshan@39.63,118.18;Qinhuangdao;Yangzhou@32.4,119.44;Suzhou#Jiangsu;Qingdao;Weifang;Xuzhou@34.27,117.18;Bengbu;Kaifeng;Linfen;Yuncheng@35.02,110.99;Hefei;Anqing;Jiujiang@29.7,116.0;Wuhan;Xinyang@32.12,114.07;Yueyang@29.37,113.09;Guangzhou;Xiamen;Shangqiu;Nantong@32.03,120.87;Xinxiang@35.31,113.87;Nanchang;Lianyungang@34.6,119.17;Haikou@20.05,110.34;Shantou;Nanning;Yichang;Ningbo;Jinhua@29.11,119.64;Zhanjiang;Zhengzhou;Luoyang@34.68,112.45;Xuchang;Changsha@28.2,112.97;Hengyang;Shaoyang@27.24,111.47;Guilin@25.28,110.29;Liuzhou;Wuzhou;Fuzhou#Fujian;Wenzhou;Zhumadian;Yancheng@33.36,120.16;Tai’an@36.19,117.12;Jining#Shandong
+china|CN|pc|1945-1945|Zhangjiakou;Chengde;Chifeng@42.27,118.96;Handan;Xingtai@37.06,114.49;Changzhi@36.18,113.1;Jincheng@35.5,112.83;Yantai@37.48,121.44;Weihai;Linyi@35.06,118.34;Heze;Huai’an@33.5,119.13;Liaocheng;Ulanqab@41.03,113.1;Fuping@38.85,114.2;Laiyang@36.98,120.71
+# --- Sovietes chineses, 1931-1934
+soviete|CN|pc|1931-1933|Ruijin@25.88,116.03;Xingguo@26.33,115.36;Ningdu@26.47,116.01;Yudu@25.95,115.41;Huichang@25.6,115.79;Shicheng@26.33,116.34;Changting@25.83,116.36;Guangchang@26.84,116.33
+soviete|CN|pc|1932-1933|Jianning@26.83,116.84;Ninghua@26.26,116.65
+soviete|CN|cn|1931-1931|Jianning@26.83,116.84;Ninghua@26.26,116.65
+soviete|CN|cn|1931-1934|Ganzhou@25.85,114.93;Nanchang;Ji’an#Jiangxi;Fuzhou@27.95,116.35;Nanfeng@27.21,116.53;Longyan;Meizhou@24.3,116.11;Shaoguan;Sanming;Nanping@26.65,118.17;Yongfeng@27.32,115.44;Taihe@26.79,114.91;Nankang@25.66,114.76;Xinfeng@25.39,114.92;Xunwu@24.95,115.65;Shaowu;Zhangzhou
+soviete|CN|pc|1931-1931|Xinxian@31.64,114.88;Jinzhai@31.73,115.93;Huang’an@31.29,114.62
+soviete|CN|cn|1932-1934|Xinxian@31.64,114.88;Jinzhai@31.73,115.93;Huang’an@31.29,114.62
+soviete|CN|cn|1931-1934|Xinyang@32.12,114.07;Wuhan;Lu’an;Huanggang@30.45,114.87;Macheng@31.18,115.02;Huangchuan@32.13,115.05
+soviete|CN|pc|1933-1934|Tongjiang@31.91,107.24;Nanjiang@32.35,106.83;Bazhong@31.86,106.75
+soviete|CN|cn|1931-1932|Tongjiang@31.91,107.24;Nanjiang@32.35,106.83;Bazhong@31.86,106.75
+soviete|CN|cn|1931-1934|Guangyuan;Hanzhong;Dazhou@31.22,107.5;Nanchong;Langzhong;Ankang;Wanyuan@32.07,108.03;Chengdu;Chongqing;Xi’an@34.26,108.93
+# --- Norte da África
+cirenaica|LY|al|1941-1942|Benghazi;Tobruk;Darnah;Al Marj;Al Baydā’;Jalu@29.04,21.55;Al Jaghbūb;Al Jawf
+cirenaica|LY|ei|1941-1941|Az Zuwaytīnah;Al ‘Uqaylah@30.26,19.2;Marsa al Brega@30.41,19.58;Sirte@31.2,16.59;Nawfaliyah@30.78,17.83
+cirenaica|LY|al|1942-1942|Az Zuwaytīnah;Al ‘Uqaylah@30.26,19.2;Marsa al Brega@30.41,19.58;Sirte@31.2,16.59;Nawfaliyah@30.78,17.83
+cirenaica|LY|ei|1941-1942|Hūn;Sabhā;Mişrātah;Tripoli;Buwayrat@31.41,15.73;Bani Walid@31.75,13.99
+tunisia|TN|ei|1942-1942|Tunis;Bizerte;Sousse;Sfax;Gabès;Kairouan;Mahdia;Nabeul;Zaghouan;Mateur;Tozeur@33.92,8.13;Medenine;Tataouine;Ben Gardane@33.14,11.22;Pont du Fahs@36.37,9.9
+tunisia|TN|al|1942-1942|Medjez el Bab@36.65,9.61;El Kef@36.17,8.7;Tabarka;Béja;Gafsa;Kasserine;Sidi Bouzid;Siliana;Jendouba;Maktar@35.86,9.2;Sbeitla@35.23,9.13
+etiopia|ET|it|1935-1935|Ādwa@14.17,38.9;Āksum;Ādīgrat;Mek’elē;Inda Silasē;Gerlogubi@6.88,45.05;Werder@6.97,45.34;Gorrahei@6.6,44.27
+etiopia|ET|et|1935-1935|Gonder@12.6,37.47;Dese;Weldiya@11.83,39.6;Addis Ababa;Korem@12.51,39.52;Jijiga@9.35,42.8;Degeh Bur@8.22,43.56;Debark’;Lalibela;Mekane Selam@10.75,38.75;Sekota@12.63,39.04;Gode@5.95,43.55;Dire Dawa;Harar;Negele@5.33,39.57;Goba;K’ebrī Dehar@6.74,44.27;Abīy Ādī@13.62,39.0;Mille@11.42,40.77
+# --- Sudeste Asiático e Pacífico: jp = Japão, al = Aliados
+birmania|MM|al|1944-1944|Myitkyina;Bhamo;Mogaung@25.3,96.94;Katha@24.18,96.33;Putao@27.33,97.42;Kalewa@23.2,94.3;Mawlaik;Hakha;Tiddim@23.37,93.66;Falam@22.91,93.68;Hkamti@26.0,95.7;Maungdaw@20.82,92.37;Indaw@24.22,96.14
+birmania|MM|jp|1944-1944|Mandalay;Shwebo;Lashio;Monywa;Meiktila;Magway;Rangoon@16.8,96.15;Sittwe;Pakokku;Taungoo;Pyay;Kengtung@21.29,99.6;Taunggyi;Mawlamyine;Pathein;Dawei@14.08,98.2;Myeik;Hsipaw@22.62,97.3;Yenangyaung;Loikaw;Thandwe@18.46,94.37;Kutkai@23.46,97.94;Mogok
+novaguine|PG|jp|1942-1942|Lae;Salamaua@-7.04,147.04;Madang;Wewak;Buna@-8.68,148.4;Rabaul;Kavieng;Kieta@-6.2,155.6;Buka@-5.42,154.67;Kimbe;Vanimo;Aitape;Finschhafen;Lorengau;Kandrian
+novaguine|PG|al|1942-1945|Port Moresby;Kokoda;Wau;Alotau;Daru;Mount Hagen;Goroka;Kiunga;Popondetta;Kerema;Tari@-5.85,142.95;Bulolo;Samarai
+novaguine|PG|al|1943-1945|Lae;Salamaua@-7.04,147.04;Buna@-8.68,148.4;Finschhafen
+novaguine|PG|jp|1943-1943|Madang;Wewak;Aitape;Vanimo;Rabaul;Kavieng;Kieta@-6.2,155.6;Buka@-5.42,154.67;Kimbe;Lorengau;Angoram@-4.06,144.07
+novaguine|PG|al|1944-1945|Madang;Aitape;Vanimo;Lorengau;Kimbe;Kandrian;Kainantu
+novaguine|PG|jp|1944-1944|Wewak;Maprik@-3.63,143.05;Rabaul;Kavieng;Kieta@-6.2,155.6;Buka@-5.42,154.67;Angoram@-4.06,144.07;Namatanai@-3.67,152.44;Kokopo
+novaguineh|ID|al|1942-1944|Merauke@-8.49,140.4;Tanahmerah@-6.1,140.3;Okaba@-8.1,139.7;Asmat@-5.54,138.13
+novaguineh|ID|al|1944-1944|Jayapura@-2.53,140.7;Biak@-1.18,136.08;Sarmi@-1.86,138.75;Sentani@-2.57,140.5;Sansapor@-0.5,132.08;Morotai@2.05,128.3
+novaguineh|ID|jp|1942-1943|Jayapura@-2.53,140.7;Biak@-1.18,136.08;Sarmi@-1.86,138.75;Sentani@-2.57,140.5;Sansapor@-0.5,132.08;Morotai@2.05,128.3
+novaguineh|ID|jp|1942-1944|Sorong@-0.88,131.25;Manokwari@-0.86,134.08;Fakfak@-2.92,132.3;Nabire@-3.37,135.48;Serui@-1.88,136.24;Kaimana@-3.66,133.77;Timika@-4.55,136.89;Tual@-5.63,132.75;Dobo@-5.76,134.23;Wamena@-4.1,138.95
+filipinas|PH|jp|1941-1941|Vigan;Laoag;Aparri;Baguio;Dagupan;Cabanatuan@15.49,120.97;Tarlac@15.48,120.59;Legaspi;Naga#Bicol;Lucena@13.93,121.62;Davao;Jolo;Tuguegarao@17.61,121.73;Sorsogon;Atimonan
+filipinas|PH|eu|1941-1941|Manila;San Fernando@15.03,120.69;Balanga;Cebu City;Iloilo;Bacolod City;Tacloban@11.24,125.0;Cagayan de Oro;Cotabato;Zamboanga;Puerto Princesa;Batangas;Calapan;Dumaguete;Tagbilaran City;Surigao;Butuan;Dipolog;Roxas City;Catbalogan;Iligan City;Malolos;Olongapo;Romblon;Masbate;Antipolo@14.63,121.12;General Santos@6.11,125.17
+filipinas|PH|eu|1944-1944|Tacloban@11.24,125.0;Ormoc;Catbalogan;Maasin@10.13,124.84;San Jose@12.35,121.07;Borongan;Guiuan;Mamburao@13.22,120.6
+filipinas|PH|jp|1944-1944|Manila;Vigan;Laoag;Aparri;Baguio;Dagupan;Legaspi;Naga#Bicol;Lucena@13.93,121.62;Davao;Cebu City;Iloilo;Bacolod City;Cagayan de Oro;Cotabato;Zamboanga;Puerto Princesa;Batangas;Dumaguete;Tagbilaran City;Surigao;Butuan;Roxas City;Masbate;Sorsogon;Romblon;Coron;Calapan
+malaia41|MY,SG|jp|1941-1941|Kota Bharu;Alor Setar;George Town;Ipoh;Kuala Terengganu;Kuantan;Kangar;Taiping;Sungai Petani;Kuala Lipis;Gua Musang
+malaia41|MY,SG|al|1941-1941|Kuala Lumpur;Singapore;Malacca;Johor Bahru;Seremban;Klang;Batu Pahat;Muar;Temerloh@3.45,102.42;Mersing;Teluk Intan;Kampar;Segamat
+vietna45|VN|vm|1945-1945|Hanoi;Haiphong;Vinh;Huế;Ðà Nẵng@16.07,108.22;Quy Nhơn@13.78,109.22;Thanh Hóa@19.8,105.77;Nam Định@20.43,106.17;Lạng Sơn@21.85,106.76;Cao Bằng@22.67,106.26;Lào Cai;Thái Nguyên@21.59,105.85;Quảng Ngãi;Tuy Hòa;Hòa Bình;Sơn La;Yên Bái;Đồng Hới@17.48,106.6;Pleiku;Kon Tum;Hà Giang@22.82,104.98;Cà Mau;Lai Châu@22.07,103.15
+vietna45|VN|fr|1945-1945|Ho Chi Minh City;Mỹ Tho@10.36,106.36;Cần Thơ;Nha Trang;Buôn Ma Thuột;Phan Thiết;Biên Hòa;Tây Ninh;Vĩnh Long;Long Xuyên;Phan Rang-Tháp Chàm;Bến Tre;Tân An;Thủ Dầu Một
+# --- Europa 1944
+iugoslavia44|RS,HR,BA,SI,ME,MK,XK|pa|1944-1944|Belgrade;Novi Sad;Niš;Skopje;Podgorica;Cetinje;Split;Šibenik;Knin;Zadar;Dubrovnik;Priština;Kragujevac;Subotica;Kraljevo;Bitola;Sremska Mitrovica@44.9,19.75;Užice;Trebinje;Tuzla;Livno;Glamoč;Imotski;Metković@43.05,17.65;Šid@45.0,19.9
+iugoslavia44|RS,HR,BA,SI,ME,MK,XK|ei|1944-1944|Zagreb;Sarajevo;Banja Luka;Mostar;Karlovac;Slavonski Brod;Vinkovci;Vukovar;Bihać;Zenica;Doboj;Sisak;Bjelovar;Varaždin;Gospić;Rijeka;Ogulin;Travnik;Višegrad;Osijek;Brčko;Bijeljina;Virovitica;Nova Gradiška;Senj;Prijedor;Koprivnica
+hungria44|HU|ur|1944-1944|Debrecen;Szeged;Miskolc;Nyíregyháza;Kecskemét;Pécs;Kaposvár;Szolnok;Eger;Székesfehérvár;Esztergom;Baja;Békéscsaba;Hódmezővásárhely;Gyöngyös;Salgótarján;Dunaújváros;Szekszárd;Siófok;Hatvan;Gödöllő;Sátoraljaújhely;Balassagyarmat;Vác
+hungria44|HU|al|1944-1944|Budapest;Győr;Sopron;Szombathely;Veszprém;Zalaegerszeg;Nagykanizsa;Pápa;Komárom;Tatabánya;Keszthely;Ajka;Mosonmagyaróvár;Marcali;Nagyatád;Csurgó
+eslovaquia44|SK|ur|1944-1944|Michalovce;Humenné;Medzilaborce;Svidník;Trebišov;Snina;Levice;Vranov nad Topľou@48.88,21.68;Šahy;Stropkov;Kráľovský Chlmec@48.42,21.98
+eslovaquia44|SK|al|1944-1944|Bratislava;Košice;Prešov;Bardejov;Banská Bystrica;Zvolen;Žilina;Poprad;Nitra;Trenčín;Lučenec;Rožňava;Nové Zámky;Martin;Komárno;Ružomberok;Spišská Nová Ves;Rimavská Sobota
+franca44|FR|al|1944-1944|Colmar;Guebwiller;Neuf-Brisach@48.02,7.53;Lorient;Saint-Nazaire@47.28,-2.2;La Rochelle;Royan;Dunkerque;Ensisheim;Munster@48.04,7.14;Quiberon;Guérande;Erstein@48.33,7.68;Pornic
+franca44|FR|fr|1944-1944|Paris;Strasbourg;Metz;Nancy;Mulhouse;Sélestat;Épinal;Belfort;Nantes;Vannes;Rennes;Quimper;Pontivy;Redon;Niort;Saintes;Rochefort;Angoulême;Bordeaux;Calais;Lille;Bergues@50.97,2.43;Gravelines@50.99,2.13;Hazebrouck;Gérardmer;Thann;Saint-Dié-des-Vosges;Wissembourg;Haguenau;Bitche;Sarreguemines;Savenay@47.36,-1.94;Pons;Marennes@45.82,-1.1;Marans@46.31,-1.0;Surgères;Auray;Ploërmel;Lyon;Marseille;Toulouse;Dijon;Tours;Lens;Reims;Brest;Cherbourg-Octeville;Limoges
+belgica44|BE,LU|al|1944-1944|Houffalize;La Roche-en-Ardenne@50.18,5.58;Saint-Vith@50.28,6.13;Vielsalm;Clervaux@50.05,6.03;Wiltz;Vianden;Diekirch;Büllingen@50.41,6.26;Gouvy
+belgica44|BE,LU|be|1944-1944|Bastogne;Marche-en-Famenne;Stavelot;Malmedy;Rochefort;Arlon;Neufchâteau;Liège;Namur;Brussels;Antwerpen;Luxembourg;Ettelbruck;Echternach;Spa;Dinant;Libramont@49.92,5.38;Manhay@50.29,5.67;Verviers;Hasselt;Eupen;Saint-Hubert;Martelange@49.83,5.74;Redange@49.77,5.89
+holanda44|NL|li|1944-1944|Maastricht;Eindhoven;’s-Hertogenbosch;Tilburg;Breda;Middelburg;Nijmegen;Terneuzen;Bergen op Zoom;Helmond;Weert;Oss;Vlissingen;Goes;Heerlen;Venray;Sittard;Roosendaal;Zevenbergen@51.65,4.6
+holanda44|NL|al|1944-1944|Amsterdam;Rotterdam;The Hague;Utrecht;Arnhem;Groningen;Venlo;Roermond;Dordrecht;Gorinchem;Tiel;Zwolle;Leeuwarden;Zierikzee@51.65,3.92;Doetinchem;Middelharnis@51.76,4.17;Ede;Gennep
+noruega44|NO|li|1944-1944|Kirkenes;Vadsø;Vardø@70.37,31.11;Tana bru@70.2,28.19;Båtsfjord@70.63,29.72
+noruega44|NO|al|1944-1944|Alta;Hammerfest;Tromsø;Narvik;Karasjok@69.47,25.51;Lakselv;Kautokeino@69.01,23.04;Honningsvåg;Bodø;Oslo;Trondheim
+alemanha44|DE|eu|1944-1944|Aachen;Eschweiler;Stolberg@50.77,6.23;Geilenkirchen;Alsdorf@50.88,6.16;Herzogenrath;Monschau@50.55,6.24;Baesweiler
+alemanha44|DE|al|1944-1944|Köln@50.93,6.95;Düren@50.8,6.48;Jülich;Euskirchen;Trier;Mönchengladbach;Erkelenz;Heinsberg;Schleiden;Prüm;Bitburg;Saarbrücken;Linnich;Zülpich;Kall
+# --- Demarcação da França 1940-1942: oc = zona ocupada, li = zona livre
+franca40|FR|oc|1940-1942|Paris;Dijon;Chalon-sur-Saône;Dole;Besançon;Moulins;Nevers;Bourges;Vierzon;Tours;Poitiers;Angoulême;Bordeaux;Langon@44.55,-0.25;Mont-de-Marsan;Dax;Bayonne;Orthez;Saint-Jean-de-Luz;Orléans;Blois;Niort;La Rochelle;Le Creusot;Autun;Digoin;Libourne;Civray@46.14,0.29;Montrichard;Amboise;Pontarlier;Morez@46.52,6.02;Saint-Claude;Gex;Cognac;Ruffec;Coutras;Castets@44.55,-0.15;Roquefort@44.03,-0.32;Parthenay;Châtellerault;Sancoins;Montceau-les-Mines;Paray-le-Monial;Hagetmau;Bazas;La Réole@44.6,-0.1;Salies-de-Béarn;Oyonnax@46.4,5.95
+franca40|FR|li|1940-1942|Vichy;Lyon;Mâcon;Lons-le-Saunier;Limoges;Châteauroux;Loches;Montmorillon;Confolens;La Rochefoucauld;Périgueux;Bergerac;Marmande;Agen;Pau;Aire-sur-l’Adour@43.7,-0.26;Montluçon;Clermont-Ferrand;Toulouse;Marseille;Oloron-Sainte-Marie;Mauléon-Licharre;Saint-Palais;Arbois@46.65,5.85;Louhans;Tournus;Cluny;Charolles;Lapalisse;Saint-Amand-Montrond;Issoudun;Selles-sur-Cher;Valençay;Chauvigny;Ribérac;Villefranche-de-Lonchat@44.95,0.08;Eymet;Champagnole@46.7,5.85;Nantua;Annecy;Grenoble;Nice;Perpignan;Sainte-Foy-la-Grande@44.84,0.22;Gannat;Saint-Pourçain-sur-Sioule;Bellac;Mussidan;Casteljaloux;Nérac;Bourg-en-Bresse;Bellegarde-sur-Valserine;Navarrenx@43.32,-0.76
+# --- Pós-guerra de 1919
+hungria19|HU|ro|1919-1919|Debrecen;Nyíregyháza;Békéscsaba;Orosháza;Hajdúszoboszló;Berettyóújfalu;Gyula;Mátészalka;Püspökladány;Karcag;Szentes;Kisvárda;Szarvas;Mezőtúr
+hungria19|HU|se|1919-1920|Pécs;Mohács;Baja;Siklós;Komló
+hungria19|HU|hu|1919-1920|Budapest;Szeged;Kecskemét;Miskolc;Eger;Kaposvár;Szekszárd;Győr;Szombathely;Kalocsa;Kiskunhalas;Nagykanizsa;Dombóvár;Szigetvár;Tokaj;Sátoraljaújhely;Barcs;Tiszafüred;Csongrád;Bácsalmás@46.13,19.33;Makó;Hódmezővásárhely;Kiskunfélegyháza
+hungria19|HU|hu|1920-1920|Debrecen;Nyíregyháza;Békéscsaba;Orosháza;Gyula;Mátészalka;Kisvárda
+polonia19|PL|po|1919-1919|Poznań;Gniezno;Ostrów Wielkopolski;Inowrocław;Września;Śrem;Kościan;Jarocin@51.97,17.5;Szamotuły;Oborniki;Wolsztyn;Krotoszyn;Mogilno;Wągrowiec;Żnin;Grodzisk Wielkopolski;Gostyń@51.88,17.01;Nowy Tomyśl;Kalisz;Konin;Włocławek;Ostrzeszów;Pleszew;Września
+polonia19|PL|al|1919-1919|Bydgoszcz;Toruń;Leszno@51.84,16.57;Rawicz;Piła;Chodzież;Czarnków;Nakło nad Notecią;Międzychód;Zbąszyń;Gorzów Wielkopolski;Zielona Góra;Głogów;Grudziądz;Kępno;Szubin;Wschowa;Chełmża;Gdynia;Chojnice;Katowice;Opole;Wrocław;Trzcianka;Skwierzyna;Międzyrzecz
+letonia19|LV|ru|1919-1919|Daugavpils;Rēzekne;Ludza;Krāslava;Balvi;Kārsava;Zilupe;Dagda;Viļāni;Preiļi
+letonia19|LV|lv|1919-1919|Riga;Jēkabpils;Madona;Alūksne;Gulbene;Līvāni;Valka;Liepāja;Jelgava;Ilūkste;Varakļāni;Cēsis;Bauska;Aizkraukle
+# --- Irã e Arábia
+ira|IR|gi|1920-1920|Rasht;Bandar-e Anzalī;Fūman;Lāhījān;Şowme‘eh Sarā@37.31,49.32;Langarūd
+ira|IR|pe|1920-1920|Tehrān;Qazvīn;Zanjān;Tabrīz;Ardabīl;Hamadān;Sārī;Āmol;Khalkhāl@37.62,48.53;Manjīl@36.74,49.4;Tonekābon;Rāmsar;Mashhad;Astara@38.43,48.87;Rūdbār@36.82,49.42;Gorgān
+ira|IR|az|1945-1945|Tabrīz;Ardabīl;Orūmīyeh;Khvoy;Marāgheh;Mīāneh;Zanjān;Marand;Ahar;Mākū;Mīāndoāb;Sarāb;Khalkhāl@37.62,48.53;Pārsābād@39.65,47.92;Salmās
+ira|IR|mh|1945-1945|Mahābād@36.76,45.72;Naqadeh;Oshnavīyeh;Būkān
+ira|IR|ir|1945-1945|Tehrān;Qazvīn;Rasht;Hamadān;Sanandaj;Saqqez;Bījār;Bandar-e Anzalī;Kermānshāh;Mashhad;Eşfahān@32.65,51.67;Manjīl@36.74,49.4;Abhar;Takāb;Sardasht@36.16,45.48;Bāneh;Astara@38.43,48.87;Tālesh@37.8,48.9;Tākestān;Arāk
+hejaz24|SA|ne|1924-1924|Mecca@21.42,39.83;Ta’if@21.27,40.42;Al Qunfudhah@19.13,41.08;Turabah;Bishah@20.0,42.6;Al Lith@20.15,40.27;Al Bāḩah
+hejaz24|SA|he|1924-1924|Jeddah@21.54,39.2;Medina@24.47,39.61;Yanbu@24.09,38.06;Rabigh@22.8,39.03;Al Wajh@26.25,36.45;Tabuk@28.38,36.57;Tayma’@27.63,38.55;Umm Lajj@25.02,37.27;Duba@27.35,35.69;Ma’an@30.19,35.73;Al ‘Ula@26.61,37.92;Khaybar@25.7,39.3
+
+# Manchúria em 31/dez/1945: su = ocupação soviética
+china|CN|su|1945-1945|Shenyang;Changchun@43.88,125.32;Harbin;Qiqihar;Jilin@43.85,126.55;Mudanjiang;Jiamusi;Hailar;Siping@43.17,124.35;Tongliao;Dandong;Fushun;Benxi;Tieling@42.29,123.84;Tonghua@41.72,125.93;Heihe@50.24,127.5;Manzhouli;Suihua;Baicheng@45.62,122.82;Ulanhot;Yanji;Anshan@41.12,122.99;Yingkou@40.67,122.23;Fuxin@42.016,121.659
+cirenaica|LY|al|1942-1942|Ajdabiya@30.0,20.5
+cirenaica|LY|ei|1941-1941|Ajdabiya@30.75,20.22
+hungria19|HU|ro|1919-1919|Szolnok
+hungria19|HU|hu|1920-1920|Szolnok
