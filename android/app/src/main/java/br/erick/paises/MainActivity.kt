@@ -277,7 +277,10 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             // no header: only the status bar above the globe, so it gets the most room
             Box(Modifier.fillMaxWidth().statusBarsPadding().height(1.dp).onGloballyPositioned { topY = it.boundsInRoot().bottom })
             if (model.mode == Mode.HISTORY && !model.layersOpen && !model.sideOpen) Curtain(model, topY, bottomY)
-            if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd))
+            if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd).onGloballyPositioned {
+                val b = it.boundsInRoot()
+                host.sideButtons = android.graphics.RectF(b.left, b.top, b.right, b.bottom)
+            })
             if (model.mode == Mode.HISTORY && model.filters.isNotEmpty() && !model.sideOpen) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
             Column(Modifier.align(Alignment.BottomCenter)) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {

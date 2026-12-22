@@ -27,7 +27,9 @@ const ownerOf = (id) => (id && id.includes("~") ? id.split("~")[0] : id);
 const geoms = topo.objects.c.geometries;
 
 // ---------- pieces ----------
-const pieces = geoms.map((g) => ({ id: g.id || g.properties?.name, owner: byId.has(ownerOf(g.id)) ? ownerOf(g.id) : null }));
+// land Natural Earth leaves without a country, given to whoever controls it in fact (otherwise it is painted as nobody's, #57)
+const NEUTRAL_OWNER = { "Siachen Glacier": "IND", "USNB Guantanamo Bay": "USA", "Dhekelia": "GBR" };
+const pieces = geoms.map((g) => ({ id: g.id || g.properties?.name, owner: byId.has(ownerOf(g.id)) ? ownerOf(g.id) : NEUTRAL_OWNER[g.properties?.name] || null }));
 // virtual pieces for entities with no shape (drawn only as dots)
 const withShape = new Set(pieces.map((p) => p.owner).filter(Boolean));
 for (const e of ents) if (!withShape.has(e.id)) pieces.push({ id: e.id, owner: e.id, virtual: true });
