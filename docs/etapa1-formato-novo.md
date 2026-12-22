@@ -46,3 +46,5 @@ Em vez de cada forma guardar seu contorno inteiro, os contornos são guardados c
 - Cada forma tem `dono` (vassalo, colônia, protetorado) e `controle` (de fato ou disputado): "Disputado (controlado por X)" vira atributo, não forma duplicada.
 - Quando a fronteira muda nasce uma forma nova ligada à anterior por `predecessor`, para nome, bandeira, líderes e religião acompanharem (etapa 7).
 - Este documento e `etapa1-formato.md` descrevem a mesma etapa; em caso de divergência vale este, e o outro deve ser fundido aqui antes de começar.
+
+(Fusão feita em 22/dez: o conteúdo de `etapa1-formato.md` já está acima e o arquivo foi removido.)
