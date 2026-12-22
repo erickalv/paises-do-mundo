@@ -12,7 +12,7 @@ def junta(d):
         else: o.append([y,y,v])
     return o
 # ---- territórios do bloco seguinte que já existiam: primeiro ano em 31/dez
-DESDE=dict.fromkeys('gwadar kuria-muria kamaran india-francesa damao-diu'.split(),1919)|{'ima-oma':1920,'zona-neutra':1922,'zona-neutra-kuwait':1922,'ogaden-britanico':1941,'porkkala':1944}|dict.fromkeys('marca-juliana dodecaneso ustrzyki sokal tres-distritos porto-artur indonesia-republica volta-niger volta-sudao coreia-norte-38 coreia-sul-38 alemanha-eua alemanha-uk alemanha-fr alemanha-urss berlim-aliada austria-eua austria-uk austria-fr austria-urss viena'.split(),1945)
+DESDE=dict.fromkeys('gwadar kuria-muria kamaran india-francesa damao-diu'.split(),1919)|{'ima-oma':1919,'zona-neutra':1922,'zona-neutra-kuwait':1922,'ogaden-britanico':1941,'porkkala':1944}|dict.fromkeys('marca-juliana dodecaneso ustrzyki sokal tres-distritos porto-artur indonesia-republica volta-niger volta-sudao coreia-norte-38 coreia-sul-38 alemanha-eua alemanha-uk alemanha-fr alemanha-urss berlim-aliada austria-eua austria-uk austria-fr austria-urss viena'.split(),1945)
 B=[]
 for f in F:
     k=f['e'][2:]

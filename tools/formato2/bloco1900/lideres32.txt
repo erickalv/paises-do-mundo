@@ -1,0 +1,27 @@
+# nome no mapa|primeiro ano|último ano|líder|cargo|artigo (conferido na ficha do artigo do território ou da pessoa)
+Acre (revolta acreana)|1902|1902|Plácido de Castro|Chefe da revolta|José Plácido de Castro
+Califado de Sokoto|1900|1901|Abdur Rahman Atiku|Sultão|Abdur Rahman Atiku
+Califado de Sokoto|1902|1902|Muhammadu Attahiru I|Sultão|Muhammadu Attahiru I
+China (governo militar de Cantão)|1917|1917|Sun Yat-sen|Generalíssimo|Sun Yat-sen
+Crimeia (Governo Regional)|1918|1918|Solomon Krym|Primeiro-ministro|Solomon Krym
+Crimeia (República Popular da Crimeia)|1917|1917|Noman Çelebicihan|Presidente|Noman Chelebidjikhan
+Dar al-Kuti (protetorado francês)|1900|1910|Muhammad al-Sanusi|Sultão|Dar al Kuti
+Don (governo cossaco)|1917|1917|Alexei Kaledin|Atamã|Alexey Kaledin
+Estado Dervixe|1905|1918|Mohammed Abdullah Hassan|Líder|Mohammed Abdullah (Sayyid)
+Grécia (Governo de Defesa Nacional)|1916|1916|Eleftherios Venizelos|Chefe do governo|Eleftherios Venizelos
+Kuban (governo cossaco)|1917|1917|Alexander Filimonov|Atamã|Alexander Filimonov (Cossack)
+Morelos (zapatistas)|1915|1917|Emiliano Zapata|Líder|Emiliano Zapata
+México (Convenção: Villa e Zapata)|1914|1914|Eulalio Gutiérrez|Presidente da Convenção|Eulalio Gutiérrez
+México (constitucionalistas)|1913|1914|Venustiano Carranza|Primeiro-chefe|Venustiano Carranza
+Norte da Rússia (Exército Branco)|1918|1918|Nikolai Tchaikovski|Presidente do governo provisório|Nikolai Tchaikovsky
+Orenburg (governo cossaco)|1917|1917|Alexander Dutov|Atamã|Alexander Dutov
+Principado de Samos (tributário do Império Otomano)|1908|1911|Andreas Kopasis|Príncipe|Andreas Kopasis
+Sibéria e Extremo Oriente (Exército Branco)|1918|1918|Aleksandr Koltchak|Governante supremo|Alexander Kolchak
+Sul da Rússia (Exército Branco)|1918|1918|Anton Denikin|Comandante-chefe|Anton Denikin
+Sultanato de Hobyo (protetorado italiano)|1900|1910|Yusuf Ali Kenadid|Sultão|Yusuf Ali Kenadid
+Sultanato de Hobyo (protetorado italiano)|1911|1918|Ali Yusuf Kenadid|Sultão|Ali Yusuf Kenadid
+Sultanato dos Majeerteen (protetorado italiano)|1900|1918|Osman Mohamoud|Sultão|Osman Mohamoud (king)
+Transcáspia (governo antibolchevique)|1918|1918|Fyodor Funtikov|Presidente do comitê executivo|Fyodor Funtikov
+Yunnan (Exército de Proteção Nacional)|1915|1915|Tang Jiyao|Governador militar|Tang Jiyao
+Sarawak (protetorado britânico)|1900|1916|Charles Brooke|Rajá|Charles Brooke, Rajah of Sarawak
+Sarawak (protetorado britânico)|1917|1918|Charles Vyner Brooke|Rajá|Charles Vyner Brooke

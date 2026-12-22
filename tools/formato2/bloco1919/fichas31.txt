@@ -63,7 +63,7 @@ Marrocos (protetorado espanhol)|Protetorado|Espanha|=Espanha|Spanish protectorat
 Maynas, disputado (controlado pelo Peru)|Território disputado|reivindicado pelo Equador até o Protocolo do Rio, de 1942|x:pe|Ecuadorian–Peruvian territorial dispute
 Mengjiang (Mongólia Interior sob o Japão)|Estado fantoche|governos mongóis dependentes do Japão|blank|Mengjiang
 Nord e Pas-de-Calais (administração militar alemã de Bruxelas)|Território ocupado|ligados pelos alemães ao comando militar da Bélgica|h:de_nazi|Military Administration in Belgium and Northern France
-Norte da Rússia (Exército Branco)|País em guerra civil|governo branco de Arcangel, até fevereiro de 1920|x:ru|Northern Oblast
+Norte da Rússia (Exército Branco)|País em guerra civil|governo branco de Arcangel, de 1918 a fevereiro de 1920|x:ru|Northern Oblast
 Nova Guiné (mandato da Austrália)|Território sob mandato|Austrália|x:au|Territory of New Guinea
 Nova Guiné (ocupação japonesa)|Território ocupado|ocupada pelo Japão desde 1942|x:jp|New Guinea campaign
 Nova Guiné Alemã (ocupação australiana)|Território ocupado|ocupada pela Austrália desde 1914|x:au|German New Guinea
@@ -83,7 +83,7 @@ Rússia Soviética (Vitebsk e Gomel)|República soviética|terras bielorrussas g
 Rússia soviética (ocupada pela Alemanha)|Território ocupado|ocupada pela Alemanha e seus aliados|h:de_nazi|Eastern Front (World War II)
 Sarawak (ocupação japonesa)|Território ocupado|tomado pelo Japão em dezembro de 1941|x:jp|Japanese occupation of British Borneo
 Sarawak (protetorado britânico)|Reino (rajás brancos)|governado pela família Brooke, sob proteção britânica|blank|Raj of Sarawak
-Sibéria e Extremo Oriente (Exército Branco)|País em guerra civil|restos do governo de Kolchak, preso em janeiro de 1920|x:ru|Russian State (1918–1920)
+Sibéria e Extremo Oriente (Exército Branco)|País em guerra civil|governo do almirante Kolchak, de novembro de 1918 a janeiro de 1920|x:ru|Russian State (1918–1920)
 Sudoeste da Anatólia (ocupação italiana)|Território ocupado|ocupado pela Itália até 1921|h:it_sav|Italian occupation of Adalia
 Sul da Rússia (Exército Branco)|País em guerra civil|território do general Denikin|x:ru|South Russia (1919–1920)
 Sultanato de Hobyo (protetorado italiano)|Protetorado|Itália|h:it_sav|Sultanate of Hobyo
@@ -104,3 +104,5 @@ Zona de Operações dos Pré-Alpes (administração alemã)|Território ocupado|
 Zona do Canal do Panamá (EUA)|Zona do canal (EUA)|Estados Unidos|=Estados Unidos|Panama Canal Zone
 Dalmácia (ocupação italiana)|Território ocupado|ocupada pela Itália desde novembro de 1918; pelo Tratado de Rapallo (1920) só Zara e Lagosta ficaram italianas|h:it_sav|Governorate of Dalmatia
 França de Vichy (ocupada pela Alemanha)|Território ocupado|ocupada pela Alemanha; os italianos saíram em setembro de 1943|x:fr|Vichy France
+Estado Dervixe|Estado dervixe|governo de Mohammed Abdullah Hassan, em guerra com britânicos, italianos e etíopes|blank|Dervish movement (Somali)
+Putumayo, disputado (controlado pelo Peru)|Território disputado|disputado por Colômbia e Peru; entregue à Colômbia em 1930|=Peru|Colombia–Peru border

@@ -16,6 +16,10 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | OpenHistoricalMap, 476 relações | Fronteiras do bloco 1919–1945 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (22/dez); ids em `docs/bloco1919/ohm-usadas.json` |
 | GeoNames (cities1000) | Coordenadas das cidades das zonas de guerra, bloco 1919–1945 | CC BY 4.0 | ok (22/dez); só as usadas, em `tools/formato2/bloco1919/gaz/cidades.csv`; crédito a pôr na tela Sobre |
 | Wikipedia (artigos) | Datas de tomada e libertação das cidades, líderes e situação dos territórios, bloco 1919–1945 | fatos; textos não copiados | ok (22/dez) |
+| OpenHistoricalMap, 356 relações | Fronteiras do bloco 1900–1918 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (22/dez); ids em `docs/bloco1900/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades das zonas de guerra, bloco 1900–1918 | CC BY 4.0 | ok (22/dez); só as usadas, em `tools/formato2/bloco1900/gaz/cidades.csv`; crédito a pôr na tela Sobre |
+| Cliopatria | Bali, Wadai, Bukhara e Négede, bloco 1900–1918 | CC BY 4.0 | ok (22/dez) |
+| Wikipedia (artigos) | Datas de ocupação das cidades, líderes e situação dos territórios, bloco 1900–1918 | fatos; textos não copiados | ok (22/dez) |
 | Cliopatria | Três Distritos (China, 1946–1948) | CC BY 4.0 | ok (22/dez) |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
 | REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |

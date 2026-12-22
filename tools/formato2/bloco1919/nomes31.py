@@ -69,7 +69,9 @@ corta('1920-1921','UZB',None,'Rússia Soviética'); corta('1920-1921','RUS KAZ T
 corta('1922-1923','UZB',None,'União Soviética')
 cl=lambda n,y:unary_union([r[3] for r in CL if r[0]==n and r[1]<=y<=r[2]])
 AC='UZB TKM TJK KGZ KAZ'
-BUK,KHI=cl('Emirate of Bukhara',1919),cl('Khanate of Khiva',1919); assert not BUK.is_empty and not KHI.is_empty
+BUK=cl('Emirate of Bukhara',1919); assert not BUK.is_empty
+KHI=faixa((58.45,43.75),(58.2,43.3),(58.0,42.75),(57.35,42.4),(57.25,41.95),(57.5,41.45),(58.2,41.12),(59.2,40.92),(60.4,40.77),(61.5,40.65),(62.1,40.64),(61.9,41.05),(61.35,41.2),(60.9,41.45),(60.55,41.75),(60.2,42.1),(59.75,42.45),(59.4,42.75),(59.2,43.1),(59.1,43.7))   # margem esquerda do Amu Dária, do Aral ao deserto, com os 62.200 km² que a república herdou em 1920; a forma da Cliopatria tem 385 mil km² e inclui Merv e Asgabate, que eram da Rússia
+corta('1919',AC,None,'Rússia Soviética',['Canato de Khiva (protetorado russo)']); corta('1922-1923',AC,None,'União Soviética',['República Popular Soviética de Corásmia'])
 corta('1919',AC,BUK,'Emirado de Bukhara (protetorado russo)'); corta('1919',AC,KHI,'Canato de Khiva (protetorado russo)')
 corta('1920-1923',AC,BUK,'República Popular Soviética de Bukhara'); corta('1920-1923',AC,KHI,'República Popular Soviética de Corásmia')
 corta('1920-1921','UKR',None,'Ucrânia soviética',fonte=['Ukrainian SSR','Russian Soviet Federative Socialist Republic'])
@@ -124,7 +126,7 @@ HOB,MAJ=ohm('Sultanate of Hobyo',1919,'SOM'),ohm('Majeerteen Sultanate',1919,'SO
 corta('1919-1940','SOM',None,'Somália Italiana',fonte=['Sultanate of Hobyo','Majeerteen Sultanate','British Somaliland','Italian Somaliland','Italian East Africa'])
 corta('1920-1924','SOM',JUB,'Quênia'); corta('1919-1924','SOM',HOB,'Sultanato de Hobyo (protetorado italiano)'); corta('1919-1926','SOM',MAJ,'Sultanato dos Majeerteen (protetorado italiano)')
 RIF=ohm('Republic of the Rif',1921,'MAR'); corta('1919-1945','MAR',None,'Marrocos (protetorado francês)',fonte=['Republic of the Rif'])
-corta('1919','ZWE ZMB',None,'Rodésia')
+corta('1919','ZMB',None,'Rodésia do Norte'); corta('1919','ZWE',None,'Rodésia do Sul')   # nunca foram uma colônia só: a mesma companhia com duas administrações
 corta('1919','MOZ',None,'Moçambique'); corta('1919-1945','AGO',None,'Angola',['Congo Belga'])
 corta('1945','TZA',adm('TZA','Zanzibar South and Central','Zanzibar West') if 'Zanzibar West' in ADM['TZA'] else box(39.1,-6.6,39.7,-5.6),'Zanzibar (protetorado britânico)')
 # Marrocos e Saara: as mesmas formas do bloco 1946-1974; o Saara ao sul e ao norte do paralelo 26

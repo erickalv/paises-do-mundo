@@ -137,3 +137,9 @@ ORI=limpo(ohm('Ecuador',1922,'PER').difference(NE['ECU'])); poe('Maynas, disputa
 
 poe('Creta (ocupação alemã)','1944',NE['GRC'].intersection(faixa((23.4,35.7),(23.4,35.2),(23.75,35.38),(24.1,35.38),(24.3,35.45),(24.3,35.7))),WP+'Battle of Crete; Axis occupation of Greece (perímetro de Chania)',0)
 poe('Cidade do Vaticano','1929-1945',Point(12.4534,41.9034).buffer(.012),'Natural Earth 10m',2)
+# --- Somalilândia: Estado Dervixe até a campanha de janeiro-fevereiro de 1920 (mesmas cidades do bloco 1900-1918)
+_b=lambda *p:[(a,b,c) for a,b,c in p]
+DV2=_b((9.15,48.42,'d'),(9.15,47.48,'d'),(8.48,47.36,'d'),(8.33,48.3,'d'),(8.8,48.6,'d'),(9.6,48.0,'d'),(10.55,47.75,'d'),(8.23,46.33,'x'),(9.52,45.53,'x'),(8.95,46.4,'x'),(10.44,45.02,'x'),(9.56,44.06,'x'),(10.62,47.37,'x'),(11.15,48.2,'x'),(10.9,46.9,'x'),(9.95,45.2,'x'),(10.4,46.4,'x'))
+poe('Estado Dervixe','1919',zona(NE['SOL'],DV2,P=.03)['d'],WP+'Dervish movement (Somali); Taleh',0)
+# --- Putumayo: peruano de fato até a entrega de 1930 (Tratado Salomón-Lozano, aprovado em dezembro de 1927)
+PUT=NE['COL'].intersection(faixa((-74.35,-2),(-74.35,-.55),(-73.4,-.62),(-72.4,-.62),(-71.7,-.95),(-71.0,-1.35),(-70.3,-1.6),(-69.9,-1.42),(-69.45,-1.3),(-69.3,-1.7),(-69.6,-2.9),(-69.8,-2.9),(-70.3,-2.5),(-70.95,-2.6),(-72.5,-2.6))).difference(LET); poe('Putumayo, disputado (controlado pelo Peru)','1919-1929',PUT,WP+'Putumayo genocide; Salomón–Lozano Treaty',0)
