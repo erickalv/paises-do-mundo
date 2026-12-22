@@ -191,7 +191,7 @@ Saná 44.21 15.35|1789 Imamato;1799 Imamato
 Mascate 58.4 23.6|1789 Mascate;1799 Mascate
 Gwadar 62.33 25.12|1789 Mascate/Gwadar;1799 Mascate/Gwadar
 Cairo 31.24 30.04|1789 Egito (beis;1797 Egito (beis;1798 Egito (ocup;1799 Egito (ocup
-Assuã 32.9 24.09|1789 Egito (beis;1798 Alto Egito;1799 Egito (ocup
+Assuã 32.9 24.09|1789 Alto Egito (mam;1798 Alto Egito;1799 Egito (ocup
 Luxor 32.64 25.69|1797 Egito (beis;1798 Alto Egito;1799 Egito (ocup
 Cabul 69.17 34.53|1789 Império Durr;1799 Império Durr
 Herat 62.2 34.35|1789 Império Durr;1799 Império Durr/Emirado de Her

@@ -69,7 +69,7 @@ Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fonte
 - 3.3: 1870–1899 (partilha da África)
 - 3.4: 1840–1869
 - 3.5: 1800–1839 (Napoleão e independências), em duas partes: 3.5a 1815–1839 e 3.5b 1800–1814
-- 3.6: 1750–1799, em duas partes: 3.6a 1789–1799 (Revolução Francesa e fim da Polônia) e 3.6b 1750–1788
+- 3.6: 1750–1799, em três partes: 3.6a 1789–1799 (Revolução Francesa e fim da Polônia), 3.6b 1763–1788 (independência dos Estados Unidos, partilha da Polônia, Índia) e 3.6c 1750–1762 (Guerra dos Sete Anos)
 - 3.7: 1700–1749
 - 3.8: 1650–1699
 - 3.9: 1600–1649
