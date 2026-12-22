@@ -92,6 +92,28 @@ def terra(): return unidades()>0
 @lru_cache(1)
 def costa():
     mar=~mask(land.buffer(.0)); return distance_transform_edt(~mar,sampling=(R*111.32,R*111.32*.65)).astype(np.float32)
+def junta(D,E):
+    """o mesmo Estado com uma parte da Cliopatria e outra do hb encostada: vira uma forma só enquanto as duas valem (sem linha no meio)"""
+    por=collections.defaultdict(lambda:([],[])); out=[]
+    for s in D: por[s['e']][0].append(s)
+    for s in E: por[s['e']][1].append(s)
+    for C,P in por.values():
+        if not C or not P: out+=C+P; continue
+        lim=sorted({v for s in C+P for v in(s['y0'],s['y1']+1)}); aberto=[]
+        for a,b in zip(lim,lim[1:]):
+            vivo=lambda L: [s for s in L if s['y0']<=a<=s['y1']]
+            q=[]; sobra=vivo(P)
+            for c in vivo(C):
+                toca=[f for f in sobra if c['g'].distance(f['g'])<.04]; sobra=[f for f in sobra if not any(f is t for t in toca)]; q.append((c,toca))
+            q+=[(f,[]) for f in sobra]; novos=[]
+            for c,t in q:
+                ch=(id(c),*sorted(id(f) for f in t)); ant=next((o for k,o in aberto if k==ch),None)
+                if ant: ant['y1']=b-1; novos.append((ch,ant)); continue
+                o=dict(c,y0=a,y1=b-1)
+                if t: o.update(g=unary_union([c['g'],*(f['g'].buffer(.02,quad_segs=1) for f in t)]),pf=unary_union([f['g'] for f in t]),ord=c['g'].area,f='Cliopatria+historical-basemaps')
+                out.append(o); novos.append((ch,o))
+            aberto=novos
+    return out
 def fecha(s):
     """recorta, simplifica, mede certeza"""
     # franja até a costa: a terra que nenhuma forma cobre em ano nenhum, até FRANJA de distância
@@ -102,11 +124,11 @@ def fecha(s):
     g=_pol(set_precision(g,.01))
     if g.is_empty: return None
     y=(s['y0']+s['y1'])//2; m=mask(g)&terra(); M=concordancia_c(y); i=IDX[s['e']]
-    c=0
+    c=0; soh=mask(s['pf'].buffer(.1)) if 'pf' in s else None   # onde a forma veio do hb, ele não serve de confirmação
     if m.any():
         t=CELL[m].sum(); outras=[f for f in('ohm','hb','atual') if f!=s.get('fb')]
-        if any(CELL[m][M[i][cam(f,y)[m]]].sum()>=.5*t for f in outras): c=2
-    ds=[costa()]; ds2=[d for f in('ohm','hb','atual') if f!=s.get('fb') and (d:=dist(f,y,s['e'])) is not None]
+        if any((CELL[m]*(M[i][cam(f,y)[m]]&(~soh[m] if soh is not None and f=='hb' else True))).sum()>=.5*t for f in outras): c=2
+    ds=[costa()]; ds2=[d if soh is None or f!='hb' else np.where(soh,9e9,d) for f in('ohm','hb','atual') if f!=s.get('fb') and (d:=dist(f,y,s['e'])) is not None]
     P=[];K=[]; tot=firme=0.
     for pg in getattr(g,'geoms',[g]):
         if pg.area<.004 or not pg.is_valid: continue
@@ -140,7 +162,7 @@ def fecha(s):
             tot+=L.sum(); firme+=sum(u[2] for u in lim if u[0]); rr.append(q); kk.append(k)
         if rr: P.append(rr); K.append(kk)
     if not P: return None
-    d=dict(e=s['e'],n=s['n'],y0=s['y0'],y1=s['y1'],c=c,f=s['f'],p=P,k=K,_a=g.area,_t=float(tot),_f=float(firme))
+    d=dict(e=s['e'],n=s['n'],y0=s['y0'],y1=s['y1'],c=c,f=s['f'],p=P,k=K,_a=s.get('ord',g.area),_t=float(tot),_f=float(firme))
     if s.get('r'): d['r']=s['r']
     return d
 if __name__=='__main__':
@@ -159,7 +181,7 @@ if __name__=='__main__':
                 if a and a['g'].symmetric_difference(g).area<.12*a['g'].area: a['y1']=y1; novo[e]=a
                 else: a=dict(e=e,n=n,y0=y,y1=y1,g=g,f='historical-basemaps',fb='hb'); E.append(a); novo[e]=a
             ab=novo
-        passo('preenchido'); T_=sorted(D+E,key=lambda s:(s['y0']+s['y1'])//2)
+        passo('preenchido'); T_=sorted(junta(D,E),key=lambda s:(s['y0']+s['y1'])//2)
         nunca=_pol(land.difference(unary_union([s['g'].simplify(.005) for s in T_])))
         # em ladrilhos, para cada forma só olhar o que está perto
         lad=[q for p_ in getattr(nunca,'geoms',[nunca]) for q in ([p_] if p_.area<.5 else [p_.intersection(box(x,y,x+2,y+2)) for x in range(X0,X1,2) for y in range(Y0,Y1,2)]) if not q.is_empty and q.area>1e-5]
@@ -170,6 +192,6 @@ if __name__=='__main__':
     tt=sum(s['_t'] for s in out); ff=sum(s['_f'] for s in out)
     for i,s in enumerate(out): s['id']=i; [s.pop(x) for x in('_a','_t','_f')]
     raw=json.dumps(out,separators=(',',':'),ensure_ascii=False).encode()
-    print('formas',len(out),'Cliopatria',sum(s['f']=='Cliopatria' for s in out),'hb',sum(s['f']!='Cliopatria' for s in out),'| confirmadas',sum(s['c']==2 for s in out),
+    print('formas',len(out),'Cliopatria',sum(s['f']=='Cliopatria' for s in out),'hb',sum(s['f']=='historical-basemaps' for s in out),'as duas',sum('+' in s['f'] for s in out),'| confirmadas',sum(s['c']==2 for s in out),
           f'| linha firme {ff/tt:.0%} | pontos',sum(len(r) for s in out for p in s['p'] for r in p),'| gzip KB',len(zlib.compress(raw,9))//1024,'| anos com mudança',len({s['y0'] for s in out}))
     open(sys.argv[1],'wb').write(raw); json.dump(reg,open(f'{PILOTO}/datas-registro.json','w'),ensure_ascii=False)

@@ -8,12 +8,13 @@
 
 ## Linha firme ou solta
 - Cada trecho do contorno é **firme** se fica a até 30 km da mesma fronteira em outra fonte ou a até 8 km da costa; senão é **solto** (tracejado). Trechos com menos de 40 km não trocam o estilo.
-- Resultado: 75% do comprimento é firme. 1.644 das 1.955 formas têm a posse confirmada por outra fonte em pelo menos metade da área.
+- Resultado: 76% do comprimento é firme. 1.553 das 1.862 formas têm a posse confirmada por outra fonte em pelo menos metade da área.
 
 ## Preenchimento do que a Cliopatria deixa vazio
 - Entra o historical-basemaps, com o retrato (anterior ou seguinte) que mais concorda com o mapa atual naquele ano.
 - O nome só vale enquanto o Estado existiu (`VIDA` em `monta.py`: por exemplo, cumanos 1055–1240) e no lugar certo (`LUGAR`: alanos só a leste de 37° E, porque o mapa de 1100 também os põe na Moldávia).
 - Se só ele nomeia a área, a certeza é baixa. Se outra fonte dá um membro mais específico, vale o membro.
+- O mesmo Estado com uma parte da Cliopatria e outra do historical-basemaps encostada vira uma forma só, sem linha no meio. Na parte que veio do historical-basemaps, ele não conta como confirmação.
 - A costa da Cliopatria é grossa: a terra que nenhuma forma cobre em ano nenhum, até 0,35° de distância, vai para o vizinho.
 
 - **Pendente do Erick?** Não.
