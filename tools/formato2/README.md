@@ -1,0 +1,23 @@
+# Formato novo da História: como o piloto é montado
+
+Contornos próprios por ano, tirados das fontes, sem as províncias de hoje. Tudo o que está em `docs/piloto-etapa1/` sai destes passos.
+Entradas: `bash tools/fontes.sh` (Cliopatria, OHM, historical-basemaps, Natural Earth) em `$DL` (padrão `/home/user/work/dl`); arquivos de trabalho em `$PILOTO` (padrão `/home/user/pilot`), que é também a pasta em que os três primeiros passos rodam.
+
+| Passo | Comando | O que faz |
+|---|---|---|
+| 1 | `python3 load.py` | separa a Cliopatria da janela (`eu.pkl`) |
+| 2 | `python3 coast.py` | costa do Natural Earth (`land.pkl`) |
+| 3 | `python3 wd.py` | rótulos em português do Wikidata (`names-wd.json`; a cópia usada está em `docs/piloto-etapa1/`) |
+| 4 | `python3 entidades.py` | confere que `entidades.txt` cobre todos os nomes das quatro fontes |
+| 5 | `python3 divergencias.py 10` | lista onde duas fontes discordam juntas da Cliopatria (base de `correcoes.py`) |
+| 6 | `python3 monta.py eu2.json` | corrige, data, preenche, recorta na costa e mede a certeza (~2 min, 4 processos) |
+| 6b | `python3 membros.py eu2.json eu3.json` | territórios menores dentro do Sacro Império, tirados do mapa atual |
+| 7 | `python3 medidas.py antes=A.json depois=B.json` | terra sem dono, concordância com cada fonte, saltos |
+| 8 | `python3 nomes.py nomes.json` | nome de cada entidade em cada ano |
+| 8b | `python3 atributos.py eu3.json nomes.json atributos.json` | religião, governo, líder e bandeira de cada entidade, do que o app já tem conferido e de `atributos.txt` |
+| 8c | `python3 vida.py eu3.json nomes.json` | compara a duração de cada Estado com o Wikidata |
+| 9 | `EARCUT=.../earcut.js node pack-tri.mjs eu3.json nomes.json hist2.bin` | triangula e empacota para o app; avisa se algum contorno não fecha |
+| 10 | `node harness.mjs hist2.bin GlobeRenderer.kt PASTA 1100 1200@22,41,3200` | desenha o mesmo arquivo com os shaders do app (ano@longitude,latitude,raio) |
+
+`entidades.txt` é a peça central: uma linha por Estado ou povo, com o nome em cada fonte, o código do Wikidata e a quem pertencia em cada período.
+`measure.py`, `pilot.py`, `render.py`, `hbcmp.py` e `triple.py` são as medições da primeira rodada. `pack2.py` grava o formato "PDM2", lido por `Shapes2.kt` da main, ainda desligado.

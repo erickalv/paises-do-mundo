@@ -1,0 +1,4010 @@
+{
+"sri": {
+"pt": "Sacro Império Romano-Germânico",
+"qid": "Q12548",
+"pais": [],
+"nomes": []
+},
+"baviera": {
+"pt": "Ducado da Baviera",
+"qid": "Q47261",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1254,
+"Ducado da Baviera"
+],
+[
+1255,
+1300,
+"Ducados da Baviera (Munique, Landshut e outros)"
+]
+]
+},
+"suabia": {
+"pt": "Ducado da Suábia",
+"qid": null,
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"wittelsbach": {
+"pt": "Terras dos Wittelsbach",
+"qid": "Q131621",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"hohenstaufen": {
+"pt": "Terras dos Hohenstaufen",
+"qid": "Q130875",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"ascania": {
+"pt": "Terras dos Ascânios",
+"qid": "Q168352",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"luxemburgo": {
+"pt": "Terras dos Luxemburgo",
+"qid": "Q122293",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"habsburgo": {
+"pt": "Terras dos Habsburgo",
+"qid": "Q65968",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1282,
+1300,
+"Terras dos Habsburgo (Áustria)"
+]
+]
+},
+"estiria": {
+"pt": "Ducado da Estíria",
+"qid": "Q580447",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"brandemburgo": {
+"pt": "Margraviato de Brandemburgo",
+"qid": "Q148499",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1157,
+1300,
+"Margraviato de Brandemburgo"
+]
+]
+},
+"boemia": {
+"pt": "Reino da Boêmia",
+"qid": "Q42585",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1198,
+1250,
+"Reino da Boêmia"
+],
+[
+1251,
+1259,
+"Reino da Boêmia (Otacar II, com a Áustria)"
+],
+[
+1260,
+1268,
+"Reino da Boêmia (Otacar II, com Áustria e Estíria)"
+],
+[
+1269,
+1275,
+"Reino da Boêmia (Otacar II, com Áustria, Estíria, Caríntia e Carníola)"
+],
+[
+1276,
+1300,
+"Reino da Boêmia"
+]
+]
+},
+"boemia-ducado": {
+"pt": "Ducado da Boêmia",
+"qid": "Q2162698",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1197,
+"Ducado da Boêmia"
+]
+]
+},
+"brabante": {
+"pt": "Ducado de Brabante",
+"qid": "Q159856",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"holanda": {
+"pt": "Condado da Holanda",
+"qid": "Q762943",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"saboia": {
+"pt": "Condado de Saboia",
+"qid": "Q1232887",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1002,
+"Saboia e Nice (reinos da Borgonha e da Provença)"
+],
+[
+1003,
+1300,
+"Condado de Saboia"
+]
+]
+},
+"arles": {
+"pt": "Reino de Arles (Borgonha)",
+"qid": "Q3271735",
+"pais": [
+[
+"sri",
+1032,
+1300
+]
+],
+"nomes": []
+},
+"aquileia": {
+"pt": "Patriarcado de Aquileia",
+"qid": "Q836894",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"suica": {
+"pt": "Antiga Confederação Suíça",
+"qid": "Q435583",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1291,
+1300,
+"Antiga Confederação Suíça"
+]
+]
+},
+"polabios": {
+"pt": "Eslavos polábios e pomeranos",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"pomerania": {
+"pt": "Ducado da Pomerânia",
+"qid": "Q696640",
+"pais": [
+[
+"polonia",
+1121,
+1180
+],
+[
+"sri",
+1181,
+1300
+]
+],
+"nomes": [
+[
+1121,
+1300,
+"Ducado da Pomerânia"
+]
+]
+},
+"papa": {
+"pt": "Estados Papais",
+"qid": "Q170174",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Estados Papais"
+]
+]
+},
+"venaissino": {
+"pt": "Condado Venaissino",
+"qid": "Q1122980",
+"pais": [
+[
+"papa",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"veneza": {
+"pt": "República de Veneza",
+"qid": "Q4948",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"República de Veneza"
+]
+]
+},
+"genova": {
+"pt": "República de Gênova",
+"qid": "Q174306",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1098,
+"Gênova (Reino da Itália)"
+],
+[
+1099,
+1300,
+"República de Gênova"
+]
+]
+},
+"pisa": {
+"pt": "República de Pisa",
+"qid": "Q1365493",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"florenca": {
+"pt": "República de Florença",
+"qid": "Q148540",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1115,
+1300,
+"Repúblicas de Florença e Siena"
+]
+]
+},
+"milao": {
+"pt": "Milão",
+"qid": null,
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1096,
+"Milão (Reino da Itália)"
+],
+[
+1097,
+1258,
+"Comuna de Milão"
+],
+[
+1259,
+1276,
+"Senhorio de Milão (Della Torre)"
+],
+[
+1277,
+1300,
+"Senhorio de Milão (Visconti)"
+]
+]
+},
+"canossa": {
+"pt": "Ferrara, Módena e Reggio",
+"qid": null,
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1114,
+"Ferrara, Módena e Reggio (terras dos Canossa)"
+],
+[
+1115,
+1239,
+"Comunas de Ferrara, Módena e Reggio"
+],
+[
+1240,
+1300,
+"Marquesado de Ferrara, Módena e Reggio (Este)"
+]
+]
+},
+"lucca": {
+"pt": "Lucca",
+"qid": null,
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1114,
+"Lucca (Marca da Toscana)"
+],
+[
+1115,
+1300,
+"República de Lucca"
+]
+]
+},
+"turim": {
+"pt": "Marca de Turim",
+"qid": null,
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1091,
+"Marca de Turim (Arduínicos)"
+]
+]
+},
+"benevento": {
+"pt": "Principado de Benevento",
+"qid": "Q267816",
+"pais": [],
+"nomes": [
+[
+1000,
+1058,
+"Principado de Benevento"
+]
+]
+},
+"salerno": {
+"pt": "Principado de Salerno",
+"qid": "Q1065299",
+"pais": [],
+"nomes": [
+[
+1000,
+1058,
+"Principado de Salerno"
+]
+]
+},
+"capua": {
+"pt": "Principado de Cápua",
+"qid": "Q1280122",
+"pais": [],
+"nomes": []
+},
+"napoles-ducado": {
+"pt": "Ducado de Nápoles",
+"qid": "Q1051600",
+"pais": [],
+"nomes": []
+},
+"amalfi": {
+"pt": "República de Amalfi",
+"qid": "Q686312",
+"pais": [],
+"nomes": []
+},
+"sorrento": {
+"pt": "Ducado de Sorrento",
+"qid": "Q2573715",
+"pais": [],
+"nomes": []
+},
+"gaeta": {
+"pt": "Ducado de Gaeta",
+"qid": "Q2457072",
+"pais": [],
+"nomes": []
+},
+"sul-italia-bizantino": {
+"pt": "Sul da Itália (bizantinos e ducados costeiros)",
+"qid": null,
+"pais": [
+[
+"bizancio",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1058,
+"Sul da Itália (bizantinos e ducados costeiros)"
+]
+]
+},
+"normandos-italia": {
+"pt": "Normandos do sul da Itália",
+"qid": "Q3715874",
+"pais": [],
+"nomes": []
+},
+"sicilia-emirado": {
+"pt": "Emirado da Sicília",
+"qid": "Q118780154",
+"pais": [],
+"nomes": [
+[
+1000,
+1071,
+"Emirado da Sicília"
+]
+]
+},
+"sicilia": {
+"pt": "Reino da Sicília",
+"qid": "Q188586",
+"pais": [],
+"nomes": [
+[
+1130,
+1189,
+"Reino da Sicília"
+],
+[
+1190,
+1193,
+"Reino da Sicília (Tancredo)"
+],
+[
+1194,
+1257,
+"Reino da Sicília (Hohenstaufen)"
+],
+[
+1258,
+1265,
+"Reino da Sicília (Manfredo)"
+],
+[
+1266,
+1281,
+"Reino da Sicília (Carlos I de Anjou)"
+],
+[
+1282,
+1300,
+"Reino da Sicília"
+]
+]
+},
+"napoles": {
+"pt": "Reino de Nápoles",
+"qid": "Q173065",
+"pais": [],
+"nomes": [
+[
+1282,
+1300,
+"Reino de Nápoles"
+]
+]
+},
+"africa-normanda": {
+"pt": "Reino normando da África",
+"qid": "Q3932090",
+"pais": [
+[
+"sicilia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"anjou-sicilia": {
+"pt": "Terras dos Anjou da Sicília",
+"qid": "Q939200",
+"pais": [
+[
+"napoles",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"sardenha": {
+"pt": "Sardenha (juizados)",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1072,
+"Sardenha (juízes locais)"
+]
+]
+},
+"gallura": {
+"pt": "Judicato de Gallura",
+"qid": "Q2723760",
+"pais": [
+[
+"sardenha",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1209,
+"Judicato de Gallura"
+]
+]
+},
+"logudoro": {
+"pt": "Judicato de Logudoro (Torres)",
+"qid": "Q1761381",
+"pais": [
+[
+"sardenha",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1259,
+"Judicato de Logudoro (Torres)"
+]
+]
+},
+"cagliari": {
+"pt": "Judicato de Cagliari",
+"qid": "Q2297073",
+"pais": [
+[
+"sardenha",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1187,
+"Judicato de Cagliari"
+]
+]
+},
+"arborea": {
+"pt": "Judicato de Arborea",
+"qid": "Q1241847",
+"pais": [
+[
+"sardenha",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1300,
+"Judicato de Arborea"
+]
+]
+},
+"corsega": {
+"pt": "Córsega",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"sanmarino": {
+"pt": "San Marino",
+"qid": "Q238",
+"pais": [],
+"nomes": [
+[
+1263,
+1300,
+"San Marino"
+]
+]
+},
+"franca": {
+"pt": "Reino da França",
+"qid": "Q70972",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Reino da França"
+]
+]
+},
+"toulouse": {
+"pt": "Condado de Toulouse",
+"qid": "Q1334322",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1228,
+"Condado de Toulouse"
+],
+[
+1229,
+1270,
+"Condado de Toulouse (vassalo da França)"
+]
+]
+},
+"aquitania": {
+"pt": "Ducado da Aquitânia",
+"qid": "Q7703611",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1136,
+"Ducado da Aquitânia"
+],
+[
+1137,
+1151,
+"Ducado da Aquitânia (Leonor e Luís VII da França)"
+],
+[
+1152,
+1153,
+"Ducado da Aquitânia (Henrique Plantageneta e Leonor)"
+]
+]
+},
+"gasconha": {
+"pt": "Ducado da Gasconha",
+"qid": "Q2295939",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"borgonha-ducado": {
+"pt": "Ducado da Borgonha",
+"qid": "Q4712",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"bretanha": {
+"pt": "Ducado da Bretanha",
+"qid": "Q71747",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1300,
+"Ducado da Bretanha"
+]
+]
+},
+"canal": {
+"pt": "Ilhas do Canal",
+"qid": "Q25230",
+"pais": [
+[
+"inglaterra",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1300,
+"Ilhas do Canal"
+]
+]
+},
+"normandia": {
+"pt": "Ducado da Normandia",
+"qid": "Q842091",
+"pais": [
+[
+"franca",
+-9999,
+9999
+],
+[
+"inglaterra",
+1066,
+1203
+]
+],
+"nomes": [
+[
+1000,
+1203,
+"Ducado da Normandia"
+]
+]
+},
+"flandres": {
+"pt": "Condado de Flandres",
+"qid": "Q157070",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1300,
+"Condado de Flandres"
+]
+]
+},
+"champanhe": {
+"pt": "Condado de Champanhe",
+"qid": "Q546266",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"blois": {
+"pt": "Condado de Blois",
+"qid": "Q19336869",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"anjou": {
+"pt": "Condado de Anjou",
+"qid": "Q2991084",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1151,
+1153,
+"Condado de Anjou (Henrique Plantageneta)"
+]
+]
+},
+"maine": {
+"pt": "Condado do Maine",
+"qid": "Q732738",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"touraine": {
+"pt": "Condado de Touraine",
+"qid": "Q605051",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"poitou": {
+"pt": "Condado de Poitou",
+"qid": "Q2991374",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1152,
+1153,
+"Condado de Poitou (Leonor e Henrique Plantageneta)"
+]
+]
+},
+"vexin": {
+"pt": "Condado do Vexin",
+"qid": "Q1476089",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"vermandois": {
+"pt": "Condado de Vermandois",
+"qid": "Q26385",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"artois": {
+"pt": "Condado de Artois",
+"qid": "Q778266",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"bolonha-condado": {
+"pt": "Condado de Bolonha",
+"qid": "Q1431527",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"nevers": {
+"pt": "Condado de Nevers",
+"qid": "Q2070440",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"rouergue": {
+"pt": "Condado de Rouergue",
+"qid": "Q590016",
+"pais": [
+[
+"toulouse",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"auvergne": {
+"pt": "Condado de Auvérnia",
+"qid": "Q3136880",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"armagnac": {
+"pt": "Condado de Armagnac",
+"qid": "Q1411349",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"perigord": {
+"pt": "Condado de Périgord",
+"qid": "Q1947408",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"foix": {
+"pt": "Condado de Foix",
+"qid": "Q1481436",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"delfinado": {
+"pt": "Delfinado",
+"qid": "Q19955992",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"orange": {
+"pt": "Principado de Orange",
+"qid": "Q2281221",
+"pais": [
+[
+"sri",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"anjou-capeto": {
+"pt": "Terras dos Anjou capetianos",
+"qid": "Q939200",
+"pais": [
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"inglaterra": {
+"pt": "Reino da Inglaterra",
+"qid": "Q179876",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Reino da Inglaterra"
+]
+]
+},
+"plantageneta": {
+"pt": "Império Plantageneta",
+"qid": "Q538677",
+"pais": [
+[
+"inglaterra",
+-9999,
+9999
+],
+[
+"franca",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"dinamarca-inglaterra": {
+"pt": "Reino de Dinamarca e Inglaterra (Canuto)",
+"qid": "Q111953993",
+"pais": [],
+"nomes": []
+},
+"mar-do-norte": {
+"pt": "Império do Mar do Norte (Canuto)",
+"qid": "Q3281269",
+"pais": [],
+"nomes": []
+},
+"escocia": {
+"pt": "Reino da Escócia",
+"qid": "Q230791",
+"pais": [],
+"nomes": [
+[
+1000,
+1289,
+"Reino da Escócia"
+],
+[
+1290,
+1291,
+"Reino da Escócia (interregno; guardiões)"
+],
+[
+1292,
+1295,
+"Reino da Escócia"
+],
+[
+1296,
+1296,
+"Escócia (conquistada por Eduardo I da Inglaterra)"
+],
+[
+1297,
+1300,
+"Reino da Escócia (guardiões; guerra contra a Inglaterra)"
+]
+]
+},
+"strathclyde": {
+"pt": "Reino de Strathclyde",
+"qid": "Q225890",
+"pais": [],
+"nomes": [
+[
+1000,
+1018,
+"Reino de Strathclyde (Alt Clud)"
+]
+]
+},
+"galloway": {
+"pt": "Reino de Galloway",
+"qid": "Q6680084",
+"pais": [
+[
+"escocia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"ilhas": {
+"pt": "Reino de Man e das Ilhas",
+"qid": "Q459188",
+"pais": [
+[
+"noruega",
+1098,
+1265
+]
+],
+"nomes": [
+[
+1079,
+1265,
+"Reino de Man e das Ilhas"
+]
+]
+},
+"gales": {
+"pt": "Reinos galeses",
+"qid": "Q849967",
+"pais": [],
+"nomes": []
+},
+"gwynedd": {
+"pt": "Reino de Gwynedd",
+"qid": "Q816814",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"powys": {
+"pt": "Reino de Powys",
+"qid": "Q769782",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"powys-fadog": {
+"pt": "Powys Fadog",
+"qid": "Q2564694",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"powys-wenwynwyn": {
+"pt": "Powys Wenwynwyn",
+"qid": "Q2670639",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"deheubarth": {
+"pt": "Reino de Deheubarth",
+"qid": "Q837136",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"gwent": {
+"pt": "Reino de Gwent",
+"qid": "Q2594661",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"morgannwg": {
+"pt": "Reino de Morgannwg",
+"qid": "Q13131807",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"brycheiniog": {
+"pt": "Reino de Brycheiniog",
+"qid": "Q954585",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"rhwng": {
+"pt": "Rhwng Gwy a Hafren",
+"qid": "Q2594680",
+"pais": [
+[
+"gales",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"irlanda": {
+"pt": "Irlanda (reinos gaélicos)",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1168,
+"Irlanda (reinos gaélicos)"
+],
+[
+1169,
+1170,
+"Irlanda (reinos gaélicos; invasão anglo-normanda)"
+],
+[
+1171,
+1176,
+"Irlanda (reinos gaélicos; senhores anglo-normandos sob Henrique II)"
+]
+]
+},
+"leinster": {
+"pt": "Reino de Leinster",
+"qid": "Q4671762",
+"pais": [
+[
+"irlanda",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"meath": {
+"pt": "Reino de Meath",
+"qid": "Q2089487",
+"pais": [
+[
+"irlanda",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"thomond": {
+"pt": "Reino de Thomond",
+"qid": "Q1688151",
+"pais": [
+[
+"irlanda",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"desmond": {
+"pt": "Reino de Desmond",
+"qid": "Q904346",
+"pais": [
+[
+"irlanda",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"dublin": {
+"pt": "Reino nórdico de Dublin",
+"qid": null,
+"pais": [
+[
+"irlanda",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"meath-senhorio": {
+"pt": "Senhorio de Meath",
+"qid": "Q16257815",
+"pais": [
+[
+"inglaterra",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"cordova": {
+"pt": "Califado de Córdoba",
+"qid": "Q171740",
+"pais": [],
+"nomes": [
+[
+1000,
+1030,
+"Califado de Córdoba"
+]
+]
+},
+"taifas": {
+"pt": "Taifas da Península Ibérica",
+"qid": "Q217177",
+"pais": [],
+"nomes": []
+},
+"t-toledo": {
+"pt": "Taifa de Toledo",
+"qid": "Q13534654",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1018,
+1084,
+"Taifa de Toledo"
+]
+]
+},
+"t-badajoz": {
+"pt": "Taifa de Badajoz",
+"qid": "Q276841",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1009,
+1093,
+"Taifa de Badajoz"
+],
+[
+1144,
+1149,
+"Taifa de Badajoz (segundas taifas)"
+]
+]
+},
+"t-sevilha": {
+"pt": "Taifa de Sevilha",
+"qid": "Q276951",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1031,
+1090,
+"Taifas de Sevilha, Córdoba e outras"
+]
+]
+},
+"t-saragoca": {
+"pt": "Taifa de Saragoça",
+"qid": "Q33061",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1013,
+1109,
+"Taifa de Saragoça"
+]
+]
+},
+"t-valencia": {
+"pt": "Taifa de Valência",
+"qid": "Q676811",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1010,
+1063,
+"Taifa de Valência"
+],
+[
+1076,
+1085,
+"Taifa de Valência"
+],
+[
+1086,
+1091,
+"Taifa de Valência (al-Qadir, vassalo de Castela)"
+],
+[
+1092,
+1093,
+"Taifa de Valência (Ibn Jahhaf)"
+],
+[
+1094,
+1098,
+"Valência (El Cid)"
+],
+[
+1099,
+1101,
+"Valência (Jimena, viúva do Cid)"
+],
+[
+1145,
+1171,
+"Taifa de Valência e Múrcia"
+],
+[
+1229,
+1237,
+"Taifa de Valência (Zayyan ibn Mardanish)"
+]
+]
+},
+"t-murcia": {
+"pt": "Taifa de Múrcia",
+"qid": "Q921067",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1228,
+1242,
+"Taifa de Múrcia (Ibn Hud)"
+],
+[
+1243,
+1265,
+"Reino de Múrcia (vassalo de Castela)"
+]
+]
+},
+"t-denia": {
+"pt": "Taifa de Dénia",
+"qid": "Q252323",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1081,
+1089,
+"Taifa de Lérida, Tortosa e Dénia"
+]
+]
+},
+"t-granada": {
+"pt": "Taifa de Granada",
+"qid": "Q205708",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1013,
+1089,
+"Taifa de Granada"
+],
+[
+1145,
+1237,
+"Granada (al-Andalus muçulmano)"
+]
+]
+},
+"t-almeria": {
+"pt": "Taifa de Almeria",
+"qid": "Q2580032",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-cordova": {
+"pt": "Taifa de Córdoba",
+"qid": "Q2285679",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-tortosa": {
+"pt": "Taifa de Tortosa",
+"qid": "Q605930",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-albarracin": {
+"pt": "Taifa de Albarracín",
+"qid": "Q2060937",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-alpuente": {
+"pt": "Taifa de Alpuente",
+"qid": "Q2670895",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-arcos": {
+"pt": "Taifa de Arcos",
+"qid": "Q2390604",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-carmona": {
+"pt": "Taifa de Carmona",
+"qid": "Q2668584",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-moron": {
+"pt": "Taifa de Morón",
+"qid": "Q2666791",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-ronda": {
+"pt": "Taifa de Ronda",
+"qid": "Q2524715",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-niebla": {
+"pt": "Taifa de Niebla",
+"qid": "Q2668600",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-huelva": {
+"pt": "Taifa de Saltes e Huelva",
+"qid": "Q2081763",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-tejada": {
+"pt": "Taifa de Tejada",
+"qid": "Q2522604",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-algeciras": {
+"pt": "Taifa de Algeciras",
+"qid": "Q1183407",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-ceuta": {
+"pt": "Taifa de Ceuta",
+"qid": "Q5947557",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-silves": {
+"pt": "Taifa de Silves",
+"qid": "Q1994569",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"t-faro": {
+"pt": "Taifa de Santa Maria do Algarve",
+"qid": "Q2077765",
+"pais": [
+[
+"taifas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"leao-castela": {
+"pt": "Reino de Leão e Castela",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1037,
+1064,
+"Reino de Leão e Castela (Fernando I)"
+],
+[
+1072,
+1125,
+"Reino de Leão e Castela"
+],
+[
+1126,
+1156,
+"Reino de Leão e Castela (Afonso VII)"
+]
+]
+},
+"leao": {
+"pt": "Reino de Leão",
+"qid": "Q175276",
+"pais": [
+[
+"leao-castela",
+1037,
+1064
+],
+[
+"leao-castela",
+1072,
+1156
+]
+],
+"nomes": [
+[
+1000,
+1034,
+"Reino de Leão"
+],
+[
+1035,
+1036,
+"Reinos de Leão e de Castela e taifas muçulmanas"
+],
+[
+1157,
+1229,
+"Reino de Leão"
+]
+]
+},
+"galiza": {
+"pt": "Reino da Galiza",
+"qid": "Q303421",
+"pais": [
+[
+"leao",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"castela": {
+"pt": "Reino de Castela",
+"qid": "Q179293",
+"pais": [
+[
+"leao",
+1000,
+1035
+],
+[
+"leao-castela",
+1037,
+1064
+],
+[
+"leao-castela",
+1072,
+1156
+]
+],
+"nomes": [
+[
+1000,
+1034,
+"Condado de Castela"
+],
+[
+1157,
+1229,
+"Reino de Castela"
+]
+]
+},
+"castela-coroa": {
+"pt": "Coroa de Castela",
+"qid": "Q217196",
+"pais": [],
+"nomes": [
+[
+1230,
+1300,
+"Coroa de Castela"
+]
+]
+},
+"portugal-condado": {
+"pt": "Condado Portucalense",
+"qid": "Q1139807",
+"pais": [
+[
+"leao",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1064,
+"Condado Portucalense"
+],
+[
+1096,
+1138,
+"Condado Portucalense"
+]
+]
+},
+"portugal": {
+"pt": "Reino de Portugal",
+"qid": "Q45670",
+"pais": [],
+"nomes": [
+[
+1139,
+1300,
+"Reino de Portugal"
+]
+]
+},
+"navarra": {
+"pt": "Reino de Navarra (Pamplona)",
+"qid": "Q200262",
+"pais": [],
+"nomes": [
+[
+1162,
+1300,
+"Reino de Navarra"
+]
+]
+},
+"aragao": {
+"pt": "Reino de Aragão",
+"qid": "Q199442",
+"pais": [],
+"nomes": [
+[
+1000,
+1034,
+"Condado de Aragão (Reino de Pamplona)"
+],
+[
+1035,
+1075,
+"Reino de Aragão"
+],
+[
+1076,
+1133,
+"Reino de Aragão e Pamplona"
+],
+[
+1134,
+1136,
+"Reino de Aragão"
+]
+]
+},
+"aragao-coroa": {
+"pt": "Coroa de Aragão",
+"qid": "Q204920",
+"pais": [],
+"nomes": [
+[
+1137,
+1300,
+"Coroa de Aragão"
+]
+]
+},
+"barcelona": {
+"pt": "Condado de Barcelona",
+"qid": "Q1233672",
+"pais": [],
+"nomes": [
+[
+1000,
+1136,
+"Condado de Barcelona"
+]
+]
+},
+"urgel": {
+"pt": "Condado de Urgel",
+"qid": "Q1514510",
+"pais": [],
+"nomes": []
+},
+"andorra": {
+"pt": "Andorra",
+"qid": "Q228",
+"pais": [],
+"nomes": [
+[
+1278,
+1300,
+"Andorra"
+]
+]
+},
+"osona": {
+"pt": "Condado de Osona",
+"qid": "Q1541779",
+"pais": [
+[
+"barcelona",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"berga": {
+"pt": "Condado de Berga",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"ampurias": {
+"pt": "Condado de Ampúrias",
+"qid": "Q1541699",
+"pais": [],
+"nomes": []
+},
+"rossilhao": {
+"pt": "Condado de Rossilhão",
+"qid": "Q13522657",
+"pais": [],
+"nomes": [
+[
+1000,
+1171,
+"Condado de Rossilhão"
+]
+]
+},
+"pallars": {
+"pt": "Condado de Pallars",
+"qid": "Q1541787",
+"pais": [],
+"nomes": []
+},
+"pallars-jussa": {
+"pt": "Condado de Pallars Jussà",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"pallars-sobira": {
+"pt": "Condado de Pallars Sobirà",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"ribagorca": {
+"pt": "Condado de Ribagorça",
+"qid": "Q1297894",
+"pais": [],
+"nomes": []
+},
+"maiorca": {
+"pt": "Reino de Maiorca",
+"qid": "Q836676",
+"pais": [],
+"nomes": [
+[
+1276,
+1285,
+"Reino de Maiorca"
+],
+[
+1286,
+1294,
+"Reino de Maiorca (Rossilhão e Cerdanha)"
+],
+[
+1295,
+1300,
+"Reino de Maiorca"
+]
+]
+},
+"granada": {
+"pt": "Emirado de Granada (nasridas)",
+"qid": "Q238445",
+"pais": [],
+"nomes": [
+[
+1238,
+1300,
+"Emirado de Granada (nasridas)"
+]
+]
+},
+"couto-misto": {
+"pt": "Couto Misto",
+"qid": "Q953432",
+"pais": [],
+"nomes": []
+},
+"almoravidas": {
+"pt": "Império Almorávida",
+"qid": "Q75613",
+"pais": [],
+"nomes": [
+[
+1058,
+1146,
+"Império Almorávida"
+]
+]
+},
+"almoadas": {
+"pt": "Califado Almóada",
+"qid": "Q199688",
+"pais": [],
+"nomes": [
+[
+1147,
+1247,
+"Califado Almóada"
+]
+]
+},
+"merinidas": {
+"pt": "Sultanato Merínida",
+"qid": "Q582861",
+"pais": [],
+"nomes": [
+[
+1269,
+1300,
+"Sultanato Merínida (Marrocos)"
+]
+]
+},
+"zianidas": {
+"pt": "Reino Zayyanida de Tlemcen",
+"qid": "Q307697",
+"pais": [],
+"nomes": [
+[
+1235,
+1300,
+"Reino Zayyanida de Tlemcen e cidades costeiras"
+]
+]
+},
+"hafsidas": {
+"pt": "Reino Haféssida de Túnis",
+"qid": "Q752662",
+"pais": [],
+"nomes": [
+[
+1229,
+1300,
+"Reino Haféssida de Túnis"
+]
+]
+},
+"ziridas": {
+"pt": "Reino Zírida",
+"qid": "Q205718",
+"pais": [],
+"nomes": []
+},
+"hamadidas": {
+"pt": "Reino Hamádida",
+"qid": "Q588672",
+"pais": [],
+"nomes": []
+},
+"nekor": {
+"pt": "Emirado de Nekor",
+"qid": "Q1709337",
+"pais": [],
+"nomes": []
+},
+"berguatas": {
+"pt": "Confederação Berguata",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"fatimidas": {
+"pt": "Califado Fatímida",
+"qid": "Q160307",
+"pais": [],
+"nomes": []
+},
+"aiubidas": {
+"pt": "Sultanato Aiúbida",
+"qid": "Q180114",
+"pais": [],
+"nomes": [
+[
+1174,
+1249,
+"Sultanato Aiúbida"
+],
+[
+1250,
+1259,
+"Sultanato Aiúbida (an-Nasir Yusuf; Damasco e Alepo)"
+]
+]
+},
+"mamelucos": {
+"pt": "Sultanato Mameluco",
+"qid": "Q282428",
+"pais": [],
+"nomes": [
+[
+1260,
+1300,
+"Sultanato Mameluco"
+]
+]
+},
+"abassidas": {
+"pt": "Califado Abássida",
+"qid": "Q12536",
+"pais": [],
+"nomes": [
+[
+1000,
+1257,
+"Califado Abássida (Bagdá)"
+]
+]
+},
+"buidas": {
+"pt": "Emirados Buídas",
+"qid": "Q273874",
+"pais": [
+[
+"abassidas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"hamdanidas": {
+"pt": "Emirados Hamdânidas",
+"qid": "Q837187",
+"pais": [
+[
+"abassidas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"ucailidas": {
+"pt": "Emirado Ucaílida",
+"qid": "Q1760404",
+"pais": [
+[
+"abassidas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"mirdassidas": {
+"pt": "Emirado Mirdássida (Alepo)",
+"qid": null,
+"pais": [
+[
+"fatimidas",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"marwanidas": {
+"pt": "Emirado Marwânida",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1084,
+"Emirado Marwânida (Diyar Bakr)"
+]
+]
+},
+"seljucidas": {
+"pt": "Império Seljúcida",
+"qid": "Q3708094",
+"pais": [
+[
+"abassidas",
+1055,
+1194
+]
+],
+"nomes": []
+},
+"emirados-anatolia": {
+"pt": "Emirados turcos da Anatólia oriental (Artúquidas, Saltúquidas e outros)",
+"qid": null,
+"pais": [
+[
+"rum",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"rum": {
+"pt": "Sultanato de Rum",
+"qid": "Q975405",
+"pais": [
+[
+"seljucidas",
+1077,
+1092
+],
+[
+"mongois",
+1243,
+1255
+],
+[
+"ilcanato",
+1256,
+1300
+]
+],
+"nomes": []
+},
+"danismendidas": {
+"pt": "Emirado Danismêndida",
+"qid": "Q846670",
+"pais": [],
+"nomes": []
+},
+"zenguidas": {
+"pt": "Zengidas",
+"qid": "Q189545",
+"pais": [
+[
+"seljucidas",
+1127,
+1157
+]
+],
+"nomes": []
+},
+"corasmia": {
+"pt": "Império Corásmio",
+"qid": "Q63134381",
+"pais": [],
+"nomes": []
+},
+"eldiguzidas": {
+"pt": "Atabegado do Azerbaijão (Eldiguzidas)",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1136,
+1224,
+"Atabegado do Azerbaijão (Eldiguzidas)"
+]
+]
+},
+"mongois": {
+"pt": "Império Mongol",
+"qid": "Q12557",
+"pais": [],
+"nomes": []
+},
+"ilcanato": {
+"pt": "Ilcanato",
+"qid": "Q178084",
+"pais": [
+[
+"mongois",
+1256,
+1293
+]
+],
+"nomes": [
+[
+1256,
+1300,
+"Ilcanato"
+]
+]
+},
+"horda-ouro": {
+"pt": "Horda de Ouro",
+"qid": "Q79965",
+"pais": [
+[
+"mongois",
+1227,
+1293
+]
+],
+"nomes": [
+[
+1236,
+1300,
+"Horda de Ouro"
+]
+]
+},
+"otomanos": {
+"pt": "Beilhique Otomano",
+"qid": "Q12560",
+"pais": [],
+"nomes": []
+},
+"cilicia": {
+"pt": "Reino Armênio da Cilícia",
+"qid": "Q335088",
+"pais": [],
+"nomes": [
+[
+1080,
+1197,
+"Principado Armênio da Cilícia (Rubênidas)"
+],
+[
+1198,
+1300,
+"Reino Armênio da Cilícia"
+]
+]
+},
+"armenia": {
+"pt": "Armênia (reinos bagrátidas)",
+"qid": "Q2622868",
+"pais": [],
+"nomes": [
+[
+1000,
+1044,
+"Armênia (reinos bagrátidas e emirado de Dvin)"
+]
+]
+},
+"vaspuracania": {
+"pt": "Reino de Vaspurakan",
+"qid": "Q5228183",
+"pais": [],
+"nomes": [
+[
+1000,
+1020,
+"Reino de Vaspurakan (Artsruni)"
+]
+]
+},
+"georgia": {
+"pt": "Reino da Geórgia",
+"qid": "Q154667",
+"pais": [],
+"nomes": [
+[
+1008,
+1258,
+"Reino da Geórgia"
+],
+[
+1259,
+1300,
+"Reino da Geórgia Ocidental (Imereti)"
+]
+]
+},
+"alanos": {
+"pt": "Alanos e povos do Cáucaso Norte",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Cáucaso do Norte (povos das montanhas e Daguestão)"
+]
+]
+},
+"edessa": {
+"pt": "Condado de Edessa",
+"qid": "Q232806",
+"pais": [],
+"nomes": [
+[
+1098,
+1143,
+"Condado de Edessa"
+]
+]
+},
+"antioquia": {
+"pt": "Principado de Antioquia",
+"qid": "Q235030",
+"pais": [],
+"nomes": [
+[
+1098,
+1267,
+"Principado de Antioquia"
+]
+]
+},
+"tripoli": {
+"pt": "Condado de Trípoli",
+"qid": "Q272033",
+"pais": [],
+"nomes": [
+[
+1109,
+1186,
+"Condado de Trípoli e senhorios cruzados (Beirute, Sídon, Tiro)"
+],
+[
+1187,
+1190,
+"Condado de Trípoli e Tiro (cruzados)"
+],
+[
+1191,
+1288,
+"Condado de Trípoli e senhorios cruzados (Beirute, Sídon, Tiro)"
+]
+]
+},
+"chipre": {
+"pt": "Reino de Chipre (Lusignan)",
+"qid": "Q213638",
+"pais": [],
+"nomes": [
+[
+1185,
+1190,
+"Chipre (Isaac Comneno)"
+],
+[
+1191,
+1191,
+"Chipre (Cavaleiros Templários)"
+],
+[
+1192,
+1300,
+"Reino de Chipre (Lusignan)"
+]
+]
+},
+"bizancio": {
+"pt": "Império Bizantino",
+"qid": "Q12544",
+"pais": [],
+"nomes": [
+[
+1000,
+1203,
+"Império Bizantino"
+],
+[
+1261,
+1300,
+"Império Bizantino"
+]
+]
+},
+"niceia": {
+"pt": "Império de Niceia",
+"qid": "Q181254",
+"pais": [],
+"nomes": [
+[
+1204,
+1260,
+"Império de Niceia"
+]
+]
+},
+"trebizonda": {
+"pt": "Império de Trebizonda",
+"qid": "Q178913",
+"pais": [],
+"nomes": [
+[
+1204,
+1300,
+"Império de Trebizonda"
+]
+]
+},
+"latino": {
+"pt": "Império Latino de Constantinopla",
+"qid": "Q178897",
+"pais": [],
+"nomes": [
+[
+1204,
+1260,
+"Império Latino de Constantinopla"
+]
+]
+},
+"tessalonica": {
+"pt": "Reino de Tessalônica (latino)",
+"qid": "Q325461",
+"pais": [
+[
+"latino",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1204,
+1223,
+"Reino de Tessalônica (latino)"
+]
+]
+},
+"tessalonica-imperio": {
+"pt": "Império de Tessalônica",
+"qid": "Q623151",
+"pais": [],
+"nomes": [
+[
+1224,
+1229,
+"Império de Tessalônica (Comnenos Ducas)"
+],
+[
+1230,
+1237,
+"Império de Tessalônica (vassalo da Bulgária)"
+],
+[
+1238,
+1241,
+"Império de Tessalônica"
+],
+[
+1242,
+1245,
+"Despotado de Tessalônica (vassalo de Niceia)"
+]
+]
+},
+"epiro": {
+"pt": "Despotado do Epiro",
+"qid": "Q187684",
+"pais": [],
+"nomes": [
+[
+1204,
+1204,
+"Epiro (senhores locais)"
+],
+[
+1205,
+1300,
+"Despotado do Epiro"
+]
+]
+},
+"atenas": {
+"pt": "Ducado de Atenas",
+"qid": "Q334714",
+"pais": [
+[
+"latino",
+1205,
+1261
+]
+],
+"nomes": []
+},
+"acaia": {
+"pt": "Principado da Acaia",
+"qid": "Q332005",
+"pais": [
+[
+"latino",
+1205,
+1261
+]
+],
+"nomes": [
+[
+1205,
+1300,
+"Principado da Acaia"
+]
+]
+},
+"negroponte": {
+"pt": "Senhorio de Negroponte",
+"qid": "Q428634",
+"pais": [
+[
+"veneza",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"arquipelago": {
+"pt": "Ducado do Arquipélago (Naxos)",
+"qid": "Q777981",
+"pais": [
+[
+"latino",
+1207,
+1261
+]
+],
+"nomes": []
+},
+"rodes": {
+"pt": "Senhorio de Rodes",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"tessalia": {
+"pt": "Tessália",
+"qid": "Q166919",
+"pais": [],
+"nomes": []
+},
+"cefalonia": {
+"pt": "Condado palatino de Cefalônia e Zante",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"teodoro": {
+"pt": "Principado de Teodoro",
+"qid": "Q874954",
+"pais": [],
+"nomes": []
+},
+"bulgaria1": {
+"pt": "Primeiro Império Búlgaro",
+"qid": "Q203817",
+"pais": [],
+"nomes": []
+},
+"bulgaria": {
+"pt": "Segundo Império Búlgaro",
+"qid": "Q420759",
+"pais": [],
+"nomes": [
+[
+1187,
+1300,
+"Império Búlgaro"
+]
+]
+},
+"servia-gp": {
+"pt": "Grão-Principado da Sérvia",
+"qid": "Q1311990",
+"pais": [
+[
+"bizancio",
+1091,
+1180
+]
+],
+"nomes": [
+[
+1091,
+1180,
+"Grão-Principado da Sérvia (vassalo de Bizâncio)"
+],
+[
+1181,
+1216,
+"Grão-Principado da Sérvia"
+]
+]
+},
+"servia": {
+"pt": "Reino da Sérvia",
+"qid": "Q2415003",
+"pais": [],
+"nomes": [
+[
+1217,
+1300,
+"Reino da Sérvia"
+]
+]
+},
+"sirmia": {
+"pt": "Reino da Sírmia",
+"qid": "Q6412664",
+"pais": [
+[
+"hungria",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"doclea": {
+"pt": "Dóclea",
+"qid": "Q1252942",
+"pais": [],
+"nomes": []
+},
+"bosnia": {
+"pt": "Banato da Bósnia",
+"qid": "Q3627069",
+"pais": [
+[
+"hungria",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1153,
+"Bósnia"
+],
+[
+1154,
+1300,
+"Banato da Bósnia"
+]
+]
+},
+"croacia": {
+"pt": "Reino da Croácia",
+"qid": "Q858841",
+"pais": [
+[
+"hungria",
+1102,
+1300
+]
+],
+"nomes": [
+[
+1000,
+1101,
+"Reino da Croácia"
+]
+]
+},
+"hungria": {
+"pt": "Reino da Hungria",
+"qid": "Q171150",
+"pais": [],
+"nomes": [
+[
+1000,
+1240,
+"Reino da Hungria"
+],
+[
+1241,
+1241,
+"Reino da Hungria (invasão mongol)"
+],
+[
+1242,
+1300,
+"Reino da Hungria"
+]
+]
+},
+"valaquia": {
+"pt": "Valáquia e Moldávia (governantes locais)",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Valáquia (voivodados locais)"
+]
+]
+},
+"polonia": {
+"pt": "Polônia",
+"qid": "Q8890160",
+"pais": [],
+"nomes": [
+[
+1000,
+1024,
+"Ducado da Polônia (Piastas)"
+],
+[
+1025,
+1030,
+"Reino da Polônia (Piastas)"
+],
+[
+1031,
+1038,
+"Polônia (crise dinástica e revolta pagã)"
+],
+[
+1039,
+1075,
+"Ducado da Polônia (Piastas)"
+],
+[
+1076,
+1078,
+"Reino da Polônia (Piastas)"
+],
+[
+1079,
+1137,
+"Ducado da Polônia (Piastas)"
+],
+[
+1138,
+1294,
+"Polônia (ducados; grão-duques de Cracóvia)"
+],
+[
+1295,
+1295,
+"Reino da Polônia"
+],
+[
+1296,
+1299,
+"Polônia (ducados; grão-duques de Cracóvia)"
+],
+[
+1300,
+1300,
+"Reino da Polônia"
+]
+]
+},
+"silesia": {
+"pt": "Ducado da Silésia",
+"qid": "Q568638",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1137,
+"Silésia (Polônia dos Piastas)"
+],
+[
+1138,
+1300,
+"Ducados da Silésia (Piastas)"
+]
+]
+},
+"grande-polonia": {
+"pt": "Ducado da Grande Polônia",
+"qid": "Q1515009",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"masovia": {
+"pt": "Ducado da Masóvia",
+"qid": "Q2361927",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"sandomierz": {
+"pt": "Ducado de Sandomierz",
+"qid": "Q16933165",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"cracovia": {
+"pt": "Grão-Ducado de Cracóvia",
+"qid": "Q688918",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"cujavia": {
+"pt": "Ducado da Cujávia",
+"qid": "Q11750543",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"kalisz": {
+"pt": "Ducado de Kalisz",
+"qid": "Q16570037",
+"pais": [
+[
+"polonia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"opole": {
+"pt": "Ducado de Opole",
+"qid": "Q661980",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"wroclaw": {
+"pt": "Ducado da Breslávia",
+"qid": "Q325725",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"glogow": {
+"pt": "Ducado de Głogów",
+"qid": "Q684501",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"legnica": {
+"pt": "Ducado de Legnica",
+"qid": "Q570740",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"jawor": {
+"pt": "Ducado de Jawor",
+"qid": "Q561204",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"raciborz": {
+"pt": "Ducado de Racibórz",
+"qid": "Q700117",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"bytom": {
+"pt": "Ducado de Bytom",
+"qid": "Q682001",
+"pais": [
+[
+"silesia",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"prussianos": {
+"pt": "Prussianos antigos",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"teutonicos": {
+"pt": "Estado da Ordem Teutônica",
+"qid": "Q48189",
+"pais": [],
+"nomes": [
+[
+1230,
+1276,
+"Estado da Ordem Teutônica (conquista da Prússia)"
+],
+[
+1277,
+1300,
+"Estado da Ordem Teutônica"
+]
+]
+},
+"espada": {
+"pt": "Irmãos Livonianos da Espada",
+"qid": "Q157605",
+"pais": [],
+"nomes": []
+},
+"riga": {
+"pt": "Arcebispado de Riga",
+"qid": "Q15471939",
+"pais": [
+[
+"sri",
+1207,
+1300
+]
+],
+"nomes": []
+},
+"dorpat": {
+"pt": "Bispado de Dorpat",
+"qid": "Q389360",
+"pais": [
+[
+"sri",
+1225,
+1300
+]
+],
+"nomes": []
+},
+"osel": {
+"pt": "Bispado de Ösel-Wiek",
+"qid": "Q669032",
+"pais": [
+[
+"sri",
+1228,
+1300
+]
+],
+"nomes": []
+},
+"curlandia-b": {
+"pt": "Bispado da Curlândia",
+"qid": "Q870877",
+"pais": [
+[
+"teutonicos",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"balticos": {
+"pt": "Povos bálticos e estonianos",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"curonianos": {
+"pt": "Curonianos e semigálios",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"jersika": {
+"pt": "Principado de Jersika",
+"qid": "Q1687929",
+"pais": [],
+"nomes": []
+},
+"koknese": {
+"pt": "Principado de Koknese",
+"qid": "Q2502248",
+"pais": [],
+"nomes": []
+},
+"lituania": {
+"pt": "Grão-Ducado da Lituânia",
+"qid": "Q49683",
+"pais": [],
+"nomes": [
+[
+1236,
+1250,
+"Grão-Ducado da Lituânia"
+],
+[
+1251,
+1263,
+"Reino da Lituânia (Mindaugas)"
+],
+[
+1264,
+1300,
+"Grão-Ducado da Lituânia"
+]
+]
+},
+"dinamarca": {
+"pt": "Reino da Dinamarca",
+"qid": "Q756617",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Reino da Dinamarca"
+]
+]
+},
+"noruega": {
+"pt": "Reino da Noruega",
+"qid": "Q20",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Reino da Noruega"
+]
+]
+},
+"suecia": {
+"pt": "Reino da Suécia",
+"qid": "Q2460755",
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Reino da Suécia"
+]
+]
+},
+"gutes": {
+"pt": "Gotlândia (gutes)",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1300,
+"Gotlândia (gutes)"
+]
+]
+},
+"nordicos-menores": {
+"pt": "Pequenos reinos nórdicos",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"jamtland": {
+"pt": "Jämtland (jamtes)",
+"qid": "Q211661",
+"pais": [
+[
+"noruega",
+1178,
+1300
+]
+],
+"nomes": [
+[
+1000,
+1177,
+"Jämtland (jamtes)"
+]
+]
+},
+"vikings": {
+"pt": "Cidades nórdicas da Irlanda",
+"qid": "Q12567",
+"pais": [
+[
+"irlanda",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"feroe": {
+"pt": "Ilhas Faroé",
+"qid": null,
+"pais": [
+[
+"noruega",
+1035,
+1300
+]
+],
+"nomes": [
+[
+1000,
+1300,
+"Ilhas Faroé"
+]
+]
+},
+"samis": {
+"pt": "Sámis",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"fino-ugricos": {
+"pt": "Povos fino-úgricos",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"carelios": {
+"pt": "Carélios",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"siberianos": {
+"pt": "Povos do norte da Sibéria",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"rus": {
+"pt": "Rus de Kiev",
+"qid": "Q1108445",
+"pais": [],
+"nomes": []
+},
+"novgorod": {
+"pt": "República de Novgorod",
+"qid": "Q151536",
+"pais": [
+[
+"rus",
+1000,
+1240
+]
+],
+"nomes": [
+[
+1000,
+1135,
+"Principado de Novgorod (Rus de Kiev)"
+],
+[
+1136,
+1300,
+"República de Novgorod"
+]
+]
+},
+"pskov": {
+"pt": "República de Pskov",
+"qid": "Q317078",
+"pais": [
+[
+"novgorod",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"kiev": {
+"pt": "Principado de Kiev",
+"qid": "Q1483430",
+"pais": [
+[
+"rus",
+1000,
+1240
+],
+[
+"horda-ouro",
+1241,
+1300
+]
+],
+"nomes": [
+[
+1000,
+1053,
+"Grão-Principado de Kiev (Rus de Kiev)"
+],
+[
+1054,
+1239,
+"Principado de Kiev"
+],
+[
+1240,
+1300,
+"Principado de Kiev e terras rutenas (vassalos da Horda de Ouro)"
+]
+]
+},
+"chernigov": {
+"pt": "Principado de Chernigov",
+"qid": "Q1322662",
+"pais": [
+[
+"rus",
+1000,
+1240
+],
+[
+"horda-ouro",
+1241,
+1300
+]
+],
+"nomes": [
+[
+1000,
+1023,
+"Chernigov (Rus de Kiev)"
+],
+[
+1024,
+1035,
+"Principado de Chernigov (Mstislav)"
+],
+[
+1036,
+1053,
+"Chernigov (Rus de Kiev)"
+],
+[
+1054,
+1239,
+"Principado de Chernigov"
+],
+[
+1240,
+1300,
+"Principado de Chernigov (vassalo da Horda de Ouro)"
+]
+]
+},
+"pereiaslav": {
+"pt": "Principado de Pereiaslav",
+"qid": "Q1261908",
+"pais": [
+[
+"rus",
+1000,
+1240
+]
+],
+"nomes": []
+},
+"smolensk": {
+"pt": "Principado de Smolensk",
+"qid": "Q1483495",
+"pais": [
+[
+"rus",
+1000,
+1240
+]
+],
+"nomes": [
+[
+1000,
+1124,
+"Smolensk (Rus de Kiev)"
+],
+[
+1125,
+1300,
+"Principado de Smolensk"
+]
+]
+},
+"polotsk": {
+"pt": "Principado de Polotsk",
+"qid": "Q517333",
+"pais": [
+[
+"rus",
+1000,
+1240
+]
+],
+"nomes": []
+},
+"minsk": {
+"pt": "Principado de Minsk",
+"qid": "Q2662372",
+"pais": [
+[
+"polotsk",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1101,
+1300,
+"Principado de Minsk"
+]
+]
+},
+"vitebsk": {
+"pt": "Principado de Vitebsk",
+"qid": "Q2621010",
+"pais": [
+[
+"polotsk",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"drutsk": {
+"pt": "Principado de Drutsk",
+"qid": "Q2596884",
+"pais": [
+[
+"polotsk",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"turov": {
+"pt": "Principado de Turov e Pinsk",
+"qid": "Q671362",
+"pais": [
+[
+"rus",
+1000,
+1240
+]
+],
+"nomes": []
+},
+"rostov": {
+"pt": "Principado de Rostov-Suzdal",
+"qid": "Q83546",
+"pais": [
+[
+"rus",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1000,
+1156,
+"Rostov-Suzdal (Rus de Kiev)"
+]
+]
+},
+"vladimir": {
+"pt": "Grão-Principado de Vladimir",
+"qid": "Q83546",
+"pais": [
+[
+"rus",
+1157,
+1240
+],
+[
+"horda-ouro",
+1241,
+1300
+],
+[
+"rus-nordeste",
+1241,
+1300
+]
+],
+"nomes": [
+[
+1157,
+1237,
+"Grão-Principado de Vladimir"
+],
+[
+1238,
+1262,
+"Grão-Principado de Vladimir (vassalo dos mongóis)"
+]
+]
+},
+"moscou": {
+"pt": "Principado de Moscou",
+"qid": "Q170770",
+"pais": [
+[
+"vladimir",
+-9999,
+9999
+],
+[
+"horda-ouro",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1263,
+1300,
+"Principado de Moscou"
+]
+]
+},
+"tver": {
+"pt": "Principado de Tver",
+"qid": "Q163268",
+"pais": [
+[
+"vladimir",
+-9999,
+9999
+],
+[
+"horda-ouro",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1247,
+1300,
+"Principado de Tver"
+]
+]
+},
+"beloozero": {
+"pt": "Principado de Beloozero",
+"qid": "Q1967380",
+"pais": [
+[
+"vladimir",
+-9999,
+9999
+],
+[
+"horda-ouro",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"nijni": {
+"pt": "Principado de Níjni Novgorod",
+"qid": null,
+"pais": [
+[
+"vladimir",
+-9999,
+9999
+],
+[
+"horda-ouro",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"riaza": {
+"pt": "Principado de Riazã",
+"qid": "Q269109",
+"pais": [
+[
+"rus",
+1129,
+1240
+],
+[
+"horda-ouro",
+1241,
+1300
+],
+[
+"rus-nordeste",
+-9999,
+9999
+]
+],
+"nomes": [
+[
+1129,
+1300,
+"Principado de Riazã"
+]
+]
+},
+"rus-nordeste": {
+"pt": "Principados russos do nordeste",
+"qid": null,
+"pais": [
+[
+"horda-ouro",
+-9999,
+9999
+]
+],
+"nomes": []
+},
+"volinia": {
+"pt": "Principado da Volínia",
+"qid": "Q680472",
+"pais": [
+[
+"rus",
+1000,
+1198
+]
+],
+"nomes": [
+[
+1000,
+1017,
+"Volínia e Cidades de Cherven (Rus de Kiev)"
+],
+[
+1018,
+1030,
+"Volínia (Rus de Kiev)"
+],
+[
+1031,
+1068,
+"Volínia e Cidades de Cherven (Rus de Kiev)"
+],
+[
+1069,
+1084,
+"Volínia (Rus de Kiev)"
+]
+]
+},
+"galicia": {
+"pt": "Principado da Galícia (Halych)",
+"qid": "Q3403551",
+"pais": [
+[
+"rus",
+1000,
+1198
+]
+],
+"nomes": []
+},
+"galicia-volinia": {
+"pt": "Galícia–Volínia",
+"qid": "Q239502",
+"pais": [],
+"nomes": [
+[
+1199,
+1252,
+"Principado da Galícia–Volínia"
+],
+[
+1253,
+1300,
+"Reino da Galícia–Volínia (Rutênia)"
+]
+]
+},
+"pechenegues": {
+"pt": "Pechenegues e oguzes",
+"qid": null,
+"pais": [],
+"nomes": []
+},
+"cumanos": {
+"pt": "Cumânia (cumanos e quipchaques)",
+"qid": "Q1122052",
+"pais": [],
+"nomes": [
+[
+1055,
+1235,
+"Cumânia (cumanos e quipchaques)"
+]
+]
+},
+"alto-don": {
+"pt": "Estepe do Alto Don",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1238,
+"Estepe do Alto Don"
+]
+]
+},
+"bulgaria-volga": {
+"pt": "Bulgária do Volga",
+"qid": null,
+"pais": [],
+"nomes": [
+[
+1000,
+1235,
+"Bulgária do Volga"
+]
+]
+},
+"karakalpaks": {
+"pt": "Karakalpaks",
+"qid": null,
+"pais": [],
+"nomes": []
+}
+}

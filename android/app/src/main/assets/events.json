@@ -267,7 +267,8 @@
 "lon": 127.5,
 "k": "",
 "w": "en:Mumun pottery period",
-"p": 18
+"p": 18,
+"t": "Período arqueológico da Coreia, de cerca de 1500 a 300 a.C., ligado às origens da agricultura intensiva e das sociedades complexas."
 },
 {
 "n": "Batalha de Megido",
@@ -321,7 +322,8 @@
 "lon": -80.0,
 "k": "",
 "w": "en:Chorrera culture",
-"p": 10
+"p": 10,
+"t": "Cultura indígena que floresceu no Equador entre 1300 e 300 a.C., do litoral do Pacífico aos Andes."
 },
 {
 "n": "Início: XIX dinastia egípcia",
@@ -447,7 +449,8 @@
 "lon": 108.9,
 "k": "",
 "w": "en:Sa Huỳnh culture",
-"p": 18
+"p": 18,
+"t": "Cultura que floresceu no centro e no sul do atual Vietnã entre 1000 a.C. e 200 d.C.; é provável ancestral do povo cham."
 },
 {
 "n": "Início: XXII dinastia egípcia",
@@ -762,7 +765,7 @@
 "lat": 31.042,
 "lon": 32.545,
 "k": "mil",
-"w": "en:Battle of Pelusium",
+"w": "pt:Batalha de Pelúsio (525 a.C.)",
 "p": 24
 },
 {
@@ -826,7 +829,8 @@
 "lon": 27.1,
 "k": "mil",
 "w": "en:Battle of Lade",
-"p": 27
+"p": 27,
+"t": "Batalha naval de 494 a.C. em que os persas de Dario venceram as cidades jônias revoltadas, o que praticamente encerrou a Revolta Jônica."
 },
 {
 "n": "Primeira guerra médica",
@@ -909,7 +913,8 @@
 "lon": 14.054,
 "k": "mil",
 "w": "en:Battle of Cumae (474 BC)",
-"p": 20
+"p": 20,
+"t": "Batalha naval de 474 a.C. em que as frotas de Siracusa e Cumas enfrentaram os etruscos, no sul da Itália."
 },
 {
 "n": "Fundação: Reino Odrísio",
@@ -963,7 +968,8 @@
 "lon": 23.333,
 "k": "mil",
 "w": "en:Battle of Potidaea",
-"p": 22
+"p": 22,
+"t": "Batalha de 432 a.C. entre Atenas e um exército de Corinto e Potideia; foi um dos estopins da Guerra do Peloponeso."
 },
 {
 "n": "Peste de Atenas",
@@ -990,7 +996,8 @@
 "lon": 21.83,
 "k": "mil",
 "w": "en:Battle of Naupactus",
-"p": 18
+"p": 18,
+"t": "Batalha naval da Guerra do Peloponeso em que os 20 navios atenienses de Fórmio enfrentaram os 77 navios peloponésios de Cnemo."
 },
 {
 "n": "Batalha de Esfactéria",
@@ -1026,7 +1033,8 @@
 "lon": 22.4,
 "k": "mil",
 "w": "en:Battle of Mantinea (418 BC)",
-"p": 20
+"p": 20,
+"t": "Em 418 a.C., na Guerra do Peloponeso, Esparta e seus aliados derrotaram um exército de Argos, Atenas, Mantineia e outras cidades."
 },
 {
 "n": "Golpe ateniense de 411 a.C.",
@@ -1054,7 +1062,8 @@
 "lon": 27.89,
 "k": "mil",
 "w": "en:Battle of Cyzicus",
-"p": 18
+"p": 18,
+"t": "Em 410 a.C., na Guerra do Peloponeso, a frota ateniense de Alcibíades, Trasíbulo e Terâmenes destruiu a frota espartana de Míndaro."
 },
 {
 "n": "Batalha de Selino",
@@ -1072,7 +1081,8 @@
 "lon": 26.8,
 "k": "mil",
 "w": "en:Battle of Arginusae",
-"p": 26
+"p": 26,
+"t": "Na Guerra do Peloponeso, em 406 a.C., uma frota ateniense comandada por oito estrategos derrotou a frota espartana de Calicrátidas perto das ilhas Arginusas, a leste de Lesbos."
 },
 {
 "n": "Batalha de Notium",
@@ -1081,7 +1091,8 @@
 "lon": 26.848,
 "k": "mil",
 "w": "en:Battle of Notium",
-"p": 15
+"p": 15,
+"t": "Vitória naval espartana de 406 a.C., na Guerra do Peloponeso, depois que Antíoco, deixado no comando da frota ateniense, desobedeceu ordens e provocou o combate."
 },
 {
 "n": "Batalha de Egospótamos",
@@ -1199,7 +1210,8 @@
 "lon": 25.376,
 "k": "mil",
 "w": "en:Battle of Naxos",
-"p": 13
+"p": 13,
+"t": "Em 376 a.C., a nova frota ateniense de Cábrias derrotou os espartanos, o início da recuperação do domínio de Atenas no Egeu."
 },
 {
 "n": "Batalha de Tegira",
@@ -1226,7 +1238,8 @@
 "lon": 22.83,
 "k": "mil",
 "w": "en:Battle of Cynoscephalae (364 BC)",
-"p": 17
+"p": 17,
+"t": "Em 364 a.C., os tebanos e seus aliados tessálios, liderados por Pelópidas, derrotaram Alexandre de Feras; Pelópidas morreu na batalha."
 },
 {
 "n": "Batalha de Mantineia",
@@ -1279,7 +1292,7 @@
 "lat": 40.849,
 "lon": 14.054,
 "k": "mil",
-"w": "en:Battle of Mount Gaurus",
+"w": "pt:Batalha de Monte Gauro",
 "p": 14
 },
 {
@@ -1289,7 +1302,8 @@
 "lon": 115.397,
 "k": "mil",
 "w": "en:Battle of Maling",
-"p": 10
+"p": 10,
+"t": "Batalha de 342 a.C., no período dos Reinos Combatentes da China, entre os Estados de Qi e Wei, famosa pela tática de Sun Bin."
 },
 {
 "n": "Batalha de Queroneia",
@@ -1317,7 +1331,8 @@
 "lon": 23.324,
 "k": "mil",
 "w": "en:Battle of Thebes",
-"p": 17
+"p": 17,
+"t": "Batalha de 335 a.C. entre o exército de Alexandre, o Grande, e a cidade grega de Tebas."
 },
 {
 "n": "Batalha de Isso",
@@ -1373,7 +1388,8 @@
 "lon": 22.142,
 "k": "mil",
 "w": "en:Battle of Megalopolis",
-"p": 18
+"p": 18,
+"t": "Em 331 a.C., os macedônios do regente Antípatro venceram as forças lideradas pelo rei espartano Ágis III."
 },
 {
 "n": "Fundação: Alexandria",
@@ -1455,7 +1471,8 @@
 "lon": 25.54,
 "k": "mil",
 "w": "en:Battle of Amorgos",
-"p": 8
+"p": 8,
+"t": "Batalha naval da Guerra Lamíaca entre a frota macedônia de Cleito e a ateniense de Euétion. A derrota de Atenas marcou o fim do seu domínio do mar e da sua independência política."
 },
 {
 "n": "Fundação: Bitínia",
@@ -1500,7 +1517,8 @@
 "lon": 34.45,
 "k": "mil",
 "w": "en:Battle of Gaza (312 BC)",
-"p": 21
+"p": 21,
+"t": "Batalha de 312 a.C., perto de Gaza, entre Ptolomeu I, aliado de Seleuco I, e Demétrio, filho de Antígono, na Terceira Guerra dos Diádocos."
 },
 {
 "n": "Fundação: Império Selêucida",
@@ -1527,7 +1545,8 @@
 "lon": 33.917,
 "k": "mil",
 "w": "en:Battle of Salamis (306 BC)",
-"p": 21
+"p": 21,
+"t": "Batalha naval de 306 a.C., ao largo de Chipre, entre as frotas de Ptolomeu I e de Antígono, sucessores de Alexandre."
 },
 {
 "n": "Batalha de Boviano",
@@ -1662,7 +1681,7 @@
 "lat": 40.22,
 "lon": 16.67,
 "k": "mil",
-"w": "en:Battle of Heraclea",
+"w": "pt:Batalha de Heracleia",
 "p": 31
 },
 {
@@ -1671,7 +1690,7 @@
 "lat": 41.216,
 "lon": 15.558,
 "k": "mil",
-"w": "en:Battle of Asculum",
+"w": "pt:Batalha de Ásculo",
 "p": 29
 },
 {
@@ -1771,7 +1790,8 @@
 "lon": 27.233,
 "k": "mil",
 "w": "en:Battle of Cos",
-"p": 16
+"p": 16,
+"t": "Batalha naval, por volta de 261 a.C. (a data é incerta), em que a frota de Antígono II Gônatas venceu uma frota ptolomaica."
 },
 {
 "n": "Batalha de Túnis",
@@ -2043,7 +2063,7 @@
 "lat": 38.007,
 "lon": -3.119,
 "k": "mil",
-"w": "en:Battle of Baecula",
+"w": "pt:Batalha de Bécula",
 "p": 24
 },
 {
@@ -2080,7 +2100,8 @@
 "lon": 114.483,
 "k": "mil",
 "w": "en:Battle of Julu",
-"p": 10
+"p": 10,
+"t": "Em 207 a.C., os rebeldes do reino de Chu, comandados por Xiang Yu, derrotaram de forma decisiva o exército maior da dinastia Qin."
 },
 {
 "n": "Batalha de Ilipa",
@@ -2135,7 +2156,8 @@
 "lon": 117.551,
 "k": "mil",
 "w": "en:Battle of Gaixia",
-"p": 19
+"p": 19,
+"t": "Batalha de dezembro de 203 a.C., na China, entre os Han de Liu Bang e o reino de Chu Ocidental de Xiang Yu. Foi a última grande batalha da disputa entre Chu e Han, encerrada com o suicídio de Xiang Yu."
 },
 {
 "n": "Batalha de Lade (201 a.C.)",
@@ -2319,7 +2341,8 @@
 "lon": 35.233,
 "k": "mil",
 "w": "en:Battle of Adasa",
-"p": 8
+"p": 8,
+"t": "Batalha da revolta dos macabeus, perto de Beth-Horon, entre os rebeldes de Judas Macabeu e o exército do Império Selêucida comandado por Nicanor. Os macabeus venceram depois de Nicanor ser morto."
 },
 {
 "n": "Fundação: Torre de David",
@@ -2821,7 +2844,7 @@
 "lat": 37.55,
 "lon": -4.85,
 "k": "mil",
-"w": "en:Battle of Munda",
+"w": "pt:Batalha de Munda",
 "p": 32
 },
 {
@@ -3114,7 +3137,8 @@
 "lon": 35.114,
 "k": "mil",
 "w": "en:Battle of Beth Horon (66)",
-"p": 11
+"p": 11,
+"t": "Em 66, no início da Primeira Guerra Judaico-Romana, a legião XII Fulminata, de Céstio Galo, caiu numa emboscada de rebeldes judeus na passagem de Beth-Horon, na retirada de Jerusalém."
 },
 {
 "n": "Primeira Guerra Judaico-Romana",
@@ -3312,7 +3336,8 @@
 "lon": 115.275,
 "k": "mil",
 "w": "en:Battle of Jieqiao",
-"p": 10
+"p": 10,
+"t": "Batalha do fim de 191 ou início de 192 entre os senhores da guerra Yuan Shao e Gongsun Zan, na disputa pelo norte da China, no fim da dinastia Han."
 },
 {
 "n": "Batalha de Cízico",
@@ -3330,7 +3355,8 @@
 "lon": 29.719,
 "k": "mil",
 "w": "en:Battle of Nicaea",
-"p": 10
+"p": 10,
+"t": "Batalha de 193, na Ásia Menor, em que Septímio Severo derrotou seu rival Pescênio Níger."
 },
 {
 "n": "Batalha de Isso",
@@ -3521,7 +3547,7 @@
 "lat": 43.833,
 "lon": 13.017,
 "k": "mil",
-"w": "en:Battle of Fano",
+"w": "pt:Batalha de Fano",
 "p": 15
 },
 {
@@ -3818,7 +3844,8 @@
 "lon": 116.52,
 "k": "mil",
 "w": "en:Battle of Fei River",
-"p": 24
+"p": 24,
+"t": "No outono de 383, o exército da dinastia Qin Anterior foi derrotado de forma decisiva pelo exército, menos numeroso, da dinastia Jin Oriental."
 },
 {
 "n": "Fundação: Dinastia Wei do Norte",
@@ -3854,7 +3881,7 @@
 "lat": 44.7,
 "lon": 7.85,
 "k": "mil",
-"w": "en:Battle of Pollentia",
+"w": "pt:Batalha de Pollentia",
 "p": 15
 },
 {
@@ -3864,7 +3891,8 @@
 "lon": 10.983,
 "k": "mil",
 "w": "en:Battle of Verona (402)",
-"p": 13
+"p": 13,
+"t": "Em 402, os visigodos de Alarico foram derrotados pelos romanos de Estilicão e obrigados a retirar-se da Itália."
 },
 {
 "n": "Fundação: Império Heftalita",
@@ -3919,7 +3947,7 @@
 "lat": 39.339,
 "lon": 45.057,
 "k": "mil",
-"w": "en:Battle of Avarayr",
+"w": "pt:Batalha de Avarair",
 "p": 31
 },
 {
@@ -3928,7 +3956,7 @@
 "lat": 41.99,
 "lon": -5.707,
 "k": "mil",
-"w": "en:Battle of Órbigo (456)",
+"w": "pt:Batalha de Órbigo",
 "p": 13
 },
 {
@@ -3938,7 +3966,8 @@
 "lon": 1.909,
 "k": "mil",
 "w": "en:Battle of Orléans (463)",
-"p": 9
+"p": 9,
+"t": "Batalha de 463, perto de Orléans e do rio Loire, em que morreu Frederico, irmão do rei visigodo Teodorico II, lutando contra o general galo-romano Egídio ou contra os francos."
 },
 {
 "n": "Batalha de Bolia",
@@ -3965,7 +3994,8 @@
 "lon": 12.2,
 "k": "mil",
 "w": "en:Battle of Ravenna (476)",
-"p": 9
+"p": 9,
+"t": "Em setembro de 476, os hérulos de Odoacro enfrentaram o que restava do exército romano do Ocidente, num momento culminante da queda do império."
 },
 {
 "n": "Construção: Templo de Confúcio de Qufu",
@@ -4113,7 +4143,8 @@
 "lon": 4.299,
 "k": "mil",
 "w": "en:Battle of Autun (532)",
-"p": 9
+"p": 9,
+"t": "Segundo a tradição, em 532 os reis merovíngios Childeberto I e Clotário I derrotaram os burgúndios do rei Godomar."
 },
 {
 "n": "Batalha de Ad Decimum",
@@ -4168,7 +4199,8 @@
 "lon": 11.883,
 "k": "mil",
 "w": "en:Battle of Faventia",
-"p": 12
+"p": 12,
+"t": "Na primavera de 542, o rei ostrogodo Totila derrotou uma força bizantina maior perto da atual Faenza, na Guerra Gótica."
 },
 {
 "n": "Fundação: Chalukya",
@@ -4267,7 +4299,8 @@
 "lon": -2.368,
 "k": "mil",
 "w": "en:Battle of Deorham",
-"p": 18
+"p": 18,
+"t": "Segundo a Crônica Anglo-Saxônica, em 577 os saxões ocidentais venceram os bretões e tomaram Gloucester, Cirencester e Bath."
 },
 {
 "n": "Fundação: Canato Turco Ocidental",
@@ -4303,7 +4336,8 @@
 "lon": 41.001,
 "k": "mil",
 "w": "en:Battle of Martyropolis (588)",
-"p": 8
+"p": 8,
+"t": "Batalha do verão de 588, perto de Martirópolis, entre bizantinos e persas sassânidas, com vitória bizantina."
 },
 {
 "n": "Construção: Shitennō-ji",
@@ -4567,7 +4601,8 @@
 "lon": 41.683,
 "k": "mil",
 "w": "en:Battle of Buzakha",
-"p": 14
+"p": 14,
+"t": "Batalha das Guerras Ridda, em setembro de 632, entre o exército do califado de Khalid ibn al-Walid e as forças de Tulayha."
 },
 {
 "n": "Guerras Rida",
@@ -4603,7 +4638,8 @@
 "lon": 44.57,
 "k": "mil",
 "w": "en:Battle of Ullais",
-"p": 18
+"p": 18,
+"t": "Batalha de junho de 633, no Iraque, entre o Califado Rashidun e o Império Sassânida, com enormes perdas entre os persas e os árabes cristãos."
 },
 {
 "n": "Conquista islâmica da Pérsia",
@@ -4696,7 +4732,8 @@
 "lon": 45.167,
 "k": "mil",
 "w": "en:Battle of Jalula",
-"p": 14
+"p": 14,
+"t": "Batalha de 637 entre o Império Sassânida e o Califado Rashidun, pouco depois da conquista de Ctesifonte pelos muçulmanos."
 },
 {
 "n": "Batalha da Ponte de Ferro",
@@ -4742,7 +4779,8 @@
 "lon": -3.054,
 "k": "mil",
 "w": "en:Battle of Maserfield",
-"p": 16
+"p": 16,
+"t": "Batalha de 5 de agosto de 641 ou 642 em que o rei Osvaldo da Nortúmbria foi derrotado e morto por Penda da Mércia e seus aliados galeses."
 },
 {
 "n": "Batalha de Niavende",
@@ -5017,7 +5055,8 @@
 "lon": 3.969,
 "k": "mil",
 "w": "en:Battle of Tertry",
-"p": 15
+"p": 15,
+"t": "Batalha de 687 na Gália merovíngia: os austrasianos de Pepino II venceram a Nêustria e a Borgonha e passaram a ditar o futuro político dos neustrianos."
 },
 {
 "n": "Construção: Cúpula da Rocha",
@@ -5135,7 +5174,7 @@
 "lat": 36.6,
 "lon": -6.217,
 "k": "mil",
-"w": "en:Battle of Guadalete",
+"w": "pt:Batalha de Guadalete",
 "p": 44
 },
 {
@@ -5173,7 +5212,8 @@
 "lon": 3.324,
 "k": "mil",
 "w": "en:Battle of Soissons (718)",
-"p": 10
+"p": 10,
+"t": "Em 718, a última das grandes batalhas da guerra civil entre os herdeiros de Pepino de Herstal, da qual participou Carlos Martel."
 },
 {
 "n": "Batalha de Tolosa",
@@ -5507,7 +5547,8 @@
 "lon": -1.792,
 "k": "mil",
 "w": "en:Battle of Ellendun",
-"p": 15
+"p": 15,
+"t": "Batalha de setembro de 825 entre Ecgberht de Wessex e Beornwulf de Mércia, que iniciou o domínio de Wessex no sul da Inglaterra."
 },
 {
 "n": "Batalha de Anzen",
@@ -5565,7 +5606,8 @@
 "lon": -2.07,
 "k": "mil",
 "w": "en:Battle of Ballon",
-"p": 10
+"p": 10,
+"t": "Em 22 de novembro de 845, Nominoë, duque da Bretanha, derrotou Carlos, o Calvo, rei da Frância Ocidental, abrindo um período de expansão bretã."
 },
 {
 "n": "Construção: Grande Mesquita de Samarra",
@@ -5647,7 +5689,8 @@
 "lon": -1.08,
 "k": "mil",
 "w": "en:Battle of York (867)",
-"p": 8
+"p": 8,
+"t": "Em 21 de março de 867, batalha na cidade de York entre os vikings do Grande Exército Pagão e o reino da Nortúmbria."
 },
 {
 "n": "Início: Tulúnidas",
@@ -5816,7 +5859,8 @@
 "lon": -2.133,
 "k": "mil",
 "w": "en:Battle of Tettenhall",
-"p": 11
+"p": 11,
+"t": "Em 5 de agosto de 910, as forças aliadas da Mércia e de Wessex enfrentaram um exército viking da Nortúmbria."
 },
 {
 "n": "Fundação: Dinastia Liao",
@@ -5862,7 +5906,8 @@
 "lon": 3.324,
 "k": "mil",
 "w": "en:Battle of Soissons (923)",
-"p": 13
+"p": 13,
+"t": "Em 15 de junho de 923, o rei Roberto I, eleito por nobres revoltados, morreu em combate contra Carlos III, mas o seu exército venceu a guerra."
 },
 {
 "n": "Fundação: Califado de Córdova",
@@ -6055,7 +6100,8 @@
 "lon": -6.612,
 "k": "mil",
 "w": "en:Battle of Tara (Ireland)",
-"p": 5
+"p": 5,
+"t": "Batalha do ano 980, perto da colina de Tara, na Irlanda, entre os irlandeses de Meath, de Máel Sechnaill, e os vikings de Dublin."
 },
 {
 "n": "Fundação: Principado de Chernigov",
@@ -6101,7 +6147,8 @@
 "lon": 71.567,
 "k": "mil",
 "w": "en:Battle of Peshawar (1001)",
-"p": 13
+"p": 13,
+"t": "Em 27 de novembro de 1001, Mahmud de Ghazni derrotou e capturou o rei hindu xaí Jayapala perto de Peshawar, abrindo sua expansão no subcontinente indiano."
 },
 {
 "n": "Construção: Gonbad-e Qābus",
@@ -6175,7 +6222,8 @@
 "k": "mil",
 "w": "en:Battle of Clontarf",
 "p": 22,
-"d": "04-29"
+"d": "04-29",
+"t": "Batalha de 23 de abril de 1014, perto de Dublin, entre o exército de Brian Boru, grande rei da Irlanda, e uma aliança nórdico-irlandesa."
 },
 {
 "n": "Fundação: Hamaditas",
@@ -6202,7 +6250,8 @@
 "lon": 16.152,
 "k": "mil",
 "w": "en:Battle of Cannae (1018)",
-"p": 19
+"p": 19,
+"t": "Em 1018, os bizantinos do catepano Basílio Boioannes, com a Guarda Varegue, enfrentaram os lombardos de Melo de Bari, que contavam com mercenários normandos."
 },
 {
 "n": "Nascimento de Guilherme I de Inglaterra",
@@ -6371,7 +6420,8 @@
 "lon": -3.517,
 "k": "mil",
 "w": "en:Battle of Atapuerca",
-"p": 9
+"p": 9,
+"t": "Em 1º de setembro de 1054, Fernando I de Castela venceu o irmão García Sánchez III de Navarra, que morreu na batalha."
 },
 {
 "n": "Cerco de Manzicerta",
@@ -6407,7 +6457,8 @@
 "lon": 0.333,
 "k": "mil",
 "w": "en:Battle of Graus",
-"p": 12
+"p": 12,
+"t": "Batalha da Reconquista, tradicionalmente datada de 8 de maio de 1063, na qual ou em consequência da qual morreu o rei Ramiro I de Aragão."
 },
 {
 "n": "Batalha de Hastings",
@@ -6552,7 +6603,8 @@
 "lon": -1.7,
 "k": "mil",
 "w": "en:Battle of Alnwick (1093)",
-"p": 8
+"p": 8,
+"t": "Batalha de 13 de novembro de 1093 perto de Alnwick, na Inglaterra. O rei Malcolm III da Escócia e seu filho Eduardo foram mortos pelos cavaleiros ingleses de Robert de Mowbray."
 },
 {
 "n": "Batalha de Civetot",
@@ -6571,7 +6623,8 @@
 "lon": -0.424,
 "k": "mil",
 "w": "en:Battle of Alcoraz",
-"p": 14
+"p": 14,
+"t": "Batalha de 15 de novembro de 1096 junto às muralhas de Huesca, entre Pedro I de Aragão e Pamplona e as forças da taifa de Saragoça com seus aliados castelhanos."
 },
 {
 "n": "Primeira Cruzada",
@@ -6823,7 +6876,8 @@
 "lon": 11.567,
 "k": "mil",
 "w": "en:Battle of Welfesholz",
-"p": 8
+"p": 8,
+"t": "Em 11 de fevereiro de 1115, batalha entre o exército do imperador Henrique V e os saxões rebeldes de Lotário de Supplinburg."
 },
 {
 "n": "Batalha de Sarmin",
@@ -6870,7 +6924,8 @@
 "lon": -1.185,
 "k": "mil",
 "w": "en:Battle of Cutanda",
-"p": 10
+"p": 10,
+"t": "Em 17 de junho de 1120, as forças cristãs de Afonso, o Batalhador, derrotaram um exército almorávida perto de Calamocha, em Teruel."
 },
 {
 "n": "Batalha de Didgori",
@@ -6906,7 +6961,7 @@
 "lat": 36.179,
 "lon": 36.719,
 "k": "mil",
-"w": "en:Battle of Azaz (1125)",
+"w": "pt:Batalha de Azaz",
 "p": 22
 },
 {
@@ -6943,7 +6998,8 @@
 "lon": 0.352,
 "k": "mil",
 "w": "en:Battle of Fraga",
-"p": 16
+"p": 16,
+"t": "Em 17 de julho de 1134, os almorávidas venceram Afonso, o Batalhador, que cercava a cidade de Fraga, em Aragão."
 },
 {
 "n": "Construção: Mesquita de Zeyrek",
@@ -7029,7 +7085,8 @@
 "lon": 30.517,
 "k": "mil",
 "w": "en:Battle of Dorylaeum (1147)",
-"p": 19
+"p": 19,
+"t": "Segunda batalha de Dorileia, em outubro de 1147, na Segunda Cruzada: uma série de combates ao longo de vários dias."
 },
 {
 "n": "Segunda Cruzada",
@@ -7460,7 +7517,8 @@
 "lon": 27.251,
 "k": "mil",
 "w": "en:Battle of Arcadiopolis (1194)",
-"p": 8
+"p": 8,
+"t": "Batalha de 1194 perto da atual Lüleburgaz, na Turquia, em que o Império Búlgaro venceu o Império Bizantino."
 },
 {
 "n": "Batalha de Alarcos",
@@ -7489,7 +7547,8 @@
 "lon": 1.744,
 "k": "mil",
 "w": "en:Battle of Gisors",
-"p": 9
+"p": 9,
+"t": "Escaramuça de 27 de setembro de 1198, na Picardia, nas lutas entre Ricardo I da Inglaterra e Filipe Augusto da França."
 },
 {
 "n": "Morte de Ricardo I de Inglaterra",
@@ -7713,7 +7772,8 @@
 "lon": 63.9,
 "k": "mil",
 "w": "en:Mongol campaigns in Central Asia",
-"p": 24
+"p": 24,
+"t": "Campanhas do Império Mongol na Ásia Central após a unificação de 1206, incluindo a conquista de Qara Khitai e a guerra contra a Corásmia."
 },
 {
 "n": "Batalha de Lincoln (1217)",
@@ -8107,7 +8167,8 @@
 "lon": 26.567,
 "k": "mil",
 "w": "en:Battle of Adrianople (1254)",
-"p": 9
+"p": 9,
+"t": "Batalha de 1254 entre o Império Bizantino de Niceia e o Segundo Império Búlgaro. O avanço de Teodoro II Láscaris surpreendeu os búlgaros de Miguel Asen I, e os bizantinos venceram."
 },
 {
 "n": "Fundação: Beilhique de Karaman",
@@ -8172,7 +8233,7 @@
 "lat": 40.817,
 "lon": 21.567,
 "k": "mil",
-"w": "en:Battle of Pelagonia",
+"w": "pt:Batalha de Pelagônia",
 "p": 24
 },
 {
@@ -8239,7 +8300,8 @@
 "lon": -4.868,
 "k": "mil",
 "w": "en:Battle of Largs",
-"p": 16
+"p": 16,
+"t": "Batalha de 2 de outubro de 1263 entre a Noruega e a Escócia, perto de Largs, durante a expedição do rei Haakon contra a costa oeste escocesa."
 },
 {
 "n": "Fundação: Grão-Principado de Moscou",
@@ -8413,7 +8475,8 @@
 "k": "mil",
 "w": "en:Battle of Yamen",
 "p": 31,
-"d": "03-19"
+"d": "03-19",
+"t": "Batalha naval de 19 de março de 1279, no sul da China, considerada a última resistência da dinastia Song aos invasores mongóis da dinastia Yuan."
 },
 {
 "n": "Segunda Batalha de Homs",
@@ -8422,7 +8485,8 @@
 "lon": 36.714,
 "k": "mil",
 "w": "en:Second Battle of Homs",
-"p": 23
+"p": 23,
+"t": "Em 29 de outubro de 1281, na Síria, os mamelucos do Egito enfrentaram o Ilcanato mongol, que tentava tomar o país."
 },
 {
 "n": "Batalha de Kōan",
@@ -8439,7 +8503,7 @@
 "lat": 38.12,
 "lon": 13.36,
 "k": "mil",
-"w": "en:Sicilian Vespers",
+"w": "pt:Vésperas sicilianas",
 "p": 22,
 "d": "03-30"
 },
@@ -8489,7 +8553,8 @@
 "lon": 11.753,
 "k": "mil",
 "w": "en:Battle of Campaldino",
-"p": 8
+"p": 8,
+"t": "Batalha de 11 de junho de 1289 entre guelfos, liderados por Florença, e gibelinos de Arezzo."
 },
 {
 "n": "Construção: Castelo de Bran",
@@ -8536,7 +8601,8 @@
 "lon": -2.013,
 "k": "mil",
 "w": "en:Sack of Berwick (1296)",
-"p": 9
+"p": 9,
+"t": "O saque de Berwick, em 1296, foi o primeiro combate importante da Primeira Guerra de Independência da Escócia."
 },
 {
 "n": "Batalha de Stirling Bridge",
@@ -8555,7 +8621,8 @@
 "lon": 2.668,
 "k": "mil",
 "w": "en:Battle of Furnes",
-"p": 10
+"p": 10,
+"t": "Batalha de 20 de agosto de 1297 entre franceses e flamengos, no início da Guerra Franco-Flamenga."
 },
 {
 "n": "Batalha de Falkirk",
@@ -8574,7 +8641,8 @@
 "lon": 16.973,
 "k": "mil",
 "w": "en:Battle of Curzola",
-"p": 18
+"p": 18,
+"t": "Batalha naval de 9 de setembro de 1298 entre genoveses e venezianos, perto de Korčula, na atual Croácia. Foi um grande revés para Veneza."
 },
 {
 "n": "Batalha de Kili",
@@ -8583,7 +8651,8 @@
 "lon": 77.231,
 "k": "mil",
 "w": "en:Battle of Kili",
-"p": 9
+"p": 9,
+"t": "Batalha de 1299 perto de Délhi, entre os mongóis do Canato de Chagatai, de Qutlugh Khwaja, e o sultão Alauddin Khalji."
 },
 {
 "n": "Fundação: Império Otomano",
@@ -8631,7 +8700,8 @@
 "lon": -3.167,
 "k": "mil",
 "w": "en:Battle of Roslin",
-"p": 9
+"p": 9,
+"t": "Em 24 de fevereiro de 1303, na Primeira Guerra de Independência da Escócia, os escoceses emboscaram e derrotaram uma força inglesa de reconhecimento perto de Roslin."
 },
 {
 "n": "Batalha de Amroha",
@@ -8640,7 +8710,8 @@
 "lon": 78.467,
 "k": "mil",
 "w": "en:Battle of Amroha",
-"p": 8
+"p": 8,
+"t": "Em 20 de dezembro de 1305, o exército do Sultanato de Délhi, comandado por Malik Nayak, derrotou os mongóis do Canato de Chagatai perto de Amroha."
 },
 {
 "n": "Batalha de Methven",
@@ -8716,7 +8787,8 @@
 "lon": -1.396,
 "k": "mil",
 "w": "en:Battle of Boroughbridge",
-"p": 10
+"p": 10,
+"t": "Em 16 de março de 1322, as forças de Eduardo II derrotaram os barões rebeldes; o conde Thomas de Lancaster foi executado e o rei restabeleceu a autoridade."
 },
 {
 "n": "Batalha de Old Byland",
@@ -8725,7 +8797,8 @@
 "lon": -1.159,
 "k": "mil",
 "w": "en:Battle of Old Byland",
-"p": 8
+"p": 8,
+"t": "Vitória escocesa sobre os ingleses em Yorkshire, em outubro de 1322, que quase resultou na captura do rei Eduardo II."
 },
 {
 "n": "Tratado de Nöteborg",
@@ -8836,7 +8909,8 @@
 "lon": 135.166,
 "k": "mil",
 "w": "en:Battle of Minatogawa",
-"p": 14
+"p": 14,
+"t": "Batalha de 5 de julho de 1336, perto da atual Kobe, entre as forças do imperador Go-Daigo, de Kusunoki Masashige e Nitta Yoshisada, e as de Ashikaga Takauji."
 },
 {
 "n": "Batalha de Tatarahama",
@@ -8845,7 +8919,8 @@
 "lon": 130.445,
 "k": "mil",
 "w": "en:Battle of Tatarahama (1336)",
-"p": 10
+"p": 10,
+"t": "Batalha de 1336, nas guerras entre as duas cortes imperiais do Japão, decisiva para o controle de Kyushu pela Corte do Norte, ligada aos Ashikaga."
 },
 {
 "n": "Fundação: Reino de Bisnaga",
@@ -8891,7 +8966,8 @@
 "lon": 7.233,
 "k": "mil",
 "w": "en:Battle of Laupen",
-"p": 14
+"p": 14,
+"t": "Em junho de 1339, Berna e seus aliados venceram Friburgo e senhores feudais, consolidando a posição de Berna na região."
 },
 {
 "n": "Batalha de Sluys",
@@ -8929,7 +9005,8 @@
 "lon": -3.74,
 "k": "mil",
 "w": "en:Battle of Morlaix",
-"p": 13
+"p": 13,
+"t": "Batalha de 30 de setembro de 1342, na Bretanha, entre um exército anglo-bretão e um franco-bretão muito maior, na disputa pela sucessão do ducado."
 },
 {
 "n": "Cruzadas de Esmirnia",
@@ -8947,7 +9024,8 @@
 "lon": 0.896,
 "k": "mil",
 "w": "en:Battle of Auberoche",
-"p": 14
+"p": 14,
+"t": "Batalha de 21 de outubro de 1345, na Guerra dos Cem Anos, entre uma força anglo-gascã de 1.200 homens do conde de Derby e um exército francês de 7.000, perto de Périgueux."
 },
 {
 "n": "Construção: Convento Smolny",
@@ -8976,7 +9054,8 @@
 "lon": -1.593,
 "k": "mil",
 "w": "en:Battle of Neville's Cross",
-"p": 18
+"p": 18,
+"t": "Em 17 de outubro de 1346, perto de Durham, um exército inglês derrotou com pesadas perdas o exército escocês invasor do rei David II."
 },
 {
 "n": "Fundação: Principado da Moldávia",
@@ -9039,7 +9118,8 @@
 "lon": 8.469,
 "k": "",
 "w": "en:Black Death in Norway",
-"p": 3
+"p": 3,
+"t": "A Peste Negra atingiu a Noruega entre 1349 e 1350, fato ao qual a historiografia tradicional dá grande importância no declínio do país."
 },
 {
 "n": "Fundação: Torre de Gálata",
@@ -9094,7 +9174,8 @@
 "lon": 21.703,
 "k": "mil",
 "w": "en:Battle of Sapienza",
-"p": 9
+"p": 9,
+"t": "Batalha naval de 4 de novembro de 1354, na Terceira Guerra entre Gênova e Veneza."
 },
 {
 "n": "Guerras otomanas na Europa",
@@ -9153,7 +9234,8 @@
 "lon": 12.66,
 "k": "mil",
 "w": "en:Battle of Helsingborg (1362)",
-"p": 11
+"p": 11,
+"t": "Batalha naval de 8 de julho de 1362 entre as frotas dinamarquesa e hanseática."
 },
 {
 "n": "Batalha de Brignais",
@@ -9162,7 +9244,8 @@
 "lon": 4.752,
 "k": "mil",
 "w": "en:Battle of Brignais",
-"p": 8
+"p": 8,
+"t": "Batalha de 6 de abril de 1362 entre forças do Reino da França, do conde Jacques de Bourbon, e as companhias livres de mercenários."
 },
 {
 "n": "Batalha de Auray",
@@ -9228,7 +9311,8 @@
 "lon": -4.0,
 "k": "mil",
 "w": "en:Battle of Montiel",
-"p": 15
+"p": 15,
+"t": "Batalha de 14 de março de 1369 entre os partidários de Henrique de Trastâmara, com apoio francês, e os do rei Pedro de Castela, com tropas de Granada."
 },
 {
 "n": "Batalha de Pontvallain",
@@ -9237,7 +9321,8 @@
 "lon": 0.207,
 "k": "mil",
 "w": "en:Battle of Pontvallain",
-"p": 8
+"p": 8,
+"t": "Em 4 de dezembro de 1370, na Guerra dos Cem Anos, o francês Bertrand du Guesclin impôs uma pesada derrota a uma força inglesa."
 },
 {
 "n": "Fundação: Império Timúrida",
@@ -9274,7 +9359,7 @@
 "lat": 46.167,
 "lon": -1.15,
 "k": "mil",
-"w": "en:Battle of La Rochelle",
+"w": "pt:Batalha de La Rochelle",
 "p": 20
 },
 {
@@ -9332,7 +9417,8 @@
 "lon": 3.014,
 "k": "mil",
 "w": "en:Battle of Roosebeke",
-"p": 12
+"p": 12,
+"t": "Em 27 de novembro de 1382, um exército francês derrotou os flamengos de Filipe van Artevelde, que morreu na batalha."
 },
 {
 "n": "Construção: Igreja Negra",
@@ -9381,7 +9467,8 @@
 "lon": 19.683,
 "k": "mil",
 "w": "en:Battle of Savra",
-"p": 18
+"p": 18,
+"t": "Em 18 de setembro de 1385, os otomanos, chamados por Karl Thopia, enfrentaram as forças bem menores de Zeta perto de Lushnjë, na atual Albânia."
 },
 {
 "n": "Batalha de Sempach",
@@ -9541,7 +9628,8 @@
 "lon": -2.052,
 "k": "mil",
 "w": "en:Battle of Homildon Hill",
-"p": 8
+"p": 8,
+"t": "Batalha de 14 de setembro de 1402, na Nortúmbria, entre ingleses e escoceses, contada na peça Henrique IV de Shakespeare."
 },
 {
 "n": "Construção: Mesquita Velha",
@@ -9615,7 +9703,8 @@
 "lon": -2.412,
 "k": "mil",
 "w": "en:Battle of Harlaw",
-"p": 9
+"p": 9,
+"t": "Batalha entre clãs escoceses, em 24 de julho de 1411, ao norte de Inverurie, ligada à disputa pelo condado de Ross."
 },
 {
 "n": "Batalha de Azincourt",
@@ -9682,7 +9771,8 @@
 "lon": 14.064,
 "k": "mil",
 "w": "en:Battle of Sudoměř",
-"p": 11
+"p": 11,
+"t": "Em 25 de março de 1420, os hussitas de Jan Žižka venceram as forças católicas, na segunda grande batalha das Guerras Hussitas."
 },
 {
 "n": "Construção: Cidade Proibida",
@@ -9709,7 +9799,8 @@
 "lon": -0.103,
 "k": "mil",
 "w": "en:Battle of Baugé",
-"p": 14
+"p": 14,
+"t": "Batalha de 22 de março de 1421, na Guerra dos Cem Anos, em que um exército franco-escocês impôs uma grande derrota aos ingleses perto de Angers."
 },
 {
 "n": "Batalha de Arbedo",
@@ -9757,7 +9848,8 @@
 "lon": 13.965,
 "k": "mil",
 "w": "en:Battle of Aussig",
-"p": 11
+"p": 11,
+"t": "Batalha de 16 de junho de 1426 entre cruzados católicos e hussitas, perto de Ústí nad Labem, no norte da Boêmia."
 },
 {
 "n": "Fundação: Circássia",
@@ -9785,7 +9877,7 @@
 "lat": 47.9,
 "lon": 1.9,
 "k": "mil",
-"w": "en:Battle of Orléans",
+"w": "pt:Cerco de Orleães",
 "p": 5
 },
 {
@@ -9823,7 +9915,8 @@
 "lon": 14.937,
 "k": "mil",
 "w": "en:Battle of Lipany",
-"p": 18
+"p": 18,
+"t": "Em 30 de maio de 1434, hussitas moderados e católicos derrotaram os taboritas radicais a leste de Praga, o que praticamente encerrou as Guerras Hussitas."
 },
 {
 "n": "Batalha de Wiłkomierz",
@@ -9832,7 +9925,8 @@
 "lon": 24.771,
 "k": "mil",
 "w": "en:Battle of Wiłkomierz",
-"p": 13
+"p": 13,
+"t": "Em 1º de setembro de 1435, batalha decisiva da guerra civil lituana: o grão-duque Sigismundo derrotou Švitrigaila e seus aliados."
 },
 {
 "n": "Fundação: Canato de Cazã",
@@ -9859,7 +9953,8 @@
 "lon": 12.07,
 "k": "mil",
 "w": "en:Battle of Anghiari",
-"p": 12
+"p": 12,
+"t": "Vitória de Florença e seus aliados sobre Milão, em 29 de junho de 1440, que garantiu aos florentinos o domínio da Itália central. Leonardo da Vinci tentou retratá-la numa pintura hoje conhecida só por esboços."
 },
 {
 "n": "Construção: Castelo de Corvin",
@@ -9905,7 +10000,8 @@
 "lon": 22.176,
 "k": "mil",
 "w": "en:Battle of Kunovica",
-"p": 8
+"p": 8,
+"t": "Batalha de janeiro de 1444, na atual Sérvia, entre os cruzados de João Hunyadi e os otomanos, parte da chamada Longa Campanha."
 },
 {
 "n": "Batalha de Olmedo",
@@ -9924,7 +10020,8 @@
 "lon": 40.433,
 "k": "mil",
 "w": "en:Battle of Suzdal",
-"p": 10
+"p": 10,
+"t": "Em 7 de julho de 1445, os tártaros derrotaram os russos e capturaram Vasily II, libertado depois de um enorme resgate."
 },
 {
 "n": "Segunda Batalha do Kosovo",
@@ -10018,7 +10115,7 @@
 "lat": 53.7,
 "lon": 17.567,
 "k": "mil",
-"w": "en:Battle of Chojnice (1454)",
+"w": "pt:Batalha de Chojnice",
 "p": 11
 },
 {
@@ -10058,7 +10155,8 @@
 "lon": 20.533,
 "k": "mil",
 "w": "en:Battle of Oranik (1456)",
-"p": 8
+"p": 8,
+"t": "Na primavera de 1456, Moisi Golemi, ex-oficial de Skanderbeg que passara aos otomanos, tentou tomar a Albânia e foi rapidamente derrotado."
 },
 {
 "n": "Batalha de Albulena",
@@ -10067,7 +10165,8 @@
 "lon": 19.718,
 "k": "mil",
 "w": "en:Battle of Albulena",
-"p": 15
+"p": 15,
+"t": "Batalha de 2 de setembro de 1457 entre os albaneses de Skanderbeg e um exército otomano comandado por Isa Bey e Hamza Kastrioti, sobrinho de Skanderbeg."
 },
 {
 "n": "Construção: Castelo Edo",
@@ -10114,7 +10213,8 @@
 "lon": 1.427,
 "k": "mil",
 "w": "en:Battle of Sandwich (1460)",
-"p": 10
+"p": 10,
+"t": "Combate naval de 15 de janeiro de 1460, na Guerra das Rosas: os partidários de York venceram uma frota de Lancaster."
 },
 {
 "n": "Construção: Palácio de Topkapı",
@@ -10142,7 +10242,8 @@
 "lon": -2.869,
 "k": "mil",
 "w": "en:Battle of Mortimer's Cross",
-"p": 22
+"p": 22,
+"t": "Grande batalha da Guerra das Rosas, em 2 de fevereiro de 1461, entre as forças de Jasper e Owen Tudor, fiéis à casa de Lancaster, e seus adversários."
 },
 {
 "n": "Batalha de Hedgeley Moor",
@@ -10234,7 +10335,8 @@
 "lon": 26.229,
 "k": "mil",
 "w": "en:Battle of Baia",
-"p": 14
+"p": 14,
+"t": "Batalha de 15 de dezembro de 1467 entre Estêvão, o Grande, da Moldávia, e o rei Matias Corvino, da Hungria, que invadiu a Moldávia depois que Estêvão anexou o porto de Chilia."
 },
 {
 "n": "Guerra de Ōnin",
@@ -10252,7 +10354,8 @@
 "lon": -0.536,
 "k": "mil",
 "w": "en:Battle of Losecoat Field",
-"p": 15
+"p": 15,
+"t": "Em 12 de março de 1470, na Guerra das Rosas, o rei Eduardo IV derrotou a mal organizada revolta de Welles."
 },
 {
 "n": "Batalha de Barnet",
@@ -10281,7 +10384,8 @@
 "lon": -2.161,
 "k": "mil",
 "w": "en:Battle of Tewkesbury",
-"p": 29
+"p": 29,
+"t": "Em 4 de maio de 1471, o rei Eduardo IV, da casa de York, derrotou por completo a casa de Lancaster; o herdeiro dos Lancaster morreu."
 },
 {
 "n": "Batalha de Shelon",
@@ -10290,7 +10394,8 @@
 "lon": 30.767,
 "k": "mil",
 "w": "en:Battle of Shelon",
-"p": 21
+"p": 21,
+"t": "Em 14 de julho de 1471, Moscou, de Ivan III, obteve uma vitória decisiva sobre a República de Novgorod no rio Shelon."
 },
 {
 "n": "Fundação: Oatácidas",
@@ -10338,7 +10443,8 @@
 "lon": 26.56,
 "k": "mil",
 "w": "en:Battle of Valea Albă",
-"p": 14
+"p": 14,
+"t": "Em 26 de julho de 1476, o exército da Moldávia, de Estêvão, o Grande, enfrentou a invasão otomana comandada pelo sultão Maomé II."
 },
 {
 "n": "Batalha de Giornico",
@@ -10347,7 +10453,8 @@
 "lon": 8.883,
 "k": "mil",
 "w": "en:Battle of Giornico",
-"p": 9
+"p": 9,
+"t": "Em 28 de dezembro de 1478, cerca de 600 suíços venceram uma força maior do Ducado de Milão rolando grandes pedras encosta abaixo num vale estreito e gelado."
 },
 {
 "n": "Batalha de Guinegate",
@@ -10356,7 +10463,8 @@
 "lon": 2.271,
 "k": "mil",
 "w": "en:Battle of Guinegate (1479)",
-"p": 10
+"p": 10,
+"t": "Em 7 de agosto de 1479, os borgonheses de Maximiliano de Habsburgo derrotaram as tropas francesas de Luís XI."
 },
 {
 "n": "Grande Stand no rio Ugra",
@@ -10421,7 +10529,8 @@
 "lon": -3.917,
 "k": "mil",
 "w": "en:Battle of Sauchieburn",
-"p": 8
+"p": 8,
+"t": "Em 11 de junho de 1488, perto de Stirling, o rei Jaime III da Escócia foi morto em batalha contra nobres rebeldes liderados em nome de seu filho."
 },
 {
 "n": "Construção: Catedral da Anunciação",
@@ -10533,7 +10642,8 @@
 "lon": 15.867,
 "k": "mil",
 "w": "en:Battle of Seminara",
-"p": 10
+"p": 10,
+"t": "Em 28 de junho de 1495, na Primeira Guerra Italiana, uma guarnição francesa enfrentou na Calábria as forças aliadas da Espanha e de Nápoles."
 },
 {
 "n": "Batalha de Fornovo",
@@ -10542,7 +10652,8 @@
 "lon": 10.1,
 "k": "mil",
 "w": "en:Battle of Fornovo",
-"p": 19
+"p": 19,
+"t": "Batalha de 6 de julho de 1495, perto de Parma: apesar de estar em menor número, Carlos VIII da França venceu a coalizão e conseguiu sair da Itália com seu exército."
 },
 {
 "n": "Construção: Túmulo de Askia",
@@ -10616,7 +10727,8 @@
 "lon": 33.477,
 "k": "mil",
 "w": "en:Battle of Vedrosha",
-"p": 12
+"p": 12,
+"t": "Em 14 de julho de 1500, na segunda guerra entre Moscou e a Lituânia, os moscovitas obtiveram a primeira grande vitória do conflito."
 },
 {
 "n": "Nascimento de Carlos I de Espanha",
@@ -10654,7 +10766,8 @@
 "lon": 15.9,
 "k": "mil",
 "w": "en:Battle of Cerignola",
-"p": 18
+"p": 18,
+"t": "Em 28 de abril de 1503, na Apúlia, cerca de 9 mil espanhóis de Gonzalo Fernández de Córdoba derrotaram o exército francês."
 },
 {
 "n": "Morte de Papa Alexandre VI",
@@ -10673,7 +10786,8 @@
 "lon": 13.567,
 "k": "mil",
 "w": "en:Battle of Garigliano (1503)",
-"p": 15
+"p": 15,
+"t": "Batalha de 29 de dezembro de 1503, em que o exército espanhol de Gonzalo Fernández de Córdoba obteve uma vitória decisiva sobre os franceses."
 },
 {
 "n": "Batalha de Agnadello",
@@ -10792,7 +10906,8 @@
 "lon": 34.445,
 "k": "mil",
 "w": "en:Battle of Yaunis Khan",
-"p": 11
+"p": 11,
+"t": "Em 28 de outubro de 1516, os otomanos repeliram a carga da cavalaria mameluca perto de Gaza, a caminho do Egito."
 },
 {
 "n": "Batalha de Marj Dabiq",
@@ -10830,7 +10945,8 @@
 "k": "mil",
 "w": "en:Battle of Ridaniya",
 "p": 16,
-"d": "02-01"
+"d": "02-01",
+"t": "Em 22 de janeiro de 1517, os otomanos de Selim I derrotaram os mamelucos de Tuman Bay II e entraram no Cairo; o último sultão mameluco do Egito foi morto."
 },
 {
 "n": "Banho de sangue de Estocolmo",
@@ -10900,7 +11016,8 @@
 "lon": -5.133,
 "k": "mil",
 "w": "en:Battle of Villalar",
-"p": 10
+"p": 10,
+"t": "Em 23 de abril de 1521, os partidários do rei Carlos I esmagaram a revolta dos comuneiros e capturaram os líderes Padilla, Bravo e Maldonado."
 },
 {
 "n": "Batalha de Rodes",
@@ -10939,7 +11056,7 @@
 "lat": 51.356,
 "lon": 11.101,
 "k": "mil",
-"w": "en:Battle of Frankenhausen",
+"w": "pt:Batalha de Frankenhausen",
 "p": 15
 },
 {
@@ -10968,7 +11085,7 @@
 "lat": 29.39,
 "lon": 76.97,
 "k": "mil",
-"w": "en:First Battle of Panipat",
+"w": "pt:Primeira batalha de Panipate",
 "p": 22,
 "d": "04-21"
 },
@@ -11048,7 +11165,8 @@
 "lon": 25.17,
 "k": "mil",
 "w": "en:Battle of Obertyn",
-"p": 9
+"p": 9,
+"t": "Batalha de 22 de agosto de 1531 entre o voivoda moldavo Petru Rareș e os poloneses de Jan Tarnowski; a vitória polonesa recuperou a Pocúcia."
 },
 {
 "n": "Batalha de Cajamarca",
@@ -11126,7 +11244,8 @@
 "lon": -72.263,
 "k": "mil",
 "w": "en:Battle of Ollantaytambo",
-"p": 11
+"p": 11,
+"t": "Batalha de janeiro de 1537 entre as forças do imperador inca Manco Inca e uma expedição espanhola de Hernando Pizarro, na conquista do Peru."
 },
 {
 "n": "Batalha de Preveza",
@@ -11155,7 +11274,8 @@
 "lon": -3.026,
 "k": "mil",
 "w": "en:Battle of Solway Moss",
-"p": 12
+"p": 12,
+"t": "Em novembro de 1542, ingleses e escoceses enfrentaram-se na fronteira; o exército escocês, mal comandado, sofreu uma derrota."
 },
 {
 "n": "Batalha de Ceresole",
@@ -11193,7 +11313,8 @@
 "lon": 9.231,
 "k": "mil",
 "w": "en:Battle of Drakenburg",
-"p": 8
+"p": 8,
+"t": "Em 23 de maio de 1547, o exército protestante da Liga de Esmalcalda derrotou as tropas imperiais de Érico II de Brunsvique ao norte de Nienburg."
 },
 {
 "n": "Morte de Henrique VIII de Inglaterra",
@@ -11221,7 +11342,8 @@
 "lon": -73.401,
 "k": "mil",
 "w": "en:Battle of Tucapel",
-"p": 8
+"p": 8,
+"t": "Em 25 de dezembro de 1553, os mapuches de Lautaro derrotaram os conquistadores espanhóis de Pedro de Valdivia em Tucapel, no Chile."
 },
 {
 "n": "Fundação de São Paulo",
@@ -11251,7 +11373,8 @@
 "lon": 132.322,
 "k": "mil",
 "w": "en:Battle of Itsukushima",
-"p": 12
+"p": 12,
+"t": "Batalha de 1555 na ilha sagrada de Itsukushima (Miyajima), no Japão, ponto de virada na disputa pelo controle do clã Ōuchi."
 },
 {
 "n": "Sismo de Shaanxi de 1556",
@@ -11271,7 +11394,8 @@
 "lon": 76.97,
 "k": "mil",
 "w": "en:Second Battle of Panipat",
-"p": 34
+"p": 34,
+"t": "Em 5 de novembro de 1556, os mogóis de Akbar enfrentaram o rei Hemu, que pouco antes havia tomado Délhi e Agra."
 },
 {
 "n": "Batalha de St. Quentin",
@@ -11340,7 +11464,7 @@
 "lat": 48.675,
 "lon": 1.389,
 "k": "mil",
-"w": "en:Battle of Dreux",
+"w": "pt:Batalha de Dreux",
 "p": 17
 },
 {
@@ -11380,7 +11504,8 @@
 "lon": 12.643,
 "k": "mil",
 "w": "en:Battle of Axtorna",
-"p": 8
+"p": 8,
+"t": "Batalha de 20 de outubro de 1565 entre a Suécia e a Dinamarca-Noruega, na aldeia de Axtorna, no sudoeste da Suécia."
 },
 {
 "n": "Batalha de Jemmingen",
@@ -11420,7 +11545,8 @@
 "lon": -0.175,
 "k": "mil",
 "w": "en:Battle of Jarnac",
-"p": 11
+"p": 11,
+"t": "Em 13 de março de 1569, nas guerras de religião da França, os católicos derrotaram os huguenotes; o príncipe de Condé foi morto depois de se render."
 },
 {
 "n": "Batalha de Moncontour",
@@ -11429,7 +11555,8 @@
 "lon": -0.016,
 "k": "mil",
 "w": "en:Battle of Moncontour",
-"p": 11
+"p": 11,
+"t": "Batalha de 3 de outubro de 1569, nas guerras de religião da França, entre o exército católico do duque de Anjou e os huguenotes de Coligny."
 },
 {
 "n": "Guerra Otomana-Veneziana (1570-1573)",
@@ -11479,7 +11606,8 @@
 "lon": 37.509,
 "k": "mil",
 "w": "en:Battle of Molodi",
-"p": 17
+"p": 17,
+"t": "Uma das batalhas decisivas do reinado de Ivan, o Terrível, em 1572, ao sul de Moscou, entre o exército da Crimeia e o de russos e cossacos de Vorotynsky."
 },
 {
 "n": "Captura de Brielle",
@@ -11488,7 +11616,8 @@
 "lon": 4.167,
 "k": "mil",
 "w": "en:Capture of Brielle",
-"p": 11
+"p": 11,
+"t": "Em 1º de abril de 1572, os rebeldes conhecidos como mendigos do mar tomaram o porto de Brielle, um marco na revolta dos Países Baixos contra a Espanha."
 },
 {
 "n": "Batalha de Mikatagahara",
@@ -11497,7 +11626,8 @@
 "lon": 137.719,
 "k": "mil",
 "w": "en:Battle of Mikatagahara",
-"p": 25
+"p": 25,
+"t": "Em 25 de janeiro de 1573, as forças de Takeda Shingen quase aniquilaram o exército de Tokugawa Ieyasu e seus aliados Oda na planície de Mikatagahara, no Japão."
 },
 {
 "n": "Conquista de Túnis",
@@ -11536,7 +11666,8 @@
 "lon": 73.698,
 "k": "mil",
 "w": "en:Battle of Haldighati",
-"p": 14
+"p": 14,
+"t": "Batalha de 18 de junho de 1576 entre as forças de Mewar, de Maharana Pratap, e os mogóis de Man Singh. Os mogóis venceram, mas não capturaram Pratap."
 },
 {
 "n": "Batalha de Alcácer-Quibir",
@@ -11554,7 +11685,7 @@
 "lat": 50.55,
 "lon": 4.75,
 "k": "mil",
-"w": "en:Battle of Gembloux (1578)",
+"w": "pt:Batalha de Gembloux (1578)",
 "p": 12
 },
 {
@@ -11617,7 +11748,8 @@
 "lon": 137.048,
 "k": "mil",
 "w": "en:Battle of Komaki and Nagakute",
-"p": 14
+"p": 14,
+"t": "Série de batalhas de 1584 no Japão entre Hashiba (Toyotomi) Hideyoshi e as forças de Oda Nobukatsu e Tokugawa Ieyasu, encerrada com a paz entre Nobukatsu e Hideyoshi."
 },
 {
 "n": "Batalha de Okitanawate",
@@ -11626,7 +11758,8 @@
 "lon": 130.364,
 "k": "mil",
 "w": "en:Battle of Okitanawate",
-"p": 9
+"p": 9,
+"t": "Em 1584, no Japão, a aliança Arima–Shimazu, com apoio militar português, derrotou o clã Ryūzōji."
 },
 {
 "n": "Guerra Anglo-Espanhola",
@@ -11654,7 +11787,8 @@
 "lon": -0.127,
 "k": "mil",
 "w": "en:Battle of Coutras",
-"p": 8
+"p": 8,
+"t": "Batalha de 20 de outubro de 1587, nas guerras de religião da França: Henrique de Navarra, futuro Henrique IV, venceu o exército real do duque de Joyeuse, que foi morto."
 },
 {
 "n": "Derrota da Armada Espanhola",
@@ -11673,7 +11807,8 @@
 "lon": 18.262,
 "k": "mil",
 "w": "en:Battle of Byczyna",
-"p": 9
+"p": 9,
+"t": "Batalha decisiva da Guerra de Sucessão Polonesa de 1587–1588, entre dois candidatos eleitos ao trono. Terminou numa vitória esmagadora."
 },
 {
 "n": "Cerco de Odawara (1590)",
@@ -11692,7 +11827,8 @@
 "k": "mil",
 "w": "en:Battle of Hansan Island",
 "p": 14,
-"d": "08-15"
+"d": "08-15",
+"t": "Em 15 de agosto de 1592, a frota coreana do almirante Yi Sun-sin destruiu cerca de 100 navios japoneses e deteve as operações navais japonesas na costa sul."
 },
 {
 "n": "Batalha do Rio Imjin",
@@ -11780,7 +11916,8 @@
 "lon": 25.417,
 "k": "mil",
 "w": "en:Battle of Kokenhausen",
-"p": 11
+"p": 11,
+"t": "Batalha de junho de 1601, na Livônia, que abriu a guerra polaco-sueca de 1600–1611: os polaco-lituanos derrotaram os suecos e socorreram a guarnição de Kokenhausen."
 },
 {
 "n": "Guerra Luso-Holandesa",
@@ -11818,7 +11955,8 @@
 "lon": 25.572,
 "k": "mil",
 "w": "en:Battle of Weissenstein",
-"p": 10
+"p": 10,
+"t": "Em 25 de setembro de 1604, os poloneses de Chodkiewicz venceram os suecos que cercavam o castelo de Weissenstein, na atual Estônia."
 },
 {
 "n": "Willem Janszoon chega à Austrália (cabo York)",
@@ -11912,7 +12050,8 @@
 "lon": 21.907,
 "k": "mil",
 "w": "en:Battle of Humenné",
-"p": 8
+"p": 8,
+"t": "Batalha de novembro de 1619, no leste da atual Eslováquia, na Guerra dos Trinta Anos, entre o exército da Transilvânia e forças húngaras legalistas e polonesas."
 },
 {
 "n": "Batalha da Montanha Branca",
@@ -11950,7 +12089,8 @@
 "lon": 9.172,
 "k": "mil",
 "w": "en:Battle of Wimpfen",
-"p": 15
+"p": 15,
+"t": "Em 6 de maio de 1622, as forças da Liga Católica e da Espanha derrotaram o margrave protestante de Baden perto de Wimpfen."
 },
 {
 "n": "Batalha de Stadtlohn",
@@ -11959,7 +12099,8 @@
 "lon": 6.947,
 "k": "mil",
 "w": "en:Battle of Stadtlohn",
-"p": 16
+"p": 16,
+"t": "Em 6 de agosto de 1623, o exército da Liga Católica, de Tilly, derrotou os protestantes de Cristiano de Brunsvique, encerrando em grande parte a resistência do Palatinado."
 },
 {
 "n": "Captura de Baghdad",
@@ -11968,7 +12109,8 @@
 "lon": 44.422,
 "k": "mil",
 "w": "en:Capture of Baghdad (1624)",
-"p": 10
+"p": 10,
+"t": "Em 14 de janeiro de 1624, o exército safávida de Abbas, o Grande, tomou Bagdá dos otomanos."
 },
 {
 "n": "Captura da Bahia",
@@ -12015,7 +12157,8 @@
 "lon": 24.733,
 "k": "mil",
 "w": "en:Battle of Wallhof",
-"p": 9
+"p": 9,
+"t": "Batalha de 17 de janeiro de 1626 entre a Suécia e a República das Duas Nações (Polônia-Lituânia)."
 },
 {
 "n": "Batalha de Dessau Bridge",
@@ -12024,7 +12167,8 @@
 "lon": 12.237,
 "k": "mil",
 "w": "en:Battle of Dessau Bridge",
-"p": 13
+"p": 13,
+"t": "Batalha de 25 de abril de 1626, na Guerra dos Trinta Anos, quando o exército de Ernst von Mansfeld tentou cruzar o rio Elba pela ponte de Dessau contra as forças imperiais."
 },
 {
 "n": "Batalha de Oliwa",
@@ -12043,7 +12187,8 @@
 "lon": 13.767,
 "k": "mil",
 "w": "en:Battle of Wolgast",
-"p": 9
+"p": 9,
+"t": "Em 2 de setembro de 1628, o exército imperial de Wallenstein derrotou uma expedição dinamarquesa de Cristiano IV na Pomerânia."
 },
 {
 "n": "Tratado de Altmark",
@@ -12082,7 +12227,8 @@
 "lon": 11.967,
 "k": "mil",
 "w": "en:Battle of Werben",
-"p": 14
+"p": 14,
+"t": "Em 7 de agosto de 1631, na Guerra dos Trinta Anos, as tropas imperiais de Tilly atacaram as trincheiras suecas de Gustavo Adolfo em Werben."
 },
 {
 "n": "Batalha Naval de Abrolhos",
@@ -12110,7 +12256,7 @@
 "lat": 48.678,
 "lon": 10.912,
 "k": "mil",
-"w": "en:Battle of Rain",
+"w": "pt:Batalha de Rain",
 "p": 20
 },
 {
@@ -12120,7 +12266,8 @@
 "lon": 9.25,
 "k": "mil",
 "w": "en:Battle of Oldendorf",
-"p": 9
+"p": 9,
+"t": "Em 8 de julho de 1633, na Guerra dos Trinta Anos, tropas do duque de Brunsvique e seus aliados suecos derrotaram um exército imperial enviado para socorrer Hameln."
 },
 {
 "n": "Paz de Praga",
@@ -12140,7 +12287,8 @@
 "lon": 5.283,
 "k": "mil",
 "w": "en:Battle of Les Avins",
-"p": 9
+"p": 9,
+"t": "Em 20 de maio de 1635, o primeiro grande combate da Guerra Franco-Espanhola de 1635–1659, travado na atual Bélgica."
 },
 {
 "n": "Batalha de Wittstock",
@@ -12159,7 +12307,8 @@
 "lon": 8.633,
 "k": "mil",
 "w": "en:Battle of Tornavento",
-"p": 8
+"p": 8,
+"t": "Batalha de 22 de junho de 1636, no noroeste da Itália, na Guerra dos Trinta Anos."
 },
 {
 "n": "Rebelião de Shimabara",
@@ -12189,7 +12338,8 @@
 "lon": 12.917,
 "k": "mil",
 "w": "en:Battle of Chemnitz",
-"p": 9
+"p": 9,
+"t": "Em 14 de abril de 1639, na Guerra dos Trinta Anos, os suecos de Johan Banér impuseram uma derrota esmagadora a uma força saxã e imperial perto de Chemnitz."
 },
 {
 "n": "Restauração da Independência de Portugal",
@@ -12219,7 +12369,8 @@
 "lon": -1.751,
 "k": "mil",
 "w": "en:Battle of Newburn",
-"p": 8
+"p": 8,
+"t": "Em 28 de agosto de 1640, os escoceses de Alexander Leslie venceram uma força inglesa menor e puderam tomar Newcastle; foi a ação decisiva da Segunda Guerra dos Bispos."
 },
 {
 "n": "Restauração da Independência",
@@ -12266,7 +12417,8 @@
 "lon": 3.196,
 "k": "mil",
 "w": "en:Battle of Honnecourt",
-"p": 13
+"p": 13,
+"t": "Em 26 de maio de 1642, um exército espanhol comandado por Francisco de Melo destruiu grande parte de uma força francesa do conde de Guiche."
 },
 {
 "n": "Batalha de Breitenfeld",
@@ -12275,7 +12427,8 @@
 "lon": 12.375,
 "k": "mil",
 "w": "en:Battle of Breitenfeld (1642)",
-"p": 17
+"p": 17,
+"t": "Em 2 de novembro de 1642, na Guerra dos Trinta Anos, o exército sueco de Torstensson derrotou o exército imperial perto de Leipzig, o que permitiu aos suecos ocupar a cidade."
 },
 {
 "n": "Guerra civil inglesa",
@@ -12312,7 +12465,8 @@
 "lon": 8.821,
 "k": "mil",
 "w": "en:Battle of Tuttlingen",
-"p": 10
+"p": 10,
+"t": "Em 24 de novembro de 1643, na Guerra dos Trinta Anos, as forças de Franz von Mercy surpreenderam e aniquilaram um exército liderado pelos franceses."
 },
 {
 "n": "Batalha de Rocroi",
@@ -12320,7 +12474,7 @@
 "lat": 49.919,
 "lon": 4.528,
 "k": "mil",
-"w": "en:Battle of Rocroi",
+"w": "pt:Batalha de Rocroi",
 "p": 34
 },
 {
@@ -12417,7 +12571,8 @@
 "lon": -6.746,
 "k": "mil",
 "w": "en:Battle of Benburb",
-"p": 9
+"p": 9,
+"t": "Em 5 de junho de 1646, os confederados irlandeses de Owen Roe O'Neill venceram de forma decisiva o exército de escoceses e colonos comandado por Robert Monro."
 },
 {
 "n": "Paz de Vestfália",
@@ -12447,7 +12602,8 @@
 "k": "mil",
 "w": "en:First Battle of Guararapes",
 "p": 7,
-"d": "04-19"
+"d": "04-19",
+"t": "Batalha de 1648, durante a Insurreição Pernambucana, entre holandeses e portugueses na disputa por essa parte do Brasil."
 },
 {
 "n": "Batalha de Lens",
@@ -12465,7 +12621,7 @@
 "lat": 48.4,
 "lon": 10.597,
 "k": "mil",
-"w": "en:Battle of Zusmarshausen",
+"w": "pt:Batalha de Zusmarshausen",
 "p": 14
 },
 {
@@ -12475,7 +12631,8 @@
 "lon": 31.17,
 "k": "mil",
 "w": "en:Battle of Korsuń",
-"p": 13
+"p": 13,
+"t": "Batalha de 25 e 26 de maio de 1648, na revolta de Khmelnytsky, travada pelos cossacos e tártaros da Crimeia perto de Korsun, na atual Ucrânia."
 },
 {
 "n": "Batalha de Prague",
@@ -12484,7 +12641,8 @@
 "lon": 14.412,
 "k": "mil",
 "w": "en:Battle of Prague (1648)",
-"p": 15
+"p": 15,
+"t": "Última ação da Guerra dos Trinta Anos (julho a novembro de 1648): os suecos saquearam a coleção de arte reunida no Castelo de Praga por Rodolfo II."
 },
 {
 "n": "Cerco de Cândia",
@@ -12623,7 +12781,8 @@
 "lon": 25.799,
 "k": "mil",
 "w": "en:Battle of Finta",
-"p": 10
+"p": 10,
+"t": "Batalha de 27 de maio de 1653 entre o exército da Valáquia, do príncipe Matei Basarab, e uma força moldavo-cossaco-tártara."
 },
 {
 "n": "Tratado de Pereslávia",
@@ -12642,7 +12801,8 @@
 "lon": 30.265,
 "k": "mil",
 "w": "en:Battle of Shklow",
-"p": 10
+"p": 10,
+"t": "Em 12 de agosto de 1654, uma das primeiras batalhas da guerra russo-polonesa de 1654–1667, terminada sem vencedor claro."
 },
 {
 "n": "Guerra Anglo-Espanhola (1654–1660)",
@@ -12670,7 +12830,8 @@
 "lon": -16.242,
 "k": "mil",
 "w": "en:Battle of Santa Cruz de Tenerife (1657)",
-"p": 8
+"p": 8,
+"t": "Em 20 de abril de 1657, a frota inglesa do almirante Robert Blake entrou no porto de Santa Cruz de Tenerife e atacou a frota espanhola do tesouro."
 },
 {
 "n": "Tratado de Roskilde",
@@ -12742,7 +12903,8 @@
 "lon": 10.768,
 "k": "mil",
 "w": "en:Battle of Nyborg",
-"p": 12
+"p": 12,
+"t": "Última grande batalha da guerra dano-sueca de 1658–1660, travada em 14 de novembro de 1659 em Nyborg, na ilha dinamarquesa de Funen."
 },
 {
 "n": "Tratado de Oliva",
@@ -12884,7 +13046,8 @@
 "lon": 8.808,
 "k": "mil",
 "w": "en:Battle of Sinsheim",
-"p": 13
+"p": 13,
+"t": "Em 16 de junho de 1674, o exército francês de Turenne derrotou uma força imperial perto de Sinsheim."
 },
 {
 "n": "Batalha de Turckheim",
@@ -12903,7 +13066,8 @@
 "lon": -71.3,
 "k": "mil",
 "w": "en:King Philip's War",
-"p": 31
+"p": 31,
+"t": "Guerra colonial de 1675 a 1678 entre uma coalizão de povos algonquinos e os colonos puritanos da Nova Inglaterra com seus aliados indígenas."
 },
 {
 "n": "Batalha de Agosta",
@@ -12941,7 +13105,7 @@
 "lat": 56.449,
 "lon": 16.672,
 "k": "mil",
-"w": "en:Battle of Öland",
+"w": "pt:Batalha de Öland",
 "p": 17
 },
 {
@@ -12961,7 +13125,8 @@
 "lon": -105.938,
 "k": "soc",
 "w": "en:Pueblo Revolt",
-"p": 19
+"p": 19,
+"t": "Revolta de 1680 dos indígenas pueblos contra os colonizadores espanhóis no Novo México."
 },
 {
 "n": "Revolta dos Três Feudatórios",
@@ -13099,7 +13264,8 @@
 "lon": -9.717,
 "k": "mil",
 "w": "en:Battle of Bantry Bay",
-"p": 11
+"p": 11,
+"t": "Batalha naval de 11 de maio de 1689 entre as frotas inglesa, do almirante Herbert, e francesa, de Châteaurenault, pouco antes da declaração da Guerra dos Nove Anos."
 },
 {
 "n": "Revolta de Boston",
@@ -13148,7 +13314,8 @@
 "lon": -71.267,
 "k": "mil",
 "w": "en:Battle of Quebec (1690)",
-"p": 13
+"p": 13,
+"t": "Em outubro de 1690, colonos de Massachusetts tentaram tomar a cidade de Quebec, capital da Nova França, no primeiro teste das suas defesas."
 },
 {
 "n": "Batalha de Slankamen",
@@ -13167,7 +13334,8 @@
 "lon": -8.312,
 "k": "mil",
 "w": "en:Battle of Aughrim",
-"p": 10
+"p": 10,
+"t": "Batalha decisiva da Guerra Guilhermita na Irlanda (12 de julho de 1691, calendário antigo), entre os jacobitas de Jaime II e as forças de Guilherme III. Foi uma das mais sangrentas das ilhas britânicas, com cerca de 7.000 mortos."
 },
 {
 "n": "Bruxas de Salém",
@@ -13195,7 +13363,8 @@
 "lon": -8.667,
 "k": "mil",
 "w": "en:Battle of Lagos (1693)",
-"p": 10
+"p": 10,
+"t": "Em 27 de junho de 1693, a frota francesa de Tourville derrotou uma frota anglo-holandesa que protegia um comboio, perto de Lagos, em Portugal."
 },
 {
 "n": "Sismo de Val di Noto de 1693",
@@ -13213,7 +13382,8 @@
 "lon": -4.596,
 "k": "mil",
 "w": "en:Battle of Camaret",
-"p": 11
+"p": 11,
+"t": "Em junho de 1694, na Guerra dos Nove Anos, cerca de 10 mil anglo-holandeses tentaram um desembarque na baía de Camaret para tomar a base naval de Brest."
 },
 {
 "n": "Batalha de Lugos",
@@ -13222,7 +13392,8 @@
 "lon": 21.962,
 "k": "mil",
 "w": "en:Battle of Lugos",
-"p": 10
+"p": 10,
+"t": "Batalha de 21 de setembro de 1695, no Banato, entre os otomanos e a monarquia dos Habsburgo, na Grande Guerra Turca."
 },
 {
 "n": "Quilombo dos Palmares",
@@ -13291,7 +13462,7 @@
 "lat": 45.137,
 "lon": 11.395,
 "k": "mil",
-"w": "en:Battle of Carpi",
+"w": "pt:Batalha de Carpi",
 "p": 20
 },
 {
@@ -13320,7 +13491,8 @@
 "lon": 7.639,
 "k": "mil",
 "w": "en:Battle of Friedlingen",
-"p": 18
+"p": 18,
+"t": "Em 14 de outubro de 1702, na Guerra de Sucessão Espanhola, o francês Villars derrotou o exército imperial do margrave de Baden na atual fronteira entre a Alemanha e a Suíça."
 },
 {
 "n": "Batalha de Hummelshof",
@@ -13329,7 +13501,8 @@
 "lon": 26.033,
 "k": "mil",
 "w": "en:Battle of Hummelshof",
-"p": 12
+"p": 12,
+"t": "Em 18 de julho de 1702, na Grande Guerra do Norte, os russos de Sheremetev derrotaram uma força sueca muito menor na Livônia, atual Estônia."
 },
 {
 "n": "Batalha de Cádis (1702)",
@@ -13357,7 +13530,8 @@
 "lon": 4.417,
 "k": "mil",
 "w": "en:Battle of Ekeren",
-"p": 16
+"p": 16,
+"t": "Em 30 de junho de 1703, na Guerra de Sucessão Espanhola, um exército bourbônico cercou uma força holandesa menor, que conseguiu romper o cerco e retirar-se."
 },
 {
 "n": "Batalha de Speyerbach",
@@ -13366,7 +13540,8 @@
 "lon": 8.433,
 "k": "mil",
 "w": "en:Battle of Speyerbach",
-"p": 11
+"p": 11,
+"t": "Em 15 de novembro de 1703, na Guerra de Sucessão Espanhola, o francês Tallard derrotou uma força aliada perto de Speyer."
 },
 {
 "n": "Tratado de Methuen",
@@ -13395,7 +13570,8 @@
 "lon": 16.817,
 "k": "mil",
 "w": "en:Battle of Poniec",
-"p": 10
+"p": 10,
+"t": "Em 7 de novembro de 1704, a cavalaria de Carlos XII da Suécia desalojou o exército saxão de Poniec, na Polônia-Lituânia."
 },
 {
 "n": "Captura de Gibraltar",
@@ -13414,7 +13590,8 @@
 "lon": 9.517,
 "k": "mil",
 "w": "en:Battle of Cassano (1705)",
-"p": 19
+"p": 19,
+"t": "Batalha de 16 de agosto de 1705, na Guerra de Sucessão Espanhola, entre os franceses do duque de Vendôme e os imperiais do príncipe Eugênio de Saboia, na Lombardia."
 },
 {
 "n": "Batalha de Gemauerthof",
@@ -13423,7 +13600,8 @@
 "lon": 23.525,
 "k": "mil",
 "w": "en:Battle of Gemauerthof",
-"p": 17
+"p": 17,
+"t": "Batalha de julho de 1705 perto de Jelgava, na atual Letônia, na Grande Guerra do Norte: os suecos de Lewenhaupt venceram os russos de Sheremetev."
 },
 {
 "n": "Batalha de Ramillies",
@@ -13452,7 +13630,8 @@
 "lon": 16.317,
 "k": "mil",
 "w": "en:Battle of Fraustadt",
-"p": 13
+"p": 13,
+"t": "Em fevereiro de 1706, na Grande Guerra do Norte, o exército sueco de Rehnskiöld derrotou uma força saxã e russa maior perto de Fraustadt, hoje Wschowa, na Polônia."
 },
 {
 "n": "Batalha de Calcinato",
@@ -13461,7 +13640,8 @@
 "lon": 10.417,
 "k": "mil",
 "w": "en:Battle of Calcinato",
-"p": 15
+"p": 15,
+"t": "Em 19 de abril de 1706, na Guerra de Sucessão Espanhola, o exército franco-espanhol do duque de Vendôme derrotou os imperiais na Lombardia."
 },
 {
 "n": "Erupção do Monte Fuji de 1707",
@@ -13529,7 +13709,8 @@
 "lon": 28.913,
 "k": "mil",
 "w": "en:Battle of Holowczyn",
-"p": 17
+"p": 17,
+"t": "Batalha de julho de 1708 em que o exército sueco de Carlos XII surpreendeu e derrotou um exército russo mais numeroso."
 },
 {
 "n": "Batalha de Poltava",
@@ -13588,7 +13769,8 @@
 "lon": 12.72,
 "k": "mil",
 "w": "en:Battle of Helsingborg",
-"p": 14
+"p": 14,
+"t": "Última grande batalha da Grande Guerra do Norte em solo sueco: o exército de Magnus Stenbock derrotou os dinamarqueses, que tentavam recuperar a Escânia."
 },
 {
 "n": "Guerra dos Mascates",
@@ -13606,7 +13788,8 @@
 "lon": 3.396,
 "k": "mil",
 "w": "en:Battle of Denain",
-"p": 23
+"p": 23,
+"t": "Vitória francesa do marechal Villars sobre holandeses e austríacos do príncipe Eugênio, em 24 de julho de 1712, na Guerra de Sucessão Espanhola."
 },
 {
 "n": "Batalha de Gadebusch",
@@ -13615,7 +13798,8 @@
 "lon": 11.117,
 "k": "mil",
 "w": "en:Battle of Gadebusch",
-"p": 15
+"p": 15,
+"t": "Em 20 de dezembro de 1712, a Suécia obteve sua última grande vitória na Grande Guerra do Norte, tentando evitar a perda de Stralsund para dinamarqueses e saxões."
 },
 {
 "n": "Tratado de Utreque",
@@ -13654,7 +13838,8 @@
 "lon": 22.317,
 "k": "mil",
 "w": "en:Battle of Napue",
-"p": 13
+"p": 13,
+"t": "Última batalha terrestre da campanha da Finlândia na Grande Guerra do Norte, em 1714, entre suecos e russos, em Isokyrö."
 },
 {
 "n": "Batalha de Sheriffmuir",
@@ -13724,7 +13909,8 @@
 "lon": 22.5,
 "k": "mil",
 "w": "en:Battle of Ösel Island",
-"p": 9
+"p": 9,
+"t": "Em 4 de junho de 1719, na Grande Guerra do Norte, os russos de Naum Senyavin capturaram três navios inimigos perto da ilha de Saaremaa."
 },
 {
 "n": "Batalha de Grengam",
@@ -13733,7 +13919,8 @@
 "lon": 20.3,
 "k": "mil",
 "w": "en:Battle of Grengam",
-"p": 15
+"p": 15,
+"t": "Última grande batalha naval da Grande Guerra do Norte, em 1720, nas ilhas Åland, entre russos e suecos."
 },
 {
 "n": "Revolta de Vila Rica",
@@ -13822,7 +14009,8 @@
 "lon": 10.667,
 "k": "mil",
 "w": "en:Battle of Guastalla",
-"p": 10
+"p": 10,
+"t": "Em 19 de setembro de 1734, na Guerra de Sucessão Polonesa, o exército aliado de Carlos Emanuel III da Sardenha repeliu um ataque austríaco."
 },
 {
 "n": "Cerco de Danzig",
@@ -13831,7 +14019,8 @@
 "lon": 18.633,
 "k": "mil",
 "w": "en:Siege of Danzig (1734)",
-"p": 16
+"p": 16,
+"t": "Cerco e tomada de Gdańsk (Danzig) pelos russos, de fevereiro a junho de 1734, na Guerra de Sucessão Polonesa."
 },
 {
 "n": "Batalha de Bitonto",
@@ -13840,7 +14029,8 @@
 "lon": 16.683,
 "k": "mil",
 "w": "en:Battle of Bitonto",
-"p": 16
+"p": 16,
+"t": "Vitória espanhola sobre os austríacos em 25 de maio de 1734, na Guerra de Sucessão Polonesa, que acabou com a resistência austríaca no Reino de Nápoles, salvo em poucas fortalezas."
 },
 {
 "n": "Nascimento de John Adams",
@@ -13950,7 +14140,8 @@
 "lon": 14.375,
 "k": "mil",
 "w": "en:Battle of Sahay",
-"p": 8
+"p": 8,
+"t": "Batalha de 24 de maio de 1742, no sul da Boêmia, entre franceses e austríacos, na Guerra de Sucessão Austríaca."
 },
 {
 "n": "Batalha de Chotusitz",
@@ -13959,7 +14150,8 @@
 "lon": 15.383,
 "k": "mil",
 "w": "en:Battle of Chotusitz",
-"p": 20
+"p": 20,
+"t": "Batalha de 17 de maio de 1742, na Boêmia, na Primeira Guerra da Silésia, entre um exército imperial de Carlos de Lorena e um prussiano de Frederico, o Grande. As perdas foram pesadas dos dois lados."
 },
 {
 "n": "Tratado de Åbo",
@@ -13989,7 +14181,8 @@
 "lon": 11.146,
 "k": "mil",
 "w": "en:Battle of Campo Santo",
-"p": 11
+"p": 11,
+"t": "Batalha de 8 de fevereiro de 1743, na Guerra de Sucessão Austríaca, entre um exército espanhol e as forças austríacas e sardas, no Ducado de Módena."
 },
 {
 "n": "Nascimento de Thomas Jefferson",
@@ -14026,7 +14219,7 @@
 "lat": 50.569,
 "lon": 3.475,
 "k": "mil",
-"w": "en:Battle of Fontenoy",
+"w": "pt:Batalha de Fontenoy",
 "p": 32
 },
 {
@@ -14066,7 +14259,7 @@
 "lat": 45.063,
 "lon": 9.693,
 "k": "mil",
-"w": "en:Battle of Piacenza",
+"w": "pt:Batalha de Placência (1746)",
 "p": 14
 },
 {
@@ -14085,7 +14278,8 @@
 "lon": 6.95,
 "k": "mil",
 "w": "en:Battle of Assietta",
-"p": 12
+"p": 12,
+"t": "Na Guerra de Sucessão Austríaca, um exército francês numericamente superior foi derrotado pelos sardos. O comandante francês, Belle-Isle, morreu na batalha."
 },
 {
 "n": "Tratado de Aquisgrão",
@@ -14105,7 +14299,8 @@
 "lon": -82.317,
 "k": "mil",
 "w": "en:Battle of Havana (1748)",
-"p": 9
+"p": 9,
+"t": "Combate naval de outubro de 1748, ao largo de Havana, entre britânicos e espanhóis, na Guerra da Orelha de Jenkins."
 },
 {
 "n": "Batalha de Ambur",
@@ -14114,7 +14309,8 @@
 "lon": 78.7,
 "k": "mil",
 "w": "en:Battle of Ambur",
-"p": 10
+"p": 10,
+"t": "Primeira grande batalha da Segunda Guerra Carnática (3 de agosto de 1749). Muzaffar Jung e Chanda Sahib, apoiados pelos franceses, venceram o nababo do Carnático, Anwaruddin Khan, que morreu no combate."
 },
 {
 "n": "Tratado de Madri (1750)",
@@ -14143,7 +14339,8 @@
 "lon": -79.587,
 "k": "mil",
 "w": "en:Battle of Fort Necessity",
-"p": 14
+"p": 14,
+"t": "Combate de 3 de julho de 1754, na Pensilvânia, uma das primeiras experiências militares de George Washington."
 },
 {
 "n": "Guerra Franco-Indígena",
@@ -14179,7 +14376,7 @@
 "lat": 43.415,
 "lon": -73.707,
 "k": "mil",
-"w": "en:Battle of Lake George",
+"w": "pt:Batalha do lago George",
 "p": 17
 },
 {
@@ -14209,7 +14406,8 @@
 "lon": 4.35,
 "k": "mil",
 "w": "en:Battle of Minorca (1756)",
-"p": 18
+"p": 18,
+"t": "Batalha naval de 20 de maio de 1756, na Guerra dos Sete Anos: a vitória estratégica francesa sobre o almirante Byng levou à queda de Menorca."
 },
 {
 "n": "Guerra dos Sete Anos",
@@ -14267,7 +14465,7 @@
 "lat": 51.269,
 "lon": 11.894,
 "k": "mil",
-"w": "en:Battle of Rossbach",
+"w": "pt:Batalha de Rossbach",
 "p": 31
 },
 {
@@ -14307,7 +14505,8 @@
 "lon": 17.443,
 "k": "mil",
 "w": "en:Battle of Domstadtl",
-"p": 15
+"p": 15,
+"t": "Batalha de 30 de junho de 1758, na Guerra dos Sete Anos, entre austríacos e prussianos na aldeia morávia de Domašov."
 },
 {
 "n": "Batalha de Fort Duquesne",
@@ -14316,7 +14515,8 @@
 "lon": -80.011,
 "k": "mil",
 "w": "en:Battle of Fort Duquesne",
-"p": 14
+"p": 14,
+"t": "Em 14 de setembro de 1758, o ataque britânico ao forte francês Duquesne, onde hoje fica Pittsburgh, foi cercado e em grande parte destruído pelos franceses e seus aliados indígenas."
 },
 {
 "n": "Batalha de Cuddalore",
@@ -14325,7 +14525,8 @@
 "lon": 79.75,
 "k": "mil",
 "w": "en:Battle of Cuddalore (1758)",
-"p": 11
+"p": 11,
+"t": "Batalha naval indecisa de 29 de abril de 1758, na Guerra dos Sete Anos, entre uma esquadra britânica e uma francesa ao largo de Cuddalore, na Índia."
 },
 {
 "n": "Batalha de Negapatam",
@@ -14334,7 +14535,8 @@
 "lon": 79.833,
 "k": "mil",
 "w": "en:Battle of Negapatam (1758)",
-"p": 9
+"p": 9,
+"t": "Batalha naval indecisa de 3 de agosto de 1758, na Guerra dos Sete Anos, entre britânicos e franceses ao largo de Negapatam, na Índia."
 },
 {
 "n": "Nascimento de James Monroe",
@@ -14392,7 +14594,8 @@
 "lon": 8.753,
 "k": "mil",
 "w": "en:Battle of Bergen (1759)",
-"p": 17
+"p": 17,
+"t": "Em 13 de abril de 1759, na Guerra dos Sete Anos, o exército francês de de Broglie resistiu perto de Frankfurt ao exército aliado do príncipe Fernando de Brunswick."
 },
 {
 "n": "Batalha de Pondicherry",
@@ -14401,7 +14604,8 @@
 "lon": 79.833,
 "k": "mil",
 "w": "en:Battle of Pondicherry",
-"p": 12
+"p": 12,
+"t": "Batalha naval indecisa de 10 de setembro de 1759 ao largo de Pondicherry, na Guerra dos Sete Anos, entre britânicos e franceses."
 },
 {
 "n": "Batalha de Ticonderoga",
@@ -14410,7 +14614,8 @@
 "lon": -73.388,
 "k": "mil",
 "w": "en:Battle of Ticonderoga (1759)",
-"p": 13
+"p": 13,
+"t": "Combate de julho de 1759 no forte Carillon (depois Ticonderoga), atacado por mais de 11 mil britânicos e defendido por 400 franceses."
 },
 {
 "n": "Batalha das Planícies de Abraão",
@@ -14418,7 +14623,7 @@
 "lat": 46.8,
 "lon": -71.22,
 "k": "mil",
-"w": "en:Battle of the Plains of Abraham",
+"w": "pt:Batalha das Planícies de Abraão",
 "p": 22,
 "d": "09-13"
 },
@@ -14429,7 +14634,8 @@
 "lon": 6.516,
 "k": "mil",
 "w": "en:Battle of Kloster Kampen",
-"p": 12
+"p": 12,
+"t": "Vitória francesa sobre um exército anglo-alemão em 1760, na Guerra dos Sete Anos."
 },
 {
 "n": "Batalha de Torgau",
@@ -14438,7 +14644,8 @@
 "lon": 12.915,
 "k": "mil",
 "w": "en:Battle of Torgau",
-"p": 20
+"p": 20,
+"t": "Em 3 de novembro de 1760, o exército prussiano de Frederico, o Grande, obteve sobre os austríacos de Daun uma vitória custosa, numa das batalhas mais sangrentas da guerra."
 },
 {
 "n": "Batalha de Sainte-Foy",
@@ -14447,7 +14654,8 @@
 "lon": -71.242,
 "k": "mil",
 "w": "en:Battle of Sainte-Foy",
-"p": 14
+"p": 14,
+"t": "Em 28 de abril de 1760, na Guerra dos Sete Anos, os franceses do cavaleiro de Lévis venceram os britânicos perto de Quebec."
 },
 {
 "n": "Batalha de Liegnitz",
@@ -14456,7 +14664,8 @@
 "lon": 16.167,
 "k": "mil",
 "w": "en:Battle of Liegnitz (1760)",
-"p": 17
+"p": 17,
+"t": "Em 15 de agosto de 1760, o exército prussiano de Frederico, o Grande, derrotou os austríacos de Laudon perto de Liegnitz, hoje Legnica, na Polônia."
 },
 {
 "n": "Revolta de Tacky",
@@ -14476,7 +14685,8 @@
 "k": "mil",
 "w": "en:Third Battle of Panipat",
 "p": 38,
-"d": "01-14"
+"d": "01-14",
+"t": "Em 14 de janeiro de 1761, o Império Marata enfrentou o exército invasor do Império Durrani e seus aliados em Panipat."
 },
 {
 "n": "Batalha de Lutterberg",
@@ -14485,7 +14695,8 @@
 "lon": 9.6,
 "k": "mil",
 "w": "en:Battle of Lutterberg (1762)",
-"p": 10
+"p": 10,
+"t": "Segunda batalha de Lutterberg (19 de julho de 1762), em que o contingente franco-saxão foi derrotado pelo príncipe Fernando."
 },
 {
 "n": "Batalha de Freiberg",
@@ -14494,7 +14705,8 @@
 "lon": 13.343,
 "k": "mil",
 "w": "en:Battle of Freiberg",
-"p": 13
+"p": 13,
+"t": "Batalha de 29 de outubro de 1762, a última grande batalha da Terceira Guerra da Silésia e da Guerra dos Sete Anos."
 },
 {
 "n": "Batalha de Burkersdorf",
@@ -14503,7 +14715,8 @@
 "lon": 16.466,
 "k": "mil",
 "w": "en:Battle of Burkersdorf (1762)",
-"p": 15
+"p": 15,
+"t": "Batalha de 21 de julho de 1762, na Guerra dos Sete Anos, entre um exército prussiano de 23 mil homens e um austríaco de cerca de 20 mil."
 },
 {
 "n": "Guerra Fantástica",
@@ -14582,7 +14795,8 @@
 "lon": 83.983,
 "k": "mil",
 "w": "en:Battle of Buxar",
-"p": 35
+"p": 35,
+"t": "Batalha de outubro de 1764 em que a Companhia Britânica das Índias Orientais, sob Hector Munro, enfrentou o imperador mogol Shah Alam II e seus aliados, em Bihar."
 },
 {
 "n": "Guerra sino-birmanesa",
@@ -14669,7 +14883,8 @@
 "lon": 28.183,
 "k": "mil",
 "w": "en:Battle of Kagul",
-"p": 18
+"p": 18,
+"t": "Em 1º de agosto de 1770, a maior e mais decisiva batalha em terra da Guerra Russo-Turca de 1768–1774, travada na Moldávia."
 },
 {
 "n": "Cook desembarca na baía de Botany (Austrália)",
@@ -14690,7 +14905,8 @@
 "w": "en:Revolution of 1772",
 "p": 12,
 "pl": "Suécia",
-"d": "08-19"
+"d": "08-19",
+"t": "Golpe de 19 de agosto de 1772, em que o rei Gustavo III da Suécia encerrou a Era da Liberdade e reforçou o poder real."
 },
 {
 "n": "Festa do Chá de Boston",
@@ -14870,7 +15086,8 @@
 "lon": -78.11,
 "k": "mil",
 "w": "en:Battle of Moore's Creek Bridge",
-"p": 10
+"p": 10,
+"t": "Combate de 27 de fevereiro de 1776, na Carolina do Norte, em que a milícia revolucionária venceu os reforços do governador britânico."
 },
 {
 "n": "Guerra hispano-portuguesa (1776-1777)",
@@ -14929,7 +15146,8 @@
 "lon": -75.369,
 "k": "mil",
 "w": "en:Battle of Oriskany",
-"p": 15
+"p": 15,
+"t": "Em 6 de agosto de 1777, na campanha de Saratoga, uma coluna de milicianos e oneidas que ia socorrer o forte Stanwix caiu numa emboscada de aliados indígenas e legalistas dos britânicos."
 },
 {
 "n": "Nascimento de Alexandre I da Rússia",
@@ -14968,7 +15186,8 @@
 "lon": -75.819,
 "k": "mil",
 "w": "en:Battle of Wyoming",
-"p": 15
+"p": 15,
+"t": "Em 3 de julho de 1778, legalistas e guerreiros haudenosaunee impuseram uma derrota esmagadora à milícia revolucionária na Pensilvânia."
 },
 {
 "n": "Batalha de St. Lucia",
@@ -14977,7 +15196,8 @@
 "lon": -60.983,
 "k": "mil",
 "w": "en:Battle of St. Lucia",
-"p": 8
+"p": 8,
+"t": "Batalha naval de 15 de dezembro de 1778 entre britânicos e franceses ao largo da ilha de Santa Lúcia, nas Antilhas."
 },
 {
 "n": "Guerra Anglo-Francesa (1778–1783)",
@@ -15014,7 +15234,7 @@
 "lat": 42.045,
 "lon": -76.733,
 "k": "mil",
-"w": "en:Battle of Newtown",
+"w": "pt:Batalha de Newtown",
 "p": 9
 },
 {
@@ -15024,7 +15244,8 @@
 "lon": -91.133,
 "k": "mil",
 "w": "en:Battle of Baton Rouge (1779)",
-"p": 9
+"p": 9,
+"t": "Breve cerco decidido em 21 de setembro de 1779: o forte britânico em Baton Rouge caiu diante dos espanhóis de Bernardo de Gálvez."
 },
 {
 "n": "Grande Cerco de Gibraltar",
@@ -15083,7 +15304,8 @@
 "lon": -90.19,
 "k": "mil",
 "w": "en:Battle of St. Louis",
-"p": 9
+"p": 9,
+"t": "Em 26 de maio de 1780, indígenas aliados aos britânicos atacaram a povoação franco-espanhola de St. Louis."
 },
 {
 "n": "Morte de Maria Teresa da Áustria",
@@ -15131,7 +15353,8 @@
 "lon": 2.769,
 "k": "mil",
 "w": "en:Battle of Dogger Bank (1781)",
-"p": 15
+"p": 15,
+"t": "Combate naval de 5 de agosto de 1781, no mar do Norte, entre uma frota britânica e uma esquadra holandesa que escoltavam comboios."
 },
 {
 "n": "Batalha de Jersey",
@@ -15140,7 +15363,8 @@
 "lon": -2.107,
 "k": "mil",
 "w": "en:Battle of Jersey",
-"p": 10
+"p": 10,
+"t": "Em 6 de janeiro de 1781, uma força francesa tentou invadir a ilha de Jersey, dos britânicos, e foi derrotada, perdendo quase metade dos homens."
 },
 {
 "n": "Batalha de Porto Praya",
@@ -15149,7 +15373,8 @@
 "lon": -23.505,
 "k": "mil",
 "w": "en:Battle of Porto Praya",
-"p": 10
+"p": 10,
+"t": "Combate naval de 16 de abril de 1781 entre uma frota britânica e uma francesa, ambas a caminho da colônia holandesa do Cabo."
 },
 {
 "n": "Cerco de Pensacola",
@@ -15168,7 +15393,8 @@
 "lon": -83.995,
 "k": "mil",
 "w": "en:Battle of Blue Licks",
-"p": 11
+"p": 11,
+"t": "Uma das últimas batalhas da Guerra de Independência dos EUA (19 de agosto de 1782), no Kentucky: rangers e guerreiros indígenas emboscaram os colonos e os derrotaram."
 },
 {
 "n": "Batalha de Negapatam",
@@ -15177,7 +15403,8 @@
 "lon": 79.866,
 "k": "mil",
 "w": "en:Battle of Negapatam (1782)",
-"p": 11
+"p": 11,
+"t": "Batalha naval indecisa de 6 de julho de 1782 entre as frotas britânica e francesa ao largo da Índia; o francês Suffren recuou para Cuddalore."
 },
 {
 "n": "Batalha de Providien",
@@ -15186,7 +15413,8 @@
 "lon": 81.513,
 "k": "mil",
 "w": "en:Battle of Providien",
-"p": 9
+"p": 9,
+"t": "Batalha naval de 12 de abril de 1782 entre as frotas britânica e francesa, ao largo da costa leste do Ceilão."
 },
 {
 "n": "Batalha de Sadras",
@@ -15195,7 +15423,8 @@
 "lon": 80.177,
 "k": "mil",
 "w": "en:Battle of Sadras",
-"p": 8
+"p": 8,
+"t": "Em 17 de fevereiro de 1782, a primeira de cinco batalhas navais, em geral indecisas, entre britânicos e franceses na costa leste da Índia."
 },
 {
 "n": "Nascimento de Martin Van Buren",
@@ -15235,7 +15464,8 @@
 "lon": 79.75,
 "k": "mil",
 "w": "en:Battle of Cuddalore (1783)",
-"p": 10
+"p": 10,
+"t": "Batalha naval de 20 de junho de 1783, ao largo de Cuddalore, na Índia, entre a frota britânica de Edward Hughes e uma frota francesa menor, do bailio de Suffren."
 },
 {
 "n": "Nascimento de Zachary Taylor",
@@ -15282,7 +15512,8 @@
 "lon": 31.56,
 "k": "mil",
 "w": "en:Battle of Kinburn (1787)",
-"p": 11
+"p": 11,
+"t": "Em outubro de 1787, na Guerra Russo-Turca, a Rússia venceu a batalha pela pequena fortaleza de Kinburn, no delta do rio Dniepre."
 },
 {
 "n": "Constituição dos Estados Unidos",
@@ -15312,7 +15543,8 @@
 "lon": 26.941,
 "k": "mil",
 "w": "en:Battle of Hogland",
-"p": 9
+"p": 9,
+"t": "Batalha naval da Guerra Russo-Sueca de 1788–1790."
 },
 {
 "n": "Guerra Sino-Nepalesa",
@@ -15394,7 +15626,8 @@
 "lon": 4.95,
 "k": "mil",
 "w": "en:Battle of Turnhout (1789)",
-"p": 8
+"p": 8,
+"t": "Em 27 de outubro de 1789, o primeiro combate da Revolução Brabantina, entre os revolucionários belgas e as forças austríacas."
 },
 {
 "n": "Inconfidência Mineira",
@@ -15412,7 +15645,8 @@
 "lon": 28.517,
 "k": "mil",
 "w": "en:Battle of Vyborg Bay (1790)",
-"p": 8
+"p": 8,
+"t": "Em 3 de julho de 1790, a frota sueca de Gustavo III, com pesadas perdas, conseguiu romper o bloqueio naval russo."
 },
 {
 "n": "Batalha de Reval",
@@ -15421,7 +15655,8 @@
 "lon": 24.75,
 "k": "mil",
 "w": "en:Battle of Reval",
-"p": 9
+"p": 9,
+"t": "Batalha naval da Guerra Russo-Sueca de 1788–1790, ao largo da atual Tallinn, com grande vitória russa."
 },
 {
 "n": "Nascimento de John Tyler",
@@ -15472,7 +15707,8 @@
 "lon": 28.597,
 "k": "mil",
 "w": "en:Battle of Cape Kaliakra",
-"p": 11
+"p": 11,
+"t": "Última batalha naval da Guerra Russo-Turca de 1787–1792, em 11 de agosto de 1791, no mar Negro. Nenhum lado perdeu navios, mas os otomanos recuaram para Istambul."
 },
 {
 "n": "Nascimento de James Buchanan",
@@ -15543,7 +15779,8 @@
 "lon": 23.866,
 "k": "mil",
 "w": "en:Battle of Dubienka",
-"p": 10
+"p": 10,
+"t": "Em 18 de julho de 1792, o exército polonês de Tadeusz Kościuszko defendeu a travessia do rio Bug contra um exército russo cinco vezes maior."
 },
 {
 "n": "Nascimento de Papa Pio IX",
@@ -15623,7 +15860,8 @@
 "lon": 7.764,
 "k": "mil",
 "w": "en:Battle of Kaiserslautern",
-"p": 11
+"p": 11,
+"t": "De 28 a 30 de novembro de 1793, os prussianos e saxões do duque de Brunsvique repeliram os ataques franceses de Lazare Hoche perto de Kaiserslautern."
 },
 {
 "n": "Segunda Batalha de Cholet",
@@ -15632,7 +15870,8 @@
 "lon": -0.878,
 "k": "mil",
 "w": "en:Second Battle of Cholet",
-"p": 12
+"p": 12,
+"t": "Em 17 de outubro de 1793, na Guerra da Vendeia, os republicanos venceram os realistas em Cholet; o chefe realista d'Elbée foi ferido e capturado."
 },
 {
 "n": "Batalha de Fontenay-le-Comte",
@@ -15641,7 +15880,8 @@
 "lon": -0.806,
 "k": "mil",
 "w": "en:Battle of Fontenay-le-Comte",
-"p": 10
+"p": 10,
+"t": "Batalhas de 16 e 25 de maio de 1793, na Vendeia, entre forças da República Francesa e realistas; terminaram com vitória realista."
 },
 {
 "n": "Primeira Batalha de Wissembourg",
@@ -15649,7 +15889,7 @@
 "lat": 49.038,
 "lon": 7.947,
 "k": "mil",
-"w": "en:First Battle of Wissembourg",
+"w": "pt:Primeira Batalha de Wissembourg (1793)",
 "p": 8
 },
 {
@@ -15659,7 +15899,8 @@
 "lon": -1.553,
 "k": "mil",
 "w": "en:Battle of Nantes",
-"p": 8
+"p": 8,
+"t": "Em 29 de junho de 1793, na Guerra da Vendeia, os republicanos defenderam Nantes de um ataque realista; o líder Cathelineau foi ferido mortalmente."
 },
 {
 "n": "Batalha de Saumur",
@@ -15668,7 +15909,8 @@
 "lon": -0.077,
 "k": "mil",
 "w": "en:Battle of Saumur (1793)",
-"p": 8
+"p": 8,
+"t": "Em 11 de junho de 1793, na revolta da Vendeia, combate na cidade de Saumur entre vendeianos e republicanos."
 },
 {
 "n": "Batalha de Tiffauges",
@@ -15677,7 +15919,8 @@
 "lon": -1.115,
 "k": "mil",
 "w": "en:Battle of Tiffauges",
-"p": 8
+"p": 8,
+"t": "Em 19 de setembro de 1793, na Guerra da Vendeia, chefes realistas enfrentaram os republicanos de Kléber e Canclaux em Torfou-Tiffauges."
 },
 {
 "n": "Batalha de Le Mans",
@@ -15686,7 +15929,8 @@
 "lon": 0.197,
 "k": "mil",
 "w": "en:Battle of Le Mans (1793)",
-"p": 9
+"p": 9,
+"t": "Combate de dezembro de 1793, na Guerra da Vendeia, em que as tropas republicanas puseram em fuga as forças vendeianas."
 },
 {
 "n": "Batalha de Savenay",
@@ -15695,7 +15939,8 @@
 "lon": -1.941,
 "k": "mil",
 "w": "en:Battle of Savenay",
-"p": 10
+"p": 10,
+"t": "Em 23 de dezembro de 1793, cerca de 18 mil republicanos derrotaram de forma decisiva o exército católico e realista na Vendeia."
 },
 {
 "n": "execução de Luís XVI",
@@ -15754,7 +15999,8 @@
 "lon": 19.825,
 "k": "mil",
 "w": "en:Battle of Szczekociny",
-"p": 8
+"p": 8,
+"t": "Em 6 de junho de 1794, os poloneses de Tadeusz Kościuszko enfrentaram as forças da Rússia e da Prússia perto de Szczekociny."
 },
 {
 "n": "Tratado de Jay",
@@ -15783,7 +16029,8 @@
 "lon": -3.6,
 "k": "mil",
 "w": "en:Battle of Groix",
-"p": 12
+"p": 12,
+"t": "Combate naval de 23 de junho de 1795, perto da ilha de Groix, no golfo de Biscaia, entre as frotas britânica e francesa."
 },
 {
 "n": "Nascimento de James Knox Polk",
@@ -15873,7 +16120,8 @@
 "lon": 11.831,
 "k": "mil",
 "w": "en:Battle of Amberg",
-"p": 10
+"p": 10,
+"t": "Vitória austríaca do arquiduque Carlos sobre o exército francês de Jourdan, em 24 de agosto de 1796. Marcou uma virada na campanha do Reno."
 },
 {
 "n": "Batalha de Biberach",
@@ -15882,7 +16130,8 @@
 "lon": 9.8,
 "k": "mil",
 "w": "en:Battle of Biberach (1796)",
-"p": 8
+"p": 8,
+"t": "Em 2 de outubro de 1796, o exército francês de Moreau, em retirada para o Reno, deteve-se para golpear os austríacos de Latour que o perseguiam."
 },
 {
 "n": "Golpe de 18 de Frutidor",
@@ -15902,7 +16151,8 @@
 "lon": 7.454,
 "k": "mil",
 "w": "en:Battle of Neuwied (1797)",
-"p": 8
+"p": 8,
+"t": "Em 18 de abril de 1797, as tropas francesas de Hoche surpreenderam e expulsaram do campo os austríacos perto de Neuwied."
 },
 {
 "n": "Batalha de Camperdown",
@@ -15910,7 +16160,7 @@
 "lat": 52.75,
 "lon": 4.2,
 "k": "mil",
-"w": "en:Battle of Camperdown",
+"w": "pt:Batalha de Camperdown",
 "p": 17
 },
 {
@@ -16023,7 +16273,8 @@
 "lon": 35.327,
 "k": "mil",
 "w": "en:Battle of Mount Tabor (1799)",
-"p": 20
+"p": 20,
+"t": "Em 16 de abril de 1799, os franceses de Napoleão e Kléber enfrentaram um exército otomano enviado de Damasco para romper o cerco de Acre."
 },
 {
 "n": "Cerco de Acre (1799)",
@@ -16100,7 +16351,7 @@
 "lat": 48.16,
 "lon": 11.998,
 "k": "mil",
-"w": "en:Battle of Hohenlinden",
+"w": "pt:Batalha de Hohenlinden",
 "p": 29
 },
 {
@@ -16140,7 +16391,7 @@
 "lat": 55.703,
 "lon": 12.613,
 "k": "mil",
-"w": "en:Battle of Copenhagen (1801)",
+"w": "pt:Batalha de Copenhaga",
 "p": 32
 },
 {
@@ -16180,7 +16431,8 @@
 "lon": 76.933,
 "k": "mil",
 "w": "en:Battle of Laswari",
-"p": 8
+"p": 8,
+"t": "Batalha de 1º de novembro de 1803, em Alwar, na Segunda Guerra Anglo-Marata, entre os britânicos de Gerard Lake e as tropas maratas."
 },
 {
 "n": "Compra da Luisiana",
@@ -16226,7 +16478,7 @@
 "lat": 29.95,
 "lon": -90.07,
 "k": "dip",
-"w": "en:Louisiana Purchase",
+"w": "pt:Compra da Luisiana",
 "p": 22,
 "d": "04-30"
 },
@@ -16257,7 +16509,8 @@
 "lon": -135.313,
 "k": "mil",
 "w": "en:Battle of Sitka",
-"p": 14
+"p": 14,
+"t": "Em 1804, o último grande conflito armado entre os russos e os nativos do Alasca: os tlingit enfrentaram a Companhia Russo-Americana, apoiada pela marinha."
 },
 {
 "n": "Nascimento de Franklin Pierce",
@@ -16374,7 +16627,8 @@
 "lon": -9.271,
 "k": "mil",
 "w": "en:Battle of Cape Finisterre (1805)",
-"p": 20
+"p": 20,
+"t": "Batalha naval indecisa de 22 de julho de 1805 ao largo da Galiza, entre a frota britânica de Calder e a franco-espanhola que voltava das Antilhas."
 },
 {
 "n": "Batalha de Amstetten",
@@ -16383,7 +16637,8 @@
 "lon": 14.816,
 "k": "mil",
 "w": "en:Battle of Amstetten",
-"p": 12
+"p": 12,
+"t": "Combate menor de 5 de novembro de 1805, na Guerra da Terceira Coalizão: a cavalaria de Murat interceptou as tropas russas e austríacas de Kutuzov, que recuavam protegidas pela retaguarda de Bagration."
 },
 {
 "n": "Batalha de Caldiero",
@@ -16392,7 +16647,8 @@
 "lon": 11.191,
 "k": "mil",
 "w": "en:Battle of Caldiero (1805)",
-"p": 13
+"p": 13,
+"t": "Batalha de 30 de outubro de 1805 entre o exército francês da Itália, de Masséna, e o exército austríaco do arquiduque Carlos."
 },
 {
 "n": "Batalha de Jena–Auerstedt",
@@ -16422,7 +16678,8 @@
 "lon": 16.367,
 "k": "mil",
 "w": "en:Battle of Maida",
-"p": 12
+"p": 12,
+"t": "Em 4 de julho de 1806, uma força britânica de John Stuart derrotou os franceses de Reynier perto de Maida, na Calábria."
 },
 {
 "n": "Tratados de Tilsit",
@@ -16562,7 +16819,8 @@
 "lon": -2.719,
 "k": "mil",
 "w": "en:Battle of Zornoza",
-"p": 8
+"p": 8,
+"t": "Em 31 de outubro de 1808, um dos primeiros combates da invasão da Espanha por Napoleão; a infantaria espanhola recuou em boa ordem."
 },
 {
 "n": "Batalha de Revolax",
@@ -16571,7 +16829,8 @@
 "lon": 24.964,
 "k": "mil",
 "w": "en:Battle of Revolax",
-"p": 8
+"p": 8,
+"t": "Em 27 de abril de 1808, cerca de 2.400 suecos surpreenderam e cercaram uma coluna russa isolada em Revonlahti, na Finlândia."
 },
 {
 "n": "Batalha de Siikajoki",
@@ -16580,7 +16839,8 @@
 "lon": 24.733,
 "k": "mil",
 "w": "en:Battle of Siikajoki",
-"p": 8
+"p": 8,
+"t": "Em 18 de abril de 1808, batalha entre suecos e russos na Finlândia, durante a retirada sueca para o norte."
 },
 {
 "n": "Batalha de Tudela",
@@ -16589,7 +16849,8 @@
 "lon": -1.607,
 "k": "mil",
 "w": "en:Battle of Tudela",
-"p": 18
+"p": 18,
+"t": "Em 23 de novembro de 1808, na Guerra Peninsular, o exército francês do marechal Lannes obteve vitória completa sobre os espanhóis de Castaños."
 },
 {
 "n": "Batalha de Benavente",
@@ -16598,7 +16859,8 @@
 "lon": -5.674,
 "k": "mil",
 "w": "en:Battle of Benavente",
-"p": 9
+"p": 9,
+"t": "Choque de cavalaria de 29 de dezembro de 1808, na Guerra Peninsular: os britânicos de Lord Paget derrotaram os caçadores da Guarda Imperial francesa, cujo general foi capturado."
 },
 {
 "n": "Batalha de Molins de Rei",
@@ -16607,7 +16869,8 @@
 "lon": 2.016,
 "k": "mil",
 "w": "en:Battle of Molins de Rei",
-"p": 11
+"p": 11,
+"t": "Em 21 de dezembro de 1808, na Guerra Peninsular, o corpo francês de Saint-Cyr superou em manobra e atacou um exército espanhol na Catalunha."
 },
 {
 "n": "Guerra Peninsular",
@@ -16627,7 +16890,8 @@
 "k": "soc",
 "w": "en:Rum Rebellion",
 "p": 15,
-"d": "01-26"
+"d": "01-26",
+"t": "Golpe de 1808 na colônia penal de Nova Gales do Sul, em que o Corpo de Nova Gales do Sul depôs o governador William Bligh."
 },
 {
 "n": "Guerra Finlandesa",
@@ -16727,7 +16991,8 @@
 "lon": -5.5,
 "k": "mil",
 "w": "en:Battle of Alba de Tormes",
-"p": 9
+"p": 9,
+"t": "Em 28 de novembro de 1809, a cavalaria francesa de Kellermann atacou o exército espanhol do duque del Parque quando este atravessava o rio Tormes e o pôs em fuga."
 },
 {
 "n": "Batalha de Sacile",
@@ -16735,7 +17000,7 @@
 "lat": 45.967,
 "lon": 12.5,
 "k": "mil",
-"w": "en:Battle of Sacile",
+"w": "pt:Batalha de Sacile",
 "p": 14
 },
 {
@@ -16744,7 +17009,7 @@
 "lat": 52.149,
 "lon": 20.915,
 "k": "mil",
-"w": "en:Battle of Raszyn (1809)",
+"w": "pt:Batalha de Raszyn",
 "p": 17
 },
 {
@@ -16754,7 +17019,8 @@
 "lon": 12.217,
 "k": "mil",
 "w": "en:Battle of Piave River (1809)",
-"p": 12
+"p": 12,
+"t": "Em 8 de maio de 1809, o exército franco-italiano de Eugênio de Beauharnais derrotou os austríacos do arquiduque João junto ao rio Piave."
 },
 {
 "n": "Batalha de Villafranca",
@@ -16763,7 +17029,8 @@
 "lon": -6.808,
 "k": "mil",
 "w": "en:Battle of Villafranca (1809)",
-"p": 8
+"p": 8,
+"t": "Em 17 de março de 1809, na Guerra Peninsular, a pequena guarnição francesa de Villafranca del Bierzo rendeu-se às tropas regulares espanholas."
 },
 {
 "n": "Batalha de Corunna",
@@ -16771,7 +17038,7 @@
 "lat": 43.333,
 "lon": -8.412,
 "k": "mil",
-"w": "en:Battle of Corunna",
+"w": "pt:Batalha da Corunha",
 "p": 20
 },
 {
@@ -16780,7 +17047,7 @@
 "lat": 48.303,
 "lon": 14.291,
 "k": "mil",
-"w": "en:Battle of Ebelsberg",
+"w": "pt:Batalha de Ebelsberg",
 "p": 11
 },
 {
@@ -16851,7 +17118,8 @@
 "lon": -4.62,
 "k": "mil",
 "w": "en:Battle of Fuengirola",
-"p": 9
+"p": 9,
+"t": "Combate de 15 de outubro de 1810, na Guerra Peninsular, entre a pequena guarnição franco-polonesa de Fuengirola e uma força anglo-espanhola muito maior."
 },
 {
 "n": "Batalha de Suipacha",
@@ -16860,7 +17128,8 @@
 "lon": -65.604,
 "k": "mil",
 "w": "en:Battle of Suipacha",
-"p": 8
+"p": 8,
+"t": "Em 7 de novembro de 1810, no Alto Peru, atual Bolívia, a primeira derrota decisiva dos realistas diante das tropas enviadas por Buenos Aires."
 },
 {
 "n": "Guerra da Independência do México",
@@ -16967,7 +17236,8 @@
 "lon": -68.919,
 "k": "mil",
 "w": "en:Battle of Huaqui",
-"p": 9
+"p": 9,
+"t": "Em 20 de junho de 1811, as tropas revolucionárias de Buenos Aires foram derrotadas pelos realistas do Vice-Reino do Peru na fronteira do Alto Peru, atual Bolívia."
 },
 {
 "n": "Guerra otomano-wahhabi",
@@ -17046,7 +17316,8 @@
 "lon": 39.6,
 "k": "mil",
 "w": "en:Battle of Medina (1812)",
-"p": 11
+"p": 11,
+"t": "Batalha de 1812, na guerra entre otomanos e wahabitas, quando as forças de Tusun Paxá voltaram a avançar contra os wahabitas em Medina."
 },
 {
 "n": "Batalha de Salamanca",
@@ -17054,7 +17325,7 @@
 "lat": 40.889,
 "lon": -5.625,
 "k": "mil",
-"w": "en:Battle of Salamanca",
+"w": "pt:Batalha de Salamanca",
 "p": 26
 },
 {
@@ -17064,7 +17335,8 @@
 "lon": 29.25,
 "k": "mil",
 "w": "en:Battle of Chashniki",
-"p": 8
+"p": 8,
+"t": "Batalha de 31 de outubro de 1812, na invasão da Rússia por Napoleão, entre os russos de Wittgenstein e os franceses do marechal Victor."
 },
 {
 "n": "Constituição de Cádis",
@@ -17212,7 +17484,8 @@
 "lon": 9.817,
 "k": "mil",
 "w": "en:Battle of Sehested",
-"p": 9
+"p": 9,
+"t": "Em 10 de dezembro de 1813, um exército dinamarquês derrotou uma força da coalizão perto de Sehested, no Holstein."
 },
 {
 "n": "Batalha de Hanau",
@@ -17221,7 +17494,8 @@
 "lon": 8.917,
 "k": "mil",
 "w": "en:Battle of Hanau",
-"p": 15
+"p": 15,
+"t": "Em outubro de 1813, o corpo austro-bávaro de Wrede tentou barrar em Hanau a retirada de Napoleão, derrotado em Leipzig."
 },
 {
 "n": "Batalha de San Lorenzo",
@@ -17230,7 +17504,8 @@
 "lon": -60.729,
 "k": "mil",
 "w": "en:Battle of San Lorenzo",
-"p": 11
+"p": 11,
+"t": "Em 3 de fevereiro de 1813, os granadeiros a cavalo de José de San Martín derrotaram tropas realistas em San Lorenzo, no batismo de fogo da unidade."
 },
 {
 "n": "Batalha de Salta",
@@ -17239,7 +17514,8 @@
 "lon": -65.396,
 "k": "mil",
 "w": "en:Battle of Salta",
-"p": 9
+"p": 9,
+"t": "Em 20 de fevereiro de 1813, o Exército do Norte, de Manuel Belgrano, derrotou os realistas de Pío de Tristán perto de Salta."
 },
 {
 "n": "Guerra Creek",
@@ -17256,7 +17532,7 @@
 "lat": 40.4,
 "lon": 46.6,
 "k": "dip",
-"w": "en:Treaty of Gulistan",
+"w": "pt:Tratado do Gulistão",
 "p": 22,
 "d": "10-24"
 },
@@ -17350,7 +17626,8 @@
 "lon": -85.735,
 "k": "mil",
 "w": "en:Battle of Horseshoe Bend",
-"p": 13
+"p": 13,
+"t": "Em 27 de março de 1814, forças dos EUA e aliados indígenas, sob Andrew Jackson, derrotaram os Red Sticks, parte do povo creek, encerrando a Guerra Creek."
 },
 {
 "n": "Guerras Civis Argentinas",
@@ -17460,7 +17737,8 @@
 "lon": -66.348,
 "k": "mil",
 "w": "en:Battle of Viluma",
-"p": 8
+"p": 8,
+"t": "Em 29 de novembro de 1815, os realistas do Peru derrotaram de forma decisiva as Províncias Unidas do Rio da Prata no Alto Peru, atual Bolívia."
 },
 {
 "n": "Governo dos Cem Dias de Napoleão",
@@ -17468,7 +17746,7 @@
 "lat": 48.86,
 "lon": 2.35,
 "k": "pol",
-"w": "en:Hundred Days",
+"w": "pt:Governo dos Cem Dias",
 "p": 22,
 "d": "03-20"
 },
@@ -17490,7 +17768,8 @@
 "k": "pol",
 "w": "en:Argentine Declaration of Independence",
 "p": 17,
-"d": "07-09"
+"d": "07-09",
+"t": "Em 9 de julho de 1816, o Congresso de Tucumã declarou a independência das Províncias Unidas da América do Sul, um dos nomes oficiais da Argentina. As províncias da Liga Federal não participaram do congresso."
 },
 {
 "n": "Guerra contra Artigas",
@@ -17548,7 +17827,8 @@
 "lon": 74.059,
 "k": "mil",
 "w": "en:Battle of Koregaon",
-"p": 14
+"p": 14,
+"t": "Em 1º de janeiro de 1818, uma força de 800 homens da Companhia das Índias Orientais enfrentou um ataque do grande exército do peshwa Baji Rao II em Koregaon."
 },
 {
 "n": "Independência: Chile",
@@ -17618,7 +17898,8 @@
 "lon": -61.0,
 "k": "mil",
 "w": "en:Battle of Cepeda (1820)",
-"p": 8
+"p": 8,
+"t": "Batalha de 1º de fevereiro de 1820, na província de Buenos Aires, a primeira grande batalha entre unitários e federais; terminou com a derrota do governo nacional."
 },
 {
 "n": "Morte de Jorge III do Reino Unido",
@@ -17787,7 +18068,8 @@
 "lon": 21.03,
 "k": "mil",
 "w": "en:Battle of Peta",
-"p": 12
+"p": 12,
+"t": "Batalha de 16 de julho de 1822, no Epiro, entre gregos apoiados por filelenos e os otomanos."
 },
 {
 "n": "Nascimento de Ulysses S. Grant",
@@ -17834,7 +18116,8 @@
 "lon": 21.572,
 "k": "mil",
 "w": "en:Battle of Karpenisi",
-"p": 10
+"p": 10,
+"t": "Batalha da noite de 21 de agosto de 1823, perto de Karpenisi, entre revolucionários gregos e tropas otomanas."
 },
 {
 "n": "Batalha de Lake Maracaibo",
@@ -17843,7 +18126,8 @@
 "lon": -71.583,
 "k": "mil",
 "w": "en:Battle of Lake Maracaibo",
-"p": 8
+"p": 8,
+"t": "Em 24 de julho de 1823, a frota republicana do almirante Padilla venceu os realistas no lago de Maracaibo, na última batalha da Guerra de Independência da Venezuela."
 },
 {
 "n": "Doutrina Monroe",
@@ -17911,7 +18195,8 @@
 "lon": -1.624,
 "k": "mil",
 "w": "en:Anglo-Ashanti wars",
-"p": 13
+"p": 13,
+"t": "Cinco conflitos travados entre 1824 e 1900 entre o Império Axante, no interior da Costa do Ouro, e o Império Britânico com seus aliados africanos. Apesar das vitórias iniciais dos axantes, os britânicos venceram e anexaram o império até 1900."
 },
 {
 "n": "Guerras anglo-birmanesas",
@@ -17969,7 +18254,8 @@
 "lon": 21.773,
 "k": "mil",
 "w": "en:Battle of Maniaki",
-"p": 8
+"p": 8,
+"t": "Em 20 de maio de 1825, os egípcios de Ibrahim Paxá venceram os gregos de Papaflessas, que morreu em combate."
 },
 {
 "n": "Morte de Alexandre I da Rússia",
@@ -18077,7 +18363,8 @@
 "lon": 44.517,
 "k": "mil",
 "w": "en:Capture of Erivan",
-"p": 12
+"p": 12,
+"t": "Em 1º de outubro de 1827, na Guerra Russo-Persa, a cidade de Erevan caiu para os russos após uma semana de cerco."
 },
 {
 "n": "Independência do Chile",
@@ -18214,7 +18501,8 @@
 "lon": 20.943,
 "k": "mil",
 "w": "en:Battle of Warsaw (1831)",
-"p": 10
+"p": 10,
+"t": "Em setembro de 1831, os russos tomaram Varsóvia após dois dias de assalto; foi o episódio final da Revolta de Novembro."
 },
 {
 "n": "Batalha de Olszynka Grochowska",
@@ -18223,7 +18511,8 @@
 "lon": 21.108,
 "k": "mil",
 "w": "en:Battle of Olszynka Grochowska",
-"p": 10
+"p": 10,
+"t": "Em 25 de fevereiro de 1831, nos arredores de Varsóvia, o exército polonês impediu os russos de esmagar o levante, num combate muito sangrento."
 },
 {
 "n": "Morte de James Monroe",
@@ -18322,7 +18611,8 @@
 "k": "",
 "w": "en:Pinjarra massacre",
 "p": 7,
-"d": "10-28"
+"d": "10-28",
+"t": "Em 28 de outubro de 1834, um destacamento liderado pelo governador James Stirling atacou um grupo de aborígenes noongar em Pinjarra, na Austrália Ocidental."
 },
 {
 "n": "Batalha de Goliad",
@@ -18468,7 +18758,8 @@
 "lon": 71.379,
 "k": "mil",
 "w": "en:Battle of Jamrud",
-"p": 11
+"p": 11,
+"t": "Em 30 de abril de 1837, os afegãos de Wazir Akbar Khan enfrentaram os sikhs em Jamrud; a guarnição resistiu até chegarem reforços de Lahore."
 },
 {
 "n": "Nascimento de Grover Cleveland",
@@ -18506,7 +18797,8 @@
 "lon": 30.542,
 "k": "mil",
 "w": "en:Battle of Blood River",
-"p": 20
+"p": 20,
+"t": "Em 16 de dezembro de 1838, às margens do rio Ncome, 464 bôeres voortrekkers de Andries Pretorius enfrentaram um exército zulu de 25 a 30 mil homens; mais de 3.000 zulus morreram."
 },
 {
 "n": "Guerra de Aroostook",
@@ -18554,7 +18846,8 @@
 "lon": 37.8,
 "k": "mil",
 "w": "en:Battle of Nezib",
-"p": 15
+"p": 15,
+"t": "Batalha de 24 de junho de 1839, na atual Turquia, entre o Egito de Ibrahim Paxá e o Império Otomano."
 },
 {
 "n": "Primeira Guerra do Ópio",
@@ -18621,7 +18914,8 @@
 "lon": 0.071,
 "k": "mil",
 "w": "en:Battle of Mazagran",
-"p": 8
+"p": 8,
+"t": "Combate durante a conquista francesa da Argélia: um pequeno contingente francês resistiu por vários dias, em Mazagran, ao ataque das tropas de Abd al-Qadir."
 },
 {
 "n": "Tratado de Waitangi",
@@ -18670,7 +18964,8 @@
 "lon": 70.038,
 "k": "mil",
 "w": "en:Battle of Gandamak",
-"p": 10
+"p": 10,
+"t": "Em 13 de janeiro de 1842, os últimos sobreviventes da retirada britânico-indiana de Cabul foram massacrados por combatentes afegãos, na Primeira Guerra Anglo-Afegã."
 },
 {
 "n": "Nascimento de Abd-ul-Hamid II",
@@ -18987,7 +19282,8 @@
 "lon": 10.949,
 "k": "mil",
 "w": "en:Battle of Santa Lucia",
-"p": 11
+"p": 11,
+"t": "Em 6 de maio de 1848, o exército da Sardenha, do rei Carlos Alberto, atacou as posições austríacas de Radetzky diante de Verona."
 },
 {
 "n": "Batalha de Goito",
@@ -18996,7 +19292,8 @@
 "lon": 10.675,
 "k": "mil",
 "w": "en:Battle of Goito",
-"p": 13
+"p": 13,
+"t": "Em 30 de maio de 1848, na Primeira Guerra de Independência Italiana, os piemonteses venceram os austríacos, que não conseguiram socorrer Peschiera."
 },
 {
 "n": "Morte de John Quincy Adams",
@@ -19063,7 +19360,8 @@
 "lon": 19.4,
 "k": "mil",
 "w": "en:Battle of Isaszeg (1849)",
-"p": 8
+"p": 8,
+"t": "Batalha de 6 de abril de 1849, um dos momentos decisivos da Guerra de Independência da Hungria, entre os austríacos e o exército revolucionário húngaro de Görgei."
 },
 {
 "n": "Batalha de Fredericia",
@@ -19072,7 +19370,8 @@
 "lon": 9.753,
 "k": "mil",
 "w": "en:Battle of Fredericia",
-"p": 9
+"p": 9,
+"t": "Batalha de 6 de julho de 1849, na Primeira Guerra do Schleswig, entre tropas do Schleswig-Holstein e da Dinamarca, com vitória dinamarquesa."
 },
 {
 "n": "Morte de James Knox Polk",
@@ -19258,7 +19557,8 @@
 "lon": 20.238,
 "k": "mil",
 "w": "en:Battle of Bomarsund",
-"p": 11
+"p": 11,
+"t": "Em agosto de 1854, na Guerra da Crimeia, uma força anglo-francesa cercou, tomou e destruiu a fortaleza russa de Bomarsund, no Báltico."
 },
 {
 "n": "Eureka Stockade",
@@ -19268,7 +19568,8 @@
 "k": "",
 "w": "en:Eureka Stockade (fortification)",
 "p": 1,
-"d": "12-03"
+"d": "12-03",
+"t": "Fortificação improvisada pelos garimpeiros rebeldes de Ballarat, na Austrália, em 1854, durante a Rebelião de Eureka."
 },
 {
 "n": "Revolta de Eureka",
@@ -19276,7 +19577,7 @@
 "lat": -37.56,
 "lon": 143.86,
 "k": "mil",
-"w": "en:Eureka Rebellion",
+"w": "pt:Eureka Stockade",
 "p": 22,
 "d": "12-03"
 },
@@ -19286,7 +19587,7 @@
 "lat": 17.09,
 "lon": -99.22,
 "k": "pol",
-"w": "en:Plan of Ayutla",
+"w": "pt:Plano de Ayutla",
 "p": 22,
 "d": "03-01"
 },
@@ -19350,7 +19651,8 @@
 "lon": -85.612,
 "k": "mil",
 "w": "en:Battle of Santa Rosa",
-"p": 8
+"p": 8,
+"t": "Combate de 1856 ligado à guerra contra William Walker, aventureiro dos EUA que chegou à presidência da Nicarágua."
 },
 {
 "n": "Nascimento de Woodrow Wilson",
@@ -19389,7 +19691,8 @@
 "lon": 78.021,
 "k": "mil",
 "w": "en:Battle of Agra",
-"p": 10
+"p": 10,
+"t": "Ação decisiva ao fim de um longo cerco durante a Rebelião Indiana de 1857. Funcionários da Companhia das Índias Orientais e suas famílias haviam se refugiado no forte de Agra."
 },
 {
 "n": "Nascimento de William Howard Taft",
@@ -19498,7 +19801,8 @@
 "lon": -60.583,
 "k": "mil",
 "w": "en:Battle of Cepeda (1859)",
-"p": 8
+"p": 8,
+"t": "Em 23 de outubro de 1859, o exército da Confederação Argentina, de Urquiza, derrotou as forças do Estado de Buenos Aires, de Bartolomé Mitre."
 },
 {
 "n": "O ataque de John Brown a Harpers Ferry",
@@ -19589,7 +19893,8 @@
 "lon": 12.85,
 "k": "mil",
 "w": "en:Battle of Calatafimi",
-"p": 9
+"p": 9,
+"t": "Primeira vitória de Garibaldi na Expedição dos Mil (15 de maio de 1860), na Sicília, sobre um exército maior do Reino das Duas Sicílias."
 },
 {
 "n": "Burke and Wills Expedition",
@@ -19599,7 +19904,8 @@
 "k": "",
 "w": "en:Burke and Wills expedition",
 "p": 15,
-"d": "08-20"
+"d": "08-20",
+"t": "Expedição australiana de 1860–61, liderada por Burke e Wills, para atravessar o continente de Melbourne ao golfo de Carpentária."
 },
 {
 "n": "Conflito do Líbano de 1860",
@@ -19668,7 +19974,8 @@
 "lon": -80.04,
 "k": "mil",
 "w": "en:Battle of Philippi (1861)",
-"p": 10
+"p": 10,
+"t": "Combate de 3 de junho de 1861, na atual Virgínia Ocidental, vitória da União e primeira ação terrestre organizada da Guerra Civil Americana."
 },
 {
 "n": "Batalha de Rich Mountain",
@@ -19677,7 +19984,8 @@
 "lon": -79.934,
 "k": "mil",
 "w": "en:Battle of Rich Mountain",
-"p": 10
+"p": 10,
+"t": "Batalha de 11 de julho de 1861, na atual Virgínia Ocidental, na Guerra Civil Americana."
 },
 {
 "n": "Batalha de Belmont",
@@ -19686,7 +19994,8 @@
 "lon": -89.124,
 "k": "mil",
 "w": "en:Battle of Belmont",
-"p": 13
+"p": 13,
+"t": "Batalha de 7 de novembro de 1861 no Missouri, a primeira experiência de combate do general Grant na Guerra Civil Americana."
 },
 {
 "n": "Batalha de Boonville",
@@ -19695,7 +20004,8 @@
 "lon": -92.66,
 "k": "mil",
 "w": "en:Battle of Boonville",
-"p": 8
+"p": 8,
+"t": "Escaramuça de 17 de junho de 1861 no Missouri. Com poucas baixas, deu à União o controle do rio Missouri."
 },
 {
 "n": "Guerra Civil Americana",
@@ -19754,7 +20064,8 @@
 "lon": -107.011,
 "k": "mil",
 "w": "en:Battle of Valverde",
-"p": 10
+"p": 10,
+"t": "Batalha de 20 e 21 de fevereiro de 1862, no rio Grande, considerada um êxito confederado na campanha do Novo México."
 },
 {
 "n": "Batalha de Fort Henry",
@@ -19763,7 +20074,8 @@
 "lon": -88.039,
 "k": "mil",
 "w": "en:Battle of Fort Henry",
-"p": 17
+"p": 17,
+"t": "Batalha de 6 de fevereiro de 1862, no Tennessee, a primeira vitória importante da União na Guerra Civil Americana."
 },
 {
 "n": "Batalha de Perryville",
@@ -19772,7 +20084,8 @@
 "lon": -84.971,
 "k": "mil",
 "w": "en:Battle of Perryville",
-"p": 16
+"p": 16,
+"t": "Batalha de 8 de outubro de 1862, no Kentucky, o ponto culminante da ofensiva confederada no estado."
 },
 {
 "n": "Batalha de Iuka",
@@ -19781,7 +20094,8 @@
 "lon": -88.21,
 "k": "mil",
 "w": "en:Battle of Iuka",
-"p": 8
+"p": 8,
+"t": "Em 19 de setembro de 1862, no Mississippi, o general Rosecrans, da União, deteve o avanço do Exército confederado do Oeste."
 },
 {
 "n": "Batalha de Richmond",
@@ -19790,7 +20104,8 @@
 "lon": -84.259,
 "k": "mil",
 "w": "en:Battle of Richmond",
-"p": 8
+"p": 8,
+"t": "Batalha de 29 e 30 de agosto de 1862, uma das vitórias mais completas dos confederados na Guerra Civil Americana."
 },
 {
 "n": "Batalha de Prairie Grove",
@@ -19799,7 +20114,8 @@
 "lon": -94.311,
 "k": "mil",
 "w": "en:Battle of Prairie Grove",
-"p": 10
+"p": 10,
+"t": "Batalha de 7 de dezembro de 1862, indecisa no campo, mas que garantiu à União o controle do noroeste do Arkansas."
 },
 {
 "n": "Batalha de Glorieta Pass",
@@ -19808,7 +20124,8 @@
 "lon": -105.755,
 "k": "mil",
 "w": "en:Battle of Glorieta Pass",
-"p": 15
+"p": 15,
+"t": "Batalha de 26 a 28 de março de 1862, no Território do Novo México, que acabou com as tentativas da Confederação de tomar o oeste dos Estados Unidos."
 },
 {
 "n": "Batalha de McDowell",
@@ -19817,7 +20134,8 @@
 "lon": -79.475,
 "k": "mil",
 "w": "en:Battle of McDowell",
-"p": 9
+"p": 9,
+"t": "Batalha de 8 de maio de 1862, na Virgínia, parte da campanha do vale do Shenandoah do general confederado Stonewall Jackson."
 },
 {
 "n": "Morte de Martin Van Buren",
@@ -19955,7 +20273,8 @@
 "lon": -90.2,
 "k": "mil",
 "w": "en:Battle of Jackson",
-"p": 8
+"p": 8,
+"t": "Batalha de 14 de maio de 1863 nos arredores de Jackson, no Mississippi, durante a campanha de Vicksburg da Guerra Civil Americana."
 },
 {
 "n": "Batalha de Big Black River Bridge",
@@ -19964,7 +20283,8 @@
 "lon": -90.704,
 "k": "mil",
 "w": "en:Battle of Big Black River Bridge",
-"p": 11
+"p": 11,
+"t": "Batalha de 17 de maio de 1863, na campanha de Vicksburg da Guerra Civil Americana, em que o exército da União, de Grant, avançava contra a cidade."
 },
 {
 "n": "Batalha de Helena",
@@ -19973,7 +20293,8 @@
 "lon": -90.597,
 "k": "mil",
 "w": "en:Battle of Helena",
-"p": 9
+"p": 9,
+"t": "Em 4 de julho de 1863, mais de 7.500 confederados tentaram retomar Helena, no Arkansas, ocupada por tropas da União."
 },
 {
 "n": "Segunda Batalha de Fort Wagner",
@@ -19982,7 +20303,8 @@
 "lon": -79.871,
 "k": "mil",
 "w": "en:Second Battle of Fort Wagner",
-"p": 11
+"p": 11,
+"t": "Em 18 de julho de 1863, na Guerra Civil Americana, tropas da União voltaram a atacar o forte Wagner, na ilha Morris."
 },
 {
 "n": "Batalha de Port Gibson",
@@ -19991,7 +20313,8 @@
 "lon": -91.023,
 "k": "mil",
 "w": "en:Battle of Port Gibson",
-"p": 8
+"p": 8,
+"t": "Batalha de 1º de maio de 1863, na Guerra Civil Americana, entre o exército da União, de Grant, e uma divisão confederada de John Bowen."
 },
 {
 "n": "Batalha de Galveston",
@@ -20000,7 +20323,8 @@
 "lon": -94.767,
 "k": "mil",
 "w": "en:Battle of Galveston",
-"p": 8
+"p": 8,
+"t": "Em 1º de janeiro de 1863, na Guerra Civil Americana, os confederados de John Magruder expulsaram as tropas da União da cidade de Galveston, no Texas."
 },
 {
 "n": "Batalha de Honey Springs",
@@ -20009,7 +20333,8 @@
 "lon": -95.486,
 "k": "mil",
 "w": "en:Battle of Honey Springs",
-"p": 8
+"p": 8,
+"t": "Combate de 17 de julho de 1863, importante vitória da União na Guerra Civil Americana pelo controle do Território Indígena, hoje Oklahoma. Os soldados brancos eram minoria."
 },
 {
 "n": "Batalha de Arkansas Post",
@@ -20018,7 +20343,8 @@
 "lon": -91.345,
 "k": "mil",
 "w": "en:Battle of Arkansas Post",
-"p": 12
+"p": 12,
+"t": "Batalha de 9 a 11 de janeiro de 1863, às margens do rio Arkansas, na campanha de Vicksburg da Guerra Civil Americana. Foi travada em torno do forte Hindman, construído pelos confederados."
 },
 {
 "n": "Batalha de Champion Hill",
@@ -20027,7 +20353,8 @@
 "lon": -90.53,
 "k": "mil",
 "w": "en:Battle of Champion Hill",
-"p": 13
+"p": 13,
+"t": "Batalha de 16 de maio de 1863, decisiva na campanha de Vicksburg da Guerra Civil Americana. O exército da União, de Grant, derrotou os confederados de Pemberton, que recuavam."
 },
 {
 "n": "Proclamação de Emancipação",
@@ -20085,7 +20412,7 @@
 "lat": 39.82,
 "lon": -77.23,
 "k": "mil",
-"w": "en:Battle of Gettysburg",
+"w": "pt:Batalha de Gettysburg",
 "p": 22,
 "d": "07-01"
 },
@@ -20189,7 +20516,8 @@
 "lon": -89.849,
 "k": "mil",
 "w": "en:Battle of Fort Pillow",
-"p": 12
+"p": 12,
+"t": "Batalha de 12 de abril de 1864, no Tennessee, que terminou com os confederados de Nathan Bedford Forrest massacrando soldados da União, muitos deles negros, que tentavam render-se."
 },
 {
 "n": "Batalha de Olustee",
@@ -20198,7 +20526,8 @@
 "lon": -82.389,
 "k": "mil",
 "w": "en:Battle of Olustee",
-"p": 10
+"p": 10,
+"t": "Em 20 de fevereiro de 1864, a maior batalha travada na Flórida durante a Guerra Civil Americana."
 },
 {
 "n": "Batalha de Mansfield",
@@ -20207,7 +20536,8 @@
 "lon": -93.665,
 "k": "mil",
 "w": "en:Battle of Mansfield",
-"p": 9
+"p": 9,
+"t": "Batalha de 8 de abril de 1864, na Louisiana, na Guerra Civil Americana, quando os confederados de Richard Taylor enfrentaram o avanço da União rumo a Shreveport."
 },
 {
 "n": "Guerra dos Ducados do Elba",
@@ -20326,7 +20656,8 @@
 "lon": -97.285,
 "k": "mil",
 "w": "en:Battle of Palmito Ranch",
-"p": 11
+"p": 11,
+"t": "Combate de 12 e 13 de maio de 1865, no Texas, considerado por alguns critérios a última batalha da Guerra Civil Americana."
 },
 {
 "n": "Nascimento de Jorge V do Reino Unido",
@@ -20363,7 +20694,7 @@
 "lat": 17.88,
 "lon": -76.4,
 "k": "mil",
-"w": "en:Morant Bay rebellion",
+"w": "pt:Revolta de Morant Bay",
 "p": 22,
 "d": "10-11"
 },
@@ -20405,7 +20736,8 @@
 "lon": 16.053,
 "k": "mil",
 "w": "en:Battle of Lissa (1866)",
-"p": 34
+"p": 34,
+"t": "Batalha naval de 20 de julho de 1866, no mar Adriático, entre as marinhas italiana e austríaca, na Terceira Guerra de Independência Italiana."
 },
 {
 "n": "Batalha de Kissingen",
@@ -20414,7 +20746,8 @@
 "lon": 10.067,
 "k": "mil",
 "w": "en:Battle of Kissingen",
-"p": 9
+"p": 9,
+"t": "Batalha de 10 de julho de 1866, na Guerra Austro-Prussiana, em Bad Kissingen, na Baviera, com vitória prussiana sobre os bávaros."
 },
 {
 "n": "Batalha de Aschaffenburg",
@@ -20423,7 +20756,8 @@
 "lon": 9.164,
 "k": "mil",
 "w": "en:Battle of Aschaffenburg (1866)",
-"p": 8
+"p": 8,
+"t": "Combate de 14 de julho de 1866, na Guerra Austro-Prussiana, entre o exército prussiano e parte do VIII Corpo da Confederação Germânica."
 },
 {
 "n": "Batalha de Tauberbischofsheim",
@@ -20432,7 +20766,8 @@
 "lon": 9.671,
 "k": "mil",
 "w": "en:Battle of Tauberbischofsheim",
-"p": 9
+"p": 9,
+"t": "Em 24 de julho de 1866, na Guerra Austro-Prussiana, os prussianos venceram as tropas da Confederação Germânica em Tauberbischofsheim."
 },
 {
 "n": "Guerra Austro-prussiana",
@@ -20572,7 +20907,7 @@
 "lat": 35.716,
 "lon": 139.774,
 "k": "mil",
-"w": "en:Battle of Ueno",
+"w": "pt:Batalha de Ueno",
 "p": 17
 },
 {
@@ -20667,7 +21002,7 @@
 "lat": 11.6,
 "lon": 39.2,
 "k": "mil",
-"w": "en:Battle of Magdala",
+"w": "pt:Batalha de Magdala",
 "p": 22,
 "d": "04-13"
 },
@@ -20757,7 +21092,8 @@
 "lon": 1.664,
 "k": "mil",
 "w": "en:Battle of Coulmiers",
-"p": 13
+"p": 13,
+"t": "Batalha de 9 de novembro de 1870 entre forças francesas e bávaras, na Guerra Franco-Prussiana, com vitória francesa."
 },
 {
 "n": "Batalha de Amiens",
@@ -20766,7 +21102,8 @@
 "lon": 2.521,
 "k": "mil",
 "w": "en:Battle of Amiens (1870)",
-"p": 15
+"p": 15,
+"t": "Batalha de 27 de novembro de 1870 na Guerra Franco-Prussiana, também chamada de Villers-Bretonneux. A vitória prussiana obrigou os franceses a recuar e permitiu a tomada de Amiens."
 },
 {
 "n": "Batalha de Borny–Colombey",
@@ -20775,7 +21112,8 @@
 "lon": 6.255,
 "k": "mil",
 "w": "en:Battle of Borny–Colombey",
-"p": 14
+"p": 14,
+"t": "Batalha de 14 de agosto de 1870, na Guerra Franco-Prussiana. Os franceses conseguiram retirar-se para Metz, mas com atraso de 12 horas."
 },
 {
 "n": "Batalha de Wissembourg",
@@ -20784,7 +21122,8 @@
 "lon": 7.95,
 "k": "mil",
 "w": "en:Battle of Wissembourg (1870)",
-"p": 19
+"p": 19,
+"t": "Em 4 de agosto de 1870, a primeira batalha da Guerra Franco-Prussiana: três corpos alemães surpreenderam a pequena guarnição francesa."
 },
 {
 "n": "Nascimento de Vladimir Lenine",
@@ -20844,7 +21183,8 @@
 "lon": 6.434,
 "k": "mil",
 "w": "en:Battle of Villersexel",
-"p": 10
+"p": 10,
+"t": "Em 9 de janeiro de 1871, na Guerra Franco-Prussiana, o exército francês de Bourbaki venceu as forças alemãs de Werder."
 },
 {
 "n": "Batalha de Bapaume",
@@ -20853,7 +21193,8 @@
 "lon": 2.852,
 "k": "mil",
 "w": "en:Battle of Bapaume (1871)",
-"p": 11
+"p": 11,
+"t": "Batalha de 3 de janeiro de 1871, na Guerra Franco-Prussiana, quando o Exército francês do Norte, de Faidherbe, tentava romper o cerco a Péronne."
 },
 {
 "n": "Batalha de St. Quentin",
@@ -20862,7 +21203,8 @@
 "lon": 3.286,
 "k": "mil",
 "w": "en:Battle of St. Quentin (1871)",
-"p": 14
+"p": 14,
+"t": "Batalha de 1871, na Guerra Franco-Prussiana, em que os prussianos barraram a tentativa francesa de socorrer Paris, sitiada."
 },
 {
 "n": "Missão Iwakura",
@@ -21050,7 +21392,8 @@
 "lon": 43.121,
 "k": "mil",
 "w": "en:Battle of Kars (1877)",
-"p": 10
+"p": 10,
+"t": "Em 17 de novembro de 1877, na Guerra Russo-Turca, os russos tomaram a cidade de Kars e capturaram grande parte dos defensores otomanos."
 },
 {
 "n": "Batalha de Gorni Dubnik",
@@ -21059,7 +21402,8 @@
 "lon": 24.218,
 "k": "mil",
 "w": "en:Battle of Gorni Dubnik",
-"p": 12
+"p": 12,
+"t": "Batalha de 24 de outubro de 1877, na Guerra Russo-Turca, quando os russos atacaram as posições otomanas que abasteciam a fortaleza de Pleven."
 },
 {
 "n": "Tratado de Santo Estêvão",
@@ -21139,7 +21483,8 @@
 "lon": 57.968,
 "k": "mil",
 "w": "en:Battle of Geok Tepe (1879)",
-"p": 9
+"p": 9,
+"t": "Expedição russa de 1879 contra os turcomanos Akhal Tekke: o ataque de Lomakin à fortaleza de Geok Tepe fracassou e os russos recuaram."
 },
 {
 "n": "Guerra do Pacífico",
@@ -21176,7 +21521,7 @@
 "lat": -28.35,
 "lon": 30.65,
 "k": "mil",
-"w": "en:Battle of Isandlwana",
+"w": "pt:Batalha de Isandhlwana",
 "p": 22,
 "d": "01-22"
 },
@@ -21186,7 +21531,7 @@
 "lat": 34.2,
 "lon": 70.2,
 "k": "dip",
-"w": "en:Treaty of Gandamak",
+"w": "pt:Tratado de Gandamak",
 "p": 22,
 "d": "05-26"
 },
@@ -21228,7 +21573,8 @@
 "lon": 28.742,
 "k": "mil",
 "w": "en:Battle of Bronkhorstspruit",
-"p": 12
+"p": 12,
+"t": "Primeiro grande combate da Primeira Guerra dos Bôeres, em 20 de dezembro de 1880, no Transvaal, envolvendo o 94º Regimento britânico."
 },
 {
 "n": "Siege of Glenrowan",
@@ -21238,7 +21584,8 @@
 "k": "",
 "w": "en:Siege of Glenrowan",
 "p": 2,
-"d": "06-28"
+"d": "06-28",
+"t": "Confronto final, em 1880, entre a polícia australiana e o fora da lei Ned Kelly, que usava uma armadura caseira à prova de balas."
 },
 {
 "n": "Primeira Guerra dos Bôeres",
@@ -21256,7 +21603,7 @@
 "lat": 31.6,
 "lon": 65.1,
 "k": "mil",
-"w": "en:Battle of Maiwand",
+"w": "pt:Batalha de Maiwand",
 "p": 22,
 "d": "07-27"
 },
@@ -21289,7 +21636,8 @@
 "lon": 29.861,
 "k": "mil",
 "w": "en:Battle of Majuba Hill",
-"p": 15
+"p": 15,
+"t": "Em 27 de fevereiro de 1881, a batalha final e decisiva da Primeira Guerra dos Bôeres, com grande vitória dos bôeres sobre os britânicos."
 },
 {
 "n": "Batalha de San Juan and Chorrillos",
@@ -21298,7 +21646,8 @@
 "lon": -76.956,
 "k": "mil",
 "w": "en:Battle of San Juan and Chorrillos",
-"p": 11
+"p": 11,
+"t": "Em 13 de janeiro de 1881, a primeira das duas grandes batalhas da campanha de Lima, na Guerra do Pacífico, travada pelo exército chileno."
 },
 {
 "n": "Batalha de Laing's Nek",
@@ -21307,7 +21656,8 @@
 "lon": 29.869,
 "k": "mil",
 "w": "en:Battle of Laing's Nek",
-"p": 11
+"p": 11,
+"t": "Batalha de 28 de janeiro de 1881, na Primeira Guerra dos Bôeres."
 },
 {
 "n": "Nascimento de Mustafa Kemal Atatürk",
@@ -21408,7 +21758,8 @@
 "w": "en:Kapsin Coup",
 "p": 18,
 "pl": "Dinastia Joseon",
-"d": "12-07"
+"d": "12-07",
+"t": "Tentativa de golpe de três dias na Coreia, iniciada em 4 de dezembro de 1884 por reformistas com apoio japonês."
 },
 {
 "n": "Batalha de Fuzhou",
@@ -21417,7 +21768,8 @@
 "lon": 119.451,
 "k": "mil",
 "w": "en:Battle of Fuzhou",
-"p": 14
+"p": 14,
+"t": "Combate de 23 de agosto de 1884, no porto de Mawei, perto de Fuzhou, que abriu a Guerra Sino-Francesa."
 },
 {
 "n": "Nascimento de Harry S. Truman",
@@ -21507,7 +21859,8 @@
 "k": "pol",
 "w": "en:1886 Bulgarian coup d'état",
 "p": 13,
-"pl": "Bulgária"
+"pl": "Bulgária",
+"t": "Tentativa de destronar o príncipe Alexandre de Battenberg, da Bulgária, em 9 de agosto de 1886. O golpe fracassou, mas levou à abdicação de Alexandre."
 },
 {
 "n": "Morte de Chester Arthur",
@@ -21768,7 +22121,7 @@
 "lat": 39.033,
 "lon": 125.75,
 "k": "mil",
-"w": "en:Battle of Pyongyang (1894)",
+"w": "pt:Batalha de Pyongyang",
 "p": 21
 },
 {
@@ -21836,7 +22189,8 @@
 "lon": 122.233,
 "k": "mil",
 "w": "en:Battle of Yingkou",
-"p": 13
+"p": 13,
+"t": "Batalha terrestre da Primeira Guerra Sino-Japonesa, travada junto à cidade portuária de Yingkou, na Manchúria."
 },
 {
 "n": "Batalha de Amba Alagi",
@@ -21845,7 +22199,8 @@
 "lon": 39.504,
 "k": "mil",
 "w": "en:Battle of Amba Alagi (1895)",
-"p": 17
+"p": 17,
+"t": "Primeira de uma série de batalhas da Primeira Guerra Ítalo-Etíope. Em 7 de dezembro de 1895, as forças do imperador Menelik aniquilaram a posição italiana avançada de Amba Alagi."
 },
 {
 "n": "Nascimento de Jorge VI do Reino Unido",
@@ -21978,7 +22333,8 @@
 "lon": 70.887,
 "k": "mil",
 "w": "en:Battle of Saragarhi",
-"p": 25
+"p": 25,
+"t": "Em 12 de setembro de 1897, milhares de combatentes afegãos cercaram o pequeno posto de Saragarhi, defendido até o fim pelas forças da Índia britânica."
 },
 {
 "n": "Primeiro Congresso Sionista",
@@ -22156,7 +22512,8 @@
 "lon": 26.255,
 "k": "mil",
 "w": "en:Battle of Stormberg",
-"p": 14
+"p": 14,
+"t": "Em 10 de dezembro de 1899, um ataque britânico a Stormberg, ocupada pelos bôeres, na Segunda Guerra dos Bôeres."
 },
 {
 "n": "Guerra dos Mil Dias",
@@ -22213,7 +22570,7 @@
 "lat": 7.1,
 "lon": -73.12,
 "k": "mil",
-"w": "en:Thousand Days' War",
+"w": "pt:Guerra dos Mil Dias",
 "p": 22,
 "d": "10-17"
 },
@@ -22425,7 +22782,8 @@
 "lon": 17.308,
 "k": "mil",
 "w": "en:Battle of Waterberg",
-"p": 14
+"p": 14,
+"t": "Em 11 de agosto de 1904, a batalha decisiva do levante dos hererós, no Sudoeste Africano Alemão, atual Namíbia."
 },
 {
 "n": "Batalha de Motien Pass",
@@ -22434,7 +22792,8 @@
 "lon": 122.5,
 "k": "mil",
 "w": "en:Battle of Motien Pass",
-"p": 10
+"p": 10,
+"t": "Pequena batalha de 10 de julho de 1904, na Guerra Russo-Japonesa, pelo controle de um passo de montanha na estrada para Liaoyang, na China."
 },
 {
 "n": "Nascimento de Deng Xiaoping",
@@ -22603,7 +22962,7 @@
 "lat": 59.913,
 "lon": 10.752,
 "k": "pol",
-"w": "en:Dissolution of the union between Norway and Sweden",
+"w": "pt:Dissolução da união entre Noruega e Suécia em 1905",
 "p": 22,
 "d": "06-07"
 },
@@ -22636,7 +22995,8 @@
 "w": "en:Coup of June 1907",
 "p": 14,
 "pl": "Império Russo",
-"d": "06-16"
+"d": "06-16",
+"t": "Golpe de junho de 1907 na Rússia: o governo de Stolypin e o czar Nicolau II dissolveram a segunda Duma e mudaram a lei eleitoral."
 },
 {
 "n": "Conquista francesa de Marrocos",
@@ -22800,7 +23160,8 @@
 "lon": 89.867,
 "k": "",
 "w": "en:Treaty of Punakha",
-"p": 7
+"p": 7,
+"t": "Tratado de 8 de janeiro de 1910 entre o Butão e a Índia britânica, que modificou o tratado de Sinchula, de 1865."
 },
 {
 "n": "União Sul-Africana",
@@ -22848,7 +23209,8 @@
 "lon": 13.191,
 "k": "mil",
 "w": "en:Battle of Tripoli (1911)",
-"p": 8
+"p": 8,
+"t": "Em outubro de 1911, forças italianas desembarcaram e tomaram Trípoli, no início da Guerra Ítalo-Turca e da colonização italiana da Líbia."
 },
 {
 "n": "Nascimento de Georges Pompidou",
@@ -23084,7 +23446,8 @@
 "lon": 22.875,
 "k": "mil",
 "w": "en:Battle of Kilkis–Lachanas",
-"p": 10
+"p": 10,
+"t": "Batalha entre a Grécia e a Bulgária na Segunda Guerra Balcânica."
 },
 {
 "n": "Batalha de Bizani",
@@ -23093,7 +23456,8 @@
 "lon": 20.892,
 "k": "mil",
 "w": "en:Battle of Bizani",
-"p": 13
+"p": 13,
+"t": "Batalha de março de 1913, no Epiro, entre gregos e otomanos no fim da Primeira Guerra Balcânica, em torno dos fortes que protegiam Janina."
 },
 {
 "n": "Batalha de Bulair",
@@ -23102,7 +23466,8 @@
 "lon": 26.795,
 "k": "mil",
 "w": "en:Battle of Bulair",
-"p": 10
+"p": 10,
+"t": "Vitória búlgara sobre os otomanos em 8 de fevereiro de 1913, na Primeira Guerra Balcânica."
 },
 {
 "n": "Segunda Guerra Balcânica",
@@ -23339,7 +23704,7 @@
 "lat": 54.724,
 "lon": 2.769,
 "k": "mil",
-"w": "en:Battle of Dogger Bank (1915)",
+"w": "pt:Batalha de Dogger Bank (1915)",
 "p": 27
 },
 {
@@ -23359,7 +23724,8 @@
 "lon": -100.816,
 "k": "mil",
 "w": "en:Battle of Celaya",
-"p": 6
+"p": 6,
+"t": "Série de combates de 6 a 15 de abril de 1915, na Revolução Mexicana, entre facções que haviam se aliado contra Huerta e depois passaram a disputar o país."
 },
 {
 "n": "Cerco de Kut",
@@ -23396,7 +23762,7 @@
 "lat": 41.01,
 "lon": 28.98,
 "k": "soc",
-"w": "en:Armenian genocide",
+"w": "pt:Genocídio armênio",
 "p": 22,
 "d": "04-24"
 },
@@ -23500,7 +23866,8 @@
 "lon": 46.186,
 "k": "mil",
 "w": "en:Battle of Wadi (1916)",
-"p": 12
+"p": 12,
+"t": "Em 13 de janeiro de 1916, tentativa britânica fracassada de socorrer as tropas cercadas pelos otomanos em Kut, no Iraque."
 },
 {
 "n": "Batalha de Dujaila",
@@ -23509,7 +23876,8 @@
 "lon": 45.825,
 "k": "mil",
 "w": "en:Battle of Dujaila",
-"p": 8
+"p": 8,
+"t": "Em 8 de março de 1916, a força anglo-indiana que tentava socorrer Kut, cercada pelos otomanos, fracassou e perdeu 3.500 homens."
 },
 {
 "n": "Nascimento de François Mitterrand",
@@ -23549,7 +23917,8 @@
 "k": "mil",
 "w": "en:Battle of Pozières",
 "p": 7,
-"d": "07-23"
+"d": "07-23",
+"t": "Batalha de 23 de julho a 3 de setembro de 1916, no norte da França, parte da Batalha do Somme, com custo muito alto em vidas."
 },
 {
 "n": "Cerco de Medina",
@@ -23586,7 +23955,7 @@
 "lat": 51.5,
 "lon": -0.13,
 "k": "dip",
-"w": "en:Sykes–Picot Agreement",
+"w": "pt:Acordo Sykes-Picot",
 "p": 22,
 "d": "05-16"
 },
@@ -23752,7 +24121,8 @@
 "lon": 63.9,
 "k": "soc",
 "w": "en:Central Asian revolt of 1916",
-"p": 19
+"p": 19,
+"t": "Revolta antirrussa dos povos nativos do Turquestão, em 1916, provocada pela convocação de muçulmanos para o serviço militar na Primeira Guerra."
 },
 {
 "n": "Guerra Civil Russa",
@@ -23947,7 +24317,8 @@
 "lon": 11.733,
 "k": "mil",
 "w": "en:Battle of Monte Grappa",
-"p": 8
+"p": 8,
+"t": "Série de três batalhas da Primeira Guerra Mundial entre austro-húngaros e italianos pelo controle do maciço do monte Grappa."
 },
 {
 "n": "Morte de Abd-ul-Hamid II",
@@ -24377,7 +24748,8 @@
 "lon": 33.672,
 "k": "mil",
 "w": "en:Siege of Perekop (1920)",
-"p": 9
+"p": 9,
+"t": "De 7 a 17 de novembro de 1920, o Exército Vermelho atacou as fortificações do istmo de Perekop, que protegiam o reduto branco da Crimeia."
 },
 {
 "n": "Jogos Olímpicos de Verão de 1920",
@@ -24396,7 +24768,8 @@
 "lon": 105.7,
 "k": "dis",
 "w": "en:1920 Haiyuan earthquake",
-"p": 24
+"p": 24,
+"t": "Terremoto de 16 de dezembro de 1920 no condado de Haiyuan, hoje em Ningxia, na China (na época, parte de Gansu). Causou grande destruição na região."
 },
 {
 "n": "Guerra Polaco-Soviética",
@@ -24463,7 +24836,7 @@
 "lat": 48.82,
 "lon": 2.21,
 "k": "dip",
-"w": "en:Treaty of Sèvres",
+"w": "pt:Tratado de Sèvres",
 "p": 22,
 "d": "08-10"
 },
@@ -24692,7 +25065,8 @@
 "lon": -77.037,
 "k": "",
 "w": "en:Washington Naval Conference",
-"p": 37
+"p": 37,
+"t": "Conferência de desarmamento convocada pelos EUA, de novembro de 1921 a fevereiro de 1922, com a participação de nove países."
 },
 {
 "n": "Chauri Chaura Incident",
@@ -24702,7 +25076,8 @@
 "k": "",
 "w": "en:Chauri Chaura incident",
 "p": 19,
-"d": "02-04"
+"d": "02-04",
+"t": "Em 4 de fevereiro de 1922, na Índia britânica, a polícia atirou em manifestantes, que em represália incendiaram a delegacia, matando todos os ocupantes."
 },
 {
 "n": "Marcha sobre Roma",
@@ -24758,7 +25133,7 @@
 "lat": 53.35,
 "lon": -6.26,
 "k": "pol",
-"w": "en:Irish Free State",
+"w": "pt:Estado Livre Irlandês",
 "p": 22,
 "d": "12-06"
 },
@@ -25152,7 +25527,7 @@
 "lat": 20.67,
 "lon": -103.35,
 "k": "mil",
-"w": "en:Cristero War",
+"w": "pt:Guerra Cristera",
 "p": 22,
 "d": "08-03"
 },
@@ -25420,7 +25795,8 @@
 "lon": 108.277,
 "k": "",
 "w": "en:Yên Bái mutiny",
-"p": 9
+"p": 9,
+"t": "Levante de soldados vietnamitas do exército colonial francês em 10 de fevereiro de 1930, com apoio do Partido Nacionalista Vietnamita."
 },
 {
 "n": "Marcha do Sal",
@@ -25650,7 +26026,7 @@
 "lat": 13.75,
 "lon": 100.5,
 "k": "pol",
-"w": "en:Siamese revolution of 1932",
+"w": "pt:Revolução Siamesa de 1932",
 "p": 22,
 "d": "06-24"
 },
@@ -25787,7 +26163,8 @@
 "k": "pol",
 "w": "en:1934 Bulgarian coup d'état",
 "p": 11,
-"pl": "Bulgária"
+"pl": "Bulgária",
+"t": "Golpe de 19 de maio de 1934 na Bulgária, feito pela organização Zveno e pela União Militar com apoio do Exército. Derrubou o governo de coalizão e pôs no poder Kimon Georgiev."
 },
 {
 "n": "Morte de Paul von Hindenburg",
@@ -25815,7 +26192,8 @@
 "lon": 87.09,
 "k": "dis",
 "w": "en:1934 Nepal–India earthquake",
-"p": 21
+"p": 21,
+"t": "Terremoto de magnitude 8,0 em 15 de janeiro de 1934, um dos piores da história da Índia. Causou grandes danos no norte de Bihar e no Nepal e destruiu as cidades de Munger e Muzaffarpur."
 },
 {
 "n": "Intentona Comunista",
@@ -25846,7 +26224,8 @@
 "k": "",
 "w": "en:Social Security Act",
 "p": 11,
-"d": "08-14"
+"d": "08-14",
+"t": "Lei sancionada por Franklin Roosevelt em 14 de agosto de 1935, que criou a Previdência Social dos EUA e o seguro-desemprego."
 },
 {
 "n": "Segunda Guerra Ítalo-Etíope",
@@ -26302,7 +26681,8 @@
 "lon": 30.567,
 "k": "mil",
 "w": "en:Battle of Petsamo",
-"p": 12
+"p": 12,
+"t": "Combates de 1939 e 1940, no extremo norte da Finlândia, em que tropas finlandesas muito menos numerosas contiveram os soviéticos."
 },
 {
 "n": "Batalha de Changsha",
@@ -26310,7 +26690,7 @@
 "lat": 28.2,
 "lon": 112.967,
 "k": "mil",
-"w": "en:Battle of Changsha (1939)",
+"w": "pt:Batalha de Changsha (1939)",
 "p": 18
 },
 {
@@ -26320,7 +26700,8 @@
 "lon": 115.883,
 "k": "mil",
 "w": "en:Battle of Nanchang",
-"p": 14
+"p": 14,
+"t": "Campanha de 1939 em torno de Nanchang, na China, entre o exército nacionalista chinês e o japonês, na Segunda Guerra Sino-Japonesa."
 },
 {
 "n": "Nascimento de Romano Prodi",
@@ -26358,7 +26739,8 @@
 "lon": 39.53,
 "k": "dis",
 "w": "en:1939 Erzincan earthquake",
-"p": 24
+"p": 24,
+"t": "Terremoto de magnitude 7,8 na província de Erzincan, no leste da Turquia, em 27 de dezembro de 1939. É, ao lado do de 2023, o mais forte registrado por instrumentos no país."
 },
 {
 "n": "Batalha da Grã-Bretanha",
@@ -26807,7 +27189,7 @@
 "lat": 36.75,
 "lon": 10.75,
 "k": "mil",
-"w": "en:Battle of Cape Bon (1941)",
+"w": "pt:Batalha do Cabo Bon (1941)",
 "p": 16
 },
 {
@@ -26846,7 +27228,8 @@
 "lon": 101.976,
 "k": "",
 "w": "en:Japanese occupation of Malaya",
-"p": 17
+"p": 17,
+"t": "Ocupação japonesa da Malásia, então sob domínio britânico, iniciada em dezembro de 1941 e encerrada com a rendição do Japão em 1945."
 },
 {
 "n": "Cerco de Tobruk",
@@ -27070,7 +27453,7 @@
 "lat": 28.2,
 "lon": 112.967,
 "k": "mil",
-"w": "en:Battle of Changsha (1941–1942)",
+"w": "pt:Batalha de Changsha (1941–1942)",
 "p": 17
 },
 {
@@ -27079,7 +27462,7 @@
 "lat": 14.667,
 "lon": 120.417,
 "k": "mil",
-"w": "en:Battle of Corregidor",
+"w": "pt:Batalha de Corregidor",
 "p": 19
 },
 {
@@ -27431,7 +27814,8 @@
 "lon": 157.067,
 "k": "mil",
 "w": "en:Battle of Kula Gulf",
-"p": 19
+"p": 19,
+"t": "Combate naval de 6 de julho de 1943, na Segunda Guerra Mundial, entre navios dos EUA e do Japão ao largo de Kolombangara, nas Ilhas Salomão."
 },
 {
 "n": "Nascimento de Mohammad Khatami",
@@ -27764,7 +28148,8 @@
 "lon": 29.575,
 "k": "mil",
 "w": "en:Battle of Vuosalmi",
-"p": 9
+"p": 9,
+"t": "Batalha de julho de 1944 entre a Finlândia e a União Soviética, na Guerra da Continuação."
 },
 {
 "n": "Nascimento de Gerhard Schröder",
@@ -28602,7 +28987,7 @@
 "lat": 37.567,
 "lon": 126.978,
 "k": "pol",
-"w": "en:History of South Korea",
+"w": "pt:História da Coreia do Sul",
 "p": 22,
 "d": "08-15"
 },
@@ -28622,7 +29007,7 @@
 "lat": 4.71,
 "lon": -74.07,
 "k": "soc",
-"w": "en:Bogotazo",
+"w": "pt:Bogotazo",
 "p": 22,
 "d": "04-09"
 },
@@ -28632,7 +29017,7 @@
 "lat": 31.77,
 "lon": 35.21,
 "k": "soc",
-"w": "en:Nakba",
+"w": "pt:Nakba",
 "p": 22,
 "d": "05-14"
 },
@@ -28881,7 +29266,7 @@
 "lat": -1.286,
 "lon": 36.82,
 "k": "mil",
-"w": "en:Mau Mau rebellion",
+"w": "pt:Revolta dos Mau-Mau",
 "p": 22,
 "d": "10-20"
 },
@@ -29093,7 +29478,7 @@
 "lat": 36.75,
 "lon": 3.06,
 "k": "mil",
-"w": "en:Algerian War",
+"w": "pt:Guerra de Independência Argelina",
 "p": 22,
 "d": "11-01"
 },
@@ -29835,7 +30220,7 @@
 "lat": 52.53,
 "lon": 13.39,
 "k": "pol",
-"w": "en:Berlin Wall",
+"w": "pt:Muro de Berlim",
 "p": 22,
 "d": "08-13"
 },
@@ -30323,7 +30708,7 @@
 "lat": 32.41,
 "lon": -87.02,
 "k": "soc",
-"w": "en:Selma to Montgomery marches",
+"w": "pt:Marchas de Selma a Montgomery",
 "p": 22,
 "d": "03-07"
 },
@@ -30424,7 +30809,7 @@
 "lat": 39.9,
 "lon": 116.4,
 "k": "soc",
-"w": "en:Cultural Revolution",
+"w": "pt:Revolução Cultural Chinesa",
 "p": 22,
 "d": "05-16"
 },
@@ -30589,7 +30974,8 @@
 "w": "en:Vienna Convention on Road Signs and Signals",
 "p": 28,
 "pl": "Viena",
-"d": "11-08"
+"d": "11-08",
+"t": "Tratado internacional de 1968 que padroniza a sinalização de trânsito: placas, semáforos e marcações das vias."
 },
 {
 "n": "Massacre de Tlatelolco",
@@ -31421,7 +31807,7 @@
 "lat": 11.562,
 "lon": 104.916,
 "k": "pol",
-"w": "en:Fall of Phnom Penh",
+"w": "pt:Queda de Phnom Penh",
 "p": 22,
 "d": "04-17"
 },
@@ -31772,7 +32158,7 @@
 "lat": 21.42,
 "lon": 39.83,
 "k": "mil",
-"w": "en:Grand Mosque seizure",
+"w": "pt:Tomada da Grande Mesquita",
 "p": 22,
 "d": "11-20"
 },
@@ -31782,7 +32168,7 @@
 "lat": 35.7,
 "lon": 51.42,
 "k": "dip",
-"w": "en:Iran hostage crisis",
+"w": "pt:Crise dos reféns americanos no Irã",
 "p": 22,
 "d": "11-04"
 },
@@ -32031,7 +32417,7 @@
 "lat": 6.93,
 "lon": 79.85,
 "k": "soc",
-"w": "en:Black July",
+"w": "pt:Julho Negro",
 "p": 22,
 "d": "07-23"
 },
@@ -32367,7 +32753,7 @@
 "lat": 39.8,
 "lon": 46.75,
 "k": "mil",
-"w": "en:First Nagorno-Karabakh War",
+"w": "pt:Guerra do Alto Carabaque (1988–1994)",
 "p": 22,
 "d": "02-20"
 },
@@ -32510,7 +32896,7 @@
 "lat": 54.69,
 "lon": 25.28,
 "k": "soc",
-"w": "en:Baltic Way",
+"w": "pt:Cadeia Báltica",
 "p": 22,
 "d": "08-23"
 },
@@ -32621,7 +33007,7 @@
 "lat": -33.73,
 "lon": 18.97,
 "k": "pol",
-"w": "en:Nelson Mandela",
+"w": "pt:Nelson Mandela",
 "p": 22,
 "d": "02-11"
 },
@@ -33099,7 +33485,7 @@
 "lat": 50.088,
 "lon": 14.42,
 "k": "pol",
-"w": "en:Dissolution of Czechoslovakia",
+"w": "pt:Dissolução da Checoslováquia",
 "p": 22,
 "d": "01-01"
 },
@@ -33203,7 +33589,7 @@
 "lat": 16.74,
 "lon": -92.64,
 "k": "mil",
-"w": "en:Zapatista Army of National Liberation",
+"w": "pt:Exército Zapatista de Libertação Nacional",
 "p": 22,
 "d": "01-01"
 },
@@ -33986,7 +34372,7 @@
 "lat": 3.3,
 "lon": 95.98,
 "k": "dis",
-"w": "en:2004 Indian Ocean earthquake and tsunami",
+"w": "pt:Sismo e tsunâmi do oceano Índico de 2004",
 "p": 22,
 "d": "12-26"
 },
@@ -34097,7 +34483,7 @@
 "lat": 33.89,
 "lon": 35.5,
 "k": "pol",
-"w": "en:Cedar Revolution",
+"w": "pt:Revolução dos Cedros",
 "p": 22,
 "d": "03-14"
 },
@@ -34899,7 +35285,7 @@
 "lat": 32.62,
 "lon": 36.1,
 "k": "mil",
-"w": "en:Syrian civil war",
+"w": "pt:Guerra Civil Síria",
 "p": 22,
 "d": "03-15"
 },
@@ -35321,7 +35707,8 @@
 "w": "en:Minsk Protocol",
 "p": 25,
 "pl": "Minsk",
-"d": "09-05"
+"d": "09-05",
+"t": "Os acordos de Minsk foram uma série de acordos internacionais para tentar pôr fim à guerra no Donbas, na Ucrânia."
 },
 {
 "n": "Massacre de Isla Vista",
@@ -35802,7 +36189,8 @@
 "w": "en:2016 Kumamoto earthquakes",
 "p": 30,
 "pl": "Japão",
-"d": "04-14"
+"d": "04-14",
+"t": "Série de terremotos em Kumamoto, na ilha de Kyushu, no Japão, em abril de 2016, com um abalo principal de magnitude 7,0 no dia 16."
 },
 {
 "n": "Atentado em Ancara em 2016",
@@ -36798,7 +37186,8 @@
 "w": "en:2020 Zagreb earthquake",
 "p": 32,
 "pl": "Croácia",
-"d": "03-22"
+"d": "03-22",
+"t": "Terremoto de magnitude 5,3 que atingiu Zagreb, na Croácia, em 22 de março de 2020, com epicentro 7 km ao norte do centro, seguido de muitos tremores secundários."
 },
 {
 "n": "Protestos no Quirguistão em 2020",
@@ -37138,7 +37527,7 @@
 "lat": 34.53,
 "lon": 69.17,
 "k": "pol",
-"w": "en:Fall of Kabul (2021)",
+"w": "pt:Queda de Cabul (2021)",
 "p": 22,
 "d": "08-15"
 },
@@ -37757,7 +38146,8 @@
 "w": "en:2024 Indian general election",
 "p": 40,
 "pl": "Índia",
-"d": "05-07"
+"d": "05-07",
+"t": "Eleições gerais na Índia, de 19 de abril a 1º de junho de 2024, em sete fases, para as 543 cadeiras da Lok Sabha. Narendra Modi conquistou um terceiro mandato, desta vez à frente de um governo de coalizão."
 },
 {
 "n": "Sismo de Taiwan de 2024",
@@ -37823,7 +38213,8 @@
 "w": "en:2024 Iranian presidential election",
 "p": 27,
 "pl": "Irão",
-"d": "06-28"
+"d": "06-28",
+"t": "Eleição presidencial antecipada no Irã, em 28 de junho e 5 de julho de 2024, após a morte do presidente Ebrahim Raisi num acidente de helicóptero. Masoud Pezeshkian, único candidato reformista, liderou o primeiro turno com 44%."
 },
 {
 "n": "Ataque aéreo na sede do Hezbollah em 2024",
@@ -37933,7 +38324,8 @@
 "w": "en:Death and funeral of Alexei Navalny",
 "p": 15,
 "pl": "Rússia",
-"d": "02-16"
+"d": "02-16",
+"t": "Morte do opositor russo Alexei Navalny, anunciada em 16 de fevereiro de 2024, numa colônia penal no Ártico, onde cumpria pena de 19 anos."
 },
 {
 "n": "Impeachment de Han Duck-soo",

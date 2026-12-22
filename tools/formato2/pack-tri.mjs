@@ -21,6 +21,8 @@ const tri = (a, b, c, o, d = 0) => {
   o.push(...a, ...b, ...c);
 };
 const cor = (n, c) => { let h = 7; for (const ch of n) h = (h * 131 + ch.charCodeAt(0)) >>> 0; const base = [h, h >>> 8, h >>> 16].map((x) => ((x & 255) / 255) * 0.55 + 0.35); return (c === 2 ? base : base.map((v) => v * 0.5 + 0.5)).map((v) => Math.round(v * 255)); };
+/** membro de um Estado maior: a cor do Estado, só um pouco puxada para a própria */
+const tinta = (s) => s.d ? cor(s.d, 2).map((v, i) => Math.round(v * 0.72 + cor(s.m, 2)[i] * 0.28)) : cor(s.e, s.c);
 /** separa o anel em lados firmes e incertos; k = índices em que a linha troca */
 export function lados(r, k, firme, solta) {
   const troca = new Set(k); let s = false;
@@ -32,8 +34,8 @@ export function lados(r, k, firme, solta) {
 parts.push(Buffer.from("PDMU")); num("u32", data.length);
 let ruim = 0;
 for (const s of data) {
-  num("i16", s.y0); num("i16", s.y1); num("u8", s.c); cor(s.e, s.c).forEach((v) => num("u8", v));
-  const ano = Math.floor((s.y0 + s.y1) / 2), nome = ent[s.e].nomes.find(([a, b]) => a <= ano && ano <= b)?.[2] ?? ent[s.e].pt;
+  num("i16", s.y0); num("i16", s.y1); num("u8", s.c); tinta(s).forEach((v) => num("u8", v));
+  const ano = Math.floor((s.y0 + s.y1) / 2), nome = s.m ?? ent[s.e].nomes.find(([a, b]) => a <= ano && ano <= b)?.[2] ?? ent[s.e].pt;
   const nb = Buffer.from(nome, "utf8"); num("u16", nb.length); parts.push(nb);
   const tris = [], firme = [], solta = [];
   s.p.forEach((poly, j) => {

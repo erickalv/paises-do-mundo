@@ -22,3 +22,9 @@ pandemia Q12184 (15), erupção Q7692360 (25), ciclone Q8092 (30).
 
 ## Marcos nacionais (regra do Erick, 18/dez)
 Detalhe baixo = só eventos de impacto internacional (p alto). Marcos nacionais ou regionais (Inconfidência Mineira etc.) ficam na faixa de detalhe alto: p entre 18 e 24 (aparecem nos níveis "Muitos" e "Todos"), sem sobrecarregar. Eventos do Brasil conferidos pelo título do artigo na pt.wikipedia (Wikidata). Listas por país: seguir a mesma regra.
+
+## Cartões em português (#59)
+
+Depois de gerar events.json ou routes.json, rode `python3 tools/events/apply_pt.py`: troca o link em inglês pelo artigo em português
+quando existe (`pt-titles.json`, do Wikidata) e, quando não existe, grava em `t` o resumo em português escrito a partir do artigo
+em inglês (`resumos-pt.json`). O cartão do app nunca mostra o texto em inglês.

@@ -127,10 +127,12 @@ class HistEvent(
     val day: Int = 0,
     /** it is of the very year on the ruler (on a stop of many years every event is [recent], but none of them is this) */
     val chosen: Boolean = false,
+    /** summary in Portuguese, written from the article, for one that exists only in English (null = the article's own) */
+    val text: String? = null,
 ) {
     /** how much it weighs on the globe: its reach (Wikipedias), twice in the chosen year when it is of international reach (p >= 25); a national landmark (p 18-24) never gets that boost, so it shows only from Muitos on (or zoomed in), half for a birth or death */
     val score get() = prio * (if (chosen && prio >= NATIONAL_PRIO) 2.0 else 1.0) / (if (kind == "pes") 2 else 1)
-    fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen)
+    fun at(recent: Boolean, chosen: Boolean = false) = HistEvent(name, year, lon, lat, recent, kind, wiki, place, prio, day, chosen, text)
 }
 
 /** below this reach (Wikipedias) an event is national or regional: shown from "Muitos" on, at any zoom (the one that decides the boost of the chosen year and the room for its text too) */
@@ -246,7 +248,11 @@ class GlobeHost(context: Context, val data: GeoData) : FrameLayout(context) {
     var widthFill = 0.47
         set(v) { if (v != field) { field = v; relayout(false) } }
     private var autoResumeAt = 0L
-    private var topInset = 0f
+    var topInset = 0f
+        private set
+    /** History: the column of buttons at the side of the globe, in this view's pixels: names keep out from under it */
+    var sideButtons = android.graphics.RectF()
+        set(v) { if (v != field) { field = v; redraw() } }
     private var bottomInset = 0f
     private var cyTarget = 0.0
 
@@ -964,6 +970,12 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         val d2 = d * d
         val placed = ArrayList<FloatArray>()
         ownLabel.clear()
+        // History: the status bar and the buttons at the side are taken from the start, so no name is drawn under them
+        val side = host.sideButtons
+        if (mode == 2) {
+            placed += floatArrayOf(0f, 0f, width.toFloat(), host.topInset)
+            if (!side.isEmpty) placed += floatArrayOf(side.left, 0f, width.toFloat(), side.bottom)
+        }
         if (mode == 2 && l.hasVoyage()) host.voyage?.let { drawVoyageLine(canvas, it) }
         val fw = 24 * d; val fh = 18 * d; val pad = 6 * d; val gap = 7 * d
         for (it in items) {
@@ -1023,9 +1035,19 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val nh = lh + (names.size - 1) * (lh + 1 * d)
                 val sh = lines.size * sl
                 val fH = if (fb != null) 13 * d + 3 * d else 0f   // optional small flag above the name
-                val cx = tmp[0].toFloat()
-                val top = (tmp[1] - (nh + sh - fH) / 2).toFloat()
+                var cx = tmp[0].toFloat()
+                var top = (tmp[1] - (nh + sh - fH) / 2).toFloat()
                 val bw = max(names.maxOf { l -> wOf(l, nameText, "") }, lines.maxOfOrNull { l -> wOf(l, nameSub, "\u0002") } ?: 0f)
+                // a name that would fall under the status bar or the side buttons moves clear of them, while it stays in the territory
+                if (top - fH - 3 * d < host.topInset) {
+                    val down = host.topInset - (top - fH - 3 * d)
+                    if (down <= r0) top += down.toFloat()
+                }
+                if (!side.isEmpty && cx + bw / 2 + 3 * d > side.left && top - fH - 3 * d < side.bottom) {
+                    val left = cx + bw / 2 + 3 * d - side.left
+                    val down = side.bottom - (top - fH - 3 * d)
+                    if (left <= r0 && cx - left - bw / 2 - 3 * d >= 0) cx -= left.toFloat() else if (down <= r0) top += down.toFloat()
+                }
                 val box = floatArrayOf(cx - bw / 2 - 3 * d, top - fH - 3 * d, cx + bw / 2 + 3 * d, top + nh + sh + 3 * d)
                 if (placed.any { b -> box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
                 ownLabel[it.lon to it.lat] = placed.size

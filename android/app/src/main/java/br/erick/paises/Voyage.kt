@@ -15,6 +15,8 @@ class VoyagePoint(val name: String, val year: Int?, val lon: Double, val lat: Do
 class VoyageRoute(
     val id: String, val name: String, val y0: Int, val y1: Int, val wiki: String?, val color: Int, val source: String,
     val pts: List<VoyagePoint>,
+    /** summary in Portuguese when [wiki] exists only in English */
+    val text: String? = null,
 ) {
     /** the named places; a point without a name only bends the line so it does not cross a continent */
     val stops: List<VoyagePoint> = pts.filter { it.name.isNotEmpty() }
@@ -34,6 +36,7 @@ fun loadVoyages(ctx: Context): List<VoyageRoute> = try {
             try { Color.parseColor(o.optString("c", "#B3412E")) } catch (_: Exception) { Color.parseColor("#B3412E") },
             o.optString("src"),
             List(p.length()) { k -> p.getJSONObject(k).let { q -> VoyagePoint(q.getString("n"), if (q.has("y")) q.getInt("y") else null, q.getDouble("lon"), q.getDouble("lat"), q.optString("w").ifEmpty { null }) } },
+            o.optString("t").ifEmpty { null },
         )
     }
 } catch (_: Exception) { emptyList() }

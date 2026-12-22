@@ -1,0 +1,9893 @@
+{
+"abassidas": {
+"religiao": [
+[
+1152,
+1168,
+"Islã sunita"
+],
+[
+1202,
+1257,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1152,
+1168,
+"Califado"
+],
+[
+1202,
+1257,
+"Califado"
+]
+],
+"lider": [
+[
+1152,
+1159,
+"Al-Muqtafi"
+],
+[
+1160,
+1168,
+"Al-Mustanjid"
+],
+[
+1202,
+1224,
+"Al-Nasir"
+],
+[
+1225,
+1225,
+"Al-Zahir"
+],
+[
+1226,
+1241,
+"Al-Mustansir"
+],
+[
+1242,
+1257,
+"Al-Mustasim"
+]
+],
+"titulo": [
+[
+1152,
+1168,
+"Califa"
+],
+[
+1202,
+1257,
+"Califa"
+]
+],
+"foto": [
+[
+1152,
+1159,
+"محمد المقتفي لأمر الله.jpg|pt:Almoctafi II"
+],
+[
+1160,
+1168,
+"يوسف المستنجد بالله.jpg|pt:Almostanjide I"
+],
+[
+1202,
+1224,
+"|pt:Anácer (califa)"
+],
+[
+1225,
+1225,
+"Qarlughids. Sind. Saif al-Din al-Hasan 1239-1249 In the name of the Abbasid Caliph, al-Zahir struck 1225-1226.jpg|pt:Azair"
+],
+[
+1226,
+1241,
+"|pt:Almostancir I"
+],
+[
+1242,
+1257,
+"Caliph al-Musta'ṣim (detail). Folio 89v (British Library, Or 2780).jpg|pt:Almostacim"
+]
+]
+},
+"acaia": {
+"religiao": [
+[
+1204,
+1278,
+"Cristianismo católico"
+],
+[
+1294,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1204,
+1278,
+"Principado"
+],
+[
+1294,
+1300,
+"Principado"
+]
+],
+"lider": [
+[
+1205,
+1208,
+"Guilherme de Champlitte"
+],
+[
+1246,
+1277,
+"Guilherme II de Villehardouin"
+],
+[
+1278,
+1278,
+"Carlos I de Anjou"
+],
+[
+1294,
+1300,
+"Isabel de Villehardouin"
+]
+],
+"titulo": [
+[
+1205,
+1208,
+"Príncipe"
+],
+[
+1246,
+1278,
+"Príncipe"
+],
+[
+1294,
+1300,
+"Princesa"
+]
+],
+"foto": [
+[
+1246,
+1277,
+"|pt:Guilherme II de Vilearduin"
+],
+[
+1278,
+1278,
+"Napoli, carlo I d'angiò, reale, 1276.jpg|pt:Carlos I, Conde de Anjou"
+],
+[
+1294,
+1300,
+"Isabella of Villehardouin.jpg|en:Isabella of Villehardouin"
+]
+]
+},
+"africa-normanda": {
+"forma": [
+[
+1152,
+1159,
+"Reino"
+]
+]
+},
+"aiubidas": {
+"religiao": [
+[
+1174,
+1259,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1174,
+1259,
+"Sultanato"
+]
+],
+"lider": [
+[
+1174,
+1192,
+"Saladino"
+],
+[
+1193,
+1197,
+"Alaziz Otomão"
+],
+[
+1198,
+1199,
+"Almançor Maomé"
+],
+[
+1200,
+1217,
+"Aladil I"
+],
+[
+1218,
+1237,
+"Alcamil"
+],
+[
+1238,
+1239,
+"Aladil II"
+],
+[
+1240,
+1248,
+"Assalih Aiube"
+]
+],
+"titulo": [
+[
+1174,
+1248,
+"Sultão"
+]
+],
+"foto": [
+[
+1174,
+1192,
+"|pt:Saladino"
+]
+]
+},
+"alanos": {
+"forma": [
+[
+1000,
+1100,
+"Povos indígenas e chefias locais"
+],
+[
+1136,
+1151,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"almoadas": {
+"religiao": [
+[
+1139,
+1259,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1139,
+1259,
+"Califado"
+]
+],
+"lider": [
+[
+1147,
+1162,
+"Abdal Mumine"
+],
+[
+1163,
+1183,
+"Abu Iacube Iúçufe"
+],
+[
+1184,
+1198,
+"Iacube Almançor"
+],
+[
+1199,
+1212,
+"Maomé Anácer"
+],
+[
+1214,
+1223,
+"Iúçufe II"
+],
+[
+1224,
+1226,
+"Abdalá Aladil"
+],
+[
+1236,
+1241,
+"Abdal Uahide II (Arraxide)"
+],
+[
+1243,
+1247,
+"Açaíde"
+]
+],
+"titulo": [
+[
+1147,
+1212,
+"Califa"
+],
+[
+1214,
+1226,
+"Califa"
+],
+[
+1236,
+1241,
+"Califa"
+],
+[
+1243,
+1247,
+"Califa"
+]
+],
+"foto": [
+[
+1184,
+1198,
+"|pt:Abu Iúçufe Iacube Almançor"
+]
+]
+},
+"almoravidas": {
+"religiao": [
+[
+1059,
+1205,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1059,
+1205,
+"Império"
+]
+],
+"lider": [
+[
+1087,
+1105,
+"Iúçufe ibne Taxufine"
+],
+[
+1106,
+1142,
+"Ali ibne Iúçufe"
+],
+[
+1143,
+1144,
+"Taxufine ibne Ali"
+],
+[
+1146,
+1146,
+"Ixaque ibne Ali"
+]
+],
+"titulo": [
+[
+1087,
+1144,
+"Emir"
+],
+[
+1146,
+1146,
+"Emir"
+]
+]
+},
+"amalfi": {
+"religiao": [
+[
+1000,
+1033,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1033,
+"República"
+]
+]
+},
+"ampurias": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Condado"
+]
+]
+},
+"anjou": {
+"religiao": [
+[
+1000,
+1153,
+"Cristianismo católico"
+],
+[
+1294,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1153,
+"Condado"
+],
+[
+1294,
+1300,
+"Condado"
+]
+]
+},
+"anjou-capeto": {
+"religiao": [
+[
+1250,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"anjou-sicilia": {
+"religiao": [
+[
+1272,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"antioquia": {
+"religiao": [
+[
+1098,
+1267,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1098,
+1267,
+"Principado"
+]
+]
+},
+"aquileia": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"aquitania": {
+"religiao": [
+[
+1000,
+1151,
+"Cristianismo católico"
+],
+[
+1206,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1151,
+"Ducado"
+],
+[
+1206,
+1300,
+"Ducado"
+]
+],
+"lider": [
+[
+1000,
+1029,
+"Guilherme V"
+],
+[
+1030,
+1037,
+"Guilherme VI"
+],
+[
+1038,
+1038,
+"Odo"
+],
+[
+1039,
+1057,
+"Guilherme VII"
+],
+[
+1058,
+1085,
+"Guilherme VIII"
+],
+[
+1086,
+1126,
+"Guilherme IX"
+],
+[
+1127,
+1136,
+"Guilherme X"
+]
+],
+"titulo": [
+[
+1000,
+1136,
+"Duque"
+]
+],
+"foto": [
+[
+1000,
+1029,
+"|pt:Guilherme V da Aquitânia"
+],
+[
+1038,
+1038,
+"|en:Odo of Gascony"
+],
+[
+1039,
+1057,
+"|pt:Guilherme VII da Aquitânia"
+],
+[
+1086,
+1126,
+"BnF ms. 12473 fol. 128 - Guillaume IX d'Aquitaine (1).jpg|pt:Guilherme IX da Aquitânia"
+]
+]
+},
+"aragao": {
+"religiao": [
+[
+1015,
+1027,
+"Cristianismo católico"
+],
+[
+1035,
+1163,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1015,
+1027,
+"Condado"
+],
+[
+1035,
+1163,
+"Reino"
+]
+],
+"lider": [
+[
+1076,
+1093,
+"Sancho V"
+],
+[
+1094,
+1103,
+"Pedro I"
+],
+[
+1104,
+1133,
+"Afonso I, o Batalhador"
+]
+],
+"titulo": [
+[
+1076,
+1133,
+"Rei"
+]
+],
+"foto": [
+[
+1076,
+1093,
+"Sancho Ramírez (1100-1145).jpeg|pt:Sancho I de Aragão"
+],
+[
+1094,
+1103,
+"Pietro I d'Aragón.jpg|pt:Pedro I de Aragão"
+]
+]
+},
+"aragao-coroa": {
+"religiao": [
+[
+1164,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1164,
+1300,
+"Estado independente"
+]
+],
+"lider": [
+[
+1213,
+1275,
+"Jaime I"
+],
+[
+1276,
+1284,
+"Pedro III"
+],
+[
+1285,
+1290,
+"Afonso III"
+],
+[
+1291,
+1300,
+"Jaime II"
+]
+],
+"titulo": [
+[
+1213,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1213,
+1275,
+"Jaume Mateu - James I the Conqueror - Google Art Project.jpg|pt:Jaime I de Aragão"
+],
+[
+1276,
+1284,
+"Pedro III de Aragón.jpg|pt:Pedro III de Aragão"
+],
+[
+1285,
+1290,
+"Jaume Mateu - Alfons III the Liberal - Google Art Project.jpg|pt:Afonso III de Aragão"
+],
+[
+1291,
+1300,
+"Jurament dels Privilegis de Jaume II de Mallorca davat de Jaume I el Conqueridor.jpg|pt:Jaime II de Maiorca"
+]
+]
+},
+"arborea": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"arles": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+]
+},
+"armagnac": {
+"religiao": [
+[
+1206,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1206,
+1300,
+"Condado"
+]
+]
+},
+"armenia": {
+"religiao": [
+[
+1000,
+1045,
+"Cristianismo ortodoxo oriental"
+]
+],
+"forma": [
+[
+1000,
+1044,
+"Emirado"
+]
+]
+},
+"arquipelago": {
+"religiao": [
+[
+1210,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1210,
+1300,
+"Ducado"
+]
+]
+},
+"artois": {
+"religiao": [
+[
+1241,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1241,
+1300,
+"Condado"
+]
+]
+},
+"ascania": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"atenas": {
+"religiao": [
+[
+1204,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1204,
+1300,
+"Ducado"
+]
+]
+},
+"auvergne": {
+"religiao": [
+[
+1206,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1206,
+1300,
+"Condado"
+]
+]
+},
+"balticos": {
+"religiao": [
+[
+1000,
+1197,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1219,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"barcelona": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1035,
+1163,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Condado"
+],
+[
+1035,
+1163,
+"Condado"
+]
+],
+"lider": [
+[
+1000,
+1016,
+"Raimundo Borrell"
+],
+[
+1017,
+1027,
+"Berengário Raimundo I"
+],
+[
+1035,
+1075,
+"Raimundo Berengário I"
+],
+[
+1097,
+1130,
+"Raimundo Berengário III"
+],
+[
+1131,
+1136,
+"Raimundo Berengário IV"
+]
+],
+"titulo": [
+[
+1000,
+1027,
+"Conde"
+],
+[
+1035,
+1075,
+"Conde"
+],
+[
+1097,
+1136,
+"Conde"
+]
+],
+"foto": [
+[
+1097,
+1130,
+"Barcelona (Montjuïc). Ramon Berenguer III, Count of Barcelona. Sculpture on the facade of the City of Barcelona pavilion for the 1929 International Exposition. 1929. Frederic Marès, sculptor (22978555504).jpg|pt:Raimundo Berengário III de Barcelona"
+],
+[
+1131,
+1136,
+"Ramon Berenguer IV.jpg|pt:Raimundo Berengário IV de Barcelona"
+]
+]
+},
+"baviera": {
+"religiao": [
+[
+1000,
+1254,
+"Cristianismo católico"
+],
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1254,
+"Ducado"
+],
+[
+1260,
+1300,
+"Ducado"
+]
+],
+"lider": [
+[
+1000,
+1003,
+"Henrique IV"
+],
+[
+1004,
+1008,
+"Henrique V"
+],
+[
+1009,
+1016,
+"Henrique IV"
+],
+[
+1017,
+1025,
+"Henrique V"
+],
+[
+1026,
+1041,
+"Henrique VI"
+],
+[
+1042,
+1046,
+"Henrique VII"
+],
+[
+1049,
+1052,
+"Conrado I"
+],
+[
+1053,
+1053,
+"Henrique VIII"
+],
+[
+1054,
+1054,
+"Conrado II"
+],
+[
+1055,
+1060,
+"Henrique VIII"
+],
+[
+1061,
+1069,
+"Otão II de Nordheim"
+],
+[
+1070,
+1076,
+"Guelfo I"
+],
+[
+1077,
+1095,
+"Henrique VIII"
+],
+[
+1096,
+1100,
+"Guelfo I"
+],
+[
+1101,
+1119,
+"Guelfo II"
+],
+[
+1120,
+1125,
+"Henrique IX, o Negro"
+],
+[
+1126,
+1137,
+"Henrique X, o Soberbo"
+],
+[
+1139,
+1140,
+"Leopoldo"
+],
+[
+1143,
+1155,
+"Henrique XI Jasomirgott"
+],
+[
+1156,
+1179,
+"Henrique XII, o Leão"
+],
+[
+1180,
+1182,
+"Otão I de Wittelsbach"
+],
+[
+1183,
+1230,
+"Luís I"
+],
+[
+1231,
+1252,
+"Otão II"
+]
+],
+"titulo": [
+[
+1000,
+1046,
+"Duque"
+],
+[
+1049,
+1137,
+"Duque"
+],
+[
+1139,
+1140,
+"Duque"
+],
+[
+1143,
+1252,
+"Duque"
+]
+],
+"foto": [
+[
+1054,
+1054,
+"|pt:Conrado II da Baviera"
+],
+[
+1070,
+1076,
+"Stifterbüchlein 25v Welf IV.jpg|pt:Guelfo I da Baviera"
+],
+[
+1096,
+1100,
+"Stifterbüchlein 25v Welf IV.jpg|pt:Guelfo I da Baviera"
+],
+[
+1101,
+1119,
+"MatWElf Villani.jpg|pt:Guelfo II de Baviera"
+]
+]
+},
+"beloozero": {
+"religiao": [
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1294,
+1300,
+"Principado"
+]
+]
+},
+"benevento": {
+"religiao": [
+[
+1000,
+1045,
+"Cristianismo católico"
+],
+[
+1056,
+1058,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1045,
+"Principado"
+],
+[
+1056,
+1084,
+"Principado"
+]
+]
+},
+"berga": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1040,
+1125,
+"Cristianismo católico"
+],
+[
+1169,
+1237,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Condado"
+],
+[
+1040,
+1125,
+"Condado"
+],
+[
+1169,
+1237,
+"Condado"
+]
+]
+},
+"berguatas": {
+"forma": [
+[
+1040,
+1065,
+"Confederação"
+]
+]
+},
+"bizancio": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Império"
+]
+],
+"lider": [
+[
+1000,
+1024,
+"Basílio II"
+],
+[
+1025,
+1027,
+"Constantino VIII"
+],
+[
+1028,
+1033,
+"Romano III"
+],
+[
+1034,
+1040,
+"Miguel IV"
+],
+[
+1041,
+1041,
+"Miguel V"
+],
+[
+1042,
+1054,
+"Constantino IX"
+],
+[
+1055,
+1055,
+"Teodora"
+],
+[
+1056,
+1056,
+"Miguel VI"
+],
+[
+1057,
+1058,
+"Isaac I"
+],
+[
+1059,
+1066,
+"Constantino X"
+],
+[
+1067,
+1067,
+"Eudóxia Macrembolitissa"
+],
+[
+1068,
+1070,
+"Romano IV"
+],
+[
+1071,
+1077,
+"Miguel VII"
+],
+[
+1078,
+1080,
+"Nicéforo III"
+],
+[
+1081,
+1117,
+"Aleixo I"
+],
+[
+1118,
+1142,
+"João II"
+],
+[
+1143,
+1179,
+"Manuel I"
+],
+[
+1180,
+1182,
+"Aleixo II"
+],
+[
+1183,
+1184,
+"Andrônico I"
+],
+[
+1185,
+1194,
+"Isaac II"
+],
+[
+1195,
+1202,
+"Aleixo III"
+],
+[
+1203,
+1203,
+"Aleixo IV"
+],
+[
+1261,
+1281,
+"Miguel VIII Paleólogo"
+],
+[
+1282,
+1300,
+"Andrônico II Paleólogo"
+]
+],
+"titulo": [
+[
+1055,
+1055,
+"Imperatriz"
+],
+[
+1056,
+1066,
+"Imperador"
+],
+[
+1067,
+1067,
+"Imperatriz"
+],
+[
+1068,
+1203,
+"Imperador"
+],
+[
+1261,
+1300,
+"Imperador"
+]
+],
+"foto": [
+[
+1000,
+1024,
+"Basilios II.jpg|pt:Basílio II Bulgaróctono"
+],
+[
+1025,
+1027,
+"Histamenon nomisma-Constantine VIII-sb1776.jpg|pt:Constantino VIII"
+],
+[
+1028,
+1033,
+"Miliaresion-Romanus III-sb1822.jpg|pt:Romano III Argiro"
+],
+[
+1034,
+1040,
+"Michael IV the Paphlagonian.jpg|pt:Miguel IV, o Paflagônio"
+],
+[
+1041,
+1041,
+"Histamenon nomisma-Micael V-sb1776.jpg|pt:Miguel V, o Calafate"
+],
+[
+1042,
+1054,
+"Monomacho's crown - circa 1042 Budapest - detail1.JPG|pt:Constantino IX Monômaco"
+],
+[
+1055,
+1055,
+"Tetarteron-Theodora-sb1838 (reverse).jpg|pt:Teodora Porfirogênita"
+],
+[
+1056,
+1056,
+"Michael VI tetarteron.jpg|pt:Miguel VI, o Estratiótico"
+],
+[
+1059,
+1066,
+"Costantino X - histamenon - Sear 1847v (reverse).jpg|pt:Constantino X Ducas"
+],
+[
+1067,
+1067,
+"Romanos et Eudoxie.JPG|pt:Eudócia Macrembolitissa"
+],
+[
+1068,
+1070,
+"|pt:Romano IV Diógenes"
+],
+[
+1071,
+1077,
+"NomismaMikaelVIIDoukas.jpg|pt:Miguel VII Ducas"
+],
+[
+1078,
+1080,
+"Meister der Predigtsammlung des Heiligen Johannes Chrysostomus 001.jpg|pt:Nicéforo III Botaniates"
+],
+[
+1180,
+1182,
+"Alexios II - komnenos.jpg|pt:Aleixo II Comneno"
+],
+[
+1185,
+1194,
+"IsaacIIAnge.jpg|pt:Isaque II Ângelo"
+],
+[
+1195,
+1202,
+"Alexios III.jpg|pt:Aleixo III Ângelo"
+],
+[
+1203,
+1203,
+"Alexius4.jpg|pt:Aleixo IV Ângelo"
+],
+[
+1261,
+1281,
+"MichaelVIIIPaleologusGoldHyperpyron.jpg|pt:Miguel VIII Paleólogo"
+],
+[
+1282,
+1300,
+"AndronikosIIandMichaelIXPalaeologusSilverBasilikon.jpg|pt:Andrónico II Paleólogo"
+]
+]
+},
+"blois": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Condado"
+]
+]
+},
+"boemia": {
+"religiao": [
+[
+1198,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1198,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1253,
+1277,
+"Otacar II"
+],
+[
+1278,
+1300,
+"Venceslau II"
+]
+],
+"titulo": [
+[
+1253,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1278,
+1300,
+"Vaclav2 trun.jpg|pt:Venceslau II da Boêmia"
+]
+]
+},
+"boemia-ducado": {
+"religiao": [
+[
+1000,
+1002,
+"Cristianismo católico"
+],
+[
+1010,
+1197,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1002,
+"Ducado"
+],
+[
+1010,
+1197,
+"Ducado"
+]
+],
+"lider": [
+[
+1000,
+1001,
+"Boleslau III"
+],
+[
+1010,
+1011,
+"Jaromír"
+],
+[
+1012,
+1033,
+"Oldřich"
+],
+[
+1034,
+1034,
+"Jaromír"
+],
+[
+1035,
+1054,
+"Bretislau I"
+],
+[
+1055,
+1060,
+"Spytihněv II"
+],
+[
+1061,
+1091,
+"Vratislau II"
+],
+[
+1092,
+1099,
+"Bretislau II"
+],
+[
+1100,
+1106,
+"Bořivoj II"
+],
+[
+1107,
+1108,
+"Svatopluk"
+],
+[
+1109,
+1116,
+"Ladislau I"
+],
+[
+1117,
+1119,
+"Bořivoj II"
+],
+[
+1120,
+1124,
+"Ladislau I"
+],
+[
+1125,
+1139,
+"Soběslav I"
+],
+[
+1140,
+1171,
+"Ladislau II"
+],
+[
+1172,
+1172,
+"Frederico"
+],
+[
+1173,
+1177,
+"Soběslav II"
+],
+[
+1178,
+1188,
+"Frederico"
+],
+[
+1189,
+1190,
+"Conrado III"
+],
+[
+1191,
+1191,
+"Venceslau II"
+],
+[
+1192,
+1192,
+"Otacar I"
+],
+[
+1193,
+1196,
+"Henrique Bretislau"
+],
+[
+1197,
+1197,
+"Otacar I"
+]
+],
+"titulo": [
+[
+1000,
+1001,
+"Duque"
+],
+[
+1010,
+1084,
+"Duque"
+],
+[
+1085,
+1091,
+"Rei"
+],
+[
+1092,
+1157,
+"Duque"
+],
+[
+1158,
+1171,
+"Rei"
+],
+[
+1172,
+1197,
+"Duque"
+]
+],
+"foto": [
+[
+1010,
+1011,
+"Jaroměř-Jaromír.jpg|pt:Jaromir da Boémia"
+],
+[
+1012,
+1033,
+"Oldrzych.jpg|pt:Oldrique da Boémia"
+],
+[
+1034,
+1034,
+"Jaroměř-Jaromír.jpg|pt:Jaromir da Boémia"
+],
+[
+1191,
+1191,
+"|pt:Venceslau II, Duque da Boémia"
+]
+]
+},
+"bolonha-condado": {
+"religiao": [
+[
+1188,
+1235,
+"Cristianismo católico"
+],
+[
+1241,
+1259,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1188,
+1235,
+"Condado"
+],
+[
+1241,
+1259,
+"Condado"
+]
+]
+},
+"borgonha-ducado": {
+"religiao": [
+[
+1003,
+1017,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1003,
+1017,
+"Ducado"
+]
+]
+},
+"bosnia": {
+"forma": [
+[
+1094,
+1168,
+"Estado independente"
+],
+[
+1188,
+1300,
+"Estado independente"
+]
+]
+},
+"brabante": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1260,
+1300,
+"Ducado"
+]
+]
+},
+"brandemburgo": {
+"religiao": [
+[
+1157,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1157,
+1300,
+"Margraviato"
+]
+],
+"lider": [
+[
+1157,
+1169,
+"Alberto, o Urso"
+],
+[
+1170,
+1183,
+"Otão I"
+],
+[
+1184,
+1204,
+"Otão II"
+],
+[
+1205,
+1219,
+"Alberto II"
+]
+],
+"titulo": [
+[
+1157,
+1219,
+"Marquês"
+]
+]
+},
+"bretanha": {
+"religiao": [
+[
+1000,
+1187,
+"Cristianismo católico"
+],
+[
+1206,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1187,
+"Ducado"
+],
+[
+1206,
+1300,
+"Ducado"
+]
+],
+"lider": [
+[
+1000,
+1007,
+"Godofredo I"
+],
+[
+1008,
+1039,
+"Alano III"
+],
+[
+1040,
+1065,
+"Conan II"
+],
+[
+1066,
+1071,
+"Hoel II"
+],
+[
+1072,
+1111,
+"Alano IV"
+],
+[
+1112,
+1147,
+"Conan III"
+],
+[
+1156,
+1165,
+"Conan IV"
+],
+[
+1166,
+1180,
+"Constança"
+],
+[
+1181,
+1185,
+"Godofredo II"
+],
+[
+1186,
+1187,
+"Constança"
+],
+[
+1213,
+1220,
+"Pedro I"
+],
+[
+1221,
+1285,
+"João I"
+],
+[
+1286,
+1300,
+"João II"
+]
+],
+"titulo": [
+[
+1000,
+1147,
+"Duque"
+],
+[
+1156,
+1165,
+"Duque"
+],
+[
+1166,
+1180,
+"Duquesa"
+],
+[
+1181,
+1185,
+"Duque"
+],
+[
+1186,
+1187,
+"Duquesa"
+],
+[
+1213,
+1300,
+"Duque"
+]
+],
+"foto": [
+[
+1008,
+1039,
+"Alan III of Brittany (icon).jpg|pt:Alano III da Bretanha"
+],
+[
+1040,
+1065,
+"Bayeux Tapestry scene19 detail Castle Dinan.jpg|pt:Conan II da Bretanha"
+],
+[
+1112,
+1147,
+"|en:Conan III of Brittany"
+]
+]
+},
+"brycheiniog": {
+"religiao": [
+[
+1000,
+1055,
+"Cristianismo católico"
+],
+[
+1066,
+1084,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1055,
+"Reino"
+],
+[
+1066,
+1084,
+"Reino"
+]
+]
+},
+"buidas": {
+"religiao": [
+[
+1000,
+1055,
+"Islã xiita"
+]
+],
+"forma": [
+[
+1000,
+1055,
+"Emirado"
+]
+]
+},
+"bulgaria": {
+"religiao": [
+[
+1187,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1187,
+1300,
+"Império"
+]
+],
+"lider": [
+[
+1197,
+1206,
+"Kaloyan"
+],
+[
+1207,
+1217,
+"Boril"
+],
+[
+1218,
+1240,
+"Ivã Asen II"
+],
+[
+1241,
+1245,
+"Kaliman Asen I"
+],
+[
+1246,
+1255,
+"Miguel Asen I"
+],
+[
+1257,
+1276,
+"Constantino Tikh"
+],
+[
+1278,
+1278,
+"Ivailo"
+],
+[
+1279,
+1279,
+"Ivan Asen III"
+],
+[
+1280,
+1291,
+"Jorge Terter I"
+],
+[
+1292,
+1297,
+"Smilets"
+],
+[
+1298,
+1298,
+"Ivan II"
+],
+[
+1299,
+1299,
+"Chaka"
+],
+[
+1300,
+1300,
+"Teodoro Svetoslav"
+]
+],
+"titulo": [
+[
+1197,
+1255,
+"Czar"
+],
+[
+1257,
+1276,
+"Imperador"
+],
+[
+1278,
+1300,
+"Imperador"
+]
+],
+"foto": [
+[
+1197,
+1206,
+"NHMB-Anthrolopogical-reconstruction-of-the-head-of-Tsar-Kaloyan-by-Prof.Yordan-Yordanov.jpg|pt:Joanitzes da Bulgária"
+],
+[
+1207,
+1217,
+"|pt:Boril da Bulgária"
+],
+[
+1241,
+1245,
+"|pt:Colomano Asen I da Bulgária"
+],
+[
+1246,
+1255,
+"Michael-Asen-Kastoria.jpg|pt:Miguel Asen I da Bulgária"
+],
+[
+1279,
+1279,
+"|pt:João Asen III da Bulgária"
+],
+[
+1300,
+1300,
+"Theodore Svetoslav grosh.jpg|pt:Teodoro Esfendóstlabo da Bulgária"
+]
+]
+},
+"bulgaria-volga": {
+"religiao": [
+[
+1000,
+1230,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1000,
+1230,
+"Estado independente"
+]
+]
+},
+"bulgaria1": {
+"religiao": [
+[
+1000,
+1018,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1018,
+"Império"
+]
+]
+},
+"bytom": {
+"religiao": [
+[
+1285,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1285,
+1300,
+"Ducado"
+]
+]
+},
+"cagliari": {
+"religiao": [
+[
+1000,
+1187,
+"Cristianismo católico"
+]
+]
+},
+"canossa": {
+"religiao": [
+[
+1115,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1115,
+1300,
+"Estado independente"
+]
+]
+},
+"capua": {
+"religiao": [
+[
+1000,
+1009,
+"Cristianismo católico"
+],
+[
+1015,
+1039,
+"Cristianismo católico"
+],
+[
+1056,
+1065,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1009,
+"Principado"
+],
+[
+1015,
+1039,
+"Principado"
+],
+[
+1056,
+1065,
+"Principado"
+]
+]
+},
+"carelios": {
+"religiao": [
+[
+1000,
+1100,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1100,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"castela": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1035,
+1039,
+"Cristianismo católico"
+],
+[
+1065,
+1071,
+"Cristianismo católico"
+],
+[
+1157,
+1235,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Reino"
+],
+[
+1035,
+1039,
+"Reino"
+],
+[
+1065,
+1071,
+"Reino"
+],
+[
+1157,
+1235,
+"Reino"
+]
+]
+},
+"castela-coroa": {
+"religiao": [
+[
+1230,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1230,
+1300,
+"Estado independente"
+]
+],
+"lider": [
+[
+1252,
+1283,
+"Afonso X"
+],
+[
+1284,
+1294,
+"Sancho IV"
+],
+[
+1295,
+1300,
+"Fernando IV"
+]
+],
+"titulo": [
+[
+1252,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1252,
+1283,
+"Alfonso X el Sabio en El libro de los juegos.jpg|pt:Afonso X de Castela"
+],
+[
+1284,
+1294,
+"Sancho IV Tarifa.jpg|pt:Sancho IV de Castela"
+],
+[
+1295,
+1300,
+"Fernando IV de Castilla (Ayuntamiento de León).jpg|pt:Fernando IV de Castela"
+]
+]
+},
+"champanhe": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1040,
+1065,
+"Cristianismo católico"
+],
+[
+1094,
+1125,
+"Cristianismo católico"
+],
+[
+1152,
+1284,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Condado"
+],
+[
+1040,
+1065,
+"Condado"
+],
+[
+1094,
+1125,
+"Condado"
+],
+[
+1152,
+1284,
+"Condado"
+]
+]
+},
+"chernigov": {
+"religiao": [
+[
+1024,
+1293,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1024,
+1035,
+"Principado"
+],
+[
+1036,
+1053,
+"Estado independente"
+],
+[
+1054,
+1293,
+"Principado"
+]
+]
+},
+"chipre": {
+"religiao": [
+[
+1192,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1192,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1192,
+1193,
+"Guido de Lusignan"
+],
+[
+1194,
+1204,
+"Amalrico I"
+],
+[
+1205,
+1217,
+"Hugo I"
+],
+[
+1218,
+1252,
+"Henrique I"
+],
+[
+1253,
+1266,
+"Hugo II"
+],
+[
+1267,
+1283,
+"Hugo III"
+],
+[
+1284,
+1284,
+"João I"
+],
+[
+1285,
+1300,
+"Henrique II"
+]
+],
+"titulo": [
+[
+1192,
+1193,
+"Senhor"
+],
+[
+1194,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1192,
+1193,
+"Guy Sibyla (Cropped).jpg|pt:Guido de Lusinhão"
+],
+[
+1194,
+1204,
+"Aimery II de Lusignan.png|pt:Emérico do Chipre"
+],
+[
+1205,
+1217,
+"GoldBezantHughIOfCyprus1205-1218.jpg|en:Hugh I of Cyprus"
+],
+[
+1218,
+1252,
+"Henryk I Brodaty (76847868) (cropped).jpg|pt:Henrique I, o Barbudo"
+],
+[
+1253,
+1266,
+"|en:Hugh II of Cyprus"
+],
+[
+1267,
+1283,
+"|pt:Hugo III do Chipre"
+],
+[
+1284,
+1284,
+"Jan de I, PA05217.jpg|pt:João I, Conde da Holanda"
+]
+]
+},
+"cilicia": {
+"religiao": [
+[
+1085,
+1300,
+"Cristianismo ortodoxo oriental"
+]
+],
+"forma": [
+[
+1085,
+1197,
+"Principado"
+],
+[
+1198,
+1300,
+"Reino"
+]
+]
+},
+"corasmia": {
+"religiao": [
+[
+1216,
+1230,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1216,
+1230,
+"Império"
+]
+],
+"lider": [
+[
+1216,
+1219,
+"Maomé II"
+]
+],
+"titulo": [
+[
+1216,
+1219,
+"Xá da Corásmia"
+]
+]
+},
+"cordova": {
+"religiao": [
+[
+1000,
+1030,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1000,
+1030,
+"Califado"
+]
+],
+"lider": [
+[
+1000,
+1008,
+"Hixame II"
+],
+[
+1010,
+1012,
+"Hixame II"
+]
+],
+"titulo": [
+[
+1000,
+1008,
+"Califa"
+],
+[
+1010,
+1012,
+"Califa"
+]
+]
+},
+"corsega": {
+"religiao": [
+[
+1227,
+1284,
+"Cristianismo católico"
+]
+]
+},
+"cracovia": {
+"religiao": [
+[
+1279,
+1293,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1279,
+1293,
+"Grão-ducado"
+]
+]
+},
+"croacia": {
+"religiao": [
+[
+1000,
+1101,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1101,
+"Reino"
+]
+],
+"lider": [
+[
+1020,
+1029,
+"Cresimir III"
+],
+[
+1030,
+1057,
+"Estêvão I"
+],
+[
+1058,
+1073,
+"Pedro Cresimir IV"
+]
+],
+"titulo": [
+[
+1020,
+1073,
+"Rei"
+]
+]
+},
+"cujavia": {
+"religiao": [
+[
+1188,
+1205,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1188,
+1205,
+"Ducado"
+]
+]
+},
+"cumanos": {
+"religiao": [
+[
+1055,
+1240,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1055,
+1235,
+"Estado independente"
+]
+]
+},
+"curonianos": {
+"religiao": [
+[
+1000,
+1197,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1234,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"danismendidas": {
+"religiao": [
+[
+1094,
+1177,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1094,
+1177,
+"Emirado"
+]
+]
+},
+"delfinado": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1260,
+1300,
+"Principado"
+]
+]
+},
+"dinamarca": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1013,
+"Sueno I"
+],
+[
+1019,
+1034,
+"Canuto II"
+],
+[
+1035,
+1041,
+"Hardacanuto"
+],
+[
+1042,
+1046,
+"Magno"
+],
+[
+1047,
+1075,
+"Sueno II"
+],
+[
+1076,
+1079,
+"Haroldo III"
+],
+[
+1080,
+1085,
+"Canuto IV"
+],
+[
+1086,
+1094,
+"Olavo I"
+],
+[
+1095,
+1102,
+"Érico I"
+],
+[
+1104,
+1133,
+"Nicolau"
+],
+[
+1134,
+1136,
+"Érico II"
+],
+[
+1137,
+1145,
+"Érico III"
+],
+[
+1157,
+1181,
+"Valdemar I"
+],
+[
+1182,
+1201,
+"Canuto VI"
+],
+[
+1202,
+1240,
+"Valdemar II"
+],
+[
+1241,
+1249,
+"Érico IV"
+],
+[
+1250,
+1251,
+"Abel"
+],
+[
+1252,
+1258,
+"Cristóvão I"
+],
+[
+1259,
+1285,
+"Érico V"
+],
+[
+1286,
+1300,
+"Érico VI"
+]
+],
+"titulo": [
+[
+1000,
+1013,
+"Rei"
+],
+[
+1019,
+1102,
+"Rei"
+],
+[
+1104,
+1145,
+"Rei"
+],
+[
+1157,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1019,
+1034,
+"Knut der Große cropped.jpg|pt:Canuto II da Dinamarca"
+],
+[
+1076,
+1079,
+"Harald 3. Hen.jpg|pt:Haroldo III da Dinamarca"
+],
+[
+1080,
+1085,
+"|pt:Canuto IV da Dinamarca"
+],
+[
+1086,
+1094,
+"Olaus I - Det kongelige Bibliotek (MP000080).jpeg|pt:Olavo I da Dinamarca"
+],
+[
+1095,
+1102,
+"|pt:Érico I da Dinamarca"
+],
+[
+1134,
+1136,
+"Erik Emune Ribe.JPG|pt:Érico II da Dinamarca"
+],
+[
+1137,
+1145,
+"Erik lam.jpg|pt:Érico III da Dinamarca"
+],
+[
+1157,
+1181,
+"Valdemar den Store.jpg|pt:Valdemar I da Dinamarca"
+],
+[
+1182,
+1201,
+"Knud den Sjettes segl.png|pt:Canuto VI da Dinamarca"
+],
+[
+1202,
+1240,
+"Valdemar Sejr (kongefrisen).jpg|pt:Valdemar II da Dinamarca"
+],
+[
+1241,
+1249,
+"Erik plovpenning.jpg|pt:Érico IV da Dinamarca"
+],
+[
+1250,
+1251,
+"Abel af Danmark.JPG|pt:Abel da Dinamarca"
+],
+[
+1252,
+1258,
+"Christoffer I Ribe.JPG|pt:Cristóvão I da Dinamarca"
+],
+[
+1259,
+1285,
+"Erik Glipping.jpg|pt:Érico V da Dinamarca"
+],
+[
+1286,
+1300,
+"Erik Menved (Sankt Bendts Kirke).jpg|pt:Érico VI da Dinamarca"
+]
+],
+"bandeira": [
+[
+1000,
+1202,
+"x:dk"
+],
+[
+1223,
+1300,
+"x:dk"
+]
+]
+},
+"dinamarca-inglaterra": {
+"religiao": [
+[
+1040,
+1041,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1040,
+1041,
+"Reino"
+]
+]
+},
+"doclea": {},
+"drutsk": {
+"religiao": [
+[
+1111,
+1249,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1111,
+1249,
+"Principado"
+]
+]
+},
+"edessa": {
+"religiao": [
+[
+1098,
+1149,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1098,
+1149,
+"Condado"
+]
+]
+},
+"eldiguzidas": {
+"religiao": [
+[
+1004,
+1009,
+"Islã sunita"
+]
+]
+},
+"emirados-anatolia": {
+"religiao": [
+[
+1152,
+1201,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1152,
+1201,
+"Emirado"
+]
+]
+},
+"epiro": {
+"religiao": [
+[
+1204,
+1204,
+"Cristianismo católico"
+],
+[
+1205,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1204,
+1204,
+"Estado independente"
+],
+[
+1205,
+1300,
+"Despotado"
+]
+]
+},
+"escocia": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1295,
+"Reino"
+],
+[
+1296,
+1296,
+"Estado independente"
+],
+[
+1297,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1004,
+"Kenneth III"
+],
+[
+1005,
+1033,
+"Malcolm II"
+],
+[
+1034,
+1039,
+"Duncan I"
+],
+[
+1040,
+1056,
+"Macbeth"
+],
+[
+1057,
+1057,
+"Lulach"
+],
+[
+1058,
+1092,
+"Malcolm III"
+],
+[
+1097,
+1106,
+"Edgar"
+],
+[
+1107,
+1123,
+"Alexandre I"
+],
+[
+1124,
+1152,
+"David I"
+],
+[
+1153,
+1164,
+"Malcolm IV"
+],
+[
+1165,
+1213,
+"Guilherme I, o Leão"
+],
+[
+1214,
+1248,
+"Alexandre II"
+],
+[
+1249,
+1285,
+"Alexandre III"
+],
+[
+1286,
+1289,
+"Margarida"
+],
+[
+1292,
+1295,
+"João Balliol"
+]
+],
+"titulo": [
+[
+1000,
+1092,
+"Rei"
+],
+[
+1097,
+1285,
+"Rei"
+],
+[
+1286,
+1289,
+"Rainha"
+],
+[
+1292,
+1295,
+"Rei"
+]
+],
+"foto": [
+[
+1005,
+1033,
+"Malcolm II of Scotland.jpg|pt:Malcolm II da Escócia"
+],
+[
+1034,
+1039,
+"Donnchad I.jpg|pt:Duncano I da Escócia"
+],
+[
+1040,
+1056,
+"Jacob Jacobsz de Wet II (Haarlem 1641-2 - Amsterdam 1697) - Macbeth, King of Scotland (1043-60) - RCIN 403309 - Royal Collection.jpg|pt:Macbeth da Escócia"
+],
+[
+1057,
+1057,
+"King Lulach of Scotland.png|pt:Lulaco da Escócia"
+],
+[
+1058,
+1092,
+"Malcolm3Canmore.jpg|pt:Malcolm III da Escócia"
+],
+[
+1097,
+1106,
+"King Edgar of Scotland.jpg|pt:Edgar da Escócia"
+],
+[
+1107,
+1123,
+"Alexander I (Alba) i.JPG|pt:Alexandre I da Escócia"
+],
+[
+1124,
+1152,
+"Malcolm IV, King of Scotland, charter to Kelso Abbey, 1159, initial (crop David I).jpg|pt:David I da Escócia"
+],
+[
+1153,
+1164,
+"Malcolm IV, King of Scotland, charter to Kelso Abbey, 1159, initial (crop Malcolm IV).jpg|pt:Malcolm IV da Escócia"
+],
+[
+1214,
+1248,
+"Alexander II (Alba) ii.JPG|pt:Alexandre II da Escócia"
+],
+[
+1249,
+1285,
+"Alexander III and Ollamh Rígh.JPG|pt:Alexandre III da Escócia"
+],
+[
+1292,
+1295,
+"John Balliol.jpg|pt:João da Escócia"
+]
+],
+"bandeira": [
+[
+1000,
+1295,
+"h:scotland"
+],
+[
+1297,
+1300,
+"h:scotland"
+]
+]
+},
+"espada": {
+"religiao": [
+[
+1202,
+1236,
+"Cristianismo católico"
+]
+]
+},
+"estiria": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1260,
+1300,
+"Ducado"
+]
+]
+},
+"fatimidas": {
+"religiao": [
+[
+1000,
+1093,
+"Islã xiita"
+]
+],
+"forma": [
+[
+1000,
+1093,
+"Califado"
+]
+],
+"lider": [
+[
+1000,
+1020,
+"Al-Hakim"
+],
+[
+1021,
+1035,
+"Al-Zahir"
+],
+[
+1036,
+1093,
+"Al-Mustansir"
+]
+],
+"titulo": [
+[
+1000,
+1093,
+"Califa"
+]
+],
+"foto": [
+[
+1000,
+1020,
+"|pt:Aláqueme Bianre Alá"
+],
+[
+1036,
+1093,
+"Calif al Mustansir Misr 1055.jpg|pt:Almostancir do Cairo"
+]
+]
+},
+"feroe": {
+"religiao": [
+[
+1000,
+1039,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1039,
+"Estado independente"
+]
+]
+},
+"fino-ugricos": {
+"religiao": [
+[
+1000,
+1235,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1235,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"flandres": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Condado"
+]
+]
+},
+"florenca": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"República"
+]
+]
+},
+"foix": {
+"religiao": [
+[
+1236,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1236,
+1300,
+"Condado"
+]
+]
+},
+"franca": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1030,
+"Roberto II, o Piedoso"
+],
+[
+1031,
+1059,
+"Henrique I"
+],
+[
+1060,
+1107,
+"Filipe I"
+],
+[
+1108,
+1136,
+"Luís VI, o Gordo"
+],
+[
+1137,
+1179,
+"Luís VII, o Jovem"
+],
+[
+1180,
+1222,
+"Filipe II Augusto"
+],
+[
+1223,
+1225,
+"Luís VIII, o Leão"
+],
+[
+1226,
+1269,
+"Luís IX, o Santo"
+],
+[
+1270,
+1284,
+"Filipe III"
+],
+[
+1285,
+1300,
+"Filipe IV"
+]
+],
+"titulo": [
+[
+1000,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1031,
+1059,
+"Blondel - Henry I of France.jpg|pt:Henrique I de França"
+],
+[
+1060,
+1107,
+"Philippe Ier.jpg|pt:Filipe I de França"
+],
+[
+1270,
+1284,
+"Couronnement de Philippe III.jpg|pt:Filipe III de França"
+],
+[
+1285,
+1300,
+"Philip iv and family. 2 (detail crop).jpg|pt:Filipe IV de França"
+]
+],
+"bandeira": [
+[
+1000,
+1300,
+"h:fr_lys"
+]
+]
+},
+"gales": {
+"religiao": [
+[
+1000,
+1235,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1235,
+"Reino"
+]
+]
+},
+"galicia": {
+"religiao": [
+[
+1056,
+1187,
+"Cristianismo ortodoxo"
+],
+[
+1192,
+1201,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1056,
+1187,
+"Principado"
+],
+[
+1192,
+1201,
+"Principado"
+]
+]
+},
+"galicia-volinia": {
+"religiao": [
+[
+1202,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1202,
+1252,
+"Principado"
+],
+[
+1253,
+1300,
+"Reino"
+]
+]
+},
+"galiza": {
+"religiao": [
+[
+1034,
+1036,
+"Cristianismo católico"
+],
+[
+1066,
+1071,
+"Cristianismo católico"
+],
+[
+1111,
+1125,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1034,
+1036,
+"Reino"
+],
+[
+1066,
+1071,
+"Reino"
+],
+[
+1111,
+1125,
+"Reino"
+]
+]
+},
+"gallura": {
+"religiao": [
+[
+1000,
+1209,
+"Cristianismo católico"
+]
+]
+},
+"gasconha": {
+"religiao": [
+[
+1000,
+1065,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1065,
+"Ducado"
+]
+]
+},
+"genova": {
+"religiao": [
+[
+1010,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1010,
+1098,
+"Reino"
+],
+[
+1099,
+1300,
+"República"
+]
+],
+"bandeira": [
+[
+1099,
+1300,
+"h:genoa"
+]
+]
+},
+"georgia": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1008,
+1013,
+"Bagrat III"
+],
+[
+1014,
+1026,
+"Jorge I"
+],
+[
+1027,
+1071,
+"Bagrat IV"
+],
+[
+1072,
+1088,
+"Jorge II"
+],
+[
+1089,
+1124,
+"Davi IV, o Construtor"
+],
+[
+1125,
+1153,
+"Demétrio I"
+],
+[
+1154,
+1154,
+"Davi V"
+],
+[
+1155,
+1183,
+"Jorge III"
+],
+[
+1184,
+1212,
+"Tamar"
+],
+[
+1213,
+1222,
+"Jorge IV"
+],
+[
+1223,
+1244,
+"Rusudan"
+],
+[
+1247,
+1258,
+"Davi VII"
+],
+[
+1259,
+1292,
+"Davi VI Narin"
+],
+[
+1293,
+1300,
+"Constantino I"
+]
+],
+"titulo": [
+[
+1008,
+1183,
+"Rei"
+],
+[
+1184,
+1212,
+"Rainha"
+],
+[
+1213,
+1222,
+"Rei"
+],
+[
+1223,
+1244,
+"Rainha"
+],
+[
+1247,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1014,
+1026,
+"Skylitzes.George I of Georgia (Basil II vs Georgians-2).jpg|pt:Jorge I da Geórgia"
+],
+[
+1184,
+1212,
+"Betania Monastery, Tamar.jpg|pt:Tamara da Geórgia"
+],
+[
+1223,
+1244,
+"Rusudan of Georgia (Gelati Monastery).jpg|en:Rusudan of Georgia"
+],
+[
+1293,
+1300,
+"Kostandin III.jpg|en:Constantine I, King of Armenia"
+]
+]
+},
+"glogow": {
+"religiao": [
+[
+1250,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1250,
+1300,
+"Ducado"
+]
+]
+},
+"granada": {
+"religiao": [
+[
+1238,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1238,
+1300,
+"Emirado"
+]
+],
+"lider": [
+[
+1238,
+1272,
+"Maomé I"
+],
+[
+1273,
+1300,
+"Maomé II"
+]
+],
+"titulo": [
+[
+1238,
+1300,
+"Sultão"
+]
+]
+},
+"grande-polonia": {
+"religiao": [
+[
+1139,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1139,
+1300,
+"Ducado"
+]
+]
+},
+"gwent": {
+"religiao": [
+[
+1000,
+1055,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1055,
+"Reino"
+]
+]
+},
+"gwynedd": {
+"religiao": [
+[
+1000,
+1093,
+"Cristianismo católico"
+],
+[
+1099,
+1282,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1093,
+"Reino"
+],
+[
+1099,
+1282,
+"Reino"
+]
+]
+},
+"habsburgo": {
+"religiao": [
+[
+1000,
+1250,
+"Cristianismo católico"
+],
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1282,
+1300,
+"Estado independente"
+]
+],
+"bandeira": [
+[
+1282,
+1300,
+"h:at_hab"
+]
+]
+},
+"hafsidas": {
+"religiao": [
+[
+1229,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1229,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1249,
+1276,
+"Muhammad I al-Mustansir"
+],
+[
+1277,
+1278,
+"Yahya II al-Wathiq"
+],
+[
+1279,
+1282,
+"Ibrahim I"
+],
+[
+1283,
+1283,
+"Ibn Abi Umara"
+],
+[
+1284,
+1294,
+"Abu Hafs Umar I"
+],
+[
+1295,
+1300,
+"Muhammad I"
+]
+],
+"titulo": [
+[
+1249,
+1300,
+"Sultão"
+]
+],
+"foto": [
+[
+1249,
+1276,
+"|pt:Maomé I Almostancir"
+],
+[
+1277,
+1278,
+"|pt:Iáia II Aluatique"
+],
+[
+1284,
+1294,
+"|pt:Abu Háfece Omar I"
+]
+]
+},
+"hamadidas": {
+"religiao": [
+[
+1014,
+1151,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1014,
+1151,
+"Reino"
+]
+]
+},
+"hamdanidas": {
+"religiao": [
+[
+1000,
+1009,
+"Islã xiita"
+]
+],
+"forma": [
+[
+1000,
+1009,
+"Emirado"
+]
+]
+},
+"hohenstaufen": {
+"religiao": [
+[
+1260,
+1267,
+"Cristianismo católico"
+]
+]
+},
+"holanda": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1260,
+1300,
+"Condado"
+]
+]
+},
+"horda-ouro": {
+"forma": [
+[
+1236,
+1300,
+"Canato"
+]
+],
+"lider": [
+[
+1236,
+1254,
+"Batu"
+],
+[
+1257,
+1265,
+"Berke"
+],
+[
+1266,
+1281,
+"Mengu-Timur"
+],
+[
+1282,
+1286,
+"Tuda Mengu"
+],
+[
+1287,
+1290,
+"Talabuga"
+],
+[
+1291,
+1300,
+"Toqta"
+]
+],
+"titulo": [
+[
+1236,
+1254,
+"Cã"
+],
+[
+1257,
+1300,
+"Cã"
+]
+],
+"foto": [
+[
+1236,
+1254,
+"Batu Khan on the Throne by Rashid al-Din (cropped).jpg|pt:Batu Cã"
+],
+[
+1257,
+1265,
+"Golden Horde. Berke. AH 655-665 AD 1257-1267 Qrim (Crimea) mint. Struck circa AH 662-665 (AD 1263-1267).jpg|pt:Berque"
+],
+[
+1266,
+1281,
+"Mengu-Timur (portrait). Timurid genealogy, 1405-1409, Samarkand (Topkapi Sarayi Müzesi, H2152) folio 36b.jpg|pt:Mangu Temir"
+],
+[
+1282,
+1286,
+"Toda Mongke and His Mongol Horde.jpg|pt:Tuda Mangu"
+],
+[
+1291,
+1300,
+"Тохта садится на Золотоордынский престол после убийства Ногая.png|pt:Tocta"
+]
+]
+},
+"hungria": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1037,
+"Estêvão I"
+],
+[
+1038,
+1040,
+"Pedro Orseolo"
+],
+[
+1041,
+1043,
+"Samuel Aba"
+],
+[
+1044,
+1045,
+"Pedro Orseolo"
+],
+[
+1046,
+1059,
+"André I"
+],
+[
+1060,
+1062,
+"Bela I"
+],
+[
+1063,
+1073,
+"Salomão"
+],
+[
+1074,
+1076,
+"Géza I"
+],
+[
+1077,
+1094,
+"Ladislau I"
+],
+[
+1095,
+1115,
+"Colomano"
+],
+[
+1116,
+1130,
+"Estêvão II"
+],
+[
+1131,
+1140,
+"Bela II"
+],
+[
+1141,
+1161,
+"Géza II"
+],
+[
+1162,
+1171,
+"Estêvão III"
+],
+[
+1172,
+1195,
+"Bela III"
+],
+[
+1196,
+1203,
+"Emerico"
+],
+[
+1204,
+1204,
+"Ladislau III"
+],
+[
+1205,
+1234,
+"André II"
+],
+[
+1235,
+1269,
+"Bela IV"
+],
+[
+1270,
+1271,
+"Estêvão V"
+],
+[
+1272,
+1289,
+"Ladislau IV"
+],
+[
+1290,
+1300,
+"André III"
+]
+],
+"titulo": [
+[
+1000,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1000,
+1037,
+"StefanIHongarije.jpeg|pt:Estêvão I da Hungria"
+],
+[
+1038,
+1040,
+"Pietro Orseolo.jpg|pt:Pedro da Hungria"
+],
+[
+1041,
+1043,
+"Aba samuel.jpg|pt:Samuel Aba"
+],
+[
+1044,
+1045,
+"Pietro Orseolo.jpg|pt:Pedro da Hungria"
+],
+[
+1046,
+1059,
+"Ondrej1 korunovace 600.jpg|pt:André I da Hungria"
+],
+[
+1060,
+1062,
+"Thuróczy krónika - I. Béla király.jpg|pt:Bela I da Hungria"
+],
+[
+1063,
+1073,
+"Solomon of Hungary David.jpg|pt:Salomão da Hungria"
+],
+[
+1074,
+1076,
+"Vác, statue of Geza I.jpg|pt:Géza I da Hungria"
+],
+[
+1077,
+1094,
+"Képes krónika - 93.oldal - Szent László, a lovagkirály.jpg|pt:Ladislau I da Hungria"
+],
+[
+1095,
+1115,
+"Kálmán Thuróczy.jpg|pt:Colomano da Hungria"
+],
+[
+1116,
+1130,
+"Stefan II węgierski.jpg|pt:Estêvão II da Hungria"
+],
+[
+1131,
+1140,
+"II Bela KK.jpg|pt:Bela II da Hungria"
+],
+[
+1141,
+1161,
+"Géza II.jpg|pt:Géza II da Hungria"
+],
+[
+1162,
+1171,
+"III Istvan koronazasa KK.jpg|pt:Estêvão III da Hungria"
+],
+[
+1172,
+1195,
+"III Bela.png|pt:Bela III da Hungria"
+],
+[
+1204,
+1204,
+"III.László.jpg|pt:Ladislau III da Hungria"
+],
+[
+1205,
+1234,
+"Nte-kir-2andras.jpg|pt:André II da Hungria"
+],
+[
+1235,
+1269,
+"Béla IV (Chronica Hungarorum).jpg|pt:Bela IV da Hungria"
+],
+[
+1270,
+1271,
+"Stephan V (Chronica Hungarorum).jpg|pt:Estêvão V da Hungria"
+],
+[
+1272,
+1289,
+"Ladislaus IV of Hungary.jpg|pt:Ladislau IV da Hungria"
+],
+[
+1290,
+1300,
+"III Andras Thuroczy.jpg|pt:André III da Hungria"
+]
+]
+},
+"ilcanato": {
+"religiao": [
+[
+1295,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1258,
+1300,
+"Estado independente"
+]
+]
+},
+"ilhas": {
+"religiao": [
+[
+1018,
+1039,
+"Cristianismo católico"
+],
+[
+1085,
+1271,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1018,
+1039,
+"Reino"
+],
+[
+1085,
+1271,
+"Reino"
+]
+]
+},
+"inglaterra": {
+"religiao": [
+[
+1000,
+1017,
+"Cristianismo católico"
+],
+[
+1035,
+1039,
+"Cristianismo católico"
+],
+[
+1042,
+1168,
+"Cristianismo católico"
+],
+[
+1210,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1017,
+"Reino"
+],
+[
+1035,
+1039,
+"Reino"
+],
+[
+1042,
+1168,
+"Reino"
+],
+[
+1210,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1012,
+"Etelredo II"
+],
+[
+1013,
+1013,
+"Sueno I"
+],
+[
+1014,
+1015,
+"Etelredo II"
+],
+[
+1016,
+1017,
+"Canuto"
+],
+[
+1035,
+1039,
+"Haroldo I"
+],
+[
+1042,
+1065,
+"Eduardo, o Confessor"
+],
+[
+1066,
+1086,
+"Guilherme I"
+],
+[
+1087,
+1099,
+"Guilherme II"
+],
+[
+1100,
+1134,
+"Henrique I"
+],
+[
+1135,
+1153,
+"Estêvão"
+],
+[
+1154,
+1168,
+"Henrique II"
+],
+[
+1210,
+1215,
+"João"
+],
+[
+1216,
+1271,
+"Henrique III"
+],
+[
+1272,
+1300,
+"Eduardo I"
+]
+],
+"titulo": [
+[
+1000,
+1017,
+"Rei"
+],
+[
+1035,
+1039,
+"Rei"
+],
+[
+1042,
+1168,
+"Rei"
+],
+[
+1210,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1000,
+1012,
+"Ethelred the Unready.jpg|pt:Etelredo II de Inglaterra"
+],
+[
+1014,
+1015,
+"Ethelred the Unready.jpg|pt:Etelredo II de Inglaterra"
+],
+[
+1016,
+1017,
+"Knut der Große cropped.jpg|pt:Canuto II da Dinamarca"
+],
+[
+1035,
+1039,
+"HAROLD I HAREFOOT.JPG|pt:Haroldo I de Inglaterra"
+],
+[
+1042,
+1065,
+"Bayeux Tapestry scene1 EDWARD REX.jpg|pt:Eduardo, o Confessor"
+],
+[
+1066,
+1086,
+"Bayeux Tapestry William.jpg|pt:Guilherme I de Inglaterra"
+],
+[
+1087,
+1099,
+"William II of England.jpg|pt:Guilherme II de Inglaterra"
+],
+[
+1100,
+1134,
+"Henry1.jpg|pt:Henrique I de Inglaterra"
+],
+[
+1135,
+1153,
+"Stepan Blois.jpg|pt:Estêvão de Inglaterra"
+],
+[
+1154,
+1168,
+"Henry II of England.png|pt:Henrique II de Inglaterra"
+],
+[
+1210,
+1215,
+"King John hunting - Statutes of England (14th C), f.116 - BL Cotton MS Claudius D II.jpg|pt:João de Inglaterra"
+],
+[
+1216,
+1271,
+"Henrytreti.jpg|pt:Henrique III de Inglaterra"
+],
+[
+1272,
+1300,
+"Gal nations edward i.jpg|pt:Eduardo I de Inglaterra"
+]
+],
+"bandeira": [
+[
+1000,
+1017,
+"h:england"
+],
+[
+1035,
+1039,
+"h:england"
+],
+[
+1042,
+1168,
+"h:england"
+],
+[
+1210,
+1300,
+"h:england"
+]
+]
+},
+"irlanda": {
+"religiao": [
+[
+1000,
+1235,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1176,
+"Estado independente"
+]
+]
+},
+"jamtland": {
+"religiao": [
+[
+1000,
+1187,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1177,
+"Estado independente"
+]
+]
+},
+"jawor": {
+"religiao": [
+[
+1279,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1279,
+1300,
+"Ducado"
+]
+]
+},
+"jersika": {
+"religiao": [
+[
+1111,
+1215,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1111,
+1215,
+"Principado"
+]
+]
+},
+"kalisz": {
+"religiao": [
+[
+1210,
+1219,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1210,
+1219,
+"Ducado"
+]
+]
+},
+"kiev": {
+"religiao": [
+[
+1054,
+1054,
+"Cristianismo ortodoxo"
+],
+[
+1056,
+1293,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1054,
+1054,
+"Principado"
+],
+[
+1056,
+1293,
+"Principado"
+]
+],
+"lider": [
+[
+1054,
+1054,
+"Iziaslau I"
+],
+[
+1056,
+1072,
+"Iziaslau I"
+],
+[
+1073,
+1075,
+"Sviatoslav II"
+],
+[
+1076,
+1076,
+"Vsevolod I"
+],
+[
+1077,
+1077,
+"Iziaslau I"
+],
+[
+1078,
+1092,
+"Vsevolod I"
+],
+[
+1093,
+1112,
+"Sviatopolk II"
+],
+[
+1113,
+1124,
+"Vladimir II Monômaco"
+],
+[
+1125,
+1131,
+"Mstislau, o Grande"
+],
+[
+1132,
+1138,
+"Iaropolk II"
+],
+[
+1139,
+1145,
+"Vsevolod II"
+],
+[
+1146,
+1148,
+"Iziaslau II"
+],
+[
+1149,
+1150,
+"Iuri Dolgoruki"
+],
+[
+1154,
+1154,
+"Iziaslau III"
+],
+[
+1155,
+1156,
+"Iuri Dolgoruki"
+],
+[
+1157,
+1157,
+"Iziaslau III"
+],
+[
+1158,
+1166,
+"Rostislau I"
+],
+[
+1167,
+1168,
+"Mstislau II"
+],
+[
+1170,
+1170,
+"Gleb"
+],
+[
+1171,
+1172,
+"Romano I"
+],
+[
+1174,
+1174,
+"Iaroslau II"
+],
+[
+1175,
+1176,
+"Romano I"
+],
+[
+1177,
+1179,
+"Sviatoslav III"
+],
+[
+1180,
+1181,
+"Rurik Rostislavich"
+],
+[
+1182,
+1193,
+"Sviatoslav III"
+],
+[
+1194,
+1201,
+"Rurik Rostislavich"
+],
+[
+1202,
+1202,
+"Igor III"
+],
+[
+1206,
+1206,
+"Vsevolod IV, o Vermelho"
+],
+[
+1207,
+1209,
+"Rurik Rostislavich"
+],
+[
+1210,
+1211,
+"Vsevolod IV, o Vermelho"
+],
+[
+1212,
+1213,
+"Igor III"
+],
+[
+1214,
+1222,
+"Mstislau III"
+],
+[
+1223,
+1234,
+"Vladimir IV"
+],
+[
+1235,
+1235,
+"Iziaslau IV"
+],
+[
+1236,
+1237,
+"Iaroslau III"
+],
+[
+1238,
+1238,
+"Miguel II"
+],
+[
+1239,
+1239,
+"Daniel da Galícia"
+]
+],
+"titulo": [
+[
+1054,
+1054,
+"Grão-príncipe"
+],
+[
+1056,
+1150,
+"Grão-príncipe"
+],
+[
+1154,
+1168,
+"Grão-príncipe"
+],
+[
+1170,
+1172,
+"Grão-príncipe"
+],
+[
+1174,
+1202,
+"Grão-príncipe"
+],
+[
+1206,
+1239,
+"Grão-príncipe"
+]
+],
+"foto": [
+[
+1054,
+1054,
+"Беседа Изяслава I и Всеволода I о совместных действиях против половцев и присоединившихся к ним русских князей.jpg|pt:Iziaslau I de Kiev"
+],
+[
+1056,
+1072,
+"Беседа Изяслава I и Всеволода I о совместных действиях против половцев и присоединившихся к ним русских князей.jpg|pt:Iziaslau I de Kiev"
+],
+[
+1073,
+1075,
+"Izbornik.jpg|pt:Esvetoslau II"
+],
+[
+1076,
+1076,
+"Фреска с изображением Всеволода Ярославича.jpg|pt:Usevolodo I de Kiev"
+],
+[
+1077,
+1077,
+"Беседа Изяслава I и Всеволода I о совместных действиях против половцев и присоединившихся к ним русских князей.jpg|pt:Iziaslau I de Kiev"
+],
+[
+1078,
+1092,
+"Фреска с изображением Всеволода Ярославича.jpg|pt:Usevolodo I de Kiev"
+],
+[
+1093,
+1112,
+"Вокняжение Святополка II в Полоцке, Всеслав Чародей бежит из Полоцка.jpg|pt:Esvetopolco II de Kiev"
+],
+[
+1113,
+1124,
+"Vladimir monomakh.jpg|pt:Vladimir II Monômaco"
+],
+[
+1132,
+1138,
+"Yaropolk Vladimirovich - fresco of the Novospassky Monastery.png|en:Yaropolk II of Kiev"
+],
+[
+1180,
+1181,
+"Рюрика Ростиславича выгоняют из Новгорода.png|en:Rurik Rostislavich"
+],
+[
+1194,
+1201,
+"Рюрика Ростиславича выгоняют из Новгорода.png|en:Rurik Rostislavich"
+],
+[
+1207,
+1209,
+"Рюрика Ростиславича выгоняют из Новгорода.png|en:Rurik Rostislavich"
+],
+[
+1239,
+1239,
+"Даниил Галицкий.png|pt:Daniel da Galícia"
+]
+]
+},
+"koknese": {
+"religiao": [
+[
+1111,
+1209,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1111,
+1209,
+"Principado"
+]
+]
+},
+"latino": {
+"religiao": [
+[
+1204,
+1260,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1204,
+1260,
+"Império"
+]
+]
+},
+"leao": {
+"religiao": [
+[
+1000,
+1033,
+"Cristianismo católico"
+],
+[
+1035,
+1039,
+"Cristianismo católico"
+],
+[
+1066,
+1071,
+"Cristianismo católico"
+],
+[
+1169,
+1229,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1033,
+"Reino"
+],
+[
+1035,
+1039,
+"Reino"
+],
+[
+1066,
+1071,
+"Reino"
+],
+[
+1169,
+1229,
+"Reino"
+]
+]
+},
+"leao-castela": {
+"religiao": [
+[
+1037,
+1064,
+"Cristianismo católico"
+],
+[
+1072,
+1156,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1037,
+1064,
+"Reino"
+],
+[
+1072,
+1156,
+"Reino"
+]
+],
+"lider": [
+[
+1037,
+1064,
+"Fernando I"
+]
+],
+"titulo": [
+[
+1037,
+1064,
+"Rei"
+]
+],
+"foto": [
+[
+1037,
+1064,
+"Fernando I, rei consorte da Galiza.jpg|pt:Fernando I de Leão"
+]
+]
+},
+"legnica": {
+"religiao": [
+[
+1279,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1279,
+1300,
+"Ducado"
+]
+]
+},
+"lituania": {
+"religiao": [
+[
+1236,
+1250,
+"Religiões tradicionais"
+],
+[
+1251,
+1261,
+"Cristianismo católico"
+],
+[
+1262,
+1300,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1220,
+1250,
+"Grão-ducado"
+],
+[
+1251,
+1263,
+"Reino"
+],
+[
+1264,
+1300,
+"Grão-ducado"
+]
+],
+"lider": [
+[
+1251,
+1262,
+"Mindaugas"
+],
+[
+1270,
+1281,
+"Traidenis"
+],
+[
+1285,
+1290,
+"Butigeidis"
+],
+[
+1291,
+1294,
+"Butvydas"
+],
+[
+1295,
+1300,
+"Vytenis"
+]
+],
+"titulo": [
+[
+1251,
+1262,
+"Rei"
+],
+[
+1270,
+1281,
+"Grão-Duque"
+],
+[
+1285,
+1300,
+"Grão-Duque"
+]
+],
+"foto": [
+[
+1251,
+1262,
+"Mindaugas 1831 (117707054).jpg|pt:Mindaugas"
+],
+[
+1285,
+1290,
+"|en:Butigeidis"
+],
+[
+1291,
+1294,
+"|en:Butvydas"
+],
+[
+1295,
+1300,
+"Vytenis, the Grand Duke of Lithuania, painted in 1709.png|en:Vytenis"
+]
+]
+},
+"logudoro": {
+"religiao": [
+[
+1000,
+1065,
+"Cristianismo católico"
+],
+[
+1072,
+1259,
+"Cristianismo católico"
+]
+]
+},
+"lucca": {
+"religiao": [
+[
+1115,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1115,
+1300,
+"República"
+]
+]
+},
+"luxemburgo": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"maine": {
+"religiao": [
+[
+1000,
+1055,
+"Cristianismo católico"
+],
+[
+1066,
+1110,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1055,
+"Condado"
+],
+[
+1066,
+1110,
+"Condado"
+]
+]
+},
+"maiorca": {
+"religiao": [
+[
+1276,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1276,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1276,
+1285,
+"Jaime II"
+],
+[
+1295,
+1300,
+"Jaime II"
+]
+],
+"titulo": [
+[
+1276,
+1285,
+"Rei"
+],
+[
+1295,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1276,
+1285,
+"Jurament dels Privilegis de Jaume II de Mallorca davat de Jaume I el Conqueridor.jpg|pt:Jaime II de Maiorca"
+],
+[
+1295,
+1300,
+"Jurament dels Privilegis de Jaume II de Mallorca davat de Jaume I el Conqueridor.jpg|pt:Jaime II de Maiorca"
+]
+]
+},
+"mamelucos": {
+"religiao": [
+[
+1250,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1250,
+1300,
+"Sultanato"
+]
+],
+"lider": [
+[
+1254,
+1256,
+"Aybak"
+],
+[
+1260,
+1276,
+"Baibars"
+],
+[
+1277,
+1278,
+"Al-Said Barakah"
+],
+[
+1279,
+1289,
+"Qalawun"
+],
+[
+1290,
+1292,
+"Al-Ashraf Khalil"
+],
+[
+1293,
+1293,
+"An-Nasir Muhammad"
+],
+[
+1294,
+1295,
+"Al-Adil Kitbugha"
+],
+[
+1296,
+1298,
+"Lajin"
+],
+[
+1299,
+1300,
+"An-Nasir Muhammad"
+]
+],
+"titulo": [
+[
+1254,
+1256,
+"Sultão"
+],
+[
+1260,
+1300,
+"Sultão"
+]
+],
+"foto": [
+[
+1254,
+1256,
+"|pt:Aibaque"
+],
+[
+1260,
+1276,
+"تمثال للسلطان الظاهر بيبرس (cropped).JPG|pt:Baibars"
+],
+[
+1277,
+1278,
+"|pt:Açaíde Baraca"
+],
+[
+1279,
+1289,
+"|pt:Calavuno"
+],
+[
+1290,
+1292,
+"Al Malik Al Ashraf Saladin Khalil.png|pt:Axerafe Calil"
+],
+[
+1293,
+1293,
+"Maqamat of al-Hariri. Probably Al-Nasir Muhammad, Egypt 1334.jpg|pt:Anácir Maomé"
+],
+[
+1294,
+1295,
+"|pt:Quitebuga (sultão)"
+],
+[
+1296,
+1298,
+"|pt:Lajim"
+],
+[
+1299,
+1300,
+"Maqamat of al-Hariri. Probably Al-Nasir Muhammad, Egypt 1334.jpg|pt:Anácir Maomé"
+]
+]
+},
+"mar-do-norte": {
+"religiao": [
+[
+1018,
+1034,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1018,
+1034,
+"Império"
+]
+]
+},
+"marwanidas": {
+"religiao": [
+[
+1004,
+1009,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1004,
+1009,
+"Emirado"
+]
+]
+},
+"masovia": {
+"religiao": [
+[
+1139,
+1187,
+"Cristianismo católico"
+],
+[
+1202,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1139,
+1187,
+"Ducado"
+],
+[
+1202,
+1300,
+"Ducado"
+]
+]
+},
+"merinidas": {
+"religiao": [
+[
+1250,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1250,
+1300,
+"Sultanato"
+]
+],
+"lider": [
+[
+1269,
+1285,
+"Abu Yusuf Yaqub"
+],
+[
+1286,
+1300,
+"Abu Yaqub Yusuf"
+]
+],
+"titulo": [
+[
+1269,
+1300,
+"Sultão"
+]
+],
+"foto": [
+[
+1269,
+1285,
+"Des canons utilisés comme machines de siège par le sultan Abu Yaqub Yusuf lors du siège de Sijilmasa, Maroc en 1274, de 'Les Merveilles de la Science', publié vers 1870 (gravure).jpg|pt:Abu Iúçufe Iacube ibne Abdalaque"
+],
+[
+1286,
+1300,
+"|pt:Abu Iacube Iúçufe Anácer"
+]
+]
+},
+"milao": {
+"religiao": [
+[
+1097,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1097,
+1258,
+"Estado independente"
+],
+[
+1259,
+1300,
+"Senhorio"
+]
+],
+"lider": [
+[
+1300,
+1300,
+"Matteo I Visconti"
+]
+],
+"titulo": [
+[
+1300,
+1300,
+"Senhor"
+]
+],
+"foto": [
+[
+1300,
+1300,
+"Visconti, Matteo Magno.jpg|en:Matteo I Visconti"
+]
+]
+},
+"minsk": {
+"religiao": [
+[
+1101,
+1249,
+"Cristianismo ortodoxo"
+],
+[
+1260,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1101,
+1249,
+"Principado"
+],
+[
+1260,
+1300,
+"Principado"
+]
+]
+},
+"mongois": {
+"religiao": [
+[
+1231,
+1259,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1231,
+1259,
+"Império"
+]
+]
+},
+"morgannwg": {
+"religiao": [
+[
+1000,
+1055,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1055,
+"Reino"
+]
+]
+},
+"moscou": {
+"religiao": [
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1294,
+1300,
+"Principado"
+]
+],
+"lider": [
+[
+1294,
+1300,
+"Daniel"
+]
+],
+"titulo": [
+[
+1294,
+1300,
+"Príncipe"
+]
+]
+},
+"napoles": {
+"religiao": [
+[
+1282,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1282,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1285,
+1300,
+"Carlos II"
+]
+],
+"titulo": [
+[
+1285,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1285,
+1300,
+"Charles II of Naples.jpg|pt:Carlos II de Nápoles"
+]
+]
+},
+"napoles-ducado": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1034,
+1138,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Ducado"
+],
+[
+1034,
+1138,
+"Ducado"
+]
+]
+},
+"navarra": {
+"religiao": [
+[
+1000,
+1084,
+"Cristianismo católico"
+],
+[
+1134,
+1284,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1084,
+"Reino"
+],
+[
+1134,
+1284,
+"Reino"
+]
+],
+"lider": [
+[
+1162,
+1193,
+"Sancho VI, o Sábio"
+],
+[
+1194,
+1233,
+"Sancho VII, o Forte"
+],
+[
+1234,
+1252,
+"Teobaldo I"
+],
+[
+1253,
+1269,
+"Teobaldo II"
+],
+[
+1270,
+1273,
+"Henrique I"
+],
+[
+1274,
+1284,
+"Joana I"
+]
+],
+"titulo": [
+[
+1162,
+1273,
+"Rei"
+],
+[
+1274,
+1284,
+"Rainha"
+]
+],
+"foto": [
+[
+1234,
+1252,
+"Thibault IV Comte de Champagne.jpg|pt:Teobaldo I de Navarra"
+],
+[
+1253,
+1269,
+"Teobaldo II de Navarra.jpg|pt:Teobaldo II de Navarra"
+],
+[
+1270,
+1273,
+"Henry 01 Navarre.jpg|pt:Henrique I de Navarra"
+],
+[
+1274,
+1284,
+"JanaNavarra BNf.jpg|pt:Joana I de Navarra"
+]
+]
+},
+"negroponte": {
+"religiao": [
+[
+1206,
+1209,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1206,
+1209,
+"Senhorio"
+]
+]
+},
+"nekor": {
+"religiao": [
+[
+1000,
+1058,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1000,
+1058,
+"Emirado"
+]
+]
+},
+"nevers": {
+"religiao": [
+[
+1010,
+1271,
+"Cristianismo católico"
+],
+[
+1285,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1010,
+1271,
+"Condado"
+],
+[
+1285,
+1300,
+"Condado"
+]
+]
+},
+"niceia": {
+"religiao": [
+[
+1204,
+1260,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1204,
+1260,
+"Império"
+]
+]
+},
+"nijni": {
+"religiao": [
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1294,
+1300,
+"Principado"
+]
+]
+},
+"nordicos-menores": {},
+"normandia": {
+"religiao": [
+[
+1000,
+1071,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1071,
+"Ducado"
+]
+],
+"lider": [
+[
+1000,
+1025,
+"Ricardo II"
+],
+[
+1026,
+1026,
+"Ricardo III"
+],
+[
+1027,
+1034,
+"Roberto I"
+],
+[
+1035,
+1071,
+"Guilherme II, o Conquistador"
+]
+],
+"titulo": [
+[
+1000,
+1071,
+"Duque"
+]
+],
+"foto": [
+[
+1026,
+1026,
+"Richard trois statue in falaise.JPG|pt:Ricardo III da Normandia"
+],
+[
+1027,
+1034,
+"Robert magnificent statue in falaise.JPG|pt:Roberto I da Normandia"
+]
+]
+},
+"normandos-italia": {
+"religiao": [
+[
+1034,
+1138,
+"Cristianismo católico"
+]
+]
+},
+"noruega": {
+"religiao": [
+[
+1000,
+1029,
+"Religiões tradicionais"
+],
+[
+1030,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1014,
+"Érico Haakonsson"
+],
+[
+1015,
+1027,
+"Olavo II"
+],
+[
+1028,
+1028,
+"Haakon Ericsson"
+],
+[
+1030,
+1034,
+"Sueno Knutsson"
+],
+[
+1035,
+1045,
+"Magno I"
+],
+[
+1047,
+1065,
+"Haroldo III"
+],
+[
+1069,
+1092,
+"Olavo III"
+],
+[
+1095,
+1102,
+"Magno III"
+],
+[
+1123,
+1129,
+"Sigurdo I"
+],
+[
+1184,
+1201,
+"Sverre"
+],
+[
+1202,
+1203,
+"Haakon III"
+],
+[
+1204,
+1216,
+"Inge II"
+],
+[
+1217,
+1262,
+"Haakon IV"
+],
+[
+1263,
+1279,
+"Magno VI"
+],
+[
+1280,
+1298,
+"Érico II"
+],
+[
+1299,
+1300,
+"Haakon V"
+]
+],
+"titulo": [
+[
+1000,
+1014,
+"Jarl"
+],
+[
+1015,
+1027,
+"Rei"
+],
+[
+1028,
+1028,
+"Jarl"
+],
+[
+1030,
+1045,
+"Rei"
+],
+[
+1047,
+1065,
+"Rei"
+],
+[
+1069,
+1092,
+"Rei"
+],
+[
+1095,
+1102,
+"Rei"
+],
+[
+1123,
+1129,
+"Rei"
+],
+[
+1184,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1015,
+1027,
+"Olof Overselo.jpg|pt:Olavo II da Noruega"
+],
+[
+1028,
+1028,
+"Eirik og Håkon jarl.jpeg|en:Haakon Ericsson"
+],
+[
+1035,
+1045,
+"Magnus den gode mynt p.jpg|pt:Magno I da Noruega"
+],
+[
+1047,
+1065,
+"Harald III of Norway.jpg|pt:Haroldo III da Noruega"
+],
+[
+1069,
+1092,
+"Olav Kyrre mynt 1 (obverse).jpg|pt:Olavo III da Noruega"
+],
+[
+1095,
+1102,
+"Magnus Berrføtt 1.png|pt:Magno III da Noruega"
+],
+[
+1184,
+1201,
+"Sverre Sigurdsson (Nidaros Cathedral).jpg|pt:Sverre da Noruega"
+],
+[
+1202,
+1203,
+"|pt:Haakon III da Noruega"
+],
+[
+1204,
+1216,
+"|pt:Ingo II da Noruega"
+],
+[
+1217,
+1262,
+"Kong Haakon Haakonsson PI III 1.jpg|pt:Haakon IV da Noruega"
+],
+[
+1263,
+1279,
+"Magnus Haakonsson (Stavanger cathedral).jpg|pt:Magno VI da Noruega"
+],
+[
+1280,
+1298,
+"Eirik Magnusson.JPG|pt:Érico II da Noruega"
+],
+[
+1299,
+1300,
+"Haakon Magnusson (Stavanger cathedral).jpg|pt:Haakon V da Noruega"
+]
+]
+},
+"novgorod": {
+"religiao": [
+[
+1000,
+1055,
+"Cristianismo ortodoxo"
+],
+[
+1101,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1055,
+"Principado"
+],
+[
+1101,
+1135,
+"Principado"
+],
+[
+1136,
+1300,
+"República"
+]
+]
+},
+"opole": {
+"religiao": [
+[
+1177,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1177,
+1300,
+"Ducado"
+]
+]
+},
+"orange": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1260,
+1300,
+"Principado"
+]
+]
+},
+"osona": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1040,
+1110,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Condado"
+],
+[
+1040,
+1110,
+"Condado"
+]
+]
+},
+"pallars": {
+"religiao": [
+[
+1000,
+1014,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1014,
+"Condado"
+]
+]
+},
+"pallars-jussa": {
+"religiao": [
+[
+1040,
+1191,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1040,
+1191,
+"Condado"
+]
+]
+},
+"pallars-sobira": {
+"religiao": [
+[
+1040,
+1201,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1040,
+1201,
+"Condado"
+]
+]
+},
+"papa": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Estado papal (teocracia)"
+]
+],
+"lider": [
+[
+1000,
+1002,
+"Silvestre II"
+],
+[
+1003,
+1008,
+"João XVIII"
+],
+[
+1009,
+1011,
+"Sérgio IV"
+],
+[
+1012,
+1023,
+"Bento VIII"
+],
+[
+1024,
+1031,
+"João XIX"
+],
+[
+1032,
+1043,
+"Bento IX"
+],
+[
+1045,
+1045,
+"Gregório VI"
+],
+[
+1046,
+1046,
+"Clemente II"
+],
+[
+1047,
+1047,
+"Bento IX"
+],
+[
+1049,
+1053,
+"Leão IX"
+],
+[
+1055,
+1056,
+"Vítor II"
+],
+[
+1057,
+1057,
+"Estêvão IX"
+],
+[
+1058,
+1060,
+"Nicolau II"
+],
+[
+1061,
+1072,
+"Alexandre II"
+],
+[
+1073,
+1084,
+"Gregório VII"
+],
+[
+1086,
+1086,
+"Vítor III"
+],
+[
+1088,
+1098,
+"Urbano II"
+],
+[
+1099,
+1117,
+"Pascoal II"
+],
+[
+1118,
+1118,
+"Gelásio II"
+],
+[
+1119,
+1123,
+"Calisto II"
+],
+[
+1124,
+1129,
+"Honório II"
+],
+[
+1130,
+1142,
+"Inocêncio II"
+],
+[
+1143,
+1143,
+"Celestino II"
+],
+[
+1144,
+1144,
+"Lúcio II"
+],
+[
+1145,
+1152,
+"Eugênio III"
+],
+[
+1153,
+1153,
+"Anastácio IV"
+],
+[
+1154,
+1158,
+"Adriano IV"
+],
+[
+1159,
+1180,
+"Alexandre III"
+],
+[
+1181,
+1184,
+"Lúcio III"
+],
+[
+1185,
+1186,
+"Urbano III"
+],
+[
+1187,
+1190,
+"Clemente III"
+],
+[
+1191,
+1197,
+"Celestino III"
+],
+[
+1198,
+1215,
+"Inocêncio III"
+],
+[
+1216,
+1226,
+"Honório III"
+],
+[
+1227,
+1240,
+"Gregório IX"
+],
+[
+1243,
+1253,
+"Inocêncio IV"
+],
+[
+1254,
+1260,
+"Alexandre IV"
+],
+[
+1261,
+1263,
+"Urbano IV"
+],
+[
+1265,
+1267,
+"Clemente IV"
+],
+[
+1271,
+1275,
+"Gregório X"
+],
+[
+1276,
+1276,
+"João XXI"
+],
+[
+1277,
+1279,
+"Nicolau III"
+],
+[
+1281,
+1284,
+"Martinho IV"
+],
+[
+1285,
+1286,
+"Honório IV"
+],
+[
+1288,
+1291,
+"Nicolau IV"
+],
+[
+1294,
+1300,
+"Bonifácio VIII"
+]
+],
+"titulo": [
+[
+1000,
+1043,
+"Papa"
+],
+[
+1045,
+1047,
+"Papa"
+],
+[
+1049,
+1053,
+"Papa"
+],
+[
+1055,
+1084,
+"Papa"
+],
+[
+1086,
+1086,
+"Papa"
+],
+[
+1088,
+1240,
+"Papa"
+],
+[
+1243,
+1263,
+"Papa"
+],
+[
+1265,
+1267,
+"Papa"
+],
+[
+1271,
+1279,
+"Papa"
+],
+[
+1281,
+1286,
+"Papa"
+],
+[
+1288,
+1291,
+"Papa"
+],
+[
+1294,
+1300,
+"Papa"
+]
+],
+"foto": [
+[
+1000,
+1002,
+"Meister der Reichenauer Schule 002 (cropped).jpg|pt:Papa Silvestre II"
+],
+[
+1003,
+1008,
+"Pope John XVIII.jpg|pt:Papa João XVIII"
+],
+[
+1012,
+1023,
+"Benedykt VIII.jpg|pt:Papa Bento VIII"
+],
+[
+1032,
+1043,
+"Benedictus IX (Abbey of Saint Mary of Grottaferrata).png|pt:Papa Bento IX"
+],
+[
+1046,
+1046,
+"ClementeII.jpg|pt:Papa Clemente II"
+],
+[
+1047,
+1047,
+"Benedictus IX (Abbey of Saint Mary of Grottaferrata).png|pt:Papa Bento IX"
+],
+[
+1049,
+1053,
+"Leon IX.jpg|pt:Papa Leão IX"
+],
+[
+1055,
+1056,
+"Gebhard I Bischof von Eichstätt, als Victor II Papst.JPG|pt:Papa Vítor II"
+],
+[
+1061,
+1072,
+"Alessandro-ii-color.jpg|pt:Papa Alexandre II"
+],
+[
+1073,
+1084,
+"Gregorius (Vita Gregorii VII).jpg|pt:Papa Gregório VII"
+],
+[
+1088,
+1098,
+"Urbano II in consacrazione de l'altare del monastero di Cluny (detail).png|pt:Papa Urbano II"
+],
+[
+1099,
+1117,
+"Filip1Frr (cropped).jpg|pt:Papa Pascoal II"
+],
+[
+1118,
+1118,
+"GelasioII.gif|pt:Papa Gelásio II"
+],
+[
+1119,
+1123,
+"Calixtus II.jpg|pt:Papa Calisto II"
+],
+[
+1124,
+1129,
+"Pope honorius ii.jpg|pt:Papa Honório II"
+],
+[
+1130,
+1142,
+"Pope Innocent II – Santa Maria in Trastevere.jpg|pt:Papa Inocêncio II"
+],
+[
+1143,
+1143,
+"Papa Celestino II.png|pt:Papa Celestino II"
+],
+[
+1153,
+1153,
+"B Anastasius IV.jpg|pt:Papa Anastácio IV"
+],
+[
+1154,
+1158,
+"Adrian IV, servus servorum dei (cropped).png|pt:Papa Adriano IV"
+],
+[
+1159,
+1180,
+"B alexander III2 (cropped).jpg|pt:Papa Alexandre III"
+],
+[
+1187,
+1190,
+"SpeculumGrandmontis (Pope Clement III).jpg|pt:Papa Clemente III"
+],
+[
+1191,
+1197,
+"Coelestin III (cropped 2).png|pt:Papa Celestino III"
+],
+[
+1198,
+1215,
+"Pope Innocent III (Monastery of Subiaco).jpg|pt:Papa Inocêncio III"
+],
+[
+1227,
+1240,
+"Gregory IX.jpg|pt:Papa Gregório IX"
+],
+[
+1243,
+1253,
+"The Council of Lyons excommunicating Frederic II (cropped).png|pt:Papa Inocêncio IV"
+],
+[
+1254,
+1260,
+"B Alexander IV.jpg|pt:Papa Alexandre IV"
+],
+[
+1261,
+1263,
+"Taddeo di bartolo, s. tommaso d'aquino presenta la sua liturgia del corpus christi a urbano IV, 1403 ca. (cropped) (cropped).JPG|pt:Papa Urbano IV"
+],
+[
+1265,
+1267,
+"Tour Ferrande - Clément IV & Charles 1er de Sicile (cropped).JPG|pt:Papa Clemente IV"
+],
+[
+1271,
+1275,
+"Gregory X, Buffalmacco, Arezzo Cathedral.jpg|pt:Papa Gregório X"
+],
+[
+1276,
+1276,
+"Papa João XXI - Galeria dos Arcebispos de Braga.png|pt:Papa João XXI"
+],
+[
+1277,
+1279,
+"Scuola romana, affreschi del sancta sanctorum, 1280 ca., Niccolò III dona la chiesa ai ss. pietro e paolo 03 (cropped) (cropped).jpg|pt:Papa Nicolau III"
+],
+[
+1281,
+1284,
+"Louis9 Canonization (cropped).jpg|pt:Papa Martinho IV"
+],
+[
+1285,
+1286,
+"PopeOnorioIV.jpg|pt:Papa Honório IV"
+],
+[
+1288,
+1291,
+"Pope Nicholas-IV.jpg|pt:Papa Nicolau IV"
+],
+[
+1294,
+1300,
+"Giotto, bonifacio VIII proclama il giubileo del 1300, frammento 02.jpg|pt:Papa Bonifácio VIII"
+]
+]
+},
+"pechenegues": {
+"forma": [
+[
+1000,
+1054,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"pereiaslav": {
+"religiao": [
+[
+1056,
+1240,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1056,
+1240,
+"Principado"
+]
+]
+},
+"perigord": {
+"religiao": [
+[
+1206,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1206,
+1300,
+"Condado"
+]
+]
+},
+"pisa": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"República"
+]
+]
+},
+"plantageneta": {
+"religiao": [
+[
+1154,
+1209,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1154,
+1209,
+"Império"
+]
+]
+},
+"poitou": {
+"religiao": [
+[
+1206,
+1249,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1206,
+1249,
+"Condado"
+]
+]
+},
+"polabios": {
+"religiao": [
+[
+1000,
+1123,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1157,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"polonia": {
+"religiao": [
+[
+1000,
+1249,
+"Cristianismo católico"
+],
+[
+1279,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1024,
+"Ducado"
+],
+[
+1025,
+1030,
+"Reino"
+],
+[
+1031,
+1038,
+"Território em revolta"
+],
+[
+1039,
+1075,
+"Ducado"
+],
+[
+1076,
+1078,
+"Reino"
+],
+[
+1079,
+1137,
+"Ducado"
+],
+[
+1138,
+1249,
+"Estado independente"
+],
+[
+1279,
+1294,
+"Estado independente"
+],
+[
+1295,
+1295,
+"Reino"
+],
+[
+1296,
+1299,
+"Estado independente"
+],
+[
+1300,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1000,
+1024,
+"Boleslau I, o Bravo"
+],
+[
+1025,
+1030,
+"Miecislau II"
+],
+[
+1040,
+1057,
+"Casimiro I, o Restaurador"
+],
+[
+1058,
+1078,
+"Boleslau II, o Generoso"
+],
+[
+1079,
+1101,
+"Ladislau I Herman"
+],
+[
+1107,
+1137,
+"Boleslau III, Boca-Torta"
+],
+[
+1243,
+1249,
+"Boleslau V, o Casto"
+],
+[
+1279,
+1287,
+"Leszek II, o Negro"
+],
+[
+1289,
+1289,
+"Henrique IV, o Probo"
+],
+[
+1290,
+1290,
+"Przemysł II"
+],
+[
+1291,
+1294,
+"Venceslau II"
+],
+[
+1295,
+1295,
+"Przemysł II"
+],
+[
+1296,
+1300,
+"Venceslau II"
+]
+],
+"titulo": [
+[
+1000,
+1024,
+"Duque"
+],
+[
+1025,
+1030,
+"Rei"
+],
+[
+1040,
+1075,
+"Duque"
+],
+[
+1076,
+1078,
+"Rei"
+],
+[
+1079,
+1101,
+"Duque"
+],
+[
+1107,
+1137,
+"Duque"
+],
+[
+1243,
+1249,
+"Grão-duque"
+],
+[
+1279,
+1287,
+"Grão-duque"
+],
+[
+1289,
+1294,
+"Grão-duque"
+],
+[
+1295,
+1295,
+"Rei"
+],
+[
+1296,
+1299,
+"Grão-duque"
+],
+[
+1300,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1243,
+1249,
+"Boleslaw V Wstydliwy (275084).jpg|pt:Boleslau V"
+],
+[
+1290,
+1290,
+"Przemysl II (76843358) (cropped).jpg|pt:Premislau II da Polônia"
+],
+[
+1291,
+1294,
+"Vaclav2 trun.jpg|pt:Venceslau II da Boêmia"
+],
+[
+1295,
+1295,
+"Przemysl II (76843358) (cropped).jpg|pt:Premislau II da Polônia"
+],
+[
+1296,
+1300,
+"Vaclav2 trun.jpg|pt:Venceslau II da Boêmia"
+]
+]
+},
+"polotsk": {
+"religiao": [
+[
+1056,
+1110,
+"Cristianismo ortodoxo"
+],
+[
+1202,
+1249,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1056,
+1110,
+"Principado"
+],
+[
+1202,
+1249,
+"Principado"
+]
+]
+},
+"pomerania": {
+"religiao": [
+[
+1139,
+1187,
+"Cristianismo católico"
+],
+[
+1236,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1139,
+1187,
+"Ducado"
+],
+[
+1236,
+1300,
+"Ducado"
+]
+]
+},
+"portugal": {
+"religiao": [
+[
+1139,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1139,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1139,
+1184,
+"Afonso I"
+],
+[
+1185,
+1210,
+"Sancho I"
+],
+[
+1211,
+1222,
+"Afonso II"
+],
+[
+1223,
+1246,
+"Sancho II"
+],
+[
+1248,
+1278,
+"Afonso III"
+],
+[
+1279,
+1300,
+"Dinis"
+]
+],
+"titulo": [
+[
+1139,
+1246,
+"Rei"
+],
+[
+1248,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1139,
+1184,
+"D. Afonso Henriques - The Portuguese Genealogy (Genealogia dos Reis de Portugal).png|pt:Afonso Henriques"
+],
+[
+1185,
+1210,
+"SanchoI-P.jpg|pt:Sancho I de Portugal"
+],
+[
+1211,
+1222,
+"AfonsoII-P.jpg|pt:Afonso II de Portugal"
+],
+[
+1223,
+1246,
+"SanchoII-P.jpg|pt:Sancho II de Portugal"
+],
+[
+1248,
+1278,
+"EstatuaDAfonsoIIIFaro.JPG|pt:Afonso III de Portugal"
+],
+[
+1279,
+1300,
+"Dinis-P.jpg|pt:Dinis I de Portugal"
+]
+]
+},
+"portugal-condado": {
+"religiao": [
+[
+1035,
+1039,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1035,
+1039,
+"Condado"
+]
+],
+"lider": [
+[
+1035,
+1039,
+"Mendo Nunes"
+]
+],
+"titulo": [
+[
+1035,
+1039,
+"Conde"
+]
+],
+"foto": [
+[
+1035,
+1039,
+"|pt:Mendo Nunes"
+]
+]
+},
+"powys": {
+"religiao": [
+[
+1000,
+1039,
+"Cristianismo católico"
+],
+[
+1085,
+1093,
+"Cristianismo católico"
+],
+[
+1099,
+1168,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1039,
+"Reino"
+],
+[
+1085,
+1093,
+"Reino"
+],
+[
+1099,
+1168,
+"Reino"
+]
+]
+},
+"powys-fadog": {
+"religiao": [
+[
+1169,
+1215,
+"Cristianismo católico"
+]
+]
+},
+"powys-wenwynwyn": {
+"religiao": [
+[
+1169,
+1209,
+"Cristianismo católico"
+]
+]
+},
+"prussianos": {
+"religiao": [
+[
+1000,
+1229,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1229,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"pskov": {
+"religiao": [
+[
+1285,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1285,
+1300,
+"República"
+]
+]
+},
+"raciborz": {
+"religiao": [
+[
+1285,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1285,
+1300,
+"Ducado"
+]
+]
+},
+"riaza": {
+"religiao": [
+[
+1094,
+1293,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1094,
+1293,
+"Principado"
+]
+],
+"lider": [
+[
+1129,
+1142,
+"Sviatoslav"
+],
+[
+1143,
+1144,
+"Rostislav"
+],
+[
+1145,
+1177,
+"Gleb I"
+],
+[
+1180,
+1206,
+"Romano I"
+],
+[
+1212,
+1216,
+"Romano II"
+],
+[
+1217,
+1217,
+"Gleb II"
+],
+[
+1218,
+1234,
+"Ingvar I"
+],
+[
+1235,
+1236,
+"Iúri"
+],
+[
+1252,
+1257,
+"Olegue, o Ruivo"
+],
+[
+1258,
+1269,
+"Romano III"
+],
+[
+1270,
+1293,
+"Fiódor I"
+]
+],
+"titulo": [
+[
+1129,
+1177,
+"Príncipe"
+],
+[
+1180,
+1206,
+"Príncipe"
+],
+[
+1212,
+1236,
+"Príncipe"
+],
+[
+1252,
+1293,
+"Príncipe"
+]
+]
+},
+"rodes": {
+"forma": [
+[
+1206,
+1249,
+"Senhorio"
+]
+]
+},
+"rossilhao": {
+"religiao": [
+[
+1000,
+1171,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1171,
+"Condado"
+]
+],
+"lider": [
+[
+1000,
+1013,
+"Guislaberto I"
+],
+[
+1014,
+1073,
+"Gausfredo II"
+],
+[
+1074,
+1101,
+"Guislaberto II"
+],
+[
+1102,
+1112,
+"Girardo I"
+],
+[
+1113,
+1163,
+"Gausfredo III"
+],
+[
+1164,
+1171,
+"Girardo II"
+]
+],
+"titulo": [
+[
+1000,
+1171,
+"Conde"
+]
+],
+"foto": [
+[
+1014,
+1073,
+"|en:Gausfred II of Roussillon"
+],
+[
+1113,
+1163,
+"Gausfred III of Roussillon.jpg|en:Gausfred III of Roussillon"
+]
+]
+},
+"rostov": {
+"religiao": [
+[
+1054,
+1156,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1054,
+1156,
+"Estado independente"
+]
+]
+},
+"rouergue": {
+"religiao": [
+[
+1000,
+1065,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1065,
+"Condado"
+]
+]
+},
+"rum": {
+"religiao": [
+[
+1077,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1077,
+1300,
+"Sultanato"
+]
+]
+},
+"rus": {
+"religiao": [
+[
+1000,
+1138,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1138,
+"Grão-principado"
+]
+]
+},
+"rus-nordeste": {
+"religiao": [
+[
+1236,
+1249,
+"Cristianismo ortodoxo"
+],
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1236,
+1249,
+"Principado"
+],
+[
+1294,
+1300,
+"Principado"
+]
+]
+},
+"saboia": {
+"religiao": [
+[
+1032,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1032,
+1300,
+"Condado"
+]
+],
+"lider": [
+[
+1032,
+1047,
+"Humberto I"
+],
+[
+1048,
+1050,
+"Amadeu I"
+],
+[
+1051,
+1059,
+"Otão"
+],
+[
+1060,
+1077,
+"Pedro I"
+],
+[
+1078,
+1079,
+"Amadeu II"
+],
+[
+1080,
+1102,
+"Humberto II"
+],
+[
+1103,
+1147,
+"Amadeu III"
+],
+[
+1148,
+1188,
+"Humberto III"
+],
+[
+1189,
+1232,
+"Tomás I"
+],
+[
+1233,
+1252,
+"Amadeu IV"
+],
+[
+1253,
+1262,
+"Bonifácio"
+],
+[
+1263,
+1267,
+"Pedro II"
+],
+[
+1268,
+1284,
+"Filipe I"
+],
+[
+1285,
+1300,
+"Amadeu V"
+]
+],
+"titulo": [
+[
+1032,
+1300,
+"Conde"
+]
+],
+"foto": [
+[
+1032,
+1047,
+"Umberto Biancamano di Savoia.jpg|pt:Humberto I de Saboia"
+],
+[
+1048,
+1050,
+"Amedeo I di Savoia.jpg|pt:Amadeu I de Saboia"
+],
+[
+1060,
+1077,
+"|pt:Pedro I de Saboia"
+],
+[
+1080,
+1102,
+"Umberto II conte di Savoia.jpg|pt:Humberto II de Saboia"
+],
+[
+1148,
+1188,
+"Ritratto di Umberto III il beato - Google Art Project.jpg|pt:Humberto III, Conde de Saboia"
+],
+[
+1189,
+1232,
+"Portrait of Tommaso I Savoy.PNG|pt:Tomás I de Saboia"
+],
+[
+1233,
+1252,
+"Amedeo IV di Savoia.jpg|pt:Amadeu IV de Saboia"
+],
+[
+1253,
+1262,
+"Conte Bonifacio di Savoia.PNG|pt:Bonifácio de Saboia"
+],
+[
+1285,
+1300,
+"Amédée V, compte de Savoie et Sybille de Baugé.tif|pt:Amadeu V de Saboia"
+]
+],
+"bandeira": [
+[
+1092,
+1300,
+"h:it_sav"
+]
+]
+},
+"salerno": {
+"religiao": [
+[
+1000,
+1058,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1076,
+"Principado"
+]
+]
+},
+"samis": {
+"religiao": [
+[
+1000,
+1300,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"sandomierz": {
+"religiao": [
+[
+1139,
+1168,
+"Cristianismo católico"
+],
+[
+1177,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1139,
+1168,
+"Ducado"
+],
+[
+1177,
+1300,
+"Ducado"
+]
+]
+},
+"seljucidas": {
+"religiao": [
+[
+1046,
+1151,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1046,
+1151,
+"Império"
+]
+]
+},
+"servia": {
+"religiao": [
+[
+1217,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1217,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1243,
+1275,
+"Estêvão Uroš I"
+],
+[
+1276,
+1281,
+"Estêvão Dragutin"
+],
+[
+1282,
+1300,
+"Estêvão Milutin"
+]
+],
+"titulo": [
+[
+1243,
+1300,
+"Rei"
+]
+]
+},
+"servia-gp": {
+"religiao": [
+[
+1010,
+1055,
+"Cristianismo ortodoxo"
+],
+[
+1094,
+1219,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1010,
+1055,
+"Grão-principado"
+],
+[
+1094,
+1219,
+"Grão-principado"
+]
+]
+},
+"siberianos": {
+"religiao": [
+[
+1236,
+1300,
+"Religiões tradicionais"
+]
+],
+"forma": [
+[
+1236,
+1300,
+"Povos indígenas e chefias locais"
+]
+]
+},
+"sicilia": {
+"religiao": [
+[
+1130,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1130,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1130,
+1153,
+"Rogério II"
+],
+[
+1154,
+1165,
+"Guilherme I, o Mau"
+],
+[
+1166,
+1188,
+"Guilherme II, o Bom"
+],
+[
+1258,
+1265,
+"Manfredo"
+],
+[
+1282,
+1284,
+"Pedro I (III de Aragão)"
+],
+[
+1285,
+1294,
+"Jaime II"
+],
+[
+1295,
+1300,
+"Frederico III"
+]
+],
+"titulo": [
+[
+1130,
+1188,
+"Rei"
+],
+[
+1258,
+1265,
+"Rei"
+],
+[
+1282,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1130,
+1153,
+"Martorana RogerII2008.jpg|pt:Rogério II da Sicília"
+],
+[
+1258,
+1265,
+"Manfred Crowned.png|pt:Manfredo da Sicília"
+],
+[
+1282,
+1284,
+"Pedro III de Aragón.jpg|pt:Pedro III de Aragão"
+],
+[
+1285,
+1294,
+"Jurament dels Privilegis de Jaume II de Mallorca davat de Jaume I el Conqueridor.jpg|pt:Jaime II de Maiorca"
+]
+]
+},
+"sicilia-emirado": {
+"religiao": [
+[
+1000,
+1071,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1000,
+1090,
+"Emirado"
+]
+]
+},
+"silesia": {
+"religiao": [
+[
+1139,
+1146,
+"Cristianismo católico"
+],
+[
+1169,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1139,
+1146,
+"Ducado"
+],
+[
+1169,
+1300,
+"Ducado"
+]
+]
+},
+"sirmia": {
+"religiao": [
+[
+1285,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1285,
+1300,
+"Reino"
+]
+]
+},
+"smolensk": {
+"religiao": [
+[
+1056,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1056,
+1124,
+"Estado independente"
+],
+[
+1125,
+1300,
+"Principado"
+]
+]
+},
+"sri": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Império"
+]
+]
+},
+"strathclyde": {
+"religiao": [
+[
+1000,
+1033,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1033,
+"Reino"
+]
+]
+},
+"suecia": {
+"religiao": [
+[
+1087,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1196,
+1207,
+"Suérquero II"
+],
+[
+1208,
+1215,
+"Érico X"
+],
+[
+1216,
+1221,
+"João I"
+],
+[
+1222,
+1228,
+"Érico XI"
+],
+[
+1229,
+1233,
+"Canuto II"
+],
+[
+1234,
+1249,
+"Érico XI"
+],
+[
+1250,
+1274,
+"Valdemar"
+],
+[
+1275,
+1289,
+"Magno III"
+],
+[
+1290,
+1300,
+"Birger"
+]
+],
+"titulo": [
+[
+1196,
+1300,
+"Rei"
+]
+],
+"foto": [
+[
+1208,
+1215,
+"Erik-knutsson.gif|pt:Érico X da Suécia"
+],
+[
+1216,
+1221,
+"|pt:João I da Suécia"
+],
+[
+1222,
+1228,
+"Eric Lisper-Halter of Sweden at Vinköl.jpg|pt:Érico XI da Suécia"
+],
+[
+1229,
+1233,
+"|pt:Canuto II da Suécia"
+],
+[
+1234,
+1249,
+"Eric Lisper-Halter of Sweden at Vinköl.jpg|pt:Érico XI da Suécia"
+],
+[
+1250,
+1274,
+"Waldemar of Sweden (1240s) bust 2009 Skara (2).jpg|pt:Valdemar da Suécia"
+],
+[
+1275,
+1289,
+"Magnus III Barnlock of Sweden as Duke bust 2009 Skara (2).jpg|pt:Magno III da Suécia"
+],
+[
+1290,
+1300,
+"Birger of Sweden (1280) c 1322.jpg|pt:Birger da Suécia"
+]
+]
+},
+"suica": {
+"religiao": [
+[
+1291,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1291,
+1300,
+"Confederação"
+]
+]
+},
+"sul-italia-bizantino": {},
+"t-albarracin": {
+"religiao": [
+[
+1015,
+1103,
+"Islã sunita"
+]
+]
+},
+"t-algeciras": {
+"religiao": [
+[
+1028,
+1054,
+"Islã sunita"
+]
+]
+},
+"t-almeria": {
+"religiao": [
+[
+1015,
+1039,
+"Islã sunita"
+],
+[
+1046,
+1090,
+"Islã sunita"
+]
+]
+},
+"t-alpuente": {
+"religiao": [
+[
+1010,
+1105,
+"Islã sunita"
+]
+]
+},
+"t-arcos": {
+"religiao": [
+[
+1015,
+1068,
+"Islã sunita"
+]
+]
+},
+"t-badajoz": {
+"religiao": [
+[
+1009,
+1093,
+"Islã sunita"
+],
+[
+1147,
+1151,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1009,
+1093,
+"Estado independente"
+],
+[
+1147,
+1149,
+"Estado independente"
+]
+]
+},
+"t-carmona": {
+"religiao": [
+[
+1015,
+1066,
+"Islã sunita"
+],
+[
+1145,
+1151,
+"Islã sunita"
+]
+]
+},
+"t-ceuta": {
+"religiao": [
+[
+1066,
+1084,
+"Islã sunita"
+]
+]
+},
+"t-cordova": {
+"religiao": [
+[
+1034,
+1069,
+"Islã sunita"
+],
+[
+1145,
+1151,
+"Islã sunita"
+]
+]
+},
+"t-denia": {
+"religiao": [
+[
+1010,
+1075,
+"Islã sunita"
+],
+[
+1147,
+1151,
+"Islã sunita"
+],
+[
+1236,
+1249,
+"Islã sunita"
+]
+]
+},
+"t-faro": {
+"religiao": [
+[
+1018,
+1050,
+"Islã sunita"
+]
+]
+},
+"t-granada": {
+"religiao": [
+[
+1013,
+1089,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1013,
+1089,
+"Estado independente"
+]
+]
+},
+"t-huelva": {
+"religiao": [
+[
+1015,
+1051,
+"Islã sunita"
+]
+]
+},
+"t-moron": {
+"religiao": [
+[
+1015,
+1065,
+"Islã sunita"
+]
+]
+},
+"t-murcia": {
+"religiao": [
+[
+1011,
+1033,
+"Islã sunita"
+],
+[
+1066,
+1084,
+"Islã sunita"
+],
+[
+1147,
+1176,
+"Islã sunita"
+],
+[
+1228,
+1249,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1228,
+1242,
+"Estado independente"
+],
+[
+1243,
+1249,
+"Reino"
+]
+]
+},
+"t-niebla": {
+"religiao": [
+[
+1015,
+1017,
+"Islã sunita"
+],
+[
+1028,
+1052,
+"Islã sunita"
+],
+[
+1147,
+1151,
+"Islã sunita"
+],
+[
+1236,
+1249,
+"Islã sunita"
+]
+]
+},
+"t-ronda": {
+"religiao": [
+[
+1040,
+1065,
+"Islã sunita"
+]
+]
+},
+"t-saragoca": {
+"religiao": [
+[
+1015,
+1109,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1015,
+1109,
+"Estado independente"
+]
+]
+},
+"t-sevilha": {
+"religiao": [
+[
+1028,
+1090,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1031,
+1090,
+"Estado independente"
+]
+]
+},
+"t-silves": {
+"religiao": [
+[
+1040,
+1062,
+"Islã sunita"
+],
+[
+1147,
+1151,
+"Islã sunita"
+]
+]
+},
+"t-tejada": {
+"religiao": [
+[
+1147,
+1151,
+"Islã sunita"
+]
+]
+},
+"t-toledo": {
+"religiao": [
+[
+1010,
+1084,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1018,
+1084,
+"Estado independente"
+]
+]
+},
+"t-tortosa": {
+"religiao": [
+[
+1010,
+1065,
+"Islã sunita"
+],
+[
+1085,
+1098,
+"Islã sunita"
+]
+]
+},
+"t-valencia": {
+"religiao": [
+[
+1010,
+1065,
+"Islã sunita"
+],
+[
+1076,
+1093,
+"Islã sunita"
+],
+[
+1094,
+1101,
+"Cristianismo católico"
+],
+[
+1147,
+1171,
+"Islã sunita"
+],
+[
+1229,
+1240,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1010,
+1063,
+"Estado independente"
+],
+[
+1076,
+1085,
+"Estado independente"
+],
+[
+1086,
+1091,
+"Estado vassalo"
+],
+[
+1092,
+1101,
+"Estado independente"
+],
+[
+1147,
+1171,
+"Estado independente"
+],
+[
+1229,
+1237,
+"Estado independente"
+]
+]
+},
+"taifas": {
+"religiao": [
+[
+1031,
+1033,
+"Islã sunita"
+]
+]
+},
+"tessalia": {
+"religiao": [
+[
+1272,
+1300,
+"Cristianismo ortodoxo"
+]
+]
+},
+"tessalonica": {
+"religiao": [
+[
+1204,
+1226,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1204,
+1226,
+"Reino"
+]
+]
+},
+"tessalonica-imperio": {
+"religiao": [
+[
+1224,
+1226,
+"Cristianismo ortodoxo"
+],
+[
+1236,
+1245,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1224,
+1226,
+"Império"
+],
+[
+1236,
+1241,
+"Império"
+],
+[
+1242,
+1245,
+"Despotado"
+]
+]
+},
+"teutonicos": {
+"religiao": [
+[
+1230,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1230,
+1300,
+"Estado de ordem militar religiosa"
+]
+],
+"lider": [
+[
+1256,
+1272,
+"Anno von Sangershausen"
+],
+[
+1273,
+1281,
+"Hartmann von Heldrungen"
+],
+[
+1283,
+1289,
+"Burchard von Schwanden"
+],
+[
+1290,
+1296,
+"Konrad von Feuchtwangen"
+],
+[
+1297,
+1300,
+"Gottfried von Hohenlohe"
+]
+],
+"titulo": [
+[
+1256,
+1281,
+"Grão-mestre"
+],
+[
+1283,
+1300,
+"Grão-mestre"
+]
+],
+"foto": [
+[
+1256,
+1272,
+"AnnovonSangerhausen.jpg|en:Anno von Sangershausen"
+],
+[
+1273,
+1281,
+"|en:Hartmann von Heldrungen"
+],
+[
+1283,
+1289,
+"BurchardusdeSchwenden.jpg|en:Burchard von Schwanden"
+],
+[
+1290,
+1296,
+"KonradvonFeuchtwangen.jpg|pt:Konrad von Feuchtwangen"
+],
+[
+1297,
+1300,
+"GottfriedvonHohenlohe.jpg|pt:Gottfried von Hohenlohe"
+]
+]
+},
+"toulouse": {
+"religiao": [
+[
+1000,
+1270,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1270,
+"Condado"
+]
+]
+},
+"touraine": {
+"religiao": [
+[
+1206,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1206,
+1300,
+"Condado"
+]
+]
+},
+"trebizonda": {
+"religiao": [
+[
+1204,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1204,
+1300,
+"Império"
+]
+],
+"lider": [
+[
+1204,
+1221,
+"Aleixo I"
+],
+[
+1222,
+1234,
+"Andrônico I"
+],
+[
+1235,
+1236,
+"João I"
+],
+[
+1238,
+1262,
+"Manuel I"
+],
+[
+1263,
+1265,
+"Andrônico II"
+],
+[
+1266,
+1279,
+"Jorge"
+],
+[
+1280,
+1296,
+"João II"
+],
+[
+1297,
+1300,
+"Aleixo II"
+]
+],
+"titulo": [
+[
+1204,
+1236,
+"Imperador"
+],
+[
+1238,
+1300,
+"Imperador"
+]
+],
+"foto": [
+[
+1204,
+1221,
+"Byzantium1204.png|pt:Aleixo I de Trebizonda"
+],
+[
+1235,
+1236,
+"Byzantium1204.png|pt:João I de Trebizonda"
+],
+[
+1238,
+1262,
+"Manuel I Megas Komnenos.png|pt:Manuel I de Trebizonda"
+],
+[
+1263,
+1265,
+"|pt:Andrônico II de Trebizonda"
+],
+[
+1266,
+1279,
+"George of Trebizond.png|pt:Jorge I de Trebizonda"
+],
+[
+1280,
+1296,
+"Ioannis II of Trepizont.JPG|pt:João II de Trebizonda"
+],
+[
+1297,
+1300,
+"Alexios II of Trebizond cropped.png|pt:Aleixo II de Trebizonda"
+]
+]
+},
+"tripoli": {
+"religiao": [
+[
+1109,
+1288,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1109,
+1288,
+"Condado"
+]
+]
+},
+"turim": {
+"religiao": [
+[
+1000,
+1091,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1091,
+"Estado independente"
+]
+]
+},
+"turov": {
+"religiao": [
+[
+1188,
+1240,
+"Cristianismo ortodoxo"
+],
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1188,
+1240,
+"Principado"
+],
+[
+1294,
+1300,
+"Principado"
+]
+]
+},
+"tver": {
+"religiao": [
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1294,
+1300,
+"Principado"
+]
+]
+},
+"ucailidas": {
+"religiao": [
+[
+1010,
+1075,
+"Islã xiita"
+]
+],
+"forma": [
+[
+1010,
+1075,
+"Emirado"
+]
+]
+},
+"urgel": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo católico"
+],
+[
+1040,
+1235,
+"Cristianismo católico"
+],
+[
+1279,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Condado"
+],
+[
+1040,
+1235,
+"Condado"
+],
+[
+1279,
+1300,
+"Condado"
+]
+]
+},
+"valaquia": {
+"religiao": [
+[
+1294,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1017,
+"Estado independente"
+],
+[
+1019,
+1065,
+"Estado independente"
+],
+[
+1294,
+1300,
+"Estado independente"
+]
+]
+},
+"vaspuracania": {
+"religiao": [
+[
+1000,
+1027,
+"Cristianismo ortodoxo oriental"
+]
+],
+"forma": [
+[
+1000,
+1027,
+"Reino"
+]
+]
+},
+"venaissino": {
+"religiao": [
+[
+1272,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1272,
+1300,
+"Condado"
+]
+]
+},
+"veneza": {
+"religiao": [
+[
+1000,
+1300,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1300,
+"República"
+]
+],
+"lider": [
+[
+1000,
+1008,
+"Pietro Orseolo II"
+],
+[
+1009,
+1025,
+"Otto Orseolo"
+],
+[
+1026,
+1029,
+"Pietro Barbolano"
+],
+[
+1032,
+1040,
+"Domenico Flabanico"
+],
+[
+1041,
+1070,
+"Domenico Contarini I"
+],
+[
+1071,
+1083,
+"Domenico Selvo"
+],
+[
+1084,
+1094,
+"Vitale Faliero"
+],
+[
+1095,
+1101,
+"Vitale Michiel I"
+],
+[
+1102,
+1116,
+"Ordelafo Faliero"
+],
+[
+1117,
+1129,
+"Domenico Michiel"
+],
+[
+1130,
+1147,
+"Pietro Polani"
+],
+[
+1148,
+1155,
+"Domenico Morosini"
+],
+[
+1156,
+1171,
+"Vitale Michiel II"
+],
+[
+1172,
+1177,
+"Sebastiano Ziani"
+],
+[
+1178,
+1191,
+"Orio Mastropiero"
+],
+[
+1192,
+1204,
+"Enrico Dandolo"
+],
+[
+1205,
+1228,
+"Pietro Ziani"
+],
+[
+1229,
+1248,
+"Jacopo Tiepolo"
+],
+[
+1249,
+1252,
+"Marino Morosini"
+],
+[
+1253,
+1267,
+"Reniero Zeno"
+],
+[
+1268,
+1274,
+"Lorenzo Tiepolo"
+],
+[
+1275,
+1279,
+"Jacopo Contarini"
+],
+[
+1280,
+1288,
+"Giovanni Dandolo"
+],
+[
+1289,
+1300,
+"Pietro Gradenigo"
+]
+],
+"titulo": [
+[
+1032,
+1300,
+"Doge"
+]
+],
+"foto": [
+[
+1000,
+1008,
+"Bust of Pietro Orseolo II. Panteon Veneto; Istituto Veneto di Scienze, Lettere ed Arti.jpg|pt:Pietro II Orseolo"
+],
+[
+1009,
+1025,
+"Domenico tintoretto, ritratto dei dogi pietro orseolo II e ottone orseolo (cropped).JPG|en:Otto Orseolo"
+],
+[
+1026,
+1029,
+"Pietro Barbolano.jpg|en:Pietro Barbolano"
+],
+[
+1032,
+1040,
+"Doge Domenico Flabanico.png|en:Domenico Flabanico"
+],
+[
+1102,
+1116,
+"Doge Ordelaffo Falier, pala d'oro, Venezia.jpg|en:Ordelafo Faliero"
+],
+[
+1117,
+1129,
+"Domenico Michiel, Doge of Venice.jpg|en:Domenico Michiel"
+],
+[
+1130,
+1147,
+"36 Pietro Polani.jpg|en:Pietro Polani"
+],
+[
+1148,
+1155,
+"|en:Domenico Morosini"
+],
+[
+1172,
+1177,
+"39 Sebastiano Ziani.jpg|pt:Sebastiano Ziani"
+],
+[
+1178,
+1191,
+"40 Orio Mastro Pietro.jpg|en:Orio Mastropiero"
+],
+[
+1192,
+1204,
+"EnricoDandolo.jpg|pt:Enrico Dandolo"
+],
+[
+1205,
+1228,
+"Pietro Ziani murale.jpg|pt:Pietro Ziani (doge)"
+],
+[
+1229,
+1248,
+"Tintoretto Giacomo Tiepolo.jpg|en:Jacopo Tiepolo"
+],
+[
+1249,
+1252,
+"Frari (Venice) - Chapter Room - Doge Marino Morosini by Palma il Giovane.jpg|en:Marino Morosini"
+],
+[
+1253,
+1267,
+"Renier Zen, Doge of the Republic of Venice.jpg|en:Reniero Zeno"
+],
+[
+1275,
+1279,
+"Doge Jacopo Contarini portrait.JPG|en:Jacopo Contarini"
+],
+[
+1289,
+1300,
+"Pietro Gradenigo.png|en:Pietro Gradenigo"
+]
+],
+"bandeira": [
+[
+1200,
+1300,
+"h:venice"
+]
+]
+},
+"vermandois": {
+"religiao": [
+[
+1000,
+1168,
+"Cristianismo católico"
+],
+[
+1188,
+1215,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1168,
+"Condado"
+],
+[
+1188,
+1215,
+"Condado"
+]
+]
+},
+"vexin": {
+"religiao": [
+[
+1000,
+1084,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1000,
+1084,
+"Condado"
+]
+]
+},
+"vikings": {},
+"vitebsk": {
+"religiao": [
+[
+1111,
+1187,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1111,
+1187,
+"Principado"
+]
+]
+},
+"vladimir": {
+"religiao": [
+[
+1157,
+1300,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1157,
+1300,
+"Grão-principado"
+]
+],
+"lider": [
+[
+1157,
+1173,
+"André Bogoliubski"
+],
+[
+1176,
+1211,
+"Vsevolod III"
+],
+[
+1212,
+1215,
+"Iuri II"
+],
+[
+1216,
+1217,
+"Constantino"
+],
+[
+1218,
+1237,
+"Iuri II"
+]
+],
+"titulo": [
+[
+1157,
+1173,
+"Grão-príncipe"
+],
+[
+1176,
+1237,
+"Grão-príncipe"
+]
+],
+"foto": [
+[
+1176,
+1211,
+"Всеволод III Большое гнездо с сыновьями.jpg|pt:Usevolodo III de Vladimir"
+]
+]
+},
+"volinia": {
+"religiao": [
+[
+1000,
+1017,
+"Cristianismo ortodoxo"
+],
+[
+1031,
+1033,
+"Cristianismo ortodoxo"
+],
+[
+1056,
+1201,
+"Cristianismo ortodoxo"
+]
+],
+"forma": [
+[
+1000,
+1017,
+"Estado independente"
+],
+[
+1031,
+1033,
+"Estado independente"
+],
+[
+1056,
+1084,
+"Estado independente"
+],
+[
+1085,
+1201,
+"Principado"
+]
+]
+},
+"wittelsbach": {
+"religiao": [
+[
+1260,
+1300,
+"Cristianismo católico"
+]
+]
+},
+"wroclaw": {
+"religiao": [
+[
+1169,
+1201,
+"Cristianismo católico"
+]
+],
+"forma": [
+[
+1169,
+1201,
+"Ducado"
+]
+]
+},
+"zenguidas": {
+"religiao": [
+[
+1139,
+1259,
+"Islã sunita"
+]
+]
+},
+"zianidas": {
+"religiao": [
+[
+1235,
+1300,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1235,
+1300,
+"Reino"
+]
+],
+"lider": [
+[
+1236,
+1282,
+"Iaguemorácene"
+],
+[
+1283,
+1300,
+"Abu Saíde Otomão I"
+]
+],
+"titulo": [
+[
+1236,
+1300,
+"Sultão"
+]
+]
+},
+"ziridas": {
+"religiao": [
+[
+1056,
+1151,
+"Islã sunita"
+]
+],
+"forma": [
+[
+1000,
+1013,
+"Reino"
+],
+[
+1056,
+1151,
+"Reino"
+]
+]
+}
+}

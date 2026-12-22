@@ -4,7 +4,7 @@
   "name": "Alexandre, o Grande: campanha na Ásia",
   "y0": -334,
   "y1": -323,
-  "w": "en:Alexander the Great",
+  "w": "pt:Alexandre, o Grande",
   "c": "#8A6A1F",
   "src": "en:Alexander the Great (travessia em 334 a.C.; Isso 333; Tiro 332; Gaugamela 331; Persépolis 330; Hidaspes 326; morte em Babilônia 323)",
   "p": [
@@ -141,7 +141,7 @@
   "name": "Aníbal, dos Alpes a Canas",
   "y0": -218,
   "y1": -216,
-  "w": "en:Hannibal",
+  "w": "pt:Aníbal",
   "c": "#7A4A2B",
   "src": "en:Hannibal e en:Second Punic War (Sagunto em 218 a.C.; travessia dos Alpes no outono de 218; Ticino e Trébia em 218; Trasimeno em 217; Canas em 216; o passo exato dos Alpes é disputado, por isso só há pontos de desenho)",
   "p": [
@@ -209,7 +209,7 @@
   "name": "Xuanzang, da China à Índia",
   "y0": 629,
   "y1": 645,
-  "w": "en:Xuanzang",
+  "w": "pt:Xuanzang",
   "c": "#B5852B",
   "src": "en:Xuanzang (partida de Chang'an por volta de 629, ou 627 em outras versões; Turfan em 630; Índia; volta a Chang'an em 645)",
   "p": [
@@ -301,7 +301,7 @@
   "name": "Leif Eriksson, rumo à América do Norte",
   "y0": 1000,
   "y1": 1000,
-  "w": "en:Leif Erikson",
+  "w": "pt:Leif Eriksson",
   "c": "#4A6B7C",
   "src": "en:Leif Erikson e en:Vinland (c. 1000; a identificação de Helluland, Markland e Vinland é a mais aceita, não certa)",
   "p": [
@@ -337,7 +337,7 @@
   "name": "Marco Polo, de Veneza à China",
   "y0": 1271,
   "y1": 1295,
-  "w": "en:Marco Polo",
+  "w": "pt:Marco Polo",
   "c": "#7E5A7E",
   "src": "en:Marco Polo (partida de Veneza em 1271; Shangdu em 1275; saída da China em 1291; volta a Veneza em 1295)",
   "p": [
@@ -445,7 +445,7 @@
   "name": "Ibn Battuta, 30 anos de viagens",
   "y0": 1325,
   "y1": 1354,
-  "w": "en:Ibn Battuta",
+  "w": "pt:Ibne Batuta",
   "c": "#2F8F83",
   "src": "en:Ibn Battuta (saída de Tânger em 14/jun/1325; Quanzhou em 1345; volta a Tânger em 1349; Mali e Tombuctu; Fez em 1354; as datas das paradas intermediárias variam entre as fontes)",
   "p": [
@@ -663,7 +663,7 @@
   "name": "Zheng He, viagens do Tesouro (Ming)",
   "y0": 1405,
   "y1": 1433,
-  "w": "en:Ming treasure voyages",
+  "w": "pt:Viagens do tesouro Ming",
   "c": "#B0528F",
   "src": "en:Ming treasure voyages (sete viagens, 1405–1433; primeira até Calecute; Ormuz e costa da África nas viagens seguintes)",
   "p": [
@@ -748,7 +748,7 @@
   "name": "Bartolomeu Dias, contorna a África",
   "y0": 1487,
   "y1": 1488,
-  "w": "en:Bartolomeu Dias",
+  "w": "pt:Bartolomeu Dias",
   "c": "#2F6E91",
   "src": "en:Bartolomeu Dias (saída de Lisboa em 1487; Mossel Bay em fev/1488; volta a Lisboa em dez/1488)",
   "p": [
@@ -831,7 +831,7 @@
   "name": "Colombo, primeira viagem",
   "y0": 1492,
   "y1": 1493,
-  "w": "en:Voyages of Christopher Columbus",
+  "w": "pt:Viagens de Cristóvão Colombo",
   "c": "#B3412E",
   "src": "en:Voyages of Christopher Columbus (saída de Palos em 3/ago/1492; San Salvador em 12/out/1492; volta em 1493)",
   "p": [
@@ -898,7 +898,7 @@
   "name": "Vasco da Gama, rumo à Índia",
   "y0": 1497,
   "y1": 1499,
-  "w": "en:Vasco da Gama",
+  "w": "pt:Vasco da Gama",
   "c": "#2E7F6B",
   "src": "en:Vasco da Gama (Lisboa jul/1497; Calecute mai/1498; volta em 1499)",
   "p": [
@@ -1000,7 +1000,7 @@
   "name": "Cabral, do Brasil à Índia",
   "y0": 1500,
   "y1": 1501,
-  "w": "en:Pedro Álvares Cabral",
+  "w": "pt:Pedro Álvares Cabral",
   "c": "#2E8B57",
   "src": "en:Pedro Álvares Cabral e en:Second Portuguese India Armada (saída em mar/1500; Brasil em abr/1500; Calecute em set/1500; volta em 1501)",
   "p": [
@@ -1122,7 +1122,7 @@
   "name": "Magalhães e Elcano, volta ao mundo",
   "y0": 1519,
   "y1": 1522,
-  "w": "en:Magellan expedition",
+  "w": "pt:Expedição de Magalhães",
   "c": "#3D6FB6",
   "src": "en:Magellan expedition (Sanlúcar set/1519; estreito out–nov/1520; Guam mar/1521; Cebu abr/1521; volta set/1522)",
   "p": [
@@ -1238,7 +1238,7 @@
   "name": "Cortés, rumo a Tenochtitlán",
   "y0": 1519,
   "y1": 1521,
-  "w": "en:Hernán Cortés",
+  "w": "pt:Hernán Cortés",
   "c": "#A33F4F",
   "src": "en:Hernán Cortés e en:Spanish conquest of the Aztec Empire (Cozumel fev/1519; Veracruz abr/1519; Tenochtitlán nov/1519; Otumba jul/1520; queda de Tenochtitlán em ago/1521)",
   "p": [
@@ -1312,7 +1312,7 @@
   "name": "Pizarro, rumo ao Império Inca",
   "y0": 1531,
   "y1": 1535,
-  "w": "en:Francisco Pizarro",
+  "w": "pt:Francisco Pizarro",
   "c": "#6E5B2E",
   "src": "en:Francisco Pizarro e en:Spanish conquest of the Inca Empire (saída do Panamá em 1531; Tumbes e Piura em 1532; Cajamarca em nov/1532; Cusco em 1533; fundação de Lima em jan/1535)",
   "p": [
@@ -1365,7 +1365,7 @@
   "name": "James Cook, primeira viagem",
   "y0": 1768,
   "y1": 1771,
-  "w": "en:First voyage of James Cook",
+  "w": "pt:Primeira viagem de James Cook",
   "c": "#1F4E79",
   "src": "en:First voyage of James Cook (Plymouth ago/1768; Taiti 1769; Botany Bay abr/1770; volta jul/1771)",
   "p": [
@@ -1470,7 +1470,7 @@
   "name": "James Cook, segunda viagem",
   "y0": 1772,
   "y1": 1775,
-  "w": "en:Second voyage of James Cook",
+  "w": "pt:Segunda viagem de James Cook",
   "c": "#6B4E9B",
   "src": "en:Second voyage of James Cook (Plymouth jul/1772; primeira travessia do Círculo Polar Antártico em jan/1773; volta jul/1775)",
   "p": [
@@ -1715,14 +1715,15 @@
     "w": "en:Kealakekua Bay",
     "y": 1779
    }
-  ]
+  ],
+  "t": "Terceira e última viagem de James Cook (1776–1780), em busca da Passagem do Noroeste. A tentativa fracassou e Cook foi morto no Havaí."
  },
  {
   "id": "lewisclark",
   "name": "Lewis e Clark, até o Pacífico",
   "y0": 1804,
   "y1": 1806,
-  "w": "en:Lewis and Clark Expedition",
+  "w": "pt:Expedição de Lewis e Clark",
   "c": "#4C7A3A",
   "src": "en:Lewis and Clark Expedition (saída de St. Louis em mai/1804; Fort Mandan no inverno 1804–05; Fort Clatsop em dez/1805; volta a St. Louis em set/1806)",
   "p": [
@@ -1789,7 +1790,7 @@
   "name": "Napoleão na Rússia",
   "y0": 1812,
   "y1": 1812,
-  "w": "en:French invasion of Russia",
+  "w": "pt:Invasão francesa da Rússia",
   "c": "#3A4F8F",
   "src": "en:French invasion of Russia (travessia do Niemen em 24/jun/1812; Smolensk em ago; Borodino em 7/set; Moscou em set; retirada pelo mesmo caminho)",
   "p": [
@@ -2119,14 +2120,15 @@
     "w": "en:Falmouth, Cornwall",
     "y": 1836
    }
-  ]
+  ],
+  "t": "Segunda viagem de levantamento do HMS Beagle (1831–1836), comandada por Robert FitzRoy, com o jovem naturalista Charles Darwin a bordo."
  },
  {
   "id": "amundsen",
   "name": "Amundsen, até o Polo Sul",
   "y0": 1910,
   "y1": 1912,
-  "w": "en:Amundsen's South Pole expedition",
+  "w": "pt:Expedição de Amundsen ao Polo Sul",
   "c": "#3B7F8C",
   "src": "en:Amundsen's South Pole expedition (Funchal set/1910; Baía das Baleias jan/1911; Polo Sul 14/dez/1911; Hobart mar/1912)",
   "p": [

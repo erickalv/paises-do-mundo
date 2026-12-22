@@ -1,0 +1,298 @@
+# Tabela de entidades: o mesmo Estado reconhecido em cada fonte. Uma por linha, campos separados por "|":
+# id | nome em português | pai (suserano ou agregado; pode ter anos: pai@y0-y1, vários com ";") | Cliopatria (nomes, ";") | OHM (QIDs) | historical-basemaps (nome ou nome@snapshot, ";") | mapa atual (começo do nome, ";")
+# QID "=Qnnn" no fim do nome da Cliopatria corrige o da fonte; "=-" = QID da fonte errado e sem substituto conferido.
+# pai "*" = agregado (só rótulo de conjunto, não é um Estado desenhado por si quando há membros)
+## Sacro Império e vizinhos
+sri|Sacro Império Romano-Germânico||Holy Roman Empire;(Holy Roman Empire);Holy Roman Empire Minor States|Q12548|Holy Roman Empire|Vestfália e Baixo Reno;Renânia e Palatinado;Alsácia e Metz;Suíça (terras do Sacro;Hesse;Turíngia;Estados da Turíngia;Oldemburgo;Condado de Oldemburgo;Lippe;Senhorio de Lippe;Waldeck;Condado de Waldeck;Nassau;Principados de Nassau;Anhalt;Bremen;Príncipe-Arcebispado de Bremen;Cidade Livre de Bremen;Hamburgo;Cidade Livre de Hamburgo;Lübeck;Cidade Livre de Lübeck;Schaumburg;Condado de Holstein;Holstein;Marca de Meissen;Margraviato de Meissen;Altmark;Baden;Margraviato de Baden;Württemberg;Condado de Württemberg;Brunsvique;Ducado de Brunsvique;Principado de Brunsvique;Principado de Lüneburg;Gorízia;Condado de Gorízia;Tirol;Condado do Tirol;Trento;Príncipe-Bispado de Trento;Arcebispado de Salzburgo;Principado-Arcebispado de Salzburgo;Carníola;Landgraviato de Hesse;Ducado da Lorena;Genebra;Príncipe-Bispado de Genebra;Senhorio de Mecklemburgo
+baviera|Ducado da Baviera|sri|Duchy of Bavaria|||Ducado da Baviera;Ducados da Baviera
+suabia|Ducado da Suábia|sri||| Duchy of Swabia|
+wittelsbach|Terras dos Wittelsbach|sri|House of Wittelsbach|||
+hohenstaufen|Terras dos Hohenstaufen|sri|House of Hohenstaufen|||
+ascania|Terras dos Ascânios|sri|House of Ascania|||
+luxemburgo|Terras dos Luxemburgo|sri|House of Luxembourg|||
+habsburgo|Terras dos Habsburgo|sri|House of Habsburg|||Terras dos Habsburgo;Áustria e Estíria (Rodolfo;Marca da Áustria;Ducado da Áustria
+estiria|Ducado da Estíria|sri|Duchy of Styria|||
+brandemburgo|Margraviato de Brandemburgo|sri|Margraviate of Brandenburg|||Margraviato de Brandemburgo
+boemia|Reino da Boêmia|sri|Kingdom of Bohemia;(Kingdom of Bohemia)|||Reino da Boêmia
+boemia-ducado|Ducado da Boêmia|sri|Duchy of Bohemia|||Ducado da Boêmia
+brabante|Ducado de Brabante|sri|County of Brabant|||
+holanda|Condado da Holanda|sri|County of Holland|||
+saboia|Condado de Saboia|sri|County of Savoy|||Condado de Saboia;Saboia e Nice
+arles|Reino de Arles (Borgonha)|sri@1032-1300|Kingdom of Arles|Q530670|Burgandy|Condado da Borgonha;Condado da Provença
+aquileia|Patriarcado de Aquileia|sri|Patriarchate of Aquileia|||Vêneto
+suica|Antiga Confederação Suíça|sri|Swiss Confederation|||Antiga Confederação Suíça
+polabios|Eslavos polábios e pomeranos|||| Pomerania@1000|Terras dos eslavos polábios;Obotritas;Wagria;Pomerânia (pomeranos;Pomerélia
+pomerania|Ducado da Pomerânia|polonia@1121-1180;sri@1181-1300|Duchy of Pomerania|||Ducado da Pomerânia
+## Itália
+papa|Estados Papais||Papal States|Q170174|Papal States|Estados Papais;Ducado de Espoleto
+venaissino|Condado Venaissino|papa|Comtat Venaissin|||Condado Venaissino
+veneza|República de Veneza||Republic of Venice|Q4948|Venice|República de Veneza;Creta (disputada;Dalmácia (disputada;Ragusa (comuna sob
+genova|República de Gênova|sri|Republic of Genoa|||República de Gênova;Gênova
+pisa|República de Pisa|sri|Republic of Pisa|||Córsega;Sardenha (Pisa
+florenca|República de Florença|sri|Republic of Florence|||Repúblicas de Florença e Siena;Marca da Toscana
+milao|Milão|sri||||Milão;Comuna de Milão;Senhorio de Milão
+canossa|Ferrara, Módena e Reggio|sri||||Ferrara;Comunas de Ferrara;Marquesado de Ferrara
+lucca|Lucca|sri||||Lucca;República de Lucca
+turim|Marca de Turim|sri||||Marca de Turim
+benevento|Principado de Benevento||Duchy of Benevento|Q131573029|Duchy of Benevento|Principado de Benevento
+salerno|Principado de Salerno||Principality of Salerno|||Principado de Salerno
+capua|Principado de Cápua||Principality of Capua|||
+napoles-ducado|Ducado de Nápoles||Duchy of Naples|Q1051600||
+amalfi|República de Amalfi||Republic of Amalfi|Q686312||
+sorrento|Ducado de Sorrento|||Q2573715||
+gaeta|Ducado de Gaeta|||Q2457072||
+sul-italia-bizantino|Sul da Itália (bizantinos e ducados costeiros)|bizancio||||Sul da Itália
+normandos-italia|Normandos do sul da Itália||Norman Italy|Q1917014||Ducado da Apúlia;Sicília, Apúlia
+sicilia-emirado|Emirado da Sicília||Emirate of Sicily|Q1250763|Emirate of Sicily|Emirado da Sicília;Malta (muçulmana)
+sicilia|Reino da Sicília||Kingdom of Sicily|Q188586|Sicily|Reino da Sicília;Malta (Sicília;Malta (Reino
+napoles|Reino de Nápoles||Kingdom of Naples|||Reino de Nápoles
+africa-normanda|Reino normando da África|sicilia|Kingdom of Africa|||Ifríquia (Reino normando
+anjou-sicilia|Terras dos Anjou da Sicília|napoles|House of Anjou-Sicily|||Albânia (angevinos
+sardenha|Sardenha (juizados)||||Sardinia|Sardenha (juízes
+gallura|Judicato de Gallura|sardenha|Giudicato of Gallura|Q2723760||Judicato de Gallura
+logudoro|Judicato de Logudoro (Torres)|sardenha|Giudicato of Logudoro|Q1761381||Judicato de Logudoro
+cagliari|Judicato de Cagliari|sardenha|Giudicato of Cagliari|Q2297073||Judicato de Cagliari
+arborea|Judicato de Arborea|sardenha|Giudicato of Arborea|Q1241847||Judicato de Arborea
+corsega|Córsega||||Corsica|
+sanmarino|San Marino|||Q238||San Marino
+## França
+franca|Reino da França||Kingdom of France;(Kingdom of France)|Q237131|Kingdom of France;France|Reino da França
+toulouse|Condado de Toulouse|franca|County of Toulouse||Comté de Toulouse|Condado de Toulouse
+aquitania|Ducado da Aquitânia|franca|Duchy of Aquitaine|||Ducado da Aquitânia
+gasconha|Ducado da Gasconha|franca|Duchy of Gascony|||
+borgonha-ducado|Ducado da Borgonha|franca|Duchy of Burgundy|||
+bretanha|Ducado da Bretanha|franca|Duchy of Brittany||Britany|Ducado da Bretanha
+canal|Ilhas do Canal|inglaterra||Q25230;Q785||Ilhas do Canal
+normandia|Ducado da Normandia|franca;inglaterra@1066-1203|Duchy of Normandy|Q842091||Ducado da Normandia
+flandres|Condado de Flandres|franca|County of Flanders|||Condado de Flandres;Países Baixos
+champanhe|Condado de Champanhe|franca|County of Champagne|||
+blois|Condado de Blois|franca|County of Blôis|||
+anjou|Condado de Anjou|franca|County of Anjou;Angevins|||Condado de Anjou
+maine|Condado do Maine|franca|County of Maine|||
+touraine|Condado de Touraine|franca|County of Touraine|||
+poitou|Condado de Poitou|franca|County of Poitou|||Condado de Poitou
+vexin|Condado do Vexin|franca|County of Vexin|||
+vermandois|Condado de Vermandois|franca|County of Vermandois|||
+artois|Condado de Artois|franca|County of Artois|||
+bolonha-condado|Condado de Bolonha|franca|County of Boulogne|||
+nevers|Condado de Nevers|franca|County of Nevers|||
+rouergue|Condado de Rouergue|toulouse|County of Rouergue|||
+auvergne|Condado de Auvérnia|franca|County of Auvergne|||
+armagnac|Condado de Armagnac|franca|County of Armagnac|||
+perigord|Condado de Périgord|franca|County of Périgord|||
+foix|Condado de Foix|franca|County of Foix|||
+delfinado|Delfinado|sri|Dauphiné|||
+orange|Principado de Orange|sri|Principality of Orange|||
+anjou-capeto|Terras dos Anjou capetianos|franca|Capetian House of Anjou|||
+## Ilhas Britânicas
+inglaterra|Reino da Inglaterra||Kingdom of England;(Kingdom of England);Norman England|Q179876|England;English territory|Reino da Inglaterra;Poitou (Inglaterra);Anjou, Maine e Touraine;Guiena;Senhorio da Irlanda
+plantageneta|Império Plantageneta|inglaterra;franca|Angevin Empire||Angevin Empire|
+dinamarca-inglaterra|Reino de Dinamarca e Inglaterra (Canuto)||Denmark-England|||
+mar-do-norte|Império do Mar do Norte (Canuto)||North Sea Empire|||
+escocia|Reino da Escócia||Kingdom of Scotland;Kingdom of Alba|Q230791|Scotland|Reino da Escócia;Escócia
+strathclyde|Reino de Strathclyde||Strathclyde|Q225890||Reino de Strathclyde
+galloway|Reino de Galloway|escocia||Q6680084||
+ilhas|Reino de Man e das Ilhas|noruega@1098-1265|Kingdom of the Isles;Kingdom of Mann|Q459188||Reino de Man;Ilha de Man
+gales|Reinos galeses|*|(Brythonic Kingdoms);Brythons|||Gales (reinos;Gales (principados
+gwynedd|Reino de Gwynedd|gales|Kingdom of Gwynedd|Q816814||Gales (reino de Gwynedd
+powys|Reino de Powys|gales|Kingdom of Powys|Q769782||Gales (reino de Powys
+powys-fadog|Powys Fadog|gales|Kingdom of Powys Fadog|||
+powys-wenwynwyn|Powys Wenwynwyn|gales|Kingdom of Powys Wenwynwyn|||
+deheubarth|Reino de Deheubarth|gales||Q837136||Gales (reino de Deheubarth
+gwent|Reino de Gwent|gales|Kingdom of Gwent|||
+morgannwg|Reino de Morgannwg|gales|Kingdom of Morgannwg|Q2253783||Gales (reino de Morgannwg
+brycheiniog|Reino de Brycheiniog|gales|Kingdom of Brycheiniog|Q954585||
+rhwng|Rhwng Gwy a Hafren|gales||Q2594680||
+irlanda|Irlanda (reinos gaélicos)|||| Celtic kingdoms|Irlanda
+leinster|Reino de Leinster|irlanda||Q4671762||
+meath|Reino de Meath|irlanda||Q2089487||
+thomond|Reino de Thomond|irlanda||Q1688151||
+desmond|Reino de Desmond|irlanda||Q904346||
+dublin|Reino nórdico de Dublin|irlanda||Dyflin||
+meath-senhorio|Senhorio de Meath|inglaterra||Q16257815||
+## Ibéria
+cordova|Califado de Córdoba||Caliphate of Córdoba|Q171740|Caliphate of Córdoba|Califado de Córdoba
+taifas|Taifas da Península Ibérica|*|(Taifas of Iberia)|||Andaluzia (segundas;Andaluzia (Ibn Hud;Alentejo e Algarve (taifas;Alentejo e Algarve (segundas;Lérida;Tortosa;Múrcia (taifas;Minorca
+t-toledo|Taifa de Toledo|taifas|Taifa of Toledo|||Taifa de Toledo
+t-badajoz|Taifa de Badajoz|taifas|Taifa of Badajoz|||Taifa de Badajoz
+t-sevilha|Taifa de Sevilha|taifas|Taifa of Seville|||Taifas de Sevilha
+t-saragoca|Taifa de Saragoça|taifas|Taifa of Zaragoza|||Taifa de Saragoça
+t-valencia|Taifa de Valência|taifas|Taifa of Valencia|||Taifa de Valência;Valência
+t-murcia|Taifa de Múrcia|taifas|Taifa of Murcia|||Taifa de Múrcia;Reino de Múrcia
+t-denia|Taifa de Dénia|taifas|Taifa of Dénia|||Maiorca;Taifa de Lérida
+t-granada|Taifa de Granada|taifas|Taifa of Granada|||Taifa de Granada;Granada (al-Andalus
+t-almeria|Taifa de Almeria|taifas|Taifa of Almería|||
+t-cordova|Taifa de Córdoba|taifas|Taifa of Córdoba|||
+t-tortosa|Taifa de Tortosa|taifas|Taifa of Tortosa|||
+t-albarracin|Taifa de Albarracín|taifas|Taifa of Albarracín|||
+t-alpuente|Taifa de Alpuente|taifas|Taifa of Alpuente|||
+t-arcos|Taifa de Arcos|taifas|Taifa of Arcos|||
+t-carmona|Taifa de Carmona|taifas|Taifa of Carmona|||
+t-moron|Taifa de Morón|taifas|Taifa of Morón|||
+t-ronda|Taifa de Ronda|taifas|Taifa of Ronda|||
+t-niebla|Taifa de Niebla|taifas|Taifa of Niebla|||
+t-huelva|Taifa de Saltes e Huelva|taifas|Taifa of Saltés and Huelva|||
+t-tejada|Taifa de Tejada|taifas|Taifa of Tejada|||
+t-algeciras|Taifa de Algeciras|taifas|Taifa of Algeciras|||
+t-ceuta|Taifa de Ceuta|taifas|Taifa of Ceuta|||
+t-silves|Taifa de Silves|taifas|Taifa of Silves|||
+t-faro|Taifa de Santa Maria do Algarve|taifas|Taifa of Santa Maria do Algarve|||
+leao-castela|Reino de Leão e Castela|||||Reino de Leão e Castela
+leao|Reino de Leão|leao-castela@1037-1064;leao-castela@1072-1156|Kingdom of León|Q175276|León|Reino de Leão;Reinos de Leão;Reinos de Castela
+galiza|Reino da Galiza|leao|Kingdom of Galicia|||Condado Portucalense (Reino da Galiza
+castela|Reino de Castela|leao@1000-1035;leao-castela@1037-1064;leao-castela@1072-1156|Kingdom of Castile|Q179293|Castilla|Reino de Castela;Condado de Castela
+castela-coroa|Coroa de Castela||Crown of Castile|Q217196|Castile|Coroa de Castela;Andaluzia (conquista
+portugal-condado|Condado Portucalense|leao|County of Portugal|||Condado Portucalense;Portucale
+portugal|Reino de Portugal||Kingdom of Portugal|Q45670|Portugal|Reino de Portugal;Alentejo e Algarve (conquista
+navarra|Reino de Navarra (Pamplona)||Kingdom of Navarre|Q3446210|Navarre|Reino de Navarra;Reino de Pamplona
+aragao|Reino de Aragão||Kingdom of Aragon|Q199442|Aragón@1000;Aragón@1100|Reino de Aragão;Condado de Aragão
+aragao-coroa|Coroa de Aragão||Crown of Aragon|Q204920|Aragón|Coroa de Aragão
+barcelona|Condado de Barcelona||County of Barcelona|||Condado de Barcelona
+urgel|Condado de Urgel||County of Urgell|||
+andorra|Andorra|||Q228||Andorra
+osona|Condado de Osona|barcelona|County of Osona|||
+berga|Condado de Berga||County of Berga=-|||
+ampurias|Condado de Ampúrias||County of Ampuria|||
+rossilhao|Condado de Rossilhão||County of Rosellón|||Condado de Rossilhão
+pallars|Condado de Pallars||County of Pallars|||
+pallars-jussa|Condado de Pallars Jussà||County of Pallars Jussà=-|||
+pallars-sobira|Condado de Pallars Sobirà||County of Pallars Sobirà=-|||
+ribagorca|Condado de Ribagorça||County of Ribagorza|||
+maiorca|Reino de Maiorca||Kingdom of Majorca|Q836676||Reino de Maiorca
+granada|Emirado de Granada (nasridas)||Emirate of Granada|Q238445|Granada|Emirado de Granada
+couto-misto|Couto Misto|||Q953432||
+## Magrebe e Oriente Próximo
+almoravidas|Império Almorávida||Almoravid Dynasty||Almoravid dynasty|Império Almorávida
+almoadas|Califado Almóada||Almohad Caliphate||Almohad Caliphate|Califado Almóada;Andaluzia (Califado;Extremadura (Califado;Extremadura (fim;Valência (almóadas;Múrcia (almóadas;Marrocos (merínidas em Fez;Alentejo e Algarve (disputados
+merinidas|Sultanato Merínida||Marinid Sultanate||Morocco;Merinides|Sultanato Merínida
+zianidas|Reino Zayyanida de Tlemcen||Zayyanid Dynasty||Abdelouadides|Reino Zayyanida
+hafsidas|Reino Haféssida de Túnis||Hafsid Dynasty||Hafsid Caliphate|Reino Haféssida
+ziridas|Reino Zírida||Zirid Dynasty|Q205718||Ifríquia;Magrebe central (Ziridas
+hamadidas|Reino Hamádida||Hammadid Dynasty|||Magrebe central (Reino Hamádida
+nekor|Emirado de Nekor||Emirate of Nekor|||Marrocos (zenatas
+berguatas|Confederação Berguata||Barghawata Conference=-|||
+fatimidas|Califado Fatímida||Fatimid Caliphate|Q160307|Fatimid Caliphate|
+aiubidas|Sultanato Aiúbida||Ayyubid Sultanate|||Sultanato Aiúbida
+mamelucos|Sultanato Mameluco||Mamluk Sultanate|Q282428|Mamluke Sultanate|Sultanato Mameluco
+abassidas|Califado Abássida||Abbasid Caliphate|Q12536||Califado Abássida
+buidas|Emirados Buídas|abassidas|Buyid Dynasty||Buwayhid Emirates|
+hamdanidas|Emirados Hamdânidas|abassidas|Hamdanid Emirates|||Síria (emires locais
+ucailidas|Emirado Ucaílida|abassidas|Uqaylid Dynasty|||
+mirdassidas|Emirado Mirdássida (Alepo)|fatimidas||||Síria (domínio fatímida
+marwanidas|Emirado Marwânida||||| Emirado Marwânida
+seljucidas|Império Seljúcida|abassidas@1055-1194|Great Seljuk Empire|Q3708094|Seljuk Empire|Síria (seljúcidas;Pérsia (Sultanato Seljúcida;Pérsia
+emirados-anatolia|Emirados turcos da Anatólia oriental (Artúquidas, Saltúquidas e outros)|rum||||
+rum|Sultanato de Rum|seljucidas@1077-1092;mongois@1243-1255;ilcanato@1256-1300|Sultanate of Rum||Seljuk Caliphate|Anatólia (Sultanato;Beilhique dos Chobanidas
+danismendidas|Emirado Danismêndida||Danishmendids|||
+zenguidas|Zengidas|seljucidas@1127-1157|Zengid Dynasty|||Síria (Zengidas;Síria (Búridas
+corasmia|Império Corásmio||Khwarezmid Empire|||Império Corásmio;Pérsia (Jalal
+eldiguzidas|Atabegado do Azerbaijão (Eldiguzidas)|||||Atabegado do Azerbaijão;Azerbaijão iraniano
+mongois|Império Mongol||Mongol Empire|Q12557||Império Mongol;Pérsia (domínio do Império Mongol
+ilcanato|Ilcanato|mongois@1256-1293|Ilkhanate|Q178084|Ilkhanate|Ilcanato
+horda-ouro|Horda de Ouro|mongois@1227-1293|Golden Horde||Khanate of the Golden Horde|Horda de Ouro;Moldávia (Horda;Podólia;Estepe do Alto Don (Horda
+otomanos|Beilhique Otomano|||Q12560||
+cilicia|Reino Armênio da Cilícia||Armenian Kingdom of Cilicia|||Principado Armênio da Cilícia;Reino Armênio da Cilícia
+armenia|Armênia (reinos bagrátidas)||Bagratid Armenia||Armenia;Syunik;Tashir|Armênia;Ani
+vaspuracania|Reino de Vaspurakan||Kingdom of Vaspurakan|||Reino de Vaspurakan
+georgia|Reino da Geórgia||Kingdom of Georgia;Kingdom of the Iberians|Q154667|Kingdom of Georgia;Georgia|Reino da Geórgia;Reino da Abecásia;Atabegado de Samtskhe
+alanos|Alanos e povos do Cáucaso Norte||||Alans|Cáucaso do Norte;Circássia
+edessa|Condado de Edessa||County of Edessa|County of Edessa||Condado de Edessa
+antioquia|Principado de Antioquia||Principality of Antioch|Q235030||Principado de Antioquia
+tripoli|Condado de Trípoli||County of Tripoli|Q272033||Condado de Trípoli;Tiro, Sídon
+chipre|Reino de Chipre (Lusignan)||Kingdom of Cyprus|Q213638|Cyprus@1200;Cyprus@1279;Cyprus@1300|Reino de Chipre;Chipre
+## Bizâncio e Bálcãs
+bizancio|Império Bizantino||Byzantine Empire|Q12544|Byzantine Empire;Cyprus|Império Bizantino;Anatólia (bizantina;Moreia bizantina;Ilhas do Egeu;Rodes;Ani (Império Bizantino;Kosovo bizantino;Ragusa (comuna dálmata;Kotor
+niceia|Império de Niceia||Nicaean Empire|Q181254||Império de Niceia;Macedônia (Império de Niceia
+trebizonda|Império de Trebizonda||Empire of Trebizond|Q178913|Trebizond|Império de Trebizonda
+latino|Império Latino de Constantinopla||Latin Empire|Q178897||Império Latino;Trácia
+tessalonica|Reino de Tessalônica (latino)|latino|Kingdom of Thessalonica|||Reino de Tessalônica
+tessalonica-imperio|Império de Tessalônica||Empire of Thessalonica|||Império de Tessalônica;Despotado de Tessalônica
+epiro|Despotado do Epiro||Despotate of Epirus|Q187684||Despotado do Epiro;Epiro;Albânia
+atenas|Ducado de Atenas|latino@1205-1261|Duchy of Athens|||Grécia central
+acaia|Principado da Acaia|latino@1205-1261|Principality of Achaea|Q332005||Principado da Acaia;Peloponeso
+negroponte|Senhorio de Negroponte|veneza|Negroponte|||
+arquipelago|Ducado do Arquipélago (Naxos)|latino@1207-1261|Duchy of the Archipelago|||
+rodes|Senhorio de Rodes||Domain of Rhodes=-|||
+tessalia|Tessália||Thessaly|||
+cefalonia|Condado palatino de Cefalônia e Zante|||||Ilhas Jônicas
+teodoro|Principado de Teodoro|||Q874954||
+bulgaria1|Primeiro Império Búlgaro||First Bulgarian Empire||Bulgar Khanate@1000;Bulgar Khanate@1100|Bulgária (disputada;Império Búlgaro de Samuel
+bulgaria|Segundo Império Búlgaro||Second Bulgarian Empire||Bulgar Khanate@1200;Bulgar Khanate@1279;Bulgar Khanate@1300|Império Búlgaro;Bulgária (revolta;Macedônia (disputada
+servia-gp|Grão-Principado da Sérvia|bizancio@1091-1180|Grand Principality of Serbia|Q1311990|Serbia@1000;Serbia@1100;Serbia@1200|Grão-Principado da Sérvia
+servia|Reino da Sérvia||Kingdom of Serbia||Serbia;Raška|Reino da Sérvia
+sirmia|Reino da Sírmia|hungria|Kingdom of Syrmia|||
+doclea|Dóclea||Kingdom of Duklja;Great Principality of Duklja|||
+bosnia|Banato da Bósnia|hungria|Banate of Bosnia|||Banato da Bósnia;Bósnia
+croacia|Reino da Croácia|hungria@1102-1300|Kingdom of Croatia|Q858841|Croatia|Reino da Croácia
+hungria|Reino da Hungria||Kingdom of Hungary|Q1470101|Hungary;Magyars|Reino da Hungria
+valaquia|Valáquia e Moldávia (governantes locais)|||||Valáquia
+## Polônia e Báltico
+polonia|Polônia||Kingdom of Poland;(Kingdom of Poland);(Duchies of Poland);Duchies of Poland|Q577867|Poland|Ducado da Polônia;Reino da Polônia;Polônia
+silesia|Ducado da Silésia|polonia|Duchy of Silesia|||Ducados da Silésia;Silésia
+grande-polonia|Ducado da Grande Polônia|polonia|Duchy of Greater Poland|||
+masovia|Ducado da Masóvia|polonia|Duchy of Masovia|||
+sandomierz|Ducado de Sandomierz|polonia|Duchy of Sandomierz|||
+cracovia|Grão-Ducado de Cracóvia|polonia|Grand Duchy of Kraków|||
+cujavia|Ducado da Cujávia|polonia|Duchy of Kuyavia|||
+kalisz|Ducado de Kalisz|polonia|Duchy of Kalisz|||
+opole|Ducado de Opole|silesia|Duchy of Opole|||
+wroclaw|Ducado da Breslávia|silesia|Duchy of Wrocław|||
+glogow|Ducado de Głogów|silesia|Duchy of Głogów|||
+legnica|Ducado de Legnica|silesia|Duchy of Legnica|||
+jawor|Ducado de Jawor|silesia|Duchy of Jawor|||
+raciborz|Ducado de Racibórz|silesia|Duchy of Racibórz|||
+bytom|Ducado de Bytom|silesia|Duchy of Bytom|||
+prussianos|Prussianos antigos||||Prussians|Prússia
+teutonicos|Estado da Ordem Teutônica||Teutonic Order|Q156020|Teutonic Knights|Estado da Ordem Teutônica;Livônia (Terra Mariana
+espada|Irmãos Livonianos da Espada||Livonian Brothers of the Sword|||Livônia (Irmãos;Livônia (Riga
+riga|Arcebispado de Riga|sri@1207-1300||Q15471939||
+dorpat|Bispado de Dorpat|sri@1225-1300||Q389360||
+osel|Bispado de Ösel-Wiek|sri@1228-1300||Q669032||
+curlandia-b|Bispado da Curlândia|teutonicos||Q870877||
+balticos|Povos bálticos e estonianos||||Baltic tribes|Livônia (livônios;Estônia (estonianos;Lituânia e Rus ocidental
+curonianos|Curonianos e semigálios||||Kurs|Curlândia
+jersika|Principado de Jersika||Principality of Jersika|||
+koknese|Principado de Koknese||Principality of Koknese|||
+lituania|Grão-Ducado da Lituânia||Grand Duchy of Lithuania||Lithuania|Grão-Ducado da Lituânia;Reino da Lituânia
+## Escandinávia e norte
+dinamarca|Reino da Dinamarca||Kingdom of Denmark||Denmark|Reino da Dinamarca;Estônia (Ducado;Estônia (cruzadas;Schleswig;Ducado de Schleswig
+noruega|Reino da Noruega||Old Kingdom of Norway|Q2196956|Norway;Denmark-Norway|Reino da Noruega
+suecia|Reino da Suécia||Kingdom of Sweden|Q2460755|Sweden|Reino da Suécia
+gutes|Gotlândia (gutes)|||||Gotlândia
+nordicos-menores|Pequenos reinos nórdicos||Scandinavian minor kingdoms=-|||
+jamtland|Jämtland (jamtes)|noruega@1178-1300|Jaemtland|||Jämtland
+vikings|Cidades nórdicas da Irlanda|irlanda|Viking settlements|||
+feroe|Ilhas Faroé|noruega@1035-1300||Faroe Islands||Ilhas Faroé
+samis|Sámis||||Samis;Sámi|
+fino-ugricos|Povos fino-úgricos||||Finno-Ugric taiga hunter-gatherers;Suomi;Chuds|Tribos fínicas;Norte da Rússia
+carelios|Carélios||||Karelians|
+siberianos|Povos do norte da Sibéria||||Siberians|
+## Rus, estepe e Volga
+rus|Rus de Kiev|*|Kievan Rus'||Kyivan Rus;Kievan Rus;Other Rus Principalities|
+novgorod|República de Novgorod|rus@1000-1240|Novgorod Republic|Q151536|Principality of Novgorod;Novgorod|República de Novgorod;Principado de Novgorod
+pskov|República de Pskov|novgorod|Pskov Republic|||
+kiev|Principado de Kiev|rus@1000-1240;horda-ouro@1241-1300|Principality of Kiev||Principality of Kyiv|Principado de Kiev;Grão-Principado de Kiev
+chernigov|Principado de Chernigov|rus@1000-1240;horda-ouro@1241-1300|Principality of Chernigov|||Principado de Chernigov;Chernigov
+pereiaslav|Principado de Pereiaslav|rus@1000-1240|Principality of Pereyaslavl|||
+smolensk|Principado de Smolensk|rus@1000-1240|Principality of Smolensk|||Principado de Smolensk;Smolensk
+polotsk|Principado de Polotsk|rus@1000-1240|Principality of Polotsky||Principality of Polotsk|Minsk (Principado de Polotsk
+minsk|Principado de Minsk|polotsk|Principality of Minsk|||Principado de Minsk
+vitebsk|Principado de Vitebsk|polotsk|Principality of Vitebsk|||
+drutsk|Principado de Drutsk|polotsk|Principality of Drutsk|||
+turov|Principado de Turov e Pinsk|rus@1000-1240|Principality of Turov and Pinsk;Principality of Turov;Principality of Pinsk|||
+rostov|Principado de Rostov-Suzdal|rus|Principality of Rostov-Suzdal|||Rostov-Suzdal
+vladimir|Grão-Principado de Vladimir|rus@1157-1240;horda-ouro@1241-1300;rus-nordeste@1241-1300|Principality of Vladimir-Suzdal||Principality of Vladimir-Suzdal|Grão-Principado de Vladimir
+moscou|Principado de Moscou|vladimir;horda-ouro|Grand Principality of Moscow|Q170770|Grand Duchy of Moscow|Principado de Moscou
+tver|Principado de Tver|vladimir;horda-ouro|Principality of Tver|Q163268||Principado de Tver
+beloozero|Principado de Beloozero|vladimir;horda-ouro|Principality of Beloozero|||
+nijni|Principado de Níjni Novgorod|vladimir;horda-ouro|Nizhny Novgorod=-|||
+riaza|Principado de Riazã|rus@1129-1240;horda-ouro@1241-1300;rus-nordeste|Principality of Ryazan|Q269109||Principado de Riazã
+rus-nordeste|Principados russos do nordeste|horda-ouro|||Ryazan|
+volinia|Principado da Volínia|rus@1000-1198|Principality of Volhynia|||Volínia
+galicia|Principado da Galícia (Halych)|rus@1000-1198|Principality of Halych;Principality of Peremyshl;Principality of Terebovlia|||
+galicia-volinia|Galícia–Volínia||Principality of Galicia-Volhynia;Kingdom of Galicia-Volhynia||Principality of Galicia-Volhynia|Principado da Galícia–Volínia;Reino da Galícia–Volínia;Principados da Galícia
+pechenegues|Pechenegues e oguzes||||Peshemegs;Khazars|Estepe pôntica;Moldávia (pechenegues
+cumanos|Cumânia (cumanos e quipchaques)||Cuman-Kipchak Confederation;Kimek-Kipchak confederation;Halych-Volhynia occupation=-||Cuman-Kipchak confederation;Cuman Khanates|Cumânia;Moldávia (cumanos
+alto-don|Estepe do Alto Don|||||Estepe do Alto Don
+bulgaria-volga|Bulgária do Volga||||Volga Bulgars|Bulgária do Volga
+karakalpaks|Karakalpaks||||Karakalpaks|

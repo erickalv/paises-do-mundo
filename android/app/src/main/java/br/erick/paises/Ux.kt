@@ -669,7 +669,7 @@ fun VoyageBar(model: AppModel, host: GlobeHost) {
         if (r.stops.any { "provável" in it.name }) Text("Locais prováveis: os estudiosos não têm certeza de onde ficavam.", color = Muted, fontSize = Type.label)
         Row(Modifier.padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SmallButton("Rever") { model.startVoyage(r, host) }
-            r.wiki?.let { w -> SmallButton("Ler na Wikipedia") { model.eventCard = HistEvent(r.name, r.y0, p.lon, p.lat, true, "", w, r.span) } }
+            r.wiki?.let { w -> SmallButton("Ler na Wikipedia") { model.eventCard = HistEvent(r.name, r.y0, p.lon, p.lat, true, "", w, r.span, text = r.text) } }
         }
     }
 }
