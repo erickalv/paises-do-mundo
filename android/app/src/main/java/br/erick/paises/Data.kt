@@ -225,8 +225,10 @@ class GeoData(ctx: Context) {
     }
 
     // ---------- formato novo (teste) ----------
+    /** só o mapa atual, para medir a diferença no mesmo app (teste): vale se mudar antes do primeiro uso */
+    @Volatile var without2 = false
     /** o mapa no formato novo; null quando o APK não o traz */
-    val map2: Map2? by lazy { runCatching { Shapes2.load(appCtx) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
+    val map2: Map2? by lazy { if (without2) null else runCatching { Shapes2.load(appCtx) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
 
     /** [old] mais os textos [key] das fichas do formato novo, só nos anos em que o nome ainda não tem nenhum */
     private fun withNew(old: Map<String, List<Triple<Int, Int, String>>>, key: String, n: Map2): Map<String, List<Triple<Int, Int, String>>> {

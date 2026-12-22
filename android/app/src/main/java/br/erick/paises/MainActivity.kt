@@ -131,6 +131,7 @@ class MainActivity : ComponentActivity() {
 
     private fun load(): Triple<GeoData, List<City>, List<HistEvent>> {
         val data = GeoData(this)
+        data.without2 = packageName.endsWith(".teste") && intent.getBooleanExtra("semFormato2", false)   // adb shell am start … --ez semFormato2 true
         val cities = try {
             val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"), it.optInt("y1", Int.MAX_VALUE), it.optString("t").ifEmpty { null }) } }
