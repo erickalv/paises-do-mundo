@@ -34,6 +34,8 @@ jobs:
           name: paises-do-mundo-apk
           path: paises-do-mundo.apk
       - name: Publicar no release "apk"
+        # builds manuais de branches de teste só geram o artefato, nunca substituem o APK publicado
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
