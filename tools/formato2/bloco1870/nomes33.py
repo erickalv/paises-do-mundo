@@ -59,6 +59,7 @@ corta('1870','SAU',HASA,'Emirado de Négede'); corta('1871-1899','SAU',HASA,IO);
 # --- Afeganistão e Índia
 fora(T,'AFG','Afeganistão'); corta('1870-1895','AFG',adm('AFG','Nuristan'),'Cafiristão'); corta('1870-1899','IND PAK KAS BGD MMR',None,'Índia Britânica'); corta(T,'IND',None,'Goa (Índia Portuguesa)',fonte=['Portuguese India']); fora(T,'BTN','Butão'); fora(T,'NPL','Nepal')
 corta('1870-1875','PAK',ohm('Khanate of Kalat',1874,'PAK'),'Canato de Kalat'); corta('1870-1892','PAK',ohm('Emirate of Afghanistan',1890,'PAK'),'Áreas tribais pashtuns e Chitral')
+corta('1870-1883','PAK',box(60.5,24.8,66.2,30.2),'Kharan e Chagai (chefes balúchis)',['Índia Britânica'])   # Kharan só entrou na órbita britânica em 1884
 # --- China, Coreia e Japão
 fora(T,'CHN MNG TWN',QI); corta('1895-1899','TWN',None,'Taiwan (Japão)')
 corta('1871-1881','CHN',ohm('Russian Empire',1875,'CHN'),'Kulja (ocupação russa)'); corta('1870','CHN',ohm('Russian Empire',1875,'CHN'),'Sultanato de Ili (taranchis)')

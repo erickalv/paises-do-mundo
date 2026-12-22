@@ -24,6 +24,10 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1870–1899 | CC BY 4.0 | ok (22/dez); só as usadas, em `tools/formato2/bloco1870/gaz/` |
 | Cliopatria | Négede, Jabal Shammar, Reino Merina e Bulgária de 1878–1884, bloco 1870–1899 | CC BY 4.0 | ok (22/dez) |
 | Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1870–1899 | fatos; textos não copiados | ok (22/dez) |
+| OpenHistoricalMap, 437 relações | Fronteiras do bloco 1840–1869 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (22/dez); lista em `docs/bloco1840/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1840–1869 | CC BY 4.0 | ok (22/dez); só as usadas, em `tools/formato2/bloco1840/gaz/` |
+| Cliopatria | Négede, Jabal Shammar, Reino Merina, Império Sikh e imamato do Cáucaso, bloco 1840–1869 | CC BY 4.0 | ok (22/dez) |
+| Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1840–1869 | fatos; textos não copiados | ok (22/dez) |
 | Cliopatria | Três Distritos (China, 1946–1948) | CC BY 4.0 | ok (22/dez) |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
 | REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |

@@ -59,6 +59,8 @@ CHAC=f31('Chaco Boreal (disputado por Bolívia e Paraguai)'); VOC=adm('PRY','Pre
 poe('Chaco Boreal (disputado por Bolívia e Paraguai)',T,CHAC,WP+'Chaco War',0); poe('Villa Occidental, disputada (controlada pela Argentina)','1870-1877',VOC.intersection(NE['PRY']),WP+'Villa Hayes; Presidente Hayes Department',0)
 ORI=f31('Maynas, disputado (controlado pelo Peru)'); poe('Maynas, disputado (controlado pelo Peru)',T,ORI,WP+'Ecuadorian–Peruvian territorial dispute; OpenHistoricalMap',0)
 poe('Desterro (governo federalista)','1893',NE['BRA'].intersection(box(-48.7,-27.9,-48.3,-27.35)),WP+'Federalist Revolution; Florianópolis',0)
+# --- Nova Zelândia: a aukati (linha do King Country), até Tāwhiao depor as armas em julho de 1881
+cada('kingitanga',NE['NZL'].intersection(box(173.4,-40,177.2,-36.4)),{'k':'Terra do Rei maori (Kīngitanga)'},P=.02)
 # --- Argélia
 _z.clear()
 cada('saara',lambda y:u(y,['Tuaregues'],'DZA').union(u(y,['Tuat, Gourara e Tidikelt (oásis independentes)','Tribos saarauis'],'DZA').intersection(box(-3.2,29.2,9,38))),{'fr':'Argélia (França)','b':'Tribos do Sul-Oranês (independentes)'},P=.04,minkm2=1500)
@@ -112,7 +114,7 @@ PED=adm('ZAF','Limpopo').union(adm('ZAF','Mpumalanga')).intersection(faixa((29.5
 guerra('guerraboer','1899',lambda y:u(y,[CP,'Colônia de Natal'],'ZAF').intersection(box(20,-33,33,-24)),{'bo':'Norte do Natal e do Cabo (ocupação bôer)'},P=.03)
 # --- Chifre da África
 def dch(y): return unary_union([NE['ETH'].buffer(.004)]+([NE['ERI']] if y<=1889 else [])+([NE['DJI']] if y<=1883 else [])+([NE['SOL']] if y<=1883 else [])+([NE['SOM']] if y<=1888 else []))
-cada('ch',dch,dict(oro='Oromos',sid='Reinos sidamas, welayta e povos do Omo',kaf='Reino de Kaffa',har='Emirado de Harar',egi=[('1870-1884','§')],cla='Clãs somalis',afa='Afares (Aussa e outros sultanatos)',ita=[('1882-1884','Assab (Itália)'),('1885-1889','Possessões italianas do Mar Vermelho')],it95='Tigré (ocupação italiana)',maj='Sultanato dos Majeerteen',hob='Sultanato de Hobyo',zan='Costa do Benadir (Zanzibar)',zei='Zeila (vilaiete otomano do Iêmen)',sud=[('1870-1884',SE),('1885-1889',SM)],x=PN),P=.04,minkm2=300)
+cada('ch',dch,dict(xoa='Reino de Xoa',oro='Oromos',sid='Reinos sidamas, welayta e povos do Omo',kaf='Reino de Kaffa',har='Emirado de Harar',egi=[('1870-1884','§')],cla='Clãs somalis',afa='Afares (Aussa e outros sultanatos)',ita=[('1882-1884','Assab (Itália)'),('1885-1889','Possessões italianas do Mar Vermelho')],it95='Tigré (ocupação italiana)',maj='Sultanato dos Majeerteen',hob='Sultanato de Hobyo',zan='Costa do Benadir (Zanzibar)',zei='Zeila (vilaiete otomano do Iêmen)',sud=[('1870-1884',SE),('1885-1889',SM)],x=PN),P=.04,minkm2=300)
 Z0=Z; Z=[]
 for z in Z0:
     if z[0]!='§': Z.append(z); continue

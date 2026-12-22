@@ -332,7 +332,7 @@ guerraboer|ZA|br|1899-1899|Kimberley@-28.74,24.77;Mahikeng@-25.85,25.64;Ladysmit
 # --- Chifre da África
 ch|ET|eth|1870-1894|Adigrat@14.28,39.46
 ch|ET|eth|1896-1899|Adigrat@14.28,39.46
-ch|ET|eth|1870-1899|Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Fiche@9.8,38.73;Chagni@10.95,36.5
+ch|ET|eth|1870-1899|Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Chagni@10.95,36.5
 ch|ET|eth|1878-1899|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78
 ch|ET|oro|1870-1877|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78
 ch|ET|eth|1882-1899|Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85
@@ -441,3 +441,7 @@ lima|PE|pe|1881-1881|Ica@-14.07,-75.73;Pisco@-13.71,-76.2
 lima|PE|pe|1881-1882|Canta@-11.47,-76.62;Matucana@-11.84,-76.39;Tarma@-11.42,-75.69;Huancayo@-12.07,-75.2;Cerro de Pasco@-10.68,-76.26;Huaraz@-9.53,-77.53;Cajamarca@-7.16,-78.51;Otuzco@-7.9,-78.57;Huamachuco@-7.81,-78.05;Piura@-5.19,-80.63;Chota@-6.56,-78.65;Olmos@-5.98,-79.75;Yauyos@-12.46,-75.92;Ayacucho@-13.16,-74.22;Nazca@-14.83,-74.94;Huancavelica@-12.79,-74.98;Arequipa@-16.4,-71.54;Cañete@-13.08,-76.39;Casma@-9.47,-78.3;Barranca@-10.75,-77.76;Sihuas@-8.55,-77.63;Cajatambo@-10.47,-76.99;Churín@-10.81,-76.87
 az|AO|loz|1870-1890|Rivungo@-16.24,22.02;Lumbala N'guimbo@-14.1,21.43;Ninda@-14.9,21.4;Kalabo Oeste@-14.6,21.95
 az|AO|x|1870-1890|Mavinga@-15.79,20.36;Cangamba@-13.69,19.86;Cazombo@-11.89,22.89;Luena@-11.79,19.91;Dirico@-17.97,20.77;Lóvua@-11.6,23.5;Cuito Cuanavale@-15.16,19.17;Lucusse@-12.53,20.81
+ch|ET|xoa|1870-1877|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+ch|ET|eth|1878-1899|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+kingitanga|NZ|k|1870-1880|Te Kūiti@-38.33,175.17;Ōtorohanga@-38.19,175.21;Taumarunui@-38.88,175.26;Kawhia@-38.07,174.82;Piopio@-38.47,175.02
+kingitanga|NZ|nz|1870-1880|Ngāruawāhia@-37.67,175.15;Rangiriri@-37.43,175.13;Te Awamutu@-38.01,175.32;Cambridge@-37.88,175.44;Hamilton@-37.79,175.28;Kihikihi@-38.04,175.34;Raglan@-37.8,174.88;Tuakau@-37.26,174.95;Auckland@-36.85,174.76;New Plymouth@-39.06,174.08;Whanganui@-39.93,175.05;Taupō@-38.69,176.07;Rotorua@-38.14,176.25;Tauranga@-37.69,176.17;Tūrangi@-38.99,175.81;Matamata@-37.81,175.77;Thames@-37.14,175.54;Mōkau@-38.7,174.62;Ohakune@-39.42,175.4;Whangamōmona@-39.14,174.74;Tokoroa@-38.22,175.87;Mercer@-37.28,175.05

@@ -1,0 +1,84 @@
+# nome|ano1|ano2|líder em 31/dez|cargo|artigo (Wikipedia em inglês)
+Imamato do Cáucaso (Shamil)|1840|1858|Shamil|Imã|Imam Shamil
+Emirado de Abd el-Kader|1840|1842|Abd el-Kader|Emir|Emir Abdelkader
+Reino Celestial Taiping|1851|1863|Hong Xiuquan|Rei Celestial|Hong Xiuquan
+Terra do Rei maori (Kīngitanga)|1858|1859|Pōtatau Te Wherowhero|Rei|Pōtatau Te Wherowhero
+Terra do Rei maori (Kīngitanga)|1860|1869|Tāwhiao|Rei|Tāwhiao
+Reino de Xoa|1840|1846|Sahle Selassie|Rei|Sahle Selassie
+Reino de Xoa|1847|1854|Haile Melekot|Rei|Haile Melekot
+Reino de Xoa|1865|1869|Menelik II|Rei|Menelik II
+Império de Massina (Hamdallahi)|1840|1844|Seku Amadu|Almami|Seku Amadu
+Império de Massina (Hamdallahi)|1845|1851|Amadu II|Almami|Amadu II of Masina
+Império de Massina (Hamdallahi)|1852|1861|Amadu III|Almami|Amadu III of Masina
+México (governo conservador)|1858|1858|Manuel Robles Pezuela|Presidente|Manuel Robles Pezuela
+México (governo conservador)|1859|1859|Miguel Miramón|Presidente|Miguel Miramón
+México (governo liberal, Juárez)|1858|1859|Benito Juárez|Presidente|Benito Juárez
+México (República, governo Juárez)|1863|1866|Benito Juárez|Presidente|Benito Juárez
+México (Regência, ocupação francesa)|1863|1863|Juan Nepomuceno Almonte|Regente|Juan Almonte
+República Dominicana (governo da Restauração)|1863|1863|José Antonio Salcedo|Presidente|José Antonio Salcedo
+República Dominicana (governo da Restauração)|1864|1864|Gaspar Polanco|Presidente|Gaspar Polanco
+República Rio-Grandense (Farrapos)|1840|1840|Bento Gonçalves|Presidente|Bento Gonçalves da Silva
+República Rio-Grandense (Farrapos)|1843|1844|José Gomes Jardim|Presidente|Gomes Jardim
+Uruguai (governo da Defesa, Montevidéu)|1843|1850|Joaquín Suárez|Presidente interino|Joaquín Suárez
+Uruguai (governo do Cerrito, Oribe)|1843|1850|Manuel Oribe|Presidente|Manuel Oribe
+Guayaquil (governo de Guillermo Franco)|1859|1859|Guillermo Franco|Chefe supremo|Guillermo Franco
+Rivas (William Walker)|1856|1856|William Walker|Presidente|William Walker (filibuster)
+Paraguai (governo de Solano López)|1869|1869|Francisco Solano López|Presidente|Francisco Solano López
+Paraguai (governo provisório, ocupação aliada)|1869|1869|Cirilo Antonio Rivarola|Triúnviro|Cirilo Antonio Rivarola
+Governo Provisório do Rio Vermelho (Louis Riel)|1869|1869|Louis Riel|Presidente|Louis Riel
+Hungria (governo revolucionário)|1848|1848|Lajos Kossuth|Presidente do Comitê de Defesa Nacional|Lajos Kossuth
+Principado de Candaar|1842|1854|Kohan Dil Khan|Príncipe (sirdar)|Kohan Dil Khan
+Reino Pedi|1840|1860|Sekwati|Rei|Sekwati
+Reino Pedi (Sekhukhune)|1861|1869|Sekhukhune|Rei|Sekhukhune
+Reino dos makololos (Barotselândia)|1840|1850|Sebetwane|Rei|Sebetwane
+Reino dos makololos (Barotselândia)|1851|1851|Mamochisane|Rainha|Sekeletu
+Reino dos makololos (Barotselândia)|1852|1862|Sekeletu|Rei|Sekeletu
+Reino Yeke (Garanganze)|1856|1869|Msiri|Rei|Msiri
+Reino de Lagos|1840|1840|Oluwole|Oba|Oluwole (name)
+Reino de Lagos|1841|1844|Akitoye|Oba|Akitoye
+Reino de Lagos|1845|1850|Kosoko|Oba|Kosoko
+Reino de Lagos|1851|1852|Akitoye|Oba|Akitoye
+Reino de Lagos|1853|1860|Dosunmu|Oba|Dosunmu
+Reino Ndebele|1840|1867|Mzilikazi|Rei|Mzilikazi
+Império de Gaza|1840|1857|Soshangane|Rei|Soshangane
+Império de Gaza|1862|1869|Umzila|Rei|Mzila
+Sultanato de Johor|1862|1869|Abu Bakar|Marajá|Abu Bakar of Johor
+Sultanato de Selangor|1840|1856|Muhammad Shah|Sultão|Muhammad Shah of Selangor
+Sultanato de Selangor|1857|1869|Abdul Samad|Sultão|Abdul Samad of Selangor
+Emirado de Harar|1852|1855|Ahmad III ibn Abu Bakr|Emir|Ahmad III ibn Abu Bakr
+Emirado de Harar|1856|1869|Muhammad ibn Ali Abd ash-Shakur|Emir|Muhammad ibn 'Ali 'Abd ash-Shakur
+Griqualândia Oriental (griquas)|1863|1869|Adam Kok III|Capitão|Adam Kok III
+Griqualândia Ocidental (griquas)|1840|1851|Andries Waterboer|Capitão|Andries Waterboer
+Griqualândia Ocidental (griquas)|1852|1869|Nicolaas Waterboer|Capitão|Nicolaas Waterboer
+Sultanato de Pingnan (Yunnan)|1856|1869|Du Wenxiu|Sultão|Du Wenxiu
+Sultanato dos Majeerteen|1860|1869|Osman Mohamoud|Sultão|Osman Mohamoud (king)
+Principado de Samos (tributário do Império Otomano)|1840|1849|Stefan Bogoridi|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1850|1853|Alexandros Kallimachis|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1854|1858|Ion Ghica|Príncipe|Ion Ghica
+Principado de Samos (tributário do Império Otomano)|1859|1865|Miltiadis Aristarchis|Príncipe|Prince of Samos
+Principado de Samos (tributário do Império Otomano)|1866|1869|Pavlos Mousouros|Príncipe|Prince of Samos
+Landgraviato de Hesse-Homburg|1840|1845|Filipe|Landgrave|Philip, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1846|1847|Gustavo|Landgrave|Gustav, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1848|1865|Fernando|Landgrave|Ferdinand, Landgrave of Hesse-Homburg
+Principado de Reuss-Greiz (linha mais velha)|1840|1858|Henrique XX|Príncipe|Heinrich XX, Prince Reuss of Greiz
+Principado de Reuss-Greiz (linha mais velha)|1859|1866|Henrique XXII|Príncipe|Heinrich XXII, Prince Reuss of Greiz
+Principado de Reuss-Gera (linha mais nova)|1840|1853|Henrique LXII|Príncipe|Heinrich LXII, Prince Reuss Younger Line
+Principado de Reuss-Gera (linha mais nova)|1854|1866|Henrique LXVII|Príncipe|Heinrich LXVII, Prince Reuss Younger Line
+Ducado de Anhalt-Köthen|1840|1846|Henrique|Duque|Henry, Duke of Anhalt-Köthen
+Ducado de Anhalt-Köthen|1847|1852|Leopoldo IV|Duque|Leopold IV, Duke of Anhalt
+Ducado de Anhalt-Bernburg|1840|1862|Alexandre Carlos|Duque|Alexander Karl, Duke of Anhalt-Bernburg
+Ducado de Anhalt-Dessau|1840|1862|Leopoldo IV|Duque|Leopold IV, Duke of Anhalt
+Principado de Schwarzburg-Sondershausen|1840|1866|Günther Friedrich Karl II|Príncipe|Günther Friedrich Karl II, Prince of Schwarzburg-Sondershausen
+Principado de Schwarzburg-Rudolstadt|1840|1866|Friedrich Günther|Príncipe|Friedrich Günther, Prince of Schwarzburg-Rudolstadt
+Ducado de Saxe-Altemburgo|1840|1847|José|Duque|Joseph, Duke of Saxe-Altenburg
+Ducado de Saxe-Altemburgo|1848|1852|Jorge|Duque|Georg, Duke of Saxe-Altenburg
+Ducado de Saxe-Altemburgo|1853|1866|Ernesto I|Duque|Ernst I, Duke of Saxe-Altenburg
+Ducado de Saxe-Coburgo-Gota|1840|1843|Ernesto I|Duque|Ernest I, Duke of Saxe-Coburg and Gotha
+Ducado de Saxe-Coburgo-Gota|1844|1866|Ernesto II|Duque|Ernest II, Duke of Saxe-Coburg and Gotha
+Ducado de Saxe-Meiningen|1840|1865|Bernardo II|Duque|Bernhard II, Duke of Saxe-Meiningen
+Ducado de Saxe-Meiningen|1866|1866|Jorge II|Duque|Georg II, Duke of Saxe-Meiningen
+Grão-Ducado de Saxe-Weimar-Eisenach|1840|1852|Carlos Frederico|Grão-duque|Charles Frederick, Grand Duke of Saxe-Weimar-Eisenach
+Grão-Ducado de Saxe-Weimar-Eisenach|1853|1866|Carlos Alexandre|Grão-duque|Karl Alexander, Grand Duke of Saxe-Weimar-Eisenach
+Principado de Hohenzollern-Sigmaringen|1840|1847|Carlos|Príncipe|Karl, Prince of Hohenzollern-Sigmaringen
+Principado de Hohenzollern-Sigmaringen|1848|1849|Carlos Antônio|Príncipe|Karl Anton, Prince of Hohenzollern
+Principado de Hohenzollern-Hechingen|1840|1849|Frederico Guilherme Constantino|Príncipe|Constantine, Prince of Hohenzollern-Hechingen

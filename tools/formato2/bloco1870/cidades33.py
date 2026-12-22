@@ -312,7 +312,10 @@ Florianópolis -48.55 -27.6|1892 Brasil;1893 Desterro;1894 Brasil
 Macapá -51.07 0.03|1880 Império do Brasil/Brasil
 Calçoene -50.95 2.5|1890 Contestado
 Caiena -52.33 4.92|1880 Guiana Fr
-Port Stanley -57.85 -51.7|1880 Ilhas Malvinas'''
+Port Stanley -57.85 -51.7|1880 Ilhas Malvinas
+Ankober 39.73 9.59|1870 Reino de Xoa;1877 Reino de Xoa;1878 Abiss;1889 Abiss
+Te Kuiti 175.17 -38.33|1870 Terra do Rei;1880 Terra do Rei;1881 Nova Zel
+Kharan 65.42 28.58|1870 Kharan;1883 Kharan;1884 Índia Brit'''
 if __name__=='__main__':
     n=ok=0
     for l in T.split('\n'):
