@@ -41,3 +41,11 @@ jobs:
         run: |
           gh release delete apk --yes --cleanup-tag || true
           gh release create apk paises-do-mundo.apk --title "App Android (build ${{ github.run_number }})" --notes "Baixe paises-do-mundo.apk e instale no Android." --latest
+      - name: Publicar APK de teste (pré-release "apk-teste")
+        if: github.ref == 'refs/heads/teste-formato2'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp paises-do-mundo.apk paises-teste-formato2.apk
+          gh release delete apk-teste --yes --cleanup-tag || true
+          gh release create apk-teste paises-teste-formato2.apk --target "${{ github.sha }}" --prerelease --latest=false --title "Teste do formato novo (build ${{ github.run_number }})" --notes "Versão de teste; instala ao lado do app normal."
