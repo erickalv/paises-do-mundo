@@ -83,7 +83,12 @@ class Map2(
     val shapes: List<Shape2>, val cards: Map<String, Card2>, val years: IntRange,
     /** nomes do mapa atual cujo lugar uma forma nova cobriu, mas que têm bastante chão à vista em outra parte: o lugar novo */
     private val moved: Map<String, List<Card2.Place>>,
+    /** trechos de anos já refeitos: quem está no primeiro ano de um deles pode ter começado antes, e no último pode ter durado mais */
+    windows: List<IntRange>,
 ) {
+    val openStarts: Set<Int> = windows.map { it.first }.toSet()
+    val openEnds: Set<Int> = windows.map { it.last }.toSet()
+
     /** [u], do mapa atual, com o nome onde ainda se vê o chão dele; null quando as formas novas cobrem tudo (ou quase) */
     fun visible(u: YearUnit, y: Int): YearUnit? {
         if (unitAt(u.lon, u.lat, y) == null) return u
@@ -91,7 +96,6 @@ class Map2(
         return YearUnit(u.key, u.name, u.flag, p.lon, p.lat, u.members, u.historical, p.sr, u.dot, u.code, u.owner)
     }
     fun visible(name: String, lon: Double, lat: Double, y: Int) = unitAt(lon, lat, y) == null || moved[name]?.any { y >= it.y0 && y <= it.y1 } == true
-
 
     /** anos em que alguma coisa muda nestas formas, com o primeiro ano depois do fim */
     val cuts: List<Int> = (shapes.flatMap { listOf(it.y0, it.y1 + 1) } + cards.values.flatMap { c -> c.names.flatMap { listOf(it.first, it.second + 1) } } + years.first + (years.last + 1))
@@ -108,8 +112,9 @@ class Map2(
         return under.get(lon to lat).asReversed().firstNotNullOfOrNull { s -> if (y in s.y0..s.y1) cards[s.key]?.unit(y) else null }
     }
 
-    /** o mesmo, com folga: para um toque na costa, onde o mapa atual não tem ninguém */
-    fun unitNear(lon: Double, lat: Double, y: Int): YearUnit? = NEAR.firstNotNullOfOrNull { (dx, dy) -> unitAt(lon + dx, lat + dy, y) }
+    /** o mesmo, com folga de até [reach] graus, do mais perto para o mais longe: para um toque na beira, que as formas não cobrem */
+    fun unitNear(lon: Double, lat: Double, y: Int, reach: Double): YearUnit? =
+        NEAR.firstNotNullOfOrNull { (r, dx, dy) -> if (r > reach) null else unitAt(lon + dx, lat + dy, y) }
 
     private val unitCache = android.util.LruCache<Int, List<YearUnit>>(8)
 
@@ -119,8 +124,15 @@ class Map2(
         return unitCache.get(y) ?: cards.values.mapNotNull { it.unit(y) }.sortedByDescending { it.sr }.also { unitCache.put(y, it) }
     }
 
-    private companion object {
-        val NEAR = listOf(0.08, 0.16).flatMap { r -> listOf(r to 0.0, -r to 0.0, 0.0 to r, 0.0 to -r) }
+    companion object {
+        /** folga de um toque: no mar do mapa atual; na sobra de terra de um território já coberto; na beira de um país de hoje */
+        const val SEA = 0.16
+        const val STRIP = 0.08
+        const val EDGE = 0.02
+        private val NEAR = listOf(EDGE, 0.04, STRIP, SEA).flatMap { r ->
+            val d = r * 0.7071
+            listOf(r to 0.0, -r to 0.0, 0.0 to r, 0.0 to -r, d to d, d to -d, -d to d, -d to -d).map { Triple(r, it.first, it.second) }
+        }
     }
 }
 
@@ -142,8 +154,10 @@ object Shapes2 {
         val cards = LinkedHashMap<String, Card2>()
         for (k in u.keys()) cards[k] = card(k, cards.size, u.getJSONObject(k))
         val years = o.getJSONArray("anos")
+        val w = o.getJSONArray("trechos")
         val v = o.getJSONObject("v")
-        return Map2(shapes, cards, years.getInt(0)..years.getInt(1), v.keys().asSequence().associateWith { places(v.getJSONArray(it)) })
+        return Map2(shapes, cards, years.getInt(0)..years.getInt(1), v.keys().asSequence().associateWith { places(v.getJSONArray(it)) },
+            List(w.length()) { i -> w.getJSONArray(i).let { it.getInt(0)..it.getInt(1) } })
     }
 
     private fun spans(a: JSONArray?): Spans = if (a == null) emptyList() else List(a.length()) { i -> a.getJSONArray(i).let { Triple(it.getInt(0), it.getInt(1), it.getString(2)) } }

@@ -735,10 +735,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val su = snapUnitAt(info.snap, lon, lat)
             val code = info.snapMap!!.getOrElse(su) { -1 }
             val u = info.units.getOrNull(code)
-            if (su < 0) return data.map2?.unitNear(lon, lat, y)?.let { picked2(it, y) }
+            if (su < 0) return data.map2?.unitNear(lon, lat, y, Map2.SEA)?.let { picked2(it, y) }
+            // sobra de terra entre a forma nova e a costa: é da forma, a não ser que o território do mapa atual ainda apareça no ano
+            val n = data.map2
+            if (n != null && (u == null || n.visible(u, y) == null)) n.unitNear(lon, lat, y, Map2.STRIP)?.let { return picked2(it, y) }
             return if (u == null || u.name.isEmpty()) Picked(UNKNOWN, "blank", null, code, emptySet())
             else Picked(u.name, u.flag, u.owner ?: mongolOwner(u.name, y), code, emptySet())
         }
+        data.map2?.unitNear(lon, lat, y, Map2.EDGE)?.let { return picked2(it, y) }
         if (piece < 0) return null
         val code = info.unitOfPiece.getOrElse(piece) { -1 }
         val u = info.units.getOrNull(code) ?: return null
@@ -825,7 +829,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             }
         }
         val from = if (r.first <= data.histFrom) "antes de ${yearLabel(data.histFrom)}" else yearLabel(r.first)
+        // quem já estava no primeiro ano de um trecho refeito pode ter começado antes: o mapa não garante a data
+        val open = data.map2?.let { r.first in it.openStarts && it.unitAt(p[0], p[1], r.first) != null } == true
         return when {
+            open && r.last >= data.histTo -> "desde $from ou antes"
+            open -> "até ${yearLabel(r.last)}"
             r.last >= data.histTo -> "desde $from"
             r.first == r.last -> "só em ${yearLabel(r.first)}"
             else -> "de $from a ${yearLabel(r.last)}"
@@ -885,7 +893,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         for (y in years.take(400)) {
             val info = data.yearInfo(y)
             val u = data.unitsOn(y).firstOrNull { it.name == t.name } ?: continue
-            val piece = if (info.snap >= 0) {
+            // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
+            val piece = if (info.snap >= 0 || u.code >= Card2.CODE) {
                 val l = Math.toRadians(u.lon); val p = Math.toRadians(u.lat)
                 host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
             } else info.unitOfPiece.indexOfFirst { it == u.code }
@@ -1065,11 +1074,16 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             out
         }
     }
-    private fun yearsOf(name: String, year: Int): String? {
+    private val yearsByName: Map<String, List<IntRange>> by lazy { data.territories.associate { it.name to it.years } }
+    private fun yearsOf(u: YearUnit, year: Int): String? {
+        val name = u.name
         if (GENERIC.containsMatchIn(name)) return null
-        val r = yearsByBase[splitName(name).first]?.firstOrNull { year in it } ?: return null
-        val startKnown = r.first > data.yearlyFrom && r.first != data.modernFrom
+        // nos anos de hoje, "Iêmen (governo houthi de Saná)" tem os anos desse governo, não os do Iêmen
+        val own = u.code >= Card2.CODE && year >= data.modernFrom
+        val r = (if (own) yearsByName[name] else yearsByBase[splitName(name).first])?.firstOrNull { year in it } ?: return null
+        val startKnown = r.first > data.yearlyFrom && r.first != data.modernFrom && data.map2?.openStarts?.contains(r.first) != true
         val ongoing = r.last >= data.histTo
+        if (!ongoing && data.map2?.openEnds?.contains(r.last) == true) return null
         return when {
             startKnown && ongoing -> "${yearLabel(r.first)}–"
             startKnown && r.first == r.last -> yearLabel(r.first)
@@ -1096,8 +1110,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val pickedCodes = pks.map { it.second.code }.toSet()
         val pickedNames = if (data.map2 == null) emptySet() else pks.map { it.second.name }.toSet()   // teste: a parte do mesmo Estado no outro formato
         if (histLabels) data.unitsOn(y).filter { it.code !in pickedCodes && it.name !in pickedNames }
-            .sortedWith(compareByDescending<YearUnit> { it.historical }.thenByDescending { it.sr })
-            .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it.name, y)) }
+            .sortedWith(compareByDescending<YearUnit> { it.historical && (it.code < Card2.CODE || y < data.modernFrom) }.thenByDescending { it.sr })
+            .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it, y)) }
         if (labelCache.size >= 4) labelCache.clear()
         labelCache[key] = out
         return out

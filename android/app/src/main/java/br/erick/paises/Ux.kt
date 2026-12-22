@@ -463,8 +463,8 @@ fun PlaceCard(model: AppModel) {
                     items(list.size) { i ->
                         val r = list[i]
                         // the first name of the ruler has no known start
-                        val from = if (r.y0 <= data.histFrom) "antes" else yearLabel(r.y0)
-                        Column(Modifier.width(104.dp).clickable { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
+                        val from = if (r.y0 <= data.histFrom) "antes" else if (r.openStart) "já em ${yearLabel(r.y0)}" else yearLabel(r.y0)
+                        Column(Modifier.width(104.dp).clickable(onClickLabel = "ir para ${yearLabel(r.y0)}") { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
                             Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Line))
                             Text(from, color = if (i == now) Gold else TextC, fontSize = Type.caption, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 3.dp))
                             Text(r.name, color = Muted, fontSize = Type.micro, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)

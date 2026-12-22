@@ -45,8 +45,8 @@ class YearUnit(
     val owner: String? = null,    // who the unit belongs to (colonies, dependencies, occupied land)
 )
 
-/** who a point belonged to from year [y0] on */
-class Reign(val y0: Int, val name: String, val flag: String, val owner: String?)
+/** who a point belonged to from year [y0] on; [openStart]: already there in [y0], the first year of a redrawn stretch, maybe since before */
+class Reign(val y0: Int, val name: String, val flag: String, val owner: String?, val openStart: Boolean = false)
 
 /** unitOfPiece: unit code of each piece of today's map (1946–2026).
  *  snap/snapMap: before 1946, which historical map is used and the unit code of each of its units. */
@@ -553,10 +553,11 @@ class GeoData(ctx: Context) {
     fun timeline(lon: Double, lat: Double, piece: Int): List<Reign> {
         val out = ArrayList<Reign>()
         var last = ""
-        fun add(y: Int, name: String, flag: String, owner: String?) {
-            val base = name.substringBefore(" (").trim()
+        // [n2]: unidade do formato novo. Nos anos de hoje a nota entre parênteses é quem governa ("Iêmen (governo houthi de Saná)"): fica
+        fun add(y: Int, name: String, flag: String, owner: String?, n2: Boolean = false) {
+            val base = if (n2 && y >= modernFrom) name else name.substringBefore(" (").trim()
             if (base != last) {
-                if (base.isNotEmpty()) out += Reign(y, base, flag, owner)
+                if (base.isNotEmpty()) out += Reign(y, base, flag, owner, openStart = n2 && y in map2!!.openStarts)
                 // a gap is shown as such, so the name before it does not seem to last until the next one
                 else if (out.isNotEmpty()) out += Reign(y, "Sem informação", "blank", null)
             }
@@ -574,15 +575,18 @@ class GeoData(ctx: Context) {
             val row = g.getOrNull(su)
             // no formato novo as formas mudam também dentro do trecho de um mapa atual
             for (yy in listOf(y) + map2?.cuts.orEmpty().filter { it > y && it <= end }) {
-                val u = map2?.unitAt(lon, lat, yy) ?: if (su < 0) map2?.unitNear(lon, lat, yy) else null
-                if (u != null) add(yy, u.name, u.flag, u.owner)
+                val n = map2
+                val covered = n != null && (su < 0 || row == null || uRows[row].let { !n.visible(it.name, it.lon, it.lat, yy) })
+                val u = n?.unitAt(lon, lat, yy) ?: if (covered) n?.unitNear(lon, lat, yy, if (su < 0) Map2.SEA else Map2.STRIP) else null
+                if (u != null) add(yy, u.name, u.flag, u.owner, n2 = true)
                 else if (row == null) add(yy, "", "blank", null) else uRows[row].let { add(yy, it.name, it.flag, it.owner) }
             }
         }
         if (piece >= 0) for (y in maxOf(modernFrom, histFrom)..histTo) {
             val info = yearInfo(y)
-            val u = info.units.getOrNull(info.unitOfPiece.getOrElse(piece) { -1 })
-            add(y, u?.name.orEmpty(), u?.flag ?: "blank", u?.owner)
+            val n = map2?.let { it.unitAt(lon, lat, y) ?: it.unitNear(lon, lat, y, Map2.EDGE) }
+            val u = n ?: info.units.getOrNull(info.unitOfPiece.getOrElse(piece) { -1 })
+            add(y, u?.name.orEmpty(), u?.flag ?: "blank", u?.owner, n2 = n != null)
         }
         return out
     }
