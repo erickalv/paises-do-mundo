@@ -30,11 +30,13 @@ shapes=sorted(shapes,key=lambda s:(s['c'],-s['g'].area))  # incertos embaixo, ce
 out=[];npts=0
 for i,s in enumerate(shapes):
     g=s['g']; polys=[g] if g.geom_type=='Polygon' else [x for x in g.geoms if x.geom_type=='Polygon']
-    rings=[]
+    pp=[]
     for pg in polys:
+        rr=[]
         for r in [pg.exterior,*pg.interiors]:
-            c=[[round(x*100),round(y*100)] for x,y in r.coords]; npts+=len(c); rings.append(c)
-    out.append({'id':i,'n':s['n'],'y0':s['y0'],'y1':s['y1'],'c':s['c'],'f':s['s'],'r':rings})
+            c=[[round(x*100),round(y*100)] for x,y in r.coords]; npts+=len(c); rr.append(c)
+        pp.append(rr)
+    out.append({'id':i,'n':s['n'],'y0':s['y0'],'y1':s['y1'],'c':s['c'],'f':s['s'],'p':pp})
 raw=json.dumps(out,separators=(',',':')).encode()
 print('formas',len(out),'cliopatria',sum(1 for s in out if s['c']==2),'hb',sum(1 for s in out if s['c']==0),'pontos',npts,'KB',len(raw)//1024,'gzip KB',len(zlib.compress(raw,9))//1024)
 json.dump(out,open('eu-merged.json','w'),separators=(',',':'))

@@ -42,3 +42,8 @@ Arestas compartilhadas e certeza por aresta (hoje a certeza é por forma), recor
 ## Arestas compartilhadas: resultado do experimento (22/dez)
 Teste em 1100 e 1200 (`tools/formato2/arcs.py`, biblioteca `topojson` 2.2): depois de resolver as sobreposições por prioridade, os 104–107 Estados do ano deram ~5.700–6.350 pontos como contornos independentes e **~8.100–8.300 pontos em 1.540–1.590 arcos** com arestas compartilhadas. Ou seja, **não ficou mais leve**: as bordas da Cliopatria entre vizinhos não coincidem vértice a vértice, então a topologia cria muitos arcos curtos (frestas e sobras).
 **Decisão** (regra do plano: se não for mais leve nem mais fiel, voltar para contornos independentes com "snap" nas junções): o piloto fica com **contornos independentes + prioridade de desenho**, e a certeza por forma. A topologia compartilhada fica como otimização opcional, só depois de um passo de "snap" que alinhe os vértices de vizinhos; o registro está em `docs/decisoes/2026-12-22-arestas.md`.
+
+## Harness WebGL2 (22/dez)
+`tools/formato2/harness.mjs DADOS.json GlobeRenderer.kt PASTA 1100 1200` extrai os shaders de preenchimento e de linha **direto do app** (`VS_FILL`, `FS_FILL`, `VS_LINE`, `FS_LINE`), triangula as formas e desenha o globo no Chrome headless. Imagens: `webgl-1100.png`, `webgl-1200.png` (tracejado = certeza baixa).
+- Preparo (triangulação de 1.593 formas): ~0,8 s no computador da nuvem; desenho de um ano (~106 formas): 12–29 ms em renderização por software (SwiftShader). Não é o tempo no celular.
+- A coordenada em 1/100 de grau é a mesma que o shader do app já lê, então o dado pode ir direto para a GPU.
