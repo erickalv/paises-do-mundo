@@ -12,6 +12,8 @@ import javax.microedition.khronos.egl.EGLConfig
 import javax.microedition.khronos.opengles.GL10
 import kotlin.math.abs
 import kotlin.math.cos
+import kotlin.math.hypot
+import kotlin.math.roundToInt
 import kotlin.math.sin
 
 /** What the renderer needs to know about the camera for one frame. */
@@ -297,7 +299,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private val shapes2: List<Shape2>? by lazy {
         runCatching { Shapes2.load(ctx) }.onFailure { android.util.Log.e("Shapes2", "hist2.bin não lido", it) }.getOrNull()
     }
-    /** forma -> [vao dos triângulos, vao das linhas, nº de segmentos] */
+    /** forma -> [vao dos triângulos, vao dos lados firmes, nº deles, vao dos lados incertos, nº deles] */
     private val shape2Vaos = HashMap<Shape2, IntArray>()
 
     private fun drawShapes2(v: View3D, st: Style, border: FloatArray, width: Float) {
@@ -310,8 +312,12 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             glUniform4f(glGetUniformLocation(progFill, "uColor"), s.rgb[0], s.rgb[1], s.rgb[2], 1f)
             glBindVertexArray(g[0])
             glDrawArrays(GL_TRIANGLES, 0, s.triangles.size / 2)
-            // certeza baixa: linha tracejada
-            lines(v, g[1], g[2], texOwner, 1, border, width, if (s.certainty == 2) 0f else 4f * v.density)
+            if (g[2] > 0) lines(v, g[1], g[2], texOwner, 1, border, width, 0f)
+            if (g[4] > 0) {
+                // trecho incerto: a cor da forma apaga por baixo a linha do vizinho (cujos traços tapariam os vãos) e o tracejado vem em cima
+                lines(v, g[3], g[4], texOwner, 1, floatArrayOf(s.rgb[0], s.rgb[1], s.rgb[2], 1f), width + 1f * v.density)
+                lines(v, g[3], g[4], texOwner, 2, border, width * 1.3f, 4f * v.density)
+            }
         }
         glBindVertexArray(0)
     }
@@ -322,16 +328,29 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         vbo(shortBuf(s.triangles), s.triangles.size * 2)
         glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 4, 0)
         glBindVertexArray(0)
-        val segs = ArrayList<Float>()
-        fun add(lon: Short, lat: Short) {
-            val l = Math.toRadians(lon / 100.0); val p = Math.toRadians(lat / 100.0)
-            segs.add((cos(p) * sin(l)).toFloat()); segs.add(sin(p).toFloat()); segs.add((cos(p) * cos(l)).toFloat())
+        val firm = sides(s.firm)
+        val loose = sides(s.loose)
+        return intArrayOf(fill, if (firm.n > 0) lineVao(firm) else 0, firm.n, if (loose.n > 0) lineVao(loose) else 0, loose.n)
+    }
+
+    /** pares de pontos (lon, lat em 1/100 de grau) -> segmentos na esfera */
+    private fun sides(ll: ShortArray): Pack.Segs {
+        val xyz = FloatArray(ll.size / 2 * 3)
+        for (i in 0 until ll.size / 2) {
+            val l = Math.toRadians(ll[i * 2] / 100.0); val p = Math.toRadians(ll[i * 2 + 1] / 100.0)
+            xyz[i * 3] = (cos(p) * sin(l)).toFloat(); xyz[i * 3 + 1] = sin(p).toFloat(); xyz[i * 3 + 2] = (cos(p) * cos(l)).toFloat()
         }
-        for (r in s.rings) for (i in 0 until r.size / 2 - 1) {
-            add(r[i * 2], r[i * 2 + 1]); add(r[i * 2 + 2], r[i * 2 + 3])
+        val out = segsOf(xyz)
+        // distância percorrida até cada ponta (1/100 de grau), para o tracejado seguir de um lado para o outro
+        var run = 0.0
+        for (i in 0 until out.n) {
+            val a = i * 4
+            if (i > 0 && (ll[a] != ll[a - 2] || ll[a + 1] != ll[a - 1])) run = 0.0
+            out.data[i * 8 + 6] = run.roundToInt().toShort()
+            run += hypot((ll[a + 2] - ll[a]) * cos(Math.toRadians(ll[a + 1] / 100.0)), (ll[a + 3] - ll[a + 1]).toDouble())
+            out.data[i * 8 + 7] = run.roundToInt().toShort()
         }
-        val q = segsOf(segs.toFloatArray())
-        return intArrayOf(fill, lineVao(q), q.n)
+        return out
     }
 
     private fun useDetail(v: View3D, on: Boolean) {
@@ -704,7 +723,7 @@ layout(location = 1) in vec3 aB;
 layout(location = 2) in float aEnd;
 layout(location = 3) in float aSide;
 layout(location = 4) in vec2 aPieces;
-uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways;
+uniform sampler2D uUnit; uniform float uWidth; uniform int uAlways; uniform highp float uDash;
 out float vZ; out float vT; out float vS;
 void main() {
     vec3 A = uRot * aA; vec3 B = uRot * aB;
@@ -720,11 +739,15 @@ void main() {
     vec2 n = vec2(-dir.y, dir.x);
     vec2 p = mix(sa, sb, aEnd) + n * aSide * uWidth * 0.5 + dir * (aEnd * 2.0 - 1.0) * uWidth * 0.5;
     vT = aEnd * len;   // distance along the segment, in pixels (for dashes)
+    if (uAlways == 2) {   // aPieces = distance along the whole line at A and at B, in 1/100 degree: dashes run on across short segments
+        float k = uR * radians(0.01);
+        vT = mod(aPieces.x * k, uDash * 2.0) + aEnd * (aPieces.y - aPieces.x) * k;
+    }
     gl_Position = toClip(p);
 }"""
         const val FS_LINE = """#version 300 es
 precision mediump float;
-uniform vec4 uColor; uniform float uDash; uniform int uSoft; in float vZ; in float vT; in float vS; out vec4 o;
+uniform vec4 uColor; uniform highp float uDash; uniform int uSoft; in float vZ; in float vT; in float vS; out vec4 o;
 void main() {
     if (vZ < 0.0 || (uDash > 0.0 && mod(vT, uDash * 2.0) > uDash)) discard;
     o = uColor;
