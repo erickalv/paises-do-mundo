@@ -5,7 +5,7 @@ Mesmo método de `../bloco1919/`: cada ano é uma divisão completa do mundo. A 
 Decisões: `docs/decisoes/2026-12-22-bloco-1900-1918.md`. Lista: `docs/bloco1900/territorios.md`. Formas prontas (1900–2026): `docs/bloco1900/formas.json.gz`.
 
 ## Como refazer
-Copie para uma pasta de trabalho, nesta ordem, `../bloco1919/`, esta pasta por cima e `../pecas.py`, `../pack-pecas.mjs`, `../confere_pecas.py`. Precisa do que o bloco 1919 pede e, dele, `bloco.pkl`, `m3.pkl`, `eras.pkl` e `bruto.pkl`. Os caminhos estão no começo de cada script. Depois: `./roda.sh`.
+Copie para uma pasta de trabalho, nesta ordem, `../bloco1919/`, esta pasta por cima e `../pecas.py`, `../linhas.py`, `../pack-linhas.mjs`, `../confere_pecas.py`. Precisa do que o bloco 1919 pede e, dele, `bloco.pkl`, `m3.pkl`, `eras.pkl` e `bruto.pkl`. Os caminhos estão no começo de cada script. Depois: `./roda.sh`.
 
 Mudou só uma cidade, um nome ou uma ficha? Rode de `roda2.py` em diante.
 

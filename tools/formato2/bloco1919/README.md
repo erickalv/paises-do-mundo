@@ -10,7 +10,7 @@ Aqui o método muda. Até 1946 o mapa de países de hoje servia de base; de 1919
 Decisões: `docs/decisoes/2026-12-22-bloco-1919-1945.md`. Lista: `docs/bloco1919/territorios.md`. Formas prontas (1900–2026, com as correções feitas depois): `docs/bloco1900/formas.json.gz`.
 
 ## Como refazer
-Copie esta pasta e `../pecas.py`, `../pack-pecas.mjs`, `../confere_pecas.py` para uma pasta de trabalho com `ne/` (Natural Earth, como no bloco 2000–2026). Precisa de `/home/user/work/dl` (`tools/fontes.sh`: `ohm-polys.jsonl`, `cliopatria.geojson`, `admin1.geojson`), do `bloco.pkl` do bloco 1946–1974 e das saídas do piloto. Os caminhos estão no começo de cada script. Depois: `./roda.sh`.
+Copie esta pasta e `../pecas.py`, `../linhas.py`, `../pack-linhas.mjs`, `../confere_pecas.py` para uma pasta de trabalho com `ne/` (Natural Earth, como no bloco 2000–2026). Precisa de `/home/user/work/dl` (`tools/fontes.sh`: `ohm-polys.jsonl`, `cliopatria.geojson`, `admin1.geojson`), do `bloco.pkl` do bloco 1946–1974 e das saídas do piloto. Os caminhos estão no começo de cada script. Depois: `./roda.sh`.
 
 Mudou só uma cidade, um nome ou uma ficha? Rode de `roda2.py` em diante.
 

@@ -18,7 +18,7 @@ Entradas: `bash tools/fontes.sh` (Cliopatria, OHM, historical-basemaps, Natural 
 | 8c | `python3 vida.py eu3.json nomes.json` | compara a duração de cada Estado com o Wikidata |
 | 8d | `python3 emenda.py eu3.json eu4.json` | leva até a fronteira de verdade os Estados que a janela cortava em linha reta |
 | 8e | `python3 rotulos.py eu4.json nomes.json atributos.json hist2.json` | ficha de cada entidade: lugar do nome em cada ano, área, bandeira, a quem pertence, religião, governo e líder |
-| 9 | `python3 pecas.py eu4.json pec.json` e `EARCUT=.../earcut.js node pack-pecas.mjs pec.json hist2.bin` | corta em pedaços sem repetição, triangula e empacota para o app (formato "PDM3"); `confere_pecas.py eu4.json hist2.bin` compara as áreas. `pack-tri.mjs` é o formato anterior ("PDMU"), sete vezes maior |
+| 9 | `python3 pecas.py eu4.json pec.json` , `python3 linhas.py pec.json lin.json` e `EARCUT=.../earcut.js node pack-linhas.mjs lin.json hist2.bin` | corta em pedaços sem repetição, separa as fronteiras das cores (cada uma guardada uma vez, sem o que ficaria escondido, com os pontos que bastam para o globo de longe), triangula e empacota para o app (formato "PDM4"); `confere_pecas.py eu4.json hist2.bin` compara as áreas. `pack-tri.mjs` é o formato anterior ("PDMU"), sete vezes maior |
 | 10 | `node harness.mjs hist2.bin GlobeRenderer.kt PASTA 1100 1200@22,41,3200` | desenha o mesmo arquivo com os shaders do app (ano@longitude,latitude,raio); use o `GlobeRenderer.kt` do branch `teste-formato2` |
 
 `entidades.txt` é a peça central: uma linha por Estado ou povo, com o nome em cada fonte, o código do Wikidata e a quem pertencia em cada período.
