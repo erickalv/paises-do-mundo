@@ -105,7 +105,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progFillU = program(VS_FILLU, FS_FILLU)
         fillPalSrc = null; fillPalSnap = -1
         fillVaos.clear(); allVaos.clear()
-        shape2Vaos.clear()
+        shape2Vaos.clear(); uniforms.clear()
         snapVaos.clear()
         cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
@@ -187,7 +187,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUseProgram(progLand)
         common(progLand, v)
         glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texPal)
-        glUniform1i(glGetUniformLocation(progLand, "uPal"), 0)
+        glUniform1i(loc(progLand, "uPal"), 0)
         glBindVertexArray(vaoLand)
         // land marks the stencil, so the yellow fill of a tapped historical unit stays on land
         glEnable(GL_STENCIL_TEST)
@@ -198,7 +198,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         if (new.isNotEmpty()) {
             glStencilMask(NEW); glStencilFunc(GL_ALWAYS, NEW, NEW)
             glColorMask(false, false, false, false)
-            for (s in new) fillShape2(v, s, NO_COLOR)
+            glUseProgram(progFill); common(progFill, v)
+            for (s in new) fillShape2(s, NO_COLOR)
             glColorMask(true, true, true, true); glStencilMask(0xFF)
         }
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
@@ -240,9 +241,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         // dots for tiny places
         glUseProgram(progDot)
         common(progDot, v)
-        glUniform1f(glGetUniformLocation(progDot, "uSize"), (2f * (3.2f + minOf(3f, v.zoom * 0.12f)) + 2f) * v.density)
-        glUniform1f(glGetUniformLocation(progDot, "uHide"), 600f * v.density * v.density)
-        glUniform4fv(glGetUniformLocation(progDot, "uRing"), 1, rgba(th.border), 0)
+        glUniform1f(loc(progDot, "uSize"), (2f * (3.2f + minOf(3f, v.zoom * 0.12f)) + 2f) * v.density)
+        glUniform1f(loc(progDot, "uHide"), 600f * v.density * v.density)
+        glUniform4fv(loc(progDot, "uRing"), 1, rgba(th.border), 0)
         glBindVertexArray(vaoDot)
         glDrawArrays(GL_POINTS, 0, dotCount)
         // shading and rim
@@ -299,8 +300,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUseProgram(progFillU)
         common(progFillU, v)
         glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texFillPal)
-        glUniform1i(glGetUniformLocation(progFillU, "uFillPal"), 0)
-        glUniform1f(glGetUniformLocation(progFillU, "uAlpha"), alpha)
+        glUniform1i(loc(progFillU, "uFillPal"), 0)
+        glUniform1f(loc(progFillU, "uAlpha"), alpha)
         glBindVertexArray(all[0])
         glDrawElements(GL_TRIANGLES, all[1], GL_UNSIGNED_INT, 0)
     }
@@ -311,26 +312,48 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     private fun shape2Vaos(s: Shape2) = shape2Vaos.getOrPut(s) { shape2Vao(s) }
 
-    private fun fillShape2(v: View3D, s: Shape2, c: FloatArray) {
+    // Um ano medieval tem mais de cem formas e até quatro desenhos por forma: a câmera e o resto que não muda entre elas vão
+    // uma vez só para cada programa (beginShapes2), e cada desenho manda apenas o que é dele.
+    private fun beginShapes2(v: View3D) {
+        glUseProgram(progFill); common(progFill, v)
+        glUseProgram(progLine); common(progLine, v)
+        glUniform1i(loc(progLine, "uSoft"), 0)
+        glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, texOwner)
+        glUniform1i(loc(progLine, "uUnit"), 1)
+    }
+
+    /** a câmera já tem de estar no progFill */
+    private fun fillShape2(s: Shape2, c: FloatArray) {
         glUseProgram(progFill)
-        common(progFill, v)
-        glUniform4f(glGetUniformLocation(progFill, "uColor"), c[0], c[1], c[2], c[3])
+        glUniform4f(loc(progFill, "uColor"), c[0], c[1], c[2], c[3])
         glBindVertexArray(shape2Vaos(s)[0])
         glDrawArrays(GL_TRIANGLES, 0, s.triangles.size / 2)
     }
 
+    /** lados de uma forma, depois de beginShapes2; always como em lines() */
+    private fun sideLines(vao: Int, count: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float) {
+        glUseProgram(progLine)
+        glUniform1f(loc(progLine, "uWidth"), maxOf(1f, widthPx))
+        glUniform1i(loc(progLine, "uAlways"), always)
+        glUniform1f(loc(progLine, "uDash"), dashPx)
+        glUniform4fv(loc(progLine, "uColor"), 1, color, 0)
+        glBindVertexArray(vao)
+        glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, count)
+    }
+
     /** as formas do ano, das de baixo para as de cima */
     private fun drawShapes2(v: View3D, st: Style, shapes: List<Shape2>, border: FloatArray, width: Float) {
+        beginShapes2(v)
         if (st.theme.photo != null) { drawShapes2OverPhoto(v, st, shapes, border, width); return }
         for (s in shapes) {
             val c = st.fills2[s.key] ?: s.color
             val g = shape2Vaos(s)
-            fillShape2(v, s, c)
-            if (g[2] > 0) lines(v, g[1], g[2], texOwner, 1, border, width, 0f)
+            fillShape2(s, c)
+            if (g[2] > 0) sideLines(g[1], g[2], 1, border, width, 0f)
             if (g[4] > 0) {
                 // trecho incerto: a cor da forma apaga por baixo a linha do vizinho (cujos traços tapariam os vãos) e o tracejado vem em cima
-                lines(v, g[3], g[4], texOwner, 1, c, width + 1f * v.density)
-                lines(v, g[3], g[4], texOwner, 2, border, width * 1.3f, 4f * v.density)
+                sideLines(g[3], g[4], 1, c, width + 1f * v.density, 0f)
+                sideLines(g[3], g[4], 2, border, width * 1.3f, 4f * v.density)
             }
         }
         glBindVertexArray(0)
@@ -343,11 +366,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         for (s in shapes.asReversed()) {
             val g = shape2Vaos(s)
             glStencilFunc(GL_EQUAL, 0, DONE); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
-            if (g[2] > 0) lines(v, g[1], g[2], texOwner, 1, border, width, 0f)
-            if (g[4] > 0) lines(v, g[3], g[4], texOwner, 2, border, width * 1.3f, 4f * v.density)
+            if (g[2] > 0) sideLines(g[1], g[2], 1, border, width, 0f)
+            if (g[4] > 0) sideLines(g[3], g[4], 2, border, width * 1.3f, 4f * v.density)
             // pinta e marca de uma vez: a marca impede também que dois triângulos da mesma forma pintem o mesmo ponto
             glStencilMask(DONE); glStencilFunc(GL_NOTEQUAL, DONE, DONE); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
-            fillShape2(v, s, st.fills2[s.key] ?: NO_COLOR)
+            fillShape2(s, st.fills2[s.key] ?: NO_COLOR)
             glStencilMask(0xFF)
         }
         glDisable(GL_STENCIL_TEST)
@@ -450,7 +473,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
         glUseProgram(progFill)
         common(progFill, v)
-        glUniform4f(glGetUniformLocation(progFill, "uColor"), rgb[0], rgb[1], rgb[2], if (rgb.size > 3) rgb[3] else 1f)
+        glUniform4f(loc(progFill, "uColor"), rgb[0], rgb[1], rgb[2], if (rgb.size > 3) rgb[3] else 1f)
         glBindVertexArray(fill[0])
         glBindBuffer(GL_ARRAY_BUFFER, fill[2])
         for (c in m.chunkUnit.indices) {
@@ -460,23 +483,28 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
     }
 
+    /** program -> uniform name -> location: asking the driver again on every draw cost more than the drawing itself */
+    private val uniforms = HashMap<Int, HashMap<String, Int>>()
+
+    private fun loc(p: Int, name: String): Int = uniforms.getOrPut(p) { HashMap() }.getOrPut(name) { glGetUniformLocation(p, name) }
+
     private fun common(p: Int, v: View3D) {
-        glUniformMatrix3fv(glGetUniformLocation(p, "uRot"), 1, false, v.rot, 0)
-        glUniform1f(glGetUniformLocation(p, "uR"), v.r)
-        glUniform2f(glGetUniformLocation(p, "uCenter"), v.cx, v.cy)
-        glUniform2f(glGetUniformLocation(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
+        glUniformMatrix3fv(loc(p, "uRot"), 1, false, v.rot, 0)
+        glUniform1f(loc(p, "uR"), v.r)
+        glUniform2f(loc(p, "uCenter"), v.cx, v.cy)
+        glUniform2f(loc(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
     }
 
     private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float = 0f, soft: Boolean = false) {
         glUseProgram(progLine)
         common(progLine, v)
-        glUniform1f(glGetUniformLocation(progLine, "uWidth"), maxOf(1f, widthPx))
-        glUniform1i(glGetUniformLocation(progLine, "uAlways"), always)
-        glUniform1f(glGetUniformLocation(progLine, "uDash"), dashPx)
-        glUniform1i(glGetUniformLocation(progLine, "uSoft"), if (soft) 1 else 0)
-        glUniform4fv(glGetUniformLocation(progLine, "uColor"), 1, color, 0)
+        glUniform1f(loc(progLine, "uWidth"), maxOf(1f, widthPx))
+        glUniform1i(loc(progLine, "uAlways"), always)
+        glUniform1f(loc(progLine, "uDash"), dashPx)
+        glUniform1i(loc(progLine, "uSoft"), if (soft) 1 else 0)
+        glUniform4fv(loc(progLine, "uColor"), 1, color, 0)
         glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, unitTex)
-        glUniform1i(glGetUniformLocation(progLine, "uUnit"), 1)
+        glUniform1i(loc(progLine, "uUnit"), 1)
         glBindVertexArray(vao)
         glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, count)   // count = segments: one quad each
     }
@@ -485,27 +513,27 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     private fun drawQuad(v: View3D, mode: Int, th: Theme) {
         glUseProgram(progBg)
-        glUniform1f(glGetUniformLocation(progBg, "uR"), v.r)
-        glUniform2f(glGetUniformLocation(progBg, "uCenter"), v.cx, v.cy)
-        glUniform2f(glGetUniformLocation(progBg, "uViewport"), v.w.toFloat(), v.h.toFloat())
-        glUniform1i(glGetUniformLocation(progBg, "uMode"), mode)
-        glUniform1f(glGetUniformLocation(progBg, "uPx"), v.density)
-        glUniformMatrix3fv(glGetUniformLocation(progBg, "uRot"), 1, false, v.rot, 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uSea0"), 1, rgba(th.sea0), 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uSea1"), 1, rgba(th.sea1), 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uGlow"), 1, rgba(th.glow), 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uRim"), 1, rgba(th.rim), 0)
-        glUniform1f(glGetUniformLocation(progBg, "uShade"), th.shade)
+        glUniform1f(loc(progBg, "uR"), v.r)
+        glUniform2f(loc(progBg, "uCenter"), v.cx, v.cy)
+        glUniform2f(loc(progBg, "uViewport"), v.w.toFloat(), v.h.toFloat())
+        glUniform1i(loc(progBg, "uMode"), mode)
+        glUniform1f(loc(progBg, "uPx"), v.density)
+        glUniformMatrix3fv(loc(progBg, "uRot"), 1, false, v.rot, 0)
+        glUniform3fv(loc(progBg, "uSea0"), 1, rgba(th.sea0), 0)
+        glUniform3fv(loc(progBg, "uSea1"), 1, rgba(th.sea1), 0)
+        glUniform3fv(loc(progBg, "uGlow"), 1, rgba(th.glow), 0)
+        glUniform3fv(loc(progBg, "uRim"), 1, rgba(th.rim), 0)
+        glUniform1f(loc(progBg, "uShade"), th.shade)
         glActiveTexture(GL_TEXTURE2); glBindTexture(GL_TEXTURE_2D, texPhoto)
-        glUniform1i(glGetUniformLocation(progBg, "uPhoto"), 2)
-        glUniform1i(glGetUniformLocation(progBg, "uHasPhoto"), if (texPhoto != 0) 1 else 0)
-        glUniform1f(glGetUniformLocation(progBg, "uTexels"), photoTexels)
+        glUniform1i(loc(progBg, "uPhoto"), 2)
+        glUniform1i(loc(progBg, "uHasPhoto"), if (texPhoto != 0) 1 else 0)
+        glUniform1f(loc(progBg, "uTexels"), photoTexels)
         val d = detailAt
         glActiveTexture(GL_TEXTURE3); glBindTexture(GL_TEXTURE_2D, texDetail)
-        glUniform1i(glGetUniformLocation(progBg, "uDetail"), 3)
-        glUniform1i(glGetUniformLocation(progBg, "uHasDetail"), if (d != null && texDetail != 0 && detail.visible) 1 else 0)
-        if (d != null) glUniform4f(glGetUniformLocation(progBg, "uWin"), d.u, d.v, d.du, d.dv)
-        glUniform1f(glGetUniformLocation(progBg, "uDetTexels"), detailTexels)
+        glUniform1i(loc(progBg, "uDetail"), 3)
+        glUniform1i(loc(progBg, "uHasDetail"), if (d != null && texDetail != 0 && detail.visible) 1 else 0)
+        if (d != null) glUniform4f(loc(progBg, "uWin"), d.u, d.v, d.du, d.dv)
+        glUniform1f(loc(progBg, "uDetTexels"), detailTexels)
         glBindVertexArray(vaoQuad)
         glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
     }
