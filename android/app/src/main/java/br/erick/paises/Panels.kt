@@ -86,6 +86,20 @@ private val REGION_ALIASES = listOf(
     RegionAlias("Beni", "Região hoje boliviana: no mapa, povos indígenas até 1681 (Beni desde 1682)", 1650, -65.5, -14.0),
 )
 
+/** how well [norm] answers [q], best first: the same name, a name that opens with it as a word, a word inside, a name or a word that starts with it, the rest */
+internal fun searchRank(norm: String, q: String): Int {
+    if (norm == q) return 0
+    var best = 5
+    var i = norm.indexOf(q)
+    while (i >= 0) {
+        val starts = i == 0 || !norm[i - 1].isLetterOrDigit()
+        val ends = i + q.length == norm.length || !norm[i + q.length].isLetterOrDigit()
+        if (starts) best = minOf(best, if (ends) (if (i == 0) 1 else 2) else (if (i == 0) 3 else 4))
+        i = norm.indexOf(q, i + 1)
+    }
+    return best
+}
+
 /** every territory that ever appears on the map */
 @Composable
 fun SearchScreen(model: AppModel, host: GlobeHost) {
@@ -93,7 +107,7 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     val all = model.data.territories
     val nq = normSearch(q.trim())
     val list = remember(nq) {
-        if (nq.isEmpty()) all else all.filter { nq in it.norm }.sortedBy { if (it.norm.startsWith(nq)) 0 else 1 }
+        if (nq.isEmpty()) all else all.filter { nq in it.norm }.sortedBy { searchRank(it.norm, nq) }
     }
     val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { nq in it.norm } }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
@@ -121,7 +135,9 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
             if (list.isEmpty() && regs.isEmpty()) "Nenhum território com esse nome" else "${list.size + regs.size} resultados",
             color = Muted, fontSize = Type.label, modifier = Modifier.padding(start = 24.dp, top = 12.dp, bottom = 8.dp),
         )
-        LazyColumn(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 16.dp)) {
+        // each new query starts at its best answer (the list would stay on the row that was on top)
+        val state = remember(nq) { androidx.compose.foundation.lazy.LazyListState() }
+        LazyColumn(Modifier.fillMaxWidth().weight(1f).padding(horizontal = 16.dp), state = state) {
             if (regs.isNotEmpty()) items(regs, key = { "r:" + it.name }) { r ->
                 Row(
                     Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(Sheet).heightIn(min = 64.dp)
