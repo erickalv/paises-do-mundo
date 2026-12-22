@@ -16,3 +16,25 @@ Recorte pela costa, arestas compartilhadas, certeza por aresta, cruzamento com O
 ## Decisões desta rodada (registradas)
 - Prioridade por área (maior embaixo) em vez de subtrair vizinhos: guarda cada forma uma única vez. Conservador: nada é apagado das fontes.
 - Escopo do piloto limitado à Cliopatria porque ela já traz período (`FromYear`/`ToYear`) por forma, o que o formato novo exige.
+
+# Segunda rodada (22/dez/2026): costa e cruzamento com hb e OHM
+
+Scripts: `coast.py`, `hbcmp.py`, `triple.py`, `merge.py` em `tools/formato2/`. Resultado: `eu-merged.json.gz`, imagens `m1100.png` e `m1200.png`.
+
+## O que as fontes mostram (Europa, janela -12..45 E, 34..72 N; % da terra da janela)
+| Ano | Cliopatria deixa vazio | hb tem entidade nesse vazio | desse vazio, OHM também cobre |
+|---|---|---|---|
+| 1000 | 37,0% | 35,1% | 2,9% |
+| 1100 | 26,9% | 23,6% | 12,3% |
+| 1200 | 20,7% | 17,4% | 11,8% |
+| 1300 | 17,7% | 15,3% | 10,5% |
+
+A Cliopatria não cobre o norte e o leste (sámis, povos fino-úgricos, Rus', cumanos, Khazares, etc.). O historical-basemaps preenche quase tudo, mas **quase sempre sozinho**: só ~3–12% é confirmado também pelo OHM. O OHM sozinho acrescenta só ~1–2%.
+Terra sem forma nenhuma e forma no mar: forma no mar é pequena (~16–19 graus²) e some com o recorte pela costa; o recorte está no `merge.py` para as formas do hb e ainda não para as da Cliopatria.
+
+## Decisão desta rodada (conservadora, a pedido do Erick)
+Fonte única não vira "fato": as áreas que só o hb nomeia entram com **certeza baixa** (`c=0`) e são desenhadas em tom claro com borda solta, **por baixo** das formas certas (`c=2`, Cliopatria). Só preenchem terra que a Cliopatria **nunca** cobre durante o intervalo da validade do mapa do hb. Resultado: 1.484 formas certas + 109 de certeza baixa, 144 mil pontos, **227 KB comprimidos** para Europa 1000–1300.
+Registrado em `docs/decisoes/2026-12-22-hb-fonte-unica.md`.
+
+## Ainda por fazer no piloto
+Arestas compartilhadas e certeza por aresta (hoje a certeza é por forma), recorte das formas da Cliopatria pela costa, uso do OHM para elevar a certeza das áreas do hb, ligação com nomes/bandeiras/líderes/religião, e leitura em Kotlin com chave de compatibilidade.
