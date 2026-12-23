@@ -2,7 +2,7 @@
 
 Mesmo método de `../bloco1815/`: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. Reinos, guerras e ocupações entram por cima, desenhados pelas cidades de `pontos36.txt`, em linha solta.
 
-Decisões: `docs/decisoes/2026-12-22-bloco-1800-1814.md`. Lista: `docs/bloco1800/territorios.md`. As formas prontas, já com as correções do bloco seguinte, estão em `docs/bloco1500/formas.json.xz`.
+Decisões: `docs/decisoes/2026-12-22-bloco-1800-1814.md`. Lista: `docs/bloco1800/territorios.md`. As formas prontas, já com as correções do bloco seguinte, estão em `docs/bloco1475/formas.json.xz`.
 
 ## Como refazer
 Copie para uma pasta de trabalho, nesta ordem, `../bloco1919/`, `../bloco1900/`, `../bloco1870/`, `../bloco1840/`, `../bloco1815/`, esta pasta por cima e `../pecas.py`, `../linhas.py`, `../pack-linhas.mjs`, `../confere_pecas.py`. Precisa do que o bloco 1815 pede e, dele, `bloco.pkl`, `eras.pkl`, `m3.pkl`, `d2.pkl`, `ohm.pkl` e `bruto.pkl` (os caminhos estão no começo de cada script). Depois: `./roda.sh`. Os artigos citados nas fichas são baixados por `wp.py`.

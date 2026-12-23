@@ -134,7 +134,7 @@ Ochakov 31.54 46.62|1775 Império Oto;1787 Império Oto;1788 Yedisan
 Kherson 32.61 46.64|1763 Canato da Cri/Sich/Império Oto;1775 Império Russo;1788 Império Russo
 Istambul 28.98 41.01|1763 Império Oto;1788 Império Oto
 Azov 39.42 47.11|1775 Império Russo;1788 Império Russo
-Kerch 36.47 45.35|1770 Canato da Cri;1771 Canato da Cri/Império Russo;1775 Império Russo;1788 Império Russo
+Kerch 36.47 45.35|1770 Império Oto;1771 Canato da Cri/Império Russo;1775 Império Russo;1788 Império Russo
 Bakhchysarai 33.86 44.75|1763 Canato da Cri;1770 Canato da Cri;1772 Canato da Cri;1782 Canato da Cri;1783 Império Russo;1788 Império Russo
 Melitopol 35.37 46.85|1763 Canato da Cri;1782 Canato da Cri;1783 Império Russo
 Nikopol 34.39 47.57|1763 Sich de Zap;1774 Sich de Zap;1775 Império Russo;1788 Império Russo
