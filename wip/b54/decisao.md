@@ -53,4 +53,9 @@ Segunda parte do bloco 4.1 (1450–1499), com a queda de Constantinopla, da Sér
 - **Nordeste da Estônia** da Livônia até 1557, não da Suécia.
 - **Alto Kama e alto Vyatka** só de Moscou depois da Grande Perm (1472) e da Terra de Vyatka (1489).
 - **Majapahit** só leva o nome de Daha depois de 1478.
+- **Estepe cazaque:** o Canato Cazaque só existe desde 1465, no Chu e no Talas. Até 1427 vale a Horda de Ouro; de 1428 a 1467, o canato uzbeque de Abu'l-Khayr.
+- **Azov** é a Tana de venezianos e genoveses até 1474. **Cabo Verde** fica sem dono até 1461. **Shaki** só é canato no século XVIII; antes, senhores locais. **Moers** só passa aos Neuenahr em 1519. **Urbino** é ducado desde 1474 e a **Frísia Oriental**, condado desde outubro de 1464.
+- **Hada, Hoifa, Ula e Yehe** só aparecem como reinos desde 1520; antes, tribos jurchéns.
+- **Religião:** 34 Estados alemães, a Livônia e Neuchâtel apareciam como protestantes desde 1450, e os reinos de Celebes, Sumatra e Bornéu como muçulmanos antes da conversão. Agora cada um muda no ano da mudança (`reforma.txt`, com o artigo de onde veio a data). Onde a data local não foi achada, o campo fica vazio de 1518 a 1554.
+- **Descrições** que citavam governantes de séculos depois só valem desde a época deles (`textos.txt`).
 - **Interior do Brasil** até 1869: decisão própria (`2026-12-24-interior-do-brasil-1534-1869.md`).

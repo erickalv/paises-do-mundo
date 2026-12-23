@@ -111,7 +111,7 @@ def _chama(x): return _f(x)
 def geo(P): return unary_union([shape({'type':'Polygon','coordinates':[[(x/100,y/100) for x,y in r] for r in p]}).buffer(0) for p in P])
 if __name__=='__main__':
     from multiprocessing import Pool
-    import sys; sys.path.insert(0,'/home/user'); import reforma; reforma.aplica(E)   # religião e descrição que só valem desde um ano
+    import sys; sys.path.insert(0,'/home/user'); import reforma; reforma.aplica(E); reforma.funda(E)   # religião e descrição que só valem desde um ano
     import gc; gc.collect(); gc.freeze()
     # REUSA=1: aproveita as formas já fechadas (fin.pkl) quando só a segunda parte falhou
     if os.environ.get('REUSA'):

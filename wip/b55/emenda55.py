@@ -189,6 +189,9 @@ def _une(de,para,y0_,y1_,g_=None):
                 if a_<=b_: F3.append(dict(t,y0=a_,y1=b_))
             t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
 _une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
+# ==== acertos só deste bloco
+antes("Canato de Tiumen (Abu'l-Khayr)",1427,'Canato de Tiumen (Hajji Muhammad)','Canato')   # Abu'l-Khayr só desde 1428 (Wikipedia: Khanate of Sibir)
+_une('Cabo Verde',None,A,B1)   # ilhas desertas até 1462
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):

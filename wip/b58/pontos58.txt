@@ -63,8 +63,7 @@ ac|CM|x|1350-1374|Ngaoundéré@7.32,13.58;Tibati@6.47,12.63;Tignère@7.37,12.65;
 ac|CM|bor|1350-1374|Kousséri@12.08,15.03;Makary@12.58,14.45
 ac|TD|wad|1350-1374|Abéché@13.83,20.83;Ati@13.21,18.34;Oum Hadjer@13.3,19.69;Biltine@14.53,20.92;Goz Beïda@12.22,21.41;Am Timan@11.03,20.28;Am Dam@12.76,20.47;Guéréda@14.52,22.08;Mongo@12.18,18.69;Arada@15.02,20.67
 ac|TD|bag|1350-1374|Massenya@11.4,16.17;Bousso@10.48,16.72;Bokoro@12.38,17.06;Massaguet@12.48,15.44;Melfi@11.06,17.94;Moïto@12.58,16.56
-ac|TD|bor|1350-1374|N'Djamena@12.11,15.04
-ac|TD|bul|1350-1374|Mao@14.12,15.31;Moussoro@13.64,16.49;Bol@13.46,14.71;Nokou@14.58,14.78;Rig Rig@14.27,14.35;Salal@14.85,17.22
+ac|TD|bor|1350-1374|N'Djamena@12.11,15.04;Mao@14.12,15.31;Moussoro@13.64,16.49;Bol@13.46,14.71;Nokou@14.58,14.78;Rig Rig@14.27,14.35;Salal@14.85,17.22
 ac|TD|x|1350-1374|Moundou@8.57,16.09;Sarh@9.15,18.39;Doba@8.65,16.85;Koumra@8.91,17.55;Laï@9.4,16.3;Bongor@10.28,15.37;Pala@9.36,14.9;Kélo@9.31,15.81;Kyabé@9.45,18.94;Moïssala@8.34,17.77;Goré@7.92,16.63;Haraze@9.92,20.8;Baibokoum@7.75,15.68
 ac|TD|tub|1350-1374|Faya-Largeau@17.93,19.1;Bardaï@21.35,17.0;Fada@17.18,21.58;Aozou@21.82,17.43;Zouar@20.45,16.52;Ounianga Kébir@19.05,20.49;Koro Toro@16.08,18.5;Kouba Olanga@15.78,18.3;Bahaï@15.75,23.0
 ac|CF|x|1350-1374|Bangui@4.37,18.56;Berbérati@4.26,15.79;Bouar@5.93,15.6;Bossangoa@6.49,17.45;Bambari@5.77,20.67;Kaga-Bandoro@6.99,19.19;Bria@6.54,21.99;Mobaye@4.32,21.18;Bozoum@6.32,16.38;Sibut@5.72,19.08;Nola@3.53,16.04;Batangafo@7.3,18.29;Kembé@4.62,21.89;Paoua@7.24,16.44;Ndélé@8.41,20.65;Birao@10.28,22.79;Ouadda@8.08,22.4;Tiringoulou@9.58,22.15;Chá@9.3,20.9
@@ -291,13 +290,13 @@ les|PL,LT,LV,BY,UA,RU|sm|1350-1358|Toropets@56.5,31.63;Zapadnaya Dvina@56.26,32.
 les|PL,LT,LV,BY,UA,RU|l|1359-1374|Toropets@56.5,31.63;Zapadnaya Dvina@56.26,32.07;Nelidovo@56.23,32.79;Bely@55.83,32.95;Velizh@55.6,31.2;Krychaw@53.71,31.71;Mstsislaw@54.02,31.72
 les|PL,LT,LV,BY,UA,RU|l|1350-1374|Pustoshka@56.33,29.36;Nevel@56.02,29.93;Gomel@52.44,30.98;Sebezh@56.28,28.48;Usvyaty@55.75,30.75;Zbarazh@49.66,25.78;Zviahel@50.59,27.62;Olevsk@51.22,27.65;Sarny@51.34,26.6;Biała Podlaska@52.03,23.12;Białystok@53.13,23.16;Bielsk Podlaski@52.77,23.19;Suwałki@54.1,22.93;Augustów@53.84,22.98;Brest@52.1,23.69;Pinsk@52.12,26.1;Kobryn@52.21,24.36;Slutsk@53.02,27.55;Babruysk@53.14,29.22;Lyakhavichy@53.04,26.27;Slonim@53.09,25.32;Mazyr@52.05,29.27;Alytus@54.4,24.05;Marijampolė@54.56,23.35;Volkovysk@53.16,24.45;Mogilev@53.9,30.34;Shklow@54.21,30.29;Rahachow@53.08,30.05;Vilnius@54.69,25.28;Minsk@53.9,27.57;Barysaw@54.23,28.5;Lepel@54.88,28.69;Talachyn@54.41,29.69;Oshmyany@54.42,25.94;Trakai@54.64,24.93;Kaunas@54.9,23.9;Švenčionys@55.13,26.16;Lida@53.89,25.3;Navahrudak@53.6,25.83;Hlybokaye@55.14,27.69;Maladzyechna@54.31,26.84;Grodno@53.68,23.83;Kėdainiai@55.29,23.98;Biržai@56.2,24.75;Panevėžys@55.73,24.36;Tykocin@53.21,22.77;Bykhaw@53.52,30.25;Haradok@55.46,29.98;Polotsk@55.49,28.79;Verkhnyadzvinsk@55.78,27.94;Ostroh@50.33,26.52;Rivne@50.62,26.25;Lutsk@50.75,25.33;Kovel@51.21,24.71;Vitebsk@55.19,30.2;Orsha@54.51,30.43;Surazh@55.41,30.73;Šiauliai@55.93,23.32;Raseiniai@55.38,23.12;Telšiai@55.98,22.25
 les|PL,LT,LV,BY,UA,RU|kv|1350-1361|Lubny@50.02,33.0;Myrhorod@49.96,33.61;Korsun@49.43,31.26;Lysianka@49.25,30.83;Bohuslav@49.55,30.88;Zvenyhorodka@49.08,30.97;Stavyshche@49.39,30.2;Bila Tserkva@49.8,30.11;Fastiv@50.08,29.92;Berdychiv@49.9,28.58;Ovruch@51.32,28.81;Korosten@50.95,28.64;Hadiach@50.37,33.99;Chudniv@50.05,28.12;Pereiaslav@50.07,31.45;Kyiv@50.45,30.52;Cherkasy@49.44,32.06;Kaniv@49.75,31.46;Zhytomyr@50.25,28.66
-les|PL,LT,LV,BY,UA,RU|l|1350-1365|Chełm@51.14,23.47
-les|PL,LT,LV,BY,UA,RU|p|1366-1369|Chełm@51.14,23.47
-les|PL,LT,LV,BY,UA,RU|l|1370-1374|Chełm@51.14,23.47
+les|PL,LT,LV,BY,UA,RU|l|1350-1365|Chełm@51.14,23.47;Volodymyr@50.85,24.32
+les|PL,LT,LV,BY,UA,RU|p|1366-1369|Chełm@51.14,23.47;Volodymyr@50.85,24.32
+les|PL,LT,LV,BY,UA,RU|l|1370-1374|Chełm@51.14,23.47;Volodymyr@50.85,24.32
 les|PL,LT,LV,BY,UA,RU|sm|1350-1374|Safonovo@55.12,33.24;Dorogobuzh@54.91,33.3;Spas-Demensk@54.41,34.02;Vyazma@55.21,34.3;Roslavl@53.95,32.86;Yelnya@54.58,33.18;Smolensk@54.78,32.05;Krasny@54.57,31.43;Demidov@55.27,31.52
 les|PL,LT,LV,BY,UA,RU|po|1362-1374|Haisyn@48.81,29.39;Khmilnyk@49.56,27.96;Kamianets-Podilskyi@48.68,26.58;Zhvanets@48.55,26.49;Khmelnytskyi@49.42,26.99;Medzhybizh@49.44,27.41;Bar@49.08,27.68;Sataniv@49.25,26.26;Mohyliv@48.45,27.8;Letychiv@49.38,27.62
 les|PL,LT,LV,BY,UA,RU|k|1350-1374|Gdańsk@54.35,18.65;Puck@54.72,18.41;Kartuzy@54.33,18.2;Tczew@54.09,18.78;Chojnice@53.7,17.56;Starogard@53.97,18.53;Tuchola@53.59,17.86;Toruń@53.01,18.6;Brodnica@53.26,19.4;Grudziądz@53.48,18.75;Elbląg@54.16,19.4;Malbork@54.03,19.03;Sztum@53.92,19.03;Nowy Staw@54.13,19.01;Lidzbark Warmiński@54.13,20.58;Braniewo@54.38,19.82;Orneta@54.11,20.13;Olsztyn@53.78,20.48;Biskupiec@53.86,20.96
-les|PL,LT,LV,BY,UA,RU|p|1350-1374|Rypin@53.07,19.41;Lipno@52.85,19.18;Dobrzyń@52.64,19.32;Bydgoszcz@53.12,18.0;Chortkiv@49.02,25.8;Wałcz@53.28,16.47;Włocławek@52.65,19.07;Częstochowa@50.81,19.12;Lublin@51.25,22.57;Zamość@50.72,23.25;Rzeszów@50.04,22.0;Nowy Sącz@49.62,20.69;Krosno@49.69,21.77;Tarnów@50.01,20.99;Oświęcim@50.04,19.24;Siedlce@52.17,22.29;Balvi@57.13,27.27;Līvāni@56.35,26.18;Rezekne@56.51,27.33;Ludza@56.55,27.72;Daugavpils@55.87,26.52;Krāslava@55.9,27.17;Kalisz@51.76,18.09;Sieradz@51.6,18.73;Piotrków@51.41,19.7;Gniezno@52.53,17.6;Radom@51.4,21.15;Sandomierz@50.68,21.75;Kielce@50.87,20.63;Konin@52.22,18.25;Łuków@51.93,22.38;Poznań@52.41,16.93;Kościan@52.09,16.65;Leszno@51.84,16.57;Międzyrzecz@52.44,15.58;Kraków@50.06,19.94;Łowicz@52.11,19.95;Łęczyca@52.06,19.2;Bochnia@49.97,20.43;Wieliczka@49.99,20.06;Inowrocław@52.8,18.26;Gniewkowo@52.89,18.41
+les|PL,LT,LV,BY,UA,RU|p|1350-1374|Rypin@53.07,19.41;Lipno@52.85,19.18;Dobrzyń@52.64,19.32;Bydgoszcz@53.12,18.0;Inowrocław@52.8,18.26;Gniewkowo@52.89,18.41;Chortkiv@49.02,25.8;Wałcz@53.28,16.47;Włocławek@52.65,19.07;Częstochowa@50.81,19.12;Lublin@51.25,22.57;Zamość@50.72,23.25;Rzeszów@50.04,22.0;Nowy Sącz@49.62,20.69;Krosno@49.69,21.77;Tarnów@50.01,20.99;Oświęcim@50.04,19.24;Siedlce@52.17,22.29;Balvi@57.13,27.27;Līvāni@56.35,26.18;Rezekne@56.51,27.33;Ludza@56.55,27.72;Daugavpils@55.87,26.52;Krāslava@55.9,27.17;Kalisz@51.76,18.09;Sieradz@51.6,18.73;Piotrków@51.41,19.7;Gniezno@52.53,17.6;Radom@51.4,21.15;Sandomierz@50.68,21.75;Kielce@50.87,20.63;Konin@52.22,18.25;Łuków@51.93,22.38;Poznań@52.41,16.93;Kościan@52.09,16.65;Leszno@51.84,16.57;Międzyrzecz@52.44,15.58;Kraków@50.06,19.94;Łowicz@52.11,19.95;Łęczyca@52.06,19.2;Bochnia@49.97,20.43;Wieliczka@49.99,20.06
 les|PL,LT,LV,BY,UA,RU|p|1350-1371|Ternopil@49.55,25.59;Sniatyn@48.45,25.57;Kolomyia@48.53,25.04;Berezhany@49.45,24.94;Lviv@49.84,24.03;Przemyśl@49.78,22.77
 les|PL,LT,LV,BY,UA,RU|hg|1372-1374|Ternopil@49.55,25.59;Sniatyn@48.45,25.57;Kolomyia@48.53,25.04;Berezhany@49.45,24.94;Lviv@49.84,24.03;Przemyśl@49.78,22.77
 les|PL,LT,LV,BY,UA,RU|p|1350-1369|Wieluń@51.22,18.57
@@ -367,9 +366,9 @@ pers|IR|jl|1357-1374|Hamadan@34.8,48.52;Zanjan@36.68,48.5;Qazvin@36.27,50.0;Tehr
 pers|IR|jl|1350-1374|Kermanshah@34.32,47.07;Sanandaj@35.31,47.0;Hoveyzeh@31.46,48.07;Khorramshahr@30.44,48.17
 pers|IR|mz|1357-1374|Qom@34.64,50.88;Isfahan@32.65,51.67;Kashan@33.98,51.44;Arak@34.09,49.69;Shahr-e Kord@32.33,50.86;Saveh@35.02,50.36
 pers|IR|ij|1350-1356|Isfahan@32.65,51.67;Kashan@33.98,51.44;Shahr-e Kord@32.33,50.86
-pers|IR|ij|1350-1352|Shiraz@29.6,52.53;Kazerun@29.62,51.65;Bushehr@28.97,50.84;Fasa@28.94,53.65;Abadeh@31.16,52.65;Yasuj@30.67,51.58;Behbahan@30.6,50.24;Neyriz@29.2,54.33
-pers|IR|mz|1353-1374|Shiraz@29.6,52.53;Kazerun@29.62,51.65;Bushehr@28.97,50.84;Fasa@28.94,53.65;Abadeh@31.16,52.65;Yasuj@30.67,51.58;Behbahan@30.6,50.24;Neyriz@29.2,54.33
-pers|IR|mz|1350-1374|Yazd@31.9,54.36;Kerman@30.28,57.08;Bam@29.1,58.36;Sirjan@29.45,55.68;Rafsanjan@30.4,56.0;Baft@29.23,56.6;Ahvaz@31.32,48.67;Shushtar@32.05,48.86;Dezful@32.38,48.4
+pers|IR|ij|1350-1352|Shiraz@29.6,52.53;Kazerun@29.62,51.65;Bushehr@28.97,50.84;Fasa@28.94,53.65;Abadeh@31.16,52.65;Yasuj@30.67,51.58;Behbahan@30.6,50.24;Neyriz@29.2,54.33;Lar@27.68,54.34
+pers|IR|mz|1353-1374|Shiraz@29.6,52.53;Kazerun@29.62,51.65;Bushehr@28.97,50.84;Fasa@28.94,53.65;Abadeh@31.16,52.65;Yasuj@30.67,51.58;Behbahan@30.6,50.24;Neyriz@29.2,54.33;Lar@27.68,54.34
+pers|IR|mz|1350-1374|Yazd@31.9,54.36;Kerman@30.28,57.08;Bam@29.1,58.36;Sirjan@29.45,55.68;Rafsanjan@30.4,56.0;Baft@29.23,56.6;Ahvaz@31.32,48.67;Shushtar@32.05,48.86;Dezful@32.38,48.4;Jiroft@28.68,57.74;Kahnuj@27.95,57.7
 pers|IR|lk|1350-1374|Khorramabad@33.49,48.36
 pers|IR|tt|1350-1352|Semnan@35.58,53.39;Gorgan@36.84,54.43;Damghan@36.17,54.35;Shahrud@36.42,54.97;Gonbad@37.25,55.17
 pers|IR|sb|1353-1355|Semnan@35.58,53.39;Gorgan@36.84,54.43;Damghan@36.17,54.35;Shahrud@36.42,54.97;Gonbad@37.25,55.17
@@ -379,7 +378,6 @@ pers|IR|jq|1350-1374|Mashhad@36.3,59.6;Quchan@37.1,58.51;Bojnurd@37.47,57.33
 pers|IR|sb|1350-1374|Nishapur@36.21,58.8;Sabzevar@36.21,57.68
 pers|IR|kt|1350-1374|Torbat@35.27,59.22;Qaen@33.73,59.18;Birjand@32.87,59.22;Tabas@33.6,56.92;Gonabad@34.35,58.68;Kashmar@35.24,58.47
 pers|IR|mi|1350-1374|Nehbandan@31.54,60.04;Zabol@31.03,61.5
-pers|IR|ti|1350-1374|Lar@27.68,54.34;Jiroft@28.68,57.74;Kahnuj@27.95,57.7
 pers|IR|x|1350-1374|Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Khash@28.22,61.21
 anat|TR|km|1350-1374|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Silifke@36.38,33.93;Karaman@37.18,33.22;Mut@36.64,33.44
 anat|TR|et|1350-1374|Kayseri@38.73,35.48;Sivas@39.75,37.02;Tokat@40.31,36.55;Suşehri@40.16,38.09;Yozgat@39.82,34.8;Çorum;Şebinkarahisar@40.29,38.42
@@ -456,18 +454,18 @@ alb|AL|zb|1360-1374|Shkodër
 alb|AL|se|1350-1357|Lezhë
 alb|AL|al|1358-1374|Lezhë
 anat|TR|al|1350-1374|Alanya
-cem|FR|v|1350-1374|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Châteauroux;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon;Dreux;Harfleur@49.507,0.198
+cem|FR|v|1350-1374|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Châteauroux;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon;Dreux;Harfleur@49.507,0.198;Toulouse;Albi;Castres;Aurillac;Guéret;Mende;Le Blanc;Saint-Flour;Cholet;Muret
 cem|FR|nv|1350-1363|Mantes@48.99,1.72
 cem|FR|v|1364-1374|Mantes@48.99,1.72
 cem|FR|e|1360-1368|Abbeville
 cem|FR|v|1350-1359|Abbeville
-cem|FR|v|1369-1374|Abbeville;Périgueux;Montauban;Auch
-cem|FR|e|1361-1371|Poitiers;Saintes;Angoulême
-cem|FR|v|1350-1360|Poitiers;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Auch;Tarbes;Condom
-cem|FR|v|1372-1374|Poitiers;Saintes;Angoulême
+cem|FR|v|1369-1374|Abbeville;Périgueux;Montauban;Auch;Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde
+cem|FR|e|1361-1371|Poitiers;Saintes;Angoulême;Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay
+cem|FR|v|1350-1360|Poitiers;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Auch;Tarbes;Condom;Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay;Cognac;Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde;Rodez
+cem|FR|v|1372-1374|Poitiers;Saintes;Angoulême;Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay
 cem|FR|e|1361-1370|Limoges
 cem|FR|v|1371-1374|Limoges
-cem|FR|e|1361-1368|Périgueux;Montauban;Auch
+cem|FR|e|1361-1368|Périgueux;Montauban;Auch;Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde
 cem|FR|e|1361-1369|Agen;Tarbes;Condom
 cem|FR|v|1370-1374|Agen;Tarbes;Condom
 cem|FR|v|1350-1353|Avranches;Carentan;Valognes;Bernay;Pont-Audemer;Cherbourg@49.63,-1.62
@@ -484,20 +482,11 @@ mor|GR|ac|1350-1357|Corinto@37.91,22.88
 mor|GR|ac_|1358-1374|Corinto@37.91,22.88
 mor|GR|ac|1350-1374|Pyrgos@37.67,21.44;Andravida@37.91,21.27;Patras@38.25,21.73;Kyparissia@37.25,21.67;Kalamata@37.04,22.11;Chalandritsa@38.1,21.79
 gales|GB|i|1350-1374|Caernarfon@53.14,-4.27;Conwy@53.28,-3.83;Beaumaris@53.26,-4.09;Holyhead@53.31,-4.63;Rhuddlan@53.29,-3.47;Flint@53.25,-3.13;Denbigh@53.18,-3.42;Wrexham@53.05,-2.99;Shrewsbury@52.71,-2.75;Welshpool@52.66,-3.15;Montgomery@52.56,-3.15;Ludlow@52.37,-2.72;Hereford@52.06,-2.72;Monmouth@51.81,-2.71;Abergavenny@51.82,-3.02;Brecon@51.95,-3.39;Swansea@51.62,-3.94;Pembroke@51.67,-4.91;Tenby@51.67,-4.7;Haverfordwest@51.8,-4.97;Dolgellau@52.74,-3.89;Bala@52.91,-3.6;Machynlleth@52.59,-3.85;Llandovery@51.99,-3.8;Llandeilo@51.88,-3.99;Llanidloes@52.45,-3.54;Corwen@52.98,-3.38;Rhayader@52.3,-3.51;Tregaron@52.22,-3.93;Harlech@52.86,-4.11;Porthmadog@52.93,-4.13;Aberystwyth@52.41,-4.08;Cardiff@51.48,-3.18;Carmarthen@51.86,-4.31;Cardigan@52.08,-4.66
-cem|FR|v|1350-1360|Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay;Cognac;Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde;Rodez
-cem|FR|e|1361-1371|Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay
-cem|FR|v|1372-1374|Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay
 cem|FR|e|1361-1374|Cognac
-cem|FR|e|1361-1368|Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde
-cem|FR|v|1369-1374|Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde
 cem|FR|e|1361-1367|Rodez
 cem|FR|v|1368-1374|Rodez
 cem|FR|e|1350-1373|La Réole
 cem|FR|v|1374-1374|La Réole
-cem|FR|v|1350-1374|Toulouse;Albi;Castres;Aurillac;Guéret;Mende;Le Blanc;Saint-Flour;Cholet;Muret
-les|PL,LT,LV,BY,UA,RU|l|1350-1365|Volodymyr@50.85,24.32
-les|PL,LT,LV,BY,UA,RU|p|1366-1369|Volodymyr@50.85,24.32
-les|PL,LT,LV,BY,UA,RU|l|1370-1374|Volodymyr@50.85,24.32
 china|CN|yu|1350-1355|Nanjing@32.06,118.8;Zhenjiang@32.2,119.45;Ma'anshan@31.67,118.5;Suzhou@31.3,120.6;Huzhou-leste@30.88,120.42;Shanghai@31.2,121.4;Wuxi@31.55,120.4;Ningbo@29.87,121.55;Taizhou ZJ@28.85,121.12;Wenzhou@28.0,120.67
 china|CN|zy|1356-1374|Nanjing@32.06,118.8;Zhenjiang@32.2,119.45;Ma'anshan@31.67,118.5
 china|CN|yu|1350-1354|Chuzhou@32.3,118.31;Hexian@31.72,118.36;Fuyang@32.9,115.82;Shouxian@32.58,116.78;Bozhou@33.85,115.78

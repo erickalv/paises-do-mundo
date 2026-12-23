@@ -1,0 +1,93 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Império Mongol|1251|1258|Möngke|grão-cã|Möngke Khan
+Império Mongol|1260|1270|Kublai Khan|grão-cã|Kublai Khan
+Horda de Ouro|1250|1254|Batu|cã|Batu Khan
+Horda de Ouro|1257|1265|Berke|cã|Berke
+Horda de Ouro|1266|1274|Mengu-Timur|cã|Mengu-Timur
+Ilcanato|1256|1264|Hulagu|ilcã|Hulegu Khan
+Ilcanato|1265|1274|Abaqa|ilcã|Abaqa Khan
+Império Yuan|1271|1274|Kublai Khan|imperador|Kublai Khan
+Canato de Chagatai|1261|1264|Alghu|cã|Alghu
+Canato de Chagatai|1266|1270|Baraq|cã|Baraq (Chagatai Khan)
+Dinastia Song (sul)|1250|1263|Lizong|imperador|Emperor Lizong
+Dinastia Song (sul)|1264|1273|Duzong|imperador|Emperor Duzong
+Dinastia Song (sul)|1274|1274|Gong|imperador|Emperor Gong of Song
+Reino da França|1250|1269|Luís IX|rei|Louis IX of France
+Reino da França|1270|1274|Filipe III|rei|Philip III of France
+Reino da Inglaterra|1250|1271|Henrique III|rei|Henry III of England
+Reino da Inglaterra|1272|1274|Eduardo I|rei|Edward I of England
+Condado de Toulouse (Afonso de Poitiers)|1250|1270|Afonso de Poitiers|conde|Alphonse, Count of Poitiers
+Ducado da Borgonha (Hugo IV)|1250|1271|Hugo IV|duque|Hugh IV, Duke of Burgundy
+Gwynedd (Llywelyn ap Gruffudd)|1250|1257|Llywelyn ap Gruffudd|príncipe|Llywelyn ap Gruffudd
+Principado de Gales (Llywelyn ap Gruffudd)|1258|1274|Llywelyn ap Gruffudd|príncipe|Llywelyn ap Gruffudd
+Reino da Escócia|1250|1274|Alexandre III|rei|Alexander III of Scotland
+Reino da Dinamarca|1250|1251|Abel|rei|Abel, King of Denmark
+Reino da Dinamarca|1252|1258|Cristóvão I|rei|Christopher I of Denmark
+Reino da Dinamarca|1259|1274|Érico V|rei|Eric V of Denmark
+Ducado da Baviera (Otão II)|1250|1252|Otão II|duque|Otto II, Duke of Bavaria
+Turíngia e Meissen (Henrique, o Ilustre)|1250|1264|Henrique III|margrave|Henry III, Margrave of Meissen
+Reino da Boêmia (Venceslau I)|1250|1252|Venceslau I|rei|Wenceslaus I of Bohemia
+Reino da Boêmia (Otacar II)|1253|1274|Otacar II|rei|Ottokar II of Bohemia
+Áustria (Otacar II)|1251|1259|Otacar II|duque|Ottokar II of Bohemia
+Áustria e Estíria (Otacar II)|1260|1268|Otacar II|duque|Ottokar II of Bohemia
+Áustria, Estíria, Caríntia e Carníola (Otacar II)|1269|1274|Otacar II|duque|Ottokar II of Bohemia
+Estíria (sob a coroa da Hungria)|1254|1257|Béla IV|rei|Béla IV of Hungary
+Caríntia e Carníola (Spanheim)|1250|1255|Bernardo|duque|Bernhard von Spanheim
+Caríntia e Carníola (Spanheim)|1256|1268|Ulrico III|duque|Ulrich III, Duke of Carinthia
+Tirol (Alberto III)|1250|1252|Alberto III|conde|Albert IV, Count of Tyrol
+Tirol (Meinhard I)|1253|1257|Meinhard I|conde|Meinhard I, Count of Gorizia-Tyrol
+Reino da Sicília (Conrado)|1250|1253|Conrado|rei|Conrad IV of Germany
+Reino da Sicília (Conradino, sob a regência de Manfredo)|1254|1257|Conradino|rei|Conradin
+Reino da Sicília (Manfredo)|1258|1265|Manfredo|rei|Manfred, King of Sicily
+Reino da Sicília (Carlos I de Anjou)|1266|1274|Carlos I|rei|Charles I of Anjou
+Senhorio de Ezzelino III da Romano|1250|1258|Ezzelino III|senhor|Ezzelino III da Romano
+Treviso (Alberico da Romano)|1250|1259|Alberico|senhor|Alberico da Romano
+Coroa de Castela|1250|1251|Fernando III|rei|Ferdinand III of Castile
+Coroa de Castela|1252|1274|Afonso X|rei|Alfonso X of Castile
+Coroa de Aragão|1250|1274|Jaime I|rei|James I of Aragon
+Reino de Portugal|1250|1274|Afonso III|rei|Afonso III of Portugal
+Reino de Granada|1250|1272|Maomé I|sultão|Muhammad I of Granada
+Reino de Granada|1273|1274|Maomé II|sultão|Muhammad II of Granada
+Califado Almóada|1250|1265|Al-Murtada|califa|Abu Hafs Umar al-Murtada
+Califado Almóada|1266|1268|Al-Wathiq|califa|Idris al-Wathiq
+Reino da Hungria|1250|1269|Béla IV|rei|Béla IV of Hungary
+Reino da Hungria|1270|1271|Estêvão V|rei|Stephen V of Hungary
+Reino da Hungria|1272|1274|Ladislau IV|rei|Ladislaus IV of Hungary
+Hungria oriental (Estêvão, rei júnior)|1262|1269|Estêvão|rei júnior|Stephen V of Hungary
+Reino da Sérvia|1250|1274|Estêvão Uroš I|rei|Stefan Uroš I
+Império Búlgaro (Miguel II Asen)|1250|1255|Miguel II Asen|czar|Michael II Asen of Bulgaria
+Império Búlgaro (Mitso Asen)|1256|1256|Mitso Asen|czar|Mitso Asen of Bulgaria
+Império Búlgaro (Constantino Tikh)|1257|1274|Constantino Tikh|czar|Constantine Tikh of Bulgaria
+Império de Niceia|1250|1253|João III Vatatzes|imperador|John III Doukas Vatatzes
+Império de Niceia|1254|1257|Teodoro II Láscaris|imperador|Theodore II Laskaris
+Império de Niceia|1258|1260|Miguel VIII Paleólogo|imperador|Michael VIII Palaiologos
+Império Bizantino|1261|1274|Miguel VIII Paleólogo|imperador|Michael VIII Palaiologos
+Império Latino (Constantinopla)|1250|1260|Balduíno II|imperador|Baldwin II, Latin Emperor
+Despotado do Épiro (Miguel II)|1250|1267|Miguel II|déspota|Michael II Komnenos Doukas
+Senhorio de Atenas (Guido I de la Roche)|1250|1262|Guido I|senhor|Guy I de la Roche
+Principado da Acaia (Guilherme II)|1250|1274|Guilherme II|príncipe|William of Villehardouin
+Galícia e Volínia (Daniel)|1250|1252|Daniel|príncipe|Daniel of Galicia
+Reino da Galícia e Volínia (Daniel)|1253|1263|Daniel|rei|Daniel of Galicia
+Reino da Lituânia (Mindaugas)|1253|1262|Mindaugas|rei|Mindaugas
+Cracóvia e Sandomierz (Boleslau V)|1250|1274|Boleslau V|grão-duque|Bolesław V the Chaste
+Grande Polônia (Boleslau, o Piedoso)|1257|1272|Boleslau, o Piedoso|duque|Bolesław the Pious
+Cujávia, Sieradz e Łęczyca (Casimiro I)|1250|1266|Casimiro I|duque|Casimir I of Kuyavia
+Pomerélia (Swantopolk II)|1250|1265|Swantopolk II|duque|Swietopelk II, Duke of Pomerania
+Pomerélia (Mestwin II)|1266|1274|Mestwin II|duque|Mestwin II, Duke of Pomerania
+Sultanato Mameluco|1250|1256|Aybak|sultão|Aybak
+Sultanato Mameluco|1259|1259|Qutuz|sultão|Qutuz
+Sultanato Mameluco|1260|1274|Baybars|sultão|Baybars
+Aiúbidas de Damasco e Alepo (An-Nasir Yusuf)|1250|1259|An-Nasir Yusuf|sultão|An-Nasir Yusuf
+Homs (Al-Ashraf Musa)|1260|1262|Al-Ashraf Musa|emir|Al-Ashraf Musa, Emir of Homs
+Principado de Antioquia|1251|1267|Boemundo VI|príncipe|Bohemond VI of Antioch
+Condado de Trípoli|1251|1274|Boemundo VI|conde|Bohemond VI of Antioch
+Reino Armênio da Cilícia|1250|1268|Hethum I|rei|Hethum I, King of Armenia
+Reino Armênio da Cilícia|1269|1274|Leão II|rei|Leo II, King of Armenia
+Califado Abássida|1250|1257|Al-Musta'sim|califa|Al-Musta'sim
+Mosul (Badr al-Din Lu'lu' e filhos)|1250|1258|Badr al-Din Lu'lu'|emir|Badr al-Din Lu'lu'
+Estado nizari (Alamut)|1250|1254|Maomé III|imã|Muhammad III of Alamut
+Estado nizari (Alamut)|1255|1255|Rukn al-Din Khurshah|imã|Rukn al-Din Khurshah
+Reino de Dambadeniya|1250|1269|Parakramabahu II|rei|Parakkamabahu II of Dambadeniya
+Jaffna (Kalinga Magha)|1250|1254|Kalinga Magha|rei|Kalinga Magha
+Reino de Jaffna|1255|1261|Chandrabhanu|rei|Chandrabhanu
+Etiópia|1270|1274|Yekuno Amlak|imperador|Yekuno Amlak

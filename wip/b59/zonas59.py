@@ -1,3 +1,4 @@
+NIC='Épiro e Tessália (Nicéforo II Orsini)'; SIM='Épiro e Tessália (Simeão Uroš)'; EPT='Despotado do Épiro (Tomás Preljubović)'   # nomes de blocos seguintes, só para as listas
 HUR='Reino da Hungria'; HOR='Reino da Hungria Oriental (vassalo otomano)'; HOZ='Hungria (João Zápolya)'; AQ='Confederação Aq Qoyunlu'; UZH='Coração (Canato Xaibânida)'; MAM='Sultanato Mameluco'; LOD='Sultanato de Délhi (dinastia Lodi)'; MLK='Sultanato de Malaca'   # nomes de blocos seguintes
 # Zonas de guerra, de ocupação e reinos sem fronteira traçada, 1325-1349 (linha solta). Pontos em pontos59.txt
 import shapely

@@ -34,6 +34,8 @@ def novo(nome,ano,*p):
     try: return ohm(nome,ano,*p).buffer(.01)
     except AssertionError: return unary_union([r['g'] for r in OH.values() if r['n']==nome and r['y0']<=ano<=r['y1']]).buffer(.01)
 def em(cc,*q): return NE[cc].intersection(unary_union([bola(*p) for p in q]))
+# --- Escócia: Alexandre MacDonald só é conde de Ross desde 1437; antes o condado ficou com a Coroa e com os Stewart (Wikipedia: Earl of Ross; Alexander of Islay, Earl of Ross)
+corta('1425-1436','GBR',box(-6,57.35,-3.7,58.1),'Reino da Escócia',['Senhorio das Ilhas (MacDonald)'])
 # --- Rússia e estepe: Ustyug de Shemyaka só desde 1450; a Horda de Ouro inteira até os canatos da Crimeia (1441), de Cazã (1438) e da Horda Nogai (1440)
 ren(T,'Ustyug (Dmitri Shemyaka)',GPM); HOO='Horda de Ouro'
 for n,t in (('Canato da Crimeia','1425-1440'),('Canato de Cazã','1425-1437'),('Grande Horda Nogai','1425-1439')): ren(t,n,HOO)

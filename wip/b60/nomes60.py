@@ -101,6 +101,8 @@ corta('1300-1305','VNM',adm('VNM','Quảng Trị','Thừa Thiên - Huế','Thua 
 rt('1300-1312','Reino de Pinya','Reino de Myinsaing'); rt('1300-1314','Reino de Sagaing','Reino de Myinsaing'); rt('1313-1314','Reino de Sagaing','Reino de Pinya')
 # --- Caffa: tomada por Tokhta em 1308 e refundada pelos genoveses cinco anos depois. Wikipedia: Gazaria (Genoese colonies)
 corta('1308-1312','UKR RUS',None,HOO,['Gazária (colônias genovesas)'])
+# --- Moscou de Daniel e dos filhos: principado pequeno dentro das terras do grão-príncipe de Vladimir até 1327 (funda.txt dá o nome Vladimir ao grão-principado). Wikipedia: Principality of Moscow, Daniel of Moscow, Yury of Moscow
+corta('1300','RUS',bola(37.6,55.75,.6),'Principado de Moscou',[GPM]); corta('1301','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3)]),'Principado de Moscou',[GPM]); corta('1302','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4)]),'Principado de Moscou',[GPM]); corta('1303-1324','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4),bola(36.02,55.5,.35)]),'Principado de Moscou',[GPM])
 exec(open('africa60.py').read())
 for y in ANOS:
     for a in D[y]:

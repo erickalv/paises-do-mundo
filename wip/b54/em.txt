@@ -58,7 +58,10 @@ remenda 1450 1453 Sultanato de Bijapur -> Império de Vijayanagara 0.0
 remenda 1454 1459 Sultanato de Bijapur -> Império de Vijayanagara 0.0
 remenda 1460 1471 Sultanato de Bijapur -> Império de Vijayanagara 0.0
 remenda 1472 1474 Sultanato de Bijapur -> Sultanato Bahmânida 0.0
-remenda 1450 1474 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.17
+remenda 1450 1474 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.21
+remenda 1475 1499 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.04
+remenda 1500 1524 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.04
+remenda 1525 1547 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.04
 remenda 1450 1465 Comunidades livres de Djaro-Belokani -> Reino da Geórgia 0.39
 remenda 1466 1474 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti 0.39
 remenda 1450 1450 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
@@ -614,7 +617,38 @@ remenda 1465 1467 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Ab
 remenda 1450 1474 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
 remenda 1475 1499 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
 remenda 1500 1519 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
+remenda 1450 1451 Canato Cazaque -> Mogulistão 5.2
+remenda 1452 1462 Canato Cazaque -> Mogulistão 5.2
+remenda 1463 1464 Canato Cazaque -> Mogulistão (Yunus Khan) 5.2
+remenda 1450 1450 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1451 1453 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1454 1458 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1459 1459 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1460 1471 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1472 1474 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1475 1478 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1479 1489 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1490 1497 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1498 1499 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1500 1509 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1510 1517 Sultanato de Délhi (dinastia Lodi) -> Reinos bundelas (Bundelkhand) 1.05
+remenda 1518 1518 Sultanato de Délhi (dinastia Lodi) -> Reinos bundelas (Bundelkhand) 1.05
+remenda 1519 1524 Sultanato de Délhi (dinastia Lodi) -> Reinos bundelas (Bundelkhand) 0.99
+remenda 1525 1525 Sultanato de Délhi (dinastia Lodi) -> Reinos bundelas (Bundelkhand) 1.05
+remenda 1450 1450 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 26.93
+remenda 1450 1450 Sultanato de Délhi (dinastia Lodi) -> Punjab (Bahlul Lodi) 42.23
+remenda resto 1525 1547 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1500 1500 Pérsia 0.0005
+remenda resto 1500 1524 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1475 1499 Pérsia 0.0005
+remenda resto 1475 1499 Cuba (Espanha) 0.0056
+remenda resto 1475 1497 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1475 1499 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1450 1474 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1450 1474 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1450 1474 Pérsia 0.0005
+remenda resto 1450 1474 Cuba (Espanha) 0.0056
 brasil: 281 vilas 70 povos 131 datas
 linha solta em mais 94 formas
-religião estendida para trás em 86 territórios
-28446 formas 3279 entidades
+religião estendida para trás em 85 territórios
+28446 formas 3280 entidades

@@ -88,6 +88,8 @@ corta('1275','CHN',SUL_.intersection(NE['CHN']),SNG,[YUA]); corta('1276-1277','C
 # --- Índia e sudeste da Ásia: reinos por cidades em zonas61.py; Hariphunchai até 1291; Lan Na chamada Ngoenyang até 1291; Singhasari até maio de 1292, Kediri de Jayakatwang até 1293
 MJP=T_('Majapahit','Império Majapahit'); [ren('1275-1291',n,'Reino de Singhasari') for n in MJP]; [ren('1292',n,'Reino de Kediri (Jayakatwang)') for n in MJP]
 LNA=um('Reino de Lan Na'); ren('1275-1291',LNA,'Reino de Ngoenyang (Mangrai)'); corta('1275-1291','THA',adm('THA','Lamphun','Lampang').union(bola(98.99,18.79,.35)),'Hariphunchai',['Reino de Ngoenyang (Mangrai)'])
+# --- Moscou de Daniel e dos filhos: principado pequeno dentro das terras do grão-príncipe de Vladimir até 1327 (funda.txt dá o nome Vladimir ao grão-principado). Wikipedia: Principality of Moscow, Daniel of Moscow, Yury of Moscow
+corta('1283-1299','RUS',bola(37.6,55.75,.6),'Principado de Moscou',[GPM])
 exec(open('africa61.py').read())
 for y in ANOS:
     for a in D[y]:

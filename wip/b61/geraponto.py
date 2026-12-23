@@ -93,6 +93,9 @@ muda('saara',"""1275-1299 zy: Oran;Mostaganem;Arzew;Mascara;Tiaret;Saïda;Reliza
 muda('gales',"""1275-1282 gw, 1283-1299 i: Caernarfon;Conwy;Beaumaris;Holyhead;Dolgellau;Bala
 1275-1276 gw, 1277-1281 i, 1282 gw, 1283-1299 i: Denbigh;Rhuddlan;Flint
 1275-1276 gw, 1277-1299 i: Welshpool;Montgomery;Machynlleth;Llanidloes;Brecon""")
+muda('gales',"""1275-1282 gw, 1283-1299 i: Harlech;Porthmadog
+1275-1276 gw, 1277-1299 i: Corwen;Aberystwyth;Tregaron;Llandovery;Llandeilo;Rhayader""")
+muda('afeg','1275-1279 cg, 1280-1299 kt: Kandahar;Qalat;Spin Boldak;Lashkar Gah;Tarinkot;Musa Qala;Panjwayi')   # os Kart só tomam Kandahar por volta de 1280
 # Etiópia: Damot conquistado em 1316-17 e Bale em 1332 por Amda Seyon; Xoa dos Makhzumi anexada por Ifat em 1285 (só o leste, em Ankober)
 muda('ch','1275-1299 bal: Goba;Ginir;Dodola;Asasa\n1275-1284 sw, 1285-1299 ifi: Ankober\n1275-1299 dmt: Ambo;Welkite')
 # Artigos lidos depois: Marash e Adıyaman armênias até 1293; Rum até a derrota do Pervane (1277) no leste da Anatólia; Omiš dos Kačić até 1287; Karytaina e Trípoli francas
@@ -120,3 +123,5 @@ for LL in(L,novo):
     G=collections.OrderedDict()
     for r,cc,f,a,b,x in LL: G.setdefault((r,cc,f,a,b),[]).append(x)
     for (r,cc,f,a,b),X in G.items(): o.write(f'{r}|{cc}|{f}|{a}-{b}|{";".join(X)}\n')
+o.close()
+import sys; sys.path.insert(0,'/home/user'); import segue; segue.conserta('pontos61.txt')   # acertos comuns a vários blocos

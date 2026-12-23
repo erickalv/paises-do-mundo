@@ -130,3 +130,5 @@ for LL in(L,novo):
     G=collections.OrderedDict()
     for r,cc,f,a,b,x in LL: G.setdefault((r,cc,f,a,b),[]).append(x)
     for (r,cc,f,a,b),X in G.items(): o.write(f'{r}|{cc}|{f}|{a}-{b}|{";".join(X)}\n')
+o.close()
+import sys; sys.path.insert(0,'/home/user'); import segue; segue.conserta('pontos59.txt')   # acertos comuns a vários blocos
