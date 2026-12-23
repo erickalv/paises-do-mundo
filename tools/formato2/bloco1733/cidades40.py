@@ -418,7 +418,7 @@ Montevidéu -56.16 -34.9|1733 Vice-Reino do Peru/Governorado;1741 Vice-Reino do 
 Rio_de_Janeiro -43.2 -22.9|1733 Estado do Bra;1741 Estado do Bra;1749 Estado do Bra
 Cuiabá -56.1 -15.6|1733 Estado do Bra;1741 Estado do Bra;1749 Estado do Bra
 Caiena -52.33 4.92|1733 Guiana Fr;1741 Guiana Fr;1749 Guiana Fr
-Georgetown -58.16 6.8|1733 Demerara;1741 Demerara;1749 Demerara
+Georgetown -58.16 6.8|1733 Essequibo;1741 Essequibo;1749 Demerara
 Paramaribo -55.17 5.85|1733 Suriname;1741 Suriname;1749 Suriname
 Sydney 151.21 -33.87|1733 Povos;1741 Povos;1749 Povos
 Alice_Springs 133.88 -23.7|1733 Arrernte;1741 Arrernte;1749 Arrernte

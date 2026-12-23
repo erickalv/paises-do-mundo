@@ -1,0 +1,101 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Abadia Principesca de Stavelot-Malmedy|1700|1703|Guilherme Egon de Fürstenberg|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Abadia Principesca de Stavelot-Malmedy|1704|1714|Francisco José de Lorena|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Alto Palatinado (Eleitorado do Palatinado)|1708|1713|João Guilherme II|Eleitor palatino|Johann Wilhelm, Elector Palatine
+Cochinchina (senhores Nguyễn)|1700|1714|Nguyễn Phúc Chu|Senhor|Nguyễn Phúc Chu
+Condado de Hanau|1700|1711|Philipp Reinhard|Conde|Philip Reinhard, Count of Hanau-Münzenberg
+Condado de Hanau|1712|1714|Johann Reinhard III|Conde|Johann Reinhard III, Count of Hanau
+Condado de Lingen (Casa de Orange)|1700|1701|Guilherme III de Orange|Conde (rei da Inglaterra)|County of Lingen
+Condado de Moers (Casa de Orange)|1700|1701|Guilherme III de Orange|Conde (rei da Inglaterra)|County of Moers
+Cossacos da margem direita (Semen Paliy)|1702|1703|Semen Paliy|Coronel cossaco|Semen Paliy
+Domínio de Surapati (Pasuruan)|1700|1705|Untung Surapati|Senhor de Pasuruan|Untung Surapati
+Ducado de Berg (Palatinado)|1700|1714|João Guilherme II|Duque (eleitor palatino)|Johann Wilhelm, Elector Palatine
+Ducado de Bouillon|1700|1714|Godefroy Maurice de La Tour d'Auvergne|Duque|Godefroy Maurice de La Tour d'Auvergne, Duke of Bouillon
+Ducado de Guastalla|1700|1713|Vincenzo Gonzaga|Duque|Vincenzo Gonzaga, Duke of Guastalla
+Ducado de Guastalla|1714|1714|Antonio Ferrante Gonzaga|Duque|Antonio Ferrante Gonzaga, Duke of Guastalla
+Ducado de Holstein-Gottorp|1700|1701|Frederico IV|Duque|Frederick IV, Duke of Holstein-Gottorp
+Ducado de Holstein-Gottorp|1702|1712|Carlos Frederico|Duque|Charles Frederick, Duke of Holstein-Gottorp
+Ducado de Jülich (Palatinado)|1700|1714|João Guilherme II|Duque (eleitor palatino)|Johann Wilhelm, Elector Palatine
+Ducado de Mirandola|1700|1707|Francesco Maria II Pico|Duque|Duchy of Mirandola
+Ducado de Mântua|1700|1706|Ferdinando Carlo Gonzaga|Duque|Ferdinando Carlo Gonzaga, Duke of Mantua and Montferrat
+Ducado de Saxe-Coburgo-Saalfeld|1700|1714|João Ernesto IV|Duque|Saxe-Coburg-Saalfeld
+Ducado de Saxe-Eisenach|1700|1714|João Guilherme III|Duque|John William III, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenberg|1700|1706|Cristiano|Duque|Christian, Duke of Saxe-Eisenberg
+Ducado de Saxe-Gota-Altemburgo|1700|1714|Frederico II|Duque|Frederick II, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Hildburghausen|1700|1714|Ernesto|Duque|Ernst, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Meiningen|1700|1705|Bernardo I|Duque|Bernhard I, Duke of Saxe-Meiningen
+Ducado de Saxe-Meiningen|1706|1714|Ernesto Luís I|Duque|Ernst Ludwig I, Duke of Saxe-Meiningen
+Ducado de Saxe-Römhild|1700|1709|Henrique|Duque|Henry, Duke of Saxe-Römhild
+Ducado de Saxe-Weimar|1700|1714|Guilherme Ernesto|Duque|William Ernest, Duke of Saxe-Weimar
+Ducado do Palatinado-Zweibrücken|1700|1714|Carlos XII da Suécia|Duque|Charles XII of Sweden
+Eleitorado de Colônia|1700|1702|José Clemente da Baviera|Arcebispo-eleitor|Joseph Clemens of Bavaria
+Eleitorado de Mogúncia|1700|1714|Lothar Franz von Schönborn|Arcebispo-eleitor|Lothar Franz von Schönborn
+Eleitorado do Palatinado|1700|1714|João Guilherme II|Eleitor palatino|Johann Wilhelm, Elector Palatine
+Espanha austracista (Carlos de Habsburgo)|1705|1712|Carlos de Habsburgo|Rei (pretendente)|Charles VI, Holy Roman Emperor
+Hetmanato (Mazepa e tropas suecas)|1708|1708|Ivan Mazepa|Hetmã|Ivan Mazepa
+Hungria (confederados de Rákóczi)|1703|1704|Francisco II Rákóczi|Chefe da insurreição|Francis II Rákóczi
+Hungria (confederados de Rákóczi)|1705|1710|Francisco II Rákóczi|Príncipe dirigente|Francis II Rákóczi
+Landgraviato de Hesse-Homburg|1700|1707|Frederico II|Landgrave|Frederick II, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1708|1714|Frederico III|Landgrave|Frederick III, Landgrave of Hesse-Homburg
+Luxemburgo e Namur (Maximiliano Emanuel da Baviera)|1712|1714|Maximiliano II Emanuel|Soberano (eleitor da Baviera)|Maximilian II Emanuel, Elector of Bavaria
+Margraviato de Baden-Baden|1700|1706|Luís Guilherme|Margrave|Louis William, Margrave of Baden-Baden
+Margraviato de Baden-Baden|1707|1714|Luís Jorge|Margrave|Louis George, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1700|1708|Frederico VII|Margrave|Frederick VII, Margrave of Baden-Durlach
+Margraviato de Baden-Durlach|1709|1714|Carlos III Guilherme|Margrave|Charles III William, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1700|1702|Jorge Frederico II|Margrave|George Frederick II, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1703|1714|Guilherme Frederico|Margrave|William Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1700|1711|Cristiano Ernesto|Margrave|Christian Ernst, Margrave of Brandenburg-Bayreuth
+Margraviato de Brandemburgo-Bayreuth|1712|1714|Jorge Guilherme|Margrave|George William, Margrave of Brandenburg-Bayreuth
+Ordem Teutônica|1700|1714|Francisco Luís do Palatinado-Neuburgo|Grão-mestre|Francis Louis of Palatinate-Neuburg
+Principado de Anhalt-Bernburg|1700|1714|Vítor Amadeu|Príncipe|Victor Amadeus, Prince of Anhalt-Bernburg
+Principado de Anhalt-Dessau|1700|1714|Leopoldo I|Príncipe|Leopold I, Prince of Anhalt-Dessau
+Principado de Anhalt-Köthen|1700|1703|Emanuel Lebrecht|Príncipe|Emmanuel Lebrecht, Prince of Anhalt-Köthen
+Principado de Anhalt-Köthen|1704|1714|Leopoldo|Príncipe|Leopold, Prince of Anhalt-Köthen
+Principado de Hohenzollern-Hechingen|1700|1714|Frederico Guilherme|Príncipe|Friedrich Wilhelm, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Sigmaringen|1700|1714|Meinrad II|Príncipe|Meinrad II, Prince of Hohenzollern-Sigmaringen
+Principado de Hà Tiên (Mạc)|1708|1714|Mạc Cửu|Governador|Mạc Cửu
+Principado de Luneburgo (Celle)|1700|1704|Jorge Guilherme|Duque|George William, Duke of Brunswick-Lüneburg
+Principado de Montbéliard|1700|1714|Leopoldo Eberardo|Príncipe|Leopold Eberhard, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel|1700|1706|Maria de Nemours|Princesa|Marie de Nemours
+Principado de Neuchâtel (Prússia)|1707|1712|Frederico I|Príncipe (rei da Prússia)|Frederick I of Prussia
+Principado de Neuchâtel (Prússia)|1713|1714|Frederico Guilherme I|Príncipe (rei da Prússia)|Frederick William I of Prussia
+Principado de Orange|1700|1701|Guilherme III|Príncipe (rei da Inglaterra)|Principality of Orange
+Principado de Schwarzburg-Rudolstadt|1700|1709|Alberto Antônio|Príncipe|Albert Anton, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Rudolstadt|1710|1714|Luís Frederico I|Príncipe|Louis Frederick I, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Sondershausen|1700|1714|Cristiano Guilherme I|Príncipe|Christian William I, Prince of Schwarzburg-Sondershausen
+Principado-Bispado de Augsburgo|1700|1714|Alexandre Sigismundo do Palatinado|Príncipe-bispo|Prince-Bishopric of Augsburg
+Principado-Bispado de Bamberg|1700|1714|Lothar Franz von Schönborn|Príncipe-bispo|Lothar Franz von Schönborn
+Principado-Bispado de Estrasburgo|1700|1703|Guilherme Egon de Fürstenberg|Príncipe-bispo|Wilhelm Egon von Fürstenberg
+Principado-Bispado de Estrasburgo|1704|1714|Armand Gaston Maximilien de Rohan|Príncipe-bispo|Armand Gaston Maximilien de Rohan
+Principado-Bispado de Fulda|1700|1713|Adalbert von Schleifras|Príncipe-abade|Princely Abbey of Fulda
+Principado-Bispado de Fulda|1714|1714|Konstantin von Buttlar|Príncipe-abade|Princely Abbey of Fulda
+Principado-Bispado de Lübeck|1700|1704|Augusto Frederico|Príncipe-bispo|Prince-Bishopric of Lübeck
+Principado-Bispado de Lübeck|1705|1714|Cristiano Augusto|Príncipe-bispo|Christian August of Holstein-Gottorp, Prince of Eutin
+Principado-Bispado de Münster|1700|1705|Friedrich Christian von Plettenberg|Príncipe-bispo|Friedrich Christian von Plettenberg
+Principado-Bispado de Münster|1706|1714|Franz Arnold von Wolff-Metternich zur Gracht|Príncipe-bispo|Prince-Bishopric of Münster
+Principado-Bispado de Paderborn|1700|1703|Hermann Werner von Wolff-Metternich zur Gracht|Príncipe-bispo|Prince-Bishopric of Paderborn
+Principado-Bispado de Paderborn|1704|1714|Franz Arnold von Wolff-Metternich zur Gracht|Príncipe-bispo|Prince-Bishopric of Paderborn
+Principado-Bispado de Passau|1700|1711|Johann Philipp von Lamberg|Príncipe-bispo|Johann Philipp von Lamberg
+Principado-Bispado de Passau|1713|1714|Raymund Ferdinand von Rabatta|Príncipe-bispo|Prince-Bishopric of Passau
+Principado-Bispado de Worms|1700|1714|Francisco Luís do Palatinado-Neuburgo|Príncipe-bispo|Francis Louis of Palatinate-Neuburg
+Principado-Bispado de Würzburg|1700|1714|Johann Philipp von Greiffenclau zu Vollraths|Príncipe-bispo|Johann Philipp von Greifenclau zu Vollraths
+Reino de Akwamu|1703|1714|Akonno|Akwamuhene|Akwamu
+Reino de Gorkha|1700|1714|Prithvipati Shah|Rei|Prithvipati Shah
+Reino de Kalahandi|1700|1714|Jugasai Deo III|Rajá|Kalahandi State
+Reino de Keladi (Bednur)|1700|1713|Basavappa Nayaka|Rei|Nayakas of Keladi
+Reino de Keladi (Bednur)|1714|1714|Somashekara Nayaka II|Rei|Nayakas of Keladi
+Reino de Madurai (naiaques)|1700|1703|Mangammal|Rainha regente|Rani Mangammal
+Reino de Madurai (naiaques)|1704|1714|Vijaya Ranga Chokkanatha|Naiaque|Madurai Nayak dynasty
+Reino de Ramnad|1702|1709|Raghunatha Kilavan|Sethupathi|Ramnad estate
+Reino de Ramnad|1710|1711|Muthu Vairavanatha I|Sethupathi|Ramnad estate
+Reino de Ramnad|1713|1714|Vijaya Raghunatha Sethupathi|Sethupathi|Ramnad estate
+Reino de Uidá|1708|1714|Haffon|Rei|Kingdom of Whydah
+Reino de Vientiane|1707|1714|Setthathirath II|Rei|Kingdom of Vientiane
+Sultanato de Banten|1700|1714|Zainul Abidin|Sultão|Banten Sultanate
+Sultanato de Mataram|1700|1702|Amangkurat II|Susuhunan|Amangkurat II
+Sultanato de Mataram|1703|1704|Amangkurat III|Susuhunan|Amangkurat III
+Sultanato de Mataram|1705|1714|Pakubuwana I|Susuhunan|Pakubuwono I
+Đại Việt (dinastia Lê, senhores Trịnh)|1700|1708|Trịnh Căn|Senhor (governante de fato)|Trịnh Căn
+Đại Việt (dinastia Lê, senhores Trịnh)|1709|1714|Trịnh Cương|Senhor (governante de fato)|Trịnh Cương
+Ducado de Massa e Carrara|1700|1709|Carlos II Cybo-Malaspina|Duque|Duchy of Massa and Carrara
+Ducado de Massa e Carrara|1710|1714|Alberico III Cybo-Malaspina|Duque|Duchy of Massa and Carrara

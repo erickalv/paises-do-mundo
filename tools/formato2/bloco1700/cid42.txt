@@ -1,0 +1,149 @@
+Milão 9.19 45.46|1700 Espanha;1705 Espanha;1706 Monarquia;1714 Monarquia
+Pavia 9.16 45.19|1705 Espanha;1706 Monarquia
+Alessandria 8.61 44.91|1700 Espanha;1705 Espanha;1706 Monarquia;1707 Ducado de Sab;1713 Reino da Sic
+Casale 8.45 45.13|1700 Ducado de Mân;1705 Ducado de Mân;1708 Ducado de Sab;1713 Reino da Sic
+Mântua 10.79 45.16|1700 Ducado de Mân;1706 Ducado de Mân;1707 Monarquia;1714 Monarquia
+Mirandola 11.07 44.89|1700 Ducado de Mir;1710 Ducado de Mir;1711 Ducado de Mód
+Módena 10.93 44.65|1701 Ducado de Mód;1702 Módena (oc;1705 Módena (oc;1706 Ducado de Mód;1714 Ducado de Mód
+Turim 7.69 45.07|1700 Ducado de Sab;1706 Ducado de Sab;1712 Ducado de Sab;1713 Reino da Sic
+Ivrea 7.87 45.47|1703 Ducado de Sab;1704 Piemonte (oc;1705 Piemonte (oc;1707 Ducado de Sab
+Chambéry 5.92 45.57|1702 Ducado de Sab;1703 Ducado de Saboia (oc;1712 Ducado de Saboia (oc;1713 Reino da Sic
+Nice 7.26 43.7|1704 Ducado de Sab;1706 Condado de Nice;1712 Condado de Nice;1713 Reino da Sic
+Barcelonnette 6.65 44.39|1700 Ducado de Sab;1713 Reino da Fran
+Fenestrelle 7.05 45.04|1700 Reino da Fran;1713 Reino da Sic
+Finale 8.34 44.17|1700 Espanha;1706 Espanha;1707 Monarquia;1712 Monarquia;1713 República de Gên
+Cagliari 9.11 39.22|1700 Espanha;1707 Espanha;1708 Monarquia;1714 Monarquia
+Nápoles 14.27 40.85|1700 Espanha;1706 Espanha;1707 Monarquia;1714 Monarquia
+Palermo 13.36 38.12|1700 Espanha;1712 Espanha;1713 Reino da Sic;1714 Reino da Sic
+Porto_Longone 10.4 42.77|1700 Espanha;1714 Espanha;1715 Espanha;1734 Espanha;1735 Estado dos Pres
+Merano 11.16 46.67|1700 Monarquia;1705 Monarquia;1714 Monarquia
+Orange 4.81 44.14|1700 Principado de Orange;1701 Principado de Orange;1703 Reino da Fran;1714 Reino da Fran
+Landau 8.12 49.2|1700 Reino da Fran;1702 Landau (oc;1703 Reino da Fran;1704 Landau (oc;1712 Landau (oc;1713 Reino da Fran;1720 Reino da Fran;1780 Reino da Fran
+Breisach 7.6 48.03|1702 Monarquia;1703 Alto Reno (oc;1713 Alto Reno (oc;1714 Monarquia
+Freiburg 7.85 48.0|1712 Monarquia;1713 Alto Reno (oc;1714 Monarquia
+Kehl 7.82 48.57|1703 Alto Reno (oc;1713 Alto Reno (oc
+Bruxelas 4.35 50.85|1700 Países Baixos Espanhóis (Fil;1705 Países Baixos Espanhóis (Fil;1706 Países Baixos Espanhóis (con;1712 Países Baixos Espanhóis (con;1713 Países Baixos do Sul
+Antuérpia 4.4 51.22|1705 Países Baixos Espanhóis (Fil;1706 Países Baixos Espanhóis (con;1714 Países Baixos do Sul
+Namur 4.87 50.47|1700 Países Baixos Espanhóis (Fil;1711 Países Baixos Espanhóis (Fil;1712 Luxemburgo e Namur;1714 Luxemburgo e Namur
+Luxemburgo 6.13 49.61|1700 Países Baixos Espanhóis (Fil;1711 Países Baixos Espanhóis (Fil;1712 Luxemburgo e Namur;1714 Luxemburgo e Namur
+Mons 3.95 50.45|1700 Países Baixos Espanhóis (Fil;1708 Países Baixos Espanhóis (Fil;1709 Países Baixos Espanhóis (con;1713 Países Baixos do Sul
+Lille 3.06 50.63|1700 Reino da Fran;1707 Reino da Fran;1708 Flandres francesa;1712 Flandres francesa;1713 Reino da Fran
+Tournai 3.39 50.61|1700 Reino da Fran;1708 Reino da Fran;1709 Países Baixos Espanhóis (con/Flandres;1713 Países Baixos do Sul
+Ypres 2.89 50.85|1700 Reino da Fran;1712 Reino da Fran;1713 Países Baixos do Sul;1714 Países Baixos do Sul
+Dunquerque 2.38 51.03|1700 Reino da Fran;1711 Reino da Fran;1714 Reino da Fran
+Limburgo_vila 5.94 50.61|1702 Países Baixos Espanhóis (Fil;1703 Países Baixos Espanhóis (oc;1706 Países Baixos Espanhóis (con;1714 Países Baixos do Sul
+Roermond 5.99 51.19|1701 Países Baixos Espanhóis (Fil;1702 Países Baixos Espanhóis (oc;1712 Países Baixos Espanhóis (con;1714 Países Baixos do Sul;1720 Monarquia;1780 Monarquia
+Venlo 6.17 51.37|1701 Países Baixos Espanhóis (Fil;1702 República das Sete;1714 República das Sete;1720 República das Sete;1780 República das Sete
+Geldern 6.32 51.52|1702 Países Baixos Espanhóis (Fil;1703 Reino da Prús;1714 Reino da Prús
+Liège 5.57 50.64|1700 Principado-Bispado de Liège;1702 Principado-Bispado de Liège (oc;1714 Principado-Bispado de Liège (oc
+Bonn 7.1 50.73|1702 Eleitorado de Col;1703 Eleitorado de Colônia (oc;1714 Eleitorado de Colônia (oc
+Munique 11.58 48.14|1700 Eleitorado da Bav;1703 Eleitorado da Bav;1704 Baviera (oc;1713 Baviera (oc;1714 Baviera (oc
+Amberg 11.86 49.45|1704 Baviera (oc;1707 Baviera (oc;1708 Alto Palatinado;1713 Alto Palatinado
+Ulm_cidade 9.99 48.4|1701 Cidade Livre Imperial de Ulm;1702 Ulm (oc;1703 Ulm (oc;1704 Cidade Livre Imperial de Ulm
+Berlim 13.4 52.52|1700 Brandemburgo-Pr;1701 Reino da Prús;1714 Reino da Prús
+Königsberg 20.51 54.71|1700 Brandemburgo-Pr;1701 Reino da Prús;1714 Reino da Prús
+Lingen_vila 7.32 52.52|1701 Condado de Lin;1702 Reino da Prús
+Moers_vila 6.63 51.45|1701 Condado de Moe;1702 Reino da Prús
+Celle 10.08 52.62|1700 Principado de Lun;1704 Principado de Lun;1705 Eleitorado de Han
+Hanôver 9.73 52.37|1700 Eleitorado de Han;1714 Eleitorado de Han
+Bremen_Stade 9.47 53.6|1700 Bremen-Verden (Su;1711 Bremen-Verden (Su;1712 Bremen-Verden (oc;1714 Bremen-Verden (oc
+Verden 9.23 52.92|1711 Bremen-Verden (Su;1712 Verden (oc;1714 Verden (oc
+Leipzig 12.37 51.34|1700 Eleitorado da Sax;1705 Eleitorado da Sax;1706 Eleitorado da Saxônia (oc;1707 Eleitorado da Sax
+Güstrow 12.17 53.79|1700 Mecklemburgo-Güs;1701 Ducado de Meck;1714 Ducado de Meck
+Szczecin 14.55 53.43|1700 Pomerânia Su;1712 Pomerânia Su;1713 Pomerânia (oc;1714 Pomerânia (oc
+Stralsund 13.08 54.31|1700 Pomerânia Su;1714 Pomerânia Su
+Wismar 11.46 53.89|1700 Wismar (Su;1714 Wismar (Su
+Kiel 10.13 54.32|1700 Ducado de Hol;1712 Ducado de Hol;1713 Holstein-Gott;1714 Holstein-Gott
+Quedlinburg 11.15 51.79|1700 Estados men;1714 Estados men;1720 Estados men;1780 Estados men
+Nordhausen 10.79 51.5|1700 Estados men;1720 Estados men;1780 Estados men
+Neuchâtel 6.93 47.0|1700 Principado de Neu;1706 Principado de Neu;1707 Principado de Neuchâtel (Pr;1714 Principado de Neuchâtel (Pr
+Londres -0.12 51.5|1700 Reino da Ing;1706 Reino da Ing;1707 Reino da Grã;1714 Reino da Grã
+Edimburgo -3.2 55.94|1700 Reino da Esc;1706 Reino da Esc;1707 Reino da Grã;1714 Reino da Grã
+Dublin -6.27 53.34|1700 Reino da Irl;1714 Reino da Irl
+Madri -3.7 40.42|1700 Espanha;1706 Espanha;1710 Espanha;1714 Espanha
+Barcelona 2.17 41.39|1700 Espanha;1704 Espanha;1705 Espanha aus;1712 Espanha aus;1713 Catalunha;1714 Espanha
+Valência -0.38 39.47|1704 Espanha;1705 Espanha aus;1706 Espanha aus;1707 Espanha;1714 Espanha
+Saragoça -0.88 41.65|1705 Espanha;1706 Espanha aus;1707 Espanha;1714 Espanha
+Tarragona 1.25 41.12|1705 Espanha aus;1712 Espanha aus;1713 Espanha
+Palma 2.66 39.57|1705 Espanha;1706 Espanha aus;1712 Espanha aus;1713 Reino de Mai;1714 Reino de Mai
+Mahón 4.26 39.88|1700 Espanha;1707 Espanha;1708 Minorca (oc;1712 Minorca (oc;1713 Minorca (br
+Ciudad_Rodrigo -6.53 40.6|1705 Espanha;1706 Ciudad Rod;1707 Espanha
+Lisboa -9.14 38.72|1700 Reino de Port;1714 Reino de Port
+Olivença -7.1 38.68|1700 Reino de Port;1714 Reino de Port
+Orã -0.63 35.69|1700 Orã;1707 Orã;1708 Regência de Arg;1714 Regência de Arg
+Trípoli 13.18 32.88|1700 Tripolitânia ot;1710 Tripolitânia ot
+Narva 28.17 59.37|1700 Suécia;1703 Suécia;1704 Estônia e Liv;1714 Estônia e Liv
+Tartu 26.72 58.37|1703 Suécia;1704 Estônia e Liv;1714 Estônia e Liv
+Riga 24.1 56.95|1700 Suécia;1709 Suécia;1710 Estônia e Liv;1714 Estônia e Liv
+Tallinn 24.75 59.43|1700 Suécia;1709 Suécia;1710 Estônia e Liv
+São_Petersburgo 30.35 59.93|1700 Suécia;1702 Suécia;1703 Íngria (oc;1714 Íngria (oc
+Shlisselburg 31.03 59.95|1701 Suécia;1702 Íngria (oc;1714 Íngria (oc
+Jelgava 23.72 56.65|1700 Ducado da Cur;1701 Ducado da Curlândia (oc;1705 Ducado da Curlândia (ocupação ru;1706 Ducado da Curlândia (ocupação su;1709 Ducado da Curlândia (ocupação ru;1710 Ducado da Cur
+Vyborg 28.73 60.71|1700 Suécia;1709 Suécia;1710 Finlândia (oc;1714 Finlândia (oc
+Turku 22.27 60.45|1700 Suécia;1712 Suécia;1713 Finlândia (oc;1714 Finlândia (oc
+Helsingborg 12.7 56.05|1708 Suécia;1709 Escânia (oc;1710 Suécia
+Estocolmo 18.07 59.33|1700 Suécia;1714 Suécia
+Varsóvia 21.01 52.23|1700 República das Duas;1714 República das Duas
+Kiev 30.52 50.45|1700 Czarado;1709 Czarado;1714 Czarado
+Baturyn 32.88 51.34|1700 Hetmanato;1714 Hetmanato
+Bila_Tserkva 30.12 49.8|1700 República das Duas;1702 Cossacos;1703 Cossacos;1704 Hetmanato;1714 República das Duas/Hetmanato
+Azov_vila 39.42 47.11|1700 Czarado;1711 Czarado;1712 Azov;1714 Azov
+Astracã 48.04 46.35|1704 Czarado;1705 Astracã (rev;1706 Czarado
+Moscou 37.62 55.75|1700 Czarado;1714 Czarado
+Buda 19.04 47.5|1700 Monarquia;1703 Monarquia;1710 Monarquia;1714 Monarquia
+Košice 21.26 48.72|1702 Monarquia;1704 Hungria (conf;1710 Hungria (conf;1711 Monarquia
+Munkács 22.72 48.44|1703 Hungria (conf;1710 Hungria (conf;1711 Monarquia
+Debrecen 21.63 47.53|1704 Hungria (conf;1708 Hungria (conf;1711 Monarquia
+Nafplio 22.8 37.57|1700 Moreia/República de Ven;1714 Moreia/República de Ven
+Belgrado 20.46 44.82|1700 Império Oto;1714 Império Oto
+Baçorá 47.82 30.5|1700 Baçorá (oc;1701 Império Oto;1714 Império Oto
+Kandahar 65.7 31.61|1700 Pérsia;1708 Pérsia;1709 Kandahar (din;1714 Kandahar (din
+Jodhpur 73.02 26.29|1700 Império Mog;1706 Império Mog;1707 Reinos raj/Marwar/Reino de Mar
+Kumasi -1.62 6.69|1700 Estados ax;1701 Império Ax/Reino Ax/Confederação Ax;1714 Império Ax/Reino Ax/Confederação Ax
+Luang_Prabang 102.14 19.89|1700 Reino de Lan;1706 Reino de Lan;1707 Reino de Lua;1714 Reino de Lua
+Vientiane 102.61 17.96|1700 Reino de Lan;1706 Reino de Lan;1707 Reino de Vie;1714 Reino de Vie
+Pasuruan 112.91 -7.64|1700 Domínio de Sur;1706 Domínio de Sur;1708 Sultanato de Mat;1714 Sultanato de Mat
+Port_Royal -65.51 44.74|1700 Acádia (Fr;1709 Acádia (Fr;1710 Acádia (oc;1712 Acádia (oc
+Louisbourg -60.0 45.92|1700 Acádia (Fr;1712 Acádia (Fr;1714 Île-Royale
+Placentia -53.96 47.25|1700 Plaisance;1713 Plaisance;1714 Terra Nova
+York_Factory -92.3 57.0|1700 Fort Bour;1713 Fort Bour;1714 Terra de Rup
+Boston -71.08 42.35|1700 Colônias ing;1706 Colônias ing;1707 Treze Col/Colônias bri
+Nova_York -73.97 40.75|1700 Colônias ing;1714 Treze Col/Colônias bri
+Quebec -71.25 46.82|1700 Nova Fran;1714 Nova Fran
+Sacramento -57.84 -34.47|1700 Colônia do Sac;1704 Colônia do Sac;1705 Vice-Reino;1714 Vice-Reino
+Georgetown -58.16 6.81|1700 Essequibo;1714 Essequibo;1730 Essequibo;1744 Essequibo;1746 Demerara
+Paramushir 155.8 50.35|1700 Ainus;1711 Czarado;1715 Czarado;1730 Império Rus;1780 Império Rus
+Simushir 152.0 47.0|1700 Ainus;1715 Ainus;1760 Ainus;1775 Império Rus
+Kunashir 145.9 44.15|1700 Ainus;1715 Ainus;1760 Ainus
+Novara 8.62 45.45|1700 Espanha;1705 Espanha;1706 Monarquia;1714 Monarquia
+Vigevano 8.86 45.32|1700 Espanha;1705 Espanha;1706 Monarquia;1714 Monarquia
+Mortara 8.74 45.25|1700 Espanha;1705 Espanha;1706 Monarquia;1707 Ducado de Sab;1713 Reino da Sic
+Sassari 8.56 40.73|1700 Espanha;1707 Espanha;1708 Monarquia;1714 Monarquia
+Messina 15.55 38.19|1700 Espanha;1712 Espanha;1713 Reino da Sic
+Bari 16.87 41.1|1700 Espanha;1706 Espanha;1707 Monarquia
+Orbetello 11.21 42.46|1700 Espanha;1707 Espanha;1708 Monarquia;1714 Monarquia
+Gante 3.72 51.05|1700 Países Baixos Espanhóis (Fil;1705 Países Baixos Espanhóis (Fil;1706 Países Baixos Espanhóis (con;1713 Países Baixos do Sul
+Helsinque 24.94 60.17|1700 Suécia;1712 Suécia;1713 Finlândia (oc;1714 Finlândia (oc
+Savonlinna 28.88 61.87|1700 Suécia;1712 Suécia;1714 Finlândia (oc
+Lêucade 20.7 38.83|1700 República de Ven;1714 República de Ven
+Kythira 23.0 36.2|1700 República de Ven;1714 República de Ven
+Perth -3.43 56.4|1700 Reino da Esc;1706 Reino da Esc;1707 Reino da Grã;1714 Reino da Grã
+Inverness -4.22 57.48|1700 Reino da Esc;1706 Reino da Esc;1707 Reino da Grã;1714 Reino da Grã
+Pune 73.86 18.52|1700 Decão oc;1706 Decão oc;1707 Confederação Mar;1714 Confederação Mar
+Ramanathapuram 78.83 9.37|1700 Reino de Mad;1702 Reino de Ram;1714 Reino de Ram
+Malang 112.63 -7.98|1700 Domínio de Sur;1708 Sultanato de Mat;1714 Sultanato de Mat
+Nassau -77.35 25.06|1700 Bahamas;1707 Bahamas (sem;1714 Bahamas (sem
+Gurramkonda 78.58 13.78|1700 Império Mog;1707 Império Mog;1714 Nababado de Cud
+Kadapa 78.82 14.47|1700 Império Mog;1707 Império Mog;1714 Nababado de Cud
+Arcot 79.33 12.9|1700 Império Mog;1709 Império Mog;1710 Nababado do Carn;1714 Nababado do Carn
+Gingee 79.4 12.25|1700 Império Mog;1714 Nababado do Carn
+Farrukhabad 79.58 27.40|1700 Império Mog;1712 Império Mog;1714 Nababado de Far
+Halifax -63.57 44.65|1700 Acádia (Fr;1709 Acádia (Fr;1710 Acádia (oc;1713 Nova Esc;1714 Nova Esc
+Ha_Tien 104.49 10.38|1700 Reino do Cam;1707 Reino do Cam;1708 Principado de Hà;1714 Principado de Hà
+Charlottetown -63.13 46.24|1700 Acádia (Fr;1712 Acádia (Fr;1713 Ilha de São João (Fr;1714 Ilha de São João (Fr
+Braunau 13.04 48.26|1700 Eleitorado da Bav;1703 Eleitorado da Bav;1704 Baviera (oc;1714 Baviera (oc
+Spišská 20.44 49.0|1700 República das Duas/Monarquia de Hab;1707 República das Duas/Hungria (conf;1714 República das Duas/Monarquia de Hab
+Champasak 105.87 14.89|1700 Reino de Lan;1706 Reino de Lan;1707 Reino de Vie;1712 Reino de Vie;1713 Reino de Cham;1714 Reino de Cham
+Anadyr 177.0 64.8|1700 Chukotka;1714 Chukotka;1720 Chukotka;1777 Chukotka;1779 Império Rus
+Nizhnekolymsk 160.9 68.5|1700 Czarado;1714 Czarado;1760 Império Rus
+Barnaul 83.77 53.35|1700 Altai;1716 Altai;1720 Czarado;1760 Império Rus

@@ -452,7 +452,7 @@ Temuco -72.6 -38.74|1715 Wallmapu;1723 Wallmapu;1732 Wallmapu
 Buenos_Aires -58.38 -34.6|1715 Vice-Reino do Peru/Governorado do Rio;1723 Vice-Reino do Peru/Governorado do Rio;1732 Vice-Reino do Peru/Governorado do Rio
 Rio_de_Janeiro -43.2 -22.9|1715 Estado do Bra;1723 Estado do Bra;1732 Estado do Bra
 Caiena -52.33 4.92|1715 Guiana Fr;1723 Guiana Fr;1732 Guiana Fr
-Georgetown -58.16 6.8|1715 Demerara;1723 Demerara;1732 Demerara
+Georgetown -58.16 6.8|1715 Essequibo;1723 Essequibo;1732 Essequibo
 Paramaribo -55.17 5.85|1715 Suriname;1723 Suriname;1732 Suriname
 Sydney 151.21 -33.87|1715 Povos;1723 Povos;1732 Povos
 Alice_Springs 133.88 -23.7|1715 Arrernte;1723 Arrernte;1732 Arrernte
