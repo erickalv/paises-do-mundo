@@ -12,8 +12,11 @@ ao|SN|jol|1425-1449|Dakar;Rufisque@14.72,-17.27;Thiès;Tivaouane@14.95,-16.82;K�
 ao|ML|x|1425-1449|Kayes;Médine@14.36,-11.36;Koniakary@14.57,-10.9;Nioro du Sahel@15.23,-9.59;Yélimané;Diéma@14.55,-9.19;Troungoumbé@14.9,-8.9;Bafoulabé;Koundian@13.13,-10.68;Kolokani;Banamba;Nara;Koutiala@12.39,-5.47;Bougouni;Yanfolila;Sikasso;Kadiolo;Ségou;San;Markala@13.70,-6.08;Barouéli@13.08,-6.57;Niono@14.25,-5.99;Bla@12.95,-5.77
 ao|ML|mal|1425-1449|Bandiagara;Mopti;Ténenkou;Niafunké;Kita;Bamako;Kati
 ao|ML|dj|1425-1449|Djénné
-ao|ML|tua|1425-1449|Tombouctou@16.77,-3.0;Goundam;Kidal;Ménaka;Tessalit@20.2,1.01
-ao|ML|son|1425-1449|Gao;Ansongo;Bourem;Gourma-Rharous@16.88,-1.92;Hombori@15.28,-1.7;Terhazza@23.6,-5.0
+ao|ML|mal|1425-1432|Tombouctou@16.77,-3.0;Goundam
+ao|ML|tua|1433-1449|Tombouctou@16.77,-3.0;Goundam
+ao|ML|tua|1425-1449|Kidal;Ménaka;Tessalit@20.2,1.01
+ao|ML|mal|1425-1429|Gao;Ansongo;Bourem;Gourma-Rharous@16.88,-1.92;Hombori@15.28,-1.7;Terhazza@23.6,-5.0
+ao|ML|son|1430-1449|Gao;Ansongo;Bourem;Gourma-Rharous@16.88,-1.92;Hombori@15.28,-1.7;Terhazza@23.6,-5.0
 ao|MR|x|1425-1449|Kaédi;Bogué@16.59,-14.27
 ao|SN|mal|1425-1449|Vélingara;Kolda
 ao|GN|x|1425-1449|Boké;Boffa;Benty@9.17,-13.22;Conakry;Dubréka;Coyah;Forécariah;Kérouané;Faranah;Kissidougou;Nzérékoré;Macenta;Guéckédou;Beyla;Lola;Dinguiraye;Labé;Mamou;Pita;Dalaba;Télimélé;Tougué;Timbo@10.63,-11.83;Koubia@11.58,-11.9;Gaoual;Lélouma;Kindia
@@ -32,11 +35,13 @@ ao|BJ|dao|1425-1449|Abomey;Bohicon;Cové;Savalou
 ao|BJ|uid|1425-1449|Ouidah
 ao|BJ|all|1425-1449|Allada;Porto-Novo;Cotonou
 ao|BJ|x|1425-1449|Savé;Dassa-Zoumé;Bassila;Djougou;Kétou;Natitingou;Tanguiéta;Kouandé@10.33,1.69
-ao|BJ|son|1425-1449|Malanville@11.86,3.39
+ao|BJ|mal|1425-1429|Malanville@11.86,3.39
+ao|BJ|son|1430-1449|Malanville@11.86,3.39
 ao|BJ|bog|1425-1449|Nikki;Parakou;Kandi;Bembèrèkè;Ségbana@10.93,3.69;Banikoara;Tchaourou
 ao|TG|x|1425-1449|Lomé;Aného;Kpalimé;Atakpamé;Sokodé;Kara;Sansanné-Mango@10.36,0.47;Dapaong
 ao|NE|tua|1425-1449|Agadez;Tahoua;Tchin-Tabaraden@15.9,5.8;Abalak;Iferouâne@19.09,8.39;In-Gall@16.78,6.93
-ao|NE|son|1425-1449|Ayorou;Niamey;Tillabéri;Gaya;Say
+ao|NE|mal|1425-1429|Ayorou;Niamey;Tillabéri;Gaya;Say
+ao|NE|son|1430-1449|Ayorou;Niamey;Tillabéri;Gaya;Say
 ao|NE|dam|1425-1449|Zinder;Mirriah;Tanout;Magaria;Matamey
 ao|NE|hau|1425-1449|Maradi;Madarounfa;Tibiri@13.56,7.05;Tessaoua;Dakoro;Birni N Konni@13.8,5.25
 ao|NE|x|1425-1449|Dosso;Filingué;Dogondoutchi
@@ -392,3 +397,10 @@ anat|TR|ot|1429-1449|Kütahya;Uşak;Simav
 anat|TR|ay|1425-1425|İzmir;Tire;Aydın
 anat|TR|ot|1426-1449|İzmir;Tire;Aydın
 anat|TR|ot|1425-1449|Bursa;Manisa;Balıkesir;Eskişehir;Muğla;Denizli;Bolu;İznik;Bergama
+mor|GR|m|1425-1449|Mistra@37.07,22.37;Corinto@37.91,22.88;Kalavryta@38.03,22.11;Trípoli@37.51,22.38;Gytheio@36.76,22.56;Monemvasia@36.69,23.04;Leonidio@37.17,22.86;Karytaina@37.48,22.04
+mor|GR|ac|1425-1427|Pyrgos@37.67,21.44;Andravida@37.91,21.27
+mor|GR|m|1428-1449|Pyrgos@37.67,21.44;Andravida@37.91,21.27
+mor|GR|ac|1425-1428|Patras@38.25,21.73
+mor|GR|m|1429-1449|Patras@38.25,21.73
+mor|GR|ac|1425-1429|Kyparissia@37.25,21.67;Kalamata@37.04,22.11;Chalandritsa@38.1,21.79
+mor|GR|m|1430-1449|Kyparissia@37.25,21.67;Kalamata@37.04,22.11;Chalandritsa@38.1,21.79

@@ -24,7 +24,7 @@ Primeira parte do bloco 4.2 (1400–1449), com a segunda metade da Guerra dos Ce
 - **Gênova** sob Milão até 1434 (a revolta foi em 27 de dezembro de 1435).
 - **Nápoles** disputada de 1435 a 1441.
 - **Marca de Ancona** de Francesco Sforza até 1444; ele perdeu as últimas praças em 1447.
-- **Salônica** veneziana até 1429. **Épiro** dos Tocco até 1448. **Patras** e o resto da **Acaia** latina, tomados pelos déspotas da Moreia entre 1428 e 1432, aparecem com a Moreia: as fontes não dão o traçado.
+- **Salônica** veneziana até 1429. **Épiro** dos Tocco até 1448. **Acaia** latina com Patras até 1428, Pyrgos e Andravida até 1427 e o sudoeste até 1429, desenhada pelas cidades.
 - **Sérvia** ocupada pelos otomanos de 1439 a 1443, com Novo Brdo resistindo até 1441. **Belgrado** húngara desde 1427.
 - **Krujë** otomana até novembro de 1443.
 

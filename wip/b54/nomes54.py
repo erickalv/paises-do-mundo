@@ -61,7 +61,7 @@ corta('1452-1456','AUT',UOE.union(NOE),'Arquiducado da Áustria (Ladislau, o Pó
 corta('1450-1455','SVN HRV AUT',unary_union([bola(15.27,46.23,.3),bola(15.0,46.45,.15),bola(15.87,46.16,.2)]),'Condado de Cilli',HAB+tem('Reino da Hungria'))
 # --- Sacro Império: Turgóvia dos Habsburgo até 1460; Baixo Valais da Saboia até novembro de 1475; Hesse inteira até 1458; Holstein de Adolfo VIII até dezembro de 1459; Stettin até 1464; Mecklemburgo-Stargard até 1471; Alsácia empenhada à Borgonha de 1469 a 1474
 SUI='Antiga Confederação Suíça'; TIR='Tirol e Áustria Anterior (Sigismundo)'; SAB=tem('Ducado de Saboia'); corta('1450-1459','CHE',adm('CHE','Thurgau'),TIR,[SUI]); corta(T,'CHE',adm('CHE','Vaud'),SAB[0],['Vaud (ocupação suíça)'])
-corta('1450-1474','CHE',adm('CHE','Valais').intersection(box(6.7,45.8,7.28,46.45)),SAB[0],tem('República das Sete')+tem('Principado-Bispado de Sion')+tem('Valais')+[SUI]); HES=tem('Landgraviato de Hesse')
+corta('1450-1474','CHE',adm('CHE','Valais').intersection(box(6.7,45.8,7.28,46.45)),SAB[0],tem('República das Sete')+tem('Principado-Bispado de Sion')+tem('Valais')+[SUI]); HES=tem('Landgraviato de Hesse'); ren('1450-1463','Saxônia (Ernesto e Alberto, governo conjunto)','Eleitorado da Saxônia')   # Ernesto sucede a Frederico II em setembro de 1464
 for n in HES: ren('1450-1457',n,'Landgraviato de Hesse')
 corta('1450-1457','DEU',unary_union([bola(8.65,49.87,.2),bola(7.72,50.16,.12),bola(7.98,50.26,.12)]),'Condado de Katzenelnbogen',['Landgraviato de Hesse'])
 SCH=unary_union([adm('DEU','Schleswig-Holstein'),NE['DNK'].intersection(box(8.4,54.8,10.1,55.45))]); DAN=tem('Reino da Dinamarca')+tem('Dinamarca')+tem('Schleswig')+tem('Ducado')

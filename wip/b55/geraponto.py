@@ -104,6 +104,13 @@ muda('india',"""1425-1449 sy: Panipat;Karnal;Hansi;Hisar;Sirsa;Fatehabad;Saharan
 1425-1442 sy: Multan;Khanewal;Muzaffargarh;Shujabad;Leiah;Dera Ghazi Khan
 1425-1447 rd: Rajahmundry
 1425-1433 gg: Cuttack;Puri;Balasore;Baripada;Kendrapara;Keonjhar;Dhenkanal;Bhadrak;Angul;Nayagarh;Berhampur;Rayagada;Phulbani;Vizianagaram;Visakhapatnam;Jeypore""")
+# Mali e Songhai: Gao independente por volta de 1430; Tombuctu do Mali até 1433
+tudo('ao','son','1425-1429 mal'); muda('ao','1425-1432 mal: Tombouctou;Goundam')
+# Moreia: Patras do arcebispo latino até 1429 e a Acaia dos Zaccaria e dos Tocco até 1427-1430
+linha('mor','GR','m 1425-1449: Mistra@37.07,22.37;Corinto@37.91,22.88;Kalavryta@38.03,22.11;Trípoli@37.51,22.38;Gytheio@36.76,22.56;Monemvasia@36.69,23.04;Leonidio@37.17,22.86;Karytaina@37.48,22.04')
+linha('mor','GR','ac 1425-1427, m 1428-1449: Pyrgos@37.67,21.44;Andravida@37.91,21.27')
+linha('mor','GR','ac 1425-1428, m 1429-1449: Patras@38.25,21.73')
+linha('mor','GR','ac 1425-1429, m 1430-1449: Kyparissia@37.25,21.67;Kalamata@37.04,22.11;Chalandritsa@38.1,21.79')
 # Ceilão: Jaffna independente até 1449
 muda('ceilao','1425-1448 jf: Mannar;Jaffna;Kilinochchi;Mullaitivu')
 # Marrocos, Egito e Iêmen sem mudança; Vietnã: ocupação Ming até dezembro de 1427

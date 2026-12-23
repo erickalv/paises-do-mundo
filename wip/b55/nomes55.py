@@ -44,6 +44,7 @@ corta('1425-1435','CZE',MOV,ALB,BOE); corta('1425-1435','CZE',None,'Boêmia (hus
 # --- Áustria: Alberto V até outubro de 1439; o Tirol de Frederico IV até junho de 1439, de Sigismundo desde 1446
 HAB=tem('Terras dos Habsburgo')+[AH]; UOE,NOE=adm('AUT','Oberösterreich'),adm('AUT','Niederösterreich','Wien'); corta('1425-1438','AUT',UOE.union(NOE),ALB,HAB)
 TIR='Tirol e Áustria Anterior (Sigismundo)'; ren('1425-1438',TIR,'Tirol e Áustria Anterior (Frederico IV)'); ren('1439-1445',TIR,HAB[0])
+TUR_='Landgraviato da Turíngia (Guilherme III)'; ren('1425-1439',TUR_,'Landgraviato da Turíngia (Frederico, o Pacífico)'); ren('1440-1444',TUR_,'Eleitorado da Saxônia')
 # --- Baviera: Ingolstadt até 1447; Straubing até a partilha de 1429
 BAV=tem('Ducado da Baviera'); corta('1425-1446','DEU',unary_union([bola(11.42,48.76,.22),bola(11.18,48.73,.17),bola(10.9,48.66,.12),bola(11.18,48.56,.12)]),'Ducado da Baviera-Ingolstadt',BAV); corta('1425-1428','DEU',unary_union([bola(12.57,48.88,.32),bola(12.87,49.05,.3),bola(13.1,48.75,.2),bola(12.2,48.9,.15)]),'Ducado da Baviera-Straubing',BAV)
 # --- Países Baixos: a Holanda, a Zelândia e o Hainaut até a cessão de abril de 1433; Brabante e Limburgo até agosto de 1430; Namur até março de 1429; Luxemburgo até novembro de 1443
@@ -59,11 +60,13 @@ corta('1425','ITA',adm('ITA','Brescia'),MIV,[VEN]); corta('1425-1427','ITA',adm(
 corta('1425-1440','ITA',bola(12.2,44.42,.17),'Senhorio de Ravena (Da Polenta)',[VEN,EPA]); ren('1425-1434','República de Gênova','Gênova (sob o duque de Milão)')
 ren('1425-1444','Senhorio de Pesaro (Sforza)','Senhorio de Pesaro (Malatesta)'); ren('1425-1432','Forlì (Ordelaffi)',EPA); ren('1425-1433','Imola (Manfredi)',EPA); ren('1434-1438','Imola (Manfredi)',MIV)
 corta('1434-1444','ITA',adm('ITA','Macerata','Fermo','Ascoli Piceno').union(bola(13.24,43.52,.15)),'Marca de Ancona (Francesco Sforza)',[EPA])
+for n in tem('Bolonha'): ren('1425-1427 1431-1437',n,EPA); ren('1428-1430',n,'Comuna de Bolonha'); ren('1438-1442',n,MIV)
 NAA='Reino de Nápoles (dinastia de Aragão)'; ren('1425-1434',NAA,'Reino de Nápoles (dinastia de Anjou-Durazzo)'); ren('1435-1441',NAA,'Reino de Nápoles (disputado entre Renato de Anjou e Afonso V)')
 # --- Bálcãs: Salônica veneziana até março de 1430; Ioannina dos Tocco até outubro de 1430 e Arta até março de 1449; Kilia moldava até 1448
 IO='Império Otomano'; G_=NE['GRC']; EPI='Despotado do Épiro (Tocco)'
 corta('1425-1429','GRC',em('GRC',(22.95,40.63,.14)),VEN,[IO]); corta('1425-1429','GRC',G_.intersection(box(20.2,39.35,21.1,39.95)),EPI,[IO]); corta('1425-1448','GRC',G_.intersection(box(20.4,38.75,21.45,39.35)),EPI,[IO]); corta('1425-1449','GRC',G_.intersection(box(20.9,38.33,21.6,38.75)),EPI,tem('Condado Palatino')+[IO])
 corta('1425-1447','UKR ROU',bola(29.26,45.45,.35),tem('Principado da Moldávia')[0],tem('Principado da Valáquia')+tem('Valáquia'))
+MRK=tem('Reino de Mrauk-U')+tem('Arracão'); [ren('1425-1428',n,'Arracão (disputado entre Ava e Pegu)') for n in MRK]
 # --- Rússia lituana, Prússia: em 'les'. Extremo Oriente: Ryukyu em dois reinos até 1429; Sukhothai até 1438; Nan e Phrae até 1449 e 1443
 ren('1425-1428','Reino de Ryukyu','Reinos de Chūzan e Nanzan (Ryukyu)'); SIA=tem('Reino de Ayutthaya')
 corta('1425-1437','THA',adm('THA','Sukhothai','Phitsanulok','Kamphaeng Phet','Phichit','Uttaradit').union(adm('THA','Nakhon Sawan').intersection(box(99,15.6,101,17))),'Reino de Sukhothai (vassalo de Ayutthaya)',SIA)
