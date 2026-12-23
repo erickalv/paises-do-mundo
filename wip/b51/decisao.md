@@ -31,6 +31,8 @@ Primeira parte do bloco 3.11 (1500–1549), dividido em dois porque tem muitas q
 - **Württemberg** com os Habsburgo até 1533. **Brunsvique-Wolfenbüttel** ocupado pela Liga de Esmalcalda de 1542 a 1546. **Münster** dos anabatistas em 31/dez/1534. **Constança** livre até 1547. **Brandemburgo-Küstrin** desde 1535. **Pomerânia** unida até 1531. **Baden** unido até 1534.
 - **Guerra do conde:** em 31/dez/1534 o partido de Cristiano II tem a Zelândia, a Escânia e Funen; em 31/dez/1535, só Copenhague e Malmö.
 
+- **Schleswig e Holstein:** do rei da Dinamarca até 1543; o ducado de Holstein-Gottorp só existe desde a partilha de agosto de 1544. A parte de João, o Velho (Haderslev, 1544–1580), não é desenhada à parte.
+
 ## Oriente Médio e norte da África
 - **Bagdá** safávida até 1533, otomana desde 1534. **Baçorá** dos Al Mughamis até 1545. **Van** otomana em 1534, safávida de novo até 1547. **Xirvan** até 1537.
 - **Iêmen:** mamelucos em Zabid e taíridas em Áden até 1537, o imame no norte. As tomadas de Herat e Mashhad pelos uzbeques foram curtas e não têm data de 31/dez confirmada: ficam safávidas.
@@ -51,4 +53,17 @@ Primeira parte do bloco 3.11 (1500–1549), dividido em dois porque tem muitas q
 - **Peru:** Império Inca até 1532; Cusco espanhola desde novembro de 1533, Quito desde 1534, o Collao desde 1538, Santiago desde 1541. Antes disso, o que saiu do Império Inca aparece como terra dos povos locais, e não da Espanha. **Gonzalo Pizarro** de 1544 a 1547. **Vilcabamba** desde 1537.
 - **Venezuela** dos Welser de 1528 a 1545, com o contorno do OpenHistoricalMap. **Santa Marta** desde 1525, **Cartagena** desde 1533, **Novo Reino de Granada** desde 1538.
 - **Brasil:** São Vicente desde 1532, as capitanias de 1534 a 1548 e o governo-geral desde 1549. Muitas capitanias nunca foram ocupadas; ficou o território de direito, como nos blocos seguintes.
+- **Margem leste do Paraná e Uruguai:** o mapa do app já os dava ao Vice-Reino do Peru. Não havia governo espanhol ali: Corrientes é de abril de 1588 e Santo Domingo de Soriano, o primeiro povoado do Uruguai, de 1624. Até esses anos a terra aparece como "Charruas, chanás e guaranis", em linha solta. A correção vale também nos blocos já publicados (1550–1623).
+- **Interior da América espanhola** (issue 73): províncias que a Espanha reivindicava sem governar ficam com os povos dali, em linha solta, até a primeira fundação que durou. A lista completa, com a data e o artigo de cada uma, está em `tools/formato2/bloco1525/interior.txt`: Petén (1697), Tamaulipas (1748), Coahuila (1689), Sonora (1614), Chihuahua (1567), Costa Rica (1563), Guajira, Chocó (1648), Amazônia do Equador e do Peru (1559 e 1619), Ucayali e Madre de Dios, Beni (1682), Pando, Santa Cruz (1561), Chaco paraguaio, Aysén e Magalhães (1843), o noroeste argentino e a Venezuela, cidade por cidade. Vale também nos blocos já publicados.
+  - O limite usado é o da província de hoje, porque não há linha conhecida entre as áreas; por isso o traço é solto. Dentro de uma província a ocupação foi mais lenta que a fundação da cidade: depois da data ela aparece espanhola inteira, como simplificação.
+  - Sem data conferida, ficam como estavam: Talamanca, San Blas e o Darién, Nayarit (serra dos coras) e os Llanos da Colômbia.
 - **Buenos Aires** (1536–1541) e as colônias que duraram menos de um ano ficam de fora.
+
+## Nomes corrigidos também nos anos já publicados
+Ao rever um a um os nomes em vigor em 1525 apareceram nomes de épocas posteriores, que vinham dos blocos seguintes. Passam a valer:
+- **Egito (eialete otomano)** até 1687 (os beis mamelucos só mandam depois) e **Tunísia otomana (eialete)** até 1704 (o beilhique husseinita é de 1705).
+- **Butão (vales e mosteiros rivais)** até 1615, antes de Ngawang Namgyal.
+- **Reuss, Schwarzburg, Neuchâtel, Sedan, Wertheim** e **Homburg** com o título e a linha que tinham em cada época (a casa de Reuss só se divide em 1564 e ganha o título de conde em 1673; Schwarzburg se divide em 1599; Homburg era de Hesse até 1567).
+- **Vale do Ohio (povos Fort Ancient e Monongahela)** até 1649, antes das guerras dos haudenosaunee.
+- **Philippeville e Mariembourg** nos Países Baixos dos Habsburgo até 1554.
+- **Jodhpur** com os Suri em 31/dez/1544.

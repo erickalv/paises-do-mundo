@@ -1,0 +1,92 @@
+Paris 2.35 48.86|1375 Reino da Fra;1399 Reino da Fra
+Bordeaux -.58 44.84|1375 Guiena;1399 Guiena
+Évreux 1.15 49.02|1375 Normandia (Car;1377 Normandia (Car;1378 Reino da Fra
+Cherbourg -1.62 49.63|1377 Normandia (Car;1378 Cherbourg (Ing;1392 Cherbourg (Ing;1393 Cherbourg (Nav;1399 Cherbourg (Nav
+Brest -4.49 48.39|1375 Brest (Ing;1396 Brest (Ing;1397 Ducado da Bre
+Rennes -1.68 48.11|1375 Bretanha (ocu;1378 Bretanha (ocu;1379 Ducado da Bre;1399 Ducado da Bre
+Montpellier 3.88 43.61|1375 Montpellier (Nav;1377 Montpellier (Nav;1378 Reino da Fra
+Arras 2.78 50.29|1375 Artois e;1381 Artois e;1382 Condado de Flandres;1383 Condado de Flandres;1384 Estado Borg
+Gante 3.72 51.05|1375 Condado de Flandres;1383 Condado de Flandres;1384 Estado Borg;1399 Estado Borg
+Dijon 5.04 47.32|1375 Estado Borg;1399 Estado Borg
+Besançon_Dole 5.49 47.1|1375 Artois e;1382 Condado de Flandres;1384 Estado Borg
+Luxemburgo 6.13 49.61|1375 Ducado de Luxemburgo (Venceslau I);1382 Ducado de Luxemburgo (Venceslau I);1383 Ducado de Luxemburgo (rei;1388 Ducado de Luxemburgo (Jobst
+Bruxelas 4.35 50.85|1375 Ducado de Brab;1399 Ducado de Brab
+Arnhem 5.91 51.98|1375 Ducado de Gueldres;1392 Ducado de Gueldres;1393 Ducados de Gueldres
+Jülich 6.36 50.92|1375 Ducado de Jül;1392 Ducado de Jül;1393 Ducados de Gueldres
+Praga 14.42 50.09|1375 Reino da Boêmia;1399 Reino da Boêmia
+Görlitz 14.98 51.15|1376 Reino da Boêmia;1377 Ducado de Gör;1395 Ducado de Gör;1396 Reino da Boêmia
+Brno 16.61 49.2|1375 Margraviato da Mor;1399 Margraviato da Mor
+Viena 16.37 48.21|1375 Terras dos Hab;1379 Ducado da Áustria (Alberto III);1394 Ducado da Áustria (Alberto III);1395 Ducado da Áustria (Alberto IV
+Graz 15.44 47.07|1375 Terras dos Hab;1379 Áustria Int;1385 Áustria Int;1386 Terras dos Hab
+Innsbruck 11.39 47.27|1375 Terras dos Hab;1379 Áustria Int;1386 Terras dos Hab;1395 Tirol
+Trieste 13.77 45.65|1375 Patriarcado;1381 Patriarcado;1382 Áustria Int
+Sempach 8.19 47.14|1385 Áustria Int;1386 Antiga Conf
+Glarus 9.07 47.04|1387 Terras dos Hab;1388 Antiga Conf
+Erfurt_Gota 10.71 50.95|1375 Turíngia e;1381 Turíngia e;1382 Landgraviato da Tur
+Meissen 13.47 51.16|1375 Turíngia e;1381 Turíngia e;1382 Margraviato de Mei
+Munique 11.58 48.14|1375 Ducado da Baviera (Est;1391 Ducado da Baviera (Est
+Lüneburg 10.41 53.25|1375 Lüneburg (dis;1387 Lüneburg (dis
+Estocolmo 18.06 59.33|1375 Reino da Suécia;1388 Reino da Suécia;1389 Estocolmo (par;1394 Estocolmo (par;1395 Estocolmo (Liga;1397 Estocolmo (Liga;1398 Suécia (União
+Visby 18.3 57.63|1375 Reino da Din;1393 Reino da Din;1394 Gotlândia (Irm;1397 Gotlândia (Irm;1398 Gotlândia (Ord
+Malmö 13.0 55.6|1375 Castelos;1384 Castelos;1385 Reino da Din
+Bergen 5.33 60.39|1375 Reino da Noruega (Haa;1379 Reino da Noruega (Haa
+Lochmaben -3.44 55.13|1375 Reino da Ing;1383 Reino da Ing;1384 Reino da Esc
+Milão 9.19 45.46|1375 Senhorio de Mil;1394 Senhorio de Mil;1395 Ducado de Mil
+Verona 11.0 45.44|1375 Senhorio de Ver;1386 Senhorio de Ver;1387 Senhorio de Mil;1395 Ducado de Mil
+Pádua 11.88 45.41|1387 Senhorio de Pád;1388 Senhorio de Mil;1389 Senhorio de Mil;1390 Senhorio de Pád
+Treviso 12.24 45.67|1380 República de Ven;1381 Áustria Int;1383 Áustria Int;1384 Senhorio de Pád;1387 Senhorio de Pád;1388 República de Ven
+Belluno 12.21 46.14|1375 Terras dos Hab;1385 Áustria Int;1386 Senhorio de Pád;1388 Senhorio de Mil;1399 Ducado de Mil
+Pisa 10.4 43.72|1375 República de Pisa;1398 República de Pisa;1399 Ducado de Mil
+Siena 11.33 43.32|1375 República de Siena;1398 República de Siena;1399 Ducado de Mil
+Arezzo 11.88 43.46|1375 Comuna de Are;1383 Comuna de Are;1384 República de Flo
+Perugia 12.39 43.11|1375 Comuna de Per;1391 Comuna de Per;1392 Estados Pap;1393 Perugia (Bio;1397 Perugia (Bio;1398 Estados Pap
+Bolonha 11.34 44.49|1375 Estados Pap;1376 Comuna de Bol;1399 Comuna de Bol
+Gênova 8.93 44.41|1375 República de Gên;1395 República de Gên;1396 Gênova (dom
+Corte 9.15 42.31|1375 Córsega;1391 Córsega;1392 República de Gên;1394 Córsega;1399 Córsega
+Nice 7.27 43.7|1375 Condado da Prov;1387 Provença;1388 Condado de Sab
+Nápoles 14.25 40.85|1375 Reino de Nápoles (Joana;1380 Reino de Nápoles (Joana;1381 Reino de Nápoles (din;1386 Reino de Nápoles (din;1387 Reino de Nápoles (dis;1398 Reino de Nápoles (dis;1399 Reino de Nápoles (din
+Palermo 13.36 38.12|1376 Reino da Sicília (Fre;1377 Reino da Sicília (qua;1391 Reino da Sicília (qua;1392 Reino da Sicília (Mar
+Tarnovo 25.63 43.08|1375 Czarado da Bul;1392 Czarado da Bul;1393 Império Oto
+Vidin 22.87 43.99|1375 Czarado de Vid;1395 Czarado de Vid;1396 Império Oto
+Varna 27.91 43.21|1375 Despotado da Dob;1388 Despotado da Dob;1393 Império Oto
+Sófia 23.32 42.7|1375 Czarado da Bul;1381 Czarado da Bul;1382 Império Oto
+Skopje 21.43 42.0|1376 Reino de Pri;1377 Terras dos Bra;1391 Terras dos Bra;1392 Império Oto
+Prilep 21.55 41.35|1375 Reino de Pri;1394 Reino de Pri;1395 Império Oto
+Pristina 21.17 42.67|1375 Terras dos Bra;1395 Terras dos Bra
+Kruševac 21.33 43.58|1375 Principado da Sérvia (Laz;1388 Principado da Sérvia (Laz;1389 Principado da Sérvia (Ste
+Tessalônica 22.95 40.64|1375 Império Biz;1386 Império Biz;1387 Império Oto;1399 Império Oto
+Serres 23.55 41.09|1382 Império Biz;1383 Império Oto
+Lárissa 22.42 39.64|1375 Tessália;1392 Tessália;1393 Império Oto
+Atenas 23.73 37.98|1375 Ducado de Atenas (Com;1387 Ducado de Atenas (Com;1388 Ducado de Atenas;1393 Ducado de Atenas;1395 República de Ven
+Tebas 23.32 38.32|1378 Ducado de Atenas (Com;1379 Tebas (Com;1387 Tebas (Com;1388 Ducado de Atenas
+Ioannina 20.85 39.66|1375 Despotado do Épiro (Tom;1383 Despotado do Épiro (Tom;1384 Despotado do Épiro (Esa
+Corfu 19.88 39.6|1375 Reino de Nápoles;1385 Reino de Nápoles;1386 República de Ven
+Constantinopla 28.95 41.02|1375 Império Biz;1399 Império Biz
+Kütahya 29.98 39.42|1375 Beilhique de Ger;1380 Beilhique de Ger;1381 Império Oto
+Konya 32.49 37.87|1375 Beilhique de Car;1396 Beilhique de Car;1397 Império Oto
+Kayseri 35.48 38.72|1375 Sultanato de Ere;1380 Sultanato de Ere;1381 Sivas e;1397 Sivas e;1398 Império Oto
+Kastamonu 33.78 41.38|1375 Beilhique de Can;1391 Beilhique de Can;1392 Império Oto
+Lviv 24.03 49.84|1375 Rutênia (sob;1386 Rutênia (sob;1387 Reino da Pol
+Smolensk 32.05 54.78|1375 Principado de Smo;1394 Principado de Smo;1395 Grão-Ducado da Lit
+Nizhny_Novgorod 44.0 56.32|1375 Principado de Niz;1391 Principado de Niz;1392 Grão-Principado de Mos
+Astracã_Sarai 47.0 47.2|1375 Horda;1380 Horda de Ouro;1399 Horda de Ouro
+Azov 39.42 47.11|1375 Horda de Mam;1379 Horda de Mam;1380 Horda de Ouro
+Urgench 59.14 42.33|1375 Corásmia;1387 Corásmia;1388 Império Tim
+Herat 62.2 34.35|1375 Herat (din;1380 Herat (din;1381 Império Tim
+Sabzevar 57.68 36.21|1375 Sarbad;1380 Sarbad;1381 Império Tim
+Shiraz 52.53 29.61|1375 Fars, Is;1392 Fars, Is;1393 Império Tim
+Tabriz 46.29 38.08|1375 Sultanato Jal;1385 Sultanato Jal;1386 Império Tim;1388 Qara Q;1391 Qara Q;1392 Império Tim
+Bagdá 44.39 33.34|1375 Sultanato Jal;1392 Sultanato Jal;1393 Império Tim;1394 Sultanato Jal;1399 Sultanato Jal
+Délhi 77.2 28.6|1375 Sultanato de Dél;1399 Sultanato de Dél
+Madurai 78.12 9.92|1375 Sultanato de Mad;1377 Sultanato de Mad;1378 Império de Vij
+Goa 73.9 15.4|1375 Sultanato Bah;1379 Sultanato Bah;1380 Império de Vij
+Kaesong 126.55 37.97|1375 Reino de Goryeo;1391 Reino de Goryeo;1392 Reino de Jos
+Kunming 102.72 25.04|1375 Yuan do Nor;1381 Yuan do Nor;1382 *
+Yoshino 135.86 34.36|1375 Corte do Sul;1391 Corte do Sul;1392 *
+Hanói 105.85 21.03|1375 Đại Việt (dinastia Tr;1399 Đại Việt (dinastia Tr
+Vinh 105.68 18.67|1377 Đại Việt (dinastia Tr;1378 Champa;1389 Champa;1390 Đại Việt (dinastia Tr
+Singapura 103.85 1.29|1375 Reino de Sin;1397 Reino de Sin;1398 Chefias mal
+Marraquexe -8.0 31.63|1375 Marraquexe (Abd;1383 Marraquexe (Abd;1384 Sultanato Mer
+Trípoli 13.18 32.89|1375 Trípoli (Banu;1399 Trípoli (Banu
+Njimi_Mao 15.31 14.12|1379 Império de Kanem;1380 Kanem (bil;1399 Kanem (bil
+Mbanza_Kongo 14.25 -6.27|1389 Chefias bac;1390 Reino do Con

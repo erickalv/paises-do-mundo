@@ -55,7 +55,7 @@ bola=lambda x,y,r:Point(x,y).buffer(r)
 # --- Europa
 HET='Hetmanato Cossaco'
 BF_='Estado Borgonhês (Filipe, o Bom)'; BFO,BFJ='Estado Borgonhês (Filipe, o Ousado)','Estado Borgonhês (João sem Medo)'
-cada('cem',lambda y:u(y,[RFE,BF_,BFO,BFJ],'FRA').intersection(box(-3,46.3,6,51)),{'v':RFE,'b':[('1400-1403',BFO),('1404-1418',BFJ),('1419-1424',BF_)],'n':'Normandia (ocupação inglesa)','e':[('1420-1421','França (Carlos VI, sob Henrique V)'),('1422-1424','França (Henrique VI da Inglaterra)')]},P=.02,minkm2=60)
+cada('cem',lambda y:u(y,[RFE,BF_,BFO,BFJ],'FRA').intersection(box(-3,46.3,6,51)),{'nv':'Cherbourg (Navarra)','v':RFE,'b':[('1400-1403',BFO),('1404-1418',BFJ),('1419-1424',BF_)],'n':'Normandia (ocupação inglesa)','e':[('1420-1421','França (Carlos VI, sob Henrique V)'),('1422-1424','França (Henrique VI da Inglaterra)')]},P=.02,minkm2=60)
 cada('gales',lambda y:NE['GBR'].intersection(box(-5.4,51.35,-2.65,53.45)),{'g':'Gales (Owain Glyndŵr)'},P=.02,minkm2=100)
 RUSN=GPM; LRD=[GDL,RDN,CZA,GPM]
 cada('les',lambda y:u(y,LRD,'LTU BLR UKR').union(u(y,tem('Reino da Polônia')+tem('Polônia'),'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'sm':'Principado de Smolensk (Yuri)','k':[('1400-1408',tem('Estado da Ordem')[0])],'c':RUSN},P=.02,minkm2=150)
@@ -66,6 +66,7 @@ EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
 TRN=HOR
 HUG={'sr':[('1400-1401','Principado da Sérvia (Stefan Lazarević)'),('1402-1424','Despotado da Sérvia')],'br':'Terras dos Branković','zb':'Principado da Zeta (Balšić)','ln':'Dalmácia (Ladislau de Nápoles)','hv':'Split (Hrvoje Vukčić)','ko':'Cattaro (Kotor, cidade autônoma)','bo':'Reino da Bósnia','zc':'Principado da Zeta (Crnojević)','sav':'Terras dos Kosača (Hum)','h':HUR,'z':HOZ,'a':AH,'v':VEN,'o':OTU,'t':HOR}
 HUU=[AH,HUR,HOZ,HOR]   # tudo o que era do rei da Hungria, de um ou de outro partido
+SIE_=[('1400-1403','Ducado de Milão (Visconti)'),('1404-1424','República de Siena')]; cada('siena',lambda y:u(y,['República de Florença','Ducado de Florença'],'ITA'),{'s':SIE_,'o':SIE_},P=.015,minkm2=60)
 cada('hung',lambda y:(u(y,OTO,EUO).union(u(y,HUU,'HUN SVK HRV SRB BIH').intersection(box(15.5,44.4,22.9,48.6))).union(u(y,HUU,'ROU').intersection(box(20.2,45.0,22.6,47.45))).union(u(y,[VEN],'HRV BIH MNE').intersection(box(14.5,42,19,44.6)))).intersection(box(14.6,42.15,23.0,48.6)),HUG,P=.02,minkm2=60)
 cada('tran',lambda y:u(y,HUU,'HUN SVK UKR ROU SRB').union(u(y,OTO,'HUN SVK ROU')).intersection(box(19.35,45.1,26.9,49.65)),HUG,P=.02,minkm2=200)
 cada('mor',lambda y:u(y,['Despotado da Moreia'],'GRC'),{'hs':'Corinto (Hospitalários)','ac':'Acaia (Zaccaria, Tocco e arcebispo de Patras)'},P=.02,minkm2=60)
@@ -147,7 +148,7 @@ cada('ao',dao,OESTE_,P=.04,minkm2=250)
 poe('Arguim (Portugal)',T,NE['MRT'].intersection(bola(-16.4,20.55,.2)),WP+'Arguin',0)
 # --- África Central
 dac=unary_union([W('TCD CMR CAF GAB COG COD'),NE['AGO'].difference(box(19,-18.5,24.5,-11)),NE['SDS'].intersection(faixa((23.5,6.6),(27.2,7.2),(28.7,5.7),(29.0,4.2),(26,4)))]).buffer(.004)
-cada('ac',dac,dict(sok='Califado de Sokoto',bor='Império de Kanem-Bornu',wad='Sultanato de Wadai',bag='Sultanato de Bagirmi',kan='Kanem (tributário do Wadai)',tub='Toubou (Tibesti, Borku e Ennedi)',
+cada('ac',dac,dict(sok='Califado de Sokoto',bor='Império de Kanem-Bornu',bul='Kanem (bilalas)',wad='Sultanato de Wadai',bag='Sultanato de Bagirmi',kan='Kanem (tributário do Wadai)',tub='Toubou (Tibesti, Borku e Ennedi)',
   zan='Reinos azandes',dku='Sultanato de Dar al-Kuti (tributário do Wadai)',lgo='Reinos de Loango, Cacongo e Ngoyo',tio='Reino Tio (Anziku)',kgo='Reino do Congo',po='Angola (Portugal)',nd='Reino do Ndongo',ovi='Reinos ovimbundos',lun='Império Lunda',ova='Reinos ovambos',
   kub='Reino Kuba',lub='Império Luba',kaz='Reino de Kazembe'),P=.05,minkm2=1500)
 # --- Zambeze, Moçambique
@@ -159,7 +160,7 @@ RU,BU=f35('Reino de Ruanda'),f35('Reino do Burundi')
 dae=W('TZA KEN UGA').difference(ZANZ.buffer(.01)).buffer(.004)
 
 MPO=NE['KEN'].intersection(bola(39.67,-4.05,.16))
-cada('ae',dae.difference(MPO),dict(zan=MSC,sua='Cidades-Estado suaílis (sob influência portuguesa)',maz='Mombaça (mazruis)',kil='Sultanato de Kilwa',pq='Quíloa (Portugal)',bug='Reino de Buganda',bun='Reino de Bunyoro',tor='Reino de Toro',ank='Reino de Ankole'),P=.04,minkm2=500)
+cada('ae',dae.difference(MPO),dict(zan=MSC,sua='Cidades-Estado suaílis',maz='Mombaça (mazruis)',kil='Sultanato de Kilwa',pq='Quíloa (Portugal)',bug='Reino de Buganda',bun='Reino de Bunyoro',tor='Reino de Toro',ank='Reino de Ankole'),P=.04,minkm2=500)
 poe('Reino de Ruanda',T,RU,'OpenHistoricalMap; '+WP+'Kingdom of Rwanda',0)
 poe('Sultanato de Mombaça',T,MPO,WP+'Mombasa',0)
 # --- África Austral

@@ -60,6 +60,7 @@ EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
 TRN=HOR
 HUG={'h':HUR,'z':HOZ,'a':AH,'v':VEN,'o':IO,'t':HOR}
 HUU=[AH,HUR,HOZ,HOR]   # tudo o que era do rei da Hungria, de um ou de outro partido
+SIE_='República de Siena'; cada('siena',lambda y:u(y,['República de Florença','Ducado de Florença'],'ITA'),{'s':SIE_,'o':SIE_},P=.015,minkm2=60)
 cada('hung',lambda y:(u(y,[IO],EUO).union(u(y,HUU,'HUN SVK HRV SRB BIH').intersection(box(15.5,44.4,22.9,48.6))).union(u(y,HUU,'ROU').intersection(box(20.2,45.0,22.6,47.45))).union(u(y,[VEN],'HRV BIH MNE').intersection(box(14.5,42,19,44.6)))).intersection(box(14.6,42.15,23.0,48.6)),HUG,P=.02,minkm2=60)
 cada('tran',lambda y:u(y,HUU,'HUN SVK UKR ROU SRB').union(u(y,[IO],'HUN SVK ROU')).intersection(box(19.35,45.1,26.9,49.65)),HUG,P=.02,minkm2=200)
 MSC='Mascate e Omã'

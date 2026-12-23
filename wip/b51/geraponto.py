@@ -237,6 +237,7 @@ cc 1525-1549: Fresnillo@23.17,-102.87;Sombrerete@23.63,-103.64;San Miguel@20.91,
 tudo('ao','cay','1525-1548 jol'); tudo('ao','wal','1525-1548 jol'); tudo('ao','kab','1525-1536 mal'); tudo('ao','nup','1525-1530 x')
 # extras53: Benkovac (Vrana e Nadin) otomana só em 1538; Pariaman de Aceh desde Alauddin al-Kahar (1539)
 muda('hung','1525 h: Benkovac\n1526-1537 a: Benkovac'); tudo('minang','ac','1525-1538 g')
+linha('india','IN','sr 1544: Jodhpur@26.29,73.02;Pali@25.77,73.33;Barmer@25.75,71.4;Merta@26.65,74.03;Nagaur@27.2,73.73')   # Marwar ocupado por Sher Shah de 1544 a maio de 1545
 o=open('pontos51.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1525-1549 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

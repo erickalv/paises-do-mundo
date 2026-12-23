@@ -39,6 +39,7 @@ NOG=ohm('Nogai Horde',1510).buffer(.01); corta('1500-1519','KAZ RUS',NOG,'Grande
 # --- Boêmia, Hungria e Áustria: como em 1525 (as cidades do Danúbio em 'hung'); a Moldávia na Pocútia de 1502 a 1505
 corta('1502-1504','UKR',NE['UKR'].intersection(box(24.7,48.0,25.9,48.75)),'Principado da Moldávia',[POL_])
 # --- Veneza: o Levante e a terra firme na guerra da Liga de Cambrai
+corta('1500-1521','GRC',box(26.2,36.45,26.5,36.65),VEN,[IO])   # Astipaleia (Querini), otomana desde 1522
 corta('1500','ALB',NE['ALB'].intersection(bola(19.47,41.33,.1)),VEN,[IO])   # Durazzo, até agosto de 1501
 corta('1502','GRC',NE['GRC'].intersection(box(20.5,38.5,20.78,38.9)),VEN,[IO])   # Santa Maura (Lêucade), agosto de 1502 a 1503
 corta('1500-1521','GRC',ohm('Knights Hospitaller',1510).buffer(.01),'Rodes e Dodecaneso (Cavaleiros Hospitalários)',[IO]); corta('1500-1521','TUR',NE['TUR'].intersection(bola(27.43,37.03,.09)),'Rodes e Dodecaneso (Cavaleiros Hospitalários)',[IO])   # Bodrum
@@ -140,8 +141,11 @@ for o_,n in MAIA:
     except AssertionError: print('SEM FORMA',o_); continue
     corta(T,'MEX BLZ GTM',g,n+' (província maia)')
 corta('1500-1517','MEX',ohm('Tavasco',1510).buffer(.004),'Tabasco (chontais)')
-corta('1500-1524','PER ECU BOL CHL ARG COL',None,NADA); corta(T,'PER ECU BOL CHL ARG COL',ohm('Inca Empire',1510).buffer(.01),'Império Inca')
+corta('1500-1524','PER ECU BOL CHL ARG COL',None,NADA); corta(T,'PER ECU BOL CHL ARG COL',unary_union([make_valid(r['g']) for r in OH.values() if r['n']=='Inca Empire' and r['y0']<=1510<=r['y1']]).buffer(.01),'Império Inca')
 corta('1500-1518','PAN',None,NADA); corta('1510-1518','PAN COL',unary_union([bola(-77.02,8.2,.3),bola(-77.68,8.8,.25)]),'Castela do Ouro (Espanha)'); corta('1500-1524','COL',None,NADA,['Santa Marta (Espanha)'])
+# --- Schleswig e Holstein: a parte de Frederico, irmão do rei João, desde a partilha de 1490 até ele ser rei (1523)
+GOT_=d3('Ducado de Holstein-Gottorp',1550,*[a for a in ('DEU','DNK') if any(n=='Ducado de Holstein-Gottorp' for n,_,_ in divide(1550)[a])])
+corta('1500-1522','DEU DNK',GOT_,'Schleswig e Holstein (parte de Frederico)',['Ducado de Schleswig (Dinamarca)','Ducado de Holstein (Dinamarca)'])
 exec(open('africa52.py').read())
 for y in ANOS:
     for a in D[y]:

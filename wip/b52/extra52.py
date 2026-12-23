@@ -1,0 +1,1 @@
+for _n,_u,_v,_t in (('Sultanato de Bagirmi',1521,'Chefias do Chari (antes do Bagirmi)','Chefias'),('Dar Shaigiya (sob os Funjes)',1503,'Dongola (senhores locais)','Senhorios'),('República das Três Ligas (Grisões)',1523,'Três Ligas (Grisões)','Confederação'),): antes(_n,_u,_v,_t)

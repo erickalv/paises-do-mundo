@@ -110,6 +110,9 @@ for t,y in (('1475-1480',1478),('1481-1485',1484),('1486-1491',1490),('1492-1499
 # Império Inca por etapas, pela Cliopatria, mais a costa chimu (tomada por volta de 1470); o limite do OpenHistoricalMap é o do auge, de 1497 em diante
 INC='Império Inca'; IP='PER BOL ECU CHL ARG COL'; IW=unary_union([NE[a] for a in IP.split()]); corta('1475-1496',IP,None,NADA,[INC])
 for t,y in (('1475-1481',1478),('1482-1496',1490)): corta(t,IP,cl('Inca Empire',y).union(cl('Chimu Empire',1470)).buffer(.02).intersection(IW),INC,[None])
+# --- Schleswig e Holstein: nas mãos do rei da Dinamarca (com o irmão Frederico, menor, desde 1482) até a partilha de 1490
+SLW_=Polygon([(8.2,54.31),(8.95,54.3),(9.1,54.36),(9.67,54.32),(10.0,54.36),(10.2,54.42),(10.6,54.6),(11.4,54.35),(11.4,54.6),(10.6,55.1),(9.9,55.6),(8.2,55.6)])   # ao norte do Eider e do Levensau: Schleswig (com Fehmarn)
+corta('1475-1489','DEU DNK',SLW_,'Ducado de Schleswig (Dinamarca)',['Schleswig e Holstein (parte de Frederico)']); corta('1475-1489','DEU DNK',None,'Ducado de Holstein (Dinamarca)',['Schleswig e Holstein (parte de Frederico)'])
 exec(open('africa53.py').read())
 for y in ANOS:
     for a in D[y]:

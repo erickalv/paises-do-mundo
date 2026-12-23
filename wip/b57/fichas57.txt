@@ -1,0 +1,98 @@
+# nome|forma de Estado|situação ou dono|bandeira|artigo (Wikipedia em inglês)
+Principado de Nizhny Novgorod-Suzdal|Principado|anexado por Moscou em 1392|blank|Principality of Nizhny Novgorod-Suzdal
+Principado de Murom|Principado|anexado por Moscou em 1392|blank|Principality of Murom
+Horda de Mamai|Governo de fato|a parte ocidental da Horda de Ouro, do beylerbey Mamai, vencido em Kulikovo e por Tokhtamysh em 1380|blank|Mamai
+Horda Branca (Urus Khan e sucessores)|Canato|a parte oriental da Horda de Ouro, até Tokhtamysh reunir as duas em 1380|blank|Urus Khan
+Corásmia (dinastia Sufi)|Principado|dos sufis qongirates de Urgench, até a destruição da cidade por Timur em 1388|blank|Sufi dynasty
+Ducado de Görlitz (João de Luxemburgo)|Ducado do Sacro Império Romano|criado por Carlos IV em 1377 para o filho João, morto em março de 1396|blank|John of Görlitz
+Ducado da Áustria (Alberto III)|Ducado do Sacro Império Romano|da linha albertina desde a partilha de Neuberg (setembro de 1379)|blank|Albert III, Duke of Austria
+Terras dos Habsburgo (Alberto III e Leopoldo III)|Ducados do Sacro Império Romano|governadas pelos dois irmãos em conjunto até a partilha de Neuberg, em setembro de 1379|blank|Treaty of Neuberg
+Áustria Interior e Tirol (Leopoldo III)|Ducados e condados do Sacro Império Romano|de Leopoldo III, morto em Sempach em julho de 1386|blank|Leopold III, Duke of Austria
+Terras dos Habsburgo (Alberto III, regente)|Ducados do Sacro Império Romano|dos filhos de Leopoldo III, sob a tutela do tio até 1395|blank|Albert III, Duke of Austria
+Turíngia e Meissen (Wettin, terras indivisas)|Margraviato e landgraviato do Sacro Império Romano|dos três irmãos Wettin até a partilha de Chemnitz, em novembro de 1382|blank|Division of Chemnitz
+Ducado da Baviera (Estêvão III, Frederico e João II)|Ducado do Sacro Império Romano|governado em conjunto pelos três irmãos até a partilha de 1392|blank|Duchy of Bavaria
+Lüneburg (disputada entre guelfos e ascânios)|Principado do Sacro Império Romano|em guerra de sucessão até a batalha de Winsen, em maio de 1388|blank|Lüneburg War of Succession
+Ducado de Jülich|Ducado do Sacro Império Romano|de Guilherme II, até a união com Gueldres em dezembro de 1393|blank|Duchy of Jülich
+Condado de Berg|Condado do Sacro Império Romano|elevado a ducado em 1380|blank|Duchy of Berg
+Condado de Flandres (Luís de Male)|Condado|com Nevers e Rethel, e desde 1382 com o Artois e o Franco-Condado, até a morte de Luís em janeiro de 1384|blank|Louis II, Count of Flanders
+Artois e Franco-Condado (Margarida I)|Condados|de Margarida, filha de Filipe V da França, morta em maio de 1382|blank|Margaret I, Countess of Burgundy
+Ducado de Luxemburgo (Venceslau I)|Ducado do Sacro Império Romano|do irmão de Carlos IV, também duque de Brabante, morto em dezembro de 1383|blank|Wenceslaus I, Duke of Luxembourg
+Ducado de Luxemburgo (rei Venceslau)|Ducado do Sacro Império Romano|de Venceslau, rei dos Romanos, até o penhor a Jobst em 1388|blank|Wenceslaus IV of Bohemia
+Reino da Suécia (Alberto de Mecklemburgo)|Reino|até a derrota de Åsle, em fevereiro de 1389|blank|Albert, King of Sweden
+Suécia (sob Margarida I)|Reino em união pessoal|governada por Margarida I desde 1389; a união de Kalmar é de junho de 1397|blank|Margaret I of Denmark
+Estocolmo (partido de Alberto de Mecklemburgo)|Praça|cercada pelas tropas de Margarida I até o acordo de 1395|blank|Stockholm
+Estocolmo (Liga Hanseática)|Praça em penhor|guardada pela Hansa como garantia da libertação de Alberto, até 1398|blank|Stockholm
+Castelos da Escânia (Liga Hanseática)|Praças em penhor|Skanör, Falsterbo, Malmö e Helsingborg, da Hansa por quinze anos pelo tratado de Stralsund (1370)|blank|Treaty of Stralsund (1370)
+Gotlândia (Irmãos Vitalianos)|Ocupação|dos corsários do partido de Mecklemburgo, até a chegada da Ordem Teutônica em 1398|blank|Victual Brothers
+Reino da Noruega (Haakon VI)|Reino|até a união com a Dinamarca sob o filho Olavo, em 1380|blank|Haakon VI
+Schleswig e Holstein (condes de Holstein)|Condado e penhor|dos condes de Holstein, até Gerardo VI ser duque de Schleswig em 1386|blank|Duchy of Schleswig
+Bretanha (ocupação francesa)|Ocupação militar|tomada por Carlos V em 1373, até a volta de João IV em agosto de 1379|blank|Duchy of Brittany
+Brest (Inglaterra)|Praça|em mãos inglesas até 1397|blank|Brest, France
+Montpellier (Navarra)|Senhorio|cedido a Carlos II de Navarra em 1371 e retomado pela França em 1378|blank|Charles II of Navarre
+Normandia (Carlos II de Navarra)|Condado e senhorios|Évreux, o Cotentin e Cherbourg, tomados pela França em 1378, menos Cherbourg|blank|Charles II of Navarre
+Cherbourg (Inglaterra)|Praça|arrendada por Carlos II de Navarra em 1378 e devolvida em 1393|blank|Cherbourg
+Condado da Provença (Joana I de Nápoles)|Condado do Sacro Império Romano|da rainha de Nápoles, morta em julho de 1382|blank|Joanna I of Naples
+Provença (disputada entre Luís de Anjou e Carlos de Durazzo)|Condado do Sacro Império Romano|em guerra (união de Aix) até a vitória angevina em 1387|blank|Union of Aix
+Senhorio de Verona e Vicenza (Della Scala)|Senhorio|dos Scaligeri, até a tomada por Gian Galeazzo Visconti em outubro de 1387|blank|Verona
+Senhorio de Milão (Visconti)|Senhorio|dos Visconti, até o título de duque em setembro de 1395|blank|House of Visconti
+Córsega (Arrigo della Rocca)|Governo de fato|a ilha menos Calvi e Bonifacio, de um conde aliado de Aragão contra Gênova|blank|Arrigo della Rocca
+Comuna de Arezzo|Comuna|vendida a Florença em novembro de 1384|blank|Arezzo
+Comuna de Perugia|Comuna|livre do governo papal desde dezembro de 1375|blank|Perugia
+Perugia (Biordo Michelotti)|Senhorio|do condottiero Biordo Michelotti, morto em março de 1398|blank|Biordo Michelotti
+Viterbo (Francesco di Vico)|Senhorio|dos prefeitos di Vico, até 1387|blank|Viterbo
+Reino de Nápoles (Joana I)|Reino|de Joana I, até a tomada da cidade por Carlos de Durazzo em julho de 1381|blank|Joanna I of Naples
+Reino de Nápoles (disputado entre Luís II de Anjou e Ladislau)|Reino|a capital com Luís II e o partido angevino desde 1387; Ladislau, em Gaeta, retomou-a em julho de 1399|blank|Louis II of Naples
+Reino da Sicília (Frederico IV)|Reino|até a morte do rei em julho de 1377|blank|Frederick the Simple
+Reino da Sicília (quatro vigários)|Reino|da rainha Maria, governado por quatro barões até a chegada dos aragoneses em 1392|blank|Maria, Queen of Sicily
+Czarado da Bulgária (Tarnovo)|Czarado|de Ivan Shishman; Tarnovo caiu em julho de 1393 e Nikopol em 1395|blank|Second Bulgarian Empire
+Czarado de Vidin|Czarado|de Ivan Sratsimir, até depois da batalha de Nicópolis (1396)|blank|Tsardom of Vidin
+Despotado da Dobruja|Despotado|de Dobrotitsa e Ivanko, até a tomada pela Valáquia por volta de 1389|blank|Despotate of Dobruja
+Reino de Prilep (Marko)|Reino vassalo|de Marko, vassalo otomano morto em Rovine em maio de 1395|blank|Lordship of Prilep
+Terras dos Dejanović (Velbužd)|Senhorio|de João e Constantino Dejanović, vassalos otomanos, até maio de 1395|blank|Konstantin Dejanović
+Tessália (Alexios e Manuel Angelos)|Senhorio|dos césares Angelos, até a conquista otomana de 1393|blank|Alexios Angelos Philanthropenos
+Senhorios sérvios da Macedônia (Kastoria e Vodena)|Senhorios|restos do Império Sérvio, até a chegada dos otomanos por volta de 1385|blank|Fall of the Serbian Empire
+Ducado de Atenas (Companhia Catalã)|Ducado|dos catalães, sob o rei da Sicília e depois o de Aragão, até maio de 1388|blank|Duchy of Athens
+Tebas (Companhia Navarresa)|Ocupação|tomada pelos mercenários navarros em 1379|blank|Navarrese Company
+Condado de Salona|Condado|do vassalo catalão de Atenas, até a conquista otomana em 1394|blank|Lordship of Salona
+Despotado do Épiro (Tomás Preljubović)|Despotado|de Ioannina, até o assassinato de Tomás em dezembro de 1384|blank|Thomas Preljubović
+Argos e Náuplia (Enghien)|Senhorio|dos Enghien; Maria vendeu-o a Veneza em 1388|blank|Lordship of Argos and Nauplia
+Reino de Goryeo|Reino|até a subida de Yi Seong-gye em agosto de 1392|blank|Goryeo
+Corte do Sul (Yoshino)|Corte imperial|rival da de Quioto, até a reunião das duas cortes em 1392|blank|Southern Court
+Corte do Sul (Kyushu, clã Kikuchi)|Governo de fato|último reduto da Corte do Sul em Kyushu, vencido por Imagawa Sadayo por volta de 1381|blank|Kikuchi clan
+Yuan do Norte (príncipe de Liang, Yunnan)|Principado|do príncipe mongol Basalawarmi, até a conquista Ming no começo de 1382|blank|Basalawarmi
+Đại Việt (dinastia Trần)|Império|até Hồ Quý Ly tomar o trono em 1400|blank|Trần dynasty
+Reino de Sukhothai (vassalo de Ayutthaya)|Reino tributário|submetido por Ayutthaya em 1378|blank|Sukhothai Kingdom
+Reino de Singapura|Reino|na ilha de Singapura, até o ataque de Majapahit em 1398|blank|Kingdom of Singapura
+Colhuacan|Altepetl (cidade-Estado)|tomada pelos tepanecas em 1377|blank|Culhuacán
+Podólia (Koriatovich)|Principado|dos irmãos Koriatovich, até Vytautas tomá-la em 1394|blank|Podolia
+Rutênia (sob a coroa da Hungria)|Domínio da coroa húngara|a Galícia de Luís I, retomada pela Polônia em 1387|blank|Kingdom of Galicia–Volhynia
+Terras de Vladislau de Opole|Feudos|Wieluń, Dobrzyń e Inowrocław, do duque Vladislau de Opole|blank|Vladislaus II of Opole
+Principado de Smolensk|Principado|de Sviatoslav e dos filhos, até Vytautas tomar a cidade em setembro de 1395|blank|Principality of Smolensk
+Principado da Sérvia (Lazar)|Principado|do príncipe Lazar, morto no Kosovo em junho de 1389|blank|Lazar of Serbia
+Corinto (Acciaiuoli)|Senhorio|de Nerio Acciaiuoli, morto em setembro de 1394|blank|Nerio I Acciaioli
+Corinto (Carlo Tocco)|Senhorio|do genro de Nerio, que a entregou ao déspota Teodoro por volta de 1396|blank|Carlo I Tocco
+Principado da Acaia (Joana I de Nápoles)|Principado|governado pelos bailios da rainha e, de 1377 a 1381, arrendado aos Hospitalários|blank|Principality of Achaea
+Principado da Acaia (Companhia Navarresa)|Principado|dos chefes navarros, Pedro de San Superano príncipe desde 1396|blank|Navarrese Company
+Principado da Albânia (Thopia)|Principado|de Karl Thopia, morto em 1388, e do filho em Durrës até 1392|blank|Karl Thopia
+Ohrid (Gropa)|Senhorio|de Andrea Gropa, até os otomanos por volta de 1385|blank|Andrea II Gropa
+Korçë (Muzaka)|Senhorio|dos Muzaka, até os otomanos por volta de 1385|blank|Principality of Muzaka
+Principados albaneses (Kastrioti, Dukagjini, Zaharia e outros)|Principados|senhores rivais do norte da Albânia|blank|Albanian principalities
+Principado da Zeta (Balšić)|Principado|de Đurađ I, Balša II e Đurađ II|blank|Balšić noble family
+Sultanato Jalaírida|Sultanato|de Hussain I e de Ahmad Jalayir, expulso por Timur em 1386 e 1393 e de volta a Bagdá em 1394|blank|Jalayirid Sultanate
+Herat (dinastia Kart)|Principado|dos Kart, submetidos por Timur em 1381|blank|Kart dynasty
+Sistão (Mihrabânidas)|Principado|tomado por Timur em 1383|blank|Mihrabanids
+Sarbadares (Sabzevar)|Governo de fato|submetidos a Timur em 1381|blank|Sarbadars
+Jauni Qurban (Tus e Mashhad)|Governo de fato|de um clã mongol do Khorasan, submetido por Timur em 1381|blank|Jauni Kurban
+Astarabad (Amir Vali)|Governo de fato|do emir Vali, vencido por Timur em 1384|blank|Amir Vali
+Fars, Isfahan e Kerman (Muzafáridas)|Dinastia|até a conquista por Timur em 1393|blank|Muzaffarids (Iran)
+Luristão (atabeis de Lur-i Kuchik)|Principado|submetido por Timur em 1386|blank|Khorshidi dynasty
+Sultanato de Eretna|Sultanato|na Anatólia central, até o cádi Burhan al-Din tomar o poder em 1381|blank|Eretnids
+Sivas e Kayseri (cádi Burhan al-Din)|Sultanato|do cádi Burhan al-Din, morto em 1398|blank|Kadi Burhan al-Din
+Emirado de Amasya|Emirado|tomado por Bayezid I em 1392|blank|Amasya
+Beilhique de Hamid|Beilhique|parte vendida a Murad I por volta de 1381, o resto tomado por Bayezid I em 1391|blank|Hamidids
+Emirados curdos (Bitlis, Hakkari e Cizre)|Emirados|até a campanha de Timur em 1394|blank|Principality of Bitlis
+Marraquexe (Abd al-Rahman)|Governo de fato|de um príncipe merínida rival, até 1384|blank|Marinid Sultanate
+Trípoli (Banu Thabit)|Principado|dos Banu Thabit, até os haféssidas retomarem a cidade em 1401|blank|Tripoli, Libya
+Chefias bacongas (Mpemba, Nsundi e Mbata)|Chefias|antes da formação do Reino do Congo, por volta de 1390|blank|Kingdom of Kongo
+Sultanato de Madurai|Sultanato|tomado por Vijayanagara em 1378|blank|Madurai Sultanate
+Charruas, chanás e guaranis|Povos indígenas|sem governo espanhol: Corrientes só é fundada em 1588 e Santo Domingo de Soriano em 1624|blank|History of Uruguay

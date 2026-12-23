@@ -68,7 +68,7 @@ corta('1404-1420','ITA',adm('ITA','Brescia'),'Senhorio de Brescia e Bérgamo (Pa
 corta('1403-1419','ITA',adm('ITA','Cremona').difference(bola(9.69,45.36,.13)),'Senhorio de Cremona (Cavalcabò e Fondulo)',[MIV]); corta('1403-1422','ITA',bola(9.69,45.36,.12),'Senhorio de Crema (Benzoni)',[MIV,VEN])
 corta('1403-1415','ITA',bola(9.5,45.28,.15),'Senhorio de Lodi (Vignati)',[MIV]); corta('1408-1415','ITA',adm('ITA','Como'),'Senhorio de Como (Rusca)',[MIV])
 corta('1404-1411','ITA',unary_union([bola(8.62,44.91,.17),bola(8.87,44.9,.12),bola(8.62,45.45,.2)]),'Senhorio de Facino Cane (Alessandria, Tortona e Novara)',[MIV])
-EST=(tem('Ducado de Ferrara')+tem('Ferrara')+tem('Marquesado de Ferrara'))[0]; PAR=adm('ITA','Parma'); REG=adm('ITA','Reggio Emilia'); corta('1404-1408','ITA',PAR,'Parma e Reggio (Ottobuono Terzi)',[MIV]); corta('1404-1408','ITA',REG,'Parma e Reggio (Ottobuono Terzi)',[EST]); corta('1409-1419','ITA',PAR,EST,[MIV])
+EST=(tem('Ducado de Ferrara')+tem('Ferrara')+tem('Marquesado de Ferrara'))[0]; PAR=adm('ITA','Parma'); REG=adm('ITA','Reggio Emilia'); corta('1404-1408','ITA',PAR,'Parma e Reggio (Ottobuono Terzi)',[MIV]); corta('1400-1403','ITA',REG,MIV,[EST]); corta('1404-1408','ITA',REG,'Parma e Reggio (Ottobuono Terzi)',[EST]); corta('1409-1419','ITA',PAR,EST,[MIV])
 corta('1404-1416','ITA',adm('ITA','Vercelli').difference(bola(8.0,45.75,.2)),MNF[0],[MIV])
 PIS=adm('ITA','Pisa').union(adm('ITA','Livorno').intersection(box(10.2,43.4,10.6,43.7))); corta('1400-1401','ITA',PIS,MIV,[FLO]); corta('1402-1404','ITA',PIS,'Senhorio de Pisa (Gabriele Maria Visconti)',[FLO]); corta('1405','ITA',PIS,'República de Pisa',[FLO])
 for n in tem('República de Siena'): ren('1400-1403',n,MIV)
@@ -79,11 +79,13 @@ FRL,IML=d3('Forlì (Ordelaffi)',1450,'ITA'),d3('Imola (Manfredi)',1450,'ITA'); c
 GNM='Gênova (sob o duque de Milão)'; ren('1400-1408',GNM,'Gênova (domínio francês)'); ren('1409-1412',GNM,'Gênova (sob o marquês de Monferrato)'); ren('1413-1420',GNM,'República de Gênova')
 corta('1400-1417','ITA',adm('ITA','Turin').intersection(box(7.0,44.6,8.0,45.17)),'Piemonte (Saboia-Acaia)',SAB); corta('1400','FRA',adm('FRA','Haute-Savoie'),'Condado de Genebra',SAB)
 for n in SAB: ren('1400-1415',n,'Condado de Saboia')
+corta('1400','FRA',NE['FRA'].intersection(box(8.4,41.2,9.7,43.1)).difference(bola(9.16,41.4,.1)).difference(bola(8.75,42.56,.09)),'Córsega (Arrigo della Rocca)',tem('Gênova')+tem('República de Gênova')+tem('Córsega')+['Gênova (domínio francês)','República de Gênova'])   # até a morte dele, em junho de 1401
 # --- Leventina: de Uri e Obwalden de 1403 a 1422; Bellinzona dos Sacco de 1403 a 1419 e dos suíços de 1419 a 1422
 LVT=adm('CHE','Ticino').intersection(box(8.3,46.3,8.93,46.65)); BLZ=bola(9.03,46.19,.09); corta('1403-1421','CHE',LVT,tem('Antiga Conf')[0],[MIV]); corta('1419-1421','CHE',BLZ,tem('Antiga Conf')[0],[MIV])
 # --- Sicília de Martim, o Jovem, até julho de 1409; Arborea até a venda de 1420; Antequera de Granada até setembro de 1410; Ceuta até agosto de 1415; Madeira sem colonos até 1419
 CAS,ARA,GRA='Coroa de Castela','Coroa de Aragão','Emirado de Granada'; SIC=adm('ITA','Agrigento','Caltanissetta','Catania','Enna','Messina','Palermo','Ragusa','Siracusa','Trapani')
-corta('1400-1408','ITA MLT',SIC.union(NE['MLT']),'Reino da Sicília (Martim, o Jovem)',[ARA]); corta('1400-1419','ITA',novo('Judicate of Arborea',1410),'Julgado de Arborea',[ARA])
+corta('1400-1408','ITA MLT',SIC.union(NE['MLT']),'Reino da Sicília (Martim, o Jovem)',[ARA]); SRD=NE['ITA'].intersection(box(8.0,38.8,9.95,41.35)); ALG=bola(8.32,40.56,.1); CGL=bola(9.13,39.22,.14)
+corta('1400-1408','ITA',SRD.difference(ALG).difference(CGL),'Julgado de Arborea',[ARA]); corta('1409','ITA',novo('Judicate of Arborea',1410),'Julgado de Arborea',[ARA]); corta('1410-1419','ITA',SRD.intersection(bola(8.62,40.78,.33)).difference(ALG),'Julgado de Arborea',[ARA])   # a ilha toda menos Cagliari e Alghero até Sanluri (junho de 1409); Oristano rende-se em 1410 e a corte fica em Sassari até 1420
 corta('1400-1409','ESP',bola(-4.56,37.03,.2),GRA,[CAS]); CEU=tem('Ceuta'); [ren('1400-1414',n,'Sultanato Merínida') for n in CEU]
 corta('1400-1418','PRT',box(-17.5,32.3,-16,33.3),NADA,tem('Reino de Portugal'))
 CNR=tem('Canárias'); CNI='Canárias (guanches e outros povos indígenas)'; corta('1400-1401','ESP',box(-18.5,27.4,-13.2,29.5),CNI,CNR+[CAS]); corta('1402-1404','ESP',box(-14.6,27.9,-13.9,28.8).union(box(-18.3,27.5,-17.8,28)),CNI,CNR+[CAS])

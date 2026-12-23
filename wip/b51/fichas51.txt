@@ -1,6 +1,6 @@
 # nome|forma de Estado|situação ou dono|bandeira|artigo (Wikipedia em inglês)
 Ducado da Masóvia|Ducado|dos duques Piast, vassalos da Polônia; incorporado à Coroa depois da morte de Janusz III, em março de 1526|blank|Duchy of Masovia
-Hungria (João Zápolya)|Governo rival (guerra civil)|do rei João I, coroado em novembro de 1526 e reconhecido por Solimão; o rival era Fernando de Habsburgo|=Reino da Hungria (disputado entre João Zápolya e Fernando I)/Reino da Hungria|John Zápolya
+Hungria (João Zápolya)|Governo rival (guerra civil)|do rei João I, coroado em novembro de 1526 e reconhecido por Solimão; o rival era Fernando de Habsburgo|blank|John Zápolya
 Castelnuovo (Espanha)|Ocupação militar|tomada pela Liga Santa em outubro de 1538; retomada por Barba-Ruiva em agosto de 1539|=Espanha|Siege of Castelnuovo
 República de Florença|República|dos Médici até 1527 e republicana até 1530; Alexandre de Médici virou duque em 1532|blank|Republic of Florence
 Marquesado de Mântua|Marquesado do Sacro Império Romano|dos Gonzaga; ducado desde março de 1530|blank|Duchy of Mantua
@@ -15,7 +15,7 @@ Boulogne (Inglaterra)|Ocupação militar|tomada por Henrique VIII em setembro de
 Haddington (guarnição inglesa)|Ocupação militar|tomada na guerra de 1547–1550 e abandonada em setembro de 1549|=Reino da Inglaterra|Siege of Haddington
 Ducado de Gueldres|Ducado do Sacro Império Romano|de Carlos de Egmond e, desde 1538, de Guilherme de Cleves; cedido a Carlos V pelo tratado de Venlo, em setembro de 1543|blank|Duchy of Guelders
 Principado-Bispado de Utrecht|Principado eclesiástico do Sacro Império Romano|Utrecht e Overijssel; vendido a Carlos V em outubro de 1528|blank|Bishopric of Utrecht
-Ducado de Württemberg (governo austríaco)|Território de um país|dos Habsburgo de 1520 a 1534, quando o duque Ulrico voltou|=Monarquia de Habsburgo|Duchy of Württemberg
+Ducado de Württemberg (governo austríaco)|Território de um país|dos Habsburgo de 1520 a 1534, quando o duque Ulrico voltou|h:at_hab|Duchy of Württemberg
 Eleitorado da Saxônia (ramo ernestino)|Eleitorado do Sacro Império Romano|de Wittenberg e Torgau; perdido em maio de 1547, depois da batalha de Mühlberg|=Eleitorado da Saxônia|Electorate of Saxony
 Ducado da Saxônia (ramo albertino)|Ducado do Sacro Império Romano|de Dresden e Leipzig; recebeu o eleitorado em 1547|=Eleitorado da Saxônia|Duchy of Saxony
 Brunsvique-Wolfenbüttel (ocupação da Liga de Esmalcalda)|Ocupação militar|o duque Henrique V foi expulso em 1542 e voltou em 1547|blank|Principality of Brunswick-Wolfenbüttel
@@ -37,7 +37,7 @@ Clã Hosokawa|Domínio feudal|de Kyoto e das províncias vizinhas, em nome do x�
 Taíridas de Áden|Governo de fato|últimos taíridas, senhores de Áden até a chegada dos otomanos em agosto de 1538 e de Radaa até meados dos anos 1540|blank|Tahirid Sultanate
 Mamelucos de Zabid|Governo de fato|tropas mamelucas e turcas da expedição de 1515, que ficaram em Zabid até a conquista otomana de 1538–1539|blank|Zabid
 Imamato zaidita do Iêmen|Imamato|do imame al-Mutawakkil Yahya Sharaf ad-Din, das montanhas do norte|blank|Imams of Yemen
-Reino Haféssida de Túnis (vassalo da Espanha)|Estado vassalo|posto no trono por Carlos V em 1535, com guarnição espanhola na Goleta|=Reino Haféssida de Túnis|Hafsid dynasty
+Reino Haféssida de Túnis (vassalo da Espanha)|Estado vassalo|posto no trono por Carlos V em 1535, com guarnição espanhola na Goleta|blank|Hafsid dynasty
 Reino Zianida de Tlemcen|Reino|dos zianidas, disputado entre os espanhóis de Orã e os otomanos de Argel|blank|Kingdom of Tlemcen
 Bona (Espanha)|Ocupação militar|tomada depois de Túnis, em 1535, e abandonada em 1540|=Espanha|Annaba
 Reino Oatácida de Fez|Reino|dos oatácidas; Fez caiu diante dos saadianos em 1549|blank|Wattasid dynasty
@@ -74,3 +74,22 @@ Dzuluinicob (província maia)|Província maia (cuchcabal)|um dos estados em que 
 Calotmul (província maia)|Província maia (cuchcabal)|um dos estados em que o Iucatã se dividiu depois da queda de Mayapán, por volta de 1441, até a conquista espanhola|blank|Kuchkabal
 Umerkot (rajputes sodhas)|Principado|dos chefes rajputes Sodha, no deserto do Thar; ali nasceu Akbar em 1542; dos mogóis desde 1590|blank|Umerkot
 Condado de Asti (Casa de Orléans)|Condado|herança dos duques de Orléans, depois reis da França, até a paz de Cambrai, em 1529|=Reino da França|Asti
+Ducado de Naxos|Ducado|dos Crispo, ligado a Veneza; tributário do sultão desde 1537|blank|Duchy of the Archipelago
+República de Siena|República|governo dos Nove, dos Petrucci e das facções da cidade|blank|Republic of Siena
+Charruas, chanás e guaranis|Povos indígenas|sem governo espanhol: Corrientes só é fundada em 1588 e Santo Domingo de Soriano em 1624|blank|History of Uruguay
+Itzás e outros maias do Petén|Povos indígenas|reino de Nojpetén e vizinhos, independentes até a conquista de março de 1697|blank|Nojpetén
+Povos do nordeste do México (coahuiltecas, tamaulipecos e outros)|Povos indígenas|sem governo espanhol antes do Novo Santander (1748)|blank|Coahuiltecan
+Yaquis, ópatas, pimas e seris|Povos indígenas|as missões só começam em 1614|blank|Yaqui
+Tarahumaras, conchos e outros povos|Povos indígenas|Santa Bárbara, o primeiro povoado espanhol, é de 1567|blank|Tarahumara people
+Huetares, bribris e outros povos da Costa Rica|Povos indígenas|Cartago, o primeiro povoado espanhol que durou, é de 1563|blank|Huetar people
+Wayuu (Guajira)|Povos indígenas|nunca submetidos pela Espanha|blank|Wayuu people
+Emberás e waunanas (Chocó)|Povos indígenas|sem povoado espanhol duradouro antes de 1648|blank|Emberá people
+Povos do alto Amazonas (omáguas, cocamas e outros)|Povos indígenas|sem povoado espanhol antes de Baeza (1559) e Borja (1619)|blank|Omagua people
+Asháninkas, shipibos e outros povos da selva peruana|Povos indígenas|fora do governo do vice-reino|blank|Asháninka
+Moxos, itonamas e outros povos do Beni|Povos indígenas|a primeira missão, Loreto, é de 1682|blank|Moxos people
+Chiquitanos, chanés e chiriguanos|Povos indígenas|Santa Cruz de la Sierra é de 1561|blank|Chiquitano
+Chonos, kawésqares e tehuelches|Povos indígenas|sem governo espanhol nem chileno antes do forte Bulnes (1843)|blank|Kawésqar
+Cuicas, timotes e jirajaras|Povos indígenas|povos dos Andes e do oeste da Venezuela, antes da fundação das cidades espanholas|blank|Timoto–Cuica people
+Caracas, cumanagotos e outros povos|Povos indígenas|povos do litoral da Venezuela, antes da fundação das cidades espanholas|blank|Cumanagoto people
+Povos dos Llanos (otomacos, guamos, achaguas e outros)|Povos indígenas|povos das planícies, antes da fundação das cidades espanholas|blank|Guahibo people
+Povos do Orinoco (caribes, piaroas, waraos e outros)|Povos indígenas|sem governo espanhol no interior|blank|Warao people

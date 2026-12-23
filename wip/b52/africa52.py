@@ -3,3 +3,4 @@ PO,PC,PL,PB,PN='Povos e chefias da África Ocidental','Povos e chefias da Áfric
 ZPT='Zanzibar e Pemba (reinos suaílis, tributários de Portugal)'; ZANZ=unary_union([g for n,g,_ in divide(1618)['TZA'] if n==ZPT])
 NADA=None
 # (Maurício sem colonos até 1638)
+ren('1500-1502',ZPT,'Cidades-Estado suaílis',['TZA'])   # antes dos portugueses (1503)

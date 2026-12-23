@@ -139,6 +139,7 @@ tudo('sud','fun','1500-1503 al'); tudo('sud','ot','1500-1516 mam'); muda('sud','
 # Moçambique: Sofala portuguesa em setembro de 1505, a ilha em 1507
 muda('az','1500-1504 x: Sofala;Beira;Manica;Ibo;Pemba;Mocímboa da Praia\n1500-1506 x: Ilha de Moçambique\n1505-1524 x: Manica')
 # Ndongo: o reino só aparece por volta de 1518, na embaixada a Lisboa
+muda('ac','1500-1506 bul: Mao;Moussoro;Bol;Nokou;Rig Rig;Salal')   # Kanem dos bilalas desde cerca de 1380 até Idris Katakarmabe
 muda('ac',"1500-1517 x: Dondo;N'dalatando;Pungo Andongo")
 muda('ae','1505-1511 pq: Kilwa Kivinje')
 # Costa do Ouro: Elmina desde 1482; Axim desde 1503; o resto da costa segue como em 1525

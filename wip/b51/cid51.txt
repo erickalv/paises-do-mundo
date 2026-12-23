@@ -93,3 +93,8 @@ Coro -69.67 11.4|1527 Província da Ven;1528 Província da Venezuela (con;1545 P
 Panamá -79.52 8.98|1525 Castela do Ouro;1541 Castela do Ouro;1542 Vice-Reino do Peru
 Olinda -34.86 -8.01|1534 Capitanias;1548 Capitanias;1549 Estado do Brasil
 São_Vicente -46.39 -23.97|1532 São Vicente;1533 São Vicente;1534 Capitanias;1549 Estado do Brasil
+Montevidéu -56.1 -34.7|1525 Charruas;1537 Charruas;1549 Charruas;1550 Charruas;1623 Charruas;1624 Vice-Reino do Peru
+Corrientes -58.7 -27.6|1525 Charruas;1533 Charruas;1549 Charruas;1587 Charruas;1588 Vice-Reino do Peru
+Salto -57.5 -31.4|1525 Charruas;1549 Charruas
+Asunção -57.5 -25.35|1536 Tekohá;1537 Vice-Reino do Peru;1549 Vice-Reino do Peru
+Jodhpur 73.02 26.24|1543 Marwar;1544 Império Suri;1545 Marwar

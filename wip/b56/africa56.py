@@ -4,3 +4,4 @@ ZPT='Zanzibar e Pemba (reinos suaílis, tributários de Portugal)'; ZANZ=unary_u
 NADA=None
 # (Maurício sem colonos até 1638)
 GZI=novo('Kingdom of Great Zimbabwe',1440)
+ren(T,ZPT,'Cidades-Estado suaílis',['TZA'])   # antes dos portugueses (1503)

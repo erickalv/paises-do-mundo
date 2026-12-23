@@ -43,14 +43,15 @@ ren('1525',AH,'Terras dos Habsburgo (Áustria)')
 corta('1525-1537','MDA',bola(29.48,46.83,.16),'Principado da Moldávia',[IO])
 # --- Veneza no Egeu: Nauplia e Monemvasia até novembro de 1540, Egina até 1537, Naxos ducado livre até 1537, as Espórades do norte até 1538
 corta('1525-1539','GRC',unary_union([bola(22.8,37.56,.12),bola(23.04,36.69,.12)]),VEN,[IO]); corta('1525-1536','GRC',box(23.4,37.65,23.57,37.8),VEN,[IO]); corta('1525-1537','GRC',unary_union([box(23.38,39.08,24.1,39.45),box(24.4,38.75,24.72,39.02)]),VEN,[IO])
+corta('1525-1537','GRC',box(26.85,35.42,27.3,35.95),VEN,[IO]); corta('1525-1536','GRC',unary_union([box(26.8,35.3,27.05,35.419),box(25.25,37.38,25.5,37.52)]),VEN,[IO]); corta('1525-1536','GRC',box(24.2,37.5,24.45,37.75),'Ducado de Naxos',[IO])   # Cárpatos (Cornaro, até 1538), Cassos e Míconos (até 1537); Ceos era do ducado
 ren('1525-1536','Ducado de Naxos (tributário otomano)','Ducado de Naxos')
-corta('1538','MNE',NE['MNE'].intersection(bola(18.54,42.45,.08)),'Castelnuovo (Espanha)',[IO])   # Herceg Novi, outubro de 1538 a agosto de 1539
+corta('1538','MNE',NE['MNE'].intersection(bola(18.54,42.45,.08)),'Castelnuovo (Espanha)',[IO,VEN])   # Herceg Novi, outubro de 1538 a agosto de 1539
 # --- Itália
 FLO='Ducado de Florença'; ren('1525-1531',FLO,'República de Florença')   # Alexandre de Médici só é duque em maio de 1532
 corta('1525-1534','ITA',box(7.8,44.55,10.6,46.5),'Ducado de Milão (Sforza)',[ESPA])   # Francisco II Sforza morre em novembro de 1535; depois, de Carlos V, com o mesmo nome dos anos seguintes
 PAR=[x for x in ('Ducado de Parma (Farnese)','Ducado de Parma e Piacenza (Farnese)') if quem(x)]; PIA='Piacenza (ocupação espanhola)'
 corta('1525-1544','ITA',None,EPA,PAR+[PIA]); corta('1545-1546','ITA',None,'Ducado de Parma (Farnese)',[PIA]); corta('1547-1549','ITA',None,EPA,PAR)   # o ducado nasce em setembro de 1545; Parma volta à Igreja depois do assassinato de Pier Luigi (setembro de 1547)
-MOD='Ducado de Módena'; corta('1525-1526','ITA',adm('ITA','Modena'),EPA,[MOD])   # Reggio voltou aos Este em setembro de 1523
+MOD='Ducado de Ferrara, Módena e Reggio (Este)'; corta('1525-1526','ITA',adm('ITA','Modena'),EPA,[MOD])   # Reggio voltou aos Este em setembro de 1523
 corta('1525-1538','ITA',bola(13.07,43.13,.2),'Ducado de Camerino',[EPA])
 corta('1525-1547','ITA',bola(7.45,44.62,.24),'Marquesado de Saluzzo',[RFE,DSA,'Piemonte (ocupação francesa)'])
 corta('1525-1535','ITA',box(7.9,44.4,8.8,45.3),'Marquesado de Monferrato',['Ducado de Mântua','Ducado de Mântua e Monferrato'])
@@ -92,6 +93,7 @@ corta('1525-1541','IRL GBR',None,'Senhorio da Irlanda (Inglaterra)',['Reino da I
 corta('1525-1533 1535-1547','TUR',adm('TUR','Van'),PER,[IO])
 corta('1525-1545','IRQ',None,PER,[IO])   # as zonas devolvem ao sultão o norte e o que ele toma em 1534
 # --- Índia
+MRW=adm('IND','Rajasthan').buffer(.01).intersection(d3(MOG,1575,'IND')); corta('1544','IND',MRW,MOI,[RJP])   # Sher Shah ocupou Jodhpur de 1544 a maio de 1545
 LOD='Sultanato de Délhi (dinastia Lodi)'; corta('1525','IND PAK BGD NPL',None,LOD,[MOI]); corta('1526-1539','IND PAK BGD NPL',None,MOG,[MOI])
 corta('1525-1534','IND',bola(70.98,20.72,.06),'Sultanato de Guzerate',['Diu (Portugal)','Goa (Índia Portuguesa)'])
 # --- Birmânia, Sião, Vietnã
@@ -120,8 +122,11 @@ for o_,n in MAIA:
 # Peru: o Império Inca até a queda de Cusco (novembro de 1533); Quito em dezembro de 1534; o Collao em 1538; Santiago em 1541; a rebelião de Gonzalo Pizarro (outubro de 1544 a abril de 1548)
 NCA='Governação da Nova Castela (Espanha)'; COLLAO='Collas, charcas e outros povos do Collao'; DIA='Diaguitas, omaguacas, huarpes e outros povos'; DIC='Diaguitas, atacamenhos e picunches'; NGR='Novo Reino de Granada (Espanha)'
 corta('1525-1532','PER ECU BOL CHL ARG COL PRY',None,NADA,[VPE,CHI]); corta('1533','ECU COL',None,NADA,[VPE]); corta('1534-1537','COL',None,NADA,[VPE])
-corta('1525-1532','PER ECU BOL CHL ARG COL',ohm('Inca Empire',1525).buffer(.01),'Império Inca')   # limite do OpenHistoricalMap
+INCF=unary_union([make_valid(r['g']) for r in OH.values() if r['n']=='Inca Empire' and r['y0']<=1525<=r['y1']]).buffer(.01); corta('1525-1532','PER ECU BOL CHL ARG COL',INCF,'Império Inca')   # limite do OpenHistoricalMap; Quito resistiu com Rumiñahui até 1534
+corta('1533','ECU',INCF,'Império Inca',[None])
 corta('1533-1537','BOL',None,COLLAO,[VPE]); corta('1533-1540','CHL',None,DIC,[CHI,VPE]); corta('1533-1549','ARG',None,DIA,[VPE,CHI]); corta('1533-1536','PRY',None,'Tekohá (guaranis)',[VPE])
+CHR='Charruas, chanás e guaranis'   # nenhum povoado espanhol a leste do Paraná antes de Corrientes (1588); no Uruguai, antes de Santo Domingo de Soriano (1624)
+corta('1525-1549','URY BRA',None,CHR,[VPE]); corta('1525-1549','ARG',adm('ARG','Entre Ríos','Corrientes','Misiones'),CHR,[None,DIA,VPE])
 corta('1541-1549','CHL',box(-76,-45,-69,-35.3),'Wallmapu (mapuches independentes)',[CHI])   # Concepción só é fundada em março de 1550
 corta('1533-1541','PER',None,NCA,[VPE]); corta('1534-1541','ECU',None,NCA,[VPE]); corta('1538-1541','BOL',None,NCA,[VPE]); corta('1538-1541','COL',None,NGR,[VPE]); corta('1544-1547','PER ECU BOL',None,'Peru (rebelião de Gonzalo Pizarro)',[VPE])
 # Colômbia: Santa Marta (1525) e Cartagena (1533), antes da conquista dos muíscas (1537-1538)
@@ -135,6 +140,9 @@ EBR_='Estado do Brasil (Portugal)'; corta('1525-1531','BRA',None,NADA,[EBR_]); c
 # --- o que ainda não existia: os Bầu de Tuyên Quang (1527), os naiaques de Madurai (1529, em 'india') e Johor (1528)
 corta('1525-1526','VNM',None,'Đại Việt (dinastia Lê)',['Senhores Bầu (Tuyên Quang)'])
 MLE='Sultanato de Malaca (corte exilada em Bintão e Kampar)'; ren('1525-1527','Sultanato de Johor-Riau',MLE); ren('1525-1527','Sultanato de Perak',MLE)
+# --- Schleswig e Holstein: nas mãos do rei da Dinamarca de 1523 até a partilha entre os irmãos em 1544
+SLW_=Polygon([(8.2,54.31),(8.95,54.3),(9.1,54.36),(9.67,54.32),(10.0,54.36),(10.2,54.42),(10.6,54.6),(11.4,54.35),(11.4,54.6),(10.6,55.1),(9.9,55.6),(8.2,55.6)])   # ao norte do Eider e do Levensau: Schleswig (com Fehmarn)
+corta('1525-1543','DEU DNK',SLW_,'Ducado de Schleswig (Dinamarca)',['Ducado de Holstein-Gottorp']); corta('1525-1543','DEU DNK',None,'Ducado de Holstein (Dinamarca)',['Ducado de Holstein-Gottorp'])
 exec(open('africa51.py').read())
 for y in ANOS:
     for a in D[y]:

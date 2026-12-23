@@ -12,6 +12,7 @@ Segunda parte do bloco 4.2 (1400–1449), com as campanhas de Timur, o interregn
 - **Normandia** inglesa cidade por cidade: Harfleur desde 1415, Caen em 1417, Falaise e o Cotentin em 1418, Rouen em janeiro de 1419. De 1420 a 1424 a área do tratado de Troyes aparece como **França** governada por Henrique V em nome de Carlos VI e depois de Henrique VI; a Normandia fica nela a partir de 1420.
 - **Estado borgonhês** com o nome do duque de cada época: Filipe, o Ousado, até 1403 em 31/dez; João sem Medo até 1418; Filipe, o Bom, desde 1419.
 - **Holanda e Zelândia** com João da Baviera desde a partilha de 1419; **Hainaut** com Jacqueline.
+- **Cherbourg** de Carlos III de Navarra até 1403; voltou à França em 1404.
 - **Gales de Owain Glyndŵr** de 1401 a 1408 e só pelas cidades: as montanhas primeiro, quase tudo de 1404 a 1405, o noroeste em 1407 e 1408. Os castelos ingleses que resistiram (Caernarfon, Conwy, Pembroke) ficam com a Inglaterra.
 
 ## Europa central e do norte
@@ -23,6 +24,8 @@ Segunda parte do bloco 4.2 (1400–1449), com as campanhas de Timur, o interregn
 ## Itália e Bálcãs
 - **Milão** até 1402 com Pisa, Siena, Perugia, Vicenza, Belluno e Verona. Depois, os senhores que ficaram com cada cidade. As datas de retomada variam entre os artigos em um ou dois anos; vale a do artigo do senhor.
 - **Veneza** em Vicenza e Belluno desde 1404, em Verona e Pádua desde 1405, no Friuli desde 1420, na Dalmácia por partes entre 1409 e 1420.
+- **Siena** com república própria, menos de 1400 a 1403, quando era de Milão. **Reggio** dos Visconti até 1403. **Córsega** de Arrigo della Rocca em 1400, menos Calvi e Bonifacio.
+- **Sardenha:** Arborea com a ilha toda, menos Cagliari e Alghero, até a derrota de Sanluri (junho de 1409); só a região de Sassari de 1410 a 1419.
 - **Roma** com Ladislau de Nápoles em 1408, 1409 e 1413; Perugia de 1408 a 1413 e de Braccio da Montone de 1416 a 1423.
 - **Rumélia** de Süleyman até 1410 e de Musa em 1411 e 1412. **Salônica** e a costa da Trácia bizantinas de 1403 a 1422; Salônica veneziana desde 1423.
 - **Albânia** sem linhas entre os principados, porque as fontes não as dão. **Kosovo** dos Branković até 1411.
@@ -37,7 +40,8 @@ Segunda parte do bloco 4.2 (1400–1449), com as campanhas de Timur, o interregn
 - **Khwarazm:** timúrida até 1405 e da Horda de Ouro de 1406 a 1412. As fontes não dão a linha entre os dois; fica com a Horda e a nota aqui.
 
 ## África e Américas
-- **Ifat** até 1402; **Adal** desde 1415. Entre os dois, os Walashma estavam no Iêmen e a costa fica com os clãs.
+- **Ifat** até 1414 e **Adal** desde 1415: os artigos datam a morte de Sa'ad ad-Din II em Zeila de 1403 ou de 1415, e ficou a volta dos filhos dele do Iêmen, em 1415.
+- **Kanem** dos bilalas: Bornu perdeu a região por volta de 1380 e só a retomou no começo do século XVI.
 - **Ceuta** portuguesa desde 1415. **Canárias:** só Lanzarote, Fuerteventura e El Hierro castelhanas, de 1402 em diante conforme cada ilha.
 - **Grande Zimbábue** no bloco todo.
 - **Texcoco** independente até 1417. O resto do vale do México com Azcapotzalco.

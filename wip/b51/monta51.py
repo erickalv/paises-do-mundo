@@ -24,6 +24,7 @@ for z in sorted(Z2,key=lambda z:(z[0],z[1])):
 print('zonas',round(time.time()-T0),flush=True)
 FICA_VELHO=set()
 # estreitos demais para a grade de 0,1 grau: Olivença (portuguesa até 1801) e as praças genovesas da Córsega
+SEPARA={('Dinastia Ming',1557)}   # mudança pequena demais para a tolerância (Macau)
 FORCA={(n,y) for y in ANOS for n in ('Reino de Portugal','Reino de Ryukyu')}|{('República de Gênova',y) for y in ANOS}
 MOT=collections.defaultdict(list); P={}; usa=collections.defaultdict(set)
 for y in ANOS:
@@ -70,7 +71,7 @@ for n in usa:
         k=tuple(sorted(id(g) for g in P[y][n]))
         if k not in _u: _u[k]=junta_pecas(P[y][n])
         g=_u[k]
-        if at and at['y1']==y-1 and (at['g'] is g or at['g'].symmetric_difference(g).area<min(1e-4*g.area,.004)): at['y1']=y; continue
+        if at and at['y1']==y-1 and (n,y) not in SEPARA and (at['g'] is g or at['g'].symmetric_difference(g).area<min(1e-4*g.area,.004)): at['y1']=y; continue
         at=dict(e=slug(n),y0=y,y1=y,g=g,f='Natural Earth 10m + OpenHistoricalMap (partição do mundo do ano)',c=2,z=0); FORMAS.append(at)
 for n,a,b,g,c,f in Z3: FORMAS.append(dict(e=slug(n),y0=a,y1=b,g=g,f=f,c=c,z=1)); usa[n]|=set(range(a,b+1))
 NOMES={slug(n):n for n in usa}; assert len(NOMES)==len(usa)
