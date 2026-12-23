@@ -1,0 +1,61 @@
+Paris 2.35 48.86|1300 Reino da Fra;1324 Reino da Fra
+Bordeaux -.58 44.84|1300 Guiena (ocup;1302 Guiena (ocup;1303 Guiena (Ing;1324 Guiena (Ing
+Lyon 4.84 45.76|1311 Arcebispado;1312 Reino da Fra
+Dijon 5.04 47.32|1305 Ducado da Borgonha (Rob;1306 Ducado da Borgonha (Hugo;1315 Ducado da Borgonha (Eudes
+Bruges 3.22 51.21|1301 Flandres (ocup;1302 Condado de Fla;1305 Condado de Flandres (Rob
+Lille 3.06 50.63|1301 Flandres (ocup;1304 Reino da Fra
+Edimburgo -3.2 55.93|1303 Sul da Esc;1304 Escócia (adm;1307 Sul da Esc;1314 Reino da Esc
+Berwick -2.0 55.77|1317 Reino da Ing;1318 Reino da Esc
+Dublin -6.26 53.35|1300 Reino da Ing;1324 Reino da Ing
+Belfast -5.93 54.6|1314 Reino da Ing;1315 Ulster;1317 Ulster;1318 Reino da Ing
+Estocolmo 18.07 59.33|1309 Reino da Suécia (Bir;1310 Reino da Suécia (par;1318 Reino da Suécia (Bir;1319 Reino da Suécia (Mag
+Viena 16.37 48.21|1307 Terras dos Habsburgo (Alb;1308 Terras dos Habsburgo (Fre
+Praga 14.42 50.09|1305 Reino da Boêmia (Ven;1306 Reino da Boêmia (Rod;1307 Reino da Boêmia (Hen;1310 Reino da Boêmia
+Berlim 13.4 52.52|1319 Marca de Brandemburgo (din;1320 Marca de Brandemburgo (int;1323 Marca de Brandemburgo
+Gdańsk 18.65 54.35|1305 Polônia (Ven;1306 Polônia (Vla;1307 Polônia (Vla;1308 Estado da Ordem
+Poznań 16.93 52.41|1305 Polônia (Ven;1306 Grande Pol;1313 Grande Pol;1314 Polônia (Vla
+Cracóvia 19.94 50.06|1305 Polônia (Ven;1306 Polônia (Vla;1319 Polônia (Vla;1320 Reino da Pol
+Lviv 24.03 49.84|1300 Galícia e Volínia (Leão;1301 Galícia e Volínia (Yuri I;1308 Galícia e Volínia (And;1323 Galícia e Volínia (Yuri II
+Polotsk 28.78 55.49|1306 Principado de Pol;1307 Grão-Ducado da Lit
+Vitebsk 30.2 55.19|1319 Principado de Vit;1320 Grão-Ducado da Lit
+Trenčín 18.04 48.89|1300 Reino da Hun;1301 Terras de Mát;1320 Terras de Mát;1321 Reino da Hun
+Cluj 23.6 46.77|1300 Reino da Hun;1301 Transilvânia (Lad;1314 Transilvânia (Lad;1315 Reino da Hun
+Belgrado 20.47 44.8|1300 Reino da Sír;1315 Reino da Sír;1316 Reino da Hun
+Knin 16.2 44.04|1300 Croácia e Bós;1321 Croácia e Bós;1322 Croácia interior
+Sarajevo 18.41 43.86|1300 Croácia e Bós;1322 Banato da Bós
+Durrës 19.45 41.32|1303 Reino da Sér;1304 Durazzo
+Atenas 23.73 37.98|1307 Ducado de Atenas (De;1308 Ducado de Atenas (Gua;1311 Ducado de Atenas
+Rodes 28.22 36.44|1309 Império Biz
+Constantinopla 28.95 41.02|1300 Império Biz;1324 Império Biz
+Konya 32.48 37.87|1300 Sultanato de Rum;1307 Sultanato de Rum;1308 Beilhique de Kar
+Kastamonu 33.78 41.38|1308 Sultanato de Rum;1309 Beilhique de Can
+Sinop 35.15 42.02|1321 Sinop;1322 Beilhique de Can
+Manisa 27.43 38.61|1312 Império Biz;1313 Beilhique de Sar
+Milão 9.19 45.46|1301 Senhorio de Milão (Vis;1302 Senhorio de Milão (Del;1311 Senhorio de Milão (Vis
+Pádua 11.88 45.41|1317 Comuna de Pád;1318 Senhorio de Pád
+Vicenza 11.55 45.55|1310 Comuna de Pád;1311 Senhorio de Ver
+Ferrara 11.62 44.84|1309 Ferrara (Est;1316 Ferrara (Est
+Lucca 10.5 43.84|1313 Comuna de Luc;1314 Lucca e Pisa;1316 Senhorio de Lucca
+Cagliari 9.12 39.23|1323 República de Pisa;1324 República de Pisa
+Oristano 8.6 39.9|1300 Juizado de Arb
+Nápoles 14.25 40.85|1308 Reino de Nápoles (Car;1309 Reino de Nápoles (Rob
+Múrcia -1.13 37.99|1303 Coroa de Ara
+Gibraltar -5.35 36.14|1308 Reino de Gra;1309 Coroa de Cas
+Ceuta -5.31 35.89|1305 Sultanato Mer;1306 Reino de Gra;1308 Reino de Gra;1309 Sultanato Mer
+Tlemcen -1.32 34.88|1300 Reino Zian;1307 Reino Zian
+Argel 3.06 36.75|1306 Sultanato Mer;1307 Reino Zian
+Bugia 5.08 36.75|1308 Haféssidas de Bug;1309 Reino Haf;1311 Haféssidas de Bug;1317 Haféssidas de Bug;1318 Reino Haf
+Délhi 77.2 28.6|1300 Sultanato de Délhi (dinastia Kha;1319 Sultanato de Délhi (dinastia Kha;1320 Sultanato de Délhi (dinastia Tug
+Daulatabad 75.21 19.94|1307 Reino Yad;1308 Reino Yadava de Devagiri (vas;1318 Sultanato de Dél
+Warangal 79.6 17.97|1309 Reino Kak;1322 Reino Kak;1323 Sultanato de Dél
+Madurai 78.12 9.92|1300 Reino Pan;1322 Reino Pan;1323 Sultanato de Dél
+Ahmadabad 72.58 23.03|1303 Reino Vag;1304 Sultanato de Dél
+Ujjain 75.78 23.18|1304 Reino Par;1305 Sultanato de Dél
+Malda 88.14 25.0|1300 Sultanato de Lak;1323 Sultanato de Lak;1324 Sultanato de Dél
+Darbhanga 85.9 26.15|1323 Reino de Mit;1324 Sultanato de Dél
+Huế 107.6 16.46|1305 Champa;1306 Đại Việt
+Pequim 116.4 39.9|1300 Império Yuan;1324 Império Yuan
+Bagdá 44.39 33.34|1300 Ilcanato;1324 Ilcanato
+Samarcanda 66.97 39.65|1300 Canato de Cha;1324 Canato de Cha
+Almaty 76.9 43.25|1305 Ulus de Ög;1306 Canato de Cha
+Cairo 31.24 30.04|1300 Sultanato Mam;1324 Sultanato Mam

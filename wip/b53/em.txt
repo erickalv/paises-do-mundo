@@ -14,82 +14,82 @@ fichas que continuam depois de 1499: 643
 estepe Campos Selvagens (estepe) 1475 1499
 estepe Canato de Cazã 1475 1499
 estepe Grande Horda Nogai 1475 1499
-remenda 1475 1499 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1500 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1679 1682 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1683 1684 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
-remenda 1475 1479 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 24.5
-remenda 1480 1481 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 24.5
-remenda 1482 1486 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 24.5
-remenda 1487 1488 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
-remenda 1489 1493 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
-remenda 1494 1499 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
-remenda 1500 1502 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
-remenda 1503 1510 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 24.5
-remenda 1511 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
-remenda 1679 1680 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1475 1499 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1500 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1679 1682 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1683 1684 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
+remenda 1475 1479 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 27.92
+remenda 1480 1481 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 27.92
+remenda 1482 1486 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 27.92
+remenda 1487 1488 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 27.92
+remenda 1489 1493 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 27.92
+remenda 1494 1499 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 27.92
+remenda 1500 1502 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 27.92
+remenda 1503 1510 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 27.92
+remenda 1511 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
+remenda 1679 1680 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 27.92
 remenda 1475 1479 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 13.52
 remenda 1480 1481 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 13.52
 remenda 1482 1486 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 13.52
@@ -142,19 +142,19 @@ remenda 1494 1499 Quirguizes do norte (vale do Chu e Issyk -> Tasquente (cã Mah
 remenda 1500 1502 Quirguizes do norte (vale do Chu e Issyk -> Tasquente (cã Mahmud, mogóis) 1.41
 remenda 1503 1503 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Turfan e Aksu) 1.32
 remenda 1504 1510 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Turfan e Aksu) 1.31
-remenda 1475 1479 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 8.09
-remenda 1480 1481 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 8.09
-remenda 1482 1486 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 8.09
-remenda 1487 1487 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1488 1488 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1489 1490 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1491 1492 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1493 1493 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1494 1494 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1495 1499 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1500 1502 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1503 1503 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
-remenda 1504 1510 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1475 1479 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 7.07
+remenda 1480 1481 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 7.07
+remenda 1482 1486 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 7.07
+remenda 1487 1487 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1488 1488 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1489 1490 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1491 1492 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1493 1493 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1494 1494 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1495 1499 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1500 1502 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1503 1503 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
+remenda 1504 1510 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 7.07
 remenda 1475 1477 Canato de Bukhara -> Fergana (timúridas) 2.19
 remenda 1478 1483 Canato de Bukhara -> Fergana (timúridas) 2.19
 remenda 1484 1499 Canato de Bukhara -> Fergana (timúridas) 2.19
@@ -169,6 +169,205 @@ remenda 1514 1524 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
 remenda 1525 1540 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
 remenda 1541 1547 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
 remenda 1548 1548 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1500 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1514 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1586 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1590 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1595 1595 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1596 1596 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1597 1597 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1598 1599 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1600 1608 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1609 1610 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1611 1611 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1612 1612 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1613 1613 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1614 1615 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1616 1616 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1617 1617 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1618 1629 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1630 1631 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1632 1632 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1633 1633 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1634 1634 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1635 1635 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1636 1644 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1645 1647 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1648 1649 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1650 1652 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1653 1653 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1654 1654 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1655 1655 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1656 1659 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1660 1664 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1665 1669 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1670 1670 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1671 1675 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1676 1677 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1678 1682 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1683 1688 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1689 1695 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1696 1699 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1700 1702 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1703 1708 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1709 1710 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1711 1711 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1712 1714 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1715 1716 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1717 1717 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1718 1720 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1721 1722 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1723 1732 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1733 1742 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1743 1749 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1750 1755 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1756 1762 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1763 1768 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1769 1770 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1771 1771 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1772 1773 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.73
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1500 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1514 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1586 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1590 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1595 1595 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1596 1596 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1597 1597 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1598 1599 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1600 1608 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1609 1610 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1611 1611 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1612 1612 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1613 1613 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1614 1615 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1616 1616 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1617 1617 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1618 1629 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1630 1631 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1632 1632 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1633 1633 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1634 1634 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1635 1635 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1636 1644 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1645 1647 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1648 1649 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1650 1652 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1653 1653 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1654 1654 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1655 1655 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1656 1659 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1660 1664 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1665 1669 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1670 1670 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1671 1675 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1676 1677 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1678 1682 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1683 1688 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1689 1695 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1696 1699 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1700 1702 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1703 1708 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1709 1710 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1711 1711 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1712 1714 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1715 1716 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1717 1717 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1718 1720 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1721 1722 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1723 1732 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1733 1742 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1743 1749 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1750 1755 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1756 1762 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1763 1768 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1769 1770 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1771 1771 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1772 1773 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1774 1774 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1775 1777 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1778 1782 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1783 1783 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1784 1788 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1789 1791 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1792 1792 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1793 1794 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1795 1799 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1800 1800 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.65
+remenda 1801 1802 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.72
+remenda 1803 1803 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.87
+remenda 1804 1804 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.87
+remenda 1805 1805 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.87
+remenda 1806 1806 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 1.11
+remenda 1807 1807 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 1.11
+remenda 1808 1809 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 1.11
+remenda 1810 1811 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 1.11
+remenda 1812 1812 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 1.11
 remenda 1475 1499 Pérsia -> Xirvan (xirvanxás) 0.24
 remenda 1500 1500 Pérsia -> Xirvan (xirvanxás) 0.24
 remenda 1501 1502 Pérsia -> Xirvan (xirvanxás) 0.67
@@ -265,6 +464,1232 @@ remenda 1485 1491 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojev
 remenda 1492 1495 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
 remenda 1496 1498 Príncipe-Bispado de Montenegro -> Império Otomano 0.22
 remenda 1499 1499 Príncipe-Bispado de Montenegro -> Império Otomano 0.22
-linha solta em mais 61 formas
-religião estendida para trás em 86 territórios
-23812 formas 3219 entidades
+remenda 1475 1475 Império Otomano -> República de Veneza 0.82
+remenda 1476 1477 Império Otomano -> República de Veneza 0.82
+remenda 1478 1478 Império Otomano -> República de Veneza 0.82
+remenda 1479 1479 Império Otomano -> República de Veneza 0.82
+remenda 1480 1480 Império Otomano -> República de Veneza 0.82
+remenda 1481 1481 Império Otomano -> República de Veneza 0.82
+remenda 1482 1482 Império Otomano -> República de Veneza 0.82
+remenda 1483 1483 Império Otomano -> República de Veneza 0.82
+remenda 1484 1484 Império Otomano -> República de Veneza 0.82
+remenda 1485 1491 Império Otomano -> República de Veneza 0.82
+remenda 1492 1494 Império Otomano -> República de Veneza 0.82
+remenda 1495 1495 Império Otomano -> República de Veneza 0.82
+remenda 1496 1498 Império Otomano -> República de Veneza 0.82
+remenda 1499 1499 Império Otomano -> República de Veneza 0.82
+remenda 1500 1500 Império Otomano -> República de Veneza 0.82
+remenda 1501 1501 Império Otomano -> República de Veneza 0.82
+remenda 1502 1502 Império Otomano -> República de Veneza 0.82
+remenda 1503 1507 Império Otomano -> República de Veneza 0.82
+remenda 1508 1508 Império Otomano -> República de Veneza 0.82
+remenda 1509 1510 Império Otomano -> República de Veneza 0.82
+remenda 1511 1511 Império Otomano -> República de Veneza 0.82
+remenda 1512 1512 Império Otomano -> República de Veneza 0.82
+remenda 1513 1513 Império Otomano -> República de Veneza 0.82
+remenda 1514 1514 Império Otomano -> República de Veneza 0.82
+remenda 1515 1515 Império Otomano -> República de Veneza 0.82
+remenda 1516 1516 Império Otomano -> República de Veneza 0.82
+remenda 1517 1520 Império Otomano -> República de Veneza 0.82
+remenda 1521 1521 Império Otomano -> República de Veneza 0.82
+remenda 1522 1523 Império Otomano -> República de Veneza 0.82
+remenda 1524 1524 Império Otomano -> República de Veneza 0.82
+remenda 1525 1525 Império Otomano -> República de Veneza 0.82
+remenda 1526 1526 Império Otomano -> República de Veneza 0.82
+remenda 1527 1528 Império Otomano -> República de Veneza 0.82
+remenda 1529 1533 Império Otomano -> República de Veneza 0.82
+remenda 1534 1534 Império Otomano -> República de Veneza 0.82
+remenda 1535 1535 Império Otomano -> República de Veneza 0.82
+remenda 1536 1536 Império Otomano -> República de Veneza 0.82
+remenda 1537 1537 Império Otomano -> República de Veneza 0.82
+remenda 1538 1538 Império Otomano -> República de Veneza 0.82
+remenda 1539 1539 Império Otomano -> República de Veneza 0.82
+remenda 1540 1540 Império Otomano -> República de Veneza 0.82
+remenda 1541 1542 Império Otomano -> República de Veneza 0.82
+remenda 1543 1543 Império Otomano -> República de Veneza 0.82
+remenda 1544 1545 Império Otomano -> República de Veneza 0.82
+remenda 1546 1547 Império Otomano -> República de Veneza 0.82
+remenda 1548 1549 Império Otomano -> República de Veneza 0.82
+remenda 1550 1550 Império Otomano -> República de Veneza 0.82
+remenda 1551 1551 Império Otomano -> República de Veneza 0.82
+remenda 1552 1553 Império Otomano -> República de Veneza 0.82
+remenda 1554 1554 Império Otomano -> República de Veneza 0.82
+remenda 1555 1555 Império Otomano -> República de Veneza 0.82
+remenda 1556 1556 Império Otomano -> República de Veneza 0.82
+remenda 1557 1557 Império Otomano -> República de Veneza 0.82
+remenda 1558 1565 Império Otomano -> República de Veneza 0.82
+remenda 1566 1569 Império Otomano -> República de Veneza 0.82
+remenda 1570 1570 Império Otomano -> República de Veneza 0.82
+remenda 1571 1574 Império Otomano -> República de Veneza 0.82
+remenda 1575 1575 Império Otomano -> República de Veneza 0.82
+remenda 1576 1577 Império Otomano -> República de Veneza 0.82
+remenda 1578 1582 Império Otomano -> República de Veneza 0.82
+remenda 1583 1584 Império Otomano -> República de Veneza 0.82
+remenda 1585 1586 Império Otomano -> República de Veneza 0.82
+remenda 1587 1587 Império Otomano -> República de Veneza 0.82
+remenda 1588 1591 Império Otomano -> República de Veneza 0.82
+remenda 1592 1592 Império Otomano -> República de Veneza 0.82
+remenda 1593 1593 Império Otomano -> República de Veneza 0.82
+remenda 1594 1594 Império Otomano -> República de Veneza 0.82
+remenda 1595 1595 Império Otomano -> República de Veneza 0.82
+remenda 1596 1596 Império Otomano -> República de Veneza 0.82
+remenda 1597 1597 Império Otomano -> República de Veneza 0.82
+remenda 1598 1599 Império Otomano -> República de Veneza 0.82
+remenda 1600 1600 Império Otomano -> República de Veneza 0.82
+remenda 1601 1601 Império Otomano -> República de Veneza 0.82
+remenda 1602 1602 Império Otomano -> República de Veneza 0.82
+remenda 1603 1603 Império Otomano -> República de Veneza 0.82
+remenda 1604 1604 Império Otomano -> República de Veneza 0.82
+remenda 1605 1605 Império Otomano -> República de Veneza 0.82
+remenda 1606 1606 Império Otomano -> República de Veneza 0.82
+remenda 1607 1607 Império Otomano -> República de Veneza 0.82
+remenda 1608 1615 Império Otomano -> República de Veneza 0.82
+remenda 1616 1617 Império Otomano -> República de Veneza 0.82
+remenda 1618 1619 Império Otomano -> República de Veneza 0.82
+remenda 1620 1620 Império Otomano -> República de Veneza 0.82
+remenda 1621 1623 Império Otomano -> República de Veneza 0.82
+remenda 1624 1624 Império Otomano -> República de Veneza 0.82
+remenda 1625 1628 Império Otomano -> República de Veneza 0.82
+remenda 1629 1634 Império Otomano -> República de Veneza 0.82
+remenda 1635 1635 Império Otomano -> República de Veneza 0.82
+remenda 1636 1637 Império Otomano -> República de Veneza 0.82
+remenda 1638 1641 Império Otomano -> República de Veneza 0.82
+remenda 1642 1643 Império Otomano -> República de Veneza 0.82
+remenda 1644 1644 Império Otomano -> República de Veneza 0.82
+remenda 1645 1645 Império Otomano -> República de Veneza 0.59
+remenda 1475 1475 Império Otomano -> Tribos árabes 6.75
+remenda 1476 1477 Império Otomano -> Tribos árabes 6.75
+remenda 1478 1478 Império Otomano -> Tribos árabes 6.75
+remenda 1479 1479 Império Otomano -> Tribos árabes 6.75
+remenda 1480 1480 Império Otomano -> Tribos árabes 6.75
+remenda 1481 1481 Império Otomano -> Tribos árabes 6.75
+remenda 1482 1482 Império Otomano -> Tribos árabes 6.75
+remenda 1483 1483 Império Otomano -> Tribos árabes 6.75
+remenda 1484 1484 Império Otomano -> Tribos árabes 6.75
+remenda 1485 1491 Império Otomano -> Tribos árabes 6.75
+remenda 1492 1494 Império Otomano -> Tribos árabes 6.75
+remenda 1495 1495 Império Otomano -> Tribos árabes 6.75
+remenda 1496 1498 Império Otomano -> Tribos árabes 6.75
+remenda 1499 1499 Império Otomano -> Tribos árabes 6.75
+remenda 1500 1500 Império Otomano -> Tribos árabes 6.75
+remenda 1501 1501 Império Otomano -> Tribos árabes 6.75
+remenda 1502 1502 Império Otomano -> Tribos árabes 6.75
+remenda 1503 1507 Império Otomano -> Tribos árabes 6.75
+remenda 1508 1508 Império Otomano -> Tribos árabes 6.75
+remenda 1509 1510 Império Otomano -> Tribos árabes 6.75
+remenda 1511 1511 Império Otomano -> Tribos árabes 6.75
+remenda 1512 1512 Império Otomano -> Tribos árabes 6.75
+remenda 1513 1513 Império Otomano -> Tribos árabes 6.75
+remenda 1514 1514 Império Otomano -> Tribos árabes 6.75
+remenda 1515 1515 Império Otomano -> Tribos árabes 6.75
+remenda 1516 1516 Império Otomano -> Tribos árabes 6.75
+remenda 1517 1520 Império Otomano -> Tribos árabes 6.75
+remenda 1521 1521 Império Otomano -> Tribos árabes 6.75
+remenda 1522 1523 Império Otomano -> Tribos árabes 6.75
+remenda 1524 1524 Império Otomano -> Tribos árabes 6.75
+remenda 1525 1525 Império Otomano -> Tribos árabes 6.75
+remenda 1526 1526 Império Otomano -> Tribos árabes 6.75
+remenda 1527 1528 Império Otomano -> Tribos árabes 6.75
+remenda 1529 1533 Império Otomano -> Tribos árabes 6.75
+remenda 1534 1534 Império Otomano -> Tribos árabes 6.75
+remenda 1535 1535 Império Otomano -> Tribos árabes 6.75
+remenda 1536 1536 Império Otomano -> Tribos árabes 6.75
+remenda 1537 1537 Império Otomano -> Tribos árabes 6.75
+remenda 1538 1538 Império Otomano -> Tribos árabes 6.75
+remenda 1539 1539 Império Otomano -> Tribos árabes 6.75
+remenda 1540 1540 Império Otomano -> Tribos árabes 6.75
+remenda 1541 1542 Império Otomano -> Tribos árabes 6.75
+remenda 1543 1543 Império Otomano -> Tribos árabes 6.75
+remenda 1544 1545 Império Otomano -> Tribos árabes 6.75
+remenda 1546 1546 Império Otomano -> Tribos árabes 6.75
+remenda 1475 1475 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1476 1477 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1478 1478 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1479 1479 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1480 1480 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1481 1481 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1482 1482 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1483 1483 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1484 1484 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1485 1491 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1492 1494 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1495 1495 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1496 1498 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1499 1499 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1500 1500 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1501 1501 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1502 1502 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1503 1503 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1504 1507 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1508 1508 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1509 1510 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1511 1511 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1512 1512 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1513 1513 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1514 1514 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1515 1515 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1516 1516 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1517 1517 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1518 1520 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1521 1521 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1522 1523 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1524 1524 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1525 1525 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1526 1526 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1527 1528 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1529 1533 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1534 1534 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1535 1535 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1536 1536 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1537 1537 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1538 1538 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1539 1539 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1540 1540 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1541 1542 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1543 1543 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1544 1545 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1546 1546 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1475 1475 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1476 1477 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1478 1478 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1479 1479 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1480 1480 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1481 1481 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1482 1482 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1483 1483 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1484 1484 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1485 1488 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1489 1491 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1492 1494 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1495 1495 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1496 1498 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1499 1499 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1500 1500 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1501 1501 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1502 1502 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1503 1503 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1504 1504 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1505 1507 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1508 1508 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1509 1510 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1511 1511 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1512 1512 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1513 1513 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1514 1514 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1515 1515 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1516 1516 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1517 1517 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1518 1520 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1521 1521 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1522 1523 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1524 1524 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1525 1525 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1526 1526 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1527 1528 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1529 1533 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1534 1534 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1535 1535 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1536 1536 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1537 1537 Império Otomano/Principado da Moldávia -> Canato da Crimeia 4.44
+remenda 1475 1475 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1476 1477 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1478 1478 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1479 1479 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1480 1480 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1481 1481 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1482 1482 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1483 1483 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1484 1484 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1485 1488 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1489 1491 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1492 1494 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1495 1495 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1496 1498 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1499 1499 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1500 1500 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1501 1501 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1502 1502 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1503 1503 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1504 1504 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1505 1507 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1508 1508 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1509 1510 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1511 1511 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1512 1512 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1513 1513 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1514 1514 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1515 1515 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1516 1516 Império Otomano -> Sultanato Taírida do Iêmen 0.36
+remenda 1517 1517 Império Otomano -> Taíridas de Áden 0.36
+remenda 1518 1520 Império Otomano -> Taíridas de Áden 0.36
+remenda 1521 1521 Império Otomano -> Taíridas de Áden 0.36
+remenda 1522 1523 Império Otomano -> Taíridas de Áden 0.36
+remenda 1524 1524 Império Otomano -> Taíridas de Áden 0.36
+remenda 1525 1525 Império Otomano -> Taíridas de Áden 0.36
+remenda 1526 1526 Império Otomano -> Taíridas de Áden 0.36
+remenda 1527 1528 Império Otomano -> Taíridas de Áden 0.36
+remenda 1529 1533 Império Otomano -> Taíridas de Áden 0.36
+remenda 1534 1534 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1535 1535 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1536 1536 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1537 1537 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1538 1538 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1539 1539 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1540 1540 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1541 1542 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1543 1543 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1544 1545 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1546 1546 Império Otomano -> Imamato zaidita do Iêmen 0.36
+remenda 1475 1475 Império Otomano -> Principado da Gúria 0.27
+remenda 1476 1477 Império Otomano -> Principado da Gúria 0.27
+remenda 1478 1478 Império Otomano -> Principado da Gúria 0.27
+remenda 1479 1479 Império Otomano -> Principado da Gúria 0.27
+remenda 1480 1480 Império Otomano -> Principado da Gúria 0.27
+remenda 1481 1481 Império Otomano -> Principado da Gúria 0.27
+remenda 1482 1482 Império Otomano -> Principado da Gúria 0.27
+remenda 1483 1483 Império Otomano -> Principado da Gúria 0.27
+remenda 1484 1484 Império Otomano -> Principado da Gúria 0.27
+remenda 1485 1488 Império Otomano -> Principado da Gúria 0.27
+remenda 1489 1491 Império Otomano -> Principado da Gúria 0.27
+remenda 1492 1494 Império Otomano -> Principado da Gúria 0.27
+remenda 1495 1495 Império Otomano -> Principado da Gúria 0.27
+remenda 1496 1498 Império Otomano -> Principado da Gúria 0.27
+remenda 1499 1499 Império Otomano -> Principado da Gúria 0.27
+remenda 1500 1500 Império Otomano -> Principado da Gúria 0.27
+remenda 1501 1501 Império Otomano -> Principado da Gúria 0.27
+remenda 1502 1502 Império Otomano -> Principado da Gúria 0.27
+remenda 1503 1503 Império Otomano -> Principado da Gúria 0.27
+remenda 1504 1504 Império Otomano -> Principado da Gúria 0.27
+remenda 1505 1507 Império Otomano -> Principado da Gúria 0.27
+remenda 1508 1508 Império Otomano -> Principado da Gúria 0.27
+remenda 1509 1510 Império Otomano -> Principado da Gúria 0.27
+remenda 1511 1511 Império Otomano -> Principado da Gúria 0.27
+remenda 1512 1512 Império Otomano -> Principado da Gúria 0.27
+remenda 1513 1513 Império Otomano -> Principado da Gúria 0.27
+remenda 1514 1514 Império Otomano -> Principado da Gúria 0.27
+remenda 1515 1515 Império Otomano -> Principado da Gúria 0.27
+remenda 1516 1516 Império Otomano -> Principado da Gúria 0.27
+remenda 1517 1517 Império Otomano -> Principado da Gúria 0.27
+remenda 1518 1520 Império Otomano -> Principado da Gúria 0.27
+remenda 1521 1521 Império Otomano -> Principado da Gúria 0.27
+remenda 1522 1523 Império Otomano -> Principado da Gúria 0.27
+remenda 1524 1524 Império Otomano -> Principado da Gúria 0.27
+remenda 1525 1525 Império Otomano -> Principado da Gúria 0.27
+remenda 1526 1526 Império Otomano -> Principado da Gúria 0.27
+remenda 1527 1528 Império Otomano -> Principado da Gúria 0.27
+remenda 1529 1533 Império Otomano -> Principado da Gúria 0.27
+remenda 1534 1534 Império Otomano -> Principado da Gúria 0.27
+remenda 1535 1535 Império Otomano -> Principado da Gúria 0.27
+remenda 1536 1536 Império Otomano -> Principado da Gúria 0.27
+remenda 1537 1537 Império Otomano -> Principado da Gúria 0.27
+remenda 1538 1538 Império Otomano -> Principado da Gúria 0.27
+remenda 1539 1539 Império Otomano -> Principado da Gúria 0.27
+remenda 1540 1540 Império Otomano -> Principado da Gúria 0.27
+remenda 1541 1542 Império Otomano -> Principado da Gúria 0.27
+remenda 1543 1543 Império Otomano -> Principado da Gúria 0.27
+remenda 1544 1545 Império Otomano -> Principado da Gúria 0.27
+remenda 1546 1546 Império Otomano -> Principado da Gúria 0.27
+remenda 1475 1475 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1476 1477 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1478 1478 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1479 1479 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1480 1480 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1481 1481 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1482 1482 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1483 1483 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1484 1484 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1485 1488 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1489 1491 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1492 1494 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1495 1495 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1496 1498 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1499 1499 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1500 1500 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1501 1501 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1502 1502 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1503 1503 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1504 1504 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1505 1506 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1507 1507 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1508 1508 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1509 1509 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1510 1510 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1511 1511 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1512 1512 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1513 1513 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1514 1514 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1515 1515 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1516 1516 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1517 1517 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1518 1520 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1521 1521 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1522 1523 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1524 1524 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1525 1525 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1526 1526 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1527 1528 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1529 1533 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1534 1534 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1535 1535 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1536 1536 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1537 1537 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1538 1538 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1539 1539 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1540 1540 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1541 1542 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1543 1543 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1544 1545 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1546 1546 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1547 1547 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1548 1549 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1550 1550 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1475 1475 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1476 1477 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1478 1478 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1479 1479 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1480 1480 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1481 1481 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1482 1482 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1483 1483 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1484 1484 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1485 1488 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1489 1491 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1492 1494 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1495 1495 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1496 1498 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1499 1499 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1500 1500 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1501 1501 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1502 1502 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1503 1503 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1504 1504 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1505 1506 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1507 1507 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1508 1508 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1509 1509 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1510 1510 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1511 1511 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1512 1512 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1513 1513 Confederação Aq Qoyunlu/Pérsia -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1475 1475 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1476 1477 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1478 1478 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1479 1479 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1480 1480 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1481 1481 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1482 1482 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1483 1483 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1484 1484 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1485 1488 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1489 1491 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1492 1494 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1495 1495 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1496 1498 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1499 1499 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1500 1500 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1501 1501 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1502 1502 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1503 1503 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1504 1504 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1505 1506 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1507 1507 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1508 1508 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1509 1509 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1510 1510 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1511 1511 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1512 1512 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1513 1513 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1514 1514 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1515 1515 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1516 1516 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1517 1517 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1518 1520 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1521 1521 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1522 1523 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1524 1524 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1525 1525 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1526 1526 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1527 1528 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1529 1533 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1534 1534 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1535 1535 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1536 1536 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1537 1537 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1538 1538 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1539 1539 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1540 1540 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1541 1542 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1543 1543 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1544 1545 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1546 1546 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1547 1547 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1548 1549 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1550 1550 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1551 1551 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1552 1553 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1554 1554 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1555 1555 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1556 1556 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1557 1557 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1558 1565 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1566 1569 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1570 1570 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1571 1574 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1575 1575 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1576 1577 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.13
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1500 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1514 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 21.79
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 21.79
+remenda 1475 1477 República de Novgorod -> Grão-Principado de Moscou 10.22
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1500 1501 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1502 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1514 1519 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1520 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1586 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1590 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.08
+remenda 1475 1477 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1478 1483 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1484 1484 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1485 1488 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1489 1493 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1494 1499 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1500 1501 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1502 1502 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1503 1503 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1504 1505 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1506 1509 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1510 1510 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1511 1511 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1512 1512 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1513 1513 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1514 1519 Canato Cazaque -> Grande Horda Nogai 0.95
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 28.97
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1500 1501 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1502 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1514 1519 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1520 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1586 1586 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1587 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1590 1592 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1593 1593 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1594 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1595 1595 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1596 1596 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1597 1597 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 29.9
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1500 1501 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1502 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1514 1519 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1520 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1586 1586 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1587 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1590 1592 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1593 1593 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1594 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1595 1595 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1596 1596 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1597 1597 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1598 1599 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1600 1608 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1609 1610 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1611 1611 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1612 1612 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1613 1613 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1614 1615 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1616 1616 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1617 1617 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1618 1629 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1630 1631 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1632 1632 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1633 1633 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1634 1634 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1635 1635 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1636 1644 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1645 1647 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1648 1649 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1650 1652 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1653 1653 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1654 1654 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1655 1655 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1656 1659 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1660 1664 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1665 1669 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1670 1670 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1671 1675 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1676 1677 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1678 1682 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1683 1688 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1689 1695 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1696 1699 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1700 1702 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1703 1708 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1709 1710 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1711 1711 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1712 1714 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1715 1716 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.93
+remenda 1717 1717 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 5.23
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1500 1501 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1502 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1514 1519 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1520 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1586 1586 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1587 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1590 1592 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1593 1593 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1594 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1595 1595 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1596 1596 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1597 1597 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1598 1599 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1600 1608 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1609 1610 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1611 1611 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1612 1612 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1613 1613 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1614 1615 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1616 1616 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1617 1617 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1618 1629 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1630 1631 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1632 1632 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1633 1633 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1634 1634 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1635 1635 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1636 1644 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1645 1647 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1648 1649 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1650 1652 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1500 1501 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1502 1502 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1503 1503 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1504 1505 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1506 1509 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1510 1510 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1511 1511 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1512 1512 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1513 1513 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1514 1519 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1520 1520 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1521 1524 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1525 1534 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1535 1546 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1547 1549 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1550 1550 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1551 1551 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1552 1555 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1556 1556 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1557 1562 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1563 1568 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1569 1569 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1570 1574 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1575 1578 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1579 1579 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1580 1580 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1581 1581 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1582 1583 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1584 1585 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1586 1586 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1587 1587 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1588 1588 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1589 1589 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1590 1592 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1593 1593 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1594 1594 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1595 1595 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1596 1596 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1597 1597 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Sibir 11.42
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1475 1477 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1475 1477 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1478 1483 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1484 1484 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1485 1488 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1489 1493 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1494 1499 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1500 1501 Grande Horda Nogai -> Grande Horda 5.94
+remenda 1475 1492 Império Songai -> Tribos mouras e árabes (Hodh e Azawad) 5.88
+remenda 1475 1478 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1479 1489 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1490 1497 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1498 1499 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1500 1509 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1510 1517 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1518 1518 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1519 1524 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1525 1525 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1526 1529 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1530 1530 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1531 1534 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1535 1535 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1536 1538 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1539 1539 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1540 1540 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1541 1541 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1542 1542 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1543 1543 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1544 1544 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1545 1549 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1550 1553 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1554 1554 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1555 1555 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1556 1557 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1558 1558 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1559 1560 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1561 1561 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1562 1564 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1565 1569 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1570 1571 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1572 1572 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1573 1573 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1574 1574 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1575 1575 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1576 1582 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1583 1583 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1584 1584 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1585 1585 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1586 1587 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1588 1589 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1590 1591 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1475 1479 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 2.22
+remenda 1480 1481 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 2.22
+remenda 1482 1486 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 2.22
+remenda 1487 1487 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1488 1488 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1489 1490 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1491 1492 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1493 1493 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1494 1494 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1495 1499 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1500 1502 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1503 1503 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1504 1510 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1511 1512 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1513 1513 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 2.22
+remenda 1514 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 2.22
+remenda 1679 1679 Canato Zungar/Oirates (dörbetes, torgute -> Canato de Yarkent 5.6
+remenda 1475 1499 Yuan do Norte (mongóis do sul) -> Kokonor (tibetanos e mongóis locais) 1.53
+remenda 1500 1524 Yuan do Norte (mongóis do sul) -> Kokonor (tibetanos e mongóis locais) 1.53
+remenda 1525 1549 Yuan do Norte (mongóis do sul) -> Kokonor (mongóis) 1.53
+remenda 1550 1574 Yuan do Norte (mongóis do sul) -> Kokonor (mongóis) 1.53
+remenda 1575 1599 Yuan do Norte (mongóis do sul) -> Kokonor (mongóis) 1.53
+remenda 1600 1617 Yuan do Norte (mongóis do sul) -> Kokonor (mongóis) 1.53
+remenda 1618 1633 Yuan do Norte (mongóis do sul) -> Kokonor (mongóis) 1.53
+remenda 1475 1478 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1479 1481 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1482 1482 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1483 1484 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1485 1485 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1486 1486 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1487 1487 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1488 1488 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1489 1491 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1492 1492 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1493 1495 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1496 1499 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1500 1502 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1503 1508 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1509 1511 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1512 1515 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1516 1520 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1521 1523 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1524 1524 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1525 1529 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1530 1534 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1535 1549 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1550 1574 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1575 1599 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1600 1601 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1475 1478 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1479 1479 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1480 1480 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1481 1481 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1482 1482 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1483 1484 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1485 1485 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1486 1486 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1487 1487 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1488 1488 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1489 1491 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1492 1492 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1493 1494 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1495 1495 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
+remenda 1496 1499 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (Frederico de Aragão) 0.92
+remenda 1500 1500 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (Frederico de Aragão) 0.92
+remenda 1501 1502 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (disputado entre França e Espanha) 0.92
+remenda 1475 1475 Reino da França -> Lorena (ocupação borgonhesa) 0.23
+remenda 1476 1476 Reino da França -> Ducado da Lorena 0.23
+remenda 1477 1479 Reino da França -> Ducado da Lorena 0.23
+remenda 1480 1480 Reino da França -> Ducado da Lorena 0.23
+remenda 1481 1491 Reino da França -> Ducado da Lorena 0.23
+remenda 1492 1492 Reino da França -> Ducado da Lorena 0.23
+remenda 1493 1499 Reino da França -> Ducado da Lorena 0.23
+remenda 1500 1512 Reino da França -> Ducado da Lorena 0.23
+remenda 1513 1518 Reino da França -> Ducado da Lorena 0.23
+remenda 1519 1520 Reino da França -> Ducado da Lorena 0.23
+remenda 1521 1524 Reino da França -> Ducado da Lorena 0.23
+remenda 1525 1531 Reino da França -> Ducado da Lorena 0.23
+remenda 1532 1543 Reino da França -> Ducado da Lorena 0.23
+remenda 1544 1549 Reino da França -> Ducado da Lorena 0.23
+remenda 1550 1551 Reino da França -> Ducado da Lorena 0.23
+remenda 1552 1556 Reino da França -> Ducado da Lorena 0.23
+remenda 1557 1557 Reino da França -> Ducado da Lorena 0.23
+remenda 1558 1558 Reino da França -> Ducado da Lorena 0.23
+remenda 1559 1561 Reino da França -> Ducado da Lorena 0.23
+remenda 1562 1562 Reino da França -> Ducado da Lorena 0.23
+remenda 1563 1574 Reino da França -> Ducado da Lorena 0.23
+remenda 1575 1575 Reino da França -> Ducado da Lorena 0.23
+remenda 1576 1578 Reino da França -> Ducado da Lorena 0.23
+remenda 1579 1589 Reino da França -> Ducado da Lorena 0.23
+remenda 1590 1593 Reino da França -> Ducado da Lorena 0.23
+remenda 1594 1594 Reino da França -> Ducado da Lorena 0.23
+remenda 1595 1595 Reino da França -> Ducado da Lorena 0.23
+remenda 1596 1597 Reino da França -> Ducado da Lorena 0.23
+remenda 1598 1599 Reino da França -> Ducado da Lorena 0.23
+remenda 1600 1600 Reino da França -> Ducado da Lorena 0.23
+remenda 1601 1617 Reino da França -> Ducado da Lorena 0.23
+remenda 1618 1620 Reino da França -> Ducado da Lorena 0.23
+remenda 1621 1621 Reino da França -> Ducado da Lorena 0.23
+remenda 1622 1624 Reino da França -> Ducado da Lorena 0.23
+remenda 1625 1625 Reino da França -> Ducado da Lorena 0.23
+remenda 1626 1626 Reino da França -> Ducado da Lorena 0.23
+remenda 1627 1627 Reino da França -> Ducado da Lorena 0.23
+remenda 1628 1628 Reino da França -> Ducado da Lorena 0.23
+remenda 1629 1629 Reino da França -> Ducado da Lorena 0.23
+remenda 1630 1632 Reino da França -> Ducado da Lorena 0.23
+remenda 1633 1633 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1634 1634 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1635 1635 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1636 1636 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1637 1637 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1638 1638 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1639 1639 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1640 1640 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1641 1641 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1642 1642 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1643 1643 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1644 1644 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1645 1646 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1647 1647 Reino da França -> Ducado da Lorena (ocupação francesa) 0.23
+remenda 1648 1649 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1650 1650 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1651 1651 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1652 1652 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1653 1653 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1654 1654 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1655 1655 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1656 1656 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1657 1657 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1658 1658 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1659 1659 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1660 1660 Reino da França -> Ducado da Lorena (ocupação francesa) 0.52
+remenda 1475 1475 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1476 1476 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1477 1479 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1480 1480 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1481 1491 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1492 1492 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1493 1499 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1500 1512 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1513 1518 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1519 1520 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1521 1524 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1525 1531 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1532 1543 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1544 1549 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1550 1551 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1475 1481 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1482 1482 Estados Papais -> República de Veneza 0.02
+remenda 1483 1483 Estados Papais -> República de Veneza 0.02
+remenda 1484 1484 Estados Papais -> República de Veneza 0.02
+remenda 1485 1491 Estados Papais -> República de Veneza 0.02
+remenda 1492 1494 Estados Papais -> República de Veneza 0.02
+remenda 1495 1495 Estados Papais -> República de Veneza 0.02
+remenda 1496 1498 Estados Papais -> República de Veneza 0.02
+remenda 1499 1499 Estados Papais -> República de Veneza 0.02
+remenda 1500 1500 Estados Papais -> República de Veneza 0.02
+remenda 1501 1501 Estados Papais -> República de Veneza 0.02
+remenda 1502 1502 Estados Papais -> República de Veneza 0.02
+remenda 1503 1505 Estados Papais -> República de Veneza 0.02
+remenda 1506 1507 Estados Papais -> República de Veneza 0.02
+remenda 1508 1508 Estados Papais -> República de Veneza 0.02
+remenda 1509 1509 Estados Papais -> República de Veneza 0.02
+remenda 1510 1510 Estados Papais -> República de Veneza 0.02
+remenda 1511 1511 Estados Papais -> República de Veneza 0.02
+remenda 1512 1512 Estados Papais -> República de Veneza 0.02
+remenda 1513 1513 Estados Papais -> República de Veneza 0.02
+remenda 1514 1514 Estados Papais -> República de Veneza 0.02
+remenda 1515 1515 Estados Papais -> República de Veneza 0.02
+remenda 1516 1516 Estados Papais -> República de Veneza 0.02
+remenda 1517 1520 Estados Papais -> República de Veneza 0.02
+remenda 1521 1521 Estados Papais -> República de Veneza 0.02
+remenda 1522 1522 Estados Papais -> República de Veneza 0.02
+remenda 1523 1523 Estados Papais -> República de Veneza 0.02
+remenda 1524 1524 Estados Papais -> República de Veneza 0.02
+remenda 1525 1525 Estados Papais -> República de Veneza 0.02
+remenda 1526 1526 Estados Papais -> República de Veneza 0.02
+remenda 1527 1528 Estados Papais -> República de Veneza 0.02
+remenda 1529 1533 Estados Papais -> República de Veneza 0.02
+remenda 1534 1534 Estados Papais -> República de Veneza 0.02
+remenda 1535 1535 Estados Papais -> República de Veneza 0.02
+remenda 1536 1536 Estados Papais -> República de Veneza 0.02
+remenda 1537 1537 Estados Papais -> República de Veneza 0.02
+remenda 1538 1538 Estados Papais -> República de Veneza 0.02
+remenda 1539 1539 Estados Papais -> República de Veneza 0.02
+remenda 1540 1540 Estados Papais -> República de Veneza 0.02
+remenda 1541 1542 Estados Papais -> República de Veneza 0.02
+remenda 1543 1543 Estados Papais -> República de Veneza 0.02
+remenda 1544 1544 Estados Papais -> República de Veneza 0.02
+remenda 1545 1545 Estados Papais -> República de Veneza 0.02
+remenda 1546 1546 Estados Papais -> República de Veneza 0.02
+remenda 1547 1547 Estados Papais -> República de Veneza 0.02
+remenda 1548 1549 Estados Papais -> República de Veneza 0.02
+remenda 1550 1550 Estados Papais -> República de Veneza 0.02
+remenda 1551 1551 Estados Papais -> República de Veneza 0.02
+remenda 1552 1553 Estados Papais -> República de Veneza 0.02
+remenda 1554 1554 Estados Papais -> República de Veneza 0.02
+remenda 1555 1555 Estados Papais -> República de Veneza 0.02
+remenda 1556 1556 Estados Papais -> República de Veneza 0.02
+remenda 1557 1557 Estados Papais -> República de Veneza 0.02
+remenda 1558 1565 Estados Papais -> República de Veneza 0.02
+remenda 1566 1569 Estados Papais -> República de Veneza 0.02
+remenda 1570 1570 Estados Papais -> República de Veneza 0.02
+remenda 1571 1574 Estados Papais -> República de Veneza 0.02
+remenda 1575 1575 Estados Papais -> República de Veneza 0.02
+remenda 1576 1577 Estados Papais -> República de Veneza 0.02
+remenda 1578 1582 Estados Papais -> República de Veneza 0.02
+remenda 1583 1584 Estados Papais -> República de Veneza 0.02
+remenda 1585 1586 Estados Papais -> República de Veneza 0.02
+remenda 1587 1587 Estados Papais -> República de Veneza 0.02
+remenda 1588 1591 Estados Papais -> República de Veneza 0.02
+remenda 1592 1592 Estados Papais -> República de Veneza 0.02
+remenda 1593 1593 Estados Papais -> República de Veneza 0.02
+remenda 1594 1594 Estados Papais -> República de Veneza 0.02
+remenda 1595 1595 Estados Papais -> República de Veneza 0.02
+remenda 1596 1596 Estados Papais -> República de Veneza 0.02
+remenda 1597 1597 Estados Papais -> República de Veneza 0.02
+remenda 1475 1496 Suécia/Suécia (União de Kalmar, sob Cris -> Livônia (Ordem Teutônica) 0.22
+remenda 1497 1499 Suécia/Suécia (União de Kalmar, sob Cris -> Livônia (Ordem Teutônica) 0.22
+remenda 1500 1500 Suécia/Suécia (União de Kalmar, sob Cris -> Livônia (Ordem Teutônica) 0.22
+remenda 1501 1519 Suécia/Suécia (União de Kalmar, sob Cris -> Livônia (Ordem Teutônica) 0.22
+remenda 1520 1520 Suécia/Suécia (União de Kalmar, sob Cris -> Livônia (Ordem Teutônica) 0.22
+remenda 1475 1489 Reino de Mutapa -> Reino Tonga (Maputaland) 1.29
+remenda 1475 1499 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1500 1524 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1525 1549 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1550 1574 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1575 1597 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1598 1599 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1600 1606 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1607 1617 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1618 1634 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1635 1649 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1650 1659 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1660 1669 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1670 1682 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1683 1699 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1700 1700 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1475 1499 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1500 1524 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1525 1549 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1550 1556 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1557 1574 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1575 1599 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1600 1602 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1603 1617 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1618 1634 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1635 1649 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1650 1659 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1660 1682 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1683 1699 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1700 1714 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1715 1732 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1733 1740 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1685 1687 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1688 1696 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1697 1699 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1700 1702 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1703 1714 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1715 1716 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1717 1732 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1733 1749 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1750 1754 Quirguizes do norte (vale do Chu e Issyk -> Canato Zungar 1.13
+remenda 1598 1599 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1600 1603 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1604 1606 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1607 1607 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1608 1613 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1614 1617 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1618 1633 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1634 1634 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1635 1637 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1638 1647 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1648 1649 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1650 1659 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1660 1669 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1670 1670 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1671 1672 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1673 1678 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1679 1679 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1680 1680 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1681 1681 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1682 1682 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1683 1683 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1684 1685 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1686 1688 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1689 1689 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1690 1690 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1691 1691 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1692 1692 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.16
+remenda 1693 1693 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1694 1694 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1695 1696 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1697 1697 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1698 1698 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1699 1699 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1700 1700 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1701 1705 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1706 1713 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1714 1714 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1715 1715 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1716 1716 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1717 1717 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1718 1720 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1721 1723 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1724 1725 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1726 1729 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1730 1732 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1733 1742 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1743 1744 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1745 1747 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1748 1748 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1749 1749 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1750 1754 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1755 1757 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1758 1758 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1759 1760 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1761 1762 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1763 1763 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1764 1768 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1769 1773 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1774 1774 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1775 1775 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1776 1776 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1777 1781 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1782 1782 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1783 1783 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1784 1786 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1787 1787 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1788 1788 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1789 1789 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1790 1790 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1791 1799 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1800 1800 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1801 1803 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1804 1804 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1805 1805 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1806 1808 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1809 1810 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1811 1811 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1812 1812 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1550 1552 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1553 1558 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1559 1560 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1561 1561 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1562 1562 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1563 1564 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1565 1571 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+remenda 1572 1572 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
+linha solta em mais 75 formas
+religião estendida para trás em 84 territórios
+24941 formas 3221 entidades

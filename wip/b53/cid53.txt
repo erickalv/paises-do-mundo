@@ -94,3 +94,17 @@ Leeuwarden 5.8 53.2|1475 Frísia (com;1497 Frísia (com;1498 Frísia (gov
 Zaqatala 46.65 41.62|1475 Reinos de Kartli;1615 Reinos de Kartli;1616 Comunidades livres
 Cetinje 18.92 42.39|1475 Principado da Zeta;1495 Principado da Zeta;1496 Império Otomano;1516 Príncipe-Bispado
 Samarinda 117.1 -0.5|1475 Reino de Kutai;1574 Reino de Kutai;1575 Sultanato de Kutai
+Vladikavkaz 44.68 43.02|1475 Ossétia;1773 Ossétia;1774 Império Russo
+Makhachkala 47.4 42.98|1475 Chechênia e Dag;1700 Chechênia e Dag;1812 Chechênia e Dag;1813 Império Russo
+Chania 24.02 35.5|1475 República de Veneza;1644 República de Veneza;1645 Império Otomano
+Heraklion 25.14 35.33|1475 República de Veneza;1668 República de Veneza;1669 Império Otomano
+Marib 45.32 15.46|1475 Tribos árabes;1546 Tribos árabes;1547 Império Otomano
+Voznesensk 31.33 47.57|1475 Campos Selvagens;1491 Campos Selvagens;1492 Canato da Crimeia;1537 Canato da Crimeia;1538 Império Otomano
+Artvin 41.82 41.18|1475 Atabegado de Samtskhe;1550 Atabegado de Samtskhe;1551 Império Otomano
+Batumi 41.68 41.62|1475 Principado da Gúria;1546 Principado da Gúria;1547 Império Otomano
+Perm 56.25 58.0|1475 Bashkíria;1556 Bashkíria;1557 Czarado da Rússia
+Cherdyn 56.48 60.4|1475 Grão-Principado de Moscou
+Taghaza -5.0 23.6|1475 Tribos mouras;1492 Tribos mouras;1493 Império Songai
+Finale 8.34 44.17|1475 Marquesado de Finale;1601 Marquesado de Finale;1602 Espanha
+Stavropol 42.0 45.05|1475 Grande Horda;1501 Grande Horda;1502 Grande Horda Nogai
+Bela 66.3 26.23|1475 Chefias brahuis;1591 Chefias brahuis;1592 Império Mogol

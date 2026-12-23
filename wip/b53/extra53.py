@@ -1,4 +1,4 @@
-REMENDA_ATE=1784
+REMENDA_ATE=1812
 def crenca(n,ult,r):
     """até o ano ult a religião do território n (nome atual) é r"""
     v=E[de31[n]]; d={y:q[2] for q in v.get('r') or [] for y in range(q[0],q[1]+1)}

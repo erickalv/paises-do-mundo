@@ -1,4 +1,4 @@
-governos cortados 2 formas 23812 -> 23811
+governos cortados 2 formas 24941 -> 24940
 Aaniiih (1475, 1499) [(1475, 1499, 0.6)]
 Alabama (1475, 1499) [(1475, 1499, 1.2)]
 Arapaho (1475, 1499) [(1475, 1499, 0.0)]
@@ -44,4 +44,4 @@ Tunica (1475, 1499) [(1475, 1499, 1.3)]
 Tutelo (1475, 1499) [(1475, 1499, 0.0)]
 Utes (1475, 1499) [(1475, 1499, 0.0)]
 Wichita (1475, 1499) [(1475, 1499, 0.0)]
-23831 formas 3219 entidades; terras de 1475: ['Aaniiih', 'Alabama', 'Arapaho', 'Assiniboines', 'Atakapa', 'Caddo', 'Catawba', 'Caçadores-coletores da floresta subártica', 'Choctaws', 'Chtimacha', 'Crees', 'Crows', 'Dakotas (santees)', 'Fox', 'Ho-Chunks (winnebagos)', 'Illinois (illiniwek)', 'Innus (naskapis)', 'Inuítes', 'Iowa', 'Iroqueses (haudenosaunee)', 'Kansa', 'Knucati', 'Menomini', 'Miami', 'Missouri', 'Muscogees (creeks)', 'Nakotas (yanktons)', 'Naniaho', 'Natchez', 'Ojíbuas', 'Ojíbuas e odawas', 'Omaha', 'Osages', 'Oto', 'Potawatomi', 'Povos indígenas', 'Pés-Pretos', 'Quapaw', 'Shoshones', 'Susquehanna', "T'atsaot'ine", 'Tunica', 'Tutelo', 'Utes', 'Wichita']
+24960 formas 3221 entidades; terras de 1475: ['Aaniiih', 'Alabama', 'Arapaho', 'Assiniboines', 'Atakapa', 'Caddo', 'Catawba', 'Caçadores-coletores da floresta subártica', 'Choctaws', 'Chtimacha', 'Crees', 'Crows', 'Dakotas (santees)', 'Fox', 'Ho-Chunks (winnebagos)', 'Illinois (illiniwek)', 'Innus (naskapis)', 'Inuítes', 'Iowa', 'Iroqueses (haudenosaunee)', 'Kansa', 'Knucati', 'Menomini', 'Miami', 'Missouri', 'Muscogees (creeks)', 'Nakotas (yanktons)', 'Naniaho', 'Natchez', 'Ojíbuas', 'Ojíbuas e odawas', 'Omaha', 'Osages', 'Oto', 'Potawatomi', 'Povos indígenas', 'Pés-Pretos', 'Quapaw', 'Shoshones', 'Susquehanna', "T'atsaot'ine", 'Tunica', 'Tutelo', 'Utes', 'Wichita']

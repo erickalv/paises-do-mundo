@@ -119,6 +119,20 @@ Leeuwarden 5.8 53.2|1475 Frísia (com;1497 Frísia (com;1498 Frísia (gov
 Zaqatala 46.65 41.62|1475 Reinos de Kartli;1615 Reinos de Kartli;1616 Comunidades livres
 Cetinje 18.92 42.39|1475 Principado da Zeta;1495 Principado da Zeta;1496 Império Otomano;1516 Príncipe-Bispado
 Samarinda 117.1 -0.5|1475 Reino de Kutai;1574 Reino de Kutai;1575 Sultanato de Kutai
+Vladikavkaz 44.68 43.02|1475 Ossétia;1773 Ossétia;1774 Império Russo
+Makhachkala 47.4 42.98|1475 Chechênia e Dag;1700 Chechênia e Dag;1812 Chechênia e Dag;1813 Império Russo
+Chania 24.02 35.5|1475 República de Veneza;1644 República de Veneza;1645 Império Otomano
+Heraklion 25.14 35.33|1475 República de Veneza;1668 República de Veneza;1669 Império Otomano
+Marib 45.32 15.46|1475 Tribos árabes;1546 Tribos árabes;1547 Império Otomano
+Voznesensk 31.33 47.57|1475 Campos Selvagens;1491 Campos Selvagens;1492 Canato da Crimeia;1537 Canato da Crimeia;1538 Império Otomano
+Artvin 41.82 41.18|1475 Atabegado de Samtskhe;1550 Atabegado de Samtskhe;1551 Império Otomano
+Batumi 41.68 41.62|1475 Principado da Gúria;1546 Principado da Gúria;1547 Império Otomano
+Perm 56.25 58.0|1475 Bashkíria;1556 Bashkíria;1557 Czarado da Rússia
+Cherdyn 56.48 60.4|1475 Grão-Principado de Moscou
+Taghaza -5.0 23.6|1475 Tribos mouras;1492 Tribos mouras;1493 Império Songai
+Finale 8.34 44.17|1475 Marquesado de Finale;1601 Marquesado de Finale;1602 Espanha
+Stavropol 42.0 45.05|1475 Grande Horda;1501 Grande Horda;1502 Grande Horda Nogai
+Bela 66.3 26.23|1475 Chefias brahuis;1591 Chefias brahuis;1592 Império Mogol
 Königsberg 20.51 54.71|1475 Estado da Ordem;1487 Estado da Ordem;1499 Estado da Ordem
 Varsóvia 21.01 52.23|1475 Ducado da Mas;1487 Ducado da Mas;1499 Ducado da Mas
 Durazzo 19.46 41.33|1475 República de Ven;1487 República de Ven;1499 República de Ven
@@ -655,7 +669,6 @@ Perth -3.43 56.4|1475 Reino da Esc;1487 Reino da Esc;1499 Reino da Esc
 Saint-Louis -16.5 16.03|1475 Povos e che;1487 Povos e che;1499 Povos e che
 Zadar 15.23 44.12|1475 República de V;1487 República de V;1499 República de V
 Heraclião 25.13 35.33|1475 República de V;1487 República de V;1499 República de V
-Chania 24.02 35.5|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Dinant 4.92 50.255|1475 Principado-Bispado de L;1487 Principado-Bispado de L;1499 Principado-Bispado de L
 Estrasburgo 7.75 48.58|1475 Cidade Livre;1487 Cidade Livre;1499 Cidade Livre
 Zweibrücken 7.36 49.25|1475 Ducado do Pal;1487 Ducado do Pal;1499 Ducado do Pal
@@ -693,7 +706,6 @@ Bencoolen 102.26 -3.8|1475 Sumatra;1487 Sumatra;1499 Sumatra
 Lexington -84.5 38.04|1475 Vale do Ohio;1487 Vale do Ohio;1499 Vale do Ohio
 Columbus -83.0 39.96|1475 Vale do Ohio;1487 Vale do Ohio;1499 Vale do Ohio
 Barcelonnette 6.65 44.39|1475 Ducado de Sab;1487 Ducado de Sab;1499 Ducado de Sab
-Finale 8.34 44.17|1475 Espanha;1487 Espanha;1499 Espanha
 Cagliari 9.11 39.22|1475 Espanha;1487 Espanha;1499 Espanha
 Liège 5.57 50.64|1475 Principado-Bispado de Liège;1487 Principado-Bispado de Liège;1499 Principado-Bispado de Liège
 Celle 10.08 52.62|1475 Principado de Lun;1487 Principado de Lun;1499 Principado de Lun

@@ -1,0 +1,68 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Horda de Ouro|1300|1311|Tokhta|cã|Tokhta
+Horda de Ouro|1312|1324|Özbeg|cã|Özbeg Khan
+Ilcanato|1300|1303|Ghazan|ilcã|Ghazan
+Ilcanato|1304|1315|Öljaitü|ilcã|Öljaitü
+Ilcanato|1316|1324|Abu Said Bahadur|ilcã|Abu Sa'id Bahadur Khan
+Canato de Chagatai|1300|1306|Duwa|cã|Duwa
+Canato de Chagatai|1309|1317|Esen Buqa I|cã|Esen Buqa I
+Canato de Chagatai|1318|1324|Kebek|cã|Kebek
+Ulus de Ögedei (Kaidu e Chapar)|1300|1300|Kaidu|cã|Kaidu
+Reino da França|1300|1313|Filipe IV|rei|Philip IV of France
+Reino da França|1314|1315|Luís X|rei|Louis X of France
+Reino da França|1316|1321|Filipe V|rei|Philip V of France
+Reino da França|1322|1324|Carlos IV|rei|Charles IV of France
+Reino da Inglaterra|1300|1306|Eduardo I|rei|Edward I of England
+Reino da Inglaterra|1307|1324|Eduardo II|rei|Edward II of England
+Reino da Escócia|1307|1324|Roberto I|rei|Robert the Bruce
+Reino da Suécia (Birger)|1300|1309|Birger|rei|Birger, King of Sweden
+Condado de Flandres (Roberto III)|1305|1321|Roberto III|conde|Robert III, Count of Flanders
+Terras dos Habsburgo (Alberto I)|1300|1307|Alberto I|duque|Albert I of Germany
+Reino da Boêmia (Venceslau II e III)|1300|1304|Venceslau II|rei|Wenceslaus II of Bohemia
+Reino da Boêmia (Venceslau II e III)|1305|1305|Venceslau III|rei|Wenceslaus III of Bohemia
+Reino da Boêmia (Rodolfo de Habsburgo)|1306|1306|Rodolfo I|rei|Rudolf I of Bohemia
+Reino da Boêmia (Henrique da Caríntia)|1307|1309|Henrique|rei|Henry of Bohemia
+Polônia (Venceslau II e III da Boêmia)|1300|1304|Venceslau II|rei|Wenceslaus II of Bohemia
+Polônia (Venceslau II e III da Boêmia)|1305|1305|Venceslau III|rei|Wenceslaus III of Bohemia
+Polônia (Vladislau Łokietek)|1306|1319|Vladislau Łokietek|duque|Władysław I Łokietek
+Reino da Hungria|1301|1304|Venceslau (disputado)|rei|Wenceslaus III of Bohemia
+Reino da Hungria|1305|1306|Otão (disputado)|rei|Otto III, Duke of Bavaria
+Reino da Hungria|1307|1324|Carlos I|rei|Charles I of Hungary
+Terras de Máté Csák|1301|1320|Máté Csák|senhor|Matthew III Csák
+Transilvânia (Ladislau Kán)|1301|1314|Ladislau Kán|voivoda|Ladislaus Kán
+Reino da Sírmia (Dragutin)|1300|1315|Estêvão Dragutin|rei|Stefan Dragutin of Serbia
+Croácia e Bósnia (Šubić)|1300|1311|Paulo I Šubić|ban|Paul I Šubić of Bribir
+Croácia e Bósnia (Šubić)|1312|1321|Mladen II Šubić|ban|Mladen II Šubić of Bribir
+Reino da Sérvia|1300|1320|Estêvão Milutin|rei|Stefan Milutin
+Reino da Sérvia|1322|1324|Estêvão Dečanski|rei|Stefan Dečanski
+Império Búlgaro (Teodoro Svetoslav)|1300|1321|Teodoro Svetoslav|imperador|Theodore Svetoslav of Bulgaria
+Império Búlgaro (Jorge II)|1322|1322|Jorge II Terter|imperador|George II of Bulgaria
+Império Bizantino|1300|1324|Andrônico II Paleólogo|imperador|Andronikos II Palaiologos
+Ducado de Atenas (De la Roche)|1300|1307|Guido II de la Roche|duque|Guy II de la Roche
+Ducado de Atenas (Gualtério de Brienne)|1308|1310|Gualtério V de Brienne|duque|Walter V, Count of Brienne
+Despotado do Épiro (Tomás)|1300|1317|Tomás I|déspota|Thomas I Komnenos Doukas
+Reino de Nápoles (Carlos II)|1300|1308|Carlos II|rei|Charles II of Naples
+Senhorio de Milão (Visconti)|1300|1301|Matteo Visconti|senhor|Matteo I Visconti
+Senhorio de Milão (Visconti)|1311|1321|Matteo Visconti|senhor|Matteo I Visconti
+Senhorio de Milão (Visconti)|1322|1324|Galeazzo Visconti|senhor|Galeazzo I Visconti
+Lucca e Pisa (Uguccione della Faggiuola)|1314|1315|Uguccione della Faggiuola|senhor|Uguccione della Faggiuola
+Coroa de Aragão|1300|1324|Jaime II|rei|James II of Aragon
+Coroa de Castela|1300|1311|Fernando IV|rei|Ferdinand IV of Castile
+Coroa de Castela|1312|1324|Afonso XI|rei|Alfonso XI of Castile
+Reino de Portugal|1300|1324|Dinis|rei|Denis of Portugal
+Galícia e Volínia (Yuri I)|1301|1307|Yuri I|rei|Yuri I of Galicia
+Grão-Ducado da Lituânia|1300|1315|Vytenis|grão-duque|Vytenis
+Grão-Ducado da Lituânia|1316|1324|Gediminas|grão-duque|Gediminas
+Sultanato de Délhi (dinastia Khalji)|1300|1315|Alauddin Khalji|sultão|Alauddin Khalji
+Sultanato de Délhi (dinastia Khalji)|1316|1319|Qutbuddin Mubarak Shah|sultão|Qutbuddin Mubarak Shah
+Sultanato de Délhi (dinastia Tughlaq)|1320|1324|Ghiyath al-Din Tughluq|sultão|Ghiyath al-Din Tughluq
+Sultanato de Lakhnauti (Bengala)|1301|1321|Shamsuddin Firuz Shah|sultão|Shamsuddin Firuz Shah
+Sultanato de Lakhnauti (Bengala)|1322|1323|Ghiyasuddin Bahadur Shah|sultão|Ghiyasuddin Bahadur Shah
+Reino Yadava de Devagiri|1300|1307|Ramachandra|rei|Ramachandra of Devagiri
+Reino Kakatiya de Warangal|1300|1309|Prataparudra|rei|Prataparudra
+Reino Kakatiya de Warangal (tributário de Délhi)|1310|1322|Prataparudra|rei|Prataparudra
+Reino Hoysala|1300|1324|Ballala III|rei|Veera Ballala III
+Império do Mali|1312|1324|Mansa Musa|mansa|Mansa Musa
+Abissínia|1300|1313|Wedem Arad|imperador|Wedem Arad
+Abissínia|1314|1324|Amda Seyon I|imperador|Amda Seyon I
+Reino de Lan Na|1300|1310|Mangrai|rei|Mangrai

@@ -51,7 +51,7 @@ RIA=um('Grão-Principado de Riaz','Principado de Riaz','Riaz'); SMO=um('Principa
 rt('1308-1322','Galícia e Vol','Galícia e Volínia (André e Leão II)'); rt('1301-1307','Galícia e Vol','Galícia e Volínia (Yuri I)'); rt('1300','Galícia e Vol','Galícia e Volínia (Leão I)')
 # --- Polônia: Venceslau II e III até agosto de 1306; Łokietek em Cracóvia desde 1306, a Grande Polônia dos duques de Głogów até 1313; Pomerélia da Ordem desde novembro de 1308
 PLK=um('Reino da Polônia','Polônia'); ORD=um('Estado da Ordem'); BO3='Polônia (Venceslau II e III da Boêmia)'; ren('1300-1305',PLK,BO3); ren('1306-1319',PLK,'Polônia (Vladislau Łokietek)')
-corta('1306-1313','POL',bola(17.3,52.3,1.05).difference(box(18.2,51,20,54)),'Grande Polônia (duques de Głogów)',['Polônia (Vladislau Łokietek)',PLK])
+# (Grande Polônia dos duques de Głogów: por cidades, em zonas60.py)
 POM_=NE['POL'].intersection(box(17.0,53.35,19.3,54.9)); corta('1300-1305','POL',POM_,BO3,[ORD]); corta('1306-1307','POL',POM_,'Polônia (Vladislau Łokietek)',[ORD])
 # --- Império: Habsburgo de Alberto I até maio de 1308; Boêmia de Venceslau II, III, Rodolfo, Henrique e João; Lusácias e Brandemburgo dos Ascânios até 1319
 HFB='Terras dos Habsburgo (Frederico, o Belo)'; ren('1300-1307',HFB,'Terras dos Habsburgo (Alberto I)'); HTK='Tirol, Caríntia e Carníola (Henrique)'; ren('1300-1309',HTK,'Tirol, Caríntia e Carníola (filhos de Meinhard II)')
@@ -86,8 +86,8 @@ MAN_=' '.join(a for a in ('IMN','GBR') if a in D[1310]); MANG=NE['IMN'] if 'IMN'
 # --- Escandinávia: Suécia de Birger até 1318, partida com os irmãos de 1310 a 1317
 SWG='Reino da Suécia (Magnus IV)'; ren('1300-1309 1318',SWG,'Reino da Suécia (Birger)'); ren('1310-1317',SWG,'Reino da Suécia (partilhado entre Birger, Érico e Valdemar)')
 # --- Hungria: Máté Csák no noroeste até março de 1321; Ladislau Kán na Transilvânia até 1315; Dragutin e Vladislau II na Sírmia e Belgrado; Croácia dos Šubić até 1322
-HUN_=um('Reino da Hungria'); corta('1301-1320','SVK HUN',NE['SVK'].intersection(box(16.8,47.7,19.6,49.5)),'Terras de Máté Csák',[HUN_]); corta('1301-1314','ROU',adm('ROU','Cluj','Alba','Mures','Sibiu','Bistrita-Nasaud','Hunedoara'),'Transilvânia (Ladislau Kán)',[HUN_])
-corta('1300-1315','SRB BIH',box(19.0,43.9,21.5,45.0),'Reino da Sírmia (Dragutin)',None); corta('1300-1321','HRV',box(14.8,43.0,17.0,45.0),'Croácia (Šubić)',[HUN_]+T_('Croácia')); rt('1300-1321','Banato da Bósnia','Bósnia (Šubić)')
+HUN_=um('Reino da Hungria'); # (Csák, Kán, Dragutin e Šubić: por cidades, em zonas60.py)
+rt('1300-1321','Banato da Bósnia','Croácia e Bósnia (Šubić)')
 # --- Bálcãs: Bulgária de Teodoro Svetoslav; Durazzo sérvia até 1303; Atenas dos de la Roche e de Brienne até março de 1311; Tessália de João II até 1318
 rt('1300-1321','Império Búlgaro','Império Búlgaro (Teodoro Svetoslav)'); rt('1322','Império Búlgaro','Império Búlgaro (Jorge II)'); SRK='Reino da Sérvia'; rt('1300-1303','Durazzo',SRK)
 ATE=T_('Ducado de Atenas'); [ren('1300-1307',n,'Ducado de Atenas (De la Roche)') for n in ATE]; [ren('1308-1310',n,'Ducado de Atenas (Gualtério de Brienne)') for n in ATE]
@@ -95,7 +95,7 @@ TES=T_('Tessália'); [ren('1300-1317',n,'Tessália (Angelos)') for n in TES]; EP
 ROD=T_('Rodes'); [ren('1300-1309',n,BIZ) for n in ROD]
 # --- Oriente: Ilcanato inteiro; Chagatai com o reino de Kaidu e Chapar até 1306
 GEO_=T_('Reino da Geórgia'); corta('1300-1324','GEO',box(41.5,41.7,43.4,43.3),'Reino de Imereti',GEO_)
-corta('1300-1305','KAZ KGZ CHN MNG',box(70,41,91,49.5),'Ulus de Ögedei (Kaidu e Chapar)',[CHA]+T_('Moghul'))
+corta('1300-1305','KAZ KGZ CHN MNG',Polygon([(74.2,43.0),(76.5,42.7),(80.2,42.1),(84.5,43.2),(88.5,44.4),(91.5,46.0),(90.0,48.3),(87.3,49.2),(83.0,50.3),(79.5,50.8),(76.0,49.2),(73.8,46.6)]),'Ulus de Ögedei (Kaidu e Chapar)',[CHA]+T_('Moghul'))
 # --- Índia e sudeste da Ásia: as anexações de Délhi e os reinos entram por cidades em zonas60.py; Hue de Champa até 1306; Myinsaing até 1312; Kurunegala desde c. 1300
 corta('1300-1305','VNM',adm('VNM','Quảng Trị','Thừa Thiên - Huế','Thua Thien - Hue','Quang Tri'),'Champa',T_('Đại Việt'))
 rt('1300-1312','Reino de Pinya','Reino de Myinsaing'); rt('1300-1314','Reino de Sagaing','Reino de Myinsaing'); rt('1313-1314','Reino de Sagaing','Reino de Pinya')
