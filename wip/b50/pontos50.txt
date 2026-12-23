@@ -117,15 +117,16 @@ ch|ET|eth|1550-1574|Adigrat@14.28,39.46;Gondar@12.6,37.46;Adwa@14.16,38.89;Mekel
 ch|ET|xoa|1550-1574|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
 ch|ET|eth|1550-1571|Bishoftu@8.75,38.98;Butajira@8.12,38.37;Adama@8.54,39.27
 ch|ET|oro|1572-1574|Bishoftu@8.75,38.98;Butajira@8.12,38.37;Hosaena@7.55,37.85;Adama@8.54,39.27
-ch|ET|oro|1550-1574|Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
 ch|ET|sid|1550-1571|Hosaena@7.55,37.85
 ch|ET|eth|1550-1561|Asella@7.95,39.13;Asasa@7.1,39.2;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18
 ch|ET|oro|1562-1574|Asella@7.95,39.13;Asasa@7.1,39.2;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18
 ch|ET|har|1550-1574|Chiro@9.08,40.87;Harar@9.31,42.12;Dire Dawa@9.6,41.86
+ch|ET|oro|1550-1574|Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|x|1550-1574|Nekemte@9.09,36.55;Shambu@9.57,37.1;Bedele@8.45,36.35;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
+ch|ET|enn|1550-1574|Jimma@7.67,36.83;Limmu Genet@8.08,36.95;Atnago@8.25,36.9
 ch|ET|cla|1550-1574|Jijiga@9.35,42.8;Kebri Dehar@6.74,44.28;Gode@5.95,43.55;Degehabur@8.22,43.56;Werder@6.97,45.34;Dolo@4.17,42.06;Imi@6.46,42.14;Fik@8.13,42.3;Geladi@6.97,46.42
 ch|ET|sid|1550-1574|Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31;Sodo@6.86,37.76;Arba Minch@6.04,37.55;Jinka@5.78,36.57;Maji@6.2,35.58;Konso@5.34,37.44;Sawla@6.3,36.88;Omorate@4.8,36.05
 ch|ET|kaf|1550-1574|Bonga@7.27,36.23;Chena@7.1,35.8;Tepi@7.2,35.42
-ch|ET|x|1550-1574|Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
 ch|ET|afa|1550-1574|Asaita@11.57,41.44;Mille@11.42,40.77;Serdo@11.96,41.31;Dallol@14.24,40.3;Afdera@13.2,40.85;Gewane@10.17,40.65;Eli Daar@12.07,41.88;Bure@12.6,42.2
 ch|ER|eth|1550-1556|Massawa@15.61,39.45;Arkiko@15.54,39.45
 ch|ER|ot|1557-1574|Massawa@15.61,39.45;Arkiko@15.54,39.45
@@ -290,7 +291,8 @@ india|IN,PK,NP,BD|co|1550-1574|Cochin@9.97,76.28;Thrissur@10.53,76.21;Ernakulam@
 india|IN,PK,NP,BD|vn|1550-1574|Trivandrum@8.52,76.94;Nagercoil@8.18,77.43;Padmanabhapuram@8.25,77.33;Attingal@8.7,76.81;Shencottah@8.97,77.25
 india|IN,PK,NP,BD|kk|1550-1574|Quilon@8.89,76.61;Alleppey@9.5,76.34;Pathanamthitta@9.26,76.79;Kottayam@9.59,76.52;Peermade@9.57,76.98;Thodupuzha@9.9,76.71;Munnar@10.09,77.06
 india|IN,PK,NP,BD|th|1550-1574|Thanjavur@10.79,79.14;Kumbakonam@10.96,79.39;Mayiladuthurai@11.1,79.65;Mannargudi@10.67,79.45;Pattukkottai@10.42,79.32;Thiruvarur@10.77,79.64;Orathanadu@10.63,79.25
-nepal|NP|go|1550-1574|Gorkha@28.0,84.63;Dhading@27.87,84.93
+nepal|NP|cb|1550-1558|Gorkha@28.0,84.63;Dhading@27.87,84.93
+nepal|NP|go|1559-1574|Gorkha@28.0,84.63;Dhading@27.87,84.93
 nepal|NP|ma|1550-1574|Nuwakot@27.92,85.16;Rasuwa@28.12,85.3;Dhulikhel@27.62,85.54;Banepa@27.63,85.52;Kathmandu@27.71,85.32;Patan@27.66,85.32;Bhaktapur@27.67,85.43;Charikot@27.67,86.03;Jiri@27.63,86.23;Chautara@27.77,85.71
 nepal|NP|mk|1550-1574|Makwanpur@27.42,85.15;Birgunj@27.01,84.87;Hetauda@27.43,85.03;Bhimphedi@27.55,85.13;Janakpur@26.73,85.92;Sindhuli@27.25,85.97
 nepal|NP|ki|1550-1574|Diktel@27.21,86.79;Dingla@27.36,87.14;Bhojpur@27.17,87.05;Okhaldhunga@27.32,86.5;Salleri@27.5,86.59;Namche@27.8,86.71;Chaudandi@26.93,86.7;Lahan@26.72,86.48;Rajbiraj@26.54,86.75;Udayapur@26.85,86.55;Vijaypur@26.81,87.29;Dhankuta@26.98,87.34;Ilam@26.91,87.93;Biratnagar@26.46,87.28;Taplejung@27.35,87.67;Terhathum@27.13,87.54;Bhadrapur@26.55,88.09;Chainpur Leste@27.28,87.31
@@ -320,7 +322,7 @@ az|MZ|mup|1550-1574|Mágoè@-15.82,31.7;Chioco@-16.42,32.83
 ao|GH|ga|1550-1574|Ayawaso@5.68,-0.28;Nungua@5.65,-0.08;Prampram@5.72,0.12
 assam|IN|kc|1550-1574|Guwahati@26.18,91.75;Nalbari@26.44,91.44;Barpeta@26.32,91.0;Rangiya@26.45,91.62;Mangaldoi Oeste@26.45,91.95;Goalpara@26.17,90.62;Dhubri@26.02,89.98
 assam|IN|a|1550-1574|Tezpur@26.63,92.8;Nagaon@26.35,92.68;Kaliabor@26.54,92.96;Jorhat@26.75,94.2;Sibsagar@26.98,94.64;Garhgaon@26.93,94.75;Namrup@27.19,95.33;Dibrugarh@27.48,94.91;Lakhimpur@27.24,94.1;Sadiya@27.83,95.66
-hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1550-1574|Tokaj@48.12,21.41;Lučenec Norte@48.43,19.75;Hnúšťa@48.58,19.95;Detva@48.55,19.42;Rožňava@48.66,20.53;Miskolc@48.1,20.79;Putnok@48.29,20.44;Nyíregyháza@47.95,21.72;Debrecen@47.53,21.63;Hajdúnánás@47.84,21.43;Mátészalka@47.95,22.32;Carei@47.68,22.47;Satu Mare@47.79,22.88;Komárno@47.76,18.13;Zalaegerszeg@46.84,16.84;Keszthely@46.77,17.25;Čakovec@46.38,16.43;Koprivnica@46.16,16.83;Križevci@46.03,16.54;Bjelovar@45.9,16.85;Karlovac@45.49,15.55;Ogulin@45.27,15.23;Senj@44.99,14.9;Otočac@44.87,15.24;Bratislava@48.15,17.11;Trnava@48.37,17.59;Banská Bystrica@48.74,19.15;Zvolen@48.57,19.13;Krupina@48.35,19.07;Trenčín@48.89,18.04;Topoľčany@48.56,18.17;Nitra@48.31,18.09;Levice@48.22,18.6;Hlohovec@48.42,17.8;Nové Zámky@47.99,18.16;Nitra Sul@48.2,18.1;Želiezovce@48.05,18.66;Nógrád@47.9,19.05;Pásztó Norte@48.0,19.7;Nagykanizsa@46.45,16.99;Győr@47.68,17.63;Pápa@47.33,17.47;Sisak@45.49,16.37;Petrinja@45.44,16.28;Bihać@44.81,15.87;Eger@47.9,20.37;Mezőkövesd@47.81,20.57;Cazin@44.97,15.94;Várpalota@47.2,18.14
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1550-1574|Tokaj@48.12,21.41;Lučenec Norte@48.43,19.75;Hnúšťa@48.58,19.95;Detva@48.55,19.42;Rožňava@48.66,20.53;Miskolc@48.1,20.79;Putnok@48.29,20.44;Nyíregyháza@47.95,21.72;Debrecen@47.53,21.63;Hajdúnánás@47.84,21.43;Mátészalka@47.95,22.32;Carei@47.68,22.47;Satu Mare@47.79,22.88;Komárno@47.76,18.13;Zalaegerszeg@46.84,16.84;Keszthely@46.77,17.25;Čakovec@46.38,16.43;Koprivnica@46.16,16.83;Križevci@46.03,16.54;Bjelovar@45.9,16.85;Karlovac@45.49,15.55;Ogulin@45.27,15.23;Senj@44.99,14.9;Otočac@44.87,15.24;Bratislava@48.15,17.11;Trnava@48.37,17.59;Banská Bystrica@48.74,19.15;Zvolen@48.57,19.13;Krupina@48.35,19.07;Trenčín@48.89,18.04;Topoľčany@48.56,18.17;Nitra@48.31,18.09;Levice@48.22,18.6;Hlohovec@48.42,17.8;Nové Zámky@47.99,18.16;Nitra Sul@48.2,18.1;Želiezovce@48.05,18.66;Nógrád@47.9,19.05;Pásztó Norte@48.0,19.7;Nagykanizsa@46.45,16.99;Győr@47.68,17.63;Pápa@47.33,17.47;Sisak@45.49,16.37;Várpalota@47.2,18.14;Petrinja@45.44,16.28;Bihać@44.81,15.87;Eger@47.9,20.37;Mezőkövesd@47.81,20.57;Cazin@44.97,15.94
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1558-1565|Tata@47.65,18.32
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1550-1557|Tata@47.65,18.32
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1566-1574|Tata@47.65,18.32;Veszprém@47.09,17.91

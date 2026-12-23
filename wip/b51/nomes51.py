@@ -34,10 +34,11 @@ GPM='Grão-Principado de Moscou'; ren('1525-1546',CZA,GPM)
 corta('1525','POL',h(2696437),'Ducado da Masóvia',[POL_])
 # --- Hungria e Boêmia dos Jaguelões até Mohács (agosto de 1526); a guerra dos dois reis em 'hung' e 'tran'
 HUR='Reino da Hungria'; HOR='Reino da Hungria Oriental (vassalo otomano)'; HOZ='Hungria (João Zápolya)'
-BOE='Reino da Boêmia'; corta('1525','CZE',None,BOE,[AH]); corta('1525','POL',None,BOE,[AH]); corta('1525','DEU',box(13.2,50.7,15.3,52.2),BOE,[AH])
+BOE='Reino da Boêmia (Jagelões)'; corta('1525','CZE',None,BOE,[AH]); corta('1525','POL',None,BOE,[AH]); corta('1525','DEU',box(13.2,50.7,15.3,52.2),BOE,[AH])
 corta('1525','SVK HUN UKR ROU',None,HUR,[AH,HOR]); corta('1525','HRV',NE['HRV'].difference(adm('HRV','Istarska').buffer(.01)),HUR,[AH])
 corta('1525','SVN',adm('SVN',*[x for x in ADM['SVN'] if x in ('Murska Sobota','Lendava','Puconci','Gornji Petrovci','Beltinci','Turnišče','Moravske Toplice','Tišina','Cankova','Rogašovci','Kuzma','Grad','Hodoš','Šalovci','Dobrovnik','Kobilje','Velika Polana','Črenšovci','Odranci')]),HUR,[AH]) if 'Murska Sobota' in ADM['SVN'] else None
 ren('1526-1540',HOR,HOZ); ren('1526-1540','Principado da Transilvânia (vassalo otomano)',HOZ) if quem('Principado da Transilvânia (vassalo otomano)') else None
+ren('1525',AH,'Terras dos Habsburgo (Áustria)')
 # --- Moldávia: Tighina e o Budjak otomanos só desde a campanha de Solimão (setembro de 1538); Chilia e Cetatea Albă desde 1484
 corta('1525-1537','MDA',bola(29.48,46.83,.16),'Principado da Moldávia',[IO])
 # --- Veneza no Egeu: Nauplia e Monemvasia até novembro de 1540, Egina até 1537, Naxos ducado livre até 1537, as Espórades do norte até 1538
@@ -46,11 +47,10 @@ ren('1525-1536','Ducado de Naxos (tributário otomano)','Ducado de Naxos')
 corta('1538','MNE',NE['MNE'].intersection(bola(18.54,42.45,.08)),'Castelnuovo (Espanha)',[IO])   # Herceg Novi, outubro de 1538 a agosto de 1539
 # --- Itália
 FLO='Ducado de Florença'; ren('1525-1531',FLO,'República de Florença')   # Alexandre de Médici só é duque em maio de 1532
-MILN=[x for x in ('Ducado de Milão (Espanha)',) if quem(x)]; LOMB=adm('ITA','Milano','Lodi','Pavia','Como','Lecco','Varese','Cremona','Novara','Alessandria','Verbano-Cusio-Ossola') if 'Milano' in ADM['ITA'] else None
-corta('1525-1534','ITA',box(7.8,44.55,10.6,46.5),'Ducado de Milão',[ESPA]+MILN); corta('1535-1549','ITA',box(7.8,44.55,10.6,46.5),'Ducado de Milão (Carlos V)',[ESPA]+MILN)   # Francisco II Sforza morre em novembro de 1535
+corta('1525-1534','ITA',box(7.8,44.55,10.6,46.5),'Ducado de Milão (Sforza)',[ESPA])   # Francisco II Sforza morre em novembro de 1535; depois, de Carlos V, com o mesmo nome dos anos seguintes
 PAR=[x for x in ('Ducado de Parma (Farnese)','Ducado de Parma e Piacenza (Farnese)') if quem(x)]; PIA='Piacenza (ocupação espanhola)'
 corta('1525-1544','ITA',None,EPA,PAR+[PIA]); corta('1545-1546','ITA',None,'Ducado de Parma (Farnese)',[PIA]); corta('1547-1549','ITA',None,EPA,PAR)   # o ducado nasce em setembro de 1545; Parma volta à Igreja depois do assassinato de Pier Luigi (setembro de 1547)
-MOD='Ducado de Módena'; corta('1525-1526','ITA',adm('ITA','Modena','Reggio Emilia') if 'Modena' in ADM['ITA'] else box(10.1,44.1,11.2,44.95),EPA,[MOD])
+MOD='Ducado de Módena'; corta('1525-1526','ITA',adm('ITA','Modena'),EPA,[MOD])   # Reggio voltou aos Este em setembro de 1523
 corta('1525-1538','ITA',bola(13.07,43.13,.2),'Ducado de Camerino',[EPA])
 corta('1525-1547','ITA',bola(7.45,44.62,.24),'Marquesado de Saluzzo',[RFE,DSA,'Piemonte (ocupação francesa)'])
 corta('1525-1535','ITA',box(7.9,44.4,8.8,45.3),'Marquesado de Monferrato',['Ducado de Mântua','Ducado de Mântua e Monferrato'])
@@ -60,15 +60,20 @@ MAL_='Malta (Ordem de São João)'; corta('1525-1529','MLT',None,ESPA); corta('1
 # --- Saboia: inteira até a invasão francesa e bernesa de janeiro a março de 1536 (com o Vaud); Genebra livre desde 1534-1536
 corta('1525-1535','FRA',box(4,44.9,7.4,46.6),DSA,[SOF,SOVI]); corta('1525-1535','ITA',None,DSA,['Piemonte (ocupação francesa)'])
 VAUD=lado(NE['CHE'].intersection(box(6.0,46.15,7.3,46.95)),pt('v','6.63 46.52;6.23 46.38;6.5 46.51;6.64 46.78;6.52 46.72;6.85 46.67;6.37 46.6;6.3 46.45;6.75 46.6;6.92 46.46;6.84 46.46;6.93 46.82;6.42 46.68;6.99 46.7;6.78 46.76')+pt('o','6.14 46.2;7.0 46.32;6.95 46.25;7.08 46.62;7.16 46.8;7.08 46.92;6.64 46.85;6.57 46.9;6.93 46.99;7.13 46.47;7.1 46.93;6.65 46.63;6.12 46.23;7.29 46.48')[:],'v'); corta('1525-1535','CHE',km('Vaud',VAUD),DSA,[SOVI])
+corta('1525-1535','CHE',box(6.55,46.47,6.82,46.6),'Principado-Bispado de Lausanne',[DSA])
 corta('1525-1533','CHE',None,'Principado-Bispado de Genebra',['República de Genebra'])
 # --- França: Boulogne inglesa de setembro de 1544 a abril de 1550; a Bretanha unida em 1532 já era do rei
 corta('1544-1549','FRA',NE['FRA'].intersection(bola(1.61,50.72,.1)),'Boulogne (Inglaterra)',[RFE]); corta('1548','GBR',bola(-2.78,55.96,.09),'Haddington (guarnição inglesa)',['Reino da Escócia'])
+# a Bretanha era ducado à parte, do delfim, até o édito de união de agosto de 1532
+corta('1525-1531','FRA',adm('FRA','Finistère','Côtes-d\'Armor','Morbihan','Ille-et-Vilaine','Loire-Atlantique'),'Ducado da Bretanha (união pessoal com a França)',[RFE])
 # --- Países Baixos: Utrecht e Overijssel até outubro de 1528, Groninga e Drente de Gueldres até 1536, Gueldres até setembro de 1543
 GUE='Ducado de Gueldres'; UTB='Principado-Bispado de Utrecht'
 corta('1525-1542','NLD',adm('NLD','Gelderland'),GUE,[PBH]); corta('1525-1542','NLD DEU',lado(NE['NLD'].union(NE['DEU']).intersection(box(5.8,51.1,6.45,51.75)),pt('g','6.17 51.37;5.99 51.19;6.32 51.51;6.17 51.6;5.95 51.6;6.05 51.45;6.27 51.42')+pt('h','5.71 51.25;5.7 51.4;5.98 51.1;5.8 51.7;6.35 51.31;6.44 51.4;6.12 51.76;6.45 51.6;5.75 51.55;6.16 51.17'),'g'),GUE,[PBH])
 corta('1525-1527','NLD',adm('NLD','Utrecht','Overijssel'),UTB,[PBH]); corta('1525-1535','NLD',adm('NLD','Groningen','Drenthe'),GUE,[PBH])
 # --- Sacro Império
 corta('1525-1533','DEU',None,'Ducado de Württemberg (governo austríaco)',['Ducado de Württemberg'])
+for n in ('Margraviato de Baden-Pforzheim','Margraviato de Baden-Baden','Margraviato de Baden-Durlach'):   # partilha de 1535
+    if quem(n): ren('1525-1534',n,'Margraviato de Baden')
 SER='Ducado da Saxônia (ramo ernestino)'; EER='Eleitorado da Saxônia (ramo ernestino)'; ALB='Ducado da Saxônia (ramo albertino)'
 SXP=pt('e','12.65 51.87;13.0 51.56;12.72 51.24;12.8 51.13;12.92 51.16;12.63 51.46;12.49 50.72;12.13 50.5;12.78 50.55;12.59 51.67;13.24 51.7;12.8 51.7;13.0 51.8;12.45 50.9;12.98 50.5;12.36 50.35;13.05 51.98;12.57 51.99;12.62 50.63')+pt('a','12.37 51.34;13.74 51.05;13.47 51.16;12.92 50.83;13.34 50.92;13.94 50.96;13.1 51.12;11.99 51.36;11.3 51.47;11.07 51.2;10.65 51.1;13.3 51.31;13.53 51.3;12.98 50.99;13.17 51.12;13.0 50.65;13.17 50.65;12.33 51.52;11.8 51.15;11.63 51.21;13.66 50.87')
 SXD=d3(SAX,1550,'DEU'); corta('1525-1546','DEU',km('Saxônia ernestina',lado(SXD,SXP,'e',200)),EER,[SAX]); corta('1525-1546','DEU',None,ALB,[SAX]); corta('1525-1546','DEU',None,EER,[SER])   # troca em 19 de maio de 1547
@@ -93,6 +98,8 @@ ren('1525-1526','Đại Việt (dinastia Lê, senhores Trịnh)','Đại Việt 
 # --- Japão, China: como em 1550
 # --- Magrebe: Bugia espanhola; Bona de 1535 a 1541; as praças portuguesas de Marrocos
 corta(T,'DZA',NE['DZA'].intersection(bola(5.07,36.75,.12)),'Bugia (Espanha)'); corta('1535-1540','DZA',NE['DZA'].intersection(bola(7.76,36.9,.1)),'Bona (Espanha)')
+PMA=lambda x,y,r=.09:NE['MAR'].intersection(bola(x,y,r))
+corta('1525-1540','MAR',unary_union([PMA(-9.24,32.3),PMA(-8.34,33.29),PMA(-9.6,30.42)]),'Safim, Azamor e Santa Cruz do Cabo de Gué (Portugal)'); corta(T,'MAR',PMA(-6.03,35.46),'Arzila (Portugal)'); corta(T,'MAR',PMA(-5.56,35.85,.05),'Alcácer-Ceguer (Portugal)')   # a primeira praça cai em março de 1541; as outras duas são evacuadas em 1550
 # --- Américas: a conquista, ano a ano
 NVE='Vice-Reino da Nova Espanha (Espanha)'; NVG='Nova Espanha (Espanha)'; GUA='Capitania-Geral da Guatemala (Espanha)'; VPE='Vice-Reino do Peru (Espanha)'; VEZ='Províncias da Venezuela (Espanha)'; CHI='Capitania-Geral do Chile (Espanha)'
 NES={}
@@ -100,23 +107,33 @@ for y in ANOS:   # o território do vice-reino no OpenHistoricalMap, ano a ano
     NES[y]=unary_union([g for a in ('MEX','GTM','BLZ','SLV','HND','NIC','CRI') if a in B for i,g in B[a][1][B[a][0][y]].items() if i and ON[i]=='Viceroyalty of New Spain']).buffer(.01)
     fora=unary_union([NE[a] for a in ('MEX','GTM','BLZ','SLV','HND')]).difference(NES[y])
     corta(str(y),'MEX GTM BLZ SLV HND',fora,NADA,[NVE,GUA])
-corta('1525-1534','MEX',None,NVG,[NVE]); corta('1525-1534','GTM SLV HND NIC CRI BLZ',None,NVG,[GUA])
+GGH='Governações da Guatemala, Honduras e Nicarágua (Espanha)'; corta('1525-1534','MEX',None,NVG,[NVE,GUA]); corta('1525-1542','GTM SLV HND NIC BLZ',None,GGH,[GUA,NVE]); corta('1535-1542','MEX',None,GGH,[GUA])   # a audiência que as uniu é de 1542-1543
 corta('1525-1529','MEX',ohm('Purépecha Empire',1525,'MEX').buffer(.01),'Reino Purépecha (Michoacán)')
-corta(T,'CRI',None,NADA,[GUA,NVG])   # só expedições até 1561
-# Peru: o Império Inca até a queda de Cusco (novembro de 1533); Quito em dezembro de 1534; Chile em 1541; a rebelião de Gonzalo Pizarro (outubro de 1544 a abril de 1548)
-corta('1525-1532','PER ECU BOL CHL ARG COL',None,NADA,[VPE,CHI]); corta('1533','ECU BOL CHL ARG COL',None,NADA,[VPE,CHI]); corta('1534-1537','BOL CHL ARG',None,NADA,[VPE,CHI]); corta('1538-1540','CHL',None,NADA,[CHI,VPE]); corta('1538-1549','ARG',None,NADA,[VPE])
-corta('1534-1541','PER ECU BOL COL',None,'Nova Castela (Espanha)',[VPE]); corta('1544-1547','PER ECU BOL',None,'Peru (rebelião de Gonzalo Pizarro)',[VPE])
-corta('1525-1536','PRY',None,NADA,[VPE]); corta(T,'URY',None,NADA,[VPE])
-# Colômbia: Santa Marta (1525), Cartagena (1533), Popayán e Cali (1536-1537), os muíscas (1537)
-SMA=NE['COL'].intersection(bola(-74.2,11.2,.25)); CTG=NE['COL'].intersection(box(-76,9.6,-74.7,11.05))
-corta('1534-1536','COL',None,NADA,[VPE,'Nova Castela (Espanha)']); corta('1525-1536','COL',SMA,'Santa Marta (Espanha)'); corta('1533-1536','COL',CTG,'Cartagena (Espanha)')
+corta(T,'CRI',None,NADA,[GUA])   # só expedições até 1561
+# Iucatã: as províncias maias do OpenHistoricalMap, cada uma até o ano da conquista (1528-1547)
+MAIA=[('Ah Canul','Ah Canul'),('Ah Kin Chel','Ah Kin Chel'),('Ceh Pech','Ceh Pech'),('Chactemal','Chetumal'),('Chakán','Chakán'),('Chikinchel de Chinkín','Chikinchel'),('Kock Wah','Cochuah'),('Kupul','Cupul'),('Ekab','Ekab'),('Hocabá-Homún','Hocabá'),('Sotuta','Sotuta'),('Tases','Tases'),('Tutul-Xiu','Maní (Tutul Xiu)'),('Uaymil','Uaymil'),('Chakan Putum','Champotón'),('Kaan Peech','Campeche'),('Dzuluinicob','Dzuluinicob'),('Calotmul','Calotmul')]
+for o_,n in MAIA:
+    for y in ANOS:
+        k=[r for r in OH.values() if r['n']==o_ and r['y0']<=y<=r['y1']]
+        if k: corta(str(y),'MEX BLZ GTM',ohm(o_,y).buffer(.004),n+' (província maia)')
+# Peru: o Império Inca até a queda de Cusco (novembro de 1533); Quito em dezembro de 1534; o Collao em 1538; Santiago em 1541; a rebelião de Gonzalo Pizarro (outubro de 1544 a abril de 1548)
+NCA='Governação da Nova Castela (Espanha)'; COLLAO='Collas, charcas e outros povos do Collao'; DIA='Diaguitas, omaguacas, huarpes e outros povos'; DIC='Diaguitas, atacamenhos e picunches'; NGR='Novo Reino de Granada (Espanha)'
+corta('1525-1532','PER ECU BOL CHL ARG COL PRY',None,NADA,[VPE,CHI]); corta('1533','ECU COL',None,NADA,[VPE]); corta('1534-1537','COL',None,NADA,[VPE])
+corta('1525-1532','PER ECU BOL CHL ARG COL',ohm('Inca Empire',1525).buffer(.01),'Império Inca')   # limite do OpenHistoricalMap
+corta('1533-1537','BOL',None,COLLAO,[VPE]); corta('1533-1540','CHL',None,DIC,[CHI,VPE]); corta('1533-1549','ARG',None,DIA,[VPE,CHI]); corta('1533-1536','PRY',None,'Tekohá (guaranis)',[VPE])
+corta('1541-1549','CHL',box(-76,-45,-69,-35.3),'Wallmapu (mapuches independentes)',[CHI])   # Concepción só é fundada em março de 1550
+corta('1533-1541','PER',None,NCA,[VPE]); corta('1534-1541','ECU',None,NCA,[VPE]); corta('1538-1541','BOL',None,NCA,[VPE]); corta('1538-1541','COL',None,NGR,[VPE]); corta('1544-1547','PER ECU BOL',None,'Peru (rebelião de Gonzalo Pizarro)',[VPE])
+# Colômbia: Santa Marta (1525) e Cartagena (1533), antes da conquista dos muíscas (1537-1538)
+SMA=NE['COL'].intersection(bola(-74.2,11.2,.25)); CTG=NE['COL'].intersection(box(-76,9.6,-74.7,11.05)); corta('1525-1541','COL',SMA,'Santa Marta (Espanha)'); corta('1533-1541','COL',CTG,'Cartagena (Espanha)')
 # Venezuela: Coro em 1527, os Welser de 1528 a 1546
-corta('1525-1526','VEN',None,NADA,[VEZ]); LVE=ohm('Little Venice',1530,'VEN').buffer(.01); corta('1527','VEN',LVE,'Coro (Espanha)',[VEZ]); corta('1528-1545','VEN',LVE,'Klein-Venedig (Welser)',[VEZ])
-corta('1527-1535','VEN',NE['VEN'].difference(LVE),NADA,[VEZ])
-corta('1525-1549','PAN',None,'Castela do Ouro (Espanha)',[VPE,'Nova Castela (Espanha)','Peru (rebelião de Gonzalo Pizarro)'])
+VWE='Província da Venezuela (concessão aos Welser, Espanha)'; LVE=ohm('Little Venice',1530,'VEN').buffer(.01); corta('1525-1526','VEN',None,NADA,[VEZ]); corta('1527-1545','VEN',NE['VEN'].difference(LVE),NADA,[VEZ]); corta('1527','VEN',LVE,'Província da Venezuela (Espanha)',[VEZ]); corta('1528-1545','VEN',LVE,VWE,[VEZ])
+corta('1525-1541','PAN',None,'Castela do Ouro (Espanha)',[VPE])
 corta(T,'USA',None,NADA,['Flórida (Espanha)',NVE])
 # Brasil: feitorias até 1531, as capitanias desde 1534, o governo-geral desde 1549
 EBR_='Estado do Brasil (Portugal)'; corta('1525-1531','BRA',None,NADA,[EBR_]); corta('1532-1533','BRA',NE['BRA'].difference(bola(-46.4,-23.95,.3)),NADA,[EBR_]); corta('1532-1533','BRA',None,'São Vicente (Portugal)',[EBR_]); corta('1534-1548','BRA',None,'Capitanias do Brasil (Portugal)',[EBR_])
+# --- o que ainda não existia: os Bầu de Tuyên Quang (1527), os naiaques de Madurai (1529, em 'india') e Johor (1528)
+corta('1525-1526','VNM',None,'Đại Việt (dinastia Lê)',['Senhores Bầu (Tuyên Quang)'])
+MLE='Sultanato de Malaca (corte exilada em Bintão e Kampar)'; ren('1525-1527','Sultanato de Johor-Riau',MLE); ren('1525-1527','Sultanato de Perak',MLE)
 exec(open('africa51.py').read())
 for y in ANOS:
     for a in D[y]:

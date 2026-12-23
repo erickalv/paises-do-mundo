@@ -1,0 +1,2 @@
+faltam [('Império do Mali', 1575, 1599)]
+sobram ['Principado de Grubenhagen', 'Cambrai (Francisco de Anjou e Balagny)']

@@ -1,0 +1,57 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Ducado da Masóvia|1525|1525|Janusz III|Duque|Janusz III of Masovia
+Hungria (João Zápolya)|1526|1539|João I Zápolya|Rei|John Zápolya
+Hungria (João Zápolya)|1540|1540|João Sigismundo Zápolya|Rei eleito|John Sigismund Zápolya
+Reino da Hungria Oriental (vassalo otomano)|1541|1549|João Sigismundo Zápolya|Rei eleito|John Sigismund Zápolya
+Ducado de Florença|1532|1536|Alexandre de Médici|Duque|Alessandro de' Medici, Duke of Florence
+Ducado de Florença|1537|1549|Cosme I de Médici|Duque|Cosimo I de' Medici, Grand Duke of Tuscany
+Marquesado de Mântua|1525|1529|Frederico II Gonzaga|Marquês|Federico II Gonzaga, Duke of Mantua
+Ducado de Gueldres|1525|1537|Carlos de Egmond|Duque|Charles, Duke of Guelders
+Ducado de Gueldres|1538|1542|Guilherme de Cleves|Duque|William, Duke of Jülich-Cleves-Berg
+Eleitorado da Saxônia (ramo ernestino)|1525|1531|João|Eleitor|John, Elector of Saxony
+Eleitorado da Saxônia (ramo ernestino)|1532|1546|João Frederico I|Eleitor|John Frederick I, Elector of Saxony
+Ducado da Saxônia (ramo albertino)|1525|1538|Jorge|Duque|George, Duke of Saxony
+Ducado da Saxônia (ramo albertino)|1539|1540|Henrique IV|Duque|Henry IV, Duke of Saxony
+Ducado da Saxônia (ramo albertino)|1541|1546|Maurício|Duque|Maurice, Elector of Saxony
+Landgraviato de Hesse|1525|1549|Filipe I|Landgrave|Philip I, Landgrave of Hesse
+Margraviato de Brandemburgo-Küstrin|1535|1549|João|Margrave|John, Margrave of Brandenburg-Küstrin
+Münster (anabatistas)|1534|1534|João de Leiden|Rei|John of Leiden
+Dinamarca (partido de Cristiano II)|1534|1535|Cristóvão de Oldemburgo|Regente|Christopher, Count of Oldenburg
+Livônia (Ordem Teutônica)|1525|1534|Wolter von Plettenberg|Mestre|Wolter von Plettenberg
+Arcebispado de Riga|1539|1549|Guilherme de Brandemburgo|Arcebispo|Wilhelm von Brandenburg
+Sultanato de Délhi (dinastia Lodi)|1525|1525|Ibrahim Lodi|Sultão|Ibrahim Khan Lodi
+Cabul (Babur)|1525|1525|Babur|Governante|Babur
+Cabul e Kandahar (mogóis, sob Kamran e Humayun)|1540|1544|Kamran Mirza|Governante|Kamran Mirza
+Império Suri|1540|1544|Sher Shah Suri|Imperador|Sher Shah Suri
+Império Suri|1545|1549|Islam Shah Suri|Imperador|Islam Shah Suri
+Bihar (Sher Khan)|1534|1537|Sher Khan|Governante|Sher Shah Suri
+Bihar e Bengala (Sher Khan)|1538|1539|Sher Khan|Governante|Sher Shah Suri
+Reino Koch (Kamata)|1525|1539|Biswa Singha|Rei|Biswa Singha
+Reino Koch (Kamata)|1540|1549|Nara Narayan|Rei|Nara Narayan
+Reino de Sitawaka|1525|1549|Mayadunne|Rei|Mayadunne of Sitawaka
+Reino de Toungoo|1525|1529|Mingyinyo|Rei|Mingyinyo
+Reino de Toungoo|1530|1538|Tabinshwehti|Rei|Tabinshwehti
+Reino de Toungoo (Birmânia)|1539|1549|Tabinshwehti|Rei|Tabinshwehti
+Reino de Hanthawaddy (Pegu)|1525|1525|Binnya Ran II|Rei|Binnya Ran II
+Reino de Hanthawaddy (Pegu)|1526|1538|Takayutpi|Rei|Takayutpi
+Đại Việt (dinastia Mạc)|1527|1528|Mạc Đăng Dung|Rei|Mạc Đăng Dung
+Etiópia (ocupação do Sultanato de Adal)|1531|1542|Ahmad ibn Ibrahim|Imame|Ahmad ibn Ibrahim al-Ghazi
+Imamato zaidita do Iêmen|1525|1546|Yahya Sharaf ad-Din|Imame|Al-Mutawakkil Yahya Sharaf ad-Din
+Imamato zaidita do Iêmen|1547|1549|al-Mutahhar|Imame|Al-Mutahhar
+Peru (rebelião de Gonzalo Pizarro)|1544|1547|Gonzalo Pizarro|Governador|Gonzalo Pizarro
+Reino Inca de Vilcabamba|1537|1543|Manco Inca|Inca|Manco Inca Yupanqui
+Reino Inca de Vilcabamba|1545|1549|Sayri Túpac|Inca|Sayri Túpac
+Reino Purépecha (Michoacán)|1525|1529|Tangáxuan II|Cazonci|Tangaxuan II
+Clã Ōuchi|1525|1527|Ōuchi Yoshioki|Daimiô|Ōuchi Yoshioki
+Clã Ōuchi|1529|1549|Ōuchi Yoshitaka|Daimiô|Ōuchi Yoshitaka
+Clã Amago|1525|1536|Amago Tsunehisa|Daimiô|Amago Tsunehisa
+Clã Amago|1541|1549|Amago Haruhisa|Daimiô|Amago Haruhisa
+Clã Imagawa|1536|1549|Imagawa Yoshimoto|Daimiô|Imagawa Yoshimoto
+Clã Asakura|1548|1549|Asakura Yoshikage|Daimiô|Asakura Yoshikage
+Clã Nagao (Echigo)|1548|1549|Nagao Kagetora (Uesugi Kenshin)|Daimiô|Uesugi Kenshin
+Clã Takeda|1525|1540|Takeda Nobutora|Daimiô|Takeda Nobutora
+Clã Takeda|1541|1549|Takeda Shingen|Daimiô|Takeda Shingen
+Clã Hōjō (Kantō)|1525|1540|Hōjō Ujitsuna|Daimiô|Hōjō Ujitsuna
+Clã Hōjō (Kantō)|1541|1549|Hōjō Ujiyasu|Daimiô|Hōjō Ujiyasu
+Clã Hosokawa|1531|1548|Hosokawa Harumoto|Daimiô|Hosokawa Harumoto
+Clã Miyoshi|1549|1549|Miyoshi Nagayoshi|Daimiô|Miyoshi Nagayoshi

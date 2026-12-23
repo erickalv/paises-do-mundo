@@ -3,7 +3,7 @@ nas que mudaram de mão em 1575-1599 e junta as regiões que só existem neste b
 import collections,pickle,cidade
 from shapely.geometry import Point
 Y0,Y1=1575,1599
-FORA={'liv','smuta','cauc','birm','sib','belg'}   # refeitas abaixo ou sem divisão neste período
+FORA={'liv','smuta','cauc','birm','sib','belg'}   # refeitas abaixo ou sem divisão neste período   # belg: agora em nomes49.py (PBF)
 base=[]
 for l in open('base1600.txt'):
     r,cc,f,t=l.rstrip('\n').split('|')

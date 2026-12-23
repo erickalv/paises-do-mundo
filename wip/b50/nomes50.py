@@ -94,10 +94,12 @@ AMB='Amboina (Portugal)'; corta('1550-1568','IDN',None,NADA,[AMB]); corta(T,'IDN
 FES='Filipinas (Espanha)'; corta('1550-1564','PHL',None,NADA,[FES]); corta('1565-1568','PHL',NE['PHL'].difference(bola(123.85,10.35,.45)),NADA,[FES]); corta('1569-1570','PHL',NE['PHL'].difference(bola(123.85,10.35,.45).union(box(121.8,10.4,123.2,12.0))),NADA,[FES])
 corta('1550-1556','MAC CHN',bola(113.55,22.16,.08),'Dinastia Ming',['Macau'])
 # --- Magrebe: Bugia espanhola até setembro de 1555; Trípoli dos Cavaleiros de São João até agosto de 1551; Goleta espanhola até agosto de 1574 ('tun' e 'saara', zonas50.py)
-corta('1550-1554','DZA',NE['DZA'].intersection(bola(5.07,36.75,.12)),'Bugia (Espanha)'); corta('1550','LBY',NE['LBY'].intersection(bola(13.18,32.85,.2)),'Trípoli (Cavaleiros de São João)')
+corta('1550-1554','DZA',NE['DZA'].intersection(bola(5.07,36.75,.12)),'Bugia (Espanha)'); corta('1550','LBY',None,'Tribos da Tripolitânia e da Cirenaica',['Tripolitânia otomana']); corta('1550','LBY',NE['LBY'].intersection(bola(13.18,32.85,.2)),'Trípoli (Cavaleiros de São João)')
 # --- Américas: Flórida espanhola desde setembro de 1565 (Forte Caroline, francês, em 1564); Rio de Janeiro desde 1565
 corta('1550-1564','USA',None,NADA,['Flórida (Espanha)']); corta('1564','USA',NE['USA'].intersection(bola(-81.5,30.38,.2)),'Forte Caroline (França)')
 EBR_='Estado do Brasil (Portugal)'; corta('1550-1564','BRA',adm('BRA','Rio de Janeiro').buffer(.01),NADA,[EBR_]); corta('1555-1559','BRA',NE['BRA'].intersection(bola(-43.15,-22.88,.22)),'França Antártica')
+# --- o que ainda não existia: a Sich de Zaporíjia (Khortytsia, 1552) e a dinastia Tsangpa (1565)
+corta('1550-1551','UKR',None,'Campos Selvagens (estepe)',['Sich de Zaporíjia (autônoma)']); ren('1550-1564','Tibete (dinastia Tsangpa)','Tibete (Rinpungpa)')
 exec(open('africa50.py').read())
 for y in ANOS:
     for a in D[y]:

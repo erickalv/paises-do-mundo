@@ -130,6 +130,34 @@ for f in list(F3):
             else: h.update(y1=min(b,h['y1']),g=g)
 assert not ESTENDE,ESTENDE
 assert vistos==set(DESDE),set(DESDE)-vistos
+# ---- Arquipélago malaio: a Companhia Holandesa só tem Amboina em 1605 e Banda em 1621; Ternate é vassala desde 1683, Manado tem forte desde 1658
+IOH_='Índias Orientais Holandesas'; BAS='Reinos e chefias do arquipélago malaio'; MOL='Sultanatos de Ternate e Tidore e seus tributários'
+from shapely.geometry import box as _bx
+MOLR=unary_union([_bx(119.6,-.12,125.5,2.2),_bx(126.8,-2.3,129.6,2.8),_bx(125.7,-4.1,131.4,-2.65),_bx(120.9,-1.9,123.7,-.5)])
+def posto(y):
+    """o que era de fato da Companhia dentro de MOLR no ano y"""
+    l=([_bx(127.85,-3.85,128.8,-3.47)] if y>=1605 else [])+([_bx(127.3,.72,127.42,.9)] if y>=1607 else [])+([bola(124.85,1.45,.25)] if y>=1658 else []); return unary_union(l) if l else Polygon()
+OUTRAS=[(1605,1620,_bx(129.6,-4.75,130.1,-4.4)),(1605,1811,_bx(107.4,-3.35,108.45,-2.4)),(1605,1899,_bx(100.55,-1.3,102.1,.16))]   # Banda, Belitung e Kuantan
+for n_,l_ in ((BAS,range(A,B1+1)),(MOL,range(A,B1+1))):
+    if n_ not in NM.values(): NM['n-'+re.sub('[^a-z]+','-',__import__('unicodedata').normalize('NFD',n_).encode('ascii','ignore').decode().lower())]=n_
+    US[n_]=set(l_)
+def reparte(L,cod,novo):
+    """troca a companhia pelos reinos onde ela ainda não mandava; cod(nome) = chave da forma"""
+    k=0
+    for f in list(L):
+        if not cod(f['e']) or f['y0']>1899 or f['g'].is_empty: continue
+        cortes=sorted({f['y0'],f['y1']+1}|{c for c in (1605,1607,1621,1658,1683,1812,1900) if f['y0']<c<=f['y1']}); g0=f['g'].buffer(0); vol=[]
+        for y0,y1 in zip(cortes,cortes[1:]):
+            y1-=1; m=g0.intersection(MOLR).difference(posto(y0)) if y0<=1682 else Polygon(); b=g0.difference(m)
+            if y0>=1605: b=g0.intersection(unary_union([q for p0,p1,q in OUTRAS if p0<=y0<=p1]+[Polygon()])).difference(m)
+            r=g0.difference(m).difference(b)
+            for n_,g in ((MOL,m),(BAS,b),(None,r)):
+                g=_p(g) if not g.is_empty else g
+                if g.area>1e-4: vol.append(dict(f,y0=y0,y1=y1,g=g,**({'e':novo(n_)} if n_ else {})))
+        L.remove(f); L+=vol; k+=1
+    print('reparte',k)
+_cv={n:k for k,n in NM.items()}
+reparte(F3,lambda e:NM.get(e)==IOH_,lambda n:_cv[n]); reparte(B,lambda e:e in E and E[e]['nomes'][-1][2]==IOH_,lambda n:'c-'+_cv[n][2:])
 E={k:dict(v) for k,v in E.items()}; de31={v['nomes'][-1][2]:k for k,v in E.items() if k[:2]=='c-'}
 # ---- territórios que tinham outro nome ou outro título no começo (um território, vários nomes)
 def antes(n,ult,nm,t):
@@ -145,6 +173,13 @@ def forma_(n,ult,t):
             if q and q[-1][2]==z[2] and q[-1][1]==z[0]-1: q[-1][1]=z[1]
             else: q.append(z)
     v['t']=q
+# nomes que valiam antes de o Estado de depois existir (datas nos artigos da Wikipedia de cada um)
+antes('Reinos azandes',1699,'Povos do Mbomu e do Uele (antes dos azandes)','Povos e chefias'); antes('Reino de Lagos',1629,'Eko (Lagos, sob o Benim)','Chefia tributária'); antes('Reino do Daomé',1599,'Chefias do planalto de Abomé','Chefias')
+antes('Reino Bemba',1699,'Chefias bembas e bisas','Chefias'); antes('Reino Lozi (Barotselândia)',1599,'Povos luianas (alto Zambeze)','Povos e chefias'); antes('Montes Nuba (Taqali e outros)',1749,'Povos dos montes Nuba','Povos e chefias')
+antes('Reino de Denkyira',1599,'Chefias de Denkyira (acãs)','Chefias'); antes('Estados axantis (vassalos de Denkyira)',1599,'Estados acãs do interior','Chefias'); antes('Shaigiya',1689,'Dar Shaigiya (sob os Funjes)','Território tributário')
+antes('Betsimisarakas, betsileos, sacalavas e outros (independentes)',1699,'Povos e chefias de Madagascar','Povos e chefias'); antes('Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)',1699,'Chefaturas ngunis','Chefias'); antes('Sultanato de Darfur',1602,'Reino Tunjur (Darfur)','Reino')
+antes('Timor Português',1701,'Reinos do leste de Timor e Flores (missões portuguesas)','Reinos'); antes('Emirado de Bani Khalid (Hasa e Qatif)',1668,'Costa do Cuaite (tribo Bani Khalid)','Território tribal'); antes('Tihama (xarifes de Abu Arish)',1799,'Tihama do norte (chefes locais)','Chefias')
+antes('Reino de Lombok (Mataram)',1739,'Lombok (reinos sasaques e balineses)','Reinos'); antes('Kham (rei de Beri e outros)',1599,'Kham (reinos locais)','Reinos'); antes('Namas e orlams',1779,'Namas','Chefaturas')
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):

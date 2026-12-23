@@ -40,6 +40,8 @@ SOF='Saboia (ocupação francesa)'; corta(T,'FRA',None,DSA,[SOF])
 SAL=lado(d3(DSA,1600,'ITA').intersection(box(6.85,44.2,7.95,45.0)),pt('s','7.49 44.64;7.39 44.65;7.28 44.68;7.36 44.47;7.4 44.56;7.19 44.58;7.07 44.59;6.99 44.47;7.72 44.85;7.48 44.6;7.2 44.5;7.15 44.69')+pt('d','7.66 44.65;7.72 44.55;7.54 44.39;7.48 44.52;7.33 44.73;7.37 44.78;7.68 44.77;7.6 44.76;7.5 44.78;7.3 44.32;7.33 44.89;7.68 44.91;7.43 44.42;7.8 44.7;7.62 44.98;7.02 44.8;7.23 44.82;6.95 44.3;7.85 44.8;7.83 44.95'),'s')
 corta('1575-1587','ITA',km('Saluzzo',SAL),'Marquesado de Saluzzo (França)',[DSA])
 PIC=[(1590,1597,[(-3.35,47.72,.08)],'Blavet (guarnição espanhola)'),(1594,1597,[(3.92,49.97,.06)],None),(1595,1597,[(2.34,50.16,.07),(3.24,50.0,.05)],None),(1596,1597,[(1.86,50.93,.12),(1.98,50.86,.06)],None)]
+# --- Artois, Cambrésis, Flandres e Hainaut do sul: do rei da Espanha, com os limites de 1600
+PBF=pol(f48(PBE,1600).buffer(1e-4).intersection(NE['FRA'])); corta(T,'FRA',km('Países Baixos Espanhóis na França',PBF),PBE,[RFE])
 for a,b,l,n in PIC: corta(f'{a}-{b}','FRA',NE['FRA'].intersection(unary_union([bola(*q) for q in l])),n or 'Praças da Picardia (ocupação espanhola)',[RFE,PBE])
 # --- Portugal: rei próprio até 1580; os Açores (menos São Miguel e Santa Maria) com António, prior do Crato, até julho de 1583
 PUI,CEP='Portugal (União Ibérica)','Ceuta (Portugal, União Ibérica)'; corta('1575-1579',quem(PUI),None,'Reino de Portugal',[PUI]); corta('1575-1579',quem(CEP),None,'Ceuta (Portugal)',[CEP])
@@ -54,7 +56,8 @@ corta('1575','DEU',None,'Condado de Hohenzollern',['Principado de Hohenzollern-H
 corta('1575-1582','DEU',d3(HKA,1650,'DEU').intersection(box(7.5,50.0,8.25,50.42)),'Landgraviato de Hesse-Rheinfels',[HKA,HDA])
 corta('1575-1595','DEU',None,'Ducado de Saxe-Coburgo-Eisenach',['Ducado de Saxe-Coburgo','Ducado de Saxe-Eisenach'])
 corta('1575-1583','DEU',d3('Principado de Calenberg (Hanôver)',1650,'DEU'),'Principado de Calenberg-Göttingen',[BWO])
-corta('1575-1595','DEU',d3(CEL,1650,'DEU').intersection(box(9.55,51.35,10.9,51.97)),'Principado de Grubenhagen',[BWO,CEL])
+GRB=lado(unary_union([g for n,g,_ in D[1575]['DEU'] if n==BWO]).intersection(box(9.6,51.5,10.75,52.0)),pt('g','9.87 51.82;9.86 51.79;10.25 51.73;10.34 51.65;10.34 51.81;10.43 51.71;10.5 51.62;10.13 51.77')+pt('o','10.0 51.71;9.93 51.53;10.43 51.92;10.18 51.89;10.02 51.87;9.65 51.89;9.63 51.65;9.75 51.98;10.62 51.8;10.26 51.51;10.65 51.5;9.86 51.94'),'g',50)
+corta('1575-1595','DEU',km('Grubenhagen',GRB),'Principado de Grubenhagen',[BWO])
 RHB='Rheinberg (guarnição espanhola)'; ECO='Eleitorado de Colônia'; corta('1575-1583','DEU',None,ECO,[RHB]); corta('1584-1589 1597','DEU',None,'Rheinberg (guarnição holandesa)',[RHB])
 corta('1585','DEU',bola(6.69,51.2,.07),'Praças de Colônia (guarnição holandesa)',[ECO]); corta('1587','DEU',bola(7.1,50.73,.06),'Praças de Colônia (guarnição holandesa)',[ECO])
 LIN='Condado de Lingen (Casa de Orange)'; corta('1575-1577 1580-1596','DEU',None,PBE,[LIN])

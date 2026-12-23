@@ -3,7 +3,7 @@ nas que mudaram de mão em 1550-1574 e junta as regiões que só existem neste b
 import collections,pickle,cidade
 from shapely.geometry import Point
 Y0,Y1=1550,1574
-FORA={'liv','cauc','birm','paba','jap','chich'}   # refeitas abaixo
+FORA={'liv','cauc','birm','paba','jap','chich','iem'}   # refeitas abaixo
 base=[]
 for l in open('base1575.txt'):
     r,cc,f,t=l.rstrip('\n').split('|')
@@ -258,6 +258,8 @@ cc 1550-1562, e 1563-1574: Durango@24.02,-104.67;Nombre de Dios@23.85,-104.24;La
 cc 1550-1561, e 1562-1574: San Felipe@21.48,-101.21
 cc 1550-1570, e 1571-1574: Celaya@20.52,-100.81;Jerez@22.65,-102.99;Colotlán@22.11,-103.27
 cc 1550-1574: Aguascalientes@21.88,-102.29;Jalpan@21.22,-99.47;León@21.12,-101.68;Saltillo@25.42,-101.0;San Luis Potosí@22.15,-100.98;Matehuala@23.65,-100.64;Cedral@23.81,-100.73;Río Verde@21.93,-99.99;Salinas@22.63,-101.71;Doctor Arroyo@23.67,-100.18;Tula@23.0,-99.72;Ciudad Victoria@23.74,-99.15;Linares@24.86,-99.57;Monterrey@25.67,-100.31;Monclova@26.9,-101.42;Torreón@25.54,-103.42;Parras@25.44,-102.18;Cuencamé@24.87,-103.7;Concepción del Oro Leste@24.6,-100.9;Ojuelos@21.87,-101.59;Villa de Reyes@21.8,-100.93;San Luis de la Paz@21.3,-100.52;Múzquiz@27.88,-101.52;Nuevo Laredo@27.48,-99.52;Reynosa@26.08,-98.28;San Fernando@24.85,-98.16;Soto la Marina@23.77,-98.21;Cuatrociénegas@26.98,-102.07;Ocampo@27.31,-102.4;Miquihuana@23.57,-99.77""")
+# Nepal: Gorkha só é tomada por Dravya Shah em 1559; antes, um dos Chaubisi
+tudo('nepal','go','1550-1558 cb')
 o=open('pontos50.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1550-1574 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

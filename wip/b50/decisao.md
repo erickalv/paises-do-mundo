@@ -28,7 +28,7 @@ Segunda parte do bloco 3.10 (1550–1599). Aqui cabem o fim da Confederação da
 - **Hungria:** cada praça pela data da queda (Timișoara e Szolnok em 1552, Fiľakovo em 1554, Szigetvár e Gyula em 1566). **Košice** do partido de Isabel e João Sigismundo até Fernando a retomar em 1551 (tomada por Zápolya em 1536). A **Transilvânia** com Fernando de Habsburgo de 1551 a 1555.
 
 ## África do Norte e Oriente Médio
-- **Túnis** com os haféssidas até 1568, otomana de 1569 a 1572, haféssida outra vez em 1573 e otomana desde 1574. **La Goleta** espanhola até 1573, **Mahdia** espanhola de 1550 a 1553, **Bugia** até 1554, **Trípoli** dos Cavaleiros de São João em 1550.
+- **Túnis** com os haféssidas até 1568, otomana de 1569 a 1572, haféssida outra vez em 1573 e otomana desde 1574. **La Goleta** espanhola até 1573, **Mahdia** espanhola de 1550 a 1553, **Bugia** até 1554, **Trípoli** dos Cavaleiros de São João em 1550. O resto da Líbia era das tribos até a conquista otomana de 1551.
 - **Tlemcen** saadiana em 1550, com o rei zianida vassalo de Argel até 1553.
 - **Iêmen:** al-Mutahhar com as montanhas em 1550–1551 e de 1567 a 1574; Saná só em 1567 e 1568.
 - **Massawa** otomana desde 1557.
