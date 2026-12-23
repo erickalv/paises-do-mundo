@@ -27,4 +27,4 @@ if os.path.exists(x):
     k='# ---- a divisão do mundo: só formas'; assert s.count(k)==1
     if X.strip(): s=s.replace(k,'# ==== acertos só deste bloco\n'+X.rstrip()+'\n'+k)
     open(e,'w').write(s)
-d=B+'documenta.py'; N=dict(zip('50 51 52 53 54 55 56 57'.split(),'3.10b 3.11a 3.11b 4.1a 4.1b 4.2a 4.2b 4.3a'.split())); s=open(d).read().replace('Bloco '+N[a],'Bloco '+N[b]); open(d,'w').write(s)
+d=B+'documenta.py'; N=dict(zip('50 51 52 53 54 55 56 57 58 59'.split(),'3.10b 3.11a 3.11b 4.1a 4.1b 4.2a 4.2b 4.3a 4.3b 4.4a'.split())); s=open(d).read().replace('Bloco '+N[a],'Bloco '+N[b]); open(d,'w').write(s)

@@ -4,8 +4,8 @@ set -e; N=$1; NV=$2; VL=$3; AN="$4"; AV="$5"; DEC=$6; W=/home/user/b$N; R=/home/
 (cd $W; bash publica.sh | tail -3); cp $W/README.md tools/formato2/bloco$NV/README.md; cp $W/decisao.md docs/decisoes/$DEC
 for m in $W/muda$N.txt $W/conf_fichas.py; do [ -f $m ] && cp $m tools/formato2/bloco$NV/; done
 rm -f tools/formato2/bloco$NV/cidades$((N-1)).py
-[ -f docs/bloco$VL/formas.json.gz ] && git rm -q docs/bloco$VL/formas.json.gz
-sed -i "s#docs/bloco$VL/formas.json.gz#docs/bloco$NV/formas.json.gz#g; s#Formas prontas ($VL–2026)#Formas prontas ($NV–2026)#g" tools/formato2/*/README.md
+[ -f docs/bloco$VL/formas.json.xz ] && git rm -q docs/bloco$VL/formas.json.xz
+sed -i "s#docs/bloco$VL/formas.json.xz#docs/bloco$NV/formas.json.xz#g; s#Formas prontas ($VL–2026)#Formas prontas ($NV–2026)#g" tools/formato2/*/README.md
 python3 - "$N" "$NV" "$VL" "$AN" "$AV" <<'P'
 import sys,json,re
 N,NV,VL,AN,AV=sys.argv[1:]; V=str(int(N)-1)

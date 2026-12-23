@@ -1,0 +1,24 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Grande Horda|1500|1501|Xeque Ahmed|Cã|Sheikh Ahmed
+Grão-Principado de Riazã|1500|1520|Ivan V|Grão-príncipe|Ivan V of Ryazan
+Ducado da Romanha (César Bórgia)|1500|1502|César Bórgia|Duque|Cesare Borgia
+Bolonha (Bentivoglio)|1500|1505|Giovanni II Bentivoglio|Senhor|Giovanni II Bentivoglio
+Senhorio de Pesaro (Sforza)|1503|1509|Giovanni Sforza|Senhor|Giovanni Sforza
+Urbino (governo dos Médici)|1516|1518|Lourenço II de Médici|Duque|Lorenzo de' Medici, Duke of Urbino
+Ducado da Baviera-Landshut|1500|1502|Jorge, o Rico|Duque|George, Duke of Bavaria
+Ducado da Baviera-Munique|1500|1504|Alberto IV|Duque|Albert IV, Duke of Bavaria
+Coração (Canato Xaibânida)|1507|1509|Muhammad Shaybani|Cã|Muhammad Shaybani
+Xaibânidas (Muhammad Shaybani)|1500|1500|Muhammad Shaybani|Cã|Muhammad Shaybani
+Samarcanda (Babur)|1500|1500|Babur|Príncipe timúrida|Babur
+Transoxiana (Babur)|1511|1511|Babur|Príncipe timúrida|Babur
+Cabul (Babur)|1504|1524|Babur|Padixá|Babur
+Kashgar e Khotan (Mirza Abu Bakr Dughlat)|1500|1513|Mirza Abu Bakr|Emir|Mirza Abu Bakr Dughlat
+Império Asteca|1500|1501|Ahuitzotl|Huey tlatoani|Ahuitzotl
+Império Asteca|1502|1519|Moctezuma II|Huey tlatoani|Moctezuma II
+Império Asteca|1520|1520|Cuauhtémoc|Huey tlatoani|Cuauhtémoc
+Império Inca|1500|1523|Huayna Capac|Sapa Inca|Huayna Capac
+Beilhique de Dulkadir|1500|1514|Bozkurt|Bei|Bozkurt of Dulkadir
+Reino de Gwalior (Tomar)|1500|1515|Man Singh Tomar|Rajá|Man Singh Tomar
+Sind (dinastia Samma)|1500|1507|Jam Nizamuddin II|Sultão|Jam Nizamuddin II
+Argel (Aruj e Hayreddin Barba-Ruiva)|1516|1517|Aruj|Sultão|Aruj Barbarossa
+Schleswig e Holstein (parte de Frederico)|1500|1522|Frederico|duque|Frederick I of Denmark

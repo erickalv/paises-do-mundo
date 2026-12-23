@@ -77,6 +77,7 @@ Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fonte
 - 3.11: 1500–1549, em duas partes: 3.11a 1525–1549 (Mohács e a guerra dos dois reis da Hungria, chegada dos mogóis à Índia e troca pelos Suri, queda do Império Inca, Adal na Etiópia, guerras de Francisco I e Carlos V) e 3.11b 1500–1524 (guerras da Itália, ascensão safávida, fim dos mamelucos, queda dos astecas, canatos uzbeques)
 
 **Etapa 4, 840–1499 (blocos de 50 anos; Idade Média é a mais difícil)**
+- Desde 23/dez/2026 a etapa vai em partes de 25 anos (4.1a 1475–1499, 4.1b 1450–1474 e assim por diante).
 - 4.1 a 4.13: 1450–1499, 1400–1449, 1350–1399, 1300–1349, 1250–1299, 1200–1249, 1150–1199, 1100–1149, 1050–1099, 1000–1049, 950–999, 900–949, 840–899
 - Reaproveita os lotes já publicados (Gales, Toulouse, Flandres, Sicília, Castela etc.) e os revisa dentro do bloco.
 
