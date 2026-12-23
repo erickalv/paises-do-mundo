@@ -1,0 +1,13 @@
+Principality of Sedan|1642|1651|sovereign
+Wesel|16[12]\d|167\d
+Rheinberg|16\d\d
+Principality of Correggio|163\d|16\d\d
+Orsoy|16\d\d
+Emmerich am Rhein|16\d\d
+Philipp Christoph von Sötern|163\d
+British Honduras|163\d
+Childir Eyalet|162\d|163\d
+Samtskhe-Saatabago|162\d|163\d
+Arguin|163\d
+Timbuktu Pashalik|1591|16\d\d
+Pashalik of Timbuktu|16\d\d

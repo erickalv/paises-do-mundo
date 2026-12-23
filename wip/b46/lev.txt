@@ -1,0 +1,375 @@
+APP
+  Abenakis 1600 1606 7
+  Achuar 1600 1633 34
+  Acádia (disputada; colônia escocesa de Port-Royal) 1629 1631 3
+  Acádia (micmacs; reivindicada pela França) 1607 1609 3
+  Akawaio/Akawayo 1600 1615 16
+  Alabama 1600 1606 7
+  Alsácia (Sacro Império) e Metz (França) 1600 1647 48
+  Angola (disputada; Luanda holandesa, Massangano portuguesa) 1641 1647 7
+  Aparai 1600 1649 50
+  Awaeté 1600 1615 16
+  Awaeté (assurinis do Xingu) 1600 1615 16
+  Awajún 1600 1633 34
+  Awá 1600 1611 12
+  Bahia (ocupação holandesa) 1624 1624 1
+  Bahrein (Reino de Ormuz, vassalo de Portugal) 1600 1601 2
+  Balkh (ocupação mogol) 1646 1646 1
+  Boêmia (revolta dos estamentos contra os Habsburgo) 1618 1618 1
+  Brasil Holandês 1634 1644 11
+  Bremen-Verden (ocupação sueca) 1645 1647 3
+  Butão (senhores locais rivais) 1600 1615 16
+  Bïde 1600 1615 16
+  Catalunha (disputada; revolta dos Segadores) 1640 1640 1
+  Catawba 1600 1606 7
+  Caçadores-coletores do Caribe 1600 1615 16
+  Ceilão Português 1600 1639 40
+  Chamicuro 1600 1633 34
+  Chapra 1600 1633 34
+  Chatot 1600 1606 7
+  Condado de Holstein-Schaumburg 1600 1639 40
+  Condado de Schaumburg (sucessão disputada) 1640 1646 7
+  Condado de Waldeck 1600 1624 25
+  Confederação Boêmia (Frederico V do Palatinado) 1619 1619 1
+  Conoy 1600 1606 7
+  Costa do Ouro (fortes holandeses e ingleses) 1642 1649 8
+  Costa do Ouro (fortes portugueses e holandeses) 1612 1630 19
+  Costa do Ouro (fortes portugueses) 1600 1611 12
+  Costa do Ouro (fortes portugueses, holandeses e ingleses) 1631 1641 11
+  Costa dos Mosquitos (misquitos) 1600 1629 30
+  Creta (disputada; invasão otomana) 1645 1647 3
+  Curaçao, Aruba e Bonaire (Espanha) 1600 1633 34
+  Cusabo 1600 1606 7
+  Czarado da Rússia (Tempo das Dificuldades; Moscou ocupada pela Polônia-Lituânia) 1610 1611 2
+  Czarado da Rússia (Tempo das Dificuldades; interregno) 1612 1612 1
+  Darfur (reino tunjur) 1600 1602 3
+  Decão ocidental (dividido entre Ahmadnagar, Bijapur e os mogóis) 1600 1635 36
+  Decão ocidental (dividido entre mogóis e Bijapur) 1636 1645 10
+  Delawares (lenapes) 1600 1613 14
+  Dinamarca-Noruega (Jutlândia ocupada pela Suécia) 1644 1644 1
+  Dinastia Ming 1600 1643 44
+  Dinastia Shun (Li Zicheng) 1644 1644 1
+  Ducado da Baviera 1600 1622 23
+  Ducado da Lorena 1600 1632 33
+  Ducado da Pomerânia 1625 1626 2
+  Ducado da Pomerânia (ocupação imperial) 1627 1629 3
+  Ducado da Prússia (feudo polonês) 1600 1617 18
+  Ducado de Mecklemburgo 1600 1620 21
+  Ducado de Mecklemburgo (Wallenstein) 1628 1630 3
+  Ducados da Pomerânia (Stettin e Wolgast) 1600 1624 25
+  Eleitorado de Brandemburgo 1600 1617 18
+  Erivã (disputada; cerco persa) 1603 1603 1
+  Escânia e Blekinge (disputadas; ocupação sueca, exceto Malmö e Kristianstad) 1644 1644 1
+  Essequibo (Holanda) 1616 1626 11
+  Estado do Maranhão (disputado; São Luís holandesa) 1641 1643 3
+  Estados akan 1600 1619 20
+  Formosa (holandesa no sudoeste; espanhola no norte) 1626 1641 16
+  França Equinocial (São Luís) 1612 1614 3
+  Grande Xi (Zhang Xianzhong) 1644 1646 3
+  Guajajara 1600 1611 12
+  Halland (ocupação sueca) 1644 1644 1
+  Hitchiti 1600 1606 7
+  Hubei (disputado) 1644 1649 6
+  Hunan (disputado) 1647 1649 2
+  Ikitu 1600 1633 34
+  Imamato de Omã (iarubidas; Mascate portuguesa) 1624 1649 26
+  Inglaterra (disputada; guerra civil entre realistas e parlamentares) 1642 1645 4
+  Irlanda (disputada; rebelião irlandesa de 1641) 1641 1641 1
+  Irlanda (dividida; dois terços com a Confederação de Kilkenny) 1642 1648 7
+  Iroqueses (haudenosaunee) 1600 1613 14
+  Iêmen (disputado; qasímidas contra os otomanos) 1629 1635 7
+  Iêmen (eialete otomano; revolta zaidita) 1600 1628 29
+  Japão (Tokugawa Ieyasu, depois de Sekigahara) 1600 1602 3
+  Java (Mataram, Banten e outros) 1600 1618 19
+  Jiangxi (disputado) 1645 1649 3
+  Jin Posterior 1616 1635 20
+  Ka'apor 1600 1611 12
+  Kacha Edze (Urarina) 1600 1633 34
+  Kalina/Kariña 1600 1649 50
+  Kandozi 1600 1633 34
+  Kanem (bilalas, vassalos de Bornu) 1600 1629 30
+  Kapanawa 1600 1633 34
+  Kichwa del Río Pastaza 1600 1633 34
+  Kichwa del Río Tigre 1600 1633 34
+  Knucati 1600 1606 7
+  Kokonor (Khoshut, Güshi Khan) 1637 1641 5
+  Kokonor (mongóis) 1600 1636 37
+  Krenyê 1600 1611 12
+  Lan Na (sob suserania de Ayutthaya) 1600 1613 14
+  Livônia (disputada; Riga sueca desde 1621) 1621 1624 4
+  Mahican 1600 1613 14
+  Maijuna 1600 1633 34
+  Malaca (Portugal) 1600 1640 41
+  Marrocos (dividido entre os saadianos, a zawiya de Dila e outros) 1627 1640 14
+  Marrocos (guerra civil saadiana; Fez e Marrakech rivais) 1603 1626 24
+  Matawai 1600 1649 50
+  Mebêngôkre (caiapós) 1600 1615 16
+  Ming do Sul (Hongguang) 1644 1644 1
+  Ming do Sul (Longwu) 1645 1645 1
+  Ming do Sul (Yongli) 1647 1649 3
+  Ming do Sul (Yongli; Shaowu em Cantão) 1646 1646 1
+  Molucas (Ternate, Tidore e outros) 1600 1609 10
+  Molucas (sede da VOC em Ambon; Ternate, Tidore e outros) 1610 1618 9
+  Mongóis do sul (disputado; conquista do Jin Posterior) 1634 1634 1
+  Muscogees (creeks) 1600 1606 7
+  Naniaho 1600 1606 7
+  Ninticoy 1600 1606 7
+  Nova França (ocupação inglesa) 1629 1631 3
+  Nova França (posto de Tadoussac) 1600 1607 8
+  Novgorod (ocupação sueca) 1611 1616 6
+  Nápoles (disputado; República Napolitana) 1647 1647 1
+  Oirates e Canato de Yarkent 1600 1633 34
+  Omã (nabânidas; costa portuguesa) 1600 1623 24
+  Panará 1600 1615 16
+  Pennacook 1600 1606 7
+  Pernambuco (disputado; Recife e Olinda holandesas) 1630 1633 4
+  Pocumtuk 1600 1606 7
+  Pomerânia (ocupação sueca) 1630 1647 18
+  Portugal (União Ibérica) 1600 1639 40
+  Povos aborígenes de Taiwan 1600 1623 24
+  Povos da Sibéria (evenques, iacutos, samoiedos e outros) 1600 1618 19
+  Principado da Transilvânia (disputado; controlado pelos Habsburgo) 1600 1604 5
+  Principado da Transilvânia (revolta de Bocskai) 1605 1605 1
+  Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden 1600 1644 45
+  Purehno 1600 1615 16
+  Reino da Escócia 1600 1649 50
+  Reino da Inglaterra 1600 1648 45
+  Reino da Irlanda 1603 1640 38
+  Reino da Irlanda (disputado; Guerra dos Nove Anos) 1600 1602 3
+  Reino de Mutapa 1600 1649 50
+  Reinos de Kartli e Kakheti (vassalos otomanos) 1600 1602 3
+  Reinos rajputes (disputados; Mewar resiste aos mogóis) 1600 1614 15
+  Rossilhão (disputado; invasão francesa) 1641 1641 1
+  Sapara 1600 1633 34
+  Selkups, kets e outros povos do Ob e do Tom 1600 1603 4
+  Shawi 1600 1633 34
+  Shipibo-Konibo 1600 1633 34
+  Shiwiar 1600 1633 34
+  Shiwilu 1600 1633 34
+  Shuar-Wampis 1600 1633 34
+  Siekopa’aiInte/Aido-Pãi (Secoya) 1600 1633 34
+  Sultanato Saadiano (Marrocos) 1600 1602 3
+  Sultanato de Ahmadnagar 1600 1635 36
+  Sultanato de Bidar 1600 1618 19
+  Sultanatos do Sul da Arábia 1600 1649 50
+  Susquehanna 1600 1613 14
+  São Cristóvão (Inglaterra) 1624 1624 1
+  São Cristóvão (dividida entre Inglaterra e França) 1625 1627 3
+  São Martinho (Espanha) 1633 1647 15
+  São Martinho (Holanda) 1631 1632 2
+  São Tomé e Príncipe (disputado; ocupação holandesa) 1641 1647 7
+  Tenetehara (Tembé) 1600 1615 16
+  Terra Nova (pesqueiros sazonais; reivindicada pela Inglaterra) 1600 1609 10
+  Tibete (Tsangpa) 1600 1641 42
+  Timucua 1600 1606 7
+  Tobago (colônia holandesa de Nova Walcheren) 1628 1636 9
+  Tribos jurchéns 1600 1615 16
+  Tribos mongóis 1600 1646 47
+  Trio/Wü tarëno 1600 1649 50
+  Tutelo 1600 1606 7
+  Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee) 1600 1646 47
+  Túnis (eialete otomano) 1600 1612 13
+  Ukarãngmã 1600 1615 16
+  Wappynger 1600 1606 7
+  Wayana 1600 1649 50
+  Yuan do Norte (mongóis do sul) 1600 1633 34
+  Zo’é 1600 1615 16
+  Íngria (ocupação sueca) 1612 1616 5
+  Đại Việt (dinastia Lê; senhores Trịnh no norte e Nguyễn no sul) 1600 1626 27
+SÓ DEPOIS
+  Acádia (França) falta em 1600 1631
+  Angola (Portugal) falta em 1641 1647
+  Anguila falta em 1600 1649
+  Antígua e Barbuda falta em 1600 1631
+  Bahamas falta em 1600 1647
+  Baluchistão (Império Safávida) falta em 1600 1637
+  Beilhique de Túnis falta em 1600 1612
+  Brandemburgo-Prússia falta em 1600 1617
+  Bremen-Verden (Suécia) falta em 1600 1647
+  Butão falta em 1600 1615
+  Canato Khoshut (Tibete) falta em 1600 1641
+  Canato Zungar falta em 1600 1635
+  Canato Zungar e Canato de Yarkent falta em 1600 1633
+  Canatos da Ásia Central falta em 1600 1649
+  Catalunha (França) falta em 1600 1640
+  Ceilão costeiro (dividido entre Portugal e Holanda) falta em 1600 1639
+  Chukotka (tchuktchis independentes) falta em 1600 1648
+  Colônias inglesas da América do Norte falta em 1600 1606
+  Commonwealth da Inglaterra falta em 1600 1648
+  Condado de Schaumburg-Lippe falta em 1600 1646
+  Condado de Waldeck e Pyrmont falta em 1600 1624
+  Costa do Ouro (fortes holandeses, ingleses e suecos) falta em 1600 1649
+  Creta (disputada; Cândia veneziana sitiada pelos otomanos) falta em 1600 1647
+  Curaçao (Holanda) falta em 1600 1633
+  Decão ocidental (dividido entre mogóis, Bijapur e Shivaji) falta em 1600 1645
+  Dinamarca-Noruega falta em 1644 1644
+  Ducado da Lorena (ocupação francesa) falta em 1600 1632
+  Ducado da Prússia (Brandemburgo; feudo polonês) falta em 1600 1617
+  Ducado de Mecklemburgo-Güstrow falta em 1600 1630
+  Ducado de Mecklemburgo-Schwerin falta em 1600 1630
+  Eleitorado da Baviera falta em 1600 1622
+  Essequibo e Berbice (Holanda) falta em 1600 1626
+  Estado do Maranhão (Portugal) falta em 1600 1643
+  Estados akan (Denkyira, Akwamu e outros) falta em 1600 1619
+  Formosa Holandesa falta em 1600 1641
+  Granada (França) falta em 1600 1649
+  Guadalupe falta em 1600 1634
+  Guangxi (disputado) falta em 1600 1649
+  Guiana Francesa falta em 1600 1642
+  Guizhou e Yunnan (Sun Kewang e Li Dingguo, ex-Grande Xi) falta em 1600 1646
+  Halland (arrendado à Suécia) falta em 1600 1644
+  Hetmanato Cossaco falta em 1600 1647
+  Hispaniola ocidental (bucaneiros; reivindicada pela Espanha) falta em 1600 1605
+  Ilha Bourbon (França; sem colonos) falta em 1600 1641
+  Ilha do Cabo Bretão (Acádia francesa) falta em 1600 1603
+  Imamato Zaidita do Iêmen (qasímidas) falta em 1600 1635
+  Imamato de Omã (iarubidas) falta em 1600 1649
+  Império Qing falta em 1600 1635
+  Irlanda (disputada; conquista cromwelliana) falta em 1600 1648
+  Japão (xogunato Tokugawa) falta em 1600 1602
+  Java (Mataram, Banten e outros; Batávia holandesa) falta em 1600 1618
+  Lan Na (vassalo da Birmânia) falta em 1600 1613
+  Malaca (Holanda) falta em 1600 1640
+  Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila) falta em 1600 1640
+  Martinica falta em 1600 1634
+  Maurício (Holanda) falta em 1600 1637
+  Montserrat falta em 1600 1631
+  Nova França (Canadá) falta em 1600 1631
+  Nova Holanda (Holanda) falta em 1600 1613
+  Nova Suécia falta em 1600 1637
+  Pernambuco (disputado; Recife holandês sitiado) falta em 1600 1644
+  Pomerânia Sueca falta em 1600 1647
+  Principado da Transilvânia (vassalo otomano) falta em 1600 1605
+  Reino Mosquito falta em 1600 1629
+  Reino da Escócia (parcialmente ocupado pela Inglaterra) falta em 1600 1649
+  Reino de Portugal falta em 1600 1639
+  Reinos de Kartli e Kakheti (vassalos da Pérsia) falta em 1600 1602
+  Rossilhão (ocupação francesa) falta em 1600 1641
+  Santa Lúcia (neutra; colonos franceses) falta em 1600 1649
+  Sichuan (disputado) falta em 1600 1646
+  Sultanato de Wadai falta em 1600 1634
+  Sultanatos do Sul da Arábia (expansão qasímida) falta em 1600 1649
+  Suriname (Inglaterra) falta em 1600 1649
+  São Bartolomeu (França) falta em 1600 1647
+  São Cristóvão (dividida entre Inglaterra e França) e Névis (Inglaterra) falta em 1600 1627
+  São Martinho falta em 1600 1647
+  São Tomé e Príncipe falta em 1641 1647
+  Terra Nova falta em 1600 1609
+  Tobago (caribes) falta em 1628 1636
+  Tortola (Holanda) falta em 1600 1647
+  Tâmil Nadu (dividido entre os nayaks de Madurai e Thanjavur, Bijapur e Golconda) falta em 1600 1646
+  Índias Ocidentais Inglesas falta em 1600 1626
+  Índias Orientais Holandesas falta em 1600 1618
+  Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn) falta em 1600 1626
+OHM por país: muda antes de 1650
+  ABW 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-
+  AFG 1608>1609: Mughal Empire-, Mughal Empire+ | 1633>1634: Dzungar Khanate+ | 1635>1636: Mughal Empire-, Mughal Empire+
+  AGO 1615>1616: Kingdom of Benguela- | 1616>1617: Portuguese Angola-, Portuguese Angola+ | 1624>1625: Kingdom of Loango- | 1629>1630: Kingdom of Matamba-
+  ALD 1610>1611: Kingdom of Sweden-, Swedish Empire+ | 1616>1617: Swedish Empire-, Swedish Empire+ | 1628>1629: Swedish Empire-, Swedish Empire+ | 1629>1630: Swedish Empire-, Swedish Empire+ | 1644>1645: Swedish Empire-, Swedish Empire+ | 1647>1648: Swedish Empire-, Swedish Empire+
+  ARE 1621>1622: Portuguese India-
+  ARG 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  ATG 1624>1625: Colony of Barbuda+ | 1631>1632: Colony of Antigua+
+  AUT 1647>1648: Holy Roman Empire+
+  BEL 1647>1648: Republic of the Seven United Netherlands-, Republic of the Seven United Netherlands+, Holy Roman Empire+
+  BGD 1608>1609: Mughal Empire-, Mughal Empire+ | 1635>1636: Mughal Empire-, Mughal Empire+
+  BLM 1647>1648: Company of the American Islands+ | 1648>1649: Company of the American Islands-, Company of the American Islands+
+  BLR 1628>1629: Poland-Lithuania-, Poland-Lithuania+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+
+  BLZ 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  BMU 1611>1612: Virgineola+ | 1614>1615: Virgineola-, Somers Isles+
+  BOL 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  BRA 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1611>1612: Equinoctial France+ | 1614>1615: Equinoctial France- | 1620>1621: Governorate General of Brazil-, Viceroyalty of New Spain-, Viceroyalty of New Spain+, State of Maranhão+, Brazil State+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1629>1630: State of Maranhão-, State of Maranhão+, Dutch Brazil+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  BRB 1624>1625: Barbados-, Colony of Barbados+
+  BRI 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  BTN 1615>1616: Bhutan+ | 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1641>1642: Great Ming-, Khoshut Khanate+
+  CAN 1602>1603: Colony of Canada-, Colony of Canada+ | 1603>1604: Colony of Canada-, Colony of Acadia+, Colony of Canada+ | 1609>1610: Beothuk-, Renews Colony+, Newfoundland Colony+ | 1622>1623: Renews Colony-, Newfoundland Colony-, Newfoundland Colony+ | 1636>1637: Newfoundland Colony-, Newfoundland Colony+ | 1648>1649: Wendat Confederacy-
+  CHE 1647>1648: Free State of the Three Leagues+, Swiss Confederacy+, Principality of Neuchâtel+, Republic of the Seven Tithings+, Holy Roman Empire+
+  CHL 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  CHN 1616>1617: Great Ming- | 1617>1618: Later Jin+, Great Ming+ | 1633>1634: Dzungar Khanate+ | 1635>1636: Later Jin-, Qing+ | 1641>1642: Khoshut Khanate+ | 1643>1644: Qing-, Great Ming-, Qing+
+  COD 1623>1624: Mwene Muji-, Okanga- | 1624>1625: Kingdom of Loango-, Kingdom of Vungu-, Kingdom of Lunda+, Kuba+
+  COG 1624>1625: Kingdom of Loango-
+  COL 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1629>1630: Providence Island Colony+ | 1640>1641: Providence Island Colony- | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  CRI 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  CUB 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  CUW 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-
+  CZE 1647>1648: Holy Roman Empire+
+  DEU 1629>1630: Swedish Empire+ | 1644>1645: Denmark–Norway-, Swedish Empire-, Swedish Empire+, Denmark–Norway+ | 1647>1648: Swedish Empire-, Holy Roman Empire+
+  DMA 1631>1632: Dominica+
+  DNK 1644>1645: Denmark–Norway-, Denmark–Norway+
+  DOM 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  ECU 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  ESP 1602>1603: Saadi Sultanate-, Saadi Sultanate+ | 1626>1627: Saadi Sultanate-, Saadi Sultanate+
+  EST 1610>1611: Kingdom of Sweden-, Swedish Empire+ | 1616>1617: Swedish Empire-, Swedish Empire+ | 1628>1629: Swedish Empire-, Poland-Lithuania-, Swedish Empire+ | 1629>1630: Swedish Empire-, Swedish Empire+ | 1644>1645: Denmark–Norway-, Swedish Empire-, Swedish Empire+ | 1647>1648: Swedish Empire-, Swedish Empire+
+  FIN 1610>1611: Kingdom of Sweden-, Swedish Empire+ | 1616>1617: Swedish Empire-, Tsardom of Russia-, Swedish Empire+ | 1628>1629: Swedish Empire-, Swedish Empire+ | 1629>1630: Swedish Empire-, Swedish Empire+ | 1644>1645: Swedish Empire-, Swedish Empire+ | 1647>1648: Swedish Empire-, Swedish Empire+
+  FRA 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Guadalupe-, Viceroyalty of New Spain+ | 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Company of the American Islands+ | 1641>1642: Isle Bourbon+ | 1642>1643: Viceroyalty of Peru-, Colony of French Guiana+ | 1647>1648: Company of the American Islands-, Kingdom of France+, Holy Roman Empire+, Republic of Genoa+, Company of the American Islands+ | 1648>1649: Company of the American Islands-, Company of the American Islands+
+  FRO 1644>1645: Denmark–Norway-, Denmark–Norway+
+  GAB 1624>1625: Kingdom of Loango-
+  GBR 1640>1641: Kingdom of Ireland- | 1641>1642: Irish Catholic Confederation+ | 1648>1649: Kingdom of England-, Commonwealth+
+  GNQ 1640>1641: Portuguese São Tomé and Príncipe-, Portuguese São Tomé and Príncipe+ | 1647>1648: Portuguese São Tomé and Príncipe-, Portuguese São Tomé and Príncipe+
+  GRD 1648>1649: Colony of Grenada+
+  GTM 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  GUY 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+, Kolonie Nova Zeelandia+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1626>1627: Viceroyalty of Peru-, Kolonie Berbice+, Viceroyalty of Peru+ | 1629>1630: Kolonie Nova Zeelandia-, Kolonie Essequebo+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  HKG 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1643>1644: Great Ming-, Qing+
+  HND 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, British Bay Islands+, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  HRV 1647>1648: Holy Roman Empire+
+  HTI 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  IDN 1604>1605: Portuguese East Indies-, Portuguese East Indies+ | 1605>1606: Portuguese East Indies-, Viceroyalty of New Spain+, Portuguese East Indies+ | 1612>1613: Portuguese East Indies-, Portuguese East Indies+ | 1620>1621: Portuguese East Indies-, Viceroyalty of New Spain-, Viceroyalty of New Spain+, Portuguese East Indies+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1632>1633: Sultanate of Banjar-, Sultanate of Banjar+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1640>1641: Portuguese East Indies-, Portuguese East Indies+ | 1645>1646: Portuguese East Indies-, Portuguese East Indies+
+  IND 1600>1601: Kandesh Sultanate- | 1608>1609: Mughal Empire-, Mughal Empire+ | 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1618>1619: Bidar Sultanate- | 1619>1620: Sultanate of Bijapur-, Sultanate of Bijapur+ | 1621>1622: Portuguese India-, Portuguese India+ | 1633>1634: Dzungar Khanate+ | 1635>1636: Mughal Empire-, Ahmadnagar Sultanate-, Mughal Empire+ | 1638>1639: Company Raj+ | 1640>1641: Portuguese India-, Portuguese India+ | 1641>1642: Khoshut Khanate+ | 1643>1644: Great Ming- | 1645>1646: Vijayanagara Empire-
+  IRL 1602>1603: Kingdom of Leinster- | 1640>1641: Kingdom of Ireland- | 1641>1642: Irish Catholic Confederation+
+  IRN 1621>1622: Portuguese India-
+  ISL 1644>1645: Denmark–Norway-, Denmark–Norway+
+  ITA 1620>1621: Duchy of Guastalla+ | 1646>1647: Neapolitan Republic (1647–1648)+ | 1647>1648: Neapolitan Republic (1647–1648)-, Republic of Lucca+, Principality of Piombino+, Duchy of Mirandola+, Duchy of Massa and Carrara+, Free State of the Three Leagues+, Grand Duchy of Tuscany+, Duchy of Mantua+, Duchy of Modena and Reggio+, Duchy of Parma and Piacenza+, Republic of Genoa+, Kingdom of France+, Holy Roman Empire+
+  JPN 1610>1611: Ryukyu Kingdom- | 1611>1612: Ryukyu Kingdom+
+  KAS 1608>1609: Mughal Empire-, Mughal Empire+ | 1633>1634: Mughal Empire-, Dzungar Khanate+
+  KAZ 1616>1617: Tsardom of Russia-, Tsardom of Russia+ | 1633>1634: Nogai Horde-, Dzungar Khanate+ | 1639>1640: Tsardom of Russia-, Tsardom of Russia+
+  KGZ 1633>1634: Dzungar Khanate+
+  KNA 1622>1623: Colony of Saint Christopher+ | 1627>1628: Colony of Nevis+ | 1628>1629: Colony of Saint Christopher-, San Jorge+ | 1629>1630: San Jorge-, Colony of Saint Christopher+
+  LAO 1613>1614: Ayutthaya Kingdom- | 1627>1628: Mueang Chiang Mai+ | 1631>1632: Mueang Chiang Mai- | 1643>1644: Qing+
+  LIE 1647>1648: Holy Roman Empire+
+  LTU 1628>1629: Poland-Lithuania-, Poland-Lithuania+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+
+  LUX 1647>1648: Holy Roman Empire+
+  LVA 1628>1629: Poland-Lithuania-, Swedish Empire+, Poland-Lithuania+ | 1629>1630: Swedish Empire-, Swedish Empire+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+ | 1644>1645: Swedish Empire-, Swedish Empire+ | 1647>1648: Swedish Empire-, Swedish Empire+
+  MAC 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1643>1644: Great Ming-, Qing+
+  MAF 1634>1635: Company of the American Islands+ | 1647>1648: Company of the American Islands-, Company of the American Islands+ | 1648>1649: Company of the American Islands-, Company of the American Islands+
+  MAR 1602>1603: Saadi Sultanate-, Saadi Sultanate+ | 1626>1627: Saadi Sultanate-, Saadi Sultanate+
+  MDA 1628>1629: Poland-Lithuania-, Poland-Lithuania+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+
+  MEX 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  MMR 1613>1614: Ayutthaya Kingdom-, Ayutthaya Kingdom+ | 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1643>1644: Great Ming-, Qing+
+  MNG 1643>1644: Qing+
+  MRT 1632>1633: Portuguese Arguin-
+  MUS 1637>1638: Dutch Mauritius+
+  MYS 1621>1622: Portuguese India-, Portuguese India+ | 1632>1633: Sultanate of Banjar- | 1640>1641: Portuguese India-
+  NIC 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  NLD 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain- | 1647>1648: Republic of the Seven United Netherlands-, Republic of the Seven United Netherlands+, Holy Roman Empire+
+  NOR 1644>1645: Denmark–Norway-, Denmark–Norway+
+  NPL 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1643>1644: Great Ming-
+  OMN 1621>1622: Portuguese India-
+  PAK 1608>1609: Mughal Empire-, Mughal Empire+ | 1633>1634: Dzungar Khanate+ | 1635>1636: Mughal Empire-, Mughal Empire+
+  PAN 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  PER 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  PHL 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1615>1616: Sultanate of Maguindanao-, Sultanate of Maguindanao+, Confederate States of Lanao+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1645>1646: Spanish Philippines-, Captaincy General of the Philippines+
+  POL 1628>1629: Poland-Lithuania-, Poland-Lithuania+ | 1629>1630: Swedish Empire+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+ | 1644>1645: Swedish Empire-, Swedish Empire+ | 1647>1648: Swedish Empire-, Holy Roman Empire+
+  PRI 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  PRK 1617>1618: Later Jin+ | 1635>1636: Later Jin-, Qing+ | 1643>1644: Qing-
+  PRY 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  RUS 1616>1617: Tsardom of Russia-, Swedish Empire+, Tsardom of Russia+ | 1617>1618: Later Jin+ | 1628>1629: Swedish Empire-, Poland-Lithuania-, Swedish Empire+, Poland-Lithuania+ | 1629>1630: Swedish Empire-, Swedish Empire+ | 1633>1634: Nogai Horde-, Dzungar Khanate+ | 1635>1636: Later Jin-, Qing+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+ | 1639>1640: Tsardom of Russia-, Tsardom of Russia+ | 1643>1644: Qing-, Qing+ | 1644>1645: Swedish Empire-, Swedish Empire+ | 1647>1648: Swedish Empire-, Swedish Empire+
+  SLV 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  SPI 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  SPM 1609>1610: Beothuk-, Colony of Canada+
+  STP 1640>1641: Portuguese São Tomé and Príncipe-, Portuguese São Tomé and Príncipe+, Dutch occupation of São Tomé+ | 1647>1648: Portuguese São Tomé and Príncipe-, Dutch occupation of São Tomé-, Portuguese São Tomé and Príncipe+
+  SUR 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  SVK 1628>1629: Poland-Lithuania-, Poland-Lithuania+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+
+  SVN 1647>1648: Holy Roman Empire+
+  SWE 1610>1611: Kingdom of Sweden-, Swedish Empire+ | 1616>1617: Swedish Empire-, Swedish Empire+ | 1628>1629: Swedish Empire-, Swedish Empire+ | 1629>1630: Swedish Empire-, Swedish Empire+ | 1644>1645: Denmark–Norway-, Swedish Empire-, Swedish Empire+, Denmark–Norway+ | 1647>1648: Swedish Empire-, Swedish Empire+
+  SXM 1634>1635: Company of the American Islands+ | 1647>1648: Company of the American Islands-, Company of the American Islands+ | 1648>1649: Company of the American Islands-, Company of the American Islands+
+  THA 1613>1614: Ayutthaya Kingdom-, Ayutthaya Kingdom+ | 1627>1628: Mueang Chiang Mai+ | 1631>1632: Mueang Chiang Mai-
+  TJK 1633>1634: Dzungar Khanate+
+  TLS 1604>1605: Portuguese East Indies-, Portuguese East Indies+ | 1605>1606: Portuguese East Indies-, Portuguese East Indies+ | 1612>1613: Portuguese East Indies-, Portuguese East Indies+ | 1620>1621: Portuguese East Indies-, Portuguese East Indies+ | 1640>1641: Portuguese East Indies-, Portuguese East Indies+ | 1645>1646: Portuguese East Indies-, Portuguese East Indies+
+  TWN 1616>1617: Great Ming- | 1617>1618: Great Ming+ | 1625>1626: Spanish Formosa+ | 1641>1642: Spanish Formosa- | 1643>1644: Great Ming-, Qing+
+  UKR 1616>1617: Tsardom of Russia-, Tsardom of Russia+ | 1628>1629: Poland-Lithuania-, Poland-Lithuania+ | 1636>1637: Poland-Lithuania-, Poland-Lithuania+ | 1639>1640: Tsardom of Russia-, Tsardom of Russia+
+  URY 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  USA 1602>1603: Colony of Canada+, New France+ | 1603>1604: Colony of Canada-, New France-, Colony of Acadia+, Colony of Canada+ | 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1606>1607: Province of Virginia+ | 1608>1609: Province of Virginia- | 1609>1610: Province of Virginia+ | 1619>1620: Plymouth Colony+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1621>1622: Province of Maine+ | 1623>1624: Province of Virginia-, Colony of Virginia+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1627>1628: Massachusetts Bay Colony+ | 1628>1629: Province of Maine-, New Hampshire Colony+, Province of Carolana+, Province of Maine+ | 1629>1630: New Netherland+ | 1631>1632: Colony of Virginia-, Province of Maryland+, Colony of Virginia+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Vicero
+  USG 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+
+  VCT 1626>1627: St Vincent and the Grenadines Territory+
+  VEN 1605>1606: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1620>1621: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1625>1626: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1626>1627: Viceroyalty of Peru-, Viceroyalty of Peru+ | 1633>1634: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1634>1635: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1637>1638: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1639>1640: Viceroyalty of New Spain-, Viceroyalty of New Spain+ | 1642>1643: Viceroyalty of Peru-, Viceroyalty of Peru+
+  VGB 1647>1648: Virgin Islands Colony+
+  VNM 1643>1644: Qing+

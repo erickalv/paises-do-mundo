@@ -1,0 +1,72 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Arcebispado de Magdeburgo (administrador saxão)|1638|1649|Augusto da Saxônia-Weissenfels|Administrador|Augustus, Duke of Saxe-Weissenfels
+Brasil Holandês|1637|1643|João Maurício de Nassau-Siegen|Governador|John Maurice, Prince of Nassau-Siegen
+Cao Bằng (dinastia Mạc)|1635|1637|Mạc Kính Khoan|Imperador|Mạc Kính Khoan
+Cao Bằng (dinastia Mạc)|1638|1649|Mạc Kính Vũ|Imperador|Mạc Kính Vũ
+Cochinchina (senhores Nguyễn)|1635|1647|Nguyễn Phúc Lan|Senhor|Nguyễn Phúc Lan
+Cochinchina (senhores Nguyễn)|1648|1649|Nguyễn Phúc Tần|Senhor|Nguyễn Phúc Tần
+Condado de Hanau|1642|1649|Frederico Casimiro|Conde|Friedrich Casimir, Count of Hanau-Lichtenberg
+Condado de Lingen (Casa de Orange)|1635|1646|Frederico Henrique de Orange|Conde|Frederick Henry, Prince of Orange
+Condado de Lingen (Casa de Orange)|1647|1649|Guilherme II de Orange|Conde|William II, Prince of Orange
+Condado de Moers (Casa de Orange)|1635|1646|Frederico Henrique de Orange|Conde|Frederick Henry, Prince of Orange
+Condado de Moers (Casa de Orange)|1647|1649|Guilherme II de Orange|Conde|William II, Prince of Orange
+Ducado da Prússia (Brandemburgo, feudo polonês)|1635|1639|Jorge Guilherme de Brandemburgo|Duque|George William, Elector of Brandenburg
+Ducado da Prússia (Brandemburgo, feudo polonês)|1640|1649|Frederico Guilherme de Brandemburgo|Duque|Frederick William, Elector of Brandenburg
+Ducado de Guastalla|1635|1649|Ferrante III Gonzaga|Duque|Ferrante III Gonzaga, Duke of Guastalla
+Ducado de Holstein-Gottorp|1635|1649|Frederico III|Duque|Frederick III, Duke of Holstein-Gottorp
+Ducado de Massa e Carrara|1635|1649|Carlos I Cybo-Malaspina|Príncipe|Carlo I Cybo-Malaspina
+Ducado de Mecklemburgo-Güstrow|1635|1635|João Alberto II|Duque|John Albert II, Duke of Mecklenburg
+Ducado de Mecklemburgo-Güstrow|1636|1649|Gustavo Adolfo|Duque|Gustav Adolph, Duke of Mecklenburg-Güstrow
+Ducado de Saxe-Altemburgo|1635|1638|João Filipe|Duque|Johann Philipp, Duke of Saxe-Altenburg
+Ducado de Saxe-Altemburgo|1639|1649|Frederico Guilherme II|Duque|Frederick William II, Duke of Saxe-Altenburg
+Ducado de Saxe-Coburgo-Eisenach|1635|1637|João Ernesto|Duque|John Ernest, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenach|1640|1643|Alberto IV|Duque|Albert IV, Duke of Saxe-Eisenach
+Ducado de Saxe-Gota|1640|1649|Ernesto I, o Piedoso|Duque|Ernest I, Duke of Saxe-Gotha
+Ducado de Saxe-Weimar|1635|1649|Guilherme|Duque|William, Duke of Saxe-Weimar
+Ducado do Palatinado-Sulzbach|1635|1649|Cristiano Augusto|Duque|Christian Augustus, Count Palatine of Sulzbach
+Ducado do Palatinado-Zweibrücken|1635|1649|Frederico|Duque|Frederick, Count Palatine of Zweibrücken
+Eleitorado de Colônia|1635|1649|Fernando da Baviera|Arcebispo-eleitor|Ferdinand of Bavaria (bishop)
+Eleitorado de Mogúncia|1635|1646|Anselmo Casimiro Wambolt de Umstadt|Arcebispo-eleitor|Anselm Casimir Wambold von Umstadt
+Eleitorado de Mogúncia|1647|1649|João Filipe de Schönborn|Arcebispo-eleitor|Johann Philipp von Schönborn
+Eleitorado do Palatinado|1649|1649|Carlos I Luís|Eleitor|Charles I Louis, Elector Palatine
+Hetmanato Cossaco|1648|1649|Bohdan Khmelnytsky|Hetman|Bohdan Khmelnytsky
+Margraviato de Baden-Baden|1635|1649|Guilherme|Margrave|William, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1648|1649|Frederico V|Margrave|Frederick V, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1639|1649|Alberto II|Margrave|Albert II, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1635|1649|Cristiano|Margrave|Christian, Margrave of Brandenburg-Bayreuth
+Marrocos (dinastia saadiana)|1635|1635|Al-Walid|Sultão|Al Walid ben Zidan
+Marrocos (dinastia saadiana)|1636|1649|Muhammad al-Shaykh al-Saghir|Sultão|Mohammed esh-Sheikh es-Seghir
+Novos Países Baixos (Holanda)|1635|1637|Wouter van Twiller|Diretor-geral|Wouter van Twiller
+Novos Países Baixos (Holanda)|1638|1646|Willem Kieft|Diretor-geral|Willem Kieft
+Novos Países Baixos (Holanda)|1647|1649|Peter Stuyvesant|Diretor-geral|Peter Stuyvesant
+Ordem Teutônica|1635|1640|João Gaspar de Stadion|Grão-mestre|Johann Kaspar von Stadion
+Ordem Teutônica|1641|1649|Leopoldo Guilherme da Áustria|Grão-mestre|Archduke Leopold Wilhelm of Austria
+Principado de Anhalt-Bernburg|1635|1649|Cristiano II|Príncipe|Christian II, Prince of Anhalt-Bernburg
+Principado de Anhalt-Köthen|1635|1649|Luís I|Príncipe|Louis I, Prince of Anhalt-Köthen
+Principado de Calenberg (Hanôver)|1635|1640|Jorge|Duque|George, Duke of Brunswick-Lüneburg
+Principado de Calenberg (Hanôver)|1641|1647|Cristiano Luís|Duque|Christian Louis, Duke of Brunswick-Lüneburg
+Principado de Calenberg (Hanôver)|1648|1649|Jorge Guilherme|Duque|George William, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1635|1635|Augusto, o Velho|Duque|Augustus the Elder, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1636|1647|Frederico IV|Duque|Frederick IV, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1648|1649|Cristiano Luís|Duque|Christian Louis, Duke of Brunswick-Lüneburg
+Principado de Hohenzollern-Sigmaringen|1635|1637|João|Príncipe|Johann, Prince of Hohenzollern-Sigmaringen
+Principado de Hohenzollern-Sigmaringen|1638|1649|Meinrado I|Príncipe|Meinrad I, Prince of Hohenzollern-Sigmaringen
+Principado de Montbéliard|1635|1649|Leopoldo Frederico|Príncipe|Leopold Frederick, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel|1635|1649|Henrique II de Orléans-Longueville|Príncipe|Henri II d'Orléans, Duke of Longueville
+Principado-Bispado de Bamberg|1635|1641|Francisco de Hatzfeld|Príncipe-bispo|Franz von Hatzfeld
+Principado-Bispado de Bamberg|1642|1649|Melchior Otto Voit de Salzburg|Príncipe-bispo|Melchior Otto von Voit von Salzburg
+Principado-Bispado de Würzburg|1635|1641|Francisco de Hatzfeld|Príncipe-bispo|Franz von Hatzfeld
+Principado-Bispado de Würzburg|1642|1649|João Filipe de Schönborn|Príncipe-bispo|Johann Philipp von Schönborn
+Principado-Bispado de Estrasburgo|1635|1649|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Münster|1635|1649|Fernando da Baviera|Príncipe-bispo|Ferdinand of Bavaria (bishop)
+Principado-Bispado de Passau|1635|1649|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Reino de Tungning (Taiwan)|1647|1649|Zheng Chenggong (Koxinga)|Chefe|Koxinga
+Reino Maratha|1646|1649|Shivaji|Chefe (rei desde junho de 1674)|Shivaji
+Reino de Thanjavur (naiaques)|1635|1649|Vijayaraghava Nayak|Rei|Vijaya Raghava Nayak
+Sultanato de Ahmadnagar (Shahaji)|1635|1635|Murtaza Nizam Shah III|Sultão|Murtaza Nizam Shah III
+Sultanato de Mataram|1635|1644|Sultão Agung|Sultão|Sultan Agung of Mataram
+Sultanato de Mataram|1646|1649|Amangkurat I|Susuhunan|Amangkurat I
+Tafilete (alauitas)|1636|1649|Muhammad ibn Sharif|Sultão|Muhammad ibn Sharif
+Tibete (dinastia Tsangpa)|1635|1641|Karma Tenkyong|Rei|Karma Tenkyong
+Zhoushan (príncipe de Lu, Ming do Sul)|1649|1649|Zhu Yihai|Príncipe de Lu (regente)|Zhu Yihai
+Đại Việt (dinastia Lê, senhores Trịnh)|1635|1649|Trịnh Tráng|Senhor (governante de fato)|Trịnh Tráng

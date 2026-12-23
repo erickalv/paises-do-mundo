@@ -1,0 +1,921 @@
+Abadia Principesca de Kempten <- Eleitorado da Baviera: 15 anos 1635-1649 max 1082
+Abadia Principesca de Stavelot-Malmedy <- Países Baixos Espanhóis: 15 anos 1635-1649 max 79
+Abadia de São Brás <- fora: 15 anos 1635-1649 max 417
+Abissínia <- Sultanato Funje: 15 anos 1635-1649 max 960
+Abissínia <- fora: 15 anos 1635-1649 max 865
+Acádia (França) <- Colônias inglesas da América do Norte: 15 anos 1635-1649 max 14257
+Acádia (França) <- Nova França (Canadá): 15 anos 1635-1649 max 4985
+Acádia (França) <- fora: 15 anos 1635-1649 max 13959
+Ainus <- Japão (xogunato Tokugawa): 15 anos 1635-1649 max 2186
+Ainus <- fora: 15 anos 1635-1649 max 2342
+Alsácia (ocupação francesa) <- Antiga Confederação Suíça: 13 anos 1635-1647 max 84
+Alsácia (ocupação francesa) <- Franco-Condado (Espanha): 6 anos 1635-1640 max 501
+Alsácia (ocupação francesa) <- Reino da França: 7 anos 1641-1647 max 501
+Alsácia (ocupação francesa) <- fora: 13 anos 1635-1647 max 7748
+Altai (povos turcos e mongóis) <- Czarado da Rússia: 15 anos 1635-1649 max 2930
+Antiga Confederação Suíça <- Brandemburgo-Prússia: 15 anos 1635-1649 max 250
+Arapaho <- Shoshones: 15 anos 1635-1649 max 644
+Arcebispado de Magdeburgo (administrador saxão) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 4557
+Arcebispado de Magdeburgo (administrador saxão) <- Eleitorado da Saxônia: 15 anos 1635-1649 max 77
+Arcebispado de Magdeburgo (administrador saxão) <- fora: 15 anos 1635-1649 max 383
+Avinhão e Condado Venaissino (Estados Papais) <- Reino da França: 15 anos 1635-1649 max 1513
+Azov (cossacos do Don) <- fora: 5 anos 1637-1641 max 2024
+Baden-Durlach (dado a Baden-Baden pelo imperador) <- fora: 13 anos 1635-1647 max 1235
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato Cazaque: 15 anos 1635-1649 max 165206
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato de Bukhara: 15 anos 1635-1649 max 90
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 15 anos 1635-1649 max 39999
+Baltistão (maqpons de Skardu) <- Império Mogol: 15 anos 1635-1649 max 47462
+Baltistão (maqpons de Skardu) <- Reino de Ladakh (dinastia Namgyal): 15 anos 1635-1649 max 1118
+Barasano/Panenoá <- Juhup-Yuju/Yuhupdëh: 15 anos 1635-1649 max 124
+Barasano/Panenoá <- Miranha: 15 anos 1635-1649 max 124
+Barasano/Panenoá <- Tanimuka: 15 anos 1635-1649 max 124
+Beilhique de Túnis <- fora: 15 anos 1635-1649 max 610
+Benfeld (guarnição sueca) <- fora: 13 anos 1635-1647 max 82
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 15 anos 1635-1649 max 525855
+Bora <- Muina Murui / Murui-Muinanɨ: 15 anos 1635-1649 max 372
+Brandemburgo-Prússia <- Ducado de Mecklemburgo-Güstrow: 15 anos 1635-1649 max 2085
+Brandemburgo-Prússia <- Ducado de Mecklemburgo-Schwerin: 15 anos 1635-1649 max 1708
+Brandemburgo-Prússia <- Pomerânia (ocupação sueca): 13 anos 1635-1647 max 221
+Brandemburgo-Prússia <- Pomerânia Sueca: 2 anos 1648-1649 max 221
+Brandemburgo-Prússia <- República das Duas Nações: 15 anos 1635-1649 max 581
+Brandemburgo-Prússia <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 77
+Brandemburgo-Prússia <- fora: 15 anos 1635-1649 max 6143
+Breisach (Bernardo de Saxe-Weimar) <- fora: 1 anos 1638-1638 max 83
+Breisach (ocupação francesa) <- fora: 9 anos 1639-1647 max 83
+Bremen-Verden (Suécia) <- Cidade Livre de Bremen: 2 anos 1648-1649 max 74
+Bremen-Verden (Suécia) <- Condado de Oldemburgo: 2 anos 1648-1649 max 224
+Bremen-Verden (Suécia) <- fora: 2 anos 1648-1649 max 2529
+Bremen-Verden (ocupação sueca) <- Cidade Livre de Bremen: 3 anos 1645-1647 max 74
+Bremen-Verden (ocupação sueca) <- Condado de Oldemburgo: 3 anos 1645-1647 max 224
+Bremen-Verden (ocupação sueca) <- fora: 3 anos 1645-1647 max 2529
+Brisgóvia (Bernardo de Saxe-Weimar) <- fora: 1 anos 1638-1638 max 498
+Brisgóvia (ocupação francesa) <- fora: 5 anos 1639-1643 max 498
+Brunei <- fora: 15 anos 1635-1649 max 62189
+Butão <- Canato Khoshut (Tibete): 8 anos 1642-1649 max 2410
+Butão <- Império Mogol: 15 anos 1635-1649 max 6860
+Butão <- Reino Ahom (Assam): 15 anos 1635-1649 max 8751
+Butão <- fora: 7 anos 1635-1641 max 3067
+Caddo <- Osages: 15 anos 1635-1649 max 612
+Caddo <- Quapaw: 15 anos 1635-1649 max 102
+Cafiristão <- Império Mogol: 15 anos 1635-1649 max 8585
+Canato Calmuco (sob suserania russa) <- Czarado da Rússia: 15 anos 1635-1649 max 76643
+Canato Calmuco (sob suserania russa) <- fora: 15 anos 1635-1649 max 84099
+Canato Cazaque <- Altai (povos turcos e mongóis): 15 anos 1635-1649 max 847
+Canato Cazaque <- Canato de Bukhara: 15 anos 1635-1649 max 4767
+Canato Cazaque <- Czarado da Rússia: 15 anos 1635-1649 max 659
+Canato Cazaque <- fora: 15 anos 1635-1649 max 156273
+Canato Khoshut (Tibete) <- Butão: 1 anos 1649-1649 max 219
+Canato Khoshut (Tibete) <- Dinastia Ming: 2 anos 1642-1643 max 108504
+Canato Khoshut (Tibete) <- Dinastia Shun (Li Zicheng): 1 anos 1644-1644 max 700
+Canato Khoshut (Tibete) <- Grande Xi (Zhang Xianzhong): 3 anos 1644-1646 max 84260
+Canato Khoshut (Tibete) <- Império Mogol: 7 anos 1642-1648 max 219
+Canato Khoshut (Tibete) <- Ming do Sul (Hongguang): 1 anos 1644-1644 max 22858
+Canato Khoshut (Tibete) <- Ming do Sul (Longwu): 1 anos 1645-1645 max 22858
+Canato Khoshut (Tibete) <- Reino de Toungoo (Birmânia): 8 anos 1642-1649 max 109
+Canato Khoshut (Tibete) <- fora: 8 anos 1642-1649 max 137339
+Canato Zungar <- Altai (povos turcos e mongóis): 15 anos 1635-1649 max 120792
+Canato Zungar <- Canato Cazaque: 15 anos 1635-1649 max 1001
+Canato Zungar <- Canato de Bukhara: 15 anos 1635-1649 max 5387
+Canato Zungar <- Czarado da Rússia: 15 anos 1635-1649 max 29506
+Canato Zungar <- Mongóis Khalkha: 15 anos 1635-1649 max 191576
+Canato Zungar <- fora: 15 anos 1635-1649 max 1054553
+Canato da Crimeia <- República das Duas Nações: 13 anos 1635-1647 max 20083
+Canato da Crimeia <- fora: 15 anos 1635-1649 max 89644
+Canato de Bukhara <- Canato Cazaque: 15 anos 1635-1649 max 16075
+Canato de Bukhara <- Canato Zungar: 14 anos 1636-1649 max 8222
+Canato de Bukhara <- Canato de Khiva: 15 anos 1635-1649 max 1219
+Canato de Bukhara <- fora: 15 anos 1635-1649 max 1322
+Canato de Kalat <- Império Mogol: 15 anos 1635-1649 max 279056
+Canato de Kalat <- Pérsia: 4 anos 1635-1649 max 3972
+Canato de Kalat <- fora: 12 anos 1638-1649 max 277069
+Canato de Khiva <- Canato Cazaque: 15 anos 1635-1649 max 30180
+Canato de Khiva <- Canato de Bukhara: 15 anos 1635-1649 max 59223
+Canato de Khiva <- fora: 15 anos 1635-1649 max 87
+Canato de Yarkent <- Canato Khoshut (Tibete): 8 anos 1642-1649 max 4974
+Canato de Yarkent <- Canato Zungar: 14 anos 1636-1649 max 41621
+Canato de Yarkent <- Canato de Bukhara: 14 anos 1635-1649 max 197
+Canato de Yarkent <- Império Mogol: 15 anos 1635-1649 max 299
+Canato de Yarkent <- fora: 15 anos 1635-1649 max 961541
+Canatos uzbeques e Badakhshan <- Canato de Bukhara: 15 anos 1635-1649 max 154187
+Canatos uzbeques e Badakhshan <- Czarado da Rússia: 15 anos 1635-1649 max 2449
+Canatos uzbeques e Badakhshan <- Império Mogol: 15 anos 1635-1649 max 2013
+Canatos uzbeques e Badakhshan <- Pérsia: 4 anos 1635-1649 max 505
+Canatos uzbeques e Badakhshan <- fora: 1 anos 1646-1646 max 150829
+Capitania-Geral da Guatemala (Espanha) <- Vice-Reino da Nova Espanha (Espanha): 15 anos 1635-1649 max 75914
+Capitania-Geral do Chile (Espanha) <- Vice-Reino do Peru (Espanha): 15 anos 1635-1649 max 268948
+Capitania-Geral do Chile (Espanha) <- fora: 15 anos 1635-1649 max 34238
+Casale (guarnição francesa) <- Ducado de Saboia: 15 anos 1635-1649 max 175
+Ceilão <- fora: 15 anos 1635-1649 max 65707
+Champa (Panduranga) <- Reino do Camboja: 15 anos 1635-1649 max 364
+Champa (Panduranga) <- fora: 15 anos 1635-1649 max 24518
+Cheb (ocupação sueca) <- Brandemburgo-Prússia: 2 anos 1647-1648 max 80
+Cheb (ocupação sueca) <- Monarquia de Habsburgo: 2 anos 1647-1648 max 79
+Chechênia e Daguestão (povos e canatos independentes) <- Pérsia: 15 anos 1635-1649 max 3045
+Chechênia e Daguestão (povos e canatos independentes) <- Reinos de Kartli e Kakheti (vassalos da Pérsia): 15 anos 1635-1649 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 15 anos 1635-1649 max 31493
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 15 anos 1635-1649 max 79176
+Chefaturas xonas <- Povos bantos: 15 anos 1635-1649 max 108197
+Chefaturas xonas <- Povos coissãs: 15 anos 1635-1649 max 9640
+Chefaturas xonas <- fora: 15 anos 1635-1649 max 273004
+Chukotka (tchuktchis independentes) <- Czarado da Rússia: 15 anos 1635-1649 max 1050
+Cidade Livre Imperial de Aachen <- fora: 15 anos 1635-1649 max 78
+Cidade Livre Imperial de Colônia <- fora: 15 anos 1635-1649 max 78
+Cidade Livre Imperial de Estrasburgo <- Reino da França: 2 anos 1648-1649 max 328
+Cidade Livre Imperial de Estrasburgo <- fora: 15 anos 1635-1649 max 410
+Cidade Livre Imperial de Mühlhausen <- fora: 15 anos 1635-1649 max 78
+Cidade Livre Imperial de Nuremberg <- Eleitorado da Baviera: 15 anos 1635-1649 max 1449
+Cidade Livre Imperial de Rothenburg <- Eleitorado da Baviera: 15 anos 1635-1649 max 565
+Cidade Livre Imperial de Rottweil <- Brandemburgo-Prússia: 15 anos 1635-1649 max 248
+Cidade Livre Imperial de Rottweil <- Ducado de Württemberg: 12 anos 1638-1649 max 83
+Cidade Livre Imperial de Rottweil <- fora: 3 anos 1635-1637 max 83
+Cidade Livre Imperial de Ulm <- Eleitorado da Baviera: 15 anos 1635-1649 max 656
+Cidade Livre de Bremen <- fora: 15 anos 1635-1649 max 298
+Cidade Livre de Hamburgo <- fora: 15 anos 1635-1649 max 147
+Cidade Livre de Lübeck <- Brandemburgo-Prússia: 15 anos 1635-1649 max 73
+Cidade Livre de Lübeck <- Condado de Oldemburgo: 15 anos 1635-1649 max 73
+Cidade Livre de Lübeck <- fora: 15 anos 1635-1649 max 74
+Cidade de Brunsvique <- fora: 15 anos 1635-1649 max 152
+Cidade de Erfurt <- fora: 1 anos 1635-1635 max 780
+Circássia (adigues) <- Principado da Abecásia: 15 anos 1635-1649 max 90
+Circássia (adigues) <- Principado da Mingrélia: 15 anos 1635-1649 max 91
+Circássia (adigues) <- fora: 15 anos 1635-1649 max 60021
+Clãs somalis <- Abissínia: 15 anos 1635-1649 max 535347
+Clãs somalis <- Povos bantos: 15 anos 1635-1649 max 18953
+Clãs somalis <- fora: 15 anos 1635-1649 max 179033
+Colônias inglesas da América do Norte <- Nova França (Canadá): 15 anos 1635-1649 max 2417
+Colônias inglesas da América do Norte <- Shoshones: 15 anos 1635-1649 max 354
+Colônias inglesas da América do Norte <- fora: 15 anos 1635-1649 max 83953
+Comancheria (comanches e kiowas) <- Arapaho: 15 anos 1635-1649 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 15 anos 1635-1649 max 5030
+Comancheria (comanches e kiowas) <- Kansa: 15 anos 1635-1649 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 15 anos 1635-1649 max 143267
+Comancheria (comanches e kiowas) <- Osages: 15 anos 1635-1649 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 15 anos 1635-1649 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 15 anos 1635-1649 max 4948
+Comancheria (comanches e kiowas) <- Vice-Reino da Nova Espanha (Espanha): 15 anos 1635-1649 max 30480
+Comancheria (comanches e kiowas) <- Wichita: 15 anos 1635-1649 max 88447
+Comancheria (comanches e kiowas) <- fora: 15 anos 1635-1649 max 181822
+Comunidades livres de Djaro-Belokani <- Pérsia: 15 anos 1635-1649 max 3431
+Condado de Bentheim (penhorado a Hanôver) <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 76
+Condado de Bentheim (penhorado a Hanôver) <- fora: 15 anos 1635-1649 max 604
+Condado de Erbach <- Eleitorado da Baviera: 15 anos 1635-1649 max 481
+Condado de Hanau <- Eleitorado da Baviera: 15 anos 1635-1649 max 952
+Condado de Hanau <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 238
+Condado de Hanau <- fora: 15 anos 1635-1649 max 325
+Condado de Holstein-Schaumburg <- Cidade Livre de Hamburgo: 5 anos 1635-1639 max 147
+Condado de Holstein-Schaumburg <- fora: 5 anos 1635-1639 max 1036
+Condado de Lingen (Casa de Orange) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 76
+Condado de Lingen (Casa de Orange) <- fora: 15 anos 1635-1649 max 529
+Condado de Löwenstein-Wertheim <- Ducado de Württemberg: 12 anos 1638-1649 max 162
+Condado de Löwenstein-Wertheim <- Eleitorado da Baviera: 15 anos 1635-1649 max 480
+Condado de Löwenstein-Wertheim <- fora: 15 anos 1635-1649 max 323
+Condado de Moers (Casa de Orange) <- fora: 15 anos 1635-1649 max 309
+Condado de Oldemburgo <- Cidade Livre de Bremen: 15 anos 1635-1649 max 74
+Condado de Schaumburg (sucessão disputada) <- fora: 7 anos 1640-1646 max 303
+Condado de Tecklenburg <- fora: 15 anos 1635-1649 max 455
+Condados de Isenburg <- Brandemburgo-Prússia: 15 anos 1635-1649 max 237
+Condados de Isenburg <- Eleitorado da Baviera: 15 anos 1635-1649 max 317
+Condados de Isenburg <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 239
+Condados de Isenburg <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 395
+Condados de Isenburg <- fora: 15 anos 1635-1649 max 79
+Condados de Sayn-Wittgenstein <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 78
+Condados de Sayn-Wittgenstein <- fora: 15 anos 1635-1649 max 468
+Condados de Solms <- Brandemburgo-Prússia: 15 anos 1635-1649 max 157
+Condados de Solms <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 394
+Condados de Solms <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 79
+Confederação Wendat (hurões) <- Povos indígenas: 14 anos 1635-1648 max 2645
+Crows <- Shoshones: 15 anos 1635-1649 max 620
+Czarado da Rússia <- Altai (povos turcos e mongóis): 15 anos 1635-1649 max 23949
+Czarado da Rússia <- Canato Cazaque: 15 anos 1635-1649 max 78
+Czarado da Rússia <- Canato de Bukhara: 15 anos 1635-1649 max 94
+Czarado da Rússia <- Chukotka (tchuktchis independentes): 1 anos 1649-1649 max 303605
+Czarado da Rússia <- Império Qing: 6 anos 1644-1649 max 46552
+Czarado da Rússia <- Mongóis Khalkha: 15 anos 1635-1649 max 1629
+Czarado da Rússia <- Pérsia: 15 anos 1635-1649 max 4642
+Czarado da Rússia <- Reino de Imereti: 15 anos 1635-1649 max 182
+Czarado da Rússia <- República das Duas Nações: 15 anos 1635-1649 max 28731
+Czarado da Rússia <- Suécia: 15 anos 1635-1649 max 49265
+Czarado da Rússia <- Transbaikália (buriates e evenques): 15 anos 1635-1649 max 353394
+Czarado da Rússia <- fora: 15 anos 1635-1649 max 595625
+Datong (Jiang Xiang, revolta contra os Qing) <- Império Qing: 1 anos 1648-1648 max 24186
+Dinamarca-Noruega <- Suécia: 15 anos 1635-1649 max 13443
+Dinamarca-Noruega <- fora: 6 anos 1644-1649 max 398729
+Dinastia Ming <- Canato Khoshut (Tibete): 1 anos 1642-1642 max 599
+Dinastia Ming <- Império Qing: 8 anos 1636-1643 max 7614
+Dinastia Ming <- Jin Posterior: 1 anos 1635-1635 max 7614
+Dinastia Ming <- Kokonor (Khoshut, Güshi Khan): 5 anos 1637-1641 max 599
+Dinastia Ming <- Kokonor (mongóis): 2 anos 1635-1636 max 599
+Dinastia Ming <- fora: 9 anos 1635-1643 max 457
+Dinastia Shun (Li Zicheng) <- Canato Khoshut (Tibete): 2 anos 1643-1644 max 599
+Dinastia Shun (Li Zicheng) <- Dinastia Ming: 1 anos 1643-1643 max 715481
+Dinastia Shun (Li Zicheng) <- Grande Xi (Zhang Xianzhong): 1 anos 1644-1644 max 411
+Dinastia Shun (Li Zicheng) <- Império Qing: 2 anos 1643-1644 max 37858
+Dinastia Shun (Li Zicheng) <- fora: 1 anos 1644-1644 max 66094
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Czarado da Rússia: 15 anos 1635-1649 max 5756
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Dinamarca-Noruega: 14 anos 1635-1649 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Suécia: 15 anos 1635-1649 max 43
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- fora: 1 anos 1644-1644 max 2593
+Ducado da Curlândia e Semigália <- República das Duas Nações: 15 anos 1635-1649 max 1391
+Ducado da Curlândia e Semigália <- Suécia: 15 anos 1635-1649 max 2164
+Ducado da Lorena (ocupação francesa) <- Reino da França: 2 anos 1648-1649 max 2357
+Ducado da Lorena (ocupação francesa) <- fora: 13 anos 1635-1647 max 3333
+Ducado da Prússia (Brandemburgo, feudo polonês) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 2772
+Ducado da Prússia (Brandemburgo, feudo polonês) <- República das Duas Nações: 15 anos 1635-1649 max 1897
+Ducado da Prússia (Brandemburgo, feudo polonês) <- fora: 15 anos 1635-1649 max 29765
+Ducado de Berg (Palatinado) <- fora: 15 anos 1635-1649 max 3429
+Ducado de Guastalla <- Ducado de Módena: 15 anos 1635-1649 max 88
+Ducado de Holstein (Dinamarca) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 289
+Ducado de Holstein (Dinamarca) <- Bremen-Verden (Suécia): 2 anos 1648-1649 max 220
+Ducado de Holstein (Dinamarca) <- Bremen-Verden (ocupação sueca): 3 anos 1645-1647 max 220
+Ducado de Holstein (Dinamarca) <- Cidade Livre de Hamburgo: 10 anos 1640-1649 max 147
+Ducado de Holstein (Dinamarca) <- Ducado de Schleswig (Dinamarca): 15 anos 1635-1649 max 145
+Ducado de Holstein (Dinamarca) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 10 anos 1635-1644 max 220
+Ducado de Holstein (Dinamarca) <- fora: 15 anos 1635-1649 max 5031
+Ducado de Holstein-Gottorp <- Brandemburgo-Prússia: 15 anos 1635-1649 max 431
+Ducado de Holstein-Gottorp <- Dinamarca-Noruega: 14 anos 1635-1649 max 1279
+Ducado de Holstein-Gottorp <- Ducado de Schleswig (Dinamarca): 15 anos 1635-1649 max 3305
+Ducado de Holstein-Gottorp <- fora: 15 anos 1635-1649 max 4257
+Ducado de Jülich (Palatinado) <- fora: 15 anos 1635-1649 max 3990
+Ducado de Massa e Carrara <- Ducado de Módena: 15 anos 1635-1649 max 178
+Ducado de Mecklemburgo-Güstrow <- Ducado de Mecklemburgo-Schwerin: 15 anos 1635-1649 max 5220
+Ducado de Mecklemburgo-Güstrow <- Pomerânia (ocupação sueca): 13 anos 1635-1647 max 661
+Ducado de Mecklemburgo-Güstrow <- Pomerânia Sueca: 2 anos 1648-1649 max 661
+Ducado de Mecklemburgo-Güstrow <- fora: 15 anos 1635-1649 max 222
+Ducado de Mecklemburgo-Schwerin <- Brandemburgo-Prússia: 15 anos 1635-1649 max 73
+Ducado de Mecklemburgo-Schwerin <- Cidade Livre de Lübeck: 15 anos 1635-1649 max 146
+Ducado de Mecklemburgo-Schwerin <- Condado de Oldemburgo: 15 anos 1635-1649 max 73
+Ducado de Mecklemburgo-Schwerin <- Ducado de Mecklemburgo-Güstrow: 15 anos 1635-1649 max 441
+Ducado de Mirandola <- Ducado de Módena: 15 anos 1635-1649 max 88
+Ducado de Mântua <- Ducado de Módena: 15 anos 1635-1649 max 88
+Ducado de Mântua <- Ducado de Saboia: 15 anos 1635-1649 max 1406
+Ducado de Mântua <- República de Veneza: 15 anos 1635-1649 max 2012
+Ducado de Parma (Farnese) <- Ducado de Módena: 15 anos 1635-1649 max 89
+Ducado de Parma (Farnese) <- Estados Papais: 11 anos 1635-1648 max 913
+Ducado de Saboia <- Reino da França: 15 anos 1635-1649 max 974
+Ducado de Saboia <- República de Gênova: 15 anos 1635-1649 max 354
+Ducado de Saxe-Altemburgo <- Brandemburgo-Prússia: 15 anos 1635-1649 max 313
+Ducado de Saxe-Altemburgo <- Eleitorado da Baviera: 15 anos 1635-1649 max 791
+Ducado de Saxe-Altemburgo <- Eleitorado da Saxônia: 15 anos 1635-1649 max 312
+Ducado de Saxe-Altemburgo <- fora: 15 anos 1635-1649 max 2594
+Ducado de Saxe-Coburgo-Eisenach <- Brandemburgo-Prússia: 3 anos 1635-1637 max 156
+Ducado de Saxe-Coburgo-Eisenach <- Eleitorado da Baviera: 3 anos 1635-1637 max 158
+Ducado de Saxe-Coburgo-Eisenach <- fora: 3 anos 1635-1637 max 628
+Ducado de Saxe-Eisenach <- Brandemburgo-Prússia: 4 anos 1640-1643 max 156
+Ducado de Saxe-Eisenach <- fora: 4 anos 1640-1643 max 391
+Ducado de Saxe-Gota <- Brandemburgo-Prússia: 10 anos 1640-1649 max 625
+Ducado de Saxe-Gota <- fora: 10 anos 1640-1649 max 703
+Ducado de Saxe-Lauenburgo <- Cidade Livre de Lübeck: 15 anos 1635-1649 max 147
+Ducado de Saxe-Lauenburgo <- Condado de Oldemburgo: 15 anos 1635-1649 max 73
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo-Güstrow: 15 anos 1635-1649 max 221
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo-Schwerin: 15 anos 1635-1649 max 222
+Ducado de Saxe-Lauenburgo <- fora: 15 anos 1635-1649 max 883
+Ducado de Saxe-Weimar <- Brandemburgo-Prússia: 15 anos 1635-1649 max 858
+Ducado de Saxe-Weimar <- fora: 15 anos 1635-1649 max 1954
+Ducado de Schleswig (Dinamarca) <- Dinamarca-Noruega: 14 anos 1635-1649 max 1554
+Ducado de Schleswig (Dinamarca) <- fora: 1 anos 1644-1644 max 1554
+Ducado de Württemberg <- Eleitorado da Baviera: 12 anos 1638-1649 max 1147
+Ducado de Württemberg <- fora: 12 anos 1638-1649 max 1546
+Ducado de Württemberg (ocupação imperial) <- Eleitorado da Baviera: 3 anos 1635-1637 max 1147
+Ducado de Württemberg (ocupação imperial) <- fora: 3 anos 1635-1637 max 7613
+Ducado do Palatinado-Neuburgo <- Eleitorado da Baviera: 15 anos 1635-1649 max 1873
+Ducado do Palatinado-Sulzbach <- Eleitorado da Baviera: 15 anos 1635-1649 max 1126
+Ducado do Palatinado-Zweibrücken <- fora: 15 anos 1635-1649 max 2008
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Muina Murui / Murui-Muinanɨ: 15 anos 1635-1649 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Povos indígenas: 15 anos 1635-1649 max 124
+Egito (beis mamelucos, eialete otomano) <- Egito (eialete otomano): 15 anos 1635-1649 max 1000726
+Egito (eialete otomano) <- Sultanato Funje: 15 anos 1635-1649 max 2070
+Eleitorado da Baviera <- Brandemburgo-Prússia: 15 anos 1635-1649 max 238
+Eleitorado da Baviera <- Monarquia de Habsburgo: 15 anos 1635-1649 max 2393
+Eleitorado da Baviera <- fora: 15 anos 1635-1649 max 161
+Eleitorado da Saxônia <- Brandemburgo-Prússia: 15 anos 1635-1649 max 14759
+Eleitorado da Saxônia <- Monarquia de Habsburgo: 15 anos 1635-1649 max 1242
+Eleitorado da Saxônia <- fora: 15 anos 1635-1649 max 2031
+Eleitorado de Colônia <- fora: 15 anos 1635-1649 max 7380
+Eleitorado de Mogúncia <- Brandemburgo-Prússia: 15 anos 1635-1649 max 1162
+Eleitorado de Mogúncia <- Eleitorado da Baviera: 15 anos 1635-1649 max 2392
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 1519
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 707
+Eleitorado de Mogúncia <- Principado de Brunsvique-Wolfenbüttel: 15 anos 1635-1649 max 308
+Eleitorado de Mogúncia <- Principados de Nassau: 15 anos 1635-1649 max 79
+Eleitorado de Mogúncia <- fora: 15 anos 1635-1649 max 1665
+Eleitorado de Tréveris <- Brandemburgo-Prússia: 15 anos 1635-1649 max 158
+Eleitorado de Tréveris <- Principados de Nassau: 15 anos 1635-1649 max 158
+Eleitorado de Tréveris <- Reino da França: 2 anos 1648-1649 max 81
+Eleitorado de Tréveris <- fora: 15 anos 1635-1649 max 5339
+Eleitorado do Palatinado <- Eleitorado da Baviera: 1 anos 1649-1649 max 241
+Eleitorado do Palatinado <- Landgraviato de Hesse-Darmstadt: 1 anos 1649-1649 max 1844
+Eleitorado do Palatinado <- fora: 1 anos 1649-1649 max 3384
+Emirado de Adrar <- Tuaregues: 15 anos 1635-1649 max 527041
+Emirado de Bani Khalid (Hasa e Qatif) <- Império Otomano: 15 anos 1635-1649 max 215
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 15 anos 1635-1649 max 16641
+Emirados mouros (Trarza, Brakna e Tagant) <- Tuaregues: 15 anos 1635-1649 max 80185
+Erfurt (guarnição sueca) <- fora: 14 anos 1636-1649 max 780
+Erivã (ocupação otomana) <- Império Otomano: 1 anos 1635-1635 max 7660
+Espanha <- Andorra: 10 anos 1640-1649 max 91
+Espanha <- Ducado de Parma (Farnese): 15 anos 1635-1649 max 88
+Espanha <- Ducado de Saboia: 15 anos 1635-1649 max 2448
+Espanha <- Estados Papais: 15 anos 1635-1649 max 3231
+Espanha <- Reino da França: 1 anos 1641-1641 max 546
+Espanha <- República de Gênova: 15 anos 1635-1649 max 355
+Espanha <- República de Veneza: 15 anos 1635-1649 max 262
+Espanha <- Rossilhão (ocupação francesa): 8 anos 1642-1649 max 183
+Espanha <- fora: 10 anos 1640-1649 max 102858
+Essequibo e Berbice (Holanda) <- fora: 15 anos 1635-1649 max 495
+Estado do Brasil (Portugal) <- Povos indígenas: 15 anos 1635-1649 max 436918
+Estado do Brasil (Portugal) <- fora: 15 anos 1635-1649 max 831941
+Estado do Maranhão (Portugal) <- Barasano/Panenoá: 15 anos 1635-1649 max 29864
+Estado do Maranhão (Portugal) <- Essequibo e Berbice (Holanda): 15 anos 1635-1649 max 867
+Estado do Maranhão (Portugal) <- Estado do Brasil (Portugal): 15 anos 1635-1649 max 734
+Estado do Maranhão (Portugal) <- Inikana/Kukama Kukamiria/Kokama: 15 anos 1635-1649 max 97377
+Estado do Maranhão (Portugal) <- Karijona: 15 anos 1635-1649 max 124
+Estado do Maranhão (Portugal) <- Magüta (ticunas): 15 anos 1635-1649 max 371
+Estado do Maranhão (Portugal) <- Miranha: 15 anos 1635-1649 max 15082
+Estado do Maranhão (Portugal) <- Povos indígenas: 15 anos 1635-1649 max 1407100
+Estado do Maranhão (Portugal) <- Províncias da Venezuela (Espanha): 15 anos 1635-1649 max 1484
+Estado do Maranhão (Portugal) <- Vice-Reino do Peru (Espanha): 15 anos 1635-1649 max 618
+Estado do Maranhão (Portugal) <- Walimanai (Baniwa): 15 anos 1635-1649 max 4213
+Estado do Maranhão (Portugal) <- fora: 15 anos 1635-1649 max 2138212
+Estados Karenni <- Reino de Ayutthaya (Sião): 15 anos 1635-1649 max 117
+Estados Karenni <- fora: 15 anos 1635-1649 max 11114
+Estados Papais <- República de Veneza: 15 anos 1635-1649 max 351
+Estados Papais <- fora: 1 anos 1647-1647 max 276
+Estados Shan <- fora: 15 anos 1635-1649 max 233
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 79
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Ducado de Württemberg: 12 anos 1638-1649 max 1401
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado da Baviera: 15 anos 1635-1649 max 4193
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 80
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Principados de Nassau: 15 anos 1635-1649 max 158
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 76
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 15 anos 1635-1649 max 6630
+Flathead <- Shoshones: 15 anos 1635-1649 max 87
+Flórida (Espanha) <- Colônias inglesas da América do Norte: 15 anos 1635-1649 max 213
+Formosa Espanhola <- fora: 7 anos 1635-1641 max 449
+Formosa Holandesa <- fora: 7 anos 1635-1641 max 7749
+Fox <- Ojíbuas: 15 anos 1635-1649 max 175
+Fox <- Povos indígenas: 15 anos 1635-1649 max 1066
+Franco-Condado (Espanha) <- Antiga Confederação Suíça: 15 anos 1635-1649 max 253
+Frankenthal (guarnição espanhola) <- fora: 15 anos 1635-1649 max 80
+Féénemɨnaa <- Miranha: 15 anos 1635-1649 max 619
+Féénemɨnaa <- Muina Murui / Murui-Muinanɨ: 15 anos 1635-1649 max 619
+Féénemɨnaa <- Povos indígenas: 15 anos 1635-1649 max 124
+Goa (Índia Portuguesa) <- fora: 15 anos 1635-1649 max 239
+Grande Xi (Zhang Xianzhong) <- Dinastia Ming: 1 anos 1643-1643 max 210665
+Grande Xi (Zhang Xianzhong) <- fora: 3 anos 1644-1646 max 643
+Grão-Ducado da Toscana <- Ducado de Módena: 15 anos 1635-1649 max 799
+Grão-Ducado da Toscana <- Ducado de Parma (Farnese): 15 anos 1635-1649 max 88
+Grão-Ducado da Toscana <- Estados Papais: 15 anos 1635-1649 max 802
+Grão-Ducado da Toscana <- República de Lucca: 15 anos 1635-1649 max 89
+Głogów (ocupação sueca) <- Brandemburgo-Prússia: 8 anos 1642-1649 max 77
+Głogów (ocupação sueca) <- Monarquia de Habsburgo: 8 anos 1642-1649 max 230
+Hispaniola ocidental (bucaneiros, reivindicada pela Espanha) <- Santo Domingo (Espanha): 15 anos 1635-1649 max 117
+Hispaniola ocidental (bucaneiros, reivindicada pela Espanha) <- fora: 15 anos 1635-1649 max 24846
+Ho-Chunks (winnebagos) <- Povos indígenas: 15 anos 1635-1649 max 715
+Ilhas Andamão e Nicobar (povos indígenas) <- Império Mogol: 15 anos 1635-1649 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 15 anos 1635-1649 max 273
+Illinois (illiniwek) <- Iowa: 15 anos 1635-1649 max 929
+Illinois (illiniwek) <- Povos indígenas: 15 anos 1635-1649 max 3501
+Illinois (illiniwek) <- fora: 15 anos 1635-1649 max 2197
+Imamato do Iêmen <- Sultanatos do Sul da Arábia: 15 anos 1635-1649 max 6033
+Imamato do Iêmen <- Tribos árabes: 15 anos 1635-1649 max 118
+Imamato do Iêmen <- fora: 15 anos 1635-1649 max 148926
+Império Mogol <- Goa (Índia Portuguesa): 15 anos 1635-1649 max 955
+Império Mogol <- Pérsia: 4 anos 1635-1649 max 50757
+Império Mogol <- Reino Ahom (Assam): 15 anos 1635-1649 max 17694
+Império Mogol <- fora: 15 anos 1635-1649 max 1073484
+Império Otomano <- Abissínia: 15 anos 1635-1649 max 2749
+Império Otomano <- Canato da Crimeia: 15 anos 1635-1649 max 16591
+Império Otomano <- Egito (eialete otomano): 15 anos 1635-1649 max 214
+Império Otomano <- Monarquia de Habsburgo: 15 anos 1635-1649 max 20790
+Império Otomano <- Principado da Moldávia: 15 anos 1635-1649 max 19020
+Império Otomano <- Principado da Valáquia: 15 anos 1635-1649 max 698
+Império Otomano <- Príncipe-Bispado de Montenegro: 15 anos 1635-1649 max 4245
+Império Otomano <- Pérsia: 3 anos 1635-1637 max 21442
+Império Otomano <- República de Veneza: 15 anos 1635-1649 max 17289
+Império Otomano <- Sultanato Funje: 15 anos 1635-1649 max 93802
+Império Otomano <- Tribos árabes: 3 anos 1635-1637 max 428
+Império Otomano <- fora: 15 anos 1635-1649 max 204735
+Império Qing <- Canato Khoshut (Tibete): 8 anos 1642-1649 max 23977
+Império Qing <- Czarado da Rússia: 11 anos 1636-1649 max 395745
+Império Qing <- Dinastia Ming: 9 anos 1635-1643 max 292942
+Império Qing <- Dinastia Shun (Li Zicheng): 1 anos 1644-1644 max 177234
+Império Qing <- Grande Xi (Zhang Xianzhong): 3 anos 1644-1646 max 67051
+Império Qing <- Kokonor (Khoshut, Güshi Khan): 5 anos 1637-1641 max 23375
+Império Qing <- Kokonor (mongóis): 1 anos 1636-1636 max 23375
+Império Qing <- Ming do Sul (Hongguang): 1 anos 1644-1644 max 459
+Império Qing <- Ming do Sul (Longwu): 1 anos 1645-1645 max 459
+Império Qing <- Ming do Sul (Yongli): 3 anos 1647-1649 max 18729
+Império Qing <- Mongóis Khalkha: 14 anos 1636-1649 max 327
+Império Qing <- Reino de Joseon: 14 anos 1636-1649 max 1746
+Império Qing <- Transbaikália (buriates e evenques): 14 anos 1636-1649 max 79
+Império Qing <- fora: 14 anos 1636-1649 max 809478
+Itelmenes <- Chukotka (tchuktchis independentes): 1 anos 1649-1649 max 164
+Japão (xogunato Tokugawa) <- Reino de Ryukyu: 15 anos 1635-1649 max 437
+Jarais (Reis do Fogo e da Água) <- fora: 15 anos 1635-1649 max 35862
+Jaru <- Ngarti: 15 anos 1635-1649 max 468
+Jin Posterior <- Czarado da Rússia: 1 anos 1635-1635 max 769
+Jin Posterior <- Dinastia Ming: 1 anos 1635-1635 max 289564
+Jin Posterior <- Kokonor (mongóis): 1 anos 1635-1635 max 23375
+Jin Posterior <- Mongóis Khalkha: 1 anos 1635-1635 max 327
+Jin Posterior <- Reino de Joseon: 1 anos 1635-1635 max 1746
+Jin Posterior <- Transbaikália (buriates e evenques): 1 anos 1635-1635 max 79
+Jin Posterior <- fora: 1 anos 1635-1635 max 199328
+Juhup-Yuju/Yuhupdëh <- Karijona: 15 anos 1635-1649 max 496
+Juhup-Yuju/Yuhupdëh <- Miranha: 15 anos 1635-1649 max 496
+Karategin e Darvaz (principados independentes) <- Canato de Bukhara: 15 anos 1635-1649 max 20070
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 15 anos 1635-1649 max 618
+Kham (rei de Beri e outros) <- Dinastia Ming: 5 anos 1635-1639 max 84147
+Kham (rei de Beri e outros) <- Kokonor (Khoshut, Güshi Khan): 3 anos 1637-1639 max 38155
+Kham (rei de Beri e outros) <- Kokonor (mongóis): 2 anos 1635-1636 max 38155
+Kham (rei de Beri e outros) <- Reino de Toungoo (Birmânia): 5 anos 1635-1639 max 218
+Kham (rei de Beri e outros) <- fora: 5 anos 1635-1639 max 124113
+Kharan e Chagai (chefes balúchis) <- Império Mogol: 3 anos 1635-1637 max 48502
+Kharan e Chagai (chefes balúchis) <- fora: 12 anos 1638-1649 max 48502
+Kichwa del Río Napo <- Muina Murui / Murui-Muinanɨ: 15 anos 1635-1649 max 124
+Kichwa del Río Napo <- Povos indígenas: 15 anos 1635-1649 max 495
+Kija <- Ngarinyin: 15 anos 1635-1649 max 238
+Kokonor (Khoshut, Güshi Khan) <- Dinastia Ming: 2 anos 1640-1641 max 84147
+Kokonor (Khoshut, Güshi Khan) <- Reino de Toungoo (Birmânia): 2 anos 1640-1641 max 218
+Kokonor (Khoshut, Güshi Khan) <- fora: 2 anos 1640-1641 max 124113
+Kukatja <- Pintupi: 15 anos 1635-1649 max 694
+La Mamora (Espanha) <- fora: 15 anos 1635-1649 max 205
+Lan Na (vassalo da Birmânia) <- Estados Shan: 15 anos 1635-1649 max 116
+Lan Na (vassalo da Birmânia) <- Reino de Ayutthaya (Sião): 15 anos 1635-1649 max 3185
+Lan Na (vassalo da Birmânia) <- Reino de Lan Xang: 15 anos 1635-1649 max 13675
+Lan Na (vassalo da Birmânia) <- fora: 15 anos 1635-1649 max 351
+Landgraviato de Hesse-Darmstadt <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 2823
+Landgraviato de Hesse-Darmstadt <- Principados de Nassau: 15 anos 1635-1649 max 80
+Landgraviato de Hesse-Darmstadt <- fora: 15 anos 1635-1649 max 547
+Landgraviato de Hesse-Homburg <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 238
+Landgraviato de Hesse-Kassel <- Brandemburgo-Prússia: 15 anos 1635-1649 max 698
+Landgraviato de Hesse-Kassel <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 79
+Landgraviato de Hesse-Kassel <- Principados de Nassau: 15 anos 1635-1649 max 317
+Landgraviato de Hesse-Kassel <- fora: 15 anos 1635-1649 max 2701
+Larache (Espanha) <- fora: 15 anos 1635-1649 max 101
+Maguindanao, Buayan e Lanao (sultanatos moros) <- Filipinas (Espanha): 15 anos 1635-1649 max 52496
+Malaca (Holanda) <- fora: 6 anos 1635-1640 max 1857
+Mardu <- Pintupi: 15 anos 1635-1649 max 455
+Margraviato de Baden-Baden <- fora: 15 anos 1635-1649 max 1387
+Margraviato de Baden-Durlach <- fora: 2 anos 1648-1649 max 1235
+Margraviato de Brandemburgo-Ansbach <- Eleitorado da Baviera: 15 anos 1635-1649 max 3318
+Margraviato de Brandemburgo-Ansbach <- fora: 15 anos 1635-1649 max 470
+Margraviato de Brandemburgo-Bayreuth <- Eleitorado da Baviera: 15 anos 1635-1649 max 3274
+Margraviato de Brandemburgo-Bayreuth <- Eleitorado da Saxônia: 15 anos 1635-1649 max 238
+Margraviato de Brandemburgo-Bayreuth <- fora: 15 anos 1635-1649 max 395
+Marrocos <- fora: 15 anos 1635-1649 max 398032
+Mascate e Omã <- Sultanatos do Sul da Arábia: 15 anos 1635-1649 max 354
+Mascate e Omã <- Xeicados da costa do Golfo Pérsico: 15 anos 1635-1649 max 669
+Mascate e Omã <- fora: 15 anos 1635-1649 max 310528
+Mascate e praças portuguesas de Omã <- fora: 15 anos 1635-1649 max 1133
+Mashco Piro <- Vice-Reino do Peru (Espanha): 15 anos 1635-1649 max 122
+Mazagão (Portugal) <- fora: 15 anos 1635-1649 max 104
+Menomini <- Povos indígenas: 15 anos 1635-1649 max 260
+Minden (ocupação sueca) <- Condado de Holstein-Schaumburg: 5 anos 1635-1639 max 76
+Minden (ocupação sueca) <- Condado de Schaumburg (sucessão disputada): 7 anos 1640-1646 max 76
+Minden (ocupação sueca) <- fora: 15 anos 1635-1649 max 1211
+Ming do Sul (Hongguang) <- Grande Xi (Zhang Xianzhong): 1 anos 1644-1644 max 57259
+Ming do Sul (Hongguang) <- Império Qing: 1 anos 1644-1644 max 65640
+Ming do Sul (Hongguang) <- fora: 1 anos 1644-1644 max 123680
+Ming do Sul (Longwu) <- Grande Xi (Zhang Xianzhong): 1 anos 1645-1645 max 57259
+Ming do Sul (Longwu) <- Império Qing: 1 anos 1645-1645 max 440
+Ming do Sul (Longwu) <- fora: 1 anos 1645-1645 max 67808
+Ming do Sul (Yongli) <- Dinastia Ming: 9 anos 1635-1643 max 93404
+Ming do Sul (Yongli) <- Estados Shan: 4 anos 1646-1649 max 799
+Ming do Sul (Yongli) <- Grande Xi (Zhang Xianzhong): 3 anos 1644-1646 max 152965
+Ming do Sul (Yongli) <- Império Qing: 1 anos 1646-1646 max 225
+Ming do Sul (Yongli) <- Reino de Toungoo (Birmânia): 4 anos 1646-1649 max 778
+Ming do Sul (Yongli) <- fora: 4 anos 1646-1649 max 1193657
+Ming do Sul (príncipe de Lu, em Shaoxing) <- Império Qing: 1 anos 1645-1645 max 56319
+Missouri <- Osages: 15 anos 1635-1649 max 194
+Mogúncia (ocupação sueca) <- Landgraviato de Hesse-Darmstadt: 1 anos 1635-1635 max 319
+Mogúncia (ocupação sueca) <- Principados de Nassau: 1 anos 1635-1635 max 80
+Monarquia de Habsburgo <- Antiga Confederação Suíça: 15 anos 1635-1649 max 167
+Monarquia de Habsburgo <- Brandemburgo-Prússia: 15 anos 1635-1649 max 3852
+Monarquia de Habsburgo <- Ducado de Módena: 15 anos 1635-1649 max 178
+Monarquia de Habsburgo <- Ducado de Württemberg: 12 anos 1638-1649 max 2403
+Monarquia de Habsburgo <- Eleitorado da Baviera: 15 anos 1635-1649 max 2313
+Monarquia de Habsburgo <- Espanha: 15 anos 1635-1649 max 1530
+Monarquia de Habsburgo <- Império Otomano: 15 anos 1635-1649 max 174
+Monarquia de Habsburgo <- Principado da Moldávia: 15 anos 1635-1649 max 4341
+Monarquia de Habsburgo <- Principado da Valáquia: 15 anos 1635-1649 max 260
+Monarquia de Habsburgo <- Príncipe-Bispado de Trento: 15 anos 1635-1649 max 5355
+Monarquia de Habsburgo <- Reino da França: 2 anos 1648-1649 max 82
+Monarquia de Habsburgo <- República das Duas Nações: 15 anos 1635-1649 max 4331
+Monarquia de Habsburgo <- República de Lucca: 15 anos 1635-1649 max 445
+Monarquia de Habsburgo <- República de Veneza: 15 anos 1635-1649 max 258
+Monarquia de Habsburgo <- fora: 15 anos 1635-1649 max 98281
+Mongóis Khalkha <- Czarado da Rússia: 15 anos 1635-1649 max 922
+Mongóis Khalkha <- Dinastia Ming: 9 anos 1635-1643 max 91
+Mongóis Khalkha <- Dinastia Shun (Li Zicheng): 1 anos 1644-1644 max 91
+Mongóis Khalkha <- Transbaikália (buriates e evenques): 15 anos 1635-1649 max 155
+Médio Reno (guarnições francesas) <- Landgraviato de Hesse-Darmstadt: 6 anos 1644-1649 max 1279
+Médio Reno (guarnições francesas) <- fora: 6 anos 1644-1649 max 2980
+Nepal <- Império Mogol: 15 anos 1635-1649 max 1963
+Nepal <- fora: 15 anos 1635-1649 max 145820
+Neutros (attawandarons) <- Povos indígenas: 15 anos 1635-1649 max 15537
+Ngamini <- Yarluyandi: 15 anos 1635-1649 max 4228
+Ngamini <- Yawarawarka: 15 anos 1635-1649 max 111
+Ngatatjara <- Pintupi: 15 anos 1635-1649 max 113
+Nova França (Canadá) <- Colônias inglesas da América do Norte: 15 anos 1635-1649 max 13468
+Nova França (Canadá) <- Menomini: 15 anos 1635-1649 max 85
+Nova França (Canadá) <- Ojíbuas: 15 anos 1635-1649 max 1220
+Nova França (Canadá) <- Povos indígenas: 15 anos 1635-1649 max 292282
+Nova França (Canadá) <- fora: 15 anos 1635-1649 max 275136
+Nápoles (República Napolitana) <- fora: 1 anos 1647-1647 max 938
+Olomouc (ocupação sueca) <- Monarquia de Habsburgo: 8 anos 1642-1649 max 482
+Omaha <- Povos indígenas: 15 anos 1635-1649 max 184
+Ordem Teutônica <- Eleitorado da Baviera: 15 anos 1635-1649 max 648
+Ordem Teutônica <- fora: 15 anos 1635-1649 max 162
+Orã e Mers el-Kébir (Espanha) <- fora: 15 anos 1635-1649 max 201
+Osnabrück (ocupação sueca) <- Condado de Oldemburgo: 8 anos 1635-1642 max 678
+Osnabrück (ocupação sueca) <- fora: 8 anos 1635-1642 max 1969
+Oto <- Povos indígenas: 15 anos 1635-1649 max 94
+Paiutes do norte <- Shoshones: 15 anos 1635-1649 max 1653
+Palatinado Renano (ocupação bávara) <- Eleitorado da Baviera: 14 anos 1635-1648 max 241
+Palatinado Renano (ocupação bávara) <- Landgraviato de Hesse-Darmstadt: 14 anos 1635-1648 max 724
+Palatinado Renano (ocupação bávara) <- fora: 14 anos 1635-1648 max 728
+Palatinado Renano (ocupação espanhola) <- Landgraviato de Hesse-Darmstadt: 9 anos 1635-1643 max 1200
+Palatinado Renano (ocupação espanhola) <- fora: 9 anos 1635-1643 max 2818
+Países Baixos Espanhóis <- Ducado da Lorena (ocupação francesa): 15 anos 1635-1649 max 403
+Países Baixos Espanhóis <- Reino da França: 5 anos 1635-1639 max 795
+Países Baixos Espanhóis <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 1241
+Países Baixos Espanhóis <- fora: 15 anos 1635-1649 max 2536
+Países Baixos Espanhóis (ocupação francesa) <- Países Baixos Espanhóis: 5 anos 1645-1649 max 3711
+Países Baixos Espanhóis (ocupação francesa) <- Reino da França: 5 anos 1645-1649 max 1113
+Philippsburg (ocupação francesa) <- fora: 9 anos 1635-1643 max 81
+Pintupi <- Doolboong/Miriwoong: 15 anos 1635-1649 max 596
+Pintupi <- Povos aborígenes: 15 anos 1635-1649 max 3564
+Pomerânia (ocupação sueca) <- Brandemburgo-Prússia: 13 anos 1635-1647 max 15901
+Pomerânia (ocupação sueca) <- Ducado de Mecklemburgo-Schwerin: 13 anos 1635-1647 max 73
+Pomerânia (ocupação sueca) <- República das Duas Nações: 13 anos 1635-1647 max 2242
+Pomerânia Sueca <- Brandemburgo-Prússia: 2 anos 1648-1649 max 815
+Pomerânia Sueca <- Ducado de Mecklemburgo-Schwerin: 2 anos 1648-1649 max 73
+Povos aborígenes <- Andegerebenha: 15 anos 1635-1649 max 1258
+Povos aborígenes <- Doolboong/Miriwoong: 15 anos 1635-1649 max 8473
+Povos aborígenes <- Gurindji: 15 anos 1635-1649 max 118
+Povos aborígenes <- Ngarti: 15 anos 1635-1649 max 20128
+Povos aborígenes <- Pintupi: 15 anos 1635-1649 max 68412
+Povos aborígenes <- Warlpiri: 15 anos 1635-1649 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 15 anos 1635-1649 max 5343
+Povos bantos <- Povos coissãs: 15 anos 1635-1649 max 59599
+Povos bantos <- fora: 15 anos 1635-1649 max 905473
+Povos coissãs <- Povos bantos: 15 anos 1635-1649 max 357828
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) <- Vice-Reino da Nova Espanha (Espanha): 15 anos 1635-1649 max 140452
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) <- fora: 15 anos 1635-1649 max 209
+Povos da Guiana (caribes, aruaques e outros) <- Essequibo e Berbice (Holanda): 15 anos 1635-1649 max 1235
+Povos da Guiana (caribes, aruaques e outros) <- Estado do Maranhão (Portugal): 12 anos 1635-1649 max 371
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 15 anos 1635-1649 max 119268
+Povos da Guiana (caribes, aruaques e outros) <- fora: 15 anos 1635-1649 max 172922
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- Colônias inglesas da América do Norte: 15 anos 1635-1649 max 275168
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Canato Khoshut (Tibete): 8 anos 1642-1649 max 93549
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Império Mogol: 15 anos 1635-1649 max 39285
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 15 anos 1635-1649 max 6025
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 15 anos 1635-1649 max 112
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Toungoo (Birmânia): 15 anos 1635-1649 max 551
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 7 anos 1635-1641 max 94094
+Povos do Amur (daurs, evenques e nanais) <- Czarado da Rússia: 15 anos 1635-1649 max 349
+Povos do Amur (daurs, evenques e nanais) <- Dinastia Ming: 3 anos 1641-1643 max 74
+Povos do Amur (daurs, evenques e nanais) <- Império Qing: 14 anos 1636-1649 max 65492
+Povos do Amur (daurs, evenques e nanais) <- Jin Posterior: 1 anos 1635-1635 max 74
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 15 anos 1635-1649 max 15076
+Povos do Amur (daurs, evenques e nanais) <- fora: 9 anos 1635-1643 max 9352
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 15 anos 1635-1649 max 68294
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 15 anos 1635-1649 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Sultanato Funje: 15 anos 1635-1649 max 115868
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 15 anos 1635-1649 max 597653
+Povos e chefias da África Central <- Povos bantos: 15 anos 1635-1649 max 651569
+Povos e chefias da África Central <- Tuaregues: 15 anos 1635-1649 max 665032
+Povos e chefias da África Central <- fora: 15 anos 1635-1649 max 999941
+Povos e chefias da África Ocidental <- Povos bantos: 15 anos 1635-1649 max 57586
+Povos e chefias da África Ocidental <- Tuaregues: 15 anos 1635-1649 max 354436
+Povos e chefias da África Ocidental <- fora: 15 anos 1635-1649 max 2424297
+Povos e chefias da África Oriental <- Povos bantos: 15 anos 1635-1649 max 1414320
+Povos e chefias da África Oriental <- fora: 15 anos 1635-1649 max 408657
+Povos fueguinos (selknam, yámana e outros) <- Capitania-Geral do Chile (Espanha): 15 anos 1635-1649 max 116287
+Povos fueguinos (selknam, yámana e outros) <- Puelmapu (mapuches, ranqueles e tehuelches): 15 anos 1635-1649 max 314
+Povos indígenas <- Caddo: 15 anos 1635-1649 max 7378
+Povos indígenas <- Estado do Brasil (Portugal): 15 anos 1635-1649 max 82507
+Povos indígenas <- Eyaq: 15 anos 1635-1649 max 11121
+Povos indígenas <- Kiowa: 15 anos 1635-1649 max 5573
+Povos indígenas <- Osages: 15 anos 1635-1649 max 53920
+Povos indígenas <- Povos atabascanos: 15 anos 1635-1649 max 330298
+Povos indígenas <- Shoshones: 15 anos 1635-1649 max 76474
+Povos indígenas <- Vice-Reino do Peru (Espanha): 15 anos 1635-1649 max 89149
+Povos indígenas <- Yine: 15 anos 1635-1649 max 243
+Povos indígenas <- fora: 15 anos 1635-1649 max 994832
+Povos indígenas de Taiwan <- Formosa Holandesa: 8 anos 1642-1649 max 26966
+Povos indígenas de Taiwan <- fora: 7 anos 1635-1641 max 27757
+Povos indígenas do interior da América do Norte <- Aaniiih: 15 anos 1635-1649 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 15 anos 1635-1649 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 15 anos 1635-1649 max 29415
+Povos indígenas do interior da América do Norte <- Colônias inglesas da América do Norte: 15 anos 1635-1649 max 387067
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 15 anos 1635-1649 max 21285
+Povos indígenas do interior da América do Norte <- Flórida (Espanha): 15 anos 1635-1649 max 532
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 15 anos 1635-1649 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 15 anos 1635-1649 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 15 anos 1635-1649 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 15 anos 1635-1649 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 15 anos 1635-1649 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 15 anos 1635-1649 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 15 anos 1635-1649 max 512824
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 15 anos 1635-1649 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 15 anos 1635-1649 max 13017
+Povos indígenas do interior da América do Norte <- Shoshones: 15 anos 1635-1649 max 72783
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 15 anos 1635-1649 max 716867
+Povos indígenas do interior da América do Norte <- Terra Nova: 15 anos 1635-1649 max 2013
+Povos indígenas do interior da América do Norte <- fora: 15 anos 1635-1649 max 2611000
+Povos sothos e tswanas <- Povos coissãs: 15 anos 1635-1649 max 324198
+Povos sothos e tswanas <- fora: 15 anos 1635-1649 max 115
+Povos tswanas e coranas <- Povos coissãs: 15 anos 1635-1649 max 127030
+Prebostado de Ellwangen <- Eleitorado da Baviera: 15 anos 1635-1649 max 976
+Principado da Abecásia <- fora: 15 anos 1635-1649 max 90
+Principado da Frísia Oriental <- Brandemburgo-Prússia: 15 anos 1635-1649 max 367
+Principado da Frísia Oriental <- Condado de Oldemburgo: 15 anos 1635-1649 max 74
+Principado da Frísia Oriental <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 148
+Principado da Frísia Oriental <- fora: 15 anos 1635-1649 max 2439
+Principado da Moldávia <- Império Otomano: 15 anos 1635-1649 max 415
+Principado da Valáquia <- Principado da Moldávia: 15 anos 1635-1649 max 1649
+Principado de Anhalt-Bernburg <- Brandemburgo-Prússia: 15 anos 1635-1649 max 154
+Principado de Anhalt-Bernburg <- fora: 15 anos 1635-1649 max 537
+Principado de Anhalt-Dessau <- Brandemburgo-Prússia: 15 anos 1635-1649 max 460
+Principado de Anhalt-Dessau <- fora: 15 anos 1635-1649 max 77
+Principado de Anhalt-Köthen <- Brandemburgo-Prússia: 15 anos 1635-1649 max 154
+Principado de Anhalt-Köthen <- fora: 15 anos 1635-1649 max 383
+Principado de Anhalt-Zerbst <- Brandemburgo-Prússia: 15 anos 1635-1649 max 834
+Principado de Anhalt-Zerbst <- Condado de Oldemburgo: 15 anos 1635-1649 max 74
+Principado de Anhalt-Zerbst <- fora: 15 anos 1635-1649 max 303
+Principado de Brunsvique-Wolfenbüttel <- Brandemburgo-Prússia: 15 anos 1635-1649 max 2053
+Principado de Brunsvique-Wolfenbüttel <- fora: 15 anos 1635-1649 max 2364
+Principado de Calenberg (Hanôver) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 614
+Principado de Calenberg (Hanôver) <- Principado de Brunsvique-Wolfenbüttel: 15 anos 1635-1649 max 922
+Principado de Calenberg (Hanôver) <- fora: 15 anos 1635-1649 max 5468
+Principado de Fürstenberg <- Ducado de Württemberg: 12 anos 1638-1649 max 911
+Principado de Fürstenberg <- fora: 15 anos 1635-1649 max 1741
+Principado de Hohenlohe <- Ducado de Württemberg: 12 anos 1638-1649 max 486
+Principado de Hohenlohe <- Eleitorado da Baviera: 15 anos 1635-1649 max 404
+Principado de Hohenlohe <- fora: 15 anos 1635-1649 max 567
+Principado de Hohenzollern-Hechingen <- Ducado de Württemberg: 12 anos 1638-1649 max 165
+Principado de Hohenzollern-Hechingen <- fora: 3 anos 1635-1637 max 247
+Principado de Hohenzollern-Sigmaringen <- Ducado de Württemberg: 12 anos 1638-1649 max 744
+Principado de Hohenzollern-Sigmaringen <- fora: 3 anos 1635-1637 max 744
+Principado de Leiningen <- fora: 15 anos 1635-1649 max 242
+Principado de Lippe <- fora: 15 anos 1635-1649 max 1068
+Principado de Luneburgo (Celle) <- Brandemburgo-Prússia: 15 anos 1635-1649 max 1575
+Principado de Luneburgo (Celle) <- Bremen-Verden (Suécia): 2 anos 1648-1649 max 369
+Principado de Luneburgo (Celle) <- Bremen-Verden (ocupação sueca): 3 anos 1645-1647 max 369
+Principado de Luneburgo (Celle) <- Ducado de Mecklemburgo-Schwerin: 15 anos 1635-1649 max 298
+Principado de Luneburgo (Celle) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 10 anos 1635-1644 max 369
+Principado de Luneburgo (Celle) <- fora: 15 anos 1635-1649 max 10169
+Principado de Montbéliard <- Franco-Condado (Espanha): 13 anos 1635-1647 max 84
+Principado de Neuchâtel <- Antiga Confederação Suíça: 15 anos 1635-1649 max 676
+Principado de Orange <- Reino da França: 15 anos 1635-1649 max 266
+Principado de Reuss-Gera (linha mais nova) <- fora: 15 anos 1635-1649 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- Eleitorado da Saxônia: 15 anos 1635-1649 max 79
+Principado de Salm-Salm <- Ducado da Lorena (ocupação francesa): 13 anos 1635-1647 max 164
+Principado de Salm-Salm <- fora: 13 anos 1635-1647 max 82
+Principado de Schaumburg-Lippe <- fora: 3 anos 1647-1649 max 303
+Principado de Schwarzburg-Rudolstadt <- Brandemburgo-Prússia: 15 anos 1635-1649 max 464
+Principado de Schwarzburg-Rudolstadt <- fora: 15 anos 1635-1649 max 706
+Principado de Schwarzburg-Sondershausen <- Brandemburgo-Prússia: 15 anos 1635-1649 max 310
+Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbüttel: 15 anos 1635-1649 max 77
+Principado de Schwarzburg-Sondershausen <- fora: 15 anos 1635-1649 max 626
+Principado de Waldeck <- Brandemburgo-Prússia: 15 anos 1635-1649 max 309
+Principado de Waldeck <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 466
+Principado de Waldeck <- fora: 15 anos 1635-1649 max 387
+Principado-Arcebispado de Salzburgo <- Eleitorado da Baviera: 15 anos 1635-1649 max 415
+Principado-Arcebispado de Salzburgo <- Monarquia de Habsburgo: 15 anos 1635-1649 max 927
+Principado-Bispado da Basileia <- Antiga Confederação Suíça: 15 anos 1635-1649 max 1512
+Principado-Bispado de Augsburgo <- Eleitorado da Baviera: 15 anos 1635-1649 max 2735
+Principado-Bispado de Augsburgo <- Monarquia de Habsburgo: 15 anos 1635-1649 max 84
+Principado-Bispado de Bamberg <- Eleitorado da Baviera: 15 anos 1635-1649 max 3032
+Principado-Bispado de Bamberg <- fora: 15 anos 1635-1649 max 317
+Principado-Bispado de Constança <- Ducado de Württemberg: 12 anos 1638-1649 max 417
+Principado-Bispado de Constança <- fora: 15 anos 1635-1649 max 500
+Principado-Bispado de Eichstätt <- Eleitorado da Baviera: 15 anos 1635-1649 max 1219
+Principado-Bispado de Espira <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 81
+Principado-Bispado de Espira <- fora: 15 anos 1635-1649 max 567
+Principado-Bispado de Estrasburgo <- Ducado de Württemberg: 12 anos 1638-1649 max 164
+Principado-Bispado de Estrasburgo <- fora: 15 anos 1635-1649 max 740
+Principado-Bispado de Fulda <- Brandemburgo-Prússia: 15 anos 1635-1649 max 79
+Principado-Bispado de Fulda <- Eleitorado da Baviera: 15 anos 1635-1649 max 633
+Principado-Bispado de Fulda <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 472
+Principado-Bispado de Fulda <- fora: 15 anos 1635-1649 max 864
+Principado-Bispado de Halberstadt <- Brandemburgo-Prússia: 13 anos 1635-1647 max 2066
+Principado-Bispado de Halberstadt <- fora: 13 anos 1635-1647 max 385
+Principado-Bispado de Hildesheim <- Brandemburgo-Prússia: 7 anos 1643-1649 max 76
+Principado-Bispado de Hildesheim <- fora: 15 anos 1635-1649 max 1751
+Principado-Bispado de Liège <- Países Baixos Espanhóis: 15 anos 1635-1649 max 4235
+Principado-Bispado de Liège <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 78
+Principado-Bispado de Lübeck <- Condado de Oldemburgo: 15 anos 1635-1649 max 73
+Principado-Bispado de Lübeck <- fora: 15 anos 1635-1649 max 291
+Principado-Bispado de Münster <- Condado de Oldemburgo: 15 anos 1635-1649 max 1870
+Principado-Bispado de Münster <- República das Sete Províncias Unidas: 15 anos 1635-1649 max 75
+Principado-Bispado de Münster <- fora: 15 anos 1635-1649 max 8656
+Principado-Bispado de Osnabrück <- Condado de Oldemburgo: 7 anos 1643-1649 max 678
+Principado-Bispado de Osnabrück <- fora: 7 anos 1643-1649 max 1969
+Principado-Bispado de Paderborn <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 154
+Principado-Bispado de Paderborn <- Principado de Brunsvique-Wolfenbüttel: 15 anos 1635-1649 max 307
+Principado-Bispado de Paderborn <- fora: 15 anos 1635-1649 max 1997
+Principado-Bispado de Passau <- Eleitorado da Baviera: 15 anos 1635-1649 max 980
+Principado-Bispado de Passau <- Monarquia de Habsburgo: 15 anos 1635-1649 max 82
+Principado-Bispado de Worms <- fora: 15 anos 1635-1649 max 80
+Principado-Bispado de Würzburg <- Brandemburgo-Prússia: 15 anos 1635-1649 max 316
+Principado-Bispado de Würzburg <- Eleitorado da Baviera: 15 anos 1635-1649 max 3676
+Principado-Bispado de Würzburg <- fora: 15 anos 1635-1649 max 2222
+Principados de Nassau <- Brandemburgo-Prússia: 15 anos 1635-1649 max 79
+Principados de Nassau <- Landgraviato de Hesse-Darmstadt: 15 anos 1635-1649 max 952
+Principados de Nassau <- Landgraviato de Hesse-Kassel: 15 anos 1635-1649 max 392
+Principados de Nassau <- Reino da França: 2 anos 1648-1649 max 325
+Principados de Nassau <- fora: 15 anos 1635-1649 max 2404
+Principados de Oettingen <- Eleitorado da Baviera: 15 anos 1635-1649 max 897
+Províncias da Venezuela (Espanha) <- Povos indígenas: 15 anos 1635-1649 max 248
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Cidade Livre de Bremen: 10 anos 1635-1644 max 74
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Condado de Oldemburgo: 10 anos 1635-1644 max 224
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 10 anos 1635-1644 max 2529
+Príncipe-Bispado de Montenegro <- Império Otomano: 15 anos 1635-1649 max 2100
+Príncipe-Bispado de Montenegro <- República de Veneza: 15 anos 1635-1649 max 92
+Príncipe-Bispado de Trento <- Espanha: 15 anos 1635-1649 max 600
+Puelmapu (mapuches, ranqueles e tehuelches) <- Capitania-Geral do Chile (Espanha): 15 anos 1635-1649 max 1036
+Puelmapu (mapuches, ranqueles e tehuelches) <- Vice-Reino do Peru (Espanha): 15 anos 1635-1649 max 419254
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 15 anos 1635-1649 max 290
+Pérsia <- Canato de Khiva: 15 anos 1635-1649 max 195
+Pérsia <- Império Mogol: 15 anos 1635-1649 max 177302
+Pérsia <- Império Otomano: 3 anos 1635-1637 max 60329
+Pérsia <- fora: 15 anos 1635-1649 max 1911
+Pés-Pretos <- Shoshones: 15 anos 1635-1649 max 610
+Quapaw <- Povos indígenas: 15 anos 1635-1649 max 100
+Quirguizes do Ienissei (tributários do Canato Zungar) <- Czarado da Rússia: 15 anos 1635-1649 max 89804
+Quirguizes do Pamir Oriental <- Canato de Bukhara: 15 anos 1635-1649 max 19294
+Quirguizes do Pamir Oriental <- fora: 1 anos 1646-1646 max 98
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato Cazaque: 15 anos 1635-1649 max 5262
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato de Bukhara: 15 anos 1635-1649 max 7385
+Reino Itzá (Nojpetén) <- Capitania-Geral da Guatemala (Espanha): 15 anos 1635-1649 max 9503
+Reino Itzá (Nojpetén) <- Vice-Reino da Nova Espanha (Espanha): 15 anos 1635-1649 max 3089
+Reino Mosquito <- Capitania-Geral da Guatemala (Espanha): 15 anos 1635-1649 max 19314
+Reino Pondo (Pondolândia) <- Povos coissãs: 15 anos 1635-1649 max 9636
+Reino Tonga (Maputaland) <- Povos coissãs: 15 anos 1635-1649 max 6501
+Reino da Escócia <- Commonwealth da Inglaterra: 1 anos 1649-1649 max 2390
+Reino da Escócia <- Reino da Inglaterra: 10 anos 1635-1648 max 2390
+Reino da Escócia <- fora: 4 anos 1642-1645 max 2390
+Reino da França <- Antiga Confederação Suíça: 15 anos 1635-1649 max 168
+Reino da França <- Ducado da Lorena (ocupação francesa): 15 anos 1635-1649 max 3006
+Reino da França <- Ducado de Saboia: 15 anos 1635-1649 max 701
+Reino da França <- Franco-Condado (Espanha): 15 anos 1635-1649 max 84
+Reino da França <- Países Baixos Espanhóis: 15 anos 1635-1649 max 3162
+Reino da França <- fora: 15 anos 1635-1649 max 3489
+Reino da Inglaterra <- Reino da Escócia: 4 anos 1642-1645 max 142
+Reino da Inglaterra <- fora: 4 anos 1642-1645 max 148544
+Reino da Irlanda <- fora: 9 anos 1641-1649 max 81978
+Reino de Cachar <- Império Mogol: 15 anos 1635-1649 max 112
+Reino de Cachar <- Reino Ahom (Assam): 15 anos 1635-1649 max 9543
+Reino de Cachar <- Reino de Manipur: 15 anos 1635-1649 max 112
+Reino de Imereti <- Principado da Mingrélia: 15 anos 1635-1649 max 2627
+Reino de Jaintia <- Império Mogol: 15 anos 1635-1649 max 4590
+Reino de Ladakh (dinastia Namgyal) <- Canato Khoshut (Tibete): 8 anos 1642-1649 max 117766
+Reino de Ladakh (dinastia Namgyal) <- Império Mogol: 15 anos 1635-1649 max 19126
+Reino de Ladakh (dinastia Namgyal) <- fora: 15 anos 1635-1649 max 119115
+Reino de Lan Xang <- Lan Na (vassalo da Birmânia): 15 anos 1635-1649 max 116
+Reino de Lan Xang <- Reino de Ayutthaya (Sião): 15 anos 1635-1649 max 104382
+Reino de Lan Xang <- fora: 15 anos 1635-1649 max 1633
+Reino de Lombok (Mataram) <- fora: 15 anos 1635-1649 max 4166
+Reino de Madurai (naiaques) <- fora: 15 anos 1635-1649 max 88338
+Reino de Mrauk-U (Arracão) <- Império Mogol: 15 anos 1635-1649 max 15931
+Reino de Siquim <- Butão: 1 anos 1649-1649 max 986
+Reino de Siquim <- Império Mogol: 15 anos 1635-1649 max 6590
+Reino de Toungoo (Birmânia) <- Canato Khoshut (Tibete): 8 anos 1642-1649 max 111
+Reino de Toungoo (Birmânia) <- Império Mogol: 15 anos 1635-1649 max 113
+Reino de Toungoo (Birmânia) <- Reino de Ayutthaya (Sião): 15 anos 1635-1649 max 46861
+Reino de Toungoo (Birmânia) <- fora: 11 anos 1635-1649 max 111
+Reino do Camboja <- Reino de Ayutthaya (Sião): 15 anos 1635-1649 max 38200
+Reino do Camboja <- fora: 15 anos 1635-1649 max 485
+Reinos de Bali (independentes) <- fora: 15 anos 1635-1649 max 5149
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 15 anos 1635-1649 max 68068
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Império Otomano: 1 anos 1635-1635 max 7957
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Pérsia: 15 anos 1635-1649 max 15063
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Reino de Imereti: 15 anos 1635-1649 max 640
+Reinos rajputes (vassalos do Império Mogol) <- Império Mogol: 15 anos 1635-1649 max 267174
+República das Duas Nações <- Brandemburgo-Prússia: 15 anos 1635-1649 max 2437
+República das Duas Nações <- Canato da Crimeia: 15 anos 1635-1649 max 1078
+República das Duas Nações <- Czarado da Rússia: 15 anos 1635-1649 max 36071
+República das Duas Nações <- Ducado da Curlândia e Semigália: 15 anos 1635-1649 max 137
+República das Duas Nações <- Império Otomano: 15 anos 1635-1649 max 3981
+República das Duas Nações <- Monarquia de Habsburgo: 15 anos 1635-1649 max 1204
+República das Duas Nações <- Principado da Moldávia: 2 anos 1648-1649 max 82
+República das Duas Nações <- Suécia: 15 anos 1635-1649 max 340
+República das Duas Nações <- fora: 15 anos 1635-1649 max 67818
+República das Sete Províncias Unidas <- Países Baixos Espanhóis: 15 anos 1635-1649 max 78
+República das Sete Províncias Unidas <- fora: 15 anos 1635-1649 max 155
+República das Três Ligas (Grisões) <- Antiga Confederação Suíça: 15 anos 1635-1649 max 5781
+República das Três Ligas (Grisões) <- Espanha: 15 anos 1635-1649 max 4107
+República das Três Ligas (Grisões) <- Monarquia de Habsburgo: 15 anos 1635-1649 max 169
+República das Três Ligas (Grisões) <- Príncipe-Bispado de Trento: 15 anos 1635-1649 max 85
+República de Gênova <- Ducado de Saboia: 15 anos 1635-1649 max 264
+República de Veneza <- Espanha: 15 anos 1635-1649 max 7526
+República de Veneza <- Império Otomano: 15 anos 1635-1649 max 92
+República de Veneza <- Monarquia de Habsburgo: 15 anos 1635-1649 max 2093
+República de Veneza <- Príncipe-Bispado de Trento: 15 anos 1635-1649 max 172
+República de Veneza <- fora: 5 anos 1645-1649 max 202
+República do Valais <- Antiga Confederação Suíça: 15 anos 1635-1649 max 4375
+República do Valais <- Espanha: 15 anos 1635-1649 max 344
+Rossilhão (ocupação francesa) <- fora: 8 anos 1642-1649 max 366
+Santo Domingo (Espanha) <- fora: 15 anos 1635-1649 max 352
+Senhores Bầu (Tuyên Quang) <- fora: 15 anos 1635-1649 max 16035
+Shoshones <- Utes: 15 anos 1635-1649 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Canato de Bukhara: 15 anos 1635-1649 max 20969
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Czarado da Rússia: 15 anos 1635-1649 max 590
+Shughnan, Rushan e Wakhan (principados do Pamir) <- fora: 1 anos 1646-1646 max 197
+Sich de Zaporíjia (autônoma) <- Canato da Crimeia: 15 anos 1635-1649 max 11956
+Sich de Zaporíjia (autônoma) <- República das Duas Nações: 13 anos 1635-1647 max 56798
+Sich de Zaporíjia (autônoma) <- fora: 15 anos 1635-1649 max 61995
+Suazilândia <- Povos coissãs: 15 anos 1635-1649 max 16959
+Sultanato Funje <- Egito (eialete otomano): 15 anos 1635-1649 max 51394
+Sultanato Funje <- Tuaregues: 15 anos 1635-1649 max 270133
+Sultanato Funje <- fora: 15 anos 1635-1649 max 663747
+Sultanato de Aceh <- fora: 15 anos 1635-1649 max 12142
+Sultanato de Banjar <- Brunei: 15 anos 1635-1649 max 248
+Sultanato de Banjar <- fora: 15 anos 1635-1649 max 355609
+Sultanato de Johor-Riau <- Kedah, Kelantan e Terengganu (tributários do Sião): 15 anos 1635-1649 max 494
+Sultanato de Johor-Riau <- Malaca (Holanda): 9 anos 1641-1649 max 248
+Sultanato de Johor-Riau <- fora: 15 anos 1635-1649 max 128631
+Sultanato de Palembang <- fora: 15 anos 1635-1649 max 95519
+Sultanato de Perak <- Kedah, Kelantan e Terengganu (tributários do Sião): 15 anos 1635-1649 max 370
+Sultanato de Perak <- fora: 15 anos 1635-1649 max 20005
+Sultanato de Sulu <- Filipinas (Espanha): 15 anos 1635-1649 max 1601
+Sultanatos do Sul da Arábia <- fora: 15 anos 1635-1649 max 1195
+Suécia <- Czarado da Rússia: 15 anos 1635-1649 max 31470
+Suécia <- Dinamarca-Noruega: 9 anos 1635-1643 max 5438
+Suécia <- Ducado da Curlândia e Semigália: 15 anos 1635-1649 max 1021
+Suécia <- fora: 6 anos 1644-1649 max 7023
+São Tomé (ocupação holandesa) <- fora: 7 anos 1641-1647 max 744
+Territórios Árticos Britânicos <- T'atsaot'ine: 15 anos 1635-1649 max 214461
+Tibete (dinastia Tsangpa) <- Butão: 7 anos 1635-1641 max 109
+Tibete (dinastia Tsangpa) <- Dinastia Ming: 7 anos 1635-1641 max 23771
+Tibete (dinastia Tsangpa) <- Império Mogol: 7 anos 1635-1641 max 439
+Tibete (dinastia Tsangpa) <- Kokonor (Khoshut, Güshi Khan): 5 anos 1637-1641 max 100323
+Tibete (dinastia Tsangpa) <- Kokonor (mongóis): 2 anos 1635-1636 max 100323
+Tibete (dinastia Tsangpa) <- Reino de Toungoo (Birmânia): 7 anos 1635-1641 max 109
+Tibete (dinastia Tsangpa) <- fora: 7 anos 1635-1641 max 913894
+Tihama (xarifes de Abu Arish) <- Império Otomano: 15 anos 1635-1649 max 14426
+Timor Português <- fora: 15 anos 1635-1649 max 12865
+Transbaikália (buriates e evenques) <- Czarado da Rússia: 15 anos 1635-1649 max 758
+Transbaikália (buriates e evenques) <- Dinastia Ming: 3 anos 1641-1643 max 1577
+Transbaikália (buriates e evenques) <- Império Qing: 6 anos 1644-1649 max 1577
+Tribos mouras e árabes (Hodh e Azawad) <- Tuaregues: 15 anos 1635-1649 max 298351
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 15 anos 1635-1649 max 906
+Tribos saarauis <- Tuaregues: 15 anos 1635-1649 max 94004
+Tribos saarauis <- fora: 15 anos 1635-1649 max 457763
+Tribos turcomanas <- Canato Cazaque: 15 anos 1635-1649 max 74576
+Tribos turcomanas <- Canato de Bukhara: 15 anos 1635-1649 max 66679
+Tribos turcomanas <- Canato de Khiva: 15 anos 1635-1649 max 203784
+Tribos turcomanas <- Império Mogol: 11 anos 1638-1648 max 201
+Tribos turcomanas <- Pérsia: 15 anos 1635-1649 max 122072
+Tribos turcomanas <- fora: 15 anos 1635-1649 max 42144
+Tribos árabes <- Império Otomano: 15 anos 1635-1649 max 77330
+Tribos árabes <- Sultanatos do Sul da Arábia: 15 anos 1635-1649 max 588
+Tribos árabes <- Xerifado de Meca (Império Otomano): 15 anos 1635-1649 max 192140
+Tribos árabes <- fora: 15 anos 1635-1649 max 460529
+Tripolitânia otomana <- Egito (eialete otomano): 15 anos 1635-1649 max 321
+Tripolitânia otomana <- Tuaregues: 15 anos 1635-1649 max 1843
+Tripolitânia otomana <- fora: 15 anos 1635-1649 max 1107
+Tréveris (ocupação espanhola) <- fora: 10 anos 1635-1644 max 160
+Tuaregues <- fora: 15 anos 1635-1649 max 1884697
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 15 anos 1635-1649 max 164498
+Tânger (Espanha) <- fora: 3 anos 1640-1642 max 201
+Tânger (Portugal) <- fora: 12 anos 1635-1649 max 201
+Valtelina (ocupação francesa) <- Espanha: 2 anos 1635-1636 max 3168
+Vechta (guarnição sueca) <- Condado de Oldemburgo: 3 anos 1647-1649 max 225
+Vechta (guarnição sueca) <- fora: 3 anos 1647-1649 max 75
+Vercelli (ocupação espanhola) <- Ducado de Saboia: 12 anos 1638-1649 max 349
+Vice-Reino da Nova Espanha (Espanha) <- Caddo: 15 anos 1635-1649 max 3501
+Vice-Reino da Nova Espanha (Espanha) <- Pima: 15 anos 1635-1649 max 3371
+Vice-Reino da Nova Espanha (Espanha) <- Shoshones: 15 anos 1635-1649 max 184176
+Vice-Reino da Nova Espanha (Espanha) <- fora: 15 anos 1635-1649 max 1702
+Vice-Reino do Peru (Espanha) <- Esse ejja: 15 anos 1635-1649 max 8245
+Vice-Reino do Peru (Espanha) <- Karijona: 15 anos 1635-1649 max 4584
+Vice-Reino do Peru (Espanha) <- Miranha: 15 anos 1635-1649 max 11646
+Vice-Reino do Peru (Espanha) <- Muina Murui / Murui-Muinanɨ: 15 anos 1635-1649 max 16107
+Vice-Reino do Peru (Espanha) <- Pacahuara: 15 anos 1635-1649 max 7902
+Vice-Reino do Peru (Espanha) <- Povos indígenas: 15 anos 1635-1649 max 62274
+Vice-Reino do Peru (Espanha) <- Tanimuka: 15 anos 1635-1649 max 5576
+Vice-Reino do Peru (Espanha) <- fora: 15 anos 1635-1649 max 421895
+Wangkamana <- Andegerebenha: 15 anos 1635-1649 max 7542
+Wichita <- Caddo: 15 anos 1635-1649 max 103
+Xeicados da costa do Golfo Pérsico <- fora: 15 anos 1635-1649 max 681
+Xerifado de Meca (Império Otomano) <- Império Otomano: 15 anos 1635-1649 max 465
+Xerifado de Meca (Império Otomano) <- fora: 15 anos 1635-1649 max 355
+Xhosas e tembus (independentes) <- Povos coissãs: 15 anos 1635-1649 max 44004
+Yurí <- Povos indígenas: 15 anos 1635-1649 max 372
+Zanzibar e Pemba (reinos suaílis, tributários de Portugal) <- fora: 15 anos 1635-1649 max 123
+Zhoushan (príncipe de Lu, Ming do Sul) <- Império Qing: 5 anos 1645-1649 max 430
+Áreas tribais pashtuns e Chitral <- Canato de Bukhara: 14 anos 1635-1649 max 99
+Áreas tribais pashtuns e Chitral <- Império Mogol: 15 anos 1635-1649 max 84237
+Áreas tribais pashtuns e Chitral <- Pérsia: 4 anos 1635-1649 max 846
+Áreas tribais pashtuns e Chitral <- fora: 12 anos 1638-1649 max 2106
+Índias Orientais Holandesas <- Brunei: 15 anos 1635-1649 max 619
+Índias Orientais Holandesas <- Sultanato de Aceh: 15 anos 1635-1649 max 371
+Índias Orientais Holandesas <- Timor Português: 15 anos 1635-1649 max 8790
+Índias Orientais Holandesas <- fora: 15 anos 1635-1649 max 736836
+Đại Việt (dinastia Lê, senhores Trịnh) <- Dinastia Ming: 9 anos 1635-1643 max 2069
+Đại Việt (dinastia Lê, senhores Trịnh) <- Ming do Sul (Hongguang): 1 anos 1644-1644 max 2069
+Đại Việt (dinastia Lê, senhores Trịnh) <- Ming do Sul (Longwu): 1 anos 1645-1645 max 2069
+Đại Việt (dinastia Lê, senhores Trịnh) <- Ming do Sul (Yongli): 3 anos 1647-1649 max 2069
+Đại Việt (dinastia Lê, senhores Trịnh) <- fora: 15 anos 1635-1649 max 187915

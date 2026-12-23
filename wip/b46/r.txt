@@ -1,0 +1,513 @@
+Suécia dinamarquesa km² 81685
+Pomerânia Oriental km² 15741
+Lauenburg e Bütow km² 2492
+Halberstadt e Minden no OHM: False True
+Halberstadt km² 2670
+Minden km² 1172
+SEM EFEITO 1635-1643 DEU Principado-Bispado de Espira
+Alsácia km² 9625
+Marburgo km² 1393
+Schaumburg: ['Principado de Schaumburg-Lippe']
+Coburgo km² 369
+Eisenach km² 780
+Hildesheim, parte de Calenberg km² 163
+SEM EFEITO 1635-1639 ESP Ceuta (Portugal, União Ibérica)
+Castro e Ronciglione km² 1082
+Iraque safávida km² 107708
+Tihama otomana km² 8755
+Wendat km² 2576
+SEM EFEITO 1635-1642 FRA Povos da Guiana (caribes, aruaques e outros)
+divisão 23
+acertos
+les 32
+dinam sem nome: {'d'}
+dinam 32
+esca sem nome: {'d'}
+esca 33
+ing sem nome: {'p'}
+ing 35
+irl sem nome: {'d'}
+irl 37
+cat sem nome: {'e'}
+cat 37
+hung 41
+tran sem nome: {'a'}
+tran 42
+belg sem nome: {'f'}
+belg 45
+basra sem nome: {'o'}
+basra 45
+afeg 46
+hasa sem nome: {'x'}
+hasa 47
+india 71
+assam 76
+nepal 77
+ceilao 77
+vietna sem nome: {'tr'}
+vietna 79
+java sem nome: {'o'}
+java 81
+minang 82
+nacoes sem nome: {'fx', 'eu'}
+nacoes 90
+haud sem nome: {'x'}
+haud 96
+nholl 111
+sib sem nome: {'r'}
+sib 123
+wall sem nome: {'cl'}
+wall 123
+puel sem nome: {'ar'}
+puel 124
+brh sem nome: {'p'}
+brh 127
+mar 128
+saara sem nome: {'u', 't', 's'}
+saara 129
+fezzan sem nome: {'o'}
+fezzan 130
+ao sem nome: {'x'}
+ao 133
+ac sem nome: {'x'}
+ac 135
+az sem nome: {'x', 'bt'}
+az 136
+ae sem nome: {'x'}
+ae 137
+sul sem nome: {'x'}
+sul 138
+ch sem nome: {'eth'}
+ch 139
+sud 140
+zonas desenhadas 145
+2814 zonas
+zonas 61
+escolha 71
+892 formas 671 nomes 261
+892 formas 671 nomes; vértices 2731007
+NOVOS
+Abadia Principesca de Kempten 1635 1649
+Abadia Principesca de Stavelot-Malmedy 1635 1649
+Abadia de São Brás 1635 1649
+Afares (Aussa e outros sultanatos) 1635 1649
+Aldeias de Nias 1635 1649
+Alsácia (ocupação francesa) 1635 1647
+Angola (ocupação holandesa) 1641 1647
+Anguila 1635 1649
+Arcebispado de Magdeburgo (administrador saxão) 1635 1649
+Arzila (Espanha) 1635 1649
+Assentamento de Belize (inglês) 1635 1649
+Azov (cossacos do Don) 1637 1641
+Baden-Durlach (dado a Baden-Baden pelo imperador) 1635 1647
+Baixa Núbia (kashifs, Egito) 1635 1649
+Baixo Syr Darya (cazaques e caracalpaques) 1635 1649
+Baltistão (maqpons de Skardu) 1635 1649
+Bejas (hadendoas, beni-amer e outros) 1635 1649
+Benfeld (guarnição sueca) 1635 1649
+Betsimisarakas, betsileos, sacalavas e outros (independentes) 1635 1649
+Brasil Holandês (praças do litoral) 1645 1649
+Breisach (Bernardo de Saxe-Weimar) 1638 1638
+Breisach (ocupação francesa) 1639 1647
+Brisgóvia (Bernardo de Saxe-Weimar) 1638 1638
+Brisgóvia (ocupação francesa) 1639 1649
+Cabília (independente) 1635 1649
+Cafiristão 1635 1649
+Canato Calmuco (sob suserania russa) 1635 1649
+Canato de Kalat 1635 1649
+Canato de Yarkent 1635 1649
+Canatos uzbeques e Badakhshan 1635 1649
+Cao Bằng (dinastia Mạc) 1635 1649
+Casale (guarnição francesa) 1635 1649
+Catalunha (revolta dos Segadores) 1640 1640
+Catalunha (sob o rei da França) 1641 1649
+Ceilão 1635 1649
+Ceilão Holandês 1640 1649
+Champa (Kauthara) 1635 1649
+Champa (Panduranga) 1635 1649
+Cheb (ocupação sueca) 1647 1648
+Chechênia e Daguestão (povos e canatos independentes) 1635 1649
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) 1635 1649
+Chefaturas xonas 1635 1649
+Chefias de Chota Nagpur (nagvanshis, cheros e outros) 1635 1649
+Chefias do oeste do Punjab (siais, tiwanas e outros) 1635 1649
+Chitradurga (naiaques) 1635 1649
+Cidade Livre Imperial de Aachen 1635 1649
+Cidade Livre Imperial de Colônia 1635 1649
+Cidade Livre Imperial de Estrasburgo 1635 1649
+Cidade Livre Imperial de Mühlhausen 1635 1649
+Cidade Livre Imperial de Nuremberg 1635 1649
+Cidade Livre Imperial de Rothenburg 1635 1649
+Cidade Livre Imperial de Rottweil 1635 1649
+Cidade Livre Imperial de Ulm 1635 1649
+Cidade Livre de Frankfurt 1635 1649
+Cidade de Brunsvique 1635 1649
+Cidade de Erfurt 1635 1635
+Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras) 1635 1649
+Cidades-Estado suaílis (sob influência portuguesa) 1635 1649
+Clãs somalis 1635 1649
+Cochinchina (senhores Nguyễn) 1635 1649
+Comancheria (comanches e kiowas) 1635 1649
+Comunidades livres de Djaro-Belokani 1635 1649
+Condado de Bentheim (penhorado a Hanôver) 1635 1649
+Condado de Erbach 1635 1649
+Condado de Hanau 1635 1649
+Condado de Lingen (Casa de Orange) 1635 1649
+Condado de Löwenstein-Wertheim 1635 1649
+Condado de Moers (Casa de Orange) 1635 1649
+Condado de Novellara e Bagnolo 1635 1649
+Condado de Tecklenburg 1635 1649
+Condados de Isenburg 1635 1649
+Condados de Sayn-Wittgenstein 1635 1649
+Condados de Solms 1635 1649
+Confederação Fante 1635 1649
+Confederação Haudenosaunee (iroqueses) 1635 1649
+Confederação Wendat (hurões) 1635 1648
+Datong (Jiang Xiang, revolta contra os Qing) 1648 1648
+Dinamarca (ocupação sueca) 1644 1644
+Distrito comum russo-norueguês (Pasvik e Petchenga) 1635 1649
+Ducado da Prússia (Brandemburgo, feudo polonês) 1635 1649
+Ducado de Berg (Palatinado) 1635 1649
+Ducado de Guastalla 1635 1649
+Ducado de Holstein (Dinamarca) 1635 1649
+Ducado de Holstein-Gottorp 1635 1649
+Ducado de Jülich (Palatinado) 1635 1649
+Ducado de Massa e Carrara 1635 1649
+Ducado de Mirandola 1635 1649
+Ducado de Mântua 1635 1649
+Ducado de Saxe-Altemburgo 1635 1649
+Ducado de Saxe-Coburgo-Eisenach 1635 1637
+Ducado de Saxe-Eisenach 1640 1643
+Ducado de Saxe-Gota 1640 1649
+Ducado de Saxe-Lauenburgo 1635 1649
+Ducado de Saxe-Weimar 1635 1649
+Ducado de Württemberg (ocupação imperial) 1635 1637
+Ducado do Palatinado-Neuburgo 1635 1649
+Ducado do Palatinado-Sulzbach 1635 1649
+Ducado do Palatinado-Zweibrücken 1635 1649
+Egito (beis mamelucos, eialete otomano) 1635 1649
+Eialete de Baçorá (casa de Afrasiab) 1635 1649
+Eleitorado de Colônia 1635 1649
+Eleitorado de Mogúncia 1635 1649
+Eleitorado de Tréveris 1635 1649
+Eleitorado do Palatinado 1649 1649
+Emirado de Adrar 1635 1649
+Emirado de Bani Khalid (Hasa e Qatif) 1635 1649
+Emirado de Harar 1635 1649
+Emirados mouros (Trarza, Brakna e Tagant) 1635 1649
+Erfurt (guarnição sueca) 1636 1649
+Erivã (ocupação otomana) 1635 1635
+Escânia, Halland e Blekinge (ocupação sueca) 1644 1644
+Estados Karenni 1635 1649
+Estados akyem 1635 1649
+Estados axantis (vassalos de Denkyira) 1635 1649
+Estados de Borgu 1635 1649
+Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros) 1635 1649
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 1635 1649
+Estados rajaputes das colinas do Punjab 1635 1649
+Fez (facções locais) 1635 1640
+Fezzan (Awlad Muhammad) 1635 1649
+Formosa Espanhola 1635 1641
+Fort-Dauphin (França) 1643 1649
+Frankenthal (guarnição espanhola) 1635 1649
+Futa Toro (dinastia Denianke) 1635 1649
+Granada (caribes) 1635 1648
+Guam (chamorros) 1635 1649
+Głogów (ocupação sueca) 1642 1649
+Hereros 1635 1649
+Hispaniola ocidental (bucaneiros, reivindicada pela Espanha) 1635 1649
+Ilha Providência (Inglaterra) 1635 1640
+Ilhas Andamão e Nicobar (povos indígenas) 1635 1649
+Ilhas Carolinas e Palau (chefias independentes) 1635 1649
+Imamato do Iêmen 1635 1649
+Império Lunda 1635 1649
+Inglaterra (áreas do rei Carlos I) 1642 1645
+Irlanda (confederados católicos e realistas) 1649 1649
+Irlanda (ocupação inglesa) 1649 1649
+Irlanda (rebelião de 1641) 1641 1641
+Irlanda Confederada (Kilkenny) 1642 1648
+Jarais (Reis do Fogo e da Água) 1635 1649
+Jihlava (ocupação sueca) 1645 1646
+Karategin e Darvaz (principados independentes) 1635 1649
+Kham (rei de Beri e outros) 1635 1639
+Kharan e Chagai (chefes balúchis) 1635 1649
+La Mamora (Espanha) 1635 1649
+Landgraviato de Hesse-Homburg 1635 1649
+Larache (Espanha) 1635 1649
+Leipzig (ocupação sueca) 1642 1649
+Lenapes 1635 1649
+Maguindanao, Buayan e Lanao (sultanatos moros) 1635 1649
+Margraviato de Baden-Baden 1635 1649
+Margraviato de Baden-Durlach 1648 1649
+Margraviato de Brandemburgo-Ansbach 1635 1649
+Margraviato de Brandemburgo-Bayreuth 1635 1649
+Marianas do Norte (chamorros) 1635 1649
+Marrocos 1635 1649
+Marrocos (dinastia saadiana) 1635 1649
+Mascate e Omã 1635 1649
+Mascate e praças portuguesas de Omã 1635 1649
+Mazagão (Portugal) 1635 1649
+Minden (ocupação sueca) 1635 1649
+Ming do Sul (príncipe de Lu, em Shaoxing) 1645 1645
+Mogúncia (ocupação sueca) 1635 1635
+Mombaça (Portugal) 1635 1649
+Montes Nuba (Taqali e outros) 1635 1649
+Médio Reno (guarnições francesas) 1644 1649
+Nababado de Savanur 1635 1649
+Nagapattinam (Portugal) 1635 1649
+Naiaques de Gingee 1635 1648
+Namas e orlams 1635 1649
+Nação Cherokee 1635 1649
+Nação Chickasaw 1635 1649
+Nação Choctaw 1635 1649
+Nação Creek (muscogees) 1635 1649
+Nepal 1635 1649
+Neutros (attawandarons) 1635 1649
+Norte da Inglaterra (ocupação escocesa) 1640 1640
+Norte de Marrocos (al-Ayachi, Salé) 1635 1640
+Novos Países Baixos (Holanda) 1635 1649
+Nápoles (República Napolitana) 1647 1647
+Ojíbuas e odawas 1635 1649
+Olomouc (ocupação sueca) 1642 1649
+Ordem Teutônica 1635 1649
+Orã e Mers el-Kébir (Espanha) 1635 1649
+Osnabrück (ocupação sueca) 1635 1642
+Palatinado Renano (ocupação bávara) 1635 1648
+Palatinado Renano (ocupação espanhola) 1635 1643
+Países Baixos Espanhóis (ocupação francesa) 1637 1649
+Philippsburg (ocupação francesa) 1635 1649
+Piombino e Porto Longone (ocupação francesa) 1646 1649
+Potawatomis 1635 1649
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) 1635 1649
+Povos bataks 1635 1649
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) 1635 1649
+Povos da Guiana (caribes, aruaques e outros) 1635 1649
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) 1635 1649
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) 1635 1649
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) 1635 1649
+Povos dayaks (interior de Bornéu) 1635 1649
+Povos do Amur (daurs, evenques e nanais) 1635 1649
+Povos do alto Nilo (dincas, nueres, chilucos e outros) 1635 1649
+Povos e chefias da África Central 1635 1649
+Povos e chefias da África Ocidental 1635 1649
+Povos e chefias da África Oriental 1635 1649
+Povos fueguinos (selknam, yámana e outros) 1635 1649
+Povos indígenas de Taiwan 1635 1649
+Povos indígenas do interior da América do Norte 1635 1649
+Povos sothos e tswanas 1635 1649
+Povos torajas 1635 1649
+Povos tswanas e coranas 1635 1649
+Praga (margem esquerda, ocupação sueca) 1648 1648
+Praças da fronteira francesa (ocupação espanhola) 1636 1637
+Praças portuguesas do Canará 1635 1649
+Praças portuguesas do Malabar 1635 1649
+Prebostado de Berchtesgaden 1635 1649
+Prebostado de Ellwangen 1635 1649
+Principado da Frísia Oriental 1635 1649
+Principado de Anhalt-Bernburg 1635 1649
+Principado de Anhalt-Dessau 1635 1649
+Principado de Anhalt-Köthen 1635 1649
+Principado de Anhalt-Zerbst 1635 1649
+Principado de Calenberg (Hanôver) 1635 1649
+Principado de Fürstenberg 1635 1649
+Principado de Hohenlohe 1635 1649
+Principado de Hohenzollern-Hechingen 1635 1649
+Principado de Hohenzollern-Sigmaringen 1635 1649
+Principado de Leiningen 1635 1649
+Principado de Lippe 1635 1649
+Principado de Luneburgo (Celle) 1635 1649
+Principado de Montbéliard 1635 1649
+Principado de Neuchâtel 1635 1649
+Principado de Orange 1635 1649
+Principado de Piombino 1635 1645
+Principado de Reuss-Gera (linha mais nova) 1635 1649
+Principado de Reuss-Greiz (linha mais velha) 1635 1649
+Principado de Salm-Salm 1635 1649
+Principado de Schaumburg-Lippe 1647 1649
+Principado de Schwarzburg-Rudolstadt 1635 1649
+Principado de Schwarzburg-Sondershausen 1635 1649
+Principado de Tazerwalt (Iligh, Suz) 1635 1649
+Principado de Waldeck 1635 1649
+Principado-Bispado da Basileia 1635 1649
+Principado-Bispado de Augsburgo 1635 1649
+Principado-Bispado de Bamberg 1635 1649
+Principado-Bispado de Constança 1635 1649
+Principado-Bispado de Eichstätt 1635 1649
+Principado-Bispado de Espira 1635 1649
+Principado-Bispado de Estrasburgo 1635 1649
+Principado-Bispado de Freising 1635 1649
+Principado-Bispado de Fulda 1635 1649
+Principado-Bispado de Halberstadt 1635 1647
+Principado-Bispado de Hildesheim 1635 1649
+Principado-Bispado de Liège 1635 1649
+Principado-Bispado de Lübeck 1635 1649
+Principado-Bispado de Münster 1635 1649
+Principado-Bispado de Osnabrück 1643 1649
+Principado-Bispado de Paderborn 1635 1649
+Principado-Bispado de Passau 1635 1649
+Principado-Bispado de Ratisbona 1635 1649
+Principado-Bispado de Worms 1635 1649
+Principado-Bispado de Würzburg 1635 1649
+Principados de Oettingen 1635 1649
+Principados de Sumba 1635 1649
+Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros) 1635 1649
+Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros) 1635 1649
+Província do Norte (Índia Portuguesa: Bassein e Thane) 1635 1649
+Quilombo dos Palmares 1635 1649
+Quirguizes do Ienissei (tributários do Canato Zungar) 1635 1649
+Quirguizes do Pamir Oriental 1635 1649
+Quirguizes do norte (vale do Chu e Issyk-Kul) 1635 1649
+Reino Bemba 1635 1649
+Reino Itzá (Nojpetén) 1635 1649
+Reino Jolof 1635 1649
+Reino Kuba 1635 1649
+Reino Lozi (Barotselândia) 1635 1649
+Reino Maratha 1646 1649
+Reino Nupe 1635 1649
+Reino Pedi 1635 1649
+Reino Pondo (Pondolândia) 1635 1649
+Reino Tio (Anziku) 1635 1649
+Reino Tonga (Maputaland) 1635 1649
+Reino Venda 1635 1649
+Reino de Acra (gãs) 1635 1649
+Reino de Akwamu 1635 1649
+Reino de Allada 1635 1649
+Reino de Ankole 1635 1649
+Reino de Baglana 1635 1637
+Reino de Bastar 1635 1649
+Reino de Blambangan 1635 1649
+Reino de Buganda 1635 1649
+Reino de Bunyoro 1635 1649
+Reino de Cachar 1635 1649
+Reino de Cayor 1635 1649
+Reino de Chanda (gonds) 1635 1649
+Reino de Cochim 1635 1649
+Reino de Cooch Behar (tributário do Butão) 1635 1649
+Reino de Coorg 1635 1649
+Reino de Denkyira 1635 1649
+Reino de Deogarh (gonds) 1635 1649
+Reino de Doti 1635 1649
+Reino de Garha-Mandla (gonds) 1635 1649
+Reino de Garhwal 1635 1649
+Reino de Gorkha 1635 1649
+Reino de Jaintia 1635 1649
+Reino de Kaffa 1635 1649
+Reino de Kalahandi 1635 1649
+Reino de Keladi (Bednur) 1635 1649
+Reino de Kumaon 1635 1649
+Reino de Kutch 1635 1649
+Reino de Lagos 1635 1649
+Reino de Lombok (Mataram) 1635 1649
+Reino de Luwu 1635 1649
+Reino de Madurai (naiaques) 1635 1649
+Reino de Makwanpur (Sen) 1635 1649
+Reino de Mutapa (vassalo de Portugal) 1635 1649
+Reino de Mysore 1635 1649
+Reino de Pagaruyung (Minangkabau) 1635 1649
+Reino de Ratanpur (haihayas) 1635 1649
+Reino de Ruanda 1635 1649
+Reino de Sambalpur 1635 1649
+Reino de Siquim 1635 1649
+Reino de Sonda 1635 1649
+Reino de Thanjavur (naiaques) 1635 1649
+Reino de Tungning (Taiwan) 1635 1649
+Reino de Uidá 1635 1649
+Reino de Venad 1635 1649
+Reino de Waalo 1635 1649
+Reino de Xoa 1635 1649
+Reinos Baisi (Jumla, Dailekh e outros) 1635 1649
+Reinos Chaubisi (Lamjung, Tanahun, Palpa e outros) 1635 1649
+Reinos Malla (Catmandu, Patan e Bhaktapur) 1635 1649
+Reinos azandes 1635 1649
+Reinos bundelas (Bundelkhand) 1635 1649
+Reinos de Bali (independentes) 1635 1649
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) 1635 1649
+Reinos de Loango, Cacongo e Ngoyo 1635 1649
+Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros) 1635 1649
+Reinos de Timor sob os topasses 1635 1649
+Reinos do Malabar (Calicute, Cananor e outros) 1635 1649
+Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros) 1635 1649
+Reinos iorubás 1635 1649
+Reinos kiratis e Sen (leste do Nepal) 1635 1649
+Reinos ovambos 1635 1649
+Reinos ovimbundos 1635 1649
+Reinos rajputes (vassalos do Império Mogol) 1635 1649
+Reinos sereres e uolofes (Baol, Sine e Salum) 1635 1649
+Reinos sidamas, welayta e povos do Omo 1635 1649
+Reinos tswanas 1635 1649
+República das Três Ligas (Grisões) 1635 1649
+República do Valais 1635 1649
+Santa Cruz (Holanda e Inglaterra) 1641 1645
+Santa Cruz (Inglaterra) 1646 1649
+Senhores Bầu (Tuyên Quang) 1635 1649
+Shaigiya 1635 1649
+Shughnan, Rushan e Wakhan (principados do Pamir) 1635 1649
+Sich de Zaporíjia (autônoma) 1635 1649
+Suazilândia 1635 1649
+Sultanato de Ahmadnagar (Shahaji) 1635 1635
+Sultanato de Banjar 1635 1649
+Sultanato de Banten 1635 1649
+Sultanato de Berau 1635 1649
+Sultanato de Damagaram (Zinder) 1635 1649
+Sultanato de Gowa 1635 1649
+Sultanato de Indragiri 1635 1649
+Sultanato de Jambi 1635 1649
+Sultanato de Johor-Riau 1635 1649
+Sultanato de Kilwa 1635 1649
+Sultanato de Kutai 1635 1649
+Sultanato de Mataram 1635 1649
+Sultanato de Palembang 1635 1649
+Sultanato de Perak 1635 1649
+Sultanato de Sambas 1635 1649
+Sultanato de Sulu 1635 1649
+Sultanato dos Majeerteen 1635 1649
+Susquehannocks 1635 1649
+São Tomás e São João (ilhas sem colônia) 1635 1649
+São Tomé (ocupação holandesa) 1641 1647
+São Tomé de Meliapor (Portugal) 1635 1649
+Tafilete (alauitas) 1635 1649
+Ternate (forte espanhol) 1635 1649
+Territórios Árticos Britânicos 1635 1649
+Tibete (dinastia Tsangpa) 1635 1641
+Tihama (xarifes de Abu Arish) 1635 1649
+Tobago (Holanda) 1635 1636
+Toubou (Tibesti, Borku e Ennedi) 1635 1649
+Tribos do Sul-Oranês (independentes) 1635 1649
+Tribos do interior argelino (independentes) 1635 1649
+Tribos mouras e árabes (Hodh e Azawad) 1635 1649
+Tribos saarauis 1635 1649
+Tribos turcomanas 1635 1649
+Tréveris (ocupação espanhola) 1635 1644
+Tuat, Gourara e Tidikelt (oásis independentes) 1635 1649
+Tânger (Espanha) 1640 1642
+Tânger (Portugal) 1635 1649
+Vales calchaquis (diaguitas independentes) 1635 1649
+Valtelina (ocupação francesa) 1635 1636
+Vechta (guarnição sueca) 1647 1649
+Vercelli (ocupação espanhola) 1638 1649
+Vijayanagara (dinastia Aravidu) 1635 1649
+Wismar (Suécia) 1648 1649
+Wismar (ocupação sueca) 1635 1647
+Wyandots, shawnees e odawas 1635 1649
+Xhosas e tembus (independentes) 1635 1649
+Zauia de Dila 1635 1649
+Zhoushan (príncipe de Lu, Ming do Sul) 1645 1649
+Áreas tribais pashtuns e Chitral 1635 1649
+Índia (Companhia Inglesa das Índias Orientais) 1640 1649
+Đại Việt (dinastia Lê, senhores Trịnh) 1635 1649
+VELHOS ['Aaniiih', 'Abissínia', 'Acádia (França)', 'Ainus', 'Altai (povos turcos e mongóis)', 'Andegerebenha', 'Andorra', 'Angola (Portugal)', 'Antiga Confederação Suíça', 'Arapaho', 'Assiniboines', 'Avinhão e Condado Venaissino (Estados Papais)', 'Bahamas', 'Balkh (ocupação mogol)', 'Barasano/Panenoá', 'Beilhique de Túnis', 'Bora', 'Brandemburgo-Prússia', 'Brasil Holandês', 'Bremen-Verden (Suécia)', 'Bremen-Verden (ocupação sueca)', 'Brunei', 'Butão', 'Caddo', 'Canato Cazaque', 'Canato Khoshut (Tibete)', 'Canato Zungar', 'Canato da Crimeia', 'Canato de Bukhara', 'Canato de Khiva', 'Capitania-Geral da Guatemala (Espanha)', 'Capitania-Geral do Chile (Espanha)', 'Ceilão Português', 'Chukotka (tchuktchis independentes)', 'Cidade Livre de Bremen', 'Cidade Livre de Hamburgo', 'Cidade Livre de Lübeck', 'Circássia (adigues)', 'Colônias inglesas da América do Norte', 'Commonwealth da Inglaterra', 'Condado de Holstein-Schaumburg', 'Condado de Oldemburgo', 'Condado de Schaumburg (sucessão disputada)', 'Costa do Ouro (fortes holandeses e ingleses)', 'Costa do Ouro (fortes portugueses, holandeses e ingleses)', 'Crows', 'Czarado da Rússia', 'Dakotas (santees)', 'Dinamarca-Noruega', 'Dinastia Ming', 'Dinastia Shun (Li Zicheng)', 'Doolboong/Miriwoong', 'Ducado da Curlândia e Semigália', 'Ducado da Lorena (ocupação francesa)', 'Ducado de Mecklemburgo-Güstrow', 'Ducado de Mecklemburgo-Schwerin', 'Ducado de Módena', 'Ducado de Parma (Farnese)', 'Ducado de Saboia', 'Ducado de Schleswig (Dinamarca)', 'Ducado de Württemberg', "Dyo'xaiya-o-Ivo'tsa (Okaina)", 'Eduria (Taiwano)', 'Egito (eialete otomano)', 'Eleitorado da Baviera', 'Eleitorado da Saxônia', 'Eries', 'Espanha', 'Esse ejja', 'Essequibo e Berbice (Holanda)', 'Estado do Brasil (Portugal)', 'Estado do Maranhão (Portugal)', 'Estados Papais', 'Estados Shan', 'Estados hauçás', 'Eyaq', 'Filipinas (Espanha)', 'Flathead', 'Flórida (Espanha)', 'Formosa Holandesa', 'Fox', 'Franco-Condado (Espanha)', 'Féénemɨnaa', 'Goa (Índia Portuguesa)', 'Grande Xi (Zhang Xianzhong)', 'Grão-Ducado da Toscana', 'Guiné Portuguesa', 'Gurindji', 'Hetmanato Cossaco', 'Ho-Chunks (winnebagos)', 'Illinois (illiniwek)', 'Império Luba', 'Império Mogol', 'Império Otomano', 'Império Qing', 'Império de Kanem-Bornu', 'Império de Oió', 'Inikana/Kukama Kukamiria/Kokama', 'Iowa', 'Itelmenes', 'Japão (xogunato Tokugawa)', 'Jaru', 'Jicarilla', 'Jin Posterior', 'Juhup-Yuju/Yuhupdëh', 'Kansa', 'Karangura', 'Karijona', 'Kedah, Kelantan e Terengganu (tributários do Sião)', 'Kichwa del Río Napo', 'Kija', 'Kiowa', 'Kokonor (Khoshut, Güshi Khan)', 'Kokonor (mongóis)', 'Kukatja', "Kwakwaka'wakw", 'Lan Na (vassalo da Birmânia)', 'Landgraviato de Hesse-Darmstadt', 'Landgraviato de Hesse-Kassel', 'Magüta (ticunas)', 'Malaca (Holanda)', 'Mandan', 'Mangarayi', 'Mardu', 'Mashco Piro', 'Menomini', 'Ming do Sul (Hongguang)', 'Ming do Sul (Longwu)', 'Ming do Sul (Yongli)', 'Miranha', 'Missouri', 'Monarquia de Habsburgo', 'Mongóis Khalkha', 'Moçambique (Portugal)', 'Muina Murui / Murui-Muinanɨ', 'Mônaco', 'Nakotas (yanktons)', 'Natchez', 'Nawa', 'Ngamini', 'Ngandi', 'Ngarinyin', 'Ngarluma', 'Ngarti', 'Ngatatjara', 'Nonuya', 'Nova França (Canadá)', 'Nova Suécia', 'Ojíbuas', 'Omaha', 'Oromos', 'Osages', 'Oto', 'Pacahuara', 'Paiutes do norte', 'Pawnees', 'Países Baixos Espanhóis', 'Pima', 'Pintupi', 'Pomerânia (ocupação sueca)', 'Pomerânia Sueca', 'Povos aborígenes', 'Povos aborígenes da Tasmânia', 'Povos atabascanos', 'Povos bantos', 'Povos coissãs', 'Povos indígenas', 'Povos papuas', 'Principado da Abecásia', 'Principado da Gúria', 'Principado da Mingrélia', 'Principado da Moldávia', 'Principado da Transilvânia (vassalo otomano)', 'Principado da Valáquia', 'Principado de Brunsvique-Wolfenbüttel', 'Principado-Arcebispado de Salzburgo', 'Principados de Nassau', 'Províncias da Venezuela (Espanha)', 'Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden', 'Príncipe-Bispado de Montenegro', 'Príncipe-Bispado de Trento', 'Puelmapu (mapuches, ranqueles e tehuelches)', 'Punuba', 'Pérsia', 'Pés-Pretos', 'Quapaw', 'Regência de Argel', 'Reino Ahom (Assam)', 'Reino Mosquito', 'Reino da Escócia', 'Reino da França', 'Reino da Inglaterra', 'Reino da Irlanda', 'Reino de Ayutthaya (Sião)', 'Reino de Butua (Torwa)', 'Reino de Imereti', 'Reino de Joseon', 'Reino de Kaabu', 'Reino de Kandy', 'Reino de Ladakh (dinastia Namgyal)', 'Reino de Lan Xang', 'Reino de Manipur', 'Reino de Mrauk-U (Arracão)', 'Reino de Portugal', 'Reino de Ryukyu', 'Reino de Toungoo (Birmânia)', 'Reino do Benim', 'Reino do Camboja', 'Reino do Congo', 'Reino do Daomé', 'Reino do Ndongo', 'Reinos de Kartli e Kakheti (vassalos da Pérsia)', 'Reinos mossis', 'República das Duas Nações', 'República das Sete Províncias Unidas', 'República de Genebra', 'República de Gênova', 'República de Lucca', 'República de Mulhouse (associada à Confederação Suíça)', 'República de Ragusa', 'República de Veneza', 'Rossilhão (ocupação francesa)', 'Santo Domingo (Espanha)', 'Shoshones', 'Sultanato Funje', 'Sultanato de Aceh', 'Sultanato de Bagirmi', 'Sultanato de Bijapur', 'Sultanato de Darfur', 'Sultanato de Golconda', 'Sultanato de Wadai', 'Sultanatos do Sul da Arábia', 'Suécia', 'São Tomé e Príncipe', "T'atsaot'ine", 'Tanimuka', 'Terra Nova', 'Timor Português', 'Tortola (Holanda)', 'Transbaikália (buriates e evenques)', 'Tribos árabes', 'Tripolitânia otomana', 'Tuaregues', 'Utes', 'Vice-Reino da Nova Espanha (Espanha)', 'Vice-Reino do Peru (Espanha)', 'Walimanai (Baniwa)', 'Wallmapu (mapuches independentes)', 'Wangkamana', 'Warlpiri', 'Wichita', 'Wuningangk', 'Xeicados da costa do Golfo Pérsico', 'Xerifado de Meca (Império Otomano)', 'Yanyuwa', 'Yarluyandi', 'Yawarawarka', 'Yine', 'Yinhawangka', 'Yurí', 'Zanzibar e Pemba (reinos suaílis, tributários de Portugal)', 'kòréβahώ (korebaju/Koreguaje)', 'Índias Orientais Holandesas']
+1635 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Iêmen (disputado; qasímidas contra os otomanos)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Ducado de Württemberg', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Malaca (Portugal)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Tobago (colônia holandesa de Nova Walcheren)', 'Decão ocidental (dividido entre Ahmadnagar, Bijapur e os mogóis)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs', 'Sultanato de Ahmadnagar']
+1636 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Ducado de Württemberg', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Malaca (Portugal)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Tobago (colônia holandesa de Nova Walcheren)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1637 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Ducado de Württemberg', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Malaca (Portugal)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1638 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Malaca (Portugal)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1639 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Malaca (Portugal)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1640 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos, a zawiya de Dila e outros)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Malaca (Portugal)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (disputada; revolta dos Segadores)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1641 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Tibete (Tsangpa)', 'Formosa (holandesa no sudoeste; espanhola no norte)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Estado do Maranhão (disputado; São Luís holandesa)', 'Rossilhão (disputado; invasão francesa)', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (disputada; rebelião irlandesa de 1641)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1642 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Inglaterra (disputada; guerra civil entre realistas e parlamentares)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Estado do Maranhão (disputado; São Luís holandesa)', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1643 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Inglaterra (disputada; guerra civil entre realistas e parlamentares)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Estado do Maranhão (disputado; São Luís holandesa)', 'Nova Holanda (Holanda)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1644 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Inglaterra (disputada; guerra civil entre realistas e parlamentares)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Dinamarca-Noruega (Jutlândia ocupada pela Suécia)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Escânia e Blekinge (disputadas; ocupação sueca, exceto Malmö e Kristianstad)', 'Halland (ocupação sueca)', 'Hubei (disputado)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1645 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Inglaterra (disputada; guerra civil entre realistas e parlamentares)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Creta (disputada; invasão otomana)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Halland (arrendado à Suécia)', 'Pernambuco (disputado; Recife holandês sitiado)', 'Hubei (disputado)', 'Jiangxi (disputado)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis e Bijapur)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1646 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Ming do Sul (Yongli; Shaowu em Cantão)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Creta (disputada; invasão otomana)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (Vijayanagara dos Aravidu e os nayaks de Madurai, Thanjavur e Gingee)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Halland (arrendado à Suécia)', 'Pernambuco (disputado; Recife holandês sitiado)', 'Hubei (disputado)', 'Jiangxi (disputado)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis, Bijapur e Shivaji)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Tribos mongóis', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1647 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho (Espanha)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'São Tomé e Príncipe (disputado; ocupação holandesa)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Creta (disputada; invasão otomana)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Alsácia (Sacro Império) e Metz (França)', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Schaumburg-Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Nápoles (disputado; República Napolitana)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (dividido entre os nayaks de Madurai e Thanjavur, Bijapur e Golconda)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Guizhou e Yunnan (Sun Kewang e Li Dingguo, ex-Grande Xi)', 'Halland (arrendado à Suécia)', 'Pernambuco (disputado; Recife holandês sitiado)', 'Sichuan (disputado)', 'Hunan (disputado)', 'Hubei (disputado)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis, Bijapur e Shivaji)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Angola (disputada; Luanda holandesa, Massangano portuguesa)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1648 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho', 'São Bartolomeu (França)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Creta (disputada; Cândia veneziana sitiada pelos otomanos)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Schaumburg-Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (dividido entre os nayaks de Madurai e Thanjavur, Bijapur e Golconda)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Guizhou e Yunnan (Sun Kewang e Li Dingguo, ex-Grande Xi)', 'Halland (arrendado à Suécia)', 'Pernambuco (disputado; Recife holandês sitiado)', 'Sichuan (disputado)', 'Hubei (disputado)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (dividida; dois terços com a Confederação de Kilkenny)', 'Decão ocidental (dividido entre mogóis, Bijapur e Shivaji)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
+1649 sumiram: ['Hispaniola ocidental (bucaneiros; reivindicada pela Espanha)', 'Ceilão costeiro (dividido entre Portugal e Holanda)', 'Sultanatos malaios (Johor, Perak, Pahang e outros)', 'Guiana Francesa', 'Reinos do Nepal (Malla, Gorkha e outros)', 'Marrocos (dividido entre os saadianos de Marrakech e a zawiya de Dila)', 'Imamato de Omã (iarubidas; Mascate portuguesa)', 'Fernando Pó e Ano-Bom (Portugal)', 'Reinos de Madagascar (merinas, sakalavas e outros)', 'Caribes', 'São Martinho', 'São Bartolomeu (França)', 'Đại Việt (dinastia Lê; guerra entre os senhores Trịnh e Nguyễn)', 'Ilha Bourbon (França; sem colonos)', 'Imamato Zaidita do Iêmen (qasímidas)', 'Macau', 'Lahsa (eialete otomano)', 'Creta (disputada; Cândia veneziana sitiada pelos otomanos)', 'Estados akan (Denkyira, Akwamu e outros)', 'Karenni (povos karen)', 'Canato Zungar e Canato de Yarkent', 'Renânia e Palatinado (estados do Sacro Império)', 'Margraviato de Baden', 'Principados de Brunsvique-Lüneburg (Calenberg e Lüneburg)', 'Estados da Turíngia', 'Anhalt', 'Condado de Lippe', 'Condado de Schaumburg-Lippe', 'Condado de Waldeck e Pyrmont', 'Ducado de Holstein (partes ducal de Gottorp e real dinamarquesa)', 'Curilas do Norte (ainus)', 'Ducado da Prússia (Brandemburgo; feudo polonês)', 'Carnataca (dividida entre Bijapur e reinos locais, como Mysore)', 'Tâmil Nadu (dividido entre os nayaks de Madurai e Thanjavur, Bijapur e Golconda)', 'Reinos de Kerala (Venad, Cochim e Calicute)', 'Canatos cazaques', 'Nova Holanda (Holanda)', 'Guizhou e Yunnan (Sun Kewang e Li Dingguo, ex-Grande Xi)', 'Halland (arrendado à Suécia)', 'Pernambuco (disputado; Recife holandês sitiado)', 'Sichuan (disputado)', 'Hunan (disputado)', 'Hubei (disputado)', 'Jiangxi (disputado)', 'Chhattisgarh (reinos locais)', 'Java (Mataram, Banten e outros; Batávia holandesa)', 'Celebes (Gowa-Tallo e outros reinos)', 'Sumatra (reinos locais, como Jambi, Palembang e Minangkabau)', 'Bornéu (sultanatos locais, como Banjarmasin e Kutai)', 'Pequenas Ilhas da Sonda (reinos locais)', 'São Vicente (caribes)', 'Irlanda (disputada; conquista cromwelliana)', 'Decão ocidental (dividido entre mogóis, Bijapur e Shivaji)', 'Vestfália e Baixo Reno (estados do Sacro Império)', 'Catalunha (França)', 'Hungria (dividida entre Habsburgos e otomanos)', 'Ilha do Cabo Bretão (Acádia francesa)', 'Champa (Kauthara e Panduranga)', 'Cáucaso do Norte (povos das montanhas e Daguestão)', 'Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)', 'Campos Selvagens (estepe)', 'Baluchistão (Império Safávida)', 'Reinos de Garhwal e Kumaon', 'San Marino', 'Vaduz e Schellenberg', "A'uwe", 'Akwê', 'Aparai', 'Apiaká', 'Apinayé', 'Apyãwa', 'Boe', 'Bohanes', 'Charrúa', 'Chiquitano', 'Deni', 'Dâw', 'Enawenê-nawê', 'Guarasugwe', 'Halíti', 'Hixkaryana', 'Ikpeng', 'Jamamadi', 'Jupaú (Kawahib)', 'Kadiwéu', 'Kaiabi', 'Kaingang', 'Kalina/Kariña', 'Kambeba/Omagua', 'Karajá do Norte', 'Kawahib (Parintintin)', 'Kawahib (Tenharim)', 'Kaxarari', 'Kinja', 'Kisêdjê', 'Kurâ', 'Lokono (aruaques)', 'Macuxi', 'Madija', 'Makurap', 'Marubo', 'Matawai', 'Matetamãe/Cinta Larga', 'Matsés (Mayoruna)', 'Maxakalí', 'Mbya', 'Mehin', 'Mundurukânia (Wuy jugu)', 'Muteamasa (Karapanã)', 'Nadöb', 'Nambikwara', 'Ofaié', 'Pamoari', 'Patamona/Ingarikó', 'Pemón', 'Popũkare', 'Puri', 'Puruborá', 'Rikbaktsá', 'Sataré-Mawé', "So'to (Yekuana)", 'Tekohá (guaranis)', 'Trio/Wü tarëno', 'Waiwai', 'Wakuenai/Walimanai (Kuripako)', 'Wapishana/Wapixana', 'Wari’', 'Wayana', 'Xakriabá', 'Yanomami', 'Yihamwo (yaguas)', 'Yjxa', 'Yudjá', 'pʌʌsíʌhʌ (Andoque/Paasiaja)', 'Ãwa', 'Caçadores-coletores da floresta subártica', 'Apaches', 'Atakapa', 'Cahulia', 'Cherokees', 'Chickasaws', 'Choctaws', 'Chtimacha', 'Chumash', 'Coahuiltec', 'Comanches', 'Costanoan', 'Crees', 'Kamia', 'Karankawa', 'Kawahsu', 'Lipan', 'Luiseno', 'Maiou', 'Mescalero', "Mi'kma'ki (mi'kmaq)", 'Miami', 'Miwok', 'Modoc', 'Innus (montagnais)', 'Innus (naskapis)', 'Patwin', 'Pomo', 'Potawatomi', 'Saunan', 'Serano', 'Shawnees', 'Suspiaq', 'Tamalipueca', 'Tonkawa', 'Tunica', 'Yokuts', 'Yuchi', 'Yupiks e cupiks', 'Bandjigali', 'Barindji', 'Barkindji', 'Barranbinya', 'Barundji', 'Biripi', 'Dainggatti', 'Darkinung', 'Dharug', 'Geawegal', 'Gumbainggir', 'Gundungurra', 'Gunu', 'Kamilaroi', 'Karenggapa', 'Kureinji', 'Madi Madi', 'Nari Nari', 'Ngambri', 'Nganyaywana', 'Ngunawal', 'Tharawal', 'Wadigali', 'Wailwan', 'Wandjiwalgu', 'Wemba Wemba', 'Wiradjuri', 'Wongaibon', 'Wonnarua', 'Worimi', 'Yitha Yitha', 'Yuin', 'Baure', 'Cayubaba', 'Ecuana', 'Itonama', 'Mojeño', 'Movima', "No'iria", 'Quechua', 'Sirionó', 'Yuracaré', 'Agricultores de cereais da África Ocidental', 'Sultanatos malaios', 'Cidades-Estado suaílis', 'Reino de Mutapa', 'Estados acãs']
