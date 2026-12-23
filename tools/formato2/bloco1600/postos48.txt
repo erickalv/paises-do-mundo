@@ -1,0 +1,4 @@
+# região|nome|lon|lat|primeiro ano (31/dez)|último ano|raio em km|artigo da Wikipedia em inglês
+# América do Norte: postos no meio de terra indígena
+NA|Quebec|-71.21|46.81|1608|1617|45|Quebec City
+NA|Tadoussac|-69.72|48.14|1600|1617|15|Tadoussac, Quebec

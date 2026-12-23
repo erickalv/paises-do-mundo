@@ -74,7 +74,7 @@ Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fonte
 - 3.8: 1650–1699, em três partes: 3.8a 1683–1699 (guerra da Santa Liga, Nove Anos, conquista mogol do Decão), 3.8b 1660–1682 (guerras de Luís XIV, Três Feudatários, Creta e Podólia) e 3.8c 1650–1659 (Dilúvio polonês, Commonwealth, conquista Qing do sul da China)
 - 3.9: 1600–1649, em três partes: 3.9a 1635–1649 (fim da Guerra dos Trinta Anos, Portugal e Catalunha, queda dos Ming, Khmelnytsky), 3.9b 1618–1634 (revolta da Boêmia, Palatinado, intervenção sueca, Bagdá safávida) e 3.9c 1600–1617 (Tempo das Dificuldades, começo das companhias das Índias, unificação da Manchúria)
 - 3.10: 1550–1599, em duas partes: 3.10a 1575–1599 (revolta dos Países Baixos, Liga Católica, União Ibérica, Akbar, unificação do Japão) e 3.10b 1550–1574 (fim da Livônia, Cazã e Astracã, União de Lublin, fim das guerras da Itália, Bayinnaung)
-- 3.11: 1500–1549
+- 3.11: 1500–1549, em duas partes: 3.11a 1525–1549 (Mohács e a guerra dos dois reis da Hungria, chegada dos mogóis à Índia e troca pelos Suri, queda do Império Inca, Adal na Etiópia, guerras de Francisco I e Carlos V) e 3.11b 1500–1524 (guerras da Itália, ascensão safávida, fim dos mamelucos, queda dos astecas, canatos uzbeques)
 
 **Etapa 4, 840–1499 (blocos de 50 anos; Idade Média é a mais difícil)**
 - 4.1 a 4.13: 1450–1499, 1400–1449, 1350–1399, 1300–1349, 1250–1299, 1200–1249, 1150–1199, 1100–1149, 1050–1099, 1000–1049, 950–999, 900–949, 840–899
