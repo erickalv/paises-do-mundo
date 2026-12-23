@@ -1,0 +1,7 @@
+Kamata Kingdom|1498|150\d
+Kara Del|147\d|148\d|149\d
+Principality of Rostov|1474
+Gajapati Empire|147\d|148\d
+Jaunpur Sultanate|1479|148\d
+Mirza Abu Bakr Dughlat|14\d\d
+Jabrids|14\d\d

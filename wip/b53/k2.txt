@@ -1,0 +1,24 @@
+Jaunpur Sultanate|14[7-9]\d
+Bengal Sultanate|14[5-9]\d
+Gajapati Empire|14[5-9]\d
+Bahmani Sultanate|14[6-9]\d
+Vijayanagara Empire|14[6-9]\d
+Malwa Sultanate|14[5-9]\d
+Kamata Kingdom|14[5-9]\d
+Bikaner State|14[6-9]\d
+Rana Kumbha|14[4-6]\d
+Langah Sultanate|14[4-9]\d
+Tilokaraj|14[4-8]\d
+Ayutthaya–Lan Na War|14[5-7]\d
+Mong Yang State|14[4-9]\d
+Prome Kingdom|148\d
+Shan States|14[5-9]\d
+Champa–Đại Việt War (1471)|147\d
+Muang Phuan|14[4-8]\d
+Rinpungpa|14[3-9]\d
+Kingdom of Guge|14[5-9]\d
+Songhai Empire|14[6-9]\d
+Sunni Ali|14[6-9]\d
+Bulala people|14[5-9]\d
+Sultanate of Agadez|14[4-9]\d
+Mali Empire|14[5-9]\d

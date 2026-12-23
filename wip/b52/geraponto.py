@@ -92,9 +92,10 @@ mm 1500-1515, ot 1516-1524: Gaziantep@37.07,37.38;Kilis@36.72,37.12;Antakya@36.2
 # Índia: Gwalior dos Tomar até 1518; Malwa inteira até Gagron (1519); Bihar dos Lodi até a revolta dos Lohani (1523); Golconda até 1518 com os bahmânidas; Goa em 'nomes'; costa ao sul do Krishna dos Gajapati até 1514-1515
 muda('india',"""1500-1517 tm_: Gwalior;Morena;Bhind
 1500-1518 mw_: Guna;Mandsaur;Rajgarh;Vidisha;Shivpuri
-1500-1522 ld: Gaya;Patna;Sasaram;Bhagalpur;Chapra;Deoghar
+1500-1522 ld: Gaya;Patna;Sasaram;Chapra
+1500-1524 hs: Bhagalpur;Deoghar
 1500-1520 sm: Sukkur;Thatta;Badin;Hyderabad do Sind;Mirpur Khas;Sehwan;Sanghar;Khipro
-1500-1517 bh_: Hyderabad;Warangal;Khammam;Karimnagar;Bhadrachalam;Sironcha;Mahbubnagar;Nalgonda;Bidar
+1500-1517 bh_: Hyderabad;Warangal;Khammam;Karimnagar;Bhadrachalam;Sironcha;Mahbubnagar;Nalgonda;Bidar;Nizamabad
 1500-1524 or: Masulipatam;Eluru;Vijayawada
 1500-1514 or: Guntur;Narasaraopet;Ongole
 1500-1513 or: Nellore;Kavali
@@ -137,6 +138,8 @@ tudo('hasa','x','1500-1524 x')
 tudo('sud','fun','1500-1503 al'); tudo('sud','ot','1500-1516 mam'); muda('sud','1500-1516 mam: Wadi Halfa')
 # Moçambique: Sofala portuguesa em setembro de 1505, a ilha em 1507
 muda('az','1500-1504 x: Sofala;Beira;Manica;Ibo;Pemba;Mocímboa da Praia\n1500-1506 x: Ilha de Moçambique\n1505-1524 x: Manica')
+# Ndongo: o reino só aparece por volta de 1518, na embaixada a Lisboa
+muda('ac',"1500-1517 x: Dondo;N'dalatando;Pungo Andongo")
 muda('ae','1505-1511 pq: Kilwa Kivinje')
 # Costa do Ouro: Elmina desde 1482; Axim desde 1503; o resto da costa segue como em 1525
 # Japão: os Hōjō em Odawara desde 1495-1501, na Sagami em 1516 e em Edo em 1524
@@ -145,6 +148,8 @@ muda('jap','1500-1523 x: Tokyo\n1500-1515 x: Yokosuka')
 muda('chich','1500-1521 cc: Pánuco;Tampico')
 # Senegâmbia: Sine e Salum deixam o Império Jolof por volta de 1520; o Futa Toro dos Denianke nasce em 1512
 tudo('ao','bao','1500-1519 jol'); tudo('ao','den','1500-1511 x')
+# extras53: Sinj cai em 1516; Bhagalpur e Deoghar do sultanato de Bengala (tratado de Barh, 1495); os Azai só em 1516
+muda('hung','1500-1515 h: Sinj;Trilj'); tudo('jap','az','1500-1515 x')
 o=open('pontos52.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1500-1524 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

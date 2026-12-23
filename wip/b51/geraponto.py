@@ -235,6 +235,8 @@ cc 1525-1532, e 1533-1549: Valles@21.99,-99.01
 cc 1525-1549: Fresnillo@23.17,-102.87;Sombrerete@23.63,-103.64;San Miguel@20.91,-100.74;Guanajuato@21.02,-101.26;Durango@24.02,-104.67;Nombre de Dios@23.85,-104.24;Lagos@21.36,-101.93;San Felipe@21.48,-101.21;Celaya@20.52,-100.81;Jerez@22.65,-102.99;Colotlán@22.11,-103.27;Aguascalientes@21.88,-102.29;Jalpan@21.22,-99.47;León@21.12,-101.68;Saltillo@25.42,-101.0;San Luis Potosí@22.15,-100.98;Matehuala@23.65,-100.64;Cedral@23.81,-100.73;Río Verde@21.93,-99.99;Salinas@22.63,-101.71;Doctor Arroyo@23.67,-100.18;Tula@23.0,-99.72;Ciudad Victoria@23.74,-99.15;Linares@24.86,-99.57;Monterrey@25.67,-100.31;Monclova@26.9,-101.42;Torreón@25.54,-103.42;Parras@25.44,-102.18;Cuencamé@24.87,-103.7;Concepción del Oro Leste@24.6,-100.9;Ojuelos@21.87,-101.59;Villa de Reyes@21.8,-100.93;San Luis de la Paz@21.3,-100.52;Múzquiz@27.88,-101.52;Nuevo Laredo@27.48,-99.52;Reynosa@26.08,-98.28;San Fernando@24.85,-98.16;Soto la Marina@23.77,-98.21;Cuatrociénegas@26.98,-102.07;Ocampo@27.31,-102.4;Miquihuana@23.57,-99.77""")
 # Senegâmbia: Cayor, Waalo e Baol são do Império Jolof até a batalha de Danki (1549); Kaabu é província do Mali até 1537; Nupe só com Tsoede (1531)
 tudo('ao','cay','1525-1548 jol'); tudo('ao','wal','1525-1548 jol'); tudo('ao','kab','1525-1536 mal'); tudo('ao','nup','1525-1530 x')
+# extras53: Benkovac (Vrana e Nadin) otomana só em 1538; Pariaman de Aceh desde Alauddin al-Kahar (1539)
+muda('hung','1525 h: Benkovac\n1526-1537 a: Benkovac'); tudo('minang','ac','1525-1538 g')
 o=open('pontos51.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1525-1549 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

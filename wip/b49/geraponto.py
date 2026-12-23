@@ -93,6 +93,10 @@ muda('afeg','1575-1584 kb: Kabul;Ghazni;Jalalabad;Gardez;Khost;Bamiyan;Charikar;
 linha('khor','IR,TM',"""p 1575-1588, uz 1589-1597, p 1598-1599: Mashhad@36.3,59.6;Nishapur@36.21,58.8;Torbat-e Heydarieh@35.27,59.22;Torbat-e Jam@35.24,60.62;Sarakhs@36.54,61.16;Quchan@37.1,58.51;Kashmar@35.24,58.47;Taybad@34.74,60.78;Khaf@34.57,60.14;Sabzevar@36.21,57.68;Esfarayen@37.07,57.51;Bojnord@37.47,57.33;Gonabad@34.35,58.68
 p 1575-1599: Damghan@36.17,54.34;Shahrud@36.42,54.97;Gorgan@36.84,54.43;Birjand@32.87,59.22;Tabas@33.6,56.93;Ferdows@34.02,58.17;Qaen@33.73,59.18;Nehbandan@31.54,60.04;Abbasabad@36.35,56.4;Jajarm@36.95,56.38""")
 # Índia: Bengala dos Karrani (até julho de 1576) e dos Baro-Bhuyan, Orissa afegã (1580-1592), Caxemira dos Chak (até outubro de 1586), Sind dos Tarkhan (até 1592), Khandesh, Berar e Ahmadnagar
+# cidades que ficavam com os mogóis por falta de linha própria: Umerkot dos sodhas até 1590, Nizamabad de Golconda, Adilabad dos gonds de Chanda (Berar mogol desde 1596), Malegaon de Baglana e Purulia dos chefes de Panchkot
+muda('india','1575-1589 sod: Umerkot;Mithi;Islamkot;Chhachhro;Gadra\n1575-1599 gk: Nizamabad\n1575-1595 cnd: Adilabad\n1575-1599 bl: Malegaon\n1575-1599 cn: Purulia')
+# Guiné: o primeiro forte, Cacheu, é de 1588
+muda('ao','1575-1587 x: Bissau;Cacheu;Farim;Buba;Bolama')
 muda('india',"""1575 kr: Dhaka;Pabna;Faridpur;Sylhet;Khulna;Barisal;Mymensingh;Jessore;Noakhali;Murshidabad;Rajshahi;Rangpur;Comilla;Dinajpur;Krishnanagar;Malda;Birbhum;Bogra;Midnapore;Burdwan;Bankura;Diamond Harbour;Calcutta
 1575 kr: Cuttack;Puri;Balasore;Baripada;Kendrapara;Keonjhar;Dhenkanal;Bhadrak;Angul;Nayagarh
 1580-1591 or: Cuttack;Puri;Balasore;Baripada;Kendrapara;Keonjhar;Dhenkanal;Bhadrak;Angul;Nayagarh

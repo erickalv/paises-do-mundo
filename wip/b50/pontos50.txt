@@ -58,9 +58,8 @@ ao|NG|yor|1550-1574|Badagry;Epe;Lekki@6.43,4.1;Ibadan;Ife@7.48,4.56;Ilesa;Abeoku
 ao|NG|ben|1550-1574|Benin City;Siluko@6.53,5.16;Uromi;Auchi;Sapele@5.95,5.75;Igbanke@6.35,6.2
 ao|NG|del|1550-1574|Bonny;Calabar;Opobo@4.51,7.54;Brass;Warri;Buguma;Nembe@4.54,6.4;Okrika;Forcados@5.36,5.43;Port Harcourt
 ao|NG|bog|1550-1574|New Bussa@9.88,4.51;Kaiama;Wawa@9.9,4.42
-ao|GW|po|1550-1574|Bissau;Cacheu;Farim;Buba;Bolama
+ao|GW|x|1550-1574|Bissau;Cacheu;Farim;Buba;Bolama;Catió@11.28,-15.25;Madina do Boé@11.75,-14.22;Bissorã
 ao|GW|kab|1550-1574|Bafatá;Gabú
-ao|GW|x|1550-1574|Catió@11.28,-15.25;Madina do Boé@11.75,-14.22;Bissorã
 ac|CM|x|1550-1574|Ngaoundéré@7.32,13.58;Tibati@6.47,12.63;Tignère@7.37,12.65;Banyo@6.75,11.82;Yaoundé@3.87,11.52;Douala@4.05,9.7;Bertoua@4.58,13.68;Bafoussam@5.48,10.42;Bamenda@5.96,10.15;Kribi@2.94,9.91;Ebolowa@2.9,11.15;Yokadouma@3.51,15.05;Batouri@4.43,14.36;Foumban@5.73,10.9;Yagoua@10.34,15.23;Mokolo@10.74,13.8;Garoua Boulaï@5.88,14.55;Meiganga@6.52,14.3;Mora@11.04,14.14;Kaélé@10.1,14.45;Garoua@9.3,13.4;Maroua@10.59,14.32;Rey Bouba@8.67,14.18;Guider@9.93,13.95
 ac|CM|bor|1550-1574|Kousséri@12.08,15.03;Makary@12.58,14.45
 ac|TD|wad|1550-1574|Abéché@13.83,20.83;Ati@13.21,18.34;Oum Hadjer@13.3,19.69;Biltine@14.53,20.92;Goz Beïda@12.22,21.41;Am Timan@11.03,20.28;Am Dam@12.76,20.47;Guéréda@14.52,22.08;Mongo@12.18,18.69;Arada@15.02,20.67
@@ -233,7 +232,7 @@ india|IN,PK,NP,BD|sr|1550-1556|Gaya@24.8,85.0;Patna@25.59,85.14;Sasaram@24.95,84
 india|IN,PK,NP,BD|bi|1557-1563|Gaya@24.8,85.0;Patna@25.59,85.14;Sasaram@24.95,84.01;Muzaffarpur@26.12,85.39;Purnia@25.78,87.47;Bhagalpur@25.24,86.98;Darbhanga@26.15,85.9;Motihari@26.65,84.92;Chapra@25.78,84.75;Deoghar@24.49,86.7
 india|IN,PK,NP,BD|kr|1564-1573|Gaya@24.8,85.0;Patna@25.59,85.14;Sasaram@24.95,84.01;Muzaffarpur@26.12,85.39;Purnia@25.78,87.47;Bhagalpur@25.24,86.98;Darbhanga@26.15,85.9;Motihari@26.65,84.92;Chapra@25.78,84.75;Deoghar@24.49,86.7
 india|IN,PK,NP,BD|mg|1574-1574|Gaya@24.8,85.0;Patna@25.59,85.14;Sasaram@24.95,84.01;Muzaffarpur@26.12,85.39;Purnia@25.78,87.47;Bhagalpur@25.24,86.98;Darbhanga@26.15,85.9;Motihari@26.65,84.92;Chapra@25.78,84.75;Deoghar@24.49,86.7;Sukkur@27.7,68.86;Murshidabad@24.18,88.27;Rajshahi@24.37,88.6;Dinajpur@25.63,88.64;Krishnanagar@23.4,88.5;Malda@25.0,88.14;Birbhum@23.9,87.53;Burdwan@23.23,87.86
-india|IN,PK,NP,BD|mg|1550-1574|Chittagong@22.34,91.83;Cox's Bazar@21.43,92.0;Purulia@23.33,86.37;Adilabad@19.67,78.53;Nizamabad@18.67,78.1;Malegaon@20.55,74.53;Umerkot@25.36,69.74;Mithi@24.74,69.8;Islamkot@24.7,70.18;Chhachhro@25.1,70.25;Gadra@25.75,70.6
+india|IN,PK,NP,BD|mg|1550-1574|Chittagong@22.34,91.83;Cox's Bazar@21.43,92.0
 india|IN,PK,NP,BD|or|1550-1570|Berhampur@19.31,84.79;Rayagada@19.17,83.42;Phulbani@20.48,84.23;Rajahmundry@17.0,81.8;Vizianagaram@18.11,83.4;Visakhapatnam@17.69,83.22;Jeypore@18.86,82.57
 india|IN,PK,NP,BD|mg|1571-1574|Berhampur@19.31,84.79;Rayagada@19.17,83.42;Phulbani@20.48,84.23
 india|IN,PK,NP,BD|sd|1550-1553|Sukkur@27.7,68.86
@@ -247,28 +246,30 @@ india|IN,PK,NP,BD|kr|1554-1573|Murshidabad@24.18,88.27;Rajshahi@24.37,88.6;Dinaj
 india|IN,PK,NP,BD|kr|1554-1574|Rangpur@25.75,89.25;Comilla@23.46,91.18;Bogra@24.85,89.37;Midnapore@22.42,87.32;Bankura@23.23,87.07;Diamond Harbour@22.2,88.2;Calcutta@22.57,88.36;Dhaka@23.71,90.41;Pabna@24.0,89.24;Faridpur@23.6,89.84;Sylhet@24.9,91.87;Khulna@22.82,89.55;Barisal@22.7,90.37;Mymensingh@24.75,90.4;Jessore@23.17,89.21;Noakhali@22.82,91.1
 india|IN,PK,NP,BD|or|1550-1567|Cuttack@20.46,85.88;Puri@19.81,85.83;Balasore@21.49,86.93;Baripada@21.93,86.73;Kendrapara@20.5,86.42;Keonjhar@21.63,85.58;Dhenkanal@20.66,85.6;Bhadrak@21.06,86.5;Angul@20.84,85.1;Nayagarh@20.13,85.1
 india|IN,PK,NP,BD|kr|1568-1574|Cuttack@20.46,85.88;Puri@19.81,85.83;Balasore@21.49,86.93;Baripada@21.93,86.73;Kendrapara@20.5,86.42;Keonjhar@21.63,85.58;Dhenkanal@20.66,85.6;Bhadrak@21.06,86.5;Angul@20.84,85.1;Nayagarh@20.13,85.1
+india|IN,PK,NP,BD|cn|1550-1574|Purulia@23.33,86.37;Ranchi@23.34,85.31;Hazaribagh@23.99,85.36;Daltonganj@24.04,84.07;Chaibasa@22.55,85.8;Ambikapur@23.12,83.2
 india|IN,PK,NP,BD|an|1550-1574|Bid@18.99,75.76;Ahmadnagar@19.09,74.74;Aurangabad@19.88,75.34;Pune@18.52,73.86;Baramati@18.15,74.58;Jalna@19.84,75.88;Osmanabad@18.18,76.04;Nashik@20.0,73.79;Alibag Sul@18.4,72.95;Latur@18.4,76.57;Nanded@19.15,77.3;Parbhani@19.26,76.77
 india|IN,PK,NP,BD|be|1550-1573|Akola@20.7,77.0;Amravati@20.93,77.75;Ellichpur@21.26,77.51;Yavatmal@20.39,78.13;Buldhana@20.53,76.18
 india|IN,PK,NP,BD|an|1574-1574|Akola@20.7,77.0;Amravati@20.93,77.75;Ellichpur@21.26,77.51;Yavatmal@20.39,78.13;Buldhana@20.53,76.18
+india|IN,PK,NP,BD|cnd|1550-1574|Adilabad@19.67,78.53;Chandrapur@19.95,79.3;Gadchiroli@20.18,80.0
+india|IN,PK,NP,BD|gk|1550-1574|Nizamabad@18.67,78.1;Masulipatam@16.18,81.13;Eluru@16.71,81.1;Vijayawada@16.51,80.63;Hyderabad@17.38,78.47;Warangal@17.98,79.6;Khammam@17.25,80.15;Karimnagar@18.44,79.13;Bhadrachalam@17.67,80.89;Sironcha@18.84,79.96;Mahbubnagar@16.74,77.99;Nalgonda@17.05,79.27
+india|IN,PK,NP,BD|gk|1571-1574|Rajahmundry@17.0,81.8;Vizianagaram@18.11,83.4;Visakhapatnam@17.69,83.22;Jeypore@18.86,82.57
+india|IN,PK,NP,BD|bl|1550-1574|Malegaon@20.55,74.53
 india|IN,PK,NP,BD|sd|1550-1574|Thatta@24.75,67.92;Badin@24.65,68.84;Hyderabad do Sind@25.39,68.37;Mirpur Khas@25.53,69.01;Sehwan@26.42,67.86;Sanghar@26.05,68.95;Khipro@25.83,69.37
+india|IN,PK,NP,BD|sod|1550-1574|Umerkot@25.36,69.74;Mithi@24.74,69.8;Islamkot@24.7,70.18;Chhachhro@25.1,70.25;Gadra@25.75,70.6
 india|IN,PK,NP,BD|bd|1550-1574|Bidar@17.91,77.52
 india|IN,PK,NP,BD|bj|1550-1574|Gulbarga@17.33,76.83;Raichur@16.2,77.36;Solapur Leste@17.5,76.5;Yadgir@16.77,77.14;Lingsugur@16.16,76.52;Bijapur@16.83,75.71;Solapur@17.66,75.91;Pandharpur@17.68,75.33;Badami@15.92,75.68;Bagalkot@16.18,75.7;Satara@17.68,74.0;Kolhapur@16.7,74.24;Karad@17.29,74.18;Miraj@16.83,74.65;Belgaum@15.85,74.5;Kittur@15.6,74.79;Ratnagiri@16.99,73.3;Savantwadi@15.9,73.82;Wai@17.95,73.89
 india|IN,PK,NP,BD|vj|1550-1564|Dharwad@15.46,75.01;Hubli@15.36,75.12;Gadag@15.43,75.63;Gajendragad@15.74,75.97;Nandyal@15.48,78.48;Adoni@15.63,77.27;Bellary@15.14,76.92;Koppal@15.35,76.15;Gooty@15.12,77.63;Anantapur@14.68,77.6
 india|IN,PK,NP,BD|bj|1565-1574|Dharwad@15.46,75.01;Hubli@15.36,75.12;Gadag@15.43,75.63;Gajendragad@15.74,75.97;Nandyal@15.48,78.48;Adoni@15.63,77.27;Bellary@15.14,76.92;Koppal@15.35,76.15;Gooty@15.12,77.63;Anantapur@14.68,77.6
 india|IN,PK,NP,BD|vj|1550-1574|Kurnool@15.83,78.04;Kolar@13.14,78.13;Penukonda@14.08,77.6;Tumkur@13.34,77.1;Hiriyur@13.94,76.61;Sira@13.74,76.9;Chikballapur@13.43,77.73;Dharmapuri@12.13,78.16;Krishnagiri@12.52,78.21;Tirupattur@12.5,78.57;Bangalore@12.97,77.59;Hosur@12.74,77.83;Savandurga@12.92,77.29;Gurramkonda@13.78,78.58;Madanapalle@13.55,78.5;Cuddapah@14.47,78.82;Jammalamadugu@14.85,78.38;Proddatur@14.75,78.55;Vellore@12.92,79.13;Chingleput@12.69,79.98;Chittoor@13.22,79.1;Tirupati@13.63,79.42;Arcot@12.9,79.33;Nellore@14.44,79.99;Kavali@14.91,79.99;Madras@13.08,80.27;Seringapatam@12.42,76.69;Guntur@16.3,80.44;Narasaraopet@16.23,80.05;Ongole@15.5,80.05
 india|IN,PK,NP,BD|gi|1550-1574|Cuddalore@11.75,79.77;Gingee@12.25,79.42;Tiruvannamalai@12.23,79.07;Villupuram@11.94,79.49;Vriddhachalam@11.51,79.32
-india|IN,PK,NP,BD|gk|1550-1574|Masulipatam@16.18,81.13;Eluru@16.71,81.1;Vijayawada@16.51,80.63;Hyderabad@17.38,78.47;Warangal@17.98,79.6;Khammam@17.25,80.15;Karimnagar@18.44,79.13;Bhadrachalam@17.67,80.89;Sironcha@18.84,79.96;Mahbubnagar@16.74,77.99;Nalgonda@17.05,79.27
-india|IN,PK,NP,BD|gk|1571-1574|Rajahmundry@17.0,81.8;Vizianagaram@18.11,83.4;Visakhapatnam@17.69,83.22;Jeypore@18.86,82.57
 india|IN,PK,NP,BD|rj|1550-1574|Alwar@27.55,76.63;Dausa@26.89,76.34;Karauli@26.5,77.02;Dholpur Oeste@26.65,77.5
 india|IN,PK,NP,BD|ku|1550-1574|Kashipur@29.21,78.96;Almora@29.6,79.66;Pithoragarh@29.58,80.22;Bageshwar@29.84,79.77;Ranikhet@29.64,79.43;Champawat@29.34,80.09;Dharchula@29.85,80.54;Munsiari@30.07,80.24;Nainital@29.39,79.46
 india|IN,PK,NP,BD|pt|1550-1574|Mumbai@19.0,72.85;Thane@19.2,72.97;Vasai Norte@19.45,72.85
 india|IN,PK,NP,BD|na|1550-1574|Madurai@9.93,78.12;Virudhunagar@9.58,77.96;Theni@10.01,77.48;Tiruchirappalli@10.79,78.7;Tirunelveli@8.73,77.7;Pudukkottai@10.38,78.82;Tenkasi@8.96,77.31;Perambalur@11.23,78.88;Kovilpatti@9.17,77.87;Tuticorin@8.8,78.14;Dindigul@10.36,77.98;Palani@10.45,77.52;Ramanathapuram@9.37,78.83;Sivaganga@9.85,78.48;Salem@11.66,78.15;Namakkal@11.22,78.17;Attur@11.6,78.6;Satyamangalam@11.5,77.24;Erode@11.34,77.72;Bhavani@11.45,77.68;Coimbatore@11.02,76.96;Pollachi@10.66,77.01;Karur@10.96,78.08;Dharapuram@10.73,77.53
 india|IN,PK,NP,BD|cb|1550-1574|Cooch Behar@26.32,89.45;Dinhata@26.13,89.47;Tufanganj@26.32,89.67
-india|IN,PK,NP,BD|cn|1550-1574|Ranchi@23.34,85.31;Hazaribagh@23.99,85.36;Daltonganj@24.04,84.07;Chaibasa@22.55,85.8;Ambikapur@23.12,83.2
 india|IN,PK,NP,BD|sa|1550-1574|Bolangir@20.72,83.49;Sundargarh@22.12,84.03;Sambalpur@21.47,83.97;Bargarh@21.33,83.62;Rairakhol@21.07,84.35
 india|IN,PK,NP,BD|kh|1550-1574|Kalahandi@19.91,83.16
 india|IN,PK,NP,BD|gd|1550-1574|Nagpur@21.15,79.09;Betul@21.9,77.9;Chhindwara@22.06,78.94;Balaghat@21.8,80.19;Seoni@22.09,79.55;Wardha@20.75,78.6;Bhandara@21.17,79.65
-india|IN,PK,NP,BD|cnd|1550-1574|Chandrapur@19.95,79.3;Gadchiroli@20.18,80.0
 india|IN,PK,NP,BD|rt|1550-1574|Kanker@20.27,81.49;Raigarh@21.9,83.4;Raipur@21.25,81.63;Bilaspur@22.08,82.15
 india|IN,PK,NP,BD|gm|1550-1574|Jabalpur@23.17,79.95;Mandla@22.6,80.37
 india|IN,PK,NP,BD|bs|1550-1574|Jagdalpur@19.07,82.03

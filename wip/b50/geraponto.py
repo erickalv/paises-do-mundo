@@ -98,6 +98,8 @@ DEL='Delhi;Panipat;Karnal;Gurgaon;Rewari;Rohtak;Jhajjar;Hansi;Hisar;Sirsa;Fateha
 PUN='Amritsar;Tarn Taran;Chiniot;Sialkot;Pathankot;Sheikhupura;Gujrat;Sahiwal;Pakpattan;Jalandhar;Hoshiarpur;Batala;Gurdaspur;Kapurthala;Phagwara;Lahore;Gujranwala;Kasur;Jhelum;Rawalpindi;Chakwal;Gujar Khan;Multan;Khanewal;Muzaffargarh;Shujabad;Attock;Hasan Abdal;Bhakkar;Mianwali;Leiah;Haripur;Abbottabad;Mansehra;Dera Ghazi Khan;Dera Ismail Khan'
 MAL='Indore;Ujjain;Bhopal;Hoshangabad;Guna;Mandsaur;Dhar;Ratlam;Rajgarh;Vidisha;Shivpuri'
 BUN='Gwalior;Bhind;Morena;Jhansi;Datia;Jalaun;Tikamgarh'
+# cidades que ficavam com os mogóis por falta de linha própria: Umerkot dos sodhas até 1590, Nizamabad de Golconda, Adilabad dos gonds de Chanda, Malegaon de Baglan e Purulia dos chefes de Panchkot
+muda('india','1550-1574 sod: Umerkot;Mithi;Islamkot;Chhachhro;Gadra\n1550-1574 gk: Nizamabad\n1550-1574 cnd: Adilabad\n1550-1574 bl: Malegaon\n1550-1574 cn: Purulia')
 muda('india',f"""1550-1554 sr: {DEL}
 1550-1554 sr: {PUN}
 1550-1555 sr: {DOA}

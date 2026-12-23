@@ -1,0 +1,17 @@
+Karamanids|14[5-9]\d
+Beylik of Dulkadir|14[5-9]\d
+Ramadanids|14[5-9]\d
+Alaiye|14[5-9]\d
+Qara Qoyunlu|14[5-6]\d
+Aq Qoyunlu|14[5-7]\d
+Abu Sa'id Mirza|14[5-6]\d
+Principality of Zeta|14[5-9]\d
+Kingdom of Bosnia|146\d|147\d
+Duchy of Saint Sava|14[6-8]\d
+Serbian Despotate|145\d
+Despotate of the Morea|14[5-6]\d
+Lordship of Negroponte|14[5-7]\d
+Despotate of Epirus|14[4-7]\d
+Gazaria (Genoese colonies)|14[5-7]\d
+Principality of Theodoro|147\d
+Duchy of Athens|145\d|146\d

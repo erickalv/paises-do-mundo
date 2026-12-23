@@ -65,7 +65,13 @@ def fecha(s):
                 k=([] if lim[0][0] else [0])+[u[1] for u in lim[1:]]
             rr.append(q); kk.append(k)
         if rr: P.append(rr);K.append(kk)
-    return dict(e=s['e'],n=E[s['e']]['nomes'][0][2],y0=s['y0'],y1=s['y1'],c=s['c'],_z=s.get('z',1),f=s['f'],p=P,k=K,_a=g.area,_o=s['g'].area) if P else None
+    return dict(e=s['e'],n=E[s['e']]['nomes'][0][2],y0=s['y0'],y1=s['y1'],c=s['c'],_z=s.get('z',1),f=s['f'],p=json.dumps(P,separators=(',',':')),k=K,_a=g.area,_o=s['g'].area,_n=sum(len(r) for p in P for r in p),_g=geo(P)) if P else None
+def _fecha(i): return fecha(F[i])
+def grava(L,arq):
+    """os contornos ficam em texto (as listas do Python ocupavam 10 vezes mais e a montagem não cabia na memória)"""
+    with open(arq,'w') as f:
+        for i,s in enumerate(L): f.write('[' if i==0 else ','); f.write(json.dumps({**s,'p':'@P@'},separators=(',',':'),ensure_ascii=False).replace('"@P@"',s['p'] if isinstance(s['p'],str) else json.dumps(s['p'],separators=(',',':')),1))
+        f.write(']')
 # forma de governo da ficha: a lista de categorias do app lê daqui ("guerra", "disputado", "ocupado", "administrado")
 TIPO={'Território disputado (governo próprio)':'somalilandia artsaque abkhazia ossetia transnistria chipre-norte donetsk lugansk krajina srpska herceg-bosna bosnia-ocidental gagauzia chechenia libano-livre bougainville',
  'Território disputado':'halaib neguev-sul saara-marrocos saara-mauritania saara-polisario aouzou gola bakassi abyei','Território administrado pela África do Sul':'walvis','Território partilhado por dois países':'zona-neutra-kuwait zona-neutra','Território sob administração do Egito':'sinai-egito','Bantustão (dependente da África do Sul)':'transkei bop venda ciskei','Território administrado pela ONU':'kosovo-onu chipre-onu eslavonia-onu',
@@ -105,15 +111,15 @@ def _chama(x): return _f(x)
 def geo(P): return unary_union([shape({'type':'Polygon','coordinates':[[(x/100,y/100) for x,y in r] for r in p]}).buffer(0) for p in P])
 if __name__=='__main__':
     from multiprocessing import Pool
-    with Pool(4) as p: S=[s for s in p.map(fecha,F,chunksize=4) if s]
+    import gc; gc.collect(); gc.freeze()
+    with Pool(4) as p: S=[s for s in p.imap(_fecha,range(len(F)),chunksize=4) if s]
+    F.clear()
     Y0,Y1=min(s['y0'] for s in S),2026; print('anos do formato novo:',Y0,Y1,flush=True)   # vem das formas: escrito à mão, tinha ficado em 1715
-    import time; T0=time.time(); print('formas',len(S),'vértices',sum(len(r) for s in S for p in s['p'] for r in p),flush=True)
+    import time; T0=time.time(); print('formas',len(S),'vértices',sum(s.pop('_n') for s in S),flush=True)
     ruins=[(s['e'],s['y0'],round(s['_o'],3),round(s['_a'],3)) for s in S if abs(s['_o']-s['_a'])>.02*s['_a']+.003]; [s.pop('_o') for s in S]; print('área mudou na simplificação:',ruins,flush=True); assert not any(abs(o-a)>.05*o+.01 for _,_,o,a in ruins)
     S.sort(key=lambda s:(s['_z'],-s['_a'])); [(s.pop('_a'),s.pop('_z')) for s in S]   # a divisão do mundo por baixo, ocupações e disputas por cima
-    json.dump(S,open('b50-formas.json','w'),separators=(',',':'),ensure_ascii=False)
+    G=[s.pop('_g') for s in S]; grava(S,'b50-formas.json')
     if sys.argv[5:]==['formas']: sys.exit()
-    with Pool(4) as p: G=p.map(geo,[s['p'] for s in S],chunksize=8)
-    print('geometrias',round(time.time()-T0),flush=True)
     lug=collections.defaultdict(dict); antes={}; mv=collections.defaultdict(dict)
     ent=json.load(open('/home/user/paises-do-mundo/android/app/src/main/assets/entities.json')); H=json.load(open('/home/user/paises-do-mundo/android/app/src/main/assets/history.json'))['units']; dono={m.split('~')[0]:e for e in ent for m in [e['id']]}
     BB=ARVG=STRtree(G); vis1={}; lug1={}
@@ -187,5 +193,5 @@ if __name__=='__main__':
     # nomes do meio (1301-1814) não têm forma nova: o mapa atual vale sozinho
     todas=P+S
     for i,s in enumerate(todas): s['id']=i
-    json.dump(todas,open(sf,'w'),separators=(',',':'),ensure_ascii=False); json.dump(HP,open(sh,'w'),ensure_ascii=False,separators=(',',':'))
+    grava(todas,sf); json.dump(HP,open(sh,'w'),ensure_ascii=False,separators=(',',':'))
     print(len(S),'formas do bloco;',len(U),'fichas; nomes com lugar novo:',{n:junta(l)[:2] for n,l in mv.items()})

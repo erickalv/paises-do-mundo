@@ -220,6 +220,13 @@ def engole(pt,viz,a,b,maxg=3.0):
             f.update(y0=y0,y1=y1,g=_p(op(f['g'].buffer(0))))
         feito.add((id(d),id(r))); quem.add((d['e'],r['e']))
     print('engole',pt,sorted(quem))
+# cidades que ficavam com os mogóis por falta de linha própria nos blocos seguintes
+def fundo(pt,a,b,r=.6):
+    # a zona que tem o ponto no último ano do bloco continua ali de a a b, sem cobrir outras zonas
+    P=Point(pt); f=next(f for f in F3 if f['z'] and f['y0']<=B1<=f['y1'] and f['g'].contains(P)); g=f['g'].buffer(0).intersection(P.buffer(r))
+    g=_p(g.difference(unary_union([h['g'].buffer(.004) for h in B if h['z'] and h['y0']<=b and h['y1']>=a and h['g'].intersects(g)]))); assert g.contains(P),pt
+    B.append(dict(y0=a,y1=b,c=0,z=1,e=ent(NM[f['e']]),g=g,f=f['f'])); print('fundo',pt,NM[f['e']],a,b,round(g.area,2))
+fundo((78.1,18.67),B1+1,1686); fundo((74.53,20.55),B1+1,1637)
 engole((63.38,45.98),(62.7,46.0),A,B1)          # Baikonur é arrendada à Rússia desde 1994: a linha de hoje tinha entrado no mapa antigo
 engole((-55.19,-31.16),(-55.6,-31.35),A,B1)     # fronteira do Brasil com o Uruguai
 engole((-87.8,41.71),(-87.86,41.12),A,B1)       # Chicago: terra dos potawatomis até o forte Dearborn (1803)

@@ -1,0 +1,29 @@
+Jaunpur Sultanate|14[7-9]\d
+Bikaner State|14[6-9]\d
+Rana Kumbha|14[4-6]\d
+Tilokaraj|14[4-8]\d
+Mong Yang|14[4-9]\d
+Rinpungpa|143\d|14[8-9]\d
+Phagmodrupa dynasty|143\d|148\d
+Sunni Ali|14[6-9]\d
+Champa–Đại Việt War (1471)|147\d
+Khandesh Sultanate|14[5-9]\d
+Tomaras of Gwalior|14[5-9]\d
+Yaksha Malla|14[4-8]\d
+Parakramabahu VI of Kotte|14[4-6]\d
+Demak Sultanate|14[7-9]\d
+Pahang Sultanate|14[4-7]\d
+Kingdom of Mrauk U|14[4-6]\d
+Kachari Kingdom|14[89]\d
+Yunus Khan|14[6-8]\d
+Kazakh Khanate|14[5-9]\d
+Esen Taishi|14[45]\d
+Kara Del|14[4-9]\d
+Great Horde|14[3-9]\d
+Qasim Khanate|145\d
+Khanate of Sibir|14[6-9]\d
+Vyatka Land|14[5-8]\d
+Great Perm|14[5-7]\d
+Principality of Tver|148\d
+Principality of Yaroslavl|14[67]\d
+Principality of Rostov|14[67]\d
