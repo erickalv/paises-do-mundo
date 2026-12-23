@@ -1,4 +1,4 @@
-"""bloco.pkl -> formas (monta.py) + fichas (rotulos.py) dos blocos 1715-2026, e junta com as do piloto.
+"""bloco.pkl -> formas (monta.py) + fichas (rotulos.py) dos blocos 1618-2026, e junta com as do piloto.
 python3 finaliza.py PILOTO.json PILOTO-hist2.json SAIDA.json SAIDA-hist2.json"""
 import json,os,pickle,sys,collections,math,numpy as np
 import shapely
@@ -105,8 +105,8 @@ def _chama(x): return _f(x)
 def geo(P): return unary_union([shape({'type':'Polygon','coordinates':[[(x/100,y/100) for x,y in r] for r in p]}).buffer(0) for p in P])
 if __name__=='__main__':
     from multiprocessing import Pool
-    Y0,Y1=1715,2026
     with Pool(4) as p: S=[s for s in p.map(fecha,F,chunksize=4) if s]
+    Y0,Y1=min(s['y0'] for s in S),2026; print('anos do formato novo:',Y0,Y1,flush=True)   # vem das formas: escrito à mão, tinha ficado em 1715
     import time; T0=time.time(); print('formas',len(S),'vértices',sum(len(r) for s in S for p in s['p'] for r in p),flush=True)
     ruins=[(s['e'],s['y0'],round(s['_o'],3),round(s['_a'],3)) for s in S if abs(s['_o']-s['_a'])>.02*s['_a']+.003]; [s.pop('_o') for s in S]; print('área mudou na simplificação:',ruins,flush=True); assert not any(abs(o-a)>.05*o+.01 for _,_,o,a in ruins)
     S.sort(key=lambda s:(s['_z'],-s['_a'])); [(s.pop('_a'),s.pop('_z')) for s in S]   # a divisão do mundo por baixo, ocupações e disputas por cima
@@ -120,7 +120,9 @@ if __name__=='__main__':
     # contas independentes, em 4 processos: o que cada forma mostra debaixo das outras, a união por território e os nomes antigos
     def par(f,l,c):
         global _f; _f=f
-        with Pool(4) as p: return dict(p.imap_unordered(_chama,l,chunksize=c))
+        import gc; from multiprocessing import get_context; from concurrent.futures import ProcessPoolExecutor
+        gc.collect(); gc.freeze()   # sem isto a coleta de lixo de cada processo copia a memória toda (11 GB) e um deles morre
+        with ProcessPoolExecutor(4,mp_context=get_context('fork')) as p: return dict(p.map(_chama,l,chunksize=c))   # se um processo morrer, dá erro em vez de esperar para sempre
     # quem cobre quem: só as formas de cima (j>i) que existem em algum ano igual
     def _viz(i): return i,[j for j in BB.query(G[i]).tolist() if j>i and S[j]['e']!=S[i]['e'] and S[j]['y0']<=S[i]['y1'] and S[j]['y1']>=S[i]['y0'] and G[i].intersects(G[j])]
     viz=par(_viz,range(len(G)),16); print('vizinhas',round(time.time()-T0),flush=True)
@@ -180,7 +182,7 @@ if __name__=='__main__':
         f={k:v for k,v in f.items() if v}
         U[e]=f
     P=json.load(open(pf)); HP=json.load(open(ph)); assert not set(HP['u'])&set(U)
-    HP['anos']=[1000,2026]; HP['trechos']=[[1000,1300],[1715,2026]]; HP['u'].update(U)
+    HP['anos']=[1000,2026]; HP['trechos']=[[1000,1300],[Y0,Y1]]; HP['u'].update(U)
     for n,l in mv.items(): HP['v'][n]=HP['v'].get(n,[])+junta(l)
     # nomes do meio (1301-1814) não têm forma nova: o mapa atual vale sozinho
     todas=P+S

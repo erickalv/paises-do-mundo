@@ -44,7 +44,7 @@ Norte de Marrocos (al-Ayachi, Salé)|Governo de fato|chefe religioso e militar S
 Nápoles (República Napolitana)|Governo rival (guerra civil)|revolta contra a Espanha; república proclamada em outubro de 1647, vencida em abril de 1648|blank|Neapolitan Republic (1647)
 Olomouc (ocupação sueca)|Ocupação militar|guarnição sueca, de 1642 a 1650|=Suécia|Olomouc
 Osnabrück (ocupação sueca)|Ocupação militar|cidade e bispado sob a Suécia, com Gustavo de Vasaborg como administrador; neutros desde 1643|=Suécia|Prince-Bishopric of Osnabrück
-Palatinado Renano (ocupação bávara)|Ocupação militar|Baviera, que tinha recebido o título de eleitor em 1623|=Eleitorado da Baviera|Electoral Palatinate
+Palatinado Renano (ocupação bávara)|Ocupação militar|Baviera, que tinha recebido o título de eleitor em 1623|=Ducado da Baviera/Eleitorado da Baviera|Electoral Palatinate
 Palatinado Renano (ocupação espanhola)|Ocupação militar|Espanha, na margem esquerda do Reno|=Espanha|Electoral Palatinate
 Piombino e Porto Longone (ocupação francesa)|Ocupação militar|França, de outubro de 1646 a 1650|=Reino da França|Principality of Piombino
 Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)|Povos indígenas|nações algonquinas do litoral, em volta das primeiras colônias inglesas e holandesas|blank|Algonquian peoples
@@ -92,7 +92,7 @@ Praças huguenotes em revolta|Governo rival (guerra civil)|cidades protestantes 
 Praças suecas no sul da Alemanha|Ocupação militar|guarnições suecas em cidades da Baviera e da Suábia, de 1632 a 1634|=Suécia|Swedish intervention in the Thirty Years' War
 Principado-Bispado de Minden|Principado eclesiástico do Sacro Império Romano|bispado administrado por Cristiano de Brunswick-Luneburgo|blank|Prince-Bishopric of Minden
 Prússia (ocupação sueca)|Ocupação militar|Suécia, desde julho de 1626; mantida pela trégua de Altmark, de 1629 a 1635|=Suécia|Truce of Altmark
-Prússia Real (administração de Brandemburgo)|Território administrado|Malbork, Sztum e a Grande Żuława, entregues ao eleitor de Brandemburgo pela trégua de Altmark, de 1629 a 1635|=Eleitorado de Brandemburgo|Truce of Altmark
+Prússia Real (administração de Brandemburgo)|Território administrado|Malbork, Sztum e a Grande Żuława, entregues ao eleitor de Brandemburgo pela trégua de Altmark, de 1629 a 1635|=Brandemburgo-Prússia|Truce of Altmark
 Reino de Fez (saadianos rivais)|Reino|ramo da dinastia saadiana em Fez, separado de Marraquexe até 1627|blank|Saadi Sultanate
 Reino de Guge|Reino|reino do oeste do Tibete, em Tsaparang; conquistado por Ladakh em 1630|blank|Guge
 Reino de Jaffna|Reino|reino tâmil do norte do Ceilão; anexado por Portugal em junho de 1619|blank|Jaffna kingdom

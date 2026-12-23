@@ -1,0 +1,1000 @@
+Abadia Principesca de Kempten <- Ducado da Baviera: 5 anos 1618-1622 max 1082
+Abadia Principesca de Kempten <- Eleitorado da Baviera: 12 anos 1623-1634 max 1082
+Abadia Principesca de Stavelot-Malmedy <- Países Baixos Espanhóis: 17 anos 1618-1634 max 79
+Abadia de São Brás <- fora: 17 anos 1618-1634 max 417
+Abissínia <- Sultanato Funje: 17 anos 1618-1634 max 960
+Abissínia <- fora: 17 anos 1618-1634 max 865
+Acádia (França) <- Colônias inglesas da América do Norte: 14 anos 1618-1634 max 14257
+Acádia (França) <- Nova França (Canadá): 14 anos 1618-1634 max 4985
+Acádia (França) <- fora: 14 anos 1618-1634 max 13959
+Acádia (disputada; colônia escocesa de Port-Royal) <- Colônias inglesas da América do Norte: 3 anos 1629-1631 max 14257
+Acádia (disputada; colônia escocesa de Port-Royal) <- Nova França (ocupação inglesa): 3 anos 1629-1631 max 4985
+Acádia (disputada; colônia escocesa de Port-Royal) <- fora: 3 anos 1629-1631 max 13959
+Ainus <- Japão (xogunato Tokugawa): 17 anos 1618-1634 max 2186
+Ainus <- fora: 17 anos 1618-1634 max 2342
+Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 14 anos 1618-1631 max 5497
+Alsácia (ocupação francesa) <- Antiga Confederação Suíça: 1 anos 1634-1634 max 84
+Alsácia (ocupação francesa) <- Franco-Condado (Espanha): 1 anos 1634-1634 max 501
+Alsácia (ocupação francesa) <- fora: 1 anos 1634-1634 max 7748
+Alsácia (ocupação sueca) <- Antiga Confederação Suíça: 2 anos 1632-1633 max 84
+Alsácia (ocupação sueca) <- Franco-Condado (Espanha): 2 anos 1632-1633 max 501
+Alsácia (ocupação sueca) <- fora: 2 anos 1632-1633 max 7748
+Alta Áustria (penhorada à Baviera) <- Monarquia de Habsburgo: 8 anos 1620-1627 max 9761
+Altai (povos turcos e mongóis) <- Czarado da Rússia: 17 anos 1618-1634 max 2930
+Alto Palatinado (ocupação bávara) <- Ducado da Baviera: 2 anos 1621-1622 max 5471
+Alto Palatinado (ocupação bávara) <- Eleitorado da Baviera: 5 anos 1623-1627 max 5471
+Antiga Confederação Suíça <- Brandemburgo-Prússia: 17 anos 1618-1634 max 250
+Antiga Confederação Suíça <- República de Genebra: 1 anos 1630-1630 max 257
+Arapaho <- Shoshones: 17 anos 1618-1634 max 644
+Arcebispado de Magdeburgo <- Brandemburgo-Prússia: 13 anos 1618-1630 max 4557
+Arcebispado de Magdeburgo <- Eleitorado da Saxônia: 7 anos 1618-1624 max 77
+Arcebispado de Magdeburgo <- fora: 7 anos 1618-1624 max 383
+Arcebispado de Magdeburgo (ocupação imperial) <- Brandemburgo-Prússia: 7 anos 1625-1631 max 4481
+Arcebispado de Magdeburgo (ocupação imperial) <- Eleitorado da Saxônia: 6 anos 1625-1630 max 77
+Arcebispado de Magdeburgo (ocupação imperial) <- fora: 6 anos 1625-1630 max 383
+Arcebispado de Magdeburgo (ocupação sueca) <- Brandemburgo-Prússia: 4 anos 1631-1634 max 4557
+Arcebispado de Magdeburgo (ocupação sueca) <- Eleitorado da Saxônia: 4 anos 1631-1634 max 77
+Arcebispado de Magdeburgo (ocupação sueca) <- fora: 4 anos 1631-1634 max 383
+Avinhão e Condado Venaissino (Estados Papais) <- Reino da França: 17 anos 1618-1634 max 1513
+Azov (fortaleza otomana) <- fora: 17 anos 1618-1634 max 1012
+Baden-Durlach (dado a Baden-Baden pelo imperador) <- fora: 1 anos 1634-1634 max 1235
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato Cazaque: 17 anos 1618-1634 max 165206
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato de Bukhara: 17 anos 1618-1634 max 90
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 17 anos 1618-1634 max 39999
+Baltistão (maqpons de Skardu) <- Império Mogol: 17 anos 1618-1634 max 47462
+Baltistão (maqpons de Skardu) <- Reino de Ladakh (dinastia Namgyal): 17 anos 1618-1634 max 1118
+Barasano/Panenoá <- Juhup-Yuju/Yuhupdëh: 17 anos 1618-1634 max 124
+Barasano/Panenoá <- Miranha: 17 anos 1618-1634 max 124
+Barasano/Panenoá <- Tanimuka: 17 anos 1618-1634 max 124
+Beilhique de Túnis <- fora: 17 anos 1618-1634 max 610
+Benfeld (guarnição sueca) <- fora: 3 anos 1632-1634 max 82
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 17 anos 1618-1634 max 525855
+Bora <- Kichwa del Río Napo: 16 anos 1618-1633 max 248
+Bora <- Muina Murui / Murui-Muinanɨ: 17 anos 1618-1634 max 372
+Boêmia (revolta dos estamentos contra os Habsburgo) <- Brandemburgo-Prússia: 1 anos 1618-1618 max 315
+Boêmia (revolta dos estamentos contra os Habsburgo) <- Ducado da Baviera: 1 anos 1618-1618 max 242
+Brandemburgo-Prússia <- Ducado da Pomerânia: 2 anos 1625-1626 max 221
+Brandemburgo-Prússia <- Ducado da Pomerânia (ocupação imperial): 3 anos 1627-1629 max 221
+Brandemburgo-Prússia <- Ducado de Mecklemburgo: 3 anos 1618-1620 max 3570
+Brandemburgo-Prússia <- Ducado de Mecklemburgo (Wallenstein): 3 anos 1628-1630 max 3570
+Brandemburgo-Prússia <- Ducado de Mecklemburgo-Güstrow: 10 anos 1621-1634 max 2085
+Brandemburgo-Prússia <- Ducado de Mecklemburgo-Schwerin: 10 anos 1621-1634 max 1708
+Brandemburgo-Prússia <- Pomerânia (ocupação sueca): 5 anos 1630-1634 max 221
+Brandemburgo-Prússia <- República das Duas Nações: 17 anos 1618-1634 max 74
+Brandemburgo-Prússia <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 77
+Brandemburgo-Prússia <- fora: 17 anos 1618-1634 max 9689
+Bremen e Verden (ocupação imperial) <- Cidade Livre de Bremen: 5 anos 1627-1631 max 74
+Bremen e Verden (ocupação imperial) <- Condado de Oldemburgo: 5 anos 1627-1631 max 224
+Bremen e Verden (ocupação imperial) <- fora: 5 anos 1627-1631 max 6432
+Brunei <- fora: 17 anos 1618-1634 max 62189
+Butão <- Império Mogol: 17 anos 1618-1634 max 6860
+Butão <- Reino Ahom (Assam): 17 anos 1618-1634 max 8751
+Butão <- fora: 17 anos 1618-1634 max 3067
+Caddo <- Osages: 17 anos 1618-1634 max 612
+Caddo <- Quapaw: 17 anos 1618-1634 max 102
+Cafiristão <- Império Mogol: 17 anos 1618-1634 max 8585
+Canato Calmuco (sob suserania russa) <- Czarado da Rússia: 5 anos 1630-1634 max 76643
+Canato Calmuco (sob suserania russa) <- fora: 5 anos 1630-1634 max 84099
+Canato Cazaque <- Altai (povos turcos e mongóis): 17 anos 1618-1634 max 847
+Canato Cazaque <- Canato de Bukhara: 17 anos 1618-1634 max 4767
+Canato Cazaque <- Czarado da Rússia: 17 anos 1618-1634 max 659
+Canato Cazaque <- fora: 17 anos 1618-1634 max 148428
+Canato Zungar <- Altai (povos turcos e mongóis): 1 anos 1634-1634 max 120792
+Canato Zungar <- Canato Cazaque: 1 anos 1634-1634 max 1001
+Canato Zungar <- Canato de Bukhara: 1 anos 1634-1634 max 5387
+Canato Zungar <- Czarado da Rússia: 1 anos 1634-1634 max 29506
+Canato Zungar <- Mongóis Khalkha: 1 anos 1634-1634 max 191576
+Canato Zungar <- fora: 1 anos 1634-1634 max 1054553
+Canato da Crimeia <- República das Duas Nações: 17 anos 1618-1634 max 20083
+Canato da Crimeia <- fora: 17 anos 1618-1634 max 68548
+Canato de Bukhara <- Canato Cazaque: 17 anos 1618-1634 max 16075
+Canato de Bukhara <- Canato de Khiva: 17 anos 1618-1634 max 1219
+Canato de Bukhara <- fora: 17 anos 1618-1634 max 1224
+Canato de Kalat <- Império Mogol: 17 anos 1618-1634 max 282921
+Canato de Kalat <- Pérsia: 13 anos 1622-1634 max 3972
+Canato de Khiva <- Canato Cazaque: 17 anos 1618-1634 max 30180
+Canato de Khiva <- Canato de Bukhara: 17 anos 1618-1634 max 59223
+Canato de Khiva <- fora: 17 anos 1618-1634 max 87
+Canato de Yarkent <- Canato de Bukhara: 17 anos 1618-1634 max 197
+Canato de Yarkent <- Império Mogol: 17 anos 1618-1634 max 299
+Canato de Yarkent <- fora: 17 anos 1618-1634 max 961541
+Canatos uzbeques e Badakhshan <- Canato de Bukhara: 17 anos 1618-1634 max 154187
+Canatos uzbeques e Badakhshan <- Czarado da Rússia: 3 anos 1632-1634 max 2449
+Canatos uzbeques e Badakhshan <- Império Mogol: 17 anos 1618-1634 max 2013
+Canatos uzbeques e Badakhshan <- Pérsia: 13 anos 1622-1634 max 505
+Capitania-Geral da Guatemala (Espanha) <- Vice-Reino da Nova Espanha (Espanha): 17 anos 1618-1634 max 75914
+Capitania-Geral da Guatemala (Espanha) <- fora: 12 anos 1618-1629 max 363
+Capitania-Geral do Chile (Espanha) <- Vice-Reino do Peru (Espanha): 17 anos 1618-1634 max 268948
+Capitania-Geral do Chile (Espanha) <- fora: 17 anos 1618-1634 max 34238
+Casale (guarnição francesa) <- Ducado de Saboia: 6 anos 1629-1634 max 175
+Ceilão <- fora: 17 anos 1618-1634 max 65707
+Champa (Panduranga) <- Reino do Camboja: 17 anos 1618-1634 max 364
+Champa (Panduranga) <- fora: 17 anos 1618-1634 max 24518
+Chechênia e Daguestão (povos e canatos independentes) <- Pérsia: 17 anos 1618-1634 max 3045
+Chechênia e Daguestão (povos e canatos independentes) <- Reinos de Kartli e Kakheti (vassalos da Pérsia): 17 anos 1618-1634 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 17 anos 1618-1634 max 31493
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 17 anos 1618-1634 max 79176
+Chefaturas xonas <- Povos bantos: 17 anos 1618-1634 max 108197
+Chefaturas xonas <- Povos coissãs: 17 anos 1618-1634 max 9640
+Chefaturas xonas <- fora: 17 anos 1618-1634 max 273004
+Chukotka (tchuktchis independentes) <- Czarado da Rússia: 3 anos 1632-1634 max 1050
+Chukotka (tchuktchis independentes) <- fora: 1 anos 1618-1618 max 1138
+Cidade Livre Imperial de Aachen <- fora: 17 anos 1618-1634 max 78
+Cidade Livre Imperial de Colônia <- fora: 17 anos 1618-1634 max 78
+Cidade Livre Imperial de Estrasburgo <- fora: 17 anos 1618-1634 max 410
+Cidade Livre Imperial de Mühlhausen <- fora: 17 anos 1618-1634 max 78
+Cidade Livre Imperial de Nuremberg <- Ducado da Baviera: 5 anos 1618-1622 max 1449
+Cidade Livre Imperial de Nuremberg <- Eleitorado da Baviera: 12 anos 1623-1634 max 1449
+Cidade Livre Imperial de Rothenburg <- Ducado da Baviera: 5 anos 1618-1622 max 565
+Cidade Livre Imperial de Rothenburg <- Eleitorado da Baviera: 12 anos 1623-1634 max 565
+Cidade Livre Imperial de Rottweil <- Brandemburgo-Prússia: 17 anos 1618-1634 max 248
+Cidade Livre Imperial de Rottweil <- Ducado de Württemberg: 16 anos 1618-1633 max 83
+Cidade Livre Imperial de Rottweil <- fora: 1 anos 1634-1634 max 83
+Cidade Livre Imperial de Ulm <- Ducado da Baviera: 5 anos 1618-1622 max 656
+Cidade Livre Imperial de Ulm <- Eleitorado da Baviera: 12 anos 1623-1634 max 656
+Cidade Livre de Bremen <- fora: 17 anos 1618-1634 max 298
+Cidade Livre de Hamburgo <- Brandemburgo-Prússia: 5 anos 1627-1631 max 73
+Cidade Livre de Hamburgo <- fora: 17 anos 1618-1634 max 221
+Cidade Livre de Landau <- fora: 17 anos 1618-1634 max 162
+Cidade Livre de Lübeck <- Brandemburgo-Prússia: 17 anos 1618-1634 max 73
+Cidade Livre de Lübeck <- Condado de Oldemburgo: 17 anos 1618-1634 max 73
+Cidade Livre de Lübeck <- fora: 17 anos 1618-1634 max 74
+Cidade de Brunsvique <- fora: 17 anos 1618-1634 max 152
+Cidade de Erfurt <- fora: 13 anos 1618-1630 max 780
+Circássia (adigues) <- Principado da Abecásia: 17 anos 1618-1634 max 90
+Circássia (adigues) <- Principado da Mingrélia: 17 anos 1618-1634 max 91
+Circássia (adigues) <- fora: 17 anos 1618-1634 max 60021
+Clãs somalis <- Abissínia: 17 anos 1618-1634 max 535347
+Clãs somalis <- Povos bantos: 17 anos 1618-1634 max 18953
+Clãs somalis <- fora: 17 anos 1618-1634 max 179033
+Colônias inglesas da América do Norte <- Nova França (Canadá): 14 anos 1618-1634 max 2417
+Colônias inglesas da América do Norte <- Nova França (ocupação inglesa): 3 anos 1629-1631 max 2417
+Colônias inglesas da América do Norte <- Shoshones: 17 anos 1618-1634 max 354
+Colônias inglesas da América do Norte <- fora: 17 anos 1618-1634 max 83953
+Comancheria (comanches e kiowas) <- Arapaho: 17 anos 1618-1634 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 17 anos 1618-1634 max 5030
+Comancheria (comanches e kiowas) <- Kansa: 17 anos 1618-1634 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 17 anos 1618-1634 max 143267
+Comancheria (comanches e kiowas) <- Osages: 17 anos 1618-1634 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 17 anos 1618-1634 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 17 anos 1618-1634 max 4948
+Comancheria (comanches e kiowas) <- Vice-Reino da Nova Espanha (Espanha): 17 anos 1618-1634 max 30480
+Comancheria (comanches e kiowas) <- Wichita: 17 anos 1618-1634 max 88447
+Comancheria (comanches e kiowas) <- fora: 17 anos 1618-1634 max 181822
+Comunidades livres de Djaro-Belokani <- Pérsia: 17 anos 1618-1634 max 3431
+Condado de Bentheim (penhorado a Hanôver) <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 76
+Condado de Bentheim (penhorado a Hanôver) <- fora: 17 anos 1618-1634 max 604
+Condado de Erbach <- Ducado da Baviera: 5 anos 1618-1622 max 481
+Condado de Erbach <- Eleitorado da Baviera: 12 anos 1623-1634 max 481
+Condado de Hanau <- Ducado da Baviera: 5 anos 1618-1622 max 952
+Condado de Hanau <- Eleitorado da Baviera: 12 anos 1623-1634 max 952
+Condado de Hanau <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 238
+Condado de Hanau <- fora: 17 anos 1618-1634 max 325
+Condado de Holstein-Schaumburg <- Cidade Livre de Hamburgo: 15 anos 1618-1634 max 147
+Condado de Holstein-Schaumburg <- fora: 17 anos 1618-1634 max 1036
+Condado de Lingen (Casa de Orange) <- Brandemburgo-Prússia: 3 anos 1632-1634 max 76
+Condado de Lingen (Casa de Orange) <- fora: 3 anos 1632-1634 max 529
+Condado de Löwenstein-Wertheim <- Ducado da Baviera: 5 anos 1618-1622 max 480
+Condado de Löwenstein-Wertheim <- Ducado de Württemberg: 16 anos 1618-1633 max 162
+Condado de Löwenstein-Wertheim <- Eleitorado da Baviera: 12 anos 1623-1634 max 480
+Condado de Löwenstein-Wertheim <- fora: 17 anos 1618-1634 max 323
+Condado de Moers (Casa de Orange) <- fora: 17 anos 1618-1634 max 309
+Condado de Oldemburgo <- Cidade Livre de Bremen: 17 anos 1618-1634 max 74
+Condado de Oldemburgo <- fora: 5 anos 1627-1631 max 74
+Condado de Tecklenburg <- fora: 17 anos 1618-1634 max 455
+Condados de Isenburg <- Brandemburgo-Prússia: 17 anos 1618-1634 max 237
+Condados de Isenburg <- Ducado da Baviera: 5 anos 1618-1622 max 317
+Condados de Isenburg <- Eleitorado da Baviera: 12 anos 1623-1634 max 317
+Condados de Isenburg <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 239
+Condados de Isenburg <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 395
+Condados de Isenburg <- fora: 17 anos 1618-1634 max 79
+Condados de Sayn-Wittgenstein <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 78
+Condados de Sayn-Wittgenstein <- fora: 17 anos 1618-1634 max 468
+Condados de Solms <- Brandemburgo-Prússia: 17 anos 1618-1634 max 157
+Condados de Solms <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 394
+Condados de Solms <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 79
+Confederação Boêmia (Frederico V do Palatinado) <- Brandemburgo-Prússia: 2 anos 1619-1620 max 10131
+Confederação Boêmia (Frederico V do Palatinado) <- Ducado da Baviera: 1 anos 1619-1619 max 242
+Confederação Boêmia (Frederico V do Palatinado) <- Eleitorado da Saxônia: 1 anos 1619-1619 max 2406
+Confederação Boêmia (Frederico V do Palatinado) <- Monarquia de Habsburgo: 2 anos 1619-1620 max 32472
+Confederação Boêmia (Frederico V do Palatinado) <- República das Duas Nações: 2 anos 1619-1620 max 5176
+Confederação Wendat (hurões) <- Povos indígenas: 17 anos 1618-1634 max 2645
+Crows <- Shoshones: 17 anos 1618-1634 max 620
+Czarado da Rússia <- Altai (povos turcos e mongóis): 17 anos 1618-1634 max 23949
+Czarado da Rússia <- Canato Cazaque: 17 anos 1618-1634 max 78
+Czarado da Rússia <- Canato de Bukhara: 17 anos 1618-1634 max 94
+Czarado da Rússia <- Mongóis Khalkha: 17 anos 1618-1634 max 4350
+Czarado da Rússia <- Pérsia: 17 anos 1618-1634 max 4642
+Czarado da Rússia <- Reino de Imereti: 17 anos 1618-1634 max 182
+Czarado da Rússia <- República das Duas Nações: 17 anos 1618-1634 max 42491
+Czarado da Rússia <- Suécia: 17 anos 1618-1634 max 49265
+Czarado da Rússia <- Transbaikália (buriates e evenques): 17 anos 1618-1634 max 354794
+Czarado da Rússia <- fora: 17 anos 1618-1634 max 6655999
+Dinamarca-Noruega <- Suécia: 17 anos 1618-1634 max 13171
+Dinamarca-Noruega <- fora: 2 anos 1627-1628 max 146
+Dinastia Ming <- Jin Posterior: 14 anos 1621-1634 max 21785
+Dinastia Ming <- Kokonor (mongóis): 17 anos 1618-1634 max 23773
+Dinastia Ming <- fora: 17 anos 1618-1634 max 649
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Czarado da Rússia: 17 anos 1618-1634 max 5756
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Dinamarca-Noruega: 17 anos 1618-1634 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Suécia: 17 anos 1618-1634 max 43
+Ducado da Baviera <- Brandemburgo-Prússia: 5 anos 1618-1622 max 238
+Ducado da Baviera <- Monarquia de Habsburgo: 5 anos 1618-1622 max 2393
+Ducado da Baviera <- fora: 5 anos 1618-1622 max 79
+Ducado da Curlândia e Semigália <- República das Duas Nações: 17 anos 1618-1634 max 3555
+Ducado da Curlândia e Semigália <- Suécia: 10 anos 1625-1634 max 2164
+Ducado da Curlândia e Semigália <- fora: 4 anos 1621-1624 max 2980
+Ducado da Lorena <- Ducado da Lorena (ocupação francesa): 1 anos 1633-1633 max 11156
+Ducado da Lorena <- Franco-Condado (Espanha): 1 anos 1633-1633 max 83
+Ducado da Lorena <- Reino da França: 1 anos 1633-1633 max 413
+Ducado da Lorena <- fora: 16 anos 1618-1633 max 3333
+Ducado da Lorena (ocupação francesa) <- fora: 2 anos 1633-1634 max 3333
+Ducado da Pomerânia <- Brandemburgo-Prússia: 2 anos 1625-1626 max 15901
+Ducado da Pomerânia <- Ducado de Mecklemburgo-Schwerin: 2 anos 1625-1626 max 73
+Ducado da Pomerânia <- República das Duas Nações: 2 anos 1625-1626 max 2242
+Ducado da Pomerânia (ocupação imperial) <- Brandemburgo-Prússia: 4 anos 1627-1630 max 15901
+Ducado da Pomerânia (ocupação imperial) <- Pomerânia (ocupação sueca): 1 anos 1630-1630 max 292
+Ducado da Pomerânia (ocupação imperial) <- República das Duas Nações: 3 anos 1627-1629 max 2242
+Ducado da Pomerânia (ocupação imperial) <- fora: 1 anos 1627-1627 max 73
+Ducado da Pomerânia-Stettin <- Brandemburgo-Prússia: 7 anos 1618-1624 max 16123
+Ducado da Pomerânia-Stettin <- República das Duas Nações: 7 anos 1618-1624 max 2242
+Ducado da Pomerânia-Stettin <- fora: 7 anos 1618-1624 max 2795
+Ducado da Pomerânia-Wolgast <- Brandemburgo-Prússia: 7 anos 1618-1624 max 2098
+Ducado da Pomerânia-Wolgast <- Ducado de Mecklemburgo: 3 anos 1618-1620 max 73
+Ducado da Pomerânia-Wolgast <- Ducado de Mecklemburgo-Schwerin: 4 anos 1621-1624 max 73
+Ducado da Pomerânia-Wolgast <- fora: 7 anos 1618-1624 max 5387
+Ducado da Prússia (Brandemburgo, feudo polonês) <- Brandemburgo-Prússia: 17 anos 1618-1634 max 2772
+Ducado da Prússia (Brandemburgo, feudo polonês) <- República das Duas Nações: 17 anos 1618-1634 max 3937
+Ducado da Prússia (Brandemburgo, feudo polonês) <- fora: 17 anos 1618-1634 max 29765
+Ducado de Berg (Palatinado) <- fora: 17 anos 1618-1634 max 3429
+Ducado de Guastalla <- Ducado de Módena: 17 anos 1618-1634 max 88
+Ducado de Holstein (Dinamarca) <- Brandemburgo-Prússia: 15 anos 1618-1634 max 289
+Ducado de Holstein (Dinamarca) <- Ducado de Schleswig (Dinamarca): 15 anos 1618-1634 max 145
+Ducado de Holstein (Dinamarca) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 12 anos 1618-1634 max 220
+Ducado de Holstein (Dinamarca) <- fora: 15 anos 1618-1634 max 4517
+Ducado de Holstein-Gottorp <- Brandemburgo-Prússia: 15 anos 1618-1634 max 431
+Ducado de Holstein-Gottorp <- Dinamarca-Noruega: 15 anos 1618-1634 max 1279
+Ducado de Holstein-Gottorp <- Ducado de Schleswig (Dinamarca): 15 anos 1618-1634 max 3305
+Ducado de Holstein-Gottorp <- fora: 15 anos 1618-1634 max 2978
+Ducado de Jülich (Palatinado) <- República das Sete Províncias Unidas: 11 anos 1618-1628 max 154
+Ducado de Jülich (Palatinado) <- fora: 17 anos 1618-1634 max 3990
+Ducado de Massa e Carrara <- Ducado de Módena: 17 anos 1618-1634 max 178
+Ducado de Mecklemburgo <- Cidade Livre de Lübeck: 3 anos 1618-1620 max 146
+Ducado de Mecklemburgo <- Condado de Oldemburgo: 3 anos 1618-1620 max 73
+Ducado de Mecklemburgo <- fora: 3 anos 1618-1620 max 1029
+Ducado de Mecklemburgo (Wallenstein) <- Cidade Livre de Lübeck: 3 anos 1628-1630 max 146
+Ducado de Mecklemburgo (Wallenstein) <- Condado de Oldemburgo: 3 anos 1628-1630 max 73
+Ducado de Mecklemburgo (Wallenstein) <- Ducado da Pomerânia (ocupação imperial): 2 anos 1628-1629 max 515
+Ducado de Mecklemburgo (Wallenstein) <- Pomerânia (ocupação sueca): 1 anos 1630-1630 max 588
+Ducado de Mecklemburgo (Wallenstein) <- fora: 3 anos 1628-1630 max 222
+Ducado de Mecklemburgo (ocupação imperial) <- Brandemburgo-Prússia: 1 anos 1627-1627 max 654
+Ducado de Mecklemburgo (ocupação imperial) <- Cidade Livre de Lübeck: 1 anos 1627-1627 max 146
+Ducado de Mecklemburgo (ocupação imperial) <- Condado de Oldemburgo: 1 anos 1627-1627 max 73
+Ducado de Mecklemburgo (ocupação imperial) <- Ducado da Pomerânia (ocupação imperial): 1 anos 1627-1627 max 807
+Ducado de Mecklemburgo (ocupação imperial) <- fora: 1 anos 1627-1627 max 13673
+Ducado de Mecklemburgo-Güstrow <- Ducado da Pomerânia: 2 anos 1625-1626 max 661
+Ducado de Mecklemburgo-Güstrow <- Ducado de Mecklemburgo-Schwerin: 10 anos 1621-1634 max 5293
+Ducado de Mecklemburgo-Güstrow <- Pomerânia (ocupação sueca): 4 anos 1631-1634 max 661
+Ducado de Mecklemburgo-Güstrow <- fora: 10 anos 1621-1634 max 1029
+Ducado de Mecklemburgo-Schwerin <- Brandemburgo-Prússia: 10 anos 1621-1634 max 73
+Ducado de Mecklemburgo-Schwerin <- Cidade Livre de Lübeck: 10 anos 1621-1634 max 146
+Ducado de Mecklemburgo-Schwerin <- Condado de Oldemburgo: 10 anos 1621-1634 max 73
+Ducado de Mecklemburgo-Schwerin <- Ducado de Mecklemburgo-Güstrow: 10 anos 1621-1634 max 441
+Ducado de Mirandola <- Ducado de Módena: 17 anos 1618-1634 max 88
+Ducado de Mântua <- Ducado de Módena: 16 anos 1618-1634 max 88
+Ducado de Mântua <- Ducado de Saboia: 17 anos 1618-1634 max 3514
+Ducado de Mântua <- República de Gênova: 10 anos 1618-1627 max 265
+Ducado de Mântua <- República de Veneza: 16 anos 1618-1634 max 2012
+Ducado de Parma (Farnese) <- Ducado de Módena: 17 anos 1618-1634 max 89
+Ducado de Parma (Farnese) <- Estados Papais: 17 anos 1618-1634 max 913
+Ducado de Saboia <- Reino da França: 17 anos 1618-1634 max 974
+Ducado de Saboia <- República de Gênova: 17 anos 1618-1634 max 354
+Ducado de Saxe-Altemburgo <- Brandemburgo-Prússia: 17 anos 1618-1634 max 313
+Ducado de Saxe-Altemburgo <- Ducado da Baviera: 5 anos 1618-1622 max 553
+Ducado de Saxe-Altemburgo <- Eleitorado da Baviera: 12 anos 1623-1634 max 553
+Ducado de Saxe-Altemburgo <- Eleitorado da Saxônia: 17 anos 1618-1634 max 312
+Ducado de Saxe-Altemburgo <- fora: 17 anos 1618-1634 max 2357
+Ducado de Saxe-Coburgo <- Ducado da Baviera: 5 anos 1618-1622 max 158
+Ducado de Saxe-Coburgo <- Eleitorado da Baviera: 10 anos 1623-1632 max 158
+Ducado de Saxe-Coburgo <- fora: 15 anos 1618-1632 max 237
+Ducado de Saxe-Coburgo-Eisenach <- Brandemburgo-Prússia: 2 anos 1633-1634 max 156
+Ducado de Saxe-Coburgo-Eisenach <- Eleitorado da Baviera: 2 anos 1633-1634 max 158
+Ducado de Saxe-Coburgo-Eisenach <- fora: 2 anos 1633-1634 max 628
+Ducado de Saxe-Eisenach <- Brandemburgo-Prússia: 15 anos 1618-1632 max 156
+Ducado de Saxe-Eisenach <- fora: 15 anos 1618-1632 max 391
+Ducado de Saxe-Lauenburgo <- Cidade Livre de Lübeck: 17 anos 1618-1634 max 147
+Ducado de Saxe-Lauenburgo <- Condado de Oldemburgo: 17 anos 1618-1634 max 73
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo: 3 anos 1618-1620 max 370
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo (Wallenstein): 3 anos 1628-1630 max 370
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo-Güstrow: 10 anos 1621-1634 max 221
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo-Schwerin: 10 anos 1621-1634 max 222
+Ducado de Saxe-Lauenburgo <- fora: 17 anos 1618-1634 max 1546
+Ducado de Saxe-Weimar <- Brandemburgo-Prússia: 17 anos 1618-1634 max 702
+Ducado de Saxe-Weimar <- fora: 17 anos 1618-1634 max 1563
+Ducado de Schleswig (Dinamarca) <- Dinamarca-Noruega: 15 anos 1618-1634 max 1554
+Ducado de Urbino <- Estados Papais: 13 anos 1618-1630 max 3853
+Ducado de Württemberg <- Ducado da Baviera: 5 anos 1618-1622 max 1147
+Ducado de Württemberg <- Eleitorado da Baviera: 11 anos 1623-1633 max 1147
+Ducado de Württemberg <- fora: 16 anos 1618-1633 max 1546
+Ducado de Württemberg (ocupação imperial) <- Eleitorado da Baviera: 1 anos 1634-1634 max 1147
+Ducado de Württemberg (ocupação imperial) <- fora: 1 anos 1634-1634 max 7613
+Ducado do Palatinado-Neuburgo <- Ducado da Baviera: 5 anos 1618-1622 max 1954
+Ducado do Palatinado-Neuburgo <- Eleitorado da Baviera: 12 anos 1623-1634 max 1954
+Ducado do Palatinado-Sulzbach <- Ducado da Baviera: 5 anos 1618-1622 max 1608
+Ducado do Palatinado-Sulzbach <- Eleitorado da Baviera: 12 anos 1623-1634 max 1608
+Ducado do Palatinado-Zweibrücken <- fora: 17 anos 1618-1634 max 2008
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Inikana/Kukama Kukamiria/Kokama: 16 anos 1618-1633 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Kichwa del Río Napo: 16 anos 1618-1633 max 371
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Muina Murui / Murui-Muinanɨ: 17 anos 1618-1634 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Povos indígenas: 17 anos 1618-1634 max 124
+Egito (beis mamelucos, eialete otomano) <- Egito (eialete otomano): 17 anos 1618-1634 max 1000726
+Egito (eialete otomano) <- Sultanato Funje: 17 anos 1618-1634 max 2070
+Ehrenbreitstein (guarnição francesa) <- fora: 17 anos 1618-1634 max 79
+Eleitorado da Baviera <- Brandemburgo-Prússia: 12 anos 1623-1634 max 238
+Eleitorado da Baviera <- Monarquia de Habsburgo: 12 anos 1623-1634 max 2393
+Eleitorado da Baviera <- fora: 12 anos 1623-1634 max 161
+Eleitorado da Saxônia <- Brandemburgo-Prússia: 17 anos 1618-1634 max 10114
+Eleitorado da Saxônia <- fora: 17 anos 1618-1634 max 2031
+Eleitorado de Colônia <- fora: 17 anos 1618-1634 max 7380
+Eleitorado de Mogúncia <- Brandemburgo-Prússia: 14 anos 1618-1634 max 1162
+Eleitorado de Mogúncia <- Ducado da Baviera: 5 anos 1618-1622 max 2392
+Eleitorado de Mogúncia <- Eleitorado da Baviera: 9 anos 1623-1634 max 2392
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Darmstadt: 14 anos 1618-1634 max 1758
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Kassel: 14 anos 1618-1634 max 707
+Eleitorado de Mogúncia <- Principado de Brunsvique-Wolfenbüttel: 14 anos 1618-1634 max 308
+Eleitorado de Mogúncia <- Principados de Nassau: 14 anos 1618-1634 max 159
+Eleitorado de Mogúncia <- fora: 14 anos 1618-1634 max 1665
+Eleitorado de Tréveris <- Brandemburgo-Prússia: 17 anos 1618-1634 max 158
+Eleitorado de Tréveris <- Principados de Nassau: 17 anos 1618-1634 max 158
+Eleitorado de Tréveris <- fora: 17 anos 1618-1634 max 5340
+Eleitorado do Palatinado <- Ducado da Baviera: 4 anos 1618-1621 max 5712
+Eleitorado do Palatinado <- Landgraviato de Hesse-Darmstadt: 4 anos 1618-1621 max 1764
+Eleitorado do Palatinado <- fora: 5 anos 1618-1622 max 3626
+Emirado de Adrar <- Tuaregues: 17 anos 1618-1634 max 527041
+Emirado de Bani Khalid (Hasa e Qatif) <- Império Otomano: 17 anos 1618-1634 max 215
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 17 anos 1618-1634 max 16641
+Emirados mouros (Trarza, Brakna e Tagant) <- Tuaregues: 17 anos 1618-1634 max 80185
+Erfurt (guarnição sueca) <- fora: 4 anos 1631-1634 max 780
+Espanha <- Ducado de Parma (Farnese): 17 anos 1618-1634 max 88
+Espanha <- Ducado de Saboia: 17 anos 1618-1634 max 2448
+Espanha <- Estados Papais: 17 anos 1618-1634 max 2683
+Espanha <- República de Gênova: 17 anos 1618-1634 max 355
+Espanha <- República de Veneza: 17 anos 1618-1634 max 262
+Essequibo (Holanda) <- fora: 9 anos 1618-1626 max 123
+Essequibo e Berbice (Holanda) <- fora: 8 anos 1627-1634 max 123
+Estado do Brasil (Portugal) <- Bahia (ocupação holandesa): 1 anos 1624-1624 max 558938
+Estado do Brasil (Portugal) <- Barasano/Panenoá: 3 anos 1618-1620 max 29864
+Estado do Brasil (Portugal) <- Essequibo (Holanda): 3 anos 1618-1620 max 867
+Estado do Brasil (Portugal) <- Inikana/Kukama Kukamiria/Kokama: 3 anos 1618-1620 max 97748
+Estado do Brasil (Portugal) <- Karijona: 3 anos 1618-1620 max 124
+Estado do Brasil (Portugal) <- Magüta (ticunas): 3 anos 1618-1620 max 371
+Estado do Brasil (Portugal) <- Miranha: 3 anos 1618-1620 max 15082
+Estado do Brasil (Portugal) <- Povos indígenas: 17 anos 1618-1634 max 1841563
+Estado do Brasil (Portugal) <- Províncias da Venezuela (Espanha): 3 anos 1618-1620 max 1484
+Estado do Brasil (Portugal) <- Vice-Reino do Peru (Espanha): 3 anos 1618-1620 max 124
+Estado do Brasil (Portugal) <- Walimanai (Baniwa): 3 anos 1618-1620 max 4213
+Estado do Brasil (Portugal) <- fora: 17 anos 1618-1634 max 1027154
+Estado do Maranhão (Portugal) <- Bahia (ocupação holandesa): 1 anos 1624-1624 max 734
+Estado do Maranhão (Portugal) <- Barasano/Panenoá: 14 anos 1621-1634 max 29864
+Estado do Maranhão (Portugal) <- Essequibo (Holanda): 6 anos 1621-1626 max 867
+Estado do Maranhão (Portugal) <- Essequibo e Berbice (Holanda): 8 anos 1627-1634 max 867
+Estado do Maranhão (Portugal) <- Estado do Brasil (Portugal): 14 anos 1621-1634 max 3196
+Estado do Maranhão (Portugal) <- Inikana/Kukama Kukamiria/Kokama: 14 anos 1621-1634 max 97748
+Estado do Maranhão (Portugal) <- Karijona: 14 anos 1621-1634 max 124
+Estado do Maranhão (Portugal) <- Magüta (ticunas): 14 anos 1621-1634 max 371
+Estado do Maranhão (Portugal) <- Miranha: 14 anos 1621-1634 max 15082
+Estado do Maranhão (Portugal) <- Povos indígenas: 14 anos 1621-1634 max 1405012
+Estado do Maranhão (Portugal) <- Províncias da Venezuela (Espanha): 14 anos 1621-1634 max 1484
+Estado do Maranhão (Portugal) <- Vice-Reino do Peru (Espanha): 14 anos 1621-1634 max 618
+Estado do Maranhão (Portugal) <- Walimanai (Baniwa): 14 anos 1621-1634 max 4213
+Estado do Maranhão (Portugal) <- fora: 14 anos 1621-1634 max 583508
+Estados Karenni <- Reino de Ayutthaya (Sião): 17 anos 1618-1634 max 117
+Estados Karenni <- fora: 17 anos 1618-1634 max 11114
+Estados Papais <- República de Veneza: 17 anos 1618-1634 max 351
+Estados Shan <- fora: 17 anos 1618-1634 max 233
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Brandemburgo-Prússia: 17 anos 1618-1634 max 79
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Ducado da Baviera: 5 anos 1618-1622 max 4193
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Ducado de Württemberg: 16 anos 1618-1633 max 1401
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado da Baviera: 12 anos 1623-1634 max 4193
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 80
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Principados de Nassau: 17 anos 1618-1634 max 158
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 153
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 17 anos 1618-1634 max 6630
+Flathead <- Shoshones: 17 anos 1618-1634 max 87
+Flórida (Espanha) <- Colônias inglesas da América do Norte: 17 anos 1618-1634 max 213
+Formosa Espanhola <- fora: 9 anos 1626-1634 max 449
+Formosa Holandesa <- fora: 9 anos 1626-1634 max 7749
+Fox <- Ojíbuas: 17 anos 1618-1634 max 175
+Fox <- Povos indígenas: 17 anos 1618-1634 max 1066
+Franco-Condado (Espanha) <- Antiga Confederação Suíça: 17 anos 1618-1634 max 253
+Franco-Condado (Espanha) <- Ducado da Lorena (ocupação francesa): 1 anos 1633-1633 max 166
+Francônia (ocupação sueca) <- Brandemburgo-Prússia: 3 anos 1631-1633 max 316
+Francônia (ocupação sueca) <- Eleitorado da Baviera: 3 anos 1631-1633 max 6707
+Francônia (ocupação sueca) <- fora: 3 anos 1631-1633 max 2538
+Frankenthal (guarnição espanhola) <- fora: 9 anos 1623-1631 max 80
+Féénemɨnaa <- Miranha: 17 anos 1618-1634 max 619
+Féénemɨnaa <- Muina Murui / Murui-Muinanɨ: 17 anos 1618-1634 max 619
+Féénemɨnaa <- Povos indígenas: 17 anos 1618-1634 max 124
+Goa (Índia Portuguesa) <- fora: 17 anos 1618-1634 max 239
+Grande Horda Nogai <- Czarado da Rússia: 12 anos 1618-1629 max 76643
+Grande Horda Nogai <- fora: 12 anos 1618-1629 max 84099
+Grão-Ducado da Toscana <- Ducado de Módena: 17 anos 1618-1634 max 799
+Grão-Ducado da Toscana <- Ducado de Parma (Farnese): 17 anos 1618-1634 max 88
+Grão-Ducado da Toscana <- Estados Papais: 17 anos 1618-1634 max 892
+Grão-Ducado da Toscana <- República de Lucca: 17 anos 1618-1634 max 89
+Hispaniola ocidental (bucaneiros, reivindicada pela Espanha) <- Santo Domingo (Espanha): 17 anos 1618-1634 max 117
+Hispaniola ocidental (bucaneiros, reivindicada pela Espanha) <- fora: 17 anos 1618-1634 max 24846
+Ho-Chunks (winnebagos) <- Povos indígenas: 17 anos 1618-1634 max 715
+Ilhas Andamão e Nicobar (povos indígenas) <- Império Mogol: 17 anos 1618-1634 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 17 anos 1618-1634 max 273
+Illinois (illiniwek) <- Iowa: 17 anos 1618-1634 max 929
+Illinois (illiniwek) <- Povos indígenas: 17 anos 1618-1634 max 3501
+Illinois (illiniwek) <- fora: 17 anos 1618-1634 max 2197
+Imamato do Iêmen <- Sultanatos do Sul da Arábia: 6 anos 1629-1634 max 6033
+Imamato do Iêmen <- Tribos árabes: 17 anos 1618-1634 max 118
+Imamato do Iêmen <- fora: 17 anos 1618-1634 max 141471
+Império Mogol <- Goa (Índia Portuguesa): 17 anos 1618-1634 max 955
+Império Mogol <- Pérsia: 13 anos 1622-1634 max 50757
+Império Mogol <- Reino Ahom (Assam): 17 anos 1618-1634 max 17694
+Império Mogol <- fora: 17 anos 1618-1634 max 1042460
+Império Otomano <- Abissínia: 17 anos 1618-1634 max 2749
+Império Otomano <- Canato da Crimeia: 17 anos 1618-1634 max 16591
+Império Otomano <- Egito (eialete otomano): 17 anos 1618-1634 max 214
+Império Otomano <- Monarquia de Habsburgo: 17 anos 1618-1634 max 18237
+Império Otomano <- Principado da Moldávia: 17 anos 1618-1634 max 19020
+Império Otomano <- Principado da Valáquia: 17 anos 1618-1634 max 698
+Império Otomano <- Príncipe-Bispado de Montenegro: 17 anos 1618-1634 max 4245
+Império Otomano <- Pérsia: 11 anos 1624-1634 max 21442
+Império Otomano <- República de Veneza: 17 anos 1618-1634 max 17289
+Império Otomano <- Sultanato Funje: 17 anos 1618-1634 max 93802
+Império Otomano <- Sultanatos do Sul da Arábia: 11 anos 1618-1628 max 6033
+Império Otomano <- Tribos árabes: 11 anos 1624-1634 max 428
+Império Otomano <- fora: 17 anos 1618-1634 max 283050
+Japão (xogunato Tokugawa) <- Reino de Ryukyu: 17 anos 1618-1634 max 437
+Jarais (Reis do Fogo e da Água) <- fora: 17 anos 1618-1634 max 35862
+Jaru <- Ngarti: 17 anos 1618-1634 max 468
+Jin Posterior <- Dinastia Ming: 3 anos 1618-1620 max 33238
+Jin Posterior <- Reino de Joseon: 17 anos 1618-1634 max 1746
+Jin Posterior <- Yuan do Norte (mongóis do sul): 15 anos 1619-1633 max 1262
+Jin Posterior <- fora: 1 anos 1634-1634 max 1441
+Juhup-Yuju/Yuhupdëh <- Karijona: 17 anos 1618-1634 max 496
+Juhup-Yuju/Yuhupdëh <- Miranha: 17 anos 1618-1634 max 496
+Jutlândia e Holstein (ocupação imperial) <- Brandemburgo-Prússia: 2 anos 1627-1628 max 720
+Jutlândia e Holstein (ocupação imperial) <- Cidade Livre de Hamburgo: 2 anos 1627-1628 max 147
+Jutlândia e Holstein (ocupação imperial) <- Dinamarca-Noruega: 2 anos 1627-1628 max 26983
+Jutlândia e Holstein (ocupação imperial) <- Ducado de Schleswig (Dinamarca): 2 anos 1627-1628 max 4524
+Jutlândia e Holstein (ocupação imperial) <- fora: 2 anos 1627-1628 max 8083
+Jülich (guarnição holandesa) <- fora: 4 anos 1618-1621 max 78
+Karategin e Darvaz (principados independentes) <- Canato de Bukhara: 17 anos 1618-1634 max 19972
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 17 anos 1618-1634 max 618
+Kham (rei de Beri e outros) <- Dinastia Ming: 17 anos 1618-1634 max 105973
+Kham (rei de Beri e outros) <- Kokonor (mongóis): 17 anos 1618-1634 max 52285
+Kham (rei de Beri e outros) <- Reino de Toungoo (Birmânia): 17 anos 1618-1634 max 328
+Kham (rei de Beri e outros) <- fora: 17 anos 1618-1634 max 119184
+Kharan e Chagai (chefes balúchis) <- Império Mogol: 17 anos 1618-1634 max 48502
+Kichwa del Río Napo <- Muina Murui / Murui-Muinanɨ: 17 anos 1618-1634 max 124
+Kichwa del Río Napo <- Povos indígenas: 17 anos 1618-1634 max 495
+Kija <- Ngarinyin: 17 anos 1618-1634 max 238
+Kokonor (mongóis) <- Dinastia Ming: 17 anos 1618-1634 max 1533
+Kokonor (mongóis) <- fora: 17 anos 1618-1634 max 8928
+Kukatja <- Pintupi: 17 anos 1618-1634 max 694
+La Mamora (Espanha) <- fora: 17 anos 1618-1634 max 205
+Lan Na (vassalo da Birmânia) <- Estados Shan: 17 anos 1618-1634 max 116
+Lan Na (vassalo da Birmânia) <- Reino de Ayutthaya (Sião): 17 anos 1618-1634 max 3185
+Lan Na (vassalo da Birmânia) <- Reino de Lan Xang: 17 anos 1618-1634 max 13559
+Lan Na (vassalo da Birmânia) <- fora: 17 anos 1618-1634 max 351
+Landgraviato de Hesse-Darmstadt <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 2823
+Landgraviato de Hesse-Darmstadt <- Principados de Nassau: 17 anos 1618-1634 max 80
+Landgraviato de Hesse-Darmstadt <- fora: 17 anos 1618-1634 max 547
+Landgraviato de Hesse-Homburg <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 238
+Landgraviato de Hesse-Kassel <- Brandemburgo-Prússia: 17 anos 1618-1634 max 698
+Landgraviato de Hesse-Kassel <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 79
+Landgraviato de Hesse-Kassel <- Principados de Nassau: 17 anos 1618-1634 max 317
+Landgraviato de Hesse-Kassel <- fora: 17 anos 1618-1634 max 2701
+Larache (Espanha) <- fora: 17 anos 1618-1634 max 101
+Lusácias (penhoradas à Saxônia) <- Brandemburgo-Prússia: 15 anos 1620-1634 max 6446
+Lusácias (penhoradas à Saxônia) <- Eleitorado da Saxônia: 15 anos 1620-1634 max 2406
+Lusácias (penhoradas à Saxônia) <- Monarquia de Habsburgo: 15 anos 1620-1634 max 1320
+Maguindanao, Buayan e Lanao (sultanatos moros) <- Filipinas (Espanha): 17 anos 1618-1634 max 52496
+Mardu <- Pintupi: 17 anos 1618-1634 max 455
+Margraviato de Baden-Baden <- fora: 11 anos 1622-1634 max 1387
+Margraviato de Baden-Durlach <- fora: 16 anos 1618-1633 max 2622
+Margraviato de Brandemburgo-Ansbach <- Ducado da Baviera: 5 anos 1618-1622 max 3318
+Margraviato de Brandemburgo-Ansbach <- Eleitorado da Baviera: 12 anos 1623-1634 max 3318
+Margraviato de Brandemburgo-Ansbach <- fora: 17 anos 1618-1634 max 470
+Margraviato de Brandemburgo-Bayreuth <- Ducado da Baviera: 5 anos 1618-1622 max 3274
+Margraviato de Brandemburgo-Bayreuth <- Eleitorado da Baviera: 12 anos 1623-1634 max 3274
+Margraviato de Brandemburgo-Bayreuth <- Eleitorado da Saxônia: 17 anos 1618-1634 max 238
+Margraviato de Brandemburgo-Bayreuth <- fora: 17 anos 1618-1634 max 395
+Marrocos <- fora: 17 anos 1618-1634 max 398032
+Mascate e Omã <- Sultanatos do Sul da Arábia: 11 anos 1624-1634 max 354
+Mascate e Omã <- Xeicados da costa do Golfo Pérsico: 11 anos 1624-1634 max 669
+Mascate e Omã <- fora: 11 anos 1624-1634 max 309735
+Mascate e praças portuguesas de Omã <- Omã (nabânidas; costa portuguesa): 6 anos 1618-1623 max 452
+Mascate e praças portuguesas de Omã <- fora: 11 anos 1624-1634 max 1133
+Mashco Piro <- Vice-Reino do Peru (Espanha): 17 anos 1618-1634 max 122
+Mazagão (Portugal) <- fora: 17 anos 1618-1634 max 104
+Menomini <- Povos indígenas: 17 anos 1618-1634 max 260
+Minden (ocupação imperial) <- Condado de Holstein-Schaumburg: 9 anos 1625-1633 max 76
+Minden (ocupação imperial) <- fora: 9 anos 1625-1633 max 1136
+Minden (ocupação sueca) <- Condado de Holstein-Schaumburg: 1 anos 1634-1634 max 76
+Minden (ocupação sueca) <- fora: 1 anos 1634-1634 max 1136
+Missouri <- Osages: 17 anos 1618-1634 max 194
+Mogúncia (ocupação sueca) <- Brandemburgo-Prússia: 3 anos 1631-1633 max 1162
+Mogúncia (ocupação sueca) <- Eleitorado da Baviera: 3 anos 1631-1633 max 2392
+Mogúncia (ocupação sueca) <- Landgraviato de Hesse-Darmstadt: 4 anos 1631-1634 max 1758
+Mogúncia (ocupação sueca) <- Landgraviato de Hesse-Kassel: 3 anos 1631-1633 max 707
+Mogúncia (ocupação sueca) <- Principado de Brunsvique-Wolfenbüttel: 3 anos 1631-1633 max 308
+Mogúncia (ocupação sueca) <- Principados de Nassau: 4 anos 1631-1634 max 159
+Mogúncia (ocupação sueca) <- fora: 3 anos 1631-1633 max 1665
+Monarquia de Habsburgo <- Antiga Confederação Suíça: 17 anos 1618-1634 max 251
+Monarquia de Habsburgo <- Boêmia (revolta dos estamentos contra os Habsburgo): 1 anos 1618-1618 max 57061
+Monarquia de Habsburgo <- Brandemburgo-Prússia: 17 anos 1618-1634 max 10060
+Monarquia de Habsburgo <- Confederação Boêmia (Frederico V do Palatinado): 1 anos 1619-1619 max 732
+Monarquia de Habsburgo <- Ducado da Baviera: 5 anos 1618-1622 max 2313
+Monarquia de Habsburgo <- Ducado de Módena: 17 anos 1618-1634 max 178
+Monarquia de Habsburgo <- Ducado de Württemberg: 16 anos 1618-1633 max 2403
+Monarquia de Habsburgo <- Eleitorado da Baviera: 12 anos 1623-1634 max 2313
+Monarquia de Habsburgo <- Eleitorado da Saxônia: 1 anos 1618-1618 max 2406
+Monarquia de Habsburgo <- Espanha: 17 anos 1618-1634 max 1530
+Monarquia de Habsburgo <- Franco-Condado (Espanha): 14 anos 1618-1631 max 501
+Monarquia de Habsburgo <- Império Otomano: 17 anos 1618-1634 max 174
+Monarquia de Habsburgo <- Principado da Moldávia: 17 anos 1618-1634 max 4341
+Monarquia de Habsburgo <- Principado da Valáquia: 17 anos 1618-1634 max 260
+Monarquia de Habsburgo <- Principado-Arcebispado de Salzburgo: 8 anos 1620-1627 max 83
+Monarquia de Habsburgo <- Príncipe-Bispado de Trento: 17 anos 1618-1634 max 5355
+Monarquia de Habsburgo <- República das Duas Nações: 17 anos 1618-1634 max 5257
+Monarquia de Habsburgo <- República de Lucca: 17 anos 1618-1634 max 445
+Monarquia de Habsburgo <- República de Veneza: 17 anos 1618-1634 max 258
+Monarquia de Habsburgo <- fora: 17 anos 1618-1634 max 110280
+Mongóis Khalkha <- Czarado da Rússia: 16 anos 1619-1634 max 922
+Mongóis Khalkha <- Dinastia Ming: 17 anos 1618-1634 max 91
+Mongóis Khalkha <- Transbaikália (buriates e evenques): 17 anos 1618-1634 max 155
+Mongóis Khalkha <- fora: 2 anos 1618-1634 max 3318
+Mântua (ocupação imperial) <- Ducado de Módena: 1 anos 1630-1630 max 88
+Mântua (ocupação imperial) <- República de Veneza: 1 anos 1630-1630 max 2012
+Nepal <- Império Mogol: 17 anos 1618-1634 max 1963
+Nepal <- fora: 17 anos 1618-1634 max 145820
+Neutros (attawandarons) <- Povos indígenas: 17 anos 1618-1634 max 15537
+Ngamini <- Yarluyandi: 17 anos 1618-1634 max 4228
+Ngamini <- Yawarawarka: 17 anos 1618-1634 max 111
+Ngatatjara <- Pintupi: 17 anos 1618-1634 max 113
+Nova França (Canadá) <- Colônias inglesas da América do Norte: 14 anos 1618-1634 max 13468
+Nova França (Canadá) <- Menomini: 14 anos 1618-1634 max 85
+Nova França (Canadá) <- Ojíbuas: 14 anos 1618-1634 max 1220
+Nova França (Canadá) <- Povos indígenas: 14 anos 1618-1634 max 289638
+Nova França (Canadá) <- fora: 14 anos 1618-1634 max 275136
+Nova França (ocupação inglesa) <- Colônias inglesas da América do Norte: 3 anos 1629-1631 max 13468
+Nova França (ocupação inglesa) <- Menomini: 3 anos 1629-1631 max 85
+Nova França (ocupação inglesa) <- Ojíbuas: 3 anos 1629-1631 max 1220
+Nova França (ocupação inglesa) <- Povos indígenas: 3 anos 1629-1631 max 289638
+Nova França (ocupação inglesa) <- fora: 3 anos 1629-1631 max 275136
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 16 anos 1618-1633 max 120792
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Canato Cazaque: 16 anos 1618-1633 max 1001
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Canato de Bukhara: 16 anos 1618-1633 max 5387
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Czarado da Rússia: 16 anos 1618-1633 max 29506
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Mongóis Khalkha: 16 anos 1618-1633 max 191576
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 16 anos 1618-1633 max 1072083
+Omaha <- Povos indígenas: 17 anos 1618-1634 max 184
+Omã (nabânidas; costa portuguesa) <- Xeicados da costa do Golfo Pérsico: 6 anos 1618-1623 max 669
+Omã (nabânidas; costa portuguesa) <- fora: 6 anos 1618-1623 max 1168
+Ordem Teutônica <- Ducado da Baviera: 5 anos 1618-1622 max 648
+Ordem Teutônica <- Eleitorado da Baviera: 12 anos 1623-1634 max 648
+Ordem Teutônica <- fora: 17 anos 1618-1634 max 162
+Orã e Mers el-Kébir (Espanha) <- fora: 17 anos 1618-1634 max 201
+Osnabrück (ocupação sueca) <- Condado de Oldemburgo: 2 anos 1633-1634 max 678
+Osnabrück (ocupação sueca) <- fora: 2 anos 1633-1634 max 1969
+Oto <- Povos indígenas: 17 anos 1618-1634 max 94
+Paiutes do norte <- Shoshones: 17 anos 1618-1634 max 1653
+Palatinado Renano (ocupação bávara) <- Ducado da Baviera: 1 anos 1622-1622 max 241
+Palatinado Renano (ocupação bávara) <- Eleitorado da Baviera: 10 anos 1623-1632 max 241
+Palatinado Renano (ocupação bávara) <- Landgraviato de Hesse-Darmstadt: 11 anos 1622-1632 max 724
+Palatinado Renano (ocupação bávara) <- fora: 11 anos 1622-1632 max 728
+Palatinado Renano (ocupação espanhola) <- Landgraviato de Hesse-Darmstadt: 12 anos 1620-1631 max 1040
+Palatinado Renano (ocupação espanhola) <- fora: 12 anos 1620-1631 max 2818
+Palatinado Renano (ocupação sueca) <- Eleitorado da Baviera: 2 anos 1633-1634 max 241
+Palatinado Renano (ocupação sueca) <- Landgraviato de Hesse-Darmstadt: 3 anos 1632-1634 max 1764
+Palatinado Renano (ocupação sueca) <- fora: 3 anos 1632-1634 max 3626
+Países Baixos Espanhóis <- Brandemburgo-Prússia: 14 anos 1618-1631 max 76
+Países Baixos Espanhóis <- Ducado da Lorena: 15 anos 1618-1632 max 403
+Países Baixos Espanhóis <- Ducado da Lorena (ocupação francesa): 2 anos 1633-1634 max 403
+Países Baixos Espanhóis <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 4783
+Países Baixos Espanhóis <- fora: 17 anos 1618-1634 max 3065
+Philippsburg (ocupação francesa) <- fora: 1 anos 1634-1634 max 81
+Pintupi <- Doolboong/Miriwoong: 17 anos 1618-1634 max 596
+Pintupi <- Povos aborígenes: 17 anos 1618-1634 max 3564
+Pomerânia (ocupação sueca) <- Brandemburgo-Prússia: 5 anos 1630-1634 max 15901
+Pomerânia (ocupação sueca) <- Ducado de Mecklemburgo-Schwerin: 4 anos 1631-1634 max 73
+Pomerânia (ocupação sueca) <- República das Duas Nações: 5 anos 1630-1634 max 2242
+Povos aborígenes <- Andegerebenha: 17 anos 1618-1634 max 1258
+Povos aborígenes <- Doolboong/Miriwoong: 17 anos 1618-1634 max 8473
+Povos aborígenes <- Gurindji: 17 anos 1618-1634 max 118
+Povos aborígenes <- Ngarti: 17 anos 1618-1634 max 20128
+Povos aborígenes <- Pintupi: 17 anos 1618-1634 max 68412
+Povos aborígenes <- Warlpiri: 17 anos 1618-1634 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 17 anos 1618-1634 max 5343
+Povos bantos <- Povos coissãs: 17 anos 1618-1634 max 59599
+Povos bantos <- fora: 17 anos 1618-1634 max 905473
+Povos coissãs <- Povos bantos: 17 anos 1618-1634 max 357828
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) <- Vice-Reino da Nova Espanha (Espanha): 17 anos 1618-1634 max 140452
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) <- fora: 17 anos 1618-1634 max 209
+Povos da Guiana (caribes, aruaques e outros) <- Essequibo (Holanda): 9 anos 1618-1626 max 1235
+Povos da Guiana (caribes, aruaques e outros) <- Essequibo e Berbice (Holanda): 8 anos 1627-1634 max 1235
+Povos da Guiana (caribes, aruaques e outros) <- Estado do Brasil (Portugal): 3 anos 1618-1620 max 371
+Povos da Guiana (caribes, aruaques e outros) <- Estado do Maranhão (Portugal): 14 anos 1621-1634 max 371
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 17 anos 1618-1634 max 119268
+Povos da Guiana (caribes, aruaques e outros) <- fora: 17 anos 1618-1634 max 108513
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- Colônias inglesas da América do Norte: 17 anos 1618-1634 max 275168
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Império Mogol: 17 anos 1618-1634 max 39513
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 17 anos 1618-1634 max 6025
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 17 anos 1618-1634 max 112
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Toungoo (Birmânia): 17 anos 1618-1634 max 551
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 17 anos 1618-1634 max 94094
+Povos do Amur (daures, solons e jurchéns do leste) <- Czarado da Rússia: 3 anos 1632-1634 max 769
+Povos do Amur (daures, solons e jurchéns do leste) <- Jin Posterior: 17 anos 1618-1634 max 449387
+Povos do Amur (daures, solons e jurchéns do leste) <- Transbaikália (buriates e evenques): 17 anos 1618-1634 max 932
+Povos do Amur (daures, solons e jurchéns do leste) <- Yuan do Norte (mongóis do sul): 16 anos 1618-1633 max 186850
+Povos do Amur (daures, solons e jurchéns do leste) <- fora: 17 anos 1618-1634 max 226285
+Povos do Amur (daurs, evenques e nanais) <- Czarado da Rússia: 3 anos 1632-1634 max 349
+Povos do Amur (daurs, evenques e nanais) <- Jin Posterior: 17 anos 1618-1634 max 74
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 17 anos 1618-1634 max 15076
+Povos do Amur (daurs, evenques e nanais) <- fora: 17 anos 1618-1634 max 9770
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 17 anos 1618-1634 max 68294
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 17 anos 1618-1634 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Sultanato Funje: 17 anos 1618-1634 max 115868
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 17 anos 1618-1634 max 597653
+Povos e chefias da África Central <- Povos bantos: 17 anos 1618-1634 max 651569
+Povos e chefias da África Central <- Tuaregues: 17 anos 1618-1634 max 774792
+Povos e chefias da África Central <- fora: 17 anos 1618-1634 max 958660
+Povos e chefias da África Ocidental <- Povos bantos: 17 anos 1618-1634 max 57586
+Povos e chefias da África Ocidental <- Tuaregues: 17 anos 1618-1634 max 354436
+Povos e chefias da África Ocidental <- fora: 17 anos 1618-1634 max 2424297
+Povos e chefias da África Oriental <- Povos bantos: 17 anos 1618-1634 max 1414320
+Povos e chefias da África Oriental <- fora: 17 anos 1618-1634 max 408657
+Povos fueguinos (selknam, yámana e outros) <- Capitania-Geral do Chile (Espanha): 17 anos 1618-1634 max 116287
+Povos fueguinos (selknam, yámana e outros) <- Puelmapu (mapuches, ranqueles e tehuelches): 17 anos 1618-1634 max 314
+Povos indígenas <- Bahia (ocupação holandesa): 1 anos 1624-1624 max 122
+Povos indígenas <- Caddo: 17 anos 1618-1634 max 7378
+Povos indígenas <- Estado do Brasil (Portugal): 17 anos 1618-1634 max 83253
+Povos indígenas <- Eyaq: 17 anos 1618-1634 max 11121
+Povos indígenas <- Kiowa: 17 anos 1618-1634 max 5573
+Povos indígenas <- Osages: 17 anos 1618-1634 max 53920
+Povos indígenas <- Povos atabascanos: 17 anos 1618-1634 max 330298
+Povos indígenas <- Shoshones: 17 anos 1618-1634 max 76474
+Povos indígenas <- Vice-Reino do Peru (Espanha): 17 anos 1618-1634 max 70384
+Povos indígenas <- Yine: 17 anos 1618-1634 max 243
+Povos indígenas <- fora: 17 anos 1618-1634 max 994343
+Povos indígenas de Taiwan <- Formosa Holandesa: 2 anos 1624-1625 max 27863
+Povos indígenas de Taiwan <- fora: 15 anos 1618-1634 max 35277
+Povos indígenas do interior da América do Norte <- Aaniiih: 17 anos 1618-1634 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 17 anos 1618-1634 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 17 anos 1618-1634 max 29415
+Povos indígenas do interior da América do Norte <- Colônias inglesas da América do Norte: 17 anos 1618-1634 max 387067
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 17 anos 1618-1634 max 21285
+Povos indígenas do interior da América do Norte <- Flórida (Espanha): 17 anos 1618-1634 max 532
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 17 anos 1618-1634 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 17 anos 1618-1634 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 17 anos 1618-1634 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 17 anos 1618-1634 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 17 anos 1618-1634 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 17 anos 1618-1634 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 17 anos 1618-1634 max 512824
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 17 anos 1618-1634 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 17 anos 1618-1634 max 13017
+Povos indígenas do interior da América do Norte <- Shoshones: 17 anos 1618-1634 max 72783
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 17 anos 1618-1634 max 716867
+Povos indígenas do interior da América do Norte <- Terra Nova: 17 anos 1618-1634 max 2013
+Povos indígenas do interior da América do Norte <- fora: 17 anos 1618-1634 max 2611000
+Povos sothos e tswanas <- Povos coissãs: 17 anos 1618-1634 max 324198
+Povos sothos e tswanas <- fora: 17 anos 1618-1634 max 115
+Povos tswanas e coranas <- Povos coissãs: 17 anos 1618-1634 max 127030
+Praga e noroeste da Boêmia (ocupação saxã) <- Brandemburgo-Prússia: 1 anos 1631-1631 max 317
+Praga e noroeste da Boêmia (ocupação saxã) <- Eleitorado da Baviera: 1 anos 1631-1631 max 80
+Praga e noroeste da Boêmia (ocupação saxã) <- Monarquia de Habsburgo: 1 anos 1631-1631 max 10827
+Praças do Baixo Reno (guarnição holandesa) <- fora: 17 anos 1618-1634 max 307
+Praças huguenotes em revolta <- Reino da França: 4 anos 1621-1628 max 1788
+Praças suecas no sul da Alemanha <- Eleitorado da Baviera: 3 anos 1632-1634 max 245
+Prebostado de Ellwangen <- Ducado da Baviera: 5 anos 1618-1622 max 976
+Prebostado de Ellwangen <- Eleitorado da Baviera: 12 anos 1623-1634 max 976
+Principado da Abecásia <- fora: 17 anos 1618-1634 max 90
+Principado da Frísia Oriental <- Brandemburgo-Prússia: 17 anos 1618-1634 max 367
+Principado da Frísia Oriental <- Condado de Oldemburgo: 17 anos 1618-1634 max 74
+Principado da Frísia Oriental <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 148
+Principado da Frísia Oriental <- fora: 17 anos 1618-1634 max 2439
+Principado da Moldávia <- Império Otomano: 17 anos 1618-1634 max 333
+Principado da Valáquia <- Principado da Moldávia: 17 anos 1618-1634 max 1649
+Principado de Anhalt-Bernburg <- Brandemburgo-Prússia: 17 anos 1618-1634 max 154
+Principado de Anhalt-Bernburg <- fora: 17 anos 1618-1634 max 537
+Principado de Anhalt-Dessau <- Brandemburgo-Prússia: 17 anos 1618-1634 max 460
+Principado de Anhalt-Dessau <- fora: 17 anos 1618-1634 max 77
+Principado de Anhalt-Köthen <- Brandemburgo-Prússia: 17 anos 1618-1634 max 154
+Principado de Anhalt-Köthen <- fora: 17 anos 1618-1634 max 383
+Principado de Anhalt-Zerbst <- Brandemburgo-Prússia: 17 anos 1618-1634 max 834
+Principado de Anhalt-Zerbst <- Condado de Oldemburgo: 17 anos 1618-1634 max 74
+Principado de Anhalt-Zerbst <- fora: 17 anos 1618-1634 max 303
+Principado de Brunsvique-Wolfenbüttel <- Brandemburgo-Prússia: 17 anos 1618-1634 max 2667
+Principado de Brunsvique-Wolfenbüttel <- fora: 17 anos 1618-1634 max 7832
+Principado de Fürstenberg <- Ducado de Württemberg: 16 anos 1618-1633 max 911
+Principado de Fürstenberg <- fora: 17 anos 1618-1634 max 1741
+Principado de Hohenlohe <- Ducado da Baviera: 5 anos 1618-1622 max 404
+Principado de Hohenlohe <- Ducado de Württemberg: 16 anos 1618-1633 max 486
+Principado de Hohenlohe <- Eleitorado da Baviera: 12 anos 1623-1634 max 404
+Principado de Hohenlohe <- fora: 17 anos 1618-1634 max 567
+Principado de Hohenzollern-Hechingen <- Ducado de Württemberg: 16 anos 1618-1633 max 165
+Principado de Hohenzollern-Hechingen <- fora: 1 anos 1634-1634 max 247
+Principado de Hohenzollern-Sigmaringen <- Ducado de Württemberg: 16 anos 1618-1633 max 744
+Principado de Hohenzollern-Sigmaringen <- fora: 1 anos 1634-1634 max 744
+Principado de Leiningen <- fora: 17 anos 1618-1634 max 242
+Principado de Lippe <- fora: 17 anos 1618-1634 max 1068
+Principado de Luneburgo (Celle) <- Brandemburgo-Prússia: 17 anos 1618-1634 max 1575
+Principado de Luneburgo (Celle) <- Ducado de Mecklemburgo: 3 anos 1618-1620 max 298
+Principado de Luneburgo (Celle) <- Ducado de Mecklemburgo (Wallenstein): 3 anos 1628-1630 max 298
+Principado de Luneburgo (Celle) <- Ducado de Mecklemburgo-Schwerin: 10 anos 1621-1634 max 298
+Principado de Luneburgo (Celle) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 12 anos 1618-1634 max 369
+Principado de Luneburgo (Celle) <- fora: 17 anos 1618-1634 max 10835
+Principado de Montbéliard <- Franco-Condado (Espanha): 17 anos 1618-1634 max 84
+Principado de Neuchâtel <- Antiga Confederação Suíça: 17 anos 1618-1634 max 676
+Principado de Orange <- Reino da França: 17 anos 1618-1634 max 266
+Principado de Reuss-Gera (linha mais nova) <- fora: 17 anos 1618-1634 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- Eleitorado da Saxônia: 17 anos 1618-1634 max 79
+Principado de Salm-Salm <- Ducado da Lorena: 15 anos 1618-1632 max 164
+Principado de Salm-Salm <- Ducado da Lorena (ocupação francesa): 2 anos 1633-1634 max 164
+Principado de Salm-Salm <- fora: 17 anos 1618-1634 max 82
+Principado de Schwarzburg-Rudolstadt <- Brandemburgo-Prússia: 17 anos 1618-1634 max 464
+Principado de Schwarzburg-Rudolstadt <- fora: 17 anos 1618-1634 max 706
+Principado de Schwarzburg-Sondershausen <- Brandemburgo-Prússia: 17 anos 1618-1634 max 310
+Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbüttel: 17 anos 1618-1634 max 77
+Principado de Schwarzburg-Sondershausen <- fora: 17 anos 1618-1634 max 626
+Principado de Waldeck <- Brandemburgo-Prússia: 17 anos 1618-1634 max 309
+Principado de Waldeck <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 466
+Principado de Waldeck <- fora: 17 anos 1618-1634 max 387
+Principado-Arcebispado de Salzburgo <- Ducado da Baviera: 5 anos 1618-1622 max 415
+Principado-Arcebispado de Salzburgo <- Eleitorado da Baviera: 12 anos 1623-1634 max 415
+Principado-Arcebispado de Salzburgo <- Monarquia de Habsburgo: 17 anos 1618-1634 max 1010
+Principado-Bispado da Basileia <- Antiga Confederação Suíça: 17 anos 1618-1634 max 1512
+Principado-Bispado de Augsburgo <- Ducado da Baviera: 5 anos 1618-1622 max 2735
+Principado-Bispado de Augsburgo <- Eleitorado da Baviera: 12 anos 1623-1634 max 2735
+Principado-Bispado de Augsburgo <- Monarquia de Habsburgo: 17 anos 1618-1634 max 84
+Principado-Bispado de Bamberg <- Ducado da Baviera: 5 anos 1618-1622 max 3192
+Principado-Bispado de Bamberg <- Eleitorado da Baviera: 11 anos 1623-1634 max 3192
+Principado-Bispado de Bamberg <- fora: 16 anos 1618-1634 max 317
+Principado-Bispado de Constança <- Ducado de Württemberg: 16 anos 1618-1633 max 417
+Principado-Bispado de Constança <- fora: 17 anos 1618-1634 max 500
+Principado-Bispado de Eichstätt <- Ducado da Baviera: 5 anos 1618-1622 max 1219
+Principado-Bispado de Eichstätt <- Eleitorado da Baviera: 12 anos 1623-1634 max 1219
+Principado-Bispado de Espira <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 81
+Principado-Bispado de Espira <- fora: 17 anos 1618-1634 max 648
+Principado-Bispado de Estrasburgo <- Ducado de Württemberg: 16 anos 1618-1633 max 164
+Principado-Bispado de Estrasburgo <- fora: 17 anos 1618-1634 max 740
+Principado-Bispado de Fulda <- Brandemburgo-Prússia: 17 anos 1618-1634 max 79
+Principado-Bispado de Fulda <- Ducado da Baviera: 5 anos 1618-1622 max 633
+Principado-Bispado de Fulda <- Eleitorado da Baviera: 12 anos 1623-1634 max 633
+Principado-Bispado de Fulda <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 472
+Principado-Bispado de Fulda <- fora: 17 anos 1618-1634 max 864
+Principado-Bispado de Halberstadt <- Brandemburgo-Prússia: 7 anos 1618-1624 max 2066
+Principado-Bispado de Halberstadt <- fora: 7 anos 1618-1624 max 308
+Principado-Bispado de Halberstadt (ocupação imperial) <- Brandemburgo-Prússia: 6 anos 1625-1630 max 2066
+Principado-Bispado de Halberstadt (ocupação imperial) <- fora: 6 anos 1625-1630 max 308
+Principado-Bispado de Halberstadt (ocupação sueca) <- Brandemburgo-Prússia: 4 anos 1631-1634 max 2066
+Principado-Bispado de Halberstadt (ocupação sueca) <- fora: 4 anos 1631-1634 max 308
+Principado-Bispado de Hildesheim <- fora: 17 anos 1618-1634 max 759
+Principado-Bispado de Liège <- Países Baixos Espanhóis: 17 anos 1618-1634 max 4235
+Principado-Bispado de Liège <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 78
+Principado-Bispado de Lübeck <- Condado de Oldemburgo: 17 anos 1618-1634 max 73
+Principado-Bispado de Lübeck <- fora: 17 anos 1618-1634 max 291
+Principado-Bispado de Minden <- Condado de Holstein-Schaumburg: 7 anos 1618-1624 max 76
+Principado-Bispado de Minden <- fora: 7 anos 1618-1624 max 1136
+Principado-Bispado de Münster <- Condado de Oldemburgo: 17 anos 1618-1634 max 1870
+Principado-Bispado de Münster <- República das Sete Províncias Unidas: 17 anos 1618-1634 max 75
+Principado-Bispado de Münster <- fora: 17 anos 1618-1634 max 8656
+Principado-Bispado de Osnabrück <- Condado de Oldemburgo: 15 anos 1618-1632 max 678
+Principado-Bispado de Osnabrück <- fora: 15 anos 1618-1632 max 1969
+Principado-Bispado de Paderborn <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 154
+Principado-Bispado de Paderborn <- Principado de Brunsvique-Wolfenbüttel: 17 anos 1618-1634 max 307
+Principado-Bispado de Paderborn <- fora: 17 anos 1618-1634 max 1997
+Principado-Bispado de Passau <- Ducado da Baviera: 5 anos 1618-1622 max 980
+Principado-Bispado de Passau <- Eleitorado da Baviera: 12 anos 1623-1634 max 980
+Principado-Bispado de Passau <- Monarquia de Habsburgo: 17 anos 1618-1634 max 82
+Principado-Bispado de Worms <- fora: 17 anos 1618-1634 max 80
+Principado-Bispado de Würzburg <- Brandemburgo-Prússia: 14 anos 1618-1634 max 316
+Principado-Bispado de Würzburg <- Ducado da Baviera: 5 anos 1618-1622 max 3676
+Principado-Bispado de Würzburg <- Eleitorado da Baviera: 9 anos 1623-1634 max 3676
+Principado-Bispado de Würzburg <- fora: 14 anos 1618-1634 max 2222
+Principados de Nassau <- Brandemburgo-Prússia: 17 anos 1618-1634 max 79
+Principados de Nassau <- Landgraviato de Hesse-Darmstadt: 17 anos 1618-1634 max 872
+Principados de Nassau <- Landgraviato de Hesse-Kassel: 17 anos 1618-1634 max 392
+Principados de Nassau <- fora: 17 anos 1618-1634 max 2404
+Principados de Oettingen <- Ducado da Baviera: 5 anos 1618-1622 max 897
+Principados de Oettingen <- Eleitorado da Baviera: 12 anos 1623-1634 max 897
+Províncias da Venezuela (Espanha) <- Povos indígenas: 17 anos 1618-1634 max 248
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Cidade Livre de Bremen: 12 anos 1618-1634 max 74
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Condado de Oldemburgo: 12 anos 1618-1634 max 224
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 12 anos 1618-1634 max 2529
+Príncipe-Bispado de Montenegro <- Império Otomano: 17 anos 1618-1634 max 2100
+Príncipe-Bispado de Montenegro <- República de Veneza: 17 anos 1618-1634 max 92
+Príncipe-Bispado de Trento <- Espanha: 17 anos 1618-1634 max 600
+Puelmapu (mapuches, ranqueles e tehuelches) <- Capitania-Geral do Chile (Espanha): 17 anos 1618-1634 max 1036
+Puelmapu (mapuches, ranqueles e tehuelches) <- Vice-Reino do Peru (Espanha): 17 anos 1618-1634 max 419254
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 17 anos 1618-1634 max 290
+Pérsia <- Canato de Khiva: 17 anos 1618-1634 max 195
+Pérsia <- Império Mogol: 17 anos 1618-1634 max 178628
+Pérsia <- Império Otomano: 11 anos 1624-1634 max 118290
+Pérsia <- fora: 17 anos 1618-1634 max 372
+Pés-Pretos <- Shoshones: 17 anos 1618-1634 max 610
+Quapaw <- Povos indígenas: 17 anos 1618-1634 max 100
+Quirguizes do Ienissei (tributários do Canato Zungar) <- Czarado da Rússia: 17 anos 1618-1634 max 89804
+Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 1 anos 1618-1618 max 86271
+Quirguizes do Pamir Oriental <- Canato de Bukhara: 17 anos 1618-1634 max 19294
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato Cazaque: 17 anos 1618-1634 max 5262
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato de Bukhara: 17 anos 1618-1634 max 7385
+Reino Itzá (Nojpetén) <- Capitania-Geral da Guatemala (Espanha): 17 anos 1618-1634 max 9503
+Reino Itzá (Nojpetén) <- Vice-Reino da Nova Espanha (Espanha): 17 anos 1618-1634 max 3089
+Reino Mosquito <- Capitania-Geral da Guatemala (Espanha): 17 anos 1618-1634 max 20038
+Reino Mosquito <- fora: 12 anos 1618-1629 max 58488
+Reino Pondo (Pondolândia) <- Povos coissãs: 17 anos 1618-1634 max 9636
+Reino Tonga (Maputaland) <- Povos coissãs: 17 anos 1618-1634 max 6501
+Reino da Escócia <- Reino da Inglaterra: 17 anos 1618-1634 max 2390
+Reino da França <- Antiga Confederação Suíça: 17 anos 1618-1634 max 84
+Reino da França <- Ducado da Lorena: 15 anos 1618-1632 max 2844
+Reino da França <- Ducado da Lorena (ocupação francesa): 2 anos 1633-1634 max 4728
+Reino da França <- Ducado de Saboia: 5 anos 1630-1634 max 876
+Reino da França <- Franco-Condado (Espanha): 17 anos 1618-1634 max 84
+Reino da França <- Países Baixos Espanhóis: 17 anos 1618-1634 max 1417
+Reino da França <- fora: 17 anos 1618-1634 max 2193
+Reino de Cachar <- Império Mogol: 17 anos 1618-1634 max 112
+Reino de Cachar <- Reino Ahom (Assam): 17 anos 1618-1634 max 9543
+Reino de Cachar <- Reino de Manipur: 17 anos 1618-1634 max 112
+Reino de Guge <- Império Mogol: 12 anos 1618-1629 max 105
+Reino de Guge <- fora: 12 anos 1618-1629 max 105435
+Reino de Imereti <- Principado da Mingrélia: 17 anos 1618-1634 max 2627
+Reino de Jaintia <- Império Mogol: 17 anos 1618-1634 max 4590
+Reino de Ladakh (dinastia Namgyal) <- Império Mogol: 17 anos 1618-1634 max 19126
+Reino de Ladakh (dinastia Namgyal) <- fora: 17 anos 1618-1634 max 119115
+Reino de Lan Xang <- Lan Na (vassalo da Birmânia): 17 anos 1618-1634 max 116
+Reino de Lan Xang <- Reino de Ayutthaya (Sião): 17 anos 1618-1634 max 104382
+Reino de Lan Xang <- fora: 17 anos 1618-1634 max 1289
+Reino de Lombok (Mataram) <- fora: 17 anos 1618-1634 max 4166
+Reino de Madurai (naiaques) <- fora: 17 anos 1618-1634 max 88338
+Reino de Mrauk-U (Arracão) <- Império Mogol: 17 anos 1618-1634 max 16159
+Reino de Toungoo (Birmânia) <- Império Mogol: 17 anos 1618-1634 max 113
+Reino de Toungoo (Birmânia) <- Reino de Ayutthaya (Sião): 17 anos 1618-1634 max 46861
+Reino de Toungoo (Birmânia) <- fora: 17 anos 1618-1634 max 111
+Reino de Tripura <- Império Mogol: 9 anos 1626-1634 max 10209
+Reino do Camboja <- Reino de Ayutthaya (Sião): 17 anos 1618-1634 max 38200
+Reino do Camboja <- fora: 17 anos 1618-1634 max 485
+Reinos de Bali (independentes) <- fora: 17 anos 1618-1634 max 5149
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 17 anos 1618-1634 max 68068
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Pérsia: 17 anos 1618-1634 max 15063
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Reino de Imereti: 17 anos 1618-1634 max 640
+Reinos rajputes (vassalos do Império Mogol) <- Império Mogol: 17 anos 1618-1634 max 267174
+República das Duas Nações <- Boêmia (revolta dos estamentos contra os Habsburgo): 1 anos 1618-1618 max 77
+República das Duas Nações <- Brandemburgo-Prússia: 17 anos 1618-1634 max 1576
+República das Duas Nações <- Canato da Crimeia: 17 anos 1618-1634 max 1078
+República das Duas Nações <- Czarado da Rússia: 17 anos 1618-1634 max 37368
+República das Duas Nações <- Ducado da Curlândia e Semigália: 17 anos 1618-1634 max 1704
+República das Duas Nações <- Império Otomano: 17 anos 1618-1634 max 3568
+República das Duas Nações <- Monarquia de Habsburgo: 17 anos 1618-1634 max 1280
+República das Duas Nações <- Suécia: 17 anos 1618-1634 max 19211
+República das Duas Nações <- fora: 17 anos 1618-1634 max 23524
+República das Sete Províncias Unidas <- Países Baixos Espanhóis: 6 anos 1629-1634 max 156
+República das Sete Províncias Unidas <- fora: 17 anos 1618-1634 max 233
+República das Três Ligas (Grisões) <- Antiga Confederação Suíça: 17 anos 1618-1634 max 5781
+República das Três Ligas (Grisões) <- Espanha: 17 anos 1618-1634 max 4107
+República das Três Ligas (Grisões) <- Monarquia de Habsburgo: 17 anos 1618-1634 max 169
+República das Três Ligas (Grisões) <- Príncipe-Bispado de Trento: 17 anos 1618-1634 max 85
+República de Gênova <- Ducado de Saboia: 17 anos 1618-1634 max 264
+República de Veneza <- Espanha: 17 anos 1618-1634 max 7526
+República de Veneza <- Império Otomano: 17 anos 1618-1634 max 92
+República de Veneza <- Monarquia de Habsburgo: 17 anos 1618-1634 max 2093
+República de Veneza <- Príncipe-Bispado de Trento: 17 anos 1618-1634 max 172
+República do Valais <- Antiga Confederação Suíça: 17 anos 1618-1634 max 4461
+República do Valais <- Espanha: 17 anos 1618-1634 max 344
+Saboia (ocupação francesa) <- Ducado de Saboia: 1 anos 1630-1630 max 11259
+Saboia (ocupação francesa) <- Reino da França: 1 anos 1630-1630 max 86
+Santo Domingo (Espanha) <- fora: 17 anos 1618-1634 max 352
+Senhores Bầu (Tuyên Quang) <- fora: 17 anos 1618-1634 max 16035
+Shoshones <- Utes: 17 anos 1618-1634 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Canato de Bukhara: 17 anos 1618-1634 max 20969
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Czarado da Rússia: 3 anos 1632-1634 max 590
+Sich de Zaporíjia (autônoma) <- Canato da Crimeia: 17 anos 1618-1634 max 11956
+Sich de Zaporíjia (autônoma) <- República das Duas Nações: 17 anos 1618-1634 max 56798
+Sich de Zaporíjia (autônoma) <- fora: 17 anos 1618-1634 max 5115
+Siquim (chefias lepchas e bhutias) <- Império Mogol: 17 anos 1618-1634 max 6590
+Suazilândia <- Povos coissãs: 17 anos 1618-1634 max 16959
+Sultanato Funje <- Egito (eialete otomano): 17 anos 1618-1634 max 51394
+Sultanato Funje <- Tuaregues: 17 anos 1618-1634 max 271338
+Sultanato Funje <- fora: 17 anos 1618-1634 max 662541
+Sultanato de Aceh <- fora: 17 anos 1618-1634 max 12142
+Sultanato de Banjar <- Brunei: 17 anos 1618-1634 max 248
+Sultanato de Banjar <- fora: 17 anos 1618-1634 max 355609
+Sultanato de Johor-Riau <- Kedah, Kelantan e Terengganu (tributários do Sião): 17 anos 1618-1634 max 494
+Sultanato de Johor-Riau <- Malaca (Portugal): 17 anos 1618-1634 max 248
+Sultanato de Johor-Riau <- fora: 17 anos 1618-1634 max 128383
+Sultanato de Palembang <- fora: 17 anos 1618-1634 max 95519
+Sultanato de Perak <- Kedah, Kelantan e Terengganu (tributários do Sião): 17 anos 1618-1634 max 370
+Sultanato de Perak <- fora: 17 anos 1618-1634 max 20005
+Sultanato de Sulu <- Filipinas (Espanha): 17 anos 1618-1634 max 1601
+Sultanatos do Sul da Arábia <- fora: 17 anos 1618-1634 max 1195
+Suécia <- Czarado da Rússia: 17 anos 1618-1634 max 31470
+Suécia <- Dinamarca-Noruega: 17 anos 1618-1634 max 5438
+Suécia <- Ducado da Curlândia e Semigália: 10 anos 1625-1634 max 1021
+Suécia <- fora: 4 anos 1621-1624 max 9201
+Territórios Árticos Britânicos <- T'atsaot'ine: 17 anos 1618-1634 max 214461
+Tibete (dinastia Tsangpa) <- Butão: 17 anos 1618-1634 max 109
+Tibete (dinastia Tsangpa) <- Império Mogol: 17 anos 1618-1634 max 439
+Tibete (dinastia Tsangpa) <- Kokonor (mongóis): 17 anos 1618-1634 max 36610
+Tibete (dinastia Tsangpa) <- fora: 17 anos 1618-1634 max 909793
+Tihama (xarifes de Abu Arish) <- Império Otomano: 17 anos 1618-1634 max 14426
+Timor Português <- fora: 17 anos 1618-1634 max 12865
+Transbaikália (buriates e evenques) <- Czarado da Rússia: 5 anos 1630-1634 max 758
+Transbaikália (buriates e evenques) <- fora: 1 anos 1618-1618 max 1137
+Tribos mouras e árabes (Hodh e Azawad) <- Tuaregues: 17 anos 1618-1634 max 298351
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 17 anos 1618-1634 max 906
+Tribos saarauis <- Tuaregues: 17 anos 1618-1634 max 94004
+Tribos saarauis <- fora: 17 anos 1618-1634 max 457763
+Tribos turcomanas <- Canato Cazaque: 17 anos 1618-1634 max 74576
+Tribos turcomanas <- Canato de Bukhara: 17 anos 1618-1634 max 66679
+Tribos turcomanas <- Canato de Khiva: 17 anos 1618-1634 max 203784
+Tribos turcomanas <- Império Mogol: 4 anos 1618-1621 max 201
+Tribos turcomanas <- Pérsia: 17 anos 1618-1634 max 122072
+Tribos turcomanas <- fora: 17 anos 1618-1634 max 42144
+Tribos árabes <- Império Otomano: 17 anos 1618-1634 max 77330
+Tribos árabes <- Sultanatos do Sul da Arábia: 17 anos 1618-1634 max 588
+Tribos árabes <- Xerifado de Meca (Império Otomano): 17 anos 1618-1634 max 192140
+Tribos árabes <- fora: 17 anos 1618-1634 max 460529
+Tripolitânia otomana <- Egito (eialete otomano): 17 anos 1618-1634 max 321
+Tripolitânia otomana <- Tuaregues: 17 anos 1618-1634 max 1843
+Tripolitânia otomana <- fora: 17 anos 1618-1634 max 1107
+Tréveris (ocupação espanhola) <- fora: 2 anos 1630-1631 max 160
+Tréveris e Ehrenbreitstein (guarnições francesas) <- fora: 3 anos 1632-1634 max 160
+Tuaregues <- fora: 17 anos 1618-1634 max 1884697
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 17 anos 1618-1634 max 164498
+Tânger (Portugal) <- fora: 17 anos 1618-1634 max 201
+Valtelina (governo católico próprio) <- Espanha: 8 anos 1627-1634 max 3168
+Valtelina (guarnições papais) <- Espanha: 2 anos 1623-1626 max 3168
+Valtelina (ocupação espanhola) <- Espanha: 3 anos 1620-1622 max 3168
+Valtelina (ocupação francesa) <- Espanha: 2 anos 1624-1625 max 3168
+Vice-Reino da Nova Espanha (Espanha) <- Caddo: 17 anos 1618-1634 max 3501
+Vice-Reino da Nova Espanha (Espanha) <- Pima: 17 anos 1618-1634 max 3371
+Vice-Reino da Nova Espanha (Espanha) <- Shoshones: 17 anos 1618-1634 max 184176
+Vice-Reino da Nova Espanha (Espanha) <- fora: 17 anos 1618-1634 max 1702
+Vice-Reino do Peru (Espanha) <- Dyo'xaiya-o-Ivo'tsa (Okaina): 16 anos 1618-1633 max 33040
+Vice-Reino do Peru (Espanha) <- Esse ejja: 17 anos 1618-1634 max 8245
+Vice-Reino do Peru (Espanha) <- Inikana/Kukama Kukamiria/Kokama: 16 anos 1618-1633 max 40021
+Vice-Reino do Peru (Espanha) <- Karijona: 17 anos 1618-1634 max 4584
+Vice-Reino do Peru (Espanha) <- Kichwa del Río Napo: 16 anos 1618-1633 max 32936
+Vice-Reino do Peru (Espanha) <- Magüta (ticunas): 16 anos 1618-1633 max 7543
+Vice-Reino do Peru (Espanha) <- Miranha: 17 anos 1618-1634 max 11646
+Vice-Reino do Peru (Espanha) <- Muina Murui / Murui-Muinanɨ: 17 anos 1618-1634 max 19450
+Vice-Reino do Peru (Espanha) <- Pacahuara: 17 anos 1618-1634 max 7902
+Vice-Reino do Peru (Espanha) <- Povos indígenas: 17 anos 1618-1634 max 114587
+Vice-Reino do Peru (Espanha) <- Tanimuka: 17 anos 1618-1634 max 5576
+Vice-Reino do Peru (Espanha) <- fora: 17 anos 1618-1634 max 625703
+Wangkamana <- Andegerebenha: 17 anos 1618-1634 max 7542
+Wesel (guarnição espanhola) <- fora: 11 anos 1618-1628 max 154
+Wichita <- Caddo: 17 anos 1618-1634 max 103
+Wolfenbüttel (guarnição imperial) <- fora: 8 anos 1627-1634 max 76
+Xeicados da costa do Golfo Pérsico <- fora: 17 anos 1618-1634 max 681
+Xerifado de Meca (Império Otomano) <- Império Otomano: 17 anos 1618-1634 max 465
+Xerifado de Meca (Império Otomano) <- fora: 17 anos 1618-1634 max 355
+Xhosas e tembus (independentes) <- Povos coissãs: 17 anos 1618-1634 max 44004
+Yehe (jurchéns) <- Dinastia Ming: 1 anos 1618-1618 max 5443
+Yehe (jurchéns) <- Jin Posterior: 1 anos 1618-1618 max 16282
+Yehe (jurchéns) <- Yuan do Norte (mongóis do sul): 1 anos 1618-1618 max 1441
+Yuan do Norte (mongóis do sul) <- Dinastia Ming: 17 anos 1618-1634 max 265256
+Yuan do Norte (mongóis do sul) <- Jin Posterior: 17 anos 1618-1634 max 75567
+Yuan do Norte (mongóis do sul) <- Kokonor (mongóis): 17 anos 1618-1634 max 97
+Yuan do Norte (mongóis do sul) <- Mongóis Khalkha: 17 anos 1618-1634 max 859
+Yuan do Norte (mongóis do sul) <- Transbaikália (buriates e evenques): 17 anos 1618-1634 max 159
+Yuan do Norte (mongóis do sul) <- fora: 17 anos 1618-1634 max 1107704
+Yurí <- Povos indígenas: 17 anos 1618-1634 max 372
+Zanzibar e Pemba (reinos suaílis, tributários de Portugal) <- fora: 17 anos 1618-1634 max 123
+Áreas tribais pashtuns e Chitral <- Canato de Bukhara: 17 anos 1618-1634 max 99
+Áreas tribais pashtuns e Chitral <- Império Mogol: 17 anos 1618-1634 max 84770
+Áreas tribais pashtuns e Chitral <- Pérsia: 13 anos 1622-1634 max 846
+Índias Orientais Holandesas <- Brunei: 17 anos 1618-1634 max 619
+Índias Orientais Holandesas <- Sultanato de Aceh: 17 anos 1618-1634 max 371
+Índias Orientais Holandesas <- Timor Português: 17 anos 1618-1634 max 8790
+Índias Orientais Holandesas <- fora: 17 anos 1618-1634 max 799276
+Đại Việt (dinastia Lê, senhores Trịnh) <- Dinastia Ming: 17 anos 1618-1634 max 2069
+Đại Việt (dinastia Lê, senhores Trịnh) <- fora: 17 anos 1618-1634 max 185043

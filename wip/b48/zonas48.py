@@ -64,6 +64,7 @@ BET='Hungria de Estêvão Bocskai'; TRV='Principado da Transilvânia (vassalo ot
 TRN=[('1600 1602-1604',TRD),('1601 1606-1617',TRV),('1605',TRB)]
 cada('hung',lambda y:(u(y,[IO],EUO).union(u(y,[AH],'HUN SVK HRV').intersection(box(15.5,45.0,22.9,48.6))).union(u(y,[AH],'ROU').intersection(box(20.2,45.7,22.6,47.45))).union(u(y,[VEN],'HRV BIH MNE').intersection(box(14.5,42,19,44.6)))).intersection(box(14.6,42.15,23.0,48.6)),{'a':AH,'v':VEN,'o':IO,'t':TRN},P=.02,minkm2=60)
 cada('tran',lambda y:u(y,[AH],'HUN SVK UKR ROU').union(u(y,[IO],'HUN SVK ROU')).intersection(box(16.8 if y==1605 else 19.35,45.1,26.9,49.65)),{'o':IO,'t':TRN,'b':BET},P=.02,minkm2=200)
+PBO='Países Baixos Espanhóis (ocupação francesa)'; MSC='Mascate e Omã'
 cada('belg',lambda y:u(y,[RFE],'FRA').intersection(box(1.55,49.6,4.4,51.1)),{'p':PBE,'o':PBO},P=.012,minkm2=40)
 # --- Oriente Médio, Irã e Afeganistão
 cada('cauc',lambda y:u(y,[PER],'AZE ARM IRN RUS').intersection(box(43.5,33.2,50.7,43)) if y<=1606 else Polygon(),{'o':IO},P=.03,minkm2=300)
@@ -98,6 +99,7 @@ JAV=faixa((105.05,-6.6),(105.75,-5.95),(106.1,-5.85),(114.65,-5.87),(114.65,-8.9
 cada('minang',lambda y:unary_union([g for n,g,_ in D[y]['IDN'] if n and n.startswith('Índias Orientais Holandesas')]).intersection(adm('IDN','Sumatera Barat')),{'g':'Reino de Pagaruyung (Minangkabau)','ac':'Sultanato de Aceh'},P=.02)
 poe('Reino de Blambangan',T,NE['IDN'].intersection(faixa((113.95,-7.75),(114.7,-7.75),(114.45,-8.9),(113.3,-8.7),(113.55,-8.1))).intersection(box(113,-9,114.47,-7.6)),WP+'Blambangan Kingdom',2)
 # --- América do Norte
+CBN='Colônias inglesas da América do Norte'; CANF='Nova França (Canadá)'; LUR='Luisiana (reivindicada pela França)'; CARP='Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)'
 OHN='Wyandots, shawnees e odawas'; AMN=[CBN,LUR,CANF,PIN,CARP]
 cada('nacoes',lambda y:u(y,AMN,'USA').intersection(box(-92.6,24,-78,47.6)).difference(adm('USA','Arkansas','Missouri','Louisiana','Iowa','New York').buffer(.02)),{'ck':'Nação Cherokee','cr':'Nação Creek (muscogees)','ct':'Nação Choctaw','cs':'Nação Chickasaw','pw':'Potawatomis','mi':'Miamis e delawares','oj':'Ojíbuas e odawas',
   'oh':OHN,'il':'Illinois (illiniwek)','nt':'Natchez','er':'Eries'},P=.03,minkm2=800)

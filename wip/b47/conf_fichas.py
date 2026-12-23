@@ -6,5 +6,5 @@ print('faltam',[(n,min(US[n]),max(US[n])) for n in nov if n not in T and n not i
 for n,t in T.items(): 
     if len(t)!=4: print('campo',n,len(t))
     if t[2][0]=='=' and n in US:
-        f=[y for y in US[n] if t[2][1:] not in ER[y]]
+        f=[y for y in US[n] if not any(q in ER[y] for q in t[2][1:].split("/"))]
         if f: print('band',n,t[2],f)

@@ -1,0 +1,45 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Irlanda (confederação de Tyrone)|1595|1599|Hugh O'Neill, conde de Tyrone|Chefe da confederação|Hugh O'Neill, Earl of Tyrone
+Liga Católica (França)|1589|1597|Carlos, duque de Mayenne|Chefe da Liga|Charles, Duke of Mayenne
+Açores (António, prior do Crato)|1580|1582|António, prior do Crato|Rei proclamado|António, Prior of Crato
+Reino de Portugal|1575|1577|Sebastião|Rei|Sebastian, King of Portugal
+Reino de Portugal|1578|1579|Henrique|Rei|Henry, King of Portugal
+Ducado de Ferrara, Módena e Reggio (Este)|1575|1596|Afonso II|Duque|Alfonso II d'Este, Duke of Ferrara
+Ducado de Ferrara, Módena e Reggio (Este)|1597|1597|César|Duque|Cesare d'Este, Duke of Modena
+Condado de Hohenzollern|1575|1575|Carlos I|Conde|Charles I, Count of Hohenzollern
+Landgraviato de Hesse-Rheinfels|1575|1582|Filipe II|Landgrave|Philip II, Landgrave of Hesse-Rheinfels
+Landgraviato de Hesse-Marburgo|1575|1599|Luís IV|Landgrave|Louis IV, Landgrave of Hesse-Marburg
+Principado de Calenberg-Göttingen|1575|1583|Érico II|Duque|Eric II, Duke of Brunswick-Lüneburg
+Principado de Grubenhagen|1575|1594|Wolfgang|Duque|Wolfgang, Duke of Brunswick-Grubenhagen
+Principado de Grubenhagen|1595|1595|Filipe II|Duque|Philip II, Duke of Brunswick-Grubenhagen
+Margraviato de Brandemburgo-Ansbach (com Kulmbach)|1575|1599|Jorge Frederico|Margrave|George Frederick, Margrave of Brandenburg-Ansbach
+Ducados de Jülich-Cleves-Berg|1575|1591|Guilherme|Duque|William, Duke of Jülich-Cleves-Berg
+Ducados de Jülich-Cleves-Berg|1592|1599|João Guilherme|Duque|John William, Duke of Jülich-Cleves-Berg
+Reino da Livônia (Magnus, vassalo da Rússia)|1575|1577|Magnus|Rei|Magnus, Duke of Holstein
+Tasquente (xaibânidas de Baba Sultão)|1575|1581|Baba Sultão|Sultão|Abdullah Khan II
+Reino de Cabul (Mirza Muhammad Hakim)|1575|1584|Mirza Muhammad Hakim|Governante|Mirza Muhammad Hakim
+Bengala (sultanato Karrani)|1575|1575|Daud Khan Karrani|Sultão|Daud Khan Karrani
+Gujarate (Muzafar Xá III, restaurado)|1583|1583|Muzafar Xá III|Sultão|Muzaffar Shah III
+Reino de Mewar (independente)|1575|1596|Pratap Singh|Maharana|Maharana Pratap
+Reino de Mewar (independente)|1597|1599|Amar Singh I|Maharana|Amar Singh I
+Reino Koch (Kamata)|1575|1580|Nara Narayan|Rei|Nara Narayan
+Reino de Sitawaka|1575|1580|Mayadunne|Rei|Mayadunne of Sitawaka
+Reino de Sitawaka|1581|1592|Rajasinha I|Rei|Rajasinha I
+Sultanato de Pajang|1575|1582|Adiwijaya|Sultão|Joko Tingkir
+Domínio de Oda Nobunaga|1575|1581|Oda Nobunaga|Daimiô|Oda Nobunaga
+Domínio de Oda Nobunaga|1582|1583|Oda Nobukatsu|Daimiô|Oda Nobukatsu
+Domínio de Hashiba (Toyotomi) Hideyoshi|1582|1589|Toyotomi Hideyoshi|Daimiô|Toyotomi Hideyoshi
+Domínio de Shibata Katsuie|1582|1582|Shibata Katsuie|Daimiô|Shibata Katsuie
+Clã Takeda|1575|1581|Takeda Katsuyori|Daimiô|Takeda Katsuyori
+Domínio de Tokugawa Ieyasu|1575|1589|Tokugawa Ieyasu|Daimiô|Tokugawa Ieyasu
+Clã Hōjō (Kantō)|1575|1579|Hōjō Ujimasa|Daimiô|Hōjō Ujimasa
+Clã Hōjō (Kantō)|1580|1589|Hōjō Ujinao|Daimiô|Hōjō Ujinao
+Clã Uesugi|1575|1577|Uesugi Kenshin|Daimiô|Uesugi Kenshin
+Clã Uesugi|1579|1589|Uesugi Kagekatsu|Daimiô|Uesugi Kagekatsu
+Clã Mōri|1575|1589|Mōri Terumoto|Daimiô|Mōri Terumoto
+Clã Shimazu|1575|1589|Shimazu Yoshihisa|Daimiô|Shimazu Yoshihisa
+Clã Ōtomo|1575|1586|Ōtomo Sōrin|Daimiô|Ōtomo Sōrin
+Clã Ryūzōji|1575|1583|Ryūzōji Takanobu|Daimiô|Ryūzōji Takanobu
+Clã Chōsokabe|1575|1589|Chōsokabe Motochika|Daimiô|Chōsokabe Motochika
+Clã Date|1575|1583|Date Terumune|Daimiô|Date Terumune
+Clã Date|1584|1589|Date Masamune|Daimiô|Date Masamune

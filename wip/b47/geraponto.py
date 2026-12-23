@@ -70,6 +70,8 @@ muda('hung','1618-1619 a: Vác')
 _sete='Satu Mare;Carei;Mátészalka;Mukachevo;Svaliava;Berehove;Košice;Rožňava;Tokaj;Sárospatak;Szerencs;Ónod;Miskolc;Michalovce;Trebišov;Nyíregyháza;Kisvárda;Moldava'
 muda('tran',f"""1619-1620 b: {_sete}
 1621-1628 t: {_sete}
+1619-1620 b: Fiľakovo;Salgótarján
+1618-1634 t: Oradea;Marghita;Salonta;Beiuș;Ineu;Berettyóújfalu;Lugoj
 1619-1620 b: Baia Mare;Banská Bystrica;Zvolen;Martin;Žilina;Trenčín;Bratislava;Nitra;Levice;Krupina;Prievidza;Brezno Oeste;Ružomberok;Levoča;Kežmarok;Poprad;Liptovský Mikuláš;Prešov;Uzhhorod;Humenné;Bardejov;Stropkov""")
 linha('tran','SK,HU,AT,CZ',"""b 1619-1620: Trnava@48.38,17.59;Senica@48.68,17.37;Hlohovec@48.43,17.8;Nové Zámky@47.99,16.16#x""".replace(';Nové Zámky@47.99,16.16#x','')+"""
 a 1619-1620: Komárno@47.76,18.13;Győr@47.68,17.63;Sopron@47.68,16.6;Mosonmagyaróvár@47.87,17.27;Tata@47.65,18.32;Šamorín Sul@47.93,17.35;Veszprém@47.09,17.91;Pápa@47.33,17.47""")
@@ -96,7 +98,8 @@ muda('india','1618-1631 an: Pune;Baramati')
 muda('java',"""1618-1624 sb: Surabaya
 1618-1623 sb: Sampang;Bangkalan;Sumenep
 1618 sb: Tuban
-1618 b: Jakarta""")
+1618 b: Jakarta
+1618-1634 b: Bogor""")
 linha('java','ID',"""sb 1618-1624, m 1625-1634: Gresik@-7.16,112.65;Sidoarjo@-7.45,112.72;Lamongan@-7.12,112.42""")
 # Marrocos: Tafilete só é dos alauitas desde 1631
 muda('mar','1618-1630 x: Rissani;Errachidia;Erfoud;Figuig;Bouarfa;Zagora;Oujda')

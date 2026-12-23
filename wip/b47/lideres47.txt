@@ -1,6 +1,5 @@
 # nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
-Alto Palatinado|1618|1620|Frederico V|Eleitor|Frederick V of the Palatinate
-Arcebispado de Magdeburgo|1618|1627|Cristiano Guilherme de Brandemburgo|Administrador|Christian Wilhelm of Brandenburg
+Arcebispado de Magdeburgo|1618|1624|Cristiano Guilherme de Brandemburgo|Administrador|Christian Wilhelm of Brandenburg
 Cao Bằng (dinastia Mạc)|1626|1634|Mạc Kính Khoan|Imperador|Mạc Kính Khoan
 Cochinchina (senhores Nguyễn)|1618|1634|Nguyễn Phúc Nguyên|Senhor|Nguyễn Phúc Nguyên
 Condado de Lingen (Casa de Orange)|1633|1634|Frederico Henrique de Orange|Conde|Frederick Henry, Prince of Orange
@@ -75,3 +74,7 @@ Tibete (dinastia Tsangpa)|1618|1619|Karma Phuntsok Namgyal|Rei|Karma Phuntsok Na
 Tibete (dinastia Tsangpa)|1620|1634|Karma Tenkyong|Rei|Karma Tenkyong
 Đại Việt (dinastia Lê, senhores Trịnh)|1618|1622|Trịnh Tùng|Senhor (governante de fato)|Trịnh Tùng
 Đại Việt (dinastia Lê, senhores Trịnh)|1623|1634|Trịnh Tráng|Senhor (governante de fato)|Trịnh Tráng
+Reino de Tripura|1626|1634|Kalyan Manikya|Marajá|Kalyan Manikya
+Ducado da Pomerânia-Stettin|1618|1619|Francisco I|Duque|Francis I, Duke of Pomerania
+Ducado da Pomerânia-Stettin|1620|1624|Bogislau XIV|Duque|Bogislaw XIV, Duke of Pomerania
+Ducado da Pomerânia-Wolgast|1618|1624|Filipe Júlio|Duque|Philip Julius, Duke of Pomerania

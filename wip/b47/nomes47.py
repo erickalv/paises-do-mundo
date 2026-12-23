@@ -120,6 +120,9 @@ for f in MJ: km('Manchúria '+f,MJ[f])
 corta(T,'CHN RUS MNG',MJ['m'],MGO,[JP]); corta(T,'CHN RUS MNG',MJ['a'],AMU,[JP]); corta('1618','CHN',unary_union([MJ['k'],MJ['s'],MJ['g'],MJ['l']]),MING,[JP]); corta('1618','CHN',MJ['y'],'Yehe (jurchéns)',[JP]); corta('1619-1620','CHN',unary_union([MJ['s'],MJ['g'],MJ['l']]),MING,[JP]); corta('1621','CHN',unary_union([MJ['g'],MJ['l']]),MING,[JP]); corta('1622-1632','CHN',MJ['l'],MING,[JP])
 # --- Taiwan: os holandeses em 1624, os espanhóis em maio de 1626
 TWI='Povos indígenas de Taiwan'; corta('1618-1625','TWN',None,TWI,['Formosa Espanhola']); corta('1618-1623','TWN',None,TWI,['Formosa Holandesa'])
+corta(T,'HKG',None,'Dinastia Ming')   # Guangdong só cai para os Qing em 1647
+_KM=NE['TWN'].intersection(unary_union([box(118,24.2,118.7,24.7),box(119.7,25.8,120.7,26.5)])); _PG=NE['TWN'].intersection(box(119.2,23.1,119.8,23.9))   # Kinmen, Matsu e Penghu: Ming; a Holanda ocupou Penghu de 1622 a agosto de 1624
+corta('1618-1634','TWN',_KM,MING); corta('1618-1621','TWN',_PG,MING); corta('1624-1634','TWN',_PG,MING); corta('1622-1623','TWN',_PG,'Formosa Holandesa')
 # --- Américas
 corta('1629-1631',quem('Nova França (Canadá)'),None,'Nova França (ocupação inglesa)',['Nova França (Canadá)']); corta('1629-1631',quem('Acádia (França)'),None,'Acádia (disputada; colônia escocesa de Port-Royal)',['Acádia (França)'])
 WIE='Índias Ocidentais Inglesas'; corta('1618-1626','BRB',None,NADA); corta('1618-1631','ATG MSR',None,NADA); corta('1618-1627','KNA',None,NADA); corta(T,'FRA',None,NADA,['Guadalupe','Martinica'])

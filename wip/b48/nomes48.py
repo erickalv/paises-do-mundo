@@ -53,6 +53,7 @@ corta('1600-1606','DEU',NE['DEU'].intersection(bola(10.78,48.72,.05)),'Cidade Li
 corta('1600-1602','DEU',None,'Margraviato de Brandemburgo-Ansbach (com Kulmbach)',['Margraviato de Brandemburgo-Ansbach','Margraviato de Brandemburgo-Bayreuth'])
 corta('1600-1602','DEU',None,'Ducado de Saxe-Weimar',['Ducado de Saxe-Altemburgo'])
 corta('1600-1602','DEU',None,'Principado de Anhalt',['Principado de Anhalt-Zerbst','Principado de Anhalt-Dessau','Principado de Anhalt-Bernburg','Principado de Anhalt-Köthen'])
+corta('1600-1616','DEU',d3('Principado de Luneburgo (Celle)',1650,'DEU').intersection(box(9.55,51.35,10.9,51.97)),'Principado de Brunsvique-Wolfenbüttel',['Principado de Luneburgo (Celle)'])   # Grubenhagen, de Wolfenbüttel de 1596 a 1617
 corta('1600-1613','DEU',None,'Ducado do Palatinado-Neuburgo',['Ducado do Palatinado-Sulzbach'])
 HKA,HDA='Landgraviato de Hesse-Kassel','Landgraviato de Hesse-Darmstadt'; HMA='Landgraviato de Hesse-Marburgo'; ALTO=box(8.0,50.28,9.6,51.25)
 MBG=lado(unary_union([d3(HKA,1650,'DEU'),d3(HDA,1618,'DEU')]).intersection(ALTO),[(8.77,50.81,'m'),(8.92,50.82,'m'),(8.8,51.06,'m'),(8.92,50.87,'m'),(8.87,50.97,'m'),(8.72,50.93,'m'),(8.67,50.58,'m'),(8.96,50.6,'m'),(9.01,50.41,'m'),(9.2,50.64,'m'),(9.27,50.75,'m'),(8.54,50.91,'m'),(8.9,50.72,'m'),(9.3,50.55,'m'),(8.8,50.45,'m'),(9.24,50.92,'k'),(9.19,50.91,'k'),(9.41,51.03,'k'),(9.07,51.12,'k'),(9.27,51.13,'k')],'m')
@@ -77,6 +78,7 @@ corta('1600-1610','RUS',KRL,CZA,[SUE]); corta('1600-1611','RUS',INR,CZA,[SUE]); 
 TRV='Principado da Transilvânia (vassalo otomano)'; TRD='Principado da Transilvânia (governo imperial)'; TRB='Principado da Transilvânia (revolta de Bocskai)'
 corta('1600 1602-1604',quem(TRV),None,TRD,[TRV]) if quem(TRV) else print('TRV sem peça: nome do mapa do app')
 # --- Oriente Médio: Cáucaso, Azerbaijão e Nahavand otomanos pelo tratado de 1590 até a guerra de 1603 ('cauc', zonas48.py)
+KKP,KKO='Reinos de Kartli e Kakheti (vassalos da Pérsia)','Reinos de Kartli e Kakheti (vassalos otomanos)'; corta('1600-1602',quem(KKP),None,KKO,[KKP])   # tratado de 1590 até a guerra de 1603
 corta('1600-1603','ARM',None,IO,[PER]); corta('1600-1601','BHR',None,NADA)
 corta('1600-1613','IRN',NE['IRN'].intersection(bola(56.28,27.19,.12)),'Ormuz (Portugal)',[PER])
 corta('1600-1607','YEM',None,IO,['Imamato do Iêmen'])   # al-Qasim recuado nas montanhas do norte até a trégua de 1608
@@ -96,8 +98,13 @@ JP='Jin Posterior'; JPA=d3(JP,1618,'CHN','RUS','MNG'); JUP=[(124.87,41.7,'j'),(1
 JJ={f:lado(JPA,JUP,f,100).buffer(.004) for f in 'jhfue'}; TJU='Tribos jurchéns'
 for f in JJ: km('Jurchéns '+f,JJ[f])
 JPC=quem(JP); corta('1600','CHN',JJ['h'],'Hada (jurchéns)',[JP]); corta('1600-1606','CHN',JJ['f'],'Hoifa (jurchéns)',[JP]); corta('1600-1612',JPC,JJ['u'],'Ula (jurchéns)',[JP]); corta('1600-1612',JPC,JJ['e'],TJU,[JP]); corta('1600-1615',JPC,None,'Jurchéns de Jianzhou (Nurhaci)',[JP])
+# --- Kinmen, Matsu e Penghu: dos Ming
+corta(T,'TWN',NE['TWN'].intersection(unary_union([box(118,24.2,118.7,24.7),box(119.7,25.8,120.7,26.5),box(119.2,23.1,119.8,23.9)])),'Dinastia Ming')
+corta(T,'HKG',None,'Dinastia Ming')
 # --- Japão antes do xogunato (fevereiro de 1603)
 corta('1600-1602','JPN',None,NADA,['Japão (xogunato Tokugawa)'])
+# --- Tuat e Gourara: guarnição marroquina da conquista de al-Mansur (entre 1583 e 1588) até a morte dele, em agosto de 1603
+corta('1600-1602','DZA',box(-2.2,26.3,1.7,30.2),'Tuat e Gourara (ocupação marroquina)',['Tuat, Gourara e Tidikelt (oásis independentes)'])
 # --- Marrocos: um só reino até a morte de al-Mansur (agosto de 1603); Larache espanhola em novembro de 1610, La Mamora em agosto de 1614
 MAR_='Marrocos'; corta('1600-1609','MAR',None,MAR_,['Larache (Espanha)']); corta('1600-1613','MAR',None,MAR_,['La Mamora (Espanha)']); corta('1600-1602','MAR',None,'Sultanato Saadiano (Marrocos)',[MAR_])
 # --- Américas: antes de Jamestown (maio de 1607), Quebec (julho de 1608), Cuper's Cove (1610), Bermudas (1612) e Belém (janeiro de 1616) vale o mapa do app

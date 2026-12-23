@@ -86,6 +86,7 @@ muda('hung',"""1600-1604 a: Esztergom;Visegrád;Štúrovo
 1600-1615 t: Lipova;Arad""")
 linha('hung','HU',"""o 1600-1601 1604-1617, a 1602-1603: Pest@47.505,19.09""")
 # Alta Hungria e Transilvânia: Estêvão Bocskai (outubro de 1604 a dezembro de 1606)
+muda('tran','1600-1617 t: Lugoj')   # condado de Lugoj e Caransebeș: Transilvânia até 1658
 muda('tran',"""1604-1605 b: Košice;Rožňava;Sárospatak;Satu Mare;Michalovce;Trebišov;Moldava;Szerencs;Carei;Kisvárda;Mátészalka;Nyíregyháza;Ónod;Miskolc
 1605 b: Tokaj;Mukachevo;Svaliava;Berehove;Baia Mare;Banská Bystrica;Zvolen;Martin;Žilina;Trenčín;Nitra;Levice;Krupina;Prievidza;Brezno Oeste;Ružomberok;Levoča;Kežmarok;Poprad;Liptovský Mikuláš;Prešov;Uzhhorod;Humenné;Bardejov;Stropkov;Fiľakovo;Salgótarján
 1600-1605 a: Oradea;Marghita;Berettyóújfalu;Salonta;Beiuș
