@@ -116,6 +116,7 @@ e 1550-1573, r 1574: Middelburg@51.5,3.61
 e 1550-1574: Tholen@51.53,4.22;Goes@51.5,3.89;Naarden@52.3,5.16;Amsterdam@52.37,4.9;Weesp@52.31,5.04;Utrecht@52.09,5.12;Amersfoort@52.16,5.39;Arnhem@51.98,5.91;Harderwijk@52.34,5.62;Tiel@51.89,5.43;Nijmegen@51.84,5.86;Leeuwarden@53.2,5.79;Harlingen@53.17,5.42;Sneek@53.03,5.66;Steenwijk@52.79,6.12;Heusden@51.73,5.14;Breda@51.59,4.78;Steenbergen@51.58,4.32;Roosendaal@51.53,4.46;Bergen op Zoom@51.49,4.29;Antwerpen@51.22,4.4;'s-Hertogenbosch@51.69,5.3;Hulst@51.28,4.05;Terneuzen@51.34,3.83;Sluis@51.31,3.39""")
 muda('hasa','1550-1551 x: Hofuf;Dammam;Jubail;Qatif;Abqaiq;Nariyah;Khafji;Uqair;Qaryat al-Ulya;Udayliyah')
 # Iêmen: a revolta de al-Mutahhar (1567-1570) e as fortalezas do norte que ficaram com os filhos dele
+muda('hung','1550-1574 a: Várpalota')
 linha('iem','YEM,SAU',"""z 1550-1551, o 1552-1566, z 1567-1574: Saada@16.94,43.76;Amran@15.66,43.94;Hajjah@15.69,43.6;Thula@15.57,43.9;Kawkaban@15.5,43.88;Khamir@15.99,43.95
 o 1550-1566, z 1567-1568, o 1569-1574: Sanaa@15.35,44.2;Dhamar@14.54,44.4;Rada@14.41,44.84;Manakhah@15.07,43.74
 o 1550-1567, z 1568, o 1569-1574: Ibb@13.97,44.18;Taizz@13.58,44.02;Aden@12.79,45.03;Lahij@13.06,44.88;Ad Dali@13.7,44.73;Mokha@13.32,43.25

@@ -93,10 +93,11 @@ LNA='Lan Na (vassalo da Birmânia)'; corta('1600-1613',quem(LNA),None,'Lan Na (s
 # --- Molucas: Amboina portuguesa até fevereiro de 1605; Ternate espanhola desde abril de 1606
 corta('1600-1604','IDN',NE['IDN'].intersection(bola(128.17,-3.69,.13)),'Amboina e Tidore (Portugal)'); corta('1600-1604','IDN',NE['IDN'].intersection(bola(127.4,.69,.07)),'Amboina e Tidore (Portugal)'); corta('1600-1605',quem('Ternate (forte espanhol)'),None,'Índias Orientais Holandesas',['Ternate (forte espanhol)'])
 # --- Jurchéns: Hada até 1601, Hoifa até 1607, Ula até janeiro de 1613; Nurhaci só proclama o Jin em 1616
-JP='Jin Posterior'; JPA=d3(JP,1618,'CHN','RUS','MNG'); JUP=[(124.87,41.7,'j'),(125.0,41.72,'j'),(125.94,41.73,'j'),(126.2,41.13,'j'),(126.92,41.81,'j'),(125.4,41.3,'j'),(124.05,41.88,'j'),(127.3,42.1,'j'),(125.3,42.05,'j'),(128.2,42.0,'j'),(126.4,41.95,'j'),(127.9,41.45,'j'),(125.0,42.4,'h'),(124.7,42.6,'h'),(125.2,42.55,'h'),(125.68,42.53,'f'),(126.05,42.68,'f'),(126.3,42.75,'f'),(125.9,42.95,'f'),(126.8,42.7,'f'),
+JP='Jin Posterior'; JPA=d3(JP,1618,'CHN','RUS','MNG'); JUP=[(124.87,41.7,'j'),(125.0,41.72,'j'),(125.94,41.73,'j'),(126.2,41.13,'j'),(126.92,41.81,'j'),(125.4,41.3,'j'),(124.2,41.88,'j'),(127.3,42.1,'j'),(125.3,42.05,'j'),(128.2,42.0,'j'),(126.4,41.95,'j'),(127.9,41.45,'j'),(125.0,42.4,'h'),(124.7,42.6,'h'),(125.2,42.55,'h'),(125.68,42.53,'f'),(126.05,42.68,'f'),(126.3,42.75,'f'),(125.9,42.95,'f'),(126.8,42.7,'f'),
  (126.55,43.84,'u'),(126.47,44.07,'u'),(126.95,44.4,'u'),(126.5,44.85,'u'),(127.35,43.72,'u'),(126.0,43.5,'u'),(127.15,44.9,'u'),(125.7,44.1,'u'),(126.75,43.3,'u'),(125.98,45.0,'u'),(128.23,43.37,'e'),(130.36,42.86,'e'),(129.5,44.34,'e'),(129.5,42.9,'e'),(128.7,43.9,'e'),(130.0,43.3,'e'),(131.0,43.2,'e'),(129.4,43.6,'e'),(130.9,44.4,'e'),(128.9,42.5,'e'),(130.5,45.1,'e')]
 JJ={f:lado(JPA,JUP,f,100).buffer(.004) for f in 'jhfue'}; TJU='Tribos jurchéns'
 for f in JJ: km('Jurchéns '+f,JJ[f])
+corta('1600-1617','CHN',lado(JPA,JUP+[(123.92,41.87,'m'),(123.85,41.6,'m'),(123.95,42.1,'m')],'m',100).buffer(.004),'Dinastia Ming',[JP])   # Fushun só cai em maio de 1618
 JPC=quem(JP); corta('1600','CHN',JJ['h'],'Hada (jurchéns)',[JP]); corta('1600-1606','CHN',JJ['f'],'Hoifa (jurchéns)',[JP]); corta('1600-1612',JPC,JJ['u'],'Ula (jurchéns)',[JP]); corta('1600-1612',JPC,JJ['e'],TJU,[JP]); corta('1600-1615',JPC,None,'Jurchéns de Jianzhou (Nurhaci)',[JP])
 # --- Kinmen, Matsu e Penghu: dos Ming
 corta(T,'TWN',NE['TWN'].intersection(unary_union([box(118,24.2,118.7,24.7),box(119.7,25.8,120.7,26.5),box(119.2,23.1,119.8,23.9)])),'Dinastia Ming')
@@ -109,8 +110,7 @@ corta('1600-1602','DZA',box(-2.2,26.3,1.7,30.2),'Tuat e Gourara (ocupação marr
 MAR_='Marrocos'; corta('1600-1609','MAR',None,MAR_,['Larache (Espanha)']); corta('1600-1613','MAR',None,MAR_,['La Mamora (Espanha)']); corta('1600-1602','MAR',None,'Sultanato Saadiano (Marrocos)',[MAR_])
 # --- Américas: antes de Jamestown (maio de 1607), Quebec (julho de 1608), Cuper's Cove (1610), Bermudas (1612) e Belém (janeiro de 1616) vale o mapa do app
 CBN,NHO,NFR,ACA='Colônias inglesas da América do Norte','Novos Países Baixos (Holanda)','Nova França (Canadá)','Acádia (França)'
-LITO=box(-78.6,33.8,-66.5,47.5)
-corta('1600-1606','USA',None,NADA,[CBN,NHO]); corta('1600-1606','USA',LITO,NADA,[PIN])
+corta('1600-1606','USA',None,'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)',[CBN,NHO])   # antes de Jamestown a costa é dos seus povos (as zonas separam lenapes, susquehannocks e haudenosaunee); o mapa do app deixava trechos sem nome
 corta('1600-1607',quem(NFR),None,NADA,[NFR]); corta('1600-1604 1607-1609',quem(ACA),None,NADA,[ACA]); corta('1600-1609','CAN',None,NADA,['Terra Nova'])
 corta('1600-1611','BMU',None,NADA)
 corta('1600-1605','HTI',None,'Santo Domingo (Espanha)')   # as despovoações de 1605-1606 deixaram o oeste aos bucaneiros

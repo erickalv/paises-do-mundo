@@ -14,7 +14,7 @@ Piemonte (ocupação francesa)|Ocupação militar|desde 1536; pela paz de Cateau
 Saint-Quentin (ocupação espanhola)|Ocupação militar|tomada em agosto de 1557 e devolvida em 1559|=Países Baixos Espanhóis|Battle of St. Quentin (1557)
 Thionville (ocupação francesa)|Ocupação militar|tomada em junho de 1558 e devolvida em 1559|=Reino da França|Thionville
 Mariembourg (ocupação francesa)|Ocupação militar|tomada em junho de 1554 e devolvida em 1559|=Reino da França|Mariembourg
-Le Havre (guarnição inglesa)|Ocupação militar|entregue pelos huguenotes em 1562 e retomada pelos franceses em julho de 1563|=Reino da Inglaterra|Siege of Le Havre (1563)
+Le Havre (guarnição inglesa)|Ocupação militar|entregue pelos huguenotes em 1562 e retomada pelos franceses em julho de 1563|=Reino da Inglaterra|Le Havre
 Bispados de Metz, Toul e Verdun (Sacro Império)|Principados eclesiásticos do Sacro Império Romano|três bispados e cidades livres, ocupados pela França em abril de 1552|blank|Three Bishoprics
 Ducado da Saxônia (ramo ernestino)|Ducado do Sacro Império Romano|dos filhos de João Frederico I, que perdeu o eleitorado em 1547; repartido pela partilha de Erfurt em 1572|blank|Ernestine duchies
 Margraviato de Baden-Pforzheim|Margraviato do Sacro Império Romano|chamado Baden-Durlach desde a mudança da corte para Durlach, em 1565|blank|Baden-Durlach
@@ -35,7 +35,7 @@ Ternate (forte português)|Colônia|fortaleza de São João Batista, de 1522 a d
 Bugia (Espanha)|Território de um país|praça espanhola desde 1510; tomada por Salah Rais em setembro de 1555|=Espanha|Béjaïa
 Mahdia (Espanha)|Ocupação militar|tomada a Dragut em setembro de 1550; abandonada e demolida em 1554|=Espanha|Capture of Mahdia (1550)
 La Goleta (Espanha)|Território de um país|fortaleza espanhola do porto de Túnis, de 1535 a agosto de 1574|=Espanha|La Goulette
-Emirado de Cairuão (xabis)|Emirado|da confraria dos xabis, desde cerca de 1535; tomado por Dragut em 1557|blank|Shabbiyya
+Emirado de Cairuão (xabis)|Emirado|da confraria dos xabis, desde cerca de 1535; tomado por Dragut em 1557|blank|Kairouan
 Reino Zianida de Tlemcen (vassalo de Argel)|Estado vassalo|últimos anos do reino, com guarnição de Argel|blank|Kingdom of Tlemcen
 Imamato zaidita do Iêmen (al-Mutahhar)|Imamato|al-Mutahhar e os filhos, nas montanhas do norte; em 1568 os otomanos só tinham Zabid|blank|Al-Mutahhar
 Forte Caroline (França)|Colônia|forte dos huguenotes, de junho de 1564 a setembro de 1565|=Reino da França|Fort Caroline
@@ -50,3 +50,6 @@ Clã Azai|Domínio feudal|do norte de Ōmi; destruído por Oda Nobunaga em 1573|
 Clã Oda (Owari)|Domínio feudal|de Nobuhide e, desde 1551 ou 1552, de Nobunaga|blank|Oda clan
 Clã Nagao (Echigo)|Domínio feudal|de Nagao Kagetora, que herdou o nome dos Uesugi em 1561 e ficou conhecido como Uesugi Kenshin|blank|Uesugi Kenshin
 Jämtland (ocupação sueca)|Ocupação militar|com Härjedalen, desde 1564; devolvidas à Dinamarca-Noruega pela paz de Stettin, de dezembro de 1570|=Suécia|Jämtland
+Reino de Kotte (aliado dos portugueses)|Reino|de Bhuvanekabahu VII até 1551 e depois do neto Dharmapala, com guarnição portuguesa em Colombo|blank|Kingdom of Kotte
+Sultanato de Demak|Sultanato|do norte de Java; dividido em 1568 depois da morte de Arya Penangsang|blank|Demak Sultanate
+Tunísia (ocupação otomana)|Ocupação militar|Dragut no sul desde os anos 1550; Túnis tomada por Uluç Ali no fim de 1569 e de vez em setembro de 1574|=Império Otomano|History of Ottoman-era Tunisia

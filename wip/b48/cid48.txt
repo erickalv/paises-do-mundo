@@ -1,19 +1,19 @@
 Edimburgo -3.19 55.95|1600 Reino da Esc;1617 Reino da Esc
 Londres -0.13 51.5|1600 Reino da Ing;1617 Reino da Ing
 Dublin -6.3 53.34|1600 Reino da Irl;1617 Reino da Irl
-Dungannon -6.77 54.5|1600 Irlanda (conf;1602 Irlanda (conf;1603 Reino da Irl
+Dungannon -6.77 54.5|1600 Irlanda (conf;1602 Reino da Irlanda;1603 Reino da Irl
 Kinsale -8.52 51.71|1600 Reino da Irl;1601 Kinsale (g;1602 Reino da Irl
 Chambéry 5.92 45.57|1600 Saboia (oc;1601 Ducado de Sab;1617 Ducado de Sab
-Bourg-en-Bresse 5.23 46.2|1600 *;1601 Reino da França;1617 Reino da França
-Saluzzo 7.49 44.64|1600 *;1601 Ducado de Sab;1617 Ducado de Sab
+Bourg-en-Bresse 5.23 46.2|1600 Saboia (ocupação francesa);1601 Reino da França;1617 Reino da França
+Saluzzo 7.49 44.64|1600 Ducado de Saboia;1601 Ducado de Sab;1617 Ducado de Sab
 Vercelli 8.42 45.32|1600 Ducado de Sab;1616 Ducado de Sab;1617 Vercelli (oc
 Urbino 12.64 43.73|1600 Ducado de Urb;1617 Ducado de Urb
 Mântua 10.79 45.16|1600 Ducado de M;1617 Ducado de M
 Lisboa -9.14 38.72|1600 Portugal (União;1617 Portugal (União
 Barcelona 2.15 41.4|1600 Espanha;1617 Espanha
-Kalmar 16.36 56.66|1610 Suécia;1611 *;1612 *;1613 Suécia
-Gotemburgo 11.97 57.7|1611 Suécia;1612 *;1617 *
-Östersund 14.64 63.18|1610 Dinamarca-N;1611 Jämtland;1612 Jämtland;1613 Dinamarca-N
+Kalmar 16.36 56.66|1610 Suécia;1611 Dinamarca-Noruega;1612 Dinamarca-Noruega;1613 Suécia
+Gotemburgo 11.97 57.7|1611 Suécia;1612 Dinamarca-Noruega;1617 Dinamarca-Noruega
+Östersund 14.64 63.18|1610 Dinamarca-N;1611 Jämtland;1612 Dinamarca-Noruega;1613 Dinamarca-N
 Visby 18.3 57.63|1600 Dinamarca-N;1617 Dinamarca-N
 Praga 14.44 50.09|1600 Monarquia;1617 Monarquia
 Brno 16.61 49.2|1600 Monarquia;1617 Monarquia
@@ -21,12 +21,12 @@ Viena 16.37 48.21|1600 Monarquia;1617 Monarquia
 Heidelberg 8.69 49.41|1600 Eleitorado do Pal;1617 Eleitorado do Pal
 Munique 11.58 48.14|1600 Ducado da Bav;1617 Ducado da Bav
 Donauwörth 10.78 48.72|1600 Cidade Livre de Don;1606 Cidade Livre de Don;1607 Ducado da Bav
-Düsseldorf 6.78 51.23|1600 Ducados de J;1608 Ducados de J;1609 Jülich-Cleves;1613 Jülich-Cleves;1614 *
+Düsseldorf 6.78 51.23|1600 Ducados de J;1608 Ducados de J;1609 Jülich-Cleves;1613 Jülich-Cleves;1614 Ducado de Berg (Palatinado-Neuburgo)
 Cleves 6.14 51.79|1600 Ducados de J;1609 Jülich-Cleves;1613 Jülich-Cleves;1614 Cleves, Mark;1617 Cleves, Mark
 Jülich 6.36 50.92|1608 Ducados de J;1609 Jülich (guarnição i;1610 Jülich (guarnição h;1617 Jülich (guarnição h
 Wesel 6.62 51.66|1613 Jülich-Cleves;1614 Wesel (g;1617 Wesel (g
-Rheinberg 6.6 51.55|1600 *;1601 Rheinberg (guarnição h;1605 Rheinberg (guarnição h;1606 Rheinberg (guarnição e;1617 Rheinberg (guarnição e
-Marburgo 8.77 50.8|1600 Landgraviato de Hesse-M;1603 Landgraviato de Hesse-M;1604 *
+Rheinberg 6.6 51.55|1600 Rheinberg (guarnição espanhola);1601 Rheinberg (guarnição h;1605 Rheinberg (guarnição h;1606 Rheinberg (guarnição e;1617 Rheinberg (guarnição e
+Marburgo 8.77 50.8|1600 Landgraviato de Hesse-M;1603 Landgraviato de Hesse-M;1604 Landgraviato de Hesse-Kassel
 Bayreuth 11.58 49.95|1600 Margraviato de Brandemburgo-Ansbach (com;1602 Margraviato de Brandemburgo-Ansbach (com;1603 Margraviato de Brandemburgo-B
 Ostende 2.92 51.22|1600 República das Sete;1603 República das Sete;1604 Países Baixos Esp;1617 Países Baixos Esp
 Sluis 3.39 51.31|1603 Países Baixos Esp;1604 República das Sete;1617 República das Sete
@@ -94,28 +94,69 @@ Martaban 97.6 16.53|1612 Reino de Ayut;1613 Reino de Toun
 Shenyang 123.43 41.8|1600 Dinastia Ming;1617 Dinastia Ming
 Hetu_Ala 124.87 41.7|1600 Jurchéns de J;1615 Jurchéns de J;1616 Jin Posterior
 Pequim 116.4 39.9|1600 Dinastia Ming;1617 Dinastia Ming
-Manila 120.98 14.6|1600 *;1617 *
+Manila 120.98 14.6|1600 Filipinas (Espanha);1617 Filipinas (Espanha)
 Tainan 120.2 23.0|1600 Povos indígenas de T/Povos aborígenes;1617 Povos indígenas de T/Povos aborígenes
 Surabaya 112.74 -7.26|1600 Ducado de Sur;1617 Ducado de Sur
 Bandung 107.61 -6.91|1600 Reino de Sum;1617 Reino de Sum
 Cirebon 108.56 -6.71|1600 Sultanato de Cir;1616 Sultanato de Cir;1617 Sultanato de Mat
-Amboina 128.18 -3.7|1600 *;1604 *;1605 *
+Amboina 128.18 -3.7|1600 Amboina e Tidore (Portugal);1604 Amboina e Tidore (Portugal);1605 Índias Orientais Holandesas
 Malaca 102.25 2.19|1600 Malaca;1617 Malaca
-Fez -4.99 34.05|1600 *;1603 Reino de Fez;1617 Reino de Fez
-Marraquexe -7.99 31.63|1600 *;1603 Marrocos (d;1611 Marrocos (d;1612 Domínio de Abu;1613 Marrocos (d
-Larache -6.15 35.19|1602 *;1610 Larache;1617 Larache
-Luanda 13.25 -8.82|1600 Angola P;1617 Angola P
-Benguela 13.4 -12.58|1600 *;1616 *;1617 Angola P
-Ilha_de_Moçambique 40.72 -15.03|1600 Moçambique;1617 Moçambique
+Fez -4.99 34.05|1600 Sultanato Saadiano (Marrocos);1603 Reino de Fez;1617 Reino de Fez
+Marraquexe -7.99 31.63|1600 Sultanato Saadiano (Marrocos);1603 Marrocos (d;1611 Marrocos (d;1612 Domínio de Abu;1613 Marrocos (d
+Larache -6.15 35.19|1602 Sultanato Saadiano (Marrocos);1610 Larache;1617 Larache
+Luanda 13.25 -8.82|1600 Angola (Portugal);1617 Angola (Portugal)
+Benguela 13.4 -12.58|1600 Povos bantos;1616 Povos bantos;1617 Angola (Portugal)
+Mossuril 40.6 -14.95|1600 Moçambique;1617 Moçambique
 Arguim -16.45 20.6|1600 Arguim (P;1617 Arguim (P
 Salvador -38.5 -12.97|1600 Estado do Bra;1617 Estado do Bra
 Recife -34.93 -8.06|1600 Estado do Bra;1617 Estado do Bra
-São_Luís -44.28 -2.53|1611 *;1612 França Equ;1614 França Equ;1615 Estado do Bra
-Belém -48.49 -1.45|1615 *;1616 Estado do Bra
+São_Luís -44.28 -2.53|1611 Povos indígenas;1612 França Equ;1614 França Equ;1615 Estado do Bra
+Belém -48.49 -1.45|1615 Povos indígenas;1616 Estado do Bra
 Osorno -73.14 -40.57|1600 Capitania-Geral;1602 Capitania-Geral;1603 Wallmapu;1617 Wallmapu
 Villarrica -72.23 -39.28|1601 Capitania-Geral;1602 Wallmapu
-Quebec -71.21 46.81|1607 *;1608 Nova França;1617 Nova França
-Jamestown -76.78 37.21|1606 *;1607 Colônias ing;1617 Colônias ing
+Quebec -71.21 46.81|1607 Nova França (posto de Tadoussac);1608 Nova França;1617 Nova França
+Jamestown -76.78 37.21|1606 Povos algonquinos;1607 Colônias ing;1617 Colônias ing
 Tobolsk 68.26 58.2|1600 Czarado;1617 Czarado
-Tomsk 84.97 56.5|1603 *;1604 Czarado;1617 Czarado
-Yeniseysk 92.17 58.45|1600 *;1617 *
+Tomsk 84.97 56.5|1603 Povos da Sibéria (evenques, iacutos, sam;1604 Czarado;1617 Czarado
+Yeniseysk 92.17 58.45|1600 Povos da Sibéria (evenques, iacutos, sam;1617 Povos da Sibéria (evenques, iacutos, sam
+Pilsen 13.38 49.75|1600 Monarquia de Habsburgo;1608 Monarquia de Habsburgo;1617 Monarquia de Habsburgo
+Dorogobuzh 33.3 54.91|1600 Czarado da Rússia;1608 Falso Dmitri II (acampamento de Tushino);1617 República das Du
+Starodub 32.77 52.59|1600 Czarado da Rússia;1608 Falso Dmitri II (acampamento de Tushino);1617 República das Du
+Yerevan 44.51 40.18|1600 Império Otomano;1608 Pérsia;1617 Pérsia
+Salé -6.8 34.04|1600 Sultanato Saadiano (Marrocos);1608 Reino de Fez (saadianos rivais);1617 Norte de Mar
+Tétouan -5.4 35.55|1600 Sultanato Saadiano (Marrocos);1608 Reino de Fez (saadianos rivais);1617 Norte de Marrocos (al-
+Rabat -6.83 34.0|1600 Sultanato Saadiano (Marrocos);1608 Reino de Fez (saadianos rivais);1617 Norte de Marrocos (al-
+Baturyn 32.88 51.34|1600 Czarado da Rússia;1608 Falso Dmitri II (acampamento de Tushino);1617 Czarado da Rússia
+Hlukhiv 33.91 51.68|1600 Czarado da Rússia;1608 Falso Dmitri II (acampamento de Tushino);1617 Czarado da Rússia
+Marraquexe_45 -7.99 31.63|1600 Sultanato Saadiano (Marrocos);1608 Marrocos (d;1617 Marrocos (d
+Annapolis_Royal -65.4 44.75|1600 Mi'kma'ki (mi'kmaq);1608 Acádia (micmacs; reivindicada pela Fran;1617 Acádia (Fr
+Port-de-Paix -72.83 19.92|1600 Santo Domingo (Espanha);1608 Hispaniola;1617 Hispaniola
+Port_Royal_Acádia -65.5 44.75|1600 Mi'kma'ki (mi'kmaq);1608 Acádia (micmacs; reivindicada pela Fran;1617 Acádia (F
+Port_Royal -65.5 44.75|1600 Mi'kma'ki (mi'kmaq);1608 Acádia (micmacs; reivindicada pela Fran;1617 Acádia (F
+Marrakech -7.99 31.63|1600 Sultanato Saadiano (Marrocos);1608 Marrocos (dinastia saad;1617 Marrocos (dinastia saad
+Cap-Haïtien -72.2 19.76|1600 Santo Domingo (Espanha);1608 Hispaniola oc;1617 Hispaniola oc
+Porto_Príncipe -72.34 18.54|1600 Santo Domingo (Espanha);1608 Hispaniola oc;1617 Hispaniola oc
+Altenburg 12.43 50.99|1600 Ducado de Saxe-Weimar;1608 Ducado de Saxe-Alt;1617 Ducado de Saxe-Alt
+Sulzbach 11.75 49.5|1600 Ducado do Palatinado-Neuburgo;1608 Ducado do Palatinado-Neuburgo;1617 Ducado do Palatinado-Sul
+Velikiye_Luki 30.54 56.34|1600 Czarado;1608 Falso Dmitri II (acampamento de Tushino);1617 Czarado
+Agadir -9.55 30.42|1600 Sultanato Saadiano (Marrocos);1608 Marrocos (dinastia saadiana);1617 Principado de Taz
+Mehdia -6.65 34.26|1600 Sultanato Saadiano (Marrocos);1608 Reino de Fez (saadianos rivais);1617 La Mamora
+Louisbourg -60.9 45.65|1608 Ilha do Cabo Bretão (Acádia francesa);1617 Acádia (Fr
+Charlottetown -63.1 46.25|1608 Acádia (micmacs; reivindicada pela Fran;1617 Acádia (Fr
+Vác 19.13 47.78|1600 Monarquia de Habsburgo;1608 Monarquia de Habsburgo;1617 Monarquia de Habsburgo
+Brașov 25.6 45.65|1600 Principado da Transilvânia (governo impe;1608 Principado da Transilvânia (vassalo;1617 Principado da Transilvânia (vassalo
+Palmares -36.05 -9.17|1600 Estado do Brasil (Portugal);1608 Quilombo;1617 Quilombo
+Malang 112.63 -7.98|1600 Ducado de Surabaya e aliados (Madura, Tu;1608 Ducado de Surabaya e aliados (Madura, Tu;1617 Sultanato de Mat
+Mirandola 11.07 44.89|1600 Principado de Mirandola;1608 Principado de Mirandola;1617 Ducado de Mir
+Berlim 13.4 52.52|1600 Eleitorado de Brandemburgo;1608 Eleitorado de Brandemburgo;1617 Eleitorado de Brandemburgo
+São_Petersburgo 30.35 59.93|1600 Czarado da Rússia;1608 Czarado da Rússia;1617 Suécia
+Georgetown -58.16 6.81|1600 Povos indígenas;1608 Povos indígenas;1617 Essequibo
+Tbilisi 44.79 41.72|1600 Reinos de Kartli e Kakheti (vassalos oto;1608 Reinos de Kartli e Kakheti (vassalos da ;1617 Reinos de Kartli e Kakheti (vassalos da 
+Kapan 46.41 39.2|1600 Império Otomano;1608 Pérsia;1617 Pérsia
+Şamaxı 48.64 40.63|1600 Império Otomano;1608 Pérsia;1617 Pérsia
+Derbent 48.29 42.06|1600 Império Otomano;1608 Pérsia;1617 Pérsia
+Pegu 96.48 17.34|1600 Reino de Taungu;1608 Sirião (Filipe de Brito);1617 Reino de Toun
+Yangon 96.15 16.8|1600 Reino de Mrauk-U (Arracão);1608 Sirião (Filipe de Brito);1617 Reino de Toun
+Saint_John -66.06 45.27|1608 Acádia;1617 Acádia
+Ambon 128.18 -3.7|1600 Amboina e Tidore (Portugal);1608 Índias Orientais Hol;1617 Índias Orientais Hol
+Fushun 123.92 41.87|1600 Dinastia Ming;1617 Dinastia Ming;1618 Jin Posterior

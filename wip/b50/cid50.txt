@@ -76,8 +76,8 @@ Dhaka 90.41 23.81|1550 Império Suri;1564 Sultanato de Bengala (dinastia K;1574 
 Cuttack 85.88 20.46|1550 Reino de Orissa;1567 Reino de Orissa;1568 Sultanato de Bengala;1574 Sultanato de Bengala
 Hampi 76.46 15.33|1550 Império de Vij;1564 Império de Vij
 Madurai 78.12 9.93|1550 Império de Vij;1564 Império de Vij;1565 Reino de Madurai
-Goa 73.83 15.5|1550 Estado da Índia/Goa;1574 Estado da Índia/Goa
-Damão 72.83 20.41|1558 Sultanato de Guz;1559 Damão;1574 Damão
+Goa 73.83 15.5|1550 Goa (Índia;1574 Goa (Índia
+Damão 72.83 20.41|1558 Sultanato de Guz;1559 Goa (Índia;1574 Goa (Índia
 Colombo 79.86 6.93|1550 Reino de Kotte/Ceilão;1574 Reino de Kotte/Ceilão/Colombo
 Kotte 79.9 6.89|1550 Reino de Kotte
 Jaffna 80.02 9.67|1550 Reino de Jaffna;1574 Reino de Jaffna

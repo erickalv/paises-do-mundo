@@ -84,7 +84,7 @@ corta('1565-1568','SWE',NE['SWE'].intersection(bola(12.3,57.12,.17)),'Varberg (o
 # --- Oriente Médio e Índia
 MOI='Império Suri'; corta('1550-1554','IND PAK BGD NPL',None,MOI,[MOG]); RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'
 ren('1550-1569',RAJ0,RJP); ren('1550-1569','Reino de Mewar (independente)',RJP)
-corta('1550-1558','IND',box(72.6,20.2,73.1,20.6),'Sultanato de Guzerate',['Damão e Diu (Portugal)'])
+corta('1550-1558','IND',box(72.6,20.2,73.1,20.6),'Sultanato de Guzerate',['Goa (Índia Portuguesa)'])
 # --- Ásia Central
 ren(T,'Tasquente (xaibânidas de Baba Sultão)','Tasquente (xaibânidas)')
 # --- Birmânia de Bayinnaung: Lan Na desde abril de 1558; Ayutthaya em 1564-1567 e desde agosto de 1569; Lan Xang em 1565-1567, 1570-1571 e desde dezembro de 1574
@@ -92,7 +92,7 @@ ren('1550-1557','Lan Na (vassalo da Birmânia)','Reino de Lan Na'); ren('1550-15
 # --- Molucas e Filipinas
 AMB='Amboina (Portugal)'; corta('1550-1568','IDN',None,NADA,[AMB]); corta(T,'IDN',NE['IDN'].intersection(bola(127.33,.79,.09)),'Ternate (forte português)')
 FES='Filipinas (Espanha)'; corta('1550-1564','PHL',None,NADA,[FES]); corta('1565-1568','PHL',NE['PHL'].difference(bola(123.85,10.35,.45)),NADA,[FES]); corta('1569-1570','PHL',NE['PHL'].difference(bola(123.85,10.35,.45).union(box(121.8,10.4,123.2,12.0))),NADA,[FES])
-corta('1550-1556','MAC CHN',bola(113.55,22.16,.08),'Dinastia Ming',['Macau (Portugal)','Macau'])
+corta('1550-1556','MAC CHN',bola(113.55,22.16,.08),'Dinastia Ming',['Macau'])
 # --- Magrebe: Bugia espanhola até setembro de 1555; Trípoli dos Cavaleiros de São João até agosto de 1551; Goleta espanhola até agosto de 1574 ('tun' e 'saara', zonas50.py)
 corta('1550-1554','DZA',NE['DZA'].intersection(bola(5.07,36.75,.12)),'Bugia (Espanha)'); corta('1550','LBY',NE['LBY'].intersection(bola(13.18,32.85,.2)),'Trípoli (Cavaleiros de São João)')
 # --- Américas: Flórida espanhola desde setembro de 1565 (Forte Caroline, francês, em 1564); Rio de Janeiro desde 1565

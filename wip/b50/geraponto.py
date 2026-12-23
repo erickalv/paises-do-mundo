@@ -79,7 +79,8 @@ muda('tran',"""1550 t: Timișoara;Lipova;Arad;Ineu;Făget;Reșița;Vršac;Zrenja
 1550-1551 a: Szolnok;Tiszafüred;Karcag;Jászberény
 1550-1553 a: Fiľakovo;Salgótarján
 1551-1555 a: Cluj;Dej;Bistrița;Târgu Mureș;Brașov;Sibiu;Făgăraș;Alba Iulia;Deva;Hațeg;Abrud;Zalău;Șimleu Silvaniei;Sighet;Khust;Tiachiv;Rakhiv;Borșa;Miercurea Ciuc;Gheorgheni;Sfântu Gheorghe;Debrecen;Lugoj;Oradea;Salonta;Beiuș;Marghita;Berettyóújfalu
-1550 1556-1564 t: Satu Mare;Carei;Mátészalka;Baia Mare;Mukachevo;Svaliava;Berehove""")
+1550 1556-1564 t: Satu Mare;Carei;Mátészalka;Baia Mare;Mukachevo;Svaliava;Berehove
+1550 t: Košice""")
 # Cáucaso e oeste do Irã: paz de Amásia (1555); Shaki independente até 1551
 linha('cauc','AZ,AM,IR,RU,GE',"""p 1550-1574: Tabriz@38.08,46.29;Marand@38.43,45.77;Maragheh@37.39,46.24;Ahar@38.47,47.07;Sarab@37.94,47.54;Khoy@38.55,44.95;Salmas@38.2,44.77;Urmia@37.55,45.07;Maku@39.29,44.5;Mahabad@36.76,45.72;Derbent@42.06,48.29;Quba@41.36,48.51;Samur@41.85,48.4;Yerevan@40.18,44.51;Ejmiatsin@40.17,44.29;Gavar@40.36,45.12;Nakhchivan@39.21,45.41;Julfa@38.97,45.63;Shamakhi@40.63,48.64;Baku@40.38,49.87;Salyan@39.6,48.98;Göyçay@40.65,47.74;Ganja@40.68,46.36;Barda@40.37,47.13;Shusha@39.76,46.75;Kapan@39.2,46.4;Goris@39.51,46.34;Shamkir@40.83,46.02;Ijevan@40.88,45.15;Nahavand@34.19,48.37;Ardabil@38.25,48.29;Zanjan@36.68,48.5;Lankaran@38.75,48.85;Hamadan@34.8,48.51;Kermanshah@34.31,47.07;Qazvin@36.27,50.0
 sk 1550, p 1551-1574: Shaki@41.2,47.19;Qabala@40.98,47.85;Zaqatala@41.63,46.64""")
@@ -112,7 +113,8 @@ muda('india',f"""1550-1554 sr: {DEL}
 1550-1570 or: {GAJ}
 1550-1567 or: {ORI}
 1550-1573 be: Akola;Amravati;Ellichpur;Yavatmal;Buldhana
-1550-1573 bk: Sukkur
+1550-1553 sd: Sukkur
+1554-1573 bk: Sukkur
 1550-1571 gu: Ahmadabad;Mehsana;Palanpur
 1550-1572 gu: Baroda;Bharuch;Surat;Dahod;Rajpipla;Surendranagar;Bhavnagar
 1550-1571 gu: Rajkot;Junagadh;Jamnagar;Porbandar;Dwarka
@@ -153,6 +155,12 @@ muda('puel','1550-1560 p: Mendoza')
 # Angola: antes da colônia portuguesa (1575)
 # Chifre: Massawa otomana desde 1557
 muda('ch','1550-1556 eth: Massawa;Arkiko')
+# Oromos (artigo Oromo expansion): só incursões até a luba Meslé (1554-1562), quando passam a morar na terra tomada (Bale e Dawaro); Wej e Fatagar perdidas até 1572; Xoa ainda da Etiópia
+muda('ch',"""1550-1561 eth: Goba;Ginir;Dodola;Asasa;Asella
+1550-1574 har: Chiro
+1550-1571 eth: Adama;Bishoftu;Butajira
+1550-1571 sid: Hosaena
+1550-1574 eth: Adis Abeba;Ambo;Welkite""")
 # Ásia Central: Badakhshan timúrida em todo o período
 # Sibéria: antes de Iermak, a Rússia não passava dos Urais ('sib' sem 'r')
 # Países Baixos: a revolta por cidades (1572-1574)
@@ -163,6 +171,7 @@ e 1550-1573, r 1574: Middelburg@51.5,3.61
 e 1550-1574: Tholen@51.53,4.22;Goes@51.5,3.89;Naarden@52.3,5.16;Amsterdam@52.37,4.9;Weesp@52.31,5.04;Utrecht@52.09,5.12;Amersfoort@52.16,5.39;Arnhem@51.98,5.91;Harderwijk@52.34,5.62;Tiel@51.89,5.43;Nijmegen@51.84,5.86;Leeuwarden@53.2,5.79;Harlingen@53.17,5.42;Sneek@53.03,5.66;Steenwijk@52.79,6.12;Heusden@51.73,5.14;Breda@51.59,4.78;Steenbergen@51.58,4.32;Roosendaal@51.53,4.46;Bergen op Zoom@51.49,4.29;Antwerpen@51.22,4.4;'s-Hertogenbosch@51.69,5.3;Hulst@51.28,4.05;Terneuzen@51.34,3.83;Sluis@51.31,3.39""")
 muda('hasa','1550-1551 x: Hofuf;Dammam;Jubail;Qatif;Abqaiq;Nariyah;Khafji;Uqair;Qaryat al-Ulya;Udayliyah')
 # Iêmen: a revolta de al-Mutahhar (1567-1570) e as fortalezas do norte que ficaram com os filhos dele
+muda('hung','1550-1574 a: Várpalota')
 linha('iem','YEM,SAU',"""z 1550-1551, o 1552-1566, z 1567-1574: Saada@16.94,43.76;Amran@15.66,43.94;Hajjah@15.69,43.6;Thula@15.57,43.9;Kawkaban@15.5,43.88;Khamir@15.99,43.95
 o 1550-1566, z 1567-1568, o 1569-1574: Sanaa@15.35,44.2;Dhamar@14.54,44.4;Rada@14.41,44.84;Manakhah@15.07,43.74
 o 1550-1567, z 1568, o 1569-1574: Ibb@13.97,44.18;Taizz@13.58,44.02;Aden@12.79,45.03;Lahij@13.06,44.88;Ad Dali@13.7,44.73;Mokha@13.32,43.25

@@ -3,7 +3,7 @@
 set -e; R=/home/user/paises-do-mundo; B=/home/user/b49; O=$R/tools/formato2/bloco1575; D=$R/docs/bloco1575; V=$R/tools/formato2/bloco1600
 mkdir -p $O/gaz $D
 for f in $(cd $V; ls | grep -v '^gaz$\|README\|^muda\|^base1\|^ohmde$\|^alemanha'); do g=${f//48/49}; cp $B/$g $O/; done
-cp $B/base1600.txt $B/gera_cidades49.py $B/cid49.txt $B/ilhas.py $B/arquipelago.py $B/cidades_arq.py $O/; mkdir -p $O/ohmde; cp $B/emenda_confere.py $B/ver.py $B/onde.py $B/olha.py $B/indigenas49.py $B/indigenas.sh $B/postos49.txt $O/; cp $B/../b37/ohmde/{pega.py,monta.py,q.txt,q2.txt} $O/ohmde/
+cp $B/base1600.txt $B/gera_cidades49.py $B/cid49.txt $B/ilhas.py $B/arquipelago.py $B/cidades_arq.py $B/provas.py $O/; mkdir -p $O/ohmde; cp $B/emenda_confere.py $B/ver.py $B/onde.py $B/olha.py $B/indigenas49.py $B/indigenas.sh $B/postos49.txt $O/; cp $B/../b37/ohmde/{pega.py,monta.py,q.txt,q2.txt} $O/ohmde/
 # só as cidades usadas em pontos49.txt (GeoNames, CC BY 4.0)
 (cd $B; python3 - $O/gaz/cidades.csv <<'P'
 import csv,sys,cidade

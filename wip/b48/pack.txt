@@ -1,0 +1,11 @@
+20353 formas; 488794 pedaços, 57983 diferentes; 12997514 vértices nas formas, 2222494 guardados (aprox.)
+171649 linhas, 1339028 pontos, 220922 trechos de anos
+1100 13707 8618 lados, de perto e de longe
+1200 14554 9120 lados, de perto e de longe
+1905 169396 49670 lados, de perto e de longe
+1916 176036 51561 lados, de perto e de longe
+1942 179287 53523 lados, de perto e de longe
+1990 2846 1028 lados, de perto e de longe
+20353 formas 57983 peças 2031412 vértices 1844537 triângulos 22977141 bytes; polígonos com desvio de triangulação > 2%: 0
+maior diferença relativa de área [(np.float64(0.07894736842105263), 2, 'c-dieri', 1788), (np.float64(0.06115107913669065), 8, 'c-buandig', 1788), (np.float64(0.05928853754940711), 15, 'vaspuracania', 1021), (np.float64(0.058823529411764705), 6, 'servia-gp', 1217), (np.float64(0.04597701149425287), 2, 'c-kamia', 1700), (np.float64(0.04597701149425287), 2, 'c-kamia', 1697)]
+total 381636

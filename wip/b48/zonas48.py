@@ -100,13 +100,13 @@ cada('minang',lambda y:unary_union([g for n,g,_ in D[y]['IDN'] if n and n.starts
 poe('Reino de Blambangan',T,NE['IDN'].intersection(faixa((113.95,-7.75),(114.7,-7.75),(114.45,-8.9),(113.3,-8.7),(113.55,-8.1))).intersection(box(113,-9,114.47,-7.6)),WP+'Blambangan Kingdom',2)
 # --- América do Norte
 CBN='Colônias inglesas da América do Norte'; CANF='Nova França (Canadá)'; LUR='Luisiana (reivindicada pela França)'; CARP='Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)'
-OHN='Wyandots, shawnees e odawas'; AMN=[CBN,LUR,CANF,PIN,CARP]
+OHN='Wyandots, shawnees e odawas'; ALG='Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)'; AMN=[CBN,LUR,CANF,PIN,CARP,ALG]
 cada('nacoes',lambda y:u(y,AMN,'USA').intersection(box(-92.6,24,-78,47.6)).difference(adm('USA','Arkansas','Missouri','Louisiana','Iowa','New York').buffer(.02)),{'ck':'Nação Cherokee','cr':'Nação Creek (muscogees)','ct':'Nação Choctaw','cs':'Nação Chickasaw','pw':'Potawatomis','mi':'Miamis e delawares','oj':'Ojíbuas e odawas',
   'oh':OHN,'il':'Illinois (illiniwek)','nt':'Natchez','er':'Eries'},P=.03,minkm2=800)
 HDN='Confederação Haudenosaunee (iroqueses)'
 cada('haud',lambda y:u(y,AMN,'USA').intersection(adm('USA','New York','Pennsylvania').buffer(.002)),{'hd':HDN,'er':'Eries'},P=.02,minkm2=300)
-NHO='Novos Países Baixos (Holanda)'; ALG='Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)'
-NHC=lambda y:u(y,[CBN,NHO],'USA').intersection(box(-84,35.8,-66,48)).union(u(y,[PIN],'USA').intersection(box(-78.6,38.3,-71.6,43.7)))
+NHO='Novos Países Baixos (Holanda)'
+NHC=lambda y:u(y,[CBN,NHO,ALG],'USA').intersection(box(-84,35.8,-66,48)).union(u(y,[PIN],'USA').intersection(box(-78.6,38.3,-71.6,43.7)))
 cada('nholl',NHC,{'e':CBN,'i':ALG,'n':NHO,'v':'Nova Suécia','l':'Lenapes','u':'Susquehannocks','h':HDN},P=.02,minkm2=60)
 SIB='Povos da Sibéria (evenques, iacutos, samoiedos e outros)'; cada('sib',lambda y:u(y,[CZA],'RUS').intersection(box(65,51,180,82)),{'n':SIB},P=.06,minkm2=3000)
 # --- América do Sul
@@ -158,10 +158,10 @@ cada('sud',W('SDN SDS').buffer(.004),dict(eg='Baixa Núbia (kashifs, Egito)',dar
 # --- Arquipélago indonésio: quem governava a si mesmo dentro da colônia "de papel" (arquipelago.py, do bloco 1733-1749)
 import arquipelago as arq
 _C=arq.celulas(NE['IDN']); _jz=unary_union([z[3] for z in Z if z[0]=='Reino de Pagaruyung (Minangkabau)' and z[1]<=1617<=z[2]]); SIAK='Sultanato de Siak'; JOH='Sultanato de Johor-Riau'
-GOWV={'Reino de Bone','Reinos bugis menores (Soppeng, Sidenreng e outros)','Reino de Wajo','Reinos mandares','Sultanato de Buton'}   # vassalos de Makassar até a campanha de 1666-1667
+GOWV={'Reino de Bone':1610,'Reinos bugis menores (Soppeng, Sidenreng e outros)':1608,'Reino de Wajo':1609,'Reinos mandares':1610,'Sultanato de Buton':1610}   # último ano livre: as campanhas de Gowa de 1608 a 1611 (Wikipedia: Wajoq, Bone state, Sultanate of Gowa); vassalos até a guerra de 1666-1667
 for n,a,b,g,f in arq.donos(_C):
     if a!=1733: continue
     m=unary_union([h for q,h,_ in D[1617]['IDN'] if q in(arq.IOH,'Sultanato de Banjar')]); g=pol(make_valid(g.intersection(m).difference(_jz))); f+=' (linha pelas cidades)'
     if n==SIAK: poe(JOH,T,g,f,0)   # Raja Kecil funda Siak em 1723
-    elif n in GOWV: poe('Sultanato de Gowa',T,g,f,0)
+    elif n in GOWV: poe(n,f'1600-{GOWV[n]}',g,f,0); poe('Sultanato de Gowa',f'{GOWV[n]+1}-1617',g,f,0)
     else: poe(n,T,g,f,0)

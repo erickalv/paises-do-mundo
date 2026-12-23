@@ -124,9 +124,10 @@ sul|ZA|tsw|1575-1599|Kuruman@-27.46,23.43;Taung@-27.53,24.78;Ganyesa@-26.6,24.17
 sul|ZA|x|1575-1599|Van Zylsrus@-26.88,22.05;Askham@-26.98,20.78;Hotazel@-27.2,22.96
 ch|ET|eth|1575-1599|Adigrat@14.28,39.46;Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Chagni@10.95,36.5
 ch|ET|xoa|1575-1599|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
-ch|ET|oro|1575-1599|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|eth|1575-1585|Adis Abeba@9.03,38.75;Ambo@8.98,37.86;Welkite@8.28,37.78
+ch|ET|oro|1586-1599|Adis Abeba@9.03,38.75;Ambo@8.98,37.86;Welkite@8.28,37.78;Nekemte@9.09,36.55;Shambu@9.57,37.1
+ch|ET|oro|1575-1599|Bishoftu@8.75,38.98;Butajira@8.12,38.37;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
 ch|ET|x|1575-1585|Nekemte@9.09,36.55;Shambu@9.57,37.1
-ch|ET|oro|1586-1599|Nekemte@9.09,36.55;Shambu@9.57,37.1
 ch|ET|enn|1575-1599|Jimma@7.67,36.83
 ch|ET|x|1575-1599|Bedele@8.45,36.35;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
 ch|ET|har|1575-1599|Harar@9.31,42.12;Dire Dawa@9.6,41.86

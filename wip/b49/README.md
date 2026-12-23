@@ -22,6 +22,7 @@ Mudou só uma cidade ou uma zona? `GUARDADO=1 ./refaz.sh`. Mudou uma ficha? `eme
 | `emenda49.py` | junta com o bloco 1600–2026, corrige os anos seguintes e marca as linhas soltas |
 | `indigenas.sh`, `indigenas49.py`, `postos49.txt` | depois da emenda: terras de povos indígenas que os governos só reivindicavam, de 1600 a 1879 (América do Norte, Brasil, Austrália), e os postos e povoados no meio delas; escreve também `indig.pkl`, para o bloco seguinte |
 | `finaliza.py`, `faz.sh` | simplificam as linhas, escrevem as fichas e o arquivo do app, e rodam as provas |
+| `provas.py` | roda todas as provas de cidades numa passada só (lê as formas uma vez) |
 | `cidades49.py` | prova: quem governa em cidades e anos de resposta conhecida |
 | `licencas49.py` | licença de cada forma do OpenHistoricalMap usada |
 | `mapa31.py`, `vista49.py` | folhas em imagem para conferir a olho |

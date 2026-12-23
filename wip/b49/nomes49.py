@@ -90,7 +90,7 @@ corta(T,'JPN',None,NADA,['Ezo (ainus; domínio Matsumae no sul)'])
 SAA='Sultanato Saadiano (Marrocos)'; ARZ='Arzila (Espanha)'; corta('1577-1588','MAR',None,'Arzila (Portugal)',[ARZ]); corta('1575-1576 1589-1599','MAR',None,SAA,[ARZ])
 TUA='Tuat e Gourara (ocupação marroquina)'; corta('1575-1587','DZA',None,'Tuat, Gourara e Tidikelt (oásis independentes)',[TUA])
 # --- Américas: antes de Paraíba (1585), Sergipe (1590), Natal (dezembro de 1599), Trinidad (1592) e Novo México (1598) vale o mapa do app
-EBR_='Estado do Brasil (Portugal)'; corta('1575-1598','BRA',adm('BRA','Rio Grande do Norte').buffer(.01),NADA,[EBR_]); corta('1575-1584','BRA',adm('BRA','Paraíba').buffer(.01),NADA,[EBR_]); corta('1575-1589','BRA',adm('BRA','Sergipe').buffer(.01),NADA,[EBR_])
+corta(T,'VGB',None,NADA,['Tortola (Holanda)']); EBR_='Estado do Brasil (Portugal)'; corta('1575-1598','BRA',adm('BRA','Rio Grande do Norte').buffer(.01),NADA,[EBR_]); corta('1575-1584','BRA',adm('BRA','Paraíba').buffer(.01),NADA,[EBR_]); corta('1575-1589','BRA',adm('BRA','Sergipe').buffer(.01),NADA,[EBR_])
 corta('1575-1591','TTO',None,NADA,['Trinidad (Espanha)']); NVE='Vice-Reino da Nova Espanha (Espanha)'; corta('1575-1597','USA',None,NADA,[NVE])
 exec(open('africa49.py').read())
 for y in ANOS:

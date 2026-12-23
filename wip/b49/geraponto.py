@@ -148,6 +148,7 @@ tudo('ac','lun','1575-1599 x'); tudo('ac','kub','1575-1599 x')
 # Rio da Prata: Santa Fé (1573) e Buenos Aires (junho de 1580)
 # Oeste da Etiópia: os boranas (oromos) tomaram a região do Gibe entre 1578 e 1586; Ennarea resistiu até cerca de 1710
 muda('ch','1575-1585 x: Nekemte;Shambu')
+muda('ch','1575-1585 eth: Adis Abeba;Ambo;Welkite')   # Xoa: só incursões até 1574; perdida no tempo da luba Birmajé (1578-1586)
 muda('ch','1575-1599 x: Gimbi;Dembidolo;Gore;Bedele')
 muda('ch','1575-1599 enn: Jimma')
 linha('ch','ET','enn 1575-1599: Limmu Genet@8.08,36.95;Atnago@8.25,36.9')

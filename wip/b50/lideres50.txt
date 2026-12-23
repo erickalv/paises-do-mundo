@@ -1,10 +1,10 @@
 # nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
 Reino da Hungria Oriental (vassalo otomano)|1550|1550|João Sigismundo Zápolya|Rei eleito|John Sigismund Zápolya
 Reino da Hungria Oriental (vassalo otomano)|1556|1569|João Sigismundo Zápolya|Rei eleito|John Sigismund Zápolya
-Livônia (Ordem Teutônica)|1551|1556|Heinrich von Galen|Mestre|Heinrich von Galen
-Livônia (Ordem Teutônica)|1557|1558|Wilhelm von Fürstenberg|Mestre|Johann Wilhelm von Fürstenberg
+Livônia (Ordem Teutônica)|1551|1556|Heinrich von Galen|Mestre|Livonian Order
+Livônia (Ordem Teutônica)|1557|1558|Wilhelm von Fürstenberg|Mestre|Livonian Order
 Livônia (Ordem Teutônica)|1559|1560|Gotthard Kettler|Mestre|Gotthard Kettler
-Arcebispado de Riga|1550|1561|Guilherme de Brandemburgo|Arcebispo|William, Archbishop of Riga
+Arcebispado de Riga|1550|1561|Guilherme de Brandemburgo|Arcebispo|Wilhelm von Brandenburg
 Ducado de Florença|1550|1568|Cosme I de Médici|Duque|Cosimo I de' Medici, Grand Duke of Tuscany
 Landgraviato de Hesse|1550|1566|Filipe I|Landgrave|Philip I, Landgrave of Hesse
 Margraviato de Brandemburgo-Küstrin|1550|1570|João|Margrave|John, Margrave of Brandenburg-Küstrin
@@ -54,3 +54,5 @@ Clã Ōtomo|1550|1574|Ōtomo Sōrin|Daimiô|Ōtomo Sōrin
 Clã Ryūzōji|1550|1574|Ryūzōji Takanobu|Daimiô|Ryūzōji Takanobu
 Clã Chōsokabe|1563|1574|Chōsokabe Motochika|Daimiô|Chōsokabe Motochika
 Clã Miyoshi|1550|1563|Miyoshi Nagayoshi|Daimiô|Miyoshi Nagayoshi
+Reino de Kotte (aliado dos portugueses)|1551|1564|Dharmapala|Rei|Dharmapala of Kotte
+Sultanato de Demak|1550|1567|Arya Penangsang|Sultão|Arya Penangsang

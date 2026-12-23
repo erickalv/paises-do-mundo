@@ -25,7 +25,7 @@ Segunda parte do bloco 3.10 (1550–1599). Aqui cabem o fim da Confederação da
 - **Saboia e Piemonte** com a França até 1558. Depois de Cateau-Cambrésis, cinco praças do Piemonte até 1562 e Pinerolo, Savigliano e Perosa até dezembro de 1574.
 - **Siena** até abril de 1555, com ocupação espanhola até 1556 e florentina desde julho de 1557. O governo exilado em **Montalcino** até 1559. **Piacenza** espanhola até 1555. **Córsega** francesa, cidade por cidade, de 1553 a 1558.
 - **Chipre** veneziano até 1569, com Famagusta em 1570; **Quios** genovesa e **Naxos** até 1565; **Antivari e Dulcigno** venezianas até 1570.
-- **Hungria:** cada praça pela data da queda (Timișoara e Szolnok em 1552, Fiľakovo em 1554, Szigetvár e Gyula em 1566). A **Transilvânia** com Fernando de Habsburgo de 1551 a 1555.
+- **Hungria:** cada praça pela data da queda (Timișoara e Szolnok em 1552, Fiľakovo em 1554, Szigetvár e Gyula em 1566). **Košice** do partido de Isabel e João Sigismundo até Fernando a retomar em 1551 (tomada por Zápolya em 1536). A **Transilvânia** com Fernando de Habsburgo de 1551 a 1555.
 
 ## África do Norte e Oriente Médio
 - **Túnis** com os haféssidas até 1568, otomana de 1569 a 1572, haféssida outra vez em 1573 e otomana desde 1574. **La Goleta** espanhola até 1573, **Mahdia** espanhola de 1550 a 1553, **Bugia** até 1554, **Trípoli** dos Cavaleiros de São João em 1550.
@@ -44,4 +44,5 @@ Segunda parte do bloco 3.10 (1550–1599). Aqui cabem o fim da Confederação da
 ## Américas
 - **Rio de Janeiro** sem dono até 1564, com a **França Antártica** de 1555 a 1559. **Flórida** espanhola desde 1565, com o **Forte Caroline** francês em 1564.
 - **Vilcabamba** inca até 1571. **Araucanía** cidade por cidade.
+- **Oromos:** o artigo [Oromo expansion](https://en.wikipedia.org/wiki/Oromo_expansion) diz que só no tempo da luba Meslé (1554–1562) os ataques viraram ocupação. Bale e Dawaro aparecem com eles desde 1562, Fatagar e Wej desde 1572 (fins dos intervalos); antes disso, Etiópia.
 - **Oeste da Etiópia:** os boranas (oromos) só tomaram a região do Gibe entre 1578 e 1586; até lá, sem dono, com o reino de **Ennarea** em Jimma e Limmu.

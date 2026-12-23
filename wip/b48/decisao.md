@@ -42,10 +42,12 @@
 - **Bengala:** os Baro-Bhuyan tinham o leste. Daca mogol desde 1610, Jessore e Sylhet desde 1612, Bhulua (Noakhali) desde 1613. **Koch Hajo** até 1612. **Tripura** reino em todo o período.
 - **Birmânia:** repartida depois do saque de Pegu, em dezembro de 1599. Ava reúne Prome em 1608, Taungu em 1610 e Sirião em 1613. Pathein e o delta mudaram de mão sem data certa: ficam com quem tinha Pegu.
 - **Java:** Lumajang e Malang de Mataram desde 1614, Lasem 1616, Pasuruan 1617. **Cirebon** independente até 1616: o quadro da Wikipedia põe a vassalagem em 1613 e o texto por volta de 1617. O **Priangan** era de Sumedang Larang.
+- **Celebes:** Soppeng cai diante de Gowa em 1609, Wajo em 1610 e Bone em 1611; antes disso eram reinos próprios. Gowa só é sultanato desde setembro de 1605.
+- **Títulos corrigidos também no que já estava publicado:** Jambi é reino até 1614, Palembang até 1658, Sambas até 1674, Bulungan até 1730 e Mempawah até 1739. Os topasses só dominam o oeste de Timor desde o fim da década de 1650: antes, "Reinos de Timor".
 - **Amboina e Tidore** portuguesas até 1604; **Ternate** espanhola desde 1606. **Phú Yên** do Champa até 1610.
 
 ## China e Japão
-- **Jurchéns:** Hada até 1600, Hoifa até 1606, Ula até 1612; os yehe seguem até 1618. O **Jin Posterior** é de 1616.
+- **Jurchéns:** Hada até 1600, Hoifa até 1606, Ula até 1612; os yehe seguem até 1618. O **Jin Posterior** é de 1616. **Fushun** é dos Ming até 1617: Nurhaci só a toma em maio de 1618.
 - **Japão:** o xogunato Tokugawa é de fevereiro de 1603. O castelo de Osaka dos Toyotomi (até 1615) não aparece à parte: era um senhorio, não um governo rival.
 
 ## África
@@ -54,7 +56,8 @@
 
 ## Américas e Sibéria
 - **Chile:** Villarrica até 1601 e Osorno até 1602; as outras cidades ao sul do Biobío já tinham caído em 1599 e 1600.
-- **Port-Royal** em 1605 e 1606 e de novo desde 1610; **Quebec** desde 1608; **Jamestown** desde 1607; **Terra Nova** inglesa desde 1610; **Bermudas** desde 1612. Popham (1607) durou um só inverno e não aparece.
+- **Tortola** holandesa só desde 1615, ano em que o povoado de Joost van Dyk aparece nos registros espanhóis.
+- **Port-Royal** em 1605 e 1606 e de novo desde 1610; **Quebec** desde 1608; **Jamestown** desde 1607; **Terra Nova** inglesa desde 1610; **Bermudas** desde 1612. Popham (1607) durou um só inverno e não aparece. De 1600 a 1606 a costa entre a Virgínia e o Maine é dos seus povos (algonquinos do litoral, lenapes, susquehannocks): o mapa do app deixava trechos sem nome.
 - **São Luís** francesa de 1612 a 1614; **Belém** desde janeiro de 1616. **Essequibo** holandesa desde 1616. **Santo Domingo:** a ilha inteira espanhola até as despovoações de 1605 e 1606.
 - **Sibéria russa:** Mangazeya desde 1601, Ketsk 1602, Tomsk 1604, Turukhansk 1607.
 - **Reino de Ennarea** (oeste da Etiópia): faltava em tudo o que já foi publicado. O [artigo](https://en.wikipedia.org/wiki/Ennarea) dá o reino como tributário da Etiópia até a conquista oromo de cerca de 1710; aparece até 1709 na região de Jimma e Limmu, com linha solta.
