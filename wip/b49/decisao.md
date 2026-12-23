@@ -57,3 +57,10 @@ Primeira parte do bloco 3.10 (1550–1599). Aqui cabem a revolta dos Países Bai
 - **Santa Elena** espanhola em 1575 e de 1577 a 1586. **Roanoke** em 31/dez de 1585 e 1587 (abandonada em 1586; achada vazia em 1590).
 - **Buenos Aires** desde 1580. **Novo México** desde 1598. **Trindade** desde 1592.
 - **Chile:** as cidades ao sul do Biobío caem em 1599.
+
+## Correções tardias
+
+- **Oeste da Etiópia**: o artigo [Ennarea](https://en.wikipedia.org/wiki/Ennarea) diz que os boranas tomaram a região do Gibe entre 1578 e 1586 e que o reino resistiu até cerca de 1710. Nekemte e Shambu só aparecem com os oromos desde 1586 (fim do intervalo); mais a oeste, sem dono até 1599. Ennarea aparece até 1709.
+- **Iêmen**: depois da trégua de 1570, os filhos de al-Mutahhar ficaram com as fortalezas do norte até a conquista de Hasan Paxá; ficam separadas até 1584.
+- **Várpalota** húngara até a queda de outubro de 1593.
+- **Estepe ao sul do Oka**: o OpenHistoricalMap já dá a estepe à Rússia desde 1556, mas os fortes são posteriores (Samara e Voronezh 1586, Saratov cerca de 1590, Yelets 1591, Belgorod e Kursk 1596). Sem outra linha publicada, fica a do OpenHistoricalMap; é uma linha incerta.

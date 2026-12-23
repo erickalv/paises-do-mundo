@@ -1,0 +1,123 @@
+Tartu 26.72 58.38|1550 Bispado de Dor;1557 Bispado de Dor;1558 Livônia (ocup;1574 Livônia (ocup
+Cēsis 25.27 57.31|1550 Livônia (Ordem;1560 Livônia (Ordem;1561 Grão-Ducado da Lit;1568 Grão-Ducado da Lit;1569 República das Duas
+Riga 24.11 56.95|1550 Livônia (Ordem/Arcebispado de Riga;1561 Cidade Livre de Riga;1574 Cidade Livre de Riga
+Tallinn 24.75 59.44|1550 Livônia (Ordem;1560 Livônia (Ordem;1561 Suécia;1574 Suécia
+Narva 28.19 59.38|1557 Livônia (Ordem;1558 Livônia (ocup;1574 Livônia (ocup
+Kuressaare 22.49 58.25|1550 Bispado de Ösel;1559 Bispado de Ösel;1560 Dinamarca;1574 Dinamarca
+Haapsalu 23.54 58.94|1559 Bispado de Ösel;1560 Dinamarca;1563 Suécia
+Jelgava 23.72 56.65|1550 Livônia (Ordem;1560 Livônia (Ordem;1561 Ducado da Curl
+Vilnius 25.28 54.69|1550 Grão-Ducado da Lit;1568 Grão-Ducado da Lit;1569 República das Duas
+Kiev 30.52 50.45|1550 Grão-Ducado da Lit;1568 Grão-Ducado da Lit;1569 República das Duas
+Cracóvia 19.94 50.06|1550 Reino da Pol;1568 Reino da Pol;1569 República das Duas
+Lviv 24.03 49.84|1550 Reino da Pol;1569 República das Duas
+Polotsk 28.79 55.49|1550 Grão-Ducado da Lit;1562 Grão-Ducado da Lit;1563 Czarado;1574 Czarado
+Smolensk 32.05 54.78|1550 Czarado;1574 Czarado
+Kazan 49.12 55.79|1550 Canato de Caz;1551 Canato de Caz;1552 Czarado
+Astracã 48.04 46.35|1550 Canato de Astrac;1555 Canato de Astrac;1556 Czarado
+Ufa 55.97 54.74|1550 Bashk;1556 Bashk;1557 Czarado
+Dithmarschen_Heide 9.1 54.2|1550 República de Dith;1558 República de Dith;1559 *
+Küstrin 14.65 52.58|1550 Margraviato de Brandemburgo-K;1570 Margraviato de Brandemburgo-K;1571 *
+Kassel 9.48 51.31|1550 Landgraviato de Hesse;1566 Landgraviato de Hesse;1567 Landgraviato de Hesse-Kassel
+Marburgo 8.77 50.8|1566 Landgraviato de Hesse;1567 Landgraviato de Hesse-Mar
+Weimar 11.33 50.98|1550 Ducado da Sax;1571 Ducado da Sax;1572 Ducado de Saxe-W
+Kulmbach 11.45 50.11|1550 Margraviato de Brandemburgo-Kulm;1556 Margraviato de Brandemburgo-Kulm;1557 Margraviato de Brandemburgo-Ans
+Jever 7.9 53.57|1550 Senhorio de Jever;1574 Senhorio de Jever
+Schwerin 11.41 53.63|1550 Ducado de Mecklemburgo;1554 Ducado de Mecklemburgo;1555 Ducado de Mecklemburgo-S
+Metz 6.18 49.12|1550 Bispados de Metz;1551 Bispados de Metz;1552 Reino da Fra
+Verdun 5.39 49.16|1551 Bispados de Metz;1552 Reino da Fra
+Calais 1.86 50.95|1550 Pale de Cal;1557 Pale de Cal;1558 Reino da Fra
+Saint-Quentin 3.29 49.85|1556 Reino da Fra;1557 Saint-Quentin;1558 Saint-Quentin;1559 Reino da Fra
+Le_Havre 0.13 49.49|1561 Reino da Fra;1562 Le Havre;1563 Reino da Fra
+Thionville 6.17 49.36|1557 Países Baixos Esp;1558 Thionville;1559 Países Baixos Esp
+Bruxelas 4.35 50.85|1550 Países Baixos dos Hab;1554 Países Baixos dos Hab;1555 Países Baixos Esp;1574 Países Baixos Esp
+Leiden 4.49 52.16|1571 Países Baixos Esp;1572 Holanda e Zel;1574 Holanda e Zel
+Haarlem 4.64 52.38|1571 Países Baixos Esp;1572 Holanda e Zel;1573 Países Baixos Esp
+Middelburg 3.61 51.5|1573 Países Baixos Esp;1574 Holanda e Zel
+Chambéry 5.92 45.57|1550 Saboia (ocup;1558 Saboia (ocup;1559 Ducado de Sab
+Turim 7.69 45.07|1550 Piemonte (ocup;1561 Piemonte (ocup;1562 Ducado de Sab
+Pinerolo 7.33 44.88|1550 Piemonte (ocup;1573 Piemonte (ocup;1574 Ducado de Sab
+Gex 6.06 46.33|1550 Antiga Conf;1566 Antiga Conf;1567 Ducado de Sab
+Thonon 6.48 46.37|1550 Antiga Conf;1566 Antiga Conf;1567 Ducado de Sab
+Siena 11.33 43.32|1550 República de Siena;1554 República de Siena;1555 Siena (ocup;1556 Siena (ocup;1557 Ducado de Flo
+Montalcino 11.49 43.06|1550 República de Siena;1558 República de Siena;1559 Ducado de Flo
+Florença 11.26 43.77|1550 Ducado de Flo;1568 Ducado de Flo;1569 Grão-Ducado da Tos
+Piacenza 9.69 45.05|1550 Piacenza (ocup;1555 Piacenza (ocup;1556 Ducado de Parma
+Bastia 9.45 42.7|1552 República de Gên;1559 República de Gên
+Ajaccio 8.74 41.93|1552 República de Gên;1553 Córsega (ocup;1558 Córsega (ocup;1559 República de Gên
+Nicósia 33.36 35.17|1550 Reino de Chipre;1569 Reino de Chipre;1570 Império Otomano
+Famagusta 33.94 35.12|1569 Reino de Chipre;1570 Reino de Chipre;1571 Império Otomano
+Quios 26.1 38.37|1550 Quios;1565 Quios;1566 Império Otomano
+Naxos 25.45 37.07|1550 Ducado de Naxos;1565 Ducado de Naxos;1566 Império Otomano
+Ulcinj 19.21 41.93|1550 República de Ven;1570 República de Ven;1571 Império Otomano
+Buda 19.04 47.5|1550 Império Otomano;1574 Império Otomano
+Bratislava 17.11 48.15|1550 Monarquia de Hab;1574 Monarquia de Hab
+Timișoara 21.23 45.75|1551 Transilvânia (gov/Monarquia de Hab;1552 Império Otomano;1574 Império Otomano
+Szigetvár 17.8 46.05|1550 Monarquia de Hab;1565 Monarquia de Hab;1566 Império Otomano
+Gyula 21.28 46.65|1565 Monarquia de Hab;1566 Império Otomano
+Cluj 23.6 46.77|1550 Reino da Hungria O;1551 Transilvânia (gov;1555 Transilvânia (gov;1556 Reino da Hungria O;1569 Reino da Hungria O;1570 Principado da Trans
+Gotemburgo_Älvsborg 11.9 57.69|1562 Suécia;1563 Älvsborg;1570 Älvsborg;1571 Suécia
+Varberg 12.25 57.11|1564 Dinamarca;1565 Varberg;1568 Varberg;1569 Dinamarca
+Lisboa -9.14 38.71|1550 Reino de Portugal;1574 Reino de Portugal
+Saná 44.2 15.35|1550 Império Otomano;1566 Império Otomano;1567 Imamato zaid;1568 Imamato zaid;1569 Império Otomano
+Zabid 43.32 14.2|1550 Império Otomano;1568 Império Otomano;1574 Império Otomano
+Massawa 39.45 15.61|1556 Império Etíope/Etiópia;1557 Império Otomano
+Bagdá 44.37 33.31|1550 Império Otomano;1574 Império Otomano
+Tabriz 46.29 38.08|1550 Pérsia;1574 Pérsia
+Tbilisi 44.8 41.72|1550 Reinos de Kartli e Kakheti;1554 Reinos de Kartli e Kakheti;1555 Reinos de Kartli e Kakheti (vassalos da P
+Shaki 47.17 41.2|1550 Canato de Shaki;1551 Pérsia
+Kandahar 65.7 31.62|1550 Cabul e Kan;1554 Cabul e Kan;1555 Império Mogol;1557 Império Mogol;1558 Pérsia
+Cabul 69.17 34.53|1550 Cabul e Kan;1554 Cabul e Kan;1555 Império Mogol;1560 Império Mogol;1561 Reino de Cabul
+Délhi 77.21 28.65|1550 Império Suri;1554 Império Suri;1555 Império Mogol;1574 Império Mogol
+Lahore 74.34 31.55|1550 Império Suri;1555 Império Mogol
+Mandu 75.4 22.36|1554 Império Suri;1555 Sultanato de Malwa;1561 Sultanato de Malwa;1562 Império Mogol
+Ahmedabad 72.58 23.02|1550 Sultanato de Guz;1571 Sultanato de Guz;1573 Império Mogol
+Patna 85.14 25.6|1550 Império Suri;1557 Bihar;1563 Bihar;1573 Sultanato de Bengala;1574 Império Mogol
+Dhaka 90.41 23.81|1550 Império Suri;1564 Sultanato de Bengala (dinastia K;1574 Sultanato de Bengala (dinastia K
+Cuttack 85.88 20.46|1550 Reino de Orissa;1567 Reino de Orissa;1568 Sultanato de Bengala;1574 Sultanato de Bengala
+Hampi 76.46 15.33|1550 Império de Vij;1564 Império de Vij
+Madurai 78.12 9.93|1550 Império de Vij;1564 Império de Vij;1565 Reino de Madurai
+Goa 73.83 15.5|1550 Estado da Índia/Goa;1574 Estado da Índia/Goa
+Damão 72.83 20.41|1558 Sultanato de Guz;1559 Damão;1574 Damão
+Colombo 79.86 6.93|1550 Reino de Kotte/Ceilão;1574 Reino de Kotte/Ceilão/Colombo
+Kotte 79.9 6.89|1550 Reino de Kotte
+Jaffna 80.02 9.67|1550 Reino de Jaffna;1574 Reino de Jaffna
+Ava 95.98 21.86|1550 Ava (Conf;1554 Ava (Conf;1555 Reino de Toungoo;1574 Reino de Toungoo
+Bago 96.48 17.34|1550 Reino mon;1551 Reino mon;1552 Reino de Toungoo
+Mrauk-U 93.19 20.59|1550 Reino de Mrauk;1574 Reino de Mrauk
+Chiang_Mai 98.98 18.79|1550 Reino de Lan Na;1557 Reino de Lan Na;1558 Lan Na;1574 Lan Na
+Ayutthaya 100.57 14.35|1550 Reino de Ayutthaya (Sião);1563 Reino de Ayutthaya (Sião);1564 Reino de Ayutthaya (vas;1568 Reino de Ayutthaya (Sião);1569 Reino de Ayutthaya (vas
+Vientiane 102.6 17.97|1550 Reino de Lan Xang;1564 Reino de Lan Xang;1565 Reino de Lan Xang (vas;1572 Reino de Lan Xang;1574 Reino de Lan Xang (vas
+Malaca 102.25 2.19|1550 Malaca;1574 Malaca
+Demak 110.64 -6.89|1550 Sultanato de Dem;1567 Sultanato de Dem;1568 Sultanato de Paj
+Banten 106.15 -6.12|1551 Sultanato de Cir/Reino da Sunda;1552 Sultanato de Ban;1574 Sultanato de Ban
+Ambon 128.18 -3.7|1568 *;1569 Amboina;1574 Amboina
+Cebu 123.89 10.32|1564 *;1565 Filipinas (Esp;1574 Filipinas (Esp
+Manila 120.98 14.6|1570 *;1571 Filipinas (Esp;1574 Filipinas (Esp
+Macau 113.55 22.19|1556 Dinastia Ming;1557 Macau;1574 Macau
+Pequim 116.4 39.9|1550 Dinastia Ming;1574 Dinastia Ming
+Kyoto 135.77 35.01|1550 Clã Miy/Outros;1567 Clã Miy/Outros;1568 Domínio de Oda
+Yamaguchi 131.47 34.18|1550 Clã Ōuchi;1556 Clã Ōuchi;1557 Clã Mōri;1574 Clã Mōri
+Nagoya 136.9 35.18|1550 Clã Oda;1567 Clã Oda;1568 Domínio de Oda
+Gifu 136.76 35.42|1550 Clã Saitō;1566 Clã Saitō;1567 Clã Oda;1574 Domínio de Oda
+Fukui 136.22 36.06|1550 Clã Asa;1572 Clã Asa
+Shizuoka 138.38 34.98|1550 Clã Ima;1567 Clã Ima;1574 Clã Tak
+Matsue 133.05 35.47|1550 Clã Ama;1565 Clã Ama;1566 Clã Mōri
+Argel 3.06 36.77|1550 Regência de Arg;1574 Regência de Arg
+Bejaia 5.07 36.75|1550 Bugia;1554 Bugia;1555 Regência de Arg/Reino
+Orã -0.64 35.7|1550 Orã;1574 Orã
+Tlemcen -1.32 34.88|1550 Sultanato Saad;1551 Reino Zian;1553 Reino Zian;1554 Regência de Arg
+Túnis 10.18 36.8|1550 Reino Haf;1568 Reino Haf;1569 Tunísia (ocup;1572 Tunísia (ocup;1573 Reino Haf;1574 *
+La_Goleta 10.305 36.818|1550 La Goleta;1573 La Goleta;1574 *
+Trípoli 13.18 32.89|1550 Trípoli (Cav;1551 *;1574 *
+Fez -5.0 34.03|1550 Sultanato Saad;1574 Sultanato Saad
+Mombaça 39.67 -4.05|1550 Sultanato de Mom;1574 Sultanato de Mom
+Harar 42.12 9.31|1550 *;1574 *
+Gao -0.04 16.27|1550 Império Songai;1574 Império Songai
+Cusco -71.98 -13.52|1550 Vice-Reino do Peru;1574 Vice-Reino do Peru
+Vilcabamba -73.2 -12.9|1550 Reino Inca;1571 Reino Inca;1572 Vice-Reino do Peru
+Cidade_do_México -99.13 19.43|1550 Vice-Reino da Nova;1574 Vice-Reino da Nova
+St_Augustine -81.31 29.89|1564 *;1565 Flórida (Esp;1574 Flórida (Esp
+Fort_Caroline -81.5 30.38|1563 *;1564 Forte Car;1565 Flórida (Esp
+Rio_de_Janeiro -43.2 -22.9|1554 *;1555 França Ant;1559 França Ant;1560 *;1565 Estado do Bra
+Salvador -38.5 -12.97|1550 Estado do Bra;1574 Estado do Bra
+Temuco -72.6 -38.74|1550 Wallmapu;1574 Wallmapu

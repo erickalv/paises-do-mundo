@@ -134,7 +134,7 @@ E={k:dict(v) for k,v in E.items()}; de31={v['nomes'][-1][2]:k for k,v in E.items
 # ---- territórios que tinham outro nome ou outro título no começo (um território, vários nomes)
 def antes(n,ult,nm,t):
     '''até o ano ult (31/dez) o território n se chama nm, com forma de Estado t'''
-    v=E[de31[n]]; assert len(v['nomes'])==1 and v['nomes'][0][2]==n,(n,v['nomes']); v['nomes']=[[-9999,ult,nm],[ult+1,9999,n]]; forma_(n,ult,t)
+    v=next(v for k,v in E.items() if k[:2]=='c-' and v['nomes'][0][2]==n); a0,b0,x0=v['nomes'][0]; assert ult<b0,(n,v['nomes']); v['nomes'][:1]=[[-9999,ult,nm],[ult+1,b0,n]]; forma_(v['nomes'][-1][2],ult,t)   # n: o nome mais antigo que ele já tem
 def forma_(n,ult,t):
     v=E[de31[n]]; q=[]
     for a,b,x in v['t']:

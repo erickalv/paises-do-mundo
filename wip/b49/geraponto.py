@@ -146,6 +146,16 @@ muda('ac',"""1575 kgo: Luanda
 # Congo de antes dos reinos mais novos: Lunda e Kuba só no século XVII
 tudo('ac','lun','1575-1599 x'); tudo('ac','kub','1575-1599 x')
 # Rio da Prata: Santa Fé (1573) e Buenos Aires (junho de 1580)
+# Oeste da Etiópia: os boranas (oromos) tomaram a região do Gibe entre 1578 e 1586; Ennarea resistiu até cerca de 1710
+muda('ch','1575-1585 x: Nekemte;Shambu')
+muda('ch','1575-1599 x: Gimbi;Dembidolo;Gore;Bedele')
+muda('ch','1575-1599 enn: Jimma')
+linha('ch','ET','enn 1575-1599: Limmu Genet@8.08,36.95;Atnago@8.25,36.9')
+muda('hung','1575-1592 a: Várpalota')
+# Iêmen: os filhos de al-Mutahhar nas fortalezas do norte até a conquista de Hasan Paxá (1583-1585)
+linha('iem','YEM,SAU',"""z 1575-1582, o 1583-1599: Saada@16.94,43.76
+z 1575-1584, o 1585-1599: Amran@15.66,43.94;Hajjah@15.69,43.6;Thula@15.57,43.9;Khamir@15.99,43.95
+o 1575-1599: Kawkaban@15.5,43.88;Sanaa@15.35,44.2;Dhamar@14.54,44.4;Rada@14.41,44.84;Manakhah@15.07,43.74;Zabid@14.2,43.32;Hodeidah@14.8,42.95;Bayt al-Faqih@14.52,43.32;Luhayyah@15.7,42.7;Harad@16.4,43.06;Jizan@16.89,42.55;Marib@15.46,45.32""")
 muda('puel','1575-1579 p: Buenos Aires')
 muda('puel','1575-1593 p: San Luis')
 # Golfo Pérsico, Sudão e Chifre: sem mudança de cidade

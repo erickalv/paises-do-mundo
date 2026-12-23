@@ -112,7 +112,8 @@ sul|ZA|tsw|1600-1617|Kuruman@-27.46,23.43;Taung@-27.53,24.78;Ganyesa@-26.6,24.17
 sul|ZA|x|1600-1617|Van Zylsrus@-26.88,22.05;Askham@-26.98,20.78;Hotazel@-27.2,22.96
 ch|ET|eth|1600-1617|Adigrat@14.28,39.46;Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Chagni@10.95,36.5
 ch|ET|xoa|1600-1617|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
-ch|ET|oro|1600-1617|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78;Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|oro|1600-1617|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78;Nekemte@9.09,36.55;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|enn|1600-1617|Jimma@7.67,36.83
 ch|ET|har|1600-1617|Harar@9.31,42.12;Dire Dawa@9.6,41.86
 ch|ET|cla|1600-1617|Jijiga@9.35,42.8;Kebri Dehar@6.74,44.28;Gode@5.95,43.55;Degehabur@8.22,43.56;Werder@6.97,45.34;Dolo@4.17,42.06;Imi@6.46,42.14;Fik@8.13,42.3;Geladi@6.97,46.42
 ch|ET|sid|1600-1617|Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31;Sodo@6.86,37.76;Arba Minch@6.04,37.55;Jinka@5.78,36.57;Maji@6.2,35.58;Konso@5.34,37.44;Sawla@6.3,36.88;Omorate@4.8,36.05
@@ -415,3 +416,4 @@ sib|RU|r|1602-1617|Bely Yar@58.45,85.0
 sib|RU|n|1600-1603|Tomsk@56.5,84.97
 sib|RU|r|1604-1617|Tomsk@56.5,84.97
 sib|RU|n|1600-1617|Kuznetsk@53.76,87.1;Achinsk@56.27,90.5;Novosibirsk@55.03,82.92;Mariinsk@56.21,87.75
+ch|ET|enn|1600-1617|Limmu Genet@8.08,36.95;Atnago@8.25,36.9

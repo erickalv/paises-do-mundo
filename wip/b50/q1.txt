@@ -1,0 +1,18 @@
+Wolfenbüttel|162[5-9]|1643|imperial
+Prince-Bishopric of Osnabrück|162\d|163\d|Sweden
+Prince-Bishopric of Minden|162\d|163\d
+Prince-Bishopric of Würzburg|163\d|Swed
+Prince-Bishopric of Bamberg|163\d|Swed
+Prince-Bishopric of Halberstadt|162\d|163\d
+Prince-Bishopric of Verden|162\d|163\d
+Prince-Bishopric of Hildesheim|163\d
+Princely Abbey of Fulda|163\d|Hesse
+Upper Palatinate|162\d
+Truce of Altmark|Elbing|Pillau|Memel|Marienburg|sequest
+Truce of Deulino|Dorogobuzh|Serpeysk|ceded|Vyazma
+Smolensk War|1632|Dorogobuzh|Serpeysk|Starodub|Polotsk|Nevel
+Hamelin|162\d|163\d
+Göttingen|162\d|163\d
+Regensburg|163\d
+Colmar|163\d
+Haguenau|163\d

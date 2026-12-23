@@ -116,7 +116,8 @@ muda('india',f"""1550-1554 sr: {DEL}
 1550-1571 gu: Ahmadabad;Mehsana;Palanpur
 1550-1572 gu: Baroda;Bharuch;Surat;Dahod;Rajpipla;Surendranagar;Bhavnagar
 1550-1571 gu: Rajkot;Junagadh;Jamnagar;Porbandar;Dwarka
-1550-1568 pr: Peshawar;Kohat;Charsadda;Nowshera;Mardan;Hangu;Bannu
+1550-1563 gm: Sagar;Damoh
+1550-1568 rw: Rewa;Satna;Sidhi;Shahdol
 1550-1564 vj: Nandyal;Adoni;Bellary;Koppal;Gooty;Anantapur;Dharwad;Hubli;Gadag;Gajendragad;Savantwadi Sul"""
  .replace(';Savantwadi Sul',''))
 # Ceilão: Kotte com a costa oeste até 1565; Mannar portuguesa em 1560

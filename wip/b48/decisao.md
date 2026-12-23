@@ -57,3 +57,4 @@
 - **Port-Royal** em 1605 e 1606 e de novo desde 1610; **Quebec** desde 1608; **Jamestown** desde 1607; **Terra Nova** inglesa desde 1610; **Bermudas** desde 1612. Popham (1607) durou um só inverno e não aparece.
 - **São Luís** francesa de 1612 a 1614; **Belém** desde janeiro de 1616. **Essequibo** holandesa desde 1616. **Santo Domingo:** a ilha inteira espanhola até as despovoações de 1605 e 1606.
 - **Sibéria russa:** Mangazeya desde 1601, Ketsk 1602, Tomsk 1604, Turukhansk 1607.
+- **Reino de Ennarea** (oeste da Etiópia): faltava em tudo o que já foi publicado. O [artigo](https://en.wikipedia.org/wiki/Ennarea) dá o reino como tributário da Etiópia até a conquista oromo de cerca de 1710; aparece até 1709 na região de Jimma e Limmu, com linha solta.

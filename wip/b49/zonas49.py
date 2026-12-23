@@ -78,6 +78,7 @@ cada('badk',lambda y:u(y,['Canatos uzbeques e Badakhshan',CBU],'AFG TJK').inters
 
 BKH='Emirado de Bani Khalid (Hasa e Qatif)'
 cada('hasa',lambda y:u(y,['Tribos árabes'],'SAU'),{'k':BKH,'ot':IO},P=.05,minkm2=600)
+cada('iem',lambda y:u(y,[IO],'YEM') if y<=1584 else Polygon(),{'z':'Iêmen zaidita (filhos de al-Mutahhar)'},P=.03,minkm2=150)
 # --- Índia e Nepal
 MAR='Reino Maratha'; AWA='Awadh (nababos)'; PJD='Punjab (disputado entre a Confederação Sikh e o Império Durrani)'; COLI='Estados rajaputes das colinas do Punjab'; CARN='Nababado do Carnático (Arcot)'; BG0='Nababado de Bengala'
 RJ_=RAJ0
@@ -160,7 +161,7 @@ poe('Sultanato de Mombaça','1575-1592',MPO,WP+'Mombasa',0); poe('Mombaça (Port
 cada('sul',W('NAM BWA').buffer(.004),dict(her='Hereros',nam='Namas e orlams',ova='Reinos ovambos',tsw='Reinos tswanas'),P=.05,minkm2=1500)
 poe('Reino Venda',T,f35('Reino Venda'),WP+'Venda people; Makhado',0); poe('Reino Pedi',T,f35('Reino Pedi'),WP+'Pedi people; Sekwati',0)
 # --- Chifre da África
-cada('ch',W('ETH ERI DJI SOL SOM').buffer(.004),dict(oro='Oromos',sid='Reinos sidamas, welayta e povos do Omo',kaf='Reino de Kaffa',har='Emirado de Harar',xoa='Reino de Xoa',ot=IO,cla='Clãs somalis',afa='Afares (Aussa e outros sultanatos)',maj='Sultanato dos Majeerteen',bej='Bejas (hadendoas, beni-amer e outros)',x=PN),P=.04,minkm2=150)
+cada('ch',W('ETH ERI DJI SOL SOM').buffer(.004),dict(oro='Oromos',enn='Reino de Ennarea (tributário da Etiópia)',sid='Reinos sidamas, welayta e povos do Omo',kaf='Reino de Kaffa',har='Emirado de Harar',xoa='Reino de Xoa',ot=IO,cla='Clãs somalis',afa='Afares (Aussa e outros sultanatos)',maj='Sultanato dos Majeerteen',bej='Bejas (hadendoas, beni-amer e outros)',x=PN),P=.04,minkm2=150)
 # --- Sudão
 cada('sud',W('SDN SDS').buffer(.004),dict(eg='Baixa Núbia (kashifs, Egito)',dar='Sultanato de Darfur',mb='Cordofão (musabba\'at)',ot=IO,nil=PN,fun='Sultanato Funje',mam='Dongola (mamelucos)',sha='Shaigiya',nub='Montes Nuba (Taqali e outros)',bej='Bejas (hadendoas, beni-amer e outros)'),P=.05,minkm2=800)
 # o que sobra da base debaixo das zonas leva o nome do governo daquele ano (lascas junto à fronteira)

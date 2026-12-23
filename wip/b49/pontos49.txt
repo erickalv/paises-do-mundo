@@ -124,12 +124,15 @@ sul|ZA|tsw|1575-1599|Kuruman@-27.46,23.43;Taung@-27.53,24.78;Ganyesa@-26.6,24.17
 sul|ZA|x|1575-1599|Van Zylsrus@-26.88,22.05;Askham@-26.98,20.78;Hotazel@-27.2,22.96
 ch|ET|eth|1575-1599|Adigrat@14.28,39.46;Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Chagni@10.95,36.5
 ch|ET|xoa|1575-1599|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
-ch|ET|oro|1575-1599|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78;Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|oro|1575-1599|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|x|1575-1585|Nekemte@9.09,36.55;Shambu@9.57,37.1
+ch|ET|oro|1586-1599|Nekemte@9.09,36.55;Shambu@9.57,37.1
+ch|ET|enn|1575-1599|Jimma@7.67,36.83
+ch|ET|x|1575-1599|Bedele@8.45,36.35;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
 ch|ET|har|1575-1599|Harar@9.31,42.12;Dire Dawa@9.6,41.86
 ch|ET|cla|1575-1599|Jijiga@9.35,42.8;Kebri Dehar@6.74,44.28;Gode@5.95,43.55;Degehabur@8.22,43.56;Werder@6.97,45.34;Dolo@4.17,42.06;Imi@6.46,42.14;Fik@8.13,42.3;Geladi@6.97,46.42
 ch|ET|sid|1575-1599|Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31;Sodo@6.86,37.76;Arba Minch@6.04,37.55;Jinka@5.78,36.57;Maji@6.2,35.58;Konso@5.34,37.44;Sawla@6.3,36.88;Omorate@4.8,36.05
 ch|ET|kaf|1575-1599|Bonga@7.27,36.23;Chena@7.1,35.8;Tepi@7.2,35.42
-ch|ET|x|1575-1599|Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
 ch|ET|afa|1575-1599|Asaita@11.57,41.44;Mille@11.42,40.77;Serdo@11.96,41.31;Dallol@14.24,40.3;Afdera@13.2,40.85;Gewane@10.17,40.65;Eli Daar@12.07,41.88;Bure@12.6,42.2
 ch|ER|ot|1575-1599|Massawa@15.61,39.45;Arkiko@15.54,39.45
 ch|ER|eth|1575-1599|Keren@15.78,38.45;Asmara@15.33,38.93;Mendefera@14.89,38.82;Adi Keyh@14.84,39.38;Barentu@15.11,37.59
@@ -304,7 +307,7 @@ hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1598-1599|Győr@47.68,17.63;Veszprém@47.09,17
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1594-1596|Pápa@47.33,17.47
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1597-1599|Pápa@47.33,17.47
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1593-1597|Veszprém@47.09,17.91
-hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1575-1592|Veszprém@47.09,17.91;Sisak@45.49,16.37
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1575-1592|Veszprém@47.09,17.91;Sisak@45.49,16.37;Várpalota@47.2,18.14
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1593-1593|Sisak@45.49,16.37
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1594-1599|Sisak@45.49,16.37
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1592-1594|Petrinja@45.44,16.28
@@ -313,9 +316,10 @@ hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1595-1599|Petrinja@45.44,16.28;Vác@47.78,19.1
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1575-1592|Balassagyarmat@48.08,19.3;Fiľakovo@48.27,19.82;Salgótarján@48.1,19.8;Szécsény@48.08,19.52;Lučenec Sul@48.2,19.7
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1593-1599|Balassagyarmat@48.08,19.3;Fiľakovo@48.27,19.82;Salgótarján@48.1,19.8;Szécsény@48.08,19.52;Lučenec Sul@48.2,19.7
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1575-1594|Vác@47.78,19.13;Esztergom@47.79,18.74;Štúrovo@47.8,18.72;Visegrád@47.79,18.97;Lipova@46.09,21.69;Arad@46.18,21.32;Ineu@46.43,21.84;Șiria@46.26,21.63;Sebiș@46.37,22.13
-hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1575-1599|Zemun@44.85,20.4;Sremska Mitrovica@44.97,19.61;Smederevo@44.66,20.93;Šabac@44.75,19.69;Valjevo@44.27,19.89;Lazarevac@44.38,20.26;Požarevac@44.62,21.19;Kragujevac@44.01,20.91;Kruševac@43.58,21.33;Niš@43.32,21.9;Zaječar@43.9,22.28;Negotin@44.23,22.53;Kraljevo@43.73,20.69;Pristina@42.66,21.17;Prizren@42.21,20.74;Kosovska Mitrovica@42.89,20.87;Vršac@45.12,21.3;Oravița@45.03,21.69;Bosanska Gradiška@45.14,17.25;Doboj@44.73,18.09;Tuzla@44.54,18.67;Zenica@44.2,17.91;Sarajevo@43.86,18.41;Jajce@44.34,17.27;Livno@43.83,17.0;Glamoč@44.05,16.85;Bosansko Grahovo@44.18,16.36;Duvno@43.72,17.22;Mostar@43.34,17.81;Konjic@43.65,17.96;Foča@43.51,18.77;Nevesinje@43.26,18.11;Bileća@42.87,18.43;Trebinje@42.71,18.34;Nikšić@42.77,18.95;Podgorica@42.44,19.26;Novi Pazar@43.14,20.51;Peć@42.66,20.29;Prijepolje@43.39,19.65;Vranje@42.55,21.9;Pirot@43.16,22.59;Užice@43.86,19.85;Virovitica@45.83,17.38;Szolnok@47.17,20.18;Budapest@47.5,19.04;Gyöngyös@47.78,19.93;Cegléd@47.17,19.8;Kecskemét@46.91,19.69;Szeged@46.25,20.15;Hódmezővásárhely@46.42,20.33;Szentes@46.65,20.26;Pécs@46.07,18.23;Siklós@45.85,18.3;Kaposvár@46.36,17.8;Dombóvár@46.38,18.14;Simontornya@46.75,18.55;Szekszárd@46.35,18.71;Dunaújváros@46.96,18.94;Tiszafüred@47.62,20.76;Karcag@47.32,20.93;Várpalota@47.2,18.14;Mohács@45.99,18.68;Baja@46.18,18.95;Kalocsa@46.53,18.99;Osijek@45.55,18.69;Valpovo@45.66,18.42;Našice@45.49,18.09;Novi Sad@45.25,19.84;Sombor@45.77,19.11;Subotica@46.1,19.67;Siófok Leste@46.9,18.15;Kostajnica@45.22,16.54;Požega@45.33,17.67;Pakrac@45.43,17.19;Daruvar@45.59,17.23;Slavonski Brod@45.16,18.02;Nova Gradiška@45.26,17.38;Szigetvár@46.05,17.81;Barcs@45.96,17.46;Nagyatád@46.23,17.36;Csurgó@46.25,17.1;Marcali@46.58,17.41;Lengyeltóti Oeste@46.67,17.6;Udbina@44.53,15.76;Gospić@44.55,15.37;Gračac@44.3,15.85;Korenica@44.74,15.71;Lički Osik@44.61,15.42;Prijedor@44.98,16.71;Gyula@46.64,21.28;Békéscsaba@46.68,21.09;Orosháza@46.56,20.67;Sarkad@46.74,21.38;Timișoara@45.75,21.23;Belgrado@44.8,20.47;Banja Luka@44.77,17.19;Skradin@43.82,15.92;Benkovac@44.03,15.61;Obrovac@44.2,15.68;Karin@44.13,15.62;Makarska@43.3,17.02;Omiš Leste@43.45,16.85;Drniš@43.86,16.16;Risan@42.51,18.7;Sinj@43.7,16.64;Trilj@43.62,16.72;Herceg Novi@42.45,18.54;Knin@44.04,16.2;Vrlika@43.91,16.4;Vrgorac@43.2,17.37;Metković@43.05,17.65;Imotski@43.45,17.22;Klis@43.56,16.52;Hatvan@47.67,19.68;Székesfehérvár@47.19,18.41
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1575-1599|Zemun@44.85,20.4;Sremska Mitrovica@44.97,19.61;Smederevo@44.66,20.93;Šabac@44.75,19.69;Valjevo@44.27,19.89;Lazarevac@44.38,20.26;Požarevac@44.62,21.19;Kragujevac@44.01,20.91;Kruševac@43.58,21.33;Niš@43.32,21.9;Zaječar@43.9,22.28;Negotin@44.23,22.53;Kraljevo@43.73,20.69;Pristina@42.66,21.17;Prizren@42.21,20.74;Kosovska Mitrovica@42.89,20.87;Vršac@45.12,21.3;Oravița@45.03,21.69;Bosanska Gradiška@45.14,17.25;Doboj@44.73,18.09;Tuzla@44.54,18.67;Zenica@44.2,17.91;Sarajevo@43.86,18.41;Jajce@44.34,17.27;Livno@43.83,17.0;Glamoč@44.05,16.85;Bosansko Grahovo@44.18,16.36;Duvno@43.72,17.22;Mostar@43.34,17.81;Konjic@43.65,17.96;Foča@43.51,18.77;Nevesinje@43.26,18.11;Bileća@42.87,18.43;Trebinje@42.71,18.34;Nikšić@42.77,18.95;Podgorica@42.44,19.26;Novi Pazar@43.14,20.51;Peć@42.66,20.29;Prijepolje@43.39,19.65;Vranje@42.55,21.9;Pirot@43.16,22.59;Užice@43.86,19.85;Virovitica@45.83,17.38;Szolnok@47.17,20.18;Budapest@47.5,19.04;Gyöngyös@47.78,19.93;Cegléd@47.17,19.8;Kecskemét@46.91,19.69;Szeged@46.25,20.15;Hódmezővásárhely@46.42,20.33;Szentes@46.65,20.26;Pécs@46.07,18.23;Siklós@45.85,18.3;Kaposvár@46.36,17.8;Dombóvár@46.38,18.14;Simontornya@46.75,18.55;Szekszárd@46.35,18.71;Dunaújváros@46.96,18.94;Tiszafüred@47.62,20.76;Karcag@47.32,20.93;Mohács@45.99,18.68;Baja@46.18,18.95;Kalocsa@46.53,18.99;Osijek@45.55,18.69;Valpovo@45.66,18.42;Našice@45.49,18.09;Novi Sad@45.25,19.84;Sombor@45.77,19.11;Subotica@46.1,19.67;Siófok Leste@46.9,18.15;Kostajnica@45.22,16.54;Požega@45.33,17.67;Pakrac@45.43,17.19;Daruvar@45.59,17.23;Slavonski Brod@45.16,18.02;Nova Gradiška@45.26,17.38;Szigetvár@46.05,17.81;Barcs@45.96,17.46;Nagyatád@46.23,17.36;Csurgó@46.25,17.1;Marcali@46.58,17.41;Lengyeltóti Oeste@46.67,17.6;Udbina@44.53,15.76;Gospić@44.55,15.37;Gračac@44.3,15.85;Korenica@44.74,15.71;Lički Osik@44.61,15.42;Prijedor@44.98,16.71;Gyula@46.64,21.28;Békéscsaba@46.68,21.09;Orosháza@46.56,20.67;Sarkad@46.74,21.38;Timișoara@45.75,21.23;Belgrado@44.8,20.47;Banja Luka@44.77,17.19;Skradin@43.82,15.92;Benkovac@44.03,15.61;Obrovac@44.2,15.68;Karin@44.13,15.62;Makarska@43.3,17.02;Omiš Leste@43.45,16.85;Drniš@43.86,16.16;Risan@42.51,18.7;Sinj@43.7,16.64;Trilj@43.62,16.72;Herceg Novi@42.45,18.54;Knin@44.04,16.2;Vrlika@43.91,16.4;Vrgorac@43.2,17.37;Metković@43.05,17.65;Imotski@43.45,17.22;Klis@43.56,16.52;Hatvan@47.67,19.68;Székesfehérvár@47.19,18.41
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1575-1595|Eger@47.9,20.37;Mezőkövesd@47.81,20.57
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1596-1599|Eger@47.9,20.37;Mezőkövesd@47.81,20.57
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1593-1599|Várpalota@47.2,18.14
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1592-1599|Bihać@44.81,15.87
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|a|1575-1575|Cazin@44.97,15.94
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|o|1576-1599|Cazin@44.97,15.94
@@ -408,6 +412,12 @@ birm|MM,TH|to|1575-1593|Mottama@16.53,97.6;Mawlamyine@16.49,97.63;Ye@15.25,97.85
 birm|MM,TH|si|1594-1599|Mottama@16.53,97.6;Mawlamyine@16.49,97.63;Ye@15.25,97.85;Thaton@16.92,97.37;Hpa-An@16.89,97.63
 birm|MM,TH|to|1575-1592|Dawei@14.08,98.19;Myeik@12.44,98.61;Tanintharyi@12.09,99.01
 birm|MM,TH|si|1593-1599|Dawei@14.08,98.19;Myeik@12.44,98.61;Tanintharyi@12.09,99.01
+ch|ET|enn|1575-1599|Limmu Genet@8.08,36.95;Atnago@8.25,36.9
+iem|YEM,SAU|z|1575-1582|Saada@16.94,43.76
+iem|YEM,SAU|o|1583-1599|Saada@16.94,43.76
+iem|YEM,SAU|z|1575-1584|Amran@15.66,43.94;Hajjah@15.69,43.6;Thula@15.57,43.9;Khamir@15.99,43.95
+iem|YEM,SAU|o|1585-1599|Amran@15.66,43.94;Hajjah@15.69,43.6;Thula@15.57,43.9;Khamir@15.99,43.95
+iem|YEM,SAU|o|1575-1599|Kawkaban@15.5,43.88;Sanaa@15.35,44.2;Dhamar@14.54,44.4;Rada@14.41,44.84;Manakhah@15.07,43.74;Zabid@14.2,43.32;Hodeidah@14.8,42.95;Bayt al-Faqih@14.52,43.32;Luhayyah@15.7,42.7;Harad@16.4,43.06;Jizan@16.89,42.55;Marib@15.46,45.32
 sib|RU|kc|1575-1585|Tyumen@57.15,65.53
 sib|RU|r|1586-1599|Tyumen@57.15,65.53
 sib|RU|kc|1575-1586|Tobolsk@58.2,68.25

@@ -151,6 +151,9 @@ n 1600-1617: Kuznetsk@53.76,87.1;Achinsk@56.27,90.5;Novosibirsk@55.03,82.92;Mari
 # Angola: Benguela fundada em maio de 1617; o interior de Caconda só depois
 muda('ac',"""1600-1616 x: Benguela;Lobito""")
 o=open('pontos48.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1600-1617 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
+# Ennarea, na região do Gibe, resistiu aos oromos até cerca de 1710 (vale até 1709 pela emenda)
+muda('ch','1600-1617 enn: Jimma')
+linha('ch','ET','enn 1600-1617: Limmu Genet@8.08,36.95;Atnago@8.25,36.9')
 def faixas(ys):
     ys=sorted(ys); o=[]
     for y in ys:

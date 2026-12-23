@@ -134,7 +134,7 @@ E={k:dict(v) for k,v in E.items()}; de31={v['nomes'][-1][2]:k for k,v in E.items
 # ---- territórios que tinham outro nome ou outro título no começo (um território, vários nomes)
 def antes(n,ult,nm,t):
     '''até o ano ult (31/dez) o território n se chama nm, com forma de Estado t'''
-    v=E[de31[n]]; assert len(v['nomes'])==1 and v['nomes'][0][2]==n,(n,v['nomes']); v['nomes']=[[-9999,ult,nm],[ult+1,9999,n]]; forma_(n,ult,t)
+    v=next(v for k,v in E.items() if k[:2]=='c-' and v['nomes'][0][2]==n); a0,b0,x0=v['nomes'][0]; assert ult<b0,(n,v['nomes']); v['nomes'][:1]=[[-9999,ult,nm],[ult+1,b0,n]]; forma_(v['nomes'][-1][2],ult,t)   # n: o nome mais antigo que ele já tem
 def forma_(n,ult,t):
     v=E[de31[n]]; q=[]
     for a,b,x in v['t']:
@@ -145,6 +145,8 @@ def forma_(n,ult,t):
             if q and q[-1][2]==z[2] and q[-1][1]==z[0]-1: q[-1][1]=z[1]
             else: q.append(z)
     v['t']=q
+# nomes que valiam antes de o Estado de depois existir (datas nos artigos da Wikipedia de cada ficha)
+antes('Ducado de Mirandola',1616,'Principado de Mirandola','Principado')
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):
@@ -160,6 +162,7 @@ def solta(area,de,ponto,a,b):
     p=Point(ponto); viz=[y for y in range(a,b+1) if any(not f['z'] and f['e'][:2]=='c-' and f['e']!='c-'+de and f['y0']<=y<=f['y1'] and f['g'].contains(p) for f in B)]
     if viz: assert len(viz)==b-a+1,viz; passa(area,de,ponto,a,b)
     else: muda(de,a,b,area)
+ENN='Reino de Ennarea (tributário da Etiópia)'; da(_m(ENN),ENN,B1+1,1709,'cidades (tools/formato2) + Wikipedia: Ennarea')   # resistiu aos oromos até cerca de 1710
 solta(Polygon(RP+[(-59.0,-31.8)]),PU,(-59.0,-32.6),A,B1)
 solta(Polygon([(-62.0,-31.8),(-60.7,-31.8),(-60.6,-32.5),(-60.55,-32.95),(-60.25,-33.28),(-61.0,-33.75),(-61.5,-33.75),(-62.1,-33.3)]),PU,(-60.75,-32.95),A,B1)
 solta(Polygon([(-60.25,-33.28),(-59.6,-33.65),(-59.2,-33.9),(-60.2,-34.45),(-60.9,-34.3),(-61.0,-33.75)]),PU,(-60.0,-33.75),A,B1)
