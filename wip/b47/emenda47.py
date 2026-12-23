@@ -165,7 +165,7 @@ antes('Sultanato de Palembang',1658,'Reino de Palembang','Reino'); antes('Ducado
 antes('Reino Kuba',1624,'Chefias bushongs (Kuba)','Chefaturas'); antes('Sultanato de Wadai',1634,'Reino Tunjur (Wadai)','Reino'); antes('Emirados mouros (Trarza, Brakna e Tagant)',1639,'Tribos hassanis (Trarza e Brakna)','Confederação tribal')
 antes('Principado de Hohenzollern-Hechingen',1622,'Condado de Hohenzollern-Hechingen','Condado'); antes('Principado de Hohenzollern-Sigmaringen',1622,'Condado de Hohenzollern-Sigmaringen','Condado'); antes('Principado da Frísia Oriental',1653,'Condado da Frísia Oriental','Condado')
 antes('Reino de Xoa',1681,'Xoa (senhores locais da Abissínia)','Província')   # Negasi Krestos funda a dinastia no fim do século XVII
-antes('Principados de Nassau',1651,'Condados de Nassau','Condados')
+antes('Ducado de Guastalla',1620,'Condado de Guastalla','Condado'); antes('Principados de Nassau',1651,'Condados de Nassau','Condados')
 antes('Sultanato de Johor-Riau',1674,'Sultanato de Johor','Sultanato')
 antes('Confederação Fante',1699,'Estados fantes','Chefias')
 antes('Reino Venda',1699,'Chefias vendas','Chefias')

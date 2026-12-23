@@ -1,38 +1,38 @@
 Praga 14.44 50.09|1618 Boêmia (rev;1619 Confederação Bo;1620 Monarquia;1631 Praga e nor;1632 Monarquia
 Pilsen 13.38 49.75|1618 Boêmia (rev;1619 Confederação Bo;1621 Monarquia;1631 Monarquia
 Brno 16.61 49.2|1618 Monarquia;1619 Confederação Bo;1620 Monarquia
-Breslávia 17.03 51.11|1618 *;1619 Confederação Bo;1621 Monarquia
-Bautzen 14.42 51.18|1618 *;1619 Confederação Bo;1620 Lusácias;1634 Lusácias
-Linz 14.29 48.31|1618 Monarquia;1619 *;1620 Alta Áustria (pen;1627 Alta Áustria (pen;1628 Monarquia
-Heidelberg 8.69 49.41|1618 Eleitorado do Pal;1621 Eleitorado do Pal;1622 Palatinado Renano (ocupação b;1632 *;1633 Palatinado Renano (ocupação s
-Frankenthal 8.35 49.53|1618 Eleitorado do Pal;1620 *
-Amberg 11.86 49.44|1618 Alto Palatinado;1620 Alto Palatinado;1621 Alto Palatinado (oc;1627 Alto Palatinado (oc;1628 *
+Breslávia 17.03 51.11|1618 Monarquia de Habsburgo;1619 Confederação Bo;1621 Monarquia
+Bautzen 14.42 51.18|1618 Monarquia de Habsburgo;1619 Confederação Bo;1620 Lusácias;1634 Lusácias
+Linz 14.29 48.31|1618 Monarquia;1619 Monarquia de Habsburgo;1620 Alta Áustria (pen;1627 Alta Áustria (pen;1628 Monarquia
+Heidelberg 8.69 49.41|1618 Eleitorado do Pal;1621 Eleitorado do Pal;1622 Palatinado Renano (ocupação b;1632 Palatinado Renano (ocupação bávara);1633 Palatinado Renano (ocupação s
+Frankenthal 8.35 49.53|1618 Eleitorado do Pal;1620 Eleitorado do Palatinado
+Amberg 11.86 49.44|1618 Eleitorado do Palatinado;1620 Eleitorado do Palatinado;1621 Alto Palatinado (oc;1627 Alto Palatinado (oc;1628 Eleitorado da Baviera
 Munique 11.58 48.14|1618 Ducado da Baviera;1622 Ducado da Baviera;1623 Eleitorado da Baviera;1634 Eleitorado da Baviera
 Mogúncia 8.27 50.0|1618 Eleitorado de Mog;1630 Eleitorado de Mog;1631 Mogúncia (ocupação s;1634 Mogúncia (ocupação s
 Würzburg 9.93 49.79|1618 Principado-Bispado de W;1630 Principado-Bispado de W;1631 Francônia (ocupação s;1633 Francônia (ocupação s;1634 Principado-Bispado de W
-Magdeburgo 11.63 52.13|1618 Arcebispado de Mag;1625 *;1634 *
-Wismar 11.46 53.89|1618 Ducado de Meck;1626 *;1627 Wismar (guarnição imp;1631 Wismar (guarnição imp;1632 Wismar (ocupação s
+Magdeburgo 11.63 52.13|1618 Arcebispado de Mag;1625 Arcebispado de Magdeburgo;1634 Arcebispado de Magdeburgo (ocupação suec
+Wismar 11.46 53.89|1618 Ducado de Meck;1626 Ducado de Mecklemburgo-Schwerin;1627 Ducado de Mecklemburgo (ocupação imperia;1631 Wismar (guarnição imp;1632 Wismar (ocupação s
 Güstrow 12.18 53.8|1618 Ducado de Meck;1628 Ducado de Mecklemburgo (W;1630 Ducado de Mecklemburgo (W;1631 Ducado de Mecklemburgo-G
-Stralsund 13.08 54.31|1618 Ducados da Pom;1625 Ducado da Pomerânia;1627 *;1628 Stralsund;1630 Pomerânia (ocupação s
-Szczecin 14.55 53.43|1618 Ducados da Pom;1625 Ducado da Pomerânia;1627 Ducado da Pomerânia (oc;1629 Ducado da Pomerânia (oc;1630 Pomerânia (ocupação s
+Stralsund 13.08 54.31|1618 Ducado da Pomerânia-Wolgast;1625 Ducado da Pomerânia;1627 Ducado da Pomerânia (ocupação imperial);1628 Stralsund;1630 Pomerânia (ocupação s
+Szczecin 14.55 53.43|1618 Ducado da Pomerânia-Stettin;1625 Ducado da Pomerânia;1627 Ducado da Pomerânia (oc;1629 Ducado da Pomerânia (oc;1630 Pomerânia (ocupação s
 Bremervörde 9.14 53.48|1618 Príncipe-Arc;1626 Príncipe-Arc;1627 Bremen e Verden (oc;1631 Bremen e Verden (oc;1632 Príncipe-Arc
 Aarhus 10.15 56.16|1618 Dinamarca-N;1626 Dinamarca-N;1627 Jutlândia e Hol;1628 Jutlândia e Hol;1629 Dinamarca-N
 Copenhague 12.57 55.68|1618 Dinamarca-N;1627 Dinamarca-N;1634 Dinamarca-N
-Gotemburgo 11.97 57.7|1618 *;1619 Suécia;1634 Suécia
+Gotemburgo 11.97 57.7|1618 Dinamarca-Noruega;1619 Suécia;1634 Suécia
 Visby 18.3 57.63|1618 Dinamarca-N;1634 Dinamarca-N
 Wesel 6.62 51.66|1618 Wesel;1628 Wesel;1629 Praças do Baixo;1634 Praças do Baixo
-Jülich 6.36 50.92|1618 Jülich (guarnição h;1621 Jülich (guarnição h;1622 *
+Jülich 6.36 50.92|1618 Jülich (guarnição h;1621 Jülich (guarnição h;1622 Ducado de Jülich (Palatinado-Neuburgo)
 Bois-le-Duc 5.3 51.69|1618 Países Baixos Esp;1628 Países Baixos Esp;1629 República das Sete;1634 República das Sete
-Maastricht 5.69 50.85|1618 *;1631 *;1632 República das Sete;1634 República das Sete
+Maastricht 5.69 50.85|1618 Países Baixos Espanhóis;1631 Países Baixos Espanhóis;1632 República das Sete;1634 República das Sete
 Breda_NL 4.78 51.59|1618 República das Sete;1624 República das Sete;1625 Países Baixos Esp;1634 Países Baixos Esp
 Venlo 6.17 51.37|1618 Países Baixos Esp;1631 Países Baixos Esp;1632 República das Sete;1634 República das Sete
 Nancy 6.18 48.69|1618 Ducado da Lorena;1632 Ducado da Lorena;1633 Ducado da Lorena (oc;1634 Ducado da Lorena (oc
 La_Rochelle -1.15 46.16|1618 Reino da França;1621 Praças hug;1627 Praças hug;1628 Reino da França
-Montauban 1.35 44.02|1620 *;1621 Praças hug;1622 *;1628 Praças hug;1629 Reino da França
-Mântua 10.79 45.16|1618 Ducado de M;1629 *;1630 Mântua (oc;1631 Ducado de M
-Pinerolo 7.33 44.88|1618 Ducado de Sab;1629 Ducado de Sab;1631 *
+Montauban 1.35 44.02|1620 Reino da França;1621 Praças hug;1622 Reino da França;1628 Praças hug;1629 Reino da França
+Mântua 10.79 45.16|1618 Ducado de M;1629 Ducado de Mântua;1630 Mântua (oc;1631 Ducado de M
+Pinerolo 7.33 44.88|1618 Ducado de Sab;1629 Ducado de Sab;1631 Reino da França
 Urbino 12.64 43.73|1618 Ducado de Urb;1630 Ducado de Urb;1631 Estados Papais
-Sondrio 9.87 46.17|1618 *;1620 Valtelina (oc;1622 Valtelina (oc;1623 Valtelina (guarnições p;1625 *;1634 Valtelina (gov
+Sondrio 9.87 46.17|1618 República das Três Ligas (Grisões);1620 Valtelina (oc;1622 Valtelina (oc;1623 Valtelina (guarnições p;1625 Valtelina (ocupação francesa);1634 Valtelina (gov
 Viena 16.37 48.21|1618 Monarquia;1619 Monarquia;1634 Monarquia
 Bratislava 17.11 48.15|1618 Monarquia;1619 Hungria de Gab;1620 Hungria de Gab;1621 Monarquia
 Košice 21.26 48.72|1618 Monarquia;1619 Hungria de Gab;1621 Principado da Tran;1628 Principado da Tran;1629 Monarquia;1634 Monarquia
@@ -46,23 +46,23 @@ Klaipėda 21.13 55.71|1618 Ducado da Prússia;1628 Ducado da Prússia;1629 Prús
 Gdańsk 18.65 54.35|1618 República das Du;1626 República das Du;1634 República das Du
 Königsberg 20.6 54.7|1618 Ducado da Prússia;1634 Ducado da Prússia
 Smolensk 32.05 54.78|1618 República das Du;1632 República das Du;1634 República das Du
-Dorogobuzh 33.3 54.91|1618 República das Du;1631 República das Du;1632 Czarado;1634 *
+Dorogobuzh 33.3 54.91|1618 República das Du;1631 República das Du;1632 Czarado;1634 República das Duas Nações
 Starodub 32.77 52.59|1618 República das Du;1631 República das Du;1632 Czarado;1633 Czarado;1634 República das Du
 Moscou 37.62 55.75|1618 Czarado;1634 Czarado
 Kiev 30.52 50.45|1618 República das Du;1634 República das Du
-Bagdá 44.37 33.31|1618 *;1623 *;1624 Pérsia;1634 Pérsia
-Mossul 43.13 36.34|1618 Império Oto;1623 *;1624 Pérsia;1625 Império Oto
+Bagdá 44.37 33.31|1618 Império Otomano;1623 Império Otomano;1624 Pérsia;1634 Pérsia
+Mossul 43.13 36.34|1618 Império Oto;1623 Império Otomano;1624 Pérsia;1625 Império Oto
 Erivã 44.51 40.18|1618 Pérsia;1634 Pérsia
 Ormuz 56.46 27.09|1618 Ormuz (P;1621 Ormuz (P;1622 Pérsia
-Sana 44.21 15.35|1618 *;1628 *;1629 *;1634 *
+Sana 44.21 15.35|1618 Império Otomano;1628 Império Otomano;1629 Imamato do Iêmen;1634 Imamato do Iêmen
 Kandahar 65.71 31.62|1618 Império Mog;1621 Império Mog;1622 Pérsia;1634 Pérsia
 Daulatabad 75.21 19.94|1618 Sultanato de Ahm;1632 Sultanato de Ahm;1633 Império Mog
-Pune 73.86 18.52|1618 Sultanato de Ahm;1631 Sultanato de Ahm;1632 *
+Pune 73.86 18.52|1618 Sultanato de Ahm;1631 Sultanato de Ahm;1632 Sultanato de Bijapur
 Bidar 77.52 17.91|1618 Sultanato de Bidar;1619 Sultanato de Bij;1634 Sultanato de Bij
 Hooghly 88.39 22.9|1618 Hooghly;1631 Hooghly;1632 Império Mog
 Jaffna 80.02 9.7|1618 Reino de Jaf;1619 Ceilão P;1634 Ceilão P
 Galle 80.22 6.06|1618 Ceilão P;1634 Ceilão P
-Tsaparang 79.67 31.48|1618 Reino de Guge;1629 Reino de Guge;1630 *
+Tsaparang 79.67 31.48|1618 Reino de Guge;1629 Reino de Guge;1630 Reino de Ladakh (dinastia Namgyal)
 Shigatse 88.88 29.27|1618 Tibete;1634 Tibete
 Shenyang 123.43 41.8|1618 Dinastia Ming;1620 Dinastia Ming;1621 Jin Posterior;1634 Jin Posterior
 Fushun 123.9 41.88|1618 Jin Posterior;1634 Jin Posterior
@@ -72,28 +72,28 @@ Pequim 116.4 39.9|1618 Dinastia Ming;1634 Dinastia Ming
 Tainan 120.2 23.0|1618 Povos indígenas de T/Povos aborígenes;1623 Povos indígenas de T/Povos aborígenes;1624 Formosa Hol;1634 Formosa Hol
 Keelung 121.74 25.13|1618 Povos indígenas de T/Povos aborígenes;1625 Povos indígenas de T/Povos aborígenes;1626 Formosa Esp;1634 Formosa Esp
 Surabaya 112.74 -7.26|1618 Ducado de Sur;1624 Ducado de Sur;1625 Sultanato de Mat
-Jacarta 106.83 -6.18|1618 *;1619 *;1634 *
+Jacarta 106.83 -6.18|1618 Sultanato de Banten;1619 Índias Orientais Holandesas;1634 Índias Orientais Holandesas
 Malaca 102.25 2.19|1618 Malaca (P;1634 Malaca (P
-Luanda 13.25 -8.82|1618 Angola P;1634 Angola P
-Mombaça 39.68 -4.05|1618 *;1631 Mombaça;1632 *
+Luanda 13.25 -8.82|1618 Angola (Portugal);1634 Angola (Portugal)
+Mombaça 39.68 -4.05|1618 Mombaça (Portugal);1631 Mombaça;1632 Mombaça (Portugal)
 Ilha_de_Moçambique 40.72 -15.03|1618 *;1634 *
 Arguim -16.45 20.6|1618 Arguim (P;1632 Arguim (P;1633 Arguim (H
 Fez -4.99 34.05|1618 Reino de Fez;1626 Reino de Fez
 Marraquexe -7.99 31.63|1618 Marrocos (d;1634 Marrocos (d
-Salvador -38.5 -12.97|1618 *;1623 Estado do Bra;1624 Bahia (oc;1625 Estado do Bra;1634 Estado do Bra
+Salvador -38.5 -12.97|1618 Estado do Brasil (Portugal);1623 Estado do Bra;1624 Bahia (oc;1625 Estado do Bra;1634 Estado do Bra
 Recife -34.93 -8.06|1629 Estado do Bra;1630 Brasil Hol;1634 Brasil Hol
 Natal -35.21 -5.79|1632 Estado do Bra;1633 Brasil Hol;1634 Brasil Hol
 João_Pessoa -34.86 -7.12|1633 Estado do Bra;1634 Brasil Hol
-São_Luís -44.28 -2.53|1618 *;1620 *;1621 Estado do Mar;1634 Estado do Mar
-Quebec -71.21 46.81|1618 *;1628 Nova França;1629 Nova França (oc;1631 Nova França (oc;1632 Nova França
-Plymouth_MA -70.67 41.96|1618 *;1620 Colônias ing;1634 Colônias ing
+São_Luís -44.28 -2.53|1618 Estado do Brasil (Portugal);1620 Estado do Brasil (Portugal);1621 Estado do Mar;1634 Estado do Mar
+Quebec -71.21 46.81|1618 Nova França (Canadá);1628 Nova França;1629 Nova França (oc;1631 Nova França (oc;1632 Nova França
+Plymouth_MA -70.67 41.96|1618 Povos algonquinos do litoral (powhatans,;1620 Colônias ing;1634 Colônias ing
 Jamestown -76.78 37.21|1618 Colônias ing;1634 Colônias ing
-Boston -71.06 42.36|1618 *;1629 *;1630 Colônias ing;1634 Colônias ing
-Nova_Amsterdã -73.98 40.75|1618 *;1625 *;1626 Novos Países B;1634 Novos Países B
-Fort_Orange -73.75 42.65|1623 *;1624 Novos Países B;1634 Novos Países B
+Boston -71.06 42.36|1618 Povos algonquinos do litoral (powhatans,;1629 Povos algonquinos do litoral (powhatans,;1630 Colônias ing;1634 Colônias ing
+Nova_Amsterdã -73.98 40.75|1618 Lenapes;1625 Lenapes;1626 Novos Países B;1634 Novos Países B
+Fort_Orange -73.75 42.65|1623 Povos algonquinos do litoral (powhatans,;1624 Novos Países B;1634 Novos Países B
 Tobolsk 68.26 58.2|1618 Czarado;1634 Czarado
-Yeniseysk 92.17 58.45|1618 *;1619 Czarado;1634 Czarado
-Yakutsk 129.73 62.03|1618 *;1631 *;1632 Czarado;1634 Czarado
+Yeniseysk 92.17 58.45|1618 Povos da Sibéria (evenques, iacutos, sam;1619 Czarado;1634 Czarado
+Yakutsk 129.73 62.03|1618 Povos da Sibéria (evenques, iacutos, sam;1631 Povos da Sibéria (evenques, iacutos, sam;1632 Czarado;1634 Czarado
 Barcelona 2.15 41.4|1618 Espanha;1634 Espanha
 Lisboa -9.14 38.72|1618 Portugal (União;1634 Portugal (União
 Londres -0.13 51.5|1618 Reino da Ing;1634 Reino da Ing
@@ -107,3 +107,46 @@ Agartala 91.28 23.83|1618 Império Mog;1625 Império Mog;1626 Reino de Trip;1634
 Osorno -73.14 -40.57|1618 Wallmapu;1634 Wallmapu
 Quilengues 14.08 -14.08|1618 Povos bantos;1634 Povos bantos;1635 Povos bantos;1700 Povos bantos;1767 Povos bantos;1769 Angola (P
 Caconda 15.06 -13.74|1618 Povos bantos;1681 Povos bantos;1683 Angola (P
+Kołobrzeg 15.6 54.15|1618 Ducado da Pomerânia-Stettin;1626 Ducado da Pomerânia;1634 Pomerânia (oc
+Colmar 7.36 48.08|1618 Alsácia (bispado de Estrasburgo, Décapol;1626 Alsácia (bispado de Estrasburgo, Décapol;1634 Alsácia (oc
+Providência -81.37 13.35|1618 Vice-Reino do Peru (Espanha);1626 Vice-Reino do Peru (Espanha);1634 Ilha Prov
+Philippsburg 8.45 49.23|1618 Principado-Bispado de Esp;1626 Principado-Bispado de Esp;1634 Philippsburg (ocupação francesa)
+Lębork 17.75 54.54|1618 Ducado da Pomerânia-Stettin;1626 Ducado da Pomerânia;1634 Pomerânia (ocupação su
+Tobago -60.7 11.23|1618 *Tobago (caribes);1626 *Tobago (caribes);1634 Tobago (Holanda)
+Erfurt 11.03 50.98|1618 Cidade de E;1626 Cidade de E;1634 Erfurt (guarnição sueca)
+Gryfino_leste 14.6 53.25|1618 Ducado da Pomerânia-Stettin;1626 Ducado da Pomerânia;1634 Pomerânia (ocupação su
+Karlsruhe 8.4 49.01|1618 Margraviato de Baden-Durlach;1626 Margraviato de Baden-Durlach;1634 Baden-Durlach (dado a
+Yerevan 44.51 40.18|1618 Pérsia;1626 Pérsia;1634 Pérsia
+Mannheim 8.47 49.49|1618 Eleitorado do Palatinado;1626 Palatinado Renano (ocu;1634 Palatinado Renano (ocu
+Casale 8.45 45.13|1618 Ducado de Mântua;1626 Ducado de Mântua;1634 Casale
+Jelgava 23.72 56.65|1618 Ducado da Cur;1626 Curlândia (guarnições suecas);1634 Ducado da Cur
+Kassa_Košice 21.26 48.72|1618 Monarquia;1626 Principado da Transilvânia (vassalo otom;1634 Monarquia
+Satu_Mare 22.88 47.79|1618 Monarquia;1626 Principado da Transilvânia (vassalo otom;1634 Monarquia
+Saarbrücken 7.0 49.24|1618 Condados de Nassau;1626 Condados de Nassau;1634 Condados de Nassau
+Nova_York -73.95 40.72|1618 Lenapes;1626 Novos P;1634 Novos P
+Hanôver 9.73 52.37|1618 Principado de Brunsvique-Wolfenbüttel;1626 Principado de Brunsvique-Wolfenbüttel;1634 Principado de Brunsvique-Wolfenbüttel
+Belém -48.5 -1.45|1618 Estado do Brasil (Portugal);1626 Estado do Mar;1634 Estado do Mar
+Fenestrelle 7.05 45.04|1618 Ducado de Saboia;1626 Ducado de Saboia;1634 Reino da Fran
+Braunau 13.04 48.26|1618 Ducado da Baviera;1626 Eleitorado da Bav;1634 Eleitorado da Bav
+Montreal_ -73.6 45.5|1618 Caçadores-coletores da floresta subártic;1626 Caçadores-coletores da floresta subártic;1634 Caçadores-coletores da floresta subártic
+Yining 81.33 43.92|1618 Oirates (dörbetes, torgutes, khoshut e z;1626 Oirates (dörbetes, torgutes, khoshut e z;1634 Canato Zun
+Surabaia 112.7 -7.3|1618 Ducado de Surabaya e aliados (Madura, Tu;1626 Sultanato de Mat;1634 Sultanato de Mat
+Aden 45.03 12.79|1618 Império Otomano;1626 Império Otomano;1634 Imamato
+Áden 45.0 12.79|1618 Império Otomano;1626 Império Otomano;1634 Imamato
+Emden 7.21 53.37|1618 Condado da Frísia Oriental;1626 Condado da Frísia Oriental;1634 Condado da Frísia Oriental
+Frankfurt 8.68 50.11|1618 Cidade Livre;1626 Cidade Livre;1634 Frankfurt (guarnição sueca)
+Urumqi 87.6 43.8|1618 Oirates (dörbetes, torgutes, khoshut e z;1626 Oirates (dörbetes, torgutes, khoshut e z;1634 Canato Zun
+Montreal -73.57 45.5|1618 Caçadores-coletores da floresta subártic;1626 Caçadores-coletores da floresta subártic;1634 Caçadores-coletores da floresta subártic
+Rastatt 8.2 48.86|1618 Margraviato de Baden-Durlach;1626 Margraviato de Baden-Baden;1634 Margraviato de Baden-Baden
+Elista 44.27 46.31|1618 Grande Horda Nogai;1626 Grande Horda Nogai;1634 Canato Cal
+Saná 44.21 15.35|1618 Império Otomano;1626 Império Otomano;1634 Imamato
+Savanur 75.33 14.97|1618 Savanur (senhorio sob Bijapur);1626 Savanur (senhorio sob Bijapur);1634 Savanur (senhorio sob Bijapur)
+Pointe-à-Pitre -61.53 16.24|1618 *Caribes;1626 *Caribes;1634 *Caribes
+Basseterre-KN -62.72 17.3|1626 São Crist;1634 São Crist
+Kinmen 118.37 24.45|1618 Dinastia Ming;1634 Dinastia Ming;1645 Ming do Sul;1650 Reino de Tungning
+Penghu 119.58 23.56|1621 Dinastia Ming;1634 Dinastia Ming
+Hong_Kong 114.15 22.35|1618 Dinastia Ming;1634 Dinastia Ming;1644 Ming do Sul;1700 Império Qing
+Bogor 106.8 -6.6|1618 Sultanato de Banten;1634 Sultanato de Banten;1676 Sultanato de Banten;1677 Índias Orientais Hol
+Buraco 19.66 48.2|1618 Império Otomano;1634 Império Otomano;1640 Império Otomano;1700 Monarquia de Hab
+Palembang 104.75 -2.98|1618 Palembang;1658 Palembang;1659 Sultanato de Palembang
+Harar 42.12 9.31|1618 Imamato de Aussa;1646 Imamato de Aussa;1647 Emirado de Harar

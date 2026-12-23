@@ -104,7 +104,7 @@ JAV=faixa((105.05,-6.6),(105.75,-5.95),(106.1,-5.85),(114.65,-5.87),(114.65,-8.9
 cada('minang',lambda y:unary_union([g for n,g,_ in D[y]['IDN'] if n and n.startswith('Índias Orientais Holandesas')]).intersection(adm('IDN','Sumatera Barat')),{'g':'Reino de Pagaruyung (Minangkabau)','ac':'Sultanato de Aceh'},P=.02)
 poe('Reino de Blambangan',T,NE['IDN'].intersection(faixa((113.95,-7.75),(114.7,-7.75),(114.45,-8.9),(113.3,-8.7),(113.55,-8.1))).intersection(box(113,-9,114.47,-7.6)),WP+'Blambangan Kingdom',2)
 # --- Japão: os clãs até a unificação por Hideyoshi (Odawara, agosto de 1590); Coreia: a invasão de 1592-1598
-JPD={'od':'Domínio de Oda Nobunaga','hs':'Domínio de Hashiba (Toyotomi) Hideyoshi','sb':'Domínio de Shibata Katsuie','tk':'Clã Takeda','tg':'Domínio de Tokugawa Ieyasu','ho':'Clã Hōjō (Kantō)','us':'Clã Uesugi','mo':'Clã Mōri','sh':'Clã Shimazu','ot':'Clã Ōtomo','ry':'Clã Ryūzōji','ch':'Clã Chōsokabe','da':'Clã Date','ik':'Ligas Ikkō-ikki (Hongan-ji)','x':'Outros domínios do Japão (período Sengoku)'}
+JPD={'od':'Domínio de Oda Nobunaga','hs':'Domínio de Hashiba (Toyotomi) Hideyoshi','sb':'Domínio de Shibata Katsuie','tk':'Clã Takeda','tg':'Domínio de Tokugawa Ieyasu','ho':'Clã Hōjō (Kantō)','us':'Clã Uesugi','mo':'Clã Mōri','sh':'Clã Shimazu','ot':'Clã Ōtomo','ry':'Clã Ryūzōji','ch':'Clã Chōsokabe','da':'Clã Date','my':'Clã Miyoshi','ik':'Ligas Ikkō-ikki (Hongan-ji)','x':'Outros domínios do Japão (período Sengoku)'}
 cada('jap',lambda y:NE['JPN'].intersection(box(129.2,30.9,142.1,41.6)) if y<=1589 else Polygon(),JPD,P=.03,minkm2=250)
 cada('cor',lambda y:unary_union([NE['KOR'],NE['PRK']]) if 1592<=y<=1597 else Polygon(),{'j':'Coreia (ocupação japonesa)'},P=.03,minkm2=80)
 # --- América do Norte

@@ -67,3 +67,8 @@ Segunda parte do bloco 3.9 (1600–1649). Aqui cabem a primeira metade da Guerra
 
 ## Correções que valem também nos blocos já publicados
 - **Sul de Angola:** Caconda só desde 1682; Quilengues desde 1770 e Novo Redondo (Sumbe) desde 1768. Antes disso Portugal tinha ali só Benguela. Estava dentro da colônia de 1635 em diante.
+- **Hong Kong** aparecia como Império Qing já em 1618. É da dinastia Ming até 1644, do Ming do Sul em 1645 e 1646 e Qing desde 1647, junto com Cantão.
+- **Kinmen, Matsu e Penghu** seguem o governo da costa em frente (Ming, Ming do Sul, Zheng) até 1661; estavam como de Taiwan desde 1635.
+- **Bogor** é de Banten até 1676; estava como holandesa.
+- **Lučenec (sul):** um pedaço sem dono entre a Hungria Real e a otomana passa aos otomanos de 1635 a 1662.
+- **Nomes antes do tempo:** 24 territórios usavam o nome de um Estado que só nasceu depois. Exemplos: Emirado de Harar (de 1647; antes, Imamato de Aussa), Sultanato de Palembang (de 1659), Damagaram (de 1731), Estado pedi (fim do século XVIII), Confederação Fante (de 1700), Império Lunda (de 1665), Emirado de Adrar (de 1740), Principados de Nassau (de 1652) e Frísia Oriental (principado desde 1654). A lista está nas linhas `antes(...)` de `emenda47.py`.

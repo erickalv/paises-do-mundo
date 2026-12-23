@@ -74,7 +74,7 @@ REG=[('NA',(-141,24,-52,84),GN,natNA,guardaNA,range(1575,1600),2.6),('SA',(-76,-
 IX={id(f):i for i,f in enumerate(B)}
 if len(sys.argv)>1: REG=[REG[int(sys.argv[1])]]   # uma parte por processo (0 ou 1); sem argumento, junta todas
 LIM=int(os.environ.get('LIM','0'))
-GOVS=GN+GS+GA+('Treze','Colônias','Terra Nova','Nova Brunswick','Nova Escócia','Ilha','Flórida','República','Vice-Reino','Reino','Império','Província','Território','Canadá','Nova Caledônia','Colúmbia','Capitania','Demerara','Suriname','Guiana','América Russa','Cabo Norte','Governo','Audiência','Portugal','Espanha','Missões','Alto Peru','Texas','Companhia','Saint','Nova ','Disputad','None','Essequibo','Berbice','Île','Alta Calif','Colônia','Estado','Novo México','Segundo','Deseret','Fort','Zona','Condad','Principado')
+GOVS=GN+GS+GA+('Pernambuco','Brasil Hol','Treze','Colônias','Terra Nova','Nova Brunswick','Nova Escócia','Ilha','Flórida','República','Vice-Reino','Reino','Império','Província','Território','Canadá','Nova Caledônia','Colúmbia','Capitania','Demerara','Suriname','Guiana','América Russa','Cabo Norte','Governo','Audiência','Portugal','Espanha','Missões','Alto Peru','Texas','Companhia','Saint','Nova ','Disputad','None','Essequibo','Berbice','Île','Alta Calif','Colônia','Estado','Novo México','Segundo','Deseret','Fort','Zona','Condad','Principado')
 def GOVAPP(a): return {n for n in np.unique(a) if n.startswith(GOVS)}
 def nomes(A,u): return np.array(['']+[str(q[0] or '') for q in u],dtype=object)[A].astype(str)
 NOVO=collections.defaultdict(list); IND1575=[]; TIRA={}
