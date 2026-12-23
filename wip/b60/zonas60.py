@@ -58,7 +58,7 @@ bola=lambda x,y,r:Point(x,y).buffer(r)
 HET='Hetmanato Cossaco'
 BFO='Ducado da Borgonha (Eudes IV)'; BGS=[('1300-1305','Ducado da Borgonha (Roberto II)'),('1306-1314','Ducado da Borgonha (Hugo V)'),('1315-1324',BFO)]; BEU='Borgonha, Artois e Franco-Condado (Eudes IV)'; FLA='Condado de Flandres (Luís de Male)'; ATF='Artois e Franco-Condado (Margarida I)'
 GUI='Guiena (Inglaterra)'; ATM='Artois (Mahaut)'; AJO='Artois e Franco-Condado (Joana II)'
-cada('cem',lambda y:u(y,[RFE,BFO,BEU,FLA,ATF,ATM,AJO,FRV,GUI,'Guiena (ocupação francesa)'],'FRA').intersection(box(-3,43.0,6,51)).difference(adm('FRA','Nord','Doubs','Jura','Haute-Saône').buffer(.002)),{'nv':'Normandia (Carlos II de Navarra)','v':RFE,'at':ATF,'fr':FRV,'bg':BGS,'be':BEU,'am':[('1300-1301','Artois (Roberto II)'),('1302-1324',ATM)],'aj':AJO,'pt':'Ponthieu (Inglaterra)','fl':FLA,'e':[('1300-1302','Guiena (ocupação francesa)'),('1303-1324',GUI)]},P=.02,minkm2=60)
+cada('cem',lambda y:u(y,[RFE,BFO,BEU,FLA,ATF,ATM,AJO,FRV,GUI,'Guiena (ocupação francesa)'],'FRA').intersection(box(-3,43.0,6,51)).difference(adm('FRA','Nord','Doubs','Jura','Haute-Saône').buffer(.002)),{'nv':'Normandia (Carlos II de Navarra)','v':RFE,'at':ATF,'fr':FRV,'bg':BGS,'be':BEU,'am':[('1300-1301','Artois (Roberto II)'),('1302-1324',ATM)],'aj':AJO,'pt':'Ponthieu (Inglaterra)','fl':'Condado de Flandres (Luís I)','e':[('1300-1302','Guiena (ocupação francesa)'),('1303-1324',GUI)]},P=.02,minkm2=60)
 # (Gales: revolta só em 1400)
 RUSN=GPM; LRD=[GDL,RDN,CZA,GPM]; POLR=(tem('Reino da Polônia')+tem('Polônia'))[0]; HUR_=(tem('Reino da Hungria') or ['Reino da Hungria'])[0]
 PLN=(tem('Reino da Polônia')+tem('Polônia'))[0]; MZD=tem('Ducado da Mas')[0]

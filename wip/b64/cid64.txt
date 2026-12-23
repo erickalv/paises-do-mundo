@@ -1,0 +1,125 @@
+Paris 2.35 48.86|1200 Reino da Fra;1224 Reino da Fra
+Rouen 1.1 49.44|1200 Império Ang;1203 Império Ang;1204 Reino da Fra
+Angers -.55 47.47|1202 Império Ang;1203 Reino da Fra
+Poitiers .34 46.58|1203 Império Ang;1204 Reino da Fra
+La_Rochelle -1.12 46.18|1203 Império Ang;1204 Guiena (Ing;1223 Guiena (Ing;1224 Reino da Fra
+Bordeaux -.58 44.84|1203 Império Ang;1204 Guiena (Ing;1224 Guiena (Ing
+Toulouse 1.44 43.6|1200 Condado de Toulouse (Raimundo VI);1214 Condado de Toulouse (Raimundo VI);1215 Terras de Sim;1216 Terras de Sim;1217 Condado de Toulouse (Raimundo VI);1222 Condado de Toulouse (Raimundo VII)
+Carcassonne 2.35 43.21|1208 Carcassonne e B;1209 Terras de Sim;1217 Terras de Sim;1218 Terras de Ama;1224 Carcassonne e B
+Rennes -1.68 48.11|1202 Ducado da Bretanha (Art;1203 Ducado da Bretanha (Ali;1213 Ducado da Bretanha (Ped
+Gent 3.72 51.05|1205 Condado de Flandres (Bal;1206 Condado de Flandres (Joa
+Londres -.12 51.5|1200 Reino da Ing;1224 Reino da Ing
+Edimburgo -3.2 55.93|1200 Reino da Esc;1224 Reino da Esc
+Caernarfon -4.27 53.14|1200 Gwynedd (Lly;1224 Gwynedd (Lly
+Welshpool -3.15 52.66|1207 Powys (Gwe;1208 Gwynedd (Lly;1210 Powys (Gwe;1216 Gwynedd (Lly
+Aberystwyth -4.08 52.41|1207 Deheubarth;1208 Gwynedd (Lly;1211 Reino da Ing;1215 Gwynedd (Lly
+Cardigan -4.66 52.08|1214 Reino da Ing;1215 Gwynedd (Lly;1223 Reino da Ing
+Viena 16.37 48.21|1200 Áustria e Est;1224 Áustria e Est
+Praga 14.42 50.09|1200 Reino da Boêmia (Ota;1224 Reino da Boêmia (Ota
+Meissen 13.47 51.16|1220 Marca de Meissen (Die;1221 Marca de Meissen (Hen
+Lübeck 10.69 53.87|1201 Holstein;1224 Holstein
+Copenhague 12.57 55.68|1200 Reino da Din;1224 Reino da Din
+Verona 10.99 45.44|1200 Comuna de Verona;1224 Comuna de Verona
+Palermo 13.36 38.12|1200 Reino da Sicília (Fred;1224 Reino da Sicília (Fred
+Leão -5.57 42.6|1200 Reino de Leão;1224 Reino de Leão
+Burgos -3.7 42.34|1200 Reino de Castela;1224 Reino de Castela
+Ciudad_Real -3.93 38.99|1211 Califado Alm;1212 Reino de Castela
+Córdoba -4.78 37.89|1200 Califado Alm;1224 Califado Alm
+Valência -.38 39.47|1200 Califado Alm;1224 Califado Alm
+Palma 2.65 39.57|1202 Ilhas Bal;1203 Califado Alm
+Lisboa -9.14 38.72|1200 Reino de Portugal;1224 Reino de Portugal
+Alcácer -8.51 38.37|1216 Califado Alm;1217 Reino de Portugal
+Riga 24.11 56.95|1200 Livônios;1201 Bispado da Liv;1202 Livônia
+Koknese 25.42 56.64|1207 Principado de Kok;1208 Livônia
+Tartu 26.72 58.38|1214 Estonianos;1215 Livônia;1223 Estonianos;1224 Livônia
+Tallinn 24.75 59.44|1218 Estonianos;1219 Estônia (Din
+Viljandi 25.59 58.36|1216 Estonianos;1217 Livônia
+Kuressaare 22.49 58.25|1200 Saaremaa;1224 Saaremaa
+Cracóvia 19.94 50.06|1201 Cracóvia e Grande;1202 Cracóvia (Lad;1206 Cracóvia e San;1210 Cracóvia (Mie;1211 Cracóvia e San
+Płock 19.7 52.55|1204 Sandomierz e Maz;1205 Mazóvia e Cuj
+Poznań 16.93 52.41|1201 Cracóvia e Grande;1202 Grande Pol
+Kalisz 18.09 51.76|1206 Grande Pol;1207 Kalisz;1217 Grande Pol
+Gdańsk 18.65 54.35|1206 Pomerélia (Sam;1207 Pomerélia (Mes;1220 Pomerélia (Swa
+Vilnius 25.28 54.69|1200 Lituânia (duq;1224 Lituânia (duq
+Kiev 30.52 50.45|1200 Principado de Kiev;1224 Principado de Kiev
+Halych 24.7 49.0|1204 Galícia e Volínia (Rom;1205 Galícia e Volínia (Dan;1206 Galícia (prí;1210 Galícia (ocu;1211 Galícia (Dan;1212 Galícia (Mstislav, o M;1213 Galícia (Vol;1214 Reino da Gal;1221 Galícia (Mstislav, o A
+Volodymyr 24.32 50.85|1204 Galícia e Vol;1206 Volínia (prí;1215 Volínia (Dan
+Vladimir 40.41 56.13|1200 Grão-Principado de Mos;1224 Grão-Principado de Mos
+Riazã 40.4 54.4|1207 Principado de Ri;1208 Riazã (ocu;1212 Principado de Ri
+Novgorod 31.27 58.52|1200 República de Nov;1224 República de Nov
+Bolgar 49.05 54.97|1200 Bulgária do Vol;1224 Bulgária do Vol
+Sarai 47.5 47.2|1200 Cumânia;1224 Cumânia
+Budapeste 19.04 47.5|1200 Reino da Hun;1224 Reino da Hun
+Zadar 15.24 44.12|1201 Reino da Hun;1202 República de Ven
+Niš 21.9 43.32|1202 Império Biz;1203 Império Búlgaro (Kal;1214 Reino da Sér
+Tarnovo 25.62 43.08|1206 Império Búlgaro (Kal;1207 Império Búlgaro (Bor;1218 Império Búlgaro (Joã
+Plovdiv 24.75 42.15|1203 Império Biz;1204 Ducado de Fil;1205 Império Búlgaro (Kal;1208 Ducado de Fil
+Melnik 23.39 41.52|1207 Império Búlgaro (Bor;1208 Ródope;1224 Ródope
+Skopje 21.43 42.0|1202 Império Biz;1203 Império Búlgaro (Kal;1208 Prosek;1215 Império Búlgaro (Bor;1216 Despotado do Épiro (Teo
+Tessalônica 22.94 40.64|1203 Império Biz;1204 Reino de Tes;1223 Reino de Tes;1224 Despotado do Épiro (Teo
+Serres 23.55 41.09|1203 Império Biz;1204 Reino de Tes;1221 Despotado do Épiro (Teo
+Adrianópolis 26.55 41.68|1203 Império Biz;1204 Império Lat;1205 Adrian;1206 Império Lat
+Constantinopla 28.95 41.01|1203 Império Biz;1204 Império Lat;1224 Império Lat
+Arta 20.99 39.16|1204 Império Biz;1205 Despotado do Épiro (Mig;1215 Despotado do Épiro (Teo
+Larissa 22.42 39.64|1203 Império Biz;1204 Reino de Tes;1212 Despotado do Épiro (Mig
+Andravida 21.27 37.91|1203 Império Biz;1204 Moreia;1205 Principado da Acaia (Guilherme de C;1209 Principado da Acaia (Godofredo I)
+Corinto 22.93 37.94|1202 Império Biz;1203 Corinto e;1209 Corinto (Teo;1210 Principado da Acaia
+Heraclião 25.13 35.31|1203 Império Biz;1204 Creta (sen;1206 Creta (Enr;1211 República de Ven
+Niceia 29.72 40.43|1203 Império Biz;1204 Império de Nic;1224 Império de Nic
+Trebizonda 39.72 41.0|1203 Império Biz;1204 Império de Tre
+Sinop 35.15 42.02|1203 Império Biz;1204 Império de Tre;1214 Sultanato de Rum
+Antália 30.7 36.9|1203 Império Biz;1204 Antália (Ald;1207 Sultanato de Rum;1212 Antália (rev;1216 Sultanato de Rum
+Konya 32.48 37.87|1200 Sultanato de Rum;1224 Sultanato de Rum
+Erzurum 41.28 39.9|1201 Saltúquidas;1202 Erzurum (ramo
+Kars 43.09 40.6|1205 Saltúquidas;1206 Reino da Geó
+Ahlat 42.45 38.75|1206 Shah-Armens;1207 Sultanato Aiúbida (Al;1218 Aiúbidas da Jaz
+Tbilisi 44.79 41.71|1200 Reino da Geó;1224 Reino da Geó
+Yerevan 44.51 40.18|1202 Atabeis;1203 Reino da Geó
+Alepo 37.16 36.2|1200 Aiúbidas de Ale;1224 Aiúbidas de Ale
+Damasco 36.3 33.51|1200 Sultanato Aiúbida (Al;1217 Sultanato Aiúbida (Al;1218 Aiúbidas de Dam
+Jerusalém 35.22 31.78|1200 Sultanato Aiúbida (Al;1218 Aiúbidas de Dam
+Acre 35.08 32.93|1200 Reino de Jer;1224 Reino de Jer
+Jafa 34.76 32.05|1203 Sultanato Aiúbida (Al;1204 Reino de Jer
+Cairo 31.24 30.04|1200 Sultanato Aiúbida (Al;1217 Sultanato Aiúbida (Al;1218 Sultanato Aiúbida do E
+Damieta 31.81 31.42|1218 Sultanato Aiúbida do E;1219 Damieta;1220 Damieta;1221 Sultanato Aiúbida do E
+Bagdá 44.37 33.31|1200 Califado Abá;1224 Califado Abá
+Mosul 43.13 36.34|1200 Mosul (zên;1224 Mosul (zên
+Tabriz 46.29 38.08|1200 Atabeis;1224 Atabeis
+Hamadan 48.51 34.8|1216 Atabeis;1217 Império Cor;1221 Império Corásmio (Ghi;1224 Império Corásmio (Jal
+Sari 53.06 36.57|1209 Mazandarão;1210 Império Cor
+Shiraz 52.54 29.6|1200 Fars (Sal;1224 Fars (Sal
+Kerman 57.08 30.28|1209 Kerman (ogu;1210 Império Cor;1222 Kerman (Qut
+Nishapur 58.8 36.21|1200 Império Cor;1201 Império Ghú;1203 Império Cor;1221 Império Mongol
+Herat 62.2 34.35|1205 Império Ghú;1206 Império Cor;1221 Império Mongol
+Ghazni 68.42 33.55|1205 Império Ghú;1206 Ghazni (Taj;1215 Império Cor;1221 Império Mongol;1224 Ghazni e Bam
+Samarcanda 66.96 39.65|1211 Canato Car;1212 Império Cor;1220 Império Mongol
+Bucara 64.42 39.77|1206 Canato Car;1207 Império Cor;1220 Império Mongol
+Urgench 60.63 41.55|1200 Império Cor;1220 Império Cor;1221 Império Mongol
+Tokmok 75.3 42.84|1210 Kara Khitai (Liao;1211 Kara Khitai (Kuc;1218 Império Mongol
+Kashgar 75.99 39.47|1210 Kara Khitai (Liao;1217 Kara Khitai (Kuc;1218 Império Mongol
+Turfan 89.18 42.95|1208 Reino Uigur de Qocho (vassalo dos Kar;1209 Reino Uigur de Qocho (vassalo dos mon
+Karakorum 102.8 47.2|1205 Tribos da Mon;1206 Império Mongol
+Pequim 116.4 39.9|1200 Dinastia Jin;1214 Dinastia Jin;1215 Império Mongol
+Kaifeng 114.3 34.8|1200 Dinastia Jin;1224 Dinastia Jin
+Yinchuan 106.27 38.47|1200 Xia Oci;1224 Xia Oci
+Hangzhou 120.16 30.25|1200 Dinastia Song;1224 Dinastia Song
+Dali 100.23 25.6|1200 Reino de Dali;1224 Reino de Dali
+Kaesong 126.55 37.97|1200 Goryeo;1224 Goryeo
+Délhi 77.2 28.6|1202 Império Ghú;1205 Império Ghú;1206 Sultanato de Délhi;1224 Sultanato de Délhi
+Lahore 74.34 31.55|1205 Império Ghú;1206 Sultanato de Délhi;1210 Lahore, Mul;1217 Sultanato de Délhi
+Multan 71.52 30.2|1205 Império Ghú;1210 Lahore, Mul;1217 Multan e Uch
+Malda 88.13 25.0|1203 Reino dos Sena;1204 Lakhnauti (Bak;1206 Sultanato de Lakh
+Dhaka 90.4 23.72|1203 Reino dos Sena;1204 Reino dos Sena (Vik
+Madurai 78.12 9.93|1215 Reino Pandya (vas;1216 Reino Pandya de Mad
+Thanjavur 79.14 10.79|1200 Império Chola;1224 Império Chola
+Polonnaruwa 81.0 7.94|1214 Reino de Polonnaruwa;1215 Reino de Polonnaruwa (Kal
+Hanói 105.83 21.03|1200 Đại Việt (dinastia L;1224 Đại Việt (dinastia L
+Quy_Nhon 109.1 13.85|1202 Champa;1203 Champa (ocu;1220 Champa
+Angkor 103.87 13.41|1200 Império Khm;1224 Império Khm
+Kediri 112.0 -7.8|1221 Reino de Ked;1222 Reino de Sin
+Fez -5.0 34.03|1200 Califado Alm;1224 Califado Alm
+Túnis 10.17 36.81|1202 Califado Alm;1203 Ifríquia;1205 Ifríquia;1206 Califado Alm
+Trípoli 13.19 32.88|1200 Ifríquia;1206 Califado Alm
+Sanaa 44.2 15.35|1201 Iêmen aiúbida (Al-Mui;1202 Iêmen aiúbida (An-N;1215 Iêmen aiúbida (Al-Mas
+Lalibela 39.04 12.03|1200 Reino Zag;1224 Reino Zag
+Koumbi_Saleh -7.97 15.77|1202 Império de Gana;1203 Império Sos

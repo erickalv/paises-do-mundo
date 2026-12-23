@@ -1,0 +1,28 @@
+# Nome que só vale desde a fundação (ou a adoção do título): território|último ano do nome antigo (31/dez)|nome antigo|forma de Estado antiga|artigo da Wikipedia em inglês que dá a data
+# Data só por século: fica o começo do século que o artigo dá.
+Reino de Gowa|1319|Chefias makassares|Chefias|Sultanate of Gowa
+Reino de Bone|1349|Chefias bugis (Bone)|Chefias|Bone state
+Reino de Wajo|1399|Chefias bugis (Wajo)|Chefias|Wajo Kingdom
+Reino de Luwu|1299|Chefias bugis (golfo de Bone)|Chefias|Luwu
+Reino de Buton|1331|Chefias de Buton|Chefias|Sultanate of Buton
+Reino de Kutai Kartanegara|1299|Reino de Kutai (Martadipura)|Reino|Kutai
+Reino de Pagaruyung (Minangkabau)|1346|Dharmasraya (reis malaios)|Reino|Pagaruyung Kingdom; Dharmasraya
+Sultanato de Ternate|1485|Reino de Ternate|Reino|Sultanate of Ternate
+Sultanatos de Ternate e Tidore e seus tributários|1485|Reinos de Ternate e Tidore e seus tributários|Reinos|Sultanate of Ternate
+Lombok (reinos sasaques e balineses)|1691|Lombok (reinos sasaques)|Reinos|Lombok
+Reino de Bali (Gelgel)|1342|Reino de Bali|Reino|Bali Kingdom; Gelgel, Indonesia
+Reino de Ruanda|1399|Chefias dos montes de Ruanda|Chefias|Kingdom of Rwanda
+Reino de Ankole|1399|Chefias de Ankole|Chefias|Ankole
+Reinos de Loango, Cacongo e Ngoyo|1549|Chefias do litoral de Loango (vilis e outros)|Chefias|Kingdom of Loango
+Reino de Allada|1599|Chefias ajas (Allada)|Chefias|Allada
+Reino de Coorg|1579|Coorg (chefes locais)|Chefias|Kingdom of Coorg
+Acãs de Akwamu (chefias)|1499|Chefias acãs (futuro Akwamu)|Chefias|Akwamu
+Chefias de Denkyira (acãs)|1499|Chefias acãs (futura Denkyira)|Chefias|Denkyira
+Pedis (chefias dos marotengs)|1649|Chefias sothos do norte|Chefias|Pedi people
+Chefia dos dlaminis (futura Suazilândia)|1744|Chefias sothos e ngunis (futura Suazilândia)|Chefias|Swazi people
+Sultanato de Mombaça|1499|Mombaça (cidade-Estado suaíli)|Cidade-Estado|Mombasa
+Grão-Principado de Moscou|1327|Grão-Principado de Vladimir|Grão-principado|Grand Principality of Vladimir; Grand Principality of Moscow
+Reino Tunjur (Darfur)|1399|Reino daju (Darfur)|Reino|Tunjur kingdom; Daju people
+Reino Tunjur (Wadai)|1399|Chefias do Wadai|Chefias|Tunjur kingdom; Ouaddai Empire
+Reino de Kamata (Khen)|1439|Reino de Kamata|Reino|Kamata Kingdom; Khen dynasty
+Reino da Sérvia|1216|Grão-Principado da Sérvia|Grão-principado|Grand Principality of Serbia

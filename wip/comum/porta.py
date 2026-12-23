@@ -27,7 +27,7 @@ if os.path.exists(x):
     k='# ---- a divisão do mundo: só formas'; assert s.count(k)==1
     if X.strip(): s=s.replace(k,'# ==== acertos só deste bloco\n'+X.rstrip()+'\n'+k)
     open(e,'w').write(s)
-d=B+'documenta.py'; N=dict(zip('50 51 52 53 54 55 56 57 58 59 60 61'.split(),'3.10b 3.11a 3.11b 4.1a 4.1b 4.2a 4.2b 4.3a 4.3b 4.4a 4.4b 4.5a'.split())); s=open(d).read().replace('Bloco '+N[a],'Bloco '+N[b]); open(d,'w').write(s)
+d=B+'documenta.py'; N=dict(zip('50 51 52 53 54 55 56 57 58 59 60 61 62 63 64'.split(),'3.10b 3.11a 3.11b 4.1a 4.1b 4.2a 4.2b 4.3a 4.3b 4.4a 4.4b 4.5a 4.5b 4.6a 4.6b'.split())); s=open(d).read().replace('Bloco '+N[a],'Bloco '+N[b]); open(d,'w').write(s)
 
 z=B+'faz.sh'; t=open(z).read()
 if f' cidades{p} ' not in t: t=t.replace(f' cidades{a} ',f' cidades{a} cidades{p} ',1); open(z,'w').write(t)   # a prova do bloco anterior ao de origem também continua

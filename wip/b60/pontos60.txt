@@ -400,7 +400,8 @@ anat|TR|al|1300-1324|Alanya
 cem|FR|v|1300-1324|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Châteauroux;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon;Dreux;Harfleur@49.507,0.198;Toulouse;Albi;Castres;Aurillac;Guéret;Mende;Le Blanc;Saint-Flour;Cholet;Muret;Poitiers;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Auch;Tarbes;Condom;Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay;Cognac;Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde;Rodez;Avranches;Carentan;Valognes;Bernay;Pont-Audemer;Cherbourg@49.63,-1.62;Mantes@48.99,1.72;Évreux;Bergerac;La Réole
 cem|FR|pt|1300-1324|Abbeville
 cem|FR|e|1300-1324|Bordeaux;Bayonne;Dax;Mont-de-Marsan;Blaye;Libourne
-cem|FR|fl|1300-1324|Rethel;Nevers;Cosne-Cours-sur-Loire
+cem|FR|v|1300-1321|Rethel;Nevers;Cosne-Cours-sur-Loire
+cem|FR|fl|1322-1324|Rethel;Nevers;Cosne-Cours-sur-Loire
 cem|FR|bg|1300-1324|Dijon;Autun;Chalon-sur-Saône;Beaune;Semur-en-Auxois;Avallon
 cem|FR|am|1300-1324|Arras;Hesdin
 mor|GR|m|1300-1324|Mistra@37.07,22.37;Kalavryta@38.03,22.11;Trípoli@37.51,22.38;Gytheio@36.76,22.56;Monemvasia@36.69,23.04;Leonidio@37.17,22.86;Karytaina@37.48,22.04

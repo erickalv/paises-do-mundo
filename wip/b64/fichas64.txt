@@ -1,0 +1,173 @@
+# nome|forma de Estado|situação ou dono|bandeira|artigo (Wikipedia em inglês)
+Império Mongol|Império|fundado por Gengis Khan na assembleia de 1206|blank|Mongol Empire
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros)|Confederações tribais|em guerra até Temudjin as unir e receber o título de Gengis Khan, em 1206|blank|Khamag Mongol
+Naimanes|Confederação tribal|do Altai e do Irtysh, vencida por Gengis Khan entre 1204 e 1208|blank|Naimans
+Kara Khitai (Liao Ocidental)|Império|dos khitans de Yelü Zhilugu, com a capital em Balasagun|blank|Qara Khitai
+Kara Khitai (Kuchlug)|Império|tomado pelo naimane Kuchlug em 1211; os mongóis o conquistaram em 1218|blank|Kuchlug
+Carlucos (vassalos dos Kara Khitai)|Reino|de Qayaliq e Almaliq; submeteram-se a Gengis Khan em 1211|blank|Karluks
+Reino Uigur de Qocho (vassalo dos Kara Khitai)|Reino|de Turfan e Beshbalik|blank|Qocho
+Reino Uigur de Qocho (vassalo dos mongóis)|Reino|submetido por vontade própria a Gengis Khan em 1209|blank|Qocho
+Canato Caracânida (vassalo dos Kara Khitai)|Canato|de Samarcanda e Fergana; extinto por Muhammad II da Corásmia em 1212|blank|Kara-Khanid Khanate
+Império Corásmio (Muhammad II)|Império|de Ala al-Din Muhammad II, que dominou a Transoxiana, o Ghor e a Pérsia até a invasão mongol; morto em dezembro de 1220|blank|Muhammad II of Khwarazm
+Império Corásmio (Jalal al-Din)|Império|de Jalal al-Din Mingburnu, vencido no Indo em novembro de 1221 e de volta à Pérsia em 1224|blank|Jalal al-Din Mangburni
+Império Corásmio (Ghiyath al-Din)|Império|de Ghiyath al-Din Pirshah, irmão de Jalal al-Din, na Pérsia central|blank|Khwarazmian Empire
+Império Ghúrida (Ghiyath e Muizz al-Din)|Sultanato|dos irmãos Ghiyath al-Din, em Firuzkuh, e Muizz al-Din, em Ghazni e na Índia|blank|Ghurid dynasty
+Império Ghúrida (Muizz al-Din)|Sultanato|de Muizz al-Din Muhammad, assassinado em março de 1206|blank|Muhammad of Ghor
+Ghúridas de Firuzkuh e Bamiyan|Sultanato|os últimos ghúridas, sob a tutela da Corásmia, que os depôs em 1215|blank|Ghurid dynasty
+Ghazni (Tajuddin Yildiz)|Reino|do ex-escravo ghúrida Tajuddin Yildiz, expulso pelos corásmios em 1215|blank|Taj al-Din Yildiz
+Sistão (maliques nasridas)|Reino|dos maliques de Zaranj, vassalos dos ghúridas e depois da Corásmia|blank|Nasrid dynasty (Sistan)
+Atabeis do Azerbaijão (eldiguzidas)|Atabegado|de Abu Bakr e de Uzbek; os mamelucos deles também governavam a Pérsia central|blank|Eldiguzids
+Maragheh (ahmadilis)|Atabegado|dos ahmadilis de Maragheh|blank|Ahmadilis
+Mazandarão (bavandidas)|Reino|dos reis bavandidas, até o assassinato de Rustam V, em 1210|blank|Bavand dynasty
+Kerman (oguzes, shabankaras e salgúridas)|Região disputada|entre os oguzes, os shabankaras e os atabeis de Fars, até a conquista corásmia, por volta de 1210|blank|Kerman
+Hormuz e Macrã (chefes locais)|Chefias|dos senhores locais da costa|blank|Makran
+Sinjar (zênguidas)|Emirado|ramo zênguida de Sinjar, entregue a al-Ashraf Musa em 1220|blank|Zengid dynasty
+Mosul (zênguidas)|Emirado|dos últimos zênguidas, com o regente Badr al-Din Lu'lu' desde 1211|blank|Zengid dynasty
+Ghazni e Bamiyan (qarlughidas)|Reino|de Hasan Qarlugh, deixado por Jalal al-Din em 1224|blank|Qarlughids
+Dinastia Song (sul)|Império|com a capital em Hangzhou (Lin'an)|blank|Song dynasty
+Dinastia Jin|Império|dos jurchéns; a capital passou de Zhongdu (Pequim) para Kaifeng em 1214, diante dos mongóis|blank|Jin dynasty (1115–1234)
+Xia Ocidental (tangutes)|Império|Estado tangute, tributário dos mongóis desde 1210|blank|Western Xia
+Xia Oriental (Puxian Wannu)|Reino|proclamado pelo general jurchém Puxian Wannu em 1215|blank|Eastern Xia
+Liao Oriental (Yelü Liuge)|Reino|dos khitans de Yelü Liuge, revoltados contra os Jin em 1212 e aliados dos mongóis|blank|Khitan people
+Império Angevino (João Sem Terra)|Domínios do rei da Inglaterra|Normandia, Anjou, Maine, Poitou e Gasconha; Filipe II tomou quase tudo entre 1202 e 1204|blank|Angevin Empire
+Guiena (Inglaterra)|Ducado|do rei da Inglaterra, vassalo do rei da França; com o Poitou até 1224|blank|Duchy of Aquitaine
+Condado de Toulouse (Raimundo VI)|Condado|de Raimundo VI, alvo da Cruzada Albigense desde 1209; morto em agosto de 1222|blank|Raymond VI of Toulouse
+Terras de Simão de Montfort|Senhorio|tomadas pela Cruzada Albigense; Simão morreu no cerco de Toulouse, em junho de 1218|blank|Simon de Montfort, 5th Earl of Leicester
+Terras de Amaury de Montfort|Senhorio|do filho de Simão, que cedeu os direitos ao rei da França e deixou a região em janeiro de 1224|blank|Amaury de Montfort (died 1241)
+Condado de Toulouse (Raimundo VII)|Condado|de Raimundo VII, em guerra com a coroa francesa|blank|Raymond VII of Toulouse
+Carcassonne e Béziers (Trencavel)|Viscondado|dos Trencavel, tomado pelos cruzados em agosto de 1209 e recuperado em 1224|blank|Raymond Roger Trencavel
+Ducado da Bretanha (Artur I)|Ducado|de Artur I, preso por João Sem Terra em agosto de 1202 e desaparecido em 1203|blank|Arthur I, Duke of Brittany
+Ducado da Bretanha (Alice e Guido de Thouars)|Ducado|da menina Alice, sob a regência do pai, Guido de Thouars|blank|Alix, Duchess of Brittany
+Ducado da Bretanha (Pedro Mauclerc)|Ducado|de Pedro Mauclerc, pelo casamento com Alice; vassalo da França|blank|Peter I, Duke of Brittany
+Condado da Provença (Afonso II)|Condado do Sacro Império Romano|de Afonso II, da casa de Barcelona, morto em fevereiro de 1209|blank|Alfonso II, Count of Provence
+Condado da Provença (Raimundo Berengário IV)|Condado do Sacro Império Romano|de Raimundo Berengário IV, da casa de Barcelona|blank|Ramon Berenguer IV, Count of Provence
+Condado de Flandres (Balduíno IX)|Condado|do primeiro imperador latino, capturado pelos búlgaros em abril de 1205|blank|Baldwin I, Latin Emperor
+Condado de Flandres (Joana)|Condado|vassalo da França; o marido, Fernando, foi preso em Bouvines em julho de 1214|blank|Joan, Countess of Flanders
+Franco-Condado (Joana I)|Condado do Sacro Império Romano|da condessa Joana I, morta em 1205|blank|Joan I, Countess of Burgundy
+Franco-Condado (Beatriz II)|Condado do Sacro Império Romano|da condessa Beatriz II, casada em 1208 com Otão da Merânia|blank|Beatrice II, Countess of Burgundy
+Franco-Condado (Otão II da Merânia)|Condado do Sacro Império Romano|de Otão I da Merânia, conde pelo casamento com Beatriz|blank|Otto I, Duke of Merania
+Condado de Luxemburgo (Ermesinda)|Condado do Sacro Império Romano|da condessa Ermesinda|blank|Ermesinde, Countess of Luxembourg
+Holstein (Alberto de Orlamünde, vassalo da Dinamarca)|Condado|ocupado pela Dinamarca depois da batalha de Stellau (1201), com Hamburgo e Lübeck, até a derrota de Bornhöved (1227)|blank|Holstein
+Ducado da Baviera (Luís I)|Ducado do Sacro Império Romano|de Luís I de Wittelsbach|blank|Louis I, Duke of Bavaria
+Reino da Boêmia (Otacar I)|Reino do Sacro Império Romano|de Otacar I Premislida; a Bula de Ouro da Sicília (1212) confirmou o título real|blank|Ottokar I of Bohemia
+Áustria e Estíria (Leopoldo VI)|Ducados do Sacro Império Romano|de Leopoldo VI de Babenberg|blank|Leopold VI, Duke of Austria
+Landgraviato da Turíngia (ludovíngios)|Landgraviato do Sacro Império Romano|com Hesse, de Hermano I e de Luís IV|blank|Landgraviate of Thuringia
+Marca de Meissen (Dietrich)|Marca do Sacro Império Romano|de Dietrich, da casa de Wettin, morto em fevereiro de 1221|blank|Theodoric I, Margrave of Meissen
+Marca de Meissen (Henrique, o Ilustre)|Marca do Sacro Império Romano|do menino Henrique, o Ilustre, da casa de Wettin|blank|Henry III, Margrave of Meissen
+Condado do Tirol|Condado do Sacro Império Romano|dos condes do Tirol|blank|County of Tyrol
+Reino da Sicília (Frederico II)|Reino|de Frederico II, rei desde menino (1198) e imperador desde 1220|blank|Frederick II, Holy Roman Emperor
+Condado Aldobrandeschi|Condado|dos Aldobrandeschi, senhores do sul da Toscana|blank|Aldobrandeschi
+Reino de Leão|Reino|de Afonso IX|blank|Kingdom of León
+Reino de Castela|Reino|de Afonso VIII, vencedor de Las Navas de Tolosa em julho de 1212, de Henrique I e de Fernando III|blank|Kingdom of Castile
+Ilhas Baleares (Banu Ghaniya)|Emirado|dos Banu Ghaniya, últimos herdeiros dos almorávidas; conquistado pelos almóadas em 1203|blank|Banu Ghaniya
+Ifríquia (Yahya ibn Ghaniya)|Emirado|tomada aos almóadas por Yahya ibn Ghaniya, expulso em 1205–1206|blank|Banu Ghaniya
+Powys (Gwenwynwyn)|Principado|de Gwenwynwyn, preso por João Sem Terra em 1208 e expulso por Llywelyn em 1216|blank|Gwenwynwyn ab Owain Cyfeiliog
+Deheubarth (filhos de Rhys ap Gruffydd)|Principado|dividido entre os filhos de Rhys; Llywelyn repartiu as terras em Aberdyfi, em 1216|blank|Deheubarth
+Gwynedd (Llywelyn, o Grande)|Principado|de Llywelyn, o Grande, senhor da maior parte do País de Gales desde 1216|blank|Llywelyn the Great
+Bispado da Livônia (Riga)|Principado eclesiástico|do bispo Alberto, que fundou Riga em 1201|blank|Albert of Riga
+Livônia (Bispado de Riga e Irmãos da Espada)|Estados da cruzada|do bispo de Riga e da ordem fundada em 1202|blank|Livonian Crusade
+Livônios|Tribos|povo fínico do Daugava e do Gauja, submetido pelos cruzados até 1206|blank|Livonians
+Principado de Koknese|Principado|do príncipe Vetseke, que o incendiou e fugiu para a Rus diante dos cruzados, por volta de 1208|blank|Principality of Koknese
+Latgálios (Tālava e Autine)|Chefias|povo báltico, submetido ao bispo de Riga entre 1208 e 1214|blank|Latgalians
+Principado de Jersika|Principado|do príncipe Visvaldis, no Daugava|blank|Principality of Jersika
+Principado de Jersika (feudo do bispo de Riga)|Principado|do príncipe Visvaldis, vassalo do bispo Alberto desde 1209|blank|Principality of Jersika
+Estonianos (terras independentes)|Tribos|das terras de Ugândia, Sakala, Virônia, Harju e outras, conquistadas entre 1215 e 1224|blank|Ancient Estonia
+Estônia (Dinamarca)|Ducado da Dinamarca|conquistada por Valdemar II na batalha de Lindanise, em junho de 1219|blank|Danish Estonia
+Saaremaa (estonianos)|Chefias|estonianos da ilha, independentes até 1227|blank|Saaremaa
+Curônios|Tribos|povo báltico, independente até 1230|blank|Curonians
+Galícia e Volínia (Romano, o Grande)|Principado|de Romano, o Grande, que uniu as duas terras em 1199; morto em Zawichost, em junho de 1205|blank|Roman the Great
+Galícia e Volínia (Daniel)|Principado|do menino Daniel, expulso no ano seguinte|blank|Daniel of Galicia
+Volínia (príncipes em disputa)|Principados|disputados entre os Igorevich, Alexandre de Belz e os filhos de Romano|blank|Principality of Volhynia
+Volínia (Daniel)|Principado|de Daniel e do irmão Vasilko|blank|Daniel of Galicia
+Galícia (Daniel)|Principado|do menino Daniel, trazido pelos boiardos em 1211|blank|Daniel of Galicia
+Galícia (príncipes Igorevich)|Principado|dos filhos de Igor de Novgorod-Severski, enforcados pelos boiardos em 1211|blank|Principality of Halych
+Galícia (ocupação húngara)|Ocupação militar|sob Bento, enviado do rei André II da Hungria|blank|Andrew II of Hungary
+Galícia (Mstislav, o Mudo)|Principado|de Mstislav, o Mudo, chamado pelos boiardos|blank|Principality of Halych
+Galícia (Volodislav, o boiardo)|Principado|do boiardo Volodislav Kormilchich, o único senhor de fora da casa de Rurik|blank|Principality of Halych
+Reino da Galícia (Colomano da Hungria)|Reino|de Colomano, filho de André II da Hungria, preso por Mstislav, o Audaz, em agosto de 1221|blank|Coloman of Galicia-Lodomeria
+Galícia (Mstislav, o Audaz)|Principado|de Mstislav Mstislavich, um dos vencidos no rio Kalka em 1223|blank|Mstislav Mstislavich
+Riazã (ocupação de Vladimir)|Ocupação militar|tomada por Vsevolod, o Grande Ninho, em 1208, com os príncipes presos até 1212|blank|Principality of Ryazan
+Principado de Kiev|Principado|disputado entre os príncipes da Rus, que saquearam a cidade em janeiro de 1203|blank|Principality of Kiev
+Principado de Pereiaslavl|Principado|na fronteira da estepe|blank|Pereiaslav
+Principados da Rutênia Negra (Novogródek e Grodno)|Principados|pequenos principados da Rus|blank|Black Ruthenia
+Lituânia (duques independentes)|Ducados|vários duques; 21 deles assinaram o tratado de 1219 com a Volínia|blank|Duchy of Lithuania
+Prussianos (clãs independentes)|Tribos|povo báltico, independente até a chegada da Ordem Teutônica|blank|Old Prussians
+Cumânia (confederação cumana)|Confederação tribal|tribos cumanas (kipchaks) da estepe, vencidas pelos mongóis no Kalka em 1223, mas ainda independentes|blank|Cumania
+Bulgária do Volga|Emirado|repeliu os mongóis em 1223|blank|Volga Bulgaria
+Cracóvia e Grande Polônia (Mieszko, o Velho)|Ducado|do alto duque Mieszko, o Velho, morto em março de 1202|blank|Mieszko III the Old
+Cracóvia (Ladislau III)|Ducado|do alto duque Ladislau III, também duque da Grande Polônia|blank|Władysław III Spindleshanks
+Cracóvia (Mieszko, duque de Ratibor)|Ducado|do duque de Ratibor e Opole, alto duque de 1210 até morrer, em maio de 1211|blank|Mieszko IV Tanglefoot
+Cracóvia e Sandomierz (Leszek, o Branco)|Ducado|do alto duque da Polônia|blank|Leszek the White
+Sandomierz e Mazóvia (Leszek, o Branco)|Ducado|de Leszek e do irmão Conrado, vencedores de Romano da Galícia em 1205|blank|Leszek the White
+Sandomierz (Leszek, o Branco)|Ducado|de Leszek, o Branco, sem Cracóvia|blank|Leszek the White
+Mazóvia e Cujávia (Conrado I)|Ducado|de Conrado I|blank|Konrad I of Masovia
+Grande Polônia (Ladislau III)|Ducado|em disputa com o sobrinho Ladislau Odonic|blank|Władysław III Spindleshanks
+Kalisz (Ladislau Odonic)|Ducado|dado a Ladislau Odonic por Henrique, o Barbudo, em 1207 e perdido em 1217|blank|Władysław Odonic
+Pomerélia (Sambor I)|Ducado|de Sambor I, sob o alto duque da Polônia|blank|Sambor I
+Pomerélia (Mestwin I)|Ducado|de Mestwin I, morto em maio de 1220|blank|Mestwin I
+Império Bizantino|Império|até os cruzados tomarem Constantinopla, em abril de 1204|blank|Byzantine Empire
+Império Latino|Império|dos cruzados da Quarta Cruzada, em Constantinopla desde abril de 1204|blank|Latin Empire
+Império de Niceia|Império|de Teodoro I Láscaris e de João III Vatatzes, herdeiros de Bizâncio na Ásia Menor|blank|Empire of Nicaea
+Reino de Tessalônica|Reino|de Bonifácio de Montferrat e do filho Demétrio, vassalo do Império Latino; tomado por Teodoro do Épiro em dezembro de 1224|blank|Kingdom of Thessalonica
+Despotado do Épiro (Miguel I)|Principado|de Miguel I Comneno Ducas, assassinado em 1214 ou 1215|blank|Michael I Komnenos Doukas
+Despotado do Épiro (Teodoro)|Principado|de Teodoro Comneno Ducas, que tomou Ohrid, Serres e, em dezembro de 1224, Tessalônica|blank|Theodore Komnenos Doukas
+Império Búlgaro (Kaloyan)|Império|de Kaloyan, vencedor dos latinos em Adrianópolis em abril de 1205, morto em outubro de 1207|blank|Kaloyan of Bulgaria
+Império Búlgaro (Boril)|Império|de Boril, deposto por João Asen II em 1218|blank|Boril of Bulgaria
+Império Búlgaro (João Asen II)|Império|de João Asen II|blank|Ivan Asen II of Bulgaria
+Prosek (Estrez)|Principado|do nobre búlgaro Estrez, no Vardar, morto em 1214|blank|Strez
+Ródope (Alexis Slav)|Principado|do nobre búlgaro Alexis Slav, com a sede em Tsepina e depois em Melnik|blank|Alexius Slav
+Ducado de Filipópolis (Império Latino)|Ducado|vassalo do Império Latino|blank|Duchy of Philippopolis
+Adrianópolis (gregos aliados de Kaloyan)|Cidade-Estado|dos gregos da Trácia, revoltados contra os latinos em 1205|blank|Battle of Adrianople (1205)
+Corinto e Argólida (Leão Sgouros)|Senhorio|do magnata grego Leão Sgouros, morto no Acrocorinto em 1208|blank|Leo Sgouros
+Corinto (Teodoro do Épiro)|Senhorio|do Acrocorinto cercado, que se rendeu em 1210|blank|Leo Sgouros
+Moreia (arcontes gregos)|Cidades e senhorios|dos arcontes gregos, sem governo central depois da queda de Constantinopla|blank|Principality of Achaea
+Monemvasia (arcontes gregos)|Cidade-Estado|dos arcontes gregos, com os tzacônios|blank|Monemvasia
+Principado da Acaia (Guilherme de Champlitte)|Principado|do fundador do principado, que voltou à França em 1208|blank|William of Champlitte
+Principado da Acaia (Godofredo I)|Principado|dos Villehardouin, no Peloponeso|blank|Geoffrey I of Villehardouin
+Creta (senhores gregos)|Ilha sem governo central|vendida a Veneza por Bonifácio de Montferrat em agosto de 1204, mas ainda não ocupada|blank|Kingdom of Candia
+Creta (Enrico Pescatore, genovês)|Senhorio|do corsário genovês Enrico Pescatore, conde de Malta, expulso por Veneza|blank|Enrico Pescatore
+Corfu (Leone Vetrano)|Senhorio|do corsário genovês Leone Vetrano, até a conquista veneziana|blank|Corfu
+Cíclades (senhores gregos)|Ilhas sem governo central|entre a queda de Constantinopla e a conquista de Marco Sanudo, por volta de 1207|blank|Duchy of the Archipelago
+Rodes (família Gabalas)|Senhorio|de Leão Gabalas|blank|Leo Gabalas
+Saltúquidas de Erzurum|Emirado|extinto pelo sultão de Rum em 1202|blank|Saltukids
+Shah-Armens (Ahlat)|Emirado|tomado pelos aiúbidas em 1207|blank|Shah-Armens
+Antália (Aldobrandini)|Cidade-Estado|do italiano Aldobrandini; tomada pelos seljúcidas em março de 1207|blank|Antalya
+Antália (revolta, com apoio de Chipre)|Cidade-Estado|dos gregos revoltados com a ajuda de Gualtério de Montbéliard; retomada pelos seljúcidas em 1216|blank|Walter of Montbéliard
+Erzurum (ramo seljúcida)|Emirado|do príncipe seljúcida Tughrilshah e do filho|blank|Erzurum
+Mengujekidas de Erzincan|Emirado|vassalo do Sultanato de Rum|blank|Mengujekids
+Artúquidas de Harput|Emirado|ramo artúquida de Harput|blank|Artuqids
+Artúquidas de Hasankeyf e Amid|Emirado|ramo artúquida de Hasankeyf e Diyarbakır|blank|Artuqids
+Cizre (zênguidas)|Emirado|ramo zênguida de Cizre|blank|Zengid dynasty
+Erbil (Gökböri)|Emirado|de Muzaffar al-Din Gökböri|blank|Gökböri
+Sultanato de Rum|Sultanato|dos seljúcidas de Konya|blank|Sultanate of Rum
+Sultanato Aiúbida (Al-Adil)|Sultanato|de al-Adil, irmão de Saladino, com o Egito, Damasco e a Jazira, repartidos entre os filhos; morto em agosto de 1218|blank|Al-Adil I
+Sultanato Aiúbida do Egito|Sultanato|de al-Kamil, filho de al-Adil|blank|Al-Kamil
+Aiúbidas de Damasco|Sultanato|de al-Muazzam Isa, filho de al-Adil|blank|Al-Mu'azzam Isa
+Aiúbidas da Jazira (Al-Ashraf Musa)|Sultanato|de al-Ashraf Musa, filho de al-Adil, na Jazira e em Ahlat|blank|Al-Ashraf Musa ibn Adil
+Aiúbidas de Alepo|Sultanato|de az-Zahir Ghazi, filho de Saladino, e do neto al-Aziz|blank|Az-Zahir Ghazi
+Homs (aiúbidas)|Emirado|de al-Mujahid Shirkuh II|blank|Al-Mujahid
+Hama (aiúbidas)|Emirado|ramo aiúbida de Hama|blank|Hama
+Damieta (Quinta Cruzada)|Ocupação militar|tomada pela Quinta Cruzada em novembro de 1219 e devolvida em setembro de 1221|blank|Fifth Crusade
+Iêmen aiúbida (Al-Muizz Ismail)|Emirado|do sobrinho de Saladino, assassinado em 1202|blank|Ayyubid dynasty
+Iêmen aiúbida (An-Nasir Ayyub)|Emirado|do menino An-Nasir Ayyub|blank|Ayyubid dynasty
+Iêmen aiúbida (Al-Muzaffar Sulayman)|Emirado|do último ramo local, deposto em 1215|blank|Ayyubid dynasty
+Iêmen aiúbida (Al-Masud Yusuf)|Emirado|de al-Masud Yusuf, filho de al-Kamil|blank|Al-Mas'ud Yusuf
+Lakhnauti (Bakhtiyar Khalji)|Conquista ghúrida|do general Bakhtiyar Khalji, assassinado em 1206|blank|Muhammad bin Bakhtiyar Khalji
+Multan e Uch (Qabacha)|Sultanato|de Nasir ad-Din Qabacha, independente desde 1210|blank|Nasir ad-Din Qabacha
+Lahore, Multan e Uch (Qabacha)|Sultanato|de Nasir ad-Din Qabacha, que perdeu Lahore para Iltutmish em 1217|blank|Nasir ad-Din Qabacha
+Gwalior (pariharas)|Reino|dos pariharas, de volta depois da morte de Aibak|blank|Gwalior Fort
+Reino dos Sena|Reino|de Lakshmana Sena, em Bengala|blank|Lakshmana Sena
+Reino dos Sena (Vikrampur)|Reino|dos Sena, no leste de Bengala, depois de perderem Nadia e Lakhnauti|blank|Sena dynasty
+Reino Solanki de Guzerate|Reino|de Bhima II|blank|Chaulukya dynasty
+Reino Pandya (vassalo dos Chola)|Reino|vassalo de Kulothunga III até a revolta de Maravarman Sundara, em 1216|blank|Pandya dynasty
+Reino de Polonnaruwa|Reino|de muitos reis breves, até a invasão de Kalinga Magha em 1215|blank|Kingdom of Polonnaruwa
+Reino de Polonnaruwa (Kalinga Magha)|Reino|de Magha de Kalinga, desde 1215|blank|Kalinga Magha
+Rohana e Maya (chefes locais)|Chefias|do sul, fora do domínio de Kalinga Magha|blank|Transitional period of Sri Lanka
+Chefias do alto Assam (morans e borahis)|Chefias|antes da chegada dos ahoms|blank|Ahom kingdom
+Champa (ocupação khmer)|Província do Império Khmer|de 1203 a 1220|blank|Champa
+Đại Việt (dinastia Lý)|Império|dos últimos Lý, já sob a influência da família Trần|blank|Lý dynasty
+Reino de Kediri|Reino|de Kertajaya, vencido por Ken Arok de Singhasari em 1222|blank|Kediri (historical kingdom)
+Império de Gana|Império|já em declínio; conquistado pelos sossos por volta de 1203|blank|Ghana Empire
+Império Sosso|Império|de Sumanguru Kanté, que tomou Gana por volta de 1203|blank|Sosso Empire
+Reino de Gao|Reino|dos reis songais|blank|Gao Empire
+Reino de Mapungubwe|Reino|no vale do Limpopo|blank|Kingdom of Mapungubwe

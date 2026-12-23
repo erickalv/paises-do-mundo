@@ -1,0 +1,153 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Império Mongol|1206|1224|Gengis Khan|grão-cã|Genghis Khan
+Dinastia Song (sul)|1200|1223|Ningzong|imperador|Emperor Ningzong
+Dinastia Song (sul)|1224|1224|Lizong|imperador|Emperor Lizong
+Dinastia Jin|1200|1207|Zhangzong|imperador|Emperor Zhangzong of Jin
+Dinastia Jin|1208|1212|Wanyan Yongji|imperador|Wanyan Yongji
+Dinastia Jin|1213|1223|Xuanzong|imperador|Emperor Xuanzong of Jin
+Dinastia Jin|1224|1224|Aizong|imperador|Emperor Aizong of Jin
+Xia Ocidental (tangutes)|1200|1205|Huanzong|imperador|Emperor Huanzong of Western Xia
+Xia Ocidental (tangutes)|1206|1210|Xiangzong|imperador|Emperor Xiangzong of Western Xia
+Xia Ocidental (tangutes)|1211|1222|Shenzong|imperador|Emperor Shenzong of Western Xia
+Xia Ocidental (tangutes)|1223|1224|Xianzong|imperador|Emperor Xianzong of Western Xia
+Xia Oriental (Puxian Wannu)|1215|1224|Puxian Wannu|rei|Puxian Wannu
+Kara Khitai (Liao Ocidental)|1200|1210|Yelü Zhilugu|imperador|Yelü Zhilugu
+Kara Khitai (Kuchlug)|1211|1217|Kuchlug|imperador|Kuchlug
+Império Corásmio (Muhammad II)|1200|1219|Muhammad II|xá|Muhammad II of Khwarazm
+Império Corásmio (Jalal al-Din)|1220|1224|Jalal al-Din Mingburnu|sultão|Jalal al-Din Mangburni
+Império Ghúrida (Ghiyath e Muizz al-Din)|1200|1202|Ghiyath al-Din Muhammad|sultão|Ghiyath al-Din Muhammad
+Império Ghúrida (Muizz al-Din)|1203|1205|Muizz al-Din Muhammad|sultão|Muhammad of Ghor
+Ghazni (Tajuddin Yildiz)|1206|1214|Tajuddin Yildiz|sultão|Taj al-Din Yildiz
+Reino da França|1200|1222|Filipe II Augusto|rei|Philip II of France
+Reino da França|1223|1224|Luís VIII|rei|Louis VIII of France
+Império Angevino (João Sem Terra)|1200|1203|João Sem Terra|rei da Inglaterra|John, King of England
+Reino da Inglaterra|1200|1215|João Sem Terra|rei|John, King of England
+Reino da Inglaterra|1216|1224|Henrique III|rei|Henry III of England
+Reino da Escócia|1200|1213|Guilherme, o Leão|rei|William the Lion
+Reino da Escócia|1214|1224|Alexandre II|rei|Alexander II of Scotland
+Gwynedd (Llywelyn, o Grande)|1200|1224|Llywelyn, o Grande|príncipe|Llywelyn the Great
+Powys (Gwenwynwyn)|1200|1215|Gwenwynwyn|príncipe|Gwenwynwyn ab Owain Cyfeiliog
+Condado de Toulouse (Raimundo VI)|1200|1221|Raimundo VI|conde|Raymond VI of Toulouse
+Condado de Toulouse (Raimundo VII)|1222|1224|Raimundo VII|conde|Raymond VII of Toulouse
+Terras de Simão de Montfort|1209|1217|Simão de Montfort|senhor|Simon de Montfort, 5th Earl of Leicester
+Terras de Amaury de Montfort|1218|1223|Amaury de Montfort|senhor|Amaury de Montfort (died 1241)
+Ducado da Bretanha (Artur I)|1200|1202|Artur I|duque|Arthur I, Duke of Brittany
+Ducado da Bretanha (Alice e Guido de Thouars)|1203|1212|Alice|duquesa|Alix, Duchess of Brittany
+Condado de Flandres (Balduíno IX)|1200|1205|Balduíno IX|conde|Baldwin I, Latin Emperor
+Condado de Flandres (Joana)|1206|1224|Joana|condessa|Joan, Countess of Flanders
+Condado da Provença (Afonso II)|1200|1208|Afonso II|conde|Alfonso II, Count of Provence
+Condado da Provença (Raimundo Berengário IV)|1209|1224|Raimundo Berengário IV|conde|Ramon Berenguer IV, Count of Provence
+Franco-Condado (Joana I)|1200|1204|Joana I|condessa|Joan I, Countess of Burgundy
+Franco-Condado (Beatriz II)|1205|1207|Beatriz II|condessa|Beatrice II, Countess of Burgundy
+Condado de Luxemburgo (Ermesinda)|1200|1224|Ermesinda|condessa|Ermesinde, Countess of Luxembourg
+Ducado da Borgonha (Odo III)|1200|1217|Odo III|duque|Odo III, Duke of Burgundy
+Ducado da Borgonha (Hugo IV)|1218|1224|Hugo IV|duque|Hugh IV, Duke of Burgundy
+Ducado da Baviera (Luís I)|1200|1224|Luís I|duque|Louis I, Duke of Bavaria
+Reino da Boêmia (Otacar I)|1200|1224|Otacar I|rei|Ottokar I of Bohemia
+Áustria e Estíria (Leopoldo VI)|1200|1224|Leopoldo VI|duque|Leopold VI, Duke of Austria
+Landgraviato da Turíngia (ludovíngios)|1200|1216|Hermano I|landgrave|Hermann I, Landgrave of Thuringia
+Landgraviato da Turíngia (ludovíngios)|1217|1224|Luís IV|landgrave|Louis IV, Landgrave of Thuringia
+Marca de Meissen (Dietrich)|1200|1220|Dietrich|margrave|Theodoric I, Margrave of Meissen
+Marca de Meissen (Henrique, o Ilustre)|1221|1224|Henrique, o Ilustre|margrave|Henry III, Margrave of Meissen
+Reino da Sicília (Frederico II)|1200|1224|Frederico II|rei|Frederick II, Holy Roman Emperor
+Reino de Leão|1200|1224|Afonso IX|rei|Alfonso IX of León
+Reino de Castela|1200|1213|Afonso VIII|rei|Alfonso VIII of Castile
+Reino de Castela|1214|1216|Henrique I|rei|Henry I of Castile
+Reino de Castela|1217|1224|Fernando III|rei|Ferdinand III of Castile
+Coroa de Aragão|1200|1212|Pedro II|rei|Peter II of Aragon
+Coroa de Aragão|1213|1224|Jaime I|rei|James I of Aragon
+Reino de Navarra|1200|1224|Sancho VII|rei|Sancho VII of Navarre
+Reino de Portugal|1200|1210|Sancho I|rei|Sancho I of Portugal
+Reino de Portugal|1211|1222|Afonso II|rei|Afonso II of Portugal
+Reino de Portugal|1223|1224|Sancho II|rei|Sancho II of Portugal
+Califado Almóada|1200|1212|An-Nasir|califa|Muhammad al-Nasir
+Califado Almóada|1213|1223|Al-Mustansir|califa|Yusuf II, Almohad caliph
+Reino da Hungria|1200|1203|Emerico|rei|Emeric, King of Hungary
+Reino da Hungria|1204|1204|Ladislau III|rei|Ladislaus III of Hungary
+Reino da Hungria|1205|1224|André II|rei|Andrew II of Hungary
+Reino da Dinamarca|1200|1201|Canuto VI|rei|Canute VI of Denmark
+Reino da Dinamarca|1202|1224|Valdemar II|rei|Valdemar II of Denmark
+Reino da Noruega|1200|1201|Sverre|rei|Sverre of Norway
+Reino da Noruega|1204|1216|Inge II|rei|Inge II of Norway
+Reino da Noruega|1217|1224|Haakon IV|rei|Haakon IV
+Reino da Sérvia|1200|1201|Estêvão Nemanjić|grão-príncipe|Stefan the First-Crowned
+Reino da Sérvia|1204|1216|Estêvão Nemanjić|grão-príncipe|Stefan the First-Crowned
+Reino da Sérvia|1217|1224|Estêvão, o Primeiro Coroado|rei|Stefan the First-Crowned
+Império Bizantino|1200|1202|Aleixo III Ângelo|imperador|Alexios III Angelos
+Império Bizantino|1203|1203|Isaac II e Aleixo IV|imperadores|Alexios IV Angelos
+Império de Niceia|1205|1220|Teodoro I Láscaris|imperador|Theodore I Laskaris
+Império de Niceia|1221|1224|João III Ducas Vatatzes|imperador|John III Doukas Vatatzes
+Império de Trebizonda|1204|1221|Aleixo I|imperador|Alexios I of Trebizond
+Império de Trebizonda|1222|1224|Andrônico I|imperador|Andronikos I of Trebizond
+Império Latino|1204|1204|Balduíno I|imperador|Baldwin I, Latin Emperor
+Império Latino|1206|1215|Henrique de Flandres|imperador|Henry, Latin Emperor
+Império Latino|1221|1224|Roberto de Courtenay|imperador|Robert I, Latin Emperor
+Reino de Tessalônica|1204|1206|Bonifácio de Montferrat|rei|Boniface I, Marquis of Montferrat
+Reino de Tessalônica|1207|1223|Demétrio de Montferrat|rei|Demetrius of Montferrat
+Despotado do Épiro (Miguel I)|1205|1214|Miguel I Comneno Ducas|governante|Michael I Komnenos Doukas
+Despotado do Épiro (Teodoro)|1215|1224|Teodoro Comneno Ducas|governante|Theodore Komnenos Doukas
+Império Búlgaro (Kaloyan)|1200|1206|Kaloyan|czar|Kaloyan of Bulgaria
+Império Búlgaro (Boril)|1207|1217|Boril|czar|Boril of Bulgaria
+Império Búlgaro (João Asen II)|1218|1224|João Asen II|czar|Ivan Asen II of Bulgaria
+Prosek (Estrez)|1208|1214|Estrez|governante|Strez
+Ródope (Alexis Slav)|1208|1224|Alexis Slav|déspota|Alexius Slav
+Corinto e Argólida (Leão Sgouros)|1203|1207|Leão Sgouros|senhor|Leo Sgouros
+Principado da Acaia (Guilherme de Champlitte)|1205|1208|Guilherme de Champlitte|príncipe|William of Champlitte
+Principado da Acaia (Godofredo I)|1209|1224|Godofredo I de Villehardouin|príncipe|Geoffrey I of Villehardouin
+Creta (Enrico Pescatore, genovês)|1206|1210|Enrico Pescatore|senhor|Enrico Pescatore
+Reino da Geórgia|1200|1212|Tamar|rainha|Tamar of Georgia
+Reino da Geórgia|1213|1222|Jorge IV|rei|George IV of Georgia
+Reino da Geórgia|1223|1224|Rusudan|rainha|Rusudan of Georgia
+Reino Armênio da Cilícia|1200|1218|Leão I|rei|Leo I, King of Armenia
+Sultanato de Rum|1200|1203|Suleiman II|sultão|Suleiman II of Rûm
+Sultanato de Rum|1205|1210|Kaykhusraw I|sultão|Kaykhusraw I
+Sultanato de Rum|1211|1219|Kaykaus I|sultão|Kaykaus I
+Sultanato de Rum|1220|1224|Kaykubad I|sultão|Kayqubad I
+Sultanato Aiúbida (Al-Adil)|1200|1217|Al-Adil|sultão|Al-Adil I
+Sultanato Aiúbida do Egito|1218|1224|Al-Kamil|sultão|Al-Kamil
+Aiúbidas de Damasco|1218|1224|Al-Muazzam Isa|sultão|Al-Mu'azzam Isa
+Aiúbidas de Alepo|1200|1215|Az-Zahir Ghazi|sultão|Az-Zahir Ghazi
+Aiúbidas de Alepo|1216|1224|Al-Aziz Muhammad|sultão|Al-Aziz Muhammad
+Aiúbidas da Jazira (Al-Ashraf Musa)|1218|1224|Al-Ashraf Musa|sultão|Al-Ashraf Musa ibn Adil
+Iêmen aiúbida (Al-Masud Yusuf)|1215|1224|Al-Masud Yusuf|emir|Al-Mas'ud Yusuf
+Erbil (Gökböri)|1200|1224|Gökböri|emir|Gökböri
+Califado Abássida|1200|1224|An-Nasir|califa|Al-Nasir
+Estado nizari (Alamut)|1200|1209|Muhammad II|imã|Muhammad II of Alamut
+Estado nizari (Alamut)|1210|1220|Hassan III|imã|Hassan III of Alamut
+Estado nizari (Alamut)|1221|1224|Ala al-Din Muhammad|imã|Muhammad III of Alamut
+Atabeis do Azerbaijão (eldiguzidas)|1200|1209|Abu Bakr|atabei|Eldiguzids
+Atabeis do Azerbaijão (eldiguzidas)|1210|1224|Uzbek|atabei|Eldiguzids
+Ghazni e Bamiyan (qarlughidas)|1224|1224|Hasan Qarlugh|rei|Qarlughids
+Bispado da Livônia (Riga)|1201|1201|Alberto de Riga|bispo|Albert of Riga
+Principado de Jersika|1203|1208|Visvaldis|príncipe|Principality of Jersika
+Principado de Jersika (feudo do bispo de Riga)|1209|1224|Visvaldis|príncipe|Principality of Jersika
+Principado de Koknese|1200|1207|Vetseke|príncipe|Principality of Koknese
+Galícia e Volínia (Romano, o Grande)|1200|1204|Romano, o Grande|príncipe|Roman the Great
+Galícia e Volínia (Daniel)|1205|1205|Daniel|príncipe|Daniel of Galicia
+Galícia (Daniel)|1211|1211|Daniel|príncipe|Daniel of Galicia
+Volínia (Daniel)|1215|1224|Daniel|príncipe|Daniel of Galicia
+Reino da Galícia (Colomano da Hungria)|1214|1220|Colomano|rei|Coloman of Galicia-Lodomeria
+Galícia (Mstislav, o Audaz)|1221|1224|Mstislav, o Audaz|príncipe|Mstislav Mstislavich
+Grão-Principado de Moscou|1200|1211|Vsevolod, o Grande Ninho|grão-príncipe|Vsevolod the Big Nest
+Grão-Principado de Moscou|1218|1224|Jorge II|grão-príncipe|Yuri II of Vladimir
+Cracóvia e Grande Polônia (Mieszko, o Velho)|1200|1201|Mieszko, o Velho|alto duque|Mieszko III the Old
+Cracóvia (Ladislau III)|1202|1205|Ladislau III|alto duque|Władysław III Spindleshanks
+Cracóvia (Mieszko, duque de Ratibor)|1210|1210|Mieszko|alto duque|Mieszko IV Tanglefoot
+Cracóvia e Sandomierz (Leszek, o Branco)|1206|1224|Leszek, o Branco|alto duque|Leszek the White
+Sandomierz e Mazóvia (Leszek, o Branco)|1200|1204|Leszek, o Branco|duque|Leszek the White
+Sandomierz (Leszek, o Branco)|1205|1210|Leszek, o Branco|duque|Leszek the White
+Mazóvia e Cujávia (Conrado I)|1205|1224|Conrado I|duque|Konrad I of Masovia
+Grande Polônia (Ladislau III)|1202|1224|Ladislau III|duque|Władysław III Spindleshanks
+Kalisz (Ladislau Odonic)|1207|1216|Ladislau Odonic|duque|Władysław Odonic
+Sultanato de Délhi (dinastia mameluca)|1206|1209|Qutb al-Din Aibak|sultão|Qutb ud-Din Aibak
+Sultanato de Délhi (dinastia mameluca)|1211|1224|Iltutmish|sultão|Iltutmish
+Multan e Uch (Qabacha)|1217|1224|Nasir ad-Din Qabacha|sultão|Nasir ad-Din Qabacha
+Lahore, Multan e Uch (Qabacha)|1210|1216|Nasir ad-Din Qabacha|sultão|Nasir ad-Din Qabacha
+Lakhnauti (Bakhtiyar Khalji)|1204|1205|Bakhtiyar Khalji|governador|Muhammad bin Bakhtiyar Khalji
+Reino dos Sena|1200|1203|Lakshmana Sena|rei|Lakshmana Sena
+Reino de Polonnaruwa (Kalinga Magha)|1215|1224|Kalinga Magha|rei|Kalinga Magha
+Reino de Kediri|1200|1221|Kertajaya|rei|Kertajaya
+Império Khmer|1200|1217|Jayavarman VII|rei|Jayavarman VII
+Đại Việt (dinastia Lý)|1200|1209|Lý Cao Tông|imperador|Lý Cao Tông
+Đại Việt (dinastia Lý)|1210|1223|Lý Huệ Tông|imperador|Lý Huệ Tông
+Đại Việt (dinastia Lý)|1224|1224|Lý Chiêu Hoàng|imperatriz|Lý Chiêu Hoàng

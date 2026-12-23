@@ -45,7 +45,7 @@ def regras(NE):
     (box(5,52.7,6.6,53.6),{'Frísia (governo do duque da Saxônia)'},[(1300,1497,FRI)]),
     (box(24,21,38,32),{'Egito (eialete otomano)'},[(1300,1516,'@31.24,30.04')]),
     (box(73.5,14.5,75,16.3),{'Sultanato de Bijapur'},[(1300,1471,'@76.46,15.33'),(1472,1489,'@77.53,17.91')]),   # Goa: tomada pelos bahmânidas em 1472
-    (box(6.7,44.3,7.4,44.9),{'Marquesado de Saluzzo (França)'},[(1300,1547,'Marquesado de Saluzzo')]),   # a França só o anexou em 1548
+    (box(6.7,44.3,7.75,44.95),{'Marquesado de Saluzzo (França)'},[(1300,1547,'Marquesado de Saluzzo')]),   # a França só o anexou em 1548
     (box(45.5,41.2,47.3,42.2),{'Comunidades livres de Djaro-Belokani'},[(1300,1615,'@45.47,41.92')]),   # depois da devastação da Caquétia por Abas I
     (box(70.5,36.5,75.2,39.6),{'Canatos uzbeques e Badakhshan'},[(1300,1599,'@71.55,37.6')]),
     (box(60,39,72,45),{'Canato de Bukhara'},[(1300,1499,'@64.42,39.77')]),   # Quizil Cum: de quem tinha Bucara até Xaibani (1500)
@@ -122,6 +122,8 @@ def regras(NE):
     # terra de Pskov: Opochka (1414) e a fronteira do sul, até Moscou anexar Pskov (1510). Wikipedia: Opochka, Pskov Republic
     (box(27.9,56.1,29.0,57.15),{'República de Novgorod','Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
     (box(27.2,57.6,27.95,58.0),{'Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
+    (Point(30.53,56.34).buffer(.3),{'Grão-Ducado da Lituânia'},[(1200,1477,'República de Novgorod'),(1478,1499,'Grão-Principado de Moscou')]),
+    (Point(30.53,56.34).buffer(.5),{'Grão-Principado de Moscou'},[(1200,1477,'República de Novgorod')]),   # Wikipedia: Velikiye Luki (de Novgorod)
     (box(29.5,56.85,30.8,57.4),{'Grão-Principado de Moscou'},[(1300,1477,'República de Novgorod')]),
     # Argólida e Ática: em volta de Argos, a Moreia dos Paleólogos até 1460; a Ática, do ducado de Atenas até 1456. Wikipedia: Despotate of the Morea, Duchy of Athens
     (box(22.4,37.2,23.35,37.96),{'Império Otomano'},[(1430,1459,'@22.4,37.5')]),
@@ -144,8 +146,18 @@ def regras(NE):
     (box(58,52,80,62),{'Canato de Sibir',"Canato de Tiumen (Abu'l-Khayr)",'Canato de Tiumen (Hajji Muhammad)'},[(1000,1419,'Horda de Ouro')]),   # Wikipedia: Khanate of Sibir
     # jurchéns Haixi (Hada, Hoifa, Ula e Yehe): só aparecem na fronteira Ming na década de 1520. Wikipedia: Haixi Jurchens
     (box(121,40,131,48),{f'{n} (jurchéns)' for n in ('Hada','Hoifa','Ula','Yehe')},[(1000,1519,'Tribos jurchéns')]),
+    (box(44,37,92,57),{CAZ},[(1000,1464,AKS)]),   # o que sobra no norte da província de Zhambyl (Moiynkum) segue o vale do Chu até Kerei e Janibek (1465)
+    # Garh Kundar (perto de Orchha e Jhansi) foi a sede dos bundelas do fim do século XIII até a mudança para Orchha, sob Rudra Pratap (1501-1531). Wikipedia: Garh Kundar, Orchha State
+    (box(78.2,24.8,79.3,25.75),{'Sultanato de Délhi (dinastia Lodi)'},[(1347,1525,'@79.87,25.29')]),
+    # Bahlul Lodi: dono do Punjab antes de ocupar Délhi em 1451. Wikipedia: Bahlul Khan Lodi
+    (box(77.1,24,82,30.6),{'Sultanato de Délhi (dinastia Lodi)'},[(1431,1450,'Sultanato de Délhi (dinastia Sayyid)')]),
+    (box(69,26,82,35),{'Sultanato de Délhi (dinastia Lodi)'},[(1431,1450,'Punjab (Bahlul Lodi)')]),
     ]
-FICHA={UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e se desfez depois da morte dele, em 1468",'blank','Uzbek Khanate','Islã sunita'),
+# restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
+NASCE={'Pérsia':1501,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
+    'Império Mogol':1526,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
+FICHA={'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
+UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e se desfez depois da morte dele, em 1468",'blank','Uzbek Khanate','Islã sunita'),
 'Império Majapahit':('Império','hindu-budista do leste de Java, em declínio no século XV','blank','Majapahit','Hinduísmo'),
 'Caiapós do sul (panarás)':('Povos indígenas','','blank','Panará','Religiões tradicionais'),
 'Béarn (principado soberano)':('Principado','dos viscondes de Foix e depois dos Albret, reis de Navarra; soberano desde 1347 e unido à França em 1620','blank','Béarn','Cristianismo católico'),
@@ -206,5 +218,10 @@ def remenda(B,E,_p,cria,NE,a,b):
                     while j+1 in falta: j+=1
                     B.append(dict(y0=i,y1=j,c=0,z=zz,e=e,g=_p(G),f='remenda.py (fontes ao lado de cada regra)')); falta-=set(range(i,j+1))
                 anos.setdefault(e,set()).update(range(m,n+1)); print('remenda',m,n,'/'.join(sorted(de))[:40],'->',nome(e,m),round(G.area,2))
-    B[:]=[f for f in B if not f['g'].is_empty]
+    for f in [f for f in B if f['e'][:2]=='c-' and f['g'].area<.05]:
+        n0=NASCE.get(nome(f['e'],f['y0']))
+        if n0 and f['y0']<n0:
+            print('remenda resto',f['y0'],min(f['y1'],n0-1),nome(f['e'],f['y0']),round(f['g'].area,4))
+            f['y0']=n0
+    B[:]=[f for f in B if not f['g'].is_empty and f['y0']<=f['y1']]
     return anos

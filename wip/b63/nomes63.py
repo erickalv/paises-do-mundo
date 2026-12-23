@@ -96,6 +96,8 @@ TRA=NE['GRC'].intersection(box(23.3,40.55,26.7,41.8)); ROD=NE['BGR'].intersectio
 corta('1225-1229','GRC BGR TUR MKD',unary_union([TRA,ROD,EDI,MKD_,WMK,TSL,CMK,EPR]),TSS,None)
 for t_,n_ in BUY: corta(t_,'GRC BGR TUR MKD',unary_union([TRA.difference(CMK),ROD,EDI,MKD_,WMK]),n_,None)
 corta('1230-1245','GRC',CMK,TSD,None); corta('1230-1240','GRC',TSL,TSD,None)
+corta('1225-1227','BGR',NE['BGR'].intersection(box(23.1,41.35,24.6,41.95)),'Ródope (Alexis Slav)',None); corta('1225-1229','BGR',NE['BGR'].intersection(box(24.2,41.95,25.4,42.45)),'Ducado de Filipópolis (Império Latino)',None)
+corta('1225-1234','MRT',NE['MRT'].intersection(bola(-7.97,15.77,1.4)),'Império Sosso',None)
 LAT=NE['TUR'].intersection(box(27.0,40.0,29.2,42.1)).difference(NE['TUR'].intersection(box(26,39.8,29.4,40.42))); GAL=NE['TUR'].intersection(Polygon([(26.1,40.0),(26.4,40.2),(26.8,40.5),(27.4,40.75),(27.4,40.98),(26.0,40.7)]))
 corta('1225-1234','TUR',LAT.intersection(EUR_T).union(GAL),'Império Latino',None); corta('1235-1246','TUR',LAT.intersection(EUR_T).difference(GAL),'Império Latino',None); corta('1247-1249','TUR',NE['TUR'].intersection(box(28.0,40.95,29.12,41.35)),'Império Latino (Constantinopla)',None)
 corta('1225-1247','GRC',bola(28.0,36.2,.35),'Rodes (família Gabalas)',None); corta('1248-1249','GRC',bola(28.0,36.2,.35),'Rodes (Gênova)',None)

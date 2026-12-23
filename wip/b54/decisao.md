@@ -6,7 +6,7 @@ Segunda parte do bloco 4.1 (1450–1499), com a queda de Constantinopla, da Sér
 - A mesma dos blocos anteriores: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. A divisão parte da de 1475, já corrigida, e muda só o que era diferente.
 - Vale quem governava de fato em 31/dez. Guerras, ocupações e reinos sem fronteira traçada entram por cima, em **linha solta**, desenhados pelas cidades de cada lado (`pontos54.txt`).
 - Onde duas fontes discordam e não apareceu uma terceira que decidisse, ficou a opção mais conservadora: o governo mais antigo, a área menor, ou o campo vazio.
-- **Prova:** @PROVA@
+- **Prova:** cidade por cidade: 2444 de 2470 conferem com o esperado neste bloco; as 26 restantes são lugares onde o mapa do app já mostra o mesmo nome (Japão, Chipre e Jolo). Nos blocos de 1475 a 1899 as diferenças são correções posteriores já registradas; de 1870 em diante confere tudo, menos Menton em 1940 (já conhecido).
 
 ## Bálcãs, Mar Egeu e Mar Negro
 - **Império Bizantino** até 31/dez/1452, com a Trácia até Selímbria e a costa de Mesembria. **Moreia** até 1459; **Monemvasia** do papa de 1460 a 1463 e de Veneza desde 1464. **Atenas** dos Acciaiuoli até 1455 (a Acrópole resistiu até 1458). **Negroponto** veneziana até 1469. **Argos** até 1462.
@@ -57,5 +57,8 @@ Segunda parte do bloco 4.1 (1450–1499), com a queda de Constantinopla, da Sér
 - **Azov** é a Tana de venezianos e genoveses até 1474. **Cabo Verde** fica sem dono até 1461. **Shaki** só é canato no século XVIII; antes, senhores locais. **Moers** só passa aos Neuenahr em 1519. **Urbino** é ducado desde 1474 e a **Frísia Oriental**, condado desde outubro de 1464.
 - **Hada, Hoifa, Ula e Yehe** só aparecem como reinos desde 1520; antes, tribos jurchéns.
 - **Religião:** 34 Estados alemães, a Livônia e Neuchâtel apareciam como protestantes desde 1450, e os reinos de Celebes, Sumatra e Bornéu como muçulmanos antes da conversão. Agora cada um muda no ano da mudança (`reforma.txt`, com o artigo de onde veio a data). Onde a data local não foi achada, o campo fica vazio de 1518 a 1554.
+- **Punjab** de Bahlul Lodi até ele tomar Délhi em 1451; antes, Délhi dos Sayyid só com a região da cidade. **Bundelkhand** com chefes locais até a fundação de Orchha (1501) e **Terai central** com chefes locais até os Sen.
+- **Saluzzo** marquesado à parte, não da Saboia, até 1547.
+- **Nomes antes da fundação:** reinos que apareciam séculos antes de existir (Gowa, Bone, Denkyira, Mombaça e outros) têm nome próprio até a data do artigo (`funda.txt`).
 - **Descrições** que citavam governantes de séculos depois só valem desde a época deles (`textos.txt`).
 - **Interior do Brasil** até 1869: decisão própria (`2026-12-24-interior-do-brasil-1534-1869.md`).
