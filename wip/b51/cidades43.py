@@ -541,7 +541,7 @@ Seul 126.98 37.57|1683 Reino de Jos;1691 Reino de Jos;1699 Reino de Jos
 Argel 3.06 36.75|1683 Regência;1691 Regência;1699 Regência
 Fez -5.0 34.03|1683 Marrocos;1691 Marrocos;1699 Marrocos
 El_Jadida -8.5 33.25|1683 Mazagão;1691 Mazagão;1699 Mazagão
-Túnis 10.17 36.8|1683 Beilhique;1691 Beilhique;1699 Beilhique
+Túnis 10.17 36.8|1683 Tunísia otomana;1691 Tunísia otomana;1699 Tunísia otomana
 Murzuq 13.92 25.92|1683 Fezzan;1691 Fezzan;1699 Fezzan
 Sennar 33.57 13.55|1683 Sultanato Funje;1691 Sultanato Funje;1699 Sultanato Funje
 El_Obeid 30.22 13.18|1683 Sultanato Fun;1691 Sultanato Fun;1699 Sultanato Fun

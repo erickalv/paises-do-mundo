@@ -51,13 +51,13 @@ def tudo(reg,fac,txt):
 muda('cem',"""1400-1416 v, 1417-1419 n: Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche
 1400-1417 v, 1418-1419 n: Falaise;Vire;Coutances;Saint-Lô;Carentan;Valognes;Avranches;Évreux;Louviers;Bernay;Pont-Audemer
 1400-1418 v, 1419 n: Rouen;Vernon;Mantes;Dieppe;Fécamp;Gournay-en-Bray;Neufchâtel-en-Bray;Gisors;Pontoise;Montivilliers
-1400-1419 v: Paris;Saint-Denis;Versailles;Chartres;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Rethel;Sézanne;Nogent-sur-Seine;Amiens;Abbeville;Saint-Quentin;Doullens;Langres;Chaumont;Melun;Sens
+1400-1419 v: Paris;Saint-Denis;Versailles;Chartres;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Amiens;Abbeville;Saint-Quentin;Doullens;Langres;Chaumont;Melun;Sens
 1400-1420 v: Dreux
 1400-1421 v: Meaux;Compiègne;Château-Thierry
 1400-1424 v: Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe
 1400-1419 v: Péronne;Montdidier;Roye;Boulogne-sur-Mer
 1400-1419 v, 1420-1423 e: Mâcon;Auxerre;Bar-sur-Seine""")
-muda('cem','1400-1403 nv, 1404-1417 v, 1418-1419 n: Cherbourg')   # de Carlos III de Navarra até 1404
+muda('cem','1400-1403 nv, 1404-1417 v, 1418-1419 n: Cherbourg'); muda('cem','1400-1403 b, 1404-1419 v: Rethel'); muda('cem','1400-1403 b: Nevers;Cosne-Cours-sur-Loire')   # de Carlos III de Navarra até 1404
 linha('cem','FR','n 1415-1419, e 1420-1424, v 1400-1414: Harfleur@49.507,0.198')
 # Ordem Teutônica: a Samogícia de 1398 à revolta de 1409; Dobrzyń até o resgate de 1405 e de novo em 1409. Smolensk de Yuri, 1401-1404. Podólia ocidental da Coroa polonesa até 1411
 muda('les',"""1400-1408 k: Šiauliai;Raseiniai;Telšiai

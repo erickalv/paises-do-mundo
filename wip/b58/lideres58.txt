@@ -1,0 +1,59 @@
+Horda de Ouro|1350|1356|Jani Beg|cã|Jani Beg
+Horda de Ouro|1357|1358|Berdi Beg|cã|Berdi Beg
+Marca de Brandemburgo (Wittelsbach)|1351|1364|Luís, o Romano|margrave|Louis II, Elector of Brandenburg
+Marca de Brandemburgo (Wittelsbach)|1365|1372|Oto, o Preguiçoso|eleitor|Otto V, Duke of Bavaria
+Ducado de Świdnica-Jawor (Bolko II)|1350|1367|Bolko II|duque|Bolko II the Small
+Condado do Tirol (Margarida e os Wittelsbach)|1350|1362|Margarida|condessa|Margaret, Countess of Tyrol
+Terras dos Habsburgo (Alberto II)|1350|1357|Alberto II|duque|Albert II, Duke of Austria
+Terras dos Habsburgo (Rodolfo IV)|1358|1364|Rodolfo IV|duque|Rudolf IV, Duke of Austria
+Alta Baviera (Luís V e Meinardo)|1350|1360|Luís V|duque|Louis V, Duke of Bavaria
+Alta Baviera (Luís V e Meinardo)|1361|1362|Meinardo|duque|Meinhard III, Count of Gorizia-Tyrol
+Ducado da Baviera (Estêvão II)|1363|1374|Estêvão II|duque|Stephen II, Duke of Bavaria
+Condado de Luxemburgo (Carlos IV)|1350|1352|Carlos IV|conde|Charles IV, Holy Roman Emperor
+Ducado de Brabante (João III)|1350|1354|João III|duque|John III, Duke of Brabant
+Reino da Suécia (Magnus IV)|1350|1363|Magnus Eriksson|rei|Magnus IV of Sweden
+Reino da Noruega (Magnus VII)|1350|1354|Magnus Eriksson|rei|Magnus IV of Sweden
+Borgonha, Artois e Franco-Condado (Filipe de Rouvres)|1350|1360|Filipe de Rouvres|duque|Philip I, Duke of Burgundy
+Principado da Aquitânia (Eduardo, o Príncipe Negro)|1362|1371|Eduardo, o Príncipe Negro|príncipe|Edward the Black Prince
+Viterbo e Orvieto (Giovanni di Vico)|1350|1353|Giovanni di Vico|prefeito|Giovanni di Vico
+Reino da Sicília (Luís)|1350|1354|Luís|rei|Louis, King of Sicily
+Império Búlgaro (João Alexandre)|1350|1370|João Alexandre|imperador|Ivan Alexander of Bulgaria
+Império Sérvio|1350|1354|Estêvão Dušan|imperador|Stefan Dušan
+Império Sérvio|1355|1370|Estêvão Uroš V|imperador|Stefan Uroš V
+Reino de Prilep (Vukašin)|1365|1370|Vukašin Mrnjavčević|rei|Vukašin Mrnjavčević
+Terras de Nikola Altomanović|1367|1372|Nikola Altomanović|župan|Nikola Altomanović
+Épiro e Tessália (Nicéforo II Orsini)|1356|1358|Nicéforo II Orsini|déspota|Nikephoros II Orsini
+Épiro e Tessália (Simeão Uroš)|1359|1365|Simeão Uroš|imperador|Simeon Uroš
+Tessália (Simeão Uroš)|1366|1369|Simeão Uroš|imperador|Simeon Uroš
+Tessália (João Uroš)|1370|1372|João Uroš|imperador|John Uroš
+Principado da Acaia (Roberto de Tarento)|1350|1363|Roberto de Tarento|príncipe|Robert, Prince of Taranto
+Principado da Acaia (Filipe II de Tarento)|1370|1372|Filipe II de Tarento|príncipe|Philip II, Prince of Taranto
+Reino Armênio da Cilícia|1350|1361|Constantino III|rei|Constantine III, King of Armenia
+Reino Armênio da Cilícia|1362|1372|Constantino IV|rei|Constantine IV, King of Armenia
+Reino Armênio da Cilícia|1374|1374|Leão V|rei|Leo V, King of Armenia
+Emirado dos Chobânidas|1350|1356|Malek Ashraf|emir|Malek Ashraf
+Fars e Isfahan (Injuídas)|1350|1356|Abu Ishaq Inju|xá|Abu Ishaq Inju
+Yazd e Kerman (Muzafáridas)|1350|1352|Mubariz al-Din Muhammad|emir|Mubariz al-Din Muhammad
+Fars e Kerman (Muzafáridas)|1353|1356|Mubariz al-Din Muhammad|emir|Mubariz al-Din Muhammad
+Fars, Isfahan e Kerman (Muzafáridas)|1358|1374|Shah Shuja|xá|Shah Shoja Mozaffari
+Khorasan ocidental e Gorgan (Togha Temür)|1350|1352|Togha Temür|cã|Togha Temür
+Transoxiana (ocupação do Moghulistão)|1361|1362|Tughlugh Timur|cã|Tughlugh Timur
+Bengala ocidental (Ilyas Shah, Lakhnauti)|1350|1351|Shamsuddin Ilyas Shah|sultão|Shamsuddin Ilyas Shah
+Bengala oriental (Sonargaon)|1350|1351|Ikhtiyaruddin Ghazi Shah|sultão|Ikhtiyaruddin Ghazi Shah
+Sultanato de Bengala (dinastia Ilyas Shahi)|1352|1357|Shamsuddin Ilyas Shah|sultão|Shamsuddin Ilyas Shah
+Sultanato de Bengala (dinastia Ilyas Shahi)|1358|1389|Sikandar Shah|sultão|Sikandar Shah
+Naiaques de Warangal (Musunuri)|1350|1367|Kapaya Nayaka|rei|Musunuri Nayakas
+Império Yuan|1350|1367|Toghon Temür|imperador|Toghon Temür
+Song dos Turbantes Vermelhos (Han Lin'er)|1355|1362|Han Lin'er|imperador|Han Lin'er
+Tianwan (Xu Shouhui)|1351|1359|Xu Shouhui|imperador|Xu Shouhui
+Chen Han (Chen Youliang)|1360|1362|Chen Youliang|imperador|Chen Youliang
+Chen Han (Chen Youliang)|1363|1363|Chen Li|imperador|Chen Youliang
+Ming Xia (Ming Yuzhen)|1360|1361|Ming Yuzhen|governador|Ming Yuzhen
+Ming Xia (Ming Yuzhen)|1362|1365|Ming Yuzhen|imperador|Ming Yuzhen
+Ming Xia (Ming Yuzhen)|1366|1370|Ming Sheng|imperador|Ming Yuzhen
+Grande Zhou (Zhang Shicheng)|1353|1356|Zhang Shicheng|rei|Zhang Shicheng
+Domínio de Zhang Shicheng (vassalo dos Yuan)|1357|1362|Zhang Shicheng|governador|Zhang Shicheng
+Reino de Wu (Zhang Shicheng)|1363|1366|Zhang Shicheng|rei|Zhang Shicheng
+Domínio de Fang Guozhen|1356|1366|Fang Guozhen|chefe|Fang Guozhen
+Domínio de Zhu Yuanzhang (Nanquim)|1355|1363|Zhu Yuanzhang|duque|Hongwu Emperor
+Reino de Wu (Zhu Yuanzhang)|1364|1367|Zhu Yuanzhang|príncipe de Wu|Hongwu Emperor

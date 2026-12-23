@@ -151,6 +151,7 @@ muda('chich','1500-1521 cc: Pánuco;Tampico')
 tudo('ao','bao','1500-1519 jol'); tudo('ao','den','1500-1511 x')
 # extras53: Sinj cai em 1516; Bhagalpur e Deoghar do sultanato de Bengala (tratado de Barh, 1495); os Azai só em 1516
 muda('hung','1500-1515 h: Sinj;Trilj'); tudo('jap','az','1500-1515 x')
+linha('india','IN,PK,NP,BD','mw_ 1500-1518, rj 1519-1524: Chanderi@24.71,78.14')   # com Medini Rai e Rana Sanga depois da guerra com Malwa
 o=open('pontos52.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1500-1524 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

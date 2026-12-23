@@ -177,7 +177,8 @@ india|IN,PK,NP,BD|cd_|1375-1399|Junagadh@21.52,70.46;Porbandar@21.64,69.61
 india|IN,PK,NP,BD|rw|1375-1399|Rewa@24.53,81.3;Satna@24.6,80.83;Sidhi@24.4,81.88;Shahdol@23.3,81.36
 india|IN,PK,NP,BD|gm|1375-1399|Sagar@23.84,78.74;Damoh@23.83,79.44;Jabalpur@23.17,79.95;Mandla@22.6,80.37
 india|IN,PK,NP,BD|gg|1375-1399|Berhampur@19.31,84.79;Rayagada@19.17,83.42;Phulbani@20.48,84.23;Vizianagaram@18.11,83.4;Visakhapatnam@17.69,83.22;Jeypore@18.86,82.57;Cuttack@20.46,85.88;Puri@19.81,85.83;Balasore@21.49,86.93;Baripada@21.93,86.73;Kendrapara@20.5,86.42;Keonjhar@21.63,85.58;Dhenkanal@20.66,85.6;Bhadrak@21.06,86.5;Angul@20.84,85.1;Nayagarh@20.13,85.1
-india|IN,PK,NP,BD|rd|1375-1399|Rajahmundry@17.0,81.8;Masulipatam@16.18,81.13;Eluru@16.71,81.1
+india|IN,PK,NP,BD|rk|1375-1394|Rajahmundry@17.0,81.8;Masulipatam@16.18,81.13;Eluru@16.71,81.1
+india|IN,PK,NP,BD|rd|1395-1399|Rajahmundry@17.0,81.8;Masulipatam@16.18,81.13;Eluru@16.71,81.1
 india|IN,PK,NP,BD|rk|1375-1399|Vijayawada@16.51,80.63;Ongole@15.5,80.05;Guntur@16.3,80.44;Narasaraopet@16.23,80.05
 india|IN,PK,NP,BD|vj|1375-1399|Nellore@14.44,79.99;Kavali@14.91,79.99;Belgaum@15.85,74.5;Kittur@15.6,74.79;Savantwadi@15.9,73.82;Dharwad@15.46,75.01;Hubli@15.36,75.12;Gadag@15.43,75.63;Gajendragad@15.74,75.97;Nandyal@15.48,78.48;Adoni@15.63,77.27;Bellary@15.14,76.92;Koppal@15.35,76.15;Gooty@15.12,77.63;Anantapur@14.68,77.6;Kurnool@15.83,78.04;Kolar@13.14,78.13;Penukonda@14.08,77.6;Tumkur@13.34,77.1;Hiriyur@13.94,76.61;Sira@13.74,76.9;Chikballapur@13.43,77.73;Dharmapuri@12.13,78.16;Krishnagiri@12.52,78.21;Tirupattur@12.5,78.57;Bangalore@12.97,77.59;Hosur@12.74,77.83;Savandurga@12.92,77.29;Gurramkonda@13.78,78.58;Madanapalle@13.55,78.5;Cuddapah@14.47,78.82;Jammalamadugu@14.85,78.38;Proddatur@14.75,78.55;Vellore@12.92,79.13;Chingleput@12.69,79.98;Chittoor@13.22,79.1;Tirupati@13.63,79.42;Arcot@12.9,79.33;Madras@13.08,80.27;Seringapatam@12.42,76.69
 india|IN,PK,NP,BD|sm|1375-1399|Sukkur@27.7,68.86;Thatta@24.75,67.92;Badin@24.65,68.84;Hyderabad do Sind@25.39,68.37;Mirpur Khas@25.53,69.01;Sehwan@26.42,67.86;Sanghar@26.05,68.95;Khipro@25.83,69.37
@@ -338,7 +339,7 @@ tra|UZ,TJ,KG,KZ,TM|x|1375-1399|Khiva@41.38,60.36;Urgench@41.55,60.63;Nukus@42.46
 pers|IR|jl|1375-1385|Tabriz@38.08,46.29;Ardabil@38.25,48.29;Maragheh@37.39,46.24;Khoy@38.55,44.95;Urmia@37.55,45.07;Ahar@38.47,47.07;Mahabad@36.76,45.72;Hamadan@34.8,48.52;Kermanshah@34.32,47.07;Sanandaj@35.31,47.0
 pers|IR|qq|1388-1391|Tabriz@38.08,46.29;Ardabil@38.25,48.29;Maragheh@37.39,46.24;Khoy@38.55,44.95;Urmia@37.55,45.07;Ahar@38.47,47.07;Mahabad@36.76,45.72
 pers|IR|sh|1386-1387|Tabriz@38.08,46.29;Ardabil@38.25,48.29;Maragheh@37.39,46.24;Khoy@38.55,44.95;Urmia@37.55,45.07;Ahar@38.47,47.07;Mahabad@36.76,45.72
-pers|IR|sh|1392-1399|Tabriz@38.08,46.29;Ardabil@38.25,48.29;Maragheh@37.39,46.24;Khoy@38.55,44.95;Urmia@37.55,45.07;Ahar@38.47,47.07;Mahabad@36.76,45.72
+pers|IR|sh|1392-1399|Tabriz@38.08,46.29;Ardabil@38.25,48.29;Maragheh@37.39,46.24;Khoy@38.55,44.95;Urmia@37.55,45.07;Ahar@38.47,47.07;Mahabad@36.76,45.72;Firuzkuh@35.76,52.77
 pers|IR|jl|1375-1383|Zanjan@36.68,48.5;Qazvin@36.27,50.0;Tehran@35.69,51.39
 pers|IR|sh|1384-1399|Zanjan@36.68,48.5;Qazvin@36.27,50.0;Tehran@35.69,51.39;Semnan@35.58,53.39;Gorgan@36.84,54.43;Damghan@36.17,54.35;Shahrud@36.42,54.97;Gonbad@37.25,55.17
 pers|IR|sh|1386-1399|Hamadan@34.8,48.52;Kermanshah@34.32,47.07;Sanandaj@35.31,47.0;Khorramabad@33.49,48.36
@@ -346,7 +347,7 @@ pers|IR|mz|1375-1392|Qom@34.64,50.88;Isfahan@32.65,51.67;Shiraz@29.6,52.53;Kazer
 pers|IR|sh|1393-1399|Qom@34.64,50.88;Isfahan@32.65,51.67;Shiraz@29.6,52.53;Kazerun@29.62,51.65;Kashan@33.98,51.44;Arak@34.09,49.69;Bushehr@28.97,50.84;Fasa@28.94,53.65;Abadeh@31.16,52.65;Yasuj@30.67,51.58;Shahr-e Kord@32.33,50.86;Behbahan@30.6,50.24;Saveh@35.02,50.36;Neyriz@29.2,54.33;Yazd@31.9,54.36;Kerman@30.28,57.08;Bam@29.1,58.36;Sirjan@29.45,55.68;Rafsanjan@30.4,56.0;Baft@29.23,56.6;Hoveyzeh@31.46,48.07;Ahvaz@31.32,48.67;Shushtar@32.05,48.86;Dezful@32.38,48.4;Khorramshahr@30.44,48.17
 pers|IR|lk|1375-1385|Khorramabad@33.49,48.36
 pers|IR|av|1375-1383|Semnan@35.58,53.39;Gorgan@36.84,54.43;Damghan@36.17,54.35;Shahrud@36.42,54.97;Gonbad@37.25,55.17
-pers|IR|sh|1375-1399|Firuzkuh@35.76,52.77
+pers|IR|gl|1375-1391|Firuzkuh@35.76,52.77
 pers|IR|jq|1375-1380|Mashhad@36.3,59.6;Quchan@37.1,58.51;Bojnurd@37.47,57.33
 pers|IR|sh|1381-1399|Mashhad@36.3,59.6;Nishapur@36.21,58.8;Sabzevar@36.21,57.68;Torbat@35.27,59.22;Qaen@33.73,59.18;Birjand@32.87,59.22;Quchan@37.1,58.51;Bojnurd@37.47,57.33;Tabas@33.6,56.92;Gonabad@34.35,58.68;Kashmar@35.24,58.47
 pers|IR|sb|1375-1380|Nishapur@36.21,58.8;Sabzevar@36.21,57.68
@@ -432,15 +433,18 @@ alb|AL|v|1396-1399|Shkodër
 alb|AL|al|1375-1391|Lezhë
 anat|TR|cd|1375-1399|Sinop;İnebolu
 anat|TR|al|1375-1399|Alanya
-cem|FR|v|1375-1399|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Mantes@48.99,1.72;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Abbeville;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Rethel;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Poitiers;Châteauroux;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Bergerac;Auch;Tarbes;Condom;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Nevers;Montluçon;Cosne-Cours-sur-Loire;Dreux;Harfleur@49.507,0.198
+cem|FR|v|1375-1399|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Mantes@48.99,1.72;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Abbeville;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Poitiers;Châteauroux;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Auch;Tarbes;Condom;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon;Dreux;Harfleur@49.507,0.198
 cem|FR|nv|1375-1377|Avranches;Cherbourg@49.63,-1.62;Carentan;Valognes;Bernay;Pont-Audemer;Évreux
 cem|FR|v|1378-1399|Avranches;Carentan;Valognes;Bernay;Pont-Audemer;Évreux
 cem|FR|e|1378-1392|Cherbourg@49.63,-1.62
 cem|FR|nv|1393-1399|Cherbourg@49.63,-1.62
+cem|FR|fl|1375-1383|Rethel;Nevers;Cosne-Cours-sur-Loire
+cem|FR|b|1384-1399|Rethel;Nevers;Cosne-Cours-sur-Loire;Arras;Hesdin
+cem|FR|e|1375-1376|Bergerac
+cem|FR|v|1377-1399|Bergerac
 cem|FR|e|1375-1399|Bordeaux;Bayonne;Dax;Mont-de-Marsan;Blaye;Libourne
 cem|FR|b|1375-1399|Dijon;Autun;Chalon-sur-Saône;Beaune;Semur-en-Auxois;Avallon
 cem|FR|at|1375-1383|Arras;Hesdin
-cem|FR|b|1384-1399|Arras;Hesdin
 mor|GR|m|1375-1399|Mistra@37.07,22.37;Kalavryta@38.03,22.11;Trípoli@37.51,22.38;Gytheio@36.76,22.56;Monemvasia@36.69,23.04;Leonidio@37.17,22.86;Karytaina@37.48,22.04
 mor|GR|ac_|1375-1393|Corinto@37.91,22.88
 mor|GR|to|1394-1395|Corinto@37.91,22.88

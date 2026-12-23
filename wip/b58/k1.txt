@@ -1,0 +1,19 @@
+Sambuvaraya|13[5-7]\d|Kampana
+Khasa Kingdom|13[4-9]\d|collapse|Abhaya
+Khasa-Malla kingdom|13[4-9]\d|Abhaya|disintegr
+Banu Makki|13\d\d|Tripoli
+Banu Thabit|13\d\d
+Bergerac|13\d\d
+Bergerac, Dordogne|13\d\d
+Reddi Kingdom|Rajahmundry|13[2-9]\d
+Fyodor of Kiev|13\d\d
+Principality of Kiev|136\d|Olgovich
+Musunuri Nayakas|13[3-7]\d
+Nikola Altomanović|13[5-7]\d
+Principality of Valona|13[4-7]\d
+Zenebishi family|13[4-9]\d
+Principality of Chernigov|13[5-6]\d
+Toropets|13\d\d
+Mstislavl|13\d\d
+Casimir IV, Duke of Pomerania|13[67]\d
+Kotor|13[5-7]\d

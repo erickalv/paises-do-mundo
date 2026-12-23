@@ -430,12 +430,15 @@ cem|FR|v|1404-1417|Cherbourg@49.63,-1.62
 cem|FR|e|1400-1424|Bordeaux;Bayonne;Dax;Mont-de-Marsan;Blaye;Libourne
 cem|FR|v|1400-1418|Rouen;Vernon;Mantes@48.99,1.72;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise
 cem|FR|n|1419-1419|Rouen;Vernon;Mantes@48.99,1.72;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise
-cem|FR|v|1400-1419|Amiens;Abbeville;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Rethel;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine
+cem|FR|v|1400-1419|Amiens;Abbeville;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine
 cem|FR|v|1400-1421|Compiègne;Château-Thierry;Meaux
 cem|FR|e|1422-1424|Compiègne;Château-Thierry;Meaux
-cem|FR|v|1400-1424|Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Poitiers;Châteauroux;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Bergerac;Auch;Tarbes;Condom;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Nevers;Montluçon;Cosne-Cours-sur-Loire
+cem|FR|b|1400-1403|Rethel;Nevers;Cosne-Cours-sur-Loire
+cem|FR|v|1404-1419|Rethel
+cem|FR|v|1400-1424|Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Poitiers;Châteauroux;Limoges;Périgueux;Agen;Montauban;Saintes;Angoulême;Bergerac;Auch;Tarbes;Condom;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon
 cem|FR|v|1400-1420|Dreux
 cem|FR|e|1421-1424|Dreux
+cem|FR|v|1404-1424|Nevers;Cosne-Cours-sur-Loire
 cem|FR|b|1420-1424|Péronne;Montdidier;Roye;Boulogne-sur-Mer
 cem|FR|e|1420-1423|Mâcon;Auxerre;Bar-sur-Seine
 cem|FR|b|1424-1424|Mâcon;Auxerre;Bar-sur-Seine

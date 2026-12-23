@@ -57,6 +57,7 @@ HET='Hetmanato Cossaco'
 RUSN=GPM; LRD=[GDL,RDN,CZA,GPM]
 cada('les',lambda y:u(y,LRD,'LTU BLR UKR').union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'c':RUSN},P=.02,minkm2=150)
 EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
+HUR='Reino da Hungria'; HOR='Reino da Hungria Oriental (vassalo otomano)'; HOZ='Hungria (João Zápolya)'
 TRN=HOR
 HUG={'h':HUR,'z':HOZ,'a':AH,'v':VEN,'o':IO,'t':HOR}
 HUU=[AH,HUR,HOZ,HOR]   # tudo o que era do rei da Hungria, de um ou de outro partido

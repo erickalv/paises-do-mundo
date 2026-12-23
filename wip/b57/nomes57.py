@@ -24,7 +24,7 @@ MOG='Império Mogol'; RAJ0='Reinos rajputes (vassalos do Império Mogol)'; RAJ='
 GDL,POL_='Grão-Ducado da Lituânia','Reino da Polônia'; RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'; MOI='Império Suri'
 def ren(t,de,novo,paises=None):
     """troca o nome em todos os países onde ele aparece em 1400"""
-    p=paises or quem(de)
+    p=' '.join(paises) if isinstance(paises,list) else paises or quem(de)
     if not p: print('SEM EFEITO',t,de,'(não existe em 1400)'); return
     corta(t,p,None,novo,[de])
 GPM='Grão-Principado de Moscou'
@@ -60,7 +60,7 @@ CHF=tem('Antiga Conf')
 for y in range(1375,1388):   # Glarus livre dos Habsburgo desde abril de 1388; Sempach e o norte de Lucerna desde 1386
     corta(str(y),'CHE',adm('CHE','Glarus'),HB_(y),CHF)
     if y<1386: corta(str(y),'CHE',adm('CHE','Lucerne').intersection(box(7.85,47.08,8.4,47.4)),HB_(y),CHF)
-corta('1375-1381','ITA SVN',bola(13.78,45.66,.09),'Patriarcado de Aquileia',AIN+[HB_(1375),LEO])
+corta('1375-1377','ITA SVN',bola(13.78,45.66,.09),VEN,AIN+[HB_(1375),LEO]); corta('1378-1381','ITA SVN',bola(13.78,45.66,.09),'Patriarcado de Aquileia',AIN+[HB_(1378),LEO])   # Trieste: de Veneza de 1369 a 1378, dos Habsburgo desde 1382
 # --- Wettin indivisos até a partilha de Chemnitz (novembro de 1382); Baviera até a de 1392; Lüneburg disputada até 1388; Gueldres e Jülich separados até dezembro de 1393
 MEI='Margraviato de Meissen (Wettin)'; WET='Turíngia e Meissen (Wettin, terras indivisas)'; ren('1375-1381',MEI,WET); ren('1375-1381','Landgraviato da Turíngia (Baltazar)',WET)
 for n in tem('Ducado da Baviera'):
@@ -97,7 +97,7 @@ TRV=adm('ITA','Treviso'); corta('1381-1383','ITA',TRV,LEO,[VEN]); corta('1384-13
 corta('1375-1394','ITA CHE',None,'Senhorio de Milão (Visconti)',[MIV]); MIS='Senhorio de Milão (Visconti)'
 PIS=adm('ITA','Pisa').union(adm('ITA','Livorno').intersection(box(10.2,43.4,10.6,43.7))); corta('1375-1398','ITA',PIS,'República de Pisa',[MIV,MIS,FLO])
 SI_=unary_union([d3(n,1404,'ITA') for n in tem('República de Siena',1404)]); corta('1375-1398','ITA',SI_,'República de Siena',[MIV,MIS])
-for n in [n for n in tem('Asti')]: ren('1375-1388',n,MIS)
+for n in [n for n in tem('Asti')]: ren('1375-1378',n,um('Marquesado de Monferrato','Monferrato')); ren('1379-1388',n,MIS)   # Asti: de Monferrato até 1379
 GNF='Gênova (domínio francês)'; ren('1375-1395',GNF,'República de Gênova')
 CRS=NE['FRA'].intersection(box(8.4,41.2,9.7,43.1)); corta('1375-1391 1394-1399','FRA',CRS.difference(bola(9.16,41.4,.1)).difference(bola(8.75,42.56,.09)),'Córsega (Arrigo della Rocca)',tem('Gênova')+tem('Córsega')+['República de Gênova'])
 corta('1392-1393','FRA',CRS,'República de Gênova',tem('Córsega'))
@@ -116,6 +116,7 @@ corta('1375-1388','ROU BGR',DBJ,'Despotado da Dobruja',[IO,VLQ]); corta('1389-13
 MK_=pt('m','21.55 41.35;21.33 41.03;21.25 41.37;20.96 41.51;21.78 41.72;22.0 41.33')+pt('b','21.43 42.0;20.97 42.01;21.35 42.2;21.71 42.13')+pt('d','22.19 41.74;22.64 41.44;22.18 42.08;22.51 41.88;22.33 42.2;22.5 41.14')+pt('x','20.8 41.12;20.68 41.18;20.52 41.52')
 _mk=lambda f:lado(NE['MKD'],MK_,f)
 corta('1375-1394','MKD',_mk('m'),MRK,[IO]); corta('1375-1376','MKD',_mk('b'),MRK,[IO]); corta('1377-1391','MKD',_mk('b'),'Terras dos Branković',[IO]); corta('1375-1394','MKD',_mk('d'),DJN,[IO])
+ren('1375-1376','Reino da Bósnia','Banato da Bósnia')   # Tvrtko, rei desde outubro de 1377
 # --- Grécia: a Tessália dos Angeli até 1393; Tessalônica bizantina até abril de 1387 e Serres até setembro de 1383; a oeste os senhores sérvios até 1385; Atenas dos catalães até maio de 1388, dos Acciaiuoli até 1394 e de Veneza desde 1395; Tebas dos navarros de 1379 a 1388; Salona até 1394
 TSS=G_.intersection(box(21.35,39.1,23.4,40.02)).difference(bola(23.75,38.6,.3)); corta('1375-1392','GRC',TSS,'Tessália (Alexios e Manuel Angelos)',[IO])
 corta('1375-1386','GRC',G_.intersection(box(21.9,40.05,24.45,41.0)),BIZ,[IO,VEN]); corta('1375-1382','GRC',em('GRC',(23.55,41.09,.35),(24.15,41.05,.35)),BIZ,[IO]); corta('1375-1384','GRC',G_.intersection(box(20.9,40.1,21.9,40.95)),'Senhorios sérvios da Macedônia (Kastoria e Vodena)',[IO])

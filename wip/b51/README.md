@@ -30,4 +30,5 @@ Mudou só uma cidade ou uma zona? `GUARDADO=1 ./refaz.sh`. Mudou uma ficha? `eme
 | `gera_cidades51.py`, `cid51.txt` | escrevem `cidades51.py`: as cidades estáveis do bloco 1550 mais as linhas novas |
 | `arquipelago.py`, `cidades_arq.py` | os sultanatos, reinos e povos da Indonésia de 1733 a 1905 (usado aqui e na emenda), e a prova deles |
 | `ilhas.py` | pedaços de um país soltos dentro de outro (sobras de recorte ou enclaves de verdade): `python3 ilhas.py ano...` |
+| `interior.txt` | interior da América espanhola que só foi ocupado de fato depois: país, províncias, ano da ocupação, povos (lido por `emenda51.py`) |
 | `emenda_confere.py` | o que muda de dono entre dois anos seguidos, em km² (use nas emendas entre blocos) |

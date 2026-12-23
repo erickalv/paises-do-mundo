@@ -1,0 +1,7 @@
+Hongwu Emperor|Jinhua|Quzhou|Nanchang|Jiujiang|Shaoxing|Anqing|Changzhou|Taiyuan|Shaanxi|Shandong|Guangdong|Fujian
+Wars of the Hongwu Emperor|13(5[5-9]|6\d|7[0-2])
+Military campaigns of the Hongwu Emperor|13(5[5-9]|6\d|7[0-2])
+Transition from Yuan to Ming|13(5[5-9]|6\d|7[0-2])
+Chen Youliang|Anqing|Hunan|Jiangxi|Hubei
+Ming Yuzhen|Chengdu|Guizhou|Yunnan|13(59|6[0-6])
+Zhang Shicheng|Hangzhou|Shaoxing|Xuzhou|Huai

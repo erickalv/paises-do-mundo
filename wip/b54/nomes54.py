@@ -24,7 +24,7 @@ MOG='Império Mogol'; RAJ0='Reinos rajputes (vassalos do Império Mogol)'; RAJ='
 GDL,POL_='Grão-Ducado da Lituânia','Reino da Polônia'; RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'; MOI='Império Suri'
 def ren(t,de,novo,paises=None):
     """troca o nome em todos os países onde ele aparece em 1475"""
-    p=paises or quem(de)
+    p=' '.join(paises) if isinstance(paises,list) else paises or quem(de)
     if not p: print('SEM EFEITO',t,de,'(não existe em 1475)'); return
     corta(t,p,None,novo,[de])
 GPM='Grão-Principado de Moscou'

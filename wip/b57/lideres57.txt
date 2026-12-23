@@ -31,7 +31,7 @@ Tessália (Alexios e Manuel Angelos)|1375|1389|Alexios Angelos|césar|Alexios An
 Despotado do Épiro (Tomás Preljubović)|1375|1383|Tomás Preljubović|déspota|Thomas Preljubović
 Principado da Sérvia (Lazar)|1375|1388|Lazar|príncipe|Lazar of Serbia
 Principado da Albânia (Thopia)|1375|1387|Karl Thopia|príncipe|Karl Thopia
-Ohrid (Gropa)|1375|1380|Andrea Gropa|senhor|Andrea II Gropa
+Ohrid (Gropa)|1375|1380|Andrea Gropa|senhor|Gropa family
 Terras de Vladislau de Opole|1375|1399|Vladislau II de Opole|duque|Vladislaus II of Opole
 Principado de Smolensk|1375|1385|Sviatoslav II|príncipe|Principality of Smolensk
 Corinto (Acciaiuoli)|1375|1393|Nerio I Acciaiuoli|senhor|Nerio I Acciaioli
@@ -42,4 +42,4 @@ Astarabad (Amir Vali)|1375|1383|Amir Vali|emir|Amir Vali
 Fars, Isfahan e Kerman (Muzafáridas)|1375|1383|Shah Shuja|xá|Shah Shoja Mozaffari
 Sivas e Kayseri (cádi Burhan al-Din)|1381|1397|Burhan al-Din|sultão|Kadi Burhan al-Din
 Yuan do Norte (príncipe de Liang, Yunnan)|1375|1381|Basalawarmi|príncipe de Liang|Basalawarmi
-Herat (dinastia Kart)|1375|1380|Ghiyath al-Din Pir Ali|malique|Ghiyath al-Din II
+Herat (dinastia Kart)|1375|1380|Ghiyath al-Din Pir Ali|malique|Kart dynasty

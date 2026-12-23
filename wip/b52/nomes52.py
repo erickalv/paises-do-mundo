@@ -24,7 +24,7 @@ MOG='Império Mogol'; RAJ0='Reinos rajputes (vassalos do Império Mogol)'; RAJ='
 GDL,POL_='Grão-Ducado da Lituânia','Reino da Polônia'; RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'; MOI='Império Suri'
 def ren(t,de,novo,paises=None):
     """troca o nome em todos os países onde ele aparece em 1525"""
-    p=paises or quem(de)
+    p=' '.join(paises) if isinstance(paises,list) else paises or quem(de)
     if not p: print('SEM EFEITO',t,de,'(não existe em 1525)'); return
     corta(t,p,None,novo,[de])
 GPM='Grão-Principado de Moscou'
@@ -84,6 +84,7 @@ corta('1500-1505','NLD',GRO,'Groninga e Ommelanden'); corta('1506-1513','NLD',GR
 corta('1522-1524','NLD',NE['NLD'].intersection(bola(6.1,52.5,.17)),GUE,[UTB])   # Zwolle
 # --- Suíça: Basileia (junho) e Schaffhausen (agosto) entram na Confederação em 1501
 corta('1500','CHE',NE['CHE'].intersection(bola(7.62,47.53,.1)),'Cidade Livre Imperial de Basileia',[SOVI]); corta('1500','CHE',adm('CHE','Schaffhausen'),'Cidade Livre Imperial de Schaffhausen',[SOVI])
+CNZ='Cidade Livre Imperial de Constança'; corta(T,'DEU',d3(CNZ,1530,'DEU'),CNZ,[AH,'Terras dos Habsburgo (Áustria)'])   # cidade livre até 1548; os Habsburgo só tinham o entorno
 # --- Sacro Império: Württemberg de Ulrico até 1519; Baviera-Landshut até a guerra de sucessão (1504-1505); Cleves-Mark e Jülich-Berg unidos em 1521; Hildesheim inteiro até a guerra de 1519-1523
 WUA='Ducado de Württemberg (governo austríaco)'; corta('1500-1518','DEU',None,'Ducado de Württemberg',[WUA]); corta('1519','DEU',None,'Württemberg (ocupação da Liga da Suábia)',[WUA])
 BAV='Ducado da Baviera'; NEU=tem('Ducado do Palatinado-Neuburgo')
@@ -92,7 +93,7 @@ LSP+=pt('m','11.58 48.14;12.57 48.88;12.96 48.83;11.89 48.92;11.88 48.82;11.62 4
 LAN=lado(unary_union([g for a in ('DEU','AUT') for n,g,_ in D[1524][a] if n in [BAV]+NEU]),LSP,'l',80); corta('1500-1504','DEU AUT',km('Baviera-Landshut',LAN),'Ducado da Baviera-Landshut',[BAV]+NEU); corta('1500-1504','DEU',None,'Ducado da Baviera-Landshut',NEU)
 TIR=NE['AUT'].intersection(unary_union([bola(12.17,47.58,.16),bola(12.39,47.45,.17),bola(11.88,47.44,.1)])); corta('1500-1503','AUT',TIR,'Ducado da Baviera-Landshut',[AH,'Terras dos Habsburgo (Áustria)'])   # Kufstein, Kitzbühel e Rattenberg, tomadas por Maximiliano em 1504
 corta('1500-1504','DEU',None,'Ducado da Baviera-Munique',[BAV])
-CMK=d3('Ducado de Cleves',1650,'DEU') if any(n=='Ducado de Cleves' for n,_,_ in divide(1650)['DEU']) else f46('Cleves, Mark e Ravensberg (Brandemburgo)',1649)
+CMK=f48('Cleves, Mark e Ravensberg (Brandemburgo)',1617).difference(box(8.05,51.85,9.1,52.5))   # Ravensberg era dos duques de Jülich-Berg
 JCB=tem('Ducados de Jülich'); corta('1500-1520','DEU NLD',km('Cleves e Mark',CMK),'Ducado de Cleves e condado de Mark',JCB); corta('1500-1520','DEU NLD',None,'Ducados de Jülich e Berg',JCB)
 HIL='Principado-Bispado de Hildesheim'; corta('1500-1520','DEU',km('Hildesheim antes de 1523',d3(HIL,1650,'DEU')),HIL)
 # --- Escandinávia: a União de Kalmar, os regentes Sture, Cristiano II e a guerra de libertação
@@ -122,7 +123,7 @@ MLE='Sultanato de Malaca (corte exilada em Bintão e Kampar)'; MLK='Sultanato de
 # --- As Filipinas, Brunei, Sulu e Molucas como em 1525; Maguindanao desde cerca de 1515
 for n in tem('Maguindanao'): ren('1500-1514',n,'Chefias de Mindanao')
 # --- Magrebe: Orã espanhola desde maio de 1509 (Mazalquivir desde 1505), Bugia e Trípoli desde 1510; as praças portuguesas de Marrocos, uma a uma
-ZIA='Reino Zianida de Tlemcen'; HAF='Reino Haféssida de Túnis'; ORA=tem('Orã'); corta('1500-1504','DZA',None,ZIA,ORA); corta('1505-1508','DZA',NE['DZA'].intersection(bola(-.55,35.68,.09)),ZIA,ORA)
+ZIA='Reino Zianida de Tlemcen'; HAF='Reino Haféssida de Túnis'; ORA=tem('Orã'); corta('1500-1504','DZA',None,ZIA,ORA); corta('1505-1508','DZA',NE['DZA'].intersection(bola(-.55,35.68,.12)),ZIA,ORA)
 corta('1500-1509','DZA',None,HAF,['Bugia (Espanha)']); corta('1500-1509','LBY',None,HAF,['Trípoli (Espanha)']); corta('1510-1524','DZA',NE['DZA'].intersection(bola(3.06,36.785,.03)),'Peñón de Argel (Espanha)')
 SAF,AZM,AGA=[NE['MAR'].intersection(bola(x,y,.11)) for x,y in ((-9.24,32.3),(-8.34,33.29),(-9.6,30.42))]; PTM='Safim, Azamor e Santa Cruz do Cabo de Gué (Portugal)'; SAA_='Sultanato Saadiano (Marrocos)'
 corta('1500-1504','MAR',AGA,SAA_,[PTM]); corta('1500-1507','MAR',SAF,SAA_,[PTM]); corta('1500-1512','MAR',AZM,SAA_,[PTM]); corta('1500-1513','MAR',None,SAA_,['Mazagão (Portugal)'])
@@ -142,6 +143,7 @@ for o_,n in MAIA:
     corta(T,'MEX BLZ GTM',g,n+' (província maia)')
 corta('1500-1517','MEX',ohm('Tavasco',1510).buffer(.004),'Tabasco (chontais)')
 corta('1500-1524','PER ECU BOL CHL ARG COL',None,NADA); corta(T,'PER ECU BOL CHL ARG COL',unary_union([make_valid(r['g']) for r in OH.values() if r['n']=='Inca Empire' and r['y0']<=1510<=r['y1']]).buffer(.01),'Império Inca')
+corta(T,'ARG',adm('ARG','Entre Ríos','Corrientes','Misiones'),'Charruas, chanás e guaranis',[None])
 corta('1500-1518','PAN',None,NADA); corta('1510-1518','PAN COL',unary_union([bola(-77.02,8.2,.3),bola(-77.68,8.8,.25)]),'Castela do Ouro (Espanha)'); corta('1500-1524','COL',None,NADA,['Santa Marta (Espanha)'])
 # --- Schleswig e Holstein: a parte de Frederico, irmão do rei João, desde a partilha de 1490 até ele ser rei (1523)
 GOT_=d3('Ducado de Holstein-Gottorp',1550,*[a for a in ('DEU','DNK') if any(n=='Ducado de Holstein-Gottorp' for n,_,_ in divide(1550)[a])])
@@ -151,3 +153,5 @@ for y in ANOS:
     for a in D[y]:
         for n,g,o in D[y][a]:
             if n and n[0] in '?*': print('SEM NOME',y,a,n)
+# --- Norte de Sumatra: Daya (1520), Pidie (1521) e Pasai (1524) só então tomadas por Aceh
+PAS_='Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)'; corta('1500-1523','IDN',None,PAS_,['Sultanato de Aceh']); corta('1514-1523','IDN',bola(95.4,5.45,.3),'Sultanato de Aceh',[PAS_])

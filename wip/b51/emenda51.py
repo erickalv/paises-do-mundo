@@ -19,6 +19,14 @@ def cola(a,b):
         if o and o[-1][1]==x[0]-1 and o[-1][2]==x[2]: o[-1][1]=x[1]
         else: o.append(list(x))
     return o
+# Constança já era cidade livre em 1525 (a divisão só a punha desde 1526)
+if A==1525:
+    _k=[f for f in F3 if NM[f['e']]=='Cidade Livre Imperial de Constança']; _g=_k[0]['g']
+    for f in list(F3):
+        if f['y0']<=1525<=f['y1'] and f is not _k[0] and NM[f['e']].startswith('Terras dos Habsburgo') and f['g'].intersects(_g):
+            if f['y1']>1525: F3.append(dict(f,y0=1526))
+            f.update(y1=1525,g=f['g'].difference(_g))
+    min(_k,key=lambda f:f['y0'])['y0']=1525; US['Cidade Livre Imperial de Constança']=sorted({1525,*US['Cidade Livre Imperial de Constança']})
 # ---- territórios do bloco seguinte que já existiam: primeiro ano em 31/dez
 DESDE={'damao-diu':1535}; vistos=set()
 B=[]
@@ -173,7 +181,20 @@ def forma_(n,ult,t):
             if q and q[-1][2]==z[2] and q[-1][1]==z[0]-1: q[-1][1]=z[1]
             else: q.append(z)
     v['t']=q
+# ---- Ehrenbreitstein só teve guarnição francesa de 1632 a 1637 (Wikipedia: Ehrenbreitstein Fortress); antes era do eleitorado de Tréveris
+def _une(de,para,y0_,y1_,g_=None):
+    """o chão de `de` (ou g_) passa a `para` nos anos y0_-y1_"""
+    k_={n:k for k,n in NM.items()}[para]
+    for f in ([f for f in list(F3) if NM[f['e']]==de] if g_ is None else [dict(y0=y0_,y1=y1_,g=g_)]):
+        if g_ is None: F3.remove(f)
+        for t in [h for h in F3 if h['e']==k_ and h['y0']<=f['y1'] and h['y1']>=f['y0'] and (g_ is None or h['g'].distance(g_)<.05)]:
+            y0,y1=max(t['y0'],f['y0']),min(t['y1'],f['y1'])
+            for a_,b_ in ((t['y0'],y0-1),(y1+1,t['y1'])):
+                if a_<=b_: F3.append(dict(t,y0=a_,y1=b_))
+            t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
+_une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
 # ==== acertos só deste bloco
+_v=E['b-damao-diu']['nomes']; assert _v[0][1]==1782; _v[:1]=[[-9999,1558,'Diu (Portugal)'],[1559,1782,_v[0][2]]]
 for _n,_u,_v,_t in (('Reino Jolof',1548,'Império Jolof','Império'),('Fezzan (Awlad Muhammad)',1549,'Fezzan (chefes locais)','Chefias'),('Reinos de Imerina (Ambohimanga, Antananarivo e outros)',1539,'Chefias merinas','Chefias'),): antes(_n,_u,_v,_t)
 for f in list(B):   # Philippeville e Mariembourg eram dos Países Baixos dos Habsburgo até a abdicação de Carlos V
     if f['e']=='c-paises-baixos-espanhois' and f['y0']<=1554: _parte(f,f['y0'],1554); f['e']=de31['Países Baixos dos Habsburgo']
@@ -182,6 +203,7 @@ for _n,_u,_v,_t in (('Egito (beis mamelucos, eialete otomano)',1687,'Egito (eial
     ('Condados de Reuss (linha mais nova)',1672,'Senhorios de Reuss (linha mais nova)','Senhorios'),('Senhorios de Reuss (linha mais nova)',1563,'Senhorio de Reuss','Senhorio'),('Condado de Reuss-Greiz (linha mais velha)',1672,'Senhorio de Reuss-Greiz (linha mais velha)','Senhorio'),('Senhorio de Reuss-Greiz (linha mais velha)',1563,'Senhorio de Reuss','Senhorio'),
     ('Condado de Schwarzburg-Rudolstadt',1598,'Condado de Schwarzburg','Condado'),('Condado de Schwarzburg-Sondershausen',1598,'Condado de Schwarzburg','Condado'),('Principado de Neuchâtel',1617,'Condado de Neuchâtel','Condado'),('Principado de Sedan',1559,'Senhorio de Sedan','Senhorio'),('Homburg (Hesse-Darmstadt)',1566,'Landgraviato de Hesse','Landgraviato'),
     ('Condado de Löwenstein-Wertheim',1573,'Condado de Wertheim','Condado'),('Afares (Aussa e outros sultanatos)',1576,'Afares','Chefias'),('Vale do Ohio (terras de caça dos haudenosaunee)',1649,'Vale do Ohio (povos Fort Ancient e Monongahela)','Povos indígenas')): antes(_n,_u,_v,_t)
+_une(None,'Monarquia de Habsburgo',1548,1549,next(f['g'] for f in F3 if NM[f['e']]=='Cidade Livre Imperial de Constança'))   # Constança, tomada em outubro de 1548
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):
@@ -249,9 +271,9 @@ def solta(area,de,ponto,a,b):
     import itertools
     for k,g in itertools.groupby(range(a,b+1),lambda y:y in viz):   # o vizinho pode só ter forma própria em parte dos anos
         g=list(g); passa(area,de,ponto,g[0],g[-1]) if k else muda(de,g[0],g[-1],area)
-solta(Polygon(RP+[(-59.0,-31.8)]),PU,(-59.0,-32.6),A,B1)
-solta(Polygon([(-62.0,-31.8),(-60.7,-31.8),(-60.6,-32.5),(-60.55,-32.95),(-60.25,-33.28),(-61.0,-33.75),(-61.5,-33.75),(-62.1,-33.3)]),PU,(-60.75,-32.95),A,B1)
-solta(Polygon([(-60.25,-33.28),(-59.6,-33.65),(-59.2,-33.9),(-60.2,-34.45),(-60.9,-34.3),(-61.0,-33.75)]),PU,(-60.0,-33.75),A,B1)
+if A>=1573: solta(Polygon(RP+[(-59.0,-31.8)]),PU,(-59.0,-32.6),A,B1)
+if A>=1573: solta(Polygon([(-62.0,-31.8),(-60.7,-31.8),(-60.6,-32.5),(-60.55,-32.95),(-60.25,-33.28),(-61.0,-33.75),(-61.5,-33.75),(-62.1,-33.3)]),PU,(-60.75,-32.95),A,B1)
+if A>=1573: solta(Polygon([(-60.25,-33.28),(-59.6,-33.65),(-59.2,-33.9),(-60.2,-34.45),(-60.9,-34.3),(-61.0,-33.75)]),PU,(-60.0,-33.75),A,B1)
 # ---- pedaços isolados dentro de outro país que eram sobra de recorte, não território (ilhas.py os acha): passam ao governo em volta
 def engole(pt,viz,a,b,maxg=3.0):
     """de a a b, o pedaço solto que contém pt passa a quem governa viz"""

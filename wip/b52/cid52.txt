@@ -29,7 +29,7 @@ Módena 10.93 44.65|1500 Ducado de;1509 Ducado de;1510 Estados Papais;1524 Estad
 Nápoles 14.25 40.85|1500 Reino de Náp;1501 Reino de Náp;1503 Espanha;1524 Espanha
 Brindisi 17.94 40.63|1500 República de Ven;1508 República de Ven;1509 Espanha
 Pamplona -1.64 42.81|1500 Reino de Nav;1511 Reino de Nav;1512 Espanha
-Fuenterrabía -1.79 43.36|1520 Espanha;1521 Fuenter;1523 Fuenter;1524 Espanha
+Fuenterrabía -1.81 43.34|1520 Espanha;1521 Fuenter;1523 Fuenter;1524 Espanha
 Tournai 3.39 50.61|1500 Reino da França;1513 Tournai;1518 Tournai;1519 Reino da França;1521 Países Baixos dos
 Leeuwarden 5.8 53.2|1500 Frísia (gov;1514 Frísia (gov;1516 Frísia (dis;1523 Países Baixos dos
 Groninga 6.57 53.22|1500 Groninga e;1510 Groninga (Ed;1514 Ducado de Gue
@@ -42,7 +42,7 @@ Munique 11.58 48.14|1500 Ducado da Baviera-Mun;1505 Ducado da Baviera
 Kufstein 12.17 47.58|1500 Ducado da Baviera-Lan;1504 Terras dos Hab
 Cleves 6.14 51.79|1500 Ducado de Cle;1520 Ducado de Cle;1521 Ducados de Jül
 Düsseldorf 6.78 51.23|1500 Ducados de Jülich e;1521 Ducados de Jül
-Estocolmo 18.06 59.33|1500 Suécia (União de Kalmar, sob João;1510 Suécia (União de Kalmar; reg/Suécia (União;1520 Suécia (União de Kalmar, sob Cris;1522 Praças de Cris;1523 Suécia
+Estocolmo 18.06 59.33|1500 Suécia (União de Kalmar, sob João;1510 Suécia (União;1520 Suécia (União de Kalmar, sob Cris;1522 Praças de Cris;1523 Suécia
 Uppsala 17.64 59.86|1521 Suécia (dis;1523 Suécia
 Marrakech -7.99 31.63|1500 Emirado de Mar;1524 Emirado de Mar
 Fez -5.0 34.03|1500 Reino Oat;1524 Reino Oat

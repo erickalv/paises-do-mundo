@@ -6,7 +6,7 @@ Primeira parte do bloco 3.11 (1500–1549), dividido em dois porque tem muitas q
 - A mesma dos blocos anteriores: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. A divisão parte da de 1550, já corrigida, e muda só o que era diferente.
 - Vale quem governava de fato em 31/dez. Guerras, ocupações e reinos sem fronteira traçada entram por cima, em **linha solta**, desenhados pelas cidades de cada lado (`pontos51.txt`).
 - Onde duas fontes discordam e não apareceu uma terceira que decidisse, ficou a opção mais conservadora: o governo mais antigo, a área menor, ou o campo vazio.
-- **Prova:** @PROVA@
+- **Prova:** `cidades51.py` pergunta ao arquivo final quem manda em cada cidade e ano, de 1525 a 1549: 2.151 de 2.151. As provas dos blocos seguintes continuam certas; só fica diferente Menton em 1940, já conhecido.
 
 ## Europa central e oriental
 - **Hungria:** reino inteiro dos Jaguelões em 1525. Depois de Mohács (agosto de 1526), cidade por cidade entre João Zápolya e Fernando de Habsburgo; Buda otomana desde agosto de 1541, quando começa o reino de João Sigismundo no leste. **Boêmia e Silésia** dos Jaguelões até 1525, dos Habsburgo desde 1526.
@@ -67,3 +67,7 @@ Ao rever um a um os nomes em vigor em 1525 apareceram nomes de épocas posterior
 - **Vale do Ohio (povos Fort Ancient e Monongahela)** até 1649, antes das guerras dos haudenosaunee.
 - **Philippeville e Mariembourg** nos Países Baixos dos Habsburgo até 1554.
 - **Jodhpur** com os Suri em 31/dez/1544.
+- **Constança** é cidade livre imperial desde 1525 e passa aos Habsburgo em outubro de 1548 (Wikipedia: Konstanz); a cidade fica na margem sul do Reno e por isso o ponto da prova é a cidade velha.
+- **Diu** aparece como praça portuguesa de 1535 a 1558, antes de Damão (1559).
+- **Ehrenbreitstein** é do eleitorado de Tréveris; a guarnição francesa é só de 1632 a 1637.
+- **Rosário e o oeste de Santa Fé** só entram no governo do Rio da Prata com a fundação de Santa Fé (novembro de 1573).

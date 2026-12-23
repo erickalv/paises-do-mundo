@@ -50,7 +50,9 @@ def tudo(reg,fac,txt):
 # França: a Normandia de Carlos II de Navarra até 1378; Cherbourg inglesa de 1378 a 1393 e navarra até 1404; Artois da condessa Margarida e do conde de Flandres até janeiro de 1384
 muda('cem',"""1375-1377 nv: Évreux;Valognes;Carentan;Avranches;Bernay;Pont-Audemer
 1375-1377 nv, 1378-1392 e, 1393-1399 nv: Cherbourg
-1375-1383 at: Arras;Hesdin""")
+1375-1383 at: Arras;Hesdin
+1375-1376 e: Bergerac
+1375-1383 fl, 1384-1399 b: Nevers;Cosne-Cours-sur-Loire;Rethel""")
 # Lituânia, Polônia e a Ordem: Samogícia só desde outubro de 1398; Smolensk com príncipe próprio até setembro de 1395; Rutênia da Hungria até 1387; Belz dos mazóvios desde 1388; Podólia dos Koriatovich até 1394; terras de Vladislau de Opole
 muda('les',"""1375-1397 l: Šiauliai;Raseiniai;Telšiai
 1375-1394 sm: Dorogobuzh;Safonovo;Smolensk;Krasny;Demidov;Roslavl;Yelnya
@@ -108,6 +110,7 @@ muda('pers',"""1375-1385 jl, 1388-1391 qq: Tabriz;Ardabil;Maragheh;Khoy;Urmia;Ah
 1375-1392 jl: Hoveyzeh;Khorramshahr
 1375-1385 lk: Khorramabad
 1375-1383 av: Semnan;Damghan;Shahrud;Gorgan;Gonbad
+1375-1391 gl: Firuzkuh
 1375-1380 sb: Nishapur;Sabzevar
 1375-1380 jq: Mashhad;Quchan;Bojnurd
 1375-1380 kt: Torbat;Qaen;Birjand;Tabas;Gonabad;Kashmar
@@ -123,7 +126,7 @@ muda('basra','1375-1392 qq: Mosul;Sinjar;Zakho;Erbil\n1375-1392 jl: Kirkuk;Sulay
 muda('afeg',"""1375-1380 kt: Herat;Chaghcharan;Qala-i-Naw;Shindand;Obeh;Kushk;Bala Murghab;Tulak;Kandahar;Qalat;Spin Boldak;Lashkar Gah;Tarinkot;Musa Qala;Panjwayi
 1375-1382 mi: Farah;Delaram;Zaranj""")
 # Índia: os Tughlaq até a invasão de Timur (dezembro de 1398); Jaunpur desde 1394; Khandesh desde 1382; Madurai até 1378; Khizr Khan no Punjab desde 1398
-tudo('india','kk_','1375-1397 tg'); tudo('india','sq','1375-1393 tg'); tudo('india','tm_','1375-1397 tg'); tudo('india','mw_','1375-1397 tg'); tudo('india','gu','1375-1397 tg'); tudo('india','kz','1375-1381 tg')
+tudo('india','kk_','1375-1397 tg'); tudo('india','sq','1375-1393 tg'); tudo('india','tm_','1375-1397 tg'); tudo('india','mw_','1375-1397 tg'); tudo('india','gu','1375-1397 tg'); tudo('india','kz','1375-1381 tg'); tudo('india','rd','1375-1394 rk')
 muda('india','1375-1377 md: Madurai;Virudhunagar;Theni;Dindigul;Palani;Ramanathapuram;Sivaganga;Pudukkottai')
 # Vietnã: os Trần até março de 1400; o norte da atual costa central nas mãos de Po Binasuor de 1378 a 1390
 muda('vietna','1375-1377 tn, 1378-1389 cp, 1390-1399 tn: Vinh;Hà Tĩnh;Ba Đồn;Đồng Hới;Quảng Trị;Huế;Con Cuông')

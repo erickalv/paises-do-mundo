@@ -443,3 +443,5 @@ iem|YEM,SAU|tt|1500-1524|Rada@14.41,44.84;Taizz@13.58,44.02;Ibb@13.97,44.18;Aden
 iem|YEM,SAU|tt|1500-1515|Zabid@14.2,43.32;Hodeidah@14.8,42.95;Bayt al-Faqih@14.52,43.32;Mokha@13.32,43.25;Luhayyah@15.7,42.7
 iem|YEM,SAU|mm|1516-1524|Zabid@14.2,43.32;Hodeidah@14.8,42.95;Bayt al-Faqih@14.52,43.32;Mokha@13.32,43.25;Luhayyah@15.7,42.7
 iem|YEM,SAU|x|1500-1524|Harad@16.4,43.06;Jizan@16.89,42.55;Marib@15.42,45.34;Najran@17.49,44.13;Shabwa@15.37,47.02;Bayhan@14.8,45.72;Ahwar@13.52,46.71
+india|IN,PK,NP,BD|mw_|1500-1518|Chanderi@24.71,78.14
+india|IN,PK,NP,BD|rj|1519-1524|Chanderi@24.71,78.14

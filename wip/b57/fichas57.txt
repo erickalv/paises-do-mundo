@@ -74,7 +74,7 @@ Corinto (Carlo Tocco)|Senhorio|do genro de Nerio, que a entregou ao déspota Teo
 Principado da Acaia (Joana I de Nápoles)|Principado|governado pelos bailios da rainha e, de 1377 a 1381, arrendado aos Hospitalários|blank|Principality of Achaea
 Principado da Acaia (Companhia Navarresa)|Principado|dos chefes navarros, Pedro de San Superano príncipe desde 1396|blank|Navarrese Company
 Principado da Albânia (Thopia)|Principado|de Karl Thopia, morto em 1388, e do filho em Durrës até 1392|blank|Karl Thopia
-Ohrid (Gropa)|Senhorio|de Andrea Gropa, até os otomanos por volta de 1385|blank|Andrea II Gropa
+Ohrid (Gropa)|Senhorio|de Andrea Gropa, até os otomanos por volta de 1385|blank|Gropa family
 Korçë (Muzaka)|Senhorio|dos Muzaka, até os otomanos por volta de 1385|blank|Principality of Muzaka
 Principados albaneses (Kastrioti, Dukagjini, Zaharia e outros)|Principados|senhores rivais do norte da Albânia|blank|Albanian principalities
 Principado da Zeta (Balšić)|Principado|de Đurađ I, Balša II e Đurađ II|blank|Balšić noble family
@@ -82,7 +82,7 @@ Sultanato Jalaírida|Sultanato|de Hussain I e de Ahmad Jalayir, expulso por Timu
 Herat (dinastia Kart)|Principado|dos Kart, submetidos por Timur em 1381|blank|Kart dynasty
 Sistão (Mihrabânidas)|Principado|tomado por Timur em 1383|blank|Mihrabanids
 Sarbadares (Sabzevar)|Governo de fato|submetidos a Timur em 1381|blank|Sarbadars
-Jauni Qurban (Tus e Mashhad)|Governo de fato|de um clã mongol do Khorasan, submetido por Timur em 1381|blank|Jauni Kurban
+Jauni Qurban (Tus e Mashhad)|Governo de fato|de um clã mongol do Khorasan, submetido por Timur em 1381|blank|Sarbadars
 Astarabad (Amir Vali)|Governo de fato|do emir Vali, vencido por Timur em 1384|blank|Amir Vali
 Fars, Isfahan e Kerman (Muzafáridas)|Dinastia|até a conquista por Timur em 1393|blank|Muzaffarids (Iran)
 Luristão (atabeis de Lur-i Kuchik)|Principado|submetido por Timur em 1386|blank|Khorshidi dynasty
@@ -96,3 +96,4 @@ Trípoli (Banu Thabit)|Principado|dos Banu Thabit, até os haféssidas retomarem
 Chefias bacongas (Mpemba, Nsundi e Mbata)|Chefias|antes da formação do Reino do Congo, por volta de 1390|blank|Kingdom of Kongo
 Sultanato de Madurai|Sultanato|tomado por Vijayanagara em 1378|blank|Madurai Sultanate
 Charruas, chanás e guaranis|Povos indígenas|sem governo espanhol: Corrientes só é fundada em 1588 e Santo Domingo de Soriano em 1624|blank|History of Uruguay
+Reino Khasa Malla (Sinja)|Reino|do oeste do Nepal, dividido nos principados Baisi depois do último rei, Abhaya Malla|blank|Khasa Kingdom

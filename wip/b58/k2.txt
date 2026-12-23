@@ -1,0 +1,10 @@
+Zhang Shicheng|13[56]\d
+Fang Guozhen|13[4-6]\d
+Chen Youliang|13[56]\d
+Ming Yuzhen|13[56]\d
+Xu Shouhui|13[56]\d
+Han Lin'er|13[56]\d
+Red Turban Rebellions|13[56]\d
+Mao Gui|13[56]\d
+Hongwu Emperor|13[56]\d (captured|took|conquer)|in 13(5[5-9]|6\d)
+Treaty of Briones|1373

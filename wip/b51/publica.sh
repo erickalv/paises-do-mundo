@@ -3,6 +3,7 @@
 set -e; R=/home/user/paises-do-mundo; B=/home/user/b51; O=$R/tools/formato2/bloco1525; D=$R/docs/bloco1525; V=$R/tools/formato2/bloco1550
 mkdir -p $O/gaz $D
 for f in $(cd $V; ls | grep -v '^gaz$\|README\|^muda\|^base1\|^ohmde$\|^alemanha'); do g=${f//50/51}; cp $B/$g $O/; done
+cp $B/interior.txt $O/
 cp $B/base1550.txt $B/gera_cidades51.py $B/cid51.txt $B/ilhas.py $B/arquipelago.py $B/cidades_arq.py $B/provas.py $O/; mkdir -p $O/ohmde; cp $B/emenda_confere.py $B/ver.py $B/onde.py $B/olha.py $B/indigenas51.py $B/indigenas.sh $B/postos51.txt $O/; cp $B/../b37/ohmde/{pega.py,monta.py,q.txt,q2.txt} $O/ohmde/
 # só as cidades usadas em pontos51.txt (GeoNames, CC BY 4.0)
 (cd $B; python3 - $O/gaz/cidades.csv <<'P'

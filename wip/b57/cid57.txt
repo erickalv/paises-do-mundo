@@ -19,7 +19,7 @@ Brno 16.61 49.2|1375 Margraviato da Mor;1399 Margraviato da Mor
 Viena 16.37 48.21|1375 Terras dos Hab;1379 Ducado da Áustria (Alberto III);1394 Ducado da Áustria (Alberto III);1395 Ducado da Áustria (Alberto IV
 Graz 15.44 47.07|1375 Terras dos Hab;1379 Áustria Int;1385 Áustria Int;1386 Terras dos Hab
 Innsbruck 11.39 47.27|1375 Terras dos Hab;1379 Áustria Int;1386 Terras dos Hab;1395 Tirol
-Trieste 13.77 45.65|1375 Patriarcado;1381 Patriarcado;1382 Áustria Int
+Trieste 13.77 45.65|1375 República de Ven;1377 República de Ven;1378 Patriarcado;1381 Patriarcado;1382 Áustria Int
 Sempach 8.19 47.14|1385 Áustria Int;1386 Antiga Conf
 Glarus 9.07 47.04|1387 Terras dos Hab;1388 Antiga Conf
 Erfurt_Gota 10.71 50.95|1375 Turíngia e;1381 Turíngia e;1382 Landgraviato da Tur
