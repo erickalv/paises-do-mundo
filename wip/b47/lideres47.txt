@@ -49,7 +49,7 @@ Ordem Teutônica|1627|1634|João Gaspar de Stadion|Grão-mestre|Johann Kaspar vo
 Principado de Anhalt-Bernburg|1618|1629|Cristiano I|Príncipe|Christian I, Prince of Anhalt-Bernburg
 Principado de Anhalt-Bernburg|1630|1634|Cristiano II|Príncipe|Christian II, Prince of Anhalt-Bernburg
 Principado de Anhalt-Köthen|1618|1634|Luís I|Príncipe|Louis I, Prince of Anhalt-Köthen
-Principado de Luneburgo (Celle)|1618|1632|Cristiano, o Velho|Duque|Christian the Elder, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1618|1632|Cristiano, o Velho|Duque|Christian, Duke of Brunswick-Lüneburg
 Principado de Luneburgo (Celle)|1633|1634|Augusto, o Velho|Duque|Augustus the Elder, Duke of Brunswick-Lüneburg
 Principado de Hohenzollern-Sigmaringen|1618|1634|João|Príncipe|Johann, Prince of Hohenzollern-Sigmaringen
 Principado de Montbéliard|1618|1630|Luís Frederico|Príncipe|Louis Frederick, Duke of Württemberg-Montbéliard
@@ -60,7 +60,7 @@ Principado-Bispado de Bamberg|1623|1632|João Jorge Fuchs de Dornheim|Príncipe-
 Principado-Bispado de Bamberg|1633|1634|Francisco de Hatzfeld|Príncipe-bispo|Franz von Hatzfeld
 Principado-Bispado de Estrasburgo|1618|1625|Leopoldo V da Áustria|Príncipe-bispo|Leopold V, Archduke of Austria
 Principado-Bispado de Estrasburgo|1626|1634|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
-Principado-Bispado de Minden|1618|1632|Cristiano de Brunswick-Luneburgo|Administrador|Christian the Elder, Duke of Brunswick-Lüneburg
+Principado-Bispado de Minden|1618|1632|Cristiano de Brunswick-Luneburgo|Administrador|Christian, Duke of Brunswick-Lüneburg
 Principado-Bispado de Münster|1618|1634|Fernando da Baviera|Príncipe-bispo|Ferdinand of Bavaria (bishop)
 Principado-Bispado de Passau|1618|1624|Leopoldo V da Áustria|Príncipe-bispo|Leopold V, Archduke of Austria
 Principado-Bispado de Passau|1626|1634|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria

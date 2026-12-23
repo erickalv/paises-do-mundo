@@ -73,7 +73,7 @@ Tainan 120.2 23.0|1618 Povos indígenas de T/Povos aborígenes;1623 Povos indíg
 Keelung 121.74 25.13|1618 Povos indígenas de T/Povos aborígenes;1625 Povos indígenas de T/Povos aborígenes;1626 Formosa Esp;1634 Formosa Esp
 Surabaya 112.74 -7.26|1618 Ducado de Sur;1624 Ducado de Sur;1625 Sultanato de Mat
 Jacarta 106.83 -6.18|1618 *;1619 *;1634 *
-Malaca 102.25 2.19|1618 Malaca;1634 Malaca
+Malaca 102.25 2.19|1618 Malaca (P;1634 Malaca (P
 Luanda 13.25 -8.82|1618 Angola P;1634 Angola P
 Mombaça 39.68 -4.05|1618 *;1631 Mombaça;1632 *
 Ilha_de_Moçambique 40.72 -15.03|1618 *;1634 *
@@ -99,3 +99,7 @@ Lisboa -9.14 38.72|1618 Portugal (União;1634 Portugal (União
 Londres -0.13 51.5|1618 Reino da Ing;1634 Reino da Ing
 Edimburgo -3.19 55.95|1618 Reino da Esc;1634 Reino da Esc
 Dublin -6.3 53.34|1618 Reino da Irl;1634 Reino da Irl
+Azov 39.42 47.11|1618 Azov (fort;1634 Azov (fort
+Fiľakovo 19.82 48.27|1618 Monarquia;1625 Monarquia;1634 Monarquia
+Szécsény 19.52 48.08|1625 Monarquia;1634 Monarquia
+Landau 8.12 49.2|1618 Cidade Livre de Land;1634 Cidade Livre de Land

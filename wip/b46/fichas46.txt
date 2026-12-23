@@ -26,7 +26,7 @@ Formosa Espanhola|Colônia|Espanha: fortes de Keelung e Tamsui, no norte da ilha
 Granada (caribes)|Povos indígenas|kalinagos e kalinas, até a chegada dos franceses em 1649|blank|Grenada
 Głogów (ocupação sueca)|Ocupação militar|fortaleza da Silésia com guarnição sueca desde 1642|=Suécia|Głogów
 Ilha Providência (Inglaterra)|Colônia|companhia de puritanos ingleses, de 1630 até a conquista espanhola em maio de 1641|=Reino da Inglaterra|Providence Island colony
-Inglaterra (áreas do rei Carlos I)|Governo rival (guerra civil)|áreas do rei na guerra civil inglesa, com capital em Oxford|=Reino da Inglaterra|First English Civil War
+Inglaterra (áreas do rei Carlos I)|Governo rival (guerra civil)|áreas do rei na guerra civil inglesa, com capital em Oxford|h:england|First English Civil War
 Irlanda (ocupação inglesa)|Ocupação militar|exército do Parlamento inglês, comandado por Oliver Cromwell desde agosto de 1649|=Commonwealth da Inglaterra|Cromwellian conquest of Ireland
 Irlanda (rebelião de 1641)|Governo rival (guerra civil)|áreas dos católicos irlandeses levantados em outubro de 1641|blank|Irish Rebellion of 1641
 Irlanda Confederada (Kilkenny)|Governo rival (guerra civil)|governo dos católicos irlandeses, com assembleia em Kilkenny, de 1642 a 1649|blank|Confederate Ireland
@@ -66,6 +66,10 @@ Principado de Sedan|Principado|soberano, da casa de La Tour d'Auvergne; protegid
 Siquim (chefias lepchas e bhutias)|Povos indígenas|chefias lepchas, limbus e bhutias; o reino dos Namgyal começa em 1642|blank|History of Sikkim
 Paxalato de Timbuctu (armas)|Paxalato|descendentes dos soldados marroquinos de 1591, com fortes ao longo do Níger; os paxás eram escolhidos ali mesmo desde 1612|blank|Pashalik of Timbuktu
 Arguim (Holanda)|Colônia|forte da Companhia Holandesa das Índias Ocidentais desde fevereiro de 1633; os franceses o tomaram em 1678|=República das Sete Províncias Unidas|Arguin
-Wolfenbüttel (guarnição imperial)|Ocupação militar|exército do imperador, de 1627 a 1643|=Sacro Império Romano-Germânico|Wolfenbüttel
+Wolfenbüttel (guarnição imperial)|Ocupação militar|exército do imperador, de 1627 a 1643|h:hre|Wolfenbüttel
 Praças do Baixo Reno (guarnição holandesa)|Ocupação militar|República das Províncias Unidas: Rees e Emmerich desde 1614, Wesel desde 1629; até 1672|=República das Sete Províncias Unidas|Wesel
 Ehrenbreitstein (guarnição francesa)|Ocupação militar|fortaleza em frente a Coblença, entregue à França em 1632; rendeu-se em junho de 1637|=Reino da França|Ehrenbreitstein Fortress
+Cidade Livre de Landau|Cidade livre|cidade livre do Sacro Império, da liga da Décapole|h:hre|Landau
+Azov (fortaleza otomana)|Domínio|Império Otomano|=Império Otomano|Azov
+Granada (França)|Colônia|França, desde março de 1649|=Reino da França|Grenada
+Reino de Tripura|Reino|dinastia Manikya; ocupado pelos mogóis de 1618 a 1625, em guerra com eles depois; perdeu a planície e guardou as colinas até a tutela britânica, em 1761|blank|Kingdom of Tripura

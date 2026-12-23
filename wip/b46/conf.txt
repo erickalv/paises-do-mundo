@@ -1,0 +1,2 @@
+faltam [('Anguila', 1635, 1649), ('Povos da Sibéria (evenques, iacutos, samoiedos e outros)', 1635, 1649)]
+sobram []

@@ -26,7 +26,7 @@ Formosa Espanhola|Colônia|Espanha: fortes de Keelung e Tamsui, no norte da ilha
 Granada (caribes)|Povos indígenas|kalinagos e kalinas, até a chegada dos franceses em 1649|blank|Grenada
 Głogów (ocupação sueca)|Ocupação militar|fortaleza da Silésia com guarnição sueca desde 1642|=Suécia|Głogów
 Ilha Providência (Inglaterra)|Colônia|companhia de puritanos ingleses, de 1630 até a conquista espanhola em maio de 1641|=Reino da Inglaterra|Providence Island colony
-Inglaterra (áreas do rei Carlos I)|Governo rival (guerra civil)|áreas do rei na guerra civil inglesa, com capital em Oxford|=Reino da Inglaterra|First English Civil War
+Inglaterra (áreas do rei Carlos I)|Governo rival (guerra civil)|áreas do rei na guerra civil inglesa, com capital em Oxford|h:england|First English Civil War
 Irlanda (ocupação inglesa)|Ocupação militar|exército do Parlamento inglês, comandado por Oliver Cromwell desde agosto de 1649|=Commonwealth da Inglaterra|Cromwellian conquest of Ireland
 Irlanda (rebelião de 1641)|Governo rival (guerra civil)|áreas dos católicos irlandeses levantados em outubro de 1641|blank|Irish Rebellion of 1641
 Irlanda Confederada (Kilkenny)|Governo rival (guerra civil)|governo dos católicos irlandeses, com assembleia em Kilkenny, de 1642 a 1649|blank|Confederate Ireland
@@ -68,7 +68,7 @@ Alto Palatinado|Principado do Sacro Império Romano|do eleitor palatino, governa
 Alto Palatinado (ocupação bávara)|Ocupação militar|Baviera, desde o outono de 1621; anexado por ela em 1628|=Ducado da Baviera/Eleitorado da Baviera|Upper Palatinate
 Arcebispado de Magdeburgo|Principado eclesiástico do Sacro Império Romano|administrado por Cristiano Guilherme de Brandemburgo, protestante, até 1628|blank|Archbishopric of Magdeburg
 Arguim (Portugal)|Feitoria fortificada|Portugal: forte numa ilha da costa da atual Mauritânia; tomado pelos holandeses em fevereiro de 1633|blank|Arguin
-Bremen e Verden (ocupação imperial)|Ocupação militar|exército da Liga Católica, de 1627 a 1632|=Sacro Império Romano-Germânico|Prince-Archbishopric of Bremen
+Bremen e Verden (ocupação imperial)|Ocupação militar|exército da Liga Católica, de 1627 a 1632|h:hre|Prince-Archbishopric of Bremen
 Curlândia (guarnições suecas)|Ocupação militar|Suécia, na guerra contra a Polônia-Lituânia|=Suécia|Polish–Swedish War (1626–1629)
 Ducado de Surabaya e aliados (Madura, Tuban e Gresik)|Ducado|cidades da costa nordeste de Java, em guerra com Mataram até a queda de Surabaya em 1625|blank|Duchy of Surabaya
 Ducado de Urbino|Ducado|da família Della Rovere, feudo do papa; passou aos Estados Papais em 1631|blank|Duchy of Urbino
@@ -76,13 +76,13 @@ Francônia (ocupação sueca)|Ocupação militar|bispados de Würzburg e Bamberg
 Frankfurt (guarnição sueca)|Ocupação militar|cidade livre com guarnição sueca desde novembro de 1631|=Suécia|Frankfurt
 Hooghly (Portugal)|Assentamento de fato|colônia de mercadores portugueses em Bengala; destruída pelos mogóis em 1632|blank|Bandel
 Hungria de Gabriel Bethlen|Governo rival (guerra civil)|Gabriel Bethlen, príncipe da Transilvânia, em guerra contra o imperador; eleito rei da Hungria em agosto de 1620, nunca coroado|blank|Gabriel Bethlen
-Jutlândia e Holstein (ocupação imperial)|Ocupação militar|exércitos de Wallenstein e de Tilly, do outono de 1627 à paz de Lübeck, em maio de 1629|=Sacro Império Romano-Germânico|Danish intervention in the Thirty Years' War
+Jutlândia e Holstein (ocupação imperial)|Ocupação militar|exércitos de Wallenstein e de Tilly, do outono de 1627 à paz de Lübeck, em maio de 1629|h:hre|Danish intervention in the Thirty Years' War
 Jülich (guarnição holandesa)|Ocupação militar|República das Províncias Unidas, de 1610 a fevereiro de 1622|=República das Sete Províncias Unidas|Jülich
 Lusácias (penhoradas à Saxônia)|Território penhorado|ocupadas pela Saxônia em 1620 e penhoradas a ela pelo imperador em 1623; cedidas em 1635|=Eleitorado da Saxônia|Lusatia
-Minden (ocupação imperial)|Ocupação militar|exército da Liga Católica, no bispado de Minden, de 1625 a 1634|=Sacro Império Romano-Germânico|Prince-Bishopric of Minden
+Minden (ocupação imperial)|Ocupação militar|exército da Liga Católica, no bispado de Minden, de 1625 a 1634|h:hre|Prince-Bishopric of Minden
 Mombaça (sultão Yusuf ibn Hasan)|Sultanato|o sultão tomou o Forte Jesus dos portugueses em agosto de 1631 e deixou a ilha em 1632|blank|Fort Jesus
 Monferrato saboiano|Ocupação militar|Saboia, na guerra da sucessão de Mântua; parte de Monferrato ficou com ela pela paz de Cherasco, em 1631|=Ducado de Saboia|March of Montferrat
-Mântua (ocupação imperial)|Ocupação militar|exército do imperador, que saqueou Mântua em julho de 1630; devolvida em 1631|=Sacro Império Romano-Germânico|War of the Mantuan Succession
+Mântua (ocupação imperial)|Ocupação militar|exército do imperador, que saqueou Mântua em julho de 1630; devolvida em 1631|h:hre|War of the Mantuan Succession
 Oirates (dörbetes, torgutes, khoshut e zungares)|Confederação tribal|quatro tribos oirates, sem governo único|blank|Oirats
 Ormuz (Portugal)|Colônia|Portugal: ilha de Ormuz, tomada por persas e ingleses em maio de 1622|blank|Hormuz Island
 Palatinado Renano (ocupação sueca)|Ocupação militar|Suécia e aliados protestantes, de 1632 a 1634|=Suécia|Electoral Palatinate
@@ -103,6 +103,6 @@ Valtelina (governo católico próprio)|Governo de fato|católicos do vale, separ
 Valtelina (guarnições papais)|Ocupação militar|tropas do papa, que recebeu os fortes em 1623; expulsas pela França em 1624 e 1625|=Estados Papais|Valtellina
 Valtelina (ocupação espanhola)|Ocupação militar|Espanha, de julho de 1620 a 1623|=Espanha|Valtellina
 Wesel (guarnição espanhola)|Ocupação militar|Espanha, de setembro de 1614 a agosto de 1629|=Espanha|Wesel
-Wismar (guarnição imperial)|Ocupação militar|exército do imperador, de outubro de 1627 a janeiro de 1632|=Sacro Império Romano-Germânico|Wismar
-Wolfenbüttel (guarnição imperial)|Ocupação militar|exército do imperador, de 1627 a 1643|=Sacro Império Romano-Germânico|Wolfenbüttel
+Wismar (guarnição imperial)|Ocupação militar|exército do imperador, de outubro de 1627 a janeiro de 1632|h:hre|Wismar
+Wolfenbüttel (guarnição imperial)|Ocupação militar|exército do imperador, de 1627 a 1643|h:hre|Wolfenbüttel
 Yehe (jurchéns)|Reino tribal|último dos reinos jurchéns contra Nurhaci; conquistado em setembro de 1619|blank|Yehe

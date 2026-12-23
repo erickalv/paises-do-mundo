@@ -74,7 +74,7 @@ Lviv 24.03 49.84|1683 República das Duas
 Suceava 26.26 47.65|1690 Principado da Mol;1691 Moldávia;1698 Moldávia;1699 Principado da Mol
 Iași 27.59 47.16|1683 Principado da Mol;1695 Principado da Mol
 Bucareste 26.1 44.43|1683 Principado da Val;1699 Principado da Val
-Azov 39.42 47.1|1695 Canato da Cri;1696 Czarado;1699 Czarado
+Azov 39.42 47.1|1695 Azov (fort;1696 Czarado;1699 Czarado
 Beryslav 33.43 46.84|1694 Canato da Cri/Império Oto;1695 Kazikermen;1699 Kazikermen
 Kyiv 30.52 50.45|1683 Czarado;1699 Czarado
 Poltava 34.55 49.59|1683 Hetmanato;1699 Hetmanato

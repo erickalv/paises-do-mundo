@@ -1,0 +1,62 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Irlanda (confederação de Tyrone)|1600|1602|Hugh O'Neill, conde de Tyrone|Chefe da confederação|Hugh O'Neill, Earl of Tyrone
+Ducados de Jülich-Cleves-Berg|1600|1608|João Guilherme|Duque|John William, Duke of Jülich-Cleves-Berg
+Margraviato de Brandemburgo-Ansbach (com Kulmbach)|1600|1602|Jorge Frederico|Margrave|George Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1603|1617|Joaquim Ernesto|Margrave|Joachim Ernst, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1603|1617|Cristiano|Margrave|Christian, Margrave of Brandenburg-Bayreuth
+Landgraviato de Hesse-Marburgo|1600|1603|Luís IV|Landgrave|Louis IV, Landgrave of Hesse-Marburg
+Falso Dmitri I (sul da Rússia)|1604|1604|Falso Dmitri I|Pretendente ao trono|False Dmitry I
+Revolta de Bolotnikov|1606|1606|Ivan Bolotnikov|Chefe da revolta|Ivan Bolotnikov
+Falso Dmitri II|1607|1607|Falso Dmitri II|Pretendente ao trono|False Dmitry II
+Falso Dmitri II (acampamento de Tushino)|1608|1609|Falso Dmitri II|Pretendente ao trono|False Dmitry II
+Astracã (Ivan Zarutsky)|1613|1613|Ivan Zarutsky|Chefe cossaco|Ivan Zarutsky
+Novgorod (ocupação sueca)|1611|1616|Jacob De la Gardie|Comandante sueco|Jacob De la Gardie
+Hungria de Estêvão Bocskai|1604|1605|Estêvão Bocskai|Príncipe|Stephen Bocskai
+Alepo (Ali Janbulad)|1606|1606|Ali Janbulad|Governador rebelde|Ali Janbulad
+Reino de Mewar (independente)|1600|1614|Amar Singh I|Rana|Amar Singh I
+Bengala (Baro-Bhuyan)|1600|1609|Musa Khan|Chefe dos Baro-Bhuyan|Musa Khan of Bengal
+Koch Hajo (Kamrup)|1600|1602|Raghudev|Rei|Koch Hajo
+Koch Hajo (Kamrup)|1603|1612|Parikshit Narayan|Rei|Koch Hajo
+Reino de Tripura|1600|1617|Yashodhar Manikya|Marajá|Yashodhar Manikya
+Reino de Ava (dinastia Nyaungyan)|1600|1604|Nyaungyan|Rei|Nyaungyan Min
+Reino de Ava (dinastia Nyaungyan)|1605|1609|Anaukpetlun|Rei|Anaukpetlun
+Reino de Taungu|1600|1608|Minye Thihathu II|Rei|Minye Thihathu II of Toungoo
+Reino de Taungu|1609|1609|Natshinnaung|Rei|Natshinnaung
+Sirião (Filipe de Brito)|1603|1612|Filipe de Brito e Nicote|Governador e senhor|Filipe de Brito e Nicote
+Domínio de Abu Mahalli (Sijilmassa e Marraquexe)|1611|1612|Ahmed ibn Abi Mahalli|Chefe religioso|Ahmed ibn Abi Mahalli
+Marrocos (dinastia saadiana)|1603|1617|Zidan Abu Maali|Sultão|Zidan Abu Maali
+Jurchéns de Jianzhou (Nurhaci)|1600|1615|Nurhaci|Chefe|Nurhaci
+Sultanato de Mataram|1613|1617|Sultão Agung|Sultão|Sultan Agung of Mataram
+Cochinchina (senhores Nguyễn)|1600|1612|Nguyễn Hoàng|Senhor|Nguyễn Hoàng
+Cochinchina (senhores Nguyễn)|1613|1617|Nguyễn Phúc Nguyên|Senhor|Nguyễn Phúc Nguyên
+Đại Việt (dinastia Lê, senhores Trịnh)|1600|1617|Trịnh Tùng|Senhor (governante de fato)|Trịnh Tùng
+Cao Bằng (dinastia Mạc)|1600|1617|Mạc Kính Cung|Príncipe|Mạc Kính Cung
+Eleitorado de Colônia|1600|1611|Ernesto da Baviera|Arcebispo-eleitor|Ernest of Bavaria
+Eleitorado de Colônia|1612|1617|Fernando da Baviera|Arcebispo-eleitor|Ferdinand of Bavaria (bishop)
+Eleitorado de Mogúncia|1600|1600|Wolfgang de Dalberg|Arcebispo-eleitor|Wolfgang von Dalberg
+Eleitorado de Mogúncia|1601|1603|João Adão de Bicken|Arcebispo-eleitor|Johann Adam von Bicken
+Eleitorado de Mogúncia|1604|1617|João Schweikhard de Kronberg|Arcebispo-eleitor|Johann Schweikhard von Kronberg
+Eleitorado de Tréveris|1600|1617|Lotário de Metternich|Arcebispo-eleitor|Lothar von Metternich
+Principado-Bispado de Würzburg|1600|1616|Júlio Echter de Mespelbrunn|Príncipe-bispo|Julius Echter von Mespelbrunn
+Principado-Bispado de Würzburg|1617|1617|João Godofredo de Aschhausen|Príncipe-bispo|Johann Gottfried von Aschhausen
+Principado-Bispado de Bamberg|1609|1617|João Godofredo de Aschhausen|Príncipe-bispo|Johann Gottfried von Aschhausen
+Principado-Bispado de Münster|1600|1611|Ernesto da Baviera|Príncipe-bispo|Ernest of Bavaria
+Principado-Bispado de Münster|1612|1617|Fernando da Baviera|Príncipe-bispo|Ferdinand of Bavaria (bishop)
+Ducado da Prússia (feudo polonês)|1600|1617|Alberto Frederico|Duque|Albert Frederick, Duke of Prussia
+Ducado de Guastalla|1600|1617|Ferrante II Gonzaga|Duque|Ferrante II Gonzaga, Duke of Guastalla
+Ducado de Urbino|1600|1617|Francisco Maria II della Rovere|Duque|Francesco Maria II della Rovere, Duke of Urbino
+Ducado de Holstein-Gottorp|1600|1615|João Adolfo|Duque|John Adolf, Duke of Holstein-Gottorp
+Ducado de Holstein-Gottorp|1616|1617|Frederico III|Duque|Frederick III, Duke of Holstein-Gottorp
+Ducado do Palatinado-Zweibrücken|1600|1603|João I|Duque|John I, Count Palatine of Zweibrücken
+Ducado do Palatinado-Zweibrücken|1604|1617|João II|Duque|John II, Count Palatine of Zweibrücken
+Ducado de Massa e Carrara|1600|1617|Alberico I Cybo-Malaspina|Príncipe|Alberico I Cybo-Malaspina
+Principado de Neuchâtel|1600|1617|Henrique II de Orléans-Longueville|Príncipe|Henri II d'Orléans, Duke of Longueville
+Principado de Luneburgo (Celle)|1600|1610|Ernesto II|Duque|Ernest II, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1611|1617|Cristiano, o Velho|Duque|Christian, Duke of Brunswick-Lüneburg
+Principado-Bispado de Minden|1600|1617|Cristiano de Brunswick-Luneburgo|Administrador|Christian, Duke of Brunswick-Lüneburg
+Condado de Moers (Casa de Orange)|1601|1617|Maurício de Nassau|Conde|Maurice, Prince of Orange
+Reino de Jaffna|1600|1616|Ethirimanna Cinkam|Rei|Ethirimana Cinkam
+Reino de Jaffna|1617|1617|Cankili II|Rei|Cankili II
+Reino de Thanjavur (naiaques)|1600|1617|Raghunatha Nayak|Rei|Raghunatha Nayak
+Tibete (dinastia Tsangpa)|1600|1610|Karma Tensung|Rei|Karma Tensung
+Tibete (dinastia Tsangpa)|1611|1617|Karma Phuntsok Namgyal|Rei|Karma Phuntsok Namgyal

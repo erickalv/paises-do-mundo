@@ -110,7 +110,7 @@ cada('nholl',NHC,{'e':CBN,'i':ALG,'n':NHO,'v':'Nova Suécia','l':'Lenapes','u':'
 SIB='Povos da Sibéria (evenques, iacutos, samoiedos e outros)'; cada('sib',lambda y:u(y,[CZA],'RUS').intersection(box(89,51,180,82)),{'n':SIB},P=.06,minkm2=3000)
 # --- América do Sul
 poe('Vales calchaquis (diaguitas independentes)',T,NE['ARG'].intersection(__import__('shapely').LineString([(-66.15,-25.1),(-65.98,-26.07),(-66.03,-26.65),(-66.25,-27.2)]).buffer(.4)),WP+'Calchaquí Wars; Quilmes people',2)
-cada('wall',adm('CHL','Bío-Bío','La Araucanía','Los Ríos').buffer(.005).intersection(NE['CHL']),{'w':'Wallmapu (mapuches independentes)'},P=.02)
+cada('wall',adm('CHL','Bío-Bío','La Araucanía','Los Ríos').union(adm('CHL','Los Lagos').intersection(box(-74.3,-41.72,-71.5,-39.8))).buffer(.005).intersection(NE['CHL']),{'w':'Wallmapu (mapuches independentes)'},P=.02)
 cada('puel',NE['ARG'].intersection(box(-74,-52.7,-55,-32)),{'p':'Puelmapu (mapuches, ranqueles e tehuelches)'},P=.05,minkm2=3000)
 NOH='Brasil Holandês (praças do litoral)'; poe(NOH,'1645-1649',NE['BRA'].intersection(unary_union([bola(-34.93,-8.06,.16),bola(-34.88,-7.76,.1),bola(-34.87,-6.98,.1),bola(-35.2,-5.77,.13),bola(-38.52,-3.73,.12)])),WP+'Dutch Brazil',0)   # Recife, Itamaracá, Cabedelo, Natal e Fortaleza
 cada('brh',lambda y:u(y,['Estado do Brasil (Portugal)','Estado do Maranhão (Portugal)'],'BRA').intersection(box(-46,-12.2,-34,-1.8)) if y<=1644 else Polygon(),{'d':'Brasil Holandês'},P=.02,minkm2=60)

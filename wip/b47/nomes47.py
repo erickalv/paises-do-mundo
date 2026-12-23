@@ -129,6 +129,7 @@ corta('1618-1629','COL',None,'Vice-Reino do Peru (Espanha)',['Ilha Providência 
 corta('1618-1626',quem('Essequibo e Berbice (Holanda)'),None,'Essequibo (Holanda)',['Essequibo e Berbice (Holanda)'])
 corta('1618-1620','BRA',None,'Estado do Brasil (Portugal)',['Estado do Maranhão (Portugal)'])
 corta('1624','BRA',NE['BRA'].intersection(unary_union([bola(-38.47,-12.93,.17)])),'Bahia (ocupação holandesa)',['Estado do Brasil (Portugal)'])
+TRP='Reino de Tripura'; corta('1618-1625','IND',None,MOG,[TRP])   # dinastia Manikya; ocupação mogol de 1618 a 1625; tutela britânica desde 1761 (Wikipedia: Kingdom of Tripura, Kalyan Manikya)
 exec(open('africa47.py').read())
 for y in ANOS:
     for a in D[y]:

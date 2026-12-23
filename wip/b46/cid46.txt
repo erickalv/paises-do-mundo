@@ -15,7 +15,7 @@ Thionville 6.17 49.36|1642 Países Baixos Esp;1643 Reino da França
 Breda_NL 4.78 51.59|1636 Países Baixos Esp;1637 República das Sete
 Hulst 4.05 51.28|1644 Países Baixos Esp;1645 República das Sete
 Venlo 6.17 51.37|1636 República das Sete;1637 Países Baixos Esp
-Turim 7.68 45.07|1635 Ducado de Sab;1639 *;1640 *;1649 Ducado de Sab
+Turim 7.68 45.07|1635 Ducado de Sab;1639 Ducado de Sab;1640 Ducado de Sab;1649 Ducado de Sab
 Vercelli 8.42 45.33|1637 Ducado de Sab;1638 Vercelli
 Castro_Lácio 11.65 42.53|1640 Ducado de Par;1641 Estados Papais;1644 Ducado de Par
 Nápoles 14.25 40.85|1646 Espanha;1647 Nápoles;1648 Espanha
@@ -24,8 +24,8 @@ Kołobrzeg 15.6 54.15|1635 Pomerânia (oc;1647 Pomerânia (oc;1648 Pomerânia Or
 Bremervörde 9.14 53.48|1644 Príncipe-Arc;1645 Bremen-Verden (oc;1648 Bremen-Verden (S
 Halberstadt 11.05 51.9|1635 Principado-Bispado de Halb;1648 Brandemburgo
 Heidelberg 8.69 49.41|1635 Palatinado Renano (ocupação b;1648 Palatinado Renano (ocupação b;1649 Eleitorado do Pal
-Breisach 7.61 48.03|1637 Monarquia;1638 Breisach (B;1639 Breisach (oc;1648 *
-Colmar 7.36 48.08|1635 Alsácia (oc;1647 Alsácia (oc;1648 *
+Breisach 7.61 48.03|1637 Monarquia;1638 Breisach (B;1639 Breisach (oc;1648 Reino da França
+Colmar 7.36 48.08|1635 Alsácia (oc;1647 Alsácia (oc;1648 Reino da França
 Marburgo 8.77 50.81|1644 Landgraviato de Hesse-D;1645 Landgraviato de Hesse-K
 Leipzig 12.38 51.34|1641 Eleitorado da Sax;1642 Leipzig;1649 Leipzig
 Olomouc 17.25 49.6|1641 Monarquia;1642 Olomouc;1649 Olomouc
@@ -34,54 +34,54 @@ Kiev 30.52 50.45|1635 República das Du;1647 República das Du;1648 Hetmanato;16
 Smolensk 32.05 54.78|1635 República das Du;1649 República das Du
 Riga 24.11 56.95|1635 Suécia;1649 Suécia
 Königsberg 20.6 54.7|1635 Ducado da Prússia;1649 Ducado da Prússia
-Aarhus 10.15 56.16|1643 *;1644 Dinamarca (oc;1645 Dinamarca-N
+Aarhus 10.15 56.16|1643 Dinamarca-Noruega;1644 Dinamarca (oc;1645 Dinamarca-N
 Helsingborg 12.7 56.05|1643 Dinamarca-N;1644 Escânia;1645 Dinamarca-N
 Halmstad 12.88 56.68|1643 Dinamarca-N;1644 Escânia;1645 Suécia
 Visby 18.3 57.63|1644 Dinamarca-N;1645 Suécia
-Östersund 14.64 63.18|1644 *;1645 Suécia
+Östersund 14.64 63.18|1644 Dinamarca-Noruega;1645 Suécia
 Oradea 21.93 47.06|1635 Principado da Tran;1649 Principado da Tran
-Košice 21.26 48.72|1635 *;1644 *;1645 Principado da Tran;1647 *
+Košice 21.26 48.72|1635 Monarquia de Habsb;1644 Principado da Tran;1645 Principado da Tran;1647 Principado da Tran
 Budapeste_46 19.04 47.5|1635 Império Oto;1649 Império Oto
-Azov 39.42 47.11|1636 Império Oto;1637 Azov;1641 Azov;1642 Império Oto
+Azov 39.42 47.11|1636 Azov (fort;1637 Azov (coss;1641 Azov (coss;1642 Azov (fort
 Erivã 44.51 40.18|1635 Erivã;1636 Pérsia;1649 Pérsia
 Bagdá 44.37 33.31|1635 Pérsia;1637 Pérsia;1638 Império Oto
 Mossul 43.13 36.34|1635 Império Oto;1649 Império Oto
 Moca 43.25 13.32|1635 Império Oto;1636 Imamato
 Mascate 58.55 23.6|1635 Mascate e pra;1649 Mascate e pra
-Balkh 66.9 36.76|1645 *;1646 Balkh (oc;1647 *
+Balkh 66.9 36.76|1645 Canatos uzbeques e;1646 Balkh (oc;1647 Canatos uzbeques e
 Pequim 116.4 39.9|1635 Dinastia Ming;1643 Dinastia Ming;1644 Império Qing
 Xian 108.94 34.27|1642 Dinastia Ming;1643 Dinastia Shun;1644 Dinastia Shun;1645 Império Qing
 Nanquim 118.78 32.05|1643 Dinastia Ming;1644 Ming do Sul (H;1645 Império Qing
 Fuzhou 119.3 26.07|1644 Ming do Sul (H;1645 Ming do Sul (L;1646 Império Qing
-Chengdu 104.07 30.67|1643 Dinastia Ming;1644 Grande Xi;1646 Grande Xi;1647 *
+Chengdu 104.07 30.67|1643 Dinastia Ming;1644 Grande Xi;1646 Grande Xi;1647 Ming do Sul (Yongl
 Cantão 113.25 23.15|1645 Ming do Sul (L;1646 Ming do Sul (Y;1647 Império Q;1648 Ming do Sul (Y;1649 Ming do Sul (Y
 Shenyang 123.43 41.8|1635 Jin Posterior;1636 Império Qing
 Jinzhou 121.13 41.1|1641 Dinastia Ming;1642 Império Qing
 Lassa 91.1 29.65|1635 Tibete (d;1641 Tibete (d;1642 Canato Khoshut
 Keelung 121.74 25.13|1635 Formosa Esp;1641 Formosa Esp;1642 Formosa Hol
 Yakutsk 129.73 62.03|1635 Czarado;1649 Czarado
-Pune 73.86 18.52|1635 *;1636 Sultanato de Bij
+Pune 73.86 18.52|1635 Sultanato de Bijap;1636 Sultanato de Bij
 Nashik 73.79 20.0|1635 Sultanato de Ahm;1636 Império Mog
 Hyderabad 78.47 17.38|1635 Sultanato de Gol;1649 Sultanato de Gol
 Salher 73.94 20.72|1637 Reino de Bag;1638 Império Mog
-Bengaluru 77.59 12.97|1637 *;1638 Sultanato de Bij
+Bengaluru 77.59 12.97|1637 Vijayanagara (dina;1638 Sultanato de Bij
 Gingee 79.42 12.25|1635 Naiaques;1648 Naiaques;1649 Sultanato de Bij
 Vellore 79.13 12.92|1635 Vijayanagara;1649 Vijayanagara
 Galle 80.22 6.06|1639 Ceilão P;1640 Ceilão H
-Batticaloa 81.7 7.71|1637 *;1638 *;1649 *
-Malaca 102.25 2.19|1640 Malaca P;1641 Malaca H
-Luanda 13.25 -8.82|1640 Angola P;1641 Angola (oc;1647 Angola (oc;1648 Angola P
+Batticaloa 81.7 7.71|1637 Ceilão Português;1638 Reino de Kandy;1649 Reino de Kandy
+Malaca 102.25 2.19|1640 Malaca (P;1641 Malaca (H
+Luanda 13.25 -8.82|1640 Angola (P;1641 Angola (oc;1647 Angola (oc;1648 Angola (P
 São_Tomé 6.73 0.34|1640 São Tomé e P;1641 São Tomé (oc;1648 São Tomé e P
 Recife -34.93 -8.06|1635 Brasil Hol;1644 Brasil Hol;1649 Brasil Hol
 Salvador -38.5 -12.97|1635 Estado do Bra;1649 Estado do Bra
-São_Luís -44.28 -2.53|1640 Estado do Mar;1641 *;1642 *;1644 Estado do Mar
+São_Luís -44.28 -2.53|1640 Estado do Mar;1641 Brasil Holandês;1642 Brasil Holandês;1644 Estado do Mar
 Nova_Amsterdã -73.98 40.75|1635 Novos Países B;1649 Novos Países B
-Fort_Christina -75.57 39.74|1637 *;1638 Nova Suécia;1649 Nova Suécia
+Fort_Christina -75.57 39.74|1637 Lenapes;1638 Nova Suécia;1649 Nova Suécia
 Boston -71.06 42.36|1635 Colônias ing;1649 Colônias ing
-Providência -81.37 13.35|1635 Ilha Prov;1640 Ilha Prov;1641 *
-Granada -61.68 12.12|1635 Granada (car;1648 Granada (car;1649 *
+Providência -81.37 13.35|1635 Ilha Prov;1640 Ilha Prov;1641 Vice-Reino do Peru
+Granada -61.68 12.12|1635 Granada (car;1648 Granada (car;1649 Granada (Fr
 Marraquexe -7.99 31.63|1635 Marrocos (d;1649 Marrocos (d
-Salé -6.8 34.04|1635 Norte de Mar;1640 Norte de Mar;1641 *
+Salé -6.8 34.04|1635 Norte de Mar;1640 Norte de Mar;1641 Zauia de Dila
 Philippsburg 8.45 49.23|1635 Principado-Bispado de Esp;1643 Principado-Bispado de Esp
 Sedan 4.94 49.7|1635 Principado de Sed;1641 Principado de Sed
 Timbuctu -3.0 16.75|1635 Paxalato;1649 Paxalato;1700 Paxalato;1736 Paxalato
@@ -92,3 +92,63 @@ Mahad 73.42 18.08|1640 Sultanato de Bij;1649 Sultanato de Bij
 Lhasa 91.1 29.65|1635 Tibete (d;1641 Tibete (d;1642 Canato Kho
 Dege 98.58 31.81|1635 Kham;1641 Kokonor (Kho
 Chongqing 106.55 29.56|1645 Ming do Sul (L;1647 Ming do Sul (Y
+Limerick -8.6 52.65|1635 Reino da Irlanda;1642 Irlanda Confederada (K;1649 Irlanda (confed
+Galway -8.95 53.3|1635 Reino da Irlanda;1642 Irlanda Confederada (K;1649 Irlanda (confed
+Olivença -7.1 38.68|1635 Espanha;1642 Reino de Port;1649 Reino de Port
+Lębork 17.75 54.54|1635 Pomerânia (ocupação su;1642 República das Du;1649 República das Du
+Chernihiv 31.29 51.49|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato Cossaco
+Vinnytsia 28.47 49.23|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato
+Kunming 102.71 25.05|1635 Dinastia Ming;1642 Dinastia Ming;1649 Ming do S
+Guiyang 106.7 26.6|1635 Dinastia Ming;1642 Dinastia Ming;1649 Ming do S
+Guilin 110.28 25.28|1635 Dinastia Ming;1642 Dinastia Ming;1649 Ming do Sul (Yongli)
+Zhoushan 122.1 30.05|1635 Dinastia Ming;1642 Dinastia Ming;1649 Zhoushan
+Xiamen_45 118.1 24.5|1635 Dinastia Ming;1642 Dinastia Ming;1649 Regime dos Z
+Tobago -60.7 11.23|1635 Tobago (Holanda);1642 Tobago (car;1649 Tobago (car
+Santa_Cruz_45 -64.75 17.73|1635 None;1642 Santa Cruz (Holanda e;1649 Santa Cruz (Inglaterra
+Kolar 78.13 13.14|1635 Vijayanagara (dinastia;1642 Sultanato de Bij;1649 Sultanato de Bij
+Pereiaslav 31.45 50.07|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato Coss
+Chyhyryn 32.66 49.08|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato Coss
+Bratslav 28.94 48.82|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato Coss
+Bila_Tserkva 30.11 49.8|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato Coss
+Kyiv 30.52 50.45|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato Coss
+Xiamen 118.1 24.47|1635 Dinastia Ming;1642 Dinastia Ming;1649 Regime dos Zheng
+Raigad 73.44 18.23|1635 Sultanato de Ahmadnaga;1642 Sultanato de Bij;1649 Sultanato de Bij
+Santa_Cruz -64.75 17.73|1635 None;1642 Santa Cruz (Holanda e;1649 Santa Cruz (Inglaterra
+Tétouan -5.4 35.55|1635 Norte de Marrocos (al-;1642 Zauia;1649 Zauia
+Rabat -6.83 34.0|1635 Norte de Marrocos (al-;1642 Zauia;1649 Zauia
+Freiburg 7.85 48.0|1635 Monarquia;1642 Brisgóvia (ocupação fr;1649 Monarquia
+Tânger -5.81 35.78|1635 Tânger (Port;1642 Tânger (Espanha);1649 Tânger (Port
+Erfurt 11.03 50.98|1635 Cidade de E;1642 Erfurt (guarnição suec;1649 Erfurt (guarnição suec
+Gota 10.7 50.95|1635 Ducado de Saxe-Weimar;1642 Ducado de Saxe-Gota;1649 Ducado de Saxe-Gota
+Szczecin 14.55 53.43|1635 Pomerânia (ocupação su;1642 Pomerânia (ocupação su;1649 Pomerânia Su
+Gryfino_leste 14.6 53.25|1635 Pomerânia (ocupação su;1642 Pomerânia (ocupação su;1649 Pomerânia Su
+Fez -5.0 34.03|1635 Fez (facções locais);1642 Zauia;1649 Zauia
+Fort-Dauphin 46.98 -25.0|1635 Betsimisarakas, betsil;1642 Betsimisarakas, betsil;1649 Fort-D
+Poltava 34.55 49.59|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato
+Madras 80.27 13.08|1635 Vijayanagara (dinastia;1642 Índia (Comp;1649 Índia (Comp
+Gurramkonda 78.58 13.78|1635 Vijayanagara (dinastia;1642 Vijayanagara (dinastia;1649 Vijayanagara (dinastia
+Kadapa 78.82 14.47|1635 Vijayanagara (dinastia;1642 Vijayanagara (dinastia;1649 Vijayanagara (dinastia
+Arcot 79.33 12.9|1635 Vijayanagara (dinastia;1642 Vijayanagara (dinastia;1649 Sultanato de Gol
+Karlsruhe 8.4 49.01|1635 Baden-Durlach (dado a;1642 Baden-Durlach (dado a;1649 Margraviato de Baden-Dur
+Porto_Longone 10.4 42.77|1635 Espanha;1642 Espanha;1649 Piombino e Porto Longo
+Bremen_Stade 9.47 53.6|1635 Príncipe-Arcebispado d;1642 Príncipe-Arcebispado d;1649 Bremen-Verden (Su
+Baturyn 32.88 51.34|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato
+Kandahar 65.7 31.61|1635 Pérsia;1642 Império Mogol;1649 Pérsia
+Nizhnekolymsk 160.9 68.5|1635 Povos da Sibéria (even;1642 Povos da Sibéria (even;1649 Czarado
+Yerevan 44.51 40.18|1635 Erivã (ocupação otoman;1642 Pérsia;1649 Pérsia
+Xining 101.77 36.62|1635 Dinastia Ming;1642 Dinastia Ming;1649 Império Qing
+Golmud 94.9 36.4|1635 Kokonor (mongóis);1642 Canato Kho;1649 Canato Kho
+Castries -60.99 14.01|1635 Caribes;1642 Caribes;1649 Caribes
+Mannheim 8.47 49.49|1635 Palatinado Renano (ocu;1642 Palatinado Renano (ocu;1649 Eleitorado do Pal
+Hlukhiv 33.91 51.68|1635 República das Duas Naç;1642 República das Duas Naç;1649 Hetmanato
+Richmond -77.44 37.54|1635 Povos algonquinos do l;1642 Povos algonquinos do l;1649 Povos algonquinos do l
+Belize -88.2 17.5|1635 Vice-Reino da Nova Esp;1642 Assentamento;1649 Assentamento
+Fiľakovo 19.82 48.27|1635 Monarquia;1649 Monarquia
+Szécsény 19.52 48.08|1635 Monarquia;1649 Monarquia
+Landau 8.12 49.2|1635 Cidade Livre de Land;1642 Cidade Livre de Land;1644 Médio Reno;1649 Médio Reno
+Agartala 91.28 23.83|1635 Reino de Trip;1649 Reino de Trip;1650 Reino de Trip;1760 Reino de Trip;1761 Nababado de Beng
+Osorno -73.14 -40.57|1635 Wallmapu;1649 Wallmapu;1650 Wallmapu;1700 Wallmapu;1792 Wallmapu;1793 Capitania-Geral do Chile
+Valdivia -73.24 -39.81|1649 Capitania-Geral do Chile;1650 Capitania-Geral do Chile
+Quilengues 14.08 -14.08|1649 *;1650 *;1767 *;1769 Angola (P
+Caconda 15.06 -13.74|1649 *;1681 *;1683 Angola (P
+Benguela 13.4 -12.58|1649 Angola (P;1650 Angola (P

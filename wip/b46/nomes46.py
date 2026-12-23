@@ -28,6 +28,7 @@ BRV='Bremen-Verden (Suécia)'; corta('1635-1644','DEU',None,'Príncipe-Arcebispa
 POM='Pomerânia (ocupação sueca)'; POS='Pomerânia Sueca'; corta('1635-1647','DEU POL',None,POM,[POS])
 PMO=d3(PRU,1650,'POL').intersection(box(14.2,53.0,18.2,55.0)); PMO=lado(PMO,[(15.58,54.18,'p'),(16.18,54.19,'p'),(17.03,54.46,'p'),(15.99,54.0,'p'),(16.7,53.71,'p'),(15.05,53.34,'p'),(15.2,53.92,'p'),(15.6,53.8,'p'),(16.68,54.36,'p'),(15.62,53.64,'p'),(14.89,53.15,'p'),(15.2,53.48,'p'),(16.99,54.17,'p'),(17.2,54.55,'p'),(15.24,52.73,'b'),(14.87,52.92,'b'),(15.42,53.17,'b'),(15.81,53.53,'b'),(15.53,52.88,'b'),(14.43,52.96,'b'),(16.2,53.4,'b')],'p')
 corta('1635-1647','POL',km('Pomerânia Oriental',PMO),POM,[PRU])
+corta('1648-1649','POL',PMO,'Pomerânia Oriental (ocupação sueca)',[PRU])   # guarnições suecas até o tratado de Stettin (1653)
 LAUB=lado(d3(RDN,1650,'POL').intersection(box(17.0,53.9,18.3,54.9)),[(17.75,54.54,'l'),(17.49,54.17,'l'),(17.75,54.7,'l'),(17.9,54.62,'l'),(18.05,54.4,'p'),(18.2,54.6,'p'),(17.97,54.12,'p'),(17.55,53.98,'p'),(18.4,54.72,'p'),(17.35,53.85,'p')],'l'); corta('1635-1636','POL',km('Lauenburg e Bütow',LAUB),POM,[RDN])   # feudo polonês dos duques da Pomerânia até a morte de Bogislau XIV (março de 1637)
 WIS='Wismar (Suécia)'; corta('1635-1647','DEU',None,'Wismar (ocupação sueca)',[WIS])
 HAL=h(*[i for i,r in HRE.items() if r['n']=='Principality of Halberstadt'][:1]) if any(r['n']=='Principality of Halberstadt' for r in HRE.values()) else None
@@ -97,8 +98,12 @@ CST=lado(NE['ITA'].intersection(Polygon([(11.4,42.2),(12.35,42.2),(12.35,42.75),
 CST=unary_union([CST,NE['ITA'].intersection(bola(12.23,42.31,.05))]); corta('1635-1640 1644-1648','ITA',km('Castro e Ronciglione',CST),'Ducado de Parma (Farnese)',['Estados Papais'])
 corta('1647','ITA',NE['ITA'].intersection(unary_union([bola(14.27,40.86,.13),bola(14.77,40.69,.12),bola(14.63,40.75,.1)])),'Nápoles (República Napolitana)',[ESPA])
 VAL=d3('República das Três Ligas (Grisões)',1650,'ITA'); corta('1635-1636','ITA',None,'Valtelina (ocupação francesa)',['República das Três Ligas (Grisões)'])
+corta('1635-1643','DEU',NE['DEU'].intersection(bola(8.12,49.2,.075)),'Cidade Livre de Landau')   # cidade imperial da Décapole; guarnição francesa em 1644
 # --- Rússia: Azov com os cossacos do Don (junho de 1637 a abril de 1642)
 corta('1637-1641','RUS',NE['RUS'].intersection(bola(39.42,47.11,.3)),'Azov (cossacos do Don)')
+corta('1635-1636 1642-1649','RUS',f41('Azov (fortaleza otomana)',1720),'Azov (fortaleza otomana)')
+# --- Malaca portuguesa até 14 de janeiro de 1641
+corta('1635-1640','MYS',None,'Malaca (Portugal)',['Malaca (Holanda)'])
 # --- Oriente Médio: Erivã otomana em 31/12/1635; Bagdá safávida até dezembro de 1638; Iêmen: otomanos em Zabid e Moca até 1636
 corta('1635','ARM',NE['ARM'].intersection(box(43.3,39.7,44.9,40.6)),'Erivã (ocupação otomana)',[PER])
 SAF=lado(d3(IO,1650,'IRQ'),[(44.37,33.31,'s'),(44.43,32.48,'s'),(44.02,32.62,'s'),(44.33,32.0,'s'),(43.87,34.2,'s'),(45.82,32.51,'s'),(45.96,33.11,'s'),(44.93,31.99,'s'),(45.39,34.35,'s'),(45.43,35.56,'s'),(44.65,33.75,'s'),(43.13,36.34,'o'),(44.39,35.47,'o'),(44.01,36.19,'o'),(43.49,34.93,'o'),(42.0,34.4,'o'),(41.92,34.45,'o'),(43.3,33.43,'s'),(42.83,33.64,'o'),(42.25,32.04,'o'),(40.28,33.04,'o'),(43.7,30.8,'o'),(42.44,36.37,'o'),(47.78,30.51,'o'),(46.26,31.05,'o'),(47.15,31.84,'o'),(45.28,31.31,'o'),(44.95,34.89,'o')],'s',300)
@@ -155,8 +160,9 @@ WIE='Índias Ocidentais Inglesas'; STC='Santa Cruz (França)'; corta('1635-1640'
 corta('1635-1636','TTO',None,'Tobago (Holanda)',['Tobago (caribes)'])
 corta('1635-1642','FRA',None,'Povos da Guiana (caribes, aruaques e outros)',['Caiena (França)'])
 corta('1635-1640','COL',NE['COL'].intersection(box(-81.9,12.4,-81.2,13.5)),'Ilha Providência (Inglaterra)')
-corta('1635-1648','GRD',None,'Granada (caribes)')
+corta('1635-1648','GRD',None,'Granada (caribes)'); corta('1649','GRD',None,'Granada (França)')
 corta('1635-1647','BLM',None,NADA)
+TRP='Reino de Tripura'; corta('1635-1649','IND',adm('IND','Tripura'),TRP,[MOG])   # dinastia Manikya; ocupação mogol de 1618 a 1625; tutela britânica desde 1761 (Wikipedia: Kingdom of Tripura, Kalyan Manikya)
 exec(open('africa46.py').read())
 for y in ANOS:
     for a in D[y]:
