@@ -103,3 +103,7 @@ Azov 39.42 47.11|1618 Azov (fort;1634 Azov (fort
 Fiľakovo 19.82 48.27|1618 Monarquia;1625 Monarquia;1634 Monarquia
 Szécsény 19.52 48.08|1625 Monarquia;1634 Monarquia
 Landau 8.12 49.2|1618 Cidade Livre de Land;1634 Cidade Livre de Land
+Agartala 91.28 23.83|1618 Império Mog;1625 Império Mog;1626 Reino de Trip;1634 Reino de Trip
+Osorno -73.14 -40.57|1618 Wallmapu;1634 Wallmapu
+Quilengues 14.08 -14.08|1618 Povos bantos;1634 Povos bantos;1635 Povos bantos;1700 Povos bantos;1767 Povos bantos;1769 Angola (P
+Caconda 15.06 -13.74|1618 Povos bantos;1681 Povos bantos;1683 Angola (P

@@ -114,6 +114,9 @@ def vira(velho,novo,a,b):
     for f in list(B):
         if f['e'][:2]=='c-' and f['z'] and f['y0']<=b and f['y1']>=a and nome(f)==velho: _parte(f,a,b); f['e']=e; n+=1
     assert n,velho; print('vira',velho,'->',novo,n)
+_EA=next(k for k,n in NM.items() if n=='Angola (Portugal)'); _ang=lambda y:unary_union([f['g'].buffer(0) for f in B if f['e']==_EA and f['y0']<=y<=f['y1']])
+_sul=_p(_ang(1650).difference(_ang(1649).buffer(.02)).intersection(box(13.3,-15.6,16.6,-10.6))); assert _sul.area>1,_sul.area   # Caconda só desde 1682; Novo Redondo (Sumbe) e Quilengues desde 1768-1770
+da(_sul,'Povos bantos',1650,1681,'Benguela; Quilengues (Wikipedia)'); da(_sul.intersection(box(13.3,-15.6,14.6,-10.6)),'Povos bantos',1682,1767,'Quilengues; Sumbe (Wikipedia)')
 for f in list(F3):
     n=NM[f['e']]
     if n in ESTENDE and f['y1']==B1:

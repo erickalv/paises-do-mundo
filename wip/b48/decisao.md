@@ -1,66 +1,59 @@
-# Decisão: bloco 3.9b, 1618–1634 (mundo inteiro)
+# Decisão: bloco 3.9c, 1600–1617 (mundo inteiro)
 
-Segunda parte do bloco 3.9 (1600–1649). Aqui cabem a primeira metade da Guerra dos Trinta Anos (da defenestração de Praga a Nördlingen), as guerras da Suécia na Livônia e na Prússia, a guerra de Smolensk, as revoltas dos huguenotes, a sucessão de Mântua, a volta de Bagdá aos persas, a ascensão do Jin Posterior e as primeiras colônias inglesas, francesas e holandesas na América do Norte.
+Última parte do bloco 3.9 (1600–1649). Aqui cabem o fim da guerra dos Nove Anos na Irlanda, a trégua dos Países Baixos, a sucessão de Jülich, a revolta de Bocskai, o Tempo das Dificuldades na Rússia, a guerra de Kalmar, a reconquista do Cáucaso por Abas I, a reunificação da Birmânia, a conquista mogol de Bengala, a guerra civil em Marrocos e as primeiras colônias inglesas e francesas da América do Norte.
 
 ## Regra
-- A mesma dos blocos anteriores: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. A divisão parte da de 1635, já corrigida, e muda só o que era diferente.
+- A mesma dos blocos anteriores: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. A divisão parte da de 1618, já corrigida, e muda só o que era diferente.
 - Vale quem governava de fato em 31/dez. Guerras, ocupações e reinos sem fronteira traçada entram por cima, em **linha solta**, desenhados pelas cidades de cada lado (`pontos48.txt`).
 - Onde duas fontes discordam e não apareceu uma terceira que decidisse, ficou a opção mais conservadora: o governo mais antigo, a área menor, ou o campo vazio.
 - **Prova:** @PROVA@
 
-## Boêmia, Áustria e Hungria
-- **Boêmia:** revolta em 31/dez/1618; em 1619 a Confederação (Boêmia, Morávia, Silésia e Lusácias) com Frederico V; em 1620, depois da Montanha Branca, só a Silésia ainda não tinha voltado ao imperador.
-- **Alta Áustria** penhorada à Baviera de 1620 a 1627. **Lusácias** com a Saxônia desde 1620, primeiro como ocupação e depois como penhor; cedidas em 1635.
-- **Praga e o noroeste da Boêmia** com os saxões só em 31/dez/1631.
-- **Hungria:** Gabriel Bethlen tinha quase toda a Hungria Real em 31/dez de 1619 e 1620; de 1621 a 1628 só os sete condados da paz de Nikolsburg. **Vác** otomana desde 1620.
+## Ilhas Britânicas, França e Itália
+- **Irlanda:** Tyrone e os aliados tinham o Ulster até 1602 (rendição em março de 1603). **Kinsale** espanhola só em 31/dez/1601.
+- **Saboia e Bresse** ocupadas pela França em 31/dez/1600; pelo tratado de Lyon, de janeiro de 1601, Bresse, Bugey e Gex passam à França e Saluzzo à Saboia.
+- **Navarra e Béarn** eram uma coroa à parte, com o mesmo rei da França, até 1620; aparecem dentro da França.
+- **Vercelli** espanhola em 31/dez/1617.
 
-## Sacro Império
-- **Palatinado:** margem esquerda do Reno espanhola desde 1620; Heidelberg bávara desde 1622; suecos de 1632 a 1634, conforme a praça. **Alto Palatinado** ocupado pela Baviera de 1621 a 1627 e anexado em 1628. A **Baviera** é ducado até 1622 e eleitorado desde 1623.
-- **Suecos:** Mogúncia, Frankfurt e Würzburg desde o fim de 1631; Augsburgo, Alsácia e Bamberg em 1632 e 1633; em 31/dez/1634, depois de Nördlingen, só Mogúncia e algumas praças. **Württemberg** do imperador em 1634.
-- **Norte:** Jutlândia, Schleswig e Holstein ocupados em 31/dez de 1627 e 1628; Bremen e Verden de 1627 a 1631; Mecklemburgo de Wallenstein de 1628 a 1630; Wismar imperial de 1627 a 1631 e sueca depois; Pomerânia com guarnições imperiais de 1627 a 1629 e suecas desde 1630; Stralsund com guarnição sueca desde 1628.
-- **Pomerânia** eram dois ducados (Stettin e Wolgast) até 1624.
-- **Baixo Reno:** Wesel espanhola até 1628 e holandesa desde 1629; Emmerich e Rees holandesas; Jülich holandesa até 1621.
-- **Tréveris:** a cidade espanhola em 1630 e 1631 e francesa de 1632 a 1634, com Ehrenbreitstein.
-- Não aparecem, por falta de segunda fonte para as datas ou por serem pequenas demais: tropas suecas e saxãs na Silésia (1632–1634), o Grande Bispado de Hildesheim devolvido ao bispo (1629–1633), a ocupação austríaca dos Grisões (1621–1631, com interrupções), Mansfeld na Frísia Oriental e as conquistas de Hesse-Kassel na Vestfália.
-
-## Países Baixos, França e Itália
-- **Breda** holandesa até 1624 e espanhola desde 1625; **Bois-le-Duc** holandesa desde 1629; **Maastricht, Venlo e Roermond** desde 1632; Oldenzaal desde 1626 e Grol desde 1627; Lingen espanhola até 1631.
-- **Huguenotes:** praças em revolta em 31/dez de 1621, 1625, 1627 e 1628; a lista de cidades vem dos artigos de cada campanha.
-- **Lorena** ocupada em parte em 1633 e toda em 1634. **Pinerolo** francesa desde 1631; a **Saboia** só estava ocupada em 31/dez/1630.
-- **Mântua** saqueada e ocupada pelo exército do imperador em 31/dez/1630. **Trino e Alba** saboianas desde 1628. **Urbino** até 1630; papal desde 1631.
-- **Valtelina:** espanhóis de 1620 a 1622, guarnições papais em 1623, franceses em 1624 e 1625, papais em 1626 e governo católico próprio de 1627 a 1634.
+## Sacro Império e Países Baixos
+- **Jülich-Cleves-Berg** um só Estado até 1608; posse conjunta de Brandemburgo e Neuburgo de 1609 a 1613; dividido desde o tratado de Xanten (novembro de 1614). A fortaleza de **Jülich** imperial em 1609 e holandesa desde 1610; **Wesel** espanhola e **Emmerich** e **Rees** holandesas desde 1614.
+- **Donauwörth** cidade livre até 1606 (ocupada pela Baviera em dezembro de 1607). **Ansbach e Kulmbach** juntos até 1602. **Hesse-Marburgo** até 1603. **Saxe-Weimar** com Altemburgo até 1602. **Anhalt** um só até 1602.
+- **Prússia:** ducado feudo da Polônia, com duque próprio; Brandemburgo só o administrava.
+- **Ostende** holandesa até 1603; **Sluis e Aardenburg** holandesas desde 1604; **Grave** desde 1602; **Oldenzaal e Lingen** espanholas desde 1605 e **Grol** desde 1606; **Rheinberg** holandesa de 1601 a 1605.
+- Não aparecem: a divisão das terras dos Habsburgos entre Rodolfo II e Matias (1608–1611), porque era a mesma casa; o bispado de Estrasburgo dividido até 1604 e o principado de Dombes, por falta de limites.
 
 ## Norte e leste da Europa
-- **Älvsborg** (Gotemburgo) em penhor à Dinamarca até janeiro de 1619.
-- **Livônia:** Pärnu sueca desde 1617, Riga desde 1621, Valmiera desde 1622 e o resto ao norte do Daugava desde 1625. **Mitau e Bauska** com guarnições suecas no fim dos anos 1620.
-- **Prússia:** Elbląg, Braniewo, Tolkmicko e Pillau suecas de 1626 a 1634; Klaipėda desde 1629; Malbork e Sztum suecas de 1626 a 1628 e administradas por Brandemburgo de 1629 a 1634, pela trégua de Altmark.
-- **Rússia e Polônia-Lituânia:** a linha é a da trégua de Deulino. Na guerra de Smolensk os russos tinham, em 31/dez de 1632 e 1633, Starodub, Pochep, Trubchevsk, Novhorod-Siverskyi, Roslavl, Nevel e Sebej; Dorogobuj só em 1632. Serpeisk ficou russa pela paz de Polianovka (1634).
+- **Guerra de Kalmar:** Kalmar dinamarquesa em 31/dez de 1611 e 1612, Älvsborg desde 1612 (em penhor até 1619), Jämtland e Härjedalen com os suecos nos mesmos dois anos.
+- **Livônia:** os suecos chegaram ao Daugava em 1600 e 1601 e recuaram: Viljandi e Paide polonesas em 1602, Tartu em 1603, Pärnu de 1609 a 1616. Paide sueca de novo desde 1608.
+- **Rússia:** o Falso Dmitri I tinha o sul em 31/dez/1604 e era o czar em 1605, quando o país aparece inteiro. Bolotnikov em 1606; o segundo Dmitri no sul em 1607 e em Tushino em 1608 e 1609. Em 1609 as cidades do alto Volga já tinham voltado ao czar Basílio. Moscou com guarnição polonesa em 1610 e 1611. Novgorod sueca de 1611 a 1616, Korela desde 1611 e a Íngria desde 1612. **Astracã** com Zarutsky em 1613. A lista de cidades é a das que obedeciam a cada lado; Pskov, que em 1611 e 1612 seguiu um terceiro Dmitri, aparece como russa.
+- **Smolensk** polonesa desde junho de 1611. **Dorogobuj e Viazma** em 31/dez/1617. A Severia só passa à Polônia-Lituânia pela trégua de Deulino, de dezembro de 1618; antes disso, só as praças que ela de fato tinha.
 
-## Oriente Médio e Ásia Central
-- **Bagdá:** os persas entraram em 12/jan/1624 no calendário de hoje; vários resumos dizem 1623. Em 31/dez/1623 a cidade ainda não tinha caído. **Mossul e Kirkuk** persas só em 31/dez/1624.
-- **Kandahar** mogol até 1621 e persa desde 1622. **Ormuz** portuguesa até 1621.
-- **Omã:** chefes nabânidas até 1623 e iarubidas desde 1624; Mascate e os fortes portugueses à parte.
-- **Iêmen:** os zaiditas avançam por cidades; Saná deles desde 1629.
-- **Guge** até 1629; conquistado por Ladakh em 1630.
+## Hungria e Transilvânia
+- **Praças:** Esztergom húngara até 1604; Székesfehérvár só em 31/dez/1601; Peste em 1602 e 1603; Hatvan em 1603; Kanizsa otomana desde outubro de 1600. **Lipova e Arad** da Transilvânia até 1615.
+- **Transilvânia:** comissários do imperador em 1600 e de 1602 a 1604; Sigismundo Báthory, vassalo otomano, em 31/dez/1601; revolta de Bocskai em 1605; vassala dos otomanos desde 1606. **Oradea** do imperador até 1605.
+- **Bocskai** tinha a Alta Hungria oriental em 31/dez/1604 e quase toda a Hungria Real em 31/dez/1605. Os condados que recebeu pela paz de Viena voltaram ao rei com a morte dele, em 29/dez/1606.
 
-## Índia, Ceilão e sudeste da Ásia
-- **Ahmadnagar** de Malik Ambar até 1626 e dos herdeiros dele depois: Daulatabad cai em 1633. Os mogóis tinham a cidade de Ahmadnagar, Khandesh e Berar. **Bidar** até 1618.
-- **Hooghly** portuguesa até 1631.
-- **Jaffna** reino até 1618; **Trincomalee** e **Batticaloa** portuguesas desde a construção dos fortes (cerca de 1624 e 1628; as fontes variam um ano).
-- **Java:** Surabaya, Gresik e Madura independentes de Mataram até 1624 (Madura até 1623, Tuban até 1618). **Batávia** desde maio de 1619.
+## Oriente Médio, Cáucaso e Irã
+- **Abas I:** Tabriz em outubro de 1603, Erivã em junho de 1604, Ganja e Tíflis em 1606, Shamakhi, Baku e Derbent em 1607. Kartli e Kakheti seguem o mapa do app.
+- **Alepo** de Ali Janbulad em 31/dez/1606. As outras revoltas celalis da Anatólia não tinham governo nem área certa.
+- **Bahrein** português até 1601; **Gamrun** até 1613.
 
-## China e Taiwan
-- **Jin Posterior:** Fushun em 1618; Kaiyuan, Tieling e os **yehe** em 1619; Shenyang e Liaoyang em 1621; Guangning em 1622. A linha segue as cidades.
-- **Taiwan:** holandeses no sudoeste desde 1624 e espanhóis no norte desde 1626; o resto é dos povos da ilha.
+## Índia, Birmânia e sudeste da Ásia
+- **Khandesh:** só a fortaleza de Asirgarh resistia em 31/dez/1600. **Ahmadnagar:** a cidade mogol, menos de 1610 a 1615. **Mewar** independente até 1614.
+- **Bengala:** os Baro-Bhuyan tinham o leste. Daca mogol desde 1610, Jessore e Sylhet desde 1612, Bhulua (Noakhali) desde 1613. **Koch Hajo** até 1612. **Tripura** reino em todo o período.
+- **Birmânia:** repartida depois do saque de Pegu, em dezembro de 1599. Ava reúne Prome em 1608, Taungu em 1610 e Sirião em 1613. Pathein e o delta mudaram de mão sem data certa: ficam com quem tinha Pegu.
+- **Java:** Lumajang e Malang de Mataram desde 1614, Lasem 1616, Pasuruan 1617. **Cirebon** independente até 1616: o quadro da Wikipedia põe a vassalagem em 1613 e o texto por volta de 1617. O **Priangan** era de Sumedang Larang.
+- **Amboina e Tidore** portuguesas até 1604; **Ternate** espanhola desde 1606. **Phú Yên** do Champa até 1610.
+
+## China e Japão
+- **Jurchéns:** Hada até 1600, Hoifa até 1606, Ula até 1612; os yehe seguem até 1618. O **Jin Posterior** é de 1616.
+- **Japão:** o xogunato Tokugawa é de fevereiro de 1603. O castelo de Osaka dos Toyotomi (até 1615) não aparece à parte: era um senhorio, não um governo rival.
 
 ## África
-- **Arguim** portuguesa até 1632 e holandesa desde fevereiro de 1633. **Mombaça** do sultão Yusuf em 31/dez/1631.
-- **Marrocos:** saadianos em Marraquexe; outro ramo em Fez até cerca de 1627; al-Ayachi e Salé no noroeste desde então; alauitas no Tafilete desde 1631.
-- **Costa do Ouro, Angola e Moçambique** seguem como em 1635.
+- **Marrocos:** um só reino até 1602. Desde a morte de al-Mansur (agosto de 1603) há um ramo em Fez e outro em Marraquexe; Abu Mahalli em Sijilmassa em 1611 e 1612 e em Marraquexe em 31/dez/1612. **Larache** espanhola desde 1610 e **La Mamora** desde 1614.
+- **Benguela** desde maio de 1617. **Costa do Ouro** com um forte holandês (Mouri) desde 1612.
 
-## Américas
-- **Bahia:** Salvador holandesa só em 31/dez/1624. **Brasil holandês:** Olinda e Recife desde 1630; Itamaracá e Rio Grande em 1633; Paraíba em 1634.
-- **Quebec** inglesa e **Port-Royal** escocesa em 31/dez de 1629 a 1631.
-- **Colônias inglesas** pelos povoados de cada ano: Virgínia, Plymouth desde 1620, Massachusetts, Maryland desde 1634. **Novos Países Baixos:** Fort Orange desde 1624 e Nova Amsterdã desde 1626.
-- **Antilhas:** São Cristóvão desde 1624, Barbados 1627, Névis 1628, Providência 1630, Antígua e Montserrat 1632, Curaçao holandesa em 1634. Tobago holandesa em 1628 e 1629 e desde 1633. Guadalupe e Martinica dos caribes até 1634.
-- **Sibéria russa:** Yeniseysk desde 1619, Krasnoyarsk 1628, Bratsk e Ust-Kut 1631, Yakutsk 1632.
+## Américas e Sibéria
+- **Chile:** Villarrica até 1601 e Osorno até 1602; as outras cidades ao sul do Biobío já tinham caído em 1599 e 1600.
+- **Port-Royal** em 1605 e 1606 e de novo desde 1610; **Quebec** desde 1608; **Jamestown** desde 1607; **Terra Nova** inglesa desde 1610; **Bermudas** desde 1612. Popham (1607) durou um só inverno e não aparece.
+- **São Luís** francesa de 1612 a 1614; **Belém** desde janeiro de 1616. **Essequibo** holandesa desde 1616. **Santo Domingo:** a ilha inteira espanhola até as despovoações de 1605 e 1606.
+- **Sibéria russa:** Mangazeya desde 1601, Ketsk 1602, Tomsk 1604, Turukhansk 1607.

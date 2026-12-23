@@ -61,7 +61,7 @@ HKA='Landgraviato de Hesse-Kassel'; HDA='Landgraviato de Hesse-Darmstadt'
 MBG=lado(d3(HKA,1650,'DEU').intersection(box(8.4,50.6,9.4,51.2)),[(8.77,50.81,'m'),(8.92,50.82,'m'),(8.8,51.06,'m'),(8.92,50.87,'m'),(8.87,50.97,'m'),(8.72,50.93,'m'),(9.24,50.92,'k'),(9.19,50.91,'k'),(9.41,51.03,'k'),(9.07,51.12,'k'),(9.27,51.13,'k')],'m'); corta('1618-1622','DEU',MBG.buffer(.003),HKA,[HDA])
 SCE='Ducado de Saxe-Coburgo-Eisenach'; EIS=d3('Ducado de Saxe-Eisenach',1640,'DEU'); corta('1618-1632','DEU',None,'Ducado de Saxe-Coburgo',[SCE]); corta('1618-1632','DEU',EIS.buffer(.003),'Ducado de Saxe-Eisenach',['Ducado de Saxe-Coburgo'])
 BWO='Principado de Brunsvique-Wolfenbüttel'; corta('1618-1634','DEU',None,BWO,['Principado de Calenberg (Hanôver)'])   # a linha de Wolfenbüttel tinha Calenberg e Göttingen até 1634; partilha em dezembro de 1635
-corta('1627-1634','DEU',NE['DEU'].intersection(bola(10.54,52.16,.05)),'Wolfenbüttel (guarnição imperial)',[BWO])
+corta('1618-1626','DEU',NE['DEU'].intersection(bola(10.54,52.16,.05)),BWO,['Wolfenbüttel (guarnição imperial)'])
 HBS='Principado-Bispado de Halberstadt'; corta('1625-1630','DEU',None,HBS+' (ocupação imperial)',[HBS]); corta('1631-1634','DEU',None,HBS+' (ocupação sueca)',[HBS])
 MGA='Arcebispado de Magdeburgo (administrador saxão)'; MGB='Arcebispado de Magdeburgo'; MGC=NE['DEU'].intersection(bola(11.63,52.13,.07)); MGI,MGS_=MGB+' (ocupação imperial)',MGB+' (ocupação sueca)'
 corta('1618-1624','DEU',None,MGB,[MGA]); corta('1625-1630','DEU',None,MGI,[MGA]); corta('1625-1630','DEU',MGC,MGB,[MGI]); corta('1631-1634','DEU',None,MGS_,[MGA]); corta('1631','DEU',MGC,MGI,[MGS_])
@@ -86,8 +86,8 @@ corta('1618-1631','NLD BEL',unary_union([bola(5.69,50.85,.09)]),PBE,[NLS])
 corta('1632-1634','NLD BEL',unary_union([box(5.72,50.74,6.13,50.98),lado(d3(PBE,1635,'BEL').intersection(box(5.55,50.45,6.2,50.85)),[(5.94,50.61,'l'),(5.86,50.63,'l'),(5.72,50.75,'l'),(6.03,50.63,'l'),(5.86,50.59,'x'),(6.03,50.43,'x'),(5.57,50.63,'x'),(5.98,50.52,'x')],'l')]),NLS,[PBE])
 corta('1618-1625','NLD',NE['NLD'].intersection(bola(6.93,52.31,.12)),PBE,[NLS]); corta('1618-1626','NLD',NE['NLD'].intersection(unary_union([bola(6.62,52.04,.11),bola(6.57,52.0,.1)])),PBE,[NLS])   # Oldenzaal (agosto de 1626) e Grol (agosto de 1627)
 corta('1618-1631','DEU',None,PBE,['Condado de Lingen (Casa de Orange)'])
-WSE='Wesel (guarnição espanhola)'; BRP='Brandemburgo-Prússia'; corta('1618-1628','DEU',NE['DEU'].intersection(bola(6.62,51.66,.08)),WSE,[BRP]); corta('1618-1621','DEU',NE['DEU'].intersection(bola(6.36,50.92,.07)),'Jülich (guarnição holandesa)')
-corta('1629-1634','DEU',NE['DEU'].intersection(unary_union([bola(6.62,51.66,.08),bola(6.25,51.84,.08),bola(6.4,51.76,.06)])),'Praças do Baixo Reno (guarnição holandesa)',[BRP]); corta('1618-1628','DEU',NE['DEU'].intersection(unary_union([bola(6.25,51.84,.08),bola(6.4,51.76,.06)])),'Praças do Baixo Reno (guarnição holandesa)',[BRP])
+WSE='Wesel (guarnição espanhola)'; BRP='Brandemburgo-Prússia'; corta('1618-1628','DEU',NE['DEU'].intersection(bola(6.62,51.66,.08)),WSE,[BRP,'Praças do Baixo Reno (guarnição holandesa)']); corta('1618-1621','DEU',NE['DEU'].intersection(bola(6.36,50.92,.07)),'Jülich (guarnição holandesa)')
+# (Emmerich e Rees, e Wesel desde 1629, já vêm da divisão de 1635)
 # --- Lorena, Sedan e as revoltas huguenotes
 LOF='Ducado da Lorena (ocupação francesa)'; LOR='Ducado da Lorena'; corta('1618-1633','FRA DEU',None,LOR,[LOF]); corta('1633','FRA',NE['FRA'].intersection(unary_union([bola(6.18,48.69,.13),bola(6.61,48.79,.08),bola(5.19,49.49,.08),bola(5.07,49.1,.08)])),LOF,[LOR])   # Nancy, Marsal, Stenay e Clermont
 HUG='Praças huguenotes em revolta'; pr=lambda *q:NE['FRA'].intersection(unary_union([bola(x,y,.13) for x,y in q])); ROC,MTB,CAS_,NIM,MIL,PRV,MPL,UZE,ALE=(-1.12,46.17),(1.35,44.02),(2.24,43.6),(4.36,43.84),(3.08,44.1),(4.6,44.73),(3.88,43.61),(4.42,44.01),(4.08,44.13)
@@ -123,7 +123,7 @@ TWI='Povos indígenas de Taiwan'; corta('1618-1625','TWN',None,TWI,['Formosa Esp
 # --- Américas
 corta('1629-1631',quem('Nova França (Canadá)'),None,'Nova França (ocupação inglesa)',['Nova França (Canadá)']); corta('1629-1631',quem('Acádia (França)'),None,'Acádia (disputada; colônia escocesa de Port-Royal)',['Acádia (França)'])
 WIE='Índias Ocidentais Inglesas'; corta('1618-1626','BRB',None,NADA); corta('1618-1631','ATG MSR',None,NADA); corta('1618-1627','KNA',None,NADA); corta(T,'FRA',None,NADA,['Guadalupe','Martinica'])
-corta('1618-1633','CUW ABW BES NLD ANT',None,'Curaçao, Aruba e Bonaire (Espanha)',['Curaçao (Holanda)'])
+corta('1618-1633','CUW ABW NLD',None,'Curaçao, Aruba e Bonaire (Espanha)',['Curaçao (Holanda)'])
 TBH='Tobago (Holanda)'; corta('1618-1627 1630-1632','TTO',None,'Tobago (caribes)',[TBH])
 corta('1618-1629','COL',None,'Vice-Reino do Peru (Espanha)',['Ilha Providência (Inglaterra)'])
 corta('1618-1626',quem('Essequibo e Berbice (Holanda)'),None,'Essequibo (Holanda)',['Essequibo e Berbice (Holanda)'])

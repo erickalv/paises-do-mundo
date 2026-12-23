@@ -45,7 +45,7 @@ Segunda parte do bloco 3.9 (1600–1649). Aqui cabem a primeira metade da Guerra
 
 ## Índia, Ceilão e sudeste da Ásia
 - **Ahmadnagar** de Malik Ambar até 1626 e dos herdeiros dele depois: Daulatabad cai em 1633. Os mogóis tinham a cidade de Ahmadnagar, Khandesh e Berar. **Bidar** até 1618.
-- **Hooghly** portuguesa até 1631.
+- **Hooghly** portuguesa até 1631. **Tripura** ocupada pelos mogóis de 1618 a 1625 e reino de novo desde 1626.
 - **Jaffna** reino até 1618; **Trincomalee** e **Batticaloa** portuguesas desde a construção dos fortes (cerca de 1624 e 1628; as fontes variam um ano).
 - **Java:** Surabaya, Gresik e Madura independentes de Mataram até 1624 (Madura até 1623, Tuban até 1618). **Batávia** desde maio de 1619.
 
@@ -64,3 +64,6 @@ Segunda parte do bloco 3.9 (1600–1649). Aqui cabem a primeira metade da Guerra
 - **Colônias inglesas** pelos povoados de cada ano: Virgínia, Plymouth desde 1620, Massachusetts, Maryland desde 1634. **Novos Países Baixos:** Fort Orange desde 1624 e Nova Amsterdã desde 1626.
 - **Antilhas:** São Cristóvão desde 1624, Barbados 1627, Névis 1628, Providência 1630, Antígua e Montserrat 1632, Curaçao holandesa em 1634. Tobago holandesa em 1628 e 1629 e desde 1633. Guadalupe e Martinica dos caribes até 1634.
 - **Sibéria russa:** Yeniseysk desde 1619, Krasnoyarsk 1628, Bratsk e Ust-Kut 1631, Yakutsk 1632.
+
+## Correções que valem também nos blocos já publicados
+- **Sul de Angola:** Caconda só desde 1682; Quilengues desde 1770 e Novo Redondo (Sumbe) desde 1768. Antes disso Portugal tinha ali só Benguela. Estava dentro da colônia de 1635 em diante.
