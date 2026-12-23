@@ -483,7 +483,7 @@ Seul 126.98 37.57|1700 Reino de Jos;1707 Reino de Jos;1714 Reino de Jos
 Argel 3.06 36.75|1700 Regência;1707 Regência;1714 Regência
 Fez -5.0 34.03|1700 Marrocos;1707 Marrocos;1714 Marrocos
 El_Jadida -8.5 33.25|1700 Mazagão;1707 Mazagão;1714 Mazagão
-Túnis 10.17 36.8|1700 Beilhique;1707 Beilhique;1714 Beilhique
+Túnis 10.17 36.8|1700 Tunísia otomana;1707 Beilhique;1714 Beilhique
 Murzuq 13.92 25.92|1700 Fezzan;1707 Fezzan;1714 Fezzan
 Sennar 33.57 13.55|1700 Sultanato Funje;1707 Sultanato Funje;1714 Sultanato Funje
 El_Obeid 30.22 13.18|1700 Sultanato Fun;1707 Sultanato Fun;1714 Sultanato Fun

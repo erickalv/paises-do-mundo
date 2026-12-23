@@ -3,7 +3,7 @@ import re,os,sys
 a,b=sys.argv[1:3]; ya,yb=int(sys.argv[3]),int(sys.argv[4]); p=str(int(a)-1); A,B=f'/home/user/b{a}/',f'/home/user/b{b}/'
 YA,YB=ya+25,ya                                  # primeiro ano do bloco seguinte (o de A e o de B)
 M={str(ya):str(yb),str(ya+24):str(yb+24),str(ya+25):str(ya),str(ya+12):str(yb+12),str(ya+49):str(ya+24)}
-SO=[("# ==== acertos só deste bloco","# ---- a divisão do mundo"),("# ---- sudeste da América do Norte","# ---- a divisão do mundo"),("# Damão (1559) e Diu","engole((63.38")]   # acertos que já ficam gravados no bloco A
+SO=[("# margem leste do Paraná e Uruguai: sem governo","# corredor que o traçado de Puelmapu abria"),("# ==== acertos só deste bloco","# ---- a divisão do mundo"),("# ---- sudeste da América do Norte","# ---- a divisão do mundo"),("# Damão (1559) e Diu","engole((63.38")]   # acertos que já ficam gravados no bloco A
 def tr(s,f):
     if f.startswith('emenda'):
         for i,j in SO:
@@ -27,4 +27,4 @@ if os.path.exists(x):
     k='# ---- a divisão do mundo: só formas'; assert s.count(k)==1
     if X.strip(): s=s.replace(k,'# ==== acertos só deste bloco\n'+X.rstrip()+'\n'+k)
     open(e,'w').write(s)
-d=B+'documenta.py'; N=dict(zip('50 51 52 53 54 55 56'.split(),'3.10b 3.11a 3.11b 4.1a 4.1b 4.2a 4.2b'.split())); s=open(d).read().replace('Bloco '+N[a],'Bloco '+N[b]); open(d,'w').write(s)
+d=B+'documenta.py'; N=dict(zip('50 51 52 53 54 55 56 57'.split(),'3.10b 3.11a 3.11b 4.1a 4.1b 4.2a 4.2b 4.3a'.split())); s=open(d).read().replace('Bloco '+N[a],'Bloco '+N[b]); open(d,'w').write(s)
