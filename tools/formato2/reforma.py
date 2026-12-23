@@ -19,6 +19,19 @@ def aplica(E):
         for n in nomes&set(T):
             if v.get('sit') and 'dono' not in v: v['sit_de']=T[n]; nt+=1; break
     print('religião corrigida em',nr,'territórios; descrição em',nt); return E
+def funda(E):
+    """nome e forma de Estado de antes da fundação (funda.txt): só muda o que aparece no app, não a identidade usada pelas emendas"""
+    F={l[0]:(int(l[1]),l[2],l[3]) for l in _le('funda.txt')}; k=0
+    for v in E.values():
+        o=[]; ult=None
+        for a,b,n in v['nomes']:
+            u,x,t=F.get(n,(a-1,n,None))
+            if a<=u: o.append([a,min(b,u),x]); ult=(min(b,u),t); k+=1
+            if b>u: o.append([max(a,u+1),b,n])
+        if ult:
+            v['nomes']=o
+            if v.get('t'): v['t']=[q for a,b,x in v['t'] for q in ([[a,min(b,ult[0]),ult[1]]] if a<=ult[0] else [])+([[max(a,ult[0]+1),b,x]] if b>ult[0] else [])]
+    print('nome de antes da fundação em',k,'territórios')
 def descricao(v,y0,y1):
     """a descrição por trechos de anos, para o arquivo de fichas"""
     a,t=v.get('sit_de',(y0,''))
