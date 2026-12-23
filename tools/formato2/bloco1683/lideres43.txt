@@ -1,0 +1,94 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Abadia Principesca de Stavelot-Malmedy|1683|1699|Guilherme Egon de Fürstenberg|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Cochinchina (senhores Nguyễn)|1683|1686|Nguyễn Phúc Tần|Senhor|Nguyễn Phúc Tần
+Cochinchina (senhores Nguyễn)|1687|1690|Nguyễn Phúc Thái|Senhor|Nguyễn Phúc Thái
+Cochinchina (senhores Nguyễn)|1691|1699|Nguyễn Phúc Chu|Senhor|Nguyễn Phúc Chu
+Condado de Hanau|1683|1684|Frederico Casimiro|Conde|Friedrich Casimir, Count of Hanau-Lichtenberg
+Condado de Hanau|1685|1699|Philipp Reinhard|Conde|Philip Reinhard, Count of Hanau-Münzenberg
+Condado de Lingen (Casa de Orange)|1683|1699|Guilherme III de Orange|Conde|County of Lingen
+Condado de Moers (Casa de Orange)|1683|1699|Guilherme III de Orange|Conde|County of Moers
+Domínio de Surapati (Pasuruan)|1686|1699|Untung Surapati|Senhor de Pasuruan|Untung Surapati
+Ducado de Berg (Palatinado)|1683|1699|João Guilherme II|Duque|Johann Wilhelm, Elector Palatine
+Ducado de Jülich (Palatinado)|1683|1699|João Guilherme II|Duque|Johann Wilhelm, Elector Palatine
+Eleitorado do Palatinado|1683|1684|Carlos II|Eleitor palatino|Charles II, Elector Palatine
+Eleitorado do Palatinado|1685|1689|Filipe Guilherme|Eleitor palatino|Philip William, Elector Palatine
+Eleitorado do Palatinado|1690|1699|João Guilherme II|Eleitor palatino|Johann Wilhelm, Elector Palatine
+Ducado de Bouillon|1683|1699|Godefroy Maurice de La Tour d'Auvergne|Duque|Godefroy Maurice de La Tour d'Auvergne, Duke of Bouillon
+Ducado de Guastalla|1692|1699|Vincenzo Gonzaga|Duque|Vincenzo Gonzaga, Duke of Guastalla
+Ducado de Holstein-Gottorp|1683|1694|Cristiano Alberto|Duque|Christian Albert, Duke of Holstein-Gottorp
+Ducado de Holstein-Gottorp|1695|1699|Frederico IV|Duque|Frederick IV, Duke of Holstein-Gottorp
+Ducado de Mirandola|1683|1690|Alessandro II Pico|Duque|Duchy of Mirandola
+Ducado de Mirandola|1691|1699|Francesco Maria II Pico|Duque|Duchy of Mirandola
+Ducado de Mântua|1683|1699|Ferdinando Carlo Gonzaga|Duque|Ferdinando Carlo Gonzaga, Duke of Mantua and Montferrat
+Ducado de Massa e Carrara|1683|1689|Alberico II Cybo-Malaspina|Duque|Duchy of Massa and Carrara
+Ducado de Massa e Carrara|1690|1699|Carlos II Cybo-Malaspina|Duque|Duchy of Massa and Carrara
+Ducado de Mecklemburgo-Güstrow|1683|1694|Gustavo Adolfo|Duque|Gustav Adolph, Duke of Mecklenburg-Güstrow
+Ducado de Saxe-Lauenburgo|1683|1688|Júlio Francisco|Duque|Julius Francis, Duke of Saxe-Lauenburg
+Ducado de Saxe-Coburgo|1683|1698|Alberto V|Duque|Albert V, Duke of Saxe-Coburg
+Ducado de Saxe-Saalfeld|1683|1698|João Ernesto IV|Duque|Johann Ernst IV, Duke of Saxe-Coburg-Saalfeld
+Ducado de Saxe-Coburgo-Saalfeld|1699|1699|João Ernesto IV|Duque|Saxe-Coburg-Saalfeld
+Ducado de Saxe-Eisenach|1683|1685|João Jorge I|Duque|John George I, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenach|1686|1697|João Jorge II|Duque|John George II, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenach|1698|1699|João Guilherme III|Duque|John William III, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenberg|1683|1699|Cristiano|Duque|Christian, Duke of Saxe-Eisenberg
+Ducado de Saxe-Gota-Altemburgo|1683|1690|Frederico I|Duque|Frederick I, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Gota-Altemburgo|1691|1699|Frederico II|Duque|Frederick II, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Hildburghausen|1683|1699|Ernesto|Duque|Ernst, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Jena|1683|1689|João Guilherme|Duque|Johann Wilhelm, Duke of Saxe-Jena
+Ducado de Saxe-Meiningen|1683|1699|Bernardo I|Duque|Bernhard I, Duke of Saxe-Meiningen
+Ducado de Saxe-Römhild|1683|1699|Henrique|Duque|Henry, Duke of Saxe-Römhild
+Ducado de Saxe-Weimar|1683|1699|Guilherme Ernesto|Duque|William Ernest, Duke of Saxe-Weimar
+Ducado do Palatinado-Zweibrücken|1698|1699|Carlos XII da Suécia|Duque|Charles XII of Sweden
+Eleitorado de Colônia|1683|1687|Maximiliano Henrique da Baviera|Arcebispo-eleitor|Maximilian Henry of Bavaria
+Eleitorado de Colônia|1688|1699|José Clemente da Baviera|Arcebispo-eleitor|Joseph Clemens of Bavaria
+Eleitorado de Mogúncia|1683|1694|Anselm Franz von Ingelheim|Arcebispo-eleitor|Anselm Franz von Ingelheim (archbishop)
+Eleitorado de Mogúncia|1695|1699|Lothar Franz von Schönborn|Arcebispo-eleitor|Lothar Franz von Schönborn
+Principado de Calenberg (Hanôver)|1683|1691|Ernesto Augusto|Duque|Ernest Augustus, Elector of Hanover
+Landgraviato de Hesse-Homburg|1683|1699|Frederico II|Landgrave|Frederick II, Landgrave of Hesse-Homburg
+Margraviato de Baden-Baden|1683|1699|Luís Guilherme|Margrave|Louis William, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1683|1699|Frederico VII|Margrave|Frederick VII, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1683|1685|João Frederico|Margrave|John Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1686|1691|Cristiano Alberto|Margrave|Christian Albert, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1692|1699|Jorge Frederico II|Margrave|George Frederick II, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1683|1699|Cristiano Ernesto|Margrave|Christian Ernst, Margrave of Brandenburg-Bayreuth
+Ordem Teutônica|1683|1683|Johann Caspar von Ampringen|Grão-mestre|Johann Caspar von Ampringen
+Ordem Teutônica|1694|1699|Francisco Luís do Palatinado-Neuburgo|Grão-mestre|Francis Louis of Palatinate-Neuburg
+Principado de Anhalt-Bernburg|1683|1699|Vítor Amadeu|Príncipe|Victor Amadeus, Prince of Anhalt-Bernburg
+Principado de Anhalt-Dessau|1683|1692|João Jorge II|Príncipe|John George II, Prince of Anhalt-Dessau
+Principado de Anhalt-Dessau|1693|1699|Leopoldo I|Príncipe|Leopold I, Prince of Anhalt-Dessau
+Principado de Anhalt-Köthen|1683|1699|Emanuel Lebrecht|Príncipe|Emmanuel Lebrecht, Prince of Anhalt-Köthen
+Principado de Hohenzollern-Hechingen|1683|1699|Frederico Guilherme|Príncipe|Friedrich Wilhelm, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Sigmaringen|1683|1688|Maximiliano|Príncipe|Maximilian, Prince of Hohenzollern-Sigmaringen
+Principado de Hohenzollern-Sigmaringen|1689|1699|Meinrad II|Príncipe|Meinrad II, Prince of Hohenzollern-Sigmaringen
+Principado de Luneburgo (Celle)|1683|1699|Jorge Guilherme|Duque|George William, Duke of Brunswick-Lüneburg
+Principado de Montbéliard|1698|1698|Jorge II|Príncipe|George II, Duke of Württemberg-Montbéliard
+Principado de Montbéliard|1699|1699|Leopoldo Eberardo|Príncipe|Leopold Eberhard, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel|1694|1699|Maria de Nemours|Princesa|Marie de Nemours
+Principado de Orange|1698|1699|Guilherme III|Príncipe (rei da Inglaterra)|Principality of Orange
+Principado de Schwarzburg-Rudolstadt|1683|1699|Alberto Antônio|Conde|Albert Anton, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Sondershausen|1683|1696|Cristiano Guilherme I|Conde|Christian William I, Prince of Schwarzburg-Sondershausen
+Principado de Schwarzburg-Sondershausen|1697|1699|Cristiano Guilherme I|Príncipe|Christian William I, Prince of Schwarzburg-Sondershausen
+Principado-Bispado de Augsburgo|1690|1699|Alexandre Sigismundo do Palatinado|Príncipe-bispo|Prince-Bishopric of Augsburg
+Principado-Bispado de Bamberg|1683|1692|Marquard Sebastian von Schenk von Stauffenberg|Príncipe-bispo|Marquard Sebastian von Schenk von Stauffenberg
+Principado-Bispado de Bamberg|1693|1699|Lothar Franz von Schönborn|Príncipe-bispo|Lothar Franz von Schönborn
+Principado-Bispado de Estrasburgo|1683|1699|Guilherme Egon de Fürstenberg|Príncipe-bispo|Wilhelm Egon von Fürstenberg
+Principado-Bispado de Lübeck|1683|1699|Augusto Frederico|Príncipe-bispo|Prince-Bishopric of Lübeck
+Principado-Bispado de Münster|1683|1687|Maximiliano Henrique da Baviera|Príncipe-bispo|Maximilian Henry of Bavaria
+Principado-Bispado de Münster|1688|1699|Friedrich Christian von Plettenberg|Príncipe-bispo|Friedrich Christian von Plettenberg
+Principado-Bispado de Paderborn|1683|1699|Hermann Werner von Wolff-Metternich zur Gracht|Príncipe-bispo|Prince-Bishopric of Paderborn
+Principado-Bispado de Passau|1683|1688|Sebastian von Pötting|Príncipe-bispo|Sebastian von Pötting
+Principado-Bispado de Passau|1689|1699|Johann Philipp von Lamberg|Príncipe-bispo|Johann Philipp von Lamberg
+Principado-Bispado de Worms|1694|1699|Francisco Luís do Palatinado-Neuburgo|Príncipe-bispo|Francis Louis of Palatinate-Neuburg
+Principado-Bispado de Würzburg|1684|1697|Johann Gottfried von Guttenberg|Príncipe-bispo|Johann Gottfried von Guttenberg
+Principado-Bispado de Würzburg|1699|1699|Johann Philipp von Greiffenclau zu Vollraths|Príncipe-bispo|Johann Philipp von Greifenclau zu Vollraths
+Reino de Gorkha|1683|1699|Prithvipati Shah|Rei|Prithvipati Shah
+Reino de Keladi (Bednur)|1683|1696|Keladi Chennamma|Rainha|Keladi Chennamma
+Reino de Madurai (naiaques)|1689|1699|Mangammal|Rainha regente|Rani Mangammal
+Reino Maratha|1683|1688|Sambhaji|Chhatrapati|Sambhaji
+Reino Maratha|1689|1699|Rajaram I|Chhatrapati|Rajaram I
+Sultanato de Mataram|1683|1699|Amangkurat II|Susuhunan|Amangkurat II
+Đại Việt (dinastia Lê, senhores Trịnh)|1683|1699|Trịnh Căn|Senhor (governante de fato)|Trịnh Căn
+Irlanda jacobita (Jaime II)|1689|1690|Jaime II|Rei|James II of England
+Munkács (Ilona Zrínyi)|1685|1687|Ilona Zrínyi|Defensora do castelo|Ilona Zrínyi
+Quilombo dos Palmares|1683|1693|Zumbi|Líder|Zumbi
+Reino de Mutapa (vassalo de Portugal)|1683|1691|Mukombwe|Mwenemutapa|Mutapa Empire

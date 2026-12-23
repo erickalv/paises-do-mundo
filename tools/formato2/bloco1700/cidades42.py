@@ -501,8 +501,8 @@ Graaff-Reinet 24.53 -32.25|1700 Povos/Khoi/San;1707 Povos/Khoi/San;1714 Povos/Kh
 Antananarivo 47.52 -18.91|1700 Reino/Reinos de Ime;1707 Reino/Reinos de Ime;1714 Reino/Reinos de Ime
 Port_Louis 57.5 -20.16|1700 Ilha de França/Maurício/Isle;1707 Ilha de França/Maurício/Isle;1714 Ilha de França/Maurício/Isle
 Richmond -77.44 37.54|1700 Treze/Província/Colônia;1707 Treze/Província/Colônia;1714 Treze/Província/Colônia
-Lexington -84.5 38.04|1700 Reserva/Wyandots;1707 Reserva/Wyandots;1714 Reserva/Wyandots
-Columbus -83.0 39.96|1700 Wyandots;1707 Wyandots;1714 Wyandots
+Lexington -84.5 38.04|1700 Reserva/Wyandots/Vale do Ohio;1707 Reserva/Wyandots/Vale do Ohio;1714 Reserva/Wyandots/Vale do Ohio
+Columbus -83.0 39.96|1700 Wyandots/Vale do Ohio;1707 Wyandots/Vale do Ohio;1714 Wyandots/Vale do Ohio
 Chattanooga -85.31 35.05|1700 Reserva/Nação Che;1707 Reserva/Nação Che;1714 Reserva/Nação Che
 Montgomery -86.3 32.38|1700 Reserva/Nação Creek;1707 Reserva/Nação Creek;1714 Reserva/Nação Creek
 Santa_Fé -105.94 35.69|1700 Vice-Reino da N;1707 Vice-Reino da N;1714 Vice-Reino da N

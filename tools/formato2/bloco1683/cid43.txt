@@ -1,0 +1,196 @@
+Budapeste 19.04 47.5|1683 Império Oto;1685 Império Oto;1686 Monarquia;1699 Monarquia
+Esztergom 18.74 47.78|1683 Monarquia;1699 Monarquia
+Vác 19.13 47.78|1683 Império Oto;1684 Monarquia
+Nové_Zámky 18.16 47.98|1684 Império Oto;1685 Monarquia
+Szolnok 20.2 47.18|1684 Império Oto;1685 Monarquia
+Szeged 20.15 46.25|1685 Império Oto;1686 Monarquia
+Pécs 18.23 46.07|1685 Império Oto;1686 Monarquia
+Osijek 18.69 45.55|1686 Império Oto;1687 Monarquia
+Eger 20.37 47.9|1686 Império Oto;1687 Monarquia
+Székesfehérvár 18.41 47.19|1687 Império Oto;1688 Monarquia
+Szigetvár 17.81 46.05|1688 Império Oto;1689 Monarquia
+Nagykanizsa 16.99 46.45|1689 Império Oto;1690 Monarquia
+Oradea 21.93 47.06|1691 Império Oto;1692 Monarquia;1699 Monarquia
+Gyula 21.28 46.64|1694 Império Oto;1695 Monarquia
+Timișoara 21.23 45.75|1683 Império Oto;1689 Império Oto;1695 Império Oto;1699 Império Oto
+Lugoj 21.9 45.69|1687 Império Oto;1688 Monarquia;1690 Império Oto;1693 Monarquia;1695 Império Oto
+Belgrado 20.46 44.8|1687 Império Oto;1688 Sérvia;1689 Sérvia;1690 Império Oto;1699 Império Oto
+Niš 21.9 43.32|1688 Império Oto;1689 Sérvia;1690 Império Oto
+Sarajevo 18.41 43.86|1683 Império Oto;1697 Império Oto
+Kassa_Košice 21.26 48.72|1683 Principado da Alta;1684 Principado da Alta;1685 Monarquia;1699 Monarquia
+Mukachevo 22.72 48.44|1684 Principado da Alta;1686 Munkács;1687 Munkács;1688 Monarquia
+Cluj 23.59 46.77|1683 Principado da Transilvânia (vassalo;1685 Principado da Transilvânia (vassalo;1686 Principado da Transilvânia;1689 Principado da Transilvânia;1690 Monarquia
+Brașov 25.6 45.65|1683 Principado da Transilvânia (vassalo;1688 Principado da Transilvânia;1691 Monarquia
+Bratislava 17.11 48.15|1683 Monarquia;1699 Monarquia
+Viena 16.37 48.21|1683 Monarquia
+Zagreb 15.98 45.81|1683 Monarquia;1699 Monarquia
+Gospić 15.37 44.55|1688 Império Oto;1689 Monarquia
+Sinj 16.64 43.7|1685 Império Oto;1686 República de Ven;1699 República de Ven
+Knin 16.2 44.04|1687 Império Oto;1688 República de Ven
+Herceg_Novi 18.53 42.46|1686 Império Oto;1687 República de Ven
+Metković 17.65 43.05|1693 Império Oto;1694 República de Ven
+Mostar 17.81 43.34|1683 Império Oto;1699 Império Oto
+Split 16.45 43.52|1683 República de Ven;1699 República de Ven
+Dubrovnik 18.1 42.65|1683 República de Rag;1699 República de Rag
+Lefkada 20.7 38.75|1683 Império Oto;1684 República de Ven;1699 República de Ven
+Corfu 19.9 39.6|1683 República de Ven
+Koroni 21.95 36.8|1684 Império Oto;1685 República de Ven
+Nafplio 22.8 37.57|1685 Império Oto;1686 República de Ven;1699 República de Ven
+Patras 21.75 38.23|1686 Império Oto;1687 República de Ven
+Corinto 22.9 37.92|1686 Império Oto;1687 República de Ven
+Monemvasia 23.04 36.69|1689 Império Oto;1690 República de Ven
+Atenas 23.73 37.98|1686 Império Oto;1687 República de Ven;1688 Império Oto;1699 Império Oto
+Quios 26.1 38.35|1693 Império Oto;1694 República de Ven;1695 Império Oto
+Vlorë 19.49 40.46|1689 Império Oto;1690 República de Ven;1691 Império Oto
+Tessalônica 22.95 40.65|1683 Império Oto;1699 Império Oto
+Kamianets 26.58 48.68|1683 Podólia;1690 Podólia;1698 Podólia;1699 República das Duas
+Bar 27.68 49.08|1683 Podólia;1684 República das Duas
+Lviv 24.03 49.84|1683 República das Duas
+Suceava 26.26 47.65|1690 Principado da Mol;1691 Moldávia;1698 Moldávia;1699 Principado da Mol
+Iași 27.59 47.16|1683 Principado da Mol;1695 Principado da Mol
+Bucareste 26.1 44.43|1683 Principado da Val;1699 Principado da Val
+Azov 39.42 47.1|1695 Canato da Cri;1696 Czarado;1699 Czarado
+Beryslav 33.43 46.84|1694 Canato da Cri/Império Oto;1695 Kazikermen;1699 Kazikermen
+Kyiv 30.52 50.45|1683 Czarado;1699 Czarado
+Poltava 34.55 49.59|1683 Hetmanato;1699 Hetmanato
+Albazin 124.1 53.4|1683 Czarado;1688 Czarado;1689 Império Qing
+Nerchinsk 116.55 51.98|1683 Czarado;1699 Czarado
+Abakan 91.4 53.7|1683 Quirguizes;1699 Quirguizes
+Petropavlovsk 158.65 53.02|1690 Itelmenes;1698 Kamchatka
+Urga 106.9 47.92|1683 Mongóis;1687 Mongóis;1689 Khalkha;1691 Império Qing;1699 Império Qing
+Khovd 91.64 48.0|1690 Canato Zung;1696 Canato Zung;1697 Império Qing
+Hami 93.5 42.83|1690 Canato Zung;1697 Império Qing
+Kashgar 75.99 39.47|1683 Altishahr;1699 Altishahr
+Lhasa 91.1 29.65|1683 Canato Khoshut;1699 Canato Khoshut
+Tainan 120.2 23.0|1683 Império Qing;1699 Império Qing
+Luxemburgo 6.13 49.61|1683 Países Baixos Esp;1684 Luxemburgo;1697 Luxemburgo;1698 Países Baixos Esp
+Mons 3.95 50.45|1690 Países Baixos Espanhóis;1691 Países Baixos Espanhóis (ocup;1697 Países Baixos Espanhóis (ocup;1698 Países Baixos Espanhóis
+Namur 4.87 50.47|1691 Países Baixos Espanhóis;1692 Países Baixos Espanhóis (ocup;1694 Países Baixos Espanhóis (ocup;1695 Países Baixos Espanhóis
+Charleroi 4.44 50.41|1692 Países Baixos Espanhóis;1693 Países Baixos Espanhóis (ocup;1698 Países Baixos Espanhóis
+Kortrijk 3.26 50.83|1683 Países Baixos Espanhóis (ocup;1685 Países Baixos Espanhóis;1690 Países Baixos Espanhóis (ocup;1698 Países Baixos Espanhóis
+Bruxelas 4.35 50.85|1683 Países Baixos Espanhóis;1695 Países Baixos Espanhóis;1699 Países Baixos Espanhóis
+Ieper 2.88 50.85|1683 Reino da França;1699 Reino da França
+Dinant 4.91 50.26|1683 Dinant;1697 Dinant;1698 Principado-Bispado de Li
+Huy 5.24 50.52|1692 Principado-Bispado de Li;1693 Huy;1694 Principado-Bispado de Li
+Lille 3.06 50.63|1683 Reino da França;1699 Reino da França
+Estrasburgo 7.75 48.58|1683 Reino da França;1699 Reino da França
+Freiburg 7.85 48.0|1683 Reino da França;1697 Reino da França;1698 Monarquia
+Nancy 6.18 48.69|1683 Ducado da Lorena (ocup;1697 Ducado da Lorena (ocup;1698 Ducado da Lorena
+Orange 4.81 44.14|1683 Principado de Orange (ocup;1698 Principado de Orange
+Zweibrücken 7.36 49.25|1683 Ducado do Palatinado-Z;1697 Ducado do Palatinado-Zweibrücken (anex;1698 Ducado do Palatinado-Z
+Philippsburg 8.45 49.23|1687 Principado-Bispado de Esp/Monarquia;1688 Philippsburg;1697 Philippsburg
+Mainz 8.27 50.0|1687 Eleitorado de Mog;1688 Renânia;1689 Eleitorado de Mog;1699 Eleitorado de Mog
+Heidelberg 8.7 49.41|1687 Eleitorado do Pal;1688 Renânia;1689 Eleitorado do Pal
+Trier 6.64 49.76|1687 Eleitorado de Tré;1688 Renânia;1697 Renânia;1698 Eleitorado de Tré
+Bonn 7.1 50.73|1687 Eleitorado de Col;1688 Renânia;1689 Eleitorado de Col
+Colônia 6.96 50.94|1683 Cidade Livre Imperial de Col;1688 Cidade Livre Imperial de Col
+Kaiserslautern 7.77 49.44|1688 Renânia;1696 Renânia;1698 Eleitorado do Pal
+Pinerolo 7.33 44.88|1683 Reino da França;1695 Reino da França;1696 Ducado de Sab
+Chambéry 5.92 45.57|1689 Ducado de Sab;1690 Ducado de Saboia (ocup;1695 Ducado de Saboia (ocup;1696 Ducado de Sab
+Nice 7.27 43.7|1690 Ducado de Sab;1691 Condado de Nice;1695 Condado de Nice;1696 Ducado de Sab
+Turim 7.68 45.07|1683 Ducado de Sab;1695 Ducado de Sab
+Milão 9.19 45.46|1683 Espanha;1699 Espanha
+Nápoles 14.25 40.85|1683 Espanha;1699 Espanha
+Gênova 8.93 44.41|1683 República de Gên;1699 República de Gên
+Guastalla 10.65 44.92|1683 Ducado de Mân;1691 Ducado de Mân;1692 Ducado de Gua
+Barcelona 2.17 41.39|1696 Espanha;1697 Catalunha;1698 Espanha
+Girona 2.82 41.98|1693 Espanha;1694 Catalunha;1697 Catalunha;1698 Espanha
+Roses 3.17 42.27|1692 Espanha;1693 Catalunha;1698 Espanha
+Madri -3.7 40.42|1683 Espanha;1699 Espanha
+Lisboa -9.14 38.72|1683 Reino de Port;1699 Reino de Port
+Dublin -6.26 53.35|1688 Reino da Irl;1689 Irlanda jac;1690 Reino da Irl
+Limerick -8.62 52.66|1689 Irlanda jac;1690 Irlanda jac;1691 Reino da Irl
+Derry -7.31 55.0|1689 Reino da Irl
+Londres -0.12 51.5|1683 Reino da Ing;1699 Reino da Ing
+Edimburgo -3.19 55.95|1683 Reino da Esc;1699 Reino da Esc
+Hanôver 9.73 52.37|1683 Principado de Cal;1691 Principado de Cal;1692 Eleitorado de Han
+Schleswig 9.55 54.52|1683 Ducado de Holstein-G;1685 Ducado de Sch;1689 Ducado de Holstein-G
+Güstrow 12.18 53.79|1683 Ducado de Mecklemburgo-G;1694 Ducado de Mecklemburgo-G;1695 Mecklemburgo-G
+Ratzeburg 10.77 53.7|1688 Ducado de Saxe-L;1689 Principado de Lun
+Riga 24.1 56.95|1683 Suécia;1699 Suécia
+Tânger -5.81 35.78|1683 Tânger;1684 Marrocos;1699 Marrocos
+Larache -6.15 35.19|1688 Larache;1689 Marrocos
+Arzila -6.03 35.46|1690 Arzila;1692 Marrocos
+Orã -0.64 35.7|1683 Orã;1699 Orã
+Arguim -16.42 20.6|1684 Emirados/Tribos;1685 Arguim;1699 Arguim;1710 Arguim;1720 Arguim
+Mombaça 39.64 -4.03|1683 Mombaça;1697 Mombaça;1698 Mascate;1699 Mascate
+Malindi 40.1 -3.2|1690 Cidades-Estado sua;1698 Mascate
+Zanzibar 39.2 -6.16|1690 Zanzibar;1698 Mascate
+Bulawayo 28.58 -20.15|1683 Império Roz;1699 Império Roz
+Mount_Darwin 31.58 -16.77|1685 Reino de Mutapa (v;1695 Reino de Mutapa;1720 Reino de Mutapa
+Baçorá 47.8 30.5|1690 Império Oto;1695 Baçorá (x;1697 Baçorá (o;1699 Baçorá (o
+Bagdá 44.4 33.3|1683 Império Oto;1699 Império Oto
+Isfahan 51.67 32.65|1683 Pérsia;1699 Pérsia
+Bijapur 75.72 16.83|1685 Sultanato de Bij;1686 Império Mog
+Hyderabad 78.47 17.38|1686 Sultanato de Gol;1687 Império Mog;1699 Império Mog
+Adoni 77.27 15.63|1687 Carnataca;1688 Império Mog
+Raigad 73.44 18.23|1683 Reino Mar;1688 Reino Mar;1689 Decão
+Satara 74.0 17.68|1685 Reino Mar;1690 Decão;1699 Decão
+Gingee 79.42 12.25|1685 Reino Mar;1697 Reino Mar;1698 Império Mog
+Bangalore 77.59 12.97|1686 Reino Mar;1687 Reino de Mys;1699 Reino de Mys
+Madras 80.27 13.08|1683 Índia (Comp;1699 Índia (Comp
+Mumbai 72.85 19.0|1683 Índia (Comp;1699 Índia (Comp
+Calcutá 88.36 22.57|1689 Império Mog;1690 Índia (Comp;1699 Índia (Comp
+Pondicherry 79.8 11.93|1683 Índia Fran;1692 Índia Fran;1693 Pondicherry;1698 Pondicherry;1699 Índia Fran
+Délhi 77.2 28.65|1683 Império Mog;1699 Império Mog
+Goa 73.9 15.5|1683 Goa;1699 Goa
+Saigon 106.7 10.78|1683 Reino do Camb;1697 Reino do Camb;1698 Cochinchina;1699 Cochinchina
+Phan_Rang 108.9 11.58|1690 Champa;1693 Cochinchina;1695 Principado de Thu/Cochinchina
+Tuyên_Quang 105.21 21.82|1690 Senhores Bầu;1699 Đại Việt
+Pasuruan 112.9 -7.65|1685 Sultanato de Mat;1686 Domínio;1699 Domínio
+Bengkulu 102.27 -3.8|1685 Bencoolen;1699 Bencoolen
+Jacarta 106.85 -6.2|1683 Índias Orientais Hol;1699 Índias Orientais Hol
+Manila 120.98 14.6|1683 Filipinas;1699 Filipinas
+Saipan 145.75 15.2|1690 Marianas;1695 Carolinas
+Québec -71.21 46.81|1683 Nova Fran;1699 Nova Fran
+Boston -71.06 42.36|1683 Colônias ing;1699 Colônias ing
+Port_Royal -65.52 44.74|1689 Acádia (F;1690 Acádia (d;1691 Acádia (F
+York_Factory -92.3 57.0|1683 Fort Bou;1685 Terra de Rup;1694 Fort Bou;1696 Terra de Rup;1697 Fort Bou
+Moose_Factory -80.72 51.2|1685 Terra de Rup;1686 Baía de James;1692 Baía de James
+St_Johns -52.71 47.56|1695 Terra Nova;1696 Península de Av;1697 Terra Nova
+Santa_Fé -105.94 35.69|1683 Novo México;1692 Novo México;1693 Vice-Reino da Nova
+Loreto -111.34 26.01|1696 Povos da Baixa;1697 Vice-Reino da Nova
+Matagorda -96.6 28.8|1685 Fort Saint;1687 Fort Saint
+Peoria -89.59 40.69|1685 Illinois;1720 Illinois;1764 Illinois
+Columbus_OH -83.0 39.96|1690 Vale do Ohio;1719 Vale do Ohio;1720 Wyandots
+Biloxi -88.9 30.4|1699 Luisiana (F
+Nojpetén -89.89 16.93|1683 Reino Itzá;1696 Reino Itzá;1697 Capitania-Geral da Gua
+Cidade_do_México -99.13 19.43|1683 Vice-Reino da Nova;1699 Vice-Reino da Nova
+Cap-Haïtien -72.2 19.76|1683 Saint-Dom;1697 Saint-Dom
+Darién -77.75 8.83|1697 Vice-Reino do P;1698 Caledônia;1699 Caledônia
+Havana -82.38 23.13|1683 Cuba/Capitania
+Palmares -36.05 -9.17|1683 Quilombo;1693 Quilombo;1694 Estado do Bra
+Recife -34.88 -8.05|1683 Estado do Bra;1699 Estado do Bra
+Salvador -38.5 -12.97|1683 Estado do Bra;1699 Estado do Bra
+Belém -48.5 -1.45|1683 Estado do Mar;1699 Estado do Mar
+Lima -77.03 -12.05|1683 Vice-Reino do Pe;1699 Vice-Reino do Pe
+Colônia -57.84 -34.46|1683 Colônia do Sac;1699 Colônia do Sac
+Santiago -70.65 -33.45|1683 Capitania-Geral do Ch;1699 Capitania-Geral do Ch
+Waldeck 9.05 51.2|1690 Condado de Wal;1711 Condado de Wal;1712 Principado de Wal
+Rudolstadt 11.33 50.72|1690 Condado de Sch;1711 Principado de Sch
+Öhringen 9.5 49.2|1700 Condados de Hoh;1744 Principado de Hoh
+Hotin 26.49 48.51|1683 Principado da Moldávia;1688 Principado da Moldávia;1699 Principado da Moldávia
+Thatta 67.92 24.75|1683 Império Mogol;1699 Império Mogol
+Buda 19.04 47.5|1683 Império Oto;1691 Monarquia;1699 Monarquia
+Gante 3.72 51.05|1683 Países Baixos Espanhóis;1691 Países Baixos Espanhóis;1699 Países Baixos Espanhóis
+Lêucade 20.7 38.83|1683 Império Oto;1691 República de Ven;1698 República de Ven
+Pune 73.86 18.52|1683 Reino Mar;1691 Decão oc;1699 Decão oc
+Malang 112.63 -7.98|1683 Sultanato de Mat;1691 Domínio de Sur;1699 Domínio de Sur
+Gurramkonda 78.58 13.78|1683 Sultanato de Gol;1691 Império Mog;1699 Império Mog
+Kadapa 78.82 14.47|1683 Sultanato de Gol;1691 Império Mog;1699 Império Mog
+Arcot 79.33 12.9|1683 Sultanato de Gol;1691 Império Mog;1699 Império Mog
+Machilipatnam 81.14 16.19|1683 Sultanato de Gol;1691 Império Mog;1699 Império Mog
+Gooty 77.65 15.12|1683 Carnataca de Bij;1691 Império Mog;1699 Império Mog
+Hyderabad_Decão 78.47 17.38|1683 Sultanato de Gol;1691 Império Mog;1699 Império Mog
+Friburgo 7.85 47.99|1683 Reino da Fr;1691 Reino da Fr;1699 Monarquia
+Petropavlovsk-Kamchatski 158.65 53.02|1683 Itelmenes;1691 Itelmenes;1699 Kamchatka
+Mobile -88.04 30.69|1683 Luisiana (reiv;1691 Luisiana (reiv;1699 Luisiana (Fr
+Nova_Orleans -90.07 29.95|1683 Luisiana (reiv;1691 Luisiana (reiv;1699 Luisiana (Fr
+Karlsruhe 8.4 49.01|1683 Margraviato de Baden-Dur;1691 Margraviato de Baden-Dur;1699 Margraviato de Baden-Dur
+Hyderabad-Sind 68.37 25.39|1683 Império Mog;1691 Império Mog;1699 Império Mog
+Bencoolen 102.26 -3.8|1683 Sumatra;1691 Bencoolen;1699 Bencoolen
+Lexington -84.5 38.04|1683 Vale do Ohio;1691 Vale do Ohio;1699 Vale do Ohio
+Columbus -83.0 39.96|1683 Vale do Ohio;1691 Vale do Ohio;1699 Vale do Ohio
+Chicago -87.63 41.87|1683 Miamis;1691 Miamis;1694 Miamis
+Fort_Albany -81.68 52.21|1683 Terra de Rup;1691 Baía de James;1699 Terra de Rup
+Spišská 20.44 49.0|1683 Principado da Alta/República das Duas;1691 República das Duas/Monarquia;1699 República das Duas/Monarquia

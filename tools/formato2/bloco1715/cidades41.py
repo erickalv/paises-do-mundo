@@ -425,8 +425,8 @@ Antananarivo 47.52 -18.91|1715 Reino/Reinos de Ime;1723 Reino/Reinos de Ime;1732
 Port_Louis 57.5 -20.16|1715 Ilha de França/Maurício/Isle;1723 Ilha de França/Maurício/Isle;1732 Ilha de França/Maurício/Isle
 Nova_York -74.0 40.71|1715 Treze/Província/Colônia;1723 Treze/Província/Colônia;1732 Treze/Província/Colônia
 Richmond -77.44 37.54|1715 Treze/Província/Colônia;1723 Treze/Província/Colônia;1732 Treze/Província/Colônia
-Lexington -84.5 38.04|1715 Reserva/Wyandots;1723 Reserva/Wyandots;1732 Reserva/Wyandots
-Columbus -83.0 39.96|1715 Wyandots;1723 Wyandots;1732 Wyandots
+Lexington -84.5 38.04|1715 Reserva/Wyandots/Vale do Ohio;1723 Reserva/Wyandots;1732 Reserva/Wyandots
+Columbus -83.0 39.96|1715 Wyandots/Vale do Ohio;1723 Wyandots;1732 Wyandots
 Chattanooga -85.31 35.05|1715 Reserva/Nação Che;1723 Reserva/Nação Che;1732 Reserva/Nação Che
 Montgomery -86.3 32.38|1715 Reserva/Nação Creek;1723 Reserva/Nação Creek;1732 Reserva/Nação Creek
 Santa_Fé -105.94 35.69|1715 Vice-Reino da N;1723 Vice-Reino da N;1732 Vice-Reino da N
