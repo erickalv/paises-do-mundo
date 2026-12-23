@@ -345,7 +345,7 @@ Georgetown -58.16 6.8|1815 Demer;1830 Demer;1831 Guiana Br
 Paramaribo -55.17 5.85|1815 Suri;1816 Guiana Hol
 Punta_Arenas -70.92 -53.16|1839 Povos fueg
 Sydney 151.21 -33.87|1815 Nova Gales
-Brisbane 153.03 -27.47|1820 Waka/Dyun/Bund/Nova Gales;1825 Nova Gales
+Brisbane 153.03 -27.47|1820 Waka/Dyun/Bund/Povos ab/Nova Gales;1825 Nova Gales
 Adelaide 138.6 -34.93|1830 Kaur;1836 Austrália Mer
 Perth 115.86 -31.95|1825 Wajuk;1829 Colônia do Rio Swan;1832 Austrália Oc
 Hobart 147.33 -42.88|1815 Terra de Van/Van/Nova Gales

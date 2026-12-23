@@ -11,4 +11,5 @@ for l in T.splitlines():
     q=b.split(';')
     if not q[0].startswith('1715 '): continue
     x=q[0][5:]; est.append(f'{a}|1700 {x};1707 {x};1714 {x}')
+cab=cab.replace('<=1785]','<=1885]')
 open('cidades42.py','w').write(cab+N+'\n'+'\n'.join(est)+fim); print(len(N.splitlines()),'novas',len(est),'estáveis')

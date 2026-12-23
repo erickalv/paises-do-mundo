@@ -277,7 +277,7 @@ Ottawa -75.7 45.42|1870 Canadá
 Victoria -123.37 48.43|1870 Colônia da Col;1871 Canadá
 Charlottetown -63.13 46.24|1870 Ilha do Pr;1873 Canadá
 St John's -52.71 47.56|1880 Terra Nova
-Iqaluit -68.52 63.75|1875 Territórios Ár;1885 Canadá
+Iqaluit -68.52 63.75|1875 Inuítes;1885 Canadá
 Washington -77.04 38.9|1870 Estados Unidos
 Sitka -135.33 57.05|1870 Estados Unidos
 Cidade do México -99.13 19.43|1870 México

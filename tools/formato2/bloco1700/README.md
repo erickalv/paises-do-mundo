@@ -2,12 +2,12 @@
 
 Mesmo método de `../bloco1715/`: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. Reinos, guerras e ocupações entram por cima, desenhados pelas cidades de `pontos42.txt`, em linha solta.
 
-Decisões: `docs/decisoes/2026-12-23-bloco-1700-1714.md`. Lista: `docs/bloco1700/territorios.md`. Formas prontas (1700–2026): `docs/bloco1700/formas.json.gz`.
+Decisões: `docs/decisoes/2026-12-23-bloco-1700-1714.md` e `docs/decisoes/2026-12-23-terras-indigenas-1700-1879.md`. Lista: `docs/bloco1700/territorios.md`. Formas prontas (1700–2026): `docs/bloco1700/formas.json.gz`.
 
 ## Como refazer
 Copie para uma pasta de trabalho, nesta ordem, `../bloco1919/`, `../bloco1900/`, `../bloco1870/`, `../bloco1840/`, `../bloco1815/`, `../bloco1800/`, `../bloco1789/`, `../bloco1763/`, `../bloco1750/`, `../bloco1733/`, `../bloco1715/`, esta pasta por cima e `../pecas.py`, `../linhas.py`, `../pack-linhas.mjs`, `../confere_pecas.py`. Precisa do que o bloco 1715 pede e, dele, `bloco.pkl`, `eras.pkl`, `m3.pkl`, `d2.pkl`, `ohm.pkl` e `bruto.pkl` (os caminhos estão no começo de cada script). Depois: `./roda.sh`. Os artigos citados nas fichas são baixados por `wp.py`.
 
-Mudou só uma cidade ou uma zona? `GUARDADO=1 ./refaz.sh`. Mudou uma ficha? `emenda42.py` e `faz.sh`.
+Mudou só uma cidade ou uma zona? `GUARDADO=1 ./refaz.sh`. Mudou uma ficha? `emenda42.py`, `indigenas.sh` e `faz.sh`.
 
 | Arquivo | O que é |
 |---|---|
@@ -20,6 +20,7 @@ Mudou só uma cidade ou uma zona? `GUARDADO=1 ./refaz.sh`. Mudou uma ficha? `eme
 | `monta42.py`, `roda.py` | escolhem o que difere do mapa atual e juntam os anos iguais |
 | `fichas42.txt`, `lideres42.txt`, `religiao42.txt` | forma de Estado, situação, bandeira, artigo, líderes e religião dos territórios novos |
 | `emenda42.py` | junta com o bloco 1715–2026, corrige os anos seguintes e marca as linhas soltas |
+| `indigenas.sh`, `indigenas42.py`, `postos42.txt` | depois da emenda: terras de povos indígenas que os governos só reivindicavam, de 1700 a 1879 (América do Norte, Brasil, Austrália), e os postos e povoados no meio delas; escreve também `indig.pkl`, para o bloco seguinte |
 | `finaliza.py`, `faz.sh` | simplificam as linhas, escrevem as fichas e o arquivo do app, e rodam as provas |
 | `cidades42.py` | prova: quem governa em cidades e anos de resposta conhecida |
 | `licencas42.py` | licença de cada forma do OpenHistoricalMap usada |

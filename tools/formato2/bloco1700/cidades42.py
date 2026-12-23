@@ -3,7 +3,7 @@ python3 cidades42.py [b42-formas.json]"""
 import json,re,sys,comp
 from shapely.geometry import shape,Point
 from shapely.ops import unary_union
-S=json.load(open(sys.argv[1] if len(sys.argv)>1 else 'b42-formas.json')); S=[s for s in S if s['y0']<=1785]
+S=json.load(open(sys.argv[1] if len(sys.argv)>1 else 'b42-formas.json')); S=[s for s in S if s['y0']<=1885]
 for s in S: s['b']=[(min(q[0] for q in p[0])-20,min(q[1] for q in p[0])-20,max(q[0] for q in p[0])+20,max(q[1] for q in p[0])+20) for p in s['p']]
 import pickle; E=pickle.load(open('bloco.pkl','rb'))[1]; V={}
 def nome(s,y): return next(n for a,b,n in E[s['e']]['nomes'] if a<=y<=b)
@@ -172,6 +172,28 @@ Champasak 105.87 14.89|1700 Reino de Lan;1706 Reino de Lan;1707 Reino de Vie;171
 Anadyr 177.0 64.8|1700 Chukotka;1714 Chukotka;1720 Chukotka;1777 Chukotka;1779 Império Rus
 Nizhnekolymsk 160.9 68.5|1700 Czarado;1714 Czarado;1760 Império Rus
 Barnaul 83.77 53.35|1700 Altai;1716 Altai;1720 Czarado;1760 Império Rus
+Fort_Albany -81.68 52.21|1700 Terra de Rupert;1750 Terra de Rupert;1800 Terra de Rupert
+Cumberland_House -102.27 53.96|1705 Crees;1770 Crees;1780 Terra de Rupert
+Iqaluit -68.52 63.75|1700 Inuítes;1790 Inuítes;1850 Inuítes;1879 Inuítes;1885 Canadá
+Kuujjuaq -68.4 58.1|1700 Innus;1790 Innus;1825 Innus;1840 Terra de Rupert
+Toronto -79.38 43.65|1705 Ojíbuas;1780 Ojíbuas;1793 Alto Canadá
+Thunder_Bay -89.25 48.38|1705 Ojíbuas;1800 Ojíbuas;1845 Ojíbuas;1851 Província do Canadá
+Montreal_ -73.6 45.5|1700 Nova França;1750 Nova França;1770 Província de Quebec
+Dubuque -90.75 42.5|1705 Illinois;1750 Sauks;1820 Sauks;1834 Estados Unidos
+Springfield_MO -93.29 37.2|1705 Osages;1780 Osages;1805 Osages;1835 Estados Unidos
+Iowa_City -91.53 41.66|1750 Iowa/Sauks;1810 Iowa/Sauks;1840 Estados Unidos
+Salt_Lake_City -111.89 40.76|1750 Shoshones;1840 Shoshones;1848 Estados Unidos/Deseret;1860 Estados Unidos
+Denver -104.99 39.74|1800 Utes/Arapaho/Cheyennes;1859 Estados Unidos
+Natchitoches -93.09 31.76|1705 Caddo/Luisiana/Povos;1716 Luisiana;1750 Luisiana;1780 Luisiana;1810 Estados Unidos
+St_Louis -90.2 38.63|1764 Luisiana;1780 Luisiana;1805 Estados Unidos
+Campo_Grande_MS -54.62 -20.45|1705 Ofaié/Tekohá/Boe/Povos;1750 Ofaié/Tekohá/Boe/Povos;1780 Estado do Brasil
+Porto_Velho -63.9 -8.76|1705 Povos/Jupaú;1750 Povos/Jupaú/Estado do Mar
+Boa_Vista_RR -60.67 2.82|1705 Pemón/Macuxi/Povos;1750 Pemón/Macuxi/Povos
+Sydney_ 151.1 -33.85|1787 Povos ab/Dharu/Eora/Kurin;1788 Nova Gales;1830 Nova Gales
+Melbourne_ 144.96 -37.75|1830 Wurund/Povos ab/Bun;1836 Nova Gales;1855 Vitória
+Bourke_ 145.94 -30.09|1810 Wong/Barundji/Bar/Mura/Povos;1850 Bar/Mura/Povos/Ngemba/Wongai;1862 Nova Gales
+Kalgoorlie 121.47 -30.75|1820 Wang/Kala/Povos;1860 Wang/Kala/Povos;1880 Austrália Oc
+Perth_ 115.86 -31.95|1820 Wajuk/Whad/Povos/Yuat/Pinj;1835 Austrália Oc
 Parma 10.33 44.8|1700 Ducado de Parma (Far;1707 Ducado de Parma (Far;1714 Ducado de Parma (Far
 Guastalla 10.65 44.92|1700 Ducado de Gua;1707 Ducado de Gua;1714 Ducado de Gua
 Gênova 8.93 44.41|1700 República de Gên;1707 República de Gên;1714 República de Gên
