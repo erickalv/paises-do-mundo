@@ -1,0 +1,127 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Abadia Principesca de Stavelot-Malmedy|1682|1682|Guilherme Egon de Fürstenberg|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Arcebispado de Magdeburgo (administrador saxão)|1660|1679|Augusto da Saxônia-Weissenfels|Administrador|Augustus, Duke of Saxe-Weissenfels
+Cao Bằng (dinastia Mạc)|1660|1676|Mạc Kính Vũ|Imperador|Mạc Kính Vũ
+Cochinchina (senhores Nguyễn)|1660|1682|Nguyễn Phúc Tần|Senhor|Nguyễn Phúc Tần
+Condado de Hanau|1660|1682|Frederico Casimiro|Conde|Friedrich Casimir, Count of Hanau-Lichtenberg
+Condado de Lingen (Casa de Orange)|1660|1682|Guilherme III de Orange|Conde|County of Lingen
+Condado de Moers (Casa de Orange)|1660|1682|Guilherme III de Orange|Conde|County of Moers
+Ducado de Berg (Palatinado)|1660|1678|Filipe Guilherme|Duque|Philip William, Elector Palatine
+Ducado de Berg (Palatinado)|1679|1682|João Guilherme II|Duque|Johann Wilhelm, Elector Palatine
+Ducado de Jülich (Palatinado)|1660|1678|Filipe Guilherme|Duque|Philip William, Elector Palatine
+Ducado de Jülich (Palatinado)|1679|1682|João Guilherme II|Duque|Johann Wilhelm, Elector Palatine
+Ducado de Bouillon|1678|1682|Godofredo Maurício de La Tour d'Auvergne|Duque|Godefroy Maurice de La Tour d'Auvergne, Duke of Bouillon
+Ducado de Guastalla|1660|1677|Ferrante III Gonzaga|Duque|Ferrante III Gonzaga, Duke of Guastalla
+Ducado de Holstein-Gottorp|1660|1682|Cristiano Alberto|Duque|Christian Albert, Duke of Holstein-Gottorp
+Ducado de Massa e Carrara|1660|1661|Carlos I Cybo-Malaspina|Príncipe|Carlo I Cybo-Malaspina
+Ducado de Massa e Carrara|1662|1682|Alberico II Cybo-Malaspina|Duque|Alberico II Cybo-Malaspina, Duke of Massa
+Ducado de Mecklemburgo-Güstrow|1660|1682|Gustavo Adolfo|Duque|Gustav Adolph, Duke of Mecklenburg-Güstrow
+Ducado de Mirandola|1660|1682|Alexandre II Pico|Duque|Alessandro II Pico della Mirandola
+Ducado de Mântua|1660|1664|Carlos II Gonzaga-Nevers|Duque|Charles II Gonzaga, Duke of Mantua and Montferrat
+Ducado de Mântua|1665|1682|Fernando Carlos Gonzaga-Nevers|Duque|Ferdinando Carlo Gonzaga, Duke of Mantua and Montferrat
+Ducado de Saxe-Altemburgo|1660|1668|Frederico Guilherme II|Duque|Frederick William II, Duke of Saxe-Altenburg
+Ducado de Saxe-Altemburgo|1669|1671|Frederico Guilherme III|Duque|Frederick William III, Duke of Saxe-Altenburg
+Ducado de Saxe-Coburgo|1680|1682|Alberto V|Duque|Albert V, Duke of Saxe-Coburg
+Ducado de Saxe-Eisenach|1662|1667|Adolfo Guilherme|Duque|Adolf William, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenach|1671|1682|João Jorge I|Duque|Johann Georg I, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenberg|1680|1682|Cristiano|Duque|Christian, Duke of Saxe-Eisenberg
+Ducado de Saxe-Gota|1660|1671|Ernesto I, o Piedoso|Duque|Ernest I, Duke of Saxe-Gotha
+Ducado de Saxe-Gota-Altemburgo|1672|1674|Ernesto I, o Piedoso|Duque|Ernest I, Duke of Saxe-Gotha
+Ducado de Saxe-Gota-Altemburgo|1675|1682|Frederico I|Duque|Frederick I, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Hildburghausen|1680|1682|Ernesto|Duque|Ernest, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Jena|1672|1677|Bernardo|Duque|Bernhard II, Duke of Saxe-Jena
+Ducado de Saxe-Jena|1678|1682|João Guilherme|Duque|Johann Wilhelm, Duke of Saxe-Jena
+Ducado de Saxe-Lauenburgo|1660|1664|Júlio Henrique|Duque|Julius Henry, Duke of Saxe-Lauenburg
+Ducado de Saxe-Lauenburgo|1665|1665|Francisco Erdmann|Duque|Francis Erdmann, Duke of Saxe-Lauenburg
+Ducado de Saxe-Lauenburgo|1666|1682|Júlio Francisco|Duque|Julius Francis, Duke of Saxe-Lauenburg
+Ducado de Saxe-Meiningen|1680|1682|Bernardo I|Duque|Bernhard I, Duke of Saxe-Meiningen
+Ducado de Saxe-Römhild|1680|1682|Henrique|Duque|Henry, Duke of Saxe-Römhild
+Ducado de Saxe-Saalfeld|1680|1682|João Ernesto|Duque|John Ernest IV, Duke of Saxe-Coburg-Saalfeld
+Ducado de Saxe-Weimar|1660|1661|Guilherme|Duque|William, Duke of Saxe-Weimar
+Ducado de Saxe-Weimar|1662|1682|João Ernesto II|Duque|John Ernest II, Duke of Saxe-Weimar
+Ducado do Palatinado-Neuburgo|1660|1682|Filipe Guilherme|Duque|Philip William, Elector Palatine
+Ducado do Palatinado-Sulzbach|1660|1682|Cristiano Augusto|Duque|Christian Augustus, Count Palatine of Sulzbach
+Ducado do Palatinado-Zweibrücken|1660|1660|Frederico|Duque|Frederick, Count Palatine of Zweibrücken
+Ducado do Palatinado-Zweibrücken|1661|1679|Frederico Luís|Duque|Frederick Louis, Count Palatine of Zweibrücken
+Eleitorado de Colônia|1660|1682|Maximiliano Henrique da Baviera|Arcebispo-eleitor|Maximilian Henry of Bavaria
+Eleitorado de Mogúncia|1660|1672|João Filipe de Schönborn|Arcebispo-eleitor|Johann Philipp von Schönborn
+Eleitorado de Mogúncia|1673|1674|Lotário Frederico de Metternich-Burscheid|Arcebispo-eleitor|Lothar Friedrich von Metternich-Burscheid
+Eleitorado de Mogúncia|1675|1677|Damião Hartard von der Leyen|Arcebispo-eleitor|Damian Hartard von der Leyen
+Eleitorado de Mogúncia|1679|1682|Anselmo Francisco de Ingelheim|Arcebispo-eleitor|Anselm Franz von Ingelheim
+Eleitorado do Palatinado|1660|1679|Carlos I Luís|Eleitor|Charles I Louis, Elector Palatine
+Eleitorado do Palatinado|1680|1682|Carlos II|Eleitor|Charles II, Elector Palatine
+Hetmanato Cossaco da Margem Direita (sob suserania polonesa)|1660|1662|Yuri Khmelnytsky|Hetman|Yurii Khmelnytsky
+Hetmanato Cossaco da Margem Direita (sob suserania polonesa)|1663|1664|Pavlo Teteria|Hetman|Pavlo Teteria
+Hetmanato Cossaco da Margem Direita (sob suserania polonesa)|1665|1668|Petro Doroshenko|Hetman|Petro Doroshenko
+Hetmanato Cossaco da Margem Direita (vassalo otomano)|1669|1675|Petro Doroshenko|Hetman|Petro Doroshenko
+Hetmanato Cossaco da Margem Direita (vassalo otomano)|1678|1680|Yuri Khmelnytsky|Hetman|Yurii Khmelnytsky
+Hetmanato Cossaco da Margem Direita (vassalo otomano)|1681|1682|George Ducas|Hetman (príncipe da Moldávia)|George Ducas
+Java oriental (rebelião de Trunajaya)|1676|1678|Trunajaya|Chefe da revolta|Trunajaya
+Landgraviato de Hesse-Homburg|1681|1682|Frederico II|Landgrave|Frederick II, Landgrave of Hesse-Homburg
+Margraviato de Baden-Baden|1660|1676|Guilherme|Margrave|William, Margrave of Baden-Baden
+Margraviato de Baden-Baden|1677|1682|Luís Guilherme|Margrave|Louis William, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1660|1676|Frederico VI|Margrave|Frederick VI, Margrave of Baden-Durlach
+Margraviato de Baden-Durlach|1677|1682|Frederico VII Magno|Margrave|Frederick VII, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1660|1666|Alberto II|Margrave|Albert II, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1667|1682|João Frederico|Margrave|John Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1660|1682|Cristiano Ernesto|Margrave|Christian Ernst, Margrave of Brandenburg-Bayreuth
+Novos Países Baixos (Holanda)|1660|1663|Peter Stuyvesant|Diretor-geral|Peter Stuyvesant
+Novos Países Baixos (Holanda)|1673|1673|Anthony Colve|Governador|Anthony Colve
+Ordem Teutônica|1660|1661|Leopoldo Guilherme da Áustria|Grão-mestre|Archduke Leopold Wilhelm of Austria
+Ordem Teutônica|1662|1663|Carlos José da Áustria|Grão-mestre|Archduke Charles Joseph of Austria
+Ordem Teutônica|1664|1682|João Gaspar de Ampringen|Grão-mestre|Johann Caspar von Ampringen
+Principado de Anhalt-Bernburg|1660|1682|Vítor Amadeu|Príncipe|Victor Amadeus, Prince of Anhalt-Bernburg
+Principado de Anhalt-Dessau|1660|1682|João Jorge II|Príncipe|John George II, Prince of Anhalt-Dessau
+Principado de Anhalt-Köthen|1660|1664|Guilherme Luís|Príncipe|William Louis, Prince of Anhalt-Köthen
+Principado de Calenberg (Hanôver)|1660|1664|Jorge Guilherme|Duque|George William, Duke of Brunswick-Lüneburg
+Principado de Calenberg (Hanôver)|1665|1678|João Frederico|Duque|John Frederick, Duke of Brunswick-Lüneburg
+Principado de Calenberg (Hanôver)|1679|1682|Ernesto Augusto|Duque|Ernest Augustus, Elector of Hanover
+Principado de Hohenzollern-Hechingen|1661|1670|Filipe|Príncipe|Philipp, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Hechingen|1671|1682|Frederico Guilherme|Príncipe|Frederick William, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Sigmaringen|1660|1680|Meinrado I|Príncipe|Meinrad I, Prince of Hohenzollern-Sigmaringen
+Principado de Hohenzollern-Sigmaringen|1681|1682|Maximiliano|Príncipe|Maximilian I, Prince of Hohenzollern-Sigmaringen
+Principado de Luneburgo (Celle)|1660|1664|Cristiano Luís|Duque|Christian Louis, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1665|1682|Jorge Guilherme|Duque|George William, Duke of Brunswick-Lüneburg
+Principado de Montbéliard|1660|1661|Leopoldo Frederico|Príncipe|Leopold Frederick, Duke of Württemberg-Montbéliard
+Principado de Montbéliard|1662|1675|Jorge II|Príncipe|George II, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel|1660|1662|Henrique II de Orléans-Longueville|Príncipe|Henri II d'Orléans, Duke of Longueville
+Principado de Orange|1665|1671|Guilherme III|Príncipe|Principality of Orange
+Principado de Orange|1678|1681|Guilherme III|Príncipe|Principality of Orange
+Principado de Schwarzburg-Rudolstadt|1660|1682|Alberto Antônio|Conde|Albert Anton, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Sondershausen|1660|1665|Antônio Günther I|Conde|Anton Günther I, Count of Schwarzburg-Sondershausen
+Principado-Bispado de Bamberg|1660|1671|Filipe Valentim Voit de Rieneck|Príncipe-bispo|Philipp Valentin Voit von Rieneck
+Principado-Bispado de Bamberg|1672|1682|Pedro Filipe de Dernbach|Príncipe-bispo|Peter Philipp von Dernbach
+Principado-Bispado de Estrasburgo|1660|1661|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Estrasburgo|1663|1681|Francisco Egon de Fürstenberg|Príncipe-bispo|Franz Egon of Fürstenberg
+Principado-Bispado de Estrasburgo|1682|1682|Guilherme Egon de Fürstenberg|Príncipe-bispo|Wilhelm Egon von Fürstenberg
+Principado-Bispado de Münster|1660|1677|Cristóvão Bernardo de Galen|Príncipe-bispo|Christoph Bernhard von Galen
+Principado-Bispado de Münster|1678|1682|Fernando de Fürstenberg|Príncipe-bispo|Ferdinand of Fürstenberg (1626–1683)
+Principado-Bispado de Paderborn|1660|1660|Teodoro Adolfo von der Recke|Príncipe-bispo|Prince-Bishopric of Paderborn
+Principado-Bispado de Paderborn|1661|1682|Fernando de Fürstenberg|Príncipe-bispo|Ferdinand of Fürstenberg (1626–1683)
+Principado-Bispado de Passau|1660|1661|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Passau|1664|1672|Venceslau de Thun|Príncipe-bispo|Wenzeslaus von Thun
+Principado-Bispado de Passau|1673|1682|Sebastian von Pötting|Príncipe-bispo|Prince-Bishopric of Passau
+Principado-Bispado de Worms|1663|1672|João Filipe de Schönborn|Príncipe-bispo|Johann Philipp von Schönborn
+Principado-Bispado de Worms|1673|1674|Lotário Frederico de Metternich-Burscheid|Príncipe-bispo|Lothar Friedrich von Metternich-Burscheid
+Principado-Bispado de Worms|1675|1677|Damião Hartard von der Leyen|Príncipe-bispo|Damian Hartard von der Leyen
+Principado-Bispado de Würzburg|1660|1672|João Filipe de Schönborn|Príncipe-bispo|Johann Philipp von Schönborn
+Principado-Bispado de Würzburg|1673|1674|João Hartmann de Rosenbach|Príncipe-bispo|Johann Hartmann von Rosenbach
+Principado-Bispado de Würzburg|1675|1682|Pedro Filipe de Dernbach|Príncipe-bispo|Peter Philipp von Dernbach
+Quilombo dos Palmares|1670|1677|Ganga Zumba|Líder|Ganga Zumba
+Quilombo dos Palmares|1680|1682|Zumbi|Líder|Zumbi
+Reino Maratha|1660|1679|Shivaji|Chefe (rei desde junho de 1674)|Shivaji
+Reino Maratha|1680|1682|Sambhaji|Rei|Sambhaji
+Reino de Gorkha|1673|1682|Prithvipati Shah|Rei|Prithvipati Shah
+Reino de Keladi (Bednur)|1672|1682|Keladi Chennamma|Rainha|Keladi Chennamma
+Reino de Madurai (naiaques)|1662|1681|Chokkanatha Nayak|Rei|Chokkanatha Nayak
+Reino de Mutapa (vassalo de Portugal)|1663|1682|Mukombwe|Mwenemutapa|Mutapa Empire
+Reino de Thanjavur (naiaques)|1660|1672|Vijayaraghava Nayak|Rei|Vijaya Raghava Nayak
+Sultanato de Mataram|1660|1676|Amangkurat I|Susuhunan|Amangkurat I
+Sultanato de Mataram|1677|1682|Amangkurat II|Susuhunan|Amangkurat II of Mataram
+Tafilete (alauitas)|1660|1663|Muhammad ibn Sharif|Sultão|Muhammad ibn Sharif
+Tafilete (alauitas)|1664|1665|Mulai Rachid|Sultão|Al-Rashid of Morocco
+Três Feudatários (revolta contra a Qing)|1673|1677|Wu Sangui|Chefe da revolta (imperador em 1678)|Wu Sangui
+Três Feudatários (revolta contra a Qing)|1678|1680|Wu Shifan|Imperador da dinastia Zhou|Wu Shifan
+Zauia de Dila|1660|1667|Muhammad al-Hajj ad-Dila'i|Chefe da zauia|Zawiya Dila'iya
+Đại Việt (dinastia Lê, senhores Trịnh)|1660|1681|Trịnh Tạc|Senhor (governante de fato)|Trịnh Tạc
+Đại Việt (dinastia Lê, senhores Trịnh)|1682|1682|Trịnh Căn|Senhor (governante de fato)|Trịnh Căn

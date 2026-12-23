@@ -72,7 +72,7 @@ Cada bloco é uma entrega **própria**: traçado novo, varredura contra as fonte
 - 3.6: 1750–1799, em três partes: 3.6a 1789–1799 (Revolução Francesa e fim da Polônia), 3.6b 1763–1788 (independência dos Estados Unidos, partilha da Polônia, Índia) e 3.6c 1750–1762 (Guerra dos Sete Anos)
 - 3.7: 1700–1749, em três partes: 3.7a 1733–1749 (sucessões da Polônia e da Áustria, Nader Xá), 3.7b 1715–1732 (fim da Grande Guerra do Norte, queda dos safávidas, Decão) e 3.7c 1700–1714 (Sucessão Espanhola e Grande Guerra do Norte)
 - 3.8: 1650–1699, em três partes: 3.8a 1683–1699 (guerra da Santa Liga, Nove Anos, conquista mogol do Decão), 3.8b 1660–1682 (guerras de Luís XIV, Três Feudatários, Creta e Podólia) e 3.8c 1650–1659 (Dilúvio polonês, Commonwealth, conquista Qing do sul da China)
-- 3.9: 1600–1649
+- 3.9: 1600–1649, em três partes: 3.9a 1635–1649 (fim da Guerra dos Trinta Anos, Portugal e Catalunha, queda dos Ming, Khmelnytsky), 3.9b 1618–1634 (revolta da Boêmia, Palatinado, intervenção sueca, Bagdá safávida) e 3.9c 1600–1617 (Tempo das Dificuldades, começo das companhias das Índias, unificação da Manchúria)
 - 3.10: 1550–1599
 - 3.11: 1500–1549
 

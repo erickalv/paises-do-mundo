@@ -64,6 +64,10 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1683–1699 | CC BY 4.0 | ok (23/dez); só as usadas, em `tools/formato2/bloco1683/gaz/` |
 | Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes43.py` e `africa43.py`), bloco 1683–1699 | CC BY 4.0 | ok (23/dez) |
 | Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1683–1699 | fatos; textos não copiados | ok (23/dez) |
+| OpenHistoricalMap, 336 relações | Fronteiras do bloco 1660–1682 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (23/dez); lista em `docs/bloco1660/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1660–1682 | CC BY 4.0 | ok (23/dez); só as usadas, em `tools/formato2/bloco1660/gaz/` |
+| Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes44.py` e `africa44.py`), bloco 1660–1682 | CC BY 4.0 | ok (23/dez) |
+| Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1660–1682 | fatos; textos não copiados | ok (23/dez) |
 | Cliopatria | Três Distritos (China, 1946–1948) | CC BY 4.0 | ok (22/dez) |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
 | REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |
