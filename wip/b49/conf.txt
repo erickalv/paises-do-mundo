@@ -1,2 +1,2 @@
-faltam [('Império do Mali', 1575, 1599)]
-sobram ['Principado de Grubenhagen', 'Cambrai (Francisco de Anjou e Balagny)']
+faltam []
+sobram ['Reinos e chefias do arquipélago malaio', 'Sultanatos de Ternate e Tidore e seus tributários']

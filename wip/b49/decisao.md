@@ -64,3 +64,8 @@ Primeira parte do bloco 3.10 (1550–1599). Aqui cabem a revolta dos Países Bai
 - **Iêmen**: depois da trégua de 1570, os filhos de al-Mutahhar ficaram com as fortalezas do norte até a conquista de Hasan Paxá; ficam separadas até 1584.
 - **Várpalota** húngara até a queda de outubro de 1593.
 - **Estepe ao sul do Oka**: o OpenHistoricalMap já dá a estepe à Rússia desde 1556, mas os fortes são posteriores (Samara e Voronezh 1586, Saratov cerca de 1590, Yelets 1591, Belgorod e Kursk 1596). Sem outra linha publicada, fica a do OpenHistoricalMap; é uma linha incerta.
+
+## Correções que valem também nos anos já publicados
+- **Índias Orientais Holandesas** só onde a Companhia mandava: Amboina desde 1605, o forte de Ternate desde 1607, Banda desde 1621, Manado desde 1658. O norte de Celebes, Halmahera, Ceram e Buru ficam com **Ternate e Tidore e seus tributários** até 1682 (Ternate vira vassala em 1683). Belitung (até 1811) e Kuantan (até 1899) ficam com os reinos do arquipélago.
+- Nomes que apareciam cedo demais agora mudam com o ano: Timor Português (1702), emirado de Bani Khalid (1669), Reino de Lombok (1740), xarifes de Abu Arish (só desde 1800, por falta de data mais antiga), rei de Beri (1600), azandes (1700), Lagos (1630), Daomé (1600), Bemba (1700), Lozi (1600), Taqali (1750), Denkyira (1600), Shaigiya (1690), sultanato de Darfur (1603), confederação dos betsimisarakas (1700), orlams (1780). Antes dessas datas vale um nome neutro ou o do reino que mandava ali. Onde o artigo só dá o século, ficou o começo do século.
+- **Artois, Cambrésis e Flandres do sul** são dos Países Baixos Espanhóis, com os limites de 1600.

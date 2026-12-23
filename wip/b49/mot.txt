@@ -173,7 +173,7 @@ Ducado da Baviera <- Monarquia de Habsburgo: 25 anos 1575-1599 max 2393
 Ducado da Baviera <- fora: 25 anos 1575-1599 max 79
 Ducado da Curlândia e Semigália <- República das Duas Nações: 25 anos 1575-1599 max 3555
 Ducado da Curlândia e Semigália <- fora: 7 anos 1575-1581 max 2980
-Ducado da Lorena <- fora: 25 anos 1575-1599 max 3333
+Ducado da Lorena <- fora: 25 anos 1575-1599 max 3253
 Ducado da Pomerânia-Stettin <- Eleitorado de Brandemburgo: 25 anos 1575-1599 max 16123
 Ducado da Pomerânia-Stettin <- República das Duas Nações: 25 anos 1575-1599 max 2242
 Ducado da Pomerânia-Stettin <- fora: 25 anos 1575-1599 max 2795
@@ -439,9 +439,9 @@ Oto <- Povos indígenas: 25 anos 1575-1599 max 94
 Paiutes do norte <- Shoshones: 25 anos 1575-1599 max 1653
 Países Baixos Espanhóis <- Ducado da Lorena: 25 anos 1575-1599 max 483
 Países Baixos Espanhóis <- Eleitorado de Brandemburgo: 20 anos 1575-1596 max 76
-Países Baixos Espanhóis <- Reino da França: 9 anos 1576-1584 max 79
-Países Baixos Espanhóis <- República das Sete Províncias Unidas: 12 anos 1588-1599 max 15574
-Países Baixos Espanhóis <- fora: 25 anos 1575-1599 max 45770
+Países Baixos Espanhóis <- Reino da França: 9 anos 1576-1584 max 556
+Países Baixos Espanhóis <- República das Sete Províncias Unidas: 12 anos 1588-1599 max 15497
+Países Baixos Espanhóis <- fora: 25 anos 1575-1599 max 55949
 Pintupi <- Doolboong/Miriwoong: 25 anos 1575-1599 max 596
 Pintupi <- Povos aborígenes: 25 anos 1575-1599 max 3564
 Povos aborígenes <- Andegerebenha: 25 anos 1575-1599 max 1258
@@ -518,7 +518,7 @@ Povos indígenas do interior da América do Norte <- fora: 25 anos 1575-1599 max
 Povos sothos e tswanas <- Povos coissãs: 25 anos 1575-1599 max 324198
 Povos sothos e tswanas <- fora: 25 anos 1575-1599 max 115
 Povos tswanas e coranas <- Povos coissãs: 25 anos 1575-1599 max 127030
-Praças da Picardia (ocupação espanhola) <- Reino da França: 3 anos 1595-1597 max 392
+Praças da Picardia (ocupação espanhola) <- Reino da França: 2 anos 1596-1597 max 313
 Praças de Colônia (guarnição holandesa) <- fora: 2 anos 1585-1587 max 157
 Prebostado de Ellwangen <- Ducado da Baviera: 25 anos 1575-1599 max 976
 Principado da Abecásia <- fora: 25 anos 1575-1599 max 90
@@ -538,6 +538,9 @@ Principado de Calenberg-Göttingen <- Principado de Brunsvique-Wolfenbüttel: 9 
 Principado de Calenberg-Göttingen <- fora: 9 anos 1575-1583 max 5392
 Principado de Fürstenberg <- Ducado de Württemberg: 25 anos 1575-1599 max 911
 Principado de Fürstenberg <- fora: 25 anos 1575-1599 max 830
+Principado de Grubenhagen <- Eleitorado de Brandemburgo: 21 anos 1575-1595 max 77
+Principado de Grubenhagen <- Principado de Brunsvique-Wolfenbüttel: 12 anos 1584-1595 max 77
+Principado de Grubenhagen <- fora: 21 anos 1575-1595 max 230
 Principado de Hohenlohe <- Ducado da Baviera: 25 anos 1575-1599 max 404
 Principado de Hohenlohe <- Ducado de Württemberg: 25 anos 1575-1599 max 486
 Principado de Hohenlohe <- fora: 25 anos 1575-1599 max 81
@@ -644,8 +647,8 @@ Reino da Escócia <- Reino da Inglaterra: 25 anos 1575-1599 max 2390
 Reino da França <- Antiga Confederação Suíça: 25 anos 1575-1599 max 84
 Reino da França <- Ducado da Lorena: 25 anos 1575-1599 max 2844
 Reino da França <- Franco-Condado (Espanha): 25 anos 1575-1599 max 84
-Reino da França <- Países Baixos Espanhóis: 16 anos 1575-1599 max 11759
-Reino da França <- fora: 25 anos 1575-1599 max 13948
+Reino da França <- Países Baixos Espanhóis: 16 anos 1575-1599 max 1417
+Reino da França <- fora: 25 anos 1575-1599 max 3765
 Reino da Irlanda <- fora: 7 anos 1593-1599 max 81978
 Reino de Ayutthaya (Sião) <- fora: 7 anos 1584-1590 max 118
 Reino de Ayutthaya (vassalo da Birmânia) <- Lan Na (vassalo da Birmânia): 9 anos 1575-1583 max 237
