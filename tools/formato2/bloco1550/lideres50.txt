@@ -1,0 +1,58 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Reino da Hungria Oriental (vassalo otomano)|1550|1550|João Sigismundo Zápolya|Rei eleito|John Sigismund Zápolya
+Reino da Hungria Oriental (vassalo otomano)|1556|1569|João Sigismundo Zápolya|Rei eleito|John Sigismund Zápolya
+Livônia (Ordem Teutônica)|1551|1556|Heinrich von Galen|Mestre|Livonian Order
+Livônia (Ordem Teutônica)|1557|1558|Wilhelm von Fürstenberg|Mestre|Livonian Order
+Livônia (Ordem Teutônica)|1559|1560|Gotthard Kettler|Mestre|Gotthard Kettler
+Arcebispado de Riga|1550|1561|Guilherme de Brandemburgo|Arcebispo|Wilhelm von Brandenburg
+Ducado de Florença|1550|1568|Cosme I de Médici|Duque|Cosimo I de' Medici, Grand Duke of Tuscany
+Landgraviato de Hesse|1550|1566|Filipe I|Landgrave|Philip I, Landgrave of Hesse
+Margraviato de Brandemburgo-Küstrin|1550|1570|João|Margrave|John, Margrave of Brandenburg-Küstrin
+Margraviato de Brandemburgo-Kulmbach|1550|1553|Alberto Alcibíades|Margrave|Albert Alcibiades, Margrave of Brandenburg-Kulmbach
+Senhorio de Jever|1550|1574|Maria de Jever|Senhora|Maria of Jever
+Império Suri|1550|1553|Islam Shah Suri|Imperador|Islam Shah Suri
+Sultanato de Malwa|1555|1561|Baz Bahadur|Sultão|Baz Bahadur
+Sultanato de Bengala (dinastia Karrani)|1565|1571|Sulaiman Khan Karrani|Sultão|Sulaiman Khan Karrani
+Sultanato de Bengala (dinastia Karrani)|1572|1574|Daud Khan Karrani|Sultão|Daud Khan Karrani
+Reino de Orissa (Gajapati)|1560|1567|Mukunda Deva|Rei|Mukunda Deva
+Reino de Cabul (Mirza Muhammad Hakim)|1561|1574|Mirza Muhammad Hakim|Governante|Mirza Muhammad Hakim
+Reino Koch (Kamata)|1550|1574|Nara Narayan|Rei|Nara Narayan
+Reino de Sitawaka|1550|1574|Mayadunne|Rei|Mayadunne of Sitawaka
+Reino mon de Pegu (Smim Htaw)|1550|1551|Smim Htaw|Rei|Smim Htaw
+Sultanato de Pajang|1568|1574|Adiwijaya|Sultão|Joko Tingkir
+Imamato zaidita do Iêmen (al-Mutahhar)|1550|1571|al-Mutahhar|Imame|Al-Mutahhar
+França Antártica|1555|1558|Nicolas de Villegagnon|Governador|Nicolas Durand de Villegaignon
+Forte Caroline (França)|1564|1564|René de Laudonnière|Governador|René Goulaine de Laudonnière
+Reino Inca de Vilcabamba|1550|1559|Sayri Túpac|Inca|Sayri Túpac
+Reino Inca de Vilcabamba|1560|1570|Titu Cusi Yupanqui|Inca|Titu Cusi
+Reino Inca de Vilcabamba|1571|1571|Túpac Amaru|Inca|Túpac Amaru
+Reino da Livônia (Magnus, vassalo da Rússia)|1570|1574|Magnus|Rei|Magnus, Duke of Holstein
+Clã Ōuchi|1550|1550|Ōuchi Yoshitaka|Daimiô|Ōuchi Yoshitaka
+Clã Ōuchi|1552|1556|Ōuchi Yoshinaga|Daimiô|Ōuchi Yoshinaga
+Clã Amago|1550|1559|Amago Haruhisa|Daimiô|Amago Haruhisa
+Clã Amago|1560|1565|Amago Yoshihisa|Daimiô|Amago Yoshihisa
+Clã Imagawa|1550|1559|Imagawa Yoshimoto|Daimiô|Imagawa Yoshimoto
+Clã Imagawa|1560|1568|Imagawa Ujizane|Daimiô|Imagawa Ujizane
+Clã Saitō|1556|1560|Saitō Yoshitatsu|Daimiô|Saitō Yoshitatsu
+Clã Saitō|1561|1566|Saitō Tatsuoki|Daimiô|Saitō Tatsuoki
+Clã Asakura|1550|1572|Asakura Yoshikage|Daimiô|Asakura Yoshikage
+Clã Azai|1560|1572|Azai Nagamasa|Daimiô|Azai Nagamasa
+Clã Oda (Owari)|1552|1567|Oda Nobunaga|Daimiô|Oda Nobunaga
+Domínio de Oda Nobunaga|1568|1574|Oda Nobunaga|Daimiô|Oda Nobunaga
+Clã Nagao (Echigo)|1550|1560|Nagao Kagetora (Uesugi Kenshin)|Daimiô|Uesugi Kenshin
+Clã Uesugi|1561|1574|Uesugi Kenshin|Daimiô|Uesugi Kenshin
+Clã Takeda|1550|1572|Takeda Shingen|Daimiô|Takeda Shingen
+Clã Takeda|1573|1574|Takeda Katsuyori|Daimiô|Takeda Katsuyori
+Domínio de Tokugawa Ieyasu|1560|1574|Tokugawa Ieyasu|Daimiô|Tokugawa Ieyasu
+Clã Hōjō (Kantō)|1550|1570|Hōjō Ujiyasu|Daimiô|Hōjō Ujiyasu
+Clã Hōjō (Kantō)|1571|1574|Hōjō Ujimasa|Daimiô|Hōjō Ujimasa
+Clã Mōri|1554|1570|Mōri Motonari|Daimiô|Mōri Motonari
+Clã Mōri|1571|1574|Mōri Terumoto|Daimiô|Mōri Terumoto
+Clã Shimazu|1550|1565|Shimazu Takahisa|Daimiô|Shimazu Takahisa
+Clã Shimazu|1566|1574|Shimazu Yoshihisa|Daimiô|Shimazu Yoshihisa
+Clã Ōtomo|1550|1574|Ōtomo Sōrin|Daimiô|Ōtomo Sōrin
+Clã Ryūzōji|1550|1574|Ryūzōji Takanobu|Daimiô|Ryūzōji Takanobu
+Clã Chōsokabe|1563|1574|Chōsokabe Motochika|Daimiô|Chōsokabe Motochika
+Clã Miyoshi|1550|1563|Miyoshi Nagayoshi|Daimiô|Miyoshi Nagayoshi
+Reino de Kotte (aliado dos portugueses)|1551|1564|Dharmapala|Rei|Dharmapala of Kotte
+Sultanato de Demak|1550|1567|Arya Penangsang|Sultão|Arya Penangsang

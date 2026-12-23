@@ -1,0 +1,7 @@
+# região|nome|lon|lat|primeiro ano (31/dez)|último ano|raio em km|artigo da Wikipedia em inglês
+# América do Norte: postos no meio de terra indígena
+NA|Charlesfort|-80.68|32.31|1562|1562|20|Charlesfort-Santa Elena Site
+NA|Fort Caroline|-81.5|30.38|1564|1564|20|Fort Caroline
+NA|St. Augustine|-81.31|29.89|1565|1574|30|St. Augustine, Florida
+NA|Fort San Mateo|-81.5|30.38|1565|1567|20|Fort Caroline
+NA|Santa Elena|-80.68|32.31|1566|1574|25|Santa Elena (Spanish Florida)
