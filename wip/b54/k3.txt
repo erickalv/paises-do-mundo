@@ -1,0 +1,10 @@
+Sunni Ali|Timbuktu|Djenn
+Djenné|Songha
+Parakramabahu VI of Kotte|Jaffna
+Kingdom of Kandy|146|147|Senasam
+Gajapati Empire|Warangal|Udayagiri|Kondavidu|146[0-9]
+Bahmani Sultanate|Goa|Belgaum|Warangal
+Girnar|147|Begada
+Fes Portuguese|146
+Marinid Sultanate|1465|1471|1472
+Rasulid dynasty|145[0-9]

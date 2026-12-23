@@ -34,3 +34,7 @@ Samarcanda (timúridas)|1475|1493|Ahmad Mirza|sultão|Sultan Ahmed Mirza
 Hisar e Badakhshan (timúridas)|1475|1494|Mahmud Mirza|sultão|Sultan Mahmud Mirza
 Sultanato de Jaunpur (Sharqi)|1475|1493|Hussain Shah|sultão|Hussain Shah Sharqi
 Reino Malla (Yaksha Malla)|1475|1481|Yaksha Malla|rei|Yaksha Malla
+Landgraviato da Turíngia (Guilherme III)|1475|1481|Guilherme III|landgrave|William III, Landgrave of Thuringia
+Landgraviato de Hesse-Marburgo|1475|1482|Henrique III|landgrave|Henry III, Landgrave of Upper Hesse
+Landgraviato de Hesse-Marburgo|1483|1499|Guilherme III|landgrave|William III, Landgrave of Hesse
+Condado de Katzenelnbogen|1475|1478|Filipe I|conde|Philipp I, Count of Katzenelnbogen

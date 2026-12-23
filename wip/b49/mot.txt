@@ -49,7 +49,7 @@ Canato de Bukhara <- Canato de Khiva: 20 anos 1575-1599 max 1414
 Canato de Bukhara <- Império Mogol: 16 anos 1584-1599 max 115701
 Canato de Bukhara <- Pérsia: 10 anos 1588-1597 max 251217
 Canato de Bukhara <- fora: 25 anos 1575-1599 max 9298
-Canato de Kalat <- Império Mogol: 25 anos 1575-1599 max 282921
+Canato de Kalat <- Império Mogol: 25 anos 1575-1599 max 282699
 Canato de Kalat <- Pérsia: 20 anos 1575-1594 max 3972
 Canato de Kalat <- fora: 20 anos 1575-1594 max 278851
 Canato de Khiva <- Canato Cazaque: 20 anos 1575-1599 max 30180
@@ -323,7 +323,7 @@ Illinois (illiniwek) <- fora: 25 anos 1575-1599 max 2197
 Império Mogol <- Goa (Índia Portuguesa): 25 anos 1575-1599 max 955
 Império Mogol <- Pérsia: 20 anos 1575-1594 max 52100
 Império Mogol <- Reino Ahom (Assam): 25 anos 1575-1599 max 6582
-Império Mogol <- fora: 25 anos 1575-1599 max 1852885
+Império Mogol <- fora: 25 anos 1575-1599 max 1851888
 Império Otomano <- Abissínia: 25 anos 1575-1599 max 2749
 Império Otomano <- Atabegado de Samtskhe (Jaqeli): 3 anos 1575-1577 max 559
 Império Otomano <- Canato da Crimeia: 25 anos 1575-1599 max 16591
@@ -533,14 +533,14 @@ Principado de Anhalt <- Eleitorado de Brandemburgo: 25 anos 1575-1599 max 1601
 Principado de Anhalt <- fora: 25 anos 1575-1599 max 1300
 Principado de Brunsvique-Wolfenbüttel <- Eleitorado de Brandemburgo: 25 anos 1575-1599 max 2667
 Principado de Brunsvique-Wolfenbüttel <- fora: 25 anos 1575-1599 max 7832
-Principado de Calenberg-Göttingen <- Eleitorado de Brandemburgo: 9 anos 1575-1583 max 614
-Principado de Calenberg-Göttingen <- Principado de Brunsvique-Wolfenbüttel: 9 anos 1575-1583 max 922
-Principado de Calenberg-Göttingen <- fora: 9 anos 1575-1583 max 5392
+Principado de Calenberg-Göttingen <- Eleitorado de Brandemburgo: 9 anos 1575-1583 max 153
+Principado de Calenberg-Göttingen <- Principado de Brunsvique-Wolfenbüttel: 9 anos 1575-1583 max 615
+Principado de Calenberg-Göttingen <- fora: 9 anos 1575-1583 max 4855
 Principado de Fürstenberg <- Ducado de Württemberg: 25 anos 1575-1599 max 911
 Principado de Fürstenberg <- fora: 25 anos 1575-1599 max 830
-Principado de Grubenhagen <- Eleitorado de Brandemburgo: 21 anos 1575-1595 max 77
-Principado de Grubenhagen <- Principado de Brunsvique-Wolfenbüttel: 12 anos 1584-1595 max 77
-Principado de Grubenhagen <- fora: 21 anos 1575-1595 max 230
+Principado de Grubenhagen <- Eleitorado de Brandemburgo: 21 anos 1575-1595 max 538
+Principado de Grubenhagen <- Principado de Brunsvique-Wolfenbüttel: 21 anos 1575-1595 max 307
+Principado de Grubenhagen <- fora: 21 anos 1575-1595 max 613
 Principado de Hohenlohe <- Ducado da Baviera: 25 anos 1575-1599 max 404
 Principado de Hohenlohe <- Ducado de Württemberg: 25 anos 1575-1599 max 486
 Principado de Hohenlohe <- fora: 25 anos 1575-1599 max 81
@@ -697,7 +697,7 @@ Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Reino de Imereti: 3 anos 157
 Reinos de Kartli e Kakheti (vassalos otomanos) <- Império Otomano: 10 anos 1590-1599 max 15063
 Reinos de Kartli e Kakheti (vassalos otomanos) <- Reino de Imereti: 10 anos 1590-1599 max 640
 Reinos rajputes (vassalos do Império Mogol) <- Império Mogol: 25 anos 1575-1599 max 7144
-Reinos rajputes (vassalos do Império Mogol) <- fora: 25 anos 1575-1599 max 243233
+Reinos rajputes (vassalos do Império Mogol) <- fora: 25 anos 1575-1599 max 244230
 República das Duas Nações <- Canato da Crimeia: 25 anos 1575-1599 max 1078
 República das Duas Nações <- Czarado da Rússia: 25 anos 1575-1599 max 25547
 República das Duas Nações <- Ducado da Curlândia e Semigália: 25 anos 1575-1599 max 1704

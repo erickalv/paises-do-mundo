@@ -1,5 +1,7 @@
 reparte 1
 reparte 36
+fundo (78.1, 18.67) Sultanato de Golconda 1600 1686 0.88
+fundo (74.53, 20.55) Reino de Baglana 1600 1637 0.31
 engole (63.38, 45.98) [('c-czarado-da-russia', 'c-baixo-syr-darya-cazaques-e-caracalpaques')]
 engole (-55.19, -31.16) [('c-povos-indigenas', 'c-vice-reino-do-peru-espanha')]
 engole (-87.8, 41.71) []
@@ -14,4 +16,4 @@ fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca 
 fichas que continuam depois de 1599: 600
 linha solta em mais 124 formas
 religião estendida para trás em 96 territórios
-18922 formas 2883 entidades
+18932 formas 2884 entidades

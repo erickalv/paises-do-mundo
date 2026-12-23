@@ -47,6 +47,12 @@ corta(T,'AUT ITA SVN',unary_union([bola(12.77,46.83,.3),bola(13.57,45.95,.17)]),
 # --- Sacro Império: Württemberg condado até julho de 1495; a Saxônia inteira até a partilha de Leipzig (novembro de 1485)
 ren('1475-1494','Ducado de Württemberg','Condado de Württemberg'); 
 for n in tem('Eleitorado da Saxônia')+tem('Ducado da Saxônia'): ren('1475-1484',n,'Saxônia (Ernesto e Alberto, governo conjunto)')
+corta('1475-1481','DEU',adm('DEU','Thüringen'),'Landgraviato da Turíngia (Guilherme III)',['Saxônia (Ernesto e Alberto, governo conjunto)'])
+# Hesse dividida de 1458 a 1500: a parte de Marburg, com o condado de Katzenelnbogen herdado em 1479; Vaud com os suíços de outubro de 1475 a 1476
+HES=tem('Landgraviato de Hesse'); KZE=unary_union([bola(8.65,49.87,.2),bola(7.72,50.16,.12),bola(7.98,50.26,.12)])
+corta(T,'DEU',unary_union([bola(8.77,50.81,.33),bola(8.67,50.58,.22),bola(8.75,51.03,.2)]),'Landgraviato de Hesse-Marburgo',HES)
+corta('1475-1478','DEU',KZE,'Condado de Katzenelnbogen',HES+['Landgraviato de Hesse-Marburgo']); corta('1479-1499','DEU',KZE,'Landgraviato de Hesse-Marburgo',HES)
+corta('1475','CHE',adm('CHE','Vaud'),'Vaud (ocupação suíça)',tem('Ducado de Saboia'))
 # --- Escandinávia: Sten Sture regente até outubro de 1497
 ren('1475-1496','Suécia (União de Kalmar, sob João I)','Suécia (União de Kalmar; regentes Sture)')
 # --- Escócia: Berwick até agosto de 1482; o Senhorio das Ilhas até 1493
