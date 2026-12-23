@@ -6,13 +6,13 @@ from shapely.geometry import box,Point,Polygon,shape
 from shapely.ops import unary_union
 import shapely
 OIR,ZUN={'Oirates (dörbetes, torgutes, khoshut e zungares)'},{'Canato Zungar'}
-CAZ,QUI,TAS='Canato Cazaque','Quirguizes do norte (vale do Chu e Issyk-Kul)','Tasquente (cã Mahmud, mogóis)'; AKS='@80.26,41.17'
+UZB="Canato Uzbeque (Abu'l-Khayr)"; CAZ,QUI,TAS='Canato Cazaque','Quirguizes do norte (vale do Chu e Issyk-Kul)','Tasquente (cã Mahmud, mogóis)'; AKS='@80.26,41.17'
 MOG_=[(1300,1486,AKS),(1487,1502,TAS),(1503,1510,AKS)]   # Yunus Khan; o filho Mahmud, de Tasquente, até 1503; os mogóis perdem a região até 1510-1511
 FRI='Frísia (comunidades livres)'
 def provincias(*q):
     return unary_union([shape(f['geometry']).buffer(0) for f in json.load(open('/home/user/work/dl/admin1.geojson'))['features'] if (f['properties']['adm0_a3'],f['properties']['name']) in q])
 OSS,DAG='Ossétia (sociedades das montanhas)','Chechênia e Daguestão (povos e canatos independentes)'; RUS_={'Grão-Principado de Moscou','Czarado da Rússia','Império Russo','Astracã (Ivan Zarutsky)'}
-FIN='Marquesado de Finale (Del Carretto)'; SUE={'Suécia','Suécia (União de Kalmar; regentes Sture)','Suécia (União de Kalmar, sob Cristiano II)','Suécia (União de Kalmar, sob João I)'}
+ANS='Margraviato de Brandemburgo-Ansbach'; FIN='Marquesado de Finale (Del Carretto)'; SUE={'Suécia','Suécia (União de Kalmar; regentes Sture)','Suécia (União de Kalmar, sob Cristiano II)','Suécia (União de Kalmar, sob João I)','Suécia (União de Kalmar, sob Cristiano I)','Reino da Suécia (Carlos Knutsson)','Reino da Suécia (disputado)','Suécia (disputada; Guerra de Libertação Sueca)'}
 YED=Polygon([(30.1,46.3),(29.6,46.9),(29.0,47.2),(28.75,47.7),(28.6,48.25),(29.5,48.6),(31.5,48.5),(33.6,48.3),(33.5,47.2),(32.6,46.62),(32.3,46.3),(31.0,46.0)])   # do Dniester ao Dnieper
 ILI=Polygon([(79.8,44.95),(81.0,44.75),(82.0,44.6),(83.0,44.25),(84.0,43.9),(84.8,43.45),(84.4,43.0),(83.2,42.75),(82.0,42.45),(80.2,42.05),(79.8,42.4)])   # o vale do Ili pelas serras de Borohoro e Narat
 PIR=[(f,x,y) for f,t in (('n','-1.237,43.163;-1.032,43.328;-1.345,43.175;-1.18,43.28;-1.10,43.24;-1.255,43.43;-1.05,43.34;-1.2,43.36;-1.33,43.26'),
@@ -76,8 +76,8 @@ def regras(NE):
     # Batumi e Ajara: dos Gurieli até a ocupação otomana de 1547. Wikipedia: Batumi, Principality of Guria
     (provincias(('GEO','Ajaria')),{'Império Otomano'},[(1300,1546,'@42.0,41.93')]),
     # Samtskhe: Artvin e Ardanuç até 1551, Ardahan antes das guerras otomano-persas. Wikipedia: Ardanuç, Artvin, Ardahan, Samtskhe-Saatabago
-    (provincias(('TUR','Artvin')).difference(box(41,41.25,41.62,41.7)),{'Império Otomano','Pérsia','Confederação Aq Qoyunlu'},[(1300,1550,'@42.98,41.64')]),
-    (provincias(('TUR','Ardahan')),{'Pérsia','Confederação Aq Qoyunlu'},[(1300,1513,'@42.98,41.64')]),
+    (provincias(('TUR','Artvin')).difference(box(41,41.25,41.62,41.7)),{'Império Otomano','Pérsia','Confederação Aq Qoyunlu','Qara Qoyunlu (Ovelha Negra)'},[(1300,1550,'@42.98,41.64')]),
+    (provincias(('TUR','Ardahan')),{'Pérsia','Confederação Aq Qoyunlu','Qara Qoyunlu (Ovelha Negra)'},[(1300,1513,'@42.98,41.64')]),
     (box(42.3,41.0,44.3,42.2),{'Império Otomano'},[(1300,1577,'@42.98,41.64')]),
     # Kungur, Perm e o sul dos Urais: tribos bashkires até a união de 1557 (Stroganov na Kama em 1558, Kungur em 1648). A Grande Perm (Cherdyn) é de Moscou desde 1472. Wikipedia: Great Perm, Kungur, Perm, Bashkortostan
     (Polygon([(52.6,52.0),(52.6,55.7),(53.9,56.0),(54.0,58.5),(55.3,58.62),(56.3,58.45),(57.0,58.6),(58.2,58.35),(59.5,58.6),(60.2,57),(60.2,52),(56,51.4)]),RUS_,[(1300,1556,'Bashkíria (tribos bashkires)')]),
@@ -101,11 +101,36 @@ def regras(NE):
     (C.intersection(box(88,38,93.5,41.6)),OIR|ZUN,[(1300,1679,'@88.2,39.0')]),   # deserto de Lop: dos mogóis e de Yarkent
     (box(99,32.5,103,35.5),{'Yuan do Norte (mongóis do sul)'},[(1300,1633,'@97.4,37.4')]),   # Golog: com o Kokonor
     # Finale: marquesado dos Del Carretto até a ocupação espanhola (1602). Wikipedia: Marquisate of Finale
+    # Vaupés, Guaviare, Caquetá e Amazonas colombiano: a floresta só era do Peru no papel; nenhum povoado espanhol antes do Vice-Reino de Nova Granada (1717)
+    (provincias(('COL','Vaupés'),('COL','Guaviare'),('COL','Caquetá'),('COL','Guainía'),('COL','Amazonas')),{'Vice-Reino do Peru (Espanha)'},[(1542,1717,'Povos indígenas')]),
+    # Leste do Irã: o Quhistão e o Sistão com quem tinha Herat, o Baluchistão com quem tinha Kerman, até os Aq Qoyunlu (1469). Wikipedia: Kerman, Sistan, Qara Qoyunlu
+    (box(56,29.3,63.6,35),{'Confederação Aq Qoyunlu'},[(1400,1468,'@62.2,34.35')]),
+    (box(53,24.9,63.6,29.3),{'Confederação Aq Qoyunlu'},[(1400,1468,'@57.08,30.28')]),
+    (box(59,24.9,63.5,28.7),{'Império Timúrida (Abu Said)','Sultanato Timúrida de Herat'},[(1452,1468,'@57.08,30.28')]),
+    # Khotan e Yarkand: Mirza Abu Bakr só funda o seu reino em 1465. Wikipedia: Mirza Abu Bakr Dughlat
+    (box(73,33.5,87,42),{'Kashgar e Khotan (Mirza Abu Bakr Dughlat)'},[(1300,1464,'@76.0,39.47')]),
+    # Silésia: com a Boêmia até a guerra de Matias Corvino (1469); os Jagelões só desde 1471
+    (box(11.5,48,20.5,52.6),{'Reino da Boêmia (Jagelões)'},[(1300,1468,'@14.42,50.08')]),
+    # Java: a corte só está em Daha (Kediri) depois de 1478. Wikipedia: Majapahit
+    (box(104.5,-9.6,117,-5),{'Majapahit (Daha)','Majapahit'},[(1300,1477,'Império Majapahit')]),
+    # Ansbach e Kulmbach: juntos com Alberto Aquiles (1457-1486) e Frederico (1495-1515), à parte nos outros anos até 1557. Wikipedia: Principality of Bayreuth, Siegmund Margrave of Bayreuth
+    (box(8.5,48.5,12.8,50.8),{ANS+' (com Kulmbach)'},[(1300,1456,ANS),(1486,1494,ANS),(1515,1556,ANS)]),
+    (box(8.5,48.5,12.8,50.8),{'Margraviato de Brandemburgo-Kulmbach'},[(1457,1485,'@10.57,49.3'),(1495,1514,'@10.57,49.3')]),
+    # alto Kama e alto Vyatka: a Grande Perm até 1472 e a Terra de Vyatka até 1489, antes de Moscou. Wikipedia: Great Perm, Vyatka Land
+    (box(49,57,53,60.3),RUS_,[(1300,1488,'@49.66,58.6')]),
+    (box(53,58.3,60.6,61.2),RUS_,[(1300,1471,'Grande Perm')]),
+    # terra de Pskov: Opochka (1414) e a fronteira do sul, até Moscou anexar Pskov (1510). Wikipedia: Opochka, Pskov Republic
+    (box(27.9,56.1,29.0,57.15),{'República de Novgorod','Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
+    (box(27.2,57.6,27.95,58.0),{'Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
+    (box(29.5,56.85,30.8,57.4),{'Grão-Principado de Moscou'},[(1300,1477,'República de Novgorod')]),
+    # Argólida e Ática: em volta de Argos, a Moreia dos Paleólogos até 1460; a Ática, do ducado de Atenas até 1456. Wikipedia: Despotate of the Morea, Duchy of Athens
+    (box(22.4,37.2,23.35,37.96),{'Império Otomano'},[(1430,1459,'@22.4,37.5')]),
+    (box(23.55,37.6,24.1,38.2),{'Império Otomano'},[(1400,1455,'@23.32,38.32')]),
     (box(8.1,44.05,8.5,44.4),{'Coroa de Aragão','Espanha','Espanha (Coroas de Castela e Aragão)'},[(1300,1601,FIN)]),
     (Polygon([(15.6,37.8),(18.6,37.8),(18.6,43),(12.5,43),(12.5,39.6),(15.3,39.6),(15.3,38.9),(15.68,38.4),(15.61,38.2)]),{'Coroa de Aragão','Espanha','Espanha (Coroas de Castela e Aragão)'},[(1443,1502,'@14.25,40.85')]),   # lascas no reino de Nápoles
     (box(6.4,48.3,7.6,49.3),{'Reino da França'},[(1300,1660,'@6.18,48.69')]),(box(5.6,48.9,6.4,49.6),{'Reino da França'},[(1300,1551,'@6.18,49.12')]),
     (box(11.6,44.75,12.6,45.2),{'Estados Papais'},[(1300,1597,'@11.79,45.07')]),
-    (box(26.5,58.3,28,59.3),SUE,[(1300,1520,'@26.35,59.35')]),
+    (box(26.5,57.3,28.2,59.3),SUE,[(1300,1557,'@26.35,59.35')]),
     (box(31,-27.2,33,-25),{'Reino de Mutapa'},[(1300,1700,'@32.6,-27.2')]),
     (box(-113,43.5,-110,46),{'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)','Colônias inglesas da América do Norte'},[(1300,1700,'Shoshones')]),
     (box(7.3,50.5,8.1,51),{'Margraviato de Brandemburgo-Ansbach','Margraviato de Brandemburgo-Ansbach (com Kulmbach)'},[(1300,1740,'Condados de Sayn-Wittgenstein')]),
@@ -113,8 +138,17 @@ def regras(NE):
     # San Juan (Navajos) e Pampa: vice-reinos de papel
     (box(-109.8,35.6,-107,37.6),{'Vice-Reino da Nova Espanha (Espanha)','Nova Espanha (Espanha)'},[(1598,1820,'Navajos')]),
     (box(-61.6,-34.4,-59.2,-32.2),{'Vice-Reino do Peru (Espanha)'},[(1550,1572,'Diaguitas, omaguacas, huarpes e outros povos')]),   # Santa Fé é de 1573
+    # estepe cazaque: Horda de Ouro até 1427 e canato uzbeque de Abu'l-Khayr de 1428 até a morte dele (1468); em 1465-1467 o Canato Cazaque é só Talas e Chu. Wikipedia: Uzbek Khanate, Abu'l-Khayr Khan, Kazakh Khanate
+    (box(44,37,92,57).difference(TAL.buffer(.01)),{CAZ,'Baixo Syr Darya (cazaques e caracalpaques)'},[(1000,1427,'Horda de Ouro'),(1428,1467,UZB)]),
+    (box(44,40,64,57),{'Grande Horda Nogai'},[(1000,1439,'Horda de Ouro')]),   # a horda nogai só se separa por volta de 1440. Wikipedia: Nogai Horde
+    (box(58,52,80,62),{'Canato de Sibir',"Canato de Tiumen (Abu'l-Khayr)",'Canato de Tiumen (Hajji Muhammad)'},[(1000,1419,'Horda de Ouro')]),   # Wikipedia: Khanate of Sibir
+    # jurchéns Haixi (Hada, Hoifa, Ula e Yehe): só aparecem na fronteira Ming na década de 1520. Wikipedia: Haixi Jurchens
+    (box(121,40,131,48),{f'{n} (jurchéns)' for n in ('Hada','Hoifa','Ula','Yehe')},[(1000,1519,'Tribos jurchéns')]),
     ]
-FICHA={'Béarn (principado soberano)':('Principado','dos viscondes de Foix e depois dos Albret, reis de Navarra; soberano desde 1347 e unido à França em 1620','blank','Béarn','Cristianismo católico'),
+FICHA={UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e se desfez depois da morte dele, em 1468",'blank','Uzbek Khanate','Islã sunita'),
+'Império Majapahit':('Império','hindu-budista do leste de Java, em declínio no século XV','blank','Majapahit','Hinduísmo'),
+'Caiapós do sul (panarás)':('Povos indígenas','','blank','Panará','Religiões tradicionais'),
+'Béarn (principado soberano)':('Principado','dos viscondes de Foix e depois dos Albret, reis de Navarra; soberano desde 1347 e unido à França em 1620','blank','Béarn','Cristianismo católico'),
     'Reino de Navarra (Baixa Navarra)':('Reino','a parte ao norte dos Pirineus que ficou com os Albret depois da conquista espanhola, unida à França em 1620','navarra','Lower Navarre','Cristianismo católico'),
     'Reino de Navarra':('Reino','dos dois lados dos Pirineus até a conquista espanhola de 1512','navarra','Kingdom of Navarre','Cristianismo católico'),
     FIN:('Marquesado','dos Del Carretto, feudo do Sacro Império','blank','Marquisate of Finale','Cristianismo católico'),
@@ -157,11 +191,11 @@ def remenda(B,E,_p,cria,NE,a,b):
             else: k=cria(novo); c|={x for f in B if f['e']==k for x in (f['y0'],f['y1']+1) if y0<x<=y1}
             c=sorted(c)
             for m,n in zip(c,c[1:]):
-                n-=1; e=D[m] if novo[0]=='@' else cria(novo); assert e,('sem dono',novo,m); G=[]
+                n-=1; zz=0; e=D[m] if novo[0]=='@' else cria(novo); assert e,('sem dono',novo,m); G=[]
                 for f in [f for f in B if f['e'][:2]=='c-' and f['e']!=e and f['y0']<=m<=f['y1'] and nome(f['e'],m) in de and toca(f)]:
                     q=lembra(('q',i_),(f['g'],),lambda: limpa(ok(f['g']).intersection(area)))
                     if q.area<1e-4: continue
-                    parte(f,m,n); G.append(q); f['g']=lembra(('d',i_),(f['g'],),lambda: limpa(ok(f['g']).difference(area)))
+                    parte(f,m,n); G.append(q); zz=max(zz,int(bool(f['z']))); f['g']=lembra(('d',i_),(f['g'],),lambda: limpa(ok(f['g']).difference(area)))
                 if not G: continue
                 G=lembra('G',tuple(G),lambda: unary_union([q.buffer(.002) for q in G])); T=[f for f in B if f['e']==e and f['y0']<=n and f['y1']>=m]; T=[f for f in T if not f['z']] or T; falta=set(range(m,n+1))
                 for f in T:
@@ -170,7 +204,7 @@ def remenda(B,E,_p,cria,NE,a,b):
                 while falta:
                     i=min(falta); j=i
                     while j+1 in falta: j+=1
-                    B.append(dict(y0=i,y1=j,c=0,z=0,e=e,g=_p(G),f='remenda.py (fontes ao lado de cada regra)')); falta-=set(range(i,j+1))
+                    B.append(dict(y0=i,y1=j,c=0,z=zz,e=e,g=_p(G),f='remenda.py (fontes ao lado de cada regra)')); falta-=set(range(i,j+1))
                 anos.setdefault(e,set()).update(range(m,n+1)); print('remenda',m,n,'/'.join(sorted(de))[:40],'->',nome(e,m),round(G.area,2))
     B[:]=[f for f in B if not f['g'].is_empty]
     return anos
