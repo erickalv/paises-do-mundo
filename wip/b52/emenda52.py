@@ -176,9 +176,13 @@ def forma_(n,ult,t):
 # ---- Ehrenbreitstein só teve guarnição francesa de 1632 a 1637 (Wikipedia: Ehrenbreitstein Fortress); antes era do eleitorado de Tréveris
 def _une(de,para,y0_,y1_,g_=None):
     """o chão de `de` (ou g_) passa a `para` nos anos y0_-y1_"""
-    k_={n:k for k,n in NM.items()}[para]
-    for f in ([f for f in list(F3) if NM[f['e']]==de] if g_ is None else [dict(y0=y0_,y1=y1_,g=g_)]):
-        if g_ is None: F3.remove(f)
+    k_={n:k for k,n in NM.items()}.get(para)   # para=None: fica o mapa atual do app
+    for f in ([f for f in list(F3) if NM[f['e']]==de and f['y0']<=y1_ and f['y1']>=y0_] if g_ is None else [dict(y0=y0_,y1=y1_,g=g_)]):
+        if g_ is None:
+            F3.remove(f)
+            for a_,b_ in ((f['y0'],y0_-1),(y1_+1,f['y1'])):
+                if a_<=b_: F3.append(dict(f,y0=a_,y1=b_))
+            f=dict(f,y0=max(f['y0'],y0_),y1=min(f['y1'],y1_))
         for t in [h for h in F3 if h['e']==k_ and h['y0']<=f['y1'] and h['y1']>=f['y0'] and (g_ is None or h['g'].distance(g_)<.05)]:
             y0,y1=max(t['y0'],f['y0']),min(t['y1'],f['y1'])
             for a_,b_ in ((t['y0'],y0-1),(y1+1,t['y1'])):
@@ -186,7 +190,13 @@ def _une(de,para,y0_,y1_,g_=None):
             t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
 _une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
 # ==== acertos só deste bloco
-for _n,_u,_v,_t in (('Sultanato de Bagirmi',1521,'Chefias do Chari (antes do Bagirmi)','Chefias'),('Dar Shaigiya (sob os Funjes)',1503,'Dongola (senhores locais)','Senhorios'),('República das Três Ligas (Grisões)',1523,'Três Ligas (Grisões)','Confederação'),): antes(_n,_u,_v,_t)
+ESTEPE_ATE=1670   # corrige também os blocos já publicados
+for _n,_u,_v,_t in (('Sultanato de Bagirmi',1521,'Chefias do Chari (antes do Bagirmi)','Chefias'),('Dar Shaigiya (sob os Funjes)',1503,'Dongola (senhores locais)','Senhorios'),('República das Três Ligas (Grisões)',1523,'Três Ligas (Grisões)','Confederação'),
+  ('Curaçao, Aruba e Bonaire (Espanha)',1526,'Curaçao, Aruba e Bonaire (caquetíos)','Povos indígenas'),('República de Mulhouse (associada à Confederação Suíça)',1514,'Cidade Livre Imperial de Mulhouse','Cidade livre imperial'),
+  ('Ternate (forte português)',1521,'Sultanato de Ternate','Sultanato'),('Reinos do leste de Timor e Flores (missões portuguesas)',1555,'Reinos do leste de Timor e Flores','Reinos'),('Sultanato de Banten',1551,'Chefias do Lampung','Chefias'),
+  ('Reino de Uidá',1579,'Chefias huedás (Savi)','Chefias'),('Eko (Lagos, sob o Benim)',1549,'Eko (aworis)','Chefia'),('Reino de Makwanpur (Sen)',1552,'Reino dos Sen (Palpa e Makwanpur)','Reino'),('Estados Karenni',1799,'Povos karens (Kayah)','Chefias')): antes(_n,_u,_v,_t)
+_une('Cuba (Espanha)',None,A,1510)   # Guantánamo: a conquista só começa em 1511
+for _n,_u,_v in (('Egito (eialete otomano)',1516,'Sultanato Mameluco'),('Príncipe-Bispado de Montenegro',1515,'Império Otomano')): _une(_n,_v,A,_u)
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):
@@ -236,7 +246,7 @@ def fundo(pt,a,b,r=.6):
 engole((63.38,45.98),(62.7,46.0),A,B1)          # Baikonur é arrendada à Rússia desde 1994: a linha de hoje tinha entrado no mapa antigo
 engole((-55.19,-31.16),(-55.6,-31.35),A,B1)     # fronteira do Brasil com o Uruguai
 engole((-87.8,41.71),(-87.86,41.12),A,B1)       # Chicago: terra dos potawatomis até o forte Dearborn (1803)
-engole((68.72,39.99),(68.72,39.6),A,B1); engole((69.29,40.46),(69.29,40.7),A,B1)
+for _p1,_p2 in (((68.72,39.99),(68.72,39.6)),((69.29,40.46),(69.29,40.7))): engole(_p1,_p2,A,B1,maxg=.6)   # só lascas: o cã Mahmud tinha Tasquente até 1503
 engole((105.56,14.71),(105.2,14.9),A,B1); engole((105.54,15.36),(105.0,15.3),A,B1)
 engole((98.09,33.72),(97.0,33.0),A,B1)     # vão na linha do canato Khoshut
 engole((19.23,42.85),(19.6,43.1),A,B1)   # de 1796 em diante (Martinići e Krusi) a área já é do Montenegro
@@ -277,6 +287,7 @@ for l in open('lideres52.txt'):
     n,a,b,q,c,art=l.rstrip('\n').split('|')
     for k,v in(('l',q),('c',c),('lp','|en:'+art)): L.setdefault(n,{}).setdefault(k,[]).append([int(a),int(b),v])
 for n,d in L.items():
+    if n not in por: print('LÍDER SEM TERRITÓRIO',n); continue   # igual ao mapa atual ou nome errado
     for k,v in d.items(): por[n][k]=cola(v,por[n].get(k))
 rel={}
 for a in ('/home/user/b38/religiao38.txt','/home/user/b39/religiao39.txt','/home/user/b40/religiao40.txt','/home/user/b41/religiao41.txt','/home/user/b42/religiao42.txt','/home/user/b43/religiao43.txt','/home/user/b44/religiao44.txt','/home/user/b45/religiao45.txt','/home/user/b46/religiao46.txt','/home/user/b47/religiao47.txt','/home/user/b48/religiao48.txt','/home/user/b49/religiao49.txt','/home/user/b50/religiao50.txt',B33+'religiao51.txt','religiao52.txt'):   # a do bloco seguinte vale também para os nomes que já existiam
@@ -284,14 +295,37 @@ for a in ('/home/user/b38/religiao38.txt','/home/user/b39/religiao39.txt','/home
         if l[0]=='#': continue
         r,N=l.rstrip('\n').split('|')
         for n in re.split(r';(?! )',N):
-            assert n in por or a[0]=='/',n
+            n in por or a[0]=='/' or print('RELIGIÃO SEM TERRITÓRIO',n)
             if n in por: rel[n]=r
 for n,r in rel.items(): por[n]['r']=cola([[A,max(B1,por[n]['t'][-1][1]) if not por[n].get('r') else B1,r]],por[n].get('r'))
 print('sem forma de Estado',sorted(semt)); vivos={f['e'] for f in B}; assert vivos<=set(E); E={k:v for k,v in E.items() if k in vivos}
 print('fichas do bloco seguinte:',antigos); print('fichas que continuam depois de 1524:',len([n for n in usados if n in de31]))
+# ---- a estepe ao sul de Moscou (estepe.py, comum a todos os blocos): a terra que Moscou ainda não tinha sai dela
+import sys; sys.path.insert(0,'/home/user'); import estepe as _es
+def _cria(n):
+    e=de31.get(n) or next((k for k,v in E.items() if k[:2]=='c-' and v['nomes'][-1][2]==n),None) or 'c-'+re.sub('[^a-z]+','-',unicodedata.normalize('NFD',n).encode('ascii','ignore').decode().lower())
+    if e not in E:
+        t,sit,b,art={_es.DON:('Governo cossaco','cossacos independentes; juraram lealdade ao czar em 1671','blank','Don Cossacks'),_es.CAM:('Terra sem governo','estepe quase vazia, percorrida por nogais, tártaros e cossacos','blank','Wild Fields'),
+          _es.NOG:('Confederação tribal','clãs nogais do Volga ao Emba','blank','Nogai Horde')}[n]
+        E[e]=dict(nomes=[[-9999,9999,n]],sit=sit,fontes=['Wikipedia: '+art],band=[],t=[],forma=None)
+    return e
+_an=_es.estepe(B,E,_p,_cria,A,globals().get('ESTEPE_ATE',B1))
+for n,Y in _an.items():
+    v=E[_cria(n)]
+    for k_,x_ in (('t',{_es.CAM:'Terra sem governo',_es.DON:'Governo cossaco'}.get(n)),('band',None),('dono',None),('r',{_es.DON:'Cristianismo ortodoxo',_es.NOG:'Islã sunita'}.get(n))):
+        if k_ not in v and x_ is None: continue
+        d={y:q[2] for q in v.get(k_) or [] for y in range(q[0],q[1]+1)}
+        if not d and x_ is None:
+            if k_=='dono': continue
+            x_='blank'
+        for y in Y: d.setdefault(y,x_ if x_ is not None else d[min(d,key=lambda z:abs(z-y))])
+        if k_=='t' and n==_es.CAM: d={y:x_ for y in d}
+        v[k_]=junta(d)
+    if n==_es.CAM and not v['sit']: v['sit']='estepe quase vazia, percorrida por nogais, tártaros e cossacos'; v.pop('dono',None); v['fontes']=['Wikipedia: Wild Fields']
+    print('estepe',n,min(Y),max(Y))
 # ---- terras sem limite combinado (desertos, tribos, povos, emirados): linha solta até 1918; finaliza.py mantém firme o trecho que segue uma fronteira conhecida
 SOLTAS=re.compile(r"^(Povos |Tribos |Clãs |Chefaturas |Tuaregues|Tuat|Emirados? (de Adrar|mouros|de Négede|de Jabal|de Asir)|Imamato do Iêmen|Sultanatos? (do Sul da Arábia|de Ili|dos Majeerteen|de Hobyo|de Sulu)|Estados (da Trégua|Shan|Karenni)|Karategin|Shughnan|Pamir|Cafiristão|Áreas tribais|Kuwait|Jarais|Sacalavas|Maguindanao|Reino Pondo|Xhosas|Puelmapu|Wallmapu|Gran Chaco|Mashco|Yaminawa|Yine|Chan Santa|Contestado|Rio de Oro|Comancheria|Quirguizes|Canatos uzbeques|Principado de Candaar|Kharan|Imamato do Cáucaso|Tihama|Cabília|Emirado de Abd|Fezzan|Namas|Transorânia|Faixa do Nueces|Hereros|Reinos|Reino dos makololos|Zhuz|Baixo Syr|Médio Syr|Canato de (Kokand|Khiva)|Emirado de Bukhara|Circássia|Império Sikh|Ilhas Andamão)")
-SOLTAS2=re.compile(r"^(Al-Hasa|Assam|Betsimi|Chechênia|Horda de Bukey|Muang Phuan|Colúmbia|Território do Noroeste \(postos|Nova Caledônia|Reino (Ahom|de (Cachar|Jaintia|Siquim|Vientiane|Manipur|Lombok|Ladakh)|Merina|Zulu|Basoto|Mosquito|Tonga)|Manipur|Império Durrani|Emirado de (Diriyah|Herat)|Négede|Ha'il|Afeganistão|Sudão Egípcio|Sultanato Funje|Suazilândia|Xeicados|Baltistão|Canatos? cazaq|Sultanato de Banjar|Cáucaso do Norte|Transvaal|Império de Oió|Reinos rajputes|Amirados do Sind)")   # só até 1799
+SOLTAS2=re.compile(r"^(Campos Selvagens|Cossacos do Don|Grande Horda|Al-Hasa|Assam|Betsimi|Chechênia|Horda de Bukey|Muang Phuan|Colúmbia|Território do Noroeste \(postos|Nova Caledônia|Reino (Ahom|de (Cachar|Jaintia|Siquim|Vientiane|Manipur|Lombok|Ladakh)|Merina|Zulu|Basoto|Mosquito|Tonga)|Manipur|Império Durrani|Emirado de (Diriyah|Herat)|Négede|Ha'il|Afeganistão|Sudão Egípcio|Sultanato Funje|Suazilândia|Xeicados|Baltistão|Canatos? cazaq|Sultanato de Banjar|Cáucaso do Norte|Transvaal|Império de Oió|Reinos rajputes|Amirados do Sind)")   # só até 1799
 IND={e for e,v in E.items() if any(x[2]=='Povos indígenas' for x in v.get('t',[]))}   # terras de povos indígenas: nunca tiveram linha combinada
 for f in B:
     if f['c']==2 and f['e'][:2]=='c-' and (f['y0']<=1918 and f['e'] in IND or f['y1']<=B1 and SOLTAS2.match(E[f['e']]['nomes'][-1][2])): f['c']=0

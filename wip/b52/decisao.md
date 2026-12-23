@@ -26,6 +26,18 @@ Segunda parte do bloco 3.11 (1500–1549), com as guerras da Itália, a queda do
 - **Rússia:** Pskov até 1509, Riazã até 1520, Smolensk lituana até 1513. Bryansk, Starodub e Chernigov russas desde 1500 (a trégua é de 1503).
 - **Hungria:** Belgrado até 1520, Knin até 1521. **Rodes** até 1521.
 
+## Estepe ao sul de Moscou (corrige também 1525–1670)
+- O mapa atual do app e o OpenHistoricalMap davam a Moscou toda a estepe até o Cáucaso e o rio Ural. A Cliopatria (1530, 1565, 1590 e 1620) e as datas dos fortes na Wikipedia mostram outra coisa. Vale a versão mais conservadora: só é russo o que já tinha forte russo.
+- **Margem direita do Volga até o Don e o Donets:** Campos Selvagens (sem governo). O limite russo avança em 1586 (Voronezh, Livny), 1596 (Belgorod), 1636 (Tambov, linha de Belgorod) e 1654 (Carcóvia).
+- **Volga:** a margem direita é russa desde 1556, com a tomada de Astracã, numa faixa estreita. A margem esquerda é dos nogais até 1585 (Samara) e, mais ao sul, até 1594.
+- **Cossacos do Don** à parte de 1570 (carta de Ivã IV) a 1670; o juramento ao czar é de 1671. A área é aproximada, pela Cliopatria.
+- **Chuvaches e maris** com o Canato de Cazã até 1550 e 1551.
+- Tudo com linha solta. Falta a estepe entre o Manych e o Kuma depois de 1629, que ficou como estava, e as terras calmucas a leste do Volga.
+
+## Nomes revistos nos anos seguintes
+- Vários nomes de 1525 em diante recuaram para o nome da época: Ternate (sultanato até 1521), Curaçao (caquetíos até 1526), Lagos (Eko dos aworis até 1549), Uidá (Savi até 1579), Mulhouse (cidade livre até 1514), Makwanpur (Sen de Palpa até 1552) e outros da mesma lista em `emenda52.py`.
+- **Tasquente:** dos cãs mogóis até 1502 e da casa de Shaybani depois. Foi apanágio próprio de Suyunchkhoja, morto em 1525; como o canato era um só, aparece com nome próprio só depois dele.
+
 ## Oriente Médio e Ásia Central
 - **Aq Qoyunlu** no Azerbaijão em 1500, no oeste do Irã até 1502, em Yazd e Kerman até 1503 e no Iraque até 1507. **Herat** timúrida até 1506, uzbeque de 1507 a 1509.
 - **Anatólia oriental:** safávida até 1513 (Erzincan e Erzurum), 1514 (Diyarbakır), 1515 (Mardin e Harput) e 1516 (Urfa). **Dulkadir** até 1521; **Ramadan** até 1515, com os mamelucos.

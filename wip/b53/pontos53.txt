@@ -174,7 +174,7 @@ india|IN,PK,NP,BD|sq|1475-1493|Gaya@24.8,85.0;Patna@25.59,85.14;Sasaram@24.95,84
 india|IN,PK,NP,BD|ld|1494-1499|Gaya@24.8,85.0;Patna@25.59,85.14;Sasaram@24.95,84.01;Chapra@25.78,84.75
 india|IN,PK,NP,BD|tm_|1475-1499|Gwalior@26.22,78.18;Bhind@26.56,78.79;Morena@26.5,78.0
 india|IN,PK,NP,BD|lg|1475-1499|Multan@30.2,71.47;Khanewal@30.3,71.93;Muzaffargarh@30.07,71.19;Shujabad@29.88,71.3;Leiah@30.96,70.94;Dera Ghazi Khan@30.05,70.64
-india|IN,PK,NP,BD|mw_|1475-1499|Indore@22.72,75.86;Ujjain@23.18,75.78;Bhopal@23.26,77.41;Hoshangabad@22.75,77.73;Dhar@22.6,75.3;Ratlam@23.33,75.04;Guna@24.65,77.32;Mandsaur@24.07,75.07;Rajgarh@24.01,76.73;Vidisha@23.53,77.81;Shivpuri@25.42,77.66
+india|IN,PK,NP,BD|mw_|1475-1499|Indore@22.72,75.86;Ujjain@23.18,75.78;Bhopal@23.26,77.41;Hoshangabad@22.75,77.73;Dhar@22.6,75.3;Ratlam@23.33,75.04;Guna@24.65,77.32;Mandsaur@24.07,75.07;Rajgarh@24.01,76.73;Vidisha@23.53,77.81;Shivpuri@25.42,77.66;Chanderi@24.71,78.14
 india|IN,PK,NP,BD|rj|1475-1499|Alwar@27.55,76.63;Dausa@26.89,76.34;Karauli@26.5,77.02;Dholpur Oeste@26.65,77.5
 india|IN,PK,NP,BD|hs|1475-1499|Bhagalpur@25.24,86.98;Deoghar@24.49,86.7;Purnia@25.78,87.47;Murshidabad@24.18,88.27;Rajshahi@24.37,88.6;Comilla@23.46,91.18;Dinajpur@25.63,88.64;Krishnanagar@23.4,88.5;Malda@25.0,88.14;Birbhum@23.9,87.53;Bogra@24.85,89.37;Midnapore@22.42,87.32;Burdwan@23.23,87.86;Bankura@23.23,87.07;Diamond Harbour@22.2,88.2;Calcutta@22.57,88.36;Dhaka@23.71,90.41;Pabna@24.0,89.24;Faridpur@23.6,89.84;Sylhet@24.9,91.87;Khulna@22.82,89.55;Barisal@22.7,90.37;Mymensingh@24.75,90.4;Jessore@23.17,89.21;Noakhali@22.82,91.1;Chittagong@22.34,91.83;Cox's Bazar@21.43,92.0
 india|IN,PK,NP,BD|khe|1475-1497|Rangpur@25.75,89.25;Cooch Behar@26.32,89.45;Dinhata@26.13,89.47;Tufanganj@26.32,89.67

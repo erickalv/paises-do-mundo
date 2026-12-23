@@ -1,2 +1,2 @@
 faltam []
-sobram ['Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Império Jolof']
+sobram ['Império Jolof']

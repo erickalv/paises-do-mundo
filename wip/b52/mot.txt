@@ -779,7 +779,10 @@ Reinos de Kartli e Kakheti <- Confederação Aq Qoyunlu: 1 anos 1500-1500 max 79
 Reinos de Kartli e Kakheti <- Pérsia: 24 anos 1501-1524 max 7956
 Reinos de Kartli e Kakheti <- Reino de Imereti: 25 anos 1500-1524 max 640
 Reinos de Kartli e Kakheti <- fora: 25 anos 1500-1524 max 7293
-Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 25 anos 1500-1524 max 60191
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri) <- Sultanato de Aceh: 10 anos 1514-1523 max 51776
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri) <- fora: 14 anos 1500-1513 max 54244
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- Sultanato de Délhi (dinastia Lodi): 6 anos 1519-1524 max 1577
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 25 anos 1500-1524 max 62895
 República das Três Ligas (Grisões) <- Antiga Confederação Suíça: 25 anos 1500-1524 max 5781
 República das Três Ligas (Grisões) <- Ducado de Milão (Sforza): 7 anos 1512-1524 max 3082
 República das Três Ligas (Grisões) <- Ducado de Milão (sob a França): 6 anos 1515-1520 max 3082
@@ -957,8 +960,8 @@ Zanzibar e Pemba (reinos suaílis, tributários de Portugal) <- fora: 22 anos 15
 Áreas tribais pashtuns e Chitral <- Sultanato de Délhi (dinastia Lodi): 25 anos 1500-1524 max 65992
 Áreas tribais pashtuns e Chitral <- fora: 25 anos 1500-1524 max 19609
 Índias Orientais Holandesas <- Brunei: 25 anos 1500-1524 max 619
-Índias Orientais Holandesas <- Sultanato de Aceh: 25 anos 1500-1524 max 371
+Índias Orientais Holandesas <- Sultanato de Aceh: 11 anos 1514-1524 max 371
 Índias Orientais Holandesas <- Sultanato de Malaca: 11 anos 1500-1510 max 124
-Índias Orientais Holandesas <- fora: 25 anos 1500-1524 max 825530
+Índias Orientais Holandesas <- fora: 25 anos 1500-1524 max 825901
 Đại Việt (dinastia Lê) <- Dinastia Ming: 25 anos 1500-1524 max 459
 Đại Việt (dinastia Lê) <- fora: 25 anos 1500-1524 max 8823

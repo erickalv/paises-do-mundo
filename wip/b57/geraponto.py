@@ -134,6 +134,8 @@ tudo('vietna','ho','1375-1399 tn');
 # Marrocos: Marraquexe de Abd al-Rahman (1374-1384); Trípoli dos Banu Thabit até 1401
 muda('mar','1375-1383 mq: Marrakech;El Kelaa;Safi')
 muda('fezzan','1375-1399 bt: Tripoli;Misrata;Gharyan;Bani Walid')
+# Vyazma e o leste com os príncipes de Smolensk até a tomada lituana de 1395 (artigo Vyazma: os príncipes locais foram expulsos em 1403)
+muda('les','1375-1394 sm: Vyazma;Spas-Demensk')
 o=open('pontos57.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1375-1399 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

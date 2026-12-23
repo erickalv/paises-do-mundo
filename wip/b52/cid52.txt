@@ -106,14 +106,14 @@ Malaca 102.25 2.2|1500 Sultanato de Mal;1510 Sultanato de Mal;1511 Malaca
 Johor Bahru 103.74 1.5|1500 Sultanato de Mal;1511 Sultanato de Malaca (cor;1524 Sultanato de Malaca (cor
 Pasai 97.15 5.1|1500 Reinos do nor;1523 Reinos do nor;1524 Sultanato de Ace
 Hanói 105.85 21.03|1500 Đại Việt (dinastia Lê);1524 Đại Việt (dinastia Lê)
-Muscat 58.4 23.6|1500 Reino de Orm;1514 Reino de Orm
+Muscat 58.55 23.55|1500 Reino de Orm;1514 Reino de Orm
 Manama 50.55 26.15|1500 Bahrein (Sul;1520 Bahrein (Sul;1521 Bahrein (Rei
 Áden 45.03 12.79|1500 Sultanato Taí;1516 Sultanato Taí;1517 Taíridas
 Saná 44.2 15.35|1500 Imamato;1504 Sultanato Taí;1516 Sultanato Taí;1518 Imamato
 Socotorá 54.0 12.5|1507 Socotorá;1510 Socotorá
 Soba 32.68 15.52|1500 Reino de Aló;1503 Reino de Aló;1504 Sultanato Fun
 Suaquém 37.33 19.1|1516 Sultanato Mam;1517 Império Otomano
-Quíloa 39.51 -8.95|1504 Sultanato de Kil;1505 Quíloa;1511 Quíloa;1512 Sultanato de Kil
+Quíloa 39.05 -8.98|1504 Sultanato de Kil;1505 Quíloa;1511 Quíloa;1512 Sultanato de Kil
 Tenochtitlan -99.13 19.43|1500 Império Ast;1520 Império Ast;1521 Nova Espanha
 Tlaxcala -98.17 19.32|1500 Tlaxcala;1520 Tlaxcala;1521 Nova Espanha
 Tzintzuntzan -101.58 19.63|1500 Reino Pur;1524 Reino Pur

@@ -154,6 +154,11 @@ yu 1350-1368, zy 1369-1374: Taiyuan@37.87,112.55;Datong@40.09,113.3;Changzhi@36.
 yu 1350-1369, zy 1370-1374: Lanzhou@36.06,103.8;Tianshui@34.58,105.72;Dingxi@35.58,104.62;Linxia@35.6,103.21""")
 # África: Jolof separado do Mali desde cerca de 1360; Dongola da Makúria até cerca de 1365
 tudo('ao','jol','1350-1359 mal'); muda('sud','1350-1364 dg: Dongola;Merowe')
+# Fronteira da Lituânia antes de Algirdas avançar: Mstislavl, Krichev, Toropets e Bely de Smolensk até cerca de 1358; o alto Oka e Trubchevsk de Chernigov, a Podólia oriental da Horda e a margem do Dnieper de Kiev até 1362
+muda('les','''1350-1358 sm: Mstsislaw;Krychaw;Toropets;Bely;Nelidovo;Zapadnaya Dvina;Velizh
+1350-1361 cg: Serpeisk;Mosalsk;Meshchovsk;Zhizdra;Kirov;Trubchevsk
+1350-1361 hd: Vinnytsia;Bratslav;Kalnyk;Starokostiantyniv
+1350-1361 kv: Cherkasy;Kaniv;Chudniv''')
 o=open('pontos58.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1350-1374 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]
