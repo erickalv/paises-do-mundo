@@ -116,7 +116,7 @@ Santa_Marta -74.2 11.23|1525 Santa Marta;1541 Santa Marta;1542 Vice-Reino do Per
 Cartagena -75.51 10.4|1533 Cartagena;1541 Cartagena;1542 Vice-Reino do Peru
 Coro -69.67 11.4|1527 Província da Ven;1528 Província da Venezuela (con;1545 Província da Venezuela (con;1546 Províncias da Ven
 Panamá -79.52 8.98|1525 Castela do Ouro;1541 Castela do Ouro;1542 Vice-Reino do Peru
-Olinda -34.86 -8.01|1534 Capitanias;1548 Capitanias;1549 Estado do Brasil
+Olinda -34.86 -8.01|1534 Povos;1548 Capitanias;1549 Estado do Brasil
 São_Vicente -46.39 -23.97|1532 São Vicente;1533 São Vicente;1534 Capitanias;1549 Estado do Brasil
 Montevidéu -56.1 -34.7|1525 Charruas;1537 Charruas;1549 Charruas;1550 Charruas;1623 Charruas;1624 Vice-Reino do Peru
 Corrientes -58.7 -27.6|1525 Charruas;1533 Charruas;1549 Charruas;1587 Charruas;1588 Vice-Reino do Peru
@@ -152,7 +152,7 @@ Murshidabad 88.27 24.18|1525 Sultanato de Bengala (dinastia Hussain S;1537 Sulta
 Midnapore 87.32 22.42|1525 Sultanato de Bengala (dinastia Hussain S;1537 Sultanato de Bengala (dinastia Hussain S;1549 Império Suri
 Košice 21.26 48.72|1525 Reino da Hungria;1537 Hungria (João Zápolya);1549 Reino da Hungria Oriental (vassalo otoma
 Altenburg 12.43 50.99|1525 Eleitorado da Saxônia (ramo ernestino);1537 Eleitorado da Saxônia (ramo ernestino);1549 Ducado da Saxônia (ramo ernestino)
-Palmares -36.05 -9.17|1525 Povos indígenas;1537 Capitanias do Brasil (Portugal);1549 Povos indígenas
+Palmares -36.05 -9.17|1525 Povos indígenas;1537 Povos;1549 Povos indígenas
 Venlo 6.17 51.37|1525 Ducado de Gueldres;1537 Ducado de Gueldres;1549 Países Baixos dos Habsburgo
 Jacarta 106.83 -6.18|1525 Reino da Sunda (Pajajaran);1537 Sultanato de Cirebon;1549 Sultanato de Cirebon
 Karlsruhe 8.4 49.01|1525 Margraviato de Baden;1537 Margraviato de Baden-Pforzheim;1549 Margraviato de Baden-Pforzheim

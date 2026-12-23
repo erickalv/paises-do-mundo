@@ -186,7 +186,7 @@ Salt_Lake_City -111.89 40.76|1750 Shoshones;1840 Shoshones;1848 Estados Unidos/D
 Denver -104.99 39.74|1800 Utes/Arapaho/Cheyennes;1859 Estados Unidos
 Natchitoches -93.09 31.76|1705 Caddo/Luisiana/Povos;1716 Luisiana;1750 Luisiana;1780 Luisiana;1810 Estados Unidos
 St_Louis -90.2 38.63|1764 Luisiana;1780 Luisiana;1805 Estados Unidos
-Campo_Grande_MS -54.62 -20.45|1705 Ofaié/Tekohá/Boe/Povos;1750 Ofaié/Tekohá/Boe/Povos;1780 Estado do Brasil
+Campo_Grande_MS -54.62 -20.45|1705 Ofaié/Tekohá/Boe/Povos;1750 Ofaié/Tekohá/Boe/Povos;1780 Ofaié/Tekohá/Boe/Povos
 Porto_Velho -63.9 -8.76|1705 Povos/Jupaú;1750 Povos/Jupaú/Estado do Mar
 Boa_Vista_RR -60.67 2.82|1705 Pemón/Macuxi/Povos;1750 Pemón/Macuxi/Povos
 Sydney_ 151.1 -33.85|1787 Povos ab/Dharu/Eora/Kurin;1788 Nova Gales;1830 Nova Gales

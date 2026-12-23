@@ -68,7 +68,7 @@ SIE_='República de Siena'; cada('siena',lambda y:u(y,['República de Florença'
 cada('hung',lambda y:(u(y,[IO],EUO).union(u(y,HUU,'HUN SVK HRV SRB BIH').intersection(box(15.5,44.4,22.9,48.6))).union(u(y,HUU,'ROU').intersection(box(20.2,45.0,22.6,47.45))).union(u(y,[VEN],'HRV BIH MNE').intersection(box(14.5,42,19,44.6)))).intersection(box(14.6,42.15,23.0,48.6)),HUG,P=.02,minkm2=60)
 cada('tran',lambda y:u(y,HUU,'HUN SVK UKR ROU SRB').union(u(y,[IO],'HUN SVK ROU')).intersection(box(19.35,45.1,26.9,49.65)),HUG,P=.02,minkm2=200)
 cada('mor',lambda y:u(y,['Despotado da Moreia'],'GRC'),{'ac':'Acaia (Zaccaria, Tocco e arcebispo de Patras)'},P=.02,minkm2=60)
-LIG='Liga de Lezhë (Skanderbeg)'; cada('alb',lambda y:u(y,[IO,VEN],'ALB MKD KOS').union(u(y,[IO,VEN],'ALB')).intersection(box(19.2,40.6,20.7,42.3)),{'sk':LIG,'v':VEN},P=.02,minkm2=60)
+LIG='Liga de Lezhë (Skanderbeg)'; cada('alb',lambda y:u(y,[IO,VEN],'ALB MKD KOS').union(u(y,[IO,VEN],'ALB')).intersection(box(19.2,40.6,20.7,42.3)),{'sk':LIG,'v':VEN,'o':IO},P=.02,minkm2=60)
 MSC='Mascate e Omã'
 # --- Oriente Médio, Irã e Afeganistão
 cada('cauc',lambda y:u(y,[PER,AQ],'AZE ARM IRN GEO').intersection(box(43.5,33.2,50.7,43)),{'qq':'Qara Qoyunlu (Ovelha Negra)','sk':'Canato de Shaki','sv':'Xirvan (xirvanxás)'},P=.03,minkm2=300)

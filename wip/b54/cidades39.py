@@ -387,7 +387,7 @@ Temuco -72.6 -38.74|1750 Wallmapu;1756 Wallmapu;1762 Wallmapu
 Buenos_Aires -58.38 -34.6|1750 Vice-Reino do Peru/Governorado do Rio;1756 Vice-Reino do Peru/Governorado do Rio;1762 Vice-Reino do Peru/Governorado do Rio
 Assunção -57.63 -25.28|1750 Vice-Reino do Peru/Governorado do Par;1756 Vice-Reino do Peru/Governorado do Par;1762 Vice-Reino do Peru/Governorado do Par
 Montevidéu -56.16 -34.9|1750 Vice-Reino do Peru/Governorado;1756 Vice-Reino do Peru/Governorado;1762 Vice-Reino do Peru/Governorado
-Porto_Alegre -51.23 -30.03|1750 Estado do Bra;1756 Estado do Bra;1762 Estado do Bra
+Porto_Alegre -51.23 -30.03|1750 Povos;1756 Estado do Bra;1762 Estado do Bra
 Rio_de_Janeiro -43.2 -22.9|1750 Estado do Bra;1756 Estado do Bra;1762 Estado do Bra
 Cuiabá -56.1 -15.6|1750 Estado do Bra;1756 Estado do Bra;1762 Estado do Bra
 Caiena -52.33 4.92|1750 Guiana Fr;1756 Guiana Fr;1762 Guiana Fr

@@ -46,3 +46,11 @@ Segunda parte do bloco 4.1 (1450–1499), com a queda de Constantinopla, da Sér
 - **Iêmen** rassúlida até 1453.
 - **Império Asteca** pela forma da Cliopatria, por etapas.
 - **Império Inca** pela etapa da Cliopatria; o **reino chimú** até 1470, a data mais repetida para a queda de Chan Chan.
+
+## Corrigido também em anos já publicados (`remenda.py`)
+- **Ansbach e Kulmbach** juntos com Alberto Aquiles (1457–1485) e Frederico (1495–1514), à parte nos outros anos até 1556.
+- **Pskov:** Opochka e a fronteira do sul são de Pskov até 1509, não de Novgorod nem de Moscou.
+- **Nordeste da Estônia** da Livônia até 1557, não da Suécia.
+- **Alto Kama e alto Vyatka** só de Moscou depois da Grande Perm (1472) e da Terra de Vyatka (1489).
+- **Majapahit** só leva o nome de Daha depois de 1478.
+- **Interior do Brasil** até 1869: decisão própria (`2026-12-24-interior-do-brasil-1534-1869.md`).

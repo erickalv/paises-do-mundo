@@ -190,7 +190,7 @@ Roatán -86.53 16.33|1733 Capitania-Geral da Gua;1741 Capitania-Geral da Gua;174
 Castries -60.99 14.01|1733 Santa Lúcia (neu;1749 Santa Lúcia (neu
 Nioro -9.59 15.23|1733 Povos/Tribos;1749 Povos/Tribos
 Mortara 8.74 45.25|1733 Reino da Sard;1735 Reino da Sard;1749 Reino da Sard
-Porto_Alegre -51.23 -30.03|1733 Povos;1749 Estado do Bra
+Porto_Alegre -51.23 -30.03|1733 Povos;1749 Povos
 Rampur 79.03 28.81|1733 Império Mog;1742 Rohil;1749 Rohil
 Chicago -87.63 41.87|1733 Potawatomis;1749 Potawatomis;1765 Potawatomis;1785 Potawatomis
 Baikonur 63.38 45.98|1733 Baixo Syr;1749 Baixo Syr;1775 Baixo Syr
