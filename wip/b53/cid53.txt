@@ -1,0 +1,86 @@
+Novgorod 31.27 58.52|1475 República de Nov;1477 República de Nov;1478 Grão-Principado de Mos
+Tver 35.9 56.86|1475 Grão-Principado de Tve;1484 Grão-Principado de Tve;1485 Grão-Principado de Mos
+Vyatka 49.66 58.6|1475 Terra de Vya;1488 Terra de Vya;1489 Grão-Principado de Mos
+Pskov 28.33 57.82|1475 República de Psk;1499 República de Psk
+Riazã 39.72 54.62|1475 Grão-Principado de Ria;1499 Grão-Principado de Ria
+Moscou 37.62 55.75|1475 Grão-Principado de Mos;1499 Grão-Principado de Mos
+Smolensk 32.05 54.78|1475 Grão-Ducado da Lit;1499 Grão-Ducado da Lit
+Kiev 30.52 50.45|1475 Grão-Ducado da Lit;1499 Grão-Ducado da Lit
+Akkerman 30.35 46.2|1475 Principado da Mol;1483 Principado da Mol;1484 Império Otomano
+Kilia 29.26 45.45|1483 Principado da Mol;1484 Império Otomano
+Praga 14.42 50.09|1475 Reino da Boê;1499 Reino da Boê
+Brno 16.61 49.2|1475 Morávia;1489 Morávia;1490 Reino da Boê
+Breslávia 17.03 51.11|1475 Morávia;1489 Morávia;1490 Reino da Boê
+Viena 16.37 48.21|1475 Terras dos Hab;1484 Terras dos Hab;1485 Baixa Áustria;1489 Baixa Áustria;1490 Terras dos Hab
+Innsbruck 11.39 47.27|1475 Tirol;1489 Tirol;1490 Terras dos Hab
+Graz 15.44 47.07|1475 Terras dos Hab;1499 Terras dos Hab
+Lienz 12.77 46.83|1475 Condado de Gor;1499 Condado de Gor
+Buda 19.04 47.5|1475 Reino da Hun;1499 Reino da Hun
+Stuttgart 9.18 48.78|1475 Condado de Wür;1494 Condado de Wür;1495 Ducado de Wür
+Dresden 13.74 51.05|1475 Saxônia (Ern;1484 Saxônia (Ern;1485 Ducado da Sax
+Wittenberg 12.65 51.87|1484 Saxônia (Ern;1485 Eleitorado da Sax
+Estocolmo 18.07 59.33|1475 Suécia;1496 Suécia;1499 Suécia
+Berwick -2.01 55.77|1475 Reino da Esc;1481 Reino da Esc;1482 Reino da Ing
+Islay -6.2 55.75|1475 Senhorio das;1492 Senhorio das;1493 Reino da Esc
+Dijon 5.04 47.32|1475 Estado Bor;1476 Estado Bor;1477 Reino da França
+Besançon 6.2 47.0|1475 Estado Bor;1477 Franco;1479 Franco-Condado (oc;1492 Franco-Condado (oc
+Bruxelas 4.35 50.85|1475 Estado Bor;1477 Países Baixos Bor;1481 Países Baixos Bor;1482 Países Baixos dos;1499 Países Baixos dos
+Arnhem 5.91 51.98|1475 Estado Bor;1477 Ducado de Gue;1480 Ducado de Gue;1481 Países Baixos Bor;1482 Países Baixos dos;1491 Países Baixos dos;1492 Ducado de Gue
+Nancy 6.18 48.69|1475 Lorena (oc;1476 Ducado;1499 Ducado
+Arras 2.78 50.29|1475 Estado Bor;1477 Reino da França;1491 Reino da França
+Amiens 2.3 49.89|1475 Estado Bor;1477 Reino da França
+Rennes -1.68 48.11|1475 Ducado da Bre;1490 Ducado da Bre
+Aix 5.45 43.53|1475 Condado da Pro;1480 Condado da Pro;1481 Reino da França
+Perpinhã 2.9 42.7|1475 Reino da França;1492 Reino da França;1493 Espanha
+Burgos -3.7 42.34|1475 Coroa de Cas;1478 Coroa de Cas;1479 Espanha
+Saragoça -0.88 41.65|1475 Coroa de Ara;1478 Coroa de Ara;1479 Espanha
+Palermo 13.36 38.12|1475 Coroa de Ara;1479 Espanha
+Toro -5.39 41.52|1475 Toro e Zam;1476 Coroa de Cas
+Granada -3.6 37.18|1475 Emirado de Gra;1491 Emirado de Gra;1492 Espanha
+Málaga -4.42 36.72|1475 Emirado de Gra;1486 Emirado de Gra;1487 Espanha
+Ronda -5.16 36.74|1484 Emirado de Gra;1485 Espanha
+Alhama -3.99 37.0|1481 Emirado de Gra;1482 Espanha
+Almería -2.46 36.84|1488 Emirado de Gra;1489 Espanha
+Las Palmas -15.45 28.1|1475 Canárias (gua;1482 Canárias (gua;1483 Espanha
+Tenerife -16.55 28.35|1475 Canárias (gua;1495 Canárias (gua;1496 Espanha
+Melilla -2.95 35.29|1496 Reino O;1497 Espanha
+Milão 9.19 45.46|1475 Ducado de Milão (Sfo;1498 Ducado de Milão (Sfo;1499 Ducado de Milão (sob
+Cremona 10.02 45.13|1475 Ducado de Milão (Sfo;1498 Ducado de Milão (Sfo;1499 República de Ven
+Gênova 8.93 44.41|1475 Gênova (sob o du;1478 República de Gên;1487 República de Gên;1488 Gênova (sob o du;1499 Gênova (dom
+Pisa 10.4 43.72|1475 República de Flo;1493 República de Flo;1494 República de Pis;1499 República de Pis
+Rovigo 11.79 45.07|1475 Ducado de;1481 Ducado de;1482 República de Ven
+Rimini 12.57 44.06|1475 Senhorio de Rim;1499 Senhorio de Rim
+Forlì 12.04 44.22|1475 Forlì;1480 Imola e;1498 Imola e;1499 Ducado da Rom
+Nápoles 14.25 40.85|1475 Reino de Náp;1494 Reino de Náp;1499 Reino de Náp
+Otranto 18.49 40.15|1475 Reino de Náp;1480 Império Oto;1481 Reino de Náp;1496 República de Ven
+Nicósia 33.36 35.17|1475 Reino do Chi;1488 Reino do Chi;1489 República de Ven
+Rodes 28.22 36.43|1475 Rodes;1499 Rodes
+Lepanto 21.83 38.39|1475 República de Ven;1498 República de Ven;1499 Império Oto
+Modon 21.7 36.85|1475 República de Ven;1499 República de Ven
+Cefalônia 20.55 38.2|1475 Condado Pal;1478 Condado Pal;1479 Império Oto;1499 Império Oto
+Zacinto 20.85 37.78|1478 Condado Pal;1479 Império Oto;1483 República de Ven
+Shkodër 19.51 42.07|1475 República de Ven;1478 República de Ven;1479 Império Oto
+Krujë 19.79 41.51|1477 República de Ven;1478 Império Oto
+Cetinje 18.92 42.39|1475 Principado da Zet;1495 Principado da Zet;1496 Império Oto
+Belgrado 20.46 44.82|1475 Reino da Hun;1499 Reino da Hun
+Constantinopla 28.97 41.01|1475 Império Oto;1499 Império Oto
+Caffa 35.38 45.03|1475 Império Oto;1499 Império Oto
+Tabriz 46.29 38.08|1475 Aq;1499 Aq
+Herat 62.2 34.35|1475 Herat;1499 Herat
+Samarcanda 66.97 39.65|1475 Samarcanda;1499 Samarcanda
+Cairo 31.24 30.05|1475 Sultanato Mam;1499 Sultanato Mam
+Damasco 36.29 33.51|1475 Sultanato Mam;1499 Sultanato Mam
+Kashgar 75.99 39.47|1475 Mogul;1479 Mogul;1480 Kashgar
+Délhi 77.21 28.65|1475 Sultanato de Dél;1499 Sultanato de Dél
+Jaunpur 82.68 25.75|1475 Sultanato de Jau;1478 Sultanato de Jau;1480 Sultanato de Dél
+Bidar 77.52 17.91|1475 Sultanato Bah;1489 Sultanato Bah;1490 Sultanato Bah
+Champaner 73.53 22.48|1475 Reino de Cham;1483 Reino de Cham;1484 Sultanato do Guz
+Catmandu 85.32 27.71|1475 Reino Mal;1481 Reino Mal;1482 Reinos Mal
+Pequim 116.4 39.9|1475 China;1499 China
+Vijaya 109.05 13.9|1475 Đại;1499 Đại
+Fez -5.0 34.03|1475 Reino O;1499 Reino O
+Ceuta -5.31 35.89|1475 Reino de Por;1499 Reino de Por
+Songhai 0.04 16.27|1475 Império Son;1499 Império Son
+Tenochtitlán -99.13 19.43|1475 Império Ast;1499 Império Ast
+Tlaxcala -98.24 19.32|1475 Tlax;1499 Tlax
+Cusco -71.97 -13.52|1475 Império Inc;1499 Império Inc

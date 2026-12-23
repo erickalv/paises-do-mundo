@@ -3,7 +3,7 @@ import pickle
 from quadro_ import *
 T={}; C={}
 for a,(o,f) in B.items():
-    for y in range(1500,1600):
+    for y in range(1400,1500):
         k=(a,o[y],id(A[y][1]))
         if k not in C: C[k]={i:(round(km2(g)),rot(g,y)) for i,g in f[o[y]].items()}
         T[a,y]=C[k]

@@ -6,7 +6,7 @@ NE=carrega_ne(); O=pickle.load(open('ohm.pkl','rb')); O.sort(key=lambda r:r['km'
 def pais(k):
     a,C=NE[k]; I=[r for r in O.values() if r['g'].intersects(C)]; from shapely.prepared import prep
     env=box(*C.bounds).buffer(.1); G={r['id']:pol(make_valid(r['g'].intersection(env))) for r in I}; feito={}; out={}
-    for y in range(1500,1600):
+    for y in range(1400,1500):
         ch=tuple(r['id'] for r in I if r['y0']<=y<=r['y1'])
         if ch not in feito: feito[ch]=divide(C,[(i,G[i]) for i in ch])
         out[y]=ch

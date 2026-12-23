@@ -1,4 +1,4 @@
-"""OHM (polys.jsonl) em vigor em 31/dez de cada ano 1500-1599 -> tabela id, nome, datas, área"""
+"""OHM (polys.jsonl) em vigor em 31/dez de cada ano 1400-1499 -> tabela id, nome, datas, área"""
 import json,pickle
 from shapely.geometry import shape
 from shapely import make_valid
@@ -9,8 +9,8 @@ def d(s,fim=False):
 L=[]
 for l in open('/home/user/work/dl/ohm-polys.jsonl'):
     o=json.loads(l); a,b=d(o['s']),d(o['e'],True)
-    if a.startswith('-') or a>'1599-12-31' or b<='1500-12-31': continue
-    ys=[y for y in range(1500,1600) if a<=f'{y}-12-31'<b]
+    if a.startswith('-') or a>'1499-12-31' or b<='1400-12-31': continue
+    ys=[y for y in range(1400,1500) if a<=f'{y}-12-31'<b]
     if not ys: continue
     g=make_valid(shape(o['g'])).simplify(.002); g=make_valid(g); L.append(dict(id=o['id'],n=o.get('name_en') or o['name'],s=o['s'],e=o['e'],y0=ys[0],y1=ys[-1],g=g,km=km2(g)))
 pickle.dump(L,open('ohm.pkl','wb')); L.sort(key=lambda r:(r['n'] or '',r['s'] or ''))
