@@ -84,3 +84,13 @@ Songhai 0.04 16.27|1475 Império Son;1499 Império Son
 Tenochtitlán -99.13 19.43|1475 Império Ast;1499 Império Ast
 Tlaxcala -98.24 19.32|1475 Tlax;1499 Tlax
 Cusco -71.97 -13.52|1475 Império Inc;1499 Império Inc
+Almaty 76.9 43.25|1475 Mogulistão;1487 Tasquente;1503 Mogulistão;1511 Canato Cazaque;1680 Canato Cazaque;1681 Canato Zungar
+Bishkek 74.6 42.87|1475 Mogulistão;1511 Quirguizes do norte;1684 Quirguizes do norte;1685 Canato Zungar
+Taraz 71.4 42.9|1475 Canato Cazaque;1684 Canato Cazaque;1685 Canato Zungar
+Yining 81.3 43.9|1475 Mogulistão;1510 Mogulistão;1511 Oirates
+Oujda -1.9 34.68|1475 Reino Oatácida;1548 Reino Oatácida;1549 Sultanato Saadiano
+Derbent 48.29 42.06|1475 Xirvan;1508 Xirvan;1509 Pérsia
+Leeuwarden 5.8 53.2|1475 Frísia (com;1497 Frísia (com;1498 Frísia (gov
+Zaqatala 46.65 41.62|1475 Reinos de Kartli;1615 Reinos de Kartli;1616 Comunidades livres
+Cetinje 18.92 42.39|1475 Principado da Zeta;1495 Principado da Zeta;1496 Império Otomano;1516 Príncipe-Bispado
+Samarinda 117.1 -0.5|1475 Reino de Kutai;1574 Reino de Kutai;1575 Sultanato de Kutai

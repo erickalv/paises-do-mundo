@@ -1,0 +1,270 @@
+reparte 1
+engole (63.38, 45.98) [('c-grao-principado-de-moscou', 'c-baixo-syr-darya-cazaques-e-caracalpaques')]
+engole (-55.19, -31.16) [('c-povos-indigenas', 'c-charruas-chanas-e-guaranis')]
+engole (-87.8, 41.71) []
+engole (68.72, 39.99) []
+engole (69.29, 40.46) [('c-grao-principado-de-moscou', 'c-fergana-timuridas'), ('c-grao-principado-de-moscou', 'c-tasquente-ca-mahmud-mogois')]
+engole (105.56, 14.71) []
+engole (105.54, 15.36) []
+engole (98.09, 33.72) [('c-dinastia-ming', 'c-kham-rei-de-beri-e-outros')]
+engole (19.23, 42.85) [('c-principe-bispado-de-montenegro', 'c-imperio-otomano')]
+sem forma de Estado []
+fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca de Stavelot-Malmedy', 'Abadia de São Brás', 'Afares (Aussa e outros sultanatos)', 'Ah Canul (província maia)', 'Ah Kin Chel (província maia)', 'Alcácer-Ceguer (Portugal)', 'Aldeias de Nias', 'Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império)', 'Arcebispado de Magdeburgo', 'Arcebispado de Riga', "Argel (Tha'aliba)", 'Arguim (Portugal)', 'Arzila (Portugal)', 'Azov (fortaleza otomana)', 'Baixo Syr Darya (cazaques e caracalpaques)', 'Baltistão (maqpons de Skardu)', 'Beilhique de Dulkadir', 'Beilhique de Ramadan (vassalo mameluco)', 'Bejas (hadendoas, beni-amer e outros)', 'Betsimisarakas, betsileos, sacalavas e outros (independentes)', 'Bispado da Curlândia', 'Bispado de Dorpat', 'Bispado de Ösel-Wiek', 'Bispados de Metz, Toul e Verdun (Sacro Império)', 'Bolonha (Bentivoglio)', 'Cabul e Kandahar (dinastia Arghun)', 'Cabília (independente)', 'Cafiristão', 'Calotmul (província maia)', 'Campeche (província maia)', 'Canato de Shaki', 'Canatos uzbeques e Badakhshan', 'Ceh Pech (província maia)', 'Ceuta (Portugal)', 'Chakán (província maia)', 'Champa (Kauthara)', 'Champotón (província maia)', 'Chechênia e Daguestão (povos e canatos independentes)', 'Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)', 'Chefaturas xonas', 'Chefias Baro-Bhuyan (Kamrup)', 'Chefias de Chota Nagpur (nagvanshis, cheros e outros)', 'Chefias de Mindanao', 'Chefias do Sus', 'Chefias do oeste do Punjab (siais, tiwanas e outros)', 'Chetumal (província maia)', 'Chikinchel (província maia)', 'Cidade Livre Imperial de Aachen', 'Cidade Livre Imperial de Basileia', 'Cidade Livre Imperial de Colônia', 'Cidade Livre Imperial de Constança', 'Cidade Livre Imperial de Estrasburgo', 'Cidade Livre Imperial de Mühlhausen', 'Cidade Livre Imperial de Nuremberg', 'Cidade Livre Imperial de Rothenburg', 'Cidade Livre Imperial de Rottweil', 'Cidade Livre Imperial de Schaffhausen', 'Cidade Livre Imperial de Ulm', 'Cidade Livre de Donauwörth', 'Cidade Livre de Frankfurt', 'Cidade Livre de Landau', 'Cidade de Brunsvique', 'Cidade de Erfurt', 'Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras)', 'Clã Amago', 'Clã Asakura', 'Clã Date', 'Clã Hosokawa', 'Clã Hōjō (Kantō)', 'Clã Imagawa', 'Clã Nagao (Echigo)', 'Clã Oda (Owari)', 'Clã Shimazu', 'Clã Takeda', 'Clã Ōtomo', 'Clã Ōuchi', 'Cochuah (província maia)', 'Comancheria (comanches e kiowas)', 'Comunidades livres de Djaro-Belokani', 'Condado de Asti (Casa de Orléans)', 'Condado de Bentheim (penhorado a Hanôver)', 'Condado de Erbach', 'Condado de Hanau', 'Condado de Hohenzollern', 'Condado de Löwenstein-Wertheim', 'Condado de Moers (Casa de Orange)', 'Condado de Novellara e Bagnolo', 'Condado de Tecklenburg', 'Condados de Isenburg', 'Condados de Sayn-Wittgenstein', 'Condados de Solms', 'Confederação Fante', 'Confederação Haudenosaunee (iroqueses)', 'Confederação Wendat (hurões)', 'Cupul (província maia)', 'Curaçao, Aruba e Bonaire (Espanha)', 'Distrito comum russo-norueguês (Pasvik e Petchenga)', 'Ducado da Baviera-Landshut', 'Ducado da Baviera-Munique', 'Ducado da Masóvia', 'Ducado da Romanha (César Bórgia)', 'Ducado da Saxônia (ramo albertino)', 'Ducado de Cleves e condado de Mark', 'Ducado de Guastalla', 'Ducado de Gueldres', 'Ducado de Massa e Carrara', 'Ducado de Mirandola', 'Ducado de Naxos', 'Ducado de Saxe-Lauenburgo', 'Ducado de Urbino', 'Ducado do Palatinado-Zweibrücken', 'Ducados de Jülich e Berg', 'Dzuluinicob (província maia)', 'Ekab (província maia)', 'Eleitorado da Saxônia (ramo ernestino)', 'Eleitorado de Colônia', 'Eleitorado de Mogúncia', 'Eleitorado de Tréveris', 'Eleitorado do Palatinado', "Emirado Musha'sha' (Hoveyzeh)", 'Emirado de Adrar', 'Emirado de Baçorá (Al Mughamis)', 'Emirado de Marraquexe (Hintata)', 'Emirados mouros (Trarza, Brakna e Tagant)', 'Estados akyem', 'Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros)', 'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)', 'Estados rajaputes das colinas do Punjab', 'Faenza (Manfredi)', 'Fezzan (Awlad Muhammad)', 'Frísia (governo do duque da Saxônia)', 'Granada (caribes)', 'Grande Chichimeca (zacatecos, guachichiles, pames e outros)', 'Grande Horda Nogai', 'Groninga e Ommelanden', 'Grão-Principado de Riazã', 'Guam (chamorros)', 'Gênova (domínio francês)', 'Hada (jurchéns)', 'Hami (Kara Del)', 'Hereros', 'Hisar e Kunduz (Khusrau Shah)', 'Hocabá (província maia)', 'Hoifa (jurchéns)', 'Ilhas Andamão e Nicobar (povos indígenas)', 'Ilhas Carolinas e Palau (chefias independentes)', 'Imamato zaidita do Iêmen', 'Império Asteca', 'Jarais (Reis do Fogo e da Água)', 'Karategin e Darvaz (principados independentes)', 'Kashgar e Khotan (Mirza Abu Bakr Dughlat)', 'Kham (rei de Beri e outros)', 'Kharan e Chagai (chefes balúchis)', 'Landgraviato de Hesse-Homburg', 'Lenapes', 'Ligas Ikkō-ikki (Hongan-ji)', 'Livônia (Ordem Teutônica)', 'Majapahit (Daha)', 'Maní (Tutul Xiu) (província maia)', 'Margraviato de Brandemburgo-Ansbach (com Kulmbach)', 'Margraviato de Brandemburgo-Kulmbach', 'Marianas do Norte (chamorros)', 'Marquesado de Monferrato', 'Marquesado de Mântua', 'Marquesado de Saluzzo', 'Marquesado de Saluzzo (França)', 'Mogulistão (Turfan e Aksu)', 'Montes Nuba (Taqali e outros)', 'Namas e orlams', 'Nação Cherokee', 'Nação Chickasaw', 'Nação Choctaw', 'Nação Creek (muscogees)', 'Neutros (attawandarons)', 'Oirates (dörbetes, torgutes, khoshut e zungares)', 'Ojíbuas e odawas', 'Ordem Teutônica', 'Outros domínios do Japão (período Sengoku)', 'Potawatomis', 'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)', 'Povos bataks', 'Povos da Guiana (caribes, aruaques e outros)', 'Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)', 'Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros)', 'Povos dayaks (interior de Bornéu)', 'Povos do Amur (daures, solons e jurchéns do leste)', 'Povos do Amur (daurs, evenques e nanais)', 'Povos do alto Nilo (dincas, nueres, chilucos e outros)', 'Povos e chefias da África Central', 'Povos e chefias da África Ocidental', 'Povos e chefias da África Oriental', 'Povos indígenas de Taiwan', 'Povos indígenas do interior da América do Norte', 'Povos sothos e tswanas', 'Povos torajas', 'Povos tswanas e coranas', 'Prebostado de Berchtesgaden', 'Prebostado de Ellwangen', 'Principado da Frísia Oriental', 'Principado de Anhalt', 'Principado de Calenberg-Göttingen', 'Principado de Fürstenberg', 'Principado de Grubenhagen', 'Principado de Hohenlohe', 'Principado de Leiningen', 'Principado de Luneburgo (Celle)', 'Principado de Montbéliard', 'Principado de Neuchâtel', 'Principado de Orange', 'Principado de Piombino', 'Principado de Reuss-Gera (linha mais nova)', 'Principado de Reuss-Greiz (linha mais velha)', 'Principado de Salm-Salm', 'Principado de Schwarzburg-Rudolstadt', 'Principado de Schwarzburg-Sondershausen', 'Principado de Sedan', 'Principado-Bispado da Basileia', 'Principado-Bispado de Augsburgo', 'Principado-Bispado de Bamberg', 'Principado-Bispado de Constança', 'Principado-Bispado de Eichstätt', 'Principado-Bispado de Espira', 'Principado-Bispado de Estrasburgo', 'Principado-Bispado de Freising', 'Principado-Bispado de Fulda', 'Principado-Bispado de Genebra', 'Principado-Bispado de Halberstadt', 'Principado-Bispado de Hildesheim', 'Principado-Bispado de Lausanne', 'Principado-Bispado de Liège', 'Principado-Bispado de Lübeck', 'Principado-Bispado de Minden', 'Principado-Bispado de Münster', 'Principado-Bispado de Osnabrück', 'Principado-Bispado de Paderborn', 'Principado-Bispado de Passau', 'Principado-Bispado de Ratisbona', 'Principado-Bispado de Utrecht', 'Principado-Bispado de Worms', 'Principado-Bispado de Würzburg', 'Principados de Oettingen', 'Principados de Sumba', 'Principados do Cáspio (Gilan e Mazandaran)', 'Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros)', 'Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)', 'Quios (Gênova)', 'Quirguizes do Ienissei (tributários do Canato Zungar)', 'Quirguizes do Pamir Oriental', 'Reino Bemba', 'Reino Chutiya', 'Reino Jolof', 'Reino Oatácida de Fez', 'Reino Pedi', 'Reino Pondo (Pondolândia)', 'Reino Purépecha (Michoacán)', 'Reino Tonga (Maputaland)', 'Reino Venda', 'Reino Zianida de Tlemcen', 'Reino da Sunda (Pajajaran)', 'Reino de Acra (gãs)', 'Reino de Akwamu', 'Reino de Allada', 'Reino de Alódia (Soba)', 'Reino de Aru', 'Reino de Baglana', 'Reino de Bastar', 'Reino de Blambangan', 'Reino de Bone', 'Reino de Cachar', 'Reino de Chanda (gonds)', 'Reino de Cochim', 'Reino de Coorg', 'Reino de Denkyira', 'Reino de Deogarh (gonds)', 'Reino de Doti', 'Reino de Ennarea (tributário da Etiópia)', 'Reino de Garha-Mandla (gonds)', 'Reino de Garhwal', 'Reino de Guge', 'Reino de Gwalior (Tomar)', 'Reino de Jaffna', 'Reino de Jaintia', 'Reino de Kaffa', 'Reino de Kalahandi', 'Reino de Kumaon', 'Reino de Kutch', 'Reino de Lagos', 'Reino de Lombok (Mataram)', 'Reino de Luwu', 'Reino de Madurai (naiaques)', 'Reino de Makwanpur (Sen)', 'Reino de Mithila (dinastia Oiniwar)', 'Reino de Mutapa', 'Reino de Ormuz', 'Reino de Pagaruyung (Minangkabau)', 'Reino de Prome', 'Reino de Ratanpur (haihayas)', 'Reino de Rewa (baghelas)', 'Reino de Sambalpur', 'Reino de Tripura', 'Reino de Uidá', 'Reino de Venad', 'Reino de Wajo', 'Reinos Baisi (Jumla, Dailekh e outros)', 'Reinos Chaubisi (Lamjung, Tanahun, Palpa e outros)', 'Reinos Malla (Catmandu, Patan e Bhaktapur)', 'Reinos azandes', 'Reinos bugis menores (Soppeng, Sidenreng e outros)', 'Reinos bundelas (Bundelkhand)', 'Reinos de Bali (independentes)', 'Reinos de Imerina (Ambohimanga, Antananarivo e outros)', 'Reinos de Loango, Cacongo e Ngoyo', 'Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros)', 'Reinos de Timor sob os topasses', 'Reinos do Malabar (Calicute, Cananor e outros)', 'Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Reinos e chefias do arquipélago malaio', 'Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros)', 'Reinos iorubás', 'Reinos kiratis e Sen (leste do Nepal)', 'Reinos mandares', 'Reinos ovambos', 'Reinos ovimbundos', 'Reinos sidamas, welayta e povos do Omo', 'Reinos tswanas', 'República das Três Ligas (Grisões)', 'República de Dithmarschen', 'República de Florença', 'República de Pisa', 'Senhorio de Camerino', 'Senhorio de Jever', 'Shaigiya', 'Shughnan, Rushan e Wakhan (principados do Pamir)', 'Siquim (chefias lepchas e bhutias)', 'Sotuta (província maia)', 'Sultanato Bahmânida (nominal)', 'Sultanato Saadiano (Marrocos)', 'Sultanato Taírida do Iêmen', 'Sultanato de Banjar', 'Sultanato de Banten', 'Sultanato de Berau', 'Sultanato de Buton', 'Sultanato de Cirebon', 'Sultanato de Damagaram (Zinder)', 'Sultanato de Demak', 'Sultanato de Gowa', 'Sultanato de Indragiri', 'Sultanato de Jambi', 'Sultanato de Khandesh', 'Sultanato de Kilwa', 'Sultanato de Kutai', 'Sultanato de Mombaça', 'Sultanato de Multan (Langah)', 'Sultanato de Palembang', 'Sultanato de Sambas', 'Sultanato de Sulu', 'Sultanato dos Majeerteen', 'Sultanatos de Ternate e Tidore e seus tributários', 'Susquehannocks', 'Suécia (União de Kalmar; regentes Sture)', 'São Tomás e São João (ilhas sem colônia)', 'Tabasco (chontais)', 'Tases (província maia)', 'Tasquente (cã Mahmud, mogóis)', 'Tasquente (xaibânidas)', 'Ternate (forte português)', 'Territórios Árticos Britânicos', 'Tihama (xarifes de Abu Arish)', 'Tlaxcala', 'Toubou (Tibesti, Borku e Ennedi)', 'Tribos da Tripolitânia e da Cirenaica', 'Tribos do Sul-Oranês (independentes)', 'Tribos do interior argelino (independentes)', 'Tribos mouras e árabes (Hodh e Azawad)', 'Tribos saarauis', 'Tribos turcomanas', 'Tuat, Gourara e Tidikelt (oásis independentes)', 'Tânger (Portugal)', 'Uaymil (província maia)', 'Ula (jurchéns)', 'Umerkot (rajputes sodhas)', 'Vales calchaquis (diaguitas independentes)', 'Wyandots, shawnees e odawas', 'Xhosas e tembus (independentes)', 'Xirvan (xirvanxás)', 'Yehe (jurchéns)', 'Áreas tribais pashtuns e Chitral']
+fichas que continuam depois de 1499: 643
+estepe Campos Selvagens (estepe) 1475 1499
+estepe Canato de Cazã 1475 1499
+estepe Grande Horda Nogai 1475 1499
+remenda 1475 1499 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1500 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1679 1682 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1683 1684 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.79
+remenda 1475 1479 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 24.5
+remenda 1480 1481 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 24.5
+remenda 1482 1486 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 24.5
+remenda 1487 1488 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
+remenda 1489 1493 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
+remenda 1494 1499 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
+remenda 1500 1502 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 24.5
+remenda 1503 1510 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 24.5
+remenda 1511 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1679 1680 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 24.5
+remenda 1475 1479 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 13.52
+remenda 1480 1481 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 13.52
+remenda 1482 1486 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Yunus Khan) 13.52
+remenda 1487 1488 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 13.52
+remenda 1489 1493 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 13.52
+remenda 1494 1499 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 13.52
+remenda 1500 1502 Canato Zungar/Oirates (dörbetes, torgute -> Tasquente (cã Mahmud, mogóis) 13.52
+remenda 1503 1510 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão (Turfan e Aksu) 13.52
+remenda 1511 1512 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1520 1524 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1525 1549 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1550 1574 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1575 1597 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1598 1599 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1600 1608 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1609 1610 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1611 1611 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1612 1612 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1613 1615 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1616 1616 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1617 1617 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1618 1631 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1632 1632 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1633 1633 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1634 1634 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1635 1644 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1645 1647 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1648 1649 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1650 1652 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1653 1653 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1654 1654 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1655 1655 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1656 1659 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1660 1664 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1665 1669 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1670 1670 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1671 1675 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1676 1677 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1678 1678 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1679 1680 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1681 1682 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1683 1684 Canato Zungar/Oirates (dörbetes, torgute -> Quirguizes do norte (vale do Chu e Issyk-Kul) 13.52
+remenda 1475 1479 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Yunus Khan) 1.41
+remenda 1480 1481 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Yunus Khan) 1.41
+remenda 1482 1486 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Yunus Khan) 1.41
+remenda 1487 1488 Quirguizes do norte (vale do Chu e Issyk -> Tasquente (cã Mahmud, mogóis) 1.41
+remenda 1489 1493 Quirguizes do norte (vale do Chu e Issyk -> Tasquente (cã Mahmud, mogóis) 1.41
+remenda 1494 1499 Quirguizes do norte (vale do Chu e Issyk -> Tasquente (cã Mahmud, mogóis) 1.41
+remenda 1500 1502 Quirguizes do norte (vale do Chu e Issyk -> Tasquente (cã Mahmud, mogóis) 1.41
+remenda 1503 1503 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Turfan e Aksu) 1.32
+remenda 1504 1510 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão (Turfan e Aksu) 1.31
+remenda 1475 1479 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 8.09
+remenda 1480 1481 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 8.09
+remenda 1482 1486 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Yunus Khan) 8.09
+remenda 1487 1487 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1488 1488 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1489 1490 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1491 1492 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1493 1493 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1494 1494 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1495 1499 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1500 1502 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1503 1503 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1504 1510 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão (Turfan e Aksu) 8.09
+remenda 1475 1477 Canato de Bukhara -> Fergana (timúridas) 2.19
+remenda 1478 1483 Canato de Bukhara -> Fergana (timúridas) 2.19
+remenda 1484 1499 Canato de Bukhara -> Fergana (timúridas) 2.19
+remenda 1500 1502 Canato de Bukhara -> Fergana (timúridas) 2.19
+remenda 1475 1496 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 3.15
+remenda 1497 1499 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1500 1504 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1505 1507 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1508 1512 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1513 1513 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1514 1524 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1525 1540 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1541 1547 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1548 1548 Sultanato Saadiano (Marrocos) -> Reino Oatácida de Fez 15.35
+remenda 1475 1499 Pérsia -> Xirvan (xirvanxás) 0.24
+remenda 1500 1500 Pérsia -> Xirvan (xirvanxás) 0.24
+remenda 1501 1502 Pérsia -> Xirvan (xirvanxás) 0.67
+remenda 1503 1503 Pérsia -> Xirvan (xirvanxás) 0.67
+remenda 1504 1506 Pérsia -> Xirvan (xirvanxás) 0.67
+remenda 1507 1507 Pérsia -> Xirvan (xirvanxás) 0.67
+remenda 1508 1508 Pérsia -> Xirvan (xirvanxás) 0.67
+remenda 1475 1499 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1500 1524 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1525 1539 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1540 1540 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1541 1541 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1542 1543 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1544 1549 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.01
+remenda 1550 1550 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.0
+remenda 1551 1551 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.01
+remenda 1552 1553 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.01
+remenda 1554 1554 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.01
+remenda 1555 1556 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.04
+remenda 1557 1561 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1562 1563 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1564 1574 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1575 1575 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1576 1592 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1593 1593 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1594 1594 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1595 1596 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1597 1598 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1599 1599 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1600 1602 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1603 1609 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1610 1612 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1613 1613 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1614 1617 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1618 1625 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1626 1634 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1635 1649 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1650 1659 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1660 1665 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1666 1682 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1683 1699 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1700 1714 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1715 1732 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1733 1739 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.13
+remenda 1475 1497 Frísia (governo do duque da Saxônia) -> Frísia (comunidades livres) 0.53
+remenda 1475 1499 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1475 1477 Sultanato de Bijapur -> Sultanato Bahmânida 0.23
+remenda 1478 1481 Sultanato de Bijapur -> Sultanato Bahmânida 0.23
+remenda 1482 1489 Sultanato de Bijapur -> Sultanato Bahmânida 0.23
+remenda 1475 1499 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.17
+remenda 1500 1524 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.17
+remenda 1525 1547 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.17
+remenda 1475 1499 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti 0.39
+remenda 1500 1524 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti 0.39
+remenda 1525 1549 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti 0.39
+remenda 1550 1554 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti 0.39
+remenda 1555 1574 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti (vassalos da Pérsia) 0.39
+remenda 1575 1577 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti (vassalos da Pérsia) 0.39
+remenda 1578 1589 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti (disputados; guerra otomano-safávida) 0.39
+remenda 1590 1599 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti (vassalos otomanos) 0.39
+remenda 1600 1602 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti (vassalos otomanos) 0.39
+remenda 1603 1615 Comunidades livres de Djaro-Belokani -> Reinos de Kartli e Kakheti (vassalos da Pérsia) 0.39
+remenda 1475 1499 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1500 1503 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1504 1505 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
+remenda 1506 1509 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
+remenda 1510 1510 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
+remenda 1511 1511 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1512 1512 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
+remenda 1513 1524 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
+remenda 1525 1549 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1550 1574 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1575 1583 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1584 1584 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 1.11
+remenda 1585 1599 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 1.11
+remenda 1475 1477 Canato de Bukhara -> Samarcanda (timúridas) 20.86
+remenda 1478 1483 Canato de Bukhara -> Samarcanda (timúridas) 20.86
+remenda 1484 1499 Canato de Bukhara -> Samarcanda (timúridas) 20.86
+remenda 1475 1487 Canatos uzbeques e Badakhshan -> Sultanato Timúrida de Herat 3.64
+remenda 1488 1499 Canatos uzbeques e Badakhshan -> Sultanato Timúrida de Herat 3.64
+remenda 1500 1500 Canatos uzbeques e Badakhshan -> Sultanato Timúrida de Herat 3.64
+remenda 1501 1503 Canatos uzbeques e Badakhshan -> Sultanato Timúrida de Herat 3.64
+remenda 1504 1505 Canatos uzbeques e Badakhshan -> Sultanato Timúrida de Herat 0.55
+remenda 1475 1475 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1476 1477 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1478 1478 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1479 1479 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1480 1480 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1481 1481 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1482 1482 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1483 1483 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1484 1484 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1485 1491 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1492 1495 Príncipe-Bispado de Montenegro -> Principado da Zeta (Crnojević) 0.22
+remenda 1496 1498 Príncipe-Bispado de Montenegro -> Império Otomano 0.22
+remenda 1499 1499 Príncipe-Bispado de Montenegro -> Império Otomano 0.22
+linha solta em mais 61 formas
+religião estendida para trás em 86 territórios
+23812 formas 3219 entidades

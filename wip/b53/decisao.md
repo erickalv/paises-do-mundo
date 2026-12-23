@@ -40,3 +40,11 @@ Primeira parte da etapa 4 (840–1499). O plano previa blocos de 50 anos; este f
 - **Império Inca** pelas etapas da Cliopatria até 1496, com a costa dos chimus; o limite do OpenHistoricalMap é o do auge e só vale desde 1497.
 - **São Tomé** sem colonos até 1484. **Melilla** de Fez até 1496.
 - **Império Asteca** pela forma da Cliopatria, por etapas, com Tlaxcala por dentro. **Hispaniola** taína até 1493.
+
+## Terras dadas cedo demais a um governo (corrigidas também de 1500 em diante)
+A conferência do primeiro ano achou lugares em que o mapa de base, ou o OpenHistoricalMap, dá a terra a um governo décadas antes da hora. As regras ficam em `tools/formato2/remenda.py`, com a área, os anos e a fonte de cada uma, e valem também para os anos 1500–1784, já publicados (issue 75).
+- **Semirechye, norte do Quirguistão e vale do Ili:** apareciam com os oirates já em 1475 e com o Canato Zungar desde 1634. Ficam com os mogóis (Yunus Khan, depois Mahmud de Tasquente) até 1510, e com cazaques e quirguizes depois. Os zungares entram com as campanhas de Galdan (Semirechye, 1681) e de Tsewang Rabtan (Taraz e os quirguizes, 1685). A Cliopatria já dá a Semirechye aos zungares por volta de 1640; sem uma segunda fonte com data, ficou o governo anterior.
+- **Leste de Marrocos** no reino de Fez até 1548. **Derbent** com o Xirvan até 1508. **Colinas de Chittagong** com o Arracão. **Goa** com os bahmânidas até 1489. **Saluzzo** sem o "França" no nome até 1547. **Djaro-Belokani** com a Caquétia até 1615. **Frísia** livre até 1497. **Quizil Cum** com quem tinha Bucara.
+- **Zeta:** a área da Montenegro velha segue os Crnojević até 1495 e os otomanos até 1515.
+- **Nomes da época:** Kutai, Negara Daha, Buton e Berau como reinos antes do islã; Pamir Oriental sem Estado até 1599; Yuan do Norte em toda a Mongólia até 1542; Kokonor sem os mongóis de Ibrahim e Arbus até 1508; Luba, Deogarh, Sambalpur, Akwamu e a costa leste de Sumatra com o nome anterior à fundação do Estado; Bahamas dos lucaios até 1512.
+- **Mayotte** entra com as outras ilhas Comores.

@@ -91,7 +91,8 @@ for n in tem('Reino Oatácida'): ren('1450-1464',n,'Sultanato Merínida'); ren('
 GMI='Gênova (sob o duque de Milão)'; ren('1450-1457 1461-1463',GMI,'República de Gênova'); ren('1458-1460',GMI,'Gênova (domínio francês)')
 NAA='Reino de Nápoles (dinastia de Aragão)'; corta('1450-1464','ITA',bola(12.24,44.14,.17),'Senhorio de Cesena (Malatesta)',[EPA]); ren('1450-1472','Imola (Riario)','Imola (Manfredi)')
 # --- Chipre: Famagusta genovesa até janeiro de 1464
-corta('1450-1463','CYP',bola(33.94,35.12,.12),'Famagusta (Gênova)',tem('Reino do Chipre'))
+ren('1450-1473','Reino de Chipre (Lusignan, sob controle veneziano)','Reino de Chipre (Lusignan)')
+corta('1450-1463','CYP',bola(33.94,35.12,.12),'Famagusta (Gênova)',['Reino de Chipre (Lusignan)'])
 # --- Cáucaso: a Geórgia unida até 1466
 GEO=tem('Reino da Cártlia')+tem('Reino da Cachétia')+tem('Reino da Imerícia')+tem('Reino de Kartli')+tem('Reino de Kakheti')+tem('Reino de Imereti')
 for n in GEO: ren('1450-1465',n,'Reino da Geórgia')

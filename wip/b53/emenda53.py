@@ -190,7 +190,30 @@ def _une(de,para,y0_,y1_,g_=None):
             t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
 _une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
 # ==== acertos só deste bloco
-for _n,_u,_v,_t in (('Sultanato dos Majeerteen',1499,'Clãs majerteens','Clãs'),): antes(_n,_u,_v,_t)
+REMENDA_ATE=1784   # estes blocos já saíram com o erro: corrige também os anos de 1500 em diante
+def crenca(n,ult,r):
+    """até o ano ult a religião do território n (nome atual) é r"""
+    v=E[de31[n]]; d={y:q[2] for q in v.get('r') or [] for y in range(q[0],q[1]+1)}
+    for y in range(A,ult+1): d[y]=r
+    v['r']=junta(d)
+for _n,_u,_v,_t,_r in (('Sultanato dos Majeerteen',1499,'Clãs majerteens','Clãs',None),
+    ('Quirguizes do Pamir Oriental',1599,'Pamir Oriental (pastores, sem Estado)','Terra sem governo',None),   # os quirguizes chegam ao Pamir no séc. XVII
+    ('Sultanato de Kutai',1574,'Reino de Kutai Kartanegara','Reino','Hinduísmo'),   # islã por volta de 1575
+    ('Sultanato de Banjar',1525,'Reino de Negara Daha','Reino','Hinduísmo'),   # Suriansyah, primeiro sultão, em 1526
+    ('Sultanato de Buton',1541,'Reino de Buton','Reino','Hinduísmo'),   # Murhum convertido por volta de 1542
+    ('Sultanato de Berau',1599,'Reino de Berau','Reino','Religiões tradicionais'),
+    ('Reino de Akwamu',1599,'Acãs de Akwamu (chefias)','Chefias',None),   # Estado só a partir do fim do séc. XVI
+    ('Kokonor (mongóis)',1508,'Kokonor (tibetanos e mongóis locais)','Povos independentes',None),   # Ibrahim e Arbus Khan entram na região por volta de 1509
+    ('Mongóis Khalkha',1542,'Yuan do Norte (mongóis do norte)','Canato (Yuan do Norte)',None),   # os khalkhas só são um domínio à parte com Geresenje, depois de Dayan Khan (m. 1517 ou 1543)
+    ('Império Luba',1584,'Chefias lubas','Chefias',None),   # o império é datado de c. 1585
+    ('Reino de Deogarh (gonds)',1579,'Chefias gonds de Deogarh','Chefias',None),   # Jatba, c. 1580
+    ('Reino de Sambalpur',1569,'Reino de Patna (chauhans)','Reino',None),   # Balaram Dev separa Sambalpur de Patna por volta de 1570
+    ('Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)',1629,'Costa leste de Sumatra (chefias malaias e bataks)','Chefias',None),   # Deli e Asahan são do séc. XVII
+    ('Bahamas',1512,'Bahamas (lucaios)','Povos indígenas','Religiões tradicionais')):
+    antes(_n,_u,_v,_t)
+    if _r: crenca(_n,_u,_r)
+for _v in E.values():   # os Bani Khalid só dominam o leste da Arábia a partir de 1669
+    if _v['nomes'][0][2]=='Costa do Cuaite (tribo Bani Khalid)': _v['nomes'][0][2]='Costa do Cuaite (tribos árabes)'
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):
@@ -317,6 +340,20 @@ for n,Y in _an.items():
         v[k_]=junta(d)
     if n==_es.CAM and not v['sit']: v['sit']='estepe quase vazia, percorrida por nogais, tártaros e cossacos'; v.pop('dono',None); v['fontes']=['Wikipedia: Wild Fields']
     print('estepe',n,min(Y),max(Y))
+# ---- terras que o mapa do app dava cedo demais a um governo (remenda.py, comum a todos os blocos)
+import remenda as _re_
+def _cria2(n):
+    e=de31.get(n) or next((k for k,v in E.items() if k[:2]=='c-' and any(q[2]==n for q in v['nomes'])),None) or 'c-'+re.sub('[^a-z]+','-',unicodedata.normalize('NFD',n).encode('ascii','ignore').decode().lower())
+    if e not in E:
+        t,sit,b,art,rl=_re_.FICHA[n]; E[e]=dict(nomes=[[-9999,9999,n]],sit=sit,fontes=['Wikipedia: '+art],band=[[A,B1,b]],t=[[A,B1,t]],r=[[A,B1,rl]],forma=None)
+    return e
+for e,Y in _re_.remenda(B,E,_p,_cria2,NE_,A,globals().get('REMENDA_ATE',B1)).items():
+    v=E[e]
+    for k_ in ('t','r','band','dono'):
+        d={y:q[2] for q in v.get(k_) or [] for y in range(q[0],q[1]+1)}
+        if not d: continue
+        for y in Y: d.setdefault(y,d[min(d,key=lambda z:abs(z-y))])
+        v[k_]=junta(d)
 # ---- terras sem limite combinado (desertos, tribos, povos, emirados): linha solta até 1918; finaliza.py mantém firme o trecho que segue uma fronteira conhecida
 SOLTAS=re.compile(r"^(Povos |Tribos |Clãs |Chefaturas |Tuaregues|Tuat|Emirados? (de Adrar|mouros|de Négede|de Jabal|de Asir)|Imamato do Iêmen|Sultanatos? (do Sul da Arábia|de Ili|dos Majeerteen|de Hobyo|de Sulu)|Estados (da Trégua|Shan|Karenni)|Karategin|Shughnan|Pamir|Cafiristão|Áreas tribais|Kuwait|Jarais|Sacalavas|Maguindanao|Reino Pondo|Xhosas|Puelmapu|Wallmapu|Gran Chaco|Mashco|Yaminawa|Yine|Chan Santa|Contestado|Rio de Oro|Comancheria|Quirguizes|Canatos uzbeques|Principado de Candaar|Kharan|Imamato do Cáucaso|Tihama|Cabília|Emirado de Abd|Fezzan|Namas|Transorânia|Faixa do Nueces|Hereros|Reinos|Reino dos makololos|Zhuz|Baixo Syr|Médio Syr|Canato de (Kokand|Khiva)|Emirado de Bukhara|Circássia|Império Sikh|Ilhas Andamão)")
 SOLTAS2=re.compile(r"^(Campos Selvagens|Cossacos do Don|Grande Horda|Al-Hasa|Assam|Betsimi|Chechênia|Horda de Bukey|Muang Phuan|Colúmbia|Território do Noroeste \(postos|Nova Caledônia|Reino (Ahom|de (Cachar|Jaintia|Siquim|Vientiane|Manipur|Lombok|Ladakh)|Merina|Zulu|Basoto|Mosquito|Tonga)|Manipur|Império Durrani|Emirado de (Diriyah|Herat)|Négede|Ha'il|Afeganistão|Sudão Egípcio|Sultanato Funje|Suazilândia|Xeicados|Baltistão|Canatos? cazaq|Sultanato de Banjar|Cáucaso do Norte|Transvaal|Império de Oió|Reinos rajputes|Amirados do Sind)")   # só até 1799

@@ -12,8 +12,6 @@ Lorena (ocupação borgonhesa)|1475|1475|Carlos, o Temerário|duque da Borgonha|
 Países Baixos Borgonheses (Maria da Borgonha)|1477|1481|Maria da Borgonha|duquesa|Mary of Burgundy
 Condado da Provença|1475|1479|Renato de Anjou|conde|René of Anjou
 Condado da Provença|1480|1480|Carlos III|conde|Charles IV, Duke of Anjou
-Ducado da Bretanha|1475|1487|Francisco II|duque|Francis II, Duke of Brittany
-Ducado da Bretanha|1488|1490|Ana|duquesa|Anne of Brittany
 Coroa de Castela|1475|1478|Isabel I e Fernando V|rainha e rei|Isabella I of Castile
 Coroa de Aragão|1475|1478|João II|rei|John II of Aragon
 Toro e Zamora (Afonso V de Portugal)|1475|1475|Afonso V|rei de Portugal|Afonso V of Portugal
@@ -25,7 +23,6 @@ Imola e Forlì (Riario)|1488|1498|Caterina Sforza|regente|Caterina Sforza
 Reino de Nápoles (dinastia de Aragão)|1475|1493|Fernando I|rei|Ferdinand I of Naples
 Reino de Nápoles (dinastia de Aragão)|1494|1494|Afonso II|rei|Alfonso II of Naples
 Reino de Nápoles (dinastia de Aragão)|1495|1495|Fernando II|rei|Ferdinand II of Naples
-Reino do Chipre|1475|1488|Catarina Cornaro|rainha|Catherine Cornaro
 Condado Palatino de Cefalônia e Zacinto (Tocco)|1475|1478|Leonardo III Tocco|conde palatino|Leonardo III Tocco
 Principado da Zeta (Crnojević)|1475|1489|Ivan Crnojević|senhor|Ivan Crnojević
 Principado da Zeta (Crnojević)|1490|1495|Đurađ Crnojević|senhor|Đurađ Crnojević

@@ -95,7 +95,7 @@ NAA='Reino de Nápoles (dinastia de Aragão)'; ren('1475-1495','Reino de Nápole
 _ap=lambda *p:NE['ITA'].intersection(unary_union([bola(*q) for q in p])); OCI=(16.42,41.27,.09),(17.94,40.63,.11),(18.49,40.15,.09); MNP=(17.1,41.05,.08),(17.22,40.99,.07),(17.3,40.95,.09)
 corta('1475-1494','ITA',_ap(*OCI,*MNP),NAA,[VEN]); corta('1495','ITA',_ap(*OCI),NAA,[VEN]); corta('1480','ITA',_ap((18.49,40.15,.12)),IO,[NAA])   # Otranto otomana de agosto de 1480 a setembro de 1481
 # --- Levante: Chipre reino até fevereiro de 1489; Lepanto, Modon e Coron venezianas até 1499-1500; Lemnos até 1479; os Tocco nas ilhas Jônicas até 1479
-corta('1475-1488','CYP',None,'Reino do Chipre',[VEN]); G_=NE['GRC']
+corta('1475-1488','CYP CYN',None,'Reino de Chipre (Lusignan, sob controle veneziano)',['Reino de Chipre (Veneza)']); G_=NE['GRC']
 corta('1475-1498','GRC',G_.intersection(bola(21.83,38.39,.1)),VEN,[IO]); corta(T,'GRC',G_.intersection(unary_union([bola(21.7,36.85,.13),bola(21.96,36.8,.1)])),VEN,[IO]); corta('1475-1478','GRC',G_.intersection(bola(25.25,39.9,.35)),VEN,[IO])
 CEF,ZAN,LEF=G_.intersection(box(20.3,38.05,20.85,38.52)),G_.intersection(box(20.6,37.6,21.02,37.95)),G_.intersection(box(20.5,38.53,20.98,38.95)); TOC='Condado Palatino de Cefalônia e Zacinto (Tocco)'
 corta('1475-1478','GRC',unary_union([CEF,ZAN,LEF]),TOC,[VEN,IO]); corta('1479-1482 1485-1499','GRC',CEF,IO,[VEN]); corta('1479-1482','GRC',ZAN,IO,[VEN])

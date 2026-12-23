@@ -11,11 +11,10 @@ Saxônia (Ernesto e Alberto, governo conjunto)|Eleitorado do Sacro Império Roma
 Senhorio das Ilhas (MacDonald)|Senhorio|dos MacDonald, quase independente do rei da Escócia, até o confisco de 1493|blank|Lord of the Isles
 Estado Borgonhês (Carlos, o Temerário)|Conjunto de ducados e condados|a Borgonha, o Franco-Condado e os Países Baixos do duque Carlos, morto diante de Nancy em 5 de janeiro de 1477|blank|Burgundian State
 Países Baixos Borgonheses (Maria da Borgonha)|Conjunto de ducados e condados|da duquesa Maria, casada com Maximiliano de Habsburgo em agosto de 1477 e morta em março de 1482|blank|Burgundian Netherlands
-Lorena (ocupação borgonhesa)|Ocupação militar|Carlos, o Temerário, tomou Nancy em novembro de 1475; o duque René II voltou em outubro de 1476|=Estado Borgonhês (Carlos, o Temerário)|Duchy of Lorraine
+Lorena (ocupação borgonhesa)|Ocupação militar|Carlos, o Temerário, tomou Nancy em novembro de 1475; o duque René II voltou em outubro de 1476|blank|Duchy of Lorraine
 Principado-Bispado de Liège (protetorado borgonhês)|Principado-bispado do Sacro Império Romano|sob o duque da Borgonha desde 1468, até a morte de Carlos em 1477|blank|Prince-Bishopric of Liège
 Franco-Condado (ocupação francesa)|Ocupação militar|tomado por Luís XI em 1479 e devolvido aos Habsburgo pelo tratado de Senlis, em maio de 1493|=Reino da França|Franche-Comté
 Condado da Provença|Condado|de Renato de Anjou e do sobrinho Carlos, que o deixou ao rei da França em dezembro de 1481|blank|County of Provence
-Ducado da Bretanha|Ducado|de Francisco II e da filha Ana, que se casou com Carlos VIII da França em dezembro de 1491|blank|Duchy of Brittany
 Coroa de Castela|Reino|de Isabel I e do marido, Fernando, desde dezembro de 1474|blank|Crown of Castile
 Coroa de Aragão|Conjunto de reinos|de João II até janeiro de 1479; depois, do filho Fernando II, já rei em Castela|blank|Crown of Aragon
 Toro e Zamora (Afonso V de Portugal)|Ocupação militar|praças do rei de Portugal na Guerra da Sucessão de Castela, em 1475 e 1476|=Reino de Portugal|War of the Castilian Succession
@@ -28,7 +27,6 @@ Forlì (Ordelaffi)|Senhorio|dos Ordelaffi, vassalos do papa, até 1480|blank|Ord
 Imola (Riario)|Senhorio|de Girolamo Riario, sobrinho do papa Sisto IV, desde 1473|blank|Girolamo Riario
 Imola e Forlì (Riario)|Senhorio|de Girolamo Riario e, depois de 1488, da viúva, Caterina Sforza|blank|Caterina Sforza
 Reino de Nápoles (dinastia de Aragão)|Reino|de Fernando I e dos sucessores; Carlos VIII da França ocupou a capital de fevereiro a julho de 1495|blank|Kingdom of Naples
-Reino do Chipre|Reino|dos Lusignan; a viúva Catarina Cornaro o entregou a Veneza em fevereiro de 1489|blank|Kingdom of Cyprus
 Condado Palatino de Cefalônia e Zacinto (Tocco)|Condado|de Leonardo III Tocco, último senhor latino do Epiro, expulso pelos otomanos em 1479|blank|County palatine of Cephalonia and Zakynthos
 Principado da Zeta (Crnojević)|Principado|de Ivan e Đurađ Crnojević, com capital em Cetinje desde os anos 1480, até 1496|blank|Zeta under the Crnojevići
 Krk (Frangipani)|Condado|do conde Ivan Frangipani, até Veneza tomar a ilha em 1480|blank|Krk
