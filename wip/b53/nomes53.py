@@ -59,7 +59,7 @@ ren('1475-1496','Suécia (União de Kalmar, sob João I)','Suécia (União de Ka
 corta('1475-1481','GBR',bola(-2.01,55.78,.07),'Reino da Escócia',tem('Reino da Inglaterra')); corta('1475-1492','GBR',unary_union([box(-8.8,56.7,-6.95,58.6),box(-7.2,57.75,-6.1,58.6),box(-6.95,56.95,-5.72,57.75),box(-7,56.25,-5.72,56.95),box(-6.6,55.5,-5.68,56.25)]),'Senhorio das Ilhas (MacDonald)',tem('Reino da Escócia'))
 # --- Estado borgonhês até a morte de Carlos em Nancy (5 de janeiro de 1477); depois Maria (até março de 1482) e os Habsburgo
 BUR='Estado Borgonhês (Carlos, o Temerário)'; PBM='Países Baixos Borgonheses (Maria da Borgonha)'; GUE='Ducado de Gueldres'; FCO=tem('Franco-Condado'); LOR=tem('Ducado da Lorena')+tem('Ducados de Lorena'); PBX=[PBH]+tem('Países Baixos')
-corta('1475-1476','BEL NLD LUX FRA DEU',None,BUR,PBX+[GUE]+FCO); corta('1475-1476','FRA',adm('FRA',"Côte-d'Or",'Saône-et-Loire','Somme').union(bola(1.62,50.72,.2).intersection(NE['FRA'])),BUR,[RFE])
+corta('1475-1476','BEL NLD LUX FRA DEU',None,BUR,PBX+[GUE]+FCO); corta('1475-1476','FRA',adm('FRA',"Côte-d'Or",'Saône-et-Loire','Somme').union(unary_union([bola(1.62,50.72,.2),bola(3.57,47.8,.2),bola(4.37,48.11,.1)]).intersection(NE['FRA'])),BUR,[RFE])
 corta('1477-1481','BEL NLD LUX FRA DEU',None,PBM,PBX); corta('1481','NLD DEU',None,PBM,[GUE]); corta('1482-1491','NLD DEU',None,PBH,[GUE])
 corta('1475','FRA',adm('FRA','Meurthe-et-Moselle','Vosges','Moselle'),'Lorena (ocupação borgonhesa)',LOR); ren('1475-1476','Principado-Bispado de Liège','Principado-Bispado de Liège (protetorado borgonhês)')
 corta('1477-1491','FRA',adm('FRA','Pas-de-Calais').difference(bola(2.26,50.75,.17)),RFE,[PBM]+PBX); corta('1479-1492','FRA',None,'Franco-Condado (ocupação francesa)',FCO)
@@ -105,6 +105,9 @@ KAS,MGT=tem('Kashgar e Khotan'),tem('Mogulistão'); corta('1475-1479','CHN',bola
 corta('1475-1484','STP',None,NADA); corta('1475-1493','DOM HTI',None,NADA)
 AZN='Império Asteca'; corta(T,'MEX GTM',None,NADA,[AZN]); AZT=lambda y:cl('Aztec Triple Alliance',y).intersection(NE['MEX'].union(NE['GTM'])).difference(bola(-98.17,19.35,.22))
 for t,y in (('1475-1480',1478),('1481-1485',1484),('1486-1491',1490),('1492-1499',1498)): corta(t,'MEX GTM',AZT(y),AZN,[None])
+# Império Inca por etapas, pela Cliopatria, mais a costa chimu (tomada por volta de 1470); o limite do OpenHistoricalMap é o do auge, de 1497 em diante
+INC='Império Inca'; IP='PER BOL ECU CHL ARG COL'; IW=unary_union([NE[a] for a in IP.split()]); corta('1475-1496',IP,None,NADA,[INC])
+for t,y in (('1475-1481',1478),('1482-1496',1490)): corta(t,IP,cl('Inca Empire',y).union(cl('Chimu Empire',1470)).buffer(.02).intersection(IW),INC,[None])
 exec(open('africa53.py').read())
 for y in ANOS:
     for a in D[y]:

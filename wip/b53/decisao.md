@@ -37,5 +37,6 @@ Primeira parte da etapa 4 (840–1499). O plano previa blocos de 50 anos; este f
 - **Kotte** reina sobre todo o litoral do Ceilão.
 
 ## África e Américas
+- **Império Inca** pelas etapas da Cliopatria até 1496, com a costa dos chimus; o limite do OpenHistoricalMap é o do auge e só vale desde 1497.
 - **São Tomé** sem colonos até 1484. **Melilla** de Fez até 1496.
 - **Império Asteca** pela forma da Cliopatria, por etapas, com Tlaxcala por dentro. **Hispaniola** taína até 1493.

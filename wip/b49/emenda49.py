@@ -227,6 +227,8 @@ def fundo(pt,a,b,r=.6):
     g=_p(g.difference(unary_union([h['g'].buffer(.004) for h in B if h['z'] and h['y0']<=b and h['y1']>=a and h['g'].intersects(g)]))); assert g.contains(P),pt
     B.append(dict(y0=a,y1=b,c=0,z=1,e=ent(NM[f['e']]),g=g,f=f['f'])); print('fundo',pt,NM[f['e']],a,b,round(g.area,2))
 fundo((78.1,18.67),B1+1,1686); fundo((74.53,20.55),B1+1,1637)
+# Ryukyu inteiro, com a forma do bloco seguinte (as ilhas são estreitas demais para a grade que escolhe as formas)
+if not any(r['e']=='c-reino-de-ryukyu' and r['y0']<=1575<=r['y1'] for r in B): next(r for r in B if r['e']=='c-reino-de-ryukyu' and r['y0']==1600)['y0']=1575
 engole((63.38,45.98),(62.7,46.0),A,B1)          # Baikonur é arrendada à Rússia desde 1994: a linha de hoje tinha entrado no mapa antigo
 engole((-55.19,-31.16),(-55.6,-31.35),A,B1)     # fronteira do Brasil com o Uruguai
 engole((-87.8,41.71),(-87.86,41.12),A,B1)       # Chicago: terra dos potawatomis até o forte Dearborn (1803)

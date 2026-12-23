@@ -82,7 +82,7 @@ corta('1450-1472','FRA',adm('FRA','Gers'),'Condado de Armagnac',[RFE])
 # --- Península Ibérica: a guerra civil catalã; Rossilhão francês de 1463 a 1472; Gibraltar granadina até agosto de 1462; Tânger e Arzila até agosto de 1471; Alcácer-Ceguer até outubro de 1458
 CAS,ARA,GRA='Coroa de Castela','Coroa de Aragão','Emirado de Granada'; ren(T,'Toro e Zamora (Afonso V de Portugal)',CAS)
 corta('1450-1462 1473-1474','FRA',adm('FRA','Pyrénées-Orientales'),ARA,[RFE]); corta('1450-1461','ESP',em('ESP',(-5.35,36.14,.08),(-4.39,37.1,.12)),GRA,[CAS])
-corta('1462-1471','ESP',adm('ESP','Barcelona','Girona'),'Principado da Catalunha (em revolta contra João II)',[ARA])
+corta('1462-1471','ESP',adm('ESP','Barcelona','Gerona'),'Principado da Catalunha (em revolta contra João II)',[ARA])
 MRI=lambda y:'Sultanato Merínida' if y<1465 else 'Reino de Fez (xerife al-Juti)'; POR=(tem('Reino de Portugal')+tem('Portugal'))[0]; TNG=lambda *q:unary_union([bola(*p) for p in q])
 for t,q,n in (('1450-1464',((-5.81,35.77,.12),(-6.04,35.47,.1)),'Sultanato Merínida'),('1465-1470',((-5.81,35.77,.12),(-6.04,35.47,.1)),'Reino de Fez (xerife al-Juti)'),('1450-1457',((-5.56,35.85,.07),),'Sultanato Merínida')): corta(t,'MAR',TNG(*q),n,[POR])
 for n in tem('Reino Oatácida'): ren('1450-1464',n,'Sultanato Merínida'); ren('1465-1471',n,'Reino de Fez (xerife al-Juti)')
@@ -100,6 +100,9 @@ if SUL: corta('1450-1456','PHL MYS',None,NADA,SUL)
 # --- Américas: Império Asteca por etapas
 AZN='Império Asteca'; corta(T,'MEX GTM',None,NADA,[AZN]); AZT=lambda y:cl('Aztec Triple Alliance',y).intersection(NE['MEX'].union(NE['GTM'])).difference(bola(-98.17,19.35,.22))
 for t,y in (('1450-1457',1454),('1458-1468',1463),('1469-1474',1472)): corta(t,'MEX GTM',AZT(y),AZN,[None])
+# Império Inca e reino chimu pela Cliopatria; a queda de Chan Chan por volta de 1470
+INC='Império Inca'; IP='PER BOL ECU CHL ARG COL'; IW=unary_union([NE[a] for a in IP.split()]); CHM=cl('Chimu Empire',1460).intersection(IW); corta(T,IP,None,NADA,[INC])
+corta('1450-1470',IP,cl('Inca Empire',1460).intersection(IW).difference(CHM),INC,[None]); corta('1471-1474',IP,cl('Inca Empire',1460).union(CHM).buffer(.02).intersection(IW),INC,[None]); corta('1450-1470','PER ECU',CHM,'Reino Chimú',[None])
 exec(open('africa54.py').read())
 for y in ANOS:
     for a in D[y]:

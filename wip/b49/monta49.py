@@ -24,7 +24,7 @@ for z in sorted(Z2,key=lambda z:(z[0],z[1])):
 print('zonas',round(time.time()-T0),flush=True)
 FICA_VELHO=set()
 # estreitos demais para a grade de 0,1 grau: Olivença (portuguesa até 1801) e as praças genovesas da Córsega
-FORCA={('Reino de Portugal',y) for y in ANOS}|{('República de Gênova',y) for y in ANOS}
+FORCA={(n,y) for y in ANOS for n in ('Reino de Portugal','Reino de Ryukyu')}|{('República de Gênova',y) for y in ANOS}
 MOT=collections.defaultdict(list); P={}; usa=collections.defaultdict(set)
 for y in ANOS:
     N=collections.defaultdict(list)

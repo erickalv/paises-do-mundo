@@ -78,7 +78,7 @@ def troca(area,de,para,a,b):
             f.update(y0=max(a,f['y0']),y1=min(b,f['y1']),g=g); n+=1
         assert n,(e_,a,b)
 # situações deste bloco que seguem depois de 1574 (o bloco seguinte não as tinha): {nome: último ano em 31/dez}
-ESTENDE={'Umerkot (rajputes sodhas)':1589}
+ESTENDE={}
 from shapely.geometry import Point,Polygon
 bola=lambda x,y,r:Point(x,y).buffer(r)
 # ---- acertos nos blocos seguintes (1575 em diante) achados ao desenhar 1550-1574
@@ -219,7 +219,8 @@ def fundo(pt,a,b,r=.6):
     P=Point(pt); f=next(f for f in F3 if f['z'] and f['y0']<=B1<=f['y1'] and f['g'].contains(P)); g=f['g'].buffer(0).intersection(P.buffer(r))
     g=_p(g.difference(unary_union([h['g'].buffer(.004) for h in B if h['z'] and h['y0']<=b and h['y1']>=a and h['g'].intersects(g)]))); assert g.contains(P),pt
     B.append(dict(y0=a,y1=b,c=0,z=1,e=ent(NM[f['e']]),g=g,f=f['f'])); print('fundo',pt,NM[f['e']],a,b,round(g.area,2))
-fundo((78.1,18.67),B1+1,1686); fundo((78.53,19.67),B1+1,1595); fundo((74.53,20.55),B1+1,1637)
+# Ryukyu inteiro, com a forma do bloco seguinte (as ilhas são estreitas demais para a grade que escolhe as formas)
+if not any(r['e']=='c-reino-de-ryukyu' and r['y0']<=1550<=r['y1'] for r in B): next(r for r in B if r['e']=='c-reino-de-ryukyu' and r['y0']==1575)['y0']=1550
 engole((63.38,45.98),(62.7,46.0),A,B1)          # Baikonur é arrendada à Rússia desde 1994: a linha de hoje tinha entrado no mapa antigo
 engole((-55.19,-31.16),(-55.6,-31.35),A,B1)     # fronteira do Brasil com o Uruguai
 engole((-87.8,41.71),(-87.86,41.12),A,B1)       # Chicago: terra dos potawatomis até o forte Dearborn (1803)

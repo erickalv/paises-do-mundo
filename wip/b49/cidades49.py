@@ -51,7 +51,7 @@ Ferrara 11.62 44.84|1575 Ducado de Ferrara;1597 Ducado de Ferrara;1598 Estados P
 Módena 10.93 44.65|1575 Ducado de Ferrara;1598 Ducado de Módena
 Riga 24.11 56.95|1580 Cidade Livre de Riga;1581 República das Duas
 Reval 24.75 59.44|1575 Suécia;1577 Suécia
-Narva 28.19 59.38|1580 Livônia (ocu;1581 Suécia;1599 Suécia
+Narva 28.12 59.36|1580 Livônia (ocu;1581 Suécia;1599 Suécia
 Tartu 26.72 58.38|1575 Livônia (ocu;1581 Livônia (ocu;1582 República das Duas
 Cēsis 25.27 57.31|1576 República das Duas;1577 Livônia (ocu;1578 República das Duas
 Põltsamaa 25.97 58.65|1575 Reino da Livônia;1577 Reino da Livônia;1578 Suécia
@@ -116,7 +116,7 @@ Arzila -6.04 35.47|1576 Sultanato Saa;1577 Arzila (Portugal;1588 Arzila (Portuga
 Timbuctu -3.0 16.77|1575 Império Songai;1590 Império Songai;1591 Paxalato
 Gao -.04 16.27|1575 Império Songai;1590 Império Songai
 Luanda 13.24 -8.84|1575 Reino do Congo;1576 Angola (Port
-Mombaça 39.67 -4.05|1575 Sultanato de Mom;1592 Sultanato de Mom;1593 Mombaça (Port
+Mombaça 39.65 -4.04|1575 Sultanato de Mom;1592 Sultanato de Mom;1593 Mombaça (Port
 San_Luis_Potosí -100.98 22.15|1575 Grande Chich;1589 Grande Chich;1590 Vice-Reino da Nova Esp
 Angol -72.7 -37.8|1575 Capitania-Geral do Chile;1598 Capitania-Geral do Chile;1599 Wallmapu
 Buenos_Aires -58.4 -34.65|1579 Puelmapu;1580 Vice-Reino do Peru

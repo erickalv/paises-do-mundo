@@ -45,3 +45,4 @@ Segunda parte do bloco 4.1 (1450–1499), com a queda de Constantinopla, da Sér
 - **Tombuctu** dos tuaregues até 1467 (um artigo dá 1469 para o pedido de proteção; ficou a data mais repetida, 1468). **Djenné** livre até 1472.
 - **Iêmen** rassúlida até 1453.
 - **Império Asteca** pela forma da Cliopatria, por etapas.
+- **Império Inca** pela etapa da Cliopatria; o **reino chimú** até 1470, a data mais repetida para a queda de Chan Chan.

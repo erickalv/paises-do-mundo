@@ -69,3 +69,7 @@ Primeira parte do bloco 3.10 (1550–1599). Aqui cabem a revolta dos Países Bai
 - **Índias Orientais Holandesas** só onde a Companhia mandava: Amboina desde 1605, o forte de Ternate desde 1607, Banda desde 1621, Manado desde 1658. O norte de Celebes, Halmahera, Ceram e Buru ficam com **Ternate e Tidore e seus tributários** até 1682 (Ternate vira vassala em 1683). Belitung (até 1811) e Kuantan (até 1899) ficam com os reinos do arquipélago.
 - Nomes que apareciam cedo demais agora mudam com o ano: Timor Português (1702), emirado de Bani Khalid (1669), Reino de Lombok (1740), xarifes de Abu Arish (só desde 1800, por falta de data mais antiga), rei de Beri (1600), azandes (1700), Lagos (1630), Daomé (1600), Bemba (1700), Lozi (1600), Taqali (1750), Denkyira (1600), Shaigiya (1690), sultanato de Darfur (1603), confederação dos betsimisarakas (1700), orlams (1780). Antes dessas datas vale um nome neutro ou o do reino que mandava ali. Onde o artigo só dá o século, ficou o começo do século.
 - **Artois, Cambrésis e Flandres do sul** são dos Países Baixos Espanhóis, com os limites de 1600.
+- **Ryukyu** aparece inteiro, com Amami, em todos os anos do bloco.
+
+## Correções que valem depois de 1599
+- **Nizamabad** e a margem sul do Godavari com Golconda até 1686, e **Malegaon** com Baglana até 1637: nos blocos seguintes a área ficava com os mogóis por falta de cidade própria.
