@@ -326,7 +326,11 @@ def _cria2(n):
     if e not in E:
         t,sit,b,art,rl=_re_.FICHA[n]; E[e]=dict(nomes=[[-9999,9999,n]],sit=sit,fontes=['Wikipedia: '+art],band=[[A,B1,b]],t=[[A,B1,t]],r=[[A,B1,rl]],forma=None)
     return e
-for e,Y in _re_.remenda(B,E,_p,_cria2,NE_,A,globals().get('REMENDA_ATE',B1)).items():
+_ganhou=_re_.remenda(B,E,_p,_cria2,NE_,A,globals().get('REMENDA_ATE',B1))
+# interior do Brasil até 1869, pelas datas das vilas (issue 76); de 1534 em diante, então só este bloco chama: os anteriores não têm governo ali
+import brasil as _br_
+for e,Y in _br_.brasil(B,E,_p,_cria2,NE_,1534,1869).items(): _ganhou.setdefault(e,set()).update(Y)
+for e,Y in _ganhou.items():
     v=E[e]
     for k_ in ('t','r','band','dono'):
         d={y:q[2] for q in v.get(k_) or [] for y in range(q[0],q[1]+1)}
@@ -364,4 +368,5 @@ for v in E.values():
             if a<=b_: q.append([a,min(b,b_),VELHAS[n_]])
             if b>b_: q.append([max(a,b_+1),b,x])
         v['t']=q
+B=[f for f in B if not (f['e']=='c-reino-de-chipre-veneza' and f['y1']<=1488)]   # bases britânicas de hoje: seguiam o reino de Chipre
 pickle.dump((B,E),open('bloco.pkl','wb')); print(len(B),'formas',len(E),'entidades')

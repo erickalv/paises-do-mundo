@@ -355,8 +355,9 @@ pers|IR|sh|1400-1424|Kerman@30.28,57.08;Bam@29.1,58.36;Sirjan@29.45,55.68;Rafsan
 pers|IR|jl|1411-1420|Hoveyzeh@31.46,48.07;Ahvaz@31.32,48.67;Shushtar@32.05,48.86;Dezful@32.38,48.4;Khorramshahr@30.44,48.17
 pers|IR|sh|1400-1410|Hoveyzeh@31.46,48.07;Ahvaz@31.32,48.67;Shushtar@32.05,48.86;Dezful@32.38,48.4;Khorramshahr@30.44,48.17
 pers|IR|sh|1421-1424|Hoveyzeh@31.46,48.07;Ahvaz@31.32,48.67;Shushtar@32.05,48.86;Dezful@32.38,48.4;Khorramshahr@30.44,48.17
+pers|IR|ti|1400-1424|Lar@27.68,54.34;Jiroft@28.68,57.74;Kahnuj@27.95,57.7
 pers|IR|gl|1400-1424|Rasht@37.28,49.58;Lahijan@37.2,50.0;Sari@36.57,53.06;Amol@36.47,52.35;Babol@36.54,52.68;Ramsar@36.92,50.65;Nowshahr@36.65,51.5;Astara Sul@38.2,48.8
-pers|IR|x|1400-1424|Lar@27.68,54.34;Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Zabol@31.03,61.5;Khash@28.22,61.21;Jiroft@28.68,57.74;Kahnuj@27.95,57.7
+pers|IR|x|1400-1424|Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Zabol@31.03,61.5;Khash@28.22,61.21
 anat|TR|ot|1400-1401|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Silifke@36.38,33.93;Karaman@37.18,33.22;Mut@36.64,33.44;Kayseri@38.73,35.48;Sivas@39.75,37.02;Tokat@40.31,36.55;Suşehri@40.16,38.09;Yozgat@39.82,34.8;Çankırı@40.60,33.62;Çorum;Amasya;Ankara;Safranbolu;Ordu;Akşehir;Antalya;Isparta;Bursa;Manisa;Balıkesir;Eskişehir;Muğla;Bolu;İznik;Bergama;Samsun;Kastamonu;Boyabat;Kütahya;Uşak;Simav;Denizli;İzmir;Tire;Aydın
 anat|TR|km|1402-1424|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Silifke@36.38,33.93;Karaman@37.18,33.22;Mut@36.64,33.44
 anat|TR|km|1402-1418|Kayseri@38.73,35.48

@@ -99,6 +99,8 @@ corta('1300-1305','KAZ KGZ CHN MNG',Polygon([(74.2,43.0),(76.5,42.7),(80.2,42.1)
 # --- Índia e sudeste da Ásia: as anexações de Délhi e os reinos entram por cidades em zonas60.py; Hue de Champa até 1306; Myinsaing até 1312; Kurunegala desde c. 1300
 corta('1300-1305','VNM',adm('VNM','Quảng Trị','Thừa Thiên - Huế','Thua Thien - Hue','Quang Tri'),'Champa',T_('Đại Việt'))
 rt('1300-1312','Reino de Pinya','Reino de Myinsaing'); rt('1300-1314','Reino de Sagaing','Reino de Myinsaing'); rt('1313-1314','Reino de Sagaing','Reino de Pinya')
+# --- Caffa: tomada por Tokhta em 1308 e refundada pelos genoveses cinco anos depois. Wikipedia: Gazaria (Genoese colonies)
+corta('1308-1312','UKR RUS',None,HOO,['Gazária (colônias genovesas)'])
 exec(open('africa60.py').read())
 for y in ANOS:
     for a in D[y]:

@@ -37,7 +37,7 @@ def em(cc,*q): return NE[cc].intersection(unary_union([bola(*p) for p in q]))
 # --- Rússia: Yaroslavl até 1463, Rostov até 1474, a Grande Perm até 1472, Ustyug de Dmitri Shemyaka até 1452
 corta('1450-1462','RUS',em('RUS',(39.89,57.63,.75),(38.85,58.05,.55)),'Principado de Yaroslavl',[GPM]); corta('1450-1473','RUS',em('RUS',(39.41,57.19,.28)),'Principado de Rostov',[GPM,'Principado de Yaroslavl'])
 corta('1450-1451','RUS',em('RUS',(46.3,60.76,.8)),'Ustyug (Dmitri Shemyaka)',[GPM,'República de Novgorod']); corta('1452-1474','RUS',em('RUS',(46.3,60.76,.8)),GPM,['República de Novgorod'])   # Ustyug já era dos príncipes de Moscou
-corta('1450-1471','RUS',box(54.2,59.5,59,62.3).intersection(NE['RUS']),'Grande Perm',[GPM,'República de Novgorod'])
+corta('1450-1471','RUS',box(54.2,59.5,59,62.3).intersection(NE['RUS']),'Grande Perm',[GPM,'República de Novgorod']); corta('1472-1474','RUS',box(54.2,59.5,59,62.3).intersection(NE['RUS']),GPM,['República de Novgorod'])
 # --- Ordem Teutônica: Neumark até 1455 (o resto da Prússia em 'les'); Rügen e Pomerânia sem mudança
 OTT=tem('Estado da Ordem'); ren('1450-1465',OTT[0],'Estado da Ordem Teutônica'); NMK=novo('State of the Teutonic Order',1450,'POL','DEU').difference(box(16.9,52,24,56)); corta('1450-1454','POL DEU',NMK,'Estado da Ordem Teutônica',tem('Eleitorado de Brandemburgo')+tem('Marca de Brandemburgo'))
 corta('1450-1456','POL',em('POL',(19.24,50.04,.2)),'Ducado de Oświęcim',tem('Reino da Polônia')+tem('Polônia'))
@@ -53,7 +53,7 @@ corta('1450-1455','GRC',G_.intersection(box(22.75,37.95,24.1,38.5)).difference(b
 corta('1450-1461','GRC',G_.intersection(box(25.8,38.9,26.65,39.45)),GAT,[IO]); corta('1450-1455','GRC',G_.intersection(unary_union([box(24.95,39.75,25.5,40.05),box(24.45,40.5,24.85,40.85),box(25.4,40.35,25.75,40.55)])),GAT,[IO,VEN])
 corta('1456-1463','GRC',G_.intersection(box(24.95,39.75,25.5,40.05)),IO,[VEN]); corta('1450-1459','GRC',G_.intersection(box(20.9,38.33,21.6,38.75)),'Condado Palatino de Cefalônia e Zacinto (Tocco)',[IO])
 # --- Crimeia: Caffa e Soldaia genovesas até junho de 1475; Theodoro até dezembro
-corta(T,'UKR RUS',unary_union([bola(35.38,45.03,.33),bola(34.97,44.85,.22),bola(36.47,45.35,.22)]).union(box(33.55,44.35,34.6,44.52)),'Gazária (colônias genovesas)',[IO]+tem('Canato da Crimeia')); corta(T,'UKR',Polygon([(33.55,44.53),(33.6,44.66),(33.85,44.73),(34.15,44.66),(34.45,44.8),(34.62,44.76),(34.5,44.62),(34.15,44.5)]),'Principado de Theodoro',None)
+corta(T,'UKR RUS',unary_union([bola(35.38,45.03,.33),bola(34.97,44.85,.22),bola(36.47,45.35,.22)]).union(box(33.55,44.35,34.6,44.52)),'Gazária (colônias genovesas)',[IO]+tem('Canato da Crimeia')); corta(T,'UKR RUS',Polygon([(33.55,44.53),(33.6,44.66),(33.85,44.73),(34.15,44.66),(34.45,44.8),(34.62,44.76),(34.5,44.62),(34.15,44.5)]),'Principado de Theodoro',None)
 # --- Boêmia: Matias só desde 1469; antes, o reino inteiro
 LAU='Morávia, Silésia e Lusácia (Matias Corvino)'; BOE=tem('Reino da Boêmia'); ren('1450-1468',LAU,BOE[0]); ren('1458-1470',BOE[0],'Reino da Boêmia (Jorge de Poděbrady)'); ren('1450-1457',BOE[0],'Reino da Boêmia')
 # --- Áustria: Ladislau, o Póstumo, de setembro de 1452 a novembro de 1457; Alberto VI na Alta Áustria de 1458 a dezembro de 1463 e em Viena desde dezembro de 1462; os condes de Cilli até novembro de 1456

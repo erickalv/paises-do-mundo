@@ -316,10 +316,11 @@ Forlì (Ordelaffi) <- Estados Papais: 25 anos 1450-1474 max 533
 Fox <- Ojíbuas: 25 anos 1450-1474 max 175
 Fox <- Povos indígenas: 25 anos 1450-1474 max 1066
 Frísia (governo do duque da Saxônia) <- fora: 25 anos 1450-1474 max 3724
-Gazária (colônias genovesas) <- Canato da Crimeia: 25 anos 1450-1474 max 2013
+Gazária (colônias genovesas) <- Canato da Crimeia: 25 anos 1450-1474 max 2455
 Grande Horda <- fora: 25 anos 1450-1474 max 192811
 Grande Horda Nogai <- Corásmia (Sultanato Timúrida de Herat): 15 anos 1450-1474 max 87
 Grande Horda Nogai <- fora: 25 anos 1450-1474 max 223266
+Grande Perm <- fora: 22 anos 1450-1471 max 80991
 Groninga e Ommelanden <- fora: 25 anos 1450-1474 max 2449
 Grão-Ducado da Lituânia <- Campos Selvagens (estepe): 25 anos 1450-1474 max 76693
 Grão-Ducado da Lituânia <- Canato da Crimeia: 25 anos 1450-1474 max 1078
@@ -344,7 +345,7 @@ Grão-Principado de Moscou <- República de Novgorod: 25 anos 1450-1474 max 9631
 Grão-Principado de Moscou <- República de Pskov: 25 anos 1450-1474 max 12028
 Grão-Principado de Moscou <- Sultanato Timúrida de Herat: 1 anos 1451-1451 max 4550
 Grão-Principado de Moscou <- Transbaikália (buriates e evenques): 25 anos 1450-1474 max 354794
-Grão-Principado de Moscou <- fora: 25 anos 1450-1474 max 9535889
+Grão-Principado de Moscou <- fora: 25 anos 1450-1474 max 9599347
 Grão-Principado de Riazã <- Canato de Cazã: 25 anos 1450-1474 max 6761
 Grão-Principado de Riazã <- Grão-Principado de Moscou: 25 anos 1450-1474 max 16808
 Grão-Principado de Riazã <- fora: 25 anos 1450-1474 max 62848
@@ -590,6 +591,7 @@ Principado de Schwarzburg-Sondershausen <- Eleitorado de Brandemburgo: 25 anos 1
 Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1450-1474 max 77
 Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1450-1474 max 626
 Principado de Sedan <- Reino da França: 25 anos 1450-1474 max 321
+Principado de Theodoro <- Canato da Crimeia: 25 anos 1450-1474 max 1235
 Principado de Waldeck <- Eleitorado de Brandemburgo: 25 anos 1450-1474 max 309
 Principado de Waldeck <- Landgraviato de Hesse: 8 anos 1450-1457 max 388
 Principado de Waldeck <- fora: 25 anos 1450-1474 max 853
@@ -778,7 +780,7 @@ República de Lucca <- fora: 21 anos 1450-1470 max 89
 República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 1450-1474 max 83
 República de Novgorod <- Grão-Principado de Moscou: 25 anos 1450-1474 max 45251
 República de Novgorod <- República de Pskov: 25 anos 1450-1474 max 8225
-República de Novgorod <- fora: 25 anos 1450-1474 max 707342
+República de Novgorod <- fora: 25 anos 1450-1474 max 639335
 República de Pskov <- República de Novgorod: 25 anos 1450-1474 max 1082
 República de Pskov <- fora: 25 anos 1450-1474 max 67
 República de Veneza <- Despotado da Moreia: 10 anos 1450-1459 max 491

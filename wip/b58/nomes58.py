@@ -123,6 +123,8 @@ AYU=um('Reino de Ayutthaya');
 for a,b in (('Lavo Kingdom','Reino de Lavo (Lopburi)'),('Suphannaphum Kingdom','Reino de Suphannaphum'),('Phetchaburi Kingdom','Reino de Phetchaburi')): corta('1350','THA MMR KHM LAO',novo(a,1350),b,[AYU])
 for n in tem('Reino de Lan Xang')+tem('Lan Xang'): ren('1350-1352',n,'Principados laos (Muang Sua e Muang Phuan)')
 corta('1353-1356','KHM THA',em('KHM',(103.87,13.41,.75)),'Angkor (ocupação de Ayutthaya)',[um('Reino do Camboja','Império Khmer')])
+# --- Crimeia: Theodoro atestado desde c. 1362 (antes, Horda de Ouro); Soldaia tomada pelos genoveses em julho de 1365; Caffa genovesa desde 1266. Wikipedia: Principality of Theodoro; Sudak; Gazaria (Genoese colonies)
+corta('1350-1361','UKR RUS',None,HOO,['Principado de Theodoro']); corta('1350-1364','UKR RUS',box(33,44,35.12,45.2).union(box(36,45,37,46)),HOO,['Gazária (colônias genovesas)'])
 exec(open('africa58.py').read())
 for y in ANOS:
     for a in D[y]:

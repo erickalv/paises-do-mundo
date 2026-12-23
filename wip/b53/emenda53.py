@@ -386,4 +386,5 @@ for v in E.values():
             if a<=b_: q.append([a,min(b,b_),VELHAS[n_]])
             if b>b_: q.append([max(a,b_+1),b,x])
         v['t']=q
+B=[f for f in B if not (f['e']=='c-reino-de-chipre-veneza' and f['y1']<=1488)]   # bases britânicas de hoje: seguiam o reino de Chipre
 pickle.dump((B,E),open('bloco.pkl','wb')); print(len(B),'formas',len(E),'entidades')

@@ -29,7 +29,7 @@ Rodes 28.22 36.44|1309 Império Biz
 Constantinopla 28.95 41.02|1300 Império Biz;1324 Império Biz
 Konya 32.48 37.87|1300 Sultanato de Rum;1307 Sultanato de Rum;1308 Beilhique de Kar
 Kastamonu 33.78 41.38|1308 Sultanato de Rum;1309 Beilhique de Can
-Sinop 35.15 42.02|1321 Sinop;1322 Beilhique de Can
+Sinop 35.08 41.97|1321 Sinop;1322 Beilhique de Can
 Manisa 27.43 38.61|1312 Império Biz;1313 Beilhique de Sar
 Milão 9.19 45.46|1301 Senhorio de Milão (Vis;1302 Senhorio de Milão (Del;1311 Senhorio de Milão (Vis
 Pádua 11.88 45.41|1317 Comuna de Pád;1318 Senhorio de Pád

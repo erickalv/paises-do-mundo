@@ -5,7 +5,7 @@ Atenas 23.73 37.98|1450 Ducado de Ate;1455 Ducado de Ate;1456 Império Otomano
 Calcídia 23.6 38.46|1450 República de Ven;1469 República de Ven;1470 Império Otomano
 Mitilene 26.55 39.1|1450 Senhorio de Les;1461 Senhorio de Les;1462 Império Otomano
 Trebizonda 39.72 41.0|1450 Império de Tre;1460 Império de Tre;1461 Império Otomano
-Sinope 35.15 42.02|1450 Beilhique de Can;1460 Beilhique de Can;1461 Império Otomano
+Sinope 35.08 41.97|1450 Beilhique de Can;1460 Beilhique de Can;1461 Império Otomano
 Konya 32.48 37.87|1450 Beilhique de Car;1467 Beilhique de Car;1468 Império Otomano
 Alanya 32.0 36.55|1450 Beilhique de Ala;1470 Beilhique de Ala;1471 Império Otomano
 Smederevo 20.93 44.66|1450 Despotado da Sér;1458 Despotado da Sér;1459 Império Otomano

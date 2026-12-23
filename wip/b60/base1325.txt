@@ -270,7 +270,8 @@ pers|IR|lk|Khorramabad@33.49,48.36
 pers|IR|gl|Firuzkuh@35.76,52.77;Rasht@37.28,49.58;Lahijan@37.2,50.0;Sari@36.57,53.06;Amol@36.47,52.35;Babol@36.54,52.68;Ramsar@36.92,50.65;Nowshahr@36.65,51.5;Astara Sul@38.2,48.8
 pers|IR|kt|Torbat@35.27,59.22;Qaen@33.73,59.18;Birjand@32.87,59.22;Tabas@33.6,56.92;Gonabad@34.35,58.68;Kashmar@35.24,58.47
 pers|IR|mi|Nehbandan@31.54,60.04;Zabol@31.03,61.5
-pers|IR|x|Lar@27.68,54.34;Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Khash@28.22,61.21;Jiroft@28.68,57.74;Kahnuj@27.95,57.7
+pers|IR|ti|Lar@27.68,54.34;Jiroft@28.68,57.74;Kahnuj@27.95,57.7
+pers|IR|x|Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Khash@28.22,61.21
 anat|TR|km|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Silifke@36.38,33.93;Karaman@37.18,33.22;Mut@36.64,33.44
 anat|TR|il|Kayseri@38.73,35.48;Sivas@39.75,37.02;Tokat@40.31,36.55;Suşehri@40.16,38.09;Yozgat@39.82,34.8;Çorum;Şebinkarahisar@40.29,38.42;Amasya;Ankara;Harput@38.7,39.25;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91;Tunceli@39.11,39.55;Cizre@37.33,42.19;Şırnak@37.52,42.46;Hakkari@37.57,43.74;Başkale@38.05,44.02;Bitlis@38.4,42.11;Erzurum@39.9,41.27;İspir@40.48,41.0;Van@38.5,43.38;Erciş@39.03,43.36;Kars@40.6,43.1;Ağrı@39.72,43.05;Iğdır@39.92,44.04;Horasan@40.04,42.17;Muş@38.73,41.49;Erzincan@39.75,39.49;Kemah@39.6,39.03;Bayburt@40.26,40.22;Tercan@39.78,40.39
 anat|TR|cd|Çankırı@40.60,33.62;Safranbolu;Kastamonu;Boyabat;Sinop;İnebolu

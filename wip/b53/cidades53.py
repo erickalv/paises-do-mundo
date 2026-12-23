@@ -68,7 +68,7 @@ Alhama -3.99 37.0|1481 Emirado de Gra;1482 Espanha
 Almería -2.46 36.84|1488 Emirado de Gra;1489 Espanha
 Las Palmas -15.45 28.1|1475 Canárias (gua;1482 Canárias (gua;1483 Espanha
 Tenerife -16.55 28.35|1475 Canárias (gua;1495 Canárias (gua;1496 Espanha
-Melilla -2.95 35.29|1496 Reino O;1497 Espanha
+Melilla -2.95 35.29|1496 Reino O;1497 Reino Oatácida de Fez
 Milão 9.19 45.46|1475 Ducado de Milão (Sfo;1498 Ducado de Milão (Sfo;1499 Ducado de Milão (sob
 Cremona 10.02 45.13|1475 Ducado de Milão (Sfo;1498 Ducado de Milão (Sfo;1499 República de Ven
 Gênova 8.93 44.41|1475 Gênova (sob o du;1478 República de Gên;1487 República de Gên;1488 Gênova (sob o du;1499 Gênova (dom
@@ -78,7 +78,7 @@ Rimini 12.57 44.06|1475 Senhorio de Rim;1499 Senhorio de Rim
 Forlì 12.04 44.22|1475 Forlì;1480 Imola e;1498 Imola e;1499 Ducado da Rom
 Nápoles 14.25 40.85|1475 Reino de Náp;1494 Reino de Náp;1499 Reino de Náp
 Otranto 18.49 40.15|1475 Reino de Náp;1480 Império Oto;1481 Reino de Náp;1496 República de Ven
-Nicósia 33.36 35.17|1475 Reino do Chi;1488 Reino do Chi;1489 República de Ven
+Nicósia 33.36 35.17|1475 Reino de Chipre (Veneza);1488 Reino de Chipre (Veneza);1489 Reino de Chipre (Veneza)
 Rodes 28.22 36.43|1475 Rodes;1499 Rodes
 Lepanto 21.83 38.39|1475 República de Ven;1498 República de Ven;1499 Império Oto
 Modon 21.7 36.85|1475 República de Ven;1499 República de Ven
@@ -90,8 +90,8 @@ Cetinje 18.92 42.39|1475 Principado da Zet;1495 Principado da Zet;1496 Império 
 Belgrado 20.46 44.82|1475 Reino da Hun;1499 Reino da Hun
 Constantinopla 28.97 41.01|1475 Império Oto;1499 Império Oto
 Caffa 35.38 45.03|1475 Império Oto;1499 Império Oto
-Tabriz 46.29 38.08|1475 Aq;1499 Aq
-Herat 62.2 34.35|1475 Herat;1499 Herat
+Tabriz 46.29 38.08|1475 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
+Herat 62.2 34.35|1475 Sultanato Timúrida de Herat;1499 Sultanato Timúrida de Herat
 Samarcanda 66.97 39.65|1475 Samarcanda;1499 Samarcanda
 Cairo 31.24 30.05|1475 Sultanato Mam;1499 Sultanato Mam
 Damasco 36.29 33.51|1475 Sultanato Mam;1499 Sultanato Mam
@@ -99,12 +99,12 @@ Kashgar 75.99 39.47|1475 Mogul;1479 Mogul;1480 Kashgar
 Délhi 77.21 28.65|1475 Sultanato de Dél;1499 Sultanato de Dél
 Jaunpur 82.68 25.75|1475 Sultanato de Jau;1478 Sultanato de Jau;1480 Sultanato de Dél
 Bidar 77.52 17.91|1475 Sultanato Bah;1489 Sultanato Bah;1490 Sultanato Bah
-Champaner 73.53 22.48|1475 Reino de Cham;1483 Reino de Cham;1484 Sultanato do Guz
+Champaner 73.53 22.48|1475 Reino de Cham;1483 Reino de Cham;1484 Sultanato de Guzerate
 Catmandu 85.32 27.71|1475 Reino Mal;1481 Reino Mal;1482 Reinos Mal
-Pequim 116.4 39.9|1475 China;1499 China
+Pequim 116.4 39.9|1475 Dinastia Ming;1499 Dinastia Ming
 Vijaya 109.05 13.9|1475 Đại;1499 Đại
 Fez -5.0 34.03|1475 Reino O;1499 Reino O
-Ceuta -5.31 35.89|1475 Reino de Por;1499 Reino de Por
+Ceuta -5.31 35.89|1475 Ceuta (Portugal);1499 Ceuta (Portugal)
 Songhai 0.04 16.27|1475 Império Son;1499 Império Son
 Tenochtitlán -99.13 19.43|1475 Império Ast;1499 Império Ast
 Tlaxcala -98.24 19.32|1475 Tlax;1499 Tlax
@@ -147,6 +147,98 @@ Merv 62.0 37.66|1475 Sultanato Tim;1499 Sultanato Tim
 Pau -0.37 43.3|1475 Béarn;1499 Béarn
 Saint-Jean-Pied-de-Port -1.24 43.16|1475 Reino de Navarra;1499 Reino de Navarra
 Veliky_Ustyug 46.3 60.76|1475 Grão-Principado de Mos;1499 Grão-Principado de Mos
+Brindisi 17.94 40.63|1475 Reino de Nápoles (dinastia de Aragão);1487 Reino de Nápoles (dinastia de Aragão);1499 República de Ven
+Kandahar 65.71 31.61|1475 Sultanato Timúrida de Herat;1487 Sultanato Timúrida de Herat;1499 Cabul e Kan
+Bukhara 64.42 39.77|1475 Samarcanda (timúridas);1487 Samarcanda (timúridas);1499 Samarcanda (timúridas)
+Tasquente 69.28 41.31|1475 Fergana (timúridas);1487 Tasquente;1499 Tasquente
+Hami 93.51 42.83|1475 Mogulistão (Yunus Khan);1487 Hami;1499 Hami
+Goa 73.9 15.49|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato de Bij
+Patna 85.14 25.59|1475 Sultanato de Jaunpur (Sharqi);1487 Sultanato de Jaunpur (Sharqi);1499 Sultanato de Dél
+Guwahati 91.74 26.14|1475 Reino de Kamata (Khen);1487 Reino de Kamata (Khen);1499 Sultanato de Bengala (dinastia Hussain S
+Kharkiv 36.23 49.99|1475 Grão-Ducado da Lituânia;1487 Grão-Ducado da Lituânia;1499 Grão-Ducado da Lituânia
+Mortara 8.74 45.25|1475 Ducado de Milão (Sforza);1487 Ducado de Milão (Sforza);1499 Ducado de Milão (sob a França)
+Alessandria 8.61 44.91|1475 Ducado de Milão (Sforza);1487 Ducado de Milão (Sforza);1499 Ducado de Milão (sob a França)
+Novara 8.62 45.45|1475 Ducado de Milão (Sforza);1487 Ducado de Milão (Sforza);1499 Ducado de Milão (sob a França)
+Vigevano 8.86 45.32|1475 Ducado de Milão (Sforza);1487 Ducado de Milão (Sforza);1499 Ducado de Milão (sob a França)
+Tashkent 69.25 41.3|1475 Fergana (timúridas);1487 Tasquente (cã Mahmud, mogóis);1499 Tasquente (cã Mahmud, mogóis)
+Cooch_Behar 89.45 26.32|1475 Reino de Kamata (Khen);1487 Reino de Kamata (Khen);1499 Sultanato de Bengala (dinastia Hussain S
+Sondrio 9.87 46.17|1475 Ducado de Milão (Sforza);1487 Ducado de Milão (Sforza);1499 Ducado de Milão (sob a França)
+Hyderabad 78.47 17.38|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato Bahmânida (nominal)
+Hyderabad_Decão 78.47 17.38|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato Bahmânida (nominal)
+Kiel 10.13 54.32|1475 Ducado de Holstein (Dinamarca);1487 Ducado de Holstein (Dinamarca);1499 Schleswig e Holstein (parte de Frederico
+Bari 16.87 41.1|1475 Reino de Nápoles (dinastia de Aragão);1487 Reino de Nápoles (dinastia de Aragão);1499 Reino de Nápoles (Frederico de Aragão)
+Corte 9.15 42.31|1475 Gênova (sob o duque de Milão);1487 República de Gênova;1499 Gênova (domínio francês)
+Bucara 64.42 39.77|1475 Samarcanda (timúridas);1487 Samarcanda (timúridas);1499 Samarcanda (timúridas)
+La_Valletta 14.43 35.89|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Yverdon 6.64 46.78|1475 Vaud (ocupação suíça);1487 Ducado de Sab;1499 Ducado de Sab
+Weimar 11.33 50.98|1475 Landgraviato da Turíngia (Guilherme III);1487 Eleitorado da Saxônia (ramo;1499 Eleitorado da Saxônia (ramo
+Dhaka 90.41 23.81|1475 Sultanato de Bengala (dinastia Ilyas Sha;1487 Sultanato de Bengala (sultões habshis);1499 Sultanato de Bengala (dinastia Hussain S
+Dhaka_Gaur 88.14 25.0|1475 Sultanato de Bengala (dinastia Ilyas Sha;1487 Sultanato de Bengala (sultões habshis);1499 Sultanato de Bengala (dinastia Hussain S
+Daca 90.41 23.81|1475 Sultanato de Bengala (dinastia Ilyas Sha;1487 Sultanato de Bengala (sultões habshis);1499 Sultanato de Bengala (dinastia Hussain S
+Hooghly 88.39 22.9|1475 Sultanato de Bengala (dinastia Ilyas Sha;1487 Sultanato de Bengala (sultões habshis);1499 Sultanato de Bengala (dinastia Hussain S
+Prome 95.22 18.82|1475 Reino de Ava;1487 Reino de Prome;1499 Reino de Prome
+Murshidabad 88.27 24.18|1475 Sultanato de Bengala (dinastia Ilyas Sha;1487 Sultanato de Bengala (sultões habshis);1499 Sultanato de Bengala (dinastia Hussain S
+Midnapore 87.32 22.42|1475 Sultanato de Bengala (dinastia Ilyas Sha;1487 Sultanato de Bengala (sultões habshis);1499 Sultanato de Bengala (dinastia Hussain S
+Altenburg 12.43 50.99|1475 Landgraviato da Turíngia (Guilherme III);1487 Eleitorado da Saxônia (ramo ernestino);1499 Eleitorado da Saxônia (ramo ernestino)
+Venlo 6.17 51.37|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Ducado de Gueldres
+Gota 10.7 50.95|1475 Landgraviato da Turíngia (Guilherme III);1487 Eleitorado da Saxônia (ramo ernestino);1499 Eleitorado da Saxônia (ramo ernestino)
+Farrukhabad 79.58 27.40|1475 Sultanato de Jaunpur (Sharqi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
+Lucknow 80.95 26.85|1475 Sultanato de Jaunpur (Sharqi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
+Benares 82.97 25.32|1475 Sultanato de Jaunpur (Sharqi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
+Varanasi 83.0 25.32|1475 Sultanato de Jaunpur (Sharqi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
+Dorogobuzh 33.3 54.91|1475 Grão-Ducado da Lituânia;1487 Grão-Ducado da Lituânia;1499 Grão-Ducado da Lituânia
+Starodub 32.77 52.59|1475 Grão-Ducado da Lituânia;1487 Grão-Ducado da Lituânia;1499 Grão-Ducado da Lituânia
+Baturyn 32.88 51.34|1475 Grão-Ducado da Lituânia;1487 Grão-Ducado da Lituânia;1499 Grão-Ducado da Lituânia
+Hlukhiv 33.91 51.68|1475 Grão-Ducado da Lituânia;1487 Grão-Ducado da Lituânia;1499 Grão-Ducado da Lituânia
+São_Petersburgo 30.35 59.93|1475 República de Novgorod;1487 Grão-Principado de Moscou;1499 Grão-Principado de Moscou
+Bautzen 14.42 51.18|1475 Morávia, Silésia e Lusácia (Matias Corvi;1487 Morávia, Silésia e Lusácia (Matias Corvi;1499 Reino da Boêmia (Jagelões)
+Freiburg 7.85 48.0|1475 Tirol e Áustria Anterior (Sigismundo);1487 Tirol e Áustria Anterior (Sigismundo);1499 Terras dos Habsburgo (Áustria)
+Merano 11.16 46.67|1475 Tirol e Áustria Anterior (Sigismundo);1487 Tirol e Áustria Anterior (Sigismundo);1499 Terras dos Habsburgo (Áustria)
+Demak 110.64 -6.89|1475 Majapahit (Daha);1487 Sultanato de Dem;1499 Sultanato de Dem
+Antuérpia 4.4 51.22|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Cambrai 3.24 50.18|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Lille 3.06 50.63|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Breda_NL 4.78 51.59|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Amsterdã 4.9 52.37|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Semarang 110.42 -7.1|1475 Majapahit (Daha);1487 Sultanato de Demak;1499 Sultanato de Demak
+Bergen_op_Zoom 4.29 51.49|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Yogyakarta 110.36 -7.8|1475 Majapahit (Daha);1487 Sultanato de Demak;1499 Sultanato de Demak
+Bois-le-Duc 5.3 51.69|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Montmédy 5.37 49.52|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Ypres 2.88 50.85|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Luxemburgo 6.13 49.61|1475 Estado Borgonhês (Carlos, o Temerário);1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
+Odawara 139.15 35.26|1475 Outros domínios do Japão (período Sengok;1487 Outros domínios do Japão (período Sengok;1499 Clã Hōjō
+Ahmadnagar 74.74 19.1|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato de Ahmadnagar
+Kuwait 47.98 29.37|1475 Costa do Cuaite (tribos árabes);1487 Costa do Cuaite (tribos árabes);1499 Costa do Cuaite (tribos árabes)
+Port_of_Spain -61.51 10.65|1475 Povos indígenas;1487 Povos indígenas;1499 Trinidad (povos indígenas
+Barcelona 2.15 41.4|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Daulatabad 75.21 19.94|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato de Ahm
+Cirebon 108.56 -6.71|1475 Reino da Sunda (Pajajaran);1487 Sultanato de Cir;1499 Sultanato de Cir
+Port-de-Paix -72.83 19.92|1475 Hispaniola (cacicados taínos);1487 Hispaniola (cacicados taínos);1499 Santo Domingo (Espanha)
+Cap-Haïtien -72.2 19.76|1475 Hispaniola (cacicados taínos);1487 Hispaniola (cacicados taínos);1499 Santo Domingo (Espanha)
+Porto_Príncipe -72.34 18.54|1475 Hispaniola (cacicados taínos);1487 Hispaniola (cacicados taínos);1499 Santo Domingo (Espanha)
+Pune 73.86 18.52|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato de Ahm
+Nashik 73.79 20.0|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato de Ahm
+Raigad 73.44 18.23|1475 Sultanato Bahmânida;1487 Sultanato Bahmânida;1499 Sultanato de Ahmadnaga
+Porto_Longone 10.4 42.77|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Golmud 94.9 36.4|1475 Kokonor (tibetanos e mongóis locais);1487 Kokonor (tibetanos e mongóis locais);1499 Kokonor (tibetanos e mongóis locais)
+Lefkada 20.7 38.75|1475 Condado Palatino de Cefalônia e Zacinto ;1487 Império Oto;1499 Império Oto
+Urga 106.9 47.92|1475 Yuan do Norte (mongóis do norte);1487 Yuan do Norte (mongóis do norte);1499 Yuan do Norte (mongóis do norte)
+Madri -3.7 40.42|1475 Coroa de Castela;1487 Espanha;1499 Espanha
+Lêucade 20.7 38.83|1475 Condado Palatino de Cefalônia e Zacinto ;1487 Império Oto;1499 Império Oto
+Cagliari 9.11 39.22|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Mahón 4.26 39.88|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Sassari 8.56 40.73|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Orbetello 11.21 42.46|1475 Coroa de Aragão;1487 Espanha;1499 Espanha
+Imotski 17.21 43.45|1475 Reino da Hungria;1487 Reino da Hungria;1499 Império Oto
+San_Sebastián -1.98 43.32|1475 Coroa de Castela;1487 Reino da Esp/Espanha;1499 Reino da Esp/Espanha
+Sambalpur 83.97 21.47|1475 Reino de Patna (chauhans);1487 Reino de Patna (chauhans);1499 Reino de Patna (chauhans)
+Balangir 83.49 20.72|1475 Reino de Patna (chauhans);1487 Reino de Patna (chauhans);1499 Reino de Patna (chauhans)
+Nsawam -0.35 5.81|1475 Acãs de Akwamu (chefias);1487 Acãs de Akwamu (chefias);1499 Acãs de Akwamu (chefias)
+Nagpur 79.09 21.15|1475 Chefias gonds de Deogarh;1487 Chefias gonds de Deogarh;1499 Chefias gonds de Deogarh
+Katmandu 85.32 27.71|1475 Reino Malla (Yaksha Malla);1487 Reinos Malla;1499 Reinos Malla
+Kherson 32.61 46.64|1475 Campos Selvagens (estepe);1487 Campos Selvagens (estepe);1499 Canato da Cri/Sich/Império Oto
+Santo_Domingo -69.9 18.48|1475 Hispaniola (cacicados taínos);1487 Hispaniola (cacicados taínos);1499 Santo Domingo (E
 Königsberg 20.51 54.71|1475 Estado da Ordem;1487 Estado da Ordem;1499 Estado da Ordem
 Varsóvia 21.01 52.23|1475 Ducado da Mas;1487 Ducado da Mas;1499 Ducado da Mas
 Durazzo 19.46 41.33|1475 República de Ven;1487 República de Ven;1499 República de Ven
@@ -156,7 +248,6 @@ Faenza 11.88 44.29|1475 Faenza;1487 Faenza;1499 Faenza
 Ravena 12.2 44.42|1475 República de Ven;1487 República de Ven;1499 República de Ven
 Bolonha 11.34 44.49|1475 Bolonha;1487 Bolonha;1499 Bolonha
 Módena 10.93 44.65|1475 Ducado de;1487 Ducado de;1499 Ducado de
-Brindisi 17.94 40.63|1475 República de Ven;1487 República de Ven;1499 República de Ven
 Pamplona -1.64 42.81|1475 Reino de Nav;1487 Reino de Nav;1499 Reino de Nav
 Tournai 3.39 50.61|1475 Reino da França;1487 Reino da França;1499 Reino da França
 Groninga 6.57 53.22|1475 Groninga e;1487 Groninga e;1499 Groninga e
@@ -186,24 +277,17 @@ Mashhad 59.6 36.3|1475 Sultanato Tim;1487 Sultanato Tim;1499 Sultanato Tim
 Bagdá 44.37 33.31|1475 Confederação Aq;1487 Confederação Aq;1499 Confederação Aq
 Erevan 44.51 40.18|1475 Confederação Aq;1487 Confederação Aq;1499 Confederação Aq
 Cabul 69.17 34.53|1475 Cabul;1487 Cabul;1499 Cabul
-Kandahar 65.71 31.61|1475 Cabul e Kan;1487 Cabul e Kan;1499 Cabul e Kan
 Balkh 66.9 36.76|1475 Sultanato Tim;1487 Sultanato Tim;1499 Sultanato Tim
 Samarkand 66.96 39.65|1475 Samarcanda;1487 Samarcanda;1499 Samarcanda
-Bukhara 64.42 39.77|1475 Xaibânidas;1487 Xaibânidas;1499 Xaibânidas
-Tasquente 69.28 41.31|1475 Tasquente;1487 Tasquente;1499 Tasquente
 Andijan 72.34 40.78|1475 Fergana;1487 Fergana;1499 Fergana
 Turfan 89.18 42.95|1475 Mogulistão;1487 Mogulistão;1499 Mogulistão
-Hami 93.51 42.83|1475 Hami;1487 Hami;1499 Hami
 Astracã 48.03 46.35|1475 Grande Horda;1487 Grande Horda;1499 Grande Horda
 Gwalior 78.18 26.22|1475 Reino de Gwa;1487 Reino de Gwa;1499 Reino de Gwa
 Chanderi 78.14 24.71|1475 Sultanato de Mal;1487 Sultanato de Mal;1499 Sultanato de Mal
 Mandu 75.4 22.36|1475 Sultanato de Mal;1487 Sultanato de Mal;1499 Sultanato de Mal
 Thatta 67.92 24.75|1475 Sind (dinastia Sam;1487 Sind (dinastia Sam;1499 Sind (dinastia Sam
-Goa 73.9 15.49|1475 Sultanato de Bij;1487 Sultanato de Bij;1499 Sultanato de Bij
 Golconda 78.4 17.38|1475 Sultanato Bah;1487 Sultanato Bah;1499 Sultanato Bah
-Patna 85.14 25.59|1475 Sultanato de Dél;1487 Sultanato de Dél;1499 Sultanato de Dél
 Sadiya 95.67 27.83|1475 Reino Chu;1487 Reino Chu;1499 Reino Chu
-Guwahati 91.74 26.14|1475 Chefias Baro;1487 Chefias Baro;1499 Chefias Baro
 Kandy 80.63 7.29|1475 Reino de Kan;1487 Reino de Kan;1499 Reino de Kan
 Kalutara 79.96 6.58|1475 Reino de Kotte;1487 Reino de Kotte;1499 Reino de Kotte
 Ratnapura 80.4 6.68|1475 Reino de Kotte;1487 Reino de Kotte;1499 Reino de Kotte
@@ -240,11 +324,6 @@ Sana 44.21 15.35|1475 Imamato zaidita do Iêmen;1487 Imamato zaidita do Iêmen;1
 Providência -81.37 13.35|1475 Muíscas e outros povos indígenas;1487 Muíscas e outros povos indígenas;1499 Muíscas e outros povos indígenas
 Aden 45.03 12.79|1475 Sultanato Taírida do Iêmen;1487 Sultanato Taírida do Iêmen;1499 Sultanato Taírida do Iêmen
 Moca 43.25 13.32|1475 Sultanato Taírida do Iêmen;1487 Sultanato Taírida do Iêmen;1499 Sultanato Taírida do Iêmen
-Kharkiv 36.23 49.99|1475 Campos Selvagens (estepe);1487 Campos Selvagens (estepe);1499 Campos Selvagens (estepe)
-Mortara 8.74 45.25|1475 Ducado de Milão (sob a França);1487 Ducado de Milão (sob a França);1499 Ducado de Milão (sob a França)
-Alessandria 8.61 44.91|1475 Ducado de Milão (sob a França);1487 Ducado de Milão (sob a França);1499 Ducado de Milão (sob a França)
-Novara 8.62 45.45|1475 Ducado de Milão (sob a França);1487 Ducado de Milão (sob a França);1499 Ducado de Milão (sob a França)
-Vigevano 8.86 45.32|1475 Ducado de Milão (sob a França);1487 Ducado de Milão (sob a França);1499 Ducado de Milão (sob a França)
 Siak 102.05 0.8|1475 Sultanato de Malaca;1487 Sultanato de Malaca;1499 Sultanato de Malaca
 Orenburg 55.1 51.77|1475 Grande Horda Nogai;1487 Grande Horda Nogai;1499 Grande Horda Nogai
 Kirkuk 44.39 35.47|1475 Confederação Aq Qoyunlu;1487 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
@@ -253,21 +332,17 @@ Roatán -86.53 16.33|1475 América Central (estados maias e outros ;1487 Améric
 Bejaia 5.07 36.75|1475 Reino Haféssida de Túnis;1487 Reino Haféssida de Túnis;1499 Reino Haféssida de Túnis
 Galle 80.22 6.06|1475 Reino de Kotte;1487 Reino de Kotte;1499 Reino de Kotte
 Hyderabad-Sind 68.37 25.39|1475 Sind (dinastia Samma);1487 Sind (dinastia Samma);1499 Sind (dinastia Samma)
-Tashkent 69.25 41.3|1475 Tasquente (cã Mahmud, mogóis);1487 Tasquente (cã Mahmud, mogóis);1499 Tasquente (cã Mahmud, mogóis)
 Erivã 44.51 40.18|1475 Confederação Aq Qoyunlu;1487 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
 Kapan 46.41 39.2|1475 Confederação Aq Qoyunlu;1487 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
-Cooch_Behar 89.45 26.32|1475 Chefias Baro-Bhuyan (Kamrup);1487 Chefias Baro-Bhuyan (Kamrup);1499 Chefias Baro-Bhuyan (Kamrup)
 Tóquio 139.69 35.69|1475 Outros domínios do Japão (período Sengok;1487 Outros domínios do Japão (período Sengok;1499 Outros domínios do Japão (período Sengok
 Ardabil 48.29 38.25|1475 Confederação Aq Qoyunlu;1487 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
 Ormuz 56.46 27.09|1475 Reino de Ormuz;1487 Reino de Ormuz;1499 Reino de Ormuz
 Mossuril 40.6 -14.95|1475 Povos bantos;1487 Povos bantos;1499 Povos bantos
 Marraquexe_45 -7.99 31.63|1475 Emirado de Marraquexe (Hintata);1487 Emirado de Marraquexe (Hintata);1499 Emirado de Marraquexe (Hintata)
 Sulzbach 11.75 49.5|1475 Ducado da Baviera-Landshut;1487 Ducado da Baviera-Landshut;1499 Ducado da Baviera-Landshut
-Sondrio 9.87 46.17|1475 Ducado de Milão (sob a França);1487 Ducado de Milão (sob a França);1499 Ducado de Milão (sob a França)
 Klaipėda 21.13 55.71|1475 Estado da Ordem Teutônica (vassalo da Po;1487 Estado da Ordem Teutônica (vassalo da Po;1499 Estado da Ordem Teutônica (vassalo da Po
 Elista 44.27 46.31|1475 Grande Horda;1487 Grande Horda;1499 Grande Horda
 Mascate 58.55 23.6|1475 Reino de Ormuz;1487 Reino de Ormuz;1499 Reino de Ormuz
-Hyderabad 78.47 17.38|1475 Sultanato Bahmânida (nominal);1487 Sultanato Bahmânida (nominal);1499 Sultanato Bahmânida (nominal)
 Kingston_Jamaica -76.8 18.02|1475 Jamaica (taínos);1487 Jamaica (taínos);1499 Jamaica (taínos)
 Skradin 15.93 43.82|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Neuburg 11.18 48.73|1475 Ducado da Baviera-Landshut;1487 Ducado da Baviera-Landshut;1499 Ducado da Baviera-Landshut
@@ -277,10 +352,6 @@ Pungo_Andongo 15.58 -9.67|1475 Povos bantos;1487 Povos bantos;1499 Povos bantos
 São_Tomé_de_Meliapor 80.25 13.02|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
 Nojpetén -89.89 16.93|1475 América Central (estados maias e outros ;1487 América Central (estados maias e outros ;1499 América Central (estados maias e outros 
 Machilipatnam 81.14 16.19|1475 Reino de Orissa (Gajapati);1487 Reino de Orissa (Gajapati);1499 Reino de Orissa (Gajapati)
-Hyderabad_Decão 78.47 17.38|1475 Sultanato Bahmânida (nominal);1487 Sultanato Bahmânida (nominal);1499 Sultanato Bahmânida (nominal)
-Kiel 10.13 54.32|1475 Schleswig e Holstein (parte de Frederico;1487 Schleswig e Holstein (parte de Frederico;1499 Schleswig e Holstein (parte de Frederico
-Bari 16.87 41.1|1475 Reino de Nápoles (Frederico de Aragão);1487 Reino de Nápoles (Frederico de Aragão);1499 Reino de Nápoles (Frederico de Aragão)
-Corte 9.15 42.31|1475 Gênova (domínio francês);1487 Gênova (domínio francês);1499 Gênova (domínio francês)
 Rasht 49.58 37.28|1475 Principados do Cáspio (Gilan e Mazandara;1487 Principados do Cáspio (Gilan e Mazandara;1499 Principados do Cáspio (Gilan e Mazandara
 Shiraz 52.54 29.6|1475 Confederação Aq Qoyunlu;1487 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
 Teerã 51.40 35.69|1475 Confederação Aq Qoyunlu;1487 Confederação Aq Qoyunlu;1499 Confederação Aq Qoyunlu
@@ -291,7 +362,6 @@ Tiberíades 35.53 32.79|1475 Sultanato Mameluco;1487 Sultanato Mameluco;1499 Sul
 Acre 35.08 32.93|1475 Sultanato Mameluco;1487 Sultanato Mameluco;1499 Sultanato Mameluco
 Haifa 34.99 32.82|1475 Sultanato Mameluco;1487 Sultanato Mameluco;1499 Sultanato Mameluco
 Girga 31.89 26.34|1475 Sultanato Mameluco;1487 Sultanato Mameluco;1499 Sultanato Mameluco
-Bucara 64.42 39.77|1475 Xaibânidas (Muhammad Shaybani);1487 Xaibânidas (Muhammad Shaybani);1499 Xaibânidas (Muhammad Shaybani)
 Hetauda 85.03 27.43|1475 Reino dos Sen (Palpa e Makwanpur);1487 Reino dos Sen (Palpa e Makwanpur);1499 Reino dos Sen (Palpa e Makwanpur)
 Mulhouse 7.34 47.75|1475 Cidade Livre Imperial de Mulhouse;1487 Cidade Livre Imperial de Mulhouse;1499 Cidade Livre Imperial de Mulhouse
 El_Jadida -8.5 33.25|1475 Emirado de Marraquexe (Hintata);1487 Emirado de Marraquexe (Hintata);1499 Emirado de Marraquexe (Hintata)
@@ -307,13 +377,10 @@ Florença 11.26 43.77|1475 República de Flo;1487 República de Flo;1499 Repúbl
 Saluzzo 7.49 44.65|1475 Marquesado de Sal;1487 Marquesado de Sal;1499 Marquesado de Sal
 Casale 8.45 45.13|1475 Marquesado de Mon;1487 Marquesado de Mon;1499 Marquesado de Mon
 Mântua 10.79 45.16|1475 Marquesado de Mân;1487 Marquesado de Mân;1499 Marquesado de Mân
-La_Valletta 14.43 35.89|1475 Espanha;1487 Espanha;1499 Espanha
 Chambéry 5.92 45.57|1475 Ducado de Sab;1487 Ducado de Sab;1499 Ducado de Sab
-Yverdon 6.64 46.78|1475 Ducado de Sab;1487 Ducado de Sab;1499 Ducado de Sab
 Lausanne 6.63 46.52|1475 Principado-Bispado de Lau;1487 Principado-Bispado de Lau;1499 Principado-Bispado de Lau
 Genebra 6.14 46.2|1475 Principado-Bispado de Gen;1487 Principado-Bispado de Gen;1499 Principado-Bispado de Gen
 Nantes -1.55 47.22|1475 Ducado da Bre;1487 Ducado da Bre;1499 Ducado da Bre
-Weimar 11.33 50.98|1475 Eleitorado da Saxônia (ramo;1487 Eleitorado da Saxônia (ramo;1499 Eleitorado da Saxônia (ramo
 Constança 9.18 47.685|1475 Cidade Livre Imperial de Con;1487 Cidade Livre Imperial de Con;1499 Cidade Livre Imperial de Con
 Dublin -6.26 53.35|1475 Senhorio da Irl;1487 Senhorio da Irl;1499 Senhorio da Irl
 Shamakhi 48.64 40.63|1475 Xirvan;1487 Xirvan;1499 Xirvan
@@ -332,7 +399,6 @@ Gex 6.06 46.33|1475 Ducado de Saboia;1487 Ducado de Saboia;1499 Ducado de Saboia
 Thonon 6.48 46.37|1475 Ducado de Saboia;1487 Ducado de Saboia;1499 Ducado de Saboia
 Szigetvár 17.8 46.05|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Lahore 74.34 31.55|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
-Dhaka 90.41 23.81|1475 Sultanato de Bengala (dinastia Hussain S;1487 Sultanato de Bengala (dinastia Hussain S;1499 Sultanato de Bengala (dinastia Hussain S
 Bago 96.48 17.34|1475 Reino de Hanthawaddy (Pegu);1487 Reino de Hanthawaddy (Pegu);1499 Reino de Hanthawaddy (Pegu)
 Gifu 136.76 35.42|1475 Outros domínios do Japão (período Sengok;1487 Outros domínios do Japão (período Sengok;1499 Outros domínios do Japão (período Sengok
 La_Goleta 10.305 36.818|1475 Reino Haféssida de Túnis;1487 Reino Haféssida de Túnis;1499 Reino Haféssida de Túnis
@@ -340,33 +406,20 @@ Vilcabamba -73.2 -12.9|1475 Império Inca;1487 Império Inca;1499 Império Inca
 Salvador -38.5 -12.97|1475 Povos indígenas;1487 Povos indígenas;1499 Povos indígenas
 Bourg 5.23 46.2|1475 Ducado de Saboia;1487 Ducado de Saboia;1499 Ducado de Saboia
 Fiľakovo 19.82 48.27|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
-Dhaka_Gaur 88.14 25.0|1475 Sultanato de Bengala (dinastia Hussain S;1487 Sultanato de Bengala (dinastia Hussain S;1499 Sultanato de Bengala (dinastia Hussain S
 Bourg-en-Bresse 5.23 46.2|1475 Ducado de Saboia;1487 Ducado de Saboia;1499 Ducado de Saboia
-Daca 90.41 23.81|1475 Sultanato de Bengala (dinastia Hussain S;1487 Sultanato de Bengala (dinastia Hussain S;1499 Sultanato de Bengala (dinastia Hussain S
-Hooghly 88.39 22.9|1475 Sultanato de Bengala (dinastia Hussain S;1487 Sultanato de Bengala (dinastia Hussain S;1499 Sultanato de Bengala (dinastia Hussain S
-Prome 95.22 18.82|1475 Reino de Prome;1487 Reino de Prome;1499 Reino de Prome
 Brașov 25.6 45.65|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Yangon 96.15 16.8|1475 Reino de Hanthawaddy (Pegu);1487 Reino de Hanthawaddy (Pegu);1499 Reino de Hanthawaddy (Pegu)
 Lučenec_Sul 19.66 48.2|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
-Murshidabad 88.27 24.18|1475 Sultanato de Bengala (dinastia Hussain S;1487 Sultanato de Bengala (dinastia Hussain S;1499 Sultanato de Bengala (dinastia Hussain S
-Midnapore 87.32 22.42|1475 Sultanato de Bengala (dinastia Hussain S;1487 Sultanato de Bengala (dinastia Hussain S;1499 Sultanato de Bengala (dinastia Hussain S
 Košice 21.26 48.72|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
-Altenburg 12.43 50.99|1475 Eleitorado da Saxônia (ramo ernestino);1487 Eleitorado da Saxônia (ramo ernestino);1499 Eleitorado da Saxônia (ramo ernestino)
 Palmares -36.05 -9.17|1475 Povos indígenas;1487 Povos indígenas;1499 Povos indígenas
-Venlo 6.17 51.37|1475 Ducado de Gueldres;1487 Ducado de Gueldres;1499 Ducado de Gueldres
 Jacarta 106.83 -6.18|1475 Reino da Sunda (Pajajaran);1487 Reino da Sunda (Pajajaran);1499 Reino da Sunda (Pajajaran)
 Karlsruhe 8.4 49.01|1475 Margraviato de Baden;1487 Margraviato de Baden;1499 Margraviato de Baden
 Kassa_Košice 21.26 48.72|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Satu_Mare 22.88 47.79|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Fenestrelle 7.05 45.04|1475 Ducado de Saboia;1487 Ducado de Saboia;1499 Ducado de Saboia
-Gota 10.7 50.95|1475 Eleitorado da Saxônia (ramo ernestino);1487 Eleitorado da Saxônia (ramo ernestino);1499 Eleitorado da Saxônia (ramo ernestino)
 Lugoj 21.9 45.69|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Debrecen 21.63 47.53|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
-Farrukhabad 79.58 27.40|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
-Lucknow 80.95 26.85|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
-Benares 82.97 25.32|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
 Bharatpur 77.49 27.22|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
-Varanasi 83.0 25.32|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
 Bahawalpur 71.68 29.4|1475 Sultanato de Multan (Langah);1487 Sultanato de Multan (Langah);1499 Sultanato de Multan (Langah)
 Delhi 77.21 28.65|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
 Agra 78.02 27.18|1475 Sultanato de Délhi (dinastia Lodi);1487 Sultanato de Délhi (dinastia Lodi);1499 Sultanato de Délhi (dinastia Lodi)
@@ -388,17 +441,11 @@ Székesfehérvár 18.41 47.19|1475 Reino da Hungria;1487 Reino da Hungria;1499 R
 Surabaya 112.74 -7.26|1475 Majapahit (Daha);1487 Majapahit (Daha);1499 Majapahit (Daha)
 Recife -34.93 -8.06|1475 Povos indígenas;1487 Povos indígenas;1499 Povos indígenas
 Pilsen 13.38 49.75|1475 Reino da Boêmia (Jagelões);1487 Reino da Boêmia (Jagelões);1499 Reino da Boêmia (Jagelões)
-Dorogobuzh 33.3 54.91|1475 Grão-Principado de Moscou;1487 Grão-Principado de Moscou;1499 Grão-Principado de Moscou
-Starodub 32.77 52.59|1475 Grão-Principado de Moscou;1487 Grão-Principado de Moscou;1499 Grão-Principado de Moscou
 Salé -6.8 34.04|1475 Reino Oatácida de Fez;1487 Reino Oatácida de Fez;1499 Reino Oatácida de Fez
 Tétouan -5.4 35.55|1475 Reino Oatácida de Fez;1487 Reino Oatácida de Fez;1499 Reino Oatácida de Fez
 Rabat -6.83 34.0|1475 Reino Oatácida de Fez;1487 Reino Oatácida de Fez;1499 Reino Oatácida de Fez
-Baturyn 32.88 51.34|1475 Grão-Principado de Moscou;1487 Grão-Principado de Moscou;1499 Grão-Principado de Moscou
-Hlukhiv 33.91 51.68|1475 Grão-Principado de Moscou;1487 Grão-Principado de Moscou;1499 Grão-Principado de Moscou
 Mehdia -6.65 34.26|1475 Reino Oatácida de Fez;1487 Reino Oatácida de Fez;1499 Reino Oatácida de Fez
 Malang 112.63 -7.98|1475 Majapahit (Daha);1487 Majapahit (Daha);1499 Majapahit (Daha)
-São_Petersburgo 30.35 59.93|1475 Grão-Principado de Moscou;1487 Grão-Principado de Moscou;1499 Grão-Principado de Moscou
-Bautzen 14.42 51.18|1475 Reino da Boêmia (Jagelões);1487 Reino da Boêmia (Jagelões);1499 Reino da Boêmia (Jagelões)
 Linz 14.29 48.31|1475 Terras dos Habsburgo (Áustria);1487 Terras dos Habsburgo (Áustria);1499 Terras dos Habsburgo (Áustria)
 Stralsund 13.08 54.31|1475 Ducado da Pomerânia;1487 Ducado da Pomerânia;1499 Ducado da Pomerânia
 Szczecin 14.55 53.43|1475 Ducado da Pomerânia;1487 Ducado da Pomerânia;1499 Ducado da Pomerânia
@@ -409,7 +456,6 @@ Surabaia 112.7 -7.3|1475 Majapahit (Daha);1487 Majapahit (Daha);1499 Majapahit (
 Sedan 4.94 49.7|1475 Senhorio de Sedan;1487 Senhorio de Sedan;1499 Senhorio de Sedan
 Limerick -8.6 52.65|1475 Senhorio da Irlanda (Inglaterra);1487 Senhorio da Irlanda (Inglaterra);1499 Senhorio da Irlanda (Inglaterra)
 Galway -8.95 53.3|1475 Senhorio da Irlanda (Inglaterra);1487 Senhorio da Irlanda (Inglaterra);1499 Senhorio da Irlanda (Inglaterra)
-Freiburg 7.85 48.0|1475 Terras dos Habsburgo (Áustria);1487 Terras dos Habsburgo (Áustria);1499 Terras dos Habsburgo (Áustria)
 Belize -88.2 17.5|1475 Dzuluinicob (província maia);1487 Dzuluinicob (província maia);1499 Dzuluinicob (província maia)
 Budapeste_45 19.04 47.5|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
 Bratislava_45 17.11 48.17|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
@@ -422,7 +468,6 @@ Mumbai 72.88 19.07|1475 Sultanato de Guzerate;1487 Sultanato de Guzerate;1499 Su
 Padang 100.4 -0.93|1475 Reino de Pagaruyung (Minangkabau);1487 Reino de Pagaruyung (Minangkabau);1499 Reino de Pagaruyung (Minangkabau)
 Colônia_do_Sacramento -57.75 -34.42|1475 Charruas, chanás e guaranis;1487 Charruas, chanás e guaranis;1499 Charruas, chanás e guaranis
 Bratislava_44 17.11 48.15|1475 Reino da Hungria;1487 Reino da Hungria;1499 Reino da Hungria
-Merano 11.16 46.67|1475 Terras dos Habsburgo (Áustria);1487 Terras dos Habsburgo (Áustria);1499 Terras dos Habsburgo (Áustria)
 Neuchâtel 6.93 47.0|1475 Condado de Neuchâtel;1487 Condado de Neuchâtel;1499 Condado de Neuchâtel
 Caracas -66.9 10.48|1475 Povos indígenas;1487 Povos indígenas;1499 Povos indígenas
 Rosário -60.65 -32.95|1475 Puelmapu (mapuches, ranqueles e tehuelch;1487 Puelmapu (mapuches, ranqueles e tehuelch;1499 Puelmapu (mapuches, ranqueles e tehuelch
@@ -472,7 +517,6 @@ Mrauk-U 93.19 20.59|1475 Reino de Mrauk;1487 Reino de Mrauk;1499 Reino de Mrauk
 Chiang_Mai 98.98 18.79|1475 Reino de Lan Na;1487 Reino de Lan Na;1499 Reino de Lan Na
 Ayutthaya 100.57 14.35|1475 Reino de Ayutthaya (Sião);1487 Reino de Ayutthaya (Sião);1499 Reino de Ayutthaya (Sião)
 Vientiane 102.6 17.97|1475 Reino de Lan Xang;1487 Reino de Lan Xang;1499 Reino de Lan Xang
-Demak 110.64 -6.89|1475 Sultanato de Dem;1487 Sultanato de Dem;1499 Sultanato de Dem
 Kyoto 135.77 35.01|1475 Clã Miy/Outros;1487 Clã Miy/Outros;1499 Clã Miy/Outros
 Yamaguchi 131.47 34.18|1475 Clã Ōuchi;1487 Clã Ōuchi;1499 Clã Ōuchi
 Nagoya 136.9 35.18|1475 Clã Oda;1487 Clã Oda;1499 Clã Oda
@@ -485,9 +529,6 @@ Gao -0.04 16.27|1475 Império Songai;1487 Império Songai;1499 Império Songai
 Temuco -72.6 -38.74|1475 Wallmapu;1487 Wallmapu;1499 Wallmapu
 Moers 6.63 51.45|1475 Condado de Moers (N;1487 Condado de Moers (N;1499 Condado de Moers (N
 Ehrenbreitstein 7.615 50.365|1475 Eleitorado de Tré;1487 Eleitorado de Tré;1499 Eleitorado de Tré
-Antuérpia 4.4 51.22|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
-Cambrai 3.24 50.18|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
-Lille 3.06 50.63|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
 Reval 24.75 59.44|1475 Livônia (Ordem Teutônica);1487 Livônia (Ordem Teutônica);1499 Livônia (Ordem Teutônica)
 Põltsamaa 25.97 58.65|1475 Livônia (Ordem Teutônica);1487 Livônia (Ordem Teutônica);1499 Livônia (Ordem Teutônica)
 Junagadh 70.46 21.52|1475 Sultanato de Guzerate;1487 Sultanato de Guzerate;1499 Sultanato de Guzerate
@@ -497,14 +538,8 @@ Angol -72.7 -37.8|1475 Wallmapu (mapuches independentes);1487 Wallmapu (mapuches
 Viljandi 25.6 58.36|1475 Livônia (Ordem Teutônica);1487 Livônia (Ordem Teutônica);1499 Livônia (Ordem Teutônica)
 Pärnu 24.5 58.39|1475 Bispado de Ösel-Wiek;1487 Bispado de Ösel-Wiek;1499 Bispado de Ösel-Wiek
 Amboina 128.18 -3.7|1475 Molucas (Ternate, Tidore e outros);1487 Molucas (Ternate, Tidore e outros);1499 Molucas (Ternate, Tidore e outros)
-Breda_NL 4.78 51.59|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
-Amsterdã 4.9 52.37|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
-Semarang 110.42 -7.1|1475 Sultanato de Demak;1487 Sultanato de Demak;1499 Sultanato de Demak
-Bergen_op_Zoom 4.29 51.49|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
-Yogyakarta 110.36 -7.8|1475 Sultanato de Demak;1487 Sultanato de Demak;1499 Sultanato de Demak
 Mergui 98.6 12.44|1475 Reino de Ayutthaya (Sião);1487 Reino de Ayutthaya (Sião);1499 Reino de Ayutthaya (Sião)
 Bayreuth 11.58 49.95|1475 Margraviato de Brandemburgo-Kulmbach;1487 Margraviato de Brandemburgo-Kulmbach;1499 Margraviato de Brandemburgo-Kulmbach
-Bois-le-Duc 5.3 51.69|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
 Gdańsk 18.65 54.35|1475 Reino da Polônia;1487 Reino da Polônia;1499 Reino da Polônia
 Osorno -73.14 -40.57|1475 Wallmapu (mapuches independentes);1487 Wallmapu (mapuches independentes);1499 Wallmapu (mapuches independentes)
 Mirandola 11.07 44.89|1475 Condado de Mirandola;1487 Condado de Mirandola;1499 Condado de Mirandola
@@ -526,13 +561,10 @@ Madras 80.27 13.08|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1
 Gurramkonda 78.58 13.78|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
 Kadapa 78.82 14.47|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
 Arcot 79.33 12.9|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
-Montmédy 5.37 49.52|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
-Ypres 2.88 50.85|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
 Mangalore 74.86 12.88|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
 Minsk 27.57 53.9|1475 Grão-Ducado da Lituânia;1487 Grão-Ducado da Lituânia;1499 Grão-Ducado da Lituânia
 Thanjavur 79.13 10.79|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
 Hofuf 49.58 25.38|1475 Tribos árabes;1487 Tribos árabes;1499 Tribos árabes
-Luxemburgo 6.13 49.61|1475 Países Baixos dos Habsburgo;1487 Países Baixos dos Habsburgo;1499 Países Baixos dos Habsburgo
 Ramanathapuram 78.83 9.37|1475 Império de Vijayanagara;1487 Império de Vijayanagara;1499 Império de Vijayanagara
 Nikopol 34.4 47.57|1475 Campos Selvagens (estepe);1487 Campos Selvagens (estepe);1499 Campos Selvagens (estepe)
 Surat 72.83 21.2|1475 Sultanato de Guzerate;1487 Sultanato de Guzerate;1499 Sultanato de Guzerate
@@ -554,7 +586,6 @@ Tobolsk 68.25 58.2|1475 Canato de Sibir;1487 Canato de Sibir;1499 Canato de Sibi
 Akhaltsikhe 42.98 41.64|1475 Atabegado;1487 Atabegado;1499 Atabegado
 Burhanpur 76.23 21.31|1475 Sultanato de Kha;1487 Sultanato de Kha;1499 Sultanato de Kha
 Huế 107.59 16.46|1475 Đại Việt (din;1487 Đại Việt (din;1499 Đại Việt (din
-Odawara 139.15 35.26|1475 Clã Hōjō;1487 Clã Hōjō;1499 Clã Hōjō
 Kagoshima 130.56 31.6|1475 Clã Shimazu;1487 Clã Shimazu;1499 Clã Shimazu
 Timbuctu -3.0 16.77|1475 Império Songai;1487 Império Songai;1499 Império Songai
 Luanda 13.24 -8.84|1475 Reino do Congo;1487 Reino do Congo;1499 Reino do Congo
@@ -563,7 +594,6 @@ Aquisgrano_Rheinberg 6.6 51.55|1475 Eleitorado de Col;1487 Eleitorado de Col;149
 Göttingen 9.93 51.53|1475 Principado de Cal;1487 Principado de Cal;1499 Principado de Cal
 Osterode 10.25 51.73|1475 Principado de Gru;1487 Principado de Gru;1499 Principado de Gru
 Rheinberg 6.6 51.55|1475 Eleitorado de Colônia;1487 Eleitorado de Colônia;1499 Eleitorado de Colônia
-Ahmadnagar 74.74 19.1|1475 Sultanato de Ahmadnagar;1487 Sultanato de Ahmadnagar;1499 Sultanato de Ahmadnagar
 Hetu_Ala 124.87 41.7|1475 Tribos jurchéns;1487 Tribos jurchéns;1499 Tribos jurchéns
 Hanôver 9.73 52.37|1475 Principado de Calenberg-Göttingen;1487 Principado de Calenberg-Göttingen;1499 Principado de Calenberg-Göttingen
 Bogor 106.8 -6.6|1475 Reino da Sunda (Pajajaran);1487 Reino da Sunda (Pajajaran);1499 Reino da Sunda (Pajajaran)
@@ -572,33 +602,25 @@ Fort-Dauphin 46.98 -25.0|1475 Povos e chefias de Madagascar;1487 Povos e chefias
 Santa_Fé -105.94 35.69|1475 Pewa;1487 Pewa;1499 Pewa
 Québec -71.21 46.81|1475 Caçadores-coletores da floresta subártic;1487 Caçadores-coletores da floresta subártic;1499 Caçadores-coletores da floresta subártic
 Kumasi -1.62 6.69|1475 Estados acãs do interior;1487 Estados acãs do interior;1499 Estados acãs do interior
-Kuwait 47.98 29.37|1475 Costa do Cuaite (tribo Bani Khalid);1487 Costa do Cuaite (tribo Bani Khalid);1499 Costa do Cuaite (tribo Bani Khalid)
 El_Fasher 25.35 13.63|1475 Reino Tunjur (Darfur);1487 Reino Tunjur (Darfur);1499 Reino Tunjur (Darfur)
 Abomei 1.99 7.19|1475 Chefias do planalto de Abomé;1487 Chefias do planalto de Abomé;1499 Chefias do planalto de Abomé
-Port_of_Spain -61.51 10.65|1475 Trinidad (povos indígenas;1487 Trinidad (povos indígenas;1499 Trinidad (povos indígenas
 Edimburgo -3.19 55.95|1475 Reino da Esc;1487 Reino da Esc;1499 Reino da Esc
 Londres -0.13 51.5|1475 Reino da Ing;1487 Reino da Ing;1499 Reino da Ing
 Vercelli 8.42 45.32|1475 Ducado de Sab;1487 Ducado de Sab;1499 Ducado de Sab
-Barcelona 2.15 41.4|1475 Espanha;1487 Espanha;1499 Espanha
 Visby 18.3 57.63|1475 Dinamarca-N;1487 Dinamarca-N;1499 Dinamarca-N
 Heidelberg 8.69 49.41|1475 Eleitorado do Pal;1487 Eleitorado do Pal;1499 Eleitorado do Pal
 Donauwörth 10.78 48.72|1475 Cidade Livre de Don;1487 Cidade Livre de Don;1499 Cidade Livre de Don
 Asirgarh 76.29 21.47|1475 Sultanato de Kha;1487 Sultanato de Kha;1499 Sultanato de Kha
-Daulatabad 75.21 19.94|1475 Sultanato de Ahm;1487 Sultanato de Ahm;1499 Sultanato de Ahm
 Agartala 91.28 23.83|1475 Reino de Trip;1487 Reino de Trip;1499 Reino de Trip
 Shigatse 88.88 29.27|1475 Tibete;1487 Tibete;1499 Tibete
 Shenyang 123.43 41.8|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
 Tainan 120.2 23.0|1475 Povos indígenas de T/Povos aborígenes;1487 Povos indígenas de T/Povos aborígenes;1499 Povos indígenas de T/Povos aborígenes
-Cirebon 108.56 -6.71|1475 Sultanato de Cir;1487 Sultanato de Cir;1499 Sultanato de Cir
 Benguela 13.4 -12.58|1475 Povos bantos;1487 Povos bantos;1499 Povos bantos
 Arguim -16.45 20.6|1475 Arguim (P;1487 Arguim (P;1499 Arguim (P
 Yeniseysk 92.17 58.45|1475 Povos da Sibéria (evenques, iacutos, sam;1487 Povos da Sibéria (evenques, iacutos, sam;1499 Povos da Sibéria (evenques, iacutos, sam
 Annapolis_Royal -65.4 44.75|1475 Mi'kma'ki (mi'kmaq);1487 Mi'kma'ki (mi'kmaq);1499 Mi'kma'ki (mi'kmaq)
-Port-de-Paix -72.83 19.92|1475 Santo Domingo (Espanha);1487 Santo Domingo (Espanha);1499 Santo Domingo (Espanha)
 Port_Royal_Acádia -65.5 44.75|1475 Mi'kma'ki (mi'kmaq);1487 Mi'kma'ki (mi'kmaq);1499 Mi'kma'ki (mi'kmaq)
 Port_Royal -65.5 44.75|1475 Mi'kma'ki (mi'kmaq);1487 Mi'kma'ki (mi'kmaq);1499 Mi'kma'ki (mi'kmaq)
-Cap-Haïtien -72.2 19.76|1475 Santo Domingo (Espanha);1487 Santo Domingo (Espanha);1499 Santo Domingo (Espanha)
-Porto_Príncipe -72.34 18.54|1475 Santo Domingo (Espanha);1487 Santo Domingo (Espanha);1499 Santo Domingo (Espanha)
 Berlim 13.4 52.52|1475 Eleitorado de Brandemburgo;1487 Eleitorado de Brandemburgo;1499 Eleitorado de Brandemburgo
 Georgetown -58.16 6.81|1475 Povos indígenas;1487 Povos indígenas;1499 Povos indígenas
 Fushun 123.92 41.87|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
@@ -613,7 +635,6 @@ Güstrow 12.18 53.8|1475 Ducado de Meck;1487 Ducado de Meck;1499 Ducado de Meck
 Bremervörde 9.14 53.48|1475 Príncipe-Arc;1487 Príncipe-Arc;1499 Príncipe-Arc
 Aarhus 10.15 56.16|1475 Dinamarca-N;1487 Dinamarca-N;1499 Dinamarca-N
 La_Rochelle -1.15 46.16|1475 Reino da França;1487 Reino da França;1499 Reino da França
-Pune 73.86 18.52|1475 Sultanato de Ahm;1487 Sultanato de Ahm;1499 Sultanato de Ahm
 Tsaparang 79.67 31.48|1475 Reino de Guge;1487 Reino de Guge;1499 Reino de Guge
 Kaiyuan 124.04 42.54|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
 Jinzhou 121.13 41.1|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
@@ -646,7 +667,6 @@ Hong_Kong 114.15 22.35|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
 Palembang 104.75 -2.98|1475 Reino de Palembang;1487 Reino de Palembang;1499 Reino de Palembang
 Guastalla 10.65 44.92|1475 Condado de Gua;1487 Condado de Gua;1499 Condado de Gua
 Halberstadt 11.05 51.9|1475 Principado-Bispado de Halb;1487 Principado-Bispado de Halb;1499 Principado-Bispado de Halb
-Nashik 73.79 20.0|1475 Sultanato de Ahm;1487 Sultanato de Ahm;1499 Sultanato de Ahm
 Dege 98.58 31.81|1475 Kham;1487 Kham;1499 Kham
 Kunming 102.71 25.05|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
 Guiyang 106.7 26.6|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
@@ -655,14 +675,11 @@ Zhoushan 122.1 30.05|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
 Xiamen_45 118.1 24.5|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
 Santa_Cruz_45 -64.75 17.73|1475 None;1487 None;1499 None
 Xiamen 118.1 24.47|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
-Raigad 73.44 18.23|1475 Sultanato de Ahmadnaga;1487 Sultanato de Ahmadnaga;1499 Sultanato de Ahmadnaga
 Santa_Cruz -64.75 17.73|1475 None;1487 None;1499 None
 Tânger -5.81 35.78|1475 Tânger (Port;1487 Tânger (Port;1499 Tânger (Port
-Porto_Longone 10.4 42.77|1475 Espanha;1487 Espanha;1499 Espanha
 Bremen_Stade 9.47 53.6|1475 Príncipe-Arcebispado d;1487 Príncipe-Arcebispado d;1499 Príncipe-Arcebispado d
 Nizhnekolymsk 160.9 68.5|1475 Povos da Sibéria (even;1487 Povos da Sibéria (even;1499 Povos da Sibéria (even
 Xining 101.77 36.62|1475 Dinastia Ming;1487 Dinastia Ming;1499 Dinastia Ming
-Golmud 94.9 36.4|1475 Kokonor (mongóis);1487 Kokonor (mongóis);1499 Kokonor (mongóis)
 Castries -60.99 14.01|1475 Caribes;1487 Caribes;1499 Caribes
 Richmond -77.44 37.54|1475 Povos algonquinos do l;1487 Povos algonquinos do l;1499 Povos algonquinos do l
 Aberdeen -2.15 57.15|1475 Reino da Esc;1487 Reino da Esc;1499 Reino da Esc
@@ -703,37 +720,29 @@ Sarajevo 18.41 43.86|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Mostar 17.81 43.34|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Split 16.45 43.52|1475 República de Ven;1487 República de Ven;1499 República de Ven
 Dubrovnik 18.1 42.65|1475 República de Rag;1487 República de Rag;1499 República de Rag
-Lefkada 20.7 38.75|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Corfu 19.9 39.6|1475 República de Ven;1487 República de Ven;1499 República de Ven
 Tessalônica 22.95 40.65|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Iași 27.59 47.16|1475 Principado da Mol;1487 Principado da Mol;1499 Principado da Mol
 Bucareste 26.1 44.43|1475 Principado da Val;1487 Principado da Val;1499 Principado da Val
 Abakan 91.4 53.7|1475 Quirguizes;1487 Quirguizes;1499 Quirguizes
-Urga 106.9 47.92|1475 Mongóis;1487 Mongóis;1499 Mongóis
-Madri -3.7 40.42|1475 Espanha;1487 Espanha;1499 Espanha
 Saigon 106.7 10.78|1475 Reino do Camb;1487 Reino do Camb;1499 Reino do Camb
 Havana -82.38 23.13|1475 Cuba/Capitania;1487 Cuba/Capitania;1499 Cuba/Capitania
 Hotin 26.49 48.51|1475 Principado da Moldávia;1487 Principado da Moldávia;1499 Principado da Moldávia
-Lêucade 20.7 38.83|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Petropavlovsk-Kamchatski 158.65 53.02|1475 Itelmenes;1487 Itelmenes;1499 Itelmenes
 Bencoolen 102.26 -3.8|1475 Sumatra;1487 Sumatra;1499 Sumatra
 Lexington -84.5 38.04|1475 Vale do Ohio;1487 Vale do Ohio;1499 Vale do Ohio
 Columbus -83.0 39.96|1475 Vale do Ohio;1487 Vale do Ohio;1499 Vale do Ohio
 Barcelonnette 6.65 44.39|1475 Ducado de Sab;1487 Ducado de Sab;1499 Ducado de Sab
-Cagliari 9.11 39.22|1475 Espanha;1487 Espanha;1499 Espanha
 Liège 5.57 50.64|1475 Principado-Bispado de Liège;1487 Principado-Bispado de Liège;1499 Principado-Bispado de Liège
 Celle 10.08 52.62|1475 Principado de Lun;1487 Principado de Lun;1499 Principado de Lun
 Quedlinburg 11.15 51.79|1475 Estados men;1487 Estados men;1499 Estados men
 Nordhausen 10.79 51.5|1475 Estados men;1487 Estados men;1499 Estados men
-Mahón 4.26 39.88|1475 Espanha;1487 Espanha;1499 Espanha
 Vyborg 28.73 60.71|1475 Suécia;1487 Suécia;1499 Suécia
 Turku 22.27 60.45|1475 Suécia;1487 Suécia;1499 Suécia
 Luang_Prabang 102.14 19.89|1475 Reino de Lan;1487 Reino de Lan;1499 Reino de Lan
 Paramushir 155.8 50.35|1475 Ainus;1487 Ainus;1499 Ainus
 Simushir 152.0 47.0|1475 Ainus;1487 Ainus;1499 Ainus
 Kunashir 145.9 44.15|1475 Ainus;1487 Ainus;1499 Ainus
-Sassari 8.56 40.73|1475 Espanha;1487 Espanha;1499 Espanha
-Orbetello 11.21 42.46|1475 Espanha;1487 Espanha;1499 Espanha
 Helsinque 24.94 60.17|1475 Suécia;1487 Suécia;1499 Suécia
 Savonlinna 28.88 61.87|1475 Suécia;1487 Suécia;1499 Suécia
 Kythira 23.0 36.2|1475 República de Ven;1487 República de Ven;1499 República de Ven
@@ -747,18 +756,13 @@ Kuujjuaq -68.4 58.1|1475 Innus;1487 Innus;1499 Innus
 Hanau 8.92 50.13|1475 Condado de Han;1487 Condado de Han;1499 Condado de Han
 Kragujevac 20.92 44.02|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Craiova 23.8 44.32|1475 Principado da Val;1487 Principado da Val;1499 Principado da Val
-Imotski 17.21 43.45|1475 Império Oto;1487 Império Oto;1499 Império Oto
-San_Sebastián -1.98 43.32|1475 Reino da Esp/Espanha;1487 Reino da Esp/Espanha;1499 Reino da Esp/Espanha
 Trivandrum 76.94 8.52|1475 Reino de Ven;1487 Reino de Ven;1499 Reino de Ven
-Sambalpur 83.97 21.47|1475 Reino de Sam;1487 Reino de Sam;1499 Reino de Sam
-Balangir 83.49 20.72|1475 Reino de Sam;1487 Reino de Sam;1499 Reino de Sam
 Bhawanipatna 83.16 19.91|1475 Reino de Kal;1487 Reino de Kal;1499 Reino de Kal
 Petropavl 69.15 54.0|1475 Canato Caz/Czar;1487 Canato Caz/Czar;1499 Canato Caz/Czar
 Aktobe 57.2 50.28|1475 Canato Caz;1487 Canato Caz;1499 Canato Caz
 Vĩnh_Long 105.97 10.25|1475 Reino do Cam;1487 Reino do Cam;1499 Reino do Cam
 Cần_Thơ 105.78 10.04|1475 Reino do Cam;1487 Reino do Cam;1499 Reino do Cam
 Allada 2.15 6.66|1475 Reino de All;1487 Reino de All;1499 Reino de All
-Nsawam -0.35 5.81|1475 Reino de Akw;1487 Reino de Akw;1499 Reino de Akw
 Labé -12.28 11.32|1475 Povos;1487 Povos;1499 Povos
 Riad 46.72 24.63|1475 Tribos;1487 Tribos;1499 Tribos
 Natchez -91.4 31.56|1475 Natchez;1487 Natchez;1499 Natchez
@@ -766,9 +770,7 @@ Vila_Boa_de_Goiás -50.14 -15.93|1475 Povos;1487 Povos;1499 Povos
 Nuuk -51.74 64.18|1475 Groenlândia (in;1487 Groenlândia (in;1499 Groenlândia (in
 Swellendam 20.44 -34.02|1475 Povos coi;1487 Povos coi;1499 Povos coi
 Bakhchysarai 33.86 44.75|1475 Canato da Crim;1487 Canato da Crim;1499 Canato da Crim
-Nagpur 79.09 21.15|1475 Reino de Deo;1487 Reino de Deo;1499 Reino de Deo
 Kottayam 76.52 9.59|1475 Principados do c;1487 Principados do c;1499 Principados do c
-Katmandu 85.32 27.71|1475 Reinos Malla;1487 Reinos Malla;1499 Reinos Malla
 Ras_al-Khaimah 55.96 25.78|1475 Xeicados;1487 Xeicados;1499 Xeicados
 Kyzylorda 65.5 44.85|1475 Baixo Syr;1487 Baixo Syr;1499 Baixo Syr
 Kyebi -0.55 6.17|1475 Estados ak;1487 Estados ak;1499 Estados ak
@@ -788,7 +790,6 @@ Salzburgo 13.04 47.8|1475 Principado-Arce;1487 Principado-Arce;1499 Principado-A
 Nuremberg 11.08 49.45|1475 Cidade Livre Imperial de Nur;1487 Cidade Livre Imperial de Nur;1499 Cidade Livre Imperial de Nur
 Hamburgo 10.0 53.55|1475 Cidade Livre;1487 Cidade Livre;1499 Cidade Livre
 Douglas -4.48 54.15|1475 Senhorio de Man;1487 Senhorio de Man;1499 Senhorio de Man
-Kherson 32.61 46.64|1475 Canato da Cri/Sich/Império Oto;1487 Canato da Cri/Sich/Império Oto;1499 Canato da Cri/Sich/Império Oto
 Istambul 28.98 41.01|1475 Império Oto;1487 Império Oto;1499 Império Oto
 Melitopol 35.37 46.85|1475 Canato da Cri;1487 Canato da Cri;1499 Canato da Cri
 Kutaisi 42.7 42.25|1475 Reino de Ime;1487 Reino de Ime;1499 Reino de Ime
@@ -816,7 +817,6 @@ Chattanooga -85.31 35.05|1475 Reserva/Nação Che;1487 Reserva/Nação Che;1499 
 San_Francisco -122.42 37.77|1475 */-;1487 */-;1499 */-
 San_Diego -117.16 32.72|1475 */-;1487 */-;1499 */-
 Kingston -76.79 17.97|1475 Jamaica/Índias Ocid;1487 Jamaica/Índias Ocid;1499 Jamaica/Índias Ocid
-Santo_Domingo -69.9 18.48|1475 Santo Domingo (E;1487 Santo Domingo (E;1499 Santo Domingo (E
 Sydney 151.21 -33.87|1475 Povos;1487 Povos;1499 Povos
 Alice_Springs 133.88 -23.7|1475 Arrernte;1487 Arrernte;1499 Arrernte
 Auckland 174.76 -36.85|1475 Nova Zel;1487 Nova Zel;1499 Nova Zel
