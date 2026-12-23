@@ -1,0 +1,972 @@
+Abadia Principesca de Kempten <- fora: 25 anos 1400-1424 max 1082
+Abadia Principesca de Stavelot-Malmedy <- fora: 25 anos 1400-1424 max 711
+Abadia de São Brás <- Margraviato de Baden: 25 anos 1400-1424 max 417
+Abissínia <- fora: 25 anos 1400-1424 max 88609
+Acolhuacan (Texcoco) <- fora: 18 anos 1400-1417 max 4315
+Ainus <- fora: 25 anos 1400-1424 max 4528
+Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 1400-1424 max 5497
+Altai (povos turcos e mongóis) <- fora: 25 anos 1400-1424 max 3296
+Antiga Confederação Suíça <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 84
+Antiga Confederação Suíça <- fora: 25 anos 1400-1424 max 257
+Arapaho <- Shoshones: 25 anos 1400-1424 max 551
+Arcebispado de Magdeburgo <- Eleitorado da Saxônia: 2 anos 1423-1424 max 77
+Arcebispado de Magdeburgo <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 4557
+Arcebispado de Magdeburgo <- Margraviato de Meissen (Wettin): 23 anos 1400-1422 max 77
+Arcebispado de Magdeburgo <- fora: 25 anos 1400-1424 max 383
+Arcebispado de Riga <- fora: 25 anos 1400-1424 max 19007
+Arracão (disputado entre Ava e Pegu) <- fora: 19 anos 1406-1424 max 32771
+Arta (Spata) <- Império Otomano: 5 anos 1400-1415 max 4442
+Arta (Spata) <- fora: 16 anos 1400-1415 max 6171
+Assentamento Oriental da Groenlândia (Noruega) <- Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega): 8 anos 1400-1407 max 10706
+Atabegado de Samtskhe (Jaqeli) <- Império Otomano: 14 anos 1400-1424 max 7559
+Atabegado de Samtskhe (Jaqeli) <- Reino da Geórgia: 25 anos 1400-1424 max 1389
+Atabegado de Samtskhe (Jaqeli) <- fora: 11 anos 1402-1412 max 7559
+Avinhão e Condado Venaissino (Estados Papais) <- Reino da França: 23 anos 1400-1424 max 1513
+Avinhão e Condado Venaissino (Estados Papais) <- fora: 2 anos 1417-1418 max 1691
+Azov (fortaleza otomana) <- fora: 25 anos 1400-1424 max 1012
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 25 anos 1400-1424 max 205473
+Baltistão (maqpons de Skardu) <- fora: 25 anos 1400-1424 max 49190
+Bashkíria (tribos bashkires) <- Horda de Ouro: 25 anos 1400-1424 max 353
+Bashkíria (tribos bashkires) <- fora: 25 anos 1400-1424 max 69
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 25 anos 1400-1424 max 525855
+Bispado da Curlândia <- fora: 25 anos 1400-1424 max 5044
+Bispado de Dorpat <- fora: 25 anos 1400-1424 max 9560
+Bispado de Ösel-Wiek <- fora: 25 anos 1400-1424 max 7539
+Bispados de Metz, Toul e Verdun (Sacro Império) <- Ducado da Lorena: 25 anos 1400-1424 max 486
+Bispados de Metz, Toul e Verdun (Sacro Império) <- fora: 25 anos 1400-1424 max 486
+Bolonha (Giovanni Bentivoglio) <- fora: 1 anos 1401-1401 max 3362
+Boêmia (hussitas) <- Eleitorado de Brandemburgo: 5 anos 1420-1424 max 317
+Boêmia (hussitas) <- Terras dos Habsburgo (Áustria): 5 anos 1420-1424 max 163
+Boêmia (hussitas) <- fora: 5 anos 1420-1424 max 56583
+Brunei <- fora: 25 anos 1400-1424 max 62189
+Butão <- Reino Ahom (Assam): 25 anos 1400-1424 max 8862
+Butão <- Sultanato de Bengala (dinastia Ilyas Shahi): 15 anos 1400-1414 max 6862
+Butão <- fora: 25 anos 1400-1424 max 47450
+Cabo Verde <- fora: 25 anos 1400-1424 max 2386
+Caddo <- Osages: 25 anos 1400-1424 max 612
+Caddo <- Quapaw: 25 anos 1400-1424 max 102
+Cafiristão <- fora: 25 anos 1400-1424 max 8787
+Campos Selvagens (estepe) <- Grão-Ducado da Lituânia: 12 anos 1413-1424 max 11790
+Canato Cazaque <- Altai (povos turcos e mongóis): 25 anos 1400-1424 max 1003
+Canato Cazaque <- fora: 25 anos 1400-1424 max 1554475
+Canato de Bukhara <- fora: 25 anos 1400-1424 max 332660
+Canato de Kalat <- fora: 25 anos 1400-1424 max 283783
+Canatos uzbeques e Badakhshan <- fora: 25 anos 1400-1424 max 158847
+Canárias (guanches e outros povos indígenas) <- Coroa de Castela: 25 anos 1400-1424 max 4583
+Ceilão <- fora: 25 anos 1400-1424 max 65707
+Champa (Panduranga) <- Reino do Camboja: 25 anos 1400-1424 max 364
+Champa (Panduranga) <- fora: 25 anos 1400-1424 max 24518
+Chancas <- fora: 25 anos 1400-1424 max 47831
+Charruas, chanás e guaranis <- Povos indígenas: 25 anos 1400-1424 max 50013
+Charruas, chanás e guaranis <- fora: 25 anos 1400-1424 max 384962
+Chechênia e Daguestão (povos e canatos independentes) <- Reino da Geórgia: 25 anos 1400-1424 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 1400-1424 max 34538
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 25 anos 1400-1424 max 79176
+Chefaturas xonas <- Povos bantos: 25 anos 1400-1424 max 221818
+Chefaturas xonas <- Povos coissãs: 25 anos 1400-1424 max 17524
+Chefaturas xonas <- fora: 25 anos 1400-1424 max 152661
+Chefias de Mindanao <- fora: 25 anos 1400-1424 max 52496
+Chefias malaias da península <- Kedah, Kelantan e Terengganu (tributários do Sião): 2 anos 1400-1401 max 370
+Chefias malaias da península <- fora: 2 anos 1400-1401 max 59372
+Chetumal (província maia) <- fora: 25 anos 1400-1424 max 1646
+Chukotka (tchuktchis independentes) <- fora: 25 anos 1400-1424 max 1138
+Cidade Livre Imperial de Aachen <- fora: 25 anos 1400-1424 max 78
+Cidade Livre Imperial de Basileia <- Antiga Confederação Suíça: 25 anos 1400-1424 max 167
+Cidade Livre Imperial de Colônia <- fora: 25 anos 1400-1424 max 78
+Cidade Livre Imperial de Estrasburgo <- Margraviato de Baden: 25 anos 1400-1424 max 82
+Cidade Livre Imperial de Estrasburgo <- fora: 25 anos 1400-1424 max 328
+Cidade Livre Imperial de Mühlhausen <- fora: 25 anos 1400-1424 max 78
+Cidade Livre Imperial de Nuremberg <- fora: 25 anos 1400-1424 max 1449
+Cidade Livre Imperial de Rothenburg <- fora: 25 anos 1400-1424 max 565
+Cidade Livre Imperial de Rottweil <- Condado de Württemberg: 25 anos 1400-1424 max 83
+Cidade Livre Imperial de Rottweil <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 248
+Cidade Livre Imperial de Schaffhausen <- Antiga Confederação Suíça: 25 anos 1400-1424 max 83
+Cidade Livre Imperial de Schaffhausen <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 250
+Cidade Livre Imperial de Ulm <- fora: 25 anos 1400-1424 max 656
+Cidade Livre de Bremen <- fora: 25 anos 1400-1424 max 298
+Cidade Livre de Donauwörth <- fora: 25 anos 1400-1424 max 82
+Cidade Livre de Hamburgo <- fora: 25 anos 1400-1424 max 147
+Cidade Livre de Landau <- fora: 25 anos 1400-1424 max 162
+Cidade Livre de Lübeck <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 73
+Cidade Livre de Lübeck <- fora: 25 anos 1400-1424 max 147
+Cidade de Brunsvique <- fora: 25 anos 1400-1424 max 152
+Cidade de Erfurt <- fora: 25 anos 1400-1424 max 780
+Cidades-Estado suaílis <- fora: 25 anos 1400-1424 max 986
+Circássia (adigues) <- Reino da Geórgia: 25 anos 1400-1424 max 181
+Circássia (adigues) <- fora: 25 anos 1400-1424 max 60201
+Clãs somalis <- Abissínia: 25 anos 1400-1424 max 253565
+Clãs somalis <- Cidades-Estado suaílis: 25 anos 1400-1424 max 134356
+Clãs somalis <- Povos bantos: 25 anos 1400-1424 max 34557
+Clãs somalis <- fora: 25 anos 1400-1424 max 505972
+Comancheria (comanches e kiowas) <- Arapaho: 25 anos 1400-1424 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 25 anos 1400-1424 max 21699
+Comancheria (comanches e kiowas) <- Kansa: 25 anos 1400-1424 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 25 anos 1400-1424 max 143267
+Comancheria (comanches e kiowas) <- Osages: 25 anos 1400-1424 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 25 anos 1400-1424 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 25 anos 1400-1424 max 4948
+Comancheria (comanches e kiowas) <- Wichita: 25 anos 1400-1424 max 88447
+Comancheria (comanches e kiowas) <- fora: 25 anos 1400-1424 max 195632
+Comuna de Bolonha <- Estados Papais: 3 anos 1417-1419 max 3362
+Comuna de Bolonha <- fora: 3 anos 1400-1416 max 3362
+Comunidades livres de Djaro-Belokani <- fora: 25 anos 1400-1424 max 3431
+Condado Palatino de Cefalônia e Zacinto (Tocco) <- Império Otomano: 14 anos 1400-1424 max 97
+Condado Palatino de Cefalônia e Zacinto (Tocco) <- fora: 11 anos 1402-1412 max 97
+Condado da Provença <- Reino da França: 23 anos 1400-1424 max 89
+Condado da Provença <- fora: 2 anos 1417-1418 max 535
+Condado de Armagnac <- Guiena (Inglaterra): 25 anos 1400-1424 max 90
+Condado de Armagnac <- Reino da França: 23 anos 1400-1424 max 6005
+Condado de Armagnac <- fora: 2 anos 1417-1418 max 6273
+Condado de Asti (Casa de Orléans) <- Condado de Saboia: 16 anos 1400-1415 max 263
+Condado de Asti (Casa de Orléans) <- Ducado de Saboia: 9 anos 1416-1424 max 263
+Condado de Bentheim (penhorado a Hanôver) <- fora: 25 anos 1400-1424 max 755
+Condado de Cilli <- Reino da Hungria: 25 anos 1400-1424 max 687
+Condado de Cilli <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 2913
+Condado de Erbach <- fora: 25 anos 1400-1424 max 481
+Condado de Genebra <- Condado de Saboia: 1 anos 1400-1400 max 4387
+Condado de Gorízia <- Principado-Arcebispado de Salzburgo: 25 anos 1400-1424 max 84
+Condado de Gorízia <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 1951
+Condado de Hainaut (Jacqueline da Baviera) <- fora: 6 anos 1419-1424 max 4499
+Condado de Hanau <- Landgraviato de Hesse: 25 anos 1400-1424 max 159
+Condado de Hanau <- Margraviato de Baden: 25 anos 1400-1424 max 82
+Condado de Hanau <- fora: 25 anos 1400-1424 max 1195
+Condado de Hohenzollern <- Condado de Württemberg: 25 anos 1400-1424 max 908
+Condado de Holstein-Schaumburg <- Cidade Livre de Hamburgo: 25 anos 1400-1424 max 147
+Condado de Holstein-Schaumburg <- fora: 25 anos 1400-1424 max 1402
+Condado de Katzenelnbogen <- Landgraviato de Hesse: 25 anos 1400-1424 max 719
+Condado de Katzenelnbogen <- Principados de Nassau: 25 anos 1400-1424 max 238
+Condado de Katzenelnbogen <- fora: 25 anos 1400-1424 max 79
+Condado de Löwenstein-Wertheim <- Condado de Württemberg: 25 anos 1400-1424 max 162
+Condado de Löwenstein-Wertheim <- Margraviato de Baden: 25 anos 1400-1424 max 161
+Condado de Löwenstein-Wertheim <- fora: 25 anos 1400-1424 max 480
+Condado de Moers (Casa de Orange) <- fora: 25 anos 1400-1424 max 232
+Condado de Namur <- fora: 25 anos 1400-1424 max 1184
+Condado de Novellara e Bagnolo <- fora: 25 anos 1400-1424 max 88
+Condado de Oldemburgo <- Cidade Livre de Bremen: 25 anos 1400-1424 max 74
+Condado de Saboia <- Antiga Confederação Suíça: 16 anos 1400-1415 max 2042
+Condado de Saboia <- Condado da Provença: 16 anos 1400-1415 max 974
+Condado de Saboia <- Coroa de Aragão: 14 anos 1400-1415 max 87
+Condado de Saboia <- Ducado de Milão (Visconti): 12 anos 1404-1415 max 87
+Condado de Saboia <- Reino da França: 16 anos 1400-1415 max 5068
+Condado de Saboia <- República de Gênova: 3 anos 1413-1415 max 177
+Condado de Saboia <- fora: 16 anos 1400-1415 max 795
+Condado de Tecklenburg <- fora: 25 anos 1400-1424 max 455
+Condado de Württemberg <- Margraviato de Baden: 25 anos 1400-1424 max 1219
+Condado de Württemberg <- fora: 25 anos 1400-1424 max 1147
+Condados de Isenburg <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 237
+Condados de Isenburg <- Landgraviato de Hesse: 25 anos 1400-1424 max 634
+Condados de Isenburg <- fora: 25 anos 1400-1424 max 395
+Condados de Sayn-Wittgenstein <- Landgraviato de Hesse: 25 anos 1400-1424 max 78
+Condados de Sayn-Wittgenstein <- fora: 25 anos 1400-1424 max 468
+Condados de Solms <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 157
+Condados de Solms <- Landgraviato de Hesse: 25 anos 1400-1424 max 158
+Confederação Aq Qoyunlu <- Império Otomano: 14 anos 1400-1424 max 60600
+Confederação Aq Qoyunlu <- Sultanato Mameluco: 25 anos 1400-1424 max 16392
+Confederação Aq Qoyunlu <- Tribos árabes: 25 anos 1400-1424 max 1494
+Confederação Aq Qoyunlu <- fora: 25 anos 1400-1424 max 2219980
+Confederação Wendat (hurões) <- Povos indígenas: 25 anos 1400-1424 max 2116
+Coroa de Aragão <- Andorra: 2 anos 1410-1411 max 91
+Coroa de Aragão <- Coroa de Castela: 2 anos 1410-1411 max 1228
+Coroa de Aragão <- Estados Papais: 8 anos 1417-1424 max 3231
+Coroa de Aragão <- Reino da França: 2 anos 1410-1411 max 273
+Coroa de Aragão <- Reino de Navarra: 2 anos 1410-1411 max 92
+Coroa de Aragão <- República de Gênova: 8 anos 1413-1420 max 355
+Coroa de Aragão <- fora: 25 anos 1400-1424 max 157819
+Coroa de Castela <- Coroa de Aragão: 23 anos 1400-1424 max 2663
+Coroa de Castela <- fora: 25 anos 1400-1424 max 5735
+Corásmia (Sultanato Timúrida de Herat) <- fora: 25 anos 1400-1424 max 254899
+Crows <- Shoshones: 25 anos 1400-1424 max 620
+Córsega (Arrigo della Rocca) <- fora: 1 anos 1400-1400 max 8083
+Despotado da Moreia <- Império Otomano: 14 anos 1400-1424 max 682
+Despotado da Moreia <- fora: 25 anos 1400-1424 max 6055
+Despotado do Épiro (Esaú Buondelmonti) <- Império Bizantino: 8 anos 1403-1410 max 95
+Despotado do Épiro (Esaú Buondelmonti) <- Império Otomano: 2 anos 1400-1401 max 95
+Despotado do Épiro (Esaú Buondelmonti) <- fora: 11 anos 1400-1410 max 5439
+Despotado do Épiro (Tocco) <- Império Bizantino: 12 anos 1411-1422 max 95
+Despotado do Épiro (Tocco) <- Império Otomano: 12 anos 1413-1424 max 4442
+Despotado do Épiro (Tocco) <- fora: 18 anos 1407-1424 max 7073
+Dinamarca-Noruega <- fora: 25 anos 1400-1424 max 11349
+Dinastia Ming <- Kokonor (mongóis): 25 anos 1400-1424 max 23773
+Dinastia Ming <- fora: 25 anos 1400-1424 max 1428
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Dinamarca-Noruega: 25 anos 1400-1424 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- República de Novgorod: 25 anos 1400-1424 max 5756
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- fora: 25 anos 1400-1424 max 43
+Ducado da Baviera-Ingolstadt <- fora: 25 anos 1400-1424 max 1800
+Ducado da Baviera-Landshut <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 405
+Ducado da Baviera-Landshut <- Principado-Arcebispado de Salzburgo: 25 anos 1400-1424 max 84
+Ducado da Baviera-Landshut <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 3398
+Ducado da Baviera-Landshut <- fora: 25 anos 1400-1424 max 13467
+Ducado da Baviera-Munique <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 167
+Ducado da Baviera-Munique <- fora: 25 anos 1400-1424 max 10571
+Ducado da Baviera-Straubing <- fora: 25 anos 1400-1424 max 4563
+Ducado da Bretanha <- fora: 2 anos 1417-1418 max 167
+Ducado da Lorena <- fora: 25 anos 1400-1424 max 3913
+Ducado da Masóvia <- Estado da Ordem Teutônica: 25 anos 1400-1424 max 296
+Ducado da Masóvia <- Grão-Ducado da Lituânia: 25 anos 1400-1424 max 1099
+Ducado da Masóvia <- Reino da Polônia: 25 anos 1400-1424 max 31176
+Ducado da Pomerânia <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 16907
+Ducado da Pomerânia <- Estado da Ordem Teutônica: 25 anos 1400-1424 max 2169
+Ducado da Pomerânia <- Reino da Polônia: 25 anos 1400-1424 max 74
+Ducado da Áustria (Alberto IV e Alberto V) <- Terras dos Habsburgo (Áustria): 23 anos 1400-1422 max 29227
+Ducado da Áustria e Morávia (Alberto V) <- Terras dos Habsburgo (Áustria): 2 anos 1423-1424 max 29308
+Ducado da Áustria e Morávia (Alberto V) <- fora: 2 anos 1423-1424 max 21670
+Ducado de Atenas (Acciaiuoli) <- Império Otomano: 14 anos 1400-1424 max 4186
+Ducado de Atenas (Acciaiuoli) <- fora: 11 anos 1402-1412 max 4186
+Ducado de Bar <- Ducado da Lorena: 25 anos 1400-1424 max 3101
+Ducado de Berg <- fora: 23 anos 1400-1422 max 5507
+Ducado de Brabante <- fora: 25 anos 1400-1424 max 10861
+Ducado de Cleves e condado de Mark <- fora: 25 anos 1400-1424 max 4012
+Ducado de Ferrara, Módena e Reggio (Este) <- Ducado de Milão (Visconti): 25 anos 1400-1424 max 3349
+Ducado de Ferrara, Módena e Reggio (Este) <- Estados Papais: 8 anos 1417-1424 max 2906
+Ducado de Ferrara, Módena e Reggio (Este) <- República de Veneza: 20 anos 1405-1424 max 1314
+Ducado de Ferrara, Módena e Reggio (Este) <- fora: 25 anos 1400-1424 max 7322
+Ducado de Guastalla <- fora: 25 anos 1400-1424 max 88
+Ducado de Gueldres <- fora: 2 anos 1423-1424 max 5334
+Ducado de Holstein (Dinamarca) <- fora: 25 anos 1400-1424 max 147
+Ducado de Luxemburgo (Isabel de Görlitz) <- Ducado da Lorena: 14 anos 1411-1424 max 80
+Ducado de Luxemburgo (Isabel de Görlitz) <- fora: 14 anos 1411-1424 max 6950
+Ducado de Luxemburgo (Jobst da Morávia) <- Ducado da Lorena: 6 anos 1400-1410 max 80
+Ducado de Luxemburgo (Jobst da Morávia) <- fora: 6 anos 1400-1410 max 6950
+Ducado de Luxemburgo (Luís de Orléans) <- Ducado da Lorena: 5 anos 1402-1406 max 80
+Ducado de Luxemburgo (Luís de Orléans) <- fora: 5 anos 1402-1406 max 6950
+Ducado de Massa e Carrara <- fora: 25 anos 1400-1424 max 178
+Ducado de Mecklemburgo <- Cidade Livre de Lübeck: 25 anos 1400-1424 max 146
+Ducado de Mecklemburgo <- Ducado da Pomerânia: 25 anos 1400-1424 max 515
+Ducado de Mecklemburgo <- fora: 25 anos 1400-1424 max 295
+Ducado de Milão (Visconti) <- Antiga Confederação Suíça: 25 anos 1400-1424 max 3167
+Ducado de Milão (Visconti) <- Condado de Saboia: 16 anos 1400-1415 max 3058
+Ducado de Milão (Visconti) <- Coroa de Aragão: 23 anos 1400-1424 max 2886
+Ducado de Milão (Visconti) <- Ducado de Saboia: 9 anos 1416-1424 max 3058
+Ducado de Milão (Visconti) <- Estados Papais: 2 anos 1423-1424 max 977
+Ducado de Milão (Visconti) <- República de Lucca: 2 anos 1400-1401 max 90
+Ducado de Milão (Visconti) <- República de Veneza: 20 anos 1405-1424 max 262
+Ducado de Milão (Visconti) <- fora: 17 anos 1400-1424 max 28388
+Ducado de Mirandola <- fora: 25 anos 1400-1424 max 88
+Ducado de Oświęcim <- Reino da Polônia: 25 anos 1400-1424 max 637
+Ducado de Saboia <- Antiga Confederação Suíça: 9 anos 1416-1424 max 2042
+Ducado de Saboia <- Condado da Provença: 9 anos 1416-1424 max 1151
+Ducado de Saboia <- Coroa de Aragão: 9 anos 1416-1424 max 87
+Ducado de Saboia <- Ducado de Milão (Visconti): 1 anos 1416-1416 max 87
+Ducado de Saboia <- Reino da França: 7 anos 1416-1424 max 5068
+Ducado de Saboia <- República de Gênova: 5 anos 1416-1420 max 177
+Ducado de Saboia <- fora: 9 anos 1416-1424 max 5327
+Ducado de Saxe-Lauenburgo <- Cidade Livre de Lübeck: 25 anos 1400-1424 max 147
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo: 25 anos 1400-1424 max 370
+Ducado de Saxe-Lauenburgo <- fora: 25 anos 1400-1424 max 957
+Ducado de Urbino <- Estados Papais: 8 anos 1417-1424 max 3765
+Ducado de Urbino <- fora: 17 anos 1400-1416 max 3855
+Ducado do Palatinado-Zweibrücken <- fora: 15 anos 1410-1424 max 2008
+Ducados de Gueldres e Jülich <- fora: 23 anos 1400-1422 max 8773
+Ducados de Jülich e Berg <- fora: 2 anos 1423-1424 max 8946
+Egito (eialete otomano) <- fora: 25 anos 1400-1424 max 1380
+Ehrenbreitstein (guarnição francesa) <- fora: 25 anos 1400-1424 max 79
+Eleitorado da Saxônia <- Eleitorado de Brandemburgo: 2 anos 1423-1424 max 9338
+Eleitorado da Saxônia <- fora: 2 anos 1423-1424 max 861
+Eleitorado da Saxônia (ascânios) <- Eleitorado de Brandemburgo: 23 anos 1400-1422 max 3447
+Eleitorado da Saxônia (ascânios) <- Margraviato de Meissen (Wettin): 23 anos 1400-1422 max 385
+Eleitorado de Brandemburgo <- Ducado da Pomerânia: 25 anos 1400-1424 max 221
+Eleitorado de Brandemburgo <- Ducado de Mecklemburgo: 25 anos 1400-1424 max 3570
+Eleitorado de Brandemburgo <- Estado da Ordem Teutônica: 25 anos 1400-1424 max 74
+Eleitorado de Brandemburgo <- fora: 25 anos 1400-1424 max 451
+Eleitorado de Colônia <- fora: 25 anos 1400-1424 max 7457
+Eleitorado de Mogúncia <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 1162
+Eleitorado de Mogúncia <- Landgraviato de Hesse: 25 anos 1400-1424 max 2308
+Eleitorado de Mogúncia <- Margraviato de Baden: 25 anos 1400-1424 max 1047
+Eleitorado de Mogúncia <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1400-1424 max 308
+Eleitorado de Mogúncia <- Principados de Nassau: 25 anos 1400-1424 max 159
+Eleitorado de Mogúncia <- fora: 25 anos 1400-1424 max 3009
+Eleitorado de Tréveris <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 158
+Eleitorado de Tréveris <- Principados de Nassau: 25 anos 1400-1424 max 158
+Eleitorado de Tréveris <- fora: 25 anos 1400-1424 max 5340
+Eleitorado do Palatinado <- Landgraviato de Hesse: 15 anos 1410-1424 max 1764
+Eleitorado do Palatinado <- Margraviato de Baden: 15 anos 1410-1424 max 888
+Eleitorado do Palatinado <- fora: 15 anos 1410-1424 max 8450
+Eleitorado do Palatinado (indiviso) <- Landgraviato de Hesse: 10 anos 1400-1409 max 1764
+Eleitorado do Palatinado (indiviso) <- Margraviato de Baden: 10 anos 1400-1409 max 888
+Eleitorado do Palatinado (indiviso) <- fora: 10 anos 1400-1409 max 10458
+Emirado de Adrar <- Tuaregues: 25 anos 1400-1424 max 527041
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 1400-1424 max 16855
+Emirado de Granada <- Coroa de Castela: 25 anos 1400-1424 max 196
+Emirado de Granada <- fora: 25 anos 1400-1424 max 28050
+Emirados mouros (Trarza, Brakna e Tagant) <- Tuaregues: 25 anos 1400-1424 max 146472
+Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 1400-1424 max 91569
+Estado Borgonhês (Filipe, o Bom) <- Antiga Confederação Suíça: 6 anos 1419-1424 max 507
+Estado Borgonhês (Filipe, o Bom) <- Ducado da Lorena: 5 anos 1420-1424 max 403
+Estado Borgonhês (Filipe, o Bom) <- Eleitorado de Brandemburgo: 6 anos 1419-1424 max 76
+Estado Borgonhês (Filipe, o Bom) <- Pale de Calais (Inglaterra): 5 anos 1420-1424 max 156
+Estado Borgonhês (Filipe, o Bom) <- Reino da França: 6 anos 1419-1424 max 39471
+Estado Borgonhês (Filipe, o Bom) <- fora: 6 anos 1419-1424 max 34122
+Estado Borgonhês (Filipe, o Ousado) <- Antiga Confederação Suíça: 4 anos 1400-1403 max 507
+Estado Borgonhês (Filipe, o Ousado) <- Ducado da Lorena: 4 anos 1400-1403 max 80
+Estado Borgonhês (Filipe, o Ousado) <- Eleitorado de Brandemburgo: 4 anos 1400-1403 max 76
+Estado Borgonhês (Filipe, o Ousado) <- Reino da França: 4 anos 1400-1403 max 30894
+Estado Borgonhês (Filipe, o Ousado) <- fora: 4 anos 1400-1403 max 30616
+Estado Borgonhês (João sem Medo) <- Antiga Confederação Suíça: 15 anos 1404-1418 max 507
+Estado Borgonhês (João sem Medo) <- Eleitorado de Brandemburgo: 15 anos 1404-1418 max 76
+Estado Borgonhês (João sem Medo) <- Reino da França: 13 anos 1404-1416 max 20731
+Estado Borgonhês (João sem Medo) <- fora: 15 anos 1404-1418 max 52026
+Estado da Ordem Teutônica <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 8486
+Estado da Ordem Teutônica <- Grão-Ducado da Lituânia: 9 anos 1400-1408 max 18819
+Estado da Ordem Teutônica <- Reino da Polônia: 25 anos 1400-1424 max 9847
+Estado da Ordem Teutônica <- fora: 9 anos 1400-1408 max 481
+Estados Karenni <- Reino de Ayutthaya (Sião): 25 anos 1400-1424 max 117
+Estados Karenni <- fora: 25 anos 1400-1424 max 11114
+Estados Papais <- Ducado de Milão (Visconti): 25 anos 1400-1424 max 89
+Estados Papais <- República de Veneza: 20 anos 1405-1424 max 614
+Estados Papais <- fora: 25 anos 1400-1424 max 31356
+Estados Shan <- Dinastia Ming: 25 anos 1400-1424 max 110
+Estados Shan <- fora: 25 anos 1400-1424 max 170409
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Condado de Württemberg: 25 anos 1400-1424 max 1401
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 79
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Landgraviato de Hesse: 25 anos 1400-1424 max 80
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Margraviato de Baden: 25 anos 1400-1424 max 407
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Principados de Nassau: 25 anos 1400-1424 max 158
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 25 anos 1400-1424 max 8999
+Faenza (Manfredi) <- Estados Papais: 8 anos 1417-1424 max 266
+Faenza (Manfredi) <- fora: 17 anos 1400-1416 max 266
+Flathead <- Shoshones: 25 anos 1400-1424 max 87
+Forlì (Ordelaffi) <- Estados Papais: 6 anos 1417-1422 max 533
+Forlì (Ordelaffi) <- fora: 11 anos 1400-1416 max 533
+Fox <- Ojíbuas: 25 anos 1400-1424 max 175
+Fox <- Povos indígenas: 25 anos 1400-1424 max 1066
+Frísia (governo do duque da Saxônia) <- fora: 25 anos 1400-1424 max 3724
+Gazária (colônias genovesas) <- Horda de Ouro: 25 anos 1400-1424 max 2455
+Gotlândia (Ordem Teutônica) <- Dinamarca-Noruega: 8 anos 1400-1407 max 2596
+Grande Perm <- fora: 25 anos 1400-1424 max 80991
+Groninga e Ommelanden <- fora: 25 anos 1400-1424 max 2449
+Grão-Ducado da Lituânia <- Campos Selvagens (estepe): 25 anos 1400-1424 max 36852
+Grão-Ducado da Lituânia <- Estado da Ordem Teutônica: 25 anos 1400-1424 max 72
+Grão-Ducado da Lituânia <- Grão-Principado de Moscou: 25 anos 1400-1424 max 29244
+Grão-Ducado da Lituânia <- Horda de Ouro: 25 anos 1400-1424 max 43655
+Grão-Ducado da Lituânia <- Reino da Polônia: 25 anos 1400-1424 max 35203
+Grão-Ducado da Lituânia <- República de Novgorod: 25 anos 1400-1424 max 270
+Grão-Ducado da Lituânia <- República de Pskov: 25 anos 1400-1424 max 15498
+Grão-Ducado da Lituânia <- fora: 25 anos 1400-1424 max 53053
+Grão-Principado de Moscou <- Altai (povos turcos e mongóis): 25 anos 1400-1424 max 25558
+Grão-Principado de Moscou <- Bashkíria (tribos bashkires): 25 anos 1400-1424 max 2374
+Grão-Principado de Moscou <- Campos Selvagens (estepe): 15 anos 1410-1424 max 83
+Grão-Principado de Moscou <- Grão-Ducado da Lituânia: 25 anos 1400-1424 max 28854
+Grão-Principado de Moscou <- Horda de Ouro: 25 anos 1400-1424 max 150955
+Grão-Principado de Moscou <- Reino da Geórgia: 25 anos 1400-1424 max 91
+Grão-Principado de Moscou <- República de Novgorod: 25 anos 1400-1424 max 96318
+Grão-Principado de Moscou <- República de Pskov: 25 anos 1400-1424 max 12028
+Grão-Principado de Moscou <- Transbaikália (buriates e evenques): 25 anos 1400-1424 max 354794
+Grão-Principado de Moscou <- fora: 25 anos 1400-1424 max 9530123
+Grão-Principado de Riazã <- Grão-Principado de Moscou: 25 anos 1400-1424 max 16808
+Grão-Principado de Riazã <- Horda de Ouro: 25 anos 1400-1424 max 6761
+Grão-Principado de Riazã <- fora: 25 anos 1400-1424 max 62848
+Grão-Principado de Tver <- Grão-Principado de Moscou: 25 anos 1400-1424 max 2525
+Grão-Principado de Tver <- fora: 25 anos 1400-1424 max 19461
+Guiena (Inglaterra) <- Reino da França: 23 anos 1400-1424 max 2882
+Guiena (Inglaterra) <- fora: 2 anos 1417-1418 max 3149
+Gênova (domínio francês) <- Condado de Saboia: 9 anos 1400-1408 max 264
+Gênova (domínio francês) <- Ducado de Milão (Visconti): 9 anos 1400-1408 max 265
+Gênova (domínio francês) <- fora: 9 anos 1400-1408 max 12165
+Gênova (sob o duque de Milão) <- Ducado de Milão (Visconti): 4 anos 1421-1424 max 265
+Gênova (sob o duque de Milão) <- Ducado de Saboia: 4 anos 1421-1424 max 264
+Gênova (sob o duque de Milão) <- fora: 4 anos 1421-1424 max 12165
+Gênova (sob o marquês de Monferrato) <- Condado de Saboia: 4 anos 1409-1412 max 264
+Gênova (sob o marquês de Monferrato) <- Ducado de Milão (Visconti): 4 anos 1409-1412 max 265
+Gênova (sob o marquês de Monferrato) <- fora: 4 anos 1409-1412 max 12165
+Hada (jurchéns) <- Dinastia Ming: 25 anos 1400-1424 max 1284
+Hada (jurchéns) <- Tribos jurchéns: 25 anos 1400-1424 max 914
+Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 1400-1424 max 715
+Hoifa (jurchéns) <- Tribos jurchéns: 25 anos 1400-1424 max 14477
+Holanda e Zelândia (João da Baviera) <- fora: 6 anos 1419-1424 max 7761
+Holanda, Zelândia e Hainaut (Jacqueline da Baviera) <- fora: 2 anos 1417-1418 max 12260
+Holanda, Zelândia e Hainaut (Wittelsbach) <- fora: 17 anos 1400-1416 max 12260
+Horda de Ouro <- Bashkíria (tribos bashkires): 25 anos 1400-1424 max 824
+Horda de Ouro <- Campos Selvagens (estepe): 25 anos 1400-1424 max 47816
+Horda de Ouro <- Grão-Ducado da Lituânia: 12 anos 1413-1424 max 19184
+Horda de Ouro <- fora: 25 anos 1400-1424 max 459815
+Ilhas Andamão e Nicobar (povos indígenas) <- fora: 25 anos 1400-1424 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 25 anos 1400-1424 max 273
+Illinois (illiniwek) <- Iowa: 25 anos 1400-1424 max 929
+Illinois (illiniwek) <- Povos indígenas: 25 anos 1400-1424 max 3501
+Illinois (illiniwek) <- fora: 25 anos 1400-1424 max 2197
+Imola (Alidosi) <- Estados Papais: 7 anos 1417-1423 max 443
+Imola (Alidosi) <- fora: 17 anos 1400-1416 max 443
+Império Bizantino <- Império Otomano: 14 anos 1400-1424 max 1118
+Império Bizantino <- fora: 11 anos 1402-1412 max 3523
+Império Mogol <- fora: 25 anos 1400-1424 max 109418
+Império Otomano <- Atabegado de Samtskhe (Jaqeli): 14 anos 1400-1424 max 559
+Império Otomano <- Campos Selvagens (estepe): 2 anos 1400-1401 max 30888
+Império Otomano <- Despotado da Moreia: 14 anos 1400-1424 max 490
+Império Otomano <- Grão-Ducado da Lituânia: 12 anos 1413-1424 max 30888
+Império Otomano <- Império Bizantino: 10 anos 1413-1422 max 24449
+Império Otomano <- Principado da Moldávia: 14 anos 1400-1424 max 1770
+Império Otomano <- Principado da Valáquia: 14 anos 1400-1424 max 700
+Império Otomano <- Reino da Geórgia: 14 anos 1400-1424 max 2499
+Império Otomano <- Reino da Hungria: 14 anos 1400-1424 max 20282
+Império Otomano <- República de Veneza: 14 anos 1400-1424 max 7751
+Império Otomano <- Sultanato Mameluco: 14 anos 1400-1424 max 48597
+Império Otomano <- Sultanatos do Sul da Arábia: 14 anos 1400-1424 max 6033
+Império Otomano <- Tribos árabes: 14 anos 1400-1424 max 118
+Império Otomano <- fora: 14 anos 1400-1424 max 342402
+Império Otomano (Musa Çelebi) <- Atabegado de Samtskhe (Jaqeli): 2 anos 1411-1412 max 559
+Império Otomano (Musa Çelebi) <- Campos Selvagens (estepe): 2 anos 1411-1412 max 30888
+Império Otomano (Musa Çelebi) <- Despotado da Moreia: 2 anos 1411-1412 max 490
+Império Otomano (Musa Çelebi) <- Império Bizantino: 2 anos 1411-1412 max 24919
+Império Otomano (Musa Çelebi) <- Principado da Moldávia: 2 anos 1411-1412 max 1770
+Império Otomano (Musa Çelebi) <- Principado da Valáquia: 2 anos 1411-1412 max 700
+Império Otomano (Musa Çelebi) <- Reino da Geórgia: 2 anos 1411-1412 max 2685
+Império Otomano (Musa Çelebi) <- Reino da Hungria: 2 anos 1411-1412 max 20282
+Império Otomano (Musa Çelebi) <- República de Veneza: 2 anos 1411-1412 max 7661
+Império Otomano (Musa Çelebi) <- Sultanato Mameluco: 2 anos 1411-1412 max 33108
+Império Otomano (Musa Çelebi) <- Sultanatos do Sul da Arábia: 2 anos 1411-1412 max 6033
+Império Otomano (Musa Çelebi) <- Tribos árabes: 2 anos 1411-1412 max 118
+Império Otomano (Musa Çelebi) <- fora: 2 anos 1411-1412 max 1039159
+Império Otomano (Süleyman Çelebi) <- Atabegado de Samtskhe (Jaqeli): 9 anos 1402-1410 max 559
+Império Otomano (Süleyman Çelebi) <- Campos Selvagens (estepe): 9 anos 1402-1410 max 30888
+Império Otomano (Süleyman Çelebi) <- Despotado da Moreia: 9 anos 1402-1410 max 490
+Império Otomano (Süleyman Çelebi) <- Império Bizantino: 8 anos 1403-1410 max 24919
+Império Otomano (Süleyman Çelebi) <- Principado da Moldávia: 9 anos 1402-1410 max 1770
+Império Otomano (Süleyman Çelebi) <- Principado da Valáquia: 9 anos 1402-1410 max 700
+Império Otomano (Süleyman Çelebi) <- Reino da Geórgia: 9 anos 1402-1410 max 2685
+Império Otomano (Süleyman Çelebi) <- Reino da Hungria: 9 anos 1402-1410 max 20463
+Império Otomano (Süleyman Çelebi) <- República de Veneza: 9 anos 1402-1410 max 7661
+Império Otomano (Süleyman Çelebi) <- Sultanato Mameluco: 9 anos 1402-1410 max 33108
+Império Otomano (Süleyman Çelebi) <- Sultanatos do Sul da Arábia: 9 anos 1402-1410 max 6033
+Império Otomano (Süleyman Çelebi) <- Tribos árabes: 9 anos 1402-1410 max 118
+Império Otomano (Süleyman Çelebi) <- fora: 9 anos 1402-1410 max 1087965
+Império Tepaneca (Azcapotzalco) <- fora: 25 anos 1400-1424 max 5267
+Império de Vijayanagara <- fora: 25 anos 1400-1424 max 122311
+Jarais (Reis do Fogo e da Água) <- fora: 25 anos 1400-1424 max 35862
+Jaru <- Ngarti: 25 anos 1400-1424 max 468
+Julgado de Arborea <- Coroa de Aragão: 18 anos 1400-1419 max 22661
+Julgado de Arborea <- fora: 2 anos 1410-1411 max 1879
+Karategin e Darvaz (principados independentes) <- fora: 25 anos 1400-1424 max 20357
+Kashgar e Khotan (Mirza Abu Bakr Dughlat) <- fora: 25 anos 1400-1424 max 396590
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 14 anos 1400-1413 max 618
+Kham (rei de Beri e outros) <- Dinastia Ming: 25 anos 1400-1424 max 105973
+Kham (rei de Beri e outros) <- Kokonor (mongóis): 25 anos 1400-1424 max 52285
+Kham (rei de Beri e outros) <- fora: 25 anos 1400-1424 max 119512
+Kharan e Chagai (chefes balúchis) <- fora: 25 anos 1400-1424 max 48502
+Kija <- Ngarinyin: 25 anos 1400-1424 max 238
+Kokonor (mongóis) <- Dinastia Ming: 25 anos 1400-1424 max 1533
+Kokonor (mongóis) <- fora: 25 anos 1400-1424 max 8928
+Krk (Frangipani) <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 350
+Kukatja <- Pintupi: 25 anos 1400-1424 max 694
+Kunja <- Kooma: 25 anos 1400-1424 max 327
+Landgraviato da Turíngia (Baltazar) <- Eleitorado de Brandemburgo: 6 anos 1400-1405 max 1948
+Landgraviato da Turíngia (Baltazar) <- Margraviato de Meissen (Wettin): 6 anos 1400-1405 max 625
+Landgraviato da Turíngia (Baltazar) <- fora: 6 anos 1400-1405 max 6430
+Landgraviato da Turíngia (Frederico, o Pacífico) <- Eleitorado da Saxônia: 2 anos 1423-1424 max 625
+Landgraviato da Turíngia (Frederico, o Pacífico) <- Eleitorado de Brandemburgo: 19 anos 1406-1424 max 1948
+Landgraviato da Turíngia (Frederico, o Pacífico) <- Margraviato de Meissen (Wettin): 17 anos 1406-1422 max 625
+Landgraviato da Turíngia (Frederico, o Pacífico) <- fora: 19 anos 1406-1424 max 6430
+Landgraviato de Hesse <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 698
+Landgraviato de Hesse <- Principados de Nassau: 25 anos 1400-1424 max 159
+Landgraviato de Hesse <- fora: 25 anos 1400-1424 max 2779
+Liga de Mayapan <- fora: 25 anos 1400-1424 max 201771
+Livônia (Ordem Teutônica) <- República de Novgorod: 25 anos 1400-1424 max 64
+Livônia (Ordem Teutônica) <- fora: 25 anos 1400-1424 max 64893
+Mardu <- Pintupi: 25 anos 1400-1424 max 455
+Margraviato da Morávia (Jobst) <- Terras dos Habsburgo (Áustria): 11 anos 1400-1410 max 82
+Margraviato da Morávia (Jobst) <- fora: 11 anos 1400-1410 max 21670
+Margraviato de Baden <- fora: 25 anos 1400-1424 max 162
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1400-1424 max 3788
+Margraviato de Brandemburgo-Kulmbach <- Eleitorado da Saxônia: 2 anos 1423-1424 max 238
+Margraviato de Brandemburgo-Kulmbach <- Margraviato de Meissen (Wettin): 23 anos 1400-1422 max 238
+Margraviato de Brandemburgo-Kulmbach <- fora: 25 anos 1400-1424 max 3669
+Margraviato de Meissen (Wettin) <- Eleitorado de Brandemburgo: 23 anos 1400-1422 max 5815
+Margraviato de Meissen (Wettin) <- fora: 23 anos 1400-1422 max 861
+Marquesado de Monferrato <- Condado de Saboia: 16 anos 1400-1415 max 4296
+Marquesado de Monferrato <- Ducado de Milão (Visconti): 13 anos 1404-1416 max 86
+Marquesado de Monferrato <- Ducado de Saboia: 9 anos 1416-1424 max 4296
+Marquesado de Monferrato <- República de Gênova: 8 anos 1413-1420 max 265
+Marquesado de Monferrato <- fora: 17 anos 1400-1424 max 265
+Marquesado de Mântua <- Condado de Saboia: 16 anos 1400-1415 max 87
+Marquesado de Mântua <- Ducado de Saboia: 9 anos 1416-1424 max 87
+Marquesado de Mântua <- República de Veneza: 20 anos 1405-1424 max 2012
+Marquesado de Mântua <- fora: 25 anos 1400-1424 max 2099
+Marquesado de Saluzzo <- Condado de Saboia: 16 anos 1400-1415 max 881
+Marquesado de Saluzzo <- Ducado de Saboia: 9 anos 1416-1424 max 881
+Marquesado de Saluzzo (França) <- Condado de Saboia: 16 anos 1400-1415 max 1853
+Marquesado de Saluzzo (França) <- Ducado de Saboia: 9 anos 1416-1424 max 1853
+Menomini <- Povos indígenas: 25 anos 1400-1424 max 260
+Mirning <- Povos aborígenes: 25 anos 1400-1424 max 24196
+Mirning <- Wirangu: 25 anos 1400-1424 max 106
+Missouri <- Osages: 25 anos 1400-1424 max 194
+Mogulistão (Yunus Khan) <- fora: 25 anos 1400-1424 max 572501
+Mongóis Khalkha <- Dinastia Ming: 25 anos 1400-1424 max 91
+Mongóis Khalkha <- Transbaikália (buriates e evenques): 25 anos 1400-1424 max 552
+Mongóis Khalkha <- fora: 25 anos 1400-1424 max 1541564
+Morávia (Sigismundo) <- Terras dos Habsburgo (Áustria): 3 anos 1420-1422 max 82
+Morávia (Sigismundo) <- fora: 3 anos 1420-1422 max 21670
+Muruwari <- Kooma: 25 anos 1400-1424 max 4241
+Nepal <- fora: 25 anos 1400-1424 max 148554
+Neutros (attawandarons) <- Povos indígenas: 25 anos 1400-1424 max 15537
+Ngatatjara <- Pintupi: 25 anos 1400-1424 max 113
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 1400-1424 max 120792
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 1400-1424 max 1276223
+Omaha <- Povos indígenas: 25 anos 1400-1424 max 184
+Omã (nabânidas; costa do Reino de Ormuz) <- fora: 25 anos 1400-1424 max 1168
+Ordem Teutônica <- Margraviato de Baden: 25 anos 1400-1424 max 162
+Ordem Teutônica <- fora: 25 anos 1400-1424 max 648
+Oto <- Povos indígenas: 25 anos 1400-1424 max 94
+Pahang (sob o Sião) <- Kedah, Kelantan e Terengganu (tributários do Sião): 25 anos 1400-1424 max 494
+Pahang (sob o Sião) <- Sultanato de Malaca: 11 anos 1414-1424 max 34623
+Pahang (sob o Sião) <- fora: 14 anos 1400-1413 max 34870
+Paiutes do norte <- Shoshones: 25 anos 1400-1424 max 1084
+Parma e Reggio (Ottobuono Terzi) <- Ducado de Milão (Visconti): 5 anos 1404-1408 max 3261
+Parma e Reggio (Ottobuono Terzi) <- fora: 5 anos 1404-1408 max 1854
+Patriarcado de Aquileia <- Condado de Gorízia: 20 anos 1400-1419 max 86
+Patriarcado de Aquileia <- República de Veneza: 20 anos 1400-1419 max 6774
+Patriarcado de Aquileia <- fora: 5 anos 1400-1404 max 6687
+Perugia (Braccio da Montone) <- Estados Papais: 7 anos 1417-1423 max 5616
+Perugia (Braccio da Montone) <- fora: 1 anos 1416-1416 max 5707
+Piemonte (Saboia-Acaia) <- Condado de Saboia: 16 anos 1400-1415 max 3067
+Piemonte (Saboia-Acaia) <- Ducado de Saboia: 2 anos 1416-1417 max 3067
+Pintupi <- Doolboong/Miriwoong: 25 anos 1400-1424 max 596
+Pintupi <- Povos aborígenes: 25 anos 1400-1424 max 3564
+Povos aborígenes <- Doolboong/Miriwoong: 25 anos 1400-1424 max 8473
+Povos aborígenes <- Gurindji: 25 anos 1400-1424 max 118
+Povos aborígenes <- Ngarti: 25 anos 1400-1424 max 20128
+Povos aborígenes <- Pintupi: 25 anos 1400-1424 max 68412
+Povos aborígenes <- Warlpiri: 25 anos 1400-1424 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 25 anos 1400-1424 max 5343
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- Shoshones: 25 anos 1400-1424 max 354
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- fora: 25 anos 1400-1424 max 416642
+Povos bantos <- Cidades-Estado suaílis: 25 anos 1400-1424 max 365
+Povos bantos <- Povos coissãs: 25 anos 1400-1424 max 97020
+Povos bantos <- fora: 25 anos 1400-1424 max 414935
+Povos coissãs <- Povos bantos: 25 anos 1400-1424 max 357828
+Povos coissãs <- fora: 25 anos 1400-1424 max 6085
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 25 anos 1400-1424 max 119267
+Povos da Guiana (caribes, aruaques e outros) <- fora: 25 anos 1400-1424 max 109872
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- fora: 25 anos 1400-1424 max 252320
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 25 anos 1400-1424 max 23688
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 25 anos 1400-1424 max 224
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 25 anos 1400-1424 max 117161
+Povos do Amur (daures, solons e jurchéns do leste) <- Transbaikália (buriates e evenques): 25 anos 1400-1424 max 389
+Povos do Amur (daures, solons e jurchéns do leste) <- Tribos jurchéns: 25 anos 1400-1424 max 449387
+Povos do Amur (daures, solons e jurchéns do leste) <- fora: 25 anos 1400-1424 max 227737
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 25 anos 1400-1424 max 15002
+Povos do Amur (daurs, evenques e nanais) <- Tribos jurchéns: 25 anos 1400-1424 max 74
+Povos do Amur (daurs, evenques e nanais) <- fora: 25 anos 1400-1424 max 9844
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 25 anos 1400-1424 max 131078
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 25 anos 1400-1424 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 25 anos 1400-1424 max 616322
+Povos e chefias da África Central <- Povos bantos: 25 anos 1400-1424 max 651569
+Povos e chefias da África Central <- Tuaregues: 25 anos 1400-1424 max 843774
+Povos e chefias da África Central <- fora: 25 anos 1400-1424 max 885708
+Povos e chefias da África Ocidental <- Povos bantos: 25 anos 1400-1424 max 57586
+Povos e chefias da África Ocidental <- Tuaregues: 25 anos 1400-1424 max 604181
+Povos e chefias da África Ocidental <- fora: 25 anos 1400-1424 max 3338337
+Povos e chefias da África Oriental <- Cidades-Estado suaílis: 25 anos 1400-1424 max 133626
+Povos e chefias da África Oriental <- Povos bantos: 25 anos 1400-1424 max 1473745
+Povos e chefias da África Oriental <- fora: 25 anos 1400-1424 max 166253
+Povos indígenas <- Caddo: 25 anos 1400-1424 max 7378
+Povos indígenas <- Eyaq: 25 anos 1400-1424 max 11121
+Povos indígenas <- Kiowa: 25 anos 1400-1424 max 5573
+Povos indígenas <- Osages: 25 anos 1400-1424 max 53920
+Povos indígenas <- Povos atabascanos: 25 anos 1400-1424 max 330298
+Povos indígenas <- Shoshones: 25 anos 1400-1424 max 76474
+Povos indígenas <- fora: 25 anos 1400-1424 max 1106375
+Povos indígenas de Taiwan <- fora: 25 anos 1400-1424 max 35277
+Povos indígenas do interior da América do Norte <- Aaniiih: 25 anos 1400-1424 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 25 anos 1400-1424 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 25 anos 1400-1424 max 29415
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 25 anos 1400-1424 max 21285
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 25 anos 1400-1424 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 25 anos 1400-1424 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 25 anos 1400-1424 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 25 anos 1400-1424 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 25 anos 1400-1424 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 25 anos 1400-1424 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 25 anos 1400-1424 max 512394
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 25 anos 1400-1424 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 25 anos 1400-1424 max 23490
+Povos indígenas do interior da América do Norte <- Shoshones: 25 anos 1400-1424 max 72691
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 25 anos 1400-1424 max 716867
+Povos indígenas do interior da América do Norte <- fora: 25 anos 1400-1424 max 2910247
+Povos papuas <- fora: 25 anos 1400-1424 max 7486
+Povos sothos e tswanas <- Povos coissãs: 25 anos 1400-1424 max 422139
+Povos sothos e tswanas <- fora: 25 anos 1400-1424 max 23215
+Povos tswanas e coranas <- Povos coissãs: 25 anos 1400-1424 max 127030
+Prebostado de Berchtesgaden <- fora: 25 anos 1400-1424 max 334
+Prebostado de Ellwangen <- fora: 25 anos 1400-1424 max 976
+Principado da Abecásia <- Reino da Geórgia: 25 anos 1400-1424 max 8325
+Principado da Abecásia <- fora: 25 anos 1400-1424 max 90
+Principado da Frísia Oriental <- Condado de Oldemburgo: 25 anos 1400-1424 max 74
+Principado da Frísia Oriental <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 367
+Principado da Frísia Oriental <- fora: 25 anos 1400-1424 max 2587
+Principado da Gúria <- Reino da Geórgia: 25 anos 1400-1424 max 1843
+Principado da Mingrélia <- Reino da Geórgia: 25 anos 1400-1424 max 5204
+Principado da Moldávia <- Campos Selvagens (estepe): 13 anos 1400-1412 max 2987
+Principado da Moldávia <- Grão-Ducado da Lituânia: 12 anos 1413-1424 max 2987
+Principado da Moldávia <- Império Otomano: 14 anos 1400-1424 max 3142
+Principado da Moldávia <- Principado da Valáquia: 25 anos 1400-1424 max 175
+Principado da Moldávia <- Reino da Hungria: 25 anos 1400-1424 max 1604
+Principado da Moldávia <- fora: 11 anos 1402-1412 max 3142
+Principado da Valáquia <- Império Otomano: 14 anos 1400-1424 max 19807
+Principado da Valáquia <- Principado da Moldávia: 25 anos 1400-1424 max 1649
+Principado da Valáquia <- fora: 11 anos 1402-1412 max 22399
+Principado da Zeta (Crnojević) <- República de Veneza: 5 anos 1420-1424 max 183
+Principado da Zeta (Crnojević) <- fora: 25 anos 1400-1424 max 457
+Principado de Anhalt <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 1454
+Principado de Anhalt <- fora: 25 anos 1400-1424 max 1226
+Principado de Brunsvique-Wolfenbüttel <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 1900
+Principado de Brunsvique-Wolfenbüttel <- fora: 25 anos 1400-1424 max 1372
+Principado de Calenberg-Göttingen <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 153
+Principado de Calenberg-Göttingen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1400-1424 max 615
+Principado de Calenberg-Göttingen <- fora: 25 anos 1400-1424 max 4855
+Principado de Fürstenberg <- Antiga Confederação Suíça: 25 anos 1400-1424 max 83
+Principado de Fürstenberg <- Condado de Württemberg: 25 anos 1400-1424 max 911
+Principado de Fürstenberg <- Margraviato de Baden: 25 anos 1400-1424 max 830
+Principado de Grubenhagen <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 538
+Principado de Grubenhagen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1400-1424 max 307
+Principado de Grubenhagen <- fora: 25 anos 1400-1424 max 613
+Principado de Hohenlohe <- Condado de Württemberg: 25 anos 1400-1424 max 486
+Principado de Hohenlohe <- Margraviato de Baden: 25 anos 1400-1424 max 81
+Principado de Hohenlohe <- fora: 25 anos 1400-1424 max 404
+Principado de Leiningen <- fora: 25 anos 1400-1424 max 242
+Principado de Lippe <- fora: 25 anos 1400-1424 max 1068
+Principado de Luneburgo (Celle) <- Ducado de Mecklemburgo: 25 anos 1400-1424 max 298
+Principado de Luneburgo (Celle) <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 1575
+Principado de Luneburgo (Celle) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1400-1424 max 369
+Principado de Luneburgo (Celle) <- fora: 25 anos 1400-1424 max 10169
+Principado de Montbéliard <- fora: 25 anos 1400-1424 max 167
+Principado de Neuchâtel <- Antiga Confederação Suíça: 25 anos 1400-1424 max 760
+Principado de Orange <- Reino da França: 23 anos 1400-1424 max 266
+Principado de Orange <- fora: 2 anos 1417-1418 max 266
+Principado de Piombino <- fora: 25 anos 1400-1424 max 272
+Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1400-1424 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- Eleitorado da Saxônia: 2 anos 1423-1424 max 157
+Principado de Reuss-Greiz (linha mais velha) <- Margraviato de Meissen (Wettin): 23 anos 1400-1422 max 157
+Principado de Rostov <- Grão-Principado de Moscou: 25 anos 1400-1424 max 1746
+Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1400-1424 max 164
+Principado de Salm-Salm <- fora: 25 anos 1400-1424 max 82
+Principado de Schwarzburg-Rudolstadt <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 464
+Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1400-1424 max 706
+Principado de Schwarzburg-Sondershausen <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 310
+Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1400-1424 max 77
+Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1400-1424 max 626
+Principado de Sedan <- Reino da França: 23 anos 1400-1424 max 401
+Principado de Sedan <- fora: 2 anos 1417-1418 max 401
+Principado de Theodoro <- Horda de Ouro: 25 anos 1400-1424 max 1235
+Principado de Waldeck <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 309
+Principado de Waldeck <- Landgraviato de Hesse: 25 anos 1400-1424 max 388
+Principado de Waldeck <- fora: 25 anos 1400-1424 max 387
+Principado de Yaroslavl <- Grão-Principado de Moscou: 25 anos 1400-1424 max 16304
+Principado-Arcebispado de Salzburgo <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 1768
+Principado-Arcebispado de Salzburgo <- fora: 25 anos 1400-1424 max 581
+Principado-Bispado da Basileia <- Antiga Confederação Suíça: 25 anos 1400-1424 max 1512
+Principado-Bispado de Augsburgo <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 251
+Principado-Bispado de Augsburgo <- fora: 25 anos 1400-1424 max 2984
+Principado-Bispado de Bamberg <- fora: 25 anos 1400-1424 max 3509
+Principado-Bispado de Constança <- Condado de Württemberg: 25 anos 1400-1424 max 417
+Principado-Bispado de Constança <- Margraviato de Baden: 25 anos 1400-1424 max 83
+Principado-Bispado de Eichstätt <- fora: 25 anos 1400-1424 max 1219
+Principado-Bispado de Espira <- Landgraviato de Hesse: 25 anos 1400-1424 max 81
+Principado-Bispado de Espira <- Margraviato de Baden: 25 anos 1400-1424 max 486
+Principado-Bispado de Espira <- fora: 25 anos 1400-1424 max 81
+Principado-Bispado de Estrasburgo <- Condado de Württemberg: 25 anos 1400-1424 max 164
+Principado-Bispado de Estrasburgo <- Margraviato de Baden: 25 anos 1400-1424 max 576
+Principado-Bispado de Freising <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 84
+Principado-Bispado de Freising <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 84
+Principado-Bispado de Freising <- fora: 25 anos 1400-1424 max 416
+Principado-Bispado de Fulda <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 79
+Principado-Bispado de Fulda <- Landgraviato de Hesse: 25 anos 1400-1424 max 472
+Principado-Bispado de Fulda <- fora: 25 anos 1400-1424 max 1497
+Principado-Bispado de Halberstadt <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 2066
+Principado-Bispado de Halberstadt <- fora: 25 anos 1400-1424 max 385
+Principado-Bispado de Hildesheim <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 76
+Principado-Bispado de Hildesheim <- fora: 25 anos 1400-1424 max 1751
+Principado-Bispado de Lausanne <- Antiga Confederação Suíça: 25 anos 1400-1424 max 85
+Principado-Bispado de Liège <- fora: 25 anos 1400-1424 max 6296
+Principado-Bispado de Lübeck <- fora: 25 anos 1400-1424 max 364
+Principado-Bispado de Minden <- Condado de Holstein-Schaumburg: 25 anos 1400-1424 max 76
+Principado-Bispado de Minden <- fora: 25 anos 1400-1424 max 1136
+Principado-Bispado de Münster <- Condado de Oldemburgo: 25 anos 1400-1424 max 1870
+Principado-Bispado de Münster <- fora: 25 anos 1400-1424 max 8807
+Principado-Bispado de Osnabrück <- Condado de Oldemburgo: 25 anos 1400-1424 max 678
+Principado-Bispado de Osnabrück <- fora: 25 anos 1400-1424 max 1969
+Principado-Bispado de Paderborn <- Landgraviato de Hesse: 25 anos 1400-1424 max 154
+Principado-Bispado de Paderborn <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1400-1424 max 307
+Principado-Bispado de Paderborn <- fora: 25 anos 1400-1424 max 1997
+Principado-Bispado de Passau <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 82
+Principado-Bispado de Passau <- fora: 25 anos 1400-1424 max 1062
+Principado-Bispado de Ratisbona <- fora: 25 anos 1400-1424 max 244
+Principado-Bispado de Utrecht <- fora: 25 anos 1400-1424 max 7161
+Principado-Bispado de Worms <- fora: 25 anos 1400-1424 max 80
+Principado-Bispado de Würzburg <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 316
+Principado-Bispado de Würzburg <- Margraviato de Baden: 25 anos 1400-1424 max 161
+Principado-Bispado de Würzburg <- fora: 25 anos 1400-1424 max 5737
+Principados de Nassau <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 79
+Principados de Nassau <- Landgraviato de Hesse: 25 anos 1400-1424 max 871
+Principados de Nassau <- Margraviato de Baden: 25 anos 1400-1424 max 165
+Principados de Nassau <- fora: 25 anos 1400-1424 max 2239
+Principados de Oettingen <- fora: 25 anos 1400-1424 max 897
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Cidade Livre de Bremen: 25 anos 1400-1424 max 74
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Condado de Oldemburgo: 25 anos 1400-1424 max 224
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 25 anos 1400-1424 max 2529
+Príncipe-Bispado de Montenegro <- República de Veneza: 5 anos 1420-1424 max 92
+Príncipe-Bispado de Montenegro <- fora: 25 anos 1400-1424 max 2827
+Príncipe-Bispado de Trento <- República de Veneza: 20 anos 1405-1424 max 515
+Príncipe-Bispado de Trento <- fora: 5 anos 1400-1404 max 1032
+Puelmapu (mapuches, ranqueles e tehuelches) <- Povos indígenas: 25 anos 1400-1424 max 20586
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 25 anos 1400-1424 max 1455064
+Pérsia <- fora: 25 anos 1400-1424 max 2122
+Pés-Pretos <- Shoshones: 25 anos 1400-1424 max 610
+Quapaw <- Povos indígenas: 25 anos 1400-1424 max 100
+Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 25 anos 1400-1424 max 89952
+Quirguizes do Pamir Oriental <- fora: 25 anos 1400-1424 max 32675
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- fora: 25 anos 1400-1424 max 12833
+Reino Chimú <- fora: 25 anos 1400-1424 max 81390
+Reino Haféssida de Túnis <- fora: 25 anos 1400-1424 max 215031
+Reino Pondo (Pondolândia) <- Povos coissãs: 25 anos 1400-1424 max 9636
+Reino Purépecha (Michoacán) <- fora: 25 anos 1400-1424 max 85871
+Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 1400-1424 max 6501
+Reino Zianida de Tlemcen <- fora: 25 anos 1400-1424 max 97615
+Reino da Boêmia (dinastia de Luxemburgo) <- Eleitorado de Brandemburgo: 20 anos 1400-1419 max 10288
+Reino da Boêmia (dinastia de Luxemburgo) <- Margraviato de Meissen (Wettin): 20 anos 1400-1419 max 2406
+Reino da Boêmia (dinastia de Luxemburgo) <- Reino da Polônia: 20 anos 1400-1419 max 5176
+Reino da Boêmia (dinastia de Luxemburgo) <- Terras dos Habsburgo (Áustria): 20 anos 1400-1419 max 244
+Reino da Boêmia (dinastia de Luxemburgo) <- fora: 20 anos 1400-1419 max 109561
+Reino da Escócia <- Reino da Inglaterra: 25 anos 1400-1424 max 421
+Reino da França <- Antiga Confederação Suíça: 25 anos 1400-1424 max 84
+Reino da França <- Coroa de Aragão: 2 anos 1417-1418 max 91
+Reino da França <- Ducado da Bretanha: 2 anos 1417-1418 max 85
+Reino da França <- Ducado da Lorena: 25 anos 1400-1424 max 3659
+Reino da França <- Ducado de Saboia: 2 anos 1417-1418 max 88
+Reino da França <- Guiena (Inglaterra): 2 anos 1417-1418 max 353
+Reino da França <- Pale de Calais (Inglaterra): 2 anos 1417-1418 max 156
+Reino da França <- Reino de Navarra: 2 anos 1417-1418 max 272
+Reino da França <- fora: 25 anos 1400-1424 max 358465
+Reino da Geórgia <- Atabegado de Samtskhe (Jaqeli): 25 anos 1400-1424 max 186
+Reino da Geórgia <- fora: 25 anos 1400-1424 max 15249
+Reino da Hungria <- Principado da Moldávia: 25 anos 1400-1424 max 2308
+Reino da Hungria <- Principado da Valáquia: 21 anos 1400-1420 max 176
+Reino da Hungria <- Reino da Polônia: 25 anos 1400-1424 max 81
+Reino da Hungria <- República de Veneza: 16 anos 1409-1424 max 9887
+Reino da Hungria <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 9260
+Reino da Hungria <- fora: 25 anos 1400-1424 max 10983
+Reino da Polônia <- Campos Selvagens (estepe): 13 anos 1400-1412 max 83
+Reino da Polônia <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 1511
+Reino da Polônia <- Estado da Ordem Teutônica: 25 anos 1400-1424 max 1788
+Reino da Polônia <- Grão-Ducado da Lituânia: 25 anos 1400-1424 max 949
+Reino da Polônia <- Principado da Moldávia: 25 anos 1400-1424 max 583
+Reino da Polônia <- fora: 25 anos 1400-1424 max 1280
+Reino da Sicília (Martim, o Jovem) <- fora: 9 anos 1400-1408 max 25038
+Reino de Ayutthaya (Sião) <- Reino de Lan Na: 12 anos 1400-1411 max 237
+Reino de Ayutthaya (Sião) <- Reino de Sukhothai (vassalo de Ayutthaya): 13 anos 1412-1424 max 10784
+Reino de Ayutthaya (Sião) <- fora: 12 anos 1400-1411 max 11141
+Reino de Cachar <- Reino Ahom (Assam): 25 anos 1400-1424 max 13211
+Reino de Cachar <- Reino de Manipur: 25 anos 1400-1424 max 112
+Reino de Cusco <- fora: 25 anos 1400-1424 max 15649
+Reino de Guge <- fora: 25 anos 1400-1424 max 105646
+Reino de Jaintia <- Reino Ahom (Assam): 25 anos 1400-1424 max 4701
+Reino de Ladakh (dinastia Namgyal) <- fora: 25 anos 1400-1424 max 95458
+Reino de Lan Na <- Estados Shan: 25 anos 1400-1424 max 116
+Reino de Lan Na <- Reino de Ayutthaya (Sião): 25 anos 1400-1424 max 708
+Reino de Lan Na <- Reino de Lan Xang: 25 anos 1400-1424 max 13559
+Reino de Lan Na <- Reino de Sukhothai (vassalo de Ayutthaya): 13 anos 1412-1424 max 3304
+Reino de Lan Na <- fora: 25 anos 1400-1424 max 3773
+Reino de Lan Xang <- Reino de Ayutthaya (Sião): 25 anos 1400-1424 max 103793
+Reino de Lan Xang <- Reino de Lan Na: 25 anos 1400-1424 max 116
+Reino de Lan Xang <- fora: 25 anos 1400-1424 max 1878
+Reino de Laungkyet (Arracão) <- fora: 6 anos 1400-1405 max 32656
+Reino de Lombok (Mataram) <- fora: 25 anos 1400-1424 max 4166
+Reino de Madurai (naiaques) <- Império de Vijayanagara: 25 anos 1400-1424 max 1104
+Reino de Malaca <- Kedah, Kelantan e Terengganu (tributários do Sião): 12 anos 1402-1413 max 370
+Reino de Malaca <- fora: 12 anos 1402-1413 max 59372
+Reino de Nan <- Reino de Lan Na: 25 anos 1400-1424 max 11141
+Reino de Nan <- Reino de Sukhothai (vassalo de Ayutthaya): 13 anos 1412-1424 max 236
+Reino de Nan <- fora: 12 anos 1400-1411 max 236
+Reino de Navarra <- fora: 2 anos 1410-1411 max 91
+Reino de Nápoles (dinastia de Anjou-Durazzo) <- fora: 25 anos 1400-1424 max 71037
+Reino de Ormuz <- Omã (nabânidas; costa do Reino de Ormuz): 25 anos 1400-1424 max 452
+Reino de Ormuz <- fora: 25 anos 1400-1424 max 220
+Reino de Phrae <- Reino de Lan Na: 25 anos 1400-1424 max 6474
+Reino de Phrae <- Reino de Sukhothai (vassalo de Ayutthaya): 13 anos 1412-1424 max 236
+Reino de Phrae <- fora: 12 anos 1400-1411 max 236
+Reino de Sukhothai <- Reino de Ayutthaya (Sião): 12 anos 1400-1411 max 29120
+Reino de Sukhothai <- fora: 12 anos 1400-1411 max 12189
+Reino de Sukhothai (vassalo de Ayutthaya) <- Reino de Ayutthaya (Sião): 13 anos 1412-1424 max 29120
+Reino de Toungoo (Birmânia) <- Estados Shan: 25 anos 1400-1424 max 460
+Reino de Toungoo (Birmânia) <- Reino de Ayutthaya (Sião): 25 anos 1400-1424 max 36995
+Reino de Toungoo (Birmânia) <- fora: 25 anos 1400-1424 max 211611
+Reino de Tripura <- fora: 25 anos 1400-1424 max 10775
+Reino do Camboja <- Reino de Ayutthaya (Sião): 25 anos 1400-1424 max 38200
+Reino do Camboja <- fora: 25 anos 1400-1424 max 485
+Reinos de Bali (independentes) <- fora: 25 anos 1400-1424 max 5149
+Reinos de Chūzan e Nanzan (Ryukyu) <- fora: 9 anos 1416-1424 max 437
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 25 anos 1400-1424 max 68068
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri) <- fora: 25 anos 1400-1424 max 54244
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 25 anos 1400-1424 max 10389
+República das Três Ligas (Grisões) <- Antiga Confederação Suíça: 25 anos 1400-1424 max 6633
+República das Três Ligas (Grisões) <- Príncipe-Bispado de Trento: 25 anos 1400-1424 max 85
+República das Três Ligas (Grisões) <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 169
+República de Dithmarschen <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1400-1424 max 146
+República de Dithmarschen <- fora: 25 anos 1400-1424 max 1089
+República de Florença <- Ducado de Milão (Visconti): 25 anos 1400-1424 max 88
+República de Florença <- Estados Papais: 8 anos 1417-1424 max 1162
+República de Florença <- República de Lucca: 25 anos 1400-1424 max 179
+República de Florença <- fora: 25 anos 1400-1424 max 21054
+República de Gênova <- Condado de Saboia: 3 anos 1413-1415 max 264
+República de Gênova <- Ducado de Milão (Visconti): 8 anos 1413-1420 max 88
+República de Gênova <- Ducado de Saboia: 5 anos 1416-1420 max 264
+República de Lucca <- fora: 25 anos 1400-1424 max 89
+República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 1400-1424 max 83
+República de Novgorod <- Grão-Principado de Moscou: 25 anos 1400-1424 max 44754
+República de Novgorod <- República de Pskov: 25 anos 1400-1424 max 8225
+República de Novgorod <- fora: 25 anos 1400-1424 max 639335
+República de Pisa <- República de Lucca: 1 anos 1405-1405 max 90
+República de Pisa <- fora: 1 anos 1405-1405 max 2697
+República de Pskov <- República de Novgorod: 25 anos 1400-1424 max 1082
+República de Pskov <- fora: 25 anos 1400-1424 max 67
+República de Veneza <- Despotado da Moreia: 25 anos 1400-1424 max 491
+República de Veneza <- Estados Papais: 8 anos 1417-1424 max 355
+República de Veneza <- Império Otomano: 14 anos 1400-1424 max 6335
+República de Veneza <- Príncipe-Bispado de Trento: 21 anos 1400-1420 max 345
+República de Veneza <- Reino da Hungria: 9 anos 1400-1408 max 629
+República de Veneza <- Terras dos Habsburgo (Áustria): 25 anos 1400-1424 max 2093
+República de Veneza <- fora: 25 anos 1400-1424 max 17264
+República do Valais <- Antiga Confederação Suíça: 25 anos 1400-1424 max 4805
+Roma e Úmbria (Ladislau de Nápoles) <- fora: 6 anos 1408-1413 max 16211
+Schleswig e Holstein (Gerardo VI) <- Dinamarca-Noruega: 4 anos 1400-1403 max 4170
+Schleswig e Holstein (Gerardo VI) <- Eleitorado de Brandemburgo: 4 anos 1400-1403 max 720
+Schleswig e Holstein (Gerardo VI) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 4 anos 1400-1403 max 220
+Schleswig e Holstein (Gerardo VI) <- fora: 4 anos 1400-1403 max 10198
+Schleswig e Holstein (Henrique IV) <- Dinamarca-Noruega: 21 anos 1404-1424 max 4170
+Schleswig e Holstein (Henrique IV) <- Eleitorado de Brandemburgo: 21 anos 1404-1424 max 720
+Schleswig e Holstein (Henrique IV) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 21 anos 1404-1424 max 220
+Schleswig e Holstein (Henrique IV) <- fora: 21 anos 1404-1424 max 10198
+Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 1400-1424 max 12262
+Senhorio das Ilhas (MacDonald) <- Reino da Inglaterra: 25 anos 1400-1424 max 1970
+Senhorio de Brescia e Bérgamo (Pandolfo Malatesta) <- Ducado de Milão (Visconti): 17 anos 1404-1420 max 7177
+Senhorio de Brescia e Bérgamo (Pandolfo Malatesta) <- Príncipe-Bispado de Trento: 17 anos 1404-1420 max 86
+Senhorio de Camerino <- Estados Papais: 8 anos 1417-1424 max 1176
+Senhorio de Camerino <- fora: 17 anos 1400-1416 max 1176
+Senhorio de Cesena (Malatesta) <- Estados Papais: 8 anos 1417-1424 max 445
+Senhorio de Cesena (Malatesta) <- fora: 17 anos 1400-1416 max 445
+Senhorio de Como (Rusca) <- Ducado de Milão (Visconti): 8 anos 1408-1415 max 1207
+Senhorio de Crema (Benzoni) <- Ducado de Milão (Visconti): 16 anos 1403-1418 max 348
+Senhorio de Cremona (Cavalcabò e Fondulo) <- Ducado de Milão (Visconti): 17 anos 1403-1419 max 1310
+Senhorio de Cremona (Cavalcabò e Fondulo) <- República de Veneza: 15 anos 1405-1419 max 88
+Senhorio de Cremona (Cavalcabò e Fondulo) <- fora: 2 anos 1403-1404 max 88
+Senhorio de Facino Cane (Alessandria, Tortona e Novara) <- Condado de Saboia: 8 anos 1404-1411 max 1140
+Senhorio de Facino Cane (Alessandria, Tortona e Novara) <- Coroa de Aragão: 6 anos 1404-1409 max 175
+Senhorio de Facino Cane (Alessandria, Tortona e Novara) <- Ducado de Milão (Visconti): 8 anos 1404-1411 max 782
+Senhorio de Facino Cane (Alessandria, Tortona e Novara) <- fora: 2 anos 1410-1411 max 175
+Senhorio de Jever <- Condado de Oldemburgo: 25 anos 1400-1424 max 74
+Senhorio de Jever <- Eleitorado de Brandemburgo: 25 anos 1400-1424 max 147
+Senhorio de Jever <- fora: 25 anos 1400-1424 max 74
+Senhorio de Lesbos (Gattilusio) <- fora: 25 anos 1400-1424 max 961
+Senhorio de Lodi (Vignati) <- Coroa de Aragão: 11 anos 1403-1415 max 175
+Senhorio de Lodi (Vignati) <- Ducado de Milão (Visconti): 13 anos 1403-1415 max 262
+Senhorio de Lodi (Vignati) <- fora: 2 anos 1410-1411 max 175
+Senhorio de Pesaro (Malatesta) <- Estados Papais: 8 anos 1417-1424 max 268
+Senhorio de Pesaro (Malatesta) <- fora: 17 anos 1400-1416 max 268
+Senhorio de Pisa (Gabriele Maria Visconti) <- República de Lucca: 3 anos 1402-1404 max 90
+Senhorio de Pisa (Gabriele Maria Visconti) <- fora: 3 anos 1402-1404 max 2697
+Senhorio de Pádua (Carrara) <- fora: 5 anos 1400-1404 max 5135
+Senhorio de Ravena (Da Polenta) <- Estados Papais: 8 anos 1417-1424 max 708
+Senhorio de Ravena (Da Polenta) <- fora: 17 anos 1400-1416 max 708
+Senhorio de Rimini (Malatesta) <- Estados Papais: 8 anos 1417-1424 max 356
+Senhorio de Rimini (Malatesta) <- fora: 17 anos 1400-1416 max 356
+Shoshones <- Utes: 25 anos 1400-1424 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- fora: 25 anos 1400-1424 max 22150
+Silésia e Lusácia (Sigismundo) <- Eleitorado da Saxônia: 2 anos 1423-1424 max 2406
+Silésia e Lusácia (Sigismundo) <- Eleitorado de Brandemburgo: 5 anos 1420-1424 max 9970
+Silésia e Lusácia (Sigismundo) <- Margraviato de Meissen (Wettin): 3 anos 1420-1422 max 2406
+Silésia e Lusácia (Sigismundo) <- Reino da Polônia: 5 anos 1420-1424 max 5176
+Silésia e Lusácia (Sigismundo) <- fora: 5 anos 1420-1424 max 31307
+Siquim (chefias lepchas e bhutias) <- Sultanato de Bengala (dinastia Ilyas Shahi): 15 anos 1400-1414 max 110
+Siquim (chefias lepchas e bhutias) <- fora: 25 anos 1400-1424 max 6590
+Suazilândia <- Povos coissãs: 25 anos 1400-1424 max 16959
+Sultanato Funje <- Tuaregues: 25 anos 1400-1424 max 403988
+Sultanato Funje <- fora: 25 anos 1400-1424 max 779670
+Sultanato Mameluco <- Império Otomano: 14 anos 1400-1424 max 40406
+Sultanato Mameluco <- Tuaregues: 25 anos 1400-1424 max 3223
+Sultanato Mameluco <- fora: 25 anos 1400-1424 max 81970
+Sultanato Merínida <- fora: 25 anos 1400-1424 max 252000
+Sultanato Saadiano (Marrocos) <- fora: 25 anos 1400-1424 max 146541
+Sultanato Timúrida de Herat <- fora: 25 anos 1400-1424 max 366196
+Sultanato de Banjar <- Brunei: 25 anos 1400-1424 max 248
+Sultanato de Banjar <- fora: 25 anos 1400-1424 max 350409
+Sultanato de Bengala (dinastia Ilyas Shahi) <- Reino Ahom (Assam): 15 anos 1400-1414 max 2470
+Sultanato de Bengala (dinastia Ilyas Shahi) <- fora: 25 anos 1400-1424 max 16738
+Sultanato de Délhi (dinastia Lodi) <- Império de Vijayanagara: 25 anos 1400-1424 max 28679
+Sultanato de Délhi (dinastia Lodi) <- Reino Ahom (Assam): 25 anos 1400-1424 max 7366
+Sultanato de Délhi (dinastia Lodi) <- Reinos rajputes (Mewar, Marwar, Amber e outros): 25 anos 1400-1424 max 764
+Sultanato de Délhi (dinastia Lodi) <- Sultanato de Bengala (dinastia Ilyas Shahi): 15 anos 1400-1414 max 144116
+Sultanato de Délhi (dinastia Lodi) <- fora: 25 anos 1400-1424 max 2579169
+Sultanato de Malaca <- fora: 11 anos 1414-1424 max 56250
+Sultanato de Palembang <- fora: 25 anos 1400-1424 max 95519
+Sultanatos do Sul da Arábia <- fora: 25 anos 1400-1424 max 1195
+Suécia (União de Kalmar, sob Margarida I) <- Dinamarca-Noruega: 12 anos 1400-1411 max 7282
+Suécia (União de Kalmar, sob Margarida I) <- República de Novgorod: 12 anos 1400-1411 max 16723
+Suécia (União de Kalmar, sob Margarida I) <- República de Pskov: 12 anos 1400-1411 max 64
+Suécia (União de Kalmar, sob Margarida I) <- fora: 12 anos 1400-1411 max 674035
+Suécia (União de Kalmar, sob Érico da Pomerânia) <- Dinamarca-Noruega: 13 anos 1412-1424 max 7282
+Suécia (União de Kalmar, sob Érico da Pomerânia) <- República de Novgorod: 13 anos 1412-1424 max 16723
+Suécia (União de Kalmar, sob Érico da Pomerânia) <- República de Pskov: 13 anos 1412-1424 max 64
+Suécia (União de Kalmar, sob Érico da Pomerânia) <- fora: 13 anos 1412-1424 max 674035
+Tabasco (chontais) <- fora: 25 anos 1400-1424 max 47408
+Tasquente (xaibânidas) <- fora: 25 anos 1400-1424 max 13608
+Terra de Vyatka <- Grão-Principado de Moscou: 25 anos 1400-1424 max 263
+Terra de Vyatka <- fora: 25 anos 1400-1424 max 40539
+Terras dos Habsburgo (Áustria) <- Condado de Gorízia: 20 anos 1400-1419 max 173
+Terras dos Habsburgo (Áustria) <- Principado-Arcebispado de Salzburgo: 25 anos 1400-1424 max 83
+Terras dos Habsburgo (Áustria) <- República de Lucca: 25 anos 1400-1424 max 445
+Terras dos Habsburgo (Áustria) <- República de Veneza: 15 anos 1405-1419 max 598
+Terras dos Habsburgo (Áustria) <- fora: 25 anos 1400-1424 max 864
+Territórios Árticos Britânicos <- T'atsaot'ine: 25 anos 1400-1424 max 214461
+Tibete (Rinpungpa) <- Kokonor (mongóis): 25 anos 1400-1424 max 36610
+Tibete (Rinpungpa) <- fora: 25 anos 1400-1424 max 910341
+Tihama (xarifes de Abu Arish) <- fora: 25 anos 1400-1424 max 14426
+Timor Português <- fora: 25 anos 1400-1424 max 32818
+Tirol e Áustria Anterior (Frederico IV) <- Antiga Confederação Suíça: 19 anos 1406-1424 max 3122
+Tirol e Áustria Anterior (Frederico IV) <- Condado de Württemberg: 19 anos 1406-1424 max 2403
+Tirol e Áustria Anterior (Frederico IV) <- Eleitorado de Brandemburgo: 19 anos 1406-1424 max 166
+Tirol e Áustria Anterior (Frederico IV) <- Margraviato de Baden: 19 anos 1406-1424 max 2405
+Tirol e Áustria Anterior (Frederico IV) <- Príncipe-Bispado de Trento: 19 anos 1406-1424 max 5439
+Tirol e Áustria Anterior (Frederico IV) <- Terras dos Habsburgo (Áustria): 19 anos 1406-1424 max 11535
+Tirol e Áustria Anterior (Frederico IV) <- fora: 19 anos 1406-1424 max 5798
+Tirol e Áustria Anterior (Leopoldo IV) <- Antiga Confederação Suíça: 6 anos 1400-1405 max 3122
+Tirol e Áustria Anterior (Leopoldo IV) <- Condado de Württemberg: 6 anos 1400-1405 max 2403
+Tirol e Áustria Anterior (Leopoldo IV) <- Eleitorado de Brandemburgo: 6 anos 1400-1405 max 166
+Tirol e Áustria Anterior (Leopoldo IV) <- Margraviato de Baden: 6 anos 1400-1405 max 2405
+Tirol e Áustria Anterior (Leopoldo IV) <- Príncipe-Bispado de Trento: 6 anos 1400-1405 max 5439
+Tirol e Áustria Anterior (Leopoldo IV) <- Terras dos Habsburgo (Áustria): 6 anos 1400-1405 max 11535
+Tirol e Áustria Anterior (Leopoldo IV) <- fora: 6 anos 1400-1405 max 5798
+Tlaxcala <- fora: 25 anos 1400-1424 max 1871
+Transbaikália (buriates e evenques) <- fora: 25 anos 1400-1424 max 8828
+Tribos da Tripolitânia e da Cirenaica <- Sultanato Mameluco: 25 anos 1400-1424 max 215
+Tribos da Tripolitânia e da Cirenaica <- Tuaregues: 25 anos 1400-1424 max 1843
+Tribos da Tripolitânia e da Cirenaica <- fora: 25 anos 1400-1424 max 1498075
+Tribos jurchéns <- Dinastia Ming: 25 anos 1400-1424 max 15045
+Tribos jurchéns <- Reino de Joseon: 25 anos 1400-1424 max 1746
+Tribos mouras e árabes (Hodh e Azawad) <- Tuaregues: 25 anos 1400-1424 max 371691
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 25 anos 1400-1424 max 202585
+Tribos saarauis <- Tuaregues: 25 anos 1400-1424 max 94004
+Tribos saarauis <- fora: 25 anos 1400-1424 max 457763
+Tribos turcomanas <- Horda de Ouro: 2 anos 1400-1401 max 60991
+Tribos turcomanas <- fora: 25 anos 1400-1424 max 513336
+Tribos árabes <- Sultanatos do Sul da Arábia: 25 anos 1400-1424 max 588
+Tribos árabes <- Xerifado de Meca (vassalo mameluco): 25 anos 1400-1424 max 192140
+Tribos árabes <- fora: 25 anos 1400-1424 max 644136
+Tuaregues <- fora: 25 anos 1400-1424 max 1858545
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 25 anos 1400-1424 max 164498
+Ula (jurchéns) <- Tribos jurchéns: 25 anos 1400-1424 max 36445
+Wichita <- Caddo: 25 anos 1400-1424 max 103
+Xeicados da costa do Golfo Pérsico <- fora: 25 anos 1400-1424 max 456
+Xerifado de Meca (vassalo mameluco) <- fora: 25 anos 1400-1424 max 819
+Xhosas e tembus (independentes) <- Povos coissãs: 25 anos 1400-1424 max 44004
+Yehe (jurchéns) <- Dinastia Ming: 25 anos 1400-1424 max 5443
+Yehe (jurchéns) <- Tribos jurchéns: 25 anos 1400-1424 max 16282
+Yehe (jurchéns) <- fora: 25 anos 1400-1424 max 1531
+Yuan do Norte (mongóis do sul) <- Dinastia Ming: 25 anos 1400-1424 max 268610
+Yuan do Norte (mongóis do sul) <- Kokonor (mongóis): 25 anos 1400-1424 max 97
+Yuan do Norte (mongóis do sul) <- Transbaikália (buriates e evenques): 25 anos 1400-1424 max 79
+Yuan do Norte (mongóis do sul) <- Tribos jurchéns: 25 anos 1400-1424 max 32619
+Yuan do Norte (mongóis do sul) <- fora: 25 anos 1400-1424 max 1108728
+Áreas tribais pashtuns e Chitral <- fora: 25 anos 1400-1424 max 86428
+Índias Orientais Holandesas <- Brunei: 25 anos 1400-1424 max 619
+Índias Orientais Holandesas <- Sultanato de Malaca: 11 anos 1414-1424 max 124
+Índias Orientais Holandesas <- fora: 25 anos 1400-1424 max 882152
+Đại Việt (dinastia Lê) <- Dinastia Ming: 25 anos 1400-1424 max 2069
+Đại Việt (dinastia Lê) <- fora: 25 anos 1400-1424 max 201078

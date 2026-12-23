@@ -103,9 +103,11 @@ sul|BW|tsw|1325-1349|Serowe@-22.39,26.71;Shoshong@-23.03,26.52;Molepolole@-24.41
 sul|BW|x|1325-1349|Ghanzi@-21.7,21.65;Tshane@-24.02,21.9;Tsabong@-26.02,22.4;Gumare@-19.37,22.15;Kasane@-17.82,25.15;Nata@-20.21,26.18;Xade@-22.35,23.0;Hukuntsi@-24.0,21.78;Tsau@-20.17,22.45;Shakawe@-18.36,21.84;Bokspits@-26.9,20.7;Ncojane@-23.15,20.27;Orapa@-21.31,25.38
 sul|ZA|tsw|1325-1349|Kuruman@-27.46,23.43;Taung@-27.53,24.78;Ganyesa@-26.6,24.17;Morokweng@-26.12,23.77;Mahikeng@-25.85,25.64;Vryburg@-26.96,24.73;Setlagole@-26.29,25.12;Dithakong@-27.07,23.92
 sul|ZA|x|1325-1349|Van Zylsrus@-26.88,22.05;Askham@-26.98,20.78;Hotazel@-27.2,22.96
-ch|ET|eth|1325-1349|Adigrat@14.28,39.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Sokota@12.63,39.03;Shire@14.1,38.28;Gondar@12.6,37.46;Debre Tabor@11.85,38.01;Debark@13.16,37.9;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Finote Selam@10.7,37.27;Metemma@12.96,36.2;Chagni@10.95,36.5;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Adis Abeba@9.03,38.75;Ambo@8.98,37.86;Welkite@8.28,37.78;Bishoftu@8.75,38.98;Butajira@8.12,38.37;Adama@8.54,39.27;Asella@7.95,39.13;Asasa@7.1,39.2;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+ch|ET|eth|1325-1349|Adigrat@14.28,39.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Sokota@12.63,39.03;Shire@14.1,38.28;Gondar@12.6,37.46;Debre Tabor@11.85,38.01;Debark@13.16,37.9;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Finote Selam@10.7,37.27;Metemma@12.96,36.2;Chagni@10.95,36.5;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Adis Abeba@9.03,38.75;Ambo@8.98,37.86;Welkite@8.28,37.78;Bishoftu@8.75,38.98;Butajira@8.12,38.37;Adama@8.54,39.27;Asella@7.95,39.13;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+ch|ET|bal|1325-1331|Asasa@7.1,39.2;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18
+ch|ET|eth|1332-1349|Asasa@7.1,39.2;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Ankober@9.59,39.73
+ch|ET|ifi|1325-1331|Ankober@9.59,39.73;Chiro@9.08,40.87;Harar@9.31,42.12;Dire Dawa@9.6,41.86
 ch|ET|sid|1325-1349|Hosaena@7.55,37.85;Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31;Sodo@6.86,37.76;Arba Minch@6.04,37.55;Jinka@5.78,36.57;Maji@6.2,35.58;Konso@5.34,37.44;Sawla@6.3,36.88;Omorate@4.8,36.05
-ch|ET|ifi|1325-1331|Chiro@9.08,40.87;Harar@9.31,42.12;Dire Dawa@9.6,41.86
 ch|ET|if|1332-1349|Chiro@9.08,40.87;Harar@9.31,42.12;Dire Dawa@9.6,41.86
 ch|ET|oro|1325-1349|Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
 ch|ET|x|1325-1349|Nekemte@9.09,36.55;Shambu@9.57,37.1;Bedele@8.45,36.35;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28

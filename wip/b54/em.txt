@@ -599,6 +599,7 @@ remenda 1497 1499 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem T
 remenda 1500 1500 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.07
 remenda 1501 1519 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.07
 remenda 1520 1520 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.07
+remenda 1521 1522 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.29
 remenda 1523 1524 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.29
 remenda 1525 1549 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.29
 remenda 1550 1557 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.29
@@ -606,7 +607,14 @@ remenda 1450 1474 Reino de Mutapa -> Reino Tonga (Maputaland) 1.29
 remenda 1450 1474 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
 remenda 1450 1456 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
 remenda 1457 1474 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1450 1451 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1452 1462 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1463 1464 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1465 1467 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1450 1474 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
+remenda 1475 1499 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
+remenda 1500 1519 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
 brasil: 281 vilas 70 povos 131 datas
-linha solta em mais 96 formas
+linha solta em mais 94 formas
 religião estendida para trás em 86 territórios
-28451 formas 3279 entidades
+28446 formas 3279 entidades

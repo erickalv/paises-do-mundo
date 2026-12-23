@@ -2,8 +2,8 @@ Paris 2.35 48.86|1275 Reino da Fra;1299 Reino da Fra
 Bordeaux -.58 44.84|1275 Guiena (Ing;1293 Guiena (Ing;1294 Guiena (ocup
 Agen .62 44.2|1278 Reino da Fra;1279 Guiena (Ing
 Dijon 5.04 47.32|1275 Ducado da Borgonha (Rob;1299 Ducado da Borgonha (Rob
-Besançon 6.02 47.24|1294 Franco-Condado (Otão;1295 Franco-Condado (adm
-Bruges 3.22 51.21|1275 Condado de Flandres (Gui;1299 Condado de Flandres (Gui
+Besançon 6.02 47.24|1278 Franco-Condado (Ade;1279 Franco-Condado (Otão;1294 Franco-Condado (Otão;1295 Franco-Condado (adm
+Bruges 3.22 51.21|1277 Condado de Flandres (Mar;1278 Condado de Flandres (Gui;1299 Condado de Flandres (Gui
 Caernarfon -4.27 53.14|1281 Principado de Gales (Lly;1282 Principado de Gales (Daf;1283 Reino da Ing
 Welshpool -3.15 52.66|1276 Principado de Gales (Lly;1277 Reino da Ing
 Edimburgo -3.2 55.93|1295 Reino da Esc;1296 Escócia (adm;1297 Reino da Esc;1298 Sul da Esc
@@ -37,7 +37,7 @@ Muğla 28.37 37.22|1281 Império Biz;1282 Beilhique de Men
 Milão 9.19 45.46|1276 Senhorio de Milão (Del;1277 Senhorio de Milão (Vis
 Palermo 13.36 38.12|1281 Reino da Sicília (Car;1282 Reino da Sicília (Ped;1296 Reino da Sicília (Fre
 Nápoles 14.25 40.85|1281 Reino da Sicília (Car;1282 Reino de Nápoles (Carlos I ;1285 Reino de Nápoles (Carlos II
-Palma 2.65 39.57|1284 Reino de Mai;1285 Coroa de Ara;1297 Coroa de Ara
+Palma 2.65 39.57|1275 Coroa de Ara;1276 Reino de Mai;1284 Reino de Mai;1285 Coroa de Ara;1297 Coroa de Ara
 Maó 4.26 39.89|1286 Menorca;1287 Coroa de Ara
 Múrcia -1.13 37.99|1295 Coroa de Cas;1296 Coroa de Ara
 Tarifa -5.6 36.02|1291 Sultanato Mer;1292 Coroa de Cas

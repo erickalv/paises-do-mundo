@@ -1,4 +1,4 @@
-governos cortados 2 formas 28403 -> 28402
+governos cortados 2 formas 28446 -> 28445
 Aaniiih (1450, 1474) [(1450, 1474, 0.6)]
 Alabama (1450, 1474) [(1450, 1474, 1.2)]
 Arapaho (1450, 1474) [(1450, 1474, 0.0)]
@@ -44,3 +44,4 @@ Tunica (1450, 1474) [(1450, 1474, 1.3)]
 Tutelo (1450, 1474) [(1450, 1474, 0.0)]
 Utes (1450, 1474) [(1450, 1474, 0.0)]
 Wichita (1450, 1474) [(1450, 1474, 0.0)]
+28465 formas 3279 entidades; terras de 1450: ['Aaniiih', 'Alabama', 'Arapaho', 'Assiniboines', 'Atakapa', 'Caddo', 'Catawba', 'Caçadores-coletores da floresta subártica', 'Choctaws', 'Chtimacha', 'Crees', 'Crows', 'Dakotas (santees)', 'Fox', 'Ho-Chunks (winnebagos)', 'Illinois (illiniwek)', 'Innus (naskapis)', 'Inuítes', 'Iowa', 'Iroqueses (haudenosaunee)', 'Kansa', 'Knucati', 'Menomini', 'Miami', 'Missouri', 'Muscogees (creeks)', 'Nakotas (yanktons)', 'Naniaho', 'Natchez', 'Ojíbuas', 'Ojíbuas e odawas', 'Omaha', 'Osages', 'Oto', 'Potawatomi', 'Povos indígenas', 'Pés-Pretos', 'Quapaw', 'Shoshones', 'Susquehanna', "T'atsaot'ine", 'Tunica', 'Tutelo', 'Utes', 'Wichita']

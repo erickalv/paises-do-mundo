@@ -1,11 +1,14 @@
 # nome|forma de Estado|situação ou dono|bandeira|artigo (Wikipedia em inglês)
 Ducado da Borgonha (Roberto II)|Ducado|vassalo da França; Roberto II foi duque de 1272 a 1306|blank|Robert II, Duke of Burgundy
 Guiena (ocupação francesa)|Ducado|tomado por Filipe IV em 1294 e devolvido à Inglaterra pela paz de Paris, em maio de 1303|blank|Gascon War
+Franco-Condado (Adelaide)|Condado do Sacro Império Romano|da condessa Adelaide, morta em março de 1279|blank|Adelaide, Countess of Burgundy
 Franco-Condado (Otão IV)|Condado do Sacro Império Romano|de Otão IV, que o entregou a Filipe IV da França em 1295|blank|Otto IV, Count of Burgundy
 Ducado da Bretanha (João I)|Ducado|vassalo da França; João I morreu em outubro de 1286|blank|John I, Duke of Brittany
 Ducado da Bretanha (João II)|Ducado|vassalo da França; João II morreu em novembro de 1305|blank|John II, Duke of Brittany
 Delfinado (João I e Humberto I)|Delfinado do Sacro Império Romano|de João I e, desde 1282, da irmã Ana e de Humberto de La Tour du Pin|blank|Humbert I of Viennois
+Condado de Flandres (Margarida)|Condado|vassalo da França; a condessa Margarida abdicou em dezembro de 1278|blank|Margaret II, Countess of Flanders
 Condado de Flandres (Guido de Dampierre)|Condado|vassalo da França, em guerra com ela desde 1297|blank|Guy, Count of Flanders
+Condado de Luxemburgo (Henrique V)|Condado do Sacro Império Romano|de Henrique V, conde desde 1226, morto em dezembro de 1281|blank|Henry V, Count of Luxembourg
 Condado de Luxemburgo (Henrique VI)|Condado do Sacro Império Romano|de Henrique VI, morto na batalha de Worringen, em junho de 1288|blank|Henry VI, Count of Luxembourg
 Principado de Gales (Llywelyn ap Gruffudd)|Principado|vassalo da Inglaterra; reduzido ao oeste de Gwynedd em novembro de 1277|blank|Llywelyn ap Gruffudd
 Principado de Gales (Dafydd ap Gruffudd)|Principado|de Dafydd, preso em junho de 1283|blank|Dafydd ap Gruffydd
@@ -96,3 +99,12 @@ Sultanato de Lakhnauti (Bengala)|Sultanato|independente de Délhi desde a morte 
 Reino de Mithila (dinastia Karnat)|Reino|dos Karnatas de Simraungadh|blank|Karnat dynasty
 Reino de Myinsaing|Reino|dos três irmãos que derrubaram Pagan em dezembro de 1297; Pinya desde 1313|blank|Myinsaing Kingdom
 Haféssidas de Bugia e Constantina|Sultanato|ramo ocidental dos haféssidas, separado de Túnis desde 1285|blank|Hafsid dynasty
+Sultanato de Bale|Sultanato|independente até Amda Seyon da Etiópia a conquistar, em 1332|blank|Bale Sultanate
+Reino de Damot|Reino|do rei Motalami; conquistado pela Etiópia em 1316 ou 1317|blank|Kingdom of Damot
+Kerman (Qutlugh-khânidas)|Sultanato|vassalo dos mongóis, até 1306|blank|Kutlugh-Khanids
+Artois (Roberto II)|Condado|vassalo da França; Roberto II morreu em Courtrai, em julho de 1302|blank|Robert II, Count of Artois
+Sultanato de Xoa (Makhzumi)|Sultanato|anexado por Ifat em 1285|blank|Sultanate of Shewa
+Fars (Salgúridas)|Atabegado|vassalo dos mongóis; de Abish Khatun desde 1264, até 1282|blank|Salghurids
+Reino Deva (Bengala oriental)|Reino|de Dasharathadeva, com capital em Bikrampur; última notícia em 1294|blank|Deva dynasty
+Reino dos Kadavas (Kopperunjinga II)|Reino|com capital em Sendamangalam, até 1279|blank|Kopperunchinga II
+Grande Polônia (Boleslau, o Piedoso, e Przemysl II)|Ducado|de Boleslau em Kalisz, morto em abril de 1279, e do sobrinho Przemysl II em Poznań|blank|Bolesław the Pious

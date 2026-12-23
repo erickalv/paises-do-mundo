@@ -112,6 +112,8 @@ TR.update({k:[(1347,1348,'me')] for k in list(TR) if k[0]=='tun' and k[1] in ('T
 muda('mar','1325-1332 sj: Rissani;Errachidia;Erfoud'); muda('mar','1325-1332 sj: Zagora')
 # Etiópia: Ifat independente até a derrota de Sabr ad-Din em 1332
 tudo('ch','if','1325-1331 ifi')
+# Etiópia: Damot conquistado em 1316-17 e Bale em 1332 por Amda Seyon; Xoa dos Makhzumi anexada por Ifat em 1285 (só o leste, em Ankober)
+muda('ch','1325-1331 bal: Goba;Ginir;Dodola;Asasa\n1325-1331 ifi: Ankober')
 o=open('pontos59.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1325-1349 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

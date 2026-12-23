@@ -6,7 +6,7 @@
 - **Escócia** livre até 1295; ocupada em 1296; livre em 1297, menos Berwick; sul ocupado desde Falkirk (1298). **Man** escocesa até 1289.
 - **Guiena** inglesa até 1293 e ocupada pela França depois. **Agenais** inglês desde 1279. **Franco-Condado** de Otão IV até 1294.
 - **Flandres** de Guido no bloco todo: a França ocupou parte dela em 1297, mas não achei a linha da trégua em duas fontes.
-- **Maiorca** de Jaime II até 1284 e com Aragão até 1297 (devolvida em 1298). **Menorca** muçulmana até janeiro de 1287. **Múrcia** de Castela até 1295. **Tarifa** merínida até outubro de 1292.
+- **Maiorca** de Aragão em 1275 (Jaime I morreu em julho de 1276), de Jaime II até 1284 e com Aragão até 1297 (devolvida em 1298). **Menorca** muçulmana até janeiro de 1287. **Múrcia** de Castela até 1295. **Tarifa** merínida até outubro de 1292.
 
 ## Império, Itália e Polônia
 - **Otacar II** com Áustria, Estíria, Caríntia e Carníola até novembro de 1276. **Habsburgos** na Áustria desde dezembro de 1282; a Caríntia vai a Meinhard em 1286.

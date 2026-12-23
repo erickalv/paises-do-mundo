@@ -111,14 +111,20 @@ def _chama(x): return _f(x)
 def geo(P): return unary_union([shape({'type':'Polygon','coordinates':[[(x/100,y/100) for x,y in r] for r in p]}).buffer(0) for p in P])
 if __name__=='__main__':
     from multiprocessing import Pool
+    import sys; sys.path.insert(0,'/home/user'); import reforma; reforma.aplica(E)   # religião e descrição que só valem desde um ano
     import gc; gc.collect(); gc.freeze()
-    with Pool(4) as p: S=[s for s in p.imap(_fecha,range(len(F)),chunksize=4) if s]
-    F.clear()
-    Y0,Y1=min(s['y0'] for s in S),2026; print('anos do formato novo:',Y0,Y1,flush=True)   # vem das formas: escrito à mão, tinha ficado em 1715
-    import time; T0=time.time(); print('formas',len(S),'vértices',sum(s.pop('_n') for s in S),flush=True)
-    ruins=[(s['e'],s['y0'],round(s['_o'],3),round(s['_a'],3)) for s in S if abs(s['_o']-s['_a'])>.02*s['_a']+.003]; [s.pop('_o') for s in S]; print('área mudou na simplificação:',ruins,flush=True); assert not any(abs(o-a)>.05*o+.01 for _,_,o,a in ruins)
-    S.sort(key=lambda s:(s['_z'],-s['_a'])); [(s.pop('_a'),s.pop('_z')) for s in S]   # a divisão do mundo por baixo, ocupações e disputas por cima
-    G=[s.pop('_g') for s in S]; grava(S,'b56-formas.json')
+    # REUSA=1: aproveita as formas já fechadas (fin.pkl) quando só a segunda parte falhou
+    if os.environ.get('REUSA'):
+        S,G=pickle.load(open('fin.pkl','rb')); F.clear(); import time; T0=time.time(); Y0,Y1=min(s['y0'] for s in S),2026; print('anos do formato novo:',Y0,Y1,flush=True)
+    else:
+        with Pool(4) as p: S=[s for s in p.imap(_fecha,range(len(F)),chunksize=4) if s]
+        F.clear()
+        Y0,Y1=min(s['y0'] for s in S),2026; print('anos do formato novo:',Y0,Y1,flush=True)   # vem das formas: escrito à mão, tinha ficado em 1715
+        import time; T0=time.time(); print('formas',len(S),'vértices',sum(s.pop('_n') for s in S),flush=True)
+        ruins=[(s['e'],s['y0'],round(s['_o'],3),round(s['_a'],3)) for s in S if abs(s['_o']-s['_a'])>.02*s['_a']+.003]; [s.pop('_o') for s in S]; print('área mudou na simplificação:',ruins,flush=True); assert not any(abs(o-a)>.05*o+.01 for _,_,o,a in ruins)
+        S.sort(key=lambda s:(s['_z'],-s['_a'])); [(s.pop('_a'),s.pop('_z')) for s in S]   # a divisão do mundo por baixo, ocupações e disputas por cima
+        G=[s.pop('_g') for s in S]; grava(S,'b56-formas.json')
+        pickle.dump((S,G),open('fin.pkl','wb'))
     if sys.argv[5:]==['formas']: sys.exit()
     lug=collections.defaultdict(dict); antes={}; mv=collections.defaultdict(dict)
     ent=json.load(open('/home/user/paises-do-mundo/android/app/src/main/assets/entities.json')); H=json.load(open('/home/user/paises-do-mundo/android/app/src/main/assets/history.json'))['units']; dono={m.split('~')[0]:e for e in ent for m in [e['id']]}
@@ -179,7 +185,7 @@ if __name__=='__main__':
     corta=lambda l,a,b:[[max(p,a),min(q,b),n] for p,q,n in l if p<=b and q>=a]
     print('lugares',round(time.time()-T0),flush=True); U={}
     for e,l in lug.items():
-        x=E[e]; ys=sorted(l); f={'p':junta(l),'n':[[max(a,ys[0]),min(b,ys[-1]),n] for a,b,n in x['nomes'] if a<=ys[-1] and b>=ys[0]],'o':corta(x['dono'],ys[0],ys[-1]) if 'dono' in x else [[ys[0],ys[-1],x['sit']]]}
+        x=E[e]; ys=sorted(l); f={'p':junta(l),'n':[[max(a,ys[0]),min(b,ys[-1]),n] for a,b,n in x['nomes'] if a<=ys[-1] and b>=ys[0]],'o':corta(x['dono'],ys[0],ys[-1]) if 'dono' in x else reforma.descricao(x,ys[0],ys[-1])}
         if isinstance(x['band'],list): f['f']=corta(x['band'],ys[0],ys[-1])
         elif x['band']: f['f']=[[ys[0],ys[-1],x['band']]]
         f['t']=corta(x['t'],ys[0],ys[-1]) if 't' in x else [[ys[0],ys[-1],FORMA[e]]]

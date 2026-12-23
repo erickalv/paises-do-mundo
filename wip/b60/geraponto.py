@@ -103,6 +103,9 @@ tudo('birm','sg','1300-1312 my_, 1313-1314 pn'); tudo('birm','pn','1300-1312 my_
 muda('saara',"""1300-1306 me: Oran;Mostaganem;Arzew;Mascara;Tiaret;Saïda;Relizane;Tissemsilt;Frenda;Sebdou;Médéa;Miliana;Cherchell;Boghar;Theniet El Had;Chlef;Ténès;Ksar El Boukhari;Algiers;Blida;Boufarik
 1300-1308 hb, 1311-1317 hb: Constantine;Annaba;Skikda;Guelma;Sétif;Mila;Collo;El Milia;Béjaïa;Jijel;Batna;Khenchela;M'Sila;Barika;Biskra""")
 muda('mar','1300-1324 mr: Rissani;Errachidia;Erfoud;Zagora')
+# Etiópia: Damot conquistado em 1316-17 e Bale em 1332 por Amda Seyon; Xoa dos Makhzumi anexada por Ifat em 1285 (só o leste, em Ankober)
+muda('ch','1300-1324 bal: Goba;Ginir;Dodola;Asasa\n1300-1324 ifi: Ankober\n1300-1315 dmt: Ambo;Welkite')
+muda('pers','1300-1305 qk: Kerman;Bam;Sirjan;Rafsanjan;Baft')   # qutlugh-khânidas até 1306
 o=open('pontos60.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1300-1324 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

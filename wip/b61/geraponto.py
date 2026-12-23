@@ -83,7 +83,7 @@ tudo('birm','my_','1275-1296 pg_, 1297-1299 my_')
 muda('birm','1275-1286 pg_, 1287-1299 hw: Mottama;Mawlamyine;Ye;Thaton;Hpa-An\n1275-1286 pg_, 1287-1295 tb, 1296-1299 hw: Bago;Pathein;Maubin;Thanlyin;Yangon;Hinthada\n1275-1286 pg_, 1287-1299 hw: Dawei')
 muda('birm','1275-1286 pg_: Myeik;Tanintharyi') if 0 else None
 # Índia: Ramanatha, hoysala do sul, em Kannanur até c. 1279; Chola até 1279 em Thanjavur; Bengala dos governadores de Délhi até 1281 e independente de 1287 em diante; Vaghela, Paramara, Ranthambore e Yadavas sem mudança
-muda('india',"""1275-1278 cl_, 1279-1299 pd: Thanjavur;Kumbakonam;Mayiladuthurai;Mannargudi;Pattukkottai;Thiruvarur;Orathanadu;Cuddalore
+muda('india',"""1275-1278 cl_, 1279-1299 pd: Thanjavur;Kumbakonam;Mayiladuthurai;Mannargudi;Pattukkottai;Thiruvarur;Orathanadu
 1275-1278 hy_, 1279-1299 pd: Tiruchirappalli;Karur;Namakkal;Perambalur
 1275-1286 dh_, 1287-1299 lk: Malda;Murshidabad;Rajshahi;Dinajpur;Bogra;Birbhum;Bhagalpur;Purnia;Deoghar;Burdwan;Krishnanagar;Pabna""")
 # Magrebe: Tlemcen independente até o cerco merínida de maio de 1299 (as cidades do Chélif caem entre 1299 e 1302); Béjaïa separada de Túnis desde 1285
@@ -93,6 +93,17 @@ muda('saara',"""1275-1299 zy: Oran;Mostaganem;Arzew;Mascara;Tiaret;Saïda;Reliza
 muda('gales',"""1275-1282 gw, 1283-1299 i: Caernarfon;Conwy;Beaumaris;Holyhead;Dolgellau;Bala
 1275-1276 gw, 1277-1281 i, 1282 gw, 1283-1299 i: Denbigh;Rhuddlan;Flint
 1275-1276 gw, 1277-1299 i: Welshpool;Montgomery;Machynlleth;Llanidloes;Brecon""")
+# Etiópia: Damot conquistado em 1316-17 e Bale em 1332 por Amda Seyon; Xoa dos Makhzumi anexada por Ifat em 1285 (só o leste, em Ankober)
+muda('ch','1275-1299 bal: Goba;Ginir;Dodola;Asasa\n1275-1284 sw, 1285-1299 ifi: Ankober\n1275-1299 dmt: Ambo;Welkite')
+# Artigos lidos depois: Marash e Adıyaman armênias até 1293; Rum até a derrota do Pervane (1277) no leste da Anatólia; Omiš dos Kačić até 1287; Karytaina e Trípoli francas
+muda('anat','1275-1292 cl, 1293-1299 mm: Maraş;Adıyaman\n1275-1276 ru, 1277-1299 il: Erzurum;İspir;Erzincan;Kemah;Bayburt;Tercan;Malatya;Darende;Harput;Elbistan;Göksun;Afşin;Tunceli;Suşehri;Şebinkarahisar')
+muda('hung','1275-1286 h, 1287-1299 su: Makarska;Omiš Leste;Vrgorac')
+muda('mor','1275-1299 ac: Karytaina\n1275-1295 ac, 1296-1299 m: Trípoli')
+muda('cem','1275-1289 v: Rethel')
+# Fars dos salgúridas até 1282 e Kerman dos qutlugh-khânidas até 1306, vassalos com dinastia própria
+muda('pers','1275-1281 sg_, 1282-1299 il: Shiraz;Kazerun;Fasa;Abadeh;Neyriz;Bushehr\n1275-1299 qk: Kerman;Bam;Sirjan;Rafsanjan;Baft')
+# Bengala oriental dos Deva até c. 1294; Kadavas de Kopperunjinga II até 1279
+muda('india','1275-1293 dv, 1294-1299 lk: Dhaka;Faridpur;Mymensingh\n1275-1286 dh_, 1287-1299 lk: Midnapore;Bankura;Diamond Harbour;Calcutta;Khulna;Jessore\n1275-1278 kd, 1279-1299 pd: Villupuram;Vriddhachalam;Cuddalore;Tiruvannamalai')
 o=open('pontos61.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1275-1299 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

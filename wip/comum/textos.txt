@@ -1,0 +1,40 @@
+# Descrição que só vale desde um ano: território|primeiro ano do texto|texto dos anos antes (vazio = nenhum)
+Marquesado de Massa e Carrara|1790|da família Malaspina
+Margraviato de Brandemburgo-Ansbach|1757|da casa de Hohenzollern
+Margraviato de Brandemburgo-Bayreuth|1769|da casa de Hohenzollern
+Condado de Hanau|1712|condado do Sacro Império
+Condado de Lingen (Casa de Orange)|1650|da casa de Orange
+Condado de Moers|1650|condado do Sacro Império
+Condado de Moers (Neuenahr)|1650|condado do Sacro Império
+Principado de Luneburgo (Celle)|1665|dos duques de Brunsvique-Luneburgo
+Condado de Neuchâtel|1694|condado aliado dos cantões suíços
+Principado de Orange|1650|principado cercado por terras da França e do papa
+Arcebispado de Magdeburgo|1598|principado do arcebispo, no Sacro Império
+Principado-Bispado de Minden|1599|principado do bispo, no Sacro Império
+Ducados de Jülich-Cleves-Berg|1592|ducados unidos em 1521
+Margraviato de Brandemburgo-Ansbach (com Kulmbach)|1557|da casa de Hohenzollern
+Condado de Hohenzollern|1525|da casa de Hohenzollern, na Suábia
+Principado de Calenberg-Göttingen|1540|dos duques de Brunsvique-Luneburgo
+Margraviato de Brandemburgo-Kulmbach|1541|da casa de Hohenzollern
+Senhorio de Jever|1517|dos chefes frísios de Jever
+Condado da Frísia Oriental|1654|da casa Cirksena
+Frísia Oriental (casa Cirksena)|1654|dos chefes Cirksena
+Azov (fortaleza otomana)|1475|
+Tana (colônias de Veneza e Gênova)|1475|colônias de mercadores na foz do Don, tomadas pelos otomanos em 1475
+Ducado de Urbino|1508|dos Montefeltro
+Urbino (Federico da Montefeltro)|1508|dos Montefeltro
+Sultanato de Ternate|1522|
+República de Florença|1494|república governada de fato pelos Médici
+Reino Purépecha (Michoacán)|1520|capital em Tzintzuntzan
+Emirado de Baçorá (Al Mughamis)|1524|da família Al Mughamis
+Marquesado de Monferrato|1500|dos Paleólogo
+Ducado de Gueldres|1492|ducado do Sacro Império
+Ducados de Jülich e Berg|1475|ducados do Sacro Império
+Bolonha (Bentivoglio)|1463|dos Bentivoglio
+Ducado da Baviera-Landshut|1479|dos Wittelsbach
+Ducado da Baviera-Munique|1465|dos Wittelsbach
+Faenza (Manfredi)|1488|dos Manfredi
+Grão-Principado de Riazã|1500|principado russo vizinho de Moscou
+Reino de Gwalior (Tomar)|1486|dos rajputes Tomar
+Ducado de Holstein-Gottorp|1544|
+Kham (reinos locais)|1600|chefes locais do leste do Tibete
