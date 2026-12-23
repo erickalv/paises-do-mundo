@@ -326,7 +326,7 @@ Pittsburgh -80.0 40.44|1770 Treze/Província/Colônia;1776 Estados Unidos;1788 E
 Lexington -84.5 38.04|1763 Reserva/Wyandots;1776 Estados Unidos/Reserva;1788 Estados Unidos
 Columbus -83.0 39.96|1763 Wyandots;1770 Wyandots;1774 Wyandots;1788 Wyandots
 Detroit -83.05 42.33|1763 Reserva/Província de Que;1775 Província de Que;1784 Postos brit;1788 Postos brit
-Chicago -87.63 41.88|1763 Reserva;1775 Província de Que;1788 Estados/Confed/Povos/Wyandots/Potaw/Miam/Nações/Território
+Chicago -87.63 41.88|1763 Potaw;1775 Potaw;1788 Estados/Confed/Povos/Wyandots/Potaw/Miam/Nações/Território
 Chattanooga -85.31 35.05|1763 Reserva/Nação Che;1788 Nação Che
 Montgomery -86.3 32.38|1763 Reserva/Nação Creek;1788 Nação Creek
 Pensacola -87.22 30.42|1763 Flórida Ocidental (brit;1780 Flórida Ocidental (brit;1781 Flórida Ocidental (ocup;1783 Flórida;1788 Flórida

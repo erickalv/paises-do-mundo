@@ -356,7 +356,7 @@ Nova_York -74.0 40.71|1750 Treze/Província/Colônia;1756 Treze/Província/Colô
 Richmond -77.44 37.54|1750 Treze/Província/Colônia;1756 Treze/Província/Colônia;1762 Treze/Província/Colônia
 Lexington -84.5 38.04|1750 Reserva/Wyandots;1756 Reserva/Wyandots;1762 Reserva/Wyandots
 Columbus -83.0 39.96|1750 Wyandots;1756 Wyandots;1762 Wyandots
-Chicago -87.63 41.88|1750 Luisiana;1756 Luisiana;1762 Luisiana
+Chicago -87.63 41.88|1750 Potaw;1756 Potaw;1762 Potaw
 Chattanooga -85.31 35.05|1750 Reserva/Nação Che;1756 Reserva/Nação Che;1762 Reserva/Nação Che
 Montgomery -86.3 32.38|1750 Reserva/Nação Creek;1756 Reserva/Nação Creek;1762 Reserva/Nação Creek
 San_Antonio -98.49 29.42|1750 Vice-Reino da N;1756 Vice-Reino da N;1762 Vice-Reino da N

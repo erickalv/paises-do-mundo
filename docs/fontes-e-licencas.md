@@ -48,6 +48,10 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1750–1762 | CC BY 4.0 | ok (22/dez); só as usadas, em `tools/formato2/bloco1750/gaz/` |
 | Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes39.py` e `africa39.py`), bloco 1750–1762 | CC BY 4.0 | ok (22/dez) |
 | Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1750–1762 | fatos; textos não copiados | ok (22/dez) |
+| OpenHistoricalMap, 331 relações | Fronteiras do bloco 1733–1749 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (22/dez); lista em `docs/bloco1733/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1733–1749 | CC BY 4.0 | ok (22/dez); só as usadas, em `tools/formato2/bloco1733/gaz/` |
+| Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes40.py` e `africa40.py`), bloco 1733–1749 | CC BY 4.0 | ok (22/dez) |
+| Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1733–1749 | fatos; textos não copiados | ok (22/dez) |
 | Cliopatria | Três Distritos (China, 1946–1948) | CC BY 4.0 | ok (22/dez) |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
 | REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |
