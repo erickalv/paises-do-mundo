@@ -395,7 +395,9 @@ anat|TR|qq|1450-1456|Erzincan@39.75,39.49;Kemah@39.6,39.03
 anat|TR|aq|1457-1474|Erzincan@39.75,39.49;Kemah@39.6,39.03
 anat|TR|qq|1450-1467|Bayburt@40.26,40.22;Erzurum@39.9,41.27;Tercan@39.78,40.39;İspir@40.48,41.0;Van@38.5,43.38;Erciş@39.03,43.36;Hakkari@37.57,43.74;Başkale@38.05,44.02;Kars@40.6,43.1;Ağrı@39.72,43.05;Iğdır@39.92,44.04;Horasan@40.04,42.17;Bitlis@38.4,42.11;Muş@38.73,41.49
 anat|TR|aq|1468-1474|Bayburt@40.26,40.22;Erzurum@39.9,41.27;Tercan@39.78,40.39;İspir@40.48,41.0;Van@38.5,43.38;Erciş@39.03,43.36;Hakkari@37.57,43.74;Başkale@38.05,44.02;Kars@40.6,43.1;Ağrı@39.72,43.05;Iğdır@39.92,44.04;Horasan@40.04,42.17;Bitlis@38.4,42.11;Muş@38.73,41.49
-anat|TR|aq|1450-1474|Diyarbakır@37.91,40.24;Siirt@37.93,41.94;Hasankeyf@37.71,41.41;Bingöl@38.88,40.5;Mardin@37.31,40.74;Cizre@37.33,42.19;Tunceli@39.11,39.55;Şırnak@37.52,42.46;Urfa@37.16,38.8;Viranşehir@37.23,39.76;Siverek@37.75,39.32
+anat|TR|aq|1450-1474|Diyarbakır@37.91,40.24;Bingöl@38.88,40.5;Mardin@37.31,40.74;Cizre@37.33,42.19;Tunceli@39.11,39.55;Şırnak@37.52,42.46;Urfa@37.16,38.8;Viranşehir@37.23,39.76;Siverek@37.75,39.32
+anat|TR|ayb|1450-1461|Siirt@37.93,41.94;Hasankeyf@37.71,41.41
+anat|TR|aq|1462-1474|Siirt@37.93,41.94;Hasankeyf@37.71,41.41
 anat|TR|dk|1450-1464|Harput@38.7,39.25
 anat|TR|aq|1465-1474|Harput@38.7,39.25
 anat|TR|dk|1450-1474|Maraş@37.58,36.93;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91

@@ -61,7 +61,7 @@ CHB=lado(d3(DSA,1575,'FRA').intersection(box(5.7,45.8,7.1,46.55)),pt('b','6.48 4
 # --- França: Calais inglesa até janeiro de 1558; Metz, Toul e Verdun desde abril de 1552; praças da guerra de 1557-1559; Le Havre inglês em 1562
 corta('1550-1557','FRA',NE['FRA'].intersection(Polygon([(1.6,50.9),(1.66,50.83),(1.85,50.82),(2.0,50.86),(2.08,50.93),(2.12,51.01),(1.9,51.02),(1.7,50.97)])),'Pale de Calais (Inglaterra)',[RFE])
 corta('1557-1558','FRA',unary_union([bola(3.29,49.85,.09),bola(3.07,49.75,.05),bola(3.24,50.0,.05)]),'Saint-Quentin (ocupação espanhola)',[RFE]); corta('1558','LUX FRA',bola(6.17,49.36,.08),'Thionville (ocupação francesa)',[PBE])
-corta('1554-1558','BEL',bola(4.52,50.095,.06),'Mariembourg (ocupação francesa)',[PBE]); corta('1562','FRA',bola(.13,49.49,.07),'Le Havre (guarnição inglesa)',[RFE])
+PBH='Países Baixos dos Habsburgo'; corta('1554-1558','BEL',bola(4.52,50.095,.06),'Mariembourg (ocupação francesa)',['Principado-Bispado de Liège',PBE,PBH]); corta('1562','FRA',bola(.13,49.49,.07),'Le Havre (guarnição inglesa)',[RFE])
 corta('1550-1551','FRA',unary_union([bola(6.18,49.12,.14),bola(5.89,48.68,.1),bola(5.39,49.16,.14)]),'Bispados de Metz, Toul e Verdun (Sacro Império)',[RFE])
 # --- Países Baixos: dos Habsburgo até a abdicação de Carlos V (outubro de 1555); a revolta em 'paba'
 PBH='Países Baixos dos Habsburgo'; corta(T,'NLD BEL LUX DEU FRA',None,PBE,[NLS]); corta('1550-1554',quem(PBE),None,PBH,[PBE]); corta('1550-1554','NLD',None,PBH,[PBE])
@@ -76,7 +76,7 @@ ren('1550-1564','Margraviato de Baden-Durlach','Margraviato de Baden-Pforzheim')
 corta('1550-1570','POL',None,'Margraviato de Brandemburgo-Küstrin',[PRU,'Eleitorado de Brandemburgo'])
 KUL=d3('Margraviato de Brandemburgo-Bayreuth',1650,'DEU'); corta('1550-1556','DEU',KUL,'Margraviato de Brandemburgo-Kulmbach',['Margraviato de Brandemburgo-Ansbach (com Kulmbach)'])
 DIT=lado(NE['DEU'].intersection(box(8.5,53.8,9.75,54.45)),pt('d','9.1 54.2;9.07 54.09;9.14 53.9;8.86 54.13;9.22 54.14;8.93 54.25;9.14 54.28;9.17 54.02;9.02 53.97')+pt('h','9.52 53.93;9.35 53.92;9.4 54.02;9.55 54.1;9.36 54.12;9.3 54.32;9.09 54.38;9.25 54.36;8.83 54.32;9.45 54.25;9.42 53.79;9.33 54.04'),'d'); corta('1550-1558','DEU',km('Dithmarschen',DIT),'República de Dithmarschen')
-corta('1550-1574','DEU',bola(7.9,53.58,.15),'Senhorio de Jever',['Condado de Oldemburgo'])
+corta('1550-1574','DEU',bola(7.9,53.58,.15),'Senhorio de Jever',['Principado de Anhalt','Condado de Oldemburgo'])
 # --- Suécia e Dinamarca: guerra dos Sete Anos do Norte (1563-1570)
 ALV=d3(DNO,1618,'SWE').difference(d3(DNO,1620,'SWE').buffer(.01)); corta('1563-1570','SWE',limpo(ALV,.01),'Älvsborg (ocupação dinamarquesa)',[SUE])
 corta('1564-1569','SWE',adm('SWE','Jämtland'),'Jämtland (ocupação sueca)',[DNO])
@@ -84,7 +84,7 @@ corta('1565-1568','SWE',NE['SWE'].intersection(bola(12.3,57.12,.17)),'Varberg (o
 # --- Oriente Médio e Índia
 MOI='Império Suri'; corta('1550-1554','IND PAK BGD NPL',None,MOI,[MOG]); RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'
 ren('1550-1569',RAJ0,RJP); ren('1550-1569','Reino de Mewar (independente)',RJP)
-corta('1550-1558','IND',box(72.6,20.2,73.1,20.6),'Sultanato de Guzerate',['Goa (Índia Portuguesa)'])
+corta('1550-1558','IND',box(72.6,20.2,73.1,20.6),'Sultanato de Guzerate',['Goa (Índia Portuguesa)',None])
 # --- Ásia Central
 ren(T,'Tasquente (xaibânidas de Baba Sultão)','Tasquente (xaibânidas)')
 # --- Birmânia de Bayinnaung: Lan Na desde abril de 1558; Ayutthaya em 1564-1567 e desde agosto de 1569; Lan Xang em 1565-1567, 1570-1571 e desde dezembro de 1574
@@ -92,7 +92,7 @@ ren('1550-1557','Lan Na (vassalo da Birmânia)','Reino de Lan Na'); ren('1550-15
 # --- Molucas e Filipinas
 AMB='Amboina (Portugal)'; corta('1550-1568','IDN',None,NADA,[AMB]); corta(T,'IDN',NE['IDN'].intersection(bola(127.33,.79,.09)),'Ternate (forte português)')
 FES='Filipinas (Espanha)'; corta('1550-1564','PHL',None,NADA,[FES]); corta('1565-1568','PHL',NE['PHL'].difference(bola(123.85,10.35,.45)),NADA,[FES]); corta('1569-1570','PHL',NE['PHL'].difference(bola(123.85,10.35,.45).union(box(121.8,10.4,123.2,12.0))),NADA,[FES])
-corta('1550-1556','MAC CHN',bola(113.55,22.16,.08),'Dinastia Ming',['Macau'])
+corta('1550-1556','MAC CHN',bola(113.55,22.16,.08),'Dinastia Ming',['Macau',None])
 # --- Magrebe: Bugia espanhola até setembro de 1555; Trípoli dos Cavaleiros de São João até agosto de 1551; Goleta espanhola até agosto de 1574 ('tun' e 'saara', zonas50.py)
 corta('1550-1554','DZA',NE['DZA'].intersection(bola(5.07,36.75,.12)),'Bugia (Espanha)'); corta('1550','LBY',None,'Tribos da Tripolitânia e da Cirenaica',['Tripolitânia otomana']); corta('1550','LBY',NE['LBY'].intersection(bola(13.18,32.85,.2)),'Trípoli (Cavaleiros de São João)')
 # --- Américas: Flórida espanhola desde setembro de 1565 (Forte Caroline, francês, em 1564); Rio de Janeiro desde 1565

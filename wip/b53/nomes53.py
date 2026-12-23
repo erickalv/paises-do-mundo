@@ -62,6 +62,7 @@ BUR='Estado Borgonhês (Carlos, o Temerário)'; PBM='Países Baixos Borgonheses 
 corta('1475-1476','BEL NLD LUX FRA DEU',None,BUR,PBX+[GUE]+FCO); corta('1475-1476','FRA',adm('FRA',"Côte-d'Or",'Saône-et-Loire','Somme').union(unary_union([bola(1.62,50.72,.2),bola(3.57,47.8,.2),bola(4.37,48.11,.1)]).intersection(NE['FRA'])),BUR,[RFE])
 corta('1477-1481','BEL NLD LUX FRA DEU',None,PBM,PBX); corta('1481','NLD DEU',None,PBM,[GUE]); corta('1482-1491','NLD DEU',None,PBH,[GUE])
 corta('1475','FRA',adm('FRA','Meurthe-et-Moselle','Vosges','Moselle'),'Lorena (ocupação borgonhesa)',LOR); ren('1475-1476','Principado-Bispado de Liège','Principado-Bispado de Liège (protetorado borgonhês)')
+corta('1475-1479','FRA',adm('FRA','Meuse').difference(bola(5.39,49.16,.14)),'Ducado de Bar (René de Anjou)',LOR)   # René I morre em julho de 1480
 corta('1477-1491','FRA',adm('FRA','Pas-de-Calais').difference(bola(2.26,50.75,.17)),RFE,[PBM]+PBX); corta('1479-1492','FRA',None,'Franco-Condado (ocupação francesa)',FCO)
 # --- França: Provença até dezembro de 1481, Bretanha até novembro de 1491, Rossilhão francês de março de 1475 a setembro de 1493
 corta('1475-1480','FRA',adm('FRA','Bouches-du-Rhône','Var','Alpes-de-Haute-Provence','Alpes-Maritimes'),'Condado da Provença',[RFE])
@@ -84,6 +85,7 @@ for t,x,y,r in (('1475-1482',-15.6,27.95,.4),('1475-1492',-17.87,28.66,.3),('147
 OAT=tem('Reino Oatácida'); corta('1475-1496','ESP',bola(-2.95,35.29,.06),(OAT or ['Reino Oatácida de Fez'])[0],[CEA,CAS])   # Melilla, setembro de 1497
 # --- Itália: Milão dos Sforza até setembro de 1499; Gênova do duque de Milão até 1478 e de 1488 a 1499; Pisa de Florença até novembro de 1494; o Polesine de Ferrara até agosto de 1482
 MIS='Ducado de Milão (Sforza)'; MIF='Ducado de Milão (sob a França)'; ren('1475-1498',MIF,MIS); corta('1475-1498','ITA',adm('ITA','Cremona'),MIS,[VEN])
+LVT=adm('CHE','Ticino').intersection(box(8.3,46.3,8.93,46.65)); BLZ=adm('CHE','Ticino').difference(LVT); corta('1475-1498','CHE',BLZ,MIS,tem('Antiga Conf')); corta('1499','CHE',BLZ,MIF,tem('Antiga Conf'))   # Bellinzona suíça desde abril de 1500; a Leventina já era de Uri
 GDF='Gênova (domínio francês)'; ren('1475-1477 1488-1498',GDF,'Gênova (sob o duque de Milão)'); ren('1478-1487',GDF,'República de Gênova')
 ren('1475-1493','República de Pisa','República de Florença'); MOD_=tem('Ducado de Ferrara')+tem('Ducado de Módena'); corta('1475-1481','ITA',adm('ITA','Rovigo'),MOD_[0],[VEN])
 CBO='Ducado da Romanha (César Bórgia)'; RIM,PES=adm('ITA','Rimini'),bola(12.87,43.88,.14); FOR,IMO=bola(12.04,44.2,.17),bola(11.71,44.35,.12)

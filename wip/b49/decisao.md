@@ -6,7 +6,7 @@ Primeira parte do bloco 3.10 (1550–1599). Aqui cabem a revolta dos Países Bai
 - A mesma dos blocos anteriores: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. A divisão parte da de 1600, já corrigida, e muda só o que era diferente.
 - Vale quem governava de fato em 31/dez. Guerras, ocupações e reinos sem fronteira traçada entram por cima, em **linha solta**, desenhados pelas cidades de cada lado (`pontos49.txt`).
 - Onde duas fontes discordam e não apareceu uma terceira que decidisse, ficou a opção mais conservadora: o governo mais antigo, a área menor, ou o campo vazio.
-- **Prova:** @PROVA@
+- **Prova:** `cidades49.py` pergunta ao arquivo final quem manda em cada cidade e ano, de 1575 a 1599: 2.018 de 2.018. As provas dos blocos seguintes continuam certas; só fica diferente Menton em 1940, já conhecido.
 
 ## Ilhas Britânicas, França, Itália e Península Ibérica
 - **Irlanda:** a confederação de Tyrone aparece de 1595 a 1599. As revoltas de Desmond (até 1583) não têm limites certos e ficam de fora.

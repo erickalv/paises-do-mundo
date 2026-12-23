@@ -78,6 +78,7 @@ corta('1450','FRA',adm('FRA','Gironde','Landes','Pyrénées-Atlantiques').inters
 BUR='Estado Borgonhês (Carlos, o Temerário)'; ren('1450-1466',BUR,'Estado Borgonhês (Filipe, o Bom)'); BF='Estado Borgonhês (Filipe, o Bom)'; corta('1463-1464','FRA',adm('FRA','Somme'),RFE,[BF])
 GLD=novo('Duchy of Guelders',1492,'NLD','DEU') if any(r['n']=='Duchy of Guelders' for r in OH.values()) else adm('NLD','Gelderland'); corta('1450-1472','NLD DEU',GLD,'Ducado de Gueldres',[BUR,BF])
 LIE='Principado-Bispado de Liège'; ren('1450-1466',LIE+' (protetorado borgonhês)',LIE); LOR=tem('Lorena (ocupação')[0]; ren(T,LOR,'Ducado da Lorena')
+ren('1450-1452','Ducado de Bar (René de Anjou)','Ducado da Lorena')   # João de Anjou recebe a Lorena em 1453 e o pai fica com Bar
 corta('1450-1472','FRA',adm('FRA','Gers'),'Condado de Armagnac',[RFE])
 # --- Península Ibérica: a guerra civil catalã; Rossilhão francês de 1463 a 1472; Gibraltar granadina até agosto de 1462; Tânger e Arzila até agosto de 1471; Alcácer-Ceguer até outubro de 1458
 CAS,ARA,GRA='Coroa de Castela','Coroa de Aragão','Emirado de Granada'; ren(T,'Toro e Zamora (Afonso V de Portugal)',CAS)

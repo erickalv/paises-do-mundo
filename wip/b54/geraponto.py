@@ -128,6 +128,8 @@ tudo('iem','tt','1450-1453 rs')
 muda('ao',"""1450-1467 tua: Tombouctou;Goundam
 1450-1472 dj: Djénné
 1450-1467 mal: Mopti;Ténenkou;Niafunké;Bandiagara""")
+# Hasankeyf dos aiúbidas até a tomada por Uzun Hasan (1462)
+muda('anat','1450-1461 ayb: Hasankeyf;Siirt')
 o=open('pontos54.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1450-1474 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')
 def faixas(ys):
     ys=sorted(ys); o=[]

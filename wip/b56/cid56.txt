@@ -1,0 +1,49 @@
+Paris 2.35 48.86|1400 Reino da Fra;1419 Reino da Fra;1420 França (Car;1421 França (Car;1422 França (Hen;1424 França (Hen
+Rouen 1.1 49.44|1400 Reino da Fra;1418 Reino da Fra;1419 Normandia;1420 França (Car;1424 França (Hen
+Caen -.37 49.18|1416 Reino da Fra;1417 Normandia;1419 Normandia
+Harfleur .198 49.507|1414 Reino da Fra;1415 Normandia
+Orléans 1.9 47.9|1400 Reino da Fra;1424 Reino da Fra
+Bordeaux -.58 44.84|1400 Guiena;1424 Guiena
+Dijon 5.04 47.32|1400 Estado Borgonhês (Filipe, o O;1403 Estado Borgonhês (Filipe, o O;1404 Estado Borgonhês (Joã;1418 Estado Borgonhês (Joã;1419 Estado Borgonhês (Filipe, o B
+Haia 4.31 52.08|1400 Holanda, Zelândia e Hainaut (W;1416 Holanda, Zelândia e Hainaut (W;1419 Holanda e Z;1424 Holanda e Z
+Mons 3.95 50.45|1416 Holanda, Zelândia e Hainaut (W;1420 Condado de Hai
+Harlech -4.11 52.86|1400 Reino da Ing;1403 Reino da Ing;1404 Gales;1408 Gales;1409 Reino da Ing
+Caernarfon -4.27 53.14|1400 Reino da Ing;1404 Reino da Ing;1424 Reino da Ing
+Praga 14.42 50.09|1400 Reino da Boêmia (din;1419 Reino da Boêmia (din;1420 Boêmia (hus
+Brno 16.61 49.2|1400 Margraviato da Mor;1410 Margraviato da Mor;1411 Reino da Boêmia;1420 Morávia (S;1422 Morávia (S;1423 Ducado da Áus
+Viena 16.37 48.21|1400 Ducado da Áus;1424 Ducado da Áus
+Wittenberg 12.65 51.87|1400 Eleitorado da Sax;1422 Eleitorado da Sax
+Dresden 13.74 51.05|1400 Margraviato de Mei;1422 Margraviato de Mei;1423 Eleitorado da Sax
+Estocolmo 18.07 59.33|1400 Suécia (União de Kalmar, sob M;1411 Suécia (União de Kalmar, sob M;1412 Suécia (União de Kalmar, sob É
+Visby 18.3 57.63|1400 Gotlândia (O;1407 Gotlândia (O
+Smolensk 32.05 54.78|1400 Grão-Ducado da Lit;1401 Principado de Smo;1403 Principado de Smo;1404 Grão-Ducado da Lit
+Kaunas 23.9 54.9|1400 Grão-Ducado da Lit;1424 Grão-Ducado da Lit
+Milão 9.19 45.46|1400 Ducado de Milão;1424 Ducado de Milão
+Verona 10.99 45.44|1400 Ducado de Milão;1403 Ducado de Milão;1404 Senhorio de Pád;1405 República de Ven
+Pádua 11.87 45.41|1400 Senhorio de Pád;1404 Senhorio de Pád;1405 República de Ven
+Udine 13.24 46.06|1400 Patriarcado de Aqu;1419 Patriarcado de Aqu;1420 República de Ven
+Pisa 10.4 43.72|1401 Ducado de Milão;1402 Senhorio de Pis;1404 Senhorio de Pis;1406 República de Flo
+Siena 11.33 43.32|1400 Ducado de Milão;1403 Ducado de Milão;1404 República de Sie
+Perugia 12.39 43.11|1400 Ducado de Milão;1408 Roma e Úmb;1413 Roma e Úmb;1416 Perugia (Bra;1423 Perugia (Bra;1424 Estados Pap
+Gênova 8.93 44.41|1400 Gênova (domínio fr;1408 Gênova (domínio fr;1409 Gênova (sob o m;1412 Gênova (sob o m;1413 República de Gên;1420 República de Gên;1421 Gênova (sob o d
+Palermo 13.36 38.12|1400 Reino da Sic;1408 Reino da Sic;1409 Coroa de Ara
+Ceuta -5.31 35.89|1400 Sultanato Mer;1414 Sultanato Mer;1415 Ceuta
+Constantinopla 28.97 41.01|1400 Império Biz;1424 Império Biz
+Salônica 22.95 40.63|1400 Império Oto;1402 Império Oto;1403 Império Biz;1422 Império Biz;1423 República de Ven
+Edirne 26.55 41.67|1401 Império Oto;1402 Império Otomano (S;1410 Império Otomano (S;1411 Império Otomano (M;1412 Império Otomano (M;1413 Império Oto
+Bursa 29.06 40.19|1401 Império Oto;1402 Império Otomano (İ;1403 Império Otomano (Me;1404 Império Otomano (S;1409 Império Otomano (S;1410 Império Otomano (Me;1413 Império Oto
+Zadar 15.23 44.12|1402 Reino da Hun;1403 Dalmácia;1408 Dalmácia;1409 República de Ven
+Split 16.44 43.51|1403 Split;1412 Split;1413 Reino da Hun;1419 Reino da Hun;1420 República de Ven
+Kotor 18.77 42.42|1419 Cattaro;1420 República de Ven
+Tabriz 46.29 38.08|1400 Império Timúrida (T;1404 Império Timúrida (T;1424 Qara
+Alepo 37.16 36.2|1400 Síria (camp;1401 Sultanato Mam
+Shiraz 52.53 29.61|1404 Império Timúrida (T;1406 Fars;1413 Fars;1415 Império Timúrida (S
+Samarcanda 66.97 39.65|1400 Império Timúrida (T;1404 Império Timúrida (T;1405 Samarcanda (K;1408 Samarcanda (K
+Bagdá 44.38 33.33|1424 Qara
+Délhi 77.21 28.65|1400 Sultanato de Délhi (dinastia T;1413 Sultanato de Délhi (dinastia T;1414 Sultanato de Délhi (dinastia S;1424 Sultanato de Délhi (dinastia S
+Lahore 74.34 31.55|1401 Punjab;1413 Punjab
+Hanói 105.84 21.03|1400 Đại Ngu;1406 Đại Ngu;1407 Jiaozhi;1424 Jiaozhi
+Malaca 102.25 2.2|1400 Chefias mal;1402 Reino de Mal;1413 Reino de Mal;1414 Sultanato de Mal
+Sukhothai 99.8 17.0|1400 Reino de Suk;1411 Reino de Suk;1412 Reino de Suk
+Texcoco -98.88 19.51|1400 Acolhuacan;1417 Acolhuacan;1418 Império Tep
+Pequim 116.4 39.9|1400 China;1424 China

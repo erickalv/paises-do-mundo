@@ -51,14 +51,16 @@ BAV=tem('Ducado da Baviera'); corta('1425-1446','DEU',unary_union([bola(11.42,48
 BF='Estado Borgonhês (Filipe, o Bom)'; corta('1425-1432','NLD BEL FRA',unary_union([adm('NLD','Noord-Holland','Zuid-Holland','Zeeland'),adm('BEL','Hainaut'),em('FRA',(3.52,50.36,.18),(3.93,50.28,.14))]),'Holanda, Zelândia e Hainaut (Jacqueline da Baviera)',[BF])
 corta('1425-1429','NLD BEL',unary_union([adm('NLD','Noord-Brabant'),adm('BEL','Antwerp','Brussels','Flemish Brabant','Walloon Brabant')]),'Ducado de Brabante',[BF]); corta('1425-1428','BEL',adm('BEL','Namur').intersection(box(4.5,50.25,5.3,50.7)),'Condado de Namur',[BF])
 corta('1425-1442','LUX BEL FRA DEU',unary_union([NE['LUX'],adm('BEL','Luxembourg'),em('FRA',(6.17,49.36,.14))]),'Ducado de Luxemburgo (Isabel de Görlitz)',[BF])
+ren('1425-1426','Schleswig e Holstein (Adolfo VIII)','Schleswig e Holstein (Henrique IV)')
 # --- Escandinávia: Érico da Pomerânia deposto na Suécia; Cristóvão da Baviera de 1440 a janeiro de 1448; Gotlândia de Érico até 1449
 SWE=tem('Reino da Suécia (Carlos')[0]; ren('1425-1433',SWE,'Suécia (União de Kalmar, sob Érico da Pomerânia)'); ren('1434-1439',SWE,'Suécia (em revolta contra Érico da Pomerânia)'); ren('1440-1447',SWE,'Suécia (União de Kalmar, sob Cristóvão da Baviera)')
 corta('1439-1448','SWE',NE['SWE'].intersection(box(17.9,56.8,19.6,58.1)),'Gotlândia (Érico da Pomerânia)',tem('Reino da Dinamarca')+tem('Dinamarca')+[SWE])
 # --- Itália: os Visconti até agosto de 1447, a República Ambrosiana até fevereiro de 1450; Bréscia veneziana desde 1426, Bérgamo desde 1428, Ravena desde 1441, Crema desde 1449
 MIL=tem('Ducado de Milão')[0]; MIV='Ducado de Milão (Visconti)'; MIA='República Ambrosiana (Milão)'; ren('1425-1446',MIL,MIV); ren('1447-1449',MIL,MIA)
 corta('1425','ITA',adm('ITA','Brescia'),MIV,[VEN]); corta('1425-1427','ITA',adm('ITA','Bergamo'),MIV,[VEN]); CRM=bola(9.69,45.36,.12); corta('1425-1446','ITA',CRM,MIV,[VEN]); corta('1447-1448','ITA',CRM,MIA,[VEN])
+SAB=tem('Ducado de Saboia'); corta('1425-1426','ITA',adm('ITA','Vercelli').difference(bola(8.0,45.75,.2)),MIV,SAB); corta('1425-1438','CHE',adm('CHE','Ticino').intersection(box(8.3,46.3,8.93,46.65)),MIV,tem('Antiga Conf')); corta('1425-1430','FRA',adm('FRA','Meuse').difference(bola(5.39,49.16,.14)),'Ducado de Bar',tem('Ducado da Lorena'))   # Vercelli (paz de dezembro de 1427), Leventina (Uri desde 1439), Bar e Lorena unidos em 1431
 corta('1425-1440','ITA',bola(12.2,44.42,.17),'Senhorio de Ravena (Da Polenta)',[VEN,EPA]); ren('1425-1434','República de Gênova','Gênova (sob o duque de Milão)')
-ren('1425-1444','Senhorio de Pesaro (Sforza)','Senhorio de Pesaro (Malatesta)'); ren('1425-1432','Forlì (Ordelaffi)',EPA); ren('1425-1433','Imola (Manfredi)',EPA); ren('1434-1438','Imola (Manfredi)',MIV)
+ren('1425-1444','Senhorio de Pesaro (Sforza)','Senhorio de Pesaro (Malatesta)'); ren('1425','Forlì (Ordelaffi)',MIV); ren('1426-1432','Forlì (Ordelaffi)',EPA); ren('1425','Imola (Manfredi)',MIV); ren('1426-1433','Imola (Manfredi)',EPA); ren('1434-1438','Imola (Manfredi)',MIV)
 corta('1434-1444','ITA',adm('ITA','Macerata','Fermo','Ascoli Piceno').union(bola(13.24,43.52,.15)),'Marca de Ancona (Francesco Sforza)',[EPA])
 for n in tem('Bolonha'): ren('1425-1427 1431-1437',n,EPA); ren('1428-1430',n,'Comuna de Bolonha'); ren('1438-1442',n,MIV)
 NAA='Reino de Nápoles (dinastia de Aragão)'; ren('1425-1434',NAA,'Reino de Nápoles (dinastia de Anjou-Durazzo)'); ren('1435-1441',NAA,'Reino de Nápoles (disputado entre Renato de Anjou e Afonso V)')

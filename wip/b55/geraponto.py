@@ -79,16 +79,18 @@ muda('hung',"""1425-1426 sr: Belgrado
 1439-1443 o: Smederevo;Valjevo;Lazarevac;Kragujevac;Kraljevo;Užice;Šabac;Požarevac;Kruševac
 1439-1443 o: Vranje;Pristina;Prizren;Kosovska Mitrovica;Peć;Novi Pazar
 1425-1427 sr: Niš
-1439-1443 o: Podgorica""")
+1439-1443 o: Podgorica
+1425-1441 sr: Budva
+1425-1438 1444-1449 sr: Srebrenica""")
 # Albânia: Krujë e o interior otomanos até a revolta de Skanderbeg, em novembro de 1443
 muda('alb','1425-1442 o: Krujë;Laç;Burrel;Rrëshen;Tirana;Elbasan;Librazhd')
 # Anatólia: Aydın até 1425, Menteşe até 1425, Germiyan até 1428, Canik até 1427; os Dulkadir em Kayseri até 1435; Konya e Akşehir
 muda('anat',"""1425-1435 dk: Kayseri
 1425-1427 ck: Samsun
-1425-1449 mm: Harput""".replace('1425-1449 mm: Harput','1425-1432 aq: Harput'))
-linha('anat','TR','gm 1425-1428, ot 1429-1449: Kütahya;Uşak;Simav')
+1425-1449 mm: Harput""".replace('1425-1449 mm: Harput','1425-1432 dk: Harput\n1425-1431 qq: Mardin'))
+linha('anat','TR','gm 1425-1428, ot 1429-1449: Kütahya;Uşak;Simav;Denizli')
 linha('anat','TR','ay 1425, ot 1426-1449: İzmir;Tire;Aydın')
-linha('anat','TR','ot 1425-1449: Bursa;Manisa;Balıkesir;Eskişehir;Muğla;Denizli;Bolu;İznik;Bergama')
+linha('anat','TR','ot 1425-1449: Bursa;Manisa;Balıkesir;Eskişehir;Muğla;Bolu;İznik;Bergama')
 # Irã, Iraque e Transoxiana: Shah Rukh até março de 1447; os Qara Qoyunlu só no Azerbaijão e no Iraque; os jalaíridas no sul do Iraque até 1431
 muda('pers',"""1425-1446 sh: Hamadan;Kermanshah;Qazvin;Zanjan;Sanandaj;Qom;Isfahan;Shiraz;Kazerun;Tehran;Kashan;Arak;Khorramabad;Bushehr;Fasa;Abadeh;Yasuj;Shahr-e Kord;Behbahan;Saveh;Neyriz;Kerman;Yazd;Bam;Sirjan;Rafsanjan;Baft;Semnan;Firuzkuh
 1447-1449 ti: Hamadan
@@ -102,8 +104,10 @@ muda('basra','1425-1431 jl: Basra;Az Zubayr;Al-Qurnah;Al-Faw;Nasiriyah;Shatrah;A
 muda('india',"""1425-1449 sy: Panipat;Karnal;Hansi;Hisar;Sirsa;Fatehabad;Saharanpur;Muzaffarnagar;Kaithal;Thanesar;Ambala;Patiala
 1425-1440 sy: Ludhiana;Ferozepur;Nabha;Jind;Faridkot;Bathinda;Malerkotla;Moga;Mansa;Rupnagar;Chandigarh;Sangrur;Jagadhri;Fazilka;Amritsar;Tarn Taran;Chiniot;Sialkot;Pathankot;Sheikhupura;Gujrat;Sahiwal;Pakpattan;Jalandhar;Hoshiarpur;Batala;Gurdaspur;Kapurthala;Phagwara
 1425-1442 sy: Multan;Khanewal;Muzaffargarh;Shujabad;Leiah;Dera Ghazi Khan
-1425-1447 rd: Rajahmundry
+1425-1440 sy: Lahore;Gujranwala;Kasur;Jhelum;Rawalpindi;Chakwal;Gujar Khan;Attock;Hasan Abdal;Bhakkar;Mianwali;Haripur;Abbottabad;Mansehra;Dera Ismail Khan
+1425-1447 rd: Rajahmundry;Masulipatam;Eluru;Vijayawada
 1425-1433 gg: Cuttack;Puri;Balasore;Baripada;Kendrapara;Keonjhar;Dhenkanal;Bhadrak;Angul;Nayagarh;Berhampur;Rayagada;Phulbani;Vizianagaram;Visakhapatnam;Jeypore""")
+tudo('india','ld','1425-1449 sy')   # Doab e Rohilkhand; Bahlul Lodi só com o Punjab desde 1441
 # Mali e Songhai: Gao independente por volta de 1430; Tombuctu do Mali até 1433
 tudo('ao','son','1425-1429 mal'); muda('ao','1425-1432 mal: Tombouctou;Goundam')
 # Moreia: Patras do arcebispo latino até 1429 e a Acaia dos Zaccaria e dos Tocco até 1427-1430

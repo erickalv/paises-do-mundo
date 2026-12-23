@@ -1,0 +1,937 @@
+Abadia Principesca de Kempten <- Ducado da Baviera: 25 anos 1550-1574 max 1082
+Abadia Principesca de Stavelot-Malmedy <- Países Baixos Espanhóis: 19 anos 1556-1574 max 79
+Abadia Principesca de Stavelot-Malmedy <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 79
+Abadia Principesca de Stavelot-Malmedy <- fora: 1 anos 1555-1555 max 711
+Abadia de São Brás <- fora: 25 anos 1550-1574 max 417
+Abissínia <- Sultanato Funje: 25 anos 1550-1574 max 960
+Abissínia <- fora: 25 anos 1550-1574 max 88731
+Ainus <- fora: 25 anos 1550-1574 max 4528
+Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 1550-1574 max 5497
+Altai (povos turcos e mongóis) <- fora: 25 anos 1550-1574 max 3296
+Antiga Confederação Suíça <- Ducado de Saboia: 8 anos 1559-1566 max 514
+Antiga Confederação Suíça <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 250
+Antiga Confederação Suíça <- Reino da França: 17 anos 1550-1566 max 171
+Antiga Confederação Suíça <- República de Genebra: 25 anos 1550-1574 max 257
+Antiga Confederação Suíça <- fora: 9 anos 1550-1558 max 600
+Arapaho <- Shoshones: 25 anos 1550-1574 max 551
+Arcebispado de Magdeburgo <- Eleitorado da Saxônia: 25 anos 1550-1574 max 77
+Arcebispado de Magdeburgo <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 4557
+Arcebispado de Magdeburgo <- fora: 25 anos 1550-1574 max 383
+Arcebispado de Riga <- fora: 12 anos 1550-1561 max 19007
+Atabegado de Samtskhe (Jaqeli) <- Império Otomano: 25 anos 1550-1574 max 8023
+Atabegado de Samtskhe (Jaqeli) <- Principado da Gúria: 11 anos 1564-1574 max 464
+Atabegado de Samtskhe (Jaqeli) <- Reino de Imereti: 25 anos 1550-1574 max 925
+Avinhão e Condado Venaissino (Estados Papais) <- Reino da França: 25 anos 1550-1574 max 1513
+Azov (fortaleza otomana) <- fora: 25 anos 1550-1574 max 1012
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato Cazaque: 25 anos 1550-1574 max 165206
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato de Bukhara: 25 anos 1550-1574 max 90
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 25 anos 1550-1574 max 39999
+Baltistão (maqpons de Skardu) <- Reino de Ladakh (dinastia Namgyal): 25 anos 1550-1574 max 3139
+Baltistão (maqpons de Skardu) <- fora: 25 anos 1550-1574 max 45949
+Barasano/Panenoá <- Juhup-Yuju/Yuhupdëh: 25 anos 1550-1574 max 124
+Barasano/Panenoá <- Miranha: 25 anos 1550-1574 max 124
+Barasano/Panenoá <- Tanimuka: 25 anos 1550-1574 max 124
+Bashkíria (tribos bashkires) <- Canato de Cazã: 2 anos 1550-1551 max 353
+Bashkíria (tribos bashkires) <- fora: 7 anos 1550-1556 max 69
+Beilhique de Túnis <- fora: 25 anos 1550-1574 max 157211
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 25 anos 1550-1574 max 525855
+Bispado da Curlândia <- fora: 10 anos 1550-1559 max 5044
+Bispado de Dorpat <- fora: 8 anos 1550-1557 max 9560
+Bispado de Ösel-Wiek <- fora: 10 anos 1550-1559 max 7539
+Bispados de Metz, Toul e Verdun (Sacro Império) <- Ducado da Lorena: 2 anos 1550-1551 max 486
+Bispados de Metz, Toul e Verdun (Sacro Império) <- fora: 2 anos 1550-1551 max 486
+Bora <- Kichwa del Río Napo: 25 anos 1550-1574 max 248
+Bora <- Muina Murui / Murui-Muinanɨ: 25 anos 1550-1574 max 372
+Brunei <- fora: 25 anos 1550-1574 max 62189
+Bugia (Espanha) <- fora: 5 anos 1550-1554 max 199
+Butão <- Império Suri: 4 anos 1550-1553 max 6861
+Butão <- Reino Ahom (Assam): 25 anos 1550-1574 max 8862
+Butão <- Tibete (Rinpungpa): 15 anos 1550-1564 max 3067
+Butão <- fora: 25 anos 1550-1574 max 47450
+Caddo <- Osages: 25 anos 1550-1574 max 612
+Caddo <- Quapaw: 25 anos 1550-1574 max 102
+Cafiristão <- Império Mogol: 20 anos 1555-1574 max 8585
+Cafiristão <- fora: 5 anos 1550-1554 max 8787
+Campos Selvagens (estepe) <- Canato da Crimeia: 2 anos 1550-1551 max 11705
+Campos Selvagens (estepe) <- Grão-Ducado da Lituânia: 2 anos 1550-1551 max 244
+Canato Cazaque <- Altai (povos turcos e mongóis): 25 anos 1550-1574 max 847
+Canato Cazaque <- Canato de Bukhara: 25 anos 1550-1574 max 280
+Canato Cazaque <- Czarado da Rússia: 15 anos 1557-1571 max 78
+Canato Cazaque <- fora: 25 anos 1550-1574 max 266805
+Canato da Crimeia <- Campos Selvagens (estepe): 2 anos 1550-1551 max 28548
+Canato da Crimeia <- fora: 25 anos 1550-1574 max 88631
+Canato de Astracã <- fora: 6 anos 1550-1555 max 35618
+Canato de Bukhara <- Canato Cazaque: 25 anos 1550-1574 max 16262
+Canato de Bukhara <- Canato de Khiva: 25 anos 1550-1574 max 1219
+Canato de Bukhara <- Império Mogol: 3 anos 1555-1557 max 202
+Canato de Bukhara <- fora: 25 anos 1550-1574 max 1426
+Canato de Cazã <- Bashkíria (tribos bashkires): 2 anos 1550-1551 max 824
+Canato de Cazã <- fora: 2 anos 1550-1551 max 14346
+Canato de Kalat <- Império Mogol: 20 anos 1555-1574 max 4507
+Canato de Kalat <- Império Suri: 5 anos 1550-1554 max 534
+Canato de Kalat <- Pérsia: 17 anos 1558-1574 max 3972
+Canato de Kalat <- fora: 25 anos 1550-1574 max 282824
+Canato de Khiva <- Canato Cazaque: 25 anos 1550-1574 max 30180
+Canato de Khiva <- Canato de Bukhara: 25 anos 1550-1574 max 59223
+Canato de Khiva <- fora: 25 anos 1550-1574 max 87
+Canato de Yarkent <- Canato de Bukhara: 25 anos 1550-1574 max 583
+Canato de Yarkent <- Tibete (Rinpungpa): 15 anos 1550-1564 max 4974
+Canato de Yarkent <- fora: 25 anos 1550-1574 max 962033
+Canatos uzbeques e Badakhshan <- Canato de Bukhara: 25 anos 1550-1574 max 78999
+Canatos uzbeques e Badakhshan <- Império Mogol: 25 anos 1550-1574 max 1307
+Canatos uzbeques e Badakhshan <- Império Suri: 5 anos 1550-1554 max 397
+Canatos uzbeques e Badakhshan <- Pérsia: 17 anos 1558-1574 max 101
+Canatos uzbeques e Badakhshan <- fora: 5 anos 1550-1554 max 706
+Capitania-Geral da Guatemala (Espanha) <- Povos indígenas: 13 anos 1550-1562 max 49793
+Capitania-Geral da Guatemala (Espanha) <- Vice-Reino da Nova Espanha (Espanha): 25 anos 1550-1574 max 75914
+Capitania-Geral da Guatemala (Espanha) <- Vice-Reino do Peru (Espanha): 13 anos 1550-1562 max 122
+Capitania-Geral da Guatemala (Espanha) <- fora: 25 anos 1550-1574 max 363
+Capitania-Geral do Chile (Espanha) <- Povos indígenas: 25 anos 1550-1574 max 199
+Capitania-Geral do Chile (Espanha) <- Vice-Reino do Peru (Espanha): 25 anos 1550-1574 max 219008
+Capitania-Geral do Chile (Espanha) <- fora: 25 anos 1550-1574 max 184
+Ceilão <- fora: 25 anos 1550-1574 max 65707
+Champa (Panduranga) <- Reino do Camboja: 25 anos 1550-1574 max 364
+Champa (Panduranga) <- fora: 25 anos 1550-1574 max 24518
+Chechênia e Daguestão (povos e canatos independentes) <- Pérsia: 25 anos 1550-1574 max 3045
+Chechênia e Daguestão (povos e canatos independentes) <- Reinos de Kartli e Kakheti: 5 anos 1550-1554 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- Reinos de Kartli e Kakheti (vassalos da Pérsia): 20 anos 1555-1574 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 1550-1574 max 31493
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 25 anos 1550-1574 max 79176
+Chefaturas xonas <- Povos bantos: 25 anos 1550-1574 max 108197
+Chefaturas xonas <- Povos coissãs: 25 anos 1550-1574 max 9640
+Chefaturas xonas <- fora: 25 anos 1550-1574 max 273004
+Chukotka (tchuktchis independentes) <- fora: 25 anos 1550-1574 max 1138
+Cidade Livre Imperial de Aachen <- fora: 25 anos 1550-1574 max 78
+Cidade Livre Imperial de Colônia <- fora: 25 anos 1550-1574 max 78
+Cidade Livre Imperial de Estrasburgo <- fora: 25 anos 1550-1574 max 410
+Cidade Livre Imperial de Mühlhausen <- fora: 25 anos 1550-1574 max 78
+Cidade Livre Imperial de Nuremberg <- Ducado da Baviera: 25 anos 1550-1574 max 1449
+Cidade Livre Imperial de Rothenburg <- Ducado da Baviera: 25 anos 1550-1574 max 565
+Cidade Livre Imperial de Rottweil <- Ducado de Württemberg: 25 anos 1550-1574 max 83
+Cidade Livre Imperial de Rottweil <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 248
+Cidade Livre Imperial de Ulm <- Ducado da Baviera: 25 anos 1550-1574 max 656
+Cidade Livre de Bremen <- fora: 25 anos 1550-1574 max 298
+Cidade Livre de Hamburgo <- fora: 25 anos 1550-1574 max 147
+Cidade Livre de Landau <- fora: 25 anos 1550-1574 max 162
+Cidade Livre de Lübeck <- Condado de Oldemburgo: 25 anos 1550-1574 max 73
+Cidade Livre de Lübeck <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 73
+Cidade Livre de Lübeck <- fora: 25 anos 1550-1574 max 74
+Cidade de Brunsvique <- fora: 25 anos 1550-1574 max 152
+Cidade de Erfurt <- fora: 25 anos 1550-1574 max 780
+Circássia (adigues) <- Principado da Abecásia: 25 anos 1550-1574 max 90
+Circássia (adigues) <- Principado da Mingrélia: 25 anos 1550-1574 max 91
+Circássia (adigues) <- fora: 25 anos 1550-1574 max 60021
+Clãs somalis <- Abissínia: 25 anos 1550-1574 max 253565
+Clãs somalis <- Povos bantos: 25 anos 1550-1574 max 18953
+Clãs somalis <- fora: 25 anos 1550-1574 max 657636
+Comancheria (comanches e kiowas) <- Arapaho: 25 anos 1550-1574 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 25 anos 1550-1574 max 21699
+Comancheria (comanches e kiowas) <- Kansa: 25 anos 1550-1574 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 25 anos 1550-1574 max 143267
+Comancheria (comanches e kiowas) <- Osages: 25 anos 1550-1574 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 25 anos 1550-1574 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 25 anos 1550-1574 max 4948
+Comancheria (comanches e kiowas) <- Wichita: 25 anos 1550-1574 max 88447
+Comancheria (comanches e kiowas) <- fora: 25 anos 1550-1574 max 195632
+Comunidades livres de Djaro-Belokani <- Pérsia: 25 anos 1550-1574 max 3431
+Condado de Bentheim (penhorado a Hanôver) <- Países Baixos Espanhóis: 16 anos 1556-1571 max 76
+Condado de Bentheim (penhorado a Hanôver) <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 76
+Condado de Bentheim (penhorado a Hanôver) <- fora: 25 anos 1550-1574 max 755
+Condado de Erbach <- Ducado da Baviera: 25 anos 1550-1574 max 481
+Condado de Hanau <- Ducado da Baviera: 25 anos 1550-1574 max 952
+Condado de Hanau <- Landgraviato de Hesse: 17 anos 1550-1566 max 238
+Condado de Hanau <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 238
+Condado de Hanau <- fora: 25 anos 1550-1574 max 325
+Condado de Hohenzollern <- Ducado de Württemberg: 25 anos 1550-1574 max 908
+Condado de Holstein-Schaumburg <- Cidade Livre de Hamburgo: 25 anos 1550-1574 max 147
+Condado de Holstein-Schaumburg <- fora: 25 anos 1550-1574 max 1036
+Condado de Löwenstein-Wertheim <- Ducado da Baviera: 25 anos 1550-1574 max 480
+Condado de Löwenstein-Wertheim <- Ducado de Württemberg: 25 anos 1550-1574 max 162
+Condado de Löwenstein-Wertheim <- fora: 25 anos 1550-1574 max 161
+Condado de Moers (Casa de Orange) <- fora: 25 anos 1550-1574 max 232
+Condado de Oldemburgo <- Cidade Livre de Bremen: 25 anos 1550-1574 max 74
+Condado de Tecklenburg <- fora: 25 anos 1550-1574 max 455
+Condados de Isenburg <- Ducado da Baviera: 25 anos 1550-1574 max 317
+Condados de Isenburg <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 237
+Condados de Isenburg <- Landgraviato de Hesse: 17 anos 1550-1566 max 634
+Condados de Isenburg <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 239
+Condados de Isenburg <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 395
+Condados de Isenburg <- fora: 25 anos 1550-1574 max 79
+Condados de Sayn-Wittgenstein <- Landgraviato de Hesse: 17 anos 1550-1566 max 78
+Condados de Sayn-Wittgenstein <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 78
+Condados de Sayn-Wittgenstein <- fora: 25 anos 1550-1574 max 468
+Condados de Solms <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 157
+Condados de Solms <- Landgraviato de Hesse: 17 anos 1550-1566 max 158
+Condados de Solms <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 394
+Condados de Solms <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 79
+Confederação Wendat (hurões) <- Povos indígenas: 25 anos 1550-1574 max 2116
+Crows <- Shoshones: 25 anos 1550-1574 max 620
+Czarado da Rússia <- Altai (povos turcos e mongóis): 25 anos 1550-1574 max 25480
+Czarado da Rússia <- Bashkíria (tribos bashkires): 7 anos 1550-1556 max 3198
+Czarado da Rússia <- Campos Selvagens (estepe): 2 anos 1550-1551 max 211205
+Czarado da Rússia <- Canato Cazaque: 25 anos 1550-1574 max 7524
+Czarado da Rússia <- Canato de Astracã: 6 anos 1550-1555 max 16466
+Czarado da Rússia <- Canato de Bukhara: 25 anos 1550-1574 max 94
+Czarado da Rússia <- Canato de Cazã: 2 anos 1550-1551 max 140635
+Czarado da Rússia <- Grão-Ducado da Lituânia: 19 anos 1550-1568 max 61104
+Czarado da Rússia <- Mongóis Khalkha: 25 anos 1550-1574 max 1629
+Czarado da Rússia <- Pérsia: 25 anos 1550-1574 max 4642
+Czarado da Rússia <- Reino de Imereti: 25 anos 1550-1574 max 182
+Czarado da Rússia <- República das Duas Nações: 6 anos 1569-1574 max 15897
+Czarado da Rússia <- Suécia: 25 anos 1550-1574 max 9033
+Czarado da Rússia <- Transbaikália (buriates e evenques): 25 anos 1550-1574 max 354794
+Czarado da Rússia <- fora: 25 anos 1550-1574 max 10320746
+Dinamarca-Noruega <- Suécia: 25 anos 1550-1574 max 10024
+Dinamarca-Noruega <- fora: 15 anos 1560-1574 max 10401
+Dinastia Ming <- Kokonor (mongóis): 25 anos 1550-1574 max 23773
+Dinastia Ming <- Reino de Toungoo (Birmânia): 2 anos 1555-1556 max 779
+Dinastia Ming <- fora: 25 anos 1550-1574 max 1236
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Czarado da Rússia: 25 anos 1550-1574 max 5756
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Dinamarca-Noruega: 25 anos 1550-1574 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Suécia: 25 anos 1550-1574 max 43
+Ducado da Baviera <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 238
+Ducado da Baviera <- Monarquia de Habsburgo: 25 anos 1550-1574 max 2393
+Ducado da Baviera <- fora: 25 anos 1550-1574 max 79
+Ducado da Curlândia e Semigália <- Grão-Ducado da Lituânia: 8 anos 1561-1568 max 1599
+Ducado da Curlândia e Semigália <- República das Duas Nações: 6 anos 1569-1574 max 1391
+Ducado da Curlândia e Semigália <- fora: 14 anos 1561-1574 max 2980
+Ducado da Lorena <- fora: 25 anos 1550-1574 max 3333
+Ducado da Pomerânia-Stettin <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 16197
+Ducado da Pomerânia-Stettin <- Reino da Polônia: 19 anos 1550-1568 max 2242
+Ducado da Pomerânia-Stettin <- República das Duas Nações: 6 anos 1569-1574 max 2242
+Ducado da Pomerânia-Stettin <- fora: 25 anos 1550-1574 max 2795
+Ducado da Pomerânia-Wolgast <- Ducado de Mecklemburgo: 25 anos 1550-1574 max 73
+Ducado da Pomerânia-Wolgast <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 2098
+Ducado da Pomerânia-Wolgast <- fora: 25 anos 1550-1574 max 4450
+Ducado da Prússia (feudo polonês) <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 660
+Ducado da Prússia (feudo polonês) <- Grão-Ducado da Lituânia: 19 anos 1550-1568 max 1473
+Ducado da Prússia (feudo polonês) <- Reino da Polônia: 19 anos 1550-1568 max 1168
+Ducado da Prússia (feudo polonês) <- República das Duas Nações: 6 anos 1569-1574 max 2350
+Ducado da Saxônia (ramo ernestino) <- Ducado da Baviera: 22 anos 1550-1571 max 712
+Ducado da Saxônia (ramo ernestino) <- Eleitorado da Saxônia: 22 anos 1550-1571 max 312
+Ducado da Saxônia (ramo ernestino) <- Eleitorado de Brandemburgo: 22 anos 1550-1571 max 1172
+Ducado da Saxônia (ramo ernestino) <- fora: 22 anos 1550-1571 max 4548
+Ducado de Ferrara, Módena e Reggio (Este) <- Estados Papais: 25 anos 1550-1574 max 2817
+Ducado de Ferrara, Módena e Reggio (Este) <- República de Veneza: 25 anos 1550-1574 max 175
+Ducado de Florença <- Ducado de Ferrara, Módena e Reggio (Este): 19 anos 1550-1568 max 799
+Ducado de Florença <- Ducado de Parma (Farnese): 19 anos 1550-1568 max 88
+Ducado de Florença <- Estados Papais: 19 anos 1550-1568 max 1072
+Ducado de Florença <- República de Lucca: 19 anos 1550-1568 max 179
+Ducado de Florença <- fora: 7 anos 1550-1556 max 18915
+Ducado de Guastalla <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 88
+Ducado de Holstein (Dinamarca) <- Ducado de Schleswig (Dinamarca): 25 anos 1550-1574 max 145
+Ducado de Holstein (Dinamarca) <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 289
+Ducado de Holstein (Dinamarca) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1550-1574 max 220
+Ducado de Holstein (Dinamarca) <- fora: 25 anos 1550-1574 max 4298
+Ducado de Holstein-Gottorp <- Dinamarca-Noruega: 25 anos 1550-1574 max 1279
+Ducado de Holstein-Gottorp <- Ducado de Schleswig (Dinamarca): 25 anos 1550-1574 max 3305
+Ducado de Holstein-Gottorp <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 431
+Ducado de Holstein-Gottorp <- fora: 25 anos 1550-1574 max 2978
+Ducado de Massa e Carrara <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 178
+Ducado de Mecklemburgo <- Cidade Livre de Lübeck: 25 anos 1550-1574 max 146
+Ducado de Mecklemburgo <- Condado de Oldemburgo: 25 anos 1550-1574 max 73
+Ducado de Mecklemburgo <- fora: 25 anos 1550-1574 max 1029
+Ducado de Mirandola <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 88
+Ducado de Mântua <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 88
+Ducado de Mântua <- Ducado de Saboia: 16 anos 1559-1574 max 3514
+Ducado de Mântua <- República de Gênova: 25 anos 1550-1574 max 265
+Ducado de Mântua <- República de Veneza: 25 anos 1550-1574 max 2012
+Ducado de Mântua <- fora: 9 anos 1550-1558 max 3601
+Ducado de Parma (Farnese) <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 89
+Ducado de Parma (Farnese) <- Estados Papais: 25 anos 1550-1574 max 1005
+Ducado de Saboia <- Espanha: 9 anos 1550-1558 max 87
+Ducado de Saboia <- Reino da França: 25 anos 1550-1574 max 5957
+Ducado de Saboia <- República de Gênova: 25 anos 1550-1574 max 355
+Ducado de Saboia <- fora: 9 anos 1550-1558 max 19298
+Ducado de Saxe-Coburgo-Eisenach <- Ducado da Baviera: 3 anos 1572-1574 max 158
+Ducado de Saxe-Coburgo-Eisenach <- Eleitorado de Brandemburgo: 3 anos 1572-1574 max 156
+Ducado de Saxe-Coburgo-Eisenach <- fora: 3 anos 1572-1574 max 628
+Ducado de Saxe-Lauenburgo <- Cidade Livre de Lübeck: 25 anos 1550-1574 max 147
+Ducado de Saxe-Lauenburgo <- Condado de Oldemburgo: 25 anos 1550-1574 max 73
+Ducado de Saxe-Lauenburgo <- Ducado de Mecklemburgo: 25 anos 1550-1574 max 370
+Ducado de Saxe-Lauenburgo <- fora: 25 anos 1550-1574 max 883
+Ducado de Saxe-Weimar <- Ducado da Baviera: 3 anos 1572-1574 max 553
+Ducado de Saxe-Weimar <- Eleitorado da Saxônia: 3 anos 1572-1574 max 312
+Ducado de Saxe-Weimar <- Eleitorado de Brandemburgo: 3 anos 1572-1574 max 1016
+Ducado de Saxe-Weimar <- fora: 3 anos 1572-1574 max 3919
+Ducado de Schleswig (Dinamarca) <- Dinamarca-Noruega: 25 anos 1550-1574 max 1554
+Ducado de Urbino <- Estados Papais: 25 anos 1550-1574 max 3943
+Ducado de Württemberg <- Ducado da Baviera: 25 anos 1550-1574 max 1147
+Ducado de Württemberg <- fora: 25 anos 1550-1574 max 1546
+Ducado do Palatinado-Neuburgo <- Ducado da Baviera: 25 anos 1550-1574 max 3563
+Ducado do Palatinado-Zweibrücken <- fora: 25 anos 1550-1574 max 2008
+Ducados de Jülich-Cleves-Berg <- Países Baixos Espanhóis: 16 anos 1556-1571 max 77
+Ducados de Jülich-Cleves-Berg <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 77
+Ducados de Jülich-Cleves-Berg <- fora: 25 anos 1550-1574 max 12957
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Inikana/Kukama Kukamiria/Kokama: 25 anos 1550-1574 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Kichwa del Río Napo: 25 anos 1550-1574 max 371
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Muina Murui / Murui-Muinanɨ: 25 anos 1550-1574 max 124
+Dyo'xaiya-o-Ivo'tsa (Okaina) <- Povos indígenas: 25 anos 1550-1574 max 124
+Egito (beis mamelucos, eialete otomano) <- Egito (eialete otomano): 25 anos 1550-1574 max 1000726
+Egito (eialete otomano) <- Sultanato Funje: 25 anos 1550-1574 max 2070
+Ehrenbreitstein (guarnição francesa) <- fora: 25 anos 1550-1574 max 79
+Eleitorado da Saxônia <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 8857
+Eleitorado da Saxônia <- fora: 25 anos 1550-1574 max 2031
+Eleitorado de Brandemburgo <- Ducado de Mecklemburgo: 25 anos 1550-1574 max 3570
+Eleitorado de Brandemburgo <- República das Duas Nações: 4 anos 1571-1574 max 74
+Eleitorado de Brandemburgo <- fora: 25 anos 1550-1574 max 967
+Eleitorado de Colônia <- fora: 25 anos 1550-1574 max 7457
+Eleitorado de Mogúncia <- Ducado da Baviera: 25 anos 1550-1574 max 2392
+Eleitorado de Mogúncia <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 1162
+Eleitorado de Mogúncia <- Landgraviato de Hesse: 17 anos 1550-1566 max 2387
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 1758
+Eleitorado de Mogúncia <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 707
+Eleitorado de Mogúncia <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1550-1574 max 308
+Eleitorado de Mogúncia <- Principados de Nassau: 25 anos 1550-1574 max 159
+Eleitorado de Mogúncia <- fora: 25 anos 1550-1574 max 1665
+Eleitorado de Tréveris <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 158
+Eleitorado de Tréveris <- Principados de Nassau: 25 anos 1550-1574 max 158
+Eleitorado de Tréveris <- fora: 25 anos 1550-1574 max 5340
+Eleitorado do Palatinado <- Ducado da Baviera: 25 anos 1550-1574 max 5712
+Eleitorado do Palatinado <- Landgraviato de Hesse: 17 anos 1550-1566 max 1764
+Eleitorado do Palatinado <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 1764
+Eleitorado do Palatinado <- fora: 25 anos 1550-1574 max 3626
+Emirado de Adrar <- Tuaregues: 25 anos 1550-1574 max 527041
+Emirado de Bani Khalid (Hasa e Qatif) <- Império Otomano: 25 anos 1550-1574 max 215
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 1550-1574 max 16641
+Emirados mouros (Trarza, Brakna e Tagant) <- Tuaregues: 25 anos 1550-1574 max 80185
+Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 1550-1574 max 8827
+Espanha <- Ducado de Parma (Farnese): 25 anos 1550-1574 max 176
+Espanha <- Ducado de Saboia: 16 anos 1559-1574 max 2448
+Espanha <- Estados Papais: 25 anos 1550-1574 max 2683
+Espanha <- República de Gênova: 25 anos 1550-1574 max 355
+Espanha <- República de Veneza: 25 anos 1550-1574 max 262
+Espanha <- fora: 9 anos 1550-1558 max 2713
+Estado do Brasil (Portugal) <- Barasano/Panenoá: 25 anos 1550-1574 max 29864
+Estado do Brasil (Portugal) <- Inikana/Kukama Kukamiria/Kokama: 25 anos 1550-1574 max 97748
+Estado do Brasil (Portugal) <- Karijona: 25 anos 1550-1574 max 124
+Estado do Brasil (Portugal) <- Magüta (ticunas): 25 anos 1550-1574 max 371
+Estado do Brasil (Portugal) <- Miranha: 25 anos 1550-1574 max 15082
+Estado do Brasil (Portugal) <- Povos indígenas: 25 anos 1550-1574 max 1557109
+Estado do Brasil (Portugal) <- Províncias da Venezuela (Espanha): 25 anos 1550-1574 max 1484
+Estado do Brasil (Portugal) <- Vice-Reino do Peru (Espanha): 25 anos 1550-1574 max 124
+Estado do Brasil (Portugal) <- Walimanai (Baniwa): 25 anos 1550-1574 max 4213
+Estado do Brasil (Portugal) <- fora: 25 anos 1550-1574 max 941326
+Estados Karenni <- Reino de Ayutthaya (Sião): 15 anos 1550-1568 max 117
+Estados Karenni <- fora: 25 anos 1550-1574 max 11231
+Estados Papais <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 88
+Estados Papais <- República de Veneza: 25 anos 1550-1574 max 614
+Estados Papais <- fora: 7 anos 1550-1556 max 89
+Estados Shan <- Dinastia Ming: 7 anos 1550-1556 max 110
+Estados Shan <- Império Mogol: 2 anos 1555-1556 max 113
+Estados Shan <- Império Suri: 5 anos 1550-1554 max 113
+Estados Shan <- Reino de Toungoo (Birmânia): 2 anos 1555-1556 max 168242
+Estados Shan <- Tibete (Rinpungpa): 7 anos 1550-1556 max 111
+Estados Shan <- fora: 25 anos 1550-1574 max 171899
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Ducado da Baviera: 25 anos 1550-1574 max 4193
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Ducado de Württemberg: 25 anos 1550-1574 max 1401
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 79
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Landgraviato de Hesse: 17 anos 1550-1566 max 80
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 80
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Países Baixos Espanhóis: 16 anos 1556-1571 max 76
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 76
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Principados de Nassau: 25 anos 1550-1574 max 158
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 25 anos 1550-1574 max 5295
+Flathead <- Shoshones: 25 anos 1550-1574 max 87
+Flórida (Espanha) <- fora: 10 anos 1565-1574 max 213
+Forte Caroline (França) <- fora: 1 anos 1564-1564 max 1176
+Fox <- Ojíbuas: 25 anos 1550-1574 max 175
+Fox <- Povos indígenas: 25 anos 1550-1574 max 1066
+Franco-Condado (Espanha) <- Antiga Confederação Suíça: 19 anos 1556-1574 max 253
+Franco-Condado (Habsburgo) <- Antiga Confederação Suíça: 6 anos 1550-1555 max 253
+França Antártica <- fora: 5 anos 1555-1559 max 913
+Féénemɨnaa <- Miranha: 25 anos 1550-1574 max 619
+Féénemɨnaa <- Muina Murui / Murui-Muinanɨ: 25 anos 1550-1574 max 619
+Féénemɨnaa <- Povos indígenas: 25 anos 1550-1574 max 124
+Goa (Índia Portuguesa) <- fora: 25 anos 1550-1574 max 239
+Gran Chaco (qom, wichís, pilagás e outros povos) <- Povos indígenas: 25 anos 1550-1574 max 131248
+Gran Chaco (qom, wichís, pilagás e outros povos) <- Vice-Reino do Peru (Espanha): 25 anos 1550-1574 max 3204
+Gran Chaco (qom, wichís, pilagás e outros povos) <- fora: 25 anos 1550-1574 max 166715
+Grande Horda Nogai <- Czarado da Rússia: 19 anos 1556-1574 max 76643
+Grande Horda Nogai <- fora: 25 anos 1550-1574 max 156948
+Grão-Ducado da Lituânia <- Campos Selvagens (estepe): 2 anos 1550-1551 max 3459
+Grão-Ducado da Lituânia <- Canato da Crimeia: 19 anos 1550-1568 max 1078
+Grão-Ducado da Lituânia <- Czarado da Rússia: 19 anos 1550-1568 max 745
+Grão-Ducado da Lituânia <- Ducado da Curlândia e Semigália: 8 anos 1561-1568 max 1704
+Grão-Ducado da Lituânia <- Ducado da Prússia (feudo polonês): 19 anos 1550-1568 max 72
+Grão-Ducado da Lituânia <- Império Otomano: 8 anos 1561-1568 max 2736
+Grão-Ducado da Lituânia <- Principado da Moldávia: 11 anos 1550-1560 max 2571
+Grão-Ducado da Lituânia <- Reino da Polônia: 19 anos 1550-1568 max 32443
+Grão-Ducado da Lituânia <- fora: 19 anos 1550-1568 max 28486
+Grão-Ducado da Toscana <- Ducado de Ferrara, Módena e Reggio (Este): 6 anos 1569-1574 max 799
+Grão-Ducado da Toscana <- Ducado de Parma (Farnese): 6 anos 1569-1574 max 88
+Grão-Ducado da Toscana <- Estados Papais: 6 anos 1569-1574 max 892
+Grão-Ducado da Toscana <- República de Lucca: 6 anos 1569-1574 max 89
+Hada (jurchéns) <- Dinastia Ming: 25 anos 1550-1574 max 1284
+Hada (jurchéns) <- Tribos jurchéns: 25 anos 1550-1574 max 914
+Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 1550-1574 max 715
+Hoifa (jurchéns) <- Tribos jurchéns: 25 anos 1550-1574 max 14477
+Ilhas Andamão e Nicobar (povos indígenas) <- Império Mogol: 20 anos 1555-1574 max 4857
+Ilhas Andamão e Nicobar (povos indígenas) <- Império Suri: 5 anos 1550-1554 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 25 anos 1550-1574 max 273
+Illinois (illiniwek) <- Iowa: 25 anos 1550-1574 max 929
+Illinois (illiniwek) <- Povos indígenas: 25 anos 1550-1574 max 3501
+Illinois (illiniwek) <- fora: 25 anos 1550-1574 max 2197
+Império Mogol <- Goa (Índia Portuguesa): 20 anos 1555-1574 max 955
+Império Mogol <- Império Suri: 5 anos 1550-1554 max 206
+Império Mogol <- Pérsia: 17 anos 1558-1574 max 50655
+Império Mogol <- Reino Ahom (Assam): 20 anos 1555-1574 max 6582
+Império Mogol <- Reinos rajputes (Mewar, Marwar, Amber e outros): 13 anos 1555-1567 max 89852
+Império Mogol <- fora: 25 anos 1550-1574 max 2300382
+Império Otomano <- Abissínia: 18 anos 1557-1574 max 2749
+Império Otomano <- Atabegado de Samtskhe (Jaqeli): 25 anos 1550-1574 max 559
+Império Otomano <- Canato da Crimeia: 25 anos 1550-1574 max 16760
+Império Otomano <- Egito (eialete otomano): 25 anos 1550-1574 max 214
+Império Otomano <- Monarquia de Habsburgo: 25 anos 1550-1574 max 20676
+Império Otomano <- Principado da Gúria: 11 anos 1564-1574 max 2407
+Império Otomano <- Principado da Moldávia: 25 anos 1550-1574 max 39872
+Império Otomano <- Principado da Valáquia: 25 anos 1550-1574 max 962
+Império Otomano <- Príncipe-Bispado de Montenegro: 25 anos 1550-1574 max 4245
+Império Otomano <- República de Veneza: 25 anos 1550-1574 max 17377
+Império Otomano <- Sultanato Funje: 25 anos 1550-1574 max 93802
+Império Otomano <- Sultanatos do Sul da Arábia: 25 anos 1550-1574 max 6033
+Império Otomano <- Tribos árabes: 25 anos 1550-1574 max 118
+Império Otomano <- fora: 25 anos 1550-1574 max 342215
+Império Suri <- Goa (Índia Portuguesa): 5 anos 1550-1554 max 955
+Império Suri <- Reino Ahom (Assam): 5 anos 1550-1554 max 6582
+Império Suri <- Reinos rajputes (Mewar, Marwar, Amber e outros): 5 anos 1550-1554 max 89061
+Império Suri <- fora: 5 anos 1550-1554 max 1988841
+Jarais (Reis do Fogo e da Água) <- fora: 25 anos 1550-1574 max 35862
+Jaru <- Ngarti: 25 anos 1550-1574 max 468
+Juhup-Yuju/Yuhupdëh <- Karijona: 25 anos 1550-1574 max 496
+Juhup-Yuju/Yuhupdëh <- Miranha: 25 anos 1550-1574 max 496
+Jämtland (ocupação sueca) <- Dinamarca-Noruega: 6 anos 1564-1569 max 48493
+Karategin e Darvaz (principados independentes) <- Canato de Bukhara: 25 anos 1550-1574 max 21135
+Kedah, Kelantan e Terengganu (tributários do Sião) <- Reino de Ayutthaya (Sião): 15 anos 1550-1568 max 8998
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 25 anos 1550-1574 max 10355
+Kham (rei de Beri e outros) <- Dinastia Ming: 25 anos 1550-1574 max 105973
+Kham (rei de Beri e outros) <- Kokonor (mongóis): 25 anos 1550-1574 max 52285
+Kham (rei de Beri e outros) <- Reino de Toungoo (Birmânia): 20 anos 1555-1574 max 328
+Kham (rei de Beri e outros) <- Tibete (Rinpungpa): 15 anos 1550-1564 max 118970
+Kham (rei de Beri e outros) <- fora: 15 anos 1550-1574 max 119184
+Kharan e Chagai (chefes balúchis) <- fora: 25 anos 1550-1574 max 48502
+Kichwa del Río Napo <- Muina Murui / Murui-Muinanɨ: 25 anos 1550-1574 max 124
+Kichwa del Río Napo <- Povos indígenas: 25 anos 1550-1574 max 495
+Kija <- Ngarinyin: 25 anos 1550-1574 max 238
+Kokonor (mongóis) <- Dinastia Ming: 25 anos 1550-1574 max 1533
+Kokonor (mongóis) <- Tibete (Rinpungpa): 15 anos 1550-1564 max 7631
+Kokonor (mongóis) <- fora: 25 anos 1550-1574 max 8928
+Kukatja <- Pintupi: 25 anos 1550-1574 max 694
+Lan Na (vassalo da Birmânia) <- Estados Shan: 17 anos 1558-1574 max 116
+Lan Na (vassalo da Birmânia) <- Reino de Ayutthaya (Sião): 7 anos 1558-1568 max 3657
+Lan Na (vassalo da Birmânia) <- Reino de Lan Xang: 11 anos 1558-1573 max 14384
+Lan Na (vassalo da Birmânia) <- fora: 17 anos 1558-1574 max 20976
+Landgraviato de Hesse <- Eleitorado de Brandemburgo: 17 anos 1550-1566 max 698
+Landgraviato de Hesse <- Principados de Nassau: 17 anos 1550-1566 max 397
+Landgraviato de Hesse <- fora: 17 anos 1550-1566 max 2858
+Landgraviato de Hesse-Darmstadt <- Principados de Nassau: 8 anos 1567-1574 max 80
+Landgraviato de Hesse-Darmstadt <- fora: 8 anos 1567-1574 max 79
+Landgraviato de Hesse-Homburg <- Landgraviato de Hesse: 17 anos 1550-1566 max 238
+Landgraviato de Hesse-Homburg <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 238
+Landgraviato de Hesse-Kassel <- Eleitorado de Brandemburgo: 8 anos 1567-1574 max 698
+Landgraviato de Hesse-Kassel <- fora: 8 anos 1567-1574 max 2389
+Landgraviato de Hesse-Marburgo <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 473
+Landgraviato de Hesse-Marburgo <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 2823
+Landgraviato de Hesse-Marburgo <- fora: 8 anos 1567-1574 max 468
+Landgraviato de Hesse-Rheinfels <- Principados de Nassau: 8 anos 1567-1574 max 317
+Livônia (Ordem Teutônica) <- Czarado da Rússia: 11 anos 1550-1560 max 128
+Livônia (Ordem Teutônica) <- fora: 13 anos 1550-1562 max 81535
+Maguindanao, Buayan e Lanao (sultanatos moros) <- Filipinas (Espanha): 10 anos 1565-1574 max 52496
+Maguindanao, Buayan e Lanao (sultanatos moros) <- fora: 15 anos 1550-1564 max 52496
+Mardu <- Pintupi: 25 anos 1550-1574 max 455
+Margraviato de Baden-Baden <- fora: 25 anos 1550-1574 max 1387
+Margraviato de Baden-Durlach <- fora: 10 anos 1565-1574 max 1235
+Margraviato de Baden-Pforzheim <- fora: 15 anos 1550-1564 max 1235
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- Ducado da Baviera: 25 anos 1550-1574 max 6592
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- Eleitorado da Saxônia: 18 anos 1557-1574 max 238
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1550-1574 max 866
+Margraviato de Brandemburgo-Kulmbach <- Ducado da Baviera: 7 anos 1550-1556 max 3274
+Margraviato de Brandemburgo-Kulmbach <- Eleitorado da Saxônia: 7 anos 1550-1556 max 238
+Margraviato de Brandemburgo-Kulmbach <- fora: 7 anos 1550-1556 max 395
+Margraviato de Brandemburgo-Küstrin <- Eleitorado de Brandemburgo: 21 anos 1550-1570 max 12214
+Margraviato de Brandemburgo-Küstrin <- Reino da Polônia: 19 anos 1550-1568 max 221
+Margraviato de Brandemburgo-Küstrin <- República das Duas Nações: 2 anos 1569-1570 max 221
+Mariembourg (ocupação francesa) <- Países Baixos dos Habsburgo: 1 anos 1554-1554 max 80
+Mariembourg (ocupação francesa) <- fora: 1 anos 1555-1555 max 80
+Marquesado de Saluzzo (França) <- Ducado de Saboia: 16 anos 1559-1574 max 1678
+Marquesado de Saluzzo (França) <- fora: 9 anos 1550-1558 max 1853
+Mascate e praças portuguesas de Omã <- Omã (nabânidas; costa portuguesa): 25 anos 1550-1574 max 452
+Mashco Piro <- Vice-Reino do Peru (Espanha): 25 anos 1550-1574 max 122
+Menomini <- Povos indígenas: 25 anos 1550-1574 max 260
+Missouri <- Osages: 25 anos 1550-1574 max 194
+Monarquia de Habsburgo <- Antiga Confederação Suíça: 25 anos 1550-1574 max 335
+Monarquia de Habsburgo <- Ducado da Baviera: 25 anos 1550-1574 max 2313
+Monarquia de Habsburgo <- Ducado de Ferrara, Módena e Reggio (Este): 25 anos 1550-1574 max 178
+Monarquia de Habsburgo <- Ducado de Württemberg: 25 anos 1550-1574 max 2403
+Monarquia de Habsburgo <- Eleitorado da Saxônia: 25 anos 1550-1574 max 2406
+Monarquia de Habsburgo <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 10298
+Monarquia de Habsburgo <- Espanha: 25 anos 1550-1574 max 1530
+Monarquia de Habsburgo <- Franco-Condado (Espanha): 19 anos 1556-1574 max 501
+Monarquia de Habsburgo <- Franco-Condado (Habsburgo): 6 anos 1550-1555 max 501
+Monarquia de Habsburgo <- Império Otomano: 25 anos 1550-1574 max 3408
+Monarquia de Habsburgo <- Principado da Moldávia: 25 anos 1550-1574 max 4341
+Monarquia de Habsburgo <- Principado da Valáquia: 25 anos 1550-1574 max 260
+Monarquia de Habsburgo <- Príncipe-Bispado de Trento: 25 anos 1550-1574 max 5355
+Monarquia de Habsburgo <- Reino da Polônia: 19 anos 1550-1568 max 4331
+Monarquia de Habsburgo <- República das Duas Nações: 6 anos 1569-1574 max 4331
+Monarquia de Habsburgo <- República de Lucca: 25 anos 1550-1574 max 445
+Monarquia de Habsburgo <- República de Veneza: 25 anos 1550-1574 max 258
+Monarquia de Habsburgo <- fora: 25 anos 1550-1574 max 151348
+Mongóis Khalkha <- Dinastia Ming: 25 anos 1550-1574 max 91
+Mongóis Khalkha <- Transbaikália (buriates e evenques): 25 anos 1550-1574 max 155
+Mongóis Khalkha <- fora: 25 anos 1550-1574 max 1900
+Nepal <- Império Mogol: 20 anos 1555-1574 max 2514
+Nepal <- Império Suri: 5 anos 1550-1554 max 2073
+Nepal <- fora: 25 anos 1550-1574 max 145820
+Neutros (attawandarons) <- Povos indígenas: 25 anos 1550-1574 max 15537
+Ngamini <- Yarluyandi: 25 anos 1550-1574 max 4228
+Ngamini <- Yawarawarka: 25 anos 1550-1574 max 111
+Ngatatjara <- Pintupi: 25 anos 1550-1574 max 113
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 1550-1574 max 120792
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Canato Cazaque: 25 anos 1550-1574 max 1001
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Canato de Bukhara: 25 anos 1550-1574 max 5387
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Mongóis Khalkha: 25 anos 1550-1574 max 191576
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 1550-1574 max 1084059
+Omaha <- Povos indígenas: 25 anos 1550-1574 max 184
+Omã (nabânidas; costa portuguesa) <- Xeicados da costa do Golfo Pérsico: 25 anos 1550-1574 max 669
+Omã (nabânidas; costa portuguesa) <- fora: 25 anos 1550-1574 max 1168
+Ordem Teutônica <- Ducado da Baviera: 25 anos 1550-1574 max 648
+Ordem Teutônica <- fora: 25 anos 1550-1574 max 162
+Orã e Mers el-Kébir (Espanha) <- fora: 25 anos 1550-1574 max 201
+Oto <- Povos indígenas: 25 anos 1550-1574 max 94
+Paiutes do norte <- Shoshones: 25 anos 1550-1574 max 1084
+Países Baixos Espanhóis <- Ducado da Lorena: 20 anos 1555-1574 max 483
+Países Baixos Espanhóis <- Eleitorado de Brandemburgo: 20 anos 1555-1574 max 76
+Países Baixos Espanhóis <- Pale de Calais (Inglaterra): 1 anos 1555-1555 max 78
+Países Baixos Espanhóis <- Reino da França: 1 anos 1555-1555 max 556
+Países Baixos Espanhóis <- fora: 20 anos 1555-1574 max 75170
+Países Baixos dos Habsburgo <- Ducado da Lorena: 5 anos 1550-1554 max 403
+Países Baixos dos Habsburgo <- Eleitorado de Brandemburgo: 5 anos 1550-1554 max 76
+Países Baixos dos Habsburgo <- fora: 5 anos 1550-1554 max 3220
+Piacenza (ocupação espanhola) <- Ducado de Parma (Farnese): 6 anos 1550-1555 max 2107
+Pintupi <- Doolboong/Miriwoong: 25 anos 1550-1574 max 596
+Pintupi <- Povos aborígenes: 25 anos 1550-1574 max 3564
+Povos aborígenes <- Andegerebenha: 25 anos 1550-1574 max 1258
+Povos aborígenes <- Doolboong/Miriwoong: 25 anos 1550-1574 max 8473
+Povos aborígenes <- Gurindji: 25 anos 1550-1574 max 118
+Povos aborígenes <- Ngarti: 25 anos 1550-1574 max 20128
+Povos aborígenes <- Pintupi: 25 anos 1550-1574 max 68412
+Povos aborígenes <- Warlpiri: 25 anos 1550-1574 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 25 anos 1550-1574 max 5343
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- Shoshones: 25 anos 1550-1574 max 354
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- fora: 25 anos 1550-1574 max 416642
+Povos bantos <- Povos coissãs: 25 anos 1550-1574 max 59599
+Povos bantos <- fora: 25 anos 1550-1574 max 896133
+Povos coissãs <- Povos bantos: 25 anos 1550-1574 max 357828
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) <- Vice-Reino da Nova Espanha (Espanha): 25 anos 1550-1574 max 140452
+Povos da Baixa Califórnia (cochimís, guaicuras e pericúes) <- fora: 25 anos 1550-1574 max 209
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 25 anos 1550-1574 max 119267
+Povos da Guiana (caribes, aruaques e outros) <- fora: 25 anos 1550-1574 max 109872
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- fora: 25 anos 1550-1574 max 252320
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Império Mogol: 20 anos 1555-1574 max 39627
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Império Suri: 5 anos 1550-1554 max 39179
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 25 anos 1550-1574 max 6025
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 25 anos 1550-1574 max 224
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Toungoo (Birmânia): 20 anos 1555-1574 max 773
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Tibete (Rinpungpa): 15 anos 1550-1564 max 94209
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 21 anos 1550-1574 max 94094
+Povos do Amur (daures, solons e jurchéns do leste) <- Transbaikália (buriates e evenques): 25 anos 1550-1574 max 852
+Povos do Amur (daures, solons e jurchéns do leste) <- Tribos jurchéns: 25 anos 1550-1574 max 449387
+Povos do Amur (daures, solons e jurchéns do leste) <- Yuan do Norte (mongóis do sul): 25 anos 1550-1574 max 186850
+Povos do Amur (daures, solons e jurchéns do leste) <- fora: 25 anos 1550-1574 max 40020
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 25 anos 1550-1574 max 15076
+Povos do Amur (daurs, evenques e nanais) <- Tribos jurchéns: 25 anos 1550-1574 max 74
+Povos do Amur (daurs, evenques e nanais) <- fora: 25 anos 1550-1574 max 9770
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 25 anos 1550-1574 max 131323
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 25 anos 1550-1574 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Sultanato Funje: 25 anos 1550-1574 max 115868
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 25 anos 1550-1574 max 597653
+Povos e chefias da África Central <- Povos bantos: 25 anos 1550-1574 max 651569
+Povos e chefias da África Central <- Tuaregues: 25 anos 1550-1574 max 773841
+Povos e chefias da África Central <- fora: 25 anos 1550-1574 max 944255
+Povos e chefias da África Ocidental <- Povos bantos: 25 anos 1550-1574 max 57586
+Povos e chefias da África Ocidental <- Tuaregues: 25 anos 1550-1574 max 418735
+Povos e chefias da África Ocidental <- fora: 25 anos 1550-1574 max 3256022
+Povos e chefias da África Oriental <- Povos bantos: 25 anos 1550-1574 max 1417765
+Povos e chefias da África Oriental <- fora: 25 anos 1550-1574 max 405212
+Povos fueguinos (selknam, yámana e outros) <- Capitania-Geral do Chile (Espanha): 25 anos 1550-1574 max 116591
+Povos fueguinos (selknam, yámana e outros) <- fora: 25 anos 1550-1574 max 314
+Povos indígenas <- Caddo: 25 anos 1550-1574 max 7378
+Povos indígenas <- Estado do Brasil (Portugal): 25 anos 1550-1574 max 82516
+Povos indígenas <- Eyaq: 25 anos 1550-1574 max 11121
+Povos indígenas <- Kiowa: 25 anos 1550-1574 max 5573
+Povos indígenas <- Osages: 25 anos 1550-1574 max 53920
+Povos indígenas <- Povos atabascanos: 25 anos 1550-1574 max 330298
+Povos indígenas <- Shoshones: 25 anos 1550-1574 max 76474
+Povos indígenas <- Vice-Reino do Peru (Espanha): 25 anos 1550-1574 max 70384
+Povos indígenas <- Yine: 25 anos 1550-1574 max 243
+Povos indígenas <- fora: 25 anos 1550-1574 max 993853
+Povos indígenas de Taiwan <- fora: 25 anos 1550-1574 max 35277
+Povos indígenas do interior da América do Norte <- Aaniiih: 25 anos 1550-1574 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 25 anos 1550-1574 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 25 anos 1550-1574 max 29415
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 25 anos 1550-1574 max 21285
+Povos indígenas do interior da América do Norte <- Flórida (Espanha): 10 anos 1565-1574 max 532
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 25 anos 1550-1574 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 25 anos 1550-1574 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 25 anos 1550-1574 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 25 anos 1550-1574 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 25 anos 1550-1574 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 25 anos 1550-1574 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 25 anos 1550-1574 max 512394
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 25 anos 1550-1574 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 25 anos 1550-1574 max 23490
+Povos indígenas do interior da América do Norte <- Shoshones: 25 anos 1550-1574 max 72691
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 25 anos 1550-1574 max 716867
+Povos indígenas do interior da América do Norte <- fora: 25 anos 1550-1574 max 2910247
+Povos sothos e tswanas <- Povos coissãs: 25 anos 1550-1574 max 324198
+Povos sothos e tswanas <- fora: 25 anos 1550-1574 max 115
+Povos tswanas e coranas <- Povos coissãs: 25 anos 1550-1574 max 127030
+Prebostado de Ellwangen <- Ducado da Baviera: 25 anos 1550-1574 max 976
+Principado da Abecásia <- fora: 25 anos 1550-1574 max 90
+Principado da Frísia Oriental <- Condado de Oldemburgo: 25 anos 1550-1574 max 74
+Principado da Frísia Oriental <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 367
+Principado da Frísia Oriental <- Países Baixos Espanhóis: 16 anos 1556-1571 max 148
+Principado da Frísia Oriental <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 148
+Principado da Frísia Oriental <- fora: 25 anos 1550-1574 max 2587
+Principado da Moldávia <- Império Otomano: 14 anos 1561-1574 max 333
+Principado da Valáquia <- Principado da Moldávia: 25 anos 1550-1574 max 1649
+Principado de Anhalt <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 1454
+Principado de Anhalt <- fora: 25 anos 1550-1574 max 1226
+Principado de Brunsvique-Wolfenbüttel <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 1976
+Principado de Brunsvique-Wolfenbüttel <- fora: 25 anos 1550-1574 max 2364
+Principado de Calenberg-Göttingen <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 153
+Principado de Calenberg-Göttingen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1550-1574 max 615
+Principado de Calenberg-Göttingen <- fora: 25 anos 1550-1574 max 4855
+Principado de Fürstenberg <- Ducado de Württemberg: 25 anos 1550-1574 max 911
+Principado de Fürstenberg <- fora: 25 anos 1550-1574 max 830
+Principado de Grubenhagen <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 538
+Principado de Grubenhagen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1550-1574 max 307
+Principado de Grubenhagen <- fora: 25 anos 1550-1574 max 613
+Principado de Hohenlohe <- Ducado da Baviera: 25 anos 1550-1574 max 404
+Principado de Hohenlohe <- Ducado de Württemberg: 25 anos 1550-1574 max 486
+Principado de Hohenlohe <- fora: 25 anos 1550-1574 max 81
+Principado de Leiningen <- fora: 25 anos 1550-1574 max 242
+Principado de Lippe <- fora: 25 anos 1550-1574 max 1068
+Principado de Luneburgo (Celle) <- Ducado de Mecklemburgo: 25 anos 1550-1574 max 298
+Principado de Luneburgo (Celle) <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 1575
+Principado de Luneburgo (Celle) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1550-1574 max 369
+Principado de Luneburgo (Celle) <- fora: 25 anos 1550-1574 max 10169
+Principado de Montbéliard <- Franco-Condado (Espanha): 19 anos 1556-1574 max 84
+Principado de Montbéliard <- Franco-Condado (Habsburgo): 6 anos 1550-1555 max 84
+Principado de Neuchâtel <- Antiga Confederação Suíça: 25 anos 1550-1574 max 676
+Principado de Orange <- Reino da França: 25 anos 1550-1574 max 266
+Principado de Piombino <- fora: 7 anos 1550-1556 max 272
+Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1550-1574 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- Eleitorado da Saxônia: 25 anos 1550-1574 max 79
+Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1550-1574 max 164
+Principado de Salm-Salm <- fora: 25 anos 1550-1574 max 82
+Principado de Schwarzburg-Rudolstadt <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 464
+Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1550-1574 max 706
+Principado de Schwarzburg-Sondershausen <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 310
+Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1550-1574 max 77
+Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1550-1574 max 626
+Principado de Sedan <- Reino da França: 1 anos 1555-1555 max 321
+Principado de Waldeck <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 309
+Principado de Waldeck <- Landgraviato de Hesse: 17 anos 1550-1566 max 388
+Principado de Waldeck <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 466
+Principado de Waldeck <- fora: 25 anos 1550-1574 max 387
+Principado-Arcebispado de Salzburgo <- Ducado da Baviera: 25 anos 1550-1574 max 415
+Principado-Arcebispado de Salzburgo <- Monarquia de Habsburgo: 25 anos 1550-1574 max 927
+Principado-Bispado da Basileia <- Antiga Confederação Suíça: 25 anos 1550-1574 max 1512
+Principado-Bispado de Augsburgo <- Ducado da Baviera: 25 anos 1550-1574 max 2735
+Principado-Bispado de Augsburgo <- Monarquia de Habsburgo: 25 anos 1550-1574 max 84
+Principado-Bispado de Bamberg <- Ducado da Baviera: 25 anos 1550-1574 max 3192
+Principado-Bispado de Bamberg <- fora: 25 anos 1550-1574 max 317
+Principado-Bispado de Constança <- Ducado de Württemberg: 25 anos 1550-1574 max 417
+Principado-Bispado de Constança <- fora: 25 anos 1550-1574 max 83
+Principado-Bispado de Eichstätt <- Ducado da Baviera: 25 anos 1550-1574 max 1219
+Principado-Bispado de Espira <- Landgraviato de Hesse: 17 anos 1550-1566 max 81
+Principado-Bispado de Espira <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 81
+Principado-Bispado de Espira <- fora: 25 anos 1550-1574 max 648
+Principado-Bispado de Estrasburgo <- Ducado de Württemberg: 25 anos 1550-1574 max 164
+Principado-Bispado de Estrasburgo <- fora: 25 anos 1550-1574 max 576
+Principado-Bispado de Fulda <- Ducado da Baviera: 25 anos 1550-1574 max 633
+Principado-Bispado de Fulda <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 79
+Principado-Bispado de Fulda <- Landgraviato de Hesse: 17 anos 1550-1566 max 472
+Principado-Bispado de Fulda <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 472
+Principado-Bispado de Fulda <- fora: 25 anos 1550-1574 max 864
+Principado-Bispado de Halberstadt <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 2066
+Principado-Bispado de Halberstadt <- fora: 25 anos 1550-1574 max 385
+Principado-Bispado de Hildesheim <- fora: 25 anos 1550-1574 max 759
+Principado-Bispado de Liège <- Países Baixos Espanhóis: 19 anos 1556-1574 max 4235
+Principado-Bispado de Liège <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 5267
+Principado-Bispado de Liège <- fora: 4 anos 1555-1574 max 6058
+Principado-Bispado de Lübeck <- Condado de Oldemburgo: 25 anos 1550-1574 max 73
+Principado-Bispado de Lübeck <- fora: 25 anos 1550-1574 max 291
+Principado-Bispado de Minden <- Condado de Holstein-Schaumburg: 25 anos 1550-1574 max 76
+Principado-Bispado de Minden <- fora: 25 anos 1550-1574 max 1136
+Principado-Bispado de Münster <- Condado de Oldemburgo: 25 anos 1550-1574 max 1870
+Principado-Bispado de Münster <- Países Baixos Espanhóis: 16 anos 1556-1571 max 75
+Principado-Bispado de Münster <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 75
+Principado-Bispado de Münster <- fora: 25 anos 1550-1574 max 8807
+Principado-Bispado de Osnabrück <- Condado de Oldemburgo: 25 anos 1550-1574 max 678
+Principado-Bispado de Osnabrück <- fora: 25 anos 1550-1574 max 1969
+Principado-Bispado de Paderborn <- Landgraviato de Hesse: 17 anos 1550-1566 max 154
+Principado-Bispado de Paderborn <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 154
+Principado-Bispado de Paderborn <- Principado de Brunsvique-Wolfenbüttel: 25 anos 1550-1574 max 307
+Principado-Bispado de Paderborn <- fora: 25 anos 1550-1574 max 1997
+Principado-Bispado de Passau <- Ducado da Baviera: 25 anos 1550-1574 max 980
+Principado-Bispado de Passau <- Monarquia de Habsburgo: 25 anos 1550-1574 max 82
+Principado-Bispado de Worms <- fora: 25 anos 1550-1574 max 80
+Principado-Bispado de Würzburg <- Ducado da Baviera: 25 anos 1550-1574 max 3676
+Principado-Bispado de Würzburg <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 316
+Principado-Bispado de Würzburg <- fora: 25 anos 1550-1574 max 2222
+Principados de Nassau <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 79
+Principados de Nassau <- Landgraviato de Hesse: 17 anos 1550-1566 max 1029
+Principados de Nassau <- Landgraviato de Hesse-Darmstadt: 8 anos 1567-1574 max 872
+Principados de Nassau <- Landgraviato de Hesse-Kassel: 8 anos 1567-1574 max 392
+Principados de Nassau <- fora: 25 anos 1550-1574 max 2404
+Principados de Oettingen <- Ducado da Baviera: 25 anos 1550-1574 max 897
+Províncias da Venezuela (Espanha) <- Povos indígenas: 25 anos 1550-1574 max 248
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Cidade Livre de Bremen: 25 anos 1550-1574 max 74
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Condado de Oldemburgo: 25 anos 1550-1574 max 224
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 25 anos 1550-1574 max 2529
+Príncipe-Bispado de Montenegro <- Império Otomano: 25 anos 1550-1574 max 2100
+Príncipe-Bispado de Montenegro <- República de Veneza: 25 anos 1550-1574 max 92
+Príncipe-Bispado de Trento <- Espanha: 25 anos 1550-1574 max 600
+Puelmapu (mapuches, ranqueles e tehuelches) <- Capitania-Geral do Chile (Espanha): 25 anos 1550-1574 max 2866
+Puelmapu (mapuches, ranqueles e tehuelches) <- Povos indígenas: 25 anos 1550-1574 max 7311
+Puelmapu (mapuches, ranqueles e tehuelches) <- Vice-Reino do Peru (Espanha): 25 anos 1550-1574 max 567359
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 25 anos 1550-1574 max 898841
+Pérsia <- Canato de Khiva: 25 anos 1550-1574 max 195
+Pérsia <- Império Mogol: 25 anos 1550-1574 max 177302
+Pérsia <- Império Suri: 5 anos 1550-1554 max 16482
+Pérsia <- fora: 25 anos 1550-1574 max 307317
+Pés-Pretos <- Shoshones: 25 anos 1550-1574 max 610
+Quapaw <- Povos indígenas: 25 anos 1550-1574 max 100
+Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 25 anos 1550-1574 max 89952
+Quirguizes do Pamir Oriental <- Canato de Bukhara: 25 anos 1550-1574 max 28021
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato Cazaque: 25 anos 1550-1574 max 5448
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato de Bukhara: 25 anos 1550-1574 max 7385
+Reino Ahom (Assam) <- Império Mogol: 14 anos 1561-1574 max 223
+Reino Ahom (Assam) <- Império Suri: 4 anos 1550-1553 max 223
+Reino Ahom (Assam) <- fora: 7 anos 1554-1560 max 223
+Reino Itzá (Nojpetén) <- Capitania-Geral da Guatemala (Espanha): 25 anos 1550-1574 max 9503
+Reino Itzá (Nojpetén) <- Vice-Reino da Nova Espanha (Espanha): 25 anos 1550-1574 max 3089
+Reino Mosquito <- Capitania-Geral da Guatemala (Espanha): 25 anos 1550-1574 max 20038
+Reino Mosquito <- fora: 25 anos 1550-1574 max 58488
+Reino Pondo (Pondolândia) <- Povos coissãs: 25 anos 1550-1574 max 9636
+Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 1550-1574 max 6501
+Reino da Escócia <- Reino da Inglaterra: 25 anos 1550-1574 max 2390
+Reino da França <- Antiga Confederação Suíça: 25 anos 1550-1574 max 84
+Reino da França <- Ducado da Lorena: 25 anos 1550-1574 max 2844
+Reino da França <- Franco-Condado (Espanha): 19 anos 1556-1574 max 84
+Reino da França <- Franco-Condado (Habsburgo): 6 anos 1550-1555 max 84
+Reino da França <- Pale de Calais (Inglaterra): 1 anos 1555-1555 max 78
+Reino da França <- Países Baixos Espanhóis: 19 anos 1556-1574 max 1417
+Reino da França <- Países Baixos dos Habsburgo: 5 anos 1550-1554 max 1417
+Reino da França <- fora: 25 anos 1550-1574 max 4194
+Reino da Polônia <- Ducado da Curlândia e Semigália: 8 anos 1561-1568 max 342
+Reino da Polônia <- Ducado da Prússia (feudo polonês): 19 anos 1550-1568 max 1535
+Reino da Polônia <- Eleitorado de Brandemburgo: 19 anos 1550-1568 max 1956
+Reino da Polônia <- Grão-Ducado da Lituânia: 19 anos 1550-1568 max 13984
+Reino da Polônia <- Império Otomano: 8 anos 1561-1568 max 832
+Reino da Polônia <- Monarquia de Habsburgo: 19 anos 1550-1568 max 1204
+Reino da Polônia <- Principado da Moldávia: 11 anos 1550-1560 max 666
+Reino da Polônia <- fora: 9 anos 1560-1568 max 8660
+Reino de Ayutthaya (vassalo da Birmânia) <- Lan Na (vassalo da Birmânia): 10 anos 1564-1574 max 237
+Reino de Ayutthaya (vassalo da Birmânia) <- Reino de Lan Xang: 4 anos 1564-1573 max 118
+Reino de Ayutthaya (vassalo da Birmânia) <- fora: 10 anos 1564-1574 max 335440
+Reino de Cachar <- Império Mogol: 14 anos 1561-1574 max 112
+Reino de Cachar <- Império Suri: 4 anos 1550-1553 max 112
+Reino de Cachar <- Reino Ahom (Assam): 25 anos 1550-1574 max 9543
+Reino de Cachar <- Reino de Manipur: 25 anos 1550-1574 max 112
+Reino de Cachar <- fora: 7 anos 1554-1560 max 112
+Reino de Chipre (Veneza) <- fora: 1 anos 1570-1570 max 101
+Reino de Guge <- Império Mogol: 20 anos 1555-1574 max 105
+Reino de Guge <- Império Suri: 5 anos 1550-1554 max 105
+Reino de Guge <- Tibete (Rinpungpa): 15 anos 1550-1564 max 104902
+Reino de Guge <- fora: 25 anos 1550-1574 max 105435
+Reino de Imereti <- Principado da Mingrélia: 25 anos 1550-1574 max 2627
+Reino de Jaintia <- Império Mogol: 14 anos 1561-1574 max 4701
+Reino de Jaintia <- Império Suri: 4 anos 1550-1553 max 4590
+Reino de Jaintia <- fora: 7 anos 1554-1560 max 4701
+Reino de Ladakh (dinastia Namgyal) <- Império Mogol: 20 anos 1555-1574 max 14106
+Reino de Ladakh (dinastia Namgyal) <- Império Suri: 5 anos 1550-1554 max 14106
+Reino de Ladakh (dinastia Namgyal) <- Tibete (Rinpungpa): 15 anos 1550-1564 max 12864
+Reino de Ladakh (dinastia Namgyal) <- fora: 25 anos 1550-1574 max 19928
+Reino de Lan Na <- Estados Shan: 8 anos 1550-1557 max 116
+Reino de Lan Na <- Reino de Ayutthaya (Sião): 8 anos 1550-1557 max 3657
+Reino de Lan Na <- Reino de Lan Xang: 8 anos 1550-1557 max 14384
+Reino de Lan Na <- fora: 8 anos 1550-1557 max 351
+Reino de Lan Xang <- Lan Na (vassalo da Birmânia): 11 anos 1558-1573 max 116
+Reino de Lan Xang <- Reino de Ayutthaya (Sião): 15 anos 1550-1568 max 104382
+Reino de Lan Xang <- Reino de Lan Na: 8 anos 1550-1557 max 116
+Reino de Lan Xang <- fora: 19 anos 1550-1573 max 105671
+Reino de Lan Xang (vassalo da Birmânia) <- Dinastia Ming: 6 anos 1565-1574 max 230
+Reino de Lan Xang (vassalo da Birmânia) <- Lan Na (vassalo da Birmânia): 6 anos 1565-1574 max 233
+Reino de Lan Xang (vassalo da Birmânia) <- Reino do Camboja: 6 anos 1565-1574 max 120
+Reino de Lan Xang (vassalo da Birmânia) <- fora: 6 anos 1565-1574 max 327344
+Reino de Lombok (Mataram) <- fora: 25 anos 1550-1574 max 4166
+Reino de Madurai (naiaques) <- fora: 25 anos 1550-1574 max 88338
+Reino de Mewar (independente) <- fora: 5 anos 1570-1574 max 17687
+Reino de Mrauk-U (Arracão) <- Império Mogol: 20 anos 1555-1574 max 343
+Reino de Mrauk-U (Arracão) <- Império Suri: 5 anos 1550-1554 max 16275
+Reino de Mrauk-U (Arracão) <- fora: 25 anos 1550-1574 max 16979
+Reino de Toungoo (Birmânia) <- Estados Shan: 5 anos 1550-1554 max 460
+Reino de Toungoo (Birmânia) <- Império Mogol: 18 anos 1557-1574 max 113
+Reino de Toungoo (Birmânia) <- Reino de Ayutthaya (Sião): 15 anos 1550-1568 max 51480
+Reino de Toungoo (Birmânia) <- Tibete (Rinpungpa): 8 anos 1557-1564 max 111
+Reino de Toungoo (Birmânia) <- fora: 16 anos 1550-1574 max 130855
+Reino de Tripura <- Império Mogol: 20 anos 1555-1574 max 10662
+Reino de Tripura <- Império Suri: 5 anos 1550-1554 max 10662
+Reino do Camboja <- Reino de Ayutthaya (Sião): 15 anos 1550-1568 max 38200
+Reino do Camboja <- fora: 25 anos 1550-1574 max 39046
+Reinos de Bali (independentes) <- fora: 25 anos 1550-1574 max 5149
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 25 anos 1550-1574 max 68068
+Reinos de Kartli e Kakheti <- Atabegado de Samtskhe (Jaqeli): 5 anos 1550-1554 max 186
+Reinos de Kartli e Kakheti <- Pérsia: 5 anos 1550-1554 max 15063
+Reinos de Kartli e Kakheti <- Reino de Imereti: 5 anos 1550-1554 max 640
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Atabegado de Samtskhe (Jaqeli): 20 anos 1555-1574 max 186
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Pérsia: 20 anos 1555-1574 max 15063
+Reinos de Kartli e Kakheti (vassalos da Pérsia) <- Reino de Imereti: 20 anos 1555-1574 max 640
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- Império Mogol: 2 anos 1568-1569 max 2134
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 20 anos 1550-1569 max 249540
+Reinos rajputes (vassalos do Império Mogol) <- Império Mogol: 5 anos 1570-1574 max 6923
+Reinos rajputes (vassalos do Império Mogol) <- fora: 5 anos 1570-1574 max 246451
+República das Duas Nações <- Canato da Crimeia: 6 anos 1569-1574 max 1078
+República das Duas Nações <- Czarado da Rússia: 6 anos 1569-1574 max 10004
+República das Duas Nações <- Ducado da Curlândia e Semigália: 6 anos 1569-1574 max 1704
+República das Duas Nações <- Ducado da Prússia (feudo polonês): 6 anos 1569-1574 max 1535
+República das Duas Nações <- Eleitorado de Brandemburgo: 6 anos 1569-1574 max 1956
+República das Duas Nações <- Império Otomano: 6 anos 1569-1574 max 3568
+República das Duas Nações <- Monarquia de Habsburgo: 6 anos 1569-1574 max 1204
+República das Duas Nações <- fora: 6 anos 1569-1574 max 30193
+República das Três Ligas (Grisões) <- Antiga Confederação Suíça: 25 anos 1550-1574 max 5781
+República das Três Ligas (Grisões) <- Espanha: 25 anos 1550-1574 max 4107
+República das Três Ligas (Grisões) <- Monarquia de Habsburgo: 25 anos 1550-1574 max 169
+República das Três Ligas (Grisões) <- Príncipe-Bispado de Trento: 25 anos 1550-1574 max 85
+República de Dithmarschen <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 9 anos 1550-1558 max 146
+República de Dithmarschen <- fora: 9 anos 1550-1558 max 1089
+República de Gênova <- Ducado de Parma (Farnese): 6 anos 1550-1555 max 88
+República de Gênova <- Ducado de Saboia: 16 anos 1559-1574 max 264
+República de Gênova <- fora: 9 anos 1550-1558 max 264
+República de Veneza <- Espanha: 25 anos 1550-1574 max 7526
+República de Veneza <- Império Otomano: 25 anos 1550-1574 max 92
+República de Veneza <- Monarquia de Habsburgo: 25 anos 1550-1574 max 2093
+República de Veneza <- Príncipe-Bispado de Trento: 25 anos 1550-1574 max 172
+República do Valais <- Antiga Confederação Suíça: 25 anos 1550-1574 max 4461
+República do Valais <- Espanha: 25 anos 1550-1574 max 344
+Saboia (ocupação francesa) <- Reino da França: 9 anos 1550-1558 max 4811
+Saboia (ocupação francesa) <- fora: 9 anos 1550-1558 max 10129
+Senhores Bầu (Tuyên Quang) <- fora: 25 anos 1550-1574 max 16035
+Senhorio de Jever <- Condado de Oldemburgo: 25 anos 1550-1574 max 74
+Senhorio de Jever <- Eleitorado de Brandemburgo: 25 anos 1550-1574 max 147
+Senhorio de Jever <- fora: 25 anos 1550-1574 max 74
+Shoshones <- Utes: 25 anos 1550-1574 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Canato de Bukhara: 25 anos 1550-1574 max 24189
+Sich de Zaporíjia (autônoma) <- Canato da Crimeia: 23 anos 1552-1574 max 11956
+Sich de Zaporíjia (autônoma) <- Grão-Ducado da Lituânia: 17 anos 1552-1568 max 407
+Sich de Zaporíjia (autônoma) <- República das Duas Nações: 6 anos 1569-1574 max 407
+Sich de Zaporíjia (autônoma) <- fora: 23 anos 1552-1574 max 61588
+Siquim (chefias lepchas e bhutias) <- Império Suri: 4 anos 1550-1553 max 5494
+Siquim (chefias lepchas e bhutias) <- fora: 25 anos 1550-1574 max 6590
+Suazilândia <- Povos coissãs: 25 anos 1550-1574 max 16959
+Sultanato Funje <- Tuaregues: 25 anos 1550-1574 max 271338
+Sultanato Funje <- fora: 25 anos 1550-1574 max 526550
+Sultanato Saadiano (Marrocos) <- fora: 25 anos 1550-1574 max 25610
+Sultanato de Aceh <- fora: 25 anos 1550-1574 max 12142
+Sultanato de Banjar <- Brunei: 25 anos 1550-1574 max 248
+Sultanato de Banjar <- fora: 25 anos 1550-1574 max 355609
+Sultanato de Johor-Riau <- Kedah, Kelantan e Terengganu (tributários do Sião): 25 anos 1550-1574 max 494
+Sultanato de Johor-Riau <- Malaca (Portugal): 25 anos 1550-1574 max 248
+Sultanato de Johor-Riau <- fora: 25 anos 1550-1574 max 128383
+Sultanato de Palembang <- fora: 25 anos 1550-1574 max 95519
+Sultanato de Perak <- Kedah, Kelantan e Terengganu (tributários do Sião): 25 anos 1550-1574 max 247
+Sultanato de Perak <- Reino de Ayutthaya (Sião): 15 anos 1550-1568 max 123
+Sultanato de Perak <- fora: 25 anos 1550-1574 max 20252
+Sultanato de Sulu <- Filipinas (Espanha): 10 anos 1565-1574 max 1601
+Sultanato de Sulu <- fora: 15 anos 1550-1564 max 1601
+Sultanatos do Sul da Arábia <- fora: 25 anos 1550-1574 max 1195
+Suécia <- Czarado da Rússia: 25 anos 1550-1574 max 16501
+Suécia <- Dinamarca-Noruega: 25 anos 1550-1574 max 6352
+Suécia <- fora: 22 anos 1550-1574 max 41529
+Tasquente (xaibânidas) <- Canato Cazaque: 25 anos 1550-1574 max 7995
+Tasquente (xaibânidas) <- Canato de Bukhara: 25 anos 1550-1574 max 4487
+Tasquente (xaibânidas) <- fora: 25 anos 1550-1574 max 938
+Territórios Árticos Britânicos <- T'atsaot'ine: 25 anos 1550-1574 max 214461
+Thionville (ocupação francesa) <- fora: 1 anos 1558-1558 max 81
+Tibete (Rinpungpa) <- Kokonor (mongóis): 15 anos 1550-1564 max 36299
+Tibete (Rinpungpa) <- fora: 15 anos 1550-1564 max 29871
+Tibete (dinastia Tsangpa) <- Kokonor (mongóis): 10 anos 1565-1574 max 36610
+Tibete (dinastia Tsangpa) <- fora: 10 anos 1565-1574 max 910341
+Tihama (xarifes de Abu Arish) <- Império Otomano: 25 anos 1550-1574 max 14426
+Timor Português <- fora: 25 anos 1550-1574 max 32818
+Transbaikália (buriates e evenques) <- fora: 25 anos 1550-1574 max 1137
+Tribos da Tripolitânia e da Cirenaica <- Egito (eialete otomano): 1 anos 1550-1550 max 321
+Tribos da Tripolitânia e da Cirenaica <- Trípoli (Cavaleiros de São João): 1 anos 1550-1550 max 1627682
+Tribos da Tripolitânia e da Cirenaica <- Tuaregues: 1 anos 1550-1550 max 1843
+Tribos da Tripolitânia e da Cirenaica <- fora: 1 anos 1550-1550 max 1526
+Tribos jurchéns <- Dinastia Ming: 25 anos 1550-1574 max 15045
+Tribos jurchéns <- Reino de Joseon: 25 anos 1550-1574 max 1746
+Tribos mouras e árabes (Hodh e Azawad) <- Tuaregues: 25 anos 1550-1574 max 234289
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 25 anos 1550-1574 max 287769
+Tribos saarauis <- Sultanato Saadiano (Marrocos): 25 anos 1550-1574 max 192069
+Tribos saarauis <- Tuaregues: 25 anos 1550-1574 max 94004
+Tribos saarauis <- fora: 25 anos 1550-1574 max 265695
+Tribos turcomanas <- Canato Cazaque: 25 anos 1550-1574 max 74576
+Tribos turcomanas <- Canato de Bukhara: 25 anos 1550-1574 max 66581
+Tribos turcomanas <- Canato de Khiva: 25 anos 1550-1574 max 203784
+Tribos turcomanas <- Império Mogol: 3 anos 1555-1557 max 201
+Tribos turcomanas <- Pérsia: 25 anos 1550-1574 max 122072
+Tribos turcomanas <- fora: 25 anos 1550-1574 max 42345
+Tribos árabes <- Império Otomano: 25 anos 1550-1574 max 77330
+Tribos árabes <- Sultanatos do Sul da Arábia: 25 anos 1550-1574 max 588
+Tribos árabes <- Xerifado de Meca (Império Otomano): 25 anos 1550-1574 max 192140
+Tribos árabes <- fora: 25 anos 1550-1574 max 566805
+Tripolitânia otomana <- Egito (eialete otomano): 24 anos 1551-1574 max 321
+Tripolitânia otomana <- Tuaregues: 24 anos 1551-1574 max 1843
+Tripolitânia otomana <- fora: 24 anos 1551-1574 max 1423
+Tuaregues <- fora: 25 anos 1550-1574 max 1928853
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 25 anos 1550-1574 max 164498
+Ula (jurchéns) <- Tribos jurchéns: 25 anos 1550-1574 max 36445
+Varberg (ocupação sueca) <- Dinamarca-Noruega: 4 anos 1565-1568 max 471
+Vice-Reino da Nova Espanha (Espanha) <- fora: 25 anos 1550-1574 max 1066
+Vice-Reino do Peru (Espanha) <- Dyo'xaiya-o-Ivo'tsa (Okaina): 25 anos 1550-1574 max 33040
+Vice-Reino do Peru (Espanha) <- Esse ejja: 25 anos 1550-1574 max 8245
+Vice-Reino do Peru (Espanha) <- Inikana/Kukama Kukamiria/Kokama: 25 anos 1550-1574 max 40021
+Vice-Reino do Peru (Espanha) <- Karijona: 25 anos 1550-1574 max 4584
+Vice-Reino do Peru (Espanha) <- Kichwa del Río Napo: 25 anos 1550-1574 max 32936
+Vice-Reino do Peru (Espanha) <- Magüta (ticunas): 25 anos 1550-1574 max 7543
+Vice-Reino do Peru (Espanha) <- Miranha: 25 anos 1550-1574 max 11646
+Vice-Reino do Peru (Espanha) <- Muina Murui / Murui-Muinanɨ: 25 anos 1550-1574 max 19450
+Vice-Reino do Peru (Espanha) <- Pacahuara: 25 anos 1550-1574 max 7902
+Vice-Reino do Peru (Espanha) <- Povos indígenas: 25 anos 1550-1574 max 118427
+Vice-Reino do Peru (Espanha) <- Tanimuka: 25 anos 1550-1574 max 5576
+Vice-Reino do Peru (Espanha) <- fora: 25 anos 1550-1574 max 624943
+Wangkamana <- Andegerebenha: 25 anos 1550-1574 max 7542
+Wichita <- Caddo: 25 anos 1550-1574 max 103
+Xeicados da costa do Golfo Pérsico <- fora: 25 anos 1550-1574 max 456
+Xerifado de Meca (Império Otomano) <- Império Otomano: 25 anos 1550-1574 max 465
+Xerifado de Meca (Império Otomano) <- fora: 25 anos 1550-1574 max 355
+Xhosas e tembus (independentes) <- Povos coissãs: 25 anos 1550-1574 max 44004
+Yehe (jurchéns) <- Dinastia Ming: 25 anos 1550-1574 max 5443
+Yehe (jurchéns) <- Tribos jurchéns: 25 anos 1550-1574 max 16282
+Yehe (jurchéns) <- Yuan do Norte (mongóis do sul): 25 anos 1550-1574 max 1441
+Yuan do Norte (mongóis do sul) <- Dinastia Ming: 25 anos 1550-1574 max 265256
+Yuan do Norte (mongóis do sul) <- Kokonor (mongóis): 25 anos 1550-1574 max 97
+Yuan do Norte (mongóis do sul) <- Mongóis Khalkha: 25 anos 1550-1574 max 327
+Yuan do Norte (mongóis do sul) <- Tibete (Rinpungpa): 15 anos 1550-1564 max 100
+Yuan do Norte (mongóis do sul) <- Transbaikália (buriates e evenques): 25 anos 1550-1574 max 79
+Yuan do Norte (mongóis do sul) <- Tribos jurchéns: 25 anos 1550-1574 max 32354
+Yuan do Norte (mongóis do sul) <- fora: 25 anos 1550-1574 max 160216
+Yurí <- Povos indígenas: 25 anos 1550-1574 max 372
+Zanzibar e Pemba (reinos suaílis, tributários de Portugal) <- fora: 25 anos 1550-1574 max 123
+Áreas tribais pashtuns e Chitral <- Canato de Bukhara: 25 anos 1550-1574 max 99
+Áreas tribais pashtuns e Chitral <- Império Mogol: 20 anos 1555-1574 max 66727
+Áreas tribais pashtuns e Chitral <- Império Suri: 5 anos 1550-1554 max 65992
+Áreas tribais pashtuns e Chitral <- Pérsia: 17 anos 1558-1574 max 846
+Áreas tribais pashtuns e Chitral <- fora: 25 anos 1550-1574 max 19510
+Älvsborg (ocupação dinamarquesa) <- Suécia: 8 anos 1563-1570 max 926
+Índias Orientais Holandesas <- Brunei: 25 anos 1550-1574 max 619
+Índias Orientais Holandesas <- Sultanato de Aceh: 25 anos 1550-1574 max 371
+Índias Orientais Holandesas <- Timor Português: 19 anos 1556-1574 max 8790
+Índias Orientais Holandesas <- fora: 25 anos 1550-1574 max 808188
+Đại Việt (dinastia Lê, senhores Trịnh) <- Dinastia Ming: 25 anos 1550-1574 max 2069
+Đại Việt (dinastia Lê, senhores Trịnh) <- fora: 25 anos 1550-1574 max 185274

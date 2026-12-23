@@ -285,9 +285,10 @@ pers|IR|x|Lar@27.68,54.34;Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Leng
 anat|TR|km|Konya@37.87,32.48;Kayseri@38.73,35.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Silifke@36.38,33.93;Karaman@37.18,33.22;Mut@36.64,33.44
 anat|TR|ot|Sivas@39.75,37.02;Tokat@40.31,36.55;Suşehri@40.16,38.09;Yozgat@39.82,34.8;Samsun;Çankırı@40.60,33.62;Çorum;Amasya;Ankara;Safranbolu;Ordu;Akşehir;Antalya;Isparta
 anat|TR|tz|Trabzon@41.0,39.72;Giresun@40.92,38.39;Rize@41.02,40.52
-anat|TR|aq|Şebinkarahisar@40.29,38.42;Diyarbakır@37.91,40.24;Siirt@37.93,41.94;Hasankeyf@37.71,41.41;Bingöl@38.88,40.5;Mardin@37.31,40.74;Cizre@37.33,42.19;Tunceli@39.11,39.55;Şırnak@37.52,42.46;Urfa@37.16,38.8;Viranşehir@37.23,39.76;Siverek@37.75,39.32
+anat|TR|aq|Şebinkarahisar@40.29,38.42;Diyarbakır@37.91,40.24;Bingöl@38.88,40.5;Mardin@37.31,40.74;Cizre@37.33,42.19;Tunceli@39.11,39.55;Şırnak@37.52,42.46;Urfa@37.16,38.8;Viranşehir@37.23,39.76;Siverek@37.75,39.32
 anat|TR|x|Gümüşhane@40.46,39.48
 anat|TR|qq|Erzincan@39.75,39.49;Kemah@39.6,39.03;Bayburt@40.26,40.22;Erzurum@39.9,41.27;Tercan@39.78,40.39;İspir@40.48,41.0;Van@38.5,43.38;Erciş@39.03,43.36;Hakkari@37.57,43.74;Başkale@38.05,44.02;Kars@40.6,43.1;Ağrı@39.72,43.05;Iğdır@39.92,44.04;Horasan@40.04,42.17;Bitlis@38.4,42.11;Muş@38.73,41.49
+anat|TR|ayb|Siirt@37.93,41.94;Hasankeyf@37.71,41.41
 anat|TR|dk|Harput@38.7,39.25;Maraş@37.58,36.93;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91
 anat|TR|rm|Adana@37.0,35.32;Tarsus@36.92,34.89;Mersin@36.8,34.63;Kozan@37.45,35.81;Kadirli@37.37,36.1;Pozantı@37.43,34.87
 anat|TR|mm|Gaziantep@37.07,37.38;Kilis@36.72,37.12;Antakya@36.2,36.16;Malatya@38.35,38.31;Birecik@37.03,37.98;Darende@38.55,37.49;Divriği@39.37,38.12;Adıyaman@37.76,38.28;İskenderun@36.59,36.17;Kahta@37.78,38.62

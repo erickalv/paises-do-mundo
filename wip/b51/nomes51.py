@@ -61,6 +61,7 @@ MAL_='Malta (Ordem de São João)'; corta('1525-1529','MLT',None,ESPA); corta('1
 corta('1525-1535','FRA',box(4,44.9,7.4,46.6),DSA,[SOF,SOVI]); corta('1525-1535','ITA',None,DSA,['Piemonte (ocupação francesa)'])
 VAUD=lado(NE['CHE'].intersection(box(6.0,46.15,7.3,46.95)),pt('v','6.63 46.52;6.23 46.38;6.5 46.51;6.64 46.78;6.52 46.72;6.85 46.67;6.37 46.6;6.3 46.45;6.75 46.6;6.92 46.46;6.84 46.46;6.93 46.82;6.42 46.68;6.99 46.7;6.78 46.76')+pt('o','6.14 46.2;7.0 46.32;6.95 46.25;7.08 46.62;7.16 46.8;7.08 46.92;6.64 46.85;6.57 46.9;6.93 46.99;7.13 46.47;7.1 46.93;6.65 46.63;6.12 46.23;7.29 46.48')[:],'v'); corta('1525-1535','CHE',km('Vaud',VAUD),DSA,[SOVI])
 corta('1525-1535','CHE',box(6.55,46.47,6.82,46.6),'Principado-Bispado de Lausanne',[DSA])
+corta('1525-1528','ITA',bola(8.2,44.92,.19),'Condado de Asti (Casa de Orléans)',[DSA,'Piemonte (ocupação francesa)',ESPA,'Ducado de Milão (Sforza)'])   # dote de Valentina Visconti (1389); da Saboia desde 1531
 corta('1525-1533','CHE',None,'Principado-Bispado de Genebra',['República de Genebra'])
 # --- França: Boulogne inglesa de setembro de 1544 a abril de 1550; a Bretanha unida em 1532 já era do rei
 corta('1544-1549','FRA',NE['FRA'].intersection(bola(1.61,50.72,.1)),'Boulogne (Inglaterra)',[RFE]); corta('1548','GBR',bola(-2.78,55.96,.09),'Haddington (guarnição inglesa)',['Reino da Escócia'])

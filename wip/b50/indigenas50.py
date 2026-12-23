@@ -29,7 +29,7 @@ def postos(reg,y,cresce=0,teto=0):
 GN=('Povos indígenas do interior','Luisiana','Nova Fran','Terra de Rupert','Estados Unidos','Vice-Reino da Nova Esp','Alta Luisiana','Acádia','Província de Quebec','Canadá (ocup','Alto Canadá','Baixo Canadá','Alto e Baixo','Província do Canadá','Territórios Árticos','México','República do México','Primeiro Império Mexicano','Deseret','Nova Escócia','Canadá','Território do Noroeste (postos','Território do Noroeste (lic','Colúmbia (postos')
 GS=('Estado do Maranhão','Estado do Brasil','Estado do Grão','Vice-Reino do Brasil')
 GA=('Nova Gales do Sul','Austrália','Victoria','Vitória (','Queensland','Terra de Van Diemen','Tasmânia')
-SL=faixa([(-73.9,45.35),(-72.6,46.3),(-71.2,46.8),(-69.7,47.8),(-68.6,49.4)],45)           # vale do São Lourenço: senhorias, de Montreal a Rimouski
+SL=faixa([(-73.9,45.35),(-72.6,46.3),(-71.2,46.8),(-69.7,47.8),(-68.6,48.4)],45)           # vale do São Lourenço: senhorias, de Montreal a Rimouski
 SLO=faixa([(-74.7,45.0),(-76.5,44.2),(-77.6,44.0)],40).union(faixa([(-79.1,43.2),(-79.9,43.2)],30))   # legalistas de 1784: Cornwall a Quinte, e Niágara
 ILL=faixa([(-90.2,38.75),(-90.05,37.95),(-89.6,37.35)],45)                                   # País dos Ilinois: St. Louis, Ste. Genevieve, Kaskaskia, Cape Girardeau
 def natNA(y,A,u,L,X,Y,G):
@@ -47,7 +47,7 @@ def natNA(y,A,u,L,X,Y,G):
     n0=np.where(gen&baia,'Crees',np.where(gen,'Ojíbuas e odawas',n0))
     n0=np.where((n0=='Ojíbuas')&(X<-95.2),'Assiniboines',n0); n0=np.where((X<-80)&(n0=="T'atsaot'ine")&ilha,'',n0)
     vazio=(n0=='')&(a60=='')&~ilha&(X<-80)   # onde o mapa do app não tinha nome antes da carta de 1670
-    n0=np.where(rup&~ilha&(Y>=65.3)&(X>-116)&(X<-80)&(y<=1869),'Inuítes',n0); n0=np.where(vazio&(Y>=49.9)&(Y<53.5)&(X>-116)&(X<-104)&(y<=1773),'Pés-Pretos',n0)
+    n0=np.where(rup&~ilha&(Y>=65.3)&(X>-116)&(X<-80)&(y<=1869),'Inuítes',n0); n0=np.where(vazio&(Y>=48.9)&(Y<53.5)&(X>-116)&(X<-104)&(y<=1773),'Pés-Pretos',n0)
     n0=np.where(ilha&(y<=1879)&(Y<74.3),'Inuítes',n0)
     n0=np.where(ilha&(Y>=74.3)&(y<=1879),'-',n0)     # arquipélago ao norte do canal de Parry: sem habitantes
     if y>=1870: n0=np.where(ilha,n0,'')

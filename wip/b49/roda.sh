@@ -1,5 +1,5 @@
 #!/bin/bash
-# Refaz o bloco 1660-1682 do zero. Rode na pasta de trabalho (ver README.md). Uns 30 min, 4 processos.
+# Refaz o bloco 1575-1599 do zero. Rode na pasta de trabalho (ver README.md). Uns 30 min, 4 processos.
 set -e; cd "$(dirname "$0")"
 python3 lista.py; python3 clio.py          # OpenHistoricalMap e Cliopatria do período
 python3 bruto.py                           # divide cada país de hoje pelas fronteiras de cada ano
