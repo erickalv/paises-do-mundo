@@ -1,0 +1,63 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Arcebispado de Magdeburgo (administrador saxão)|1650|1659|Augusto da Saxônia-Weissenfels|Administrador|Augustus, Duke of Saxe-Weissenfels
+Cao Bằng (dinastia Mạc)|1650|1659|Mạc Kính Vũ|Imperador|Mạc Kính Vũ
+Cochinchina (senhores Nguyễn)|1650|1659|Nguyễn Phúc Tần|Senhor|Nguyễn Phúc Tần
+Condado de Hanau|1650|1659|Frederico Casimiro|Conde|Friedrich Casimir, Count of Hanau-Lichtenberg
+Condado de Lingen (Casa de Orange)|1650|1659|Guilherme III de Orange|Conde|County of Lingen
+Condado de Moers (Casa de Orange)|1650|1659|Guilherme III de Orange|Conde|County of Moers
+Ducado da Prússia (Brandemburgo)|1656|1656|Frederico Guilherme de Brandemburgo|Duque|Frederick William, Elector of Brandenburg
+Ducado da Prússia (Brandemburgo, feudo polonês)|1650|1655|Frederico Guilherme de Brandemburgo|Duque|Frederick William, Elector of Brandenburg
+Ducado de Berg (Palatinado)|1653|1659|Filipe Guilherme|Duque|Philip William, Elector Palatine
+Ducado de Guastalla|1650|1659|Ferrante III Gonzaga|Duque|Ferrante III Gonzaga, Duke of Guastalla
+Ducado de Holstein-Gottorp|1650|1658|Frederico III|Duque|Frederick III, Duke of Holstein-Gottorp
+Ducado de Holstein-Gottorp|1659|1659|Cristiano Alberto|Duque|Christian Albert, Duke of Holstein-Gottorp
+Ducado de Jülich (Palatinado)|1653|1659|Filipe Guilherme|Duque|Philip William, Elector Palatine
+Ducado de Massa e Carrara|1650|1659|Carlos I Cybo-Malaspina|Príncipe|Carlo I Cybo-Malaspina
+Ducado de Mecklemburgo-Güstrow|1650|1659|Gustavo Adolfo|Duque|Gustav Adolph, Duke of Mecklenburg-Güstrow
+Ducado de Saxe-Altemburgo|1650|1659|Frederico Guilherme II|Duque|Frederick William II, Duke of Saxe-Altenburg
+Ducado de Saxe-Gota|1650|1659|Ernesto I, o Piedoso|Duque|Ernest I, Duke of Saxe-Gotha
+Ducado de Saxe-Lauenburgo|1656|1659|Júlio Henrique|Duque|Julius Henry, Duke of Saxe-Lauenburg
+Ducado de Saxe-Weimar|1650|1659|Guilherme|Duque|William, Duke of Saxe-Weimar
+Ducado do Palatinado-Neuburgo|1653|1659|Filipe Guilherme|Duque|Philip William, Elector Palatine
+Ducado do Palatinado-Sulzbach|1650|1659|Cristiano Augusto|Duque|Christian Augustus, Count Palatine of Sulzbach
+Ducado do Palatinado-Zweibrücken|1650|1659|Frederico|Duque|Frederick, Count Palatine of Zweibrücken
+Eleitorado de Colônia|1650|1659|Maximiliano Henrique da Baviera|Arcebispo-eleitor|Maximilian Henry of Bavaria
+Eleitorado de Mogúncia|1650|1659|João Filipe de Schönborn|Arcebispo-eleitor|Johann Philipp von Schönborn
+Eleitorado do Palatinado|1650|1659|Carlos I Luís|Eleitor|Charles I Louis, Elector Palatine
+Hetmanato Cossaco (sob suserania polonesa)|1658|1658|Ivan Vyhovsky|Hetman|Ivan Vyhovsky
+Hetmanato Cossaco (sob suserania russa)|1654|1656|Bohdan Khmelnytsky|Hetman|Bohdan Khmelnytsky
+Hetmanato Cossaco (sob suserania russa)|1657|1657|Ivan Vyhovsky|Hetman|Ivan Vyhovsky
+Hetmanato Cossaco (sob suserania russa)|1659|1659|Yuri Khmelnytsky|Hetman|Yurii Khmelnytsky
+Hetmanato Cossaco|1650|1653|Bohdan Khmelnytsky|Hetman|Bohdan Khmelnytsky
+Margraviato de Baden-Baden|1650|1659|Guilherme|Margrave|William, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1659|1659|Frederico VI|Margrave|Frederick VI, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1650|1659|Alberto II|Margrave|Albert II, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1655|1659|Cristiano Ernesto|Margrave|Christian Ernst, Margrave of Brandenburg-Bayreuth
+Marrocos (dinastia saadiana)|1650|1654|Muhammad al-Shaykh al-Saghir|Sultão|Mohammed esh-Sheikh es-Seghir
+Marrocos (dinastia saadiana)|1655|1658|Ahmad al-Abbas|Sultão|Ahmad al-Abbas
+Novos Países Baixos (Holanda)|1650|1659|Peter Stuyvesant|Diretor-geral|Peter Stuyvesant
+Ordem Teutônica|1650|1659|Leopoldo Guilherme da Áustria|Grão-mestre|Archduke Leopold Wilhelm of Austria
+Principado de Anhalt-Bernburg|1656|1659|Vítor Amadeu|Príncipe|Victor Amadeus, Prince of Anhalt-Bernburg
+Principado de Anhalt-Köthen|1650|1659|Guilherme Luís|Príncipe|William Louis, Prince of Anhalt-Köthen
+Principado de Calenberg (Hanôver)|1650|1659|Jorge Guilherme|Duque|George William, Duke of Brunswick-Lüneburg
+Principado de Hohenzollern-Sigmaringen|1650|1659|Meinrado I|Príncipe|Meinrad I, Prince of Hohenzollern-Sigmaringen
+Principado de Luneburgo (Celle)|1650|1659|Cristiano Luís|Duque|Christian Louis, Duke of Brunswick-Lüneburg
+Principado de Montbéliard|1650|1659|Leopoldo Frederico|Príncipe|Leopold Frederick, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel|1650|1659|Henrique II de Orléans-Longueville|Príncipe|Henri II d'Orléans, Duke of Longueville
+Principado de Schwarzburg-Sondershausen|1650|1659|Antônio Günther I|Conde|Anton Günther I, Count of Schwarzburg-Sondershausen
+Principado-Bispado de Bamberg|1650|1652|Melchior Otto Voit de Salzburg|Príncipe-bispo|Melchior Otto Voit von Salzburg
+Principado-Bispado de Bamberg|1653|1659|Filipe Valentim Voit de Rieneck|Príncipe-bispo|Philipp Valentin Voit von Rieneck
+Principado-Bispado de Estrasburgo|1650|1659|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Münster|1650|1659|Cristóvão Bernardo de Galen|Príncipe-bispo|Christoph Bernhard von Galen
+Principado-Bispado de Passau|1650|1659|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Würzburg|1650|1659|João Filipe de Schönborn|Príncipe-bispo|Johann Philipp von Schönborn
+Reino Maratha|1650|1659|Shivaji|Chefe (rei desde junho de 1674)|Shivaji
+Reino da Escócia|1650|1651|Carlos II|Rei|Charles II of England
+Reino de Thanjavur (naiaques)|1650|1659|Vijayaraghava Nayak|Rei|Vijaya Raghava Nayak
+Reino de Tungning (Taiwan)|1650|1659|Zheng Chenggong (Koxinga)|Chefe|Koxinga
+Sultanato de Mataram|1650|1659|Amangkurat I|Susuhunan|Amangkurat I
+Tafilete (alauitas)|1650|1659|Muhammad ibn Sharif|Sultão|Muhammad ibn Sharif
+Vijayanagara (Sriranga III, Vellore)|1650|1653|Sriranga III|Rei|Sriranga III
+Zhoushan (príncipe de Lu, Ming do Sul)|1650|1650|Zhu Yihai|Príncipe de Lu (regente)|Zhu Yihai
+Đại Việt (dinastia Lê, senhores Trịnh)|1650|1656|Trịnh Tráng|Senhor (governante de fato)|Trịnh Tráng
+Đại Việt (dinastia Lê, senhores Trịnh)|1657|1659|Trịnh Tạc|Senhor (governante de fato)|Trịnh Tạc
