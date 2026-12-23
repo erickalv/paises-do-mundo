@@ -1,0 +1,196 @@
+cidades53: 2160 de 2339
+DIFERE Palermo 1475 esperado Coroa de Ara | veio Reino de Nápoles (dinastia de Aragão)
+DIFERE Palermo 1479 esperado Espanha | veio Reino de Nápoles (dinastia de Aragão)
+DIFERE Málaga 1487 esperado Espanha | veio Emirado de Granada
+DIFERE Melilla 1497 esperado Espanha | veio Reino Oatácida de Fez
+DIFERE Nicósia 1475 esperado Reino do Chi | veio Reino de Chipre (Veneza)
+DIFERE Nicósia 1488 esperado Reino do Chi | veio Reino de Chipre (Veneza)
+DIFERE Nicósia 1489 esperado República de Ven | veio *Reino de Chipre (Veneza)
+DIFERE Caffa 1475 esperado Império Oto | veio Canato da Crimeia
+DIFERE Caffa 1499 esperado Império Oto | veio Canato da Crimeia
+DIFERE Tabriz 1475 esperado Aq | veio Confederação Aq Qoyunlu
+DIFERE Tabriz 1499 esperado Aq | veio Confederação Aq Qoyunlu
+DIFERE Herat 1475 esperado Herat | veio Sultanato Timúrida de Herat
+DIFERE Herat 1499 esperado Herat | veio Sultanato Timúrida de Herat
+DIFERE Champaner 1484 esperado Sultanato do Guz | veio Sultanato de Guzerate
+DIFERE Pequim 1475 esperado China | veio Dinastia Ming
+DIFERE Pequim 1499 esperado China | veio Dinastia Ming
+DIFERE Ceuta 1475 esperado Reino de Por | veio Ceuta (Portugal)
+DIFERE Ceuta 1499 esperado Reino de Por | veio Ceuta (Portugal)
+DIFERE Brindisi 1475 esperado República de Ven | veio Reino de Nápoles (dinastia de Aragão)
+DIFERE Brindisi 1487 esperado República de Ven | veio Reino de Nápoles (dinastia de Aragão)
+DIFERE Kandahar 1475 esperado Cabul e Kan | veio Sultanato Timúrida de Herat
+DIFERE Kandahar 1487 esperado Cabul e Kan | veio Sultanato Timúrida de Herat
+DIFERE Bukhara 1475 esperado Xaibânidas | veio Samarcanda (timúridas)
+DIFERE Bukhara 1487 esperado Xaibânidas | veio Samarcanda (timúridas)
+DIFERE Bukhara 1499 esperado Xaibânidas | veio Samarcanda (timúridas)
+DIFERE Tasquente 1475 esperado Tasquente | veio Fergana (timúridas)
+DIFERE Hami 1475 esperado Hami | veio Mogulistão (Yunus Khan)
+DIFERE Goa 1475 esperado Sultanato de Bij | veio Sultanato Bahmânida
+DIFERE Goa 1487 esperado Sultanato de Bij | veio Sultanato Bahmânida
+DIFERE Patna 1475 esperado Sultanato de Dél | veio Sultanato de Jaunpur (Sharqi)
+DIFERE Patna 1487 esperado Sultanato de Dél | veio Sultanato de Jaunpur (Sharqi)
+DIFERE Guwahati 1475 esperado Chefias Baro | veio Reino de Kamata (Khen)
+DIFERE Guwahati 1487 esperado Chefias Baro | veio Reino de Kamata (Khen)
+DIFERE Guwahati 1499 esperado Chefias Baro | veio Sultanato de Bengala (dinastia Hussain Shahi)
+DIFERE Kharkiv 1475 esperado Campos Selvagens (estepe) | veio Grão-Ducado da Lituânia
+DIFERE Kharkiv 1487 esperado Campos Selvagens (estepe) | veio Grão-Ducado da Lituânia
+DIFERE Kharkiv 1499 esperado Campos Selvagens (estepe) | veio Grão-Ducado da Lituânia
+DIFERE Mortara 1475 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Mortara 1487 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Alessandria 1475 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Alessandria 1487 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Novara 1475 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Novara 1487 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Vigevano 1475 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Vigevano 1487 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Tashkent 1475 esperado Tasquente (cã Mahmud, mogóis) | veio Fergana (timúridas)
+DIFERE Cooch_Behar 1475 esperado Chefias Baro-Bhuyan (Kamrup) | veio Reino de Kamata (Khen)
+DIFERE Cooch_Behar 1487 esperado Chefias Baro-Bhuyan (Kamrup) | veio Reino de Kamata (Khen)
+DIFERE Cooch_Behar 1499 esperado Chefias Baro-Bhuyan (Kamrup) | veio Sultanato de Bengala (dinastia Hussain Shahi)
+DIFERE Sondrio 1475 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Sondrio 1487 esperado Ducado de Milão (sob a França) | veio Ducado de Milão (Sforza)
+DIFERE Hyderabad 1475 esperado Sultanato Bahmânida (nominal) | veio Sultanato Bahmânida
+DIFERE Hyderabad 1487 esperado Sultanato Bahmânida (nominal) | veio Sultanato Bahmânida
+DIFERE Hyderabad_Decão 1475 esperado Sultanato Bahmânida (nominal) | veio Sultanato Bahmânida
+DIFERE Hyderabad_Decão 1487 esperado Sultanato Bahmânida (nominal) | veio Sultanato Bahmânida
+DIFERE Kiel 1475 esperado Schleswig e Holstein (parte de Frederico | veio Ducado de Holstein (Dinamarca)
+DIFERE Kiel 1487 esperado Schleswig e Holstein (parte de Frederico | veio Ducado de Holstein (Dinamarca)
+DIFERE Bari 1475 esperado Reino de Nápoles (Frederico de Aragão) | veio Reino de Nápoles (dinastia de Aragão)
+DIFERE Bari 1487 esperado Reino de Nápoles (Frederico de Aragão) | veio Reino de Nápoles (dinastia de Aragão)
+DIFERE Corte 1475 esperado Gênova (domínio francês) | veio Gênova (sob o duque de Milão)
+DIFERE Corte 1487 esperado Gênova (domínio francês) | veio República de Gênova
+DIFERE Bucara 1475 esperado Xaibânidas (Muhammad Shaybani) | veio Samarcanda (timúridas)
+DIFERE Bucara 1487 esperado Xaibânidas (Muhammad Shaybani) | veio Samarcanda (timúridas)
+DIFERE Bucara 1499 esperado Xaibânidas (Muhammad Shaybani) | veio Samarcanda (timúridas)
+DIFERE La_Valletta 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Yverdon 1475 esperado Ducado de Sab | veio Vaud (ocupação suíça)
+DIFERE Weimar 1475 esperado Eleitorado da Saxônia (ramo | veio Landgraviato da Turíngia (Guilherme III)
+DIFERE Dhaka 1475 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (dinastia Ilyas Shahi)
+DIFERE Dhaka 1487 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (sultões habshis)
+DIFERE Dhaka_Gaur 1475 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (dinastia Ilyas Shahi)
+DIFERE Dhaka_Gaur 1487 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (sultões habshis)
+DIFERE Daca 1475 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (dinastia Ilyas Shahi)
+DIFERE Daca 1487 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (sultões habshis)
+DIFERE Hooghly 1475 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (dinastia Ilyas Shahi)
+DIFERE Hooghly 1487 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (sultões habshis)
+DIFERE Prome 1475 esperado Reino de Prome | veio Reino de Ava
+DIFERE Murshidabad 1475 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (dinastia Ilyas Shahi)
+DIFERE Murshidabad 1487 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (sultões habshis)
+DIFERE Midnapore 1475 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (dinastia Ilyas Shahi)
+DIFERE Midnapore 1487 esperado Sultanato de Bengala (dinastia Hussain S | veio Sultanato de Bengala (sultões habshis)
+DIFERE Altenburg 1475 esperado Eleitorado da Saxônia (ramo ernestino) | veio Landgraviato da Turíngia (Guilherme III)
+DIFERE Venlo 1475 esperado Ducado de Gueldres | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Venlo 1487 esperado Ducado de Gueldres | veio Países Baixos dos Habsburgo
+DIFERE Gota 1475 esperado Eleitorado da Saxônia (ramo ernestino) | veio Landgraviato da Turíngia (Guilherme III)
+DIFERE Farrukhabad 1475 esperado Sultanato de Délhi (dinastia Lodi) | veio Sultanato de Jaunpur (Sharqi)
+DIFERE Lucknow 1475 esperado Sultanato de Délhi (dinastia Lodi) | veio Sultanato de Jaunpur (Sharqi)
+DIFERE Benares 1475 esperado Sultanato de Délhi (dinastia Lodi) | veio Sultanato de Jaunpur (Sharqi)
+DIFERE Varanasi 1475 esperado Sultanato de Délhi (dinastia Lodi) | veio Sultanato de Jaunpur (Sharqi)
+DIFERE Dorogobuzh 1475 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Dorogobuzh 1487 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Dorogobuzh 1499 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Starodub 1475 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Starodub 1487 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Starodub 1499 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Baturyn 1475 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Baturyn 1487 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Baturyn 1499 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Hlukhiv 1475 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Hlukhiv 1487 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE Hlukhiv 1499 esperado Grão-Principado de Moscou | veio Grão-Ducado da Lituânia
+DIFERE São_Petersburgo 1475 esperado Grão-Principado de Moscou | veio República de Novgorod
+DIFERE Bautzen 1475 esperado Reino da Boêmia (Jagelões) | veio Morávia, Silésia e Lusácia (Matias Corvino)
+DIFERE Bautzen 1487 esperado Reino da Boêmia (Jagelões) | veio Morávia, Silésia e Lusácia (Matias Corvino)
+DIFERE Freiburg 1475 esperado Terras dos Habsburgo (Áustria) | veio Tirol e Áustria Anterior (Sigismundo)
+DIFERE Freiburg 1487 esperado Terras dos Habsburgo (Áustria) | veio Tirol e Áustria Anterior (Sigismundo)
+DIFERE Merano 1475 esperado Terras dos Habsburgo (Áustria) | veio Tirol e Áustria Anterior (Sigismundo)
+DIFERE Merano 1487 esperado Terras dos Habsburgo (Áustria) | veio Tirol e Áustria Anterior (Sigismundo)
+DIFERE Demak 1475 esperado Sultanato de Dem | veio Majapahit (Daha)
+DIFERE Antuérpia 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Cambrai 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Lille 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Breda_NL 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Amsterdã 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Semarang 1475 esperado Sultanato de Demak | veio Majapahit (Daha)
+DIFERE Bergen_op_Zoom 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Yogyakarta 1475 esperado Sultanato de Demak | veio Majapahit (Daha)
+DIFERE Bois-le-Duc 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Montmédy 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Ypres 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Luxemburgo 1475 esperado Países Baixos dos Habsburgo | veio Estado Borgonhês (Carlos, o Temerário)
+DIFERE Odawara 1475 esperado Clã Hōjō | veio Outros domínios do Japão (período Sengoku)
+DIFERE Odawara 1487 esperado Clã Hōjō | veio Outros domínios do Japão (período Sengoku)
+DIFERE Ahmadnagar 1475 esperado Sultanato de Ahmadnagar | veio Sultanato Bahmânida
+DIFERE Ahmadnagar 1487 esperado Sultanato de Ahmadnagar | veio Sultanato Bahmânida
+DIFERE Kuwait 1475 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1487 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1499 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Port_of_Spain 1475 esperado Trinidad (povos indígenas | veio *Povos indígenas
+DIFERE Port_of_Spain 1487 esperado Trinidad (povos indígenas | veio *Povos indígenas
+DIFERE Barcelona 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Daulatabad 1475 esperado Sultanato de Ahm | veio Sultanato Bahmânida
+DIFERE Daulatabad 1487 esperado Sultanato de Ahm | veio Sultanato Bahmânida
+DIFERE Cirebon 1475 esperado Sultanato de Cir | veio Reino da Sunda (Pajajaran)
+DIFERE Port-de-Paix 1475 esperado Santo Domingo (Espanha) | veio *Hispaniola (cacicados taínos)
+DIFERE Port-de-Paix 1487 esperado Santo Domingo (Espanha) | veio *Hispaniola (cacicados taínos)
+DIFERE Cap-Haïtien 1475 esperado Santo Domingo (Espanha) | veio *Hispaniola (cacicados taínos)
+DIFERE Cap-Haïtien 1487 esperado Santo Domingo (Espanha) | veio *Hispaniola (cacicados taínos)
+DIFERE Porto_Príncipe 1475 esperado Santo Domingo (Espanha) | veio *Hispaniola (cacicados taínos)
+DIFERE Porto_Príncipe 1487 esperado Santo Domingo (Espanha) | veio *Hispaniola (cacicados taínos)
+DIFERE Pune 1475 esperado Sultanato de Ahm | veio Sultanato Bahmânida
+DIFERE Pune 1487 esperado Sultanato de Ahm | veio Sultanato Bahmânida
+DIFERE Nashik 1475 esperado Sultanato de Ahm | veio Sultanato Bahmânida
+DIFERE Nashik 1487 esperado Sultanato de Ahm | veio Sultanato Bahmânida
+DIFERE Raigad 1475 esperado Sultanato de Ahmadnaga | veio Sultanato Bahmânida
+DIFERE Raigad 1487 esperado Sultanato de Ahmadnaga | veio Sultanato Bahmânida
+DIFERE Porto_Longone 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Golmud 1475 esperado Kokonor (mongóis) | veio Kokonor (tibetanos e mongóis locais)
+DIFERE Golmud 1487 esperado Kokonor (mongóis) | veio Kokonor (tibetanos e mongóis locais)
+DIFERE Golmud 1499 esperado Kokonor (mongóis) | veio Kokonor (tibetanos e mongóis locais)
+DIFERE Lefkada 1475 esperado Império Oto | veio Condado Palatino de Cefalônia e Zacinto (Tocco)
+DIFERE Urga 1475 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Urga 1487 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Urga 1499 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Madri 1475 esperado Espanha | veio Coroa de Castela
+DIFERE Lêucade 1475 esperado Império Oto | veio Condado Palatino de Cefalônia e Zacinto (Tocco)
+DIFERE Cagliari 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Mahón 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Sassari 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Orbetello 1475 esperado Espanha | veio Coroa de Aragão
+DIFERE Imotski 1475 esperado Império Oto | veio Reino da Hungria
+DIFERE Imotski 1487 esperado Império Oto | veio Reino da Hungria
+DIFERE San_Sebastián 1475 esperado Reino da Esp/Espanha | veio Coroa de Castela
+DIFERE Sambalpur 1475 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1487 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1499 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1475 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1487 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1499 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Nsawam 1475 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1487 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1499 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nagpur 1475 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1487 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1499 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Katmandu 1475 esperado Reinos Malla | veio Reino Malla (Yaksha Malla)
+DIFERE Kherson 1475 esperado Canato da Cri/Sich/Império Oto | veio Campos Selvagens (estepe)
+DIFERE Kherson 1487 esperado Canato da Cri/Sich/Império Oto | veio Campos Selvagens (estepe)
+DIFERE Santo_Domingo 1475 esperado Santo Domingo (E | veio *Hispaniola (cacicados taínos)
+DIFERE Santo_Domingo 1487 esperado Santo Domingo (E | veio *Hispaniola (cacicados taínos)
+cidades_arq: 169 de 169
+cidades43: 1619 de 1619
+cidades42: 1625 de 1625
+cidades41: 1384 de 1384
+cidades40: 1282 de 1282
+cidades39: 1139 de 1139
+cidades38: 1074 de 1074
+cidades37: 816 de 816
+cidades36: 988 de 988
+cidades35: 724 de 724
+cidades34: 645 de 645
+cidades33: 605 de 605
+cidades32: 733 de 733
+cidades31: 749 de 750
+DIFERE Menton 1940 esperado França (ocupação italiana | veio Reino da Itália
+cidades: 462 de 462

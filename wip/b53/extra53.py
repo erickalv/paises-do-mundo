@@ -1,4 +1,4 @@
-REMENDA_ATE=1812
+REMENDA_ATE=1917
 def crenca(n,ult,r):
     """até o ano ult a religião do território n (nome atual) é r"""
     v=E[de31[n]]; d={y:q[2] for q in v.get('r') or [] for y in range(q[0],q[1]+1)}
@@ -20,5 +20,6 @@ for _n,_u,_v,_t,_r in (('Sultanato dos Majeerteen',1499,'Clãs majerteens','Clã
     ('Bahamas',1512,'Bahamas (lucaios)','Povos indígenas','Religiões tradicionais')):
     antes(_n,_u,_v,_t)
     if _r: crenca(_n,_u,_r)
+B[:]=[f for f in B if not (f['e']=='c-reino-de-chipre-veneza' and f['y1']<=1488)]   # bases britânicas de hoje: seguiam o reino de Chipre
 for _v in E.values():   # os Bani Khalid só dominam o leste da Arábia a partir de 1669
     if _v['nomes'][0][2]=='Costa do Cuaite (tribo Bani Khalid)': _v['nomes'][0][2]='Costa do Cuaite (tribos árabes)'

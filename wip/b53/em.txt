@@ -11,9 +11,9 @@ engole (19.23, 42.85) [('c-principe-bispado-de-montenegro', 'c-imperio-otomano')
 sem forma de Estado []
 fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca de Stavelot-Malmedy', 'Abadia de São Brás', 'Afares (Aussa e outros sultanatos)', 'Ah Canul (província maia)', 'Ah Kin Chel (província maia)', 'Alcácer-Ceguer (Portugal)', 'Aldeias de Nias', 'Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império)', 'Arcebispado de Magdeburgo', 'Arcebispado de Riga', "Argel (Tha'aliba)", 'Arguim (Portugal)', 'Arzila (Portugal)', 'Azov (fortaleza otomana)', 'Baixo Syr Darya (cazaques e caracalpaques)', 'Baltistão (maqpons de Skardu)', 'Beilhique de Dulkadir', 'Beilhique de Ramadan (vassalo mameluco)', 'Bejas (hadendoas, beni-amer e outros)', 'Betsimisarakas, betsileos, sacalavas e outros (independentes)', 'Bispado da Curlândia', 'Bispado de Dorpat', 'Bispado de Ösel-Wiek', 'Bispados de Metz, Toul e Verdun (Sacro Império)', 'Bolonha (Bentivoglio)', 'Cabul e Kandahar (dinastia Arghun)', 'Cabília (independente)', 'Cafiristão', 'Calotmul (província maia)', 'Campeche (província maia)', 'Canato de Shaki', 'Canatos uzbeques e Badakhshan', 'Ceh Pech (província maia)', 'Ceuta (Portugal)', 'Chakán (província maia)', 'Champa (Kauthara)', 'Champotón (província maia)', 'Chechênia e Daguestão (povos e canatos independentes)', 'Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)', 'Chefaturas xonas', 'Chefias Baro-Bhuyan (Kamrup)', 'Chefias de Chota Nagpur (nagvanshis, cheros e outros)', 'Chefias de Mindanao', 'Chefias do Sus', 'Chefias do oeste do Punjab (siais, tiwanas e outros)', 'Chetumal (província maia)', 'Chikinchel (província maia)', 'Cidade Livre Imperial de Aachen', 'Cidade Livre Imperial de Basileia', 'Cidade Livre Imperial de Colônia', 'Cidade Livre Imperial de Constança', 'Cidade Livre Imperial de Estrasburgo', 'Cidade Livre Imperial de Mühlhausen', 'Cidade Livre Imperial de Nuremberg', 'Cidade Livre Imperial de Rothenburg', 'Cidade Livre Imperial de Rottweil', 'Cidade Livre Imperial de Schaffhausen', 'Cidade Livre Imperial de Ulm', 'Cidade Livre de Donauwörth', 'Cidade Livre de Frankfurt', 'Cidade Livre de Landau', 'Cidade de Brunsvique', 'Cidade de Erfurt', 'Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras)', 'Clã Amago', 'Clã Asakura', 'Clã Date', 'Clã Hosokawa', 'Clã Hōjō (Kantō)', 'Clã Imagawa', 'Clã Nagao (Echigo)', 'Clã Oda (Owari)', 'Clã Shimazu', 'Clã Takeda', 'Clã Ōtomo', 'Clã Ōuchi', 'Cochuah (província maia)', 'Comancheria (comanches e kiowas)', 'Comunidades livres de Djaro-Belokani', 'Condado de Asti (Casa de Orléans)', 'Condado de Bentheim (penhorado a Hanôver)', 'Condado de Erbach', 'Condado de Hanau', 'Condado de Hohenzollern', 'Condado de Löwenstein-Wertheim', 'Condado de Moers (Casa de Orange)', 'Condado de Novellara e Bagnolo', 'Condado de Tecklenburg', 'Condados de Isenburg', 'Condados de Sayn-Wittgenstein', 'Condados de Solms', 'Confederação Fante', 'Confederação Haudenosaunee (iroqueses)', 'Confederação Wendat (hurões)', 'Cupul (província maia)', 'Curaçao, Aruba e Bonaire (Espanha)', 'Distrito comum russo-norueguês (Pasvik e Petchenga)', 'Ducado da Baviera-Landshut', 'Ducado da Baviera-Munique', 'Ducado da Masóvia', 'Ducado da Romanha (César Bórgia)', 'Ducado da Saxônia (ramo albertino)', 'Ducado de Cleves e condado de Mark', 'Ducado de Guastalla', 'Ducado de Gueldres', 'Ducado de Massa e Carrara', 'Ducado de Mirandola', 'Ducado de Naxos', 'Ducado de Saxe-Lauenburgo', 'Ducado de Urbino', 'Ducado do Palatinado-Zweibrücken', 'Ducados de Jülich e Berg', 'Dzuluinicob (província maia)', 'Ekab (província maia)', 'Eleitorado da Saxônia (ramo ernestino)', 'Eleitorado de Colônia', 'Eleitorado de Mogúncia', 'Eleitorado de Tréveris', 'Eleitorado do Palatinado', "Emirado Musha'sha' (Hoveyzeh)", 'Emirado de Adrar', 'Emirado de Baçorá (Al Mughamis)', 'Emirado de Marraquexe (Hintata)', 'Emirados mouros (Trarza, Brakna e Tagant)', 'Estados akyem', 'Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros)', 'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)', 'Estados rajaputes das colinas do Punjab', 'Faenza (Manfredi)', 'Fezzan (Awlad Muhammad)', 'Frísia (governo do duque da Saxônia)', 'Granada (caribes)', 'Grande Chichimeca (zacatecos, guachichiles, pames e outros)', 'Grande Horda Nogai', 'Groninga e Ommelanden', 'Grão-Principado de Riazã', 'Guam (chamorros)', 'Gênova (domínio francês)', 'Hada (jurchéns)', 'Hami (Kara Del)', 'Hereros', 'Hisar e Kunduz (Khusrau Shah)', 'Hocabá (província maia)', 'Hoifa (jurchéns)', 'Ilhas Andamão e Nicobar (povos indígenas)', 'Ilhas Carolinas e Palau (chefias independentes)', 'Imamato zaidita do Iêmen', 'Império Asteca', 'Jarais (Reis do Fogo e da Água)', 'Karategin e Darvaz (principados independentes)', 'Kashgar e Khotan (Mirza Abu Bakr Dughlat)', 'Kham (rei de Beri e outros)', 'Kharan e Chagai (chefes balúchis)', 'Landgraviato de Hesse-Homburg', 'Lenapes', 'Ligas Ikkō-ikki (Hongan-ji)', 'Livônia (Ordem Teutônica)', 'Majapahit (Daha)', 'Maní (Tutul Xiu) (província maia)', 'Margraviato de Brandemburgo-Ansbach (com Kulmbach)', 'Margraviato de Brandemburgo-Kulmbach', 'Marianas do Norte (chamorros)', 'Marquesado de Monferrato', 'Marquesado de Mântua', 'Marquesado de Saluzzo', 'Marquesado de Saluzzo (França)', 'Mogulistão (Turfan e Aksu)', 'Montes Nuba (Taqali e outros)', 'Namas e orlams', 'Nação Cherokee', 'Nação Chickasaw', 'Nação Choctaw', 'Nação Creek (muscogees)', 'Neutros (attawandarons)', 'Oirates (dörbetes, torgutes, khoshut e zungares)', 'Ojíbuas e odawas', 'Ordem Teutônica', 'Outros domínios do Japão (período Sengoku)', 'Potawatomis', 'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)', 'Povos bataks', 'Povos da Guiana (caribes, aruaques e outros)', 'Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)', 'Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros)', 'Povos dayaks (interior de Bornéu)', 'Povos do Amur (daures, solons e jurchéns do leste)', 'Povos do Amur (daurs, evenques e nanais)', 'Povos do alto Nilo (dincas, nueres, chilucos e outros)', 'Povos e chefias da África Central', 'Povos e chefias da África Ocidental', 'Povos e chefias da África Oriental', 'Povos indígenas de Taiwan', 'Povos indígenas do interior da América do Norte', 'Povos sothos e tswanas', 'Povos torajas', 'Povos tswanas e coranas', 'Prebostado de Berchtesgaden', 'Prebostado de Ellwangen', 'Principado da Frísia Oriental', 'Principado de Anhalt', 'Principado de Calenberg-Göttingen', 'Principado de Fürstenberg', 'Principado de Grubenhagen', 'Principado de Hohenlohe', 'Principado de Leiningen', 'Principado de Luneburgo (Celle)', 'Principado de Montbéliard', 'Principado de Neuchâtel', 'Principado de Orange', 'Principado de Piombino', 'Principado de Reuss-Gera (linha mais nova)', 'Principado de Reuss-Greiz (linha mais velha)', 'Principado de Salm-Salm', 'Principado de Schwarzburg-Rudolstadt', 'Principado de Schwarzburg-Sondershausen', 'Principado de Sedan', 'Principado-Bispado da Basileia', 'Principado-Bispado de Augsburgo', 'Principado-Bispado de Bamberg', 'Principado-Bispado de Constança', 'Principado-Bispado de Eichstätt', 'Principado-Bispado de Espira', 'Principado-Bispado de Estrasburgo', 'Principado-Bispado de Freising', 'Principado-Bispado de Fulda', 'Principado-Bispado de Genebra', 'Principado-Bispado de Halberstadt', 'Principado-Bispado de Hildesheim', 'Principado-Bispado de Lausanne', 'Principado-Bispado de Liège', 'Principado-Bispado de Lübeck', 'Principado-Bispado de Minden', 'Principado-Bispado de Münster', 'Principado-Bispado de Osnabrück', 'Principado-Bispado de Paderborn', 'Principado-Bispado de Passau', 'Principado-Bispado de Ratisbona', 'Principado-Bispado de Utrecht', 'Principado-Bispado de Worms', 'Principado-Bispado de Würzburg', 'Principados de Oettingen', 'Principados de Sumba', 'Principados do Cáspio (Gilan e Mazandaran)', 'Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros)', 'Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)', 'Quios (Gênova)', 'Quirguizes do Ienissei (tributários do Canato Zungar)', 'Quirguizes do Pamir Oriental', 'Reino Bemba', 'Reino Chutiya', 'Reino Jolof', 'Reino Oatácida de Fez', 'Reino Pedi', 'Reino Pondo (Pondolândia)', 'Reino Purépecha (Michoacán)', 'Reino Tonga (Maputaland)', 'Reino Venda', 'Reino Zianida de Tlemcen', 'Reino da Sunda (Pajajaran)', 'Reino de Acra (gãs)', 'Reino de Akwamu', 'Reino de Allada', 'Reino de Alódia (Soba)', 'Reino de Aru', 'Reino de Baglana', 'Reino de Bastar', 'Reino de Blambangan', 'Reino de Bone', 'Reino de Cachar', 'Reino de Chanda (gonds)', 'Reino de Cochim', 'Reino de Coorg', 'Reino de Denkyira', 'Reino de Deogarh (gonds)', 'Reino de Doti', 'Reino de Ennarea (tributário da Etiópia)', 'Reino de Garha-Mandla (gonds)', 'Reino de Garhwal', 'Reino de Guge', 'Reino de Gwalior (Tomar)', 'Reino de Jaffna', 'Reino de Jaintia', 'Reino de Kaffa', 'Reino de Kalahandi', 'Reino de Kumaon', 'Reino de Kutch', 'Reino de Lagos', 'Reino de Lombok (Mataram)', 'Reino de Luwu', 'Reino de Madurai (naiaques)', 'Reino de Makwanpur (Sen)', 'Reino de Mithila (dinastia Oiniwar)', 'Reino de Mutapa', 'Reino de Ormuz', 'Reino de Pagaruyung (Minangkabau)', 'Reino de Prome', 'Reino de Ratanpur (haihayas)', 'Reino de Rewa (baghelas)', 'Reino de Sambalpur', 'Reino de Tripura', 'Reino de Uidá', 'Reino de Venad', 'Reino de Wajo', 'Reinos Baisi (Jumla, Dailekh e outros)', 'Reinos Chaubisi (Lamjung, Tanahun, Palpa e outros)', 'Reinos Malla (Catmandu, Patan e Bhaktapur)', 'Reinos azandes', 'Reinos bugis menores (Soppeng, Sidenreng e outros)', 'Reinos bundelas (Bundelkhand)', 'Reinos de Bali (independentes)', 'Reinos de Imerina (Ambohimanga, Antananarivo e outros)', 'Reinos de Loango, Cacongo e Ngoyo', 'Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros)', 'Reinos de Timor sob os topasses', 'Reinos do Malabar (Calicute, Cananor e outros)', 'Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Reinos e chefias do arquipélago malaio', 'Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros)', 'Reinos iorubás', 'Reinos kiratis e Sen (leste do Nepal)', 'Reinos mandares', 'Reinos ovambos', 'Reinos ovimbundos', 'Reinos sidamas, welayta e povos do Omo', 'Reinos tswanas', 'República das Três Ligas (Grisões)', 'República de Dithmarschen', 'República de Florença', 'República de Pisa', 'Senhorio de Camerino', 'Senhorio de Jever', 'Shaigiya', 'Shughnan, Rushan e Wakhan (principados do Pamir)', 'Siquim (chefias lepchas e bhutias)', 'Sotuta (província maia)', 'Sultanato Bahmânida (nominal)', 'Sultanato Saadiano (Marrocos)', 'Sultanato Taírida do Iêmen', 'Sultanato de Banjar', 'Sultanato de Banten', 'Sultanato de Berau', 'Sultanato de Buton', 'Sultanato de Cirebon', 'Sultanato de Damagaram (Zinder)', 'Sultanato de Demak', 'Sultanato de Gowa', 'Sultanato de Indragiri', 'Sultanato de Jambi', 'Sultanato de Khandesh', 'Sultanato de Kilwa', 'Sultanato de Kutai', 'Sultanato de Mombaça', 'Sultanato de Multan (Langah)', 'Sultanato de Palembang', 'Sultanato de Sambas', 'Sultanato de Sulu', 'Sultanato dos Majeerteen', 'Sultanatos de Ternate e Tidore e seus tributários', 'Susquehannocks', 'Suécia (União de Kalmar; regentes Sture)', 'São Tomás e São João (ilhas sem colônia)', 'Tabasco (chontais)', 'Tases (província maia)', 'Tasquente (cã Mahmud, mogóis)', 'Tasquente (xaibânidas)', 'Ternate (forte português)', 'Territórios Árticos Britânicos', 'Tihama (xarifes de Abu Arish)', 'Tlaxcala', 'Toubou (Tibesti, Borku e Ennedi)', 'Tribos da Tripolitânia e da Cirenaica', 'Tribos do Sul-Oranês (independentes)', 'Tribos do interior argelino (independentes)', 'Tribos mouras e árabes (Hodh e Azawad)', 'Tribos saarauis', 'Tribos turcomanas', 'Tuat, Gourara e Tidikelt (oásis independentes)', 'Tânger (Portugal)', 'Uaymil (província maia)', 'Ula (jurchéns)', 'Umerkot (rajputes sodhas)', 'Vales calchaquis (diaguitas independentes)', 'Wyandots, shawnees e odawas', 'Xhosas e tembus (independentes)', 'Xirvan (xirvanxás)', 'Yehe (jurchéns)', 'Áreas tribais pashtuns e Chitral']
 fichas que continuam depois de 1499: 643
-estepe Campos Selvagens (estepe) 1475 1499
 estepe Canato de Cazã 1475 1499
 estepe Grande Horda Nogai 1475 1499
+estepe Campos Selvagens (estepe) 1475 1499
 remenda 1475 1499 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
 remenda 1500 1512 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
 remenda 1513 1519 Canato Zungar/Oirates (dörbetes, torgute -> Canato Cazaque 9.13
@@ -649,6 +649,438 @@ remenda 1541 1542 Império Otomano -> Imamato zaidita do Iêmen 2.22
 remenda 1543 1543 Império Otomano -> Imamato zaidita do Iêmen 2.22
 remenda 1544 1545 Império Otomano -> Imamato zaidita do Iêmen 2.22
 remenda 1546 1546 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1475 1477 República de Novgorod -> Grão-Principado de Moscou 2.02
+remenda 1475 1475 Espanha/Espanha (Coroas de Castela e Ara -> Coroa de Castela 0.0
+remenda 1476 1478 Espanha/Espanha (Coroas de Castela e Ara -> Coroa de Castela 0.0
+remenda 1475 1475 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1476 1477 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1478 1478 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1479 1479 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1480 1480 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1481 1481 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1482 1482 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1483 1483 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1484 1484 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1485 1491 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1492 1494 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1495 1495 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.05
+remenda 1496 1498 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1499 1499 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1500 1500 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1501 1501 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1502 1502 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1503 1503 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1504 1507 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1508 1508 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1509 1510 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1511 1511 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1512 1512 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1513 1513 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1514 1514 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1515 1515 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1516 1516 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1517 1517 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1518 1520 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1521 1521 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1522 1523 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1524 1524 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1525 1525 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1526 1526 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1527 1528 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1529 1533 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1534 1534 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1535 1535 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1536 1536 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1537 1537 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1538 1538 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1539 1539 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1540 1540 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1541 1542 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1543 1543 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1544 1545 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1546 1546 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1547 1547 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1548 1549 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1550 1550 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1551 1551 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1552 1553 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1554 1554 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1555 1555 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1556 1556 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1557 1557 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1558 1565 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1566 1569 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1570 1570 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1571 1574 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1575 1575 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1576 1577 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1578 1582 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1583 1584 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1585 1586 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1587 1587 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1588 1591 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1592 1592 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1593 1593 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1594 1594 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1595 1595 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1596 1596 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1597 1597 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1598 1599 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1600 1600 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1601 1601 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1602 1602 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1603 1603 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1604 1604 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1605 1605 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1606 1606 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1607 1607 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1608 1615 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1616 1617 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1618 1619 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1620 1620 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1621 1623 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1624 1624 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1625 1628 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1629 1634 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1635 1635 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1636 1637 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1638 1641 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1642 1643 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1644 1644 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1645 1645 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1646 1646 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1647 1647 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1648 1648 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1649 1649 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1650 1655 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1656 1656 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1657 1659 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1660 1662 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1663 1663 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1664 1668 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1669 1669 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1670 1671 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1672 1681 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1682 1682 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1683 1683 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.03
+remenda 1684 1684 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1685 1685 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1686 1686 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1687 1687 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1688 1688 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1689 1689 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1690 1690 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1691 1691 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1692 1692 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1693 1693 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1694 1694 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1695 1698 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1699 1699 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1700 1706 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1707 1714 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1715 1715 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1716 1716 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1717 1717 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1718 1732 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1733 1738 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1739 1748 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1749 1749 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1750 1762 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1763 1768 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1769 1769 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1770 1773 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1774 1787 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1788 1788 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1789 1789 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1790 1790 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1791 1791 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1792 1795 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1796 1796 Ducado de Santo Sava (Kosača)/Império Ot -> República de Veneza 0.02
+remenda 1797 1797 Montenegro (ocupação austro-húngara)/Pri -> Monarquia de Habsburgo 0.01
+remenda 1798 1799 Montenegro (ocupação austro-húngara)/Pri -> Monarquia de Habsburgo 0.01
+remenda 1800 1800 Montenegro (ocupação austro-húngara)/Pri -> Monarquia de Habsburgo 0.01
+remenda 1801 1801 Montenegro (ocupação austro-húngara)/Pri -> Monarquia de Habsburgo 0.01
+remenda 1802 1802 Montenegro (ocupação austro-húngara)/Pri -> Monarquia de Habsburgo 0.01
+remenda 1803 1803 Montenegro (ocupação austro-húngara)/Pri -> Monarquia de Habsburgo 0.01
+remenda 1804 1804 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1805 1805 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1806 1806 Montenegro (ocupação austro-húngara)/Pri -> Boca de Kotor (ocupação russa) 0.01
+remenda 1807 1807 Montenegro (ocupação austro-húngara)/Pri -> Reino da Itália (napoleônico) 0.01
+remenda 1808 1808 Montenegro (ocupação austro-húngara)/Pri -> Reino da Itália (napoleônico) 0.01
+remenda 1809 1809 Montenegro (ocupação austro-húngara)/Pri -> Províncias Ilírias (Império Francês) 0.01
+remenda 1810 1810 Montenegro (ocupação austro-húngara)/Pri -> Províncias Ilírias (Império Francês) 0.01
+remenda 1811 1812 Montenegro (ocupação austro-húngara)/Pri -> Províncias Ilírias (Império Francês) 0.01
+remenda 1813 1813 Montenegro (ocupação austro-húngara)/Pri -> Boca de Kotor (união com Montenegro) 0.01
+remenda 1814 1814 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1815 1815 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1816 1839 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1840 1845 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1846 1851 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1852 1855 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1856 1858 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1859 1860 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1861 1865 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1866 1866 Montenegro (ocupação austro-húngara)/Pri -> Império Austríaco 0.01
+remenda 1867 1869 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1870 1877 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1878 1880 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1881 1896 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1897 1897 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1898 1899 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1900 1907 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1908 1909 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1910 1911 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1912 1912 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1913 1915 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1916 1917 Montenegro (ocupação austro-húngara)/Pri -> Áustria-Hungria 0.01
+remenda 1475 1487 Tribos turcomanas -> Sultanato Timúrida de Herat 1.77
+remenda 1488 1499 Tribos turcomanas -> Sultanato Timúrida de Herat 1.77
+remenda 1500 1500 Tribos turcomanas -> Sultanato Timúrida de Herat 1.77
+remenda 1501 1503 Tribos turcomanas -> Sultanato Timúrida de Herat 1.77
+remenda 1504 1505 Tribos turcomanas -> Sultanato Timúrida de Herat 1.77
+remenda 1506 1506 Tribos turcomanas -> Sultanato Timúrida de Herat 1.77
+remenda 1507 1509 Tribos turcomanas -> Coração (Canato Xaibânida) 1.77
+remenda 1510 1510 Tribos turcomanas -> Pérsia 1.77
+remenda 1511 1513 Tribos turcomanas -> Pérsia 1.77
+remenda 1514 1514 Tribos turcomanas -> Pérsia 1.77
+remenda 1515 1515 Tribos turcomanas -> Pérsia 1.77
+remenda 1516 1516 Tribos turcomanas -> Pérsia 1.77
+remenda 1517 1521 Tribos turcomanas -> Pérsia 1.77
+remenda 1522 1523 Tribos turcomanas -> Pérsia 1.77
+remenda 1524 1524 Tribos turcomanas -> Pérsia 1.77
+remenda 1600 1602 Tribos turcomanas -> Pérsia 1.77
+remenda 1603 1603 Tribos turcomanas -> Pérsia 1.77
+remenda 1604 1605 Tribos turcomanas -> Pérsia 1.77
+remenda 1606 1606 Tribos turcomanas -> Pérsia 1.77
+remenda 1607 1613 Tribos turcomanas -> Pérsia 1.77
+remenda 1614 1617 Tribos turcomanas -> Pérsia 1.77
+remenda 1618 1621 Tribos turcomanas -> Pérsia 1.77
+remenda 1622 1623 Tribos turcomanas -> Pérsia 1.77
+remenda 1624 1624 Tribos turcomanas -> Pérsia 1.77
+remenda 1625 1634 Tribos turcomanas -> Pérsia 1.77
+remenda 1635 1635 Tribos turcomanas -> Pérsia 1.77
+remenda 1636 1637 Tribos turcomanas -> Pérsia 1.77
+remenda 1638 1648 Tribos turcomanas -> Pérsia 1.77
+remenda 1649 1649 Tribos turcomanas -> Pérsia 1.77
+remenda 1650 1659 Tribos turcomanas -> Pérsia 1.77
+remenda 1660 1682 Tribos turcomanas -> Pérsia 1.77
+remenda 1683 1699 Tribos turcomanas -> Pérsia 1.77
+remenda 1700 1708 Tribos turcomanas -> Pérsia 1.77
+remenda 1709 1714 Tribos turcomanas -> Pérsia 1.77
+remenda 1475 1487 Tribos turcomanas -> Sultanato Timúrida de Herat 2.42
+remenda 1488 1499 Tribos turcomanas -> Sultanato Timúrida de Herat 2.42
+remenda 1500 1500 Tribos turcomanas -> Sultanato Timúrida de Herat 2.42
+remenda 1501 1503 Tribos turcomanas -> Sultanato Timúrida de Herat 2.42
+remenda 1504 1505 Tribos turcomanas -> Sultanato Timúrida de Herat 2.42
+remenda 1506 1506 Tribos turcomanas -> Sultanato Timúrida de Herat 2.42
+remenda 1475 1476 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1477 1480 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1481 1491 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1492 1492 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1493 1499 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1500 1512 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1513 1518 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1519 1520 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1521 1524 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1525 1531 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1532 1543 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1544 1549 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1550 1551 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1552 1556 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1557 1557 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1558 1558 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1559 1561 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1562 1562 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1563 1574 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1575 1575 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1576 1578 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1579 1589 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1590 1593 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1594 1594 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1595 1595 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1596 1597 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1598 1599 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1600 1600 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1601 1617 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1618 1619 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1475 1476 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1477 1480 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1481 1491 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1492 1492 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1493 1499 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1500 1511 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1512 1512 Guiena (Inglaterra)/Reino da França -> Espanha (Coroas de Castela e Aragão) 0.15
+remenda 1513 1515 Guiena (Inglaterra)/Reino da França -> Espanha (Coroas de Castela e Aragão) 0.15
+remenda 1516 1518 Guiena (Inglaterra)/Reino da França -> Espanha 0.15
+remenda 1519 1520 Guiena (Inglaterra)/Reino da França -> Espanha 0.15
+remenda 1521 1521 Guiena (Inglaterra)/Reino da França -> Espanha 0.15
+remenda 1522 1523 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1524 1524 Guiena (Inglaterra)/Reino da França -> Espanha 0.15
+remenda 1525 1527 Guiena (Inglaterra)/Reino da França -> Espanha 0.15
+remenda 1528 1531 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1532 1543 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1544 1549 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1550 1551 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1552 1556 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1557 1557 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1558 1558 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1559 1561 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1562 1562 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1563 1574 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1575 1575 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1576 1578 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1579 1589 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1590 1593 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1594 1594 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1595 1595 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1596 1597 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1598 1599 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1600 1600 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1601 1617 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1618 1619 Guiena (Inglaterra)/Reino da França -> Reino de Navarra (Baixa Navarra) 0.15
+remenda 1475 1475 Canato da Crimeia -> Império Otomano 0.45
+remenda 1476 1477 Canato da Crimeia -> Império Otomano 0.45
+remenda 1478 1478 Canato da Crimeia -> Império Otomano 0.45
+remenda 1479 1479 Canato da Crimeia -> Império Otomano 0.45
+remenda 1480 1480 Canato da Crimeia -> Império Otomano 0.45
+remenda 1481 1481 Canato da Crimeia -> Império Otomano 0.45
+remenda 1482 1482 Canato da Crimeia -> Império Otomano 0.45
+remenda 1483 1483 Canato da Crimeia -> Império Otomano 0.45
+remenda 1484 1484 Canato da Crimeia -> Império Otomano 0.45
+remenda 1485 1491 Canato da Crimeia -> Império Otomano 0.45
+remenda 1492 1494 Canato da Crimeia -> Império Otomano 0.45
+remenda 1495 1495 Canato da Crimeia -> Império Otomano 0.45
+remenda 1496 1498 Canato da Crimeia -> Império Otomano 0.45
+remenda 1499 1499 Canato da Crimeia -> Império Otomano 0.45
+remenda 1500 1500 Canato da Crimeia -> Império Otomano 0.45
+remenda 1501 1501 Canato da Crimeia -> Império Otomano 0.45
+remenda 1502 1502 Canato da Crimeia -> Império Otomano 0.45
+remenda 1503 1503 Canato da Crimeia -> Império Otomano 0.45
+remenda 1504 1507 Canato da Crimeia -> Império Otomano 0.45
+remenda 1508 1508 Canato da Crimeia -> Império Otomano 0.45
+remenda 1509 1510 Canato da Crimeia -> Império Otomano 0.45
+remenda 1511 1511 Canato da Crimeia -> Império Otomano 0.45
+remenda 1512 1512 Canato da Crimeia -> Império Otomano 0.45
+remenda 1513 1513 Canato da Crimeia -> Império Otomano 0.45
+remenda 1514 1514 Canato da Crimeia -> Império Otomano 0.45
+remenda 1515 1515 Canato da Crimeia -> Império Otomano 0.45
+remenda 1516 1516 Canato da Crimeia -> Império Otomano 0.45
+remenda 1517 1517 Canato da Crimeia -> Império Otomano 0.45
+remenda 1518 1520 Canato da Crimeia -> Império Otomano 0.45
+remenda 1521 1521 Canato da Crimeia -> Império Otomano 0.45
+remenda 1522 1523 Canato da Crimeia -> Império Otomano 0.45
+remenda 1524 1524 Canato da Crimeia -> Império Otomano 0.45
+remenda 1525 1525 Canato da Crimeia -> Império Otomano 0.45
+remenda 1526 1526 Canato da Crimeia -> Império Otomano 0.45
+remenda 1527 1528 Canato da Crimeia -> Império Otomano 0.45
+remenda 1529 1533 Canato da Crimeia -> Império Otomano 0.45
+remenda 1534 1534 Canato da Crimeia -> Império Otomano 0.45
+remenda 1535 1535 Canato da Crimeia -> Império Otomano 0.45
+remenda 1536 1536 Canato da Crimeia -> Império Otomano 0.45
+remenda 1537 1537 Canato da Crimeia -> Império Otomano 0.45
+remenda 1538 1538 Canato da Crimeia -> Império Otomano 0.45
+remenda 1539 1539 Canato da Crimeia -> Império Otomano 0.45
+remenda 1540 1540 Canato da Crimeia -> Império Otomano 0.45
+remenda 1541 1542 Canato da Crimeia -> Império Otomano 0.45
+remenda 1543 1543 Canato da Crimeia -> Império Otomano 0.45
+remenda 1544 1545 Canato da Crimeia -> Império Otomano 0.45
+remenda 1546 1546 Canato da Crimeia -> Império Otomano 0.45
+remenda 1547 1547 Canato da Crimeia -> Império Otomano 0.45
+remenda 1548 1549 Canato da Crimeia -> Império Otomano 0.45
+remenda 1550 1550 Canato da Crimeia -> Império Otomano 0.45
+remenda 1551 1551 Canato da Crimeia -> Império Otomano 0.45
+remenda 1552 1553 Canato da Crimeia -> Império Otomano 0.45
+remenda 1554 1554 Canato da Crimeia -> Império Otomano 0.45
+remenda 1555 1555 Canato da Crimeia -> Império Otomano 0.45
+remenda 1556 1556 Canato da Crimeia -> Império Otomano 0.45
+remenda 1557 1557 Canato da Crimeia -> Império Otomano 0.45
+remenda 1558 1565 Canato da Crimeia -> Império Otomano 0.45
+remenda 1566 1569 Canato da Crimeia -> Império Otomano 0.45
+remenda 1570 1570 Canato da Crimeia -> Império Otomano 0.45
+remenda 1571 1574 Canato da Crimeia -> Império Otomano 0.45
+remenda 1575 1575 Canato da Crimeia -> Império Otomano 0.45
+remenda 1576 1577 Canato da Crimeia -> Império Otomano 0.45
+remenda 1578 1582 Canato da Crimeia -> Império Otomano 0.45
+remenda 1583 1584 Canato da Crimeia -> Império Otomano 0.45
+remenda 1585 1586 Canato da Crimeia -> Império Otomano 0.45
+remenda 1587 1587 Canato da Crimeia -> Império Otomano 0.45
+remenda 1588 1591 Canato da Crimeia -> Império Otomano 0.45
+remenda 1592 1592 Canato da Crimeia -> Império Otomano 0.45
+remenda 1593 1593 Canato da Crimeia -> Império Otomano 0.45
+remenda 1594 1594 Canato da Crimeia -> Império Otomano 0.45
+remenda 1595 1595 Canato da Crimeia -> Império Otomano 0.45
+remenda 1596 1596 Canato da Crimeia -> Império Otomano 0.45
+remenda 1597 1597 Canato da Crimeia -> Império Otomano 0.45
+remenda 1598 1599 Canato da Crimeia -> Império Otomano 0.45
+remenda 1600 1600 Canato da Crimeia -> Império Otomano 0.45
+remenda 1601 1601 Canato da Crimeia -> Império Otomano 0.45
+remenda 1602 1602 Canato da Crimeia -> Império Otomano 0.45
+remenda 1603 1603 Canato da Crimeia -> Império Otomano 0.45
+remenda 1604 1604 Canato da Crimeia -> Império Otomano 0.45
+remenda 1605 1605 Canato da Crimeia -> Império Otomano 0.45
+remenda 1606 1606 Canato da Crimeia -> Império Otomano 0.45
+remenda 1607 1607 Canato da Crimeia -> Império Otomano 0.45
+remenda 1608 1615 Canato da Crimeia -> Império Otomano 0.45
+remenda 1616 1617 Canato da Crimeia -> Império Otomano 0.45
+remenda 1618 1619 Canato da Crimeia -> Império Otomano 0.45
+remenda 1620 1620 Canato da Crimeia -> Império Otomano 0.45
+remenda 1621 1623 Canato da Crimeia -> Império Otomano 0.45
+remenda 1624 1624 Canato da Crimeia -> Império Otomano 0.45
+remenda 1625 1628 Canato da Crimeia -> Império Otomano 0.45
+remenda 1629 1634 Canato da Crimeia -> Império Otomano 0.45
+remenda 1635 1635 Canato da Crimeia -> Império Otomano 0.45
+remenda 1636 1636 Canato da Crimeia -> Império Otomano 0.45
+remenda 1637 1637 Canato da Crimeia -> Império Otomano 0.45
+remenda 1638 1641 Canato da Crimeia -> Império Otomano 0.45
+remenda 1642 1643 Canato da Crimeia -> Império Otomano 0.45
+remenda 1644 1644 Canato da Crimeia -> Império Otomano 0.45
+remenda 1645 1645 Canato da Crimeia -> Império Otomano 0.45
+remenda 1646 1646 Canato da Crimeia -> Império Otomano 0.45
+remenda 1647 1647 Canato da Crimeia -> Império Otomano 0.45
+remenda 1648 1648 Canato da Crimeia -> Império Otomano 0.45
+remenda 1649 1649 Canato da Crimeia -> Império Otomano 0.45
+remenda 1650 1655 Canato da Crimeia -> Império Otomano 0.45
+remenda 1656 1656 Canato da Crimeia -> Império Otomano 0.45
+remenda 1657 1659 Canato da Crimeia -> Império Otomano 0.45
+remenda 1660 1662 Canato da Crimeia -> Império Otomano 0.45
+remenda 1663 1663 Canato da Crimeia -> Império Otomano 0.45
+remenda 1664 1668 Canato da Crimeia -> Império Otomano 0.45
+remenda 1669 1669 Canato da Crimeia -> Império Otomano 0.45
+remenda 1670 1671 Canato da Crimeia -> Império Otomano 0.45
+remenda 1672 1681 Canato da Crimeia -> Império Otomano 0.45
+remenda 1682 1682 Canato da Crimeia -> Império Otomano 0.45
+remenda 1683 1683 Canato da Crimeia -> Império Otomano 0.45
+remenda 1684 1684 Canato da Crimeia -> Império Otomano 0.45
+remenda 1685 1685 Canato da Crimeia -> Império Otomano 0.45
+remenda 1686 1686 Canato da Crimeia -> Império Otomano 0.45
+remenda 1687 1687 Canato da Crimeia -> Império Otomano 0.45
+remenda 1688 1688 Canato da Crimeia -> Império Otomano 0.45
+remenda 1689 1689 Canato da Crimeia -> Império Otomano 0.45
+remenda 1690 1690 Canato da Crimeia -> Império Otomano 0.45
+remenda 1691 1691 Canato da Crimeia -> Império Otomano 0.45
+remenda 1692 1692 Canato da Crimeia -> Império Otomano 0.45
+remenda 1693 1693 Canato da Crimeia -> Império Otomano 0.45
+remenda 1694 1694 Canato da Crimeia -> Império Otomano 0.45
+remenda 1695 1695 Canato da Crimeia -> Império Otomano 0.45
+remenda 1696 1698 Canato da Crimeia -> Império Otomano 0.45
+remenda 1699 1699 Canato da Crimeia -> Império Otomano 0.45
+remenda 1700 1705 Canato da Crimeia -> Império Otomano 0.45
+remenda 1706 1706 Canato da Crimeia -> Império Otomano 0.45
+remenda 1707 1707 Canato da Crimeia -> Império Otomano 0.45
+remenda 1708 1711 Canato da Crimeia -> Império Otomano 0.45
+remenda 1712 1712 Canato da Crimeia -> Império Otomano 0.45
+remenda 1713 1714 Canato da Crimeia -> Império Otomano 0.45
+remenda 1715 1715 Canato da Crimeia -> Império Otomano 0.45
+remenda 1716 1716 Canato da Crimeia -> Império Otomano 0.45
+remenda 1717 1717 Canato da Crimeia -> Império Otomano 0.45
+remenda 1718 1732 Canato da Crimeia -> Império Otomano 0.45
+remenda 1733 1738 Canato da Crimeia -> Império Otomano 0.45
+remenda 1739 1748 Canato da Crimeia -> Império Otomano 0.45
+remenda 1749 1749 Canato da Crimeia -> Império Otomano 0.45
+remenda 1750 1762 Canato da Crimeia -> Império Otomano 0.45
+remenda 1763 1768 Canato da Crimeia -> Império Otomano 0.45
+remenda 1769 1769 Canato da Crimeia -> Império Otomano 0.45
+remenda 1770 1770 Canato da Crimeia -> Império Otomano 0.45
 remenda 1475 1475 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
 remenda 1476 1477 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
 remenda 1478 1478 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
@@ -1380,33 +1812,37 @@ remenda 1496 1499 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Fin
 remenda 1500 1502 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1503 1508 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1509 1511 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
-remenda 1512 1515 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
-remenda 1516 1520 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
-remenda 1521 1523 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1512 1512 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1513 1515 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1516 1518 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1519 1520 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1521 1521 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1522 1523 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1524 1524 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
-remenda 1525 1529 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1525 1527 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1528 1529 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1530 1534 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1535 1549 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1550 1574 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1575 1599 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1600 1601 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
-remenda 1475 1478 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1479 1479 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1480 1480 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1481 1481 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1482 1482 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1483 1484 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1485 1485 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1486 1486 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1487 1487 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1488 1488 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1489 1491 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1492 1492 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1493 1494 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1495 1495 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.92
-remenda 1496 1499 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (Frederico de Aragão) 0.92
-remenda 1500 1500 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (Frederico de Aragão) 0.92
-remenda 1501 1502 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (disputado entre França e Espanha) 0.92
+remenda 1475 1478 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1479 1479 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1480 1480 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1481 1481 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1482 1482 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1483 1484 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1485 1485 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1486 1486 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1487 1487 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1488 1488 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1489 1491 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1492 1492 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1493 1494 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1495 1495 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (dinastia de Aragão) 0.58
+remenda 1496 1499 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (Frederico de Aragão) 0.58
+remenda 1500 1500 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (Frederico de Aragão) 0.58
+remenda 1501 1502 Coroa de Aragão/Espanha/Espanha (Coroas  -> Reino de Nápoles (disputado entre França e Espanha) 0.58
 remenda 1475 1475 Reino da França -> Lorena (ocupação borgonhesa) 0.23
 remenda 1476 1476 Reino da França -> Ducado da Lorena 0.23
 remenda 1477 1479 Reino da França -> Ducado da Lorena 0.23
@@ -1414,11 +1850,16 @@ remenda 1480 1480 Reino da França -> Ducado da Lorena 0.23
 remenda 1481 1491 Reino da França -> Ducado da Lorena 0.23
 remenda 1492 1492 Reino da França -> Ducado da Lorena 0.23
 remenda 1493 1499 Reino da França -> Ducado da Lorena 0.23
-remenda 1500 1512 Reino da França -> Ducado da Lorena 0.23
-remenda 1513 1518 Reino da França -> Ducado da Lorena 0.23
+remenda 1500 1511 Reino da França -> Ducado da Lorena 0.23
+remenda 1512 1512 Reino da França -> Ducado da Lorena 0.23
+remenda 1513 1515 Reino da França -> Ducado da Lorena 0.23
+remenda 1516 1518 Reino da França -> Ducado da Lorena 0.23
 remenda 1519 1520 Reino da França -> Ducado da Lorena 0.23
-remenda 1521 1524 Reino da França -> Ducado da Lorena 0.23
-remenda 1525 1531 Reino da França -> Ducado da Lorena 0.23
+remenda 1521 1521 Reino da França -> Ducado da Lorena 0.23
+remenda 1522 1523 Reino da França -> Ducado da Lorena 0.23
+remenda 1524 1524 Reino da França -> Ducado da Lorena 0.23
+remenda 1525 1527 Reino da França -> Ducado da Lorena 0.23
+remenda 1528 1531 Reino da França -> Ducado da Lorena 0.23
 remenda 1532 1543 Reino da França -> Ducado da Lorena 0.23
 remenda 1544 1549 Reino da França -> Ducado da Lorena 0.23
 remenda 1550 1551 Reino da França -> Ducado da Lorena 0.23
@@ -1438,7 +1879,8 @@ remenda 1596 1597 Reino da França -> Ducado da Lorena 0.23
 remenda 1598 1599 Reino da França -> Ducado da Lorena 0.23
 remenda 1600 1600 Reino da França -> Ducado da Lorena 0.23
 remenda 1601 1617 Reino da França -> Ducado da Lorena 0.23
-remenda 1618 1620 Reino da França -> Ducado da Lorena 0.23
+remenda 1618 1619 Reino da França -> Ducado da Lorena 0.23
+remenda 1620 1620 Reino da França -> Ducado da Lorena 0.23
 remenda 1621 1621 Reino da França -> Ducado da Lorena 0.23
 remenda 1622 1624 Reino da França -> Ducado da Lorena 0.23
 remenda 1625 1625 Reino da França -> Ducado da Lorena 0.23
@@ -1480,11 +1922,16 @@ remenda 1480 1480 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Imp
 remenda 1481 1491 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1492 1492 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1493 1499 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
-remenda 1500 1512 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
-remenda 1513 1518 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1500 1511 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1512 1512 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1513 1515 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1516 1518 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1519 1520 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
-remenda 1521 1524 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
-remenda 1525 1531 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1521 1521 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1522 1523 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1524 1524 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1525 1527 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1528 1531 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1532 1543 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1544 1549 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1550 1551 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
@@ -1500,7 +1947,8 @@ remenda 1499 1499 Estados Papais -> República de Veneza 0.02
 remenda 1500 1500 Estados Papais -> República de Veneza 0.02
 remenda 1501 1501 Estados Papais -> República de Veneza 0.02
 remenda 1502 1502 Estados Papais -> República de Veneza 0.02
-remenda 1503 1505 Estados Papais -> República de Veneza 0.02
+remenda 1503 1503 Estados Papais -> República de Veneza 0.02
+remenda 1504 1505 Estados Papais -> República de Veneza 0.02
 remenda 1506 1507 Estados Papais -> República de Veneza 0.02
 remenda 1508 1508 Estados Papais -> República de Veneza 0.02
 remenda 1509 1509 Estados Papais -> República de Veneza 0.02
@@ -1511,7 +1959,8 @@ remenda 1513 1513 Estados Papais -> República de Veneza 0.02
 remenda 1514 1514 Estados Papais -> República de Veneza 0.02
 remenda 1515 1515 Estados Papais -> República de Veneza 0.02
 remenda 1516 1516 Estados Papais -> República de Veneza 0.02
-remenda 1517 1520 Estados Papais -> República de Veneza 0.02
+remenda 1517 1517 Estados Papais -> República de Veneza 0.02
+remenda 1518 1520 Estados Papais -> República de Veneza 0.02
 remenda 1521 1521 Estados Papais -> República de Veneza 0.02
 remenda 1522 1522 Estados Papais -> República de Veneza 0.02
 remenda 1523 1523 Estados Papais -> República de Veneza 0.02
@@ -1681,7 +2130,11 @@ remenda 1805 1805 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
 remenda 1806 1808 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
 remenda 1809 1810 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
 remenda 1811 1811 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
-remenda 1812 1812 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1812 1814 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1815 1815 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1816 1816 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1817 1818 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
+remenda 1819 1820 Nova Espanha (Espanha)/Vice-Reino da Nov -> Navajos 2.85
 remenda 1550 1552 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
 remenda 1553 1558 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
 remenda 1559 1560 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
@@ -1690,6 +2143,6 @@ remenda 1562 1562 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes 
 remenda 1563 1564 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
 remenda 1565 1571 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
 remenda 1572 1572 Vice-Reino do Peru (Espanha) -> Diaguitas, omaguacas, huarpes e outros povos 1.33
-linha solta em mais 75 formas
+linha solta em mais 76 formas
 religião estendida para trás em 84 territórios
-24941 formas 3221 entidades
+25213 formas 3224 entidades

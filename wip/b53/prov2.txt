@@ -1,0 +1,251 @@
+cidades52: 2190 de 2218
+DIFERE Derbent 1500 esperado Pérsia | veio Xirvan (xirvanxás)
+DIFERE Kuwait 1500 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1512 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1524 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Yining 1500 esperado Oirates (dörbetes, torgutes, khoshut e z | veio Mogulistão (Turfan e Aksu)
+DIFERE Golmud 1500 esperado Kokonor (mongóis) | veio Kokonor (tibetanos e mongóis locais)
+DIFERE Chania 1500 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1512 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1524 esperado Império Oto | veio República de Veneza
+DIFERE Urga 1500 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Urga 1512 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Urga 1524 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Finale 1500 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1512 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1524 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Palermo 1500 esperado Espanha | veio Reino de Nápoles (Frederico de Aragão)
+DIFERE Sambalpur 1500 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1512 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1524 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1500 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1512 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1524 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Nsawam 1500 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1512 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1524 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nagpur 1500 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1512 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1524 esperado Reino de Deo | veio Chefias gonds de Deogarh
+cidades51: 2116 de 2151
+DIFERE Kharkiv 1525 esperado Grão-Principado de Moscou | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1537 esperado Grão-Principado de Moscou | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1549 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Orenburg 1525 esperado Grão-Principado de Moscou | veio Grande Horda Nogai
+DIFERE Orenburg 1537 esperado Grão-Principado de Moscou | veio Grande Horda Nogai
+DIFERE Orenburg 1549 esperado Czarado | veio Grande Horda Nogai
+DIFERE Kuwait 1525 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1537 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1549 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Chania 1525 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1537 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1549 esperado Império Oto | veio República de Veneza
+DIFERE Urga 1525 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Urga 1537 esperado Mongóis | veio Yuan do Norte (mongóis do norte)
+DIFERE Finale 1525 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1537 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1549 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Sambalpur 1525 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1537 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1549 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1525 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1537 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1549 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Ouidah 1525 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Ouidah 1537 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Ouidah 1549 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Nsawam 1525 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1537 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1549 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nagpur 1525 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1537 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1549 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Hetauda 1525 esperado Reino de Makw | veio Reino dos Sen (Palpa e Makwanpur)
+DIFERE Hetauda 1537 esperado Reino de Makw | veio Reino dos Sen (Palpa e Makwanpur)
+DIFERE Hetauda 1549 esperado Reino de Makw | veio Reino dos Sen (Palpa e Makwanpur)
+cidades50: 2035 de 2082
+DIFERE Diu 1550 esperado Damão e | veio Diu (Portugal)
+DIFERE Kuwait 1550 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1562 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1574 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Sedan 1550 esperado Principado de Sed | veio Senhorio de Sedan
+DIFERE Kharkiv 1550 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1562 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1574 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Chania 1550 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1562 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1574 esperado Império Oto | veio República de Veneza
+DIFERE Colônia_do_Sacramento 1550 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Colônia_do_Sacramento 1562 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Colônia_do_Sacramento 1574 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Finale 1550 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1562 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1574 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Neuchâtel 1550 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Neuchâtel 1562 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Neuchâtel 1574 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Sambalpur 1550 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Sambalpur 1562 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1550 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Balangir 1562 esperado Reino de Sam | veio Reino de Patna (chauhans)
+DIFERE Ouidah 1550 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Ouidah 1562 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Ouidah 1574 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Nsawam 1550 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1562 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1574 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Caracas 1550 esperado Províncias da V | veio Caracas, cumanagotos e outros povos
+DIFERE Caracas 1562 esperado Províncias da V | veio Caracas, cumanagotos e outros povos
+DIFERE Rosário 1550 esperado Vice-Reino do Peru | veio Diaguitas, omaguacas, huarpes e outros povos
+DIFERE Rosário 1562 esperado Vice-Reino do Peru | veio Diaguitas, omaguacas, huarpes e outros povos
+DIFERE Orenburg 1550 esperado Czarado | veio Grande Horda Nogai
+DIFERE Orenburg 1562 esperado Czarado | veio Grande Horda Nogai
+DIFERE Orenburg 1574 esperado Czarado | veio Grande Horda Nogai
+DIFERE Nagpur 1550 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1562 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Nagpur 1574 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Santo_Ângelo 1550 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Santo_Ângelo 1562 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Santo_Ângelo 1574 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Rivera 1550 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Rivera 1562 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Rivera 1574 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Hetauda 1550 esperado Reino de Makw | veio Reino dos Sen (Palpa e Makwanpur)
+cidades49: 1975 de 2018
+DIFERE Kuwait 1575 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1587 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1599 esperado Costa do Cuaite (tribo Bani Khalid) | veio Costa do Cuaite (tribos árabes)
+DIFERE Mirandola 1575 esperado Principado de Mirandola | veio Condado de Mirandola
+DIFERE Mirandola 1587 esperado Principado de Mirandola | veio Condado de Mirandola
+DIFERE Harar 1575 esperado Imamato de Aussa | veio Sultanato de Adal
+DIFERE Kharkiv 1575 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1587 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1599 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Chania 1575 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1587 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1599 esperado Império Oto | veio República de Veneza
+DIFERE Colônia_do_Sacramento 1575 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Colônia_do_Sacramento 1587 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Colônia_do_Sacramento 1599 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Finale 1575 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1587 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Finale 1599 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Neuchâtel 1575 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Neuchâtel 1587 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Neuchâtel 1599 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Ouidah 1575 esperado Reino de Uid | veio Chefias huedás (Savi)
+DIFERE Nsawam 1575 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1587 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Nsawam 1599 esperado Reino de Akw | veio Acãs de Akwamu (chefias)
+DIFERE Savannah 1575 esperado Nação Creek | veio Chefias mississipianas (Coosa e outras)
+DIFERE Savannah 1587 esperado Nação Creek | veio Chefias mississipianas (Coosa e outras)
+DIFERE Savannah 1599 esperado Nação Creek | veio Chefias mississipianas (Coosa e outras)
+DIFERE Orenburg 1575 esperado Czarado | veio Grande Horda Nogai
+DIFERE Orenburg 1587 esperado Czarado | veio Grande Horda Nogai
+DIFERE Nagpur 1575 esperado Reino de Deo | veio Chefias gonds de Deogarh
+DIFERE Santo_Ângelo 1575 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Santo_Ângelo 1587 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Santo_Ângelo 1599 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Rivera 1575 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Rivera 1587 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Rivera 1599 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Túnis 1575 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1587 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1599 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Montgomery 1575 esperado Reserva/Nação Creek | veio Chefias mississipianas (Coosa e outras)
+DIFERE Montgomery 1587 esperado Reserva/Nação Creek | veio Chefias mississipianas (Coosa e outras)
+DIFERE Montgomery 1599 esperado Reserva/Nação Creek | veio Chefias mississipianas (Coosa e outras)
+cidades48: 1951 de 1980
+DIFERE Fort-Dauphin 1600 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Fort-Dauphin 1608 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Fort-Dauphin 1617 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Kharkiv 1600 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1608 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1617 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Chania 1600 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1608 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1617 esperado Império Oto | veio República de Veneza
+DIFERE Colônia_do_Sacramento 1600 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Colônia_do_Sacramento 1608 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Colônia_do_Sacramento 1617 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Finale 1600 esperado Espanha | veio Marquesado de Finale (Del Carretto)
+DIFERE Neuchâtel 1600 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Neuchâtel 1608 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Neuchâtel 1617 esperado Principado de Neu | veio Condado de Neuchâtel
+DIFERE Kuwait 1600 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1608 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1617 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Santo_Ângelo 1600 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Santo_Ângelo 1608 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Santo_Ângelo 1617 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Rivera 1600 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Rivera 1608 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Rivera 1617 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Túnis 1600 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1608 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1617 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE El_Fasher 1600 esperado Sultanato de Dar | veio Reino Tunjur (Darfur)
+cidades47: 1882 de 1900
+DIFERE Fort-Dauphin 1618 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Fort-Dauphin 1626 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Fort-Dauphin 1634 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Kharkiv 1618 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1626 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1634 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Chania 1618 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1626 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1634 esperado Império Oto | veio República de Veneza
+DIFERE Colônia_do_Sacramento 1618 esperado Vice-Reino do P | veio Charruas, chanás e guaranis
+DIFERE Kuwait 1618 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1626 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1634 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Santo_Ângelo 1618 esperado Vice-Reino do Peru/Missões | veio Charruas, chanás e guaranis
+DIFERE Rivera 1618 esperado Vice-Reino do Peru/Povos | veio Charruas, chanás e guaranis
+DIFERE Túnis 1618 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1626 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1634 esperado Beilhique | veio Tunísia otomana (eialete)
+cidades46: 1790 de 1812
+DIFERE Fort-Dauphin 1635 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Fort-Dauphin 1642 esperado Betsimisarakas, betsil | veio Povos e chefias de Madagascar
+DIFERE Kharkiv 1635 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1642 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Kharkiv 1649 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Chania 1635 esperado Império Oto | veio República de Veneza
+DIFERE Chania 1642 esperado Império Oto | veio República de Veneza
+DIFERE Saarbrücken 1635 esperado Principados de N | veio Condados de Nassau
+DIFERE Saarbrücken 1642 esperado Principados de N | veio Condados de Nassau
+DIFERE Saarbrücken 1649 esperado Principados de N | veio Condados de Nassau
+DIFERE Emden 1635 esperado Principado da Frís | veio Condado da Frísia Oriental
+DIFERE Emden 1642 esperado Principado da Frís | veio Condado da Frísia Oriental
+DIFERE Emden 1649 esperado Principado da Frís | veio Condado da Frísia Oriental
+DIFERE Kuwait 1635 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1642 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1649 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Savanur 1635 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Savanur 1642 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Savanur 1649 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Túnis 1635 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1642 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1649 esperado Beilhique | veio Tunísia otomana (eialete)
+cidades45: 1665 de 1677
+DIFERE Kharkiv 1650 esperado Czarado | veio Campos Selvagens (estepe)
+DIFERE Saarbrücken 1650 esperado Principados de N | veio Condados de Nassau
+DIFERE Emden 1650 esperado Principado da Frís | veio Condado da Frísia Oriental
+DIFERE Kuwait 1650 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1655 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Kuwait 1659 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Savanur 1650 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Savanur 1655 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Savanur 1659 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Túnis 1650 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1655 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1659 esperado Beilhique | veio Tunísia otomana (eialete)
+cidades44: 1646 de 1654
+DIFERE Xiamen 1660 esperado Reino de Tung | veio Regime dos Zheng (Koxinga, leal aos Ming)
+DIFERE Fort-Dauphin 1674 esperado Betsi | veio Povos e chefias de Madagascar
+DIFERE Kuwait 1660 esperado Emirado de Bani | veio Costa do Cuaite (tribos árabes)
+DIFERE Savanur 1660 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Savanur 1671 esperado Nababado de Sav | veio Savanur (senhorio sob Bijapur)
+DIFERE Túnis 1660 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1671 esperado Beilhique | veio Tunísia otomana (eialete)
+DIFERE Túnis 1682 esperado Beilhique | veio Tunísia otomana (eialete)

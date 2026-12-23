@@ -97,8 +97,8 @@ Q='Tabriz;Marand;Maragheh;Ahar;Sarab;Khoy;Salmas;Urmia;Maku;Mahabad;Yerevan;Ejmi
 muda('cauc','1450-1467 qq: '+Q+'\n1450-1474 sv: Derbent')
 muda('basra','1450-1467 qq: Mosul;Sinjar;Erbil;Zakho\n1450-1468 qq: Baghdad;Kut;Ad Diwaniyah;Najaf;Karbala;Hillah;Badra;Ali al-Gharbi;Samarra;Samawah;Al-Rumaitha;Kirkuk;Sulaymaniyah;Tikrit;Khanaqin;Ana;Amarah')
 muda('pers',"""1450-1467 qq: Tabriz;Ardabil;Maragheh;Khoy;Urmia;Zanjan;Ahar;Mahabad;Hamadan;Kermanshah;Qazvin;Sanandaj
-1450-1451 ti: Qom;Isfahan;Shiraz;Kazerun;Tehran;Kashan;Arak;Khorramabad;Bushehr;Fasa;Abadeh;Yasuj;Shahr-e Kord;Behbahan;Saveh;Neyriz;Kerman;Yazd;Bam;Sirjan;Rafsanjan;Baft
-1452-1468 qq: Qom;Isfahan;Shiraz;Kazerun;Tehran;Kashan;Arak;Khorramabad;Bushehr;Fasa;Abadeh;Yasuj;Shahr-e Kord;Behbahan;Saveh;Neyriz;Kerman;Yazd;Bam;Sirjan;Rafsanjan;Baft
+1450-1451 ti: Qom;Isfahan;Shiraz;Kazerun;Tehran;Kashan;Arak;Khorramabad;Bushehr;Fasa;Abadeh;Yasuj;Shahr-e Kord;Behbahan;Saveh;Neyriz;Kerman;Yazd;Bam;Sirjan;Rafsanjan;Baft;Lar;Jiroft;Kahnuj
+1452-1468 qq: Qom;Isfahan;Shiraz;Kazerun;Tehran;Kashan;Arak;Khorramabad;Bushehr;Fasa;Abadeh;Yasuj;Shahr-e Kord;Behbahan;Saveh;Neyriz;Kerman;Yazd;Bam;Sirjan;Rafsanjan;Baft;Lar;Jiroft;Kahnuj
 1450-1468 tm: Semnan;Firuzkuh""")
 # Transoxiana e Afeganistão: Herat de Abul-Qasim Babur até 1457; Abu Said em Samarcanda desde 1451, em Balkh desde 1454, em Herat desde 1459, até fevereiro de 1469
 tudo('khor','p','1450-1458 tm, 1459-1468 as')

@@ -4,3 +4,4 @@ ZPT='Zanzibar e Pemba (reinos suaílis, tributários de Portugal)'; ZANZ=unary_u
 NADA=None
 # (Maurício sem colonos até 1638)
 ren(T,ZPT,'Cidades-Estado suaílis',['TZA'])   # antes dos portugueses (1503)
+ren(T,'Sultanatos das Comores','Comores (chefias locais)',['COM','FRA'])   # nome do mapa do app antes de 1500

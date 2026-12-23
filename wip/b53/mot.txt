@@ -259,7 +259,7 @@ Eleitorado do Palatinado <- fora: 25 anos 1475-1499 max 10214
 Emirado de Adrar <- Tuaregues: 25 anos 1475-1499 max 527041
 Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 1475-1499 max 16855
 Emirado de Granada <- Coroa de Castela: 4 anos 1475-1478 max 196
-Emirado de Granada <- Espanha (Coroas de Castela e Aragão): 13 anos 1479-1491 max 1090
+Emirado de Granada <- Espanha (Coroas de Castela e Aragão): 13 anos 1479-1491 max 891
 Emirado de Granada <- fora: 17 anos 1475-1491 max 27160
 Emirados mouros (Trarza, Brakna e Tagant) <- Tuaregues: 25 anos 1475-1499 max 146472
 Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 1475-1499 max 157856

@@ -133,6 +133,20 @@ Taghaza -5.0 23.6|1475 Tribos mouras;1492 Tribos mouras;1493 Império Songai
 Finale 8.34 44.17|1475 Marquesado de Finale;1601 Marquesado de Finale;1602 Espanha
 Stavropol 42.0 45.05|1475 Grande Horda;1501 Grande Horda;1502 Grande Horda Nogai
 Bela 66.3 26.23|1475 Chefias brahuis;1591 Chefias brahuis;1592 Império Mogol
+Messina 15.55 38.19|1475 Coroa de Ara;1478 Coroa de Ara;1499 Espanha
+Trapani 12.55 38.0|1475 Coroa de Ara;1499 Espanha
+Sudak 34.97 44.85|1475 Império Oto;1499 Império Oto
+Balaklava 33.6 44.52|1475 Império Oto;1499 Império Oto
+Kerch 36.47 45.35|1475 Império Oto;1499 Império Oto
+Bakhchisarai 33.86 44.75|1475 Canato da Cri;1499 Canato da Cri
+Ronda -5.16 36.74|1484 Emirado de Gra;1485 Espanha
+Vélez-Málaga -4.1 36.78|1486 Emirado de Gra;1487 Espanha
+Almería -2.46 36.84|1488 Emirado de Gra;1489 Espanha
+Budva 18.86 42.3|1475 República de Ven;1499 República de Ven
+Merv 62.0 37.66|1475 Sultanato Tim;1499 Sultanato Tim
+Pau -0.37 43.3|1475 Béarn;1499 Béarn
+Saint-Jean-Pied-de-Port -1.24 43.16|1475 Reino de Navarra;1499 Reino de Navarra
+Veliky_Ustyug 46.3 60.76|1475 Grão-Principado de Mos;1499 Grão-Principado de Mos
 Königsberg 20.51 54.71|1475 Estado da Ordem;1487 Estado da Ordem;1499 Estado da Ordem
 Varsóvia 21.01 52.23|1475 Ducado da Mas;1487 Ducado da Mas;1499 Ducado da Mas
 Durazzo 19.46 41.33|1475 República de Ven;1487 República de Ven;1499 República de Ven
@@ -752,7 +766,6 @@ Vila_Boa_de_Goiás -50.14 -15.93|1475 Povos;1487 Povos;1499 Povos
 Nuuk -51.74 64.18|1475 Groenlândia (in;1487 Groenlândia (in;1499 Groenlândia (in
 Swellendam 20.44 -34.02|1475 Povos coi;1487 Povos coi;1499 Povos coi
 Bakhchysarai 33.86 44.75|1475 Canato da Crim;1487 Canato da Crim;1499 Canato da Crim
-Merv 61.83 37.6|1475 Pérsia/Tribos;1487 Pérsia/Tribos;1499 Pérsia/Tribos
 Nagpur 79.09 21.15|1475 Reino de Deo;1487 Reino de Deo;1499 Reino de Deo
 Kottayam 76.52 9.59|1475 Principados do c;1487 Principados do c;1499 Principados do c
 Katmandu 85.32 27.71|1475 Reinos Malla;1487 Reinos Malla;1499 Reinos Malla

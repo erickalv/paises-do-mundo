@@ -1,0 +1,2 @@
+faltam []
+sobram ['Grande Perm', 'Principado de Theodoro']

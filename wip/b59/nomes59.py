@@ -121,7 +121,7 @@ rt('1325-1328',('Quios','Chios'),'Quios (Zaccaria)'); rt('1329-1345',('Quios','C
 # --- Cáucaso: Imereti à parte até 1330
 corta('1325-1329','GEO',box(41.5,41.7,43.4,43.3),'Reino de Imereti',T_('Reino da Geórgia','Geórgia'))
 # --- Ásia: Kamakura até julho de 1333, a restauração Kenmu até 1336, a corte de Yoshino desde dezembro de 1336; Phayao até 1338; Bali até 1343
-rt('1325-1332',('Xogunato Ashikaga','Corte do Sul'),'Xogunato Kamakura'); rt('1333-1335',('Xogunato Ashikaga','Corte do Sul'),'Japão (Restauração Kenmu)')
+rt('1325-1332',('Xogunato Ashikaga','Japão (xogunato','Corte do Sul'),'Xogunato Kamakura'); rt('1333-1335',('Xogunato Ashikaga','Japão (xogunato','Corte do Sul'),'Japão (Restauração Kenmu)')
 corta('1325-1337','THA',bola(99.9,19.17,.35),'Reino de Phayao',T_('Reino de Lan Na','Lan Na')); corta('1325-1342','IDN',adm('IDN','Bali'),'Reino de Bali (Bedahulu)',None)
 exec(open('africa59.py').read())
 for y in ANOS:

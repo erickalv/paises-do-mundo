@@ -60,7 +60,7 @@ cada('cem',lambda y:u(y,[RFE,BF_,BFO,BFJ],'FRA').intersection(box(-3,46.3,6,51))
 cada('gales',lambda y:NE['GBR'].intersection(box(-5.4,51.35,-2.65,53.45)),{'g':'Gales (Owain Glyndŵr)'},P=.02,minkm2=100)
 RUSN=GPM; LRD=[GDL,RDN,CZA,GPM]
 cada('les',lambda y:u(y,LRD,'LTU BLR UKR').union(u(y,tem('Reino da Polônia')+tem('Polônia'),'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'sm':'Principado de Smolensk (Yuri)','k':[('1400-1408',tem('Estado da Ordem')[0])],'c':RUSN},P=.02,minkm2=150)
-OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+tem('Reino da Polônia')+tem('Polônia')+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,53.05,23,55.4)),{'k':OTT,'p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
+OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+tem('Reino da Polônia')+tem('Polônia')+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.93,23,55.4)),{'k':OTT,'p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
 cada('les',lambda y:u(y,tem('Reino da Polônia')+tem('Polônia')+tem('Ducado da Mas'),'POL UKR').intersection(box(19.6,50,24.6,52.4)),{'mz':tem('Ducado da Mas')[0]},P=.02,minkm2=150)
 SUL_,MUS='Império Otomano (Süleyman Çelebi)','Império Otomano (Musa Çelebi)'; OTO=[IO,SUL_,MUS]; OTU=[('1400-1401 1413-1424',IO),('1402-1410',SUL_),('1411-1412',MUS)]
 EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
@@ -71,7 +71,7 @@ SIE_=[('1400-1403','Ducado de Milão (Visconti)'),('1404-1424','República de Si
 cada('hung',lambda y:(u(y,OTO,EUO).union(u(y,HUU,'HUN SVK HRV SRB BIH').intersection(box(15.5,44.4,22.9,48.6))).union(u(y,HUU,'ROU').intersection(box(20.2,45.0,22.6,47.45))).union(u(y,[VEN],'HRV BIH MNE').intersection(box(14.5,42,19,44.6)))).intersection(box(14.6,42.15,23.0,48.6)),HUG,P=.02,minkm2=60)
 cada('tran',lambda y:u(y,HUU,'HUN SVK UKR ROU SRB').union(u(y,OTO,'HUN SVK ROU')).intersection(box(19.35,45.1,26.9,49.65)),HUG,P=.02,minkm2=200)
 cada('mor',lambda y:u(y,['Despotado da Moreia'],'GRC'),{'hs':'Corinto (Hospitalários)','ac':'Acaia (Zaccaria, Tocco e arcebispo de Patras)'},P=.02,minkm2=60)
-cada('alb',lambda y:u(y,OTO+[VEN],'ALB MKD XKX KOS').union(u(y,OTO+[VEN],'ALB')).intersection(box(19.2,39.6,20.9,42.4)),{'al':'Principados albaneses (Thopia, Kastrioti, Dukagjini e outros)','va':'Vlorë e Berat (Balsha e Muzaka)','ze':'Gjirokastër (Zenevisi)','v':VEN,'o':OTU},P=.02,minkm2=60)
+cada('alb',lambda y:u(y,OTO+[VEN],'ALB MKD KOS').union(u(y,OTO+[VEN],'ALB')).intersection(box(19.2,39.6,20.9,42.4)),{'al':'Principados albaneses (Thopia, Kastrioti, Dukagjini e outros)','va':'Vlorë e Berat (Balsha e Muzaka)','ze':'Gjirokastër (Zenevisi)','v':VEN,'o':OTU},P=.02,minkm2=60)
 MSC='Mascate e Omã'
 # --- Oriente Médio, Irã e Afeganistão
 TIM=[('1400-1404','Império Timúrida (Timur)'),('1405-1424','Império Timúrida (Shah Rukh)')]; MKW='Timúridas do oeste (Omar e Abu Bakr)'
@@ -115,7 +115,7 @@ RYU=NE['JPN'].intersection(box(122.5,23.9,130.2,28.55)); poe('Reinos de Hokuzan,
 # --- Japão: os clãs até a unificação por Hideyoshi (Odawara, agosto de 1590); Coreia: a invasão de 1592-1598
 JPD={'od':'Domínio de Oda Nobunaga','hs':'Domínio de Hashiba (Toyotomi) Hideyoshi','sb':'Domínio de Shibata Katsuie','tk':'Clã Takeda','tg':'Domínio de Tokugawa Ieyasu','ho':'Clã Hōjō (Kantō)','us':'Clã Uesugi','mo':'Clã Mōri','sh':'Clã Shimazu','ot':'Clã Ōtomo','hk':'Clã Hosokawa','ry':'Clã Ryūzōji','ch':'Clã Chōsokabe','da':'Clã Date','my':'Clã Miyoshi','ik':'Ligas Ikkō-ikki (Hongan-ji)','x':'Outros domínios do Japão (período Sengoku)'}
 JPD.update({'ou':'Clã Ōuchi','am':'Clã Amago','im':'Clã Imagawa','st':'Clã Saitō','as':'Clã Asakura','az':'Clã Azai','od':'Clã Oda (Owari)','us':'Clã Nagao (Echigo)'})
-cada('jap',lambda y:NE['JPN'].intersection(box(129.2,30.9,142.1,41.6)),JPD,P=.03,minkm2=250)
+# (Japão: antes de 1467 vale o xogunato, sem zonas de clãs)
 # --- América do Norte
 cada('chich',lambda y:NE['MEX'].intersection(box(-105,20.4,-97,29.6)),{'cc':'Grande Chichimeca (zacatecos, guachichiles, pames e outros)'},P=.05,minkm2=1500)
 CBN='Colônias inglesas da América do Norte'; CANF='Nova França (Canadá)'; LUR='Luisiana (reivindicada pela França)'; CARP='Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)'

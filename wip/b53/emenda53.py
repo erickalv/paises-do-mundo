@@ -190,7 +190,7 @@ def _une(de,para,y0_,y1_,g_=None):
             t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
 _une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
 # ==== acertos só deste bloco
-REMENDA_ATE=1812   # estes blocos já saíram com o erro: corrige também os anos de 1500 em diante
+REMENDA_ATE=1917   # estes blocos já saíram com o erro: corrige também os anos de 1500 em diante
 def crenca(n,ult,r):
     """até o ano ult a religião do território n (nome atual) é r"""
     v=E[de31[n]]; d={y:q[2] for q in v.get('r') or [] for y in range(q[0],q[1]+1)}
@@ -212,6 +212,7 @@ for _n,_u,_v,_t,_r in (('Sultanato dos Majeerteen',1499,'Clãs majerteens','Clã
     ('Bahamas',1512,'Bahamas (lucaios)','Povos indígenas','Religiões tradicionais')):
     antes(_n,_u,_v,_t)
     if _r: crenca(_n,_u,_r)
+B[:]=[f for f in B if not (f['e']=='c-reino-de-chipre-veneza' and f['y1']<=1488)]   # bases britânicas de hoje: seguiam o reino de Chipre
 for _v in E.values():   # os Bani Khalid só dominam o leste da Arábia a partir de 1669
     if _v['nomes'][0][2]=='Costa do Cuaite (tribo Bani Khalid)': _v['nomes'][0][2]='Costa do Cuaite (tribos árabes)'
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual

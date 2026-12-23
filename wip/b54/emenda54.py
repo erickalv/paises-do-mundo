@@ -190,7 +190,9 @@ def _une(de,para,y0_,y1_,g_=None):
             t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
 _une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
 # ==== acertos só deste bloco
-for _n,_u,_v,_t in (('Canato de Sibir',1467,'Canato de Tiumen (Abu\'l-Khayr)','Canato'),): antes(_n,_u,_v,_t)
+for _n,_u,_v,_t in (('Mogulistão (Yunus Khan)',1461,'Mogulistão','Canato'),   # Esen Buqa II até 1462
+    ('Canato de Sibir',1467,'Canato de Tiumen (Abu\'l-Khayr)','Canato'),): antes(_n,_u,_v,_t)
+B[:]=[f for f in B if not (f['e']=='c-reino-de-chipre-veneza' and f['y1']<=1474)]   # bases britânicas de hoje: seguiam o reino de Chipre
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):

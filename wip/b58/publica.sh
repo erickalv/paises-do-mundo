@@ -2,7 +2,7 @@
 # copia o bloco pronto para o repositório (docs/ e tools/formato2/)
 set -e; R=/home/user/paises-do-mundo; B=/home/user/b58; O=$R/tools/formato2/bloco1350; D=$R/docs/bloco1350; V=$R/tools/formato2/bloco1375
 mkdir -p $O/gaz $D
-for f in $(cd $V; ls | grep -v '^gaz$\|README\|^muda\|^base1\|^ohmde$\|^alemanha'); do g=${f//57/58}; cp $B/$g $O/; done
+for f in $(cd $V; ls | grep -v '^gaz$\|README\|^muda\|^base1\|^ohmde$\|^alemanha\|^interior'); do g=${f//57/58}; cp $B/$g $O/; done
 cp $B/base1375.txt $B/gera_cidades58.py $B/cid58.txt $B/ilhas.py $B/arquipelago.py $B/cidades_arq.py $B/provas.py $O/; mkdir -p $O/ohmde; cp $B/emenda_confere.py $B/ver.py $B/onde.py $B/olha.py $B/indigenas58.py $B/indigenas.sh $B/postos58.txt $O/; cp $B/../b37/ohmde/{pega.py,monta.py,q.txt,q2.txt} $O/ohmde/
 # só as cidades usadas em pontos58.txt (GeoNames, CC BY 4.0)
 (cd $B; python3 - $O/gaz/cidades.csv <<'P'
@@ -19,5 +19,5 @@ for r in R:
 print(k,'cidades do GeoNames')
 P
 )
-(cd $B; python3 documenta.py $D); cp $B/ohm-usadas.json $D/; gzip -9nc $B/b58-formas.json > $D/formas.json.gz
+(cd $B; python3 documenta.py $D); cp $B/ohm-usadas.json $D/; xz -T3 -6 -c $B/b58-formas.json > $D/formas.json.xz
 

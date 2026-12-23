@@ -1,0 +1,19 @@
+Yury of Moscow|1303|1302|1317|1322
+Mikhail of Tver|1304|1318
+Principality of Tver|13(0|1|2)\d
+Principality of Smolensk|13(0|1)\d|Mozhaysk
+Principality of Ryazan|1301|1300|Kolomna
+Principality of Pereyaslavl-Zalessky|1302
+Battle on the Irpin River|132\d
+Gediminas|1307|1316|1321|1323|Polotsk
+Civil War in Livonia|1297|1330|1313
+Amda Seyon I|1314|1316|1321|1332
+Zagwe dynasty|1270
+Samudera Pasai Sultanate|1267|1297|1326
+Sanzan period|1314|1322
+Kingdom of Kurunegala|1300|1293|1326
+Karnat dynasty|1324
+Hazaraspids|1296|13[012]\d
+Mihrabanids|13[012]\d
+Kingdom of Georgia|13[012]\d
+Principality of Samtskhe|13[012]\d

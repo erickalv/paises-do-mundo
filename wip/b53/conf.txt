@@ -1,3 +1,2 @@
-faltam [('Sultanatos das Comores', 1475, 1499)]
-sobram ['Reino de Chipre (Lusignan, sob controle veneziano)']
-band Lorena (ocupação borgonhesa) =Estado Borgonhês (Carlos, o Temerário) [1475]
+faltam []
+sobram []

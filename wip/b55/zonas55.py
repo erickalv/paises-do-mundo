@@ -58,7 +58,7 @@ HET='Hetmanato Cossaco'
 BF_='Estado Borgonhês (Filipe, o Bom)'; cada('cem',lambda y:u(y,[RFE,BF_],'FRA').intersection(box(-3,46.3,6,51)),{'e':'França (Henrique VI da Inglaterra)'},P=.02,minkm2=60)
 RUSN=GPM; LRD=[GDL,RDN,CZA,GPM]
 cada('les',lambda y:u(y,LRD,'LTU BLR UKR').union(u(y,tem('Reino da Polônia')+tem('Polônia'),'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'sv':'Lituânia (Švitrigaila)','c':RUSN},P=.02,minkm2=150)
-OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+tem('Reino da Polônia')+tem('Polônia')+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,53.05,23,55.4)),{'k':OTT,'p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
+OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+tem('Reino da Polônia')+tem('Polônia')+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.93,23,55.4)),{'k':OTT,'p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
 cada('les',lambda y:u(y,tem('Reino da Polônia')+tem('Polônia')+tem('Ducado da Mas'),'POL UKR').intersection(box(19.6,50,24.6,52.4)),{'mz':tem('Ducado da Mas')[0]},P=.02,minkm2=150)
 EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
 TRN=HOR
@@ -68,7 +68,7 @@ SIE_='República de Siena'; cada('siena',lambda y:u(y,['República de Florença'
 cada('hung',lambda y:(u(y,[IO],EUO).union(u(y,HUU,'HUN SVK HRV SRB BIH').intersection(box(15.5,44.4,22.9,48.6))).union(u(y,HUU,'ROU').intersection(box(20.2,45.0,22.6,47.45))).union(u(y,[VEN],'HRV BIH MNE').intersection(box(14.5,42,19,44.6)))).intersection(box(14.6,42.15,23.0,48.6)),HUG,P=.02,minkm2=60)
 cada('tran',lambda y:u(y,HUU,'HUN SVK UKR ROU SRB').union(u(y,[IO],'HUN SVK ROU')).intersection(box(19.35,45.1,26.9,49.65)),HUG,P=.02,minkm2=200)
 cada('mor',lambda y:u(y,['Despotado da Moreia'],'GRC'),{'ac':'Acaia (Zaccaria, Tocco e arcebispo de Patras)'},P=.02,minkm2=60)
-LIG='Liga de Lezhë (Skanderbeg)'; cada('alb',lambda y:u(y,[IO,VEN],'ALB MKD XKX KOS').union(u(y,[IO,VEN],'ALB')).intersection(box(19.2,40.6,20.7,42.3)),{'sk':LIG,'v':VEN},P=.02,minkm2=60)
+LIG='Liga de Lezhë (Skanderbeg)'; cada('alb',lambda y:u(y,[IO,VEN],'ALB MKD KOS').union(u(y,[IO,VEN],'ALB')).intersection(box(19.2,40.6,20.7,42.3)),{'sk':LIG,'v':VEN},P=.02,minkm2=60)
 MSC='Mascate e Omã'
 # --- Oriente Médio, Irã e Afeganistão
 cada('cauc',lambda y:u(y,[PER,AQ],'AZE ARM IRN GEO').intersection(box(43.5,33.2,50.7,43)),{'qq':'Qara Qoyunlu (Ovelha Negra)','sk':'Canato de Shaki','sv':'Xirvan (xirvanxás)'},P=.03,minkm2=300)
@@ -109,7 +109,7 @@ poe('Reinos de Chūzan e Nanzan (Ryukyu)','1425-1428',NE['JPN'].intersection(box
 # --- Japão: os clãs até a unificação por Hideyoshi (Odawara, agosto de 1590); Coreia: a invasão de 1592-1598
 JPD={'od':'Domínio de Oda Nobunaga','hs':'Domínio de Hashiba (Toyotomi) Hideyoshi','sb':'Domínio de Shibata Katsuie','tk':'Clã Takeda','tg':'Domínio de Tokugawa Ieyasu','ho':'Clã Hōjō (Kantō)','us':'Clã Uesugi','mo':'Clã Mōri','sh':'Clã Shimazu','ot':'Clã Ōtomo','hk':'Clã Hosokawa','ry':'Clã Ryūzōji','ch':'Clã Chōsokabe','da':'Clã Date','my':'Clã Miyoshi','ik':'Ligas Ikkō-ikki (Hongan-ji)','x':'Outros domínios do Japão (período Sengoku)'}
 JPD.update({'ou':'Clã Ōuchi','am':'Clã Amago','im':'Clã Imagawa','st':'Clã Saitō','as':'Clã Asakura','az':'Clã Azai','od':'Clã Oda (Owari)','us':'Clã Nagao (Echigo)'})
-cada('jap',lambda y:NE['JPN'].intersection(box(129.2,30.9,142.1,41.6)),JPD,P=.03,minkm2=250)
+# (Japão: antes de 1467 vale o xogunato, sem zonas de clãs)
 # --- América do Norte
 cada('chich',lambda y:NE['MEX'].intersection(box(-105,20.4,-97,29.6)),{'cc':'Grande Chichimeca (zacatecos, guachichiles, pames e outros)'},P=.05,minkm2=1500)
 CBN='Colônias inglesas da América do Norte'; CANF='Nova França (Canadá)'; LUR='Luisiana (reivindicada pela França)'; CARP='Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)'
