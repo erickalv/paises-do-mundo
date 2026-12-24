@@ -1,0 +1,183 @@
+Frância Ocidental|900|921|Carlos III, o Simples|rei|Charles the Simple
+Frância Ocidental|922|922|Roberto I|rei|Robert I of France
+Frância Ocidental|923|924|Raul|rei|Rudolph of France
+Condado de Flandres (Balduíno II)|900|917|Balduíno II|conde|Baldwin II, Margrave of Flanders
+Condado de Flandres (Arnulfo I)|918|924|Arnulfo I|conde|Arnulf I, Count of Flanders
+Ducado da Normandia (Rollo)|911|924|Rollo|conde|Rollo
+Condado do Maine (Hugo I)|900|924|Hugo I|conde|Hugh I, Count of Maine
+Anjou (visconde Fulco I)|900|924|Fulco I|visconde|Fulk I, Count of Anjou
+Condado de Poitiers (Ademar)|900|901|Ademar|conde|County of Poitou
+Condado de Poitiers (Ebles Manzer)|902|924|Ebles Manzer|conde|Ebles Manzer
+Ducado da Aquitânia (Guilherme I, o Pio)|900|917|Guilherme I|duque|William I, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme II, o Moço)|918|924|Guilherme II|duque|William II, Duke of Aquitaine
+Ducado da Borgonha (Ricardo, o Justiceiro)|900|920|Ricardo|duque|Richard, Duke of Burgundy
+Ducado da Borgonha (Raul)|921|922|Raul|duque|Rudolph of France
+Ducado da Borgonha (Hugo, o Negro)|923|924|Hugo, o Negro|duque|Hugh the Black
+Franco-Condado (Hugo, o Negro)|923|924|Hugo, o Negro|conde|Hugh the Black
+Bretanha (Alano I)|900|906|Alano I|rei|Alan I, King of Brittany
+Bretanha (Gourmaëlon)|907|913|Gourmaëlon|conde|Gourmaëlon, Count of Cornouaille
+Alta Borgonha (Rodolfo I)|900|911|Rodolfo I|rei|Rudolph I of Burgundy
+Alta Borgonha (Rodolfo II)|912|924|Rodolfo II|rei|Rudolph II of Burgundy
+Provença (Luís, o Cego)|900|924|Luís, o Cego|rei|Louis the Blind
+Frância Oriental|900|910|Luís, o Menino|rei|Louis the Child
+Frância Oriental|911|918|Conrado I|rei|Conrad I of Germany
+Reino da Germânia|919|924|Henrique I|rei|Henry the Fowler
+Lotaríngia (Frância Ocidental)|911|921|Carlos III, o Simples|rei|Charles the Simple
+Lotaríngia (Frância Ocidental)|922|922|Roberto I|rei|Robert I of France
+Baviera (marquês Luitpoldo)|900|906|Luitpoldo|marquês|Luitpold, Margrave of Bavaria
+Ducado da Baviera (Arnulfo)|907|924|Arnulfo|duque|Arnulf, Duke of Bavaria
+Ducado da Boêmia|900|914|Spytihněv I|duque|Spytihněv I, Duke of Bohemia
+Ducado da Boêmia|915|920|Vratislau I|duque|Vratislaus I, Duke of Bohemia
+Ducado da Boêmia|921|924|Venceslau I|duque|Wenceslaus I, Duke of Bohemia
+Grande Morávia|900|906|Mojmir II|príncipe|Mojmir II of Moravia
+Principado da Hungria (Árpád)|900|906|Árpád|grão-príncipe|Árpád
+Principado da Hungria (Zoltán)|907|924|Zoltán|grão-príncipe|Zoltán of Hungary
+Ducado da Croácia (Muncimir)|900|909|Muncimir|duque|Muncimir of Croatia
+Ducado da Croácia (Tomislav)|910|924|Tomislav|duque|Tomislav of Croatia
+Zaclúmia (Miguel Višević)|910|924|Miguel Višević|príncipe|Michael of Zahumlje
+Principado da Sérvia (Petar)|900|916|Petar Gojniković|príncipe|Petar of Serbia
+Principado da Sérvia (Pavle)|917|920|Pavle Branović|príncipe|Pavle of Serbia
+Principado da Sérvia (Zaharija)|921|923|Zaharija Pribislavljević|príncipe|Zaharija of Serbia
+Império Búlgaro (Simeão I)|900|924|Simeão I|príncipe e, desde 913, czar|Simeon I of Bulgaria
+República de Veneza|900|910|Pedro Tribuno|doge|Pietro Tribuno
+República de Veneza|912|924|Orso II Participazio|doge|Orso II Participazio
+Reino da Itália (Luís III)|900|901|Luís III|rei|Louis the Blind
+Reino da Itália (Berengário I)|902|923|Berengário I|rei|Berengar I of Italy
+Reino da Itália (Rodolfo II)|922|924|Rodolfo II|rei|Rudolph II of Burgundy
+Marca da Toscana (Adalberto II)|900|914|Adalberto II|marquês|Adalbert II, Margrave of Tuscany
+Marca da Toscana (Guido)|915|924|Guido|marquês|Guy, Margrave of Tuscany
+Cápua e Benevento (Atenulfo I)|900|909|Atenulfo I|príncipe|Atenulf I of Capua
+Cápua e Benevento (Landolfo I)|910|924|Landolfo I|príncipe|Landulf I of Benevento
+Principado de Salerno (Guaimário I)|900|900|Guaimário I|príncipe|Guaimar I of Salerno
+Principado de Salerno (Guaimário II)|901|924|Guaimário II|príncipe|Guaimar II of Salerno
+Reino das Astúrias (Afonso III)|900|909|Afonso III|rei|Alfonso III of Asturias
+Reino de Leão (García I)|910|913|García I|rei|García I of León
+Reino de Leão (Ordonho II)|914|923|Ordonho II|rei|Ordoño II of León
+Reino de Leão (Fruela II)|924|924|Fruela II|rei|Fruela II of Asturias
+Galiza (Ordonho II)|910|913|Ordonho II|rei|Ordoño II of León
+Astúrias (Fruela II)|910|923|Fruela II|rei|Fruela II of Asturias
+Reino de Pamplona (Fortún Garcés)|900|904|Fortún Garcés|rei|Fortún Garcés of Pamplona
+Reino de Pamplona (Sancho I)|905|924|Sancho I|rei|Sancho I of Pamplona
+Condado de Aragão (Galindo Aznárez II)|900|921|Galindo Aznárez II|conde|Galindo Aznárez II
+Condado de Barcelona|900|910|Vifredo II Borrell|conde|Wilfred II Borrel
+Condado de Barcelona|911|924|Suniário|conde|Sunyer, Count of Barcelona
+Emirado de Córdoba|900|911|Abdullah|emir|Abdullah of Córdoba
+Emirado de Córdoba|912|924|Abderramão III|emir|Abd al-Rahman III
+Bobastro (Umar ibn Hafsun)|900|916|Umar ibn Hafsun|chefe rebelde|Umar ibn Hafsun
+Bobastro (Umar ibn Hafsun)|917|924|filhos de Umar ibn Hafsun|chefes rebeldes|Umar ibn Hafsun
+Huesca (Banu al-Tawil)|900|912|Muhammad al-Tawil|governador|Muhammad al-Tawil of Huesca
+Reino dos Anglo-Saxões (Eduardo, o Velho)|900|923|Eduardo, o Velho|rei|Edward the Elder
+Reino dos Anglo-Saxões (Etelstano)|924|924|Etelstano|rei|Æthelstan
+Mércia (Etelredo, sob Eduardo)|900|910|Etelredo|senhor dos mércios|Æthelred, Lord of the Mercians
+Mércia (Etelfleda, sob Eduardo)|911|917|Etelfleda|senhora dos mércios|Æthelflæd
+Reino de York (Ragnall)|919|920|Ragnall|rei|Ragnall ua Ímair
+Reino de York (Sitric Cáech)|921|924|Sitric Cáech|rei|Sitric Cáech
+Bamburgo (Eadwulfo)|900|912|Eadwulfo|senhor|Eadwulf II of Northumbria
+Bamburgo (Ealdred)|913|924|Ealdred|senhor|Ealdred I of Bamburgh
+Reino da Escócia|900|924|Constantino II|rei|Constantine II of Scotland
+Gwynedd e Powys (Anarawd ap Rhodri)|900|915|Anarawd ap Rhodri|rei|Anarawd ap Rhodri
+Gwynedd e Powys (Idwal Foel)|916|924|Idwal Foel|rei|Idwal Foel
+Dyfed (Llywarch ap Hyfaidd)|900|904|Llywarch ap Hyfaidd|rei|Llywarch ap Hyfaidd
+Seisyllwg (Cadell ap Rhodri)|900|904|Cadell ap Rhodri|rei|Cadell ap Rhodri
+Seisyllwg e Dyfed (Cadell e Hywel Dda)|905|908|Cadell ap Rhodri|rei|Cadell ap Rhodri
+Seisyllwg e Dyfed (Hywel Dda)|909|919|Hywel Dda|rei|Hywel Dda
+Deheubarth (Hywel Dda)|920|924|Hywel Dda|rei|Hywel Dda
+Reino da Noruega (Haroldo Cabelo Belo)|900|924|Haroldo Cabelo Belo|rei|Harald Fairhair
+Império Bizantino|900|911|Leão VI, o Sábio|imperador|Leo VI the Wise
+Império Bizantino|912|912|Alexandre|imperador|Alexander (Byzantine emperor)
+Império Bizantino|913|919|Constantino VII|imperador|Constantine VII
+Império Bizantino|920|924|Romano I Lecapeno|imperador|Romanos I Lekapenos
+Rus de Kiev (Oleg)|900|911|Oleg|príncipe|Oleg the Wise
+Rus de Kiev (Igor)|912|924|Igor|príncipe|Igor of Kiev
+Reino da Abecásia (Jorge II)|923|924|Jorge II|rei|George II of Abkhazia
+Reino da Armênia (bagrátidas)|900|913|Smbat I|rei|Smbat I of Armenia
+Reino da Armênia (bagrátidas)|914|924|Ashot II|rei|Ashot II
+Principado de Vaspurakan (Artsruni)|904|907|Gagik I|príncipe|Gagik I of Vaspurakan
+Reino de Vaspurakan (Artsruni)|908|924|Gagik I|rei|Gagik I of Vaspurakan
+Azerbaijão (sajidas)|900|900|Muhammad al-Afshin|emir|Muhammad al-Afshin
+Azerbaijão (sajidas)|901|918|Yusuf ibn Abi'l-Saj|emir|Yusuf ibn Abi'l-Saj
+Azerbaijão (sajidas)|919|921|Subuk|governador|Sajid dynasty
+Azerbaijão (sajidas)|922|924|Yusuf ibn Abi'l-Saj|emir|Yusuf ibn Abi'l-Saj
+Tarum (salaridas)|919|924|Muhammad ibn Musafir|emir|Sallarid dynasty
+Califado Abássida|900|901|Al-Mutadid|califa|Al-Mu'tadid
+Califado Abássida|902|907|Al-Muktafi|califa|Al-Muktafi
+Califado Abássida|908|924|Al-Muqtadir|califa|Al-Muqtadir
+Egito e Síria (Tulúnidas)|900|903|Harun ibn Khumarawayh|governador|Harun ibn Khumarawayh
+Egito e Síria (Tulúnidas)|904|904|Shayban ibn Ahmad ibn Tulun|governador|Shayban ibn Ahmad ibn Tulun
+Emirado Aglábida|900|901|Ibrahim II|emir|Ibrahim II of Ifriqiya
+Emirado Aglábida|903|908|Ziyadat Allah III|emir|Aghlabid dynasty
+Cabília e Constantina (kutamas de Abu Abdallah)|902|908|Abu Abdallah al-Shi'i|missionário e chefe militar|Abu Abdallah al-Shi'i
+Califado Fatímida|909|924|Al-Mahdi|califa|Abdallah al-Mahdi Billah
+Fez (Yahya III, idríssida)|900|904|Yahya III|emir|Idrisid dynasty
+Fez (Yahya IV, idríssida)|905|920|Yahya IV|emir|Idrisid dynasty
+Fez (miknasas de Musa ibn Abi al-Afiya)|921|924|Musa ibn Abi al-Afiya|governador|Miknasa
+Iêmen (ismaelitas de Ali ibn al-Fadl e Ibn Hawshab)|905|914|Ali ibn al-Fadl e Ibn Hawshab|missionários|Ali ibn al-Fadl al-Jayshani
+Império Samânida|900|906|Ismail|emir|Isma'il ibn Ahmad
+Império Samânida|907|913|Ahmad|emir|Ahmad Samani
+Império Samânida|914|924|Nasr II|emir|Nasr II
+Emirado Saffárida|900|907|Tahir|emir|Tahir ibn Muhammad ibn Amr
+Emirado Saffárida|908|909|Al-Layth ibn Ali|emir|Saffarid dynasty
+Emirado Saffárida|910|910|Muhammad ibn Ali|emir|Saffarid dynasty
+Sistão (saffáridas)|923|924|Abu Ja'far Ahmad|emir|Abu Ja'far Ahmad ibn Muhammad
+Tabaristão (alidas)|914|916|Al-Hasan al-Utrush|emir|Hasan al-Utrush
+Tabaristão (alidas)|917|924|Al-Hasan ibn al-Qasim|emir|Alid dynasties of northern Iran
+Império Rashtrakuta|900|913|Krishna II|imperador|Krishna II
+Império Rashtrakuta|914|924|Indra III|imperador|Indra III
+Império Chola|900|906|Aditya I|rei|Aditya I
+Império Chola|907|924|Parantaka I|rei|Parantaka I
+Vengi (Bhima I)|900|921|Bhima I|rei|Eastern Chalukyas
+Vengi (Amma I)|922|924|Amma I|rei|Eastern Chalukyas
+Império Khmer|900|909|Yasovarman I|rei|Yasovarman I
+Império Khmer|910|922|Harshavarman I|rei|Harshavarman I
+Império Khmer|923|924|Ishanavarman II|rei|Ishanavarman II
+Vietnã (Tĩnh Hải quân, clã Khúc)|905|906|Khúc Thừa Dụ|governador militar|Khúc Thừa Dụ
+Vietnã (Tĩnh Hải quân, clã Khúc)|907|916|Khúc Hạo|governador militar|Khúc Hạo
+Vietnã (Tĩnh Hải quân, clã Khúc)|917|924|Khúc Thừa Mỹ|governador militar|Khúc Thừa Mỹ
+Goguryeo Posterior (Gung Ye)|901|903|Gung Ye|rei|Gung Ye
+Majin (Gung Ye)|904|910|Gung Ye|rei|Gung Ye
+Taebong (Gung Ye)|911|917|Gung Ye|rei|Gung Ye
+Reino de Goryeo|918|924|Taejo|rei|Taejo of Goryeo
+Baekje Posterior|900|924|Gyeon Hwon|rei|Kyŏn Hwŏn
+Dinastia Tang (corte de Chang'an)|900|902|Zhaozong|imperador|Emperor Zhaozong of Tang
+Dinastia Tang (domínio de Zhu Wen)|900|906|Zhu Wen|governador militar|Zhu Wen
+Liang Posterior (Cinco Dinastias)|907|911|Zhu Wen|imperador|Zhu Wen
+Liang Posterior (Cinco Dinastias)|912|912|Zhu Yougui|imperador|Zhu Yougui
+Liang Posterior (Cinco Dinastias)|913|922|Zhu Youzhen|imperador|Zhu Youzhen
+Tang Posterior (Cinco Dinastias)|923|924|Zhuangzong|imperador|Emperor Zhuangzong of Later Tang
+Jin (Li Keyong e Li Cunxu)|900|907|Li Keyong|príncipe de Jin|Li Keyong
+Jin (Li Keyong e Li Cunxu)|908|922|Li Cunxu|príncipe de Jin|Emperor Zhuangzong of Later Tang
+Youzhou (Liu Rengong e Liu Shouguang)|900|906|Liu Rengong|governador militar|Liu Rengong
+Youzhou (Liu Rengong e Liu Shouguang)|907|910|Liu Shouguang|governador militar|Liu Shouguang
+Yan (Liu Shouguang)|911|912|Liu Shouguang|imperador|Liu Shouguang
+Chengde (Wang Rong)|900|909|Wang Rong|governador militar|Wang Rong (warlord)
+Zhao (Wang Rong)|910|920|Wang Rong|príncipe|Wang Rong (warlord)
+Yiwu (Wang Chuzhi)|900|920|Wang Chuzhi|governador militar|Wang Chuzhi
+Weibo (clã Luo)|900|909|Luo Shaowei|governador militar|Luo Shaowei
+Qi (Li Maozhen)|900|922|Li Maozhen|governador militar e príncipe de Qi|Li Maozhen
+Pinglu (Wang Shifan)|900|904|Wang Shifan|governador militar|Wang Shifan
+Sichuan (Wang Jian)|900|906|Wang Jian|governador militar|Wang Jian (Former Shu)
+Shu Anterior|907|917|Wang Jian|imperador|Wang Jian (Former Shu)
+Shu Anterior|918|924|Wang Zongyan|imperador|Wang Zongyan
+Huainan (Yang Xingmi)|900|901|Yang Xingmi|governador militar|Yang Xingmi
+Reino de Wu (Yang)|902|904|Yang Xingmi|príncipe|Yang Xingmi
+Reino de Wu (Yang)|905|907|Yang Wo|príncipe|Yang Wo
+Reino de Wu (Yang)|908|919|Yang Longyan|príncipe e, desde 919, rei|Yang Longyan
+Reino de Wu (Yang)|920|924|Yang Pu|rei|Yang Pu
+Zhejiang (Qian Liu)|900|906|Qian Liu|governador militar|Qian Liu
+Reino de Wuyue|907|924|Qian Liu|rei|Qian Liu
+Fujian (clã Wang)|900|908|Wang Shenzhi|governador militar|Wang Shenzhi
+Reino de Min|909|924|Wang Shenzhi|rei|Wang Shenzhi
+Hunan (Ma Yin)|900|906|Ma Yin|governador militar|Ma Yin
+Reino de Chu (Ma)|907|924|Ma Yin|rei|Ma Yin
+Jingnan (Nanping)|913|924|Gao Jixing|príncipe|Gao Jixing
+Jiangxi (Zhong Chuan)|900|905|Zhong Chuan|governador militar|Zhong Chuan
+Ezhou (Du Hong)|900|904|Du Hong|governador militar|Du Hong
+Xiangyang (Zhao Kuangning)|900|904|Zhao Kuangning|governador militar|Zhao Kuangning
+Ganzhou (Lu Guangchou e Tan Quanbo)|900|909|Lu Guangchou|governador|Lu Guangchou
+Ganzhou (Lu Guangchou e Tan Quanbo)|912|917|Tan Quanbo|governador|Tan Quanbo
+Qinghai (Liu Yin)|905|910|Liu Yin|governador militar|Liu Yin (Southern Han)
+Qinghai (Liu Yan)|911|916|Liu Yan|governador militar|Liu Yan (emperor)
+Han do Sul|917|924|Liu Yan|imperador|Liu Yan (emperor)
+Quitanos|901|906|Abaoji|chefe militar|Abaoji
+Quitanos (Abaoji)|907|915|Abaoji|cã|Abaoji
+Dinastia Liao (quitanos)|916|924|Taizu (Abaoji)|imperador|Abaoji

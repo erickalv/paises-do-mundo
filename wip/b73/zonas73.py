@@ -33,7 +33,7 @@ WP='Wikipedia: '
 
 def f35(n): return f37(n)
 _b=lambda *c:[(a,b,f) for a,b,f in c]
-def u(y,nomes,paises): return uni(y,set(nomes),paises)
+def u(y,nomes,paises): return uni(y,{m for n in nomes for m in ([n] if n is None or isinstance(n,str) else [q for _,q in n])},paises)   # um nome pode ser uma lista (anos, nome)
 POLX=sorted({n for y in D for a in D[y] if a!='Z' for n,_,_ in D[y][a] if n and n.startswith(('Reino da Polônia','Polônia'))})   # todos os nomes da Polônia neste bloco, com ou sem o governante
 def zpts(nome,t,dom,p,fac,fonte,**k):
     """zona por pontos escritos aqui: p(y) -> pontos"""
@@ -92,7 +92,7 @@ MSC='Mascate e Omã'
 # --- Oriente Médio, Irã e Afeganistão
 TIM='Império Timúrida (Timur)'; MKW='Timúridas do oeste (Omar e Abu Bakr)'; JLI='Sultanato Jalaírida'; CHO='Emirado dos Chobânidas'; CGT='Canato de Chagatai'; ILK='Ilcanato'; ILKL=IMG; CGTL=IMG; KWA=[('975-994','Gurganj (mamúnidas)'),('995-999','Corásmia (Mamúnidas)')]; KWG='Império Corásmio (Ghiyath al-Din)'; ELD='Atabeis do Azerbaijão (eldiguzidas)'; AHM='Maragheh (ahmadilis)'; GHU='Reino Ghúrida (chefes locais)'; SAN='Khorasan (Chaghri Beg)'; MHK='Khorasan (Mahmud Khan)'; HER_='Herat (emires turcos)'; YLD='Ghazni (Tajuddin Yildiz)'; NSR='Sistão (maliques nasridas)'; INT='Sistão (Inaltigin)'; GEO_='Reino da Geórgia'; TTM='Khorasan ocidental e Gorgan (Togha Temür)'
 MZF='Yazd (Muzafáridas)'
-cada('cauc',W('AZE ARM'),{'arm_':'Reino da Armênia (Ani)','bz':BIZ,'tr_':[('975-980','Azerbaijão e Tarum (salaridas)'),('981-999','Tarum e Zanjan (salaridas)')],'rw_':'Azerbaijão (rauádidas)','xg_':'Ganja (xadádidas)','sj':SJI,'siu':[('975-986','Principado de Siuni'),('987-999','Reino de Siuni (Kapan)')],'ez':ELD,'am_':AHM,'kg_':KWG,'il':ILKL,'kw':KWA,'ge':GEO_,'ht_':'Reino da Caquétia e Herécia','td_':'Reino de Tashir-Dzoraget','sh':TIM,'jl':JLI,'mk':MKW,'qq':'Qara Qoyunlu (Ovelha Negra)','sk':'Canato de Shaki','sv':'Xirvan (xirvanxás)','cb':CHO,'hd':HOO},P=.03,minkm2=300)
+cada('cauc',W('AZE ARM'),{'arm_':'Reino da Armênia (Ani)','bz':BIZ,'tr_':[('975-980','Azerbaijão e Tarum (salaridas)'),('981-999','Tarum e Zanjan (salaridas)')],'rw_':'Azerbaijão (rauádidas)','xg_':'Ganja (xadádidas)','sj':SJI,'siu':[('975-986','Principado de Siuni'),('987-999','Reino de Siuni (Kapan)')],'ez':ELD,'am_':AHM,'kg_':KWG,'il':ILKL,'kw':KWA,'ge':GEO_,'ht_':'Reino de Herécia','td_':'Reino de Tashir-Dzoraget','sh':TIM,'jl':JLI,'mk':MKW,'qq':'Qara Qoyunlu (Ovelha Negra)','sk':'Canato de Shaki','sv':'Xirvan (xirvanxás)','cb':CHO,'hd':HOO},P=.03,minkm2=300)
 cada('basra',NE['IRQ'],{'kz_':'Cuzistão e Baçorá (búyida Taj al-Dawla)','hm_':'Mosul (hamdânidas)','bu_':[('975-976','Iraque (búyida Izz al-Dawla)'),('977-982','Emirado Búyida (Adud al-Dawla)'),('983-986','Iraque (búyida Samsam al-Dawla)'),('987-988','Emirado Búyida (Sharaf al-Dawla)'),('989-997','Iraque e Cuzistão (búyida Baha al-Dawla)'),('998-999','Emirado Búyida (Baha al-Dawla)')],'bsi':'Bagdá (al-Basasiri, pelos fatímidas)','sj':SJI,'uq_':'Mosul (uqáilidas)','sl':'Sultanato Aiúbida (Saladino)','mo_':MOS,'ea':'Sultanato Aiúbida (Al-Adil)','ab':'Califado Abássida','er_':MOS,'as_':'Sultanato Aiúbida (Al-Adil)','zs_':'Sinjar (zênguidas)','lu':MOS,'il':ILKL,'sh':TIM,'qq':'Qara Qoyunlu (Ovelha Negra)','jl':JLI,'mu':'Emirado de Baçorá (Al Mughamis)','pe':PER,'o':IO,'aq':AQ},P=.03,minkm2=300)
 CBK='Cabul e Kandahar (mogóis, sob Kamran e Humayun)'; CBB='Cabul (Babur)'; ARG_='Cabul e Kandahar (dinastia Arghun)'; HTI='Sultanato Timúrida de Herat'
 PHM='Balkh e Kandahar (Pir Muhammad)'

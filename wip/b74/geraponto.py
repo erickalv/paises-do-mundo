@@ -92,8 +92,15 @@ tudo('tun','zi_','950-971 ft_, 972-974 zi_'); muda('saara','950-957 yl_, 958-971
 muda('mar','950-973 id_, 974 cc_: Ksar el-Kebir;Ouezzane;Al Hoceima Sul;Tétouan;Chefchaouen'); tudo('mar','cc_','950-958 fz_, 959-973 ft_, 974 cc_'); tudo('mar','mi_','950-958 mi_, 959-962 ft_, 963-974 mi_')
 # China: a costa norte do Jiang dos Tang do Sul até 958; Shu, Chu, Jingnan e Han do Sul até os Song os tomarem; Taiyuan só separada desde 951; os distritos ao sul de Pequim (Ying e Mo) dos Liao até 959
 tudo('china','nh_','950 yu, 951-974 nh_')
+muda('china',"""950-974 st_: Zhenjiang;Wuxi;Changzhou
+950-973 st_, 974 yu: Ma'anshan;Chizhou
+950-957 st_, 958-974 yu: Hexian;Gaoyou;Yancheng;Wuhan
+950-962 hn_, 963-974 yu: Xiangtan
+950-970 sh2_, 971-974 yu: Shantou;Baise
+950 hn_, 951-970 sh2_, 971-974 yu: Hechi""")
 junta('china','CN',"""st_ 950-957, yu 958-974: Yangzhou@32.39,119.42;Taizhou JS@32.46,119.92;Huai'an@33.5,119.14;Chuzhou@32.3,118.32;Hefei@31.86,117.28;Shouxian@32.58,116.78;Lu'an@31.74,116.52;Anqing@30.53,117.05;Huanggang@30.45,114.87;Qichun@30.23,115.43;Bengbu@32.93,117.36
-yu 950-974: Xuzhou@34.26,117.19;Suqian@33.96,118.28;Suzhou AH@33.64,116.98;Fuyang@32.9,115.82;Xinyang@32.13,114.07;Anlu@31.26,113.69;Xiangyang@32.03,112.14;Suizhou@31.69,113.37;Hanyang@30.55,114.2;Ankang@32.69,109.02;Shangluo@33.87,109.94;Xi'an@34.27,108.95;Luoyang@34.62,112.45;Kaifeng@34.8,114.31;Linfen@36.09,111.52;Changzhi@36.2,113.12;Shijiazhuang@38.04,114.51;Xingtai@37.07,114.5;Dezhou@37.44,116.36;Jinan@36.65,117.0
+st_ 950-957, yu 958-974: Hanyang@30.55,114.2
+yu 950-974: Xuzhou@34.26,117.19;Suqian@33.96,118.28;Suzhou AH@33.64,116.98;Fuyang@32.9,115.82;Xinyang@32.13,114.07;Anlu@31.26,113.69;Xiangyang@32.03,112.14;Suizhou@31.69,113.37;Ankang@32.69,109.02;Shangluo@33.87,109.94;Xi'an@34.27,108.95;Luoyang@34.62,112.45;Kaifeng@34.8,114.31;Linfen@36.09,111.52;Changzhi@36.2,113.12;Shijiazhuang@38.04,114.51;Xingtai@37.07,114.5;Dezhou@37.44,116.36;Jinan@36.65,117.0
 st_ 950-974: Wuhan Leste@30.4,114.45;Xianning@29.84,114.32
 sh_ 950-964, yu 965-974: Chengdu@30.66,104.06;Mianyang@31.47,104.68;Guangyuan@32.44,105.84;Hanzhong@33.07,107.03;Leshan@29.55,103.77;Yibin@28.75,104.64;Luzhou@28.87,105.44;Chongqing@29.56,106.55;Nanchong@30.84,106.11;Dazhou@31.21,107.47;Wanzhou@30.81,108.41;Fengjie@31.02,109.46;Fuling@29.72,107.39;Ya'an@29.98,103.0
 sh_ 950-954, yu 955-974: Tianshui@34.58,105.72;Longnan@33.39,104.92;Fengxian@33.91,106.52

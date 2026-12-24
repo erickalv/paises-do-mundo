@@ -101,8 +101,9 @@ Reino da Abecásia (Leão III)|957|966|Leão III|rei|Leon III of Abkhazia
 Reino da Abecásia (Demétrio III)|967|974|Demétrio III|rei|Demetrius III of Abkhazia
 Tao (Adarnase V)|950|960|Adarnase V|príncipe|Principality of Tao-Klarjeti
 Tao (David III)|966|974|David III|príncipe|David III of Tao
-Reino da Armênia (Ani)|950|952|Abas I|rei|Abas I of Armenia
-Reino da Armênia (Ani)|953|974|Ashot III|rei|Ashot III
+Reino da Armênia (bagrátidas)|950|952|Abas I|rei|Abas I of Armenia
+Reino da Armênia (bagrátidas)|953|960|Ashot III|rei|Ashot III
+Reino da Armênia (Ani)|961|974|Ashot III|rei|Ashot III
 Reino de Kars (Mushegh)|962|974|Mushegh|rei|Kingdom of Kars
 Azerbaijão e Tarum (salaridas)|950|956|Marzuban|emir|Marzuban ibn Muhammad
 Alepo (Sayf al-Dawla)|950|966|Sayf al-Dawla|emir|Sayf al-Dawla

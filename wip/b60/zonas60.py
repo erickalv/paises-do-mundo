@@ -33,7 +33,7 @@ WP='Wikipedia: '
 
 def f35(n): return f37(n)
 _b=lambda *c:[(a,b,f) for a,b,f in c]
-def u(y,nomes,paises): return uni(y,set(nomes),paises)
+def u(y,nomes,paises): return uni(y,{m for n in nomes for m in ([n] if n is None or isinstance(n,str) else [q for _,q in n])},paises)   # um nome pode ser uma lista (anos, nome)
 POLX=sorted({n for y in D for a in D[y] if a!='Z' for n,_,_ in D[y][a] if n and n.startswith(('Reino da Polônia','Polônia'))})   # todos os nomes da Polônia neste bloco, com ou sem o governante
 def zpts(nome,t,dom,p,fac,fonte,**k):
     """zona por pontos escritos aqui: p(y) -> pontos"""

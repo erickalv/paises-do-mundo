@@ -261,6 +261,15 @@ def regras(NE):
     (box(8.5,53.3,11.4,54.6),{'Ducado de Holstein (Dinamarca)'},[(1300,1459,'@9.9,54.2')]),
     (box(7.3,50.3,8.1,51),{'Margraviato de Brandemburgo-Ansbach','Margraviato de Brandemburgo-Ansbach (com Kulmbach)'},[(1300,1740,'Condados de Sayn-Wittgenstein')]),
     (box(10.8,49.6,12.4,50.6),{'Margraviato de Brandemburgo-Kulmbach'},[(1300,1397,'@10.57,49.3')]),
+    # planalto de Khorat com os khmers até c. 1374 (Cliopatria); Tak com Sukhothai. Wikipedia: Ayutthaya Kingdom, Sukhothai Kingdom
+    (NE['THA'].intersection(box(101.2,13.9,105.8,18.6)).difference(box(101.2,17.3,101.9,18.6)),{'Reino de Ayutthaya (Sião)'},[(1000,1374,'@105.0,12.6')]),
+    (NE['THA'].intersection(box(97.3,15.6,99.9,18)),{'Reino de Ayutthaya (Sião)'},[(1000,1374,'@99.71,17.01')]),
+    # sobras de linha: Ilam com os atabeis do Luristão, a costa de Mocha a Adem com os rassúlidas (1229-1454), Ghat com os tuaregues, Serres com a Sérvia antes dos otomanos, o Dniestre médio com a Horda. Wikipedia: Atabegs of Luristan, Rasulid dynasty, Ghat, Serbian Empire
+    (box(46,31.5,50.2,34.2),{'Yazd e Kerman (Muzafáridas)','Fars, Isfahan e Kerman (Muzafáridas)'},[(1300,1392,'@48.35,33.49')]),
+    (box(43.2,12.5,45.4,13.5),{'Sultanatos do Sul da Arábia'},[(1229,1453,'@44.02,13.58')]),
+    (box(9.3,23.8,11.9,26.9),{'Tribos da Tripolitânia e da Cirenaica'},[(1000,1657,'Tuaregues')]),
+    (box(22.5,40.6,25,42),{'Império Otomano'},[(1300,1352,'@23.55,41.09')]),
+    (box(28.2,47.5,29.6,48.4),{'Reino da Polônia'},[(1300,1361,'Horda de Ouro')]),
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,

@@ -60,7 +60,7 @@ corta('1325-1328','DEU POL',bola(15.0,51.12,.25),'Ducados de Świdnica e Jawor',
 HA2='Terras dos Habsburgo (Alberto II)'; HBN=lambda y:'Terras dos Habsburgo (Frederico, o Belo)' if y<1330 else 'Terras dos Habsburgo (Alberto II e Otão)' if y<1339 else HA2
 TIW='Condado do Tirol (Margarida e os Wittelsbach)'; HTK='Tirol, Caríntia e Carníola (Henrique)'
 corta('1325-1334','AUT ITA SVN',adm('AUT','Kärnten').union(NE['SVN'].intersection(box(13.6,45.35,15.05,46.55))),HTK,[HA2]); ren('1325-1334',TIW,HTK); ren('1335-1340',TIW,'Condado do Tirol (Margarida e João Henrique)')
-CHF=T_('Antiga Conf'); corta('1325-1331','CHE',adm('CHE','Luzern','Lucerne'),HA2,CHF); ren('1325-1329',HA2,HBN(1325)); ren('1330-1338',HA2,HBN(1330))
+CHF=T_('Antiga Conf'); corta('1325-1331','CHE',adm('CHE','Lucerne'),HA2,CHF); ren('1325-1329',HA2,HBN(1325)); ren('1330-1338',HA2,HBN(1330))
 # Baviera: a Alta de Luís IV; a Baixa à parte até dezembro de 1340; tudo de Luís IV até outubro de 1347 e dos filhos até a partilha de setembro de 1349; o Palatinado com ele até a paz de Pavia (agosto de 1329)
 ABV='Alta Baviera (Luís V e Meinardo)'; BAE='Ducado da Baviera (Estêvão II)'
 ren('1325-1339',BAE,'Baixa Baviera (Henrique XIV, Otão IV e Henrique XV)'); ren('1325-1339',ABV,'Alta Baviera (Luís IV)'); ren('1340-1346',ABV,'Ducado da Baviera (Luís IV)'); ren('1340-1346',BAE,'Ducado da Baviera (Luís IV)')
@@ -122,6 +122,8 @@ rt('1325-1328',('Quios','Chios'),'Quios (Zaccaria)'); rt('1329-1345',('Quios','C
 corta('1325-1329','GEO',box(41.5,41.7,43.4,43.3),'Reino de Imereti',T_('Reino da Geórgia','Geórgia'))
 # --- Ásia: Kamakura até julho de 1333, a restauração Kenmu até 1336, a corte de Yoshino desde dezembro de 1336; Phayao até 1338; Bali até 1343
 rt('1325-1332',('Xogunato Ashikaga','Japão (xogunato','Corte do Sul'),'Xogunato Kamakura'); rt('1333-1335',('Xogunato Ashikaga','Japão (xogunato','Corte do Sul'),'Japão (Restauração Kenmu)')
+AY_=T_('Reino de Ayutthaya'); KH_=um('Reino do Camboja','Império Khmer')   # Ayutthaya é de março de 1351: o planalto de Khorat era khmer (Cliopatria até 1374) e Tak, de Sukhothai
+if AY_: corta(T,'THA LAO KHM',box(101.2,13.0,105.8,18.6),KH_,AY_); corta(T,'THA MMR',None,T_('Reino de Sukhothai')[0],AY_)
 corta('1325-1337','THA',bola(99.9,19.17,.35),'Reino de Phayao',T_('Reino de Lan Na','Lan Na')); corta('1325-1342','IDN',adm('IDN','Bali'),'Reino de Bali (Bedahulu)',None)
 # --- Moscou de Daniel e dos filhos: principado pequeno dentro das terras do grão-príncipe de Vladimir até 1327 (funda.txt dá o nome Vladimir ao grão-principado). Wikipedia: Principality of Moscow, Daniel of Moscow, Yury of Moscow
 corta('1325-1327','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4),bola(36.02,55.5,.35)]),'Principado de Moscou',[GPM])

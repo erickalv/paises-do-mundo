@@ -93,6 +93,7 @@ corta('925-926','ESP',e_('Melilla'),'Emirado de Nekor',None); corta('925-930','E
 IN_=um('Reino da Inglaterra (Eadred)','Reino da Inglaterra'); YO_=um('Reino de York'); CINCO=adm('GBR','Lincolnshire','Nottinghamshire','Derbyshire','Leicestershire','Nottingham','Derby','Leicester','Rutland')
 AE,ED='Reino da Inglaterra (Etelstano)','Reino da Inglaterra (Edmundo I)'
 ren('925-926',IN_,'Reino dos Anglo-Saxões (Etelstano)'); ren('927-938',IN_,AE); ren('939-945',IN_,ED)
+corta('925-926','GBR',box(-2.75,54.62,-1.0,56.2),'Bamburgo (Ealdred)',['Reino dos Anglo-Saxões (Etelstano)'])   # Ealdred só se submete em julho de 927 (Eamont)
 for t_,n_ in (('925-926','Reino de York (Sitric Cáech)'),('927-938',AE),('939-940','Reino de York (Olavo Guthfrithson)'),('944-945',ED),('946',IN_),('947','Reino de York (Érico Machado Sangrento)'),('948',IN_)): ren(t_,YO_,n_)
 corta('940','GBR',CINCO,'Reino de York (Olavo Guthfrithson)',[ED]); corta('941','GBR',CINCO,YO_,[ED])
 NO_=um('Reino da Noruega'); ren('925-931',NO_,'Reino da Noruega (Haroldo Cabelo Belo)'); ren('932-933',NO_,'Reino da Noruega (Érico Machado Sangrento)')

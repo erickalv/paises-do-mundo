@@ -77,7 +77,8 @@ for r_ in ('cauc','pers'):
     muda(r_,'925-949 tr_: Zanjan'); tudo(r_,'tr_','925-929 sj_, 930-937 mf_, 938-941 dy_, 942-949 tr_')
 # Pérsia: Ray, Isfahan, Tabaristão e Gorgan mudam de mão entre samânidas, alidas, Asfar, ziaridas, Makan e búyidas
 muda('pers',"""925-930 ab_, 931-934 mz_, 935-937 ry_, 938-939 zy_, 940-949 ry_: Isfahan;Kashan;Shahr-e Kord;Yazd
-925 ab_, 926-927 sm_, 928-929 as_, 930-934 mz_, 935-939 zy_, 940 sm_, 941-942 zy_, 943-944 ry_, 945-946 sm_, 947-949 ry_: Tehran;Qom;Saveh;Qazvin;Semnan;Damghan;Arak
+925 sj_, 926-927 sm_, 928-929 as_, 930-934 mz_, 935-939 zy_, 940 sm_, 941-942 zy_, 943-944 ry_, 945-946 sm_, 947-949 ry_: Tehran;Qom;Saveh;Qazvin;Arak
+925-927 sm_, 928-929 as_, 930-934 mz_, 935-939 zy_, 940 sm_, 941-942 zy_, 943-944 ry_, 945-946 sm_, 947-949 ry_: Semnan;Damghan
 925-930 ab_, 931-934 mz_, 935-942 zy_, 943-949 ry_: Khorramabad;Kermanshah;Sanandaj;Hamadan
 925-927 ad_, 928-929 as_, 930 mk_, 931-934 mz_, 935-942 zy_, 943-946 hf_, 947 zy_, 948 ry_, 949 zy_: Sari;Amol;Babol;Nowshahr
 925-927 ad_, 928-929 as_, 930 mk_, 931-932 mz_, 933-934 sm_, 935 zy_, 936-939 mk_, 940-942 sm_, 943-946 hf_, 947 zy_, 948 ry_, 949 zy_: Shahrud;Gorgan;Gonbad

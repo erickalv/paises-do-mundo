@@ -33,7 +33,7 @@ WP='Wikipedia: '
 
 def f35(n): return f37(n)
 _b=lambda *c:[(a,b,f) for a,b,f in c]
-def u(y,nomes,paises): return uni(y,set(nomes),paises)
+def u(y,nomes,paises): return uni(y,{m for n in nomes for m in ([n] if n is None or isinstance(n,str) else [q for _,q in n])},paises)   # um nome pode ser uma lista (anos, nome)
 POLX=sorted({n for y in D for a in D[y] if a!='Z' for n,_,_ in D[y][a] if n and n.startswith(('Reino da Polônia','Polônia'))})   # todos os nomes da Polônia neste bloco, com ou sem o governante
 def zpts(nome,t,dom,p,fac,fonte,**k):
     """zona por pontos escritos aqui: p(y) -> pontos"""
@@ -89,13 +89,14 @@ MSC='Mascate e Omã'
 # --- Oriente Médio, Irã e Afeganistão
 TIM='Império Timúrida (Timur)'; MKW='Timúridas do oeste (Omar e Abu Bakr)'; JLI='Sultanato Jalaírida'; CHO='Emirado dos Chobânidas'; CGT='Canato de Chagatai'; ILK='Ilcanato'; ILKL=IMG; CGTL=IMG; KWA='Império Corásmio (Tekish)'; KWG='Império Corásmio (Ghiyath al-Din)'; ELD='Atabeis do Azerbaijão (eldiguzidas)'; AHM='Maragheh (ahmadilis)'; GHU='Império Ghúrida (Ghiyath e Muizz al-Din)'; YLD='Ghazni (Tajuddin Yildiz)'; NSR='Sistão (maliques nasridas)'; INT='Sistão (Inaltigin)'; GEO_='Reino da Geórgia'; TTM='Khorasan ocidental e Gorgan (Togha Temür)'
 MZF='Yazd (Muzafáridas)'
+SJI=[('1175-1190','Sultanato Seljúcida do Iraque (sob os eldiguzidas)'),('1191-1193','Sultanato Seljúcida do Iraque (Tughril III)')]
 cada('cauc',W('AZE ARM'),{'sj':SJI,'ez':ELD,'am_':AHM,'kg_':KWG,'il':ILKL,'kw':KWA,'ge':GEO_,'sh':TIM,'jl':JLI,'mk':MKW,'qq':'Qara Qoyunlu (Ovelha Negra)','sk':'Canato de Shaki','sv':'Xirvan (xirvanxás)','cb':CHO,'hd':HOO},P=.03,minkm2=300)
 cada('basra',NE['IRQ'],{'sj':SJI,'sl':'Sultanato Aiúbida (Saladino)','mo_':'Mosul (zênguidas)','ea':'Sultanato Aiúbida (Al-Adil)','ab':'Califado Abássida','er_':[('1175-1189','Erbil (begteginidas)'),('1190-1199','Erbil (Gökböri)')],'as_':'Sultanato Aiúbida (Al-Adil)','zs_':'Sinjar (zênguidas)','lu':'Mosul (zênguidas)','il':ILKL,'sh':TIM,'qq':'Qara Qoyunlu (Ovelha Negra)','jl':JLI,'mu':'Emirado de Baçorá (Al Mughamis)','pe':PER,'o':IO,'aq':AQ},P=.03,minkm2=300)
 CBK='Cabul e Kandahar (mogóis, sob Kamran e Humayun)'; CBB='Cabul (Babur)'; ARG_='Cabul e Kandahar (dinastia Arghun)'; HTI='Sultanato Timúrida de Herat'
 PHM='Balkh e Kandahar (Pir Muhammad)'
 CBN_=tem('Canato de Bukhara')+tem('Canatos uzbeques')+tem('Tasquente')
 # --- Transoxiana: Xaibani Khan, Babur e os cãs mogóis
-QKH='Kara Khitai (Liao Ocidental)'; SJI=[('1175-1190','Sultanato Seljúcida do Iraque (sob os eldiguzidas)'),('1191-1193','Sultanato Seljúcida do Iraque (Tughril III)')]; SSH='Khorasan (Sultan Shah)'; NIS='Emirado de Nishapur (Toghan-Shah)'; BVN='Mazandarão (bavandidas)'; BLK='Balkh (vassala dos Kara Khitai)'
+QKH='Kara Khitai (Liao Ocidental)'; SSH='Khorasan (Sultan Shah)'; NIS='Emirado de Nishapur (Toghan-Shah)'; BVN='Mazandarão (bavandidas)'; BLK='Balkh (vassala dos Kara Khitai)'
 cada('tra',W('AFG TJK UZB KGZ TKM KAZ'),{'ss_':SSH,'ni_':NIS,'bk_':BLK,'og_':'Oguzes do Khorasan','gh':GHU,'yl':YLD,'ns_':NSR,'kw':KWA,'ql':'Ghazni (qarlughidas)','bdx':'Badakhshan (xás locais)','kk':'Canato Caracânida (vassalo dos Kara Khitai)','qi_':QKH,'ca_':'Carlucos (vassalos dos Kara Khitai)','na_':'Naimanes','cg':IMG,'cu':CUM,'sib_':'Povos da Sibéria (evenques, iacutos, samoiedos e outros)'},P=.04,minkm2=900)
 # --- Pérsia: a conquista de Ismail, ano a ano; leste da Anatólia: Aq Qoyunlu, safávidas, mamelucos, Dulkadir e Ramadan
 cada('pers',NE['IRN'],{'sj':SJI,'ni_':NIS,'ss_':SSH,'ks_':'Sultanato Seljúcida de Kerman','sh_':'Cuzistão (afshares de Shumla)','ez':ELD,'am_':AHM,'kg_':KWG,'gh':GHU,'bv_':'Mazandarão (bavandidas)','ok_':'Kerman (oguzes)','ns_':NSR,'x':'Hormuz e Macrã (chefes locais)','kw':KWA,'isf':'Isfahan (senhores locais)','in_':INT,'ab':'Califado Abássida','nz':'Estado nizari (Alamut)','sg_':'Fars (Salgúridas)','qk':'Kerman (Qutlugh-khânidas)','il':ILKL,'cb':CHO,'hd':HOO,'ij':'Fars (Injuídas)','kq':'Kerman (Qutb al-Din)','tt':TTM,'mz':MZF,'lk':'Luristão (atabeis de Lur-i Kuchik)','kt':'Herat (dinastia Kart)','mi':'Sistão (Mihrabânidas)','sb':'Sarbadares (Sabzevar)','jq':'Jauni Qurban (Tus e Mashhad)','av':'Astarabad (Amir Vali)','fa':'Fars e Isfahan (príncipes timúridas)','jl':JLI,'qq':'Qara Qoyunlu (Ovelha Negra)','sh':TIM,'ti':'Pérsia central (timúrida Muhammad)','as':'Império Timúrida (Abu Said)','aq':AQ,'pe':PER,'tm':HTI,'uz':UZH,'gl':'Principados do Cáspio (Gilan e Mazandaran)','ms':"Emirado Musha'sha' (Hoveyzeh)"},P=.04,minkm2=600)

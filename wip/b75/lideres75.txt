@@ -6,7 +6,8 @@ Ducado da Normandia (Guilherme Espada Longa)|927|941|Guilherme Espada Longa|cond
 Ducado da Normandia (Ricardo I)|942|949|Ricardo I|duque|Richard I of Normandy
 Condado do Maine (Hugo I)|925|932|Hugo I|conde|Hugh I, Count of Maine
 Condado do Maine (Hugo II)|933|949|Hugo II|conde|Hugh II, Count of Maine
-Condado de Anjou (Fulco I)|925|941|Fulco I|conde|Fulk I, Count of Anjou
+Anjou (visconde Fulco I)|925|928|Fulco I|visconde|Fulk I, Count of Anjou
+Condado de Anjou (Fulco I)|929|941|Fulco I|conde|Fulk I, Count of Anjou
 Condado de Anjou (Fulco II)|942|949|Fulco II|conde|Fulk II, Count of Anjou
 Condado de Poitiers (Ebles Manzer)|925|927|Ebles Manzer|conde|Ebalus, Duke of Aquitaine
 Ducado da Aquitânia (Ebles Manzer)|928|931|Ebles Manzer|duque|Ebalus, Duke of Aquitaine
@@ -90,8 +91,8 @@ Império Bizantino|944|949|Constantino VII|imperador|Constantine VII
 Rus de Kiev (Igor)|925|944|Igor|príncipe|Igor of Kiev
 Rus de Kiev (Olga, regente de Sviatoslav)|945|949|Olga|regente|Olga of Kiev
 Reino da Abecásia (Jorge II)|925|949|Jorge II|rei|George II of Abkhazia
-Reino da Armênia (Ani)|925|927|Ashot II|rei|Ashot II
-Reino da Armênia (Ani)|928|949|Abas I|rei|Abas I of Armenia
+Reino da Armênia (bagrátidas)|925|927|Ashot II|rei|Ashot II
+Reino da Armênia (bagrátidas)|928|949|Abas I|rei|Abas I of Armenia
 Reino de Vaspurakan (Artsruni)|925|936|Gagik I|rei|Gagik I of Vaspurakan
 Azerbaijão (sajidas)|925|927|Yusuf ibn Abi'l-Saj|emir|Yusuf ibn Abi'l-Saj
 Azerbaijão (sajidas)|928|929|Abu'l-Musafir al-Fath|emir|Sajid dynasty
@@ -173,3 +174,4 @@ Qingyuan (Liu Congxiao)|949|949|Liu Congxiao|governador militar|Liu Congxiao
 Dinastia Liao (quitanos)|925|925|Taizu (Abaoji)|imperador|Abaoji
 Dinastia Liao (quitanos)|927|946|Taizong|imperador|Emperor Taizong of Liao
 Dinastia Liao (quitanos)|947|949|Shizong|imperador|Emperor Shizong of Liao
+Bamburgo (Ealdred)|925|926|Ealdred|senhor|Ealdred I of Bamburgh

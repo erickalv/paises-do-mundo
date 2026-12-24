@@ -9,6 +9,7 @@
 - **Itália:** Rodolfo II em 925, Hugo até 946, Lotário II até 949. **Roma** de Alberico II de 932 a 953: era ele quem mandava, não o papa.
 
 ## Ilhas Britânicas e Norte
+- **Bamburgo** à parte em 925 e 926: Ealdred se submeteu a Etelstano em julho de 927.
 - **York:** Sitric até 926; inglesa de 927 a 938; Olavo Guthfrithson em 939 e 940; Olavo Cuaran até 943; inglesa de 944 a 946 e em 948; Érico em 947; Olavo Cuaran em 949. A cronologia de 947 a 954 é discutida. Os **Cinco Burgos** com York em 940 e 941.
 - **Gales** de Hywel Dda desde 942, menos Morgannwg e Brycheiniog.
 - **Noruega:** as datas de Haroldo (até c. 932) e Érico (até 934) são das sagas.

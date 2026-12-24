@@ -74,3 +74,6 @@ Principado de Calenberg-Göttingen|1494|Göttingen e Calenberg (linhas guelfas)|
 Tribos hassanis (Trarza e Brakna)|1399|Zenagas (berberes sanhajas)|Tribos|Zenaga people
 Tribos hassanis do Adrar|1399|Zenagas do Adrar (berberes sanhajas)|Tribos|Zenaga people
 Marquesado de Mântua|1432|Senhorio de Mântua (Gonzaga)|Senhorio|Duchy of Mantua; House of Gonzaga
+Kedah, Kelantan e Terengganu (tributários do Sião)|1399|Kedah, Kelantan e Terengganu (chefias malaias)|Chefias|Kedah Sultanate; Langkasuka
+Tribos mouras e árabes (Hodh e Azawad)|1399|Berberes sanhajas (Hodh e Azawad)|Tribos|Sanhaja
+Estados akyem|1499|Chefias acãs do Birim (futuro Akyem)|Chefias|Akyem
