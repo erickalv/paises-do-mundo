@@ -409,6 +409,7 @@ def regras(NE):
     (box(-8.2,37.6,-4.5,39.9),{'Badajoz (Banu Wazir e outros)'},[(840,1143,'@-6.37,39.47')]),   # Banu Wazir só na revolta de 1144: antes, o governo de Cáceres (almorávidas, taifa)
     (box(38,33.5,46,38.5),{'Mosul (zênguidas)'},[(840,1126,'@43.13,36.35')]),   # Zengi só recebe Mossul em 1127: antes, o mesmo governo da cidade
     (box(11,52.8,14.5,54.7),{'Senhorio de Mecklemburgo'},[(840,1166,'@11.6,53.8')]),   # Pribislau só recebe a terra em 1167: antes, dos obotritas
+    (box(15.5,52.6,17.8,53.7),{'Polônia (Boleslau III, o Boca-Torta)'},[(1138,1149,'@16.93,52.41')]),   # norte da Grande Polônia: Boleslau III morreu em outubro de 1138
     # Feldkirch e Bregenz: condes de Montfort até a compra de 1375. Wikipedia: Feldkirch, Vorarlberg; Counts of Montfort
     (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (box(36,55.5,42.5,60),{'Principado de Rostov'},[(1157,1206,'@40.4,56.13')]),   # Rostov só tem príncipe próprio (Constantino) desde 1207. Wikipedia: Konstantin of Rostov, Vladimir-Suzdal

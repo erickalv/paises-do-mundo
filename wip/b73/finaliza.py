@@ -8,6 +8,8 @@ from shapely.ops import unary_union,polylabel
 from shapely.prepared import prep
 from shapely.strtree import STRtree
 pf,ph,sf,sh=sys.argv[1:5]; F,E=pickle.load(open('bloco.pkl','rb'))
+fiapo=lambda f:f['f'].startswith('remenda.py') and 2*f['g'].area<.007*f['g'].length   # tira de menos de 700 m, sobra de uma regra em cima da outra: não é terra de ninguém
+k0,e0=len(F),{f['e'] for f in F}; F[:]=[f for f in F if not fiapo(f)]; print('fiapos fora:',k0-len(F),'· sumiram:',sorted(e0-{f['e'] for f in F}),flush=True)
 A0=6371.0**2
 NEF=json.load(open('ne/ne_10m_admin_0_countries.geojson'))['features']; NE={f['properties']['ADM0_A3']:make_valid(shape(f['geometry'])) for f in NEF}
 partes=lambda g:[p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and not p.is_empty]
