@@ -640,16 +640,826 @@ remenda 1392 1392 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns
 remenda 1393 1393 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns e Chitral 3.49
 remenda 1394 1394 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns e Chitral 3.49
 remenda 1395 1397 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns e Chitral 3.49
-remenda 1375 1379 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1380 1380 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1381 1381 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1382 1382 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1383 1387 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1388 1391 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1392 1392 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1393 1393 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1394 1394 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1395 1397 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 111.27
-remenda 1398 1399 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 114.72
-remenda 1400 1413 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Tughlaq) 114.31
-remenda 1414 1414 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 114.31
+remenda 1431 1436 Punjab (Bahlul Lodi) -> Sultanato da Caxemira 3.52
+remenda 1437 1440 Punjab (Bahlul Lodi) -> Sultanato da Caxemira 3.52
+remenda 1441 1442 Punjab (Bahlul Lodi) -> Sultanato da Caxemira 3.52
+remenda 1443 1446 Punjab (Bahlul Lodi) -> Sultanato da Caxemira 3.52
+remenda 1447 1449 Punjab (Bahlul Lodi) -> Sultanato da Caxemira 3.52
+remenda 1450 1450 Punjab (Bahlul Lodi) -> Sultanato da Caxemira 3.52
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Sivas e Kayseri (cádi Burhan al-Din) 0.94
+remenda 1375 1377 Império de Vijayanagara -> Sultanato de Madurai 0.94
+remenda 1375 1399 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1400 1400 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1401 1403 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1404 1408 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1409 1410 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1411 1411 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1412 1424 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1375 1376 Despotado da Sérvia/Principado da Zeta ( -> Reino da Hungria 0.03
+remenda 1377 1377 Despotado da Sérvia/Principado da Zeta ( -> Reino da Hungria 0.03
+remenda 1378 1381 Despotado da Sérvia/Principado da Zeta ( -> Reino da Hungria 0.03
+remenda 1382 1383 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1384 1384 Despotado da Sérvia/Principado da Zeta ( -> Reino da Bósnia 0.02
+remenda 1385 1389 Despotado da Sérvia/Principado da Zeta ( -> Reino da Bósnia 0.02
+remenda 1390 1390 Despotado da Sérvia/Principado da Zeta ( -> Reino da Bósnia 0.02
+remenda 1391 1391 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1392 1392 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1393 1395 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1396 1397 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1398 1399 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1400 1401 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.0
+remenda 1402 1410 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.0
+remenda 1411 1411 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.0
+remenda 1412 1415 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.0
+remenda 1416 1419 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.0
+remenda 1420 1420 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1421 1421 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1422 1422 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1423 1424 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1425 1425 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1426 1426 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1427 1427 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1428 1429 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1430 1431 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1432 1438 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1439 1440 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1441 1441 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.0
+remenda 1375 1376 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1377 1377 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1378 1381 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1382 1383 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1384 1384 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1385 1389 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1390 1390 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1391 1391 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1392 1392 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1393 1395 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1396 1397 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1398 1399 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1375 1377 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1378 1381 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1382 1382 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1383 1383 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1384 1387 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1388 1392 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1393 1399 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1384 1387 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.03
+remenda 1388 1392 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.03
+remenda 1393 1399 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.03
+remenda 1375 1377 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Venceslau I) 0.04
+remenda 1378 1381 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Venceslau I) 0.04
+remenda 1382 1382 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Venceslau I) 0.04
+remenda 1383 1383 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (rei Venceslau) 0.04
+remenda 1384 1387 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (rei Venceslau) 0.05
+remenda 1388 1392 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Jobst da Morávia) 0.05
+remenda 1393 1399 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Jobst da Morávia) 0.05
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1395 1397 Tribos turcomanas -> Império Timúrida (Timur) 1.77
+remenda 1398 1399 Tribos turcomanas -> Império Timúrida (Timur) 1.77
+remenda 1395 1397 Tribos turcomanas -> Império Timúrida (Timur) 2.42
+remenda 1398 1399 Tribos turcomanas -> Império Timúrida (Timur) 2.42
+remenda 1375 1377 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1378 1381 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1382 1382 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1383 1383 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1384 1387 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1388 1392 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1393 1399 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1375 1377 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1378 1381 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1382 1382 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1383 1383 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1384 1387 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1388 1392 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1393 1399 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.18
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.56
+remenda 1400 1400 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1401 1401 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1425 1425 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1426 1426 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1427 1427 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1428 1429 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1430 1430 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1431 1431 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1432 1434 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1435 1436 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1437 1437 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1438 1438 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1439 1440 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1441 1441 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1442 1442 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1443 1443 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1444 1447 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1448 1448 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1449 1449 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1450 1451 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1452 1452 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1453 1453 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1454 1454 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1455 1455 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1456 1456 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1457 1457 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1458 1458 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1459 1459 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1460 1460 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1461 1461 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1462 1462 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1463 1463 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1464 1464 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1465 1465 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1466 1467 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1468 1469 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1470 1470 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1471 1471 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1472 1472 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1473 1473 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1474 1474 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1475 1475 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1476 1477 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1478 1478 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1479 1479 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1480 1480 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1481 1481 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1482 1482 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1483 1483 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1484 1484 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1485 1488 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1489 1491 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 0.13
+remenda 1492 1494 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1495 1495 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1496 1498 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1499 1499 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1500 1500 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1501 1501 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1502 1502 Império Otomano/Império Otomano (Mehmed  -> Canato da Crimeia 0.13
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1375 1375 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1376 1376 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1377 1377 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1378 1378 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1379 1380 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1381 1381 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1382 1382 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1383 1383 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1384 1384 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1385 1385 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1386 1386 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1387 1387 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1388 1389 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1390 1390 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1391 1391 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1392 1392 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1393 1393 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1394 1394 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.02
+remenda 1395 1395 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.02
+remenda 1396 1396 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.02
+remenda 1397 1397 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.02
+remenda 1398 1399 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.02
+remenda 1375 1375 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1376 1376 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1377 1377 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1378 1378 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1379 1380 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1381 1381 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1382 1382 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1383 1383 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1384 1384 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1385 1385 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1388 1389 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1390 1390 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1391 1391 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1392 1392 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1393 1393 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1375 1375 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1376 1376 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1377 1377 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1378 1378 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1379 1380 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1381 1381 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1382 1382 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1383 1383 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1384 1384 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1385 1385 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1386 1386 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1387 1387 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1388 1389 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1390 1390 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1391 1391 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1392 1392 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1393 1393 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1394 1394 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1395 1395 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1396 1396 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1397 1397 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1398 1399 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1375 1379 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda Branca (Urus Khan e sucessores) 0.02
+remenda 1380 1387 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1388 1391 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1392 1392 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1393 1393 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1394 1394 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1395 1397 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1398 1399 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1375 1379 Canato Cazaque -> Horda Branca (Urus Khan e sucessores) 0.95
+remenda 1380 1387 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1388 1391 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1392 1392 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1393 1393 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1394 1394 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1395 1397 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1398 1399 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1375 1379 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda Branca (Urus Khan e sucessores) 1.87
+remenda 1380 1387 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1388 1391 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1392 1392 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1393 1393 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1394 1394 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1395 1397 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1398 1399 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 1.87
+remenda 1375 1376 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1377 1379 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1380 1386 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1387 1387 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1388 1391 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1392 1392 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1393 1393 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1394 1394 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1395 1397 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1398 1399 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1375 1379 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1380 1380 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1381 1382 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1383 1387 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1388 1391 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1392 1392 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1393 1393 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1394 1394 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1395 1397 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1398 1399 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1375 1387 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 2.22
+remenda 1388 1399 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 2.22
+remenda 1375 1399 Yuan do Norte (mongóis do sul) -> Kokonor (tibetanos e mongóis locais) 1.53
+remenda 1375 1387 Kashgar e Khotan (Mirza Abu Bakr Dughlat -> Mogulistão 40.61
+remenda 1388 1399 Kashgar e Khotan (Mirza Abu Bakr Dughlat -> Mogulistão 40.61
+remenda 1375 1399 Majapahit/Majapahit (Daha) -> Império Majapahit 6.86
+remenda 1375 1397 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.96
+remenda 1398 1399 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.46
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.02
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.09
+remenda 1375 1399 Grão-Principado de Moscou/República de N -> República de Pskov 0.61
+remenda 1375 1379 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1380 1380 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1381 1382 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1383 1387 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1388 1391 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1392 1392 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1393 1393 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1394 1394 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1395 1397 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1398 1399 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1375 1376 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1377 1379 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1380 1386 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1387 1387 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1388 1391 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1392 1392 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1393 1393 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1394 1394 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1395 1397 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1398 1399 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1375 1380 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1381 1385 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1386 1386 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1387 1387 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1388 1390 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1391 1398 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1399 1399 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1375 1377 Reino da França -> Ducado da Lorena 0.23
+remenda 1378 1381 Reino da França -> Ducado da Lorena 0.23
+remenda 1382 1382 Reino da França -> Ducado da Lorena 0.23
+remenda 1383 1383 Reino da França -> Ducado da Lorena 0.23
+remenda 1384 1387 Reino da França -> Ducado da Lorena 0.23
+remenda 1388 1392 Reino da França -> Ducado da Lorena 0.23
+remenda 1393 1399 Reino da França -> Ducado da Lorena 0.23
+remenda 1375 1377 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1378 1381 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1382 1382 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1383 1383 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1384 1387 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1388 1392 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1393 1399 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1375 1375 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1376 1376 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1377 1377 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1378 1386 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1387 1391 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1392 1392 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1393 1397 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1398 1399 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1375 1399 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1375 1397 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1398 1399 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1375 1379 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1380 1387 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1388 1391 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1392 1392 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1393 1393 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1394 1394 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1395 1397 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1398 1399 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1375 1399 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
+remenda 1375 1379 Canato Cazaque -> Mogulistão 5.2
+remenda 1380 1380 Canato Cazaque -> Mogulistão 5.2
+remenda 1381 1382 Canato Cazaque -> Mogulistão 5.2
+remenda 1383 1387 Canato Cazaque -> Mogulistão 5.2
+remenda 1388 1391 Canato Cazaque -> Mogulistão 5.2
+remenda 1392 1392 Canato Cazaque -> Mogulistão 5.2
+remenda 1393 1393 Canato Cazaque -> Mogulistão 5.2
+remenda 1394 1394 Canato Cazaque -> Mogulistão 5.2
+remenda 1395 1397 Canato Cazaque -> Mogulistão 5.2
+remenda 1398 1399 Canato Cazaque -> Mogulistão 5.2
+remenda 1375 1379 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1380 1380 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1381 1382 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1383 1387 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1388 1391 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1392 1392 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1393 1393 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1394 1394 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1395 1397 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1398 1399 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1375 1376 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1377 1379 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1380 1386 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1387 1387 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1388 1391 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1392 1392 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1393 1393 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1394 1394 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1395 1397 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1398 1399 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1375 1399 Reino de Toungoo (Birmânia) -> Reino de Laungkyet (Arracão) 1.03
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.05
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.13
+remenda 1400 1400 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1401 1403 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1404 1405 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1406 1408 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1409 1410 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1411 1411 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1412 1412 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1413 1419 Grão-Principado de Moscou -> Horda de Ouro 111.23
+remenda 1375 1375 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1376 1376 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1377 1377 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1378 1378 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1379 1379 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1380 1380 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1381 1381 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1382 1382 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1383 1383 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1384 1384 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1385 1385 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1386 1386 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1387 1387 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1388 1389 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1390 1390 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1391 1391 Campos Selvagens (estepe) -> Horda de Ouro 4.03
+remenda 1392 1392 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1393 1393 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1394 1394 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1395 1395 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1396 1396 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1397 1397 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1398 1399 Campos Selvagens (estepe) -> Horda de Ouro 4.41
+remenda 1400 1400 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1401 1401 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1402 1402 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1403 1403 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1404 1404 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1405 1405 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1406 1408 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1409 1409 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1410 1410 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1411 1411 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1412 1412 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1413 1413 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1414 1414 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1415 1415 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1416 1416 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1417 1417 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1418 1419 Campos Selvagens (estepe) -> Horda de Ouro 64.51
+remenda 1400 1400 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1401 1401 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1402 1403 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1404 1404 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1405 1405 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1406 1406 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1407 1407 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1408 1408 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1409 1409 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1410 1410 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1411 1412 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1413 1413 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1414 1418 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1419 1419 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1420 1420 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1421 1424 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1425 1431 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1432 1434 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1435 1435 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1436 1436 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1437 1437 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1438 1446 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1447 1449 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1450 1450 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1451 1451 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1452 1453 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1454 1456 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1457 1458 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1459 1460 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1461 1461 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1462 1462 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1463 1463 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1464 1464 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1465 1465 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1466 1467 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1468 1468 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.76
+remenda 1469 1469 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1470 1470 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1471 1471 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1472 1472 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1473 1473 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1474 1474 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1475 1475 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1476 1477 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1478 1478 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1479 1479 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1480 1480 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1481 1481 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1482 1482 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1483 1483 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1484 1484 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1485 1488 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1489 1491 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1492 1494 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1495 1495 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1496 1498 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1499 1499 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1500 1500 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1501 1501 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1502 1502 Confederação Aq Qoyunlu/Império Timúrida -> Reino de Ormuz 1.75
+remenda 1400 1400 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 1.46
+remenda 1401 1401 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 1.46
+remenda 1402 1403 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 1.46
+remenda 1404 1404 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 1.46
+remenda 1405 1405 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1406 1406 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1407 1407 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1408 1408 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1409 1409 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1410 1410 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1411 1412 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1413 1413 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1414 1418 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1419 1419 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1420 1420 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1421 1424 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1425 1431 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1432 1434 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1435 1435 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1436 1436 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1437 1437 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1438 1446 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 1.46
+remenda 1447 1449 Confederação Aq Qoyunlu -> Pérsia central (timúrida Muhammad) 1.46
+remenda 1450 1450 Confederação Aq Qoyunlu -> Pérsia central (timúrida Muhammad) 1.46
+remenda 1451 1451 Confederação Aq Qoyunlu -> Pérsia central (timúrida Muhammad) 1.46
+remenda 1452 1453 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1454 1456 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1457 1458 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1459 1460 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1461 1461 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1462 1462 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1463 1463 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1464 1464 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1465 1465 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1466 1467 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1468 1468 Confederação Aq Qoyunlu -> Qara Qoyunlu (Ovelha Negra) 1.46
+remenda 1400 1400 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1401 1401 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1402 1402 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1403 1403 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1404 1404 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1405 1408 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1409 1409 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1410 1410 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1411 1411 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1412 1412 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1413 1413 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1414 1414 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1415 1415 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1416 1416 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1417 1417 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1418 1419 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1420 1420 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1421 1421 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1422 1422 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1423 1424 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1425 1425 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1426 1426 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1427 1427 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1428 1429 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1430 1431 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1432 1434 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1435 1436 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1437 1437 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1438 1438 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1439 1440 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1441 1441 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1442 1442 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1443 1443 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1444 1447 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1448 1448 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1449 1449 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1450 1451 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1452 1452 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1453 1453 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1454 1454 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1455 1455 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1456 1456 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1457 1457 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1458 1458 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1459 1459 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1460 1460 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1461 1461 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1462 1462 Principado da Abecásia/Principado da Gúr -> Reino da Geórgia 2.0
+remenda 1375 1378 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1379 1383 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1384 1386 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1387 1387 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1388 1388 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1389 1389 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1390 1394 Condado de Guastalla -> Senhorio de Milão (Visconti) 0.01
+remenda 1395 1398 Condado de Guastalla -> Ducado de Milão (Visconti) 0.01
+remenda 1399 1399 Condado de Guastalla -> Ducado de Milão (Visconti) 0.01
+remenda 1400 1401 Condado de Guastalla -> Ducado de Milão (Visconti) 0.01
+remenda 1402 1402 Condado de Guastalla -> Ducado de Milão (Visconti) 0.01
+remenda 1403 1403 Condado de Guastalla -> Ducado de Milão (Visconti) 0.01
+remenda 1404 1405 Condado de Guastalla -> Parma e Reggio (Ottobuono Terzi) 0.01
+remenda 1375 1399 Marquesado de Massa e Carrara -> República de Lucca 0.02
+remenda 1400 1424 Marquesado de Massa e Carrara -> República de Lucca 0.02
+remenda 1425 1441 Marquesado de Massa e Carrara -> República de Lucca 0.02
+remenda 1402 1408 Mônaco -> Gênova (domínio francês) 0.0
+remenda 1409 1412 Mônaco -> Gênova (sob o marquês de Monferrato) 0.0
+remenda 1413 1418 Mônaco -> República de Gênova 0.0
+remenda 1375 1385 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (condes de Holstein) 0.03
+remenda 1386 1399 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (Gerardo VI) 0.03
+remenda 1400 1403 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (Gerardo VI) 0.03
+remenda 1404 1424 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (Henrique IV) 0.03
+remenda 1425 1426 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (Henrique IV) 0.03
+remenda 1427 1449 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (Adolfo VIII) 0.03
+remenda 1450 1458 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (Adolfo VIII) 0.03
+remenda 1375 1397 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1398 1399 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1400 1419 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1440 1449 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1450 1456 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1457 1474 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1475 1485 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1486 1494 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1495 1499 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1500 1502 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda resto 1525 1525 Império Mogol 10.5984
+remenda resto 1500 1500 Império Mogol 10.5931
+remenda resto 1501 1503 Império Mogol 10.5984
+remenda resto 1504 1521 Império Mogol 10.5929
+remenda resto 1522 1524 Império Mogol 10.5984
+remenda resto 1475 1487 Império Mogol 9.9608
+remenda resto 1488 1499 Império Mogol 10.5931
+remenda resto 1450 1450 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1459 1468 Império Mogol 10.6586
+remenda resto 1469 1474 Império Mogol 9.9608
+remenda resto 1431 1431 Sultanato de Délhi (dinastia Lodi) 159.3317
+remenda resto 1437 1437 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1447 1449 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1425 1446 Império Mogol 10.6586
+remenda resto 1425 1444 Arguim (Portugal) 0.067
+remenda resto 1425 1427 Sultanato de Délhi (dinastia Lodi) 229.0549
+remenda resto 1441 1442 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1443 1446 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1400 1414 Sultanato de Délhi (dinastia Lodi) 210.467
+remenda resto 1415 1423 Sultanato de Délhi (dinastia Lodi) 230.7434
+remenda resto 1424 1424 Sultanato de Délhi (dinastia Lodi) 229.0549
+remenda resto 1400 1424 Império Mogol 10.6586
+remenda resto 1400 1424 Arguim (Portugal) 0.067
+remenda resto 1400 1401 Sultanato de Malaca 0.0114
+remenda resto 1428 1430 Sultanato de Délhi (dinastia Lodi) 229.0549
+remenda resto 1432 1434 Sultanato de Délhi (dinastia Lodi) 159.3317
+remenda resto 1435 1436 Sultanato de Délhi (dinastia Lodi) 159.3317
+remenda resto 1438 1439 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1440 1440 Sultanato de Délhi (dinastia Lodi) 139.0553
+remenda resto 1375 1399 Pérsia 0.0005
+remenda resto 1375 1387 Império Mogol 10.6586
+remenda resto 1375 1399 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1388 1391 Canato de Bukhara 0.014
+remenda resto 1375 1399 Cuba (Espanha) 0.0056
+remenda resto 1375 1399 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1375 1379 Sultanato de Délhi (dinastia Lodi) 200.2306
+remenda resto 1380 1380 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1388 1391 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1398 1399 Sultanato de Délhi (dinastia Lodi) 208.958
+remenda resto 1375 1399 Arguim (Portugal) 0.067
+remenda resto 1375 1399 Sultanato de Malaca 0.0114
+remenda resto 1392 1392 Canato de Bukhara 0.014
+remenda resto 1393 1393 Canato de Bukhara 0.014
+remenda resto 1394 1394 Canato de Bukhara 0.014
+remenda resto 1395 1397 Canato de Bukhara 0.014
+remenda resto 1398 1399 Canato de Bukhara 0.014
+remenda resto 1381 1382 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1383 1387 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1392 1392 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1393 1393 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1394 1394 Sultanato de Délhi (dinastia Lodi) 205.5036
+remenda resto 1395 1397 Sultanato de Délhi (dinastia Lodi) 205.5036
+linha solta em mais 91 formas
+religião estendida para trás em 83 territórios
+33134 formas 3524 entidades

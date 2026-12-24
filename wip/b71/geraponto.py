@@ -3,7 +3,7 @@ nas que mudaram de mão em 1025-1049 e junta as regiões que só existem neste b
 import collections,pickle,cidade
 from shapely.geometry import Point
 Y0,Y1=1025,1049
-FORA=set()
+FORA={'badk','afeg'}   # já copiadas para 'tra' no bloco 1050-1074
 base=[]
 for l in open('base1050.txt'):
     r,cc,f,t=l.rstrip('\n').split('|')
@@ -64,6 +64,20 @@ muda('hung',"""1025-1039 bz, 1040-1049 du_: Bileća;Metković;Nevesinje;Mostar;T
 1040 pd_: Belgrado;Zemun;Smederevo;Požarevac;Niš;Pirot;Vranje;Prizren;Kragujevac;Kruševac;Pristina;Kosovska Mitrovica;Zaječar;Negotin""")
 muda('alb',"""1025-1039 bz, 1040-1049 du_: Shkodër;Lezhë
 1040 pd_: Durrës;Ohrid;Struga;Tetovo;Debar;Pogradec;Elbasan;Tirana;Krujë;Librazhd;Peshkopi;Kukës""")
+# Bulgária e Macedônia: a revolta de Pedro Delyan (fim de 1040) teve centro em Belgrado e Skopje
+linha('bulg','MK','bz 1025-1039 1041-1049, pd_ 1040: Skopje@42.0,21.43;Kumanovo@42.13,21.71;Štip@41.74,22.2;Veles@41.71,21.78;Prilep@41.35,21.55;Bitola@41.03,21.33')
+linha('bulg','MK','bz 1025-1049: Strumica@41.44,22.64;Gevgelija@41.14,22.5;Berovo@41.71,22.86')
+linha('bulg','XK','bz 1025-1039 1041-1049, pd_ 1040: Pristina@42.66,21.17;Gjilan@42.46,21.47;Prizren@42.21,20.74;Kosovska Mitrovica@42.89,20.87')
+linha('bulg','BG',"""bz 1025-1049: Sofia@42.7,23.32;Pernik@42.6,23.03;Kyustendil@42.28,22.69;Blagoevgrad@42.02,23.1;Dupnitsa@42.27,23.12;Botevgrad@42.9,23.79;Vratsa@43.2,23.55;Montana@43.41,23.22
+bz 1025-1049: Vidin@43.99,22.87;Belogradchik@43.63,22.68;Lom@43.83,23.24;Kozloduy@43.78,23.73
+bz 1025-1049: Sandanski@41.57,23.28;Melnik@41.52,23.39;Petrich@41.4,23.21;Razlog@41.89,23.47;Gotse Delchev@41.57,23.73
+bz 1025-1049: Pleven@43.41,24.62;Lovech@43.13,24.72;Veliko Tarnovo@43.08,25.63;Ruse@43.85,25.96;Pliska@43.38,27.12;Preslav@43.16,26.81;Varna@43.2,27.91;Silistra@44.12,27.26;Dobrich@43.57,27.83;Gabrovo@42.87,25.32
+bz 1025-1049: Plovdiv@42.15,24.75;Pazardzhik@42.19,24.33;Stara Zagora@42.42,25.63;Burgas@42.5,27.47;Sliven@42.68,26.32;Smolyan@41.58,24.7;Kardzhali@41.64,25.37;Karlovo@42.64,24.81;Velingrad@42.03,23.99""")
+linha('bulg','GR',"""bz 1025-1049: Edessa@40.8,22.05;Veria@40.52,22.2;Servia@40.18,22.0;Kozani Leste@40.3,21.79;Grevena@40.08,21.43;Katerini@40.27,22.5
+bz 1025-1049: Kastoria@40.52,21.26;Florina@40.78,21.41;Aridaia@40.97,22.06;Konitsa@40.05,20.75
+bz 1025-1049: Ioannina@39.66,20.85;Arta@39.16,20.99;Preveza Leste@38.97,20.76;Agrinio@38.62,21.41;Metsovo@39.77,21.18;Igoumenitsa@39.5,20.27
+bz 1025-1049: Larissa@39.64,22.42;Trikala@39.55,21.77;Elassona@39.89,22.19;Karditsa@39.36,21.92;Farsala@39.29,22.38;Volos@39.37,22.94;Domokos@39.13,22.3
+bz 1025-1049: Lamia@38.9,22.43;Tebas@38.32,23.32;Atenas@37.98,23.73;Livadeia@38.43,22.87;Salônica@40.64,22.94;Kilkis@40.99,22.87;Serres@41.09,23.55;Drama@41.15,24.15;Kavala@40.94,24.41;Poligiros@40.38,23.44;Xanthi@41.14,24.89;Patras@38.24,21.74;Corinto@37.94,22.93""")
 # Anatólia: Ani dos bagrátidas até 1045; Edessa numáirida até Jorge Maniaces a tomar (outubro de 1031)
 muda('anat',"""1025-1044 arm_, 1045-1049 bz: Ani;Digor;Iğdır
 1025-1030 nu_, 1031-1049 bz: Urfa""")

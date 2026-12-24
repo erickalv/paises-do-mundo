@@ -93,7 +93,7 @@ def regras(NE):
     (box(53.5,26.3,56.7,28.4),{'Macrã (chefes locais)'},[(1300,1392,'@54.5,28.3')]),
     (box(69.8,32.0,73,34.8),{'Império Timúrida (Timur)'},[(1370,1397,'@68.1,31.5')]),
     (box(69.8,32.0,73,34.8),{'Sultanato de Délhi (dinastia Lodi)'},[(1300,1397,'@68.1,31.5')]),
-    (box(66,22,83,36),{'Sultanato de Délhi (dinastia Lodi)'},[(1300,1430,'@77.2,28.6')]),
+    (box(73.3,33.4,77,35.2),{'Punjab (Bahlul Lodi)'},[(1431,1450,'Sultanato da Caxemira')]),
     (box(38.9,40.0,40.1,40.78),{'Império Otomano'},[(1300,1397,'@38.6,40.2')]),   # Şebinkarahisar: Eretna e o cádi Burhan al-Din
     (box(77,8,78.6,9.4),{'Império de Vijayanagara'},[(1335,1377,'@78.12,9.92')]),
     (box(26.0,58.5,27.6,59.3),SUE|{'Suécia (União de Kalmar, sob Margarida I)','Suécia (União de Kalmar, sob Érico da Pomerânia)','Suécia (em revolta contra Érico da Pomerânia)','Suécia (União de Kalmar, sob Cristóvão da Baviera)','Suécia (União de Kalmar, sob Cristóvão III)'},[(1300,1557,'@27.0,59.3')]),
@@ -243,7 +243,7 @@ def regras(NE):
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
-    'Império Mogol':1526,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
+    'Império Mogol':1526,'Império Suri':1538,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
 FICHA={'Principado-Bispado de Cambrai':('Principado-Bispado do Sacro Império Romano','do bispo desde 1007, entre a França, o Hainaut e a Flandres; com bispos da casa da Borgonha desde 1439','blank','Prince-Bishopric of Cambrai','Cristianismo católico'),
 'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
 UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e se desfez depois da morte dele, em 1468",'blank','Uzbek Khanate','Islã sunita'),
@@ -309,7 +309,8 @@ def remenda(B,E,_p,cria,NE,a,b):
                     while j+1 in falta: j+=1
                     B.append(dict(y0=i,y1=j,c=0,z=zz,e=e,g=_p(G),f='remenda.py (fontes ao lado de cada regra)')); falta-=set(range(i,j+1))
                 anos.setdefault(e,set()).update(range(m,n+1)); print('remenda',m,n,'/'.join(sorted(de))[:40],'->',nome(e,m),round(G.area,2))
-    for f in [f for f in B if f['e'][:2]=='c-' and f['g'].area<(.1 if f['z'] else .05)]:
+    SOME={'Império Mogol','Império Suri','Sultanato de Délhi (dinastia Lodi)'}   # formas de fundo, cobertas por outras: antes da fundação vale o mapa do app
+    for f in [f for f in B if f['e'][:2]=='c-' and (f['g'].area<(.1 if f['z'] else .05) or nome(f['e'],f['y0']) in SOME)]:
         n0=NASCE.get(nome(f['e'],f['y0']))
         if n0 and f['y0']<n0:
             print('remenda resto',f['y0'],min(f['y1'],n0-1),nome(f['e'],f['y0']),round(f['g'].area,4))

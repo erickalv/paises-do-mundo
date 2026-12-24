@@ -84,6 +84,8 @@ cada('hung',lambda y:(u(y,[SRK,BIZ]+BUL_,'SRB').union(u(y,OTO,EUO)).union(u(y,HU
 cada('tran',lambda y:u(y,HUU,'HUN SVK UKR ROU SRB').union(u(y,OTO,'HUN SVK ROU')).intersection(box(19.35,45.1,26.9,49.65)),HUG,P=.02,minkm2=200)
 NICE='Império de Niceia'; EPM='Despotado do Épiro (Miguel I)'; EPT='Despotado do Épiro (Teodoro)'; BZN=BIZ
 cada('alb',lambda y:u(y,OTO+BUL_+[VEN,SRK,BIZ,NICE,EPM,EPT,'Terras dos Branković','Reino de Prilep (Vukašin)','Reino de Prilep (Marko)'],'ALB MKD KOS').intersection(box(19.2,39.6,20.95,42.4)),{'pd_':'Bulgária (revolta de Pedro Delyan)','se':SRK,'vz':VEN,'bg':BUN,'ab':'Senhores albaneses','arb':'Principado de Arbanon','ap_':'Ducado da Apúlia (Roberto Guiscardo)','du_':DCL,'si':'Reino da Sicília (Rogério II)','bz':BIZ,'an':'Reino da Albânia (Carlos I de Anjou)','va_':'Principado de Valona','th':'Principado da Albânia (Thopia)','zb':'Principado da Zeta (Balšić)','gr':'Ohrid (Gropa)','mu':'Korçë (Muzaka)','mk':'Reino de Prilep (Marko)','br':'Terras dos Branković','al':'Principados albaneses (Kastrioti, Dukagjini, Zaharia e outros)','va':'Vlorë e Berat (Balsha e Muzaka)','ze':'Gjirokastër (Zenevisi)','v':VEN,'o':OTU},P=.02,minkm2=60)
+DBU=lambda y:u(y,[BIZ,IO],'BGR MKD KOS GRC ALB').difference(box(19.2,39.6,20.95,42.4).intersection(W('ALB MKD KOS'))).intersection(box(20,37.5,28.7,44.3))   # Bulgária, Macedônia e norte da Grécia
+cada('bulg',DBU,{'pd_':'Bulgária (revolta de Pedro Delyan)','bz':BIZ},P=.02,minkm2=60)
 SJI='Império Seljúcida (Tughril Beg)'; MOS='Mosul (uqáilidas)'; ZHA=[('1100-1124','Império Zênguida (Imad al-Din Zengi)')]
 MSC='Mascate e Omã'
 # --- Oriente Médio, Irã e Afeganistão

@@ -11,7 +11,7 @@ def acha(nome,cc):
     nome,_,reg=nome.partition('#'); return [x for x in G[n(nome)] if x[2] in cc.split(',') and n(x[3]).startswith(n(reg))]
 def le(regiao=None):
     out=collections.defaultdict(list)
-    for l in open(AQ+'/pontos69.txt'):
+    for l in open(AQ+'/pontos70.txt'):
         if not l.strip() or l[0]=='#': continue
         r,cc,f,an,t=l.rstrip('\n').split('|'); a,b=map(int,an.split('-'))
         for x in t.split(';'):

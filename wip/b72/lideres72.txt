@@ -1,0 +1,153 @@
+Reino da França|1000|1024|Roberto II|rei|Robert II of France
+Reino da Inglaterra (Etelredo II)|1000|1012|Etelredo II|rei|Æthelred the Unready
+Reino da Inglaterra (Sueno Barba-Bifurcada)|1013|1013|Sueno|rei|Sweyn Forkbeard
+Reino da Inglaterra (Etelredo II)|1014|1015|Etelredo II|rei|Æthelred the Unready
+Reino da Inglaterra (Canuto, o Grande)|1016|1024|Canuto|rei|Cnut
+Ducado da Normandia (Ricardo II)|1000|1024|Ricardo II|duque|Richard II, Duke of Normandy
+Condado do Maine (Hugo III)|1000|1014|Hugo III|conde|Hugh III, Count of Maine
+Condado do Maine (Herberto I)|1015|1024|Herberto I|conde|Herbert I, Count of Maine
+Condado de Anjou (Fulco III Nerra)|1000|1024|Fulco III|conde|Fulk III, Count of Anjou
+Ducado da Aquitânia (Guilherme V)|1000|1024|Guilherme V|duque|William V, Duke of Aquitaine
+Ducado da Gasconha (Bernardo Guilherme)|1000|1008|Bernardo Guilherme|duque|Bernard William of Gascony
+Ducado da Gasconha (Sancho VI Guilherme)|1009|1024|Sancho VI Guilherme|duque|Sancho VI William of Gascony
+Condado de Flandres (Balduíno IV)|1000|1024|Balduíno IV|conde|Baldwin IV, Count of Flanders
+Ducado da Bretanha (Godofredo I)|1000|1007|Godofredo I|duque|Geoffrey I, Duke of Brittany
+Ducado da Bretanha (Alano III)|1008|1024|Alano III|duque|Alan III, Duke of Brittany
+Ducado da Borgonha (Henrique I)|1000|1001|Henrique I|duque|Henry I, Duke of Burgundy
+Ducado da Borgonha (rei Roberto II)|1005|1015|Roberto II|rei|Robert II of France
+Ducado da Borgonha (Henrique Capeto)|1016|1024|Henrique Capeto|duque|Henry I of France
+Condado da Provença (Guilherme II)|1000|1018|Guilherme II|conde|William II of Provence
+Condado da Provença (Fulco Bertrando)|1019|1024|Fulco Bertrando|conde|Fulk Bertrand of Provence
+Franco-Condado (Otão Guilherme)|1000|1024|Otão Guilherme|conde|Otto-William, Count of Burgundy
+Condado de Toulouse (Guilherme III)|1000|1024|Guilherme III|conde|William III, Count of Toulouse
+Reino da Borgonha (Rodolfo III)|1000|1024|Rodolfo III|rei|Rudolph III of Burgundy
+Reino da Escócia|1000|1004|Kenneth III|rei|Kenneth III of Scotland
+Reino da Escócia|1005|1024|Malcolm II|rei|Malcolm II of Scotland
+Gwynedd (Cynan ap Hywel)|1000|1004|Cynan ap Hywel|rei|Cynan ap Hywel
+Gwynedd (Aeddan ap Blegywryd)|1005|1017|Aeddan ap Blegywryd|rei|Aeddan ap Blegywryd
+Gwynedd, Powys e Deheubarth (Llywelyn ap Seisyll)|1018|1022|Llywelyn ap Seisyll|rei|Llywelyn ap Seisyll
+Gwynedd e Powys (Iago ab Idwal)|1023|1024|Iago ab Idwal|rei|Iago ab Idwal ap Meurig
+Deheubarth e Powys (Rhydderch ab Iestyn)|1023|1024|Rhydderch ab Iestyn|rei|Rhydderch ab Iestyn
+Sacro Império Romano|1000|1001|Otão III|imperador|Otto III, Holy Roman Emperor
+Sacro Império Romano|1002|1013|Henrique II|rei|Henry II, Holy Roman Emperor
+Sacro Império Romano|1014|1023|Henrique II|imperador|Henry II, Holy Roman Emperor
+Sacro Império Romano|1024|1024|Conrado II|rei|Conrad II, Holy Roman Emperor
+Ducado da Baviera (Henrique IV, futuro imperador)|1000|1001|Henrique IV|duque|Henry II, Holy Roman Emperor
+Ducado da Baviera (rei Henrique II)|1002|1003|Henrique II|rei|Henry II, Holy Roman Emperor
+Ducado da Baviera (Henrique V)|1004|1008|Henrique V|duque|Henry V, Duke of Bavaria
+Ducado da Baviera (rei Henrique II)|1009|1016|Henrique II|rei|Henry II, Holy Roman Emperor
+Ducado da Baviera (Henrique V)|1017|1024|Henrique V|duque|Henry V, Duke of Bavaria
+Marca da Áustria (Henrique I)|1000|1017|Henrique I|margrave|Henry I, Margrave of Austria
+Marca da Áustria (Adalberto)|1018|1024|Adalberto|margrave|Adalbert, Margrave of Austria
+Marca da Estíria (Adalbero de Eppenstein)|1000|1024|Adalbero|margrave|Adalbero of Carinthia
+Marca de Meissen (Ecardo I)|1000|1001|Ecardo I|margrave|Eckard I, Margrave of Meissen
+Marca de Meissen (Guncelino)|1002|1008|Guncelino|margrave|Gunzelin, Margrave of Meissen
+Marca de Meissen (Hermano I)|1009|1024|Hermano I|margrave|Herman I, Margrave of Meissen
+Condado de Luxemburgo (Henrique I)|1000|1024|Henrique I|conde|Henry V, Duke of Bavaria
+Ducado da Boêmia|1000|1001|Boleslau III|duque|Boleslaus III, Duke of Bohemia
+Ducado da Boêmia|1002|1002|Vladivoj|duque|Vladivoj, Duke of Bohemia
+Boêmia (ocupada por Boleslau I da Polônia)|1003|1003|Boleslau I da Polônia|duque|Bolesław I the Brave
+Ducado da Boêmia|1004|1011|Jaromír|duque|Jaromír, Duke of Bohemia
+Ducado da Boêmia|1012|1024|Oldřich|duque|Oldřich, Duke of Bohemia
+Obotritas (Udo)|1018|1024|Udo|príncipe|Udo (Obotrite prince)
+Polônia (Boleslau I, o Bravo)|1000|1024|Boleslau I|duque|Bolesław I the Brave
+Reino da Hungria|1000|1024|Estêvão I|rei|Stephen I of Hungary
+Transilvânia (Gyula)|1000|1002|Gyula|príncipe|Gyula III
+Reino da Croácia (Krešimir III)|1000|1024|Krešimir III|rei|Krešimir III of Croatia
+Império Búlgaro (Samuel)|1000|1013|Samuel|czar|Samuel of Bulgaria
+Império Búlgaro (Gavril Radomir)|1014|1014|Gavril Radomir|czar|Gavril Radomir of Bulgaria
+Império Búlgaro (Ivan Vladislav)|1015|1017|Ivan Vladislav|czar|Ivan Vladislav of Bulgaria
+Dóclea (Jovan Vladimir)|1000|1015|Jovan Vladimir|príncipe|Jovan Vladimir
+República de Veneza|1000|1007|Pedro II Orseolo|doge|Pietro II Orseolo
+República de Veneza|1008|1024|Otão Orseolo|doge|Otto Orseolo
+Marca da Toscana (Hugo)|1000|1000|Hugo|marquês|Hugh, Margrave of Tuscany
+Marca da Toscana (Rainério)|1014|1024|Rainério|marquês|Rainier, Margrave of Tuscany
+Terras dos Canossa (Bonifácio III)|1012|1024|Bonifácio III|conde|Boniface III, Margrave of Tuscany
+Reino da Itália (Arduíno de Ivrea)|1002|1003|Arduíno|rei|Arduin of Ivrea
+Bari (revolta de Melo)|1009|1010|Melo|chefe rebelde|Melus of Bari
+Apúlia (Melo e os normandos)|1017|1017|Melo|chefe rebelde|Melus of Bari
+Principado de Salerno (Guaimar III)|1000|1024|Guaimar III|príncipe|Guaimar III of Salerno
+Principado de Cápua (Landolfo VII)|1000|1006|Landolfo VII|príncipe|Landulf VII of Capua
+Principado de Cápua (Pandolfo II)|1007|1015|Pandolfo II|príncipe|Pandulf II of Capua
+Principado de Cápua (Pandolfo IV)|1016|1021|Pandolfo IV|príncipe|Pandulf IV of Capua
+Principado de Cápua (Pandolfo V)|1022|1024|Pandolfo V|príncipe|Pandulf V of Capua
+Reino de Leão (Afonso V)|1000|1024|Afonso V|rei|Alfonso V of León
+Condado de Castela (Sancho García)|1000|1016|Sancho García|conde|Sancho García of Castile
+Condado de Castela (García Sánchez)|1017|1024|García Sánchez|conde|García Sánchez of Castile
+Reino de Pamplona (Sancho III, o Grande)|1004|1024|Sancho III|rei|Sancho III of Pamplona
+Condado de Barcelona|1000|1016|Raimundo Borrell|conde|Ramon Borrell, Count of Barcelona
+Condado de Barcelona|1017|1024|Berengário Raimundo I|conde|Berenguer Ramon I, Count of Barcelona
+Califado de Córdoba|1000|1008|Hisham II|califa|Hisham II
+Califado de Córdoba|1010|1012|Hisham II|califa|Hisham II
+Califado de Córdoba|1013|1015|Sulayman ibn al-Hakam|califa|Sulayman ibn al-Hakam
+Califado de Córdoba|1016|1017|Ali ibn Hammud|califa|Ali ibn Hammud al-Nasir
+Taifa de Saragoça (tujíbidas)|1013|1021|Al-Mundhir I|emir|Al-Mundhir ibn Yahya al-Tujibi
+Taifa de Almería (Khayran)|1014|1024|Khayran|emir|Khayran
+Taifa de Granada (ziridas)|1013|1018|Zawi ibn Ziri|emir|Zawi ibn Ziri
+Taifa de Granada (ziridas)|1019|1024|Habus ibn Maksan|emir|Habbus al-Muzaffar
+Taifa de Sevilha (Abu al-Qasim ibn Abbad)|1023|1024|Abu al-Qasim|cádi e emir|Abu al-Qasim Muhammad ibn Abbad
+Reino da Dinamarca|1000|1013|Sueno I|rei|Sweyn Forkbeard
+Reino da Dinamarca|1014|1017|Haroldo II|rei|Harald II of Denmark
+Reino da Dinamarca|1018|1024|Canuto|rei|Cnut
+Noruega (jarls de Lade, sob a Dinamarca)|1000|1015|Érico e Sueno de Lade|jarls|Eric Haakonsson
+Reino da Noruega|1016|1024|Olavo II|rei|Saint Olaf
+Império Bizantino|1000|1024|Basílio II|imperador|Basil II
+Rus de Kiev (Vladimir I)|1000|1014|Vladimir I|grão-príncipe|Vladimir the Great
+Rus de Kiev (Sviatopolk I)|1015|1015|Sviatopolk I|grão-príncipe|Sviatopolk I of Kiev
+Rus de Kiev (Yaroslav, o Sábio)|1016|1017|Yaroslav|grão-príncipe|Yaroslav the Wise
+Rus de Kiev (Sviatopolk I)|1018|1018|Sviatopolk I|grão-príncipe|Sviatopolk I of Kiev
+Rus de Kiev (Yaroslav, o Sábio)|1019|1024|Yaroslav|grão-príncipe|Yaroslav the Wise
+Novgorod (Yaroslav)|1015|1015|Yaroslav|príncipe|Yaroslav the Wise
+Novgorod (Yaroslav)|1018|1018|Yaroslav|príncipe|Yaroslav the Wise
+Tmutarakan (Mstislav)|1015|1023|Mstislav|príncipe|Mstislav of Chernigov
+Principado de Chernigov (Mstislav)|1024|1024|Mstislav|príncipe|Mstislav of Chernigov
+Principado de Polotsk|1000|1000|Iziaslau|príncipe|Izyaslav of Polotsk
+Principado de Polotsk|1003|1024|Bryachislav|príncipe|Bryachislav of Polotsk
+Reino da Abecásia (Bagrat III) e Ibéria (Gurgen)|1000|1007|Bagrat III e Gurgen|reis|Bagrat III of Georgia
+Reino da Geórgia|1008|1013|Bagrat III|rei|Bagrat III of Georgia
+Reino da Geórgia|1014|1024|Jorge I|rei|George I of Georgia
+Reino da Caquétia e Herécia|1014|1024|Kvirike III|rei|Kvirike III of Kakheti
+Reino da Armênia (Ani)|1000|1016|Gagik I|rei|Gagik I of Armenia
+Reino da Armênia (Ani)|1020|1024|Hovhannes-Smbat III|rei|Hovhannes-Smbat III
+Reino de Vaspurakan (Artsruni)|1003|1020|Senekerim-Hovhannes|rei|Kingdom of Vaspurakan
+Califado Fatímida|1000|1020|Al-Hakim|califa|Al-Hakim bi-Amr Allah
+Califado Fatímida|1021|1024|Al-Zahir|califa|Al-Zahir li-I'zaz Din Allah
+Califado Abássida|1000|1024|Al-Qadir|califa|Al-Qadir
+Alepo (Mansur ibn Lu'lu')|1008|1015|Mansur|emir|Mansur ibn Lu'lu'
+Emirado Búyida (Baha al-Dawla)|1000|1011|Baha al-Dawla|emir|Baha al-Dawla
+Emirado Búyida (Sultan al-Dawla)|1012|1020|Sultan al-Dawla|emir|Sultan al-Dawla
+Emirado Búyida do Iraque (Musharrif al-Dawla)|1021|1024|Musharrif al-Dawla|emir|Musharrif al-Dawla
+Fars e Cuzistão (búyida Sultan al-Dawla)|1021|1023|Sultan al-Dawla|emir|Sultan al-Dawla
+Fars e Cuzistão (búyida Abu Kalijar)|1024|1024|Abu Kalijar|emir|Abu Kalijar
+Kerman (búyida Qawam al-Dawla)|1012|1024|Qawam al-Dawla|emir|Qawam al-Dawla
+Ray (búyida Majd al-Dawla)|1000|1024|Majd al-Dawla|emir|Majd al-Dawla
+Hamadan (búyidas)|1000|1020|Shams al-Dawla|emir|Shams al-Dawla
+Isfahan e Hamadan (kakuyidas)|1008|1024|Ala al-Dawla Muhammad|emir|Muhammad ibn Rustam Dushmanziyar
+Sistão (saffáridas)|1000|1001|Khalaf ibn Ahmad|emir|Khalaf ibn Ahmad
+Império Gaznévida|1000|1024|Mahmud|sultão|Mahmud of Ghazni
+Corásmia (Altuntash e filhos, vassalos de Gázni)|1017|1024|Altuntash|xá da Corásmia|Altuntash
+Transoxiana (Ali-Tigin, caracânida)|1020|1024|Ali-Tigin|cã|Ali-Tegin
+Reino Xahi hindu (Punjab)|1000|1000|Jayapala|rei|Jayapala
+Reino Xahi hindu (Punjab)|1001|1009|Anandapala|rei|Hindu Shahis
+Reino Xahi hindu (Punjab)|1010|1020|Trilochanapala|rei|Hindu Shahis
+Emirado de Multan (ismaelitas)|1006|1009|Fateh Daud|emir|Fateh Daud
+Reino da Caxemira|1000|1002|Didda|rainha|Didda
+Dinastia Song (norte)|1000|1021|Zhenzong|imperador|Emperor Zhenzong of Song
+Dinastia Song (norte)|1022|1024|Renzong|imperador|Emperor Renzong of Song
+Dinastia Liao (quitanos)|1000|1024|Shengzong|imperador|Emperor Shengzong of Liao
+Tangutes de Dingnan (Li Jiqian)|1000|1003|Li Jiqian|príncipe|Li Jiqian
+Tangutes de Dingnan (Li Deming)|1004|1024|Li Deming|príncipe|Li Deming
+Império Chalukya de Kalyani|1000|1007|Satyashraya|imperador|Satyashraya
+Império Chalukya de Kalyani|1015|1024|Jayasimha II|imperador|Jayasimha II (Western Chalukya dynasty)
+Império Chola|1000|1013|Rajaraja I|imperador|Rajaraja I
+Império Chola|1014|1024|Rajendra I|imperador|Rajendra Chola I
+Anuradhapura (Mahinda V, refugiado em Rohana)|1000|1016|Mahinda V|rei|Mahinda V
+Império Khmer|1010|1024|Suryavarman I|rei|Suryavarman I
+Đại Việt (dinastia Lê anterior)|1000|1004|Lê Hoàn|imperador|Lê Hoàn
+Đại Việt (dinastia Lê anterior)|1005|1008|Lê Long Đĩnh|imperador|Lê Long Đĩnh
+Đại Việt (dinastia Lý)|1009|1024|Lý Thái Tổ|imperador|Lý Thái Tổ
+Java (Reino de Medang)|1000|1015|Dharmawangsa|rei|Dharmawangsa
+Reino de Kahuripan (Airlangga)|1019|1024|Airlangga|rei|Airlangga
+Reino Zirida (Cairuão)|1000|1015|Badis ibn al-Mansur|emir|Badis ibn al-Mansur
+Reino Zirida (Cairuão)|1016|1024|Al-Mu'izz ibn Badis|emir|Al-Mu'izz ibn Badis
+Reino Hamádida (Qal'a dos Banu Hammad)|1014|1024|Hammad ibn Buluggin|emir|Hammad ibn Buluggin

@@ -11,3 +11,5 @@ passo 66 1150 67; passo 67 1125 68
 passo 68 1100 69
 passo 69 1075 70
 passo 70 1050 71
+passo 71 1025 72
+passo 72 1000 73

@@ -56,5 +56,8 @@ r("'ro_':[('1050-1054','Rohana (príncipes locais)'),('1055-1069','Rohana (Vijay
 i=t.index("'zi_':["); j=t.index(']',i); t=t[:i]+"'zi_':'Reino Zirida (Cairuão)'"+t[j+1:]
 i=t.index("'ce_':["); j=t.index(']',i); t=t[:i]+"'ce_':'Ceuta e Tânger (hamúdidas)'"+t[j+1:]
 i=t.index("'sy_':["); j=t.index(']',i); t=t[:i]+"'sy_':'Reino Sulayhida (Ali al-Sulayhi)'"+t[j+1:]
+i=t.index("cada('alb'"); j=t.index('\n',i); t=t[:j+1]+'''DBU=lambda y:u(y,[BIZ,IO],'BGR MKD KOS GRC ALB').difference(box(19.2,39.6,20.95,42.4).intersection(W('ALB MKD KOS'))).intersection(box(20,37.5,28.7,44.3))   # Bulgária, Macedônia e norte da Grécia
+cada('bulg',DBU,{'pd_':'Bulgária (revolta de Pedro Delyan)','bz':BIZ},P=.02,minkm2=60)
+'''+t[j+1:]
 open('zonas71.py','w').write(t)
 print('ainda com anos de 1050-1074:',[(n+1,l[:110],re.findall(r"'10(?:[56]\d|7[0-4])[^']*','[^']*'",l)[:4]) for n,l in enumerate(t.split('\n')) if re.search(r"'10([56]\d|7[0-4])",l)])
