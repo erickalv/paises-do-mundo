@@ -330,6 +330,8 @@ def regras(NE):
     (provincias(('ITA','Pavia')),Comeca({'Senhorio de Milão','Comuna de Milão'}),[(1085,1314,'Comuna de Pavia')]),   # rival de Milão, dos Langosco e dos Beccaria até os Visconti a tomarem em outubro de 1315. Wikipedia: Pavia
     (provincias(('ITA','Sondrio')).union(box(8.75,45.8,9.2,46.18).intersection(NE['CHE'])),Comeca({'Senhorio de Milão','Comuna de Milão'}),[(1100,1334,'@9.08,45.81')]),   # Valtellina e Lugano: de Como até Azzone Visconti (1335). Wikipedia: Valtellina, Lugano
     (box(10.8,44.75,11.3,45.02),{'Condado de Mirandola'},[(1000,1310,'@10.93,44.65')]),   # Mirandola: de Módena até Henrique VII a dar aos Pico em 1311. Wikipedia: Duchy of Mirandola
+    (provincias(('FRA','Lot-et-Garonne')),{'Reino da França'},[(1279,1323,'@-.58,44.84')]),   # Agenais: do duque da Guiena pelo tratado de Amiens (1279) até a guerra de Saint-Sardos (1324). Wikipedia: Agenais, War of Saint-Sardos
+    (Point(-.03,44.58).buffer(.17),{'Reino da França'},[(1254,1323,'@-.58,44.84')]),   # La Réole. Wikipedia: La Réole
     (box(11.55,45.88,12.6,46.7),{'Senhorio de Verona e Vicenza (Della Scala)'},[(1283,1311,'Senhorio de Treviso (Da Camino)'),(1312,1320,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Belluno e Feltre: dos Da Camino até 1312, dos bispos até Cangrande as tomar em 1321 e 1322. Wikipedia: Belluno, Feltre, Da Camino
     (Point(10.57,49.3).buffer(.15),{'Margraviato de Brandemburgo-Ansbach'},[(1288,1330,'Condados de Oettingen')]),   # Ansbach: vendida aos burgraves de Nuremberg em 1331. Wikipedia: Ansbach
     (Point(11.71,44.36).buffer(.25),{'Imola (Alidosi)'},[(1311,1333,'Estados Papais')]),   # Alidosi de novo em 1334. Wikipedia: Alidosi

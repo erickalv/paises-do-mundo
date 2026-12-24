@@ -156,9 +156,14 @@ Comuna de Vercelli <- fora: 25 anos 1275-1299 max 87
 Comuna de Volterra <- fora: 25 anos 1275-1299 max 811
 Comunas da Romanha <- Estados Papais: 3 anos 1275-1277 max 2133
 Comunidades livres de Djaro-Belokani <- fora: 25 anos 1275-1299 max 3431
-Condado da Provença (Roberto) <- Condado de Saboia: 25 anos 1275-1299 max 3296
-Condado da Provença (Roberto) <- Reino da França: 25 anos 1275-1299 max 624
-Condado da Provença (Roberto) <- fora: 25 anos 1275-1299 max 17118
+Condado da Holanda (Florêncio V) <- fora: 21 anos 1275-1295 max 7761
+Condado da Holanda (João I) <- fora: 3 anos 1296-1298 max 7761
+Condado da Provença (Carlos I de Anjou) <- Condado de Saboia: 10 anos 1275-1284 max 3296
+Condado da Provença (Carlos I de Anjou) <- Reino da França: 10 anos 1275-1284 max 624
+Condado da Provença (Carlos I de Anjou) <- fora: 10 anos 1275-1284 max 17118
+Condado da Provença (Carlos II) <- Condado de Saboia: 15 anos 1285-1299 max 3296
+Condado da Provença (Carlos II) <- Reino da França: 15 anos 1285-1299 max 624
+Condado da Provença (Carlos II) <- fora: 15 anos 1285-1299 max 17118
 Condado de Armagnac <- Guiena (Inglaterra): 19 anos 1275-1293 max 89
 Condado de Armagnac <- Guiena (ocupação francesa): 6 anos 1294-1299 max 89
 Condado de Armagnac <- Reino da França: 25 anos 1275-1299 max 6005
@@ -177,6 +182,7 @@ Condado de Genebra <- Condado de Saboia: 25 anos 1275-1299 max 4387
 Condado de Gorízia <- Principado-Arcebispado de Salzburgo: 25 anos 1275-1299 max 84
 Condado de Gorízia <- fora: 25 anos 1275-1299 max 2209
 Condado de Gueldres <- fora: 25 anos 1275-1299 max 5875
+Condado de Hainaut (Avesnes) <- fora: 24 anos 1275-1298 max 4499
 Condado de Hanau <- Landgraviato de Hesse: 25 anos 1275-1299 max 159
 Condado de Hanau <- Margraviato de Baden: 25 anos 1275-1299 max 82
 Condado de Hanau <- fora: 25 anos 1275-1299 max 1195
@@ -257,7 +263,8 @@ Ducado da Masóvia <- fora: 25 anos 1275-1299 max 32094
 Ducado da Pomerânia <- fora: 25 anos 1275-1299 max 19594
 Ducado de Atenas (De la Roche) <- fora: 25 anos 1275-1299 max 7275
 Ducado de Bar <- Ducado da Lorena: 25 anos 1275-1299 max 3019
-Ducado de Brabante (João III) <- fora: 25 anos 1275-1299 max 10861
+Ducado de Brabante (João I) <- fora: 19 anos 1275-1293 max 10861
+Ducado de Brabante (João II) <- fora: 6 anos 1294-1299 max 10861
 Ducado de Cleves e condado de Mark <- fora: 25 anos 1275-1299 max 4012
 Ducado de Guastalla <- fora: 25 anos 1275-1299 max 88
 Ducado de Holstein (Dinamarca) <- fora: 25 anos 1275-1299 max 147
@@ -330,32 +337,32 @@ Grão-Ducado da Lituânia <- fora: 25 anos 1275-1299 max 152527
 Grão-Principado de Moscou <- Canato de Chagatai: 25 anos 1275-1299 max 94
 Grão-Principado de Moscou <- Grão-Ducado da Lituânia: 25 anos 1275-1299 max 153
 Grão-Principado de Moscou <- Horda de Ouro: 25 anos 1275-1299 max 190771
-Grão-Principado de Moscou <- Principado de Moscou: 25 anos 1275-1299 max 355492
+Grão-Principado de Moscou <- Principado de Moscou: 17 anos 1283-1299 max 355492
 Grão-Principado de Moscou <- Principado de Smolensk: 25 anos 1275-1299 max 6093
 Grão-Principado de Moscou <- República de Novgorod: 25 anos 1275-1299 max 12662
-Grão-Principado de Moscou <- fora: 25 anos 1275-1299 max 202833
+Grão-Principado de Moscou <- fora: 25 anos 1275-1299 max 565857
 Grão-Principado de Riazã <- Horda de Ouro: 25 anos 1275-1299 max 6761
-Grão-Principado de Riazã <- Principado de Moscou: 25 anos 1275-1299 max 17799
-Grão-Principado de Riazã <- fora: 25 anos 1275-1299 max 62848
-Grão-Principado de Tver <- Principado de Moscou: 25 anos 1275-1299 max 2457
-Grão-Principado de Tver <- fora: 25 anos 1275-1299 max 19596
+Grão-Principado de Riazã <- Principado de Moscou: 17 anos 1283-1299 max 17799
+Grão-Principado de Riazã <- fora: 25 anos 1275-1299 max 80647
+Grão-Principado de Tver <- Principado de Moscou: 17 anos 1283-1299 max 2457
+Grão-Principado de Tver <- fora: 25 anos 1275-1299 max 22053
 Guiena (Inglaterra) <- Reino da França: 19 anos 1275-1293 max 4668
 Guiena (Inglaterra) <- Reino de Navarra: 19 anos 1275-1293 max 91
 Guiena (ocupação francesa) <- Reino da França: 6 anos 1294-1299 max 4668
 Guiena (ocupação francesa) <- Reino de Navarra: 6 anos 1294-1299 max 91
 Hada (jurchéns) <- Tribos jurchéns: 25 anos 1275-1299 max 914
 Hada (jurchéns) <- fora: 25 anos 1275-1299 max 1284
-Haféssidas de Bugia e Constantina <- fora: 25 anos 1275-1299 max 69698
+Haféssidas de Bugia e Constantina <- fora: 15 anos 1285-1299 max 69698
 Hariphunchai <- Reino de Sukhothai: 17 anos 1275-1291 max 236
 Hariphunchai <- fora: 17 anos 1275-1291 max 18111
 Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 1275-1299 max 715
 Hoifa (jurchéns) <- Tribos jurchéns: 25 anos 1275-1299 max 14477
-Holanda, Zelândia e Hainaut (Wittelsbach) <- fora: 25 anos 1275-1299 max 12260
+Holanda, Zelândia e Hainaut (Wittelsbach) <- fora: 1 anos 1299-1299 max 12260
 Horda de Ouro <- Altai (povos turcos e mongóis): 25 anos 1275-1299 max 4514
 Horda de Ouro <- Canato de Chagatai: 25 anos 1275-1299 max 78341
-Horda de Ouro <- Principado de Moscou: 25 anos 1275-1299 max 2182
+Horda de Ouro <- Principado de Moscou: 17 anos 1283-1299 max 2182
 Horda de Ouro <- Reino da Hungria: 25 anos 1275-1299 max 1772
-Horda de Ouro <- fora: 25 anos 1275-1299 max 629292
+Horda de Ouro <- fora: 25 anos 1275-1299 max 631474
 Ilhas Andamão e Nicobar (povos indígenas) <- fora: 25 anos 1275-1299 max 4857
 Illinois (illiniwek) <- Dakotas (santees): 25 anos 1275-1299 max 273
 Illinois (illiniwek) <- Iowa: 25 anos 1275-1299 max 929
@@ -571,13 +578,15 @@ Principado de Lüneburg (Otão II) <- Príncipe-Arcebispado de Bremen e Príncip
 Principado de Lüneburg (Otão II) <- Senhorio de Mecklemburgo: 25 anos 1275-1299 max 298
 Principado de Lüneburg (Otão II) <- fora: 25 anos 1275-1299 max 11970
 Principado de Montbéliard <- fora: 25 anos 1275-1299 max 167
-Principado de Murom <- Principado de Moscou: 25 anos 1275-1299 max 4554
+Principado de Murom <- Principado de Moscou: 17 anos 1283-1299 max 4554
+Principado de Murom <- fora: 8 anos 1275-1282 max 4554
 Principado de Neuchâtel <- Antiga Confederação Suíça: 9 anos 1291-1299 max 760
 Principado de Neuchâtel <- fora: 16 anos 1275-1290 max 760
 Principado de Orange <- Reino da França: 25 anos 1275-1299 max 266
 Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1275-1299 max 1100
 Principado de Reuss-Greiz (linha mais velha) <- fora: 25 anos 1275-1299 max 157
-Principado de Rostov <- Principado de Moscou: 25 anos 1275-1299 max 1746
+Principado de Rostov <- Principado de Moscou: 17 anos 1283-1299 max 1746
+Principado de Rostov <- fora: 8 anos 1275-1282 max 1746
 Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1275-1299 max 164
 Principado de Salm-Salm <- fora: 25 anos 1275-1299 max 82
 Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1275-1299 max 1170
@@ -585,13 +594,15 @@ Principado de Schwarzburg-Sondershausen <- Principado de Brunsvique-Wolfenbütte
 Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1275-1299 max 1013
 Principado de Sedan <- Reino da França: 25 anos 1275-1299 max 321
 Principado de Smolensk <- Grão-Ducado da Lituânia: 25 anos 1275-1299 max 10407
-Principado de Smolensk <- Principado de Moscou: 25 anos 1275-1299 max 5544
+Principado de Smolensk <- Principado de Moscou: 17 anos 1283-1299 max 5544
 Principado de Smolensk <- República de Novgorod: 25 anos 1275-1299 max 10199
-Principado de Smolensk <- fora: 25 anos 1275-1299 max 22697
-Principado de Suzdal <- Principado de Moscou: 25 anos 1275-1299 max 12255
+Principado de Smolensk <- fora: 25 anos 1275-1299 max 28242
+Principado de Suzdal <- Principado de Moscou: 17 anos 1283-1299 max 12255
+Principado de Suzdal <- fora: 8 anos 1275-1282 max 12255
 Principado de Waldeck <- Landgraviato de Hesse: 25 anos 1275-1299 max 388
 Principado de Waldeck <- fora: 25 anos 1275-1299 max 696
-Principado de Yaroslavl <- Principado de Moscou: 25 anos 1275-1299 max 16304
+Principado de Yaroslavl <- Principado de Moscou: 17 anos 1283-1299 max 16304
+Principado de Yaroslavl <- fora: 8 anos 1275-1282 max 16304
 Principado-Arcebispado de Salzburgo <- fora: 25 anos 1275-1299 max 3194
 Principado-Bispado da Basileia <- Antiga Confederação Suíça: 9 anos 1291-1299 max 1512
 Principado-Bispado da Basileia <- fora: 16 anos 1275-1290 max 1512
@@ -656,7 +667,7 @@ Quirguizes do norte (vale do Chu e Issyk-Kul) <- Canato de Chagatai: 25 anos 127
 Quirguizes do norte (vale do Chu e Issyk-Kul) <- Horda de Ouro: 25 anos 1275-1299 max 184
 Reino Ahom (Assam) <- fora: 4 anos 1275-1278 max 223
 Reino Chimú <- fora: 25 anos 1275-1299 max 81390
-Reino Haféssida de Túnis <- fora: 25 anos 1275-1299 max 214832
+Reino Haféssida de Túnis <- fora: 25 anos 1275-1299 max 215031
 Reino Pondo (Pondolândia) <- Povos coissãs: 25 anos 1275-1299 max 9636
 Reino Purépecha (Michoacán) <- fora: 25 anos 1275-1299 max 85871
 Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 1275-1299 max 6501
@@ -680,7 +691,9 @@ Reino da Hungria <- Reino da Sérvia: 9 anos 1275-1283 max 446
 Reino da Hungria <- fora: 25 anos 1275-1299 max 48079
 Reino da Inglaterra <- Reino da Escócia: 19 anos 1275-1295 max 850
 Reino da Inglaterra <- fora: 14 anos 1275-1299 max 19695
-Reino da Noruega (Magnus VII) <- fora: 25 anos 1275-1299 max 346431
+Reino da Noruega (Haakon V) <- fora: 1 anos 1299-1299 max 346431
+Reino da Noruega (Magnus VI) <- fora: 5 anos 1275-1279 max 346431
+Reino da Noruega (Érico II) <- fora: 19 anos 1280-1298 max 346431
 Reino da Sicília (Frederico III) <- fora: 4 anos 1296-1299 max 25038
 Reino da Sicília (Pedro III e Jaime de Aragão) <- fora: 14 anos 1282-1295 max 25038
 Reino da Suécia (Birger) <- Reino da Dinamarca: 10 anos 1290-1299 max 409
@@ -760,8 +773,8 @@ República de Gênova <- Senhorio de Milão (Della Torre): 2 anos 1275-1276 max 
 República de Gênova <- Senhorio de Milão (Visconti): 23 anos 1277-1299 max 88
 República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 1275-1299 max 83
 República de Novgorod <- Horda de Ouro: 25 anos 1275-1299 max 166880
-República de Novgorod <- Principado de Moscou: 25 anos 1275-1299 max 45430
-República de Novgorod <- fora: 25 anos 1275-1299 max 480575
+República de Novgorod <- Principado de Moscou: 17 anos 1283-1299 max 45430
+República de Novgorod <- fora: 25 anos 1275-1299 max 526005
 República de Pisa <- fora: 25 anos 1275-1299 max 17898
 República de Pskov <- República de Novgorod: 25 anos 1275-1299 max 21063
 República de Pskov <- fora: 25 anos 1275-1299 max 67
@@ -829,8 +842,8 @@ Sultanato de Palembang <- fora: 25 anos 1275-1299 max 95519
 Sultanatos do Sul da Arábia <- fora: 25 anos 1275-1299 max 299072
 Tabasco (chontais) <- fora: 25 anos 1275-1299 max 47408
 Terra de Vyatka <- Horda de Ouro: 25 anos 1275-1299 max 4443
-Terra de Vyatka <- Principado de Moscou: 25 anos 1275-1299 max 263
-Terra de Vyatka <- fora: 25 anos 1275-1299 max 59421
+Terra de Vyatka <- Principado de Moscou: 17 anos 1283-1299 max 263
+Terra de Vyatka <- fora: 25 anos 1275-1299 max 59684
 Terras dos Habsburgo (Alberto I) <- Antiga Confederação Suíça: 9 anos 1291-1299 max 6728
 Terras dos Habsburgo (Alberto I) <- Condado de Gorízia: 19 anos 1275-1299 max 173
 Terras dos Habsburgo (Alberto I) <- Condado de Württemberg: 19 anos 1275-1299 max 2403

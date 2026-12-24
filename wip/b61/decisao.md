@@ -29,5 +29,10 @@
 - **Bengala** independente desde 1287. **Chola** até 1278. **Pagan** até 1296; **Martaban** de Wareru desde 1287.
 - **Hariphunchai** até 1291 (outra tradição dá 1281; ficou a data mais tardia).
 
+## Correções nos anos já publicados
+- **Agenais e La Réole** ingleses de 1279 (La Réole de 1254) a 1323; em 1300–1323 saíam franceses.
+- **Mirandola** de Módena até 1310: os Pico só a têm desde 1311. **Gibraltar** de Granada de 1294 a 1308 e merínida de 1275 a 1293.
+- As regras de `remenda.py` que começavam em 1300 passam a valer antes, cada uma até o ano em que o dono aparece.
+
 ## Provas
 @PROVA@

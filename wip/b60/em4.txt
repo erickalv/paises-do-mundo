@@ -12,3 +12,19 @@ remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
 remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
 remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.43
 remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.48
+remenda 1300 1300 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1301 1303 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1304 1307 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1308 1312 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1313 1314 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1315 1315 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1316 1316 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1317 1317 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Tomás) 0.01
+remenda 1318 1320 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Orsini) 0.01
+remenda 1321 1321 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Orsini) 0.01
+remenda 1322 1324 Alta Baviera/Condado Palatino de Cefalôn -> Despotado do Épiro (Orsini) 0.01
+remenda 1300 1301 Condado de Mirandola -> Marquesado de Ferrara 0.02
+remenda 1302 1305 Condado de Mirandola -> Marquesado de Ferrara 0.02
+remenda 1306 1310 Condado de Mirandola -> Comuna de Módena 0.02
+sobras de fundo: 
+39155 formas 3811 entidades
