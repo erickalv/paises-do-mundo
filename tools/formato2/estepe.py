@@ -40,6 +40,8 @@ def areas(y):
 CORTES=(1551,1552,RIO,1570,1586,1595,1596,1630,1636,1654,1671)
 def estepe(B,E,_p,cria,a,b):
     """B: formas (c-) por ano; cria(nome) devolve a chave da entidade. Muda B no lugar e devolve os anos de cada governo"""
+    a=max(a,1400)                      # antes de 1400 as zonas de cada bloco já desenham a estepe da Horda
+    if a>b: return {}
     nome=lambda f:E[f['e']]['nomes'] if f['e'] in E else []
     ehm=lambda f:f['e'][:2]=='c-' and not f['z'] and any(n in MOSCOU for _,_,n in nome(f))
     c=sorted({a,b+1}|{x for x in CORTES if a<x<=b}|{x for f in B if ehm(f) for x in (f['y0'],f['y1']+1) if a<x<=b}); anos={}
