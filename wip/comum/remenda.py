@@ -407,6 +407,8 @@ def regras(NE):
     (box(31.5,56.3,34.6,59),{'Grão-Principado de Moscou'},[(840,1246,'@31.27,58.52')]),   # Torzhok e Bezhetsk: de Novgorod. Wikipedia: Torzhok, Novgorod Republic
     (box(42,53.3,46.5,54.4),{'Grão-Principado de Moscou'},[(840,1236,'@46.0,50.5')]),   # Mordóvia: fora de Vladimir
     (box(-8.2,37.6,-4.5,39.9),{'Badajoz (Banu Wazir e outros)'},[(840,1143,'@-6.37,39.47')]),   # Banu Wazir só na revolta de 1144: antes, o governo de Cáceres (almorávidas, taifa)
+    (box(38,33.5,46,38.5),{'Mosul (zênguidas)'},[(840,1126,'@43.13,36.35')]),   # Zengi só recebe Mossul em 1127: antes, o mesmo governo da cidade
+    (box(11,52.8,14.5,54.7),{'Senhorio de Mecklemburgo'},[(840,1166,'@11.6,53.8')]),   # Pribislau só recebe a terra em 1167: antes, dos obotritas
     # Feldkirch e Bregenz: condes de Montfort até a compra de 1375. Wikipedia: Feldkirch, Vorarlberg; Counts of Montfort
     (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (box(36,55.5,42.5,60),{'Principado de Rostov'},[(1157,1206,'@40.4,56.13')]),   # Rostov só tem príncipe próprio (Constantino) desde 1207. Wikipedia: Konstantin of Rostov, Vladimir-Suzdal

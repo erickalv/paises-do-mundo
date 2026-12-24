@@ -9,7 +9,7 @@
 - **Gales:** a revolta de 1136 devolve Ceredigion a Gwynedd; Carmarthen volta a Deheubarth em 1146.
 - **Aragão e Navarra** juntos até a morte de Afonso I (1134). Saragoça fica com Castela de 1134 a 1136, porque Ramiro II a entregou a Afonso VII. União com Barcelona em 1137.
 - **Portugal:** condado até 1139 (o título de rei vale desde Ourique; o reconhecimento é de 1143). Lisboa em outubro de 1147.
-- **Fim dos almorávidas em al-Andalus:** de 1144 a 1148 cada cidade tem seu senhor. Só aparecem os que a fonte situa com data: Mértola, Badajoz, Málaga, Valência e Múrcia. Córdova almóada desde 1148. Almería castelhana desde outubro de 1147.
+- **Fim dos almorávidas em al-Andalus:** de 1144 a 1148 cada cidade tem seu senhor. Só aparecem os que a fonte situa com data: Mértola, Badajoz, Málaga, Valência e Múrcia. Córdova almóada desde 1148. Almería castelhana desde outubro de 1147. **Badajoz** só tem os Banu Wazir desde 1144; antes, é almorávida.
 
 ## Império e Itália
 - **Baviera** muda de mão em 1126, 1138, 1141 e 1143. **Alemanha por ducados até 1137:** os condados do interior quase não têm limites conhecidos antes de meados do século XII, e o mapa mais novo os levava para trás com a forma de séculos depois. Até a morte de Lotário III (1137) aparecem os ducados da **Saxônia**, da **Suábia** e da **Baixa Lorena**, as terras do rei na **Francônia** e os condados da **Turíngia** (landgraviato só em 1131); de 1138 em diante, os condados, cada um a partir da própria fundação. Contornos aproximados em `ducados.py`. Marcas, bispados, Boêmia, Baviera, Lorena, Luxemburgo, Hainaut, Holanda e Lovaina têm nome próprio.
@@ -41,6 +41,9 @@
 - **Costa siciliana:** Djerba em 1135, Trípoli em 1146, Mahdia, Sousse e Sfax em 1148.
 - **Etiópia:** os Zagwe são postos em cerca de 1137, a data tradicional; antes, "fim da dinastia axumita".
 - **Toltecas de Tula:** fora do mapa, como no bloco 1150–1174: a queda é posta por volta de 1150, sem limites conhecidos.
+
+## Ainda errado
+- **Finlândia, Lapônia e Finnmark** aparecem suecas e norueguesas cedo demais, em anos antes de 1323: issue 78.
 
 ## Provas
 @PROVA@

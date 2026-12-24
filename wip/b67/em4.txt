@@ -1,0 +1,4 @@
+nascidos 1150 140
+nascidos 1200 327
+nascidos 1250 501
+nascidos 1300 682
