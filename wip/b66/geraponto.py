@@ -61,6 +61,8 @@ muda('gales',"""1150-1169 go_, 1170-1173 gx_, 1174 gd_: Caernarfon;Beaumaris;Hol
 1150-1157 dh_, 1158-1161 i, 1162-1174 dh_: Llandovery
 1150-1157 dh_, 1158-1174 i: Carmarthen""")
 # Polônia: Boleslau IV em Cracóvia e na Mazóvia até janeiro de 1173; Henrique em Sandomierz até outubro de 1166; Turov com quem tinha Kiev até Yuri Yaroslavich (1157)
+# Silésia: com Boleslau IV até ele a devolver aos filhos de Ladislau, o Exilado (1163)
+linha('les','PL',"""b4 1150-1162: Wrocław;Legnica;Głogów;Opole;Racibórz;Świdnica;Jelenia Góra;Cieszyn;Bytom;Gliwice;Nysa;Brzeg;Wałbrzych;Żagań""")
 muda('les',"""1150-1172 b4, 1173-1174 mz: Rypin;Lipno;Dobrzyń;Bydgoszcz;Inowrocław;Gniewkowo;Włocławek;Łęczyca;Łowicz;Rawa;Warszawa;Ciechanów;Ostrołęka;Łomża;Płock;Toruń;Brodnica;Grudziądz
 1150-1172 b4, 1173-1174 kr: Częstochowa;Oświęcim;Nowy Sącz;Kraków;Bochnia;Wieliczka
 1150-1165 hs, 1166-1172 b4, 1173-1174 kp: Sieradz;Piotrków;Lublin;Zamość;Rzeszów;Krosno;Tarnów;Siedlce;Radom;Sandomierz;Kielce;Łuków

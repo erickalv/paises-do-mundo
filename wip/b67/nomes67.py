@@ -55,7 +55,7 @@ SHX=ch('Shanxi').intersection(box(110,34.3,114.7,39.35)); YAN=ch('Beijing','Tian
 SHD=ch('Shandong'); HEN=ch('Henan'); SHA=ch('Shaanxi').intersection(box(105,33.5,111.3,38.2)); GAN=ch('Gansu').intersection(box(102.3,33.6,109,37.2)).union(ch('Ningxia').intersection(box(105,35.1,107,36.6))); BAI=ch('Anhui','Jiangsu').intersection(box(114.5,32.5,121,35.2))
 for t_,g_ in (('1125',YAN),('1125',SHX),('1125-1126',HEB),('1125-1127',SHD),('1125-1129',HEN.union(BAI)),('1125-1129',SHA.union(GAN)),('1139',HEN.union(SHA))): corta(t_,'CHN',g_,SNG,[JIN])
 corta('1130-1136','CHN',SHD.union(HEN).union(BAI),QI_,[JIN]); corta('1131-1136','CHN',SHA,QI_,[JIN])
-corta('1125-1130','CHN',ch('Qinghai').intersection(box(100.7,35.6,103.2,37.4)).union(ch('Gansu').intersection(box(102.6,35.2,104.3,36.4))),SNG,[XIA]); corta('1131-1135','CHN',ch('Qinghai').intersection(box(100.7,35.6,103.2,37.4)).union(ch('Gansu').intersection(box(102.6,35.2,104.3,36.4))),JIN,[XIA])   # Xining e Lanzhou: Song até 1131, Xia desde 1136
+corta('1125-1130','CHN',ch('Qinghai').intersection(box(100.7,35.6,103.2,37.4)).union(ch('Gansu').intersection(box(102.6,35.2,104.3,36.4))),SNG,[XIA,'Império Mongol']); corta('1131-1135','CHN',ch('Qinghai').intersection(box(100.7,35.6,103.2,37.4)).union(ch('Gansu').intersection(box(102.6,35.2,104.3,36.4))),JIN,[XIA,'Império Mongol'])   # Xining e Lanzhou: Song até 1131, Xia desde 1136
 ren('1125-1126',SNG,'Dinastia Song (norte)')
 # Yelü Dashi em Kedun (vale do Orkhon) de 1124 a 1130; no Emil desde 1131-1132; Balasagun por volta de 1134; Kashgar, Khotan e Qocho vassalos depois
 corta('1125-1129','MNG',bola(103.6,47.9,2.2).intersection(NE['MNG']),'Liao Ocidental (Yelü Dashi, em Kedun)',None)
@@ -85,7 +85,7 @@ corta('1125-1126','DEU',VAG,'Obotritas (Henrique de Lübeck)',None); corta('1127
 for n in T_('Polônia','Grande Polônia','Mazóvia'): corta('1125-1137','POL',None,'Polônia (Boleslau III, o Boca-Torta)',[n])
 corta('1138-1145','POL',adm('POL','Lower Silesian','Opole','Silesian').buffer(.002),'Polônia (Ladislau II, o Exilado)',T_('Polônia'))
 # --- Itália: Rogério II conde da Sicília e da Calábria, duque da Apúlia desde agosto de 1127, rei em dezembro de 1130; Bari de Grimoaldo até 1132; Cápua até 1134; Nápoles até o fim de 1137; os Abruzos em 1140
-SIC=um('Reino da Sicília'); it=lambda *n: adm('ITA',*n); SUL_I=it('Campania','Apulia','Basilicata','Molise'); ABR=it('Abruzzo')
+SIC=um('Reino da Sicília'); it=lambda *n: adm('ITA',*n); SUL_I=it('Napoli','Caserta','Salerno','Avellino','Benevento','Foggia','Bari','Barletta-Andria Trani','Brindisi','Lecce','Taranto','Potenza','Matera','Campobasso','Isernia'); ABR=it("L'Aquila",'Teramo','Pescara','Chieti')
 ren('1130-1149',SIC,'Reino da Sicília (Rogério II)'); ren('1127-1129',SIC,'Sicília e Apúlia (Rogério II)'); ren('1125-1126',SIC,'Condado da Sicília (Rogério II)')
 corta('1125-1126','ITA',SUL_I,'Ducado da Apúlia (Guilherme II)',None); corta('1125-1131','ITA',bola(16.87,41.1,.22).intersection(NE['ITA']),'Bari (Grimoaldo)',None)
 corta('1125-1133','ITA',it('Caserta').union(bola(13.6,41.3,.3).intersection(NE['ITA'])),'Principado de Cápua (Roberto II)',None); corta('1125-1126','ITA',None,'Principado de Cápua (Jordão II)',['Principado de Cápua (Roberto II)']); corta('1125-1126','ITA',it('Lecce','Brindisi','Taranto'),'Principado de Taranto (Boemundo II)',None); corta('1125-1136','ITA',bola(14.25,40.85,.2).intersection(NE['ITA']),'Ducado de Nápoles',None)
@@ -93,7 +93,7 @@ corta('1125-1139','ITA',ABR,'Abruzos (condes normandos e locais)',[SIC]); corta(
 # --- Ibéria: Urraca até março de 1126, Afonso VII depois; Afonso I, o Batalhador, com Navarra, Soria, a Rioja e (até 1127) Burgos; Barcelona e Aragão unidas em novembro de 1137; os almorávidas até as revoltas de 1144-1145; Coria 1142, Calatrava 1147, Almería e Tortosa 1147-1148, Lérida e Fraga 1149; Santarém e Lisboa 1147
 e_=lambda *n:adm('ESP',*n); LCA='Leão e Castela (Afonso VII)'; LCU='Leão e Castela (Urraca)'; IMD='Múrcia e Valência (Ibn Mardanish)'; ALM=um('Califado Almóada'); NAV=um('Reino de Pamplona','Reino de Navarra'); ARA=um('Coroa de Arag','Reino de Arag'); POR=um('Reino de Portugal'); AV1='Império Almorávida (Ali ibn Yusuf)'; AV2='Império Almorávida (Tashfin e sucessores)'; ANB='Aragão e Navarra (Afonso I, o Batalhador)'; VAL='Valência e Múrcia (Ibn Iyad e outros)'; BCN='Condado de Barcelona'
 LC_=T_('Leão e Castela')[0]; ren('1125',LC_,LCU)
-CAT=e_('Barcelona','Girona','Tarragona').union(e_('Lérida').intersection(box(.3,41.75,2,43)))
+CAT=e_('Barcelona','Gerona','Tarragona').union(e_('Lérida').intersection(box(.3,41.75,2,43)))
 ren('1125-1133',ARA,ANB); ren('1125-1133',NAV,ANB); ren('1134-1136',ARA,'Reino de Aragão (Ramiro II)'); corta('1125-1136','ESP',CAT,BCN,[ANB,'Reino de Aragão (Ramiro II)'])
 corta('1125-1133','ESP',e_('Soria','La Rioja'),ANB,None); corta('1125-1126','ESP',e_('Burgos'),ANB,None); corta('1134-1135','ESP',e_('Zaragoza').intersection(box(-1.9,41.0,-.4,42.1)),LCA,None)
 for t_,a_ in (('1125-1142',AV1),('1143-1144',AV2)):
@@ -115,13 +115,13 @@ corta('1125-1129','GBR',adm('GBR','Moray').union(bola(-4.0,57.5,.45)).intersecti
 corta('1125-1149','GBR',adm('GBR','Dumfries and Galloway').intersection(box(-5.3,54.5,-4.0,55.2)),'Galloway (Fergus)',[ESC])
 # --- Rússia: Novgorod e Rostov-Suzdal dentro da Rus de Mstislav até 1132; Novgorod só escolhe os príncipes desde 1136
 MSK=um('Principado de Vladimir','Vladimir-Suzdal','Rostov-Suzdal'); NVG=um('República de Novgorod')
-for n in T_('Vladimir','Principado de Vladimir','Rostov'): ren('1125-1131',n,'Rus de Kiev (Mstislau, o Grande)'); ren('1132-1149',n,'Rostov e Suzdal (Yuri Dolgoruki)')
+RSU=box(34.5,54.3,48.5,62.5); RS_=T_('Grão-Principado de Moscou','Principado de Rostov','Principado de Suzdal','Principado de Yaroslavl','Rostov e Suzdal'); corta('1125-1131','RUS',RSU,'Rus de Kiev (Mstislau, o Grande)',RS_); corta('1132-1149','RUS',RSU,'Rostov e Suzdal (Yuri Dolgoruki)',RS_)
 ren('1125-1131',NVG,'Rus de Kiev (Mstislau, o Grande)'); ren('1132-1135',NVG,'Novgorod (príncipe Vsevolod)')
 # --- Balcãs, Chipre, Creta: bizantinos como em 1150
 # --- Levante: Damasco com Hama até 1129 e Homs até 1138 (Hama de Zengi em 1130-1132 e desde 1135); Alepo de Zengi desde junho de 1128; o leste do Orontes franco até 1135 e Harim até 1149; Banias dos assassinos 1126-1128, franca 1129-1131, de Damasco 1132-1139; Baalbek de Zengi 1139-1145; Kerak franca desde 1142 (senhorio de Montreal desde 1115)
 REJ=um('Reino de Jerusalém'); ANT=um('Principado de Antioquia'); DMS='Emirado de Damasco (búridas)'; ZIM='Império Zênguida (Imad al-Din Zengi)'; NUR='Império Zênguida (Nur al-Din)'; sy=lambda x,y_,q:bola(x,y_,q).intersection(NE['SYR'])
 ren('1125-1127',NUR,'Alepo (emires de Mosul)'); ren('1128-1145',NUR,ZIM)
-corta('1125-1129','SYR',sy(36.75,35.13,.4),DMS,None); corta('1133-1134','SYR',sy(36.75,35.13,.4),DMS,None); corta('1125-1137','SYR',sy(36.7,34.73,.45),DMS,None); corta('1139-1145','LBN',bola(36.2,34.0,.15).intersection(NE['LBN']),ZIM,None)
+corta('1125-1129','SYR',sy(36.75,35.13,.4),DMS,None); corta('1133-1134','SYR',sy(36.75,35.13,.4),DMS,None); corta('1125-1137','SYR',sy(36.7,34.73,.28),DMS,None); corta('1139-1145','LBN',bola(36.2,34.0,.15).intersection(NE['LBN']),ZIM,None)
 corta('1125-1134','SYR',NE['SYR'].intersection(box(36.3,35.35,36.95,36.25)),ANT,None); corta('1135-1148','SYR',NE['SYR'].intersection(box(36.3,35.95,36.62,36.3)).union(NE['SYR'].intersection(box(36.3,35.35,36.5,35.6))),ANT,None)
 corta('1125-1149','SYR',sy(36.57,35.27,.08),'Xaizar (Banu Munqidh)',None)
 corta('1131-1149','SYR TUR',bola(37.6,36.7,.45),'Condado de Edessa (Joscelino II)',[ZIM,NUR]) ; corta('1125-1130','SYR TUR',bola(37.6,36.7,.45),'Condado de Edessa (Joscelino I)',[ZIM,NUR,'Alepo (emires de Mosul)'])

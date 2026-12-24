@@ -1,0 +1,3 @@
+segue.py: 4 cidades acertadas em pontos69.txt
+Terminated
+FIM 143

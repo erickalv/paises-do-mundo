@@ -83,6 +83,7 @@ corta('1169','IRL',bola(-6.6,52.35,.3),'Leinster (Diarmait e os normandos)',None
 corta('1169-1174','IRL',IRE.intersection(Polygon([(-10.8,51.3),(-8.6,51.3),(-8.2,52.0),(-7.9,52.6),(-8.0,53.3),(-7.9,54.0),(-7.2,54.2),(-7.0,55.5),(-10.8,55.5)])),IRG,None); corta('1169-1171','IRL',IRE.intersection(box(-8.0,53.35,-6.55,54.2)),IRG,None)
 corta('1150-1159','GBR',adm('GBR','Dumfries and Galloway').intersection(box(-5.3,54.5,-4.0,55.2)),'Galloway (Fergus)',[ESC])   # tomada por Malcolm IV em 1160
 # --- Rússia: Yuri Dolgoruki em Rostov-Suzdal até maio de 1157; Kiev e a Volínia são zonas
+RSU=box(34.5,54.3,48.5,62.5); RS_=T_('Grão-Principado de Moscou','Principado de Rostov','Principado de Suzdal','Principado de Yaroslavl'); corta('1150-1156','RUS',RSU,'Rostov e Suzdal (Yuri Dolgoruki)',RS_)
 # --- Chipre, Creta, Bulgária: bizantinas como em 1175
 # --- Levante e Egito: os fatímidas até setembro de 1171, Saladino em nome de Nur al-Din até maio de 1174; Damasco dos búridas até abril de 1154; Ascalão fatímida até agosto de 1153; Banias franca até outubro de 1164; Áqaba franca até dezembro de 1170; Alepo, Homs e Hama de Nur al-Din
 SLD=um('Sultanato Aiúbida (Saladino)'); NUR='Império Zênguida (Nur al-Din)'; FAT='Califado Fatímida'; REJ=um('Reino de Jerusalém'); LEV='SYR JOR LBN PSX ISR'; HOM=bola(36.7,34.73,.45).union(bola(36.75,35.13,.4)).intersection(NE['SYR'])

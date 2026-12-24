@@ -1,7 +1,7 @@
 """Correções de lugar que valem em vários blocos: a terra que o mapa do app ou o OpenHistoricalMap dá a um governo décadas antes da hora.
 Cada regra: (área, {governos que perdem a terra}, [(ano1, ano2, governo novo)]), sempre em 31/dez. Governo novo '@lon,lat' = quem tem esse ponto naquele ano.
 As emendas chamam remenda(B, E, _p, cria, NE, ano1, ano2) depois da estepe; motivo e fonte de cada regra ao lado dela e em docs/decisoes/."""
-import json
+import json,ducados
 from shapely.geometry import box,Point,Polygon,shape
 from shapely.ops import unary_union
 import shapely
@@ -377,6 +377,27 @@ def regras(NE):
     (box(24.2,41.5,28.2,42.55),Comeca({'Império Búlgaro'}),[(1197,1203,'@28.4,41.3')]),   # Trácia do norte: bizantina até a Quarta Cruzada. Wikipedia: Kaloyan of Bulgaria, Duchy of Philippopolis
     (box(18.9,49.6,19.8,50.35),{'Ducado de Oświęcim'},[(840,1178,'@19.94,50.06'),(1179,1314,'Ducados da Silésia (Piastas)')]),   # Oświęcim: dos piastas da Silésia desde 1179; ducado próprio em 1315. Wikipedia: Duchy of Oświęcim
     (box(10.2,53.2,11.2,54.0),{'Ducado de Saxe-Lauenburgo'},[(1143,1226,'@10.0,53.95')]),   # Ratzeburg e Lauenburg: com o Holstein (Alberto de Orlamünde) até Bornhöved (1227), quando passam aos ascânios. Wikipedia: Ratzeburg, Saxe-Lauenburg
+    # 'Império Mongol' que sobrava do mapa mais novo antes da conquista de cada região. Wikipedia: Mongol conquest of Western Xia, Mongol conquest of the Song dynasty, Mongol invasion of Volga Bulgaria, Mongol invasion of Kievan Rus'
+    (box(104,23,109,26),Comeca({'Império Mongol'}),[(840,1275,'@108.37,22.82')]),
+    (box(104,27.5,106.5,28.8),Comeca({'Império Mongol'}),[(840,1274,'@106.55,29.56')]),
+    (box(99.4,35,104.6,38.4),Comeca({'Império Mongol'}),[(1136,1226,'@106.27,38.47')]),   # Xining e Linxia: Xia Ocidental até 1227
+    (box(38,52.8,39.3,53.4),Comeca({'Império Mongol'}),[(840,1236,'@39.74,54.62')]),
+    (box(40.3,51.4,45.3,54.4),Comeca({'Império Mongol'}),[(840,1236,'@46.0,50.5')]),
+    (box(63,57.8,81,60.8),Comeca({'Império Mongol'}),[(840,1219,'@78.0,62.0')]),
+    (box(24.7,47.5,26.2,48.9),Comeca({'Império Mongol'}),[(840,1240,'@25.0,49.0')]),
+    # o Palatinado só é dos Wittelsbach desde 1214. Wikipedia: Electoral Palatinate, Conrad of Hohenstaufen
+    (box(6.9,48.85,9.1,50.25),Comeca({'Ducado da Baviera'}),[(1085,1213,'Palatinado Renano')]),
+    (box(18.5,51.4,23.4,54.0),{'Ducado da Masóvia'},[(840,1137,'@16.93,52.41')]),   # ducado só no testamento de Boleslau III (1138). Wikipedia: Duchy of Masovia
+    (box(35,51.5,46,57),{'Grão-Principado de Riazã'},[(840,1128,'@31.3,51.5')]),   # Murom e Riazã: de Chernigov até 1127-1129. Wikipedia: Principality of Ryazan, Principality of Murom
+    (box(38,54,46,57),{'Principado de Murom'},[(840,1126,'@31.3,51.5')]),
+    (box(6.7,44.1,8.0,45.0),Comeca({'Marquesado de Saluzzo'}),[(840,1091,'@7.68,45.07'),(1092,1141,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Manfredo I, desde 1142. Wikipedia: Marquisate of Saluzzo
+    (box(9.8,48.4,11.0,49.3),{'Principados de Oettingen'},[(1138,1146,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Wikipedia: House of Oettingen-Wallerstein
+    (box(107.3,13.2,109.6,16.4),{'Champa'},[(1145,1148,'Champa (ocupação khmer)')]),   # Vijaya tomada por Suryavarman II em 1145, retomada em 1149. Wikipedia: Vijaya (Champa), Jaya Harivarman I
+    (box(112.3,-8.6,114.7,-6.8),{'Reino de Kediri'},[(1045,1135,'Reino de Janggala')]),   # o leste de Java separado por Airlangga até Jayabaya o reunir. Wikipedia: Janggala
+    (Point(44.42,32.48).buffer(.6),Comeca({'Império Seljúcida','Sultanato Seljúcida do Iraque'}),[(1101,1107,'Hillah (Banu Mazyad)')]),   # Sadaqa fundou Hillah em 1101 e morreu em março de 1108. Wikipedia: Banu Mazyad
+    # Feldkirch e Bregenz: condes de Montfort até a compra de 1375. Wikipedia: Feldkirch, Vorarlberg; Counts of Montfort
+    (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
+    (box(36,55.5,42.5,60),{'Principado de Rostov'},[(1157,1206,'@40.4,56.13')]),   # Rostov só tem príncipe próprio (Constantino) desde 1207. Wikipedia: Konstantin of Rostov, Vladimir-Suzdal
     (Point(40.45,56.42).buffer(.2),{'Grão-Principado de Moscou'},[(1255,1391,'@44.0,56.33')]),   # Suzdal: cidade dos príncipes de Suzdal e Nizhny Novgorod até 1392. Wikipedia: Andrey II of Vladimir, Principality of Nizhny Novgorod-Suzdal
     # achados com nomesdobro.py: um pedaço pequeno guardava o nome do governante de outro ano
     (box(20,42.5,29,45),{'Império Búlgaro (João Asen II)'},[(1241,1249,'@25.65,43.08')]),
@@ -420,7 +441,8 @@ def regras(NE):
 NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Timúrida de Herat':1405,'Reino de Madurai (naiaques)':1529,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
     'Império Mogol':1526,'Império Suri':1538,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
 GZH="Reinos yi de Guizhou (Mu'ege, Luodian e outros)"
-FICHA={'Tambralinga (Nakhon Si Thammarat)':('Reino','porto do istmo malaio, ora livre, ora na órbita do Srivijaya e de Angkor; o rei Chandrabhanu invadiu o Ceilão em 1247','blank','Tambralinga','Budismo'),
+FICHA={'Palatinado Renano':('Condado palatino','dos condes palatinos do Reno; de Conrado de Hohenstaufen, meio-irmão de Barbarossa, entre 1156 e 1195; dos Wittelsbach desde 1214','blank','Electoral Palatinate','Cristianismo católico'),
+'Tambralinga (Nakhon Si Thammarat)':('Reino','porto do istmo malaio, ora livre, ora na órbita do Srivijaya e de Angkor; o rei Chandrabhanu invadiu o Ceilão em 1247','blank','Tambralinga','Budismo'),
 'Langkasuka':('Reino','antigo reino hindu-budista da região de Pattani, tributário do Srivijaya','blank','Langkasuka','Budismo'),
 'Condado de Ferrette':('Condado','dos condes de Ferrette, vassalos do bispo de Basileia desde 1271; passa aos Habsburgo em 1324','blank','County of Ferrette','Cristianismo católico'),
 GZH:('Reinos e chefias','dos povos yi, entre Dali e a China dos Song; chefias sob os Yuan desde 1279','blank',"Mu'ege",'Religiões tradicionais'),
@@ -449,6 +471,10 @@ UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e 
     FRI:('Comunidades livres','a "liberdade frísia": terras e cidades sem conde nem duque, governadas por juízes e chefes locais','blank','Frisian freedom','Cristianismo católico'),
     'Cattaro (Kotor, cidade autônoma)':('Cidade autônoma','independente desde a morte de Tvrtko da Bósnia (1391); entregou-se a Veneza em julho de 1420','blank','Kotor','Cristianismo católico'),
     OSS:('Povos independentes','vales de clãs livres, em parte tributários da Cabárdia; união com a Rússia em 1774','blank','Ossetians','Cristianismo ortodoxo')}
+FICHA.update({'Champa (ocupação khmer)':('Ocupação','norte de Champa, com Vijaya, sob Suryavarman II de Angkor','blank','Champa','Hinduísmo'),
+'Reino de Janggala':('Reino','a metade leste do reino de Airlangga, em volta do delta do Brantas; reunida a Kediri por volta de 1135','blank','Janggala','Hinduísmo'),
+'Hillah (Banu Mazyad)':('Emirado','árabe e xiita, de Sadaqa, no Eufrates; vassalo rebelde dos seljúcidas','blank','Banu Mazyad','Islã xiita')})
+FICHA.update(ducados.FICHA)   # os ducados da Alemanha antes de os condados existirem
 def remenda(B,E,_p,cria,NE,a,b):
     """muda B no lugar; devolve {governo: anos em que ganhou terra}"""
     nascidos(B,E,a,1840)   # antes das regras: assim elas ainda acertam o vizinho que recebeu a terra
@@ -474,7 +500,7 @@ def remenda(B,E,_p,cria,NE,a,b):
         L=[f for f in reversed(L) if f['z']]+[f for f in L if not f['z']]
         return {y:next((f['e'] for f in L if f['y0']<=y<=f['y1']),None) for y in range(y0,y1+1)},{(f['e'],f['y0']) for f in L}
     anos={}
-    for i_,(area,de,per) in enumerate(regras(NE)):
+    for i_,(area,de,per) in enumerate(regras(NE)+ducados.regras()):
         if 'Império Otomano' in de: de=set(de)|OTO_   # os filhos de Bayezid (1402-1413) contam como otomanos
         toca=lambda f: lembra(('toca',i_),(f['g'],),lambda: not f['g'].is_empty and bool(shapely.box(*f['g'].bounds).intersects(area)) and ok(f['g']).intersection(area).area>1e-4)
         for y0,y1,novo in per:

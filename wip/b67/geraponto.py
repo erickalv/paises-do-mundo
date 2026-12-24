@@ -70,6 +70,7 @@ muda('les',"""1125-1131 kv: Starokostiantyniv;Biała Podlaska;Białystok;Bielsk 
 1129-1131 kv: Usvyaty;Vitebsk;Orsha;Surazh;Lepel;Hlybokaye;Haradok;Polotsk;Verkhnyadzvinsk
 1125-1137 b3: Gdańsk;Puck;Kartuzy;Tczew;Chojnice;Starogard;Tuchola
 1125-1137 b3, 1138-1149 b4: Rypin;Lipno;Dobrzyń;Bydgoszcz;Inowrocław;Gniewkowo;Włocławek;Łowicz;Rawa;Warszawa;Ciechanów;Ostrołęka;Łomża;Płock;Toruń;Brodnica;Grudziądz
+1125-1137 b3, 1138-1145 ld_, 1146-1149 b4: Wrocław;Legnica;Głogów;Opole;Racibórz;Świdnica;Jelenia Góra;Cieszyn;Bytom;Gliwice;Nysa;Brzeg;Wałbrzych;Żagań
 1125-1137 b3, 1138-1145 ld_, 1146-1149 b4: Częstochowa;Oświęcim;Nowy Sącz;Kraków;Bochnia;Wieliczka;Łęczyca
 1125-1137 b3, 1138-1145 ld_, 1146-1149 hs: Sieradz;Piotrków;Lublin;Zamość;Rzeszów;Krosno;Tarnów;Siedlce;Radom;Sandomierz;Kielce;Łuków""")
 tudo('les','gp','1125-1137 b3, 1138-1149 gp')

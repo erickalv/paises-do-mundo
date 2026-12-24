@@ -379,3 +379,4 @@ tra|AF,TJ|sa_|Taloqan@36.74,69.53;Kunduz@36.73,68.86;Khost wa Fereng@36.1,69.6;B
 tra|AF,TJ|bdx|Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83;Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83
 anat|TR|sd_|Ani@40.51,43.57;Digor@40.38,43.41
 india|IN|cm_|Ajmer;Nagaur;Jaipur;Sikar;Jhunjhunu@28.13,75.4;Churu;Tonk;Bikaner
+les|PL|b4|Wrocław;Legnica;Głogów;Opole;Racibórz;Świdnica;Jelenia Góra;Cieszyn;Bytom;Gliwice;Nysa;Brzeg;Wałbrzych;Żagań

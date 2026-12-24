@@ -236,8 +236,8 @@ Ducado da Baviera (Henrique Jasomirgott) <- fora: 6 anos 1150-1155 max 45751
 Ducado da Baviera (Henrique, o Leão) <- Condado do Tirol: 19 anos 1156-1174 max 837
 Ducado da Baviera (Henrique, o Leão) <- Margraviato de Baden: 19 anos 1156-1174 max 888
 Ducado da Baviera (Henrique, o Leão) <- fora: 19 anos 1156-1174 max 45751
-Ducado da Boêmia <- Ducados da Silésia (Piastas): 10 anos 1150-1174 max 313
-Ducado da Boêmia <- fora: 10 anos 1150-1174 max 2275
+Ducado da Boêmia <- Ducados da Silésia (Piastas): 2 anos 1173-1174 max 313
+Ducado da Boêmia <- fora: 10 anos 1150-1174 max 2667
 Ducado da Bretanha (Conan IV) <- fora: 10 anos 1156-1165 max 32824
 Ducado da Bretanha (Odon de Porhoët) <- Reino da França: 1 anos 1150-1150 max 167
 Ducado da Bretanha (Odon de Porhoët) <- fora: 6 anos 1150-1155 max 32824
@@ -259,9 +259,9 @@ Ducado de Saxe-Lauenburgo <- Senhorio de Mecklemburgo: 8 anos 1167-1174 max 221
 Ducado de Saxe-Lauenburgo <- fora: 25 anos 1150-1174 max 1544
 Ducado de Urbino <- Estados Papais: 25 anos 1150-1174 max 3224
 Ducado de Urbino <- fora: 25 anos 1150-1174 max 630
-Ducados da Silésia (Piastas) <- Ducado da Boêmia: 10 anos 1150-1174 max 1121
-Ducados da Silésia (Piastas) <- fora: 25 anos 1150-1174 max 11614
-Ducados de Świdnica e Jawor <- Ducados da Silésia (Piastas): 25 anos 1150-1174 max 6867
+Ducados da Silésia (Piastas) <- Ducado da Boêmia: 2 anos 1173-1174 max 1121
+Ducados da Silésia (Piastas) <- fora: 12 anos 1163-1174 max 11614
+Ducados de Świdnica e Jawor <- Ducados da Silésia (Piastas): 12 anos 1163-1174 max 6867
 Egito (Saladino, em nome de Nur al-Din) <- fora: 3 anos 1171-1173 max 1000720
 Egito (eialete otomano) <- fora: 25 anos 1150-1174 max 2185
 Ehrenbreitstein (guarnição francesa) <- fora: 25 anos 1150-1174 max 79
@@ -378,9 +378,9 @@ Marca da Estíria (Otacar III) <- fora: 14 anos 1150-1163 max 16231
 Marca da Estíria (Otacar IV) <- fora: 11 anos 1164-1174 max 16231
 Marca da Áustria (Henrique Jasomirgott) <- fora: 6 anos 1150-1155 max 35767
 Marca de Brandemburgo (Alberto, o Urso) <- Ducado da Pomerânia: 13 anos 1157-1169 max 516
-Marca de Brandemburgo (Alberto, o Urso) <- Ducados da Silésia (Piastas): 13 anos 1157-1169 max 933
+Marca de Brandemburgo (Alberto, o Urso) <- Ducados da Silésia (Piastas): 7 anos 1163-1169 max 933
 Marca de Brandemburgo (Alberto, o Urso) <- Senhorio de Mecklemburgo: 3 anos 1167-1169 max 3943
-Marca de Brandemburgo (Alberto, o Urso) <- fora: 13 anos 1157-1169 max 44180
+Marca de Brandemburgo (Alberto, o Urso) <- fora: 13 anos 1157-1169 max 44653
 Marca de Brandemburgo (Otão I) <- Ducado da Pomerânia: 5 anos 1170-1174 max 516
 Marca de Brandemburgo (Otão I) <- Ducados da Silésia (Piastas): 5 anos 1170-1174 max 933
 Marca de Brandemburgo (Otão I) <- Senhorio de Mecklemburgo: 5 anos 1170-1174 max 3943
@@ -388,8 +388,7 @@ Marca de Brandemburgo (Otão I) <- fora: 5 anos 1170-1174 max 40162
 Marca de Meissen (Conrado) <- fora: 6 anos 1150-1155 max 20236
 Marca de Meissen (Otão, o Rico) <- fora: 19 anos 1156-1174 max 20236
 Marca do Norte (Alberto, o Urso) <- Ducado da Pomerânia: 7 anos 1150-1156 max 516
-Marca do Norte (Alberto, o Urso) <- Ducados da Silésia (Piastas): 7 anos 1150-1156 max 933
-Marca do Norte (Alberto, o Urso) <- fora: 7 anos 1150-1156 max 44180
+Marca do Norte (Alberto, o Urso) <- fora: 7 anos 1150-1156 max 44653
 Mardu <- Pintupi: 25 anos 1150-1174 max 455
 Margraviato de Baden <- fora: 25 anos 1150-1174 max 162
 Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1150-1174 max 7695
@@ -441,8 +440,10 @@ Patriarcado de Aquileia <- fora: 25 anos 1150-1174 max 5919
 Piemonte (Saboia-Acaia) <- Condado de Saboia: 25 anos 1150-1174 max 3067
 Pintupi <- Doolboong/Miriwoong: 25 anos 1150-1174 max 596
 Pintupi <- Povos aborígenes: 25 anos 1150-1174 max 3564
-Polônia (Venceslau II e III da Boêmia) <- Ducado da Boêmia: 10 anos 1150-1174 max 1283
-Polônia (Venceslau II e III da Boêmia) <- Ducados da Silésia (Piastas): 25 anos 1150-1174 max 77
+Polônia (Boleslau IV, o Crespo) <- Ducado da Boêmia: 8 anos 1150-1157 max 2882
+Polônia (Boleslau IV, o Crespo) <- fora: 13 anos 1150-1162 max 111107
+Polônia (Venceslau II e III da Boêmia) <- Ducado da Boêmia: 2 anos 1173-1174 max 1283
+Polônia (Venceslau II e III da Boêmia) <- Ducados da Silésia (Piastas): 12 anos 1163-1174 max 77
 Polônia (Venceslau II e III da Boêmia) <- Reino da Hungria: 25 anos 1150-1174 max 243
 Polônia (Venceslau II e III da Boêmia) <- fora: 25 anos 1150-1174 max 234378
 Povos aborígenes <- Doolboong/Miriwoong: 25 anos 1150-1174 max 8473
@@ -610,8 +611,8 @@ Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 1150-1174 max 6501
 Reino Uigur de Qocho (vassalo dos Kara Khitai) <- Xia Ocidental (tangutes): 25 anos 1150-1174 max 556
 Reino Uigur de Qocho (vassalo dos Kara Khitai) <- fora: 25 anos 1150-1174 max 428668
 Reino Zianida de Tlemcen <- fora: 2 anos 1150-1151 max 201
-Reino da Boêmia (Vladislau II) <- Ducados da Silésia (Piastas): 15 anos 1158-1172 max 393
-Reino da Boêmia (Vladislau II) <- fora: 15 anos 1158-1172 max 79654
+Reino da Boêmia (Vladislau II) <- Ducados da Silésia (Piastas): 10 anos 1163-1172 max 393
+Reino da Boêmia (Vladislau II) <- fora: 15 anos 1158-1172 max 80205
 Reino da Dinamarca <- Reino da Suécia: 25 anos 1150-1174 max 8361
 Reino da Dinamarca <- fora: 25 anos 1150-1174 max 231
 Reino da Escócia <- Reino da Inglaterra: 21 anos 1154-1174 max 11692

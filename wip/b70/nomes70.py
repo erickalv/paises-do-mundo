@@ -68,7 +68,7 @@ corta('1050-1057','POL',None,'Polônia (Casimiro I, o Restaurador)',T_('Polônia
 # --- Itália: os normandos da Apúlia (Drogo até agosto de 1051, Hunifredo até agosto de 1057, Roberto Guiscardo, duque desde 1059); bizantinas ainda: Bari e Brindisi até abril de 1071, Otranto até 1068, Taranto até 1063, a Calábria até a queda de Régio (1060); Cápua lombarda até 1058; Amalfi de Guaimar de Salerno até 1052 e própria até novembro de 1073
 it=lambda *n: adm('ITA',*n); GUI_=um('Ducado da Apúlia'); SI_=um('Condado da Sicília'); TT_=um('Trapani'); SEI=um('Emirado de Siracusa','Siracusa'); HAM=um('Agrigento e Enna')
 COB=it('Bari').intersection(box(16.55,40.75,17.45,41.3)); corta('1050-1070','ITA',COB.union(it('Brindisi')),BIZ,[GUI_]); corta('1050-1067','ITA',it('Lecce'),BIZ,[GUI_]); corta('1050-1062','ITA',it('Taranto'),BIZ,[GUI_])
-corta('1050-1059','ITA',it('Reggio Calabria','Vibo Valentia','Catanzaro','Crotone'),BIZ,[GUI_]); corta('1050-1055','ITA',it('Cosenza'),BIZ,[GUI_])
+corta('1050-1059','ITA',it('Reggio Calabria','Vibo Valentia','Catanzaro','Crotene'),BIZ,[GUI_]); corta('1050-1055','ITA',it('Cosenza'),BIZ,[GUI_])
 for t_,n_ in (('1050','Condado da Apúlia (Drogo)'),('1051-1056','Condado da Apúlia (Hunifredo)'),('1057-1058','Condado da Apúlia (Roberto Guiscardo)')): corta(t_,'ITA',None,n_,[GUI_])
 corta('1052-1072','ITA',bola(14.6,40.63,.09).intersection(NE['ITA']),'Ducado de Amalfi',None); corta('1050-1051','ITA',bola(14.6,40.63,.09).intersection(NE['ITA']),'Principado de Salerno (Guaimar IV)',None)
 corta('1050-1057','ITA',None,'Principado de Cápua (lombardo)',T_('Principado de Cápua')); corta('1050-1051','ITA',None,'Principado de Salerno (Guaimar IV)',T_('Principado de Salerno'))
@@ -83,7 +83,7 @@ e_=lambda *n:adm('ESP',*n); LC6=um('Leão e Castela'); NAV=um('Reino de Pamplona
 NAG='Reino de Pamplona (García Sánchez III)'; LEF='Leão e Castela (Fernando I)'; LEA='Reino de Leão (Afonso VI)'; CAS='Reino de Castela (Sancho II)'; GAL='Reino da Galiza (Garcia II)'
 CST=e_('Burgos','Cantabria','Palencia','Soria','Segovia')
 corta('1050-1053','ESP',e_('Burgos').intersection(box(-3.75,42.3,-2.4,43.3)).union(e_('Cantabria').intersection(box(-3.65,43,-3,43.6))),NAG,[LC6]); corta('1050-1053','ESP',None,NAG,[NAV]); corta('1050-1062','ESP',None,'Reino de Aragão (Ramiro I)',[ARS])
-corta('1050-1064','ESP PRT',None,LEF,[LC6]); corta('1065-1071','ESP',CST,CAS,[LC6]); corta('1065-1070','ESP',e_('A Coruña','Lugo','Ourense','Pontevedra'),GAL,[LC6]); corta('1065-1070','PRT',None,GAL,[LC6]); corta('1065-1071','ESP PRT',None,LEA,[LC6])
+corta('1050-1064','ESP PRT',None,LEF,[LC6]); corta('1065-1071','ESP',CST,CAS,[LC6]); corta('1065-1070','ESP',e_('La Coruña','Lugo','Orense','Pontevedra'),GAL,[LC6]); corta('1065-1070','PRT',None,GAL,[LC6]); corta('1065-1071','ESP PRT',None,LEA,[LC6])
 TLM='Taifa de Toledo (al-Mamun)'; TSM="Taifa de Sevilha (al-Mu'tadid)"
 corta('1050-1059','ESP',bola(.52,40.85,.42).intersection(e_('Tarragona','Castellón','Teruel')),'Taifa de Tortosa',[ZG_,VA_]+T_('Taifa de Denia'))
 corta('1065-1074','ESP',None,'Valência (sob a taifa de Toledo)',[VA_]); corta(T,'ESP',e_('Córdoba'),'Taifa de Córdova (Banu Jahwar)',[TOL,TSE]); corta(T,'ESP',None,TLM,[TOL])

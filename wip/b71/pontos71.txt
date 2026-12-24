@@ -439,6 +439,7 @@ tra|AF,TJ|gz|1025-1039|Taloqan@36.74,69.53;Kunduz@36.73,68.86;Khost wa Fereng@36
 tra|AF,TJ|sa_|1040-1049|Taloqan@36.74,69.53;Kunduz@36.73,68.86;Khost wa Fereng@36.1,69.6;Baghlan@36.13,68.7;Hisar@38.53,68.57;Bokhtar@37.84,68.78;Kulob@37.91,69.78;Balkh@36.76,66.9;Mazar-i-Sharif@36.71,67.11;Khulm@36.7,67.7;Aybak@36.26,68.02;Maymana@35.92,64.78;Sheberghan@36.67,65.75;Andkhoy@36.95,65.12;Termez Leste@37.3,67.9
 tra|AF,TJ|bdx|1025-1049|Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83
 india|IN|cm_|1025-1049|Ajmer;Nagaur;Jaipur;Sikar;Jhunjhunu@28.13,75.4;Churu;Tonk;Bikaner
+les|PL|b3|1025-1049|Wrocław;Legnica;Głogów;Opole;Racibórz;Świdnica;Jelenia Góra;Cieszyn;Bytom;Gliwice;Nysa;Brzeg;Wałbrzych;Żagań
 bulg|MK|bz|1025-1039|Skopje@42.0,21.43;Kumanovo@42.13,21.71;Štip@41.74,22.2;Veles@41.71,21.78;Prilep@41.35,21.55;Bitola@41.03,21.33
 bulg|MK|bz|1041-1049|Skopje@42.0,21.43;Kumanovo@42.13,21.71;Štip@41.74,22.2;Veles@41.71,21.78;Prilep@41.35,21.55;Bitola@41.03,21.33
 bulg|MK|pd_|1040-1040|Skopje@42.0,21.43;Kumanovo@42.13,21.71;Štip@41.74,22.2;Veles@41.71,21.78;Prilep@41.35,21.55;Bitola@41.03,21.33

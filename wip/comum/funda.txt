@@ -233,3 +233,4 @@ Assentamento Oriental da Groenlândia (Noruega)|1260|Assentamento Oriental da Gr
 Comunidade Livre da Islândia|929|Islândia (colonos nórdicos)|Colônia sem rei|Settlement of Iceland
 Islândia (colonos nórdicos)|873|Islândia (sem moradores fixos)|Ilha sem governo|Settlement of Iceland
 Principado de Orange|1162|Condado de Orange|Condado|Principality of Orange
+Ducado de Brabante (Henrique I)|1182|Condado de Lovaina|Condado|County of Louvain

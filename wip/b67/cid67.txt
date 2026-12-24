@@ -23,7 +23,7 @@ Viena 16.37 48.21|1135 Marca da Áustria (Leopoldo III;1136 Marca da Áustria (L
 Graz 15.44 47.07|1128 Marca da Estíria (Leo;1129 Marca da Estíria (Ota
 Brandemburgo 12.55 52.41|1126 Hevélios;1149 Hevélios (Pri
 Schwerin 11.41 53.63|1126 Obotritas (Hen;1127 Obotritas;1131 Obotritas (Nik
-Oldenburg_Holstein 10.88 54.29|1130 Obotritas;1131 Vágria;1138 Sacro Imp
+Oldenburg_Holstein 10.88 54.29|1130 Obotritas;1131 Vágria;1138 Schleswig e Hol
 Arkona 13.4 54.55|1125 Rügen;1149 Rügen
 Praga 14.42 50.09|1125 Ducado da Boê;1149 Ducado da Boê
 Wrocław 17.03 51.11|1137 Polônia (Boleslau III;1138 Polônia (Lad;1146 Polônia (Boleslau IV
