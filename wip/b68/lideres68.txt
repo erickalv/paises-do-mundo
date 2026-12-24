@@ -158,3 +158,5 @@ Império Khmer|1113|1124|Suryavarman II|rei|Suryavarman II
 Reino de Pagan|1100|1111|Kyansittha|rei|Kyansittha
 Reino de Pagan|1113|1124|Alaungsithu|rei|Alaungsithu
 Đại Việt (dinastia Lý)|1100|1124|Lý Nhân Tông|imperador|Lý Nhân Tông
+Ducado da Borgonha (Eudes I)|1100|1101|Eudes I|duque|Odo I, Duke of Burgundy
+Ducado da Borgonha (Hugo II)|1102|1124|Hugo II|duque|Hugh II, Duke of Burgundy

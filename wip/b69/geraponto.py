@@ -109,8 +109,11 @@ muda('tun','1075-1099 sf_: Sfax')
 muda('saara','1075-1080 mz_, 1081-1099 av_: Tlemcen;Oran;Mostaganem;Arzew;Mascara;Saïda;Relizane;Frenda;Sebdou;Tiaret')
 tudo('saara','av_','1075-1081 hd_, 1082-1099 av_')
 muda('mar','1075-1077 ce_: Tétouan;Chefchaouen\n1075-1079 mz_, 1080-1099 av_: Nador Sul')
+tudo('nepal','mk','1075-1096 mt0, 1097-1099 mk')   # Mithila antes de Nanyadeva
 # Índia: o Doab dos gahadavalas desde c. 1089; antes, de senhores raxtracutas em Kannauj; a Varendra dos caivartas até c. 1082
-muda('india',"""1075-1081 kv_: Rajshahi;Dinajpur;Malda;Bogra;Pabna
+muda('india',"""1075-1096 pl_: Muzaffarpur;Darbhanga;Motihari;Purnia
+1075-1096 pl_: Mymensingh
+1075-1081 kv_: Rajshahi;Dinajpur;Malda;Bogra;Pabna
 1075-1088 kn_, 1089-1099 gv_: Etawah;Mainpuri;Etah;Fatehpur;Kanpur;Lucknow;Gonda;Bahraich;Sitapur;Hardoi;Rae Bareli;Lakhimpur;Unnao;Balrampur;Nighasan;Farrukhabad;Faizabad;Sultanpur
 1075-1088 ktr, 1089-1099 gv_: Allahabad;Benares;Mirzapur;Robertsganj;Jaunpur;Ghazipur;Sasaram;Chapra;Azamgarh;Basti;Gorakhpur;Pratapgarh""")
 o=open('pontos69.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1075-1099 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')

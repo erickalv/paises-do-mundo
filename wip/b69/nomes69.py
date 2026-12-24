@@ -68,7 +68,7 @@ PO_=T_('Polônia'); corta('1075-1078','POL',None,'Polônia (Boleslau II, o Gener
 # --- Itália: a Sicília muçulmana cai cidade a cidade: Trapani 1077, Taormina 1079, Siracusa outubro de 1086, Agrigento e Enna 1087, Butera 1089, Noto fevereiro de 1091; Salerno lombarda até maio de 1077; a Apúlia de Roberto Guiscardo até julho de 1085; Taranto e Bari de Boemundo desde 1088-1089; Cápua de Ricardo I, Jordão I e Ricardo II (exilado em 1091-1098)
 it=lambda *n: adm('ITA',*n); APU=um('Ducado da Apúlia'); SI_=um('Condado da Sicília'); TA_='Principado de Taranto (Boemundo I)'; GUI_='Ducado da Apúlia (Roberto Guiscardo)'; BOR_='Ducado da Apúlia (Rogério Borsa)'
 SEI='Emirado de Siracusa e Noto (Benavert)'; HAM='Agrigento e Enna (hamúdidas)'
-corta('1075-1076','ITA',it('Trapani'),'Trapani (muçulmana)',[SI_]); corta('1075-1085','ITA',it('Siracusa').union(it('Ragusa')).union(it('Catania').intersection(box(14.5,37,15.3,37.45))),SEI,[SI_]); corta('1086-1090','ITA',it('Siracusa').intersection(box(14.7,36.6,15.3,37.0)).union(it('Ragusa')),SEI,[SI_])
+corta('1075-1076','ITA',it('Trapani').intersection(box(12.2,37.86,12.9,38.3)),'Trapani (muçulmana)',[SI_]); corta('1075-1085','ITA',it('Siracusa').union(it('Ragusa')).union(it('Catania').intersection(box(14.5,37,15.3,37.45))),SEI,[SI_]); corta('1086-1090','ITA',it('Siracusa').intersection(box(14.7,36.6,15.3,37.0)).union(it('Ragusa')),SEI,[SI_])
 corta('1075-1086','ITA',it('Agrigento','Enna','Caltanissetta'),HAM,[SI_]); corta('1087-1088','ITA',it('Caltanissetta').intersection(box(13.9,36.9,14.4,37.3)),HAM,[SI_]); corta('1075-1078','ITA',bola(15.28,37.85,.14).intersection(NE['ITA']),SEI,[SI_])
 corta('1075-1087','ITA',None,BOR_,[TA_]); corta('1088','ITA',bola(16.87,41.1,.35).intersection(NE['ITA']),BOR_,[TA_]); corta('1075-1084','ITA',None,GUI_,[BOR_,APU])
 corta('1075-1076','ITA',it('Salerno').intersection(box(14.6,40.2,15.4,40.9)).difference(bola(14.6,40.63,.06)),'Principado de Salerno (Gisulfo II)',[GUI_])
@@ -91,7 +91,7 @@ corta('1075-1090','ESP',SEV,TSE,[AV0]); corta('1075-1077','ESP',e_('Córdoba'),'
 corta('1075-1077','ESP',e_('Murcia','Albacete'),TMU,[AV0]); corta('1078-1090','ESP',e_('Murcia','Albacete'),TSE,[AV0])
 corta('1075-1091','ESP',e_('Alicante'),'Taifa de Denia',[AV0,VAL]); corta('1076-1091','ESP',None,'Taifa de Denia (sob Saragoça e Lérida)',['Taifa de Denia'])
 corta('1075-1084','ESP',None,'Taifa de Valência',[VAL]); corta('1085-1091','ESP',None,'Taifa de Valência (al-Qadir)',[VAL]); corta('1092-1093','ESP',None,'Taifa de Valência (Ibn Jahhaf)',[VAL]); corta('1094-1098','ESP',None,'Senhorio de Valência (El Cid)',[VAL])
-corta('1075-1080','ESP',None,ZG_,[LE_]); corta('1075','ESP',None,'Taifa de Denia',T_('Taifa de Maiorca')); corta('1076-1092','ESP',None,'Taifa de Maiorca (Abdallah al-Murtada)',T_('Taifa de Maiorca'))
+corta('1075-1078','ESP',None,'Taifa de Lérida (al-Muzaffar)',[LE_]); corta('1079-1080','ESP',None,ZG_,[LE_]); corta('1075','ESP',None,'Taifa de Denia',T_('Taifa de Maiorca')); corta('1076-1092','ESP',None,'Taifa de Maiorca (Abdallah al-Murtada)',T_('Taifa de Maiorca'))
 # Portugal: de Leão e Castela até Henrique da Borgonha (c. 1096); Lisboa, Sintra e Santarém cristãs desde maio de 1093, Lisboa perdida no fim de 1094; o sul dos aftássidas de Badajoz e dos abádidas de Sevilha
 p_=lambda *n:adm('PRT',*n); corta('1075-1095','PRT',None,LC6,[POR]); corta('1075-1092','PRT',p_('Santarém').union(p_('Lisboa')),TBA,None); corta('1093','PRT',p_('Lisboa').intersection(box(-9.6,38.65,-8.9,39.1)),LC6,[AV0]); corta('1075-1093','PRT',p_('Évora','Portalegre','Setúbal','Castelo Branco'),TBA,[AV0]); corta('1075-1090','PRT',p_('Faro','Beja'),TSE,[AV0]); corta('1093','PRT',None,TBA,[AV0])
 # --- Marrocos: Ceuta e Tânger de Suqut (Tânger 1077-1078, Ceuta 1083-1084): zonas; Gibraltar com Algeciras
@@ -126,12 +126,12 @@ le('1075-1078',None,ATS,[REJ]); le('1079-1097',None,TUT,[REJ]); le('1098',None,F
 corta('1075-1078','ISR',box(34.6,32.1,35.3,33.1),ATS,[FAT]); corta('1079-1088','ISR',box(34.6,32.1,35.3,33.1),TUT,[FAT])
 corta('1075-1078','LBN',box(35.2,33.45,35.6,34.0),ATS,[FAT]); corta('1079-1088','LBN',box(35.2,33.45,35.6,34.0),TUT,[FAT]); corta('1075-1088','LBN',bola(35.2,33.25,.16).intersection(LB),'Tiro (Banu Abi Aqil)',[FAT])
 le('1075',None,FAT,[DMS]); le('1076-1078',None,ATS,[DMS]); le('1079-1094',None,TUT,[DMS])
-le('1075-1079',None,'Alepo (mirdássidas)',[ALP]); le('1080-1084',None,'Alepo (uqáilidas)',[ALP]); le('1085-1094',None,'Alepo (governadores seljúcidas)',[ALP])
-le('1075-1089',None,"Homs (Khalaf ibn Mula'ib)",[HMS]); le('1090-1094',None,TUT,[HMS])
+le('1075-1079',None,'Alepo (mirdássidas)',[ALP,HMS]); le('1080-1081',None,'Alepo (uqáilidas)',[HMS]); le('1080-1084',None,'Alepo (uqáilidas)',[ALP]); le('1085-1094',None,'Alepo (governadores seljúcidas)',[ALP])
+le('1082-1089',None,"Homs (Khalaf ibn Mula'ib)",[HMS]); le('1090-1094',None,TUT,[HMS])
 FIL='Terras de Filareto Bracâmio'
 for p in ('SYR','TUR'):
     if p in quem(ANT).split(): corta('1075-1077',p,None,BIZ,[ANT]); corta('1078-1083',p,None,FIL,[ANT]); corta('1084-1086',p,None,'Sultanato de Rum',[ANT]); corta('1087-1097',p,None,'Antioquia (Yaghi-Siyan, emir seljúcida)',[ANT])
-corta('1075-1085','SYR',bola(35.8,35.53,.22).intersection(SY),'Xaizar (Banu Munqidh)',None); corta('1086-1097','SYR',bola(35.8,35.53,.22).intersection(SY),'Antioquia (Yaghi-Siyan, emir seljúcida)',None)
+corta('1081-1085','SYR',bola(35.8,35.53,.22).intersection(SY),'Xaizar (Banu Munqidh)',None); corta('1086-1097','SYR',bola(35.8,35.53,.22).intersection(SY),'Antioquia (Yaghi-Siyan, emir seljúcida)',None)
 EDE=um('Condado de Edessa')
 for t_,n_ in (('1075-1086',FIL),('1087-1091',MS_),('1092-1097',SJB),('1098-1099','Condado de Edessa (Balduíno I)')): corta(t_,'SYR',None,n_,[EDE])
 XAI=um('Xaizar'); corta('1075-1080','SYR',bola(36.57,35.27,.12).intersection(SY),BIZ,[XAI])
@@ -139,6 +139,8 @@ XAI=um('Xaizar'); corta('1075-1080','SYR',bola(36.57,35.27,.12).intersection(SY)
 rt('1075-1085','Reino Sulayhida','Reino Sulayhida (al-Mukarram Ahmad)')
 rt('1075-1088','Canato Caracânida (vassalo','Canato Caracânida Ocidental')
 rt('1075-1099','Reino Ghúrida','Reino Ghúrida (chefes locais)')
+# --- Estepe a oeste do Dniestre: pechenegues até o monte Levúnion (abril de 1091)
+corta('1075-1090','ROU MDA UKR',box(22.4,43.5,30.6,48.7),'Pechenegues',[um('Cumânia')])
 exec(open('africa69.py').read())
 for y in ANOS:
     for a in D[y]:

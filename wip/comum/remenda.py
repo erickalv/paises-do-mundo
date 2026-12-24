@@ -186,9 +186,24 @@ def regras(NE):
     (box(91.5,20.4,93.4,23.6),{'Reino de Toungoo (Birmânia)'},[(1200,1429,'@93.1,20.0')]),
     # Ansbach e Kulmbach com o mesmo margrave, Frederico I de Brandemburgo, de 1420 a 1440. Wikipedia: Principality of Bayreuth
     (box(8.5,48.5,12.8,50.8),{ANS,'Margraviato de Brandemburgo-Kulmbach'},[(1420,1439,ANS+' (com Kulmbach)')]),
+    # sudoeste da Sibéria: a parte da Horda que sobrou com Moscou no mapa do app antes do canato de Tiumen. Wikipedia: Khanate of Sibir, Golden Horde
+    (box(59,50,80.5,60.5).difference(box(59,57.8,63.5,60.5)),{'Grão-Principado de Moscou'},[(1300,1419,'Horda de Ouro')]),
+    # estepe do Dniestre ao Volga: a Horda ainda acampava nela até a morte de Edigu (1419). Wikipedia: Golden Horde, Edigu, Wild Fields
+    (box(29,44,60,56),{'Campos Selvagens (estepe)'},[(1300,1419,'Horda de Ouro')]),
+    # oeste da Geórgia: Mingrélia, Gúria e Abecásia só rompem com o rei em 1463. Wikipedia: Principality of Mingrelia, Guria, Abkhazia
+    (box(39.6,41.4,43.2,43.8),{'Principado da Mingrélia','Principado da Gúria','Principado da Abecásia'},[(1300,1462,'@42.7,42.27')]),
+    # Itália: Piombino dos Appiani (1399), Cesena dos Malatesta (1378), Guastalla dos Torelli (1406), Massa dos Malaspina (1442), Mônaco dos Grimaldi (1297-1301, 1331-1357, 1397-1402 e desde 1419)
+    (box(10.3,42.4,11,43.2),{'Senhorio de Piombino'},[(1300,1398,'República de Pisa')]),
+    (box(10.5,44.7,10.85,45.05),{'Condado de Guastalla'},[(1300,1405,'@10.63,44.7')]),
+    (box(9.8,43.9,10.3,44.3),{'Marquesado de Massa e Carrara'},[(1300,1441,'@10.49,43.93')]),
+    (box(7.35,43.68,7.5,43.8),{'Mônaco'},[(1300,1330,'@8.93,44.41'),(1357,1396,'@8.93,44.41'),(1402,1418,'@8.93,44.41')]),
+    # Holstein só é ducado, do rei da Dinamarca, em 1474; até 1459, dos condes de Schauenburg. Wikipedia: Duchy of Holstein
+    (box(8.5,53.3,11.4,54.6),{'Ducado de Holstein (Dinamarca)'},[(1300,1459,'@9.9,54.2')]),
+    (box(7.3,50.3,8.1,51),{'Margraviato de Brandemburgo-Ansbach','Margraviato de Brandemburgo-Ansbach (com Kulmbach)'},[(1300,1740,'Condados de Sayn-Wittgenstein')]),
+    (box(10.8,49.6,12.4,50.6),{'Margraviato de Brandemburgo-Kulmbach'},[(1300,1397,'@10.57,49.3')]),
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
-NASCE={'Pérsia':1501,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
+NASCE={'Pérsia':1501,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
     'Império Mogol':1526,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
 FICHA={'Principado-Bispado de Cambrai':('Principado-Bispado do Sacro Império Romano','do bispo desde 1007, entre a França, o Hainaut e a Flandres; com bispos da casa da Borgonha desde 1439','blank','Prince-Bishopric of Cambrai','Cristianismo católico'),
 'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
@@ -255,7 +270,7 @@ def remenda(B,E,_p,cria,NE,a,b):
                     while j+1 in falta: j+=1
                     B.append(dict(y0=i,y1=j,c=0,z=zz,e=e,g=_p(G),f='remenda.py (fontes ao lado de cada regra)')); falta-=set(range(i,j+1))
                 anos.setdefault(e,set()).update(range(m,n+1)); print('remenda',m,n,'/'.join(sorted(de))[:40],'->',nome(e,m),round(G.area,2))
-    for f in [f for f in B if f['e'][:2]=='c-' and f['g'].area<.05]:
+    for f in [f for f in B if f['e'][:2]=='c-' and f['g'].area<(.1 if f['z'] else .05)]:
         n0=NASCE.get(nome(f['e'],f['y0']))
         if n0 and f['y0']<n0:
             print('remenda resto',f['y0'],min(f['y1'],n0-1),nome(f['e'],f['y0']),round(f['g'].area,4))

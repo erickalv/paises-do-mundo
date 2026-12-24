@@ -183,9 +183,10 @@ india|IN,PK,NP,BD|slk|1075-1099|Kolhapur@16.7,74.24;Karad@17.29,74.18;Miraj@16.8
 india|IN,PK,NP,BD|slc|1075-1099|Mumbai@19.0,72.85;Thane@19.2,72.97;Vasai Norte@19.45,72.85;Alibag Sul@18.4,72.95
 india|IN,PK,NP,BD|pm|1075-1099|Indore@22.72,75.86;Ujjain@23.18,75.78;Dhar@22.6,75.3;Ratlam@23.33,75.04;Guna@24.65,77.32;Mandsaur@24.07,75.07;Rajgarh@24.01,76.73;Vidisha@23.53,77.81;Bhopal@23.26,77.41;Hoshangabad@22.75,77.73;Khandwa@21.83,76.35
 india|IN,PK,NP,BD|sk_|1075-1099|Bhavnagar@21.77,72.15;Rajkot@22.3,70.8;Jamnagar@22.47,70.07;Dwarka@22.24,68.97;Damão@20.41,72.83;Valsad@20.61,72.93;Surendranagar@22.73,71.64;Dahod@22.83,74.26;Surat@21.19,72.83;Rajpipla@21.87,73.5;Baroda@22.31,73.18;Bharuch@21.7,72.99;Palanpur@24.17,72.43;Ahmadabad@23.02,72.57;Mehsana@23.6,72.38
-india|IN,PK,NP,BD|mt|1075-1099|Muzaffarpur@26.12,85.39;Darbhanga@26.15,85.9;Motihari@26.65,84.92;Purnia@25.78,87.47
+india|IN,PK,NP,BD|pl_|1075-1096|Muzaffarpur@26.12,85.39;Darbhanga@26.15,85.9;Motihari@26.65,84.92;Purnia@25.78,87.47;Mymensingh@24.75,90.4
+india|IN,PK,NP,BD|mt|1097-1099|Muzaffarpur@26.12,85.39;Darbhanga@26.15,85.9;Motihari@26.65,84.92;Purnia@25.78,87.47
 india|IN,PK,NP,BD|vr_|1075-1099|Dhaka@23.71,90.41;Faridpur@23.6,89.84
-india|IN,PK,NP,BD|sn_|1075-1099|Mymensingh@24.75,90.4
+india|IN,PK,NP,BD|sn_|1097-1099|Mymensingh@24.75,90.4
 india|IN,PK,NP,BD|x|1075-1099|Comilla@23.46,91.18;Sylhet@24.9,91.87;Barisal@22.7,90.37;Noakhali@22.82,91.1;Chittagong@22.34,91.83;Cox's Bazar@21.43,92.0;Karwar@14.81,74.13;Sirsi@14.62,74.84;Sadashivgad@14.85,74.12
 india|IN,PK,NP,BD|kka|1075-1099|Hyderabad@17.38,78.47;Mahbubnagar@16.74,77.99;Karimnagar@18.44,79.13;Nalgonda@17.05,79.27;Warangal@17.98,79.6;Khammam@17.25,80.15;Nizamabad@18.67,78.1;Sironcha@18.84,79.96;Bhadrachalam@17.67,80.89
 india|IN,PK,NP,BD|pd|1075-1099|Tirunelveli@8.73,77.7;Tenkasi@8.96,77.31;Kovilpatti@9.17,77.87;Tuticorin@8.8,78.14;Madurai@9.93,78.12;Virudhunagar@9.58,77.96;Theni@10.01,77.48;Pudukkottai@10.38,78.82;Dindigul@10.36,77.98;Palani@10.45,77.52;Ramanathapuram@9.37,78.83;Sivaganga@9.85,78.48
@@ -215,7 +216,8 @@ india|IN,PK,NP,BD|ch_|1075-1099|Palghat@10.78,76.65;Cannanore@11.87,75.37;Calicu
 india|IN,PK,NP,BD|cg|1075-1099|Madikeri@12.42,75.74;Virajpet@12.2,75.8;Somwarpet@12.6,75.85
 nepal|NP|cb|1075-1099|Gorkha@28.0,84.63;Dhading@27.87,84.93;Besisahar@28.23,84.38;Bandipur@27.93,84.41;Damauli@27.97,84.27;Bharatpur NP@27.68,84.43;Pokhara@28.21,83.99;Syangja@28.09,83.87;Beni@28.35,83.57;Baglung@28.27,83.6;Gulmi@28.08,83.25;Argha@27.97,83.13;Pyuthan@28.1,82.85;Dang@28.05,82.49;Salyan@28.38,82.17;Jomsom@28.78,83.73;Libang@28.3,82.63;Lo Manthang@29.18,83.96;Tansen@27.87,83.55;Butwal@27.7,83.45;Taulihawa@27.55,83.06
 nepal|NP|ma|1075-1099|Nuwakot@27.92,85.16;Rasuwa@28.12,85.3;Dhulikhel@27.62,85.54;Banepa@27.63,85.52;Kathmandu@27.71,85.32;Patan@27.66,85.32;Bhaktapur@27.67,85.43;Charikot@27.67,86.03;Jiri@27.63,86.23;Chautara@27.77,85.71
-nepal|NP|mk|1075-1099|Makwanpur@27.42,85.15;Birgunj@27.01,84.87;Hetauda@27.43,85.03;Bhimphedi@27.55,85.13;Janakpur@26.73,85.92;Sindhuli@27.25,85.97
+nepal|NP|mt0|1075-1096|Makwanpur@27.42,85.15;Birgunj@27.01,84.87;Hetauda@27.43,85.03;Bhimphedi@27.55,85.13;Janakpur@26.73,85.92;Sindhuli@27.25,85.97
+nepal|NP|mk|1097-1099|Makwanpur@27.42,85.15;Birgunj@27.01,84.87;Hetauda@27.43,85.03;Bhimphedi@27.55,85.13;Janakpur@26.73,85.92;Sindhuli@27.25,85.97
 nepal|NP|ki|1075-1099|Diktel@27.21,86.79;Dingla@27.36,87.14;Bhojpur@27.17,87.05;Okhaldhunga@27.32,86.5;Salleri@27.5,86.59;Namche@27.8,86.71;Chaudandi@26.93,86.7;Lahan@26.72,86.48;Rajbiraj@26.54,86.75;Udayapur@26.85,86.55;Vijaypur@26.81,87.29;Dhankuta@26.98,87.34;Ilam@26.91,87.93;Biratnagar@26.46,87.28;Taplejung@27.35,87.67;Terhathum@27.13,87.54;Bhadrapur@26.55,88.09;Chainpur Leste@27.28,87.31
 nepal|NP|bs|1075-1099|Jumla@29.27,82.18;Dailekh@28.84,81.71;Surkhet@28.6,81.62;Simikot@29.97,81.83;Jajarkot@28.7,82.2;Dunai@28.95,82.91;Tikapur@28.52,81.12;Gulariya@28.23,81.35;Nepalgunj Norte@28.2,81.7;Musikot@28.63,82.49
 nepal|NP|dt|1075-1099|Dipayal@29.26,80.94;Dadeldhura@29.3,80.58;Baitadi@29.53,80.42;Darchula Leste@29.85,80.75;Chainpur@29.55,81.2;Mangalsen@29.15,81.28;Dhangadhi Norte@28.9,80.65
@@ -303,7 +305,8 @@ siena|IT|al_|1075-1099|Grosseto@42.76,11.11
 siena|IT|mm|1075-1099|Massa Marittima@43.05,10.89
 siena|IT|m|1075-1099|Florence@43.77,11.25;Arezzo@43.46,11.88;Volterra@43.4,10.86;Montepulciano@43.1,11.78;Cortona@43.28,11.99;Pisa@43.72,10.4;Colle@43.42,11.13;Campiglia@43.06,10.61;Montevarchi@43.52,11.57
 siena|IT|o|1075-1099|Orbetello@42.44,11.21;Porto Ercole@42.39,11.2;Talamone@42.56,11.13
-cauc|AZ,AM,IR,RU,GE|sj|1075-1099|Tabriz@38.08,46.29;Sarab@37.94,47.54;Marand@38.43,45.77;Ahar@38.47,47.07;Khoy@38.55,44.95;Salmas@38.2,44.77;Urmia@37.55,45.07;Maku@39.29,44.5;Mahabad@36.76,45.72;Nakhchivan@39.21,45.41;Julfa@38.97,45.63;Ganja@40.68,46.36;Barda@40.37,47.13;Ardabil@38.25,48.29;Lankaran@38.75,48.85;Yerevan@40.18,44.51;Ejmiatsin@40.17,44.29;Gavar@40.36,45.12;Kapan@39.2,46.4;Goris@39.51,46.34;Shusha@39.76,46.75;Shamkir@40.83,46.02;Zanjan@36.68,48.5
+cauc|AZ,AM,IR,RU,GE|sj|1075-1099|Tabriz@38.08,46.29;Sarab@37.94,47.54;Marand@38.43,45.77;Ahar@38.47,47.07;Khoy@38.55,44.95;Salmas@38.2,44.77;Urmia@37.55,45.07;Maku@39.29,44.5;Mahabad@36.76,45.72;Nakhchivan@39.21,45.41;Julfa@38.97,45.63;Ganja@40.68,46.36;Barda@40.37,47.13;Ardabil@38.25,48.29;Lankaran@38.75,48.85;Yerevan@40.18,44.51;Ejmiatsin@40.17,44.29;Gavar@40.36,45.12;Goris@39.51,46.34;Shusha@39.76,46.75;Shamkir@40.83,46.02;Zanjan@36.68,48.5
+cauc|AZ,AM,IR,RU,GE|siu|1075-1099|Kapan@39.2,46.4
 cauc|AZ,AM,IR,RU,GE|am_|1075-1099|Maragheh@37.39,46.24
 cauc|AZ,AM,IR,RU,GE|td_|1075-1099|Ijevan@40.88,45.15;Vanadzor@40.81,44.49;Stepanavan@41.01,44.38
 cauc|AZ,AM,IR,RU,GE|ht_|1075-1099|Shaki@41.2,47.19;Zaqatala@41.63,46.64

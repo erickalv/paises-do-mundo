@@ -70,6 +70,7 @@ CC={}
 def corta(t,paises,g,novo,de=None,fonte=None):
     """nos anos t, a parte dos países dentro de g passa a se chamar novo (só das peças de nome ou fonte em 'de', se dado); g None = tudo"""
     n=0
+    if de is not None and not de: print('ORIGEM VAZIA',t,paises,novo); return
     for y in anos(t):
         for a in paises.split():
             L=[]

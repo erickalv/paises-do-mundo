@@ -56,7 +56,7 @@ W=lambda s:unary_union([NE[a] for a in s.split()])
 bola=lambda x,y,r:Point(x,y).buffer(r)
 # --- Europa
 HET='Hetmanato Cossaco'
-BFO='Ducado da Borgonha (Eudes IV)'; BGS='Ducado da Borgonha (Roberto II)'; BEU='Borgonha, Artois e Franco-Condado (Eudes IV)'; FLA='Condado de Flandres (Luís de Male)'; ATF='Artois e Franco-Condado (Margarida I)'
+BFO='Ducado da Borgonha (Eudes IV)'; BGS=[('1225-1249', 'Ducado da Borgonha (Hugo IV)')]; BEU='Borgonha, Artois e Franco-Condado (Eudes IV)'; FLA='Condado de Flandres (Luís de Male)'; ATF='Artois e Franco-Condado (Margarida I)'
 GUI='Guiena (Inglaterra)'; ATM='Artois (Roberto II)'; AJO='Artois e Franco-Condado (Joana II)'
 cada('cem',lambda y:u(y,[RFE,BFO,BEU,FLA,ATF,ATM,AJO,FRV,GUI,'Guiena (ocupação francesa)'],'FRA').intersection(box(-3,43.0,6,51)).difference(adm('FRA','Nord','Doubs','Jura','Haute-Saône').buffer(.002)),{'nv':'Normandia (Carlos II de Navarra)','v':RFE,'at':ATF,'fr':FRV,'bg':BGS,'be':BEU,'am':ATM,'aj':AJO,'pt':'Ponthieu (Inglaterra)','fl':FLA,'e':GUI},P=.02,minkm2=60)
 cada('gales',lambda y:NE['GBR'].intersection(box(-5.4,51.35,-2.65,53.45)),{'gw':[('1225-1239','Gwynedd (Llywelyn, o Grande)'),('1240-1245','Gwynedd (Dafydd ap Llywelyn)'),('1246-1249','Gwynedd (Owain e Llywelyn ap Gruffudd)')]},P=.02,minkm2=100)

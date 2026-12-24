@@ -71,7 +71,7 @@ Hanói 105.84 21.03|1400 Đại Ngu;1406 Đại Ngu;1407 Jiaozhi;1424 Jiaozhi
 Malaca 102.25 2.2|1400 Chefias mal;1402 Reino de Mal;1413 Reino de Mal;1414 Sultanato de Mal
 Sukhothai 99.8 17.0|1400 Reino de Suk;1411 Reino de Suk;1412 Reino de Suk
 Texcoco -98.88 19.51|1400 Acolhuacan;1417 Acolhuacan;1418 Império Tep
-Pequim 116.4 39.9|1400 China;1424 China
+Pequim 116.4 39.9|1400 Dinastia Ming;1424 Dinastia Ming
 Oristano 8.59 39.9|1400 Julgado;1408 Julgado;1410 Coroa de Ara
 Sassari 8.56 40.73|1400 Julgado;1419 Julgado;1420 Coroa de Ara
 Cagliari 9.12 39.22|1400 Coroa de Ara;1424 Coroa de Ara

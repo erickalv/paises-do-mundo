@@ -1,0 +1,166 @@
+Reino da França|1050|1059|Henrique I|rei|Henry I of France
+Reino da França|1060|1074|Filipe I|rei|Philip I of France
+Reino da Inglaterra (Eduardo, o Confessor)|1050|1065|Eduardo, o Confessor|rei|Edward the Confessor
+Reino da Inglaterra (Guilherme I)|1066|1074|Guilherme I|rei|William the Conqueror
+Ducado da Normandia (Guilherme, o Conquistador)|1050|1065|Guilherme|duque|William the Conqueror
+Normandia (Guilherme I da Inglaterra)|1066|1074|Guilherme I|duque|William the Conqueror
+Condado do Maine (Hugo IV)|1050|1050|Hugo IV|conde|Hugh IV, Count of Maine
+Condado do Maine (Herberto II)|1051|1061|Herberto II|conde|Herbert II, Count of Maine
+Condado de Anjou (Godofredo Martel)|1050|1059|Godofredo II|conde|Geoffrey II, Count of Anjou
+Condado de Anjou (Godofredo III)|1060|1067|Godofredo III|conde|Geoffrey III, Count of Anjou
+Condado de Anjou (Fulco IV)|1068|1074|Fulco IV|conde|Fulk IV, Count of Anjou
+Ducado da Aquitânia (Guilherme VII)|1050|1057|Guilherme VII|duque|William VII, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme VIII)|1058|1074|Guilherme VIII|duque|William VIII, Duke of Aquitaine
+Condado de Flandres (Balduíno V)|1050|1066|Balduíno V|conde|Baldwin V, Count of Flanders
+Condado de Flandres (Balduíno VI)|1067|1069|Balduíno VI|conde|Baldwin VI, Count of Flanders
+Condado de Flandres (Arnulfo III)|1070|1070|Arnulfo III|conde|Arnulf III, Count of Flanders
+Condado de Flandres (Roberto I, o Frísio)|1071|1074|Roberto I|conde|Robert I, Count of Flanders
+Ducado da Bretanha (Conan II)|1050|1065|Conan II|duque|Conan II, Duke of Brittany
+Ducado da Bretanha (Hoël II)|1066|1074|Hoël II|duque|Hoël II, Duke of Brittany
+Ducado da Borgonha (Roberto I)|1050|1074|Roberto I|duque|Robert I, Duke of Burgundy
+Condado da Provença (Fulco Bertrando)|1050|1050|Fulco Bertrando|conde|Fulk Bertrand of Provence
+Condado da Provença (Godofredo I)|1051|1061|Godofredo I|conde|Geoffrey I of Provence
+Franco-Condado (Reinaldo I)|1050|1056|Reinaldo I|conde|Reginald I, Count of Burgundy
+Franco-Condado (Guilherme I, o Grande)|1057|1074|Guilherme I|conde|William I, Count of Burgundy
+Condado de Toulouse (Pons)|1050|1059|Pons|conde|Pons, Count of Toulouse
+Condado de Toulouse (Guilherme IV)|1060|1074|Guilherme IV|conde|William IV, Count of Toulouse
+Reino da Escócia|1050|1056|Macbeth|rei|Macbeth, King of Scotland
+Reino da Escócia|1057|1057|Lulach|rei|Lulach
+Reino da Escócia|1058|1074|Malcolm III|rei|Malcolm III of Scotland
+Gwynedd e Powys (Gruffydd ap Llywelyn)|1050|1054|Gruffydd ap Llywelyn|rei|Gruffydd ap Llywelyn
+País de Gales (Gruffydd ap Llywelyn)|1055|1062|Gruffydd ap Llywelyn|rei|Gruffydd ap Llywelyn
+Gwynedd e Powys (Bleddyn ap Cynfyn)|1063|1074|Bleddyn ap Cynfyn|rei|Bleddyn ap Cynfyn
+Deheubarth (Gruffydd ap Rhydderch)|1050|1054|Gruffydd ap Rhydderch|rei|Gruffydd ap Rhydderch
+Deheubarth (Maredudd ab Owain)|1063|1071|Maredudd ab Owain|rei|Maredudd ab Owain ab Edwin
+Deheubarth (Rhys ab Owain)|1072|1074|Rhys ab Owain|rei|Rhys ab Owain
+Sacro Império Romano|1050|1055|Henrique III|imperador|Henry III, Holy Roman Emperor
+Sacro Império Romano|1056|1074|Henrique IV|rei|Henry IV, Holy Roman Emperor
+Ducado da Baviera (Conrado I)|1050|1052|Conrado I|duque|Conrad I, Duke of Bavaria
+Ducado da Baviera (Conrado II)|1054|1054|Conrado II|duque|Conrad II, Duke of Bavaria
+Ducado da Baviera (rei Henrique IV)|1053|1053|Henrique IV|rei|Henry IV, Holy Roman Emperor
+Ducado da Baviera (rei Henrique IV)|1055|1060|Henrique IV|rei|Henry IV, Holy Roman Emperor
+Ducado da Baviera (Oto de Nordheim)|1061|1069|Oto de Nordheim|duque|Otto of Nordheim
+Ducado da Baviera (Welf I)|1070|1074|Welf I|duque|Welf I, Duke of Bavaria
+Marca da Áustria (Adalberto)|1050|1054|Adalberto|margrave|Adalbert, Margrave of Austria
+Marca da Áustria (Ernesto)|1055|1074|Ernesto|margrave|Ernest, Margrave of Austria
+Marca da Estíria (Otacar I)|1056|1074|Otacar I|margrave|Ottokar I of Styria
+Marca de Meissen (Guilherme de Weimar)|1050|1061|Guilherme|margrave|William, Margrave of Meissen
+Marca de Meissen (Oto I)|1062|1066|Oto I|margrave|Otto I, Margrave of Meissen
+Marca de Meissen (Egberto I)|1067|1067|Egberto I|margrave|Egbert I, Margrave of Meissen
+Marca de Meissen (Egberto II)|1068|1074|Egberto II|margrave|Egbert II, Margrave of Meissen
+Condado de Luxemburgo (Giselberto)|1050|1058|Giselberto|conde|Giselbert of Luxembourg
+Condado de Luxemburgo (Conrado I)|1059|1074|Conrado I|conde|Conrad I, Count of Luxembourg
+Ducado da Boêmia|1050|1054|Bretislau I|duque|Bretislaus I, Duke of Bohemia
+Ducado da Boêmia|1055|1060|Spytihněv II|duque|Spytihněv II, Duke of Bohemia
+Ducado da Boêmia|1061|1074|Vratislau II|duque|Vratislaus II of Bohemia
+Obotritas (Gottschalk)|1050|1065|Gottschalk|príncipe|Gottschalk (Obotrite prince)
+Obotritas (Kruto)|1066|1074|Kruto|príncipe|Kruto
+Polônia (Casimiro I, o Restaurador)|1050|1057|Casimiro I|duque|Casimir I the Restorer
+Polônia (Boleslau II, o Generoso)|1058|1074|Boleslau II|duque|Bolesław II the Generous
+Condado da Apúlia (Drogo)|1050|1050|Drogo de Altavila|conde|Drogo of Hauteville
+Condado da Apúlia (Hunifredo)|1051|1056|Hunifredo de Altavila|conde|Humphrey of Hauteville
+Condado da Apúlia (Roberto Guiscardo)|1057|1058|Roberto Guiscardo|conde|Robert Guiscard
+Ducado da Apúlia (Roberto Guiscardo)|1059|1074|Roberto Guiscardo|duque|Robert Guiscard
+Normandos na Sicília (Rogério de Altavila)|1061|1070|Rogério de Altavila|conde|Roger I of Sicily
+Condado da Sicília (Rogério I)|1071|1074|Rogério I|conde|Roger I of Sicily
+Principado de Salerno (Guaimar IV)|1050|1051|Guaimar IV|príncipe|Guaimar IV of Salerno
+Principado de Salerno (Gisulfo II)|1052|1074|Gisulfo II|príncipe|Gisulf II of Salerno
+Principado de Cápua (Ricardo I)|1058|1074|Ricardo I|príncipe|Richard I of Capua
+Siracusa e Catânia (Ibn al-Thumna)|1050|1061|Ibn al-Thumna|caide|Ibn al-Thumna
+Toscana e Canossa (Bonifácio III)|1050|1051|Bonifácio III|marquês|Boniface III, Margrave of Tuscany
+Toscana e Canossa (Beatriz)|1052|1053|Beatriz de Bar|marquesa|Beatrice of Lorraine
+Toscana e Canossa (Beatriz e Godofredo, o Barbudo)|1054|1068|Beatriz de Bar e Godofredo|marqueses|Godfrey the Bearded
+Toscana e Canossa (Beatriz e Matilde)|1069|1074|Beatriz de Bar|marquesa|Beatrice of Lorraine
+Leão e Castela (Fernando I)|1050|1064|Fernando I|rei|Ferdinand I of León
+Reino de Castela (Sancho II)|1065|1071|Sancho II|rei|Sancho II of Castile and León
+Reino de Leão (Afonso VI)|1065|1071|Afonso VI|rei|Alfonso VI of León and Castile
+Reino da Galiza (Garcia II)|1065|1070|Garcia II|rei|García II of Galicia
+Leão e Castela (Afonso VI)|1072|1074|Afonso VI|rei|Alfonso VI of León and Castile
+Reino de Pamplona (García Sánchez III)|1050|1053|Garcia Sánchez III|rei|García Sánchez III of Pamplona
+Reino de Pamplona (Sancho IV)|1054|1074|Sancho IV|rei|Sancho IV of Navarre
+Reino de Aragão (Ramiro I)|1050|1062|Ramiro I|rei|Ramiro I of Aragon
+Reino de Aragão (Sancho Ramírez)|1063|1074|Sancho Ramírez|rei|Sancho Ramírez
+Condado de Barcelona|1050|1074|Raimundo Berengário I|conde|Ramon Berenguer I, Count of Barcelona
+Taifa de Toledo (al-Mamun)|1050|1074|Al-Mamun|emir|Al-Mamun of Toledo
+Taifa de Sevilha (al-Mu'tadid)|1050|1068|Al-Mu'tadid|emir|Abbad II al-Mu'tadid
+Taifa de Sevilha (al-Mu'tamid)|1069|1074|Al-Mu'tamid|emir|Al-Mu'tamid ibn Abbad
+Taifa de Granada (ziridas)|1050|1072|Badis ibn Habus|emir|Badis ibn Habus
+Taifa de Granada (ziridas)|1073|1074|Abdallah ibn Buluggin|emir|Abdallah ibn Buluggin
+Taifa de Badajoz (aftássidas)|1050|1066|Al-Muzaffar|emir|Aftasid dynasty
+Taifa de Almería (Banu Sumadih)|1051|1074|Al-Mu'tasim|emir|Taifa of Almería
+Taifa de Saragoça (Banu Hud)|1050|1074|Al-Muqtadir|emir|Ahmad al-Muqtadir
+Almorávidas (Abdallah ibn Yasin e Abu Bakr)|1055|1059|Abdallah ibn Yasin|líder religioso|Abdallah ibn Yasin
+Império Almorávida (Abu Bakr ibn Umar)|1060|1070|Abu Bakr ibn Umar|emir|Abu Bakr ibn Umar
+Império Almorávida (Yusuf ibn Tashfin)|1071|1074|Yusuf ibn Tashfin|emir|Yusuf ibn Tashfin
+Reino da Croácia (Estêvão I)|1050|1057|Estêvão I|rei|Stephen I of Croatia
+Reino da Croácia (Petar Krešimir IV)|1058|1073|Petar Krešimir IV|rei|Peter Krešimir IV
+Reino da Hungria|1050|1059|André I|rei|Andrew I of Hungary
+Reino da Hungria|1060|1062|Béla I|rei|Béla I of Hungary
+Reino da Hungria|1063|1073|Salomão|rei|Solomon, King of Hungary
+Reino da Hungria|1074|1074|Géza I|rei|Géza I of Hungary
+Reino da Dinamarca|1050|1074|Sueno II|rei|Sweyn II of Denmark
+Reino da Noruega|1050|1065|Haroldo III|rei|Harald Hardrada
+Reino da Noruega|1066|1068|Magno II|rei|Magnus II of Norway
+Reino da Noruega|1069|1074|Olavo III|rei|Olaf III of Norway
+Dóclea (Mihailo)|1050|1074|Mihailo|príncipe|Mihailo I of Duklja
+Império Bizantino|1050|1054|Constantino IX Monômaco|imperador|Constantine IX Monomachos
+Império Bizantino|1055|1055|Teodora|imperatriz|Theodora Porphyrogenita (11th century)
+Império Bizantino|1056|1056|Miguel VI|imperador|Michael VI Bringas
+Império Bizantino|1057|1058|Isaac I Comneno|imperador|Isaac I Komnenos
+Império Bizantino|1059|1066|Constantino X Ducas|imperador|Constantine X Doukas
+Império Bizantino|1067|1067|Eudócia Macrembolitissa|imperatriz regente|Eudokia Makrembolitissa
+Império Bizantino|1068|1070|Romano IV Diógenes|imperador|Romanos IV Diogenes
+Império Bizantino|1071|1074|Miguel VII Ducas|imperador|Michael VII Doukas
+Rus de Kiev (Yaroslav, o Sábio)|1050|1053|Yaroslav|grão-príncipe|Yaroslav the Wise
+Rus de Kiev (Iziaslav I)|1054|1067|Iziaslav I|grão-príncipe|Iziaslav I of Kiev
+Rus de Kiev (Vseslav de Polotsk)|1068|1068|Vseslav|grão-príncipe|Vseslav of Polotsk
+Rus de Kiev (Iziaslav I)|1069|1072|Iziaslav I|grão-príncipe|Iziaslav I of Kiev
+Rus de Kiev (Sviatoslav II)|1073|1074|Sviatoslav II|grão-príncipe|Sviatoslav II of Kiev
+Terras de Sviatoslav (Chernigov, Murom e Riazã)|1054|1072|Sviatoslav|príncipe|Sviatoslav II of Kiev
+Terras de Vsevolod (Pereiaslavl e Rostov)|1054|1072|Vsevolod|príncipe|Vsevolod I of Kiev
+Terras de Vsevolod (Pereiaslavl, Smolensk e Rostov)|1073|1074|Vsevolod|príncipe|Vsevolod I of Kiev
+Principado de Polotsk|1050|1067|Vseslau|príncipe|Vseslav of Polotsk
+Principado de Polotsk|1071|1074|Vseslau|príncipe|Vseslav of Polotsk
+Reino da Geórgia|1050|1071|Bagrat IV|rei|Bagrat IV of Georgia
+Reino da Geórgia|1072|1074|Jorge II|rei|George II of Georgia
+Reino da Caquétia e Herécia|1050|1057|Gagik|rei|Gagik of Kakheti
+Reino da Caquétia e Herécia|1058|1074|Aghsartan I|rei|Aghsartan I of Kakheti
+Reino de Kars (Gagik-Abas)|1050|1064|Gagik-Abas II|rei|Gagik-Abas II
+Terras de Filareto Bracâmio|1073|1074|Filareto Bracâmio|general|Philaretos Brachamios
+Terras de Roussel de Bailleul|1073|1074|Roussel de Bailleul|comandante mercenário|Roussel de Bailleul
+Damasco e Palestina (Atsiz)|1071|1074|Atsiz ibn Uvaq|emir|Atsiz ibn Uwaq
+Califado Fatímida|1050|1074|Al-Mustansir|califa|Al-Mustansir Billah
+Califado Abássida|1050|1074|Al-Qa'im|califa|Al-Qa'im (Abbasid caliph at Baghdad)
+Reino Sulayhida (Ali al-Sulayhi)|1050|1066|Ali al-Sulayhi|rei|Ali al-Sulayhi
+Império Seljúcida (Tughril Beg)|1050|1062|Tughril|sultão|Tughril I
+Império Seljúcida (Alp Arslan)|1063|1071|Alp Arslan|sultão|Alp Arslan
+Império Seljúcida (Malik Shah I)|1072|1074|Malik Shah I|sultão|Malik-Shah I
+Khorasan (Chaghri Beg)|1050|1058|Chaghri Beg|malique|Chaghri Beg
+Khorasan (Alp Arslan)|1059|1062|Alp Arslan|malique|Alp Arslan
+Emirado Búyida (al-Malik al-Rahim)|1050|1054|Al-Malik al-Rahim|emir|Al-Malik al-Rahim
+Bagdá (al-Basasiri, pelos fatímidas)|1058|1058|Al-Basasiri|general|Al-Basasiri
+Império Gaznévida|1050|1051|Abd al-Rashid|sultão|Ghaznavids
+Império Gaznévida|1053|1058|Farrukh-Zad|sultão|Farrukh-Zad
+Império Gaznévida|1059|1074|Ibrahim|sultão|Ibrahim of Ghazna
+Dinastia Song (norte)|1050|1062|Renzong|imperador|Emperor Renzong of Song
+Dinastia Song (norte)|1063|1066|Yingzong|imperador|Emperor Yingzong of Song
+Dinastia Song (norte)|1067|1074|Shenzong|imperador|Emperor Shenzong of Song
+Reino do Grande Sul (Nong Zhigao)|1052|1052|Nong Zhigao|imperador proclamado|Nong Zhigao
+Dinastia Liao (quitanos)|1050|1054|Xingzong|imperador|Emperor Xingzong of Liao
+Dinastia Liao (quitanos)|1055|1074|Daozong|imperador|Emperor Daozong of Liao
+Xia Ocidental (tangutes)|1050|1066|Yizong|imperador|Emperor Yizong of Western Xia
+Xia Ocidental (tangutes)|1067|1074|Huizong|imperador|Emperor Huizong of Western Xia
+Império Chalukya de Kalyani|1050|1067|Someshvara I|imperador|Someshvara I
+Império Chalukya de Kalyani|1068|1074|Someshvara II|imperador|Someshvara II
+Vengi (Rajaraja Narendra, aliado dos Chola)|1050|1060|Rajaraja Narendra|rei|Rajaraja Narendra
+Império Chola|1050|1053|Rajadhiraja I|imperador|Rajadhiraja I
+Império Chola|1054|1062|Rajendra II|imperador|Rajendra Chola II
+Império Chola|1063|1069|Virarajendra|imperador|Virarajendra Chola
+Império Chola|1070|1074|Kulothunga I|imperador|Kulottunga I
+Reino de Polonnaruwa (Vijayabahu I)|1070|1074|Vijayabahu I|rei|Vijayabahu I of Polonnaruwa
+Império Khmer|1050|1065|Udayadityavarman II|rei|Udayadityavarman II
+Império Khmer|1066|1074|Harshavarman III|rei|Harshavarman III
+Reino de Pagan|1050|1074|Anawrahta|rei|Anawrahta
+Đại Việt (dinastia Lý)|1050|1053|Lý Thái Tông|imperador|Lý Thái Tông
+Đại Việt (dinastia Lý)|1054|1071|Lý Thánh Tông|imperador|Lý Thánh Tông
+Đại Việt (dinastia Lý)|1072|1074|Lý Nhân Tông|imperador|Lý Nhân Tông

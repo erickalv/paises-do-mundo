@@ -270,7 +270,8 @@ siena|IT|al_|Grosseto@42.76,11.11
 siena|IT|mm|Massa Marittima@43.05,10.89
 siena|IT|m|Florence@43.77,11.25;Arezzo@43.46,11.88;Volterra@43.4,10.86;Montepulciano@43.1,11.78;Cortona@43.28,11.99;Pisa@43.72,10.4;Colle@43.42,11.13;Campiglia@43.06,10.61;Montevarchi@43.52,11.57
 siena|IT|o|Orbetello@42.44,11.21;Porto Ercole@42.39,11.2;Talamone@42.56,11.13
-cauc|AZ,AM,IR,RU,GE|sj|Tabriz@38.08,46.29;Sarab@37.94,47.54;Marand@38.43,45.77;Ahar@38.47,47.07;Khoy@38.55,44.95;Salmas@38.2,44.77;Urmia@37.55,45.07;Maku@39.29,44.5;Mahabad@36.76,45.72;Nakhchivan@39.21,45.41;Julfa@38.97,45.63;Ganja@40.68,46.36;Barda@40.37,47.13;Ardabil@38.25,48.29;Lankaran@38.75,48.85;Yerevan@40.18,44.51;Ejmiatsin@40.17,44.29;Gavar@40.36,45.12;Kapan@39.2,46.4;Goris@39.51,46.34;Shusha@39.76,46.75;Shamkir@40.83,46.02;Zanjan@36.68,48.5
+cauc|AZ,AM,IR,RU,GE|sj|Tabriz@38.08,46.29;Sarab@37.94,47.54;Marand@38.43,45.77;Ahar@38.47,47.07;Khoy@38.55,44.95;Salmas@38.2,44.77;Urmia@37.55,45.07;Maku@39.29,44.5;Mahabad@36.76,45.72;Nakhchivan@39.21,45.41;Julfa@38.97,45.63;Ganja@40.68,46.36;Barda@40.37,47.13;Ardabil@38.25,48.29;Lankaran@38.75,48.85;Yerevan@40.18,44.51;Ejmiatsin@40.17,44.29;Gavar@40.36,45.12;Goris@39.51,46.34;Shusha@39.76,46.75;Shamkir@40.83,46.02;Zanjan@36.68,48.5
+cauc|AZ,AM,IR,RU,GE|siu|Kapan@39.2,46.4
 cauc|AZ,AM,IR,RU,GE|am_|Maragheh@37.39,46.24
 cauc|AZ,AM,IR,RU,GE|td_|Ijevan@40.88,45.15;Vanadzor@40.81,44.49;Stepanavan@41.01,44.38
 cauc|AZ,AM,IR,RU,GE|ht_|Shaki@41.2,47.19;Zaqatala@41.63,46.64

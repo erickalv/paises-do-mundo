@@ -41,20 +41,33 @@ def um(ini,*alt):
         if l: return l[0]
     print('NOME NÃO ACHADO',ini); return ini
 HOO='Horda de Ouro'; IO='Império Otomano'; BIZ='Império Bizantino'; G_=NE['GRC']
+# --- resto da Rússia: na divisão de 1400 tudo o que não tinha dono certo ficava com Moscou (Sibéria, Urais e a estepe). A Moscou de verdade acaba na linha de Tula; ao sul e no sudoeste da Sibéria é a Horda
+import sys as _s; _s.path.insert(0,'/home/user'); import estepe as _est, remenda as _rem
+T='1375-1399'; ALC=_est.direita(1400).union(_est.STAV).union(_est.CZ).union(_est.TDON).union(_est.esquerda(1400)).buffer(.02)
+CAM_=tem('Campos Selvagens'); corta(T,'RUS UKR KAZ',None,HOO,CAM_)
+corta(T,'RUS',ALC.union(box(59,50,80.5,60.5).difference(box(59,57.8,63.5,60.5)).difference(box(76,50,80.5,53))).union(box(43,46.5,48.5,49.5)).union(box(57.5,50,64,52)),HOO,[GPM])
+BSK_=Polygon([(52.6,52.0),(52.6,55.7),(53.9,56.0),(54.0,58.5),(55.3,58.62),(56.3,58.45),(57.0,58.6),(58.2,58.35),(59.5,58.6),(60.2,57),(60.2,52),(56,51.4)])
+corta(T,'RUS',BSK_,'Bashkíria (tribos bashkires)',[GPM,HOO]); corta(T,'RUS',_rem.provincias(('RUS','North Ossetia'),('RUS','Ingush')).buffer(.15).intersection(box(42,42,46,43.25)),'Ossétia (sociedades das montanhas)',[GPM]); corta(T,'RUS',_rem.provincias(('RUS','Dagestan'),('RUS','Chechnya')).buffer(.15).intersection(box(44,41,49,43.7)),'Chechênia e Daguestão (povos e canatos independentes)',[GPM])
+corta(T,'RUS',box(76,49.2,87.5,52.6),'Altai (povos turcos e mongóis)',[GPM]); corta(T,'RUS',box(98,49.2,120,53),'Transbaikália (buriates e evenques)',[GPM]); corta(T,'RUS',box(53,58.3,60.6,61.2),'Grande Perm',[GPM]); corta(T,'RUS',box(49,57,53,60.3),'Terra de Vyatka',[GPM])
+corta(T,'RUS',box(60,41,180,82).union(box(-180,60,-168,75)).union(box(49,69.6,70,82)),'Povos da Sibéria (evenques, iacutos, samoiedos e outros)',[GPM])
+corta(T,'RUS',box(27,56.4,33,60.6).difference(box(29.6,55,33,56.9)),'República de Novgorod',[GPM]); corta(T,'RUS',box(26,60,33,71),'República de Novgorod',[GPM])
 # --- Rússia e estepe: Nizhny Novgorod-Suzdal e Murom até 1392; a Horda dividida entre Mamai (oeste) e os cãs do leste até a vitória de Tokhtamysh em 1380; Corásmia dos sufis até 1388
-corta('1375-1391','RUS',cl('Nizhny Novgorod',1380),'Principado de Nizhny Novgorod-Suzdal',[GPM]); corta('1375-1391','RUS',bola(42.05,55.57,.45),'Principado de Murom',[GPM]+tem('Principado de Riaz')+tem('Grão-Principado de Riaz'))
+corta('1375-1391','RUS',cl('Nizhny Novgorod',1380).union(bola(43.95,56.35,.55)),'Principado de Nizhny Novgorod-Suzdal',[GPM]); corta('1375-1391','RUS',bola(42.05,55.57,.45),'Principado de Murom',[GPM]+tem('Principado de Riaz')+tem('Grão-Principado de Riaz'))
 corta('1375-1379','RUS UKR MDA ROU GEO KAZ',box(26,41,46.4,57),'Horda de Mamai',[HOO]); corta('1375-1379','RUS KAZ UZB TKM KGZ UKR',box(46.4,38,95,60),'Horda Branca (Urus Khan e sucessores)',[HOO])
+corta('1375-1379','RUS',box(46.4,53.6,52.5,57.2),'Horda de Mamai',['Horda Branca (Urus Khan e sucessores)'])   # Bulgar e o médio Volga: o emir Hasan, sob Mamai desde 1370
+for n in tem('Azov'): ren('1375-1379',n,'Horda de Mamai'); ren('1380-1399',n,HOO)
 KHW=tem('Corásmia')+tem('Khwarezm')+[HOO]+tem('Horda de Mamai')+['Horda Branca (Urus Khan e sucessores)','Império Timúrida (Timur)']+tem('Império Tim')
 corta('1375-1387','UZB TKM',adm('UZB','Khorezm','Karakalpakstan').intersection(box(58.2,41,61.9,43.6)).union(NE['TKM'].intersection(box(57.6,41.3,60.6,42.8))),'Corásmia (dinastia Sufi)',KHW)
+for n in tem('Corásmia (Sultanato'): ren('1375-1387',n,'Corásmia (dinastia Sufi)'); ren('1388-1399',n,'Império Timúrida (Timur)')
 corta('1375-1391','MDA UKR ROU',box(27.8,45.1,30.8,46.75),HOO,tem('Principado da Moldávia')); corta('1375-1379','MDA UKR ROU',box(27.8,45.1,30.8,46.75),'Horda de Mamai',[HOO])
 # --- Boêmia: Görlitz de João de 1377 a 1396; Áustria dos dois irmãos até a partilha de Neuberg (setembro de 1379), de novo sob Alberto III de 1386 a 1395
 corta('1377-1395','DEU POL',bola(14.98,51.15,.3),'Ducado de Görlitz (João de Luxemburgo)',['Reino da Boêmia (dinastia de Luxemburgo)'])
-AUA='Ducado da Áustria (Alberto IV e Alberto V)'; TLL='Tirol e Áustria Anterior (Leopoldo IV)'; AIN=tem('Áustria Interior'); AIN or print('Áustria Interior: nome?')
+AUA='Ducado da Áustria (Alberto IV e Alberto V)'; TLL='Tirol e Áustria Anterior (Leopoldo IV)'; AIN=tem('Áustria Interior')+tem('Terras dos Habsburgo (Áustria)'); AIN or print('Áustria Interior: nome?')
 ren('1375-1378 1386-1394',AUA,'Ducado da Áustria (Alberto III)'); ren('1379-1385',AUA,'Ducado da Áustria (Alberto III)'); ren('1375-1378',TLL,'Terras dos Habsburgo (Alberto III e Leopoldo III)')
 LEO='Áustria Interior e Tirol (Leopoldo III)'
 for n in AIN+[TLL]: ren('1379-1385',n,LEO); ren('1386-1394',n,'Terras dos Habsburgo (Alberto III, regente)')
 for n in AIN: ren('1375-1378',n,'Terras dos Habsburgo (Alberto III e Leopoldo III)')
-ren('1375-1378','Ducado da Áustria (Alberto III)','Terras dos Habsburgo (Alberto III e Leopoldo III)')
+corta('1375-1378',quem(AUA),None,'Terras dos Habsburgo (Alberto III e Leopoldo III)',['Ducado da Áustria (Alberto III)'])
 HB_=lambda y:'Terras dos Habsburgo (Alberto III e Leopoldo III)' if y<1379 else LEO if y<1386 else 'Terras dos Habsburgo (Alberto III, regente)'
 CHF=tem('Antiga Conf')
 for y in range(1375,1388):   # Glarus livre dos Habsburgo desde abril de 1388; Sempach e o norte de Lucerna desde 1386
@@ -65,7 +78,7 @@ corta('1375-1377','ITA SVN',bola(13.78,45.66,.09),VEN,AIN+[HB_(1375),LEO]); cort
 MEI='Margraviato de Meissen (Wettin)'; WET='Turíngia e Meissen (Wettin, terras indivisas)'; ren('1375-1381',MEI,WET); ren('1375-1381','Landgraviato da Turíngia (Baltazar)',WET)
 for n in tem('Ducado da Baviera'):
     if 'traubing' not in n: ren('1375-1391',n,'Ducado da Baviera (Estêvão III, Frederico e João II)')
-for n in tem('Principado de Lün')+tem('Ducado de Lün')+tem('Ducado de Brunsvique-Lün')+tem('Brunsvique-Lün'): ren('1375-1387',n,'Lüneburg (disputada entre guelfos e ascânios)')
+for n in tem('Principado de Lün')+tem('Ducado de Lün')+tem('Ducado de Brunsvique-Lün')+tem('Brunsvique-Lün')+tem('Principado de Luneb'): ren('1375-1387',n,'Lüneburg (disputada entre guelfos e ascânios)')
 GJ='Ducados de Gueldres e Jülich'; corta('1375-1392','DEU NLD BEL',box(5.4,50.2,6.82,51.28),'Ducado de Jülich',[GJ]); ren('1375-1392',GJ,'Ducado de Gueldres'); ren('1375-1379','Ducado de Berg','Condado de Berg')
 # --- Países Baixos: Flandres de Luís de Male e o Artois e o Franco-Condado de Margarida I até maio de 1382 (depois do filho, até janeiro de 1384); Luxemburgo e Brabante de Venceslau I até dezembro de 1383
 BFO='Estado Borgonhês (Filipe, o Ousado)'; FLA='Condado de Flandres (Luís de Male)'; FCO=adm('FRA','Doubs','Jura','Haute-Saône')
@@ -76,7 +89,8 @@ SWM='Suécia (União de Kalmar, sob Margarida I)'; ren('1375-1388',SWM,'Reino da
 corta('1389-1394','SWE',STO,'Estocolmo (partido de Alberto de Mecklemburgo)',['Suécia (sob Margarida I)']); corta('1395-1397','SWE',STO,'Estocolmo (Liga Hanseática)',['Suécia (sob Margarida I)',SWM])
 DAN=um('Reino da Dinamarca','Dinamarca'); corta('1375-1384','SWE',em('SWE',(12.83,55.41,.11),(13.0,55.6,.1),(12.7,56.05,.1)),'Castelos da Escânia (Liga Hanseática)',[DAN])
 GOT=NE['SWE'].intersection(box(17.9,56.8,19.6,58.1)); GTO='Gotlândia (Ordem Teutônica)'; corta('1375-1393','SWE',None,DAN,[GTO]); corta('1394-1397','SWE',None,'Gotlândia (Irmãos Vitalianos)',[GTO])
-NOR=um('Noruega','Reino da Noruega'); corta('1375-1379','NOR SWE ISL FRO GBR',None,'Reino da Noruega (Haakon VI)',[n for n in tem('Noruega')+tem('Reino da Noruega')])
+# antes de 1380 a coroa de Haakon VI e a da Dinamarca eram separadas (no Reino Unido, Órcades e Xetlândia; na Suécia, Jämtland, Härjedalen e Bohuslän são noruegueses e a Escânia, dinamarquesa)
+corta('1375-1379','NOR GBR',None,'Reino da Noruega (Haakon VI)',[DAN]); corta('1375-1379','SWE',adm('SWE','Jämtland').union(NE['SWE'].intersection(box(10.8,57.8,12.1,59.2))),'Reino da Noruega (Haakon VI)',[DAN]); corta('1375-1379','DNK SWE',None,'Reino da Dinamarca',[DAN])
 ren('1375-1385','Schleswig e Holstein (Gerardo VI)','Schleswig e Holstein (condes de Holstein)')
 # --- Inglaterra na Escócia e na França: Annandale até fevereiro de 1384; Brest de 1375 a 1397; a Bretanha ocupada pela França de 1373 a agosto de 1379; Montpellier de Navarra até 1378
 ESC=um('Reino da Escócia'); ING=um('Reino da Inglaterra','Inglaterra'); corta('1375-1383','GBR',em('GBR',(-3.4,55.13,.2)),ING,[ESC])
@@ -97,7 +111,7 @@ TRV=adm('ITA','Treviso'); corta('1381-1383','ITA',TRV,LEO,[VEN]); corta('1384-13
 corta('1375-1394','ITA CHE',None,'Senhorio de Milão (Visconti)',[MIV]); MIS='Senhorio de Milão (Visconti)'
 PIS=adm('ITA','Pisa').union(adm('ITA','Livorno').intersection(box(10.2,43.4,10.6,43.7))); corta('1375-1398','ITA',PIS,'República de Pisa',[MIV,MIS,FLO])
 SI_=unary_union([d3(n,1404,'ITA') for n in tem('República de Siena',1404)]); corta('1375-1398','ITA',SI_,'República de Siena',[MIV,MIS])
-for n in [n for n in tem('Asti')]: ren('1375-1378',n,um('Marquesado de Monferrato','Monferrato')); ren('1379-1388',n,MIS)   # Asti: de Monferrato até 1379
+for n in tem('Condado de Asti'): ren('1375-1378',n,um('Marquesado de Monferrato','Monferrato')); ren('1379-1388',n,MIS)   # Asti: de Monferrato até 1379
 GNF='Gênova (domínio francês)'; ren('1375-1395',GNF,'República de Gênova')
 CRS=NE['FRA'].intersection(box(8.4,41.2,9.7,43.1)); corta('1375-1391 1394-1399','FRA',CRS.difference(bola(9.16,41.4,.1)).difference(bola(8.75,42.56,.09)),'Córsega (Arrigo della Rocca)',tem('Gênova')+tem('Córsega')+['República de Gênova'])
 corta('1392-1393','FRA',CRS,'República de Gênova',tem('Córsega'))
@@ -129,16 +143,25 @@ import shapely as _sh
 MNE_=_sh.LineString([(29.1,41.23),(28.45,41.45),(28.0,41.85),(27.95,42.05),(27.68,42.45),(27.73,42.68)]).buffer(.13).union(_sh.LineString([(28.9,41.03),(28.2,41.08),(27.5,40.98),(27.42,40.87)]).buffer(.13))
 corta('1375-1395','TUR BGR',MNE_,BIZ,[IO]); corta('1396-1399','TUR',bola(28.98,41.03,.13).union(bola(28.25,41.08,.1)),BIZ,[IO]); corta('1375','TUR',bola(26.67,40.41,.14),BIZ,[IO])
 # --- Índia: Goa bahmânida até 1380
-VIJ='Império de Vijayanagara'; BHM=um('Sultanato Bahm'); corta('1375-1379','IND',NE['IND'].intersection(box(73.6,14.85,74.35,15.8)),BHM,[VIJ])
+VIJ='Império de Vijayanagara'; BHM='Sultanato Bahmânida'; corta('1375-1379','IND',NE['IND'].intersection(box(73.6,14.85,74.35,15.8)),BHM,[VIJ])
 # --- Extremo Oriente: Goryeo até agosto de 1392; a Corte do Sul no Japão até 1392; o Yunnan do príncipe de Liang até o começo de 1382; os Trần até março de 1400; Singapura até 1398; Sukhothai vassalo de 1378 a 1388
 JOS=um('Reino de Joseon','Joseon'); ren('1375-1391',JOS,'Reino de Goryeo')
-JPN_=um('Xogunato Ashikaga','Japão'); corta('1375-1391','JPN',adm('JPN','Nara','Wakayama').difference(box(135.6,34.45,136.2,34.9)),'Corte do Sul (Yoshino)',[JPN_]); corta('1375-1380','JPN',adm('JPN','Kumamoto'),'Corte do Sul (Kyushu, clã Kikuchi)',[JPN_])
+JPN_=um('Xogunato Ashikaga','Japão'); corta('1375-1391','JPN',adm('JPN','Nara','Wakayama').difference(box(135.6,34.45,136.2,34.9)),'Corte do Sul (Yoshino)',None); corta('1375-1380','JPN',adm('JPN','Kumamoto'),'Corte do Sul (Kyushu, clã Kikuchi)',None)
 corta('1375-1381','CHN',adm('CHN','Yunnan'),'Yuan do Norte (príncipe de Liang, Yunnan)',tem('Dinastia Ming')+tem('Império Ming'))
 for n in tem('Đại Việt')+tem('Đại Ngu'): ren(T,n,'Đại Việt (dinastia Trần)')
 ren('1378-1387','Reino de Sukhothai','Reino de Sukhothai (vassalo de Ayutthaya)')
 MCH='Chefias malaias da península'; corta('1375-1397','SGP',None,'Reino de Singapura',[MCH]+tem('Reino de Singapura'))
 # --- México: Colhuacan até 1377
 corta('1375-1376','MEX',novo('Colhuacan',1376),'Colhuacan',['Império Tepaneca (Azcapotzalco)',None])
+# --- nomes que em 1400 (ou depois) ficaram com terra antes de o governo existir
+corta(T,'GEO',None,um('Reino da Geórgia'),tem('Principado da Mingr')+tem('Principado da Gúria')+tem('Principado da Abec'))   # os principados só rompem com o rei em 1463
+AQ_='Confederação Aq Qoyunlu'; corta('1375-1392','IRN',box(55.2,25.2,57.9,27.8),um('Reino de Ormuz'),[AQ_]); corta('1375-1392','IRN',None,'Macrã (chefes locais)',[AQ_]); corta('1393-1399','IRN',None,um('Império Timúrida (Timur)'),[AQ_])   # sudeste do Irã: os Aq Qoyunlu só chegam em 1469
+for n in tem('Senhorio de Piombino')+tem('Principado de Piombino'): ren('1375-1398',n,um('República de Pisa'))   # dos Appiani só em fevereiro de 1399
+for n in tem('Senhorio de Cesena'): ren('1375-1377',n,'Estados Papais')   # dos Malatesta em 1378
+for n in tem('Mônaco'): ren('1375-1396',n,um('República de Gênova'))
+for n in tem('Condado de Guastalla'): ren(T,n,MIS)   # dos Torelli em 1406
+for n in tem('Marquesado de Massa e Carrara'): ren(T,n,um('República de Lucca'))   # marquesado em 1473
+for n in tem('Margraviato de Brandemburgo-Kulmbach'): ren('1375-1397',n,um('Margraviato de Brandemburgo-Ansbach'))   # um só burgraviato até a morte de Frederico V
 exec(open('africa57.py').read())
 for y in ANOS:
     for a in D[y]:

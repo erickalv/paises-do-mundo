@@ -99,7 +99,7 @@ Reino Hamádida (Bugia)|Reino|berbere, de Yahya ibn al-Aziz, conquistado pelos a
 Túnis (Banu Khurasan)|Emirado|da dinastia local dos Banu Khurasan, até os almóadas em 1159|blank|Khurasanid dynasty
 Ifríquia (tribos árabes e senhores locais)|Chefias|dos Banu Hilal e de senhores de cidades, depois da queda dos ziridas|blank|Banu Hilal
 Gafsa (Banu al-Rand)|Emirado|de uma família local, até os almóadas|blank|Gafsa
-Trípoli (Banu Matruh)|Emirado|de Yahya ibn Matruh, que expulsou os sicilianos em 1158 e se submeteu aos almóadas em 1160|blank|History of Tripoli
+Trípoli (Banu Khazrun)|Emirado|dos Banu Khazrun, magrauas, senhores da cidade de 1001 a 1146|blank|Banu Khazrun
 Trípoli e Gabès (Qaraqush)|Senhorio|do armênio Qaraqush, enviado aiúbida que avançou do Egito desde 1172|blank|Sharaf al-Din Qaraqush
 Reino da África (Guilherme I da Sicília)|Possessão|perdida entre 1156 e janeiro de 1160, quando Mahdia se rendeu aos almóadas|blank|Kingdom of Africa
 Condado de Toulouse (Raimundo V)|Condado|de Raimundo V, em guerra com os reis da Inglaterra e de Aragão|blank|Raymond V, Count of Toulouse
@@ -371,3 +371,6 @@ Reino Chahamana de Sakambhari|Reino|dos chauhans, antes da fundação de Ajmer|b
 Utkala (Somavamshis)|Reino|dos Somavamshis, tomado por Anantavarman Chodaganga até 1114|blank|Somavamshi dynasty
 Reino Chera de Mahodayapuram|Reino|no Kerala, desfeito por volta de 1122|blank|Chera Perumals of Makotai
 Reino de Polonnaruwa (Vijayabahu I)|Reino|de Vijayabahu I, senhor da ilha toda até 1110|blank|Vijayabahu I of Polonnaruwa
+Reino de Siuni (Kapan)|Reino|armênio, nas montanhas do sul; perdeu Kapan aos seljúcidas em 1103|blank|Kingdom of Syunik
+Ducado da Borgonha (Eudes I)|Ducado|vassalo do rei da França; duque Eudes I, morto na cruzada de 1101-1102|blank|Odo I, Duke of Burgundy
+Ducado da Borgonha (Hugo II)|Ducado|vassalo do rei da França; duque Hugo II, até 1143|blank|Hugh II, Duke of Burgundy

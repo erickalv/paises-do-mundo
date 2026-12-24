@@ -191,3 +191,5 @@ Badajoz (Banu Wazir e outros)|Taifa|da segunda época das taifas, tomada pelos a
 Mértola e Silves (Ibn Qasi)|Taifa|do sufista Ibn Qasi, morto em 1151|blank|Ibn Qasi
 Galloway (Fergus)|Senhorio|de Fergus, submetido por Malcolm IV da Escócia em 1160|blank|Fergus of Galloway
 Xaizar (Banu Munqidh)|Emirado|da família árabe Banu Munqidh, morta quase toda no terremoto de agosto de 1157|blank|Shaizar
+Ducado da Borgonha (Eudes II)|Ducado|vassalo do rei da França; duque Eudes II, de 1143 a 1162|blank|Odo II, Duke of Burgundy
+Ducado da Borgonha (Hugo III)|Ducado|vassalo do rei da França; duque Hugo III, de 1162 a agosto de 1192|blank|Hugh III, Duke of Burgundy

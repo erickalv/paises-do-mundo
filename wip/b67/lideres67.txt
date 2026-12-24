@@ -167,3 +167,5 @@ Reino de Pagan|1125|1149|Alaungsithu|rei|Alaungsithu
 Đại Việt (dinastia Lý)|1125|1126|Lý Nhân Tông|imperador|Lý Nhân Tông
 Đại Việt (dinastia Lý)|1128|1137|Lý Thần Tông|imperador|Lý Thần Tông
 Đại Việt (dinastia Lý)|1138|1149|Lý Anh Tông|imperador|Lý Anh Tông
+Ducado da Borgonha (Hugo II)|1125|1142|Hugo II|duque|Hugh II, Duke of Burgundy
+Ducado da Borgonha (Eudes II)|1143|1149|Eudes II|duque|Odo II, Duke of Burgundy

@@ -27,8 +27,8 @@ Meissen 13.47 51.16|1375 Turíngia e;1381 Turíngia e;1382 Margraviato de Mei
 Munique 11.58 48.14|1375 Ducado da Baviera (Est;1391 Ducado da Baviera (Est
 Lüneburg 10.41 53.25|1375 Lüneburg (dis;1387 Lüneburg (dis
 Estocolmo 18.06 59.33|1375 Reino da Suécia;1388 Reino da Suécia;1389 Estocolmo (par;1394 Estocolmo (par;1395 Estocolmo (Liga;1397 Estocolmo (Liga;1398 Suécia (União
-Visby 18.3 57.63|1375 Reino da Din;1393 Reino da Din;1394 Gotlândia (Irm;1397 Gotlândia (Irm;1398 Gotlândia (Ord
-Malmö 13.0 55.6|1375 Castelos;1384 Castelos;1385 Reino da Din
+Visby 18.3 57.63|1375 Reino da Din;1393 Dinamarca-Nor;1394 Gotlândia (Irm;1397 Gotlândia (Irm;1398 Gotlândia (Ord
+Malmö 13.0 55.6|1375 Castelos;1384 Castelos;1385 Dinamarca-Nor
 Bergen 5.33 60.39|1375 Reino da Noruega (Haa;1379 Reino da Noruega (Haa
 Lochmaben -3.44 55.13|1375 Reino da Ing;1383 Reino da Ing;1384 Reino da Esc
 Milão 9.19 45.46|1375 Senhorio de Mil;1394 Senhorio de Mil;1395 Ducado de Mil

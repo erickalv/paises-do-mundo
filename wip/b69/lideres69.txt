@@ -13,7 +13,7 @@ Condado de Flandres (Roberto I, o Frísio)|1075|1092|Roberto I|conde|Robert I, C
 Condado de Flandres (Roberto II)|1093|1099|Roberto II|conde|Robert II, Count of Flanders
 Ducado da Bretanha (Hoël II)|1075|1083|Hoël II|duque|Hoël II, Duke of Brittany
 Ducado da Bretanha (Alano IV)|1084|1099|Alano IV|duque|Alan IV, Duke of Brittany
-Condado da Provença (Bertrando II)|1075|1092|Bertrando II|conde|Bertrand II, Count of Provence
+Condado da Provença (Bertrando II)|1075|1092|Bertrando II|conde|Bertrand II of Provence
 Condado da Provença (Gerberga)|1093|1099|Gerberga|condessa|Gerberga, Countess of Provence
 Franco-Condado (Guilherme I, o Grande)|1075|1086|Guilherme I|conde|William I, Count of Burgundy
 Franco-Condado (Reinaldo II)|1087|1096|Reinaldo II|conde|Reginald II, Count of Burgundy
@@ -41,7 +41,7 @@ Condado de Luxemburgo (Conrado I)|1075|1085|Conrado I|conde|Conrad I, Count of L
 Condado de Luxemburgo (Henrique III)|1086|1095|Henrique III|conde|Henry III, Count of Luxembourg
 Condado de Luxemburgo (Guilherme I)|1096|1099|Guilherme I|conde|William I, Count of Luxembourg
 Ducado da Boêmia|1075|1091|Vratislau II|duque|Vratislaus II of Bohemia
-Ducado da Boêmia|1092|1099|Bretislau II|duque|Bretislaus II
+Ducado da Boêmia|1092|1099|Bretislau II|duque|Bretislaus II of Bohemia
 Obotritas (Kruto)|1075|1092|Kruto|príncipe|Kruto
 Obotritas (Henrique de Lübeck)|1093|1099|Henrique|príncipe|Henry (Obotrite prince)
 Polônia (Boleslau II, o Generoso)|1075|1078|Boleslau II|duque|Bolesław II the Generous
@@ -72,8 +72,8 @@ Taifa de Toledo (al-Qadir)|1075|1084|Al-Qadir|emir|Yahya ibn Ismail al-Qadir
 Taifa de Valência (al-Qadir)|1086|1091|Al-Qadir|emir|Yahya ibn Ismail al-Qadir
 Taifa de Sevilha (al-Mu'tamid)|1075|1090|Al-Mu'tamid|emir|Al-Mu'tamid ibn Abbad
 Taifa de Granada (ziridas)|1075|1089|Abdallah ibn Buluggin|emir|Abdallah ibn Buluggin
-Taifa de Badajoz (aftássidas)|1079|1093|Al-Mutawakkil|emir|Umar ibn Muhammad al-Mutawakkil
-Taifa de Almería (Banu Sumadih)|1075|1090|Al-Mu'tasim|emir|Al-Mu'tasim ibn Sumadih
+Taifa de Badajoz (aftássidas)|1079|1093|Al-Mutawakkil|emir|Aftasid dynasty
+Taifa de Almería (Banu Sumadih)|1075|1090|Al-Mu'tasim|emir|Taifa of Almería
 Taifa de Saragoça (Banu Hud)|1075|1080|Al-Muqtadir|emir|Ahmad al-Muqtadir
 Taifa de Saragoça (Banu Hud)|1081|1084|Al-Mu'taman|emir|Yusuf al-Mu'taman ibn Hud
 Taifa de Saragoça (Banu Hud)|1085|1099|Al-Musta'in II|emir|Al-Musta'in II
@@ -137,7 +137,7 @@ Califado Abássida|1094|1099|Al-Mustazhir|califa|Al-Mustazhir
 Reino Sulayhida (rainha Arwa)|1086|1099|Arwa|rainha|Arwa al-Sulayhi
 Império Seljúcida (Malik Shah I)|1075|1091|Malik Shah I|sultão|Malik-Shah I
 Império Seljúcida (Barkiyaruq)|1092|1099|Barkiyaruq|sultão|Berkyaruq
-Khorasan (Arslan Arghun)|1092|1095|Arslan Arghun|malique|Arslan-Arghun
+Khorasan (Arslan Arghun)|1092|1095|Arslan Arghun|malique|Seljuk Empire
 Khorasan (Sanjar, malique seljúcida)|1097|1099|Sanjar|malique|Ahmad Sanjar
 Mosul (Kerbogha)|1096|1099|Kerbogha|atabei|Kerbogha
 Corásmia (Qutb al-Din Muhammad)|1097|1099|Qutb al-Din Muhammad|xá|Muhammad I of Khwarazm
@@ -162,3 +162,6 @@ Reino de Pagan|1075|1076|Anawrahta|rei|Anawrahta
 Reino de Pagan|1077|1083|Sawlu|rei|Saw Lu
 Reino de Pagan|1084|1099|Kyansittha|rei|Kyansittha
 Đại Việt (dinastia Lý)|1075|1099|Lý Nhân Tông|imperador|Lý Nhân Tông
+Ducado da Borgonha (Roberto I)|1075|1075|Roberto I|duque|Robert I, Duke of Burgundy
+Ducado da Borgonha (Hugo I)|1076|1078|Hugo I|duque|Hugh I, Duke of Burgundy
+Ducado da Borgonha (Eudes I)|1079|1099|Eudes I|duque|Odo I, Duke of Burgundy

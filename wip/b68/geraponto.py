@@ -75,7 +75,8 @@ muda('anat',"""1100 gm_, 1101-1105 dm_, 1106-1123 ru, 1124 dm_: Malatya;Darende
 1100-1118 ru, 1119-1124 bz: Denizli
 1100-1123 sd_, 1124 ge: Ani;Digor""")
 # Cáucaso: Caquétia e Herécia até 1104; Tashir-Dzoraget até 1118; o oeste do Xirvan de Davi IV em 1124
-muda('cauc',"""1100-1103 ht_: Shaki;Zaqatala
+muda('cauc',"""1100-1102 siu: Kapan
+1100-1103 ht_: Shaki;Zaqatala
 1100-1117 td_: Ijevan
 1124 ge: Shamakhi;Qabala""")
 linha('cauc','AZ,AM,IR,RU,GE','td_ 1100-1117, ge 1118-1124: Vanadzor@40.81,44.49;Stepanavan@41.01,44.38')
