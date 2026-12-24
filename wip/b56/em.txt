@@ -1,0 +1,493 @@
+reparte 2
+engole (63.38, 45.98) [('c-grao-principado-de-moscou', 'c-baixo-syr-darya-cazaques-e-caracalpaques')]
+engole (-55.19, -31.16) [('c-povos-indigenas', 'c-charruas-chanas-e-guaranis')]
+engole (-87.8, 41.71) []
+engole (68.72, 39.99) []
+engole (69.29, 40.46) [('c-grao-principado-de-moscou', 'c-imperio-timurida-shah-rukh'), ('c-grao-principado-de-moscou', 'c-imperio-timurida-timur'), ('c-grao-principado-de-moscou', 'c-samarcanda-khalil-sultan')]
+engole (105.56, 14.71) []
+engole (105.54, 15.36) []
+engole (98.09, 33.72) [('c-dinastia-ming', 'c-kham-rei-de-beri-e-outros')]
+engole (19.23, 42.85) [('c-principe-bispado-de-montenegro', 'c-terras-dos-kosaca-hum')]
+sem forma de Estado ['Reino de Sukhothai (vassalo de Ayutthaya)']
+fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca de Stavelot-Malmedy', 'Abadia de São Brás', 'Acaia (Zaccaria, Tocco e arcebispo de Patras)', 'Afares (Aussa e outros sultanatos)', 'Aiúbidas de Hasankeyf', 'Aldeias de Nias', 'Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império)', 'Arcebispado de Magdeburgo', 'Arcebispado de Riga', 'Arguim (Portugal)', 'Arracão (disputado entre Ava e Pegu)', 'Azov (fortaleza otomana)', 'Badakhshan (xás locais)', 'Baixo Syr Darya (cazaques e caracalpaques)', 'Baltistão (maqpons de Skardu)', 'Beilhique de Alaiye', 'Beilhique de Aydın', 'Beilhique de Candar', 'Beilhique de Canik', 'Beilhique de Caramânia', 'Beilhique de Dulkadir', 'Beilhique de Germiyan', 'Beilhique de Ramadan (vassalo mameluco)', 'Bejas (hadendoas, beni-amer e outros)', 'Betsimisarakas, betsileos, sacalavas e outros (independentes)', 'Bispado da Curlândia', 'Bispado de Dorpat', 'Bispado de Ösel-Wiek', 'Bispados de Metz, Toul e Verdun (Sacro Império)', 'Boêmia (hussitas)', 'Cabília (independente)', 'Cafiristão', 'Canato de Shaki', 'Canatos uzbeques e Badakhshan', 'Canárias (guanches e outros povos indígenas)', 'Ceuta (Portugal)', 'Champa', 'Chancas', 'Chechênia e Daguestão (povos e canatos independentes)', 'Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)', 'Chefaturas xonas', 'Chefias de Chota Nagpur (nagvanshis, cheros e outros)', 'Chefias de Mindanao', 'Chefias do Sus', 'Chefias do oeste do Punjab (siais, tiwanas e outros)', 'Chetumal (província maia)', 'Cidade Livre Imperial de Aachen', 'Cidade Livre Imperial de Basileia', 'Cidade Livre Imperial de Colônia', 'Cidade Livre Imperial de Constança', 'Cidade Livre Imperial de Estrasburgo', 'Cidade Livre Imperial de Mühlhausen', 'Cidade Livre Imperial de Nuremberg', 'Cidade Livre Imperial de Rothenburg', 'Cidade Livre Imperial de Rottweil', 'Cidade Livre Imperial de Schaffhausen', 'Cidade Livre Imperial de Ulm', 'Cidade Livre de Donauwörth', 'Cidade Livre de Frankfurt', 'Cidade Livre de Landau', 'Cidade de Brunsvique', 'Cidade de Erfurt', 'Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras)', 'Comancheria (comanches e kiowas)', 'Comuna de Bolonha', 'Comunidades livres de Djaro-Belokani', 'Condado Palatino de Cefalônia e Zacinto (Tocco)', 'Condado de Armagnac', 'Condado de Asti (Casa de Orléans)', 'Condado de Bentheim (penhorado a Hanôver)', 'Condado de Cilli', 'Condado de Erbach', 'Condado de Hanau', 'Condado de Hohenzollern', 'Condado de Katzenelnbogen', 'Condado de Löwenstein-Wertheim', 'Condado de Moers (Casa de Orange)', 'Condado de Namur', 'Condado de Novellara e Bagnolo', 'Condado de Tecklenburg', 'Condados de Isenburg', 'Condados de Sayn-Wittgenstein', 'Condados de Solms', 'Confederação Fante', 'Confederação Haudenosaunee (iroqueses)', 'Confederação Wendat (hurões)', 'Curaçao, Aruba e Bonaire (Espanha)', 'Despotado do Épiro (Tocco)', 'Distrito comum russo-norueguês (Pasvik e Petchenga)', 'Ducado da Baviera-Ingolstadt', 'Ducado da Baviera-Landshut', 'Ducado da Baviera-Munique', 'Ducado da Baviera-Straubing', 'Ducado da Masóvia', 'Ducado da Áustria e Morávia (Alberto V)', 'Ducado de Atenas (Acciaiuoli)', 'Ducado de Bar', 'Ducado de Brabante', 'Ducado de Cleves e condado de Mark', 'Ducado de Guastalla', 'Ducado de Gueldres', 'Ducado de Luxemburgo (Isabel de Görlitz)', 'Ducado de Massa e Carrara', 'Ducado de Mirandola', 'Ducado de Naxos', 'Ducado de Oświęcim', 'Ducado de Saxe-Lauenburgo', 'Ducado de Urbino', 'Ducado do Palatinado-Zweibrücken', 'Ducados de Jülich e Berg', 'Dzuluinicob (província maia)', 'Eleitorado de Colônia', 'Eleitorado de Mogúncia', 'Eleitorado de Tréveris', 'Eleitorado do Palatinado', 'Emirado de Adrar', 'Emirado de Granada', 'Emirados mouros (Trarza, Brakna e Tagant)', 'Estado Borgonhês (Filipe, o Bom)', 'Estados akyem', 'Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros)', 'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)', 'Estados rajaputes das colinas do Punjab', 'Faenza (Manfredi)', 'Famagusta (Gênova)', 'Fezzan (Awlad Muhammad)', 'Forlì (Ordelaffi)', 'França (Henrique VI da Inglaterra)', 'Frísia (governo do duque da Saxônia)', 'Gazária (colônias genovesas)', 'Granada (caribes)', 'Grande Chichimeca (zacatecos, guachichiles, pames e outros)', 'Grande Perm', 'Groninga e Ommelanden', 'Grão-Principado de Riazã', 'Grão-Principado de Tver', 'Guam (chamorros)', 'Gênova (domínio francês)', 'Gênova (sob o duque de Milão)', 'Hada (jurchéns)', 'Hereros', 'Hoifa (jurchéns)', 'Holanda, Zelândia e Hainaut (Jacqueline da Baviera)', 'Ilhas Andamão e Nicobar (povos indígenas)', 'Ilhas Carolinas e Palau (chefias independentes)', 'Imamato zaidita do Iêmen', 'Império Tepaneca (Azcapotzalco)', 'Jalaíridas (sul do Iraque)', 'Jarais (Reis do Fogo e da Água)', 'Jiaozhi (ocupação Ming)', 'Junagadh (Chudasama)', 'Karategin e Darvaz (principados independentes)', 'Kashgar e Khotan (Mirza Abu Bakr Dughlat)', 'Kham (rei de Beri e outros)', 'Kharan e Chagai (chefes balúchis)', 'Krk (Frangipani)', 'Landgraviato da Turíngia (Frederico, o Pacífico)', 'Lenapes', 'Liga de Mayapan', 'Livônia (Ordem Teutônica)', 'Majapahit (Daha)', 'Margraviato de Brandemburgo-Ansbach (com Kulmbach)', 'Margraviato de Brandemburgo-Kulmbach', 'Marianas do Norte (chamorros)', 'Marquesado de Monferrato', 'Marquesado de Mântua', 'Marquesado de Saluzzo', 'Marquesado de Saluzzo (França)', 'Mogulistão (Yunus Khan)', 'Montes Nuba (Taqali e outros)', 'Namas e orlams', 'Nação Cherokee', 'Nação Chickasaw', 'Nação Choctaw', 'Nação Creek (muscogees)', 'Neutros (attawandarons)', 'Oirates (dörbetes, torgutes, khoshut e zungares)', 'Ojíbuas e odawas', 'Ordem Teutônica', 'Pahang (sob o Sião)', 'Potawatomis', 'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)', 'Povos bataks', 'Povos da Guiana (caribes, aruaques e outros)', 'Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)', 'Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros)', 'Povos dayaks (interior de Bornéu)', 'Povos do Amur (daures, solons e jurchéns do leste)', 'Povos do Amur (daurs, evenques e nanais)', 'Povos do alto Nilo (dincas, nueres, chilucos e outros)', 'Povos e chefias da África Central', 'Povos e chefias da África Ocidental', 'Povos e chefias da África Oriental', 'Povos indígenas de Taiwan', 'Povos indígenas do interior da América do Norte', 'Povos sothos e tswanas', 'Povos torajas', 'Povos tswanas e coranas', 'Prebostado de Berchtesgaden', 'Prebostado de Ellwangen', 'Principado da Frísia Oriental', 'Principado da Zeta (Crnojević)', 'Principado de Anhalt', 'Principado de Calenberg-Göttingen', 'Principado de Fürstenberg', 'Principado de Grubenhagen', 'Principado de Hohenlohe', 'Principado de Leiningen', 'Principado de Luneburgo (Celle)', 'Principado de Montbéliard', 'Principado de Neuchâtel', 'Principado de Orange', 'Principado de Piombino', 'Principado de Reuss-Gera (linha mais nova)', 'Principado de Reuss-Greiz (linha mais velha)', 'Principado de Rostov', 'Principado de Salm-Salm', 'Principado de Schwarzburg-Rudolstadt', 'Principado de Schwarzburg-Sondershausen', 'Principado de Sedan', 'Principado de Theodoro', 'Principado de Yaroslavl', 'Principado-Bispado da Basileia', 'Principado-Bispado de Augsburgo', 'Principado-Bispado de Bamberg', 'Principado-Bispado de Constança', 'Principado-Bispado de Eichstätt', 'Principado-Bispado de Espira', 'Principado-Bispado de Estrasburgo', 'Principado-Bispado de Freising', 'Principado-Bispado de Fulda', 'Principado-Bispado de Genebra', 'Principado-Bispado de Halberstadt', 'Principado-Bispado de Hildesheim', 'Principado-Bispado de Lausanne', 'Principado-Bispado de Liège', 'Principado-Bispado de Lübeck', 'Principado-Bispado de Minden', 'Principado-Bispado de Münster', 'Principado-Bispado de Osnabrück', 'Principado-Bispado de Paderborn', 'Principado-Bispado de Passau', 'Principado-Bispado de Ratisbona', 'Principado-Bispado de Utrecht', 'Principado-Bispado de Worms', 'Principado-Bispado de Würzburg', 'Principados de Oettingen', 'Principados de Sumba', 'Principados do Cáspio (Gilan e Mazandaran)', 'Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros)', 'Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)', 'Qara Qoyunlu (Ovelha Negra)', 'Quios (Gênova)', 'Quirguizes do Ienissei (tributários do Canato Zungar)', 'Quirguizes do Pamir Oriental', 'Reino Bemba', 'Reino Chimú', 'Reino Chutiya', 'Reino Jolof', 'Reino Malla (Yaksha Malla)', 'Reino Pedi', 'Reino Pondo (Pondolândia)', 'Reino Purépecha (Michoacán)', 'Reino Reddi de Rajahmundry', 'Reino Tonga (Maputaland)', 'Reino Venda', 'Reino Zianida de Tlemcen', 'Reino da Sunda (Pajajaran)', 'Reino de Acra (gãs)', 'Reino de Akwamu', 'Reino de Allada', 'Reino de Alódia (Soba)', 'Reino de Aru', 'Reino de Baglana', 'Reino de Bastar', 'Reino de Blambangan', 'Reino de Bone', 'Reino de Cachar', 'Reino de Champaner (Chauhan)', 'Reino de Chanda (gonds)', 'Reino de Cochim', 'Reino de Coorg', 'Reino de Cusco', 'Reino de Denkyira', 'Reino de Deogarh (gonds)', 'Reino de Djenné', 'Reino de Doti', 'Reino de Ennarea (tributário da Etiópia)', 'Reino de Garha-Mandla (gonds)', 'Reino de Garhwal', 'Reino de Guge', 'Reino de Gwalior (Tomar)', 'Reino de Jaffna', 'Reino de Jaintia', 'Reino de Kaffa', 'Reino de Kalahandi', 'Reino de Kamata (Khen)', 'Reino de Kumaon', 'Reino de Kutch', 'Reino de Lagos', 'Reino de Lombok (Mataram)', 'Reino de Luwu', 'Reino de Madurai (naiaques)', 'Reino de Makwanpur (Sen)', 'Reino de Mithila (dinastia Oiniwar)', 'Reino de Nan', 'Reino de Nápoles (dinastia de Anjou-Durazzo)', 'Reino de Ormuz', 'Reino de Pagaruyung (Minangkabau)', 'Reino de Phrae', 'Reino de Ratanpur (haihayas)', 'Reino de Rewa (baghelas)', 'Reino de Sambalpur', 'Reino de Tripura', 'Reino de Uidá', 'Reino de Venad', 'Reino de Wajo', 'Reino do Grande Zimbábue', 'Reino dos Ganga Orientais (Orissa)', 'Reinos Baisi (Jumla, Dailekh e outros)', 'Reinos Chaubisi (Lamjung, Tanahun, Palpa e outros)', 'Reinos azandes', 'Reinos bugis menores (Soppeng, Sidenreng e outros)', 'Reinos bundelas (Bundelkhand)', 'Reinos de Bali (independentes)', 'Reinos de Chūzan e Nanzan (Ryukyu)', 'Reinos de Imerina (Ambohimanga, Antananarivo e outros)', 'Reinos de Loango, Cacongo e Ngoyo', 'Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros)', 'Reinos de Timor sob os topasses', 'Reinos do Malabar (Calicute, Cananor e outros)', 'Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Reinos e chefias do arquipélago malaio', 'Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros)', 'Reinos iorubás', 'Reinos kiratis e Sen (leste do Nepal)', 'Reinos mandares', 'Reinos ovambos', 'Reinos ovimbundos', 'Reinos sidamas, welayta e povos do Omo', 'Reinos tswanas', 'República das Três Ligas (Grisões)', 'República de Dithmarschen', 'República de Florença', 'República de Pisa', 'Schleswig e Holstein (Henrique IV)', 'Senhorio das Ilhas (MacDonald)', 'Senhorio de Camerino', 'Senhorio de Cesena (Malatesta)', 'Senhorio de Jever', 'Senhorio de Lesbos (Gattilusio)', 'Senhorio de Pesaro (Malatesta)', 'Senhorio de Ravena (Da Polenta)', 'Senhorio de Rimini (Malatesta)', 'Shaigiya', 'Shughnan, Rushan e Wakhan (principados do Pamir)', 'Silésia e Lusácia (Sigismundo)', 'Siquim (chefias lepchas e bhutias)', 'Sultanato Bahmânida', 'Sultanato Merínida', 'Sultanato Rassúlida do Iêmen', 'Sultanato Saadiano (Marrocos)', 'Sultanato de Banjar', 'Sultanato de Banten', 'Sultanato de Bengala (casa de Raja Ganesha)', 'Sultanato de Berau', 'Sultanato de Buton', 'Sultanato de Damagaram (Zinder)', 'Sultanato de Gowa', 'Sultanato de Indragiri', 'Sultanato de Jambi', 'Sultanato de Jaunpur (Sharqi)', 'Sultanato de Khandesh', 'Sultanato de Kilwa', 'Sultanato de Kutai', 'Sultanato de Mombaça', 'Sultanato de Palembang', 'Sultanato de Sambas', 'Sultanato dos Majeerteen', 'Sultanatos de Ternate e Tidore e seus tributários', 'Susquehannocks', 'Suécia (União de Kalmar, sob Érico da Pomerânia)', 'São Tomás e São João (ilhas sem colônia)', 'Tabasco (chontais)', 'Tasquente (xaibânidas)', 'Ternate (forte português)', 'Terra de Vyatka', 'Terras dos Kosača (Hum)', 'Territórios Árticos Britânicos', 'Tihama (xarifes de Abu Arish)', 'Tirol e Áustria Anterior (Frederico IV)', 'Tlaxcala', 'Toubou (Tibesti, Borku e Ennedi)', 'Tribos da Tripolitânia e da Cirenaica', 'Tribos do Sul-Oranês (independentes)', 'Tribos do interior argelino (independentes)', 'Tribos mouras e árabes (Hodh e Azawad)', 'Tribos saarauis', 'Tribos turcomanas', 'Tuat, Gourara e Tidikelt (oásis independentes)', 'Ula (jurchéns)', 'Umerkot (rajputes sodhas)', 'Vales calchaquis (diaguitas independentes)', 'Wyandots, shawnees e odawas', 'Xhosas e tembus (independentes)', 'Xirvan (xirvanxás)', 'Yehe (jurchéns)', 'Áreas tribais pashtuns e Chitral']
+fichas que continuam depois de 1424: 651
+estepe Canato de Cazã 1400 1424
+estepe Grande Horda Nogai 1400 1424
+estepe Campos Selvagens (estepe) 1400 1424
+remenda 1400 1424 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 9.13
+remenda 1400 1424 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 27.92
+remenda 1400 1424 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 13.52
+remenda 1400 1424 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão 1.41
+remenda 1400 1424 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão 7.07
+remenda 1400 1400 Canato de Bukhara -> Império Timúrida (Timur) 2.19
+remenda 1401 1403 Canato de Bukhara -> Império Timúrida (Timur) 2.19
+remenda 1404 1404 Canato de Bukhara -> Império Timúrida (Timur) 2.19
+remenda 1405 1408 Canato de Bukhara -> Samarcanda (Khalil Sultan) 2.19
+remenda 1409 1424 Canato de Bukhara -> Império Timúrida (Shah Rukh) 2.19
+remenda 1400 1414 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1415 1424 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Ossétia (sociedades das montanhas) 0.68
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Chechênia e Daguestão (povos e canatos independentes) 0.59
+remenda 1400 1424 Pérsia -> Xirvan (xirvanxás) 0.24
+remenda 1400 1424 Frísia (governo do duque da Saxônia) -> Frísia (comunidades livres) 0.53
+remenda 1400 1401 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1402 1412 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1413 1424 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1400 1423 Sultanato de Bijapur -> Império de Vijayanagara 0.0
+remenda 1424 1424 Sultanato de Bijapur -> Império de Vijayanagara 0.0
+remenda 1400 1424 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.21
+remenda 1400 1424 Comunidades livres de Djaro-Belokani -> Reino da Geórgia 0.39
+remenda 1400 1424 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1400 1400 Canato de Bukhara -> Império Timúrida (Timur) 20.86
+remenda 1401 1403 Canato de Bukhara -> Império Timúrida (Timur) 20.86
+remenda 1404 1404 Canato de Bukhara -> Império Timúrida (Timur) 20.86
+remenda 1405 1408 Canato de Bukhara -> Samarcanda (Khalil Sultan) 20.86
+remenda 1409 1424 Canato de Bukhara -> Império Timúrida (Shah Rukh) 20.86
+remenda 1400 1403 Canatos uzbeques e Badakhshan -> Império Timúrida (Timur) 11.36
+remenda 1404 1404 Canatos uzbeques e Badakhshan -> Império Timúrida (Timur) 11.36
+remenda 1405 1406 Canatos uzbeques e Badakhshan -> Balkh e Kandahar (Pir Muhammad) 11.36
+remenda 1407 1424 Canatos uzbeques e Badakhshan -> Império Timúrida (Shah Rukh) 11.36
+remenda 1400 1400 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Timur) 25.19
+remenda 1401 1403 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Timur) 25.19
+remenda 1404 1404 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Timur) 25.19
+remenda 1405 1405 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Shah Rukh) 25.19
+remenda 1406 1412 Corásmia (Sultanato Timúrida de Herat) -> Horda de Ouro 25.19
+remenda 1413 1424 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Shah Rukh) 25.19
+remenda 1425 1431 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Shah Rukh) 25.19
+remenda 1432 1446 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Shah Rukh) 25.19
+remenda 1447 1449 Corásmia (Sultanato Timúrida de Herat) -> Sultanato Timúrida de Herat 25.19
+remenda 1450 1450 Corásmia (Sultanato Timúrida de Herat) -> Sultanato Timúrida de Herat 25.19
+remenda 1451 1453 Corásmia (Sultanato Timúrida de Herat) -> Sultanato Timúrida de Herat 25.19
+remenda 1454 1456 Corásmia (Sultanato Timúrida de Herat) -> Sultanato Timúrida de Herat 25.19
+remenda 1457 1458 Corásmia (Sultanato Timúrida de Herat) -> Sultanato Timúrida de Herat 25.19
+remenda 1459 1462 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Abu Said) 25.19
+remenda 1463 1464 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Abu Said) 25.19
+remenda 1465 1465 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Abu Said) 25.19
+remenda 1466 1468 Corásmia (Sultanato Timúrida de Herat) -> Império Timúrida (Abu Said) 25.19
+remenda 1400 1413 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1414 1424 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1425 1449 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1450 1453 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1454 1458 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1400 1424 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1425 1449 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1450 1474 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1475 1499 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1500 1524 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1525 1526 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1527 1542 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1543 1549 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1550 1574 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1575 1599 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.41
+remenda 1600 1610 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1611 1617 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1618 1634 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1635 1649 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1650 1652 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1653 1654 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1655 1659 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1660 1682 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1683 1692 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
+remenda 1693 1694 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.85
+remenda 1695 1697 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.56
+remenda 1439 1440 Império Otomano -> Despotado da Sérvia 0.16
+remenda 1441 1441 Império Otomano -> Terras dos Kosača (Hum) 0.16
+remenda 1442 1442 Império Otomano -> Terras dos Kosača (Hum) 0.15
+remenda 1443 1443 Império Otomano -> Terras dos Kosača (Hum) 0.15
+remenda 1400 1401 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1402 1410 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1411 1411 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1412 1415 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1416 1419 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
+remenda 1420 1420 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1421 1422 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1423 1424 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1425 1425 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1426 1426 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1427 1427 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1428 1429 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1430 1431 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1432 1438 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1439 1440 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1441 1441 Despotado da Sérvia/Principado da Zeta ( -> República de Veneza 0.03
+remenda 1400 1401 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1402 1410 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1411 1411 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1412 1415 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1416 1419 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1420 1420 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Zeta (Balšić) 0.25
+remenda 1421 1422 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.25
+remenda 1423 1424 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.25
+remenda 1425 1425 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1426 1426 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1427 1427 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1428 1429 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1430 1431 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1432 1438 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1439 1440 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.26
+remenda 1441 1441 Principado da Zeta (Crnojević)/Príncipe- -> Terras dos Kosača (Hum) 0.26
+remenda 1442 1442 Principado da Zeta (Crnojević)/Príncipe- -> Terras dos Kosača (Hum) 0.24
+remenda 1443 1443 Principado da Zeta (Crnojević)/Príncipe- -> Terras dos Kosača (Hum) 0.24
+remenda 1444 1447 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
+remenda 1448 1448 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
+remenda 1449 1449 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
+remenda 1450 1450 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
+remenda 1400 1401 Império Otomano -> República de Veneza 0.82
+remenda 1413 1413 Império Otomano -> República de Veneza 0.82
+remenda 1414 1414 Império Otomano -> República de Veneza 0.82
+remenda 1415 1415 Império Otomano -> República de Veneza 0.82
+remenda 1416 1416 Império Otomano -> República de Veneza 0.82
+remenda 1417 1417 Império Otomano -> República de Veneza 0.82
+remenda 1418 1419 Império Otomano -> República de Veneza 0.82
+remenda 1420 1420 Império Otomano -> República de Veneza 0.82
+remenda 1421 1421 Império Otomano -> República de Veneza 0.82
+remenda 1422 1422 Império Otomano -> República de Veneza 0.82
+remenda 1423 1424 Império Otomano -> República de Veneza 0.82
+remenda 1400 1401 Império Otomano -> Tribos árabes 6.75
+remenda 1413 1413 Império Otomano -> Tribos árabes 6.75
+remenda 1414 1414 Império Otomano -> Tribos árabes 6.75
+remenda 1415 1415 Império Otomano -> Tribos árabes 6.75
+remenda 1416 1416 Império Otomano -> Tribos árabes 6.75
+remenda 1417 1417 Império Otomano -> Tribos árabes 6.75
+remenda 1418 1419 Império Otomano -> Tribos árabes 6.75
+remenda 1420 1420 Império Otomano -> Tribos árabes 6.75
+remenda 1421 1421 Império Otomano -> Tribos árabes 6.75
+remenda 1422 1422 Império Otomano -> Tribos árabes 6.75
+remenda 1423 1424 Império Otomano -> Tribos árabes 6.75
+remenda 1400 1401 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1413 1413 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1414 1414 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1415 1415 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1416 1416 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1417 1417 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1418 1419 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1420 1420 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1421 1421 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1422 1422 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1423 1424 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1400 1404 Tribos turcomanas -> Império Timúrida (Timur) 1.77
+remenda 1405 1406 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1407 1407 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1408 1410 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1411 1413 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1414 1418 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1419 1419 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1420 1420 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1421 1424 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
+remenda 1400 1404 Tribos turcomanas -> Império Timúrida (Timur) 2.42
+remenda 1405 1406 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1407 1407 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1408 1410 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1411 1413 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1414 1418 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1419 1419 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1420 1420 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1421 1424 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
+remenda 1400 1403 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1404 1418 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1419 1419 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1420 1421 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1422 1423 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1424 1424 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1400 1403 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1404 1418 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1419 1419 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1420 1421 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1422 1423 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1424 1424 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1400 1400 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1401 1401 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1402 1403 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 0.6
+remenda 1404 1408 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 0.6
+remenda 1409 1412 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 0.6
+remenda 1413 1413 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1414 1414 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1415 1415 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1416 1416 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1417 1417 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1418 1419 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1420 1420 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1421 1421 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1422 1422 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1423 1424 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
+remenda 1400 1400 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1401 1401 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1413 1413 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1414 1414 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1415 1415 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1416 1416 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1417 1417 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1418 1419 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1420 1420 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1421 1421 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1422 1422 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1423 1424 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1400 1400 Império Otomano -> Principado da Gúria 0.27
+remenda 1401 1401 Império Otomano -> Principado da Gúria 0.27
+remenda 1413 1413 Império Otomano -> Principado da Gúria 0.27
+remenda 1414 1414 Império Otomano -> Principado da Gúria 0.27
+remenda 1415 1415 Império Otomano -> Principado da Gúria 0.27
+remenda 1416 1416 Império Otomano -> Principado da Gúria 0.27
+remenda 1417 1417 Império Otomano -> Principado da Gúria 0.27
+remenda 1418 1419 Império Otomano -> Principado da Gúria 0.27
+remenda 1420 1420 Império Otomano -> Principado da Gúria 0.27
+remenda 1421 1421 Império Otomano -> Principado da Gúria 0.27
+remenda 1422 1422 Império Otomano -> Principado da Gúria 0.27
+remenda 1423 1424 Império Otomano -> Principado da Gúria 0.27
+remenda 1400 1400 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1401 1401 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1406 1408 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.77
+remenda 1409 1409 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.77
+remenda 1410 1412 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.77
+remenda 1413 1413 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1414 1414 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1415 1415 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1416 1416 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1417 1417 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1418 1419 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1420 1420 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1421 1421 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1422 1422 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1423 1424 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1406 1408 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1409 1409 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1410 1412 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1413 1413 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1414 1414 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1415 1415 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1416 1416 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1417 1417 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1418 1419 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1420 1420 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1421 1421 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1422 1422 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1423 1424 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1400 1400 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1401 1401 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1413 1413 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1414 1414 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1415 1415 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1416 1416 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1417 1417 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1418 1419 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1420 1420 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1421 1421 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1422 1422 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1423 1424 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Horda Nogai 2.04
+remenda 1400 1405 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1406 1412 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1413 1424 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 28.97
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 28.97
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 28.97
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 28.97
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Altai (povos turcos e mongóis) 0.92
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Hajji Muhammad) 11.42
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Hajji Muhammad) 11.42
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Hajji Muhammad) 11.42
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Hajji Muhammad) 11.42
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1409 1410 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1411 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1400 1400 Grande Horda Nogai -> Horda de Ouro 5.94
+remenda 1401 1403 Grande Horda Nogai -> Horda de Ouro 5.94
+remenda 1404 1405 Grande Horda Nogai -> Horda de Ouro 5.94
+remenda 1406 1408 Grande Horda Nogai -> Horda de Ouro 5.94
+remenda 1409 1412 Grande Horda Nogai -> Horda de Ouro 5.94
+remenda 1413 1424 Grande Horda Nogai -> Horda de Ouro 5.94
+remenda 1400 1414 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1415 1423 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1424 1424 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1400 1424 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 2.22
+remenda 1400 1424 Yuan do Norte (mongóis do sul) -> Kokonor (tibetanos e mongóis locais) 1.53
+remenda 1400 1400 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 28.43
+remenda 1401 1401 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 28.43
+remenda 1402 1403 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 28.43
+remenda 1404 1404 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 28.43
+remenda 1405 1405 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1406 1406 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1407 1408 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1409 1409 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1410 1410 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1411 1412 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1413 1413 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1414 1424 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 28.43
+remenda 1400 1400 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 30.14
+remenda 1401 1401 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 30.14
+remenda 1402 1403 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 30.14
+remenda 1404 1404 Confederação Aq Qoyunlu -> Império Timúrida (Timur) 30.14
+remenda 1405 1405 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1406 1406 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1407 1407 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1408 1408 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1409 1409 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1410 1410 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1411 1412 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1413 1413 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1414 1418 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1419 1419 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1420 1420 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1421 1424 Confederação Aq Qoyunlu -> Império Timúrida (Shah Rukh) 30.14
+remenda 1400 1424 Kashgar e Khotan (Mirza Abu Bakr Dughlat -> Mogulistão 40.61
+remenda 1400 1424 Majapahit/Majapahit (Daha) -> Império Majapahit 6.86
+remenda 1400 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.46
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.02
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1409 1410 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1411 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1409 1410 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1411 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1400 1400 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
+remenda 1401 1403 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
+remenda 1404 1408 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
+remenda 1409 1424 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
+remenda 1400 1400 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1401 1403 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1404 1408 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1409 1410 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1411 1424 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1400 1414 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1415 1423 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1424 1424 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1425 1427 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1428 1430 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1431 1431 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1432 1434 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1435 1436 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1437 1437 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1438 1439 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1440 1440 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1441 1442 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1443 1446 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1447 1449 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1450 1450 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1451 1451 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1452 1453 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1454 1458 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1459 1459 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1460 1462 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
+remenda 1463 1464 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão (Yunus Khan) 0.07
+remenda 1465 1471 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1472 1474 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1475 1478 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1479 1479 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1480 1489 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1490 1497 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1498 1499 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1500 1509 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1510 1513 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kashgar e Khotan (Mirza Abu Bakr Dughlat) 0.07
+remenda 1514 1517 Sultanato de Délhi (dinastia Lodi)/Sulta -> Canato de Yarkent 0.07
+remenda 1518 1518 Sultanato de Délhi (dinastia Lodi)/Sulta -> Canato de Yarkent 0.07
+remenda 1519 1519 Sultanato de Délhi (dinastia Lodi)/Sulta -> Canato de Yarkent 0.07
+remenda 1520 1524 Sultanato de Délhi (dinastia Lodi)/Sulta -> Canato de Yarkent 0.07
+remenda 1525 1525 Sultanato de Délhi (dinastia Lodi)/Sulta -> Canato de Yarkent 0.07
+remenda 1400 1400 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1401 1403 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1404 1408 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1409 1410 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1411 1424 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1450 1451 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1452 1462 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1463 1471 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1472 1473 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1474 1474 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1475 1477 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1400 1400 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1401 1403 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1404 1408 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1409 1410 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1411 1424 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1400 1400 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1401 1401 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1413 1413 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1414 1414 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1415 1415 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1416 1416 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1417 1417 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1418 1419 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1420 1420 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1421 1421 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1422 1422 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1423 1424 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1400 1408 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1409 1409 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1410 1419 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1420 1424 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1400 1403 Reino da França -> Ducado da Lorena 0.23
+remenda 1404 1418 Reino da França -> Ducado da Lorena 0.23
+remenda 1419 1419 Reino da França -> Ducado da Lorena 0.23
+remenda 1420 1421 Reino da França -> Ducado da Lorena 0.23
+remenda 1422 1423 Reino da França -> Ducado da Lorena 0.23
+remenda 1424 1424 Reino da França -> Ducado da Lorena 0.23
+remenda 1400 1403 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1404 1418 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1419 1419 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1420 1421 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1422 1423 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1424 1424 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1400 1402 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1403 1404 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1405 1407 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1408 1408 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1409 1409 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1410 1410 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1411 1411 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1412 1412 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1413 1413 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1414 1415 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1416 1419 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1420 1423 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1424 1424 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
+remenda 1400 1424 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1400 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1400 1400 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1401 1403 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1404 1405 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1406 1408 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1409 1412 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1413 1424 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1400 1400 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1401 1403 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1404 1405 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1406 1408 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1409 1412 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1413 1424 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1400 1400 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
+remenda 1401 1403 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83

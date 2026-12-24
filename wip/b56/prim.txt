@@ -1,1 +1,2 @@
-FIM 1
+segue.py: 4 cidades acertadas em pontos56.txt
+FIM 0

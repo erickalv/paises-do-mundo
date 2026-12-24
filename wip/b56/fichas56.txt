@@ -20,7 +20,7 @@ Condado de Hainaut (Jacqueline da Baviera)|Condado do Sacro Império Romano|a pa
 Schleswig e Holstein (Gerardo VI)|Ducado e condado|dos Schauenburg, até a morte de Gerardo VI em Dithmarschen, em agosto de 1404|blank|Gerhard VI, Count of Holstein-Rendsburg
 Suécia (União de Kalmar, sob Margarida I)|Reino em união pessoal|governada por Margarida I em nome de Érico da Pomerânia, até outubro de 1412|blank|Margaret I of Denmark
 Gotlândia (Ordem Teutônica)|Ocupação|tomada dos piratas vitalianos em 1398 e devolvida à rainha Margarida em 1408|blank|Gotland
-Assentamento Oriental da Groenlândia (Noruega)|Colônia|último povoado nórdico; a última notícia escrita é de setembro de 1408|=Reino da Noruega|Eastern Settlement
+Assentamento Oriental da Groenlândia (Noruega)|Colônia|último povoado nórdico; a última notícia escrita é de setembro de 1408|blank|Eastern Settlement
 Senhorio de Pádua (Carrara)|Senhorio|dos Carrara, com Verona em 1404, até Veneza tomar Pádua em novembro de 1405|blank|Francesco Novello da Carrara
 Patriarcado de Aquileia|Principado eclesiástico|no Friuli, tomado por Veneza em 1420|blank|Patria del Friuli
 Senhorio de Brescia e Bérgamo (Pandolfo Malatesta)|Senhorio|do condottiero Pandolfo III Malatesta, retomado por Milão entre 1419 e 1421|blank|Pandolfo III Malatesta
@@ -61,11 +61,10 @@ Terras dos Branković|Senhorio|do Kosovo, dos filhos de Vuk Branković, vassalos
 Principado da Zeta (Balšić)|Principado|de Đurađ II e de Balša III, que o deixou ao déspota da Sérvia em abril de 1421|blank|Zeta under the Balšići
 Dalmácia (Ladislau de Nápoles)|Governo de fato|cidades que reconheciam Ladislau como rei da Hungria; vendidas a Veneza em julho de 1409|=Reino de Nápoles|Ladislaus of Naples
 Split (Hrvoje Vukčić)|Ducado|do duque bósnio Hrvoje Vukčić, até 1413|blank|Hrvoje Vukčić Hrvatinić
-Cattaro (Kotor, cidade autônoma)|Cidade autônoma|entregou-se a Veneza em julho de 1420|blank|Kotor
 Principados albaneses (Thopia, Kastrioti, Dukagjini e outros)|Principados|senhores rivais, muitos deles vassalos dos otomanos ou de Veneza|blank|Albanian principalities
 Vlorë e Berat (Balsha e Muzaka)|Principado|tomadas pelos otomanos em 1417|blank|Principality of Valona
 Gjirokastër (Zenevisi)|Principado|dos Zenevisi, tomado pelos otomanos em 1418|blank|Zenevisi family
-Corinto (Hospitalários)|Ocupação|vendida pelo déspota Teodoro I aos cavaleiros de Rodes e recomprada em 1404|=Rodes (Cavaleiros Hospitalários)|Corinth
+Corinto (Hospitalários)|Ocupação|vendida pelo déspota Teodoro I aos cavaleiros de Rodes e recomprada em 1404|blank|Corinth
 Império Timúrida (Timur)|Império|de Timur, morto em Otrar em fevereiro de 1405|blank|Timur
 Timúridas do oeste (Omar e Abu Bakr)|Governo de fato|netos de Timur, vencidos por Qara Yusuf no Azerbaijão em 1406 e 1408|blank|Abu Bakr ibn Miran Shah
 Sultanato Jalaírida|Sultanato|de Ahmad Jalayir, morto por Qara Yusuf em agosto de 1410|blank|Jalayirid Sultanate

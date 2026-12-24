@@ -1,0 +1,158 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Reino da França|1150|1174|Luís VII|rei|Louis VII of France
+Reino da Inglaterra (Estêvão)|1150|1153|Estêvão|rei|Stephen, King of England
+Reino da Inglaterra|1154|1174|Henrique II|rei|Henry II of England
+Normandia e Anjou (casa de Anjou)|1150|1151|Henrique Plantageneta|duque da Normandia|Henry II of England
+Normandia, Anjou e Aquitânia (Henrique Plantageneta)|1152|1153|Henrique Plantageneta|duque da Normandia e da Aquitânia|Henry II of England
+Império Angevino (Henrique II)|1154|1174|Henrique II|rei da Inglaterra|Henry II of England
+Reino da Escócia|1150|1152|Davi I|rei|David I of Scotland
+Reino da Escócia|1153|1164|Malcolm IV|rei|Malcolm IV of Scotland
+Reino da Escócia|1165|1174|Guilherme, o Leão|rei|William the Lion
+Sacro Império Romano|1150|1151|Conrado III|rei dos romanos|Conrad III of Germany
+Sacro Império Romano|1152|1174|Frederico Barbarossa|imperador|Frederick Barbarossa
+Gwynedd (Owain Gwynedd)|1150|1169|Owain Gwynedd|rei|Owain Gwynedd
+Gwynedd (Dafydd ab Owain)|1174|1174|Dafydd ab Owain|príncipe|Dafydd ab Owain Gwynedd
+Powys (Madog ap Maredudd)|1150|1159|Madog ap Maredudd|príncipe|Madog ap Maredudd
+Powys (Owain Cyfeiliog)|1160|1174|Owain Cyfeiliog|príncipe|Owain Cyfeiliog
+Powys do norte (Gruffydd Maelor)|1160|1174|Gruffydd Maelor|príncipe|Gruffydd Maelor
+Deheubarth (Rhys ap Gruffydd)|1155|1174|Rhys ap Gruffydd|príncipe|Rhys ap Gruffydd
+Leinster (Diarmait e os normandos)|1169|1170|Diarmait Mac Murchada|rei|Diarmait Mac Murchada
+Condado de Toulouse (Raimundo V)|1150|1174|Raimundo V|conde|Raymond V, Count of Toulouse
+Ducado da Bretanha (Odon de Porhoët)|1150|1155|Odon de Porhoët|duque|Odo II, Viscount of Porhoët
+Ducado da Bretanha (Conan IV)|1156|1165|Conan IV|duque|Conan IV, Duke of Brittany
+Condado da Provença (Raimundo Berengário II)|1150|1165|Raimundo Berengário II|conde|Ramon Berenguer II, Count of Provence
+Condado da Provença (Afonso II de Aragão)|1167|1172|Afonso II de Aragão|conde|Alfonso II of Aragon
+Condado da Provença (Raimundo Berengário III)|1173|1174|Raimundo Berengário III|conde|Ramon Berenguer III, Count of Provence
+Condado de Flandres (Teodorico da Alsácia)|1150|1167|Teodorico da Alsácia|conde|Thierry, Count of Flanders
+Condado de Flandres (Filipe da Alsácia)|1168|1174|Filipe da Alsácia|conde|Philip I, Count of Flanders
+Franco-Condado (Beatriz I)|1150|1155|Beatriz I|condessa|Beatrice I, Countess of Burgundy
+Franco-Condado (Frederico Barbarossa)|1156|1174|Frederico Barbarossa|conde|Frederick Barbarossa
+Condado de Luxemburgo (Henrique, o Cego)|1150|1174|Henrique, o Cego|conde|Henry IV, Count of Luxembourg
+Ducado da Baviera (Henrique Jasomirgott)|1150|1155|Henrique Jasomirgott|duque|Henry II, Duke of Austria
+Ducado da Baviera (Henrique, o Leão)|1156|1174|Henrique, o Leão|duque|Henry the Lion
+Ducado da Boêmia|1150|1157|Vladislau II|duque|Vladislaus II, Duke of Bohemia
+Reino da Boêmia (Vladislau II)|1158|1172|Vladislau II|rei|Vladislaus II, Duke of Bohemia
+Ducado da Boêmia|1174|1174|Soběslav II|duque|Soběslav II, Duke of Bohemia
+Marca da Áustria (Henrique Jasomirgott)|1150|1155|Henrique II Jasomirgott|margrave|Henry II, Duke of Austria
+Ducado da Áustria (Henrique II)|1156|1174|Henrique II Jasomirgott|duque|Henry II, Duke of Austria
+Marca da Estíria (Otacar III)|1150|1163|Otacar III|margrave|Ottokar III of Styria
+Marca da Estíria (Otacar IV)|1164|1174|Otacar IV|margrave|Ottokar IV, Duke of Styria
+Landgraviato da Turíngia (ludovíngios)|1150|1171|Luís II|landgrave|Louis II, Landgrave of Thuringia
+Landgraviato da Turíngia (ludovíngios)|1172|1174|Luís III|landgrave|Louis III, Landgrave of Thuringia
+Marca de Meissen (Conrado)|1150|1155|Conrado|margrave|Conrad, Margrave of Meissen
+Marca de Meissen (Otão, o Rico)|1156|1174|Otão, o Rico|margrave|Otto II, Margrave of Meissen
+Marca do Norte (Alberto, o Urso)|1150|1156|Alberto, o Urso|margrave|Albert the Bear
+Marca de Brandemburgo (Alberto, o Urso)|1157|1169|Alberto, o Urso|margrave|Albert the Bear
+Marca de Brandemburgo (Otão I)|1170|1174|Otão I|margrave|Otto I, Margrave of Brandenburg
+Obotritas (Niklot)|1150|1159|Niklot|príncipe|Niklot
+Mecklemburgo (Pribislau, vassalo da Saxônia)|1167|1174|Pribislau|príncipe|Pribislav of Mecklenburg
+Reino da Sicília (Rogério II)|1150|1153|Rogério II|rei|Roger II of Sicily
+Reino da Sicília (Guilherme I)|1154|1165|Guilherme I|rei|William I of Sicily
+Reino da Sicília (Guilherme II)|1166|1174|Guilherme II|rei|William II of Sicily
+Reino da África (Rogério II da Sicília)|1150|1153|Rogério II|rei|Roger II of Sicily
+Reino da África (Guilherme I da Sicília)|1154|1159|Guilherme I|rei|William I of Sicily
+Leão e Castela (Afonso VII)|1150|1156|Afonso VII|rei e imperador|Alfonso VII of León and Castile
+Reino de Leão|1157|1174|Fernando II|rei|Ferdinand II of León
+Reino de Castela|1157|1157|Sancho III|rei|Sancho III of Castile
+Reino de Castela|1158|1174|Afonso VIII|rei|Alfonso VIII of Castile
+Coroa de Aragão|1150|1161|Raimundo Berengário IV|conde de Barcelona e príncipe de Aragão|Ramon Berenguer IV, Count of Barcelona
+Coroa de Aragão|1162|1174|Afonso II|rei|Alfonso II of Aragon
+Reino de Pamplona|1150|1161|Sancho VI|rei|Sancho VI of Navarre
+Reino de Navarra|1162|1174|Sancho VI|rei|Sancho VI of Navarre
+Reino de Portugal|1150|1174|Afonso Henriques|rei|Afonso I of Portugal
+Múrcia e Valência (Ibn Mardanish)|1150|1171|Ibn Mardanish|emir|Muhammad ibn Mardanish
+Califado Almóada|1150|1162|Abd al-Mu'min|califa|Abd al-Mu'min
+Califado Almóada|1163|1174|Abu Yaqub Yusuf|califa|Abu Yaqub Yusuf
+Reino Hamádida (Bugia)|1150|1151|Yahya ibn al-Aziz|emir|Yahya ibn Abd al-Aziz
+Reino da Hungria|1150|1161|Géza II|rei|Géza II of Hungary
+Reino da Hungria|1162|1171|Estêvão III|rei|Stephen III of Hungary
+Reino da Hungria|1172|1174|Béla III|rei|Béla III of Hungary
+Reino da Dinamarca|1157|1174|Valdemar I|rei|Valdemar I of Denmark
+Reino da Noruega|1150|1160|Inge I|rei|Inge I of Norway
+Reino da Noruega|1161|1174|Magno V|rei|Magnus V of Norway
+Reino da Suécia|1150|1155|Sverker I|rei|Sverker I of Sweden
+Reino da Suécia|1156|1159|Érico IX|rei|Eric IX of Sweden
+Reino da Suécia|1161|1166|Carlos VII|rei|Charles VII of Sweden
+Reino da Suécia|1167|1174|Canuto I|rei|Canute I of Sweden
+Reino da Sérvia|1150|1152|Uroš II|grão-príncipe|Uroš II, Grand Prince of Serbia
+Reino da Sérvia|1155|1160|Uroš II|grão-príncipe|Uroš II, Grand Prince of Serbia
+Reino da Sérvia|1162|1164|Desa|grão-príncipe|Desa of Serbia
+Reino da Sérvia|1168|1174|Estêvão Nemanja|grão-príncipe|Stefan Nemanja
+Banato da Bósnia (Borić)|1154|1163|Borić|bano|Ban Borić
+Império Bizantino|1150|1174|Manuel I Comneno|imperador|Manuel I Komnenos
+Reino de Jerusalém|1150|1162|Balduíno III|rei|Baldwin III of Jerusalem
+Reino de Jerusalém|1163|1173|Amalrico I|rei|Amalric of Jerusalem
+Reino de Jerusalém|1174|1174|Balduíno IV|rei|Baldwin IV of Jerusalem
+Reino da Geórgia|1150|1154|Demétrio I|rei|Demetrius I of Georgia
+Reino da Geórgia|1156|1174|Jorge III|rei|George III of Georgia
+Reino Armênio da Cilícia|1150|1168|Thoros II|príncipe|Thoros II, Prince of Armenia
+Reino Armênio da Cilícia|1170|1174|Mleh|príncipe|Mleh, Prince of Armenia
+Sultanato de Rum|1150|1154|Masud I|sultão|Mesud I
+Sultanato de Rum|1155|1174|Kilij Arslan II|sultão|Kilij Arslan II
+Califado Fatímida|1150|1153|Al-Zafir|califa|Al-Zafir
+Califado Fatímida|1154|1159|Al-Fa'iz|califa|Al-Fa'iz bi-Nasr Allah
+Califado Fatímida|1160|1170|Al-Adid|califa|Al-Adid
+Egito (Saladino, em nome de Nur al-Din)|1171|1173|Saladino|vizir|Saladin
+Sultanato Aiúbida (Saladino)|1174|1174|Saladino|sultão|Saladin
+Império Zênguida (Nur al-Din)|1150|1173|Nur al-Din|emir|Nur al-Din Zengi
+Emirado de Damasco (búridas)|1150|1153|Mujir al-Din Abaq|emir|Mujir ad-Din Abaq
+Alepo (zênguidas)|1174|1174|As-Salih Ismail|emir|As-Salih Ismail al-Malik
+Iêmen aiúbida (Turan-Shah)|1174|1174|Turan-Shah|emir|Turan-Shah
+Califado Abássida|1150|1159|Al-Muqtafi|califa|Al-Muqtafi
+Califado Abássida|1160|1169|Al-Mustanjid|califa|Al-Mustanjid
+Califado Abássida|1170|1174|Al-Mustadi|califa|Al-Mustadi
+Estado nizari (Alamut)|1150|1161|Muhammad ibn Buzurg-Ummid|senhor de Alamut|Muhammad ibn Buzurg-Ummid
+Estado nizari (Alamut)|1162|1165|Hasan II|imã|Hassan II of Alamut
+Estado nizari (Alamut)|1166|1174|Muhammad II|imã|Muhammad II of Alamut
+Sultanato Seljúcida do Iraque|1150|1151|Masud|sultão|Ghiyath ad-Din Mas'ud
+Sultanato Seljúcida do Iraque|1153|1158|Muhammad II|sultão|Muhammad II ibn Mahmud
+Sultanato Seljúcida do Iraque (sob os eldiguzidas)|1161|1174|Arslan-Shah|sultão|Arslan-Shah
+Grande Império Seljúcida (Sanjar)|1150|1156|Sanjar|sultão|Ahmad Sanjar
+Emirado de Nishapur (Ai-Aba)|1161|1173|Mu'ayyid al-Din Ai-Aba|emir|Mu'ayyid al-Din Ai-Aba
+Corásmia (Atsiz)|1150|1155|Atsiz|xá|Atsiz
+Corásmia (Il-Arslan)|1156|1171|Il-Arslan|xá|Il-Arslan
+Império Corásmio (Tekish)|1172|1174|Tekish|xá|Ala al-Din Tekish
+Reino Ghúrida (Ala al-Din Husayn)|1150|1160|Ala al-Din Husayn|sultão|Ala al-Din Husayn
+Reino Ghúrida (Sayf al-Din)|1161|1162|Sayf al-Din Muhammad|sultão|Sayf al-Din Muhammad
+Império Ghúrida (Ghiyath al-Din)|1163|1174|Ghiyath al-Din Muhammad|sultão|Ghiyath al-Din Muhammad
+Império Gaznévida|1150|1151|Bahram Shah|sultão|Bahram-Shah of Ghazna
+Império Gaznévida|1157|1159|Khusrau Shah|sultão|Khusrau Shah of Ghazna
+Império Gaznévida|1160|1174|Khusrau Malik|sultão|Khusrau Malik
+Kara Khitai (Liao Ocidental)|1151|1162|Yelü Yilie|imperador|Yelü Yilie
+Kara Khitai (Liao Ocidental)|1164|1174|Yelü Pusuwan|imperatriz|Yelü Pusuwan
+Dinastia Song (sul)|1150|1161|Gaozong|imperador|Emperor Gaozong of Song
+Dinastia Song (sul)|1162|1174|Xiaozong|imperador|Emperor Xiaozong of Song
+Dinastia Jin|1150|1160|Príncipe de Hailing|imperador|Wanyan Liang
+Dinastia Jin|1161|1174|Shizong|imperador|Emperor Shizong of Jin
+Xia Ocidental (tangutes)|1150|1174|Renzong|imperador|Emperor Renzong of Western Xia
+Galícia (Volodymyrko)|1150|1152|Volodymyrko|príncipe|Volodymyrko Volodarovych
+Galícia (Yaroslav Osmomysl)|1153|1174|Yaroslav Osmomysl|príncipe|Yaroslav Osmomysl
+Volínia (Romano, o Grande)|1170|1174|Romano Mstislavich|príncipe|Roman the Great
+Grão-Principado de Moscou|1150|1156|Yuri Dolgoruki|príncipe|Yuri Dolgorukiy
+Grão-Principado de Moscou|1157|1173|Andrei Bogolyubski|grão-príncipe|Andrey Bogolyubsky
+Polônia (Boleslau IV, o Crespo)|1150|1172|Boleslau IV, o Crespo|alto duque|Bolesław IV the Curly
+Cracóvia e Grande Polônia (Mieszko, o Velho)|1173|1174|Mieszko, o Velho|alto duque|Mieszko III the Old
+Grande Polônia (Mieszko, o Velho)|1150|1172|Mieszko, o Velho|duque|Mieszko III the Old
+Sandomierz (Henrique)|1150|1165|Henrique|duque|Henry of Sandomierz
+Sandomierz (Casimiro, o Justo)|1173|1174|Casimiro, o Justo|duque|Casimir II the Just
+Mazóvia e Cujávia (Leszek, filho de Boleslau IV)|1173|1174|Leszek|duque|Leszek, Duke of Masovia
+Pomerélia (Sobieslau I)|1155|1174|Sobieslau I|duque|Sobieslaw I of Pomerania
+Reino Chahamana de Ajmer|1152|1162|Vigraharaja IV|rei|Vigraharaja IV
+Reino Gahadavala de Kannauj|1150|1153|Govindachandra|rei|Govindachandra (Gahadavala dynasty)
+Reino Gahadavala de Kannauj|1155|1168|Vijayachandra|rei|Vijayachandra
+Reino Gahadavala de Kannauj|1170|1174|Jayachandra|rei|Jayachandra
+Reino Solanki de Guzerate|1150|1171|Kumarapala|rei|Kumarapala (Chaulukya dynasty)
+Império Chalukya de Kalyani|1151|1156|Taila III|rei|Tailapa III
+Kalachuris de Kalyani|1157|1166|Bijjala II|rei|Bijjala II
+Reino Hoysala|1152|1172|Narasimha I|rei|Narasimha I
+Reino Hoysala|1173|1174|Ballala II|rei|Veera Ballala II
+Império Chola|1150|1172|Rajaraja II|rei|Rajaraja II
+Império Chola|1173|1174|Rajadhiraja II|rei|Rajadhiraja II
+Reino dos Sena|1160|1174|Ballala Sena|rei|Ballala Sena
+Reino de Polonnaruwa (Gajabahu II)|1150|1152|Gajabahu II|rei|Gajabahu II
+Reino de Polonnaruwa (Parakramabahu I)|1153|1174|Parakramabahu I|rei|Parakramabahu I
+Dakkhinadesa (Parakramabahu)|1150|1152|Parakramabahu|príncipe|Parakramabahu I
+Império Khmer|1160|1166|Yasovarman II|rei|Yasovarman II
+Império Khmer|1167|1174|Tribhuvanadityavarman|rei|Tribhuvanadityavarman
+Reino de Pagan|1150|1166|Alaungsithu|rei|Alaungsithu
+Đại Việt (dinastia Lý)|1150|1174|Lý Anh Tông|imperador|Lý Anh Tông

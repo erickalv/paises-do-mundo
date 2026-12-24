@@ -1,4 +1,4 @@
-faltam []
+faltam [('Cabo Verde', 1400, 1424)]
 sobram ['Cattaro (Kotor, cidade autônoma)']
 band Assentamento Oriental da Groenlândia (Noruega) =Reino da Noruega [1400, 1401, 1402, 1403, 1404, 1405, 1406, 1407]
 band Corinto (Hospitalários) =Rodes (Cavaleiros Hospitalários) [1400, 1401, 1402, 1403]

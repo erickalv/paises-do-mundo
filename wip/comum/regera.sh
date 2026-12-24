@@ -6,3 +6,4 @@ passo 49 1575 50; passo 50 1550 51; passo 51 1525 52; passo 52 1500 53; passo 53
 passo 57 1375 58; passo 58 1350 59
 passo 59 1325 60; passo 60 1300 61; passo 61 1275 62; passo 62 1250 63; passo 63 1225 64
 passo 64 1200 65
+passo 65 1175 66

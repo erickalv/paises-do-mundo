@@ -38,7 +38,7 @@ Ducado da Baviera (Luís I)|1183|1199|Luís I|duque|Louis I, Duke of Bavaria
 Ducado da Boêmia|1175|1177|Soběslav II|duque|Soběslav II, Duke of Bohemia
 Ducado da Boêmia|1178|1188|Frederico|duque|Frederick, Duke of Bohemia
 Ducado da Boêmia|1189|1190|Conrado II Otão|duque|Conrad II of Bohemia
-Ducado da Boêmia|1193|1196|Henrique Bretislau|duque e bispo|Bretislav III, Duke of Bohemia
+Ducado da Boêmia|1193|1196|Henrique Bretislau|duque e bispo|Duchy of Bohemia
 Ducado da Boêmia|1197|1197|Otacar I|duque|Ottokar I of Bohemia
 Reino da Boêmia (Otacar I)|1198|1199|Otacar I|rei|Ottokar I of Bohemia
 Ducado da Áustria (Henrique II)|1175|1176|Henrique II Jasomirgott|duque|Henry II, Duke of Austria

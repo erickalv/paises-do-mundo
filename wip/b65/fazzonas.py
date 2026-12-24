@@ -13,7 +13,7 @@ t=t[:i]+"""GVN='Galícia e Volínia (Romano, o Grande)'; LTI='Lituânia (duques 
 CAJ='Polônia (Casimiro, o Justo)'; LES3='Cracóvia e Sandomierz (Leszek, o Branco)'; MIC='Cracóvia e Grande Polônia (Mieszko, o Velho)'; KRN=[('1175-1176 1198-1199',MIC),('1177-1193',CAJ),('1194-1197',LES3)]
 SDN=[('1175-1176','Sandomierz (Casimiro, o Justo)'),('1177-1193',CAJ),('1194-1197',LES3),('1198-1199','Sandomierz e Mazóvia (Leszek, o Branco)')]; MZN='Mazóvia e Cujávia (Leszek, filho de Boleslau IV)'
 GPN=[('1175-1176 1198-1199',MIC),('1177-1181','Grande Polônia (Odon e Mieszko, o Velho)'),('1182-1197','Grande Polônia (Mieszko, o Velho)')]; """+t[j:]
-r("'pmr':[('1200-1206','Pomerélia (Sambor I)'),('1207-1219','Pomerélia (Mestwin I)'),('1220-1224','Pomerélia (Swantopolk II)')]","'ha_':[('1175-1186','Galícia (Yaroslav Osmomysl)'),('1187 1189-1198','Galícia (Vladimir II)')],'vo_':'Volínia (Romano, o Grande)','pmr':'Pomerélia (Sambor I)'")
+r("'pmr':[('1200-1206','Pomerélia (Sambor I)'),('1207-1219','Pomerélia (Mestwin I)'),('1220-1224','Pomerélia (Swantopolk II)')]","'ha_':[('1175-1186','Galícia (Yaroslav Osmomysl)'),('1187 1189-1198','Galícia (Vladimir II)')],'vo_':'Volínia (Romano, o Grande)','pmr':[('1175-1177','Pomerélia (Sobieslau I)'),('1178-1199','Pomerélia (Sambor I)')]")
 i=t.index("'ga':[('1210',"); j=t.index("]",i); t=t[:i]+"'ga':'Galícia (ocupação húngara)'"+t[j+1:]
 i=t.index("cada('liv',LIVD,{"); j=t.index('\n',i)
 t=t[:i]+"cada('liv',LIVD,{'li':'Livônios','lv_':'Livônios','ko_':'Principado de Koknese','tl_':'Latgálios (Tālava e Autine)','je_':'Principado de Jersika','es_':'Estonianos (terras independentes)','sg':'Semigália (independente)'},P=.02,minkm2=100)"+t[j:]

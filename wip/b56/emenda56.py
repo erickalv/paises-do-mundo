@@ -189,6 +189,7 @@ def _une(de,para,y0_,y1_,g_=None):
                 if a_<=b_: F3.append(dict(t,y0=a_,y1=b_))
             t.update(y0=y0,y1=y1,g=_p(unary_union([t['g'].buffer(0),f['g'].buffer(.002)])))
 _une('Ehrenbreitstein (guarnição francesa)','Eleitorado de Tréveris',A,A+24)
+_une('Cabo Verde',None,A,B1)   # ilhas desertas até 1462
 # ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
 chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
 def ent(n):
@@ -322,7 +323,7 @@ def _cria2(n):
     if e not in E:
         t,sit,b,art,rl=_re_.FICHA[n]; E[e]=dict(nomes=[[-9999,9999,n]],sit=sit,fontes=['Wikipedia: '+art],band=[[A,B1,b]],t=[[A,B1,t]],r=[[A,B1,rl]],forma=None)
     return e
-_ganhou=_re_.remenda(B,E,_p,_cria2,NE_,A,globals().get('REMENDA_ATE',B1))
+_ganhou=_re_.remenda(B,E,_p,_cria2,NE_,A,1917)
 for e,Y in _ganhou.items():
     v=E[e]
     for k_ in ('t','r','band','dono'):

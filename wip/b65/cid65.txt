@@ -111,7 +111,7 @@ Benares 83.0 25.32|1193 Reino Gah;1194 Império Ghú
 Gwalior 78.18 26.22|1195 Kachchh;1196 Império Ghú
 Patan 72.13 23.85|1175 Reino Sol;1199 Reino Sol
 Kalyani 77.0 17.87|1183 Kalachuris;1184 Chalukyas
-Devagiri 75.2 19.94|1175 Reino Yad;1199 Reino Yad
+Devagiri 75.2 19.94|1186 Reino Seu;1187 Reino Yad;1199 Reino Yad
 Halebidu 76.0 13.21|1175 Reino Hoy;1199 Reino Hoy
 Thanjavur 79.13 10.79|1175 Império Cho;1199 Império Cho
 Gaur 88.13 24.87|1175 Reino dos Sen;1199 Reino dos Sen

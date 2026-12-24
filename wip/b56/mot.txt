@@ -834,7 +834,7 @@ Schleswig e Holstein (Henrique IV) <- Dinamarca-Noruega: 21 anos 1404-1424 max 4
 Schleswig e Holstein (Henrique IV) <- Eleitorado de Brandemburgo: 21 anos 1404-1424 max 720
 Schleswig e Holstein (Henrique IV) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 21 anos 1404-1424 max 220
 Schleswig e Holstein (Henrique IV) <- fora: 21 anos 1404-1424 max 10198
-Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 1400-1424 max 12262
+Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 1400-1424 max 5634
 Senhorio das Ilhas (MacDonald) <- Reino da Inglaterra: 25 anos 1400-1424 max 1970
 Senhorio de Brescia e Bérgamo (Pandolfo Malatesta) <- Ducado de Milão (Visconti): 17 anos 1404-1420 max 7177
 Senhorio de Brescia e Bérgamo (Pandolfo Malatesta) <- Príncipe-Bispado de Trento: 17 anos 1404-1420 max 86

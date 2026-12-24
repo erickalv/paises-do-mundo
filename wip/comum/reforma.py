@@ -20,17 +20,17 @@ def aplica(E):
             if v.get('sit') and 'dono' not in v: v['sit_de']=T[n]; nt+=1; break
     print('religião corrigida em',nr,'territórios; descrição em',nt); return E
 def funda(E):
-    """nome e forma de Estado de antes da fundação (funda.txt): só muda o que aparece no app, não a identidade usada pelas emendas"""
+    """nome e forma de Estado de antes da fundação (funda.txt): só muda o que aparece no app, não a identidade usada pelas emendas. O nome antigo pode ter a sua própria linha"""
     F={l[0]:(int(l[1]),l[2],l[3]) for l in _le('funda.txt')}; k=0
+    def parte(a,b,n,t=None):
+        """[(ano, ano, nome, forma de Estado antiga ou None)]"""
+        if n not in F or a>F[n][0]: return [(a,b,n,t)]
+        u,x,f=F[n]; return parte(a,min(b,u),x,f)+([(u+1,b,n,t)] if b>u else [])
     for v in E.values():
-        o=[]; ult=None
-        for a,b,n in v['nomes']:
-            u,x,t=F.get(n,(a-1,n,None))
-            if a<=u: o.append([a,min(b,u),x]); ult=(min(b,u),t); k+=1
-            if b>u: o.append([max(a,u+1),b,n])
-        if ult:
-            v['nomes']=o
-            if v.get('t'): v['t']=[q for a,b,x in v['t'] for q in ([[a,min(b,ult[0]),ult[1]]] if a<=ult[0] else [])+([[max(a,ult[0]+1),b,x]] if b>ult[0] else [])]
+        o=[q for a,b,n in v['nomes'] for q in parte(a,b,n)]
+        if not any(q[3] for q in o): continue
+        k+=1; v['nomes']=[[a,b,n] for a,b,n,_ in o]
+        if v.get('t'): v['t']=[q for a,b,_,f in o for q in ([[max(a,min(x[0] for x in v['t'])),min(b,max(x[1] for x in v['t'])),f]] if f else [[max(a,c),min(b,d),x] for c,d,x in v['t']]) if q[0]<=q[1]]
     print('nome de antes da fundação em',k,'territórios')
 def descricao(v,y0,y1):
     """a descrição por trechos de anos, para o arquivo de fichas"""
