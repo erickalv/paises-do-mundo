@@ -1,0 +1,103 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Horda de Ouro|1275|1279|Mengu-Timur|cã|Mengu-Timur
+Horda de Ouro|1280|1286|Tode Mongke|cã|Tode Mongke
+Horda de Ouro|1287|1290|Talabuga|cã|Talabuga
+Horda de Ouro|1291|1299|Tokhta|cã|Tokhta
+Ilcanato|1275|1281|Abaqa|ilcã|Abaqa Khan
+Ilcanato|1282|1283|Tekuder|ilcã|Tekuder
+Ilcanato|1284|1290|Arghun|ilcã|Arghun
+Ilcanato|1291|1294|Gaykhatu|ilcã|Gaykhatu
+Ilcanato|1295|1299|Ghazan|ilcã|Ghazan
+Império Yuan|1275|1293|Kublai Khan|imperador|Kublai Khan
+Império Yuan|1294|1299|Temür|imperador|Temür Khan
+Canato de Chagatai|1282|1299|Duwa|cã|Duwa
+Ulus de Ögedei (Kaidu e Chapar)|1275|1299|Kaidu|cã|Kaidu
+Reino da França|1275|1284|Filipe III|rei|Philip III of France
+Reino da França|1285|1299|Filipe IV|rei|Philip IV of France
+Reino da Inglaterra|1275|1299|Eduardo I|rei|Edward I of England
+Principado de Gales (Llywelyn ap Gruffudd)|1275|1281|Llywelyn ap Gruffudd|príncipe|Llywelyn ap Gruffudd
+Principado de Gales (Dafydd ap Gruffudd)|1282|1282|Dafydd ap Gruffudd|príncipe|Dafydd ap Gruffydd
+Reino da Escócia|1275|1285|Alexandre III|rei|Alexander III of Scotland
+Reino da Escócia|1292|1295|João Balliol|rei|John Balliol
+Reino da Escócia|1297|1297|William Wallace e Andrew Moray|guardiões|William Wallace
+Reino da Dinamarca|1275|1285|Érico V|rei|Eric V of Denmark
+Reino da Dinamarca|1286|1299|Érico VI|rei|Eric VI of Denmark
+Reino da Suécia (Magnus Ladulås)|1275|1289|Magnus Ladulås|rei|Magnus Ladulås
+Reino da Suécia (Birger)|1290|1299|Birger|rei|Birger, King of Sweden
+Reino da Boêmia (Otacar II)|1275|1277|Otacar II|rei|Ottokar II of Bohemia
+Áustria, Estíria, Caríntia e Carníola (Otacar II)|1275|1275|Otacar II|duque|Ottokar II of Bohemia
+Reino da Boêmia (Venceslau II)|1278|1299|Venceslau II|rei|Wenceslaus II of Bohemia
+Terras dos Habsburgo (Rodolfo I)|1276|1281|Rodolfo I|rei dos romanos|Rudolf I of Germany
+Terras dos Habsburgo (Alberto I)|1282|1299|Alberto I|duque|Albert I of Germany
+Cracóvia e Sandomierz (Boleslau V)|1275|1278|Boleslau V|grão-duque|Bolesław V the Chaste
+Cracóvia e Sandomierz (Leszek, o Negro)|1279|1287|Leszek II|grão-duque|Leszek II the Black
+Cracóvia (Henrique IV Probus)|1288|1289|Henrique IV Probus|grão-duque|Henryk IV Probus
+Cracóvia (Przemysl II)|1290|1290|Przemysl II|grão-duque|Przemysł II
+Cracóvia e Sandomierz (Venceslau II da Boêmia)|1291|1299|Venceslau II|duque|Wenceslaus II of Bohemia
+Grande Polônia (Przemysl II)|1279|1294|Przemysl II|duque|Przemysł II
+Reino da Polônia (Przemysl II)|1295|1295|Przemysl II|rei|Przemysł II
+Grande Polônia (Vladislau Łokietek)|1296|1299|Vladislau Łokietek|duque|Władysław I Łokietek
+Pomerélia (Mestwin II)|1275|1293|Mestwin II|duque|Mestwin II, Duke of Pomerania
+Reino da Hungria|1275|1289|Ladislau IV|rei|Ladislaus IV of Hungary
+Reino da Hungria|1290|1299|André III|rei|Andrew III of Hungary
+Reino da Sérvia|1275|1275|Estêvão Uroš I|rei|Stefan Uroš I
+Reino da Sérvia|1276|1281|Estêvão Dragutin|rei|Stefan Dragutin
+Reino da Sérvia|1282|1299|Estêvão Milutin|rei|Stefan Milutin
+Reino da Sírmia (Dragutin)|1282|1299|Estêvão Dragutin|rei|Stefan Dragutin
+Croácia e Bósnia (Šubić)|1293|1299|Paulo I Šubić|ban|Paul I Šubić of Bribir
+Império Búlgaro (Constantino Tikh)|1275|1276|Constantino Tikh|imperador|Konstantin Tih
+Império Búlgaro (Ivailo)|1278|1278|Ivailo|imperador|Ivaylo of Bulgaria
+Império Búlgaro (Ivan Asen III)|1279|1279|Ivan Asen III|imperador|Ivan Asen III of Bulgaria
+Império Búlgaro (Jorge I Terter)|1280|1291|Jorge I Terter|imperador|George I of Bulgaria
+Império Búlgaro (Smilets)|1292|1297|Smilets|imperador|Smilets of Bulgaria
+Império Búlgaro (Ivan II e Chaka)|1299|1299|Chaka|imperador|Chaka of Bulgaria
+Império Bizantino|1275|1281|Miguel VIII Paleólogo|imperador|Michael VIII Palaiologos
+Império Bizantino|1282|1299|Andrônico II Paleólogo|imperador|Andronikos II Palaiologos
+Tessália (João I Ducas)|1275|1288|João I Ducas|sebastocrator|John I Doukas of Thessaly
+Despotado do Épiro (Nicéforo I)|1275|1296|Nicéforo I|déspota|Nikephoros I Komnenos Doukas
+Reino da Sicília (Carlos I de Anjou)|1275|1281|Carlos I de Anjou|rei|Charles I of Anjou
+Reino de Nápoles (Carlos I de Anjou)|1282|1284|Carlos I de Anjou|rei|Charles I of Anjou
+Reino de Nápoles (Carlos II)|1285|1299|Carlos II|rei|Charles II of Naples
+Reino da Sicília (Pedro III e Jaime de Aragão)|1282|1284|Pedro III de Aragão|rei|Peter III of Aragon
+Reino da Sicília (Pedro III e Jaime de Aragão)|1285|1295|Jaime|rei|James II of Aragon
+Reino da Sicília (Frederico III)|1296|1299|Frederico III|rei|Frederick III of Sicily
+Senhorio de Milão (Visconti)|1277|1294|Otão Visconti|arcebispo e senhor|Ottone Visconti
+Senhorio de Milão (Visconti)|1295|1299|Matteo Visconti|senhor|Matteo I Visconti
+Coroa de Aragão|1275|1275|Jaime I|rei|James I of Aragon
+Coroa de Aragão|1276|1284|Pedro III|rei|Peter III of Aragon
+Coroa de Aragão|1285|1290|Afonso III|rei|Alfonso III of Aragon
+Coroa de Aragão|1291|1299|Jaime II|rei|James II of Aragon
+Coroa de Castela|1275|1283|Afonso X|rei|Alfonso X of Castile
+Coroa de Castela|1284|1294|Sancho IV|rei|Sancho IV of Castile
+Coroa de Castela|1295|1299|Fernando IV|rei|Ferdinand IV of Castile
+Reino de Portugal|1275|1278|Afonso III|rei|Afonso III of Portugal
+Reino de Portugal|1279|1299|Dinis|rei|Denis of Portugal
+Galícia e Volínia (Leão I)|1275|1299|Leão I|rei|Leo I of Galicia
+Grão-Ducado da Lituânia|1275|1281|Traidenis|grão-duque|Traidenis
+Grão-Ducado da Lituânia|1295|1299|Vytenis|grão-duque|Vytenis
+Sultanato Mameluco|1275|1276|Baibars|sultão|Baybars
+Sultanato Mameluco|1279|1289|Qalawun|sultão|Al-Mansur Qalawun
+Sultanato Mameluco|1290|1292|Al-Ashraf Khalil|sultão|Al-Ashraf Khalil
+Sultanato de Délhi (dinastia mameluca)|1275|1286|Balban|sultão|Ghiyas ud din Balban
+Sultanato de Délhi (dinastia mameluca)|1287|1289|Qaiqabad|sultão|Muiz ud din Qaiqabad
+Sultanato de Délhi (dinastia Khalji)|1290|1295|Jalaluddin Khalji|sultão|Jalal-ud-din Khalji
+Sultanato de Délhi (dinastia Khalji)|1296|1299|Alauddin Khalji|sultão|Alauddin Khalji
+Sultanato de Lakhnauti (Bengala)|1287|1290|Bughra Khan|sultão|Nasiruddin Bughra Khan
+Sultanato de Lakhnauti (Bengala)|1291|1299|Rukunuddin Kaikaus|sultão|Rukunuddin Kaikaus
+Reino Yadava de Devagiri|1275|1299|Ramachandra|rei|Ramachandra of Devagiri
+Reino Kakatiya de Warangal|1275|1288|Rudrama Devi|rainha|Rudrama Devi
+Reino Kakatiya de Warangal|1289|1299|Prataparudra|rei|Prataparudra
+Reino Pandya de Madurai|1275|1299|Maravarman Kulasekara I|rei|Maravarman Kulasekara Pandyan I
+Reino Hoysala|1275|1291|Narasimha III|rei|Narasimha III
+Reino Hoysala|1292|1299|Ballala III|rei|Veera Ballala III
+Reino de Pagan|1275|1286|Narathihapate|rei|Narathihapate
+Reino de Pagan|1289|1296|Kyawswa|rei|Kyawswa of Pagan
+Pegu (Tarabya)|1287|1295|Tarabya|rei|Tarabya of Pegu
+Reino de Ngoenyang (Mangrai)|1275|1291|Mangrai|rei|Mangrai
+Reino de Lan Na|1292|1299|Mangrai|rei|Mangrai
+Reino de Sukhothai|1279|1297|Ramkhamhaeng|rei|Ram Khamhaeng
+Reino de Singhasari|1275|1291|Kertanagara|rei|Kertanegara
+Reino de Kediri (Jayakatwang)|1292|1292|Jayakatwang|rei|Jayakatwang
+Abissínia|1275|1284|Yagbe'u Seyon|imperador|Yagbe'u Seyon
+Abissínia|1294|1298|Wedem Arad|imperador|Wedem Arad
+Reino de Yapahuwa|1275|1282|Bhuvanekabahu I|rei|Bhuvanaikabahu I

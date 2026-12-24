@@ -1,0 +1,13 @@
+# território (expressão no começo do nome)|primeiro ano em que podia ter terra|caixa lon0,lat0,lon1,lat1 (com ! na frente: fora da caixa); vazio: em todo lugar|fonte
+# antes desse ano, a terra que sobrou com ele (linhas de mapas mais novos) passa ao vizinho com que divide mais fronteira. Ver nascidos() em remenda.py
+Império Otomano|1299||Wikipedia: Rise of the Ottoman Empire
+Antiga Confederação Suíça|1291||Wikipedia: Old Swiss Confederacy
+Terras dos Habsburgo|1276|!6.8,47.0,9.3,48.2|Wikipedia: Habsburg family, Rudolf I of Germany (Áustria ocupada em novembro de 1276)
+Polônia (Venceslau|1291||Wikipedia: Wenceslaus II of Bohemia
+Sultanato de Bengala (dinastia Ilyas|1342||Wikipedia: Ilyas Shahi dynasty
+Senhorio de Pesaro (Malatesta|1285||Wikipedia: Pesaro
+República de Veneza|1388|22.5,37.3,23.5,37.8|Wikipedia: Nafplio, Lordship of Argos and Nauplia
+República de Veneza|1390|24.9,37.3,25.8,37.8|Wikipedia: Tinos, Mykonos
+República de Veneza|1396|19.0,41.6,19.8,42.4|Wikipedia: Shkodër, Venetian Albania
+República de Veneza|1463|12.1,44.05,12.6,44.36|Wikipedia: Cervia
+República de Veneza|1337|11.7,45.3,12.2,45.95|Wikipedia: Mestre, Treviso

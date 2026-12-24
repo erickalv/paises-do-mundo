@@ -122,3 +122,28 @@ Condado da Provença (Roberto)|1308|Condado da Provença (Carlos II)|Condado|Cha
 Condado de Luxemburgo (Carlos IV)|1345|Condado de Luxemburgo (João, o Cego)|Condado|John of Bohemia
 Margraviato de Brandemburgo-Ansbach|1397|Burgraviato de Nuremberg (Hohenzollern)|Burgraviato|Burgraviate of Nuremberg
 Frísia Oriental (tom Brok e outros chefes)|1349|Frísia Oriental (comunidades livres)|Comunidades|East Frisia
+Schleswig e Holstein (condes de Holstein)|1374|Condado de Holstein (Schauenburg)|Condado|County of Holstein
+Senhorio de Verona e Vicenza (Della Scala)|1310|Senhorio de Verona (Della Scala)|Senhorio|Verona
+Império Tepaneca (Azcapotzalco)|1370|Azcapotzalco (tepanecas)|Cidade-Estado|Azcapotzalco (altepetl)
+Azcapotzalco (tepanecas)|1225|Povos do vale do México|Povos indígenas|Valley of Mexico
+Xerifado de Meca (vassalo mameluco)|1269|Xerifado de Meca|Emirado|Sharifate of Mecca
+Tibete (Sakya, sob os Yuan)|1270|Tibete (Sakya, sob os mongóis)|Governo religioso|Sakya; Mongol invasions of Tibet
+Tibete (Sakya, sob os mongóis)|1246|Tibete (era da fragmentação)|Reinos e chefias locais|Era of Fragmentation
+Xerifado de Meca|966|Meca (governadores do califado)|Governo provincial|Sharifate of Mecca
+Artois (Mahaut)|1301|Artois (Roberto II)|Condado|Robert II, Count of Artois
+Artois (Roberto II)|1249|Artois (Roberto I)|Condado|Robert I, Count of Artois
+Reino do Camboja|1430|Império Khmer|Império|Khmer Empire
+Reino de Rewa (baghelas)|1616|Reino de Bandhogarh (baghelas)|Reino|Rewa (princely state)
+Reino de Ennarea (tributário da Etiópia)|1449|Chefias gongas de Ennarea|Chefias|Ennarea
+Principado de Lüneburg (Otão II)|1276|Principado de Lüneburg (João)|Principado|Principality of Lüneburg
+Principado de Lüneburg (João)|1268|Ducado de Brunsvique-Lüneburg|Ducado|Duchy of Brunswick-Lüneburg
+Principado de Grubenhagen|1290|Principado de Brunsvique-Wolfenbüttel|Principado|Principality of Brunswick-Wolfenbüttel
+Principado de Brunsvique-Wolfenbüttel|1268|Ducado de Brunsvique-Lüneburg|Ducado|Duchy of Brunswick-Lüneburg
+Göttingen e Calenberg (linhas guelfas)|1268|Ducado de Brunsvique-Lüneburg|Ducado|Duchy of Brunswick-Lüneburg
+Ducado de Brunsvique-Lüneburg|1234|Terras dos guelfos (Brunsvique e Lüneburg)|Domínio feudal|House of Welf
+Terras dos guelfos (Brunsvique e Lüneburg)|1180|Ducado da Saxônia|Ducado|Duchy of Saxony
+Senhorio de Como (Rusca)|1281|Comuna de Como|Comuna|Como
+Senhorio de Ravena (Da Polenta)|1274|Comuna de Ravena|Comuna|Ravenna
+Iroqueses (haudenosaunee)|1449|Povos iroqueses (futura confederação Haudenosaunee)|Povos indígenas|Iroquois
+Terras dos Habsburgo (Alberto I)|1290|Terras dos Habsburgo (Rodolfo I)|Domínio feudal|Rudolf I of Germany
+Principado da Valáquia|1309|Voivodados valáquios (Litovoi, Seneslau e outros)|Voivodados|Litovoi
