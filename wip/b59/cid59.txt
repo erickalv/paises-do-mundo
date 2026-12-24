@@ -1,7 +1,7 @@
 Paris 2.35 48.86|1325 Reino da Fra;1349 Reino da Fra
 Bordeaux -.58 44.84|1325 Guiena;1349 Guiena
 Bergerac .48 44.85|1344 Reino da Fra;1345 Guiena
-Calais 1.86 50.95|1325 Reino da Fra;1346 Reino da Fra;1347 Calais
+Calais 1.86 50.95|1325 Reino da Fra;1346 Reino da Fra;1347 Pale de Cal
 Abbeville 1.83 50.1|1325 Ponthieu;1336 Ponthieu;1337 Reino da Fra
 Évreux 1.15 49.02|1348 Reino da Fra;1349 Normandia (Car
 Dijon 5.04 47.32|1329 Ducado da Borg;1330 Borgonha, Art;1349 Borgonha, Art
@@ -38,7 +38,7 @@ Lucca 10.5 43.84|1327 Senhorio de Lucca (Cas;1328 Senhorio de Lucca (Spi;1335 Se
 Arezzo 11.88 43.46|1336 Senhorio de Are;1337 República de Flo;1343 Comuna de Are
 Nápoles 14.25 40.85|1342 Reino de Nápoles (Ro;1343 Reino de Nápoles (Jo;1347 Reino de Nápoles (dis
 Palermo 13.36 38.12|1336 Reino da Sicília (Fre;1337 Reino da Sicília (Pe;1342 Reino da Sicília (Lu
-Algeciras -5.46 36.13|1328 Reino de Gra;1329 Sultanato Mer;1343 Sultanato Mer;1344 Coroa de Cas
+Algeciras -5.46 36.13|1328 Emirado de Gra;1329 Sultanato Mer;1343 Sultanato Mer;1344 Coroa de Cas
 Zadar 15.23 44.12|1344 República de Ven;1346 República de Ven
 Mostar 17.81 43.34|1325 Reino da Sér;1326 Banato da Bós
 Skopje 21.43 42.0|1345 Reino da Sér;1346 Império Sér
@@ -72,3 +72,4 @@ Tlemcen -1.32 34.88|1336 Reino Zian;1337 Sultanato Mer;1347 Sultanato Mer;1348 R
 Túnis 10.05 36.75|1346 Reino Haf;1347 Sultanato Mer;1348 Sultanato Mer;1349 Reino Haf
 Harar 42.12 9.31|1331 Sultanato de Ifat;1332 Sultanato de Ifat (tri
 Cairo 31.24 30.04|1325 Sultanato Mam;1349 Sultanato Mam
+Płock 19.7 52.55|1325 Ducado da Mas;1349 Ducado da Mas

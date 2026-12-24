@@ -363,4 +363,5 @@ for v in E.values():
             if b>b_: q.append([max(a,b_+1),b,x])
         v['t']=q
 B=[f for f in B if not (f['e']=='c-reino-de-chipre-veneza' and f['y1']<=1488)]   # bases britânicas de hoje: seguiam o reino de Chipre
+_re_.sobras(B,E,A,1499)   # restos finos de governos de outra época (uma vez até 1499; os blocos seguintes só os próprios anos)
 pickle.dump((B,E),open('bloco.pkl','wb')); print(len(B),'formas',len(E),'entidades')

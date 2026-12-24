@@ -1,0 +1,417 @@
+reparte 1
+engole (63.38, 45.98) [('c-grao-principado-de-moscou', 'c-baixo-syr-darya-cazaques-e-caracalpaques')]
+engole (-55.19, -31.16) [('c-povos-indigenas', 'c-charruas-chanas-e-guaranis')]
+engole (-87.8, 41.71) []
+engole (68.72, 39.99) []
+engole (69.29, 40.46) [('c-grao-principado-de-moscou', 'c-canato-de-chagatai'), ('c-grao-principado-de-moscou', 'c-ulus-chagatai-emires-da-transoxiana')]
+engole (105.56, 14.71) []
+engole (105.54, 15.36) []
+engole (98.09, 33.72) [('c-imperio-yuan', 'c-kham-rei-de-beri-e-outros')]
+engole (19.23, 42.85) [('c-principe-bispado-de-montenegro', 'c-imperio-servio'), ('c-principe-bispado-de-montenegro', 'c-reino-da-servia')]
+sem forma de Estado ['Reino de Sukhothai']
+fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca de Stavelot-Malmedy', 'Abadia de São Brás', 'Acolhuacan (Texcoco)', 'Afares (Aussa e outros sultanatos)', 'Aiúbidas de Hasankeyf', 'Aldeias de Nias', 'Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império)', 'Alta Baviera (Luís V e Meinardo)', 'Arcebispado de Magdeburgo', 'Arcebispado de Riga', 'Argos e Náuplia (Enghien)', 'Arguim (Portugal)', 'Artúquidas de Mardin', 'Assentamento Oriental da Groenlândia (Noruega)', 'Badakhshan (xás locais)', 'Bahrein (Sultanato Jabrida)', 'Baixo Syr Darya (cazaques e caracalpaques)', 'Baltistão (maqpons de Skardu)', 'Baronia de Vaud (Catarina de Saboia)', 'Beilhique de Alaiye', 'Beilhique de Aydın', 'Beilhique de Candar', 'Beilhique de Canik', 'Beilhique de Caramânia', 'Beilhique de Dulkadir', 'Beilhique de Germiyan', 'Beilhique de Hamid', 'Beilhique de Menteşe', 'Beilhique de Saruhan', 'Beilhique de Teke', 'Bejas (hadendoas, beni-amer e outros)', 'Belluno e Feltre (Carlos IV)', 'Bengala ocidental (Ilyas Shah, Lakhnauti)', 'Betsimisarakas, betsileos, sacalavas e outros (independentes)', 'Bispado da Curlândia', 'Bispado de Dorpat', 'Bispado de Ösel-Wiek', 'Bispados de Metz, Toul e Verdun (Sacro Império)', 'Borgonha, Artois e Franco-Condado (Filipe de Rouvres)', 'Brest (Inglaterra)', 'Bretanha (disputada entre Blois e Montfort)', 'Cabília (independente)', 'Cafiristão', 'Canato de Shaki', 'Canatos uzbeques e Badakhshan', 'Canárias (guanches e outros povos indígenas)', 'Champa', 'Chancas', 'Charruas, chanás e guaranis', 'Chechênia e Daguestão (povos e canatos independentes)', 'Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)', 'Chefaturas xonas', 'Chefias bacongas (Mpemba, Nsundi e Mbata)', 'Chefias de Chota Nagpur (nagvanshis, cheros e outros)', 'Chefias de Mindanao', 'Chefias do Sus', 'Chefias do oeste do Punjab (siais, tiwanas e outros)', 'Chefias malaias da península', 'Chernigov e Novgorod-Severski', 'Chetumal (província maia)', 'Cidade Livre Imperial de Aachen', 'Cidade Livre Imperial de Basileia', 'Cidade Livre Imperial de Berna', 'Cidade Livre Imperial de Colônia', 'Cidade Livre Imperial de Constança', 'Cidade Livre Imperial de Estrasburgo', 'Cidade Livre Imperial de Mühlhausen', 'Cidade Livre Imperial de Nuremberg', 'Cidade Livre Imperial de Rothenburg', 'Cidade Livre Imperial de Rottweil', 'Cidade Livre Imperial de Schaffhausen', 'Cidade Livre Imperial de Ulm', 'Cidade Livre Imperial de Zurique', 'Cidade Livre de Donauwörth', 'Cidade Livre de Frankfurt', 'Cidade Livre de Landau', 'Cidade de Brunsvique', 'Cidade de Erfurt', 'Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras)', 'Colhuacan', 'Comancheria (comanches e kiowas)', 'Comuna de Arezzo', 'Comuna de Bolonha', 'Comuna de Perugia', 'Comuna de San Miniato', 'Comuna de Trieste', 'Comuna de Volterra', 'Comunidades livres de Djaro-Belokani', 'Condado Palatino de Cefalônia e Zacinto (Tocco)', 'Condado da Provença (Joana I de Nápoles)', 'Condado de Armagnac', 'Condado de Arnsberg', 'Condado de Bentheim (penhorado a Hanôver)', 'Condado de Berg', 'Condado de Cilli', 'Condado de Erbach', 'Condado de Flandres (Luís de Male)', 'Condado de Freiburg', 'Condado de Genebra', 'Condado de Hanau', 'Condado de Hohenzollern', 'Condado de Katzenelnbogen', 'Condado de Luxemburgo (Carlos IV)', 'Condado de Löwenstein-Wertheim', 'Condado de Moers (Casa de Orange)', 'Condado de Namur', 'Condado de Novellara e Bagnolo', 'Condado de Salona', 'Condado de Schwerin', 'Condado de Tecklenburg', 'Condado do Tirol (Margarida e os Wittelsbach)', 'Condados de Isenburg', 'Condados de Sayn-Wittgenstein', 'Condados de Solms', 'Confederação Aq Qoyunlu', 'Confederação Fante', 'Confederação Haudenosaunee (iroqueses)', 'Confederação Wendat (hurões)', 'Corte do Sul (Kyushu, clã Kikuchi)', 'Corte do Sul (Yoshino)', 'Curaçao, Aruba e Bonaire (Espanha)', 'Delfinado (herdeiro da França)', 'Despotado da Dobruja', 'Distrito comum russo-norueguês (Pasvik e Petchenga)', 'Ducado da Baviera (Estêvão II)', 'Ducado da Baviera-Straubing', 'Ducado da Masóvia', 'Ducado de Atenas (Companhia Catalã)', 'Ducado de Bar', 'Ducado de Brabante (João III)', 'Ducado de Cleves e condado de Mark', 'Ducado de Ferrara, Módena e Reggio (Este)', 'Ducado de Guastalla', 'Ducado de Gueldres', 'Ducado de Massa e Carrara', 'Ducado de Mirandola', 'Ducado de Naxos', 'Ducado de Oświęcim', 'Ducado de Saxe-Lauenburgo', 'Ducado de Urbino', 'Ducado de Świdnica-Jawor (Bolko II)', 'Durazzo (Anjou)', 'Dzuluinicob (província maia)', 'Eleitorado da Saxônia (ascânios)', 'Eleitorado de Colônia', 'Eleitorado de Mogúncia', 'Eleitorado de Tréveris', 'Eleitorado do Palatinado (indiviso)', 'Emirado de Adrar', 'Emirado de Erzincan', 'Emirado de Granada', 'Emirados curdos (Bitlis, Hakkari e Cizre)', 'Emirados mouros (Trarza, Brakna e Tagant)', 'Estados akyem', 'Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros)', 'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)', 'Estados rajaputes das colinas do Punjab', 'Faenza (Manfredi)', 'Famagusta (Gênova)', 'Fezzan (Awlad Muhammad)', 'Forlì e Cesena (Ordelaffi)', 'Frísia (governo do duque da Saxônia)', 'Gazária (colônias genovesas)', 'Granada (caribes)', 'Grande Chichimeca (zacatecos, guachichiles, pames e outros)', 'Grande Perm', 'Groninga e Ommelanden', 'Grão-Principado de Riazã', 'Grão-Principado de Tver', 'Guam (chamorros)', 'Hada (jurchéns)', 'Hereros', 'Hoifa (jurchéns)', 'Holanda, Zelândia e Hainaut (Wittelsbach)', 'Ilhas Andamão e Nicobar (povos indígenas)', 'Ilhas Carolinas e Palau (chefias independentes)', 'Imamato zaidita do Iêmen', 'Imola (Alidosi)', 'Império Búlgaro (João Alexandre)', 'Império Sérvio', 'Império Tepaneca (Azcapotzalco)', 'Império Yuan', 'Jarais (Reis do Fogo e da Água)', 'Jauni Qurban (Tus e Mashhad)', 'Julgado de Arborea', 'Junagadh (Chudasama)', 'Karategin e Darvaz (principados independentes)', 'Kashgar e Khotan (Mirza Abu Bakr Dughlat)', 'Kham (rei de Beri e outros)', 'Kharan e Chagai (chefes balúchis)', 'Krk (Frangipani)', 'Lenapes', 'Liga de Mayapan', 'Livônia (Ordem Teutônica)', 'Luristão (atabeis de Lur-i Kuchik)', 'Majapahit (Daha)', 'Makúria (Dongola)', 'Marca de Brandemburgo (Wittelsbach)', 'Margraviato de Brandemburgo-Ansbach (com Kulmbach)', 'Marianas do Norte (chamorros)', 'Marquesado de Jülich', 'Marquesado de Monferrato', 'Marquesado de Mântua', 'Marquesado de Saluzzo', 'Marquesado de Saluzzo (França)', 'Mogulistão (Yunus Khan)', 'Moldávia (marca da Hungria)', 'Montes Nuba (Taqali e outros)', 'Naiaques de Warangal (Musunuri)', 'Namas e orlams', 'Nação Cherokee', 'Nação Chickasaw', 'Nação Choctaw', 'Nação Creek (muscogees)', 'Neutros (attawandarons)', 'Normandia (Carlos II de Navarra)', 'Oirates (dörbetes, torgutes, khoshut e zungares)', 'Ojíbuas e odawas', 'Ordem Teutônica', 'Ossétia (sociedades das montanhas)', 'Pahang (sob o Sião)', 'Patriarcado de Aquileia', 'Pavia (Beccaria)', 'Piemonte (Saboia-Acaia)', 'Potawatomis', 'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)', 'Povos bataks', 'Povos da Guiana (caribes, aruaques e outros)', 'Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)', 'Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros)', 'Povos dayaks (interior de Bornéu)', 'Povos do Amur (daures, solons e jurchéns do leste)', 'Povos do Amur (daurs, evenques e nanais)', 'Povos do alto Nilo (dincas, nueres, chilucos e outros)', 'Povos e chefias da África Central', 'Povos e chefias da África Ocidental', 'Povos e chefias da África Oriental', 'Povos indígenas de Taiwan', 'Povos indígenas do interior da América do Norte', 'Povos sothos e tswanas', 'Povos torajas', 'Povos tswanas e coranas', 'Prebostado de Berchtesgaden', 'Prebostado de Ellwangen', 'Principado da Frísia Oriental', 'Principado da Zeta (Crnojević)', 'Principado de Anhalt', 'Principado de Briansk', 'Principado de Calenberg-Göttingen', 'Principado de Fürstenberg', 'Principado de Grubenhagen', 'Principado de Hohenlohe', 'Principado de Kiev (vassalo da Horda)', 'Principado de Leiningen', 'Principado de Lüneburg (Guilherme II)', 'Principado de Montbéliard', 'Principado de Murom', 'Principado de Neuchâtel', 'Principado de Nizhny Novgorod-Suzdal', 'Principado de Orange', 'Principado de Reuss-Gera (linha mais nova)', 'Principado de Reuss-Greiz (linha mais velha)', 'Principado de Rostov', 'Principado de Salm-Salm', 'Principado de Schwarzburg-Rudolstadt', 'Principado de Schwarzburg-Sondershausen', 'Principado de Sedan', 'Principado de Yaroslavl', 'Principado-Bispado da Basileia', 'Principado-Bispado de Augsburgo', 'Principado-Bispado de Bamberg', 'Principado-Bispado de Constança', 'Principado-Bispado de Eichstätt', 'Principado-Bispado de Espira', 'Principado-Bispado de Estrasburgo', 'Principado-Bispado de Freising', 'Principado-Bispado de Fulda', 'Principado-Bispado de Genebra', 'Principado-Bispado de Halberstadt', 'Principado-Bispado de Hildesheim', 'Principado-Bispado de Lausanne', 'Principado-Bispado de Liège', 'Principado-Bispado de Lübeck', 'Principado-Bispado de Minden', 'Principado-Bispado de Münster', 'Principado-Bispado de Osnabrück', 'Principado-Bispado de Paderborn', 'Principado-Bispado de Passau', 'Principado-Bispado de Ratisbona', 'Principado-Bispado de Utrecht', 'Principado-Bispado de Worms', 'Principado-Bispado de Würzburg', 'Principados de Oettingen', 'Principados de Sumba', 'Principados do Cáspio (Gilan e Mazandaran)', 'Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros)', 'Principados laos (Muang Sua e Muang Phuan)', 'Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)', 'Quios (Gênova)', 'Quirguizes do Ienissei (tributários do Canato Zungar)', 'Quirguizes do Pamir Oriental', 'Reino Bemba', 'Reino Chimú', 'Reino Chutiya', 'Reino Khasa Malla (Sinja)', 'Reino Malla (Yaksha Malla)', 'Reino Pedi', 'Reino Pondo (Pondolândia)', 'Reino Purépecha (Michoacán)', 'Reino Reddi de Kondavidu', 'Reino Tonga (Maputaland)', 'Reino Venda', 'Reino Zianida de Tlemcen', 'Reino da Boêmia (dinastia de Luxemburgo)', 'Reino da Noruega (Magnus VII)', 'Reino da Sicília (Luís)', 'Reino da Sunda (Pajajaran)', 'Reino da Suécia (Magnus IV)', 'Reino de Acra (gãs)', 'Reino de Akwamu', 'Reino de Allada', 'Reino de Alódia (Soba)', 'Reino de Aru', 'Reino de Baglana', 'Reino de Bastar', 'Reino de Blambangan', 'Reino de Bone', 'Reino de Cachar', 'Reino de Champaner (Chauhan)', 'Reino de Chanda (gonds)', 'Reino de Cochim', 'Reino de Coorg', 'Reino de Cusco', 'Reino de Denkyira', 'Reino de Deogarh (gonds)', 'Reino de Djenné', 'Reino de Ennarea (tributário da Etiópia)', 'Reino de Gampola', 'Reino de Garha-Mandla (gonds)', 'Reino de Garhwal', 'Reino de Guge', 'Reino de Jaffna', 'Reino de Jaintia', 'Reino de Kaffa', 'Reino de Kalahandi', 'Reino de Kamata (Khen)', 'Reino de Kumaon', 'Reino de Kutch', 'Reino de Lagos', 'Reino de Laungkyet (Arracão)', 'Reino de Lavo (Lopburi)', 'Reino de Lombok (Mataram)', 'Reino de Luwu', 'Reino de Madurai (naiaques)', 'Reino de Makwanpur (Sen)', 'Reino de Nan', 'Reino de Nápoles (Joana I)', 'Reino de Nápoles (disputado entre Joana I e Luís da Hungria)', 'Reino de Ormuz', 'Reino de Pagaruyung (Minangkabau)', 'Reino de Phetchaburi', 'Reino de Phrae', 'Reino de Pinya', 'Reino de Ratanpur (haihayas)', 'Reino de Rewa (baghelas)', 'Reino de Sagaing', 'Reino de Sambalpur', 'Reino de Singapura', 'Reino de Suphannaphum', 'Reino de Tripura', 'Reino de Uidá', 'Reino de Venad', 'Reino de Wajo', 'Reino do Grande Zimbábue', 'Reino dos Ganga Orientais (Orissa)', 'Reinos azandes', 'Reinos bugis menores (Soppeng, Sidenreng e outros)', 'Reinos bundelas (Bundelkhand)', 'Reinos de Bali (independentes)', 'Reinos de Chūzan e Nanzan (Ryukyu)', 'Reinos de Hokuzan, Chūzan e Nanzan (Ryukyu)', 'Reinos de Imerina (Ambohimanga, Antananarivo e outros)', 'Reinos de Loango, Cacongo e Ngoyo', 'Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros)', 'Reinos de Timor sob os topasses', 'Reinos do Malabar (Calicute, Cananor e outros)', 'Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Reinos e chefias do arquipélago malaio', 'Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros)', 'Reinos iorubás', 'Reinos kiratis e Sen (leste do Nepal)', 'Reinos mandares', 'Reinos ovambos', 'Reinos ovimbundos', 'Reinos sidamas, welayta e povos do Omo', 'Reinos tswanas', 'República das Três Ligas (Grisões)', 'República de Dithmarschen', 'República de Florença', 'República de Pisa', 'República de Siena', 'Schleswig e Holstein (condes de Holstein)', 'Senhorio das Ilhas (MacDonald)', 'Senhorio de Camerino', 'Senhorio de Jever', 'Senhorio de Pesaro (Malatesta)', 'Senhorio de Pádua (Carrara)', 'Senhorio de Ravena (Da Polenta)', 'Senhorio de Rimini (Malatesta)', 'Senhorio de Verona e Vicenza (Della Scala)', 'Shughnan, Rushan e Wakhan (principados do Pamir)', 'Siquim (chefias lepchas e bhutias)', 'Sistão (Mihrabânidas)', 'Sultanato Bahmânida', 'Sultanato Merínida', 'Sultanato Rassúlida do Iêmen', 'Sultanato Saadiano (Marrocos)', 'Sultanato Timúrida de Herat', 'Sultanato de Banjar', 'Sultanato de Banten', 'Sultanato de Berau', 'Sultanato de Buton', 'Sultanato de Damagaram (Zinder)', 'Sultanato de Délhi (dinastia Lodi)', 'Sultanato de Gowa', 'Sultanato de Indragiri', 'Sultanato de Jambi', 'Sultanato de Kilwa', 'Sultanato de Kutai', 'Sultanato de Madurai', 'Sultanato de Malaca', 'Sultanato de Mombaça', 'Sultanato de Palembang', 'Sultanato de Sambas', 'Sultanato dos Majeerteen', 'Sultanatos de Ternate e Tidore e seus tributários', 'Susquehannocks', 'São Tomás e São João (ilhas sem colônia)', 'Tabasco (chontais)', 'Tasquente (xaibânidas)', 'Ternate (forte português)', 'Terra de Vyatka', 'Terras dos Habsburgo (Alberto II)', 'Territórios Árticos Britânicos', 'Tihama (xarifes de Abu Arish)', 'Tlaxcala', 'Tondaimandalam (Sambuvarayas)', 'Toubou (Tibesti, Borku e Ennedi)', 'Tribos da Tripolitânia e da Cirenaica', 'Tribos do Sul-Oranês (independentes)', 'Tribos do interior argelino (independentes)', 'Tribos mouras e árabes (Hodh e Azawad)', 'Tribos saarauis', 'Tribos turcomanas', 'Trípoli (Banu Thabit)', 'Tuat, Gourara e Tidikelt (oásis independentes)', 'Turíngia e Meissen (Wettin, terras indivisas)', 'Ula (jurchéns)', 'Ulus Chagatai (emires da Transoxiana)', 'Umerkot (rajputes sodhas)', 'Vales calchaquis (diaguitas independentes)', 'Viterbo e Orvieto (Giovanni di Vico)', 'Wyandots, shawnees e odawas', 'Xhosas e tembus (independentes)', 'Xirvan (xirvanxás)', 'Yehe (jurchéns)', 'Áreas tribais pashtuns e Chitral']
+fichas que continuam depois de 1349: 692
+remenda 1325 1349 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 9.13
+remenda 1325 1349 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 27.92
+remenda 1325 1349 Canato Zungar/Oirates (dörbetes, torgute -> Mogulistão 13.52
+remenda 1325 1349 Quirguizes do norte (vale do Chu e Issyk -> Mogulistão 1.41
+remenda 1325 1349 Oirates (dörbetes, torgutes, khoshut e z -> Mogulistão 7.07
+remenda 1325 1327 Canato de Bukhara -> Canato de Chagatai 2.19
+remenda 1328 1346 Canato de Bukhara -> Canato de Chagatai 2.19
+remenda 1347 1349 Canato de Bukhara -> Ulus Chagatai (emires da Transoxiana) 2.19
+remenda 1325 1328 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 6.9
+remenda 1329 1332 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 6.9
+remenda 1333 1336 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1337 1343 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1344 1346 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1347 1347 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1348 1348 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1349 1349 Sultanato Saadiano (Marrocos) -> Sultanato Merínida 3.15
+remenda 1325 1335 Pérsia -> Xirvan (xirvanxás) 0.24
+remenda 1336 1349 Pérsia -> Xirvan (xirvanxás) 0.24
+remenda 1325 1349 Frísia (governo do duque da Saxônia) -> Frísia (comunidades livres) 0.53
+remenda 1325 1336 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1337 1339 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1340 1347 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1348 1349 Egito (eialete otomano) -> Sultanato Mameluco 0.18
+remenda 1325 1326 Sultanato de Bijapur -> Reino de Kampili 0.0
+remenda 1327 1329 Sultanato de Bijapur -> Sultanato de Délhi (dinastia Tughlaq) 0.0
+remenda 1330 1334 Sultanato de Bijapur -> Sultanato de Délhi (dinastia Tughlaq) 0.0
+remenda 1335 1335 Sultanato de Bijapur -> Sultanato de Délhi (dinastia Tughlaq) 0.0
+remenda 1336 1342 Sultanato de Bijapur -> Império de Vijayanagara 0.0
+remenda 1343 1349 Sultanato de Bijapur -> Império de Vijayanagara 0.0
+remenda 1325 1349 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.21
+remenda 1325 1329 Comunidades livres de Djaro-Belokani -> Reino da Geórgia 0.39
+remenda 1330 1349 Comunidades livres de Djaro-Belokani -> Reino da Geórgia 0.39
+remenda 1325 1349 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1325 1327 Canato de Bukhara -> Canato de Chagatai 20.86
+remenda 1328 1346 Canato de Bukhara -> Canato de Chagatai 20.86
+remenda 1347 1349 Canato de Bukhara -> Ulus Chagatai (emires da Transoxiana) 20.86
+remenda 1325 1327 Canatos uzbeques e Badakhshan -> Canato de Chagatai 11.36
+remenda 1328 1346 Canatos uzbeques e Badakhshan -> Canato de Chagatai 11.36
+remenda 1347 1349 Canatos uzbeques e Badakhshan -> Ulus Chagatai (emires da Transoxiana) 11.36
+remenda 1325 1349 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1325 1336 Condado de Flandres/Ducado da Borgonha/E -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.32
+remenda 1337 1337 Condado de Flandres/Ducado da Borgonha/E -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.32
+remenda 1345 1345 Condado de Flandres/Ducado da Borgonha/E -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.32
+remenda 1346 1348 Condado de Flandres/Ducado da Borgonha/E -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.32
+remenda 1349 1349 Condado de Flandres/Ducado da Borgonha/E -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.32
+remenda 1325 1329 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (João, o Cego) 0.09
+remenda 1330 1336 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (João, o Cego) 0.09
+remenda 1337 1337 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (João, o Cego) 0.09
+remenda 1338 1344 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (João, o Cego) 0.02
+remenda 1345 1345 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (João, o Cego) 0.09
+remenda 1346 1346 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Carlos IV) 0.09
+remenda 1347 1348 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Carlos IV) 0.09
+remenda 1349 1349 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Carlos IV) 0.09
+remenda 1325 1329 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1330 1336 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1337 1337 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1345 1345 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Gueldres 0.16
+remenda 1346 1346 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Gueldres 0.16
+remenda 1347 1348 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Gueldres 0.16
+remenda 1349 1349 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Gueldres 0.16
+remenda 1325 1329 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1330 1336 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1337 1337 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1345 1345 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1346 1346 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1347 1348 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1349 1349 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1325 1329 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1330 1336 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1337 1337 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1345 1345 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1346 1346 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1347 1348 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1349 1349 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (João III) 0.22
+remenda 1325 1325 Coroa de Aragão -> Reino de Nápoles (Roberto) 0.33
+remenda 1326 1342 Coroa de Aragão -> Reino de Nápoles (Roberto) 0.33
+remenda 1343 1343 Coroa de Aragão -> Reino de Nápoles (Joana I) 0.33
+remenda 1344 1346 Coroa de Aragão -> Reino de Nápoles (Joana I) 0.33
+remenda 1347 1349 Coroa de Aragão -> Reino de Nápoles (disputado entre Joana I e Luís da Hungria) 0.33
+remenda 1325 1325 Coroa de Aragão -> Reino de Nápoles (Roberto) 0.25
+remenda 1326 1342 Coroa de Aragão -> Reino de Nápoles (Roberto) 0.25
+remenda 1343 1343 Coroa de Aragão -> Reino de Nápoles (Joana I) 0.25
+remenda 1344 1346 Coroa de Aragão -> Reino de Nápoles (Joana I) 0.25
+remenda 1347 1349 Coroa de Aragão -> Reino de Nápoles (disputado entre Joana I e Luís da Hungria) 0.25
+remenda 1325 1342 Condado de Saboia -> Condado da Provença (Roberto) 0.29
+remenda 1343 1347 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.29
+remenda 1348 1349 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.29
+remenda 1325 1328 Estado da Ordem Teutônica -> Marca de Brandemburgo (Wittelsbach) 0.17
+remenda 1329 1331 Estado da Ordem Teutônica -> Marca de Brandemburgo (Wittelsbach) 0.17
+remenda 1332 1342 Estado da Ordem Teutônica -> Marca de Brandemburgo (Wittelsbach) 0.17
+remenda 1343 1349 Estado da Ordem Teutônica -> Marca de Brandemburgo (Wittelsbach) 0.17
+remenda 1339 1339 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1340 1340 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1341 1341 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1342 1342 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1343 1345 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1346 1346 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1347 1347 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1348 1349 República de Florença -> Senhorio de Milão (Visconti) 0.04
+remenda 1325 1330 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1331 1336 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1337 1338 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1339 1339 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1340 1340 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1341 1341 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1342 1342 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1343 1345 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1346 1346 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1347 1347 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1348 1349 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1325 1331 Reino da Dinamarca -> Reino da Noruega (Magnus VII) 1.01
+remenda 1340 1349 Reino da Dinamarca -> Reino da Noruega (Magnus VII) 1.01
+remenda 1346 1349 Reino da Suécia/Suécia -> Bispado de Dorpat 0.25
+remenda 1325 1327 Grão-Principado de Moscou -> Horda de Ouro 18.57
+remenda 1328 1339 Grão-Principado de Moscou -> Horda de Ouro 18.57
+remenda 1340 1345 Grão-Principado de Moscou -> Horda de Ouro 18.57
+remenda 1346 1348 Grão-Principado de Moscou -> Horda de Ouro 18.57
+remenda 1349 1349 Grão-Principado de Moscou -> Horda de Ouro 18.57
+remenda 1325 1327 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1328 1339 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1340 1345 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1346 1348 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1349 1349 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.09
+remenda 1326 1330 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.09
+remenda 1331 1333 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.09
+remenda 1334 1336 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.09
+remenda 1337 1339 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.09
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Império Sérvio 0.09
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Império Sérvio 0.17
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Império Sérvio 0.17
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Tessália (Gabrielopoulos) 0.16
+remenda 1326 1330 Império Otomano/Império Otomano (Mehmed  -> Tessália (Gabrielopoulos) 0.16
+remenda 1331 1332 Império Otomano/Império Otomano (Mehmed  -> Tessália (Gabrielopoulos) 0.16
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1334 1336 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1337 1339 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.16
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Império Sérvio 0.16
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.38
+remenda 1326 1330 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.38
+remenda 1331 1332 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.38
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.38
+remenda 1334 1336 Império Otomano/Império Otomano (Mehmed  -> Despotado do Épiro (Orsini) 0.38
+remenda 1337 1339 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Império Bizantino 0.38
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Império Sérvio 0.38
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1326 1330 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1331 1332 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1334 1336 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1337 1339 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Companhia Catalã) 0.18
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (João de Gravina) 0.12
+remenda 1326 1330 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (João de Gravina) 0.12
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (João de Gravina) 0.12
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1334 1336 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1337 1339 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Principado da Acaia (Roberto de Tarento) 0.12
+remenda 1325 1335 Macrã (chefes locais) -> Ilcanato 2.22
+remenda 1336 1337 Macrã (chefes locais) -> Fars (Injuídas) 2.27
+remenda 1338 1340 Macrã (chefes locais) -> Fars (Injuídas) 2.27
+remenda 1341 1342 Macrã (chefes locais) -> Fars (Injuídas) 2.27
+remenda 1343 1349 Macrã (chefes locais) -> Fars e Isfahan (Injuídas) 2.27
+remenda 1325 1346 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns e Chitral 5.0
+remenda 1347 1349 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns e Chitral 5.0
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Ilcanato 0.94
+remenda 1326 1330 Império Otomano/Império Otomano (Mehmed  -> Ilcanato 0.94
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Ilcanato 0.94
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Ilcanato 0.94
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Ilcanato 0.94
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Ilcanato 0.94
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1337 1339 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Sultanato de Eretna 0.94
+remenda 1325 1345 República de Novgorod -> Estônia (Dinamarca) 0.0
+remenda 1346 1349 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1371 1371 Despotado da Sérvia/Principado da Zeta ( -> Reino da Hungria 0.0
+remenda 1372 1372 Despotado da Sérvia/Principado da Zeta ( -> Reino da Hungria 0.0
+remenda 1373 1374 Despotado da Sérvia/Principado da Zeta ( -> Reino da Hungria 0.0
+remenda 1325 1325 Principado da Zeta (Crnojević)/Príncipe- -> Reino da Sérvia 0.27
+remenda 1326 1333 Principado da Zeta (Crnojević)/Príncipe- -> Reino da Sérvia 0.27
+remenda 1334 1342 Principado da Zeta (Crnojević)/Príncipe- -> Reino da Sérvia 0.27
+remenda 1343 1344 Principado da Zeta (Crnojević)/Príncipe- -> Reino da Sérvia 0.27
+remenda 1345 1345 Principado da Zeta (Crnojević)/Príncipe- -> Reino da Sérvia 0.27
+remenda 1346 1347 Principado da Zeta (Crnojević)/Príncipe- -> Império Sérvio 0.27
+remenda 1348 1349 Principado da Zeta (Crnojević)/Príncipe- -> Império Sérvio 0.27
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1329 1330 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1325 1329 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1330 1336 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1337 1337 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1338 1344 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1345 1345 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1346 1346 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1347 1348 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1349 1349 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.02
+remenda 1325 1329 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (João, o Cego) 0.02
+remenda 1330 1336 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (João, o Cego) 0.02
+remenda 1337 1337 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (João, o Cego) 0.02
+remenda 1338 1344 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (João, o Cego) 0.02
+remenda 1345 1345 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (João, o Cego) 0.02
+remenda 1346 1346 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (Carlos IV) 0.02
+remenda 1347 1348 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (Carlos IV) 0.02
+remenda 1349 1349 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Luxemburgo (Carlos IV) 0.02
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1329 1330 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1329 1330 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1347 1348 Guiena (Inglaterra)/Principado da Aquitâ -> Béarn (principado soberano) 0.49
+remenda 1349 1349 Guiena (Inglaterra)/Principado da Aquitâ -> Béarn (principado soberano) 0.49
+remenda 1325 1344 Guiena (Inglaterra)/Principado da Aquitâ -> Reino de Navarra 0.15
+remenda 1345 1345 Guiena (Inglaterra)/Principado da Aquitâ -> Reino de Navarra 0.15
+remenda 1346 1346 Guiena (Inglaterra)/Principado da Aquitâ -> Reino de Navarra 0.15
+remenda 1347 1348 Guiena (Inglaterra)/Principado da Aquitâ -> Reino de Navarra 0.15
+remenda 1349 1349 Guiena (Inglaterra)/Principado da Aquitâ -> Reino de Navarra 0.15
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1329 1330 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 3.85
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1329 1330 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Reino de Imereti 0.27
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> Reino de Imereti 0.27
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> Reino de Imereti 0.27
+remenda 1329 1329 Império Otomano/Império Otomano (Mehmed  -> Reino de Imereti 0.27
+remenda 1330 1330 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Reino da Geórgia 0.27
+remenda 1325 1325 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1326 1326 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1327 1328 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1329 1329 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1330 1330 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1331 1331 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1332 1332 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1333 1333 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1334 1335 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1336 1336 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1337 1338 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1339 1339 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1340 1341 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1342 1342 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1343 1343 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1344 1344 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1345 1345 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1346 1347 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1348 1349 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1325 1325 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1326 1326 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1327 1328 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1329 1329 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1330 1330 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1331 1331 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1332 1332 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1333 1333 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1334 1335 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1336 1336 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1337 1338 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1339 1339 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1340 1341 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1342 1342 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1343 1343 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1344 1344 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1345 1345 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1346 1347 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1348 1349 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1325 1327 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1328 1339 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1340 1345 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1346 1348 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1349 1349 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Horda de Ouro 0.02
+remenda 1325 1327 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1328 1339 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1340 1345 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1346 1348 Canato Cazaque -> Horda de Ouro 0.95
+remenda 1349 1349 Canato Cazaque -> Horda de Ouro 0.95

@@ -241,6 +241,14 @@ def regras(NE):
     # Bengala: o sudeste segue o resto do sultanato entre 1415 e 1435. Wikipedia: Raja Ganesha, Jalaluddin Muhammad Shah
     (box(90,20.5,93,24.5),{'Sultanato de Bengala (dinastia Ilyas Shahi)'},[(1415,1435,'@90.0,24.0')]),
     (box(91.5,20.4,93.4,23.6),{'Reino de Toungoo (Birmânia)'},[(1200,1429,'@93.1,20.0')]),
+    # restos do Estado Borgonhês antes de Filipe, o Ousado, ter as terras (1363 e 1384): Lingen dos condes de Tecklenburg; a margem do Mosela é do Luxemburgo
+    (box(7,52,8,52.8),{'Estado Borgonhês (Filipe, o Ousado)'},[(1300,1383,'Condado de Tecklenburg')]),
+    (box(5.95,47.9,6.4,48.2),{'Estado Borgonhês (Filipe, o Ousado)'},[(1300,1383,'@6.18,48.69')]),
+    (box(5.25,47,5.6,47.7),{'Estado Borgonhês (Filipe, o Ousado)'},[(1350,1383,'@5.04,47.32')]),
+    # Legnica: ducado próprio que prestou homenagem à Boêmia em 1329; nunca foi de Bolko de Świdnica. Wikipedia: Duchy of Legnica
+    (Point(16.15,51.3).buffer(.21),{'Ducado de Świdnica-Jawor (Bolko II)'},[(1329,1367,'@17.03,51.1')]),
+    # o Delfinado continuou à parte, do herdeiro Carlos, até ele virar rei em abril de 1364. Wikipedia: Dauphiné, Charles V of France
+    (provincias(('FRA','Isère'),('FRA','Hautes-Alpes')),{'Reino da França'},[(1349,1363,'Delfinado (herdeiro da França)')]),
     # Ansbach e Kulmbach com o mesmo margrave, Frederico I de Brandemburgo, de 1420 a 1440. Wikipedia: Principality of Bayreuth
     (box(8.5,48.5,12.8,50.8),{ANS,'Margraviato de Brandemburgo-Kulmbach'},[(1420,1439,ANS+' (com Kulmbach)')]),
     # sudoeste da Sibéria: a parte da Horda que sobrou com Moscou no mapa do app antes do canato de Tiumen. Wikipedia: Khanate of Sibir, Golden Horde
@@ -272,7 +280,7 @@ def regras(NE):
     (box(28.2,47.5,29.6,48.4),{'Reino da Polônia'},[(1300,1361,'Horda de Ouro')]),
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
-NASCE={'Pérsia':1501,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
+NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Timúrida de Herat':1405,'Reino de Madurai (naiaques)':1529,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
     'Império Mogol':1526,'Império Suri':1538,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
 FICHA={'Principado-Bispado de Cambrai':('Principado-Bispado do Sacro Império Romano','do bispo desde 1007, entre a França, o Hainaut e a Flandres; com bispos da casa da Borgonha desde 1439','blank','Prince-Bishopric of Cambrai','Cristianismo católico'),
 'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
@@ -347,3 +355,54 @@ def remenda(B,E,_p,cria,NE,a,b):
             f['y0']=n0
     B[:]=[f for f in B if not f['g'].is_empty and f['y0']<=f['y1']]
     return anos
+def sobras(B,E,a,b):
+    """restos finos de formas de fundo que as zonas cobrem quase por inteiro (um governo de outra época aparecia numa costura de
+    alguns quilômetros, com nome e tudo): cada resto passa ao vizinho com que divide mais fronteira. Anos a-b; muda B no lugar"""
+    import collections
+    def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),None) if e in E else None
+    def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
+    ok={}; vis={}; fim={}; conta=collections.Counter()   # vis: (forma, formas por cima) -> chão à vista
+    def lim(f):
+        k=id(f['g'])
+        if k not in ok: ok[k]=(f['g'],f['g'] if f['g'].is_valid else f['g'].buffer(0))
+        return ok[k][1]
+    tira=collections.defaultdict(set); novos={}
+    for y in range(a,b+1):
+        if y>a: atual={L[i][0] for i in L}; vis={k:v for k,v in vis.items() if k in atual}; fim={k:v for k,v in fim.items() if k in atual}   # só as contas do ano anterior servem
+        V=[f for f in B if f['y0']<=y<=f['y1'] and not f['g'].is_empty]; V.sort(key=lambda f:(f.get('z',1),-f['g'].area)); G=[lim(f) for f in V]; T=shapely.STRtree(G); L={}
+        for i,f in enumerate(V):
+            j=tuple(sorted(k for k in T.query(G[i],predicate='intersects').tolist() if k>i and V[k]['e']!=f['e'])); ch=(id(f['g']),tuple(id(V[k]['g']) for k in j))
+            if ch not in vis: vis[ch]=G[i].difference(unary_union([G[k] for k in j])) if j else G[i]
+            L[i]=(ch,j)
+        tot=collections.Counter()
+        for i,f in enumerate(V): tot[nome(f['e'],y)]+=vis[L[i][0]].area
+        for i,f in enumerate(V):
+            if f.get('z',1) or f['e'][:2]!='c-' or f['g'].area<.05: continue
+            ch,j=L[i]; r=vis[ch]; n=nome(f['e'],y)
+            if not j or r.area>.05*f['g'].area or tot[n]>r.area*1.5+1e-9: continue
+            if ch not in fim:
+                fino=r.is_empty or r.buffer(-.04).area<.1*r.area; d=[]
+                if fino:
+                    for p in pol(r):
+                        q=p.buffer(.01); m=max(j,key=lambda k:G[k].intersection(q).area)
+                        if G[m].intersects(q): d.append((V[m]['e'],q))
+                c=collections.Counter()
+                for k in j: c[V[k]['e']]+=G[i].intersection(G[k]).area   # por baixo fica quem mais a cobre: a simplificação das linhas ainda abre frestas
+                fim[ch]=[(c.most_common(1)[0][0],f['g'])]+d if fino or r.is_empty else None
+            if fim[ch] is None: continue
+            tira[id(f)].add(y); conta[n]+=1
+            for m,(e,q) in enumerate(fim[ch]): novos.setdefault((ch,m,e,f['c']),(q,set()))[1].add(y)
+    out=[]
+    for f in B:
+        Y=tira.get(id(f))
+        if not Y: out.append(f); continue
+        i=f['y0']
+        for y in sorted(Y)+[None]:
+            fim_=(y-1) if y is not None else f['y1']
+            if i<=fim_: out.append(dict(f,y0=i,y1=fim_))
+            i=(y+1) if y is not None else i
+    for (_,_,e,ck),(q,Y) in novos.items():
+        Y=sorted(Y); i=Y[0]
+        for u,v in zip(Y,Y[1:]+[None]):
+            if v!=u+1: out.append(dict(y0=i,y1=u,c=ck,z=0,e=e,g=q,f='remenda.py (costura entre formas)')); i=v
+    B[:]=out; print('sobras de fundo:',' · '.join(f'{n} {k}' for n,k in sorted(conta.items(),key=lambda t:str(t[0]))))

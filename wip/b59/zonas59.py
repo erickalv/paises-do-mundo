@@ -66,7 +66,7 @@ PLN=(tem('Reino da Polônia')+tem('Polônia'))[0]; MZD=tem('Ducado da Mas')[0]
 GVN='Galícia e Volínia (Yuri II)'; DKN='Galícia (Dmytro Dedko)'
 LES_={'hd':HOO,'kv':'Principado de Kiev (vassalo da Horda)','cg':'Chernigov e Novgorod-Severski','bk':'Principado de Briansk','p':PLN,'mz':MZD,'hg':'Rutênia (sob a coroa da Hungria)','op':'Terras de Vladislau de Opole','gv':GVN,'dk':DKN}
 cada('les',lambda y:u(y,LRD+[HOO],'LTU BLR UKR').union(u(y,POLX,'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'sm':'Principado de Smolensk','po':'Podólia (Koriatovich)','c':RUSN,**LES_},P=.02,minkm2=150)
-OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+POLX+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.93,23,55.4)),{'k':OTT,'op':'Terras de Vladislau de Opole','p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
+OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+POLX+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.4,23,55.4)),{'k':OTT,'op':'Terras de Vladislau de Opole','p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
 cada('les',lambda y:u(y,POLX+tem('Ducado da Mas'),'POL UKR').union(u(y,[GDL],'POL UKR')).intersection(box(18.0,47.7,26.3,52.4)),{'op':'Terras de Vladislau de Opole','hg':'Rutênia (sob a coroa da Hungria)','po':'Podólia (Koriatovich)','l':GDL,'mz':MZD,'p':PLN,'hd':HOO,'gv':GVN,'dk':DKN},P=.02,minkm2=150)
 SUL_=IO; OTO=[IO]; OTU=IO
 SRK='Reino da Sérvia'; EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'

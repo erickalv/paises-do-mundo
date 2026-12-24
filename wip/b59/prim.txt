@@ -1,1 +1,2 @@
 segue.py: 8 cidades acertadas em pontos59.txt
+FIM 0

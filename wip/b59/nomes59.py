@@ -51,11 +51,16 @@ ren('1325-1345','Moldávia (marca da Hungria)',HOO); rt('1325-1340','Principado 
 rt('1325-1346','Moghul',CHA); rt('1325-1346','Ulus Chagatai',CHA)
 # Estônia dinamarquesa até a venda à Ordem (agosto de 1346)
 corta('1325-1345','EST',adm('EST','Harju','Lääne-Viru','Ida-Viru'),'Estônia (Dinamarca)',T_('Ordem','Estado da Ordem','Livônia','Confed','Terra'))
+# --- o que ainda vinha com nome de 1363 em diante: restos do Estado Borgonhês (cada um volta ao dono de antes) e a Morávia, do rei até 1333, do filho Carlos até dezembro de 1349
+BF0='Estado Borgonhês (Filipe, o Ousado)'; LX0='Condado de Luxemburgo (Carlos IV)'; corta('1325-1349','DEU',box(7,52,8,52.8),'Condado de Tecklenburg',[BF0]); corta('1325-1349','DEU',box(5.9,51.1,6.5,51.8),tem('Ducado de Gueldres')[0],[BF0]); corta('1325-1349','DEU',None,LX0,[BF0])
+corta('1325-1349','FRA',box(5.2,49.2,5.6,49.7),LX0,[BF0]); corta('1325-1349','FRA',None,'Reino da França',[BF0]); MOJ='Margraviato da Morávia (Jobst)'
+ren('1325-1333',MOJ,'Reino da Boêmia (dinastia de Luxemburgo)'); ren('1334-1348',MOJ,'Margraviato da Morávia (Carlos)'); ren('1349',MOJ,'Margraviato da Morávia (João Henrique)')
 # --- Império: Silésia dos Piastas até as homenagens de 1327 a 1331; Jawor de Henrique I até 1346; Görlitz até 1329
 SWN='Ducado de Świdnica-Jawor (Bolko II)'; SIL='Ducados da Silésia (Piastas)'; ren('1325-1345',SWN,'Ducados de Świdnica e Jawor')
 SLB=box(14.4,50.2,17.95,52.3); BRE=bola(17.03,51.1,.35)
 corta('1325-1326','POL',None,SIL,[BOL]); corta('1327-1328','POL',SLB.difference(BRE),SIL,[BOL]); corta('1329-1330','POL',bola(16.1,51.66,.35),SIL,[BOL])
 corta('1325-1328','DEU POL',bola(15.0,51.12,.25),'Ducados de Świdnica e Jawor',[BOL,'Ducados da Silésia (Piastas)'])
+LEG=bola(16.15,51.3,.21); corta('1325-1328','POL',LEG,SIL,[SWN,'Ducados de Świdnica e Jawor']); corta('1329-1349','POL',LEG,BOL,[SWN,'Ducados de Świdnica e Jawor'])   # Legnica: nunca foi de Bolko; homenagem à Boêmia em 1329
 # Habsburgo: Frederico, o Belo, até janeiro de 1330, Alberto II e Otão até fevereiro de 1339; Caríntia, Carníola e Tirol de Henrique até abril de 1335; Tirol de Margarida; Lucerna até 1332
 HA2='Terras dos Habsburgo (Alberto II)'; HBN=lambda y:'Terras dos Habsburgo (Frederico, o Belo)' if y<1330 else 'Terras dos Habsburgo (Alberto II e Otão)' if y<1339 else HA2
 TIW='Condado do Tirol (Margarida e os Wittelsbach)'; HTK='Tirol, Caríntia e Carníola (Henrique)'
@@ -69,11 +74,13 @@ ren('1325-1329','Principado de Lüneburg (Guilherme II)','Principado de Lünebur
 ren('1325-1348','Turíngia e Meissen (Wettin, terras indivisas)','Turíngia e Meissen (Frederico II)')
 # --- Países Baixos: Luxemburgo de João, o Cego, até agosto de 1346; Flandres de Luís I até a mesma batalha de Crécy, com as três cidades de Artevelde no governo de 1338 a 1344
 ren('1325-1345','Condado de Luxemburgo (Carlos IV)','Condado de Luxemburgo (João, o Cego)'); FLA='Condado de Flandres (Luís de Male)'; ren('1325-1337',FLA,'Condado de Flandres (Luís I)'); ren('1338-1344',FLA,'Flandres (Gante, Bruges e Ypres)'); ren('1345',FLA,'Condado de Flandres (Luís I)')
+# --- Polônia: Płock, ducado masóvio (vassalo da Boêmia desde 1329) até a morte de Boleslau III, em 1351
+corta('1325-1349','POL',box(19.3,52.38,20.45,52.95),'Ducado da Masóvia',T_('Reino da Polônia'))
 # --- França: Borgonha, Artois e Franco-Condado; Calais até agosto de 1347; o reino de Maiorca; o Delfinado independente até julho de 1349; Avinhão vendida ao papa em junho de 1348
 FRV='Borgonha, Artois e Franco-Condado (Filipe de Rouvres)'; ATM='Artois (Mahaut)'; AJO='Artois e Franco-Condado (Joana II)'; BEU='Borgonha, Artois e Franco-Condado (Eudes IV)'
-corta('1325-1328','FRA',adm('FRA','Doubs','Jura','Haute-Saône'),'Franco-Condado (Joana II)',[FRV]); ren('1325-1328',FRV,ATM); ren('1329',FRV,AJO); ren('1330-1348',FRV,BEU); rt('1325-1346','Calais',RFE)
+corta('1325-1328','FRA',adm('FRA','Doubs','Jura','Haute-Saône'),'Franco-Condado (Joana II)',[FRV]); ren('1325-1328',FRV,ATM); ren('1329',FRV,AJO); ren('1330-1348',FRV,BEU); rt('1325-1346',('Calais','Pale de Calais'),RFE)
 ARA='Coroa de Aragão'; MAI='Reino de Maiorca'; corta('1325-1348','FRA',bola(3.88,43.61,.15),MAI,None); corta('1325-1342','ESP',NE['ESP'].intersection(box(1.0,38.5,4.6,40.3)),MAI,[ARA]); corta('1325-1343','FRA',adm('FRA','Pyrénées-Orientales'),MAI,None); corta('1325-1343','ESP',bola(1.93,42.43,.2),MAI,[ARA])
-rt('1325-1348','Delfinado','Delfinado (Humberto II)'); ren('1325-1332','Delfinado (Humberto II)','Delfinado (Guigues VIII)') if tem('Delfinado (Humb') else corta('1325-1332','FRA',None,'Delfinado (Guigues VIII)',['Delfinado (Humberto II)'])
+DLF=adm('FRA','Isère','Hautes-Alpes'); corta('1325-1332','FRA',DLF,'Delfinado (Guigues VIII)',[RFE]); corta('1333-1348','FRA',DLF,'Delfinado (Humberto II)',[RFE]); corta('1349','FRA',DLF,'Delfinado (herdeiro da França)',[RFE])
 BRI='Bretanha (disputada entre Blois e Montfort)'; ren('1325-1340',BRI,'Ducado da Bretanha (João III)')
 PRV='Condado da Provença (Roberto)'; corta('1325-1347','FRA',bola(4.81,43.95,.06),(T_('Condado da Proven') or ['Condado da Provença'])[0],T_('Avin','Avign','Estados Papais')); [corta('1325-1342','FRA ITA',None,PRV,[n]) for n in T_('Condado da Proven')]
 # --- Nápoles, Sicília, Sardenha e Córsega
@@ -81,7 +88,7 @@ NAD='Reino de Nápoles (disputado entre Joana I e Luís da Hungria)'; ren('1325-
 SIC='Reino da Sicília (Luís)'; ren('1325-1336',SIC,'Reino da Sicília (Frederico III)'); ren('1337-1341',SIC,'Reino da Sicília (Pedro II)'); corta('1325','ITA',bola(9.11,39.22,.1),'República de Pisa',[ARA]); GEN='República de Gênova'
 corta('1325-1346','FRA',adm('FRA','Haute-Corse','Corse-du-Sud'),'Córsega (senhores da ilha)',None)
 # --- Lombardia e Vêneto: os Visconti crescem de Milão com Azzone (1329-1339) e Luchino; Mastino II della Scala no auge de 1329 a 1337
-MIS='Senhorio de Milão (Visconti)'; SCA=um('Senhorio de Verona','Verona'); FER=um('Marquesado de Ferrara','Ferrara'); FLO=um('República de Florença'); VEN='República de Veneza'; EPA='Estados Papais'; MON=um('Marquesado de Monferrato','Monferrato'); GON=um('Senhorio de Mântua','Marquesado de Mântua','Mântua'); JBO='Parma, Módena e Reggio (João da Boêmia)'
+MIS='Senhorio de Milão (Visconti)'; SCA=um('Senhorio de Verona','Verona'); FER=um('Ducado de Ferrara, M'); FLO=um('República de Florença'); VEN='República de Veneza'; EPA='Estados Papais'; MON=um('Marquesado de Monferrato','Monferrato'); GON=um('Senhorio de Mântua','Marquesado de Mântua','Mântua'); JBO='Parma, Módena e Reggio (João da Boêmia)'
 def cid(q,*l):
     """uma cidade e o seu contado, ano a ano: (anos, nome)"""
     g=unary_union([bola(*p) for p in (q if isinstance(q,list) else [q])]); de=T_('Senhorio','Marquesado','Comuna','República','Estados Papais','Ducado','Pavia','Bolonha')+[MIS,SCA,FER,FLO,VEN,EPA,MON,GON]
@@ -90,6 +97,7 @@ cid((9.08,45.85,.25),('1325-1334','Senhorio de Como (Rusca)')); cid((9.5,45.31,.
 cid((8.42,45.32,.2),('1325-1333','Comuna de Vercelli')); cid((8.62,45.45,.14),('1325-1331','Senhorio de Novara (Tornielli)')); cid((10.02,45.13,.18),('1328-1333','Comuna de Cremona')); cid((9.69,45.05,.22),('1325-1335',EPA)); cid((8.2,44.9,.2),('1325-1339','Comuna de Asti')); cid((8.61,44.91,.16),('1325-1347','Comuna de Alessandria')); cid((8.86,44.89,.1),('1325-1346','Comuna de Tortona'))
 cid((10.33,44.8,.25),('1325-1330',EPA),('1331-1332',JBO),('1333-1334','Senhorio de Parma (Rossi)'),('1335-1340',SCA),('1341-1343','Senhorio de Parma (da Correggio)'),('1344-1345',FER))
 cid((10.93,44.64,.2),('1325-1326','Senhorio de Mântua (Bonacolsi)'),('1327-1330',EPA),('1331-1332',JBO),('1333-1335','Senhorio de Módena (Pio)')); cid((10.63,44.7,.2),('1325-1330',EPA),('1331-1332',JBO),('1333-1334','Senhorio de Reggio (Fogliani)'))
+ren('1325-1335',FER,'Marquesado de Ferrara')   # Módena voltou aos Este em 1336
 ren('1325-1327',GON,'Senhorio de Mântua (Bonacolsi)'); rt('1325-1330','Pavia',MIS)
 CAR='Senhorio de Pádua (Carrara)'; ren('1328-1336',CAR,SCA); corta('1325-1328','ITA',adm('ITA','Treviso'),'Senhorio de Treviso',[VEN]); corta('1329-1338','ITA',adm('ITA','Treviso'),SCA,[VEN]); rt('1325-1336','Belluno e Feltre',SCA)
 # --- Toscana e Estados Papais: Castruccio em Lucca até setembro de 1328, os della Scala de 1335 a 1341, Florença um ano e Pisa desde julho de 1342; Arezzo dos Tarlati até 1337 e de Florença até 1343; Bolonha do legado de 1327 a 1334 e dos Pepoli de 1337 a 1350
@@ -106,7 +114,7 @@ corta('1325-1328','ESP',ALG_,GRA,[CAS]); corta('1329-1343','ESP',ALG_,MER,[CAS])
 # --- Escócia: Berwick inglesa desde julho de 1333; o sul cedido por Balliol em 1334 e retomado até 1341; o sul de novo depois de Neville's Cross (outubro de 1346); Man escocesa até 1333
 ESC='Reino da Escócia'; ING=um('Reino da Inglaterra'); SULE=adm('GBR','Scottish Borders','Dumfries and Galloway','East Lothian','Midlothian','Edinburgh','West Lothian'); FRO=adm('GBR','Scottish Borders').union(bola(-3.4,55.1,.25))
 corta('1333','GBR',bola(-2.0,55.78,.12),ING,[ESC]); corta('1334-1340','GBR',SULE,'Sul da Escócia (ocupação inglesa)',[ESC]); corta('1341-1345','GBR',bola(-2.0,55.78,.12),ING,[ESC]); corta('1346-1349','GBR',FRO,'Sul da Escócia (ocupação inglesa)',[ESC])
-corta('1325-1332',' '.join(a for a in ('IMN','GBR') if a in D[1330]),NE['IMN'] if 'IMN' in NE else bola(-4.55,54.23,.35),ESC,[ING])
+corta('1325-1332',' '.join(a for a in ('IMN','GBR') if a in D[1330]),NE['IMN'] if 'IMN' in NE else bola(-4.55,54.23,.35),ESC,None)
 # --- Escandinávia: Escânia, Halland e Blekinge dinamarquesas até 1332; a Dinamarca sem rei de 1332 a 1340, nas mãos dos condes de Holstein
 SWG='Reino da Suécia (Magnus IV)'; DAN=um('Reino da Dinamarca','Dinamarca'); corta('1325-1331','SWE',adm('SWE','Skåne','Blekinge','Halland'),DAN,[SWG]); ren('1332-1339',DAN,'Dinamarca (condes Gerardo III e João III de Holstein)')
 # --- Bálcãs: a Sérvia é reino até abril de 1346; Ohrid, Prilep, Kastoria e Strumica tomadas em 1334, Vodena por volta de 1343, Serres em setembro de 1345, Épiro e Tessália em 1348; Bulgária de Miguel Shishman até julho de 1330; Plovdiv bizantina de 1323 a 1344

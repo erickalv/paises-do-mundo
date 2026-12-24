@@ -1,0 +1,56 @@
+Baixa Panônia (Kocel)|875|875|Kocel|príncipe|Kocel
+Califado Abássida|875|891|al-Mu'tamid|califa|Al-Mu'tamid
+Califado Abássida|892|899|al-Mu'tadid|califa|Al-Mu'tadid
+Império Bizantino|875|885|Basílio I|imperador|Basil I
+Império Bizantino|886|899|Leão VI, o Sábio|imperador|Leo VI the Wise
+Frância Ocidental|875|876|Carlos, o Calvo|rei e imperador|Charles the Bald
+Frância Ocidental|877|878|Luís II, o Gago|rei|Louis the Stammerer
+Frância Ocidental|879|881|Luís III e Carlomano II|reis|Louis III of France
+Frância Ocidental|882|883|Carlomano II|rei|Carloman II
+Frância Ocidental|884|886|Carlos, o Gordo|imperador|Charles the Fat
+Frância Ocidental|887|887|Carlos, o Gordo|imperador|Charles the Fat
+Frância Ocidental|888|897|Odão|rei|Odo of France
+Frância Ocidental|898|899|Carlos, o Simples|rei|Charles the Simple
+Frância Oriental|875|875|Luís, o Germânico|rei|Louis the German
+Frância Oriental|882|886|Carlos, o Gordo|imperador|Charles the Fat
+Frância Oriental|887|898|Arnulfo da Caríntia|rei|Arnulf of Carinthia
+Frância Oriental|899|899|Luís, o Menino|rei|Louis the Child
+Grande Morávia|875|893|Svatopluk I|rei|Svatopluk I of Moravia
+Grande Morávia|894|899|Mojmir II|rei|Mojmir II of Moravia
+Reino dos Pictos|875|876|Constantino I|rei|Causantín mac Cináeda
+Reino dos Pictos|877|877|Áed|rei|Áed mac Cináeda
+Reino dos Pictos|878|888|Giric|rei|Giric
+Reino dos Pictos|889|899|Donaldo II|rei|Donald II of Scotland
+Emirado de Córdoba|875|885|Maomé I|emir|Muhammad I of Córdoba
+Emirado de Córdoba|886|887|al-Mundhir|emir|Al-Mundhir of Córdoba
+Emirado de Córdoba|888|899|Abdallah|emir|Abdullah ibn Muhammad al-Umawi
+Reino das Astúrias (Afonso III)|875|899|Afonso III|rei|Alfonso III of Asturias
+Egito (Tulúnidas)|875|877|Ahmad ibn Tulun|emir|Ahmad ibn Tulun
+Egito e Síria (Tulúnidas)|878|883|Ahmad ibn Tulun|emir|Ahmad ibn Tulun
+Egito e Síria (Tulúnidas)|884|895|Khumarawayh|emir|Khumarawayh ibn Ahmad ibn Tulun
+Egito e Síria (Tulúnidas)|896|899|Harun ibn Khumarawayh|emir|Harun ibn Khumarawayh
+Emirado Aglábida|875|899|Ibrahim II|emir|Ibrahim II of Ifriqiya
+Revolta dos Zanj|875|882|Ali ibn Muhammad|chefe|Ali ibn Muhammad (Zanj leader)
+Emirado Saffárida|875|878|Ya'qub ibn al-Layth|emir|Ya'qub ibn al-Layth al-Saffar
+Emirado Saffárida|879|899|Amr ibn al-Layth|emir|Amr ibn al-Layth
+Império Samânida|875|891|Nasr I|emir|Nasr I
+Império Samânida|892|899|Ismail|emir|Ismail Samani
+Emirado Zaidita do Tabaristão|875|883|Hasan ibn Zayd|emir|Hasan ibn Zayd
+Emirado Zaidita do Tabaristão|884|899|Muhammad ibn Zayd|emir|Muhammad ibn Zayd
+Azerbaijão (sajidas)|889|899|Muhammad ibn Abi'l-Saj|governador|Muhammad ibn Abi'l-Saj
+Diyar Bakr (xaibânidas)|875|882|Isa ibn al-Shaykh|emir|Isa ibn al-Shaykh al-Shaybani
+Diyar Bakr (xaibânidas)|883|897|Ahmad ibn Isa|emir|Ahmad ibn Isa al-Shaybani
+Diyar Bakr (xaibânidas)|898|898|Muhammad ibn Ahmad|emir|Muhammad ibn Ahmad al-Shaybani
+Reino da Armênia (bagrátidas)|885|889|Achot I|rei|Ashot I of Armenia
+Reino da Armênia (bagrátidas)|890|899|Smbat I|rei|Smbat I of Armenia
+Dinastia Tang|875|880|Xizong|imperador|Emperor Xizong of Tang
+Dinastia Tang (governadores militares rivais)|881|887|Xizong|imperador|Emperor Xizong of Tang
+Dinastia Tang (governadores militares rivais)|888|899|Zhaozong|imperador|Emperor Zhaozong of Tang
+Qi (Huang Chao)|881|882|Huang Chao|imperador|Huang Chao
+Reino Gurjara-Pratihara (Kannauj)|875|884|Mihira Bhoja|rei|Mihira Bhoja
+Reino Gurjara-Pratihara (Kannauj)|885|899|Mahendrapala I|rei|Mahendrapala I
+Império Rashtrakuta|875|877|Amoghavarsha I|rei|Amoghavarsha
+Império Rashtrakuta|878|899|Krishna II|rei|Krishna II
+Reino Pallava|879|896|Aparajita|rei|Aparajitavarman
+Kiev (Askold e Dir)|875|881|Askold e Dir|chefes|Askold and Dir
+Circuito de Guiyi (Dunhuang)|890|893|Suo Xun|governador|Suo Xun

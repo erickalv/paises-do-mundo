@@ -1,0 +1,68 @@
+Paris 2.35 48.86|875 Frância Oc;899 Frância Oc
+Verdun 5.38 49.16|875 Frância Oc;879 Frância Oc;880 Saxônia, F;882 Frância Or;895 Lotaríngia (Zw
+Aachen 6.08 50.78|875 Frância Or;876 Saxônia e F;880 Saxônia, F;882 Frância Or;894 Frância Or;895 Lotaríngia (Zw;899 Lotaríngia (Zw
+Cambrai 3.24 50.18|876 Frância Oc;883 Frância Or
+Regensburg 12.1 49.02|875 Frância Or;876 Baviera (Car;879 Baviera (Car;880 Saxônia, Fran;882 Frância Or;899 Frância Or
+Zürich 8.54 47.37|875 Frância Or;876 Alemânia;881 Alemânia;882 Frância Or
+Frankfurt 8.68 50.11|875 Frância Or;876 Saxônia e F;880 Saxônia, F;882 Frância Or
+Bruges 3.22 51.21|878 Condado de Flandres (Balduíno I);879 Condado de Flandres (Balduíno II
+Dijon 5.04 47.32|879 Frância Oc;880 Ducado da Borgonha (Ric
+Clermont-Ferrand 3.08 45.78|885 Auvérnia;886 Ducado da Aq
+Poitiers .34 46.58|889 Condado de Poitiers (Ran;890 Condado de Poitiers (Ebl;892 Condado de Poitiers (Ade
+Le_Mans .2 48.0|891 Frância Oc;892 Condado do Maine
+Vannes -2.76 47.66|876 Bretanha (Pas;877 Bretanha (Jud;888 Bretanha (Ala
+Vienne 4.87 45.53|878 Frância Oc;879 Provença (Bos;887 Provença (Erm;890 Provença (Lu
+Arles 4.63 43.68|878 Frância Oc;879 Provença (Bos;890 Provença (Lu
+Lausanne 6.63 46.52|879 Frância Oc;880 Frância Or;887 Frância Or;888 Alta Borg
+Milano 9.19 45.46|876 Reino da Itália (Carlos, o Calvo;877 Reino da Itália (Carlom;879 Reino da Itália (Carlos, o Gordo;888 Reino da Itália (Ber;889 Reino da Itália (Gui;894 Reino da Itália (Lam;898 Reino da Itália (Ber
+Verona 10.99 45.44|888 Reino da Itália (Ber;889 Friuli;897 Friuli;898 Reino da Itália (Ber
+Lucca 10.5 43.84|885 Marca da Toscana (Adalberto I);886 Marca da Toscana (Adalberto II
+Benevento 14.78 41.13|877 Principado de Benevento (Ade;878 Principado de Benevento (Gua;881 Principado de Benevento (Rad;890 Principado de Benevento (Aiu;891 Império Bizantino;895 Principado de Benevento (Gui;897 Principado de Benevento (Rad
+Capua 14.21 41.11|878 Condado de Cápua (Landu;879 Condado de Cápua (Pan;882 Condado de Cápua (Land;887 Condado de Cápua (Ate
+Salerno 14.77 40.68|879 Principado de Salerno (Guaif;880 Principado de Salerno (Guaim
+Bari 16.87 41.12|875 Principado de Benevento;876 Império Bizantino
+Taranto 17.24 40.47|879 Tarento;880 Império Bizantino
+Siracusa 15.28 37.07|877 Império Bizantino;878 Emirado
+Palermo 13.36 38.12|875 Emirado;899 Emirado
+Barcelona 2.17 41.39|875 Condado de Barc;899 Condado de Barc
+Pamplona -1.64 42.82|881 Reino de Pamplona (Gar;882 Reino de Pamplona (For
+Zaragoza -.88 41.65|883 Banu Qasi;884 Emirado de C;890 Saragoça
+Málaga -4.42 36.72|875 Emirado de C;899 Emirado de C
+Bobastro -4.78 36.9|879 Emirado de C;881 Bobastro;884 Emirado de C;885 Bobastro
+Sevilla -5.98 37.39|898 Emirado de C;899 Sevilha
+Winchester -1.31 51.06|885 Wessex;886 Reino dos Anglo-Saxões (Alf;899 Reino dos Anglo-Saxões (Edu
+York -1.08 53.96|875 Nortúmbria;876 Reino de York (ex;883 Reino de York (Guth;895 Reino de York (Sie
+Nottingham -1.15 52.95|876 Mércia;877 Cinco
+Norwich 1.3 52.63|878 Ânglia Oriental (ex;879 Ânglia Oriental (Guth;890 Ânglia Oriental (Eoh
+Kiev 30.52 50.45|881 Kiev;882 Rus de Kiev
+Novgorod 31.28 58.52|878 Rus (Rur;879 Rus (Ole;882 Rus de Kiev
+Korosten 28.64 50.95|882 Drevlianos;883 Rus de Kiev
+Chernihiv 31.29 51.5|883 Severianos;884 Rus de Kiev
+Zaporizhzhia 35.14 47.84|875 Etelköz;894 Etelköz;895 Pechenegues
+Debrecen 21.63 47.53|894 Planície;895 Principado da Hungria
+Székesfehérvár 18.42 47.19|875 Baixa Pan;876 Panônia;896 Baixa Pan
+Nitra 18.09 48.31|875 Grande Mor;899 Grande Mor
+Praha 14.42 50.09|889 Ducado da Bo;890 Boêmia;895 Ducado da Bo
+Pliska 27.12 43.36|888 Bulgária (Bó;889 Bulgária (Vl;893 Império Búlgaro (Sim
+Knin 16.2 44.04|875 Ducado da Croácia (Dom;879 Ducado da Croácia (Bra;892 Ducado da Croácia (Mun
+Divriği 38.12 39.37|877 Paulicianos;878 Império Bizantino
+Diyarbakır 40.23 37.91|875 Diyar;898 Diyar;899 Califado
+Tabriz 46.3 38.08|888 Califado;889 Azerbaijão
+Cairo 31.24 30.04|877 Egito (Tul;878 Egito e S;899 Egito e S
+Damasco 36.3 33.51|877 Califado;878 Egito e S
+Basra 47.8 30.5|882 Revolta;883 Califado
+Isfahan 51.67 32.65|896 Isfahan;897 Califado
+Shiraz 52.54 29.62|886 Emirado Saf;887 Califado;889 Emirado Saf
+Nishapur 58.8 36.21|881 Emirado Saf;882 Khorasan;892 Emirado Saf
+Sari 53.06 36.57|887 Emirado Zai;888 Khorasan;891 Emirado Zai
+Balkh 66.9 36.76|875 Balkh;899 Balkh
+Bukhara 64.42 39.77|875 Império Sam;899 Império Sam
+Kanchipuram 79.7 12.84|896 Reino Pal;897 Reino Cho
+Thanjavur 79.13 10.79|875 Reino Cho;899 Reino Cho
+Xi'an 108.95 34.27|880 Dinastia Tang;881 Qi (Hu;883 Dinastia Tang
+Kaifeng 114.31 34.8|882 Dinastia Tang;883 Bianzhou
+Taiyuan 112.55 37.87|882 Dinastia Tang;883 Hedong
+Chengdu 104.07 30.67|884 Dinastia Tang;885 Sichuan (Chen;891 Sichuan (Wang
+Yangzhou 119.42 32.39|879 Dinastia Tang;880 Huainan (Gao;888 Huainan (Sun;892 Huainan (Yang
+Hangzhou 120.16 30.27|886 Dinastia Tang;887 Zhejiang
+Jeonju 127.15 35.82|891 Silla;892 Gwangju
