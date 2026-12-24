@@ -99,3 +99,5 @@ Túnis 10.17 36.81|1228 Califado Alm;1229 Reino Haf
 Sanaa 44.2 15.35|1228 Iêmen aiú;1229 Sultanato Ras;1248 Sultanato Ras;1249 Imamato
 Bamako -8.0 12.64|1234 Império Sos;1235 Império do Mali
 Lalibela 39.04 12.03|1225 Reino Zag;1249 Reino Zag
+Melnik 23.39 41.52|1227 Ródope;1230 Império Búlgaro (João
+Plovdiv 24.75 42.15|1229 Ducado de Fil;1230 Império Búlgaro (João

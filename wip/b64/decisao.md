@@ -1,0 +1,36 @@
+# 2026-12-24: bloco 1200–1224 do mapa novo
+**Contexto:** oitava parte da etapa 4. Mesmo método do bloco 1225–1249: cada ano é uma divisão completa do mundo, feita para trás a partir de 1225, com linhas do OpenHistoricalMap, da Cliopatria e do Natural Earth e zonas por cidade. Situação em 31/dez. Fontes dos textos: Wikipedia em inglês.
+
+## Europa ocidental
+- **Império Angevino** até 1203. A Normandia e o Anjou caem entre 1203 e 1204, o Poitou em 1204 e La Rochelle em 1224. Fica a **Guiena**.
+- **Toulouse e Trencavel:** Simão de Montfort em Carcassonne desde 1209 e em Toulouse em 1215 e 1216; Amaury até o começo de 1224.
+- **Gales:** Llywelyn, o Grande, ganha Powys em 1208, perde em 1210 e volta em 1216; Deheubarth até 1215. As cidades da costa mudam de mão ano a ano.
+- **Castela:** La Mancha só depois de Las Navas (1212). **Alcácer do Sal** portuguesa desde 1217. **Baleares** dos Banu Ghaniya até 1202.
+
+## Império, Itália e Báltico
+- **Holstein, Hamburgo e Lübeck** dinamarquesas de 1201 a 1224, com Alberto de Orlamünde.
+- **Creta** do genovês Enrico Pescatore de 1206 a 1210, veneziana depois. **Zara** veneziana desde 1202.
+- **Livônia** passo a passo: Riga em 1201, Koknese em 1208, Tartu em 1215, Viljandi em 1217. **Estônia** dinamarquesa desde 1219. A revolta de 1223 devolve o sul por um ano.
+
+## Europa central e oriental
+- **Polônia:** Cracóvia de Mieszko, o Velho, até 1201, de Ladislau III até 1205, de Leszek depois, com o ano de Mieszko de Ratibor (1210). **Mazóvia** de Conrado desde 1205.
+- **Galícia:** nove governos entre 1200 e 1221, pelas datas dos artigos de cada príncipe.
+- **Império Bizantino** até 1203. Em 31/dez/1204: Império Latino, Tessalônica, Niceia, Trebizonda e senhores gregos soltos na Grécia. **Tessalônica** cai para o Épiro em dezembro de 1224. **Filipópolis** muda de mão três vezes de 1204 a 1208.
+- **Sérvia** só é reino desde 1217; antes, grão-principado (`funda.txt`).
+
+## Ásia
+- **Aiúbidas:** um só sultanato com Al-Adil até 1217; depois, Egito, Damasco e a Jazira separados. Alepo, Homs e Hama sempre à parte. **Damieta** dos cruzados em 1219 e 1220.
+- **Anatólia:** Antália de Aldobrandini até 1207 e em revolta de 1212 a 1215. **Sinop** de Rum desde 1214. Saltúquidas até 1201 em Erzurum. Shah-Armens até 1206.
+- **Corásmio e ghúridas:** o Khorasan muda em 1201 e 1203, Herat em 1206, Samarcanda em 1212, Ghazni em 1215. Os mongóis tomam a Transoxiana em 1220 e o Khorasan em 1221.
+- **Kara Khitai** de Kuchlug desde 1211, mongol desde 1218. **Qocho** troca de senhor em 1209.
+- **Mongólia:** antes de 1206, uma só zona das tribos, porque não achei limite confiável entre elas.
+- **Jin:** as perdas de 1215 a 1220 seguem as cidades. O leste de **Shandong** dos Casacos Vermelhos e de Li Quan não aparece à parte: não achei linha nem artigo com as cidades de cada ano.
+- **Délhi:** ghúrida até 1205. **Lakhnauti** desde 1204. **Lahore e Multan** de Qabacha de 1210 a 1216.
+- **Champa** ocupada pelo Império Khmer de 1203 a 1219. **Kediri** até 1221. **Polonnaruwa** de Magha desde 1215.
+
+## África
+- **Ifríquia** de Yahya ibn Ghaniya de 1203 a 1205. **Gana** até 1202 e **Sosso** depois: as datas são aproximadas.
+- **Ifat** só tem esse nome desde 1275 (`funda.txt`); antes, harlas. **Grande Zimbábue** desde 1220, data aproximada.
+
+## Provas
+@PROVA@

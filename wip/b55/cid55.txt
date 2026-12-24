@@ -49,10 +49,10 @@ Samarcanda 66.97 39.65|1425 Império Tim;1447 Samarcanda (Ulu;1449 Samarcanda (U
 Baçorá 47.8 30.48|1425 Jalaíridas;1431 Jalaíridas;1432 Qara
 Délhi 77.21 28.65|1425 Sultanato de Délhi (din;1449 Sultanato de Délhi (din
 Multan 71.45 30.2|1425 Sultanato de Délhi (din;1442 Sultanato de Délhi (din;1443 Sultanato de Mul
-Cuttack 85.88 20.46|1425 Reino dos Gan;1433 Reino dos Gan;1434 Reino Gaj/Império Gaj/Gajapati
+Cuttack 85.88 20.46|1425 Reino dos Gan;1433 Reino dos Gan;1434 Reino de Orissa
 Jaffna 80.02 9.67|1425 Reino de Jaf;1448 Reino de Jaf;1449 Reino de Kot
 Hanói 105.84 21.03|1425 Jiaozhi;1426 Jiaozhi;1427 Đại
 Sukhothai 99.8 17.0|1425 Reino de Suk;1437 Reino de Suk;1438 Reino de Ayu
 Mayapan -89.46 20.63|1425 Liga de May;1440 Liga de May
 Cusco -71.97 -13.52|1425 Reino de Cus;1437 Reino de Cus;1438 Império Inc
-Pequim 116.4 39.9|1425 China;1449 China
+Pequim 116.4 39.9|1425 Dinastia Ming;1449 Dinastia Ming

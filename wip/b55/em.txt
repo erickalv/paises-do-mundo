@@ -41,7 +41,7 @@ remenda 1430 1449 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.
 remenda 1425 1449 Frísia (governo do duque da Saxônia) -> Frísia (comunidades livres) 0.53
 remenda 1425 1449 Egito (eialete otomano) -> Sultanato Mameluco 0.18
 remenda 1425 1449 Sultanato de Bijapur -> Império de Vijayanagara 0.0
-remenda 1425 1449 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.17
+remenda 1425 1449 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.21
 remenda 1425 1449 Comunidades livres de Djaro-Belokani -> Reino da Geórgia 0.39
 remenda 1425 1446 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
 remenda 1447 1449 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.86
@@ -240,7 +240,7 @@ remenda 1435 1436 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (
 remenda 1437 1437 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
 remenda 1438 1439 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
 remenda 1440 1449 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Transbaikália (buriates e evenques) 6.59
-remenda 1425 1431 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Abu'l-Khayr) 11.42
+remenda 1425 1431 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Hajji Muhammad) 11.42
 remenda 1432 1434 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Abu'l-Khayr) 11.42
 remenda 1435 1436 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Abu'l-Khayr) 11.42
 remenda 1437 1437 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen (Abu'l-Khayr) 11.42
@@ -314,6 +314,13 @@ remenda 1435 1436 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1437 1437 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1438 1439 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1440 1449 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1425 1430 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1431 1431 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1432 1434 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1435 1436 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1437 1437 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1438 1439 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1440 1449 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1425 1430 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1431 1431 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1432 1434 Grão-Principado de Moscou -> República de Novgorod 0.36
@@ -367,6 +374,72 @@ remenda 1448 1449 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem T
 remenda 1425 1449 Reino de Mutapa -> Reino Tonga (Maputaland) 1.29
 remenda 1425 1449 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
 remenda 1425 1449 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
-linha solta em mais 82 formas
-religião estendida para trás em 85 territórios
-29617 formas 3331 entidades
+remenda 1425 1427 Baixo Syr Darya (cazaques e caracalpaque -> Horda de Ouro 211.3
+remenda 1428 1431 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1432 1434 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1435 1436 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1437 1437 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1438 1439 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1440 1449 Baixo Syr Darya (cazaques e caracalpaque -> Canato Uzbeque (Abu'l-Khayr) 211.3
+remenda 1425 1427 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1428 1431 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1432 1434 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1435 1436 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1437 1437 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1438 1439 Grande Horda Nogai -> Horda de Ouro 51.4
+remenda 1425 1449 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
+remenda 1425 1427 Canato Cazaque -> Mogulistão 5.2
+remenda 1428 1431 Canato Cazaque -> Mogulistão 5.2
+remenda 1432 1434 Canato Cazaque -> Mogulistão 5.2
+remenda 1435 1436 Canato Cazaque -> Mogulistão 5.2
+remenda 1437 1437 Canato Cazaque -> Mogulistão 5.2
+remenda 1438 1439 Canato Cazaque -> Mogulistão 5.2
+remenda 1440 1449 Canato Cazaque -> Mogulistão 5.2
+remenda 1425 1436 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1437 1446 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1447 1449 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1431 1436 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 26.47
+remenda 1437 1440 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 26.47
+remenda 1441 1442 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 26.47
+remenda 1443 1446 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 26.47
+remenda 1447 1449 Sultanato de Délhi (dinastia Lodi) -> Sultanato de Délhi (dinastia Sayyid) 26.47
+remenda 1431 1436 Sultanato de Délhi (dinastia Lodi) -> Punjab (Bahlul Lodi) 43.42
+remenda 1437 1440 Sultanato de Délhi (dinastia Lodi) -> Punjab (Bahlul Lodi) 43.42
+remenda 1441 1442 Sultanato de Délhi (dinastia Lodi) -> Punjab (Bahlul Lodi) 43.42
+remenda 1443 1446 Sultanato de Délhi (dinastia Lodi) -> Punjab (Bahlul Lodi) 43.42
+remenda 1447 1449 Sultanato de Délhi (dinastia Lodi) -> Punjab (Bahlul Lodi) 41.91
+remenda 1425 1427 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1428 1431 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1432 1434 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1435 1436 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1437 1437 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1425 1427 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1428 1430 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1431 1431 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1432 1434 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1435 1436 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1437 1437 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1438 1439 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1440 1440 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1441 1449 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1425 1427 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1428 1430 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1431 1431 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1432 1434 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1435 1436 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1437 1437 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1438 1439 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1440 1440 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1441 1449 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1425 1429 Império do Mali -> Tribos mouras e árabes (Hodh e Azawad) 5.88
+remenda 1425 1435 Sultanato de Bengala (dinastia Ilyas Sha -> Sultanato de Bengala (casa de Raja Ganesha) 1.54
+remenda 1425 1428 Reino de Toungoo (Birmânia) -> Arracão (disputado entre Ava e Pegu) 1.03
+remenda 1429 1429 Reino de Toungoo (Birmânia) -> Reino de Mrauk-U (Arracão) 1.03
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 0.98
+remenda resto 1425 1449 Pérsia 0.0005
+remenda resto 1425 1449 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1425 1449 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1425 1449 Cuba (Espanha) 0.0056
+linha solta em mais 77 formas
+religião estendida para trás em 83 territórios
+29620 formas 3331 entidades

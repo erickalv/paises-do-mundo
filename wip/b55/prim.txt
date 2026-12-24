@@ -1,1 +1,2 @@
+segue.py: 3 cidades acertadas em pontos55.txt
 FIM 0

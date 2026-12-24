@@ -39,3 +39,11 @@ Primeira parte do bloco 4.2 (1400–1449), com a segunda metade da Guerra dos Ce
 - **Grande Zimbábue** pela forma do OpenHistoricalMap até 1448; o Império Mutapa só entra em 1450.
 - **Açores** sem colonos até 1438; **Arguim** desde 1445.
 - **Mexico-Tenochtitlán** tributária de Azcapotzalco até 1427. **Incas** em volta de Cusco até 1437. **Mayapan** até 1440.
+
+## Correções da leitura do mapa de 1425 (valem também nos blocos vizinhos)
+- **Baixo Volga** (Sarai, Hajji Tarkhan) e o Volga de Samara seguiam com Moscou em sobras de linha: agora seguem a horda de cada ano. **Cazã** antes de 1438 é da Horda de Ouro.
+- **Velikiye Luki** é de Novgorod até 1477 e de Moscou depois; aparecia como lituana até 1499 na versão anterior.
+- **Norte do Mali** (Araouane, Taghaza) é das tribos mouras e árabes desde que o Mali perdeu Timbuktu.
+- **Chittagong** e as colinas vizinhas seguem Bengala e Arracão, e não Toungoo.
+- **Ansbach e Kulmbach** unidos em 1420–1439, porque o burgrave Frederico tinha os dois.
+- **Nomes antes da fundação** (`funda.txt`): Ferrara é marquesado até 1451, Urbino é condado até 1443, a Frísia Oriental tem vários chefes até 1430 e Zweibrücken só existe desde 1459.

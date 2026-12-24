@@ -151,3 +151,4 @@ Império Khmer|1200|1217|Jayavarman VII|rei|Jayavarman VII
 Đại Việt (dinastia Lý)|1200|1209|Lý Cao Tông|imperador|Lý Cao Tông
 Đại Việt (dinastia Lý)|1210|1223|Lý Huệ Tông|imperador|Lý Huệ Tông
 Đại Việt (dinastia Lý)|1224|1224|Lý Chiêu Hoàng|imperatriz|Lý Chiêu Hoàng
+Prosek (Dobromir Crisos)|1200|1201|Dobromir Crisos|governante|Dobromir Chrysos

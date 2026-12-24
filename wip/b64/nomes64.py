@@ -92,6 +92,7 @@ corta('1200-1203','GRC',NE['GRC'].difference(bola(20.6,38.25,.35)),BIZ,None); co
 for t_,n_ in BUK:
     a,b=map(int,t_.split('-'))
     corta(f'{max(a,1203)}-{b}','MKD',MKD_,n_,None); corta(f'{max(a,1204)}-{b}','BGR',ROD,n_,None)
+corta('1200','BGR',bola(27.85,43.2,.28),BIZ,None); corta('1200-1201','MKD',NE['MKD'].intersection(box(21.7,41.0,23.1,41.75)),'Prosek (Dobromir Crisos)',None)   # Varna bizantina até março de 1201; Dobromir Crisos até c. 1202
 corta('1208-1214','MKD',MKD_.intersection(box(21.7,41.0,23.1,42.1)),'Prosek (Estrez)',None); corta('1216-1224','MKD',MKD_,EPT,None)
 corta('1208-1224','BGR',SLV,'Ródope (Alexis Slav)',None); corta('1204 1208-1224','BGR',FIL,'Ducado de Filipópolis (Império Latino)',None)
 corta('1204-1224','GRC',TRA,LAT_,None); corta('1204-1220','GRC',TRW,TSN,None); corta('1221-1224','GRC',TRW,EPT,None); corta('1204-1224','TUR',TRC,LAT_,None); corta('1205','TUR',EDI,'Adrianópolis (gregos aliados de Kaloyan)',None)
