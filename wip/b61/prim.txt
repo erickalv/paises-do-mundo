@@ -1,0 +1,2 @@
+segue.py: 21 cidades acertadas em pontos61.txt
+FIM 0

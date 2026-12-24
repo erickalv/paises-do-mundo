@@ -121,8 +121,8 @@ for n in T_('Pechenegues'):
     corta('875-894','UKR MDA ROU',box(20,43,37.5,52),ETK,[n]); ren('875-894',n,KHZ)
 # --- Egito e Síria: Ibn Tulun no Egito desde 868 e na Síria desde 878; Alepo e Raqqa até 899
 ABB='Califado Abássida'; TUL=um('Egito e Síria (Tulúnidas)')
-corta('875-877','SYR LBN ISR PSX PSE JOR',None,ABB,[TUL]); ren('875-877',TUL,'Egito (Tulúnidas)')
-corta('878-898','SYR LBN ISR PSX PSE JOR',box(34,29,41,37),TUL,[ABB])
+corta('875-877','SYR LBN ISR PSX JOR',None,ABB,[TUL]); ren('875-877',TUL,'Egito (Tulúnidas)')
+corta('878-898','SYR LBN ISR PSX JOR',box(34,29,41,37),TUL,[ABB])
 # --- Flandres (a parte da Bélgica e do norte da França não vem das zonas)
 rt('875-878','Condado de Flandres','Condado de Flandres (Balduíno I)'); rt('879-899','Condado de Flandres','Condado de Flandres (Balduíno II)')
 # --- Hexi: Ganzhou e Liangzhou do circuito de Guiyi até os uigures (c. 894)

@@ -109,3 +109,6 @@ Silaharas do Concão (Thane)|Reino|ramo do Concão do norte, com a sede em Thane
 Mengujekidas de Divriği|Emirado|vassalo do Sultanato de Rum|blank|Mengujekids
 Ducado da Borgonha (Hugo IV)|Ducado|vassalo do rei da França; duque Hugo IV, até outubro de 1272|blank|Hugh IV, Duke of Burgundy
 Hormuz e Macrã (chefes locais)|Chefias|dos senhores locais da costa|blank|Makran
+Condado da Holanda (Florêncio IV)|Condado|com a Zelândia, de Florêncio IV, morto em julho de 1234|blank|Floris IV, Count of Holland
+Ducado de Brabante (Henrique I)|Ducado|de Henrique I, primeiro duque de Brabante, morto em setembro de 1235|blank|Henry I, Duke of Brabant
+Ducado de Brabante (Henrique II)|Ducado|de Henrique II, morto em fevereiro de 1248|blank|Henry II, Duke of Brabant

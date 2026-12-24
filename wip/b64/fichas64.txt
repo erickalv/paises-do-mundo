@@ -178,3 +178,5 @@ Kalachuris de Tripuri|Reino|do Mahakoshal, com a capital em Tripuri, perto de Ja
 Mengujekidas de Divriği|Emirado|vassalo do Sultanato de Rum|blank|Mengujekids
 Ducado da Borgonha (Eudes III)|Ducado|vassalo do rei da França; duque Eudes III, de 1192 a julho de 1218|blank|Odo III, Duke of Burgundy
 Ducado da Borgonha (Hugo IV)|Ducado|vassalo do rei da França; duque Hugo IV, até outubro de 1272|blank|Hugh IV, Duke of Burgundy
+Condado da Holanda|Condado|do litoral dos Países Baixos, com a Zelândia, feudo do Sacro Império|blank|County of Holland
+Reino da Noruega|Reino|em guerras civis entre birkebeiners e baglers até 1240; as Órcades e a Shetland pagavam-lhe tributo|blank|Civil war era in Norway

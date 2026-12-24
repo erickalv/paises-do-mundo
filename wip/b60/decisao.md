@@ -49,4 +49,8 @@ Achadas com `leitura.py`, que lista cada governo com as cidades que ele tem, das
 - **Kolomna** de Moscou desde 1301. **Dobruja** búlgara até 1339. **Ulcinj** sérvia e dos Balšić até 1404.
 - **Costa central e sul do Peru:** o mapa de baixo ainda dizia Wari até 1437; Wari acabou por volta de 1100. Ficam os senhorios de Ichma, Chincha e outros, num nome só, por falta de limites entre eles.
 - **Cordofão** com chefias locais até 1699: os funjes só chegam no começo do século XVIII. **Sofala** de Kilwa até 1504. **Gibraltar** de Castela até 1332 e merínida até 1373.
+- **Lepanto** dos Anjou de Nápoles até cerca de 1377 e dos Spata até 1406: Veneza só a tem desde 1407. **Belluno e Feltre** dos Da Camino até 1311 e dos bispos até 1320.
+- **Valtellina e Lugano** de Como até 1334. **Pavia** comuna até 1314. **Alta Lusácia** de Brandemburgo até 1318.
+- **Béarn** aparece à parte, como viscondado dos condes de Foix, até Gastão III se dizer soberano (1347). **Pungo Andongo** só é angolana desde 1671.
+- **Nomes de governante fora do reinado**, achados com `regentes.py`, que lista cada nome com os anos em que ele aparece: Holanda e Hainaut são dos Avesnes, e não dos Wittelsbach, até 1345; Vaud não é de Catarina de Saboia antes de 1349; Brandemburgo-Ansbach chama-se burgraviato de Nuremberg até 1397; Luxemburgo é de João, o Cego, até 1345.
 - Nomes usados antes da fundação, trocados em `funda.txt`: Oió, Benim, Buganda, Bunyoro, Anziku, Acra, Kanem-Bornu, Baglana, Nan, Purépecha, Tlaxcala, confederação Haudenosaunee, apaches, navajos e outros.

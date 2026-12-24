@@ -74,6 +74,10 @@ corta('1075-1087','ITA',None,BOR_,[TA_]); corta('1088','ITA',bola(16.87,41.1,.35
 corta('1075-1076','ITA',it('Salerno').intersection(box(14.6,40.2,15.4,40.9)).difference(bola(14.6,40.63,.06)),'Principado de Salerno (Gisulfo II)',[GUI_])
 for t_,n_ in (('1075-1077','Ricardo I'),('1078-1089','Jordão I')): corta(t_,'ITA',None,'Principado de Cápua ('+n_+')',T_('Principado de Cápua'))
 corta('1075','ITA',None,'Toscana e Canossa (Beatriz e Matilde)',['Toscana e Canossa (Matilde)'])
+# --- Comunas: só contam desde os primeiros cônsules conhecidos (Pisa 1085, Asti 1095, Milão 1097, Gênova 1099; as outras depois); antes, reino da Itália do Império. Wikipedia: Medieval commune; Republic of Pisa; Republic of Genoa
+for t_,n_ in (('1075-1084',T_('República de Pisa')),('1075-1098',T_('República de Gênova','República de Génova')),('1075-1096',T_('Comuna de Milão')),('1075-1094',T_('Comuna de Asti')),
+              ('1075-1099',[n for n in T_('Comuna de','Comunas ','República de Florença','República de Siena','República de Lucca') if n not in T_('Comuna de Milão','Comuna de Asti')])):
+    if n_: corta(t_,'ITA',None,REI,n_)
 # Malta: muçulmana até 1091
 if 'MLT' in quem(SI_).split(): corta('1075-1090','MLT',None,'Malta (muçulmana)',[SI_])
 # --- Ibéria: Toledo até maio de 1085; Sevilha até setembro de 1091, Granada até setembro de 1090, Almería até 1091, Badajoz até o começo de 1094; Córdova de Toledo em 1075-1077; Múrcia dos Banu Tahir até 1078; Denia da taifa de Saragoça desde 1076; Valência de al-Qadir 1086-1092 e do Cid desde junho de 1094; Navarra até junho de 1076; Huesca em novembro de 1096
@@ -116,7 +120,7 @@ rt('1075-1091','Corásmia (Qutb',MS_); rt('1092-1096','Corásmia (Qutb',SJB); rt
 # --- Cáucaso: Tbilisi seljúcida ou de notáveis; a Baixa Cártlia georgiana até c. 1080; a Geórgia de Jorge II
 GEO_=um('Reino da Geórgia'); g_=lambda *n:adm('GEO',*n); corta('1075-1079','GEO',g_('Kvemo Kartli').intersection(box(43.4,41,44.4,41.8)),GEO_,[MS_])
 # --- Levante: Jerusalém e a Palestina de Atsiz até 1078, de Tutush e dos artúquidas até agosto de 1098, fatímida até julho de 1099; Damasco de Atsiz desde 1076; a costa fatímida desde 1089; Tiro dos Banu Abi Aqil; Antioquia bizantina de nome (Filareto), de Rum em 1084-1086, seljúcida até junho de 1098; Alepo mirdássida até 1080, uqáilida até 1085, seljúcida desde 1086; Homs de Khalaf ibn Mula'ib até 1090
-FAT=um('Califado Fatímida'); REJ=um('Reino de Jerusalém'); ANT=um('Principado de Antioquia'); DMS=um('Emirado de Damasco'); ALP=um('Alepo'); HMS=um('Homs'); AMR=um('Trípoli (Banu Ammar'); LB,SY,IL,JO=NE['LBN'],NE['SYR'],NE['ISR'],NE['JOR']; LV='ISR PSE LBN JOR SYR'
+FAT=um('Califado Fatímida'); REJ=um('Reino de Jerusalém'); ANT=um('Principado de Antioquia'); DMS=um('Emirado de Damasco'); ALP=um('Alepo'); HMS=um('Homs'); AMR=um('Trípoli (Banu Ammar'); LB,SY,IL,JO=NE['LBN'],NE['SYR'],NE['ISR'],NE['JOR']; LV='ISR PSX LBN JOR SYR'
 def le(t,g,n,o):
     for p in LV.split():
         if p in NE and any(q in quem(x).split() for q in [p] for x in (o or [])): corta(t,p,g,n,o)

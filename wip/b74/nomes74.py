@@ -114,8 +114,8 @@ NO_=um('Noruega (Haakon','Reino da Noruega'); ren('950-960',NO_,'Reino da Norueg
 # --- Síria e Egito: Sayf al-Dawla até 967, o filho até Carquia tomar Alepo (968); os ikhshídidas até julho de 969; a Síria do sul dos carmatas de 971 a 973; os fatímidas
 ALP=T_('Alepo'); DAM=T_('Damasco'); FAT=um('Califado Fatímida'); IKH='Egito (Ikhshídidas)'
 for n in ALP: corta('950-966',quem(n),None,'Alepo (Sayf al-Dawla)',[n]); corta('967',quem(n),None,"Alepo (Sa'd al-Dawla)",[n]); corta('968-974',quem(n),None,'Alepo (Carquia e Bakjur)',[n])
-SIR='SYR LBN ISR PSX JOR PSE'
-corta('950-968',' '.join(a for a in quem(FAT).split() if a in('EGY','SYR','LBN','ISR','PSX','JOR','SAU','SDN','PSE')),None,IKH,[FAT]); corta('950-968',' '.join(quem(n) for n in DAM),None,IKH,DAM)
+SIR='SYR LBN ISR PSX JOR'
+corta('950-968',' '.join(a for a in quem(FAT).split() if a in('EGY','SYR','LBN','ISR','PSX','JOR','SAU','SDN','PSX')),None,IKH,[FAT]); corta('950-968',' '.join(quem(n) for n in DAM),None,IKH,DAM)
 corta('969',SIR,None,IKH,[FAT]+DAM); corta('970',SIR,None,FAT,DAM); corta('971-973',SIR,None,'Síria (carmatas)',[FAT]+DAM); corta('974',SIR,None,FAT,DAM)
 # --- Geórgia
 for n in T_('Reino da Abecásia'): ren('950-956',n,'Reino da Abecásia (Jorge II)'); ren('957-966',n,'Reino da Abecásia (Leão III)'); ren('967-974',n,'Reino da Abecásia (Demétrio III)')

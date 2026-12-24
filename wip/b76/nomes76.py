@@ -125,7 +125,7 @@ corta('900-912','GBR',BAMB,'Bamburgo (Eadwulfo)',[EDV,IN_,'Bamburgo (Ealdred)'])
 for n in T_('Rus de Kiev'): ren('900-911',n,'Rus de Kiev (Oleg)')
 # --- Egito e Síria: os tulúnidas até janeiro de 905 (a Síria até novembro de 903; Alepo já do califa desde 899); os fatímidas em Alexandria em 914, 919 e 920 e no Faium em 920
 ABB='Califado Abássida'; TUL='Egito e Síria (Tulúnidas)'
-corta('900-904','EGY',None,TUL,[ABB]); corta('900-902','SYR LBN ISR PSX PSE JOR',box(34,29,41,35.35),TUL,[ABB])
+corta('900-904','EGY',None,TUL,[ABB]); corta('900-902','SYR LBN ISR PSX JOR',box(34,29,41,35.35),TUL,[ABB])
 corta('914 919-920','EGY',bola(30.0,31.1,.75),'Califado Fatímida',[ABB]); corta('920','EGY',bola(30.75,29.35,.4),'Califado Fatímida',[ABB])
 # --- Flandres (a parte da Bélgica e do norte da França não vem das zonas)
 rt('900-917','Condado de Flandres','Condado de Flandres (Balduíno II)'); rt('918-924','Condado de Flandres','Condado de Flandres (Arnulfo I)')

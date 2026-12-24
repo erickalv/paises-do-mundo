@@ -3,6 +3,7 @@ PO,PC,PL,PB,PN='Povos e chefias da África Ocidental','Povos e chefias da Áfric
 ZPT='Zanzibar e Pemba (reinos suaílis, tributários de Portugal)'; ZANZ=unary_union([g for n,g,_ in divide(1618)['TZA'] if n==ZPT])
 NADA=None
 # (Maurício sem colonos até 1638)
-GZI=novo('Kingdom of Great Zimbabwe',1340); MPG=novo('Kingdom of Mapungubwe',1250)
+import json as _js; from shapely.geometry import shape as _sh; _Z=_js.load(open('/home/user/zimbabue.json'))   # OpenHistoricalMap (CC0): formas de 1340 e de 1250, guardadas porque cada século só carrega os seus anos
+GZI,MPG=[_sh(_Z[n_]).buffer(.01) for n_ in ('Kingdom of Great Zimbabwe','Kingdom of Mapungubwe')]
 ren(T,'Sultanatos das Comores','Comores (chefias locais)',['COM','FRA'])   # nome do mapa do app antes de 1500
 ren(T,ZPT,'Cidades-Estado suaílis',['TZA'])   # antes dos portugueses (1503)

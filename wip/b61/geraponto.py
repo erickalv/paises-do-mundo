@@ -50,7 +50,7 @@ def tudo(reg,fac,txt):
 # França: Ponthieu inglesa só desde maio de 1279 (Leonor de Castela); a Guiena, ocupada de 1294 a 1303, tem nomes por ano em zonas61.py
 muda('cem','1275-1278 v: Abbeville')
 # Polônia partilhada: Cracóvia e Sandomierz (Boleslau V até dez/1279, Leszek, o Negro, até set/1288, Henrique IV até jun/1290, Venceslau II desde 1291); Grande Polônia de Przemysl II até fev/1296 e de Lokietek até 1299; Pomerélia de Mestwin II até dez/1294; Cujávia, Sieradz e Leczyca dos filhos de Casimiro
-muda('les',"""1275-1294 pmr, 1295-1299 gp: Gdańsk;Puck;Kartuzy;Tczew;Chojnice;Starogard;Tuchola
+muda('les',"""1275-1293 pmr, 1294-1299 gp: Gdańsk;Puck;Kartuzy;Tczew;Chojnice;Starogard;Tuchola
 1275-1299 gp: Poznań;Gniezno;Kalisz;Konin;Kościan;Leszno;Międzyrzecz;Wieluń
 1275-1290 kp, 1291-1299 kv_: Kraków;Bochnia;Wieliczka;Nowy Sącz;Tarnów;Sandomierz;Kielce;Radom;Lublin;Rzeszów;Zamość;Łuków;Siedlce;Krosno
 1275-1299 kj: Włocławek;Inowrocław;Gniewkowo;Bydgoszcz;Sieradz;Piotrków;Łęczyca;Dobrzyń;Lipno;Rypin

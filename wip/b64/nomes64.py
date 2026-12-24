@@ -70,7 +70,7 @@ ren('1200-1221',TOR,TO6); CBE=adm('FRA','Aude').union(adm('FRA','Hérault').inte
 corta('1200-1208','FRA',TRN,TRV,None); corta('1209-1217','FRA',CBE.union(TRN),MFT,None); corta('1218-1223','FRA',CBE.union(TRN),'Terras de Amaury de Montfort',None)
 corta('1212-1217','FRA',adm('FRA','Lot','Lot-et-Garonne'),MFT,[TO6,RFE]); corta('1215-1216','FRA',adm('FRA','Haute-Garonne','Tarn-et-Garonne'),MFT,[TO6,RFE]); corta('1215','FRA',adm('FRA','Gard'),MFT,[TO6,RFE])
 seq('Ducado da Bretanha',('1200-1202','Ducado da Bretanha (Artur I)'),('1203-1212','Ducado da Bretanha (Alice e Guido de Thouars)'),('1213-1224','Ducado da Bretanha (Pedro Mauclerc)'))
-seq('Condado da Provença',('1200-1208','Condado da Provença (Afonso II)')); seq('Condado de Flandres',('1200-1205','Condado de Flandres (Balduíno IX)')); seq('Franco-Condado',('1200-1204','Franco-Condado (Joana I)'),('1205-1207','Franco-Condado (Beatriz II)'))
+seq('Condado da Holanda',('1200-1221','Condado da Holanda')); seq('Reino da Noruega',('1200-1216','Reino da Noruega')); seq('Condado da Provença',('1200-1208','Condado da Provença (Afonso II)')); seq('Condado de Flandres',('1200-1205','Condado de Flandres (Balduíno IX)')); seq('Franco-Condado',('1200-1204','Franco-Condado (Joana I)'),('1205-1207','Franco-Condado (Beatriz II)'))
 # --- Império: Holstein, Hamburgo e Lübeck de Alberto de Orlamünde sob a Dinamarca, de 1201 até 1225-1227; Meissen; Tirol
 HLS=adm('DEU','Schleswig-Holstein').intersection(Polygon([(8.4,53.3),(11.4,53.3),(11.4,54.6),(10.15,54.45),(9.7,54.33),(9.05,54.35),(8.7,54.33),(8.4,54.2)])).union(adm('DEU','Hamburg'))
 corta('1201-1224','DEU',HLS,'Holstein (Alberto de Orlamünde, vassalo da Dinamarca)',None); seq('Marca de Meissen',('1200-1220','Marca de Meissen (Dietrich)')); seq('Tirol',('1200-1201','Condado do Tirol'))
@@ -104,7 +104,7 @@ corta('1204-1206','GRC',NE['GRC'].intersection(box(24.2,36.3,26.1,38.05)),'Cícl
 for q in T_('Ragusa','República de Ragusa'): print('Ragusa em 1225:',q)
 # --- Levante: o sultão al-Adil até agosto de 1218; Alepo, Hama e Homs autônomas; Jafa e Sídon muçulmanas até 1204; Damieta dos cruzados de novembro de 1219 a setembro de 1221
 AAD='Sultanato Aiúbida (Al-Adil)'; REJ=um('Reino de Jerusalém'); [ren('1200-1217',n,AAD) for n in T_('Sultanato Aiúbida do Egito','Aiúbidas de Damasco','Aiúbidas da Jazira')]
-corta('1200-1203','ISR LBN PSE',bola(34.78,32.0,.17).union(bola(35.4,33.55,.15)),AAD,[REJ]); corta('1219-1220','EGY',bola(31.81,31.42,.15),'Damieta (Quinta Cruzada)',None)
+corta('1200-1203','ISR LBN PSX',bola(34.78,32.0,.17).union(bola(35.4,33.55,.15)),AAD,[REJ]); corta('1219-1220','EGY',bola(31.81,31.42,.15),'Damieta (Quinta Cruzada)',None)
 # --- Java: Kediri até a batalha de Ganter (1222)
 [ren('1200-1221',n,'Reino de Kediri') for n in T_('Reino de Singhasari')]
 # --- Gana antiga: Koumbi Saleh até Sumanguru tomá-la (por volta de 1203)

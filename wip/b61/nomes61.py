@@ -57,9 +57,14 @@ BRW=um('Marca de Brandemb'); TUR=T_('Turíngia e Meissen','Meissen'); [ren('1275
 BBX=T_('Baixa Baviera'); ABX=T_('Alta Baviera'); [ren('1275-1289',n,'Baixa Baviera (Henrique XIII)') for n in BBX]; [ren('1290-1299',n,'Baixa Baviera (Otão III e irmãos)') for n in BBX]; [ren('1275-1293',n,'Alta Baviera (Luís II)') for n in ABX]
 # --- Países Baixos: Holanda de Florêncio V até junho de 1296, João I até novembro de 1299, com Hainaut depois; Limburgo de Gueldres até Worringen (1288); Flandres de Guido, ocupada em parte pela França desde 1297
 FLA=T_('Condado de Flandres','Flandres'); [ren('1275-1277',n,'Condado de Flandres (Margarida)') for n in FLA]; [ren('1278-1299',n,'Condado de Flandres (Guido de Dampierre)') for n in FLA]; rt('1275-1280','Condado de Luxemburgo','Condado de Luxemburgo (Henrique V)'); rt('1281-1287','Condado de Luxemburgo','Condado de Luxemburgo (Henrique VI)'); rt('1288-1299','Condado de Luxemburgo','Condado de Luxemburgo (Henrique VII)')
+HZW=[n for n in T_('Holanda, Zelândia','Condado da Holanda')]; corta('1275-1298','BEL FRA',None,'Condado de Hainaut (Avesnes)',HZW); [ren('1275-1295',n,'Condado da Holanda (Florêncio V)') for n in HZW]; [ren('1296-1298',n,'Condado da Holanda (João I)') for n in HZW]
+BRB=T_('Ducado de Brabante'); [ren('1275-1293',n,'Ducado de Brabante (João I)') for n in BRB]; [ren('1294-1299',n,'Ducado de Brabante (João II)') for n in BRB]
+# --- Noruega de Magnus VI até maio de 1280 e de Érico II até julho de 1299; Provença com o rei de Nápoles: Carlos I até janeiro de 1285, Carlos II depois
+NOH=T_('Reino da Noruega'); [ren('1275-1279',n,'Reino da Noruega (Magnus VI)') for n in NOH]; [ren('1280-1298',n,'Reino da Noruega (Érico II)') for n in NOH]; [ren('1299',n,'Reino da Noruega (Haakon V)') for n in NOH]
+PRV=T_('Condado da Provença'); [ren('1275-1284',n,'Condado da Provença (Carlos I de Anjou)') for n in PRV]; [ren('1285-1299',n,'Condado da Provença (Carlos II)') for n in PRV]
 # --- França: Lyon do arcebispo; Franco-Condado de Otão IV até março de 1295; Navarra com o rei da França desde agosto de 1284; Guiena inglesa até março de 1294, ocupada até 1303
 rt('1275-1278','Franco-Condado','Franco-Condado (Adelaide)'); rt('1279-1294','Franco-Condado','Franco-Condado (Otão IV)'); GUI=T_('Guiena'); [ren('1275-1293',n,'Guiena (Inglaterra)') for n in GUI]; [ren('1294-1299',n,'Guiena (ocupação francesa)') for n in GUI]
-AGE=adm('FRA','Lot-et-Garonne'); corta('1275-1278','FRA',AGE,RFE,['Guiena (Inglaterra)']); rt('1275-1285','Ducado da Bretanha','Ducado da Bretanha (João I)'); rt('1286-1299','Ducado da Bretanha','Ducado da Bretanha (João II)'); rt('1275-1299','Delfinado','Delfinado (João I e Humberto I)')
+AGE=adm('FRA','Lot-et-Garonne'); corta('1275-1278','FRA',AGE,RFE,['Guiena (Inglaterra)']); corta('1279-1293','FRA',AGE,'Guiena (Inglaterra)',[RFE]); rt('1275-1285','Ducado da Bretanha','Ducado da Bretanha (João I)'); rt('1286-1299','Ducado da Bretanha','Ducado da Bretanha (João II)'); rt('1275-1299','Delfinado','Delfinado (João I e Humberto I)')
 # --- Nápoles e Sicília: um só reino de Carlos I até março de 1282; Sicília aragonesa desde setembro de 1282; Reggio e parte da Calábria nas mãos dos sicilianos
 NAP=T_('Reino de Nápoles'); SIC=T_('Reino da Sicília'); [ren('1275-1281',n,'Reino da Sicília (Carlos I de Anjou)') for n in NAP+SIC]; [ren('1282-1284',n,'Reino de Nápoles (Carlos I de Anjou)') for n in NAP]; [ren('1285-1299',n,'Reino de Nápoles (Carlos II)') for n in NAP]
 [ren('1282-1295',n,'Reino da Sicília (Pedro III e Jaime de Aragão)') for n in SIC]; [ren('1296-1299',n,'Reino da Sicília (Frederico III)') for n in SIC]
@@ -82,15 +87,17 @@ BIZ='Império Bizantino'; TES=T_('Tessália'); [ren('1275-1288',n,'Tessália (Jo
 SRK='Reino da Sérvia'; corta('1275-1281','MKD KOS SRB',NE['MKD'],BIZ,[SRK])
 # --- Levante: condado de Trípoli até abril de 1289; Latakia do principado de Antioquia até abril de 1287; reino de Jerusalém no litoral até maio-agosto de 1291
 MAM='Sultanato Mameluco'; corta('1275-1288','LBN SYR',novo('County of Tripoli',1280) if any(r['n']=='County of Tripoli' for r in OH.values()) else cl('County of Tripoli',1280),'Condado de Trípoli',[MAM]); corta('1275-1286','SYR',bola(35.79,35.52,.13),'Latakia (Principado de Antioquia)',[MAM])
-LITJ=unary_union([bola(x,y,r) for x,y,r in ((35.07,32.92,.13),(35.2,33.27,.12),(35.37,33.56,.1),(35.5,33.88,.1),(34.94,32.7,.07),(35.0,32.81,.08))]); corta('1275-1290','ISR LBN PSE',LITJ,'Reino de Jerusalém (Acre)',[MAM])
+LITJ=unary_union([bola(x,y,r) for x,y,r in ((35.07,32.92,.13),(35.2,33.27,.12),(35.37,33.56,.1),(35.5,33.88,.1),(34.94,32.7,.07),(35.0,32.81,.08))]); corta('1275-1290','ISR LBN PSX',LITJ,'Reino de Jerusalém (Acre)',[MAM])
 # --- Ásia Oriental: a corte Song até fevereiro de 1276 e a resistência no sul até março de 1279; Jeju mongol de 1273 a 1294
 YUA=um('Dinastia Yuan','Império Yuan'); SNG='Dinastia Song (sul)'; SUL_=cl('Southern Song',1275) if any(r[0]=='Southern Song' for r in CL) else cl('Song Dynasty',1275)
 corta('1275','CHN',SUL_.intersection(NE['CHN']),SNG,[YUA]); corta('1276-1277','CHN',adm('CHN','Guangdong','Fujian','Guangxi'),SNG,[YUA]); corta('1278','CHN',adm('CHN','Guangdong'),SNG,[YUA]); corta('1275-1293','KOR',bola(126.55,33.38,.6),YUA,None)
 # --- Índia e sudeste da Ásia: reinos por cidades em zonas61.py; Hariphunchai até 1291; Lan Na chamada Ngoenyang até 1291; Singhasari até maio de 1292, Kediri de Jayakatwang até 1293
 MJP=T_('Majapahit','Império Majapahit'); [ren('1275-1291',n,'Reino de Singhasari') for n in MJP]; [ren('1292',n,'Reino de Kediri (Jayakatwang)') for n in MJP]
 LNA=um('Reino de Lan Na'); ren('1275-1291',LNA,'Reino de Ngoenyang (Mangrai)'); corta('1275-1291','THA',adm('THA','Lamphun','Lampang').union(bola(98.99,18.79,.35)),'Hariphunchai',['Reino de Ngoenyang (Mangrai)'])
+# --- Bugia e Constantina só se separam de Túnis em 1285. Wikipedia: Hafsid dynasty
+[ren('1275-1284',n,HAF_) for HAF_ in (T_('Reino Haféssida')or[None])[:1] if HAF_ for n in T_('Haféssidas de Bugia')]
 # --- Moscou de Daniel e dos filhos: principado pequeno dentro das terras do grão-príncipe de Vladimir até 1327 (funda.txt dá o nome Vladimir ao grão-principado). Wikipedia: Principality of Moscow, Daniel of Moscow, Yury of Moscow
-corta('1283-1299','RUS',bola(37.6,55.75,.6),'Principado de Moscou',[GPM])
+corta('1275-1282','RUS',None,GPM,['Principado de Moscou'])
 # --- Vale do Pó e Romanha: Módena dos Este desde 1288 e Reggio desde 1290; Piacenza de Alberto Scotti desde 1290; Cremona dos Cavalcabò desde 1276; a Romanha só é do papa desde 1278, com Rodolfo I; Malatesta em Rimini desde 1295, Ordelaffi em Forlì desde 1296, Maghinardo Pagani em Faenza e Imola desde c. 1291. Wikipedia: Modena, Reggio Emilia, Piacenza, Cremona, Romagna
 corta('1275-1287','ITA',adm('ITA','Modena'),'Comuna de Módena',['Marquesado de Ferrara']); corta('1275-1289','ITA',adm('ITA','Reggio Emilia'),'Comuna de Reggio',['Marquesado de Ferrara'])
 corta('1275-1289','ITA',None,'Comuna de Piacenza',['Senhorio de Piacenza (Scotti)']); corta('1275','ITA',None,'Comuna de Cremona',['Senhorio de Cremona (Cavalcabò)'])

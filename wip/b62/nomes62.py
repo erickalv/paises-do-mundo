@@ -68,9 +68,12 @@ AEO=um('Áustria, Estíria'); STY=adm('AUT','Steiermark'); CAR=adm('AUT','Kärnt
 ren('1250',AEO,'Ducado da Áustria (disputado)'); corta('1251-1268','AUT SVN',NE['AUT'],'Áustria (Otacar II)',[AEO]); corta('1250','AUT SVN',CAR,'Caríntia e Carníola (Spanheim)',['Ducado da Áustria (disputado)']); corta('1251-1268','AUT SVN',CAR,'Caríntia e Carníola (Spanheim)',[AEO,'Áustria (Otacar II)'])
 corta('1254-1259','AUT',STY,'Estíria (sob a coroa da Hungria)',['Áustria (Otacar II)']); corta('1260-1268','AUT',STY.union(NE['AUT'].difference(CAR)),'Áustria e Estíria (Otacar II)',['Áustria (Otacar II)'])
 seq('Tirol',('1250-1252','Tirol (Alberto III)'),('1253-1257','Tirol (Meinhard I)'))
+# --- Países Baixos: Guilherme II da Holanda até janeiro de 1256; Brabante de Henrique III até fevereiro de 1261 e de Henrique IV até 1267. Noruega de Haakon IV até dezembro de 1263
+seq('Condado da Holanda',('1250-1255','Condado da Holanda (Guilherme II)')); seq('Ducado de Brabante',('1250-1260','Ducado de Brabante (Henrique III)'),('1261-1266','Ducado de Brabante (Henrique IV)'))
+seq('Reino da Noruega',('1250-1262','Reino da Noruega (Haakon IV)'))
 # --- Itália: Sicília de Conrado (maio de 1254), de Conradino sob Manfredo até agosto de 1258, de Manfredo até fevereiro de 1266
 seq('Reino da Sicília',('1250-1253','Reino da Sicília (Conrado)'),('1254-1257','Reino da Sicília (Conradino, sob a regência de Manfredo)'),('1258-1265','Reino da Sicília (Manfredo)'))
-seq('Senhorio de Milão',('1250-1258','Comuna de Milão'))
+seq('Senhorio de Milão',('1250-1258','Comuna de Milão')); seq('Senhorio de Mântua',('1250-1271','Comuna de Mântua')); seq('Senhorio de Novara',('1250-1259','Comuna de Novara'))
 VCZ=adm('ITA','Verona','Vicenza'); BLF=adm('ITA','Belluno'); PDV=adm('ITA','Padova'); EZZ='Senhorio de Ezzelino III da Romano'
 corta('1250-1258','ITA',VCZ.union(BLF),EZZ,None); corta('1250-1255','ITA',PDV,EZZ,None); corta('1256-1274','ITA',PDV,'Comuna de Pádua',[EZZ]+T_('Comuna de Pádua')); corta('1259-1261','ITA',adm('ITA','Verona'),'Comuna de Verona',None); corta('1259-1274','ITA',adm('ITA','Vicenza'),'Comuna de Vicenza',None); corta('1250-1259','ITA',adm('ITA','Treviso'),'Treviso (Alberico da Romano)',None); corta('1260-1274','ITA',adm('ITA','Treviso'),'Comuna de Treviso',None)
 corta('1250-1257','ITA',adm('ITA','Cagliari','Carbonia-Iglesias'),'Juizado de Cagliari',None)
@@ -96,12 +99,12 @@ seq('Grão-Ducado da Lituânia',('1253-1262','Reino da Lituânia (Mindaugas)'))
 rt('1250-1258','Reino de Imereti',um('Reino da Geórgia'))
 # --- Levante: aiúbidas da Síria até a invasão mongol (janeiro-março de 1260), Kerak até 1263, Homs até 1263; os francos no litoral; nizaris até 1273
 AYB='Aiúbidas de Damasco e Alepo (An-Nasir Yusuf)'; REJ='Reino de Jerusalém (Acre)'; TRIP='Condado de Trípoli'; ANT='Principado de Antioquia'
-corta('1250-1259','SYR JOR LBN PSE ISR IRQ',None,AYB,[MAM]); KER=NE['JOR'].intersection(box(34.9,29.1,37.2,31.9)); corta('1250-1262','JOR',KER,'Emirado de Kerak (Al-Mughith Umar)',None)
+corta('1250-1259','SYR JOR LBN PSX ISR IRQ',None,AYB,[MAM]); KER=NE['JOR'].intersection(box(34.9,29.1,37.2,31.9)); corta('1250-1262','JOR',KER,'Emirado de Kerak (Al-Mughith Umar)',None)
 corta('1260-1262','SYR',bola(36.72,34.73,.28),'Homs (Al-Ashraf Musa)',None); corta('1250-1259','SYR',bola(36.75,35.13,.22),'Hama (aiúbidas)',None); corta('1260-1274','SYR',bola(36.75,35.13,.22),'Hama (aiúbidas, sob os mamelucos)',[MAM])
-corta('1253-1255','PSE ISR',NE['PSE'].union(NE['ISR'].intersection(box(34.2,31.2,35.0,32.0))).difference(bola(34.76,32.05,.12)),MAM,[AYB])
+corta('1253-1255','PSX ISR',NE['PSX'].union(NE['ISR'].intersection(box(34.2,31.2,35.0,32.0))).difference(bola(34.76,32.05,.12)),MAM,[AYB])
 corta('1250-1267','SYR',bola(35.79,35.52,.13).union(bola(36.1,36.0,.25)),ANT,None); corta('1268-1274','SYR',bola(35.79,35.52,.13),'Latakia (Principado de Antioquia)',None)
 corta('1250-1270','SYR LBN',bola(36.29,34.76,.12),TRIP,None); corta('1250-1272','SYR',bola(36.3,35.1,.17),'Nizaris da Síria (Masyaf)',None)
-def fr(t,*q): corta(t,'ISR LBN PSE',unary_union([bola(x,y,r) for x,y,r in q]),REJ,None)
+def fr(t,*q): corta(t,'ISR LBN PSX',unary_union([bola(x,y,r) for x,y,r in q]),REJ,None)
 fr('1250-1274',(35.07,32.92,.13),(35.2,33.27,.12),(35.37,33.56,.1),(35.5,33.88,.1),(34.94,32.7,.07),(35.0,32.81,.08)); fr('1250-1264',(34.89,32.5,.08),(34.81,32.2,.08)); fr('1250-1265',(35.5,32.97,.12)); fr('1250-1267',(34.76,32.05,.1),(35.53,33.32,.08)); fr('1250-1270',(35.23,33.04,.07))
 # --- Ásia do sul e sudeste: Ngoenyang antes de Mangrai (1259-1261)
 seq('Reino de Ngoenyang',('1250-1258','Reino de Ngoenyang'))

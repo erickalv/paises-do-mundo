@@ -103,7 +103,7 @@ for n in T_('Rus de Kiev'): ren('925-944',n,'Rus de Kiev (Igor)')
 ABB='Califado Abássida'; IKH=um('Egito (Ikhsh'); RAQ="Síria (Ibn Ra'iq)"
 ren('925-934',IKH,ABB)
 for n in T_('Alepo'): ren('925-934',n,ABB); ren('935-938 942-943',n,IKH); ren('939-941',n,RAQ)
-corta('939-941','SYR LBN ISR PSX PSE JOR',box(34,32.15,43,38),RAQ,[IKH])
+corta('939-941','SYR LBN ISR PSX JOR',box(34,32.15,43,38),RAQ,[IKH])
 for n in T_('Iraque (búyida'): ren('925-944',n,ABB)
 for n in T_('Mosul'): ren('925-934',n,ABB)
 # --- Vietnã: o clã Khúc até 930, os Han do Sul por um ano, Dương Đình Nghệ até 937, Kiều Công Tiễn até 938, Ngô Quyền até 944, Dương Tam Kha

@@ -114,3 +114,11 @@ Jicarilla|1399|Povos das planícies do sul (Jicarilla)|Povos indígenas|Apache
 Chiricahua|1399|Povos do Sudoeste (cultura Mogollon)|Povos indígenas|Mogollon culture; Apache
 Navajos|1399|Povos do planalto do Colorado|Povos indígenas|Ancestral Puebloans; Navajo
 Argos e Náuplia (Enghien)|1355|Argos e Náuplia (De la Roche e Brienne)|Senhorio|Lordship of Argos and Nauplia
+Reino da Noruega (Magnus VII)|1318|Reino da Noruega (Haakon V)|Reino|Haakon V of Norway
+Ducado de Brabante (João III)|1311|Ducado de Brabante (João II)|Ducado|John II, Duke of Brabant
+Holanda, Zelândia e Hainaut (Wittelsbach)|1345|Holanda, Zelândia e Hainaut (Avesnes)|Condado|House of Avesnes; William III, Count of Hainaut
+Baronia de Vaud (Catarina de Saboia)|1348|Baronia de Vaud (Luís I e Luís II de Saboia)|Senhorio|Barony of Vaud
+Condado da Provença (Roberto)|1308|Condado da Provença (Carlos II)|Condado|Charles II of Naples
+Condado de Luxemburgo (Carlos IV)|1345|Condado de Luxemburgo (João, o Cego)|Condado|John of Bohemia
+Margraviato de Brandemburgo-Ansbach|1397|Burgraviato de Nuremberg (Hohenzollern)|Burgraviato|Burgraviate of Nuremberg
+Frísia Oriental (tom Brok e outros chefes)|1349|Frísia Oriental (comunidades livres)|Comunidades|East Frisia

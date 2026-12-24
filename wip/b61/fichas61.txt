@@ -119,3 +119,13 @@ Hormuz e Macrã (chefes locais)|Chefias|dos senhores locais da costa|blank|Makra
 Comuna de Piacenza|Comuna|cidade-Estado, ora com Pallavicino, ora com Carlos de Anjou, até Alberto Scotti tomar o poder em 1290|blank|Piacenza
 Comuna de Cremona|Comuna|cidade-Estado do norte da Itália; dos Cavalcabò desde 1276|blank|Cremona
 Comunas da Romanha|Comunas|Forlì, Faenza, Imola, Cesena e Rimini, do reino imperial da Itália até Rodolfo I ceder a região ao papa em 1278|blank|Romagna
+Condado de Hainaut (Avesnes)|Condado|de Margarida e, desde 1280, de João I de Avesnes, conde também da Holanda desde novembro de 1299|blank|County of Hainaut
+Condado da Holanda (Florêncio V)|Condado|com a Zelândia, de Florêncio V, morto em junho de 1296|blank|Floris V, Count of Holland
+Condado da Holanda (João I)|Condado|com a Zelândia, de João I, morto em novembro de 1299|blank|John I, Count of Holland
+Ducado de Brabante (João I)|Ducado|de João I, vencedor de Worringen (1288), morto em maio de 1294|blank|John I, Duke of Brabant
+Ducado de Brabante (João II)|Ducado|de João II, até 1312|blank|John II, Duke of Brabant
+Reino da Noruega (Magnus VI)|Reino|de Magnus VI, o Legislador, com a Islândia, as Órcades e a Shetland|blank|Magnus VI of Norway
+Reino da Noruega (Érico II)|Reino|de Érico II, com a Islândia, as Órcades e a Shetland|blank|Eric II of Norway
+Reino da Noruega (Haakon V)|Reino|de Haakon V, com a Islândia, as Órcades e a Shetland|blank|Haakon V of Norway
+Condado da Provença (Carlos I de Anjou)|Condado do Sacro Império Romano|do rei Carlos I da Sicília e de Nápoles, morto em janeiro de 1285|blank|Charles I of Anjou
+Condado da Provença (Carlos II)|Condado do Sacro Império Romano|do rei Carlos II de Nápoles|blank|Charles II of Naples

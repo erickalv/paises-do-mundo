@@ -62,6 +62,7 @@ TOA='Condado de Toulouse (Afonso de Poitiers)'; TOR='Condado de Toulouse (Raimun
 corta('1225','FRA',adm('FRA','Gard'),TOR,[RFE]); corta('1225','FRA',adm('FRA','Aude').union(adm('FRA','Hérault').intersection(box(2.5,43,3.4,44))),'Carcassonne e Béziers (Trencavel)',[RFE])
 seq('Ducado da Bretanha',('1225-1236','Ducado da Bretanha (Pedro Mauclerc)'),('1237-1249','Ducado da Bretanha (João I)')); seq('Condado da Provença',('1225-1244','Condado da Provença (Raimundo Berengário IV)'))
 seq('Condado de Flandres',('1225-1243','Condado de Flandres (Joana)'),('1244-1249','Condado de Flandres (Margarida)')); seq('Franco-Condado',('1225-1233','Franco-Condado (Otão II da Merânia)'),('1234-1247','Franco-Condado (Otão III da Merânia)'))
+seq('Condado da Holanda',('1225-1233','Condado da Holanda (Florêncio IV)')); seq('Ducado de Brabante',('1225-1234','Ducado de Brabante (Henrique I)'),('1235-1247','Ducado de Brabante (Henrique II)'))
 seq('Condado de Luxemburgo',('1225-1246','Condado de Luxemburgo (Ermesinda)'))
 # --- Império: Baviera, Boêmia, Áustria dos Babenberg até junho de 1246, Turíngia dos ludovíngios até fevereiro de 1247
 seq('Ducado da Baviera',('1225-1230','Ducado da Baviera (Luís I)')); seq('Reino da Boêmia',('1225-1229','Reino da Boêmia (Otacar I)'))
@@ -112,9 +113,9 @@ JAZ=NE['SYR'].intersection(box(38.6,34.9,42.5,37.4)); NOR=NE['SYR'].intersection
 corta('1225-1228','SYR',JAZ,ASH,[AYB]); corta('1229-1239','SYR',JAZ,EGA,[AYB]); corta('1240-1249','SYR',JAZ,ALP,[AYB]); corta('1225-1249','SYR',NOR,ALP,[AYB])
 HMS=bola(36.72,34.73,.28); corta('1225-1247','SYR',HMS,'Homs (aiúbidas)',None); corta('1248-1249','SYR',HMS,ALP,None); corta('1225-1249','SYR',bola(36.75,35.13,.22),'Hama (aiúbidas)',None)
 KRK='Emirado de Kerak (An-Nasir Dawud)'; KER=NE['JOR'].intersection(box(34.9,29.1,37.2,31.9)); [ren(t_,n,KRK if t_=='1229-1248' else DAM if t_=='1225-1228' else EGA) for n in T_('Emirado de Kerak') for t_ in ('1225-1228','1229-1248','1249')]
-corta('1229-1246','PSE',NE['PSE'].intersection(box(34.8,31.3,35.7,32.7)),KRK,[AYB])
+corta('1229-1246','PSX',NE['PSX'].intersection(box(34.8,31.3,35.7,32.7)),KRK,[AYB])
 ren('1225-1244',AYB,DAM); ren('1245-1249',AYB,EGA)
-def fr(t,*q): corta(t,'ISR LBN PSE',unary_union([bola(x,y,r) for x,y,r in q]),REJ,None)
+def fr(t,*q): corta(t,'ISR LBN PSX',unary_union([bola(x,y,r) for x,y,r in q]),REJ,None)
 fr('1229-1238',(35.2,31.77,.1),(35.0,31.87,.1),(34.85,31.95,.08)); fr('1241-1243',(35.2,31.77,.1),(35.0,31.87,.1),(34.85,31.95,.08)); fr('1229-1249',(35.29,32.7,.08)); fr('1241-1246',(35.5,32.8,.12),(34.56,31.67,.08))
 corta('1249','EGY',bola(31.81,31.42,.15),'Damieta (cruzados de Luís IX)',None)
 # --- Sudeste da Ásia: Sukhothai só desde 1238; antes, governador khmer

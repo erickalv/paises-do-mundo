@@ -85,11 +85,11 @@ corta('1150-1159','GBR',adm('GBR','Dumfries and Galloway').intersection(box(-5.3
 # --- Rússia: Yuri Dolgoruki em Rostov-Suzdal até maio de 1157; Kiev e a Volínia são zonas
 # --- Chipre, Creta, Bulgária: bizantinas como em 1175
 # --- Levante e Egito: os fatímidas até setembro de 1171, Saladino em nome de Nur al-Din até maio de 1174; Damasco dos búridas até abril de 1154; Ascalão fatímida até agosto de 1153; Banias franca até outubro de 1164; Áqaba franca até dezembro de 1170; Alepo, Homs e Hama de Nur al-Din
-SLD=um('Sultanato Aiúbida (Saladino)'); NUR='Império Zênguida (Nur al-Din)'; FAT='Califado Fatímida'; REJ=um('Reino de Jerusalém'); LEV='SYR JOR LBN PSE ISR'; HOM=bola(36.7,34.73,.45).union(bola(36.75,35.13,.4)).intersection(NE['SYR'])
+SLD=um('Sultanato Aiúbida (Saladino)'); NUR='Império Zênguida (Nur al-Din)'; FAT='Califado Fatímida'; REJ=um('Reino de Jerusalém'); LEV='SYR JOR LBN PSX ISR'; HOM=bola(36.7,34.73,.45).union(bola(36.75,35.13,.4)).intersection(NE['SYR'])
 corta('1150-1170','EGY LBY SDN SAU',None,FAT,[SLD]); corta('1171-1173','EGY LBY SDN SAU',None,'Egito (Saladino, em nome de Nur al-Din)',[SLD])
 corta('1150-1153',LEV,None,'Emirado de Damasco (búridas)',[SLD]); corta('1154-1173',LEV,None,NUR,[SLD]); corta('1150-1153','SYR',HOM,NUR,None)
 [ren('1150-1173',n,NUR) for n in T_('Alepo (zênguidas)','Aiúbidas de Alepo')]
-corta('1150-1152','PSE ISR',bola(34.57,31.67,.14).intersection(NE['ISR'].union(NE['PSE'])),FAT,None); corta('1150-1163','SYR ISR LBN',bola(35.69,33.25,.09),REJ,None); corta('1150-1169','JOR ISR',bola(34.98,29.55,.1),REJ,None)
+corta('1150-1152','PSX ISR',bola(34.57,31.67,.14).intersection(NE['ISR'].union(NE['PSX'])),FAT,None); corta('1150-1163','SYR ISR LBN',bola(35.69,33.25,.09),REJ,None); corta('1150-1169','JOR ISR',bola(34.98,29.55,.1),REJ,None)
 corta('1150-1156','SYR',bola(36.57,35.27,.08).intersection(NE['SYR']),'Xaizar (Banu Munqidh)',None)   # até o terremoto de agosto de 1157
 # --- Maldivas: budistas até a conversão do rei em 1153
 ren('1150-1152',um('Sultanato das Maldivas','Maldivas'),'Reino das Maldivas (budista)')
