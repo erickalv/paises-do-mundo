@@ -147,3 +147,22 @@ Senhorio de Ravena (Da Polenta)|1274|Comuna de Ravena|Comuna|Ravenna
 Iroqueses (haudenosaunee)|1449|Povos iroqueses (futura confederação Haudenosaunee)|Povos indígenas|Iroquois
 Terras dos Habsburgo (Alberto I)|1290|Terras dos Habsburgo (Rodolfo I)|Domínio feudal|Rudolf I of Germany
 Principado da Valáquia|1309|Voivodados valáquios (Litovoi, Seneslau e outros)|Voivodados|Litovoi
+Pahang (sob o Sião)|1350|Reino de Pahang|Reino|Old Pahang Kingdom
+Reino de Ternate|1256|Chefias de Ternate|Chefias|Sultanate of Ternate
+Reinos de Ternate e Tidore e seus tributários|1256|Chefias das Molucas do Norte|Chefias|Sultanate of Ternate
+Distrito comum russo-norueguês (Pasvik e Petchenga)|1325|Samis de Pasvik e Petchenga|Povos indígenas|Norway–Russia border
+Condado de Cilli|1340|Senhorio de Sanneck (Žovnek)|Senhorio|Counts of Celje
+Omã (nabânidas; costa do Reino de Ormuz)|1261|Omã (nabânidas)|Emirado|Nabhani dynasty
+Reino Tonga (Maputaland)|1549|Chefias tongas|Chefias|Maputaland
+Delfinado (João I e Humberto I)|1268|Delfinado (Guigues VII)|Delfinado do Sacro Império Romano|Guigues VII of Viennois
+Delfinado (Guigues VII)|1236|Delfinado (Guigues VI André)|Delfinado do Sacro Império Romano|Guigues VI of Viennois
+Delfinado (Guigues VI André)|1227|Delfinado (Beatriz de Albon)|Delfinado do Sacro Império Romano|Beatrice of Albon
+Delfinado (Beatriz de Albon)|1161|Condado de Albon (delfins do Viennois)|Condado|County of Albon
+Despotado do Épiro (Miguel II)|1229|Despotado do Épiro (Teodoro)|Despotado|Theodore Komnenos Doukas
+Despotado do Épiro (Teodoro)|1214|Despotado do Épiro (Miguel I)|Despotado|Michael I Komnenos Doukas
+Senhorio das Ilhas (MacDonald)|1265|Argyll e as Ilhas (descendentes de Somerled)|Senhorio|Somerled
+Argyll e as Ilhas (descendentes de Somerled)|1155|Reino das Ilhas|Reino|Kingdom of the Isles
+Piemonte (Saboia-Acaia)|1293|Piemonte (condes de Saboia)|Senhorio|County of Savoy
+Terras dos Habsburgo (Rodolfo I)|1239|Condado de Habsburgo|Condado|House of Habsburg
+São Tomás e São João (ilhas sem colônia)|1492|São Tomás e São João (taínos)|Povos indígenas|Taíno
+Burgraviato de Nuremberg (Hohenzollern)|1191|Burgraviato de Nuremberg (condes de Raabs)|Burgraviato do Sacro Império|Burgraviate of Nuremberg
