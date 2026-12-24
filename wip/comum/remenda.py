@@ -181,6 +181,26 @@ def regras(NE):
     (box(27.2,57.6,27.95,58.0),{'Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
     (box(73.8,36.6,75.6,37.4),{'Sultanato de Délhi (dinastia Lodi)','Sultanato de Délhi (dinastia Sayyid)'},[(1300,1525,'@74.67,37.08')]),   # Kilik e Mintaka: sobra de linha no Pamir
     (Point(30.53,56.34).buffer(.3),{'Grão-Ducado da Lituânia'},[(1200,1477,'República de Novgorod'),(1478,1499,'Grão-Principado de Moscou')]),
+    (Point(4.4,51.22).buffer(.13).intersection(NE['BEL']),Comeca({'Ducado de Brabante'}),[(1357,1405,'@3.72,51.05')]),   # Antuérpia: do conde de Flandres pela paz de Ath (1357), de volta ao Brabante em 1406. Wikipedia: Margraviate of Antwerp
+    (Point(4.48,51.03).buffer(.06),Comeca({'Ducado de Brabante'}),[(1357,1429,'@3.72,51.05')]),   # Malinas: do conde de Flandres desde 1357. Wikipedia: War of the Brabantian Succession
+    (Polygon([(6.22,46.2),(6.22,46.45),(7.1,46.5),(7.1,46.2)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1200,1400,'@5.92,45.57')]),   # Chablais: de Saboia. Wikipedia: Chablais
+    (Polygon([(6.38,46.2),(7.1,46.2),(7.1,45.7),(6.6,45.82),(6.5,45.93),(6.36,46.04)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1268,1354,'@5.72,45.19'),(1355,1400,'@5.92,45.57')]),   # Faucigny: do delfim até 1355, depois de Saboia. Wikipedia: Amadeus VI, Count of Savoy
+    (Point(10.84,43.37).buffer(.17),Comeca({'República de Pisa','Senhorio de Pisa','Ducado de Milão'}),[(1361,1405,'@11.25,43.77')]),   # Volterra: sob Florença desde 1361. Wikipedia: Volterra
+    (Point(-5.46,36.13).buffer(.08),Comeca({'Coroa de Castela'}),[(1369,1461,'@-5.17,36.74')]),   # Algeciras: de Granada desde julho de 1369. Wikipedia: Siege of Algeciras
+    # Bulgária antes dos otomanos: a sobra das zonas do bloco seguinte volta ao vizinho da época. Wikipedia: Second Bulgarian Empire, Dejanović noble family, Despotate of the Rhodopes (Momchil); Cliopatria
+    (box(22.2,42.35,23.0,43.1).intersection(NE['BGR']),{'Império Otomano'},[(1300,1381,'@23.32,42.7')]),   # Tran e Breznik: com Sófia
+    (box(22.8,42.1,24.25,42.75).intersection(NE['BGR']),{'Império Otomano'},[(1300,1371,'@23.32,42.7')]),   # Samokov e Ihtiman: com Sófia
+    (box(22.8,41.72,24.25,42.1).intersection(NE['BGR']),{'Império Otomano'},[(1300,1371,'@22.9,42.0')]),   # Blagoevgrad e Razlog: com Velbužd
+    (box(22.8,41.2,24.25,41.72).intersection(NE['BGR']),{'Império Otomano'},[(1300,1370,'@23.55,41.09')]),   # Melnik e Petrich: com Serres
+    (box(24.25,41.1,26.25,41.7).intersection(NE['BGR']),{'Império Otomano'},[(1300,1362,'@25.4,41.12')]),   # Ródopes orientais: com Komotini
+    (box(26.2,41.6,28.1,42.15).intersection(NE['BGR']),{'Império Otomano'},[(1300,1368,'@27.0,42.4')]),   # Strandzha e Topolovgrad
+    (provincias(('IRN','Khuzestan')),Comeca({'Yazd e Kerman (Muzaf','Fars e Kerman (Muzaf','Fars, Isfahan e Kerman (Muzaf'}),[(1336,1392,'@44.4,33.3')]),   # Cuzistão: dos jalaíridas de Bagdá até Timur (1393). Cliopatria; Wikipedia: Jalayirid Sultanate
+    (box(24.3,55.3,27.2,56.6).intersection(NE['LTU']),Comeca({'Reino da Polônia','Polônia'}),[(840,1385,'@25.3,54.7')]),   # norte da Lituânia
+    (box(97.5,25.0,105.5,30.2).intersection(NE['CHN']),{'Yuan do Norte'},[(1368,1381,'@102.7,25.04')]),   # Lijiang e Jianchang: do príncipe de Liang. Wikipedia: Basalawarmi
+    # Bohuslän norueguesa até a paz de Roskilde (1658); Särna e Idre com a Noruega, Älvdalen com a Suécia. Wikipedia: Bohuslän, Treaty of Roskilde, Särna and Idre
+    (Polygon([(10.7,57.75),(11.72,57.80),(12.0,57.835),(12.04,57.95),(12.1,58.12),(12.12,58.3),(12.15,58.42),(11.95,58.47),(11.8,58.6),(11.68,58.72),(11.66,58.92),(11.5,59.1),(10.7,59.1)]).intersection(NE['SWE']),Comeca({'Suécia','Reino da Suécia','Oeste da Suécia'}),[(1000,1657,'@10.75,59.91')]),
+    (box(13.9,60.9,15.2,61.9).intersection(NE['SWE']),Comeca({'Reino da Dinamarca','Dinamarca','Reino da Noruega','Noruega'}),[(1000,1644,'@14.55,61.0')]),
+    (box(11.9,60.5,16.6,63.2).intersection(NE['SWE']),Comeca({'Reino da Dinamarca'}),[(1000,1379,'@10.4,63.4')]),
     (Point(30.53,56.34).buffer(.5),{'Grão-Principado de Moscou'},[(1200,1477,'República de Novgorod')]),   # Wikipedia: Velikiye Luki (de Novgorod)
     (box(29.5,56.85,30.8,57.4),{'Grão-Principado de Moscou'},[(1300,1477,'República de Novgorod')]),
     # Argólida e Ática: em volta de Argos, a Moreia dos Paleólogos até 1460; a Ática, do ducado de Atenas até 1456. Wikipedia: Despotate of the Morea, Duchy of Athens

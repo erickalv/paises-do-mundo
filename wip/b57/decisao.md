@@ -6,7 +6,7 @@ Primeira parte, de trás para a frente, do bloco 4.3 (1350–1399). Aqui cabem o
 - A mesma dos blocos anteriores: cada ano é uma divisão completa do mundo, com a linha do Natural Earth onde a fronteira da época é a de hoje e a do OpenHistoricalMap onde não é. A divisão parte da de 1400, já corrigida, e muda só o que era diferente.
 - Vale quem governava de fato em 31/dez. Guerras, ocupações e reinos sem fronteira traçada entram por cima, em **linha solta**, desenhados pelas cidades de cada lado (`pontos57.txt`).
 - Onde duas fontes discordam e não apareceu uma terceira que decidisse, ficou a opção mais conservadora: o governo mais antigo, a área menor, ou o campo vazio.
-- **Prova:** @PROVA@
+- **Prova:** as provas de cidade dos blocos anteriores deram o mesmo resultado de antes (1400–2026), salvo as correções listadas no fim desta página. No bloco, 2103 de 2668 conferências iguais à lista herdada do bloco seguinte; as 565 diferenças foram lidas uma a uma: são os governos próprios de 1375–1399 (Timur, Tughlaq, Horda de Ouro, Visconti antes do ducado, Sérvia de Lazar) ou lugares em que o mapa do app já mostra o mesmo nome. A leitura achou três erros, que saem corrigidos na próxima montagem (regras já em `remenda.py`): **Antuérpia** e **Malinas** eram do conde de Flandres desde 1357 e aparecem com o Brabante; o **Chablais** e o **Faucigny** eram de Saboia e aparecem com o condado de Genebra até 1400.
 
 ## França, Países Baixos e Ilhas Britânicas
 - **Normandia de Carlos II de Navarra** até 1377, só com as cidades conhecidas. **Cherbourg** inglesa de 1378 a 1392 e navarra de 1393 em diante. **Montpellier** navarra até 1377.
@@ -49,3 +49,13 @@ Primeira parte, de trás para a frente, do bloco 4.3 (1350–1399). Aqui cabem o
 - **Kanem** dos bilalas desde 1380. **Marraquexe** de Abd al-Rahman até 1383. **Trípoli** dos Banu Thabit no bloco todo.
 - **Reino do Congo** desde 1390, a data mais citada; antes, as chefias de que ele saiu.
 - **Colhuacan** até 1376.
+
+## Correções nos anos já publicados (1400–1502)
+Conferir a lista inteira de territórios visíveis em 1375, 1384 e 1399 mostrou lugares que levavam, por sobra de linha, o nome do vizinho ou de um governo mais novo. As regras estão em `remenda.py` e `funda.txt`, e valem até o ano em que o nome passa a ser verdadeiro:
+- **Sibéria ocidental, Volga e Urais** davam a Rússia ou Moscou antes da conquista: seguem a Horda de Ouro (e os canatos que saíram dela) até 1502, e Perm fica fora de Moscou até 1471.
+- **Países Baixos e Luxemburgo:** Flevolândia com a Holanda até 1432; Lingen com Tecklenburg até 1502; o Eifel com o Luxemburgo até 1442; Kessel com Gueldres até 1472; Huy com Liège até 1476; Limburgo com o Brabante até 1429.
+- **Itália e Provença:** Crotone e Rieti com Nápoles; Nice e Barcelonnette com a Provença até 1387; Pontremoli com Milão até 1499; a Lunigiana com os pequenos senhores do Império até 1476.
+- **Norte:** Särna e Idre com a Noruega; a margem estoniana do lago Peipus com Dorpat; Dramburg e Schivelbein com Brandemburgo até 1383.
+- **Irã e Índia:** o litoral de Ormuz e do Macrã com os chefes locais; Peshawar e Jalalabad com as tribos pashtuns até 1397; a Caxemira com o sultanato próprio, também de 1431 a 1450; nomes de Lodi, Suri e Mogol não aparecem antes da fundação.
+- **Grécia, Moldávia e Anatólia:** Konitsa e Lepanto com os senhores do Épiro e de Arta; o Dniestre moldavo de 1359 a 1502; Şebinkarahisar até 1397.
+- **Nome antes da fundação:** 76 territórios mostram o nome da época em vez do nome que só receberam depois (por exemplo, Mântua antes do marquesado).

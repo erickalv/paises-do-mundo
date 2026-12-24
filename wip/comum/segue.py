@@ -7,7 +7,8 @@ SEGUE=[('pers','Jiroft;Kahnuj','Kerman'),   # sul de Kerman: sempre da provínci
 TROCA=[('ac','bul',1379,'bor'),   # Kanem: dos Sayfawa até os bilalas os expulsarem de Njimi, por volta de 1380 (Wikipedia: Kanem-Bornu Empire, Bilala)
        ('fezzan','bt',1326,'h'),   # Trípoli: haféssida até os Banu Thabit
       ]
-CIDADES=[('cem','Nevers;Cosne-Cours-sur-Loire;Rethel',1321,'v'),  # Nevers e Rethel: condes próprios, vassalos do rei, até Luís de Nevers herdar Flandres em 1322 (Wikipedia: County of Nevers, Louis I, Count of Flanders)
+CIDADES=[('les','Balvi;Līvāni;Rezekne;Ludza;Daugavpils;Krāslava',1374,'l'),   # na zona da Lituânia estas cidades letãs só servem de guarda; a Letônia é desenhada na região liv
+         ('cem','Nevers;Cosne-Cours-sur-Loire;Rethel',1321,'v'),  # Nevers e Rethel: condes próprios, vassalos do rei, até Luís de Nevers herdar Flandres em 1322 (Wikipedia: County of Nevers, Louis I, Count of Flanders)
          ('ao','Gao;Ansongo;Bourem;Ayorou;Tillabéri',1284,'gao'),   # Gao: reino songai até Sakura do Mali (1285-1300) (Wikipedia: Gao Empire, Sakura)
          ('ao','Gourma-Rharous;Hombori;Niamey;Say;Gaya;Malanville',1284,'x'),
          ('ao','Nder;Rosso Sénégal;Linguère;Dahra;Yang-Yang;Kaolack;Foundiougne;Joal-Fadiout;Mbour;Diourbel;Mbacké;Bambey;Vélingara;Kolda;Bafatá;Gabú;Basse Santa Su',1239,'x'),   # Senegâmbia: só depois da campanha de Tiramakhan Traoré (Wikipedia: Tiramakhan Traore)

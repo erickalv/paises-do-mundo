@@ -84,7 +84,7 @@ BLN=unary_union([d3(n,1400,'ITA') for n in tem('Comuna de Bolonha',1400)]); cort
 corta('1350-1371','FRA',None,GEN,['Córsega (Arrigo della Rocca)']); ren('1353-1355',GEN,'Gênova (domínio dos Visconti)')
 corta('1350-1358','ITA',bola(9.16,45.18,.2),'Pavia (Beccaria)',[MIS]); corta('1350-1355','ITA',bola(8.2,44.9,.2),MIS,[MON]); corta('1350-1370','ITA',bola(10.63,44.7,.2),um('Senhorio de Mântua','Marquesado de Mântua','Mântua'),[MIS])
 for n in tem('República de Lucca')+tem('Senhorio de Lucca')+tem('Lucca'): ren('1350-1368',n,'República de Pisa')
-corta('1350-1360','ITA',bola(10.86,43.4,.15),'Comuna de Volterra',[FLO]); corta('1367-1369','ITA',bola(10.85,43.68,.06),'Comuna de San Miniato',[FLO]); ren('1371-1374','Comuna de Perugia',EPA)
+corta('1350-1360','ITA',bola(10.84,43.37,.17),'Comuna de Volterra',[FLO,'República de Pisa']); corta('1367-1369','ITA',bola(10.85,43.68,.06),'Comuna de San Miniato',[FLO]); ren('1371-1374','Comuna de Perugia',EPA)
 VIT='Viterbo (Francesco di Vico)'; VIG='Viterbo e Orvieto (Giovanni di Vico)'; ren('1350-1353',VIT,VIG); ren('1354-1374',VIT,EPA); corta('1352-1353','ITA',bola(12.11,42.72,.13),VIG,[EPA])
 corta('1350-1356','ITA',bola(12.24,44.14,.1),'Forlì e Cesena (Ordelaffi)',[EPA]); corta('1350-1358','ITA',bola(12.04,44.22,.13),'Forlì e Cesena (Ordelaffi)',[EPA]); corta('1350-1355','ITA',bola(11.88,44.29,.13),'Faenza (Manfredi)',[EPA])
 BLU=adm('ITA','Belluno').difference(bola(12.35,46.45,.2)); CAR='Senhorio de Pádua (Carrara)'
@@ -117,7 +117,7 @@ GOR='Reino de Goryeo'; YUA='Império Yuan'; corta('1350-1355','PRK KOR',NE['PRK'
 for n in tem('Yuan do Norte')+tem('Mongóis')+tem('Mongólia'): ren('1350-1367',n,YUA)
 MIN=(tem('Dinastia Ming')+tem('Império Ming'))[0]; ren('1350-1367',MIN,YUA)
 for n in tem('Tibete')+tem('Tibet')+tem('Phagmo'): ren('1350-1353',n,'Tibete (Sakya, sob os Yuan)')
-corta('1361-1371','JPN',adm('JPN','Fukuoka','Saga','Kumamoto','Ōita'),'Corte do Sul (Kyushu, clã Kikuchi)',tem('Xogunato Ashikaga')+tem('Japão'))
+corta('1361-1371','JPN',adm('JPN','Fukuoka','Saga','Kumamoto','Ōita'),'Corte do Sul (Kyushu, clã Kikuchi)',None)
 # --- Sudeste Asiático: Lavo, Suphannaphum e Phetchaburi até março de 1351; Lan Xang desde 1353; Angkor tomada por Ayutthaya de 1353 a 1357
 AYU=um('Reino de Ayutthaya'); 
 for a,b in (('Lavo Kingdom','Reino de Lavo (Lopburi)'),('Suphannaphum Kingdom','Reino de Suphannaphum'),('Phetchaburi Kingdom','Reino de Phetchaburi')): corta('1350','THA MMR KHM LAO',novo(a,1350),b,[AYU])

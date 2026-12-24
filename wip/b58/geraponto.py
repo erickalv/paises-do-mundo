@@ -126,7 +126,9 @@ tudo('saara','zy','1352-1358 me, 1370-1371 me'); muda('saara','1353-1358 me: Bé
 muda('tun','1357 me: Tunis;Bizerte;Béja;Nabeul;Zaghouan;El Kef')
 tudo('mar','mq','1350-1373 mr'); tudo('fezzan','bt','1355-1368 mk')
 # China: o ano a ano das rebeliões (Transition from Yuan to Ming; artigos de cada chefe). so = Song dos Turbantes Vermelhos, tw = Tianwan, hn = Chen Han, xi = Xia, zs = Zhang Shicheng, fg = Fang Guozhen, zy = Zhu Yuanzhang (Ming desde 1368), yu = Yuan
-linha('china','CN',"""yu 1350-1355, zy 1356-1374: Nanjing@32.06,118.8;Zhenjiang@32.2,119.45;Ma'anshan@31.67,118.5
+linha('china','CN',"""yu 1350-1374: Kunming@25.04,102.71;Qujing@25.5,103.8;Zhaotong@27.34,103.72;Chuxiong@25.04,101.55;Xingyi@25.09,104.9;Bijie-oeste@27.1,104.7
+yu 1350-1370, zy 1371-1374: Guiyang@26.65,106.63;Anshun@26.25,105.93;Kaili@26.57,107.98
+yu 1350-1355, zy 1356-1374: Nanjing@32.06,118.8;Zhenjiang@32.2,119.45;Ma'anshan@31.67,118.5
 yu 1350-1354, zy 1355-1374: Chuzhou@32.3,118.31;Hexian@31.72,118.36
 yu 1350-1356, zy 1357-1374: Changzhou@31.78,119.96;Xuancheng@30.95,118.76;Huangshan@29.72,118.33;Yangzhou@32.39,119.42;Changxing@31.02,119.9;Chizhou@30.66,117.49
 yu 1350-1357, zy 1358-1374: Jinhua@29.08,119.65;Jiande@29.48,119.28

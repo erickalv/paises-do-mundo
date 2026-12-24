@@ -19,6 +19,17 @@ def tr(s,f):
 F=f'emenda{a}.py indigenas{a}.py gera_cidades{a}.py licencas{a}.py vista{a}.py conf_fichas.py documenta.py finaliza.py monta{a}.py roda.py faz.sh prim.sh indigenas.sh refaz.sh refaz3.sh roda.sh emenda_confere.py'.split()
 for f in F:
     g=f.replace(a,b); open(B+g,'w').write(tr(open(A+f).read(),f)); os.chmod(B+g,os.stat(A+f).st_mode)
+# scripts sem número e ligações que faltarem no bloco novo; o blocoNN.py sai do bloco de origem com os anos trocados
+import shutil,glob
+for f in glob.glob(A+'*'):
+    n=os.path.basename(f); g=B+n
+    if os.path.lexists(g) or re.search(r'\d',n.replace('tab31','').replace('mapa31','')): continue
+    if os.path.islink(f): os.symlink(os.readlink(f),g)
+    elif n.endswith(('.py','.sh','.mjs')) and n!='geraponto.py': shutil.copy2(f,g)
+for n in ('tab31.py','mapa31.py'):
+    if os.path.exists(A+n) and not os.path.exists(B+n): shutil.copy2(A+n,B+n)
+s=open(A+f'bloco{a}.py').read(); pr=re.search(r"PRIM=\{[^}]*\}",s)[0]; s=tr(s.replace(pr,'@PRIM@'),'bloco').replace('@PRIM@',pr if f'{a}:' in pr else pr[:-1]+f',{a}:{ya}}}')
+open(B+f'bloco{b}.py','w').write(s)
 # acertos próprios do bloco novo: extraNN.py = uma linha DESDE={...} (se houver) e o resto entra antes da divisão do mundo
 x=B+f'extra{b}.py'; e=B+f'emenda{b}.py'
 if os.path.exists(x):

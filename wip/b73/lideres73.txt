@@ -1,0 +1,162 @@
+Reino da França|975|985|Lotário|rei|Lothair of France
+Reino da França|986|986|Luís V|rei|Louis V of France
+Reino da França|987|995|Hugo Capeto|rei|Hugh Capet
+Reino da França|996|999|Roberto II|rei|Robert II of France
+Reino da Inglaterra (Eduardo, o Mártir)|975|977|Eduardo, o Mártir|rei|Edward the Martyr
+Reino da Inglaterra (Etelredo II)|978|999|Etelredo II|rei|Æthelred the Unready
+Ducado da Normandia (Ricardo I)|975|995|Ricardo I|duque|Richard I of Normandy
+Ducado da Normandia (Ricardo II)|996|999|Ricardo II|duque|Richard II, Duke of Normandy
+Condado do Maine (Hugo II)|975|990|Hugo II|conde|Hugh II, Count of Maine
+Condado do Maine (Hugo III)|991|999|Hugo III|conde|Hugh III, Count of Maine
+Condado de Anjou (Godofredo I)|975|986|Godofredo I|conde|Geoffrey I, Count of Anjou
+Condado de Anjou (Fulco III Nerra)|987|999|Fulco III|conde|Fulk III, Count of Anjou
+Ducado da Aquitânia (Guilherme IV)|975|989|Guilherme IV|duque|William IV, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme V)|990|999|Guilherme V|duque|William V, Duke of Aquitaine
+Ducado da Gasconha (Guilherme Sanches)|975|995|Guilherme II Sanches|duque|William II Sánchez of Gascony
+Ducado da Gasconha (Bernardo Guilherme)|996|999|Bernardo Guilherme|duque|Bernard William of Gascony
+Condado de Flandres (Arnulfo II)|975|986|Arnulfo II|conde|Arnulf II, Count of Flanders
+Condado de Flandres (Balduíno IV)|987|999|Balduíno IV|conde|Baldwin IV, Count of Flanders
+Ducado da Bretanha (Hoël I)|975|980|Hoël I|duque|Hoël I, Duke of Brittany
+Ducado da Bretanha (Guerech)|981|987|Guerech|duque|Guerech, Duke of Brittany
+Ducado da Bretanha (Alano)|988|989|Alano|duque|Alan, Duke of Brittany
+Ducado da Bretanha (Conan I)|990|991|Conan I|duque|Conan I of Rennes
+Ducado da Bretanha (Godofredo I)|992|999|Godofredo I|duque|Geoffrey I, Duke of Brittany
+Ducado da Borgonha (Henrique I)|975|999|Henrique I|duque|Henry I, Duke of Burgundy
+Condado da Provença (Guilherme I)|975|992|Guilherme I|conde|William I of Provence
+Condado da Provença (Guilherme II)|993|999|Guilherme II|conde|William II of Provence
+Franco-Condado (Otão Guilherme)|982|999|Otão Guilherme|conde|Otto-William, Count of Burgundy
+Condado de Toulouse (Guilherme III)|978|999|Guilherme III|conde|William III, Count of Toulouse
+Reino da Borgonha (Conrado, o Pacífico)|975|992|Conrado|rei|Conrad I of Burgundy
+Reino da Borgonha (Rodolfo III)|993|999|Rodolfo III|rei|Rudolph III of Burgundy
+Reino da Escócia|975|994|Kenneth II|rei|Kenneth II of Scotland
+Reino da Escócia|995|996|Constantino III|rei|Constantine III of Scotland
+Reino da Escócia|997|999|Kenneth III|rei|Kenneth III of Scotland
+Gwynedd e Powys (Iago ab Idwal Foel)|975|978|Iago ab Idwal|rei|Iago ab Idwal
+Gwynedd e Powys (Hywel ab Ieuaf)|979|984|Hywel ab Ieuaf|rei|Hywel ab Ieuaf
+Gwynedd e Powys (Cadwallon ab Ieuaf)|985|985|Cadwallon ab Ieuaf|rei|Cadwallon ab Ieuaf
+Gwynedd, Powys e Deheubarth (Maredudd ab Owain)|986|998|Maredudd ab Owain|rei|Maredudd ab Owain
+Gwynedd (Cynan ap Hywel)|999|999|Cynan ap Hywel|rei|Cynan ap Hywel
+Sacro Império Romano|975|982|Otão II|imperador|Otto II, Holy Roman Emperor
+Sacro Império Romano|983|995|Otão III|rei|Otto III, Holy Roman Emperor
+Sacro Império Romano|996|999|Otão III|imperador|Otto III, Holy Roman Emperor
+Ducado da Baviera (Henrique II, o Briguento)|975|975|Henrique II|duque|Henry II, Duke of Bavaria
+Ducado da Baviera (Oto I da Suábia)|976|982|Oto I da Suábia|duque|Otto I, Duke of Swabia and Bavaria
+Ducado da Baviera (Henrique III)|983|984|Henrique III|duque|Henry III, Duke of Bavaria
+Ducado da Baviera (Henrique II, o Briguento)|985|994|Henrique II|duque|Henry II, Duke of Bavaria
+Ducado da Baviera (Henrique IV, futuro imperador)|995|999|Henrique IV|duque|Henry II, Holy Roman Emperor
+Marca Oriental (Burcardo)|975|975|Burcardo|margrave|Burkhard, Margrave of Austria
+Marca da Áustria (Leopoldo I)|976|993|Leopoldo I|margrave|Leopold I, Margrave of Austria
+Marca da Áustria (Henrique I)|994|999|Henrique I|margrave|Henry I, Margrave of Austria
+Marca de Meissen (Tietmar)|975|978|Tietmar|margrave|Thietmar, Margrave of Meissen
+Marca de Meissen (Rikdag)|979|984|Rikdag|margrave|Rikdag
+Marca de Meissen (Ecardo I)|985|999|Ecardo I|margrave|Eckard I, Margrave of Meissen
+Condado de Luxemburgo (Sigefredo)|975|997|Sigefredo|conde|Siegfried of Luxembourg
+Condado de Luxemburgo (Henrique I)|998|999|Henrique I|conde|Henry V, Duke of Bavaria
+Ducado da Boêmia|975|998|Boleslau II|duque|Boleslaus II, Duke of Bohemia
+Ducado da Boêmia|999|999|Boleslau III|duque|Boleslaus III, Duke of Bohemia
+Obotritas (Mstivoj)|975|994|Mstivoj|príncipe|Mstivoj
+Polônia (Mieszko I)|975|991|Mieszko I|duque|Mieszko I
+Polônia (Boleslau I, o Bravo)|992|999|Boleslau I|duque|Bolesław I the Brave
+Principado da Hungria (Géza)|975|996|Géza|grão-príncipe|Géza, Grand Prince of the Hungarians
+Principado da Hungria (Estêvão I)|997|999|Estêvão I|grão-príncipe|Stephen I of Hungary
+Reino da Croácia (Estêvão Držislav)|975|996|Estêvão Držislav|rei|Stephen Držislav
+Reino da Croácia (Svetoslav Suronja)|997|999|Svetoslav Suronja|rei|Svetoslav Suronja
+Império Búlgaro (Romano e Samuel)|977|996|Romano e Samuel|czar e comandante|Roman I of Bulgaria
+Império Búlgaro (Samuel)|997|999|Samuel|czar|Samuel of Bulgaria
+Dóclea (Jovan Vladimir)|990|999|Jovan Vladimir|príncipe|Jovan Vladimir
+República de Veneza|975|975|Pedro IV Candiano|doge|Pietro IV Candiano
+República de Veneza|976|977|Pedro I Orseolo|doge|Pietro I Orseolo
+República de Veneza|978|978|Vital Candiano|doge|Vitale Candiano
+República de Veneza|979|990|Tribuno Memmo|doge|Tribuno Memmo
+República de Veneza|991|999|Pedro II Orseolo|doge|Pietro II Orseolo
+Marca da Toscana (Hugo)|975|999|Hugo|marquês|Hugh, Margrave of Tuscany
+Terras dos Canossa (Adalberto Atto)|975|987|Adalberto Atto|conde|Adalbert Atto of Canossa
+Cápua e Benevento (Pandolfo Cabeça de Ferro)|975|977|Pandolfo I|príncipe|Pandulf Ironhead
+Cápua, Benevento e Salerno (Pandolfo Cabeça de Ferro)|978|980|Pandolfo I|príncipe|Pandulf Ironhead
+Principado de Cápua (Landolfo IV)|981|981|Landolfo IV|príncipe|Landulf VI of Benevento
+Principado de Cápua (Landenolfo II)|982|992|Landenolfo II|príncipe|Landenulf II of Capua
+Principado de Cápua (Laidolfo)|993|998|Laidolfo|príncipe|Laidulf of Capua
+Principado de Salerno (Gisolfo I)|975|977|Gisolfo I|príncipe|Gisulf I of Salerno
+Principado de Salerno (Manso de Amalfi)|981|982|Manso|príncipe|Manso I of Amalfi
+Principado de Salerno (João II)|983|998|João II|príncipe|John II of Salerno
+Principado de Salerno (Guaimar III)|999|999|Guaimar III|príncipe|Guaimar III of Salerno
+Reino de Leão (Ramiro III)|975|983|Ramiro III|rei|Ramiro III of León
+Reino de Leão (Bermudo II)|984|998|Bermudo II|rei|Bermudo II of León
+Reino de Leão (Afonso V)|999|999|Afonso V|rei|Alfonso V of León
+Condado de Castela (García Fernández)|975|994|García Fernández|conde|García Fernández of Castile
+Condado de Castela (Sancho García)|995|999|Sancho García|conde|Sancho García of Castile
+Reino de Pamplona (Sancho Garcés II)|975|993|Sancho Garcés II|rei|Sancho II of Pamplona
+Condado de Barcelona|975|992|Borrell II|conde|Borrell II, Count of Barcelona
+Condado de Barcelona|993|999|Raimundo Borrell|conde|Ramon Borrell, Count of Barcelona
+Califado de Córdoba|975|975|Al-Hakam II|califa|Al-Hakam II
+Califado de Córdoba|976|999|Hisham II|califa|Hisham II
+Reino da Dinamarca|975|985|Haroldo Dente-Azul|rei|Harald Bluetooth
+Reino da Dinamarca|986|999|Sueno I|rei|Sweyn Forkbeard
+Noruega (Haakon Jarl)|975|994|Haakon Sigurdsson|jarl|Haakon Sigurdsson
+Reino da Noruega (Olavo Tryggvason)|995|999|Olavo Tryggvason|rei|Olaf Tryggvason
+Império Bizantino|975|975|João I Tzimisces|imperador|John I Tzimiskes
+Império Bizantino|976|999|Basílio II|imperador|Basil II
+Anatólia (revolta de Bardas Esclero)|976|978|Bardas Esclero|imperador rebelde|Bardas Skleros
+Anatólia (revolta de Bardas Focas)|987|988|Bardas Focas|imperador rebelde|Bardas Phokas the Younger
+Rus de Kiev (Yaropolk I)|975|977|Yaropolk I|grão-príncipe|Yaropolk I of Kiev
+Rus de Kiev (Vladimir I)|978|999|Vladimir I|grão-príncipe|Vladimir the Great
+Novgorod (Vladimir)|975|976|Vladimir|príncipe|Vladimir the Great
+Drevlianos (Oleg Sviatoslavich)|975|976|Oleg Sviatoslavich|príncipe|Oleg of Drelinia
+Principado de Polotsk (Rogvolod)|975|977|Rogvolod|príncipe|Rogvolod
+Principado de Polotsk|989|999|Iziaslau|príncipe|Izyaslav of Polotsk
+Reino da Abecásia (Teodósio III)|975|977|Teodósio III|rei|Theodosius III of Abkhazia
+Tao (David III)|975|999|David III|príncipe|David III of Tao
+Reino da Armênia (Ani)|975|976|Ashot III|rei|Ashot III
+Reino da Armênia (Ani)|977|988|Smbat II|rei|Smbat II of Armenia
+Reino da Armênia (Ani)|989|999|Gagik I|rei|Gagik I of Armenia
+Califado Fatímida|975|995|Al-Aziz|califa|Al-Aziz Billah
+Califado Fatímida|996|999|Al-Hakim|califa|Al-Hakim bi-Amr Allah
+Califado Abássida|975|990|Al-Ta'i|califa|Al-Ta'i
+Califado Abássida|991|999|Al-Qadir|califa|Al-Qadir
+Iraque (búyida Izz al-Dawla)|975|976|Izz al-Dawla|emir|Izz al-Dawla
+Emirado Búyida (Adud al-Dawla)|975|982|Adud al-Dawla|emir|Adud al-Dawla
+Iraque (búyida Samsam al-Dawla)|983|986|Samsam al-Dawla|emir|Samsam al-Dawla
+Emirado Búyida (Sharaf al-Dawla)|983|988|Sharaf al-Dawla|emir|Sharaf al-Dawla
+Iraque e Cuzistão (búyida Baha al-Dawla)|989|997|Baha al-Dawla|emir|Baha al-Dawla
+Emirado Búyida (Baha al-Dawla)|998|999|Baha al-Dawla|emir|Baha al-Dawla
+Fars e Kerman (búyida Samsam al-Dawla)|989|997|Samsam al-Dawla|emir|Samsam al-Dawla
+Ray e Isfahan (búyida Rukn al-Dawla)|975|975|Rukn al-Dawla|emir|Rukn al-Dawla
+Ray e Isfahan (búyida Mu'ayyad al-Dawla)|976|983|Mu'ayyad al-Dawla|emir|Mu'ayyad al-Dawla
+Hamadan (búyida Fakhr al-Dawla)|976|979|Fakhr al-Dawla|emir|Fakhr al-Dawla
+Ray e Jibal (búyida Fakhr al-Dawla)|984|996|Fakhr al-Dawla|emir|Fakhr al-Dawla
+Ray (búyida Majd al-Dawla)|997|999|Majd al-Dawla|emir|Majd al-Dawla
+Gázni (Böritigin, governador turco)|975|976|Böritigin|governador|Böritigin
+Império Gaznévida (Sabuktigin)|977|996|Sabuktigin|emir|Sabuktigin
+Império Gaznévida|997|997|Ismail|emir|Ismail of Ghazni
+Império Gaznévida|998|999|Mahmud|sultão|Mahmud of Ghazni
+Império Samânida|975|975|Mansur I|emir|Mansur I
+Império Samânida|976|996|Nuh II|emir|Nuh II
+Império Samânida|997|998|Mansur II|emir|Mansur II
+Reino Xahi hindu (Punjab)|975|999|Jayapala|rei|Jayapala
+Reino da Caxemira|980|999|Didda|rainha|Didda
+Tang do Sul|975|975|Li Yu|rei|Li Yu (Southern Tang)
+Qingyuan (Chen Hongjin)|975|977|Chen Hongjin|governador militar|Chen Hongjin
+Reino de Wuyue|975|977|Qian Chu|rei|Qian Chu
+Han do Norte|975|978|Liu Jiyuan|imperador|Liu Jiyuan
+Dinastia Song (norte)|975|975|Taizu|imperador|Emperor Taizu of Song
+Dinastia Song (norte)|976|996|Taizong|imperador|Emperor Taizong of Song
+Dinastia Song (norte)|997|999|Zhenzong|imperador|Emperor Zhenzong of Song
+Dinastia Liao (quitanos)|975|981|Jingzong|imperador|Emperor Jingzong of Liao
+Dinastia Liao (quitanos)|982|999|Shengzong|imperador|Emperor Shengzong of Liao
+Tangutes de Li Jiqian|982|997|Li Jiqian|chefe|Li Jiqian
+Tangutes de Dingnan (Li Jiqian)|998|999|Li Jiqian|príncipe|Li Jiqian
+Império Chalukya de Kalyani|975|996|Tailapa II|imperador|Tailapa II
+Império Chalukya de Kalyani|997|999|Satyashraya|imperador|Satyashraya
+Império Chola|975|984|Uttama Chola|rei|Uttama Chola
+Império Chola|985|999|Rajaraja I|imperador|Rajaraja I
+Vengi (Jata Choda Bhima)|975|998|Jata Choda Bhima|rei|Eastern Chalukyas
+Reino de Anuradhapura|975|981|Sena V|rei|Sena V
+Reino de Anuradhapura|982|992|Mahinda V|rei|Mahinda V
+Anuradhapura (Mahinda V, refugiado em Rohana)|993|999|Mahinda V|rei|Mahinda V
+Império Khmer|975|999|Jayavarman V|rei|Jayavarman V
+Đại Cồ Việt (dinastia Đinh)|975|978|Đinh Bộ Lĩnh|imperador|Đinh Bộ Lĩnh
+Đại Việt (dinastia Lê anterior)|980|999|Lê Hoàn|imperador|Lê Hoàn
+Java (Reino de Medang)|991|999|Dharmawangsa|rei|Dharmawangsa
+Reino Zirida (Cairuão)|975|983|Buluggin ibn Ziri|emir|Buluggin ibn Ziri
+Reino Zirida (Cairuão)|984|995|Al-Mansur ibn Buluggin|emir|Al-Mansur ibn Buluggin
+Reino Zirida (Cairuão)|996|999|Badis ibn al-Mansur|emir|Badis ibn al-Mansur
