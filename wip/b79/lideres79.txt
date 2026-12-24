@@ -1,0 +1,25 @@
+Frância Ocidental|843|849|Carlos, o Calvo|rei|Charles the Bald
+Frância Oriental|843|849|Luís, o Germânico|rei|Louis the German
+Grande Morávia|840|845|Mojmir I|príncipe|Mojmir I of Moravia
+Grande Morávia|846|849|Rastislau|rei|Rastislav of Moravia
+Império Bizantino|840|841|Teófilo|imperador|Theophilos (emperor)
+Império Bizantino|842|849|Miguel III|imperador|Michael III
+Califado Abássida|840|841|al-Mu'tasim|califa|Al-Mu'tasim
+Califado Abássida|842|846|al-Wathiq|califa|Al-Wathiq
+Califado Abássida|847|849|al-Mutawakkil|califa|Al-Mutawakkil
+Reino dos Pictos|843|849|Kenneth MacAlpin|rei|Kenneth MacAlpin
+Emirado de Córdoba|840|849|Abd al-Rahman II|emir|Abd al-Rahman II
+Emirado de Bari|847|849|Khalfun|emir|Khalfun
+Khorasan (taíridas)|840|843|Abdallah ibn Tahir|emir|Abdallah ibn Tahir al-Khurasani
+Khorasan (taíridas)|844|849|Tahir II|emir|Tahir ibn Abdallah
+Emirado Aglábida|840|840|al-Aghlab ibn Ibrahim|emir|Al-Aghlab ibn Ibrahim
+Emirado Aglábida|841|849|Muhammad I|emir|Muhammad I ibn al-Aghlab
+Reino Idríssida (Fez)|840|848|Ali I|emir|Ali ibn Idris
+Reino Idríssida (Fez)|849|849|Yahya I|emir|Yahya ibn Muhammad
+Dinastia Tang|840|845|Wuzong|imperador|Emperor Wuzong of Tang
+Dinastia Tang|846|849|Xuanzong|imperador|Emperor Xuānzong of Tang
+Império Tibetano|840|841|Langdarma|imperador|Langdarma
+Circuito de Guiyi (Dunhuang)|848|849|Zhang Yichao|governador|Zhang Yichao
+Reino Gurjara-Pratihara (Kannauj)|840|849|Mihira Bhoja|rei|Mihira Bhoja
+Império Rashtrakuta|840|849|Amoghavarsha I|rei|Amoghavarsha
+Weibo (clã He)|840|849|He Hongjing|governador|He Hongjing

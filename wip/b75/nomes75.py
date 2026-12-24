@@ -109,6 +109,8 @@ for n in T_('Mosul'): ren('925-934',n,ABB)
 # --- Vietnã: o clã Khúc até 930, os Han do Sul por um ano, Dương Đình Nghệ até 937, Kiều Công Tiễn até 938, Ngô Quyền até 944, Dương Tam Kha
 VI=um('Vietnã (dinastia Ngô)'); VIS=(('925-929','Vietnã (Tĩnh Hải quân, clã Khúc)'),('930','Han do Sul'),('931-936','Vietnã (Dương Đình Nghệ)'),('937','Vietnã (Kiều Công Tiễn)'),('944-949','Vietnã (Dương Tam Kha)'))
 for t_,n_ in VIS: ren(t_,VI,n_)
+# --- Flandres (a parte da Bélgica e do norte da França não vem das zonas)
+rt('925-949','Condado de Flandres','Condado de Flandres (Arnulfo I)')
 exec(open('africa75.py').read())
 for y in ANOS:
     for a in D[y]:

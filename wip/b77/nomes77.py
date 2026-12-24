@@ -123,6 +123,15 @@ for n in T_('Pechenegues'):
 ABB='Califado Abássida'; TUL=um('Egito e Síria (Tulúnidas)')
 corta('875-877','SYR LBN ISR PSX PSE JOR',None,ABB,[TUL]); ren('875-877',TUL,'Egito (Tulúnidas)')
 corta('878-898','SYR LBN ISR PSX PSE JOR',box(34,29,41,37),TUL,[ABB])
+# --- Flandres (a parte da Bélgica e do norte da França não vem das zonas)
+rt('875-878','Condado de Flandres','Condado de Flandres (Balduíno I)'); rt('879-899','Condado de Flandres','Condado de Flandres (Balduíno II)')
+# --- Hexi: Ganzhou e Liangzhou do circuito de Guiyi até os uigures (c. 894)
+rt('875-893','Reino Uigur de Ganzhou',um('Circuito de Guiyi'))
+# --- O Douro: Coimbra só em 878; Burgos em 884; Zamora em 893; Toro em 899-900. Antes, terra de fronteira sem governo seguro
+DUE='Vale do Douro (fronteira pouco povoada)'; ASA=um('Reino das Astúrias')
+corta('875-877','PRT',box(-9.0,39.9,-6.7,41.05),COR,[ASA]); corta('875-892','ESP',box(-6.6,41.0,-3.0,42.02),DUE,[ASA]); corta('893-898','ESP',box(-5.55,41.0,-3.0,41.95),DUE,[ASA]); corta('875-883','ESP',box(-4.3,42.0,-3.0,42.4),DUE,[ASA])
+# --- Essex de Wessex e Bedford da Mércia até o tratado de Alfredo e Guthrum (c. 879-886)
+corta('875-877','GBR',adm('GBR','Essex','Southend-on-Sea'),'Wessex (Alfredo, o Grande)',['Ânglia Oriental (exército dinamarquês)']); corta('875-876','GBR',adm('GBR','Bedford','Central Bedfordshire','Luton'),'Mércia (Ceolwulf II)',['Ânglia Oriental (exército dinamarquês)'])
 exec(open('africa77.py').read())
 for y in ANOS:
     for a in D[y]:

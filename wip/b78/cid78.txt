@@ -1,0 +1,62 @@
+Paris 2.35 48.86|850 Frância Oc;874 Frância Oc
+Aachen 6.08 50.78|850 Frância Méd;854 Frância Méd;855 Lotaríngia;868 Lotaríngia;870 Frância Or
+Metz 6.18 49.12|850 Frância Méd;855 Lotaríngia;870 Frância Or
+Verdun 5.38 49.16|850 Frância Méd;855 Lotaríngia;870 Frância Oc
+Cambrai 3.24 50.18|850 Frância Méd;855 Lotaríngia;870 Frância Oc
+Strasbourg 7.75 48.58|850 Frância Méd;855 Lotaríngia;870 Frância Or
+Reims 4.03 49.25|850 Frância Oc;874 Frância Oc
+Köln 6.96 50.94|850 Frância Méd;855 Lotaríngia;870 Frância Or
+Frankfurt 8.68 50.11|850 Frância Or;874 Frância Or
+Utrecht 5.12 52.09|850 Frância Méd;868 Lotaríngia
+Bruges 3.22 51.21|861 Frância Oc;862 Condado de Flandres (Balduíno I)
+Lyon 4.84 45.76|850 Frância Méd;855 Provença;863 Lotaríngia;870 Frância Oc
+Arles 4.63 43.68|850 Frância Méd;855 Provença;863 Reino da Itália;874 Reino da Itália
+Lausanne 6.63 46.52|855 Lotaríngia;859 Reino da Itália (Lu
+Milano 9.19 45.46|850 Reino da Itália (Lu;874 Reino da Itália (Lu
+Vannes -2.76 47.66|850 Bretanha (Nom;851 Bretanha (Eri;857 Bretanha (Sal;874 Bretanha (Pas
+Cherbourg -1.62 49.64|866 Frância Oc;867 Bretanha (Sal
+Benevento 14.78 41.13|850 Principado de Benevento (Radelc;851 Principado de Benevento (Radelg;854 Principado de Benevento (Ade
+Salerno 14.77 40.68|850 Principado de Salerno (Sico;853 Principado de Salerno (Ped;861 Principado de Salerno (Guaif
+Bari 16.87 41.12|870 Emirado de Bari;871 Principado de Benevento
+Taranto 17.24 40.47|850 Tarento;874 Tarento
+Enna 14.28 37.57|858 Império Bizantino;859 Emirado
+Siracusa 15.28 37.07|874 Império Bizantino
+Valletta 14.45 35.9|869 Império Bizantino;870 Emirado
+Oviedo -5.85 43.36|850 Reino das Astúrias (Ord;866 Reino das Astúrias (Afo
+León -5.57 42.6|855 Vale do D;856 Reino das Astúrias
+Porto -8.61 41.15|867 Vale do D;868 Reino das Astúrias
+Pamplona -1.64 42.82|850 Reino de Pamplona (Íñ;851 Reino de Pamplona (Gar
+Zaragoza -.88 41.65|851 Emirado de C;852 Banu Qasi;862 Emirado de C;871 Banu Qasi
+Tudela -1.6 42.06|850 Banu Qasi;862 Emirado de C;871 Banu Qasi
+Winchester -1.31 51.06|854 Wessex (Etelv;855 Wessex (Etelb;860 Wessex (Etelbe;865 Wessex (Etelr;871 Wessex (Alf
+Tamworth -1.7 52.63|851 Mércia (Be;852 Mércia (Bu;874 Mércia (Ce
+Norwich 1.3 52.63|854 Ânglia Oriental (Et;855 Ânglia Oriental (Ed;869 Ânglia Oriental (ex
+York -1.08 53.96|865 Nortúmbria (Osberht);866 Nortúmbria (Osberht e;867 Nortúmbria (Ec;873 Nortúmbria (Ri
+Bangor -4.13 53.23|850 Gwynedd (Rh;856 Gwynedd e;872 Gwynedd, P
+Novgorod 31.28 58.52|861 Eslavos;862 Rus (Rur
+Kiev 30.52 50.45|861 Polanos;862 Kiev
+Oslo 10.75 59.91|871 Noruega;872 Reino da Nor
+Reykjavik -21.9 64.13|873 Islândia (qu;874 Islândia (col
+Pliska 27.12 43.36|851 Bulgária (Pre;852 Bulgária (Bó
+Zalavár 17.16 46.67|860 Baixa Panônia (Pri;861 Baixa Panônia (Ko
+Knin 16.2 44.04|863 Ducado da Croácia (Trp;864 Ducado da Croácia (Dom
+Ani 43.57 40.51|861 Califado;862 Principado da Arm
+Divriği 38.12 39.37|852 Emirado de Mel;853 Paulicianos
+Diyarbakır 40.23 37.91|869 Califado;870 Diyar
+Cairo 31.24 30.04|867 Califado;868 Egito
+Basra 47.8 30.5|870 Califado;871 Revolta
+Isfahan 51.67 32.65|866 Califado;867 Isfahan
+Nishapur 58.8 36.21|850 Khorasan;872 Khorasan;873 Emirado Saf
+Herat 62.2 34.34|870 Khorasan;871 Emirado Saf
+Zaranj 61.86 30.96|853 Khorasan;854 Sistão;861 Emirado Saf
+Kabul 69.17 34.53|869 Reino Xahi;870 Emirado Saf
+Kandahar 65.71 31.61|864 Zunbis;865 Emirado Saf
+Bukhara 64.42 39.77|872 Samânidas;873 Império Sam
+Sari 53.06 36.57|863 Khorasan;864 Emirado Zai
+Multan 71.47 30.2|860 Sind;861 Emirado de Mul
+Srinagar 74.8 34.08|854 Caxemira;855 Reino da Cax
+Tiruchirappalli 78.7 10.79|861 Reino Pal;862 Reino Pan
+Hanói 105.85 21.03|862 Annam (pro;863 Annam (ocu;866 Vietnã
+Xi'an 108.95 34.27|850 Dinastia Tang;874 Dinastia Tang
+Wuwei 102.63 37.93|860 Tibetanos;861 Circuito de G
+Handan_Daming 115.15 36.28|869 Weibo (clã He;870 Weibo (clã Han

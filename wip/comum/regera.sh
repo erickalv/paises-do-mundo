@@ -17,3 +17,5 @@ passo 73 975 74
 passo 74 950 75
 passo 75 925 76
 passo 76 900 77
+passo 77 875 78
+passo 78 850 79

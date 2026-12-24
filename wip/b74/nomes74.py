@@ -124,6 +124,8 @@ VI=um('Đại Cồ Việt'); ren('950-964',VI,'Vietnã (dinastia Ngô)'); ren('9
 # --- Iraque dos búyidas
 BUJ=T_('Iraque (búyida')
 for n in BUJ: corta('950-966',quem(n),None,'Iraque (búyida Mu\'izz al-Dawla)',[n]); corta('967-974',quem(n),None,'Iraque (búyida Izz al-Dawla)',[n])
+# --- Flandres (a parte da Bélgica e do norte da França não vem das zonas)
+rt('950-964','Condado de Flandres','Condado de Flandres (Arnulfo I)'); rt('965-974','Condado de Flandres','Condado de Flandres (Arnulfo II)')
 exec(open('africa74.py').read())
 for y in ANOS:
     for a in D[y]:

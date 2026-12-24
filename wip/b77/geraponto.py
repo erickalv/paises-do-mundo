@@ -108,6 +108,7 @@ muda('pers',"""875-888 ab_, 889-899 sj_: Tabriz;Ardabil;Khoy;Urmia;Ahar;Mahabad;
 muda('tra',"""875-885 sf_, 886-891 rf_, 892-899 sf_: Merv;Serhetabad;Murghab
 875-881 sf_, 882-891 rf_, 892-899 sf_: Ashgabat;Sarakhs;Quchan;Mashhad
 875-899 sf_: Herat;Qala-i-Naw;Shindand;Obeh;Kushk;Bala Murghab
+875-879 sf_, 880-899 gz: Panjshir;Kabul;Charikar
 875-899 bj_: Taloqan;Kunduz;Khost wa Fereng;Baghlan;Balkh;Mazar-i-Sharif;Khulm;Aybak;Termez Leste;Maymana;Sheberghan;Andkhoy""")
 # Índia: os Pallava até 897; os Chola em Thanjavur, no vale do Kaveri desde 885; Madurai já dos Pandya
 muda('india',"""875-896 pa_, 897-899 cl_: Nellore;Kavali;Chittoor;Tirupati;Vellore;Chingleput;Arcot;Madras;Gingee;Tiruvannamalai;Villupuram;Tirupattur;Krishnagiri;Dharmapuri

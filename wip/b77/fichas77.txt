@@ -1223,7 +1223,7 @@ Sichuan (Chen Jingxuan)|Governo militar|de Chengdu, de Chen Jingxuan, irmão do 
 Tarento (sarracenos)|Praça|muçulmana do sul da Itália, retomada pelos bizantinos em 880|blank|Taranto
 Tianping e Taining (Zhu Xuan e Zhu Jin)|Governos militares|de Shandong, dos primos Zhu Xuan e Zhu Jin, tomados por Zhu Wen em 897|blank|Zhu Xuan
 Vanga (chefes locais)|Chefias|do sudeste de Bengala, antes da dinastia Chandra|blank|Vanga Kingdom
-Vengi (Vijayaditya III)|Reino|dos Chalukyas Orientais, do rei Vijayaditya III|blank|Gunaga Vijayaditya III
+Vengi (Vijayaditya III)|Reino|dos Chalukyas Orientais, do rei Vijayaditya III|blank|Eastern Chalukyas
 Volínios, buzhanos e ulíquios (tribos eslavas)|Tribos|eslavas do alto Bug e do Dniestre|blank|Volhynians
 Weibo (Le Yanzhen)|Governo militar|de Weizhou, de Le Yanzhen|blank|Le Yanzhen
 Weibo (clã Han)|Governo militar|de Weizhou, de Han Jian, morto em 883|blank|Han Jian (Weibo)
@@ -1244,3 +1244,4 @@ Zhedong (Liu Hanhong)|Governo militar|de Yuezhou, em Shaoxing, de Liu Hanhong, v
 Ânglia Oriental (Eohric)|Reino|dinamarquês, do rei Eohric|blank|Eohric of East Anglia
 Ânglia Oriental (Guthrum)|Reino|dinamarquês, de Guthrum, batizado com o nome de Athelstan|blank|Guthrum
 Ânglia Oriental (exército dinamarquês)|Território|ocupado pelos dinamarqueses, com reis anglos dependentes|blank|Kingdom of East Anglia
+Vale do Douro (fronteira pouco povoada)|Região|entre as Astúrias e o Emirado de Córdoba, sem governo seguro|blank|Repoblación

@@ -101,6 +101,8 @@ for n in T_('Reino da Abecásia'): ren('975-977',n,'Reino da Abecásia (Teodósi
 rt('975-979','Đại Việt','Đại Cồ Việt (dinastia Đinh)')
 BUJ=T_('Emirado Búyida (Baha','Iraque')
 for t_,n_ in (('975-976','Iraque (búyida Izz al-Dawla)'),('977-982','Emirado Búyida (Adud al-Dawla)'),('983-986','Iraque (búyida Samsam al-Dawla)'),('987-988','Emirado Búyida (Sharaf al-Dawla)'),('989-997','Iraque e Cuzistão (búyida Baha al-Dawla)')): [corta(t_,quem(n),None,n_,[n]) for n in BUJ]
+# --- Flandres (a parte da Bélgica e do norte da França não vem das zonas)
+rt('975-986','Condado de Flandres','Condado de Flandres (Arnulfo II)'); rt('987-999','Condado de Flandres','Condado de Flandres (Balduíno IV)')
 exec(open('africa73.py').read())
 for y in ANOS:
     for a in D[y]:

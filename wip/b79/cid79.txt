@@ -1,0 +1,29 @@
+Paris 2.35 48.86|840 Império Car;842 Império Car;843 Frância Oc
+Aachen 6.08 50.78|842 Império Car;843 Frância Méd;849 Frância Méd
+Frankfurt 8.68 50.11|842 Império Car;843 Frância Or
+Milano 9.19 45.46|842 Império Car;843 Reino da Itália (Lot;844 Reino da Itália (Lu
+Lyon 4.84 45.76|842 Império Car;843 Frância Méd
+Clermont-Ferrand 3.08 45.78|840 Aquitânia;847 Aquitânia;848 Frância Oc
+Poitiers .34 46.58|847 Aquitânia;848 Condado de Poit
+Rennes -1.68 48.11|842 Império Car;849 Frância Oc
+Vannes -2.76 47.66|840 Bretanha (Nom;849 Bretanha (Nom
+Bari 16.87 41.12|846 Principado de Ben;847 Emirado de Bari
+Capua 14.21 41.11|842 Condado de Cápua (Landulfo;843 Condado de Cápua (Landão
+Messina 15.55 38.19|842 Império Biz;843 Emirado
+Ragusa 14.72 36.92|847 Império Biz;848 Emirado
+Oviedo -5.85 43.36|841 Reino das Astúrias (Afo;842 Reino das Astúrias (Ram
+Tudela -1.6 42.06|841 Emirado de C;842 Banu Qasi
+York -1.08 53.96|840 Nortúmbria (Ean;841 Nortúmbria (Et;848 Nortúmbria (Et;849 Nortúmbria (Osb
+Oban -5.47 56.41|842 Dál Riata;843 Reino dos Pic
+Bangor -4.13 53.23|843 Gwynedd (Mer;844 Gwynedd (Rho
+Knin 16.2 44.04|844 Ducado da Croácia (Mis;845 Ducado da Croácia (Trp
+Zalavár 17.16 46.67|845 Panônia;846 Baixa Pan
+Kabul 69.17 34.53|842 Xahis;843 Reino Xahi
+Balkh 66.9 36.76|847 Khorasan;848 Balkh
+Dunhuang 94.66 40.14|841 Império Tib;842 Tibetanos;848 Circuito
+Lhasa 91.12 29.65|841 Império Tib;842 Tibete
+Changzhi 113.12 36.2|842 Dinastia Tang;843 Zhaoyi;844 Dinastia Tang
+Tianshui 105.72 34.58|848 Tibetanos;849 Dinastia Tang
+Bagan 94.86 21.17|848 Cidades;849 Reino de Pagan
+Thanjavur 79.13 10.79|847 Reino Pal;848 Reino Cho
+Cairo 31.24 30.04|840 Califado;849 Califado

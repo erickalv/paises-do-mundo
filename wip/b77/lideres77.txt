@@ -30,7 +30,7 @@ Egito e Síria (Tulúnidas)|878|883|Ahmad ibn Tulun|emir|Ahmad ibn Tulun
 Egito e Síria (Tulúnidas)|884|895|Khumarawayh|emir|Khumarawayh ibn Ahmad ibn Tulun
 Egito e Síria (Tulúnidas)|896|899|Harun ibn Khumarawayh|emir|Harun ibn Khumarawayh
 Emirado Aglábida|875|899|Ibrahim II|emir|Ibrahim II of Ifriqiya
-Revolta dos Zanj|875|882|Ali ibn Muhammad|chefe|Ali ibn Muhammad (Zanj leader)
+Revolta dos Zanj|875|882|Ali ibn Muhammad|chefe|Zanj Rebellion
 Emirado Saffárida|875|878|Ya'qub ibn al-Layth|emir|Ya'qub ibn al-Layth al-Saffar
 Emirado Saffárida|879|899|Amr ibn al-Layth|emir|Amr ibn al-Layth
 Império Samânida|875|891|Nasr I|emir|Nasr I
@@ -53,4 +53,4 @@ Império Rashtrakuta|875|877|Amoghavarsha I|rei|Amoghavarsha
 Império Rashtrakuta|878|899|Krishna II|rei|Krishna II
 Reino Pallava|879|896|Aparajita|rei|Aparajitavarman
 Kiev (Askold e Dir)|875|881|Askold e Dir|chefes|Askold and Dir
-Circuito de Guiyi (Dunhuang)|890|893|Suo Xun|governador|Suo Xun
+Circuito de Guiyi (Dunhuang)|890|893|Suo Xun|governador|Guiyi Circuit
