@@ -77,6 +77,7 @@ MAN_=' '.join(a for a in ('IMN','GBR') if a in D[1290]); MANG=NE['IMN'] if 'IMN'
 SUE_=um('Reino da Suécia'); ren('1275-1289',SUE_,'Reino da Suécia (Magnus Ladulås)'); corta('1275-1292','RUS FIN',bola(28.75,60.71,.9),'República de Novgorod',[SUE_,'Reino da Suécia (Magnus Ladulås)'])
 # --- Bálcãs: Bulgária de Constantino Tikh (1277), Ivailo (1279), Ivan Asen III, Jorge I Terter (1280-1292), Smilets (1298) e Chaka (1299); Skopje bizantina até 1282; Atenas dos de la Roche; Tessália de João I até 1289; Épiro de Nicéforo I até c. 1297
 for t,q in (('1275-1277','Constantino Tikh'),('1278','Ivailo'),('1279','Ivan Asen III'),('1280-1291','Jorge I Terter'),('1292-1297','Smilets'),('1298-1299','Ivan II e Chaka')): rt(t,'Império Búlgaro',f'Império Búlgaro ({q})')
+for t,q in (('1275-1277','Constantino Tikh'),('1278','Ivailo'),('1279','Ivan Asen III'),('1280-1290','Jorge I Terter')): corta(t,'BGR SRB ROU',None,f'Império Búlgaro ({q})',['Despotado de Vidin (Shishman)'])   # Shishman com a proteção tártara desde 1291. Wikipedia: Shishman of Vidin
 BIZ='Império Bizantino'; TES=T_('Tessália'); [ren('1275-1288',n,'Tessália (João I Ducas)') for n in TES]; EPI=T_('Despotado do Épiro'); [ren('1275-1296',n,'Despotado do Épiro (Nicéforo I)') for n in EPI]
 SRK='Reino da Sérvia'; corta('1275-1281','MKD KOS SRB',NE['MKD'],BIZ,[SRK])
 # --- Levante: condado de Trípoli até abril de 1289; Latakia do principado de Antioquia até abril de 1287; reino de Jerusalém no litoral até maio-agosto de 1291
@@ -90,6 +91,12 @@ MJP=T_('Majapahit','Império Majapahit'); [ren('1275-1291',n,'Reino de Singhasar
 LNA=um('Reino de Lan Na'); ren('1275-1291',LNA,'Reino de Ngoenyang (Mangrai)'); corta('1275-1291','THA',adm('THA','Lamphun','Lampang').union(bola(98.99,18.79,.35)),'Hariphunchai',['Reino de Ngoenyang (Mangrai)'])
 # --- Moscou de Daniel e dos filhos: principado pequeno dentro das terras do grão-príncipe de Vladimir até 1327 (funda.txt dá o nome Vladimir ao grão-principado). Wikipedia: Principality of Moscow, Daniel of Moscow, Yury of Moscow
 corta('1283-1299','RUS',bola(37.6,55.75,.6),'Principado de Moscou',[GPM])
+# --- Vale do Pó e Romanha: Módena dos Este desde 1288 e Reggio desde 1290; Piacenza de Alberto Scotti desde 1290; Cremona dos Cavalcabò desde 1276; a Romanha só é do papa desde 1278, com Rodolfo I; Malatesta em Rimini desde 1295, Ordelaffi em Forlì desde 1296, Maghinardo Pagani em Faenza e Imola desde c. 1291. Wikipedia: Modena, Reggio Emilia, Piacenza, Cremona, Romagna
+corta('1275-1287','ITA',adm('ITA','Modena'),'Comuna de Módena',['Marquesado de Ferrara']); corta('1275-1289','ITA',adm('ITA','Reggio Emilia'),'Comuna de Reggio',['Marquesado de Ferrara'])
+corta('1275-1289','ITA',None,'Comuna de Piacenza',['Senhorio de Piacenza (Scotti)']); corta('1275','ITA',None,'Comuna de Cremona',['Senhorio de Cremona (Cavalcabò)'])
+for t_,n_ in (('1275-1294',T_('Senhorio de Rimini')),('1275-1295',T_('Forlì')),('1275-1290',['Faenza e Imola (Maghinardo Pagani)'])):
+    corta(t_,'ITA',None,'Estados Papais',n_)
+corta('1275-1277','ITA',adm('ITA','Forlì-Cesena','Rimini','Ravenna').union(bola(11.71,44.36,.2)),'Comunas da Romanha',['Estados Papais'])
 exec(open('africa61.py').read())
 for y in ANOS:
     for a in D[y]:

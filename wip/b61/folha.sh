@@ -1,0 +1,3 @@
+#!/bin/bash
+# folhas de conferência: folha.sh arquivo.pkl nome vista...
+f=$1; n=$2; shift 2; python3 mapa31.py $f /tmp/$n.jpg "$@"

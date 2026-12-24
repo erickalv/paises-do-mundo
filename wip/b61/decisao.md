@@ -12,10 +12,13 @@
 - **Otacar II** com Áustria, Estíria, Caríntia e Carníola até novembro de 1276. **Habsburgos** na Áustria desde dezembro de 1282; a Caríntia vai a Meinhard em 1286.
 - **Sicília e Nápoles** um só reino até as Vésperas (março de 1282). Os sicilianos tiveram praças na Calábria; não estão desenhadas.
 - **Polônia partilhada:** Cracóvia e Sandomierz, Grande Polônia, Cujávia com Sieradz e Łęczyca, Mazóvia e Pomerélia. Entre 1291 e 1292 Sandomierz ficou com Łokietek; o mapa já a dá a Venceslau II.
+- **Romanha:** do papa só desde 1278, quando Rodolfo I cedeu a região; antes, comunas do reino imperial da Itália. **Rimini** dos Malatesta desde 1295, **Forlì** dos Ordelaffi desde 1296, **Faenza e Imola** de Maghinardo Pagani desde 1291.
+- **Vale do Pó:** Módena dos Este desde 1288, Reggio desde 1290; Piacenza de Alberto Scotti desde 1290; Cremona dos Cavalcabò desde 1276. Antes, comunas.
 
 ## Europa central e oriental
 - **Sudóvios** livres até 1282, **semigálios** em revolta de 1279 a 1289. **Vyborg** sueca desde 1293.
 - **Šubić** na Croácia desde 1293 (data aproximada) e na Bósnia em 1299. **Dragutin** no norte da Sérvia desde 1282, em Belgrado e na Bósnia oriental desde 1284. **Braničevo** de Drman e Kudelin até 1291.
+- **Vidin** com os tsares búlgaros até 1290 e com Shishman desde 1291 (data aproximada).
 - **Nogai** governava o oeste da Horda de Ouro de fato, mas em nome dela: fica dentro da Horda.
 - **Albânia** angevina no litoral até 1280–1287, conforme o lugar; Durazzo sérvia em 1296.
 

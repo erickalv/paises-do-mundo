@@ -1,5 +1,5 @@
 # Correções dos nomes por peça, 1300-1324. A divisão parte da de 1325 já corrigida (bloco 1325-1349) e muda só o que era diferente.
-# Datas em 31/dez; artigos citados em docs/decisoes/2026-12-23-bloco-1300-1324.md.
+# Datas em 31/dez; artigos citados em docs/decisoes/2026-12-24-bloco-1300-1324.md.
 AH,IO,IR,QI,PRU='Monarquia de Habsburgo','Império Otomano','Império Russo','Império Qing','Brandemburgo-Prússia'
 T='1300-1324'; COI='Índia (Companhia Inglesa das Índias Orientais)'; NADA=None   # NADA: fica o mapa do app
 def cl(n,y):
@@ -56,7 +56,7 @@ POM_=NE['POL'].intersection(box(17.0,53.35,19.3,54.9)); corta('1300-1305','POL',
 # --- Império: Habsburgo de Alberto I até maio de 1308; Boêmia de Venceslau II, III, Rodolfo, Henrique e João; Lusácias e Brandemburgo dos Ascânios até 1319
 HFB='Terras dos Habsburgo (Frederico, o Belo)'; ren('1300-1307',HFB,'Terras dos Habsburgo (Alberto I)'); HTK='Tirol, Caríntia e Carníola (Henrique)'; ren('1300-1309',HTK,'Tirol, Caríntia e Carníola (filhos de Meinhard II)')
 ren('1300-1305',BOL,'Reino da Boêmia (Venceslau II e III)'); ren('1306',BOL,'Reino da Boêmia (Rodolfo de Habsburgo)'); ren('1307-1309',BOL,'Reino da Boêmia (Henrique da Caríntia)')
-BRA=T_('Marca de Brandemb','Margraviato de Brandemb','Eleitorado de Brandemb'); BRW='Marca de Brandemburgo (dinastia ascânia)'
+BRA=[n for n in T_('Marca de Brandemb','Margraviato de Brandemb','Eleitorado de Brandemb') if 'Ansbach' not in n and 'Kulmbach' not in n]; BRW='Marca de Brandemburgo (dinastia ascânia)'
 for n in BRA: ren('1300-1319',n,BRW); ren('1320-1322',n,'Marca de Brandemburgo (interregno)')
 corta('1300-1318','DEU POL',bola(14.85,51.15,.42),BRW,[BOL,'Reino da Boêmia (Venceslau II e III)','Reino da Boêmia (Rodolfo de Habsburgo)','Reino da Boêmia (Henrique da Caríntia)','Ducados de Świdnica e Jawor']+T_('Alta Lus'))
 TUR=T_('Turíngia e Meissen','Meissen'); [ren('1300-1306',n,'Turíngia e Meissen (disputados entre os Wettin e o rei)') for n in TUR]; [ren('1307-1322',n,'Turíngia e Meissen (Frederico I)') for n in TUR]
@@ -96,7 +96,7 @@ ROD=T_('Rodes'); [ren('1300-1309',n,BIZ) for n in ROD]
 # --- Oriente: Ilcanato inteiro; Chagatai com o reino de Kaidu e Chapar até 1306
 GEO_=T_('Reino da Geórgia'); corta('1300-1324','GEO',box(41.5,41.7,43.4,43.3),'Reino de Imereti',GEO_)
 [ren('1300-1324',n,CHA) for n in T_('Mogulistão','Kashgar e Khotan')]   # o Mogulistão só nasce em 1347
-corta('1300-1305','KAZ KGZ CHN MNG',Polygon([(74.2,43.0),(76.5,42.7),(80.2,42.1),(84.5,43.2),(88.5,44.4),(91.5,46.0),(90.0,48.3),(87.3,49.2),(83.0,50.3),(79.5,50.8),(76.0,49.2),(73.8,46.6)]),'Ulus de Ögedei (Kaidu e Chapar)',None)
+corta('1300-1305','KAZ KGZ CHN MNG',Polygon([(74.0,42.2),(76.5,42.2),(80.2,42.1),(84.5,43.2),(88.5,44.4),(91.5,46.0),(90.0,48.3),(87.3,49.2),(83.0,50.3),(79.5,50.8),(76.0,49.2),(73.8,46.6),(71.0,44.2),(69.6,43.2),(69.9,42.4),(71.5,42.3)]),'Ulus de Ögedei (Kaidu e Chapar)',None)
 # --- Índia e sudeste da Ásia: as anexações de Délhi e os reinos entram por cidades em zonas60.py; Hue de Champa até 1306; Myinsaing até 1312; Kurunegala desde c. 1300
 corta('1300-1305','VNM',adm('VNM','Quảng Trị','Thừa Thiên - Huế'),'Champa',T_('Đại Việt'))
 rt('1300-1312','Reino de Pinya','Reino de Myinsaing'); rt('1300-1314','Reino de Sagaing','Reino de Myinsaing'); rt('1313-1314','Reino de Sagaing','Reino de Pinya')
@@ -106,6 +106,18 @@ corta('1308-1312','UKR RUS',None,HOO,['Gazária (colônias genovesas)'])
 corta('1300','RUS',bola(37.6,55.75,.6),'Principado de Moscou',[GPM]); corta('1301','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3)]),'Principado de Moscou',[GPM]); corta('1302','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4)]),'Principado de Moscou',[GPM]); corta('1303-1324','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4),bola(36.02,55.5,.35)]),'Principado de Moscou',[GPM])
 MOS_='Principado de Moscou'; corta('1300','RUS',bola(38.78,55.08,.3),RIA,[MOS_,GPM]); corta('1300-1301','RUS',bola(38.85,56.74,.4),GPM,[MOS_]); corta('1300-1302','RUS',bola(36.02,55.5,.35),SMO,[MOS_,GPM])   # a base de 1325 já traz o principado inteiro
 corta('1300-1324','GRC',box(20.2,37.55,21.05,38.9),'Cefalônia e Zacinto (Orsini)',None)   # com Lêucade desde 1295. Wikipedia: County Palatine of Cephalonia and Zakynthos, Lefkada
+for t_ in ('1300-1308','1311-1317'): corta(t_,'DZA',None,'Haféssidas de Bugia e Constantina',['Reino Haféssida de Túnis'])   # Wikipedia: Hafsids of Béjaïa
+corta('1301-1324','RUS',bola(38.78,55.08,.3),MOS_,[RIA])   # Kolomna
+# --- Vale do Pó: Módena e Reggio dos Este até janeiro de 1306; Parma de Giberto da Correggio de 1303 a 1316; Piacenza de Alberto Scotti até 1313; Cremona dos Cavalcabò até novembro de 1322; papais só desde 1322 (Reggio em 1326)
+EPA_=T_('Estados Papais'); BON_=T_('Senhorio de Mântua'); MI_=tem('Senhorio de Milão'); FER_='Marquesado de Ferrara'
+corta('1300-1305','ITA',adm('ITA','Modena'),FER_,BON_+EPA_); corta('1306-1311','ITA',adm('ITA','Modena'),'Comuna de Módena',BON_+EPA_)
+corta('1300-1305','ITA',adm('ITA','Reggio Emilia'),FER_,EPA_); corta('1306-1324','ITA',adm('ITA','Reggio Emilia'),'Comuna de Reggio',EPA_)
+corta('1300-1302','ITA',adm('ITA','Parma'),'Comuna de Parma',EPA_); corta('1303-1315','ITA',adm('ITA','Parma'),'Senhorio de Parma (Giberto da Correggio)',EPA_); corta('1316-1321','ITA',adm('ITA','Parma'),'Comuna de Parma',EPA_)
+corta('1300-1312','ITA',adm('ITA','Piacenza'),'Senhorio de Piacenza (Scotti)',EPA_); corta('1313-1321','ITA',adm('ITA','Piacenza'),'Senhorio de Milão (Visconti)',EPA_)
+corta('1300-1321','ITA',adm('ITA','Cremona'),'Senhorio de Cremona (Cavalcabò)',['Senhorio de Milão (Visconti)','Senhorio de Milão (Della Torre)'])
+corta('1300-1301','ITA',adm('ITA','Ravenna').union(bola(11.71,44.36,.2)),'Faenza e Imola (Maghinardo Pagani)',['Imola (Alidosi)','Faenza (Manfredi)']); corta('1302-1312','ITA',None,'Estados Papais',['Faenza (Manfredi)']); corta('1311-1324','ITA',None,'Estados Papais',['Imola (Alidosi)'])
+# --- Vidin dos Shishman, semi-independente até Miguel virar tsar em 1323. Wikipedia: Shishman of Vidin
+corta('1300-1322','BGR SRB ROU',adm('BGR','Vidin','Montana').union(box(21.6,43.4,22.9,44.8)),'Despotado de Vidin (Shishman)',['Império Búlgaro (Teodoro Svetoslav)','Império Búlgaro (Jorge II)','Império Búlgaro (João Alexandre)'])
 exec(open('africa60.py').read())
 for y in ANOS:
     for a in D[y]:

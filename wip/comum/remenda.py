@@ -9,7 +9,8 @@ OIR,ZUN={'Oirates (dörbetes, torgutes, khoshut e zungares)'},{'Canato Zungar'}
 UZB="Canato Uzbeque (Abu'l-Khayr)"; CAZ,QUI,TAS='Canato Cazaque','Quirguizes do norte (vale do Chu e Issyk-Kul)','Tasquente (cã Mahmud, mogóis)'; AKS='@80.26,41.17'
 MOG_=[(1000,1486,AKS),(1487,1502,TAS),(1503,1510,AKS)]   # Yunus Khan; o filho Mahmud, de Tasquente, até 1503; os mogóis perdem a região até 1510-1511
 PERU='Senhorios da costa central e sul do Peru (Ichma, Chincha e outros)'
-FUNDO=[(1100,1437,PERU,Polygon([(-78.2,-10.6),(-77.4,-10.75),(-77.15,-11.3),(-76.85,-11.9),(-76.5,-12.5),(-76.1,-12.9),(-75.85,-13.3),(-75.55,-13.75),(-75.3,-14.2),(-75.0,-14.7),(-74.55,-15.2),(-74.2,-15.6),(-73.2,-15.95),(-72.3,-16.0),(-72.2,-16.6),(-72.4,-17.0),(-74.0,-16.6),(-75.8,-15.6),(-76.9,-13.8),(-78.2,-11.4)]),'PER')]   # terra que o mapa de baixo dá a quem já não existia (Wari, até 1437): (ano1, ano2, nome, área, país). Wikipedia: Ichma culture, Chincha culture
+FUNDO=[(1100,1437,PERU,Polygon([(-78.2,-10.6),(-77.4,-10.75),(-77.15,-11.3),(-76.85,-11.9),(-76.5,-12.5),(-76.1,-12.9),(-75.85,-13.3),(-75.55,-13.75),(-75.3,-14.2),(-75.0,-14.7),(-74.55,-15.2),(-74.2,-15.6),(-73.2,-15.95),(-72.3,-16.0),(-72.2,-16.6),(-72.4,-17.0),(-74.0,-16.6),(-75.8,-15.6),(-76.9,-13.8),(-78.2,-11.4)]),'PER'),
+    (1300,1308,'Emirado de Granada',box(-5.4,36.05,-5.3,36.2),'GIB'),(1309,1332,'Coroa de Castela',box(-5.4,36.05,-5.3,36.2),'GIB'),(1333,1373,'Sultanato Merínida',box(-5.4,36.05,-5.3,36.2),'GIB')]   # terra que o mapa de baixo dá a quem já não existia (Wari, até 1437; Gibraltar): (ano1, ano2, nome, área, país). Wikipedia: Ichma culture, Chincha culture
 FRI='Frísia (comunidades livres)'
 OTO_={'Império Otomano (Süleyman Çelebi)','Império Otomano (Musa Çelebi)','Império Otomano (Mehmed Çelebi)','Império Otomano (İsa Çelebi)'}
 FRB={'Reino da França','França (Carlos VI, sob Henrique V)','França (Henrique VI da Inglaterra)','Estado Borgonhês (Filipe, o Ousado)','Estado Borgonhês (João sem Medo)','Estado Borgonhês (Filipe, o Bom)'}
@@ -309,10 +310,21 @@ def regras(NE):
     (box(8.1,40.45,8.45,40.72),Comeca({'Coroa de Aragão'}),[(1102,1353,'Alghero (Doria)')]),   # tomada por Pedro IV em 1353-1354. Wikipedia: Alghero
     (Point(12.43,50.99).buffer(.17),Comeca({'Landgraviato da Turíngia'}),[(1382,1481,'@12.37,51.34')]),   # Altenburg e o Osterland ficaram com o ramo de Meissen nas partilhas de 1382 e 1445. Wikipedia: Division of Altenburg
     (box(91.4,21.9,92.4,22.95),Comeca({'Sultanato de Bengala'}),[(1204,1339,'@91.28,23.83'),(1340,1351,'@90.6,23.65')]),   # Chittagong: tomada por Fakhruddin, de Sonargaon, em 1340; de Ilyas Shah em 1352. Wikipedia: History of Chittagong
-    (box(72.5,14.5,81,21.5),{'Sultanato Bahmânida'},[(1300,1346,'Sultanato de Délhi (dinastia Tughlaq)')]),   # fundado em agosto de 1347
+    (box(72.5,14.5,81,21.5),{'Sultanato Bahmânida'},[(969,1311,'Kadambas de Goa'),(1312,1346,'@77.21,28.65')]),   # Goa: dos kadambas até Malik Kafur, sob Délhi desde 1312; o sultanato é de agosto de 1347. Wikipedia: Goa, Kadambas of Goa
     (Point(34.75,-20.15).buffer(.3),{'Povos bantos'},[(1200,1504,'Sultanato de Kilwa')]),   # Sofala. Wikipedia: Sofala, Kilwa Sultanate
     (Point(7.36,49.25).buffer(.2),Comeca({'Alta Baviera','Eleitorado do Palatinado','Baviera'}),[(1190,1393,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # condado próprio até 1394. Wikipedia: County of Zweibrücken
+    (Point(38.78,55.08).buffer(.22),Comeca({'Grão-Principado de Riaz'}),[(1301,1520,'@37.6,55.75')]),   # Kolomna: de Moscou desde 1301. Wikipedia: Kolomna
     (box(28.2,11.9,31.5,15.6).intersection(NE['SDN']),{'Sultanato Funje','Reino de Alódia (Soba)'},[(1276,1699,'Cordofão (chefias locais)')]),   # os funjes só chegam no começo do século XVIII. Wikipedia: Kordofan, Alodia
+    (box(57.0,36.2,64.2,39.2).intersection(NE['TKM']),{'Tribos turcomanas'},[(1256,1335,'@59.61,36.29')]),   # Merv, Nisa e Sarakhs: dos ilcãs. Wikipedia: Merv
+    (box(60.5,36.2,64.2,38.6).intersection(NE['TKM']),{'Tribos turcomanas'},[(1344,1394,'@62.2,34.35')]),   # Merv: dos Kart de Herat e, com Herat, de Timur
+    (box(26.5,42.5,29.8,45.5),{'Despotado da Dobruja'},[(1186,1339,'@25.64,43.08')]),   # Balik só aparece por volta de 1340. Wikipedia: Despotate of Dobruja
+    (Point(19.2,41.93).buffer(.12),{'República de Veneza'},[(1186,1404,'@19.3,42.44')]),   # Ulcinj: da Sérvia e dos Balšić até 1405
+    (box(5.95,51.15,6.35,51.6),Comeca({'Flandres','Condado de Flandres'}),[(1096,1344,'@5.91,51.98')]),   # Venlo: de Gueldres
+    (Point(10.63,44.7).buffer(.4).intersection(box(10.2,44.2,10.85,45.0)),{'Estados Papais'},[(1325,1325,'Comuna de Reggio')]),   # anexada pelo legado em 1326. Wikipedia: Reggio Emilia
+    (Point(9.69,45.36).buffer(.12),Comeca({'Senhorio de Milão'}),[(1185,1334,'Comuna de Crema')]),   # Wikipedia: Crema, Lombardy
+    (box(7.9,44.7,8.45,45.08),{'Comuna de Asti'},[(1314,1338,'@7.55,44.39')]),   # deu-se a Roberto de Nápoles em 1314, retomada em 1339. Wikipedia: Asti
+    (Point(11.71,44.36).buffer(.25),{'Imola (Alidosi)'},[(1311,1333,'Estados Papais')]),   # Alidosi de novo em 1334. Wikipedia: Alidosi
+    (Point(15.58,-9.67).buffer(.3),{'Povos bantos'},[(1683,1837,'Angola (Portugal)')]),   # Pungo Andongo: presídio português desde 1671, sem interrupção. Wikipedia: Pungo Andongo
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Timúrida de Herat':1405,'Reino de Madurai (naiaques)':1529,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
@@ -320,6 +332,9 @@ NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Tim
 FICHA={'Cefalônia e Zacinto (casa de Anjou)':('Condado','de João de Gravina, desde 1325, e de Roberto de Tarento, príncipes da casa real de Nápoles; cedido a Leonardo Tocco em 1357','blank','County Palatine of Cephalonia and Zakynthos','Cristianismo ortodoxo'),
 'Lêucade (Brienne e Zorzi)':('Senhorio','de Gualtério de Brienne desde 1331 e do veneziano Graziano Zorzi, seu governador e depois feudatário; dos Tocco em 1362','blank','Lefkada','Cristianismo ortodoxo'),
 'Cordofão (chefias locais)':('Chefias independentes','nubas, dajus e povos árabes, entre o Nilo Branco e o Darfur; tributários dos funjes só desde o começo do século XVIII','blank','Kordofan','Religiões tradicionais'),
+'Kadambas de Goa':('Reino','ramo de Goa dos kadambas, vassalo dos chalukyas, dos yadavas e independente entre uns e outros; Malik Kafur saqueou a capital no começo do século XIV','blank','Kadambas of Goa','Hinduísmo'),
+'Comuna de Reggio':('Comuna','livre dos Este desde 1306; tomada pelo legado do papa em 1326','blank','Reggio Emilia','Cristianismo católico'),
+'Comuna de Crema':('Comuna','reconstruída desde a paz de Constança (1183); dos Visconti desde 1335','blank','Crema, Lombardy','Cristianismo católico'),
 'Alghero (Doria)':('Senhorio','porto fortificado dos Doria, família genovesa, até a conquista aragonesa de 1353-1354','blank','Alghero','Cristianismo católico'),
 PERU:('Reinos e senhorios independentes','vales da costa depois do fim de Wari: Ichma em Lima e Pachacámac, Chincha e outros mais ao sul; tomados pelos incas no século XV','blank','Ichma culture','Religiões tradicionais'),
 'Principado-Bispado de Cambrai':('Principado-Bispado do Sacro Império Romano','do bispo desde 1007, entre a França, o Hainaut e a Flandres; com bispos da casa da Borgonha desde 1439','blank','Prince-Bishopric of Cambrai','Cristianismo católico'),
@@ -372,12 +387,13 @@ def remenda(B,E,_p,cria,NE,a,b):
             else: k=cria(novo); c|={x for f in B if f['e']==k for x in (f['y0'],f['y1']+1) if y0<x<=y1}
             c=sorted(c)
             for m,n in zip(c,c[1:]):
-                n-=1; zz=0; e=D[m] if novo[0]=='@' else cria(novo); assert e,('sem dono',novo,m); G=[]
+                n-=1; zz=0; e=D[m] if novo[0]=='@' else cria(novo); G=[]   # e None: o ponto é do mapa do app; a terra só sai de quem a tinha
                 for f in [f for f in B if f['e'][:2]=='c-' and f['e']!=e and f['y0']<=m<=f['y1'] and nome(f['e'],m) in de and toca(f)]:
                     q=lembra(('q',i_),(f['g'],),lambda: limpa(ok(f['g']).intersection(area)))
                     if q.area<1e-4: continue
                     parte(f,m,n); G.append(q); zz=max(zz,int(bool(f['z']))); f['g']=lembra(('d',i_),(f['g'],),lambda: limpa(ok(f['g']).difference(area)))
-                if not G: continue
+                if G and not e: print('remenda',m,n,'/'.join(sorted(de))[:40],'-> mapa do app',round(sum(q.area for q in G),2))
+                if not G or not e: continue
                 G=lembra('G',tuple(G),lambda: unary_union([q.buffer(.002) for q in G])); T=[f for f in B if f['e']==e and f['y0']<=n and f['y1']>=m]; T=[f for f in T if not f['z']] or T; falta=set(range(m,n+1))
                 for f in T:
                     if not set(range(max(m,f['y0']),min(n,f['y1'])+1))<=falta: continue
@@ -389,8 +405,8 @@ def remenda(B,E,_p,cria,NE,a,b):
                 anos.setdefault(e,set()).update(range(m,n+1)); print('remenda',m,n,'/'.join(sorted(de))[:40],'->',nome(e,m),round(G.area,2))
     for y0,y1,n,area,pais in FUNDO:
         y0,y1=max(y0,a),min(y1,b); e=cria(n) if y0<=y1 else None
-        if e and not any(f['e']==e and f['y0']<=y0 and f['y1']>=y1 for f in B):
-            tem=[f for f in B if f['e']==e]; falta=[y for y in range(y0,y1+1) if not any(f['y0']<=y<=f['y1'] for f in tem)]
+        if e:
+            tem=[f for f in B if f['e']==e and f['g'].intersects(area) and f['g'].intersection(area).area>.5*area.intersection(NE[pais]).area]; falta=[y for y in range(y0,y1+1) if not any(f['y0']<=y<=f['y1'] for f in tem)]
             if falta: B.append(dict(y0=falta[0],y1=falta[-1],c=0,z=1,e=e,g=_p(area.intersection(NE[pais])),f='remenda.py (terra sem governo próprio no mapa de baixo)')); anos.setdefault(e,set()).update(falta); print('remenda fundo',falta[0],falta[-1],n)
     SOME={'Império Mogol','Império Suri','Sultanato de Délhi (dinastia Lodi)'}   # formas de fundo, cobertas por outras: antes da fundação vale o mapa do app
     for f in [f for f in B if f['e'][:2]=='c-' and (f['g'].area<(.1 if f['z'] else .05) or nome(f['e'],f['y0']) in SOME)]:
