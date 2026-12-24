@@ -38,6 +38,12 @@
 - **Títulos:** Fulda principesca desde 1221 e Kempten desde 1213; Montbéliard como condado até 1443; Nassau como condados até 1651.
 - **Karelia de Priozersk** é de Novgorod, **Łowicz e Sochaczew** da Masóvia, **Guben e Cottbus** da Boêmia no século 14, **Bergstrasse** de Mogúncia, a **Maremma** de Pisa até 1406, o **alto Oglio** de Bréscia, **Gjakova** da Sérvia e dos Branković. Eram os erros conhecidos do bloco 1250–1274.
 - **Uri** não é dos Habsburgo nem de Berna: entra na Suíça em 1291; antes aparece entre os Estados menores do Império.
+- **Nome no mapa contra o ano de fundação:** `fundacao.py` compara o primeiro ano de cada nome com o início dado na ficha do artigo. Corrigidos: os principados-bispados de Bamberg (1245), Hildesheim (1235), Osnabrück (1225), Eichstätt (1305) e Freising (1294), antes disso bispados; Pskov como cidade autônoma sob Novgorod até o tratado de Bolotovo (1348); Bahrein dos uiúnidas até 1252; Arracão com a capital em Parein até 1236; Yaroslavl só desde 1218 e Suzdal desde 1255, antes terra de Vladimir; Baviera-Straubing só desde 1353; Saxe-Lauenburgo só desde 1296, antes parte do ducado da Saxônia; Oświęcim da Silésia até 1314; cherokees como povo até 1793.
+- **Governos que apareciam antes de existir** (`nasce.txt`): Niceia, Império Latino e Filipópolis (1204), Império Mongol (1206), Ordem Teutônica na Alemanha (1219), Lituânia unida (1236), merínidas (1244), Samtskhe e colônias genovesas da Crimeia (1266), Maiorca (1276). A Trácia do norte é bizantina até 1203.
+- **Governante de outro ano num pedaço pequeno** (`nomesdobro.py`): Bulgária em 1241-1249 e 1325-1330, Épiro em 1268-1271, Delfinado em 1325-1348, Bengala em 1415-1436, Đại Việt em 1407-1413, Toungoo em 1510-1538, rajputes em 1550-1561, Marrocos em 1554-1658, deserto do Egito em 1688-1797.
+- **Latakia e Jabala** são de Alepo de julho de 1188 até os francos voltarem em 1260; antes o mapa as deixava com Antioquia.
+- **Bundelkhand** leva o nome dos chandelas até 1314 (último rei documentado em 1315); os bundelas só aparecem depois.
+- **Dúvida registrada:** Kalinjar e Mahoba caíram para os ghúridas em 1202 e voltaram aos chandelas por volta de 1205; o mapa não mostra o intervalo.
 
 ## Provas
 @PROVA@

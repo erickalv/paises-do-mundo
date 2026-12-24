@@ -92,9 +92,10 @@ corta('1175-1181','SYR',SYJ,'Mosul (zênguidas)',[AAD]); corta('1175-1192',LEV,N
 REJ=um('Reino de Jerusalém'); TRP=um('Condado de Trípoli'); ANT=um('Principado de Antioquia'); RJ=cl('Kingdom of Jerusalem',1180).buffer(.02); lit=lambda *q:unary_union([bola(*p) for p in q])
 corta('1175-1186','ISR PSX LBN JOR',RJ.intersection(unary_union([NE[a] for a in 'ISR PSX LBN JOR'.split()])).difference(cl('County of Tripoli',1180)),'Reino de Jerusalém',None); corta('1175-1186','LBN SYR',cl('County of Tripoli',1180).buffer(.02),TRP,None); corta('1175-1187','SYR',bola(35.79,35.52,.14),ANT,None)
 TIR=lit((35.2,33.27,.12)); corta('1187-1190','ISR LBN PSX',None,SLD,[REJ]); corta('1187-1190','LBN',TIR,'Reino de Jerusalém (Tiro)',None); corta('1187','JOR',lit((35.7,31.18,.1)),'Reino de Jerusalém (Tiro)',None); corta('1187-1188','JOR',lit((35.56,30.53,.1)),'Reino de Jerusalém (Tiro)',None)
+corta('1175-1186','ISR PSX',box(34.2,31.3,35.45,33.2),'Reino de Jerusalém',[SLD]); ren('1175-1186',REJ,'Reino de Jerusalém'); corta('1188-1192','SYR',bola(35.79,35.52,.16),SLD,[ANT]); corta('1193-1199','SYR',bola(35.79,35.52,.16),ALE,[ANT])
 corta('1191-1196','LBN',lit((35.5,33.88,.2)),SLD,[REJ]); corta('1193-1196','LBN',lit((35.5,33.88,.2)),'Beirute (Usama, emir aiúbida)',[SLD]); corta('1191-1196','ISR',lit((34.76,32.05,.12),(34.81,32.2,.1),(34.89,32.5,.09)),REJ,None); corta('1187-1196','LBN',lit((35.65,34.12,.1)),SLD,[TRP])
 # --- Índia: os chahamanas de Ajmer até a segunda batalha de Tarain (1192)
-corta('1175-1191','IND',adm('IND','Rajasthan').intersection(box(73.6,25.4,77.3,29.7)),'Reino Chahamana de Ajmer',None)
+corta('1175-1193','IND',adm('IND','Rajasthan').intersection(box(73.6,25.4,77.3,29.7)),'Reino Chahamana de Ajmer',None); corta('1194-1199','IND',bola(74.64,26.45,.45).union(bola(73.74,27.2,.4)),GHU if 'GHU' in globals() else 'Império Ghúrida (Ghiyath e Muizz al-Din)',None)
 # --- Japão: os Fujiwara do Norte em Hiraizumi até Yoritomo (setembro de 1189)
 corta('1175-1188','JPN',adm('JPN','Aomori','Iwate','Akita','Miyagi','Yamagata','Fukushima'),'Fujiwara do Norte (Hiraizumi)',None)
 # --- Quirguizes, carlucos, Mongólia, Sibéria: como em 1200

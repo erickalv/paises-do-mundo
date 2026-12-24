@@ -160,3 +160,5 @@ Java (Reino de Medang)|991|999|Dharmawangsa|rei|Dharmawangsa
 Reino Zirida (Cairuão)|975|983|Buluggin ibn Ziri|emir|Buluggin ibn Ziri
 Reino Zirida (Cairuão)|984|995|Al-Mansur ibn Buluggin|emir|Al-Mansur ibn Buluggin
 Reino Zirida (Cairuão)|996|999|Badis ibn al-Mansur|emir|Badis ibn al-Mansur
+Reino Chandela (Jejakabhukti)|975|998|Dhanga|rei|Dhanga
+Reino Chandela (Jejakabhukti)|999|999|Ganda|rei|Ganda (Chandela dynasty)

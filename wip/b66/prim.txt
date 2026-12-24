@@ -1,0 +1,1 @@
+segue.py: 4 cidades acertadas em pontos66.txt

@@ -166,3 +166,5 @@ Reino de Pagan|1044|1049|Anawrahta|rei|Anawrahta
 Đại Việt (dinastia Lý)|1025|1027|Lý Thái Tổ|imperador|Lý Thái Tổ
 Đại Việt (dinastia Lý)|1028|1049|Lý Thái Tông|imperador|Lý Thái Tông
 Reino de Kahuripan (Airlangga)|1025|1041|Airlangga|rei|Airlangga
+Reino Chandela (Jejakabhukti)|1025|1034|Vidyadhara|rei|Vidyadhara (Chandela ruler)
+Reino Chandela (Jejakabhukti)|1035|1049|Vijayapala|rei|Vijayapala

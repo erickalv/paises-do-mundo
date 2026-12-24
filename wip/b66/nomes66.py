@@ -63,7 +63,7 @@ corta('1150-1167','DEU',adm('DEU','Mecklenburg-Vorpommern').intersection(box(12.
 # (o ducado da Saxônia não aparece à parte, como em 1175: não há linha certa entre as terras dele e as dos bispos e condes)
 [ren('1150-1156',n,'Marca do Norte (Alberto, o Urso)') for n in T_('Marca de Brandemb')]; [ren('1157-1169',n,'Marca de Brandemburgo (Alberto, o Urso)') for n in T_('Marca de Brandemb')]; [ren('1170-1174',n,'Marca de Brandemburgo (Otão I)') for n in T_('Marca de Brandemb')]
 # a Silésia volta aos filhos de Ladislau, o Exilado, em 1163
-[ren('1150-1162',n,'Polônia (Boleslau IV, o Crespo)') for n in T_('Silésia','Ducado da Silésia','Ducado de Bres','Baixa Silésia','Alta Silésia')]
+[ren('1150-1162',n,'Polônia (Boleslau IV, o Crespo)') for n in T_('Silésia','Ducados da Silésia','Ducados de Świdnica','Ducado da Silésia','Ducado de Bres','Baixa Silésia','Alta Silésia')]
 # --- Itália: Rogério II até fevereiro de 1154, Guilherme I até maio de 1166
 seq('Reino da Sicília',('1150-1153','Reino da Sicília (Rogério II)'),('1154-1165','Reino da Sicília (Guilherme I)'))
 # --- Ibéria: Castela e Leão de Afonso VII até agosto de 1157; Logroño e a Rioja de Navarra de 1163 a 1176; almorávidas em Granada até 1155; Almería e Jaén cristãs até 1157; Valência e Múrcia de Ibn Mardanish; Alcácer do Sal tomada em junho de 1158, Évora em setembro de 1165; Teruel em 1171

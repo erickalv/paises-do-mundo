@@ -1,5 +1,5 @@
-71962 formas 4183 entidades; terras de 1200: ['Aaniiih', 'Al
+73128 formas 4183 entidades; terras de 1200: ['Aaniiih', 'Al
 126 novas 789 estáveis
 FIM 0
-mínimo livre 7495 MB
+mínimo livre 3712 MB
 FIM 0

@@ -158,3 +158,5 @@ Reino de Pagan|1150|1166|Alaungsithu|rei|Alaungsithu
 Đại Việt (dinastia Lý)|1150|1174|Lý Anh Tông|imperador|Lý Anh Tông
 Ducado da Borgonha (Eudes II)|1150|1161|Eudes II|duque|Odo II, Duke of Burgundy
 Ducado da Borgonha (Hugo III)|1162|1174|Hugo III|duque|Hugh III, Duke of Burgundy
+Reino Chandela (Jejakabhukti)|1150|1164|Madanavarman|rei|Madanavarman
+Reino Chandela (Jejakabhukti)|1165|1174|Paramardi|rei|Paramardi

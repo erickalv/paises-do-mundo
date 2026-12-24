@@ -30,6 +30,9 @@
 - **Decão:** Kalachuris até 1183, Chalukyas de volta até 1188, Yadavas e Hoysalas depois.
 - **Champa** ocupada pelos khmers em 1190 e 1191. A ocupação cham de Angkor (1177–1181) não aparece: não se sabe até onde chegou.
 - **Japão:** só os Fujiwara do Norte aparecem à parte. A guerra Genpei (1180–1185) não: as frentes mudaram várias vezes por ano.
+- **Ajmer e Nagaur:** dos chahamanas até Hariraja (1193-1194), depois ghúridas; Jaipur, Sikar e Bikaner saem dos chahamanas com a derrota de Tarain (1192).
+- **Bundelkhand:** reino dos chandelas (Paramardi), não os bundelas, que são de séculos depois.
+- **Jafa** é do Reino de Jerusalém até julho de 1187 e **Latakia** de Saladino desde julho de 1188.
 
 ## África
 - **Trípoli e Gabès** de Qaraqush, com datas aproximadas; **Banu Ghaniya** em Bugia em 31/dez/1184 e no sul da Tunísia até 1187 e de novo desde 1195.

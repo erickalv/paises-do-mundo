@@ -14,19 +14,19 @@ sem forma de Estado ['Sultanato de Ifat']
 fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca de Stavelot-Malmedy', 'Abadia de São Brás', 'Acolhuacan (Texcoco)', 'Afares (Aussa e outros sultanatos)', 'Aldeias de Nias', 'Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império)', 'Arcebispado de Lyon', 'Arcebispado de Magdeburgo', 'Arcebispado de Riga', 'Argos e Náuplia (Enghien)', 'Arguim (Portugal)', 'Artúquidas de Mardin', 'Assentamento Oriental da Groenlândia (Noruega)', 'Badakhshan (xás locais)', 'Bahrein (Sultanato Jabrida)', 'Baixo Syr Darya (cazaques e caracalpaques)', 'Baltistão (maqpons de Skardu)', 'Baronia de Vaud (Catarina de Saboia)', 'Bejas (hadendoas, beni-amer e outros)', 'Betsimisarakas, betsileos, sacalavas e outros (independentes)', 'Bispado de Belluno', 'Bispado de Dorpat', 'Bispado de Ösel-Wiek', 'Bispados de Metz, Toul e Verdun (Sacro Império)', 'Brest (Inglaterra)', 'Cabília (independente)', 'Cafiristão', 'Cahokia (cultura mississippiana)', 'Califado Abássida', 'Canatos uzbeques e Badakhshan', 'Canárias (guanches e outros povos indígenas)', 'Caríntia e Carníola (Spanheim)', 'Cefalônia e Zacinto (Orsini)', 'Champa', 'Chancas', 'Charruas, chanás e guaranis', 'Chechênia e Daguestão (povos e canatos independentes)', 'Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)', 'Chefaturas xonas', 'Chefias bacongas (Mpemba, Nsundi e Mbata)', 'Chefias de Chota Nagpur (nagvanshis, cheros e outros)', 'Chefias de Mindanao', 'Chefias do oeste do Punjab (siais, tiwanas e outros)', 'Chefias malaias da península', 'Chernigov e Novgorod-Severski', 'Chetumal (província maia)', 'Cidade Livre Imperial de Aachen', 'Cidade Livre Imperial de Basileia', 'Cidade Livre Imperial de Berna', 'Cidade Livre Imperial de Colônia', 'Cidade Livre Imperial de Constança', 'Cidade Livre Imperial de Estrasburgo', 'Cidade Livre Imperial de Mühlhausen', 'Cidade Livre Imperial de Nuremberg', 'Cidade Livre Imperial de Rothenburg', 'Cidade Livre Imperial de Rottweil', 'Cidade Livre Imperial de Schaffhausen', 'Cidade Livre Imperial de Ulm', 'Cidade Livre Imperial de Zurique', 'Cidade Livre de Donauwörth', 'Cidade Livre de Frankfurt', 'Cidade Livre de Landau', 'Cidade de Brunsvique', 'Cidade de Erfurt', 'Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras)', 'Colhuacan', 'Comancheria (comanches e kiowas)', 'Comuna de Alessandria', 'Comuna de Arezzo', 'Comuna de Asti', 'Comuna de Bolonha', 'Comuna de Bréscia', 'Comuna de Bérgamo', 'Comuna de Cremona', 'Comuna de Lodi', 'Comuna de Lucca', 'Comuna de Massa Marittima', 'Comuna de Mântua', 'Comuna de Módena', 'Comuna de Novara', 'Comuna de Parma', 'Comuna de Perugia', 'Comuna de Piacenza', 'Comuna de Pistoia', 'Comuna de Pádua', 'Comuna de Reggio', 'Comuna de San Miniato', 'Comuna de Tortona', 'Comuna de Treviso', 'Comuna de Trieste', 'Comuna de Vercelli', 'Comuna de Verona', 'Comuna de Vicenza', 'Comuna de Volterra', 'Comunas da Romanha', 'Comunidade Livre da Islândia', 'Condado da Holanda (Florêncio IV)', 'Condado de Armagnac', 'Condado de Arnsberg', 'Condado de Bentheim (penhorado a Hanôver)', 'Condado de Berg', 'Condado de Cilli', 'Condado de Erbach', 'Condado de Freiburg', 'Condado de Genebra', 'Condado de Gueldres', 'Condado de Hainaut (Avesnes)', 'Condado de Hanau', 'Condado de Hohenzollern', 'Condado de Jülich', 'Condado de Katzenelnbogen', 'Condado de Löwenstein-Wertheim', 'Condado de Moers (Casa de Orange)', 'Condado de Namur', 'Condado de Novellara e Bagnolo', 'Condado de Salona', 'Condado de Schwerin', 'Condado de Tecklenburg', 'Condado de Trípoli', 'Condados de Isenburg', 'Condados de Sayn-Wittgenstein', 'Condados de Solms', 'Confederação Aq Qoyunlu', 'Confederação Fante', 'Confederação Haudenosaunee (iroqueses)', 'Confederação Wendat (hurões)', 'Curaçao, Aruba e Bonaire (Espanha)', 'Córsega (senhores da ilha)', 'Delfinado (João I e Humberto I)', 'Despotado da Dobruja', 'Despotado do Épiro (Miguel II)', 'Distrito comum russo-norueguês (Pasvik e Petchenga)', 'Ducado da Masóvia', 'Ducado de Bar', 'Ducado de Brabante (Henrique I)', 'Ducado de Cleves e condado de Mark', 'Ducado de Guastalla', 'Ducado de Massa e Carrara', 'Ducado de Mirandola', 'Ducado de Naxos', 'Ducado de Oświęcim', 'Ducado de Saxe-Lauenburgo', 'Ducado de Urbino', 'Ducados de Świdnica e Jawor', 'Dzuluinicob (província maia)', 'Eleitorado da Saxônia (ascânios)', 'Eleitorado de Colônia', 'Eleitorado de Mogúncia', 'Eleitorado de Tréveris', 'Emirado de Adrar', 'Emirados mouros (Trarza, Brakna e Tagant)', 'Estado nizari (Alamut)', 'Estados akyem', 'Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros)', 'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)', 'Estados rajaputes das colinas do Punjab', 'Famagusta (Gênova)', 'Fars (Salgúridas)', 'Fezzan (Awlad Muhammad)', 'Frísia (governo do duque da Saxônia)', 'Gazária (colônias genovesas)', 'Granada (caribes)', 'Grande Chichimeca (zacatecos, guachichiles, pames e outros)', 'Grande Perm', 'Groninga e Ommelanden', 'Grão-Principado de Moscou', 'Grão-Principado de Riazã', 'Guam (chamorros)', 'Hada (jurchéns)', 'Hariphunchai', 'Hereros', 'Hoifa (jurchéns)', 'Häme (tavastianos)', 'Ilhas Andamão e Nicobar (povos indígenas)', 'Ilhas Carolinas e Palau (chefias independentes)', 'Imamato zaidita do Iêmen', 'Império Chola', 'Império Tepaneca (Azcapotzalco)', 'Irmãos Livônios da Espada', 'Jarais (Reis do Fogo e da Água)', 'Juizado de Arborea', 'Juizado de Cagliari', 'Julgado de Arborea', 'Junagadh (Chudasama)', 'Karategin e Darvaz (principados independentes)', 'Kerman (Qutlugh-khânidas)', 'Kham (rei de Beri e outros)', 'Kharan e Chagai (chefes balúchis)', 'Krk (Frangipani)', 'Lenapes', 'Liga de Mayapan', 'Luristão (atabeis de Lur-i Kuchik)', 'Makúria (Dongola)', 'Marca de Brandemburgo (dinastia ascânia)', 'Margraviato de Brandemburgo-Ansbach (com Kulmbach)', 'Marianas do Norte (chamorros)', 'Marquesado de Ferrara', 'Marquesado de Monferrato (Aleramici)', 'Marquesado de Saluzzo', 'Marquesado de Saluzzo (França)', 'Montes Nuba (Taqali e outros)', 'Nadruvianos e escalovianos', 'Namas e orlams', 'Nação Cherokee', 'Nação Chickasaw', 'Nação Choctaw', 'Nação Creek (muscogees)', 'Neutros (attawandarons)', 'Nizaris da Síria (Masyaf)', 'Oirates (dörbetes, torgutes, khoshut e zungares)', 'Ojíbuas e odawas', 'Ordem Teutônica', 'Ossétia (sociedades das montanhas)', 'Pahang (sob o Sião)', 'Patriarcado de Aquileia', 'Piemonte (Saboia-Acaia)', 'Polônia (Venceslau II e III da Boêmia)', 'Pomerélia (Swantopolk II)', 'Potawatomis', 'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)', 'Povos bataks', 'Povos da Guiana (caribes, aruaques e outros)', 'Povos da Sibéria (evenques, iacutos, samoiedos e outros)', 'Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)', 'Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros)', 'Povos dayaks (interior de Bornéu)', 'Povos do Amur (daures, solons e jurchéns do leste)', 'Povos do Amur (daurs, evenques e nanais)', 'Povos do alto Nilo (dincas, nueres, chilucos e outros)', 'Povos e chefias da África Central', 'Povos e chefias da África Ocidental', 'Povos e chefias da África Oriental', 'Povos indígenas de Taiwan', 'Povos indígenas do interior da América do Norte', 'Povos sothos e tswanas', 'Povos torajas', 'Povos tswanas e coranas', 'Prebostado de Berchtesgaden', 'Prebostado de Ellwangen', 'Principado da Frísia Oriental', 'Principado da Zeta (Crnojević)', 'Principado de Anhalt', 'Principado de Arbanon', 'Principado de Calenberg-Göttingen', 'Principado de Fürstenberg', 'Principado de Grubenhagen', 'Principado de Hohenlohe', 'Principado de Leiningen', 'Principado de Lüneburg (Otão II)', 'Principado de Montbéliard', 'Principado de Murom', 'Principado de Neuchâtel', 'Principado de Orange', 'Principado de Polotsk', 'Principado de Reuss-Gera (linha mais nova)', 'Principado de Reuss-Greiz (linha mais velha)', 'Principado de Rostov', 'Principado de Salm-Salm', 'Principado de Schwarzburg-Rudolstadt', 'Principado de Schwarzburg-Sondershausen', 'Principado de Sedan', 'Principado de Suzdal', 'Principado de Turov e Pinsk', 'Principado de Vitebsk', 'Principado de Yaroslavl', 'Principado-Bispado da Basileia', 'Principado-Bispado de Augsburgo', 'Principado-Bispado de Bamberg', 'Principado-Bispado de Constança', 'Principado-Bispado de Eichstätt', 'Principado-Bispado de Espira', 'Principado-Bispado de Estrasburgo', 'Principado-Bispado de Freising', 'Principado-Bispado de Fulda', 'Principado-Bispado de Genebra', 'Principado-Bispado de Halberstadt', 'Principado-Bispado de Hildesheim', 'Principado-Bispado de Lausanne', 'Principado-Bispado de Liège', 'Principado-Bispado de Lübeck', 'Principado-Bispado de Minden', 'Principado-Bispado de Münster', 'Principado-Bispado de Osnabrück', 'Principado-Bispado de Paderborn', 'Principado-Bispado de Passau', 'Principado-Bispado de Ratisbona', 'Principado-Bispado de Utrecht', 'Principado-Bispado de Worms', 'Principado-Bispado de Würzburg', 'Principados de Oettingen', 'Principados de Sumba', 'Principados do Cáspio (Gilan e Mazandaran)', 'Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros)', 'Principados laos (Muang Sua e Muang Phuan)', 'Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)', 'Quirguizes do Ienissei (tributários do Canato Zungar)', 'Quirguizes do Pamir Oriental', 'Reino Bemba', 'Reino Chimú', 'Reino Chutiya', 'Reino Hoysala', 'Reino Kakatiya de Warangal', 'Reino Khasa Malla (Sinja)', 'Reino Malla (Yaksha Malla)', 'Reino Pandya de Madurai', 'Reino Paramara de Malwa', 'Reino Pedi', 'Reino Pondo (Pondolândia)', 'Reino Purépecha (Michoacán)', 'Reino Tonga (Maputaland)', 'Reino Venda', 'Reino Zagwe', 'Reino Zianida de Tlemcen', 'Reino da Noruega (Haakon IV)', 'Reino da Sunda (Pajajaran)', 'Reino de Acra (gãs)', 'Reino de Akwamu', 'Reino de Allada', 'Reino de Alódia (Soba)', 'Reino de Aru', 'Reino de Bali (Bedahulu)', 'Reino de Bastar', 'Reino de Blambangan', 'Reino de Bone', 'Reino de Cachar', 'Reino de Chanda (gonds)', 'Reino de Cochim', 'Reino de Coorg', 'Reino de Cusco', 'Reino de Dambadeniya', 'Reino de Damot', 'Reino de Denkyira', 'Reino de Deogarh (gonds)', 'Reino de Djenné', 'Reino de Ennarea (tributário da Etiópia)', 'Reino de Garha-Mandla (gonds)', 'Reino de Garhwal', 'Reino de Guge', 'Reino de Jaintia', 'Reino de Jerusalém (Acre)', 'Reino de Kaffa', 'Reino de Kalahandi', 'Reino de Kamarupa', 'Reino de Kumaon', 'Reino de Kutch', 'Reino de Lagos', 'Reino de Laungkyet (Arracão)', 'Reino de Lavo (Lopburi)', 'Reino de Lombok (Mataram)', 'Reino de Luwu', 'Reino de Madurai (naiaques)', 'Reino de Man e das Ilhas (vassalo da Noruega)', 'Reino de Mithila (dinastia Karnat)', 'Reino de Nan', 'Reino de Ngoenyang', 'Reino de Ormuz', 'Reino de Pagaruyung (Minangkabau)', 'Reino de Phayao', 'Reino de Phetchaburi', 'Reino de Phrae', 'Reino de Ratanpur (haihayas)', 'Reino de Rewa (baghelas)', 'Reino de Sambalpur', 'Reino de Singapura', 'Reino de Singhasari', 'Reino de Suphannaphum', 'Reino de Tripura', 'Reino de Uidá', 'Reino de Venad', 'Reino de Wajo', 'Reino do Grande Zimbábue', 'Reino dos Ganga Orientais (Orissa)', 'Reinos azandes', 'Reinos bugis menores (Soppeng, Sidenreng e outros)', 'Reinos bundelas (Bundelkhand)', 'Reinos de Chūzan e Nanzan (Ryukyu)', 'Reinos de Hokuzan, Chūzan e Nanzan (Ryukyu)', 'Reinos de Imerina (Ambohimanga, Antananarivo e outros)', 'Reinos de Loango, Cacongo e Ngoyo', 'Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros)', 'Reinos de Timor sob os topasses', 'Reinos do Malabar (Calicute, Cananor e outros)', 'Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Reinos e chefias do arquipélago malaio', 'Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros)', 'Reinos iorubás', 'Reinos kiratis e Sen (leste do Nepal)', 'Reinos mandares', 'Reinos ovambos', 'Reinos ovimbundos', 'Reinos rajputes (Mewar, Marwar, Amber e outros)', 'Reinos sidamas, welayta e povos do Omo', 'Reinos tswanas', 'República das Três Ligas (Grisões)', 'República de Dithmarschen', 'República de Florença', 'República de Pisa', 'República de Pskov', 'República de Siena', 'Sambianos (prussianos)', 'Sassari e senhorios genoveses (Doria e Malaspina)', 'Schleswig e Holstein (condes de Holstein)', 'Semigália (independente)', 'Senhorio das Ilhas (MacDonald)', 'Senhorio de Atenas (Guido I de la Roche)', 'Senhorio de Camerino', 'Senhorio de Como (Rusca)', 'Senhorio de Jever', 'Senhorio de Pesaro (Malatesta)', 'Senhorio de Ravena (Da Polenta)', 'Shughnan, Rushan e Wakhan (principados do Pamir)', 'Siquim (chefias lepchas e bhutias)', 'Sudóvios (iotvíngios)', 'Sultanato Bahmânida', 'Sultanato Merínida', 'Sultanato Saadiano (Marrocos)', 'Sultanato Timúrida de Herat', 'Sultanato de Bale', 'Sultanato de Banjar', 'Sultanato de Banten', 'Sultanato de Bengala (dinastia Ilyas Shahi)', 'Sultanato de Berau', 'Sultanato de Buton', 'Sultanato de Damagaram (Zinder)', 'Sultanato de Délhi (dinastia Lodi)', 'Sultanato de Gowa', 'Sultanato de Indragiri', 'Sultanato de Jambi', 'Sultanato de Kilwa', 'Sultanato de Kutai', 'Sultanato de Lakhnauti (Bengala)', 'Sultanato de Malaca', 'Sultanato de Mombaça', 'Sultanato de Palembang', 'Sultanato de Sambas', 'Sultanato de Xoa (Makhzumi)', 'Sultanato dos Majeerteen', 'Sultanatos de Ternate e Tidore e seus tributários', 'Susquehannocks', 'São Tomás e São João (ilhas sem colônia)', 'Tabasco (chontais)', 'Tasquente (xaibânidas)', 'Ternate (forte português)', 'Terra de Vyatka', 'Terras dos Habsburgo (Alberto I)', 'Territórios Árticos Britânicos', 'Tihama (xarifes de Abu Arish)', 'Tirol (Alberto III)', 'Tlaxcala', 'Toubou (Tibesti, Borku e Ennedi)', 'Tribos da Tripolitânia e da Cirenaica', 'Tribos do Sul-Oranês (independentes)', 'Tribos do interior argelino (independentes)', 'Tribos mouras e árabes (Hodh e Azawad)', 'Tribos saarauis', 'Tribos turcomanas', 'Tuat, Gourara e Tidikelt (oásis independentes)', 'Ula (jurchéns)', 'Umerkot (rajputes sodhas)', 'Vales calchaquis (diaguitas independentes)', 'Wyandots, shawnees e odawas', 'Xhosas e tembus (independentes)', 'Xirvan (xirvanxás)', 'Xogunato Kamakura', 'Yehe (jurchéns)', 'Áreas tribais pashtuns e Chitral']
 fichas que continuam depois de 1224: 748
 nascidos 1200 0
-nascidos 1250 488
-nascidos 1300 865
-nascidos 1350 1125
-nascidos 1400 1366
-nascidos 1450 1472
-nascidos 1500 1570
-nascidos 1550 1641
-nascidos 1600 1713
-nascidos 1650 1769
-nascidos 1700 1798
-nascidos 1750 1798
-nascidos 1800 1815
-antes de nascer: Antiga Confederação Suíça 25 · Condado de Flandres (Balduíno IX) 6 · Condado de Flandres (Joana) 38 · Condado de Flandres (Margarida) 6 · Condado de Hainaut (Avesnes) 25 · Condado de Saboia 182 · Condados de Nassau 25 · Coroa de Aragão 25 · Cracóvia e Sandomierz (Leszek, o Branco) 36 · Eleitorado de Brandemburgo 245 · Estado da Ordem Teutônica 25 · Estados Papais 71 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Império Bizantino 4 · Império Otomano 154 · Império Otomano (Musa Çelebi) 2 · Império Otomano (Süleyman Çelebi) 9 · Império Yuan 5 · Landgraviato de Hesse 461 · Marca de Brandemburgo (Wittelsbach) 50 · Marca de Brandemburgo (dinastia ascânia) 120 · Marca de Brandemburgo (interregno) 3 · Polônia (Venceslau II e III da Boêmia) 25 · Reino da França 25 · Reino da Polônia 169 · Reino da Suécia 50 · Reino da Sérvia 21 · República de Florença 50 · República de Veneza 375 · Senhorio de Milão (Della Torre) 54 · Senhorio de Milão (Visconti) 63 · Senhorio de Pesaro (Malatesta) 25 · Sultanato de Bengala (dinastia Ilyas Sha 25 · Sultanato de Délhi (dinastia Lodi) 25 · Sultanato de Lakhnauti (Bengala) 19 · Terras dos Habsburgo (Alberto I) 203 · Vice-Reino do Peru (Espanha) 185 · Đại Việt (dinastia Lý) 25 · Đại Việt (dinastia Trần) 25 | ganharam: Reino da Sérvia 257 · República de Veneza 191 · Terras dos Habsburgo (Alberto I) 185 · Ducado de Naxos 174 · Estados menores do Sacro Império (condad 160 · Landgraviato de Hesse 147 · Turíngia e Meissen (Henrique, o Ilustre, 147 · Eleitorado da Saxônia 132 · Condado de Saboia 128 · Império de Niceia 119 · Turíngia e Meissen (Frederico II) 119 · Condado de Schwarzburg 117 · Principado da Valáquia 99 · Reino da Hungria 96 · Ducado da Baviera (Luís I) 90 · Senhorio de Atenas (Guido I de la Roche) 90 · Vice-Reino do Peru (Espanha) 90 · Reino da Geórgia 89 · Turíngia e Meissen (Henrique, o Ilustre) 84 · Reino da Polônia 83 · Império Latino 69 · Principado da Acaia (Godofredo I) 62 · Principado da Zeta (Balšić) 62 · Turíngia e Meissen (Wettin, terras indiv 60 · Reino de Tessalônica 57 · Despotado do Épiro (Teodoro) 57 · Principado de Calenberg-Göttingen 57 · Turíngia e Meissen (Frederico I) 56 · Comuna de Milão 54 · Caríntia e Carníola (Spanheim) 54 · Ducado da Saxônia (ramo albertino) 52 · Povos indígenas 52 · Estados Unidos 52 · Cidade Livre Imperial de Berna 51 · Império Búlgaro (Boril) 51 · Turíngia e Meissen (disputados entre os  49 · Imamato zaidita do Iêmen 46 · Cumânia (confederação cumana) 46 · Império Sérvio 46 · Três Ligas (Grisões) 43 | sem vizinho: {}
+nascidos 1250 770
+nascidos 1300 1244
+nascidos 1350 1537
+nascidos 1400 1780
+nascidos 1450 1886
+nascidos 1500 1984
+nascidos 1550 2055
+nascidos 1600 2127
+nascidos 1650 2183
+nascidos 1700 2212
+nascidos 1750 2212
+nascidos 1800 2229
+antes de nascer: Antiga Confederação Suíça 25 · Atabegado de Samtskhe (Jaqeli) 76 · Condado de Flandres (Balduíno IX) 6 · Condado de Flandres (Joana) 38 · Condado de Flandres (Margarida) 6 · Condado de Hainaut (Avesnes) 25 · Condado de Saboia 182 · Condados de Nassau 25 · Confederação Aq Qoyunlu 50 · Coroa de Aragão 25 · Cracóvia e Sandomierz (Leszek, o Branco) 36 · Ducado da Baviera-Straubing 122 · Ducado de Filipópolis (Império Latino) 4 · Ducados de Świdnica e Jawor 74 · Eleitorado de Brandemburgo 245 · Estado da Ordem Teutônica 25 · Estados Papais 71 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Gazária (colônias genovesas) 66 · Grão-Ducado da Lituânia 36 · Império Bizantino 4 · Império Mongol 6 · Império Otomano 154 · Império Otomano (Musa Çelebi) 2 · Império Otomano (Süleyman Çelebi) 9 · Império Yuan 5 · Império de Niceia 4 · Landgraviato de Hesse 461 · Marca de Brandemburgo (Wittelsbach) 50 · Marca de Brandemburgo (dinastia ascânia) 120 · Marca de Brandemburgo (interregno) 3 · Ordem Teutônica 19 · Polônia (Venceslau II e III da Boêmia) 25 · Principado de Suzdal 55 · Principado de Yaroslavl 18 · Reino da França 25 · Reino da Polônia 169 · Reino da Suécia 50 · Reino da Sérvia 21 · Reino de Maiorca 76 · República de Florença 50 · República de Veneza 375 · Senhorio de Milão (Della Torre) 54 · Senhorio de Milão (Visconti) 63 · Senhorio de Pesaro (Malatesta) 25 · Sultanato Merínida 44 · Sultanato de Bengala (dinastia Ilyas Sha 25 · Sultanato de Délhi (dinastia Lodi) 25 · Sultanato de Lakhnauti (Bengala) 19 · Terras dos Habsburgo (Alberto I) 203 · Urbino (Federico da Montefeltro) 13 · Vice-Reino do Peru (Espanha) 185 · Đại Việt (dinastia Lý) 25 · Đại Việt (dinastia Trần) 25 | ganharam: Reino da Sérvia 257 · Reino da Geórgia 240 · República de Veneza 191 · Terras dos Habsburgo (Alberto I) 185 · Ducado de Naxos 174 · Estados menores do Sacro Império (condad 160 · Landgraviato de Hesse 147 · Turíngia e Meissen (Henrique, o Ilustre, 147 · Eleitorado da Saxônia 132 · Condado de Saboia 128 · Império de Niceia 119 · Turíngia e Meissen (Frederico II) 119 · Condado de Schwarzburg 117 · Lituânia (duques independentes) 115 · Principado da Valáquia 99 · Cumânia (confederação cumana) 96 · Reino da Hungria 96 · Luristão (atabeis de Lur-i Kuchik) 94 · Ducado da Baviera (Luís I) 90 · Senhorio de Atenas (Guido I de la Roche) 90 · Vice-Reino do Peru (Espanha) 90 · Turíngia e Meissen (Henrique, o Ilustre) 84 · Reino da Polônia 83 · Grão-Principado de Moscou 78 · Império Latino 69 · Principado da Acaia (Godofredo I) 62 · Principado da Zeta (Balšić) 62 · Turíngia e Meissen (Wettin, terras indiv 60 · Reino de Tessalônica 57 · Despotado do Épiro (Teodoro) 57 · Principado de Calenberg-Göttingen 57 · Império de Trebizonda 56 · Turíngia e Meissen (Frederico I) 56 · Comuna de Milão 54 · Caríntia e Carníola (Spanheim) 54 · Ducado da Saxônia (ramo albertino) 52 · Povos indígenas 52 · Estados Unidos 52 · Cidade Livre Imperial de Berna 51 · Império Búlgaro (Boril) 51 | sem vizinho: {}
 remenda 1200 1207 Canato Zungar/Oirates (dörbetes, torgute -> Kara Khitai (Liao Ocidental) 0.61
 remenda 1208 1210 Canato Zungar/Oirates (dörbetes, torgute -> Kara Khitai (Liao Ocidental) 0.61
 remenda 1211 1211 Canato Zungar/Oirates (dörbetes, torgute -> Kara Khitai (Kuchlug) 0.61
@@ -355,7 +355,10 @@ remenda 1218 1219 Canato Zungar/Oirates (dörbetes, torgute -> Império Mongol 2
 remenda 1220 1220 Canato Zungar/Oirates (dörbetes, torgute -> Império Mongol 2.22
 remenda 1221 1223 Canato Zungar/Oirates (dörbetes, torgute -> Império Mongol 2.22
 remenda 1224 1224 Canato Zungar/Oirates (dörbetes, torgute -> Império Mongol 2.22
-remenda 1200 1224 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.96
+remenda 1200 1200 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.97
+remenda 1201 1216 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.97
+remenda 1217 1218 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.97
+remenda 1219 1224 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 0.96
 remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.66
 remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.71
 remenda 1200 1218 Grão-Principado de Moscou/República de N -> República de Pskov 0.61
@@ -422,7 +425,10 @@ remenda 1222 1223 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Imp
 remenda 1224 1224 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
 remenda 1200 1224 Estados Papais -> Marquesado de Ferrara 0.02
 remenda 1200 1224 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
-remenda 1200 1224 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1200 1200 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1201 1216 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1217 1218 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
+remenda 1219 1224 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.07
 remenda 1200 1200 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
 remenda 1201 1201 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
 remenda 1202 1202 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
@@ -482,7 +488,10 @@ remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Bra
 remenda 1200 1224 Condado de Guastalla -> Comuna de Reggio 0.01
 remenda 1200 1224 Marquesado de Massa e Carrara -> Comuna de Lucca 0.02
 remenda 1200 1200 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (condes de Holstein) 0.03
-remenda 1200 1224 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1200 1200 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1201 1216 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1217 1218 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
+remenda 1219 1224 Margraviato de Brandemburgo-Ansbach/Marg -> Condados de Sayn-Wittgenstein 0.0
 remenda 1200 1202 Tribos da Tripolitânia e da Cirenaica -> Tuaregues 5.19
 remenda 1203 1205 Tribos da Tripolitânia e da Cirenaica -> Tuaregues 5.19
 remenda 1206 1224 Tribos da Tripolitânia e da Cirenaica -> Tuaregues 5.19
@@ -545,7 +554,8 @@ remenda 1212 1212 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do
 remenda 1213 1213 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
 remenda 1214 1215 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
 remenda 1216 1216 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
-remenda 1217 1220 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
+remenda 1217 1218 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
+remenda 1219 1220 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
 remenda 1221 1223 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
 remenda 1224 1224 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.09
 remenda 1207 1207 Oirates (dörbetes, torgutes, khoshut e z -> Kara Khitai (Liao Ocidental) 0.01
@@ -590,6 +600,23 @@ remenda 1215 1215 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
 remenda 1216 1220 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
 remenda 1221 1223 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
 remenda 1224 1224 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
+remenda 1253 1253 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1254 1254 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1255 1255 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1256 1256 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1257 1257 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1258 1258 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1259 1259 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1260 1261 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1262 1262 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1263 1265 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1266 1267 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1268 1268 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1269 1269 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1270 1270 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1271 1271 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1272 1272 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
+remenda 1273 1273 Ducados da Silésia/Ducados de Świdnica/R -> Marca de Brandemburgo (dinastia ascânia) 0.0
 remenda 1200 1224 Famagusta (Gênova) -> mapa do app 0.03
 remenda 1200 1202 Brest (Inglaterra) -> Ducado da Bretanha (Artur I) 0.03
 remenda 1203 1212 Brest (Inglaterra) -> Ducado da Bretanha (Alice e Guido de Thouars) 0.03
@@ -719,28 +746,6 @@ remenda 1209 1213 Condado de Genebra -> Condado de Saboia 0.05
 remenda 1214 1216 Condado de Genebra -> Condado de Saboia 0.05
 remenda 1217 1223 Condado de Genebra -> Condado de Saboia 0.05
 remenda 1224 1224 Condado de Genebra -> Condado de Saboia 0.05
-remenda 1200 1200 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1201 1201 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1202 1202 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1203 1203 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1204 1204 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1205 1205 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1206 1206 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1207 1207 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1208 1208 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1209 1209 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1210 1210 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1211 1211 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1212 1212 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1213 1213 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1214 1214 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1215 1215 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1216 1216 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1217 1217 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1218 1218 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1219 1219 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1220 1220 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
-remenda 1221 1224 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
 remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
 remenda 1200 1224 Estado da Ordem Teutônica -> Curônios 0.2
 remenda 1218 1219 Grão-Principado de Moscou/Grão-Principad -> Principado de Rostov 2.59
@@ -767,7 +772,8 @@ remenda 1212 1212 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do
 remenda 1213 1213 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
 remenda 1214 1215 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
 remenda 1216 1216 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
-remenda 1217 1220 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
+remenda 1217 1218 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
+remenda 1219 1220 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
 remenda 1221 1223 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
 remenda 1224 1224 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.11
 remenda 1225 1225 Cidade Livre Imperial de Ulm/Terras dos  -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
@@ -835,7 +841,8 @@ remenda 1212 1212 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do
 remenda 1213 1213 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
 remenda 1214 1215 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
 remenda 1216 1216 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
-remenda 1217 1220 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1217 1218 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1219 1220 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
 remenda 1221 1223 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
 remenda 1224 1224 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
 remenda 1225 1225 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
@@ -1126,6 +1133,167 @@ remenda 1584 1584 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do
 remenda 1585 1591 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
 remenda 1592 1592 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
 remenda 1593 1593 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1200 1201 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1202 1224 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1225 1225 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1226 1228 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1229 1239 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1240 1242 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1243 1247 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1248 1249 Principado de Antioquia -> Aiúbidas de Alepo 0.02
+remenda 1250 1252 Principado de Antioquia -> Aiúbidas de Damasco e Alepo (An-Nasir Yusuf) 0.02
+remenda 1253 1255 Principado de Antioquia -> Aiúbidas de Damasco e Alepo (An-Nasir Yusuf) 0.02
+remenda 1256 1257 Principado de Antioquia -> Aiúbidas de Damasco e Alepo (An-Nasir Yusuf) 0.02
+remenda 1258 1258 Principado de Antioquia -> Aiúbidas de Damasco e Alepo (An-Nasir Yusuf) 0.02
+remenda 1259 1259 Principado de Antioquia -> Aiúbidas de Damasco e Alepo (An-Nasir Yusuf) 0.02
+remenda 1200 1200 Império Búlgaro -> Império Bizantino 1.51
+remenda 1201 1201 Império Búlgaro -> Império Bizantino 1.51
+remenda 1202 1202 Império Búlgaro -> Império Bizantino 1.51
+remenda 1203 1203 Império Búlgaro -> Império Bizantino 1.51
+remenda 1200 1201 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1202 1204 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1205 1206 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1207 1216 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1217 1224 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1225 1226 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1227 1227 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1228 1228 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1229 1229 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1230 1230 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1231 1233 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1234 1236 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1237 1238 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1239 1239 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1240 1240 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1241 1241 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1242 1243 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1244 1246 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1247 1248 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1249 1249 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1250 1252 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1253 1253 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1254 1254 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1255 1255 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1256 1256 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1257 1257 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1258 1258 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1259 1259 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1260 1261 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1262 1262 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1263 1265 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1266 1267 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1268 1268 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1269 1269 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1270 1270 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1271 1271 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1272 1272 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1273 1273 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1274 1274 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1275 1277 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1278 1282 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1283 1299 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1300 1305 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1306 1306 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1307 1307 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1308 1309 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1310 1314 Ducado de Oświęcim -> Ducados da Silésia (Piastas) 0.1
+remenda 1200 1200 Ducado de Saxe-Lauenburgo -> Schleswig e Holstein (condes de Holstein) 0.2
+remenda 1201 1224 Ducado de Saxe-Lauenburgo -> Holstein (Alberto de Orlamünde, vassalo da Dinamarca) 0.04
+remenda 1225 1226 Ducado de Saxe-Lauenburgo -> Schleswig e Holstein (condes de Holstein) 0.2
+remenda 1241 1241 Império Búlgaro (João Asen II) -> Império Búlgaro (Calimã I) 0.8
+remenda 1242 1242 Império Búlgaro (João Asen II) -> Império Búlgaro (Calimã I) 0.78
+remenda 1243 1243 Império Búlgaro (João Asen II) -> Império Búlgaro (Calimã I) 0.78
+remenda 1244 1245 Império Búlgaro (João Asen II) -> Império Búlgaro (Calimã I) 0.78
+remenda 1246 1246 Império Búlgaro (João Asen II) -> Império Búlgaro (Miguel II Asen) 0.78
+remenda 1247 1247 Império Búlgaro (João Asen II) -> Império Búlgaro (Miguel II Asen) 0.78
+remenda 1248 1248 Império Búlgaro (João Asen II) -> Império Búlgaro (Miguel II Asen) 0.78
+remenda 1249 1249 Império Búlgaro (João Asen II) -> Império Búlgaro (Miguel II Asen) 0.78
+remenda 1325 1325 Império Búlgaro (João Alexandre) -> Império Búlgaro (Miguel Shishman) 0.27
+remenda 1326 1326 Império Búlgaro (João Alexandre) -> Império Búlgaro (Miguel Shishman) 0.27
+remenda 1327 1328 Império Búlgaro (João Alexandre) -> Império Búlgaro (Miguel Shishman) 0.27
+remenda 1329 1329 Império Búlgaro (João Alexandre) -> Império Búlgaro (Miguel Shishman) 0.27
+remenda 1330 1330 Império Búlgaro (João Alexandre) -> Império Búlgaro (João Estêvão) 0.27
+remenda 1325 1332 Delfinado (herdeiro da França) -> Delfinado (Guigues VIII) 0.0
+remenda 1333 1342 Delfinado (herdeiro da França) -> Delfinado (Humberto II) 0.0
+remenda 1343 1347 Delfinado (herdeiro da França) -> Delfinado (Humberto II) 0.0
+remenda 1348 1348 Delfinado (herdeiro da França) -> Delfinado (Humberto II) 0.0
+remenda 1268 1268 Despotado do Épiro (Miguel II) -> Despotado do Épiro (Nicéforo I) 1.2
+remenda 1269 1269 Despotado do Épiro (Miguel II) -> Despotado do Épiro (Nicéforo I) 1.2
+remenda 1270 1270 Despotado do Épiro (Miguel II) -> Despotado do Épiro (Nicéforo I) 1.2
+remenda 1271 1271 Despotado do Épiro (Miguel II) -> Despotado do Épiro (Nicéforo I) 1.2
+remenda 1436 1436 Sultanato de Bengala (dinastia Ilyas Sha -> Sultanato de Bengala (casa de Raja Ganesha) 1.35
+remenda 1407 1412 Đại Việt (dinastia Lê) -> Đại Việt (dinastia Trần posterior) 3.15
+remenda 1413 1413 Đại Việt (dinastia Lê) -> Jiaozhi (ocupação Ming) 3.15
+remenda 1510 1524 Reino de Toungoo (Birmânia) -> Reino de Toungoo 7.66
+remenda 1525 1538 Reino de Toungoo (Birmânia) -> Reino de Toungoo 7.66
+remenda 1550 1554 Reinos rajputes (vassalos do Império Mog -> Reinos rajputes (Mewar, Marwar, Amber e outros) 0.93
+remenda 1555 1555 Reinos rajputes (vassalos do Império Mog -> Reinos rajputes (Mewar, Marwar, Amber e outros) 0.95
+remenda 1556 1557 Reinos rajputes (vassalos do Império Mog -> Reinos rajputes (Mewar, Marwar, Amber e outros) 0.96
+remenda 1558 1561 Reinos rajputes (vassalos do Império Mog -> Reinos rajputes (Mewar, Marwar, Amber e outros) 0.94
+remenda 1603 1609 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1610 1610 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1611 1611 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1612 1612 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1613 1613 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1614 1617 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1618 1634 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1635 1640 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1641 1649 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1650 1658 Marrocos -> Marrocos (dinastia saadiana) 8.7
+remenda 1688 1699 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1700 1714 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1715 1732 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1733 1749 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1750 1762 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1763 1768 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1769 1771 Egito (eialete otomano) -> Egito (Ali Bey al-Kabir) 0.18
+remenda 1772 1788 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1789 1797 Egito (eialete otomano) -> Egito (beis mamelucos, eialete otomano) 0.18
+remenda 1200 1205 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1225 1225 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1226 1226 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1227 1227 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1228 1228 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1229 1229 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1230 1230 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1231 1231 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1232 1232 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1233 1233 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1234 1234 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1235 1235 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1236 1236 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1237 1237 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1238 1238 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1239 1239 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1240 1240 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1241 1241 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1242 1242 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1243 1243 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1244 1244 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1245 1245 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1246 1246 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1247 1247 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1248 1248 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1249 1249 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1200 1200 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1201 1201 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1202 1202 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1203 1203 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1204 1204 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1205 1205 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1206 1206 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1207 1207 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1208 1208 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1209 1210 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1211 1211 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1212 1212 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1213 1213 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1214 1215 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1216 1216 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1217 1218 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1219 1220 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1221 1223 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1224 1224 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
 remenda 1200 1202 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
 remenda 1203 1219 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
 remenda 1220 1224 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
@@ -1186,18 +1354,15 @@ remenda 1206 1211 Reino Zianida de Tlemcen -> Califado Almóada 0.02
 remenda 1212 1212 Reino Zianida de Tlemcen -> Califado Almóada 0.02
 remenda 1213 1216 Reino Zianida de Tlemcen -> Califado Almóada 0.02
 remenda 1217 1224 Reino Zianida de Tlemcen -> Califado Almóada 0.02
-remenda 1200 1202 Sultanato Merínida -> Califado Almóada 0.02
-remenda 1203 1205 Sultanato Merínida -> Califado Almóada 0.02
-remenda 1206 1211 Sultanato Merínida -> Califado Almóada 0.02
-remenda 1212 1212 Sultanato Merínida -> Califado Almóada 0.02
-remenda 1213 1216 Sultanato Merínida -> Califado Almóada 0.02
-remenda 1217 1224 Sultanato Merínida -> Califado Almóada 0.02
-remenda 1217 1219 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1217 1217 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1218 1219 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
 remenda 1220 1220 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
-remenda 1221 1223 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1221 1221 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1222 1223 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
 remenda 1224 1224 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
 remenda 1200 1200 Galícia -> Império Búlgaro (Kaloyan) 1.86
-remenda 1201 1202 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1201 1201 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1202 1202 Galícia -> Império Búlgaro (Kaloyan) 1.86
 remenda 1203 1203 Galícia -> Império Búlgaro (Kaloyan) 1.86
 remenda 1204 1204 Galícia -> Império Búlgaro (Kaloyan) 1.86
 remenda 1205 1205 Galícia -> Império Búlgaro (Kaloyan) 1.86
@@ -1261,4 +1426,4 @@ remenda resto 1224 1224 Sultanato de Délhi (dinastia Lodi) 251.8522
 linha solta em mais 85 formas
 religião estendida para trás em 80 territórios
 sobras de fundo: Arcebispado de Riga 25 · Bispado de Dorpat 25 · Bispado de Ösel-Wiek 25 · Cafiristão 21 · Canato de Bukhara 21 · Canatos uzbeques e Badakhshan 25 · Ceilão 25 · Champa 17 · Estado da Ordem Teutônica 25 · Estônia (Dinamarca) 19 · Guiena (Inglaterra) 4 · Irmãos Livônios da Espada 25 · Karategin e Darvaz (principados independentes) 5 · Nepal 25 · Pamir Oriental (pastores, sem Estado) 8 · Reino Ahom (Assam) 25 · Reino Haféssida de Túnis 6 · Reino de Madurai (naiaques) 25 · Reino de Negara Daha 25 · Reino de Toungoo (Birmânia) 25 · Reinos de Chūzan e Nanzan (Ryukyu) 25 · Sultanato Funje 25 · Sultanato Timúrida de Herat 25 · Tasquente (xaibânidas) 20 · Tribos turcomanas 21 · Tunísia otomana (eialete) 6 · Đại Việt (dinastia Trần) 25
-71943 formas 4183 entidades
+73109 formas 4183 entidades

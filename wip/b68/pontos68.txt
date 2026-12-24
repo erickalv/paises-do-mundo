@@ -429,6 +429,7 @@ tra|AF,TJ|sa_|1100-1124|Taloqan@36.74,69.53;Kunduz@36.73,68.86;Khost wa Fereng@3
 tra|AF,TJ|bdx|1100-1124|Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83
 anat|TR|sd_|1100-1123|Ani@40.51,43.57;Digor@40.38,43.41
 anat|TR|ge|1124-1124|Ani@40.51,43.57;Digor@40.38,43.41
+india|IN|cm_|1100-1124|Ajmer;Nagaur;Jaipur;Sikar;Jhunjhunu@28.13,75.4;Churu;Tonk;Bikaner
 mar|MA|av_|1100-1122|Tinmel@30.985,-8.228
 mar|MA|al_|1123-1124|Tinmel@30.985,-8.228
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|bz|1105-1124|Dubrovnik@42.65,18.09;Ston@42.84,17.70

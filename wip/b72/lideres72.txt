@@ -151,3 +151,5 @@ Reino de Kahuripan (Airlangga)|1019|1024|Airlangga|rei|Airlangga
 Reino Zirida (Cairuão)|1000|1015|Badis ibn al-Mansur|emir|Badis ibn al-Mansur
 Reino Zirida (Cairuão)|1016|1024|Al-Mu'izz ibn Badis|emir|Al-Mu'izz ibn Badis
 Reino Hamádida (Qal'a dos Banu Hammad)|1014|1024|Hammad ibn Buluggin|emir|Hammad ibn Buluggin
+Reino Chandela (Jejakabhukti)|1000|1002|Ganda|rei|Ganda (Chandela dynasty)
+Reino Chandela (Jejakabhukti)|1003|1024|Vidyadhara|rei|Vidyadhara (Chandela ruler)

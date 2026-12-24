@@ -165,3 +165,4 @@ Reino de Pagan|1084|1099|Kyansittha|rei|Kyansittha
 Ducado da Borgonha (Roberto I)|1075|1075|Roberto I|duque|Robert I, Duke of Burgundy
 Ducado da Borgonha (Hugo I)|1076|1078|Hugo I|duque|Hugh I, Duke of Burgundy
 Ducado da Borgonha (Eudes I)|1079|1099|Eudes I|duque|Odo I, Duke of Burgundy
+Reino Chandela (Jejakabhukti)|1075|1099|Kirttivarman|rei|Kirttivarman (Chandela dynasty)

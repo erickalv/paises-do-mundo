@@ -122,6 +122,9 @@ muda('india',"""1175-1185 gz, 1186-1199 gh: Amritsar;Tarn Taran;Chiniot;Sialkot;
 1175-1195 kc_, 1196-1199 gh: Gwalior;Bhind;Morena;Shivpuri
 1175-1193 gv_, 1194-1199 bi_: Gaya;Patna;Sasaram;Chapra
 1175-1199 bu: Tikamgarh;Jhansi;Datia;Jalaun;Chanderi""")
+# Rajastão: Ajmer, Nagaur e Sambhar dos chahamanas até Hariraja (1193-1194), ghúridas depois; o Shekhawati, Jaipur e Tonk chahamanas até Tarain (1192)
+linha('india','IN',"""cm_ 1175-1193, gh 1194-1199: Ajmer;Nagaur
+cm_ 1175-1191, rj 1192-1199: Jaipur;Sikar;Jhunjhunu@28.13,75.4;Churu;Tonk;Bikaner""")
 # Decão: os Kalachuri de Kalyani até 1183; Someshvara IV até 1189; depois os Yadavas ao norte e os Hoysala ao sul. Vengi dos chodas de Velanati até 1201; Nellore e Cuddapah dos telugu chodas, vassalos dos Chola
 DEC='1175-1183 kl_, 1184-1188 wc_'
 muda('india',DEC+', 1189-1199 yd: Bid;Osmanabad;Latur;Nanded;Parbhani;Gulbarga;Solapur Leste;Bijapur;Solapur;Pandharpur;Beed;Parenda;Belgaum;Kittur;Badami;Bagalkot'+chr(10)+DEC+', 1189-1199 kka: Yadgir;Raichur;Lingsugur;Bidar'+chr(10)+DEC+', 1189-1190 yd, 1191-1199 hy_: Dharwad;Hubli;Gadag;Harihar;Savanur;Haveri;Ranebennur'+chr(10)+DEC+', 1189-1199 hy_: Gajendragad;Adoni;Bellary;Koppal;Chitradurga;Davangere')

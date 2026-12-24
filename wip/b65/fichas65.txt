@@ -118,7 +118,6 @@ Mosul (zênguidas)|Emirado|dos zênguidas, vassalos de Saladino desde 1186|blank
 Alepo (zênguidas)|Emirado|de as-Salih Ismail, filho de Nur al-Din, até 1181, e dos primos; entregue a Saladino em junho de 1183|blank|As-Salih Ismail al-Malik
 Erbil (Gökböri)|Emirado|de Muzaffar al-Din Gökböri, desde 1190|blank|Gökböri
 Sultanato de Rum|Sultanato|dos seljúcidas de Konya: Kilij Arslan II, vencedor em Miriocéfalo em 1176, e os filhos, em guerra entre si|blank|Sultanate of Rum
-Principado Armênio da Cilícia|Principado|dos rubênidas: Ruben III e Leão, coroado rei em janeiro de 1199|blank|Armenian Kingdom of Cilicia
 Sultanato Aiúbida (Saladino)|Sultanato|de Saladino, senhor do Egito e da Síria, vencedor dos cruzados em Hattin; morto em março de 1193|blank|Saladin
 Egito aiúbida (Al-Aziz Uthman)|Sultanato|de al-Aziz Uthman, filho de Saladino, morto em novembro de 1198|blank|Al-Aziz Uthman
 Egito aiúbida (Al-Mansur Muhammad)|Sultanato|do menino al-Mansur, deposto pelo tio-avô al-Adil em fevereiro de 1200|blank|Al-Mansur Muhammad
@@ -187,3 +186,4 @@ Mengujekidas de Divriği|Emirado|vassalo do Sultanato de Rum|blank|Mengujekids
 Erbil (begteginidas)|Emirado|da família de Zayn al-Din Ali Kuchak|blank|Gökböri
 Ducado da Borgonha (Hugo III)|Ducado|vassalo do rei da França; duque Hugo III, de 1162 a agosto de 1192|blank|Hugh III, Duke of Burgundy
 Ducado da Borgonha (Eudes III)|Ducado|vassalo do rei da França; duque Eudes III, de 1192 a julho de 1218|blank|Odo III, Duke of Burgundy
+Reino Chandela (Jejakabhukti)|Reino|da dinastia Chandela, com Khajuraho, Kalinjar e Mahoba; Kalinjar caiu para Qutb al-Din Aibak em 1202|blank|Chandelas of Jejakabhukti

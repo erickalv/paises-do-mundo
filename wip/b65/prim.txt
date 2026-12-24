@@ -1,0 +1,4 @@
+segue.py: 4 cidades acertadas em pontos65.txt
+FIM 0
+mínimo livre 2438 MB
+FIM 0

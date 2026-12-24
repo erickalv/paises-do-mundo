@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/user/b66/conf_fichas.py", line 2, in <module>
+    F,NM,US=pickle.load(open('m3.pkl','rb')); ER=pickle.load(open('eras.pkl','rb')); DE={v["nomes"][-1][2] for v in pickle.load(open("../b65/bloco.pkl","rb"))[1].values()}
+                                                                                                                                ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '../b65/bloco.pkl'

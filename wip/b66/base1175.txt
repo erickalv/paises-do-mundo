@@ -375,3 +375,4 @@ tra|AF,TJ|bk_|Balkh@36.76,66.9;Mazar-i-Sharif@36.71,67.11;Khulm@36.7,67.7;Aybak@
 tra|AF,TJ|kk|Termez Leste@37.3,67.9;Termez Leste@37.3,67.9
 tra|AF,TJ|bdx|Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83;Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83
 anat|TR|sd_|Ani@40.51,43.57;Digor@40.38,43.41
+india|IN|cm_|Ajmer;Nagaur;Jaipur;Sikar;Jhunjhunu@28.13,75.4;Churu;Tonk;Bikaner

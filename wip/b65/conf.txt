@@ -1,0 +1,2 @@
+faltam [('Cabo Verde', 1175, 1199), ('Sacro Império Romano', 1175, 1197)]
+sobram ['Chipre (Isaac Comneno)']

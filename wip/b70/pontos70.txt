@@ -454,6 +454,7 @@ tra|AF,TJ|sa_|1050-1074|Taloqan@36.74,69.53;Kunduz@36.73,68.86;Khost wa Fereng@3
 tra|AF,TJ|bdx|1050-1074|Fayzabad@37.12,70.58;Jurm@36.86,70.83;Rustaq@37.13,69.83
 anat|TR|sj|1064-1071|Ani@40.51,43.57;Digor@40.38,43.41
 anat|TR|sd_|1072-1074|Ani@40.51,43.57;Digor@40.38,43.41
+india|IN|cm_|1050-1074|Ajmer;Nagaur;Jaipur;Sikar;Jhunjhunu@28.13,75.4;Churu;Tonk;Bikaner
 tra|AF|sa_|1050-1074|Herat@34.35,62.2;Qala-i-Naw@34.99,63.13;Shindand@33.3,62.14;Obeh@34.37,63.18;Kushk@34.95,62.35;Bala Murghab@35.58,63.33
 tra|AF|gz|1050-1074|Kandahar@31.61,65.71;Spin Boldak@31.01,66.4;Lashkar Gah@31.59,64.37;Tarinkot@32.63,65.87;Musa Qala@32.36,64.75;Panjwayi@31.55,65.45;Qalat@32.11,66.9;Panjshir@35.3,69.6;Kabul@34.53,69.17;Gardez@33.6,69.22;Charikar@35.01,69.17;Jalalabad@34.43,70.45;Khost@33.34,69.92;Mehtar Lam@34.67,70.2;Asadabad Sul@34.6,71.0;Ghazni@33.55,68.42;Sharana@33.18,68.73;Bamiyan@34.82,67.83;Waras@34.2,66.9
 tra|AF|gh|1050-1074|Chaghcharan@34.52,65.25;Tulak@33.97,63.73

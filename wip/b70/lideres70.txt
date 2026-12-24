@@ -164,3 +164,5 @@ Reino de Pagan|1050|1074|Anawrahta|rei|Anawrahta
 Đại Việt (dinastia Lý)|1050|1053|Lý Thái Tông|imperador|Lý Thái Tông
 Đại Việt (dinastia Lý)|1054|1071|Lý Thánh Tông|imperador|Lý Thánh Tông
 Đại Việt (dinastia Lý)|1072|1074|Lý Nhân Tông|imperador|Lý Nhân Tông
+Reino Chandela (Jejakabhukti)|1050|1059|Devavarman|rei|Devavarman (Chandela dynasty)
+Reino Chandela (Jejakabhukti)|1060|1074|Kirttivarman|rei|Kirttivarman (Chandela dynasty)

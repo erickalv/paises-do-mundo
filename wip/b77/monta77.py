@@ -41,7 +41,7 @@ def do_ano(y):
     M=rasterize([(g,ix[n]) for n,l in N.items() for g in l],(comp.H,comp.W),transform=comp.T,fill=0,dtype='int32')
     A,u=comp.atual(y); lut=np.array([0]+[ix.get(x[0],-1) if x[0] else 0 for x in u]); O_=lut[A]
     dif=(M!=O_)&(M>0)&(A>0)&(O_!=0); dif=nd.binary_opening(dif,np.ones((2,2))); lab,k=nd.label(dif); ar=np.bincount(lab.ravel(),comp.CELL.ravel()); ok=ar>400; ok[0]=False; m=ok[lab]
-    k2=M[m].astype(np.int77)*10000+O_[m]+1; v,iv=np.unique(k2,return_inverse=True); w=np.bincount(iv,comp.CELL[m])
+    k2=M[m].astype(np.int64)*10000+O_[m]+1; v,iv=np.unique(k2,return_inverse=True); w=np.bincount(iv,comp.CELL[m])
     for x,q in zip(v.tolist(),w): mot.append((inv[x//10000],inv.get(x%10000-1,'fora'),round(q)))
     us|={inv[int(i)] for i in np.unique(M[m])}|{inv[int(i)] for i in np.unique(O_[m]) if i>0}
     vazio=np.array([0]+[0 if x[0] else 1 for x in u])[A]==1; w=np.bincount(M[vazio&(M>0)],comp.CELL[vazio&(M>0)],minlength=len(ix)+1)   # terra que o mapa atual deixa sem nome

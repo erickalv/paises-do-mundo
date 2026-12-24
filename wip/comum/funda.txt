@@ -141,7 +141,7 @@ Principado de Grubenhagen|1290|Principado de Brunsvique-Wolfenbüttel|Principado
 Principado de Brunsvique-Wolfenbüttel|1268|Ducado de Brunsvique-Lüneburg|Ducado|Duchy of Brunswick-Lüneburg
 Göttingen e Calenberg (linhas guelfas)|1268|Ducado de Brunsvique-Lüneburg|Ducado|Duchy of Brunswick-Lüneburg
 Ducado de Brunsvique-Lüneburg|1234|Terras dos guelfos (Brunsvique e Lüneburg)|Domínio feudal|House of Welf
-Terras dos guelfos (Brunsvique e Lüneburg)|1180|Ducado da Saxônia|Ducado|Duchy of Saxony
+Terras dos guelfos (Brunsvique e Lüneburg)|1179|Ducado da Saxônia|Ducado|Duchy of Saxony
 Senhorio de Como (Rusca)|1281|Comuna de Como|Comuna|Como
 Senhorio de Ravena (Da Polenta)|1274|Comuna de Ravena|Comuna|Ravenna
 Iroqueses (haudenosaunee)|1449|Povos iroqueses (futura confederação Haudenosaunee)|Povos indígenas|Iroquois
@@ -189,3 +189,47 @@ Principado de Montbéliard|1443|Condado de Montbéliard|Condado|County of Montb�
 Principados de Nassau|1651|Condados de Nassau|Condados|County of Nassau
 Abadia Principesca de Fulda|1220|Abadia de Fulda|Abadia do Sacro Império|Princely Abbey of Fulda
 Abadia Principesca de Kempten|1212|Abadia de Kempten|Abadia do Sacro Império|Princely Abbey of Kempten
+Condado de Hanau|1428|Senhorio de Hanau|Senhorio do Sacro Império|County of Hanau
+Principado de Anhalt|1217|Condado de Anhalt (ascânios)|Condado|Principality of Anhalt
+Senhorio de Reuss|1305|Vogtes de Weida, Gera e Plauen|Senhorio do Sacro Império|House of Reuss
+Ducado de Bar|1353|Condado de Bar|Condado|Duchy of Bar
+Eleitorado da Saxônia (ascânios)|1355|Ducado da Saxônia (ascânios)|Ducado|Duchy of Saxony
+Eleitorado de Mogúncia|1256|Arcebispado de Mogúncia|Arcebispado do Sacro Império|Electorate of Mainz
+Eleitorado de Tréveris|1256|Arcebispado de Tréveris|Arcebispado do Sacro Império|Electorate of Trier
+Eleitorado de Colônia|1256|Arcebispado de Colônia|Arcebispado do Sacro Império|Electorate of Cologne
+Oirates (dörbetes, torgutes, khoshut e zungares)|1399|Oirates|Tribos|Oirats
+Nova Zelândia (maoris)|1279|Nova Zelândia (ainda sem habitantes)|Território|Māori history
+Senhorio de Atenas (Guido I de la Roche)|1224|Senhorio de Atenas (Otão de la Roche)|Senhorio|Duchy of Athens
+Reinos de Hokuzan, Chūzan e Nanzan (Ryukyu)|1313|Ryukyu (chefias dos aji)|Chefias|Sanzan period
+Argos e Náuplia (De la Roche e Brienne)|1307|Argos e Náuplia (De la Roche)|Senhorio|Lordship of Argos and Nauplia
+Landgraviato de Hesse|1263|Hesse (Guerra de Sucessão da Turíngia)|Território em disputa|War of the Thuringian Succession
+República de Pskov|1347|Pskov (autônoma, sob Novgorod)|Cidade autônoma|Pskov Republic
+Bahrein (usfúridas)|1252|Bahrein (uiúnidas)|Emirado|Uyunid Emirate
+Reino de Laungkyet (Arracão)|1236|Reino de Parein (Arracão)|Reino|Arakan
+Nação Cherokee|1793|Cherokees|Povo|Cherokee
+Principado-Bispado de Bamberg|1244|Bispado de Bamberg|Bispado|Prince-Bishopric of Bamberg
+Principado-Bispado de Hildesheim|1234|Bispado de Hildesheim|Bispado|Prince-Bishopric of Hildesheim
+Principado-Bispado de Osnabrück|1224|Bispado de Osnabrück|Bispado|Prince-Bishopric of Osnabrück
+Principado-Bispado de Eichstätt|1304|Bispado de Eichstätt|Bispado|Prince-Bishopric of Eichstätt
+Principado-Bispado de Freising|1293|Bispado de Freising|Bispado|Prince-Bishopric of Freising
+Principado-Bispado de Ratisbona|1199|Bispado de Ratisbona|Bispado|Prince-Bishopric of Regensburg
+Principado-Bispado de Würzburg|1167|Bispado de Würzburg|Bispado|Prince-Bishopric of Würzburg
+Principado-Bispado de Lübeck|1179|Bispado de Lübeck|Bispado|Prince-Bishopric of Lübeck
+Principado-Bispado de Minden|1179|Bispado de Minden|Bispado|Prince-Bishopric of Minden
+Principado-Bispado de Münster|1179|Bispado de Münster|Bispado|Prince-Bishopric of Münster
+Principado-Bispado de Paderborn|1199|Bispado de Paderborn|Bispado|Prince-Bishopric of Paderborn
+Principado-Bispado de Constança|1154|Bispado de Constança|Bispado|Prince-Bishopric of Constance
+Principado-Bispado da Basileia|1031|Bispado da Basileia|Bispado|Prince-Bishopric of Basel
+Principado-Bispado de Estrasburgo|981|Bispado de Estrasburgo|Bispado|Prince-Bishopric of Strasbourg
+Principado-Bispado de Liège|979|Bispado de Liège|Bispado|Prince-Bishopric of Liège
+Reino Armênio da Cilícia|1198|Principado Armênio da Cilícia|Principado|Armenian Kingdom of Cilicia
+Chefias do Bundelkhand (bundelas e outros rajaputros)|1314|Reino Chandela (Jejakabhukti)|Reino|Chandelas of Jejakabhukti
+Ducado de Saxe-Lauenburgo|1295|Ducado da Saxônia (ascânios)|Ducado|Duchy of Saxony
+Império Sosso|1199|Reino de Kaniaga (sossos)|Reino|Sosso Empire
+Condados de Sayn-Wittgenstein|1383|Condados de Sayn e de Wittgenstein|Condados|County of Sayn
+Condado de Freiburg|1217|Friburgo (duques de Zähringen)|Domínio feudal|House of Zähringen
+Condado de Fürstenberg|1249|Condado de Urach|Condado|House of Fürstenberg (Swabia)
+Assentamento Oriental da Groenlândia (Noruega)|1260|Assentamento Oriental da Groenlândia (nórdicos)|Colônia sem rei|Eastern Settlement
+Comunidade Livre da Islândia|929|Islândia (colonos nórdicos)|Colônia sem rei|Settlement of Iceland
+Islândia (colonos nórdicos)|873|Islândia (sem moradores fixos)|Ilha sem governo|Settlement of Iceland
+Principado de Orange|1162|Condado de Orange|Condado|Principality of Orange

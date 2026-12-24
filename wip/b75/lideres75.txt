@@ -175,3 +175,4 @@ Dinastia Liao (quitanos)|925|925|Taizu (Abaoji)|imperador|Abaoji
 Dinastia Liao (quitanos)|927|946|Taizong|imperador|Emperor Taizong of Liao
 Dinastia Liao (quitanos)|947|949|Shizong|imperador|Emperor Shizong of Liao
 Bamburgo (Ealdred)|925|926|Ealdred|senhor|Ealdred I of Bamburgh
+Reino Chandela (Jejakabhukti)|925|949|Yashovarman|rei|Yashovarman (Chandela dynasty)
