@@ -6,18 +6,21 @@ SEGUE=[('pers','Jiroft;Kahnuj','Kerman'),   # sul de Kerman: sempre da provínci
        ('pers','Lar','Shiraz')]   # Larestão: senhores locais que obedeciam a quem tinha Fars (Wikipedia: Lar, Iran)
 TROCA=[('ac','bul',1379,'bor'),   # Kanem: dos Sayfawa até os bilalas os expulsarem de Njimi, por volta de 1380 (Wikipedia: Kanem-Bornu Empire, Bilala)
        ('fezzan','bt',1326,'h'),   # Trípoli: haféssida até os Banu Thabit
-       ('cem','fl',1321,'v')]   # Nevers e Rethel: condes próprios, vassalos do rei, até Luís de Nevers herdar Flandres em 1322 (Wikipedia: County of Nevers, Louis I, Count of Flanders)
-CIDADES=[('ao','Gao;Ansongo;Bourem;Ayorou;Tillabéri',1284,'gao'),   # Gao: reino songai até Sakura do Mali (1285-1300) (Wikipedia: Gao Empire, Sakura)
+      ]
+CIDADES=[('cem','Nevers;Cosne-Cours-sur-Loire;Rethel',1321,'v'),  # Nevers e Rethel: condes próprios, vassalos do rei, até Luís de Nevers herdar Flandres em 1322 (Wikipedia: County of Nevers, Louis I, Count of Flanders)
+         ('ao','Gao;Ansongo;Bourem;Ayorou;Tillabéri',1284,'gao'),   # Gao: reino songai até Sakura do Mali (1285-1300) (Wikipedia: Gao Empire, Sakura)
          ('ao','Gourma-Rharous;Hombori;Niamey;Say;Gaya;Malanville',1284,'x'),
          ('ao','Nder;Rosso Sénégal;Linguère;Dahra;Yang-Yang;Kaolack;Foundiougne;Joal-Fadiout;Mbour;Diourbel;Mbacké;Bambey;Vélingara;Kolda;Bafatá;Gabú;Basse Santa Su',1239,'x'),   # Senegâmbia: só depois da campanha de Tiramakhan Traoré (Wikipedia: Tiramakhan Traore)
          ('ao','Terhazza',1234,'mou'),
          ('ao','Kolokani;Banamba;Nara',1234,'sos'),   # Kaniaga, o centro do reino sosso (Wikipedia: Sosso Empire)
-         ('anat','Kahta;Adıyaman',1225,'aq_'),   # tomadas aos artúquidas por Kayqubad I em 1226 (Wikipedia: Kayqubad I)
+         ('anat','Kahta;Adıyaman',(1150,1225),'aq_'),   # do condado de Edessa até 1149-1150; tomadas aos artúquidas por Kayqubad I em 1226 (Wikipedia: Kayqubad I)
          ('india','Tiruchirappalli;Perambalur;Namakkal;Karur',1230,'cl_'),   # os hoysalas só se instalaram em Kannanur depois de 1231 (Wikipedia: Vira Narasimha II)
          ('india','Mumbai;Thane;Vasai Norte;Alibag Sul;Kalyan',1264,'slc'),   # Concão do norte: silaharas de Thane até 1265 (Wikipedia: Shilahara dynasty)
          ('india','Kolhapur;Karad;Miraj',1211,'slk'),   # silaharas de Kolhapur até Singhana (1212) (Wikipedia: Shilahara dynasty)
          ('india','Dharwad;Hubli;Gadag;Harihar;Savanur;Haveri;Ranebennur',(1191,1209),'hy_'),   # ao sul do Malaprabha: Veera Ballala II desde Soratur (1191) até Singhana (c. 1210) (Wikipedia: Veera Ballala II, Simhana)
-         ('india','Bhagalpur;Deoghar',1203,'sn_'),   # antes de Bakhtiyar Khalji (Wikipedia: Lakshmana Sena)
+         ('india','Rewa;Satna;Sidhi;Shahdol;Sagar;Damoh;Jabalpur;Mandla',1211,'ktr'),   # Kalachuris de Tripuri até 1212 (Wikipedia: Kalachuris of Tripuri)
+         ('india','Malegaon;Satana;Mulher;Kalwan',1299,'yd'),   # Baglana: reino próprio só desde c. 1300 (Wikipedia: Baglana)
+         ('india','Bhagalpur;Deoghar',(1162,1203),'sn_'),   # dos palas até c. 1161 (Madanapala); antes de Bakhtiyar Khalji (Wikipedia: Lakshmana Sena)
          ('ao','Tombouctou;Goundam',1284,'tua')]   # Timbuktu, acampamento tuaregue antes do Mali (Wikipedia: Timbuktu)
 def conserta(arq):
     cab=[]; L=[]

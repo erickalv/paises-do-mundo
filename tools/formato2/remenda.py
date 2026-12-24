@@ -9,6 +9,9 @@ OIR,ZUN={'Oirates (dörbetes, torgutes, khoshut e zungares)'},{'Canato Zungar'}
 UZB="Canato Uzbeque (Abu'l-Khayr)"; CAZ,QUI,TAS='Canato Cazaque','Quirguizes do norte (vale do Chu e Issyk-Kul)','Tasquente (cã Mahmud, mogóis)'; AKS='@80.26,41.17'
 MOG_=[(1300,1486,AKS),(1487,1502,TAS),(1503,1510,AKS)]   # Yunus Khan; o filho Mahmud, de Tasquente, até 1503; os mogóis perdem a região até 1510-1511
 FRI='Frísia (comunidades livres)'
+OTO_={'Império Otomano (Süleyman Çelebi)','Império Otomano (Musa Çelebi)','Império Otomano (Mehmed Çelebi)','Império Otomano (İsa Çelebi)'}
+FRB={'Reino da França','França (Carlos VI, sob Henrique V)','França (Henrique VI da Inglaterra)','Estado Borgonhês (Filipe, o Ousado)','Estado Borgonhês (João sem Medo)','Estado Borgonhês (Filipe, o Bom)'}
+KOTOR=Polygon([(18.45,42.40),(18.62,42.455),(18.64,42.485),(18.69,42.50),(18.78,42.50),(18.81,42.42),(18.82,42.37),(18.75,42.33),(18.6,42.25),(18.45,42.3)])   # as Bocas de Cattaro sem Risan e Herceg Novi
 def provincias(*q):
     return unary_union([shape(f['geometry']).buffer(0) for f in json.load(open('/home/user/work/dl/admin1.geojson'))['features'] if (f['properties']['adm0_a3'],f['properties']['name']) in q])
 OSS,DAG='Ossétia (sociedades das montanhas)','Chechênia e Daguestão (povos e canatos independentes)'; RUS_={'Grão-Principado de Moscou','Czarado da Rússia','Império Russo','Astracã (Ivan Zarutsky)'}
@@ -50,9 +53,27 @@ def regras(NE):
     (box(70.5,36.5,75.2,39.6),{'Canatos uzbeques e Badakhshan'},[(1300,1599,'@71.55,37.6')]),
     (box(60,39,72,45),{'Canato de Bukhara'},[(1300,1499,'@64.42,39.77')]),   # Quizil Cum: de quem tinha Bucara até Xaibani (1500)
     (box(63,34,70,38),{'Canatos uzbeques e Badakhshan'},[(1300,1505,'@66.9,36.76')]),   # de quem tinha Balkh até Xaibani (1506)
-    (box(18.3,41.8,19.9,43.1),{'Príncipe-Bispado de Montenegro'},[(1300,1495,'@19.1,42.5'),(1496,1499,'@19.26,42.44')]),   # a Zeta dos Crnojević até a conquista otomana de 1496; o principado dos bispos vem depois
+    # Corásmia: de Timur desde 1388, de Edigu (Horda de Ouro) de cerca de 1406 a 1412 e dos timúridas de Herat depois. Wikipedia: Edigu, Khwarazm
+    (box(52,38,64,46.5),{'Corásmia (Sultanato Timúrida de Herat)'},[(1388,1405,'@62.2,34.35'),(1406,1412,'Horda de Ouro'),(1413,1468,'@62.2,34.35')]),
+    # Siak, em Sumatra: vassala de Malaca só com Mansur Shah (1459-1477). Wikipedia: Malacca Sultanate
+    (Polygon([(99.5,2.8),(100.9,2.5),(101.6,2.13),(102.4,1.58),(103.0,0.98),(103.4,0.5),(103.6,-0.6),(100,-0.6)]),{'Sultanato de Malaca','Reino de Malaca'},[(1300,1458,'Costa leste de Sumatra (chefias malaias e bataks)')]),
+    # Planalto de Dak Nong e Binh Phuoc: povos das montanhas na órbita do Camboja até os senhores Nguyễn chegarem ao baixo Dong Nai (1698)
+    (box(106.4,11.4,108.05,12.75),{'Đại Việt (dinastia Lê)','Đại Việt (dinastia Mạc)','Đại Việt (dinastia Lê, senhores Trịnh)','Cochinchina (senhores Nguyễn)'},[(1300,1697,'@107.2,12.0')]),
+    # Norte do Peipus e margem oeste do Narva: da Estônia dinamarquesa e, desde 1346, da Ordem Teutônica até a guerra da Livônia (1558). Wikipedia: Danish Estonia, Livonian Order
+    (box(26.0,58.5,27.6,59.3),SUE|{'Suécia (União de Kalmar, sob Margarida I)','Suécia (União de Kalmar, sob Érico da Pomerânia)','Suécia (em revolta contra Érico da Pomerânia)','Suécia (União de Kalmar, sob Cristóvão da Baviera)','Suécia (União de Kalmar, sob Cristóvão III)'},[(1300,1557,'@27.0,59.3')]),
+    (Point(28.16,59.38).buffer(.045),{'República de Novgorod'},[(1300,1477,'@27.0,59.3')]),
+    # Zeta alta: dos Balšić até abril de 1421, do déspota da Sérvia até 1441, de Stefan Vukčić Kosača até 1444 e de novo do déspota até Stefan Crnojević (1451). Wikipedia: Podgorica, Stefan I Crnojević, Medun
+    (box(19.0,42.2,19.5,42.68),{'Império Otomano'},[(1439,1440,'Despotado da Sérvia'),(1441,1443,'Terras dos Kosača (Hum)')]),
+    # Kotor: húngara (1371), veneziana (1382), bósnia (1384), autônoma de 1391 a 1420 e veneziana daí em diante; Budva e Paštrovići seguem a Zeta até 1441. Wikipedia: Kotor, Second Scutari War
+    (KOTOR,{'Príncipe-Bispado de Montenegro','Principado da Zeta (Crnojević)','Principado da Zeta (Balšić)','Despotado da Sérvia','Terras dos Kosača (Hum)','Reino da Bósnia'},[(1371,1381,'Reino da Hungria'),(1382,1383,'República de Veneza'),(1384,1390,'Reino da Bósnia'),(1391,1419,'Cattaro (Kotor, cidade autônoma)'),(1420,1441,'República de Veneza')]),
+    (box(18.3,41.8,19.9,43.1),{'Príncipe-Bispado de Montenegro','Principado da Zeta (Crnojević)'},[(1300,1450,'@19.26,42.44')]),
+    (box(18.3,41.8,19.9,43.1),{'Príncipe-Bispado de Montenegro'},[(1451,1495,'@19.1,42.5'),(1496,1499,'@19.26,42.44')]),   # a Zeta dos Crnojević até a conquista otomana de 1496; o principado dos bispos vem depois
     # Creta: veneziana até a guerra de 1645-1669 (Chania cai em ago/1645, Rethymno em nov/1646, o interior em 1647, Cândia em 1669). Wikipedia: Kingdom of Candia, Cretan War
     (box(23.3,34.7,26.5,35.8),{'Império Otomano'},[(1300,1644,'República de Veneza')]),
+    # Cambrai e o Cambrésis: bispado do Império; os bispos da casa da Borgonha só desde 1439. Ostrevant (Bouchain) era do Hainaut e Montmédy (Chiny) do Luxemburgo. Wikipedia: Prince-Bishopric of Cambrai, John of Burgundy (bishop of Cambrai), County of Chiny, Montmédy
+    (Polygon([(3.05,50.22),(3.2,50.25),(3.35,50.25),(3.6,50.17),(3.72,50.08),(3.62,50.02),(3.35,50.0),(3.15,50.02),(3.05,50.1)]),FRB,[(1300,1438,'Principado-Bispado de Cambrai')]),
+    (Polygon([(3.2,50.25),(3.18,50.39),(3.42,50.42),(3.5,50.3),(3.35,50.25)]),FRB,[(1300,1432,'@3.52,50.36')]),
+    (Polygon([(5.22,49.44),(5.2,49.6),(5.47,49.62),(5.62,49.52),(5.55,49.42),(5.35,49.4)]),FRB,[(1300,1442,'@5.53,49.57')]),
     (Polygon([(24.25,35.7),(24.3,35.38),(24.22,35.28),(24.28,35.05),(24.2,34.7),(26.5,34.7),(26.5,35.8),(24.25,35.8)]),{'Império Otomano'},[(1645,1645,'República de Veneza')]),
     # Iêmen: os otomanos entram no planalto em 1547 (Sana) e na Tihama em 1538; Marib e o Jawf eram das tribos. Wikipedia: Yemen Eyalet, Marib
     (box(44.0,14.6,47.2,18.5),{'Império Otomano'},[(1300,1546,'Tribos árabes')]),
@@ -169,7 +190,8 @@ def regras(NE):
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
     'Império Mogol':1526,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
-FICHA={'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
+FICHA={'Principado-Bispado de Cambrai':('Principado-Bispado do Sacro Império Romano','do bispo desde 1007, entre a França, o Hainaut e a Flandres; com bispos da casa da Borgonha desde 1439','blank','Prince-Bishopric of Cambrai','Cristianismo católico'),
+'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
 UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e se desfez depois da morte dele, em 1468",'blank','Uzbek Khanate','Islã sunita'),
 'Império Majapahit':('Império','hindu-budista do leste de Java, em declínio no século XV','blank','Majapahit','Hinduísmo'),
 'Caiapós do sul (panarás)':('Povos indígenas','','blank','Panará','Religiões tradicionais'),
@@ -178,6 +200,7 @@ UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e 
     'Reino de Navarra':('Reino','dos dois lados dos Pirineus até a conquista espanhola de 1512','navarra','Kingdom of Navarre','Cristianismo católico'),
     FIN:('Marquesado','dos Del Carretto, feudo do Sacro Império','blank','Marquisate of Finale','Cristianismo católico'),
     FRI:('Comunidades livres','a "liberdade frísia": terras e cidades sem conde nem duque, governadas por juízes e chefes locais','blank','Frisian freedom','Cristianismo católico'),
+    'Cattaro (Kotor, cidade autônoma)':('Cidade autônoma','independente desde a morte de Tvrtko da Bósnia (1391); entregou-se a Veneza em julho de 1420','blank','Kotor','Cristianismo católico'),
     OSS:('Povos independentes','vales de clãs livres, em parte tributários da Cabárdia; união com a Rússia em 1774','blank','Ossetians','Cristianismo ortodoxo')}
 def remenda(B,E,_p,cria,NE,a,b):
     """muda B no lugar; devolve {governo: anos em que ganhou terra}"""
@@ -204,6 +227,7 @@ def remenda(B,E,_p,cria,NE,a,b):
         return {y:next((f['e'] for f in L if f['y0']<=y<=f['y1']),None) for y in range(y0,y1+1)},{(f['e'],f['y0']) for f in L}
     anos={}
     for i_,(area,de,per) in enumerate(regras(NE)):
+        if 'Império Otomano' in de: de=set(de)|OTO_   # os filhos de Bayezid (1402-1413) contam como otomanos
         toca=lambda f: lembra(('toca',i_),(f['g'],),lambda: not f['g'].is_empty and bool(shapely.box(*f['g'].bounds).intersects(area)) and ok(f['g']).intersection(area).area>1e-4)
         for y0,y1,novo in per:
             y0,y1=max(y0,a),min(y1,b)

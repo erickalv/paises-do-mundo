@@ -7,7 +7,7 @@ Aqui o método muda. Até 1946 o mapa de países de hoje servia de base; de 1919
 3. Por cima vão as zonas de guerra e de ocupação (`zonas31.py`), traçadas pelas cidades de cada lado em 31/dez (`pontos31.txt`), em linha solta.
 4. Só vira forma nova o governo cujo chão difere do mapa atual em algum ano (`monta31.py`). As formas do bloco 1946–1974 que já existiam antes continuam iguais (`emenda31.py`).
 
-Decisões: `docs/decisoes/2026-12-22-bloco-1919-1945.md`. Lista: `docs/bloco1919/territorios.md`. Formas prontas (1763–2026): `docs/bloco1425/formas.json.xz`.
+Decisões: `docs/decisoes/2026-12-22-bloco-1919-1945.md`. Lista: `docs/bloco1919/territorios.md`. Formas prontas (1763–2026): `docs/bloco1400/formas.json.xz`.
 
 ## Como refazer
 Copie esta pasta e `../pecas.py`, `../linhas.py`, `../pack-linhas.mjs`, `../confere_pecas.py` para uma pasta de trabalho com `ne/` (Natural Earth, como no bloco 2000–2026). Precisa de `/home/user/work/dl` (`tools/fontes.sh`: `ohm-polys.jsonl`, `cliopatria.geojson`, `admin1.geojson`), do `bloco.pkl` do bloco 1946–1974 e das saídas do piloto. Os caminhos estão no começo de cada script. Depois: `./roda.sh`.
