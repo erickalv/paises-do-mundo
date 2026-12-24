@@ -83,3 +83,27 @@ Vice-Reino do Peru|1650|-72.5,-5.2,-71.0,-3.9|Wikipedia: Mainas missions
 Vice-Reino do Peru|1700|-63.5,-13.8,-62.0,-12.2|Wikipedia: Rondônia, Fort Príncipe da Beira
 Vice-Reino do Peru|1650|-56.0,-32.0,-54.5,-30.5|Wikipedia: Uruguay
 Estado do Brasil|1650|-50.2,-24.0,-48.2,-22.4|Wikipedia: Botucatu, Sorocaba
+Império de Niceia|1204||Wikipedia: Empire of Nicaea
+Império Latino|1204||Wikipedia: Latin Empire
+Ducado de Filipópolis|1204||Wikipedia: Duchy of Philippopolis
+Confederação Aq Qoyunlu|1340||Wikipedia: Aq Qoyunlu
+Gazária (colônias genovesas)|1266||Wikipedia: Gazaria (Genoese colonies)
+Ordem Teutônica|1219|7,48,12.5,51.5|Wikipedia: Mergentheim (comenda desde 1219)
+Ducados de Świdnica e Jawor|1274||Wikipedia: Duchy of Jawor
+Grão-Ducado da Lituânia|1236||Wikipedia: Grand Duchy of Lithuania
+Atabegado de Samtskhe|1266||Wikipedia: Principality of Samtskhe
+Sultanato Merínida|1244||Wikipedia: Marinid Sultanate
+Reino de Maiorca|1276||Wikipedia: Kingdom of Majorca
+Urbino (Federico da Montefeltro)|1213||Wikipedia: Duchy of Urbino
+Império Mongol|1206|60,30,99,60|Wikipedia: Mongol Empire
+Ducado da Baviera-Straubing|1353||Wikipedia: Bavaria-Straubing
+Principado de Yaroslavl|1218||Wikipedia: Principality of Yaroslavl
+Principado de Suzdal|1255||Wikipedia: Andrey II of Vladimir (recebeu Suzdal em 1255; antes, terra de Vladimir)
+Cidade Livre Imperial de Berna|1191||Wikipedia: Bern (fundada por Bertoldo V de Zähringen em 1191)
+Cidade Livre de Lübeck|1143||Wikipedia: Lübeck (fundada por Adolfo II de Holstein em 1143)
+Cidade Livre Imperial de Nuremberg|1050||Wikipedia: Nuremberg (primeira menção em 1050)
+Comuna de Alessandria|1168||Wikipedia: Alessandria (fundada em 1168)
+Luristão (atabeis de Lur-i Kuchik)|1184||Wikipedia: Khorshidi dynasty
+Prebostado de Berchtesgaden|1102||Wikipedia: Berchtesgaden Provostry
+Assentamento Oriental da Groenlândia|985||Wikipedia: Eastern Settlement
+Xogunato Kamakura|1185||Wikipedia: Kamakura shogunate (senhores das províncias desde 1185; xógum em 1192)

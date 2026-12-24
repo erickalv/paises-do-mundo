@@ -1,0 +1,3 @@
+[out:json][timeout:300];
+relation["boundary"~"administrative|disputed"]["admin_level"~"^[345]$"]["start_date"](if: (!is_tag("end_date") || t["end_date"]>="1750") && t["start_date"]<="1799" );
+out tags bb;

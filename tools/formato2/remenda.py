@@ -322,7 +322,7 @@ def regras(NE):
     (box(28.2,11.9,31.5,15.6).intersection(NE['SDN']),{'Sultanato Funje','Reino de Alódia (Soba)'},[(1000,1699,'Cordofão (chefias locais)')]),   # os funjes só chegam no começo do século XVIII. Wikipedia: Kordofan, Alodia
     (box(57.0,36.2,64.2,39.2).intersection(NE['TKM']),{'Tribos turcomanas'},[(1256,1335,'@59.61,36.29')]),   # Merv, Nisa e Sarakhs: dos ilcãs. Wikipedia: Merv
     (box(60.5,36.2,64.2,38.6).intersection(NE['TKM']),{'Tribos turcomanas'},[(1344,1394,'@62.2,34.35')]),   # Merv: dos Kart de Herat e, com Herat, de Timur
-    (box(26.5,42.5,29.8,45.5),{'Despotado da Dobruja'},[(1186,1339,'@25.64,43.08')]),   # Balik só aparece por volta de 1340. Wikipedia: Despotate of Dobruja
+    (box(26.5,42.5,29.8,45.5),{'Despotado da Dobruja'},[(840,1339,'@25.64,43.08')]),   # Balik só aparece por volta de 1340. Wikipedia: Despotate of Dobruja
     (Point(19.2,41.93).buffer(.12),{'República de Veneza'},[(1186,1404,'@19.3,42.44')]),   # Ulcinj: da Sérvia e dos Balšić até 1405
     (box(5.95,51.15,6.35,51.6),Comeca({'Flandres','Condado de Flandres'}),[(1096,1344,'@5.91,51.98')]),   # Venlo: de Gueldres
     (Point(10.63,44.7).buffer(.4).intersection(box(10.2,44.2,10.85,45.0)),{'Estados Papais'},[(1325,1325,'Comuna de Reggio')]),   # anexada pelo legado em 1326. Wikipedia: Reggio Emilia
@@ -373,8 +373,25 @@ def regras(NE):
     (box(8.7,46.8,9.75,47.65).difference(provincias(('CHE','Glarus'),('CHE','Schwyz'),('CHE','Zürich'),('CHE','Uri')).buffer(.004)),{'Antiga Confederação Suíça'},[(840,1410,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),(box(8.7,46.8,9.75,47.65).difference(provincias(('CHE','Glarus'),('CHE','Schwyz'),('CHE','Zürich'),('CHE','Uri'),('CHE','Appenzell Ausserrhoden'),('CHE','Appenzell Innerrhoden')).buffer(.01)),{'Antiga Confederação Suíça'},[(1411,1450,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (box(10.1,48.2,10.65,48.6),Comeca({'Cidade Livre Imperial de Ulm','Terras dos Habsburgo'}),[(1181,1300,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Burgau: margraves da casa de Berg até 1301. Wikipedia: Margraviate of Burgau
     (box(10.4,51.4,10.78,51.63),{'Condado de Schwarzburg','Marca de Brandemburgo (dinastia ascânia)','Marca de Brandemburgo (Wittelsbach)','Eleitorado de Brandemburgo'},[(1180,1593,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Hohnstein (Klettenberg, Lohra). Wikipedia: County of Hohenstein
+    (Point(35.85,35.52).buffer(.17).union(Point(35.93,35.36).buffer(.1)),{'Principado de Antioquia'},[(1188,1259,'@37.16,36.2')]),   # Latakia e Jabala: tomadas por Saladino em julho de 1188, de Alepo até os francos voltarem em 1260. Wikipedia: Latakia, Siege of Laodicea (1188)
+    (box(24.2,41.5,28.2,42.55),Comeca({'Império Búlgaro'}),[(1197,1203,'@28.4,41.3')]),   # Trácia do norte: bizantina até a Quarta Cruzada. Wikipedia: Kaloyan of Bulgaria, Duchy of Philippopolis
+    (box(18.9,49.6,19.8,50.35),{'Ducado de Oświęcim'},[(840,1178,'@19.94,50.06'),(1179,1314,'Ducados da Silésia (Piastas)')]),   # Oświęcim: dos piastas da Silésia desde 1179; ducado próprio em 1315. Wikipedia: Duchy of Oświęcim
+    (box(10.2,53.2,11.2,54.0),{'Ducado de Saxe-Lauenburgo'},[(1143,1226,'@10.0,53.95')]),   # Ratzeburg e Lauenburg: com o Holstein (Alberto de Orlamünde) até Bornhöved (1227), quando passam aos ascânios. Wikipedia: Ratzeburg, Saxe-Lauenburg
+    (Point(40.45,56.42).buffer(.2),{'Grão-Principado de Moscou'},[(1255,1391,'@44.0,56.33')]),   # Suzdal: cidade dos príncipes de Suzdal e Nizhny Novgorod até 1392. Wikipedia: Andrey II of Vladimir, Principality of Nizhny Novgorod-Suzdal
+    # achados com nomesdobro.py: um pedaço pequeno guardava o nome do governante de outro ano
+    (box(20,42.5,29,45),{'Império Búlgaro (João Asen II)'},[(1241,1249,'@25.65,43.08')]),
+    (box(20,42.5,29,45),{'Império Búlgaro (João Alexandre)'},[(1325,1330,'@25.65,43.08')]),
+    (box(5,44,7,46),{'Delfinado (herdeiro da França)'},[(1325,1348,'@5.72,45.19')]),
+    (box(19,39,21,41.5),{'Despotado do Épiro (Miguel II)'},[(1268,1271,'@20.85,39.67')]),
+    (box(91,20.5,93,23),{'Sultanato de Bengala (dinastia Ilyas Shahi)'},[(1415,1436,'@88.13,24.87')]),
+    (box(103,17,107,20),{'Đại Việt (dinastia Lê)'},[(1407,1413,'@105.7,18.67')]),
+    (box(93,17,98,20),{'Reino de Toungoo (Birmânia)'},[(1510,1538,'@96.43,18.94')]),
+    (box(74,25,79,29),{'Reinos rajputes (vassalos do Império Mogol)'},[(1550,1561,'Reinos rajputes (Mewar, Marwar, Amber e outros)')]),   # Amber: vassalo desde 1562. Wikipedia: Bharmal
+    (box(-4.5,30,-1,34.5),{'Marrocos'},[(1554,1658,'Marrocos (dinastia saadiana)')]),
+    (box(31.5,21,37,24),{'Egito (eialete otomano)'},[(1688,1797,'@31.24,30.04')]),
+    (box(98,38,126,54),{'Império Mongol'},[(840,1205,'Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros)')]),   # o império é de 1206. Wikipedia: Mongol Empire
     (provincias(('CHE','Glarus')),{'Antiga Confederação Suíça'},[(840,1351,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Glarus: aliado em 1352, livre dos Habsburgo desde Näfels (1388). Wikipedia: Canton of Glarus
-    (provincias(('CHE','Uri')),Comeca({'Terras dos Habsburgo'}),[(1231,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Uri: só do imperador desde 1231. Wikipedia: Canton of Uri
+    (provincias(('CHE','Uri')),{'Cidade Livre Imperial de Berna'},[(840,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),(provincias(('CHE','Uri')),Comeca({'Terras dos Habsburgo'}),[(840,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Uri: só do imperador desde 1231. Wikipedia: Canton of Uri
     # campo de Genebra: de Berna em 1536-1567; Versoix, com Gex, francesa desde 1601; o sul, da Saboia; suíço só em 1815. Wikipedia: Versoix, Pays de Gex
     (box(5.9,46.205,6.35,46.45),{'Antiga Confederação Suíça'},[(840,1535,'@5.92,45.57'),(1568,1600,'@5.92,45.57'),(1601,1814,'@6.05,46.33')]),
     (box(5.9,46.0,6.35,46.205),{'Antiga Confederação Suíça'},[(840,1535,'@5.92,45.57'),(1568,1814,'@6.1,46.1')]),
@@ -434,6 +451,7 @@ UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e 
     OSS:('Povos independentes','vales de clãs livres, em parte tributários da Cabárdia; união com a Rússia em 1774','blank','Ossetians','Cristianismo ortodoxo')}
 def remenda(B,E,_p,cria,NE,a,b):
     """muda B no lugar; devolve {governo: anos em que ganhou terra}"""
+    nascidos(B,E,a,1840)   # antes das regras: assim elas ainda acertam o vizinho que recebeu a terra
     def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),None) if e in E else None
     def parte(f,y0,y1):
         for m,n in ((f['y0'],y0-1),(y1+1,f['y1'])):
@@ -499,6 +517,10 @@ def remenda(B,E,_p,cria,NE,a,b):
             f['y0']=n0
     B[:]=[f for f in B if not f['g'].is_empty and f['y0']<=f['y1']]
     return anos
+def perto(g,c):   # só o pedaço da forma grande que está na janela do corte
+    a_,b_,c_,d_=g.bounds
+    if c[0]-.1<=a_ and c[1]-.1<=b_ and c_<=c[2]+.1 and d_<=c[3]+.1: return g
+    k=shapely.clip_by_rect(g,c[0]-.1,c[1]-.1,c[2]+.1,c[3]+.1); return k if k.is_valid else k.buffer(0)
 def nascidos(B,E,a,b):
     """terra que linhas de mapas mais novos deixavam com um governo antes de ele existir (nasce.txt): passa ao vizinho com que divide mais fronteira. Anos a-b; muda B no lugar"""
     import collections,os,re
@@ -513,10 +535,6 @@ def nascidos(B,E,a,b):
         if id(g) not in val: val[id(g)]=(g,g if g.is_valid else g.buffer(0))
         return val[id(g)][1]
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
-    def perto(g,c):   # só o pedaço da forma grande que está na janela do corte
-        a_,b_,c_,d_=g.bounds
-        if c[0]-.1<=a_ and c[1]-.1<=b_ and c_<=c[2]+.1 and d_<=c[3]+.1: return g
-        k=shapely.clip_by_rect(g,c[0]-.1,c[1]-.1,c[2]+.1,c[3]+.1); return k if k.is_valid else k.buffer(0)
     novos={}; corte={}; conta=collections.Counter(); memo={}; tocado=collections.defaultdict(set); sem=collections.Counter()
     for y in range(a,min(b,max([u for _,u,_ in R],default=a)-1)+1):
         if y%50==0: print('nascidos',y,len(memo),flush=True)
@@ -564,7 +582,6 @@ def nascidos(B,E,a,b):
 def sobras(B,E,a,b):
     """restos finos de formas de fundo que as zonas cobrem quase por inteiro (um governo de outra época aparecia numa costura de
     alguns quilômetros, com nome e tudo): cada resto passa ao vizinho com que divide mais fronteira. Anos a-b; muda B no lugar"""
-    nascidos(B,E,a,1840)
     import collections
     def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),None) if e in E else None
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
@@ -579,7 +596,7 @@ def sobras(B,E,a,b):
         V=[f for f in B if f['y0']<=y<=f['y1'] and not f['g'].is_empty]; V.sort(key=lambda f:(f.get('z',1),-f['g'].area)); G=[lim(f) for f in V]; T=shapely.STRtree(G); L={}
         for i,f in enumerate(V):
             j=tuple(sorted(k for k in T.query(G[i],predicate='intersects').tolist() if k>i and V[k]['e']!=f['e'])); ch=(id(f['g']),tuple(id(V[k]['g']) for k in j))
-            if ch not in vis: vis[ch]=G[i].difference(unary_union([G[k] for k in j])) if j else G[i]
+            if ch not in vis: vis[ch]=G[i].difference(unary_union([perto(G[k],G[i].bounds) for k in j])) if j else G[i]
             L[i]=(ch,j)
         tot=collections.Counter()
         for i,f in enumerate(V): tot[nome(f['e'],y)]+=vis[L[i][0]].area
