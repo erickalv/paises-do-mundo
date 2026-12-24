@@ -11,7 +11,6 @@ República de Veneza|1390|24.9,37.3,25.8,37.8|Wikipedia: Tinos, Mykonos
 República de Veneza|1396|19.0,41.6,19.8,42.4|Wikipedia: Shkodër, Venetian Albania
 República de Veneza|1463|12.1,44.05,12.6,44.36|Wikipedia: Cervia
 República de Veneza|1337|11.7,45.3,12.2,45.95|Wikipedia: Mestre, Treviso
-Antiga Confederação Suíça|1815|5.9,46.0,6.35,46.45|Wikipedia: Geneva (cantão desde 1815)
 Antiga Confederação Suíça|1476|6.8,46.0,7.4,46.4|Wikipedia: Lower Valais (de Saboia até 1475)
 Flandres|1400|5.0,50.3,6.5,53.0|o condado não passava do Escalda
 Condado de Flandres|1384|4.0,50.05,4.3,50.35|Wikipedia: County of Hainaut (Avesnes)
@@ -21,7 +20,7 @@ Holanda, Zelândia e Hainaut|1433|2.6,50.65,3.0,50.95|Wikipedia: County of Fland
 Condado de Saboia|1382|7.4,44.2,8.1,44.6|Wikipedia: Cuneo
 Marca de Brandemburgo|1691|22.5,53.5,25,55|Wikipedia: Seirijai (enclave de Brandemburgo na Lituânia desde 1691)
 Eleitorado de Brandemburgo|1691|22.5,53.5,25,55|Wikipedia: Seirijai (enclave de Brandemburgo na Lituânia desde 1691)
-Brandemburgo-Prússia|1691|22.5,53.5,25,55|Wikipedia: Seirijai (enclave de Brandemburgo na Lituânia desde 1691)
+Brandemburgo-Prússia|1691|23.3,53.8,24.5,54.6|Wikipedia: Seirijai (enclave de Brandemburgo na Lituânia desde 1691)
 Eleitorado de Brandemburgo|1445|14.0,51.5,14.7,52.0|Wikipedia: Cottbus
 Marca de Brandemburgo|1648|10.4,51.35,10.9,51.7|Wikipedia: County of Hohenstein
 Eleitorado de Brandemburgo|1648|10.4,51.35,10.9,51.7|Wikipedia: County of Hohenstein

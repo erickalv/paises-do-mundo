@@ -354,7 +354,7 @@ def regras(NE):
     # pedaços soltos dos Habsburgo (linhas de 1560 em diante) em terra de outros
     (Point(12.6,35.5).buffer(.25),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1840,'@14.0,37.5')]),   # Lampedusa: do reino da Sicília
     (box(10.0,44.05,10.65,44.45),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1796,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Lunigiana: feudos imperiais dos Malaspina
-    (box(15.3,44.4,16.2,45.2),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1526,'@16.0,45.8'),(1550,1688,'@16.3,44.6')]),   # Lika: da Croácia húngara; otomana de 1527 a 1689
+    (box(15.3,44.4,15.75,45.05),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1526,'@16.0,45.8'),(1550,1688,'@16.3,44.6')]),   # Lika: da Croácia húngara; otomana de 1527 a 1689
     (box(14.9,45.55,15.6,46.05),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1276,'@14.5,46.05'),(1277,1373,'Condado de Gorízia')]),   # marca víndica e Metlika. Wikipedia: White Carniola, Windic March
     (box(13.7,45.0,14.25,45.4),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1185,'@13.6,45.3'),(1186,1373,'Condado de Gorízia')]),   # Pazin. Wikipedia: Margraviate of Istria, Pazin
     (box(13.2,46.3,14.0,46.65),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(1007,1758,'Principado-Bispado de Bamberg')]),   # Tarvisio e Villach. Wikipedia: Tarvisio, Villach
@@ -370,7 +370,15 @@ def regras(NE):
     # São Galo, Toggenburg e Appenzell: Appenzell aliada dos suíços desde 1411, São Galo desde 1451-1454; Rapperswil dos Habsburgo de 1354 a 1457. Wikipedia: Appenzell Wars, Princely Abbey of Saint Gall, Rapperswil
     (provincias(('CHE','Appenzell Ausserrhoden'),('CHE','Appenzell Innerrhoden')),{'Antiga Confederação Suíça'},[(840,1410,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (Point(8.82,47.23).buffer(.1),{'Antiga Confederação Suíça'},[(1354,1457,'@8.73,47.5')]),
-    (box(8.7,46.8,9.75,47.65),{'Antiga Confederação Suíça'},[(840,1410,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),(box(8.7,46.8,9.75,47.65).difference(provincias(('CHE','Appenzell Ausserrhoden'),('CHE','Appenzell Innerrhoden')).buffer(.01)),{'Antiga Confederação Suíça'},[(1411,1450,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
+    (box(8.7,46.8,9.75,47.65).difference(provincias(('CHE','Glarus'),('CHE','Schwyz'),('CHE','Zürich'),('CHE','Uri')).buffer(.004)),{'Antiga Confederação Suíça'},[(840,1410,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),(box(8.7,46.8,9.75,47.65).difference(provincias(('CHE','Glarus'),('CHE','Schwyz'),('CHE','Zürich'),('CHE','Uri'),('CHE','Appenzell Ausserrhoden'),('CHE','Appenzell Innerrhoden')).buffer(.01)),{'Antiga Confederação Suíça'},[(1411,1450,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
+    (box(10.1,48.2,10.65,48.6),Comeca({'Cidade Livre Imperial de Ulm','Terras dos Habsburgo'}),[(1181,1300,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Burgau: margraves da casa de Berg até 1301. Wikipedia: Margraviate of Burgau
+    (box(10.4,51.4,10.78,51.63),{'Condado de Schwarzburg','Marca de Brandemburgo (dinastia ascânia)','Marca de Brandemburgo (Wittelsbach)','Eleitorado de Brandemburgo'},[(1180,1593,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Hohnstein (Klettenberg, Lohra). Wikipedia: County of Hohenstein
+    (provincias(('CHE','Glarus')),{'Antiga Confederação Suíça'},[(840,1351,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Glarus: aliado em 1352, livre dos Habsburgo desde Näfels (1388). Wikipedia: Canton of Glarus
+    (provincias(('CHE','Uri')),Comeca({'Terras dos Habsburgo'}),[(1231,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Uri: só do imperador desde 1231. Wikipedia: Canton of Uri
+    # campo de Genebra: de Berna em 1536-1567; Versoix, com Gex, francesa desde 1601; o sul, da Saboia; suíço só em 1815. Wikipedia: Versoix, Pays de Gex
+    (box(5.9,46.205,6.35,46.45),{'Antiga Confederação Suíça'},[(840,1535,'@5.92,45.57'),(1568,1600,'@5.92,45.57'),(1601,1814,'@6.05,46.33')]),
+    (box(5.9,46.0,6.35,46.205),{'Antiga Confederação Suíça'},[(840,1535,'@5.92,45.57'),(1568,1814,'@6.1,46.1')]),
+    (box(15.8,52.9,17.3,53.7),Comeca({'Polônia (Venceslau','Cracóvia e Sandomierz'}),[(840,1295,'@16.93,52.41'),(1296,1299,'@14.8,52.7')]),   # Wałcz e Drawsko: da Grande Polônia até o avanço de Brandemburgo, por volta de 1296. Wikipedia: Wałcz, Neumark
     (box(6.6,49.0,7.35,49.5),Comeca({'Condados de Nassau','Principados de Nassau'}),[(1080,1380,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Saarbrücken: condado próprio até passar aos Nassau em 1381. Wikipedia: County of Saarbrücken
     # istmo da península Malaia: Tambralinga separada até entrar na órbita de Sukhothai (1278); Langkasuka, mais ao sul, citada à parte na China em 1225. Wikipedia: Tambralinga, Langkasuka, Nakhon Si Thammarat Kingdom
     (provincias(('THA','Nakhon Si Thammarat'),('THA','Surat Thani'),('THA','Krabi'),('THA','Phangnga'),('THA','Phuket'),('THA','Trang'),('THA','Phatthalung'),('THA','Songkhla'),('THA','Satun')),{'Reino de Sukhothai','Reino do Camboja','Império Khmer','Reino de Lavo (Lopburi)','Reino de Suphannaphum'},[(970,1277,'Tambralinga (Nakhon Si Thammarat)')]),
@@ -505,6 +513,10 @@ def nascidos(B,E,a,b):
         if id(g) not in val: val[id(g)]=(g,g if g.is_valid else g.buffer(0))
         return val[id(g)][1]
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
+    def perto(g,c):   # só o pedaço da forma grande que está na janela do corte
+        a_,b_,c_,d_=g.bounds
+        if c[0]-.1<=a_ and c[1]-.1<=b_ and c_<=c[2]+.1 and d_<=c[3]+.1: return g
+        k=shapely.clip_by_rect(g,c[0]-.1,c[1]-.1,c[2]+.1,c[3]+.1); return k if k.is_valid else k.buffer(0)
     novos={}; corte={}; conta=collections.Counter(); memo={}; tocado=collections.defaultdict(set); sem=collections.Counter()
     for y in range(a,min(b,max([u for _,u,_ in R],default=a)-1)+1):
         if y%50==0: print('nascidos',y,len(memo),flush=True)
@@ -522,7 +534,7 @@ def nascidos(B,E,a,b):
                 if T is None: G=[lim(v['g']) for v in V]; T=shapely.STRtree(G)
                 viz=sorted(T.query(q.buffer(.05)).tolist()); mk=(ch,tuple(id(V[k]['g']) for k in viz),tuple(V[k]['e'] for k in viz))
                 if mk not in memo:
-                    cima=[G[k] for k in viz if k>i and V[k]['e']!=f['e']]; vis=q.difference(unary_union(cima)) if cima else q; d=[]
+                    cima=[perto(G[k],q.bounds) for k in viz if k>i and V[k]['e']!=f['e']]; vis=q.difference(unary_union(cima)) if cima else q; d=[]
                     for p in pol(vis):
                         for raio in (.03,.12,.5,1.5,4):
                             an=p.buffer(raio).exterior; P=shapely.points([an.interpolate(t/60,normalized=True).coords[0] for t in range(60)]); dono={}

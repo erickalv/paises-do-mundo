@@ -645,3 +645,361 @@ remenda 1215 1215 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
 remenda 1216 1220 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
 remenda 1221 1223 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
 remenda 1224 1224 República de Veneza -> Despotado do Épiro (Teodoro) 0.01
+remenda 1200 1224 Famagusta (Gênova) -> mapa do app 0.03
+remenda 1200 1202 Brest (Inglaterra) -> Ducado da Bretanha (Artur I) 0.03
+remenda 1203 1212 Brest (Inglaterra) -> Ducado da Bretanha (Alice e Guido de Thouars) 0.03
+remenda 1213 1224 Brest (Inglaterra) -> Ducado da Bretanha (Pedro Mauclerc) 0.03
+remenda 1200 1224 Reino da Inglaterra -> Reino da Escócia 0.03
+remenda 1200 1224 Reino da Inglaterra -> Reino da Escócia 0.1
+remenda 1200 1223 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1224 1224 Coroa de Aragão/Espanha -> República de Siena 0.02
+remenda 1200 1223 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1224 1224 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1204 1224 Sultanato de Bengala -> Reino de Tripura 0.76
+remenda 1200 1224 Sultanato Bahmânida -> Kadambas de Goa 0.23
+remenda 1200 1224 Povos bantos -> Sultanato de Kilwa 0.13
+remenda 1200 1224 Reino de Alódia (Soba)/Sultanato Funje -> Cordofão (chefias locais) 12.23
+remenda 1200 1200 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.09
+remenda 1201 1201 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.28
+remenda 1202 1202 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.28
+remenda 1203 1203 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.28
+remenda 1204 1204 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.28
+remenda 1205 1205 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.28
+remenda 1206 1206 Despotado da Dobruja -> Império Búlgaro (Kaloyan) 2.28
+remenda 1207 1207 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1208 1208 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1209 1209 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1210 1210 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1211 1211 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1212 1212 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1213 1213 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1214 1214 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1215 1215 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1216 1217 Despotado da Dobruja -> Império Búlgaro (Boril) 2.28
+remenda 1218 1220 Despotado da Dobruja -> Império Búlgaro (João Asen II) 2.28
+remenda 1221 1223 Despotado da Dobruja -> Império Búlgaro (João Asen II) 2.28
+remenda 1224 1224 Despotado da Dobruja -> Império Búlgaro (João Asen II) 2.28
+remenda 1200 1201 República de Veneza -> Reino da Sérvia 0.02
+remenda 1202 1202 República de Veneza -> Reino da Sérvia 0.02
+remenda 1203 1203 República de Veneza -> Reino da Sérvia 0.02
+remenda 1204 1204 República de Veneza -> Reino da Sérvia 0.02
+remenda 1205 1205 República de Veneza -> Reino da Sérvia 0.02
+remenda 1206 1206 República de Veneza -> Reino da Sérvia 0.02
+remenda 1207 1210 República de Veneza -> Reino da Sérvia 0.02
+remenda 1211 1211 República de Veneza -> Reino da Sérvia 0.02
+remenda 1212 1212 República de Veneza -> Reino da Sérvia 0.02
+remenda 1213 1213 República de Veneza -> Reino da Sérvia 0.02
+remenda 1214 1214 República de Veneza -> Reino da Sérvia 0.02
+remenda 1215 1215 República de Veneza -> Reino da Sérvia 0.02
+remenda 1216 1220 República de Veneza -> Reino da Sérvia 0.02
+remenda 1221 1223 República de Veneza -> Reino da Sérvia 0.02
+remenda 1224 1224 República de Veneza -> Reino da Sérvia 0.02
+remenda 1200 1224 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1259 1259 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1260 1261 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1262 1262 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1263 1271 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1272 1274 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1275 1275 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1276 1276 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1277 1277 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1278 1279 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1280 1281 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1282 1282 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1283 1284 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1285 1285 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1286 1286 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1287 1289 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1290 1290 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1291 1292 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1293 1294 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1295 1295 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1296 1297 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1298 1298 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1299 1299 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1300 1301 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1302 1303 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1304 1307 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1308 1310 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1311 1311 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1312 1312 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.0
+remenda 1200 1224 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1200 1224 Condado de Mirandola -> Comuna de Módena 0.02
+remenda 1200 1200 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.41
+remenda 1201 1216 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.36
+remenda 1217 1219 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.36
+remenda 1220 1222 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.36
+remenda 1223 1223 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.36
+remenda 1224 1224 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.36
+remenda 1200 1200 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1201 1206 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1207 1208 Baronia de Vaud (Catarina de Saboia) -> Condado de Saboia 0.12
+remenda 1209 1224 Baronia de Vaud (Catarina de Saboia) -> Condado de Saboia 0.12
+remenda 1200 1205 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1206 1206 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1207 1207 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1208 1209 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1210 1210 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1211 1211 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1212 1212 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1213 1214 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1215 1217 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1218 1219 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1220 1220 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1221 1223 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1224 1224 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1200 1201 Condado de Cilli/Terras dos Habsburgo -> Áustria e Estíria (Leopoldo VI) 0.34
+remenda 1202 1202 Condado de Cilli/Terras dos Habsburgo -> Áustria e Estíria (Leopoldo VI) 0.34
+remenda 1203 1224 Condado de Cilli/Terras dos Habsburgo -> Áustria e Estíria (Leopoldo VI) 0.34
+remenda 1200 1206 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1207 1208 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1209 1224 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1200 1200 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1201 1202 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1203 1205 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1206 1206 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1207 1207 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1208 1209 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1210 1210 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1211 1211 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1212 1214 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1215 1217 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1218 1219 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1220 1220 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1221 1224 Gazária (colônias genovesas) -> Cumânia (confederação cumana) 0.15
+remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
+remenda 1200 1224 Estado da Ordem Teutônica -> Curônios 0.2
+remenda 1218 1219 Grão-Principado de Moscou/Grão-Principad -> Principado de Rostov 2.59
+remenda 1220 1220 Grão-Principado de Moscou/Grão-Principad -> Principado de Rostov 2.59
+remenda 1221 1223 Grão-Principado de Moscou/Grão-Principad -> Principado de Rostov 2.59
+remenda 1224 1224 Grão-Principado de Moscou/Grão-Principad -> Principado de Rostov 2.59
+remenda 1200 1202 Principados laos (Muang Sua e Muang Phua -> Reino do Camboja 1.94
+remenda 1203 1219 Principados laos (Muang Sua e Muang Phua -> Reino do Camboja 1.94
+remenda 1220 1224 Principados laos (Muang Sua e Muang Phua -> Reino do Camboja 1.94
+remenda 1200 1224 Condado de Novellara e Bagnolo/Senhorio  -> Comuna de Reggio 0.01
+remenda 1200 1224 Senhorio de Pesaro (Malatesta) -> Estados Papais 0.04
+remenda 1200 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico II) 0.0
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico II) 0.0
+remenda 1203 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico II) 0.0
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Hungria 0.01
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Hungria 0.01
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Hungria 0.01
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Hungria 0.01
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Hungria 0.01
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Caríntia e Carníola (Spanheim) 0.21
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Caríntia e Carníola (Spanheim) 0.21
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Caríntia e Carníola (Spanheim) 0.21
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Caríntia e Carníola (Spanheim) 0.21
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Caríntia e Carníola (Spanheim) 0.21
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Condado de Gorízia 0.08
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Condado de Gorízia 0.08
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Condado de Gorízia 0.08
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Condado de Gorízia 0.08
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Condado de Gorízia 0.08
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Principado-Bispado de Bamberg 0.06
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Principado-Bispado de Bamberg 0.06
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Principado-Bispado de Bamberg 0.06
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Principado-Bispado de Bamberg 0.06
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Principado-Bispado de Bamberg 0.06
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Patriarcado de Aquileia 0.03
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Patriarcado de Aquileia 0.03
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Patriarcado de Aquileia 0.03
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Patriarcado de Aquileia 0.03
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Patriarcado de Aquileia 0.03
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Áustria e Estíria (Leopoldo VI) 0.17
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Áustria e Estíria (Leopoldo VI) 0.17
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Áustria e Estíria (Leopoldo VI) 0.17
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Áustria e Estíria (Leopoldo VI) 0.17
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Áustria e Estíria (Leopoldo VI) 0.17
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Marca de Brandemburgo (dinastia ascânia) 0.01
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Marca de Brandemburgo (dinastia ascânia) 0.01
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Marca de Brandemburgo (dinastia ascânia) 0.01
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Marca de Brandemburgo (dinastia ascânia) 0.01
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Marca de Brandemburgo (dinastia ascânia) 0.01
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Príncipe-Bispado de Trento 0.01
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Príncipe-Bispado de Trento 0.01
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Príncipe-Bispado de Trento 0.01
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Príncipe-Bispado de Trento 0.01
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Príncipe-Bispado de Trento 0.01
+remenda 1200 1200 Monarquia de Habsburgo/Terras dos Habsbu -> Ducado da Baviera (Luís I) 0.0
+remenda 1201 1201 Monarquia de Habsburgo/Terras dos Habsbu -> Ducado da Baviera (Luís I) 0.0
+remenda 1202 1202 Monarquia de Habsburgo/Terras dos Habsbu -> Ducado da Baviera (Luís I) 0.04
+remenda 1203 1206 Monarquia de Habsburgo/Terras dos Habsbu -> Ducado da Baviera (Luís I) 0.04
+remenda 1207 1224 Monarquia de Habsburgo/Terras dos Habsbu -> Ducado da Baviera (Luís I) 0.04
+remenda 1224 1224 Império Otomano/Império Otomano (Mehmed  -> Império de Niceia 0.05
+remenda 1200 1200 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1201 1201 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1202 1202 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1203 1203 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1204 1204 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1205 1205 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1206 1206 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1207 1207 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1208 1208 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1209 1209 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1210 1210 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1211 1211 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1212 1212 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1213 1213 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1214 1214 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1215 1215 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1216 1217 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1218 1219 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1220 1220 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1221 1223 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1224 1224 Império Otomano/Império Otomano (Mehmed  -> Cumânia (confederação cumana) 1.3
+remenda 1200 1200 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1201 1201 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1202 1202 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1203 1206 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1207 1224 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.05
+remenda 1200 1200 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.35
+remenda 1201 1201 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.35
+remenda 1202 1202 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.35
+remenda 1203 1206 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.35
+remenda 1207 1224 Antiga Confederação Suíça -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.35
+remenda 1200 1200 Condados de Nassau/Principados de Nassau -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1201 1201 Condados de Nassau/Principados de Nassau -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1202 1202 Condados de Nassau/Principados de Nassau -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1203 1206 Condados de Nassau/Principados de Nassau -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1207 1224 Condados de Nassau/Principados de Nassau -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1200 1202 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1203 1219 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1220 1224 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1225 1225 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1226 1237 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1238 1249 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1250 1274 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1275 1277 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1200 1202 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1203 1219 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1220 1224 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1225 1225 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1226 1237 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1238 1249 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1250 1274 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1275 1277 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1200 1200 Terras dos Habsburgo -> Condado de Ferrette 0.22
+remenda 1201 1201 Terras dos Habsburgo -> Condado de Ferrette 0.22
+remenda 1202 1202 Terras dos Habsburgo -> Condado de Ferrette 0.22
+remenda 1203 1206 Terras dos Habsburgo -> Condado de Ferrette 0.22
+remenda 1207 1224 Terras dos Habsburgo -> Condado de Ferrette 0.22
+remenda 1200 1203 Sultanato de Bengala -> Reino de Laungkyet (Arracão) 0.97
+remenda 1204 1224 Sultanato de Bengala -> Reino de Laungkyet (Arracão) 0.54
+remenda 1200 1224 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.5
+remenda 1200 1200 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1201 1201 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1202 1202 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1203 1203 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1204 1204 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1205 1205 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1206 1206 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1207 1207 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1208 1208 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1209 1209 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1210 1210 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1211 1211 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1212 1212 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1213 1213 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1214 1214 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1215 1215 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1216 1217 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1218 1219 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1220 1220 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1221 1223 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1224 1224 Principado da Valáquia -> Cumânia (confederação cumana) 8.55
+remenda 1200 1205 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1206 1206 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1207 1207 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1208 1209 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1210 1210 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1211 1211 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1212 1212 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1213 1214 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1215 1217 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1218 1219 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1220 1220 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1221 1223 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1224 1224 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 8.94
+remenda 1200 1202 Reino Haféssida de Túnis -> Califado Almóada 0.03
+remenda 1203 1205 Reino Haféssida de Túnis -> Califado Almóada 0.03
+remenda 1206 1211 Reino Haféssida de Túnis -> Califado Almóada 0.03
+remenda 1212 1212 Reino Haféssida de Túnis -> Califado Almóada 0.03
+remenda 1213 1216 Reino Haféssida de Túnis -> Califado Almóada 0.03
+remenda 1217 1224 Reino Haféssida de Túnis -> Califado Almóada 0.03
+remenda 1200 1202 Reino Zianida de Tlemcen -> Califado Almóada 0.02
+remenda 1203 1205 Reino Zianida de Tlemcen -> Califado Almóada 0.02
+remenda 1206 1211 Reino Zianida de Tlemcen -> Califado Almóada 0.02
+remenda 1212 1212 Reino Zianida de Tlemcen -> Califado Almóada 0.02
+remenda 1213 1216 Reino Zianida de Tlemcen -> Califado Almóada 0.02
+remenda 1217 1224 Reino Zianida de Tlemcen -> Califado Almóada 0.02
+remenda 1200 1202 Sultanato Merínida -> Califado Almóada 0.02
+remenda 1203 1205 Sultanato Merínida -> Califado Almóada 0.02
+remenda 1206 1211 Sultanato Merínida -> Califado Almóada 0.02
+remenda 1212 1212 Sultanato Merínida -> Califado Almóada 0.02
+remenda 1213 1216 Sultanato Merínida -> Califado Almóada 0.02
+remenda 1217 1224 Sultanato Merínida -> Califado Almóada 0.02
+remenda 1217 1219 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1220 1220 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1221 1223 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1224 1224 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.02
+remenda 1200 1200 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1201 1201 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1202 1202 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1203 1203 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1204 1204 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1205 1205 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1206 1206 Galícia -> Império Búlgaro (Kaloyan) 1.86
+remenda 1207 1207 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1208 1208 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1209 1209 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1210 1210 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1211 1211 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1212 1212 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1213 1213 Galícia -> Império Búlgaro (Boril) 1.86
+remenda 1221 1223 Galícia -> Império Búlgaro (João Asen II) 1.86
+remenda 1224 1224 Galícia -> Império Búlgaro (João Asen II) 1.86
+remenda fundo 1200 1224 Senhorios da costa central e sul do Peru (Ichma, Chincha e outros)
+remenda resto 1221 1223 Canato de Bukhara 0.0127
+remenda resto 1224 1224 Canato de Bukhara 0.0109
+remenda resto 1200 1224 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1200 1220 Império Mogol 10.6586
+remenda resto 1224 1224 Império Mogol 7.4129
+remenda resto 1200 1224 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1200 1207 Sultanato de Délhi (dinastia Lodi) 252.0368
+remenda resto 1221 1223 Sultanato de Délhi (dinastia Lodi) 252.0366
+remenda resto 1200 1202 Sultanato Saadiano (Marrocos) 0.0
+remenda resto 1200 1224 Cuba (Espanha) 0.0056
+remenda resto 1200 1224 Pérsia 0.0005
+remenda resto 1200 1224 Arguim (Portugal) 0.067
+remenda resto 1200 1224 Sultanato de Malaca 0.0114
+remenda resto 1203 1205 Sultanato Saadiano (Marrocos) 0.0
+remenda resto 1206 1211 Sultanato Saadiano (Marrocos) 0.0
+remenda resto 1212 1212 Sultanato Saadiano (Marrocos) 0.0
+remenda resto 1213 1216 Sultanato Saadiano (Marrocos) 0.0
+remenda resto 1217 1224 Sultanato Saadiano (Marrocos) 0.0
+remenda resto 1208 1210 Sultanato de Délhi (dinastia Lodi) 252.0368
+remenda resto 1211 1211 Sultanato de Délhi (dinastia Lodi) 252.0368
+remenda resto 1212 1217 Sultanato de Délhi (dinastia Lodi) 252.0368
+remenda resto 1218 1219 Sultanato de Délhi (dinastia Lodi) 252.0368
+remenda resto 1220 1220 Sultanato de Délhi (dinastia Lodi) 252.0368
+remenda resto 1224 1224 Sultanato de Délhi (dinastia Lodi) 252.0366
+linha solta em mais 100 formas
+religião estendida para trás em 78 territórios
+nascidos 1200 0
+nascidos 1250 462
+nascidos 1300 725
+nascidos 1350 962
+nascidos 1400 1201
+nascidos 1450 1306
+nascidos 1500 1403
+nascidos 1550 1474
+nascidos 1600 1546
+nascidos 1650 1602
+nascidos 1700 1631
+nascidos 1750 1631
