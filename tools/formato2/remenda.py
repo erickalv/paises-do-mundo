@@ -122,6 +122,8 @@ def regras(NE):
     # terra de Pskov: Opochka (1414) e a fronteira do sul, até Moscou anexar Pskov (1510). Wikipedia: Opochka, Pskov Republic
     (box(27.9,56.1,29.0,57.15),{'República de Novgorod','Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
     (box(27.2,57.6,27.95,58.0),{'Grão-Principado de Moscou'},[(1300,1509,'República de Pskov')]),
+    (box(73.8,36.6,75.6,37.4),{'Sultanato de Délhi (dinastia Lodi)','Sultanato de Délhi (dinastia Sayyid)'},[(1300,1525,'@74.67,37.08')]),   # Kilik e Mintaka: sobra de linha no Pamir
+    (Point(30.53,56.34).buffer(.3),{'Grão-Ducado da Lituânia'},[(1200,1477,'República de Novgorod'),(1478,1499,'Grão-Principado de Moscou')]),
     (Point(30.53,56.34).buffer(.5),{'Grão-Principado de Moscou'},[(1200,1477,'República de Novgorod')]),   # Wikipedia: Velikiye Luki (de Novgorod)
     (box(29.5,56.85,30.8,57.4),{'Grão-Principado de Moscou'},[(1300,1477,'República de Novgorod')]),
     # Argólida e Ática: em volta de Argos, a Moreia dos Paleólogos até 1460; a Ática, do ducado de Atenas até 1456. Wikipedia: Despotate of the Morea, Duchy of Athens
@@ -151,10 +153,22 @@ def regras(NE):
     # Bahlul Lodi: dono do Punjab antes de ocupar Délhi em 1451. Wikipedia: Bahlul Khan Lodi
     (box(77.1,24,82,30.6),{'Sultanato de Délhi (dinastia Lodi)'},[(1431,1450,'Sultanato de Délhi (dinastia Sayyid)')]),
     (box(69,26,82,35),{'Sultanato de Délhi (dinastia Lodi)'},[(1431,1450,'Punjab (Bahlul Lodi)')]),
+    # Cazã só se separa da Horda de Ouro em 1438. Wikipedia: Khanate of Kazan
+    (box(40,50,60,62),{'Canato de Cazã'},[(1000,1437,'Horda de Ouro')]),
+    # baixo Volga e oeste da Bashkíria: restos dados a Moscou antes de Astracã (1556) e de Cazã (1552)
+    (box(43,46.5,48.5,49.5),{'Grão-Principado de Moscou'},[(1300,1546,'@47.5,47.2')]),
+    (box(50.5,53.2,54.5,55.2),{'Grão-Principado de Moscou'},[(1300,1546,'@55.3,55.2')]),
+    # norte do atual Mali (Taghaza): os masufas; o Mali já tinha perdido Tombuctu em 1433. Wikipedia: Taghaza, Timbuktu
+    (box(-9,22,-3,26),{'Império do Mali'},[(1400,1467,'Tribos mouras e árabes (Hodh e Azawad)')]),
+    # Bengala: o sudeste segue o resto do sultanato entre 1415 e 1435. Wikipedia: Raja Ganesha, Jalaluddin Muhammad Shah
+    (box(90,20.5,93,24.5),{'Sultanato de Bengala (dinastia Ilyas Shahi)'},[(1415,1435,'@90.0,24.0')]),
+    (box(91.5,20.4,93.4,23.6),{'Reino de Toungoo (Birmânia)'},[(1200,1429,'@93.1,20.0')]),
+    # Ansbach e Kulmbach com o mesmo margrave, Frederico I de Brandemburgo, de 1420 a 1440. Wikipedia: Principality of Bayreuth
+    (box(8.5,48.5,12.8,50.8),{ANS,'Margraviato de Brandemburgo-Kulmbach'},[(1420,1439,ANS+' (com Kulmbach)')]),
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
-    'Império Mogol':1526,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
+    'Império Mogol':1526,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
 FICHA={'Punjab (Bahlul Lodi)':('Governo de fato','governador nominal dos Sayyid, dono de Lahore, Sirhind e Multan antes de tomar Délhi em 1451','blank','Bahlul Khan Lodi','Islã sunita'),
 UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e se desfez depois da morte dele, em 1468",'blank','Uzbek Khanate','Islã sunita'),
 'Império Majapahit':('Império','hindu-budista do leste de Java, em declínio no século XV','blank','Majapahit','Hinduísmo'),

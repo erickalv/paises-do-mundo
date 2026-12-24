@@ -2,6 +2,7 @@
 Cada cidade de SEGUE tem o mesmo governo de outra; TROCA muda a facção até um ano. Motivos ao lado."""
 import collections
 SEGUE=[('pers','Jiroft;Kahnuj','Kerman'),   # sul de Kerman: sempre da província (Wikipedia: Kerman, Jiroft)
+       ('india','Burhanpur','Jalgaon'),   # Khandesh: dos Yadavas até Alauddin Khalji; vinha de Délhi desde 1200 por engano
        ('pers','Lar','Shiraz')]   # Larestão: senhores locais que obedeciam a quem tinha Fars (Wikipedia: Lar, Iran)
 TROCA=[('ac','bul',1379,'bor'),   # Kanem: dos Sayfawa até os bilalas os expulsarem de Njimi, por volta de 1380 (Wikipedia: Kanem-Bornu Empire, Bilala)
        ('fezzan','bt',1326,'h'),   # Trípoli: haféssida até os Banu Thabit
@@ -13,6 +14,10 @@ CIDADES=[('ao','Gao;Ansongo;Bourem;Ayorou;Tillabéri',1284,'gao'),   # Gao: rein
          ('ao','Kolokani;Banamba;Nara',1234,'sos'),   # Kaniaga, o centro do reino sosso (Wikipedia: Sosso Empire)
          ('anat','Kahta;Adıyaman',1225,'aq_'),   # tomadas aos artúquidas por Kayqubad I em 1226 (Wikipedia: Kayqubad I)
          ('india','Tiruchirappalli;Perambalur;Namakkal;Karur',1230,'cl_'),   # os hoysalas só se instalaram em Kannanur depois de 1231 (Wikipedia: Vira Narasimha II)
+         ('india','Mumbai;Thane;Vasai Norte;Alibag Sul;Kalyan',1264,'slc'),   # Concão do norte: silaharas de Thane até 1265 (Wikipedia: Shilahara dynasty)
+         ('india','Kolhapur;Karad;Miraj',1211,'slk'),   # silaharas de Kolhapur até Singhana (1212) (Wikipedia: Shilahara dynasty)
+         ('india','Dharwad;Hubli;Gadag;Harihar;Savanur;Haveri;Ranebennur',(1191,1209),'hy_'),   # ao sul do Malaprabha: Veera Ballala II desde Soratur (1191) até Singhana (c. 1210) (Wikipedia: Veera Ballala II, Simhana)
+         ('india','Bhagalpur;Deoghar',1203,'sn_'),   # antes de Bakhtiyar Khalji (Wikipedia: Lakshmana Sena)
          ('ao','Tombouctou;Goundam',1284,'tua')]   # Timbuktu, acampamento tuaregue antes do Mali (Wikipedia: Timbuktu)
 def conserta(arq):
     cab=[]; L=[]
@@ -30,10 +35,12 @@ def conserta(arq):
             if not v: continue
             i=L.index(v[0]); L=[q for q in L if q not in v]; L[i:i]=[[r,v[0][1],f,a,b,v[0][5]] for f,a,b in R]; k+=1
     def corta(ok,ate,novo):
-        nonlocal L,k; M=[]
+        nonlocal L,k; M=[]; de,ate=ate if isinstance(ate,tuple) else (0,ate)
         for q in L:
-            if ok(q) and q[3]<=ate and q[2]!=novo:
-                k+=1; M.append([q[0],q[1],novo,q[3],min(q[4],ate),q[5]])
+            if ok(q) and q[3]<=ate and q[4]>=de and q[2]!=novo:
+                k+=1
+                if q[3]<de: M.append([q[0],q[1],q[2],q[3],de-1,q[5]]); q=q[:3]+[de]+q[4:]
+                M.append([q[0],q[1],novo,q[3],min(q[4],ate),q[5]])
                 if q[4]>ate: M.append([q[0],q[1],q[2],ate+1,q[4],q[5]])
             else: M.append(q)
         L=M
