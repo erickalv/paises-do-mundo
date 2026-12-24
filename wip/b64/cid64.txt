@@ -45,7 +45,7 @@ Kiev 30.52 50.45|1200 Principado de Kiev;1224 Principado de Kiev
 Halych 24.7 49.0|1204 Galícia e Volínia (Rom;1205 Galícia e Volínia (Dan;1206 Galícia (prí;1210 Galícia (ocu;1211 Galícia (Dan;1212 Galícia (Mstislav, o M;1213 Galícia (Vol;1214 Reino da Gal;1221 Galícia (Mstislav, o A
 Volodymyr 24.32 50.85|1204 Galícia e Vol;1206 Volínia (prí;1215 Volínia (Dan
 Vladimir 40.41 56.13|1200 Grão-Principado de Mos;1224 Grão-Principado de Mos
-Riazã 40.4 54.4|1207 Principado de Ri;1208 Riazã (ocu;1212 Principado de Ri
+Riazã 40.4 54.4|1207 Grão-Principado de Ri;1208 Riazã (ocu;1212 Grão-Principado de Ri
 Novgorod 31.27 58.52|1200 República de Nov;1224 República de Nov
 Bolgar 49.05 54.97|1200 Bulgária do Vol;1224 Bulgária do Vol
 Sarai 47.5 47.2|1200 Cumânia;1224 Cumânia
@@ -104,7 +104,7 @@ Kaifeng 114.3 34.8|1200 Dinastia Jin;1224 Dinastia Jin
 Yinchuan 106.27 38.47|1200 Xia Oci;1224 Xia Oci
 Hangzhou 120.16 30.25|1200 Dinastia Song;1224 Dinastia Song
 Dali 100.23 25.6|1200 Reino de Dali;1224 Reino de Dali
-Kaesong 126.55 37.97|1200 Goryeo;1224 Goryeo
+Kaesong 126.55 37.97|1200 Reino de Gor;1224 Reino de Gor
 Délhi 77.2 28.6|1202 Império Ghú;1205 Império Ghú;1206 Sultanato de Délhi;1224 Sultanato de Délhi
 Lahore 74.34 31.55|1205 Império Ghú;1206 Sultanato de Délhi;1210 Lahore, Mul;1217 Sultanato de Délhi
 Multan 71.52 30.2|1205 Império Ghú;1210 Lahore, Mul;1217 Multan e Uch

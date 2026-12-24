@@ -27,5 +27,12 @@
 - **Punjab ocidental** sob influência mongol: fica como estava, sem linha segura. **Denizli** (1257–1259) e o **Sus** marroquino, só em nota.
 - **Etiópia:** Zagwe até 1269. **Marraquexe** almóada até 1268.
 
+## Correções em anos já publicados (1275–1840)
+Listei todos os pedaços soltos de cada governo (`pedacos.py`) e corrigi os que estavam com o dono errado. Regras em `nasce.txt` e `remenda.py`.
+- **Terra antes da fundação:** otomanos antes de 1299, Suíça antes de 1291, Habsburgo antes de 1276 (fora da Alsácia e da Suábia) e outros. O pedaço passa ao vizinho com que divide mais fronteira.
+- **São Galo, Appenzell e Rapperswil** só entram na Suíça em 1411, 1451 e 1458. **Ferrette** é condado próprio até 1323.
+- **Costa de Kakhovka** otomana só desde 1475. **Cox's Bazar** do Arracão até 1339. **Lampedusa** da Sicília e **Samos** não aparece mais como otomana antes de 1475.
+- **Lika** húngara até 1526 e otomana de 1550 a 1688. **Pazin e Carniola Branca** de Gorízia até 1373. **Tarvisio** de Bamberg de 1007 a 1758.
+
 ## Provas
 @PROVA@

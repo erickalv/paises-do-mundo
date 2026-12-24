@@ -1,0 +1,5 @@
+63520 formas 4079 entidades; terras de 1225: ['Aaniiih', 'Al
+104 novas 810 estáveis
+FIM 0
+./vigia.sh: line 5: syntax error near unexpected token `)'
+./vigia.sh: line 5: `6 )); [ $l -lt ${m:-99999} ] && m=$l; if [ $l -lt 900 ]; then kill -9 -- -$p; echo "VIGIA encerrou com $l MB livres"; exit 9; fi; sleep .5; done'

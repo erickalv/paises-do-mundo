@@ -72,7 +72,7 @@ LES_={'kr':KRN,'kp':SDN,'kv_':SDN,'gp':GPN,'si_':[('1234-1237 1241-1243','Grande
 cada('les',lambda y:u(y,LRD+[HOO],'LTU BLR UKR').union(u(y,POLX,'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL_,'sm':'Principado de Smolensk','po':'Podólia (Koriatovich)','c':RUSN,**LES_},P=.02,minkm2=150)
 OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+POLX+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.93,23,55.4)),{**{q:LES_[q] for q in LES_ if q not in ('p','mz','hd')},'k':OTT,'mz':MZN,'p':KRN},P=.02,minkm2=150)
 cada('les',lambda y:u(y,POLX+tem('Ducado da Mas'),'POL UKR').union(u(y,[GDL,LTI],'POL UKR')).intersection(box(14.0,47.7,26.3,52.95)),{**{q:LES_[q] for q in LES_ if q not in ('p','mz','hd')},'op':'Terras de Vladislau de Opole','hg':'Rutênia (sob a coroa da Hungria)','po':'Podólia (Koriatovich)','l':GDL_,'mz':MZN,'p':KRN,'hd':HOZL},P=.02,minkm2=150)
-LIV_=tem('Livônia (')+tem('Estado da Ordem da Liv')+tem('Ordem da Liv')+tem('Terra Mariana'); cada('liv',lambda y:u(y,LIV_+tem('Bispado de')+tem('Arcebispado de Riga'),'LVA').intersection(box(22.5,56.1,25.2,57)),{'sg':'Semigália (independente)'},P=.02,minkm2=100)
+LIV_=tem('Livônia (')+tem('Irmãos Livônios')+tem('Estado da Ordem da Liv')+tem('Ordem da Liv')+tem('Terra Mariana'); cada('liv',lambda y:u(y,LIV_+tem('Bispado de')+tem('Arcebispado de Riga'),'LVA').intersection(box(22.5,56.1,25.2,57)),{'sg':'Semigália (independente)'},P=.02,minkm2=100)
 SUL_=IO; OTO=[IO]; OTU=IO
 SRK='Reino da Sérvia'; EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
 TRN=HOR

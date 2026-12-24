@@ -235,7 +235,7 @@ Coroa de Castela <- Reino de Portugal: 1 anos 1248-1248 max 586
 Coroa de Castela <- fora: 20 anos 1230-1249 max 27426
 Crows <- Shoshones: 25 anos 1225-1249 max 620
 Cumânia (confederação cumana) <- Reino da Hungria: 16 anos 1225-1240 max 1772
-Cumânia (confederação cumana) <- fora: 16 anos 1225-1240 max 963692
+Cumânia (confederação cumana) <- fora: 16 anos 1225-1240 max 962722
 Curônios <- fora: 5 anos 1225-1229 max 13932
 Córsega (senhores da ilha) <- fora: 25 anos 1225-1249 max 8174
 Damieta (cruzados de Luís IX) <- fora: 1 anos 1249-1249 max 212
@@ -392,6 +392,7 @@ Império Mongol <- Đại Việt (dinastia Trần): 25 anos 1225-1249 max 115
 Império Otomano <- Horda de Ouro: 8 anos 1242-1249 max 30724
 Império Otomano <- Império de Niceia: 25 anos 1225-1249 max 46581
 Império Otomano <- Império de Tessalônica: 4 anos 1238-1241 max 559
+Império Otomano <- Império de Trebizonda: 14 anos 1225-1238 max 2254
 Império Otomano <- Principado de Antioquia: 25 anos 1225-1249 max 99
 Império Otomano <- Reino da Geórgia: 25 anos 1225-1249 max 3245
 Império Otomano <- Reino da Hungria: 8 anos 1242-1249 max 533
@@ -407,6 +408,8 @@ Império de Niceia <- fora: 25 anos 1225-1249 max 142868
 Império de Tessalônica <- fora: 16 anos 1230-1245 max 29248
 Império de Tessalônica (Teodoro) <- Reino da Sérvia: 5 anos 1225-1229 max 1378
 Império de Tessalônica (Teodoro) <- fora: 5 anos 1225-1229 max 130525
+Império de Trebizonda <- Reino da Geórgia: 14 anos 1225-1238 max 93
+Império de Trebizonda <- fora: 14 anos 1225-1238 max 9589
 Irmãos Livônios da Espada <- República de Novgorod: 11 anos 1227-1237 max 64
 Irmãos Livônios da Espada <- fora: 13 anos 1225-1237 max 64893
 Jarais (Reis do Fogo e da Água) <- fora: 25 anos 1225-1249 max 35862

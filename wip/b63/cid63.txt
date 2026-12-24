@@ -1,6 +1,6 @@
 Paris 2.35 48.86|1225 Reino da Fra;1249 Reino da Fra
 Toulouse 1.44 43.6|1225 Condado de Toulouse (Rai;1248 Condado de Toulouse (Rai;1249 Condado de Toulouse (Afo
-Avignon 4.81 43.95|1228 Condado de Toulouse (Rai;1229 Condado Venai;1233 Condado Venai;1234 Condado de Toulouse (Rai
+Carpentras 5.05 44.05|1228 Condado de Toulouse (Rai;1229 Condado Venai;1233 Condado Venai;1234 Condado de Toulouse (Rai
 Carcassonne 2.35 43.21|1225 Carcassonne e B;1226 Reino da Fra
 Rennes -1.68 48.11|1236 Ducado da Bretanha (Ped;1237 Ducado da Bretanha (Joã
 Arras 2.77 50.29|1236 Reino da Fra;1237 Artois
@@ -48,7 +48,7 @@ Tver 35.91 56.86|1245 Grão-Principado de Mos;1246 Grão-Principado de Tv
 Bolgar 49.05 54.97|1235 Bulgária do Vol;1236 Império Mongol;1241 Império Mongol;1242 Horda de Ouro
 Sarai 47.5 47.2|1236 Cumânia;1237 Império Mongol;1241 Império Mongol;1242 Horda de Ouro
 Kharkiv 36.23 49.99|1238 Cumânia;1239 Império Mongol;1242 Horda de Ouro
-Budapeste 19.04 47.5|1240 Reino da Hun;1241 Hungria (ocu;1242 Reino da Hun
+Kecskemét 19.69 46.9|1240 Reino da Hun;1241 Hungria (ocu;1242 Reino da Hun
 Cluj 23.6 46.77|1240 Reino da Hun;1241 Hungria (ocu;1242 Reino da Hun
 Székesfehérvár 18.41 47.19|1241 Reino da Hun
 Tarnovo 25.62 43.08|1240 Império Búlgaro (João;1241 Império Búlgaro (Cal;1246 Império Búlgaro (Mig
@@ -90,7 +90,7 @@ Xian 108.94 34.26|1230 Dinastia Jin;1231 Império Mongol
 Yinchuan 106.27 38.47|1226 Xia Oci;1227 Império Mongol
 Hangzhou 120.16 30.25|1225 Dinastia Song;1249 Dinastia Song
 Dali 100.23 25.6|1225 Reino de Dali;1249 Reino de Dali
-Pyongyang 125.75 39.02|1225 Goryeo;1249 Goryeo
+Pyongyang 125.75 39.02|1225 Reino de Gor;1249 Reino de Gor
 Fez -5.0 34.03|1247 Califado Alm;1248 Sultanato Mer
 Meknès -5.55 33.89|1244 Califado Alm;1245 Sultanato Mer
 Marraquexe -7.99 31.63|1225 Califado Alm;1249 Califado Alm

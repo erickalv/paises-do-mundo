@@ -18,7 +18,7 @@ def pt(f,txt):
     return [(*map(float,q.split()),f) for q in txt.split(';')]
 bola=lambda x,y,r:Point(x,y).buffer(r)
 def km(n,g): print(n,'km²',round(km2(g))); return g
-d62(T,' '.join(a for a in divide(1225) if a!='Z'))
+d63(T,' '.join(a for a in divide(1225) if a!='Z'))
 RFE='Reino da França'; ESPA='Espanha'; RDN='República das Duas Nações'; DSA='Ducado de Saboia'; VEN='República de Veneza'; CZA='Czarado da Rússia'; NLS='República das Sete Províncias Unidas'; PIN='Povos indígenas do interior da América do Norte'; SUE='Suécia'; DNO='Dinamarca-Noruega'
 MOG='Império Mogol'; RAJ0='Reinos rajputes (vassalos do Império Mogol)'; RAJ='Reinos rajputes (tributários dos maratas)'; BG0='Nababado de Bengala'; PER='Pérsia'; PBE='Países Baixos Espanhóis'; SAX='Eleitorado da Saxônia'; PBH='Países Baixos dos Habsburgo'; SOVI='Antiga Confederação Suíça'; SOF='Saboia (ocupação francesa)'; EPA='Estados Papais'
 GDL,POL_='Grão-Ducado da Lituânia','Reino da Polônia'; RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'; MOI='Império Suri'
@@ -87,16 +87,16 @@ BUK=(('1200-1206','Império Búlgaro (Kaloyan)'),('1207-1217','Império Búlgaro
 g_=lambda *n:adm('GRC',*n); seq('Império Búlgaro',*BUK)
 CMK=g_('Kentriki Makedonia').intersection(box(21.9,39.9,24.4,41.2)); TRA=NE['GRC'].intersection(box(23.3,40.55,26.7,41.8)).difference(CMK); TRW=TRA.intersection(box(23,40,24.7,42)); WMK=g_('Dytiki Makedonia'); TSL=g_('Thessalia'); EPR=g_('Ipeiros').union(g_('Dytiki Ellada').intersection(Polygon([(20.4,38.32),(21.75,38.36),(22.1,38.45),(22.1,39.3),(20.4,39.3)])))
 ROD=NE['BGR'].intersection(box(22.3,41.2,26.6,42.15)); FIL=NE['BGR'].intersection(box(24.2,41.95,25.4,42.45)); SLV=NE['BGR'].intersection(box(23.1,41.35,24.6,41.95)); MKD_=NE['MKD']; EDI=NE['TUR'].intersection(box(26.0,40.95,27.0,42.1)); TRC=NE['TUR'].intersection(EUR_T)
-CTG=unary_union([g_('Sterea Ellada'),g_('Attiki')]).difference(EPR)
+CTG=unary_union([g_('Stereá Elláda'),g_('Attiki')]).difference(EPR)
 corta('1200-1203','GRC',NE['GRC'].difference(bola(20.6,38.25,.35)),BIZ,None); corta('1200-1203','TUR',TRC,BIZ,None); corta('1200-1203','BGR',ROD,BIZ,None); corta('1200-1202','MKD',MKD_,BIZ,None)
 for t_,n_ in BUK:
     a,b=map(int,t_.split('-'))
     corta(f'{max(a,1203)}-{b}','MKD',MKD_,n_,None); corta(f'{max(a,1204)}-{b}','BGR',ROD,n_,None)
 corta('1200','BGR',bola(27.85,43.2,.28),BIZ,None); corta('1200-1201','MKD',NE['MKD'].intersection(box(21.7,41.0,23.1,41.75)),'Prosek (Dobromir Crisos)',None)   # Varna bizantina até março de 1201; Dobromir Crisos até c. 1202
-corta('1208-1214','MKD',MKD_.intersection(box(21.7,41.0,23.1,42.1)),'Prosek (Estrez)',None); corta('1216-1224','MKD',MKD_,EPT,None)
+corta('1208-1214','MKD',MKD_.intersection(box(21.2,41.0,23.1,42.2)),'Prosek (Estrez)',None); corta('1216-1224','MKD',MKD_,EPT,None)
 corta('1208-1224','BGR',SLV,'Ródope (Alexis Slav)',None); corta('1204 1208-1224','BGR',FIL,'Ducado de Filipópolis (Império Latino)',None)
 corta('1204-1224','GRC',TRA,LAT_,None); corta('1204-1220','GRC',TRW,TSN,None); corta('1221-1224','GRC',TRW,EPT,None); corta('1204-1224','TUR',TRC,LAT_,None); corta('1205','TUR',EDI,'Adrianópolis (gregos aliados de Kaloyan)',None)
-corta('1204-1223','GRC',CMK,TSN,None); corta('1224','GRC',CMK,EPT,None); corta('1204-1215','GRC',WMK,TSN,None); corta('1216-1224','GRC',WMK,EPT,None); corta('1204-1211','GRC',TSL,TSN,None); corta('1212-1214','GRC',TSL,EP1,None); corta('1215-1224','GRC',TSL,EPT,None)
+corta('1204-1223','GRC',CMK,TSN,None); corta('1221-1223','GRC',CMK.intersection(box(23.1,40.95,24.5,41.5)),EPT,None); corta('1224','GRC',CMK,EPT,None); corta('1204-1215','GRC',WMK,TSN,None); corta('1216-1224','GRC',WMK,EPT,None); corta('1204-1211','GRC',TSL,TSN,None); corta('1212-1214','GRC',TSL,EP1,None); corta('1215-1224','GRC',TSL,EPT,None)
 corta('1204','GRC',EPR,BIZ,None); corta('1205-1214','GRC',EPR,EP1,None); corta('1215-1224','GRC',EPR,EPT,None); corta('1204','GRC',CTG,TSN,None)
 CRE=g_('Kriti'); corta('1204-1205','GRC',CRE,'Creta (senhores gregos)',None); corta('1206-1210','GRC',CRE,'Creta (Enrico Pescatore, genovês)',None); corta('1211-1224','GRC',CRE,'República de Veneza',None)
 CFU=NE['GRC'].intersection(box(19.3,39.3,20.15,39.95)); corta('1204-1206','GRC',CFU,'Corfu (Leone Vetrano)',None); corta('1207-1213','GRC',CFU,'República de Veneza',None); corta('1214','GRC',CFU,EP1,None); corta('1215-1224','GRC',CFU,EPT,None)

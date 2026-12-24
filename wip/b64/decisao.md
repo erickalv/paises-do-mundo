@@ -17,6 +17,7 @@
 - **Galícia:** nove governos entre 1200 e 1221, pelas datas dos artigos de cada príncipe.
 - **Império Bizantino** até 1203. Em 31/dez/1204: Império Latino, Tessalônica, Niceia, Trebizonda e senhores gregos soltos na Grécia. **Tessalônica** cai para o Épiro em dezembro de 1224. **Filipópolis** muda de mão três vezes de 1204 a 1208.
 - **Sérvia** só é reino desde 1217; antes, grão-principado (`funda.txt`).
+- **Skopje** na terra de Estrez (Prosek) de 1208 a 1214. **Serres** do Épiro desde o fim de 1221, antes de Salônica.
 
 ## Ásia
 - **Aiúbidas:** um só sultanato com Al-Adil até 1217; depois, Egito, Damasco e a Jazira separados. Alepo, Homs e Hama sempre à parte. **Damieta** dos cruzados em 1219 e 1220.

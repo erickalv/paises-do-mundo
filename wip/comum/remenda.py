@@ -337,7 +337,7 @@ def regras(NE):
     (box(11.55,45.88,12.6,46.7),{'Senhorio de Verona e Vicenza (Della Scala)'},[(1260,1282,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)'),(1283,1311,'Senhorio de Treviso (Da Camino)'),(1312,1320,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Belluno e Feltre: dos Da Camino até 1312, dos bispos até Cangrande as tomar em 1321 e 1322. Wikipedia: Belluno, Feltre, Da Camino
     # Schleswig: ducado à parte, dos descendentes do rei Abel, até a linha acabar em 1375; em 1326-1329 de Gerardo III de Holstein; antes de 1254, dentro da Dinamarca. Limite no Eider. Wikipedia: Duchy of Schleswig
     (Polygon([(8.0,54.25),(8.8,54.27),(8.98,54.315),(9.08,54.365),(9.3,54.30),(9.5,54.27),(9.66,54.31),(9.9,54.36),(10.1,54.37),(10.2,54.45),(10.6,54.6),(10.6,55.6),(8.0,55.6)]),{'Schleswig e Holstein (condes de Holstein)'},[(840,1253,'@10.2,56.15'),(1254,1325,'Ducado de Schleswig'),(1330,1374,'Ducado de Schleswig')]),
-    (box(6.0,46.15,7.3,47.0),{'Baronia de Vaud (Catarina de Saboia)'},[(1207,1285,'@5.92,45.57')]),   # Vaud: do próprio conde de Saboia até a partilha de janeiro de 1286. Wikipedia: Barony of Vaud
+    (box(6.0,46.15,7.3,47.0),{'Baronia de Vaud (Catarina de Saboia)'},[(1033,1206,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)'),(1207,1285,'@5.92,45.57')]),   # Vaud: do próprio conde de Saboia até a partilha de janeiro de 1286. Wikipedia: Barony of Vaud
     (unary_union([box(113.8,22.1,114.5,22.6),box(118.1,24.3,118.6,24.6)]),Comeca({'Império Yuan','Império Mongol'}),[(1127,1278,'Dinastia Song (sul)')]),   # Hong Kong e Quemoy seguem Cantão e Xiamen
     (box(14.9,46.05,15.75,46.5),Comeca({'Terras dos Habsburgo','Condado de Cilli'}),[(1000,1340,'@15.44,47.07')]),   # Celje: com a Estíria; condado próprio só em 1341. Wikipedia: Counts of Celje
     (Point(6.55,46.34).buffer(.28).intersection(NE['FRA']),{'Condado de Genebra'},[(1040,1400,'@5.92,45.57')]),   # Thonon e o Chablais: dos condes de Saboia
@@ -354,7 +354,7 @@ def regras(NE):
     # pedaços soltos dos Habsburgo (linhas de 1560 em diante) em terra de outros
     (Point(12.6,35.5).buffer(.25),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1840,'@14.0,37.5')]),   # Lampedusa: do reino da Sicília
     (box(10.0,44.05,10.65,44.45),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1796,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Lunigiana: feudos imperiais dos Malaspina
-    (box(15.3,44.4,16.2,45.2),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1526,'@16.0,45.8')]),   # Lika: da Croácia húngara
+    (box(15.3,44.4,16.2,45.2),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1526,'@16.0,45.8'),(1550,1688,'@16.3,44.6')]),   # Lika: da Croácia húngara; otomana de 1527 a 1689
     (box(14.9,45.55,15.6,46.05),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1276,'@14.5,46.05'),(1277,1373,'Condado de Gorízia')]),   # marca víndica e Metlika. Wikipedia: White Carniola, Windic March
     (box(13.7,45.0,14.25,45.4),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(840,1185,'@13.6,45.3'),(1186,1373,'Condado de Gorízia')]),   # Pazin. Wikipedia: Margraviate of Istria, Pazin
     (box(13.2,46.3,14.0,46.65),Comeca({'Terras dos Habsburgo','Tirol','Áustria Interior','Monarquia de Habsburgo'}),[(1007,1758,'Principado-Bispado de Bamberg')]),   # Tarvisio e Villach. Wikipedia: Tarvisio, Villach
@@ -371,6 +371,10 @@ def regras(NE):
     (provincias(('CHE','Appenzell Ausserrhoden'),('CHE','Appenzell Innerrhoden')),{'Antiga Confederação Suíça'},[(840,1410,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (Point(8.82,47.23).buffer(.1),{'Antiga Confederação Suíça'},[(1354,1457,'@8.73,47.5')]),
     (box(8.7,46.8,9.75,47.65),{'Antiga Confederação Suíça'},[(840,1410,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),(box(8.7,46.8,9.75,47.65).difference(provincias(('CHE','Appenzell Ausserrhoden'),('CHE','Appenzell Innerrhoden')).buffer(.01)),{'Antiga Confederação Suíça'},[(1411,1450,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
+    (box(6.6,49.0,7.35,49.5),Comeca({'Condados de Nassau','Principados de Nassau'}),[(1080,1380,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Saarbrücken: condado próprio até passar aos Nassau em 1381. Wikipedia: County of Saarbrücken
+    # istmo da península Malaia: Tambralinga separada até entrar na órbita de Sukhothai (1278); Langkasuka, mais ao sul, citada à parte na China em 1225. Wikipedia: Tambralinga, Langkasuka, Nakhon Si Thammarat Kingdom
+    (provincias(('THA','Nakhon Si Thammarat'),('THA','Surat Thani'),('THA','Krabi'),('THA','Phangnga'),('THA','Phuket'),('THA','Trang'),('THA','Phatthalung'),('THA','Songkhla'),('THA','Satun')),{'Reino de Sukhothai','Reino do Camboja','Império Khmer','Reino de Lavo (Lopburi)','Reino de Suphannaphum'},[(970,1277,'Tambralinga (Nakhon Si Thammarat)')]),
+    (provincias(('THA','Pattani'),('THA','Yala'),('THA','Narathiwat')),{'Reino de Sukhothai','Reino do Camboja','Império Khmer','Reino de Lavo (Lopburi)','Reino de Suphannaphum'},[(840,1277,'Langkasuka')]),
     # Ferrette: condado próprio até o casamento de Joana com Alberto II (1324); antes de 1125, de Montbéliard. Wikipedia: County of Ferrette
     (Polygon([(6.7,47.35),(7.5,47.35),(7.5,47.62),(7.3,47.7),(7.2,47.85),(6.7,47.85)]),Comeca({'Terras dos Habsburgo'}),[(840,1124,'@6.8,47.51'),(1125,1323,'Condado de Ferrette')]),
     (box(91.6,20.5,93,22.6),Comeca({'Sultanato de Bengala'}),[(840,1339,'@93.1,20.8')]),   # Cox's Bazar: Arracão até a conquista de Chittagong (1340). Wikipedia: Chittagong
@@ -391,7 +395,9 @@ def regras(NE):
 NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Timúrida de Herat':1405,'Reino de Madurai (naiaques)':1529,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
     'Império Mogol':1526,'Império Suri':1538,'Sultanato de Délhi (dinastia Lodi)':1451,'Canato Zungar':1634,'Canato de Khiva':1511,'Canato da Crimeia':1441,'Czarado da Rússia':1547,'Império Russo':1721,'Colônias inglesas da América do Norte':1607}
 GZH="Reinos yi de Guizhou (Mu'ege, Luodian e outros)"
-FICHA={'Condado de Ferrette':('Condado','dos condes de Ferrette, vassalos do bispo de Basileia desde 1271; passa aos Habsburgo em 1324','blank','County of Ferrette','Cristianismo católico'),
+FICHA={'Tambralinga (Nakhon Si Thammarat)':('Reino','porto do istmo malaio, ora livre, ora na órbita do Srivijaya e de Angkor; o rei Chandrabhanu invadiu o Ceilão em 1247','blank','Tambralinga','Budismo'),
+'Langkasuka':('Reino','antigo reino hindu-budista da região de Pattani, tributário do Srivijaya','blank','Langkasuka','Budismo'),
+'Condado de Ferrette':('Condado','dos condes de Ferrette, vassalos do bispo de Basileia desde 1271; passa aos Habsburgo em 1324','blank','County of Ferrette','Cristianismo católico'),
 GZH:('Reinos e chefias','dos povos yi, entre Dali e a China dos Song; chefias sob os Yuan desde 1279','blank',"Mu'ege",'Religiões tradicionais'),
 'Cefalônia e Zacinto (casa de Anjou)':('Condado','de João de Gravina, desde 1325, e de Roberto de Tarento, príncipes da casa real de Nápoles; cedido a Leonardo Tocco em 1357','blank','County Palatine of Cephalonia and Zakynthos','Cristianismo ortodoxo'),
 'Lêucade (Brienne e Zorzi)':('Senhorio','de Gualtério de Brienne desde 1331 e do veneziano Graziano Zorzi, seu governador e depois feudatário; dos Tocco em 1362','blank','Lefkada','Cristianismo ortodoxo'),
@@ -501,15 +507,18 @@ def nascidos(B,E,a,b):
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
     novos={}; corte={}; conta=collections.Counter(); memo={}; tocado=collections.defaultdict(set); sem=collections.Counter()
     for y in range(a,min(b,max([u for _,u,_ in R],default=a)-1)+1):
+        if y%50==0: print('nascidos',y,len(memo),flush=True)
         r=[(n,g) for n,u,g in R if y<u]; V=[f for f in B if f['y0']<=y<=f['y1'] and not f['g'].is_empty]; V.sort(key=lambda f:(f.get('z',1),-f['g'].area))
         N=[nome(f['e'],y) for f in V]; T=None
         for i,f in enumerate(V):
             for n,g in r:
-                if f['e'][:2]!='c-' or not N[i].startswith(n) or (g is not None and not lim(f['g']).intersects(g)): continue
-                ch=(id(f['g']),n,None if g is None else g.bounds)
-                if ch not in corte: k=lim(f['g']); corte[ch]=(k if g is None else k.intersection(g),shapely.geometry.Polygon() if g is None else k.difference(g))
+                if f['e'][:2]!='c-' or not N[i].startswith(n): continue
+                ch=(id(f['g']),n,id(g))
+                if ch not in corte:
+                    k=lim(f['g']); corte[ch]=(k,shapely.geometry.Polygon()) if g is None else (k.intersection(g),k.difference(g)) if k.intersects(g) else None
+                    if corte[ch] and not pol(corte[ch][0]): corte[ch]=None
+                if not corte[ch]: continue
                 q,resto=corte[ch]
-                if not pol(q): continue
                 if T is None: G=[lim(v['g']) for v in V]; T=shapely.STRtree(G)
                 viz=sorted(T.query(q.buffer(.05)).tolist()); mk=(ch,tuple(id(V[k]['g']) for k in viz),tuple(V[k]['e'] for k in viz))
                 if mk not in memo:

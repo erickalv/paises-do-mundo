@@ -18,6 +18,8 @@
 - **Häme** independente até 1248; a data da cruzada sueca (1238 ou 1249) é discutida. Vale a mais tardia.
 
 ## Europa central e oriental
+- **Quersoneso e a Gótia** (sul da Crimeia) pagavam tributo a Trebizonda; ficam com ela até a conquista mongol da Crimeia (1239).
+- **Semigália** independente: a Ordem só a submeteu, em parte, em 1254.
 - **Polônia:** Cracóvia muda de mão sete vezes entre 1227 e 1243; valem as datas dos artigos de cada duque. Sandomierz separada de 1228 a 1242.
 - **Hungria:** no fim de 1241 os mongóis tinham todo o leste do Danúbio. A travessia do rio foi em janeiro e fevereiro de 1242.
 - **Bósnia:** só Vrhbosna (Sarajevo) aparece tomada pelos cruzados húngaros, de 1238 a 1240. Matias Ninoslav nunca perdeu o resto.

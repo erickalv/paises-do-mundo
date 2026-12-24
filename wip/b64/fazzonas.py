@@ -38,7 +38,7 @@ i=t.index("cada('afeg'"); j=t.index("CBN_=tem("); t=t[:i]+t[j:]
 i=t.index("cada('badk'"); j=t.index("# --- Transoxiana"); t=t[:i]+t[j:]
 i=t.index("cada('tra'"); j=t.index("# --- Pérsia: a conquista")
 t=t[:i]+"""QKH=[('1200-1210','Kara Khitai (Liao Ocidental)'),('1211-1217','Kara Khitai (Kuchlug)')]
-cada('tra',W('AFG TJK UZB KGZ TKM KAZ'),{'gh':GHU,'yl':YLD,'ns_':NSR,'kw':KWA,'ql':'Ghazni (qarlughidas)','bdx':'Badakhshan (xás locais)','kk':'Canato Caracânida (vassalo dos Kara Khitai)','qi_':QKH,'ca_':'Carlucos (vassalos dos Kara Khitai)','na_':'Naimanes','cg':IMG,'cu':CUM,'sib_':'Povos da Sibéria (evenques, iacutos, samoiedos e outros)'},P=.04,minkm2=900)
+cada('tra',W('AFG TJK UZB KGZ TKM KAZ'),{'gh':GHU,'yl':YLD,'ns_':NSR,'kw':KWA,'ql':'Ghazni e Bamiyan (qarlughidas)','bdx':'Badakhshan (xás locais)','kk':'Canato Caracânida (vassalo dos Kara Khitai)','qi_':QKH,'ca_':'Carlucos (vassalos dos Kara Khitai)','na_':'Naimanes','cg':IMG,'cu':CUM,'sib_':'Povos da Sibéria (evenques, iacutos, samoiedos e outros)'},P=.04,minkm2=900)
 """+t[j:]
 r("cada('pers',lambda y:u(y,[PER,AQ,HTI,ILK,IMG],'IRN'),{","cada('pers',NE['IRN'],{'ez':ELD,'am_':AHM,'kg_':KWG,'gh':GHU,'bv_':'Mazandarão (bavandidas)','ok_':'Kerman (oguzes, shabankaras e salgúridas)','ns_':NSR,'x':'Hormuz e Macrã (chefes locais)',")
 r("{'ru':[('1225-1242','Sultanato de Rum'),('1243-1249','Sultanato de Rum (vassalo dos mongóis)')]","{'ru':'Sultanato de Rum','st_':'Saltúquidas de Erzurum','sa_':'Shah-Armens (Ahlat)','al_':[('1204-1206','Antália (Aldobrandini)'),('1212-1215','Antália (revolta, com apoio de Chipre)')]"); r("'cy':'Antália (Chipre)','bz':BIZL","'cy':'Antália (Chipre)','bz':BZN")

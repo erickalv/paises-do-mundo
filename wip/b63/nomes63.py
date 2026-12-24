@@ -50,6 +50,8 @@ def seq(p,*l):
 IMG='Império Mongol'; CHA='Canato de Chagatai'; MAM='Sultanato Mameluco'; CUM='Cumânia (confederação cumana)'; ALM='Califado Almóada'
 # --- Estepe: cumanos a oeste do Volga até as campanhas de 1237-1239 e até 1241 no baixo Danúbio; Bulgária do Volga até 1236; a Horda de Ouro só depois da volta de Batu (1242)
 corta('1225-1238','RUS UKR',box(26,43,40.5,53),CUM,[HOO]); corta('1225-1236','RUS KAZ',box(40.5,43,51.5,51.6),CUM,[HOO]); corta('1225-1240','ROU MDA BGR',None,CUM,[HOO]); corta('1225-1235','RUS',cl('Volga Bulgaria',1230),'Bulgária do Volga',None); ren('1225-1241',HOO,IMG)
+# Quersoneso e a Gótia pagam tributo a Trebizonda (guerra de Sinope pelo navio do tributo, 1223-1228), até a conquista mongol da Crimeia (1239)
+corta('1225-1238','UKR RUS',bola(33.5,44.62,.3),'Império de Trebizonda',None)
 # --- China: Xia Ocidental até setembro de 1227; Jin em Henan até a queda de Kaifeng (1233) e em Shaanxi até 1231; Xia Oriental de Puxian Wannu até 1233; Song por ano
 SNG='Dinastia Song (sul)'
 for y in range(1225,1250): corta(str(y),'CHN',cl('Southern Song',y).intersection(NE['CHN']),SNG,None)
