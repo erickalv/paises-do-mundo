@@ -538,7 +538,7 @@ Principado de Neuchâtel <- fora: 25 anos 1150-1174 max 760
 Principado de Orange <- Reino da França: 25 anos 1150-1174 max 266
 Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1150-1174 max 1100
 Principado de Reuss-Greiz (linha mais velha) <- fora: 25 anos 1150-1174 max 157
-Principado de Rostov <- fora: 25 anos 1150-1174 max 1746
+Principado de Rostov <- fora: 18 anos 1157-1174 max 1746
 Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1150-1174 max 164
 Principado de Salm-Salm <- fora: 25 anos 1150-1174 max 82
 Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1150-1174 max 1170
@@ -546,9 +546,9 @@ Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1150-1174 max 1013
 Principado de Sedan <- Reino da França: 25 anos 1150-1174 max 321
 Principado de Smolensk <- República de Novgorod: 25 anos 1150-1174 max 10199
 Principado de Smolensk <- fora: 25 anos 1150-1174 max 38573
-Principado de Suzdal <- fora: 25 anos 1150-1174 max 12255
+Principado de Suzdal <- fora: 18 anos 1157-1174 max 12255
 Principado de Waldeck <- fora: 25 anos 1150-1174 max 1162
-Principado de Yaroslavl <- fora: 25 anos 1150-1174 max 16304
+Principado de Yaroslavl <- fora: 18 anos 1157-1174 max 16304
 Principado-Arcebispado de Salzburgo <- Condado do Tirol: 25 anos 1150-1174 max 1346
 Principado-Arcebispado de Salzburgo <- fora: 25 anos 1150-1174 max 9147
 Principado-Bispado da Basileia <- fora: 25 anos 1150-1174 max 1512
@@ -702,6 +702,10 @@ República de Veneza <- Estados Papais: 25 anos 1150-1174 max 355
 República de Veneza <- Príncipe-Bispado de Trento: 25 anos 1150-1174 max 259
 República de Veneza <- fora: 25 anos 1150-1174 max 5261
 República do Valais <- fora: 25 anos 1150-1174 max 5146
+Rostov e Suzdal (Yuri Dolgoruki) <- Bulgária do Volga: 7 anos 1150-1156 max 16314
+Rostov e Suzdal (Yuri Dolgoruki) <- Principado de Smolensk: 7 anos 1150-1156 max 6124
+Rostov e Suzdal (Yuri Dolgoruki) <- República de Novgorod: 7 anos 1150-1156 max 5451
+Rostov e Suzdal (Yuri Dolgoruki) <- fora: 7 anos 1150-1156 max 431270
 Rügen (ranis) <- Ducado da Pomerânia: 18 anos 1150-1167 max 2024
 Rügen (ranis) <- Senhorio de Mecklemburgo: 1 anos 1167-1167 max 436
 Rügen (ranis) <- fora: 18 anos 1150-1167 max 1086

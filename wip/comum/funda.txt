@@ -234,3 +234,8 @@ Comunidade Livre da Islândia|929|Islândia (colonos nórdicos)|Colônia sem rei
 Islândia (colonos nórdicos)|873|Islândia (sem moradores fixos)|Ilha sem governo|Settlement of Iceland
 Principado de Orange|1162|Condado de Orange|Condado|Principality of Orange
 Ducado de Brabante (Henrique I)|1182|Condado de Lovaina|Condado|County of Louvain
+Eleitorado da Saxônia (ascânios)|1179|Condado de Anhalt (ascânios)|Condado|Principality of Anhalt
+Ducado de Saxe-Lauenburgo|1179|Ducado da Saxônia|Ducado|Duchy of Saxony
+República de Dithmarschen|1226|Dithmarschen (aldeias autônomas)|Aldeias livres|Dithmarschen
+Margraviato de Brandemburgo-Ansbach (com Kulmbach)|1397|Burgraviato de Nuremberg (Hohenzollern)|Burgraviato|Burgraviate of Nuremberg
+Burgraviato de Nuremberg (Hohenzollern)|1191|Burgraviato de Nuremberg (condes de Raabs)|Burgraviato|Burgraviate of Nuremberg

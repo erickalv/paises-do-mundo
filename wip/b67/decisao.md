@@ -12,11 +12,13 @@
 - **Fim dos almorávidas em al-Andalus:** de 1144 a 1148 cada cidade tem seu senhor. Só aparecem os que a fonte situa com data: Mértola, Badajoz, Málaga, Valência e Múrcia. Córdova almóada desde 1148. Almería castelhana desde outubro de 1147.
 
 ## Império e Itália
-- **Baviera** muda de mão em 1126, 1138, 1141 e 1143. **Saxônia** não aparece à parte, como nos blocos seguintes.
+- **Baviera** muda de mão em 1126, 1138, 1141 e 1143. **Alemanha por ducados até 1137:** os condados do interior quase não têm limites conhecidos antes de meados do século XII, e o mapa mais novo os levava para trás com a forma de séculos depois. Até a morte de Lotário III (1137) aparecem os ducados da **Saxônia**, da **Suábia** e da **Baixa Lorena**, as terras do rei na **Francônia** e os condados da **Turíngia** (landgraviato só em 1131); de 1138 em diante, os condados, cada um a partir da própria fundação. Contornos aproximados em `ducados.py`. Marcas, bispados, Boêmia, Baviera, Lorena, Luxemburgo, Hainaut, Holanda e Lovaina têm nome próprio.
+- **Masóvia** só é ducado em 1138; **Saluzzo** só é marquesado em 1142.
 - **Obotritas:** Henrique de Lübeck até 1127; anos de disputa sem nome de príncipe; Niklot e Pribislau desde 1131. A Vágria entra no Império em 1138–1139.
 - **Rogério II:** Apúlia em 1127, rei em dezembro de 1130, Bari em 1132, Cápua em 1134, Nápoles no fim de 1137, Abruzos em 1140. As perdas passageiras de 1137 (campanha de Lotário III) não aparecem, porque ele retomou quase tudo no mesmo ano.
 
 ## Europa central e oriental
+- **Rostov e Suzdal** dentro da Rus de Mstislau até 1131, de Yuri Dolgoruki desde 1132. **Murom e Riazã** com Chernigov até 1126 e 1128.
 - **Polônia** dividida em 1138 entre os filhos de Boleslau III; Ladislau II expulso em 1146.
 - **Rus de Kiev** una até a morte de Mstislau (1132). **Polotsk** ocupada de 1129 a 1132. **Novgorod** república desde maio de 1136. Galícia una com Volodymyrko desde 1141.
 - **Bósnia** húngara desde cerca de 1137: data aproximada.
@@ -31,6 +33,8 @@
 - **Bengala:** Palas no norte e no Bihar, dinastia Varman em Vanga; os Sena ainda como senhores locais, sem limites conhecidos.
 - **Vengi** sob os Chalukyas de Kalyani até cerca de 1132; a volta dos Cholas é aproximada.
 - **Ghazni** tomada por Sayf al-Din Suri em 1148 e retomada por Bahram Shah em 1149.
+
+- **Xining e Linxia:** dos Song até 1130, dos Jin até 1135, da Xia Ocidental depois. **Janggala**, no leste de Java, à parte até 1135.
 
 ## África
 - **Almóadas:** só o Alto Atlas (Tinmel) até 1130; o avanço até Marraquexe (março de 1147) segue as cidades com data conhecida.

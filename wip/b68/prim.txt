@@ -1,4 +1,2 @@
 segue.py: 4 cidades acertadas em pontos68.txt
-FIM 1
-mínimo livre 3018 MB
-FIM 0
+VIGIA encerrou com 1273 MB livres

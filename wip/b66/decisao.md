@@ -12,11 +12,12 @@
 
 ## Império e Itália
 - **Baviera e Áustria** trocam de forma em setembro de 1156. **Boêmia** reino de Vladislau II de 1158 a 1172; a data da abdicação varia entre 1172 e 1173.
-- **Saxônia** de Henrique, o Leão: não aparece à parte, como em 1175. As terras **obotritas** sim: de Niklot até 1159, ocupadas até 1166, de Pribislau depois. **Rügen** independente até 1167.
+- **Saxônia** de Henrique, o Leão: só nas terras próprias dos guelfos, como em 1175. As terras **obotritas** sim: de Niklot até 1159, ocupadas até 1166, de Pribislau depois. **Rügen** independente até 1167.
 - **Brandemburgo** só desde 1157; antes, Marca do Norte, embora Jaxa de Köpenick tivesse a cidade em parte do tempo.
 - **Milão e a Liga Lombarda:** as cidades seguem dentro do Império, sem nome próprio.
 
 ## Europa central e oriental
+- **Rostov e Suzdal** com o nome de Yuri Dolgoruki até 1156; a capital passa a Vladimir em 1157.
 - **Polônia:** Boleslau IV em Cracóvia, na Mazóvia e, até 1162, na Silésia. Henrique em Sandomierz até outubro de 1166; a parte dele dividida entre os irmãos aparece com Boleslau IV até 1172.
 - **Dalmácia, Croácia do sul e Bósnia** húngaras até a campanha bizantina de 1165; Šibenik voltou aos húngaros em 1166. **Sírmia** bizantina em 1164 e 1165, húngara em 1166 e bizantina desde 1167. Zadar húngara em 31/dez/1164.
 - **Dóclea interior** com Desa, ligada à Sérvia, até 1161.

@@ -1,17 +1,18 @@
-nascidos 1200 262
-nascidos 1250 534
-nascidos 1300 761
-nascidos 1350 962
-nascidos 1400 1089
-nascidos 1450 1147
-nascidos 1500 1212
-nascidos 1550 1254
-nascidos 1600 1289
-nascidos 1650 1343
-nascidos 1700 1372
-nascidos 1750 1372
-nascidos 1800 1389
-antes de nascer: Condado de Flandres (Balduíno IX) 6 · Condado de Flandres (Balduíno VIII) 3 · Condado de Flandres (Filipe da Alsácia) 16 · Condado de Saboia 207 · Cracóvia e Sandomierz (Leszek, o Branco) 4 · Estados Papais 45 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Império Bizantino 29 · Império Otomano 109 · Império Yuan 1 · Landgraviato de Hesse 235 · Marca de Brandemburgo (dinastia ascânia) 50 · Reino da Polônia 169 · Reino da Suécia 25 · República de Florença 25 · República de Veneza 367 · Senhorio de Milão (Della Torre) 27 · Senhorio de Milão (Visconti) 36 · Terras dos Habsburgo (Alberto I) 292 · Vice-Reino do Peru (Espanha) 196 | ganharam: Condado de Saboia 186 · Terras dos Habsburgo (Alberto I) 178 · Landgraviato de Hesse 156 · República de Veneza 153 · Estados menores do Sacro Império (condad 102 · Vice-Reino do Peru (Espanha) 88 · Reino da Polônia 83 · Principado da Valáquia 70 · Comuna de Pádua 57 · Estados Unidos 52 · Comunas da Romanha 50 · Condado de Schwarzburg 41 · Marca de Meissen (Dietrich) 36 · Senhorio de Milão (Visconti) 35 · Reino da Sérvia 34 · Ducado de Brabante (Henrique I) 22 · Principado-Bispado de Liège 22 · Marquesado de Ferrara 22 · Três Ligas (Grisões) 22 · Senhorio de Milão (Della Torre) 21 · Império Bizantino 20 · Império Otomano 19 · Estados Papais 18 · Moxos, itonamas e outros povos do Beni 15 · República do Valais 13 · República de Pisa 10 · Senhorio de Pádua (Carrara) 10 · Senhorio de Verona e Vicenza (Della Scal 9 · Marca de Meissen (Henrique, o Ilustre) 6 · Senhorio de Ezzelino III da Romano 6 · Principado de Lüneburg (Otão II) 3 · Principado de Calenberg-Göttingen 3 · República de Novgorod 2 · Estados Unidos (Guerra de 1812) 2 · Cracóvia e Sandomierz (Leszek, o Branco) 1 · Dinastia Song (sul) 1 | sem vizinho: {}
+nascidos 1200 183
+nascidos 1250 382
+nascidos 1300 611
+nascidos 1350 757
+nascidos 1400 854
+nascidos 1450 912
+nascidos 1500 977
+nascidos 1550 1019
+nascidos 1600 1054
+nascidos 1650 1108
+nascidos 1700 1122
+nascidos 1750 1122
+nascidos 1800 1139
+antes de nascer: Condado de Saboia 207 · Cracóvia e Sandomierz (Leszek, o Branco) 4 · Estados Papais 20 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Famagusta (Gênova) 17 · Império Bizantino 29 · Império Otomano 23 · Império Yuan 1 · Landgraviato de Hesse 232 · Marca de Brandemburgo (dinastia ascânia) 25 · Reino da Polônia 169 · República de Veneza 348 · Senhorio de Milão (Della Torre) 27 · Senhorio de Milão (Visconti) 36 · Terras dos Habsburgo (Alberto I) 201 · Vice-Reino do Peru (Espanha) 164 | ganharam: República de Veneza 218 · Condado de Saboia 186 · Landgraviato de Hesse 156 · Terras dos Habsburgo (Alberto I) 147 · Reino da Polônia 83 · Estados Unidos 52 · Ducado de Atenas (De la Roche) 50 · Moxos, itonamas e outros povos do Beni 45 · Vice-Reino do Peru (Espanha) 43 · Comuna de Pádua 37 · Estados menores do Sacro Império (condad 31 · Senhorio de Milão (Visconti) 26 · Império Bizantino 25 · Marca de Meissen (Otão, o Rico) 24 · Senhorio de Milão (Della Torre) 21 · Tessália (João I Ducas) 21 · Império Otomano 19 · Estados Papais 18 · Despotado do Épiro (Miguel II) 17 · Ducado de Atenas (Companhia Catalã) 16 · Comunas da Romanha 14 · Senhorio de Ezzelino III da Romano 13 · Senhorio de Atenas (Guido I de la Roche) 13 · Marca de Meissen (Alberto I) 10 · Tessália (Angelos) 9 · Reino Armênio da Cilícia 6 · Marca de Meissen (sob o imperador) 6 · Comuna de Bréscia 6 · Marca de Meissen (Dietrich) 4 · Ducado de Atenas (Gualtério de Brienne) 4 · Senhorio de Verona e Vicenza (Della Scal 3 · Estados Unidos (Guerra de 1812) 2 · Chipre (Ordem do Templo) 1 · Cracóvia e Sandomierz (Leszek, o Branco) 1 · Dinastia Song (sul) 1 | sem vizinho: {}
+remenda 1175 1199 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
 remenda 1175 1176 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
 remenda 1177 1177 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
 remenda 1178 1179 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
@@ -198,20 +199,67 @@ remenda 1378 1378 Condado de Saboia -> Condado da Provença (Joana I de Nápoles
 remenda 1379 1379 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
 remenda 1380 1380 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
 remenda 1381 1381 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1194 1195 Ducado da Aquitânia/Guiena/Principado da -> Reino de Navarra 0.05
+remenda 1196 1196 Ducado da Aquitânia/Guiena/Principado da -> Reino de Navarra 0.05
+remenda 1197 1199 Ducado da Aquitânia/Guiena/Principado da -> Reino de Navarra 0.05
 remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
 remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
 remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
 remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
 remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
-remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.75
-remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.8
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.8
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.84
 remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
 remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
 remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
 remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
 remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
-remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.77
-remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.82
+remenda 1175 1176 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1177 1177 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1178 1179 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1180 1180 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1181 1182 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1183 1184 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1185 1189 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1190 1190 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1191 1191 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1192 1193 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1194 1197 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1198 1199 Condado de Genebra -> Condado de Saboia 0.01
+remenda 1175 1176 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1177 1177 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1178 1179 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1180 1180 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1181 1181 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1182 1182 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1183 1183 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1184 1184 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1185 1185 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1186 1186 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1187 1188 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1189 1189 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1190 1190 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1191 1191 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1192 1192 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1193 1193 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1194 1194 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1195 1195 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1196 1196 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1197 1197 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1198 1198 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1199 1199 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1175 1199 Reino de Toungoo (Birmânia) -> Reino de Laungkyet (Arracão) 1.03
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.82
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.86
+remenda 1175 1176 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1177 1184 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1185 1185 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1186 1188 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1189 1193 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1194 1196 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1197 1197 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1198 1199 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1180 1199 Povos bantos -> Sultanato de Kilwa 0.13
 remenda 1259 1259 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
 remenda 1260 1261 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
 remenda 1262 1262 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
@@ -260,514 +308,78 @@ remenda 1310 1310 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
 remenda 1311 1311 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
 remenda 1312 1312 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
 remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
-remenda 1180 1180 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1181 1181 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1182 1182 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1183 1183 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1184 1184 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1185 1185 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1186 1186 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1187 1188 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1189 1189 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1190 1190 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1191 1191 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1192 1192 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1193 1193 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1194 1194 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1195 1195 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1196 1196 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1197 1197 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1198 1198 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1199 1199 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
-remenda 1175 1199 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1200 1205 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1206 1206 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1207 1207 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1208 1208 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1209 1209 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1210 1210 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1211 1211 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1212 1212 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1213 1213 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1214 1214 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1215 1215 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1216 1216 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1217 1217 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1218 1218 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1219 1219 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1220 1220 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1221 1223 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1224 1224 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1225 1225 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1226 1226 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1227 1227 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1228 1229 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1230 1230 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1231 1232 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1233 1235 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1236 1236 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1237 1238 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1239 1239 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1240 1240 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1241 1241 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1242 1242 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1243 1244 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1245 1245 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1246 1249 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1250 1252 Império Mongol -> Dinastia Song (sul) 3.73
-remenda 1253 1255 Império Mongol -> Dinastia Song (sul) 6.79
-remenda 1256 1257 Império Mongol -> Dinastia Song (sul) 6.79
-remenda 1258 1259 Império Mongol -> Dinastia Song (sul) 6.79
-remenda 1260 1260 Império Mongol -> Dinastia Song (sul) 6.79
-remenda 1261 1268 Império Mongol -> Dinastia Song (sul) 6.79
-remenda 1269 1270 Império Mongol -> Dinastia Song (sul) 6.79
-remenda 1175 1199 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1200 1205 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1206 1206 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1207 1207 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1208 1208 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1209 1209 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1210 1210 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1211 1211 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1212 1212 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1213 1213 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1214 1214 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1215 1215 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1216 1216 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1217 1217 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1218 1218 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1219 1219 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1220 1220 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1221 1223 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1224 1224 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1225 1225 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1226 1226 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1227 1227 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1228 1229 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1230 1230 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1231 1232 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1233 1235 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1236 1236 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1237 1238 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1239 1239 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1240 1240 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1241 1241 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1242 1242 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1243 1244 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1245 1245 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1246 1249 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1250 1252 Império Mongol -> Dinastia Song (sul) 0.47
-remenda 1253 1255 Império Mongol -> Dinastia Song (sul) 1.07
-remenda 1256 1257 Império Mongol -> Dinastia Song (sul) 1.07
-remenda 1258 1259 Império Mongol -> Dinastia Song (sul) 1.07
-remenda 1260 1260 Império Mongol -> Dinastia Song (sul) 1.33
-remenda 1261 1268 Império Mongol -> Dinastia Song (sul) 1.33
-remenda 1269 1270 Império Mongol -> Dinastia Song (sul) 1.33
-remenda 1175 1199 Império Mongol -> Xia Ocidental (tangutes) 8.24
-remenda 1200 1205 Império Mongol -> Xia Ocidental (tangutes) 8.24
-remenda 1206 1206 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1207 1207 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1208 1208 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1209 1209 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1210 1210 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1211 1211 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1212 1212 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1213 1213 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1214 1214 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1215 1215 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1216 1216 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1217 1217 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1218 1218 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1219 1219 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1220 1220 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1221 1223 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1224 1224 Império Mongol -> Xia Ocidental (tangutes) 8.39
-remenda 1225 1225 Império Mongol -> Xia Ocidental (tangutes) 8.71
-remenda 1226 1226 Império Mongol -> Xia Ocidental (tangutes) 10.52
-remenda 1175 1199 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1200 1205 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1206 1206 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1207 1207 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1208 1208 Império Mongol -> Riazã (ocupação de Vladimir) 0.1
-remenda 1209 1209 Império Mongol -> Riazã (ocupação de Vladimir) 0.1
-remenda 1210 1210 Império Mongol -> Riazã (ocupação de Vladimir) 0.1
-remenda 1211 1211 Império Mongol -> Riazã (ocupação de Vladimir) 0.1
-remenda 1212 1212 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1213 1213 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1214 1214 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1215 1215 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1216 1216 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1217 1217 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1218 1218 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1219 1219 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1220 1220 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1221 1223 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1224 1224 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1225 1225 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1226 1226 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1227 1227 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1228 1229 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1230 1230 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1231 1232 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1233 1235 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1236 1236 Império Mongol -> Grão-Principado de Riazã 0.1
-remenda 1175 1177 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1178 1178 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1179 1179 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1180 1180 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1181 1181 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1182 1182 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1183 1184 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1185 1185 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1186 1186 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1187 1187 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1188 1188 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1189 1189 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1190 1190 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1191 1191 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1192 1192 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1193 1193 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1194 1194 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1195 1195 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1196 1196 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1197 1197 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1198 1198 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1199 1199 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1200 1200 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1201 1201 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1202 1202 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1203 1203 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1204 1204 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1205 1205 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1206 1206 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1207 1207 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1208 1208 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1209 1209 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1210 1210 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1211 1211 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1212 1212 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1213 1213 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1214 1214 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1215 1215 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1216 1216 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1217 1217 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1218 1218 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1219 1219 Império Mongol -> Cumânia (confederação cumana) 7.08
-remenda 1220 1220 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1221 1223 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1224 1224 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1225 1225 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1226 1226 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1227 1227 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1228 1228 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1229 1229 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1230 1230 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1231 1231 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1232 1232 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1233 1233 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1234 1234 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1235 1235 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1236 1236 Império Mongol -> Cumânia (confederação cumana) 7.88
-remenda 1175 1177 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1178 1178 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1179 1179 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1180 1180 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1181 1181 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1182 1182 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1183 1184 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1185 1185 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1186 1186 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1187 1187 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1188 1188 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1189 1189 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1190 1190 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1191 1191 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1192 1192 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1193 1193 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1194 1194 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1195 1195 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1196 1196 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1197 1197 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1198 1198 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1199 1199 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1200 1200 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1201 1201 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1202 1202 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1203 1203 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1204 1204 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1205 1205 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
-remenda 1206 1206 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1207 1207 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1208 1208 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1209 1209 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1210 1210 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1211 1211 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1212 1212 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1213 1213 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1214 1214 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1215 1215 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1216 1216 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1217 1217 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1218 1218 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1219 1219 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.58
-remenda 1175 1177 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1178 1178 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1179 1179 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1180 1180 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1181 1181 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1182 1182 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1183 1184 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1185 1185 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1186 1186 Império Mongol -> Galícia (Yaroslav Osmomysl) 0.57
-remenda 1187 1187 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1188 1188 Império Mongol -> Galícia (ocupação húngara) 0.57
-remenda 1189 1189 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1190 1190 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1191 1191 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1192 1192 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1193 1193 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1194 1194 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1195 1195 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1196 1196 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1197 1197 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1198 1198 Império Mongol -> Galícia (Vladimir II) 0.57
-remenda 1199 1199 Império Mongol -> Galícia e Volínia (Romano, o Grande) 0.57
-remenda 1200 1200 Império Mongol -> Galícia e Volínia (Romano, o Grande) 0.57
-remenda 1201 1201 Império Mongol -> Galícia e Volínia (Romano, o Grande) 0.57
-remenda 1202 1202 Império Mongol -> Galícia e Volínia (Romano, o Grande) 0.57
-remenda 1203 1203 Império Mongol -> Galícia e Volínia (Romano, o Grande) 0.57
-remenda 1204 1204 Império Mongol -> Galícia e Volínia (Romano, o Grande) 0.57
-remenda 1205 1205 Império Mongol -> Galícia e Volínia (Daniel) 0.57
-remenda 1206 1206 Império Mongol -> Galícia (príncipes Igorevich) 0.57
-remenda 1207 1207 Império Mongol -> Galícia (príncipes Igorevich) 0.57
-remenda 1208 1208 Império Mongol -> Galícia (príncipes Igorevich) 0.57
-remenda 1209 1209 Império Mongol -> Galícia (príncipes Igorevich) 0.57
-remenda 1210 1210 Império Mongol -> Galícia (ocupação húngara) 0.57
-remenda 1211 1211 Império Mongol -> Galícia (Daniel) 0.57
-remenda 1212 1212 Império Mongol -> Galícia (Mstislav, o Mudo) 0.57
-remenda 1213 1213 Império Mongol -> Galícia (Volodislav, o boiardo) 0.57
-remenda 1214 1214 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1215 1215 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1216 1216 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1217 1217 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1218 1218 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1219 1219 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1220 1220 Império Mongol -> Reino da Galícia (Colomano da Hungria) 0.57
-remenda 1221 1223 Império Mongol -> Galícia (Mstislav, o Audaz) 0.57
-remenda 1224 1224 Império Mongol -> Galícia (Mstislav, o Audaz) 0.57
-remenda 1225 1225 Império Mongol -> Galícia (Mstislav, o Audaz) 0.57
-remenda 1226 1226 Império Mongol -> Galícia (Mstislav, o Audaz) 0.57
-remenda 1227 1227 Império Mongol -> Galícia (André da Hungria) 0.57
-remenda 1228 1228 Império Mongol -> Galícia (André da Hungria) 0.57
-remenda 1229 1229 Império Mongol -> Galícia (André da Hungria) 0.57
-remenda 1230 1230 Império Mongol -> Galícia e Volínia (Daniel) 0.57
-remenda 1231 1231 Império Mongol -> Galícia (André da Hungria) 0.57
-remenda 1232 1232 Império Mongol -> Galícia (André da Hungria) 0.57
-remenda 1233 1233 Império Mongol -> Galícia (André da Hungria) 0.57
-remenda 1234 1234 Império Mongol -> Galícia e Volínia (Daniel) 0.57
-remenda 1235 1235 Império Mongol -> Galícia (príncipes de Chernigov) 0.57
-remenda 1236 1236 Império Mongol -> Galícia (príncipes de Chernigov) 0.57
-remenda 1237 1237 Império Mongol -> Galícia (príncipes de Chernigov) 0.57
-remenda 1238 1238 Império Mongol -> Galícia e Volínia (Daniel) 0.57
-remenda 1239 1239 Império Mongol -> Galícia e Volínia (Daniel) 0.68
-remenda 1240 1240 Império Mongol -> Galícia e Volínia (Daniel) 0.75
-remenda 1175 1176 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1177 1177 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1178 1179 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1180 1180 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1181 1181 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1182 1182 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1183 1183 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1184 1184 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1185 1185 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1186 1186 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1187 1188 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1189 1189 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1190 1190 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1191 1191 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1192 1192 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1193 1193 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1194 1194 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1195 1195 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1196 1196 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1197 1197 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1198 1198 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1199 1199 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1200 1200 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1201 1201 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1202 1202 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1203 1203 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1204 1204 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1205 1205 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1206 1206 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1207 1207 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1208 1208 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1209 1210 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1211 1211 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1212 1212 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1213 1213 Ducado da Baviera -> Palatinado Renano 1.04
-remenda 1175 1176 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1177 1177 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1178 1179 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1180 1180 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1181 1181 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1182 1182 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1183 1183 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1184 1184 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1185 1185 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1186 1186 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1187 1188 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1189 1189 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1190 1190 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1191 1191 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1192 1192 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1193 1193 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1194 1194 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1195 1195 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1196 1196 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1197 1197 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1198 1198 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1199 1199 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1200 1200 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1201 1201 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1202 1202 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1203 1203 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1204 1204 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1205 1205 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1206 1206 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1207 1207 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1208 1208 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1209 1210 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1211 1211 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1212 1212 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1213 1213 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1214 1215 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1216 1216 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1217 1218 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1219 1219 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1220 1220 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1221 1222 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1223 1223 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1224 1224 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1225 1225 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1226 1226 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1227 1227 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1228 1228 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1229 1229 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1230 1230 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1231 1231 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1232 1232 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1233 1233 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1234 1234 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1235 1235 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1236 1236 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1237 1237 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1238 1238 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1239 1239 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1240 1240 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1241 1241 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1242 1242 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1243 1243 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1244 1244 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1245 1245 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1246 1246 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1247 1247 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1248 1248 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1249 1249 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1250 1250 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1260 1261 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1262 1262 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1263 1264 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1265 1265 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1266 1267 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1268 1268 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.31
-remenda 1276 1276 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1277 1277 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1278 1278 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1279 1279 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1280 1280 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1281 1281 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1282 1282 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1283 1283 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1284 1284 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1285 1285 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1286 1286 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1287 1287 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1288 1288 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1289 1289 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1290 1290 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1291 1291 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1292 1292 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1293 1293 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1294 1294 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1295 1295 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1296 1296 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1297 1297 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1298 1298 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1299 1299 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1300 1300 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1301 1301 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1302 1303 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1304 1305 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1306 1306 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1307 1307 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1308 1309 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1310 1310 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1311 1311 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1312 1312 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1313 1314 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1315 1315 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1316 1316 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1317 1317 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1318 1318 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1319 1319 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1320 1320 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1321 1321 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1322 1322 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1323 1323 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1324 1324 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1325 1325 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1326 1326 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1327 1328 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1329 1329 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1330 1330 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1331 1331 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1332 1334 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1335 1335 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1336 1336 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1337 1338 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1339 1339 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1340 1340 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1341 1341 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1342 1342 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1343 1344 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1345 1345 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1346 1346 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1347 1347 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1348 1348 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1349 1349 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1350 1350 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1351 1352 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1353 1354 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1355 1355 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1356 1356 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1357 1357 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1358 1358 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1359 1359 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1360 1360 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1361 1362 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.38
-remenda 1363 1363 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1364 1364 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1365 1366 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1367 1367 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1368 1368 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1369 1369 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1370 1370 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1371 1371 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1372 1372 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1373 1373 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1374 1374 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.42
-remenda 1175 1199 Principado de Rostov -> Grão-Principado de Moscou 0.25
-remenda 1200 1206 Principado de Rostov -> Grão-Principado de Moscou 0.25
-sobras de fundo: 
-80735 formas 4280 entidades
+remenda 1175 1177 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1178 1178 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1179 1179 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1180 1180 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1181 1181 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1182 1182 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1183 1184 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1185 1185 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1186 1186 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1187 1187 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1188 1188 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1189 1189 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1190 1190 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1191 1191 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1192 1192 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1193 1193 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1194 1194 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1195 1195 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1196 1196 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1197 1197 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1198 1198 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1199 1199 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1200 1200 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1201 1201 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1202 1202 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1203 1203 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1204 1204 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1205 1205 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1206 1206 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1207 1207 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1208 1208 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1209 1209 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1210 1210 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1211 1211 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1212 1212 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1213 1213 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1214 1214 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1215 1215 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1216 1216 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1217 1217 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1218 1218 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1219 1219 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1220 1220 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1221 1223 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1224 1224 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1225 1225 Império Mongol -> Kham (reinos locais) 8.88
+remenda 1226 1226 Império Mongol -> Kham (reinos locais) 8.88
+remenda 1227 1227 Império Mongol -> Kham (reinos locais) 9.0
+remenda 1228 1228 Império Mongol -> Kham (reinos locais) 9.0
+remenda 1229 1229 Império Mongol -> Kham (reinos locais) 9.0
+remenda 1230 1230 Império Mongol -> Kham (reinos locais) 9.0
+remenda 1231 1231 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1232 1232 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1233 1233 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1234 1234 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1235 1235 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1236 1236 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1237 1237 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1238 1238 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1239 1239 Império Mongol -> Kham (reinos locais) 9.09
+remenda 1175 1199 Reino de Ormuz -> Omã (nabânidas; costa do Reino de Ormuz) 0.82
+remenda 1200 1224 Reino de Ormuz -> Omã (nabânidas; costa do Reino de Ormuz) 0.82
+remenda 1225 1249 Reino de Ormuz -> Omã (nabânidas; costa do Reino de Ormuz) 0.82
+remenda 1250 1261 Reino de Ormuz -> Omã (nabânidas; costa do Reino de Ormuz) 0.82
+remenda 1194 1194 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.01
+remenda 1195 1195 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.01
+remenda 1196 1196 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.01
+remenda 1197 1197 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.01
+remenda 1198 1198 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.01
+remenda 1199 1199 Império Corásmio -> Principados do Cáspio (Gilan e Mazandaran) 0.01
+remenda 1175 1179 Cidade de Brunsvique/Ducado de Brunsviqu -> Ducado da Saxônia 3.12
+remenda 1175 1179 Condado de Waldeck/Schaumburg -> Ducado da Saxônia 0.11
+remenda resto 1175 1199 Sultanato de Malaca 0.0114
+sobras de fundo: Reino de Ormuz 25 · Reino de Toungoo (Birmânia) 25
+82157 formas 4281 entidades

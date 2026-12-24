@@ -64,7 +64,7 @@ def regras(NE):
     # Corásmia: de Timur desde 1388, de Edigu (Horda de Ouro) de cerca de 1406 a 1412 e dos timúridas de Herat depois. Wikipedia: Edigu, Khwarazm
     (box(52,38,64,46.5),{'Corásmia (Sultanato Timúrida de Herat)'},[(1388,1405,'@62.2,34.35'),(1406,1412,'Horda de Ouro'),(1413,1468,'@62.2,34.35')]),
     # Siak, em Sumatra: vassala de Malaca só com Mansur Shah (1459-1477). Wikipedia: Malacca Sultanate
-    (Polygon([(99.5,2.8),(100.9,2.5),(101.6,2.13),(102.4,1.58),(103.0,0.98),(103.4,0.5),(103.6,-0.6),(100,-0.6)]),{'Sultanato de Malaca','Reino de Malaca'},[(1200,1458,'Costa leste de Sumatra (chefias malaias e bataks)')]),
+    (Polygon([(99.5,2.8),(100.9,2.5),(101.6,2.13),(102.4,1.58),(103.0,0.98),(103.4,0.5),(103.6,-0.6),(100,-0.6)]),{'Sultanato de Malaca','Reino de Malaca'},[(840,1458,'Costa leste de Sumatra (chefias malaias e bataks)')]),
     # Planalto de Dak Nong e Binh Phuoc: povos das montanhas na órbita do Camboja até os senhores Nguyễn chegarem ao baixo Dong Nai (1698)
     (box(106.4,11.4,108.05,12.75),{'Đại Việt (dinastia Lê)','Đại Việt (dinastia Mạc)','Đại Việt (dinastia Lê, senhores Trịnh)','Cochinchina (senhores Nguyễn)'},[(840,1697,'@107.2,12.0')]),
     # Norte do Peipus e margem oeste do Narva: da Estônia dinamarquesa e, desde 1346, da Ordem Teutônica até a guerra da Livônia (1558). Wikipedia: Danish Estonia, Livonian Order
@@ -129,7 +129,7 @@ def regras(NE):
     (Polygon([(57.1,38.35),(58.3,38.25),(59.6,37.75),(60.6,37.65),(61.3,37.3),(61.2,36.5),(60.3,36.5),(59.2,37.0),(57.3,37.8)]),{'Tribos turcomanas'},[(1395,1506,'@61.15,36.53')]),
     # Béarn soberano desde setembro de 1347 e Baixa Navarra do reino de Navarra: unidos à coroa francesa só em 1620; tropas espanholas na Baixa Navarra de 1512 a 1521 e de 1524 a 1527. Wikipedia: Béarn, Lower Navarre, Spanish conquest of Iberian Navarre
     (pireneus('b'),Comeca({'Reino da França','Guiena','Principado da Aquitânia','Ducado da Aquitânia','Ducado da Gasconha','Gasconha','Coroa de Aragão','Reino de Aragão'}),[(1000,1346,'Viscondado de Béarn'),(1347,1619,'Béarn (principado soberano)')]),   # dos viscondes de Béarn, dos Moncada e, desde 1290, dos condes de Foix. Wikipedia: Viscounts of Béarn
-    (pireneus('n'),Comeca({'Reino da França','Guiena','Principado da Aquitânia','Ducado da Aquitânia'}),[(1200,1511,'Reino de Navarra'),(1512,1521,'@-3.7,40.42'),(1522,1523,'Reino de Navarra (Baixa Navarra)'),(1524,1527,'@-3.7,40.42'),(1528,1619,'Reino de Navarra (Baixa Navarra)')]),
+    (pireneus('n'),Comeca({'Reino da França','Guiena','Principado da Aquitânia','Ducado da Aquitânia'}),[(1194,1511,'Reino de Navarra'),(1512,1521,'@-3.7,40.42'),(1522,1523,'Reino de Navarra (Baixa Navarra)'),(1524,1527,'@-3.7,40.42'),(1528,1619,'Reino de Navarra (Baixa Navarra)')]),
     # Costa sul da Crimeia e Kerch: sandjak otomano de Kefe, tomado de Gênova e de Teodoro em 1475 e à parte do Canato até a ocupação russa de 1771. Wikipedia: Kefe Eyalet, Mangup, Sudak, Kerch
     (unary_union([Polygon([(33.3,44.56),(33.62,44.62),(33.85,44.66),(34.15,44.64),(34.4,44.82),(34.8,44.98),(35.15,45.07),(35.45,45.12),(35.9,45.1),(35.9,44.7),(34.6,44.1),(33.3,44.3)]),Polygon([(36.3,45.2),(36.3,45.45),(36.7,45.5),(36.7,45.0),(36.4,45.0)])]),{'Canato da Crimeia'},[(1475,1770,'Império Otomano')]),
     # Yedisan (entre o Dniester e o Dnieper): estepe; Canato da Crimeia desde a fortaleza de Özü (1492); otomana com a campanha da Moldávia (1538). Wikipedia: Ochakiv, Yedisan
@@ -185,12 +185,12 @@ def regras(NE):
     (box(27.9,56.1,29.0,57.15),{'República de Novgorod','Grão-Principado de Moscou'},[(840,1509,'@28.33,57.82')]),
     (box(27.2,57.6,27.95,58.0),{'Grão-Principado de Moscou'},[(840,1509,'@28.33,57.82')]),
     (box(73.8,36.6,75.6,37.4),{'Sultanato de Délhi (dinastia Lodi)','Sultanato de Délhi (dinastia Sayyid)'},[(840,1525,'@74.67,37.08')]),   # Kilik e Mintaka: sobra de linha no Pamir
-    (Point(30.53,56.34).buffer(.3),{'Grão-Ducado da Lituânia'},[(1200,1477,'República de Novgorod'),(1478,1499,'Grão-Principado de Moscou')]),
+    (Point(30.53,56.34).buffer(.3),{'Grão-Ducado da Lituânia'},[(840,1135,'@31.27,58.52'),(1136,1477,'República de Novgorod'),(1478,1499,'Grão-Principado de Moscou')]),
     (Point(4.4,51.22).buffer(.13).intersection(NE['BEL']),Comeca({'Ducado de Brabante'}),[(1357,1405,'@3.72,51.05')]),   # Antuérpia: do conde de Flandres pela paz de Ath (1357), de volta ao Brabante em 1406. Wikipedia: Margraviate of Antwerp
     (Point(4.48,51.03).buffer(.06),Comeca({'Ducado de Brabante'}),[(1357,1429,'@3.72,51.05')]),   # Malinas: do conde de Flandres desde 1357. Wikipedia: War of the Brabantian Succession
-    (Polygon([(6.22,46.2),(6.22,46.45),(7.1,46.5),(7.1,46.2)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1200,1400,'@5.92,45.57')]),   # Chablais: de Saboia. Wikipedia: Chablais
+    (Polygon([(6.22,46.2),(6.22,46.45),(7.1,46.5),(7.1,46.2)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1032,1400,'@5.92,45.57')]),   # Chablais: de Saboia. Wikipedia: Chablais
     (Polygon([(6.38,46.2),(7.1,46.2),(7.1,45.7),(6.6,45.82),(6.5,45.93),(6.36,46.04)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1268,1354,'@5.72,45.19'),(1355,1400,'@5.92,45.57')]),   # Faucigny: do delfim até 1355, depois de Saboia. Wikipedia: Amadeus VI, Count of Savoy
-    (Polygon([(6.68,51.36),(6.74,51.31),(6.72,51.27),(6.78,51.235),(6.74,51.21),(6.79,51.19),(6.83,51.12),(6.9,51.1),(7.1,51.1),(7.1,51.4),(6.75,51.4)]),Comeca({'Condado de Jülich','Marquesado de Jülich','Ducado de Jülich','Ducados de Gueldres e Jülich'}),[(1200,1422,'@7.15,51.26')]),   # Düsseldorf, a leste do Reno: do condado (depois ducado) de Berg. Wikipedia: Düsseldorf, County of Berg
+    (Polygon([(6.68,51.36),(6.74,51.31),(6.72,51.27),(6.78,51.235),(6.74,51.21),(6.79,51.19),(6.83,51.12),(6.9,51.1),(7.1,51.1),(7.1,51.4),(6.75,51.4)]),Comeca({'Condado de Jülich','Marquesado de Jülich','Ducado de Jülich','Ducados de Gueldres e Jülich'}),[(1138,1422,'@7.15,51.26')]),   # Düsseldorf, a leste do Reno: do condado (depois ducado) de Berg. Wikipedia: Düsseldorf, County of Berg
     (Point(10.84,43.37).buffer(.17),Comeca({'República de Pisa','Senhorio de Pisa','Ducado de Milão'}),[(1361,1405,'@11.25,43.77')]),   # Volterra: sob Florença desde 1361. Wikipedia: Volterra
     (Point(-5.46,36.13).buffer(.08),Comeca({'Coroa de Castela'}),[(1369,1461,'@-5.17,36.74')]),   # Algeciras: de Granada desde julho de 1369. Wikipedia: Siege of Algeciras
     # Bulgária antes dos otomanos: a sobra das zonas do bloco seguinte volta ao vizinho da época. Wikipedia: Second Bulgarian Empire, Dejanović noble family, Despotate of the Rhodopes (Momchil); Cliopatria
@@ -207,7 +207,7 @@ def regras(NE):
     (Polygon([(10.7,57.75),(11.72,57.80),(12.0,57.835),(12.04,57.95),(12.1,58.12),(12.12,58.3),(12.15,58.42),(11.95,58.47),(11.8,58.6),(11.68,58.72),(11.66,58.92),(11.5,59.1),(10.7,59.1)]).intersection(NE['SWE']),Comeca({'Suécia','Reino da Suécia','Oeste da Suécia'}),[(1000,1657,'@10.75,59.91')]),
     (box(13.9,60.9,15.2,61.9).intersection(NE['SWE']),Comeca({'Reino da Dinamarca','Dinamarca','Reino da Noruega','Noruega'}),[(1000,1644,'@14.55,61.0')]),
     (box(11.9,60.5,16.6,63.2).intersection(NE['SWE']),Comeca({'Reino da Dinamarca'}),[(1000,1379,'@10.4,63.4')]),
-    (Point(30.53,56.34).buffer(.5),{'Grão-Principado de Moscou'},[(1200,1477,'República de Novgorod')]),   # Wikipedia: Velikiye Luki (de Novgorod)
+    (Point(30.53,56.34).buffer(.5),{'Grão-Principado de Moscou'},[(840,1135,'@31.27,58.52'),(1136,1477,'República de Novgorod')]),   # Wikipedia: Velikiye Luki (de Novgorod)
     (box(29.5,56.85,30.8,57.4),{'Grão-Principado de Moscou'},[(840,1477,'República de Novgorod')]),
     # Argólida e Ática: em volta de Argos, a Moreia dos Paleólogos até 1460; a Ática, do ducado de Atenas até 1456. Wikipedia: Despotate of the Morea, Duchy of Athens
     (box(22.4,37.2,23.35,37.96),{'Império Otomano'},[(1430,1459,'@22.4,37.5')]),
@@ -246,7 +246,7 @@ def regras(NE):
     (box(-9,22,-3,26),{'Império do Mali'},[(1400,1467,'Tribos mouras e árabes (Hodh e Azawad)')]),
     # Bengala: o sudeste segue o resto do sultanato entre 1415 e 1435. Wikipedia: Raja Ganesha, Jalaluddin Muhammad Shah
     (box(90,20.5,93,24.5),{'Sultanato de Bengala (dinastia Ilyas Shahi)'},[(1415,1435,'@90.0,24.0')]),
-    (box(91.5,20.4,93.4,23.6),{'Reino de Toungoo (Birmânia)'},[(1200,1429,'@93.1,20.0')]),
+    (box(91.5,20.4,93.4,23.6),{'Reino de Toungoo (Birmânia)'},[(840,1429,'@93.1,20.0')]),
     # restos do Estado Borgonhês antes de Filipe, o Ousado, ter as terras (1363 e 1384): Lingen dos condes de Tecklenburg; a margem do Mosela é do Luxemburgo
     (box(7,52,8,52.8),{'Estado Borgonhês (Filipe, o Ousado)'},[(1139,1383,'Condado de Tecklenburg')]),
     (box(5.95,47.9,6.4,48.2),{'Estado Borgonhês (Filipe, o Ousado)'},[(840,1383,'@6.18,48.69')]),
@@ -310,13 +310,13 @@ def regras(NE):
     (box(-5.2,48.1,-4.2,48.7),{'Brest (Inglaterra)'},[(840,1341,'@-2.76,47.66')]),   # guarnição inglesa só desde 1342
     (Point(-2.0,55.77).buffer(.13),{'Reino da Inglaterra'},[(1018,1295,'@-3.19,55.95'),(1318,1332,'@-3.19,55.95')]),   # Berwick: retomada por Roberto I em abril de 1318, perdida em 1333
     (box(-3.6,54.98,-3.2,55.25),{'Reino da Inglaterra'},[(1018,1295,'@-3.19,55.95'),(1314,1332,'@-3.19,55.95')]),   # Lochmaben e Annandale: escocesas depois de Bannockburn
-    (box(11.05,42.36,11.4,42.52),Comeca({'Coroa de Aragão','Espanha'}),[(1200,1554,'@11.11,42.76')]),   # Orbetello: de Siena e senhores vizinhos; espanhol só com o Estado dos Presídios (1557). Wikipedia: Orbetello, State of the Presidi
+    (box(11.05,42.36,11.4,42.52),Comeca({'Coroa de Aragão','Espanha'}),[(840,1554,'@11.11,42.76')]),   # Orbetello: de Siena e senhores vizinhos; espanhol só com o Estado dos Presídios (1557). Wikipedia: Orbetello, State of the Presidi
     (box(10.05,42.68,10.48,42.9),Comeca({'Coroa de Aragão','Espanha'}),[(1007,1602,'@10.32,42.81')]),   # Porto Longone (Elba): de Pisa e de Piombino; fortaleza espanhola de 1603
     (box(8.1,40.45,8.45,40.72),Comeca({'Coroa de Aragão'}),[(1102,1353,'Alghero (Doria)')]),   # tomada por Pedro IV em 1353-1354. Wikipedia: Alghero
     (Point(12.43,50.99).buffer(.17),Comeca({'Landgraviato da Turíngia'}),[(1382,1481,'@12.37,51.34')]),   # Altenburg e o Osterland ficaram com o ramo de Meissen nas partilhas de 1382 e 1445. Wikipedia: Division of Altenburg
     (box(91.4,21.9,92.4,22.95),Comeca({'Sultanato de Bengala'}),[(1204,1339,'@91.28,23.83'),(1340,1351,'@90.6,23.65')]),   # Chittagong: tomada por Fakhruddin, de Sonargaon, em 1340; de Ilyas Shah em 1352. Wikipedia: History of Chittagong
     (box(72.5,14.5,81,21.5),{'Sultanato Bahmânida'},[(969,1311,'Kadambas de Goa'),(1312,1346,'@77.21,28.65')]),   # Goa: dos kadambas até Malik Kafur, sob Délhi desde 1312; o sultanato é de agosto de 1347. Wikipedia: Goa, Kadambas of Goa
-    (Point(34.75,-20.15).buffer(.3),{'Povos bantos'},[(1200,1504,'Sultanato de Kilwa')]),   # Sofala. Wikipedia: Sofala, Kilwa Sultanate
+    (Point(34.75,-20.15).buffer(.3),{'Povos bantos'},[(1180,1504,'Sultanato de Kilwa')]),   # Sofala. Wikipedia: Sofala, Kilwa Sultanate
     (Point(7.36,49.25).buffer(.2),Comeca({'Alta Baviera','Eleitorado do Palatinado','Baviera'}),[(1190,1393,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # condado próprio até 1394. Wikipedia: County of Zweibrücken
     (Point(38.78,55.08).buffer(.22),Comeca({'Grão-Principado de Riaz'}),[(1301,1520,'@37.6,55.75')]),   # Kolomna: de Moscou desde 1301. Wikipedia: Kolomna
     (box(28.2,11.9,31.5,15.6).intersection(NE['SDN']),{'Sultanato Funje','Reino de Alódia (Soba)'},[(1000,1699,'Cordofão (chefias locais)')]),   # os funjes só chegam no começo do século XVIII. Wikipedia: Kordofan, Alodia
@@ -386,7 +386,7 @@ def regras(NE):
     (box(63,57.8,81,60.8),Comeca({'Império Mongol'}),[(840,1219,'@78.0,62.0')]),
     (box(24.7,47.5,26.2,48.9),Comeca({'Império Mongol'}),[(840,1240,'@25.0,49.0')]),
     # o Palatinado só é dos Wittelsbach desde 1214. Wikipedia: Electoral Palatinate, Conrad of Hohenstaufen
-    (box(6.9,48.85,9.1,50.25),Comeca({'Ducado da Baviera'}),[(1085,1213,'Palatinado Renano')]),
+    (box(6.9,48.85,9.1,50.25),Comeca({'Ducado da Baviera'}),[(919,1213,'Palatinado Renano')]),
     (box(18.5,51.4,23.4,54.0),{'Ducado da Masóvia'},[(840,1137,'@16.93,52.41')]),   # ducado só no testamento de Boleslau III (1138). Wikipedia: Duchy of Masovia
     (box(35,51.5,46,57),{'Grão-Principado de Riazã'},[(840,1128,'@31.3,51.5')]),   # Murom e Riazã: de Chernigov até 1127-1129. Wikipedia: Principality of Ryazan, Principality of Murom
     (box(38,54,46,57),{'Principado de Murom'},[(840,1126,'@31.3,51.5')]),
@@ -395,6 +395,13 @@ def regras(NE):
     (box(107.3,13.2,109.6,16.4),{'Champa'},[(1145,1148,'Champa (ocupação khmer)')]),   # Vijaya tomada por Suryavarman II em 1145, retomada em 1149. Wikipedia: Vijaya (Champa), Jaya Harivarman I
     (box(112.3,-8.6,114.7,-6.8),{'Reino de Kediri'},[(1045,1135,'Reino de Janggala')]),   # o leste de Java separado por Airlangga até Jayabaya o reunir. Wikipedia: Janggala
     (Point(44.42,32.48).buffer(.6),Comeca({'Império Seljúcida','Sultanato Seljúcida do Iraque'}),[(1101,1107,'Hillah (Banu Mazyad)')]),   # Sadaqa fundou Hillah em 1101 e morreu em março de 1108. Wikipedia: Banu Mazyad
+    (box(96,28,104.7,35.05),Comeca({'Império Mongol'}),[(840,1239,'@97.5,31.2')]),   # Kham e Amdo: sem mongóis antes de 1240. Wikipedia: Mongol invasions of Tibet
+    (box(55.9,22,60,26.7),{'Reino de Ormuz'},[(840,1261,'@57.3,21.5')]),   # a costa de Omã só com Mahmud Qalhati, por volta de 1262. Wikipedia: Kingdom of Hormuz
+    (box(12,45.7,14,47.3),{'Condado de Gorízia'},[(840,1116,'@14.3,46.62')]),   # condes desde 1117. Wikipedia: County of Gorizia
+    (box(11.9,51.4,13.9,52.4),Comeca({'Eleitorado da Saxônia (asc','Ducado da Saxônia (asc','Principado de Anhalt'}),[(840,1137,'@13.5,51.15')]),   # Wittenberg: marca do leste, antes dos ascânios
+    (box(45,36,48,38.2),{'Maragheh (ahmadilis)'},[(840,1121,'@46.3,38.07')]),   # Wikipedia: Ahmadilis
+    (box(29,52.5,37.5,57.2),{'Principado de Smolensk'},[(840,1124,'@31.5,50.07')]),   # de quem tinha Pereiaslavl, até Rostislau (1125). Wikipedia: Principality of Smolensk
+    (box(9.6,42.3,12.5,44.4),Comeca({'República de Florença','República de Siena'}),[(840,1114,'@11.25,43.77')]),   # Toscana dos marqueses até a morte de Matilde (1115)
     # Feldkirch e Bregenz: condes de Montfort até a compra de 1375. Wikipedia: Feldkirch, Vorarlberg; Counts of Montfort
     (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (box(36,55.5,42.5,60),{'Principado de Rostov'},[(1157,1206,'@40.4,56.13')]),   # Rostov só tem príncipe próprio (Constantino) desde 1207. Wikipedia: Konstantin of Rostov, Vladimir-Suzdal
@@ -430,7 +437,7 @@ def regras(NE):
     (box(4.4,36.4,5.7,37.0),{'Reino Haféssida de Túnis'},[(840,1228,'@5.41,36.19')]),   # Bugia: almóada até os haféssidas se separarem (1229)
     (Point(-.64,35.7).buffer(.3),{'Reino Zianida de Tlemcen'},[(840,1235,'@-0.63,35.2')]),   # Orã: como o interior, até os zianidas (1236)
     (Point(-6.03,35.46).buffer(.14),{'Sultanato Merínida'},[(840,1249,'@-5.9,35.0')]),   # Arzila
-    (provincias(('IRN','Gilan')),Comeca({'Império Corásmio'}),[(1200,1230,'Principados do Cáspio (Gilan e Mazandaran)')]),
+    (provincias(('IRN','Gilan')),Comeca({'Império Corásmio'}),[(840,1230,'Principados do Cáspio (Gilan e Mazandaran)')]),
     (box(28.2,45.2,30.9,47.0),Comeca({'Galícia'}),[(1100,1240,'@29.5,44.9'),(1241,1300,'@34.1,45.3')]),   # Budjak: cumanos até os mongóis
     (box(19.3,39.3,20.15,39.95),Comeca({'Reino da Sicília'}),[(1214,1257,'@20.98,39.16')]),   # Corfu: do Épiro até Manfredo a receber como dote (1258-1259). Wikipedia: Corfu
     (Point(10.57,49.3).buffer(.15),{'Margraviato de Brandemburgo-Ansbach'},[(1288,1330,'Condados de Oettingen')]),   # Ansbach: vendida aos burgraves de Nuremberg em 1331. Wikipedia: Ansbach

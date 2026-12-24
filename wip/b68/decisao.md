@@ -12,6 +12,7 @@
 
 ## Império e Itália
 - **Toscana e Canossa** da condessa Matilde até julho de 1115.
+- **Alemanha por ducados** (Saxônia, Suábia, Baixa Lorena, terras do rei na Francônia, condados da Turíngia), como de 1125 a 1137; o motivo está na decisão do bloco 1125–1149. **Gorízia** só em 1117.
 - **Baviera:** Welf I até 1101, Welf II até 1120, Henrique, o Negro, depois.
 - **Sul da Itália:** Rogério I, Simão e Rogério II na Sicília; Apúlia, Cápua, Taranto, Bari e Nápoles à parte. Bari de Grimoaldo desde cerca de 1118.
 
