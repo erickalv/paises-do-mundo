@@ -18,7 +18,7 @@ Condado de Flandres (Arnulfo II)|975|986|Arnulfo II|conde|Arnulf II, Count of Fl
 Condado de Flandres (Balduíno IV)|987|999|Balduíno IV|conde|Baldwin IV, Count of Flanders
 Ducado da Bretanha (Hoël I)|975|980|Hoël I|duque|Hoël I, Duke of Brittany
 Ducado da Bretanha (Guerech)|981|987|Guerech|duque|Guerech, Duke of Brittany
-Ducado da Bretanha (Alano)|988|989|Alano|duque|Alan, Duke of Brittany
+Ducado da Bretanha (Alano)|988|989|Alano|duque|Duchy of Brittany
 Ducado da Bretanha (Conan I)|990|991|Conan I|duque|Conan I of Rennes
 Ducado da Bretanha (Godofredo I)|992|999|Godofredo I|duque|Geoffrey I, Duke of Brittany
 Ducado da Borgonha (Henrique I)|975|999|Henrique I|duque|Henry I, Duke of Burgundy

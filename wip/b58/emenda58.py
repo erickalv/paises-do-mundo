@@ -283,7 +283,7 @@ for n,d in L.items():
     if n not in por: print('LÍDER SEM TERRITÓRIO',n); continue   # igual ao mapa atual ou nome errado
     for k,v in d.items(): por[n][k]=cola(v,por[n].get(k))
 rel={}
-for a in ('/home/user/b38/religiao38.txt','/home/user/b39/religiao39.txt','/home/user/b40/religiao40.txt','/home/user/b41/religiao41.txt','/home/user/b42/religiao42.txt','/home/user/b43/religiao43.txt','/home/user/b44/religiao44.txt','/home/user/b45/religiao45.txt','/home/user/b46/religiao46.txt','/home/user/b47/religiao47.txt','/home/user/b48/religiao48.txt','/home/user/b49/religiao49.txt','/home/user/b50/religiao50.txt','/home/user/b51/religiao51.txt','/home/user/b52/religiao52.txt','/home/user/b53/religiao53.txt','/home/user/b54/religiao54.txt','/home/user/b55/religiao55.txt','/home/user/b56/religiao56.txt',B33+'religiao57.txt','religiao58.txt'):   # a do bloco seguinte vale também para os nomes que já existiam
+for a in ('/home/user/relig.txt','/home/user/b38/religiao38.txt','/home/user/b39/religiao39.txt','/home/user/b40/religiao40.txt','/home/user/b41/religiao41.txt','/home/user/b42/religiao42.txt','/home/user/b43/religiao43.txt','/home/user/b44/religiao44.txt','/home/user/b45/religiao45.txt','/home/user/b46/religiao46.txt','/home/user/b47/religiao47.txt','/home/user/b48/religiao48.txt','/home/user/b49/religiao49.txt','/home/user/b50/religiao50.txt','/home/user/b51/religiao51.txt','/home/user/b52/religiao52.txt','/home/user/b53/religiao53.txt','/home/user/b54/religiao54.txt','/home/user/b55/religiao55.txt','/home/user/b56/religiao56.txt',B33+'religiao57.txt','religiao58.txt'):   # a do bloco seguinte vale também para os nomes que já existiam
     for l in open(a):
         if l[0]=='#': continue
         r,N=l.rstrip('\n').split('|')

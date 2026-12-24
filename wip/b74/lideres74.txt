@@ -1,0 +1,169 @@
+Frância Ocidental|950|953|Luís IV|rei|Louis IV of France
+Frância Ocidental|954|974|Lotário|rei|Lothair of France
+Condado de Flandres (Arnulfo I)|950|964|Arnulfo I|conde|Arnulf I, Count of Flanders
+Condado de Flandres (Arnulfo II)|965|974|Arnulfo II|conde|Arnulf II, Count of Flanders
+Ducado da Normandia (Ricardo I)|950|974|Ricardo I|duque|Richard I of Normandy
+Condado do Maine (Hugo I)|950|950|Hugo I|conde|County of Maine
+Condado do Maine (Hugo II)|951|974|Hugo II|conde|Hugh II, Count of Maine
+Condado de Anjou (Fulco II)|950|959|Fulco II|conde|Fulk II, Count of Anjou
+Condado de Anjou (Godofredo I)|960|974|Godofredo I|conde|Geoffrey I, Count of Anjou
+Condado de Poitiers (Guilherme III)|950|958|Guilherme III|conde|William III, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme III)|959|962|Guilherme III|duque|William III, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme IV)|963|974|Guilherme IV|duque|William IV, Duke of Aquitaine
+Ducado da Gasconha (Sancho V)|955|960|Sancho V|duque|Sancho V Sánchez of Gascony
+Ducado da Gasconha (Guilherme Sanches)|961|974|Guilherme II Sanches|duque|William II Sánchez of Gascony
+Ducado da Bretanha (Alano II Barbatorta)|950|951|Alano II|duque|Alan II, Duke of Brittany
+Ducado da Bretanha (Drogo)|952|957|Drogo|duque|Drogo, Duke of Brittany
+Ducado da Bretanha (Hoël I)|958|974|Hoël I|duque|Hoël I, Duke of Brittany
+Ducado da Borgonha (Hugo, o Negro)|950|951|Hugo, o Negro|duque|Hugh the Black
+Ducado da Borgonha (Gilberto de Chalon)|952|955|Gilberto|duque|Gilbert, Duke of Burgundy
+Ducado da Borgonha (Oto)|956|964|Oto|duque|Otto, Duke of Burgundy
+Ducado da Borgonha (Henrique I)|965|974|Henrique I|duque|Henry I, Duke of Burgundy
+Condado da Provença (Boso II)|950|966|Boso II|conde|Boso II of Arles
+Condado da Provença (Guilherme I)|967|974|Guilherme I|conde|William I of Provence
+Reino da Borgonha (Conrado, o Pacífico)|950|974|Conrado|rei|Conrad I of Burgundy
+Reino da Germânia|950|961|Oto I|rei|Otto I, Holy Roman Emperor
+Reino da Itália (Berengário II)|950|950|Berengário II|rei|Berengar II of Italy
+Reino da Itália (Berengário II)|952|960|Berengário II|rei|Berengar II of Italy
+Reino da Itália (Oto I)|951|951|Oto I|rei|Otto I, Holy Roman Emperor
+Reino da Itália (Oto I)|961|961|Oto I|rei|Otto I, Holy Roman Emperor
+Sacro Império Romano|962|972|Oto I|imperador|Otto I, Holy Roman Emperor
+Sacro Império Romano|973|974|Otão II|imperador|Otto II, Holy Roman Emperor
+Ducado da Baviera (Henrique I)|950|954|Henrique I|duque|Henry I, Duke of Bavaria
+Ducado da Baviera (Henrique II, o Briguento)|955|974|Henrique II|duque|Henry II, Duke of Bavaria
+Marca Oriental (Burcardo)|970|974|Burcardo|margrave|Burkhard, Margrave of Austria
+Marca de Meissen (Wigberto)|965|974|Wigberto|margrave|Margravate of Meissen
+Condado de Luxemburgo (Sigefredo)|963|974|Sigefredo|conde|Siegfried of Luxembourg
+Obotritas (Nako)|955|965|Nako|príncipe|Obotrites
+Obotritas (Mstivoj)|966|974|Mstivoj|príncipe|Mstivoj
+Ducado da Boêmia|950|971|Boleslau I|duque|Boleslaus I, Duke of Bohemia
+Ducado da Boêmia|972|974|Boleslau II|duque|Boleslaus II, Duke of Bohemia
+Polônia (Mieszko I)|960|974|Mieszko I|duque|Mieszko I
+Principado da Hungria (Fajsz)|950|954|Fajsz|grão-príncipe|Fajsz
+Principado da Hungria (Taksony)|955|971|Taksony|grão-príncipe|Taksony of Hungary
+Principado da Hungria (Géza)|972|974|Géza|grão-príncipe|Géza, Grand Prince of the Hungarians
+Reino da Croácia (Miguel Krešimir II)|950|968|Miguel Krešimir II|rei|Michael Krešimir II
+Reino da Croácia (Estêvão Držislav)|969|974|Estêvão Držislav|rei|Stephen Držislav
+Principado da Sérvia (Časlav)|950|959|Časlav|príncipe|Časlav of Serbia
+Império Búlgaro (Pedro I)|950|968|Pedro I|czar|Peter I of Bulgaria
+Império Búlgaro (Bóris II)|969|970|Bóris II|czar|Boris II of Bulgaria
+Bulgária (Bóris II, sob Sviatoslav de Kiev)|969|970|Bóris II|czar|Boris II of Bulgaria
+República de Veneza|950|958|Pedro III Candiano|doge|Pietro III Candiano
+República de Veneza|959|974|Pedro IV Candiano|doge|Pietro IV Candiano
+Marca da Toscana (Huberto)|950|969|Huberto|marquês|March of Tuscany
+Marca da Toscana (Hugo)|970|974|Hugo|marquês|Hugh, Margrave of Tuscany
+Terras dos Canossa (Adalberto Atto)|962|974|Adalberto Atto|conde|Adalbert Atto of Canossa
+Cápua e Benevento (Landolfo II)|950|960|Landolfo II|príncipe|Landulf II of Benevento
+Cápua e Benevento (Pandolfo Cabeça de Ferro)|961|974|Pandolfo I|príncipe|Pandulf Ironhead
+Principado de Salerno (Gisolfo I)|950|974|Gisolfo I|príncipe|Gisulf I of Salerno
+Reino de Leão (Ramiro II)|950|950|Ramiro II|rei|Ramiro II of León
+Reino de Leão (Ordonho III)|951|955|Ordonho III|rei|Ordoño III of León
+Reino de Leão (Sancho I)|956|957|Sancho I|rei|Sancho I of León
+Reino de Leão (Ordonho IV)|958|959|Ordonho IV|rei|Ordoño IV of León
+Reino de Leão (Sancho I)|960|965|Sancho I|rei|Sancho I of León
+Reino de Leão (Ramiro III)|966|974|Ramiro III|rei|Ramiro III of León
+Condado de Castela (Fernán González)|961|969|Fernán González|conde|Fernán González of Castile
+Condado de Castela (García Fernández)|970|974|García Fernández|conde|García Fernández of Castile
+Reino de Pamplona (García Sánchez I)|950|969|García Sánchez I|rei|García Sánchez I of Pamplona
+Reino de Pamplona (Sancho Garcés II)|970|974|Sancho Garcés II|rei|Sancho II of Pamplona
+Condado de Barcelona|950|974|Borrell II|conde|Borrell II, Count of Barcelona
+Califado de Córdoba|950|960|Abderramão III|califa|Abd al-Rahman III
+Califado de Córdoba|961|974|Al-Hakam II|califa|Al-Hakam II
+Reino da Inglaterra (Eadred)|950|954|Eadred|rei|Eadred
+Reino da Inglaterra (Eadwig)|955|958|Eadwig|rei|Eadwig
+Mércia e Nortúmbria (Edgar)|957|958|Edgar|rei|Edgar, King of England
+Reino da Inglaterra (Edgar)|959|974|Edgar|rei|Edgar, King of England
+Reino de York (Olavo Cuaran)|950|951|Olavo Cuaran|rei|Olaf Cuaran
+Reino de York (Érico Machado Sangrento)|952|953|Érico|rei|Eric Bloodaxe
+Reino da Escócia|950|953|Malcolm I|rei|Malcolm I of Scotland
+Reino da Escócia|954|961|Indulf|rei|Indulf
+Reino da Escócia|962|966|Dub|rei|Dub, King of Scotland
+Reino da Escócia|967|970|Cuilén|rei|Cuilén
+Reino da Escócia|971|974|Kenneth II|rei|Kenneth II of Scotland
+Gwynedd e Powys (Iago e Ieuaf ab Idwal)|950|968|Iago e Ieuaf|reis|Iago ab Idwal
+Gwynedd e Powys (Iago ab Idwal Foel)|969|974|Iago ab Idwal|rei|Iago ab Idwal
+Reino da Dinamarca|950|957|Gorm, o Velho|rei|Gorm the Old
+Reino da Dinamarca|958|974|Haroldo Dente-Azul|rei|Harald Bluetooth
+Reino da Noruega (Haakon, o Bom)|950|960|Haakon I|rei|Haakon the Good
+Reino da Noruega (Haroldo Manto-Cinzento)|961|969|Haroldo II|rei|Harald Greycloak
+Noruega (Haakon Jarl)|970|974|Haakon Sigurdsson|jarl|Haakon Sigurdsson
+Império Bizantino|950|958|Constantino VII|imperador|Constantine VII
+Império Bizantino|959|962|Romano II|imperador|Romanos II
+Império Bizantino|963|968|Nicéforo II Focas|imperador|Nikephoros II Phokas
+Império Bizantino|969|974|João I Tzimisces|imperador|John I Tzimiskes
+Rus de Kiev (Olga, regente de Sviatoslav)|950|961|Olga|regente|Olga of Kiev
+Rus de Kiev (Sviatoslav I)|962|971|Sviatoslav I|príncipe|Sviatoslav I of Kiev
+Rus de Kiev (Yaropolk I)|972|974|Yaropolk I|grão-príncipe|Yaropolk I of Kiev
+Novgorod (Vladimir)|970|974|Vladimir|príncipe|Vladimir the Great
+Drevlianos (Oleg Sviatoslavich)|970|974|Oleg Sviatoslavich|príncipe|Oleg of Drelinia
+Principado de Polotsk (Rogvolod)|970|974|Rogvolod|príncipe|Rogvolod
+Reino da Abecásia (Jorge II)|950|956|Jorge II|rei|George II of Abkhazia
+Reino da Abecásia (Leão III)|957|966|Leão III|rei|Leon III of Abkhazia
+Reino da Abecásia (Demétrio III)|967|974|Demétrio III|rei|Demetrius III of Abkhazia
+Tao (Adarnase V)|950|960|Adarnase V|príncipe|Principality of Tao-Klarjeti
+Tao (David III)|966|974|David III|príncipe|David III of Tao
+Reino da Armênia (Ani)|950|952|Abas I|rei|Abas I of Armenia
+Reino da Armênia (Ani)|953|974|Ashot III|rei|Ashot III
+Reino de Kars (Mushegh)|962|974|Mushegh|rei|Kingdom of Kars
+Azerbaijão e Tarum (salaridas)|950|956|Marzuban|emir|Marzuban ibn Muhammad
+Alepo (Sayf al-Dawla)|950|966|Sayf al-Dawla|emir|Sayf al-Dawla
+Alepo (Sa'd al-Dawla)|967|967|Sa'd al-Dawla|emir|Sa'd al-Dawla of Aleppo
+Alepo (Carquia e Bakjur)|968|974|Carquia|emir|Qarghuyah
+Mosul (hamdânidas)|950|966|Nasir al-Dawla|emir|Nasir al-Dawla
+Mosul (hamdânidas)|967|974|Abu Taghlib|emir|Abu Taghlib
+Califado Fatímida|950|952|Al-Mansur|califa|Al-Mansur bi-Nasr Allah
+Califado Fatímida|953|974|Al-Mu'izz|califa|Al-Mu'izz li-Din Allah
+Síria (carmatas)|971|973|Al-Hasan al-A'sam|chefe militar|Al-Hasan al-A'sam
+Iraque (búyida Mu'izz al-Dawla)|950|966|Mu'izz al-Dawla|emir|Mu'izz al-Dawla
+Iraque (búyida Izz al-Dawla)|967|974|Izz al-Dawla|emir|Izz al-Dawla
+Emirado Búyida (Adud al-Dawla)|950|974|Adud al-Dawla|emir|Adud al-Dawla
+Ray e Isfahan (búyida Rukn al-Dawla)|950|974|Rukn al-Dawla|emir|Rukn al-Dawla
+Kerman (Banu Ilyas)|950|966|Muhammad ibn Ilyas|emir|Banu Ilyas
+Kerman (Banu Ilyas)|967|967|Ilyasa ibn Muhammad|emir|Banu Ilyas
+Império Samânida|950|953|Nuh I|emir|Nuh I
+Império Samânida|954|960|Abd al-Malik I|emir|Abd al-Malik I (Samanid emir)
+Império Samânida|961|974|Mansur I|emir|Mansur I
+Gázni (Alp-Tegin)|962|962|Alp-Tegin|governador|Alp-Tegin
+Gázni (Abu Ishaq Ibrahim)|963|965|Abu Ishaq Ibrahim|governador|Abu Ishaq Ibrahim of Ghazna
+Gázni (Bilgetegin)|966|974|Bilgetegin|governador|Bilgetegin
+Império Rashtrakuta|950|966|Krishna III|imperador|Krishna III
+Império Rashtrakuta|967|971|Khottiga|imperador|Khottiga
+Império Rashtrakuta|972|972|Karka II|imperador|Karka II
+Império Chalukya de Kalyani|973|974|Tailapa II|imperador|Tailapa II
+Malwa (Siyaka II, Paramara)|950|971|Siyaka II|rei|Siyaka
+Reino Paramara de Malwa|972|974|Munja|rei|Vakpati Munja
+Império Chola|950|955|Gandaraditya|rei|Gandaraditya
+Império Chola|957|972|Parantaka II|rei|Parantaka II
+Império Chola|973|974|Uttama Chola|rei|Uttama Chola
+Vengi (Amma II)|950|969|Amma II|rei|Eastern Chalukyas
+Vengi (Danarnava)|970|972|Danarnava|rei|Eastern Chalukyas
+Vengi (Jata Choda Bhima)|973|974|Jata Choda Bhima|rei|Eastern Chalukyas
+Reino Xahi hindu (Punjab)|950|963|Bhimadeva|rei|Hindu Shahis
+Reino Xahi hindu (Punjab)|964|974|Jayapala|rei|Jayapala
+Reino de Anuradhapura|956|971|Mahinda IV|rei|Mahinda IV
+Reino de Anuradhapura|972|974|Sena V|rei|Sena V
+Império Khmer|950|967|Rajendravarman II|rei|Rajendravarman II
+Império Khmer|968|974|Jayavarman V|rei|Jayavarman V
+Vietnã (dinastia Ngô)|950|964|Ngô Xương Văn|rei|Ngô Xương Văn
+Đại Cồ Việt (dinastia Đinh)|968|974|Đinh Bộ Lĩnh|imperador|Đinh Bộ Lĩnh
+Han Posterior (Cinco Dinastias)|950|950|Yin|imperador|Emperor Yin of Later Han
+Zhou Posterior|951|953|Guo Wei|imperador|Guo Wei
+Zhou Posterior|954|958|Chai Rong|imperador|Chai Rong
+Zhou Posterior|959|959|Guo Zongxun|imperador|Guo Zongxun
+Dinastia Song (norte)|960|974|Taizu|imperador|Emperor Taizu of Song
+Tang do Sul|950|960|Li Jing|imperador|Li Jing (Southern Tang)
+Tang do Sul|961|974|Li Yu|rei|Li Yu (Southern Tang)
+Reino de Wuyue|950|974|Qian Chu|rei|Qian Chu
+Qingyuan (Liu Congxiao)|950|961|Liu Congxiao|governador militar|Liu Congxiao
+Qingyuan (Chen Hongjin)|963|974|Chen Hongjin|governador militar|Chen Hongjin
+Shu Posterior|950|964|Meng Chang|imperador|Meng Chang
+Reino de Chu (Ma)|950|950|Ma Xi'e|rei|Ma Xi'e
+Han do Sul|950|957|Liu Sheng|imperador|Liu Sheng
+Han do Sul|958|970|Liu Chang|imperador|Liu Chang (Southern Han)
+Han do Norte|951|953|Liu Chong|imperador|Northern Han
+Han do Norte|968|974|Liu Jiyuan|imperador|Liu Jiyuan
+Dinastia Liao (quitanos)|950|950|Shizong|imperador|Emperor Shizong of Liao
+Dinastia Liao (quitanos)|951|968|Muzong|imperador|Emperor Muzong of Liao
+Dinastia Liao (quitanos)|969|974|Jingzong|imperador|Emperor Jingzong of Liao
+Reino Zirida (Cairuão)|972|974|Buluggin ibn Ziri|emir|Buluggin ibn Ziri
+Tlemcen e Mascara (Banu Ifran)|950|957|Ya'la ibn Muhammad|emir|Banu Ifran

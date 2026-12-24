@@ -12,7 +12,7 @@ def tr(s,f):
     keep=[]
     def k(m): keep.append(m[0]); return f'\x02{len(keep)-1}\x03'
     s=re.sub(r"for p in \('b31'.*?\)",lambda m:k([m[0][:-1]+f",'b{a}')"] if f"'b{a}'" not in m[0] else [m[0]]),s)
-    s=re.sub(r"for a in \('/home/user/b38.*?\)",lambda m:k([re.sub(r",B33\+'religiao\d+\.txt','religiao\d+\.txt'\)",f",'/home/user/b{p}/religiao{p}.txt',B33+'religiao{a}.txt','religiao{b}.txt')",m[0])]),s)
+    s=re.sub(r"for a in \('/home/user/relig\.txt'.*?\)",lambda m:k([re.sub(r",B33\+'religiao\d+\.txt','religiao\d+\.txt'\)",f",'/home/user/b{p}/religiao{p}.txt',B33+'religiao{a}.txt','religiao{b}.txt')",m[0])]),s)
     s=re.sub(r'(?<!\d)(%s)(?!\d)'%'|'.join(M),lambda m:M[m[1]],s)
     s=re.sub(r'(?<=[A-Za-z_])(%s|%s)(?!\d)'%(p,a),lambda m:{p:a,a:b}[m[1]],s)
     return re.sub('\x02(\\d+)\x03',lambda m:keep[int(m[1])],s)

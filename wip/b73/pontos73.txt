@@ -371,10 +371,10 @@ anat|TR|mw_|983-992|Erciş@39.03,43.36;Ağrı@39.72,43.05
 anat|TR|tao_|993-999|Erciş@39.03,43.36;Ağrı@39.72,43.05
 anat|TR|tao_|979-999|Erzurum@39.9,41.27;İspir@40.48,41.0;Horasan@40.04,42.17
 anat|TR|vp_|975-999|Başkale@38.05,44.02;Van@38.5,43.38
-anat|TR|al_|975-989|Urfa@37.16,38.8
+anat|TR|hm_|975-977|Urfa@37.16,38.8;Hasankeyf@37.71,41.41;Viranşehir@37.23,39.76;Mardin@37.31,40.74;Diyarbakır@37.91,40.24;Siirt@37.93,41.94;Cizre@37.33,42.19;Şırnak@37.52,42.46
+anat|TR|al_|978-989|Urfa@37.16,38.8
 anat|TR|nu_|990-999|Urfa@37.16,38.8
 anat|TR|arm_|975-999|Iğdır@39.92,44.04;Ani@40.51,43.57;Digor@40.38,43.41
-anat|TR|hm_|975-977|Hasankeyf@37.71,41.41;Viranşehir@37.23,39.76;Mardin@37.31,40.74;Diyarbakır@37.91,40.24;Siirt@37.93,41.94;Cizre@37.33,42.19;Şırnak@37.52,42.46
 anat|TR|by_|978-982|Hasankeyf@37.71,41.41;Viranşehir@37.23,39.76;Mardin@37.31,40.74;Diyarbakır@37.91,40.24;Siirt@37.93,41.94;Cizre@37.33,42.19;Şırnak@37.52,42.46
 anat|TR|mw_|983-999|Hasankeyf@37.71,41.41;Viranşehir@37.23,39.76;Mardin@37.31,40.74;Diyarbakır@37.91,40.24;Siirt@37.93,41.94;Cizre@37.33,42.19;Şırnak@37.52,42.46;Bitlis@38.4,42.11
 anat|TR|ka_|975-999|Kars@40.6,43.1

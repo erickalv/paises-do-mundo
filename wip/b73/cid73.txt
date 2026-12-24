@@ -61,7 +61,7 @@ Trípoli 13.19 32.88|976 Califado Fat;977 Reino Zir
 Cairo 31.24 30.04|975 Califado Fat;999 Califado Fat
 Damasco 36.3 33.51|977 Damasco (Alp;978 Califado Fat
 Alepo 37.16 36.2|976 Alepo (Car;977 Alepo (ham
-Edessa 38.79 37.16|989 Alepo (ham
+Edessa 38.79 37.16|977 Mosul (ham;978 Alepo (ham;989 Alepo (ham
 Mossul 43.13 36.34|977 Mosul (ham;978 Emirado Búyida (Adu;989 Mosul (ham
 Amida 40.23 37.91|977 Mosul (ham;978 Emirado Búyida (Adu
 Bagdá 44.4 33.33|976 Iraque (búyida Izz;977 Emirado Búyida (Adu;983 Iraque (búyida Sam;987 Emirado Búyida (Sha;989 Iraque e Cuz;998 Emirado Búyida (Bah

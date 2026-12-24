@@ -6,7 +6,7 @@ Condado de Anjou (Godofredo I)|Condado|de Godofredo Manto Gris, morto em julho d
 Ducado da Normandia (Ricardo I)|Ducado|de Ricardo Sem Medo, morto em novembro de 996|blank|Richard I of Normandy
 Ducado da Bretanha (Hoël I)|Ducado|de Hoël, conde de Nantes, assassinado em 981|blank|Hoël I, Duke of Brittany
 Ducado da Bretanha (Guerech)|Ducado|de Guerech, conde de Nantes e bispo, em guerra com Rennes; morto em 988|blank|Guerech, Duke of Brittany
-Ducado da Bretanha (Alano)|Ducado|de Alano, filho de Guerech, morto em 990|blank|Alan, Duke of Brittany
+Ducado da Bretanha (Alano)|Ducado|de Alano, filho de Guerech, morto em 990|blank|Duchy of Brittany
 Ducado da Bretanha (Conan I)|Ducado|de Conan I, conde de Rennes, morto em Conquereuil em junho de 992|blank|Conan I of Rennes
 Condado da Provença (Guilherme I)|Condado|de Guilherme, o Libertador, que expulsou os muçulmanos de Fraxineto (973)|blank|William I of Provence
 Franco-Condado (Alberico II de Mâcon)|Condado|de Alberico II, conde de Mâcon, no reino da Borgonha|blank|County of Burgundy
@@ -94,7 +94,7 @@ Haouz (tribos masmudas)|Tribos|berberes da planície de Marraquexe e do Alto Atl
 Tadla (tribos locais)|Tribos|berberes do Médio Atlas|blank|Tadla
 Sanaa (iufíridas)|Emirado|do planalto do Iêmen, em declínio até 997|blank|Yufirids
 Tang do Sul|Reino|chinês de Nanquim, rendido aos Song em 1º de janeiro de 976 depois de um ano de cerco|blank|Southern Tang
-Qingyuan (Chen Hongjin)|Governo militar|de Quanzhou e Zhangzhou, entregue aos Song em 978|blank|Qingyuan Circuit
+Qingyuan (Chen Hongjin)|Governo militar|de Quanzhou e Zhangzhou, entregue aos Song em 978|blank|Chen Hongjin
 Reino de Wuyue|Reino|chinês de Hangzhou, entregue aos Song em 978|blank|Wuyue
 Han do Norte|Reino|chinês de Taiyuan, protegido pelos Liao, conquistado pelos Song em 979|blank|Northern Han
 Tangutes de Dingnan (clã Li)|Governo militar|tangute, vassalo dos Song, entregue por Li Jipeng em 982|blank|Western Xia

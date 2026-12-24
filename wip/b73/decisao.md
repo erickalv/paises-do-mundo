@@ -18,7 +18,7 @@
 ## Bizâncio, Cáucaso e Oriente Próximo
 - **Revoltas na Anatólia:** Bardas Esclero no leste em 976, em quase toda a Ásia Menor em 977 e 978; Bardas Focas em 987 e 988. As linhas são aproximadas.
 - **Tao:** Erzurum e vizinhança de David III de 979 a 999; Manzikert desde 993.
-- **Mossul:** hamdânidas até 977 e em 989, búyidas de 978 a 988, ucaílidas desde 990. **Diyar Bakr:** búyidas de 978 a 982, maruânidas desde 983. **Edessa:** Alepo até 989, numairidas desde 990.
+- **Mossul:** hamdânidas até 977 e em 989, búyidas de 978 a 988, ucaílidas desde 990. **Diyar Bakr:** búyidas de 978 a 982, maruânidas desde 983. **Edessa:** Mossul até 977, Alepo até 989, numairidas desde 990.
 - **Damasco** de Alptakin de 975 a 977. **Azerbaijão** dos salaridas até 980 e dos rauádidas desde 981.
 - **Búyidas:** um ramo por região e por ano. Adud al-Dawla tem o Iraque desde 977. Depois dele: Samsam e Sharaf al-Dawla, e então Baha al-Dawla no Iraque com Samsam em Fars até 997. **Cuzistão** de Taj al-Dawla de 983 a 985. **Gorgan** búyida de 981 a 997.
 

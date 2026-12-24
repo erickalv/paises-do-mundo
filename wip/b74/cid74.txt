@@ -1,0 +1,108 @@
+Paris 2.35 48.86|950 Frância Oc;974 Frância Oc
+Rouen 1.1 49.44|950 Ducado da Normandia;974 Ducado da Normandia
+Angers -.55 47.47|959 Condado de Anjou (Fulco II);960 Condado de Anjou (God
+Poitiers .34 46.58|958 Condado de Poi;959 Ducado da Aquitânia (Guilherme III);963 Ducado da Aquitânia (Guilherme IV)
+Bordeaux -.58 44.84|954 Ducado da Gasconha;955 Ducado da Gasconha (Sancho V);961 Ducado da Gasconha (Gui
+Bruges 3.22 51.21|964 Condado de Flandres (Arnulfo I);965 Condado de Flandres (Arnulfo II)
+Arras 2.78 50.29|964 Condado de Fla;965 Frância Oc
+Rennes -1.68 48.11|951 Ducado da Bretanha (Ala;952 Ducado da Bretanha (Dro;958 Ducado da Bretanha (Hoë
+Dijon 5.04 47.32|951 Ducado da Borgonha (Hug;952 Ducado da Borgonha (Gil;956 Ducado da Borgonha (Oto;965 Ducado da Borgonha (Hen
+Besançon 6.02 47.24|964 Franco-Condado (Let;965 Franco-Condado (Alb
+Aix 5.45 43.53|966 Condado da Provença (Bos;967 Condado da Provença (Gui
+Lausanne 6.63 46.52|950 Reino da Borgonha (Con;974 Reino da Borgonha (Con
+Londres -.12 51.53|954 Reino da Inglaterra (Eadr;955 Reino da Inglaterra (Eadw;959 Reino da Inglaterra (Edg
+Winchester -1.31 51.06|957 Reino da Inglaterra (Eadw;958 Reino da Inglaterra (Eadw;959 Reino da Inglaterra (Edg
+Tamworth -1.69 52.63|956 Reino da Inglaterra (Eadw;957 Mércia e Nor;958 Mércia e Nor;959 Reino da Inglaterra (Edg
+York -1.08 53.96|951 Reino de York (Ola;952 Reino de York (Éri;953 Reino de York (Éri;954 Reino da Inglaterra (Eadr
+Edimburgo -3.19 55.95|954 Reino da Inglaterra;959 Reino da Inglaterra;960 Reino da Esc
+Glasgow -4.25 55.86|950 Reino de Str;974 Reino de Str
+Caernarfon -4.27 53.14|968 Gwynedd e Powys (Iago e;969 Gwynedd e Powys (Iago ab
+Carmarthen -4.31 51.86|950 Deheubarth (Owa;974 Deheubarth (Owa
+Frankfurt 8.68 50.11|961 Reino da Germ;962 Sacro Imp
+Munique 11.58 48.14|954 Ducado da Baviera (Henrique I);955 Ducado da Baviera (Henrique II
+Melk 15.33 48.23|954 Principado da Hun;955 Marca Oriental (Duc;970 Marca Oriental (Bur
+Meissen 13.47 51.16|961 Reino da Germ;962 Sacro Imp;965 Marca de Meissen (Wig
+Schwerin 11.42 53.63|954 Obotritas (Nako e;955 Obotritas (Nako);966 Obotritas (Mst
+Praga 14.42 50.08|950 Ducado da Boê;974 Ducado da Boê
+Brno 16.61 49.2|954 Principado da Hun;955 Ducado da Boê
+Cracóvia 19.94 50.06|954 Vistulanos;955 Ducado da Boê
+Wrocław 17.03 51.11|954 Silésia;955 Ducado da Boê
+Gniezno 17.6 52.53|959 Polanos;960 Polônia (Mie
+Przemyśl 22.77 49.78|950 Lendianos;974 Lendianos
+Kiev 30.52 50.45|961 Rus de Kiev (Olg;962 Rus de Kiev (Svi;972 Rus de Kiev (Yar
+Novgorod 31.27 58.52|969 Rus de Kiev (Svi;970 Novgorod (Vla
+Ovruch 28.8 51.32|969 Rus de Kiev (Svi;970 Drevlianos
+Polotsk 28.78 55.49|969 Rus de Kiev (Svi;970 Principado de Polotsk (Rog
+Itil 47.9 46.3|950 Canato Cáz;967 Canato Cáz
+Esztergom 18.74 47.79|954 Principado da Hungria (Faj;955 Principado da Hungria (Tak;972 Principado da Hungria (Géz
+Biograd 15.45 43.94|968 Reino da Croácia (Mig;969 Reino da Croácia (Est
+Novi_Pazar 20.51 43.14|959 Principado da Sér;960 Ráscia;971 Império Biz
+Sarajevo 18.41 43.86|959 Principado da Sér;960 Bósnia
+Sófia 23.32 42.7|968 Império Búlgaro (Ped;969 Império Búlgaro (Bór;971 Bulgária oc
+Preslav 26.8 43.16|968 Império Búlgaro (Ped;969 Bulgária (Bór;971 Império Biz
+Plovdiv 24.75 42.15|968 Império Búlgaro;970 Bulgária (Bór;971 Império Biz
+Constantinopla 28.97 41.01|950 Império Biz;974 Império Biz
+Heraclião 25.13 35.33|960 Emirado de Cre;961 Império Biz
+Nicósia 33.37 35.17|964 Chipre;965 Império Biz
+Veneza 12.34 45.44|950 República de Ven;974 República de Ven
+Pavia 9.16 45.19|950 Reino da Itália (Ber;951 Reino da Itália (Oto;952 Reino da Itália (Ber;961 Reino da Itália (Oto;962 Sacro Imp
+Verona 10.99 45.44|951 Reino da Itália;952 Ducado da Baviera
+Florença 11.25 43.77|969 Marca da Toscana (Hub;970 Marca da Toscana (Hugo
+Canossa 10.42 44.58|961 Reino da Itália;962 Terras dos Can
+Cápua 14.21 41.11|960 Cápua e Benevento (Lan;961 Cápua e Benevento (Pan
+Salerno 14.77 40.68|950 Principado de Salerno (Gis;974 Principado de Salerno (Gis
+Leão -5.57 42.6|950 Reino de Leão (Rami;951 Reino de Leão (Ordonho III);956 Reino de Leão (San;958 Reino de Leão (Ordonho IV);960 Reino de Leão (San;966 Reino de Leão (Rami
+Burgos -3.7 42.34|960 Reino de Leão;961 Condado de Castela (Fer;970 Condado de Castela (Gar
+Pamplona -1.65 42.82|969 Reino de Pamplona (Gar;970 Reino de Pamplona (San
+Córdoba -4.78 37.88|950 Califado de Cór;974 Califado de Cór
+Fez -5.0 34.03|958 Fez;959 Califado Fat;974 Califado de Cór
+Chefchaouen -5.27 35.17|973 Rif;974 Califado de Cór
+Tlemcen -1.32 34.88|957 Tlemcen;958 Califado Fat;972 Reino Zir
+Kairouan 10.1 35.68|971 Califado Fat;972 Reino Zir
+Trípoli 13.19 32.88|950 Califado Fat;974 Califado Fat
+Cairo 31.24 30.04|968 Egito;969 Califado Fat
+Damasco 36.3 33.51|969 Egito;970 Califado Fat;971 Síria (car;973 Síria (car;974 Califado Fat
+Jerusalém 35.21 31.77|969 Egito;970 Califado Fat;971 Síria (car;974 Califado Fat
+Alepo 37.16 36.2|966 Alepo (Sayf;967 Alepo (Sa'd;968 Alepo (Car
+Antioquia 36.16 36.2|966 Alepo;968 Alepo;969 Império Biz
+Tarso 34.89 36.92|964 Tarso;965 Império Biz
+Adana 35.32 37.0|963 Tarso;964 Império Biz
+Edessa 38.79 37.16|970 Alepo;971 Mosul
+Diyarbakır 40.23 37.91|970 Alepo;971 Mosul
+Muş 41.49 38.73|966 Principado de Tar;967 Império Biz
+Kars 43.1 40.6|961 Reino da Arm;962 Reino de Kars
+Mossul 43.13 36.34|950 Mosul;974 Mosul
+Bagdá 44.4 33.33|966 Iraque (búyida Mu;967 Iraque (búyida Izz
+Shiraz 52.54 29.6|950 Emirado Búy;974 Emirado Búy
+Kerman 57.08 30.28|967 Kerman (Banu;968 Emirado Búy
+Ray 51.44 35.6|950 Ray e Isf;974 Ray e Isf
+Ganja 46.36 40.68|970 Azerbaijão;971 Ganja
+Ani 43.57 40.51|950 Reino da Arm;974 Reino da Arm
+Kutaisi 42.7 42.25|956 Reino da Abecásia (Jor;957 Reino da Abecásia (Leã;967 Reino da Abecásia (Dem
+Bukhara 64.42 39.77|950 Império Sam;974 Império Sam
+Urgench 59.15 42.33|950 Corásmia;974 Corásmia
+Gázni 68.42 33.55|961 Gázni e Cab;962 Gázni (Alp;963 Gázni (Abu;966 Gázni (Bil
+Multan 71.47 30.2|958 Emirado de Multan (Ban;959 Emirado de Multan (ism
+Lahore 74.34 31.55|950 Reino Xah;974 Reino Xah
+Gulbarga 76.83 17.33|972 Império Ras;973 Império Cha
+Kanchipuram 79.7 12.83|965 Império Ras;966 Império Cho
+Ujjain 75.78 23.18|971 Malwa;972 Reino Par
+Thanjavur 79.14 10.79|950 Império Cho;974 Império Cho
+Anuradhapura 80.4 8.35|950 Reino de Anu;974 Reino de Anu
+Kaifeng 114.35 34.8|950 Han Post;951 Zhou Post;960 Dinastia Song
+Yangzhou 119.42 32.39|957 Tang do Sul;958 Zhou Post
+Nanquim 118.8 32.06|950 Tang do Sul;974 Tang do Sul
+Changsha 112.94 28.23|950 Reino de Chu;951 Tang do Sul;952 Hunan;963 Dinastia Song
+Jingzhou 112.24 30.33|962 Jingnan;963 Dinastia Song
+Chengdu 104.06 30.66|964 Shu Post;965 Dinastia Song
+Tianshui 105.72 34.58|954 Shu Post;955 Zhou Post
+Cantão 113.26 23.13|970 Han do Sul;971 Dinastia Song
+Guilin 110.29 25.27|950 Reino de Chu;951 Han do Sul;971 Dinastia Song
+Hangzhou 120.17 30.27|950 Reino de Wuy;974 Reino de Wuy
+Quanzhou 118.59 24.91|962 Qingyuan (Liu;963 Qingyuan (Che
+Taiyuan 112.55 37.87|950 Han Post;951 Han do Nor
+Hejian 116.09 38.44|958 Dinastia Liao;959 Zhou Post
+Pequim 116.4 39.9|950 Dinastia Liao;974 Dinastia Liao
+Hanói 105.85 21.03|964 Vietnã (din;965 Vietnã (doz;968 Đại Cồ Việt
+Angkor 103.87 13.41|950 Império Khm;974 Império Khm
+Trondheim 10.4 63.43|960 Reino da Noruega (Haa;961 Reino da Noruega (Har;970 Noruega (Haa

@@ -69,7 +69,7 @@ muda('anat',"""975-976 bz, 977-978 bs_, 979-999 tao_: Erzurum;Horasan;İspir
 975-982 em_, 983-992 mw_, 993-999 tao_: Erciş;Ağrı
 975-982 em_, 983-999 mw_: Bitlis
 975-977 hm_, 978-982 by_, 983-999 mw_: Hasankeyf;Viranşehir;Mardin;Diyarbakır;Siirt;Cizre;Şırnak
-975-989 al_, 990-999 nu_: Urfa
+975-977 hm_, 978-989 al_, 990-999 nu_: Urfa
 975 bz, 976-978 bs_, 979-986 bz, 987-988 bp_, 989-999 bz: Malatya;Harput;Darende;Elbistan;Afşin;Göksun;Kayseri;Tunceli;Bingöl;Divriği;Kemah
 975-999 bz: Üsküdar;Gebze;Şile""")
 tudo('anat','bz','975-976 bz, 977-978 bs_, 979-986 bz, 987-988 bp_, 989-999 bz')
