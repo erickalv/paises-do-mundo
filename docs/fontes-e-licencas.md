@@ -148,6 +148,18 @@ Registro vivo. Regra: **nenhum traçado entra no app sem a fonte e a licença an
 | GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1200–1224 | CC BY 4.0 | ok (23/dez); só as usadas, em `tools/formato2/bloco1200/gaz/` |
 | Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes64.py` e `africa64.py`), bloco 1200–1224 | CC BY 4.0 | ok (23/dez) |
 | Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1200–1224 | fatos; textos não copiados | ok (23/dez) |
+| OpenHistoricalMap, 138 relações | Fronteiras do bloco 1175–1199 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (23/dez); lista em `docs/bloco1175/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1175–1199 | CC BY 4.0 | ok (23/dez); só as usadas, em `tools/formato2/bloco1175/gaz/` |
+| Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes65.py` e `africa65.py`), bloco 1175–1199 | CC BY 4.0 | ok (23/dez) |
+| Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1175–1199 | fatos; textos não copiados | ok (23/dez) |
+| OpenHistoricalMap, 138 relações | Fronteiras do bloco 1150–1174 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (23/dez); lista em `docs/bloco1150/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1150–1174 | CC BY 4.0 | ok (23/dez); só as usadas, em `tools/formato2/bloco1150/gaz/` |
+| Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes66.py` e `africa66.py`), bloco 1150–1174 | CC BY 4.0 | ok (23/dez) |
+| Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1150–1174 | fatos; textos não copiados | ok (23/dez) |
+| OpenHistoricalMap, 138 relações | Fronteiras do bloco 1125–1149 onde a linha da época não é a de hoje | CC0 (nenhuma tem outra `license=*`) | ok (23/dez); lista em `docs/bloco1125/ohm-usadas.json` |
+| GeoNames (cities1000) | Coordenadas das cidades dos reinos e das zonas de guerra, bloco 1125–1149 | CC BY 4.0 | ok (23/dez); só as usadas, em `tools/formato2/bloco1125/gaz/` |
+| Cliopatria | Reinos sem fronteira no OpenHistoricalMap (os nomes estão nas chamadas `cl(...)` de `nomes67.py` e `africa67.py`), bloco 1125–1149 | CC BY 4.0 | ok (23/dez) |
+| Wikipedia (artigos) | Cidades de cada reino, datas, líderes e situação dos territórios, bloco 1125–1149 | fatos; textos não copiados | ok (23/dez) |
 | Cliopatria | Três Distritos (China, 1946–1948) | CC BY 4.0 | ok (22/dez) |
 | Wikipedia / Wikidata | Datas, nomes, governo, religião, líderes | CC BY-SA / CC0 | ok, créditos |
 | REIGN | Líderes modernos | **sem licença nos dados** (o MIT do repo é do template do site; sem atualização desde ago/2021) | uso arriscado: só conferência; fatos confirmados em Wikipedia/Wikidata; pedir permissão ao OEF |

@@ -1,0 +1,968 @@
+[
+[
+2693549,
+"Novgorod Republic",
+1136,
+1199,
+""
+],
+[
+2739940,
+"Kingdom of Aragon",
+1100,
+1109,
+""
+],
+[
+2739941,
+"Kingdom of Aragon",
+1110,
+1163,
+""
+],
+[
+2739942,
+"Crown of Aragon",
+1164,
+1199,
+""
+],
+[
+2740059,
+"Kingdom of Pamplona",
+1194,
+1199,
+""
+],
+[
+2740060,
+"Kingdom of Pamplona",
+1150,
+1192,
+""
+],
+[
+2740061,
+"Kingdom of Pamplona",
+1136,
+1148,
+""
+],
+[
+2740062,
+"Kingdom of Pamplona",
+1109,
+1134,
+""
+],
+[
+2740063,
+"Kingdom of Pamplona",
+1100,
+1107,
+""
+],
+[
+2740168,
+"Kingdom of Castile",
+1194,
+1199,
+""
+],
+[
+2740169,
+"Kingdom of León",
+1150,
+1155,
+""
+],
+[
+2740170,
+"Kingdom of León",
+1139,
+1148,
+""
+],
+[
+2740171,
+"Kingdom of Portugal",
+1150,
+1198,
+""
+],
+[
+2740172,
+"Kingdom of Portugal",
+1139,
+1148,
+""
+],
+[
+2740173,
+"Kingdom of León",
+1136,
+1137,
+""
+],
+[
+2740174,
+"Kingdom of León",
+1109,
+1134,
+""
+],
+[
+2740175,
+"Kingdom of León",
+1100,
+1107,
+""
+],
+[
+2740182,
+"Kingdom of León",
+1157,
+1199,
+""
+],
+[
+2740184,
+"Kingdom of Castile",
+1157,
+1192,
+""
+],
+[
+2744852,
+"Lupaca",
+1150,
+1199,
+""
+],
+[
+2744853,
+"Cuzco",
+1197,
+1199,
+""
+],
+[
+2744877,
+"Chimu",
+1100,
+1199,
+""
+],
+[
+2747525,
+"Đại Việt",
+1100,
+1158,
+""
+],
+[
+2747565,
+"Đại Việt",
+1159,
+1199,
+""
+],
+[
+2750623,
+"Holy Roman Empire",
+1100,
+1166,
+""
+],
+[
+2750706,
+"Judicate of Gallura",
+1100,
+1199,
+""
+],
+[
+2750707,
+"Judicate of Cagliari",
+1100,
+1199,
+""
+],
+[
+2750708,
+"Judicate of Logudoro",
+1100,
+1199,
+""
+],
+[
+2750709,
+"Judicate of Arborea",
+1100,
+1199,
+""
+],
+[
+2750742,
+"Kingdom of Sicily",
+1156,
+1184,
+""
+],
+[
+2750991,
+"Lordship of Venice",
+1100,
+1199,
+""
+],
+[
+2789644,
+"Mongol Empire",
+1162,
+1199,
+"CC0-1.0"
+],
+[
+2790240,
+"Qara Khitai",
+1124,
+1199,
+""
+],
+[
+2790256,
+"Khwarazmian Empire",
+1190,
+1199,
+""
+],
+[
+2800203,
+"Kingdom of Gwynedd",
+1165,
+1199,
+""
+],
+[
+2800988,
+"Kingdom of Cyprus",
+1192,
+1199,
+""
+],
+[
+2802024,
+"Kingdom of England",
+1100,
+1199,
+""
+],
+[
+2803537,
+"Deheubarth",
+1100,
+1196,
+""
+],
+[
+2805421,
+"Papal States",
+1100,
+1199,
+""
+],
+[
+2805938,
+"Kingdom of Powys",
+1100,
+1159,
+""
+],
+[
+2806329,
+"Kingdom of Sicily",
+1130,
+1155,
+""
+],
+[
+2806633,
+"County of Sicily",
+1100,
+1129,
+""
+],
+[
+2807605,
+"Dzuluinicob",
+1100,
+1199,
+""
+],
+[
+2809431,
+"Kanem–Bornu Empire",
+1100,
+1199,
+""
+],
+[
+2822617,
+"Ghana Empire",
+1100,
+1199,
+""
+],
+[
+2827010,
+"Archbishopric of Riga",
+1186,
+1199,
+""
+],
+[
+2830282,
+"Phayao Kingdom",
+1100,
+1199,
+""
+],
+[
+2835456,
+"Principality of Antioch",
+1100,
+1199,
+""
+],
+[
+2835499,
+"County of Edessa",
+1100,
+1143,
+""
+],
+[
+2836111,
+"Kingdom of Croatia",
+1100,
+1101,
+""
+],
+[
+2836112,
+"Kingdom of Hungary",
+1100,
+1101,
+""
+],
+[
+2836150,
+"Grand Principality of Serbia",
+1100,
+1199,
+""
+],
+[
+2836151,
+"Kingdom of Hungary",
+1102,
+1199,
+""
+],
+[
+2839731,
+"County of Tripoli",
+1102,
+1108,
+""
+],
+[
+2839732,
+"County of Tripoli",
+1109,
+1199,
+""
+],
+[
+2839736,
+"Kingdom of Jerusalem",
+1100,
+1186,
+""
+],
+[
+2839737,
+"Second Kingdom of Jerusalem",
+1191,
+1199,
+""
+],
+[
+2840556,
+"Chactemal",
+1100,
+1199,
+""
+],
+[
+2840557,
+"Luub Mayapan",
+1100,
+1149,
+""
+],
+[
+2840572,
+"Manche Chʼol",
+1100,
+1199,
+""
+],
+[
+2841357,
+"Itza Kingdom",
+1194,
+1199,
+""
+],
+[
+2841481,
+"Luub Mayapan",
+1150,
+1199,
+""
+],
+[
+2841482,
+"Tavasco",
+1150,
+1199,
+""
+],
+[
+2847408,
+"Tiahuanaco",
+1100,
+1199,
+""
+],
+[
+2847599,
+"Sind Sultanate",
+1100,
+1199,
+""
+],
+[
+2847880,
+"Gondwana Kingdom",
+1100,
+1199,
+""
+],
+[
+2847898,
+"Rajputana",
+1128,
+1199,
+""
+],
+[
+2849154,
+"Eastern Roman Empire",
+1185,
+1199,
+""
+],
+[
+2849185,
+"Eastern Roman Empire",
+1100,
+1184,
+""
+],
+[
+2851593,
+"Novgorod Republic",
+1136,
+1199,
+""
+],
+[
+2851756,
+"Sodor",
+1100,
+1199,
+""
+],
+[
+2851758,
+"Kingdom of Norway",
+1170,
+1199,
+""
+],
+[
+2851759,
+"Kingdom of Dublin",
+1100,
+1169,
+""
+],
+[
+2851762,
+"Icelandic Commonwealth",
+1100,
+1199,
+""
+],
+[
+2851867,
+"Kingdom of Sweden",
+1100,
+1199,
+""
+],
+[
+2856554,
+"Tetzcoco",
+1180,
+1199,
+""
+],
+[
+2860257,
+"Zirid Emirate",
+1100,
+1147,
+""
+],
+[
+2860259,
+"Fatimid Caliphate",
+1100,
+1170,
+""
+],
+[
+2860325,
+"Abbasid Caliphate",
+1100,
+1199,
+""
+],
+[
+2861414,
+"Goryeo",
+1100,
+1199,
+""
+],
+[
+2865630,
+"Seljuk Empire",
+1100,
+1193,
+""
+],
+[
+2869805,
+"Kingdom of Galloway",
+1100,
+1199,
+""
+],
+[
+2869821,
+"Kingdom of Norway",
+1100,
+1169,
+""
+],
+[
+2869823,
+"Kingdom of Scotland",
+1100,
+1199,
+""
+],
+[
+2870656,
+"Eastern Settlement",
+1100,
+1199,
+""
+],
+[
+2870657,
+"Western Settlement",
+1100,
+1199,
+""
+],
+[
+2874011,
+"Kingdom of Gwynedd",
+1100,
+1164,
+""
+],
+[
+2874736,
+"Sultanate of the Maldive Islands",
+1153,
+1199,
+""
+],
+[
+2875840,
+"Kingdom of Leinster",
+1100,
+1199,
+""
+],
+[
+2875845,
+"Lordship of Meath",
+1172,
+1199,
+""
+],
+[
+2875846,
+"Kingdom of Meath",
+1100,
+1171,
+""
+],
+[
+2888433,
+"Duchy of Naples",
+1100,
+1138,
+""
+],
+[
+2888517,
+"Duchy of Amalfi",
+1100,
+1130,
+""
+],
+[
+2888701,
+"Duchy of Gaeta",
+1100,
+1139,
+""
+],
+[
+2890625,
+"Principality of Murom-Ryazan",
+1129,
+1199,
+""
+],
+[
+2892299,
+"Holy Roman Empire",
+1167,
+1199,
+""
+],
+[
+2923333,
+"Kingdom of Sicily",
+1185,
+1199,
+""
+],
+[
+2923683,
+"Kangleipak",
+1110,
+1199,
+""
+],
+[
+2923778,
+"Kahlur State",
+1100,
+1199,
+""
+],
+[
+2941261,
+"Kingdom of Thomond",
+1118,
+1199,
+""
+],
+[
+2941295,
+"Kingdom of Desmond",
+1118,
+1199,
+""
+],
+[
+2960090,
+"Kingdom of Makuria",
+1100,
+1199,
+""
+],
+[
+2962687,
+"Kingdom of Ormus",
+1100,
+1199,
+""
+],
+[
+2683539,
+"Margraviate of Baden",
+1771,
+1797,
+""
+],
+[
+2748497,
+"Kingdom of Prussia",
+1772,
+1791,
+""
+],
+[
+2748498,
+"Kingdom of Prussia",
+1744,
+1772,
+""
+],
+[
+2748501,
+"Duchy of Luxembourg",
+1769,
+1797,
+""
+],
+[
+2748538,
+"County of Schleiden",
+1602,
+1797,
+""
+],
+[
+2806988,
+"Hesse-Kassel",
+1736,
+1797,
+"CC0"
+],
+[
+2809683,
+"Principality of Anhalt-Zerbst",
+1742,
+1793,
+""
+],
+[
+2809685,
+"Principality of Anhalt-Bernburg",
+1603,
+1797,
+""
+],
+[
+2809686,
+"Principality of Anhalt-Köthen",
+1603,
+1797,
+""
+],
+[
+2809698,
+"Principality of Anhalt-Dessau",
+1747,
+1797,
+""
+],
+[
+2810078,
+"Princely Abbey of Stavelot-Malmedy",
+1376,
+1797,
+""
+],
+[
+2810096,
+"Duchy of Limburg",
+1648,
+1797,
+""
+],
+[
+2815497,
+"Duchy of Luxembourg",
+1659,
+1769,
+""
+],
+[
+2830378,
+"Principality of Bayreuth",
+1398,
+1792,
+""
+],
+[
+2830464,
+"Principality of Ansbach",
+1741,
+1792,
+""
+],
+[
+2830593,
+"Electorate of Bavaria",
+1764,
+1779,
+""
+],
+[
+2830709,
+"Hesse-Darmstadt",
+1736,
+1797,
+""
+],
+[
+2830736,
+"Prince-Bishopric of Worms",
+861,
+1797,
+""
+],
+[
+2830738,
+"Electorate of Mainz",
+1573,
+1797,
+""
+],
+[
+2830775,
+"Nassau-Weilburg",
+1651,
+1783,
+""
+],
+[
+2830777,
+"County of Leiningen",
+1093,
+1797,
+""
+],
+[
+2830881,
+"County of Falkenstein",
+1135,
+1797,
+""
+],
+[
+2830916,
+"Austrian Upper Guelders",
+1713,
+1797,
+""
+],
+[
+2830970,
+"Landgraviate of Hesse-Rotenburg",
+1627,
+1797,
+""
+],
+[
+2831106,
+"Electorate of Cologne",
+1449,
+1797,
+""
+],
+[
+2832290,
+"Nassau-Weilburg",
+1783,
+1797,
+""
+],
+[
+2832737,
+"Prince-Bishopric of Speyer",
+1697,
+1797,
+""
+],
+[
+2832841,
+"County of Sponheim",
+1437,
+1797,
+""
+],
+[
+2832842,
+"Rhinegraviate",
+1500,
+1797,
+""
+],
+[
+2833523,
+"Duchy of Palatinate-Zweibrücken",
+1787,
+1797,
+""
+],
+[
+2833825,
+"County of Blieskastel",
+1660,
+1797,
+""
+],
+[
+2833826,
+"Duchy of Palatinate-Zweibrücken",
+1733,
+1787,
+""
+],
+[
+2834738,
+"Margraviate of Baden-Durlach",
+1535,
+1771,
+""
+],
+[
+2834739,
+"Margraviate of Baden-Baden",
+1535,
+1771,
+""
+],
+[
+2852002,
+"Free Imperial City of Aachen",
+1166,
+1797,
+""
+]
+]
