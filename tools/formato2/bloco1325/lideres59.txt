@@ -1,0 +1,71 @@
+Horda de Ouro|1325|1340|Özbeg|cã|Özbeg Khan
+Horda de Ouro|1341|1341|Tini Beg|cã|Tini Beg
+Horda de Ouro|1342|1349|Jani Beg|cã|Jani Beg
+Ilcanato|1325|1334|Abu Said Bahadur|ilcã|Abu Sa'id Bahadur Khan
+Ilcanato|1335|1335|Arpa Ke'un|ilcã|Arpa Ke'un
+Sultanato Jalaírida|1336|1349|Hasan Buzurg|sultão|Hasan Buzurg
+Emirado dos Chobânidas|1338|1342|Hasan Kuchak|emir|Hasan Kuchak
+Emirado dos Chobânidas|1344|1349|Malek Ashraf|emir|Malek Ashraf
+Sultanato de Eretna|1336|1349|Eretna|sultão|Eretna
+Yazd (Muzafáridas)|1336|1340|Mubariz al-Din Muhammad|emir|Mubariz al-Din Muhammad
+Yazd e Kerman (Muzafáridas)|1341|1349|Mubariz al-Din Muhammad|emir|Mubariz al-Din Muhammad
+Fars e Isfahan (Injuídas)|1343|1349|Abu Ishaq Inju|xá|Abu Ishaq Inju
+Khorasan ocidental e Gorgan (Togha Temür)|1336|1349|Togha Temür|cã|Togha Temür
+Galícia e Volínia (Yuri II)|1325|1339|Boleslau Jorge II|príncipe|Yuri II Boleslav
+Galícia (Dmytro Dedko)|1340|1348|Dmytro Dedko|governador|Dmytro Dedko
+Terras dos Habsburgo (Frederico, o Belo)|1325|1329|Frederico, o Belo|duque|Frederick the Fair
+Terras dos Habsburgo (Alberto II e Otão)|1330|1338|Alberto II|duque|Albert II, Duke of Austria
+Terras dos Habsburgo (Alberto II)|1339|1349|Alberto II|duque|Albert II, Duke of Austria
+Tirol, Caríntia e Carníola (Henrique)|1325|1334|Henrique|duque|Henry of Bohemia
+Condado do Tirol (Margarida e João Henrique)|1335|1340|Margarida|condessa|Margaret, Countess of Tyrol
+Alta Baviera (Luís IV)|1325|1339|Luís IV|imperador|Louis IV, Holy Roman Emperor
+Ducado da Baviera (Luís IV)|1340|1346|Luís IV|imperador|Louis IV, Holy Roman Emperor
+Turíngia e Meissen (Frederico II)|1325|1348|Frederico II|margrave|Frederick II, Margrave of Meissen
+Condado de Luxemburgo (João, o Cego)|1325|1345|João, o Cego|conde|John of Bohemia
+Condado de Luxemburgo (Carlos IV)|1346|1349|Carlos IV|conde|Charles IV, Holy Roman Emperor
+Condado de Flandres (Luís I)|1325|1337|Luís I|conde|Louis I, Count of Flanders
+Flandres (Gante, Bruges e Ypres)|1338|1344|Jacob van Artevelde|capitão|Jacob van Artevelde
+Ducado da Borgonha (Eudes IV)|1325|1329|Eudes IV|duque|Odo IV, Duke of Burgundy
+Borgonha, Artois e Franco-Condado (Eudes IV)|1330|1348|Eudes IV|duque|Odo IV, Duke of Burgundy
+Artois (Mahaut)|1325|1328|Mahaut|condessa|Mahaut, Countess of Artois
+Franco-Condado (Joana II)|1325|1328|Joana II|condessa|Joan II, Countess of Burgundy
+Artois e Franco-Condado (Joana II)|1329|1329|Joana II|condessa|Joan II, Countess of Burgundy
+Reino de Maiorca|1325|1348|Jaime III|rei|James III of Majorca
+Delfinado (Guigues VIII)|1325|1332|Guigues VIII|delfim|Guigues VIII of Viennois
+Delfinado (Humberto II)|1333|1348|Humberto II|delfim|Humbert II of Viennois
+Ducado da Bretanha (João III)|1325|1340|João III|duque|John III, Duke of Brittany
+Condado da Provença (Roberto)|1325|1342|Roberto|conde|Robert, King of Naples
+Reino de Nápoles (Roberto)|1325|1342|Roberto|rei|Robert, King of Naples
+Reino de Nápoles (Joana I)|1343|1346|Joana I|rainha|Joanna I of Naples
+Reino da Sicília (Frederico III)|1325|1336|Frederico III|rei|Frederick III of Sicily
+Reino da Sicília (Pedro II)|1337|1341|Pedro II|rei|Peter II of Sicily
+Reino da Sicília (Luís)|1342|1349|Luís|rei|Louis, King of Sicily
+Senhorio de Lucca (Castruccio Castracani)|1325|1327|Castruccio Castracani|senhor|Castruccio Castracani
+Senhorio de Mântua (Bonacolsi)|1325|1327|Passerino Bonacolsi|senhor|Bonacolsi
+Senhorio de Bolonha (Pepoli)|1337|1346|Taddeo Pepoli|senhor|Taddeo Pepoli
+Reino da Suécia (Magnus IV)|1325|1349|Magnus Eriksson|rei|Magnus IV of Sweden
+Reino da Noruega (Magnus VII)|1325|1349|Magnus Eriksson|rei|Magnus IV of Sweden
+Dinamarca (condes Gerardo III e João III de Holstein)|1332|1339|Gerardo III|conde|Gerhard III, Count of Holstein-Rendsburg
+Ducado de Brabante (João III)|1325|1349|João III|duque|John III, Duke of Brabant
+Marca de Brandemburgo (Wittelsbach)|1325|1349|Luís V|margrave|Louis V, Duke of Bavaria
+Reino da Sérvia|1325|1330|Estêvão Uroš III|rei|Stefan Uroš III Dečanski of Serbia
+Reino da Sérvia|1331|1345|Estêvão Dušan|rei|Stefan Dušan
+Império Sérvio|1346|1349|Estêvão Dušan|imperador|Stefan Dušan
+Império Búlgaro (Miguel Shishman)|1325|1329|Miguel III Shishman|imperador|Michael Shishman of Bulgaria
+Império Búlgaro (João Estêvão)|1330|1330|João Estêvão|imperador|Ivan Stephen of Bulgaria
+Império Búlgaro (João Alexandre)|1331|1349|João Alexandre|imperador|Ivan Alexander of Bulgaria
+Croácia interior (Nelipić)|1325|1343|Ivan Nelipić|príncipe|Ivan Nelipić
+Despotado do Épiro (Orsini)|1325|1334|João II Orsini|déspota|John II Orsini
+Tessália (Gabrielopoulos)|1325|1332|Estêvão Gabrielopoulos|senhor|Stephen Gabrielopoulos
+Quios (Zaccaria)|1325|1328|Martino Zaccaria|senhor|Martino Zaccaria
+Principado da Acaia (João de Gravina)|1325|1331|João de Gravina|príncipe|John, Duke of Durazzo
+Principado da Acaia (Roberto de Tarento)|1332|1349|Roberto de Tarento|príncipe|Robert, Prince of Taranto
+Reino Hoysala|1325|1341|Veera Ballala III|rei|Veera Ballala III
+Reino da Caxemira|1325|1337|Udayanadeva|rei|Kota Rani
+Bengala ocidental (Alauddin Ali Shah)|1339|1341|Alauddin Ali Shah|sultão|Alauddin Ali Shah
+Bengala ocidental (Ilyas Shah, Lakhnauti)|1342|1349|Shamsuddin Ilyas Shah|sultão|Shamsuddin Ilyas Shah
+Bengala oriental (Sonargaon)|1338|1348|Fakhruddin Mubarak Shah|sultão|Fakhruddin Mubarak Shah
+Sijilmassa (Abu Ali)|1325|1332|Abu Ali|emir|Sijilmasa
+Japão (Restauração Kenmu)|1333|1335|Go-Daigo|imperador|Emperor Go-Daigo
+Margraviato da Morávia (Carlos)|1334|1348|Carlos de Luxemburgo|margrave|Charles IV, Holy Roman Emperor
+Margraviato da Morávia (João Henrique)|1349|1349|João Henrique|margrave|John Henry, Margrave of Moravia
