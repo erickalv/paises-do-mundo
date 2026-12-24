@@ -324,7 +324,7 @@ def _cria2(n):
     if e not in E:
         t,sit,b,art,rl=_re_.FICHA[n]; E[e]=dict(nomes=[[-9999,9999,n]],sit=sit,fontes=['Wikipedia: '+art],band=[[A,B1,b]],t=[[A,B1,t]],r=[[A,B1,rl]],forma=None)
     return e
-_ganhou=_re_.remenda(B,E,_p,_cria2,NE_,A,max(B1,1480))
+_ganhou=_re_.remenda(B,E,_p,_cria2,NE_,A,max(B1,1502))
 for e,Y in _ganhou.items():
     v=E[e]
     for k_ in ('t','r','band','dono'):

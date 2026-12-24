@@ -33,6 +33,7 @@ WP='Wikipedia: '
 def f35(n): return f37(n)
 _b=lambda *c:[(a,b,f) for a,b,f in c]
 def u(y,nomes,paises): return uni(y,set(nomes),paises)
+POLX=sorted({n for y in D for a in D[y] if a!='Z' for n,_,_ in D[y][a] if n and n.startswith(('Reino da Polônia','Polônia'))})   # todos os nomes da Polônia neste bloco, com ou sem o governante
 def zpts(nome,t,dom,p,fac,fonte,**k):
     """zona por pontos escritos aqui: p(y) -> pontos"""
     for y in anos(t):
@@ -62,9 +63,9 @@ cada('cem',lambda y:u(y,[RFE,BFO,FLA,ATF,FRV,'Guiena (Inglaterra)'],'FRA').inter
 RUSN=GPM; LRD=[GDL,RDN,CZA,GPM]; POLR=(tem('Reino da Polônia')+tem('Polônia'))[0]; HUR_=(tem('Reino da Hungria') or ['Reino da Hungria'])[0]
 PLN=(tem('Reino da Polônia')+tem('Polônia'))[0]; MZD=tem('Ducado da Mas')[0]
 LES_={'hd':HOO,'kv':'Principado de Kiev (vassalo da Horda)','cg':'Chernigov e Novgorod-Severski','bk':'Principado de Briansk','p':PLN,'mz':MZD,'hg':'Rutênia (sob a coroa da Hungria)','op':'Terras de Vladislau de Opole'}
-cada('les',lambda y:u(y,LRD+[HOO],'LTU BLR UKR').union(u(y,tem('Reino da Polônia')+tem('Polônia'),'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'sm':'Principado de Smolensk','po':'Podólia (Koriatovich)','c':RUSN,**LES_},P=.02,minkm2=150)
-OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+tem('Reino da Polônia')+tem('Polônia')+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.93,23,55.4)),{'k':OTT,'op':'Terras de Vladislau de Opole','p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
-cada('les',lambda y:u(y,tem('Reino da Polônia')+tem('Polônia')+tem('Ducado da Mas'),'POL UKR').union(u(y,[GDL],'POL UKR')).intersection(box(18.0,47.7,26.3,52.4)),{'op':'Terras de Vladislau de Opole','hg':'Rutênia (sob a coroa da Hungria)','po':'Podólia (Koriatovich)','l':GDL,'mz':MZD,'p':PLN,'hd':HOO},P=.02,minkm2=150)
+cada('les',lambda y:u(y,LRD+[HOO],'LTU BLR UKR').union(u(y,POLX,'UKR').intersection(box(25.9,48.0,29.2,49.9))).union(u(y,LRD,'RUS').intersection(box(27.5,49,36.4,57))).difference(d3('Ducado da Prússia (Brandemburgo, feudo polonês)',1618,'POL','RUS','LTU').buffer(.01)),{'l':GDL,'sm':'Principado de Smolensk','po':'Podólia (Koriatovich)','c':RUSN,**LES_},P=.02,minkm2=150)
+OTT=tem('Estado da Ordem')[0]; cada('les',lambda y:u(y,[OTT]+POLX+tem('Vármia')+tem('Principado-Bispado da Vármia'),'POL RUS LTU').intersection(box(16.6,52.93,23,55.4)),{'k':OTT,'op':'Terras de Vladislau de Opole','p':(tem('Reino da Polônia')+tem('Polônia'))[0]},P=.02,minkm2=150)
+cada('les',lambda y:u(y,POLX+tem('Ducado da Mas'),'POL UKR').union(u(y,[GDL],'POL UKR')).intersection(box(18.0,47.7,26.3,52.4)),{'op':'Terras de Vladislau de Opole','hg':'Rutênia (sob a coroa da Hungria)','po':'Podólia (Koriatovich)','l':GDL,'mz':MZD,'p':PLN,'hd':HOO},P=.02,minkm2=150)
 SUL_=IO; OTO=[IO]; OTU=IO
 EUO='HUN SVK HRV SRB ROU BIH MNE KOS BGR MKD'
 TRN=HOR

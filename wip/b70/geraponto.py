@@ -106,6 +106,8 @@ muda('mar',"""1050-1068 mf_: Fès;Sefrou;Meknès;Ksar el-Kebir;Ouezzane;Taza;Gue
 1050-1055 su_: Agadir;Tiznit;Taroudant;Tafraout;Guelmim;Tata;Sidi Ifni""")
 # Índia: Vengi dos Chalukyas orientais (Rajaraja Narendra até 1061, Vijayaditya VII depois), sob a tutela dos Chola
 muda('india','1050-1074 ec_: Rajahmundry;Masulipatam;Eluru;Vijayawada;Guntur;Narasaraopet')
+# Bengala: a revolta dos caivartas em Varendra é do reinado de Mahipala II (c. 1070-1071)
+tudo('india','kv_','1050-1070 pl_, 1071-1074 kv_')
 # Ceilão: Rajarata dos Chola até 1070; Rohana dos príncipes locais e de Vijayabahu desde 1055
 muda('ceilao',"""1050-1069 co_: Puttalam;Chilaw;Kurunegala;Matale;Dambulla;Anuradhapura;Polonnaruwa;Medawachchiya;Vavuniya;Trincomalee;Batticaloa;Mannar;Jaffna;Kilinochchi;Mullaitivu
 1050-1069 ro_: Kandy;Ratnapura;Kegalle;Kalutara;Horana;Gampaha;Negombo;Colombo;Badulla;Monaragala;Wellawaya;Bibile;Ampara Oeste;Tissamaharama;Pottuvil;Balangoda;Hambantota;Matara;Akuressa;Galle;Nuwara Eliya;Mahiyangana;Kalmunai""")

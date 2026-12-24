@@ -54,5 +54,6 @@ lista("'hd_':",'"Reino Hamádida (Qal\'a dos Banu Hammad)"')
 r("'zi_':'Reino Zirida (Mahdia)'","'zi_':[('1050-1056','Reino Zirida (Cairuão)'),('1057-1074','Reino Zirida (Mahdia)')],'mf_':'Fez (magrauas)','if_':'Tadla (Banu Ifran)','bg_':'Bargauatas (Tamesna)','sj_':'Sijilmassa (magrauas)','ag_':'Aghmat (magrauas)','su_':'Tribos do Sus'")
 lista("'sy_':","[('1050-1066','Reino Sulayhida (Ali al-Sulayhi)'),('1067-1074','Reino Sulayhida (al-Mukarram Ahmad)')],'sn_':'Sanaa (chefes hamdanitas e imames zaiditas)','mn_':\"Áden (Banu Ma'n)\"")
 r("'ce_':'Ceuta e Tânger (Suqut al-Barghawati e o filho)'","'ce_':[('1050-1060','Ceuta e Tânger (hamúdidas)'),('1061-1074','Ceuta e Tânger (Suqut al-Barghawati e o filho)')]"); r("'vv_':'Terras de Vsevolod (Pereiaslavl, Smolensk e Rostov)'","'vv_':[('1054-1072','Terras de Vsevolod (Pereiaslavl e Rostov)'),('1073-1074','Terras de Vsevolod (Pereiaslavl, Smolensk e Rostov)')]")
+r("'cu':CUM,'sib_'","'cu':[('1050-1060','Quimaques, quipchaques e oguzes (estepe)'),('1061-1074',CUM)],'sib_'")   # a estepe cazaque antes dos cumanos
 open('zonas70.py','w').write(t)
 print('ainda com anos de 1075-1099:',[(n+1,l[:110],re.findall(r"'10(?:7[5-9]|[89]\d)[^']*','[^']*'",l)[:4]) for n,l in enumerate(t.split('\n')) if re.search(r"'10(7[5-9]|[89]\d)",l)])

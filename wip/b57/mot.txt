@@ -5,8 +5,8 @@ Abissínia <- fora: 25 anos 1375-1399 max 58585
 Acolhuacan (Texcoco) <- fora: 25 anos 1375-1399 max 4315
 Ainus <- fora: 25 anos 1375-1399 max 4528
 Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 1375-1399 max 5497
-Altai (povos turcos e mongóis) <- Horda de Ouro: 20 anos 1380-1399 max 3296
-Altai (povos turcos e mongóis) <- fora: 9 anos 1375-1399 max 3296
+Altai (povos turcos e mongóis) <- Horda de Ouro: 25 anos 1375-1399 max 3296
+Altai (povos turcos e mongóis) <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 4 anos 1396-1399 max 806
 Antiga Confederação Suíça <- Terras dos Habsburgo (Áustria): 5 anos 1395-1399 max 84
 Antiga Confederação Suíça <- fora: 25 anos 1375-1399 max 341
 Arapaho <- Shoshones: 25 anos 1375-1399 max 551
@@ -29,8 +29,8 @@ Baixo Syr Darya (cazaques e caracalpaques) <- Horda de Ouro: 16 anos 1380-1395 m
 Baixo Syr Darya (cazaques e caracalpaques) <- Império Timúrida (Timur): 12 anos 1388-1399 max 361
 Baixo Syr Darya (cazaques e caracalpaques) <- fora: 17 anos 1375-1399 max 205473
 Baltistão (maqpons de Skardu) <- fora: 25 anos 1375-1399 max 49190
-Bashkíria (tribos bashkires) <- Horda de Ouro: 20 anos 1380-1399 max 353
-Bashkíria (tribos bashkires) <- fora: 25 anos 1375-1399 max 422
+Bashkíria (tribos bashkires) <- Horda de Ouro: 20 anos 1380-1399 max 68657
+Bashkíria (tribos bashkires) <- fora: 25 anos 1375-1399 max 194470
 Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 25 anos 1375-1399 max 525855
 Bispado da Curlândia <- fora: 25 anos 1375-1399 max 5044
 Bispado de Dorpat <- fora: 25 anos 1375-1399 max 9560
@@ -49,13 +49,11 @@ Caddo <- Osages: 25 anos 1375-1399 max 612
 Caddo <- Quapaw: 25 anos 1375-1399 max 102
 Cafiristão <- Império Timúrida (Timur): 12 anos 1388-1399 max 8484
 Cafiristão <- fora: 13 anos 1375-1387 max 8787
-Campos Selvagens (estepe) <- Grão-Ducado da Lituânia: 25 anos 1375-1399 max 61831
-Campos Selvagens (estepe) <- Horda de Ouro: 20 anos 1380-1399 max 11956
-Campos Selvagens (estepe) <- fora: 5 anos 1375-1379 max 11956
-Canato Cazaque <- Altai (povos turcos e mongóis): 25 anos 1375-1399 max 1003
-Canato Cazaque <- Horda de Ouro: 20 anos 1380-1399 max 1543711
+Canato Cazaque <- Altai (povos turcos e mongóis): 25 anos 1375-1399 max 847
+Canato Cazaque <- Horda de Ouro: 25 anos 1375-1399 max 1542457
 Canato Cazaque <- Império Timúrida (Timur): 12 anos 1388-1399 max 372
-Canato Cazaque <- fora: 25 anos 1375-1399 max 1554475
+Canato Cazaque <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 4 anos 1396-1399 max 292
+Canato Cazaque <- fora: 25 anos 1375-1399 max 1553815
 Canato de Bukhara <- Corásmia (dinastia Sufi): 4 anos 1375-1378 max 1219
 Canato de Bukhara <- Horda de Ouro: 16 anos 1380-1395 max 6193
 Canato de Bukhara <- Império Timúrida (Timur): 12 anos 1388-1399 max 10749
@@ -72,9 +70,9 @@ Chancas <- fora: 25 anos 1375-1399 max 47831
 Charruas, chanás e guaranis <- Povos indígenas: 25 anos 1375-1399 max 50013
 Charruas, chanás e guaranis <- fora: 25 anos 1375-1399 max 384962
 Chechênia e Daguestão (povos e canatos independentes) <- Horda de Ouro: 16 anos 1380-1395 max 179
-Chechênia e Daguestão (povos e canatos independentes) <- Império Timúrida (Timur): 7 anos 1393-1399 max 2674
+Chechênia e Daguestão (povos e canatos independentes) <- Império Timúrida (Timur): 7 anos 1393-1399 max 6502
 Chechênia e Daguestão (povos e canatos independentes) <- Reino da Geórgia: 25 anos 1375-1399 max 92
-Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 1375-1399 max 34538
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 1375-1399 max 40273
 Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 25 anos 1375-1399 max 79176
 Chefaturas xonas <- Povos bantos: 25 anos 1375-1399 max 221818
 Chefaturas xonas <- Povos coissãs: 25 anos 1375-1399 max 17524
@@ -83,7 +81,7 @@ Chefias de Mindanao <- fora: 25 anos 1375-1399 max 52496
 Chefias malaias da península <- Kedah, Kelantan e Terengganu (tributários do Sião): 25 anos 1375-1399 max 370
 Chefias malaias da península <- fora: 25 anos 1375-1399 max 59372
 Chetumal (província maia) <- fora: 25 anos 1375-1399 max 1646
-Chukotka (tchuktchis independentes) <- fora: 25 anos 1375-1399 max 1138
+Chukotka (tchuktchis independentes) <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 25 anos 1375-1399 max 1050
 Cidade Livre Imperial de Aachen <- fora: 25 anos 1375-1399 max 78
 Cidade Livre Imperial de Basileia <- Antiga Confederação Suíça: 25 anos 1375-1399 max 167
 Cidade Livre Imperial de Colônia <- fora: 25 anos 1375-1399 max 78
@@ -106,9 +104,9 @@ Cidade Livre de Lübeck <- fora: 25 anos 1375-1399 max 147
 Cidade de Brunsvique <- fora: 25 anos 1375-1399 max 152
 Cidade de Erfurt <- fora: 25 anos 1375-1399 max 780
 Cidades-Estado suaílis <- fora: 25 anos 1375-1399 max 986
-Circássia (adigues) <- Horda de Ouro: 16 anos 1380-1395 max 33467
+Circássia (adigues) <- Horda de Ouro: 16 anos 1380-1395 max 33109
 Circássia (adigues) <- Reino da Geórgia: 25 anos 1375-1399 max 181
-Circássia (adigues) <- fora: 25 anos 1375-1399 max 60201
+Circássia (adigues) <- fora: 25 anos 1375-1399 max 60021
 Clãs somalis <- Abissínia: 25 anos 1375-1399 max 253565
 Clãs somalis <- Cidades-Estado suaílis: 25 anos 1375-1399 max 134356
 Clãs somalis <- Povos bantos: 25 anos 1375-1399 max 34557
@@ -137,7 +135,7 @@ Condado da Provença (Joana I de Nápoles) <- Reino da França: 7 anos 1375-1381
 Condado da Provença (Joana I de Nápoles) <- fora: 7 anos 1375-1381 max 17118
 Condado de Armagnac <- Guiena (Inglaterra): 25 anos 1375-1399 max 90
 Condado de Armagnac <- Reino da França: 25 anos 1375-1399 max 6005
-Condado de Asti (Casa de Orléans) <- Condado de Saboia: 25 anos 1375-1399 max 263
+Condado de Asti (Casa de Orléans) <- Condado de Saboia: 11 anos 1389-1399 max 263
 Condado de Bentheim (penhorado a Hanôver) <- fora: 25 anos 1375-1399 max 755
 Condado de Berg <- fora: 5 anos 1375-1379 max 5507
 Condado de Cilli <- Reino da Hungria: 25 anos 1375-1399 max 687
@@ -187,10 +185,10 @@ Condados de Sayn-Wittgenstein <- fora: 25 anos 1375-1399 max 468
 Condados de Solms <- Eleitorado de Brandemburgo: 25 anos 1375-1399 max 157
 Condados de Solms <- Landgraviato de Hesse: 25 anos 1375-1399 max 158
 Confederação Aq Qoyunlu <- Império Otomano: 25 anos 1375-1399 max 25155
-Confederação Aq Qoyunlu <- Império Timúrida (Timur): 12 anos 1388-1399 max 212019
+Confederação Aq Qoyunlu <- Império Timúrida (Timur): 12 anos 1388-1399 max 117274
 Confederação Aq Qoyunlu <- Sultanato Mameluco: 24 anos 1375-1399 max 312
 Confederação Aq Qoyunlu <- Tribos árabes: 24 anos 1375-1399 max 1494
-Confederação Aq Qoyunlu <- fora: 25 anos 1375-1399 max 2158936
+Confederação Aq Qoyunlu <- fora: 25 anos 1375-1399 max 2134752
 Confederação Wendat (hurões) <- Povos indígenas: 25 anos 1375-1399 max 2116
 Coroa de Aragão <- Estados Papais: 1 anos 1377-1377 max 3231
 Coroa de Aragão <- República de Gênova: 21 anos 1375-1395 max 355
@@ -246,7 +244,7 @@ Ducado da Pomerânia <- Eleitorado de Brandemburgo: 25 anos 1375-1399 max 16907
 Ducado da Pomerânia <- Estado da Ordem Teutônica: 25 anos 1375-1399 max 2169
 Ducado da Pomerânia <- Reino da Polônia: 23 anos 1375-1399 max 74
 Ducado da Pomerânia <- fora: 2 anos 1382-1383 max 147
-Ducado da Áustria (Alberto III) <- fora: 20 anos 1375-1394 max 29394
+Ducado da Áustria (Alberto III) <- fora: 16 anos 1379-1394 max 29394
 Ducado da Áustria (Alberto IV e Alberto V) <- Terras dos Habsburgo (Áustria): 5 anos 1395-1399 max 29227
 Ducado de Atenas (Acciaiuoli) <- Império Otomano: 7 anos 1393-1399 max 4186
 Ducado de Atenas (Acciaiuoli) <- fora: 5 anos 1388-1392 max 7079
@@ -346,7 +344,7 @@ Estocolmo (partido de Alberto de Mecklemburgo) <- fora: 6 anos 1389-1394 max 253
 Faenza (Manfredi) <- Estados Papais: 1 anos 1377-1377 max 266
 Faenza (Manfredi) <- fora: 22 anos 1378-1399 max 266
 Flathead <- Shoshones: 25 anos 1375-1399 max 87
-Forlì (Ordelaffi) <- Estados Papais: 1 anos 1377-1377 max 533
+Forlì (Ordelaffi) <- Estados Papais: 1 anos 1377-1377 max 444
 Forlì (Ordelaffi) <- fora: 23 anos 1376-1399 max 533
 Fox <- Ojíbuas: 25 anos 1375-1399 max 175
 Fox <- Povos indígenas: 25 anos 1375-1399 max 1066
@@ -355,26 +353,22 @@ Gazária (colônias genovesas) <- Horda de Ouro: 20 anos 1380-1399 max 2455
 Gazária (colônias genovesas) <- fora: 5 anos 1375-1379 max 2891
 Gotlândia (Irmãos Vitalianos) <- Dinamarca-Noruega: 4 anos 1394-1397 max 2596
 Gotlândia (Ordem Teutônica) <- Dinamarca-Noruega: 2 anos 1398-1399 max 2596
-Grande Perm <- fora: 25 anos 1375-1399 max 80991
+Grande Perm <- Horda de Ouro: 20 anos 1380-1399 max 909
+Grande Perm <- fora: 25 anos 1375-1399 max 133815
 Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega) <- fora: 5 anos 1375-1379 max 2102105
 Groninga e Ommelanden <- fora: 25 anos 1375-1399 max 2449
 Grão-Ducado da Lituânia <- Estado da Ordem Teutônica: 25 anos 1375-1399 max 72
 Grão-Ducado da Lituânia <- Grão-Principado de Moscou: 11 anos 1389-1399 max 31805
-Grão-Ducado da Lituânia <- Horda de Ouro: 20 anos 1380-1399 max 47878
+Grão-Ducado da Lituânia <- Horda de Ouro: 20 anos 1380-1399 max 47387
 Grão-Ducado da Lituânia <- Reino da Polônia: 23 anos 1375-1399 max 36505
-Grão-Ducado da Lituânia <- República de Novgorod: 25 anos 1375-1399 max 270
-Grão-Ducado da Lituânia <- República de Pskov: 25 anos 1375-1399 max 15498
-Grão-Ducado da Lituânia <- fora: 25 anos 1375-1399 max 130672
-Grão-Principado de Moscou <- Altai (povos turcos e mongóis): 25 anos 1375-1399 max 25558
-Grão-Principado de Moscou <- Bashkíria (tribos bashkires): 25 anos 1375-1399 max 2374
-Grão-Principado de Moscou <- Grão-Ducado da Lituânia: 25 anos 1375-1399 max 28854
-Grão-Principado de Moscou <- Horda de Ouro: 20 anos 1380-1399 max 2737098
-Grão-Principado de Moscou <- Império Timúrida (Timur): 12 anos 1388-1399 max 4644
-Grão-Principado de Moscou <- Reino da Geórgia: 25 anos 1375-1399 max 91
-Grão-Principado de Moscou <- República de Novgorod: 25 anos 1375-1399 max 96740
-Grão-Principado de Moscou <- República de Pskov: 25 anos 1375-1399 max 12028
-Grão-Principado de Moscou <- Transbaikália (buriates e evenques): 25 anos 1375-1399 max 354794
-Grão-Principado de Moscou <- fora: 25 anos 1375-1399 max 10050201
+Grão-Ducado da Lituânia <- República de Pskov: 25 anos 1375-1399 max 12906
+Grão-Ducado da Lituânia <- fora: 25 anos 1375-1399 max 124522
+Grão-Principado de Moscou <- Grão-Ducado da Lituânia: 25 anos 1375-1399 max 15387
+Grão-Principado de Moscou <- Horda de Ouro: 20 anos 1380-1399 max 190771
+Grão-Principado de Moscou <- Império Timúrida (Timur): 12 anos 1388-1399 max 94
+Grão-Principado de Moscou <- República de Novgorod: 25 anos 1375-1399 max 5717
+Grão-Principado de Moscou <- República de Pskov: 25 anos 1375-1399 max 4308
+Grão-Principado de Moscou <- fora: 25 anos 1375-1399 max 631482
 Grão-Principado de Riazã <- Grão-Principado de Moscou: 11 anos 1389-1399 max 16808
 Grão-Principado de Riazã <- Horda de Ouro: 20 anos 1380-1399 max 6761
 Grão-Principado de Riazã <- fora: 25 anos 1375-1399 max 86489
@@ -389,19 +383,22 @@ Hada (jurchéns) <- Tribos jurchéns: 25 anos 1375-1399 max 914
 Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 1375-1399 max 715
 Hoifa (jurchéns) <- Tribos jurchéns: 25 anos 1375-1399 max 14477
 Holanda, Zelândia e Hainaut (Wittelsbach) <- fora: 25 anos 1375-1399 max 12260
-Horda Branca (Urus Khan e sucessores) <- Bashkíria (tribos bashkires): 5 anos 1375-1379 max 1169
+Horda Branca (Urus Khan e sucessores) <- Altai (povos turcos e mongóis): 5 anos 1375-1379 max 5026
 Horda Branca (Urus Khan e sucessores) <- Corásmia (dinastia Sufi): 4 anos 1375-1378 max 87
-Horda Branca (Urus Khan e sucessores) <- fora: 5 anos 1375-1379 max 300740
-Horda de Mamai <- Grão-Ducado da Lituânia: 5 anos 1375-1379 max 20083
+Horda Branca (Urus Khan e sucessores) <- Horda de Ouro: 5 anos 1375-1379 max 200125
+Horda Branca (Urus Khan e sucessores) <- fora: 5 anos 1375-1379 max 1052842
+Horda de Mamai <- Grão-Ducado da Lituânia: 5 anos 1375-1379 max 96315
 Horda de Mamai <- Principado da Moldávia: 5 anos 1375-1379 max 24174
 Horda de Mamai <- Principado da Valáquia: 5 anos 1375-1379 max 175
-Horda de Mamai <- fora: 5 anos 1375-1379 max 369522
-Horda de Ouro <- Bashkíria (tribos bashkires): 20 anos 1380-1399 max 824
-Horda de Ouro <- Grão-Ducado da Lituânia: 20 anos 1380-1399 max 19999
-Horda de Ouro <- Império Timúrida (Timur): 4 anos 1396-1399 max 87
+Horda de Mamai <- fora: 5 anos 1375-1379 max 817518
+Horda de Ouro <- Altai (povos turcos e mongóis): 20 anos 1380-1399 max 4661
+Horda de Ouro <- Grão-Ducado da Lituânia: 20 anos 1380-1399 max 96064
+Horda de Ouro <- Grão-Principado de Moscou: 11 anos 1389-1399 max 1637
+Horda de Ouro <- Império Timúrida (Timur): 7 anos 1393-1399 max 808
+Horda de Ouro <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 4 anos 1396-1399 max 157029
 Horda de Ouro <- Principado da Moldávia: 12 anos 1380-1391 max 24088
 Horda de Ouro <- Principado da Valáquia: 12 anos 1380-1391 max 175
-Horda de Ouro <- fora: 20 anos 1380-1399 max 460572
+Horda de Ouro <- fora: 25 anos 1375-1399 max 1576756
 Ilhas Andamão e Nicobar (povos indígenas) <- fora: 25 anos 1375-1399 max 4857
 Illinois (illiniwek) <- Dakotas (santees): 25 anos 1375-1399 max 273
 Illinois (illiniwek) <- Iowa: 25 anos 1375-1399 max 929
@@ -414,11 +411,11 @@ Império Bizantino <- fora: 12 anos 1375-1386 max 379
 Império Mogol <- fora: 13 anos 1375-1387 max 109418
 Império Otomano <- Atabegado de Samtskhe (Jaqeli): 25 anos 1375-1399 max 559
 Império Otomano <- Despotado da Moreia: 25 anos 1375-1399 max 490
-Império Otomano <- Horda de Ouro: 20 anos 1380-1399 max 32833
+Império Otomano <- Horda de Ouro: 20 anos 1380-1399 max 32579
 Império Otomano <- Império Bizantino: 12 anos 1375-1386 max 13253
 Império Otomano <- Império Timúrida (Timur): 6 anos 1388-1393 max 966
 Império Otomano <- Principado da Valáquia: 25 anos 1375-1399 max 700
-Império Otomano <- Reino da Geórgia: 25 anos 1375-1399 max 2592
+Império Otomano <- Reino da Geórgia: 25 anos 1375-1399 max 2500
 Império Otomano <- Reino da Hungria: 25 anos 1375-1399 max 16680
 Império Otomano <- República de Veneza: 25 anos 1375-1399 max 7390
 Império Otomano <- Sultanato Mameluco: 25 anos 1375-1399 max 48795
@@ -469,12 +466,13 @@ Mardu <- Pintupi: 25 anos 1375-1399 max 455
 Margraviato da Morávia (Jobst) <- Terras dos Habsburgo (Áustria): 5 anos 1395-1399 max 82
 Margraviato da Morávia (Jobst) <- fora: 25 anos 1375-1399 max 21752
 Margraviato de Baden <- fora: 25 anos 1375-1399 max 162
-Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1375-1399 max 3788
-Margraviato de Brandemburgo-Kulmbach <- Margraviato de Meissen (Wettin): 18 anos 1382-1399 max 238
-Margraviato de Brandemburgo-Kulmbach <- fora: 25 anos 1375-1399 max 3906
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- Margraviato de Meissen (Wettin): 16 anos 1382-1397 max 238
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1375-1399 max 7695
+Margraviato de Brandemburgo-Kulmbach <- Margraviato de Meissen (Wettin): 2 anos 1398-1399 max 238
+Margraviato de Brandemburgo-Kulmbach <- fora: 2 anos 1398-1399 max 3669
 Margraviato de Meissen (Wettin) <- Eleitorado de Brandemburgo: 18 anos 1382-1399 max 5815
 Margraviato de Meissen (Wettin) <- fora: 18 anos 1382-1399 max 861
-Marquesado de Monferrato <- Condado de Saboia: 25 anos 1375-1399 max 3514
+Marquesado de Monferrato <- Condado de Saboia: 25 anos 1375-1399 max 3777
 Marquesado de Monferrato <- República de Gênova: 21 anos 1375-1395 max 265
 Marquesado de Monferrato <- fora: 4 anos 1396-1399 max 265
 Marquesado de Mântua <- Condado de Saboia: 25 anos 1375-1399 max 87
@@ -487,21 +485,25 @@ Mirning <- Wirangu: 25 anos 1375-1399 max 106
 Missouri <- Osages: 25 anos 1375-1399 max 194
 Mogulistão (Yunus Khan) <- fora: 25 anos 1375-1399 max 572501
 Mongóis Khalkha <- Dinastia Ming: 25 anos 1375-1399 max 91
-Mongóis Khalkha <- Horda de Ouro: 16 anos 1380-1395 max 999
+Mongóis Khalkha <- Horda de Ouro: 21 anos 1375-1395 max 999
+Mongóis Khalkha <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 25 anos 1375-1399 max 1452
 Mongóis Khalkha <- Transbaikália (buriates e evenques): 25 anos 1375-1399 max 552
-Mongóis Khalkha <- fora: 25 anos 1375-1399 max 1541564
+Mongóis Khalkha <- fora: 25 anos 1375-1399 max 1540113
 Muruwari <- Kooma: 25 anos 1375-1399 max 4241
 Nepal <- fora: 25 anos 1375-1399 max 148554
 Neutros (attawandarons) <- Povos indígenas: 25 anos 1375-1399 max 15537
 Ngatatjara <- Pintupi: 25 anos 1375-1399 max 113
-Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 1375-1399 max 120792
-Oirates (dörbetes, torgutes, khoshut e zungares) <- Horda de Ouro: 16 anos 1380-1395 max 285536
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 1375-1399 max 120714
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Horda de Ouro: 21 anos 1375-1395 max 285536
 Oirates (dörbetes, torgutes, khoshut e zungares) <- Império Timúrida (Timur): 12 anos 1388-1399 max 5387
-Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 1375-1399 max 1276223
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 25 anos 1375-1399 max 18887
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 1375-1399 max 1251949
 Omaha <- Povos indígenas: 25 anos 1375-1399 max 184
 Omã (nabânidas; costa do Reino de Ormuz) <- fora: 25 anos 1375-1399 max 1523
 Ordem Teutônica <- Margraviato de Baden: 25 anos 1375-1399 max 162
 Ordem Teutônica <- fora: 25 anos 1375-1399 max 648
+Ossétia (sociedades das montanhas) <- Reino da Geórgia: 25 anos 1375-1399 max 91
+Ossétia (sociedades das montanhas) <- fora: 25 anos 1375-1399 max 5897
 Oto <- Povos indígenas: 25 anos 1375-1399 max 94
 Pahang (sob o Sião) <- Kedah, Kelantan e Terengganu (tributários do Sião): 25 anos 1375-1399 max 494
 Pahang (sob o Sião) <- fora: 25 anos 1375-1399 max 34870
@@ -528,6 +530,11 @@ Povos coissãs <- Povos bantos: 25 anos 1375-1399 max 357828
 Povos coissãs <- fora: 25 anos 1375-1399 max 6085
 Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 25 anos 1375-1399 max 119267
 Povos da Guiana (caribes, aruaques e outros) <- fora: 25 anos 1375-1399 max 109872
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Altai (povos turcos e mongóis): 25 anos 1375-1399 max 12454
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Horda de Ouro: 25 anos 1375-1399 max 1275457
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- República de Novgorod: 25 anos 1375-1399 max 77744
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Transbaikália (buriates e evenques): 25 anos 1375-1399 max 288332
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- fora: 25 anos 1375-1399 max 2047744
 Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- fora: 25 anos 1375-1399 max 252320
 Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 25 anos 1375-1399 max 23688
 Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 25 anos 1375-1399 max 224
@@ -580,13 +587,9 @@ Povos sothos e tswanas <- fora: 25 anos 1375-1399 max 23215
 Povos tswanas e coranas <- Povos coissãs: 25 anos 1375-1399 max 127030
 Prebostado de Berchtesgaden <- fora: 25 anos 1375-1399 max 334
 Prebostado de Ellwangen <- fora: 25 anos 1375-1399 max 976
-Principado da Abecásia <- Reino da Geórgia: 25 anos 1375-1399 max 8325
-Principado da Abecásia <- fora: 25 anos 1375-1399 max 90
 Principado da Frísia Oriental <- Condado de Oldemburgo: 25 anos 1375-1399 max 74
 Principado da Frísia Oriental <- Eleitorado de Brandemburgo: 25 anos 1375-1399 max 367
 Principado da Frísia Oriental <- fora: 25 anos 1375-1399 max 2587
-Principado da Gúria <- Reino da Geórgia: 25 anos 1375-1399 max 1843
-Principado da Mingrélia <- Reino da Geórgia: 25 anos 1375-1399 max 5204
 Principado da Moldávia <- Horda de Ouro: 20 anos 1380-1399 max 5018
 Principado da Moldávia <- Império Otomano: 7 anos 1393-1399 max 2880
 Principado da Moldávia <- Principado da Valáquia: 8 anos 1392-1399 max 175
@@ -625,7 +628,7 @@ Principado de Neuchâtel <- Antiga Confederação Suíça: 25 anos 1375-1399 max
 Principado de Nizhny Novgorod-Suzdal <- Grão-Principado de Moscou: 3 anos 1389-1391 max 12188
 Principado de Nizhny Novgorod-Suzdal <- fora: 14 anos 1375-1388 max 12255
 Principado de Orange <- Reino da França: 25 anos 1375-1399 max 266
-Principado de Piombino <- fora: 25 anos 1375-1399 max 272
+Principado de Piombino <- fora: 1 anos 1399-1399 max 272
 Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1375-1399 max 1100
 Principado de Reuss-Greiz (linha mais velha) <- Margraviato de Meissen (Wettin): 18 anos 1382-1399 max 157
 Principado de Reuss-Greiz (linha mais velha) <- fora: 7 anos 1375-1381 max 157
@@ -709,8 +712,9 @@ Pérsia <- Império Timúrida (Timur): 7 anos 1393-1399 max 1936
 Pérsia <- fora: 25 anos 1375-1399 max 2122
 Pés-Pretos <- Shoshones: 25 anos 1375-1399 max 610
 Quapaw <- Povos indígenas: 25 anos 1375-1399 max 100
-Quirguizes do Ienissei (tributários do Canato Zungar) <- Horda de Ouro: 16 anos 1380-1395 max 76165
-Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 25 anos 1375-1399 max 89952
+Quirguizes do Ienissei (tributários do Canato Zungar) <- Horda de Ouro: 21 anos 1375-1395 max 76165
+Quirguizes do Ienissei (tributários do Canato Zungar) <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 25 anos 1375-1399 max 75325
+Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 25 anos 1375-1399 max 14627
 Quirguizes do Pamir Oriental <- Império Timúrida (Timur): 12 anos 1388-1399 max 98
 Quirguizes do Pamir Oriental <- fora: 25 anos 1375-1399 max 32675
 Quirguizes do norte (vale do Chu e Issyk-Kul) <- Horda de Ouro: 16 anos 1380-1395 max 277
@@ -735,7 +739,7 @@ Reino da França <- Ducado da Lorena: 25 anos 1375-1399 max 3415
 Reino da França <- fora: 25 anos 1375-1399 max 2352
 Reino da Geórgia <- Atabegado de Samtskhe (Jaqeli): 25 anos 1375-1399 max 186
 Reino da Geórgia <- Império Timúrida (Timur): 12 anos 1388-1399 max 7956
-Reino da Geórgia <- fora: 25 anos 1375-1399 max 15156
+Reino da Geórgia <- fora: 25 anos 1375-1399 max 15246
 Reino da Hungria <- Principado da Moldávia: 25 anos 1375-1399 max 2308
 Reino da Hungria <- Principado da Valáquia: 25 anos 1375-1399 max 176
 Reino da Hungria <- Reino da Polônia: 23 anos 1375-1399 max 81
@@ -791,9 +795,9 @@ Reino de Nan <- fora: 12 anos 1388-1399 max 236
 Reino de Nápoles (Joana I) <- fora: 6 anos 1375-1380 max 71037
 Reino de Nápoles (dinastia de Anjou-Durazzo) <- fora: 7 anos 1381-1399 max 71037
 Reino de Nápoles (disputado entre Luís II de Anjou e Ladislau) <- fora: 12 anos 1387-1398 max 71037
-Reino de Ormuz <- Império Timúrida (Timur): 7 anos 1393-1399 max 220
+Reino de Ormuz <- Império Timúrida (Timur): 7 anos 1393-1399 max 24404
 Reino de Ormuz <- Omã (nabânidas; costa do Reino de Ormuz): 25 anos 1375-1399 max 452
-Reino de Ormuz <- fora: 18 anos 1375-1392 max 220
+Reino de Ormuz <- fora: 18 anos 1375-1392 max 24404
 Reino de Phrae <- Reino de Lan Na: 25 anos 1375-1399 max 6474
 Reino de Phrae <- Reino de Sukhothai: 3 anos 1375-1377 max 236
 Reino de Phrae <- Reino de Sukhothai (vassalo de Ayutthaya): 10 anos 1378-1387 max 236
@@ -833,14 +837,14 @@ República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 13
 República de Novgorod <- Grão-Principado de Moscou: 11 anos 1389-1399 max 44754
 República de Novgorod <- Horda de Ouro: 16 anos 1380-1395 max 166880
 República de Novgorod <- Reino da Suécia (Alberto de Mecklemburgo): 14 anos 1375-1388 max 9033
-República de Novgorod <- República de Pskov: 25 anos 1375-1399 max 8225
-República de Novgorod <- fora: 25 anos 1375-1399 max 675690
+República de Novgorod <- República de Pskov: 25 anos 1375-1399 max 18470
+República de Novgorod <- fora: 25 anos 1375-1399 max 679326
 República de Pisa <- República de Lucca: 24 anos 1375-1398 max 90
-República de Pisa <- fora: 24 anos 1375-1398 max 2697
-República de Pskov <- República de Novgorod: 25 anos 1375-1399 max 1082
+República de Pisa <- fora: 24 anos 1375-1398 max 2969
+República de Pskov <- República de Novgorod: 25 anos 1375-1399 max 1018
 República de Pskov <- fora: 25 anos 1375-1399 max 67
 República de Veneza <- Despotado da Moreia: 12 anos 1388-1399 max 491
-República de Veneza <- Estados Papais: 1 anos 1377-1377 max 355
+República de Veneza <- Estados Papais: 1 anos 1377-1377 max 266
 República de Veneza <- Império Otomano: 7 anos 1393-1399 max 5431
 República de Veneza <- Príncipe-Bispado de Trento: 25 anos 1375-1399 max 259
 República de Veneza <- Reino da Hungria: 25 anos 1375-1399 max 809
@@ -860,14 +864,13 @@ Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 1375-1399 max 5634
 Senhorio das Ilhas (MacDonald) <- Reino da Inglaterra: 25 anos 1375-1399 max 1970
 Senhorio de Camerino <- Estados Papais: 1 anos 1377-1377 max 1176
 Senhorio de Camerino <- fora: 24 anos 1375-1399 max 1176
-Senhorio de Cesena (Malatesta) <- Estados Papais: 1 anos 1377-1377 max 445
-Senhorio de Cesena (Malatesta) <- fora: 24 anos 1375-1399 max 445
+Senhorio de Cesena (Malatesta) <- fora: 22 anos 1378-1399 max 445
 Senhorio de Jever <- Condado de Oldemburgo: 25 anos 1375-1399 max 74
 Senhorio de Jever <- Eleitorado de Brandemburgo: 25 anos 1375-1399 max 147
 Senhorio de Jever <- fora: 25 anos 1375-1399 max 74
 Senhorio de Lesbos (Gattilusio) <- fora: 25 anos 1375-1399 max 961
 Senhorio de Milão (Visconti) <- Antiga Confederação Suíça: 20 anos 1375-1394 max 3167
-Senhorio de Milão (Visconti) <- Condado de Saboia: 20 anos 1375-1394 max 3058
+Senhorio de Milão (Visconti) <- Condado de Saboia: 20 anos 1375-1394 max 3321
 Senhorio de Milão (Visconti) <- Coroa de Aragão: 20 anos 1375-1394 max 2886
 Senhorio de Milão (Visconti) <- fora: 20 anos 1375-1394 max 13702
 Senhorio de Pesaro (Malatesta) <- Estados Papais: 1 anos 1377-1377 max 268
@@ -876,7 +879,7 @@ Senhorio de Pádua (Carrara) <- República de Veneza: 4 anos 1384-1387 max 87
 Senhorio de Pádua (Carrara) <- fora: 23 anos 1375-1399 max 7681
 Senhorio de Ravena (Da Polenta) <- Estados Papais: 1 anos 1377-1377 max 708
 Senhorio de Ravena (Da Polenta) <- fora: 24 anos 1375-1399 max 708
-Senhorio de Rimini (Malatesta) <- Estados Papais: 1 anos 1377-1377 max 356
+Senhorio de Rimini (Malatesta) <- Estados Papais: 1 anos 1377-1377 max 178
 Senhorio de Rimini (Malatesta) <- fora: 24 anos 1375-1399 max 356
 Senhorio de Verona e Vicenza (Della Scala) <- fora: 12 anos 1375-1386 max 5642
 Senhorios sérvios da Macedônia (Kastoria e Vodena) <- Império Bizantino: 10 anos 1375-1384 max 7161
@@ -920,7 +923,8 @@ Tasquente (xaibânidas) <- Horda de Ouro: 8 anos 1380-1387 max 13514
 Tasquente (xaibânidas) <- fora: 13 anos 1375-1387 max 13608
 Tebas (Companhia Navarresa) <- fora: 9 anos 1379-1387 max 2138
 Terra de Vyatka <- Grão-Principado de Moscou: 11 anos 1389-1399 max 263
-Terra de Vyatka <- fora: 25 anos 1375-1399 max 40802
+Terra de Vyatka <- Horda de Ouro: 20 anos 1380-1399 max 4443
+Terra de Vyatka <- fora: 25 anos 1375-1399 max 64127
 Terras dos Branković <- Império Otomano: 6 anos 1386-1391 max 5829
 Terras dos Branković <- fora: 15 anos 1377-1391 max 27357
 Terras dos Dejanović (Velbužd) <- Império Otomano: 20 anos 1375-1394 max 4872
@@ -933,7 +937,7 @@ Terras dos Habsburgo (Alberto III e Leopoldo III) <- Margraviato de Baden: 4 ano
 Terras dos Habsburgo (Alberto III e Leopoldo III) <- Principado-Arcebispado de Salzburgo: 4 anos 1375-1378 max 168
 Terras dos Habsburgo (Alberto III e Leopoldo III) <- Príncipe-Bispado de Trento: 4 anos 1375-1378 max 5439
 Terras dos Habsburgo (Alberto III e Leopoldo III) <- República de Lucca: 4 anos 1375-1378 max 445
-Terras dos Habsburgo (Alberto III e Leopoldo III) <- fora: 4 anos 1375-1378 max 65090
+Terras dos Habsburgo (Alberto III e Leopoldo III) <- fora: 4 anos 1375-1378 max 94484
 Terras dos Habsburgo (Alberto III, regente) <- Antiga Confederação Suíça: 9 anos 1386-1394 max 3376
 Terras dos Habsburgo (Alberto III, regente) <- Condado de Gorízia: 9 anos 1386-1394 max 173
 Terras dos Habsburgo (Alberto III, regente) <- Condado de Württemberg: 9 anos 1386-1394 max 2403
@@ -963,7 +967,8 @@ Tirol e Áustria Anterior (Leopoldo IV) <- Príncipe-Bispado de Trento: 5 anos 1
 Tirol e Áustria Anterior (Leopoldo IV) <- Terras dos Habsburgo (Áustria): 5 anos 1395-1399 max 11535
 Tirol e Áustria Anterior (Leopoldo IV) <- fora: 5 anos 1395-1399 max 5798
 Tlaxcala <- fora: 25 anos 1375-1399 max 1871
-Transbaikália (buriates e evenques) <- fora: 25 anos 1375-1399 max 8828
+Transbaikália (buriates e evenques) <- Povos da Sibéria (evenques, iacutos, samoiedos e outros): 25 anos 1375-1399 max 4415
+Transbaikália (buriates e evenques) <- fora: 25 anos 1375-1399 max 51642
 Tribos da Tripolitânia e da Cirenaica <- Sultanato Mameluco: 25 anos 1375-1399 max 215
 Tribos da Tripolitânia e da Cirenaica <- Tuaregues: 25 anos 1375-1399 max 1843
 Tribos da Tripolitânia e da Cirenaica <- fora: 25 anos 1375-1399 max 1568152
@@ -975,9 +980,9 @@ Tribos mouras e árabes (Hodh e Azawad) <- fora: 25 anos 1375-1399 max 202585
 Tribos saarauis <- Tuaregues: 25 anos 1375-1399 max 94004
 Tribos saarauis <- fora: 25 anos 1375-1399 max 457763
 Tribos turcomanas <- Corásmia (dinastia Sufi): 4 anos 1375-1378 max 67782
-Tribos turcomanas <- Horda de Ouro: 20 anos 1380-1399 max 172749
+Tribos turcomanas <- Horda de Ouro: 25 anos 1375-1399 max 172749
 Tribos turcomanas <- Império Timúrida (Timur): 12 anos 1388-1399 max 179238
-Tribos turcomanas <- fora: 25 anos 1375-1399 max 478519
+Tribos turcomanas <- fora: 25 anos 1375-1399 max 426778
 Tribos árabes <- Sultanatos do Sul da Arábia: 5 anos 1395-1399 max 588
 Tribos árabes <- Xerifado de Meca (vassalo mameluco): 25 anos 1375-1399 max 192140
 Tribos árabes <- fora: 25 anos 1375-1399 max 644961

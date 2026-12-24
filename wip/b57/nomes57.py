@@ -155,7 +155,7 @@ MCH='Chefias malaias da península'; corta('1375-1397','SGP',None,'Reino de Sing
 corta('1375-1376','MEX',novo('Colhuacan',1376),'Colhuacan',['Império Tepaneca (Azcapotzalco)',None])
 # --- nomes que em 1400 (ou depois) ficaram com terra antes de o governo existir
 corta(T,'GEO',None,um('Reino da Geórgia'),tem('Principado da Mingr')+tem('Principado da Gúria')+tem('Principado da Abec'))   # os principados só rompem com o rei em 1463
-AQ_='Confederação Aq Qoyunlu'; corta('1375-1392','IRN',box(55.2,25.2,57.9,27.8),um('Reino de Ormuz'),[AQ_]); corta('1375-1392','IRN',None,'Macrã (chefes locais)',[AQ_]); corta('1393-1399','IRN',None,um('Império Timúrida (Timur)'),[AQ_])   # sudeste do Irã: os Aq Qoyunlu só chegam em 1469
+AQ_='Confederação Aq Qoyunlu'; corta(T,'IRN',box(56.2,25.2,57.9,27.8),um('Reino de Ormuz'),[AQ_])   # costa de Minab; o resto do sudeste do Irã sai em zonas57.py ('x')
 for n in tem('Senhorio de Piombino')+tem('Principado de Piombino'): ren('1375-1398',n,um('República de Pisa'))   # dos Appiani só em fevereiro de 1399
 for n in tem('Senhorio de Cesena'): ren('1375-1377',n,'Estados Papais')   # dos Malatesta em 1378
 for n in tem('Mônaco'): ren('1375-1396',n,um('República de Gênova'))

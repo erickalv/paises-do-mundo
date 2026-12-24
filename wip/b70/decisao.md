@@ -13,7 +13,8 @@
 - **Baviera** de Conrado II, criança, em 1054; nas mãos do rei em 1053 e de 1055 a 1060.
 - **Sul da Itália:** cada cidade bizantina muda na data da queda (Cosenza por volta de 1056, Régio 1060, Taranto 1063, Otranto 1068, Bari e Brindisi 1071).
 - **Sicília:** depois da queda dos cálbidas a ilha fica partida entre os caides; os limites são por cidade. **Palermo** caiu em janeiro de 1072, por isso ainda é muçulmana em 31/dez/1071.
-- **Amalfi** ducado próprio até 1073.
+- **Amalfi** de Guaimar IV de Salerno até 1051 e ducado próprio de 1052 a 1072; Roberto Guiscardo entra em 1073.
+- **Tbilisi** emirado muçulmano (jafáridas e depois os anciãos) até 1067; **Harã e Raqqa** dos numáiridas até 1070.
 
 ## Europa central e oriental
 - **Rus:** a partilha de Yaroslav (1054). Polotsk fica à parte o tempo todo. Vseslav em Kiev em 31/dez/1068. Smolensk e Volínia de Vyacheslav e Igor até 1057 e 1060.

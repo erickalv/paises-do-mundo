@@ -65,12 +65,12 @@ seq('Marca da Áustria',('1050-1054','Marca da Áustria (Adalberto)'),('1055-107
 seq('Marca de Meissen',('1050-1061','Marca de Meissen (Guilherme de Weimar)'),('1062-1066','Marca de Meissen (Oto I)'),('1067','Marca de Meissen (Egberto I)')); seq('Condado de Luxemburgo',('1050-1058','Condado de Luxemburgo (Giselberto)'))
 rt('1050-1065','Obotritas','Obotritas (Gottschalk)')
 corta('1050-1057','POL',None,'Polônia (Casimiro I, o Restaurador)',T_('Polônia'))
-# --- Itália: os normandos da Apúlia (Drogo até agosto de 1051, Hunifredo até agosto de 1057, Roberto Guiscardo, duque desde 1059); bizantinas ainda: Bari e Brindisi até abril de 1071, Otranto até 1068, Taranto até 1063, a Calábria até a queda de Régio (1060); Cápua lombarda até 1058; Amalfi até novembro de 1073
+# --- Itália: os normandos da Apúlia (Drogo até agosto de 1051, Hunifredo até agosto de 1057, Roberto Guiscardo, duque desde 1059); bizantinas ainda: Bari e Brindisi até abril de 1071, Otranto até 1068, Taranto até 1063, a Calábria até a queda de Régio (1060); Cápua lombarda até 1058; Amalfi de Guaimar de Salerno até 1052 e própria até novembro de 1073
 it=lambda *n: adm('ITA',*n); GUI_=um('Ducado da Apúlia'); SI_=um('Condado da Sicília'); TT_=um('Trapani'); SEI=um('Emirado de Siracusa','Siracusa'); HAM=um('Agrigento e Enna')
 COB=it('Bari').intersection(box(16.55,40.75,17.45,41.3)); corta('1050-1070','ITA',COB.union(it('Brindisi')),BIZ,[GUI_]); corta('1050-1067','ITA',it('Lecce'),BIZ,[GUI_]); corta('1050-1062','ITA',it('Taranto'),BIZ,[GUI_])
 corta('1050-1059','ITA',it('Reggio Calabria','Vibo Valentia','Catanzaro','Crotone'),BIZ,[GUI_]); corta('1050-1055','ITA',it('Cosenza'),BIZ,[GUI_])
 for t_,n_ in (('1050','Condado da Apúlia (Drogo)'),('1051-1056','Condado da Apúlia (Hunifredo)'),('1057-1058','Condado da Apúlia (Roberto Guiscardo)')): corta(t_,'ITA',None,n_,[GUI_])
-corta('1050-1072','ITA',bola(14.6,40.63,.09).intersection(NE['ITA']),'Ducado de Amalfi',None)
+corta('1052-1072','ITA',bola(14.6,40.63,.09).intersection(NE['ITA']),'Ducado de Amalfi',None); corta('1050-1051','ITA',bola(14.6,40.63,.09).intersection(NE['ITA']),'Principado de Salerno (Guaimar IV)',None)
 corta('1050-1057','ITA',None,'Principado de Cápua (lombardo)',T_('Principado de Cápua')); corta('1050-1051','ITA',None,'Principado de Salerno (Guaimar IV)',T_('Principado de Salerno'))
 for t_,n_ in (('1050-1051','Bonifácio III'),('1052-1053','Beatriz'),('1054-1068','Beatriz e Godofredo, o Barbudo')): corta(t_,'ITA',None,'Toscana e Canossa ('+n_+')',T_('Toscana e Canossa'))
 # a Sicília dos emires: Palermo até janeiro de 1072, Ibn Mankut no oeste, Ibn al-Hawwas no centro, Ibn al-Thumna em Siracusa e Catânia; os normandos em Messina desde maio de 1061 e em Catânia desde 1071
@@ -107,6 +107,8 @@ corta('1050-1053',quem(KVS),None,YAR,[KVS]); corta('1054-1067 1069-1072',quem(KV
 CUM=um('Cumânia'); LST='Quimaques, quipchaques e oguzes (estepe)'
 corta('1050-1060',quem(CUM),box(51,35,100,62),LST,[CUM]); corta('1050-1060',quem(CUM),None,'Pechenegues, torques e cumanos (estepe)',[CUM])
 # --- Oriente Seljúcida: Tughril até setembro de 1063, Alp Arslan até novembro de 1072
+# Tbilisi: os emires jafáridas e depois os notáveis da cidade até Alp Arslan a tomar (1068); Harã e Raqqa dos numáiridas até os seljúcidas (c. 1081; aqui até 1070). Wikipedia: Emirate of Tbilisi, Numayrid dynasty
+corta('1050-1067','GEO',None,'Emirado de Tbilisi',[MS_]); corta('1050-1070','SYR',None,'Harã e Raqqa (numáiridas)',[MS_])
 corta('1050-1062',quem(MS_),None,'Império Seljúcida (Tughril Beg)',[MS_]); corta('1063-1071',quem(MS_),None,'Império Seljúcida (Alp Arslan)',[MS_])
 # --- Levante: fatímida até Atsiz tomar Ramla (1071) e Jerusalém (1073); Trípoli dos Banu Ammar desde c. 1065-1070, Tiro dos Banu Abi Aqil desde 1070; Alepo fatímida em 1058-1059; Antioquia, Latakia e a margem do Eufrates bizantinas
 FAT=um('Califado Fatímida'); ATS=um('Damasco e Palestina'); FIL=um('Terras de Filareto'); AMR=um('Trípoli (Banu Ammar'); TIR=um('Tiro (Banu','Tiro'); COS=unary_union([bola(35.0,32.7,.32),bola(35.05,33.0,.25)])

@@ -39,7 +39,7 @@ Reggio 15.65 38.11|1059 Império Biz;1060 Ducado da Apú
 Melfi 15.65 41.0|1050 Condado da Apúlia (Dro;1051 Condado da Apúlia (Hun;1057 Condado da Apúlia (Rob;1059 Ducado da Apú
 Salerno 14.77 40.68|1051 Principado de Salerno (Gua;1052 Principado de Salerno (Gis
 Cápua 14.21 41.11|1057 Principado de Cápua (lom;1058 Principado de Cápua (Ricardo I
-Amalfi 14.6 40.63|1050 Ducado de Ama;1072 Ducado de Ama;1073 Ducado da Apú
+Amalfi 14.6 40.63|1051 Principado de Salerno (Gua;1052 Ducado de Ama;1072 Ducado de Ama;1073 Ducado da Apú
 Florença 11.25 43.77|1051 Toscana e Canossa (Bon;1052 Toscana e Canossa (Beatriz);1054 Toscana e Canossa (Beatriz e God;1069 Toscana e Canossa (Beatriz e Mat
 Leão -5.57 42.6|1064 Leão e Castela (Fer;1065 Reino de Leão;1072 Leão e Castela (Afo
 Burgos -3.7 42.34|1050 Leão e Castela (Fer;1065 Reino de Castela;1072 Leão e Castela (Afo
