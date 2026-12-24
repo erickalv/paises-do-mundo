@@ -31,10 +31,10 @@ Sacro Império Romano|1105|1124|Henrique V|imperador|Henry V, Holy Roman Emperor
 Ducado da Baviera (Welf I)|1100|1100|Welf I|duque|Welf I, Duke of Bavaria
 Ducado da Baviera (Welf II)|1101|1119|Welf II|duque|Welf II, Duke of Bavaria
 Ducado da Baviera (Henrique, o Negro)|1120|1124|Henrique, o Negro|duque|Henry IX, Duke of Bavaria
-Marca da Áustria (Leopoldo III, o Santo)|1100|1124|Leopoldo III|marquês|Leopold III, Margrave of Austria
-Marca da Estíria (Otacar II)|1100|1121|Otacar II|marquês|Ottokar II of Styria
-Marca da Estíria (Leopoldo, o Forte)|1122|1124|Leopoldo|marquês|Leopold, Margrave of Styria
-Marca de Meissen (Conrado)|1123|1124|Conrado|marquês|Conrad, Margrave of Meissen
+Marca da Áustria (Leopoldo III, o Santo)|1100|1124|Leopoldo III|margrave|Leopold III, Margrave of Austria
+Marca da Estíria (Otacar II)|1100|1121|Otacar II|margrave|Ottokar II of Styria
+Marca da Estíria (Leopoldo, o Forte)|1122|1124|Leopoldo|margrave|Leopold of Styria
+Marca de Meissen (Conrado)|1123|1124|Conrado|margrave|Conrad, Margrave of Meissen
 Condado de Luxemburgo (Guilherme I)|1100|1124|Guilherme I|conde|William I, Count of Luxembourg
 Ducado da Boêmia|1101|1106|Bořivoj II|duque|Bořivoj II, Duke of Bohemia
 Ducado da Boêmia|1107|1108|Svatopluk|duque|Svatopluk, Duke of Bohemia
@@ -64,14 +64,14 @@ Condado Portucalense (Henrique da Borgonha)|1100|1111|Henrique da Borgonha|conde
 Condado Portucalense (Teresa)|1112|1124|Teresa|condessa|Theresa, Countess of Portugal
 Senhorio de Valência (Jimena Díaz)|1100|1101|Jimena Díaz|senhora|Jimena Díaz
 Taifa de Saragoça (Banu Hud)|1100|1109|Al-Musta'in II|emir|Al-Musta'in II
-Taifa de Maiorca (Mubashir)|1100|1113|Mubashir|emir|Mubashir Nasir al-Dawla
+Taifa de Maiorca (Mubashir)|1100|1113|Mubashir|emir|Taifa of Majorca
 Império Almorávida (Yusuf ibn Tashfin)|1100|1105|Yusuf ibn Tashfin|emir|Yusuf ibn Tashfin
 Império Almorávida (Ali ibn Yusuf)|1106|1124|Ali ibn Yusuf|emir|Ali ibn Yusuf
 Almóadas (Ibn Tumart)|1123|1124|Ibn Tumart|mahdi|Ibn Tumart
 Reino Zirida (Mahdia)|1100|1107|Tamim ibn al-Mu'izz|emir|Tamim ibn al-Mu'izz
 Reino Zirida (Mahdia)|1108|1115|Yahya ibn Tamim|emir|Yahya ibn Tamim
 Reino Zirida (Mahdia)|1116|1120|Ali ibn Yahya|emir|Ali ibn Yahya
-Reino Zirida (Mahdia)|1121|1124|Al-Hasan ibn Ali|emir|Al-Hasan ibn Ali (Zirid)
+Reino Zirida (Mahdia)|1121|1124|Al-Hasan ibn Ali|emir|Zirid dynasty
 Reino da Hungria|1100|1115|Colomano|rei|Coloman, King of Hungary
 Reino da Hungria|1116|1124|Estêvão II|rei|Stephen II of Hungary
 Reino da Dinamarca|1100|1102|Érico I|rei|Eric I of Denmark
@@ -100,7 +100,7 @@ Sultanato de Rum|1100|1106|Kilij Arslan I|sultão|Kilij Arslan I
 Sultanato de Rum|1110|1115|Malik Shah|sultão|Malik Shah of Rum
 Sultanato de Rum|1116|1124|Masud I|sultão|Mesud I
 Emirado Danismêndida (Danismende Gazi)|1100|1103|Danismende Gazi|emir|Danishmend Gazi
-Emirado Danismêndida (Emir Ghazi)|1104|1124|Emir Ghazi|emir|Emir Ghazi Gümüshtigin
+Emirado Danismêndida (Emir Ghazi)|1104|1124|Emir Ghazi|emir|Danishmendids
 Califado Fatímida|1100|1100|Al-Musta'li|califa|Al-Musta'li Billah
 Califado Fatímida|1101|1124|Al-Amir|califa|Al-Amir bi-Ahkam Allah
 Alepo (Ridwan)|1100|1112|Ridwan|emir|Ridwan of Aleppo
@@ -125,7 +125,7 @@ Grande Império Seljúcida (Sanjar)|1118|1124|Sanjar|sultão|Ahmad Sanjar
 Corásmia (Qutb al-Din Muhammad)|1100|1124|Qutb al-Din Muhammad|xá|Muhammad I of Khwarazm
 Reino Ghúrida (Izz al-Din Husayn)|1100|1124|Izz al-Din Husayn|rei|Izz al-Din Husayn
 Império Gaznévida|1100|1114|Masud III|sultão|Mas'ud III of Ghazni
-Império Gaznévida|1115|1115|Shirzad|sultão|Shir-Zad
+Império Gaznévida|1115|1115|Shirzad|sultão|Ghaznavids
 Império Gaznévida|1116|1116|Arslan Shah|sultão|Arslan-Shah of Ghazna
 Império Gaznévida|1117|1124|Bahram Shah|sultão|Bahram-Shah of Ghazna
 Dinastia Song (norte)|1100|1124|Huizong|imperador|Emperor Huizong of Song

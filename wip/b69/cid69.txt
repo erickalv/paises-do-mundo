@@ -1,0 +1,132 @@
+Paris 2.35 48.86|1075 Reino da Fra;1099 Reino da Fra
+Rouen 1.1 49.44|1086 Normandia (Guilherme I da;1087 Normandia (Rob;1095 Normandia (Rob;1096 Normandia (Guilherme II
+Le_Mans .2 48.0|1086 Normandia (Gui;1089 Normandia (Rob;1090 Condado do Maine (Hug;1093 Condado do Maine (Eli;1098 Normandia (Guilherme II
+Angers -.55 47.47|1075 Condado de Anjou (Fulco IV;1099 Condado de Anjou (Fulco IV
+Bordeaux -.58 44.84|1085 Ducado da Aquitânia (Guilherme VIII;1086 Ducado da Aquitânia (Guilherme IX
+Arras 2.77 50.29|1092 Condado de Flandres (Roberto I,;1093 Condado de Flandres (Roberto II
+Rennes -1.68 48.11|1083 Ducado da Bretanha (Hoë;1084 Ducado da Bretanha (Ala
+Toulouse 1.44 43.6|1093 Condado de Toulouse (Guilherme IV;1094 Condado de Toulouse (Rai;1098 Condado de Toulouse (Guilherme IX
+Aix 5.45 43.53|1092 Condado da Provença (Ber;1093 Condado da Provença (Ger
+Besançon 6.02 47.24|1086 Franco-Condado (Guilherme I,;1087 Franco-Condado (Rei;1097 Franco-Condado (Guilherme II
+Londres -.12 51.5|1086 Reino da Inglaterra (Guilherme I);1087 Reino da Inglaterra (Guilherme II
+Carlisle -2.94 54.89|1091 Reino da Esc;1092 Reino da Ing
+Edimburgo -3.19 55.95|1075 Reino da Esc;1099 Reino da Esc
+Elgin -3.32 57.62|1075 Moray;1099 Moray
+Stornoway -6.38 58.21|1078 Reino das Ilhas;1079 Reino das Ilhas (God;1098 Reino das Ilhas (Mag
+Dublin -6.3 53.35|1075 Reino de Dub
+Caernarfon -4.27 53.14|1080 Gwynedd (Tra;1081 Reino da Ing;1094 Gwynedd (Gru
+Carmarthen -4.31 51.86|1077 Deheubarth (Rhys ab;1092 Deheubarth (Rhys ap;1093 Reino da Ing
+Cardiff -3.18 51.48|1092 Morgannwg;1093 Reino da Ing
+Brecon -3.39 51.95|1092 Brycheiniog;1093 Reino da Ing
+Munique 11.58 48.14|1076 Ducado da Baviera (Welf I);1077 Ducado da Baviera (rei;1096 Ducado da Baviera (Welf I)
+Viena 16.37 48.21|1094 Marca da Áustria (Leopoldo II,;1095 Marca da Áustria (Leopoldo III
+Graz 15.44 47.07|1081 Marca da Estíria (Ada;1082 Marca da Estíria (Ota
+Meissen 13.47 51.16|1088 Marca de Meissen (Egb;1089 Marca de Meissen (con
+Schwerin 11.41 53.63|1092 Obotritas (Kru;1093 Obotritas (Hen
+Arkona 13.4 54.55|1075 Rügen;1099 Rügen
+Praga 14.42 50.09|1075 Ducado da Boê;1099 Ducado da Boê
+Cracóvia 19.94 50.06|1078 Polônia (Bol;1079 Polônia (Lad
+Poznań 16.93 52.41|1078 Polônia (Bol;1099 Polônia (Lad
+Gdańsk 18.65 54.35|1075 Pomerélia;1099 Pomerélia
+Kiev 30.52 50.45|1076 Rus de Kiev (Sviatos;1077 Rus de Kiev (Izi;1078 Rus de Kiev (Vse;1093 Rus de Kiev (Sviatop
+Pereiaslavl 31.45 50.07|1077 Terras de Vse;1078 Rus de Kiev (Vse;1093 Terras de Vla
+Chernihiv 31.29 51.49|1076 Rus de Kiev (Sviatos;1077 Terras de Vse;1092 Rus de Kiev (Vse;1093 Terras de Vla;1094 Chernigov
+Novgorod 31.28 58.52|1076 Rus de Kiev (Sviatos;1077 Rus de Kiev (Izi;1092 Rus de Kiev (Vse;1093 Terras de Vla
+Volodymyr 24.32 50.85|1076 Rus de Kiev;1096 Rus de Kiev;1097 Volínia
+Peremyshl 22.77 49.78|1084 Rus de Kiev;1085 Peremyshl
+Polotsk 28.79 55.49|1075 Principado de Pol;1099 Principado de Pol
+Palermo 13.36 38.12|1075 Condado da Sicília (Rogério I);1099 Condado da Sicília (Rogério I)
+Trapani 12.51 38.02|1076 Trapani;1077 Condado da Sic
+Siracusa 15.28 37.07|1085 Emirado de Sir;1086 Condado da Sic
+Noto 15.07 36.89|1090 Emirado de Sir;1091 Condado da Sic
+Agrigento 13.58 37.31|1086 Agrigento;1087 Condado da Sic
+Malta 14.4 35.89|1090 Malta;1091 Condado da Sic
+Salerno 14.77 40.68|1076 Principado de Sal;1077 Ducado da Apúlia (Rob;1085 Ducado da Apúlia (Rog
+Taranto 17.23 40.47|1084 Ducado da Apúlia (Rob;1087 Ducado da Apúlia (Rog;1088 Principado de Tar
+Cápua 14.21 41.11|1077 Principado de Cápua (Ricardo I);1078 Principado de Cápua (Jor;1099 Principado de Cápua (Ricardo II
+Nápoles 14.25 40.85|1075 Ducado de Náp;1099 Ducado de Náp
+Florença 11.25 43.77|1075 Toscana e Canossa (Bea;1076 Toscana e Canossa (Mat
+Toledo -4.02 39.86|1084 Taifa de Tol;1085 Leão e Cas
+Madri -3.7 40.42|1084 Taifa de Tol;1085 Leão e Cas
+Sevilha -5.98 37.39|1090 Taifa de Sev;1091 Império Alm
+Córdova -4.78 37.88|1077 Taifa de Tol;1078 Taifa de Sev;1091 Império Alm
+Granada -3.6 37.18|1089 Taifa de Gra;1090 Império Alm
+Málaga -4.42 36.72|1089 Taifa de Gra;1090 Império Alm
+Almería -2.46 36.84|1090 Taifa de Alm;1091 Império Alm
+Badajoz -6.97 38.88|1093 Taifa de Bad;1094 Império Alm
+Múrcia -1.13 37.99|1077 Taifa de Múr;1078 Taifa de Sev;1091 Império Alm
+Denia .11 38.84|1075 Taifa de Denia;1091 Taifa de Denia;1092 Império Alm
+Valência -.38 39.47|1084 Taifa de Val;1091 Taifa de Val;1094 Senhorio de Valência (El;1099 Senhorio de Valência (Jim
+Saragoça -.88 41.65|1075 Taifa de Sar;1099 Taifa de Sar
+Lérida .63 41.61|1080 Taifa de Sar;1081 Taifa de Lér
+Huesca -.41 42.14|1095 Taifa de Sar;1096 Aragão e Nav
+Pamplona -1.64 42.81|1075 Reino de Pam;1076 Aragão e Navarra (San;1094 Aragão e Navarra (Ped
+Palma 2.75 39.62|1075 Taifa de Den;1076 Taifa de Maiorca (Abd
+Lisboa -9.14 38.72|1092 Taifa de Bad;1093 Leão e Cas;1094 Império Alm
+Santarém -8.68 39.24|1092 Taifa de Bad;1093 Leão e Cas;1096 Condado Port
+Coimbra -8.42 40.21|1095 Leão e Cas;1096 Condado Port
+Zagreb 15.98 45.81|1090 Reino da Cro;1091 Reino da Hun
+Nin 15.18 44.24|1088 Reino da Cro;1096 Reino da Cro;1097 Reino da Hun
+Split 16.44 43.51|1075 Cidades da Dal;1099 Cidades da Dal
+Podgorica 19.26 42.44|1080 Dóclea (Mih;1081 Dóclea (Con
+Novi_Pazar 20.52 43.14|1082 Império Biz;1083 Reino da Sér
+Durazzo 19.45 41.32|1081 Império Biz;1082 Ducado da Apú;1085 Império Biz
+Atenas 23.73 37.98|1075 Império Biz;1099 Império Biz
+Niceia 29.72 40.43|1077 Império Biz;1078 Sultanato de Rum;1096 Sultanato de Rum;1097 Império Biz
+Esmirna 27.14 38.42|1080 Império Biz;1081 Esmirna;1097 Império Biz
+Konya 32.48 37.87|1077 Império Biz;1078 Sultanato de Rum
+Sivas 37.02 39.75|1085 Turcomanos;1086 Emirado Dan
+Malatya 38.31 38.35|1086 Terras de Fil;1087 Melitene
+Tarso 34.9 36.92|1083 Terras de Fil;1084 Sultanato de Rum;1097 Principado de Ant
+Urfa 38.79 37.16|1076 Império Biz;1077 Terras de Fil;1087 Império Selj;1094 Edessa;1098 Condado de Ede
+Antioquia 36.16 36.2|1077 Império Biz;1078 Terras de Fil;1084 Sultanato de Rum;1087 Antioquia;1098 Principado de Ant
+Diyarbakir 40.23 37.91|1084 Emirado Mar;1085 Império Selj;1098 Amid
+Trebizonda 39.72 41.0|1075 Império Biz;1099 Império Biz
+Kars 43.1 40.6|1079 Reino da Geó;1080 Saltú
+Ani 43.57 40.51|1075 Ani;1099 Ani
+Telavi 45.47 41.92|1075 Reino da Caq;1099 Reino da Caq
+Alepo 37.16 36.2|1079 Alepo (mir;1080 Alepo (uqá;1085 Alepo (gov;1095 Alepo (Rid
+Damasco 36.3 33.51|1075 Califado Fat;1076 Damasco e Palestina (Ats;1079 Damasco e Palestina (Tut;1095 Emirado de Dam
+Homs 36.72 34.73|1089 Homs (Kha;1090 Damasco e;1095 Homs (Jan
+Trípoli_do_Líbano 35.85 34.44|1075 Trípoli;1099 Trípoli
+Tiro 35.2 33.27|1088 Tiro;1089 Califado Fat
+Acre 35.07 32.93|1078 Damasco e Palestina (Ats;1088 Damasco e Palestina (Tut;1089 Califado Fat
+Jerusalém 35.23 31.78|1078 Damasco e Palestina (Ats;1079 Damasco e Palestina (Tut;1098 Califado Fat;1099 Reino de Jer
+Ascalão 34.57 31.67|1075 Califado Fat;1099 Califado Fat
+Cairo 31.24 30.05|1075 Califado Fat;1099 Califado Fat
+Bagdá 44.37 33.31|1091 Império Seljúcida (Mal;1092 Império Seljúcida (Bar
+Mosul 43.13 36.34|1095 Mosul (uqá;1096 Mosul (Ker
+Isfahan 51.67 32.65|1091 Império Seljúcida (Mal;1092 Império Seljúcida (Bar
+Merv 61.83 37.6|1091 Império Seljúcida (Mal;1092 Khorasan (Ars;1097 Khorasan (San
+Urgench 59.15 42.3|1091 Império Seljúcida (Mal;1097 Corásmia
+Alamut 50.59 36.44|1089 Império Selj;1090 Estado niz
+Ghazni 68.42 33.55|1075 Império Gaz;1099 Império Gaz
+Samarcanda 66.97 39.65|1088 Canato Caracânida Oci;1089 Canato Caracânida (vas
+Kashgar 75.99 39.47|1075 Canato Car;1099 Canato Car
+Lahore 74.34 31.55|1075 Império Gaz;1099 Império Gaz
+Kannauj 79.9 27.0|1088 Kannauj;1089 Reino Gah
+Benares 83.0 25.32|1088 Kalachuris;1089 Reino Gah
+Malda 88.14 25.0|1081 Varendra;1082 Império Pala
+Patna 85.14 25.59|1075 Império Pala;1099 Império Pala
+Cuttack 85.88 20.46|1075 Utkala;1099 Utkala
+Kalyani 77.0 17.87|1075 Império Chaluk;1099 Império Chaluk
+Vijayawada 80.63 16.51|1075 Império Cho;1099 Império Cho
+Thanjavur 79.13 10.79|1075 Império Cho;1099 Império Cho
+Polonnaruwa 81.0 7.94|1075 Reino de Pol;1099 Reino de Pol
+Pagan 94.86 21.17|1075 Reino de Pag;1099 Reino de Pag
+Angkor 103.87 13.41|1075 Império Khm;1099 Império Khm
+Hanói 105.85 21.03|1075 Đại Việt (dinastia Lý;1099 Đại Việt (dinastia Lý
+Pequim 116.4 39.9|1075 Dinastia Liao;1099 Dinastia Liao
+Kaifeng 114.35 34.8|1075 Dinastia Song;1099 Dinastia Song
+Lanzhou 103.83 36.06|1080 Xia;1081 Dinastia Song
+Yinchuan 106.23 38.48|1075 Xia;1099 Xia
+Sanaa 44.2 15.36|1085 Reino Sulayhida (al;1086 Reino Sulayhida (rai;1098 Reino Sul;1099 Sanaa
+Áden 45.03 12.8|1082 Reino Sul;1083 Áden
+Marraquexe -8.0 31.63|1075 Império Alm;1099 Império Alm
+Tânger -5.8 35.77|1076 Ceuta;1079 Império Alm
+Ceuta -5.31 35.89|1082 Ceuta;1083 Império Alm
+Tlemcen -1.32 34.88|1079 Tlemcen;1081 Império Alm
+Argel 3.06 36.75|1081 Reino Ham;1082 Império Alm
+Sfax 10.76 34.74|1075 Sfax;1098 Sfax
+Mahdia 11.03 35.5|1075 Reino Zir;1099 Reino Zir
+Koumbi_Saleh -7.97 15.77|1075 Império de Gana;1099 Império de Gana

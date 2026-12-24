@@ -8,3 +8,4 @@ passo 59 1325 60; passo 60 1300 61; passo 61 1275 62; passo 62 1250 63; passo 63
 passo 64 1200 65
 passo 65 1175 66
 passo 66 1150 67; passo 67 1125 68
+passo 68 1100 69
