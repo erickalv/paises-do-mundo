@@ -1,0 +1,160 @@
+Reino da França|1100|1107|Filipe I|rei|Philip I of France
+Reino da França|1108|1124|Luís VI|rei|Louis VI of France
+Reino da Inglaterra (Henrique I)|1100|1124|Henrique I|rei|Henry I of England
+Normandia (Roberto Curthose)|1100|1105|Roberto Curthose|duque|Robert Curthose
+Normandia (Henrique I da Inglaterra)|1105|1124|Henrique I|duque|Henry I of England
+Condado do Maine (Elias de La Flèche)|1100|1109|Elias I|conde|Elias I, Count of Maine
+Condado de Anjou (Fulco IV)|1100|1108|Fulco IV|conde|Fulk IV, Count of Anjou
+Condado de Anjou (Fulco V)|1109|1124|Fulco V|conde|Fulk, King of Jerusalem
+Ducado da Aquitânia (Guilherme IX)|1100|1124|Guilherme IX|duque|William IX, Duke of Aquitaine
+Condado de Flandres (Roberto II)|1100|1110|Roberto II|conde|Robert II, Count of Flanders
+Condado de Flandres (Balduíno VII)|1111|1118|Balduíno VII|conde|Baldwin VII, Count of Flanders
+Condado de Flandres (Carlos, o Bom)|1119|1124|Carlos, o Bom|conde|Charles the Good
+Ducado da Bretanha (Alano IV)|1100|1111|Alano IV|duque|Alan IV, Duke of Brittany
+Ducado da Bretanha (Conan III)|1112|1124|Conan III|duque|Conan III, Duke of Brittany
+Condado da Provença (Gerberga)|1100|1111|Gerberga|condessa|Gerberga, Countess of Provence
+Condado da Provença (Raimundo Berengário I)|1112|1124|Raimundo Berengário III de Barcelona|conde|Ramon Berenguer III, Count of Barcelona
+Franco-Condado (Guilherme II)|1100|1124|Guilherme II|conde|William II, Count of Burgundy
+Condado de Toulouse (Bertrando)|1100|1108|Bertrando|conde|Bertrand, Count of Toulouse
+Condado de Toulouse (Afonso Jordão)|1109|1113|Afonso Jordão|conde|Alfonso Jordan
+Condado de Toulouse (Guilherme IX da Aquitânia)|1114|1119|Guilherme IX|duque da Aquitânia|William IX, Duke of Aquitaine
+Condado de Toulouse (Afonso Jordão)|1120|1124|Afonso Jordão|conde|Alfonso Jordan
+Reino da Escócia|1100|1106|Edgar|rei|Edgar, King of Scotland
+Reino da Escócia|1107|1123|Alexandre I|rei|Alexander I of Scotland
+Reino da Escócia|1124|1124|Davi I|rei|David I of Scotland
+Reino das Ilhas (Magno III da Noruega)|1100|1102|Magno III|rei|Magnus Barefoot
+Gwynedd (Gruffudd ap Cynan)|1100|1124|Gruffudd ap Cynan|rei|Gruffudd ap Cynan
+Powys (Maredudd ap Bleddyn)|1116|1124|Maredudd ap Bleddyn|príncipe|Maredudd ap Bleddyn
+Deheubarth (Gruffydd ap Rhys)|1116|1124|Gruffydd ap Rhys|príncipe|Gruffydd ap Rhys
+Sacro Império Romano|1100|1104|Henrique IV|imperador|Henry IV, Holy Roman Emperor
+Sacro Império Romano|1105|1124|Henrique V|imperador|Henry V, Holy Roman Emperor
+Ducado da Baviera (Welf I)|1100|1100|Welf I|duque|Welf I, Duke of Bavaria
+Ducado da Baviera (Welf II)|1101|1119|Welf II|duque|Welf II, Duke of Bavaria
+Ducado da Baviera (Henrique, o Negro)|1120|1124|Henrique, o Negro|duque|Henry IX, Duke of Bavaria
+Marca da Áustria (Leopoldo III, o Santo)|1100|1124|Leopoldo III|marquês|Leopold III, Margrave of Austria
+Marca da Estíria (Otacar II)|1100|1121|Otacar II|marquês|Ottokar II of Styria
+Marca da Estíria (Leopoldo, o Forte)|1122|1124|Leopoldo|marquês|Leopold, Margrave of Styria
+Marca de Meissen (Conrado)|1123|1124|Conrado|marquês|Conrad, Margrave of Meissen
+Condado de Luxemburgo (Guilherme I)|1100|1124|Guilherme I|conde|William I, Count of Luxembourg
+Ducado da Boêmia|1101|1106|Bořivoj II|duque|Bořivoj II, Duke of Bohemia
+Ducado da Boêmia|1107|1108|Svatopluk|duque|Svatopluk, Duke of Bohemia
+Ducado da Boêmia|1109|1124|Vladislau I|duque|Vladislaus I, Duke of Bohemia
+Obotritas (Henrique de Lübeck)|1100|1124|Henrique|príncipe|Henry (Obotrite prince)
+Polônia (Ladislau I Herman)|1100|1101|Ladislau I Herman|duque|Władysław I Herman
+Polônia (Boleslau III, o Boca-Torta)|1102|1124|Boleslau III|duque|Bolesław III Wrymouth
+Grande Polônia e Mazóvia (Zbigniew)|1102|1106|Zbigniew|duque|Zbigniew of Poland
+Condado da Sicília (Rogério I)|1100|1100|Rogério I|conde|Roger I of Sicily
+Condado da Sicília (Simão)|1101|1104|Simão|conde|Simon, Count of Sicily
+Condado da Sicília (Rogério II)|1105|1124|Rogério II|conde|Roger II of Sicily
+Ducado da Apúlia (Rogério Borsa)|1100|1110|Rogério Borsa|duque|Roger Borsa
+Ducado da Apúlia (Guilherme II)|1111|1124|Guilherme II|duque|William II, Duke of Apulia
+Principado de Taranto (Boemundo I)|1100|1110|Boemundo I|príncipe|Bohemond I of Antioch
+Principado de Taranto (Boemundo II)|1111|1124|Boemundo II|príncipe|Bohemond II of Antioch
+Principado de Cápua (Ricardo II)|1100|1105|Ricardo II|príncipe|Richard II of Capua
+Principado de Cápua (Roberto I)|1106|1119|Roberto I|príncipe|Robert I of Capua
+Principado de Cápua (Jordão II)|1120|1124|Jordão II|príncipe|Jordan II of Capua
+Bari (Grimoaldo)|1118|1124|Grimoaldo|príncipe|Grimoald, Prince of Bari
+Toscana e Canossa (Matilde)|1100|1114|Matilde de Canossa|marquesa|Matilda of Tuscany
+Leão e Castela (Afonso VI)|1100|1108|Afonso VI|rei|Alfonso VI of León and Castile
+Leão e Castela (Urraca)|1109|1124|Urraca|rainha|Urraca of León and Castile
+Aragão e Navarra (Pedro I)|1100|1103|Pedro I|rei|Peter I of Aragon and Navarre
+Aragão e Navarra (Afonso I, o Batalhador)|1104|1124|Afonso I|rei|Alfonso the Battler
+Condado de Barcelona|1100|1124|Raimundo Berengário III|conde|Ramon Berenguer III, Count of Barcelona
+Condado Portucalense (Henrique da Borgonha)|1100|1111|Henrique da Borgonha|conde|Henry, Count of Portugal
+Condado Portucalense (Teresa)|1112|1124|Teresa|condessa|Theresa, Countess of Portugal
+Senhorio de Valência (Jimena Díaz)|1100|1101|Jimena Díaz|senhora|Jimena Díaz
+Taifa de Saragoça (Banu Hud)|1100|1109|Al-Musta'in II|emir|Al-Musta'in II
+Taifa de Maiorca (Mubashir)|1100|1113|Mubashir|emir|Mubashir Nasir al-Dawla
+Império Almorávida (Yusuf ibn Tashfin)|1100|1105|Yusuf ibn Tashfin|emir|Yusuf ibn Tashfin
+Império Almorávida (Ali ibn Yusuf)|1106|1124|Ali ibn Yusuf|emir|Ali ibn Yusuf
+Almóadas (Ibn Tumart)|1123|1124|Ibn Tumart|mahdi|Ibn Tumart
+Reino Zirida (Mahdia)|1100|1107|Tamim ibn al-Mu'izz|emir|Tamim ibn al-Mu'izz
+Reino Zirida (Mahdia)|1108|1115|Yahya ibn Tamim|emir|Yahya ibn Tamim
+Reino Zirida (Mahdia)|1116|1120|Ali ibn Yahya|emir|Ali ibn Yahya
+Reino Zirida (Mahdia)|1121|1124|Al-Hasan ibn Ali|emir|Al-Hasan ibn Ali (Zirid)
+Reino da Hungria|1100|1115|Colomano|rei|Coloman, King of Hungary
+Reino da Hungria|1116|1124|Estêvão II|rei|Stephen II of Hungary
+Reino da Dinamarca|1100|1102|Érico I|rei|Eric I of Denmark
+Reino da Dinamarca|1104|1124|Niels|rei|Niels, King of Denmark
+Reino da Noruega|1100|1102|Magno III|rei|Magnus Barefoot
+Reino da Noruega|1103|1124|Sigurdo I|rei|Sigurd the Crusader
+Reino da Sérvia|1100|1111|Vukan|grão-príncipe|Vukan, Grand Prince of Serbia
+Reino da Sérvia|1112|1124|Uroš I|grão-príncipe|Uroš I, Grand Prince of Serbia
+Dóclea (Constantino Bodin)|1100|1100|Constantino Bodin|rei|Constantine Bodin
+Império Bizantino|1100|1117|Aleixo I Comneno|imperador|Alexios I Komnenos
+Império Bizantino|1118|1124|João II Comneno|imperador|John II Komnenos
+Reino de Jerusalém|1100|1117|Balduíno I|rei|Baldwin I of Jerusalem
+Reino de Jerusalém|1118|1124|Balduíno II|rei|Baldwin II of Jerusalem
+Condado de Edessa (Balduíno II)|1100|1117|Balduíno de Bourcq|conde|Baldwin II of Jerusalem
+Condado de Edessa (Joscelino I)|1119|1124|Joscelino I|conde|Joscelin I, Count of Edessa
+Principado de Antioquia|1100|1110|Boemundo I|príncipe|Bohemond I of Antioch
+Condado de Trípoli|1109|1111|Bertrando|conde|Bertrand, Count of Toulouse
+Condado de Trípoli|1112|1124|Pons|conde|Pons, Count of Tripoli
+Armênios da Cilícia (Constantino I)|1100|1101|Constantino I|senhor|Constantine I, Prince of Armenia
+Armênios da Cilícia (Toros I)|1102|1124|Thoros I|senhor|Thoros I, Prince of Armenia
+Kaysun e Raban (Kogh Vasil)|1100|1111|Kogh Vasil|senhor|Kogh Vasil
+Reino da Geórgia|1100|1124|Davi IV|rei|David IV of Georgia
+Reino da Caquétia e Herécia|1100|1101|Kvirike IV|rei|Kvirike IV of Kakheti
+Reino da Caquétia e Herécia|1102|1103|Aghsartan II|rei|Aghsartan II of Kakheti
+Sultanato de Rum|1100|1106|Kilij Arslan I|sultão|Kilij Arslan I
+Sultanato de Rum|1110|1115|Malik Shah|sultão|Malik Shah of Rum
+Sultanato de Rum|1116|1124|Masud I|sultão|Mesud I
+Emirado Danismêndida (Danismende Gazi)|1100|1103|Danismende Gazi|emir|Danishmend Gazi
+Emirado Danismêndida (Emir Ghazi)|1104|1124|Emir Ghazi|emir|Emir Ghazi Gümüshtigin
+Califado Fatímida|1100|1100|Al-Musta'li|califa|Al-Musta'li Billah
+Califado Fatímida|1101|1124|Al-Amir|califa|Al-Amir bi-Ahkam Allah
+Alepo (Ridwan)|1100|1112|Ridwan|emir|Ridwan of Aleppo
+Homs (Janah al-Dawla)|1100|1102|Janah al-Dawla|emir|Janah ad-Dawla
+Emirado de Damasco (Duqaq)|1100|1103|Duqaq|emir|Duqaq
+Emirado de Damasco (búridas)|1104|1124|Toghtekin|atabei|Toghtekin
+Hillah (Banu Mazyad)|1101|1107|Sadaqa|emir|Banu Mazyad
+Mosul (Kerbogha)|1100|1101|Kerbogha|atabei|Kerbogha
+Mosul (Jikirmish)|1102|1105|Jikirmish|atabei|Jikirmish
+Mosul (Jawali)|1106|1107|Jawali Saqawa|atabei|Jawali Saqawa
+Mosul (Mawdud)|1108|1112|Mawdud|atabei|Mawdud
+Reino Sulayhida (rainha Arwa)|1100|1124|Arwa|rainha|Arwa al-Sulayhi
+Califado Abássida|1100|1117|Al-Mustazhir|califa|Al-Mustazhir
+Califado Abássida|1118|1124|Al-Mustarshid|califa|Al-Mustarshid
+Estado nizari (Alamut)|1100|1123|Hassan-i Sabbah|dai|Hasan-i Sabbah
+Estado nizari (Alamut)|1124|1124|Buzurg-Ummid|dai|Kiya Buzurg-Ummid
+Império Seljúcida (Barkiyaruq)|1100|1104|Barkiyaruq|sultão|Berkyaruq
+Império Seljúcida (Muhammad I)|1105|1117|Muhammad I|sultão|Muhammad I Tapar
+Sultanato Seljúcida do Iraque|1118|1124|Mahmud II|sultão|Mahmud II (Seljuk sultan)
+Khorasan (Sanjar, malique seljúcida)|1100|1117|Sanjar|malique|Ahmad Sanjar
+Grande Império Seljúcida (Sanjar)|1118|1124|Sanjar|sultão|Ahmad Sanjar
+Corásmia (Qutb al-Din Muhammad)|1100|1124|Qutb al-Din Muhammad|xá|Muhammad I of Khwarazm
+Reino Ghúrida (Izz al-Din Husayn)|1100|1124|Izz al-Din Husayn|rei|Izz al-Din Husayn
+Império Gaznévida|1100|1114|Masud III|sultão|Mas'ud III of Ghazni
+Império Gaznévida|1115|1115|Shirzad|sultão|Shir-Zad
+Império Gaznévida|1116|1116|Arslan Shah|sultão|Arslan-Shah of Ghazna
+Império Gaznévida|1117|1124|Bahram Shah|sultão|Bahram-Shah of Ghazna
+Dinastia Song (norte)|1100|1124|Huizong|imperador|Emperor Huizong of Song
+Dinastia Liao (quitanos)|1100|1100|Daozong|imperador|Emperor Daozong of Liao
+Dinastia Liao (quitanos)|1101|1121|Tianzuo|imperador|Emperor Tianzuo of Liao
+Dinastia Liao (Tianzuo, em fuga)|1122|1124|Tianzuo|imperador|Emperor Tianzuo of Liao
+Dinastia Jin|1115|1122|Aguda (Taizu)|imperador|Emperor Taizu of Jin
+Dinastia Jin|1123|1124|Taizong|imperador|Emperor Taizong of Jin
+Xia Ocidental (tangutes)|1100|1124|Chongzong|imperador|Emperor Chongzong of Western Xia
+Terras de Vladimir Monômaco (Pereiaslavl, Smolensk, Rostov e Novgorod)|1100|1112|Vladimir Monômaco|príncipe|Vladimir II Monomakh
+Rus de Kiev (Sviatopolk II)|1100|1112|Sviatopolk II|grão-príncipe|Sviatopolk II of Kiev
+Rus de Kiev (Vladimir Monômaco)|1113|1124|Vladimir II Monômaco|grão-príncipe|Vladimir II Monomakh
+Principado de Minsk|1101|1118|Gleb|príncipe|Gleb Vseslavich
+Reino Gahadavala de Kannauj|1100|1102|Chandradeva|rei|Chandradeva
+Reino Gahadavala de Kannauj|1114|1124|Govindachandra|rei|Govindachandra (Gahadavala dynasty)
+Império Pala|1100|1124|Ramapala|rei|Ramapala
+Reino Paramara de Malwa|1100|1124|Naravarman|rei|Naravarman
+Reino Solanki de Guzerate|1100|1124|Jayasimha Siddharaja|rei|Jayasimha Siddharaja
+Reino Chahamana de Ajmer|1113|1124|Ajayaraja II|rei|Ajayaraja II
+Império Chalukya de Kalyani|1100|1124|Vikramaditya VI|imperador|Vikramaditya VI
+Reino Hoysala|1108|1124|Vishnuvardhana|rei|Vishnuvardhana
+Reino dos Ganga Orientais (Orissa)|1100|1124|Anantavarman Chodaganga|rei|Anantavarman Chodaganga
+Império Chola|1100|1121|Kulothunga I|imperador|Kulottunga I
+Império Chola|1122|1124|Vikrama Chola|imperador|Vikrama Chola
+Reino de Polonnaruwa (Vijayabahu I)|1100|1109|Vijayabahu I|rei|Vijayabahu I of Polonnaruwa
+Reino de Polonnaruwa (Vikramabahu I)|1111|1124|Vikramabahu I|rei|Vikramabahu I of Polonnaruwa
+Império Khmer|1100|1106|Jayavarman VI|rei|Jayavarman VI
+Império Khmer|1107|1112|Dharanindravarman I|rei|Dharanindravarman I
+Império Khmer|1113|1124|Suryavarman II|rei|Suryavarman II
+Reino de Pagan|1100|1111|Kyansittha|rei|Kyansittha
+Reino de Pagan|1113|1124|Alaungsithu|rei|Alaungsithu
+Đại Việt (dinastia Lý)|1100|1124|Lý Nhân Tông|imperador|Lý Nhân Tông

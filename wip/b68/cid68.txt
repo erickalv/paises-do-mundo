@@ -1,0 +1,127 @@
+Paris 2.35 48.86|1100 Reino da Fra;1124 Reino da Fra
+Rouen 1.1 49.44|1104 Normandia (Rob;1106 Normandia (Hen;1124 Normandia (Hen
+Le_Mans .2 48.0|1109 Condado do Maine (Eli;1110 Condado de Anjou (Fulco V
+Angers -.55 47.47|1108 Condado de Anjou (Fulco IV;1109 Condado de Anjou (Fulco V;1124 Condado de Anjou (Fulco V
+Bordeaux -.58 44.84|1100 Ducado da Aquitânia (Guilherme IX;1124 Ducado da Aquitânia (Guilherme IX
+Arras 2.77 50.29|1110 Condado de Flandres (Rob;1111 Condado de Flandres (Bal;1118 Condado de Flandres (Bal;1119 Condado de Flandres (Car
+Rennes -1.68 48.11|1111 Ducado da Bretanha (Ala;1112 Ducado da Bretanha (Con
+Toulouse 1.44 43.6|1107 Condado de Toulouse (Ber;1112 Condado de Toulouse (Afo;1114 Condado de Toulouse (Gui;1124 Condado de Toulouse (Afo
+Aix 5.45 43.53|1111 Condado da Provença (Ger;1112 Condado da Provença (Rai
+Besançon 6.02 47.24|1100 Franco-Condado (Gui;1124 Franco-Condado (Gui
+Londres -.12 51.5|1100 Reino da Inglaterra (Hen;1124 Reino da Inglaterra (Hen
+Carlisle -2.94 54.89|1100 Reino da Ing;1124 Reino da Ing
+Edimburgo -3.19 55.95|1100 Reino da Esc;1124 Reino da Esc
+Elgin -3.32 57.62|1100 Moray;1124 Moray
+Wigtown -4.6 54.88|1100 Galloway;1124 Galloway
+Stornoway -6.38 58.21|1102 Reino das Ilhas (Mag;1103 Reino das Ilhas;1124 Reino das Ilhas
+Dublin -6.3 53.35|1124 Reino de Dub
+Galway -8.9 53.3|1100 Reinos ga;1124 Reinos ga
+Caernarfon -4.27 53.14|1100 Gwynedd (Gru;1124 Gwynedd (Gru
+Munique 11.58 48.14|1100 Ducado da Baviera (Welf I);1101 Ducado da Baviera (Welf II;1119 Ducado da Baviera (Welf II;1120 Ducado da Baviera (Hen
+Viena 16.37 48.21|1100 Marca da Áustria (Leopoldo III;1124 Marca da Áustria (Leopoldo III
+Graz 15.44 47.07|1121 Marca da Estíria (Ota;1122 Marca da Estíria (Leo
+Meissen 13.47 51.16|1122 Marca de Meissen (con;1123 Marca de Meissen (Con
+Brandemburgo 12.55 52.41|1100 Hevélios;1124 Hevélios
+Schwerin 11.41 53.63|1100 Obotritas (Hen;1124 Obotritas (Hen
+Arkona 13.4 54.55|1100 Rügen;1124 Rügen
+Praga 14.42 50.09|1100 Ducado da Boê;1124 Ducado da Boê
+Cracóvia 19.94 50.06|1101 Polônia (Lad;1102 Polônia (Bol;1124 Polônia (Bol
+Poznań 16.93 52.41|1101 Polônia (Lad;1102 Grande Polônia;1105 Grande Polônia;1107 Polônia (Bol
+Szczecin 14.55 53.43|1100 Pomerânios;1124 Ducado da Pom
+Gdańsk 18.65 54.35|1100 Pomerélia;1120 Polônia (Bol
+Kiev 30.52 50.45|1112 Rus de Kiev (Svi;1113 Rus de Kiev (Vla;1124 Rus de Kiev (Vla
+Pereiaslavl 31.45 50.07|1112 Terras de Vlad;1113 Rus de Kiev (Vla
+Novgorod 31.28 58.52|1112 Terras de Vlad;1113 Rus de Kiev (Vla
+Volodymyr 24.32 50.85|1100 Rus de Kiev (Svi;1112 Rus de Kiev (Svi;1119 Rus de Kiev (Vla
+Polotsk 28.79 55.49|1100 Principado de Pol;1124 Principado de Pol
+Minsk 27.56 53.9|1101 Principado de Min;1118 Principado de Min;1119 Rus de Kiev (Vla
+Chernihiv 31.29 51.49|1100 Chernigov;1124 Chernigov
+Peremyshl 22.77 49.78|1100 Peremyshl;1124 Peremyshl
+Palermo 13.36 38.12|1100 Condado da Sicília (Rogério I);1101 Condado da Sicília (Sim;1104 Condado da Sicília (Sim;1105 Condado da Sicília (Rogério II
+Salerno 14.77 40.68|1110 Ducado da Apúlia (Rog;1111 Ducado da Apúlia (Gui
+Taranto 17.23 40.47|1110 Principado de Taranto (Boemundo I);1111 Principado de Taranto (Boemundo II
+Bari 16.87 41.12|1110 Principado de Tar;1118 Bari
+Cápua 14.21 41.11|1105 Principado de Cápua (Ric;1106 Principado de Cápua (Rob;1120 Principado de Cápua (Jor
+Nápoles 14.25 40.85|1100 Ducado de Náp;1124 Ducado de Náp
+Florença 11.25 43.77|1100 Toscana e Can;1114 Toscana e Can;1115 Marca da Tos
+Veneza 12.33 45.44|1100 República de Ven;1124 República de Ven
+Toledo -4.02 39.86|1108 Leão e Castela (Afo;1109 Leão e Castela (Urr
+Saragoça -.88 41.65|1109 Taifa de Sar;1110 Império Almorávida (Ali;1118 Aragão e Nav
+Pamplona -1.64 42.81|1103 Aragão e Navarra (Ped;1104 Aragão e Navarra (Afo
+Barcelona 2.17 41.39|1100 Condado de Bar;1124 Condado de Bar
+Lérida .63 41.61|1101 Taifa de Lér;1102 Império Alm
+Valência -.38 39.47|1101 Senhorio de Val;1102 Império Alm
+Albarracín -1.44 40.41|1103 Taifa de Alb;1104 Império Alm
+Alpuente -1.01 39.88|1105 Taifa de Alp;1106 Império Alm
+Palma 2.75 39.62|1113 Taifa de Mai;1116 Império Alm
+Sevilha -5.98 37.39|1105 Império Almorávida (Yus;1106 Império Almorávida (Ali
+Lisboa -9.14 38.72|1100 Império Alm;1124 Império Alm
+Santarém -8.68 39.24|1110 Condado Port;1111 Império Alm
+Coimbra -8.42 40.21|1111 Condado Portucalense (Hen;1112 Condado Portucalense (Ter
+Zagreb 15.98 45.81|1100 Reino da Hun;1124 Reino da Hun
+Split 16.44 43.51|1100 Cidades da Dal;1105 Reino da Hun
+Zadar 15.23 44.12|1100 Cidades da Dal;1105 Reino da Hun;1118 República de Ven
+Podgorica 19.26 42.44|1100 Dóclea (Con;1102 Dóclea (suc
+Pristina 21.16 42.66|1100 Império Biz;1124 Império Biz
+Novi_Pazar 20.52 43.14|1101 Reino da Sér;1124 Reino da Sér
+Atenas 23.73 37.98|1100 Império Biz;1124 Império Biz
+Konya 32.48 37.87|1100 Sultanato de Rum;1124 Sultanato de Rum
+Sivas 37.02 39.75|1103 Emirado Danismêndida (Dan;1104 Emirado Danismêndida (Emi
+Malatya 38.31 38.35|1100 Melitene
+Harput 39.25 38.71|1100 Harput
+Kaysun 37.86 37.58|1111 Kaysun;1118 Condado de Ede
+Urfa 38.79 37.16|1117 Condado de Edessa (Bal;1119 Condado de Edessa (Jos
+Antioquia 36.16 36.2|1100 Principado de Ant;1124 Principado de Ant
+Trebizonda 39.72 41.0|1100 Império Biz;1124 Império Biz
+Telavi 45.47 41.92|1103 Reino da Caq;1104 Reino da Geó
+Lori 44.43 41.0|1117 Reino de Tash;1118 Reino da Geó
+Tbilisi 44.8 41.7|1121 Tbilisi;1122 Reino da Geó
+Alepo 37.16 36.2|1112 Alepo (Rid;1113 Alepo (fil;1118 Alepo (art
+Damasco 36.3 33.51|1103 Emirado de Damasco (Duq;1104 Emirado de Damasco (bú
+Homs 36.72 34.73|1102 Homs;1103 Emirado de Dam
+Trípoli_do_Líbano 35.85 34.44|1108 Trípoli (Ban;1109 Condado de Trí
+Acre 35.07 32.93|1103 Califado Fat;1104 Reino de Jer
+Beirute 35.5 33.89|1109 Califado Fat;1110 Reino de Jer
+Tiro 35.2 33.27|1123 Califado Fat;1124 Reino de Jer
+Jerusalém 35.23 31.78|1100 Reino de Jer;1124 Reino de Jer
+Ascalão 34.57 31.67|1100 Califado Fat;1124 Califado Fat
+Cairo 31.24 30.05|1100 Califado Fat;1124 Califado Fat
+Hillah 44.43 32.48|1107 Hillah
+Bagdá 44.37 33.31|1104 Império Seljúcida (Bar;1105 Império Seljúcida (Muh;1118 Sultanato Sel
+Mosul 43.13 36.34|1101 Mosul (Ker;1102 Mosul (Jik;1106 Mosul (Jaw;1108 Mosul (Maw;1113 Mosul (gov
+Isfahan 51.67 32.65|1104 Império Seljúcida (Bar;1117 Império Seljúcida (Muh;1118 Sultanato Sel
+Merv 61.83 37.6|1117 Khorasan;1118 Grande Império Sel
+Ghazni 68.42 33.55|1100 Império Gaz;1124 Império Gaz
+Samarcanda 66.97 39.65|1100 Canato Car;1124 Canato Car
+Urgench 59.15 42.3|1100 Corásmia (Qut;1124 Corásmia (Qut
+Kashgar 75.99 39.47|1100 Canato Car;1124 Canato Car
+Lahore 74.34 31.55|1100 Império Gaz;1124 Império Gaz
+Délhi 77.21 28.65|1100 Tomaras;1124 Tomaras
+Ajmer 74.64 26.45|1112 Reino Chahamana de Sak;1113 Reino Chahamana de Ajm
+Ujjain 75.78 23.18|1100 Reino Par;1124 Reino Par
+Malda 88.14 25.0|1100 Império Pala;1124 Império Pala
+Daca 90.41 23.71|1100 Vanga;1124 Vanga
+Cuttack 85.88 20.46|1100 Utkala;1114 Reino dos Gan
+Kalyani 77.0 17.87|1100 Império Chaluk;1124 Império Chaluk
+Vijayawada 80.63 16.51|1117 Império Cho;1124 Vengi
+Kochi 76.3 9.97|1100 Reino Che;1121 Reino Che
+Thanjavur 79.13 10.79|1100 Império Cho;1124 Império Cho
+Polonnaruwa 81.0 7.94|1109 Reino de Polonnaruwa (Vij;1111 Reino de Polonnaruwa (Vik
+Pagan 94.86 21.17|1100 Reino de Pag;1124 Reino de Pag
+Angkor 103.87 13.41|1100 Império Khm;1124 Império Khm
+Hanói 105.85 21.03|1100 Đại Việt (dinastia Lý;1124 Đại Việt (dinastia Lý
+Surabaia 112.73 -7.25|1100 Reino de Jan;1124 Reino de Jan
+Pequim 116.4 39.9|1121 Dinastia Liao;1122 Dinastia Jin;1123 Dinastia Song
+Harbin 126.6 45.75|1114 Jurch;1115 Dinastia Jin
+Shenyang 123.43 41.8|1115 Dinastia Liao;1116 Dinastia Jin
+Datong 113.3 40.08|1121 Dinastia Liao;1122 Dinastia Jin
+Kaifeng 114.35 34.8|1100 Dinastia Song;1124 Dinastia Song
+Xining 101.77 36.62|1103 Tsongkha;1104 Dinastia Song
+Yinchuan 106.23 38.48|1100 Xia;1124 Xia
+Sanaa 44.2 15.36|1100 Sanaa (ham;1124 Sanaa (ham
+Taizz 44.02 13.58|1100 Reino Sul;1124 Reino Sul
+Marraquexe -8.0 31.63|1105 Império Almorávida (Yus;1124 Império Almorávida (Ali
+Tinmel -8.23 30.98|1122 Império Alm;1124 Almóadas
+Mahdia 11.03 35.5|1100 Reino Zir;1124 Reino Zir
+Lalibela 39.04 12.03|1100 Reino da Eti;1124 Reino da Eti
+Koumbi_Saleh -7.97 15.77|1100 Império de Gana;1124 Império de Gana

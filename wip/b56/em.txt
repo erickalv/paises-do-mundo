@@ -122,10 +122,10 @@ remenda 1470 1471 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
 remenda 1472 1473 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
 remenda 1474 1474 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
 remenda 1475 1477 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
-remenda 1439 1440 Império Otomano -> Despotado da Sérvia 0.16
-remenda 1441 1441 Império Otomano -> Terras dos Kosača (Hum) 0.16
-remenda 1442 1442 Império Otomano -> Terras dos Kosača (Hum) 0.15
-remenda 1443 1443 Império Otomano -> Terras dos Kosača (Hum) 0.15
+remenda 1439 1440 Império Otomano/Império Otomano (Mehmed  -> Despotado da Sérvia 0.16
+remenda 1441 1441 Império Otomano/Império Otomano (Mehmed  -> Terras dos Kosača (Hum) 0.16
+remenda 1442 1442 Império Otomano/Império Otomano (Mehmed  -> Terras dos Kosača (Hum) 0.15
+remenda 1443 1443 Império Otomano/Império Otomano (Mehmed  -> Terras dos Kosača (Hum) 0.15
 remenda 1400 1401 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
 remenda 1402 1410 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
 remenda 1411 1411 Despotado da Sérvia/Principado da Zeta ( -> Cattaro (Kotor, cidade autônoma) 0.03
@@ -164,39 +164,112 @@ remenda 1444 1447 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sé
 remenda 1448 1448 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
 remenda 1449 1449 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
 remenda 1450 1450 Principado da Zeta (Crnojević)/Príncipe- -> Despotado da Sérvia 0.24
-remenda 1400 1401 Império Otomano -> República de Veneza 0.82
-remenda 1413 1413 Império Otomano -> República de Veneza 0.82
-remenda 1414 1414 Império Otomano -> República de Veneza 0.82
-remenda 1415 1415 Império Otomano -> República de Veneza 0.82
-remenda 1416 1416 Império Otomano -> República de Veneza 0.82
-remenda 1417 1417 Império Otomano -> República de Veneza 0.82
-remenda 1418 1419 Império Otomano -> República de Veneza 0.82
-remenda 1420 1420 Império Otomano -> República de Veneza 0.82
-remenda 1421 1421 Império Otomano -> República de Veneza 0.82
-remenda 1422 1422 Império Otomano -> República de Veneza 0.82
-remenda 1423 1424 Império Otomano -> República de Veneza 0.82
-remenda 1400 1401 Império Otomano -> Tribos árabes 6.75
-remenda 1413 1413 Império Otomano -> Tribos árabes 6.75
-remenda 1414 1414 Império Otomano -> Tribos árabes 6.75
-remenda 1415 1415 Império Otomano -> Tribos árabes 6.75
-remenda 1416 1416 Império Otomano -> Tribos árabes 6.75
-remenda 1417 1417 Império Otomano -> Tribos árabes 6.75
-remenda 1418 1419 Império Otomano -> Tribos árabes 6.75
-remenda 1420 1420 Império Otomano -> Tribos árabes 6.75
-remenda 1421 1421 Império Otomano -> Tribos árabes 6.75
-remenda 1422 1422 Império Otomano -> Tribos árabes 6.75
-remenda 1423 1424 Império Otomano -> Tribos árabes 6.75
-remenda 1400 1401 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1413 1413 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1414 1414 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1415 1415 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1416 1416 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1417 1417 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1418 1419 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1420 1420 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1421 1421 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1422 1422 Império Otomano -> Imamato zaidita do Iêmen 2.22
-remenda 1423 1424 Império Otomano -> Imamato zaidita do Iêmen 2.22
+remenda 1400 1401 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> República de Veneza 0.82
+remenda 1400 1403 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1404 1418 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1419 1419 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1420 1420 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1421 1421 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1422 1423 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1424 1424 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1425 1427 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1428 1428 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1429 1429 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1430 1430 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1431 1431 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1432 1432 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.12
+remenda 1433 1434 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.13
+remenda 1435 1438 Estado Borgonhês (Filipe, o Bom)/Estado  -> Principado-Bispado de Cambrai 0.13
+remenda 1400 1403 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.03
+remenda 1404 1416 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Wittelsbach) 0.03
+remenda 1417 1418 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1419 1419 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Hainaut (Jacqueline da Baviera) 0.03
+remenda 1420 1420 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Hainaut (Jacqueline da Baviera) 0.03
+remenda 1421 1421 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Hainaut (Jacqueline da Baviera) 0.03
+remenda 1422 1423 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Hainaut (Jacqueline da Baviera) 0.03
+remenda 1424 1424 Estado Borgonhês (Filipe, o Bom)/Estado  -> Condado de Hainaut (Jacqueline da Baviera) 0.03
+remenda 1425 1427 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1428 1428 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1429 1429 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1430 1430 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1431 1431 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1432 1432 Estado Borgonhês (Filipe, o Bom)/Estado  -> Holanda, Zelândia e Hainaut (Jacqueline da Baviera) 0.03
+remenda 1400 1401 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Jobst da Morávia) 0.05
+remenda 1402 1403 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Luís de Orléans) 0.05
+remenda 1404 1406 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Luís de Orléans) 0.05
+remenda 1407 1410 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Jobst da Morávia) 0.05
+remenda 1411 1416 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1417 1418 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1419 1419 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1420 1420 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1421 1421 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1422 1423 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1424 1424 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1425 1427 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1428 1428 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1429 1429 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1430 1430 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1431 1431 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1432 1432 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1433 1434 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1435 1438 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1439 1442 Estado Borgonhês (Filipe, o Bom)/Estado  -> Ducado de Luxemburgo (Isabel de Görlitz) 0.05
+remenda 1400 1401 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Tribos árabes 6.75
+remenda 1400 1401 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Imamato zaidita do Iêmen 2.22
 remenda 1400 1404 Tribos turcomanas -> Império Timúrida (Timur) 1.77
 remenda 1405 1406 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
 remenda 1407 1407 Tribos turcomanas -> Império Timúrida (Shah Rukh) 1.77
@@ -215,62 +288,99 @@ remenda 1414 1418 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
 remenda 1419 1419 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
 remenda 1420 1420 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
 remenda 1421 1424 Tribos turcomanas -> Império Timúrida (Shah Rukh) 2.42
-remenda 1400 1403 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
-remenda 1404 1418 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1400 1401 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1402 1403 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1404 1406 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1407 1410 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1411 1416 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1417 1418 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
 remenda 1419 1419 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
-remenda 1420 1421 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1420 1420 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
+remenda 1421 1421 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
 remenda 1422 1423 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
 remenda 1424 1424 Guiena (Inglaterra)/Reino da França -> Béarn (principado soberano) 0.49
-remenda 1400 1403 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
-remenda 1404 1418 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1400 1401 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1402 1403 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1404 1406 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1407 1410 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1411 1416 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1417 1418 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
 remenda 1419 1419 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
-remenda 1420 1421 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1420 1420 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
+remenda 1421 1421 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
 remenda 1422 1423 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
 remenda 1424 1424 Guiena (Inglaterra)/Reino da França -> Reino de Navarra 0.15
-remenda 1400 1400 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1401 1401 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1402 1403 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 0.6
-remenda 1404 1408 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 0.6
-remenda 1409 1412 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 0.6
-remenda 1413 1413 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1414 1414 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1415 1415 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1416 1416 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1417 1417 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1418 1419 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1420 1420 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1421 1421 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1422 1422 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1423 1424 Império Otomano/Principado da Moldávia -> Campos Selvagens (estepe) 4.44
-remenda 1400 1400 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1401 1401 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1413 1413 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1414 1414 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1415 1415 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1416 1416 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1417 1417 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1418 1419 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1420 1420 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1421 1421 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1422 1422 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1423 1424 Império Otomano -> Sultanato Rassúlida do Iêmen 0.36
-remenda 1400 1400 Império Otomano -> Principado da Gúria 0.27
-remenda 1401 1401 Império Otomano -> Principado da Gúria 0.27
-remenda 1413 1413 Império Otomano -> Principado da Gúria 0.27
-remenda 1414 1414 Império Otomano -> Principado da Gúria 0.27
-remenda 1415 1415 Império Otomano -> Principado da Gúria 0.27
-remenda 1416 1416 Império Otomano -> Principado da Gúria 0.27
-remenda 1417 1417 Império Otomano -> Principado da Gúria 0.27
-remenda 1418 1419 Império Otomano -> Principado da Gúria 0.27
-remenda 1420 1420 Império Otomano -> Principado da Gúria 0.27
-remenda 1421 1421 Império Otomano -> Principado da Gúria 0.27
-remenda 1422 1422 Império Otomano -> Principado da Gúria 0.27
-remenda 1423 1424 Império Otomano -> Principado da Gúria 0.27
+remenda 1400 1400 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1401 1401 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Campos Selvagens (estepe) 4.44
+remenda 1400 1400 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1401 1401 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Sultanato Rassúlida do Iêmen 0.36
+remenda 1400 1400 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1401 1401 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1405 1408 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Principado da Gúria 0.27
 remenda 1400 1400 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
 remenda 1401 1401 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
-remenda 1406 1408 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.77
-remenda 1409 1409 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.77
-remenda 1410 1412 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.77
+remenda 1402 1402 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1403 1403 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1404 1404 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1405 1405 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.5
+remenda 1406 1408 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1409 1409 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1410 1410 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1411 1411 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
+remenda 1412 1412 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
 remenda 1413 1413 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
 remenda 1414 1414 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
 remenda 1415 1415 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
@@ -283,7 +393,9 @@ remenda 1422 1422 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Sa
 remenda 1423 1424 Confederação Aq Qoyunlu/Império Otomano/ -> Atabegado de Samtskhe (Jaqeli) 0.78
 remenda 1406 1408 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
 remenda 1409 1409 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
-remenda 1410 1412 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1410 1410 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1411 1411 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
+remenda 1412 1412 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
 remenda 1413 1413 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
 remenda 1414 1414 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
 remenda 1415 1415 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
@@ -294,18 +406,27 @@ remenda 1420 1420 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Sa
 remenda 1421 1421 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
 remenda 1422 1422 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
 remenda 1423 1424 Confederação Aq Qoyunlu/Pérsia/Qara Qoyu -> Atabegado de Samtskhe (Jaqeli) 0.56
-remenda 1400 1400 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1401 1401 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1413 1413 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1414 1414 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1415 1415 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1416 1416 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1417 1417 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1418 1419 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1420 1420 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1421 1421 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1422 1422 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
-remenda 1423 1424 Império Otomano -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1400 1400 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1401 1401 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1405 1405 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1406 1408 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Atabegado de Samtskhe (Jaqeli) 0.09
 remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
 remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
 remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Bashkíria (tribos bashkires) 20.62
@@ -472,32 +593,51 @@ remenda 1404 1408 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1409 1410 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1411 1411 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1412 1424 Grão-Principado de Moscou -> República de Novgorod 0.36
-remenda 1400 1400 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1401 1401 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1413 1413 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1414 1414 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1415 1415 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1416 1416 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1417 1417 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1418 1419 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1420 1420 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1421 1421 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1422 1422 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
-remenda 1423 1424 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1400 1400 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1401 1401 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1402 1402 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1403 1403 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1404 1404 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1405 1405 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1406 1408 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1409 1409 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1410 1410 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1411 1411 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1412 1412 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1413 1413 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1414 1414 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1415 1415 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1416 1416 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1417 1417 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1418 1419 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1420 1420 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1421 1421 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1422 1422 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
+remenda 1423 1424 Império Otomano/Império Otomano (Mehmed  -> Ducado de Atenas (Acciaiuoli) 0.07
 remenda 1400 1408 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1409 1409 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1410 1419 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
 remenda 1420 1424 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
-remenda 1400 1403 Reino da França -> Ducado da Lorena 0.23
-remenda 1404 1418 Reino da França -> Ducado da Lorena 0.23
+remenda 1400 1401 Reino da França -> Ducado da Lorena 0.23
+remenda 1402 1403 Reino da França -> Ducado da Lorena 0.23
+remenda 1404 1406 Reino da França -> Ducado da Lorena 0.23
+remenda 1407 1410 Reino da França -> Ducado da Lorena 0.23
+remenda 1411 1416 Reino da França -> Ducado da Lorena 0.23
+remenda 1417 1418 Reino da França -> Ducado da Lorena 0.23
 remenda 1419 1419 Reino da França -> Ducado da Lorena 0.23
-remenda 1420 1421 Reino da França -> Ducado da Lorena 0.23
+remenda 1420 1420 Reino da França -> Ducado da Lorena 0.23
+remenda 1421 1421 Reino da França -> Ducado da Lorena 0.23
 remenda 1422 1423 Reino da França -> Ducado da Lorena 0.23
 remenda 1424 1424 Reino da França -> Ducado da Lorena 0.23
-remenda 1400 1403 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
-remenda 1404 1418 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1400 1401 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1402 1403 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1404 1406 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1407 1410 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1411 1416 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1417 1418 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1419 1419 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
-remenda 1420 1421 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1420 1420 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
+remenda 1421 1421 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1422 1423 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1424 1424 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.13
 remenda 1400 1402 Estados Papais -> Ducado de Ferrara, Módena e Reggio (Este) 0.02
@@ -632,6 +772,6 @@ remenda resto 1400 1424 Marquesado de Saluzzo (França) 0.0023
 remenda resto 1400 1424 Cuba (Espanha) 0.0056
 remenda resto 1400 1424 Frísia (governo do duque da Saxônia) 0.0033
 remenda resto 1400 1424 Pérsia 0.0005
-linha solta em mais 74 formas
+linha solta em mais 81 formas
 religião estendida para trás em 83 territórios
-31076 formas 3427 entidades
+31219 formas 3428 entidades

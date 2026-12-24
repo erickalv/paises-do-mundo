@@ -1,0 +1,3 @@
+# região|nome|lon|lat|primeiro ano (31/dez)|último ano|raio em km|artigo da Wikipedia em inglês
+# América do Norte: postos no meio de terra indígena
+NA|Charlesbourg-Royal|-71.34|46.75|1541|1542|15|Cap-Rouge

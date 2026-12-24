@@ -13,14 +13,14 @@ CIDADES=[('cem','Nevers;Cosne-Cours-sur-Loire;Rethel',1321,'v'),  # Nevers e Ret
          ('ao','Nder;Rosso Sénégal;Linguère;Dahra;Yang-Yang;Kaolack;Foundiougne;Joal-Fadiout;Mbour;Diourbel;Mbacké;Bambey;Vélingara;Kolda;Bafatá;Gabú;Basse Santa Su',1239,'x'),   # Senegâmbia: só depois da campanha de Tiramakhan Traoré (Wikipedia: Tiramakhan Traore)
          ('ao','Terhazza',1234,'mou'),
          ('ao','Kolokani;Banamba;Nara',1234,'sos'),   # Kaniaga, o centro do reino sosso (Wikipedia: Sosso Empire)
-         ('anat','Kahta;Adıyaman',1225,'aq_'),   # tomadas aos artúquidas por Kayqubad I em 1226 (Wikipedia: Kayqubad I)
+         ('anat','Kahta;Adıyaman',(1150,1225),'aq_'),   # do condado de Edessa até 1149-1150; tomadas aos artúquidas por Kayqubad I em 1226 (Wikipedia: Kayqubad I)
          ('india','Tiruchirappalli;Perambalur;Namakkal;Karur',1230,'cl_'),   # os hoysalas só se instalaram em Kannanur depois de 1231 (Wikipedia: Vira Narasimha II)
          ('india','Mumbai;Thane;Vasai Norte;Alibag Sul;Kalyan',1264,'slc'),   # Concão do norte: silaharas de Thane até 1265 (Wikipedia: Shilahara dynasty)
          ('india','Kolhapur;Karad;Miraj',1211,'slk'),   # silaharas de Kolhapur até Singhana (1212) (Wikipedia: Shilahara dynasty)
          ('india','Dharwad;Hubli;Gadag;Harihar;Savanur;Haveri;Ranebennur',(1191,1209),'hy_'),   # ao sul do Malaprabha: Veera Ballala II desde Soratur (1191) até Singhana (c. 1210) (Wikipedia: Veera Ballala II, Simhana)
          ('india','Rewa;Satna;Sidhi;Shahdol;Sagar;Damoh;Jabalpur;Mandla',1211,'ktr'),   # Kalachuris de Tripuri até 1212 (Wikipedia: Kalachuris of Tripuri)
          ('india','Malegaon;Satana;Mulher;Kalwan',1299,'yd'),   # Baglana: reino próprio só desde c. 1300 (Wikipedia: Baglana)
-         ('india','Bhagalpur;Deoghar',1203,'sn_'),   # antes de Bakhtiyar Khalji (Wikipedia: Lakshmana Sena)
+         ('india','Bhagalpur;Deoghar',(1162,1203),'sn_'),   # dos palas até c. 1161 (Madanapala); antes de Bakhtiyar Khalji (Wikipedia: Lakshmana Sena)
          ('ao','Tombouctou;Goundam',1284,'tua')]   # Timbuktu, acampamento tuaregue antes do Mali (Wikipedia: Timbuktu)
 def conserta(arq):
     cab=[]; L=[]

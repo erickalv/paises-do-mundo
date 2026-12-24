@@ -66,7 +66,8 @@ muda('gales',"""1125-1145 i, 1146-1149 go_: Rhuddlan;Flint
 muda('les',"""1125-1131 kv: Starokostiantyniv;Biała Podlaska;Białystok;Bielsk Podlaski;Brest;Kobryn;Tykocin;Zbarazh;Zviahel;Sarny;Ostroh;Rivne;Lutsk;Kovel;Chełm;Volodymyr;Sokal
 1125-1131 kv: Poltava;Lubny;Myrhorod;Hadiach;Pereiaslav
 1125-1131 kv: Toropets;Zapadnaya Dvina;Nelidovo;Bely;Velizh;Krychaw;Mstsislaw;Safonovo;Dorogobuzh;Spas-Demensk;Vyazma;Roslavl;Yelnya;Smolensk;Krasny;Demidov
-1129-1131 kv: Usvyaty;Vitebsk;Orsha;Surazh;Babruysk;Mogilev;Shklow;Rahachow;Minsk;Barysaw;Talachyn;Bykhaw;Lepel;Hlybokaye;Haradok;Polotsk;Verkhnyadzvinsk
+1125-1131 kv: Babruysk;Mogilev;Shklow;Rahachow;Minsk;Barysaw;Talachyn;Bykhaw
+1129-1131 kv: Usvyaty;Vitebsk;Orsha;Surazh;Lepel;Hlybokaye;Haradok;Polotsk;Verkhnyadzvinsk
 1125-1137 b3: Gdańsk;Puck;Kartuzy;Tczew;Chojnice;Starogard;Tuchola
 1125-1137 b3, 1138-1149 b4: Rypin;Lipno;Dobrzyń;Bydgoszcz;Inowrocław;Gniewkowo;Włocławek;Łowicz;Rawa;Warszawa;Ciechanów;Ostrołęka;Łomża;Płock;Toruń;Brodnica;Grudziądz
 1125-1137 b3, 1138-1145 ld_, 1146-1149 b4: Częstochowa;Oświęcim;Nowy Sącz;Kraków;Bochnia;Wieliczka;Łęczyca
@@ -107,7 +108,8 @@ muda('tra',"""1125-1133 ko: Taraz;Naryn;Talas;Toktogul;Suzak;Almaty;Shu;Karakol;
 # Índia: o Malwa dos paramaras até Jayasimha Siddharaja (1136) e de novo de 1144 a 1149; os palas no norte de Bengala e no Bihar oriental; os varmans em Vikrampur; Vengi sob os Chalukyas até 1126 e depois dos Chodas de Velanati
 muda('india',"""1125-1135 pm, 1136-1143 sk_, 1144-1149 pm: Indore;Ujjain;Dhar;Ratlam;Guna;Mandsaur;Rajgarh;Vidisha
 1125-1149 pl_: Bhagalpur;Deoghar;Rajshahi;Dinajpur;Malda;Bogra;Pabna
-1125-1149 vr_: Dhaka;Faridpur""")
+1125-1149 vr_: Dhaka;Faridpur
+1125-1129 pl_, 1130-1149 sn_: Murshidabad;Birbhum;Krishnanagar;Midnapore;Burdwan;Bankura;Diamond Harbour;Calcutta;Khulna;Jessore""")
 tudo('india','ve_','1125-1131 vw_, 1132-1149 ve_')
 # Ceilão: Vikramabahu I em Polonnaruwa até 1132, os primos no sudoeste e em Rohana
 # Iêmen: Ibb e Taizz da rainha Arwa até 1138
