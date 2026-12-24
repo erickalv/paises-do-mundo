@@ -1,0 +1,73 @@
+# território (expressão no começo do nome)|primeiro ano em que podia ter terra|caixa lon0,lat0,lon1,lat1 (com ! na frente: fora da caixa); vazio: em todo lugar|fonte
+# antes desse ano, a terra que sobrou com ele (linhas de mapas mais novos) passa ao vizinho com que divide mais fronteira. Ver nascidos() em remenda.py
+Império Otomano|1299||Wikipedia: Rise of the Ottoman Empire
+Antiga Confederação Suíça|1291||Wikipedia: Old Swiss Confederacy
+Terras dos Habsburgo|1276|!6.8,47.0,9.3,48.2|Wikipedia: Habsburg family, Rudolf I of Germany (Áustria ocupada em novembro de 1276)
+Polônia (Venceslau|1300||Wikipedia: Wenceslaus II of Bohemia
+Sultanato de Bengala (dinastia Ilyas|1342||Wikipedia: Ilyas Shahi dynasty
+Senhorio de Pesaro (Malatesta|1285||Wikipedia: Pesaro
+República de Veneza|1388|22.5,37.3,23.5,37.8|Wikipedia: Nafplio, Lordship of Argos and Nauplia
+República de Veneza|1390|24.9,37.3,25.8,37.8|Wikipedia: Tinos, Mykonos
+República de Veneza|1396|19.0,41.6,19.8,42.4|Wikipedia: Shkodër, Venetian Albania
+República de Veneza|1463|12.1,44.05,12.6,44.36|Wikipedia: Cervia
+República de Veneza|1337|11.7,45.3,12.2,45.95|Wikipedia: Mestre, Treviso
+Antiga Confederação Suíça|1815|5.9,46.0,6.35,46.45|Wikipedia: Geneva (cantão desde 1815)
+Antiga Confederação Suíça|1476|6.8,46.0,7.4,46.4|Wikipedia: Lower Valais (de Saboia até 1475)
+Flandres|1400|5.0,50.3,6.5,53.0|o condado não passava do Escalda
+Condado de Flandres|1384|4.0,50.05,4.3,50.35|Wikipedia: County of Hainaut (Avesnes)
+Condado de Flandres|1384|5.0,51.0,5.6,51.4|Wikipedia: Prince-Bishopric of Liège
+Condado de Hainaut|1433|2.6,50.65,3.0,50.95|Wikipedia: County of Flanders
+Holanda, Zelândia e Hainaut|1433|2.6,50.65,3.0,50.95|Wikipedia: County of Flanders
+Condado de Saboia|1382|7.4,44.2,8.1,44.6|Wikipedia: Cuneo
+Marca de Brandemburgo|1700|22.5,53.5,25,55|terra lituana
+Eleitorado de Brandemburgo|1700|22.5,53.5,25,55|terra lituana
+Eleitorado de Brandemburgo|1445|14.0,51.5,14.7,52.0|Wikipedia: Cottbus
+Marca de Brandemburgo|1648|10.4,51.35,10.9,51.7|Wikipedia: County of Hohenstein
+Eleitorado de Brandemburgo|1648|10.4,51.35,10.9,51.7|Wikipedia: County of Hohenstein
+Marca de Brandemburgo|1680|11.2,51.35,11.8,51.65|Wikipedia: County of Mansfeld
+Eleitorado de Brandemburgo|1680|11.2,51.35,11.8,51.65|Wikipedia: County of Mansfeld
+Estado da Ordem Teutônica|1402|13.5,52.4,15.0,53.2|Wikipedia: Neumark
+Coroa de Aragão|1435|13.0,41.0,14.5,42.0|Wikipedia: Alfonso V of Aragon
+Coroa de Castela|1716|2.5,41.8,3.5,42.5|Wikipedia: Empúries, Roses (Catalunha)
+Cracóvia e Sandomierz|1300|16.0,52.5,18.0,53.6|Wikipedia: Duchy of Greater Poland
+Cracóvia e Sandomierz|1300|19.4,51.85,20.6,52.5|Wikipedia: Rawa Mazowiecka
+Reino da Suécia|1561|25.5,57.7,28.2,59.0|Wikipedia: Swedish Estonia
+Suécia|1561|25.5,57.7,28.2,59.0|Wikipedia: Swedish Estonia
+Reino da Suécia|1293|28.6,60.3,31.0,61.5|Wikipedia: Vyborg Castle
+Senhorio de Milão|1313|9.2,44.4,10.0,45.0|Wikipedia: Piacenza
+Senhorio de Milão|1337|10.2,45.2,10.9,45.9|Wikipedia: Brescia
+Senhorio de Milão|1388|12.0,46.2,12.7,46.8|Wikipedia: Cadore, Belluno
+Estados Papais|1512|10.0,44.7,10.7,45.2|Wikipedia: Duchy of Parma
+Estados Papais|1598|11.0,44.87,11.7,45.2|Wikipedia: Polesine, Duchy of Ferrara
+Reino da França|1449|-1.2,42.9,-0.7,43.3|Wikipedia: Soule
+Império Bizantino|1429|21.8,37.9,22.5,38.3|Wikipedia: Principality of Achaea, Aigio
+Império Otomano|1385|21.3,40.6,22.3,41.3|Wikipedia: Bitola, Prilep
+Império Otomano|1479|19.2,42.2,19.85,42.85|Wikipedia: Shkodër
+Império Otomano|1455|19.85,42.3,20.45,42.85|Wikipedia: Peja, Gjakova
+Império Otomano|1395|24.3,43.5,25.3,44.0|Wikipedia: Battle of Nicopolis, Nikopol
+Império Otomano|1420|27.4,44.9,29.9,45.7|Wikipedia: Northern Dobruja
+República de Veneza|1322|22.5,38.75,23.05,39.25|Wikipedia: Pteleos
+Reino da Sérvia|1334|21.2,40.0,22.3,40.9|Wikipedia: Kastoria
+Polônia|1503|28.2,47.3,30.0,48.4|Wikipedia: Soroca, Bratslav (estepe da Horda e da Lituânia)
+Reino da Polônia|1503|28.2,47.3,30.0,48.4|Wikipedia: Soroca, Bratslav
+Polônia|1569|23.3,51.6,24.2,52.15|Wikipedia: Biała Podlaska, Brest
+Reino da Polônia|1569|23.3,51.6,24.2,52.15|Wikipedia: Biała Podlaska, Brest
+República de Florença|1411|11.95,43.05,12.3,43.35|Wikipedia: Cortona
+República de Florença|1361|10.4,43.0,10.85,43.38|Wikipedia: Volterra
+Landgraviato de Hesse|1736|7.4,48.2,8.2,49.0|Wikipedia: County of Hanau-Lichtenberg
+Landgraviato de Hesse|1479|7.4,49.5,9.1,50.4|Wikipedia: County of Katzenelnbogen
+Landgraviato de Hesse|1360|10.1,50.6,10.7,51.0|Wikipedia: Schmalkalden
+Landgraviato de Hesse|1585|8.4,52.3,9.1,52.7|Wikipedia: County of Diepholz
+Condados de Nassau|1381|6.6,49.0,7.35,49.5|Wikipedia: Saarbrücken
+Império Yuan|1276|109.5,20.0,123.0,29.4|Wikipedia: Mongol conquest of the Song dynasty
+Império Yuan|1276|121.4,29.3,123.0,30.6|Wikipedia: Mongol conquest of the Song dynasty
+Império Yuan|1276|106.2,21.9,107.5,23.2|Wikipedia: Mongol conquest of the Song dynasty
+Đại Việt|1471|107.5,11.0,109.6,14.8|Wikipedia: Champa
+Grão-Principado de Moscou|1478|28.0,59.5,31.5,61.0|Wikipedia: Novgorod Republic
+Sultanato de Délhi|1800|87.8,26.6,88.6,27.4|Wikipedia: Darjeeling, Kingdom of Sikkim
+Sultanato de Lakhnauti|1800|87.8,26.6,88.6,27.4|Wikipedia: Darjeeling, Kingdom of Sikkim
+Sultanato de Bengala|1800|87.8,26.6,88.6,27.4|Wikipedia: Darjeeling, Kingdom of Sikkim
+Bengala ocidental|1800|87.8,26.6,88.6,27.4|Wikipedia: Darjeeling, Kingdom of Sikkim
+Terras dos Habsburgo|1504|7.8,48.8,8.4,49.2|Wikipedia: Landvogtei in Hagenau, Wissembourg
+Tirol e Áustria Anterior|1504|7.8,48.8,8.4,49.2|Wikipedia: Landvogtei in Hagenau, Wissembourg
+Terras dos Habsburgo|1301|10.0,48.2,10.7,48.7|Wikipedia: Margraviate of Burgau

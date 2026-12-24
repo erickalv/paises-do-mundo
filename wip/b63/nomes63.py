@@ -53,7 +53,7 @@ corta('1225-1238','RUS UKR',box(26,43,40.5,53),CUM,[HOO]); corta('1225-1236','RU
 # --- China: Xia Ocidental até setembro de 1227; Jin em Henan até a queda de Kaifeng (1233) e em Shaanxi até 1231; Xia Oriental de Puxian Wannu até 1233; Song por ano
 SNG='Dinastia Song (sul)'
 for y in range(1225,1250): corta(str(y),'CHN',cl('Southern Song',y).intersection(NE['CHN']),SNG,None)
-corta('1225-1249','CHN',adm('CHN','Yunnan'),'Reino de Dali',None); corta('1225-1226','CHN MNG',cl('Western Xia',1225),'Xia Ocidental (tangutes)',[IMG])
+corta('1225-1249','CHN',adm('CHN','Yunnan'),'Reino de Dali',None); XIA_=cl('Western Xia',1210); corta('1225','CHN MNG',XIA_,'Xia Ocidental (tangutes)',[IMG]); corta('1226','CHN MNG',XIA_.intersection(box(105,36.6,109,40)),'Xia Ocidental (tangutes)',[IMG])   # em 1226 caíram Khara-Khoto, Ganzhou, Suzhou e Xiliang; a forma da Cliopatria de 1216-1226 está fora do lugar
 HEN=adm('CHN','Henan').union(NE['CHN'].intersection(box(116,33.4,118.4,34.9))); corta('1225-1232','CHN',HEN,'Dinastia Jin',[IMG]); corta('1225-1230','CHN',adm('CHN','Shaanxi').intersection(box(105,33.6,111.5,38)).union(NE['CHN'].intersection(box(104.6,34.2,108,36))),'Dinastia Jin',[IMG])
 corta('1225-1232','CHN RUS',NE['CHN'].intersection(box(126.2,41.3,135.2,47)).union(NE['RUS'].intersection(box(130.4,42.2,135.5,45.8))),'Xia Oriental (Puxian Wannu)',None)
 GOR=um('Goryeo','Reino de Goryeo'); corta('1225-1249','PRK KOR',NE['PRK'].intersection(box(124,37.5,130.8,40.9)),GOR,None)
@@ -63,6 +63,7 @@ corta('1225','FRA',adm('FRA','Gard'),TOR,[RFE]); corta('1225','FRA',adm('FRA','A
 seq('Ducado da Bretanha',('1225-1236','Ducado da Bretanha (Pedro Mauclerc)'),('1237-1249','Ducado da Bretanha (João I)')); seq('Condado da Provença',('1225-1244','Condado da Provença (Raimundo Berengário IV)'))
 seq('Condado de Flandres',('1225-1243','Condado de Flandres (Joana)'),('1244-1249','Condado de Flandres (Margarida)')); seq('Franco-Condado',('1225-1233','Franco-Condado (Otão II da Merânia)'),('1234-1247','Franco-Condado (Otão III da Merânia)'))
 seq('Condado da Holanda',('1225-1233','Condado da Holanda (Florêncio IV)')); seq('Ducado de Brabante',('1225-1234','Ducado de Brabante (Henrique I)'),('1235-1247','Ducado de Brabante (Henrique II)'))
+[ren('1225-1236',n,'Reino da França') for n in T_('Artois')]
 seq('Condado de Luxemburgo',('1225-1246','Condado de Luxemburgo (Ermesinda)'))
 # --- Império: Baviera, Boêmia, Áustria dos Babenberg até junho de 1246, Turíngia dos ludovíngios até fevereiro de 1247
 seq('Ducado da Baviera',('1225-1230','Ducado da Baviera (Luís I)')); seq('Reino da Boêmia',('1225-1229','Reino da Boêmia (Otacar I)'))
@@ -113,7 +114,7 @@ JAZ=NE['SYR'].intersection(box(38.6,34.9,42.5,37.4)); NOR=NE['SYR'].intersection
 corta('1225-1228','SYR',JAZ,ASH,[AYB]); corta('1229-1239','SYR',JAZ,EGA,[AYB]); corta('1240-1249','SYR',JAZ,ALP,[AYB]); corta('1225-1249','SYR',NOR,ALP,[AYB])
 HMS=bola(36.72,34.73,.28); corta('1225-1247','SYR',HMS,'Homs (aiúbidas)',None); corta('1248-1249','SYR',HMS,ALP,None); corta('1225-1249','SYR',bola(36.75,35.13,.22),'Hama (aiúbidas)',None)
 KRK='Emirado de Kerak (An-Nasir Dawud)'; KER=NE['JOR'].intersection(box(34.9,29.1,37.2,31.9)); [ren(t_,n,KRK if t_=='1229-1248' else DAM if t_=='1225-1228' else EGA) for n in T_('Emirado de Kerak') for t_ in ('1225-1228','1229-1248','1249')]
-corta('1229-1246','PSX',NE['PSX'].intersection(box(34.8,31.3,35.7,32.7)),KRK,[AYB])
+corta('1229-1246','PSX',NE['PSX'].intersection(box(34.8,31.3,35.7,32.7)),KRK,[AYB]); corta('1239-1240 1244-1246','ISR PSX',bola(35.2,31.77,.12),KRK,None)
 ren('1225-1244',AYB,DAM); ren('1245-1249',AYB,EGA)
 def fr(t,*q): corta(t,'ISR LBN PSX',unary_union([bola(x,y,r) for x,y,r in q]),REJ,None)
 fr('1229-1238',(35.2,31.77,.1),(35.0,31.87,.1),(34.85,31.95,.08)); fr('1241-1243',(35.2,31.77,.1),(35.0,31.87,.1),(34.85,31.95,.08)); fr('1229-1249',(35.29,32.7,.08)); fr('1241-1246',(35.5,32.8,.12),(34.56,31.67,.08))

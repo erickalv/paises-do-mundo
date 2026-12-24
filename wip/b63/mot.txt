@@ -1,0 +1,871 @@
+Abadia Principesca de Kempten <- fora: 25 anos 1225-1249 max 1082
+Abadia Principesca de Stavelot-Malmedy <- fora: 25 anos 1225-1249 max 711
+Abadia de São Brás <- Margraviato de Baden: 25 anos 1225-1249 max 417
+Abissínia <- fora: 25 anos 1225-1249 max 1107
+Acolhuacan (Texcoco) <- fora: 25 anos 1225-1249 max 4315
+Ainus <- fora: 25 anos 1225-1249 max 4528
+Aiúbidas da Jazira (Al-Ashraf Musa) <- fora: 4 anos 1225-1228 max 145279
+Aiúbidas de Alepo <- fora: 25 anos 1225-1249 max 129178
+Aiúbidas de Damasco <- Tribos árabes: 20 anos 1225-1244 max 423
+Aiúbidas de Damasco <- fora: 20 anos 1225-1244 max 213425
+Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 1225-1249 max 5497
+Altai (povos turcos e mongóis) <- Império Mongol: 19 anos 1231-1249 max 2783
+Andorra <- Coroa de Aragão: 25 anos 1225-1249 max 274
+Antiga Confederação Suíça <- fora: 25 anos 1225-1249 max 8541
+Arapaho <- Shoshones: 25 anos 1225-1249 max 551
+Arcebispado de Magdeburgo <- fora: 25 anos 1225-1249 max 5093
+Arcebispado de Riga <- fora: 25 anos 1225-1249 max 19007
+Argos e Náuplia (Enghien) <- fora: 25 anos 1225-1249 max 687
+Artois (Mahaut) <- Reino da França: 13 anos 1237-1249 max 4184
+Assentamento Oriental da Groenlândia (Noruega) <- fora: 25 anos 1225-1249 max 11244
+Atabegado de Samtskhe (Jaqeli) <- Reino da Geórgia: 25 anos 1225-1249 max 5565
+Atabegado de Samtskhe (Jaqeli) <- fora: 25 anos 1225-1249 max 2512
+Baixo Syr Darya (cazaques e caracalpaques) <- Horda de Ouro: 8 anos 1242-1249 max 205112
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 25 anos 1225-1249 max 205473
+Baltistão (maqpons de Skardu) <- fora: 25 anos 1225-1249 max 49190
+Baronia de Vaud (Catarina de Saboia) <- fora: 25 anos 1225-1249 max 935
+Bashkíria (tribos bashkires) <- Bulgária do Volga: 11 anos 1225-1235 max 15439
+Bashkíria (tribos bashkires) <- Horda de Ouro: 8 anos 1242-1249 max 68657
+Bashkíria (tribos bashkires) <- fora: 25 anos 1225-1249 max 194470
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 25 anos 1225-1249 max 525855
+Bispado da Curlândia <- fora: 20 anos 1230-1249 max 5044
+Bispado de Belluno <- fora: 24 anos 1225-1248 max 3766
+Bispado de Dorpat <- fora: 25 anos 1225-1249 max 9560
+Bispado de Ösel-Wiek <- fora: 25 anos 1225-1249 max 7539
+Bispados de Metz, Toul e Verdun (Sacro Império) <- Ducado da Lorena: 25 anos 1225-1249 max 486
+Bispados de Metz, Toul e Verdun (Sacro Império) <- fora: 25 anos 1225-1249 max 486
+Brest (Inglaterra) <- fora: 25 anos 1225-1249 max 164
+Brunei <- fora: 25 anos 1225-1249 max 62189
+Butão <- Reino Ahom (Assam): 22 anos 1228-1249 max 8862
+Butão <- fora: 25 anos 1225-1249 max 56311
+Cabo Verde <- fora: 25 anos 1225-1249 max 2386
+Caddo <- Osages: 25 anos 1225-1249 max 612
+Caddo <- Quapaw: 25 anos 1225-1249 max 102
+Cafiristão <- fora: 25 anos 1225-1249 max 8787
+Califado Almóada <- Coroa de Aragão: 4 anos 1225-1228 max 380
+Califado Almóada <- Reino de Castela: 3 anos 1225-1227 max 769
+Califado Almóada <- Reino de Leão: 4 anos 1225-1228 max 11291
+Califado Almóada <- fora: 20 anos 1225-1248 max 311056
+Canato Cazaque <- Altai (povos turcos e mongóis): 25 anos 1225-1249 max 847
+Canato Cazaque <- Horda de Ouro: 8 anos 1242-1249 max 1360030
+Canato Cazaque <- Império Mongol: 19 anos 1231-1249 max 219
+Canato Cazaque <- fora: 25 anos 1225-1249 max 1363880
+Canato de Bukhara <- Horda de Ouro: 8 anos 1242-1249 max 275
+Canato de Bukhara <- fora: 25 anos 1225-1249 max 11118
+Canato de Kalat <- fora: 25 anos 1225-1249 max 283783
+Canatos uzbeques e Badakhshan <- fora: 25 anos 1225-1249 max 42093
+Canárias (guanches e outros povos indígenas) <- Coroa de Castela: 20 anos 1230-1249 max 4583
+Canárias (guanches e outros povos indígenas) <- Reino de Leão: 5 anos 1225-1229 max 4583
+Carcassonne e Béziers (Trencavel) <- Coroa de Aragão: 1 anos 1225-1225 max 91
+Carcassonne e Béziers (Trencavel) <- Reino da França: 1 anos 1225-1225 max 996
+Carcassonne e Béziers (Trencavel) <- fora: 1 anos 1225-1225 max 8483
+Caríntia e Carníola (Spanheim) <- fora: 25 anos 1225-1249 max 18488
+Cefalônia e Zacinto (Orsini) <- fora: 25 anos 1225-1249 max 677
+Ceilão <- fora: 25 anos 1225-1249 max 65707
+Ceuta e Tânger (Azáfidas) <- fora: 1 anos 1249-1249 max 805
+Champa <- fora: 25 anos 1225-1249 max 41287
+Champa <- Đại Việt (dinastia Trần): 1 anos 1225-1225 max 118
+Champa (Panduranga) <- Reino do Camboja: 25 anos 1225-1249 max 364
+Champa (Panduranga) <- fora: 25 anos 1225-1249 max 24518
+Chancas <- fora: 25 anos 1225-1249 max 47831
+Charruas, chanás e guaranis <- Povos indígenas: 25 anos 1225-1249 max 50013
+Charruas, chanás e guaranis <- fora: 25 anos 1225-1249 max 384962
+Chechênia e Daguestão (povos e canatos independentes) <- Horda de Ouro: 8 anos 1242-1249 max 179
+Chechênia e Daguestão (povos e canatos independentes) <- Reino da Geórgia: 25 anos 1225-1249 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 1225-1249 max 40273
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 25 anos 1225-1249 max 79176
+Chefaturas xonas <- Povos bantos: 25 anos 1225-1249 max 221818
+Chefaturas xonas <- Povos coissãs: 25 anos 1225-1249 max 17524
+Chefias de Mindanao <- fora: 25 anos 1225-1249 max 52496
+Chefias malaias da península <- fora: 25 anos 1225-1249 max 59866
+Chetumal (província maia) <- fora: 25 anos 1225-1249 max 1646
+Cidade Livre Imperial de Aachen <- fora: 25 anos 1225-1249 max 78
+Cidade Livre Imperial de Basileia <- fora: 25 anos 1225-1249 max 167
+Cidade Livre Imperial de Berna <- fora: 25 anos 1225-1249 max 5600
+Cidade Livre Imperial de Colônia <- fora: 25 anos 1225-1249 max 78
+Cidade Livre Imperial de Estrasburgo <- Margraviato de Baden: 25 anos 1225-1249 max 82
+Cidade Livre Imperial de Estrasburgo <- fora: 25 anos 1225-1249 max 328
+Cidade Livre Imperial de Mühlhausen <- fora: 25 anos 1225-1249 max 78
+Cidade Livre Imperial de Nuremberg <- fora: 25 anos 1225-1249 max 1449
+Cidade Livre Imperial de Rothenburg <- fora: 25 anos 1225-1249 max 565
+Cidade Livre Imperial de Rottweil <- Condado de Württemberg: 25 anos 1225-1249 max 83
+Cidade Livre Imperial de Rottweil <- fora: 25 anos 1225-1249 max 248
+Cidade Livre Imperial de Schaffhausen <- fora: 25 anos 1225-1249 max 417
+Cidade Livre Imperial de Ulm <- fora: 25 anos 1225-1249 max 656
+Cidade Livre Imperial de Zurique <- fora: 25 anos 1225-1249 max 1761
+Cidade Livre de Bremen <- fora: 25 anos 1225-1249 max 298
+Cidade Livre de Donauwörth <- fora: 25 anos 1225-1249 max 82
+Cidade Livre de Hamburgo <- fora: 25 anos 1225-1249 max 147
+Cidade Livre de Landau <- fora: 25 anos 1225-1249 max 162
+Cidade Livre de Lübeck <- fora: 25 anos 1225-1249 max 220
+Cidade de Brunsvique <- fora: 25 anos 1225-1249 max 152
+Cidade de Erfurt <- fora: 25 anos 1225-1249 max 780
+Cidades-Estado suaílis <- fora: 25 anos 1225-1249 max 986
+Circássia (adigues) <- Horda de Ouro: 8 anos 1242-1249 max 33109
+Circássia (adigues) <- Reino da Geórgia: 25 anos 1225-1249 max 181
+Circássia (adigues) <- fora: 25 anos 1225-1249 max 60021
+Clãs somalis <- Abissínia: 25 anos 1225-1249 max 270794
+Clãs somalis <- Cidades-Estado suaílis: 25 anos 1225-1249 max 134356
+Clãs somalis <- Povos bantos: 25 anos 1225-1249 max 34557
+Clãs somalis <- fora: 25 anos 1225-1249 max 470553
+Colhuacan <- fora: 25 anos 1225-1249 max 117
+Comancheria (comanches e kiowas) <- Arapaho: 25 anos 1225-1249 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 25 anos 1225-1249 max 21699
+Comancheria (comanches e kiowas) <- Kansa: 25 anos 1225-1249 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 25 anos 1225-1249 max 143267
+Comancheria (comanches e kiowas) <- Osages: 25 anos 1225-1249 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 25 anos 1225-1249 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 25 anos 1225-1249 max 4948
+Comancheria (comanches e kiowas) <- Wichita: 25 anos 1225-1249 max 88447
+Comancheria (comanches e kiowas) <- fora: 25 anos 1225-1249 max 195632
+Comuna de Alessandria <- Condado de Saboia: 25 anos 1225-1249 max 614
+Comuna de Alessandria <- fora: 25 anos 1225-1249 max 88
+Comuna de Arezzo <- fora: 25 anos 1225-1249 max 1799
+Comuna de Asti <- Condado de Saboia: 25 anos 1225-1249 max 1053
+Comuna de Bolonha <- Estados Papais: 25 anos 1225-1249 max 3362
+Comuna de Bréscia <- Comuna de Milão: 25 anos 1225-1249 max 2777
+Comuna de Bérgamo <- Comuna de Milão: 25 anos 1225-1249 max 1989
+Comuna de Cremona <- Comuna de Milão: 25 anos 1225-1249 max 1223
+Comuna de Cremona <- fora: 25 anos 1225-1249 max 88
+Comuna de Lodi <- Comuna de Milão: 25 anos 1225-1249 max 349
+Comuna de Lucca <- fora: 25 anos 1225-1249 max 1071
+Comuna de Milão <- Condado de Saboia: 25 anos 1225-1249 max 1745
+Comuna de Milão <- fora: 25 anos 1225-1249 max 6938
+Comuna de Mântua <- Condado de Saboia: 25 anos 1225-1249 max 87
+Comuna de Mântua <- fora: 25 anos 1225-1249 max 2100
+Comuna de Módena <- fora: 25 anos 1225-1249 max 2473
+Comuna de Novara <- Comuna de Milão: 25 anos 1225-1249 max 435
+Comuna de Parma <- Comuna de Milão: 25 anos 1225-1249 max 1143
+Comuna de Perugia <- Estados Papais: 25 anos 1225-1249 max 5616
+Comuna de Piacenza <- Comuna de Milão: 25 anos 1225-1249 max 877
+Comuna de Pistoia <- fora: 25 anos 1225-1249 max 625
+Comuna de Pádua <- fora: 12 anos 1225-1236 max 2178
+Comuna de Reggio <- Comuna de Milão: 25 anos 1225-1249 max 89
+Comuna de Reggio <- fora: 25 anos 1225-1249 max 1057
+Comuna de Tortona <- Condado de Saboia: 25 anos 1225-1249 max 263
+Comuna de Treviso <- República de Veneza: 14 anos 1225-1238 max 87
+Comuna de Treviso <- fora: 14 anos 1225-1238 max 2505
+Comuna de Trieste <- fora: 25 anos 1225-1249 max 173
+Comuna de Vercelli <- Comuna de Milão: 25 anos 1225-1249 max 174
+Comuna de Vercelli <- Condado de Saboia: 25 anos 1225-1249 max 697
+Comuna de Vercelli <- fora: 25 anos 1225-1249 max 87
+Comuna de Verona <- fora: 11 anos 1225-1235 max 2957
+Comuna de Vicenza <- fora: 11 anos 1225-1235 max 2685
+Comuna de Volterra <- fora: 25 anos 1225-1249 max 811
+Comunas da Romanha <- Estados Papais: 25 anos 1225-1249 max 2133
+Comunidade Livre da Islândia <- fora: 25 anos 1225-1249 max 97671
+Comunidades livres de Djaro-Belokani <- fora: 25 anos 1225-1249 max 3431
+Condado Venaissino (Estados Papais) <- Reino da França: 5 anos 1229-1233 max 1336
+Condado da Holanda (Florêncio IV) <- fora: 9 anos 1225-1233 max 7761
+Condado da Holanda (Guilherme II) <- fora: 16 anos 1234-1249 max 7761
+Condado da Provença (Carlos I de Anjou) <- Condado de Saboia: 5 anos 1245-1249 max 3296
+Condado da Provença (Carlos I de Anjou) <- Reino da França: 5 anos 1245-1249 max 535
+Condado da Provença (Carlos I de Anjou) <- fora: 5 anos 1245-1249 max 17207
+Condado da Provença (Raimundo Berengário IV) <- Condado de Saboia: 20 anos 1225-1244 max 3296
+Condado da Provença (Raimundo Berengário IV) <- Reino da França: 20 anos 1225-1244 max 535
+Condado da Provença (Raimundo Berengário IV) <- fora: 20 anos 1225-1244 max 17207
+Condado de Armagnac <- Guiena (Inglaterra): 25 anos 1225-1249 max 89
+Condado de Armagnac <- Reino da França: 25 anos 1225-1249 max 5375
+Condado de Armagnac <- fora: 25 anos 1225-1249 max 898
+Condado de Arnsberg <- fora: 25 anos 1225-1249 max 1005
+Condado de Bentheim (penhorado a Hanôver) <- fora: 25 anos 1225-1249 max 755
+Condado de Berg <- fora: 25 anos 1225-1249 max 5507
+Condado de Cilli <- Reino da Hungria: 24 anos 1225-1249 max 687
+Condado de Cilli <- fora: 25 anos 1225-1249 max 3772
+Condado de Erbach <- fora: 25 anos 1225-1249 max 481
+Condado de Flandres (Joana) <- Reino da França: 19 anos 1225-1243 max 633
+Condado de Flandres (Joana) <- fora: 19 anos 1225-1243 max 17216
+Condado de Flandres (Margarida) <- Reino da França: 6 anos 1244-1249 max 633
+Condado de Flandres (Margarida) <- fora: 6 anos 1244-1249 max 17216
+Condado de Freiburg <- Margraviato de Baden: 25 anos 1225-1249 max 498
+Condado de Genebra <- Condado de Saboia: 25 anos 1225-1249 max 4387
+Condado de Gorízia <- Principado-Arcebispado de Salzburgo: 25 anos 1225-1249 max 84
+Condado de Gorízia <- fora: 25 anos 1225-1249 max 2209
+Condado de Gueldres <- fora: 25 anos 1225-1249 max 5875
+Condado de Hainaut (Avesnes) <- fora: 25 anos 1225-1249 max 4499
+Condado de Hanau <- Margraviato de Baden: 25 anos 1225-1249 max 82
+Condado de Hanau <- fora: 25 anos 1225-1249 max 1433
+Condado de Hohenzollern <- Condado de Württemberg: 25 anos 1225-1249 max 908
+Condado de Holstein-Schaumburg <- Cidade Livre de Hamburgo: 23 anos 1227-1249 max 147
+Condado de Holstein-Schaumburg <- fora: 25 anos 1225-1249 max 1549
+Condado de Jülich <- fora: 25 anos 1225-1249 max 3362
+Condado de Katzenelnbogen <- Principados de Nassau: 25 anos 1225-1249 max 238
+Condado de Katzenelnbogen <- fora: 25 anos 1225-1249 max 798
+Condado de Luxemburgo (Ermesinda) <- Ducado da Lorena: 22 anos 1225-1246 max 483
+Condado de Luxemburgo (Ermesinda) <- fora: 22 anos 1225-1246 max 8462
+Condado de Luxemburgo (Henrique V) <- Ducado da Lorena: 3 anos 1247-1249 max 483
+Condado de Luxemburgo (Henrique V) <- fora: 3 anos 1247-1249 max 8462
+Condado de Löwenstein-Wertheim <- Condado de Württemberg: 25 anos 1225-1249 max 162
+Condado de Löwenstein-Wertheim <- Margraviato de Baden: 25 anos 1225-1249 max 161
+Condado de Löwenstein-Wertheim <- fora: 25 anos 1225-1249 max 480
+Condado de Moers (Casa de Orange) <- fora: 25 anos 1225-1249 max 232
+Condado de Namur <- fora: 25 anos 1225-1249 max 1184
+Condado de Novellara e Bagnolo <- fora: 25 anos 1225-1249 max 88
+Condado de Oldemburgo <- Cidade Livre de Bremen: 25 anos 1225-1249 max 74
+Condado de Saboia <- Reino da França: 25 anos 1225-1249 max 5156
+Condado de Saboia <- República de Gênova: 25 anos 1225-1249 max 266
+Condado de Saboia <- fora: 25 anos 1225-1249 max 2775
+Condado de Salona <- fora: 25 anos 1225-1249 max 1066
+Condado de Schwerin <- Senhorio de Mecklemburgo: 25 anos 1225-1249 max 1177
+Condado de Tecklenburg <- fora: 25 anos 1225-1249 max 1060
+Condado de Toulouse (Afonso de Poitiers) <- Guiena (Inglaterra): 1 anos 1249-1249 max 265
+Condado de Toulouse (Afonso de Poitiers) <- Reino da França: 1 anos 1249-1249 max 10388
+Condado de Toulouse (Afonso de Poitiers) <- fora: 1 anos 1249-1249 max 26104
+Condado de Toulouse (Raimundo VII) <- Guiena (Inglaterra): 24 anos 1225-1248 max 265
+Condado de Toulouse (Raimundo VII) <- Reino da França: 24 anos 1225-1248 max 11190
+Condado de Toulouse (Raimundo VII) <- fora: 24 anos 1225-1248 max 30829
+Condado de Trípoli <- fora: 25 anos 1225-1249 max 5104
+Condado de Württemberg <- Margraviato de Baden: 25 anos 1225-1249 max 1219
+Condado de Württemberg <- fora: 25 anos 1225-1249 max 1147
+Condados de Isenburg <- fora: 25 anos 1225-1249 max 1266
+Condados de Sayn-Wittgenstein <- fora: 25 anos 1225-1249 max 546
+Condados de Solms <- fora: 25 anos 1225-1249 max 630
+Confederação Aq Qoyunlu <- Tribos árabes: 25 anos 1225-1249 max 1494
+Confederação Aq Qoyunlu <- fora: 25 anos 1225-1249 max 1913413
+Confederação Wendat (hurões) <- Povos indígenas: 25 anos 1225-1249 max 2116
+Coroa de Aragão <- Coroa de Castela: 3 anos 1238-1240 max 289
+Coroa de Aragão <- Estados Papais: 25 anos 1225-1249 max 3231
+Coroa de Aragão <- Reino da França: 25 anos 1225-1249 max 361
+Coroa de Aragão <- Reino de Leão: 5 anos 1225-1229 max 745
+Coroa de Aragão <- República de Gênova: 25 anos 1225-1249 max 355
+Coroa de Aragão <- fora: 25 anos 1225-1249 max 8785
+Coroa de Castela <- Coroa de Aragão: 20 anos 1230-1249 max 8386
+Coroa de Castela <- Reino de Múrcia (vassalo de Castela): 7 anos 1243-1249 max 194
+Coroa de Castela <- Reino de Portugal: 1 anos 1248-1248 max 586
+Coroa de Castela <- fora: 20 anos 1230-1249 max 27426
+Crows <- Shoshones: 25 anos 1225-1249 max 620
+Cumânia (confederação cumana) <- Reino da Hungria: 16 anos 1225-1240 max 1772
+Cumânia (confederação cumana) <- fora: 16 anos 1225-1240 max 963692
+Curônios <- fora: 5 anos 1225-1229 max 13932
+Córsega (senhores da ilha) <- fora: 25 anos 1225-1249 max 8174
+Damieta (cruzados de Luís IX) <- fora: 1 anos 1249-1249 max 212
+Delfinado (João I e Humberto I) <- Condado de Saboia: 25 anos 1225-1249 max 88
+Delfinado (João I e Humberto I) <- Reino da França: 25 anos 1225-1249 max 12879
+Despotado da Dobruja <- fora: 25 anos 1225-1249 max 20393
+Despotado do Épiro (Miguel II) <- fora: 25 anos 1225-1249 max 39622
+Dinastia Jin <- fora: 8 anos 1225-1232 max 323279
+Dinastia Song (sul) <- fora: 25 anos 1225-1249 max 2013763
+Dinastia Song (sul) <- Đại Việt (dinastia Trần): 25 anos 1225-1249 max 115
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Reino da Suécia: 1 anos 1249-1249 max 43
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- República de Novgorod: 25 anos 1225-1249 max 5756
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- fora: 25 anos 1225-1249 max 2636
+Ducado da Baviera (Luís I) <- Margraviato de Baden: 6 anos 1225-1230 max 888
+Ducado da Baviera (Luís I) <- Principado-Arcebispado de Salzburgo: 6 anos 1225-1230 max 84
+Ducado da Baviera (Luís I) <- fora: 6 anos 1225-1230 max 46672
+Ducado da Baviera (Otão II) <- Margraviato de Baden: 19 anos 1231-1249 max 888
+Ducado da Baviera (Otão II) <- Principado-Arcebispado de Salzburgo: 19 anos 1231-1249 max 84
+Ducado da Baviera (Otão II) <- fora: 19 anos 1231-1249 max 42108
+Ducado da Baviera-Straubing <- fora: 19 anos 1231-1249 max 4563
+Ducado da Bretanha (João I) <- Reino da França: 13 anos 1237-1249 max 249
+Ducado da Bretanha (João I) <- fora: 13 anos 1237-1249 max 32156
+Ducado da Bretanha (Pedro Mauclerc) <- Reino da França: 12 anos 1225-1236 max 249
+Ducado da Bretanha (Pedro Mauclerc) <- fora: 12 anos 1225-1236 max 32156
+Ducado da Lorena <- fora: 25 anos 1225-1249 max 3499
+Ducado da Masóvia <- fora: 25 anos 1225-1249 max 36465
+Ducado da Pomerânia <- fora: 25 anos 1225-1249 max 19594
+Ducado da Áustria (disputado) <- Principado-Arcebispado de Salzburgo: 4 anos 1246-1249 max 168
+Ducado da Áustria (disputado) <- fora: 4 anos 1246-1249 max 51913
+Ducado de Bar <- Ducado da Lorena: 25 anos 1225-1249 max 3019
+Ducado de Brabante (Henrique I) <- fora: 10 anos 1225-1234 max 10861
+Ducado de Brabante (Henrique II) <- fora: 13 anos 1235-1247 max 10861
+Ducado de Brabante (Henrique III) <- fora: 2 anos 1248-1249 max 10861
+Ducado de Cleves e condado de Mark <- fora: 25 anos 1225-1249 max 4012
+Ducado de Filipópolis (Império Latino) <- fora: 5 anos 1225-1229 max 6610
+Ducado de Guastalla <- fora: 25 anos 1225-1249 max 88
+Ducado de Holstein (Dinamarca) <- fora: 25 anos 1225-1249 max 147
+Ducado de Massa e Carrara <- fora: 25 anos 1225-1249 max 178
+Ducado de Mirandola <- fora: 25 anos 1225-1249 max 88
+Ducado de Oświęcim <- fora: 25 anos 1225-1249 max 637
+Ducado de Saxe-Lauenburgo <- Cidade Livre de Lübeck: 23 anos 1227-1249 max 147
+Ducado de Saxe-Lauenburgo <- Senhorio de Mecklemburgo: 25 anos 1225-1249 max 370
+Ducado de Saxe-Lauenburgo <- fora: 25 anos 1225-1249 max 1103
+Ducado de Urbino <- Estados Papais: 25 anos 1225-1249 max 3765
+Ducados da Silésia (Piastas) <- fora: 25 anos 1225-1249 max 11614
+Ducados de Świdnica e Jawor <- Ducados da Silésia (Piastas): 25 anos 1225-1249 max 6867
+Dénia (governo muçulmano) <- Coroa de Aragão: 6 anos 1238-1243 max 3193
+Dénia (governo muçulmano) <- Coroa de Castela: 6 anos 1238-1243 max 97
+Egito (eialete otomano) <- fora: 25 anos 1225-1249 max 2185
+Ehrenbreitstein (guarnição francesa) <- fora: 25 anos 1225-1249 max 79
+Eleitorado da Saxônia (ascânios) <- fora: 25 anos 1225-1249 max 3832
+Eleitorado de Colônia <- fora: 25 anos 1225-1249 max 6451
+Eleitorado de Mogúncia <- Margraviato de Baden: 25 anos 1225-1249 max 1047
+Eleitorado de Mogúncia <- Principados de Nassau: 25 anos 1225-1249 max 159
+Eleitorado de Mogúncia <- fora: 25 anos 1225-1249 max 6944
+Eleitorado de Tréveris <- Principados de Nassau: 25 anos 1225-1249 max 158
+Eleitorado de Tréveris <- fora: 25 anos 1225-1249 max 5498
+Emirado de Adrar <- fora: 25 anos 1225-1249 max 527041
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 1225-1249 max 16855
+Emirado de Granada <- Coroa de Castela: 9 anos 1241-1249 max 1388
+Emirado de Granada <- fora: 18 anos 1232-1249 max 35738
+Emirado de Kerak (An-Nasir Dawud) <- Tribos árabes: 20 anos 1229-1248 max 106
+Emirado de Kerak (An-Nasir Dawud) <- fora: 20 anos 1229-1248 max 55595
+Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 1225-1249 max 238041
+Estado da Ordem Teutônica <- fora: 25 anos 1225-1249 max 49628
+Estados Karenni <- fora: 25 anos 1225-1249 max 11349
+Estados Papais <- Comuna de Milão: 25 anos 1225-1249 max 524
+Estados Papais <- fora: 25 anos 1225-1249 max 1155
+Estados Shan <- Reino de Dali: 25 anos 1225-1249 max 110
+Estados Shan <- fora: 25 anos 1225-1249 max 170409
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Condado de Württemberg: 25 anos 1225-1249 max 1401
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Margraviato de Baden: 25 anos 1225-1249 max 407
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- Principados de Nassau: 25 anos 1225-1249 max 158
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 25 anos 1225-1249 max 9158
+Estônia (Dinamarca) <- República de Novgorod: 14 anos 1225-1249 max 64
+Estônia (Dinamarca) <- fora: 14 anos 1225-1249 max 10767
+Flathead <- Shoshones: 25 anos 1225-1249 max 87
+Fox <- Ojíbuas: 25 anos 1225-1249 max 175
+Fox <- Povos indígenas: 25 anos 1225-1249 max 1066
+Franco-Condado (Adelaide) <- Reino da França: 2 anos 1248-1249 max 84
+Franco-Condado (Adelaide) <- fora: 2 anos 1248-1249 max 14741
+Franco-Condado (Otão II da Merânia) <- Reino da França: 9 anos 1225-1233 max 84
+Franco-Condado (Otão II da Merânia) <- fora: 9 anos 1225-1233 max 14741
+Franco-Condado (Otão III da Merânia) <- Reino da França: 14 anos 1234-1247 max 84
+Franco-Condado (Otão III da Merânia) <- fora: 14 anos 1234-1247 max 14741
+Frísia (governo do duque da Saxônia) <- fora: 25 anos 1225-1249 max 3724
+Gazária (colônias genovesas) <- Horda de Ouro: 8 anos 1242-1249 max 1311
+Gazária (colônias genovesas) <- fora: 17 anos 1225-1241 max 1486
+Grande Perm <- Bulgária do Volga: 11 anos 1225-1235 max 909
+Grande Perm <- Horda de Ouro: 8 anos 1242-1249 max 909
+Grande Perm <- fora: 25 anos 1225-1249 max 133815
+Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega) <- fora: 25 anos 1225-1249 max 2102105
+Groninga e Ommelanden <- fora: 25 anos 1225-1249 max 2449
+Grão-Ducado da Lituânia <- Horda de Ouro: 8 anos 1242-1249 max 327
+Grão-Ducado da Lituânia <- Principado de Smolensk: 11 anos 1225-1235 max 213
+Grão-Ducado da Lituânia <- República de Novgorod: 25 anos 1225-1249 max 70
+Grão-Ducado da Lituânia <- fora: 25 anos 1225-1249 max 414978
+Grão-Principado de Moscou <- Bulgária do Volga: 11 anos 1225-1235 max 20494
+Grão-Principado de Moscou <- Grão-Ducado da Lituânia: 14 anos 1236-1249 max 153
+Grão-Principado de Moscou <- Horda de Ouro: 8 anos 1242-1249 max 190771
+Grão-Principado de Moscou <- Principado de Smolensk: 25 anos 1225-1249 max 6376
+Grão-Principado de Moscou <- República de Novgorod: 25 anos 1225-1249 max 12662
+Grão-Principado de Moscou <- fora: 25 anos 1225-1249 max 795100
+Grão-Principado de Riazã <- Bulgária do Volga: 11 anos 1225-1235 max 6761
+Grão-Principado de Riazã <- Horda de Ouro: 8 anos 1242-1249 max 6761
+Grão-Principado de Riazã <- fora: 25 anos 1225-1249 max 87408
+Grão-Principado de Tver <- fora: 4 anos 1246-1249 max 22053
+Guiena (Inglaterra) <- Reino da França: 25 anos 1225-1249 max 4668
+Guiena (Inglaterra) <- Reino de Navarra: 25 anos 1225-1249 max 91
+Hada (jurchéns) <- Tribos jurchéns: 16 anos 1234-1249 max 914
+Hada (jurchéns) <- fora: 25 anos 1225-1249 max 2198
+Hama (aiúbidas) <- fora: 25 anos 1225-1249 max 1622
+Hariphunchai <- Reino de Sukhothai: 9 anos 1241-1249 max 236
+Hariphunchai <- fora: 25 anos 1225-1249 max 18465
+Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 1225-1249 max 715
+Hoifa (jurchéns) <- Tribos jurchéns: 16 anos 1234-1249 max 14477
+Hoifa (jurchéns) <- fora: 9 anos 1225-1233 max 14568
+Homs (aiúbidas) <- fora: 23 anos 1225-1247 max 2139
+Horda de Ouro <- Altai (povos turcos e mongóis): 8 anos 1242-1249 max 5026
+Horda de Ouro <- Império Mongol: 8 anos 1242-1249 max 66813
+Horda de Ouro <- Reino da Hungria: 8 anos 1242-1249 max 1772
+Horda de Ouro <- fora: 8 anos 1242-1249 max 709815
+Häme (tavastianos) <- fora: 24 anos 1225-1248 max 35776
+Ilhas Andamão e Nicobar (povos indígenas) <- fora: 25 anos 1225-1249 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 25 anos 1225-1249 max 273
+Illinois (illiniwek) <- Iowa: 25 anos 1225-1249 max 929
+Illinois (illiniwek) <- Povos indígenas: 25 anos 1225-1249 max 3501
+Illinois (illiniwek) <- fora: 25 anos 1225-1249 max 2197
+Império Búlgaro (Calimã I) <- Império de Tessalônica: 1 anos 1241-1241 max 10661
+Império Búlgaro (Calimã I) <- Reino da Sérvia: 5 anos 1241-1245 max 1375
+Império Búlgaro (Calimã I) <- fora: 5 anos 1241-1245 max 156779
+Império Búlgaro (João Asen II) <- Império de Tessalônica: 3 anos 1238-1240 max 10661
+Império Búlgaro (João Asen II) <- Reino da Hungria: 16 anos 1225-1240 max 6099
+Império Búlgaro (João Asen II) <- Reino da Sérvia: 16 anos 1225-1240 max 6708
+Império Búlgaro (João Asen II) <- fora: 16 anos 1225-1240 max 157136
+Império Búlgaro (Miguel II Asen) <- Reino da Sérvia: 4 anos 1246-1249 max 89
+Império Búlgaro (Miguel II Asen) <- fora: 4 anos 1246-1249 max 73091
+Império Corásmio (Jalal al-Din) <- Reino da Geórgia: 4 anos 1226-1229 max 17408
+Império Corásmio (Jalal al-Din) <- fora: 4 anos 1226-1229 max 581296
+Império Latino <- Império de Niceia: 10 anos 1225-1234 max 2915
+Império Latino <- fora: 22 anos 1225-1246 max 23877
+Império Latino (Constantinopla) <- fora: 3 anos 1247-1249 max 3263
+Império Mogol <- fora: 19 anos 1225-1249 max 75534
+Império Mongol <- Altai (povos turcos e mongóis): 25 anos 1225-1249 max 4594
+Império Mongol <- Bulgária do Volga: 11 anos 1225-1235 max 169638
+Império Mongol <- Horda de Ouro: 8 anos 1242-1249 max 442451
+Império Mongol <- Kokonor (mongóis): 23 anos 1227-1249 max 24072
+Império Mongol <- Reino da Geórgia: 14 anos 1236-1249 max 186
+Império Mongol <- Reino de Goryeo: 25 anos 1225-1249 max 33839
+Império Mongol <- Transbaikália (buriates e evenques): 25 anos 1225-1249 max 631
+Império Mongol <- Tribos jurchéns: 16 anos 1234-1249 max 32893
+Império Mongol <- fora: 25 anos 1225-1249 max 10583805
+Império Mongol <- Đại Việt (dinastia Trần): 25 anos 1225-1249 max 115
+Império Otomano <- Horda de Ouro: 8 anos 1242-1249 max 30724
+Império Otomano <- Império de Niceia: 25 anos 1225-1249 max 46581
+Império Otomano <- Império de Tessalônica: 4 anos 1238-1241 max 559
+Império Otomano <- Principado de Antioquia: 25 anos 1225-1249 max 99
+Império Otomano <- Reino da Geórgia: 25 anos 1225-1249 max 3245
+Império Otomano <- Reino da Hungria: 8 anos 1242-1249 max 533
+Império Otomano <- Reino da Sérvia: 25 anos 1225-1249 max 6054
+Império Otomano <- República de Veneza: 25 anos 1225-1249 max 7390
+Império Otomano <- Tribos árabes: 25 anos 1225-1249 max 118
+Império Otomano <- fora: 25 anos 1225-1249 max 825010
+Império Sosso <- fora: 10 anos 1225-1234 max 88764
+Império Tepaneca (Azcapotzalco) <- fora: 25 anos 1225-1249 max 4449
+Império de Niceia <- Império de Tessalônica: 4 anos 1238-1241 max 281
+Império de Niceia <- Reino da Sérvia: 4 anos 1246-1249 max 1286
+Império de Niceia <- fora: 25 anos 1225-1249 max 142868
+Império de Tessalônica <- fora: 16 anos 1230-1245 max 29248
+Império de Tessalônica (Teodoro) <- Reino da Sérvia: 5 anos 1225-1229 max 1378
+Império de Tessalônica (Teodoro) <- fora: 5 anos 1225-1229 max 130525
+Irmãos Livônios da Espada <- República de Novgorod: 11 anos 1227-1237 max 64
+Irmãos Livônios da Espada <- fora: 13 anos 1225-1237 max 64893
+Jarais (Reis do Fogo e da Água) <- fora: 25 anos 1225-1249 max 35862
+Jaru <- Ngarti: 25 anos 1225-1249 max 468
+Juizado de Arborea <- fora: 25 anos 1225-1249 max 473
+Juizado de Cagliari <- fora: 25 anos 1225-1249 max 5846
+Julgado de Arborea <- fora: 25 anos 1225-1249 max 4659
+Karategin e Darvaz (principados independentes) <- Império Mongol: 19 anos 1231-1249 max 774
+Karategin e Darvaz (principados independentes) <- fora: 25 anos 1225-1249 max 18431
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 25 anos 1225-1249 max 38742
+Kham (rei de Beri e outros) <- Kokonor (mongóis): 23 anos 1227-1249 max 52597
+Kham (rei de Beri e outros) <- Reino de Dali: 25 anos 1225-1249 max 218
+Kham (rei de Beri e outros) <- fora: 25 anos 1225-1249 max 254340
+Kharan e Chagai (chefes balúchis) <- fora: 25 anos 1225-1249 max 48502
+Kija <- Ngarinyin: 25 anos 1225-1249 max 238
+Kokonor (mongóis) <- fora: 25 anos 1225-1249 max 620564
+Krk (Frangipani) <- fora: 25 anos 1225-1249 max 350
+Kukatja <- Pintupi: 25 anos 1225-1249 max 694
+Kunja <- Kooma: 25 anos 1225-1249 max 327
+Landgraviato da Turíngia (ludovíngios) <- Principados de Nassau: 22 anos 1225-1246 max 159
+Landgraviato da Turíngia (ludovíngios) <- fora: 22 anos 1225-1246 max 19601
+Landgraviato de Hesse <- Principados de Nassau: 3 anos 1247-1249 max 159
+Landgraviato de Hesse <- fora: 3 anos 1247-1249 max 10598
+Liga de Mayapan <- fora: 25 anos 1225-1249 max 201771
+Livônia (Ordem Teutônica) <- fora: 13 anos 1237-1249 max 54126
+Marca de Brandemburgo (dinastia ascânia) <- Ducado da Pomerânia: 25 anos 1225-1249 max 516
+Marca de Brandemburgo (dinastia ascânia) <- Ducados da Silésia (Piastas): 25 anos 1225-1249 max 933
+Marca de Brandemburgo (dinastia ascânia) <- Senhorio de Mecklemburgo: 25 anos 1225-1249 max 4240
+Marca de Brandemburgo (dinastia ascânia) <- fora: 25 anos 1225-1249 max 40162
+Marca de Meissen (Henrique, o Ilustre) <- fora: 22 anos 1225-1246 max 20236
+Mardu <- Pintupi: 25 anos 1225-1249 max 455
+Margraviato de Baden <- fora: 25 anos 1225-1249 max 162
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1225-1249 max 7695
+Marquesado de Ferrara <- Comuna de Milão: 25 anos 1225-1249 max 88
+Marquesado de Ferrara <- Estados Papais: 25 anos 1225-1249 max 2906
+Marquesado de Ferrara <- fora: 25 anos 1225-1249 max 1403
+Marquesado de Monferrato (Aleramici) <- Condado de Saboia: 25 anos 1225-1249 max 2375
+Marquesado de Monferrato (Aleramici) <- República de Gênova: 25 anos 1225-1249 max 265
+Marquesado de Saluzzo <- Condado de Saboia: 25 anos 1225-1249 max 881
+Marquesado de Saluzzo (França) <- Condado de Saboia: 25 anos 1225-1249 max 1853
+Menomini <- Povos indígenas: 25 anos 1225-1249 max 260
+Menorca (ra'is muçulmano) <- fora: 19 anos 1231-1249 max 570
+Mirning <- Povos aborígenes: 25 anos 1225-1249 max 24196
+Mirning <- Wirangu: 25 anos 1225-1249 max 106
+Missouri <- Osages: 25 anos 1225-1249 max 194
+Muruwari <- Kooma: 25 anos 1225-1249 max 4241
+Nepal <- fora: 25 anos 1225-1249 max 148554
+Neutros (attawandarons) <- Povos indígenas: 25 anos 1225-1249 max 15537
+Ngatatjara <- Pintupi: 25 anos 1225-1249 max 113
+Nizaris da Síria (Masyaf) <- fora: 25 anos 1225-1249 max 1217
+Nova Zelândia (maoris) <- fora: 25 anos 1225-1249 max 257934
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 1225-1249 max 120634
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Horda de Ouro: 8 anos 1242-1249 max 15556
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Império Mongol: 25 anos 1225-1249 max 28603
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 1225-1249 max 407881
+Omaha <- Povos indígenas: 25 anos 1225-1249 max 184
+Omã (nabânidas; costa do Reino de Ormuz) <- fora: 25 anos 1225-1249 max 1523
+Ordem Teutônica <- Margraviato de Baden: 25 anos 1225-1249 max 162
+Ordem Teutônica <- fora: 25 anos 1225-1249 max 648
+Ossétia (sociedades das montanhas) <- Reino da Geórgia: 25 anos 1225-1249 max 91
+Ossétia (sociedades das montanhas) <- fora: 25 anos 1225-1249 max 5897
+Oto <- Povos indígenas: 25 anos 1225-1249 max 94
+Pahang (sob o Sião) <- fora: 25 anos 1225-1249 max 35859
+Paiutes do norte <- Shoshones: 25 anos 1225-1249 max 1084
+Patriarcado de Aquileia <- Condado de Gorízia: 25 anos 1225-1249 max 86
+Patriarcado de Aquileia <- República de Veneza: 25 anos 1225-1249 max 173
+Patriarcado de Aquileia <- fora: 25 anos 1225-1249 max 5919
+Piemonte (Saboia-Acaia) <- Condado de Saboia: 25 anos 1225-1249 max 3067
+Pintupi <- Doolboong/Miriwoong: 25 anos 1225-1249 max 596
+Pintupi <- Povos aborígenes: 25 anos 1225-1249 max 3564
+Polônia (Venceslau II e III da Boêmia) <- Ducados da Silésia (Piastas): 25 anos 1225-1249 max 77
+Polônia (Venceslau II e III da Boêmia) <- Grão-Ducado da Lituânia: 14 anos 1236-1249 max 77
+Polônia (Venceslau II e III da Boêmia) <- Horda de Ouro: 8 anos 1242-1249 max 83
+Polônia (Venceslau II e III da Boêmia) <- Reino da Hungria: 24 anos 1225-1249 max 243
+Polônia (Venceslau II e III da Boêmia) <- fora: 25 anos 1225-1249 max 234378
+Povos aborígenes <- Doolboong/Miriwoong: 25 anos 1225-1249 max 8473
+Povos aborígenes <- Gurindji: 25 anos 1225-1249 max 118
+Povos aborígenes <- Ngarti: 25 anos 1225-1249 max 20128
+Povos aborígenes <- Pintupi: 25 anos 1225-1249 max 68412
+Povos aborígenes <- Warlpiri: 25 anos 1225-1249 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 25 anos 1225-1249 max 5343
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- Shoshones: 25 anos 1225-1249 max 354
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- fora: 25 anos 1225-1249 max 416642
+Povos bantos <- Cidades-Estado suaílis: 25 anos 1225-1249 max 365
+Povos bantos <- Povos coissãs: 25 anos 1225-1249 max 97020
+Povos bantos <- fora: 25 anos 1225-1249 max 382781
+Povos coissãs <- Povos bantos: 25 anos 1225-1249 max 357828
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 25 anos 1225-1249 max 119267
+Povos da Guiana (caribes, aruaques e outros) <- fora: 25 anos 1225-1249 max 109872
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Altai (povos turcos e mongóis): 25 anos 1225-1249 max 12308
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Horda de Ouro: 8 anos 1242-1249 max 941074
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Império Mongol: 25 anos 1225-1249 max 1220489
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- República de Novgorod: 25 anos 1225-1249 max 77744
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Transbaikália (buriates e evenques): 25 anos 1225-1249 max 289442
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- fora: 25 anos 1225-1249 max 1838296
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- fora: 25 anos 1225-1249 max 252320
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino Ahom (Assam): 22 anos 1228-1249 max 6025
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- Reino de Manipur: 25 anos 1225-1249 max 224
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 25 anos 1225-1249 max 141739
+Povos do Amur (daures, solons e jurchéns do leste) <- Império Mongol: 25 anos 1225-1249 max 726926
+Povos do Amur (daures, solons e jurchéns do leste) <- Transbaikália (buriates e evenques): 25 anos 1225-1249 max 389
+Povos do Amur (daures, solons e jurchéns do leste) <- Tribos jurchéns: 16 anos 1234-1249 max 445250
+Povos do Amur (daures, solons e jurchéns do leste) <- fora: 25 anos 1225-1249 max 749839
+Povos do Amur (daurs, evenques e nanais) <- Império Mongol: 25 anos 1225-1249 max 55568
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 25 anos 1225-1249 max 15074
+Povos do Amur (daurs, evenques e nanais) <- Tribos jurchéns: 16 anos 1234-1249 max 74
+Povos do Amur (daurs, evenques e nanais) <- fora: 25 anos 1225-1249 max 9989
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 25 anos 1225-1249 max 134110
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 25 anos 1225-1249 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 25 anos 1225-1249 max 654912
+Povos e chefias da África Central <- Povos bantos: 25 anos 1225-1249 max 651569
+Povos e chefias da África Central <- Tuaregues: 25 anos 1225-1249 max 849693
+Povos e chefias da África Central <- fora: 25 anos 1225-1249 max 880622
+Povos e chefias da África Ocidental <- Povos bantos: 25 anos 1225-1249 max 70053
+Povos e chefias da África Ocidental <- Tuaregues: 25 anos 1225-1249 max 867867
+Povos e chefias da África Ocidental <- fora: 25 anos 1225-1249 max 2991669
+Povos e chefias da África Oriental <- Cidades-Estado suaílis: 25 anos 1225-1249 max 133626
+Povos e chefias da África Oriental <- Povos bantos: 25 anos 1225-1249 max 1473745
+Povos e chefias da África Oriental <- fora: 25 anos 1225-1249 max 166253
+Povos indígenas <- Caddo: 25 anos 1225-1249 max 7378
+Povos indígenas <- Eyaq: 25 anos 1225-1249 max 11121
+Povos indígenas <- Kiowa: 25 anos 1225-1249 max 5573
+Povos indígenas <- Osages: 25 anos 1225-1249 max 53920
+Povos indígenas <- Povos atabascanos: 25 anos 1225-1249 max 330298
+Povos indígenas <- Shoshones: 25 anos 1225-1249 max 76474
+Povos indígenas <- fora: 25 anos 1225-1249 max 1106375
+Povos indígenas de Taiwan <- fora: 25 anos 1225-1249 max 35277
+Povos indígenas do interior da América do Norte <- Aaniiih: 25 anos 1225-1249 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 25 anos 1225-1249 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 25 anos 1225-1249 max 29415
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 25 anos 1225-1249 max 21285
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 25 anos 1225-1249 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 25 anos 1225-1249 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 25 anos 1225-1249 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 25 anos 1225-1249 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 25 anos 1225-1249 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 25 anos 1225-1249 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 25 anos 1225-1249 max 512394
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 25 anos 1225-1249 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 25 anos 1225-1249 max 23490
+Povos indígenas do interior da América do Norte <- Shoshones: 25 anos 1225-1249 max 72691
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 25 anos 1225-1249 max 716867
+Povos indígenas do interior da América do Norte <- fora: 25 anos 1225-1249 max 2910247
+Povos papuas <- fora: 25 anos 1225-1249 max 7486
+Povos sothos e tswanas <- Povos coissãs: 25 anos 1225-1249 max 422139
+Povos tswanas e coranas <- Povos coissãs: 25 anos 1225-1249 max 127030
+Prebostado de Berchtesgaden <- fora: 25 anos 1225-1249 max 334
+Prebostado de Ellwangen <- fora: 25 anos 1225-1249 max 976
+Principado da Frísia Oriental <- Condado de Oldemburgo: 25 anos 1225-1249 max 74
+Principado da Frísia Oriental <- fora: 25 anos 1225-1249 max 2954
+Principado da Valáquia <- fora: 25 anos 1225-1249 max 74843
+Principado da Zeta (Crnojević) <- Reino da Sérvia: 25 anos 1225-1249 max 274
+Principado da Zeta (Crnojević) <- fora: 25 anos 1225-1249 max 183
+Principado de Anhalt <- fora: 25 anos 1225-1249 max 2680
+Principado de Antioquia <- fora: 25 anos 1225-1249 max 300
+Principado de Brunsvique-Wolfenbüttel <- fora: 25 anos 1225-1249 max 3424
+Principado de Calenberg-Göttingen <- fora: 25 anos 1225-1249 max 5624
+Principado de Fürstenberg <- Condado de Württemberg: 25 anos 1225-1249 max 911
+Principado de Fürstenberg <- Margraviato de Baden: 25 anos 1225-1249 max 830
+Principado de Fürstenberg <- fora: 25 anos 1225-1249 max 83
+Principado de Grubenhagen <- fora: 25 anos 1225-1249 max 1458
+Principado de Hohenlohe <- Condado de Württemberg: 25 anos 1225-1249 max 486
+Principado de Hohenlohe <- Margraviato de Baden: 25 anos 1225-1249 max 81
+Principado de Hohenlohe <- fora: 25 anos 1225-1249 max 404
+Principado de Leiningen <- fora: 25 anos 1225-1249 max 242
+Principado de Lippe <- fora: 25 anos 1225-1249 max 1068
+Principado de Lüneburg (Otão II) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1225-1249 max 369
+Principado de Lüneburg (Otão II) <- Senhorio de Mecklemburgo: 25 anos 1225-1249 max 298
+Principado de Lüneburg (Otão II) <- fora: 25 anos 1225-1249 max 11970
+Principado de Montbéliard <- fora: 25 anos 1225-1249 max 167
+Principado de Murom <- fora: 25 anos 1225-1249 max 4554
+Principado de Neuchâtel <- fora: 25 anos 1225-1249 max 760
+Principado de Orange <- Reino da França: 25 anos 1225-1249 max 266
+Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1225-1249 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- fora: 25 anos 1225-1249 max 157
+Principado de Rostov <- fora: 25 anos 1225-1249 max 1746
+Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1225-1249 max 164
+Principado de Salm-Salm <- fora: 25 anos 1225-1249 max 82
+Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1225-1249 max 1170
+Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1225-1249 max 1013
+Principado de Sedan <- Reino da França: 25 anos 1225-1249 max 321
+Principado de Smolensk <- Grão-Ducado da Lituânia: 14 anos 1236-1249 max 10407
+Principado de Smolensk <- República de Novgorod: 25 anos 1225-1249 max 10199
+Principado de Smolensk <- fora: 25 anos 1225-1249 max 38573
+Principado de Suzdal <- fora: 25 anos 1225-1249 max 12255
+Principado de Waldeck <- fora: 25 anos 1225-1249 max 1162
+Principado de Yaroslavl <- fora: 25 anos 1225-1249 max 16304
+Principado-Arcebispado de Salzburgo <- fora: 25 anos 1225-1249 max 3194
+Principado-Bispado da Basileia <- fora: 25 anos 1225-1249 max 1512
+Principado-Bispado de Augsburgo <- fora: 25 anos 1225-1249 max 3235
+Principado-Bispado de Bamberg <- fora: 25 anos 1225-1249 max 3509
+Principado-Bispado de Constança <- Condado de Württemberg: 25 anos 1225-1249 max 417
+Principado-Bispado de Constança <- Margraviato de Baden: 25 anos 1225-1249 max 83
+Principado-Bispado de Eichstätt <- fora: 25 anos 1225-1249 max 1219
+Principado-Bispado de Espira <- Margraviato de Baden: 25 anos 1225-1249 max 486
+Principado-Bispado de Espira <- fora: 25 anos 1225-1249 max 162
+Principado-Bispado de Estrasburgo <- Condado de Württemberg: 25 anos 1225-1249 max 164
+Principado-Bispado de Estrasburgo <- Margraviato de Baden: 25 anos 1225-1249 max 576
+Principado-Bispado de Freising <- fora: 25 anos 1225-1249 max 584
+Principado-Bispado de Fulda <- fora: 25 anos 1225-1249 max 2049
+Principado-Bispado de Halberstadt <- fora: 25 anos 1225-1249 max 2451
+Principado-Bispado de Hildesheim <- fora: 25 anos 1225-1249 max 1828
+Principado-Bispado de Lausanne <- fora: 25 anos 1225-1249 max 170
+Principado-Bispado de Liège <- fora: 25 anos 1225-1249 max 6296
+Principado-Bispado de Lübeck <- fora: 25 anos 1225-1249 max 364
+Principado-Bispado de Minden <- Condado de Holstein-Schaumburg: 25 anos 1225-1249 max 76
+Principado-Bispado de Minden <- fora: 25 anos 1225-1249 max 1136
+Principado-Bispado de Münster <- Condado de Oldemburgo: 25 anos 1225-1249 max 1870
+Principado-Bispado de Münster <- fora: 25 anos 1225-1249 max 8807
+Principado-Bispado de Osnabrück <- Condado de Oldemburgo: 25 anos 1225-1249 max 678
+Principado-Bispado de Osnabrück <- fora: 25 anos 1225-1249 max 1969
+Principado-Bispado de Paderborn <- fora: 25 anos 1225-1249 max 2458
+Principado-Bispado de Passau <- fora: 25 anos 1225-1249 max 1145
+Principado-Bispado de Ratisbona <- fora: 25 anos 1225-1249 max 244
+Principado-Bispado de Utrecht <- fora: 25 anos 1225-1249 max 7161
+Principado-Bispado de Worms <- fora: 25 anos 1225-1249 max 80
+Principado-Bispado de Würzburg <- Margraviato de Baden: 25 anos 1225-1249 max 161
+Principado-Bispado de Würzburg <- fora: 25 anos 1225-1249 max 6053
+Principados de Nassau <- Margraviato de Baden: 25 anos 1225-1249 max 165
+Principados de Nassau <- fora: 25 anos 1225-1249 max 3582
+Principados de Oettingen <- fora: 25 anos 1225-1249 max 897
+Principados laos (Muang Sua e Muang Phuan) <- Reino de Dali: 25 anos 1225-1249 max 230
+Principados laos (Muang Sua e Muang Phuan) <- Reino do Camboja: 25 anos 1225-1249 max 120
+Principados laos (Muang Sua e Muang Phuan) <- fora: 25 anos 1225-1249 max 325588
+Principados laos (Muang Sua e Muang Phuan) <- Đại Việt (dinastia Trần): 25 anos 1225-1249 max 1758
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Cidade Livre de Bremen: 25 anos 1225-1249 max 74
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- Condado de Oldemburgo: 25 anos 1225-1249 max 224
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 25 anos 1225-1249 max 2529
+Príncipe-Bispado de Montenegro <- Reino da Sérvia: 25 anos 1225-1249 max 2279
+Príncipe-Bispado de Montenegro <- fora: 25 anos 1225-1249 max 92
+Príncipe-Bispado de Trento <- fora: 25 anos 1225-1249 max 1032
+Puelmapu (mapuches, ranqueles e tehuelches) <- Povos indígenas: 25 anos 1225-1249 max 20586
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 25 anos 1225-1249 max 1455064
+Pérsia <- fora: 25 anos 1225-1249 max 2122
+Pés-Pretos <- Shoshones: 25 anos 1225-1249 max 610
+Quapaw <- Povos indígenas: 25 anos 1225-1249 max 100
+Quirguizes do Ienissei (tributários do Canato Zungar) <- Império Mongol: 25 anos 1225-1249 max 89952
+Quirguizes do Pamir Oriental <- fora: 25 anos 1225-1249 max 98
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- Horda de Ouro: 8 anos 1242-1249 max 184
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- fora: 25 anos 1225-1249 max 11812
+Reino Ahom (Assam) <- fora: 25 anos 1225-1249 max 46134
+Reino Chimú <- fora: 25 anos 1225-1249 max 81390
+Reino Haféssida de Túnis <- Califado Almóada: 6 anos 1229-1234 max 87614
+Reino Haféssida de Túnis <- fora: 21 anos 1229-1249 max 215031
+Reino Pondo (Pondolândia) <- Povos coissãs: 25 anos 1225-1249 max 9636
+Reino Purépecha (Michoacán) <- fora: 25 anos 1225-1249 max 85871
+Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 1225-1249 max 6501
+Reino Zianida de Tlemcen <- fora: 15 anos 1235-1249 max 97615
+Reino da Boêmia (Otacar I) <- Ducados da Silésia (Piastas): 5 anos 1225-1229 max 393
+Reino da Boêmia (Otacar I) <- fora: 5 anos 1225-1229 max 79654
+Reino da Boêmia (Venceslau I) <- Ducados da Silésia (Piastas): 20 anos 1230-1249 max 393
+Reino da Boêmia (Venceslau I) <- fora: 20 anos 1230-1249 max 79654
+Reino da Dinamarca <- Reino da Suécia: 25 anos 1225-1249 max 8361
+Reino da Dinamarca <- fora: 25 anos 1225-1249 max 231
+Reino da Escócia <- Reino da Inglaterra: 25 anos 1225-1249 max 421
+Reino da França <- Coroa de Aragão: 24 anos 1226-1249 max 91
+Reino da França <- Ducado da Lorena: 25 anos 1225-1249 max 3092
+Reino da França <- Guiena (Inglaterra): 25 anos 1225-1249 max 2478
+Reino da França <- Reino de Navarra: 25 anos 1225-1249 max 181
+Reino da França <- fora: 25 anos 1225-1249 max 27900
+Reino da Geórgia <- fora: 25 anos 1225-1249 max 78726
+Reino da Hungria <- Reino da Sérvia: 25 anos 1225-1249 max 534
+Reino da Hungria <- fora: 25 anos 1225-1249 max 300011
+Reino da Inglaterra <- Reino da Escócia: 25 anos 1225-1249 max 850
+Reino da Inglaterra <- fora: 25 anos 1225-1249 max 19695
+Reino da Noruega (Haakon IV) <- Reino da Suécia: 25 anos 1225-1249 max 2745
+Reino da Noruega (Haakon IV) <- fora: 25 anos 1225-1249 max 343444
+Reino da Sicília (Frederico II) <- fora: 25 anos 1225-1249 max 95983
+Reino da Suécia <- República de Novgorod: 25 anos 1225-1249 max 10309
+Reino da Suécia <- fora: 25 anos 1225-1249 max 292388
+Reino da Sérvia <- Império de Tessalônica: 4 anos 1238-1241 max 187
+Reino da Sérvia <- Reino da Hungria: 24 anos 1225-1249 max 9066
+Reino da Sérvia <- fora: 25 anos 1225-1249 max 26735
+Reino de Bali (Bedahulu) <- fora: 25 anos 1225-1249 max 5149
+Reino de Cachar <- Reino Ahom (Assam): 22 anos 1228-1249 max 13099
+Reino de Cachar <- Reino de Manipur: 25 anos 1225-1249 max 112
+Reino de Cachar <- fora: 25 anos 1225-1249 max 13211
+Reino de Castela <- Coroa de Aragão: 5 anos 1225-1229 max 1227
+Reino de Castela <- Reino de Leão: 5 anos 1225-1229 max 126427
+Reino de Castela <- fora: 5 anos 1225-1229 max 11863
+Reino de Cusco <- fora: 25 anos 1225-1249 max 15649
+Reino de Dali <- fora: 25 anos 1225-1249 max 3759
+Reino de Goryeo <- fora: 25 anos 1225-1249 max 283
+Reino de Guge <- fora: 25 anos 1225-1249 max 105646
+Reino de Jaintia <- fora: 25 anos 1225-1249 max 4701
+Reino de Jerusalém (Acre) <- fora: 25 anos 1225-1249 max 4176
+Reino de Ladakh (dinastia Namgyal) <- fora: 25 anos 1225-1249 max 95458
+Reino de Laungkyet (Arracão) <- fora: 25 anos 1225-1249 max 32771
+Reino de Lavo (Lopburi) <- fora: 25 anos 1225-1249 max 55087
+Reino de Leão <- Reino de Portugal: 5 anos 1225-1229 max 95
+Reino de Leão <- fora: 5 anos 1225-1229 max 18209
+Reino de Lombok (Mataram) <- fora: 25 anos 1225-1249 max 4166
+Reino de Madurai (naiaques) <- fora: 25 anos 1225-1249 max 57815
+Reino de Maiorca <- Coroa de Aragão: 25 anos 1225-1249 max 733
+Reino de Man e das Ilhas (vassalo da Noruega) <- Reino da Escócia: 25 anos 1225-1249 max 1821
+Reino de Man e das Ilhas (vassalo da Noruega) <- Reino da Inglaterra: 25 anos 1225-1249 max 1970
+Reino de Nan <- Reino de Sukhothai: 9 anos 1241-1249 max 353
+Reino de Nan <- fora: 25 anos 1225-1249 max 11728
+Reino de Navarra <- Reino de Leão: 5 anos 1225-1229 max 183
+Reino de Ngoenyang <- Estados Shan: 25 anos 1225-1249 max 349
+Reino de Ngoenyang <- Reino de Sukhothai: 9 anos 1241-1249 max 3422
+Reino de Ngoenyang <- fora: 25 anos 1225-1249 max 66416
+Reino de Ormuz <- Omã (nabânidas; costa do Reino de Ormuz): 25 anos 1225-1249 max 452
+Reino de Ormuz <- fora: 25 anos 1225-1249 max 24404
+Reino de Phayao <- fora: 25 anos 1225-1249 max 4214
+Reino de Phetchaburi <- fora: 25 anos 1225-1249 max 12093
+Reino de Phrae <- Reino de Sukhothai: 9 anos 1241-1249 max 236
+Reino de Phrae <- fora: 25 anos 1225-1249 max 6828
+Reino de Portugal <- Coroa de Castela: 20 anos 1230-1249 max 485
+Reino de Portugal <- fora: 24 anos 1225-1248 max 29355
+Reino de Sukhothai <- fora: 12 anos 1238-1249 max 163844
+Reino de Suphannaphum <- fora: 25 anos 1225-1249 max 48687
+Reino de Toungoo (Birmânia) <- Estados Shan: 25 anos 1225-1249 max 460
+Reino de Toungoo (Birmânia) <- fora: 25 anos 1225-1249 max 259182
+Reino de Tripura <- fora: 25 anos 1225-1249 max 10775
+Reino do Camboja <- fora: 25 anos 1225-1249 max 258856
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 25 anos 1225-1249 max 68068
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri) <- fora: 25 anos 1225-1249 max 54244
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 25 anos 1225-1249 max 353868
+República das Três Ligas (Grisões) <- Comuna de Milão: 25 anos 1225-1249 max 597
+República das Três Ligas (Grisões) <- Príncipe-Bispado de Trento: 25 anos 1225-1249 max 85
+República das Três Ligas (Grisões) <- fora: 25 anos 1225-1249 max 6120
+República de Dithmarschen <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1225-1249 max 146
+República de Dithmarschen <- fora: 25 anos 1225-1249 max 1089
+República de Florença <- Comuna de Milão: 25 anos 1225-1249 max 88
+República de Florença <- Estados Papais: 25 anos 1225-1249 max 1162
+República de Florença <- fora: 25 anos 1225-1249 max 14861
+República de Gênova <- Comuna de Milão: 25 anos 1225-1249 max 88
+República de Gênova <- Condado de Saboia: 25 anos 1225-1249 max 264
+República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 1225-1249 max 83
+República de Novgorod <- Horda de Ouro: 8 anos 1242-1249 max 166880
+República de Novgorod <- Reino da Suécia: 1 anos 1249-1249 max 13327
+República de Novgorod <- fora: 25 anos 1225-1249 max 692885
+República de Pisa <- fora: 25 anos 1225-1249 max 12338
+República de Pskov <- República de Novgorod: 25 anos 1225-1249 max 21063
+República de Pskov <- fora: 25 anos 1225-1249 max 67
+República de Veneza <- Estados Papais: 25 anos 1225-1249 max 355
+República de Veneza <- Príncipe-Bispado de Trento: 25 anos 1225-1249 max 259
+República de Veneza <- Reino da Sérvia: 25 anos 1225-1249 max 92
+República de Veneza <- fora: 25 anos 1225-1249 max 9150
+República do Valais <- fora: 25 anos 1225-1249 max 5146
+Rodes (Gênova) <- fora: 2 anos 1248-1249 max 1200
+Rodes (família Gabalas) <- fora: 23 anos 1225-1247 max 1200
+Ródope (Alexis Slav) <- fora: 3 anos 1225-1227 max 7401
+Saaremaa (estonianos) <- fora: 2 anos 1225-1226 max 3106
+Sassari e senhorios genoveses (Doria e Malaspina) <- fora: 25 anos 1225-1249 max 2350
+Schleswig e Holstein (condes de Holstein) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1225-1249 max 220
+Schleswig e Holstein (condes de Holstein) <- Reino da Dinamarca: 25 anos 1225-1249 max 4170
+Schleswig e Holstein (condes de Holstein) <- fora: 25 anos 1225-1249 max 10918
+Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 1225-1249 max 3814
+Senhorio de Atenas (Guido I de la Roche) <- fora: 25 anos 1225-1249 max 7275
+Senhorio de Camerino <- Estados Papais: 25 anos 1225-1249 max 1176
+Senhorio de Como (Rusca) <- Comuna de Milão: 25 anos 1225-1249 max 1382
+Senhorio de Ezzelino III da Romano <- fora: 14 anos 1236-1249 max 11586
+Senhorio de Jever <- Condado de Oldemburgo: 25 anos 1225-1249 max 74
+Senhorio de Jever <- fora: 25 anos 1225-1249 max 221
+Senhorio de Mecklemburgo <- Cidade Livre de Lübeck: 23 anos 1227-1249 max 146
+Senhorio de Mecklemburgo <- Ducado da Pomerânia: 25 anos 1225-1249 max 515
+Senhorio de Mecklemburgo <- fora: 25 anos 1225-1249 max 441
+Senhorio de Pesaro (Malatesta) <- Estados Papais: 25 anos 1225-1249 max 268
+Senhorio de Ravena (Da Polenta) <- Estados Papais: 25 anos 1225-1249 max 708
+Sevilha (governo próprio) <- Reino de Portugal: 7 anos 1241-1247 max 586
+Sevilha (governo próprio) <- fora: 10 anos 1238-1247 max 23167
+Shoshones <- Utes: 25 anos 1225-1249 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Império Mongol: 19 anos 1231-1249 max 388
+Shughnan, Rushan e Wakhan (principados do Pamir) <- fora: 25 anos 1225-1249 max 197
+Siquim (chefias lepchas e bhutias) <- fora: 25 anos 1225-1249 max 6590
+Suazilândia <- Povos coissãs: 25 anos 1225-1249 max 16959
+Sultanato Aiúbida do Egito <- Tribos árabes: 5 anos 1245-1249 max 423
+Sultanato Aiúbida do Egito <- fora: 25 anos 1225-1249 max 1213516
+Sultanato Bahmânida <- fora: 25 anos 1225-1249 max 2749
+Sultanato Funje <- Tuaregues: 25 anos 1225-1249 max 203987
+Sultanato Funje <- fora: 25 anos 1225-1249 max 1528415
+Sultanato Merínida <- Califado Almóada: 3 anos 1245-1247 max 29318
+Sultanato Merínida <- fora: 2 anos 1248-1249 max 65622
+Sultanato Saadiano (Marrocos) <- Califado Almóada: 23 anos 1225-1247 max 32258
+Sultanato Saadiano (Marrocos) <- fora: 15 anos 1235-1249 max 332115
+Sultanato Timúrida de Herat <- fora: 25 anos 1225-1249 max 212407
+Sultanato de Banjar <- Brunei: 25 anos 1225-1249 max 248
+Sultanato de Banjar <- fora: 25 anos 1225-1249 max 350409
+Sultanato de Bengala (dinastia Ilyas Shahi) <- fora: 25 anos 1225-1249 max 16738
+Sultanato de Délhi (dinastia Lodi) <- Reino Ahom (Assam): 22 anos 1228-1249 max 6582
+Sultanato de Délhi (dinastia Lodi) <- fora: 25 anos 1225-1249 max 2904470
+Sultanato de Palembang <- fora: 25 anos 1225-1249 max 95519
+Sultanatos do Sul da Arábia <- fora: 25 anos 1225-1249 max 299072
+Tabasco (chontais) <- fora: 25 anos 1225-1249 max 47408
+Taifa de Múrcia <- Coroa de Aragão: 5 anos 1238-1242 max 2530
+Taifa de Múrcia <- Coroa de Castela: 3 anos 1238-1240 max 11003
+Taifa de Múrcia <- fora: 5 anos 1238-1242 max 10934
+Taifa de Múrcia (Ibn Hud) <- Coroa de Castela: 8 anos 1230-1237 max 11003
+Taifa de Múrcia (Ibn Hud) <- Reino de Castela: 2 anos 1228-1229 max 769
+Taifa de Múrcia (Ibn Hud) <- Reino de Leão: 2 anos 1228-1229 max 10522
+Taifa de Múrcia (Ibn Hud) <- fora: 10 anos 1228-1237 max 118556
+Taifa de Niebla (Ibn Mahfuz) <- Reino de Portugal: 7 anos 1241-1247 max 491
+Taifa de Niebla (Ibn Mahfuz) <- fora: 15 anos 1234-1248 max 18776
+Taifa de Niebla (vassala de Castela) <- Coroa de Castela: 2 anos 1248-1249 max 6297
+Taifa de Niebla (vassala de Castela) <- Reino de Portugal: 2 anos 1248-1249 max 491
+Taifa de Valência (Zayyan) <- Coroa de Aragão: 9 anos 1229-1237 max 380
+Taifa de Valência (Zayyan) <- Coroa de Castela: 8 anos 1230-1237 max 577
+Taifa de Valência (Zayyan) <- Reino de Leão: 1 anos 1229-1229 max 577
+Taifa de Valência (Zayyan) <- fora: 9 anos 1229-1237 max 19782
+Terra de Vyatka <- Bulgária do Volga: 11 anos 1225-1235 max 4443
+Terra de Vyatka <- Horda de Ouro: 8 anos 1242-1249 max 4443
+Terra de Vyatka <- fora: 25 anos 1225-1249 max 64127
+Terras dos Habsburgo (Alberto I) <- Condado de Gorízia: 25 anos 1225-1249 max 173
+Terras dos Habsburgo (Alberto I) <- Condado de Württemberg: 25 anos 1225-1249 max 2403
+Terras dos Habsburgo (Alberto I) <- Margraviato de Baden: 25 anos 1225-1249 max 1908
+Terras dos Habsburgo (Alberto I) <- fora: 25 anos 1225-1249 max 17478
+Territórios Árticos Britânicos <- T'atsaot'ine: 25 anos 1225-1249 max 214461
+Tibete (Sakya, sob os Yuan) <- Kokonor (mongóis): 23 anos 1227-1249 max 36610
+Tibete (Sakya, sob os Yuan) <- fora: 25 anos 1225-1249 max 946952
+Tihama (xarifes de Abu Arish) <- fora: 25 anos 1225-1249 max 14426
+Timor Português <- fora: 25 anos 1225-1249 max 32818
+Tirol (Alberto III) <- Comuna de Milão: 25 anos 1225-1249 max 1615
+Tirol (Alberto III) <- Príncipe-Bispado de Trento: 25 anos 1225-1249 max 5439
+Tirol (Alberto III) <- fora: 25 anos 1225-1249 max 8928
+Tlaxcala <- fora: 25 anos 1225-1249 max 1871
+Transbaikália (buriates e evenques) <- Império Mongol: 25 anos 1225-1249 max 40800
+Transbaikália (buriates e evenques) <- fora: 25 anos 1225-1249 max 15257
+Treviso (Alberico da Romano) <- República de Veneza: 11 anos 1239-1249 max 87
+Treviso (Alberico da Romano) <- fora: 11 anos 1239-1249 max 2505
+Tribos da Tripolitânia e da Cirenaica <- Califado Almóada: 10 anos 1225-1234 max 675
+Tribos da Tripolitânia e da Cirenaica <- Tuaregues: 25 anos 1225-1249 max 1843
+Tribos da Tripolitânia e da Cirenaica <- fora: 25 anos 1225-1249 max 1498290
+Tribos jurchéns <- Império Mongol: 1 anos 1233-1233 max 819
+Tribos jurchéns <- Reino de Goryeo: 25 anos 1225-1249 max 3876
+Tribos jurchéns <- fora: 25 anos 1225-1249 max 100544
+Tribos mouras e árabes (Hodh e Azawad) <- Califado Almóada: 10 anos 1225-1234 max 906
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 25 anos 1225-1249 max 580273
+Tribos saarauis <- Califado Almóada: 23 anos 1225-1247 max 457763
+Tribos saarauis <- fora: 25 anos 1225-1249 max 551767
+Tribos turcomanas <- Horda de Ouro: 8 anos 1242-1249 max 105657
+Tribos turcomanas <- Império Mongol: 19 anos 1231-1249 max 226853
+Tribos turcomanas <- fora: 25 anos 1225-1249 max 426685
+Tribos árabes <- fora: 25 anos 1225-1249 max 837101
+Tuaregues <- Califado Almóada: 10 anos 1225-1234 max 1700824
+Tuaregues <- fora: 25 anos 1225-1249 max 1817805
+Tuat, Gourara e Tidikelt (oásis independentes) <- Califado Almóada: 10 anos 1225-1234 max 164498
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 15 anos 1235-1249 max 164498
+Turíngia e Meissen (Henrique, o Ilustre) <- fora: 3 anos 1247-1249 max 29239
+Ula (jurchéns) <- Tribos jurchéns: 16 anos 1234-1249 max 36445
+Ula (jurchéns) <- fora: 9 anos 1225-1233 max 36445
+Wichita <- Caddo: 25 anos 1225-1249 max 103
+Xeicados da costa do Golfo Pérsico <- fora: 25 anos 1225-1249 max 456
+Xerifado de Meca (vassalo mameluco) <- fora: 25 anos 1225-1249 max 201813
+Xhosas e tembus (independentes) <- Povos coissãs: 25 anos 1225-1249 max 44004
+Xia Ocidental (tangutes) <- fora: 2 anos 1225-1226 max 460110
+Xia Oriental (Puxian Wannu) <- Império Mongol: 8 anos 1225-1232 max 92841
+Xia Oriental (Puxian Wannu) <- Reino de Goryeo: 8 anos 1225-1232 max 3222
+Xia Oriental (Puxian Wannu) <- fora: 8 anos 1225-1232 max 249007
+Xogunato Kamakura <- fora: 25 anos 1225-1249 max 13355
+Yehe (jurchéns) <- Tribos jurchéns: 16 anos 1234-1249 max 16282
+Yehe (jurchéns) <- fora: 25 anos 1225-1249 max 23256
+Áreas tribais pashtuns e Chitral <- fora: 25 anos 1225-1249 max 86220
+Áustria e Estíria (Frederico II, o Belicoso) <- Principado-Arcebispado de Salzburgo: 16 anos 1230-1245 max 168
+Áustria e Estíria (Frederico II, o Belicoso) <- fora: 16 anos 1230-1245 max 51913
+Áustria e Estíria (Leopoldo VI) <- Principado-Arcebispado de Salzburgo: 5 anos 1225-1229 max 168
+Áustria e Estíria (Leopoldo VI) <- fora: 5 anos 1225-1229 max 51913
+Índias Orientais Holandesas <- Brunei: 25 anos 1225-1249 max 619
+Índias Orientais Holandesas <- fora: 25 anos 1225-1249 max 882152
+Đại Việt (dinastia Trần) <- Reino do Camboja: 24 anos 1226-1249 max 121
+Đại Việt (dinastia Trần) <- fora: 25 anos 1225-1249 max 7854

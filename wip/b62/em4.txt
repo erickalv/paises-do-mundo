@@ -1,0 +1,264 @@
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.61
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.66
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.63
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.68
+remenda 1250 1250 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conrado) 0.0
+remenda 1251 1251 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conrado) 0.0
+remenda 1252 1253 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conrado) 0.0
+remenda 1254 1254 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conradino, sob a regência de Manfredo) 0.0
+remenda 1255 1255 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conradino, sob a regência de Manfredo) 0.0
+remenda 1256 1256 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conradino, sob a regência de Manfredo) 0.0
+remenda 1257 1257 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Conradino, sob a regência de Manfredo) 0.0
+remenda 1258 1258 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Manfredo) 0.0
+remenda 1259 1259 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Manfredo) 0.0
+remenda 1260 1261 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Manfredo) 0.0
+remenda 1262 1265 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Manfredo) 0.0
+remenda 1266 1268 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Carlos I de Anjou) 0.0
+remenda 1269 1269 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Carlos I de Anjou) 0.0
+remenda 1270 1272 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Carlos I de Anjou) 0.0
+remenda 1273 1274 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Carlos I de Anjou) 0.0
+remenda 1275 1275 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Carlos I de Anjou) 0.0
+remenda 1276 1281 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Carlos I de Anjou) 0.0
+remenda 1282 1283 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro III e Jaime de Aragão) 0.0
+remenda 1284 1285 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro III e Jaime de Aragão) 0.0
+remenda 1286 1286 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro III e Jaime de Aragão) 0.0
+remenda 1287 1291 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro III e Jaime de Aragão) 0.0
+remenda 1292 1292 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro III e Jaime de Aragão) 0.0
+remenda 1293 1295 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro III e Jaime de Aragão) 0.0
+remenda 1296 1298 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1299 1299 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1300 1300 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1301 1307 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1308 1315 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1316 1320 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1321 1321 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1322 1323 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1324 1324 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1325 1325 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1326 1326 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1327 1328 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1329 1329 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1330 1331 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1332 1334 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1335 1336 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico III) 0.0
+remenda 1337 1338 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro II) 0.0
+remenda 1339 1340 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro II) 0.0
+remenda 1341 1341 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Pedro II) 0.0
+remenda 1342 1349 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Luís) 0.0
+remenda 1350 1354 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Luís) 0.0
+remenda 1355 1357 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1358 1362 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1363 1364 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1365 1367 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1368 1372 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1373 1374 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1375 1376 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Frederico IV) 0.0
+remenda 1377 1378 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1379 1380 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1381 1381 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1382 1383 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1384 1385 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1386 1387 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1388 1391 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (quatro vigários) 0.0
+remenda 1392 1394 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Martim, o Jovem) 0.0
+remenda 1395 1399 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Martim, o Jovem) 0.0
+remenda 1400 1408 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Martim, o Jovem) 0.0
+remenda 1409 1409 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1410 1419 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1420 1424 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1425 1434 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1435 1438 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1439 1441 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1442 1442 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1443 1445 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1446 1449 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1450 1451 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1452 1455 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1456 1456 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1457 1457 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1458 1461 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1462 1462 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1463 1471 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1472 1472 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1473 1474 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1475 1478 Monarquia de Habsburgo/Terras dos Habsbu -> Coroa de Aragão 0.0
+remenda 1479 1479 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1480 1480 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1481 1481 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1482 1482 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1483 1484 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1485 1485 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1486 1486 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1487 1487 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1488 1488 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1489 1489 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1490 1491 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1492 1492 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1493 1494 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1495 1495 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1496 1499 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1500 1500 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1501 1502 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1503 1503 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1504 1507 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1508 1508 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1509 1510 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1511 1511 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1512 1512 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1513 1515 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha (Coroas de Castela e Aragão) 0.0
+remenda 1516 1518 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1519 1520 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1521 1521 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1522 1523 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1524 1524 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1525 1525 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1526 1526 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1527 1527 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1528 1528 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1529 1529 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1530 1534 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1535 1535 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1536 1537 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1538 1539 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1540 1540 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1541 1542 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1543 1543 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1544 1547 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1548 1549 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1550 1550 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1551 1551 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1552 1553 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1554 1554 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1555 1555 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1556 1557 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1558 1565 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1566 1574 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1575 1575 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1576 1591 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1592 1592 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1593 1593 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1594 1594 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1595 1595 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1596 1596 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1597 1597 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1598 1599 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1600 1600 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1601 1601 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1602 1602 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1603 1603 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1604 1604 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1605 1605 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1606 1615 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1616 1617 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1618 1618 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1619 1619 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1620 1620 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1621 1627 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1628 1628 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1629 1630 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1631 1631 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1632 1634 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1635 1635 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1636 1637 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1638 1639 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1640 1641 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1642 1643 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1644 1644 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1645 1645 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1646 1646 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1647 1647 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1648 1648 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1649 1649 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1650 1655 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1656 1656 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1657 1657 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1658 1659 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1660 1662 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1663 1663 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1664 1667 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1668 1673 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1674 1674 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1675 1676 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1677 1677 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1678 1681 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1682 1682 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1683 1683 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1684 1684 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1685 1685 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1686 1686 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1687 1687 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1688 1688 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1689 1689 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1690 1690 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1691 1691 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1692 1692 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1693 1694 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1695 1697 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1698 1698 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1699 1699 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1700 1705 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1706 1706 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1707 1707 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1708 1712 Monarquia de Habsburgo/Terras dos Habsbu -> Espanha 0.0
+remenda 1713 1714 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Casa de Saboia) 0.0
+remenda 1715 1715 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Casa de Saboia) 0.0
+remenda 1716 1716 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Casa de Saboia) 0.0
+remenda 1717 1717 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília (Casa de Saboia) 0.0
+remenda 1718 1718 Monarquia de Habsburgo/Terras dos Habsbu -> mapa do app 0.0
+remenda 1719 1719 Monarquia de Habsburgo/Terras dos Habsbu -> Sicília (ocupação espanhola) 0.0
+remenda 1734 1734 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1735 1735 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1736 1736 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1737 1738 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1739 1740 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1741 1741 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1742 1742 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1743 1743 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1744 1744 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1745 1745 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1746 1748 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1749 1749 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1750 1762 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1763 1765 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1766 1768 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1769 1770 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1771 1771 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1772 1774 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1775 1776 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1777 1778 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1779 1786 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1787 1788 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1789 1789 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1790 1790 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1791 1791 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1792 1792 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1793 1793 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1794 1794 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1795 1795 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1796 1796 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1797 1797 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1798 1799 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1800 1800 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1801 1801 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1802 1802 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1803 1803 Monarquia de Habsburgo/Terras dos Habsbu -> Reino da Sicília 0.0
+remenda 1250 1250 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1251 1251 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1252 1253 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1254 1254 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1255 1255 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1256 1256 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1257 1257 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1258 1258 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1259 1259 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06
+remenda 1260 1261 Monarquia de Habsburgo/Terras dos Habsbu -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.06

@@ -21,6 +21,7 @@
 - **Rússia Negra** com Roman, filho de Daniel, de 1254 a 1257.
 
 ## Ásia e África
+- **Xiangyang** dos Yuan desde março de 1273. **Caffa** genovesa só desde 1266 (data tradicional). **Vaud** ainda sem barão próprio: é do conde de Saboia.
 - **Império Mongol** um só até 1255 na Pérsia (Hulagu), até 1260 na Ásia Central e até 1270 na China (o nome Yuan é de dezembro de 1271).
 - **Califado Abássida** até 1257. **Mosul** até 1261. **Nizaris** da Pérsia até 1255 e da Síria até 1272. **Diyarbakır** aiúbida até 1259.
 - **Punjab ocidental** sob influência mongol: fica como estava, sem linha segura. **Denizli** (1257–1259) e o **Sus** marroquino, só em nota.

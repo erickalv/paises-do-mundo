@@ -1,0 +1,2 @@
+faltam [('Cabo Verde', 1250, 1274)]
+sobram []

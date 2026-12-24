@@ -243,6 +243,9 @@ for _p1,_p2 in (((68.72,39.99),(68.72,39.6)),((69.29,40.46),(69.29,40.7))): engo
 engole((105.56,14.71),(105.2,14.9),A,B1); engole((105.54,15.36),(105.0,15.3),A,B1)
 engole((98.09,33.72),(97.0,33.0),A,B1)     # vão na linha do canato Khoshut
 engole((19.23,42.85),(19.6,43.1),A,B1)   # de 1796 em diante (Martinići e Krusi) a área já é do Montenegro
+class _ER(dict):   # ano fora do bloco (regra de remenda.py que começa antes da ficha): vale o ano mais perto que há
+    __missing__=lambda s,y:s[min(s,key=lambda z:abs(z-y))]
+ER=_ER(ER)
 fora=lambda n,y:min((abs(z-y),z) for z in ER if n in ER[z])[1]; por={}
 for n in sorted(usados):
     e=ent(n); x=E.get(e); an=sorted({y for f in B if f['e']==e for y in range(f['y0'],f['y1']+1) if y<=B1 or not x or x.get('t') and y<min(q[0] for q in x['t'])})

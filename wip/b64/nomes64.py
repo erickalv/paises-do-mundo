@@ -59,7 +59,7 @@ corta('1200-1214','CHN RUS PRK MNG',JGE,JIN,[IMG,'Xia Oriental (Puxian Wannu)'])
 corta('1213-1214','CHN',LIA.intersection(box(121.5,38.5,126,43.5)),'Liao Oriental (Yelü Liuge)',None)
 corta('1215-1217','CHN',adm('CHN','Shanxi','Shandong').union(adm('CHN','Hebei').intersection(box(113,35.9,118,38.6))).union(JPQ),JIN,[IMG]); corta('1218-1219','CHN',adm('CHN','Shandong').union(JPQ),JIN,[IMG]); corta('1220-1224','CHN',JPQ,JIN,[IMG])
 for y in range(1200,1225):
-    corta(str(y),'CHN',cl('Southern Song',y).intersection(NE['CHN']),SNG,None); corta(str(y),'CHN MNG',cl('Western Xia',y),'Xia Ocidental (tangutes)',[IMG,JIN,TRB])
+    corta(str(y),'CHN',cl('Southern Song',y).intersection(NE['CHN']),SNG,None); corta(str(y),'CHN MNG',cl('Western Xia',min(y,1210)),'Xia Ocidental (tangutes)',[IMG,JIN,TRB])
 corta('1200-1224','CHN',adm('CHN','Yunnan'),'Reino de Dali',None)
 XIN=adm('CHN','Xinjiang'); UIG=XIN.intersection(box(83.2,40.9,96.5,44.8)); TAR=XIN.intersection(box(73,35,83.2,42.4)).union(XIN.intersection(box(83.2,35.5,90,40.9))); ILI=XIN.intersection(box(79.8,42.4,85,45.3)).difference(UIG); ALT=XIN.intersection(box(82,44.8,91.5,49.5))
 corta('1200-1208','CHN',UIG,'Reino Uigur de Qocho (vassalo dos Kara Khitai)',None); corta('1209-1224','CHN',UIG,'Reino Uigur de Qocho (vassalo dos mongóis)',None); corta('1200-1210','CHN',TAR,QKH,None); corta('1211-1217','CHN',TAR,KUH,None)

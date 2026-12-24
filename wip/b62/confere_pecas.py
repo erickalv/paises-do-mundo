@@ -1,6 +1,7 @@
 """As peças somadas dão a mesma área que as formas, e o arquivo está inteiro? python3 confere_pecas.py FORMAS.json hist2.bin (lê o .bin, como o app)"""
 import json,sys,struct,numpy as np
-S=json.load(open(sys.argv[1])); b=open(sys.argv[2],'rb').read(); assert b[:4]==b'PDM4'; G,O,np_,nv,ni,nk,nf,nr,nl,nq,na=struct.unpack_from('<11I',b,4); o=48
+import os; sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from lejson import itens
+S=itens(sys.argv[1]); b=open(sys.argv[2],'rb').read(); assert b[:4]==b'PDM4'; G,O,np_,nv,ni,nk,nf,nr,nl,nq,na=struct.unpack_from('<11I',b,4); o=48
 def u8(n):
     global o; a=np.frombuffer(b,np.uint8,n,o); o+=n; return a
 def u16(n): a=u8(n).astype(np.int64); return a|(u8(n).astype(np.int64)<<8)

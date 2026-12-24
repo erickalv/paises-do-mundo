@@ -4,7 +4,7 @@ python3 pecas.py FORMAS.json PECAS.json
 PECAS.json: {"pecas":[[coluna,linha,[[[x,y,tipo],...],...]]], "formas":[{e,m,d,y0,y1,c,q:[números das peças]}]}
 x, y em 1/100 de grau a partir do canto da célula; tipo do lado que sai do vértice: 0 = corte da grade (sem linha), 1 = firme, 2 = incerto.
 Os anéis de uma peça vêm como [exterior, buracos...], um grupo por polígono."""
-import json,sys,numpy as np,shapely
+import json,sys,os,numpy as np,shapely
 from shapely import make_valid
 from shapely.geometry import Polygon
 G=200; O=37   # células de 2 graus; o deslocamento evita que uma fronteira reta (49 N, 60 N) caia no corte
@@ -61,8 +61,11 @@ def corta(s):
     return out
 if __name__=='__main__':
     from multiprocessing import Pool
-    S=json.load(open(sys.argv[1])); num={}; F=[]
-    with Pool(4) as pool:
-        for s,l in zip(S,pool.imap(corta,S,chunksize=8)): F.append({k:s[k] for k in('e','m','d','y0','y1','c') if k in s}|{'q':[num.setdefault(t,len(num)) for t in l]})
+    sys.path.insert(0,os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); from lejson import itens
+    num={}; F=[]; C=[]; tot=0
+    def formas():
+        for s in itens(sys.argv[1]): C.append(({k:s[k] for k in('e','m','d','y0','y1','c') if k in s},sum(len(r) for p in s['p'] for r in p))); yield s
+    with Pool(4) as pool:   # os processos nascem antes de ler as formas: senão cada um copia a memória toda
+        for n,l in enumerate(pool.imap(corta,formas(),chunksize=8)): F.append(C[n][0]|{'q':[num.setdefault(t,len(num)) for t in l]}); tot+=C[n][1]
     with open(sys.argv[2],'w') as f: f.write('{"pecas":['+',\n'.join(num)+'],\n"formas":'+json.dumps(F,ensure_ascii=False,separators=(',',':'))+'}')
-    print(len(S),'formas;',sum(len(f['q']) for f in F),'pedaços,',len(num),'diferentes;',sum(len(r) for s in S for p in s['p'] for r in p),'vértices nas formas,',sum(t.count('[')-2 for t in num),'guardados (aprox.)')
+    print(len(F),'formas;',sum(len(f['q']) for f in F),'pedaços,',len(num),'diferentes;',tot,'vértices nas formas,',sum(t.count('[')-2 for t in num),'guardados (aprox.)')
