@@ -23,6 +23,9 @@ CIDADES=[('les','Balvi;Līvāni;Rezekne;Ludza;Daugavpils;Krāslava',1374,'l'),  
          ('india','Malegaon;Satana;Mulher;Kalwan',1299,'yd'),   # Baglana: reino próprio só desde c. 1300 (Wikipedia: Baglana)
          ('india','Bhagalpur;Deoghar',(1162,1203),'sn_'),   # dos palas até c. 1161 (Madanapala); antes de Bakhtiyar Khalji (Wikipedia: Lakshmana Sena)
          ('ao','Tombouctou;Goundam',1284,'tua')]   # Timbuktu, acampamento tuaregue antes do Mali (Wikipedia: Timbuktu)
+# Ragusa: ausente das listas de cidades, ficava com a Sérvia. Bizantina de nome até 1204, com conde veneziano de 1205 até o tratado de Zadar (1358) (Wikipedia: Republic of Ragusa)
+NOVAS=[('hung','HU,SK,HR,RS,RO,BA,XK,BG,ME','Dubrovnik@42.65,18.09;Ston@42.84,17.70',[(840,1104,'dl_'),(1105,1204,'bz'),(1205,1357,'vz')])]
+SO_NO_BLOCO={'Nîmes','Alès','Montpellier','Béziers','Narbonne','Carcassonne','Le Puy-en-Velay','Uzès','Lodève','Saint-Affrique'}   # cidades de guarda do Languedoc de 1350-1374: não passam para as bases dos blocos anteriores (basegen.py)
 def conserta(arq):
     cab=[]; L=[]
     for l in open(arq):
@@ -50,6 +53,10 @@ def conserta(arq):
         L=M
     for r,f,ate,novo in TROCA: corta(lambda q:q[0]==r and q[2]==f,ate,novo)
     for r,cs,ate,novo in CIDADES: S=set(cs.split(';')); corta(lambda q:q[0]==r and nome(q[5]) in S,ate,novo)
+    ya,yb=min(q[3] for q in L),max(q[4] for q in L)
+    for r,cc,cs,v in NOVAS:
+        C=[c for c in cs.split(';')]; L=[q for q in L if not(q[0]==r and nome(q[5]) in {nome(c) for c in C})]
+        L+=[[r,cc,f,max(a,ya),min(b,yb),c] for c in C for a,b,f in v if a<=yb and b>=ya]
     G=collections.OrderedDict()
     for r,cc,f,a,b,x in L: G.setdefault((r,cc,f,a,b),[]).append(x)
     open(arq,'w').write(''.join(cab)+''.join(f'{r}|{cc}|{f}|{a}-{b}|{";".join(dict.fromkeys(X))}\n' for (r,cc,f,a,b),X in G.items()))

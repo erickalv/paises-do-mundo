@@ -59,6 +59,7 @@ muda('cem',"""1350-1353 v, 1354-1374 nv: Cherbourg;Valognes;Carentan;Avranches;B
 1361-1369 e: Agen;Condom;Tarbes""")
 linha('cem','FR',"""v 1350-1360, e 1361-1371, v 1372-1374: Niort;Thouars;La Rochelle;Fontenay-le-Comte;Parthenay
 v 1350-1360, e 1361-1374: Cognac
+v 1350-1374: Nîmes@43.84,4.36;Alès@44.12,4.08;Montpellier@43.61,3.88;Béziers@43.34,3.22;Narbonne@43.18,3.0;Carcassonne@43.21,2.35;Le Puy-en-Velay@45.04,3.89;Uzès@44.01,4.42;Lodève@43.73,3.32;Saint-Affrique@43.96,2.89
 v 1350-1360, e 1361-1368, v 1369-1374: Cahors;Figeac;Millau;Tulle;Brive-la-Gaillarde
 v 1350-1360, e 1361-1367, v 1368-1374: Rodez
 e 1350-1373, v 1374: La Réole

@@ -106,3 +106,4 @@ Pequim 116.4 39.9|950 Dinastia Liao;974 Dinastia Liao
 Hanói 105.85 21.03|964 Vietnã (din;965 Vietnã (doz;968 Đại Cồ Việt
 Angkor 103.87 13.41|950 Império Khm;974 Império Khm
 Trondheim 10.4 63.43|960 Reino da Noruega (Haa;961 Reino da Noruega (Har;970 Noruega (Haa
+Roma 12.5 41.9|950 Roma (Alb;953 Roma (Alb;954 Estados Pap

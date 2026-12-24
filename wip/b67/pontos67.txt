@@ -242,7 +242,7 @@ hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1125-1132|Split@43.51,16.45;Šibenik@43.73,15
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|h|1133-1149|Split@43.51,16.45;Šibenik@43.73,15.9;Trogir@43.52,16.25
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|bs_|1125-1136|Foča@43.51,18.77;Konjic@43.65,17.96;Zenica@44.2,17.91;Sarajevo@43.86,18.41
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|h|1137-1149|Foča@43.51,18.77;Konjic@43.65,17.96;Zenica@44.2,17.91;Sarajevo@43.86,18.41
-hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|bz|1125-1149|Belgrado@44.8,20.47;Smederevo@44.66,20.93;Požarevac@44.62,21.19;Niš@43.32,21.9;Pirot@43.16,22.59;Vranje@42.55,21.9;Prizren@42.21,20.74;Lazarevac@44.38,20.26;Kragujevac@44.01,20.91;Valjevo@44.27,19.89;Kruševac@43.58,21.33;Pristina@42.66,21.17;Kosovska Mitrovica@42.89,20.87;Peć@42.66,20.29;Zaječar@43.9,22.28;Negotin@44.23,22.53
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|bz|1125-1149|Belgrado@44.8,20.47;Smederevo@44.66,20.93;Požarevac@44.62,21.19;Niš@43.32,21.9;Pirot@43.16,22.59;Vranje@42.55,21.9;Prizren@42.21,20.74;Lazarevac@44.38,20.26;Kragujevac@44.01,20.91;Valjevo@44.27,19.89;Kruševac@43.58,21.33;Pristina@42.66,21.17;Kosovska Mitrovica@42.89,20.87;Peć@42.66,20.29;Zaječar@43.9,22.28;Negotin@44.23,22.53;Dubrovnik@42.65,18.09;Ston@42.84,17.70
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1125-1149|Zadar@44.12,15.23
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|se|1125-1149|Užice@43.86,19.85;Kraljevo@43.73,20.69;Novi Pazar@43.14,20.51;Bileća@42.87,18.43;Prijepolje@43.39,19.65;Metković@43.05,17.65;Nevesinje@43.26,18.11;Mostar@43.34,17.81
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|du_|1125-1148|Trebinje@42.71,18.34;Nikšić@42.77,18.95;Podgorica@42.44,19.26

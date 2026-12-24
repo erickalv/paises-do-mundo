@@ -123,8 +123,8 @@ def regras(NE):
     (Point(62.0,37.5).buffer(.75),{'Tribos turcomanas'},[(1395,1524,'@61.15,36.53'),(1600,1714,'Pérsia')]),
     (Polygon([(57.1,38.35),(58.3,38.25),(59.6,37.75),(60.6,37.65),(61.3,37.3),(61.2,36.5),(60.3,36.5),(59.2,37.0),(57.3,37.8)]),{'Tribos turcomanas'},[(1395,1506,'@61.15,36.53')]),
     # Béarn soberano desde setembro de 1347 e Baixa Navarra do reino de Navarra: unidos à coroa francesa só em 1620; tropas espanholas na Baixa Navarra de 1512 a 1521 e de 1524 a 1527. Wikipedia: Béarn, Lower Navarre, Spanish conquest of Iberian Navarre
-    (pireneus('b'),{'Reino da França','Guiena (Inglaterra)'},[(1347,1619,'Béarn (principado soberano)')]),
-    (pireneus('n'),{'Reino da França','Guiena (Inglaterra)'},[(1300,1511,'Reino de Navarra'),(1512,1521,'@-3.7,40.42'),(1522,1523,'Reino de Navarra (Baixa Navarra)'),(1524,1527,'@-3.7,40.42'),(1528,1619,'Reino de Navarra (Baixa Navarra)')]),
+    (pireneus('b'),{'Reino da França','Guiena (Inglaterra)','Principado da Aquitânia (Eduardo, o Príncipe Negro)'},[(1347,1619,'Béarn (principado soberano)')]),
+    (pireneus('n'),{'Reino da França','Guiena (Inglaterra)','Principado da Aquitânia (Eduardo, o Príncipe Negro)'},[(1300,1511,'Reino de Navarra'),(1512,1521,'@-3.7,40.42'),(1522,1523,'Reino de Navarra (Baixa Navarra)'),(1524,1527,'@-3.7,40.42'),(1528,1619,'Reino de Navarra (Baixa Navarra)')]),
     # Costa sul da Crimeia e Kerch: sandjak otomano de Kefe, tomado de Gênova e de Teodoro em 1475 e à parte do Canato até a ocupação russa de 1771. Wikipedia: Kefe Eyalet, Mangup, Sudak, Kerch
     (unary_union([Polygon([(33.3,44.56),(33.62,44.62),(33.85,44.66),(34.15,44.64),(34.4,44.82),(34.8,44.98),(35.15,45.07),(35.45,45.12),(35.9,45.1),(35.9,44.7),(34.6,44.1),(33.3,44.3)]),Polygon([(36.3,45.2),(36.3,45.45),(36.7,45.5),(36.7,45.0),(36.4,45.0)])]),{'Canato da Crimeia'},[(1475,1770,'Império Otomano')]),
     # Yedisan (entre o Dniester e o Dnieper): estepe; Canato da Crimeia desde a fortaleza de Özü (1492); otomana com a campanha da Moldávia (1538). Wikipedia: Ochakiv, Yedisan
@@ -185,6 +185,7 @@ def regras(NE):
     (Point(4.48,51.03).buffer(.06),Comeca({'Ducado de Brabante'}),[(1357,1429,'@3.72,51.05')]),   # Malinas: do conde de Flandres desde 1357. Wikipedia: War of the Brabantian Succession
     (Polygon([(6.22,46.2),(6.22,46.45),(7.1,46.5),(7.1,46.2)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1200,1400,'@5.92,45.57')]),   # Chablais: de Saboia. Wikipedia: Chablais
     (Polygon([(6.38,46.2),(7.1,46.2),(7.1,45.7),(6.6,45.82),(6.5,45.93),(6.36,46.04)]).intersection(provincias(('FRA','Haute-Savoie'))),{'Condado de Genebra'},[(1268,1354,'@5.72,45.19'),(1355,1400,'@5.92,45.57')]),   # Faucigny: do delfim até 1355, depois de Saboia. Wikipedia: Amadeus VI, Count of Savoy
+    (Polygon([(6.68,51.36),(6.74,51.31),(6.72,51.27),(6.78,51.235),(6.74,51.21),(6.79,51.19),(6.83,51.12),(6.9,51.1),(7.1,51.1),(7.1,51.4),(6.75,51.4)]),Comeca({'Marquesado de Jülich','Ducado de Jülich','Ducados de Gueldres e Jülich'}),[(1200,1422,'@7.15,51.26')]),   # Düsseldorf, a leste do Reno: do condado (depois ducado) de Berg. Wikipedia: Düsseldorf, County of Berg
     (Point(10.84,43.37).buffer(.17),Comeca({'República de Pisa','Senhorio de Pisa','Ducado de Milão'}),[(1361,1405,'@11.25,43.77')]),   # Volterra: sob Florença desde 1361. Wikipedia: Volterra
     (Point(-5.46,36.13).buffer(.08),Comeca({'Coroa de Castela'}),[(1369,1461,'@-5.17,36.74')]),   # Algeciras: de Granada desde julho de 1369. Wikipedia: Siege of Algeciras
     # Bulgária antes dos otomanos: a sobra das zonas do bloco seguinte volta ao vizinho da época. Wikipedia: Second Bulgarian Empire, Dejanović noble family, Despotate of the Rhodopes (Momchil); Cliopatria

@@ -8,6 +8,8 @@
 - **Aquitânia:** Guilherme III aparece como conde de Poitiers até 958 e duque desde 959, os títulos que o artigo dá.
 - **Gasconha:** a morte de Sancho IV varia de 950 a 955; até 954 o nome não diz o duque.
 - **Arras** do conde de Flandres até a invasão de Lotário, depois da morte de Arnulfo I (965).
+- **Roma** de Alberico II até 953: era ele quem mandava na cidade, não o papa. Morreu em agosto de 954.
+- **Franco-Condado e ducado da Borgonha** de Hugo, o Negro, até 951; ele morreu em dezembro de 952.
 
 ## Ilhas Britânicas e Norte
 - **York:** Olavo Cuaran em 950 e 951, Érico em 952 e 953, inglesa desde 954. A forma é a da Cliopatria e é aproximada.

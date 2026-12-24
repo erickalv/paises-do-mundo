@@ -333,7 +333,7 @@ Grão-Principado de Moscou <- fora: 25 anos 1350-1374 max 778315
 Grão-Principado de Riazã <- Horda de Ouro: 9 anos 1350-1358 max 6761
 Grão-Principado de Riazã <- fora: 25 anos 1350-1374 max 86489
 Grão-Principado de Tver <- fora: 25 anos 1350-1374 max 22053
-Guiena (Inglaterra) <- Reino da França: 25 anos 1350-1374 max 85611
+Guiena (Inglaterra) <- Reino da França: 25 anos 1350-1374 max 77661
 Guiena (Inglaterra) <- Reino de Navarra: 15 anos 1350-1374 max 91
 Gênova (domínio dos Visconti) <- Condado de Saboia: 3 anos 1353-1355 max 264
 Gênova (domínio dos Visconti) <- Senhorio de Milão (Visconti): 3 anos 1353-1355 max 265
@@ -390,7 +390,7 @@ Império Otomano <- Tribos árabes: 25 anos 1350-1374 max 118
 Império Otomano <- fora: 25 anos 1350-1374 max 436428
 Império Sérvio <- Império Bizantino: 21 anos 1350-1370 max 14208
 Império Sérvio <- Reino da Hungria: 21 anos 1350-1370 max 15250
-Império Sérvio <- fora: 21 anos 1350-1370 max 137689
+Império Sérvio <- fora: 21 anos 1350-1370 max 137143
 Império Tepaneca (Azcapotzalco) <- fora: 25 anos 1350-1374 max 4449
 Império Yuan <- Estados Shan: 18 anos 1350-1367 max 799
 Império Yuan <- Horda de Ouro: 18 anos 1350-1367 max 999
@@ -706,7 +706,7 @@ Reino da Noruega (Haakon VI) <- fora: 20 anos 1355-1374 max 346431
 Reino da Noruega (Magnus VII) <- fora: 5 anos 1350-1354 max 346431
 Reino da Polônia <- Eleitorado de Brandemburgo: 2 anos 1373-1374 max 1511
 Reino da Polônia <- Estado da Ordem Teutônica: 25 anos 1350-1374 max 1788
-Reino da Polônia <- Grão-Ducado da Lituânia: 25 anos 1350-1374 max 10532
+Reino da Polônia <- Grão-Ducado da Lituânia: 4 anos 1366-1369 max 5155
 Reino da Polônia <- Horda de Ouro: 9 anos 1350-1358 max 997
 Reino da Polônia <- fora: 25 anos 1350-1374 max 4432
 Reino da Sicília (Frederico IV) <- fora: 20 anos 1355-1374 max 25038
@@ -797,7 +797,7 @@ República de Pskov <- fora: 25 anos 1350-1374 max 67
 República de Veneza <- Estados Papais: 3 anos 1367-1369 max 177
 República de Veneza <- Príncipe-Bispado de Trento: 25 anos 1350-1374 max 259
 República de Veneza <- Reino da Hungria: 17 anos 1358-1374 max 270
-República de Veneza <- fora: 25 anos 1350-1374 max 12720
+República de Veneza <- fora: 25 anos 1350-1374 max 13657
 República do Valais <- Antiga Confederação Suíça: 25 anos 1350-1374 max 5146
 Schleswig e Holstein (condes de Holstein) <- Eleitorado de Brandemburgo: 2 anos 1373-1374 max 720
 Schleswig e Holstein (condes de Holstein) <- Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden: 25 anos 1350-1374 max 220

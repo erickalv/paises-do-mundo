@@ -1,0 +1,87 @@
+Paris 2.35 48.86|925 Frância Oc;949 Frância Oc
+Rouen 1.1 49.44|926 Ducado da Normandia (Rol;927 Ducado da Normandia (Gui;942 Ducado da Normandia (Ric
+Cherbourg -1.62 49.63|932 Cotentin;933 Ducado da Normandia
+Clermont-Ferrand 3.08 45.78|925 Ducado da Aquitânia (Gui;926 Ducado da Aquitânia (Acf;927 Frância Oc
+Poitiers .34 46.58|927 Condado de Poi;928 Ducado da Aquitânia (Ebl;932 Condado de Poitiers (Ebl;935 Condado de Poitiers (Gui
+Arras 2.78 50.29|931 Frância Oc;932 Condado de Fla
+Rennes -1.68 48.11|936 Bretanha (ocu;937 Ducado da Bretanha
+Dijon 5.04 47.32|925 Ducado da Borgonha (Hug;949 Ducado da Borgonha (Hug
+Besançon 6.02 47.24|925 Franco-Condado (Hug;949 Franco-Condado (Hug
+Lausanne 6.63 46.52|932 Alta Borg;933 Reino da Borgonha (Rod;937 Reino da Borgonha (Con
+Vienne 4.87 45.52|927 Provença (Luí;928 Provença (Hug;933 Reino da Borgonha (Rod
+Aix 5.45 43.53|927 Provença (Luí;928 Provença (Hug;948 Condado da Pro
+Londres -.12 51.53|926 Reino dos Anglo;927 Reino da Inglaterra (Ete;939 Reino da Inglaterra (Edm;946 Reino da Inglaterra (Ead
+York -1.08 53.96|926 Reino de York (Sit;927 Reino da Inglaterra (Ete;939 Reino de York (Olavo G;941 Reino de York (Olavo C;944 Reino da Inglaterra (Edm;947 Reino de York (Éri;948 Reino da Inglaterra (Ead;949 Reino de York (Olavo C
+Lincoln -.54 53.23|939 Reino da Inglaterra;940 Reino de York;941 Reino de York;942 Reino da Inglaterra
+Caernarfon -4.27 53.14|941 Gwynedd;942 Gales (Hyw
+Carmarthen -4.31 51.86|941 Deheubarth (Hyw;942 Gales (Hyw
+Frankfurt 8.68 50.11|925 Reino da Germ;949 Reino da Germ
+Munique 11.58 48.14|936 Ducado da Baviera (Arn;937 Ducado da Baviera (Ebe;938 Ducado da Baviera (Ber;947 Ducado da Baviera (Hen
+Meissen 13.47 51.16|928 Terras dos sor;929 Reino da Germ
+Praga 14.42 50.08|925 Ducado da Boê;949 Ducado da Boê
+Cracóvia 19.94 50.06|925 Vistulanos;949 Vistulanos
+Kiev 30.52 50.45|944 Rus de Kiev (Igo;945 Rus de Kiev (Olg
+Esztergom 18.74 47.79|947 Principado da Hungria (Zol;948 Principado da Hungria (Faj
+Biograd 15.45 43.94|927 Reino da Croácia (Tom;928 Reino da Croácia (Trp;935 Reino da Croácia (Kre;945 Reino da Croácia (Mir;949 Reino da Croácia (Mig
+Dubrovnik 18.09 42.65|925 Cidades da Dal;949 Cidades da Dal
+Mostar 17.81 43.34|935 Zaclúmia;936 Dóclea
+Novi_Pazar 20.51 43.14|926 Império Búlgaro (Sim;932 Império Búlgaro (Ped;933 Principado da Sér
+Preslav 26.8 43.16|926 Império Búlgaro (Sim;927 Império Búlgaro (Ped
+Veneza 12.34 45.44|925 República de Ven;949 República de Ven
+Pavia 9.16 45.19|925 Reino da Itália (Rod;926 Reino da Itália (Hug;947 Reino da Itália (Lot
+Verona 10.99 45.44|925 Reino da Itália;949 Reino da Itália
+Florença 11.25 43.77|928 Marca da Toscana (Gui;929 Marca da Toscana (Lam;931 Marca da Toscana (Bos;936 Marca da Toscana (Hub
+Roma 12.5 41.9|931 Estados Pap;932 Roma (Alb
+Cápua 14.21 41.11|942 Cápua e Benevento (Landolfo I);943 Cápua e Benevento (Landolfo II
+Salerno 14.77 40.68|945 Principado de Salerno (Gua;946 Principado de Salerno (Gis
+Leão -5.57 42.6|925 Reino de Leão (suc;926 Reino de Leão (Afo;931 Reino de Leão (Ram
+Lugo -7.56 43.01|925 Reino de Leão;926 Galiza;928 Galiza;929 Reino de Leão (Afo
+Pamplona -1.65 42.82|930 Reino de Pamplona (Jim;931 Reino de Pamplona (Gar
+Córdoba -4.78 37.88|928 Emirado de Cór;929 Califado de Cór
+Badajoz -6.97 38.88|929 Badajoz;930 Califado de Cór
+Toledo -4.02 39.86|931 Toledo;932 Califado de Cór
+Ronda_Bobastro -4.78 36.9|927 Bobastro;928 Emirado de Cór
+Ceuta -5.31 35.89|930 Ceuta;931 Califado de Cór
+Fez -5.0 34.03|926 Fez (al-H;927 Fez (mik;938 Fez (zen
+Tlemcen -1.32 34.88|930 Tlemcen (sul;935 Califado Fat;944 Tlemcen e Mas
+Kairouan 10.1 35.68|943 Califado Fat;944 Ifríquia;945 Ifríquia;946 Califado Fat
+Mahdia 11.0 35.5|944 Califado Fat;945 Califado Fat
+Cairo 31.24 30.04|934 Califado Abá;935 Egito
+Damasco 36.3 33.51|934 Califado Abá;935 Egito;939 Síria (Ibn;942 Egito
+Ramla 34.87 31.93|934 Califado Abá;940 Egito;949 Egito
+Alepo 37.16 36.2|934 Califado Abá;935 Egito;939 Síria (Ibn;942 Egito;944 Alepo (Say
+Edessa 38.79 37.16|935 Califado Abá;936 Mosul;944 Alepo (Say
+Malatya 38.31 38.35|933 Emirado de Mel;934 Império Biz
+Erzurum 41.27 39.91|948 Teodosi;949 Império Biz
+Mossul 43.13 36.34|934 Califado Abá;935 Mosul
+Bagdá 44.4 33.33|944 Califado Abá;945 Iraque (búyida Mu
+Baçorá 47.81 30.51|934 Califado Abá;935 Baçorá;947 Iraque (búyida Mu
+Ahvaz 48.67 31.32|937 Baçorá;938 Cuzistão;945 Iraque (búyida Mu
+Shiraz 52.54 29.6|933 Califado Abá;934 Fars (bú;949 Emirado Búy
+Isfahan 51.67 32.65|930 Califado Abá;931 Pérsia cen;935 Ray e Isf;938 Pérsia do nor;940 Ray e Isf
+Ray 51.44 35.6|926 Império Sam;928 Pérsia do norte (Asf;930 Pérsia cen;935 Pérsia do norte (zia;943 Ray e Isf;945 Império Sam;947 Ray e Isf
+Amol 52.35 36.47|927 Tabaristão (ali;928 Pérsia do norte (Asf;931 Pérsia cen;935 Pérsia do norte (zia;943 Tabaristão (al-H
+Kerman 57.08 30.28|931 Califado Abá;932 Kerman (Banu
+Ardabil 48.29 38.25|929 Azerbaijão (saj;930 Azerbaijão (Muf;938 Azerbaijão (Day;942 Azerbaijão e Tar
+Bukhara 64.42 39.77|925 Império Sam;949 Império Sam
+Kanchipuram 79.7 12.83|948 Império Cho;949 Império Ras
+Madurai 78.12 9.92|948 Império Cho;949 Reino Pan
+Vijayawada 80.63 16.51|926 Vengi (Amma I);929 Vengi (Yud;934 Vengi (Bhi;945 Vengi (Amma II
+Kaifeng 114.35 34.8|925 Tang Post;936 Jin Post;946 Jin Post;947 Han Post
+Pequim 116.4 39.9|935 Tang Post;936 Dinastia Liao
+Datong 113.3 40.08|935 Tang Post;936 Dinastia Liao
+Chengdu 104.06 30.66|925 Tang Post;933 Tang Post;934 Shu Post
+Tianshui 105.72 34.58|946 Jin Post;947 Shu Post
+Nanquim 118.8 32.06|936 Reino de Wu;937 Tang do Sul
+Fuzhou 119.3 26.08|944 Reino de Min;945 Fuzhou;947 Reino de Wuy
+Nanping 118.17 26.64|942 Reino de Min;943 Yin;945 Tang do Sul
+Quanzhou 118.59 24.91|944 Reino de Min;945 Tang do Sul;949 Qingyuan
+Changsha 112.94 28.23|925 Reino de Chu;949 Reino de Chu
+Cantão 113.26 23.13|925 Han do Sul;949 Han do Sul
+Hanói 105.85 21.03|929 Vietnã (Tĩ;930 Han do Sul;931 Vietnã (Dương Đ;937 Vietnã (Kiề;938 Vietnã (din;944 Vietnã (Dương T
+Dali 100.2 25.6|927 Dachanghe;928 Datian;929 Dayining;937 Reino de Dali
+Shangjing_Bohai 129.15 44.1|925 Balhae;926 Dongdan;936 Dinastia Liao
+Jeonju 127.15 35.82|935 Baekje;936 Reino de Gor
+Gyeongju 129.21 35.84|934 Silla;935 Reino de Gor
+Kaesong 126.55 37.97|925 Reino de Gor;949 Reino de Gor
+Trondheim 10.4 63.43|931 Reino da Noruega (Har;932 Reino da Noruega (Éri;934 Reino da Noruega (Haa

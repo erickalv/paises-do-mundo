@@ -1,0 +1,175 @@
+Frância Ocidental|925|935|Raul|rei|Rudolph of France
+Frância Ocidental|936|949|Luís IV|rei|Louis IV of France
+Condado de Flandres (Arnulfo I)|925|949|Arnulfo I|conde|Arnulf I, Count of Flanders
+Ducado da Normandia (Rollo)|925|926|Rollo|conde|Rollo
+Ducado da Normandia (Guilherme Espada Longa)|927|941|Guilherme Espada Longa|conde|William Longsword
+Ducado da Normandia (Ricardo I)|942|949|Ricardo I|duque|Richard I of Normandy
+Condado do Maine (Hugo I)|925|932|Hugo I|conde|Hugh I, Count of Maine
+Condado do Maine (Hugo II)|933|949|Hugo II|conde|Hugh II, Count of Maine
+Condado de Anjou (Fulco I)|925|941|Fulco I|conde|Fulk I, Count of Anjou
+Condado de Anjou (Fulco II)|942|949|Fulco II|conde|Fulk II, Count of Anjou
+Condado de Poitiers (Ebles Manzer)|925|927|Ebles Manzer|conde|Ebalus, Duke of Aquitaine
+Ducado da Aquitânia (Ebles Manzer)|928|931|Ebles Manzer|duque|Ebalus, Duke of Aquitaine
+Condado de Poitiers (Ebles Manzer)|932|934|Ebles Manzer|conde|Ebalus, Duke of Aquitaine
+Condado de Poitiers (Guilherme III)|935|949|Guilherme III|conde|William III, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme II, o Moço)|925|925|Guilherme II|duque|William II, Duke of Aquitaine
+Ducado da Aquitânia (Acfredo)|926|926|Acfredo|duque|Acfred, Duke of Aquitaine
+Ducado da Bretanha (Alano II Barbatorta)|937|949|Alano II|duque|Alan II, Duke of Brittany
+Ducado da Borgonha (Hugo, o Negro)|925|949|Hugo, o Negro|duque|Hugh the Black
+Franco-Condado (Hugo, o Negro)|925|949|Hugo, o Negro|conde|Hugh the Black
+Alta Borgonha (Rodolfo II)|925|932|Rodolfo II|rei|Rudolph II of Burgundy
+Reino da Borgonha (Rodolfo II)|933|936|Rodolfo II|rei|Rudolph II of Burgundy
+Reino da Borgonha (Conrado, o Pacífico)|937|949|Conrado|rei|Conrad I of Burgundy
+Provença (Luís, o Cego)|925|927|Luís, o Cego|rei|Louis the Blind
+Provença (Hugo de Arles)|928|947|Hugo de Arles|duque|Hugh of Italy
+Condado da Provença (Boso II)|948|949|Boso II|conde|Boso II of Arles
+Reino da Germânia|925|935|Henrique I|rei|Henry the Fowler
+Reino da Germânia|936|949|Oto I|rei|Otto I, Holy Roman Emperor
+Ducado da Baviera (Arnulfo)|925|936|Arnulfo|duque|Arnulf, Duke of Bavaria
+Ducado da Baviera (Eberardo)|937|937|Eberardo|duque|Eberhard, Duke of Bavaria
+Ducado da Baviera (Bertoldo)|938|946|Bertoldo|duque|Berthold, Duke of Bavaria
+Ducado da Baviera (Henrique I)|947|949|Henrique I|duque|Henry I, Duke of Bavaria
+Ducado da Boêmia|925|934|Venceslau I|duque|Wenceslaus I, Duke of Bohemia
+Ducado da Boêmia|935|949|Boleslau I|duque|Boleslaus I, Duke of Bohemia
+Principado da Hungria (Zoltán)|925|947|Zoltán|grão-príncipe|Zoltán of Hungary
+Principado da Hungria (Fajsz)|948|949|Fajsz|grão-príncipe|Fajsz
+Reino da Croácia (Tomislav)|925|927|Tomislav|rei|Tomislav of Croatia
+Reino da Croácia (Trpimir II)|928|934|Trpimir II|rei|Trpimir II of Croatia
+Reino da Croácia (Krešimir I)|935|944|Krešimir I|rei|Krešimir I of Croatia
+Reino da Croácia (Miroslav)|945|948|Miroslav|rei|Miroslav of Croatia
+Reino da Croácia (Miguel Krešimir II)|949|949|Miguel Krešimir II|rei|Michael Krešimir II
+Zaclúmia (Miguel Višević)|925|935|Miguel Višević|príncipe|Michael of Zahumlje
+Principado da Sérvia (Časlav)|933|949|Časlav|príncipe|Časlav of Serbia
+Império Búlgaro (Simeão I)|925|926|Simeão I|czar|Simeon I of Bulgaria
+Império Búlgaro (Pedro I)|927|949|Pedro I|czar|Peter I of Bulgaria
+República de Veneza|925|931|Orso II Participazio|doge|Orso II Participazio
+República de Veneza|932|938|Pedro II Candiano|doge|Pietro II Candiano
+República de Veneza|939|941|Pedro Participazio|doge|Pietro Participazio
+República de Veneza|942|949|Pedro III Candiano|doge|Pietro III Candiano
+Reino da Itália (Rodolfo II)|925|925|Rodolfo II|rei|Rudolph II of Burgundy
+Reino da Itália (Hugo)|926|946|Hugo|rei|Hugh of Italy
+Reino da Itália (Lotário II)|947|949|Lotário II|rei|Lothair II of Italy
+Marca da Toscana (Guido)|925|928|Guido|marquês|Guy, Margrave of Tuscany
+Marca da Toscana (Lamberto)|929|930|Lamberto|marquês|Lambert, Margrave of Tuscany
+Marca da Toscana (Boso)|931|935|Boso|marquês|March of Tuscany
+Marca da Toscana (Huberto)|936|949|Huberto|marquês|March of Tuscany
+Roma (Alberico II, príncipe dos romanos)|932|949|Alberico II|príncipe|Alberic II of Spoleto
+Cápua e Benevento (Landolfo I)|925|942|Landolfo I|príncipe|Landulf I of Benevento
+Cápua e Benevento (Landolfo II)|943|949|Landolfo II|príncipe|Landulf II of Benevento
+Principado de Salerno (Guaimário II)|925|945|Guaimário II|príncipe|Guaimar II of Salerno
+Principado de Salerno (Gisolfo I)|946|949|Gisolfo I|príncipe|Gisulf I of Salerno
+Reino de Leão (Afonso IV)|926|930|Afonso IV|rei|Alfonso IV of León
+Reino de Leão (Ramiro II)|931|949|Ramiro II|rei|Ramiro II of León
+Galiza (Sancho Ordonhes)|926|928|Sancho Ordonhes|rei|Sancho Ordóñez
+Reino de Pamplona (Jimeno Garcés)|925|930|Jimeno Garcés|rei|Jimeno Garcés of Pamplona
+Reino de Pamplona (García Sánchez I)|931|949|García Sánchez I|rei|García Sánchez I of Pamplona
+Condado de Barcelona|925|946|Suniário|conde|Sunyer, Count of Barcelona
+Condado de Barcelona|947|949|Borrell II|conde|Borrell II, Count of Barcelona
+Emirado de Córdoba|925|928|Abderramão III|emir|Abd al-Rahman III
+Califado de Córdoba|929|949|Abderramão III|califa|Abd al-Rahman III
+Reino dos Anglo-Saxões (Etelstano)|925|926|Etelstano|rei|Æthelstan
+Reino da Inglaterra (Etelstano)|927|938|Etelstano|rei|Æthelstan
+Reino da Inglaterra (Edmundo I)|939|945|Edmundo I|rei|Edmund I
+Reino da Inglaterra (Eadred)|946|949|Eadred|rei|Eadred
+Reino de York (Sitric Cáech)|925|926|Sitric Cáech|rei|Sitric Cáech
+Reino de York (Olavo Guthfrithson)|939|940|Olavo Guthfrithson|rei|Olaf Guthfrithson
+Reino de York (Olavo Cuaran)|941|943|Olavo Cuaran|rei|Olaf Cuaran
+Reino de York (Érico Machado Sangrento)|947|947|Érico|rei|Eric Bloodaxe
+Reino de York (Olavo Cuaran)|949|949|Olavo Cuaran|rei|Olaf Cuaran
+Reino da Escócia|925|942|Constantino II|rei|Constantine II of Scotland
+Reino da Escócia|943|949|Malcolm I|rei|Malcolm I of Scotland
+Gwynedd e Powys (Idwal Foel)|925|941|Idwal Foel|rei|Idwal Foel
+Deheubarth (Hywel Dda)|925|941|Hywel Dda|rei|Hywel Dda
+Gales (Hywel Dda)|942|949|Hywel Dda|rei|Hywel Dda
+Reino da Dinamarca|936|949|Gorm, o Velho|rei|Gorm the Old
+Reino da Noruega (Haroldo Cabelo Belo)|925|931|Haroldo Cabelo Belo|rei|Harald Fairhair
+Reino da Noruega (Érico Machado Sangrento)|932|933|Érico|rei|Eric Bloodaxe
+Reino da Noruega (Haakon, o Bom)|934|949|Haakon I|rei|Haakon the Good
+Império Bizantino|925|943|Romano I Lecapeno|imperador|Romanos I Lekapenos
+Império Bizantino|944|949|Constantino VII|imperador|Constantine VII
+Rus de Kiev (Igor)|925|944|Igor|príncipe|Igor of Kiev
+Rus de Kiev (Olga, regente de Sviatoslav)|945|949|Olga|regente|Olga of Kiev
+Reino da Abecásia (Jorge II)|925|949|Jorge II|rei|George II of Abkhazia
+Reino da Armênia (Ani)|925|927|Ashot II|rei|Ashot II
+Reino da Armênia (Ani)|928|949|Abas I|rei|Abas I of Armenia
+Reino de Vaspurakan (Artsruni)|925|936|Gagik I|rei|Gagik I of Vaspurakan
+Azerbaijão (sajidas)|925|927|Yusuf ibn Abi'l-Saj|emir|Yusuf ibn Abi'l-Saj
+Azerbaijão (sajidas)|928|929|Abu'l-Musafir al-Fath|emir|Sajid dynasty
+Azerbaijão (Daysam)|938|941|Daysam ibn Ibrahim|emir|Daysam ibn Ibrahim al-Kurdi
+Tarum (salaridas)|925|940|Muhammad ibn Musafir|emir|Sallarid dynasty
+Azerbaijão e Tarum (salaridas)|942|949|Marzuban|emir|Marzuban ibn Muhammad
+Califado Abássida|925|931|Al-Muqtadir|califa|Al-Muqtadir
+Califado Abássida|932|933|Al-Qahir|califa|Al-Qahir
+Califado Abássida|934|939|Al-Radi|califa|Al-Radi
+Califado Abássida|940|943|Al-Muttaqi|califa|Al-Muttaqi
+Califado Abássida|944|944|Al-Mustakfi|califa|Al-Mustakfi
+Iraque (búyida Mu'izz al-Dawla)|945|949|Mu'izz al-Dawla|emir|Mu'izz al-Dawla
+Cuzistão (búyida Ahmad)|938|944|Ahmad ibn Buya|emir|Mu'izz al-Dawla
+Fars (búyida Imad al-Dawla)|934|948|Imad al-Dawla|emir|Imad al-Dawla
+Emirado Búyida (Adud al-Dawla)|949|949|Adud al-Dawla|emir|Adud al-Dawla
+Ray e Isfahan (búyida Rukn al-Dawla)|935|949|Rukn al-Dawla|emir|Rukn al-Dawla
+Pérsia central (ziarida Mardavij)|930|934|Mardavij|emir|Mardavij
+Pérsia do norte (ziarida Vushmgir)|935|949|Vushmgir|emir|Vushmgir
+Pérsia do norte (Asfar ibn Shiruya)|928|929|Asfar ibn Shiruya|chefe militar|Asfar ibn Shiruya
+Gorgan (Makan ibn Kaki)|930|939|Makan ibn Kaki|chefe militar|Makan ibn Kaki
+Tabaristão (al-Hasan ibn al-Fairuzan)|943|946|Al-Hasan ibn al-Fairuzan|chefe militar|Ziyarid dynasty
+Kerman (Banu Ilyas)|932|949|Muhammad ibn Ilyas|emir|Banu Ilyas
+Mosul (hamdânidas)|935|949|Nasir al-Dawla|emir|Nasir al-Dawla
+Alepo (Sayf al-Dawla)|944|949|Sayf al-Dawla|emir|Sayf al-Dawla
+Egito (Ikhshídidas)|935|945|Muhammad ibn Tughj al-Ikhshid|governador|Muhammad ibn Tughj al-Ikhshid
+Egito (Ikhshídidas)|946|949|Unujur|governador|Unujur
+Síria (Ibn Ra'iq)|939|941|Ibn Ra'iq|governador|Ibn Ra'iq
+Califado Fatímida|925|933|Al-Mahdi|califa|Abdallah al-Mahdi Billah
+Califado Fatímida|934|945|Al-Qa'im|califa|Al-Qa'im bi-Amr Allah
+Califado Fatímida|946|949|Al-Mansur|califa|Al-Mansur bi-Nasr Allah
+Ifríquia (revolta de Abu Yazid)|944|945|Abu Yazid|chefe rebelde|Abu Yazid
+Fez (al-Hasan al-Hajjam, idríssida)|925|926|Al-Hasan al-Hajjam|emir|Idrisid dynasty
+Fez (miknasas de Musa ibn Abi al-Afiya)|927|937|Musa ibn Abi al-Afiya|governador|Miknasa
+Tlemcen e Mascara (Banu Ifran)|944|949|Ya'la ibn Muhammad|emir|Banu Ifran
+Império Samânida|925|942|Nasr II|emir|Nasr II
+Império Samânida|943|949|Nuh I|emir|Nuh I
+Império Rashtrakuta|925|928|Indra III|imperador|Indra III
+Império Rashtrakuta|929|929|Amoghavarsha II|imperador|Amoghavarsha II
+Império Rashtrakuta|930|934|Govinda IV|imperador|Govinda IV
+Império Rashtrakuta|935|938|Amoghavarsha III|imperador|Amoghavarsha III
+Império Rashtrakuta|939|949|Krishna III|imperador|Krishna III
+Império Chola|925|949|Parantaka I|rei|Parantaka I
+Vengi (Amma I)|925|926|Amma I|rei|Eastern Chalukyas
+Vengi (Yuddhamalla II)|929|933|Yuddhamalla II|rei|Eastern Chalukyas
+Vengi (Bhima II)|934|944|Bhima II|rei|Eastern Chalukyas
+Vengi (Amma II)|945|949|Amma II|rei|Eastern Chalukyas
+Malwa (Siyaka II, Paramara)|948|949|Siyaka II|rei|Siyaka
+Reino Solanki de Guzerate|941|949|Mularaja I|rei|Mularaja
+Império Khmer|925|927|Ishanavarman II|rei|Ishanavarman II
+Império Khmer|928|940|Jayavarman IV|rei|Jayavarman IV
+Império Khmer|941|943|Harshavarman II|rei|Harshavarman II
+Império Khmer|944|949|Rajendravarman II|rei|Rajendravarman II
+Vietnã (Dương Đình Nghệ)|931|936|Dương Đình Nghệ|governador militar|Dương Đình Nghệ
+Vietnã (Kiều Công Tiễn)|937|937|Kiều Công Tiễn|governador militar|Kiều Công Tiễn
+Vietnã (dinastia Ngô)|938|943|Ngô Quyền|rei|Ngô Quyền
+Vietnã (Dương Tam Kha)|944|949|Dương Tam Kha|rei|Dương Tam Kha
+Reino de Goryeo|925|942|Taejo|rei|Taejo of Goryeo
+Tang Posterior (Cinco Dinastias)|925|925|Zhuangzong|imperador|Emperor Zhuangzong of Later Tang
+Tang Posterior (Cinco Dinastias)|926|932|Mingzong|imperador|Emperor Mingzong of Later Tang
+Jin Posterior (Cinco Dinastias)|936|941|Shi Jingtang|imperador|Shi Jingtang
+Jin Posterior (Cinco Dinastias)|942|946|Shi Chonggui|imperador|Shi Chonggui
+Han Posterior (Cinco Dinastias)|947|947|Liu Zhiyuan|imperador|Liu Zhiyuan
+Han Posterior (Cinco Dinastias)|948|949|Yin|imperador|Emperor Yin of Later Han
+Shu Posterior|934|949|Meng Chang|imperador|Meng Chang
+Reino de Wu (Yang)|925|936|Yang Pu|imperador|Yang Pu
+Tang do Sul|937|942|Li Bian|imperador|Li Bian
+Tang do Sul|943|949|Li Jing|imperador|Li Jing (Southern Tang)
+Reino de Wuyue|925|931|Qian Liu|rei|Qian Liu
+Reino de Wuyue|932|940|Qian Yuanguan|rei|Qian Yuanguan
+Reino de Wuyue|941|946|Qian Hongzuo|rei|Qian Hongzuo
+Reino de Wuyue|947|949|Qian Chu|rei|Qian Chu
+Reino de Chu (Ma)|925|929|Ma Yin|rei|Ma Yin
+Reino de Chu (Ma)|932|946|Ma Xifan|rei|Ma Xifan
+Reino de Chu (Ma)|947|949|Ma Xiguang|príncipe|Ma Xiguang
+Han do Sul|925|941|Liu Yan|imperador|Liu Yan (emperor)
+Han do Sul|943|949|Liu Sheng|imperador|Liu Sheng
+Yin (Wang Yanzheng)|943|944|Wang Yanzheng|imperador|Min (Ten Kingdoms)
+Qingyuan (Liu Congxiao)|949|949|Liu Congxiao|governador militar|Liu Congxiao
+Dinastia Liao (quitanos)|925|925|Taizu (Abaoji)|imperador|Abaoji
+Dinastia Liao (quitanos)|927|946|Taizong|imperador|Emperor Taizong of Liao
+Dinastia Liao (quitanos)|947|949|Shizong|imperador|Emperor Shizong of Liao

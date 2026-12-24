@@ -454,7 +454,7 @@ alb|AL|zb|1360-1374|Shkodër
 alb|AL|se|1350-1357|Lezhë
 alb|AL|al|1358-1374|Lezhë
 anat|TR|al|1350-1374|Alanya
-cem|FR|v|1350-1374|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Châteauroux;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon;Dreux;Harfleur@49.507,0.198;Toulouse;Albi;Castres;Aurillac;Guéret;Mende;Le Blanc;Saint-Flour;Cholet;Muret
+cem|FR|v|1350-1374|Caen;Bayeux;Lisieux;Argentan;Alençon;Mortagne-au-Perche;Falaise;Vire;Coutances;Saint-Lô;Louviers;Rouen;Vernon;Gisors;Neufchâtel-en-Bray;Gournay-en-Bray;Montivilliers;Dieppe;Fécamp;Pontoise;Amiens;Saint-Quentin;Doullens;Creil;Troyes;Reims;Châlons-en-Champagne;Laon;Soissons;Senlis;Beauvais;Provins;Épernay;Sézanne;Nogent-sur-Seine;Paris;Saint-Denis;Versailles;Chartres;Melun;Sens;Langres;Chaumont;Péronne;Montdidier;Roye;Mâcon;Auxerre;Boulogne-sur-Mer;Bar-sur-Seine;Compiègne;Château-Thierry;Meaux;Le Mans;Mayenne;Mamers;Sablé-sur-Sarthe;Montargis;Beaugency;Meung-sur-Loire;Orléans;Blois;Tours;Angers;Laval;Vendôme;Châteaudun;Gien;Bourges;Saumur;Châteauroux;Vaucouleurs;Rennes;Nantes;Fougères;Moulins;Montluçon;Dreux;Harfleur@49.507,0.198;Nîmes@43.84,4.36;Alès@44.12,4.08;Montpellier@43.61,3.88;Béziers@43.34,3.22;Narbonne@43.18,3.0;Carcassonne@43.21,2.35;Le Puy-en-Velay@45.04,3.89;Uzès@44.01,4.42;Lodève@43.73,3.32;Saint-Affrique@43.96,2.89;Toulouse;Albi;Castres;Aurillac;Guéret;Mende;Le Blanc;Saint-Flour;Cholet;Muret
 cem|FR|nv|1350-1363|Mantes@48.99,1.72
 cem|FR|v|1364-1374|Mantes@48.99,1.72
 cem|FR|e|1360-1368|Abbeville
@@ -537,3 +537,4 @@ china|CN|yu|1350-1368|Taiyuan@37.87,112.55;Datong@40.09,113.3;Changzhi@36.19,113
 china|CN|zy|1369-1374|Taiyuan@37.87,112.55;Datong@40.09,113.3;Changzhi@36.19,113.11;Linfen@36.09,111.52;Yuncheng@35.03,111.0;Xi'an@34.27,108.95;Baoji@34.36,107.14;Yan'an@36.6,109.49;Hanzhong@33.07,107.02;Pingliang@35.54,106.66;Yulin SN@38.28,109.73
 china|CN|yu|1350-1369|Lanzhou@36.06,103.8;Tianshui@34.58,105.72;Dingxi@35.58,104.62;Linxia@35.6,103.21
 china|CN|zy|1370-1374|Lanzhou@36.06,103.8;Tianshui@34.58,105.72;Dingxi@35.58,104.62;Linxia@35.6,103.21
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1350-1357|Dubrovnik@42.65,18.09;Ston@42.84,17.70

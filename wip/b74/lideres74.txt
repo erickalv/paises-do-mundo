@@ -3,8 +3,7 @@ Frância Ocidental|954|974|Lotário|rei|Lothair of France
 Condado de Flandres (Arnulfo I)|950|964|Arnulfo I|conde|Arnulf I, Count of Flanders
 Condado de Flandres (Arnulfo II)|965|974|Arnulfo II|conde|Arnulf II, Count of Flanders
 Ducado da Normandia (Ricardo I)|950|974|Ricardo I|duque|Richard I of Normandy
-Condado do Maine (Hugo I)|950|950|Hugo I|conde|County of Maine
-Condado do Maine (Hugo II)|951|974|Hugo II|conde|Hugh II, Count of Maine
+Condado do Maine (Hugo II)|950|974|Hugo II|conde|Hugh II, Count of Maine
 Condado de Anjou (Fulco II)|950|959|Fulco II|conde|Fulk II, Count of Anjou
 Condado de Anjou (Godofredo I)|960|974|Godofredo I|conde|Geoffrey I, Count of Anjou
 Condado de Poitiers (Guilherme III)|950|958|Guilherme III|conde|William III, Duke of Aquitaine
@@ -167,3 +166,5 @@ Dinastia Liao (quitanos)|951|968|Muzong|imperador|Emperor Muzong of Liao
 Dinastia Liao (quitanos)|969|974|Jingzong|imperador|Emperor Jingzong of Liao
 Reino Zirida (Cairuão)|972|974|Buluggin ibn Ziri|emir|Buluggin ibn Ziri
 Tlemcen e Mascara (Banu Ifran)|950|957|Ya'la ibn Muhammad|emir|Banu Ifran
+Roma (Alberico II, príncipe dos romanos)|950|953|Alberico II|príncipe|Alberic II of Spoleto
+Franco-Condado (Hugo, o Negro)|950|951|Hugo, o Negro|conde|Hugh the Black

@@ -258,7 +258,7 @@ hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1325-1344|Zadar@44.12,15.23
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1346-1349|Zadar@44.12,15.23
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|h|1325-1328|Nin@44.24,15.18
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1329-1349|Nin@44.24,15.18
-hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1325-1349|Šibenik@43.73,15.9;Trogir@43.52,16.25
+hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1325-1349|Šibenik@43.73,15.9;Trogir@43.52,16.25;Dubrovnik@42.65,18.09;Ston@42.84,17.70
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|h|1325-1326|Split@43.51,16.45
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|vz|1327-1349|Split@43.51,16.45
 hung|HU,SK,HR,RS,RO,BA,XK,BG,ME|se|1325-1349|Kotor@42.42,18.77;Smederevo@44.66,20.93;Lazarevac@44.38,20.26;Kragujevac@44.01,20.91;Kraljevo@43.73,20.69;Požarevac@44.62,21.19;Kruševac@43.58,21.33;Niš@43.32,21.9;Pirot@43.16,22.59;Novi Pazar@43.14,20.51;Pristina@42.66,21.17;Kosovska Mitrovica@42.89,20.87;Vranje@42.55,21.9;Prizren@42.21,20.74;Peć@42.66,20.29;Valjevo@44.27,19.89;Užice@43.86,19.85;Bileća@42.87,18.43;Nikšić@42.77,18.95;Trebinje@42.71,18.34;Risan@42.51,18.7;Herceg Novi@42.45,18.54;Prijepolje@43.39,19.65;Podgorica@42.44,19.26;Budva@42.29,18.84

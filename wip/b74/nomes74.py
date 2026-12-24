@@ -56,11 +56,11 @@ XIA=um('Xia Ocidental'); TSK=um('Tsongkha'); LIA=um('Dinastia Liao')
 ren('950',SNG,'Han Posterior (Cinco Dinastias)'); ren('951-959',SNG,'Zhou Posterior')
 # --- França: Borgonha, Aquitânia e condados; a coroa já é a Frância Ocidental em 975
 seq('Ducado da Bretanha',('950-951','Ducado da Bretanha (Alano II Barbatorta)'),('952-957','Ducado da Bretanha (Drogo)'),('958-974','Ducado da Bretanha (Hoël I)'))
-seq('Condado da Provença',('950-966','Condado da Provença (Boso II)'),('967-974','Condado da Provença (Guilherme I)')); seq('Franco-Condado',('950-964','Franco-Condado (Letaldo II de Mâcon)'),('965-974','Franco-Condado (Alberico II de Mâcon)'))
+seq('Condado da Provença',('950-966','Condado da Provença (Boso II)'),('967-974','Condado da Provença (Guilherme I)')); seq('Franco-Condado',('950-951','Franco-Condado (Hugo, o Negro)'),('952-964','Franco-Condado (Letaldo II de Mâcon)'),('965-974','Franco-Condado (Alberico II de Mâcon)'))
 # --- Germânia e Itália: Oto I rei dos francos do leste até fevereiro de 962; o reino da Itália de Berengário II de dezembro de 950 a 961, menos o fim de 951, com Oto em Pavia; Verona e Friul com a Baviera desde 952
 GER='Reino da Germânia'; BAV=T_('Ducado da Baviera'); MOR=T_('Marca Oriental','Marca da Áustria'); STI=T_('Marca da Estíria'); MEI=T_('Marca de Meissen'); LUX=T_('Condado de Luxemburgo')
 TOC=T_('Marca da Toscana'); CAN=T_('Terras dos Canossa'); PFE=T_('Cápua'); SAL=T_('Principado de Salerno')
-HU_=um('Principado da Hungria','Reino da Hungria'); HUN='Principado da Hungria (Taksony)'
+HU_=um('Principado da Hungria','Reino da Hungria'); HUN='Principado da Hungria (Taksony)'; HUF='Principado da Hungria (Fajsz)'
 corta('950-961',quem(REI),None,GER,[REI])
 for n in LUX: corta('950-961',quem(n),None,GER,[n]); corta('962',quem(n),None,REI,[n])
 VERO=adm('ITA','Verona','Vicenza','Padova','Treviso','Belluno','Trento','Udine','Pordenone','Gorizia'); ITC=unary_union([NE['ITA'],NE['CHE'].intersection(box(8.4,45.8,9.2,46.6))])
@@ -70,14 +70,14 @@ for n in CAN: corta('962-974','ITA',None,'Terras dos Canossa (Adalberto Atto)',[
 corta('950-969','ITA',None,'Marca da Toscana (Huberto)',TOC); corta('970-974','ITA',None,'Marca da Toscana (Hugo)',TOC)
 # Baviera com a Caríntia; o leste do Enns dos húngaros até a batalha do Lech (955); a marca da Estíria só aparece c. 970; Meissen na marca de Gero até a morte dele (965)
 for n in BAV: ren('950-954',n,'Ducado da Baviera (Henrique I)'); ren('955-974',n,'Ducado da Baviera (Henrique II, o Briguento)')
-for n in MOR: corta('950-954',quem(n),None,HUN,[n]); corta('955-969',quem(n),None,'Marca Oriental (Ducado da Baviera)',[n]); ren('970-974',n,'Marca Oriental (Burcardo)')
-for n in STI: corta('950-954',quem(n),None,HUN,[n]); corta('955-969',quem(n),None,'Ducado da Baviera (Henrique II, o Briguento)',[n])
+for n in MOR: corta('950-954',quem(n),None,HUF,[n]); corta('955-969',quem(n),None,'Marca Oriental (Ducado da Baviera)',[n]); ren('970-974',n,'Marca Oriental (Burcardo)')
+for n in STI: corta('950-954',quem(n),None,HUF,[n]); corta('955-969',quem(n),None,'Ducado da Baviera (Henrique II, o Briguento)',[n])
 for n in MEI: corta('950-961',quem(n),None,GER,[n]); corta('962-964',quem(n),None,REI,[n]); ren('965-974',n,'Marca de Meissen (Wigberto)')
 seq('Obotritas',('950-954','Obotritas (Nako e Stoignew)'),('955-965','Obotritas (Nako)'),('966-974','Obotritas (Mstivoj)'))
 # --- Boêmia, Polônia e Rus: a Silésia e a Pequena Polônia tribais e a Morávia dos húngaros até 955; Mieszko conhecido desde c. 960; Olga regente até c. 962, Sviatoslav até março de 972; Vladimir em Novgorod desde 970; os cázaros até a queda de Itil (c. 969)
 BOE=um('Ducado da Boêmia'); P1=um('Polônia (Mieszko')
 corta('950-954','POL',adm('POL','Lower Silesian','Opole','Silesian'),'Silésia (tribos eslavas)',[BOE]); corta('950-954','POL',None,'Vistulanos',[BOE])
-corta('950-954','CZE SVK AUT',box(16.2,48.5,19,50.2).intersection(unary_union([adm('CZE','Jihomoravský','Olomoucký','Zlínský','Moravskoslezský')]).buffer(.02)),HUN,[BOE])
+corta('950-954','CZE SVK AUT',box(16.2,48.5,19,50.2).intersection(unary_union([adm('CZE','Jihomoravský','Olomoucký','Zlínský','Moravskoslezský')]).buffer(.02)),HUF,[BOE])
 corta('950-959',quem(P1),None,'Polanos e outras tribos eslavas',[P1])
 YAR=um('Rus de Kiev'); NVG=um('Novgorod (Vladimir')
 OLG='Rus de Kiev (Olga, regente de Sviatoslav)'; SVI='Rus de Kiev (Sviatoslav I)'
@@ -89,6 +89,8 @@ corta('950-967','RUS UKR KAZ',KHZ.difference(NE['UKR'].difference(box(33,44,40.5
 ren('950-954',HU_,'Principado da Hungria (Fajsz)'); ren('955-971',HU_,HUN); ren('972-974',HU_,'Principado da Hungria (Géza)')
 # --- Sul da Itália: Landolfo II até 961, Pandolfo Cabeça de Ferro depois; Gisolfo I em Salerno
 corta('950-960','ITA',None,'Cápua e Benevento (Landolfo II)',PFE); corta('961-974','ITA',None,'Cápua e Benevento (Pandolfo Cabeça de Ferro)',PFE); corta(T,'ITA',None,'Principado de Salerno (Gisolfo I)',SAL)
+# --- Roma de Alberico II, príncipe dos romanos, até agosto de 954
+for n in T_('Estados Papais'): corta('950-953',quem(n),None,'Roma (Alberico II, príncipe dos romanos)',[n])
 # --- Creta dos árabes até março de 961; Chipre dividido até 965
 corta('950-960','GRC',box(23.4,34.7,26.4,35.8),'Emirado de Creta',[BIZ]); corta('950-964','CYP CYN GBR',box(32,34.4,34.8,35.8),'Chipre (condomínio bizantino e árabe)',None)
 # --- Ibéria: Castela no reino de Leão até c. 961; os reis

@@ -27,7 +27,7 @@ var('BGS=',"[('950-951','Ducado da Borgonha (Hugo, o Negro)'),('952-955','Ducado
 r("RFE_=[('975-986','Frância Ocidental'),('987-999',RFE)]","RFE_='Frância Ocidental'")
 C="cada('cem'"
 fac(C,'fl',"[('950-964','Condado de Flandres (Arnulfo I)'),('965-974','Condado de Flandres (Arnulfo II)')]"); fac(C,'nb_',"'Ducado da Normandia (Ricardo I)'")
-fac(C,'me_',"[('950','Condado do Maine (Hugo I)'),('951-974','Condado do Maine (Hugo II)')]"); fac(C,'aq_',"[('950-958','Condado de Poitiers (Guilherme III)'),('959-962','Ducado da Aquitânia (Guilherme III)'),('963-974','Ducado da Aquitânia (Guilherme IV)')]")
+fac(C,'me_',"'Condado do Maine (Hugo II)'"); fac(C,'aq_',"[('950-958','Condado de Poitiers (Guilherme III)'),('959-962','Ducado da Aquitânia (Guilherme III)'),('963-974','Ducado da Aquitânia (Guilherme IV)')]")
 fac(C,'ga_',"[('950-954','Ducado da Gasconha'),('955-960','Ducado da Gasconha (Sancho V)'),('961-974','Ducado da Gasconha (Guilherme Sanches)')]")
 AJ="[('950-959','Condado de Anjou (Fulco II)'),('960-974','Condado de Anjou (Godofredo I)')]"; fac(C,'aj_',AJ); fac(C,'e',AJ)
 C="cada('gales'"; fac(C,'go_',"[('950-968','Gwynedd e Powys (Iago e Ieuaf ab Idwal)'),('969-974','Gwynedd e Powys (Iago ab Idwal Foel)')]"); fac(C,'dh_',"'Deheubarth (Owain ap Hywel)'")

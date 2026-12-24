@@ -80,7 +80,7 @@ linha('anat','TR','bz 950-974: Harput Sul@38.62,39.25;Çemişgezek@39.06,38.91')
 # Cáucaso: Ganja salarida até os xadádidas (971)
 muda('cauc','950-970 tr_, 971-974 xg_: Ganja;Barda;Shamkir')
 # Pérsia: Kerman dos Banu Ilyas até 967; Kermanshah e o Luristão dos hasanuídas desde c. 960
-muda('pers',"""950-967 il_, 968-974 qw_: Kerman;Jiroft;Kahnuj
+muda('pers',"""950-967 il_, 968-974 qw_: Kerman;Jiroft;Kahnuj;Bam;Sirjan;Rafsanjan;Baft
 950-958 ry_, 959-974 hw_: Khorramabad;Kermanshah;Sanandaj""")
 # Afeganistão: Gázni e Cabul dos Lawiks até Alp-Tegin (962); a facção é a mesma, o nome muda
 # Índia: Tondaimandalam dos Rashtrakutas depois de Takkolam (949) até c. 966
