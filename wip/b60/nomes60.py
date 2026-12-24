@@ -47,7 +47,7 @@ def rt(t,p,novo_):
     for n in T_(*([p] if isinstance(p,str) else p)): ren(t,n,novo_)
 MER='Sultanato Merínida'; CHA='Canato de Chagatai'; IC='ITA'; TSC='Senhorio de Verona (Della Scala)'
 # --- Estepe e Rússia: Kolomna de Riazã até 1301 e de Moscou depois; Mozhaysk de Smolensk até 1303
-RIA=um('Grão-Principado de Riaz','Principado de Riaz','Riaz'); SMO=um('Principado de Smolensk','Grão-Principado de Smolensk'); corta('1300','RUS',bola(38.78,55.08,.3),RIA,[GPM]); corta('1300-1302','RUS',bola(36.02,55.5,.35),SMO,[GPM])
+RIA=um('Grão-Principado de Riaz','Principado de Riaz','Riaz'); SMO=um('Principado de Smolensk','Grão-Principado de Smolensk'); 
 rt('1308-1322','Galícia e Vol','Galícia e Volínia (André e Leão II)'); rt('1301-1307','Galícia e Vol','Galícia e Volínia (Yuri I)'); rt('1300','Galícia e Vol','Galícia e Volínia (Leão I)')
 # --- Polônia: Venceslau II e III até agosto de 1306; Łokietek em Cracóvia desde 1306, a Grande Polônia dos duques de Głogów até 1313; Pomerélia da Ordem desde novembro de 1308
 PLK=um('Reino da Polônia','Polônia'); ORD=um('Estado da Ordem'); BO3='Polônia (Venceslau II e III da Boêmia)'; ren('1300-1305',PLK,BO3); ren('1306-1319',PLK,'Polônia (Vladislau Łokietek)')
@@ -70,7 +70,7 @@ corta('1300-1311','FRA',bola(4.78,45.76,.12),'Arcebispado de Lyon',[RFE]); rt('1
 ren('1300-1311','Ducado da Bretanha (João III)','Ducado da Bretanha (João II e Artur II)'); rt('1300-1318','Delfinado','Delfinado (Humberto I e João II)'); rt('1319-1324','Delfinado','Delfinado (Guigues VIII)')
 # --- Nápoles e Sicília: Carlos II até maio de 1309; paz de Caltabellotta em agosto de 1302; Sardenha pisana, genovesa e dos juízes até a conquista aragonesa de 1323-1324
 rt('1300-1308','Reino de Nápoles','Reino de Nápoles (Carlos II)'); ARA='Coroa de Aragão'; SAR=NE['ITA'].intersection(box(8,38.8,9.9,41.35))
-corta('1300-1323','ITA',SAR,'República de Pisa',[ARA]); corta('1300-1323','ITA',adm('ITA','Oristano').union(bola(8.6,39.95,.3)),'Juizado de Arborea',['República de Pisa',ARA]); corta('1300-1323','ITA',bola(8.55,40.72,.33),'Sassari e senhorios genoveses (Doria e Malaspina)',['República de Pisa',ARA]); corta('1324','ITA',bola(9.11,39.22,.1),'República de Pisa',[ARA])
+corta('1300-1323','ITA',SAR,'República de Pisa',[ARA]); corta('1300-1323','ITA',adm('ITA','Oristrano').union(bola(8.6,39.95,.3)),'Juizado de Arborea',['República de Pisa',ARA]); corta('1300-1323','ITA',bola(8.55,40.72,.33),'Sassari e senhorios genoveses (Doria e Malaspina)',['República de Pisa',ARA]); corta('1324','ITA',bola(9.11,39.22,.1),'República de Pisa',[ARA])
 # --- Lombardia, Vêneto e Toscana
 MIL='Senhorio de Milão (Visconti)'; GEN='República de Gênova'; EPA='Estados Papais'; FER=T_('Marquesado de Ferrara','Ferrara'); SCA=um('Senhorio de Verona','Verona'); VEN='República de Veneza'; FLO=um('República de Florença'); PIS='República de Pisa'
 ren('1302-1310',MIL,'Senhorio de Milão (Della Torre)'); [ren('1309-1316',n,'Ferrara (Estados Papais)') for n in FER]
@@ -95,14 +95,17 @@ TES=T_('Tessália'); [ren('1300-1317',n,'Tessália (Angelos)') for n in TES]; EP
 ROD=T_('Rodes'); [ren('1300-1309',n,BIZ) for n in ROD]
 # --- Oriente: Ilcanato inteiro; Chagatai com o reino de Kaidu e Chapar até 1306
 GEO_=T_('Reino da Geórgia'); corta('1300-1324','GEO',box(41.5,41.7,43.4,43.3),'Reino de Imereti',GEO_)
-corta('1300-1305','KAZ KGZ CHN MNG',Polygon([(74.2,43.0),(76.5,42.7),(80.2,42.1),(84.5,43.2),(88.5,44.4),(91.5,46.0),(90.0,48.3),(87.3,49.2),(83.0,50.3),(79.5,50.8),(76.0,49.2),(73.8,46.6)]),'Ulus de Ögedei (Kaidu e Chapar)',[CHA]+T_('Moghul'))
+[ren('1300-1324',n,CHA) for n in T_('Mogulistão','Kashgar e Khotan')]   # o Mogulistão só nasce em 1347
+corta('1300-1305','KAZ KGZ CHN MNG',Polygon([(74.2,43.0),(76.5,42.7),(80.2,42.1),(84.5,43.2),(88.5,44.4),(91.5,46.0),(90.0,48.3),(87.3,49.2),(83.0,50.3),(79.5,50.8),(76.0,49.2),(73.8,46.6)]),'Ulus de Ögedei (Kaidu e Chapar)',None)
 # --- Índia e sudeste da Ásia: as anexações de Délhi e os reinos entram por cidades em zonas60.py; Hue de Champa até 1306; Myinsaing até 1312; Kurunegala desde c. 1300
-corta('1300-1305','VNM',adm('VNM','Quảng Trị','Thừa Thiên - Huế','Thua Thien - Hue','Quang Tri'),'Champa',T_('Đại Việt'))
+corta('1300-1305','VNM',adm('VNM','Quảng Trị','Thừa Thiên - Huế'),'Champa',T_('Đại Việt'))
 rt('1300-1312','Reino de Pinya','Reino de Myinsaing'); rt('1300-1314','Reino de Sagaing','Reino de Myinsaing'); rt('1313-1314','Reino de Sagaing','Reino de Pinya')
 # --- Caffa: tomada por Tokhta em 1308 e refundada pelos genoveses cinco anos depois. Wikipedia: Gazaria (Genoese colonies)
 corta('1308-1312','UKR RUS',None,HOO,['Gazária (colônias genovesas)'])
 # --- Moscou de Daniel e dos filhos: principado pequeno dentro das terras do grão-príncipe de Vladimir até 1327 (funda.txt dá o nome Vladimir ao grão-principado). Wikipedia: Principality of Moscow, Daniel of Moscow, Yury of Moscow
 corta('1300','RUS',bola(37.6,55.75,.6),'Principado de Moscou',[GPM]); corta('1301','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3)]),'Principado de Moscou',[GPM]); corta('1302','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4)]),'Principado de Moscou',[GPM]); corta('1303-1324','RUS',unary_union([bola(37.6,55.75,.6),bola(38.78,55.08,.3),bola(38.85,56.74,.4),bola(36.02,55.5,.35)]),'Principado de Moscou',[GPM])
+MOS_='Principado de Moscou'; corta('1300','RUS',bola(38.78,55.08,.3),RIA,[MOS_,GPM]); corta('1300-1301','RUS',bola(38.85,56.74,.4),GPM,[MOS_]); corta('1300-1302','RUS',bola(36.02,55.5,.35),SMO,[MOS_,GPM])   # a base de 1325 já traz o principado inteiro
+corta('1300-1324','GRC',box(20.2,37.55,21.05,38.9),'Cefalônia e Zacinto (Orsini)',None)   # com Lêucade desde 1295. Wikipedia: County Palatine of Cephalonia and Zakynthos, Lefkada
 exec(open('africa60.py').read())
 for y in ANOS:
     for a in D[y]:

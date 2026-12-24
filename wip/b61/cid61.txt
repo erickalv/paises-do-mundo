@@ -64,3 +64,5 @@ Bagdá 44.39 33.34|1275 Ilcanato;1299 Ilcanato
 Bugia 5.08 36.75|1284 Reino Haf;1285 Haféssidas de Bug
 Tlemcen -1.32 34.88|1275 Reino Zian;1299 Reino Zian
 Cairo 31.24 30.04|1275 Sultanato Mam
+Treviso 12.24 45.67|1282 Comuna de Tre;1283 Senhorio de Tre
+Meissen 13.47 51.16|1287 Turíngia e Meissen (Hen;1288 Turíngia e Meissen (Alb

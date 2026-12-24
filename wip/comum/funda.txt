@@ -80,3 +80,36 @@ Estados akyem|1499|Chefias acãs do Birim (futuro Akyem)|Chefias|Akyem
 Margraviato da Morávia (Jobst)|1374|Margraviato da Morávia (João Henrique)|Margraviato do Sacro Império Romano|John Henry, Margrave of Moravia
 Lituânia (duques independentes)|1182|Lituanos (tribos bálticas)|Tribos|Lithuanians
 Principados da Rutênia Negra (Novogródek e Grodno)|1043|Dregoviches e bálticos do alto Neman|Tribos|Black Ruthenia
+Império de Oió|1299|Iorubás (cidades-Estado)|Cidades-Estado|Yoruba people; Oyo Empire
+Reino do Benim|1179|Igodomigodo (reis ogisos)|Reino|Ogiso monarchy; Kingdom of Benin
+Reino de Buganda|1299|Chefias do norte do lago Vitória (futuro Buganda)|Chefias|Buganda
+Reino de Bunyoro|1499|Kitara (chefias bachwezi)|Chefias|Empire of Kitara; Bunyoro
+Reino Tio (Anziku)|1299|Chefias tekes|Chefias|Kingdom of Anziku; Teke people
+Reino de Acra (gãs)|1499|Chefias guans do litoral (Acra)|Chefias|Ga-Adangbe people; Guan people
+Império de Kanem-Bornu|1379|Império de Kanem|Império|Kanem–Bornu Empire
+Reino do Grande Zimbábue|1099|Chefias xonas do planalto (cultura Gokomere)|Chefias|Great Zimbabwe; Gokomere
+Reino daju (Darfur)|1099|Povos do Darfur|Povos independentes|Daju people
+Hereros|1399|Povos coissãs do Kaoko|Povos independentes|Herero people; Khoisan
+Reino Khasa Malla (Sinja)|1099|Khasas do Karnali (chefias)|Chefias|Khasa Malla kingdom
+Reino de Kumaon|1064|Reis katyuris (Kumaon)|Reino|Katyuri kings
+Reino de Kutch|1146|Kutch (chefes locais)|Chefias|Cutch State
+Reino de Rewa (baghelas)|1139|Baghelkhand (chefes locais)|Chefias|Rewa State; Bagelkhand
+Reino de Kalahandi|1004|Kalahandi (chefes locais)|Chefias|Kalahandi State
+Reino de Baglana|1299|Baglana (chefes locais)|Chefias|Baglana
+Reino de Nan|1281|Chefias do vale do Nan|Chefias|Nan Kingdom
+Reino de Phrae|1199|Chefias do vale do Yom (Phrae)|Chefias|Phrae
+Estados Shan|1199|Povos tais e palaungs dos montes Shan|Povos independentes|Shan States
+Reino de Singapura|1298|Temasek (chefias malaias)|Chefias|Kingdom of Singapura
+Reino de Aru|1224|Chefias do litoral de Aru|Chefias|Aru Kingdom
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)|1266|Reinos do norte de Sumatra (Lamuri, Pidie e outros)|Reino|Lamuri Kingdom; Samudera Pasai Sultanate
+Reino de Sambas|1299|Chefias malaias e dayaks de Sambas|Chefias|Sultanate of Sambas
+Reino Purépecha (Michoacán)|1299|Povos de Michoacán|Povos indígenas|Purépecha Empire
+Tlaxcala|1347|Povos do vale de Tlaxcala|Povos indígenas|Tlaxcala (Nahua state)
+Acolhuacan (Texcoco)|1199|Povos nauas e otomis de Texcoco|Povos indígenas|Acolhua
+Liga de Mayapan|1006|Cidades maias do norte do Iucatã|Cidades-Estado|League of Mayapan; Chichen Itza
+Reino de Cusco|1199|Killkes (vale de Cusco)|Povos indígenas|Killke culture; Kingdom of Cusco
+Confederação Haudenosaunee (iroqueses)|1449|Povos iroqueses (futura confederação Haudenosaunee)|Povos indígenas|Iroquois
+Apaches das planícies|1399|Povos das planícies do sul|Povos indígenas|Apache
+Jicarilla|1399|Povos das planícies do sul (Jicarilla)|Povos indígenas|Apache
+Chiricahua|1399|Povos do Sudoeste (cultura Mogollon)|Povos indígenas|Mogollon culture; Apache
+Navajos|1399|Povos do planalto do Colorado|Povos indígenas|Ancestral Puebloans; Navajo

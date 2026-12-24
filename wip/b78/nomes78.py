@@ -77,7 +77,7 @@ ITR=um('Reino da Itália'); ren('850-874',ITR,LUI)
 BNA=um('Principado de Benevento'); bn=lambda n:f'Principado de Benevento ({n})'; ren('850',BNA,bn('Radelchis I')); ren('851-853',BNA,bn('Radelgário'))
 SAL=um('Principado de Salerno'); sl=lambda n:f'Principado de Salerno ({n})'; ren('850',SAL,sl('Siconulfo')); ren('851-852',SAL,sl('Sico II')); ren('853-860',SAL,sl('Pedro e Ademaro'))
 CPA=um('Condado de Cápua'); ren('850-859',CPA,'Condado de Cápua (Landão I)'); ren('860-862',CPA,'Condado de Cápua (sucessão disputada)')
-corta('850-870','ITA',adm('ITA','Bari','Barletta-Andria-Trani'),'Emirado de Bari',None)
+corta('850-870','ITA',adm('ITA','Bari','Barletta-Andria Trani'),'Emirado de Bari',None)
 corta('850-869','MLT',None,BIZ,None); corta('850-858','ITA',bola(14.28,37.57,.28),BIZ,None); corta('850-863','ITA',bola(15.05,36.88,.16),BIZ,None)
 # --- Ibéria: Ordonho I até maio de 866; o ermo do Douro; Íñigo Arista; Musa ibn Musa, "terceiro rei da Espanha", e os filhos dele desde 871-872
 AST=um('Reino das Astúrias'); ren('850-865',AST,'Reino das Astúrias (Ordonho I)'); DUE='Vale do Douro (fronteira pouco povoada)'; ASS=['Reino das Astúrias (Ordonho I)',AST]

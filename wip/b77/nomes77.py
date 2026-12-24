@@ -88,7 +88,7 @@ CAPU=unary_union([adm('ITA','Caserta'),box(13.85,40.95,14.45,41.45).intersection
 for t_,n_ in (('875-878','Landulfo II, o bispo'),('879-881','Pandenulfo'),('882-884','Landão III'),('885-886','Landenulfo'),('887-899','Atenulfo I')): corta(t_,'ITA',CAPU,f'Condado de Cápua ({n_})',BNN+[BIZ])
 rt('875-879','Principado de Salerno','Principado de Salerno (Guaifério)'); rt('880-899','Principado de Salerno','Principado de Salerno (Guaimário I)')
 # o Império Bizantino em Bari desde o Natal de 876, em Tarento desde 880 e no norte da Calábria e na Lucânia desde Nicéforo Focas (885-886); Siracusa até maio de 878, Catânia até 900
-corta('875','ITA',adm('ITA','Bari','Barletta-Andria-Trani','Brindisi'),'Principado de Benevento (Adelchis)',[BIZ])
+corta('875','ITA',adm('ITA','Bari','Barletta-Andria Trani','Brindisi'),'Principado de Benevento (Adelchis)',[BIZ])
 for t_,n_ in (('875-877','Adelchis'),('878-880','Guaifério'),('881-883','Radelchis II'),('884','Aiulfo II')): corta(t_,'ITA',adm('ITA','Foggia','Potenza','Matera'),f'Principado de Benevento ({n_})',[BIZ])
 corta('875-879','ITA',adm('ITA','Taranto'),'Tarento (sarracenos)',None)
 corta('875-885','ITA',unary_union([bola(16.08,39.13,.14),bola(15.9,38.68,.12),bola(16.95,39.15,.13)]),'Amantea, Tropea e Santa Severina (sarracenos)',None)

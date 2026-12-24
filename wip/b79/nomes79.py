@@ -61,7 +61,7 @@ for n in (FO,FOR,FM,LUI): ren('840-842',n,CIV)
 # --- Bretanha: Rennes e Nantes só em 850
 corta('840-849','FRA',adm('FRA','Ille-et-Vilaine','Loire-Atlantique'),FO,['Bretanha (Nominoe)']); corta('840-842','FRA',adm('FRA','Ille-et-Vilaine','Loire-Atlantique'),CIV,[FO])
 # --- Itália: Bari lombarda até 847; Cápua de Landulfo, o Velho, até 843; Messina, Modica, Lentini e Ragusa ainda bizantinas
-corta('840-846','ITA',adm('ITA','Bari','Barletta-Andria-Trani'),'Principado de Benevento (Radelchis I)',['Emirado de Bari']); ren('840-842','Condado de Cápua (Landão I)','Condado de Cápua (Landulfo, o Velho)')
+corta('840-846','ITA',adm('ITA','Bari','Barletta-Andria Trani'),'Principado de Benevento (Radelchis I)',['Emirado de Bari']); ren('840-842','Condado de Cápua (Landão I)','Condado de Cápua (Landulfo, o Velho)')
 corta('840-842','ITA',bola(15.5,38.17,.2),BIZ,None); corta('840-845','ITA',bola(15.0,37.28,.17),BIZ,None); corta('840-847','ITA',bola(14.72,36.92,.24),BIZ,None)
 # --- Ibéria: Afonso II até 842 e Ramiro I até fevereiro de 850; Musa ibn Musa rebelde desde c. 842; Galindo Garcés em Aragão até 844
 AST=um('Reino das Astúrias'); ren('840-841',AST,'Reino das Astúrias (Afonso II)'); ren('842-849',AST,'Reino das Astúrias (Ramiro I)')

@@ -17,7 +17,7 @@ Emirado de Córdoba|850|851|Abd al-Rahman II|emir|Abd al-Rahman II
 Emirado de Córdoba|852|874|Maomé I|emir|Muhammad I of Córdoba
 Reino das Astúrias (Afonso III)|866|874|Afonso III|rei|Alfonso III of Asturias
 Emirado de Bari|850|851|Khalfun|emir|Khalfun
-Emirado de Bari|852|855|Mufarraj ibn Sallam|emir|Mufarraj ibn Sallam
+Emirado de Bari|852|855|Mufarraj ibn Sallam|emir|Emirate of Bari
 Emirado de Bari|856|870|Sawdan|emir|Sawdan
 Khorasan (taíridas)|850|861|Tahir II|emir|Tahir ibn Abdallah
 Khorasan (taíridas)|862|872|Muhammad ibn Tahir|emir|Muhammad ibn Tahir
@@ -25,9 +25,9 @@ Emirado Saffárida|861|874|Ya'qub ibn al-Layth|emir|Ya'qub ibn al-Layth al-Saffa
 Emirado Zaidita do Tabaristão|864|874|Hasan ibn Zayd|emir|Hasan ibn Zayd
 Egito (Tulúnidas)|868|874|Ahmad ibn Tulun|emir|Ahmad ibn Tulun
 Emirado Aglábida|850|855|Muhammad I|emir|Muhammad I ibn al-Aghlab
-Emirado Aglábida|856|862|Ahmad ibn Muhammad|emir|Ahmad ibn Muhammad ibn al-Aghlab
+Emirado Aglábida|856|862|Ahmad ibn Muhammad|emir|Aghlabid dynasty
 Emirado Aglábida|863|863|Ziyadat Allah II|emir|Ziyadat Allah II of Ifriqiya
-Emirado Aglábida|864|874|Muhammad II|emir|Abu 'l-Gharaniq Muhammad II ibn Ahmad
+Emirado Aglábida|864|874|Muhammad II|emir|Aghlabid dynasty
 Reino Idríssida (Fez)|850|862|Yahya I|emir|Yahya ibn Muhammad
 Paulicianos de Tefrique|853|862|Karbeas|chefe|Karbeas
 Paulicianos de Tefrique|863|871|Chrysocheir|chefe|Chrysocheres

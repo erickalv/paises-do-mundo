@@ -21,6 +21,7 @@ Terras dos Habsburgo (Rodolfo I)|Ducados do Sacro Império Romano|administrados 
 Terras dos Habsburgo (Alberto I)|Ducados do Sacro Império Romano|de Alberto I, duque desde dezembro de 1282 e rei dos romanos desde 1298|blank|Albert I of Germany
 Tirol (Meinhard II)|Condado do Sacro Império Romano|de Meinhard II, conde do Tirol e de Gorizia|blank|Meinhard, Duke of Carinthia
 Tirol, Caríntia e Carníola (Meinhard II)|Ducado e condado|de Meinhard II, duque da Caríntia desde 1286, morto por volta de 1295|blank|Meinhard, Duke of Carinthia
+Turíngia e Meissen (Henrique, o Ilustre, e Alberto)|Marca e landgraviato do Sacro Império Romano|Meissen de Henrique III até fevereiro de 1288; a Turíngia do filho Alberto desde 1265|blank|Henry III, Margrave of Meissen
 Turíngia e Meissen (Alberto, o Degenerado)|Marca e landgraviato do Sacro Império Romano|de Alberto II e dos filhos, em luta entre si|blank|Albert II, Margrave of Meissen
 Baixa Baviera (Henrique XIII)|Ducado do Sacro Império Romano|de Henrique XIII, morto em fevereiro de 1290|blank|Henry XIII, Duke of Bavaria
 Baixa Baviera (Otão III e irmãos)|Ducado do Sacro Império Romano|dos irmãos Otão III, Luís III e Estêvão I|blank|Otto III, Duke of Bavaria
@@ -61,6 +62,7 @@ Reino de Nápoles (Carlos I de Anjou)|Reino|de Carlos I, sem a ilha da Sicília;
 Reino de Nápoles (Carlos II)|Reino|de Carlos II de Anjou, preso em Aragão até 1288|blank|Charles II of Naples
 Senhorio de Milão (Della Torre)|Senhorio|de Napoleone della Torre, derrotado em Desio em janeiro de 1277|blank|Della Torre
 Comuna de Lucca|Comuna|república guelfa da Toscana|blank|Republic of Lucca
+Comuna de Treviso|Comuna|cidade livre até o senhorio de Gherardo da Camino, em 1283|blank|Treviso
 Senhorio de Treviso (Da Camino)|Senhorio|de Gherardo III da Camino desde 1283|blank|Da Camino
 Marquesado de Monferrato (Aleramici)|Marquesado do Sacro Império Romano|de Guilherme VII, preso em Alexandria em 1290, e do filho João I|blank|William VII, Marquis of Montferrat
 Menorca (ra'is muçulmano)|Estado vassalo|tributário de Aragão, conquistado por Afonso III em janeiro de 1287|blank|Menorca

@@ -2,7 +2,7 @@ import pickle,collections,sys
 from comp import *
 from zonas import km2
 B=pickle.load(open('bruto.pkl','rb')); N={r['id']:r['n'] for r in O}; T0={}
-A={y:atual(y) for y in range(1000,1100)}
+A={y:atual(y) for y in range(840,900)}
 def rot(g,y):
     a,u=A[y]; b=g.bounds; x0,x1=int((b[0]+180)/R),min(W,int((b[2]+180)/R)+1); y0,y1=int((90-b[3])/R),min(H,int((90-b[1])/R)+1)
     t=from_origin(-180+x0*R,90-y0*R,R,R); m=rasterize([(g,1)],out_shape=(y1-y0,x1-x0),transform=t,fill=0,dtype='uint8',all_touched=g.area<.5)>0
