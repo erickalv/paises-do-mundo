@@ -374,7 +374,7 @@ def regras(NE):
     (box(10.1,48.2,10.65,48.6),Comeca({'Cidade Livre Imperial de Ulm','Terras dos Habsburgo'}),[(1181,1300,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Burgau: margraves da casa de Berg até 1301. Wikipedia: Margraviate of Burgau
     (box(10.4,51.4,10.78,51.63),{'Condado de Schwarzburg','Marca de Brandemburgo (dinastia ascânia)','Marca de Brandemburgo (Wittelsbach)','Eleitorado de Brandemburgo'},[(1180,1593,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Hohnstein (Klettenberg, Lohra). Wikipedia: County of Hohenstein
     (provincias(('CHE','Glarus')),{'Antiga Confederação Suíça'},[(840,1351,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Glarus: aliado em 1352, livre dos Habsburgo desde Näfels (1388). Wikipedia: Canton of Glarus
-    (provincias(('CHE','Uri')),Comeca({'Terras dos Habsburgo'}),[(1231,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Uri: só do imperador desde 1231. Wikipedia: Canton of Uri
+    (provincias(('CHE','Uri')),{'Cidade Livre Imperial de Berna'},[(840,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),(provincias(('CHE','Uri')),Comeca({'Terras dos Habsburgo'}),[(840,1290,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),   # Uri: só do imperador desde 1231. Wikipedia: Canton of Uri
     # campo de Genebra: de Berna em 1536-1567; Versoix, com Gex, francesa desde 1601; o sul, da Saboia; suíço só em 1815. Wikipedia: Versoix, Pays de Gex
     (box(5.9,46.205,6.35,46.45),{'Antiga Confederação Suíça'},[(840,1535,'@5.92,45.57'),(1568,1600,'@5.92,45.57'),(1601,1814,'@6.05,46.33')]),
     (box(5.9,46.0,6.35,46.205),{'Antiga Confederação Suíça'},[(840,1535,'@5.92,45.57'),(1568,1814,'@6.1,46.1')]),
@@ -434,6 +434,7 @@ UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e 
     OSS:('Povos independentes','vales de clãs livres, em parte tributários da Cabárdia; união com a Rússia em 1774','blank','Ossetians','Cristianismo ortodoxo')}
 def remenda(B,E,_p,cria,NE,a,b):
     """muda B no lugar; devolve {governo: anos em que ganhou terra}"""
+    nascidos(B,E,a,1840)   # antes das regras: assim elas ainda acertam o vizinho que recebeu a terra
     def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),None) if e in E else None
     def parte(f,y0,y1):
         for m,n in ((f['y0'],y0-1),(y1+1,f['y1'])):
@@ -499,6 +500,10 @@ def remenda(B,E,_p,cria,NE,a,b):
             f['y0']=n0
     B[:]=[f for f in B if not f['g'].is_empty and f['y0']<=f['y1']]
     return anos
+def perto(g,c):   # só o pedaço da forma grande que está na janela do corte
+    a_,b_,c_,d_=g.bounds
+    if c[0]-.1<=a_ and c[1]-.1<=b_ and c_<=c[2]+.1 and d_<=c[3]+.1: return g
+    k=shapely.clip_by_rect(g,c[0]-.1,c[1]-.1,c[2]+.1,c[3]+.1); return k if k.is_valid else k.buffer(0)
 def nascidos(B,E,a,b):
     """terra que linhas de mapas mais novos deixavam com um governo antes de ele existir (nasce.txt): passa ao vizinho com que divide mais fronteira. Anos a-b; muda B no lugar"""
     import collections,os,re
@@ -513,10 +518,6 @@ def nascidos(B,E,a,b):
         if id(g) not in val: val[id(g)]=(g,g if g.is_valid else g.buffer(0))
         return val[id(g)][1]
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
-    def perto(g,c):   # só o pedaço da forma grande que está na janela do corte
-        a_,b_,c_,d_=g.bounds
-        if c[0]-.1<=a_ and c[1]-.1<=b_ and c_<=c[2]+.1 and d_<=c[3]+.1: return g
-        k=shapely.clip_by_rect(g,c[0]-.1,c[1]-.1,c[2]+.1,c[3]+.1); return k if k.is_valid else k.buffer(0)
     novos={}; corte={}; conta=collections.Counter(); memo={}; tocado=collections.defaultdict(set); sem=collections.Counter()
     for y in range(a,min(b,max([u for _,u,_ in R],default=a)-1)+1):
         if y%50==0: print('nascidos',y,len(memo),flush=True)
@@ -564,7 +565,6 @@ def nascidos(B,E,a,b):
 def sobras(B,E,a,b):
     """restos finos de formas de fundo que as zonas cobrem quase por inteiro (um governo de outra época aparecia numa costura de
     alguns quilômetros, com nome e tudo): cada resto passa ao vizinho com que divide mais fronteira. Anos a-b; muda B no lugar"""
-    nascidos(B,E,a,1840)
     import collections
     def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),None) if e in E else None
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
@@ -579,7 +579,7 @@ def sobras(B,E,a,b):
         V=[f for f in B if f['y0']<=y<=f['y1'] and not f['g'].is_empty]; V.sort(key=lambda f:(f.get('z',1),-f['g'].area)); G=[lim(f) for f in V]; T=shapely.STRtree(G); L={}
         for i,f in enumerate(V):
             j=tuple(sorted(k for k in T.query(G[i],predicate='intersects').tolist() if k>i and V[k]['e']!=f['e'])); ch=(id(f['g']),tuple(id(V[k]['g']) for k in j))
-            if ch not in vis: vis[ch]=G[i].difference(unary_union([G[k] for k in j])) if j else G[i]
+            if ch not in vis: vis[ch]=G[i].difference(unary_union([perto(G[k],G[i].bounds) for k in j])) if j else G[i]
             L[i]=(ch,j)
         tot=collections.Counter()
         for i,f in enumerate(V): tot[nome(f['e'],y)]+=vis[L[i][0]].area

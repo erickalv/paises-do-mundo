@@ -166,3 +166,26 @@ Piemonte (Saboia-Acaia)|1293|Piemonte (condes de Saboia)|Senhorio|County of Savo
 Terras dos Habsburgo (Rodolfo I)|1239|Condado de Habsburgo|Condado|House of Habsburg
 São Tomás e São João (ilhas sem colônia)|1492|São Tomás e São João (taínos)|Povos indígenas|Taíno
 Burgraviato de Nuremberg (Hohenzollern)|1191|Burgraviato de Nuremberg (condes de Raabs)|Burgraviato do Sacro Império|Burgraviate of Nuremberg
+Cidade Livre Imperial de Berna|1217|Berna (duques de Zähringen)|Cidade do Sacro Império|Duchy of Zähringen
+Cidade Livre Imperial de Zurique|1217|Zurique (duques de Zähringen)|Cidade do Sacro Império|Duchy of Zähringen
+Cidade Livre Imperial de Nuremberg|1218|Nuremberg (cidade do rei)|Cidade do Sacro Império|Nuremberg
+Cidade Livre Imperial de Basileia|1384|Basileia (cidade do príncipe-bispo)|Cidade do Sacro Império|Prince-Bishopric of Basel
+Cidade Livre Imperial de Estrasburgo|1261|Estrasburgo (cidade do príncipe-bispo)|Cidade do Sacro Império|Prince-Bishopric of Strasbourg
+Cidade Livre Imperial de Constança|1191|Constança (cidade do príncipe-bispo)|Cidade do Sacro Império|Prince-Bishopric of Constance
+Cidade Livre Imperial de Mulhouse|1353|Mulhouse (cidade do Sacro Império)|Cidade do Sacro Império|Mulhouse
+Cidade Livre Imperial de Mühlhausen|1250|Mühlhausen (cidade do rei)|Cidade do Sacro Império|Mühlhausen
+Cidade Livre Imperial de Colônia|1287|Colônia (cidade do arcebispo)|Cidade do Sacro Império|Electorate of Cologne
+Cidade Livre Imperial de Aachen|1165|Aachen (cidade do rei)|Cidade do Sacro Império|Aachen
+Cidade Livre Imperial de Rottweil|1267|Rottweil (cidade do rei)|Cidade do Sacro Império|Rottweil
+Cidade Livre Imperial de Rothenburg|1273|Rothenburg (cidade do rei)|Cidade do Sacro Império|Rothenburg ob der Tauber
+Cidade Livre Imperial de Schaffhausen|1207|Schaffhausen (abadia de Todos os Santos)|Cidade do Sacro Império|Schaffhausen
+Cidade Livre Imperial de Ulm|1180|Ulm (cidade do rei)|Cidade do Sacro Império|Ulm
+Cidade Livre de Frankfurt|1371|Frankfurt (cidade do rei)|Cidade do Sacro Império|Frankfurt
+Cidade Livre de Donauwörth|1307|Donauwörth (cidade do Sacro Império)|Cidade do Sacro Império|Donauwörth
+Cidade Livre de Landau|1290|Landau (cidade do Sacro Império)|Cidade do Sacro Império|Landau
+Cidade Livre de Lübeck|1225|Lübeck (cidade do Sacro Império)|Cidade do Sacro Império|Lübeck
+Cidade Livre de Hamburgo|1188|Hamburgo (condes de Holstein)|Cidade do Sacro Império|Hamburg
+Principado de Montbéliard|1443|Condado de Montbéliard|Condado|County of Montbéliard
+Principados de Nassau|1651|Condados de Nassau|Condados|County of Nassau
+Abadia Principesca de Fulda|1220|Abadia de Fulda|Abadia do Sacro Império|Princely Abbey of Fulda
+Abadia Principesca de Kempten|1212|Abadia de Kempten|Abadia do Sacro Império|Princely Abbey of Kempten

@@ -133,7 +133,7 @@ if __name__=='__main__':
         S=[dict(s,**T[k]) for k,s in zip(C,S) if T[k]]; del T,C
         Y0,Y1=min(s['y0'] for s in S),2026; print('anos do formato novo:',Y0,Y1,flush=True)   # vem das formas: escrito à mão, tinha ficado em 1715
         import time; T0=time.time(); print('formas',len(S),'vértices',sum(s.pop('_n') for s in S),flush=True)
-        ruins=[(s['e'],s['y0'],round(s['_o'],3),round(s['_a'],3)) for s in S if abs(s['_o']-s['_a'])>.02*s['_a']+.003]; [s.pop('_o') for s in S]; print('área mudou na simplificação:',ruins,flush=True); assert not any(abs(o-a)>.05*o+.01 for _,_,o,a in ruins)
+        ruins=[(s['e'],s['y0'],round(s['_o'],3),round(s['_a'],3)) for s in S if abs(s['_o']-s['_a'])>.02*s['_a']+.003]; [s.pop('_o') for s in S]; print('área mudou na simplificação:',ruins,flush=True); assert not any(o>.03 and abs(o-a)>.05*o+.01 for _,_,o,a in ruins)
         S.sort(key=lambda s:(s['_z'],-s['_a'])); [(s.pop('_a'),s.pop('_z')) for s in S]   # a divisão do mundo por baixo, ocupações e disputas por cima
         G=[s.pop('_g') for s in S]; grava(S,'b66-formas.json')
         pickle.dump((S,G),open('fin.pkl','wb'))

@@ -33,5 +33,11 @@
 - **Ifríquia** de Yahya ibn Ghaniya de 1203 a 1205. **Gana** até 1202 e **Sosso** depois: as datas são aproximadas.
 - **Ifat** só tem esse nome desde 1275 (`funda.txt`); antes, harlas. **Grande Zimbábue** desde 1220, data aproximada.
 
+## Correções em anos já publicados
+- **Cidades do Império** só têm o nome de cidade livre desde que ficaram livres: Berna e Zurique em 1218 (antes, dos duques de Zähringen), Nuremberg em 1219, Lübeck em 1226, Mühlhausen em 1251, Estrasburgo em 1262, Rottweil em 1268, Rothenburg em 1274, Colônia em 1288, Landau em 1291, Donauwörth em 1308, Mulhouse em 1354, Frankfurt em 1372 e Basileia em 1385 (independente de fato do bispo). As datas são as dos artigos de cada cidade.
+- **Títulos:** Fulda principesca desde 1221 e Kempten desde 1213; Montbéliard como condado até 1443; Nassau como condados até 1651.
+- **Karelia de Priozersk** é de Novgorod, **Łowicz e Sochaczew** da Masóvia, **Guben e Cottbus** da Boêmia no século 14, **Bergstrasse** de Mogúncia, a **Maremma** de Pisa até 1406, o **alto Oglio** de Bréscia, **Gjakova** da Sérvia e dos Branković. Eram os erros conhecidos do bloco 1250–1274.
+- **Uri** não é dos Habsburgo nem de Berna: entra na Suíça em 1291; antes aparece entre os Estados menores do Império.
+
 ## Provas
 @PROVA@

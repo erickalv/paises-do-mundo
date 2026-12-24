@@ -18,7 +18,7 @@ def pt(f,txt):
     return [(*map(float,q.split()),f) for q in txt.split(';')]
 bola=lambda x,y,r:Point(x,y).buffer(r); REI='Sacro Império Romano'
 def km(n,g): print(n,'km²',round(km2(g))); return g
-d62(T,' '.join(a for a in divide(1100) if a!='Z'))
+d68(T,' '.join(a for a in divide(1100) if a!='Z'))
 RFE='Reino da França'; ESPA='Espanha'; RDN='República das Duas Nações'; DSA='Ducado de Saboia'; VEN='República de Veneza'; CZA='Czarado da Rússia'; NLS='República das Sete Províncias Unidas'; PIN='Povos indígenas do interior da América do Norte'; SUE='Suécia'; DNO='Dinamarca-Noruega'
 MOG='Império Mogol'; RAJ0='Reinos rajputes (vassalos do Império Mogol)'; RAJ='Reinos rajputes (tributários dos maratas)'; BG0='Nababado de Bengala'; PER='Pérsia'; PBE='Países Baixos Espanhóis'; SAX='Eleitorado da Saxônia'; PBH='Países Baixos dos Habsburgo'; SOVI='Antiga Confederação Suíça'; SOF='Saboia (ocupação francesa)'; EPA='Estados Papais'
 GDL,POL_='Grão-Ducado da Lituânia','Reino da Polônia'; RJP='Reinos rajputes (Mewar, Marwar, Amber e outros)'; MOI='Império Suri'

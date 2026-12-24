@@ -1,0 +1,306 @@
+nascidos 1200 0
+nascidos 1250 425
+nascidos 1300 695
+nascidos 1350 939
+nascidos 1400 1138
+nascidos 1450 1211
+nascidos 1500 1276
+nascidos 1550 1318
+nascidos 1600 1377
+nascidos 1650 1443
+nascidos 1700 1472
+nascidos 1750 1472
+nascidos 1800 1489
+antes de nascer: Condado de Flandres (Balduíno IX) 6 · Condado de Flandres (Joana) 19 · Condado de Saboia 182 · Eleitorado de Brandemburgo 72 · Estados Papais 45 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Império Bizantino 4 · Império Otomano 119 · Império Yuan 1 · Landgraviato de Hesse 345 · Marca de Brandemburgo (dinastia ascânia) 50 · Reino da Polônia 169 · Reino da Suécia 25 · República de Florença 25 · República de Veneza 393 · Senhorio de Milão (Della Torre) 27 · Senhorio de Milão (Visconti) 36 · Terras dos Habsburgo (Alberto I) 226 · Vice-Reino do Peru (Espanha) 270 | ganharam: Condado de Saboia 163 · Landgraviato de Hesse 156 · República de Veneza 153 · Terras dos Habsburgo (Alberto I) 128 · Vice-Reino do Peru (Espanha) 103 · Principado da Valáquia 83 · Reino da Polônia 83 · Principado de Calenberg-Göttingen 77 · Cidade Livre Imperial de Berna 70 · Estados Papais 62 · Principado de Lüneburg (Otão II) 58 · Reino da Sérvia 56 · Estados Unidos 52 · Senhorio de Ravena (Da Polenta) 49 · Marca de Meissen (Henrique, o Ilustre) 44 · Margraviato de Meissen (Wettin) 42 · Estados menores do Sacro Império (condad 40 · Condado de Schwarzburg 40 · Charruas, chanás e guaranis 36 · Senhorio de Milão (Visconti) 35 · Comunas da Romanha 29 · Ducado de Naxos 28 · Ducado de Brabante (Henrique I) 21 · Principado-Bispado de Liège 21 · Turíngia e Meissen (Henrique, o Ilustre) 21 · Senhorio de Milão (Della Torre) 21 · Marquesado de Ferrara 20 · Três Ligas (Grisões) 20 · Principado de Lüneburg (Guilherme II) 19 · Império Otomano 19 · República de Novgorod 15 · Turíngia e Meissen (Wettin, terras indiv 14 · República de Pisa 12 · Senhorio de Cesena (Malatesta) 10 · Eleitorado da Saxônia 10 · Império Bizantino 4 · Principado da Moldávia 2 · Estados Unidos (Guerra de 1812) 2 · Dinastia Song (sul) 1 | sem vizinho: {}
+remenda 1200 1200 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1201 1201 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1202 1202 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1203 1203 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1204 1204 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1205 1205 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1206 1206 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1207 1207 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1208 1208 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1209 1210 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1211 1211 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1212 1212 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1213 1213 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1214 1215 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1216 1216 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1217 1219 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1220 1220 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1221 1222 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1223 1223 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1224 1224 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1225 1225 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1226 1226 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1227 1227 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1228 1228 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1229 1229 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1230 1230 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1231 1231 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1232 1232 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1233 1233 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1234 1234 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1235 1235 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1236 1236 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1237 1237 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1238 1238 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1239 1239 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1240 1240 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1241 1241 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1242 1242 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1243 1243 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1244 1244 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1245 1245 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1246 1246 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1247 1247 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1248 1248 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1249 1249 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1250 1250 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1251 1252 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1253 1253 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1254 1254 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1255 1255 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1256 1256 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1257 1257 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1258 1258 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1259 1259 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1260 1261 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1262 1262 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1263 1264 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1265 1265 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1266 1267 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1268 1268 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1269 1269 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1270 1270 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1271 1271 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1272 1272 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1273 1273 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1274 1274 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1275 1275 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1276 1276 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1277 1277 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1278 1278 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1279 1279 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1280 1280 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1281 1281 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1282 1282 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1283 1283 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1284 1284 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1285 1285 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1286 1286 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1287 1287 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1288 1288 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1289 1289 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1290 1290 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1291 1291 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1292 1292 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1293 1293 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1294 1294 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1295 1295 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1296 1297 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1298 1298 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1299 1299 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1300 1300 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1301 1301 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1302 1303 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1304 1304 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1305 1305 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1306 1306 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1307 1307 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1308 1308 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1309 1309 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1310 1310 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1311 1311 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1312 1312 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1313 1313 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1314 1314 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1315 1315 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1316 1318 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1319 1319 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1320 1320 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1321 1321 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1322 1322 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1323 1323 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1324 1324 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1325 1325 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1326 1326 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1327 1327 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1328 1328 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1329 1329 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1330 1330 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1331 1331 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1332 1333 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1334 1334 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1335 1335 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1336 1336 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1337 1338 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1339 1339 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1340 1340 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1341 1341 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1342 1342 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1343 1343 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1344 1345 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1346 1346 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1347 1347 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1348 1348 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1349 1349 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1350 1350 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1351 1351 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1352 1352 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1353 1353 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1354 1354 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1355 1355 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1356 1357 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1358 1358 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1359 1359 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1360 1360 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1361 1361 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1362 1362 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1363 1363 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1364 1364 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1365 1365 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1366 1366 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1367 1367 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1368 1368 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1369 1369 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1370 1370 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1371 1371 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1372 1372 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1373 1373 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1374 1374 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1375 1377 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1378 1378 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1379 1379 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1380 1380 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1381 1381 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.71
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.75
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.73
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.77
+remenda 1259 1259 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1260 1261 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1262 1262 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1263 1264 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1265 1265 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1266 1267 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1268 1268 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1269 1269 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1270 1270 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1271 1271 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1272 1272 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1273 1273 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1274 1274 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1275 1275 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1276 1276 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1277 1277 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1278 1278 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1279 1279 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1280 1280 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1281 1281 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1282 1282 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1283 1283 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1284 1284 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1285 1285 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1286 1286 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1287 1287 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1288 1288 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1289 1289 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1290 1290 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1291 1291 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1292 1292 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1293 1293 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1294 1294 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1295 1295 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1296 1297 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1298 1298 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1299 1299 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1300 1300 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1301 1301 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1302 1303 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1304 1305 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1306 1306 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1307 1307 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1308 1309 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1310 1310 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1311 1311 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1312 1312 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
+remenda 1200 1200 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1201 1201 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1202 1202 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1203 1203 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1204 1204 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1205 1205 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1206 1206 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1207 1207 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1208 1208 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1209 1210 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1211 1211 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1212 1212 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1213 1213 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1214 1215 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1216 1216 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1217 1219 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1220 1220 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1221 1222 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1223 1223 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1224 1224 Condado de Schwarzburg/Eleitorado de Bra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.0
+remenda 1200 1200 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1201 1201 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1202 1202 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1203 1203 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1204 1204 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1205 1205 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1206 1206 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1207 1207 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1208 1208 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1209 1210 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1211 1211 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1212 1212 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1213 1213 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1214 1215 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1216 1216 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1217 1219 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1220 1220 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1221 1222 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1223 1223 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1224 1224 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1225 1225 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1226 1226 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1227 1227 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1228 1228 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1229 1229 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1230 1230 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1231 1231 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1232 1232 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1233 1233 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1234 1234 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1235 1235 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1236 1236 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1237 1237 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1238 1238 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1239 1239 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1240 1240 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1241 1241 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1242 1242 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1243 1243 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1244 1244 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1245 1245 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1246 1246 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1247 1247 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1248 1248 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1249 1249 Cidade Livre Imperial de Berna -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+sobras de fundo: 
+73802 formas 4183 entidades
