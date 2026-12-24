@@ -79,7 +79,7 @@ Sivas 37.02 39.75|1085 Turcomanos;1086 Emirado Dan
 Malatya 38.31 38.35|1086 Terras de Fil;1087 Melitene
 Tarso 34.9 36.92|1083 Terras de Fil;1084 Sultanato de Rum;1097 Principado de Ant
 Urfa 38.79 37.16|1076 Império Biz;1077 Terras de Fil;1087 Império Selj;1094 Edessa;1098 Condado de Ede
-Antioquia 36.16 36.2|1077 Império Biz;1078 Terras de Fil;1084 Sultanato de Rum;1087 Antioquia;1098 Principado de Ant
+Antioquia 36.16 36.2|1077 Império Biz;1078 Terras de Fil;1084 Sultanato de Rum;1087 Império Selj;1098 Principado de Ant
 Diyarbakir 40.23 37.91|1084 Emirado Mar;1085 Império Selj;1098 Amid
 Trebizonda 39.72 41.0|1075 Império Biz;1099 Império Biz
 Kars 43.1 40.6|1079 Reino da Geó;1080 Saltú

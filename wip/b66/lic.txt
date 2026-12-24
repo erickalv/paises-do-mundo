@@ -1,0 +1,3 @@
+103 na divisão; 103 com as chamadas pelo nome; nomes sem relação: set()
+35 Estados alemães e italianos chamados pelo número
+138 lidas; Counter({'CC0-1.0': 1, 'CC0': 1})

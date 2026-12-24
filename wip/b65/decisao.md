@@ -20,7 +20,7 @@
 - **Galícia** húngara em 31/dez/1188; Romano une Galícia e Volínia em 1199.
 - **Dalmácia, Croácia ao sul do Krka e Sírmia** bizantinas até 1180. Belgrado húngara de 1182 a 1184. **Sérvia** em Kosovo e no Morava desde 1183, na Dóclea desde 1186 (o ano exato é incerto), em Niš até 1189.
 - **Bulgária** desde o fim de 1185. Varna segue bizantina até 1201 e Sofia até 1194. **Prosek** de Dobromir Crisos desde 1197, corrigido também em 1200 e 1201.
-- **Rostov** só tem príncipe próprio desde 1207; antes, terra de Vladimir. **Suzdal** (a cidade) dos príncipes de Suzdal e Nizhny Novgorod de 1255 a 1391.
+- **Rostov** só tem príncipe próprio desde 1207; antes, terra de Vladimir. **Torzhok e Bezhetsk** são de Novgorod. **Suzdal** (a cidade) dos príncipes de Suzdal e Nizhny Novgorod de 1255 a 1391.
 - **Durrës e Corfu** normandas em 31/dez/1185. **Cefalônia** de Margaritone de 1185 a 1193.
 
 ## Ásia
@@ -37,7 +37,7 @@
 - **Bundelkhand:** reino dos chandelas (Paramardi), não os bundelas, que são de séculos depois.
 - **Jafa** é do Reino de Jerusalém até julho de 1187 e **Latakia** de Saladino desde julho de 1188.
 
-- **Império Mongol:** só existe desde 1206. Saíram os restos dele em Guangxi e no sul de Sichuan (dos Song até 1275), em Xining (da Xia Ocidental até 1226), no alto Don e no Volga (até 1236) e no baixo Ob (até 1219), também nos anos já publicados.
+- **Império Mongol:** só existe desde 1206. Saíram os restos dele em Guangxi e no sul de Sichuan (dos Song até 1275), em Xining (da Xia Ocidental até 1226), no noroeste de Yunnan (de Dali até 1252), em Kham e Amdo (até 1239), no alto Don e no Volga (até 1236) e no baixo Ob (até 1219), também nos anos já publicados.
 
 ## África
 - **Trípoli e Gabès** de Qaraqush, com datas aproximadas; **Banu Ghaniya** em Bugia em 31/dez/1184 e no sul da Tunísia até 1187 e de novo desde 1195.

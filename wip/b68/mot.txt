@@ -5,9 +5,9 @@ Abadia de São Brás <- fora: 12 anos 1100-1111 max 417
 Abissínia <- fora: 25 anos 1100-1124 max 1107
 Acolhuacan (Texcoco) <- fora: 25 anos 1100-1124 max 4315
 Ainus <- fora: 25 anos 1100-1124 max 4528
-Alepo (Ridwan) <- fora: 13 anos 1100-1112 max 29115
-Alepo (artúquidas) <- fora: 7 anos 1118-1124 max 20730
-Alepo (filhos de Ridwan) <- fora: 5 anos 1113-1117 max 20730
+Alepo (Ridwan) <- fora: 13 anos 1100-1112 max 31055
+Alepo (artúquidas) <- fora: 7 anos 1118-1124 max 22771
+Alepo (filhos de Ridwan) <- fora: 5 anos 1113-1117 max 22771
 Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 1100-1124 max 5497
 Andorra <- Condado de Barcelona: 25 anos 1100-1124 max 365
 Antiga Confederação Suíça <- fora: 25 anos 1100-1124 max 8541
@@ -247,8 +247,8 @@ Dinastia Liao (quitanos) <- Reino de Goryeo: 15 anos 1100-1114 max 33839
 Dinastia Liao (quitanos) <- Tribos jurchéns: 15 anos 1100-1114 max 31868
 Dinastia Liao (quitanos) <- Xia Ocidental (tangutes): 22 anos 1100-1121 max 26566
 Dinastia Liao (quitanos) <- fora: 22 anos 1100-1121 max 787795
-Dinastia Song (norte) <- Xia Ocidental (tangutes): 25 anos 1100-1124 max 117566
-Dinastia Song (norte) <- fora: 25 anos 1100-1124 max 2682518
+Dinastia Song (norte) <- Xia Ocidental (tangutes): 25 anos 1100-1124 max 134957
+Dinastia Song (norte) <- fora: 25 anos 1100-1124 max 2704879
 Distrito comum russo-norueguês (Pasvik e Petchenga) <- Reino da Noruega: 25 anos 1100-1124 max 2593
 Distrito comum russo-norueguês (Pasvik e Petchenga) <- fora: 25 anos 1100-1124 max 5799
 Ducado da Apúlia (Guilherme II) <- fora: 14 anos 1111-1124 max 36206
@@ -291,11 +291,11 @@ Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 1100-1124 max 16855
 Emirado de Damasco (Duqaq) <- Califado Fatímida: 4 anos 1100-1103 max 214
 Emirado de Damasco (Duqaq) <- Reino de Jerusalém: 4 anos 1100-1103 max 11715
 Emirado de Damasco (Duqaq) <- Tribos árabes: 4 anos 1100-1103 max 423
-Emirado de Damasco (Duqaq) <- fora: 4 anos 1100-1103 max 169533
+Emirado de Damasco (Duqaq) <- fora: 4 anos 1100-1103 max 167593
 Emirado de Damasco (búridas) <- Califado Fatímida: 21 anos 1104-1124 max 214
 Emirado de Damasco (búridas) <- Reino de Jerusalém: 21 anos 1104-1124 max 99005
 Emirado de Damasco (búridas) <- Tribos árabes: 21 anos 1104-1124 max 423
-Emirado de Damasco (búridas) <- fora: 21 anos 1104-1124 max 173996
+Emirado de Damasco (búridas) <- fora: 21 anos 1104-1124 max 171955
 Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 1100-1124 max 238041
 Estado da Ordem Teutônica <- fora: 25 anos 1100-1124 max 33994
 Estados Karenni <- fora: 25 anos 1100-1124 max 11349
@@ -323,8 +323,8 @@ Grande Polônia e Mazóvia (Zbigniew) <- fora: 5 anos 1102-1106 max 101857
 Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega) <- fora: 25 anos 1100-1124 max 2102105
 Groninga e Ommelanden <- fora: 25 anos 1100-1124 max 2449
 Grão-Ducado da Lituânia <- fora: 25 anos 1100-1124 max 415457
-Grão-Principado de Moscou <- Bulgária do Volga: 25 anos 1100-1124 max 20494
-Grão-Principado de Moscou <- fora: 25 anos 1100-1124 max 596306
+Grão-Principado de Moscou <- Bulgária do Volga: 25 anos 1100-1124 max 4180
+Grão-Principado de Moscou <- fora: 25 anos 1100-1124 max 187515
 Grão-Principado de Riazã <- Bulgária do Volga: 25 anos 1100-1124 max 6761
 Grão-Principado de Riazã <- fora: 25 anos 1100-1124 max 80647
 Guiena (Inglaterra) <- Reino da França: 25 anos 1100-1124 max 2603
@@ -354,8 +354,8 @@ Império Mogol <- fora: 25 anos 1100-1124 max 109418
 Império Mongol <- Bulgária do Volga: 25 anos 1100-1124 max 25884
 Império Mongol <- Dinastia Liao (quitanos): 22 anos 1100-1121 max 348117
 Império Mongol <- Tribos jurchéns: 15 anos 1100-1114 max 168
-Império Mongol <- Xia Ocidental (tangutes): 25 anos 1100-1124 max 235766
-Império Mongol <- fora: 25 anos 1100-1124 max 1443527
+Império Mongol <- Xia Ocidental (tangutes): 25 anos 1100-1124 max 218376
+Império Mongol <- fora: 25 anos 1100-1124 max 1421166
 Império Otomano <- Império Bizantino: 25 anos 1100-1124 max 79530
 Império Otomano <- Principado de Antioquia: 25 anos 1100-1124 max 99
 Império Otomano <- Pérsia: 19 anos 1100-1118 max 571
@@ -564,18 +564,15 @@ Principado de Neuchâtel <- fora: 25 anos 1100-1124 max 760
 Principado de Orange <- Reino da França: 25 anos 1100-1124 max 266
 Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1100-1124 max 1100
 Principado de Reuss-Greiz (linha mais velha) <- fora: 25 anos 1100-1124 max 157
-Principado de Rostov <- fora: 25 anos 1100-1124 max 1746
 Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1100-1124 max 164
 Principado de Salm-Salm <- fora: 25 anos 1100-1124 max 82
 Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1100-1124 max 1170
 Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1100-1124 max 1013
 Principado de Sedan <- Reino da França: 25 anos 1100-1124 max 321
 Principado de Smolensk <- fora: 25 anos 1100-1124 max 12666
-Principado de Suzdal <- fora: 25 anos 1100-1124 max 12255
 Principado de Taranto (Boemundo I) <- fora: 11 anos 1100-1110 max 7636
 Principado de Taranto (Boemundo II) <- fora: 14 anos 1111-1124 max 7636
 Principado de Waldeck <- fora: 25 anos 1100-1124 max 1162
-Principado de Yaroslavl <- fora: 25 anos 1100-1124 max 16304
 Principado-Arcebispado de Salzburgo <- fora: 25 anos 1100-1124 max 10577
 Principado-Bispado da Basileia <- fora: 25 anos 1100-1124 max 1512
 Principado-Bispado de Augsburgo <- fora: 25 anos 1100-1124 max 3235
@@ -712,7 +709,8 @@ República de Veneza <- Príncipe-Bispado de Trento: 25 anos 1100-1124 max 259
 República de Veneza <- Reino da Hungria: 3 anos 1102-1104 max 538
 República de Veneza <- fora: 25 anos 1100-1124 max 6339
 República do Valais <- fora: 25 anos 1100-1124 max 5146
-Rus de Kiev (Vladimir Monômaco) <- fora: 12 anos 1113-1124 max 2004560
+Rus de Kiev (Vladimir Monômaco) <- Bulgária do Volga: 12 anos 1113-1124 max 16314
+Rus de Kiev (Vladimir Monômaco) <- fora: 12 anos 1113-1124 max 2443654
 Rügen (ranis) <- Ducado da Pomerânia: 4 anos 1121-1124 max 1087
 Rügen (ranis) <- fora: 25 anos 1100-1124 max 3255
 Saaremaa (estonianos) <- fora: 25 anos 1100-1124 max 3106
@@ -759,7 +757,8 @@ Tasquente (xaibânidas) <- fora: 25 anos 1100-1124 max 13608
 Tbilisi (conselho da cidade) <- Reino da Geórgia: 22 anos 1100-1121 max 925
 Terra de Vyatka <- Bulgária do Volga: 25 anos 1100-1124 max 4443
 Terra de Vyatka <- fora: 25 anos 1100-1124 max 59684
-Terras de Vladimir Monômaco (Pereiaslavl, Smolensk, Rostov e Novgorod) <- fora: 13 anos 1100-1112 max 1737602
+Terras de Vladimir Monômaco (Pereiaslavl, Smolensk, Rostov e Novgorod) <- Bulgária do Volga: 13 anos 1100-1112 max 16314
+Terras de Vladimir Monômaco (Pereiaslavl, Smolensk, Rostov e Novgorod) <- fora: 13 anos 1100-1112 max 2176698
 Terras dos Habsburgo (Alberto I) <- Condado de Gorízia: 8 anos 1117-1124 max 173
 Terras dos Habsburgo (Alberto I) <- Condado de Württemberg: 25 anos 1100-1124 max 2403
 Terras dos Habsburgo (Alberto I) <- Margraviato de Baden: 13 anos 1112-1124 max 1908
@@ -789,6 +788,7 @@ Tribos turcomanas <- Pérsia: 19 anos 1100-1118 max 98
 Tribos turcomanas <- fora: 25 anos 1100-1124 max 448146
 Tribos árabes <- fora: 25 anos 1100-1124 max 837215
 Trípoli (Banu Ammar) <- fora: 9 anos 1100-1108 max 6332
+Tsongkha (Gusiluo, tibetanos) <- fora: 4 anos 1100-1103 max 22160
 Tuaregues <- fora: 25 anos 1100-1124 max 1914576
 Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 25 anos 1100-1124 max 164498
 Turíngia (condes ludovíngios) <- fora: 25 anos 1100-1124 max 19839

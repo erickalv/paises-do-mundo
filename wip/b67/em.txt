@@ -1,0 +1,1243 @@
+reparte 1
+engole (63.38, 45.98) [('c-grao-principado-de-moscou', 'c-cumania-confederacao-cumana')]
+engole (-55.19, -31.16) [('c-povos-indigenas', 'c-charruas-chanas-e-guaranis')]
+engole (-87.8, 41.71) []
+engole (68.72, 39.99) []
+engole (69.29, 40.46) []
+engole (105.56, 14.71) []
+engole (105.54, 15.36) []
+engole (98.09, 33.72) [('c-imperio-mongol', 'c-kham-rei-de-beri-e-outros')]
+engole (19.23, 42.85) [('c-principe-bispado-de-montenegro', 'c-reino-da-servia')]
+LÍDER SEM TERRITÓRIO Reino da Inglaterra
+LÍDER SEM TERRITÓRIO Califado Abássida
+LÍDER SEM TERRITÓRIO Império Khmer
+RELIGIÃO SEM TERRITÓRIO Império Angevino (Henrique II)
+RELIGIÃO SEM TERRITÓRIO Ducado da Bretanha (sob Henrique II da Inglaterra)
+RELIGIÃO SEM TERRITÓRIO Condado da Provença (Raimundo Berengário III)
+RELIGIÃO SEM TERRITÓRIO Condado de Flandres (Filipe da Alsácia)
+RELIGIÃO SEM TERRITÓRIO Franco-Condado (Frederico Barbarossa)
+RELIGIÃO SEM TERRITÓRIO Ducado da Baviera (Henrique, o Leão)
+RELIGIÃO SEM TERRITÓRIO Ducado da Áustria (Henrique II)
+RELIGIÃO SEM TERRITÓRIO Marca da Estíria (Otacar IV)
+RELIGIÃO SEM TERRITÓRIO Marca de Meissen (Otão, o Rico)
+RELIGIÃO SEM TERRITÓRIO Reino de Leão
+RELIGIÃO SEM TERRITÓRIO Reino de Castela
+RELIGIÃO SEM TERRITÓRIO Powys (Owain Cyfeiliog)
+RELIGIÃO SEM TERRITÓRIO Powys do norte (Gruffydd Maelor)
+RELIGIÃO SEM TERRITÓRIO Deheubarth (Rhys ap Gruffydd)
+RELIGIÃO SEM TERRITÓRIO Cracóvia e Grande Polônia (Mieszko, o Velho)
+RELIGIÃO SEM TERRITÓRIO Sandomierz (Casimiro, o Justo)
+RELIGIÃO SEM TERRITÓRIO Mazóvia e Cujávia (Leszek, filho de Boleslau IV)
+RELIGIÃO SEM TERRITÓRIO Normandia, Anjou e Aquitânia (Henrique Plantageneta)
+RELIGIÃO SEM TERRITÓRIO Ducado da Bretanha (Conan IV)
+RELIGIÃO SEM TERRITÓRIO Condado da Provença (Dulce II)
+RELIGIÃO SEM TERRITÓRIO Condado da Provença (Afonso II de Aragão)
+RELIGIÃO SEM TERRITÓRIO Reino da Boêmia (Vladislau II)
+RELIGIÃO SEM TERRITÓRIO Marca de Brandemburgo (Alberto, o Urso)
+RELIGIÃO SEM TERRITÓRIO Marca de Brandemburgo (Otão I)
+RELIGIÃO SEM TERRITÓRIO Mecklemburgo (Pribislau, vassalo da Saxônia)
+RELIGIÃO SEM TERRITÓRIO Pomerélia (Sobieslau I)
+RELIGIÃO SEM TERRITÓRIO Reino da Sicília (Guilherme I)
+RELIGIÃO SEM TERRITÓRIO Leinster (Diarmait e os normandos)
+RELIGIÃO SEM TERRITÓRIO Gwynedd (filhos de Owain Gwynedd)
+RELIGIÃO SEM TERRITÓRIO Gwynedd (Dafydd ab Owain)
+RELIGIÃO SEM TERRITÓRIO Galícia (Yaroslav Osmomysl)
+RELIGIÃO SEM TERRITÓRIO Volínia (Romano, o Grande)
+RELIGIÃO SEM TERRITÓRIO Principado da Dóclea (Miguel III)
+RELIGIÃO SEM TERRITÓRIO Principado de Turov e Pinsk
+RELIGIÃO SEM TERRITÓRIO Trípoli e Gabès (Qaraqush)
+RELIGIÃO SEM TERRITÓRIO Sinjar (zênguidas)
+RELIGIÃO SEM TERRITÓRIO Alepo (zênguidas)
+RELIGIÃO SEM TERRITÓRIO Sultanato Aiúbida (Saladino)
+RELIGIÃO SEM TERRITÓRIO Iêmen aiúbida (Turan-Shah)
+RELIGIÃO SEM TERRITÓRIO Sultanato Seljúcida do Iraque (sob os eldiguzidas)
+RELIGIÃO SEM TERRITÓRIO Império Corásmio (Tekish)
+RELIGIÃO SEM TERRITÓRIO Oguzes do Khorasan
+RELIGIÃO SEM TERRITÓRIO Egito (Saladino, em nome de Nur al-Din)
+RELIGIÃO SEM TERRITÓRIO Khorasan (Mahmud Khan)
+RELIGIÃO SEM TERRITÓRIO Gorgan (Ai Taq, emir turco)
+RELIGIÃO SEM TERRITÓRIO Emirado de Nishapur (Ai-Aba)
+RELIGIÃO SEM TERRITÓRIO Herat (emires turcos)
+RELIGIÃO SEM TERRITÓRIO Corásmia (Il-Arslan)
+RELIGIÃO SEM TERRITÓRIO Reino Ghúrida (Sayf al-Din)
+RELIGIÃO SEM TERRITÓRIO Império Ghúrida (Ghiyath al-Din)
+RELIGIÃO SEM TERRITÓRIO Kalachuris de Kalyani
+RELIGIÃO SEM TERRITÓRIO Reino Pala (Bihar)
+RELIGIÃO SEM TERRITÓRIO Reino de Polonnaruwa (Parakramabahu I)
+sem forma de Estado []
+fichas do bloco seguinte: ['Abadia Principesca de Kempten', 'Abadia Principesca de Stavelot-Malmedy', 'Abadia de São Brás', 'Acolhuacan (Texcoco)', 'Afares (Aussa e outros sultanatos)', 'Aldeias de Nias', 'Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império)', 'Arcebispado de Lyon', 'Arcebispado de Magdeburgo', 'Arcebispado de Riga', 'Arguim (Portugal)', 'Artúquidas de Mardin', 'Assentamento Oriental da Groenlândia (Noruega)', 'Atabegado de Samtskhe (Jaqeli)', 'Badakhshan (xás locais)', 'Bahrein (Sultanato Jabrida)', 'Baixo Syr Darya (cazaques e caracalpaques)', 'Baltistão (maqpons de Skardu)', 'Baronia de Vaud (Catarina de Saboia)', 'Bejas (hadendoas, beni-amer e outros)', 'Betsimisarakas, betsileos, sacalavas e outros (independentes)', 'Bispado de Belluno', 'Bispado de Dorpat', 'Bispado de Ösel-Wiek', 'Bispados de Metz, Toul e Verdun (Sacro Império)', 'Brest (Inglaterra)', 'Cabília (independente)', 'Cafiristão', 'Cahokia (cultura mississippiana)', 'Canatos uzbeques e Badakhshan', 'Canárias (guanches e outros povos indígenas)', 'Caríntia e Carníola (Spanheim)', 'Champa', 'Chancas', 'Charruas, chanás e guaranis', 'Chechênia e Daguestão (povos e canatos independentes)', 'Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras)', 'Chefaturas xonas', 'Chefias bacongas (Mpemba, Nsundi e Mbata)', 'Chefias de Chota Nagpur (nagvanshis, cheros e outros)', 'Chefias de Mindanao', 'Chefias do oeste do Punjab (siais, tiwanas e outros)', 'Chefias malaias da península', 'Chernigov e Novgorod-Severski', 'Chetumal (província maia)', 'Cidade Livre Imperial de Aachen', 'Cidade Livre Imperial de Basileia', 'Cidade Livre Imperial de Berna', 'Cidade Livre Imperial de Colônia', 'Cidade Livre Imperial de Constança', 'Cidade Livre Imperial de Estrasburgo', 'Cidade Livre Imperial de Mühlhausen', 'Cidade Livre Imperial de Nuremberg', 'Cidade Livre Imperial de Rothenburg', 'Cidade Livre Imperial de Rottweil', 'Cidade Livre Imperial de Schaffhausen', 'Cidade Livre Imperial de Ulm', 'Cidade Livre Imperial de Zurique', 'Cidade Livre de Donauwörth', 'Cidade Livre de Frankfurt', 'Cidade Livre de Landau', 'Cidade de Brunsvique', 'Cidade de Erfurt', 'Cidades-Estado do delta do Níger (Bonny, Brass, Calabar e outras)', 'Colhuacan', 'Comancheria (comanches e kiowas)', 'Comuna de Alessandria', 'Comuna de Arezzo', 'Comuna de Asti', 'Comuna de Bolonha', 'Comuna de Bréscia', 'Comuna de Bérgamo', 'Comuna de Cremona', 'Comuna de Lodi', 'Comuna de Lucca', 'Comuna de Massa Marittima', 'Comuna de Mântua', 'Comuna de Módena', 'Comuna de Novara', 'Comuna de Parma', 'Comuna de Perugia', 'Comuna de Piacenza', 'Comuna de Pistoia', 'Comuna de Pádua', 'Comuna de Reggio', 'Comuna de San Miniato', 'Comuna de Tortona', 'Comuna de Treviso', 'Comuna de Trieste', 'Comuna de Vercelli', 'Comuna de Verona', 'Comuna de Vicenza', 'Comuna de Volterra', 'Comunas da Romanha', 'Comunidade Livre da Islândia', 'Condado da Holanda', 'Condado de Armagnac', 'Condado de Arnsberg', 'Condado de Bentheim (penhorado a Hanôver)', 'Condado de Berg', 'Condado de Cilli', 'Condado de Erbach', 'Condado de Freiburg', 'Condado de Genebra', 'Condado de Gueldres', 'Condado de Hainaut (Avesnes)', 'Condado de Hanau', 'Condado de Hohenzollern', 'Condado de Jülich', 'Condado de Katzenelnbogen', 'Condado de Löwenstein-Wertheim', 'Condado de Moers (Casa de Orange)', 'Condado de Namur', 'Condado de Novellara e Bagnolo', 'Condado de Tecklenburg', 'Condado de Trípoli', 'Condados de Isenburg', 'Condados de Sayn-Wittgenstein', 'Condados de Solms', 'Confederação Aq Qoyunlu', 'Confederação Fante', 'Confederação Haudenosaunee (iroqueses)', 'Confederação Wendat (hurões)', 'Curaçao, Aruba e Bonaire (Espanha)', 'Córsega (senhores da ilha)', 'Delfinado (João I e Humberto I)', 'Despotado da Dobruja', 'Distrito comum russo-norueguês (Pasvik e Petchenga)', 'Ducado da Masóvia', 'Ducado de Bar', 'Ducado de Brabante (Henrique I)', 'Ducado de Cleves e condado de Mark', 'Ducado de Filipópolis (Império Latino)', 'Ducado de Guastalla', 'Ducado de Massa e Carrara', 'Ducado de Mirandola', 'Ducado de Oświęcim', 'Ducado de Saxe-Lauenburgo', 'Ducado de Urbino', 'Dzuluinicob (província maia)', 'Eleitorado da Saxônia (ascânios)', 'Eleitorado de Colônia', 'Eleitorado de Mogúncia', 'Eleitorado de Tréveris', 'Emirado de Adrar', 'Emirados mouros (Trarza, Brakna e Tagant)', 'Estado da Ordem Teutônica', 'Estado nizari (Alamut)', 'Estados akyem', 'Estados malaios e dayaks do oeste de Bornéu (Landak, Sukadana, Sintang e outros)', 'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)', 'Estados rajaputes das colinas do Punjab', 'Estônia (Dinamarca)', 'Famagusta (Gênova)', 'Fars (Salgúridas)', 'Fezzan (Awlad Muhammad)', 'Frísia (governo do duque da Saxônia)', 'Gazária (colônias genovesas)', 'Granada (caribes)', 'Grande Chichimeca (zacatecos, guachichiles, pames e outros)', 'Grande Perm', 'Groninga e Ommelanden', 'Grão-Ducado da Lituânia', 'Grão-Principado de Moscou', 'Grão-Principado de Riazã', 'Guam (chamorros)', 'Hada (jurchéns)', 'Hariphunchai', 'Hereros', 'Hoifa (jurchéns)', 'Häme (tavastianos)', 'Ilhas Andamão e Nicobar (povos indígenas)', 'Ilhas Carolinas e Palau (chefias independentes)', 'Imamato zaidita do Iêmen', 'Império Chola', 'Império Mongol', 'Império Sosso', 'Império Tepaneca (Azcapotzalco)', 'Império de Niceia', 'Irmãos Livônios da Espada', 'Jarais (Reis do Fogo e da Água)', 'Juizado de Arborea', 'Juizado de Cagliari', 'Julgado de Arborea', 'Junagadh (Chudasama)', 'Karategin e Darvaz (principados independentes)', 'Kham (rei de Beri e outros)', 'Kharan e Chagai (chefes balúchis)', 'Kokonor (mongóis)', 'Krk (Frangipani)', 'Lenapes', 'Liga de Mayapan', 'Makúria (Dongola)', 'Margraviato de Brandemburgo-Ansbach (com Kulmbach)', 'Marianas do Norte (chamorros)', 'Marquesado de Ferrara', 'Marquesado de Monferrato (Aleramici)', 'Marquesado de Saluzzo', 'Marquesado de Saluzzo (França)', 'Montes Nuba (Taqali e outros)', 'Nadruvianos e escalovianos', 'Namas e orlams', 'Nação Cherokee', 'Nação Chickasaw', 'Nação Choctaw', 'Nação Creek (muscogees)', 'Neutros (attawandarons)', 'Nizaris da Síria (Masyaf)', 'Oirates (dörbetes, torgutes, khoshut e zungares)', 'Ojíbuas e odawas', 'Ordem Teutônica', 'Ossétia (sociedades das montanhas)', 'Pahang (sob o Sião)', 'Patriarcado de Aquileia', 'Piemonte (Saboia-Acaia)', 'Polônia (Venceslau II e III da Boêmia)', 'Potawatomis', 'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)', 'Povos bataks', 'Povos da Guiana (caribes, aruaques e outros)', 'Povos da Sibéria (evenques, iacutos, samoiedos e outros)', 'Povos das Carolinas (tuscaroras, catawbas, cusabos e outros)', 'Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros)', 'Povos dayaks (interior de Bornéu)', 'Povos do Amur (daures, solons e jurchéns do leste)', 'Povos do Amur (daurs, evenques e nanais)', 'Povos do alto Nilo (dincas, nueres, chilucos e outros)', 'Povos e chefias da África Central', 'Povos e chefias da África Ocidental', 'Povos e chefias da África Oriental', 'Povos indígenas de Taiwan', 'Povos indígenas do interior da América do Norte', 'Povos sothos e tswanas', 'Povos torajas', 'Povos tswanas e coranas', 'Prebostado de Berchtesgaden', 'Prebostado de Ellwangen', 'Principado da Frísia Oriental', 'Principado da Zeta (Crnojević)', 'Principado de Anhalt', 'Principado de Calenberg-Göttingen', 'Principado de Fürstenberg', 'Principado de Grubenhagen', 'Principado de Hohenlohe', 'Principado de Leiningen', 'Principado de Lüneburg (Otão II)', 'Principado de Montbéliard', 'Principado de Murom', 'Principado de Neuchâtel', 'Principado de Orange', 'Principado de Polotsk', 'Principado de Reuss-Gera (linha mais nova)', 'Principado de Reuss-Greiz (linha mais velha)', 'Principado de Salm-Salm', 'Principado de Schwarzburg-Rudolstadt', 'Principado de Schwarzburg-Sondershausen', 'Principado de Sedan', 'Principado de Vitebsk', 'Principado-Bispado da Basileia', 'Principado-Bispado de Augsburgo', 'Principado-Bispado de Bamberg', 'Principado-Bispado de Constança', 'Principado-Bispado de Eichstätt', 'Principado-Bispado de Espira', 'Principado-Bispado de Estrasburgo', 'Principado-Bispado de Freising', 'Principado-Bispado de Fulda', 'Principado-Bispado de Genebra', 'Principado-Bispado de Halberstadt', 'Principado-Bispado de Hildesheim', 'Principado-Bispado de Lausanne', 'Principado-Bispado de Liège', 'Principado-Bispado de Lübeck', 'Principado-Bispado de Minden', 'Principado-Bispado de Münster', 'Principado-Bispado de Osnabrück', 'Principado-Bispado de Paderborn', 'Principado-Bispado de Passau', 'Principado-Bispado de Ratisbona', 'Principado-Bispado de Utrecht', 'Principado-Bispado de Worms', 'Principado-Bispado de Würzburg', 'Principados de Oettingen', 'Principados de Sumba', 'Principados do Cáspio (Gilan e Mazandaran)', 'Principados do centro do Kerala (Kayamkulam, Ambalappuzha, Thekkumkur e outros)', 'Principados laos (Muang Sua e Muang Phuan)', 'Principados malaios da costa leste de Sumatra (Deli, Langkat, Asahan e outros)', 'Prosek (Dobromir Crisos)', 'Quirguizes do Ienissei (tributários do Canato Zungar)', 'Quirguizes do Pamir Oriental', 'Reino Bemba', 'Reino Chandela (Jejakabhukti)', 'Reino Chimú', 'Reino Chutiya', 'Reino Haféssida de Túnis', 'Reino Hoysala', 'Reino Kakatiya de Warangal', 'Reino Khasa Malla (Sinja)', 'Reino Malla (Yaksha Malla)', 'Reino Pedi', 'Reino Pondo (Pondolândia)', 'Reino Purépecha (Michoacán)', 'Reino Tonga (Maputaland)', 'Reino Venda', 'Reino Zagwe', 'Reino Zianida de Tlemcen', 'Reino da Sunda (Pajajaran)', 'Reino da Sérvia', 'Reino de Acra (gãs)', 'Reino de Akwamu', 'Reino de Allada', 'Reino de Alódia (Soba)', 'Reino de Aru', 'Reino de Bali (Bedahulu)', 'Reino de Bastar', 'Reino de Blambangan', 'Reino de Bone', 'Reino de Cachar', 'Reino de Chanda (gonds)', 'Reino de Cochim', 'Reino de Coorg', 'Reino de Cusco', 'Reino de Damot', 'Reino de Denkyira', 'Reino de Deogarh (gonds)', 'Reino de Djenné', 'Reino de Ennarea (tributário da Etiópia)', 'Reino de Garhwal', 'Reino de Guge', 'Reino de Jaintia', 'Reino de Kaffa', 'Reino de Kalahandi', 'Reino de Kamarupa', 'Reino de Kumaon', 'Reino de Kutch', 'Reino de Lagos', 'Reino de Laungkyet (Arracão)', 'Reino de Lavo (Lopburi)', 'Reino de Lombok (Mataram)', 'Reino de Luwu', 'Reino de Madurai (naiaques)', 'Reino de Maiorca', 'Reino de Man e das Ilhas (vassalo da Noruega)', 'Reino de Mithila (dinastia Karnat)', 'Reino de Nan', 'Reino de Ngoenyang', 'Reino de Ormuz', 'Reino de Pagaruyung (Minangkabau)', 'Reino de Phayao', 'Reino de Phetchaburi', 'Reino de Phrae', 'Reino de Ratanpur (haihayas)', 'Reino de Sambalpur', 'Reino de Singapura', 'Reino de Suphannaphum', 'Reino de Tripura', 'Reino de Uidá', 'Reino de Venad', 'Reino de Wajo', 'Reino dos Ganga Orientais (Orissa)', 'Reinos azandes', 'Reinos bugis menores (Soppeng, Sidenreng e outros)', 'Reinos de Chūzan e Nanzan (Ryukyu)', 'Reinos de Hokuzan, Chūzan e Nanzan (Ryukyu)', 'Reinos de Imerina (Ambohimanga, Antananarivo e outros)', 'Reinos de Loango, Cacongo e Ngoyo', 'Reinos de Sumbawa (Bima, Sumbawa, Dompu e outros)', 'Reinos de Timor sob os topasses', 'Reinos do Malabar (Calicute, Cananor e outros)', 'Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri)', 'Reinos e chefias do arquipélago malaio', 'Reinos e povos do centro e sudeste de Celebes (Sigi, Mori, Konawe e outros)', 'Reinos iorubás', 'Reinos kiratis e Sen (leste do Nepal)', 'Reinos mandares', 'Reinos ovambos', 'Reinos ovimbundos', 'Reinos rajputes (Mewar, Marwar, Amber e outros)', 'Reinos sidamas, welayta e povos do Omo', 'Reinos tswanas', 'República das Três Ligas (Grisões)', 'República de Dithmarschen', 'República de Florença', 'República de Pisa', 'República de Pskov', 'República de Siena', 'Sacro Império Romano', 'Sambianos (prussianos)', 'Sassari e senhorios genoveses (Doria e Malaspina)', 'Schleswig e Holstein (condes de Holstein)', 'Semigália (independente)', 'Senhorio das Ilhas (MacDonald)', 'Senhorio de Camerino', 'Senhorio de Como (Rusca)', 'Senhorio de Jever', 'Senhorio de Pesaro (Malatesta)', 'Senhorio de Ravena (Da Polenta)', 'Shughnan, Rushan e Wakhan (principados do Pamir)', 'Siquim (chefias lepchas e bhutias)', 'Sudóvios (iotvíngios)', 'Sultanato Bahmânida', 'Sultanato Merínida', 'Sultanato Saadiano (Marrocos)', 'Sultanato Timúrida de Herat', 'Sultanato de Bale', 'Sultanato de Banjar', 'Sultanato de Banten', 'Sultanato de Bengala (dinastia Ilyas Shahi)', 'Sultanato de Berau', 'Sultanato de Buton', 'Sultanato de Damagaram (Zinder)', 'Sultanato de Délhi (dinastia Lodi)', 'Sultanato de Gowa', 'Sultanato de Ifat', 'Sultanato de Indragiri', 'Sultanato de Jambi', 'Sultanato de Kilwa', 'Sultanato de Kutai', 'Sultanato de Malaca', 'Sultanato de Mombaça', 'Sultanato de Palembang', 'Sultanato de Sambas', 'Sultanato de Xoa (Makhzumi)', 'Sultanato dos Majeerteen', 'Sultanatos de Ternate e Tidore e seus tributários', 'Susquehannocks', 'São Tomás e São João (ilhas sem colônia)', 'Tabasco (chontais)', 'Tasquente (xaibânidas)', 'Ternate (forte português)', 'Terra de Vyatka', 'Terras dos Habsburgo (Alberto I)', 'Territórios Árticos Britânicos', 'Tibete (Sakya, sob os Yuan)', 'Tihama (xarifes de Abu Arish)', 'Tlaxcala', 'Toubou (Tibesti, Borku e Ennedi)', 'Tribos da Tripolitânia e da Cirenaica', 'Tribos do Sul-Oranês (independentes)', 'Tribos do interior argelino (independentes)', 'Tribos mouras e árabes (Hodh e Azawad)', 'Tribos saarauis', 'Tribos turcomanas', 'Tuat, Gourara e Tidikelt (oásis independentes)', 'Ula (jurchéns)', 'Umerkot (rajputes sodhas)', 'Vales calchaquis (diaguitas independentes)', 'Wyandots, shawnees e odawas', 'Xerifado de Meca (vassalo mameluco)', 'Xhosas e tembus (independentes)', 'Xirvan (xirvanxás)', 'Xogunato Kamakura', 'Yehe (jurchéns)', 'Áreas tribais pashtuns e Chitral', 'Đại Việt (dinastia Trần)']
+fichas que continuam depois de 1149: 776
+nascidos 1150 404
+nascidos 1200 748
+nascidos 1250 949
+nascidos 1300 1177
+nascidos 1350 1297
+nascidos 1400 1394
+nascidos 1450 1452
+nascidos 1500 1517
+nascidos 1550 1559
+nascidos 1600 1574
+nascidos 1650 1603
+nascidos 1700 1617
+nascidos 1750 1617
+nascidos 1800 1634
+antes de nascer: Antiga Confederação Suíça 25 · Atabegado de Samtskhe (Jaqeli) 25 · Cidade Livre Imperial de Berna 25 · Cidade Livre de Lübeck 18 · Comuna de Alessandria 25 · Condado de Flandres (Carlos, o Bom) 2 · Condado de Flandres (Filipe da Alsácia) 7 · Condado de Flandres (Guilherme Clito) 1 · Condado de Flandres (Teodorico da Alsáci 40 · Condado de Hainaut (Avesnes) 25 · Condado de Moers 25 · Condado de Saboia 257 · Condados de Nassau 25 · Confederação Aq Qoyunlu 25 · Coroa de Aragão 13 · Cracóvia e Sandomierz (Leszek, o Branco) 4 · Ducado de Filipópolis (Império Latino) 25 · Estado da Ordem Teutônica 25 · Estados Papais 70 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Famagusta (Gênova) 25 · Gazária (colônias genovesas) 25 · Grão-Ducado da Lituânia 25 · Império Bizantino 79 · Império Mongol 25 · Império Otomano 48 · Império Yuan 1 · Império de Niceia 25 · Landgraviato de Hesse 232 · Marca de Brandemburgo (Alberto, o Urso) 13 · Marca de Brandemburgo (Otão I) 5 · Ordem Teutônica 25 · Polônia (Boleslau III, o Boca-Torta) 6 · Polônia (Venceslau II e III da Boêmia) 25 · Reino da França 27 · Reino da Polônia 169 · Reino da Suécia 50 · Reino de Maiorca 25 · República de Florença 50 · República de Veneza 349 · Senhorio de Milão (Della Torre) 27 · Senhorio de Milão (Visconti) 27 · Senhorio de Pesaro (Malatesta) 25 · Sultanato Merínida 25 · Sultanato de Bengala (dinastia Ilyas Sha 25 · Sultanato de Délhi (dinastia Lodi) 25 · Terras dos Habsburgo (Alberto I) 326 · Urbino (Federico da Montefeltro) 25 · Vice-Reino do Peru (Espanha) 75 · Xogunato Kamakura 25 · Đại Việt (dinastia Lý) 25 · Đại Việt (dinastia Trần) 25 | ganharam: Terras dos Habsburgo (Alberto I) 350 · Império Bizantino 292 · Condado de Saboia 227 · República de Veneza 219 · Landgraviato de Hesse 156 · Reino da Hungria 104 · Reino da Geórgia 88 · Reino da Polônia 83 · Sultanato Seljúcida do Iraque 79 · Dóclea (Gradihna e outros) 77 · Comuna de Milão 74 · Estados menores do Sacro Império (condad 74 · Principado da Valáquia 72 · Cumânia (confederação cumana) 70 · Principado da Volínia 69 · Caríntia e Carníola (Spanheim) 66 · Reino de Goryeo 66 · Lituânia (duques independentes) 60 · Ducado da Baviera (Henrique, o Soberbo) 60 · Estados Unidos 52 · Condado de Württemberg 51 · Imamato zaidita do Iêmen 48 · Principados do Cáspio (Gilan e Mazandara 46 · Três Ligas (Grisões) 44 · Alsácia (bispado de Estrasburgo, Décapol 44 · Cidade Livre Imperial de Ulm 44 · Vice-Reino do Peru (Espanha) 43 · Ducado de Saxe-Lauenburgo 30 · Ducado da Baviera (Henrique Jasomirgott) 30 · República do Valais 28 · Principado-Bispado de Würzburg 28 · Peremyshl e Terebovl (Rostislavichi) 26 · Senhorio de Milão (Visconti) 26 · Shah-Armens (Ahlat) 24 · Mazandarão (bavandidas) 24 · Sistão (maliques nasridas) 24 · Sultanatos do Sul da Arábia 24 · Circássia (adigues) 24 · Ducado de Brabante (Henrique I) 23 · Principado-Bispado de Liège 23 | sem vizinho: {'Xogunato Kamakura': 10}
+remenda 1125 1133 Canato Zungar/Oirates (dörbetes, torgute -> Canato Caracânida Oriental 0.61
+remenda 1134 1149 Canato Zungar/Oirates (dörbetes, torgute -> Kara Khitai (Liao Ocidental) 0.61
+remenda 1125 1133 Quirguizes do norte (vale do Chu e Issyk -> Canato Caracânida Oriental 0.38
+remenda 1134 1149 Quirguizes do norte (vale do Chu e Issyk -> Kara Khitai (Liao Ocidental) 0.38
+remenda 1125 1140 Canato de Bukhara -> Canato Caracânida (vassalo seljúcida) 1.72
+remenda 1141 1149 Canato de Bukhara -> Canato Caracânida (vassalo dos Kara Khitai) 1.72
+remenda 1125 1138 Sultanato Saadiano (Marrocos) -> Império Almorávida (Ali ibn Yusuf) 3.02
+remenda 1139 1140 Sultanato Saadiano (Marrocos) -> Império Almorávida (Ali ibn Yusuf) 3.46
+remenda 1141 1141 Sultanato Saadiano (Marrocos) -> Império Almorávida (Ali ibn Yusuf) 3.46
+remenda 1142 1142 Sultanato Saadiano (Marrocos) -> Império Almorávida (Ali ibn Yusuf) 8.65
+remenda 1143 1143 Sultanato Saadiano (Marrocos) -> Império Almorávida (Tashfin e sucessores) 8.65
+remenda 1144 1144 Sultanato Saadiano (Marrocos) -> Império Almorávida (Tashfin e sucessores) 8.65
+remenda 1145 1145 Sultanato Saadiano (Marrocos) -> Império Almorávida (Tashfin e sucessores) 13.26
+remenda 1146 1146 Sultanato Saadiano (Marrocos) -> Califado Almóada (Abd al-Mumin) 15.35
+remenda 1147 1149 Sultanato Saadiano (Marrocos) -> Califado Almóada (Abd al-Mumin) 15.35
+remenda 1125 1149 Pérsia -> Xirvan (xirvanxás) 0.24
+remenda 1125 1149 Frísia (governo do duque da Saxônia) -> Frísia (comunidades livres) 0.53
+remenda 1125 1149 Egito (eialete otomano) -> Califado Fatímida 0.18
+remenda 1125 1149 Sultanato de Bijapur -> Império Chalukya de Kalyani 0.0
+remenda 1142 1149 Marquesado de Saluzzo (França) -> Marquesado de Saluzzo 0.21
+remenda 1125 1149 Canatos uzbeques e Badakhshan -> Shughnan, Rushan e Wakhan (principados do Pamir) 2.97
+remenda 1125 1140 Canato de Bukhara -> Canato Caracânida (vassalo seljúcida) 20.22
+remenda 1141 1149 Canato de Bukhara -> Canato Caracânida (vassalo dos Kara Khitai) 20.22
+remenda 1125 1144 Canatos uzbeques e Badakhshan -> Grande Império Seljúcida (Sanjar) 11.36
+remenda 1145 1149 Canatos uzbeques e Badakhshan -> Grande Império Seljúcida (Sanjar) 11.36
+remenda 1125 1149 Reino de Malaca/Sultanato de Malaca -> Costa leste de Sumatra (chefias malaias e bataks) 4.61
+remenda 1125 1126 Condado de Flandres/Ducado da Borgonha/E -> Condado da Holanda 0.32
+remenda 1127 1127 Condado de Flandres/Ducado da Borgonha/E -> Condado da Holanda 0.32
+remenda 1128 1136 Condado de Flandres/Ducado da Borgonha/E -> Condado da Holanda 0.32
+remenda 1137 1149 Condado de Flandres/Ducado da Borgonha/E -> Condado da Holanda 0.32
+remenda 1125 1126 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Guilherme I) 0.09
+remenda 1127 1127 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Guilherme I) 0.09
+remenda 1128 1130 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Guilherme I) 0.09
+remenda 1131 1135 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Conrado II) 0.09
+remenda 1136 1136 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Henrique, o Cego) 0.09
+remenda 1137 1149 Condado de Flandres/Ducado da Borgonha/E -> Condado de Luxemburgo (Henrique, o Cego) 0.09
+remenda 1125 1126 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1127 1127 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1128 1130 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1131 1135 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1136 1136 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1137 1149 Condado de Flandres/Ducado da Borgonha/E -> Condado de Gueldres 0.16
+remenda 1125 1126 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1127 1127 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1128 1130 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1131 1135 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1136 1136 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1137 1149 Condado de Flandres/Ducado da Borgonha/E -> Principado-Bispado de Liège 0.02
+remenda 1125 1126 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (Henrique I) 0.22
+remenda 1127 1127 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (Henrique I) 0.22
+remenda 1128 1130 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (Henrique I) 0.22
+remenda 1131 1135 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (Henrique I) 0.22
+remenda 1136 1136 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (Henrique I) 0.22
+remenda 1137 1149 Condado de Flandres/Ducado da Borgonha/E -> Ducado de Brabante (Henrique I) 0.22
+remenda 1137 1139 Coroa de Aragão -> Reino da Sicília (Rogério II) 0.33
+remenda 1140 1144 Coroa de Aragão -> Reino da Sicília (Rogério II) 0.33
+remenda 1145 1147 Coroa de Aragão -> Reino da Sicília (Rogério II) 0.33
+remenda 1148 1148 Coroa de Aragão -> Reino da Sicília (Rogério II) 0.33
+remenda 1149 1149 Coroa de Aragão -> Reino da Sicília (Rogério II) 0.33
+remenda 1125 1126 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.29
+remenda 1127 1130 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.29
+remenda 1131 1133 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.29
+remenda 1134 1135 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.29
+remenda 1136 1136 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.29
+remenda 1137 1143 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.29
+remenda 1144 1144 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.29
+remenda 1145 1147 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.29
+remenda 1148 1148 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.29
+remenda 1149 1149 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.29
+remenda 1150 1151 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1152 1152 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1153 1153 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1154 1154 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1155 1155 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1156 1156 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1157 1157 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1158 1158 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1159 1159 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1160 1161 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1162 1162 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1163 1163 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1164 1164 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1165 1165 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1166 1166 Condado de Saboia -> Condado da Provença (Dulce II) 0.0
+remenda 1167 1168 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1169 1169 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1170 1170 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1171 1171 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1172 1172 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1173 1173 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1174 1174 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1175 1176 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1177 1177 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1178 1179 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1180 1180 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1181 1181 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1182 1182 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1183 1183 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1184 1184 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1185 1185 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1186 1186 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1187 1188 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1189 1189 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1190 1190 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1191 1191 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1192 1192 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1193 1193 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1194 1194 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1195 1195 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1196 1196 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1197 1197 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1198 1198 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1199 1199 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1200 1200 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1201 1201 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1202 1202 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1203 1203 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1204 1204 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1205 1205 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1206 1206 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1207 1207 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1208 1208 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1209 1210 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1211 1211 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1212 1212 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1213 1213 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1214 1215 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1216 1216 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1217 1218 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1219 1219 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1220 1220 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1221 1222 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1223 1223 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1224 1224 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1225 1225 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1226 1226 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1227 1227 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1228 1228 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1229 1229 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1230 1230 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1231 1231 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1232 1232 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1233 1233 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1234 1234 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1235 1235 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1236 1236 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1237 1237 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1238 1238 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1239 1239 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1240 1240 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1241 1241 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1242 1242 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1243 1243 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1244 1244 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1245 1245 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1246 1246 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1247 1247 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1248 1248 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1249 1249 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1250 1250 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1251 1252 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1253 1253 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1254 1254 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1255 1255 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1256 1256 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1257 1257 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1258 1258 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1259 1259 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1260 1261 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1262 1262 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1263 1264 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1265 1265 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1266 1267 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1268 1268 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1269 1269 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1270 1270 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1271 1271 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1272 1272 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1273 1273 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1274 1274 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1275 1275 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1276 1276 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1277 1277 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1278 1278 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1279 1279 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1280 1280 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1281 1281 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1282 1282 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1283 1283 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1284 1284 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1285 1285 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1286 1286 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1287 1287 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1288 1288 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1289 1289 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1290 1290 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1291 1291 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1292 1292 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1293 1293 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1294 1294 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1295 1295 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1296 1297 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1298 1298 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1299 1299 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1300 1300 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1301 1301 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1302 1303 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1304 1304 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1305 1305 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1306 1306 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1307 1307 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1308 1308 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1309 1309 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1310 1310 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1311 1311 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1312 1312 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1313 1313 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1314 1314 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1315 1315 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1316 1318 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1319 1319 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1320 1320 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1321 1321 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1322 1322 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1323 1323 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1324 1324 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1325 1325 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1326 1326 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1327 1327 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1328 1328 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1329 1329 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1330 1330 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1331 1331 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1332 1333 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1334 1334 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1335 1335 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1336 1336 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1337 1338 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1339 1339 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1340 1340 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1341 1341 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1342 1342 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1343 1343 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1344 1345 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1346 1346 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1347 1347 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1348 1348 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1349 1349 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1350 1350 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1351 1351 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1352 1352 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1353 1353 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1354 1354 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1355 1355 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1356 1357 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1358 1358 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1359 1359 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1360 1360 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1361 1361 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1362 1362 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1363 1363 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1364 1364 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1365 1365 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1366 1366 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1367 1367 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1368 1368 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1369 1369 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1370 1370 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1371 1371 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1372 1372 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1373 1373 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1374 1374 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1375 1377 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1378 1378 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1379 1379 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1380 1380 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1381 1381 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1125 1126 Estado da Ordem Teutônica -> Hevélios 0.17
+remenda 1127 1137 Estado da Ordem Teutônica -> Hevélios (Pribislau Henrique) 0.17
+remenda 1138 1145 Estado da Ordem Teutônica -> Hevélios (Pribislau Henrique) 0.17
+remenda 1146 1149 Estado da Ordem Teutônica -> Hevélios (Pribislau Henrique) 0.17
+remenda 1125 1125 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1126 1126 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1127 1127 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1128 1128 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1129 1129 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1130 1130 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1131 1131 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1132 1132 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1133 1133 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1134 1134 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1135 1135 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1136 1136 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1137 1137 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1138 1139 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1140 1140 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1141 1142 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1143 1143 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1144 1144 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1145 1145 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1146 1147 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1148 1148 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1149 1149 República de Florença -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.15
+remenda 1125 1149 Reino da Dinamarca -> Reino da Noruega 1.01
+remenda 1125 1128 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1129 1131 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1132 1149 Grão-Principado de Moscou -> Grande Perm 0.25
+remenda 1125 1149 Sultanato de Délhi (dinastia Lodi) -> Áreas tribais pashtuns e Chitral 5.0
+remenda 1125 1136 Principado da Zeta (Crnojević)/Príncipe- -> Dóclea (Gradihna e outros) 0.27
+remenda 1137 1145 Principado da Zeta (Crnojević)/Príncipe- -> Dóclea (Gradihna e outros) 0.27
+remenda 1146 1148 Principado da Zeta (Crnojević)/Príncipe- -> Principado da Dóclea (Radoslau) 0.27
+remenda 1149 1149 Principado da Zeta (Crnojević)/Príncipe- -> Reino da Sérvia 0.27
+remenda 1125 1126 Borgonha, Artois/Condado de Flandres/Est -> Principado-Bispado de Cambrai 0.12
+remenda 1127 1127 Borgonha, Artois/Condado de Flandres/Est -> Principado-Bispado de Cambrai 0.12
+remenda 1128 1130 Borgonha, Artois/Condado de Flandres/Est -> Principado-Bispado de Cambrai 0.12
+remenda 1131 1135 Borgonha, Artois/Condado de Flandres/Est -> Principado-Bispado de Cambrai 0.12
+remenda 1136 1136 Borgonha, Artois/Condado de Flandres/Est -> Principado-Bispado de Cambrai 0.12
+remenda 1137 1149 Borgonha, Artois/Condado de Flandres/Est -> Principado-Bispado de Cambrai 0.12
+remenda 1125 1126 Borgonha, Artois/Condado de Flandres/Est -> Condado de Hainaut (Avesnes) 0.03
+remenda 1127 1127 Borgonha, Artois/Condado de Flandres/Est -> Condado de Hainaut (Avesnes) 0.03
+remenda 1128 1130 Borgonha, Artois/Condado de Flandres/Est -> Condado de Hainaut (Avesnes) 0.03
+remenda 1131 1135 Borgonha, Artois/Condado de Flandres/Est -> Condado de Hainaut (Avesnes) 0.03
+remenda 1136 1136 Borgonha, Artois/Condado de Flandres/Est -> Condado de Hainaut (Avesnes) 0.03
+remenda 1137 1149 Borgonha, Artois/Condado de Flandres/Est -> Condado de Hainaut (Avesnes) 0.03
+remenda 1125 1126 Borgonha, Artois/Condado de Flandres/Est -> Condado de Luxemburgo (Guilherme I) 0.03
+remenda 1127 1127 Borgonha, Artois/Condado de Flandres/Est -> Condado de Luxemburgo (Guilherme I) 0.03
+remenda 1128 1130 Borgonha, Artois/Condado de Flandres/Est -> Condado de Luxemburgo (Guilherme I) 0.03
+remenda 1131 1135 Borgonha, Artois/Condado de Flandres/Est -> Condado de Luxemburgo (Conrado II) 0.03
+remenda 1136 1136 Borgonha, Artois/Condado de Flandres/Est -> Condado de Luxemburgo (Henrique, o Cego) 0.03
+remenda 1137 1149 Borgonha, Artois/Condado de Flandres/Est -> Condado de Luxemburgo (Henrique, o Cego) 0.03
+remenda 1125 1126 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1127 1127 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1128 1130 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1131 1133 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1134 1135 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1136 1136 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1137 1141 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1142 1144 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1145 1146 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1147 1147 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1148 1148 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1149 1149 Coroa de Aragão/Ducado da Aquitânia/Duca -> Viscondado de Béarn 0.49
+remenda 1125 1126 Canato Cazaque -> Corásmia (Qutb al-Din Muhammad) 0.8
+remenda 1127 1149 Canato Cazaque -> Corásmia (Atsiz) 0.8
+remenda 1125 1128 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Rus de Kiev (Mstislau, o Grande) 1.01
+remenda 1129 1131 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Rus de Kiev (Mstislau, o Grande) 0.67
+remenda 1132 1149 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Principado de Smolensk 1.01
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1125 1149 Império Mogol/Império Suri/Sultanato de  -> Chefias brahuis de Kalat 0.89
+remenda 1125 1133 Canato Zungar/Oirates (dörbetes, torgute -> Canato Caracânida Oriental 0.94
+remenda 1134 1149 Canato Zungar/Oirates (dörbetes, torgute -> Kara Khitai (Liao Ocidental) 0.94
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.88
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 1.92
+remenda 1136 1149 Grão-Principado de Moscou/República de N -> República de Pskov 0.61
+remenda 1125 1133 Sultanato de Délhi (dinastia Lodi)/Sulta -> Canato Caracânida Oriental 0.07
+remenda 1134 1149 Sultanato de Délhi (dinastia Lodi)/Sulta -> Kara Khitai (Liao Ocidental) 0.07
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1125 1125 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1126 1126 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1127 1130 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1131 1133 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1134 1135 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1136 1136 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1137 1137 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1138 1140 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1141 1142 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1143 1143 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1144 1144 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1145 1147 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1148 1148 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1149 1149 Condado de Genebra -> Condado de Saboia 0.13
+remenda 1138 1149 Condado de Jülich/Ducado de Jülich/Ducad -> Condado de Berg 0.01
+remenda 1125 1149 Oeste da Suécia/Reino da Suécia/Suécia -> Reino da Noruega 0.29
+remenda 1125 1149 Dinamarca/Noruega/Reino da Dinamarca/Rei -> Reino da Suécia 0.46
+remenda 1125 1149 Reino da Dinamarca -> Reino da Noruega 0.05
+remenda 1142 1144 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1145 1147 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1148 1148 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1149 1149 Coroa de Aragão/Espanha/Espanha (Coroas  -> Marquesado de Finale (Del Carretto) 0.04
+remenda 1125 1126 Reino da França -> Ducado da Lorena 0.23
+remenda 1127 1127 Reino da França -> Ducado da Lorena 0.23
+remenda 1128 1130 Reino da França -> Ducado da Lorena 0.23
+remenda 1131 1133 Reino da França -> Ducado da Lorena 0.23
+remenda 1134 1135 Reino da França -> Ducado da Lorena 0.23
+remenda 1136 1136 Reino da França -> Ducado da Lorena 0.23
+remenda 1137 1141 Reino da França -> Ducado da Lorena 0.23
+remenda 1142 1144 Reino da França -> Ducado da Lorena 0.23
+remenda 1145 1146 Reino da França -> Ducado da Lorena 0.23
+remenda 1147 1147 Reino da França -> Ducado da Lorena 0.23
+remenda 1148 1148 Reino da França -> Ducado da Lorena 0.23
+remenda 1149 1149 Reino da França -> Ducado da Lorena 0.23
+remenda 1125 1126 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1127 1127 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1128 1130 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1131 1133 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1134 1135 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1136 1136 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1137 1141 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1142 1144 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1145 1146 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1147 1147 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1148 1148 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1149 1149 Reino da França -> Bispados de Metz, Toul e Verdun (Sacro Império) 0.11
+remenda 1125 1133 Estados Papais -> Marquesado de Ferrara 0.02
+remenda 1134 1149 Estados Papais -> Marquesado de Ferrara 0.02
+remenda 1125 1149 Colônias inglesas da América do Norte/Po -> Shoshones 0.04
+remenda 1125 1125 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1126 1126 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1127 1127 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1128 1128 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1129 1129 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1130 1130 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1131 1131 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1132 1132 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1133 1133 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1134 1134 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1135 1135 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1136 1136 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1137 1137 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1138 1138 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1139 1139 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1140 1140 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1141 1141 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1142 1142 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1143 1143 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1144 1144 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1145 1145 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1146 1147 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1148 1148 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1149 1149 Baixo Syr Darya (cazaques e caracalpaque -> Cumânia (confederação cumana) 7.99
+remenda 1125 1149 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 5.31
+remenda 1125 1125 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1126 1126 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1127 1127 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1128 1128 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1129 1129 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1130 1130 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1131 1131 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1132 1132 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1133 1133 Canato Cazaque -> Canato Caracânida Oriental 0.06
+remenda 1134 1134 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1135 1135 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1136 1136 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1137 1137 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1138 1138 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1139 1139 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1140 1140 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1141 1141 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1142 1142 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1143 1143 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1144 1144 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1145 1145 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1146 1147 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1148 1148 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1149 1149 Canato Cazaque -> Kara Khitai (Liao Ocidental) 0.06
+remenda 1125 1128 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1129 1131 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1132 1149 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.18
+remenda 1125 1149 Reino de Toungoo (Birmânia) -> Reino de Laungkyet (Arracão) 1.03
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.9
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.94
+remenda 1125 1149 Condado de Guastalla -> Comuna de Reggio 0.01
+remenda 1125 1149 Marquesado de Massa e Carrara -> Comuna de Lucca 0.02
+remenda 1125 1137 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (condes de Holstein) 0.03
+remenda 1138 1149 Ducado de Holstein (Dinamarca) -> Schleswig e Holstein (condes de Holstein) 0.03
+remenda 1125 1144 Tribos da Tripolitânia e da Cirenaica -> Tuaregues 5.19
+remenda 1145 1149 Tribos da Tripolitânia e da Cirenaica -> Tuaregues 5.19
+remenda 1125 1125 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1126 1126 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1127 1127 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1128 1128 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1129 1129 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1130 1130 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1131 1131 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1132 1132 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1133 1133 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1134 1134 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1135 1135 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1136 1136 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1137 1137 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1138 1139 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1140 1140 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1141 1142 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1143 1143 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1144 1144 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1145 1145 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1146 1147 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1148 1148 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1149 1149 Condado de Berg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.12
+remenda 1125 1132 Condado de Cilli -> Reino da Hungria 0.12
+remenda 1133 1136 Condado de Cilli -> Reino da Hungria 0.12
+remenda 1137 1148 Condado de Cilli -> Reino da Hungria 0.12
+remenda 1149 1149 Condado de Cilli -> Reino da Hungria 0.12
+remenda 1125 1125 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1126 1126 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1127 1127 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1128 1128 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1129 1129 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1130 1130 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1131 1131 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1132 1132 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1133 1133 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1134 1134 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1135 1135 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1136 1136 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1137 1137 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1138 1139 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1140 1140 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1141 1142 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1143 1143 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1144 1144 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1145 1145 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1146 1147 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1148 1148 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1149 1149 Condado de Cilli -> Reino da Hungria 0.34
+remenda 1125 1149 Đại Ngu/Đại Việt -> Reino do Camboja 0.1
+remenda 1125 1149 Kokonor -> Tibete (Sakya, sob os Yuan) 0.06
+remenda 1125 1125 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1126 1126 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1127 1127 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1128 1128 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1129 1129 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1130 1130 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1131 1131 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1132 1132 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1133 1133 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1134 1134 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1135 1135 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1136 1136 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1137 1137 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1138 1139 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1140 1140 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1141 1142 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1143 1143 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1144 1144 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1145 1145 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1146 1147 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1148 1148 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1149 1149 Margraviato de Brandemburgo-Ansbach/Marg -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.08
+remenda 1125 1147 Brest (Inglaterra) -> Ducado da Bretanha (Conan III) 0.03
+remenda 1148 1149 Brest (Inglaterra) -> Ducado da Bretanha (Odon de Porhoët) 0.03
+remenda 1137 1139 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1140 1141 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1142 1144 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1145 1147 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1148 1148 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1149 1149 Coroa de Aragão/Espanha -> Condado Aldobrandeschi 0.02
+remenda 1137 1139 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1140 1141 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1142 1144 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1145 1147 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1148 1148 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1149 1149 Coroa de Aragão/Espanha -> República de Pisa 0.01
+remenda 1125 1149 Sultanato Bahmânida -> Kadambas de Goa 0.23
+remenda 1125 1149 Reino de Alódia (Soba)/Sultanato Funje -> Cordofão (chefias locais) 12.23
+remenda 1125 1125 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1126 1126 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1127 1134 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1135 1135 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1136 1136 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1137 1139 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1140 1141 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1142 1142 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1143 1143 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1144 1144 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1145 1148 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1149 1149 Despotado da Dobruja -> Império Bizantino 2.09
+remenda 1125 1135 Reino de Kediri -> Reino de Janggala 2.33
+remenda 1125 1126 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1127 1133 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1134 1135 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1136 1136 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1137 1144 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1145 1147 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1148 1148 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1149 1149 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.33
+remenda 1259 1259 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1260 1261 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1262 1262 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1263 1264 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1265 1265 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1266 1267 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1268 1268 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1269 1269 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1270 1270 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1271 1271 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1272 1272 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1273 1273 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1274 1274 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1275 1275 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1276 1276 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1277 1277 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1278 1278 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1279 1279 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1280 1280 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1281 1281 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1282 1282 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1283 1283 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1284 1284 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1285 1285 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1286 1286 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1287 1287 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1288 1288 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1289 1289 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1290 1290 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1291 1291 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1292 1292 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1293 1293 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1294 1294 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1295 1295 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1296 1297 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1298 1298 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1299 1299 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1300 1300 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1301 1301 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1302 1303 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1304 1305 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1306 1306 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1307 1307 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1308 1309 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1310 1310 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1311 1311 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1312 1312 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1125 1126 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1127 1133 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1134 1135 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1136 1136 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1137 1144 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1145 1147 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1148 1148 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1149 1149 Comuna de Milão/Senhorio de Milão -> Senhorio de Como (Rusca) 0.47
+remenda 1125 1149 Condado de Mirandola -> Comuna de Módena 0.02
+remenda 1125 1137 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.41
+remenda 1138 1149 Schleswig e Holstein (condes de Holstein -> Reino da Dinamarca 1.41
+remenda 1125 1125 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1126 1126 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1127 1127 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1128 1128 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1129 1129 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1130 1130 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1131 1131 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1132 1132 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1133 1133 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1134 1134 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1135 1135 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1136 1136 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1137 1137 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1138 1139 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1140 1140 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1141 1142 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1143 1143 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1144 1144 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1145 1145 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1146 1147 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1148 1148 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1149 1149 Baronia de Vaud (Catarina de Saboia) -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1127 1127 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1128 1129 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1130 1130 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1131 1133 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1134 1135 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1136 1138 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1139 1139 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1140 1149 Império Mongol/Império Yuan -> Dinastia Song (sul) 0.12
+remenda 1125 1125 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1126 1126 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1127 1130 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1131 1133 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1134 1135 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1136 1136 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1137 1137 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1138 1140 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1141 1142 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1143 1143 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1144 1144 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1145 1147 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1148 1148 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1149 1149 Condado de Genebra -> Condado de Saboia 0.05
+remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
+remenda 1125 1126 Estado da Ordem Teutônica -> Curônios 0.2
+remenda 1127 1137 Estado da Ordem Teutônica -> Curônios 0.2
+remenda 1138 1145 Estado da Ordem Teutônica -> Curônios 0.2
+remenda 1146 1149 Estado da Ordem Teutônica -> Curônios 0.2
+remenda 1125 1149 Principados laos (Muang Sua e Muang Phua -> Reino do Camboja 1.94
+remenda 1125 1149 Condado de Novellara e Bagnolo/Senhorio  -> Comuna de Reggio 0.01
+remenda 1125 1131 Ducado de Oświęcim -> Polônia (Boleslau III, o Boca-Torta) 0.1
+remenda 1132 1137 Ducado de Oświęcim -> Polônia (Boleslau III, o Boca-Torta) 0.1
+remenda 1138 1145 Ducado de Oświęcim -> Polônia (Ladislau II, o Exilado) 0.1
+remenda 1146 1149 Ducado de Oświęcim -> Polônia (Boleslau IV, o Crespo) 0.1
+remenda 1143 1149 Ducado de Saxe-Lauenburgo -> Schleswig e Holstein (condes de Holstein) 0.17
+remenda 1125 1125 Império Mongol -> Dinastia Song (norte) 7.29
+remenda 1126 1126 Império Mongol -> Dinastia Song (norte) 7.29
+remenda 1127 1127 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1128 1129 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1130 1130 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1131 1133 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1134 1135 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1136 1138 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1139 1139 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1140 1149 Império Mongol -> Dinastia Song (sul) 7.29
+remenda 1125 1125 Império Mongol -> Dinastia Song (norte) 0.82
+remenda 1126 1126 Império Mongol -> Dinastia Song (norte) 0.82
+remenda 1127 1127 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1128 1129 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1130 1130 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1131 1133 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1134 1135 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1136 1138 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1139 1139 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1140 1149 Império Mongol -> Dinastia Song (sul) 0.82
+remenda 1136 1138 Império Mongol -> Xia Ocidental (tangutes) 8.39
+remenda 1139 1139 Império Mongol -> Xia Ocidental (tangutes) 8.39
+remenda 1140 1149 Império Mongol -> Xia Ocidental (tangutes) 8.39
+remenda 1125 1125 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1126 1126 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1127 1127 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1128 1129 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1130 1130 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1131 1133 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1134 1135 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1136 1138 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1139 1139 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1140 1149 Império Mongol -> Grão-Principado de Riazã 0.1
+remenda 1125 1125 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1126 1126 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1127 1127 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1128 1128 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1129 1129 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1130 1130 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1131 1131 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1132 1132 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1133 1133 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1134 1134 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1135 1135 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1136 1136 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1137 1137 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1138 1138 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1139 1139 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1140 1140 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1141 1141 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1142 1142 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1143 1143 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1144 1144 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1145 1145 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1146 1147 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1148 1148 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1149 1149 Império Mongol -> Cumânia (confederação cumana) 7.08
+remenda 1125 1125 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1126 1126 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1127 1127 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1128 1128 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1129 1129 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1130 1130 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1131 1131 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1132 1132 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1133 1133 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1134 1134 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1135 1135 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 42.7
+remenda 1136 1136 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1137 1137 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1138 1138 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1139 1139 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1140 1140 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1141 1141 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1142 1142 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1143 1143 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1144 1144 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1145 1145 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1146 1147 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1148 1148 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1149 1149 Império Mongol -> Povos da Sibéria (evenques, iacutos, samoiedos e outros) 8.57
+remenda 1125 1125 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1126 1126 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1127 1127 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1128 1128 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1129 1129 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1130 1130 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1131 1131 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1132 1132 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1133 1133 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1134 1134 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1135 1135 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1136 1136 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1137 1137 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1138 1138 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1139 1139 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1140 1140 Império Mongol -> Peremyshl e Terebovl (Rostislavichi) 0.57
+remenda 1141 1141 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1142 1142 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1143 1143 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1144 1144 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1145 1145 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1146 1147 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1148 1148 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1149 1149 Império Mongol -> Galícia (Volodymyrko) 0.57
+remenda 1125 1125 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1126 1126 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1127 1127 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1128 1128 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1129 1129 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1130 1130 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1131 1131 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1132 1132 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1133 1133 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1134 1134 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1135 1135 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1136 1136 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1137 1137 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1138 1139 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1140 1140 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1141 1142 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1143 1143 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1144 1144 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1145 1145 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1146 1147 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1148 1148 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1149 1149 Ducado da Baviera -> Palatinado Renano 1.04
+remenda 1125 1131 Ducado da Masóvia -> Polônia (Boleslau III, o Boca-Torta) 1.02
+remenda 1132 1137 Ducado da Masóvia -> Polônia (Boleslau III, o Boca-Torta) 1.02
+remenda 1125 1125 Grão-Principado de Riazã -> Chernigov e Novgorod-Severski 12.08
+remenda 1126 1126 Grão-Principado de Riazã -> Chernigov e Novgorod-Severski 12.08
+remenda 1127 1127 Grão-Principado de Riazã -> Chernigov e Novgorod-Severski 12.08
+remenda 1128 1128 Grão-Principado de Riazã -> Chernigov e Novgorod-Severski 12.08
+remenda 1125 1125 Principado de Murom -> Chernigov e Novgorod-Severski 0.64
+remenda 1126 1126 Principado de Murom -> Chernigov e Novgorod-Severski 0.64
+remenda 1125 1125 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1126 1126 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1127 1127 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1128 1128 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1129 1129 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1130 1130 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1131 1131 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1132 1132 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1133 1133 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1134 1134 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1135 1135 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1136 1136 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1137 1137 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1138 1139 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1140 1140 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1141 1141 Marquesado de Saluzzo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.32
+remenda 1145 1148 Champa -> Champa (ocupação khmer) 2.18
+remenda 1125 1125 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1126 1126 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1127 1127 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1128 1128 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1129 1129 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1130 1130 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1131 1131 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1132 1132 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1133 1133 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1134 1134 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1135 1135 Império Mongol -> Kham (reinos locais) 8.38
+remenda 1136 1136 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1137 1137 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1138 1138 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1139 1139 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1140 1140 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1141 1141 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1142 1142 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1143 1143 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1144 1144 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1145 1145 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1146 1147 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1148 1148 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1149 1149 Império Mongol -> Kham (reinos locais) 8.31
+remenda 1125 1149 Reino de Ormuz -> Omã (nabânidas; costa do Reino de Ormuz) 0.82
+remenda 1125 1137 Ducado da Saxônia (asc/Eleitorado da Sax -> Marca de Meissen (Conrado) 0.71
+remenda 1125 1125 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1126 1126 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1127 1127 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1128 1128 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1129 1129 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1130 1130 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1131 1131 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1132 1132 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1133 1133 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1134 1134 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1135 1135 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1136 1136 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1137 1137 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1138 1139 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1140 1140 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1141 1141 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1142 1142 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1143 1143 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1144 1144 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1145 1145 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1146 1147 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1148 1148 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1149 1149 Ducado da Áustria/Marca da Áustria/Terra -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.41
+remenda 1125 1125 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1126 1126 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1127 1127 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1128 1128 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1129 1129 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1130 1130 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1131 1131 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1132 1132 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1133 1133 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1134 1134 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1135 1135 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.15
+remenda 1136 1136 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1137 1137 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1138 1138 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1139 1139 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1140 1140 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1141 1141 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1142 1142 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1143 1143 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1144 1144 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1145 1145 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1146 1147 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1148 1148 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1149 1149 Império Mongol -> Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) 44.0
+remenda 1125 1125 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1126 1126 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1127 1127 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1128 1128 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1129 1129 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1130 1130 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1131 1131 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1132 1132 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1133 1133 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1134 1134 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1135 1135 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1136 1136 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1137 1137 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1138 1139 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1140 1140 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1141 1141 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1142 1142 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1143 1143 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1144 1144 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1145 1145 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1146 1147 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1148 1148 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1149 1149 Terras dos Habsburgo -> Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) 0.13
+remenda 1125 1149 Império Khmer/Reino de Lavo (Lopburi)/Re -> Tambralinga (Nakhon Si Thammarat) 4.2
+remenda 1125 1149 Império Khmer/Reino de Lavo (Lopburi)/Re -> Langkasuka 0.92
+remenda 1125 1149 Terras dos Habsburgo -> Condado de Ferrette 0.22
+remenda 1125 1125 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.34
+remenda 1126 1126 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.34
+remenda 1127 1127 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.34
+remenda 1128 1128 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.34
+remenda 1129 1131 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.34
+remenda 1132 1132 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.66
+remenda 1133 1133 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.66
+remenda 1134 1134 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.66
+remenda 1135 1135 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.66
+remenda 1136 1136 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.66
+remenda 1137 1137 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.66
+remenda 1146 1148 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.01
+remenda 1149 1149 Polônia/Reino da Polônia -> Sudóvios (iotvíngios) 0.01
+remenda 1125 1125 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1126 1126 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1127 1127 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1128 1128 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1129 1129 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1130 1130 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1131 1131 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1132 1132 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1133 1133 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1134 1134 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1135 1135 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1136 1136 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1137 1137 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1138 1138 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1139 1139 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1140 1140 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1141 1141 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1142 1142 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1143 1143 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1144 1144 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1145 1145 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1146 1147 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1148 1148 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1149 1149 Principado da Valáquia -> Cumânia (confederação cumana) 8.67
+remenda 1125 1125 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1126 1126 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1127 1127 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1128 1128 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1129 1129 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1130 1130 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1131 1131 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1132 1132 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1133 1133 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1134 1134 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1135 1135 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1136 1136 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1137 1137 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1138 1138 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1139 1139 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1140 1140 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1141 1141 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1142 1142 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1143 1143 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1144 1144 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1145 1145 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1146 1147 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1148 1148 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1149 1149 Dinastia Jin/Império Mongol/Império Yuan -> Reinos yi de Guizhou (Mu'ege, Luodian e outros) 5.02
+remenda 1125 1144 Reino Haféssida de Túnis -> Reino Hamádida (Bugia) 0.03
+remenda 1145 1149 Reino Haféssida de Túnis -> Reino Hamádida (Bugia) 0.03
+remenda 1125 1138 Reino Zianida de Tlemcen -> Império Almorávida (Ali ibn Yusuf) 0.02
+remenda 1139 1140 Reino Zianida de Tlemcen -> Império Almorávida (Ali ibn Yusuf) 0.02
+remenda 1141 1141 Reino Zianida de Tlemcen -> Império Almorávida (Ali ibn Yusuf) 0.02
+remenda 1142 1142 Reino Zianida de Tlemcen -> Império Almorávida (Ali ibn Yusuf) 0.02
+remenda 1143 1143 Reino Zianida de Tlemcen -> Império Almorávida (Tashfin e sucessores) 0.02
+remenda 1144 1144 Reino Zianida de Tlemcen -> Império Almorávida (Tashfin e sucessores) 0.02
+remenda 1145 1145 Reino Zianida de Tlemcen -> Califado Almóada (Abd al-Mumin) 0.02
+remenda 1146 1146 Reino Zianida de Tlemcen -> Califado Almóada (Abd al-Mumin) 0.02
+remenda 1147 1149 Reino Zianida de Tlemcen -> Califado Almóada (Abd al-Mumin) 0.02
+remenda 1141 1141 Galícia -> Império Bizantino 1.86
+remenda 1142 1142 Galícia -> Império Bizantino 1.86
+remenda 1143 1143 Galícia -> Império Bizantino 1.86
+remenda 1144 1144 Galícia -> Império Bizantino 1.86
+remenda 1145 1148 Galícia -> Império Bizantino 1.86
+remenda 1149 1149 Galícia -> Império Bizantino 1.86
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Saxônia 5.24
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Francônia (terras do rei) 4.22
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Turíngia (condados) 0.53
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Suábia 4.53
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baixa Lorena 2.28
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Lorena 0.55
+remenda 1125 1125 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Negro) 0.11
+remenda 1126 1126 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1127 1127 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1128 1128 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1129 1129 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1130 1130 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1131 1131 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1132 1132 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1133 1133 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1134 1134 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1135 1135 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1136 1136 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1137 1137 Alsácia (/Burgraviato/Cidade Livre/Cidad -> Ducado da Baviera (Henrique, o Soberbo) 0.11
+remenda 1138 1142 Cidade de Brunsvique/Ducado de Brunsviqu -> Ducado da Saxônia 3.13
+remenda 1143 1149 Cidade de Brunsvique/Ducado de Brunsviqu -> Ducado da Saxônia 3.12
+remenda 1138 1142 Condado de Waldeck/Schaumburg -> Ducado da Saxônia 0.11
+remenda 1143 1149 Condado de Waldeck/Schaumburg -> Ducado da Saxônia 0.11
+remenda 1138 1142 Condado de Hanau/Condados de Solms -> Francônia (terras do rei) 0.27
+remenda fundo 1125 1149 Senhorios da costa central e sul do Peru (Ichma, Chincha e outros)
+remenda resto 1125 1149 Império Mogol 10.6586
+remenda resto 1125 1149 Cuba (Espanha) 0.0056
+remenda resto 1125 1149 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1142 1149 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1125 1149 Pérsia 0.0005
+remenda resto 1125 1133 Sultanato de Délhi (dinastia Lodi) 251.5878
+remenda resto 1125 1149 Arguim (Portugal) 0.067
+remenda resto 1125 1149 Sultanato de Malaca 0.0114
+remenda resto 1125 1133 Sultanato de Délhi (dinastia Lodi) 0.0094
+remenda resto 1125 1133 Sultanato de Délhi (dinastia Lodi) 0.0194
+remenda resto 1134 1135 Sultanato de Délhi (dinastia Lodi) 0.0094
+remenda resto 1134 1135 Sultanato de Délhi (dinastia Lodi) 0.0194
+remenda resto 1136 1149 Sultanato de Délhi (dinastia Lodi) 0.0094
+remenda resto 1136 1149 Sultanato de Délhi (dinastia Lodi) 0.0194
+remenda resto 1125 1125 Marquesado de Saluzzo (França) 0.0
+remenda resto 1134 1149 Sultanato de Délhi (dinastia Lodi) 251.5878
+remenda resto 1126 1126 Marquesado de Saluzzo (França) 0.0
+remenda resto 1127 1127 Marquesado de Saluzzo (França) 0.0
+remenda resto 1128 1128 Marquesado de Saluzzo (França) 0.0
+remenda resto 1129 1129 Marquesado de Saluzzo (França) 0.0
+remenda resto 1130 1130 Marquesado de Saluzzo (França) 0.0
+remenda resto 1131 1131 Marquesado de Saluzzo (França) 0.0
+remenda resto 1132 1132 Marquesado de Saluzzo (França) 0.0
+remenda resto 1133 1133 Marquesado de Saluzzo (França) 0.0
+remenda resto 1134 1134 Marquesado de Saluzzo (França) 0.0
+remenda resto 1135 1135 Marquesado de Saluzzo (França) 0.0
+remenda resto 1136 1136 Marquesado de Saluzzo (França) 0.0
+remenda resto 1137 1137 Marquesado de Saluzzo (França) 0.0
+remenda resto 1138 1139 Marquesado de Saluzzo (França) 0.0
+remenda resto 1140 1140 Marquesado de Saluzzo (França) 0.0
+remenda resto 1141 1141 Marquesado de Saluzzo (França) 0.0
+linha solta em mais 77 formas
+religião estendida para trás em 79 territórios
+sobras de fundo: Arcebispado de Riga 25 · Bispado de Dorpat 25 · Bispado de Ösel-Wiek 25 · Cafiristão 25 · Canato de Bukhara 25 · Canatos uzbeques e Badakhshan 25 · Ceilão 25 · Estado da Ordem Teutônica 25 · Estônia (Dinamarca) 25 · Guiena (Inglaterra) 12 · Irmãos Livônios da Espada 25 · Karategin e Darvaz (principados independentes) 25 · Nepal 25 · Polônia (Boleslau IV, o Crespo) 8 · Reino Ahom (Assam) 25 · Reino Haféssida de Túnis 25 · Reino de Madurai (naiaques) 25 · Reino de Negara Daha 25 · Reino de Ormuz 25 · Reino de Toungoo (Birmânia) 25 · Reinos de Chūzan e Nanzan (Ryukyu) 25 · Sultanato Funje 25 · Sultanato Saadiano (Marrocos) 25 · Sultanato Timúrida de Herat 25 · Tasquente (xaibânidas) 25 · Tribos turcomanas 25 · Tunísia otomana (eialete) 25 · Đại Việt (dinastia Trần) 25
+92978 formas 4475 entidades

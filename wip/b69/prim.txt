@@ -1,3 +1,4 @@
 segue.py: 4 cidades acertadas em pontos69.txt
-Terminated
-FIM 143
+FIM 1
+mínimo livre 2481 MB
+FIM 0
