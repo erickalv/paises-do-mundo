@@ -148,7 +148,7 @@ Principado da Dóclea (Miguel III)|Principado|de Miguel III, vassalo de Bizânci
 Saltúquidas de Erzurum|Emirado|turcomano, da região de Erzurum|blank|Saltukids
 Shah-Armens (Ahlat)|Emirado|turcomano, do lago Van|blank|Shah-Armens
 Danismêndidas de Malatya|Emirado|último ramo danismêndida, tomado por Kilij Arslan II em 1178|blank|Danishmendids
-Mengujekidas de Erzincan|Emirado|turcomano, de Erzincan e Divriği|blank|Mengujekids
+Mengujekidas de Erzincan|Emirado|turcomano, de Erzincan|blank|Mengujekids
 Amid (inálidas e nisânidas)|Emirado|dos inálidas, sob os vizires nisânidas; tomado por Saladino em maio de 1183 e dado aos artúquidas|blank|Inalids
 Artúquidas de Hasankeyf e Amid|Emirado|ramo artúquida de Hasankeyf, com Amid desde 1183|blank|Artuqids
 Ani (xadádidas)|Emirado|dos últimos xadádidas, vassalos dos vizinhos, até a conquista georgiana de 1199|blank|Shaddadids
@@ -183,3 +183,11 @@ Reino de Kediri|Reino|do leste de Java|blank|Kediri (historical kingdom)
 Império de Gana|Império|já em declínio, com a capital em Koumbi Saleh|blank|Ghana Empire
 Reino de Gao|Reino|dos reis songais|blank|Gao Empire
 Reino de Mapungubwe|Reino|no vale do Limpopo|blank|Kingdom of Mapungubwe
+Mengujekidas de Divriği|Emirado|turcomano; ramo separado em 1142|blank|Mengujekids
+Emirado de Multan (ismaelitas)|Emirado|ismaelita, separado dos gaznévidas|blank|Multan
+Erbil (begteginidas)|Emirado|da família de Zayn al-Din Ali Kuchak|blank|Gökböri
+Málaga (Banu Hassun)|Taifa|da família Banu Hassun, tomada pelos almóadas em 1153|blank|Taifa of Málaga
+Badajoz (Banu Wazir e outros)|Taifa|da segunda época das taifas, tomada pelos almóadas em 1150-1151|blank|Taifa of Badajoz
+Mértola e Silves (Ibn Qasi)|Taifa|do sufista Ibn Qasi, morto em 1151|blank|Ibn Qasi
+Galloway (Fergus)|Senhorio|de Fergus, submetido por Malcolm IV da Escócia em 1160|blank|Fergus of Galloway
+Xaizar (Banu Munqidh)|Emirado|da família árabe Banu Munqidh, morta quase toda no terremoto de agosto de 1157|blank|Shaizar

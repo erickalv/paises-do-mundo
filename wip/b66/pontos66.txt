@@ -177,8 +177,8 @@ india|IN,PK,NP,BD|pl_|1150-1161|Gaya@24.8,85.0;Patna@25.59,85.14
 india|IN,PK,NP,BD|sn_|1150-1161|Bhagalpur@25.24,86.98;Deoghar@24.49,86.7
 india|IN,PK,NP,BD|gv_|1162-1174|Gaya@24.8,85.0;Patna@25.59,85.14
 india|IN,PK,NP,BD|bu|1150-1174|Tikamgarh@24.74,78.83;Jhansi@25.45,78.57;Datia@25.67,78.46;Jalaun@26.14,79.33;Chanderi@24.71,78.14;Banda@25.48,80.33;Hamirpur@25.95,80.15;Panna@24.72,80.19;Chhatarpur@24.91,79.59;Kalinjar@25.0,80.49;Mahoba@25.29,79.87;Ajaigarh@24.9,80.26
-india|IN,PK,NP,BD|gz|1150-1174|Amritsar@31.63,74.87;Tarn Taran@31.45,74.93;Chiniot@31.72,72.98;Sialkot@32.49,74.53;Pathankot@32.27,75.65;Sheikhupura@31.71,73.98;Gujrat@32.57,74.08;Sahiwal@30.67,73.1;Pakpattan@30.34,73.39;Jalandhar@31.33,75.58;Hoshiarpur@31.53,75.91;Batala@31.81,75.2;Gurdaspur@32.04,75.4;Kapurthala@31.38,75.38;Phagwara@31.22,75.77;Lahore@31.55,74.34;Gujranwala@32.16,74.19;Kasur@31.12,74.45;Jhelum@32.93,73.73;Rawalpindi@33.6,73.05;Chakwal@32.93,72.85;Gujar Khan@33.25,73.3;Attock@33.77,72.36;Hasan Abdal@33.82,72.69;Mianwali@32.58,71.54;Haripur@33.99,72.93;Abbottabad@34.15,73.22;Mansehra@34.33,73.2;Peshawar@34.01,71.58;Kohat@33.59,71.44;Charsadda@34.15,71.74;Nowshera@34.01,71.98;Mardan@34.2,72.04;Hangu@33.53,71.06;Bannu@32.99,70.6
-india|IN,PK,NP,BD|gh|1150-1174|Dera Ismail Khan@31.83,70.9;Bhakkar@31.63,71.07;Multan@30.2,71.47;Khanewal@30.3,71.93;Muzaffargarh@30.07,71.19;Shujabad@29.88,71.3;Leiah@30.96,70.94;Dera Ghazi Khan@30.05,70.64
+india|IN,PK,NP,BD|gz|1150-1174|Amritsar@31.63,74.87;Tarn Taran@31.45,74.93;Chiniot@31.72,72.98;Sialkot@32.49,74.53;Pathankot@32.27,75.65;Sheikhupura@31.71,73.98;Gujrat@32.57,74.08;Sahiwal@30.67,73.1;Pakpattan@30.34,73.39;Jalandhar@31.33,75.58;Hoshiarpur@31.53,75.91;Batala@31.81,75.2;Gurdaspur@32.04,75.4;Kapurthala@31.38,75.38;Phagwara@31.22,75.77;Lahore@31.55,74.34;Gujranwala@32.16,74.19;Kasur@31.12,74.45;Jhelum@32.93,73.73;Rawalpindi@33.6,73.05;Chakwal@32.93,72.85;Gujar Khan@33.25,73.3;Attock@33.77,72.36;Hasan Abdal@33.82,72.69;Mianwali@32.58,71.54;Haripur@33.99,72.93;Abbottabad@34.15,73.22;Mansehra@34.33,73.2;Peshawar@34.01,71.58;Kohat@33.59,71.44;Charsadda@34.15,71.74;Nowshera@34.01,71.98;Mardan@34.2,72.04;Hangu@33.53,71.06;Bannu@32.99,70.6;Dera Ismail Khan@31.83,70.9;Bhakkar@31.63,71.07
+india|IN,PK,NP,BD|mu_|1150-1174|Multan@30.2,71.47;Khanewal@30.3,71.93;Muzaffargarh@30.07,71.19;Shujabad@29.88,71.3;Leiah@30.96,70.94;Dera Ghazi Khan@30.05,70.64
 india|IN,PK,NP,BD|so|1150-1174|Sukkur@27.7,68.86;Thatta@24.75,67.92;Badin@24.65,68.84;Hyderabad do Sind@25.39,68.37;Mirpur Khas@25.53,69.01;Sehwan@26.42,67.86;Sanghar@26.05,68.95;Khipro@25.83,69.37
 india|IN,PK,NP,BD|kc_|1150-1174|Gwalior@26.22,78.18;Bhind@26.56,78.79;Morena@26.5,78.0;Shivpuri@25.42,77.66
 india|IN,PK,NP,BD|yd|1150-1174|Burhanpur@21.31,76.23;Dhule@20.9,74.77;Jalgaon@21.01,75.56;Savantwadi@15.9,73.82;Ahmadnagar@19.09,74.74;Aurangabad@19.88,75.34;Pune@18.52,73.86;Baramati@18.15,74.58;Jalna@19.84,75.88;Nashik@20.0,73.79;Akola@20.7,77.0;Amravati@20.93,77.75;Ellichpur@21.26,77.51;Yavatmal@20.39,78.13;Buldhana@20.53,76.18;Satara@17.68,74.0;Ratnagiri@16.99,73.3;Wai@17.95,73.89;Malegaon@20.55,74.53
@@ -390,7 +390,7 @@ pers|IR|gl|1150-1174|Rasht@37.28,49.58;Lahijan@37.2,50.0;Ramsar@36.92,50.65;Asta
 pers|IR|nz|1150-1174|Qaen@33.73,59.18;Birjand@32.87,59.22;Tabas@33.6,56.92;Gonabad@34.35,58.68;Kashmar@35.24,58.47;Alamut@36.44,50.59;Lambsar@36.55,50.23;Maymun-Diz@36.45,50.42
 pers|IR|ns_|1150-1174|Nehbandan@31.54,60.04;Zabol@31.03,61.5
 pers|IR|x|1150-1174|Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Khash@28.22,61.21
-anat|TR|ru|1150-1174|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Ankara;Çankırı@40.60,33.62;Kastamonu;Akşehir;Isparta;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91;Divriği@39.37,38.12;Karaman@37.18,33.22;Mut@36.64,33.44;Maraş@37.58,36.93
+anat|TR|ru|1150-1174|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Ankara;Çankırı@40.60,33.62;Kastamonu;Akşehir;Isparta;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91;Karaman@37.18,33.22;Mut@36.64,33.44;Maraş@37.58,36.93
 anat|TR|dk_|1150-1168|Kayseri@38.73,35.48
 anat|TR|ru|1169-1174|Kayseri@38.73,35.48
 anat|TR|ds_|1150-1173|Sivas@39.75,37.02;Tokat@40.31,36.55;Yozgat@39.82,34.8;Çorum;Amasya;Boyabat;Suşehri@40.16,38.09;Şebinkarahisar@40.29,38.42
@@ -419,6 +419,7 @@ anat|TR|zh_|1155-1174|Gaziantep@37.07,37.38
 anat|TR|zh_|1150-1174|Kilis@36.72,37.12
 anat|TR|zh_|1151-1174|Birecik@37.03,37.98
 anat|TR|atq|1150-1174|Antakya@36.2,36.16;İskenderun@36.59,36.17
+anat|TR|dv_|1150-1174|Divriği@39.37,38.12
 anat|TR|ar|1150-1174|Bingöl@38.88,40.5;Mardin@37.31,40.74
 birm|MM,TH|pg_|1150-1174|Ava@21.86,95.98;Mandalay@21.98,96.08;Myingyan@21.46,95.39;Yamethin@20.43,96.14;Meiktila@20.88,95.86;Pakokku@21.33,95.08;Toungoo@18.94,96.43;Pyinmana@19.74,96.2;Nyaunglebin@17.95,96.72;Pyay@18.82,95.22;Thayetmyo@19.32,95.18;Magway@20.15,94.93;Salin@20.58,94.66;Shwebo@22.57,95.7;Monywa@22.11,95.14;Gangaw@22.17,94.14;Bago@17.34,96.48;Pathein@16.78,94.73;Maubin@16.73,95.65;Thanlyin@16.77,96.25;Yangon@16.8,96.15;Hinthada@17.65,95.46;Mottama@16.53,97.6;Mawlamyine@16.49,97.63;Ye@15.25,97.85;Thaton@16.92,97.37;Hpa-An@16.89,97.63;Dawei@14.08,98.19;Myeik@12.44,98.61;Tanintharyi@12.09,99.01
 birm|MM,TH|sh|1150-1174|Katha@24.18,96.33;Bhamo@24.25,97.23;Myitkyina@25.38,97.4;Homalin@24.87,94.91;Kalay@23.18,94.05;Lashio@22.93,97.75;Hsipaw@22.62,97.3;Taunggyi@20.78,97.04;Mong Nai@20.51,97.87;Kengtung@21.29,99.6;Mong Mit@23.11,96.68;Hsenwi@23.3,97.97;Loilem@20.92,97.55;Tachileik Norte@20.7,99.9
@@ -427,12 +428,12 @@ tun|TN|al_|1159-1174|Tunis@36.8,10.18;Bizerte@37.27,9.87;Béja@36.73,9.18;Nabeul
 tun|TN|sr_|1150-1158|Bizerte@37.27,9.87;Béja@36.73,9.18;El Kef@36.17,8.71
 tun|TN|si|1150-1158|Sousse@35.83,10.64
 tun|TN|sr_|1150-1159|Kairouan@35.67,10.1;Sbeïtla@35.23,9.12;Kasserine@35.17,8.83;Sidi Bouzid@35.04,9.48;Médenine@33.35,10.5;Tataouine@32.93,10.45
-tun|TN|al_|1160-1174|Kairouan@35.67,10.1;Sbeïtla@35.23,9.12;Kasserine@35.17,8.83;Sidi Bouzid@35.04,9.48;Gabès@33.88,10.1;Médenine@33.35,10.5;Tataouine@32.93,10.45;Mahdia@35.505,11.062
+tun|TN|al_|1160-1174|Kairouan@35.67,10.1;Sbeïtla@35.23,9.12;Kasserine@35.17,8.83;Sidi Bouzid@35.04,9.48;Gabès@33.88,10.1;Médenine@33.35,10.5;Tataouine@32.93,10.45;Mahdia@35.505,11.062;Houmt Souk@33.87,10.86
 tun|TN|si|1150-1155|Sfax@34.74,10.76
 tun|TN|sr_|1156-1158|Sfax@34.74,10.76
 tun|TN|rd_|1150-1158|Gafsa@34.42,8.78;Tozeur@33.92,8.13;Kebili@33.7,8.97
-tun|TN|si|1150-1157|Gabès@33.88,10.1
-tun|TN|sr_|1158-1159|Gabès@33.88,10.1
+tun|TN|si|1150-1157|Gabès@33.88,10.1;Houmt Souk@33.87,10.86
+tun|TN|sr_|1158-1159|Gabès@33.88,10.1;Houmt Souk@33.87,10.86
 iem|YEM,SAU|z|1150-1174|Saada@16.94,43.76;Amran@15.66,43.94;Hajjah@15.69,43.6;Thula@15.57,43.9;Kawkaban@15.5,43.88;Khamir@15.99,43.95
 iem|YEM,SAU|hm_|1150-1173|Sanaa@15.35,44.2;Manakhah@15.07,43.74;Dhamar@14.54,44.4;Rada@14.41,44.84
 iem|YEM,SAU|ay_|1174-1174|Sanaa@15.35,44.2;Manakhah@15.07,43.74;Dhamar@14.54,44.4;Rada@14.41,44.84;Taizz@13.58,44.02;Ibb@13.97,44.18;Aden@12.79,45.03;Lahij@13.06,44.88;Ad Dali@13.7,44.73;Zabid@14.2,43.32;Hodeidah@14.8,42.95;Bayt al-Faqih@14.52,43.32;Mokha@13.32,43.25;Luhayyah@15.7,42.7

@@ -73,13 +73,15 @@ corta('1163-1174','ESP',e_('La Rioja').intersection(box(-3.2,42.1,-1.6,42.7)),NA
 corta('1166-1173','ESP',bola(-6.75,39.6,.4).intersection(NE['ESP']),LEO,[ALM])
 corta('1150-1156','ESP',e_('Jaén').union(bola(-2.46,36.9,.45).intersection(NE['ESP'])),LCA,None); corta('1150-1154','ESP',e_('Granada'),'Granada (almorávidas)',None)
 corta('1159-1168','ESP',e_('Jaén'),IMD,None); corta('1150-1171','ESP',e_('Murcia','Alicante','Albacete','Cuenca'),IMD,[ALM]); corta('1150-1170','ESP',e_('Valencia','Castellón','Teruel'),IMD,[ALM]); corta('1150-1170','ESP',bola(-1.1,40.34,.35),IMD,None)
-corta('1150-1157','PRT',adm('PRT','Setúbal').intersection(box(-9,37.8,-8,38.45)),ALM,None); corta('1150-1164','PRT',adm('PRT','Évora','Beja','Portalegre'),ALM,None)
+corta('1150-1152','ESP',e_('Málaga'),'Málaga (Banu Hassun)',[ALM]); corta('1150','ESP',e_('Badajoz'),'Badajoz (Banu Wazir e outros)',[ALM]); corta('1150','PRT',adm('PRT','Beja','Faro'),'Mértola e Silves (Ibn Qasi)',None)
+corta('1150-1157','PRT',adm('PRT','Setúbal').intersection(box(-9,37.8,-8,38.45)),ALM,None); corta('1150-1164','PRT',adm('PRT','Évora','Portalegre'),ALM,None); corta('1151-1164','PRT',adm('PRT','Beja'),ALM,None)
 # --- Ilhas Britânicas: a Inglaterra de Estêvão até outubro de 1154; Cumbria e Nortúmbria do rei dos escoceses até 1157; a Irlanda sem ingleses até a tomada de Wexford, Waterford e Dublin (1169-1170); Meath dado a Hugh de Lacy em março de 1172
 ING=um('Reino da Inglaterra'); ESC=um('Reino da Escócia'); IRG='Reinos gaélicos da Irlanda'; IRE=adm('IRL',*[]) if 0 else NE['IRL']; NIR=NE['GBR'].intersection(box(-8.3,54.0,-5.4,55.35)).difference(box(-5.9,55.2,-5.0,55.9))
 ren('1150-1153',ING,'Reino da Inglaterra (Estêvão)'); corta('1150-1156','GBR',adm('GBR','Cumbria','Northumberland'),ESC,None)
 corta('1150-1168','IRL',IRE,IRG,None); corta('1150-1174','GBR',NIR,IRG,None); corta('1150-1169','IRL',bola(-6.3,53.38,.22),'Reino de Dublin',None)
 corta('1169','IRL',bola(-6.6,52.35,.3),'Leinster (Diarmait e os normandos)',None); corta('1170','IRL',bola(-6.6,52.6,.62).union(bola(-6.3,53.38,.22)).union(bola(-7.1,52.25,.2)),'Leinster (Diarmait e os normandos)',None)
 corta('1169-1174','IRL',IRE.intersection(Polygon([(-10.8,51.3),(-8.6,51.3),(-8.2,52.0),(-7.9,52.6),(-8.0,53.3),(-7.9,54.0),(-7.2,54.2),(-7.0,55.5),(-10.8,55.5)])),IRG,None); corta('1169-1171','IRL',IRE.intersection(box(-8.0,53.35,-6.55,54.2)),IRG,None)
+corta('1150-1159','GBR',adm('GBR','Dumfries and Galloway').intersection(box(-5.3,54.5,-4.0,55.2)),'Galloway (Fergus)',[ESC])   # tomada por Malcolm IV em 1160
 # --- Rússia: Yuri Dolgoruki em Rostov-Suzdal até maio de 1157; Kiev e a Volínia são zonas
 # --- Chipre, Creta, Bulgária: bizantinas como em 1175
 # --- Levante e Egito: os fatímidas até setembro de 1171, Saladino em nome de Nur al-Din até maio de 1174; Damasco dos búridas até abril de 1154; Ascalão fatímida até agosto de 1153; Banias franca até outubro de 1164; Áqaba franca até dezembro de 1170; Alepo, Homs e Hama de Nur al-Din
@@ -88,6 +90,7 @@ corta('1150-1170','EGY LBY SDN SAU',None,FAT,[SLD]); corta('1171-1173','EGY LBY 
 corta('1150-1153',LEV,None,'Emirado de Damasco (búridas)',[SLD]); corta('1154-1173',LEV,None,NUR,[SLD]); corta('1150-1153','SYR',HOM,NUR,None)
 [ren('1150-1173',n,NUR) for n in T_('Alepo (zênguidas)','Aiúbidas de Alepo')]
 corta('1150-1152','PSE ISR',bola(34.57,31.67,.14).intersection(NE['ISR'].union(NE['PSE'])),FAT,None); corta('1150-1163','SYR ISR LBN',bola(35.69,33.25,.09),REJ,None); corta('1150-1169','JOR ISR',bola(34.98,29.55,.1),REJ,None)
+corta('1150-1156','SYR',bola(36.57,35.27,.08).intersection(NE['SYR']),'Xaizar (Banu Munqidh)',None)   # até o terremoto de agosto de 1157
 # --- Maldivas: budistas até a conversão do rei em 1153
 ren('1150-1152',um('Sultanato das Maldivas','Maldivas'),'Reino das Maldivas (budista)')
 # --- Quirguizes, carlucos, Mongólia, Sibéria: como em 1175

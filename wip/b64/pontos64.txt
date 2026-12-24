@@ -413,7 +413,7 @@ pers|IR|gl|1200-1224|Rasht@37.28,49.58;Lahijan@37.2,50.0;Ramsar@36.92,50.65;Asta
 pers|IR|nz|1200-1224|Qaen@33.73,59.18;Birjand@32.87,59.22;Tabas@33.6,56.92;Gonabad@34.35,58.68;Kashmar@35.24,58.47;Alamut@36.44,50.59;Lambsar@36.55,50.23;Maymun-Diz@36.45,50.42
 pers|IR|ns_|1200-1224|Nehbandan@31.54,60.04;Zabol@31.03,61.5
 pers|IR|x|1200-1224|Bandar Abbas@27.18,56.27;Minab@27.15,57.08;Bandar Lengeh@26.56,54.88;Jask@25.64,57.77;Chabahar@25.29,60.64;Iranshahr@27.2,60.68;Zahedan@29.5,60.86;Saravan@27.37,62.33;Khash@28.22,61.21
-anat|TR|ru|1200-1224|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Kayseri@38.73,35.48;Sivas@39.75,37.02;Tokat@40.31,36.55;Yozgat@39.82,34.8;Çorum;Amasya;Ankara;Çankırı@40.60,33.62;Safranbolu;Kastamonu;Boyabat;Akşehir;Isparta;Suşehri@40.16,38.09;Şebinkarahisar@40.29,38.42;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91;Malatya@38.35,38.31;Darende@38.55,37.49;Eskişehir;Bolu;Samsun;Kütahya;Simav;Uşak;Divriği@39.37,38.12;Karaman@37.18,33.22;Mut@36.64,33.44;Maraş@37.58,36.93
+anat|TR|ru|1200-1224|Konya@37.87,32.48;Niğde@37.97,34.68;Ereğli@37.51,34.05;Aksaray@38.37,34.03;Kayseri@38.73,35.48;Sivas@39.75,37.02;Tokat@40.31,36.55;Yozgat@39.82,34.8;Çorum;Amasya;Ankara;Çankırı@40.60,33.62;Safranbolu;Kastamonu;Boyabat;Akşehir;Isparta;Suşehri@40.16,38.09;Şebinkarahisar@40.29,38.42;Elbistan@38.2,37.2;Göksun@38.02,36.49;Afşin@38.25,36.91;Malatya@38.35,38.31;Darende@38.55,37.49;Eskişehir;Bolu;Samsun;Kütahya;Simav;Uşak;Karaman@37.18,33.22;Mut@36.64,33.44;Maraş@37.58,36.93
 anat|TR|bz|1200-1203|Antalya;İnebolu;Sinop;Balıkesir;Bergama;İzmit@40.77,29.92;Gebze@40.8,29.43;Üsküdar@41.02,29.03;Şile@41.17,29.61;Ordu;Trabzon@41.0,39.72;Giresun@40.92,38.39;Rize@41.02,40.52
 anat|TR|al_|1204-1206|Antalya
 anat|TR|ru|1207-1211|Antalya
@@ -450,6 +450,7 @@ anat|TR|la|1204-1224|İzmit@40.77,29.92;Gebze@40.8,29.43;Üsküdar@41.02,29.03;�
 anat|TR|tz|1204-1224|Ordu;Trabzon@41.0,39.72;Giresun@40.92,38.39;Rize@41.02,40.52
 anat|TR|ayd|1200-1224|Gaziantep@37.07,37.38;Kilis@36.72,37.12;Birecik@37.03,37.98
 anat|TR|atq|1200-1224|Antakya@36.2,36.16;İskenderun@36.59,36.17
+anat|TR|dv_|1200-1224|Divriği@39.37,38.12
 anat|TR|ar|1200-1224|Bingöl@38.88,40.5;Mardin@37.31,40.74
 birm|MM,TH|pg_|1200-1224|Ava@21.86,95.98;Mandalay@21.98,96.08;Myingyan@21.46,95.39;Yamethin@20.43,96.14;Meiktila@20.88,95.86;Pakokku@21.33,95.08;Toungoo@18.94,96.43;Pyinmana@19.74,96.2;Nyaunglebin@17.95,96.72;Pyay@18.82,95.22;Thayetmyo@19.32,95.18;Magway@20.15,94.93;Salin@20.58,94.66;Shwebo@22.57,95.7;Monywa@22.11,95.14;Gangaw@22.17,94.14;Bago@17.34,96.48;Pathein@16.78,94.73;Maubin@16.73,95.65;Thanlyin@16.77,96.25;Yangon@16.8,96.15;Hinthada@17.65,95.46;Mottama@16.53,97.6;Mawlamyine@16.49,97.63;Ye@15.25,97.85;Thaton@16.92,97.37;Hpa-An@16.89,97.63;Dawei@14.08,98.19;Myeik@12.44,98.61;Tanintharyi@12.09,99.01
 birm|MM,TH|sh|1200-1224|Katha@24.18,96.33;Bhamo@24.25,97.23;Myitkyina@25.38,97.4;Homalin@24.87,94.91;Kalay@23.18,94.05;Lashio@22.93,97.75;Hsipaw@22.62,97.3;Taunggyi@20.78,97.04;Mong Nai@20.51,97.87;Kengtung@21.29,99.6;Mong Mit@23.11,96.68;Hsenwi@23.3,97.97;Loilem@20.92,97.55;Tachileik Norte@20.7,99.9

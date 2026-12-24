@@ -107,7 +107,7 @@ Reino de Jerusalém (Tiro)|Reino|reduzido a Tiro, defendida por Conrado de Montf
 Saltúquidas de Erzurum|Emirado|turcomano, da região de Erzurum|blank|Saltukids
 Shah-Armens (Ahlat)|Emirado|turcomano, do lago Van|blank|Shah-Armens
 Danismêndidas de Malatya|Emirado|último ramo danismêndida, tomado por Kilij Arslan II em 1178|blank|Danishmendids
-Mengujekidas de Erzincan|Emirado|turcomano, de Erzincan e Divriği|blank|Mengujekids
+Mengujekidas de Erzincan|Emirado|turcomano, de Erzincan|blank|Mengujekids
 Amid (inálidas e nisânidas)|Emirado|dos inálidas, sob os vizires nisânidas; tomado por Saladino em maio de 1183 e dado aos artúquidas|blank|Inalids
 Artúquidas de Harput|Emirado|ramo artúquida de Harput, desde 1185|blank|Artuqids
 Artúquidas de Hasankeyf e Amid|Emirado|ramo artúquida de Hasankeyf, com Amid desde 1183|blank|Artuqids
@@ -183,3 +183,5 @@ Reino de Gao|Reino|dos reis songais|blank|Gao Empire
 Reino de Mapungubwe|Reino|no vale do Limpopo|blank|Kingdom of Mapungubwe
 Kalachuris de Tripuri|Reino|do Mahakoshal, com a capital em Tripuri, perto de Jabalpur; os últimos reis perderam o leste para os Chandelas|blank|Kalachuris of Tripuri
 Pomerélia (Sobieslau I)|Ducado|de Sobieslau I, primeiro duque conhecido da casa dos Sambórides, morto entre 1177 e 1179|blank|Sobieslaw I of Pomerania
+Mengujekidas de Divriği|Emirado|vassalo do Sultanato de Rum|blank|Mengujekids
+Erbil (begteginidas)|Emirado|da família de Zayn al-Din Ali Kuchak|blank|Gökböri

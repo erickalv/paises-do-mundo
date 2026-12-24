@@ -133,3 +133,4 @@ Trípoli_da_Líbia 13.19 32.89|1175 Trípoli e Gab;1194 Trípoli e Gab;1195 Ifr�
 Aden 45.03 12.8|1180 Iêmen aiúbida (Tur;1181 Iêmen aiúbida (Tug;1197 Iêmen aiúbida (Al-M
 Lalibela 39.04 12.03|1175 Reino Zagwe;1199 Reino Zagwe
 Koumbi_Saleh -7.97 15.77|1175 Império de Gana;1199 Império de Gana
+Divriği 38.12 39.37|1175 Mengujek;1199 Mengujek

@@ -57,6 +57,9 @@ def regras(NE):
     (Polygon([(99.5,2.8),(100.9,2.5),(101.6,2.13),(102.4,1.58),(103.0,0.98),(103.4,0.5),(103.6,-0.6),(100,-0.6)]),{'Sultanato de Malaca','Reino de Malaca'},[(1300,1458,'Costa leste de Sumatra (chefias malaias e bataks)')]),
     # Planalto de Dak Nong e Binh Phuoc: povos das montanhas na órbita do Camboja até os senhores Nguyễn chegarem ao baixo Dong Nai (1698)
     (box(106.4,11.4,108.05,12.75),{'Đại Việt (dinastia Lê)','Đại Việt (dinastia Mạc)','Đại Việt (dinastia Lê, senhores Trịnh)','Cochinchina (senhores Nguyễn)'},[(1300,1697,'@107.2,12.0')]),
+    # Norte do Peipus e margem oeste do Narva: da Estônia dinamarquesa e, desde 1346, da Ordem Teutônica até a guerra da Livônia (1558). Wikipedia: Danish Estonia, Livonian Order
+    (box(26.0,58.5,27.6,59.3),SUE|{'Suécia (União de Kalmar, sob Margarida I)','Suécia (União de Kalmar, sob Érico da Pomerânia)','Suécia (em revolta contra Érico da Pomerânia)','Suécia (União de Kalmar, sob Cristóvão da Baviera)','Suécia (União de Kalmar, sob Cristóvão III)'},[(1300,1557,'@27.0,59.3')]),
+    (Point(28.16,59.38).buffer(.045),{'República de Novgorod'},[(1300,1477,'@27.0,59.3')]),
     # Zeta alta: dos Balšić até abril de 1421, do déspota da Sérvia até 1441, de Stefan Vukčić Kosača até 1444 e de novo do déspota até Stefan Crnojević (1451). Wikipedia: Podgorica, Stefan I Crnojević, Medun
     (box(19.0,42.2,19.5,42.68),{'Império Otomano'},[(1439,1440,'Despotado da Sérvia'),(1441,1443,'Terras dos Kosača (Hum)')]),
     # Kotor: húngara (1371), veneziana (1382), bósnia (1384), autônoma de 1391 a 1420 e veneziana daí em diante; Budva e Paštrovići seguem a Zeta até 1441. Wikipedia: Kotor, Second Scutari War

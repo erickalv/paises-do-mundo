@@ -123,3 +123,4 @@ Trípoli 13.19 32.88|1200 Ifríquia;1206 Califado Alm
 Sanaa 44.2 15.35|1201 Iêmen aiúbida (Al-Mui;1202 Iêmen aiúbida (An-N;1215 Iêmen aiúbida (Al-Mas
 Lalibela 39.04 12.03|1200 Reino Zag;1224 Reino Zag
 Koumbi_Saleh -7.97 15.77|1202 Império de Gana;1203 Império Sos
+Divriği 38.12 39.37|1200 Mengujek;1224 Mengujek

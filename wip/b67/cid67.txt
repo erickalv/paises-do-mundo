@@ -1,0 +1,125 @@
+Paris 2.35 48.86|1125 Reino da Fra;1149 Reino da Fra
+Rouen 1.1 49.44|1134 Normandia (Hen;1135 Normandia (Est;1144 Normandia e Anj
+Caen -.36 49.18|1137 Normandia (Est;1138 Condado de Anjou (Geo
+Angers -.55 47.47|1128 Condado de Anjou (Ful;1129 Condado de Anjou (Geo;1144 Normandia e Anj
+Bordeaux -.58 44.84|1126 Ducado da Aquitânia (Guilherme IX;1127 Ducado da Aquitânia (Guilherme X;1137 Reino da Fra
+Arras 2.77 50.29|1126 Condado de Flandres (Car;1127 Condado de Flandres (Gui;1128 Condado de Flandres (Teo
+Rennes -1.68 48.11|1147 Ducado da Bretanha (Con
+Toulouse 1.44 43.6|1147 Condado de Toulouse (Afo;1148 Condado de Toulouse (Rai
+Aix 5.45 43.53|1130 Condado da Provença (Rai;1131 Condado da Provença (Ber;1144 Condado da Provença (Rai
+Besançon 6.02 47.24|1126 Franco-Condado (Gui;1127 Franco-Condado (Rei;1148 Franco-Condado (Bea
+Londres -.12 51.5|1134 Reino da Inglaterra (Hen;1135 Reino da Ing
+Carlisle -2.94 54.89|1135 Reino da Ing;1136 Reino da Esc
+Newcastle_norte -1.9 55.3|1138 Reino da Ing;1139 Reino da Esc
+Elgin -3.32 57.62|1129 Moray;1130 Reino da Esc
+Wigtown -4.6 54.88|1125 Galloway;1149 Galloway
+Dublin -6.3 53.35|1125 Reino de Dub;1149 Reino de Dub
+Galway -8.9 53.3|1125 Reinos ga;1149 Reinos ga
+Caernarfon -4.27 53.14|1136 Gwynedd (Gru;1137 Gwynedd (Owa
+Aberystwyth -4.08 52.41|1135 Reino da Ing;1136 Gwynedd
+Carmarthen -4.31 51.86|1145 Reino da Ing;1146 Deheubarth
+Munique 11.58 48.14|1125 Ducado da Baviera (Henrique, o N;1126 Ducado da Baviera (Henrique, o S;1138 Ducado da Baviera (Leo;1141 Ducado da Baviera (rei;1143 Ducado da Baviera (Henrique J
+Viena 16.37 48.21|1135 Marca da Áustria (Leopoldo III;1136 Marca da Áustria (Leopoldo IV;1141 Marca da Áustria (Hen
+Graz 15.44 47.07|1128 Marca da Estíria (Leo;1129 Marca da Estíria (Ota
+Brandemburgo 12.55 52.41|1126 Hevélios;1149 Hevélios (Pri
+Schwerin 11.41 53.63|1126 Obotritas (Hen;1127 Obotritas;1131 Obotritas (Nik
+Oldenburg_Holstein 10.88 54.29|1130 Obotritas;1131 Vágria;1138 Sacro Imp
+Arkona 13.4 54.55|1125 Rügen;1149 Rügen
+Praga 14.42 50.09|1125 Ducado da Boê;1149 Ducado da Boê
+Wrocław 17.03 51.11|1137 Polônia (Boleslau III;1138 Polônia (Lad;1146 Polônia (Boleslau IV
+Cracóvia 19.94 50.06|1137 Polônia (Boleslau III;1138 Polônia (Lad;1146 Polônia (Boleslau IV
+Płock 19.71 52.55|1137 Polônia (Boleslau III;1138 Mazóvia;1146 Polônia (Boleslau IV
+Poznań 16.93 52.41|1137 Polônia (Boleslau III;1138 Grande Polônia
+Gdańsk 18.65 54.35|1137 Polônia (Boleslau III;1138 Pomerélia
+Kiev 30.52 50.45|1131 Rus de Kiev;1132 Principado de Kie
+Novgorod 31.28 58.52|1131 Rus de Kiev;1132 Novgorod (prí;1136 República de Nov
+Suzdal 40.45 56.42|1131 Rus de Kiev;1132 Rostov e Suz
+Polotsk 28.79 55.49|1128 Principado de Pol;1129 Rus de Kiev;1132 Principado de Pol
+Chernihiv 31.29 51.49|1125 Chernigov;1149 Chernigov
+Halych 24.73 49.12|1140 Peremyshl;1141 Galícia (Vol
+Palermo 13.36 38.12|1126 Condado da Sic;1127 Sicília e Apú;1130 Reino da Sicília (Rog
+Salerno 14.77 40.68|1126 Ducado da Apú;1127 Sicília e Apú;1130 Reino da Sicília (Rog
+Bari 16.87 41.12|1131 Bari;1132 Reino da Sicília (Rog
+Cápua 14.21 41.11|1133 Principado de Cáp;1134 Reino da Sicília (Rog
+Nápoles 14.25 40.85|1136 Ducado de Náp;1137 Reino da Sicília (Rog
+Chieti 14.17 42.35|1139 Abruzos;1140 Reino da Sicília (Rog
+Toledo -4.02 39.86|1125 Leão e Castela (Urr;1126 Leão e Castela (Afo
+Saragoça -.88 41.65|1133 Aragão e Nav;1134 Leão e Castela (Afo;1136 Reino de Ara;1137 Coroa de Ara
+Pamplona -1.64 42.81|1133 Aragão e Nav;1134 Reino de Pam
+Barcelona 2.17 41.39|1136 Condado de Bar;1137 Coroa de Ara
+Tortosa .52 40.81|1142 Império Almorávida (Ali;1147 Valência;1148 Coroa de Ara
+Lérida .63 41.61|1148 Lérida;1149 Coroa de Ara
+Almería -2.46 36.84|1142 Império Almorávida (Ali;1146 Império Almorávida (Tas;1147 Leão e Cas
+Sevilha -5.98 37.39|1146 Império Almorávida (Tas;1147 Califado Alm
+Córdova -4.78 37.88|1147 Império Almorávida (Tas;1148 Califado Alm
+Málaga -4.42 36.72|1144 Império Almorávida (Tas;1145 Málaga
+Valência -.38 39.47|1144 Império Almorávida (Tas;1145 Valência;1147 Múrcia
+Lisboa -9.14 38.72|1142 Império Almorávida (Ali;1146 Império Almorávida (Tas;1147 Reino de Por
+Mértola -7.66 37.64|1143 Império Almorávida (Tas;1144 Mértola;1145 Badajoz;1146 Mértola
+Coimbra -8.42 40.21|1127 Condado Portucalense (Ter;1128 Condado Portucalense (Afo;1139 Reino de Por
+Zagreb 15.98 45.81|1125 Reino da Hun;1149 Reino da Hun
+Split 16.44 43.51|1132 República de Ven;1133 Reino da Hun
+Zadar 15.23 44.12|1125 República de Ven;1149 República de Ven
+Sarajevo 18.42 43.85|1136 Bósnia;1137 Reino da Hun
+Podgorica 19.26 42.44|1145 Dóclea;1146 Principado da Dóc;1149 Reino da Sér
+Atenas 23.73 37.98|1125 Império Biz;1149 Império Biz
+Konya 32.48 37.87|1125 Sultanato de Rum;1149 Sultanato de Rum
+Ancara 32.86 39.93|1126 Sultanato de Rum;1127 Emirado Dan;1143 Sultanato de Rum
+Sivas 37.02 39.75|1133 Emirado Danismêndida (Emi;1134 Emirado Danismêndida (Meh;1142 Danismêndidas de Siv
+Malatya 38.31 38.35|1141 Emirado Danismêndida (Meh;1142 Danismêndidas de Mal
+Adana 35.32 37.0|1131 Principado de Ant;1132 Armênios;1137 Império Biz
+Urfa 38.79 37.16|1130 Condado de Edessa (Joscelino I;1131 Condado de Edessa (Joscelino II;1144 Império Zênguida (Ima;1146 Império Zênguida (Nur
+Trebizonda 39.72 41.0|1125 Império Biz;1126 Trebizonda;1140 Império Biz
+Ani 43.57 40.51|1125 Reino da Geó;1126 Ani
+Tbilisi 44.8 41.7|1125 Reino da Geó;1149 Reino da Geó
+Alepo 37.16 36.2|1127 Alepo;1128 Império Zênguida (Ima;1146 Império Zênguida (Nur
+Damasco 36.3 33.51|1125 Emirado de Dam;1149 Emirado de Dam
+Homs 36.72 34.73|1137 Emirado de Dam;1138 Império Zênguida (Ima;1146 Império Zênguida (Nur
+Hama 36.75 35.13|1129 Emirado de Dam;1130 Império Zên;1133 Emirado de Dam;1135 Império Zên
+Banias 35.69 33.25|1125 Emirado de Dam;1126 Nizaris;1129 Reino de Jer;1132 Emirado de Dam;1140 Reino de Jer
+Cairo 31.24 30.05|1125 Califado Fat;1149 Califado Fat
+Jerusalém 35.23 31.78|1125 Reino de Jer;1149 Reino de Jer
+Ascalão 34.57 31.67|1125 Califado Fat;1149 Califado Fat
+Bagdá 44.37 33.31|1125 Sultanato Sel;1149 Sultanato Sel
+Mosul 43.13 36.34|1126 Mosul (Aqs;1127 Império Zênguida (Ima;1146 Mosul (zên
+Shiraz 52.53 29.6|1147 Sultanato Sel;1148 Fars
+Isfahan 51.67 32.65|1125 Sultanato Sel;1149 Sultanato Sel
+Merv 61.83 37.6|1125 Grande Império Sel;1149 Grande Império Sel
+Ghazni 68.42 33.55|1147 Império Gaz;1148 Reino Ghú;1149 Império Gaz
+Samarcanda 66.97 39.65|1140 Canato Caracânida (vassalo sel;1141 Canato Caracânida (vassalo dos
+Urgench 59.15 42.3|1126 Corásmia (Qut;1127 Corásmia (Ats
+Kashgar 75.99 39.47|1133 Canato Car;1134 Kara Khi
+Bishkek 74.6 42.87|1133 Canato Car;1134 Kara Khi
+Lahore 74.34 31.55|1125 Império Gaz;1149 Império Gaz
+Multan 71.47 30.2|1125 Emirado de Mul;1149 Emirado de Mul
+Délhi 77.21 28.65|1125 Tomaras;1149 Tomaras
+Ujjain 75.78 23.18|1135 Reino Par;1136 Reino Sol;1144 Reino Par
+Malda 88.14 25.0|1125 Império Pala;1149 Império Pala
+Daca 90.41 23.71|1125 Vanga;1149 Vanga
+Kalyani 77.0 17.87|1125 Império Chaluk;1149 Império Chaluk
+Vijayawada 80.63 16.51|1131 Vengi;1132 Chodas
+Thanjavur 79.13 10.79|1125 Império Cho;1149 Império Cho
+Polonnaruwa 81.0 7.94|1131 Reino de Polonnaruwa (Vik;1132 Reino de Polonnaruwa (Gaj
+Pagan 94.86 21.17|1125 Reino de Pag;1149 Reino de Pag
+Angkor 103.87 13.41|1125 Império Khm;1149 Império Khm
+Vijaya 109.1 13.92|1144 Champa;1145 Champa (ocu;1149 Champa
+Hanói 105.85 21.03|1125 Đại Việt (dinastia Lý;1149 Đại Việt (dinastia Lý
+Pequim 116.4 39.9|1125 Dinastia Song;1126 Dinastia Jin;1149 Dinastia Jin
+Taiyuan 112.55 37.87|1125 Dinastia Song;1126 Dinastia Jin
+Kaifeng 114.35 34.8|1129 Dinastia Song;1130 Da Qi;1137 Dinastia Jin;1139 Dinastia Song;1140 Dinastia Jin
+Jinan 117.0 36.65|1127 Dinastia Song;1128 Dinastia Jin;1130 Da Qi;1137 Dinastia Jin
+Xian 108.94 34.26|1129 Dinastia Song;1130 Dinastia Jin;1131 Da Qi;1137 Dinastia Jin;1139 Dinastia Song;1140 Dinastia Jin
+Hangzhou 120.16 30.25|1125 Dinastia Song;1149 Dinastia Song
+Xining 101.77 36.62|1130 Dinastia Song;1131 Dinastia Jin;1136 Xia
+Sanaa 44.2 15.36|1125 Sanaa (ham;1149 Sanaa (ham
+Taizz 44.02 13.58|1137 Reino Sul;1138 Áden
+Marraquexe -8.0 31.63|1142 Império Almorávida (Ali;1146 Império Almorávida (Tas;1147 Califado Alm
+Tinmel -8.23 30.98|1129 Almóadas;1130 Califado Alm
+Fez -5.0 34.03|1145 Império Alm;1146 Califado Alm
+Argel 3.06 36.75|1144 Império Alm;1145 Reino Ham
+Túnis 10.17 36.8|1127 Túnis;1128 Reino Ham;1149 Túnis
+Mahdia 11.03 35.5|1147 Reino Zir;1148 Reino da África
+Djerba 10.86 33.87|1134 Reino Zir;1135 Reino da África
+Trípoli_da_Líbia 13.19 32.89|1145 Trípoli;1146 Reino da África
+Lalibela 39.04 12.03|1136 Reino da Eti;1137 Reino Zag
+Koumbi_Saleh -7.97 15.77|1125 Império de Gana;1149 Império de Gana

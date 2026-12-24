@@ -85,7 +85,8 @@ muda('anat',"""1250-1253 ru, 1254-1264 tz, 1265-1274 pv: Sinop
 1250-1267 atq, 1268-1274 mm: Antakya;İskenderun
 1250-1259 ayd, 1260-1274 il: Urfa;Viranşehir;Siverek
 1250-1259 ayd, 1260-1274 il: Diyarbakır
-1250-1274 ru: Kahta;Divriği""")
+1250-1274 ru: Kahta
+1250-1251 dv_, 1252-1274 ru: Divriği""")
 # Iraque: o califado abássida até fevereiro de 1258; Mosul de Badr al-Din Lu'lu' e do filho até 1262
 muda('basra',"""1250-1257 ab, 1258-1274 il: Basra;Az Zubayr;Al-Qurnah;Al-Faw;Nasiriyah;Shatrah;Al-Rumaila;Al-Majar;Kut;Ad Diwaniyah;Najaf;Karbala;Hillah;Ali al-Gharbi;Amarah;Samawah;Al-Rumaitha;Baghdad;Badra;Samarra;Tikrit;Khanaqin;Ana;Kirkuk;Erbil
 1250-1261 lu, 1262-1274 il: Mosul;Sinjar;Zakho""")

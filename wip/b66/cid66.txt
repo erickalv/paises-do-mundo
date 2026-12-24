@@ -97,3 +97,5 @@ Mahdia 11.03 35.5|1153 Reino da África (Rog;1154 Reino da África (Gui;1160 Cal
 Trípoli_da_Líbia 13.19 32.89|1153 Reino da África (Rog;1157 Reino da África (Gui;1158 Trípoli (Ban;1160 Califado Alm;1174 Trípoli e Gab
 Lalibela 39.04 12.03|1150 Reino Zagwe;1174 Reino Zagwe
 Koumbi_Saleh -7.97 15.77|1150 Império de Gana;1174 Império de Gana
+Divriği 38.12 39.37|1150 Mengujek;1174 Mengujek
+Multan 71.47 30.2|1150 Emirado de Multan;1174 Emirado de Multan

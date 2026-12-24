@@ -113,6 +113,9 @@ muda('india',"""1150-1151 tm, 1152-1174 cm_: Delhi;Gurgaon;Bulandshahr;Palwal;Al
 1150-1161 pl_, 1162-1174 gv_: Gaya;Patna
 1150-1161 pl_, 1162-1174 sn_: Bhagalpur;Deoghar
 1150-1174 sk_: Indore;Ujjain;Dhar;Ratlam;Guna;Mandsaur;Rajgarh;Vidisha""")
+# Multan ismaelita e independente dos gaznévidas de 1030 até Muizz al-Din (1175); o Indo médio dos gaznévidas
+muda('india','''1150-1174 mu_: Multan;Khanewal;Muzaffargarh;Shujabad;Leiah;Dera Ghazi Khan
+1150-1174 gz: Dera Ismail Khan;Bhakkar''')
 # Decão: os Chalukyas de Kalyani até Bijjala tomar a capital (1157); os Kakatiyas vassalos ficam com o nome próprio
 tudo('india','kl_','1150-1156 wc_, 1157-1174 kl_')
 muda('india','1150-1156 wc_, 1157-1174 kka: Nandyal;Gooty;Anantapur;Kurnool')
@@ -135,6 +138,7 @@ muda('tun',"""1150-1158 kb_, 1159-1174 al_: Tunis;Nabeul;Zaghouan
 1150-1157 si, 1158-1159 sr_, 1160-1174 al_: Gabès
 1150-1159 sr_, 1160-1174 al_: Médenine;Tataouine""")
 linha('tun','TN','si 1150-1159, al_ 1160-1174: Mahdia@35.505,11.062')
+linha('tun','TN','si 1150-1157, sr_ 1158-1159, al_ 1160-1174: Houmt Souk@33.87,10.86')
 muda('fezzan',"""1150-1157 si, 1158-1159 mt_, 1160-1173 al_, 1174 qq_: Tripoli;Misrata
 1150-1173 o, 1174 qq_: Gharyan;Bani Walid;Ghadamis""")
 o=open('pontos66.txt','w'); o.write('# Quem mandava em cada cidade em 31/12, 1150-1174 (região|países|facção|anos|cidades). Gerado por geraponto.py.\n')

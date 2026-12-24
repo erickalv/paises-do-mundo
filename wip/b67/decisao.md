@@ -1,0 +1,42 @@
+# 2026-12-XX: bloco 1125–1149 do mapa novo
+**Contexto:** décima primeira parte da etapa 4. Mesmo método do bloco 1150–1174: cada ano é uma divisão completa do mundo, feita para trás a partir de 1150, com linhas do OpenHistoricalMap, da Cliopatria e do Natural Earth e zonas por cidade. Situação em 31/dez. Fontes dos textos: Wikipedia em inglês.
+
+## Europa ocidental
+- **Normandia:** de Estêvão até Geoffrey de Anjou tomar Rouen (1144); Caen e o oeste já angevinos desde 1138.
+- **Aquitânia** do rei da França desde o casamento de Leonor (julho de 1137).
+- **Guerra civil inglesa:** o oeste da imperatriz Matilde não aparece à parte, porque os castelos mudavam de mão todo ano. Cumbria escocesa desde 1136 e Nortúmbria desde o tratado de Durham (1139).
+- **Moray** próprio até a batalha de Stracathro (1130). **Galloway** de Fergus.
+- **Gales:** a revolta de 1136 devolve Ceredigion a Gwynedd; Carmarthen volta a Deheubarth em 1146.
+- **Aragão e Navarra** juntos até a morte de Afonso I (1134). Saragoça fica com Castela de 1134 a 1136, porque Ramiro II a entregou a Afonso VII. União com Barcelona em 1137.
+- **Portugal:** condado até 1139 (o título de rei vale desde Ourique; o reconhecimento é de 1143). Lisboa em outubro de 1147.
+- **Fim dos almorávidas em al-Andalus:** de 1144 a 1148 cada cidade tem seu senhor. Só aparecem os que a fonte situa com data: Mértola, Badajoz, Málaga, Valência e Múrcia. Córdova almóada desde 1148. Almería castelhana desde outubro de 1147.
+
+## Império e Itália
+- **Baviera** muda de mão em 1126, 1138, 1141 e 1143. **Saxônia** não aparece à parte, como nos blocos seguintes.
+- **Obotritas:** Henrique de Lübeck até 1127; anos de disputa sem nome de príncipe; Niklot e Pribislau desde 1131. A Vágria entra no Império em 1138–1139.
+- **Rogério II:** Apúlia em 1127, rei em dezembro de 1130, Bari em 1132, Cápua em 1134, Nápoles no fim de 1137, Abruzos em 1140. As perdas passageiras de 1137 (campanha de Lotário III) não aparecem, porque ele retomou quase tudo no mesmo ano.
+
+## Europa central e oriental
+- **Polônia** dividida em 1138 entre os filhos de Boleslau III; Ladislau II expulso em 1146.
+- **Rus de Kiev** una até a morte de Mstislau (1132). **Polotsk** ocupada de 1129 a 1132. **Novgorod** república desde maio de 1136. Galícia una com Volodymyrko desde 1141.
+- **Bósnia** húngara desde cerca de 1137: data aproximada.
+
+## Ásia
+- **Zengi:** Mosul em 1127, Alepo em 1128, Hama em 1130 e de novo em 1135, Homs em 1138, Edessa em dezembro de 1144. Com a morte dele (1146), Alepo fica com Nur al-Din e Mosul com Sayf al-Din Ghazi.
+- **Banias:** dos nizaris de 1126 a 1129, franca até 1132, de Damasco até 1140 e franca depois.
+- **Anatólia:** Ancara danismêndida de 1127 a 1143. Os danismêndidas partem-se em 1142. **Trebizonda** de Constantino Gabras de 1126 a 1140. **Cilícia** bizantina desde a campanha de João II (1137).
+- **Kara Khitai:** Yelü Dashi em Kedun de 1124 a 1130, no Emil depois, em Balasagun por volta de 1134 (a data varia entre 1132 e 1134). Samarcanda vassala desde Qatwan (setembro de 1141).
+- **China:** Pequim (Yan) dos Song só de 1123 a 1125; Taiyuan caiu em setembro de 1126 e Kaifeng em janeiro de 1127. O recuo é traçado por província, ano a ano: Hebei em 1127–1128, Shandong em 1128–1129, Henan em 1130, Shaanxi depois de Fuping (1130). **Da Qi** de Liu Yu de 1130 a 1137. Henan e Shaanxi devolvidos aos Song em 1139 e retomados em 1140. As linhas entre Song e Jin desses anos são soltas.
+- **Champa** com ocupação khmer de Vijaya de 1145 a 1149.
+- **Bengala:** Palas no norte e no Bihar, dinastia Varman em Vanga; os Sena ainda como senhores locais, sem limites conhecidos.
+- **Vengi** sob os Chalukyas de Kalyani até cerca de 1132; a volta dos Cholas é aproximada.
+- **Ghazni** tomada por Sayf al-Din Suri em 1148 e retomada por Bahram Shah em 1149.
+
+## África
+- **Almóadas:** só o Alto Atlas (Tinmel) até 1130; o avanço até Marraquexe (março de 1147) segue as cidades com data conhecida.
+- **Costa siciliana:** Djerba em 1135, Trípoli em 1146, Mahdia, Sousse e Sfax em 1148.
+- **Etiópia:** os Zagwe são postos em cerca de 1137, a data tradicional; antes, "fim da dinastia axumita".
+- **Toltecas de Tula:** fora do mapa, como no bloco 1150–1174: a queda é posta por volta de 1150, sem limites conhecidos.
+
+## Provas
+@PROVA@

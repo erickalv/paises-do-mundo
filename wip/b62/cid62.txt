@@ -73,3 +73,4 @@ Dambadeniya 80.15 7.37|1250 Reino de Dam;1271 Reino de Dam
 Bagan 94.87 21.17|1250 Reino de Pag;1274 Reino de Pag
 Lalibela 39.05 12.03|1269 Reino Zag;1270 Império Et
 Novgorod 31.27 58.52|1250 República de Nov;1274 República de Nov
+Divriği 38.12 39.37|1250 Mengujek;1251 Mengujek;1252 Sultanato de Rum

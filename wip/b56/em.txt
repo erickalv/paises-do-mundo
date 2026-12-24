@@ -96,6 +96,32 @@ remenda 1660 1682 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Ca
 remenda 1683 1692 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.45
 remenda 1693 1694 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.85
 remenda 1695 1697 Cochinchina (senhores Nguyễn)/Đại Việt ( -> Reino do Camboja 0.56
+remenda 1400 1411 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.18
+remenda 1412 1424 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.18
+remenda 1425 1433 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.18
+remenda 1434 1439 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.18
+remenda 1440 1447 Reino da Suécia (Carlos Knutsson)/Reino  -> Livônia (Ordem Teutônica) 0.18
+remenda 1400 1411 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1412 1424 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1425 1430 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1431 1431 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1432 1433 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1434 1434 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1435 1436 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1437 1437 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1438 1439 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1440 1447 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1448 1449 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1450 1451 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1452 1456 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1457 1462 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1463 1463 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1464 1466 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1467 1469 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1470 1471 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1472 1473 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1474 1474 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
+remenda 1475 1477 República de Novgorod -> Livônia (Ordem Teutônica) 0.0
 remenda 1439 1440 Império Otomano -> Despotado da Sérvia 0.16
 remenda 1441 1441 Império Otomano -> Terras dos Kosača (Hum) 0.16
 remenda 1442 1442 Império Otomano -> Terras dos Kosača (Hum) 0.15
@@ -310,12 +336,14 @@ remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Canato de Tiumen
 remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
 remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
 remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
-remenda 1409 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1409 1411 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
+remenda 1412 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> República de Novgorod 1.67
 remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
 remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
 remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
 remenda 1409 1410 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
-remenda 1411 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1411 1411 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
+remenda 1412 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.65
 remenda 1400 1400 Grande Horda Nogai -> Horda de Ouro 5.94
 remenda 1401 1403 Grande Horda Nogai -> Horda de Ouro 5.94
 remenda 1404 1405 Grande Horda Nogai -> Horda de Ouro 5.94
@@ -363,21 +391,25 @@ remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 
 remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
 remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
 remenda 1409 1410 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
-remenda 1411 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1411 1411 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
+remenda 1412 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Terra de Vyatka 3.62
 remenda 1400 1400 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
 remenda 1401 1403 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
 remenda 1404 1408 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
 remenda 1409 1410 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
-remenda 1411 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1411 1411 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
+remenda 1412 1424 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grande Perm 8.37
 remenda 1400 1400 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
 remenda 1401 1403 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
 remenda 1404 1408 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
-remenda 1409 1424 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
+remenda 1409 1411 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
+remenda 1412 1424 Grão-Principado de Moscou/República de N -> República de Pskov 0.5
 remenda 1400 1400 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1401 1403 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1404 1408 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1409 1410 Grão-Principado de Moscou -> República de Pskov 0.03
-remenda 1411 1424 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1411 1411 Grão-Principado de Moscou -> República de Pskov 0.03
+remenda 1412 1424 Grão-Principado de Moscou -> República de Pskov 0.03
 remenda 1400 1414 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
 remenda 1415 1423 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
 remenda 1424 1424 Sultanato de Délhi (dinastia Lodi)/Sulta -> Mogulistão 0.07
@@ -417,10 +449,15 @@ remenda 1400 1400 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1401 1403 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1404 1408 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1409 1410 Grão-Ducado da Lituânia -> República de Novgorod 0.29
-remenda 1411 1424 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1411 1411 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1412 1424 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1450 1451 Grão-Ducado da Lituânia -> República de Novgorod 0.29
-remenda 1452 1462 Grão-Ducado da Lituânia -> República de Novgorod 0.29
-remenda 1463 1471 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1452 1456 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1457 1462 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1463 1463 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1464 1466 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1467 1469 Grão-Ducado da Lituânia -> República de Novgorod 0.29
+remenda 1470 1471 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1472 1473 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1474 1474 Grão-Ducado da Lituânia -> República de Novgorod 0.29
 remenda 1475 1477 Grão-Ducado da Lituânia -> República de Novgorod 0.29
@@ -433,7 +470,8 @@ remenda 1400 1400 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1401 1403 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1404 1408 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1409 1410 Grão-Principado de Moscou -> República de Novgorod 0.36
-remenda 1411 1424 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1411 1411 Grão-Principado de Moscou -> República de Novgorod 0.36
+remenda 1412 1424 Grão-Principado de Moscou -> República de Novgorod 0.36
 remenda 1400 1400 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
 remenda 1401 1401 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
 remenda 1413 1413 Império Otomano -> Ducado de Atenas (Acciaiuoli) 0.07
@@ -491,3 +529,109 @@ remenda 1409 1412 Grande Horda Nogai -> Horda de Ouro 51.4
 remenda 1413 1424 Grande Horda Nogai -> Horda de Ouro 51.4
 remenda 1400 1400 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
 remenda 1401 1403 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
+remenda 1404 1405 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
+remenda 1406 1408 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
+remenda 1409 1412 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
+remenda 1413 1419 Canato de Sibir/Canato de Tiumen (Abu'l- -> Horda de Ouro 88.83
+remenda 1400 1424 Hada (jurchéns)/Hoifa (jurchéns)/Ula (ju -> Tribos jurchéns 8.56
+remenda 1400 1400 Canato Cazaque -> Mogulistão 5.2
+remenda 1401 1403 Canato Cazaque -> Mogulistão 5.2
+remenda 1404 1405 Canato Cazaque -> Mogulistão 5.2
+remenda 1406 1408 Canato Cazaque -> Mogulistão 5.2
+remenda 1409 1412 Canato Cazaque -> Mogulistão 5.2
+remenda 1413 1414 Canato Cazaque -> Mogulistão 5.2
+remenda 1415 1423 Canato Cazaque -> Mogulistão 5.2
+remenda 1424 1424 Canato Cazaque -> Mogulistão 5.2
+remenda 1400 1414 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1415 1423 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1424 1424 Sultanato de Délhi (dinastia Lodi) -> Chefias do Bundelkhand (bundelas e outros rajaputros) 1.05
+remenda 1400 1400 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1401 1403 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1404 1405 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1406 1408 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1409 1412 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1413 1419 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1420 1424 Canato de Cazã -> Horda de Ouro 5.5
+remenda 1400 1400 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1401 1403 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1404 1405 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1406 1408 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1409 1410 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1411 1411 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1412 1412 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1413 1419 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1420 1424 Grão-Principado de Moscou -> Horda de Ouro 0.29
+remenda 1450 1451 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1452 1462 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1463 1464 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1465 1471 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1472 1473 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1474 1474 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1475 1477 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1478 1483 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1484 1484 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1485 1488 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1489 1493 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1494 1499 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1500 1501 Grão-Principado de Moscou -> Grande Horda 0.29
+remenda 1502 1502 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1503 1503 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1504 1505 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1506 1509 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1510 1510 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1511 1511 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1512 1512 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1513 1513 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1514 1519 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1520 1520 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1521 1524 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1525 1534 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1535 1546 Grão-Principado de Moscou -> Canato de Astracã 0.29
+remenda 1400 1400 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1401 1403 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1404 1405 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1406 1408 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1409 1410 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1411 1411 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1412 1412 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1413 1419 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1420 1424 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1450 1451 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1452 1462 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1463 1464 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1465 1471 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1472 1473 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1474 1474 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1475 1477 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1478 1483 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1484 1484 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1485 1488 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1489 1493 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1494 1499 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1500 1501 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1502 1502 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1503 1503 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1504 1505 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1506 1509 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1510 1510 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1511 1511 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1512 1512 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1513 1513 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1514 1519 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1520 1520 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1521 1524 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1525 1534 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1535 1546 Grão-Principado de Moscou -> Bashkíria (tribos bashkires) 0.24
+remenda 1400 1424 Império do Mali -> Tribos mouras e árabes (Hodh e Azawad) 5.88
+remenda 1415 1424 Sultanato de Bengala (dinastia Ilyas Sha -> Sultanato de Bengala (casa de Raja Ganesha) 1.54
+remenda 1400 1405 Reino de Toungoo (Birmânia) -> Reino de Laungkyet (Arracão) 1.03
+remenda 1406 1424 Reino de Toungoo (Birmânia) -> Arracão (disputado entre Ava e Pegu) 1.03
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 0.98
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 1.05
+remenda resto 1400 1424 Marquesado de Saluzzo (França) 0.0023
+remenda resto 1400 1424 Cuba (Espanha) 0.0056
+remenda resto 1400 1424 Frísia (governo do duque da Saxônia) 0.0033
+remenda resto 1400 1424 Pérsia 0.0005
+linha solta em mais 74 formas
+religião estendida para trás em 83 territórios
+31076 formas 3427 entidades
