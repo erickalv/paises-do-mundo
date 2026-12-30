@@ -4,3 +4,4 @@ rasterio
 numpy
 scipy
 pillow
+mapbox_earcut
