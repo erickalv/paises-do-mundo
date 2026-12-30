@@ -999,6 +999,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
 
     /** colours and borders of the globe; [at] and [main] = false are for the left side of the curtain */
+    /** the map is showing some territory in the softer yellow (the legend only explains a colour that is on screen) */
+    var mapHasSubs by mutableStateOf(false)
+        private set
+
     fun style(dotEntities: IntArray, at: Int = this.year, main: Boolean = true): Style {
         val n = data.pieceIds.size
         val theme = ui
@@ -1024,6 +1028,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             info.units.indices.filter { i -> i !in pickCodes0 && info.units[i].name.isNotEmpty() && rulers.any { r -> rules(r, info.units[i]) } }.toSet()
         }
         val subPieces = if (info != null && info.snap < 0 && subCodes.isNotEmpty()) info.unitOfPiece.indices.filter { info.unitOfPiece[it] in subCodes }.toSet() else emptySet()
+        if (main) mapHasSubs = subCodes.isNotEmpty() || new2.any { u -> u.name !in pickNames && rulers.any { r -> rules(r, u) } }
         val fcol = if (info != null && filters.isNotEmpty()) filterColors(info, year) else null
         val ucol = if (info != null && fcol == null && colorLand) unitColors(info, year) else null
         val fills2 = HashMap<String, FloatArray>()

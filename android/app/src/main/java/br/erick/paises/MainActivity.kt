@@ -291,7 +291,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 val b = it.boundsInRoot()
                 host.sideButtons = android.graphics.RectF(b.left, b.top, b.right, b.bottom)
             })
-            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty() && !model.sideOpen) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
+            if (model.mode == Mode.HISTORY && (model.filters.isNotEmpty() || model.cardPick() != null) && !model.sideOpen) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
             Column(Modifier.align(Alignment.BottomCenter)) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
