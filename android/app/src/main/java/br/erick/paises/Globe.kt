@@ -1007,7 +1007,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 // History: the name inside the territory, without flag (flags are for the game, or the option), and only when
                 // it fits; a long name may run a little past the borders or take two lines, and a tiny territory has it beside
                 val r0 = sqrt(it.sr / PI) * R
-                val fitW = r0 * 2.4
+                // an empire seen from afar is a single name: it may run further past the borders, and always shows just before its states do
+                val whole = it.span < 0
+                val fitW = if (!whole) r0 * 2.4 else if (R > 480 * d) Double.MAX_VALUE else if (r0 >= 14 * d) r0 * 4 else r0 * 2.4
                 fun wOf(t: String, p: Paint, k: String) = nameW.get(k + t) ?: p.measureText(t).also { v -> nameW.put(k + t, v) }
                 val nw = wOf(it.name, nameText, "")
                 val fb = if (flagsOn) flag(it.flag) else null
@@ -1031,16 +1033,16 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                     canvas.drawText(it.name, tx, by, nameHalo); canvas.drawText(it.name, tx, by, nameText)
                     continue
                 }
-                var names = listOf(it.name)
-                if (nw + 8 * d > fitW) {
-                    // two lines, broken at the space nearest the middle
-                    val sp = it.name.indices.filter { i -> it.name[i] == ' ' }.minByOrNull { i -> abs(i - it.name.length / 2) } ?: continue
-                    val two = listOf(it.name.substring(0, sp), it.name.substring(sp + 1))
-                    if (two.any { l -> wOf(l, nameText, "") + 8 * d > fitW }) continue
-                    names = two
+                fun fits(l: List<String>, w: Double) = l.all { t -> wOf(t, nameText, "") + 8 * d <= w }
+                val names = if (nw + 8 * d <= r0 * 2.4) listOf(it.name) else {
+                    // two lines, broken at the space nearest the middle; an empire of three words can take three
+                    val sp = it.name.indices.filter { i -> it.name[i] == ' ' }.minByOrNull { i -> abs(i - it.name.length / 2) }
+                    val two = if (sp == null) listOf(it.name) else listOf(it.name.substring(0, sp), it.name.substring(sp + 1))
+                    val words = it.name.split(' ')
+                    if (fits(two, fitW)) two else if (whole && words.size == 3 && fits(words, fitW)) words else continue
                 }
                 // second and third lines (a note from the name, then its years), each only when it fits
-                val lines = listOfNotNull(it.sub, it.years).filter { l -> wOf(l, nameSub, "\u0002") + 8 * d <= fitW }
+                val lines = listOfNotNull(it.sub, it.years).filter { l -> wOf(l, nameSub, "\u0002") + 8 * d <= r0 * 2.4 }
                 val sl = nameSub.textSize + 2 * d
                 val nh = lh + (names.size - 1) * (lh + 1 * d)
                 val sh = lines.size * sl

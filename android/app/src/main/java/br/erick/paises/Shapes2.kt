@@ -48,6 +48,20 @@ class Pieces2(
         return false
     }
 
+    /** soma em [out] a área da peça na esfera de raio 1 e o centro dela vezes a área: [área, x, y, z] */
+    fun addArea(p: Int, out: DoubleArray) {
+        val b = vFrom[p]
+        for (i in tFrom[p] until tFrom[p + 1] step 3) {
+            val u = b + (tri[i].toInt() and 0xFFFF); val v = b + (tri[i + 1].toInt() and 0xFFFF); val w = b + (tri[i + 2].toInt() and 0xFFFF)
+            val wx = (vx[w].toInt() and 0xFF).toDouble(); val wy = (vy[w].toInt() and 0xFF).toDouble()
+            val lon = Math.toRadians((lon0(p) + ((vx[u].toInt() and 0xFF) + (vx[v].toInt() and 0xFF) + wx) / 3) / 100)
+            val lat = Math.toRadians((lat0(p) + ((vy[u].toInt() and 0xFF) + (vy[v].toInt() and 0xFF) + wy) / 3) / 100)
+            val rad = Math.toRadians(0.01)
+            val a = kotlin.math.abs(side(u, v, wx, wy)) / 2 * rad * rad * cos(lat)
+            out[0] += a; out[1] += a * cos(lat) * cos(lon); out[2] += a * cos(lat) * kotlin.math.sin(lon); out[3] += a * kotlin.math.sin(lat)
+        }
+    }
+
     private fun side(i: Int, j: Int, x: Double, y: Double): Double {
         val ix = vx[i].toInt() and 0xFF; val iy = vy[i].toInt() and 0xFF
         return ((vx[j].toInt() and 0xFF) - ix) * (y - iy) - ((vy[j].toInt() and 0xFF) - iy) * (x - ix)
@@ -348,6 +362,13 @@ class Map2(
     fun nextStretches(y: Int, dir: Int, n: Int): List<Int> {
         val i = stretch(y)
         return (1..n).mapNotNull { k -> if (dir > 0) starts.getOrNull(i + k) else starts.getOrNull(i - k + 1)?.minus(1) }.filter { it in years }
+    }
+
+    /** o que fica dentro do império [group] nos territórios que ele tem só em parte: ver [Pieces2.addArea] */
+    fun partsArea(group: Group, y: Int): DoubleArray {
+        val out = DoubleArray(4)
+        for (s in shapesAt(y)) if (s.part == group.id && cards[s.key]?.names?.at(y)?.let { group.hasPart(it, y) } == true) for (p in s.pieces) s.pool.addArea(p, out)
+        return out
     }
 
     /** formas do ano, das de baixo para as de cima */
