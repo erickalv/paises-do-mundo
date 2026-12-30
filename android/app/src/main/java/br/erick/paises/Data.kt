@@ -343,11 +343,13 @@ class GeoData(ctx: Context) {
             Territory(n, flags[n] ?: "blank", m)
         }.sortedBy { it.norm }
     }
-    /** reads everything the History tab needs on first use; call it off the main thread */
-    fun warmHistory() {
-        // each step by itself: one that fails does not leave the others to be read later by the screen
-        for (step in listOf<() -> Unit>({ map2 }, { leaderOf("", 0) }, { religionValues() }, { territories }, { unitsOn(histTo) }))
-            try { step() } catch (e: Exception) { android.util.Log.e("Paises", "dados da História", e) }
+    /** what the History tab needs to show up: the new map and the names of the last year; call it off the main thread */
+    fun warmMap() = warm({ map2 }, { unitsOn(histTo) })
+    /** the rest (leaders, forms of government, religion, search list), read after the tab can open; off the main thread too */
+    fun warmLists() = warm({ leaderOf("", 0) }, { religionValues() }, { territories })
+    // each step by itself: one that fails does not leave the others to be read later by the screen
+    private fun warm(vararg steps: () -> Unit) {
+        for (step in steps) try { step() } catch (e: Exception) { android.util.Log.e("Paises", "dados da História", e) }
     }
 
     private val lookup = HashMap<String, String>()

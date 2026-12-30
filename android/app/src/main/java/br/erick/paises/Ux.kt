@@ -1,5 +1,6 @@
 package br.erick.paises
 
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Switch
 import androidx.compose.foundation.focusable
@@ -166,19 +167,22 @@ private fun letters(s: Float) = pathOf(s) { m(5f, 18f, it); l(12f, 5f, it); l(19
 fun NavBar(model: AppModel) {
     Row(Modifier.fillMaxWidth().background(Sheet).swallow().navigationBarsPadding().height(60.dp)) {
         NavItem("Jogar", model.mode == Mode.START && !model.historyPending && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
-        NavItem("História", (model.mode == Mode.HISTORY || model.historyPending) && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
+        NavItem("História", (model.mode == Mode.HISTORY || model.historyPending) && !model.optionsOpen, Modifier.weight(1f), ::clock, busy = model.historyPending) { model.showHistory() }
         NavItem("Opções", model.optionsOpen, Modifier.weight(1f), ::sliders) { model.playing = false; model.optionsPage = null; model.optionsOpen = true }
     }
 }
 
 @Composable
-private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float) -> Path, onClick: () -> Unit) {
+private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float) -> Path, busy: Boolean = false, onClick: () -> Unit) {
     Column(
-        modifier.height(60.dp).selectable(selected = on, interactionSource = remember { MutableInteractionSource() }, indication = null, role = Role.Tab, onClick = onClick),
+        modifier.height(60.dp).selectable(selected = on, interactionSource = remember { MutableInteractionSource() }, indication = null, role = Role.Tab, onClick = onClick)
+            .semantics { if (busy) stateDescription = "abrindo"; if (busy) liveRegion = LiveRegionMode.Polite },
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
     ) {
         Box(Modifier.size(width = 60.dp, height = 30.dp).clip(CircleShape).background(if (on) Surface2 else Color.Transparent), contentAlignment = Alignment.Center) {
-            Ico(20.dp, if (on) Gold else Muted) { icon(it) }
+            // still being read: a small turning ring in place of the icon
+            if (busy) CircularProgressIndicator(Modifier.size(18.dp).clearAndSetSemantics {}, color = Gold, strokeWidth = 2.dp)
+            else Ico(20.dp, if (on) Gold else Muted) { icon(it) }
         }
         Text(label, color = if (on) TextC else Muted, fontSize = Type.caption, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium, maxLines = 1)
     }
@@ -417,15 +421,17 @@ fun PlaceCard(model: AppModel) {
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
 
     val owner = pk.owner
+    // tapped in the first moments: what is still being read shows up when it arrives
+    val lists = model.listsReady
     val main = listOfNotNull(
-        data.kindOf(pk.name, year)?.let { "Forma de Estado" to it },
-        data.systemOf(pk.name, year)?.let { "Sistema de governo" to it },
+        (if (lists) data.kindOf(pk.name, year) else null)?.let { "Forma de Estado" to it },
+        (if (lists) data.systemOf(pk.name, year) else null)?.let { "Sistema de governo" to it },
         owner?.let { if (it.first().isLowerCase()) "Situação" to it.replaceFirstChar { c -> c.uppercaseChar() } else "Pertence a" to it },
     )
     val rest = listOfNotNull(
-        data.headOf(pk.name, year)?.let { (data.headTitleOf(pk.name, year) ?: "Chefe de Estado") to it },
-        data.leaderOf(pk.name, year)?.let { (data.titleOf(pk.name, year) ?: "Líder") to it },
-        data.religionOf(pk.name, year)?.let { "Religião" to it },
+        (if (lists) data.headOf(pk.name, year) else null)?.let { (data.headTitleOf(pk.name, year) ?: "Chefe de Estado") to it },
+        (if (lists) data.leaderOf(pk.name, year) else null)?.let { (data.titleOf(pk.name, year) ?: "Líder") to it },
+        (if (lists) data.religionOf(pk.name, year) else null)?.let { "Religião" to it },
         pk.period?.let { "No mapa" to it },
     )
     val rows = if (more) main + rest else main
@@ -450,6 +456,7 @@ fun PlaceCard(model: AppModel) {
                 Text(k, color = Muted, fontSize = Type.label, modifier = Modifier.weight(.44f))
                 Text(v, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.56f), textAlign = TextAlign.End)
             }
+            if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(vertical = 3.dp).semantics { liveRegion = LiveRegionMode.Polite })
         }
         if (more) {
             Text("Quem governou aqui", color = TextC, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 6.dp, bottom = 6.dp))

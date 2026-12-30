@@ -255,11 +255,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** how far the game goes: index in LEVELS */
     var level by mutableStateOf(prefs.getInt("level", 0).coerceIn(0, LEVELS.lastIndex))
         private set
-    fun pickLevel(l: Int) { level = l; prefs.edit().putInt("level", l).apply() }
+    fun pickLevel(l: Int) { historyPending = false; level = l; prefs.edit().putInt("level", l).apply() }
     /** what the game asks for */
     var quiz by mutableStateOf(Quiz.entries.getOrElse(prefs.getInt("quiz", 0)) { Quiz.NAMES })
         private set
-    fun pickQuiz(q: Quiz) { quiz = q; prefs.edit().putInt("quiz", q.ordinal).apply() }
+    fun pickQuiz(q: Quiz) { historyPending = false; quiz = q; prefs.edit().putInt("quiz", q.ordinal).apply() }
     /** whether this way of playing has a clue for the place */
     private fun asks(e: Entity) = when (quiz) {
         Quiz.NAMES -> true
@@ -389,7 +389,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private var leaderCache: List<LeaderCard> = emptyList()
     /** biggest territories first (the order they are drawn in) */
     fun leaders(): List<LeaderCard> {
-        if (mode != Mode.HISTORY || !showLeaders) return emptyList()
+        if (mode != Mode.HISTORY || !showLeaders || !listsReady) return emptyList()
         if (leaderKey != year) {
             leaderKey = year
             val units = data.unitsOn(year).sortedByDescending { it.sr }
@@ -463,12 +463,21 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun showJogar() { historyPending = false; todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (!historyReady) historyPending = true else openHistory() }
     private fun openHistory() { if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
-    /** the data of the History tab is read in the background when the app opens; until then the tab only shows that it is loading */
+    /** the History map is read in the background when the app opens; a tap on the tab before that waits, with a sign on the tab */
     var historyReady = false
         private set
     /** the user is waiting for the History tab */
     var historyPending by mutableStateOf(false)
         private set
+    /** leaders, forms of government, religion and the search list: read after the tab can open; nothing asks for them before */
+    var listsReady by mutableStateOf(false)
+        private set
+    fun listsLoaded() {
+        listsReady = true
+        // the names get their years and the leaders show up
+        labelCache.clear()
+        leaderKey = Int.MIN_VALUE
+    }
     fun historyLoaded() {
         historyReady = true
         // does not close Opções if it was opened meanwhile
@@ -534,12 +543,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     val allRegions get() = selected.size == REGIONS.size
     /** from "all", a tap keeps only that region; after that it adds or takes away; with none left, all again */
     fun toggleRegion(r: String) {
+        historyPending = false
         val next = when { allRegions -> setOf(r); r in selected -> selected - r; else -> selected + r }
         selected = next.ifEmpty { REGIONS.map { it.first }.toSet() }
     }
-    fun pickAllRegions() { selected = REGIONS.map { it.first }.toSet() }
+    fun pickAllRegions() { historyPending = false; selected = REGIONS.map { it.first }.toSet() }
 
     fun start(isPractice: Boolean) {
+        historyPending = false
         practice = isPractice; revealed = false; finished = false
         found.clear(); foundSet.clear(); pinned = null; outlineId = null; outline = null
         elapsedBase = 0; runStart = SystemClock.elapsedRealtime(); running = !isPractice
@@ -1100,6 +1111,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private val yearsByName: Map<String, List<IntRange>> by lazy { data.territories.associate { it.name to it.years } }
     private fun yearsOf(u: YearUnit, year: Int): String? {
         val name = u.name
+        if (!listsReady) return null
         if (GENERIC.containsMatchIn(name)) return null
         // nos anos de hoje, "Iêmen (governo houthi de Saná)" tem os anos desse governo, não os do Iêmen
         // o mesmo nas ocupações: "Birmânia (ocupação japonesa)" não continua os anos da Birmânia britânica
