@@ -1,6 +1,8 @@
 # Correções da forma de governo/situação (campo "t") que o app mostra, anos 1000-2026.
 # nome (regex) | texto atual (regex, texto inteiro) | texto novo | anos | troca na descrição (opcional: antes => depois)
 # A primeira linha que casa vale. "=" no texto novo: a forma que está no próprio nome (Reino, Ducado, Condado...).
+^Eleitorado de (Hesse|Hanôver \(restaurado) | Eleitorado \(Sacro Império\) | Eleitorado | 1806-1865
+^Pomerânia Sueca$ | Possessão sueca no Sacro Império | Possessão sueca | 1806-1814
 ^Reino de (Champaner|Nan|Phrae)\b | Principado | Reino | *
 ^Condado de (Lippe|Waldeck|Mirandola) | Principado | Condado | *
 ^Marquesado de Massa e Carrara | Principado | Marquesado | *

@@ -40,8 +40,8 @@ principal: Sacro Império Romano
 + 1000-1049 | ~Ducado da Baviera \(.*; ~Condado de Luxemburgo \(.*; ~Marca da Estíria \(.*; ~Marca da Áustria \(.*; ~Marca de Meissen \(.*; ~Marca da Toscana \(.*;
   ~Terras dos Canossa \(.*; Toscana e Canossa (Bonifácio III); Marca de Turim (Arduinici); Turíngia (condes locais); Turíngia (condes ludovíngios); Bispado da Basileia
 + 1000-1302 | Marca da Lusácia
++ 1050-1053 | Toscana e Canossa (Bonifácio III); Toscana e Canossa (Beatriz)
 + 1127-1190 | Reitorado da Borgonha (duques de Zähringen)
-+ 1130-1340 | Senhorio de Sanneck (Žovnek)
 + 1034-1184 | ~Condado da Provença \((Fulco Bertrando|Dulce II|Afonso II de Aragão|Sancho)\)
 # Tratado de Basileia (22/set/1499): os confederados e os associados saem de fato do Império
 - 1499-1805 | Antiga Confederação Suíça; Três Ligas (Grisões); Valais (bispado de Sion e as sete dezenas); Condado de Neuchâtel; Cidade Livre Imperial de Basileia; Cidade Livre Imperial de Schaffhausen
@@ -57,7 +57,7 @@ principal: Sacro Império Romano
   Abadia de Fulda; Abadia de Kempten; Abadia de São Brás; Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império); Alsácia (ocupação
   sueca); Alta Baviera (Luís II); Alta Baviera (Luís IV); Alta Baviera (Luís V e Meinardo); Alta Baviera (Rodolfo I e Luís IV); Alta Áustria (ocupação
   franco-bávara); Alta Áustria (penhorada à Baviera); Alto Palatinado (Eleitorado do Palatinado); Alto Palatinado (ocupação bávara); Alto Reno
-  (ocupação francesa); Ammerland (Ducado da Saxônia); Arcebispado de Colônia; Arcebispado de Magdeburgo; Arcebispado de Magdeburgo (administrador
+  (ocupação francesa); Arcebispado de Colônia; Arcebispado de Magdeburgo; Arcebispado de Magdeburgo (administrador
   saxão); Arcebispado de Magdeburgo (ocupação imperial); Arcebispado de Magdeburgo (ocupação sueca); Arcebispado de Mogúncia; Arcebispado de Tréveris;
   Arquiducado da Áustria (Ladislau, o Póstumo); Baden-Durlach (dado a Baden-Baden pelo imperador); Baixa Baviera (Henrique XIII); Baixa Baviera
   (Henrique XIV, Otão IV e Henrique XV); Baixa Baviera (Otão III e Estêvão I); Baixa Baviera (Otão III e irmãos); Baixa Áustria (ocupação húngara);
@@ -171,7 +171,7 @@ principal: Sacro Império Romano
   Liège; Rheinberg (guarnição espanhola); Rheinberg (guarnição holandesa); Rothenburg (cidade do rei); Rottweil (cidade do rei); Récia (bispado de
   Chur e senhorios); Récia (bispado de Chur, ligas e senhorios); Saxônia (Ernesto e Alberto, governo conjunto); Schaffhausen (abadia de Todos os
   Santos); Senhorio de Erbach; Senhorio de Hanau; Senhorio de Jever; Senhorio de Reuss; Senhorio de Reuss-Greiz (linha mais velha); Senhorios de Reuss
-  (linha mais nova); Silésia e Lusácia (Sigismundo); Stralsund (guarnição sueca); Terras do rei na Francônia; Terras dos
+  (linha mais nova); Silésia e Lusácia (Sigismundo); Stralsund (guarnição sueca); Terras dos
   Habsburgo (Alberto I); Terras dos Habsburgo (Alberto II e Otão); Terras dos Habsburgo (Alberto II); Terras dos Habsburgo (Alberto III e Leopoldo
   III); Terras dos Habsburgo (Alberto III, regente); Terras dos Habsburgo (Frederico, o Belo); Terras dos Habsburgo (Rodolfo I); Terras dos Habsburgo
   (Rodolfo IV); Terras dos Habsburgo (Áustria); Terras dos guelfos (Brunsvique e Lüneburg); Thionville (ocupação francesa); Tirol (Alberto III); Tirol
@@ -205,6 +205,7 @@ principal: Sacro Império Romano
 + 1529-1805 | Países Baixos dos Habsburgo; Países Baixos Espanhóis; Países Baixos Espanhóis (Filipe V); Países Baixos Espanhóis (ocupação aliada); Países Baixos Espanhóis (condomínio anglo-holandês); Países Baixos Espanhóis (ocupação francesa); Países Baixos do Sul (administração anglo-holandesa); Países Baixos Austríacos (ocupação francesa); Estados Belgas (Revolução de Brabante)
 # Silésia: vassala da Boêmia desde 1327 (antes, grupo da Polônia)
 + 1327-1525 | Ducados da Silésia (Piastas)
++ 1327-1453 | Ducado de Oświęcim
 # --- Reino da Borgonha-Arles: imperial até meados do século XIII (Cliopatria: 1259)
 + 1000-1259 |
   Condado da Provença (Afonso II); Condado da Provença (Berengário Raimundo); Condado da Provença (Bertrando II); Condado da Provença (Carlos I de
@@ -273,6 +274,7 @@ principal: Reino da França
 principal: ~Polônia \(.*; Reino da Polônia (Przemysl II)
 + 1138-1319 | ~Grande Polônia \(.*; ~Sandomierz( e Mazóvia)? \(.*; ~Cracóvia( e Sandomierz| e Grande Polônia)? \(.*; ~Mazóvia e Cujávia \(.*; ~Kalisz \(.*; Ducado da Masóvia; ~Cujávia, Sieradz e Łęczyca \(.*
 + 1138-1326 | Ducados da Silésia (Piastas)
++ 1315-1319 | Ducado de Oświęcim
 + 1138-1319 | Ducados de Świdnica e Jawor
 # a Pomerélia se declarou independente com Swantopolk II em 1227
 + 1138-1226 | ~Pomerélia \(.*
@@ -527,6 +529,58 @@ principal: Império Gaznévida
 + 1807-1812 | Reino da Vestfália; Ducado de Anhalt-Dessau; Ducado de Anhalt-Bernburg; Ducado de Anhalt-Köthen; Principado de Schwarzburg-Sondershausen; Principado de Schwarzburg-Rudolstadt; Principado de Waldeck; Principado de Lippe; Principado de Schaumburg-Lippe; Principado de Reuss-Greiz (linha mais velha); Principado de Reuss-Gera (linha mais nova)
 + 1808-1812 | Ducado de Mecklemburgo-Schwerin; Ducado de Mecklemburgo-Strelitz; Ducado de Oldemburgo
 
+[angevino] Império Angevino | 1154-1213 | vinculo
+# de Henrique II (1154) à trégua de Chinon (1214): o mesmo rei em Estados à parte. As terras da França eram feudos do rei da França
+principal: Reino da Inglaterra; ~Império Angevino \(.*
++ 1166-1202 | Ducado da Bretanha (sob Henrique II da Inglaterra); Ducado da Bretanha (Godofredo II); Ducado da Bretanha (Constança); Ducado da Bretanha (Artur I)
++ 1171-1213 | Senhorio da Irlanda (Inglaterra)
++ 1204-1213 | Guiena (Inglaterra)
+
+[latino] Império Latino e vassalos | 1204-1260 | vinculo
+principal: Império Latino; Império Latino (Constantinopla)
+# Atenas: por Tessalônica, até a queda desta (1224); depois a suserania foi contestada. Naxos: do imperador e, desde 1248, do príncipe da Acaia, vassalo dele
++ 1204-1229 | Ducado de Filipópolis (Império Latino)
++ 1204-1223 | Reino de Tessalônica; Senhorio de Atenas (Otão de la Roche)
++ 1205-1260 | ~Principado da Acaia \(.*; Ducado de Naxos
+
+[arles] Reino de Arles (suserania do Sacro Império) | 1260-1377 | vinculo
+# feudos do Império na lei, até o vicariato dado ao delfim da França (1378); na prática, Estados à parte (saem do grupo do Sacro Império em 1259)
++ 1260-1377 | ~Condado da Provença \(.*; ~Delfinado \(.*; Principado de Orange
+
+[poloniasaxonia] União da Polônia-Lituânia com a Saxônia | 1697-1762 | vinculo
+# Augusto II (1697–1706 e 1709–1733) e Augusto III (1733–1763). Fora: 1706–1708 (Estanislau) e 1733 (dois reis eleitos)
++ 1697-1705 | República das Duas Nações; Eleitorado da Saxônia
++ 1709-1732 | República das Duas Nações; Eleitorado da Saxônia
++ 1734-1762 | República das Duas Nações; Eleitorado da Saxônia; ~Eleitorado da Saxônia \(ocupação (austríaca|prussiana)\)
+
+[holandaluxemburgo] União dos Países Baixos com Luxemburgo | 1815-1889 | vinculo
++ 1815-1889 | Reino Unido dos Países Baixos; Países Baixos; Luxemburgo
+
+[dinamarcaislandia] União da Dinamarca com a Islândia | 1918-1943 | vinculo
++ 1918-1943 | Dinamarca; Dinamarca (ocupada pela Alemanha); Reino da Islândia
+
+[russia] Império Russo, vassalos e uniões | 1654-1916 | vinculo
+principal: Czarado da Rússia; Império Russo
++ 1654-1916 | ~.* \((vassal[oa]|protetorado|sob suserania|sob proteção) russ[oa]\)
++ 1809-1916 | Grão-Ducado da Finlândia
++ 1815-1829 | Reino da Polônia (unido à Rússia)
+
+[persia] Pérsia e vassalos | 1555-1746 | vinculo
+principal: Pérsia
++ 1555-1746 | ~.* \(vassalos? da Pérsia( afsharida)?\)
+
+[zungar] Canato Zungar e vassalos | 1667-1754 | vinculo
+principal: Canato Zungar
++ 1667-1754 | ~.*sob suserania zungar\); Quirguizes do Ienissei (tributários do Canato Zungar)
+
+[mameluco] Sultanato Mameluco e vassalos | 1270-1516 | vinculo
+principal: Sultanato Mameluco
++ 1270-1516 | ~.* \(vassalo mameluco\)
+
+[wadai] Wadai e tributários | 1806-1899 | vinculo
+principal: Sultanato de Wadai
++ 1806-1899 | ~.* \(tributário do Wadai\)
+
 [germanica] Confederação Germânica | 1815-1865 | vinculo
 # dissolvida em agosto de 1866. Áustria e Prússia entraram só com as terras do antigo Sacro Império (sem Hungria, Galícia, Lombardia, Posen e Prússia)
 + 1815-1865 | Cidade Livre de Bremen; Cidade Livre de Hamburgo; Cidade Livre de Lübeck; Cidade Livre de Frankfurt; ~Ducado de (Holstein|Lauemburgo) \(Dinamarca\); ~Ducado de Saxe-.*; ~Grão-Ducado de Saxe-.*; Landgraviato de Hesse-Homburg; ~Principado de (Hohenzollern|Schwarzburg|Reuss)-.*; Principado de Waldeck; Principado de Lippe; Principado de Schaumburg-Lippe; Eleitorado de Hesse; Reino da Baviera; Reino de Württemberg; Grão-Ducado de Baden; Grão-Ducado de Hesse; Ducado de Nassau; Reino da Saxônia; ~Ducado de Anhalt-.*; Ducado de Brunsvique; Reino de Hanôver; ~Grão-Ducado de Mecklemburgo-.*; Grão-Ducado de Oldemburgo; Liechtenstein
@@ -542,9 +596,12 @@ principal: Antiga Confederação Suíça
 # feudos do Império na lei; na prática, Estados à parte (por isso saem do grupo do Sacro Império em 1458)
 + 1459-1795 | ~Ducado de Milão \((Sforza|sob a França)\); Ducado de Saboia; Marquesado de Mântua; Ducado de Mântua; Marquesado de Monferrato; Marquesado de Saluzzo; ~Ducado de Ferrara, Módena e Reggio \(Este\); Ducado de Módena; Condado de Guastalla; Ducado de Guastalla; Condado de Mirandola; Principado de Mirandola; Ducado de Mirandola; Marquesado de Massa e Carrara; Principado de Massa e Carrara; Ducado de Massa e Carrara; Senhorio de Piombino; Principado de Piombino; Marquesado de Finale (Del Carretto); Senhorio de Novellara e Bagnolo (Gonzaga); Condado de Novellara e Bagnolo; Ducado de Florença; Grão-Ducado da Toscana
 
-[feudospolonia] Feudos da coroa polonesa | 1466-1794 | vinculo
+[feudospolonia] Feudos da coroa polonesa | 1386-1794 | vinculo
+# Masóvia: feudo sem interrupção desde 1386 até a incorporação (1526); o de 1351–1370 fica fora (as datas divergem)
 principal: Reino da Polônia; República das Duas Nações
 + 1466-1794 | Estado da Ordem Teutônica (vassalo da Polônia); Ducado da Prússia (feudo polonês); Ducado da Prússia (Brandemburgo, feudo polonês); Ducado da Curlândia e Semigália
++ 1386-1525 | Ducado da Masóvia
++ 1454-1456 | Ducado de Oświęcim
 
 [horda] Horda de Ouro e principados russos tributários | 1242-1479 | vinculo
 # os príncipes recebiam do cã a carta (yarlyk) para governar; fim no rio Ugra (1480)
@@ -562,8 +619,14 @@ principal: Horda de Ouro; Horda de Ouro (cãs rivais de Sarai); Grande Horda
 principal: ~Kara Khitai \(.*
 + 1132-1211 | ~.* \(vassal[oa]s? dos Kara Khitai\)
 
-[otomanosvassalos] Vassalos e tributários do Império Otomano | 1417-1912 | vinculo
-principal: Império Otomano
+[otomanosvassalos] Vassalos e tributários do Império Otomano | 1371-1913 | vinculo
+principal: Império Otomano; ~Império Otomano \((Mehmed|Musa|Süleyman) Çelebi\)
+# depois de Maritsa (1371) e de Kosovo (1389), até Ancara (1402)
++ 1371-1394 | Reino de Prilep (Marko); Terras dos Dejanović (Velbužd)
++ 1373-1401 | Império Bizantino
++ 1424-1452 | Império Bizantino
++ 1390-1401 | Principado da Sérvia (Stefan Lazarević)
++ 1444-1458 | Despotado da Sérvia
 + 1417-1858 | Principado da Valáquia
 + 1503-1858 | Principado da Moldávia
 + 1859-1876 | Principados Unidos da Moldávia e Valáquia; Principados Unidos (Romênia); Romênia
@@ -573,9 +636,10 @@ principal: Império Otomano
 + 1574-1880 | Tunísia otomana (eialete); Beilhique de Túnis
 + 1711-1834 | Paxalato de Trípoli (dinastia Caramanli)
 + 1517-1802 | Xerifado de Meca (Império Otomano)
-+ 1538-1912 | ~.* \((vassal[oa]s?|tributári[oa]s?)( do Império)? otoman[oa]s?\); Principado de Samos (tributário do Império Otomano)
++ 1537-1912 | Principado da Alta Hungria (Thököly, vassalo otomano); Emirado de Baçorá (Al Mughamis, vassalo otomano); ~.* \((vassal[oa]s?|tributári[oa]s?)( do Império)? otoman[oa]s?\); Principado de Samos (tributário do Império Otomano)
 + 1815-1877 | Sérvia
-+ 1867-1912 | Quedivato do Egito
++ 1805-1866 | Egito (eialete otomano)
++ 1867-1913 | Quedivato do Egito
 + 1878-1907 | Principado da Bulgária
 
 [siao] Sião e tributários | 1378-1908 | vinculo
