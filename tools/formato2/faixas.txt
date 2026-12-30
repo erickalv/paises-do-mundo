@@ -117,3 +117,32 @@ c-comuna-de-padua|do Reino da Itália|1167|1317
 c-reino-malla-yaksha-malla|o vale de Catmandu|1428|1481
 c-tibete-sakya-sob-os-yuan|dos lamas de Sakya|1247|1353
 c-reino-hamadida-bugia|berbere, de Yahya|1121|1151
+c-bahamas|Commonwealth da Inglaterra|1649|1659
+c-anguila|Commonwealth da Inglaterra|1650|1659
+c-curacao-aruba-e-bonaire-espanha|Espanha|1499|1633
+c-cidades-estado-do-delta-do-niger-bonny-brass-calabar-e-outras|reinos comerciantes independentes, com cônsul|1849|1884
+c-tribos-do-interior-argelino-independentes|tribos do interior e do deserto fora do governo francês|1830|1853
+c-povos-algonquinos-do-litoral-powhatans-narragansetts-abenakis-e-outros|nações algonquinas do litoral, em volta|1607|1700
+c-taifa-de-badajoz-aftassidas|de al-Mutawakkil|1073|1093
+c-taifa-de-granada-ziridas|de Abdallah ibn Buluggin|1073|1089
+c-morgannwg-e-gwent-reis-galeses|de Caradog ap Gruffydd|1063|1092
+c-livonios|povo fínico do Daugava|1100|1205
+c-tuat-gourara-e-tidikelt-oasis-independentes|governo de assembleias locais; o Marrocos os |1580|1899
+c-reinos-ovimbundos|Bailundo, Bié, Huambo e outros reinos do plan|1700|1890
+c-reinos-ovambos|Cuanhama, Ondonga e outros reinos|1600|1890
+c-reinos-tswanas|Bamangwato, Bakwena, Bangwaketse, Batawana e |1750|1889
+c-reino-pedi|reino dos pedis (marotas), no nordeste do Tra|1650|1860
+c-betsimisarakas-betsileos-sacalavas-e-outros-independentes|reinos e chefias da ilha fora do governo meri|1787|1824
+c-montes-nuba-taqali-e-outros|reino de Taqali e povos nubas|1750|1820
+c-reino-de-pagaruyung-minangkabau|reino das terras altas de Sumatra, enfraqueci|1803|1820
+c-chefaturas-ngunis-mtetwas-ndwandwes-hlubis-e-outras|chefaturas e reinos ngunis antes da expansão |1700|1818
+c-reino-de-kutch|reino independente até o tratado com a Compan|1600|1818
+c-reinos-de-imerina-ambohimanga-antananarivo-e-outros|reinos merinas do planalto, unidos aos poucos|1700|1792
+c-reino-de-chanda-gonds|reino gond de Chandrapur; anexado depois pelo|1500|1748
+c-principados-do-caspio-gilan-e-mazandaran|dinastias locais, como a de Karkiya em Lahija|1370|1503
+c-reino-khasa-malla-sinja|do oeste do Nepal, dividido nos principados B|1300|1399
+c-viscondado-de-bearn|dos Moncada e, desde 1290, dos condes de Foix|1173|1346
+c-margraviato-de-brandemburgo-ansbach-com-kulmbach|da casa de Hohenzollern|1192|1556
+c-mazandarao-bavandidas|dos reis bavandidas, com Damghan e Bistam até|1150|1209
+c-reino-da-noruega|em guerras civis entre birkebeiners e baglers|1174|1216
+c-taifa-de-valencia|de Abu Bakr, em boa parte do tempo tributária|1075|1084
