@@ -269,3 +269,7 @@ Reino de Phayao|1093|Chefias tais de Phayao|Chefias|Phayao Kingdom
 Kokonor (tibetanos e mongóis locais)|1226|Kokonor (tribos tibetanas)|Tribos|Qinghai Lake
 Sultanato de Indragiri|1297|Chefias de Indragiri|Chefias|Indragiri Sultanate
 Reino de Blambangan|1294|Leste de Java (chefes locais)|Chefias|Blambangan Kingdom
+Omã (nabânidas)|1153|Omã (imames ibaditas e tribos)|Tribos e imamato|Imamate of Oman
+Reino Hoysala|1025|Chefias hoysalas dos montes Malnad|Chefias|Hoysala Kingdom
+Turíngia (condes ludovíngios)|1039|Turíngia (condes locais)|Condados|Thuringia
+Reino de Mapungubwe|1074|Chefias do vale do Limpopo (cultura K2)|Chefias|Kingdom of Mapungubwe

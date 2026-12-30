@@ -9,6 +9,7 @@ OIR,ZUN={'Oirates (dörbetes, torgutes, khoshut e zungares)'},{'Canato Zungar'}
 UZB="Canato Uzbeque (Abu'l-Khayr)"; CAZ,QUI,TAS='Canato Cazaque','Quirguizes do norte (vale do Chu e Issyk-Kul)','Tasquente (cã Mahmud, mogóis)'; AKS='@80.26,41.17'
 MOG_=[(1000,1486,AKS),(1487,1502,TAS),(1503,1510,AKS)]   # Yunus Khan; o filho Mahmud, de Tasquente, até 1503; os mogóis perdem a região até 1510-1511
 PERU='Senhorios da costa central e sul do Peru (Ichma, Chincha e outros)'
+BGR,BGD='Reino da Borgonha (Rodolfo III)','Reino da Borgonha (disputado por Conrado II e Odo de Blois)'; ZAH='Reitorado da Borgonha (duques de Zähringen)'; SIR,LUS,PYU,CAR,UIU='Sacro Império Romano','Marca da Lusácia','Cidades pyus (Sri Ksetra)','Carmatas do Bahrein (Hasa e Qatif)','Emirado Uiúnida (Hasa, Qatif e Bahrein)'
 FUNDO=[(840,1430,'Reino do Camboja',box(103.4,8.3,106.9,11.3),'VNM'),   # o delta do Mekong, para o nome não mudar no meio do reino
     (1100,1437,PERU,Polygon([(-78.2,-10.6),(-77.4,-10.75),(-77.15,-11.3),(-76.85,-11.9),(-76.5,-12.5),(-76.1,-12.9),(-75.85,-13.3),(-75.55,-13.75),(-75.3,-14.2),(-75.0,-14.7),(-74.55,-15.2),(-74.2,-15.6),(-73.2,-15.95),(-72.3,-16.0),(-72.2,-16.6),(-72.4,-17.0),(-74.0,-16.6),(-75.8,-15.6),(-76.9,-13.8),(-78.2,-11.4)]),'PER'),
     (1238,1274,'Emirado de Granada',box(-5.4,36.05,-5.3,36.2),'GIB'),(1275,1293,'Sultanato Merínida',box(-5.4,36.05,-5.3,36.2),'GIB'),(1294,1308,'Emirado de Granada',box(-5.4,36.05,-5.3,36.2),'GIB'),(1309,1332,'Coroa de Castela',box(-5.4,36.05,-5.3,36.2),'GIB'),(1333,1373,'Sultanato Merínida',box(-5.4,36.05,-5.3,36.2),'GIB')]   # terra que o mapa de baixo dá a quem já não existia (Wari, até 1437; Gibraltar): (ano1, ano2, nome, área, país). Wikipedia: Ichma culture, Chincha culture
@@ -507,6 +508,40 @@ def regras(NE):
     (Point(10.57,49.3).buffer(.15),{'Margraviato de Brandemburgo-Ansbach'},[(1288,1330,'Condados de Oettingen')]),   # Ansbach: vendida aos burgraves de Nuremberg em 1331. Wikipedia: Ansbach
     (Point(11.71,44.36).buffer(.25),{'Imola (Alidosi)'},[(1311,1333,'Estados Papais')]),   # Alidosi de novo em 1334. Wikipedia: Alidosi
     (Point(15.58,-9.67).buffer(.3),{'Povos bantos'},[(1683,1837,'Angola (Portugal)')]),   # Pungo Andongo: presídio português desde 1671, sem interrupção. Wikipedia: Pungo Andongo
+    # ---- 30/12/2026: leitura dos 626 nomes em vigor em 1000 e dos que surgem até 1048
+    (box(6.0,46.15,7.3,47.0),{'Baronia de Vaud (Catarina de Saboia)'},[(888,1031,BGR),(1032,1032,BGD)]),(box(6.4,46.4,6.9,46.7),{'Principado-Bispado de Lausanne'},[(888,1010,BGR)]),   # Vaud e Lausanne: do rei da Borgonha; o bispo só tem o condado desde 1011. Wikipedia: Vaud, Prince-Bishopric of Lausanne
+    (box(6.4,46.8,7.2,47.2),{'Condado de Neuchâtel'},[(888,1031,BGR),(1032,1033,BGD)]),   # em 1011 Neuchâtel ainda é residência do rei Rodolfo III. Wikipedia: Neuchâtel
+    (NE['CHE'].intersection(Polygon([(6.75,46.6),(7.1,46.5),(8.3,46.6),(8.4,47.0),(8.2,47.35),(6.9,47.2)])),{'República do Valais','Condado de Saboia'},[(888,1031,BGR),(1032,1033,BGD),(1034,1126,ESM),(1127,1190,ZAH)]),   # Friburgo e Berna: nem do bispo de Sion nem de Saboia; dos Zähringen, reitores da Borgonha, desde 1127. Wikipedia: Rectorate of Burgundy
+    (box(4.4,43.9,8.2,46.8),{'Delfinado (João I e Humberto I)'},[(888,1029,BGR)]),   # Viennois: do rei e, desde 1023, do arcebispo de Vienne, que o deu a Guigues por volta de 1030. Wikipedia: County of Albon
+    (box(7.4,46.9,8.8,47.8),{'Terras dos Habsburgo (Alberto I)'},[(840,1029,'Ducado da Suábia')]),   # o castelo é de 1020-1030. Wikipedia: Habsburg Castle
+    (provincias(('ITA','Rieti')),Comeca({'Condado da Sicília','Normandos na Sicília'}),[(840,1060,'@13.57,42.85')]),(box(10.1,43.9,10.95,44.35),{'Comuna de Ferrara'},[(840,1400,'@10.5,43.85')]),
+    (box(3.5,50.3,6.2,51.9),Comeca({'Condado de Lovaina','Ducado de Brabante'}),[(959,1002,'Ducado da Baixa Lorena')]),   # Lambert I, desde 1003. Wikipedia: County of Louvain
+    (box(94,17.8,98,20.8),{'Reino de Toungoo (Birmânia)'},[(840,1043,PYU)]),   # Wikipedia: Pyu city-states, Sri Ksetra
+    (box(-.45,38.4,.4,39.1),{'Taifa de Denia'},[(929,1009,'Califado de Córdoba')]),(box(1.0,38.4,4.6,40.3),{'Taifa de Denia'},[(929,1014,'Califado de Córdoba')]),   # Mujahid em Dénia em 1010 e nas Baleares em 1015. Wikipedia: Taifa of Dénia
+    (box(12,31,16.5,33.5),{'Trípoli (Banu Khazrun)'},[(972,1000,'Reino Zirida (Cairuão)')]),   # os Banu Khazrun entram em 1001. Wikipedia: Banu Khazrun
+    (Polygon([(-2.7,55.45),(-2.38,55.52),(-2.345,55.6),(-2.345,55.66),(-2.7,55.7)]),Comeca({'Reino da Inglaterra','Império Plantageneta'}),[(1018,1173,'@-2.55,55.48'),(1190,1295,'@-2.55,55.48'),(1314,1332,'@-2.55,55.48')]),   # Kelso e Roxburgh: escocesas desde Carham, menos sob o tratado de Falaise e nas guerras. Wikipedia: Roxburgh Castle, Battle of Carham
+    (box(-3.8,54.3,-2.3,55.15),{'Reino da Escócia'},[(945,1017,'Reino de Strathclyde (Alt Clud)')]),   # Cúmbria. Wikipedia: Kingdom of Strathclyde
+    (box(10,49.4,12,50.6),{'Principado-Bispado de Bamberg'},[(840,1006,'Francônia (terras do rei)')]),   # fundado em novembro de 1007. Wikipedia: Prince-Bishopric of Bamberg
+    (box(10.3,45.6,12.6,46.55),{'Príncipe-Bispado de Trento','Bispados de Trento e Brixen'},[(952,1003,'@10.99,45.44')]),(box(9.9,46.55,13,48),{'Príncipe-Bispado de Trento','Bispados de Trento e Brixen'},[(840,1026,'@11.58,48.14')]),   # Trento do bispo desde 1004; Bolzano, Brixen e Innsbruck da Baviera até 1027. Wikipedia: Prince-Bishopric of Trent
+    (box(12.42,45.5,14.1,46.75),{'Bispado de Belluno','Patriarcado de Aquileia'},[(952,1076,'@10.99,45.44')]),   # Friul: da marca de Verona e Aquileia até 1077. Wikipedia: March of Verona
+    (box(13.0,50.4,15.4,51.5),{SIR},[(965,1030,'@13.47,51.16')]),(box(14.1,50.95,15.1,51.5),{'Ducado da Boêmia'},[(1031,1074,'@13.47,51.16')]),   # Dresden e Bautzen: de Meissen; os boêmios só em 1075-1076. Wikipedia: Upper Lusatia
+    (Polygon([(13.35,51.62),(13.6,51.9),(14.0,52.05),(14.75,52.12),(15.0,51.9),(14.95,51.55),(14.1,51.5),(13.5,51.52)]),Comeca({SIR,'Marca do Norte','Marca de Brandemburgo'}),[(965,1302,LUS)]),   # Luckau e Cottbus: vendida a Brandemburgo em 1303. Wikipedia: March of Lusatia
+    (box(-6.1,35.5,-5.2,35.95),Comeca({'Ceuta e Tânger'}),[(951,1012,'Califado de Córdoba'),(1013,1060,'Ceuta e Tânger (hamúdidas)')]),   # Suqut só por volta de 1061
+    (NE['SAU'].intersection(Polygon([(48.6,28.25),(48.45,27.6),(48.6,26.6),(48.8,25.7),(49.0,25.0),(49.6,24.75),(50.4,24.8),(50.6,26.8),(49.4,28.0)])).union(box(50.3,25.5,50.9,26.4)),Comeca({'Tribos árabes','Bahrein ('}),[(899,1075,CAR),(1076,1252,UIU)]),   # Hasa, Qatif e a ilha de Awal. Wikipedia: Qarmatians, Uyunid Emirate
+    # ---- 30/12/2026: pedaços soltos de 1000, 1025 e 1048 (pedacos.py e soltos.py)
+    (box(106.9,14.7,109.1,16.3),{'Đại Việt (dinastia Lê anterior)'},[(980,1008,'Champa')]),(box(105.5,10.2,107.8,12.5),{'Đại Việt (dinastia Lê anterior)'},[(980,1008,'Reino do Camboja')]),   # os Lê anteriores não passavam do passo de Ngang. Wikipedia: Early Lê dynasty, Champa
+    (norte.HAME.intersection(NE['FIN'].buffer(.1)),Comeca({'Reino da Suécia'}),[(840,1248,norte.HAM)]),   # mesma regra de norte.py (issue 78)
+    (box(72.3,36.8,75.3,39.4),Comeca({'Império Gaznévida','Khorasan','Império Seljúcida','Império Corásmio','Império Gúrida'}),[(960,1218,'Pamir Oriental (pastores, sem Estado)')]),   # nenhuma fonte põe o planalto sob esses Estados
+    (box(73.5,39.1,75.8,40.7),{'Reino de Khotan'},[(960,1005,'@75.99,39.47')]),   # Kashgar é caracânida. Wikipedia: Kara-Khanid Khanate
+    (box(.2,41.3,1.5,42.02),Comeca({'Reino de Pamplona','Reino de Aragão','Aragão e Navarra'}),[(840,1088,'@.62,41.61')]),(box(-1.4,40.9,.2,42.02),Comeca({'Reino de Pamplona','Reino de Aragão','Aragão e Navarra'}),[(840,1088,'@-.88,41.65')]),(box(-1.4,39.9,.2,40.9),Comeca({'Reino de Pamplona','Reino de Aragão'}),[(840,1079,'@-1.44,40.41')]),(box(.2,39.9,1.2,41.3),Comeca({'Reino de Pamplona','Reino de Aragão'}),[(840,1079,'@.52,40.81')]),   # Monzón, Teruel e Tárrega: muçulmanas; Monzón só em 1089
+    (box(2.7,41.9,3.4,42.5),Comeca({'Reino de Leão'}),[(912,1024,'@2.17,41.4')]),   # Ampúrias e Rosas: condados catalães
+    (NE['ITA'].intersection(box(6.5,43.7,8.45,45.3)),Comeca({'Condado de Saboia',BGR,BGD}),[(950,1090,'@7.68,45.07')]),   # Cuneo e Mondovì: da marca de Turim até a morte de Adelaide (1091). Wikipedia: March of Turin
+    (box(-5.1,54.7,-2.6,55.62),{'Reino da Escócia'},[(945,1017,'Reino de Strathclyde (Alt Clud)')]),
+    (box(108.4,33.3,109.5,33.7),Comeca({'Dinastia Liao'}),[(916,1125,'@108.9,34.3')]),(box(108.4,37.5,109,38.1),Comeca({'Dinastia Liao'}),[(916,1125,'@108.8,37.6')]),
+    (box(129,41,131.5,43.5),Comeca({'Corásmia','Império Seljúcida','Império Corásmio','Império Gaznévida'}),[(840,1230,'@129.5,43.3')]),
+    (box(10.4,51.3,10.85,51.6),Comeca({'Marca do Norte'}),[(965,1136,'@10.9,51.2')]),(box(11.45,51.3,11.9,51.6),Comeca({'Marca do Norte'}),[(965,1136,'@11.97,51.48')]),(box(14.8,50.8,15.35,51.45),Comeca({'Marca do Norte'}),[(965,1136,'@14.42,51.18')]),   # Nordhausen, Eisleben e Görlitz
+    (box(8.45,50.1,8.9,50.4),Comeca({'Turíngia'}),[(840,1136,'@8.68,50.11')]),(box(10.65,50.15,11.2,50.42),Comeca({'Marca de Meissen'}),[(965,1136,'@11.0,50.0')]),(box(4.4,49.8,5.15,50.3),Comeca({'Condado de Flandres'}),[(840,1321,'@4.87,50.25')]),   # Friedberg, Coburgo e Givet
+    (box(9.0,48.2,9.9,49.0),Comeca({'Ducado da Baviera'}),[(919,1137,'@9.2,48.8')]),(box(8.9,49.2,9.9,49.7),Comeca({'Ducado da Baviera'}),[(919,1137,'@9.0,49.4')]),
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Timúrida de Herat':1405,'Reino de Madurai (naiaques)':1529,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
@@ -550,6 +585,11 @@ FICHA.update({'Condado do Rossilhão':('Condado','de Perpignan e Elne; o último
     'Juizado de Torres':('Juizado','reino do noroeste da Sardenha, também chamado Logudoro; acabou com a morte da juíza Adelásia, em 1259','blank','Giudicato of Logudoro','Cristianismo católico')})
 FUNDO+=norte.FUNDO; FICHA.update(norte.FICHA)   # Finlândia, Lapônia, Carélia e Irlanda gaélica
 FICHA.update(ducados.FICHA)   # os ducados da Alemanha antes de os condados existirem
+FICHA.update({ZAH:('Reitorado','dos duques de Zähringen, que governavam a Borgonha a leste do Jura em nome do imperador; fundaram Friburgo em 1157 e Berna em 1191','blank','Rectorate of Burgundy','Cristianismo católico'),
+    LUS:('Marca','do Sacro Império Romano, entre os rios Elster Negro e Bober; dos Wettin desde 1136, vendida a Brandemburgo em 1303','blank','March of Lusatia','Cristianismo católico'),
+    PYU:('Cidades-Estado','do povo pyu, no médio Irauádi, com Sri Ksetra; absorvidas por Pagan no século XI','blank','Pyu city-states','Budismo'),
+    CAR:('Estado carmata','dos carmatas ismaelitas, no leste da Arábia; caiu diante dos uiúnidas por volta de 1077','blank','Qarmatians','Islã xiita'),
+    UIU:('Emirado','da tribo dos Abd al-Qays, no leste da Arábia; dos usfúridas desde 1253','blank','Uyunid Emirate','Islã xiita')})
 def remenda(B,E,_p,cria,NE,a,b):
     """muda B no lugar; devolve {governo: anos em que ganhou terra}"""
     nascidos(B,E,a,1840)   # antes das regras: assim elas ainda acertam o vizinho que recebeu a terra
@@ -682,9 +722,24 @@ def nascidos(B,E,a,b):
         for u,v in zip(Y,Y[1:]+[None]):
             if v!=u+1: out.append(dict(y0=i,y1=u,c=0,z=1,e=e,g=q,f='remenda.py (terra de governo que ainda não existia, dada ao vizinho)')); ganhou[nome(e,i)[:40]]+=1; i=v
     B[:]=[f for f in out if not f['g'].is_empty]; print('antes de nascer:',' · '.join(f'{n} {k}' for n,k in sorted(conta.items())),'| ganharam:',' · '.join(f'{n} {k}' for n,k in ganhou.most_common(40)),'| sem vizinho:',dict(sem))
+CEDE=[('Khorasan','Canato Caracânida',box(61,37.7,72.5,39.5))]   # (quem cede, a quem, janela): formas que se cruzam na fronteira. Fica por cima a menor, e um corte noutro lugar (o Pamir) trocava a ordem
+def cede(B,E):
+    for de,para,c in CEDE:
+        n=lambda f: any(q[2].startswith(de) for q in E[f['e']]['nomes']) if f['e'] in E else False
+        P=[f for f in B if f.get('z',1) and f['e'] in E and any(q[2].startswith(para) for q in E[f['e']]['nomes']) and f['g'].intersects(c)]; feito={}
+        for f in B:
+            if not (n(f) and f['g'].intersects(c)): continue
+            Q=[p for p in P if p['y0']<=f['y1'] and p['y1']>=f['y0']]
+            if not Q: continue
+            k=(id(f['g']),tuple(id(q['g']) for q in Q))
+            if k not in feito:
+                g=f['g'].difference(unary_union([shapely.clip_by_rect(q['g'],*c.bounds).buffer(0) for q in Q])); feito[k]=(f['g'],g if g.geom_type in ('Polygon','MultiPolygon') else unary_union([x for x in shapely.get_parts(g) if x.area>0]))
+            f['g']=feito[k][1]
+
 def sobras(B,E,a,b):
     """restos finos de formas de fundo que as zonas cobrem quase por inteiro (um governo de outra época aparecia numa costura de
     alguns quilômetros, com nome e tudo): cada resto passa ao vizinho com que divide mais fronteira. Anos a-b; muda B no lugar"""
+    cede(B,E)
     import collections
     def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),None) if e in E else None
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]

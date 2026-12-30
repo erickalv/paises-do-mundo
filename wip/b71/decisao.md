@@ -1,4 +1,4 @@
-# 2026-12-XX: bloco 1025–1049 do mapa novo
+# 2026-12-30: bloco 1025–1049 do mapa novo
 **Contexto:** décima quinta parte da etapa 4. Mesmo método do bloco 1050–1074: cada ano é uma divisão completa do mundo, feita para trás a partir de 1050, com linhas do OpenHistoricalMap, da Cliopatria e do Natural Earth e zonas por cidade. Situação em 31/dez. Fontes dos textos: Wikipedia em inglês.
 
 ## Europa ocidental
@@ -33,7 +33,7 @@
 ## Ásia
 - **Armênia (Ani)** até 1044; bizantina em 1045. **Edessa** bizantina desde 1031. **Tbilisi** emirado muçulmano.
 - **Búyidas:** Bagdá de Jalal al-Dawla até 1043, Abu Kalijar junta tudo de 1044 a 1047. **Ray** gaznévida em 1029; **Kerman** de Abu Kalijar em 1028.
-- **Seljúcidas:** Nishapur e Merv desde 1040 (batalha de Dandanaqan, maio de 1040). Corásmia seljúcida desde 1043.
+- **Seljúcidas:** Merv de Chaghri Beg desde 1037, Nishapur desde 1038; a batalha de Dandanaqan (maio de 1040) confirma a posse do Khorasan. Corásmia seljúcida desde 1043.
 - **Caracânidas:** um só canato até 1041 no leste; a Transoxiana à parte com Ali-Tigin e Böritigin.
 - **Tangutes:** Ganzhou em 1028, Liangzhou em 1032, Dunhuang em 1036; império proclamado em 1038.
 - **Xingliao** só em 31/dez/1029.
@@ -43,3 +43,10 @@
 
 ## Provas
 @PROVA@
+
+## O que foi conferido e o que não foi
+- **De perto, com data:** 495 pares de cidade e ano nos dois blocos de 1000 a 1049 (`cid71.txt` e `cid72.txt`, conferidos no resultado final com `cidfinal.py`): 325 na Europa, 76 no Oriente Médio e Cáucaso, 36 na China, Coreia, Japão e Ásia Central, 29 na Índia, 18 no Sudeste Asiático e 11 na África. 488 certos; 7 (Amalfi, Taman e Zadar) ficam na costa, onde o ponto cai fora da linha, e foram conferidos ao lado. Em seis casos a lista é que estava errada e foi corrigida: Tours em 1043 (terra do rei no mapa publicado), Merv e Nishapur (Chaghri Beg desde 1037 e 1038), Dunhuang em 1036 (tanguta antes do nome Xia, de 1038), Lausanne (do bispo só desde 1011).
+- **Por leitura:** os 626 nomes em vigor em 1000 e os que surgem até 1048, no mundo inteiro, e todos os pedaços soltos de cada território em 1000, 1015, 1025 e 1048. Saíram daí cerca de 45 correções (`docs/decisoes/2026-12-30-pedacos-soltos.md`).
+- **Por amostra:** os anos já publicados de 1050 a 1800, comparados em 40 anos numa grade de 0,2 grau: só mudou o que foi corrigido de propósito.
+- **Não conferido:** o traçado na Sibéria, na Oceania, no interior da América do Norte, da América do Sul e da África ao sul do Saara, onde não há fonte do século (povos com linha solta). O desenho na tela do celular.
+- **Fora destes blocos:** a comparação com os apps de inspiração, por decisão do Erick em 30/12. CShapes não foi usado (licença não comercial).

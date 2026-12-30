@@ -1,4 +1,4 @@
-# 2026-12-XX: bloco 1000–1024 do mapa novo
+# 2026-12-30: bloco 1000–1024 do mapa novo
 **Contexto:** décima sexta parte da etapa 4. Mesmo método do bloco 1025–1049: cada ano é uma divisão completa do mundo, feita para trás a partir de 1025, com linhas do OpenHistoricalMap, da Cliopatria e do Natural Earth e zonas por cidade. Situação em 31/dez. Fontes dos textos: Wikipedia em inglês.
 
 ## Europa ocidental
@@ -20,6 +20,8 @@
 - **Sardenha:** a expedição de Mujahid de Dénia (1015–1016) não é desenhada.
 - **Dalmácia:** cidades juradas a Veneza de 1000 a 1018.
 - **Bulgária:** Samuel até 1013, Gavril Radomir em 1014, Ivan Vladislav até 1017; tudo bizantino em 31/dez/1018. **Vidin** cai em 1003 depois de oito meses de cerco (outros textos dizem 1002); **Skopje** em 1004. **Sírmio** (Sermon, 1018) não é desenhada.
+- **Borgonha (reino):** Vaud, Neuchâtel, Berna, Friburgo e Viennois do rei Rodolfo III; Lausanne do bispo desde 1011.
+- **Marca de Verona** com Trento até 1003 e o Friul; **marca de Turim** com Cuneo.
 - **Dóclea** de Jovan Vladimir até 1015 (morto em maio de 1016), vassala da Bulgária desde cerca de 1010.
 - **Transilvânia** de Gyula até 1002; o banato de Ajtony não é desenhado.
 
@@ -36,7 +38,16 @@
 - **Khotan** até 1005; **Lingzhou** tangute desde 1002.
 - **Sri Lanka:** norte Chola; Mahinda V no sul até 1016.
 - **Java:** Medang até 1015, sem poder único até Airlangga em 1019.
+- **Champa e Império Khmer** no sul do Vietnã de hoje; os Lê anteriores não passam do passo de Ngang.
+- **Carmatas** em Hasa, Qatif e Awal; **Omã** dos imames e das tribos.
 - **Hamádidas** no Magrebe central desde 1014; **Zabid** dos ziyádidas até 1017.
 
 ## Provas
 @PROVA@
+
+## O que foi conferido e o que não foi
+- **De perto, com data:** 495 pares de cidade e ano nos dois blocos de 1000 a 1049 (`cid71.txt` e `cid72.txt`, conferidos no resultado final com `cidfinal.py`): 325 na Europa, 76 no Oriente Médio e Cáucaso, 36 na China, Coreia, Japão e Ásia Central, 29 na Índia, 18 no Sudeste Asiático e 11 na África. 488 certos; 7 (Amalfi, Taman e Zadar) ficam na costa, onde o ponto cai fora da linha, e foram conferidos ao lado. Em seis casos a lista é que estava errada e foi corrigida: Tours em 1043 (terra do rei no mapa publicado), Merv e Nishapur (Chaghri Beg desde 1037 e 1038), Dunhuang em 1036 (tanguta antes do nome Xia, de 1038), Lausanne (do bispo só desde 1011).
+- **Por leitura:** os 626 nomes em vigor em 1000 e os que surgem até 1048, no mundo inteiro, e todos os pedaços soltos de cada território em 1000, 1015, 1025 e 1048. Saíram daí cerca de 45 correções (`docs/decisoes/2026-12-30-pedacos-soltos.md`).
+- **Por amostra:** os anos já publicados de 1050 a 1800, comparados em 40 anos numa grade de 0,2 grau: só mudou o que foi corrigido de propósito.
+- **Não conferido:** o traçado na Sibéria, na Oceania, no interior da América do Norte, da América do Sul e da África ao sul do Saara, onde não há fonte do século (povos com linha solta). O desenho na tela do celular.
+- **Fora destes blocos:** a comparação com os apps de inspiração, por decisão do Erick em 30/12. CShapes não foi usado (licença não comercial).

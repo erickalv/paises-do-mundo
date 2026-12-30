@@ -1,0 +1,15 @@
+123547 formas; 1365606 pedaços, 78502 diferentes; 37552215 vértices nas formas, 3259051 guardados (aprox.)
+226616 linhas, 1722701 pontos, 328293 trechos de anos
+1100 179597 60650 lados, de perto e de longe
+1200 182180 61952 lados, de perto e de longe
+1905 169396 49671 lados, de perto e de longe
+1916 176036 51561 lados, de perto e de longe
+1942 179287 53523 lados, de perto e de longe
+1990 2846 1028 lados, de perto e de longe
+123547 formas 78502 peças 2989816 vértices 2732839 triângulos 36873873 bytes; polígonos com desvio de triangulação > 2%: 0
+maior diferença relativa de área [(np.float64(0.4696969696969697), 16, 'c-estados-papais', 1328), (np.float64(0.1875), 2, 'c-estado-nizari-alamut', 1195), (np.float64(0.13295598701874334), 39146, 'c-chiquitanos-chanes-e-chiriguanos', 1525), (np.float64(0.12721313927231997), 39126, 'c-chiquitanos-chanes-e-chiriguanos', 1550), (np.float64(0.1272073266429139), 39148, 'c-chiquitanos-chanes-e-chiriguanos', 1533), (np.float64(0.09424083769633508), 9, 'c-xia-ocidental-tangutes', 1224)]
+total 1579351
+FIM 0
+mínimo livre 10214 MB
+FIM 0
+ACABOU

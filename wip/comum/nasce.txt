@@ -156,3 +156,4 @@ Senhorio de Mecklemburgo|1167||Wikipedia: Mecklenburg
 República de Gênova|1191|7.2,43.6,7.6,43.9|Wikipedia: Monaco
 Império Mongol|1206|117,31.1,125,41|Wikipedia: Mongol Empire
 Império Mongol|1276|118,27.3,123.5,31.1|Wikipedia: Mongol conquest of the Song dynasty
+Senhorio de Sedan|1424||Wikipedia: Principality of Sedan

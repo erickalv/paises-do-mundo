@@ -3,7 +3,7 @@
 
 ## Europa ocidental
 - **Inglaterra** de Eduardo até 1065 (morreu em 5 de janeiro de 1066) e de Guilherme em 31/dez/1066, coroado seis dias antes. O norte ainda resistiu até 1070 e aparece com o rei.
-- **Maine:** condes próprios até 1062, normando depois; a revolta de 1069 fica à parte até 1073.
+- **Maine:** Le Mans com Godofredo Martel de Anjou de 1051 a 1059, com Herberto II até a morte (março de 1062) e com Gualtério do Vexin em 31/dez/1062; normando desde 1063; a revolta de 1069 fica à parte até 1073.
 - **Gales:** Gruffydd ap Llywelyn com o país inteiro só de 1055 a 1062.
 - **Leão e Castela:** a morte de Fernando I (27/12/1065) já aparece partida entre os três filhos em 31/dez/1065. Galiza e Portugal voltam a Leão em 1071 (a partilha entre Sancho e Afonso não tem linha conhecida: fica com Leão) e tudo com Afonso VI em 1072.
 - **Navarra** com a Bureba e o leste da Cantábria até Atapuerca (1054). **Coimbra** cristã em julho de 1064, **Viseu e Lamego** em 1057-1058.
@@ -33,4 +33,15 @@
 - **Ziridas:** perdem o interior para os hilalianos depois de 1052; ficam com Mahdia em 1057.
 
 ## Provas
-@PROVA@
+Os três blocos de 1050 a 1124 foram montados juntos, num arquivo só (1050–2026).
+
+- **Cidades do bloco:** 1258 de 2660 conferências iguais à lista herdada do bloco seguinte. As diferenças são os governos próprios destes anos ou lugares em que o mapa do app já mostra o mesmo nome. As cidades com data conhecida (`cid70.txt`) foram conferidas na divisão, antes da emenda.
+- **Provas antigas:** 462 de 462 cidades, 749 de 750 do bloco 1919 (Menton em 1940, ocupação italiana, já conhecida) e 169 de 169 do arquipélago.
+- **Anos já publicados:** o mapa foi comparado com o que estava no ar, num ponto a cada 0,2°, de 9 em 9 anos de 1126 a 1837. O que mudou está em `2026-12-30-pedacos-soltos.md` e `2026-12-30-norte-irlanda.md`.
+- **Licenças:** 136 formas do OpenHistoricalMap lidas neste bloco, todas CC0.
+
+## O que foi conferido e o que não foi
+- **De perto, com data:** 101 cidades com o governo e o ano de cada mudança (`cid70.txt`): 63 na Europa, 15 no Oriente Médio e Cáucaso, 8 na África, 6 na China e Ásia Central, 5 na Índia, 4 no Sudeste Asiático. Nos três blocos de 1050 a 1124 são 847 pares de cidade e ano, conferidos no resultado final com `cidfinal.py`: 819 certos, 23 em lugares de costa ou de mapa de base, conferidos pela cidade vizinha, e 5 em que a lista é que estava errada (Le Mans em 1051 e 1062, Stornoway sob a Noruega, Novi Pazar bizantina até Vukan, 1091).
+- **Por leitura e amostra:** todos os nomes e descrições em vigor em 1050, 1075, 1100 e 1125, no mundo inteiro, e todos os pedaços soltos de cada território. Em África ao sul do Saara, Sudeste Asiático, estepe e Américas os nomes foram lidos, mas quase não há cidade com data para conferir o limite.
+- **Não conferido:** o traçado na Sibéria, na Oceania, no interior da América do Norte e da América do Sul, onde não há fonte do século (povos com linha solta). O desenho na tela do celular.
+- **Fora deste bloco:** a comparação com os apps de inspiração, por decisão do Erick em 30/12. CShapes não foi usado (licença não comercial).

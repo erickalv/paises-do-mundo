@@ -1,0 +1,36 @@
+nascidos 1000 0
+nascidos 1050 43
+nascidos 1100 118
+nascidos 1150 192
+nascidos 1200 247
+nascidos 1250 278
+nascidos 1300 280
+nascidos 1350 334
+nascidos 1400 346
+nascidos 1450 388
+nascidos 1500 448
+nascidos 1550 450
+nascidos 1600 450
+nascidos 1650 479
+nascidos 1700 493
+nascidos 1750 493
+nascidos 1800 493
+antes de nascer: Condado de Saboia 1 · Cracóvia e Sandomierz (Leszek, o Branco) 4 · Estados Papais 2 · Império Bizantino 204 · Império Mongol 9 · Império Otomano 179 · Império Otomano (Mehmed Çelebi) 11 · Império Yuan 1 · Marca do Norte 129 · Marca do Norte (Alberto, o Urso) 16 · Reino da Dinamarca 19 · Terras dos Habsburgo (Alberto I) 50 · Vice-Reino do Peru (Espanha) 75 | ganharam: Império Otomano 156 · Império Bizantino 114 · Marca do Norte 99 · Terras dos Habsburgo (Alberto I) 43 · Vice-Reino do Peru (Espanha) 43 · Marca do Norte (Alberto, o Urso) 15 · Império Otomano (Mehmed Çelebi) 8 · Império Mongol 6 · Reino da Dinamarca 5 · Estados Papais 2 · Condado de Saboia 1 · Cracóvia e Sandomierz (Leszek, o Branco) 1 · Dinastia Song (sul) 1 | sem vizinho: {}
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 2.56
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 2.6
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 2.58
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 2.61
+remenda 1000 1008 Đại Ngu/Đại Việt -> Reino do Camboja 0.0
+remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
+sobras de fundo: 
+156867 formas 4949 entidades

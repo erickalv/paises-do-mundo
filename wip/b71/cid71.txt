@@ -2,7 +2,7 @@ Paris 2.35 48.86|1025 Reino da Fra;1049 Reino da Fra
 Rouen 1.1 49.44|1025 Ducado da Normandia (Ricardo II);1026 Ducado da Normandia (Ricardo III);1027 Ducado da Normandia (Rob;1035 Ducado da Normandia (Gui
 Le_Mans .2 48.0|1025 Condado do Maine (Her;1049 Condado do Maine (Hug
 Angers -.55 47.47|1039 Condado de Anjou (Fulco III;1040 Condado de Anjou (Godofredo M
-Tours .69 47.39|1043 Condado de Blois;1044 Condado de Anjou (God
+Tours .69 47.39|1043 Reino da França;1044 Condado de Anjou (God
 Poitiers .34 46.58|1029 Ducado da Aquitânia (Guilherme V);1030 Ducado da Aquitânia (Guilherme VI);1038 Ducado da Aquitânia (Odo;1039 Ducado da Aquitânia (Guilherme VII
 Bordeaux -.58 44.84|1031 Ducado da Gasconha (San;1032 Ducado da Gasconha (Odo
 Bruges 3.22 51.21|1034 Condado de Flandres (Balduíno IV);1035 Condado de Flandres (Balduíno V)
@@ -74,8 +74,8 @@ Shiraz 52.53 29.61|1043 Fars e Cuz;1044 Emirado Búyida (Abu
 Kerman 57.08 30.28|1027 Kerman (bú;1028 Fars e Cuz
 Ray 51.43 35.6|1028 Ray (bú;1029 Império Gaz
 Isfahan 51.67 32.65|1046 Isfahan e Ham;1047 Isfahan e Yaz
-Merv 61.83 37.6|1037 Império Gaz;1040 Khorasan (Cha
-Nishapur 58.8 36.21|1037 Império Gaz;1040 Império Selj
+Merv 61.83 37.6|1036 Império Gaz;1037 Khorasan (Cha
+Nishapur 58.8 36.21|1037 Império Gaz;1040 Khorasan (Cha
 Urgench 59.15 42.33|1033 Corásmia (Alt;1034 Corásmia (Har;1041 Corásmia (Sha;1043 Império Selj
 Samarcanda 66.97 39.65|1033 Transoxiana (Ali;1034 Transoxiana (fil;1040 Transoxiana (Bör
 Kashgar 75.99 39.47|1025 Canato Car;1041 Canato Caracânida;1042 Canato Caracânida Ori
@@ -90,7 +90,7 @@ Pagan 94.86 21.17|1025 Reino de Pag;1049 Reino de Pag
 Angkor 103.87 13.41|1025 Império Khm;1049 Império Khm
 Hanói 105.85 21.03|1025 Đại Việt (dinastia Lý;1049 Đại Việt (dinastia Lý
 Kaifeng 114.35 34.8|1025 Dinastia Song;1049 Dinastia Song
-Dunhuang 94.66 40.14|1035 Circuito de Gui;1036 Xia
+Dunhuang 94.66 40.14|1035 Circuito de Gui;1036 Tangutes;1038 Xia
 Zhangye 100.45 38.93|1027 Reino Uigur de Gan;1028 Tang
 Wuwei 102.64 37.93|1031 Liang;1032 Tang
 Yinchuan 106.23 38.48|1037 Tang;1038 Xia

@@ -1,4 +1,4 @@
-"""bloco.pkl -> formas (monta.py) + fichas (rotulos.py) dos blocos 1025-2026, e junta com as do piloto.
+"""bloco.pkl -> formas (monta.py) + fichas (rotulos.py) dos blocos 1025-2026.
 python3 finaliza.py PILOTO.json PILOTO-hist2.json SAIDA.json SAIDA-hist2.json"""
 import json,os,pickle,sys,collections,math,numpy as np
 import shapely
@@ -219,8 +219,8 @@ if __name__=='__main__':
             if k in x: f[k]=corta(x[k],ys[0],ys[-1])
         f={k:v for k,v in f.items() if v}
         U[e]=f
-    P=json.load(open(pf)); HP=json.load(open(ph)); assert not set(HP['u'])&set(U)
-    HP['anos']=[1000,2026]; HP['trechos']=[[1000,1025],[Y0,Y1]]; HP['u'].update(U)
+    P=[]; HP={'u':{},'v':{}}   # o piloto (1000–1300) ficou de fora em 30/12/2026: os nomes dele apareciam por cima dos blocos (issue do piloto); pf e ph não são mais lidos
+    HP['anos']=[Y0,Y1]; HP['trechos']=[[Y0,Y1]]; HP['u'].update(U)
     for n,l in mv.items(): HP['v'][n]=HP['v'].get(n,[])+junta(l)
     for n,l in {'Sinai (ocupação israelense)':[[1980,1981,3440,2940,.00055]]}.items():   # lugar conferido à mão: pelo mapa de 1900 o Egito inteiro cai no nome do Sinai
         if n in HP['v']: HP['v'][n]=l

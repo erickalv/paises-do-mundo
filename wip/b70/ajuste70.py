@@ -24,5 +24,8 @@ u=U['c-coroa-de-castela']; u['o']=[t for t in u['o'] if t[0]>=1475]
 for c in ('l','c','lp'):
     for t in u[c]:
         if t[1]==1324: t[1]=1332
+# Herberto II do Maine morreu em março de 1062; em 31/12 quem tinha Le Mans era Gualtério do Vexin, até Guilherme tomar o condado em 1063
+if len(U['c-condado-do-maine-herberto-ii']['n'])==1:
+    corta('c-condado-do-maine-herberto-ii',1061,{'o':'de Herberto II, protegido de Guilherme da Normandia'},{'n':'Condado do Maine (Gualtério do Vexin)','o':'de Gualtério, conde do Vexin, contra Guilherme da Normandia, que tomou o condado em 1063'})
 json.dump(d,open(p,'w'),ensure_ascii=False,separators=(',',':'))
 for k in ('c-polonia-boleslau-iii-o-boca-torta','c-carlucos-vassalos-dos-kara-khitai'): print(k,U[k]['n'],U[k]['o'])
