@@ -1,0 +1,119 @@
+# território (chave no arquivo de fichas)|começo da descrição|primeiro ano em que ela vale|último ano. Descrição que fala de um governante ou de um fato de poucos anos some fora deles. Ver faixas.py
+c-krk-frangipani|do conde Ivan|1451|1479
+c-condado-de-armagnac|de João V|1450|1472
+c-reino-da-georgia|unido sob Jorge VIII|1446|1465
+c-reino-de-imereti|de Miguel e Bagrat I|1293|1329
+c-condado-de-cilli|do conde Ulrico II|1454|1455
+c-condado-de-namur|de João III|1418|1428
+c-imperio-tepaneca-azcapotzalco|de Tezozomoc|1371|1427
+c-acolhuacan-texcoco|de Ixtlilxochitl|1409|1417
+c-condado-de-saboia|de Amadeu VIII|1391|1415
+c-imperio-bizantino|de Manuel I Comneno|1143|1179
+c-sultanato-de-ifat|de Haqq ad-Din I|1328|1331
+c-coroa-de-aragao|de João II|1458|1478
+c-condado-de-katzenelnbogen|do conde Filipe I|1444|1478
+c-senhorio-de-como-rusca|de Franchino Rusca|1327|1334
+c-reino-hoysala|de Veera Ballala III|1292|1342
+c-principado-de-luneburg-otao-ii|de Otão, o Severo|1277|1329
+c-principado-de-smolensk|de Sviatoslav|1359|1394
+c-reino-de-damot|do rei Motalami|1280|1315
+c-reino-kakatiya-de-warangal|de Rudrama Devi|1262|1309
+c-reino-yadava-de-devagiri|de Ramachandra|1271|1307
+c-marquesado-de-monferrato-aleramici|de Guilherme VII|1253|1304
+c-reino-da-servia|de Estêvão Uroš III|1322|1345
+c-terras-dos-habsburgo-alberto-i|de Alberto I|1282|1307
+c-delfinado-joao-i-e-humberto-i|de João I|1269|1299
+c-condado-de-hainaut-avesnes|de Margarida|1244|1298
+c-imperio-chola|de Rajendra III|1246|1278
+c-sultanato-merinida|de Abd al-Haqq II|1420|1464
+c-reino-solanki-de-guzerate|de Kumarapala|1143|1172
+c-ducado-de-brabante-henrique-i|de Henrique I|1183|1234
+c-imperio-sosso|de Sumanguru|1200|1234
+c-ai-viet-dinastia-ly|de Lý Anh Tông|1138|1174
+c-sultanato-de-rum|dos seljúcidas de Konya|1116|1191
+c-principado-de-turov-e-pinsk|de Yuri Yaroslavich|1157|1166
+c-prosek-dobromir-crisos|do nobre|1197|1201
+c-marca-de-brandemburgo-dinastia-ascania|dos Ascânios|1267|1307
+c-mogulistao-yunus-khan|de Yunus Khan|1462|1486
+c-imperio-gaznevida|de Bahram Shah|1117|1185
+c-condado-palatino-de-cefalonia-e-zacinto-tocco|de Leonardo III|1448|1478
+c-ducado-de-saxe-eisenach|do duque Alberto IV|1640|1643
+c-holanda-zelandia-e-hainaut-wittelsbach|de Alberto I|1358|1416
+c-landgraviato-da-turingia-ludovingios|com Hesse, de Luís III|1172|1216
+c-despotado-da-moreia|de Tomás e Demétrio|1449|1459
+c-reino-da-boemia-dinastia-de-luxemburgo|de Venceslau IV|1378|1419
+c-imperio-chalukya-de-kalyani|de Taila III|1151|1156
+c-reino-dos-sena|de Ballala Sena|1159|1203
+c-reino-pandya-de-madurai|de Maravarman|1268|1307
+c-reino-gahadavala-de-kannauj|de Govindachandra|1114|1193
+c-cla-oda-owari|de Nobuhide|1530|1567
+c-cla-nagao-echigo|de Nagao Kagetora|1548|1560
+c-sultanato-de-jaunpur-sharqi|de Hussain Shah|1458|1493
+c-beilhique-de-aydn|de Cüneyd|1405|1425
+c-artois-mahaut|de Mahaut|1302|1328
+c-atabeis-do-azerbaijao-eldiguzidas|de Muhammad Pahlavan|1175|1209
+c-reino-de-jerusalem|dos cruzados: Balduíno III|1143|1184
+c-ducado-de-napoles|de Sérgio VII|1123|1136
+c-senhorio-de-cesena-malatesta|de Malatesta Novello|1433|1464
+c-principado-de-suzdal|de Alexandre de Suzdal|1309|1340
+c-qara-qoyunlu-ovelha-negra|de Jahan Shah|1438|1468
+c-reino-chahamana-de-ajmer|de Vigraharaja IV|1150|1193
+c-eleitorado-do-palatinado-indiviso|de Roberto III|1400|1409
+c-sultanato-jalairida|de Hasan Buzurg|1336|1355
+c-reino-de-castela|de Afonso VIII|1158|1213
+c-ducados-de-swidnica-e-jawor|de Bolko II|1326|1345
+c-reino-de-singhasari|de Kertanagara|1268|1291
+c-reino-koch-kamata|de Nara Narayan|1540|1580
+c-artois-roberto-ii|vassalo da França; Roberto II|1250|1301
+c-senhorio-de-pesaro-sforza|de Costanzo|1473|1511
+c-principado-da-zeta-balsic|de Đurađ I|1362|1402
+c-forli-e-cesena-ordelaffi|de Francesco Ordelaffi|1332|1358
+c-imperio-almoravida-yusuf-ibn-tashfin|de Yusuf|1071|1105
+c-senhorio-de-mantua-bonacolsi|de Passerino|1309|1327
+c-homs-aiubidas|de al-Mujahid|1193|1239
+c-reino-da-noruega-magnus-vii|de Magnus Eriksson|1319|1354
+c-ducado-de-brabante-joao-iii|de João III|1312|1354
+c-ducado-da-baviera-ingolstadt|de Luís VII|1413|1446
+c-aragao-e-navarra-pedro-i|de Pedro I|1094|1103
+c-reino-de-napoles-dinastia-de-aragao|de Fernando I|1458|1495
+c-reino-da-sicilia-frederico-ii|do menino Frederico II|1198|1207
+c-ducado-de-milao-visconti|de Filippo Maria|1412|1446
+c-grande-polonia-mieszko-o-velho|de Mieszko|1146|1172
+c-reino-deva-bengala-oriental|de Dasharathadeva|1281|1293
+c-despotado-da-dobruja|de Dobrotitsa|1347|1388
+c-reino-de-kotte-aliado-dos-portugueses|de Bhuvanekabahu VII|1521|1564
+c-reino-de-napoles-dinastia-de-anjou-durazzo|da rainha Joana II|1414|1434
+c-cracovia-e-sandomierz-boleslau-v|do grão-duque Boleslau V|1243|1278
+c-livonia-ocupacao-russa|exército de Ivan IV|1558|1582
+c-ducado-de-saxe-coburgo-eisenach|do duque João Ernesto|1633|1637
+c-champa-ocupacao-khmer|de Suryavarman II|1145|1148
+c-franco-condado-ocupacao-francesa|tomado por Luís XI|1479|1492
+c-ducado-de-saxe-coburgo|ducado ernestino|1680|1698
+c-ducado-de-bar|do cardeal Luís|1415|1430
+c-republica-de-pisa|livre de Florença|1494|1508
+c-marquesado-de-ferrara|dos Este|1317|1335
+c-piemonte-saboia-acaia|do ramo de Acaia|1294|1417
+c-comuna-de-bolonha|revolta contra o papa|1428|1430
+c-comuna-de-perugia|livre do governo papal|1375|1391
+c-comuna-de-san-miniato|sublevada|1369|1369
+c-comuna-de-asti|do rei de Nápoles|1314|1339
+c-comuna-de-pistoia|livre depois da morte|1328|1330
+c-chernigov-e-novgorod-severski|tributários da Horda|1240|1361
+c-juizado-de-arborea|dos juízes Bas-Serra|1185|1419
+c-comuna-de-piacenza|cidade-Estado, ora|1254|1289
+c-comuna-de-cremona|cidade-Estado do norte|1276|1333
+c-comuna-de-modena|livre dos Este|1306|1311
+c-comuna-de-reggio|livre dos Este|1306|1325
+c-cumania-confederacao-cumana|tribos cumanas|1150|1241
+c-reino-da-noruega|em guerras civis|1130|1216
+c-semigalia-independente|em revolta|1279|1289
+c-reino-pandya-vassalo-dos-chola|vassalo dos Chola, em guerra|1169|1215
+c-tribos-da-mongolia-mongois-queraitas-naimanes-merquites-e-tartaros|em guerra entre si|1162|1205
+c-tambralinga-nakhon-si-thammarat-|porto do istmo|1200|1277
+c-condado-de-gorizia|dos Meinhardiner|1122|1499
+c-comuna-de-vicenza|do Reino da Itália|1167|1274
+c-comuna-de-treviso|do Reino da Itália|1167|1324
+c-comuna-de-padua|do Reino da Itália|1167|1317
+c-reino-malla-yaksha-malla|o vale de Catmandu|1428|1481
+c-tibete-sakya-sob-os-yuan|dos lamas de Sakya|1247|1353
+c-reino-hamadida-bugia|berbere, de Yahya|1121|1151

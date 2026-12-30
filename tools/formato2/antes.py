@@ -9,7 +9,7 @@ F={}
 for l in open('/home/user/funda.txt'):
     q=l.rstrip('\n').split('|')
     if len(q)==5 and l[0]!='#': F.setdefault(q[0],[]).append((int(q[1]),q[2])); art.setdefault(q[2],q[4])
-nasce=[(l.split('|')[0],int(l.split('|')[1]),l.split('|')[2]) for l in open('/home/user/nasce.txt') if '|' in l and l[0]!='#']
+nasce=[(l.split('|')[0],int(l.split('|')[1].split(';')[0]),l.split('|')[2]) for l in open('/home/user/nasce.txt') if '|' in l and l[0]!='#']
 def ini(t):
     try: s=open('/home/user/b57/wiki/'+t+'.txt').read(9000)
     except OSError: return
