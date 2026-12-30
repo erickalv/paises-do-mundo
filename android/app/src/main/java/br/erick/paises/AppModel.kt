@@ -103,54 +103,70 @@ const val MAX_EVENTS = 400
 /** names of peoples and unnamed lands: no years under them */
 private val GENERIC = Regex("^(Povos|Caçadores|Terras|Tribos|Clãs|Nômades|Pastores|Agricultores)|[Pp]ovos|indígenas|nativos|tribos")
 /** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
-class Category(val group: String, val label: String, val unitTest: ((YearUnit) -> Boolean)? = null, val test: (GeoData, String, Int) -> Boolean) {
+class Category(val group: String, val label: String, val unitTest: ((YearUnit, Int) -> Boolean)? = null, val test: (GeoData, String, Int) -> Boolean) {
     val id get() = "$group|$label"
     /** true when [u], a unit of [year], is in this category */
-    fun matches(data: GeoData, u: YearUnit, year: Int): Boolean = unitTest?.invoke(u) ?: test(data, u.name, year)
+    fun matches(data: GeoData, u: YearUnit, year: Int): Boolean = unitTest?.invoke(u, year) ?: test(data, u.name, year)
 }
 
-/** The classification lists are generic (Erick, 9/dez/2026): variants go into their base category ("Canatos mongóis" -> "Canato",
- *  "Ditadura de Metaxas" -> "Regime personalista"). Only the category changes: the panel of a territory keeps its own text. */
-private val GENERIC_KIND: Map<String, String> = buildMap {
-    fun m(v: String, vararg ks: String) = ks.forEach { put(it, v) }
-    // forms of state
-    m("Canato", "Canato e confederação tribal", "Canatos mongóis")
-    m("Condado", "Condado da Dinamarca", "Condados governados pelo rei da Dinamarca")
-    m("Ducado", "Ducado governado pelo rei da Dinamarca", "Ducado sob domínio francês", "Ducado vassalo")
-    m("Principado", "Coprincipado", "Principado sob domínio francês", "Principados", "Ducados e principados")
-    m("Grão-ducado", "Grão-ducado autônomo")
-    m("Emirado", "Emirado Islâmico", "Xeicados")
-    m("Federação", "Federação Indochinesa", "Federação Malaia")
-    m("Império", "Império rebelde")
-    m("Reino", "Reino rebelde")
-    m("Reinos e chefias locais", "Reinos locais")
-    m("Monarquia", "Domínios dos Habsburgo", "Monarquia federal eletiva", "Monarquia parlamentar eletiva")
-    m("Monarquia da Commonwealth", "Monarquia federal da Commonwealth")
-    m("República", "República Islâmica", "República sob suserania britânica")
-    m("Sultanato", "Sultanatos locais", "Sultanatos locais e colônia holandesa", "Sultanatos vassalos")
-    m("Estado independente", "Cidade-estado", "Estado", "Estado espanhol", "Estado islâmico", "Estado pessoal do rei Leopoldo II")
+/** The classification lists are generic (Erick, 9 and 30/dez/2026): as few options as possible, each variant in its base category
+ *  ("Canato vassalo" -> "Canato", "Território rebelde" -> "Em disputa ou em guerra") and every state of the Holy Roman Empire in one.
+ *  Only the category changes: the panel of a territory keeps its own text. A rule matches the start of the text (before any
+ *  bracket); the first one wins, and a text that no rule knows stays as its own option. */
+private class Kind(val label: String, val form: Boolean, starts: String) { val re = Regex("^($starts)") }
+internal const val HRE = "Estados do Sacro Império"
+private val KINDS: List<Kind> = buildList {
     // dependencies and situations (who rules them: the group "Territórios controlados por")
-    m("Colônia", "Assentamento colonial", "Colônia autogovernada", "Colônia autônoma", "Colônia em guerra civil", "Província colonial", "Governação")
-    m("Tribos e chefias locais", "Chefias locais", "Chefias afegãs", "Chefias griquas", "Território tribal", "Tribos mongóis", "Tribos quirguizes")
-    m("Coletividade ultramarina", "Coletividade sui generis", "Coletividade territorial")
-    m("Território ultramarino", "Território britânico ultramarino", "Territórios insulares", "Território não incorporado", "Commonwealth",
-        "Municípios especiais", "Propriedade do Estado francês", "Zona do canal", "Área de base soberana")
-    m("Território dependente", "Dependência", "Dependência da Coroa britânica", "Território dependente britânico", "Território", "Território externo",
-        "Território anexado", "Território anexado à Colônia do Cabo", "Território arrendado", "Possessão britânica", "Possessão dos Habsburgo espanhóis",
-        "Possessão francesa", "Possessão italiana", "Possessão sueca no Sacro Império", "Possessão veneziana", "Praça-forte espanhola",
-        "Parte do Grão-Ducado da Finlândia", "Parte do Reino da Sicília", "Parte do Sultanato de Bijapur", "Território de Sher Shah Suri", "Território mogol")
-    m("Província", "Províncias", "Província autônoma", "Província autônoma de fato", "Região administrativa especial", "Região autônoma")
-    m("Estado vassalo", "Estado autônomo sob suserania otomana", "Quedivato", "Hetmanato", "Regência")
-    m("Eialete", "Paxalato")
-    m("Condomínio", "Condomínio anglo-egípcio", "Condomínio franco-britânico")
-    m("Estado associado", "Estado livre associado")
-    m("Território de companhia comercial", "Território da Companhia Britânica da África do Sul")
-    m("Território administrado", "Governo árabe", "Território sob administração militar britânica")
-    m("Território em guerra", "Território austracista", "Território sitiado", "Resistência inca")
-    m("Território em revolta", "Território rebelde")
-    m("Território dividido", "Estados do Sacro Império")
-    m("Território sem soberano definido", "Território de bucaneiros", "Pesqueiros sazonais", "Terra não reivindicada", "Ilhas desabitadas")
-    m("Território reivindicado", "Reserva indígena")
+    fun dep(label: String, starts: String) = add(Kind(label, false, starts))
+    fun form(label: String, starts: String) = add(Kind(label, true, starts))
+    // exceptions to the broad "Província…" and "Território…" rules below
+    dep("Colônia", "Província colonial")
+    form("Povos, tribos e chefias", "Território tribal")
+    dep("Território ocupado", "Guarnição|Território ocupado|Território autônomo ocupado|Ocupação|Território sob administração|Cidade sob ocupação|Regência sob ocupação")
+    dep("Em disputa ou em guerra", "Território (disputado|dividido|partilhado|em )|Terras disputadas|Região disputada|Zona de guerra|País em guerra|Território rebelde|Resistência|Território austracista|Território sitiado")
+    dep("Governo rebelde ou rival", "Governo (rebelde|rival|em guerra|de guerra|realista|provincial em revolta)|Regime rival|Rebelião|Estado rebelde|Cantão rebelde|Corte imperial|Império rebelde|Reino rebelde")
+    dep("Governo de fato ou provisório", "Governo (de |provisório|militar|revolucionário|autônomo|cossaco|próprio|regional|religioso de fato|seljúcida|um )|Governos locais|Conquista|Administração (militar|provisória)|Governo árabe")
+    dep("Sem reconhecimento pleno", "Estado (com reconhecimento|parcialmente|sem reconhecimento)")
+    dep("Protetorado", "Protetorado")
+    dep("Mandato ou administração externa", "Território (sob|administrado|da Liga)|Condomínio")
+    dep("Estado vassalo ou fantoche", "Estado (vassalo|tributário|fantoche|satélite|principesco|autônomo sob)|Governo vassalo|Quedivato|Hetmanato|Regência|Território tributário|Chefia tributária|Xanato vassalo")
+    dep("Província ou região autônoma", "Província|Região|Eialete|Paxalato|Departamento|Território autônomo|País constituinte|Parte d")
+    dep("Colônia", "Colônia|Assentamento|Entreposto|Feitoria|Fortes|Fortaleza|Praça|Praças|Posto|Postos|Base naval|Concessão|Território de companhia|Companhia|Possessão|Vice-reino|Capitania|Governação")
+    dep("Território sem governo", "Território (sem soberano|desabitado|neutro|reservado|reivindicado|de bucaneiros)|Terra sem governo|Terra não reivindicada|Terra neutra|Sem governo|Ilha sem|Ilhas|Pesqueiros|Reserva|Zona internacional")
+    dep("Território dependente", "Bantustão|Território|Territórios|Dependência|Coletividade|Commonwealth|Municípios|Propriedade|Zona do canal|Área de base|Estado associado|Estado livre associado|Domínio do |Domínios de um vassalo|Domínios do rei|Terras d")
+    // forms of state: each variant in its base designation
+    form("Povos, tribos e chefias", "Oásis|Povo|Povos|Tribos|Chefia|Chefias|Chefaturas|Nação|Confederação (de chefias|de povos|tribal)|Confederações tribais|Reinos (e chefias|e povos|locais|hauçás|e senhorios)|Comunidades|Aldeias|Terra livre|Principados tribais|Principado tribal|Emirado tribal")
+    form("Confederação ou federação", "Confederação|Federação|Liga|Aliança")
+    form("Estado religioso", "Principado eclesiástico|Principado-(b|B)ispado|Bispado|Arcebispado|Abadia|Teocracia|Estado (papal|de ordem|dervixe)|Estados da cruzada|Ordem religiosa|Governo religioso|Movimento religioso")
+    form("República", "República|Repúblicas|Comunidade")
+    form("Cidade-Estado", "Cidade|Cidades|Comuna|Comunas|Altepetl")
+    form("Império", "Império|Czarado")
+    form("Reino", "Reino|Reinos|Juizado|Dinastia|Conjunto de reinos")
+    form("Principado", "Eleitorado|Principado|Principados|Grão-(p|P)rincipado|Despotado|Despotados|Nababado|Banato|Voivodados|Coprincipado")
+    form("Ducado", "Ducado|Ducados|Grão-ducado|Conjunto de ducados|Arquiducado")
+    form("Condado", "Condado|Condados|Viscondado")
+    form("Marquesado", "Marquesado|Marca|Margraviato|Landgraviato|Burgraviato")
+    form("Senhorio", "Senhorio|Senhorios|Domínio de fato|Domínio feudal|Domínio imperial|Domínios feudais|Feudos")
+    form("Califado", "Califado")
+    form("Sultanato", "Sultanato|Sultanatos")
+    form("Emirado", "Emirado|Emirados|Xeicados|Xerifado|Atabegado|Beilhique|Taifa")
+    form("Imamato", "Imamato")
+    form("Canato", "Canato|Canatos")
+    form("Monarquia", "Monarquia|Monarquias|Domínio|Domínios|Xogunato")
+    form("Estado independente", "Estado|Estados")
+}
+private val HRE_OWNER = Regex("(do|no) Sacro Império")
+/** true when a territory of form of state [kind], belonging to [owner], is a member of the Holy Roman Empire in [year]
+ *  (the data says it in one or the other; the Empire ended in 1806; "francês de fato desde 1797" is out from 1797 on) */
+internal fun inHolyRomanEmpire(kind: String?, owner: String?, year: Int): Boolean =
+    kind?.contains("Sacro Império") == true ||
+        year <= 1805 && owner != null && HRE_OWNER.containsMatchIn(owner) && !(year >= 1797 && "de fato desde 1797" in owner)
+
+/** the base category of a form of state [v] (leaders.json "t") */
+internal fun kindBase(v: String): String {
+    if ("Sacro Império" in v) return HRE
+    val x = v.substringBefore(" (").trim()   // "Colônia (entreposto português)" and "Colônia" are one category
+    return KINDS.firstOrNull { it.re.containsMatchIn(x) }?.label ?: x
 }
 private val GENERIC_SYS: Map<String, String> = buildMap {
     fun m(v: String, vararg ks: String) = ks.forEach { put(it, v) }
@@ -158,11 +174,12 @@ private val GENERIC_SYS: Map<String, String> = buildMap {
     m("Regime personalista", "Ditadura de Antonescu", "Ditadura de Gómez", "Ditadura de Metaxas", "Ditadura de Porfirio Díaz",
         "Ditadura de Primo de Rivera", "Ditadura de Reza Xá", "Ditadura de Trujillo", "Ditadura dos Somoza", "Ditadura franquista",
         "Ditadura do Estado Novo", "Regime autoritário (Sanacja)", "Regime autoritário de Päts", "Regime autoritário de Smetona",
-        "Regime autoritário de Ulmanis", "Regência autoritária de Horthy")
+        "Regime autoritário de Ulmanis", "Regência autoritária de Horthy", "Ditadura real", "Ditadura real de Carol II")
+    m("Ditadura militar", "Ditadura militar personalista", "Governo civil sob tutela militar")
     m("Ditadura fascista", "Ditadura austrofascista", "Ditadura nazista")
-    m("Ditadura real", "Ditadura real de Carol II")
-    m("Governo provisório", "Governo provisório e constitucional de Vargas", "Governo revolucionário")
+    m("Governo provisório", "Governo provisório militar", "Governo provisório e constitucional de Vargas", "Governo revolucionário")
     m("Partido único", "Partido único do Kuomintang")
+    m("Regime de partido dominante", "Regime de partido dominante com militares", "Regime de partido dominante personalista", "Regime de partido e militares")
 }
 
 /** "Territórios controlados por": the powers, each with the names it has as a ruler in the data (owner text, "(ocupação britânica)"...) */
@@ -222,14 +239,17 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(big, "Colônias e territórios dependentes") { d, n, y -> DEP_RE.containsMatchIn(t(d, n, y)) },
         Category(big, "Ocupados, em guerra ou disputados") { d, n, y -> WAR_RE.containsMatchIn(t(d, n, y)) },
     )
-    // "Colônia (entreposto português)" and "Colônia" are one category
-    fun base(v: String) = v.substringBefore(" (").trim().let { GENERIC_KIND[it] ?: it }
+    fun isForm(b: String) = b == HRE || KINDS.firstOrNull { it.label == b }?.form ?: FORM_RE.containsMatchIn(b)
     fun sys(v: String) = GENERIC_SYS[v] ?: v
-    val ts = data.valuesOf("t").map { base(it) }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
-    fun byT(grp: String, v: String) = Category(grp, v) { d, n, y -> d.kindOf(n, y)?.let { base(it) } == v }
+    val ts = data.valuesOf("t").map { kindBase(it) }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
+    // a member of the Holy Roman Empire is only there, not also among the duchies, counties...
+    fun byT(grp: String, v: String) = Category(grp, v, unitTest = { u, y ->
+        val k = data.kindOf(u.name, y)
+        if (inHolyRomanEmpire(k, u.owner, y)) v == HRE else k != null && kindBase(k) == v
+    }) { _, _, _ -> false }
     fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sys(it) } == v }
     val ctl = "Territórios controlados por"
-    val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
+    val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u, _ -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
     val rel = "Religião"
     val rs = data.religionValues()
@@ -241,8 +261,8 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     return listOf(
         big to bigs,
         rel to rels,
-        "Forma de Estado" to ts.filter { FORM_RE.containsMatchIn(it) }.map { byT("Forma de Estado", it) },
-        "Dependência e situação" to ts.filter { !FORM_RE.containsMatchIn(it) }.map { byT("Dependência e situação", it) },
+        "Forma de Estado" to ts.filter { isForm(it) }.map { byT("Forma de Estado", it) },
+        "Dependência e situação" to ts.filter { !isForm(it) }.map { byT("Dependência e situação", it) },
         ctl to ctls,
         "Sistema de governo" to gs.filter { SYS_RE.containsMatchIn(it) }.map { byG("Sistema de governo", it) },
         "Regime" to gs.filter { !SYS_RE.containsMatchIn(it) }.map { byG("Regime", it) },
