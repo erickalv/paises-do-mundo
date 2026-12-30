@@ -844,7 +844,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val from = if (r.first <= data.histFrom) "antes de ${yearLabel(data.histFrom)}" else yearLabel(r.first)
         // quem já estava no primeiro ano de um trecho refeito pode ter começado antes: o mapa não garante a data
         val open = data.map2?.let { r.first in it.openStarts && it.unitAt(p[0], p[1], r.first) != null } == true
+        val openEnd = r.last < data.histTo && data.map2?.openEnds?.contains(r.last) == true
         return when {
+            openEnd && r.first == r.last -> "em ${yearLabel(r.first)}"
+            openEnd && (open || r.first <= data.histFrom) -> "até pelo menos ${yearLabel(r.last)}"
+            openEnd -> "de $from até pelo menos ${yearLabel(r.last)}"
             open && r.last >= data.histTo -> "desde $from ou antes"
             open -> "até ${yearLabel(r.last)}"
             r.last >= data.histTo -> "desde $from"

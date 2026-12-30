@@ -259,7 +259,8 @@ class Map2(
     windows: List<IntRange>,
 ) {
     val openStarts: Set<Int> = windows.map { it.first }.toSet()
-    val openEnds: Set<Int> = windows.map { it.last }.toSet()
+    // o ano anterior a um trecho também: o nome que só o mapa de sempre usa para ali porque o mapa muda, não porque acabou
+    val openEnds: Set<Int> = windows.flatMap { listOf(it.first - 1, it.last) }.toSet()
 
     /** [u], do mapa atual, com o nome onde ainda se vê o chão dele; null quando as formas novas cobrem tudo (ou quase) */
     fun visible(u: YearUnit, y: Int): YearUnit? {
@@ -363,7 +364,7 @@ object Shapes2 {
         val cards = LinkedHashMap<String, Card2>()
         for (k in u.keys()) cards[k] = card(k, cards.size, u.getJSONObject(k), done.first)
         val v = o.getJSONObject("v")
-        return Map2(shapes, lines, cards, done, v.keys().asSequence().associateWith { places(v.getJSONArray(it)) }, listOf(done))
+        return Map2(shapes.filter { it.y1 >= done.first }, lines, cards, done, v.keys().asSequence().associateWith { places(v.getJSONArray(it)) }, listOf(done))
     }
 
     private fun spans(a: JSONArray?): Spans = if (a == null) emptyList() else List(a.length()) { i -> a.getJSONArray(i).let { Triple(it.getInt(0), it.getInt(1), it.getString(2)) } }
