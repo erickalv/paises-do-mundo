@@ -262,7 +262,7 @@ fun ColorsSheet(model: AppModel) {
 /** the colours over the globe: what the yellows of a tapped territory mean, then the chosen categories (colour, name,
  *  how many territories this year, and a button to take each one off) */
 @Composable
-fun FilterKey(model: AppModel, top: Dp) {
+fun FilterKey(model: AppModel, host: GlobeHost, top: Dp) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
     Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 300.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         if (model.cardPick() != null) Row(
@@ -277,8 +277,16 @@ fun FilterKey(model: AppModel, top: Dp) {
                 Box(Modifier.size(12.dp).clip(CircleShape).background(opaque(model.colorOf(f))))
                 Spacer(Modifier.width(8.dp))
                 Text(f.label, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-                Spacer(Modifier.width(6.dp))
-                Text("${model.filterCount(f)}", color = Muted, fontSize = Type.caption, maxLines = 1)
+                // the count, with a small arrow, takes the globe to one territory of the category after another
+                Row(
+                    Modifier.height(Sizes.touch).widthIn(min = Sizes.touch).clip(ButtonShape)
+                        .clickable(role = Role.Button, onClickLabel = "ir para o próximo") { model.goToNext(f, host) }
+                        .semantics(mergeDescendants = true) { contentDescription = "${f.label}: ${model.stepText(f)}" },
+                    horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(model.stepText(f), color = Muted, fontSize = Type.caption, maxLines = 1, modifier = Modifier.padding(start = 6.dp))
+                    Ico(12.dp, Gold) { chevron(it, true) }
+                }
                 if (hasArticle(f)) Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable(role = Role.Button) { openArticle(ctx, f) }.semantics { contentDescription = "Abrir ${f.label} na Wikipédia" }, contentAlignment = Alignment.Center) {
                     Text("W", color = Gold, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.clearAndSetSemantics {})
                 }

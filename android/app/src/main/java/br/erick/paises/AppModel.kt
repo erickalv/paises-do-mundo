@@ -1011,16 +1011,46 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val info = data.yearInfo(y)
             val u = data.unitsOn(y).firstOrNull { it.name == t.name } ?: continue
             // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
-            val piece = if (info.snap >= 0 || u.code >= Card2.CODE) {
-                val l = Math.toRadians(u.lon); val p = Math.toRadians(u.lat)
-                host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
-            } else info.unitOfPiece.indexOfFirst { it == u.code }
+            val piece = pieceOf(u, info, host)
             if (y != year) { year = y; jumpTo = y }
             picks.clear(); picks += doubleArrayOf(u.lon, u.lat, piece.toDouble())
             picksVersion++; styleVersion++
             host.flyTo(u.lon, u.lat, host.cam.zoom)
             return
         }
+    }
+
+    /** the piece of today's map under the name of [u] (what a tap there would give), -1 when there is none */
+    private fun pieceOf(u: YearUnit, info: YearInfo, host: GlobeHost): Int {
+        if (info.snap < 0 && u.code < Card2.CODE) return info.unitOfPiece.indexOfFirst { it == u.code }
+        // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
+        val l = Math.toRadians(u.lon); val p = Math.toRadians(u.lat)
+        return host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
+    }
+
+    // ---------- one territory after another of a chosen category ----------
+    /** category id and name of the territory the globe was last taken to */
+    private var visited by mutableStateOf<Pair<String, String>?>(null)
+    private fun members(f: Category): List<YearUnit> = data.unitsOn(year).filter { it.name.isNotEmpty() && f.matches(data, it, year) }
+        .sortedByDescending { it.sr }.distinctBy { it.name }.sortedBy { it.name }
+    /** "3/12" while going through [f]; only the count before that */
+    fun stepText(f: Category): String {
+        val name = visited?.takeIf { it.first == f.id }?.second ?: return "${filterCount(f)}"
+        val list = members(f)
+        val i = list.indexOfFirst { it.name == name }
+        return if (i < 0) "${filterCount(f)}" else "${i + 1}/${list.size}"
+    }
+    /** selects the next territory of [f] in this year (by name, then from the start again) and turns the globe to it */
+    fun goToNext(f: Category, host: GlobeHost) {
+        val list = members(f)
+        if (list.isEmpty()) return
+        val last = visited?.takeIf { it.first == f.id }?.second
+        val u = list[(list.indexOfFirst { it.name == last } + 1) % list.size]
+        visited = f.id to u.name
+        playing = false
+        picks.clear(); picks += doubleArrayOf(u.lon, u.lat, pieceOf(u, data.yearInfo(year), host).toDouble())
+        picksVersion++; styleVersion++
+        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, 2.2))
     }
 
     /** Goes to a region from the search before it has its own name: the year and the globe turned to it, nothing selected. */
