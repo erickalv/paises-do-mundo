@@ -224,11 +224,29 @@ class GeoData(ctx: Context) {
         m.mapValues { (k, v) -> if (k in listOf("t", "l", "c", "lp")) withNew(v, k, n) else v }
     }
 
+    /** impérios e os Estados de dentro deles, uniões e vassalagens, por nome e ano */
+    val groups: Groups by lazy {
+        runCatching { Groups.read(appCtx.assets.open("grupos.json").bufferedReader().use { it.readText() }) }
+            .onFailure { android.util.Log.e("Groups", "grupos não lidos", it) }.getOrDefault(Groups.NONE)
+    }
+
+    private val grouped = android.util.LruCache<Int, Map<Group, List<YearUnit>>>(8)
+
+    /** os impérios do ano com os territórios deles que o mapa mostra; só os que têm dois ou mais (um sozinho já é um território só) */
+    fun empiresOn(y: Int): Map<Group, List<YearUnit>> = grouped.get(y) ?: run {
+        val m = LinkedHashMap<Group, ArrayList<YearUnit>>()
+        for (u in unitsOn(y)) {
+            groups.of(u.name, y)?.let { m.getOrPut(it) { ArrayList() } += u }
+            for (g in groups.partly(u.name, y)) m.getOrPut(g) { ArrayList() } += u
+        }
+        m.filterValues { it.size > 1 }.also { grouped.put(y, it) }
+    }
+
     // ---------- formato novo ----------
     /** só o mapa atual, para medir a diferença no mesmo app (teste): vale se mudar antes do primeiro uso */
     @Volatile var without2 = false
     /** o mapa no formato novo; null quando o APK não o traz */
-    val map2: Map2? by lazy { if (without2) null else runCatching { Shapes2.load(appCtx) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
+    val map2: Map2? by lazy { if (without2) null else runCatching { Shapes2.load(appCtx, groups) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
 
     /** [old] mais os textos [key] das fichas do formato novo, só nos anos em que o nome ainda não tem nenhum */
     private fun withNew(old: Map<String, List<Triple<Int, Int, String>>>, key: String, n: Map2): Map<String, List<Triple<Int, Int, String>>> {
@@ -343,10 +361,24 @@ class GeoData(ctx: Context) {
             Territory(n, flags[n] ?: "blank", m)
         }.sortedBy { it.norm }
     }
+    /** An empire in the search list: one item that opens to show its states. [years] also has the ones in which the map names it alone. */
+    class Empire(val group: Group, val flag: String, val years: List<IntRange>, val states: List<Territory>) { val norm = normSearch(group.name) }
+    val empires: List<Empire> by lazy {
+        val inside = territories.mapNotNull { t -> groups.home(t.name, t.years)?.let { it to t } }.groupBy({ it.first }, { it.second })
+        val named = territories.associateBy { it.name }
+        inside.filter { (g, l) -> l.any { it.name != g.name } }.map { (g, l) ->
+            val own = named[g.name]
+            val flag = own?.flag ?: l.firstOrNull { it.name in g.main && it.flag != "blank" }?.flag ?: "blank"
+            Empire(g, flag, Group.joined(g.years + own?.years.orEmpty()), l.filter { it.name != g.name })
+        }.sortedBy { it.norm }
+    }
+    /** the empire that has each territory of the list inside it */
+    val empireOfTerritory: Map<String, Empire> by lazy { empires.flatMap { e -> e.states.map { it.name to e } }.toMap() }
+
     /** what the History tab needs to show up: the new map and the names of the last year; call it off the main thread */
     fun warmMap() = warm({ map2 }, { unitsOn(histTo) })
     /** the rest (leaders, forms of government, religion, search list), read after the tab can open; off the main thread too */
-    fun warmLists() = warm({ leaderOf("", 0) }, { religionValues() }, { territories })
+    fun warmLists() = warm({ leaderOf("", 0) }, { religionValues() }, { territories }, { empireOfTerritory })
     // each step by itself: one that fails does not leave the others to be read later by the screen
     private fun warm(vararg steps: () -> Unit) {
         for (step in steps) try { step() } catch (e: Exception) { android.util.Log.e("Paises", "dados da História", e) }

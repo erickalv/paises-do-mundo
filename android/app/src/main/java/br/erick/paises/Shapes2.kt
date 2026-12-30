@@ -70,6 +70,20 @@ class Lines2(
 ) {
     val size get() = col.size
     fun isLoose(l: Int) = loose[l]
+
+    /** dois pontos, um de cada lado do trecho mais longo da linha (1/100 de grau), dentro da célula dela: [lon, lat, lon, lat] */
+    fun sidesOf(l: Int, out: DoubleArray) {
+        var best = -1.0
+        for (i in from[l] until from[l + 1] - 1) {
+            val dx = (lon(l, i + 1) - lon(l, i)).toDouble(); val dy = (lat(l, i + 1) - lat(l, i)).toDouble()
+            val d = hypot(dx, dy)
+            if (d <= best) continue
+            best = d
+            val mx = (lon(l, i + 1) + lon(l, i)) / 2.0; val my = (lat(l, i + 1) + lat(l, i)) / 2.0
+            val nx = -dy / d * ASIDE; val ny = dx / d * ASIDE
+            out[0] = mx + nx; out[1] = my + ny; out[2] = mx - nx; out[3] = my - ny
+        }
+    }
     fun inYear(l: Int, year: Int): Boolean {
         for (s in spanFrom[l] until spanFrom[l + 1]) if (year >= y0[s] && year <= y1[s]) return true
         return false
@@ -80,9 +94,10 @@ class Lines2(
 
     /**
      * Escreve em [out], a partir de [at], os lados da linha do desenho de perto ou do de longe ([onlyFar]): longitude e latitude das duas
-     * pontas (1/100 de grau), a distância percorrida em cada uma e o tipo (0 firme, 1 incerta). [dash]: ver [dashStarts].
+     * pontas (1/100 de grau), a distância percorrida em cada uma, o tipo (0 firme, 1 incerta) e se ela separa dois Estados do mesmo
+     * império ([inner]). [dash]: ver [dashStarts].
      */
-    fun put(l: Int, onlyFar: Boolean, dash: Pair<Float, Boolean>?, out: ShortArray, at: Int) {
+    fun put(l: Int, onlyFar: Boolean, dash: Pair<Float, Boolean>?, inner: Boolean, out: ShortArray, at: Int) {
         var o = at
         var d = 0f
         var a = -1
@@ -100,6 +115,7 @@ class Lines2(
                 out[o + 4] = (if (back) start - d else start + dA).roundToInt().toShort()
                 out[o + 5] = (if (back) start - dA else start + d).roundToInt().toShort()
                 out[o + 6] = if (dash != null) 1 else 0
+                out[o + 7] = if (inner) 1 else 0
                 o += SIDE
             }
             a = i; dA = d
@@ -151,6 +167,8 @@ class Lines2(
     companion object {
         /** números por lado em [put] */
         const val SIDE = 8
+        /** distância dos pontos de [sidesOf] até a linha */
+        private const val ASIDE = 1.5
     }
 }
 
@@ -160,6 +178,8 @@ class Shape2(
     val color: FloatArray,
     /** ficha da entidade em hist2.json */
     val key: String,
+    /** a parte de um território que fica dentro de um império (tools/grupos/corta.py): o código do grupo */
+    val part: String?,
     val pool: Pieces2,
     /** as peças de [pool] que formam o território */
     val pieces: IntArray,
@@ -257,6 +277,7 @@ class Map2(
     private val moved: Map<String, List<Card2.Place>>,
     /** trechos de anos já refeitos: quem está no primeiro ano de um deles pode ter começado antes, e no último pode ter durado mais */
     windows: List<IntRange>,
+    private val groups: Groups = Groups.NONE,
 ) {
     val openStarts: Set<Int> = windows.map { it.first }.toSet()
     // o ano anterior a um trecho também: o nome que só o mapa de sempre usa para ali porque o mapa muda, não porque acabou
@@ -306,7 +327,19 @@ class Map2(
         override fun create(key: Int): List<Shape2> = if (key !in years) emptyList() else shapes.filter { key in it.y0..it.y1 }
     }
 
-    private val starts = (shapes.flatMap { listOf(it.y0, it.y1 + 1) }).distinct().sorted().toIntArray()
+    // entrar num império, ou sair dele, muda quais linhas são de dentro, mesmo com as formas iguais
+    private val starts = (shapes.flatMap { listOf(it.y0, it.y1 + 1) } + cards.values.flatMap { c -> moves(c) }).distinct().sorted().toIntArray()
+
+    private fun moves(c: Card2): List<Int> {
+        val at = c.names.flatMap { n -> groups.changes(n.third).filter { it in n.first..n.second } + n.first }.distinct().sorted()
+        return at.filter { y -> groupOf(c, null, y - 1) != groupOf(c, null, y) }
+    }
+
+    private fun groupOf(c: Card2, part: String?, y: Int): Int =
+        (if (part != null) groups.byId[part] else c.names.at(y)?.let { groups.of(it, y) })?.index ?: -1
+
+    /** o império de que a forma [s] é parte no ano, pelo número dele em [Groups.all]; -1 = nenhum */
+    fun groupOf(s: Shape2, y: Int): Int = cards[s.key]?.let { groupOf(it, s.part, y) } ?: -1
 
     /** o mesmo número para os anos vizinhos em que as formas são as mesmas */
     fun stretch(y: Int): Int = starts.binarySearch(y).let { if (it >= 0) it else -it - 2 }
@@ -348,7 +381,7 @@ object Shapes2 {
     private const val LOOSE = 2
 
     /** null quando os assets não existem (formato atual) */
-    fun load(context: Context): Map2? {
+    fun load(context: Context, groups: Groups): Map2? {
         val stream = try {
             context.assets.open(SHAPES)
         } catch (e: FileNotFoundException) {
@@ -364,7 +397,7 @@ object Shapes2 {
         val cards = LinkedHashMap<String, Card2>()
         for (k in u.keys()) cards[k] = card(k, cards.size, u.getJSONObject(k), done.first)
         val v = o.getJSONObject("v")
-        return Map2(shapes.filter { it.y1 >= done.first }, lines, cards, done, v.keys().asSequence().associateWith { places(v.getJSONArray(it)) }, listOf(done))
+        return Map2(shapes.filter { it.y1 >= done.first }, lines, cards, done, v.keys().asSequence().associateWith { places(v.getJSONArray(it)) }, listOf(done), groups)
     }
 
     private fun spans(a: JSONArray?): Spans = if (a == null) emptyList() else List(a.length()) { i -> a.getJSONArray(i).let { Triple(it.getInt(0), it.getInt(1), it.getString(2)) } }
@@ -437,9 +470,11 @@ object Shapes2 {
         val lines = Lines2(cell, shift, lCol, lRow, BooleanArray(nLines) { lKind[it].toInt() == LOOSE }, pFrom, sFrom,
             r.steps(nPoints), r.steps(nPoints), r.bytes((nPoints + 7) / 8), r.shorts(nSpans), r.shorts(nSpans))
         require(r.atEnd() && pFrom.last() == nPoints && sFrom.last() == nSpans && from.last() == nRefs && vFrom.last() == nVerts && tFrom.last() == nIdx) { "$SHAPES: tamanho inesperado" }
+        // "ficha#grupo": a parte do território que fica dentro do império
+        val card = keys.map { it.substringBefore('#') }; val part = keys.map { it.substringAfter('#', "").ifEmpty { null } }
         val shapes = List(nShapes) { i ->
             val color = FloatArray(4) { c -> if (c < 3) (rgb[c][i].toInt() and 0xFF) / 255f else 1f }
-            Shape2(y0[i].toInt(), y1[i].toInt(), certainty[i].toInt(), color, keys[key[i]], pool, refs.copyOfRange(from[i], from[i + 1]))
+            Shape2(y0[i].toInt(), y1[i].toInt(), certainty[i].toInt(), color, card[key[i]], part[key[i]], pool, refs.copyOfRange(from[i], from[i + 1]))
         }
         return shapes to lines
     }

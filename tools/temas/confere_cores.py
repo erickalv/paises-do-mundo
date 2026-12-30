@@ -5,7 +5,7 @@ python3 tools/temas/confere_cores.py      (só precisa do numpy; termina com err
 
 Distância CIEDE2000: abaixo de ~10 duas cores separadas no mapa já parecem a mesma. No Satélite as cores são transparentes, então a
 conta é feita sobre quatro fundos da foto (floresta, estepe, deserto, gelo). As misturas 72/28 são as dos territórios de dentro de um
-Estado maior (AppModel.style, formas "n2:m:")."""
+Estado maior (AppModel.style, formas "n2:m:"), e os tons são os dos Estados agrupados num império."""
 import pathlib, re, sys
 import numpy as np
 
@@ -45,6 +45,12 @@ def rgba(v):
     return np.array([v >> 16 & 255, v >> 8 & 255, v & 255], float), (v >> 24) / 255
 
 
+def tom(c, k):
+    """os cinco tons dos Estados de dentro de um império (AppModel.kt, tone)"""
+    k *= .09
+    return c[0] + (255 - c[0]) * k if k >= 0 else c[0] * (1 + k), c[1]
+
+
 def distancia(p, q, fundos):
     """a menor, entre os fundos; p e q = (rgb, alfa)"""
     return min(ciede2000(*(c * a + np.array(f) * (1 - a) for c, a in (p, q))) for f in fundos)
@@ -64,6 +70,7 @@ def main():
         outras = {f"{k} {v:08X}": rgba(v) for k in ("land", "lo", "neutral", "dim", "sea0", "sea1") for v in t[k]}
         outras |= {f"cats {v:08X}": (rgba(v)[0], alfa) for v in t["cats"]}
         outras |= {f"mistura {a:08X}/{b:08X}": tuple(.72 * x + .28 * y for x, y in zip(rgba(a), rgba(b))) for a in t["land"] for b in t["land"] if a != b}
+        outras |= {f"tom {k:+} de {v:08X}": tom(rgba(v), k) for v in t["land"] for k in (-2, -1, 1, 2)}
         for q in ("pick", "sub"):
             d = sorted((distancia(rgba(t[q][0]), c, fundos), k) for k, c in outras.items())
             print(f"{nome:10} {q:4} mais perto: {d[0][0]:4.1f} {d[0][1]}")

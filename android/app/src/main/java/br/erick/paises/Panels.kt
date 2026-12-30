@@ -42,11 +42,13 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.text.TextStyle
@@ -67,15 +69,15 @@ private fun cardShape(i: Int, n: Int) = RoundedCornerShape(
 )
 
 // ---------------------------------------------------------------- Buscar: a whole page, like Opções
-private fun yearsText(t: GeoData.Territory, from: Int, to: Int): String {
+private fun yearsText(years: List<IntRange>, from: Int, to: Int): String {
     fun one(r: IntRange) = when {
         r.first <= from && r.last >= to -> "todo o período"
         r.last >= to -> "desde ${if (r.first <= from) "antes de ${yearLabel(from)}" else yearLabel(r.first)}"
         r.first == r.last -> yearLabel(r.first)
         else -> "${if (r.first <= from) "antes de ${yearLabel(from)}" else yearLabel(r.first)}–${yearLabel(r.last)}"
     }
-    val l = t.years.take(3).joinToString(", ") { one(it) }
-    return if (t.years.size > 3) "$l…" else l
+    val l = years.take(3).joinToString(", ") { one(it) }
+    return if (years.size > 3) "$l…" else l
 }
 
 /** a region the search takes to before it has its own name: the map shows its peoples there until the first foundation (so no anachronistic name is put on the map) */
@@ -108,6 +110,11 @@ private fun Preparing() {
     Text("Preparando a lista…", color = Muted, fontSize = Type.note, modifier = Modifier.padding(24.dp).semantics { liveRegion = LiveRegionMode.Polite })
 }
 
+/** a row of the search: a territory, or an empire ([empire]) that opens to show its states ([inside] = one of them, under it) */
+private class SearchRow(val name: String, val flag: String, val years: List<IntRange>, val territory: GeoData.Territory?, val empire: GeoData.Empire?, val inside: Boolean = false) {
+    val key get() = if (empire != null && !inside) "g:" + empire.group.id else if (inside) empire!!.group.id + "/" + name else name
+}
+
 /** every territory that ever appears on the map */
 @Composable
 fun SearchScreen(model: AppModel, host: GlobeHost) {
@@ -125,8 +132,26 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     val words = nq.split(Regex("\\s+"))
     // among equally good answers, the ones that exist in the year of the ruler come first
     val year = model.year
-    val list = remember(nq, year) {
-        if (nq.isEmpty()) all else all.filter { t -> words.all { it in t.norm } }.sortedWith(compareBy({ it: GeoData.Territory -> searchRank(it.norm, nq) }, { t: GeoData.Territory -> if (t.years.any { year in it }) 0 else 1 }))
+    val empires = model.data.empires
+    val within = model.data.empireOfTerritory
+    // the empires open in the list, by the id of the group
+    var opened by rememberSaveable(stateSaver = androidx.compose.runtime.saveable.listSaver<Set<String>, String>({ it.toList() }, { it.toSet() })) { mutableStateOf(emptySet<String>()) }
+    val top = remember(nq, year) {
+        fun of(t: GeoData.Territory) = SearchRow(t.name, t.flag, t.years, t, null)
+        fun of(e: GeoData.Empire) = SearchRow(e.group.name, e.flag, e.years, null, e)
+        val own = empires.mapTo(HashSet()) { it.group.name }   // the empire's own name is the item itself
+        // whole list: a state of an empire is only inside its empire; a search finds it by itself too
+        if (nq.isEmpty()) (all.filter { it.name !in within && it.name !in own }.map { it.norm to of(it) } + empires.map { it.norm to of(it) }).sortedBy { it.first }.map { it.second }
+        else (empires.filter { e -> words.all { it in e.norm } }.map { it.norm to of(it) } + all.filter { t -> t.name !in own && words.all { it in t.norm } }.map { it.norm to of(it) })
+            .sortedWith(compareBy<Pair<String, SearchRow>>({ searchRank(it.first, nq) }, { p -> if (p.second.years.any { year in it }) 0 else 1 })).map { it.second }
+    }
+    val list = remember(top, opened) {
+        if (opened.isEmpty()) top
+        else top.flatMap { r ->
+            // the states that exist in the year of the ruler come first
+            if (r.empire == null || r.empire.group.id !in opened) listOf(r)
+            else listOf(r) + r.empire.states.sortedBy { t -> if (t.years.any { year in it }) 0 else 1 }.map { SearchRow(it.name, it.flag, it.years, it, r.empire, inside = true) }
+        }
     }
     val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { r -> words.all { it in r.norm } } }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
@@ -151,7 +176,7 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
             }
         }
         Text(
-            if (list.isEmpty() && regs.isEmpty()) "Nenhum território com esse nome" else "${list.size + regs.size} resultados",
+            if (top.isEmpty() && regs.isEmpty()) "Nenhum território com esse nome" else "${top.size + regs.size} resultados",
             color = Muted, fontSize = Type.label, modifier = Modifier.padding(start = 24.dp, top = 12.dp, bottom = 8.dp),
         )
         // each new query starts at its best answer (the list would stay on the row that was on top)
@@ -174,21 +199,42 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
                 }
                 Spacer(Modifier.height(8.dp))
             }
-            itemsIndexed(list, key = { _, t -> t.name }) { i, t ->
-                Column(Modifier.fillMaxWidth().clip(cardShape(i, list.size)).background(Sheet)) {
-                    Row(
-                        Modifier.fillMaxWidth().heightIn(min = 64.dp).clickable { model.sideOpen = false; model.goToTerritory(t, host) }.padding(horizontal = 14.dp, vertical = 10.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                    ) {
-                        Box(Modifier.size(40.dp).clip(CircleShape).background(Surface2), contentAlignment = Alignment.Center) {
-                            val img = flagImage(t.flag)
-                            if (img != null) Image(img, null, Modifier.size(width = 28.dp, height = 20.dp).clip(RoundedCornerShape(3.dp)))
-                            else Text(t.name.take(1), color = Gold, fontSize = Type.row, fontWeight = FontWeight.Bold)
+            itemsIndexed(list, key = { _, r -> r.key }) { i, r ->
+                val e = r.empire?.takeIf { !r.inside }
+                Column(Modifier.fillMaxWidth().clip(cardShape(i, list.size)).background(if (r.inside) Surface2 else Sheet)) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Row(
+                            Modifier.weight(1f).heightIn(min = 64.dp).clickable(role = Role.Button, onClickLabel = "Ver no mapa") {
+                                model.sideOpen = false
+                                if (e != null) model.goToGroup(e.group, host) else model.goToTerritory(r.territory!!, host)
+                            }.padding(start = if (r.inside) 30.dp else 14.dp, end = 14.dp, top = 10.dp, bottom = 10.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
+                            Box(Modifier.size(40.dp).clip(CircleShape).background(if (r.inside) Sheet else Surface2), contentAlignment = Alignment.Center) {
+                                val img = flagImage(r.flag)
+                                if (img != null) Image(img, null, Modifier.size(width = 28.dp, height = 20.dp).clip(RoundedCornerShape(3.dp)))
+                                else Text(r.name.take(1), color = Gold, fontSize = Type.row, fontWeight = FontWeight.Bold)
+                            }
+                            Spacer(Modifier.width(14.dp))
+                            Column(Modifier.weight(1f)) {
+                                Text(r.name, color = TextC, fontSize = Type.row, fontWeight = FontWeight.Medium, lineHeight = 20.sp)
+                                // found by its own name, it says what it was part of
+                                if (r.territory != null && !r.inside) within[r.name]?.let { Text("Parte " + it.group.ofName, color = TextC, fontSize = Type.label, lineHeight = 17.sp) }
+                                Text(yearsText(r.years, model.data.histFrom, model.data.histTo), color = Muted, fontSize = Type.label, lineHeight = 17.sp)
+                            }
                         }
-                        Spacer(Modifier.width(14.dp))
-                        Column(Modifier.weight(1f)) {
-                            Text(t.name, color = TextC, fontSize = Type.row, fontWeight = FontWeight.Medium, lineHeight = 20.sp)
-                            Text(yearsText(t, model.data.histFrom, model.data.histTo), color = Muted, fontSize = Type.label, lineHeight = 17.sp)
+                        if (e != null) {
+                            val open = e.group.id in opened
+                            Row(
+                                Modifier.heightIn(min = 64.dp).widthIn(min = Sizes.touch).clickable(role = Role.Button) { opened = if (open) opened - e.group.id else opened + e.group.id }
+                                    .semantics { contentDescription = "Territórios ${e.group.ofName}"; stateDescription = if (open) "aberto" else "fechado" }
+                                    .padding(horizontal = 14.dp),
+                                verticalAlignment = Alignment.CenterVertically,
+                            ) {
+                                Text("${e.states.size}", color = Muted, fontSize = Type.label)
+                                Spacer(Modifier.width(6.dp))
+                                Box(Modifier.rotate(if (open) -90f else 90f)) { Ico(16.dp, Gold) { chevron(it, true) } }
+                            }
                         }
                     }
                     if (i < list.size - 1) Box(Modifier.fillMaxWidth().padding(start = 68.dp).height(1.dp).background(Line.copy(alpha = .6f)))

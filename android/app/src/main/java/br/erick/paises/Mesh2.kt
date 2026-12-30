@@ -26,7 +26,9 @@ private fun tileOf(col: Short, row: Short) = (row + ROW0) / GRID_TILE * TILES_X 
 internal class Lines2Data(val from: IntArray, val buf: ShortBuffer, val size: Int)
 
 /** um ano no formato novo: [pieces] e a forma de cada uma ([owner]), os índices delas por ladrilho e as linhas */
-internal class Mesh2Data(val shapes: List<Shape2>, val pieces: IntArray, val owner: IntArray, val from: IntArray, val lines: List<Int>, val dashes: Map<Int, Pair<Float, Boolean>>) {
+internal class Mesh2Data(val shapes: List<Shape2>, val pieces: IntArray, val owner: IntArray, val from: IntArray, val lines: List<Int>, val dashes: Map<Int, Pair<Float, Boolean>>,
+    /** as linhas entre dois Estados do mesmo império */
+    val inner: Set<Int>) {
     /** os dois ficam até irem para a GPU */
     var idx: IntBuffer? = null
     var idxSize = 0
@@ -56,11 +58,34 @@ internal fun buildMesh2(map: Map2, year: Int, far: Boolean, stencil: Boolean): M
         at[t] = o
     }
     val lines = (0 until map.lines.size).filter { map.lines.inYear(it, year) }
-    val data = Mesh2Data(shapes, pieces.copyOf(n), owner.copyOf(n), from, lines, map.lines.dashStarts(lines.filter { map.lines.isLoose(it) }))
+    val data = Mesh2Data(shapes, pieces.copyOf(n), owner.copyOf(n), from, lines, map.lines.dashStarts(lines.filter { map.lines.isLoose(it) }),
+        innerLines(map, year, shapes, pieces, owner, n, lines))
     data.idx = ByteBuffer.allocateDirect(idx.size * 4).order(ByteOrder.nativeOrder()).asIntBuffer().apply { put(idx); position(0) }
     data.idxSize = idx.size
     data.near[if (far) 1 else 0] = linesData(map, data, far)
     return data
+}
+
+/** quais das [lines] têm o mesmo império dos dois lados: um ponto de cada lado da linha, e a forma mais alta em cada um */
+private fun innerLines(map: Map2, year: Int, shapes: List<Shape2>, pieces: IntArray, owner: IntArray, n: Int, lines: List<Int>): Set<Int> {
+    val group = IntArray(shapes.size) { map.groupOf(shapes[it], year) }
+    if (group.all { it < 0 }) return emptySet()
+    val pool = map.shapes[0].pool
+    fun cell(col: Short, row: Short) = row * 1000 + col
+    // só as células com algum império; em cada uma as peças seguem da forma mais alta para a mais baixa
+    val cells = HashMap<Int, ArrayList<Int>>()
+    for (j in 0 until n) if (group[owner[j]] >= 0) cells.getOrPut(cell(pool.col[pieces[j]], pool.row[pieces[j]])) { ArrayList() }
+    for (j in 0 until n) cells[cell(pool.col[pieces[j]], pool.row[pieces[j]])]?.add(j)
+    val p = DoubleArray(4)
+    val out = HashSet<Int>()
+    for (l in lines) {
+        val here = cells[cell(map.lines.col[l], map.lines.row[l])] ?: continue
+        map.lines.sidesOf(l, p)
+        fun at(x: Double, y: Double) = here.firstOrNull { pool.contains(pieces[it], x, y) }?.let { group[owner[it]] } ?: -1
+        val g = at(p[0], p[1])
+        if (g >= 0 && g == at(p[2], p[3])) out += l
+    }
+    return out
 }
 
 /** as linhas do ano: todos os pontos, ou só os que bastam com o globo inteiro na tela ([far]) */
@@ -73,7 +98,7 @@ internal fun linesData(map: Map2, m: Mesh2Data, far: Boolean): Lines2Data {
     val a = ShortArray(from[TILES] * Lines2.SIDE)
     for (i in m.lines) {
         val t = tileOf(l.col[i], l.row[i])
-        l.put(i, far, m.dashes[i], a, at[t] * Lines2.SIDE)
+        l.put(i, far, m.dashes[i], i in m.inner, a, at[t] * Lines2.SIDE)
         at[t] += l.sides(i, far)
     }
     val buf = ByteBuffer.allocateDirect(a.size * 2).order(ByteOrder.nativeOrder()).asShortBuffer().apply { put(a); position(0) }
