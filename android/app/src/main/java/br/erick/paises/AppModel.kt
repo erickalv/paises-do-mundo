@@ -1091,7 +1091,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val name = u.name
         if (GENERIC.containsMatchIn(name)) return null
         // nos anos de hoje, "Iêmen (governo houthi de Saná)" tem os anos desse governo, não os do Iêmen
-        val own = u.code >= Card2.CODE && year >= data.modernFrom
+        // o mesmo nas ocupações: "Birmânia (ocupação japonesa)" não continua os anos da Birmânia britânica
+        val own = (u.code >= Card2.CODE && year >= data.modernFrom) || "(ocupação " in name
         val r = (if (own) yearsByName[name] else yearsByBase[splitName(name).first])?.firstOrNull { year in it } ?: return null
         val startKnown = r.first > data.yearlyFrom && r.first != data.modernFrom && data.map2?.openStarts?.contains(r.first) != true
         val ongoing = r.last >= data.histTo
@@ -1122,7 +1123,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val pickedCodes = pks.map { it.second.code }.toSet()
         val pickedNames = if (data.map2 == null) emptySet() else pks.map { it.second.name }.toSet()   // teste: a parte do mesmo Estado no outro formato
         if (histLabels) data.unitsOn(y).filter { it.code !in pickedCodes && it.name !in pickedNames }
-            .sortedWith(compareByDescending<YearUnit> { it.historical && (it.code < Card2.CODE || y < data.modernFrom) }.thenByDescending { it.sr })
+            // "Povos indígenas" cede o lugar a um Estado vizinho quando os dois nomes não cabem (Brasil em 1836)
+            .sortedWith(compareByDescending<YearUnit> { it.historical && (it.code < Card2.CODE || y < data.modernFrom) }
+                .thenBy { it.name.startsWith("Povos ") }.thenByDescending { it.sr })
             .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it, y)) }
         if (labelCache.size >= 4) labelCache.clear()
         labelCache[key] = out
