@@ -114,18 +114,20 @@ const val MAX_EVENTS = 400
 /** names of peoples and unnamed lands: no years under them */
 private val GENERIC = Regex("^(Povos|Caçadores|Terras|Tribos|Clãs|Nômades|Pastores|Agricultores)|[Pp]ovos|indígenas|nativos|tribos")
 /** A category of the History filter: a group ("Forma de Estado") and a label ("Reino"); test(data, unit name, year) */
-class Category(val group: String, val label: String, val unitTest: ((YearUnit, Int) -> Boolean)? = null, val test: (GeoData, String, Int) -> Boolean) {
+class Category(val group: String, val label: String, val unitTest: ((YearUnit, Int) -> Boolean)? = null,
+               /** false in the years when the list of "Classificar" leaves the category out (null: always listed) */
+               val present: ((Int) -> Boolean)? = null, val test: (GeoData, String, Int) -> Boolean) {
     val id get() = "$group|$label"
     /** true when [u], a unit of [year], is in this category */
     fun matches(data: GeoData, u: YearUnit, year: Int): Boolean = unitTest?.invoke(u, year) ?: test(data, u.name, year)
 }
 
 /** The classification lists are generic (Erick, 9 and 30/dez/2026): as few options as possible, each variant in its base category
- *  ("Canato vassalo" -> "Canato", "Território rebelde" -> "Em disputa ou em guerra") and every state of the Holy Roman Empire in one.
+ *  ("Canato vassalo" -> "Canato", "Território rebelde" -> "Em disputa ou em guerra") and what empire a state is in is its own group ("Impérios e uniões").
  *  Only the category changes: the panel of a territory keeps its own text. A rule matches the start of the text (before any
  *  bracket); the first one wins, and a text that no rule knows stays as its own option. */
 private class Kind(val label: String, val form: Boolean, starts: String) { val re = Regex("^($starts)") }
-internal const val HRE = "Estados do Sacro Império"
+private val MIXED_HRE = setOf("Estados do Sacro Império", "Terras do Sacro Império", "Territórios do Sacro Império Romano")
 private val KINDS: List<Kind> = buildList {
     // dependencies and situations (who rules them: the group "Territórios controlados por")
     fun dep(label: String, starts: String) = add(Kind(label, false, starts))
@@ -135,7 +137,7 @@ private val KINDS: List<Kind> = buildList {
     form("Povos, tribos e chefias", "Território tribal")
     dep("Território ocupado", "Guarnição|Território ocupado|Território autônomo ocupado|Ocupação|Território sob administração|Cidade sob ocupação|Regência sob ocupação")
     dep("Em disputa ou em guerra", "Território (disputado|dividido|partilhado|em )|Terras disputadas|Região disputada|Zona de guerra|País em guerra|Território rebelde|Resistência|Território austracista|Território sitiado")
-    dep("Governo rebelde ou rival", "Governo (rebelde|rival|em guerra|de guerra|realista|provincial em revolta)|Regime rival|Rebelião|Estado rebelde|Cantão rebelde|Corte imperial|Império rebelde|Reino rebelde")
+    dep("Governo rebelde ou rival", "Governo (rebelde|rival|em guerra|de guerra|realista|provincial em revolta)|Regime rival|Rebelião|Revolta|Estado rebelde|Cantão rebelde|Corte imperial|Império rebelde|Reino rebelde")
     dep("Governo de fato ou provisório", "Governo (de |provisório|militar|revolucionário|autônomo|cossaco|próprio|regional|religioso de fato|seljúcida|um )|Governos locais|Conquista|Administração (militar|provisória)|Governo árabe")
     dep("Sem reconhecimento pleno", "Estado (com reconhecimento|parcialmente|sem reconhecimento)")
     dep("Protetorado", "Protetorado")
@@ -153,9 +155,9 @@ private val KINDS: List<Kind> = buildList {
     form("Cidade-Estado", "Cidade|Cidades|Comuna|Comunas|Altepetl")
     form("Império", "Império|Czarado")
     form("Reino", "Reino|Reinos|Juizado|Dinastia|Conjunto de reinos")
-    form("Principado", "Eleitorado|Principado|Principados|Grão-(p|P)rincipado|Despotado|Despotados|Nababado|Banato|Voivodados|Coprincipado")
+    form("Principado", "Reitorado|Eleitorado|Principado|Principados|Grão-(p|P)rincipado|Despotado|Despotados|Nababado|Banato|Voivodados|Coprincipado")
     form("Ducado", "Ducado|Ducados|Grão-ducado|Conjunto de ducados|Arquiducado")
-    form("Condado", "Condado|Condados|Viscondado")
+    form("Condado", "Condado|Condados|Viscondado|Delfinado")
     form("Marquesado", "Marquesado|Marca|Margraviato|Landgraviato|Burgraviato")
     form("Senhorio", "Senhorio|Senhorios|Domínio de fato|Domínio feudal|Domínio imperial|Domínios feudais|Feudos")
     form("Califado", "Califado")
@@ -166,17 +168,11 @@ private val KINDS: List<Kind> = buildList {
     form("Monarquia", "Monarquia|Monarquias|Domínio|Domínios|Xogunato")
     form("Estado independente", "Estado|Estados")
 }
-private val HRE_OWNER = Regex("(do|no) Sacro Império")
-/** true when a territory of form of state [kind], belonging to [owner], is a member of the Holy Roman Empire in [year]
- *  (the data says it in one or the other; the Empire ended in 1806; "francês de fato desde 1797" is out from 1797 on) */
-internal fun inHolyRomanEmpire(kind: String?, owner: String?, year: Int): Boolean =
-    kind?.contains("Sacro Império") == true ||
-        year <= 1805 && owner != null && HRE_OWNER.containsMatchIn(owner) && !(year >= 1797 && "de fato desde 1797" in owner)
-
 /** the base category of a form of state [v] (leaders.json "t") */
 internal fun kindBase(v: String): String {
-    if ("Sacro Império" in v) return HRE
-    val x = v.substringBefore(" (").trim()   // "Colônia (entreposto português)" and "Colônia" are one category
+    if (v in MIXED_HRE) return ""   // lands of many forms: only their empire says something
+    // "Ducado do Sacro Império Romano" is a duchy; the Empire is in the group "Impérios e uniões"
+    val x = v.substringBefore(" (").substringBefore(" do Sacro Império").substringBefore(" no Sacro Império").trim()   // "Colônia (entreposto português)" and "Colônia" are one category
     return KINDS.firstOrNull { it.re.containsMatchIn(x) }?.label ?: x
 }
 private val GENERIC_SYS: Map<String, String> = buildMap {
@@ -237,6 +233,7 @@ private val DEP_RE = Regex("Colônia|Protetorado|mandato|tutela|dependente|vassa
 private val WAR_RE = Regex("ocupado|fantoche|guerra|revolta|disputado|dividido|em conquista|reivindicado", RegexOption.IGNORE_CASE)
 
 internal const val BIG_GROUP = "Grandes grupos"
+internal const val EMPIRES_GROUP = "Impérios e uniões"
 internal const val POWERS_GROUP = "Territórios controlados por"
 
 /** The categories of the History filter, in groups ("listas de listas"), from every form of state and system of government in the data. */
@@ -253,17 +250,22 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(big, "Colônias e territórios dependentes") { d, n, y -> DEP_RE.containsMatchIn(t(d, n, y)) },
         Category(big, "Ocupados, em guerra ou disputados") { d, n, y -> WAR_RE.containsMatchIn(t(d, n, y)) },
     )
-    fun isForm(b: String) = b == HRE || KINDS.firstOrNull { it.label == b }?.form ?: FORM_RE.containsMatchIn(b)
+    fun isForm(b: String) = KINDS.firstOrNull { it.label == b }?.form ?: FORM_RE.containsMatchIn(b)
     fun sys(v: String) = GENERIC_SYS[v] ?: v
-    val ts = data.valuesOf("t").map { kindBase(it) }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
-    // a member of the Holy Roman Empire is only there, not also among the duchies, counties...
-    fun byT(grp: String, v: String) = Category(grp, v, unitTest = { u, y ->
-        val k = data.kindOf(u.name, y)
-        if (inHolyRomanEmpire(k, u.owner, y)) v == HRE else k != null && kindBase(k) == v
-    }) { _, _, _ -> false }
+    val ts = data.valuesOf("t").map { kindBase(it) }.filter { it.isNotEmpty() }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
+    fun byT(grp: String, v: String) = Category(grp, v) { d, n, y -> d.kindOf(n, y)?.let { kindBase(it) } == v }
     fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sys(it) } == v }
     val ctl = POWERS_GROUP
     val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u, _ -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
+    val emp = EMPIRES_GROUP
+    val empires = data.groups.all.groupBy { it.name }.toSortedMap().map { (name, gs) ->
+        // the group counts in a year as on the map and the card: two territories or more
+        val shown = java.util.concurrent.ConcurrentHashMap<Int, List<Group>>()
+        fun on(y: Int) = shown.getOrPut(y) {
+            gs.filter { g -> if (g.link) data.unitsOn(y).count { g.has(it.name, y) } > 1 else g in data.empiresOn(y) }
+        }
+        Category(emp, name, unitTest = { u, y -> on(y).any { it.has(u.name, y) || it.hasPart(u.name, y) } }, present = { y -> on(y).isNotEmpty() }) { _, _, _ -> false }
+    }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
     val rel = "Religião"
     val rs = data.religionValues()
@@ -274,6 +276,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     }
     return listOf(
         big to bigs,
+        emp to empires,
         rel to rels,
         "Forma de Estado" to ts.filter { isForm(it) }.map { byT("Forma de Estado", it) },
         "Dependência e situação" to ts.filter { !isForm(it) }.map { byT("Dependência e situação", it) },
