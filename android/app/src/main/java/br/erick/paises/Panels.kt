@@ -109,7 +109,7 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     // every word typed, in any order: "marrocos espanhol" finds "Marrocos (protetorado espanhol)"
     val words = nq.split(Regex("\\s+"))
     val list = remember(nq) {
-        if (nq.isEmpty()) all else all.filter { t -> words.all { it in t.norm } }.sortedBy { searchRank(t.norm, nq) }
+        if (nq.isEmpty()) all else all.filter { t -> words.all { it in t.norm } }.sortedBy { searchRank(it.norm, nq) }
     }
     val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { r -> words.all { it in r.norm } } }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
