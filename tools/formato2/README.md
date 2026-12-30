@@ -40,6 +40,7 @@ Ajudantes dos blocos, na raiz desta pasta: `lintadm.py` confere os nomes de prov
 
 `faixas.py bNN` aplica `faixas.txt` no arquivo de fichas, depois da montagem: a descrição que cita um governante ou um fato de poucos anos só aparece nesses anos. Território novo com descrição assim ganha uma linha em `faixas.txt`.
 `cidfinal.py bNN NN…` confere as cidades com data (`cidNN.txt`) no resultado final, por região.
+`python3 -I toca.py APP.apk lon,lat,ano…` lê o APK publicado e diz o governo em cada ponto, com a mesma conta do app. Só vale como "corrigido" o que foi conferido assim, depois do build. O piloto (1000–1300) não entra mais no arquivo do app: os nomes dele apareciam por cima dos blocos.
 
 `compara.py bAA bBB ANO…` mostra tudo o que mudou de dono entre as montagens de dois blocos, num ponto a cada 0,2°. Rode depois de cada emenda, com anos já publicados: só pode aparecer o que foi mudado de propósito. `formas_em.py bNN LON LAT ANO…` lista as formas empilhadas num ponto, com a origem de cada uma; `pontos_em.py bNN lon,lat,ano…` diz quem governa cada ponto.
 
