@@ -189,7 +189,7 @@ class MainActivity : ComponentActivity() {
             override fun leaders() = model.leaders()
             // a ruler: the same card as the events, with the person's article (kind "lead")
             override fun onLeader(p: LeaderPerson, card: LeaderCard) {
-                if (model.mode == Mode.HISTORY) model.eventCard = HistEvent(p.name, model.year, card.lon, card.lat, true, "lead", p.wiki, "${p.title} · ${card.place}")
+                if (model.mode == Mode.HISTORY) model.openLeader(p, card.place, card.lon, card.lat)
             }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
                 if (model.historyPending) return
@@ -321,7 +321,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         }
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) Box(Modifier.fillMaxSize().then(if (modal) Modifier.clearAndSetSemantics {} else Modifier)) {
             if (model.mode == Mode.HISTORY && model.sideOpen && model.sideTab == 0) SearchScreen(model, host)
-            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e) { model.eventCard = null } }
+            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e, model.openPerson.takeIf { e.kind == "lead" }) { model.eventCard = null } }
             if (model.optionsOpen) OptionsScreen(model) {
                 model.optionsOpen = false
                 // the print of the report must show the screen behind the options, not the options
@@ -336,10 +336,10 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
 }
 
 // ---------------------------------------------------------------- History: event card
-private class WikiSummary(val title: String, val extract: String, val image: ImageBitmap?, val url: String)
+internal class WikiSummary(val title: String, val extract: String, val image: ImageBitmap?, val url: String)
 
 /** summary of a Wikipedia article ("pt:Title" or "en:Title"): text and picture, read from the Wikipedia REST API */
-private fun wikiSummary(wiki: String): WikiSummary? {
+internal fun wikiSummary(wiki: String): WikiSummary? {
     val lang = wiki.substringBefore(':', "en")
     val title = wiki.substringAfter(':')
     val enc = java.net.URLEncoder.encode(title.replace(' ', '_'), "UTF-8").replace("+", "%20").replace("%2F", "/")
@@ -364,7 +364,7 @@ private fun wikiSummary(wiki: String): WikiSummary? {
 
 /** card of a tapped event: kind, name, place and year, and the summary of its Wikipedia article */
 @Composable
-private fun EventCard(e: HistEvent, onClose: () -> Unit) {
+private fun EventCard(e: HistEvent, who: LeaderPerson?, onClose: () -> Unit) {
     val ctx = LocalContext.current
     var sum by remember(e) { mutableStateOf<WikiSummary?>(null) }
     var failed by remember(e) { mutableStateOf(false) }
@@ -386,7 +386,9 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
     Modal(Alignment.BottomCenter, onClose, Modifier.navigationBarsPadding().padding(Space.m).heightIn(max = 560.dp)) {
         val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
         Column(Modifier.fillMaxWidth().padding(18.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
+        // a ruler has a head of their own: portrait beside the name, not a wide picture that blows the face up
+        if (who != null) LeaderHead(who, e.place.orEmpty(), sum?.image, onClose) else {
+            Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(10.dp).clip(CircleShape).background(Color(kindColor)))
                 Spacer(Modifier.width(Space.s))
                 Text(kindName, color = TextC, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
@@ -396,13 +398,13 @@ private fun EventCard(e: HistEvent, onClose: () -> Unit) {
             Text(e.name, color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(4.dp))
             Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
+        }
         // the title and the close button stay in view; the photo and the summary scroll under them
         Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
-            sum?.image?.let { img ->
+            sum?.image?.takeIf { who == null }?.let { img ->
                 Spacer(Modifier.height(14.dp))
                 Image(img, contentDescription = null, contentScale = androidx.compose.ui.layout.ContentScale.Crop,
-                    alignment = if (e.kind == "lead") Alignment.TopCenter else Alignment.Center,
-                    modifier = Modifier.fillMaxWidth().height(if (e.kind == "lead") 230.dp else 170.dp).clip(RoundedCornerShape(14.dp)))
+                    modifier = Modifier.fillMaxWidth().height(170.dp).clip(RoundedCornerShape(14.dp)))
             }
             Spacer(Modifier.height(12.dp))
             // the app is in Portuguese: an article that only exists in English gives the picture, not its text

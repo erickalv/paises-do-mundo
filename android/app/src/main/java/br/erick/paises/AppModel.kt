@@ -420,6 +420,15 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         return leaderCache
     }
+    /** head of state (when someone else) and effective ruler of a territory in the chosen year, for the card of the place */
+    fun rulers(unit: String): List<LeaderPerson> = listOfNotNull(person(unit, "h"), person(unit, "l"))
+    /** the ruler whose card is open (portrait, title and years go with the event card of kind "lead") */
+    var openPerson: LeaderPerson? = null
+        private set
+    fun openLeader(p: LeaderPerson, place: String, lon: Double, lat: Double) {
+        openPerson = p
+        eventCard = HistEvent(p.name, year, lon, lat, true, "lead", p.wiki, place)
+    }
     /** who held the post on 31 Dec of the chosen year, with the years of the term where the data shows them */
     private fun person(unit: String, key: String): LeaderPerson? {
         val spans = data.leaderSpans(unit, key)
