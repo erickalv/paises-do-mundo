@@ -49,6 +49,8 @@ def do_atual():
     g=[({'type':'Polygon','coordinates':[[*map(tuple,x),tuple(x[0])]]},u+1) for u,t in le_fil3(f'{ASSETS}/hist/f1900.bin')
        for x in t[(t[:,:,0].max(1)>OX)&(t[:,:,0].min(1)<OX+LX*PASSO)&(t[:,:,1].max(1)>OY-LY*PASSO)].tolist()]
     return rasterize(g,(LY,LX),transform=T,fill=0,dtype='uint16')
+# lugar conferido à mão: pelo mapa de 1900 o Egito inteiro cai no nome do Sinai e o ponto ia para o deserto do oeste
+FIXO={'Sinai (ocupação israelense)':(3440,2940,0.00055)}
 def mudou(k):
     """nomes do mapa atual cujo lugar uma forma nova cobriu, mas que ainda têm bastante chão à vista (1° de folga): lugar novo"""
     (y0,y1),q=SEG[k],Q[k]; out=[]
@@ -63,6 +65,7 @@ def mudou(k):
             if not(0<=l<LY and 0<=c<LX and q[l,c]): continue
             r=cx[i]; d,p,x=folga(m[r]==i+1,r[0].start)
             if d.max()<1: continue
+            if u[0] in FIXO: out.append((u[0],a,b,*FIXO[u[0]])); continue
             z=np.unravel_index(d.argmax(),d.shape); out.append((u[0],a,b,round((OX+(z[1]+x+r[1].start+.5)*PASSO)*100),round((OY-(z[0]+p+r[0].start+.5)*PASSO)*100),float(f'{km[i+1]:.3g}')))
     return out
 def junta(anos):
