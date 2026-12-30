@@ -37,3 +37,21 @@ Lendo um a um os nomes em vigor em 1050, 1075, 1100, 1120 e 1125 apareceram terr
 Onde a data exata não é segura (comunas italianas, Badaun, Phayao), ficou o primeiro ano com notícia na Wikipedia, e antes dele um nome neutro.
 
 **Conferência:** cada correção foi comparada com o mapa que estava no ar, de 9 em 9 anos de 1126 a 1837. Quatro lugares tinham piorado e voltaram ao que eram: o Ulster de Eduardo Bruce (1315–1317), Piacenza e a região de Parma sob o papa (1322–1335), Mirandola (até 1549) e Banias dos nizaris (1126–1128). Uma linha de `nasce.txt` pode agora excluir anos (`1512;1322-1335`).
+
+## Leitura do ano 1000 (30/12)
+
+Os 626 nomes em vigor em 1000, os que surgem até 1048 e todos os pedaços soltos de 1000, 1015, 1025 e 1048 foram lidos um a um. As correções valem também para os anos já publicados quando a data passa de 1049.
+
+- **Borgonha:** Vaud, Neuchâtel, Lausanne (até o bispo receber o condado, em 1011), Viennois (até c. 1030), Berna e Friburgo são do rei Rodolfo III até 1032. Depois, Berna e Friburgo ficam sem dono único até os duques de Zähringen, reitores da Borgonha de 1127 a 1190; antes apareciam como do bispo de Sion e de Saboia.
+- **Itália:** Cuneo e Mondovì da marca de Turim até 1090 (eram de Saboia); Trento da marca de Verona até 1003, Bolzano e Brixen da Baviera até 1026; Friul da marca de Verona até 1076 (o patriarca só em 1077).
+- **Império:** Lusácia (Luckau e Cottbus) como marca própria de 965 a 1302, em vez da Marca do Norte e de Brandemburgo; Alta Lusácia de Meissen de 1031 a 1074; Bamberg só desde 1007; Lovaina desde 1003; Habsburgo desde c. 1030; restos de Nordhausen, Eisleben, Görlitz, Friedberg, Coburgo e Givet para o vizinho certo.
+- **Ilhas Britânicas:** Cúmbria e Galloway de Strathclyde até 1017; Kelso e Roxburgh escocesas desde 1018, menos de 1174 a 1189 e nas guerras de 1296 a 1313 e desde 1333.
+- **Península Ibérica:** Dénia do califado até 1009 e Baleares até 1014; Teruel, Tárrega e Monzón muçulmanas (Monzón até 1088); Ampúrias do condado de Barcelona, e não de Leão.
+- **Magrebe:** Tânger com Ceuta (hamúdidas até 1060); Trípoli zirida até 1000.
+- **Arábia:** Hasa, Qatif e Awal dos carmatas até 1075 e dos uiúnidas de 1076 a 1252 (eram "tribos árabes").
+- **Ásia:** cidades pyus onde aparecia Toungoo (até 1043); Champa e o Império Khmer no sul do Vietnã de hoje entre 1000 e 1008 (apareciam como Đại Việt); Kashgar caracânida, não de Khotan; Pamir oriental sem Estado até 1218.
+- **Finlândia:** o litoral e o norte de Häme estavam com a Suécia até 1049 (mesmo caso da issue 78).
+- **Nomes antigos (`funda.txt`):** Omã dos imames e tribos antes dos nabânidas; chefias hoysalas até 1025; chefias do Limpopo antes de Mapungubwe; Turíngia dos condes locais até 1039. Sedan só desde 1424; antes, terra da abadia de Mouzon, sob Reims.
+- **Descrições:** a frase da ficha que só fala de fatos de mais de 250 anos depois não aparece (287 territórios; por exemplo, o fim de um reino em 1804 na ficha do ano 1000), e outras 30 com um governante ou um fato sem data só valem nos anos dele (`faixas.py` e `faixas.txt`).
+
+**Conferência:** comparação com o mapa no ar em 23 anos, de 1050 a 1800: só mudaram os lugares acima.
