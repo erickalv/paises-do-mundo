@@ -47,6 +47,7 @@ import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.text.TextStyle
@@ -58,7 +59,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-private fun opaque(c: Int) = Color(c or 0xFF000000.toInt())
+internal fun opaque(c: Int) = Color(c or 0xFF000000.toInt())
 
 /** a list drawn as one card: only its first and last rows have round corners */
 private fun cardShape(i: Int, n: Int) = RoundedCornerShape(
@@ -208,7 +209,7 @@ fun ColorsSheet(model: AppModel) {
         }
         return
     }
-    val groups = remember { categoryGroups(model.data) }
+    val groups = model.categories
     var group by rememberSaveable { mutableStateOf(groups.first().first) }
     val cats = groups.firstOrNull { it.first == group }?.second ?: groups.first().second
     val maxH = (LocalConfiguration.current.screenHeightDp * 0.46f).dp
@@ -261,7 +262,8 @@ fun ColorsSheet(model: AppModel) {
 /** the chosen categories over the globe: colour, name, how many territories this year, and a button to take each one off */
 @Composable
 fun FilterKey(model: AppModel, top: Dp) {
-    Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 260.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    val ctx = androidx.compose.ui.platform.LocalContext.current
+    Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 300.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         for (f in model.filters) {
             Row(Modifier.height(Sizes.touch).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(12.dp).clip(CircleShape).background(opaque(model.colorOf(f))))
@@ -269,6 +271,9 @@ fun FilterKey(model: AppModel, top: Dp) {
                 Text(f.label, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
                 Spacer(Modifier.width(6.dp))
                 Text("${model.filterCount(f)}", color = Muted, fontSize = Type.caption, maxLines = 1)
+                if (hasArticle(f)) Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable(role = Role.Button) { openArticle(ctx, f) }.semantics { contentDescription = "Abrir ${f.label} na Wikipédia" }, contentAlignment = Alignment.Center) {
+                    Text("W", color = Gold, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.clearAndSetSemantics {})
+                }
                 Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable { model.toggleFilter(f) }.semantics { contentDescription = "Tirar ${f.label}" }, contentAlignment = Alignment.Center) {
                     Ico(12.dp, Muted) { close(it) }
                 }

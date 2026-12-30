@@ -104,6 +104,7 @@ fun PlaceCard(model: AppModel) {
         val scroll = remember(point) { ScrollState(0) }
         Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
             if (facts.isNotEmpty()) Facts(facts)
+            if (pk.known) ClassChips(model, pk.name, owner, year)
             if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
             if (more) {
                 if (people.isNotEmpty()) {
