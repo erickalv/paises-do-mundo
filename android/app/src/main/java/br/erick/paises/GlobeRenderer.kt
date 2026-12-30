@@ -487,7 +487,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private fun fills2(v: View3D, st: Style, map: Map2, m: Mesh2, near: Float) {
         glActiveTexture(GL_TEXTURE0)
         // o ano anterior, ainda na tela enquanto o novo é feito, fica com as cores dele
-        if (m.key == map.stretch(st.year2!!) || m.style == null) colors2(m, st, map.shapes[0].pool.size)
+        if (m.key == map.meshKey(st.year2!!) || m.style == null) colors2(m, st, map.shapes[0].pool.size)
         glUseProgram(progFill2); common(progFill2, v)
         glBindTexture(GL_TEXTURE_2D, m.colors)
         glUniform1i(loc(progFill2, "uFills"), 0)
