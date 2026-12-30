@@ -168,6 +168,7 @@ internal fun kindBase(v: String): String {
     val x = v.substringBefore(" (").trim()   // "Colônia (entreposto português)" and "Colônia" are one category
     return KINDS.firstOrNull { it.re.containsMatchIn(x) }?.label ?: x
 }
+internal fun sysBase(v: String) = GENERIC_SYS[v] ?: v
 private val GENERIC_SYS: Map<String, String> = buildMap {
     fun m(v: String, vararg ks: String) = ks.forEach { put(it, v) }
     m("Monarquia constitucional", "Monarquia dual", "Monarquia")
@@ -240,14 +241,13 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(big, "Ocupados, em guerra ou disputados") { d, n, y -> WAR_RE.containsMatchIn(t(d, n, y)) },
     )
     fun isForm(b: String) = b == HRE || KINDS.firstOrNull { it.label == b }?.form ?: FORM_RE.containsMatchIn(b)
-    fun sys(v: String) = GENERIC_SYS[v] ?: v
-    val ts = data.valuesOf("t").map { kindBase(it) }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
+    val ts = data.valuesOf("t").map { kindBase(it) }.toSortedSet(); val gs = data.valuesOf("g").map { sysBase(it) }.toSortedSet()
     // a member of the Holy Roman Empire is only there, not also among the duchies, counties...
     fun byT(grp: String, v: String) = Category(grp, v, unitTest = { u, y ->
         val k = data.kindOf(u.name, y)
         if (inHolyRomanEmpire(k, u.owner, y)) v == HRE else k != null && kindBase(k) == v
     }) { _, _, _ -> false }
-    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sys(it) } == v }
+    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sysBase(it) } == v }
     val ctl = "Territórios controlados por"
     val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u, _ -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)

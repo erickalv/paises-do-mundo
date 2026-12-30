@@ -452,10 +452,7 @@ fun PlaceCard(model: AppModel) {
         }
         // who ruled here stays in sight; the rows above it scroll
         Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()).padding(end = 6.dp)) {
-            for ((k, v) in rows) Row(Modifier.fillMaxWidth().padding(vertical = 3.dp)) {
-                Text(k, color = Muted, fontSize = Type.label, modifier = Modifier.weight(.44f))
-                Text(v, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.56f), textAlign = TextAlign.End)
-            }
+            for ((k, v) in rows) TermRow(k, v, pk.name)
             if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(vertical = 3.dp).semantics { liveRegion = LiveRegionMode.Polite })
         }
         if (more) {
