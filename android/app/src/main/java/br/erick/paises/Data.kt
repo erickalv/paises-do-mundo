@@ -593,7 +593,9 @@ class GeoData(ctx: Context) {
                 else if (row == null) add(yy, "", "blank", null) else uRows[row].let { add(yy, it.name, it.flag, it.owner) }
             }
         }
-        if (piece >= 0) for (y in maxOf(modernFrom, histFrom)..histTo) {
+        // um toque numa forma nova na beira do mar não tem peça embaixo: os anos de hoje valem do mesmo jeito
+        val modern = maxOf(modernFrom, histFrom)..histTo
+        if (piece >= 0 || map2?.let { n -> modern.any { n.unitNear(lon, lat, it, Map2.EDGE) != null } } == true) for (y in modern) {
             val info = yearInfo(y)
             val n = map2?.let { it.unitAt(lon, lat, y) ?: it.unitNear(lon, lat, y, Map2.EDGE) }
             val u = n ?: info.units.getOrNull(info.unitOfPiece.getOrElse(piece) { -1 })
