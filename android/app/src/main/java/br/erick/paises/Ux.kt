@@ -165,8 +165,8 @@ private fun letters(s: Float) = pathOf(s) { m(5f, 18f, it); l(12f, 5f, it); l(19
 @Composable
 fun NavBar(model: AppModel) {
     Row(Modifier.fillMaxWidth().background(Sheet).swallow().navigationBarsPadding().height(60.dp)) {
-        NavItem("Jogar", model.mode == Mode.START && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
-        NavItem("História", model.mode == Mode.HISTORY && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
+        NavItem("Jogar", model.mode == Mode.START && !model.historyPending && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
+        NavItem("História", (model.mode == Mode.HISTORY || model.historyPending) && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
         NavItem("Opções", model.optionsOpen, Modifier.weight(1f), ::sliders) { model.playing = false; model.optionsPage = null; model.optionsOpen = true }
     }
 }

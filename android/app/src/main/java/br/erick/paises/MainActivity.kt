@@ -8,6 +8,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.paneTitle
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -99,6 +100,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.compose.material3.Text
+import androidx.compose.material3.LinearProgressIndicator
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
@@ -124,8 +126,10 @@ class MainActivity : ComponentActivity() {
             VOYAGES = loadVoyages(this)
             val loaded = try { load() } catch (t: Throwable) { main.post { throw t }; return@Thread }
             main.post { if (!isDestroyed) start(loaded.first, loaded.second, loaded.third) }
-            // what the first tap in the History tab needs (leaders, search list): read now, still in the background
-            try { loaded.first.leaderOf("", 0); loaded.first.territories } catch (_: Exception) {}
+            // what the History tab needs (new map, leaders, religion, search list): read now, still in the background. The tab only
+            // opens when this is done, so the screen never waits for it
+            loaded.first.warmHistory()
+            main.post { if (ready) model.historyLoaded() }
         }.start()
     }
 
@@ -186,6 +190,7 @@ class MainActivity : ComponentActivity() {
                 if (model.mode == Mode.HISTORY) model.eventCard = HistEvent(p.name, model.year, card.lon, card.lat, true, "lead", p.wiki, "${p.title} · ${card.place}")
             }
             override fun onTap(lon: Double, lat: Double, sx: Float, sy: Float) {
+                if (model.historyPending) return
                 if (model.mode == Mode.HISTORY) { model.sideOpen = false; model.layersOpen = false; model.historyTap(sx, sy, host); host.redraw(); return }
                 val id = model.tapTarget(lon, lat, sx, sy, host)
                 if (id == null) { model.clearOutline(); return }
@@ -249,13 +254,14 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
 
     LaunchedEffect(model.filters) { model.styleVersion++ }
     // last state kept on disk: a freeze is only found when the app opens again
-    LaunchedEffect(model.mode, model.year, model.info) { delay(1500); try { reporter.saveState(reportContext(model, host, ctx)) } catch (_: Exception) {} }
-    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || reporter.draft != null || reporter.problem != null) {
+    LaunchedEffect(model.mode, model.year, model.info, model.historyPending) { delay(1500); try { reporter.saveState(reportContext(model, host, ctx)) } catch (_: Exception) {} }
+    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || reporter.draft != null || reporter.problem != null || model.historyPending) {
         when {
             reporter.draft != null -> reporter.draft = null
             reporter.problem != null -> reporter.problem = null
             model.dialog != null -> model.dialog = null
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
+            model.historyPending -> model.cancelHistory()
             model.todayOpen -> model.todayOpen = false
             model.routesOpen -> model.routesOpen = false
             model.sideOpen -> model.sideOpen = false
@@ -287,6 +293,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             Column(Modifier.align(Alignment.BottomCenter)) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
+                        model.historyPending -> HistoryLoading()
                         model.mode == Mode.START -> StartSheet(model)
                         model.todayOpen -> TodayPanel(model, host)
                         model.routesOpen -> RoutesPanel(model, host)
@@ -490,6 +497,19 @@ internal fun flagImage(ref: String, big: Boolean = false): ImageBitmap? {
             // flags-big has today's flags only (tools/gen-flags-big.py)
             (if (big) read("flags-big") else null) ?: read("flags")
         }
+    }
+}
+
+/** in place of the History panel while its data is still being read */
+@Composable
+private fun HistoryLoading() {
+    // the pane title makes the screen reader say when the panel comes up
+    Column(Modifier.sheet().padding(Space.l).semantics(mergeDescendants = true) { paneTitle = "Carregando a História"; liveRegion = LiveRegionMode.Polite }) {
+        Text("Carregando a História…", color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(Space.xs))
+        Text("O mapa aparece assim que ficar pronto.", color = Muted, fontSize = Type.note)
+        Spacer(Modifier.height(Space.m))
+        LinearProgressIndicator(Modifier.fillMaxWidth().clearAndSetSemantics {}, color = Gold, trackColor = Surface2)
     }
 }
 

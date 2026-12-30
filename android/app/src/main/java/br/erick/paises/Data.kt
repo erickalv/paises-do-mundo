@@ -321,7 +321,8 @@ class GeoData(ctx: Context) {
                 stamp[row] = k
                 val u = uRows[row]
                 // o que as formas novas cobrem não aparece mais no mapa
-                for ((i, a) in starts.withIndex()) if (map2?.visible(u.name, u.lon, u.lat, a) != false) add(u.name, u.flag, a..(starts.getOrNull(i + 1)?.minus(1) ?: r.last))
+                val seen = map2?.visibleAt(u.name, u.lon, u.lat)
+                for ((i, a) in starts.withIndex()) if (seen?.invoke(a) != false) add(u.name, u.flag, a..(starts.getOrNull(i + 1)?.minus(1) ?: r.last))
             }
         }
         for (h in hist) h.name?.let { add(it, h.flag, maxOf(h.y0, modernFrom)..minOf(h.y1, histTo)) }
@@ -337,6 +338,13 @@ class GeoData(ctx: Context) {
             Territory(n, flags[n] ?: "blank", m)
         }.sortedBy { it.norm }
     }
+    /** reads everything the History tab needs on first use; call it off the main thread */
+    fun warmHistory() {
+        // each step by itself: one that fails does not leave the others to be read later by the screen
+        for (step in listOf<() -> Unit>({ map2 }, { leaderOf("", 0) }, { religionValues() }, { territories }, { unitsOn(histTo) }))
+            try { step() } catch (e: Exception) { android.util.Log.e("Paises", "dados da História", e) }
+    }
+
     private val lookup = HashMap<String, String>()
     private val lookupStripped = HashMap<String, String>()
 
@@ -575,10 +583,11 @@ class GeoData(ctx: Context) {
             if (y > end) continue
             val su = unitAt.getOrPut(e.snap) { fill(e.snap).unitAt(lon, lat) }
             val row = g.getOrNull(su)
+            val seen = row?.let { uRows[it] }?.let { map2?.visibleAt(it.name, it.lon, it.lat) }
             // no formato novo as formas mudam também dentro do trecho de um mapa atual
             for (yy in listOf(y) + map2?.cuts.orEmpty().filter { it > y && it <= end }) {
                 val n = map2
-                val covered = n != null && (su < 0 || row == null || uRows[row].let { !n.visible(it.name, it.lon, it.lat, yy) })
+                val covered = n != null && (su < 0 || seen?.invoke(yy) != true)
                 val u = n?.unitAt(lon, lat, yy) ?: if (covered) n?.unitNear(lon, lat, yy, if (su < 0) Map2.SEA else Map2.STRIP) else null
                 if (u != null) add(yy, u.name, u.flag, u.owner, n2 = true)
                 else if (row == null) add(yy, "", "blank", null) else uRows[row].let { add(yy, it.name, it.flag, it.owner) }

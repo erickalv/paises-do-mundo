@@ -460,8 +460,20 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** the years are running on their own */
     var playing by mutableStateOf(false)
 
-    fun showJogar() { todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
-    fun showHistory() { optionsOpen = false; if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
+    fun showJogar() { historyPending = false; todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
+    fun showHistory() { optionsOpen = false; if (!historyReady) historyPending = true else openHistory() }
+    private fun openHistory() { if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
+    /** the data of the History tab is read in the background when the app opens; until then the tab only shows that it is loading */
+    private var historyReady = false
+    /** the user is waiting for the History tab */
+    var historyPending by mutableStateOf(false)
+        private set
+    fun historyLoaded() {
+        historyReady = true
+        // does not close Opções if it was opened meanwhile
+        if (historyPending) { historyPending = false; openHistory() }
+    }
+    fun cancelHistory() { historyPending = false }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
     fun closeCard() { picks.clear(); picksVersion++; styleVersion++ }

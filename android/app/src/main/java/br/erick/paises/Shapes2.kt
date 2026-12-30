@@ -4,7 +4,10 @@ import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.FileNotFoundException
+import java.io.InputStream
+import kotlin.math.ceil
 import kotlin.math.cos
+import kotlin.math.floor
 import kotlin.math.hypot
 import kotlin.math.roundToInt
 
@@ -160,9 +163,7 @@ class Shape2(
     val pool: Pieces2,
     /** as peças de [pool] que formam o território */
     val pieces: IntArray,
-) {
-    fun contains(lon: Double, lat: Double): Boolean = pieces.any { pool.contains(it, lon * 100, lat * 100) }
-}
+)
 
 /** Valores de uma entidade por trecho de anos: [ano inicial, ano final, valor]. */
 typealias Spans = List<Triple<Int, Int, String>>
@@ -172,6 +173,9 @@ fun Spans.at(y: Int): String? = firstOrNull { y >= it.first && y <= it.second }?
 /** Ficha de uma entidade do formato novo (tools/formato2/rotulos.py): onde escrever o nome em cada ano, nomes e atributos conferidos. */
 class Card2(val key: String, val index: Int, private val places: List<Place>, val names: Spans, val flags: Spans, val owners: Spans, val texts: Map<String, Spans>) {
     class Place(val y0: Int, val y1: Int, val lon: Double, val lat: Double, val sr: Double)
+
+    /** se [unit] tem o que dar no ano (sem criar a unidade) */
+    fun shows(y: Int) = places.any { y >= it.y0 && y <= it.y1 } && names.any { y >= it.first && y <= it.second }
 
     fun unit(y: Int): YearUnit? {
         val p = places.firstOrNull { y >= it.y0 && y <= it.y1 } ?: return null
@@ -193,6 +197,59 @@ class Card2(val key: String, val index: Int, private val places: List<Place>, va
     }
 }
 
+/** [from] k a [from] k+1 = o que [put] deu para a chave k, na ordem em que deu (é chamado duas vezes: uma conta, outra guarda). */
+private class Lists(keys: Int, fill: ((key: Int, value: Int) -> Unit) -> Unit) {
+    val from = IntArray(keys + 1)
+    val values: IntArray
+    init {
+        fill { k, _ -> from[k + 1]++ }
+        for (k in 0 until keys) from[k + 1] += from[k]
+        values = IntArray(from[keys])
+        val at = from.copyOf()
+        fill { k, v -> values[at[k]++] = v }
+    }
+}
+
+/**
+ * Quem está sob um ponto, sem olhar todas as formas: só as peças da célula da grade em que ele cai e, de cada peça que o contém, as
+ * formas que a usam. Sem isso, montar a lista de territórios levava segundos no celular e a tela travava.
+ */
+private class PieceIndex(private val shapes: List<Shape2>) {
+    private val pool: Pieces2? = shapes.firstOrNull()?.pool
+    private val col0: Int = pool?.col?.minOrNull()?.toInt() ?: 0
+    private val row0: Int = pool?.row?.minOrNull()?.toInt() ?: 0
+    private val cols: Int = pool?.let { (it.col.maxOrNull() ?: 0) - col0 + 1 } ?: 0
+    private val rows: Int = pool?.let { (it.row.maxOrNull() ?: 0) - row0 + 1 } ?: 0
+    private val inCell = Lists(cols * rows) { put -> pool?.let { p -> for (i in 0 until p.size) put((p.row[i] - row0) * cols + (p.col[i] - col0), i) } }
+    private val usedBy = Lists(pool?.size ?: 0) { put -> for (s in shapes.indices) for (p in shapes[s].pieces) put(p, s) }
+
+    /** as formas que contêm o ponto (graus), na ordem de [shapes] */
+    fun shapesUnder(lon: Double, lat: Double): List<Shape2> {
+        val p = pool ?: return emptyList()
+        val x = lon * 100; val y = lat * 100
+        var found = IntArray(64)
+        var n = 0
+        // um ponto em cima de uma linha da grade está nas células dos dois lados
+        val cx = (x - p.shift) / p.cell; val cy = (y - p.shift) / p.cell
+        for (r in ceil(cy).toInt() - 1..floor(cy).toInt()) for (c in ceil(cx).toInt() - 1..floor(cx).toInt()) {
+            if (c - col0 !in 0 until cols || r - row0 !in 0 until rows) continue
+            val k = (r - row0) * cols + (c - col0)
+            for (i in inCell.from[k] until inCell.from[k + 1]) {
+                val piece = inCell.values[i]
+                if (!p.contains(piece, x, y)) continue
+                for (u in usedBy.from[piece] until usedBy.from[piece + 1]) {
+                    if (n == found.size) found = found.copyOf(n * 2)
+                    found[n++] = usedBy.values[u]
+                }
+            }
+        }
+        found.sort(0, n)
+        val out = ArrayList<Shape2>()
+        for (i in 0 until n) if (i == 0 || found[i] != found[i - 1]) out += shapes[found[i]]
+        return out
+    }
+}
+
 /** O mapa no formato novo: vale nos anos [years] e onde alguma forma cobre o chão; no resto vale o mapa atual. */
 class Map2(
     val shapes: List<Shape2>, val lines: Lines2, val cards: Map<String, Card2>, val years: IntRange,
@@ -210,15 +267,27 @@ class Map2(
         val p = moved[u.name]?.firstOrNull { y >= it.y0 && y <= it.y1 } ?: return null
         return YearUnit(u.key, u.name, u.flag, p.lon, p.lat, u.members, u.historical, p.sr, u.dot, u.code, u.owner)
     }
-    fun visible(name: String, lon: Double, lat: Double, y: Int) = unitAt(lon, lat, y) == null || moved[name]?.any { y >= it.y0 && y <= it.y1 } == true
+    /**
+     * O mesmo para um nome e um lugar, em muitos anos seguidos (a lista de territórios pergunta isso milhões de vezes): o que está
+     * sob o ponto e onde o nome se mudou são achados uma vez só.
+     */
+    fun visibleAt(name: String, lon: Double, lat: Double): (Int) -> Boolean {
+        val here = under.get(lon to lat)
+        val away = moved[name]
+        return { y ->
+            y !in years || here.none { y >= it.y0 && y <= it.y1 && cards[it.key]?.shows(y) == true } ||
+                away?.any { y >= it.y0 && y <= it.y1 } == true
+        }
+    }
 
     /** anos em que alguma coisa muda nestas formas, com o primeiro ano depois do fim */
     val cuts: List<Int> = (shapes.flatMap { listOf(it.y0, it.y1 + 1) } + cards.values.flatMap { c -> c.names.flatMap { listOf(it.first, it.second + 1) } } + years.first + (years.last + 1))
         .filter { it in years.first..years.last + 1 }.distinct().sorted()
 
     // as formas sob um ponto são as mesmas para todos os anos: andar pela régua não procura de novo nos triângulos
+    private val index = PieceIndex(shapes)
     private val under = object : android.util.LruCache<Pair<Double, Double>, List<Shape2>>(4096) {
-        override fun create(key: Pair<Double, Double>): List<Shape2> = shapes.filter { it.contains(key.first, key.second) }
+        override fun create(key: Pair<Double, Double>): List<Shape2> = index.shapesUnder(key.first, key.second)
     }
 
     /** quem está por cima neste ponto; null = ali vale o mapa atual */
@@ -278,7 +347,7 @@ object Shapes2 {
         } catch (e: FileNotFoundException) {
             return null
         }
-        val (shapes, lines) = read(stream.use { it.readBytes() })
+        val (shapes, lines) = stream.use { read(it) }
         val o = JSONObject(context.assets.open(CARDS).bufferedReader().use { it.readText() })
         val u = o.getJSONObject("u")
         val cards = LinkedHashMap<String, Card2>()
@@ -301,21 +370,32 @@ object Shapes2 {
             listOf("r", "t", "l", "c", "lp").associateWith { spans(o.optJSONArray(it)) })
     }
 
-    /** Os campos vêm em blocos: todos os bytes baixos de um campo, depois todos os altos (assim o APK comprime bem). */
-    private class Planes(val b: ByteArray) {
-        var at = 0
-        fun bytes(n: Int): ByteArray = b.copyOfRange(at, at + n).also { at += n }
+    /**
+     * Os campos vêm em blocos: todos os bytes baixos de um campo, depois todos os altos (assim o APK comprime bem). Lidos um a um
+     * direto do asset: o arquivo inteiro (dezenas de MB) nunca fica na memória ao lado do que sai dele.
+     */
+    private class Planes(private val s: InputStream) {
+        fun bytes(n: Int): ByteArray {
+            val a = ByteArray(n)
+            var at = 0
+            while (at < n) {
+                val got = s.read(a, at, n - at)
+                require(got > 0) { "$SHAPES: arquivo cortado" }
+                at += got
+            }
+            return a
+        }
+        fun atEnd() = s.read() < 0
         fun shorts(n: Int): ShortArray {
-            val o = at
-            at += 2 * n
-            return ShortArray(n) { ((b[o + it].toInt() and 0xFF) or (b[o + n + it].toInt() shl 8)).toShort() }
+            val lo = bytes(n); val hi = bytes(n)
+            return ShortArray(n) { ((lo[it].toInt() and 0xFF) or (hi[it].toInt() shl 8)).toShort() }
         }
         fun u16(n: Int): IntArray = shorts(n).let { s -> IntArray(n) { s[it].toInt() and 0xFFFF } }
         fun u32(n: Int): IntArray { val lo = u16(n); val hi = u16(n); return IntArray(n) { lo[it] or (hi[it] shl 16) } }
-        fun word(): Int = java.nio.ByteBuffer.wrap(b, at, 4).order(java.nio.ByteOrder.LITTLE_ENDIAN).int.also { at += 4 }
+        fun word(): Int = java.nio.ByteBuffer.wrap(bytes(4)).order(java.nio.ByteOrder.LITTLE_ENDIAN).int
         /** diferenças de um vértice para o seguinte, em um byte que dá a volta */
         fun steps(n: Int): ByteArray { val a = bytes(n); for (i in 1 until n) a[i] = (a[i] + a[i - 1]).toByte(); return a }
-        fun text(): String { val n = (b[at].toInt() and 0xFF) or ((b[at + 1].toInt() and 0xFF) shl 8); return String(b, at + 2, n, Charsets.UTF_8).also { at += 2 + n } }
+        fun text(): String { val h = bytes(2); return String(bytes((h[0].toInt() and 0xFF) or ((h[1].toInt() and 0xFF) shl 8)), Charsets.UTF_8) }
     }
 
     private fun starts(counts: IntArray, each: Int): IntArray {
@@ -324,9 +404,9 @@ object Shapes2 {
         return out
     }
 
-    private fun read(b: ByteArray): Pair<List<Shape2>, Lines2> {
-        require(b.size > 48 && String(b, 0, 4, Charsets.ISO_8859_1) == MAGIC) { "$SHAPES: cabeçalho inválido" }
-        val r = Planes(b).apply { at = 4 }
+    private fun read(s: InputStream): Pair<List<Shape2>, Lines2> {
+        val r = Planes(s)
+        require(String(r.bytes(4), Charsets.ISO_8859_1) == MAGIC) { "$SHAPES: cabeçalho inválido" }
         val cell = r.word(); val shift = r.word()
         val nPieces = r.word(); val nVerts = r.word(); val nIdx = r.word(); val nKeys = r.word(); val nShapes = r.word(); val nRefs = r.word()
         val nLines = r.word(); val nPoints = r.word(); val nSpans = r.word()
@@ -345,7 +425,7 @@ object Shapes2 {
         val pFrom = starts(r.u16(nLines), 1); val sFrom = starts(IntArray(nLines).also { a -> r.bytes(nLines).forEachIndexed { i, n -> a[i] = n.toInt() and 0xFF } }, 1)
         val lines = Lines2(cell, shift, lCol, lRow, BooleanArray(nLines) { lKind[it].toInt() == LOOSE }, pFrom, sFrom,
             r.steps(nPoints), r.steps(nPoints), r.bytes((nPoints + 7) / 8), r.shorts(nSpans), r.shorts(nSpans))
-        require(r.at == b.size && pFrom.last() == nPoints && sFrom.last() == nSpans && from.last() == nRefs && vFrom.last() == nVerts && tFrom.last() == nIdx) { "$SHAPES: tamanho inesperado" }
+        require(r.atEnd() && pFrom.last() == nPoints && sFrom.last() == nSpans && from.last() == nRefs && vFrom.last() == nVerts && tFrom.last() == nIdx) { "$SHAPES: tamanho inesperado" }
         val shapes = List(nShapes) { i ->
             val color = FloatArray(4) { c -> if (c < 3) (rgb[c][i].toInt() and 0xFF) / 255f else 1f }
             Shape2(y0[i].toInt(), y1[i].toInt(), certainty[i].toInt(), color, keys[key[i]], pool, refs.copyOfRange(from[i], from[i + 1]))

@@ -195,7 +195,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glStencilFunc(GL_ALWAYS, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
         glDrawElements(GL_TRIANGLES, landCount, GL_UNSIGNED_INT, 0)
         // where the new format has a shape, neither the fills nor the borders of the current map are drawn
-        val map = data.map2?.takeIf { m -> st.year2 != null && m.shapesAt(st.year2).isNotEmpty() }
+        // só a História pede o mapa novo: nas outras telas o desenho não espera por ele
+        val map = st.year2?.let { y -> data.map2?.takeIf { m -> m.shapesAt(y).isNotEmpty() } }
         val new = map?.let { mesh2(it, st.year2!!) }
         if (map != null && new != null && hasStencil) fills2(v, st, map, new)
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
