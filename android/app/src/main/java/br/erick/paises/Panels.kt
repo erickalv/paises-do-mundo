@@ -92,10 +92,12 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     var q by remember { mutableStateOf("") }
     val all = model.data.territories
     val nq = normSearch(q.trim())
+    // every word typed, in any order: "marrocos espanhol" finds "Marrocos (protetorado espanhol)"
+    val words = nq.split(Regex("\\s+"))
     val list = remember(nq) {
-        if (nq.isEmpty()) all else all.filter { nq in it.norm }.sortedBy { if (it.norm.startsWith(nq)) 0 else 1 }
+        if (nq.isEmpty()) all else all.filter { t -> words.all { it in t.norm } }.sortedBy { if (it.norm.startsWith(nq)) 0 else 1 }
     }
-    val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { nq in it.norm } }
+    val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { r -> words.all { it in r.norm } } }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
         PageHeader("Buscar") { model.sideOpen = false }
         Row(
