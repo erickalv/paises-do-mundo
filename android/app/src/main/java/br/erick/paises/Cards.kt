@@ -49,6 +49,7 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.selected
@@ -239,6 +240,32 @@ private fun Portrait(img: ImageBitmap?, modifier: Modifier) {
     Box(modifier.background(Surface2), contentAlignment = Alignment.Center) {
         if (img == null) Ico(24.dp, Muted) { person(it) }
         else Image(img, null, contentScale = ContentScale.Crop, alignment = Alignment.TopCenter, modifier = Modifier.matchParentSize())
+    }
+}
+
+/** two quiet links under the head of a ruler: who came before and who came after */
+@Composable
+internal fun Neighbours(model: AppModel, p: LeaderPerson) {
+    val before = remember(p) { model.neighbour(p, false)?.first }
+    val after = remember(p) { model.neighbour(p, true)?.first }
+    if (before == null && after == null) return
+    Row(Modifier.fillMaxWidth().padding(top = Space.xs)) {
+        @Composable
+        fun link(name: String?, next: Boolean, modifier: Modifier) {
+            if (name == null) Spacer(modifier)
+            else Row(
+                modifier.heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "ver a ficha") { model.openNeighbour(next) }
+                    .semantics(mergeDescendants = true) { contentDescription = (if (next) "Depois: " else "Antes: ") + name },
+                horizontalArrangement = if (next) Arrangement.End else Arrangement.Start, verticalAlignment = Alignment.CenterVertically,
+            ) {
+                if (!next) Ico(14.dp, Muted) { chevron(it, false) }
+                Text(name, color = Muted, fontSize = Type.caption, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false).padding(horizontal = Space.xs))
+                if (next) Ico(14.dp, Muted) { chevron(it, true) }
+            }
+        }
+        link(before, false, Modifier.weight(1f))
+        Spacer(Modifier.width(Space.s))
+        link(after, true, Modifier.weight(1f))
     }
 }
 

@@ -432,6 +432,34 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         openPerson = p
         eventCard = HistEvent(p.name, year, lon, lat, true, "lead", p.wiki, place)
     }
+    /** who held the same post just before ([after] false) or just after [p], and a year of theirs; only where the data has no
+     *  gap between the two (a gap means the neighbour is not known) */
+    fun neighbour(p: LeaderPerson, after: Boolean): Pair<String, Int>? {
+        val spans = data.leaderSpans(p.unit, p.key)
+        var i = spans.indexOfFirst { p.first == it.first && p.last == it.second }
+        if (i < 0) return null
+        while (true) {
+            val here = spans[i]
+            val next = spans.getOrNull(if (after) i + 1 else i - 1) ?: return null
+            if (if (after) next.first != here.second + 1 else next.second != here.first - 1) return null
+            if (next.third != p.name) {
+                val y = if (after) next.first else next.second
+                return if (next.third.isBlank() || next.third == "-" || y < data.histFrom || y > data.histTo) null else next.third to y
+            }
+            i += if (after) 1 else -1
+        }
+    }
+
+    /** the card of the ruler before or after the open one: the map goes to their year */
+    fun openNeighbour(after: Boolean) {
+        val p = openPerson ?: return
+        val card = eventCard ?: return
+        val (_, y) = neighbour(p, after) ?: return
+        playing = false
+        year = y; jumpTo = y
+        person(p.unit, p.key)?.let { openLeader(it, card.place.orEmpty(), card.lon, card.lat) }
+    }
+
     /** who held the post on 31 Dec of the chosen year, with the years of the term where the data shows them */
     private fun person(unit: String, key: String): LeaderPerson? {
         val spans = data.leaderSpans(unit, key)
@@ -452,7 +480,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         val title = (if (key == "h") data.headTitleOf(unit, year) else data.titleOf(unit, year)) ?: if (key == "h") "Chefe de Estado" else "Líder"
         val (photo, wiki) = data.leaderPhoto(if (key == "h") "hp" else "lp", unit, year)
-        return LeaderPerson(who, title, years, photo, wiki)
+        return LeaderPerson(who, title, years, photo, wiki, unit, key, y0, y1)
     }
     /** History tab: the sheet "Hoje na história" (events of today's day and month, any year) */
     var todayOpen by mutableStateOf(false)
