@@ -224,7 +224,14 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onResume() { super.onResume(); resumed = true; if (ready) { host.onResume(); model.resume(); host.kick() } }
-    override fun onPause() { resumed = false; if (ready) { model.pause(); host.onPause() }; super.onPause() }
+    override fun onPause() {
+        resumed = false
+        if (ready) {
+            if (model.mode == Mode.HISTORY) model.saveView(host.cam.lon0, host.cam.lat0, host.cam.zoom)
+            model.pause(); host.onPause()
+        }
+        super.onPause()
+    }
 }
 
 @Composable
@@ -235,6 +242,12 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
+    val inHistory = model.mode == Mode.HISTORY
+    DisposableEffect(inHistory) {
+        if (inHistory) model.takeSavedView()?.let { host.flyTo(it[0], it[1], it[2]) }
+        // kept when the tab is left (and in onPause, when the app is)
+        onDispose { if (inHistory) model.saveView(host.cam.lon0, host.cam.lat0, host.cam.zoom) }
+    }
     LaunchedEffect(model.histLabels, model.showCities, model.showPlaces, model.showEvents, model.eventDetail, model.hiddenKinds, model.histFlags, ui, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START

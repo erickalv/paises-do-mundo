@@ -500,7 +500,26 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     fun showJogar() { historyPending = false; todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (!historyReady) historyPending = true else openHistory() }
-    private fun openHistory() { if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
+    private fun openHistory() { if (mode != Mode.HISTORY) { reopen(); mode = Mode.HISTORY; styleVersion++ } }
+
+    // ---------- the History tab opens where it was left: same year and same view of the globe ----------
+    private var reopened = false
+    /** longitude, latitude and zoom to turn the globe to, once, after the tab opens */
+    private var savedView: DoubleArray? = null
+    private fun reopen() {
+        if (reopened) return
+        reopened = true
+        if (!prefs.contains("lastYear")) return
+        // set before the tab is shown, so the ruler is born at this year
+        val y = prefs.getInt("lastYear", year).coerceIn(data.histFrom, data.histTo)
+        if (y != year) { year = y; jumpTo = y }
+        savedView = doubleArrayOf(prefs.getFloat("lastLon", -40f).toDouble(), prefs.getFloat("lastLat", 10f).toDouble(), prefs.getFloat("lastZoom", 1f).toDouble())
+    }
+    fun takeSavedView(): DoubleArray? = savedView.also { savedView = null }
+    fun saveView(lon: Double, lat: Double, zoom: Double) {
+        if (!reopened) return
+        prefs.edit().putInt("lastYear", year).putFloat("lastLon", lon.toFloat()).putFloat("lastLat", lat.toFloat()).putFloat("lastZoom", zoom.toFloat()).apply()
+    }
     /** the History map is read in the background when the app opens; a tap on the tab before that waits, with a sign on the tab */
     var historyReady = false
         private set
