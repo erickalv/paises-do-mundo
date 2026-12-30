@@ -1,0 +1,199 @@
+Smolensk 32.05 54.78|1500 Grão-Ducado da Lit;1513 Grão-Ducado da Lit;1514 Grão-Principado de Mos
+Pskov 28.33 57.82|1500 República de Psk;1509 República de Psk;1510 Grão-Principado de Mos
+Riazã 39.72 54.62|1500 Grão-Principado de Ria;1520 Grão-Principado de Ria;1521 Grão-Principado de Mos
+Moscou 37.62 55.75|1500 Grão-Principado de Mos;1524 Grão-Principado de Mos
+Königsberg 20.51 54.71|1500 Estado da Ordem;1524 Estado da Ordem
+Belgrado 20.46 44.82|1500 Reino da Hun;1520 Reino da Hun;1521 Império Otomano
+Knin 16.2 44.04|1521 Reino da Hun;1522 Império Otomano
+Buda 19.04 47.5|1500 Reino da Hun;1524 Reino da Hun
+Praga 14.42 50.09|1500 Reino da Boê;1524 Reino da Boê
+Varsóvia 21.01 52.23|1500 Ducado da Mas;1524 Ducado da Mas
+Rodes 28.22 36.43|1500 Rodes;1521 Rodes;1522 Império Otomano
+Durazzo 19.46 41.33|1500 República de Ven;1501 Império Otomano
+Milão 9.19 45.46|1500 Ducado de Milão (sob;1511 Ducado de Milão (sob;1512 Ducado de Milão (Sfo;1515 Ducado de Milão (sob;1521 Ducado de Milão (Sfo;1524 Ducado de Milão (sob
+Cremona 10.02 45.13|1500 República de Ven;1508 República de Ven;1509 Ducado de Milão;1512 Ducado de Milão (Sfo;1524 Ducado de Milão (Sfo
+Parma 10.33 44.8|1500 Ducado de Milão;1512 Estados Papais;1515 Ducado de Milão;1521 Estados Papais
+Bréscia 10.22 45.54|1508 República de Ven;1509 Bérgamo;1512 Bréscia;1515 Bréscia;1516 República de Ven
+Bérgamo 9.67 45.7|1508 República de Ven;1510 Bérgamo;1512 República de Ven;1514 República de Ven
+Verona 10.99 45.44|1508 República de Ven;1509 Verona;1516 Verona;1517 República de Ven
+Pádua 11.88 45.41|1500 República de Ven;1509 República de Ven;1524 República de Ven
+Gênova 8.93 44.41|1500 Gênova;1512 República de Gên;1516 Gênova;1522 República de Gên
+Pisa 10.4 43.72|1500 República de Pis;1508 República de Pis;1509 República de Flo
+Forlì 12.04 44.22|1500 Ducado da Rom;1502 Ducado da Rom;1503 Estados Papais
+Faenza 11.88 44.29|1500 Faenza;1501 Ducado da Rom;1503 República de Ven;1509 Estados Papais
+Rimini 12.57 44.06|1500 Ducado da Rom;1505 República de Ven;1510 Estados Papais
+Ravena 12.2 44.42|1500 República de Ven;1508 República de Ven;1509 Estados Papais
+Bolonha 11.34 44.49|1500 Bolonha;1505 Bolonha;1506 Estados Papais;1511 Bolonha;1512 Estados Papais
+Urbino 12.64 43.73|1501 Ducado de Urb;1502 Ducado da Rom;1503 Ducado de Urb;1516 Urbino;1521 Ducado de Urb
+Módena 10.93 44.65|1500 Ducado de;1509 Ducado de;1510 Estados Papais;1524 Estados Papais
+Nápoles 14.25 40.85|1500 Reino de Náp;1501 Reino de Náp;1503 Espanha;1524 Espanha
+Brindisi 17.94 40.63|1500 República de Ven;1508 República de Ven;1509 Espanha
+Pamplona -1.64 42.81|1500 Reino de Nav;1511 Reino de Nav;1512 Espanha
+Fuenterrabía -1.81 43.34|1520 Espanha;1521 Fuenter;1523 Fuenter;1524 Espanha
+Tournai 3.39 50.61|1500 Reino da França;1513 Tournai;1518 Tournai;1519 Reino da França;1521 Países Baixos dos
+Leeuwarden 5.8 53.2|1500 Frísia (gov;1514 Frísia (gov;1516 Frísia (dis;1523 Países Baixos dos
+Groninga 6.57 53.22|1500 Groninga e;1510 Groninga (Ed;1514 Ducado de Gue
+Utrecht 5.12 52.09|1500 Principado-Bispado de Utr;1524 Principado-Bispado de Utr
+Basileia 7.59 47.55|1500 Cidade Livre;1501 Antiga Conf
+Lugano 8.95 46.01|1500 Ducado de Milão;1512 Antiga Conf
+Stuttgart 9.18 48.78|1500 Ducado de Wür;1519 Württemberg;1520 Ducado de Württemberg (gov
+Landshut 12.15 48.54|1500 Ducado da Baviera-Lan;1504 Ducado da Baviera-Lan;1505 Ducado da Baviera
+Munique 11.58 48.14|1500 Ducado da Baviera-Mun;1505 Ducado da Baviera
+Kufstein 12.17 47.58|1500 Ducado da Baviera-Lan;1504 Terras dos Hab
+Cleves 6.14 51.79|1500 Ducado de Cle;1520 Ducado de Cle;1521 Ducados de Jül
+Düsseldorf 6.78 51.23|1500 Ducados de Jülich e;1521 Ducados de Jül
+Estocolmo 18.06 59.33|1500 Suécia (União de Kalmar, sob João;1510 Suécia (União;1520 Suécia (União de Kalmar, sob Cris;1522 Praças de Cris;1523 Suécia
+Uppsala 17.64 59.86|1521 Suécia (dis;1523 Suécia
+Marrakech -7.99 31.63|1500 Emirado de Mar;1524 Emirado de Mar
+Fez -5.0 34.03|1500 Reino Oat;1524 Reino Oat
+Taroudant -8.88 30.47|1509 Chefias do Sus;1510 Sultanato Saad;1524 Sultanato Saad
+Safim -9.24 32.3|1507 Emirado de Mar;1508 Safim;1524 Safim
+Azamor -8.34 33.29|1513 Safim;1524 Safim
+Orã -0.64 35.7|1500 Reino Zia;1508 Reino Zia;1509 Orã;1524 Orã
+Bugia 5.07 36.75|1500 Reino Haf;1509 Reino Haf;1510 Bugia;1524 Bugia
+Trípoli 13.18 32.88|1509 Reino Haf;1510 Trípoli;1524 Trípoli
+Argel 3.02 36.72|1500 Argel (Tha;1516 Argel (Ar;1519 Argel (Ar;1520 Reino de Cuco;1524 Reino de Cuco
+Tlemcen -1.31 34.88|1500 Reino Zia;1524 Reino Zia
+Constantina 6.61 36.36|1500 Reino Haf;1521 Reino Haf
+Túnis 10.1 36.78|1500 Reino Haf;1524 Reino Haf
+Cairo 31.24 30.04|1500 Sultanato Mam;1516 Sultanato Mam;1517 Egito/Império Otomano
+Damasco 36.3 33.51|1500 Sultanato Mam;1515 Sultanato Mam;1516 Império Otomano
+Jerusalém 35.23 31.78|1515 Sultanato Mam;1516 Império Otomano
+Meca 39.83 21.42|1500 Xerifado de Meca (vas;1517 Xerifado de Meca (Imp
+Alepo 37.16 36.2|1515 Sultanato Mam;1516 Império Otomano
+Maraş 36.93 37.58|1500 Beilhique de Dul;1521 Beilhique de Dul;1522 Império Otomano
+Adana 35.32 37.0|1500 Beilhique de Ram;1516 Império Otomano
+Diyarbakır 40.24 37.91|1500 Confederação Aq;1507 Pérsia;1514 Pérsia;1515 Império Otomano
+Erzincan 39.49 39.75|1502 Confederação Aq;1503 Pérsia;1514 Império Otomano
+Van 43.38 38.5|1500 Confederação Aq;1510 Pérsia;1524 Pérsia
+Tabriz 46.29 38.08|1500 Confederação Aq;1501 Pérsia;1524 Pérsia
+Isfahan 51.67 32.65|1500 Confederação Aq;1502 Confederação Aq;1503 Pérsia
+Yazd 54.36 31.9|1503 Confederação Aq;1504 Pérsia
+Sari 53.06 36.57|1500 Principados do Cás;1504 Pérsia
+Mashhad 59.6 36.3|1500 Sultanato Tim;1507 Coração;1510 Pérsia
+Bagdá 44.37 33.31|1500 Confederação Aq;1507 Confederação Aq;1508 Pérsia;1524 Pérsia
+Mossul 43.13 36.34|1507 Confederação Aq;1508 Pérsia;1517 Império Otomano
+Erevan 44.51 40.18|1500 Confederação Aq;1501 Pérsia
+Herat 62.2 34.35|1500 Sultanato Tim;1507 Coração;1510 Pérsia
+Cabul 69.17 34.53|1500 Cabul;1502 Cabul e Kan;1504 Cabul (Bab;1524 Cabul (Bab
+Kandahar 65.71 31.61|1500 Cabul e Kan;1521 Cabul e Kan;1522 Cabul (Bab
+Balkh 66.9 36.76|1500 Sultanato Tim;1506 Canato de Buk;1510 Pérsia;1511 Transoxiana;1513 Canato de Buk
+Samarkand 66.96 39.65|1500 Samarcanda;1501 Canato de Buk;1511 Transoxiana;1512 Canato de Buk
+Bukhara 64.42 39.77|1500 Xaibânidas;1501 Canato de Buk;1524 Canato de Buk
+Tasquente 69.28 41.31|1500 Tasquente;1503 Canato de Buk
+Andijan 72.34 40.78|1500 Fergana;1504 Canato de Buk
+Kashgar 75.99 39.47|1500 Kashgar;1513 Kashgar;1514 Canato de Yar
+Turfan 89.18 42.95|1500 Mogulistão;1514 Canato de Yar
+Hami 93.51 42.83|1500 Hami;1512 Hami;1513 Mogulistão
+Astracã 48.03 46.35|1500 Grande Horda;1502 Canato de Astr
+Délhi 77.21 28.61|1500 Sultanato de Dél;1524 Sultanato de Dél
+Gwalior 78.18 26.22|1500 Reino de Gwa;1517 Reino de Gwa;1518 Sultanato de Dél
+Chanderi 78.14 24.71|1500 Sultanato de Mal
+Mandu 75.4 22.36|1500 Sultanato de Mal;1524 Sultanato de Mal
+Thatta 67.92 24.75|1500 Sind (dinastia Sam;1521 Sind (dinastia Arg
+Goa 73.9 15.49|1500 Sultanato de Bij;1509 Sultanato de Bij;1510 Goa;1524 Goa
+Golconda 78.4 17.38|1500 Sultanato Bah;1518 Sultanato de Gol
+Raichur 77.35 16.2|1519 Sultanato de Bij;1520 Império de Vij
+Patna 85.14 25.59|1500 Sultanato de Dél;1522 Sultanato de Dél;1523 Bihar
+Sadiya 95.67 27.83|1500 Reino Chu;1522 Reino Chu;1523 Reino Ahom
+Guwahati 91.74 26.14|1500 Chefias Baro;1515 Reino Koch
+Kandy 80.63 7.29|1500 Reino de Kan;1524 Reino de Kan
+Kalutara 79.96 6.58|1500 Reino de Kotte;1520 Reino de Kotte
+Ratnapura 80.4 6.68|1500 Reino de Kotte;1521 Reino de Sit
+Toungoo 96.43 18.94|1500 Reino de Ava;1509 Reino de Ava;1510 Reino de Toun
+Pegu 96.48 17.34|1500 Reino de Han;1524 Reino de Han
+Malaca 102.25 2.2|1500 Sultanato de Mal;1510 Sultanato de Mal;1511 Malaca
+Johor Bahru 103.74 1.5|1500 Sultanato de Mal;1511 Sultanato de Malaca (cor;1524 Sultanato de Malaca (cor
+Pasai 97.15 5.1|1500 Reinos do nor;1523 Reinos do nor;1524 Sultanato de Ace
+Hanói 105.85 21.03|1500 Đại Việt (dinastia Lê);1524 Đại Việt (dinastia Lê)
+Muscat 58.55 23.55|1500 Reino de Orm;1514 Reino de Orm
+Manama 50.55 26.15|1500 Bahrein (Sul;1520 Bahrein (Sul;1521 Bahrein (Rei
+Áden 45.03 12.79|1500 Sultanato Taí;1516 Sultanato Taí;1517 Taíridas
+Saná 44.2 15.35|1500 Imamato;1504 Sultanato Taí;1516 Sultanato Taí;1518 Imamato
+Socotorá 54.0 12.5|1507 Socotorá;1510 Socotorá
+Soba 32.68 15.52|1500 Reino de Aló;1503 Reino de Aló;1504 Sultanato Fun
+Suaquém 37.33 19.1|1516 Sultanato Mam;1517 Império Otomano
+Quíloa 39.05 -8.98|1504 Sultanato de Kil;1505 Quíloa;1511 Quíloa;1512 Sultanato de Kil
+Tenochtitlan -99.13 19.43|1500 Império Ast;1520 Império Ast;1521 Nova Espanha
+Tlaxcala -98.17 19.32|1500 Tlaxcala;1520 Tlaxcala;1521 Nova Espanha
+Tzintzuntzan -101.58 19.63|1500 Reino Pur;1524 Reino Pur
+Mérida (T'hó) -89.62 20.97|1500 Chakán;1524 Chakán
+Chichén -88.57 20.68|1500 Cupul;1524 Cupul
+Chetumal -88.3 18.5|1500 Chetumal;1524 Chetumal
+Cusco -71.98 -13.53|1500 Império Inca;1524 Império Inca
+Quito -78.51 -0.22|1500 Império Inca;1524 Império Inca
+Lima -77.03 -12.05|1500 Império Inca;1524 Império Inca
+Camerino 13.07 43.14|1500 Senhorio de Camerino;1512 Senhorio de Camerino;1524 Ducado de Cam
+Baçorá 47.78 30.51|1500 Emirado de Baç;1512 Pérsia;1524 Emirado de Baç
+Raigama 80.1 6.7|1500 Reino de Kotte;1512 Reino de Kotte;1524 Reino de Rai
+Marraquexe -7.99 31.63|1500 Emirado de Marraquexe (Hintata);1512 Emirado de Marraquexe (Hintata);1524 Emirado de Marraquexe (Hintata)
+Zabid 43.32 14.2|1500 Sultanato Taírida do Iêmen;1512 Sultanato Taírida do Iêmen;1524 Mamelucos
+Cidade_do_México -99.13 19.43|1500 Império Asteca;1512 Império Asteca;1524 Nova Espanha
+Guatemala -90.73 14.56|1500 América Central (estados maias e outros ;1512 América Central (estados maias e outros ;1524 Governações
+Santa_Marta -74.2 11.23|1500 Kogui/Kaggabba;1512 Kogui/Kaggabba;1524 Kogui/Kaggabba
+Panamá -79.52 8.98|1500 Povos indígenas;1512 Castela do Ouro;1524 Castela do Ouro
+Taungu 96.43 18.94|1500 Reino de Ava;1512 Reino de Toungoo;1524 Reino de Toungoo
+Agadir -9.55 30.42|1500 Chefias do Sus;1512 Safim, Azamor e Santa Cruz do Cabo de Gu;1524 Safim, Azamor e Santa Cruz do Cabo de Gu
+Sana 44.21 15.35|1500 Imamato zaidita do Iêmen;1512 Sultanato Taírida do Iêmen;1524 Imamato zaidita do Iêmen
+Providência -81.37 13.35|1500 Muíscas e outros povos indígenas;1512 Muíscas e outros povos indígenas;1524 Muíscas e outros povos indígenas
+Aden 45.03 12.79|1500 Sultanato Taírida do Iêmen;1512 Sultanato Taírida do Iêmen;1524 Taíridas de Áden
+Moca 43.25 13.32|1500 Sultanato Taírida do Iêmen;1512 Sultanato Taírida do Iêmen;1524 Mamelucos de Zabid
+Kharkiv 36.23 49.99|1500 Campos Selvagens (estepe);1512 Campos Selvagens (estepe);1524 Campos Selvagens (estepe)
+Mortara 8.74 45.25|1500 Ducado de Milão (sob a França);1512 Ducado de Milão (Sforza);1524 Ducado de Milão (sob a França)
+Alessandria 8.61 44.91|1500 Ducado de Milão (sob a França);1512 Ducado de Milão (Sforza);1524 Ducado de Milão (Sforza)
+Novara 8.62 45.45|1500 Ducado de Milão (sob a França);1512 Ducado de Milão (Sforza);1524 Ducado de Milão (sob a França)
+Vigevano 8.86 45.32|1500 Ducado de Milão (sob a França);1512 Ducado de Milão (Sforza);1524 Ducado de Milão (sob a França)
+Siak 102.05 0.8|1500 Sultanato de Malaca;1512 Sultanato de Malaca (corte exilada em Bi;1524 Sultanato de Malaca (corte exilada em Bi
+Orenburg 55.1 51.77|1500 Grande Horda Nogai;1512 Grande Horda Nogai;1524 Grande Horda Nogai
+Kirkuk 44.39 35.47|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Kuala_Selangor 101.28 3.33|1500 Sultanato de Malaca;1512 Sultanato de Malaca (corte exilada em Bi;1524 Sultanato de Malaca (corte exilada em Bi
+Roatán -86.53 16.33|1500 América Central (estados maias e outros ;1512 América Central (estados maias e outros ;1524 Governações da Guatemala, Honduras e Nic
+Bejaia 5.07 36.75|1500 Reino Haféssida de Túnis;1512 Bugia;1524 Bugia
+Galle 80.22 6.06|1500 Reino de Kotte;1512 Reino de Kotte;1524 Reino de Kotte (aliado dos portugueses)
+Hyderabad-Sind 68.37 25.39|1500 Sind (dinastia Samma);1512 Sind (dinastia Samma);1524 Sind (dinastia Arghun)
+Tashkent 69.25 41.3|1500 Tasquente (cã Mahmud, mogóis);1512 Canato de Bukhara;1524 Canato de Bukhara
+Erivã 44.51 40.18|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Kapan 46.41 39.2|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Cooch_Behar 89.45 26.32|1500 Chefias Baro-Bhuyan (Kamrup);1512 Chefias Baro-Bhuyan (Kamrup);1524 Reino Koch (Kamata)
+Tóquio 139.69 35.69|1500 Outros domínios do Japão (período Sengok;1512 Outros domínios do Japão (período Sengok;1524 Clã Hōjō (Kantō)
+Ardabil 48.29 38.25|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Ormuz 56.46 27.09|1500 Reino de Ormuz;1512 Reino de Ormuz;1524 Ormuz (P
+Bidar 77.52 17.91|1500 Sultanato Bahmânida (nominal);1512 Sultanato Bahmânida (nominal);1524 Sultanato de Bidar
+Mossuril 40.6 -14.95|1500 Povos bantos;1512 Moçambique;1524 Moçambique
+Marraquexe_45 -7.99 31.63|1500 Emirado de Marraquexe (Hintata);1512 Emirado de Marraquexe (Hintata);1524 Emirado de Marraquexe (Hintata)
+Sulzbach 11.75 49.5|1500 Ducado da Baviera-Landshut;1512 Ducado do Palatinado-Neuburgo;1524 Ducado do Palatinado-Neuburgo
+Sondrio 9.87 46.17|1500 Ducado de Milão (sob a França);1512 Três Ligas (Grisões);1524 República das Três Ligas (Grisões)
+Klaipėda 21.13 55.71|1500 Estado da Ordem Teutônica (vassalo da Po;1512 Estado da Ordem Teutônica (vassalo da Po;1524 Estado da Ordem Teutônica (vassalo da Po
+Elista 44.27 46.31|1500 Grande Horda;1512 Grande Horda Nogai;1524 Grande Horda Nogai
+Mascate 58.55 23.6|1500 Reino de Ormuz;1512 Reino de Ormuz;1524 Mascate e pra
+Hyderabad 78.47 17.38|1500 Sultanato Bahmânida (nominal);1512 Sultanato Bahmânida (nominal);1524 Sultanato de Gol
+Kingston_Jamaica -76.8 18.02|1500 Jamaica (taínos);1512 Jamaica (Es;1524 Jamaica (Es
+Skradin 15.93 43.82|1500 Reino da Hungria;1512 Reino da Hungria;1524 Império Oto
+Neuburg 11.18 48.73|1500 Ducado da Baviera-Landshut;1512 Ducado do Palatinado-Neu;1524 Ducado do Palatinado-Neu
+Cochim 76.26 9.95|1500 Reino de Cochim;1512 Praças port;1524 Praças port
+Quilon 76.6 8.9|1500 Principados do centro do Kerala (Kayamku;1512 Principados do centro do Kerala (Kayamku;1524 Praças port
+Pungo_Andongo 15.58 -9.67|1500 Povos bantos;1512 Povos bantos;1524 Reino do Nd
+São_Tomé_de_Meliapor 80.25 13.02|1500 Império de Vijayanagara;1512 Império de Vijayanagara;1524 São Tomé de Meliapor (Portugal
+Nojpetén -89.89 16.93|1500 América Central (estados maias e outros ;1512 América Central (estados maias e outros ;1524 Reino Itzá
+Machilipatnam 81.14 16.19|1500 Reino de Orissa (Gajapati);1512 Reino de Orissa (Gajapati);1524 Reino de Orissa (Gajapati)
+Hyderabad_Decão 78.47 17.38|1500 Sultanato Bahmânida (nominal);1512 Sultanato Bahmânida (nominal);1524 Sultanato de Gol
+Kiel 10.13 54.32|1500 Schleswig e Holstein (parte de Frederico;1512 Schleswig e Holstein (parte de Frederico;1524 Ducado de Hol
+Bari 16.87 41.1|1500 Reino de Nápoles (Frederico de Aragão);1512 Espanha;1524 Espanha
+Corte 9.15 42.31|1500 Gênova (domínio francês);1512 República de Gên;1524 República de Gên
+Rasht 49.58 37.28|1500 Principados do Cáspio (Gilan e Mazandara;1512 Pérsia;1524 Pérsia
+Shiraz 52.54 29.6|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Teerã 51.40 35.69|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Kerman 57.08 30.28|1500 Confederação Aq Qoyunlu;1512 Pérsia;1524 Pérsia
+Gorgan 54.44 36.84|1500 Sultanato Timúrida de Herat;1512 Pérsia;1524 Pérsia
+Ouidah 2.09 6.4|1500 Chefias huedás (Savi);1512 Chefias huedás (Savi);1524 Chefias huedás (Savi)
+Tiberíades 35.53 32.79|1500 Sultanato Mameluco;1512 Sultanato Mameluco;1524 Império Oto
+Acre 35.08 32.93|1500 Sultanato Mameluco;1512 Sultanato Mameluco;1524 Império Oto
+Haifa 34.99 32.82|1500 Sultanato Mameluco;1512 Sultanato Mameluco;1524 Império Oto
+Girga 31.89 26.34|1500 Sultanato Mameluco;1512 Sultanato Mameluco;1524 Egito/Império Oto
+Bucara 64.42 39.77|1500 Xaibânidas (Muhammad Shaybani);1512 Canato de Buk;1524 Canato de Buk
+Hetauda 85.03 27.43|1500 Reino dos Sen (Palpa e Makwanpur);1512 Reino dos Sen (Palpa e Makwanpur);1524 Reino dos Sen (Palpa e Makwanpur)
+Mulhouse 7.34 47.75|1500 Cidade Livre Imperial de Mulhouse;1512 Cidade Livre Imperial de Mulhouse;1524 República de Mulhouse
+Cetinje 18.92 42.39|1500 Império Otomano;1512 Império Otomano;1524 Príncipe-Bispado de Mon
+El_Jadida -8.5 33.25|1500 Emirado de Marraquexe (Hintata);1512 Emirado de Marraquexe (Hintata);1524 Mazagão
+Sennar 33.57 13.55|1500 Reino de Alódia (Soba);1512 Sultanato Funje;1524 Sultanato Funje
+El_Obeid 30.22 13.18|1500 Reino de Alódia (Soba);1512 Sultanato Fun;1524 Sultanato Fun

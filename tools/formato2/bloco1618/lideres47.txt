@@ -1,0 +1,80 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Arcebispado de Magdeburgo|1618|1624|Cristiano Guilherme de Brandemburgo|Administrador|Christian Wilhelm of Brandenburg
+Cao Bằng (dinastia Mạc)|1626|1634|Mạc Kính Khoan|Imperador|Mạc Kính Khoan
+Cochinchina (senhores Nguyễn)|1618|1634|Nguyễn Phúc Nguyên|Senhor|Nguyễn Phúc Nguyên
+Condado de Lingen (Casa de Orange)|1633|1634|Frederico Henrique de Orange|Conde|Frederick Henry, Prince of Orange
+Condado de Moers (Casa de Orange)|1618|1624|Maurício de Nassau|Conde|Maurice, Prince of Orange
+Condado de Moers (Casa de Orange)|1625|1634|Frederico Henrique de Orange|Conde|Frederick Henry, Prince of Orange
+Ducado da Prússia (Brandemburgo, feudo polonês)|1618|1618|João Sigismundo de Brandemburgo|Duque|John Sigismund, Elector of Brandenburg
+Ducado da Prússia (Brandemburgo, feudo polonês)|1619|1634|Jorge Guilherme de Brandemburgo|Duque|George William, Elector of Brandenburg
+Ducado de Guastalla|1618|1629|Ferrante II Gonzaga|Duque|Ferrante II Gonzaga, Duke of Guastalla
+Ducado de Guastalla|1630|1631|Cesare II Gonzaga|Duque|Cesare II Gonzaga, Duke of Guastalla
+Ducado de Guastalla|1632|1634|Ferrante III Gonzaga|Duque|Ferrante III Gonzaga, Duke of Guastalla
+Ducado de Holstein-Gottorp|1618|1634|Frederico III|Duque|Frederick III, Duke of Holstein-Gottorp
+Ducado de Massa e Carrara|1618|1622|Alberico I Cybo-Malaspina|Príncipe|Alberico I Cybo-Malaspina
+Ducado de Massa e Carrara|1623|1634|Carlos I Cybo-Malaspina|Príncipe|Carlo I Cybo-Malaspina
+Ducado de Saxe-Altemburgo|1618|1634|João Filipe|Duque|Johann Philipp, Duke of Saxe-Altenburg
+Ducado de Saxe-Coburgo-Eisenach|1633|1634|João Ernesto|Duque|John Ernest, Duke of Saxe-Eisenach
+Ducado de Surabaya e aliados (Madura, Tuban e Gresik)|1618|1624|Jayalengkara|Duque|Duchy of Surabaya
+Ducado de Urbino|1618|1620|Francisco Maria II della Rovere|Duque|Francesco Maria II della Rovere, Duke of Urbino
+Ducado de Urbino|1621|1622|Frederico Ubaldo della Rovere|Duque|Federico Ubaldo della Rovere, Duke of Urbino
+Ducado de Urbino|1623|1630|Francisco Maria II della Rovere|Duque|Francesco Maria II della Rovere, Duke of Urbino
+Ducado do Palatinado-Sulzbach|1618|1631|Augusto|Duque|Augustus, Count Palatine of Sulzbach
+Ducado do Palatinado-Sulzbach|1632|1634|Cristiano Augusto|Duque|Christian Augustus, Count Palatine of Sulzbach
+Ducado do Palatinado-Zweibrücken|1618|1634|João II|Duque|John II, Count Palatine of Zweibrücken
+Eleitorado de Colônia|1618|1634|Fernando da Baviera|Arcebispo-eleitor|Ferdinand of Bavaria (bishop)
+Eleitorado de Mogúncia|1618|1625|João Schweikhard de Kronberg|Arcebispo-eleitor|Johann Schweikhard von Kronberg
+Eleitorado de Mogúncia|1626|1628|Jorge Frederico de Greiffenclau|Arcebispo-eleitor|Georg Friedrich von Greiffenklau
+Eleitorado de Mogúncia|1629|1634|Anselmo Casimiro Wambolt de Umstadt|Arcebispo-eleitor|Anselm Casimir Wambold von Umstadt
+Hungria de Gabriel Bethlen|1619|1620|Gabriel Bethlen|Príncipe da Transilvânia|Gabriel Bethlen
+Margraviato de Baden-Baden|1622|1634|Guilherme|Margrave|William, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1618|1621|Jorge Frederico|Margrave|George Frederick, Margrave of Baden-Durlach
+Margraviato de Baden-Durlach|1622|1633|Frederico V|Margrave|Frederick V, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1618|1624|Joaquim Ernesto|Margrave|Joachim Ernst, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1625|1633|Frederico III|Margrave|Frederick III, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1618|1634|Cristiano|Margrave|Christian, Margrave of Brandenburg-Bayreuth
+Marrocos (dinastia saadiana)|1618|1626|Zidan Abu Maali|Sultão|Zidan Abu Maali
+Marrocos (dinastia saadiana)|1627|1630|Abu Marwan Abd al-Malik II|Sultão|Abu Marwan Abd al-Malik II
+Marrocos (dinastia saadiana)|1631|1634|Al-Walid|Sultão|Al Walid ben Zidan
+Mombaça (sultão Yusuf ibn Hasan)|1631|1631|Yusuf ibn al-Hasan|Sultão|Yusuf ibn al-Hasan
+Novos Países Baixos (Holanda)|1624|1624|Cornelius Jacobsen May|Diretor|Cornelius Jacobsen May
+Novos Países Baixos (Holanda)|1625|1625|Willem Verhulst|Diretor|Willem Verhulst
+Novos Países Baixos (Holanda)|1626|1631|Peter Minuit|Diretor-geral|Peter Minuit
+Novos Países Baixos (Holanda)|1632|1632|Sebastiaen Jansen Krol|Diretor-geral|Sebastiaen Jansen Krol
+Novos Países Baixos (Holanda)|1633|1634|Wouter van Twiller|Diretor-geral|Wouter van Twiller
+Ordem Teutônica|1619|1623|Carlos da Áustria|Grão-mestre|Charles of Austria, Bishop of Wroclaw
+Ordem Teutônica|1625|1626|João Eustáquio de Westernach|Grão-mestre|Johann Eustach von Westernach
+Ordem Teutônica|1627|1634|João Gaspar de Stadion|Grão-mestre|Johann Kaspar von Stadion
+Principado de Anhalt-Bernburg|1618|1629|Cristiano I|Príncipe|Christian I, Prince of Anhalt-Bernburg
+Principado de Anhalt-Bernburg|1630|1634|Cristiano II|Príncipe|Christian II, Prince of Anhalt-Bernburg
+Principado de Anhalt-Köthen|1618|1634|Luís I|Príncipe|Louis I, Prince of Anhalt-Köthen
+Principado de Luneburgo (Celle)|1618|1632|Cristiano, o Velho|Duque|Christian, Duke of Brunswick-Lüneburg
+Principado de Luneburgo (Celle)|1633|1634|Augusto, o Velho|Duque|Augustus the Elder, Duke of Brunswick-Lüneburg
+Principado de Hohenzollern-Sigmaringen|1618|1634|João|Príncipe|Johann, Prince of Hohenzollern-Sigmaringen
+Principado de Montbéliard|1618|1630|Luís Frederico|Príncipe|Louis Frederick, Duke of Württemberg-Montbéliard
+Principado de Montbéliard|1631|1634|Leopoldo Frederico|Príncipe|Leopold Frederick, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel|1618|1634|Henrique II de Orléans-Longueville|Príncipe|Henri II d'Orléans, Duke of Longueville
+Principado-Bispado de Bamberg|1618|1621|João Godofredo de Aschhausen|Príncipe-bispo|Johann Gottfried von Aschhausen
+Principado-Bispado de Bamberg|1623|1632|João Jorge Fuchs de Dornheim|Príncipe-bispo|Johann Georg Fuchs von Dornheim
+Principado-Bispado de Bamberg|1633|1634|Francisco de Hatzfeld|Príncipe-bispo|Franz von Hatzfeld
+Principado-Bispado de Estrasburgo|1618|1625|Leopoldo V da Áustria|Príncipe-bispo|Leopold V, Archduke of Austria
+Principado-Bispado de Estrasburgo|1626|1634|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Minden|1618|1632|Cristiano de Brunswick-Luneburgo|Administrador|Christian, Duke of Brunswick-Lüneburg
+Principado-Bispado de Münster|1618|1634|Fernando da Baviera|Príncipe-bispo|Ferdinand of Bavaria (bishop)
+Principado-Bispado de Passau|1618|1624|Leopoldo V da Áustria|Príncipe-bispo|Leopold V, Archduke of Austria
+Principado-Bispado de Passau|1626|1634|Leopoldo Guilherme da Áustria|Príncipe-bispo|Archduke Leopold Wilhelm of Austria
+Principado-Bispado de Würzburg|1618|1621|João Godofredo de Aschhausen|Príncipe-bispo|Johann Gottfried von Aschhausen
+Principado-Bispado de Würzburg|1623|1630|Filipe Adolfo de Ehrenberg|Príncipe-bispo|Philipp Adolf von Ehrenberg
+Principado-Bispado de Würzburg|1631|1634|Francisco de Hatzfeld|Príncipe-bispo|Franz von Hatzfeld
+Reino de Jaffna|1618|1618|Cankili II|Rei|Cankili II
+Reino de Thanjavur (naiaques)|1618|1633|Raghunatha Nayak|Rei|Raghunatha Nayak
+Reino de Thanjavur (naiaques)|1634|1634|Vijayaraghava Nayak|Rei|Vijaya Raghava Nayak
+Sultanato de Mataram|1618|1634|Sultão Agung|Sultão|Sultan Agung of Mataram
+Tibete (dinastia Tsangpa)|1618|1619|Karma Phuntsok Namgyal|Rei|Karma Phuntsok Namgyal
+Tibete (dinastia Tsangpa)|1620|1634|Karma Tenkyong|Rei|Karma Tenkyong
+Đại Việt (dinastia Lê, senhores Trịnh)|1618|1622|Trịnh Tùng|Senhor (governante de fato)|Trịnh Tùng
+Đại Việt (dinastia Lê, senhores Trịnh)|1623|1634|Trịnh Tráng|Senhor (governante de fato)|Trịnh Tráng
+Reino de Tripura|1626|1634|Kalyan Manikya|Marajá|Kalyan Manikya
+Ducado da Pomerânia-Stettin|1618|1619|Francisco I|Duque|Francis I, Duke of Pomerania
+Ducado da Pomerânia-Stettin|1620|1624|Bogislau XIV|Duque|Bogislaw XIV, Duke of Pomerania
+Ducado da Pomerânia-Wolgast|1618|1624|Filipe Júlio|Duque|Philip Julius, Duke of Pomerania

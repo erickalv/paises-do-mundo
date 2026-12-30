@@ -1,0 +1,180 @@
+"""m3.pkl (divisão do mundo 1800-1814 + zonas) + bloco 1815-2026 -> bloco.pkl; bandeira, dono e forma de Estado por ano"""
+import pickle,json,re
+A,B1=1800,1814; B33='/home/user/b35/'
+F3,NM,US=pickle.load(open('m3.pkl','rb')); _l=lambda n:n.replace('Landgraviado','Landgraviato'); NM={k:_l(n) for k,n in NM.items()}; US={_l(n):v for n,v in US.items()}; F,E=pickle.load(open(B33+'bloco.pkl','rb')); ER={**pickle.load(open('/home/user/b31/eras.pkl','rb')),**pickle.load(open('/home/user/b32/eras.pkl','rb')),**pickle.load(open('/home/user/b33/eras.pkl','rb')),**pickle.load(open('/home/user/b34/eras.pkl','rb')),**pickle.load(open(B33+'eras.pkl','rb')),**pickle.load(open('eras.pkl','rb'))}
+ANOS=range(A,B1+1); LT=json.load(open('/home/user/paises-do-mundo/android/app/src/main/assets/leaders.json'))['t']
+FI={l.split('|')[0]:l.rstrip('\n').split('|')[1:] for l in open('fichas36.txt') if l.strip() and l[0]!='#'}
+FT=dict.fromkeys(['Gran Chaco (qom, wichís, pilagás e outros povos)','Mashco Piro','Yaminawá','Yine'],'Povos indígenas')|dict.fromkeys(['Andegerebenha','Yawarawarka','Eyaq',"Kwakwaka'wakw",'Missouri','Oto','Wichita'],'Povos indígenas')|{'Cidade Livre de Danzig (sob proteção francesa)':'Cidade livre','Estados hauçás':'Reinos','Estados sikhs de Malwa':'Principados','Sultanato de Bagirmi':'Sultanato','Império Rozvi':'Império','Império de Kanem-Bornu':'Império','República de Uriankhai':'República','Sultanato de Bagirmi (protetorado francês)':'Protetorado','Sultanato de Wadai':'Sultanato','Tuaregues':'Povos independentes','Bagirmi (domínio de Rabih)': 'Estado vassalo', 'Califado de Sokoto': 'Califado', 'Canato de Kalat': 'Canato', 'Clãs somalis': 'Povos independentes', 'Estado de Tippu Tip (Utetera)': 'Estado de comerciantes', 'Estados de Borgu': 'Reinos', 'Império Luba': 'Império', 'Império Lunda': 'Império', 'Império Tuculor': 'Império', 'Império de Kong': 'Império', 'Oromos': 'Povos independentes', 'Puelmapu (mapuches, ranqueles e tehuelches)': 'Povos indígenas', 'Reino Kuba': 'Reino', 'Reino Lozi (Barotselândia)': 'Reino', 'Reino Tio (Anziku)': 'Reino', 'Reino Yeke (Garanganze)': 'Reino', 'Reino de Ankole': 'Reino', 'Reino de Buganda': 'Reino', 'Reino de Bunyoro': 'Reino', 'Reino de Kazembe': 'Reino', 'Reino de Ruanda': 'Reino', 'Reino do Benim': 'Reino', 'Reino do Daomé': 'Reino', 'Reinos mossis': 'Reinos', 'Sultanato de Bagirmi (tributário do Wadai)': 'Sultanato tributário', 'Wallmapu (mapuches independentes)': 'Povos indígenas'}|{'Reino de Kaabu':'Reino','Reino do Congo':'Reino','Território Indígena (cherokees, creeks, choctaws, chickasaws, seminoles e outros)':'Território autônomo','Território do Noroeste (licença da Cia. da Baía de Hudson)':'Território'}|dict.fromkeys("""Aaniiih;Arapaho;Assiniboines;Barasano/Panenoá;Bora;Cheyennes;Chiricahua;Crows;Dyo'xaiya-o-Ivo'tsa (Okaina);Flathead;Féénemɨnaa;Gurindji;Jicarilla;Juhup-Yuju/Yuhupdëh;Kansa;Kichwa del Río Napo;Kiowa;Lakotas (tetons);Miranha;Muina Murui / Murui-Muinanɨ;Ojíbuas;Paiutes do norte;Paiutes do sul;Papago;Pawnees;Pima;Pés-Pretos;Shoshones;T'atsaot'ine;Tanimuka;Utes;Warlpiri;Yuma;Ainus;Dakotas (santees);Eduria (Taiwano);Iowa;Kalapuya;Magüta (ticunas);Mandan;Mangarayi;Nawa;Ngandi;Nonuya;Walimanai (Baniwa);Wuningangk;Yankuntjatjara;Yanyuwa;kòréβahώ (korebaju/Koreguaje)""".split(';'),'Povos indígenas')|{'Império de Oió': 'Império', 'Reino de Ladakh (dinastia Namgyal)': 'Reino', 'Reinos rajputes (tributários dos maratas)': 'Reinos tributários', 'Sultanato Funje': 'Sultanato'}|dict.fromkeys("""Anggamudi;Antakarinja;Arabana;Arrernte;Bakanh;Bidwell;Biri;Bularnu;Bundjalung;Caddo;Darumbal;Dhirari;Dja Dja Wurrung;Djirbalngan;Doolboong/Miriwoong;Dyungungoo (Gubbi Gubbi);Fox;Ganggalida;Gangulu;Garingbal;Giraiwurung;Gugu-Badhun;Gunditjmara;Gungabula;Guwinmal;Ho-Chunks (winnebagos);Illinois (illiniwek);Jardwadjali;Jaru;Kaantju;Kalkadoon;Karangura;Kaurna Pangkarra;Kija;Kokatha;Kooma;Kukatja;Kullilla;Kunja;Kurtjar;Lamalama;Luritja;Luthigh;Mardu;Mayi-Kutuna;Menomini;Muruwari;Nakako;Nakotas (yanktons);Narangga;Nawu;Ngamini;Ngarigo;Ngarinyin;Ngarluma;Ngarrindjeri;Ngarti;Ngatatjara;Nguburinji;Ngurraiillam;Nukunu;Nyawaygi;Omaha;Osages;Peramangk;Pintupi;Pirlatapa;Pitjantjatjara;Punuba;Quapaw;Taungurung;Waka Waka;Wakabunga;Wakaya;Wangkamana;Wangkangurru;Wangkumara;Wathaurong;Wergaia;Wik;Yalarrnga;Yanda;Yandruwandha;Yarluyandi;Yinhawangka""".split(';'),'Povos indígenas')   # nomes do app sem ficha de governo
+def junta(d):
+    o=[]
+    for y,v in sorted(d.items()):
+        if v is None: continue
+        if o and o[-1][1]==y-1 and o[-1][2]==v: o[-1][1]=y
+        else: o.append([y,y,v])
+    return o
+def cola(a,b):
+    """segmentos deste bloco + os do seguinte; o que continua igual vira um só"""
+    o=[list(x) for x in a or []]
+    for x in b or []:
+        if o and o[-1][1]==x[0]-1 and o[-1][2]==x[2]: o[-1][1]=x[1]
+        else: o.append(list(x))
+    return o
+# ---- territórios do bloco seguinte que já existiam: primeiro ano em 31/dez
+DESDE={'gwadar':1800,'damao-diu':1800}; vistos=set()
+B=[]
+for f in F:
+    k=f['e'][2:]
+    if f['e'][:2]=='b-' and k in DESDE and f['y0']==B1+1: f=dict(f,y0=DESDE[k]); vistos.add(k)
+    B.append(dict(f))
+# ---- acertos deste bloco que valem também nos anos seguintes
+from shapely.geometry import box
+def muda(nome,a,b,fora):
+    """de a a b, tira uma área das formas de um país"""
+    e='c-'+nome; n=0
+    for f in list(B):
+        if f['e']!=e or f['z'] or f['y1']<a or f['y0']>b: continue
+        g=f['g'].difference(fora)
+        if g.equals(f['g']): continue
+        for y0,y1 in ((f['y0'],a-1),(b+1,f['y1'])):
+            if y0<=y1: B.append(dict(f,y0=y0,y1=y1))
+        f.update(y0=max(a,f['y0']),y1=min(b,f['y1']),g=g); n+=1
+    assert n,nome
+from shapely.ops import unary_union
+def em(e,y): return next((f for f in B if f['e']==e and not f['z'] and f['y0']<=y<=f['y1']),None)
+def passa(area,de,ponto,a,b):
+    """de a a b, a área sai do país `de` e entra no que governa o ponto"""
+    from shapely.geometry import Point
+    muda(de,a,b,area); p=Point(ponto); n=0
+    for f in list(B):
+        if f['z'] or f['e'][:2]!='c-' or f['y1']<a or f['y0']>b or not f['g'].contains(p): continue
+        for y0,y1 in ((f['y0'],a-1),(b+1,f['y1'])):
+            if y0<=y1: B.append(dict(f,y0=y0,y1=y1))
+        f.update(y0=max(a,f['y0']),y1=min(b,f['y1']),g=unary_union([f['g'],area.buffer(.002)])); n+=1
+    assert n
+from shapely.geometry import MultiPolygon
+def _p(g): return unary_union([p for p in getattr(g,'geoms',[g]) if p.geom_type in('Polygon','MultiPolygon')])
+_n=lambda x,y,z=None:unary_union([f['g'].buffer(0) for f in F3 if NM[f['e']]==x and f['y0']<=y<=f['y1'] and (z is None or bool(f['z'])==z)])
+def comum(nome,e,y,cx=None):
+    """o que em 1814 era de `nome` e que o bloco seguinte dava ao país `e` no ano y"""
+    g=_n(nome,B1).intersection(em(e,y)['g'].buffer(0)); g=g.intersection(cx) if cx is not None else g
+    g=_p(g.buffer(-.01).buffer(.012)); print('acerto',nome,'<-',e,round(g.area,2),[round(v,1) for v in g.bounds]); return g
+# Ásia Central: o vale do Talas e Ketmen-Töbe eram dos quirguizes e, desde 1821, de Kokand; o baixo Amu Darya era de Khiva; o centro do Kyzylkum, de Bukhara. O bloco 1815-1839 tinha deixado essas terras com a Rússia
+T=comum('Quirguizes do norte (vale do Chu e Issyk-Kul)','c-imperio-russo',1815,box(70,40.5,75,43)); QN=(76.0,42.75); KK=(70.94,40.53)
+passa(T,'imperio-russo',QN,1815,1820); passa(T,'imperio-russo',KK,1821,1863)
+KM=T.intersection(box(72,40.5,75,42.25)); passa(KM,'imperio-russo',KK,1864,1875)
+passa(comum('Canato de Khiva','c-imperio-russo',1815),'imperio-russo',(60.36,41.38),1815,1872)
+passa(comum('Emirado de Bukhara','c-imperio-russo',1815),'imperio-russo',(64.42,39.77),1815,1867)
+# Zhambyl (Aulie-Ata): do Zhuz Sênior até Kokand fazer o forte, por volta de 1821
+passa(comum('Zhuz Sênior cazaque','c-canato-de-kokand',1815),'canato-de-kokand',(77.0,43.3),1815,1820)
+# norte da Índia: o que a Companhia tomou dos maratas em 1803 (Orissa, Doab, Bundelkhand)
+G=comum('Índia (Companhia Britânica das Índias Orientais)','c-confederacao-maratha',1815); CAL=(88.0,23.2)
+passa(G,'confederacao-maratha',CAL,1815,1816); passa(G,'confederacao-maratha-terceira-guerra-anglo-maratha',CAL,1817,1817)
+# terra dos Crows: independente até as reservas; o bloco seguinte só a desenhava de 1851 em diante
+G=comum('Crows','c-estados-unidos',1815); muda('estados-unidos',1815,1850,G); CROW=next(f for f in F3 if NM[f['e']]=='Crows' and f['y1']==B1); B.append(dict(CROW,e='c-crows',y0=1815,y1=1850,g=G))
+# Kigezi: os desenhos de Ruanda e Ankole se cruzavam; fica com Ankole
+for f in B+F3:
+    if E.get(f['e'],{}).get('nomes',[[0,0,NM.get(f['e'],'')]])[0][2]=='Reino de Ruanda':
+        k=[h['g'] for h in B+F3 if (NM.get(h['e']) or E[h['e']]['nomes'][0][2])=='Reino de Ankole' and h['y0']<=f['y1'] and h['y1']>=f['y0']]
+        if k: f['g']=_p(f['g'].buffer(0).difference(unary_union(k)))
+# nações do Sudeste dos Estados Unidos: as cessões são dos tratados do outono de 1816; em 1815 vale a terra de 1814
+for n in('Nação Choctaw','Nação Chickasaw','Nação Cherokee'):
+    k=next(e for e,v in E.items() if v['nomes'][0][2]==n); g=_n(n,B1)
+    for h in list(B):
+        if h['y0']>1815 or h['y1']<1815 or h['e'][:2]!='c-': continue
+        if h['e']==k: q=g
+        elif h['z']: q=h['g'].buffer(0).difference(g)
+        else: continue
+        if h['y1']>1815: B.append(dict(h,y0=1816))
+        h.update(y1=1815,g=q)
+# situações deste bloco que seguem depois de 1814 (o bloco seguinte não as tinha): {nome: último ano em 31/dez}
+ESTENDE={'Reino de Pagaruyung (Minangkabau)':1820,'Reino de Kutch':1818,'Wyandots, shawnees e odawas':1816,'Kickapoos':1818,'Reino Nupe':1829,'Estados rajaputes das colinas do Punjab':1839}
+for f in list(F3):
+    n=NM[f['e']]
+    if n in ESTENDE and f['y1']==B1:
+        F3.append(dict(f,y0=B1+1,y1=ESTENDE[n],z=1)); b=ESTENDE.pop(n)
+        for h in list(B):   # outra zona por cima da mesma terra: perde esta parte
+            if not h['z'] or h['y1']<=B1 or h['y0']>b or not h['g'].intersects(f['g']): continue
+            g=h['g'].buffer(0).difference(f['g'].buffer(0))
+            if g.area>h['g'].area-1e-3: continue
+            print('zona cortada',n,'<-',h['e'],h['y0'],h['y1'],round(h['g'].area-g.area,2))
+            if h['y1']>b: B.append(dict(h,y0=b+1))
+            if g.area<.02: B=[x for x in B if x is not h]
+            else: h.update(y1=min(b,h['y1']),g=g)
+assert not ESTENDE,ESTENDE
+assert vistos==set(DESDE),set(DESDE)-vistos
+E={k:dict(v) for k,v in E.items()}; de31={v['nomes'][0][2]:k for k,v in E.items() if k[:2]=='c-'}
+# ---- a divisão do mundo: só formas de algum ano em que o chão difere do mapa atual
+chave={n:k for k,n in NM.items()}; usados=set(); semt=set(); antigos=[]
+def ent(n):
+    e=de31.get(n) or 'c-'+chave[n][2:]; assert e not in E or E[e]['nomes'][0][2]==n,(e,n); return e
+for f in F3:
+    n=NM[f['e']]
+    if f['y0']>B1 or any(y in US[n] for y in range(f['y0'],f['y1']+1)): B.append(dict({k:f[k] for k in 'y0 y1 c f g z'.split()},e=ent(n))); usados.add(n)
+# corredor que o traçado de Puelmapu abria até o Paraná: Rosário, San Nicolás e o sul de Entre Ríos nunca saíram das províncias
+PU='puelmapu-mapuches-ranqueles-e-tehuelches'; from shapely.geometry import Polygon
+RP=[(-60.7,-31.8),(-60.6,-32.5),(-60.55,-32.95),(-60.2,-33.3),(-59.6,-33.65),(-59.2,-33.9)]
+passa(Polygon(RP+[(-59.0,-31.8)]),PU,(-59.0,-32.6),1800,1868)
+passa(Polygon([(-62.0,-31.8),(-60.7,-31.8),(-60.6,-32.5),(-60.55,-32.95),(-60.25,-33.28),(-61.0,-33.75),(-61.5,-33.75),(-62.1,-33.3)]),PU,(-60.75,-32.95),1800,1868)
+passa(Polygon([(-60.25,-33.28),(-59.6,-33.65),(-59.2,-33.9),(-60.2,-34.45),(-60.9,-34.3),(-61.0,-33.75)]),PU,(-60.0,-33.75),1800,1868)
+fora=lambda n,y:min((abs(z-y),z) for z in ER if n in ER[z])[1]; por={}
+for n in sorted(usados):
+    e=ent(n); x=E.get(e); an=sorted({y for f in B if f['e']==e for y in range(f['y0'],f['y1']+1) if y<=B1 or not x})
+    if n in FI:
+        t,sit,b,art=FI[n]; band={y:next((ER[y][m][0] for m in b[1:].split('/') if m in ER[y]),None) if b[0]=='=' else b for y in an}; assert all(band.values()),(n,band)
+        v=dict(nomes=[[-9999,9999,n]],sit=sit,fontes=['Wikipedia: '+art],band=junta(band),t=junta({y:t for y in an}),forma=None)
+    elif x and not any(n in ER[z] for z in ER):   # nome criado num bloco seguinte: vale a ficha de lá, com o valor do primeiro ano
+        v=dict(nomes=[[-9999,9999,n]],sit=x['sit'],fontes=list(x['fontes']),forma=None,**{k:junta({y:x[k][0][2] for y in an}) for k in('band','t','dono') if x.get(k)}); antigos.append(n)
+    else:
+        w={y:ER[y].get(n) or ER[fora(n,y)][n] for y in an}; l=LT.get(n,[]); t={}
+        for y in an:
+            q=min(l,key=lambda s:max(s[0]-y,y-s[1],0),default=None)
+            if q: t[y]=q[2]
+        if not t: t={y:FT[n] for y in an} if n in FT else semt.add(n) or {}
+        v=dict(nomes=[[-9999,9999,n]],sit='',dono=junta({y:x_[1] for y,x_ in w.items()}),fontes=['nome, bandeira e governo do mapa atual do app'],band=junta({y:x_[0] for y,x_ in w.items()}),t=junta(t),forma=None)
+    if x:
+        for q in(x,v):
+            if n in FI and not q.get('dono',1): del q['dono']   # sem dono no mapa do app: vale a situação escrita
+        if ('dono' in x)!=('dono' in v):   # um lado com situação escrita, o outro com dono do mapa do app
+            for q in(x,v):
+                if 'dono' not in q: q['dono']=[[a,b,q['sit']] for a,b,_ in q['t']]
+        for k in('band','t','dono'):
+            if k in v: v[k]=cola(v[k],x.get(k))
+        for k in('l','c','lp','r'):
+            if k in x: v[k]=x[k]
+        if n in FI: v['sit']=x['sit'] if n in FI and x['sit']==FI[n][1] else FI[n][1]
+        v['fontes']=list(dict.fromkeys(v['fontes']+x['fontes']))
+    E[e]=v; por[n]=v
+# ---- líderes e religião dos territórios novos
+L={}
+for l in open('lideres36.txt'):
+    if l[0]=='#': continue
+    n,a,b,q,c,art=l.rstrip('\n').split('|')
+    for k,v in(('l',q),('c',c),('lp','|en:'+art)): L.setdefault(n,{}).setdefault(k,[]).append([int(a),int(b),v])
+for n,d in L.items():
+    for k,v in d.items(): por[n][k]=cola(v,por[n].get(k))
+rel={}
+for a in (B33+'religiao35.txt','religiao36.txt'):   # a do bloco seguinte vale também para os nomes que já existiam
+    for l in open(a):
+        if l[0]=='#': continue
+        r,N=l.rstrip('\n').split('|')
+        for n in re.split(r';(?! )',N):
+            assert n in por or a[0]=='/',n
+            if n in por: rel[n]=r
+for n,r in rel.items(): por[n]['r']=cola([[A,max(B1,por[n]['t'][-1][1]) if not por[n].get('r') else B1,r]],por[n].get('r'))
+print('sem forma de Estado',sorted(semt)); vivos={f['e'] for f in B}; assert vivos<=set(E); E={k:v for k,v in E.items() if k in vivos}
+print('fichas do bloco seguinte:',antigos); print('fichas que continuam depois de 1814:',len([n for n in usados if n in de31]))
+# ---- terras sem limite combinado (desertos, tribos, povos, emirados): linha solta até 1918; finaliza.py mantém firme o trecho que segue uma fronteira conhecida
+SOLTAS=re.compile(r"^(Povos |Tribos |Clãs |Chefaturas |Tuaregues|Tuat|Emirados? (de Adrar|mouros|de Négede|de Jabal|de Asir)|Imamato do Iêmen|Sultanatos? (do Sul da Arábia|de Ili|dos Majeerteen|de Hobyo|de Sulu)|Estados (da Trégua|Shan|Karenni)|Karategin|Shughnan|Pamir|Cafiristão|Áreas tribais|Kuwait|Jarais|Sacalavas|Maguindanao|Reino Pondo|Xhosas|Puelmapu|Wallmapu|Gran Chaco|Mashco|Yaminawa|Yine|Chan Santa|Contestado|Rio de Oro|Comancheria|Quirguizes|Canatos uzbeques|Principado de Candaar|Kharan|Imamato do Cáucaso|Tihama|Cabília|Emirado de Abd|Fezzan|Namas|Transorânia|Faixa do Nueces|Hereros|Reinos|Reino dos makololos|Zhuz|Baixo Syr|Médio Syr|Canato de (Kokand|Khiva)|Emirado de Bukhara|Circássia|Império Sikh|Ilhas Andamão)")
+SOLTAS2=re.compile(r"^(Al-Hasa|Assam|Betsimi|Chechênia|Horda de Bukey|Muang Phuan|Colúmbia|Território do Noroeste \(postos|Nova Caledônia|Reino (Ahom|de (Cachar|Jaintia|Siquim|Vientiane|Manipur|Lombok|Ladakh)|Merina|Zulu|Basoto|Mosquito|Tonga)|Manipur|Império Durrani|Emirado de (Diriyah|Herat)|Négede|Ha'il|Afeganistão|Sudão Egípcio|Sultanato Funje|Suazilândia|Xeicados|Baltistão|Canatos? cazaq|Sultanato de Banjar|Cáucaso do Norte|Transvaal|Império de Oió|Reinos rajputes|Amirados do Sind)")   # só até 1814
+IND={e for e,v in E.items() if any(x[2]=='Povos indígenas' for x in v.get('t',[]))}   # terras de povos indígenas: nunca tiveram linha combinada
+for f in B:
+    if f['c']==2 and f['e'][:2]=='c-' and (f['y0']<=1918 and f['e'] in IND or f['y1']<=B1 and SOLTAS2.match(E[f['e']]['nomes'][0][2])): f['c']=0
+q=0
+for f in B:
+    if f['y0']<=1918 and f['c']==2 and f['e'][:2]=='c-' and SOLTAS.match(E[f['e']]['nomes'][0][2]): f['c']=0; q+=1
+# de onde veio a linha, quando não é do Natural Earth nem do OpenHistoricalMap
+CLIO=re.compile(r'^(Emirado de (Négede|Jabal Shammar)|Reino Merina|Principado da Bulgária|Rumélia Oriental|Império Sikh|Imamato do Cáucaso)')
+for f in B:
+    if f['y0']<=1899 and f['f'].startswith('Natural Earth') and CLIO.match(E[f['e']]['nomes'][0][2]): f['f']+=' + Cliopatria'
+print('linha solta em mais',q,'formas')
+pickle.dump((B,E),open('bloco.pkl','wb')); print(len(B),'formas',len(E),'entidades')

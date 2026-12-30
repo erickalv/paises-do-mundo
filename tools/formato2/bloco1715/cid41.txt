@@ -1,0 +1,169 @@
+Milão 9.19 45.46|1715 Monarquia;1724 Monarquia;1732 Monarquia
+Pavia 9.16 45.19|1715 Monarquia;1732 Monarquia
+Novara 8.62 45.45|1715 Monarquia;1732 Monarquia
+Mortara 8.74 45.25|1715 Reino da Sic;1719 Reino da Sic;1720 Reino da Sard;1732 Reino da Sard
+Alessandria 8.61 44.91|1715 Reino da Sic;1719 Reino da Sic;1720 Reino da Sard;1732 Reino da Sard
+Vigevano 8.86 45.32|1715 Monarquia;1732 Monarquia
+Turim 7.69 45.07|1715 Reino da Sic;1719 Reino da Sic;1720 Reino da Sard;1732 Reino da Sard
+Chambéry 5.92 45.57|1715 Reino da Sic;1719 Reino da Sic;1720 Reino da Sard;1732 Reino da Sard
+Nice 7.26 43.7|1715 Reino da Sic;1719 Reino da Sic;1720 Reino da Sard;1732 Reino da Sard
+Cagliari 9.11 39.22|1715 Monarquia;1716 Monarquia;1717 Sardenha (oc;1719 Sardenha (oc;1720 Reino da Sard;1732 Reino da Sard
+Sassari 8.56 40.73|1715 Monarquia;1717 Sardenha (oc;1719 Sardenha (oc;1720 Reino da Sard
+Palermo 13.36 38.12|1715 Reino da Sic;1717 Reino da Sic;1718 Sicília (oc;1719 Sicília (oc;1720 Monarquia;1732 Monarquia
+Messina 15.55 38.19|1715 Reino da Sic;1717 Reino da Sic;1718 Sicília (ocupação esp;1719 Sicília (ocupação aus;1720 Monarquia
+Siracusa 15.28 37.08|1717 Reino da Sic;1718 Reino da Sic;1719 Sicília (ocupação aus;1732 Monarquia
+Nápoles 14.27 40.85|1715 Monarquia;1732 Monarquia
+Bari 16.87 41.1|1715 Monarquia;1732 Monarquia
+Parma 10.33 44.8|1715 Ducado de Parma (Far;1730 Ducado de Parma (Far;1731 Ducado de Parma (Car;1732 Ducado de Parma (Car
+Módena 10.93 44.65|1715 Ducado de Mód;1732 Ducado de Mód
+Guastalla 10.65 44.92|1715 Ducado de Gua;1732 Ducado de Gua
+Mântua 10.79 45.16|1715 Monarquia;1732 Monarquia
+Gênova 8.93 44.41|1715 República de Gên;1732 República de Gên
+Bastia 9.45 42.7|1715 República de Gên;1732 República de Gên
+Corte 9.15 42.31|1715 República de Gên;1729 República de Gên;1730 Córsega (rev;1731 Córsega (rev;1732 República de Gên
+Orbetello 11.21 42.46|1715 Monarquia;1732 Monarquia
+Nancy 6.18 48.69|1715 Ducado da Lor;1732 Ducado da Lor
+Montbéliard 6.8 47.51|1715 Principado de Mont;1722 Principado de Mont;1723 Condado de Mont;1732 Condado de Mont
+Bruxelas 4.35 50.85|1715 Países Baixos do Sul;1716 Monarquia;1732 Monarquia
+Gante 3.72 51.05|1715 Países Baixos do Sul;1716 Monarquia
+Ypres 2.89 50.85|1715 Países Baixos do Sul;1716 Monarquia
+Namur 4.87 50.47|1715 Países Baixos do Sul;1716 Monarquia
+Luxemburgo 6.13 49.61|1715 Países Baixos do Sul/Monarquia;1716 Monarquia;1732 Monarquia
+Maastricht 5.69 50.85|1715 República das Sete;1732 República das Sete
+Bergen_op_Zoom 4.29 51.49|1715 República das Sete;1732 República das Sete
+Stralsund 13.08 54.31|1715 Pomerânia Sueca (oc;1720 Pomerânia Sueca (oc;1721 Pomerânia Sueca;1732 Pomerânia Sueca
+Szczecin 14.55 53.43|1715 Pomerânia (oc;1719 Pomerânia (oc;1720 Reino da Prús;1732 Reino da Prús
+Wismar 11.46 53.89|1715 Wismar (Su;1716 Wismar (oc;1720 Wismar (oc;1721 Wismar (Su;1732 Wismar (Su
+Kiel 10.13 54.32|1715 Holstein-Gott;1719 Holstein-Gott;1720 Ducado de Hol;1732 Ducado de Hol
+Bremen_Stade 9.47 53.6|1715 Eleitorado de Han;1732 Eleitorado de Han
+Hanau 8.92 50.13|1715 Condado de Han;1732 Condado de Han
+Weimar 11.33 50.98|1715 Ducado de Saxe-Weimar;1732 Ducado de Saxe-Weimar
+Eisenach 10.32 50.98|1715 Ducado de Saxe-Eis;1732 Ducado de Saxe-Eis
+Philippsburg 8.45 49.23|1715 Principado-Bispado de Esp;1732 Principado-Bispado de Esp
+Kehl 7.81 48.57|1715 Margraviato de Baden;1732 Margraviato de Baden
+Friburgo 7.85 47.99|1715 Monarquia;1732 Monarquia
+São_Petersburgo 30.31 59.94|1715 Íngria (oc;1720 Íngria (oc;1721 Império Russo;1732 Império Russo
+Moscou 37.62 55.75|1715 Czarado;1720 Czarado;1721 Império Russo;1732 Império Russo
+Kazan 49.12 55.79|1715 Czarado;1721 Império Russo
+Tobolsk 68.25 58.2|1715 Czarado;1721 Império Russo
+Riga 24.1 56.95|1715 Estônia e Liv;1720 Estônia e Liv;1721 Império Russo;1732 Império Russo
+Tallinn 24.75 59.44|1715 Estônia e Liv;1721 Império Russo
+Helsinque 24.94 60.17|1715 Finlândia (oc;1720 Finlândia (oc;1721 Suécia;1732 Suécia
+Turku 22.27 60.45|1715 Finlândia (oc;1721 Suécia
+Vyborg 28.75 60.71|1715 Finlândia (oc;1720 Finlândia (oc;1721 Império Russo;1732 Império Russo
+Savonlinna 28.88 61.87|1715 Finlândia (oc;1721 Suécia;1732 Suécia
+Hamina 27.2 60.57|1721 Suécia;1732 Suécia
+Belgrado 20.46 44.81|1715 Império Oto;1716 Império Oto;1717 Belgrado;1718 Monarquia;1732 Monarquia
+Timișoara 21.23 45.75|1715 Império Oto;1716 Banato;1717 Banato;1718 Monarquia;1732 Monarquia
+Kragujevac 20.92 44.02|1715 Império Oto;1716 Império Oto;1718 Monarquia;1732 Monarquia
+Craiova 23.8 44.32|1715 Principado da Val;1717 Principado da Val;1718 Monarquia;1732 Monarquia
+Bucareste 26.1 44.43|1715 Principado da Val;1732 Principado da Val
+Iași 27.59 47.16|1715 Principado da Mol;1732 Principado da Mol
+Nafplio 22.8 37.57|1715 Império Oto;1732 Império Oto
+Corfu 19.92 39.62|1715 República de Ven;1732 República de Ven
+Lêucade 20.7 38.83|1715 Império Oto;1716 República de Ven;1732 República de Ven
+Preveza 20.75 38.96|1716 Império Oto;1717 República de Ven;1732 República de Ven
+Kythira 23.0 36.2|1715 Império Oto;1717 Império Oto;1718 República de Ven;1732 República de Ven
+Imotski 17.21 43.45|1715 Império Oto;1716 Império Oto;1717 República de Ven;1732 República de Ven
+Perth -3.43 56.4|1715 Escócia (lev;1716 Reino da Grã;1732 Reino da Grã
+Edimburgo -3.2 55.94|1715 Reino da Grã;1732 Reino da Grã
+Inverness -4.22 57.48|1715 Reino da Grã;1732 Reino da Grã
+San_Sebastián -1.98 43.32|1715 Reino da Esp/Espanha;1718 Reino da Esp/Espanha;1719 Guipúscoa;1720 Reino da Esp/Espanha
+Barcelona 2.17 41.39|1715 Reino da Esp/Espanha;1732 Reino da Esp/Espanha
+Maó 4.27 39.89|1715 Minorca (brit;1732 Minorca (brit
+Nikopol 34.4 47.57|1715 Sich;1732 Sich
+Azov 39.42 47.11|1715 Azov (fort;1732 Azov (fort
+Tbilisi 44.79 41.72|1715 Reinos de Kartli e Kakheti (vassalos da P;1722 Reinos de Kartli e Kakheti (vassalos da P;1723 Reinos de Kartli e Kakheti (vassalos oto;1732 Reinos de Kartli e Kakheti (vassalos oto
+Yerevan 44.51 40.18|1715 Pérsia;1723 Pérsia;1724 Leste do Cáu;1732 Leste do Cáu
+Ganja 46.36 40.68|1715 Pérsia;1724 Pérsia;1725 Leste do Cáu;1732 Leste do Cáu
+Kapan 46.41 39.2|1715 Pérsia;1722 Siunique;1729 Siunique;1730 Leste do Cáu
+Şamaxı 48.64 40.63|1715 Pérsia;1720 Pérsia;1721 Shirvan;1722 Shirvan;1723 Leste do Cáu;1732 Leste do Cáu
+Derbent 48.29 42.06|1715 Pérsia;1721 Pérsia;1722 Costa do Cás;1732 Costa do Cás
+Baku 49.87 40.41|1715 Pérsia;1722 Pérsia;1723 Costa do Cás;1732 Costa do Cás
+Rasht 49.58 37.28|1715 Pérsia;1721 Pérsia;1722 Guil/Costa;1731 Guil/Costa;1732 Pérsia
+Tabriz 46.29 38.08|1715 Pérsia;1724 Pérsia;1725 Oeste da P;1729 Oeste da P;1730 Pérsia;1731 Oeste da P;1732 Pérsia
+Hamadã 48.51 34.8|1723 Pérsia;1724 Oeste da P;1729 Oeste da P;1730 Pérsia;1731 Oeste da P;1732 Pérsia
+Isfahan 51.67 32.65|1715 Pérsia;1721 Pérsia;1722 Império Hot;1728 Império Hot;1729 Pérsia;1732 Pérsia
+Shiraz 52.54 29.6|1715 Pérsia;1723 Pérsia;1724 Império Hot;1729 Império Hot;1730 Pérsia
+Teerã 51.40 35.69|1715 Pérsia;1724 Pérsia;1725 Império Hot;1728 Império Hot;1729 Pérsia
+Kerman 57.08 30.28|1715 Pérsia;1721 Pérsia;1732 Pérsia
+Gorgan 54.44 36.84|1715 Pérsia;1732 Pérsia
+Mashhad 59.6 36.3|1715 Pérsia;1721 Pérsia;1722 Mashhad;1725 Mashhad;1726 Pérsia;1732 Pérsia
+Herat 62.2 34.35|1715 Pérsia;1716 Sultanato Sad;1728 Sultanato Sad;1729 Pérsia;1730 Sultanato Sad;1731 Sultanato Sad;1732 Pérsia
+Kandahar 65.7 31.62|1715 Kandahar;1721 Kandahar;1722 Império Hot;1724 Império Hot;1725 Kandahar;1732 Kandahar
+Cabul 69.17 34.53|1715 Império Mog;1732 Império Mog
+Hyderabad 78.47 17.38|1715 Império Mog;1723 Império Mog;1724 Estado de Hyd;1732 Estado de Hyd
+Machilipatnam 81.14 16.19|1715 Império Mog;1723 Império Mog;1724 Estado de Hyd
+Murshidabad 88.27 24.18|1715 Império Mog;1716 Império Mog;1717 Nababado de Ben;1732 Nababado de Ben
+Cuttack 85.88 20.46|1715 Império Mog;1717 Nababado de Ben;1732 Nababado de Ben
+Patna 85.14 25.6|1715 Império Mog;1732 Nababado de Ben/Império Mog
+Lucknow 80.95 26.85|1715 Império Mog;1721 Império Mog;1722 Awadh;1732 Awadh
+Benares 82.97 25.32|1715 Império Mog;1727 Império Mog;1728 Awadh;1732 Awadh
+Bharatpur 77.49 27.22|1715 Império Mog;1721 Império Mog;1722 Reino de Bha;1732 Reino de Bha
+Pune 73.86 18.52|1715 Confederação Mar;1732 Confederação Mar
+Nashik 73.79 20.0|1715 Império Mog;1718 Império Mog;1719 Confederação Mar;1732 Confederação Mar
+Surat 72.83 21.2|1715 Império Mog;1732 Império Mog
+Bharuch 72.99 21.7|1715 Império Mog;1732 Império Mog
+Trivandrum 76.94 8.52|1715 Reino de Ven;1728 Reino de Ven;1729 Reino de Tra;1732 Reino de Tra
+Ramanathapuram 78.83 9.37|1715 Reino de Ram;1729 Reino de Ram;1730 Reinos mar;1732 Reinos mar
+Sambalpur 83.97 21.47|1715 Reino de Sam;1732 Reino de Sam;1770 Reino de Sam
+Balangir 83.49 20.72|1715 Reino de Sam;1732 Reino de Sam;1745 Reino de Sam;1770 Reino de Sam
+Bhawanipatna 83.16 19.91|1715 Reino de Kal;1732 Reino de Kal;1750 Reino de Kal;1755 Confederação Mar
+Lhasa 91.1 29.65|1715 Canato Kho;1716 Canato Kho;1717 Tibete;1719 Tibete;1720 Império Qing;1732 Império Qing
+Xining 101.77 36.62|1715 Império Qing;1732 Império Qing
+Golmud 94.9 36.4|1715 Canato Kho;1717 Kokonor;1723 Kokonor;1724 Império Qing;1732 Império Qing
+Yining 81.33 43.92|1715 Canato Zun;1732 Canato Zun
+Tashkent 69.25 41.3|1715 Canato Caz;1717 Canato Caz;1718 Zhuz Sên;1722 Zhuz Sên;1723 Tashkent;1732 Tashkent
+Petropavl 69.15 54.0|1715 Canato Caz/Czar;1718 Zhuz Médio caz/Czar;1732 Zhuz Médio caz
+Aktobe 57.2 50.28|1715 Canato Caz;1718 Zhuz Júnior cazaque;1730 Zhuz Júnior cazaque;1731 Zhuz Júnior cazaque (sob;1732 Zhuz Júnior cazaque (sob
+Chiang_Mai 98.99 18.79|1715 Lan Na (vas;1726 Lan Na (vas;1727 Lan Na (Ch;1732 Lan Na (Ch
+Siak 102.05 0.8|1715 Sultanato de Joh;1722 Sultanato de Joh;1723 Sultanato de Sia;1732 Sultanato de Sia
+Surabaia 112.7 -7.3|1715 Sultanato de Mat;1717 Leste de J;1718 Leste de J;1719 Sultanato de Mat;1732 Sultanato de Mat
+Malang 112.63 -7.98|1715 Sultanato de Mat;1717 Leste de J;1722 Leste de J;1723 Sultanato de Mat;1732 Sultanato de Mat
+Surakarta 110.83 -7.57|1715 Sultanato de Mat;1732 Sultanato de Mat
+Vĩnh_Long 105.97 10.25|1715 Reino do Cam;1731 Reino do Cam;1732 Cochinchina;1749 Cochinchina
+Cần_Thơ 105.78 10.04|1715 Reino do Cam;1732 Reino do Cam;1738 Reino do Cam;1739 Cochinchina;1749 Cochinchina
+Ouidah 2.09 6.4|1715 Reino de Uid;1726 Reino de Uid;1727 Reino do Dao;1732 Reino do Dao
+Allada 2.15 6.66|1715 Reino de All;1723 Reino de All;1724 Reino do Dao;1732 Reino do Dao
+Nsawam -0.35 5.81|1715 Reino de Akw;1729 Reino de Akw;1730 Estados ak;1732 Estados ak
+Labé -12.28 11.32|1715 Povos;1724 Povos;1725 Imamato/Fut;1732 Imamato/Fut
+Mombaça 39.67 -4.05|1715 Mascate;1727 Mascate;1728 Mombaça (Por;1729 Mascate;1732 Mascate
+Maputo 32.57 -25.96|1721 Baía de Lou;1729 Baía de Lou
+Orã -0.64 35.7|1715 Regência de Arg;1731 Regência de Arg;1732 Orã
+Hofuf 49.59 25.38|1715 Emirado de Bani;1732 Emirado de Bani;1749 Emirado de Bani
+Aden 45.03 12.79|1715 Imamato;1727 Imamato;1728 Sultanatos;1732 Sultanatos
+Tiberíades 35.53 32.79|1715 Império Oto;1729 Império Oto;1730 Galileia;1732 Galileia
+Riad 46.72 24.63|1715 Tribos;1732 Tribos
+Savannah -81.09 32.08|1715 Nação Creek;1732 Nação Creek
+Charleston -79.93 32.78|1715 Colônias;1731 Colônias;1732 Treze
+Boston -71.06 42.36|1715 Colônias;1731 Colônias;1732 Treze
+Natchez -91.4 31.56|1715 Natchez;1730 Natchez;1731 Luisiana;1732 Luisiana
+Pensacola -87.2 30.42|1715 Fl/Vice-Reino da Nova;1718 Fl/Vice-Reino da Nova;1719 Pensacola;1721 Pensacola;1722 Fl/Vice-Reino da Nova
+Nassau -77.35 25.06|1715 Bahamas (sem;1717 Bahamas (sem;1718 Índias Ocidentais Brit;1732 Índias Ocidentais Brit
+Christiansted -64.7 17.74|1715 Santa Cruz (Fr;1732 Santa Cruz (Fr
+Bogotá -74.08 4.61|1715 Vice-Reino do Peru;1717 Vice-Reino do Peru;1718 Vice-Reino de Nova Gr;1723 Vice-Reino de Nova Gr;1724 Vice-Reino do Peru;1732 Vice-Reino do Peru
+Quito -78.5 -0.2|1717 Vice-Reino do Peru;1718 Vice-Reino de Nova Gr;1723 Vice-Reino de Nova Gr;1724 Vice-Reino do Peru
+Caracas -66.9 10.48|1715 Províncias da V;1718 Vice-Reino de Nova Gr;1723 Vice-Reino de Nova Gr;1724 Províncias da V;1732 Províncias da V
+Montevidéu -56.2 -34.88|1723 Montevidéu;1724 Vice-Reino do Peru;1732 Vice-Reino do Peru
+Colônia_do_Sacramento -57.84 -34.47|1715 Vice-Reino do Peru;1716 Colônia do Sac;1732 Colônia do Sac
+Assunção -57.6 -25.3|1715 Vice-Reino do Peru;1721 Vice-Reino do Peru;1722 Paraguai (rev;1724 Paraguai (rev;1725 Vice-Reino do Peru;1729 Vice-Reino do Peru;1730 Paraguai (rev;1732 Paraguai (rev
+Rosário -60.65 -32.95|1715 Vice-Reino do Peru;1732 Vice-Reino do Peru;1749 Vice-Reino do Peru
+Cuiabá -56.1 -15.6|1719 Estado do Bra;1732 Estado do Bra
+Vila_Boa_de_Goiás -50.14 -15.93|1715 Povos;1725 Povos;1726 Estado do Bra;1732 Estado do Bra
+Nuuk -51.74 64.18|1715 Groenlândia (in;1721 Groenlândia;1732 Groenlândia
+Rajpipla 73.5 21.87|1715 Império Mog;1718 Império Mog;1719 Confederação Mar;1732 Confederação Mar
+Gurramkonda 78.58 13.78|1715 Nababado de Cud;1732 Nababado de Cud;1745 Nababado de Cud
+Brod 18.0 45.1|1715 Império Oto/Monarquia;1717 Império Oto/Monarquia;1718 Monarquia;1732 Monarquia
+Gooty 77.65 15.12|1715 Império Mog;1723 Império Mog;1724 Nababado de Cud/Nababado de Sira/Estado de Hyd/Nababado do Carn;1732 Nababado de Cud/Nababado de Sira/Estado de Hyd/Nababado do Carn
+Kyiv 30.52 50.45|1715 Czarado;1721 Império Russo;1732 Império Russo
+Kharkiv 36.23 49.99|1715 Czarado;1721 Império Russo;1732 Império Russo
+Orenburg 55.1 51.77|1715 Czarado;1721 Império Russo;1732 Império Russo
+Midnapore 87.32 22.42|1715 Império Mog;1717 Nababado de Ben;1732 Nababado de Ben
+Filadélfia -75.16 39.95|1715 Colônias;1731 Colônias;1732 Treze
+Swellendam 20.44 -34.02|1715 Povos coi;1724 Povos coi;1725 Colônia do Cabo;1732 Colônia do Cabo
+San_Antonio -98.49 29.42|1715 Lipan;1716 Vice-Reino da Nova;1732 Vice-Reino da Nova
+Áden 45.0 12.79|1715 Imamato;1727 Imamato;1728 Sultanatos;1732 Sultanatos
+Varanasi 83.0 25.32|1715 Império Mog;1727 Império Mog;1728 Awadh
+Hyderabad_Decão 78.47 17.38|1715 Império Mog;1723 Império Mog;1724 Estado de Hyd
+Beaufort -80.67 32.43|1715 Colônias/Nação Creek;1732 Treze/Nação Creek
+Georgetown_SC -79.29 33.38|1715 Colônias;1732 Treze

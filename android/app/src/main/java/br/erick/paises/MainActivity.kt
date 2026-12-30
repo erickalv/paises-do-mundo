@@ -8,7 +8,6 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.ui.semantics.liveRegion
-import androidx.compose.ui.semantics.paneTitle
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -100,7 +99,6 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.viewinterop.AndroidView
 import androidx.compose.material3.Text
-import androidx.compose.material3.LinearProgressIndicator
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
@@ -113,6 +111,7 @@ class MainActivity : ComponentActivity() {
     /** true once the data is read and the globe exists (the data is read on a background thread when the app opens) */
     private var ready = false
     private var resumed = false
+    private var mapLoad: Thread? = null
 
     override fun onCreate(savedInstanceState: Bundle?) {
         Reporter.installCrashHandler(applicationContext)
@@ -126,16 +125,19 @@ class MainActivity : ComponentActivity() {
             VOYAGES = loadVoyages(this)
             val loaded = try { load() } catch (t: Throwable) { main.post { throw t }; return@Thread }
             main.post { if (!isDestroyed) start(loaded.first, loaded.second, loaded.third) }
-            // what the History tab needs (new map, leaders, religion, search list): read now, still in the background. The tab only
-            // opens when this is done, so the screen never waits for it
-            loaded.first.warmHistory()
+            // the History tab opens as soon as its map is read; what only its panels use comes after, still in the background
+            mapLoad?.join()
             main.post { if (ready) model.historyLoaded() }
+            loaded.first.warmLists()
+            main.post { if (ready) { model.listsLoaded(); host.redraw() } }
         }.start()
     }
 
     private fun load(): Triple<GeoData, List<City>, List<HistEvent>> {
         val data = GeoData(this)
         data.without2 = packageName.endsWith(".teste") && intent.getBooleanExtra("semFormato2", false)   // adb shell am start … --ez semFormato2 true
+        // the biggest read, side by side with the rest of the opening: by the first tap in History it is normally done
+        mapLoad = Thread { data.warmMap() }.apply { start() }
         val cities = try {
             val a = org.json.JSONArray(assets.open("cities.json").bufferedReader().use { it.readText() })
             List(a.length()) { i -> a.getJSONObject(i).let { City(it.getString("n"), it.getInt("y"), it.getDouble("lon"), it.getDouble("lat"), it.optInt("y1", Int.MAX_VALUE), it.optString("t").ifEmpty { null }) } }
@@ -293,7 +295,6 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             Column(Modifier.align(Alignment.BottomCenter)) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
-                        model.historyPending -> HistoryLoading()
                         model.mode == Mode.START -> StartSheet(model)
                         model.todayOpen -> TodayPanel(model, host)
                         model.routesOpen -> RoutesPanel(model, host)
@@ -497,19 +498,6 @@ internal fun flagImage(ref: String, big: Boolean = false): ImageBitmap? {
             // flags-big has today's flags only (tools/gen-flags-big.py)
             (if (big) read("flags-big") else null) ?: read("flags")
         }
-    }
-}
-
-/** in place of the History panel while its data is still being read */
-@Composable
-private fun HistoryLoading() {
-    // the pane title makes the screen reader say when the panel comes up
-    Column(Modifier.sheet().padding(Space.l).semantics(mergeDescendants = true) { paneTitle = "Carregando a História"; liveRegion = LiveRegionMode.Polite }) {
-        Text("Carregando a História…", color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold)
-        Spacer(Modifier.height(Space.xs))
-        Text("O mapa aparece assim que ficar pronto.", color = Muted, fontSize = Type.note)
-        Spacer(Modifier.height(Space.m))
-        LinearProgressIndicator(Modifier.fillMaxWidth().clearAndSetSemantics {}, color = Gold, trackColor = Surface2)
     }
 }
 

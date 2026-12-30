@@ -2,7 +2,8 @@
 
 Janela 12° O a 45° E, 34° a 72° N. Dado de teste, **ainda fora do app publicado**. Passo a passo em `tools/formato2/README.md`; decisões em `docs/decisoes/`.
 
-- `europa-1000-1300.json.gz`: as formas. Campos: `e` entidade, `n` nome na fonte, `y0`/`y1` validade, `c` certeza (2 confirmada, 0 não), `f` fonte (ou as duas, quando o mesmo Estado tem uma parte de cada), `r` regra de correção, `m` nome e `d` Estado maior (só nos territórios menores), `p` polígonos (1/100 de grau), `k` pontos em que a linha troca entre firme e solta.
+- `europa-1000-1300.json.gz`: as formas. Campos: `e` entidade, `n` nome na fonte, `y0`/`y1` validade, `c` certeza (2 confirmada, 0 não), `f` fonte (ou as duas, quando o mesmo Estado tem uma parte de cada), `r` regra de correção, `m` nome e `d` Estado maior (só nos territórios menores), `x` forma que passa da janela do piloto e foi completada até a fronteira dela, `p` polígonos (1/100 de grau), `k` pontos em que a linha troca entre firme e solta.
+- `fichas.json`: o que o app usa para os nomes e o toque: lugar do nome em cada ano, área à vista, bandeira, a quem pertence, religião, governo e líder.
 - `nomes.json`: nome de cada entidade em cada período, Wikidata e a quem pertencia.
 - `atributos.json`: religião, governo, líder e bandeira de cada entidade. Religião em 94% da área e governo em 98%; líder em 31% e bandeira em 4%, só o que o app já tinha conferido (o resto fica em branco até a etapa 7).
 - `datas.json`: de onde veio o ano de cada troca. `names-wd.json`: rótulos do Wikidata.

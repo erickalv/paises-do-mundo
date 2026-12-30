@@ -1,0 +1,513 @@
+lat,lon,name,admin1,admin2,cc
+40.9025,20.6525,Pogradec,Korce,Rrethi i Pogradecit,AL
+41.685,20.42889,Peshkopi,Diber,,AL
+41.17944,20.315,Librazhd,Elbasan,Rrethi i Librazhdit,AL
+42.07694,20.42194,Kukes,Kukes,,AL
+40.61861,20.78083,Korce,Korce,Rrethi i Korces,AL
+40.07583,20.13889,Gjirokaster,Gjirokaster,,AL
+41.1125,20.08222,Elbasan,Elbasan,,AL
+41.61028,20.00889,Burrel,Diber,Rrethi i Matit,AL
+40.46667,19.48972,Vlore,Vlore,,AL
+42.06828,19.51258,Shkoder,Shkoder,Rrethi i Shkodres,AL
+41.7675,19.87556,Rreshen,Lezhe,Rrethi i Mirdites,AL
+40.94194,19.705,Lushnje,Fier,Rrethi i Lushnjes,AL
+41.78361,19.64361,Lezhe,Lezhe,,AL
+40.72389,19.55611,Fier,Fier,,AL
+41.32306,19.44139,Durres,Durres,,AL
+40.70583,19.95222,Berat,Berat,Rrethi i Beratit,AL
+44.38605,19.10247,Zvornik,Republika Srpska,,BA
+44.10748,19.29669,Srebrenica,Republika Srpska,Opstina Srebrenica,BA
+12.9591,-2.26075,Yako,Nord,Province du Passore,BF
+13.0725,-3.0694,Tougan,Boucle du Mouhoun,Province du Sourou,BF
+11.78,-0.36972,Tenkodogo,Centre-Est,Province du Boulgou,BF
+11.16972,-1.145,Po,Centre-Sud,Nahouri Province,BF
+13.58278,-2.42158,Ouahigouya,Nord,Province du Yatenga,BF
+12.36566,-1.53388,Ouagadougou,Centre,Kadiogo Province,BF
+12.72939,-3.86305,Nouna,Boucle du Mouhoun,Province de la Kossi,BF
+11.66361,-1.07306,Manga,Centre-Sud,Zoundweogo Province,BF
+12.17864,-0.35103,Koupela,Centre-Est,Kouritenga Province,BF
+12.25263,-2.36272,Koudougou,Centre-Ouest,Province du Boulkiemde,BF
+12.06095,-1.33355,Kombissiri,Centre-Sud,Bazega Province,BF
+13.09167,-1.08444,Kaya,Centre-Nord,Province du Sanmatenga,BF
+11.5,-3.51667,Hounde,High-Basins,Province du Tuy,BF
+13.20776,-2.35893,Gourcy,Nord,Province du Zondoma,BF
+12.06157,0.35843,Fada N'gourma,Est,Province du Gourma,BF
+14.0354,-0.0345,Dori,Sahel,Province du Seno,BF
+14.0994,-1.62554,Djibo,Sahel,Province du Soum,BF
+10.96209,-3.24967,Diebougou,Southwest,Province de la Bougouriba,BF
+12.07305,1.78838,Diapaga,Est,Province de la Tapoa,BF
+12.46338,-3.46075,Dedougou,Boucle du Mouhoun,Province du Mouhoun,BF
+12.66664,-0.57469,Boulsa,Centre-Nord,Province du Namentenga,BF
+11.17715,-4.2979,Bobo-Dioulasso,High-Basins,Province du Houet,BF
+9.88333,-2.91667,Batie,Southwest,Province du Noumbiel,BF
+10.63333,-4.76667,Banfora,Cascades,Province de la Comoe,BF
+10.29917,-3.25083,Gaoua,Southwest,Province du Poni,BF
+8.88649,2.59753,Tchaourou,Borgou,,BJ
+10.62118,1.26651,Tanguieta,Atakora,,BJ
+8.03424,2.4866,Save,Collines,,BJ
+7.92807,1.97558,Savalou,Collines,,BJ
+6.49646,2.60359,Porto-Novo,Queme,,BJ
+9.33716,2.63031,Parakou,Borgou,,BJ
+6.36307,2.08506,Ouidah,Atlantique,,BJ
+9.94009,3.21075,Nikki,Borgou,,BJ
+10.30416,1.37962,Natitingou,Atakora,,BJ
+7.36332,2.59978,Ketou,Plateau,,BJ
+11.13417,2.93861,Kandi,Alibori,,BJ
+9.70853,1.66598,Djougou,Donga,,BJ
+7.75,2.18333,Dassa-Zoume,Collines,,BJ
+7.22097,2.34017,Cove,Zou,,BJ
+6.36536,2.41833,Cotonou,Littoral,,BJ
+7.17826,2.0667,Bohicon,Zou,,BJ
+10.22827,2.66335,Bembereke,Borgou,,BJ
+9.00814,1.6654,Bassila,Donga,,BJ
+11.29845,2.43856,Banikoara,Alibori,,BJ
+6.66547,2.15138,Allada,Atlantique,,BJ
+7.18286,1.99119,Abomey,Zou,,BJ
+6.55799,-5.01769,Toumodi,Lacs,,CI
+8.28333,-7.68333,Touba,Bafing,,CI
+5.89839,-4.82293,Tiassale,Lagunes,,CI
+4.42295,-7.3528,Tabou,Bas-Sassandra,,CI
+4.95384,-6.08531,Sassandra,Bas-Sassandra,,CI
+4.74851,-6.6363,San-Pedro,Bas-Sassandra,,CI
+9.50511,-7.56433,Odienne,Denguele,,CI
+8.05861,-6.18972,Mankono,Worodougou,,CI
+7.41251,-7.55383,Man,Dix-Huit Montagnes,,CI
+9.45803,-5.62961,Korhogo,Savanes,,CI
+8.13728,-5.10095,Katiola,Vallee du Bandama,,CI
+6.54368,-7.4935,Guiglo,Dix-Huit Montagnes,,CI
+5.13553,-5.02396,Grand-Lahou,Lagunes,,CI
+5.2118,-3.73884,Grand-Bassam,Sud-Comoe,,CI
+6.13193,-5.9506,Gagnoa,Fromager,,CI
+9.5928,-5.19449,Ferkessedougou,Savanes,,CI
+6.74202,-7.34918,Duekoue,Dix-Huit Montagnes,,CI
+6.64678,-4.70519,Dimbokro,Lacs,,CI
+7.25957,-8.15498,Danane,Dix-Huit Montagnes,,CI
+6.87735,-6.45022,Daloa,Haut-Sassandra,,CI
+5.32556,-4.37685,Dabou,Lagunes,,CI
+8.36321,-4.42863,Dabakala,Vallee du Bandama,,CI
+9.26927,-2.9951,Bouna,Zanzan,,CI
+7.69385,-5.03031,Bouake,Vallee du Bandama,,CI
+8.0402,-2.80003,Bondoukou,Zanzan,,CI
+6.10694,-3.86194,Adzope,Lagunes,,CI
+5.46779,-3.20711,Aboisso,Sud-Comoe,,CI
+6.72972,-3.49639,Abengourou,Moyen-Comoe,,CI
+7.96111,-6.67306,Seguela,Worodougou,,CI
+5.78556,-6.60833,Soubre,Bas-Sassandra,,CI
+33.10527,6.05796,Touggourt,Ouargla,,DZ
+34.87833,-1.315,Tlemcen,Tlemcen,,DZ
+27.67111,-8.14743,Tindouf,Tindouf,,DZ
+29.26388,0.23098,Timimoun,Adrar,,DZ
+35.40417,8.12417,Tebessa,Tebessa,,DZ
+22.785,5.52278,Tamanrasset,Tamanghasset,,DZ
+26.71576,0.1714,Reggane,Adrar,,DZ
+35.69111,-0.64167,Oran,Oran,,DZ
+33.8,2.86514,Laghouat,Laghouat,,DZ
+26.48333,8.46667,Illizi,Illizi,,DZ
+33.35608,6.86319,El Oued,El Oued,,DZ
+33.68318,1.01927,El Bayadh,El Bayadh,,DZ
+34.67279,3.263,Djelfa,Djelfa,,DZ
+36.365,6.61472,Constantine,Constantine,,DZ
+34.85038,5.72805,Biskra,Biskra,,DZ
+31.61667,-2.21667,Bechar,Bechar,,DZ
+26.96667,1.08333,Aoulef,Adrar,,DZ
+36.7525,3.04197,Algiers,Alger,,DZ
+32.75,-0.58333,Ain Sefra,Wilaya de Naama,,DZ
+27.87429,-0.29388,Adrar,Adrar,,DZ
+45.13333,-0.66667,Blaye,Aquitaine,Departement de la Gironde,FR
+48.83333,-0.88333,Vire,Lower Normandy,Departement du Calvados,FR
+48.8,2.13333,Versailles,Ile-de-France,Departement des Yvelines,FR
+49.09292,1.46332,Vernon,Haute-Normandie,Departement de l'Eure,FR
+47.8,1.06667,Vendome,Centre,Departement du Loir-et-Cher,FR
+48.60313,5.66659,Vaucouleurs,Lorraine,Departement de la Meuse,FR
+49.50881,-1.47047,Valognes,Lower Normandy,Departement de la Manche,FR
+48.3,4.08333,Troyes,Champagne-Ardenne,Departement de l'Aube,FR
+47.38333,0.68333,Tours,Centre,Departement d'Indre-et-Loire,FR
+43.23333,0.08333,Tarbes,Midi-Pyrenees,Departement des Hautes-Pyrenees,FR
+49.38167,3.32361,Soissons,Picardie,Departement de l'Aisne,FR
+48.72047,3.72339,Sezanne,Champagne-Ardenne,Departement de la Marne,FR
+48.2,3.28333,Sens,Bourgogne,Departement de l'Yonne,FR
+49.2,2.58333,Senlis,Picardie,Departement de l'Oise,FR
+47.48333,4.33333,Semur-en-Auxois,Bourgogne,Departement de la Cote-d'Or,FR
+47.26667,-0.08333,Saumur,Pays de la Loire,Departement de Maine-et-Loire,FR
+49.84889,3.28757,Saint-Quentin,Picardie,Departement de l'Aisne,FR
+49.11624,-1.09031,Saint-Lo,Lower Normandy,Departement de la Manche,FR
+45.75,-0.63333,Saintes,Poitou-Charentes,Departement de la Charente-Maritime,FR
+48.93333,2.36667,Saint-Denis,Ile-de-France,Departement de Seine-Saint-Denis,FR
+47.83765,-0.33294,Sable-sur-Sarthe,Pays de la Loire,Departement de la Sarthe,FR
+49.70038,2.78959,Roye,Picardie,Departement de la Somme,FR
+47.66995,6.54139,Roye,Franche-Comte,Departement de la Haute-Saone,FR
+49.44313,1.09932,Rouen,Haute-Normandie,Departement de la Seine-Maritime,FR
+49.51667,4.36667,Rethel,Champagne-Ardenne,Departement des Ardennes,FR
+48.11198,-1.67429,Rennes,Brittany,Departement d'Ille-et-Vilaine,FR
+49.25,4.03333,Reims,Champagne-Ardenne,Departement de la Marne,FR
+48.55,3.3,Provins,Ile-de-France,Departement de Seine-et-Marne,FR
+49.05,2.1,Pontoise,Ile-de-France,Departement du Val-d'Oise,FR
+49.35,0.51667,Pont-Audemer,Haute-Normandie,Departement de l'Eure,FR
+46.58333,0.33333,Poitiers,Poitou-Charentes,Departement de la Vienne,FR
+49.93333,2.93333,Peronne,Picardie,Departement de la Somme,FR
+45.18333,0.71667,Perigueux,Aquitaine,Departement de la Dordogne,FR
+48.85341,2.3488,Paris,Ile-de-France,Paris,FR
+47.90289,1.90389,Orleans,Centre,Departement du Loiret,FR
+48.48333,3.5,Nogent-sur-Seine,Champagne-Ardenne,Departement de l'Aube,FR
+46.98956,3.159,Nevers,Bourgogne,Departement de la Nievre,FR
+49.73315,1.43956,Neufchatel-en-Bray,Haute-Normandie,Departement de la Seine-Maritime,FR
+47.21725,-1.55336,Nantes,Pays de la Loire,Departement de la Loire-Atlantique,FR
+46.56667,3.33333,Moulins,Auvergne,Departement de l'Allier,FR
+48.51667,0.55,Mortagne-au-Perche,Lower Normandy,Departement de l'Orne,FR
+46.33333,2.6,Montlucon,Auvergne,Departement de l'Allier,FR
+49.54518,0.18769,Montivilliers,Haute-Normandie,Departement de la Seine-Maritime,FR
+49.65,2.56667,Montdidier,Picardie,Departement de la Somme,FR
+43.89022,-0.49713,Mont-de-Marsan,Aquitaine,Departement des Landes,FR
+44.01667,1.35,Montauban,Midi-Pyrenees,Departement du Tarn-et-Garonne,FR
+48,2.75,Montargis,Centre,Departement du Loiret,FR
+47.83124,1.69582,Meung-sur-Loire,Centre,Departement du Loiret,FR
+48.53333,2.66667,Melun,Ile-de-France,Departement de Seine-et-Marne,FR
+48.96014,2.87885,Meaux,Ile-de-France,Departement de Seine-et-Marne,FR
+48.3,-0.61667,Mayenne,Pays de la Loire,Departement de la Mayenne,FR
+48.35,0.38333,Mamers,Pays de la Loire,Departement de la Sarthe,FR
+46.3,4.83333,Macon,Bourgogne,Departement de Saone-et-Loire,FR
+49.21667,1.16667,Louviers,Haute-Normandie,Departement de l'Eure,FR
+49.1466,0.22925,Lisieux,Lower Normandy,Departement du Calvados,FR
+45.83153,1.25781,Limoges,Limousin,Departement de la Haute-Vienne,FR
+44.91667,-0.23333,Libourne,Aquitaine,Departement de la Gironde,FR
+48,0.2,Le Mans,Pays de la Loire,Departement de la Sarthe,FR
+48.06667,-0.76667,Laval,Pays de la Loire,Departement de la Mayenne,FR
+49.56667,3.61667,Laon,Picardie,Departement de l'Aisne,FR
+47.86667,5.33333,Langres,Champagne-Ardenne,Departement de la Haute-Marne,FR
+50.37349,2.0382,Hesdin,Nord-Pas-de-Calais,Departement du Pas-de-Calais,FR
+49.48285,1.72471,Gournay-en-Bray,Haute-Normandie,Departement de la Seine-Maritime,FR
+49.28178,1.7801,Gisors,Haute-Normandie,Departement de l'Eure,FR
+47.69332,2.63094,Gien,Centre,Departement du Loiret,FR
+48.35,-1.2,Fougeres,Brittany,Departement d'Ille-et-Vilaine,FR
+49.75787,0.37457,Fecamp,Haute-Normandie,Departement de la Seine-Maritime,FR
+48.89217,-0.19527,Falaise,Lower Normandy,Departement du Calvados,FR
+49.02414,1.15082,Evreux,Haute-Normandie,Departement de l'Eure,FR
+49.05,3.95,Epernay,Champagne-Ardenne,Departement de la Marne,FR
+48.73333,1.36667,Dreux,Centre,Departement d'Eure-et-Loir,FR
+50.15724,2.34019,Doullens,Picardie,Departement de la Somme,FR
+47.31667,5.01667,Dijon,Bourgogne,Departement de la Cote-d'Or,FR
+49.93333,1.08333,Dieppe,Haute-Normandie,Departement de la Seine-Maritime,FR
+43.71032,-1.05366,Dax,Aquitaine,Departement des Landes,FR
+49.25672,2.48477,Creil,Picardie,Departement de l'Oise,FR
+49.05,-1.43333,Coutances,Lower Normandy,Departement de la Manche,FR
+47.41101,2.92528,Cosne-Cours-sur-Loire,Bourgogne,Departement de la Nievre,FR
+43.95816,0.37199,Condom,Midi-Pyrenees,Departement du Gers,FR
+49.41794,2.82606,Compiegne,Picardie,Departement de l'Oise,FR
+48.11121,5.14134,Chaumont,Champagne-Ardenne,Departement de la Haute-Marne,FR
+49.05,3.4,Chateau-Thierry,Picardie,Departement de l'Aisne,FR
+46.81667,1.7,Chateauroux,Centre,Departement de l'Indre,FR
+48.08333,1.33333,Chateaudun,Centre,Departement d'Eure-et-Loir,FR
+48.44685,1.48925,Chartres,Centre,Departement d'Eure-et-Loir,FR
+46.78333,4.85,Chalon-sur-Saone,Bourgogne,Departement de Saone-et-Loire,FR
+48.95393,4.36724,Chalons-en-Champagne,Champagne-Ardenne,Departement de la Marne,FR
+49.30312,-1.24806,Carentan,Lower Normandy,Departement de la Manche,FR
+49.18585,-0.35912,Caen,Lower Normandy,Departement du Calvados,FR
+47.08333,2.4,Bourges,Centre,Departement du Cher,FR
+50.71667,1.61667,Boulogne-sur-Mer,Nord-Pas-de-Calais,Departement du Pas-de-Calais,FR
+44.84044,-0.5805,Bordeaux,Aquitaine,Departement de la Gironde,FR
+47.58333,1.33333,Blois,Centre,Departement du Loir-et-Cher,FR
+49.08888,0.59858,Bernay,Haute-Normandie,Departement de l'Eure,FR
+44.85,0.48333,Bergerac,Aquitaine,Departement de la Dordogne,FR
+49.43333,2.08333,Beauvais,Picardie,Departement de l'Oise,FR
+47.03333,4.83333,Beaune,Bourgogne,Departement de la Cote-d'Or,FR
+47.78019,1.62705,Beaugency,Centre,Departement du Loiret,FR
+43.48333,-1.48333,Bayonne,Aquitaine,Departement des Pyrenees-Atlantiques,FR
+49.27732,-0.7039,Bayeux,Lower Normandy,Departement du Calvados,FR
+48.11295,4.37656,Bar-sur-Seine,Champagne-Ardenne,Departement de l'Aube,FR
+48.68333,-1.36667,Avranches,Lower Normandy,Departement de la Manche,FR
+47.48333,3.9,Avallon,Bourgogne,Departement de l'Yonne,FR
+47.8,3.56667,Auxerre,Bourgogne,Departement de l'Yonne,FR
+46.95,4.3,Autun,Bourgogne,Departement de Saone-et-Loire,FR
+43.65,0.58333,Auch,Midi-Pyrenees,Departement du Gers,FR
+50.29301,2.78186,Arras,Nord-Pas-de-Calais,Departement du Pas-de-Calais,FR
+48.75,-0.01667,Argentan,Lower Normandy,Departement de l'Orne,FR
+45.65,0.15,Angouleme,Poitou-Charentes,Departement de la Charente,FR
+47.46667,-0.55,Angers,Pays de la Loire,Departement de Maine-et-Loire,FR
+49.9,2.3,Amiens,Picardie,Departement de la Somme,FR
+48.43333,0.08333,Alencon,Lower Normandy,Departement de l'Orne,FR
+44.2,0.63333,Agen,Aquitaine,Departement du Lot-et-Garonne,FR
+50.1,1.83333,Abbeville,Picardie,Departement de la Somme,FR
+9.44272,-0.00991,Yendi,Northern,Yendi,GH
+5.35113,-0.62313,Winneba,Central,,GH
+10.06069,-2.50192,Wa,Upper West,,GH
+7.58617,-1.94137,Techiman,Brong-Ahafo,,GH
+5.30644,-1.98474,Tarkwa,Western,,GH
+9.40079,-0.8393,Tamale,Northern,,GH
+7.33991,-2.32676,Sunyani,Brong-Ahafo,,GH
+5.20913,-1.06058,Saltpond,Central,,GH
+8.55083,-0.51875,Salaga,Northern,,GH
+6.20602,-1.66191,Obuasi,Ashanti,,GH
+5.80893,-0.35026,Nsawam,Eastern,,GH
+10.89557,-1.0921,Navrongo,Upper East,,GH
+6.68848,-1.62443,Kumasi,Ashanti,,GH
+6.61667,-1.21667,Konongo,Ashanti,,GH
+6.09408,-0.25913,Koforidua,Eastern,,GH
+8.05627,-1.73058,Kintampo,Brong-Ahafo,,GH
+6.16494,-0.55376,Kibi,,,GH
+5.91793,0.98789,Keta,Volta,,GH
+7.38558,-1.35617,Ejura,Ashanti,,GH
+5.10535,-1.2466,Cape Coast,Central,,GH
+10.78556,-0.85139,Bolgatanga,Upper East,,GH
+7.4534,-2.58404,Berekum,Brong-Ahafo,,GH
+11.0616,-0.24169,Bawku,Upper East,,GH
+4.86992,-2.24046,Axim,Western,,GH
+5.97462,-0.08542,Akropong,,,GH
+5.55602,-0.1969,Accra,Greater Accra,,GH
+11.44503,-11.66422,Tougue,Labe,Tougue Prefecture,GN
+10.9,-13.03333,Telimele,Kindia,Telimele Prefecture,GN
+11.42282,-9.16852,Siguiri,Kankan,Siguiri Prefecture,GN
+11.05915,-12.39498,Pita,Mamou,Pita,GN
+7.75624,-8.8179,Nzerekore,Nzerekore,Nzerekore Prefecture,GN
+10.37546,-12.09148,Mamou,Mamou,Mamou Prefecture,GN
+8.54351,-9.47099,Macenta,Nzerekore,Macenta,GN
+7.8,-8.53333,Lola,Nzerekore,Lola,GN
+11.31823,-12.28332,Labe,Labe,Labe Prefecture,GN
+10.65,-9.88333,Kouroussa,Kankan,Kouroussa,GN
+12.48333,-13.3,Koundara,Boke,Koundara Prefecture,GN
+9.1848,-10.09987,Kissidougou,Faranah,Kissidougou,GN
+10.05692,-12.86576,Kindia,Kindia,Kindia,GN
+9.26667,-9.01667,Kerouane,Kankan,Kerouane Prefecture,GN
+10.38542,-9.30568,Kankan,Kankan,Kankan Prefecture,GN
+8.56744,-10.1336,Gueckedou,Nzerekore,Prefecture de Guekedou,GN
+11.75,-13.2,Gaoual,Boke,Gaoual Prefecture,GN
+9.43056,-13.08806,Forecariah,Kindia,Prefecture de Forecariah,GN
+10.04036,-10.74343,Faranah,Faranah,Faranah Prefecture,GN
+9.79111,-13.52333,Dubreka,Kindia,Prefecture de Dubreka,GN
+11.29062,-10.7121,Dinguiraye,Faranah,Dinguiraye Prefecture,GN
+10.69249,-12.24967,Dalaba,Mamou,Dalaba,GN
+9.70643,-13.38465,Coyah,Kindia,Coyah,GN
+9.53795,-13.67729,Conakry,Conakry,,GN
+10.93217,-14.29055,Boke,Boke,Boke Prefecture,GN
+10.16667,-14.03333,Boffa,Boke,Boffa,GN
+8.69011,-8.64869,Beyla,Nzerekore,Beyla Prefecture,GN
+11.42383,-12.68183,Lelouma,Labe,Lelouma Prefecture,GN
+12.28,-14.22222,Gabu,Gabu,,GW
+12.48389,-15.22167,Farim,Oio,,GW
+12.27444,-16.16528,Cacheu,Cacheu,,GW
+11.58889,-14.99583,Buba,Quinara,,GW
+11.57694,-15.47611,Bolama,Bolama and Bijagos,,GW
+12.22306,-15.4475,Bissora,Oio,,GW
+11.86357,-15.59767,Bissau,Bissau,,GW
+12.16583,-14.66167,Bafata,Bafata,,GW
+42.00973,20.97155,Tetovo,Tetovo,,MK
+41.17799,20.67784,Struga,Struga,,MK
+41.11722,20.80194,Ohrid,Ohrid,,MK
+41.52444,20.52421,Debar,Debar,,MK
+15.11868,-10.57729,Yelimane,Kayes,,ML
+11.18333,-8.15,Yanfolila,Sikasso,,ML
+14.45722,-4.9169,Tenenkou,Mopti,,ML
+11.31755,-5.66654,Sikasso,Sikasso,,ML
+13.4317,-6.2157,Segou,Segou,,ML
+13.30335,-4.89562,San,Segou,,ML
+15.9322,-3.9906,Niafunke,Tombouctou,,ML
+15.16875,-7.28466,Nara,Koulikoro,,ML
+14.4843,-4.18296,Mopti,Mopti,,ML
+15.9182,2.4022,Menaka,Gao,,ML
+13.5728,-8.0339,Kolokani,Koulikoro,,ML
+13.0349,-9.4895,Kita,Kayes,,ML
+18.44111,1.40778,Kidal,Kidal,,ML
+14.44693,-11.44448,Kayes,Kayes,,ML
+12.74409,-8.07257,Kati,Koulikoro,,ML
+10.55,-5.76667,Kadiolo,Sikasso,,ML
+16.41453,-3.67075,Goundam,Tombouctou,,ML
+16.27167,-0.04472,Gao,Gao,,ML
+13.90608,-4.55332,Djenne,Mopti,,ML
+16.955,-0.34861,Bourem,Gao,,ML
+11.41769,-7.48323,Bougouni,Sikasso,,ML
+14.35005,-3.61038,Bandiagara,Mopti,,ML
+13.54773,-7.44808,Banamba,Koulikoro,,ML
+12.65,-8,Bamako,Bamako,,ML
+13.8065,-10.8321,Bafoulabe,Kayes,,ML
+15.6597,0.5022,Ansongo,Gao,,ML
+16.14653,-13.50474,Kaedi,Gorgol,,MR
+13.80716,8.9881,Zinder,Zinder,,NE
+14.20711,1.45418,Tillaberi,Tillaberi,,NE
+13.75737,7.9874,Tessaoua,Maradi,,NE
+14.97089,8.88786,Tanout,Zinder,,NE
+14.8888,5.2692,Tahoua,Tahoua,,NE
+13.1007,2.3689,Say,Tillaberi,,NE
+13.51366,2.1098,Niamey,Niamey,,NE
+13.70727,9.15013,Mirriah,Zinder,,NE
+13.42309,8.47485,Matamey,Zinder,,NE
+13.5,7.10174,Maradi,Maradi,,NE
+12.99826,8.90991,Magaria,Zinder,,NE
+13.30867,7.15602,Madarounfa,Maradi,,NE
+11.88435,3.44919,Gaya,Dosso,,NE
+14.3521,3.3168,Filingue,Tillaberi,,NE
+13.049,3.1937,Dosso,Dosso,,NE
+13.63933,4.02875,Dogondoutchi,Dosso,,NE
+13.31536,12.61135,Diffa,Diffa,,NE
+14.51056,6.765,Dakoro,Maradi,,NE
+18.68532,12.91643,Bilma,Agadez,,NE
+14.73075,0.91739,Ayorou,Tillaberi,,NE
+16.97333,7.99111,Agadez,Agadez,,NE
+15.4509,6.2793,Abalak,Tahoua,,NE
+11.11128,7.7227,Zaria,Kaduna,,NG
+9.2,12.48333,Yola,Adamawa,,NG
+7.87139,9.77786,Wukari,Taraba,,NG
+5.51667,5.75,Warri,Delta,,NG
+5.05127,7.9335,Uyo,Akwa Ibom,,NG
+6.7,6.33333,Uromi,Edo,,NG
+5.52627,7.48959,Umuahia,Abia,,NG
+5.48986,6.00743,Ughelli,Delta,,NG
+7.26667,9.98333,Takum,Benue,,NG
+9.18059,7.17939,Suleja,Niger,,NG
+13.06269,5.24322,Sokoto,Sokoto,,NG
+8.66762,3.39393,Saki,Oyo,,NG
+11.71391,11.08108,Potiskum,Yobe,,NG
+4.77742,7.0134,Port Harcourt,Rivers,,NG
+9.33333,9.45,Pankshin,Plateau,,NG
+7.85257,3.93125,Oyo,Oyo,,NG
+7.1962,5.58681,Owo,Ondo,,NG
+5.48333,7.03041,Owerri,Imo,,NG
+7.77104,4.55698,Osogbo,Osun,,NG
+6.14543,6.78845,Onitsha,Anambra,,NG
+7.09316,4.83528,Ondo,Ondo,,NG
+4.74159,7.08488,Okrika,Rivers,,NG
+5.83523,7.35989,Okigwi,Imo,,NG
+6.6584,8.79923,Ogoja,Cross River,,NG
+8.13373,4.24014,Ogbomoso,Oyo,,NG
+8.14911,4.72074,Offa,Kwara,,NG
+9.46667,12.03333,Numan,Adamawa,,NG
+6.85783,7.39577,Nsukka,Enugu,,NG
+12.87695,10.45536,Nguru,Yobe,,NG
+10.26761,13.26436,Mubi,Adamawa,,NG
+12.67024,13.61174,Monguno,Borno,,NG
+11.3163,10.4703,Misau,Bauchi,,NG
+9.61524,6.54776,Minna,Niger,,NG
+7.7411,8.5121,Makurdi,Benue,,NG
+11.84692,13.15712,Maiduguri,Borno,,NG
+7.80236,6.74301,Lokoja,Kogi,,NG
+6.45407,3.39467,Lagos,Lagos,,NG
+8.85299,5.41641,Lafiagi,Kwara,,NG
+8.4939,8.51532,Lafia,Nassarawa,,NG
+10.40319,5.4708,Kontagora,Niger,,NG
+8.84651,7.87354,Keffi,Nassarawa,,NG
+12.59371,6.58648,Kaura Namoda,Zamfara,,NG
+7.16938,9.28465,Katsina-Ala,Benue,,NG
+12.99082,7.60177,Katsina,Katsina,,NG
+12.00012,8.51672,Kano,Kano,,NG
+9.6053,3.94101,Kaiama,Kwara,,NG
+9.58126,8.2926,Kafanchan,Kaduna,,NG
+10.52641,7.43879,Kaduna,Kaduna,,NG
+7.82873,6.0731,Kabba,Kogi,,NG
+9.92849,8.89212,Jos,Plateau,,NG
+8.88333,11.36667,Jalingo,Taraba,,NG
+7.63527,4.18156,Iwo,Osun,,NG
+7.97022,3.59626,Iseyin,Oyo,,NG
+8.49664,4.54214,Ilorin,Kwara,,NG
+7.62789,4.74161,Ilesa,Osun,,NG
+5.17938,7.71082,Ikot-Ekpene,Akwa Ibom,,NG
+6.61526,3.5069,Ikorodu,Lagos,,NG
+5.96669,8.70632,Ikom,Cross River,,NG
+6.81944,3.91731,Ijebu-Ode,Ogun,,NG
+7.10651,6.73415,Idah,Kogi,,NG
+7.37756,3.90591,Ibadan,Oyo,,NG
+12.45347,10.04115,Hadejia,Jigawa,,NG
+12.17024,6.66412,Gusau,Zamfara,,NG
+10.28969,11.16729,Gombe,Gombe,,NG
+12.87412,11.0399,Gashua,Yobe,,NG
+6.58412,3.98336,Epe,Lagos,,NG
+6.44258,7.5022,Enugu,Enugu,,NG
+7.73635,4.43536,Ede,Osun,,NG
+11.75618,9.33896,Dutse,Jigawa,,NG
+12.03609,13.91815,Dikwa,Borno,,NG
+11.74697,11.96083,Damaturu,Yobe,,NG
+4.9517,8.322,Calabar,Cross River,,NG
+4.73614,6.86236,Buguma,Rivers,,NG
+4.31069,6.24121,Brass,Bayelsa,,NG
+4.4522,7.16808,Bonny,Rivers,,NG
+12.45389,4.1975,Birnin Kebbi,Kebbi,,NG
+9.08044,6.0099,Bida,Niger,,NG
+6.33815,5.62575,Benin City,Edo,,NG
+10.31344,9.84327,Bauchi,Bauchi,,NG
+11.52147,13.68826,Bama,Borno,,NG
+6.41502,2.88132,Badagry,Lagos,,NG
+11.6765,10.1948,Azare,Bauchi,,NG
+6.21253,7.07231,Awka,Anambra,,NG
+7.06756,6.2636,Auchi,Edo,,NG
+6.19824,6.73187,Asaba,Delta,,NG
+12.74482,4.52514,Argungu,Kebbi,,NG
+7.25256,5.19312,Akure,Ondo,,NG
+5.89312,7.93735,Afikpo,Ebonyi,,NG
+7.62329,5.22087,Ado-Ekiti,Ekiti,,NG
+7.15571,3.34509,Abeokuta,Ogun,,NG
+6.32485,8.11368,Abakaliki,Ebonyi,,NG
+5.10658,7.36667,Aba,Abia,,NG
+6.70971,6.32981,Uromi,Edo,,NG
+54.07676,21.37527,Ketrzyn,Warmian-Masurian Voivodeship,Powiat ketrzynski,PL
+54.03811,21.76441,Gizycko,Warmian-Masurian Voivodeship,Powiat gizycki,PL
+53.82824,22.36469,Elk,Warmian-Masurian Voivodeship,Powiat elcki,PL
+54.25354,20.80819,Bartoszyce,Warmian-Masurian Voivodeship,Powiat bartoszycki,PL
+57.58475,48.95844,Sovetsk,Kirov,,RU
+55.08392,21.87851,Sovetsk,Kaliningrad,,RU
+54.70649,20.51095,Kaliningrad,Kaliningrad,Gorod Kaliningrad,RU
+54.59222,22.19972,Gusev,Kaliningrad,,RU
+54.63345,21.81557,Chernyakhovsk,Kaliningrad,,RU
+8.3389,-13.07091,Waterloo,Western Area,,SL
+8.76609,-12.78696,Port Loko,Northern Province,,SL
+8.15898,-12.43168,Moyamba,Southern Province,,SL
+8.88605,-12.04417,Makeni,Northern Province,,SL
+8.72306,-11.9488,Magburaka,Northern Province,,SL
+8.64387,-10.9714,Koidu,Eastern Province,,SL
+7.87687,-11.19025,Kenema,Eastern Province,,SL
+9.12504,-12.91816,Kambia,Northern Province,,SL
+8.2789,-10.573,Kailahun,Eastern Province,,SL
+9.58893,-11.55256,Kabala,Northern Province,,SL
+7.52639,-12.505,Bonthe,Southern Province,,SL
+7.96472,-11.73833,Bo,Southern Province,,SL
+7.35806,-11.72083,Pujehun,Southern Province,,SL
+12.58333,-16.27194,Ziguinchor,Ziguinchor,,SN
+13.15,-14.11667,Velingara,Kolda,,SN
+14.83417,-17.10611,Thies,Thies,,SN
+13.77073,-13.66734,Tambacounda,Tambacounda,,SN
+16.01793,-16.48962,Saint-Louis,Saint-Louis,,SN
+15.60588,-13.3223,Ouro Sogui,Matam,,SN
+13.75,-15.8,Nioro du Rip,Kaolack,,SN
+15.1097,-16.6218,Mekhe,Thies,,SN
+15.61867,-16.22436,Louga,Louga,,SN
+12.88333,-14.95,Kolda,Kolda,,SN
+12.5579,-12.1743,Kedougou,Kedougou,,SN
+14.1825,-16.25333,Kaolack,Kaolack,,SN
+15.4916,-13.17627,Kanel,Matam,,SN
+14.10594,-15.5508,Kaffrine,Kaffrine,,SN
+14.13333,-16.46667,Foundiougne,Fatick,,SN
+14.64792,-16.24363,Diourbel,Diourbel,,SN
+14.6937,-17.44406,Dakar,Dakar,,SN
+8.98333,1.13333,Sokode,Centrale,,TG
+6.13748,1.21227,Lome,Maritime,,TG
+6.9,0.63333,Kpalime,Plateaux,,TG
+9.55111,1.18611,Kara,Kara,,TG
+10.86225,0.20762,Dapaong,Savanes,,TG
+7.53333,1.13333,Atakpame,Plateaux,,TG
+6.22798,1.5919,Aneho,Maritime,,TG
+38.67351,29.4058,Usak,Usak,,TR
+38.08877,27.73508,Tire,Izmir,,TR
+39.0882,28.97767,Simav,Kuetahya,,TR
+37.21807,28.3665,Mugla,Mugla,,TR
+38.61202,27.42647,Manisa,Manisa,,TR
+39.42417,29.98333,Kutahya,Kuetahya,,TR
+38.41273,27.13838,Izmir,Izmir,,TR
+37.76444,30.55222,Isparta,Isparta,,TR
+39.77667,30.52056,Eskisehir,Eskisehir,,TR
+37.77417,29.0875,Denizli,Denizli,,TR
+39.12074,27.18052,Bergama,Izmir,Bergama,TR
+39.64917,27.88611,Balikesir,Balikesir,,TR
+37.84501,27.83963,Aydin,Aydin,,TR
+36.90812,30.69556,Antalya,Antalya,,TR
+39.91987,32.85427,Ankara,Ankara,,TR
+36.54375,31.99982,Alanya,Antalya,Alanya,TR
+38.3575,31.41639,Aksehir,Konya,,TR
+42.02683,35.16253,Sinop,Sinop,,TR
+41.28667,36.33,Samsun,Samsun,,TR
+41.25083,32.69417,Safranbolu,Karabuk,,TR
+40.98472,37.87889,Ordu,Ordu,,TR
+41.37805,33.77528,Kastamonu,Kastamonu,Cide,TR
+40.42861,29.72111,Iznik,Bursa,,TR
+41.97472,33.76083,Inebolu,Kastamonu,,TR
+40.54889,34.95333,Corum,Corum,,TR
+40.19266,29.08403,Bursa,Bursa,Osmangazi,TR
+41.46889,34.76667,Boyabat,Sinop,,TR
+40.73583,31.60611,Bolu,Bolu,,TR
+40.65333,35.83306,Amasya,Amasya,,TR
+50.47438,24.28288,Sokal',Lviv,,UA

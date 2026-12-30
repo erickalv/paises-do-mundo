@@ -1,0 +1,173 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Reino da França|1125|1136|Luís VI|rei|Louis VI of France
+Reino da França|1137|1149|Luís VII|rei|Louis VII of France
+Reino da Inglaterra (Henrique I)|1125|1134|Henrique I|rei|Henry I of England
+Reino da Inglaterra (Estêvão)|1135|1149|Estêvão|rei|Stephen, King of England
+Reino da Inglaterra|1135|1149|Estêvão|rei|Stephen, King of England
+Reino da Escócia|1125|1149|Davi I|rei|David I of Scotland
+Normandia (Henrique I da Inglaterra)|1125|1134|Henrique I|duque|Henry I of England
+Normandia (Estêvão da Inglaterra)|1135|1144|Estêvão|duque|Stephen, King of England
+Condado de Anjou (Fulco V)|1125|1128|Fulco V|conde|Fulk, King of Jerusalem
+Condado de Anjou (Geoffrey Plantageneta)|1129|1143|Geoffrey Plantageneta|conde|Geoffrey Plantagenet, Count of Anjou
+Normandia e Anjou (casa de Anjou)|1144|1149|Geoffrey Plantageneta|duque da Normandia|Geoffrey Plantagenet, Count of Anjou
+Ducado da Aquitânia (Guilherme IX)|1125|1126|Guilherme IX|duque|William IX, Duke of Aquitaine
+Ducado da Aquitânia (Guilherme X)|1127|1136|Guilherme X|duque|William X, Duke of Aquitaine
+Condado de Flandres (Carlos, o Bom)|1125|1126|Carlos, o Bom|conde|Charles I, Count of Flanders
+Condado de Flandres (Guilherme Clito)|1127|1127|Guilherme Clito|conde|William Clito
+Condado de Flandres (Teodorico da Alsácia)|1128|1149|Teodorico da Alsácia|conde|Thierry, Count of Flanders
+Ducado da Bretanha (Conan III)|1125|1147|Conan III|duque|Conan III, Duke of Brittany
+Condado da Provença (Raimundo Berengário I)|1125|1130|Raimundo Berengário III de Barcelona|conde|Ramon Berenguer III, Count of Barcelona
+Condado da Provença (Berengário Raimundo)|1131|1143|Berengário Raimundo|conde|Berenguer Ramon I, Count of Provence
+Condado da Provença (Raimundo Berengário II)|1144|1149|Raimundo Berengário II|conde|Ramon Berenguer II, Count of Provence
+Franco-Condado (Reinaldo III)|1127|1147|Reinaldo III|conde|Reginald III, Count of Burgundy
+Franco-Condado (Beatriz I)|1148|1149|Beatriz I|condessa|Beatrice I, Countess of Burgundy
+Condado de Toulouse (Afonso Jordão)|1125|1147|Afonso Jordão|conde|Alfonso Jordan
+Condado de Toulouse (Raimundo V)|1148|1149|Raimundo V|conde|Raymond V, Count of Toulouse
+Sacro Império Romano|1125|1136|Lotário III|imperador|Lothair III, Holy Roman Emperor
+Sacro Império Romano|1138|1149|Conrado III|rei dos romanos|Conrad III of Germany
+Ducado da Baviera (Henrique, o Negro)|1125|1125|Henrique, o Negro|duque|Henry IX, Duke of Bavaria
+Ducado da Baviera (Henrique, o Soberbo)|1126|1137|Henrique, o Soberbo|duque|Henry X, Duke of Bavaria
+Ducado da Baviera (Leopoldo de Babenberg)|1139|1140|Leopoldo IV|duque|Leopold IV, Margrave of Austria
+Ducado da Baviera (Henrique Jasomirgott)|1143|1149|Henrique Jasomirgott|duque|Henry II, Duke of Austria
+Marca da Áustria (Leopoldo III, o Santo)|1125|1135|Leopoldo III|margrave|Leopold III, Margrave of Austria
+Marca da Áustria (Leopoldo IV)|1136|1140|Leopoldo IV|margrave|Leopold IV, Margrave of Austria
+Marca da Áustria (Henrique Jasomirgott)|1141|1149|Henrique II Jasomirgott|margrave|Henry II, Duke of Austria
+Marca da Estíria (Leopoldo, o Forte)|1125|1128|Leopoldo|margrave|Leopold of Styria
+Marca da Estíria (Otacar III)|1129|1149|Otacar III|margrave|Ottokar III of Styria
+Marca de Meissen (Conrado)|1125|1149|Conrado|margrave|Conrad, Margrave of Meissen
+Marca do Norte (Alberto, o Urso)|1134|1149|Alberto, o Urso|margrave|Albert the Bear
+Ducado da Boêmia|1125|1139|Soběslav I|duque|Soběslav I, Duke of Bohemia
+Ducado da Boêmia|1140|1149|Vladislau II|duque|Vladislaus II, Duke of Bohemia
+Hevélios (Pribislau Henrique)|1127|1149|Pribislau Henrique|príncipe|Pribislav-Henry
+Obotritas (Henrique de Lübeck)|1125|1126|Henrique|príncipe|Henry (Obotrite prince)
+Obotritas (Niklot)|1131|1149|Niklot|príncipe|Niklot
+Polônia (Boleslau III, o Boca-Torta)|1125|1137|Boleslau III|duque|Bolesław III Wrymouth
+Polônia (Ladislau II, o Exilado)|1138|1145|Ladislau II|alto duque|Władysław II the Exile
+Mazóvia e Cujávia (Boleslau IV)|1138|1145|Boleslau IV|duque|Bolesław IV the Curly
+Polônia (Boleslau IV, o Crespo)|1146|1149|Boleslau IV, o Crespo|alto duque|Bolesław IV the Curly
+Grande Polônia (Mieszko, o Velho)|1138|1149|Mieszko, o Velho|duque|Mieszko III the Old
+Ducado da Apúlia (Guilherme II)|1125|1126|Guilherme II|duque|William II, Duke of Apulia
+Condado da Sicília (Rogério II)|1125|1126|Rogério II|conde|Roger II of Sicily
+Sicília e Apúlia (Rogério II)|1127|1129|Rogério II|conde e duque|Roger II of Sicily
+Reino da Sicília (Rogério II)|1130|1149|Rogério II|rei|Roger II of Sicily
+Reino da África (Rogério II da Sicília)|1135|1149|Rogério II|rei|Roger II of Sicily
+Bari (Grimoaldo)|1125|1131|Grimoaldo|príncipe|Grimoald, Prince of Bari
+Principado de Cápua (Roberto II)|1127|1133|Roberto II|príncipe|Robert II of Capua
+Ducado de Nápoles|1125|1136|Sérgio VII|duque|Sergius VII of Naples
+Leão e Castela (Urraca)|1125|1125|Urraca|rainha|Urraca of León and Castile
+Leão e Castela (Afonso VII)|1126|1149|Afonso VII|rei e imperador|Alfonso VII of León and Castile
+Aragão e Navarra (Afonso I, o Batalhador)|1125|1133|Afonso I|rei|Alfonso the Battler
+Reino de Aragão (Ramiro II)|1134|1136|Ramiro II|rei|Ramiro II of Aragon
+Coroa de Aragão|1137|1149|Raimundo Berengário IV|conde de Barcelona e príncipe de Aragão|Ramon Berenguer IV, Count of Barcelona
+Condado de Barcelona|1125|1130|Raimundo Berengário III|conde|Ramon Berenguer III, Count of Barcelona
+Condado de Barcelona|1131|1136|Raimundo Berengário IV|conde|Ramon Berenguer IV, Count of Barcelona
+Reino de Pamplona|1134|1149|García Ramírez|rei|García Ramírez of Navarre
+Condado Portucalense (Teresa)|1125|1127|Teresa|condessa|Theresa, Countess of Portugal
+Condado Portucalense (Afonso Henriques)|1128|1138|Afonso Henriques|conde|Afonso I of Portugal
+Reino de Portugal|1139|1149|Afonso Henriques|rei|Afonso I of Portugal
+Múrcia e Valência (Ibn Mardanish)|1147|1149|Ibn Mardanish|emir|Muhammad ibn Mardanish
+Império Almorávida (Ali ibn Yusuf)|1125|1142|Ali ibn Yusuf|emir|Ali ibn Yusuf
+Império Almorávida (Tashfin e sucessores)|1143|1144|Tashfin ibn Ali|emir|Tashfin ibn Ali
+Almóadas (Ibn Tumart)|1125|1129|Ibn Tumart|mahdi|Ibn Tumart
+Califado Almóada (Abd al-Mumin)|1130|1149|Abd al-Mu'min|califa|Abd al-Mu'min
+Reino Zirida (Mahdia)|1125|1147|Al-Hasan ibn Ali|emir|Zirid dynasty
+Reino da Hungria|1125|1130|Estêvão II|rei|Stephen II of Hungary
+Reino da Hungria|1131|1140|Béla II|rei|Béla II of Hungary
+Reino da Hungria|1141|1149|Géza II|rei|Géza II of Hungary
+Reino da Dinamarca|1125|1133|Niels|rei|Niels, King of Denmark
+Reino da Dinamarca|1134|1136|Érico II|rei|Eric II of Denmark
+Reino da Dinamarca|1137|1145|Érico III|rei|Eric III of Denmark
+Reino da Noruega|1125|1129|Sigurdo I|rei|Sigurd the Crusader
+Reino da Noruega|1136|1149|Inge I|rei|Inge I of Norway
+Reino da Suécia|1132|1149|Sverker I|rei|Sverker I of Sweden
+Reino da Sérvia|1125|1144|Uroš I|grão-príncipe|Uroš I, Grand Prince of Serbia
+Reino da Sérvia|1145|1149|Uroš II|grão-príncipe|Uroš II, Grand Prince of Serbia
+Principado da Dóclea (Radoslau)|1146|1149|Radoslau|príncipe|Radoslav of Duklja
+Império Bizantino|1125|1142|João II Comneno|imperador|John II Komnenos
+Império Bizantino|1143|1149|Manuel I Comneno|imperador|Manuel I Komnenos
+Trebizonda (Constantino Gabras)|1126|1139|Constantino Gabras|duque|Constantine Gabras
+Reino de Jerusalém|1125|1130|Balduíno II|rei|Baldwin II of Jerusalem
+Reino de Jerusalém|1131|1142|Fulco|rei|Fulk, King of Jerusalem
+Reino de Jerusalém|1143|1149|Balduíno III|rei|Baldwin III of Jerusalem
+Principado de Antioquia|1126|1129|Boemundo II|príncipe|Bohemond II of Antioch
+Principado de Antioquia|1136|1148|Raimundo de Poitiers|príncipe|Raymond of Poitiers
+Condado de Edessa (Joscelino I)|1125|1130|Joscelino I|conde|Joscelin I, Count of Edessa
+Condado de Edessa (Joscelino II)|1131|1149|Joscelino II|conde|Joscelin II, Count of Edessa
+Condado de Trípoli|1125|1136|Pons|conde|Pons, Count of Tripoli
+Condado de Trípoli|1137|1149|Raimundo II|conde|Raymond II, Count of Tripoli
+Armênios da Cilícia (Toros I)|1125|1128|Thoros I|príncipe|Thoros I, Prince of Armenia
+Armênios da Cilícia (Leão I)|1129|1136|Leão I|príncipe|Leo I, Prince of Armenia
+Armênios da Cilícia (Toros II)|1145|1149|Thoros II|príncipe|Thoros II, Prince of Armenia
+Reino da Geórgia|1125|1149|Demétrio I|rei|Demetrius I of Georgia
+Sultanato de Rum|1125|1149|Masud I|sultão|Mesud I
+Califado Fatímida|1125|1129|Al-Amir|califa|Al-Amir bi-Ahkam Allah
+Califado Fatímida|1131|1148|Al-Hafiz|califa|Al-Hafiz li-Din Allah
+Califado Fatímida|1149|1149|Al-Zafir|califa|Al-Zafir
+Império Zênguida (Imad al-Din Zengi)|1127|1145|Imad al-Din Zengi|atabei|Zengi
+Império Zênguida (Nur al-Din)|1146|1149|Nur al-Din|emir|Nur ad-Din Zengi
+Emirado de Damasco (búridas)|1125|1127|Toghtekin|atabei|Toghtekin
+Emirado de Damasco (búridas)|1128|1131|Taj al-Muluk Buri|atabei|Taj al-Muluk Buri
+Emirado de Damasco (búridas)|1140|1149|Mujir al-Din Abaq|emir|Mujir ad-Din Abaq
+Reino Sulayhida (rainha Arwa)|1125|1137|Arwa|rainha|Arwa al-Sulayhi
+Califado Abássida|1125|1134|Al-Mustarshid|califa|Al-Mustarshid
+Califado Abássida|1136|1149|Al-Muqtafi|califa|Al-Muqtafi
+Estado nizari (Alamut)|1125|1137|Buzurg-Ummid|senhor de Alamut|Kiya Buzurg-Ummid
+Estado nizari (Alamut)|1138|1149|Muhammad ibn Buzurg-Ummid|senhor de Alamut|Muhammad ibn Buzurg-Ummid
+Sultanato Seljúcida do Iraque|1125|1130|Mahmud II|sultão|Mahmud II of Great Seljuk
+Sultanato Seljúcida do Iraque|1134|1149|Masud|sultão|Ghiyath ad-Din Mas'ud
+Grande Império Seljúcida (Sanjar)|1125|1149|Sanjar|sultão|Ahmad Sanjar
+Corásmia (Qutb al-Din Muhammad)|1125|1126|Qutb al-Din Muhammad|xá|Muhammad I of Khwarazm
+Corásmia (Atsiz)|1127|1149|Atsiz|xá|Atsiz
+Reino Ghúrida (Izz al-Din Husayn)|1125|1145|Izz al-Din Husayn|malique|Ghurid dynasty
+Reino Ghúrida (Sayf al-Din Suri)|1146|1148|Sayf al-Din Suri|malique|Sayf al-Din Suri
+Reino Ghúrida (Ala al-Din Husayn)|1149|1149|Ala al-Din Husayn|sultão|Ala al-Din Husayn
+Império Gaznévida|1125|1149|Bahram Shah|sultão|Bahram-Shah of Ghazna
+Kara Khitai (Yelü Dashi, no Emil)|1131|1133|Yelü Dashi|cã|Yelü Dashi
+Kara Khitai (Liao Ocidental)|1134|1142|Yelü Dashi|imperador|Yelü Dashi
+Kara Khitai (Liao Ocidental)|1144|1149|Xiao Tabuyan|imperatriz|Xiao Tabuyan
+Dinastia Song (sul)|1127|1149|Gaozong|imperador|Emperor Gaozong of Song
+Dinastia Song (norte)|1125|1125|Huizong|imperador|Emperor Huizong of Song
+Dinastia Song (norte)|1126|1126|Qinzong|imperador|Emperor Qinzong of Song
+Dinastia Jin|1125|1134|Taizong|imperador|Emperor Taizong of Jin
+Dinastia Jin|1135|1148|Xizong|imperador|Emperor Xizong of Jin
+Dinastia Jin|1149|1149|Príncipe de Hailing|imperador|Wanyan Liang
+Da Qi (Liu Yu, vassalo dos Jin)|1130|1136|Liu Yu|imperador|Liu Yu (Qi)
+Xia Ocidental (tangutes)|1125|1138|Chongzong|imperador|Emperor Chongzong of Western Xia
+Xia Ocidental (tangutes)|1139|1149|Renzong|imperador|Emperor Renzong of Western Xia
+Rus de Kiev (Mstislau, o Grande)|1125|1131|Mstislau I|grão-príncipe|Mstislav I of Kiev
+Principado de Kiev|1132|1138|Yaropolk II|grão-príncipe|Yaropolk II of Kiev
+Principado de Kiev|1139|1145|Vsevolod II|grão-príncipe|Vsevolod II of Kiev
+Principado de Kiev|1146|1148|Iziaslav II|grão-príncipe|Iziaslav II of Kiev
+Principado de Kiev|1149|1149|Yuri Dolgoruki|grão-príncipe|Yuri Dolgorukiy
+Rostov e Suzdal (Yuri Dolgoruki)|1132|1149|Yuri Dolgoruki|príncipe|Yuri Dolgorukiy
+Galícia (Volodymyrko)|1141|1149|Volodymyrko|príncipe|Volodymyrko Volodarovych
+Moray (Óengus)|1125|1129|Óengus|rei|Óengus of Moray
+Galloway (Fergus)|1125|1149|Fergus|senhor|Fergus of Galloway
+Gwynedd (Gruffudd ap Cynan)|1125|1136|Gruffudd ap Cynan|rei|Gruffudd ap Cynan
+Gwynedd (Owain Gwynedd)|1137|1149|Owain Gwynedd|rei|Owain Gwynedd
+Powys (Maredudd ap Bleddyn)|1125|1131|Maredudd ap Bleddyn|rei|Maredudd ap Bleddyn
+Powys (Madog ap Maredudd)|1132|1149|Madog ap Maredudd|príncipe|Madog ap Maredudd
+Deheubarth (Gruffydd ap Rhys)|1125|1136|Gruffydd ap Rhys|príncipe|Gruffydd ap Rhys
+Reino Gahadavala de Kannauj|1125|1149|Govindachandra|rei|Govindachandra (Gahadavala dynasty)
+Reino Solanki de Guzerate|1125|1141|Jayasimha Siddharaja|rei|Jayasimha Siddharaja
+Reino Solanki de Guzerate|1143|1149|Kumarapala|rei|Kumarapala (Chaulukya dynasty)
+Reino Chahamana de Ajmer|1125|1134|Ajayaraja II|rei|Ajayaraja II
+Reino Chahamana de Ajmer|1135|1149|Arnoraja|rei|Arnoraja
+Império Chalukya de Kalyani|1126|1137|Someshvara III|rei|Someshvara III
+Império Chalukya de Kalyani|1138|1149|Jagadhekamalla II|rei|Jagadhekamalla II
+Reino Hoysala|1125|1149|Vishnuvardhana|rei|Vishnuvardhana
+Império Chola|1125|1134|Vikrama Chola|rei|Vikrama Chola
+Império Chola|1135|1149|Kulothunga Chola II|rei|Kulothunga II
+Reino dos Sena|1125|1149|Vijaya Sena|rei|Vijaya Sena
+Reino de Polonnaruwa (Vikramabahu I)|1125|1131|Vikramabahu I|rei|Vikramabahu I
+Reino de Polonnaruwa (Gajabahu II)|1132|1149|Gajabahu II|rei|Gajabahu II
+Dakkhinadesa (Parakramabahu)|1140|1149|Parakramabahu|príncipe|Parakramabahu I
+Império Khmer|1125|1149|Suryavarman II|rei|Suryavarman II
+Reino de Pagan|1125|1149|Alaungsithu|rei|Alaungsithu
+Đại Việt (dinastia Lý)|1125|1126|Lý Nhân Tông|imperador|Lý Nhân Tông
+Đại Việt (dinastia Lý)|1128|1137|Lý Thần Tông|imperador|Lý Thần Tông
+Đại Việt (dinastia Lý)|1138|1149|Lý Anh Tông|imperador|Lý Anh Tông
+Ducado da Borgonha (Hugo II)|1125|1142|Hugo II|duque|Hugh II, Duke of Burgundy
+Ducado da Borgonha (Eudes II)|1143|1149|Eudes II|duque|Odo II, Duke of Burgundy
+Reino Chandela (Jejakabhukti)|1125|1127|Prithvivarman|rei|Prithvivarman
+Reino Chandela (Jejakabhukti)|1128|1149|Madanavarman|rei|Madanavarman

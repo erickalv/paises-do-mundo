@@ -1,0 +1,6 @@
+# região|nome|lon|lat|primeiro ano (31/dez)|último ano|raio em km|artigo da Wikipedia em inglês
+# América do Norte: postos no meio de terra indígena
+NA|Santa Elena|-80.68|32.31|1575|1575|25|Santa Elena (Spanish Florida)
+NA|Santa Elena|-80.68|32.31|1577|1586|25|Santa Elena (Spanish Florida)
+NA|Roanoke|-75.71|35.94|1585|1585|20|Roanoke Colony
+NA|Roanoke|-75.71|35.94|1587|1587|20|Roanoke Colony

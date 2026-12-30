@@ -224,7 +224,7 @@ class GeoData(ctx: Context) {
         m.mapValues { (k, v) -> if (k in listOf("t", "l", "c", "lp")) withNew(v, k, n) else v }
     }
 
-    // ---------- formato novo (teste) ----------
+    // ---------- formato novo ----------
     /** só o mapa atual, para medir a diferença no mesmo app (teste): vale se mudar antes do primeiro uso */
     @Volatile var without2 = false
     /** o mapa no formato novo; null quando o APK não o traz */
@@ -241,7 +241,12 @@ class GeoData(ctx: Context) {
                 val last = add.lastOrNull()
                 if (last != null && last.second == y - 1) add[add.lastIndex] = Triple(last.first, y, text) else add += Triple(y, y, text)
             }
-            if (add.isNotEmpty()) out[name] = (have + add).sortedBy { it.first }
+            // trechos seguidos com o mesmo texto viram um só: partido, o cartão mostraria um mandato mais curto
+            if (add.isNotEmpty()) out[name] = (have + add).sortedBy { it.first }.fold(ArrayList()) { all, t ->
+                val last = all.lastOrNull()
+                if (last != null && last.second + 1 == t.first && last.third == t.third) all[all.lastIndex] = Triple(last.first, t.second, t.third) else all += t
+                all
+            }
         }
         return out
     }
@@ -338,11 +343,13 @@ class GeoData(ctx: Context) {
             Territory(n, flags[n] ?: "blank", m)
         }.sortedBy { it.norm }
     }
-    /** reads everything the History tab needs on first use; call it off the main thread */
-    fun warmHistory() {
-        // each step by itself: one that fails does not leave the others to be read later by the screen
-        for (step in listOf<() -> Unit>({ map2 }, { leaderOf("", 0) }, { religionValues() }, { territories }, { unitsOn(histTo) }))
-            try { step() } catch (e: Exception) { android.util.Log.e("Paises", "dados da História", e) }
+    /** what the History tab needs to show up: the new map and the names of the last year; call it off the main thread */
+    fun warmMap() = warm({ map2 }, { unitsOn(histTo) })
+    /** the rest (leaders, forms of government, religion, search list), read after the tab can open; off the main thread too */
+    fun warmLists() = warm({ leaderOf("", 0) }, { religionValues() }, { territories })
+    // each step by itself: one that fails does not leave the others to be read later by the screen
+    private fun warm(vararg steps: () -> Unit) {
+        for (step in steps) try { step() } catch (e: Exception) { android.util.Log.e("Paises", "dados da História", e) }
     }
 
     private val lookup = HashMap<String, String>()

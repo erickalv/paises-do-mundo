@@ -1,0 +1,68 @@
+Paris 2.35 48.86|1275 Reino da Fra;1299 Reino da Fra
+Bordeaux -.58 44.84|1275 Guiena (Ing;1293 Guiena (Ing;1294 Guiena (ocup
+Agen .62 44.2|1278 Reino da Fra;1279 Guiena (Ing
+Dijon 5.04 47.32|1275 Ducado da Borgonha (Rob;1299 Ducado da Borgonha (Rob
+Besançon 6.02 47.24|1278 Franco-Condado (Ade;1279 Franco-Condado (Otão;1294 Franco-Condado (Otão;1295 Franco-Condado (adm
+Bruges 3.22 51.21|1277 Condado de Flandres (Mar;1278 Condado de Flandres (Gui;1299 Condado de Flandres (Gui
+Caernarfon -4.27 53.14|1281 Principado de Gales (Lly;1282 Principado de Gales (Daf;1283 Reino da Ing
+Welshpool -3.15 52.66|1276 Principado de Gales (Lly;1277 Reino da Ing
+Edimburgo -3.2 55.93|1295 Reino da Esc;1296 Escócia (adm;1297 Reino da Esc;1298 Sul da Esc
+Perth -3.43 56.4|1296 Escócia (adm;1297 Reino da Esc;1299 Reino da Esc
+Berwick -2.0 55.77|1295 Reino da Esc;1296 Escócia (adm
+Estocolmo 18.07 59.33|1275 Reino da Suécia (Mag;1290 Reino da Suécia (Bir
+Vyborg 28.75 60.71|1292 República de Nov;1293 Reino da Suécia (Bir
+Viena 16.37 48.21|1275 Áustria, Est;1276 Terras dos Habsburgo (Rod;1282 Terras dos Habsburgo (Alb
+Klagenfurt 14.31 46.62|1275 Áustria, Est;1276 Terras dos Habsburgo (Rod;1286 Tirol, Car
+Innsbruck 11.4 47.27|1275 Tirol (Mei;1286 Tirol, Car
+Praga 14.42 50.09|1277 Reino da Boêmia (Ota;1278 Reino da Boêmia (Ven
+Landshut 12.15 48.54|1289 Baixa Baviera (Hen;1290 Baixa Baviera (Otão
+Gdańsk 18.65 54.35|1275 Pomerélia;1294 Grande Pol;1295 Reino da Polônia (Prz;1296 Grande Polônia (Vla
+Poznań 16.93 52.41|1294 Grande Polônia (Prz;1295 Reino da Polônia (Prz;1296 Grande Polônia (Vla
+Cracóvia 19.94 50.06|1278 Cracóvia e Sandomierz (Bol;1279 Cracóvia e Sandomierz (Les;1288 Cracóvia (Hen;1290 Cracóvia (Prz;1291 Cracóvia e Sandomierz (Ven
+Ełk 22.36 53.83|1282 Sudóvios;1283 Estado da Ordem
+Dobele 23.28 56.62|1279 Semigália;1289 Semigália;1290 Estado da Ordem
+Lviv 24.03 49.84|1275 Galícia e Volínia (Leão;1299 Galícia e Volínia (Leão
+Belgrado 20.47 44.8|1283 Reino da Hun;1284 Reino da Sír
+Užice 19.85 43.86|1281 Reino da Sér;1282 Reino da Sír
+Knin 16.2 44.04|1292 Reino da Hun;1293 Croácia e Bós
+Sarajevo 18.41 43.86|1298 Banato da Bós;1299 Croácia e Bós
+Skopje 21.43 42.0|1281 Império Biz;1282 Reino da Sér
+Tarnovo 25.62 43.08|1277 Império Búlgaro (Con;1278 Império Búlgaro (Iva;1280 Império Búlgaro (Jor;1292 Império Búlgaro (Smi
+Durrës 19.45 41.32|1287 Reino da Alb;1288 Império Biz;1296 Reino da Sér
+Atenas 23.73 37.98|1275 Ducado de Atenas (De;1299 Ducado de Atenas (De
+Constantinopla 28.95 41.02|1275 Império Biz;1299 Império Biz
+Konya 32.48 37.87|1275 Sultanato de Rum;1299 Sultanato de Rum
+Kütahya 29.98 39.42|1282 Sultanato de Rum;1283 Beilhique de Ger
+Muğla 28.37 37.22|1281 Império Biz;1282 Beilhique de Men
+Milão 9.19 45.46|1276 Senhorio de Milão (Del;1277 Senhorio de Milão (Vis
+Palermo 13.36 38.12|1281 Reino da Sicília (Car;1282 Reino da Sicília (Ped;1296 Reino da Sicília (Fre
+Nápoles 14.25 40.85|1281 Reino da Sicília (Car;1282 Reino de Nápoles (Carlos I ;1285 Reino de Nápoles (Carlos II
+Palma 2.65 39.57|1275 Coroa de Ara;1276 Reino de Mai;1284 Reino de Mai;1285 Coroa de Ara;1297 Coroa de Ara
+Maó 4.26 39.89|1286 Menorca;1287 Coroa de Ara
+Múrcia -1.13 37.99|1295 Coroa de Cas;1296 Coroa de Ara
+Tarifa -5.6 36.02|1291 Sultanato Mer;1292 Coroa de Cas
+Acre 35.08 32.92|1290 Reino de Jer;1291 Sultanato Mam
+Tiro 35.2 33.27|1290 Reino de Jer;1291 Sultanato Mam
+Trípoli_do_Líbano 35.83 34.44|1288 Condado de Tri;1289 Sultanato Mam
+Latakia 35.79 35.52|1286 Latakia;1287 Sultanato Mam
+Jerusalém 35.23 31.78|1275 Sultanato Mam
+Hangzhou 120.16 30.27|1275 Dinastia Song;1276 Império Yuan
+Fuzhou 119.3 26.08|1275 Dinastia Song;1277 Dinastia Song;1278 Império Yuan
+Cantão 113.26 23.13|1278 Dinastia Song;1279 Império Yuan
+Pequim 116.4 39.9|1275 Império Yuan
+Délhi 77.2 28.6|1289 Sultanato de Délhi (dinastia mam;1290 Sultanato de Délhi (dinastia Kha
+Malda 88.14 25.0|1286 Sultanato de Délhi (dinastia mam;1287 Sultanato de Lak
+Thanjavur 79.13 10.79|1278 Império Chola;1279 Reino Pan
+Warangal 79.6 17.97|1275 Reino Kak;1299 Reino Kak
+Daulatabad 75.21 19.94|1275 Reino Yad;1299 Reino Yad
+Bagan 94.87 21.17|1296 Reino de Pag;1297 Reino de Myi
+Mottama 97.6 16.53|1286 Reino de Pag;1287 Reino de Han
+Bago 96.48 17.33|1286 Reino de Pag;1287 Pegu;1296 Reino de Han
+Lamphun 99.01 18.57|1291 Hariphunchai;1292 Reino de Lan
+Trowulan 112.38 -7.56|1291 Reino de Sin;1292 Reino de Ked;1293 Majapahit
+Bagdá 44.39 33.34|1275 Ilcanato;1299 Ilcanato
+Bugia 5.08 36.75|1284 Reino Haf;1285 Haféssidas de Bug
+Tlemcen -1.32 34.88|1275 Reino Zian;1299 Reino Zian
+Cairo 31.24 30.04|1275 Sultanato Mam
+Treviso 12.24 45.67|1282 Comuna de Tre;1283 Senhorio de Tre
+Meissen 13.47 51.16|1287 Turíngia e Meissen (Hen;1288 Turíngia e Meissen (Alb

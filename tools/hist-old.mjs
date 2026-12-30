@@ -876,7 +876,7 @@ export const EVENTS = {
     { y: 1822, y1: 1829, m: ["Grã-Colômbia", "blank", ["Colombia", "Panama", "Venezuela", "Ecuador"]] }, // Quito e Guayaquil em 1822
     { y: 1821, y1: 1821, m: ["Grã-Colômbia", "blank", ["Colombia", "Panama", "Venezuela"]] }, // Panamá adere em 28/nov/1821
     { y: 1821, y1: 1821, r: { "Ecuador": "Real Audiência de Quito (Espanha)" }, f: { "Ecuador": "x:es" }, o: { "Ecuador": "Espanha" } }, // Pichincha em 24/mai/1822
-    { y: 1830, y1: 1830, r: { "Colombia": "Grã-Colômbia (em dissolução)" }, f: { "Colombia": "blank" } }, // dissolução formal em 19/nov/1831
+    { y: 1830, y1: 1830, r: { "Colombia": "Grã-Colômbia" }, f: { "Colombia": "blank" } }, // dissolução formal em 19/nov/1831
     { y: 1825, y1: 1827, r: { "Uruguay": "Banda Oriental (Guerra da Cisplatina)" }, f: { "Uruguay": "blank" }, o: { "Uruguay": null } }, // paz preliminar em 27/ago/1828
     { y: 1828, y1: 1829, r: { "Uruguay": "Estado Oriental do Uruguai" }, f: { "Uruguay": "blank" } }, // bandeira atual em 11/jul/1830
     { y: 1810, y1: 1819, m: ["Províncias Unidas do Rio da Prata", "blank", ["Argentina", "State of Buenos Aires"]] },

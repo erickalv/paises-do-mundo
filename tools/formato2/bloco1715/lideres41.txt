@@ -1,0 +1,115 @@
+# nome|ano|ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Abadia Principesca de Stavelot-Malmedy|1715|1730|João Ernesto de Löwenstein-Wertheim-Rochefort|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Abadia Principesca de Stavelot-Malmedy|1731|1732|Nicolas Massin|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Cochinchina (senhores Nguyễn)|1715|1724|Nguyễn Phúc Chu|Senhor|Nguyễn Phúc Chu
+Cochinchina (senhores Nguyễn)|1725|1732|Nguyễn Phúc Chú|Senhor|Nguyễn Phúc Chú
+Condado de Hanau|1715|1732|Johann Reinhard III|Conde|Johann Reinhard III, Count of Hanau
+Condado de Montbéliard (Württemberg)|1723|1732|Eberardo Luís|Duque de Württemberg|Eberhard Louis, Duke of Württemberg
+Ducado de Berg (Palatinado)|1715|1715|João Guilherme II|Duque (eleitor palatino)|Johann Wilhelm, Elector Palatine
+Ducado de Berg (Palatinado)|1716|1732|Carlos III Filipe|Duque (eleitor palatino)|Charles III Philip, Elector Palatine
+Ducado de Bouillon|1715|1720|Godefroy Maurice de La Tour d'Auvergne|Duque|Godefroy Maurice de La Tour d'Auvergne, Duke of Bouillon
+Ducado de Bouillon|1721|1729|Emmanuel Théodose de La Tour d'Auvergne|Duque|Emmanuel Théodose de La Tour d'Auvergne, Duke of Bouillon
+Ducado de Bouillon|1730|1732|Charles Godefroy de La Tour d'Auvergne|Duque|Charles Godefroy de La Tour d'Auvergne
+Ducado de Guastalla|1715|1728|Antonio Ferrante Gonzaga|Duque|Antonio Ferrante Gonzaga, Duke of Guastalla
+Ducado de Guastalla|1729|1732|Giuseppe Maria Gonzaga|Duque|Duchy of Guastalla
+Ducado de Holstein-Gottorp|1720|1732|Carlos Frederico|Duque|Charles Frederick, Duke of Holstein-Gottorp
+Ducado de Jülich (Palatinado)|1715|1715|João Guilherme II|Duque (eleitor palatino)|Johann Wilhelm, Elector Palatine
+Ducado de Jülich (Palatinado)|1716|1732|Carlos III Filipe|Duque (eleitor palatino)|Charles III Philip, Elector Palatine
+Ducado de Massa e Carrara|1715|1730|Alderano I Cybo-Malaspina|Duque|Alderano I Cybo-Malaspina
+Ducado de Massa e Carrara|1731|1732|Maria Teresa Cybo-Malaspina|Duquesa|Maria Teresa Cybo-Malaspina, Duchess of Massa
+Ducado de Saxe-Coburgo-Saalfeld|1715|1728|João Ernesto IV|Duque|Saxe-Coburg-Saalfeld
+Ducado de Saxe-Coburgo-Saalfeld|1729|1732|Cristiano Ernesto II e Francisco Josias|Duques|Christian Ernst II, Duke of Saxe-Coburg-Saalfeld
+Ducado de Saxe-Eisenach|1715|1728|João Guilherme III|Duque|John William III, Duke of Saxe-Eisenach
+Ducado de Saxe-Eisenach|1729|1732|Guilherme Henrique|Duque|Wilhelm Heinrich, Duke of Saxe-Eisenach
+Ducado de Saxe-Gota-Altemburgo|1715|1731|Frederico II|Duque|Frederick II, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Gota-Altemburgo|1732|1732|Frederico III|Duque|Frederick III, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Hildburghausen|1715|1723|Ernesto Frederico I|Duque|Ernest Frederick I, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Hildburghausen|1724|1732|Ernesto Frederico II|Duque|Ernest Frederick II, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Meiningen|1715|1723|Ernesto Luís I|Duque|Ernst Ludwig I, Duke of Saxe-Meiningen
+Ducado de Saxe-Meiningen|1724|1728|Ernesto Luís II|Duque|Ernst Ludwig II, Duke of Saxe-Meiningen
+Ducado de Saxe-Meiningen|1729|1732|Carlos Frederico|Duque|Karl Frederick, Duke of Saxe-Meiningen
+Ducado de Saxe-Weimar|1715|1727|Guilherme Ernesto|Duque|William Ernest, Duke of Saxe-Weimar
+Ducado de Saxe-Weimar|1728|1732|Ernesto Augusto I|Duque|Ernest Augustus I, Duke of Saxe-Weimar-Eisenach
+Ducado do Palatinado-Zweibrücken|1715|1717|Carlos XII da Suécia|Duque|Charles XII of Sweden
+Ducado do Palatinado-Zweibrücken|1718|1730|Gustavo Samuel Leopoldo|Duque|Gustav, Duke of Zweibrücken
+Eleitorado de Colônia|1715|1722|José Clemente da Baviera|Arcebispo-eleitor|Joseph Clemens of Bavaria
+Eleitorado de Colônia|1723|1732|Clemente Augusto da Baviera|Arcebispo-eleitor|Clemens August of Bavaria
+Eleitorado de Mogúncia|1715|1728|Lothar Franz von Schönborn|Arcebispo-eleitor|Lothar Franz von Schönborn
+Eleitorado de Mogúncia|1729|1731|Francisco Luís do Palatinado-Neuburgo|Arcebispo-eleitor|Francis Louis of Palatinate-Neuburg
+Eleitorado de Mogúncia|1732|1732|Philipp Karl von Eltz-Kempenich|Arcebispo-eleitor|Philipp Karl von Eltz-Kempenich
+Eleitorado de Tréveris|1716|1728|Francisco Luís do Palatinado-Neuburgo|Arcebispo-eleitor|Francis Louis of Palatinate-Neuburg
+Eleitorado de Tréveris|1729|1732|Franz Georg von Schönborn|Arcebispo-eleitor|Franz Georg von Schönborn
+Eleitorado do Palatinado|1715|1715|João Guilherme II|Eleitor palatino|Johann Wilhelm, Elector Palatine
+Eleitorado do Palatinado|1716|1732|Carlos III Filipe|Eleitor palatino|Charles III Philip, Elector Palatine
+Galileia (Zahir al-Umar)|1730|1732|Zahir al-Umar|Governador|Zahir al-Umar
+Landgraviato de Hesse-Homburg|1715|1732|Frederico III|Landgrave|Frederick III, Landgrave of Hesse-Homburg
+Margraviato de Baden-Baden|1715|1732|Luís Jorge|Margrave|Louis George, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1715|1732|Carlos III Guilherme|Margrave|Charles III William, Margrave of Baden-Durlach
+Margraviato de Brandemburgo-Ansbach|1715|1722|Guilherme Frederico|Margrave|William Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Ansbach|1723|1732|Carlos Guilherme Frederico|Margrave|Charles William Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1715|1725|Jorge Guilherme|Margrave|George William, Margrave of Brandenburg-Bayreuth
+Margraviato de Brandemburgo-Bayreuth|1726|1732|Jorge Frederico Carlos|Margrave|George Frederick Charles, Margrave of Brandenburg-Bayreuth
+Ordem Teutônica|1715|1731|Francisco Luís do Palatinado-Neuburgo|Grão-mestre|Francis Louis of Palatinate-Neuburg
+Ordem Teutônica|1732|1732|Clemente Augusto da Baviera|Grão-mestre|Clemens August of Bavaria
+Principado de Anhalt-Bernburg|1715|1717|Vítor Amadeu|Príncipe|Victor Amadeus, Prince of Anhalt-Bernburg
+Principado de Anhalt-Bernburg|1718|1720|Carlos Frederico|Príncipe|Karl Frederick, Prince of Anhalt-Bernburg
+Principado de Anhalt-Bernburg|1721|1732|Vítor Frederico|Príncipe|Victor Frederick, Prince of Anhalt-Bernburg
+Principado de Anhalt-Dessau|1715|1732|Leopoldo I|Príncipe|Leopold I, Prince of Anhalt-Dessau
+Principado de Anhalt-Köthen|1715|1727|Leopoldo|Príncipe|Leopold, Prince of Anhalt-Köthen
+Principado de Anhalt-Köthen|1728|1732|Augusto Luís|Príncipe|Augustus Louis, Prince of Anhalt-Köthen
+Principado de Anhalt-Zerbst|1718|1732|João Augusto|Príncipe|John Augustus, Prince of Anhalt-Zerbst
+Principado de Hohenzollern-Hechingen|1715|1732|Frederico Guilherme|Príncipe|Friedrich Wilhelm, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Sigmaringen|1715|1732|José Frederico Ernesto|Príncipe|Joseph Friedrich Ernst, Prince of Hohenzollern-Sigmaringen
+Principado de Hà Tiên (Mạc)|1715|1732|Mạc Cửu|Governador|Mạc Cửu
+Principado de Montbéliard|1715|1722|Leopoldo Eberardo|Príncipe|Leopold Eberhard, Duke of Württemberg-Montbéliard
+Principado de Neuchâtel (Prússia)|1715|1732|Frederico Guilherme I|Príncipe (rei da Prússia)|Frederick William I of Prussia
+Principado de Schwarzburg-Rudolstadt|1715|1717|Luís Frederico I|Príncipe|Louis Frederick I, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Rudolstadt|1718|1732|Frederico Antônio|Príncipe|Frederick Anton, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Sondershausen|1715|1720|Cristiano Guilherme I|Príncipe|Christian William I, Prince of Schwarzburg-Sondershausen
+Principado de Schwarzburg-Sondershausen|1721|1732|Günther XLIII|Príncipe|Günther XLIII, Prince of Schwarzburg-Sondershausen
+Principado-Bispado de Augsburgo|1715|1732|Alexandre Sigismundo do Palatinado|Príncipe-bispo|Prince-Bishopric of Augsburg
+Principado-Bispado de Bamberg|1715|1728|Lothar Franz von Schönborn|Príncipe-bispo|Lothar Franz von Schönborn
+Principado-Bispado de Bamberg|1729|1732|Friedrich Karl von Schönborn|Príncipe-bispo|Friedrich Karl von Schönborn
+Principado-Bispado de Espira|1719|1732|Damian Hugo Philipp von Schönborn|Príncipe-bispo|Damian Hugo Philipp von Schönborn
+Principado-Bispado de Estrasburgo|1715|1732|Armand Gaston Maximilien de Rohan|Príncipe-bispo|Armand Gaston Maximilien de Rohan
+Principado-Bispado de Fulda|1715|1725|Konstantin von Buttlar|Príncipe-abade|Princely Abbey of Fulda
+Principado-Bispado de Fulda|1726|1732|Adolf von Dalberg|Príncipe-abade|Prince-Bishopric of Fulda
+Principado-Bispado de Lübeck|1715|1725|Cristiano Augusto|Príncipe-bispo|Christian August of Holstein-Gottorp, Prince of Eutin
+Principado-Bispado de Lübeck|1727|1732|Adolfo Frederico|Príncipe-bispo|Adolf Frederick, King of Sweden
+Principado-Bispado de Münster|1715|1717|Franz Arnold von Wolff-Metternich zur Gracht|Príncipe-bispo|Prince-Bishopric of Münster
+Principado-Bispado de Münster|1719|1732|Clemente Augusto da Baviera|Príncipe-bispo|Clemens August of Bavaria
+Principado-Bispado de Paderborn|1715|1717|Franz Arnold von Wolff-Metternich zur Gracht|Príncipe-bispo|Prince-Bishopric of Paderborn
+Principado-Bispado de Paderborn|1719|1732|Clemente Augusto da Baviera|Príncipe-bispo|Clemens August of Bavaria
+Principado-Bispado de Passau|1715|1721|Raymund Ferdinand von Rabatta|Príncipe-bispo|Prince-Bishopric of Passau
+Principado-Bispado de Passau|1723|1732|Joseph Dominikus von Lamberg|Príncipe-bispo|Prince-Bishopric of Passau
+Principado-Bispado de Worms|1715|1731|Francisco Luís do Palatinado-Neuburgo|Príncipe-bispo|Francis Louis of Palatinate-Neuburg
+Principado-Bispado de Worms|1732|1732|Franz Georg von Schönborn|Príncipe-bispo|Franz Georg von Schönborn
+Principado-Bispado de Würzburg|1715|1718|Johann Philipp von Greiffenclau zu Vollraths|Príncipe-bispo|Johann Philipp von Greifenclau zu Vollraths
+Principado-Bispado de Würzburg|1719|1723|Johann Philipp Franz von Schönborn|Príncipe-bispo|Johann Philipp Franz von Schönborn
+Principado-Bispado de Würzburg|1724|1728|Christoph Franz von Hutten|Príncipe-bispo|Christoph Franz von Hutten
+Principado-Bispado de Würzburg|1729|1732|Friedrich Karl von Schönborn|Príncipe-bispo|Friedrich Karl von Schönborn
+Reino de Akwamu|1715|1719|Akonno|Akwamuhene|Akwamu
+Reino de Bharatpur (jats)|1722|1732|Badan Singh|Marajá|Badan Singh
+Reino de Gorkha|1715|1715|Prithvipati Shah|Rei|Prithvipati Shah
+Reino de Gorkha|1716|1732|Nara Bhupal Shah|Rei|Nara Bhupal Shah
+Reino de Keladi (Bednur)|1715|1732|Somashekara Nayaka II|Rei|Nayakas of Keladi
+Reino de Madurai (naiaques)|1715|1731|Vijaya Ranga Chokkanatha|Naiaque|Madurai Nayak dynasty
+Reino de Madurai (naiaques)|1732|1732|Meenakshi|Rainha-regente|Madurai Nayak dynasty
+Reino de Ramnad|1715|1724|Vijaya Raghunatha Sethupathi|Sethupathi|Ramnad estate
+Reino de Uidá|1715|1726|Haffon|Rei|Kingdom of Whydah
+Reino de Venad|1721|1728|Ravi Varma|Rei|Venad
+Reino de Vientiane|1715|1729|Setthathirath II|Rei|Kingdom of Vientiane
+Shirvan (Haji Dawud)|1721|1722|Haji Dawud|Líder da revolta|Haji Davud
+Siunique (David Bek)|1722|1727|David Bek|Líder|David Bek
+Siunique (David Bek)|1728|1729|Mkhitar Sparapet|Líder|Mkhitar Sparapet
+Sultanato de Banten|1715|1732|Zainul Abidin|Sultão|Banten Sultanate
+Sultanato de Mataram|1715|1718|Pakubuwana I|Susuhunan|Pakubuwono I
+Sultanato de Mataram|1719|1725|Amangkurat IV|Susuhunan|Amangkurat IV
+Sultanato de Mataram|1726|1732|Pakubuwana II|Susuhunan|Pakubuwono II of Surakarta
+Zhuz Júnior cazaque|1718|1730|Abul Khair Khan|Cã|Abul Khair Khan
+Đại Việt (dinastia Lê, senhores Trịnh)|1715|1728|Trịnh Cương|Senhor (governante de fato)|Trịnh Cương
+Đại Việt (dinastia Lê, senhores Trịnh)|1729|1732|Trịnh Giang|Senhor (governante de fato)|Trịnh Giang
+Mashhad (Malek Mahmud Sistani)|1722|1725|Malek Mahmud Sistani|Governante|Naderian Wars
+Reino de Kalahandi|1715|1720|Jugasai Deo III|Rajá|Kalahandi State
+Reino de Kalahandi|1721|1746|Khadag Rai Deo|Rajá|Kalahandi State
+Reino de Kalahandi|1747|1750|Rai Singh Deo III|Rajá|Kalahandi State

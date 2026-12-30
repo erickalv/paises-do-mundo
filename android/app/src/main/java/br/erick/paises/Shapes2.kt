@@ -12,7 +12,7 @@ import kotlin.math.hypot
 import kotlin.math.roundToInt
 
 /**
- * Formato novo do mapa da História (teste, "PDM4", ver tools/formato2/pecas.py, linhas.py e pack-linhas.mjs): formas próprias com
+ * Formato novo do mapa da História ("PDM4", ver tools/formato2/pecas.py, linhas.py e pack-linhas.mjs): formas próprias com
  * validade em anos, em vez das províncias de hoje. Sem o asset "hist2.bin" o app segue no formato atual.
  *
  * As formas são cortadas numa grade fixa e cada pedaço fica guardado uma vez só: o que não muda de um ano para o outro, ou de um
@@ -259,7 +259,8 @@ class Map2(
     windows: List<IntRange>,
 ) {
     val openStarts: Set<Int> = windows.map { it.first }.toSet()
-    val openEnds: Set<Int> = windows.map { it.last }.toSet()
+    // o ano anterior a um trecho também: o nome que só o mapa de sempre usa para ali porque o mapa muda, não porque acabou
+    val openEnds: Set<Int> = windows.flatMap { listOf(it.first - 1, it.last) }.toSet()
 
     /** [u], do mapa atual, com o nome onde ainda se vê o chão dele; null quando as formas novas cobrem tudo (ou quase) */
     fun visible(u: YearUnit, y: Int): YearUnit? {
@@ -302,7 +303,7 @@ class Map2(
 
     // a cada quadro: a mesma lista enquanto o ano não muda (dois anos lado a lado usam duas)
     private val shapeCache = object : android.util.LruCache<Int, List<Shape2>>(4) {
-        override fun create(key: Int): List<Shape2> = shapes.filter { key in it.y0..it.y1 }
+        override fun create(key: Int): List<Shape2> = if (key !in years) emptyList() else shapes.filter { key in it.y0..it.y1 }
     }
 
     private val starts = (shapes.flatMap { listOf(it.y0, it.y1 + 1) }).distinct().sorted().toIntArray()
@@ -356,13 +357,14 @@ object Shapes2 {
         val (shapes, lines) = stream.use { read(it) }
         val o = JSONObject(context.assets.open(CARDS).bufferedReader().use { it.readText() })
         val u = o.getJSONObject("u")
-        val cards = LinkedHashMap<String, Card2>()
-        for (k in u.keys()) cards[k] = card(k, cards.size, u.getJSONObject(k))
-        val years = o.getJSONArray("anos")
+        // só o último trecho é mapa refeito do mundo inteiro; o que vem antes dele é o piloto, que não vale aqui:
+        // nesses anos o app mostra o mapa de sempre
         val w = o.getJSONArray("trechos")
+        val done = w.getJSONArray(w.length() - 1).let { it.getInt(0)..it.getInt(1) }
+        val cards = LinkedHashMap<String, Card2>()
+        for (k in u.keys()) cards[k] = card(k, cards.size, u.getJSONObject(k), done.first)
         val v = o.getJSONObject("v")
-        return Map2(shapes, lines, cards, years.getInt(0)..years.getInt(1), v.keys().asSequence().associateWith { places(v.getJSONArray(it)) },
-            List(w.length()) { i -> w.getJSONArray(i).let { it.getInt(0)..it.getInt(1) } })
+        return Map2(shapes.filter { it.y1 >= done.first }, lines, cards, done, v.keys().asSequence().associateWith { places(v.getJSONArray(it)) }, listOf(done))
     }
 
     private fun spans(a: JSONArray?): Spans = if (a == null) emptyList() else List(a.length()) { i -> a.getJSONArray(i).let { Triple(it.getInt(0), it.getInt(1), it.getString(2)) } }
@@ -371,9 +373,12 @@ object Shapes2 {
         a.getJSONArray(i).let { Card2.Place(it.getInt(0), it.getInt(1), it.getInt(2) / 100.0, it.getInt(3) / 100.0, it.getDouble(4)) }
     }
 
-    private fun card(key: String, index: Int, o: JSONObject): Card2 {
-        return Card2(key, index, places(o.getJSONArray("p")), spans(o.getJSONArray("n")), spans(o.optJSONArray("f")), spans(o.optJSONArray("o")),
-            listOf("r", "t", "l", "c", "lp").associateWith { spans(o.optJSONArray(it)) })
+    /** a ficha sem o que é anterior a [first] */
+    private fun card(key: String, index: Int, o: JSONObject, first: Int): Card2 {
+        fun cut(a: JSONArray?) = spans(a).filter { it.second >= first }.map { Triple(maxOf(it.first, first), it.second, it.third) }
+        val at = places(o.getJSONArray("p")).filter { it.y1 >= first }.map { Card2.Place(maxOf(it.y0, first), it.y1, it.lon, it.lat, it.sr) }
+        return Card2(key, index, at, cut(o.getJSONArray("n")), cut(o.optJSONArray("f")), cut(o.optJSONArray("o")),
+            listOf("r", "t", "l", "c", "lp").associateWith { cut(o.optJSONArray(it)) })
     }
 
     /**

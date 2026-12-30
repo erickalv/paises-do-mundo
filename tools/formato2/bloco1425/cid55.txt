@@ -1,0 +1,58 @@
+Paris 2.35 48.86|1425 França (Hen;1435 França (Hen;1436 Reino da Fra
+Rouen 1.1 49.44|1425 França (Hen;1448 França (Hen;1449 Reino da Fra
+Caen -.37 49.18|1425 França (Hen;1449 França (Hen
+Reims 4.03 49.25|1425 França (Hen;1428 França (Hen;1429 Reino da Fra
+Orléans 1.9 47.9|1425 Reino da Fra;1428 Reino da Fra;1449 Reino da Fra
+Chartres 1.49 48.44|1431 França (Hen;1432 Reino da Fra
+Meaux 2.88 48.96|1438 França (Hen;1439 Reino da Fra
+Le_Mans .2 48.0|1425 França (Hen;1447 França (Hen;1448 Reino da Fra
+Amiens 2.3 49.89|1425 França (Hen;1434 França (Hen;1435 Estado Bor
+Bordeaux -.58 44.84|1425 Guiena;1449 Guiena
+Dijon 5.04 47.32|1425 Estado Bor;1449 Estado Bor
+Haia 4.31 52.08|1425 Holanda, Z;1432 Holanda, Z;1433 Estado Bor
+Bruxelas 4.35 50.85|1425 Ducado de Bra;1429 Ducado de Bra;1430 Estado Bor
+Namur 4.87 50.46|1428 Condado de Nam;1429 Estado Bor
+Luxemburgo 6.13 49.61|1425 Ducado de Lux;1442 Ducado de Lux;1443 Estado Bor
+Praga 14.42 50.09|1425 Boêmia (hus;1435 Boêmia (hus;1436 Reino da Boê
+Brno 16.61 49.2|1425 Ducado da Áus;1435 Ducado da Áus;1436 Reino da Boê
+Viena 16.37 48.21|1425 Ducado da Áus;1438 Ducado da Áus;1439 Terras dos Hab
+Innsbruck 11.39 47.27|1425 Tirol;1438 Tirol;1439 Terras dos Hab;1446 Tirol
+Ingolstadt 11.42 48.76|1425 Ducado da Baviera-Ing;1446 Ducado da Baviera-Ing;1447 Ducado da Baviera-Lan
+Estocolmo 18.07 59.33|1425 Suécia (Uni;1434 Suécia (em;1440 Suécia (Uni;1448 Reino da Sué
+Visby 18.3 57.63|1439 Gotlândia;1448 Gotlândia;1449 Dinamarca
+Milão 9.19 45.46|1425 Ducado de Milão;1446 Ducado de Milão;1447 República Amb;1449 República Amb
+Bréscia 10.22 45.54|1425 Ducado de Milão;1426 República de Ven
+Bérgamo 9.67 45.7|1427 Ducado de Milão;1428 República de Ven
+Ravena 12.2 44.42|1425 Senhorio de Rav;1440 Senhorio de Rav;1441 República de Ven
+Gênova 8.93 44.41|1425 Gênova (sob o du;1434 Gênova (sob o du;1435 República de Gên
+Nápoles 14.25 40.85|1425 Reino de Nápoles (dinastia de Anj;1435 Reino de Nápoles (dis;1442 Reino de Nápoles (dinastia de Ara
+Constantinopla 28.97 41.01|1425 Império Biz;1449 Império Biz
+Salônica 22.95 40.63|1425 República de Ven;1429 República de Ven;1430 Império Oto
+Ioannina 20.85 39.66|1425 Despotado do;1429 Despotado do;1430 Império Oto
+Arta 20.98 39.16|1448 Despotado do;1449 Império Oto
+Mistra 22.37 37.07|1425 Despotado da Mor;1449 Despotado da Mor
+Belgrado 20.46 44.82|1425 Despotado da Sér;1426 Despotado da Sér;1427 Reino da Hun
+Smederevo 20.93 44.66|1438 Despotado da Sér;1439 Império Oto;1443 Império Oto;1444 Despotado da Sér
+Krujë 19.79 41.51|1425 Império Oto;1442 Império Oto;1443 Liga de Lez
+İzmir 27.14 38.42|1425 Beilhique de Ayd;1426 Império Oto
+Kütahya 29.98 39.42|1425 Beilhique de Ger;1428 Beilhique de Ger;1429 Império Oto
+Konya 32.48 37.87|1425 Beilhique de Car;1449 Beilhique de Car
+Polotsk 28.77 55.49|1431 Grão-Ducado da Lit;1432 Lituânia (Š;1436 Lituânia (Š;1437 Grão-Ducado da Lit
+Kiev 30.52 50.45|1432 Lituânia (Š;1437 Lituânia (Š;1438 Grão-Ducado da Lit
+Cazã 49.1 55.79|1425 Horda de;1437 Horda de;1438 Canato de Caz
+Simferopol 34.1 45.2|1440 Horda de;1441 Canato da Cri
+Gdańsk 18.65 54.35|1425 Estado da Ord;1449 Estado da Ord
+Tabriz 46.29 38.08|1425 Qara;1449 Qara
+Shiraz 52.53 29.61|1425 Império Tim;1446 Império Tim;1447 Pérsia cen
+Herat 62.2 34.35|1425 Império Tim;1446 Império Tim;1447 Sultanato Tim
+Samarcanda 66.97 39.65|1425 Império Tim;1447 Samarcanda (Ulu;1449 Samarcanda (Ulu
+Baçorá 47.8 30.48|1425 Jalaíridas;1431 Jalaíridas;1432 Qara
+Délhi 77.21 28.65|1425 Sultanato de Délhi (din;1449 Sultanato de Délhi (din
+Multan 71.45 30.2|1425 Sultanato de Délhi (din;1442 Sultanato de Délhi (din;1443 Sultanato de Mul
+Cuttack 85.88 20.46|1425 Reino dos Gan;1433 Reino dos Gan;1434 Reino de Orissa
+Jaffna 80.02 9.67|1425 Reino de Jaf;1448 Reino de Jaf;1449 Reino de Kot
+Hanói 105.84 21.03|1425 Jiaozhi;1426 Jiaozhi;1427 Đại
+Sukhothai 99.8 17.0|1425 Reino de Suk;1437 Reino de Suk;1438 Reino de Ayu
+Mayapan -89.46 20.63|1425 Liga de May;1440 Liga de May
+Cusco -71.97 -13.52|1425 Reino de Cus;1437 Reino de Cus;1438 Império Inc
+Pequim 116.4 39.9|1425 Dinastia Ming;1449 Dinastia Ming

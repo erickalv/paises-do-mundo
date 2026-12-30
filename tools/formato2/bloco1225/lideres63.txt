@@ -1,0 +1,108 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Império Mongol|1225|1226|Gengis Khan|grão-cã|Genghis Khan
+Império Mongol|1229|1240|Ögedei|grão-cã|Ögedei Khan
+Império Mongol|1246|1247|Güyük|grão-cã|Güyük Khan
+Horda de Ouro|1242|1249|Batu|cã|Batu Khan
+Dinastia Song (sul)|1225|1249|Lizong|imperador|Emperor Lizong
+Xia Ocidental (tangutes)|1225|1225|Xianzong|imperador|Emperor Xianzong of Western Xia
+Dinastia Jin|1225|1232|Aizong|imperador|Emperor Aizong of Jin
+Xia Oriental (Puxian Wannu)|1225|1232|Puxian Wannu|rei|Puxian Wannu
+Reino da França|1225|1225|Luís VIII|rei|Louis VIII of France
+Reino da França|1226|1249|Luís IX|rei|Louis IX of France
+Reino da Inglaterra|1225|1249|Henrique III|rei|Henry III of England
+Reino da Escócia|1225|1248|Alexandre II|rei|Alexander II of Scotland
+Reino da Escócia|1249|1249|Alexandre III|rei|Alexander III of Scotland
+Gwynedd (Llywelyn, o Grande)|1225|1239|Llywelyn, o Grande|príncipe|Llywelyn the Great
+Gwynedd (Dafydd ap Llywelyn)|1240|1245|Dafydd ap Llywelyn|príncipe|Dafydd ap Llywelyn
+Condado de Toulouse (Raimundo VII)|1225|1248|Raimundo VII|conde|Raymond VII of Toulouse
+Condado de Flandres (Joana)|1225|1243|Joana|condessa|Joan, Countess of Flanders
+Condado da Provença (Raimundo Berengário IV)|1225|1244|Raimundo Berengário IV|conde|Ramon Berenguer IV, Count of Provence
+Ducado da Borgonha (Hugo IV)|1225|1249|Hugo IV|duque|Hugh IV, Duke of Burgundy
+Condado de Luxemburgo (Ermesinda)|1225|1246|Ermesinda|condessa|Ermesinde, Countess of Luxembourg
+Ducado da Baviera (Luís I)|1225|1230|Luís I|duque|Louis I, Duke of Bavaria
+Ducado da Baviera (Otão II)|1231|1249|Otão II|duque|Otto II Wittelsbach, Duke of Bavaria
+Reino da Boêmia (Otacar I)|1225|1229|Otacar I|rei|Ottokar I of Bohemia
+Reino da Boêmia (Venceslau I)|1230|1249|Venceslau I|rei|Wenceslaus I of Bohemia
+Áustria e Estíria (Leopoldo VI)|1225|1229|Leopoldo VI|duque|Leopold VI, Duke of Austria
+Áustria e Estíria (Frederico II, o Belicoso)|1230|1245|Frederico II, o Belicoso|duque|Frederick II, Duke of Austria
+Landgraviato da Turíngia (ludovíngios)|1225|1226|Luís IV|landgrave|Louis IV, Landgrave of Thuringia
+Landgraviato da Turíngia (ludovíngios)|1241|1246|Henrique Raspe|landgrave|Henry Raspe
+Marca de Meissen (Henrique, o Ilustre)|1225|1246|Henrique, o Ilustre|margrave|Henry III, Margrave of Meissen
+Reino da Sicília (Frederico II)|1225|1249|Frederico II|rei e imperador|Frederick II, Holy Roman Emperor
+Senhorio de Ezzelino III da Romano|1236|1249|Ezzelino III da Romano|senhor|Ezzelino III da Romano
+Reino de Leão|1225|1229|Afonso IX|rei|Alfonso IX of León
+Reino de Castela|1225|1229|Fernando III|rei|Ferdinand III of Castile
+Coroa de Castela|1230|1249|Fernando III|rei|Ferdinand III of Castile
+Coroa de Aragão|1225|1249|Jaime I|rei|James I of Aragon
+Reino de Portugal|1225|1246|Sancho II|rei|Sancho II of Portugal
+Reino de Portugal|1248|1249|Afonso III|rei|Afonso III of Portugal
+Taifa de Múrcia (Ibn Hud)|1228|1237|Ibn Hud|emir|Ibn Hud
+Taifa de Valência (Zayyan)|1229|1237|Zayyan ibn Mardanish|emir|Zayyan ibn Mardanish
+Reino da Hungria|1225|1234|André II|rei|Andrew II of Hungary
+Reino da Hungria|1235|1249|Béla IV|rei|Béla IV of Hungary
+Império Búlgaro (João Asen II)|1225|1240|João Asen II|czar|Ivan Asen II of Bulgaria
+Império Búlgaro (Calimã I)|1241|1245|Calimã I|czar|Kaliman I of Bulgaria
+Império Búlgaro (Miguel II Asen)|1246|1249|Miguel II Asen|czar|Michael II Asen of Bulgaria
+Império de Niceia|1225|1249|João III Ducas Vatatzes|imperador|John III Doukas Vatatzes
+Império de Tessalônica (Teodoro)|1225|1229|Teodoro Comneno Ducas|imperador|Theodore Komnenos Doukas
+Império de Tessalônica|1230|1236|Manuel Comneno Ducas|déspota|Manuel Komnenos Doukas
+Império de Tessalônica|1237|1243|João Comneno Ducas|imperador|John Komnenos Doukas
+Império de Tessalônica|1244|1245|Demétrio Ângelo Ducas|déspota|Demetrios Angelos Doukas
+Império Latino|1225|1227|Roberto de Courtenay|imperador|Robert I, Latin Emperor
+Império Latino|1229|1236|João de Brienne|imperador|John of Brienne
+Império Latino|1237|1246|Balduíno II|imperador|Baldwin II, Latin Emperor
+Império Latino (Constantinopla)|1247|1249|Balduíno II|imperador|Baldwin II, Latin Emperor
+Principado da Acaia (Godofredo I)|1225|1228|Godofredo I de Villehardouin|príncipe|Geoffrey I of Villehardouin
+Principado da Acaia (Godofredo II)|1229|1245|Godofredo II de Villehardouin|príncipe|Geoffrey II of Villehardouin
+Principado da Acaia (Guilherme II)|1246|1249|Guilherme II de Villehardouin|príncipe|William of Villehardouin
+Reino da Geórgia|1225|1244|Rusudan|rainha|Rusudan of Georgia
+Império Corásmio (Jalal al-Din)|1225|1230|Jalal al-Din Mingburnu|sultão|Jalal al-Din Mangburni
+Sultanato Aiúbida do Egito|1225|1237|Al-Kamil|sultão|Al-Kamil
+Sultanato Aiúbida do Egito|1238|1239|Al-Adil II|sultão|Al-Adil II
+Sultanato Aiúbida do Egito|1240|1248|As-Salih Ayyub|sultão|As-Salih Ayyub
+Sultanato Aiúbida do Egito|1249|1249|Turan Shah|sultão|Al-Muazzam Turanshah
+Aiúbidas de Damasco|1225|1226|Al-Muazzam Isa|sultão|Al-Mu'azzam Isa
+Aiúbidas de Damasco|1228|1228|An-Nasir Dawud|sultão|An-Nasir Dawud
+Aiúbidas de Damasco|1229|1236|Al-Ashraf Musa|sultão|Al-Ashraf Musa ibn Adil
+Aiúbidas de Damasco|1239|1244|As-Salih Ismail|sultão|As-Salih Ismail, Emir of Damascus
+Aiúbidas de Alepo|1225|1235|Al-Aziz Muhammad|sultão|Al-Aziz Muhammad
+Aiúbidas de Alepo|1236|1249|An-Nasir Yusuf|sultão|An-Nasir Yusuf
+Aiúbidas da Jazira (Al-Ashraf Musa)|1225|1237|Al-Ashraf Musa|sultão|Al-Ashraf Musa ibn Adil
+Emirado de Kerak (An-Nasir Dawud)|1229|1248|An-Nasir Dawud|emir|An-Nasir Dawud
+Sultanato de Rum|1225|1236|Kaykubad I|sultão|Kayqubad I
+Sultanato de Rum|1237|1242|Kaykhusraw II|sultão|Kaykhusraw II
+Erbil (Gökböri)|1225|1232|Gökböri|emir|Gökböri
+Mosul (Badr al-Din Lu'lu' e filhos)|1234|1249|Badr al-Din Lu'lu'|atabei|Badr al-Din Lu'lu'
+Califado Abássida|1226|1241|Al-Mustansir|califa|Al-Mustansir I
+Califado Abássida|1242|1249|Al-Musta'sim|califa|Al-Musta'sim
+Estado nizari (Alamut)|1225|1249|Ala al-Din Muhammad|imã|Muhammad III of Alamut
+Ghazni e Bamiyan (qarlughidas)|1225|1238|Hasan Qarlugh|rei|Qarlughids
+Volínia (Daniel)|1225|1237|Daniel|príncipe|Daniel of Galicia
+Galícia e Volínia (Daniel)|1230|1249|Daniel|príncipe|Daniel of Galicia
+Galícia (Mstislav, o Audaz)|1225|1226|Mstislav, o Audaz|príncipe|Mstislav Mstislavich
+Galícia (André da Hungria)|1227|1233|André da Hungria|príncipe|Andrew of Hungary, Prince of Halych
+Cracóvia e Sandomierz (Leszek, o Branco)|1225|1226|Leszek, o Branco|alto duque|Leszek the White
+Cracóvia (Ladislau III)|1228|1228|Ladislau III|alto duque|Władysław III Spindleshanks
+Cracóvia (Conrado da Mazóvia)|1229|1242|Conrado I da Mazóvia|alto duque|Konrad I of Masovia
+Cracóvia (Henrique, o Barbudo)|1232|1237|Henrique, o Barbudo|alto duque|Henry the Bearded
+Cracóvia (Henrique II, o Piedoso)|1238|1240|Henrique II, o Piedoso|alto duque|Henry II the Pious
+Cracóvia e Sandomierz (Boleslau V)|1243|1249|Boleslau V, o Casto|alto duque|Bolesław V the Chaste
+Sandomierz (Boleslau V)|1232|1242|Boleslau V, o Casto|duque|Bolesław V the Chaste
+Mazóvia e Cujávia (Conrado I)|1225|1246|Conrado I|duque|Konrad I of Masovia
+Grande Polônia (Ladislau III)|1225|1228|Ladislau III|duque|Władysław III Spindleshanks
+Grande Polônia (Ladislau Odonic)|1229|1238|Ladislau Odonic|duque|Władysław Odonic
+Reino da Dinamarca|1225|1240|Valdemar II|rei|Valdemar II of Denmark
+Reino da Dinamarca|1241|1249|Érico IV|rei|Eric IV of Denmark
+Reino da Noruega|1225|1249|Haakon IV|rei|Haakon IV
+Sultanato de Délhi (dinastia mameluca)|1225|1235|Iltutmish|sultão|Iltutmish
+Sultanato de Délhi (dinastia mameluca)|1236|1239|Razia|sultana|Razia Sultana
+Sultanato de Délhi (dinastia mameluca)|1246|1249|Nasir ud-Din Mahmud|sultão|Nasiruddin Mahmud Shah
+Multan e Uch (Qabacha)|1225|1227|Nasir ad-Din Qabacha|sultão|Nasir ad-Din Qabacha
+Reino Ahom (Assam)|1228|1249|Sukaphaa|rei|Sukaphaa
+Império do Mali|1235|1249|Sundiata Keita|mansa|Sundiata Keita
+Império Sosso|1225|1234|Sumanguru Kanté|rei|Soumaoro Kante
+Reino Haféssida de Túnis|1229|1248|Abu Zakariya Yahya|emir|Abu Zakariya Yahya
+Reino Haféssida de Túnis|1249|1249|Muhammad I al-Mustansir|emir|Muhammad I al-Mustansir
+Reino Zianida de Tlemcen|1236|1249|Yaghmurasan|sultão|Yaghmurasen ibn Zyan
+Đại Việt (dinastia Lý)|1225|1225|Lý Chiêu Hoàng|imperatriz|Lý Chiêu Hoàng
+Đại Việt (dinastia Trần)|1226|1249|Trần Thái Tông|imperador|Trần Thái Tông

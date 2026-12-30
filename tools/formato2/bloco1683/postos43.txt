@@ -1,0 +1,12 @@
+# região|nome|lon|lat|primeiro ano (31/dez)|último ano|raio em km|artigo da Wikipedia em inglês
+# América do Norte: postos no meio de terra indígena
+NA|Forte Albany|-81.68|52.21|1683|1699|45|Fort Albany, Ontario
+NA|Moose Factory|-80.60|51.26|1683|1685|30|Moose Factory
+NA|Casa Rupert|-78.76|51.49|1683|1685|30|Waskaganish
+NA|York Factory|-92.30|57.00|1683|1699|45|York Factory
+NA|Forte Frontenac|-76.48|44.23|1683|1688|20|Fort Frontenac
+NA|Forte Frontenac reconstruído|-76.48|44.23|1695|1699|20|Fort Frontenac
+NA|Forte Saint Louis des Illinois|-88.99|41.32|1683|1691|20|Fort St. Louis du Rocher
+NA|Pimiteoui (Peoria)|-89.59|40.69|1691|1699|20|Fort Crevecoeur; Peoria, Illinois
+NA|Forte de Buade|-84.73|45.87|1690|1697|20|Fort de Buade
+NA|Arkansas Post|-91.35|34.02|1686|1699|20|Arkansas Post

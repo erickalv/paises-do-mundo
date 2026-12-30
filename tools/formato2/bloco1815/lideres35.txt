@@ -1,0 +1,65 @@
+# nome|ano1|ano2|líder em 31/dez|cargo|artigo (Wikipedia em inglês)
+Ducado de Saxe-Gota-Altemburgo|1815|1821|Augusto|Duque|Augustus, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Gota-Altemburgo|1822|1824|Frederico IV|Duque|Frederick IV, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Coburgo-Saalfeld|1815|1825|Ernesto I (III)|Duque|Ernest I, Duke of Saxe-Coburg and Gotha
+Ducado de Saxe-Coburgo-Gota|1826|1839|Ernesto I|Duque|Ernest I, Duke of Saxe-Coburg and Gotha
+Ducado de Saxe-Hildburghausen|1815|1825|Frederico|Duque|Frederick, Duke of Saxe-Altenburg
+Ducado de Saxe-Altemburgo|1826|1833|Frederico|Duque|Frederick, Duke of Saxe-Altenburg
+Ducado de Saxe-Altemburgo|1834|1839|José|Duque|Joseph, Duke of Saxe-Altenburg
+Ducado de Saxe-Meiningen|1815|1839|Bernardo II|Duque|Bernhard II, Duke of Saxe-Meiningen
+Grão-Ducado de Saxe-Weimar-Eisenach|1815|1827|Carlos Augusto|Grão-duque|Karl August, Grand Duke of Saxe-Weimar-Eisenach
+Grão-Ducado de Saxe-Weimar-Eisenach|1828|1839|Carlos Frederico|Grão-duque|Charles Frederick, Grand Duke of Saxe-Weimar-Eisenach
+Ducado de Anhalt-Bernburg|1815|1833|Aleixo Frederico Cristiano|Duque|Alexius Frederick Christian, Duke of Anhalt-Bernburg
+Ducado de Anhalt-Bernburg|1834|1839|Alexandre Carlos|Duque|Alexander Karl, Duke of Anhalt-Bernburg
+Ducado de Anhalt-Dessau|1815|1816|Leopoldo III|Duque|Leopold III, Duke of Anhalt-Dessau
+Ducado de Anhalt-Dessau|1817|1839|Leopoldo IV|Duque|Leopold IV, Duke of Anhalt
+Ducado de Anhalt-Köthen|1818|1829|Frederico Fernando|Duque|Frederick Ferdinand, Duke of Anhalt-Köthen
+Ducado de Anhalt-Köthen|1830|1839|Henrique|Duque|Henry, Duke of Anhalt-Köthen
+Landgraviato de Hesse-Homburg|1815|1819|Frederico V|Landgrave|Frederick V, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1820|1828|Frederico VI|Landgrave|Frederick VI, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1829|1838|Luís Guilherme|Landgrave|Louis William, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1839|1839|Filipe|Landgrave|Philip, Landgrave of Hesse-Homburg
+Principado de Hohenzollern-Hechingen|1815|1837|Frederico|Príncipe|Friedrich, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Hechingen|1838|1839|Constantino|Príncipe|Constantine, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Sigmaringen|1815|1830|Antônio Aloísio|Príncipe|Anton Aloys, Prince of Hohenzollern-Sigmaringen
+Principado de Hohenzollern-Sigmaringen|1831|1839|Carlos|Príncipe|Karl, Prince of Hohenzollern-Sigmaringen
+Principado de Reuss-Greiz (linha mais velha)|1817|1835|Henrique XIX|Príncipe|Heinrich XIX, Prince Reuss of Greiz
+Principado de Reuss-Greiz (linha mais velha)|1836|1839|Henrique XX|Príncipe|Heinrich XX, Prince Reuss of Greiz
+Principado de Reuss-Gera (linha mais nova)|1818|1839|Henrique LXII|Príncipe|Heinrich LXII, Prince Reuss Younger Line
+Principado de Schwarzburg-Rudolstadt|1815|1839|Frederico Günther|Príncipe|Friedrich Günther, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Sondershausen|1815|1834|Günther Frederico Carlos I|Príncipe|Günther Friedrich Karl I, Prince of Schwarzburg-Sondershausen
+Principado de Schwarzburg-Sondershausen|1835|1839|Günther Frederico Carlos II|Príncipe|Günther Friedrich Karl II, Prince of Schwarzburg-Sondershausen
+Ducado de Massa e Carrara|1815|1828|Maria Beatriz de Este|Duquesa|Maria Beatrice d'Este, Duchess of Massa
+Reino de Nápoles|1815|1815|Fernando IV|Rei|Ferdinand I of the Two Sicilies
+Reino da Sicília|1815|1815|Fernando III|Rei|Ferdinand I of the Two Sicilies
+Reino da Polônia (unido à Rússia)|1815|1824|Alexandre I|Rei da Polônia e imperador da Rússia|Alexander I of Russia
+Reino da Polônia (unido à Rússia)|1825|1829|Nicolau I|Rei da Polônia e imperador da Rússia|Nicholas I of Russia
+Portugal (governo liberal, D. Maria II)|1829|1833|Maria II|Rainha|Maria II of Portugal
+Espanha (carlistas, D. Carlos)|1833|1839|Carlos de Bourbon (Carlos V)|Pretendente ao trono|Infante Carlos María Isidro of Spain
+Paxalato de Janina (Ali Paxá)|1815|1821|Ali Paxá|Paxá|Ali Pasha of Ioannina
+Beilhique de Constantina (Ahmed Bey)|1830|1837|Ahmed Bey|Bei|Ahmed Bey ben Mohamed Chérif
+Emirado de Abd el-Kader|1832|1839|Abd el-Kader|Emir|Emir Abdelkader
+Imamato do Cáucaso|1829|1831|Ghazi Muhammad|Imã|Ghazi Mullah
+Imamato do Cáucaso|1832|1833|Hamzat Bek|Imã|Hamzat Bek
+Imamato do Cáucaso (Shamil)|1834|1839|Shamil|Imã|Imam Shamil
+Kashgar (Jahangir Khoja)|1826|1826|Jahangir Khoja|Líder|Jahangir Khoja
+Forças de Diponegoro (Guerra de Java)|1825|1828|Diponegoro|Príncipe javanês|Diponegoro
+Reino Ndebele (Mzilikazi)|1823|1837|Mzilikazi|Rei|Mzilikazi
+Reino Ndebele|1838|1839|Mzilikazi|Rei|Mzilikazi
+Império de Gaza|1825|1839|Soshangane|Rei|Soshangane
+Império de Massina (Hamdallahi)|1818|1839|Seku Amadu|Almami|Seku Amadu
+República Rio-Grandense (Farrapos)|1836|1839|Bento Gonçalves|Presidente|Bento Gonçalves da Silva
+República de Tucumán|1820|1820|Bernabé Aráoz|Presidente|Bernabé Aráoz
+República de Entre Ríos|1820|1820|Francisco Ramírez|Chefe supremo|Francisco Ramírez (governor)
+Liga do Interior (unitária)|1830|1830|José María Paz|Chefe militar|José María Paz
+Nação Cherokee|1815|1826|Pathkiller|Chefe principal|Pathkiller
+Nação Cherokee|1828|1837|John Ross|Chefe principal|John Ross (Cherokee chief)
+Reino de Vientiane (tributário do Sião)|1815|1826|Anouvong|Rei|Anouvong
+Reino Ahom (protegido britânico)|1833|1837|Purandar Singha|Rei|Purandar Singha
+Nababado de Multan (Sadozai)|1815|1817|Muzaffar Khan|Nababo|Nawab Muzaffar Khan
+Philippolis (griquas)|1837|1847|Adam Kok III|Capitão|Adam Kok III
+Horda de Bukey (vassala russa)|1823|1844|Jangir|Cã|Bukey Horde
+Província Livre de Guayaquil|1820|1821|José Joaquín de Olmedo|Presidente da junta|José Joaquín de Olmedo
+Griqualândia Ocidental (griquas)|1820|1839|Andries Waterboer|Capitão|Andries Waterboer
+Ducado de Anhalt-Köthen|1815|1817|Luís Augusto|Duque|Louis Augustus, Duke of Anhalt-Köthen
+Principado de Reuss-Greiz (linha mais velha)|1815|1816|Henrique XIII|Príncipe|Heinrich XIII, Prince Reuss of Greiz

@@ -1,0 +1,43 @@
+# América espanhola: terras que a Espanha só reivindicava. país|províncias (admin1 de hoje)|primeiro ano|último ano em 31/dez|povos|artigo da Wikipedia que dá a data
+GTM|Petén|1525|1696|Itzás e outros maias do Petén|Nojpetén
+MEX|Tamaulipas|1525|1747|Povos do nordeste do México (coahuiltecas, tamaulipecos e outros)|Nuevo Santander
+MEX|Coahuila|1525|1688|Povos do nordeste do México (coahuiltecas, tamaulipecos e outros)|Coahuila
+MEX|Sonora|1525|1613|Yaquis, ópatas, pimas e seris|Sonora
+MEX|Chihuahua|1525|1566|Tarahumaras, conchos e outros povos|Chihuahua (state)
+CRI|San José,Alajuela,Heredia,Cartago,Limón,Puntarenas|1525|1562|Huetares, bribris e outros povos da Costa Rica|Cartago, Costa Rica
+COL|La Guajira|1525|1820|Wayuu (Guajira)|Wayuu people
+COL|Chocó|1525|1647|Emberás e waunanas (Chocó)|Quibdó
+ECU|Orellana,Sucumbios,Pastaza|1525|1618|Povos do alto Amazonas (omáguas, cocamas e outros)|Borja, Peru
+ECU|Napo|1525|1558|Povos do alto Amazonas (omáguas, cocamas e outros)|Baeza, Ecuador
+PER|Loreto|1525|1618|Povos do alto Amazonas (omáguas, cocamas e outros)|Borja, Peru
+PER|Ucayali,Madre de Dios|1525|1820|Asháninkas, shipibos e outros povos da selva peruana|Ucayali Department
+BOL|El Beni|1525|1681|Moxos, itonamas e outros povos do Beni|Jesuit Missions of Moxos
+BOL|Pando|1525|1824|Moxos, itonamas e outros povos do Beni|Pando Department
+BOL|Santa Cruz|1525|1560|Chiquitanos, chanés e chiriguanos|Santa Cruz de la Sierra
+PRY|Boquerón,Presidente Hayes,Alto Paraguay|1525|1824|Gran Chaco (qom, wichís, pilagás e outros povos)|Gran Chaco
+CHL|Aisén del General Carlos Ibáñez del Campo,Magallanes y Antártica Chilena|1533|1842|Chonos, kawésqares e tehuelches|Fort Bulnes
+ARG|Santiago del Estero|1550|1552|Diaguitas, omaguacas, huarpes e outros povos|Santiago del Estero
+ARG|San Juan|1550|1561|Diaguitas, omaguacas, huarpes e outros povos|San Juan, Argentina
+ARG|Tucumán|1550|1564|Diaguitas, omaguacas, huarpes e outros povos|San Miguel de Tucumán
+ARG|Córdoba,Santa Fe|1550|1572|Diaguitas, omaguacas, huarpes e outros povos|Santa Fe, Argentina
+ARG|Salta|1550|1581|Diaguitas, omaguacas, huarpes e outros povos|Salta
+ARG|La Rioja|1550|1590|Diaguitas, omaguacas, huarpes e outros povos|La Rioja, Argentina
+ARG|Jujuy|1550|1592|Diaguitas, omaguacas, huarpes e outros povos|San Salvador de Jujuy
+ARG|Catamarca|1550|1682|Diaguitas, omaguacas, huarpes e outros povos|San Fernando del Valle de Catamarca
+VEN|Lara|1546|1551|Cuicas, timotes e jirajaras|Barquisimeto
+VEN|Yaracuy|1546|1551|Cuicas, timotes e jirajaras|Barquisimeto
+VEN|Trujillo|1546|1556|Cuicas, timotes e jirajaras|Trujillo, Trujillo
+VEN|Mérida|1546|1557|Cuicas, timotes e jirajaras|Mérida, Mérida
+VEN|Táchira|1546|1560|Cuicas, timotes e jirajaras|San Cristóbal, Táchira
+VEN|Zulia|1546|1573|Cuicas, timotes e jirajaras|Maracaibo
+VEN|Carabobo|1546|1554|Caracas, cumanagotos e outros povos|Valencia, Venezuela
+VEN|Aragua,Guárico,Miranda,Distrito Capital,Vargas|1546|1566|Caracas, cumanagotos e outros povos|Caracas
+VEN|Anzoátegui|1546|1670|Caracas, cumanagotos e outros povos|Barcelona, Venezuela
+VEN|Monagas|1546|1759|Caracas, cumanagotos e outros povos|Maturín
+VEN|Barinas|1546|1576|Povos dos Llanos (otomacos, guamos, achaguas e outros)|Barinas, Barinas
+VEN|Portuguesa|1546|1590|Povos dos Llanos (otomacos, guamos, achaguas e outros)|Guanare
+VEN|Cojedes|1546|1677|Povos dos Llanos (otomacos, guamos, achaguas e outros)|San Carlos, Cojedes
+VEN|Apure|1546|1787|Povos dos Llanos (otomacos, guamos, achaguas e outros)|San Fernando de Apure
+VEN|Bolívar|1546|1594|Povos do Orinoco (caribes, piaroas, waraos e outros)|Bolívar (state)
+VEN|Delta Amacuro|1546|1820|Povos do Orinoco (caribes, piaroas, waraos e outros)|Delta Amacuro
+VEN|Amazonas|1546|1757|Povos do Orinoco (caribes, piaroas, waraos e outros)|San Fernando de Atabapo

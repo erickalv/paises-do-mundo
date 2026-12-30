@@ -47,6 +47,8 @@ import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -100,10 +102,23 @@ internal fun searchRank(norm: String, q: String): Int {
     return best
 }
 
+/** a panel opened in the first moments, before its list is read */
+@Composable
+private fun Preparing() {
+    Text("Preparando a lista…", color = Muted, fontSize = Type.note, modifier = Modifier.padding(24.dp).semantics { liveRegion = LiveRegionMode.Polite })
+}
+
 /** every territory that ever appears on the map */
 @Composable
 fun SearchScreen(model: AppModel, host: GlobeHost) {
     var q by remember { mutableStateOf("") }
+    if (!model.listsReady) {
+        Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding()) {
+            PageHeader("Buscar") { model.sideOpen = false }
+            Preparing()
+        }
+        return
+    }
     val all = model.data.territories
     val nq = normSearch(q.trim())
     // every word typed, in any order: "marrocos espanhol" finds "Marrocos (protetorado espanhol)"
@@ -186,6 +201,13 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
 // ---------------------------------------------------------------- Cores: a bottom sheet, so the globe is coloured in sight
 @Composable
 fun ColorsSheet(model: AppModel) {
+    if (!model.listsReady) {
+        Column(Modifier.sheet().padding(top = 6.dp)) {
+            Box(Modifier.padding(start = 16.dp, end = 8.dp)) { SheetHeader("Categorias", { model.sideOpen = false }) {} }
+            Preparing()
+        }
+        return
+    }
     val groups = remember { categoryGroups(model.data) }
     var group by rememberSaveable { mutableStateOf(groups.first().first) }
     val cats = groups.firstOrNull { it.first == group }?.second ?: groups.first().second

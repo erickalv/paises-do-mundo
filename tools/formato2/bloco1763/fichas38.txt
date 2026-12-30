@@ -1,0 +1,82 @@
+# nome|forma de Estado|situação ou dono|bandeira|artigo (Wikipedia em inglês)
+Ducado de Holstein-Gottorp|Ducado|parte ducal do Holstein, do grão-duque Paulo da Rússia; trocada com a Dinamarca em 1773|blank|Duchy of Holstein-Gottorp
+Ducado de Jülich (Palatinado)|Ducado|do eleitor do Palatinado, no Sacro Império|blank|Duchy of Jülich
+Ducado de Berg (Palatinado)|Ducado|do eleitor do Palatinado, no Sacro Império|blank|Duchy of Berg
+Eleitorado do Palatinado|Eleitorado|do Sacro Império; em dezembro de 1777 o eleitor herdou também a Baviera|blank|Electoral Palatinate
+Margraviato de Baden-Baden|Margraviato|do Sacro Império; herdado por Baden-Durlach em outubro de 1771|blank|Margraviate of Baden-Baden
+Margraviato de Baden-Durlach|Margraviato|do Sacro Império; reuniu os dois Badens em 1771|blank|Margraviate of Baden-Durlach
+Reserva Indígena (Proclamação Real de 1763)|Território reservado|terras das nações indígenas a oeste dos Apalaches, reivindicadas pela Grã-Bretanha e fechadas aos colonos|blank|Indian Reserve (1763)
+Império Zande (Karim Khan)|Império|governava a maior parte da Pérsia a partir de Xiraz; Karim Khan usava o título de regente (vakil)|blank|Zand dynasty
+Império Zande (sucessores de Karim Khan)|Império|os sucessores de Karim Khan, em guerra com Agha Mohammad Khan Qajar|blank|Zand dynasty
+Mazandarão e Astarabad (Qajar)|Chefia|base de Agha Mohammad Khan Qajar contra os zandes depois de 1779|blank|Agha Mohammad Khan Qajar
+Flórida Ocidental (britânica)|Colônia|Reino da Grã-Bretanha|=Reino da Grã-Bretanha|West Florida
+Flórida Ocidental (ocupação espanhola)|Ocupação militar|Espanha: Baton Rouge e Natchez em 1779, Mobile em 1780, Pensacola em 1781|=Espanha|Gulf Coast campaign
+Canato Calmuco (sob suserania russa)|Canato|vassalo do Império Russo; a maior parte do povo voltou para a Dzungária em 1771|blank|Kalmyk Khanate
+Mazagão (Portugal)|Praça-forte|Reino de Portugal; evacuada em março de 1769|=Reino de Portugal|El Jadida
+Reino de Luang Prabang|Reino|reino laosiano independente; tributário do Sião a partir de 1778|blank|Kingdom of Luang Phrabang
+Reino de Vientiane|Reino|reino laosiano; tomado pelo Sião no começo de 1779|blank|Kingdom of Vientiane
+Reino de Champasak|Reino|reino laosiano; tributário do Sião a partir de 1778|blank|Kingdom of Champasak
+Reino de Champasak (ocupação siamesa)|Ocupação militar|Sião (Reino de Thonburi)|=Reino de Thonburi (Sião)|Kingdom of Champasak
+Reino de Vientiane (ocupação siamesa)|Ocupação militar|Sião (Reino de Thonburi)|=Reino de Thonburi (Sião)|Kingdom of Vientiane
+Ilhas da Baía (britânicas)|Ocupação|Reino da Grã-Bretanha, reivindicadas pela Espanha|=Reino da Grã-Bretanha|Bay Islands Department
+Colônia do Sacramento (Portugal)|Colônia|Reino de Portugal; tomada pela Espanha em junho de 1777|=Reino de Portugal|Colonia del Sacramento
+Phimai (príncipe Thepphiphit)|Regime rival|um dos regimes que disputaram o Sião depois da queda de Ayutthaya|blank|Phimai
+Fang (Sawangkhaburi)|Regime rival|um dos regimes que disputaram o Sião depois da queda de Ayutthaya; tomado por Taksin em 1770|blank|Thonburi Kingdom
+Phitsanulok|Regime rival|um dos regimes que disputaram o Sião depois da queda de Ayutthaya; tomado por Fang|blank|Phitsanulok
+Nakhon Si Thammarat|Regime rival|um dos regimes que disputaram o Sião depois da queda de Ayutthaya; tomado por Taksin em 1769|blank|Nakhon Si Thammarat Kingdom
+Sultanato de Patani|Sultanato|independente de fato entre a queda de Ayutthaya e a conquista siamesa de 1785|blank|Patani Kingdom
+Khotyn (ocupação russa)|Ocupação militar|Rússia, na guerra de 1768–1774 com o Império Otomano|=Império Russo|Russo-Turkish War (1768–1774)
+Canato da Crimeia (ocupação russa)|Ocupação militar|Rússia, na guerra de 1768–1774 com o Império Otomano|=Império Russo|Crimean Khanate
+Cíclades (ocupação russa)|Ocupação militar|Rússia: base da frota do Báltico em Paros, na guerra de 1768–1774|=Império Russo|Russo-Turkish War (1768–1774)
+Spiš (ocupação austríaca)|Ocupação militar|Áustria; terra polonesa ocupada em 1769 e anexada em 1772|=Monarquia de Habsburgo|Spiš
+Egito (Ali Bey al-Kabir)|Governo de fato independente|Império Otomano no papel; Ali Bey deixou de pagar tributo em 1769|blank|Ali Bey al-Kabir
+Alto Egito (Hawwara, xeque Humam)|Chefia tribal|beduínos hawwaras, quase independentes dos beis do Cairo; vencidos por Ali Bey em 1769|blank|Hawwara
+Camboja (ocupação siamesa)|Ocupação militar|Sião (Reino de Thonburi), na guerra de 1771–1773 com os senhores Nguyễn|=Reino de Thonburi (Sião)|Siamese–Vietnamese War (1771–1773)
+Hà Tiên (ocupação siamesa)|Ocupação militar|Sião (Reino de Thonburi), na guerra de 1771–1773 com os senhores Nguyễn|=Reino de Thonburi (Sião)|Principality of Hà Tiên
+Principado de Hà Tiên (Mạc)|Principado|família Mạc, vassala dos senhores Nguyễn|blank|Principality of Hà Tiên
+Ilha de Santa Catarina (ocupação espanhola)|Ocupação militar|Espanha; tomada em fevereiro de 1777 e devolvida em 1778|=Espanha|Spanish–Portuguese War (1776–1777)
+Rio Grande (ocupação espanhola)|Ocupação militar|Espanha; vila tomada em abril de 1763 e recuperada por Portugal em abril de 1776|=Espanha|Rio Grande, Rio Grande do Sul
+Rebelião de Túpac Amaru II|Rebelião|área em poder dos rebeldes em 31 de dezembro de 1780, na véspera do cerco de Cusco|blank|Rebellion of Túpac Amaru II
+Selangor (ocupação holandesa)|Ocupação militar|Companhia Holandesa das Índias Orientais, de agosto de 1784 a junho de 1785|=Índias Orientais Holandesas|Selangor Sultanate
+Baçorá (ocupação persa)|Ocupação militar|Pérsia (Império Zande), de abril de 1776 até a morte de Karim Khan em 1779|blank|Siege of Basra (1775–1776)
+Baía de Delagoa (Companhia Austríaca)|Feitoria|companhia de William Bolts, sob bandeira austríaca; expulsa por Portugal em 1781|=Monarquia de Habsburgo|Austrian East India Company
+Beirute (ocupação russa)|Ocupação militar|Rússia: a frota do Mediterrâneo tomou a cidade em outubro de 1773 e saiu no começo de 1774|=Império Russo|Russian occupations of Beirut
+Galileia (Zahir al-Umar)|Governo autônomo|Império Otomano no papel; Zahir al-Umar governava a partir de Acre até 1775|blank|Zahir al-Umar
+Chefias de Chota Nagpur (nagvanshis, cheros e outros)|Chefias|reinos das colinas; a Companhia Britânica submeteu Palamu, Ranchi e Ramgarh em 1771–1772|blank|Chota Nagpur Plateau
+Chitradurga (naiaques)|Principado|naiaques de Chitradurga; tomada por Haidar Ali em 1779|blank|Nayakas of Chitradurga
+Gooty (Murari Rao Ghorpade)|Principado|chefe marata de Gooty; tomada por Haidar Ali em 1776|blank|Murari Rao
+Nababado de Cuddapah|Nababado|vassalo do Nizam no papel; tomado por Haidar Ali em 1779|blank|Kadapa
+Nababado de Savanur|Nababado|tributário dos maratas; tomado pelo sultão Tipu em 1786|blank|Savanur State
+Nababado de Bharuch|Nababado|nababos de Bharuch; tomada pela Companhia Britânica em novembro de 1772|blank|Bharuch
+Nababado de Farrukhabad (Bangash)|Nababado|afegãos bangash; sob a tutela de Awadh a partir de 1774|blank|Farrukhabad
+Nababado de Bengala (tutelado pela Companhia Britânica)|Nababado|Mir Jafar governava sob a tutela da Companhia; a administração passou a ela em 1765|blank|Nawabs of Bengal
+Madurai (Yusuf Khan)|Governo rebelde|governador que se rebelou contra o nababo de Arcot; vencido em outubro de 1764|blank|Muhammed Yusuf Khan
+Reinos maravas (Ramnad e Sivaganga)|Reinos|independentes de fato até a conquista pelo nababo de Arcot em 1772|blank|Ramnad estate
+Reinos do Malabar (Calicute, Cananor e outros)|Reinos|Samorim de Calicute e outros príncipes; conquistados por Mysore em 1766 e de novo em 1773–1774|blank|Zamorin
+Reino de Bastar|Reino|dinastia de Jagdalpur; tributário dos maratas a partir de 1778|blank|Bastar state
+Reino de Bharatpur (jats)|Reino|jats; tiveram Agra de 1761 a 1774|blank|Bharatpur State
+Reino de Cooch Behar (tributário do Butão)|Reino tributário|Butão; protegido da Companhia Britânica desde 1773|blank|Cooch Behar State
+Reino de Garha-Mandla (gonds)|Reino|gonds; anexado pelos maratas de Sagar em 1781|blank|Garha Kingdom
+Rohilkhand (chefias rohillas)|Confederação de chefias|afegãos rohillas; conquistado por Awadh, com tropas britânicas, em abril de 1774|blank|Rohilkhand
+Rohillas de Najibabad e Saharanpur|Chefia|Najib, Zabita Khan e Ghulam Qadir, chefes rohillas a norte de Délhi|blank|Najib ad-Dawlah
+Reino de Gorkha|Reino|unificava o Nepal; tomou Catmandu em setembro de 1768|blank|Gorkha Kingdom
+Reinos Malla (Catmandu, Patan e Bhaktapur)|Reinos|tomados por Gorkha em 1768 e 1769|blank|Malla (Kathmandu Valley)
+Reinos kiratis e Sen (leste do Nepal)|Reinos|Chaudandi, Vijaypur e chefias kiratis e limbus; tomados por Gorkha entre 1772 e 1774|blank|Limbuwan
+Reinos Chaubisi (Lamjung, Tanahun, Palpa e outros)|Reinos|os "vinte e quatro" reinos do Gandaki; quase todos anexados pelo Nepal até 1786|blank|Chaubisi Rajya
+Reinos Baisi (Jumla, Dailekh e outros)|Reinos|os "vinte e dois" reinos do Karnali; anexados pelo Nepal em 1789|blank|Baise Rajya
+Confederação Haudenosaunee (iroqueses)|Povos indígenas|Seis Nações; cederam terras à Grã-Bretanha em 1768 e aos Estados Unidos em 1784|blank|Iroquois
+Montreal (ocupação americana)|Ocupação militar|Treze Colônias em rebelião, de novembro de 1775 a junho de 1776|=Treze Colônias (em rebelião)|Invasion of Quebec (1775)
+Zonas sob ocupação britânica (Guerra da Independência)|Ocupação militar|Reino da Grã-Bretanha: Nova York e outras cidades mantidas pelo exército britânico|=Reino da Grã-Bretanha|American Revolutionary War
+Estado de Franklin|Estado sem reconhecimento|separado da Carolina do Norte em 1784; nunca admitido na União|blank|State of Franklin
+Córsega (ocupação francesa)|Ocupação militar|França, a quem Gênova cedeu a ilha em maio de 1768|=Reino da França|French conquest of Corsica
+Cordofão (musabba'at)|Sultanato|ramo rival da família real de Darfur|blank|Kordofan
+Futa Toro (dinastia Denianke)|Reino|dinastia peúle; derrubada pela revolução muçulmana de 1776|blank|Empire of Great Fulo
+Sultanato de Kilwa|Sultanato|independente até a ocupação por Omã em 1784–1785|blank|Kilwa Sultanate
+Manila (ocupação britânica)|Ocupação militar|Reino da Grã-Bretanha, de outubro de 1762 a abril de 1764|=Reino da Grã-Bretanha|British occupation of Manila
+Reino de Blambangan|Reino|último reino hindu de Java, sob influência de Bali; ocupado pela Companhia Holandesa em 1767|blank|Blambangan Kingdom
+Revolta de Pugachev (cossacos e basquires)|Rebelião|área em poder dos rebeldes em 31 de dezembro de 1773, com Oremburgo e Ufa cercadas|blank|Pugachev's Rebellion
+Riade (Dahham ibn Dawwas)|Emirado|rival de Diriyah por quase trinta anos; tomada pelos sauditas em 1773|blank|Riyadh
+Tây Sơn (rebelião)|Rebelião|irmãos Nguyễn de Tây Sơn, contra os senhores Nguyễn|blank|Tây Sơn wars
+Đại Việt (dinastia Lê, senhores Trịnh)|Império|os imperadores Lê reinavam e os senhores Trịnh governavam, a partir de Hanói|blank|Trịnh lords
+Đại Việt (dinastia Lê, ocupação Qing)|Ocupação militar|Império Qing, que ocupou Hanói em dezembro de 1788 para restaurar os Lê; expulso em janeiro de 1789|=Império Qing|Battle of Ngọc Hồi-Đống Đa
+Benevento e Pontecorvo (ocupação napolitana)|Ocupação militar|Reino de Nápoles, na disputa dos Bourbons com o papa Clemente XIII (1768–1774)|=Reinos de Nápoles e Sicília (Fernando IV)|Pope Clement XIII

@@ -1,0 +1,30 @@
+# região | facção | anos (31/dez) | artigos da Wikipedia (en) com a coordenada da cidade
+# Congo 1998-2003: acordo de Lusaca, mapa "Second Congo War 2001", artigo Second Congo War
+congo|mlc|2000-2002|Gbadolite;Gemena;Lisala;Bumba, Democratic Republic of the Congo;Basankusu;Libenge;Zongo, Democratic Republic of the Congo;Businga;Bongandanga;Budjala;Buta, Democratic Republic of the Congo;Bondo, Democratic Republic of the Congo
+congo|rcdml|2000-2002|Beni, Democratic Republic of the Congo;Butembo;Lubero;Bunia;Mahagi, Ituri;Aru, Democratic Republic of the Congo;Isiro;Watsa;Mambasa;Dungu, Democratic Republic of the Congo;Niangara
+congo|rcdg|2000-2002|Goma;Bukavu;Uvira;Kindu;Kisangani;Kalemie;Moba, Democratic Republic of the Congo;Kongolo, Tanganyika;Kabalo;Nyunzu;Lodja, Sankuru;Lusambo;Opala;Lubutu;Punia, Maniema;Walikale;Shabunda;Kasongo;Kibombo;Fizi, South Kivu;Rutshuru;Kabambare;Pweto;Pepa, Democratic Republic of the Congo;Ubundu;Isangi;Yangambi;Katako-Kombe
+congo|gov|2000-2002|Kinshasa;Mbandaka;Boende;Ikela;Kananga;Mbuji-Mayi;Kabinda, Lomami;Lubumbashi;Likasi;Kolwezi;Kamina, Haut-Lomami;Bukama;Inongo;Bandundu (city);Kikwit;Matadi;Ilebo;Tshikapa;Bokungu;Djolu;Kasenga;Mitwaba;Malemba Nkulu;Mweka, Democratic Republic of the Congo;Lomela, Democratic Republic of the Congo;Luebo;Bikoro;Mwene-Ditu;Kapanga;Sandoa, Lualaba;Dilolo
+# M23/AFC: HRW (jun/2026), Crisis Group 320 (dez/2025), Grupo de Peritos da ONU, Critical Threats
+kivu|m23|2012-2012|Rutshuru;Bunagana, Democratic Republic of the Congo;Kiwanja;Rumangabo
+kivu|m23|2022-2022|Rutshuru;Bunagana, Democratic Republic of the Congo;Kiwanja;Rumangabo;Kibumba
+kivu|m23|2023-2023|Rutshuru;Bunagana, Democratic Republic of the Congo;Kiwanja;Rumangabo;Kitchanga;Mweso, Democratic Republic of the Congo
+kivu|m23|2024-2024|Rutshuru;Bunagana, Democratic Republic of the Congo;Kiwanja;Rumangabo;Kitchanga;Mweso, Democratic Republic of the Congo;Rubaya, Democratic Republic of the Congo;Kanyabayonga;Kirumba, Democratic Republic of the Congo;Masisi, Democratic Republic of the Congo;Kalembe
+kivu|m23|2025-2025|Uvira;Luvungi, Democratic Republic of the Congo
+kivu|m23|2025-2026|Rutshuru;Bunagana, Democratic Republic of the Congo;Kiwanja;Rumangabo;Kitchanga;Mweso, Democratic Republic of the Congo;Rubaya, Democratic Republic of the Congo;Kanyabayonga;Kirumba, Democratic Republic of the Congo;Masisi, Democratic Republic of the Congo;Sake, Democratic Republic of the Congo;Goma;Minova, South Kivu;Kalehe;Bukavu;Kavumu Airport;Walungu;Kabare, Democratic Republic of the Congo;Kamanyola;Nyabibwe
+kivu|gov|2012-2012|Goma;Sake, Democratic Republic of the Congo;Kibumba;Kitchanga;Mweso, Democratic Republic of the Congo;Masisi, Democratic Republic of the Congo;Kanyabayonga;Lubero
+kivu|gov|2022-2023|Goma;Sake, Democratic Republic of the Congo;Masisi, Democratic Republic of the Congo;Kanyabayonga;Lubero;Rubaya, Democratic Republic of the Congo;Minova, South Kivu;Walikale
+kivu|gov|2022-2022|Kitchanga;Mweso, Democratic Republic of the Congo
+kivu|gov|2024-2024|Goma;Sake, Democratic Republic of the Congo;Lubero;Minova, South Kivu;Walikale;Pinga, Democratic Republic of the Congo
+kivu|gov|2025-2026|Lubero;Walikale;Pinga, Democratic Republic of the Congo;Butembo;Beni, Democratic Republic of the Congo;Mwenga;Shabunda;Fizi, South Kivu;Bunyakiri
+# Serra Leoa: relatórios da UNAMSIL e HRW (dez/2000)
+serraleoa|ruf|2000-2000|Makeni;Koidu;Kailahun;Kambia, Sierra Leone;Magburaka;Lunsar;Kamakwie;Pendembu;Yengema;Tongo, Sierra Leone;Buedu
+serraleoa|gov|2000-2000|Freetown;Port Loko;Bo, Sierra Leone;Kenema;Kabala, Sierra Leone;Moyamba;Bonthe;Pujehun;Mile 91;Daru, Sierra Leone;Zimmi;Masiaka;Bumbuna;Rokupr
+# Ossétia do Sul e Abkházia antes de agosto de 2008
+ossetia|oss|2000-2007|Tskhinvali;Java, Georgia;Kvaisa
+ossetia|geo|2000-2007|Akhalgori
+abkhazia|abk|2000-2007|Sukhumi;Gagra;Gudauta;Ochamchire;Gali, Georgia;Tkvarcheli;Pskhu;New Athos;Pitsunda
+abkhazia|geo|2000-2007|Chkhalta;Upper Abkhazia;Kodori Gorge
+# Boko Haram, 31/dez/2014 (califado de Gwoza): artigo Boko Haram insurgency
+bokoharam|bh|2014-2014|Gwoza;Bama, Nigeria;Gamboru;Marte, Nigeria;Dikwa;Madagali;Michika;Banki, Nigeria;Damasak;Malam Fatori;Buni Yadi;Abadam;Gulak;Kala/Balge
+bokoharam|gov|2014-2014|Maiduguri;Monguno;Baga, Borno;Biu, Nigeria;Damaturu;Potiskum;Mubi;Konduga;Yola, Nigeria;Kukawa;Magumeri;Gubio;Hong, Nigeria;Gombi, Nigeria;Chibok;Askira/Uba;Damboa;Geidam;Benisheikh
+kivu|gov|2026-2026|Uvira;Luvungi, Democratic Republic of the Congo

@@ -1,0 +1,108 @@
+# nome|primeiro ano|último ano|governante em 31/dez|cargo|artigo (Wikipedia em inglês)
+Abadia Principesca de Stavelot-Malmedy|1733|1736|Nicolas Massin|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Abadia Principesca de Stavelot-Malmedy|1737|1740|Dieudonné Drion|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Abadia Principesca de Stavelot-Malmedy|1741|1749|Joseph de Nollet|Príncipe-abade|Princely Abbey of Stavelot-Malmedy
+Condado de Montbéliard (Württemberg)|1733|1736|Carlos Alexandre|Duque de Württemberg|Charles Alexander, Duke of Württemberg
+Condado de Montbéliard (Württemberg)|1737|1749|Carlos Eugênio|Duque de Württemberg|Charles Eugene, Duke of Württemberg
+Eleitorado do Palatinado|1733|1741|Carlos III Filipe|Eleitor palatino|Charles III Philip, Elector Palatine
+Eleitorado do Palatinado|1742|1749|Carlos Teodoro|Eleitor palatino|Charles Theodore, Elector of Bavaria
+Ducado de Jülich (Palatinado)|1733|1741|Carlos III Filipe|Duque (eleitor palatino)|Charles III Philip, Elector Palatine
+Ducado de Jülich (Palatinado)|1742|1749|Carlos Teodoro|Duque (eleitor palatino)|Charles Theodore, Elector of Bavaria
+Ducado de Berg (Palatinado)|1733|1741|Carlos III Filipe|Duque (eleitor palatino)|Charles III Philip, Elector Palatine
+Ducado de Berg (Palatinado)|1742|1749|Carlos Teodoro|Duque (eleitor palatino)|Charles Theodore, Elector of Bavaria
+Margraviato de Baden-Baden|1733|1749|Luís Jorge|Margrave|Louis George, Margrave of Baden-Baden
+Margraviato de Baden-Durlach|1733|1737|Carlos III Guilherme|Margrave|Charles III William, Margrave of Baden-Durlach
+Margraviato de Baden-Durlach|1738|1749|Carlos Frederico|Margrave|Charles Frederick, Grand Duke of Baden
+Ducado de Holstein-Gottorp|1733|1738|Carlos Frederico|Duque|Charles Frederick, Duke of Holstein-Gottorp
+Ducado de Holstein-Gottorp|1739|1749|Pedro da Rússia (Carlos Pedro Ulrico)|Duque|Peter III of Russia
+Ducado de Bouillon|1733|1749|Charles Godefroy de La Tour d'Auvergne|Duque|Charles Godefroy de La Tour d'Auvergne
+Ducado de Massa e Carrara|1733|1749|Maria Teresa Cybo-Malaspina|Duquesa|Maria Teresa Cybo-Malaspina, Duchess of Massa
+Ducado de Saxe-Coburgo-Saalfeld|1733|1744|Cristiano Ernesto II e Francisco Josias|Duques|Christian Ernst II, Duke of Saxe-Coburg-Saalfeld
+Ducado de Saxe-Coburgo-Saalfeld|1745|1749|Francisco Josias|Duque|Francis Josias, Duke of Saxe-Coburg-Saalfeld
+Ducado de Saxe-Gota-Altemburgo|1733|1749|Frederico III|Duque|Frederick III, Duke of Saxe-Gotha-Altenburg
+Ducado de Saxe-Hildburghausen|1733|1744|Ernesto Frederico II|Duque|Ernest Frederick II, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Hildburghausen|1745|1749|Ernesto Frederico III|Duque|Ernest Frederick III, Duke of Saxe-Hildburghausen
+Ducado de Saxe-Meiningen|1733|1742|Carlos Frederico|Duque|Karl Frederick, Duke of Saxe-Meiningen
+Ducado de Saxe-Meiningen|1743|1745|Frederico Guilherme|Duque|Frederick Wilhelm, Duke of Saxe-Meiningen
+Ducado de Saxe-Meiningen|1746|1749|Antônio Ulrico|Duque|Anton Ulrich, Duke of Saxe-Meiningen
+Ducado de Saxe-Weimar|1733|1740|Ernesto Augusto I|Duque|Ernest Augustus I, Duke of Saxe-Weimar-Eisenach
+Ducado de Saxe-Weimar-Eisenach|1741|1747|Ernesto Augusto I|Duque|Ernest Augustus I, Duke of Saxe-Weimar-Eisenach
+Ducado de Saxe-Weimar-Eisenach|1748|1749|Ernesto Augusto II|Duque|Ernest Augustus II, Duke of Saxe-Weimar-Eisenach
+Ducado de Saxe-Eisenach|1733|1740|Guilherme Henrique|Duque|Wilhelm Heinrich, Duke of Saxe-Eisenach
+Ducado do Palatinado-Zweibrücken|1733|1734|Cristiano III|Duque|Christian III, Count Palatine of Zweibrücken
+Ducado do Palatinado-Zweibrücken|1735|1749|Cristiano IV|Duque|Christian IV, Count Palatine of Zweibrücken
+Eleitorado de Colônia|1733|1749|Clemente Augusto da Baviera|Arcebispo-eleitor|Clemens August of Bavaria
+Eleitorado de Mogúncia|1733|1742|Philipp Karl von Eltz-Kempenich|Arcebispo-eleitor|Philipp Karl von Eltz-Kempenich
+Eleitorado de Mogúncia|1743|1749|Johann Friedrich Karl von Ostein|Arcebispo-eleitor|Johann Friedrich Karl von Ostein
+Eleitorado de Tréveris|1733|1749|Franz Georg von Schönborn|Arcebispo-eleitor|Franz Georg von Schönborn
+Landgraviato de Hesse-Homburg|1733|1745|Frederico III|Landgrave|Frederick III, Landgrave of Hesse-Homburg
+Landgraviato de Hesse-Homburg|1746|1749|Frederico IV|Landgrave|Frederick IV, Landgrave of Hesse-Homburg
+Margraviato de Brandemburgo-Ansbach|1733|1749|Carlos Guilherme Frederico|Margrave|Charles William Frederick, Margrave of Brandenburg-Ansbach
+Margraviato de Brandemburgo-Bayreuth|1733|1734|Jorge Frederico Carlos|Margrave|George Frederick Charles, Margrave of Brandenburg-Bayreuth
+Margraviato de Brandemburgo-Bayreuth|1735|1749|Frederico|Margrave|Frederick, Margrave of Brandenburg-Bayreuth
+Ordem Teutônica|1733|1749|Clemente Augusto da Baviera|Grão-mestre|Clemens August of Bavaria
+Principado de Anhalt-Bernburg|1733|1749|Vítor Frederico|Príncipe|Victor Frederick, Prince of Anhalt-Bernburg
+Principado de Anhalt-Dessau|1733|1746|Leopoldo I|Príncipe|Leopold I, Prince of Anhalt-Dessau
+Principado de Anhalt-Dessau|1747|1749|Leopoldo II|Príncipe|Leopold II, Prince of Anhalt-Dessau
+Principado de Anhalt-Köthen|1733|1749|Augusto Luís|Príncipe|Augustus Louis, Prince of Anhalt-Köthen
+Principado de Anhalt-Zerbst|1733|1741|João Augusto|Príncipe|John Augustus, Prince of Anhalt-Zerbst
+Principado de Anhalt-Zerbst|1742|1745|João Luís II e Cristiano Augusto|Príncipes|Christian August, Prince of Anhalt-Zerbst
+Principado de Anhalt-Zerbst|1746|1746|Cristiano Augusto|Príncipe|Christian August, Prince of Anhalt-Zerbst
+Principado de Anhalt-Zerbst|1747|1749|Frederico Augusto|Príncipe|Frederick Augustus, Prince of Anhalt-Zerbst
+Principado de Hohenzollern-Hechingen|1733|1734|Frederico Guilherme|Príncipe|Friedrich Wilhelm, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Hechingen|1735|1749|Frederico Luís|Príncipe|Friedrich Ludwig, Prince of Hohenzollern-Hechingen
+Principado de Hohenzollern-Sigmaringen|1733|1749|José Frederico Ernesto|Príncipe|Joseph Friedrich Ernst, Prince of Hohenzollern-Sigmaringen
+Principado de Neuchâtel (Prússia)|1733|1739|Frederico Guilherme I|Príncipe (rei da Prússia)|Frederick William I of Prussia
+Principado de Neuchâtel (Prússia)|1740|1749|Frederico II|Príncipe (rei da Prússia)|Frederick the Great
+Principado de Schwarzburg-Rudolstadt|1733|1743|Frederico Antônio|Príncipe|Frederick Anton, Prince of Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Rudolstadt|1744|1749|João Frederico|Príncipe|Schwarzburg-Rudolstadt
+Principado de Schwarzburg-Sondershausen|1733|1739|Günther XLIII|Príncipe|Günther XLIII, Prince of Schwarzburg-Sondershausen
+Principado de Schwarzburg-Sondershausen|1740|1749|Henrique XXXV|Príncipe|Henry XXXV, Prince of Schwarzburg-Sondershausen
+Principado-Bispado de Augsburgo|1733|1736|Alexandre Sigismundo do Palatinado|Príncipe-bispo|Prince-Bishopric of Augsburg
+Principado-Bispado de Augsburgo|1737|1739|Johann Franz Schenk von Stauffenberg|Príncipe-bispo|Prince-Bishopric of Augsburg
+Principado-Bispado de Augsburgo|1740|1749|José de Hesse-Darmstadt|Príncipe-bispo|Prince-Bishopric of Augsburg
+Principado-Bispado de Bamberg|1733|1745|Friedrich Karl von Schönborn|Príncipe-bispo|Friedrich Karl von Schönborn
+Principado-Bispado de Würzburg|1733|1745|Friedrich Karl von Schönborn|Príncipe-bispo|Friedrich Karl von Schönborn
+Principado-Bispado de Würzburg|1746|1748|Anselm Franz von Ingelheim|Príncipe-bispo|Prince-Bishopric of Würzburg
+Principado-Bispado de Würzburg|1749|1749|Karl Philipp von Greiffenclau|Príncipe-bispo|Prince-Bishopric of Würzburg
+Principado-Bispado de Constança|1740|1742|Damian Hugo Philipp von Schönborn|Príncipe-bispo|Damian Hugo Philipp von Schönborn
+Principado-Bispado de Espira|1733|1742|Damian Hugo Philipp von Schönborn|Príncipe-bispo|Damian Hugo Philipp von Schönborn
+Principado-Bispado de Espira|1743|1749|Franz Christoph von Hutten|Príncipe-bispo|Bishop of Speyer
+Principado-Bispado de Estrasburgo|1733|1748|Armand Gaston Maximilien de Rohan|Príncipe-bispo|Armand Gaston Maximilien de Rohan
+Principado-Bispado de Fulda|1733|1736|Adolf von Dalberg|Príncipe-abade|Prince-Bishopric of Fulda
+Principado-Bispado de Fulda|1737|1749|Amand von Buseck|Príncipe-abade|Prince-Bishopric of Fulda
+Principado-Bispado de Lübeck|1733|1749|Adolfo Frederico|Príncipe-bispo|Adolf Frederick, King of Sweden
+Principado-Bispado de Münster|1733|1749|Clemente Augusto da Baviera|Príncipe-bispo|Clemens August of Bavaria
+Principado-Bispado de Paderborn|1733|1749|Clemente Augusto da Baviera|Príncipe-bispo|Clemens August of Bavaria
+Principado-Bispado de Passau|1733|1749|Joseph Dominikus von Lamberg|Príncipe-bispo|Prince-Bishopric of Passau
+Principado-Bispado de Worms|1733|1749|Franz Georg von Schönborn|Príncipe-bispo|Franz Georg von Schönborn
+Principado-Bispado de Liège|1744|1749|João Teodoro da Baviera|Príncipe-bispo|John Theodore of Bavaria
+Reino da Sicília|1735|1749|Carlos de Bourbon|Rei|Charles III of Spain
+Reino de Nápoles|1734|1749|Carlos de Bourbon|Rei|Charles III of Spain
+Ducado de Guastalla|1733|1745|Giuseppe Maria Gonzaga|Duque|Duchy of Guastalla
+Principado da Frísia Oriental|1734|1743|Carlos Edzard|Príncipe|Charles Edzard, Prince of East Frisia
+Condado de Hanau|1733|1735|Johann Reinhard III|Conde|Johann Reinhard III, Count of Hanau
+Reino de Kartli|1744|1749|Teimuraz II|Rei|Teimuraz II of Kakheti
+Reino de Kakheti|1744|1749|Erekle II|Rei|Heraclius II of Georgia
+Canato Calmuco (sob suserania russa)|1735|1740|Donduk-Ombo|Cã|Kalmyk Khanate
+Canato Calmuco (sob suserania russa)|1741|1749|Donduk-Dashi|Cã|Kalmyk Khanate
+Reino de Vientiane|1733|1749|Ong Long|Rei|Kingdom of Vientiane
+Reino de Champasak|1737|1749|Sayakumane|Rei|Kingdom of Champasak
+Reino de Champasak|1733|1736|Nokasad (Soi Sisamouth)|Rei|Kingdom of Champasak
+Galileia (Zahir al-Umar)|1733|1749|Zahir al-Umar|Governador|Zahir al-Umar
+Reino de Gorkha|1733|1742|Nara Bhupal Shah|Rei|Nara Bhupal Shah
+Reino de Gorkha|1743|1749|Prithvi Narayan Shah|Rei|Prithvi Narayan Shah
+Rohilkhand (chefias rohillas)|1741|1744|Ali Mohammed Khan|Nababo|Ali Mohammed Khan
+Reino de Bharatpur (jats)|1733|1749|Badan Singh|Marajá|Badan Singh
+Reino de Keladi (Bednur)|1733|1738|Somashekara Nayaka II|Rei|Nayakas of Keladi
+Reino de Keladi (Bednur)|1739|1749|Basavappa Nayaka II|Rei|Nayakas of Keladi
+Reino de Madurai (naiaques)|1733|1735|Meenakshi|Rainha-regente|Madurai Nayak dynasty
+Principado de Hà Tiên (Mạc)|1733|1734|Mạc Cửu|Governador|Mạc Cửu
+Principado de Hà Tiên (Mạc)|1735|1749|Mạc Thiên Tứ|Governador|Mạc Thiên Tứ
+Cochinchina (senhores Nguyễn)|1733|1737|Nguyễn Phúc Chú|Senhor|Nguyễn Phúc Chú
+Cochinchina (senhores Nguyễn)|1738|1749|Nguyễn Phúc Khoát|Senhor|Nguyễn Phúc Khoát
+Đại Việt (dinastia Lê, senhores Trịnh)|1733|1739|Trịnh Giang|Senhor (governante de fato)|Trịnh Giang
+Đại Việt (dinastia Lê, senhores Trịnh)|1740|1749|Trịnh Doanh|Senhor (governante de fato)|Trịnh Doanh
+Sultanato de Mataram|1733|1748|Pakubuwana II|Susuhunan|Pakubuwono II of Surakarta
+Sultanato de Banten|1733|1747|Zainul Arifin|Sultão|Banten Sultanate
+Gooty (Murari Rao Ghorpade)|1744|1749|Murari Rao Ghorpade|Chefe|Murari Rao

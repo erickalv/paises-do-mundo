@@ -1,0 +1,182 @@
+Constantinopla 28.97 41.01|1450 Império Bizantino;1452 Império Bizantino;1453 Império Otomano;1474 Império Otomano
+Mistra 22.37 37.07|1450 Despotado da Mor;1459 Despotado da Mor;1460 Império Otomano
+Monemvasia 23.04 36.69|1459 Despotado da Mor;1460 Estados Papais;1464 República de Ven
+Atenas 23.73 37.98|1450 Ducado de Ate;1455 Ducado de Ate;1456 Império Otomano
+Calcídia 23.6 38.46|1450 República de Ven;1469 República de Ven;1470 Império Otomano
+Mitilene 26.55 39.1|1450 Senhorio de Les;1461 Senhorio de Les;1462 Império Otomano
+Trebizonda 39.72 41.0|1450 Império de Tre;1460 Império de Tre;1461 Império Otomano
+Sinope 35.08 41.97|1450 Beilhique de Can;1460 Beilhique de Can;1461 Império Otomano
+Konya 32.48 37.87|1450 Beilhique de Car;1467 Beilhique de Car;1468 Império Otomano
+Alanya 32.0 36.55|1450 Beilhique de Ala;1470 Beilhique de Ala;1471 Império Otomano
+Smederevo 20.93 44.66|1450 Despotado da Sér;1458 Despotado da Sér;1459 Império Otomano
+Pristina 21.16 42.66|1450 Despotado da Sér;1454 Despotado da Sér;1455 Império Otomano
+Belgrado 20.46 44.82|1450 Reino da Hun;1474 Reino da Hun
+Jajce 17.27 44.34|1450 Reino da Bós;1462 Reino da Bós;1463 Reino da Hun
+Mostar 17.81 43.34|1450 Ducado de San;1465 Ducado de San;1466 Império Otomano
+Krujë 19.79 41.51|1450 Liga de Lez;1467 Liga de Lez;1468 República de Ven
+Caffa 35.38 45.03|1450 Gazária;1474 Gazária
+Mangup 33.81 44.6|1450 Principado de The;1474 Principado de The
+Kilia 29.26 45.45|1450 Principado da Val;1464 Principado da Val;1465 Principado da Mol
+Yaroslavl 39.89 57.63|1450 Principado de Yar;1462 Principado de Yar;1463 Grão-Principado de Mos
+Rostov 39.41 57.19|1450 Principado de Ros;1473 Principado de Ros;1474 Grão-Principado de Mos
+Novgorod 31.27 58.52|1450 República de Nov;1474 República de Nov
+Gdańsk 18.65 54.35|1450 Estado da Ord;1453 Estado da Ord;1454 Reino da Pol;1474 Reino da Pol
+Chojnice 17.56 53.7|1450 Estado da Ord;1465 Estado da Ord;1466 Reino da Pol
+Malbork 19.03 54.04|1450 Estado da Ord;1456 Estado da Ord;1459 Estado da Ord;1460 Reino da Pol
+Königsberg 20.51 54.71|1450 Estado da Ord;1454 Reino da Pol;1455 Estado da Ord;1474 Estado da Ord
+Brno 16.61 49.2|1450 Reino da Boê;1468 Reino da Boê;1469 Morávia
+Viena 16.37 48.21|1450 Terras dos Hab;1452 Arquiducado da Áus;1456 Arquiducado da Áus;1457 Terras dos Hab;1462 Áustria (Alb;1463 Terras dos Hab
+Linz 14.29 48.31|1457 Terras dos Hab;1458 Áustria (Alb;1462 Áustria (Alb;1463 Terras dos Hab
+Celje 15.27 46.23|1450 Condado de Cil;1455 Condado de Cil;1456 Terras dos Hab
+Kiel 10.13 54.32|1450 Schleswig;1458 Schleswig
+Estocolmo 18.07 59.33|1450 Reino da Sué;1456 Reino da Sué;1457 Suécia (Uni;1463 Suécia (Uni;1464 Reino da Sué;1470 Suécia (Uni
+Kirkwall -2.96 58.98|1450 Dinamarca;1467 Dinamarca;1468 Reino da Esc
+Lerwick -1.15 60.15|1468 Dinamarca;1469 Reino da Esc
+Berwick -2.01 55.77|1450 Reino da Ing;1460 Reino da Ing;1461 Reino da Esc
+Bordeaux -.58 44.84|1450 Guiena;1451 Reino da Fra;1452 Guiena;1453 Reino da Fra
+Bayonne -1.47 43.49|1450 Guiena;1451 Reino da Fra
+Amiens 2.3 49.89|1450 Estado Bor;1462 Estado Bor;1463 Reino da Fra;1465 Estado Bor
+Bruxelas 4.35 50.85|1450 Estado Bor;1466 Estado Borgonhês (Fil;1467 Estado Borgonhês (Car
+Arnhem 5.91 51.98|1450 Ducado de Gue;1472 Ducado de Gue;1473 Estado Bor
+Auch .58 43.65|1450 Condado de Arm;1472 Condado de Arm;1473 Reino da Fra
+Perpinhã 2.9 42.7|1450 Coroa de Ara;1462 Coroa de Ara;1463 Reino da Fra;1472 Reino da Fra;1473 Coroa de Ara
+Barcelona 2.17 41.39|1450 Coroa de Ara;1461 Coroa de Ara;1462 Principado da Cat;1471 Principado da Cat;1472 Coroa de Ara
+Gibraltar -5.35 36.14|1450 Emirado de Gra;1461 Emirado de Gra;1462 Coroa de Cas
+Tânger -5.81 35.77|1450 Sultanato Mer;1465 Reino de Fez;1470 Reino de Fez;1471 Tânger (Portugal)
+Fez -5.0 34.03|1450 Sultanato Mer;1464 Sultanato Mer;1465 Reino de Fez;1471 Reino de Fez;1472 Reino O
+Gênova 8.93 44.41|1450 República de Gên;1458 Gênova (dom;1461 República de Gên;1464 Gênova (sob o du
+Milão 9.19 45.46|1450 Ducado de Milão;1474 Ducado de Milão
+Cesena 12.24 44.14|1450 Senhorio de Ces;1464 Senhorio de Ces;1465 Estados Papais
+Famagusta 33.94 35.12|1450 Famagusta;1463 Famagusta;1464 Reino de Chipre (Lusignan)
+Tbilisi 44.8 41.72|1450 Reino da Geó;1465 Reino da Geó
+Tabriz 46.29 38.08|1450 Qara;1467 Qara;1468 Confederação Aq Qoyunlu
+Bagdá 44.36 33.31|1450 Qara;1468 Qara;1469 Confederação Aq Qoyunlu
+Isfahan 51.67 32.65|1450 Pérsia cen;1451 Pérsia cen;1452 Qara;1468 Qara;1469 Confederação Aq Qoyunlu
+Herat 62.2 34.35|1450 Sultanato Tim;1458 Sultanato Tim;1459 Império Tim;1468 Império Tim;1469 Sultanato Tim
+Samarcanda 66.97 39.65|1450 Samarcanda (tim;1451 Império Tim;1468 Império Tim;1469 Samarcanda
+Délhi 77.21 28.65|1450 Sultanato de Délhi (din;1451 Sultanato de Dél
+Junagadh 70.46 21.52|1450 Junagadh;1469 Junagadh;1470 Sultanato de Guzerate
+Jaffna 80.02 9.67|1450 Reino de Kot;1466 Reino de Kot;1467 Reino de Jaf
+Kandy 80.64 7.29|1450 Reino de Kot;1468 Reino de Kot;1469 Reino de Kan
+Quy Nhơn 109.0 13.85|1450 Champa;1470 Champa;1471 Đại
+Taizz 44.02 13.58|1450 Sultanato Ras;1453 Sultanato Ras;1454 Sultanato Taí
+Tombuctu -3.0 16.77|1450 Tuaregues;1467 Tuaregues;1468 Império Son
+Djenné -4.55 13.9|1450 Reino de Dje;1472 Reino de Dje;1473 Império Son
+Pequim 116.4 39.9|1450 Dinastia Ming;1474 Dinastia Ming
+Cairo 31.24 30.05|1450 Sultanato Mam;1474 Sultanato Mam
+Tlaxcala -98.24 19.32|1450 Tlax;1474 Tlax
+Breslávia 17.03 51.11|1450 Reino da Boêmia;1462 Reino da Boêmia (Jorge de Poděbrady);1474 Morávia
+Dresden 13.74 51.05|1450 Eleitorado da Saxônia;1462 Eleitorado da Saxônia;1474 Saxônia (Ern
+Nancy 6.18 48.69|1450 Ducado da Lorena;1462 Ducado da Lorena;1474 Ducado da Lorena
+Toro -5.39 41.52|1450 Coroa de Castela;1462 Coroa de Castela;1474 Coroa de Castela
+Nicósia 33.36 35.17|1450 *Reino de Chipre (Lusignan);1462 *Reino de Chipre (Lusignan);1474 *Reino de Chipre (Lusignan, sob controle
+Vijaya 109.05 13.9|1450 Champa;1462 Champa;1474 Đại
+Taraz 71.4 42.9|1450 Mogulistão;1462 Mogulistão (Yunus Khan);1474 Canato Cazaque
+Oujda -1.9 34.68|1450 Sultanato Merínida;1462 Sultanato Merínida;1474 Reino Oatácida
+Zaqatala 46.65 41.62|1450 Reino da Geórgia;1462 Reino da Geórgia;1474 Reinos de Kartli
+Cherdyn 56.48 60.4|1450 Grande Perm;1462 Grande Perm;1474 Grão-Principado de Moscou
+Sudak 34.97 44.85|1450 Gazária (colônias genovesas);1462 Gazária (colônias genovesas);1474 Gazária (colônias genovesas)
+Balaklava 33.6 44.52|1450 Gazária (colônias genovesas);1462 Gazária (colônias genovesas);1474 Gazária (colônias genovesas)
+Kerch 36.47 45.35|1450 Gazária (colônias genovesas);1462 Gazária (colônias genovesas);1474 Gazária (colônias genovesas)
+Merv 62.0 37.66|1450 Sultanato Tim;1462 Império Timúrida (Abu Said);1474 Sultanato Tim
+Veliky_Ustyug 46.3 60.76|1450 Ustyug (Dmitri Shemyaka);1462 Grão-Principado de Mos;1474 Grão-Principado de Mos
+Kandahar 65.71 31.61|1450 Sultanato Timúrida de Herat;1462 Império Timúrida (Abu Said);1474 Sultanato Timúrida de Herat
+Bukhara 64.42 39.77|1450 Samarcanda (timúrida Abdullah);1462 Império Timúrida (Abu Said);1474 Samarcanda (timúridas)
+Tasquente 69.28 41.31|1450 Samarcanda (timúrida Abdullah);1462 Império Timúrida (Abu Said);1474 Fergana (timúridas)
+Hami 93.51 42.83|1450 Mogulistão;1462 Mogulistão (Yunus Khan);1474 Mogulistão (Yunus Khan)
+Goa 73.9 15.49|1450 Império de Vijayanagara;1462 Império de Vijayanagara;1474 Sultanato Bahmânida
+Tashkent 69.25 41.3|1450 Samarcanda (timúrida Abdullah);1462 Império Timúrida (Abu Said);1474 Fergana (timúridas)
+Corte 9.15 42.31|1450 República de Gênova;1462 República de Gênova;1474 Gênova (sob o duque de Milão)
+Bucara 64.42 39.77|1450 Samarcanda (timúrida Abdullah);1462 Império Timúrida (Abu Said);1474 Samarcanda (timúridas)
+Yverdon 6.64 46.78|1450 Ducado de Saboia;1462 Ducado de Saboia;1474 Ducado de Saboia
+Venlo 6.17 51.37|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Bautzen 14.42 51.18|1450 Reino da Boêmia;1462 Reino da Boêmia (Jorge de Poděbrady);1474 Morávia, Silésia e Lusácia (Matias Corvi
+Demak 110.64 -6.89|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Antuérpia 4.4 51.22|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Cambrai 3.24 50.18|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Lille 3.06 50.63|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Breda_NL 4.78 51.59|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Amsterdã 4.9 52.37|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Semarang 110.42 -7.1|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Bergen_op_Zoom 4.29 51.49|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Yogyakarta 110.36 -7.8|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Bois-le-Duc 5.3 51.69|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Montmédy 5.37 49.52|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Ypres 2.88 50.85|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Luxemburgo 6.13 49.61|1450 Estado Borgonhês (Filipe, o Bom);1462 Estado Borgonhês (Filipe, o Bom);1474 Estado Borgonhês (Carlos, o Temerário)
+Odawara 139.15 35.26|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Outros domínios do Japão (período Sengok
+Van 43.38 38.5|1450 Qara Qoyunlu (Ovelha Negra);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq
+Mashhad 59.6 36.3|1450 Sultanato Tim;1462 Império Timúrida (Abu Said);1474 Sultanato Tim
+Erevan 44.51 40.18|1450 Qara Qoyunlu (Ovelha Negra);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq
+Cabul 69.17 34.53|1450 Sultanato Timúrida de Herat;1462 Império Timúrida (Abu Said);1474 Cabul
+Balkh 66.9 36.76|1450 Sultanato Tim;1462 Império Timúrida (Abu Said);1474 Sultanato Tim
+Samarkand 66.96 39.65|1450 Samarcanda;1462 Império Timúrida (Abu Said);1474 Samarcanda
+Andijan 72.34 40.78|1450 Samarcanda (timúrida Abdullah);1462 Império Timúrida (Abu Said);1474 Fergana
+Áden 45.03 12.79|1450 Sultanato Rassúlida do Iêmen;1462 Sultanato Taí;1474 Sultanato Taí
+Zabid 43.32 14.2|1450 Sultanato Rassúlida do Iêmen;1462 Sultanato Taírida do Iêmen;1474 Sultanato Taírida do Iêmen
+Aden 45.03 12.79|1450 Sultanato Rassúlida do Iêmen;1462 Sultanato Taírida do Iêmen;1474 Sultanato Taírida do Iêmen
+Moca 43.25 13.32|1450 Sultanato Rassúlida do Iêmen;1462 Sultanato Taírida do Iêmen;1474 Sultanato Taírida do Iêmen
+Kirkuk 44.39 35.47|1450 Qara Qoyunlu (Ovelha Negra);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq Qoyunlu
+Erivã 44.51 40.18|1450 Qara Qoyunlu (Ovelha Negra);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq Qoyunlu
+Kapan 46.41 39.2|1450 Qara Qoyunlu (Ovelha Negra);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq Qoyunlu
+Tóquio 139.69 35.69|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Outros domínios do Japão (período Sengok
+Ardabil 48.29 38.25|1450 Qara Qoyunlu (Ovelha Negra);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq Qoyunlu
+Klaipėda 21.13 55.71|1450 Estado da Ordem Teutônica;1462 Estado da Ordem Teutônica;1474 Estado da Ordem Teutônica (vassalo da Po
+Shiraz 52.54 29.6|1450 Pérsia central (timúrida Muhammad);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq Qoyunlu
+Teerã 51.40 35.69|1450 Pérsia central (timúrida Muhammad);1462 Qara Qoyunlu (Ovelha Negra);1474 Confederação Aq Qoyunlu
+Kerman 57.08 30.28|1450 Pérsia central (timúrida Muhammad);1462 Império Timúrida (Abu Said);1474 Confederação Aq Qoyunlu
+Gorgan 54.44 36.84|1450 Sultanato Timúrida de Herat;1462 Império Timúrida (Abu Said);1474 Sultanato Timúrida de Herat
+Hetauda 85.03 27.43|1450 Chefias do Terai central (Nepal);1462 Chefias do Terai central (Nepal);1474 Chefias do Terai central (Nepal)
+Saluzzo 7.49 44.65|1450 Marquesado de Sal;1462 Marquesado de Sal;1474 Marquesado de Sal
+Shaki 47.17 41.2|1450 Shaki (senhores locais);1462 Shaki (senhores locais);1474 Shaki (senhores locais)
+Kediri 112.01 -7.82|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Arzila -6.03 35.46|1450 Sultanato Merínida;1462 Sultanato Merínida;1474 Arzila
+Lahore 74.34 31.55|1450 Punjab (Bahlul Lodi);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Gifu 136.76 35.42|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Outros domínios do Japão (período Sengok
+Bharatpur 77.49 27.22|1450 Sultanato de Délhi (dinastia Sayyid);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Delhi 77.21 28.65|1450 Sultanato de Délhi (dinastia Sayyid);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Agra 78.02 27.18|1450 Sultanato de Délhi (dinastia Sayyid);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Bareilly 79.42 28.36|1450 Sultanato de Délhi (dinastia Sayyid);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Rampur 79.03 28.81|1450 Sultanato de Délhi (dinastia Sayyid);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Patiala 76.39 30.34|1450 Punjab (Bahlul Lodi);1462 Sultanato de Délhi (dinastia Lodi);1474 Sultanato de Délhi (dinastia Lodi)
+Surabaya 112.74 -7.26|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Pilsen 13.38 49.75|1450 Reino da Boêmia;1462 Reino da Boêmia (Jorge de Poděbrady);1474 Reino da Boêmia (Jagelões)
+Salé -6.8 34.04|1450 Sultanato Merínida;1462 Sultanato Merínida;1474 Reino Oatácida de Fez
+Tétouan -5.4 35.55|1450 Sultanato Merínida;1462 Sultanato Merínida;1474 Reino Oatácida de Fez
+Rabat -6.83 34.0|1450 Sultanato Merínida;1462 Sultanato Merínida;1474 Reino Oatácida de Fez
+Mehdia -6.65 34.26|1450 Sultanato Merínida;1462 Sultanato Merínida;1474 Reino Oatácida de Fez
+Malang 112.63 -7.98|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Surabaia 112.7 -7.3|1450 Império Majapahit;1462 Império Majapahit;1474 Império Majapahit
+Kulmbach 11.45 50.11|1450 Margraviato de Brandemburgo-Kulm;1462 Margraviato de Brandemburgo-Ansbach (com;1474 Margraviato de Brandemburgo-Ansbach (com
+Kyoto 135.77 35.01|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Miy/Outros
+Yamaguchi 131.47 34.18|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Ōuchi
+Nagoya 136.9 35.18|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Oda
+Fukui 136.22 36.06|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Asa
+Shizuoka 138.38 34.98|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Ima
+Matsue 133.05 35.47|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Ama
+Moers 6.63 51.45|1450 Condado de Moers;1462 Condado de Moers;1474 Condado de Moers
+Quioto 135.77 35.01|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Outros domínios do Japão (período Sengok
+Bayreuth 11.58 49.95|1450 Margraviato de Brandemburgo-Kulmbach;1462 Margraviato de Brandemburgo-Ansbach (com;1474 Margraviato de Brandemburgo-Ansbach (com
+Elbląg 19.4 54.15|1450 Estado da Ordem Teutônica;1462 Reino da Polônia;1474 Reino da Polônia
+Tobolsk 68.25 58.2|1450 Canato de Tiumen (Abu'l-Khayr);1462 Canato de Tiumen (Abu'l-Khayr);1474 Canato de Sibir
+Kagoshima 130.56 31.6|1450 *Japão (xogunato Ashikaga);1462 *Japão (xogunato Ashikaga);1474 Clã Shimazu
+Timbuctu -3.0 16.77|1450 Tuaregues;1462 Tuaregues;1474 Império Songai
+Azov 39.42 47.11|1450 Tana (colônias de Veneza e Gênova);1462 Tana (colônias de Veneza e Gênova);1474 Tana (colônias de Veneza e Gênova)
+Emden 7.21 53.37|1450 Frísia Oriental (casa Cirksena);1462 Frísia Oriental (casa Cirksena);1474 Condado da Frísia Oriental
+Inverness -4.25 57.47|1450 Senhorio das Ilhas (MacDonald);1462 Senhorio das Ilhas (MacDonald);1474 Senhorio das Ilhas (MacDonald)
+Nha_Trang 109.17 12.25|1450 Champa;1462 Champa;1474 Champa (K
+Chittagong 91.83 22.35|1450 Sultanato de Bengala (dinastia Ilyas Sha;1462 Reino de Mrauk;1474 Reino de Mrauk
+Podgorica 19.26 42.44|1450 Despotado da Sérvia;1462 Principado da Zeta (Crnojević);1474 Império Otomano
+Sarajevo 18.41 43.86|1450 Reino da Bósnia;1462 Império Oto;1474 Império Oto
+Vyborg 28.73 60.71|1450 Reino da Suécia (Carlos Knutsson);1462 Suécia;1474 Suécia
+Turku 22.27 60.45|1450 Reino da Suécia (Carlos Knutsson);1462 Suécia;1474 Suécia
+Helsinque 24.94 60.17|1450 Reino da Suécia (Carlos Knutsson);1462 Suécia;1474 Suécia
+Savonlinna 28.88 61.87|1450 Reino da Suécia (Carlos Knutsson);1462 Suécia;1474 Suécia
+Kragujevac 20.92 44.02|1450 Despotado da Sérvia;1462 Império Oto;1474 Império Oto
+Petropavl 69.15 54.0|1450 Canato Uzbeque (Abu'l-Khayr);1462 Canato Uzbeque (Abu'l-Khayr);1474 Canato Caz/Czar
+Aktobe 57.2 50.28|1450 Canato Uzbeque (Abu'l-Khayr);1462 Canato Uzbeque (Abu'l-Khayr);1474 Canato Caz
+Kyzylorda 65.5 44.85|1450 Canato Uzbeque (Abu'l-Khayr);1462 Canato Uzbeque (Abu'l-Khayr);1474 Baixo Syr
+Baikonur 63.38 45.98|1450 Canato Uzbeque (Abu'l-Khayr);1462 Canato Uzbeque (Abu'l-Khayr);1474 Baixo Syr
+Istambul 28.98 41.01|1450 Império Bizantino;1462 Império Oto;1474 Império Oto
+Kutaisi 42.7 42.25|1450 Reino da Geórgia;1462 Reino da Geórgia;1474 Reino de Ime
+Jolo 121.0 6.05|1450 *Reinos e sultanatos locais;1462 Sultanato de Sulu;1474 Sultanato de Sulu

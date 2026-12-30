@@ -74,6 +74,11 @@ Mudança só de código Kotlin, documentação ou `tools/` que não muda os asse
 
 As partes de países divididos precisam manter os mesmos pontos de fronteira dos vizinhos, senão a linha some (`restorePoints` em `build-data.mjs` e `split_regions.py`).
 
+## Cores do mapa
+
+Amarelo e laranja são só do território tocado (`pick`) e dos que dependem dele (`sub`). Mudou alguma cor do globo em `Themes.kt`:
+`python3 tools/temas/confere_cores.py` (termina com erro se outra cor do mapa ficar parecida com essas duas, em qualquer tema).
+
 ## Varredura de fronteiras
 
 `python3 tools/varredura.py HISTORY.json PASTA_FRAGS SAIDA` (frags = `work/data/android/frag_*.geojson` do passo 3; ~35 min, 4 processos) acha vazios, faixas, bolsões, piscas e saltos em todas as eras de −3100 a 1945 e grava `SAIDA.tsv`/`SAIDA.md`. O resultado triado fica em `docs/varredura-fronteiras.md`.

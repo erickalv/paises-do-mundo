@@ -308,7 +308,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glDrawElements(GL_TRIANGLES, all[1], GL_UNSIGNED_INT, 0)
     }
 
-    // ---------- formato novo (teste) ----------
+    // ---------- formato novo ----------
     // Cores num desenho e linhas em outro, sem profundidade: as formas vão da mais alta para a mais baixa e o estêncil deixa cada
     // ponto ser pintado uma vez só; as linhas já vêm sem o que ficaria escondido (tools/formato2/linhas.py). Só é desenhado o que
     // está na tela, por ladrilhos de GRID_TILE células.

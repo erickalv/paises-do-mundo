@@ -1,0 +1,8 @@
+# região|nome|lon|lat|primeiro ano (31/dez)|último ano|raio em km|artigo da Wikipedia em inglês
+# América do Norte: postos no meio de terra indígena
+NA|Casa Rupert|-78.76|51.49|1670|1682|30|Waskaganish
+NA|Moose Factory|-80.60|51.26|1673|1682|30|Moose Factory
+NA|Forte Albany|-81.68|52.21|1679|1682|45|Fort Albany, Ontario
+NA|Porto Nelson (forte Bourbon)|-92.30|57.00|1682|1682|45|York Factory
+NA|Forte Frontenac|-76.48|44.23|1673|1682|20|Fort Frontenac
+NA|Forte Saint Louis des Illinois|-88.99|41.32|1682|1682|20|Fort St. Louis du Rocher

@@ -1,0 +1,159 @@
+# nome|ano inicial|ano final (em 31/12)|governante|cargo|artigo (Wikipedia em inglês)
+Reino da França|1175|1179|Luís VII|rei|Louis VII of France
+Reino da França|1180|1199|Filipe II Augusto|rei|Philip II of France
+Reino da Inglaterra|1175|1188|Henrique II|rei|Henry II of England
+Reino da Inglaterra|1189|1198|Ricardo Coração de Leão|rei|Richard I of England
+Reino da Inglaterra|1199|1199|João Sem Terra|rei|John, King of England
+Império Angevino (Henrique II)|1175|1188|Henrique II|rei da Inglaterra|Henry II of England
+Império Angevino (Ricardo Coração de Leão)|1189|1198|Ricardo Coração de Leão|rei da Inglaterra|Richard I of England
+Império Angevino (João Sem Terra)|1199|1199|João Sem Terra|rei da Inglaterra|John, King of England
+Reino da Escócia|1175|1199|Guilherme, o Leão|rei|William the Lion
+Sacro Império Romano|1175|1189|Frederico Barbarossa|imperador|Frederick Barbarossa
+Sacro Império Romano|1190|1196|Henrique VI|imperador|Henry VI, Holy Roman Emperor
+Gwynedd do leste (Dafydd ab Owain)|1175|1194|Dafydd ab Owain|príncipe|Dafydd ab Owain Gwynedd
+Gwynedd do oeste (Rhodri ab Owain)|1175|1189|Rhodri ab Owain|príncipe|Rhodri ab Owain Gwynedd
+Gwynedd (Llywelyn, o Grande)|1195|1199|Llywelyn, o Grande|príncipe|Llywelyn the Great
+Powys (Owain Cyfeiliog)|1175|1194|Owain Cyfeiliog|príncipe|Owain Cyfeiliog
+Powys (Gwenwynwyn)|1195|1199|Gwenwynwyn|príncipe|Gwenwynwyn ab Owain Cyfeiliog
+Powys do norte (Gruffydd Maelor)|1175|1190|Gruffydd Maelor|príncipe|Gruffydd Maelor
+Deheubarth (Rhys ap Gruffydd)|1175|1196|Rhys ap Gruffydd|príncipe|Rhys ap Gruffydd
+Condado de Toulouse (Raimundo V)|1175|1193|Raimundo V|conde|Raymond V, Count of Toulouse
+Condado de Toulouse (Raimundo VI)|1194|1199|Raimundo VI|conde|Raymond VI of Toulouse
+Ducado da Bretanha (Godofredo II)|1181|1185|Godofredo II|duque|Geoffrey II, Duke of Brittany
+Ducado da Bretanha (Constança)|1186|1195|Constança|duquesa|Constance, Duchess of Brittany
+Ducado da Bretanha (Artur I)|1196|1199|Artur I|duque|Arthur I, Duke of Brittany
+Condado da Provença (Raimundo Berengário III)|1175|1180|Raimundo Berengário III|conde|Ramon Berenguer III, Count of Provence
+Condado da Provença (Sancho)|1181|1184|Sancho|conde|Sancho, Count of Provence
+Condado de Flandres (Filipe da Alsácia)|1175|1190|Filipe da Alsácia|conde|Philip I, Count of Flanders
+Condado de Flandres (Balduíno VIII)|1191|1193|Balduíno VIII|conde|Baldwin V, Count of Hainaut
+Condado de Flandres (Balduíno IX)|1194|1199|Balduíno IX|conde|Baldwin I, Latin Emperor
+Franco-Condado (Frederico Barbarossa)|1175|1189|Frederico Barbarossa|conde|Frederick Barbarossa
+Franco-Condado (Otão I)|1190|1199|Otão I|conde|Otto I, Count of Burgundy
+Condado de Luxemburgo (Henrique, o Cego)|1175|1195|Henrique, o Cego|conde|Henry IV, Count of Luxembourg
+Condado de Luxemburgo (Otão da Borgonha)|1196|1196|Otão I da Borgonha|conde|Otto I, Count of Burgundy
+Condado de Luxemburgo (Ermesinda)|1197|1199|Ermesinda|condessa|Ermesinde, Countess of Luxembourg
+Ducado da Baviera (Henrique, o Leão)|1175|1179|Henrique, o Leão|duque|Henry the Lion
+Ducado da Baviera (Otão I)|1180|1182|Otão I|duque|Otto I, Duke of Bavaria
+Ducado da Baviera (Luís I)|1183|1199|Luís I|duque|Louis I, Duke of Bavaria
+Ducado da Boêmia|1175|1177|Soběslav II|duque|Soběslav II, Duke of Bohemia
+Ducado da Boêmia|1178|1188|Frederico|duque|Frederick, Duke of Bohemia
+Ducado da Boêmia|1189|1190|Conrado II Otão|duque|Conrad II of Bohemia
+Ducado da Boêmia|1193|1196|Henrique Bretislau|duque e bispo|Duchy of Bohemia
+Ducado da Boêmia|1197|1197|Otacar I|duque|Ottokar I of Bohemia
+Reino da Boêmia (Otacar I)|1198|1199|Otacar I|rei|Ottokar I of Bohemia
+Ducado da Áustria (Henrique II)|1175|1176|Henrique II Jasomirgott|duque|Henry II, Duke of Austria
+Ducado da Áustria (Leopoldo V)|1177|1191|Leopoldo V|duque|Leopold V, Duke of Austria
+Áustria e Estíria (Leopoldo V)|1192|1193|Leopoldo V|duque|Leopold V, Duke of Austria
+Ducado da Áustria (Frederico I)|1194|1197|Frederico I|duque|Frederick I, Duke of Austria
+Áustria e Estíria (Leopoldo VI)|1198|1199|Leopoldo VI|duque|Leopold VI, Duke of Austria
+Marca da Estíria (Otacar IV)|1175|1179|Otacar IV|margrave|Ottokar IV, Duke of Styria
+Ducado da Estíria (Otacar IV)|1180|1191|Otacar IV|duque|Ottokar IV, Duke of Styria
+Ducado da Estíria (Leopoldo VI)|1194|1197|Leopoldo VI|duque|Leopold VI, Duke of Austria
+Landgraviato da Turíngia (ludovíngios)|1175|1189|Luís III|landgrave|Louis III, Landgrave of Thuringia
+Landgraviato da Turíngia (ludovíngios)|1190|1199|Hermano I|landgrave|Hermann I, Landgrave of Thuringia
+Marca de Meissen (Otão, o Rico)|1175|1189|Otão, o Rico|margrave|Otto II, Margrave of Meissen
+Marca de Meissen (Alberto I)|1190|1194|Alberto I|margrave|Albert I, Margrave of Meissen
+Marca de Meissen (Dietrich)|1198|1199|Dietrich|margrave|Theodoric I, Margrave of Meissen
+Reino da Sicília (Guilherme II)|1175|1188|Guilherme II|rei|William II of Sicily
+Reino da Sicília (Tancredo)|1190|1193|Tancredo|rei|Tancred, King of Sicily
+Reino da Sicília (Henrique VI)|1194|1196|Henrique VI|rei|Henry VI, Holy Roman Emperor
+Reino da Sicília (Constança)|1197|1197|Constança|rainha|Constance, Queen of Sicily
+Reino da Sicília (Frederico II)|1198|1199|Frederico II|rei|Frederick II, Holy Roman Emperor
+Reino de Leão|1175|1187|Fernando II|rei|Ferdinand II of León
+Reino de Leão|1188|1199|Afonso IX|rei|Alfonso IX of León
+Reino de Castela|1175|1199|Afonso VIII|rei|Alfonso VIII of Castile
+Coroa de Aragão|1175|1195|Afonso II|rei|Alfonso II of Aragon
+Coroa de Aragão|1196|1199|Pedro II|rei|Peter II of Aragon
+Reino de Navarra|1175|1193|Sancho VI|rei|Sancho VI of Navarre
+Reino de Navarra|1194|1199|Sancho VII|rei|Sancho VII of Navarre
+Reino de Portugal|1175|1184|Afonso Henriques|rei|Afonso I of Portugal
+Reino de Portugal|1185|1199|Sancho I|rei|Sancho I of Portugal
+Califado Almóada|1175|1183|Abu Yaqub Yusuf|califa|Abu Yaqub Yusuf
+Califado Almóada|1184|1198|Abu Yusuf Yaqub al-Mansur|califa|Abu Yusuf Yaqub al-Mansur
+Califado Almóada|1199|1199|An-Nasir|califa|Muhammad al-Nasir
+Reino da Hungria|1175|1195|Béla III|rei|Béla III of Hungary
+Reino da Hungria|1196|1199|Emerico|rei|Emeric, King of Hungary
+Reino da Dinamarca|1175|1181|Valdemar I|rei|Valdemar I of Denmark
+Reino da Dinamarca|1182|1199|Canuto VI|rei|Canute VI of Denmark
+Reino da Noruega|1175|1183|Magno V|rei|Magnus V of Norway
+Reino da Noruega|1184|1199|Sverre|rei|Sverre of Norway
+Reino da Suécia|1175|1194|Canuto I|rei|Canute I of Sweden
+Reino da Suécia|1196|1199|Sverker II|rei|Sverker II of Sweden
+Reino da Sérvia|1175|1195|Estêvão Nemanja|grão-príncipe|Stefan Nemanja
+Reino da Sérvia|1196|1199|Estêvão Nemanjić|grão-príncipe|Stefan the First-Crowned
+Banato da Bósnia (Kulin)|1180|1199|Kulin|bano|Ban Kulin
+Império Bizantino|1175|1179|Manuel I Comneno|imperador|Manuel I Komnenos
+Império Bizantino|1180|1182|Aleixo II Comneno|imperador|Alexios II Komnenos
+Império Bizantino|1183|1184|Andrônico I Comneno|imperador|Andronikos I Komnenos
+Império Bizantino|1185|1194|Isaac II Ângelo|imperador|Isaac II Angelos
+Império Bizantino|1195|1199|Aleixo III Ângelo|imperador|Alexios III Angelos
+Império Búlgaro (Pedro e Asen)|1185|1195|Pedro e Asen|czares|Ivan Asen I of Bulgaria
+Império Búlgaro (Pedro)|1196|1196|Pedro|czar|Peter II of Bulgaria
+Império Búlgaro (Kaloyan)|1197|1199|Kaloyan|czar|Kaloyan of Bulgaria
+Prosek (Dobromir Crisos)|1197|1199|Dobromir Crisos|governante|Dobromir Chrysos
+Cefalônia e Zacinto (Margaritone, vassalo da Sicília)|1185|1193|Margaritone de Brindisi|conde|Margaritus of Brindisi
+Chipre (Isaac Comneno)|1185|1190|Isaac Comneno|imperador|Isaac Komnenos of Cyprus
+Senhorio de Chipre (Lusignan)|1192|1193|Guido de Lusignan|senhor|Guy of Lusignan
+Senhorio de Chipre (Lusignan)|1194|1196|Amalrico de Lusignan|senhor|Aimery of Cyprus
+Reino de Jerusalém|1175|1184|Balduíno IV|rei|Baldwin IV of Jerusalem
+Reino de Jerusalém|1186|1186|Guido de Lusignan|rei|Guy of Lusignan
+Reino da Geórgia|1175|1183|Jorge III|rei|George III of Georgia
+Reino da Geórgia|1184|1199|Tamar|rainha|Tamar of Georgia
+Reino Armênio da Cilícia|1175|1186|Ruben III|príncipe|Ruben III, Prince of Armenia
+Reino Armênio da Cilícia|1187|1198|Leão|príncipe|Leo I, King of Armenia
+Reino Armênio da Cilícia|1199|1199|Leão I|rei|Leo I, King of Armenia
+Sultanato de Rum|1175|1191|Kilij Arslan II|sultão|Kilij Arslan II
+Sultanato de Rum|1192|1195|Kaykhusraw I|sultão|Kaykhusraw I
+Sultanato de Rum|1196|1199|Suleiman II|sultão|Suleiman II of Rûm
+Sultanato Aiúbida (Saladino)|1175|1192|Saladino|sultão|Saladin
+Egito aiúbida (Al-Aziz Uthman)|1193|1197|Al-Aziz Uthman|sultão|Al-Aziz Uthman
+Egito aiúbida (Al-Mansur Muhammad)|1198|1199|Al-Mansur Muhammad|sultão|Al-Mansur Muhammad
+Aiúbidas de Damasco (Al-Afdal)|1193|1195|Al-Afdal|emir|Al-Afdal ibn Salah ad-Din
+Sultanato Aiúbida (Al-Adil)|1193|1199|Al-Adil|emir|Al-Adil I
+Aiúbidas de Alepo|1193|1199|Az-Zahir Ghazi|emir|Az-Zahir Ghazi
+Alepo (zênguidas)|1175|1180|As-Salih Ismail|emir|As-Salih Ismail al-Malik
+Iêmen aiúbida (Turan-Shah)|1175|1179|Turan-Shah|emir|Turan-Shah
+Iêmen aiúbida (Tughtakin)|1182|1196|Tughtakin|emir|Tughtakin ibn Ayyub
+Erbil (Gökböri)|1190|1199|Gökböri|emir|Gökböri
+Califado Abássida|1175|1179|Al-Mustadi|califa|Al-Mustadi
+Califado Abássida|1180|1199|An-Nasir|califa|Al-Nasir
+Estado nizari (Alamut)|1175|1199|Muhammad II|imã|Muhammad II of Alamut
+Sultanato Seljúcida do Iraque (Tughril III)|1191|1193|Tughril III|sultão|Toghrul III
+Sultanato Seljúcida do Iraque (sob os eldiguzidas)|1176|1190|Tughril III|sultão|Toghrul III
+Império Corásmio (Tekish)|1175|1199|Tekish|xá|Ala al-Din Tekish
+Khorasan (Sultan Shah)|1181|1192|Sultan Shah|governante|Sultan Shah of Khwarazm
+Império Ghúrida (Ghiyath e Muizz al-Din)|1175|1199|Ghiyath al-Din Muhammad|sultão|Ghiyath al-Din Muhammad
+Kara Khitai (Liao Ocidental)|1175|1176|Yelü Pusuwan|imperatriz|Yelü Pusuwan
+Kara Khitai (Liao Ocidental)|1177|1199|Yelü Zhilugu|imperador|Yelü Zhilugu
+Dinastia Song (sul)|1175|1188|Xiaozong|imperador|Emperor Xiaozong of Song
+Dinastia Song (sul)|1189|1193|Guangzong|imperador|Emperor Guangzong of Song
+Dinastia Song (sul)|1194|1199|Ningzong|imperador|Emperor Ningzong
+Dinastia Jin|1175|1188|Shizong|imperador|Emperor Shizong of Jin
+Dinastia Jin|1189|1199|Zhangzong|imperador|Emperor Zhangzong of Jin
+Xia Ocidental (tangutes)|1175|1192|Renzong|imperador|Emperor Renzong of Western Xia
+Xia Ocidental (tangutes)|1193|1199|Huanzong|imperador|Emperor Huanzong of Western Xia
+Galícia (Yaroslav Osmomysl)|1175|1186|Yaroslav Osmomysl|príncipe|Yaroslav Osmomysl
+Volínia (Romano, o Grande)|1175|1198|Romano Mstislavich|príncipe|Roman the Great
+Galícia e Volínia (Romano, o Grande)|1199|1199|Romano, o Grande|príncipe|Roman the Great
+Grão-Principado de Moscou|1176|1199|Vsevolod, o Grande Ninho|grão-príncipe|Vsevolod the Big Nest
+Sandomierz (Casimiro, o Justo)|1175|1176|Casimiro, o Justo|duque|Casimir II the Just
+Polônia (Casimiro, o Justo)|1177|1193|Casimiro, o Justo|alto duque|Casimir II the Just
+Cracóvia e Grande Polônia (Mieszko, o Velho)|1175|1176|Mieszko, o Velho|alto duque|Mieszko III the Old
+Cracóvia e Grande Polônia (Mieszko, o Velho)|1198|1199|Mieszko, o Velho|alto duque|Mieszko III the Old
+Grande Polônia (Mieszko, o Velho)|1182|1197|Mieszko, o Velho|duque|Mieszko III the Old
+Cracóvia e Sandomierz (Leszek, o Branco)|1194|1197|Leszek, o Branco|alto duque|Leszek the White
+Sandomierz e Mazóvia (Leszek, o Branco)|1198|1199|Leszek, o Branco|duque|Leszek the White
+Mazóvia e Cujávia (Leszek, filho de Boleslau IV)|1175|1185|Leszek|duque|Leszek, Duke of Masovia
+Reino Chahamana de Ajmer|1177|1191|Prithviraj Chauhan|rei|Prithviraj Chauhan
+Reino Gahadavala de Kannauj|1175|1193|Jayachandra|rei|Jayachandra
+Chalukyas de Kalyani (Someshvara IV)|1184|1188|Someshvara IV|rei|Someshvara IV
+Reino dos Sena|1179|1199|Lakshmana Sena|rei|Lakshmana Sena
+Reino de Polonnaruwa|1175|1185|Parakramabahu I|rei|Parakramabahu I
+Reino de Polonnaruwa|1187|1195|Nissanka Malla|rei|Nissanka Malla of Polonnaruwa
+Império Khmer|1181|1199|Jayavarman VII|rei|Jayavarman VII
+Đại Việt (dinastia Lý)|1175|1199|Lý Cao Tông|imperador|Lý Cao Tông
+Banu Ghaniya (Ali ibn Ghaniya)|1184|1187|Ali ibn Ghaniya|emir|Banu Ghaniya
+Ifríquia (Yahya ibn Ghaniya)|1188|1199|Yahya ibn Ghaniya|emir|Banu Ghaniya
+Ducado da Borgonha (Hugo III)|1175|1191|Hugo III|duque|Hugh III, Duke of Burgundy
+Ducado da Borgonha (Eudes III)|1192|1199|Eudes III|duque|Odo III, Duke of Burgundy
+Reino Chandela (Jejakabhukti)|1175|1199|Paramardi|rei|Paramardi

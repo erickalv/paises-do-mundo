@@ -1,0 +1,107 @@
+Edimburgo -3.19 55.95|1650 Escócia (ocup;1652 Escócia (ocup;1653 Commonwealth da Inglaterra, E;1659 Commonwealth da Inglaterra, E
+Aberdeen -2.15 57.15|1650 Reino da Esc;1651 Escócia (ocup;1653 Commonwealth da Inglaterra, E
+Inverness -4.25 57.47|1650 Reino da Esc;1651 Reino da Esc;1652 Escócia (ocup;1653 Commonwealth
+Londres -0.13 51.5|1650 Commonwealth da Inglaterra;1659 Commonwealth da Inglaterra, E
+Dublin -6.3 53.34|1650 Irlanda (ocup;1652 Irlanda (ocup;1653 Commonwealth da Inglaterra, E
+Limerick -8.6 52.65|1650 Irlanda (confed;1651 Irlanda (ocup;1653 Commonwealth
+Galway -8.95 53.3|1650 Irlanda (confed;1651 Irlanda (confed;1652 Irlanda (ocup;1653 Commonwealth
+Barcelona 2.15 41.4|1650 Catalunha;1651 Catalunha;1652 Espanha;1659 Espanha
+Lleida 0.62 41.62|1650 Espanha;1659 Espanha
+Perpinhã 2.89 42.69|1650 Rossilhão;1658 Rossilhão;1659 Reino da França
+Montmédy 5.37 49.52|1650 Países Baixos Esp;1656 Países Baixos Esp;1657 Reino da França
+Lille 3.06 50.63|1650 Países Baixos Esp;1659 Países Baixos Esp
+Arras 2.78 50.29|1650 Países Baixos Espanhóis (oc;1658 Países Baixos Espanhóis (oc;1659 Reino da França
+Dunquerque 2.4 51.02|1650 Países Baixos Espanhóis (oc;1652 Países Baixos Espanhóis;1658 Dunquerque;1659 Dunquerque
+Ypres 2.88 50.85|1650 Países Baixos Esp;1657 Países Baixos Esp;1658 Países Baixos Espanhóis (oc
+Orange 4.81 44.14|1650 Principado de Or;1659 Principado de Or
+Olivença -7.1 38.68|1650 Reino de Port;1656 Reino de Port;1657 Olivença
+Casale 8.45 45.13|1650 Casale;1651 Casale;1652 Ducado de M
+Vercelli 8.42 45.33|1650 Vercelli;1659 Vercelli
+Königsberg 20.6 54.7|1650 Ducado da Prússia (Brandemburgo, f;1655 Ducado da Prússia (Brandemburgo, f;1656 Ducado da Prússia (Brandemburgo);1657 Brandemburgo-Pr
+Lębork 17.75 54.54|1650 República das Du;1656 República das Du;1657 Brandemburgo-Pr
+Kołobrzeg 15.6 54.15|1650 Pomerânia Or;1652 Pomerânia Or;1653 Brandemburgo-Pr
+Varsóvia 21.01 52.23|1650 República das Du;1655 Polônia-Lituânia (oc;1656 República das Du;1659 República das Du
+Cracóvia 19.94 50.06|1654 República das Du;1655 Polônia-Lituânia (oc;1656 Polônia-Lituânia (oc;1657 República das Du
+Toruń 18.6 53.01|1654 República das Du;1655 Polônia-Lituânia (oc;1657 Polônia-Lituânia (oc;1658 República das Du
+Elbląg 19.4 54.14|1654 República das Du;1655 Polônia-Lituânia (oc;1659 Polônia-Lituânia (oc
+Gdańsk 18.6 54.35|1650 República das Du;1659 República das Du
+Poznań 16.93 52.41|1655 Polônia-Lituânia (oc;1656 Polônia (ocup;1657 República das Du
+Lviv 24.03 49.84|1650 República das Du;1659 República das Du
+Vilnius 25.28 54.69|1650 República das Du;1654 República das Du;1655 Lituânia or;1659 Lituânia or
+Smolensk 32.05 54.78|1650 República das Du;1653 República das Du;1654 Czarado;1659 Czarado
+Polotsk 28.79 55.49|1653 República das Du;1654 Lituânia or;1659 Lituânia or
+Kiev 30.52 50.45|1650 Hetmanato Cossaco;1654 Hetmanato Cossaco (sob suserania r;1658 Hetmanato Cossaco (sob suserania p;1659 Hetmanato Cossaco (sob suserania r
+Chernihiv 31.29 51.49|1650 Hetmanato Cossaco;1657 Hetmanato Cossaco (sob suserania r
+Vinnytsia 28.47 49.23|1650 Hetmanato;1651 República das Du;1652 Hetmanato
+Kharkiv 36.23 49.99|1650 Czarado;1659 Czarado
+Tartu 26.72 58.38|1650 Suécia;1655 Suécia;1656 Livônia (oc;1659 Livônia (oc
+Riga 24.11 56.95|1650 Suécia;1659 Suécia
+Jelgava 23.72 56.65|1650 Ducado da Cur;1657 Ducado da Cur;1658 Curlândia (oc;1659 Ducado da Cur
+Copenhague_45 12.53 55.67|1650 Dinamarca-N;1659 Dinamarca-N
+Aarhus 10.15 56.16|1656 Dinamarca-N;1657 Dinamarca (oc;1658 Dinamarca-N
+Odense 10.39 55.4|1657 Dinamarca-N;1658 Dinamarca (oc;1659 Dinamarca-N
+Malmö 13.05 55.58|1650 Dinamarca-N;1657 Dinamarca-N;1658 Suécia;1659 Suécia
+Halmstad 12.88 56.68|1650 Suécia;1659 Suécia
+Trondheim 10.4 63.4|1650 Dinamarca-N;1659 Dinamarca-N
+Oradea 21.93 47.06|1650 Principado da Tran;1659 Principado da Tran
+Lugoj 21.9 45.69|1650 Principado da Tran;1657 Principado da Tran;1658 Império Oto
+Budapeste_45 19.04 47.5|1650 Império Oto;1659 Império Oto
+Bratislava_45 17.11 48.17|1650 Monarquia;1659 Monarquia
+Lemnos 25.2 39.92|1655 Império Oto;1656 República de V;1657 Império Oto
+Cantão 113.25 23.15|1650 Império Q;1659 Império Q
+Kunming 102.71 25.05|1650 Ming do S;1658 Ming do S;1659 Império Q
+Guiyang 106.7 26.6|1650 Ming do S;1657 Ming do S;1658 Império Q
+Guilin 110.28 25.28|1650 Império Q;1651 Império Q;1652 Ming do S;1653 Império Q
+Zhoushan 122.1 30.05|1650 Zhoushan;1651 Império Q;1655 Regime dos Z;1656 Império Q
+Xiamen_45 118.1 24.5|1650 Regime dos Z;1659 Regime dos Z
+Tainan 120.25 23.05|1650 Formosa H;1659 Formosa H
+Chita 113.5 52.05|1650 Transba;1652 Transba;1653 Czarado
+Colombo 79.88 6.93|1650 Ceilão P;1655 Ceilão P;1656 Ceilão H
+Jaffna 80.02 9.7|1650 Ceilão P;1657 Ceilão P;1658 Ceilão H
+Galle 80.22 6.06|1650 Ceilão H;1659 Ceilão H
+Kandy 80.63 7.29|1650 Reino de Kandy;1659 Reino de Kandy
+Mangalore 74.86 12.88|1650 Praças portuguesas do Can;1653 Praças portuguesas do Can;1654 Reino de Kel
+Vellore 79.13 12.92|1650 Vijayanagara;1653 Vijayanagara
+Nagapattinam 79.83 10.77|1650 Nagapattinam;1657 Nagapattinam
+Bidar 77.52 17.91|1650 Sultanato de Bij;1656 Sultanato de Bij;1657 Império Mo
+Ha_Tinh 105.88 18.34|1650 Đại Việt (d;1654 Đại Việt (d;1655 Cochinchina;1659 Cochinchina
+Nha_Trang 109.17 12.25|1650 Champa (K;1652 Champa (K;1653 Cochinchina
+Cidade_do_Cabo 18.45 -33.95|1650 Povos cois;1651 Povos cois;1652 Colônia do Cabo;1659 Colônia do Cabo
+Marraquexe_45 -7.99 31.63|1650 Marrocos (d;1658 Marrocos (d;1659 Marraquexe
+Nova_Amsterdã -73.98 40.75|1650 Novos Países B;1659 Novos Países B
+Fort_Christina -75.57 39.74|1650 Nova Suécia;1654 Nova Suécia;1655 Novos Países B
+Annapolis_Royal -65.4 44.75|1650 Acádia (Fr;1653 Acádia (Fr;1654 Acádia (oc
+Kingston_Jamaica -76.8 18.02|1650 Jamaica (Es;1654 Jamaica (Es;1655 Jamaica (oc;1659 Jamaica (oc
+Recife -34.93 -8.06|1650 Brasil Hol;1653 Brasil Hol;1654 Estado do Brasil
+Natal -35.22 -5.8|1650 Brasil Hol;1653 Brasil Hol;1654 Estado do Brasil
+Tobago -60.7 11.23|1650 Tobago (car;1653 Tobago (car;1654 Tobago (col
+Santa_Cruz_45 -64.75 17.73|1650 Santa Cruz (F;1651 Santa Cruz (O
+Port-de-Paix -72.83 19.92|1650 Hispaniola;1658 Hispaniola;1659 Saint-Dom
+Paramaribo -55.2 5.82|1650 Povos da Gui;1651 Suriname
+Erie_PA -80.08 42.1|1650 Eries;1656 Eries;1657 Confederação
+Ceuta -5.32 35.888|1650 Espanha;1720 Espanha;1850 Espanha;1899 Espanha
+Melilla -2.945 35.285|1650 Espanha;1720 Espanha;1850 Espanha;1899 Espanha
+Kolar 78.13 13.14|1650 Sultanato de Bij;1670 Sultanato de Bij;1680 Reino Mar;1690 Império Mog
+Philippeville 4.54 50.2|1650 Países Baixos Esp;1655 Países Baixos Esp;1659 Países Baixos Esp
+Mariembourg 4.52 50.1|1650 Países Baixos Esp;1655 Países Baixos Esp;1659 Países Baixos Esp
+Minsk 27.57 53.9|1650 República das D;1654 República das D;1655 Lituânia oriental (oc;1659 Lituânia oriental (oc
+Pereiaslav 31.45 50.07|1650 Hetmanato Coss;1655 Hetmanato Cossaco (sob s;1659 Hetmanato Cossaco (sob s
+Chyhyryn 32.66 49.08|1650 Hetmanato Coss;1655 Hetmanato Cossaco (sob s;1659 Hetmanato Cossaco (sob s
+Bratslav 28.94 48.82|1650 Hetmanato Coss;1655 Hetmanato Cossaco (sob s;1659 Hetmanato Cossaco (sob s
+Bila_Tserkva 30.11 49.8|1650 Hetmanato Coss;1655 Hetmanato Cossaco (sob s;1659 Hetmanato Cossaco (sob s
+Kyiv 30.52 50.45|1650 Hetmanato Coss;1655 Hetmanato Cossaco (sob s;1659 Hetmanato Cossaco (sob s
+Nerchinsk 116.55 51.98|1650 Transbai;1655 Czarado;1659 Czarado
+Xiamen 118.1 24.47|1650 Regime dos Zheng;1655 Regime dos Zheng;1659 Regime dos Zheng
+Raigad 73.44 18.23|1650 Sultanato de Bij;1655 Sultanato de Bij;1656 Marathas de Sh/Reino Mar;1659 Marathas de Sh/Reino Mar
+Port_Royal_Acádia -65.5 44.75|1650 Acádia (F;1655 Acádia (oc;1659 Acádia (oc
+Port_Royal -65.5 44.75|1650 Acádia (F;1655 Acádia (oc;1659 Acádia (oc
+Santa_Cruz -64.75 17.73|1650 Santa Cruz (F;1655 Santa Cruz (O;1659 Santa Cruz (O
+Caiena -52.33 4.92|1650 Povos da Gui;1655 Povos da Gui;1659 Caiena
+Marrakech -7.99 31.63|1650 Marrocos (dinastia saad;1655 Marrocos (dinastia saad;1659 Marraquexe
+Tétouan -5.4 35.55|1650 Zauia;1655 Norte de M;1659 Norte de M
+Rabat -6.83 34.0|1650 Zauia;1655 Zauia;1659 Zauia
+Cap-Haïtien -72.2 19.76|1650 Hispaniola oc;1655 Hispaniola oc;1659 Saint-Dom
+Porto_Príncipe -72.34 18.54|1650 Hispaniola oc;1655 Hispaniola oc;1659 Saint-Dom
+Mortara 8.74 45.25|1650 Espanha;1655 Espanha;1658 Ducado de Milão;1659 Ducado de Milão
+Perth -3.43 56.4|1650 Reino da Esc;1655 Commonwealth;1659 Commonwealth
+Saint-Louis -16.5 16.03|1650 Povos e che;1655 Povos e che;1659 Senegal (Fr

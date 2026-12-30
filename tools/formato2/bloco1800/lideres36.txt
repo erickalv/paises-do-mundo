@@ -1,0 +1,75 @@
+# nome|ano1|ano2|líder em 31/dez|cargo|artigo (Wikipedia em inglês)
+Abadia de São Brás|1800|1800|Moritz Ribbele|Príncipe-abade|Saint Blaise Abbey, Black Forest
+Abadia de São Brás|1801|1805|Berthold III Rottler|Príncipe-abade|Saint Blaise Abbey, Black Forest
+Alto Egito (Murad Bey, sob a França)|1800|1800|Murad Bey|Bei|Murad Bey
+Breisgau e Ortenau (Casa de Áustria-Este)|1802|1802|Hércules III|Duque|Ercole III d'Este, Duke of Modena
+Breisgau e Ortenau (Casa de Áustria-Este)|1803|1805|Fernando de Áustria-Este|Duque|Archduke Ferdinand of Austria-Este
+Cochinchina (senhores Nguyễn)|1800|1801|Nguyễn Ánh|Senhor|Gia Long
+Cusco (rebelião de 1814)|1814|1814|José Angulo|Presidente da junta|Cuzco Rebellion of 1814
+Ducado de Arenberg-Meppen|1802|1802|Luís Engelberto|Duque|Louis Engelbert, 6th Duke of Arenberg
+Ducado de Oldemburgo (restaurado)|1813|1814|Pedro I|Regente|Peter I, Grand Duke of Oldenburg
+Ducado de Saxe-Weimar-Eisenach|1800|1814|Carlos Augusto|Duque|Karl August, Grand Duke of Saxe-Weimar-Eisenach
+Eleitorado de Colônia|1800|1800|Maximiliano Francisco de Áustria|Arcebispo-eleitor|Archduke Maximilian Francis of Austria
+Eleitorado de Mogúncia|1800|1801|Friedrich Karl Joseph von Erthal|Arcebispo-eleitor|Friedrich Karl Joseph von Erthal
+Eleitorado de Tréveris|1800|1801|Clemente Venceslau da Saxônia|Arcebispo-eleitor|Clemens Wenceslaus of Saxony
+Espanha (José Bonaparte; ocupação francesa)|1808|1812|José Bonaparte|Rei|Joseph Bonaparte
+Estado Livre de Cundinamarca|1811|1813|Antonio Nariño|Presidente|Antonio Nariño
+Estado de Quito|1811|1811|José de Cuero y Caicedo|Presidente da junta|José de Cuero y Caicedo
+Estado do Sul (Haiti; Rigaud e Borgella)|1810|1810|André Rigaud|Presidente|André Rigaud
+Estado do Sul (Haiti; Rigaud e Borgella)|1811|1811|Jérôme-Maximilien Borgella|Presidente|Jérôme-Maximilien Borgella
+Estados do príncipe-primaz Dalberg (Frankfurt, Aschaffenburg e Ratisbona)|1806|1809|Karl Theodor von Dalberg|Príncipe-primaz|Karl Theodor Anton Maria von Dalberg
+Grão-Ducado de Berg|1806|1807|Joaquim Murat|Grão-duque|Joachim Murat
+Grão-Ducado de Berg|1809|1812|Napoleão Luís Bonaparte|Grão-duque|Napoléon Louis Bonaparte
+Grão-Ducado de Frankfurt|1810|1812|Karl Theodor von Dalberg|Grão-duque|Karl Theodor Anton Maria von Dalberg
+Grão-Ducado de Würzburg|1806|1813|Fernando III|Grão-duque|Ferdinand III, Grand Duke of Tuscany
+Guadalupe (governo de Magloire Pélage)|1801|1801|Magloire Pélage|Chefe do governo provisório|Magloire Pélage
+Hansi (George Thomas)|1800|1800|George Thomas|Rajá|George Thomas (soldier)
+Mashhad (afexáridas)|1800|1801|Nader Mirza|Xá|Nader Mirza Afshar
+Ordem Teutônica|1800|1800|Maximiliano Francisco de Áustria|Grão-mestre|Archduke Maximilian Francis of Austria
+Ordem Teutônica|1801|1803|Arquiduque Carlos|Grão-mestre|Archduke Charles, Duke of Teschen
+Ordem Teutônica|1804|1805|Antônio Vítor de Áustria|Grão-mestre|Archduke Anton Victor of Austria
+Orange-Nassau (restaurado)|1813|1814|Guilherme de Orange|Príncipe|William I of the Netherlands
+Prebostado de Berchtesgaden|1800|1802|Joseph Konrad von Schroffenberg-Mös|Príncipe-preboste|Berchtesgaden Provostry
+Prebostado de Ellwangen|1800|1801|Clemente Venceslau da Saxônia|Príncipe-preboste|Clemens Wenceslaus of Saxony
+Principado de Anhalt-Bernburg|1800|1805|Aleixo Frederico Cristiano|Príncipe|Alexius Frederick Christian, Duke of Anhalt-Bernburg
+Principado de Anhalt-Dessau|1800|1805|Leopoldo III|Príncipe|Leopold III, Duke of Anhalt-Dessau
+Principado de Anhalt-Köthen|1800|1805|Augusto Cristiano Frederico|Príncipe|Augustus Christian Frederick, Duke of Anhalt-Köthen
+Principado de Aschaffenburg e Ratisbona (arquichanceler Dalberg)|1802|1805|Karl Theodor von Dalberg|Arquichanceler|Karl Theodor Anton Maria von Dalberg
+Principado de Benevento (Talleyrand)|1806|1814|Talleyrand|Príncipe|Charles Maurice de Talleyrand-Périgord
+Principado de Elba (Napoleão)|1814|1814|Napoleão Bonaparte|Soberano de Elba|Napoleon
+Principado de Fürstenberg|1800|1803|Carlos Joaquim|Príncipe|Karl Joachim, Prince of Fürstenberg
+Principado de Fürstenberg|1804|1805|Carlos Egon II|Príncipe|Charles Egon II, Prince of Fürstenberg
+Principado de Isenburg|1806|1812|Carlos|Príncipe|Principality of Isenburg
+Principado de Leiningen|1802|1805|Carlos Frederico Guilherme|Príncipe|Karl Friedrich Wilhelm, Prince of Leiningen
+Principado de Nassau-Orange-Fulda|1802|1805|Guilherme de Orange|Príncipe|William I of the Netherlands
+Principado de Neuchâtel (Prússia)|1800|1805|Frederico Guilherme III|Príncipe (rei da Prússia)|Frederick William III of Prussia
+Principado de Neuchâtel (marechal Berthier)|1806|1813|Louis-Alexandre Berthier|Príncipe|Louis-Alexandre Berthier
+Principado de Pontecorvo (Bernadotte)|1806|1809|Jean-Baptiste Bernadotte|Príncipe|Charles XIV John
+Principado de Pontecorvo (Bernadotte)|1812|1814|Luciano Murat|Príncipe|Lucien Murat
+Principado-Bispado de Augsburgo|1800|1801|Clemente Venceslau da Saxônia|Príncipe-bispo|Clemens Wenceslaus of Saxony
+Principado-Bispado de Bamberg|1800|1801|Christoph Franz von Buseck|Príncipe-bispo|Christoph Franz von Buseck
+Principado-Bispado de Estrasburgo|1800|1800|Louis René Édouard de Rohan|Príncipe-bispo|Louis René Édouard de Rohan
+Principado-Bispado de Freising|1800|1801|Joseph Konrad von Schroffenberg-Mös|Príncipe-bispo|Prince-Bishopric of Freising
+Principado-Bispado de Fulda|1800|1801|Adalbert von Harstall|Príncipe-bispo|Princely Abbey of Fulda
+Principado-Bispado de Lübeck|1800|1801|Pedro de Oldemburgo|Príncipe-bispo|Peter I, Grand Duke of Oldenburg
+Principado-Bispado de Münster|1800|1800|Maximiliano Francisco de Áustria|Príncipe-bispo|Archduke Maximilian Francis of Austria
+Principado-Bispado de Osnabrück|1800|1801|Frederico, duque de York|Príncipe-bispo|Prince Frederick, Duke of York and Albany
+Principado-Bispado de Paderborn|1800|1801|Franz Egon von Fürstenberg|Príncipe-bispo|Prince-Bishopric of Paderborn
+Principado-Bispado de Passau|1800|1802|Leopoldo Leonardo von Thun|Príncipe-bispo|Prince-Bishopric of Passau
+Principado-Bispado de Würzburg|1800|1801|Georg Karl von Fechenbach|Príncipe-bispo|Georg Karl Ignaz von Fechenbach zu Laudenbach
+Reino da França (Restauração)|1814|1814|Luís XVIII|Rei|Louis XVIII
+Reino de Garhwal|1800|1803|Pradyumna Shah|Rajá|Pradyumna Shah
+Reino de Kauai|1800|1809|Kaumualiʻi|Rei|Kaumualiʻi
+Reino de Kutch|1800|1812|Fateh Muhammad|Regente|Cutch State
+Reino de Kutch|1814|1818|Bharmalji II|Rao|Bharmalji II
+Saxônia (administração russa)|1813|1813|Nikolai Repnin-Volkonsky|Governador militar|Nikolai Repnin-Volkonsky
+Vidin (Osman Pazvantoğlu)|1800|1806|Osman Pazvantoğlu|Paxá|Osman Pazvantoğlu
+Vietnã (dinastia Tây Sơn)|1800|1801|Cảnh Thịnh (Nguyễn Quang Toản)|Imperador|Quang Toản
+Índias Orientais Holandesas (Reino da Holanda)|1806|1807|Albertus Henricus Wiese|Governador-geral|Albertus Henricus Wiese
+Índias Orientais Holandesas (Reino da Holanda)|1808|1809|Herman Willem Daendels|Governador-geral|Herman Willem Daendels
+Índias Orientais Holandesas (Império Francês)|1810|1810|Herman Willem Daendels|Governador-geral|Herman Willem Daendels
+Ducado de Croÿ|1802|1802|Anne-Emmanuel de Croÿ|Duque|House of Croÿ
+Ducado de Croÿ|1803|1805|Auguste de Croÿ|Duque|House of Croÿ
+Principado de Piombino|1800|1800|Antônio II Boncompagni-Ludovisi|Príncipe|Principality of Piombino
+Principado-Bispado de Constança|1800|1801|Karl Theodor von Dalberg|Príncipe-bispo|Karl Theodor Anton Maria von Dalberg
+Principado-Bispado de Eichstätt|1800|1801|Joseph von Stubenberg|Príncipe-bispo|Roman Catholic Diocese of Eichstätt

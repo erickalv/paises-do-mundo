@@ -1,0 +1,117 @@
+# região|facção em 31/dez|anos|artigos da Wikipedia (de onde vêm as coordenadas). Fontes de cada controle: docs/bloco1975/territorios.md
+# Angola
+angola|pda|1975-1975|Huambo;Cuíto;Benguela;Lobito;Sumbe;Lubango;Moçâmedes;Ondjiva;Menongue;Luena, Angola;Uíge;Ambriz;M'banza-Kongo;Bailundo;Andulo;Cuvango;Cubal
+angola|gov|1975-1975|Luanda;Malanje;Saurimo;Dundo;N'dalatando;Caxito, Angola;Porto Amboim;Quibala;Cabinda (city);Dondo, Angola;Cacolo;Lucapa;Calandula
+angola|unita|1981-1992|Jamba, Cuando Cubango;Mavinga;Rivungo;Luiana
+angola|gov|1981-1992|Cuito Cuanavale;Menongue;Cuangar;Calai;Dirico;Luena, Angola;Ondjiva;Luanda;Huambo;Cuíto;Lubango;Saurimo;Malanje;Uíge;Lumbala N'guimbo;Cuchi, Angola;Cangamba
+angola|unita|1993-1993|Huambo;Uíge;Negage;M'banza-Kongo;Soyo;N'dalatando;Bailundo;Andulo;Mavinga;Jamba, Cuando Cubango;Rivungo;Luiana;Cafunfo;Cuango, Angola;Caála;Cazombo;Lumbala N'guimbo;Luau;Camacupa;Cuemba;Cuvango;Cangamba;Quimbele;Maquela do Zombo;Nharea;Mungo, Angola;Calandula;Cacolo
+angola|gov|1993-1993|Luanda;Cuíto;Malanje;Luena, Angola;Menongue;Lubango;Moçâmedes;Benguela;Lobito;Sumbe;Ondjiva;Saurimo;Dundo;Cabinda (city);Cuito Cuanavale;Lucapa;Porto Amboim;Matala, Angola;Calai;Cuangar;Dondo, Angola
+angola|unita|1994-1997|Bailundo;Andulo;Negage;Mavinga;Jamba, Cuando Cubango;Rivungo;Luiana;Nharea;Mungo, Angola;Cuango, Angola;Cazombo;Lumbala N'guimbo;Luau;Quimbele;Maquela do Zombo
+angola|unita|1998-1998|Bailundo;Andulo;Nharea;Mungo, Angola;Jamba, Cuando Cubango;Luiana;Cazombo;Lumbala N'guimbo;Luau
+angola|gov|1998-1998|Mavinga;Negage;Cuango, Angola;Rivungo;Quimbele;Maquela do Zombo
+angola|gov|1994-1998|Huambo;Uíge;M'banza-Kongo;Soyo;N'dalatando;Cafunfo;Caála;Luanda;Cuíto;Malanje;Luena, Angola;Menongue;Lubango;Moçâmedes;Benguela;Lobito;Sumbe;Ondjiva;Saurimo;Dundo;Cabinda (city);Cuito Cuanavale;Lucapa;Porto Amboim;Matala, Angola;Calai;Cuangar;Dondo, Angola;Camacupa;Cuvango;Cangamba;Calandula;Cacolo;Dirico
+# Libéria
+liberia|npfl|1990-1991|Gbarnga;Kakata;Harbel, Liberia;Buchanan, Liberia;Ganta, Liberia;Sanniquellie;Zwedru;Greenville, Liberia;Harper, Liberia;Tubmanburg;Robertsport;Voinjama;Zorzor;Tappita;Saclepea;River Cess;Barclayville;Fish Town;Bopolu
+liberia|gov|1990-1996|Monrovia;Paynesville, Liberia;Brewerville;Caldwell, Liberia;Careysburg
+liberia|npfl|1992-1992|Gbarnga;Kakata;Harbel, Liberia;Buchanan, Liberia;Ganta, Liberia;Sanniquellie;Zwedru;Greenville, Liberia;Harper, Liberia;Tappita;Saclepea;River Cess;Barclayville;Fish Town
+liberia|ulimo|1992-1996|Robertsport;Tubmanburg;Bopolu;Voinjama;Zorzor
+liberia|gov|1993-1996|Buchanan, Liberia;Harbel, Liberia;Kakata
+liberia|npfl|1993-1993|Gbarnga;Ganta, Liberia;Sanniquellie;Zwedru;Greenville, Liberia;Harper, Liberia;Tappita;Saclepea;River Cess;Barclayville;Fish Town
+liberia|npfl|1994-1996|Gbarnga;Ganta, Liberia;Sanniquellie;Tappita;Saclepea
+liberia|lpc|1994-1996|Greenville, Liberia;River Cess;Barclayville;Zwedru;Fish Town;Harper, Liberia
+# Serra Leoa
+serraleoa|ruf|1998-1998|Makeni;Koidu;Kailahun;Magburaka;Pendembu;Yengema;Tongo, Sierra Leone;Buedu;Kamakwie
+serraleoa|gov|1998-1998|Freetown;Port Loko;Bo, Sierra Leone;Kenema;Kabala, Sierra Leone;Moyamba;Bonthe;Pujehun;Mile 91;Daru, Sierra Leone;Zimmi;Rokupr;Kambia, Sierra Leone
+serraleoa|ruf|1999-1999|Makeni;Koidu;Kailahun;Kambia, Sierra Leone;Magburaka;Lunsar;Kamakwie;Pendembu;Yengema;Tongo, Sierra Leone;Buedu
+serraleoa|gov|1999-1999|Freetown;Port Loko;Bo, Sierra Leone;Kenema;Kabala, Sierra Leone;Moyamba;Bonthe;Pujehun;Mile 91;Daru, Sierra Leone;Zimmi;Masiaka;Bumbuna;Rokupr
+# Congo
+congo|afdl|1996-1996|Uvira;Bukavu;Goma;Butembo;Beni, Democratic Republic of the Congo;Bunia;Rutshuru;Lubero
+congo|gov|1996-1996|Kisangani;Walikale;Kindu;Isiro;Kalemie;Lubutu;Mambasa;Shabunda;Fizi, South Kivu;Mahagi, Ituri;Watsa;Kasongo;Punia, Maniema
+congo|mlc|1998-1998|Gemena;Lisala;Bumba, Democratic Republic of the Congo
+congo|rcdg|1998-1998|Goma;Bukavu;Uvira;Kindu;Kisangani;Kalemie;Beni, Democratic Republic of the Congo;Butembo;Lubero;Bunia;Mahagi, Ituri;Aru, Democratic Republic of the Congo;Isiro;Watsa;Mambasa;Dungu, Democratic Republic of the Congo;Buta, Democratic Republic of the Congo;Lubutu;Punia, Maniema;Walikale;Shabunda;Kasongo;Kibombo;Fizi, South Kivu;Rutshuru;Kabambare;Ubundu;Isangi;Yangambi;Nyunzu;Bondo, Democratic Republic of the Congo;Niangara
+congo|gov|1998-1998|Gbadolite;Zongo, Democratic Republic of the Congo;Libenge;Businga;Basankusu;Kabalo;Manono, Democratic Republic of the Congo;Pweto;Lodja, Sankuru;Lusambo;Opala;Katako-Kombe;Kinshasa;Mbandaka;Boende;Ikela;Kananga;Mbuji-Mayi;Kabinda, Lomami;Lubumbashi;Likasi;Kolwezi;Kamina, Haut-Lomami;Bukama;Inongo;Bandundu (city);Kikwit;Matadi;Ilebo;Tshikapa;Bokungu;Djolu;Budjala;Bongandanga;Malemba Nkulu;Mitwaba;Kasenga
+congo|mlc|1999-1999|Gbadolite;Gemena;Lisala;Bumba, Democratic Republic of the Congo;Basankusu;Libenge;Zongo, Democratic Republic of the Congo;Businga;Bongandanga;Budjala;Buta, Democratic Republic of the Congo;Bondo, Democratic Republic of the Congo
+congo|rcdml|1999-1999|Beni, Democratic Republic of the Congo;Butembo;Lubero;Bunia;Mahagi, Ituri;Aru, Democratic Republic of the Congo;Isiro;Watsa;Mambasa;Dungu, Democratic Republic of the Congo;Niangara
+congo|rcdg|1999-1999|Goma;Bukavu;Uvira;Kindu;Kisangani;Kalemie;Moba, Democratic Republic of the Congo;Kongolo, Tanganyika;Kabalo;Nyunzu;Lodja, Sankuru;Lusambo;Opala;Lubutu;Punia, Maniema;Walikale;Shabunda;Kasongo;Kibombo;Fizi, South Kivu;Rutshuru;Kabambare;Pepa, Democratic Republic of the Congo;Ubundu;Isangi;Yangambi;Katako-Kombe
+congo|gov|1999-1999|Kinshasa;Mbandaka;Boende;Ikela;Kananga;Mbuji-Mayi;Kabinda, Lomami;Lubumbashi;Likasi;Kolwezi;Kamina, Haut-Lomami;Bukama;Inongo;Bandundu (city);Kikwit;Matadi;Ilebo;Tshikapa;Bokungu;Djolu;Pweto;Kasenga;Mitwaba;Malemba Nkulu;Mweka, Democratic Republic of the Congo;Lomela, Democratic Republic of the Congo;Luebo;Bikoro;Mwene-Ditu;Kapanga;Sandoa, Lualaba;Dilolo
+# Sudão (sul)
+sudao|spla|1989-1991|Torit;Kapoeta;Pochalla;Pibor;Bor, South Sudan;Yirol;Nimule;Kajo Keji;Kaya, South Sudan;Nasir, South Sudan;Akobo;Waat;Ayod
+sudao|spla|1990-2004|Yambio;Maridi;Tumbura
+sudao|spla|1992-1996|Nimule;Akobo;Waat;Ayod
+sudao|spla|1997-2004|Nimule;Kajo Keji;Kaya, South Sudan;Yei, South Sudan;Rumbek;Tonj;Yirol;Mundri, South Sudan;Lainya;Warrap, South Sudan
+sudao|spla|2002-2004|Kapoeta
+sudao|gov|1989-2004|Juba;Wau, South Sudan;Malakal;Bentiu;Aweil;Renk, South Sudan;Gogrial;Kodok;Raga, South Sudan;Mongalla, South Sudan
+sudao|gov|1989-1996|Yei, South Sudan;Rumbek
+sudao|gov|1989-1989|Yambio;Maridi;Tumbura
+sudao|gov|1992-2004|Torit;Pochalla;Pibor;Bor, South Sudan
+sudao|gov|1992-2001|Kapoeta
+sudao|gov|1992-1996|Yirol;Kaya, South Sudan;Tonj
+# Eritreia
+eritreia|fple|1977-1977|Nakfa, Eritrea;Afabet;Keren, Eritrea;Agordat;Teseney;Mendefera;Adi Quala;Dekemhare;Karora;Segeneiti
+eritreia|gov|1977-1977|Asmara;Massawa;Assab;Barentu, Eritrea;Adi Keyh;Senafe;Tio, Eritrea
+eritreia|fple|1978-1987|Nakfa, Eritrea
+eritreia|gov|1978-1987|Afabet;Karora;Keren, Eritrea;Agordat;Teseney;Mendefera;Adi Quala;Dekemhare;Segeneiti;Asmara;Massawa;Assab;Barentu, Eritrea;Adi Keyh;Senafe
+eritreia|fple|1988-1990|Nakfa, Eritrea;Afabet;Karora;Agordat;Teseney;Barentu, Eritrea
+eritreia|fple|1990-1990|Massawa
+eritreia|gov|1988-1990|Asmara;Keren, Eritrea;Mendefera;Adi Quala;Dekemhare;Assab;Adi Keyh;Senafe;Ghinda;Tio, Eritrea
+eritreia|gov|1988-1989|Massawa
+# Ogaden 1977
+ogaden|som|1977-1977|Jijiga;Degehabur;Kebri Dahar;Gode, Ethiopia;Kelafo;Werder, Ethiopia;Imi, Ethiopia;Mustahil;Shilavo;Aware, Ethiopia;Filtu
+ogaden|gov|1977-1977|Harar;Dire Dawa;Shinile;Aysha, Ethiopia;Negele Borana;Ginir;Goba, Ethiopia
+# Irã 1980–1981
+ira|irq|1980-1981|Khorramshahr;Hoveyzeh;Mehran, Ilam;Qasr-e Shirin;Naft Shahr;Sumar, Iran;Musiyan
+ira|irq|1980-1980|Bostan, Iran
+ira|gov|1980-1981|Abadan, Iran;Ahvaz;Susangerd;Dezful;Shush, Iran;Dehloran;Ilam, Iran;Gilan-e Gharb;Sarpol-e Zahab;Shadegan;Andimeshk;Salehabad, Ilam
+ira|gov|1981-1981|Bostan, Iran
+# Tamil
+tamil|ltte|1990-1994|Jaffna;Chavakachcheri;Point Pedro;Valvettithurai;Kilinochchi;Puthukkudiyiruppu, Mullaitivu District;Mankulam;Oddusuddan;Paranthan;Mallavi
+tamil|gov|1990-1995|Mullaitivu;Elephant Pass;Palaly;Karainagar;Kayts;Kankesanthurai;Vavuniya;Mannar, Sri Lanka
+tamil|ltte|1995-1995|Kilinochchi;Puthukkudiyiruppu, Mullaitivu District;Mankulam;Oddusuddan;Paranthan;Mallavi
+tamil|ltte|1996-1999|Mullaitivu;Puthukkudiyiruppu, Mullaitivu District;Oddusuddan;Mallavi
+tamil|ltte|1996-1997|Mankulam
+tamil|gov|1996-1997|Kilinochchi;Paranthan
+tamil|ltte|1998-1999|Kilinochchi
+tamil|gov|1998-1998|Mankulam;Paranthan
+tamil|ltte|1999-1999|Mankulam
+tamil|gov|1999-1999|Paranthan
+tamil|gov|1995-1999|Jaffna;Chavakachcheri;Point Pedro
+tamil|gov|1996-1999|Elephant Pass;Palaly;Vavuniya;Mannar, Sri Lanka
+# Croácia
+croacia|rsk|1991-1994|Knin;Benkovac;Obrovac, Croatia;Gračac;Donji Lapac;Korenica;Slunj;Vojnić;Gvozd;Glina, Croatia;Petrinja;Hrvatska Kostajnica;Dvor, Croatia;Okučani;Drniš;Plitvička Jezera;Vrlika;Udbina;Kistanje;Vrhovine;Plaški;Krnjak;Topusko;Medak, Croatia;Ervenik;Lovinac;Škabrnja;Lasinja;Rakovica, Karlovac County;Saborsko;Smilčić
+croacia|rsk|1991-1997|Vukovar;Beli Manastir;Ilok;Borovo, Croatia;Dalj;Darda, Croatia;Mirkovci;Batina, Croatia;Tovarnik;Trpinja
+croacia|gov|1991-1997|Zadar;Biograd na Moru;Šibenik;Sinj;Split, Croatia;Gospić;Otočac;Ogulin;Karlovac;Sisak;Novska;Pakrac;Nova Gradiška;Osijek;Vinkovci;Đakovo;Virovitica;Valpovo;Sunja, Croatia;Zagreb;Perušić;Daruvar;Kutina;Brinje;Duga Resa;Jastrebarsko;Županja;Nuštar;Belišće;Skradin;Unešić;Karlobag;Čepin;Slavonski Brod;Požega, Croatia;Lekenik;Josipdol;Našice;Trilj;Lipik;Novi Vinodolski;Pokupsko;Zemunik Donji;Pirovac;Barilović;Lički Osik;Generalski Stol
+# Bósnia (fora da República Srpska de Dayton)
+bosnia|rs|1992-1994|Drvar;Bosansko Grahovo;Glamoč;Bosanski Petrovac;Ključ, Una-Sana Canton;Sanski Most;Kulen Vakuf;Donji Vakuf;Jajce;Ilijaš;Vogošća;Ilidža;Hadžići;Bosanska Krupa
+bosnia|rs|1992-1993|Kupres, Canton 10
+bosnia|gov|1992-1994|Bihać;Cazin;Bugojno;Travnik;Zenica;Tuzla;Gradačac;Gračanica, Bosnia and Herzegovina;Olovo;Kladanj;Goražde;Srebrenica;Žepa;Konjic;Jablanica, Bosnia and Herzegovina;Sarajevo;Visoko;Maglaj;Tešanj;Zavidovići;Kakanj;Vareš;Gornji Vakuf-Uskoplje;Fojnica;Živinice;Kalesija;Lukavac;Banovići;Srebrenik;Breza, Bosnia and Herzegovina;Tarčin;Čelić;Sapna
+bosnia|hb|1992-1994|Livno;Tomislavgrad;Posušje;Široki Brijeg;Ljubuški;Čapljina;Stolac;Čitluk, Bosnia and Herzegovina;Grude;Prozor, Bosnia and Herzegovina;Kiseljak;Vitez;Busovača;Žepče;Orašje;Usora;Mostar;Neum
+bosnia|hb|1994-1994|Kupres, Canton 10
+bosnia|gov|1992-1992|Velika Kladuša
+bosnia|ap|1993-1994|Velika Kladuša
+# Cáucaso
+abkhazia|abk|1992-1992|Gudauta;Gagra;Pitsunda;New Athos;Tkvarcheli
+abkhazia|gov|1992-1992|Sukhumi;Ochamchire;Gali (town);Azhara;Lata, Georgia
+chechenia|ich|1994-1994|Grozny;Argun, Chechen Republic;Shali, Chechen Republic;Gudermes;Vedeno;Urus-Martan;Shatoy, Chechen Republic;Achkhoy-Martan;Itum-Kale;Nozhay-Yurt;Bamut;Samashki
+chechenia|gov|1994-1994|Znamenskoye, Chechen Republic;Tolstoy-Yurt;Naurskaya;Shelkovskaya;Petropavlovskaya, Chechen Republic;Dolinsky, Chechen Republic
+karabakh|arm|1992-1992|Stepanakert;Shusha;Lachin;Khojaly (town);Askeran;Khojavend;Hadrut
+karabakh|gov|1992-1992|Aghdara;Kalbajar;Aghdam;Fuzuli (city);Jabrayil;Zangilan;Qubadli;Goranboy;Barda, Azerbaijan;Aghjabadi;Tartar, Azerbaijan;Beylagan (city)
+# Saara Ocidental (parte com o Marrocos ano a ano, conforme os muros)
+saara|mar|1979-1979|Laayoune;Smara;Bou Craa;Dakhla, Western Sahara;Boujdour;Guelta Zemmur;Bir Anzarane
+saara|sadr|1979-1979|Tifariti;Bir Lehlou;Mahbes;Tichla;Aousserd;Mijek;Amgala;Bir Gandouz;Jdiriya;Hawza, Western Sahara;Farciya
+saara|mar|1980-1983|Laayoune;Smara;Bou Craa;Dakhla, Western Sahara;Boujdour
+saara|sadr|1980-1983|Tifariti;Bir Lehlou;Mahbes;Tichla;Aousserd;Mijek;Amgala;Bir Gandouz;Jdiriya;Hawza, Western Sahara;Farciya;Guelta Zemmur;Bir Anzarane
+saara|mar|1984-1984|Laayoune;Smara;Bou Craa;Dakhla, Western Sahara;Boujdour;Amgala;Jdiriya;Hawza, Western Sahara
+saara|sadr|1984-1984|Tifariti;Bir Lehlou;Mahbes;Tichla;Aousserd;Mijek;Bir Gandouz;Farciya;Guelta Zemmur;Bir Anzarane
+saara|mar|1985-1986|Laayoune;Smara;Bou Craa;Dakhla, Western Sahara;Boujdour;Amgala;Jdiriya;Hawza, Western Sahara;Mahbes;Farciya;Guelta Zemmur;Bir Anzarane
+saara|sadr|1985-1986|Tifariti;Bir Lehlou;Tichla;Aousserd;Mijek;Bir Gandouz
+# Mianmar
+mianmar|kok|1975-2008|Laukkai;Konkyan;Chinshwehaw
+mianmar|sr4|1975-2026|Mong La;Silu, Myanmar;Mong Pawk
+mianmar|wa|1975-2026|Pangkham;Mong Mao;Namphan;Mongmao;Pangwaun
+mianmar|gov|1975-2026|Kunlong;Hopang;Kutkai;Lashio;Kengtung;Mong Yang;Tangyan;Mong Khet;Mong Yawng;Tachileik;Muse, Myanmar;Hsenwi;Matman
+# Bougainville
+bougain|bra|1990-1990|Arawa, Papua New Guinea;Kieta;Panguna;Buin, Papua New Guinea;Torokina;Wakunai;Boku, Papua New Guinea
+bougain|gov|1990-1990|Buka, Papua New Guinea;Hutjena
+# Gagaúzia (cidades da região autônoma)
+gagauzia|gag|1991-1994|Comrat;Ceadîr-Lunga;Vulcănești;Congaz;Cazaclia;Copceac;Beșalma;Avdarma;Svetlîi, Gagauzia;Tomai, Gagauzia;Chirsova;Baurci;Etulia
+gagauzia|gov|1991-1994|Taraclia;Cahul;Basarabeasca;Cantemir, Moldova;Tvardița;Leova;Cimișlia;Slobozia Mare;Giurgiulești;Corten, Taraclia;Borceag;Zîrnești;Sadîc;Musaitu

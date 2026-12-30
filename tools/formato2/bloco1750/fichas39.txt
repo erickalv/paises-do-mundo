@@ -1,0 +1,36 @@
+# nome|forma de Estado|situação ou dono|bandeira|artigo (Wikipedia em inglês)
+Havana e oeste de Cuba (ocupação britânica)|Ocupação militar|Reino da Grã-Bretanha, de agosto de 1762 a julho de 1763|=Reino da Grã-Bretanha|Siege of Havana
+Eleitorado da Saxônia (ocupação austríaca)|Ocupação militar|Áustria: Dresden e arredores, tomados da Prússia em setembro de 1759|=Monarquia de Habsburgo|Third Silesian War
+Silésia (ocupação austríaca)|Ocupação militar|Áustria, na Guerra dos Sete Anos: Schweidnitz em 1757 e 1761, condado de Glatz desde julho de 1760|=Monarquia de Habsburgo|Third Silesian War
+Kolberg e Pomerânia Oriental (ocupação russa)|Ocupação militar|Rússia; a fortaleza de Kolberg caiu em 16 de dezembro de 1761|=Império Russo|Siege of Kolberg (1761)
+Hanôver (ocupação francesa)|Ocupação militar|França, na Guerra dos Sete Anos|=Reino da França|Invasion of Hanover (1757)
+Hesse-Kassel (ocupação francesa)|Ocupação militar|França, na Guerra dos Sete Anos|=Reino da França|Landgraviate of Hesse-Kassel
+Hanau (ocupação francesa)|Ocupação militar|França, na Guerra dos Sete Anos|=Reino da França|County of Hanau
+Frankfurt (ocupação francesa)|Ocupação militar|França, de janeiro de 1759 ao começo de 1763; a cidade continuou livre no papel|=Reino da França|Frankfurt
+Brunsvique-Wolfenbüttel (ocupação francesa)|Ocupação militar|França, do verão de 1757 ao começo de 1758|=Reino da França|Invasion of Hanover (1757)
+Minden, Ravensberg e Mark (ocupação francesa)|Ocupação militar|França; terras da Prússia na Vestfália, do verão de 1757 ao começo de 1758|=Reino da França|Invasion of Hanover (1757)
+Cleves, Mörs e Geldern (ocupação francesa)|Ocupação militar|França; terras da Prússia no baixo Reno, de 1757 até a paz|=Reino da França|Duchy of Cleves
+Frísia Oriental (ocupação francesa e austríaca)|Ocupação militar|França e Áustria; terra da Prússia, do verão de 1757 a março de 1758|blank|East Frisia
+Pomerânia Sueca (ocupação prussiana)|Ocupação militar|Prússia, no inverno de 1757–1758, com o exército sueco bloqueado em Stralsund|=Reino da Prússia|Pomeranian War
+Almeida (ocupação espanhola)|Ocupação militar|Espanha; praça portuguesa tomada em agosto de 1762 e devolvida em 1763|=Espanha|Siege of Almeida (1762)
+Altishahr (cojas, sob suserania zungar)|Estado vassalo|cojas de Kashgar e Yarkand, tributários do Canato Zungar|blank|Altishahr
+Altishahr (cojas, sob suserania Qing)|Estado vassalo|os irmãos cojas, libertados pelo exército Qing em 1755|blank|Revolt of the Altishahr Khojas
+Altishahr (revolta dos cojas contra os Qing)|Rebelião|os irmãos Burhan al-Din e Khwaja-i Jahan; vencidos pelos Qing em 1759|blank|Revolt of the Altishahr Khojas
+Zungária (guerra entre Qing e zungares)|Zona de guerra|conquista Qing de 1755 e revolta de Amursana, vencida em 1757|blank|Qing conquest of Xinjiang
+Reino de Kartli|Reino|reino georgiano de Teimuraz II, antes vassalo da Pérsia; unido a Kakheti em 1762|blank|Kingdom of Kartli
+Reino de Kakheti|Reino|reino georgiano de Erekle II, antes vassalo da Pérsia; unido a Kartli em 1762|blank|Kingdom of Kakheti
+Pérsia (chefes locais)|Chefias|governadores e tribos sem poder central, depois da morte de Nader Xá|blank|Zand dynasty
+Isfahan (regência de Ali Mardan Khan)|Regência|Ali Mardan Khan Bakhtiari, em nome do xá safávida Ismail III|blank|Ali Mardan Khan Bakhtiari
+Domínio de Azad Khan Afghan|Regime rival|um dos pretendentes ao poder na Pérsia, com base no Azerbaijão|blank|Azad Khan Afghan
+Domínio dos Qajar (Mohammad Hasan Khan)|Regime rival|um dos pretendentes ao poder na Pérsia, com base em Astarabad; morto em fevereiro de 1759|blank|Mohammad Hasan Khan Qajar
+Azerbaijão (Fath-Ali Khan Afshar)|Regime rival|último rival de Karim Khan; rendeu-se em Urmia em fevereiro de 1763|blank|Fath-Ali Khan Afshar
+Nababado de Surat|Nababado|porto autônomo no fim do Império Mogol; a Companhia Britânica tomou o castelo em 1759|blank|Surat
+Nababado de Sira|Nababado|governo mogol do sul do Decão; tomado pelos maratas em 1757 e por Mysore em 1761|blank|Sira, Karnataka
+Reino de Keladi (Bednur)|Reino|reino independente do oeste do Karnataka; conquistado por Mysore em 1763|blank|Nayakas of Keladi
+Reino de Sonda|Reino|pequeno reino vizinho de Goa; conquistado por Mysore em 1763|blank|Sonda
+Reino de Makwanpur (Sen)|Reino|reino da família Sen no sul do Nepal; conquistado por Gorkha em 1762|blank|Unification of Nepal
+Mataram (rebelião de Mangkubumi e Mas Said)|Rebelião|contra a Companhia Holandesa e o susuhunan de Surakarta; terminou com o Tratado de Giyanti, em 1755|blank|Third Javanese War of Succession
+Vale do Ohio (ocupação francesa)|Ocupação militar|França: fortes Presque Isle, Le Boeuf, Machault e Duquesne, em terra reivindicada pela Grã-Bretanha|=Reino da França|Fort Duquesne
+Acádia (disputada entre França e Grã-Bretanha)|Território disputado|terra firme da Acádia: a França a ocupava até a queda do forte Beauséjour, em junho de 1755|blank|Fort Beauséjour
+Sete Povos das Missões (resistência guarani)|Rebelião|missões guaranis que recusaram a mudança prevista no Tratado de Madri de 1750|blank|Guaraní War
+Sete Povos das Missões (ocupação luso-espanhola)|Ocupação militar|Portugal e Espanha, depois da Guerra Guaranítica; devolvidos à administração espanhola pelo Tratado de El Pardo, em 1761|blank|Guaraní War

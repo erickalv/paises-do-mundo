@@ -1,0 +1,167 @@
+# região|países do GeoNames|facção em 31/dez|anos|cidades (nome@lat,lon quando o GeoNames não resolve)
+# --- Frente ocidental: al = ocupação alemã, fr = Aliados
+oeste|FR,BE|al|1914-1917|Lille@50.63,3.06;Roubaix;Tourcoing;Douai;Valenciennes;Cambrai;Saint-Quentin;Laon;Charleville-Mézières;Sedan;Maubeuge;Hirson;Vouziers;Rethel;Lens@50.43,2.83;Hénin-Beaumont;Carvin;Longwy;Briey;Montmédy@49.52,5.36;Stenay;Saint-Mihiel;Étain@49.21,5.64;Thiaucourt@48.95,5.86;Montfaucon@49.27,5.14;Brussels;Antwerpen;Gent;Brugge;Oostende@51.23,2.91;Liège;Namur;Charleroi;Mons;Kortrijk;Roeselare;Diksmuide;Menen;Tournai;Arlon;Hasselt;Leuven;Mechelen;Bastogne;Dinant;Neufchâteau@49.84,5.43;Virton;Zeebrugge@51.33,3.2;La Fère@49.66,3.37;Le Cateau@50.1,3.54;Guise@49.9,3.63;Asfeld@49.46,4.13
+oeste|FR,BE|al|1914-1916|Bapaume;Péronne;Noyon;Chauny;Ham@49.75,3.07;Roye;Nesle@49.76,2.91;Craonne@49.44,3.79
+oeste|FR,BE|fr|1917-1917|Bapaume;Péronne;Noyon;Chauny;Ham@49.75,3.07;Roye;Nesle@49.76,2.91;Craonne@49.44,3.79
+oeste|FR,BE|fr|1914-1917|Arras;Béthune;Armentières;Hazebrouck;Dunkerque;Bailleul;Ieper;Poperinge;Veurne;Nieuwpoort;Albert;Amiens;Montdidier;Compiègne;Soissons;Reims;Châlons-en-Champagne;Sainte-Menehould;Verdun;Commercy;Toul;Nancy;Lunéville;Baccarat;Saint-Dié-des-Vosges;Gérardmer;Belfort;Épinal;Suippes;Clermont-en-Argonne@49.11,5.07;Pont-à-Mousson;Beauvais;Paris;Calais;Saint-Pol-sur-Ternoise;Doullens;Épernay;Château-Thierry;Bar-le-Duc;Fismes@49.31,3.68;Vic-sur-Aisne@49.41,3.11
+alsacia|FR|fr|1914-1917|Thann;Masevaux;Dannemarie@47.63,7.12;Saint-Amarin@47.88,7.03
+alsacia|FR|al|1914-1917|Mulhouse;Colmar;Altkirch;Guebwiller;Munster@48.04,7.14;Cernay;Strasbourg;Metz;Saint-Louis@47.59,7.56;Sarrebourg;Sélestat
+# --- Frente italiana: it = Itália, au = Áustria-Hungria (e Alemanha)
+isonzo|IT,SI,HR|it|1915-1916|Cortina d'Ampezzo@46.54,12.14;Ala@45.76,11.0;Grado@45.68,13.39;Cormons@45.96,13.47;Cervignano del Friuli;Monfalcone;Kobarid@46.25,13.58;Fiera di Primiero@46.18,11.83;Storo@45.85,10.58;Bovec@46.34,13.55
+isonzo|IT,SI,HR|it|1915-1915|Borgo Valsugana@46.05,11.46
+isonzo|IT,SI,HR|au|1916-1916|Borgo Valsugana@46.05,11.46
+isonzo|IT,SI,HR|it|1916-1916|Gorizia
+isonzo|IT,SI,HR|au|1915-1915|Gorizia
+isonzo|IT,SI,HR|au|1915-1916|Trento;Rovereto;Riva del Garda;Bolzano;Tolmin;Trieste;Brunico;Predazzo@46.31,11.6;Merano;Dobbiaco@46.73,12.22;Duino@45.77,13.6;Ajdovščina;Kranjska Gora@46.48,13.79;Levico Terme@46.01,11.3;Tione di Trento@46.04,10.73
+veneto|IT|au|1917-1917|Udine;Pordenone;Belluno;Feltre;Cividale del Friuli;Palmanova;Portogruaro;Tolmezzo;San Donà di Piave;Conegliano;Vittorio Veneto;Latisana;Oderzo;Pieve di Cadore@46.43,12.37;Valdobbiadene;Gemona;Codroipo;Sacile;Agordo@46.28,12.03
+veneto|IT|it|1917-1917|Treviso;Venice;Montebelluna;Bassano del Grappa;Castelfranco Veneto;Vicenza;Schio;Thiene;Verona;Padova;Jesolo@45.53,12.64;Asolo;Mestre;Chioggia;Rovigo
+# --- Frente oriental: cp = Potências Centrais, ru = Rússia
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|cp|1914-1914|Łódź;Kalisz;Częstochowa;Piotrków Trybunalski;Włocławek;Kutno;Sieradz;Łowicz;Rawa Mazowiecka;Radomsko;Konin;Koło;Miechów;Olkusz;Będzin;Jędrzejów;Kraków;Nowy Sącz;Bochnia;Zakopane;Nowy Targ;Chernyakhovsk;Giżycko;Sovetsk#Kaliningrad;Kaliningrad;Olsztyn;Mrągowo;Węgorzewo;Neman;Elbląg;Uzhhorod;Mukacheve;Baia Mare
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|ru|1914-1914|Warsaw;Sochaczew;Grójec;Radom;Kielce;Sandomierz;Lublin;Ciechanów;Pułtusk;Łomża;Ostrołęka;Suwałki;Augustów;Siedlce;Zamość;Chełm;Grodzisk Mazowiecki;Żyrardów;Przasnysz;Busko-Zdrój;L’viv;Ternopil’;Ivano-Frankivs’k;Chernivtsi;Drohobych;Stryi@49.26,23.85;Kolomyya;Sanok;Rzeszów;Jarosław;Tarnów;Jasło;Dębica;Mielec;Tarnobrzeg;Sambir;Gołdap;Ełk;Olecko;Gusev;Nesterov;Krasnoznamensk#Kaliningrad;Pisz;Vilnius;Kaunas;Białystok;Šiauliai;Hrodna;Brest;Luts’k;Kovel’;Rădăuți@47.85,25.92;Suceava;Krasnystaw;Płońsk
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|cp|1915-1917|Warsaw;Lublin;Białystok;Suwałki;Siedlce;Zamość;Chełm;Vilnius;Kaunas;Šiauliai;Panevėžys;Liepāja;Jelgava;Ventspils;Tukums;Bauska;Zarasai;Rokiškis;Hrodna;Brest;Baranovichi@53.13,26.01;Pinsk;Lida;Navahrudak;Slonim;Vawkavysk;Kobryn;Ashmyany;Kovel’;Volodymyr-Volyns’kyy;L’viv;Drohobych;Stryi@49.26,23.85;Berezhany@49.45,24.94;Zolochiv#Lviv;Kalush;Utena;Švenčionys;Talsi;Kuldīga;Biržai;Ivatsevichy
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|cp|1915-1915|Luts’k;Dubno;Brody@50.09,25.15;Buchach;Ivano-Frankivs’k;Chernivtsi;Kolomyya;Nadvirna;Suceava;Rădăuți@47.85,25.92;Radyvyliv
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|ru|1916-1916|Luts’k;Dubno;Brody@50.09,25.15;Buchach;Ivano-Frankivs’k;Chernivtsi;Kolomyya;Nadvirna;Suceava;Rădăuți@47.85,25.92;Radyvyliv
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|ru|1917-1917|Luts’k;Dubno;Radyvyliv
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|cp|1917-1917|Brody@50.09,25.15;Ternopil’;Buchach;Ivano-Frankivs’k;Chernivtsi;Kolomyya;Nadvirna;Suceava;Rădăuți@47.85,25.92;Chortkiv;Zalishchyky;Riga;Jūrmala;Terebovlya
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|ru|1915-1916|Riga;Ternopil’;Chortkiv;Terebovlya;Zalishchyky
+gleste|PL,RU,UA,BY,LT,LV,EE,RO|ru|1915-1917|Daugavpils;Rēzekne;Polatsk@55.49,28.77;Minsk;Maladzyechna;Slutsk;Luninyets;Mazyr@52.05,29.25;Sarny;Rivne#Rivne;Kremenets;Zhytomyr;Kiev;Cēsis;Nyasvizh;Stowbtsy;Hlybokaye;Valka;Valmiera;Jēkabpils;Kamianets@48.68,26.59;Khmel’nyts’kyy;Khotyn;Ostroh;Vilyeyka;Pärnu;Tallinn;Haapsalu;Gulbene;Madona;Soroca@48.16,28.29;Kostopil’
+# --- Romênia
+romenia|RO|cp|1916-1917|Bucharest;Ploieşti;Craiova@44.32,23.8;Piteşti;Târgu Jiu;Constanţa;Buzău;Râmnicu Sărat;Călăraşi;Giurgiu;Turnu Măgurele;Slatina@44.43,24.37;Târgovişte;Drobeta-Turnu Severin;Medgidia;Tulcea;Slobozia@44.56,27.36;Alexandria;Babadag;Curtea de Argeş
+romenia|RO|cp|1917-1917|Focşani;Brăila;Măcin
+romenia|RO|ro|1916-1916|Focşani;Brăila;Măcin
+romenia|RO|ro|1916-1917|Galaţi;Iaşi;Bacău;Bârlad;Tecuci;Vaslui;Piatra Neamţ;Adjud;Roman;Botoşani;Mărăşeşti@45.88,27.23;Paşcani;Fălticeni;Oneşti;Panciu
+# --- Cáucaso
+caucaso|TR|ru|1914-1917|Doğubayazıt;Ağrı;Eleşkirt@39.8,42.67;Diyadin@39.54,43.68
+caucaso|TR|ru|1915-1917|Van;Erciş;Muradiye#Van;Başkale;Malazgirt;Özalp
+caucaso|TR|ru|1916-1917|Erzurum;Trabzon;Rize;Erzincan;Bayburt;Gümüşhane@40.46,39.48;Hınıs;Tortum@40.3,41.55;Hakkâri;Yüksekova;Akçaabat;Vakfıkebir@41.05,39.28;Tercan@39.78,40.39;Aşkale;Gevaş;İspir@40.48,41.0
+caucaso|TR|tu|1914-1915|Erzurum;Trabzon;Rize;Erzincan;Bayburt;Gümüşhane@40.46,39.48;Hınıs;Tortum@40.3,41.55;Hakkâri;Muş;Bitlis;Tercan@39.78,40.39;Aşkale;İspir@40.48,41.0
+caucaso|TR|tu|1914-1914|Van;Erciş;Muradiye#Van;Malazgirt
+caucaso|TR|tu|1916-1917|Bitlis
+caucaso|TR|ru|1916-1916|Muş
+caucaso|TR|tu|1917-1917|Muş
+caucaso|TR|tu|1914-1917|Giresun;Tirebolu;Şebinkarahisar;Sivas;Elazığ;Diyarbakır;Siirt;Bingöl;Tunceli;Kemah@39.6,39.04;Samsun;Mardin;Malatya;Şırnak;Cizre;Refahiye@39.9,38.77;Kulp@38.5,41.0;Ordu
+# --- Oriente Médio
+iraque|IQ|br|1914-1917|Al Başrah al Qadīmah;Al Faw;Az Zubayr;Al Qurnah@31.01,47.43
+iraque|IQ|br|1915-1917|Nasiriyah@31.05,46.26;Al ‘Amārah;Suq ash Shuyukh@30.89,46.47;Ali al Gharbi@32.46,46.69;Qalat Salih@31.52,47.28
+iraque|IQ|br|1917-1917|Baghdad;Kut@32.51,45.82;Samarra@34.2,43.87;Ramadi@33.42,43.3;Fallujah@33.35,43.78;Baqubah@33.74,44.63;Karbala@32.6,44.02;Najaf@32.0,44.33;Hillah@32.47,44.42;Diwaniyah@31.99,44.93;Samawah@31.32,45.28;Khanaqin@34.35,45.39;Aziziyah@32.91,45.06;Balad@34.01,44.14
+iraque|IQ|ot|1914-1914|Nasiriyah@31.05,46.26;Al ‘Amārah;Suq ash Shuyukh@30.89,46.47;Ali al Gharbi@32.46,46.69;Qalat Salih@31.52,47.28
+iraque|IQ|ot|1914-1916|Baghdad;Kut@32.51,45.82;Samarra@34.2,43.87;Ramadi@33.42,43.3;Fallujah@33.35,43.78;Baqubah@33.74,44.63;Karbala@32.6,44.02;Najaf@32.0,44.33;Hillah@32.47,44.42;Diwaniyah@31.99,44.93;Samawah@31.32,45.28;Khanaqin@34.35,45.39;Aziziyah@32.91,45.06
+iraque|IQ|ot|1914-1917|Tikrit@34.6,43.68;Hit@33.64,42.83;Kirkuk@35.47,44.39;Mosul@36.34,43.13;Erbil@36.19,44.01;Sulaymaniyah@35.56,45.43;Kifri@34.69,44.96;Anah@34.37,41.98;Tuz Khurmatu@34.89,44.63;Haditha@34.13,42.38;Rutbah@33.04,40.28;Sinjar@36.32,41.86
+palestina|IL,PS|br|1917-1917|Gaza@31.5,34.47;Jaffa@32.05,34.75;Jerusalém@31.78,35.22;Belém@31.7,35.2;Hebron@31.53,35.1;Bersebá@31.25,34.79;Ramla@31.93,34.87;Ramallah@31.9,35.2;Rafah@31.29,34.25
+palestina|IL,PS|ot|1917-1917|Nablus@32.22,35.26;Tulkarm@32.31,35.03;Haifa@32.82,34.99;Nazaré@32.7,35.3;Acre@32.93,35.08;Jericó@31.87,35.44;Qalqilya@32.19,34.97;Safed@32.97,35.5;Tiberíades@32.79,35.53;Bete-Seã@32.5,35.5
+hejaz|SA,JO|he|1916-1918|Mecca;Jeddah;Ta'if@21.27,40.42;Yanbu@24.09,38.06;Rabigh@22.8,39.03;Al Qunfudhah@19.13,41.08
+hejaz|SA,JO|he|1917-1918|Al Wajh;Duba@27.35,35.69;Aqaba@29.53,35.0;Umm Lajj
+hejaz|SA,JO|ot|1916-1916|Al Wajh;Duba@27.35,35.69;Aqaba@29.53,35.0;Umm Lajj
+hejaz|SA,JO|ot|1916-1918|Medina
+hejaz|SA,JO|ot|1916-1917|Tabuk;Al-`Ula;Mada'in Salih@26.79,37.95;Maã@30.19,35.73;Mudawwara@29.32,36.0;Tayma@27.63,38.55
+hejaz|SA,JO|he|1918-1918|Tabuk;Al-`Ula;Maã@30.19,35.73;Mudawwara@29.32,36.0;Tayma@27.63,38.55
+# --- Bálcãs em 1912: gr, bu, se, mo; ot = ainda otomano
+balcas12|GR,BG,MK,RS,XK,ME,TR|gr|1912-1912|Thessaloníki;Véroia;Kozáni;Flórina;Kastoriá;Édessa;Préveza;Grevená;Kateríni;Giannitsá;Polýgyros;Chios;Mytilíni;Sámos@37.75,26.98;Mýrina;Thásos@40.78,24.71;Samotrácia@40.47,25.53;Métsovo@39.77,21.18
+balcas12|GR,BG,MK,RS,XK,ME,TR|bu|1912-1912|Sérres;Dráma;Kavála;Xánthi;Komotiní;Alexandroúpoli;Kilkís;Sidirókastro;Kardzhali@41.65,25.37;Smolyan;Blagoevgrad;Petrich;Sandanski;Strumica;Shtip;Radoviš@41.64,22.46;Kochani;Kırklareli;Tekirdağ;Lüleburgaz;Çorlu;Silivri;Malkara;Keşan;Vize;Souflí;Didymóteicho;Gotse Delchev
+balcas12|GR,BG,MK,RS,XK,ME,TR|se|1912-1912|Skopje;Bitola;Ohrid;Prilep@41.35,21.56;Veles;Kumanovo;Tetovo;Gostivar;Kičevo;Prizren;Pristina;Mitrovica@42.89,20.87;Novi Pazar@43.14,20.51;Gevgelija;Resen;Debar;Gnjilane@42.46,21.47;Negotino@41.48,22.09;Sjenica;Prijepolje
+balcas12|GR,BG,MK,RS,XK,ME,TR|mo|1912-1912|Pljevlja;Bijelo Polje;Berane;Pejë@42.66,20.29;Gjakovë@42.38,20.43;Plav
+balcas12|GR,BG,MK,RS,XK,ME,TR|ot|1912-1912|Edirne;Gelibolu;İstanbul;Çatalca;Ioánnina;Paramythiá@39.47,20.51;Igoumenítsa
+# --- Bálcãs na Primeira Guerra: bu = Bulgária, au = Áustria-Hungria, al = Aliados
+servia|RS,MK,XK|bu|1915-1917|Skopje;Niš;Shtip;Pirot;Vranje;Leskovac;Pristina;Prizren;Ohrid;Strumica;Zaječar;Negotin;Knjaževac;Prokuplje;Gnjilane@42.46,21.47;Kumanovo;Veles;Tetovo;Gostivar;Kičevo;Prilep@41.35,21.56;Bor;Aleksinac;Ferizaj@42.37,21.15;Debar;Resen;Kochani;Gevgelija
+servia|RS,MK,XK|bu|1915-1915|Bitola
+servia|RS,MK,XK|al|1916-1917|Bitola
+servia|RS,MK,XK|au|1915-1917|Belgrade;Kragujevac;Užice;Čačak;Kraljevo;Kruševac;Valjevo;Šabac;Smederevo;Mitrovica@42.89,20.87;Novi Pazar@43.14,20.51;Pejë@42.66,20.29;Gjakovë@42.38,20.43;Loznica@44.53,19.22;Raška;Sjenica;Prijepolje
+grecia|GR|bu|1916-1917|Dráma;Kavála;Sérres;Sidirókastro;Néa Zíchni
+grecia|GR|gr|1916-1917|Thessaloníki;Flórina;Kilkís;Édessa;Véroia;Polýgyros;Nigríta;Kozáni;Thásos@40.78,24.71;Lagkadás;Goumenissa@40.95,22.45
+albania|AL|gr|1913-1915|Korçë;Gjirokastër;Sarandë;Përmet;Himarë;Leskovik@40.15,20.6;Delvinë;Ersekë
+albania|AL|ab|1913-1914|Shkodër
+albania|AL|mo|1915-1915|Shkodër
+albania|AL|ab|1913-1915|Tirana;Elbasan;Durrës;Fier;Berat;Lezhë;Krujë;Peshkopi;Pogradec;Lushnjë;Kukës;Gramsh
+albania|AL|ab|1913-1913|Vlorë
+albania|AL|it|1914-1917|Vlorë
+albania|AL|it|1916-1917|Gjirokastër;Sarandë;Përmet;Himarë;Delvinë;Tepelenë
+albania|AL|fr|1916-1918|Korçë;Leskovik@40.15,20.6;Ersekë;Bilisht
+albania|AL|au|1916-1917|Tirana;Elbasan;Durrës;Shkodër;Fier;Berat;Lezhë;Krujë;Peshkopi;Lushnjë;Kukës;Gramsh
+albania|AL|fr|1917-1918|Pogradec
+albania|AL|au|1916-1916|Pogradec
+albania|AL|it|1918-1918|Tirana;Elbasan;Durrës;Fier;Berat;Lezhë;Krujë;Peshkopi;Lushnjë;Kukës;Gramsh;Gjirokastër;Sarandë;Përmet;Himarë;Delvinë;Tepelenë;Vlorë;Shkodër
+# --- Albânia em 31/12/1912: se = Sérvia, gr = Grécia, ot = exército otomano, ab = governo de Vlorë
+albania12|AL|se|1912-1912|Durrës;Tirana;Elbasan;Lezhë;Krujë;Kukës;Peshkopi;Lushnjë@40.94,19.7;Pogradec
+albania12|AL|gr|1912-1912|Korçë;Himarë;Sarandë;Bilisht
+albania12|AL|ot|1912-1912|Shkodër;Gjirokastër;Përmet;Tepelenë;Berat;Ersekë;Leskovik@40.15,20.6;Fier
+albania12|AL|ab|1912-1912|Vlorë
+# --- Romênia em 31/12/1918: ro = exército romeno, hu = Hungria, se = Sérvia (Banato)
+romenia18|RO|ro|1918-1918|Cluj-Napoca;Sibiu;Braşov;Alba Iulia;Târgu-Mureş;Bistriţa;Dej;Mediaş;Sighişoara;Făgăraş@45.84,24.97;Miercurea-Ciuc;Odorheiu Secuiesc;Sfântu Gheorghe;Turda;Aiud;Gheorgheni;Toplița@46.92,25.35;Petroşani;Haţeg;Gherla;Hunedoara;Deva
+romenia18|RO|hu|1918-1918|Oradea;Satu Mare@47.8,22.88;Carei;Zalău;Arad;Baia Mare;Sighetu Marmaţiei;Salonta;Beiuş;Ineu@46.43,21.84;Brad;Şimleu Silvaniei;Marghita@47.35,22.33
+romenia18|RO|se|1918-1918|Timişoara;Lugoj;Reşiţa;Oraviţa;Caransebeş;Lipova@46.09,21.7;Jimbolia;Orşova;Moldova Nouă;Sânnicolau Mare
+eslovaquia18|SK|tc|1918-1918|Žilina;Trenčín;Martin;Banská Bystrica;Zvolen;Nitra;Trnava;Ružomberok;Poprad;Prešov;Košice;Malacky;Topoľčany@48.56,18.17;Prievidza;Skalica;Bardejov;Levoča
+eslovaquia18|SK|hu|1918-1918|Bratislava;Komárno;Nové Zámky;Levice;Lučenec;Rimavská Sobota;Dunajská Streda;Šamorín;Štúrovo;Veľký Krtíš;Rožňava;Michalovce;Humenné
+# --- Grande Polônia em 31/12/1918 (levante começou em 27/12): po, al
+posnania18|PL|po|1918-1918|Poznań;Gniezno;Września;Środa Wielkopolska;Śrem;Szamotuły;Wągrowiec;Oborniki#Greater;Grodzisk Wielkopolski;Opalenica;Buk;Jarocin@51.97,17.5;Kościan;Ostrów Wielkopolski;Kórnik
+posnania18|PL|al|1918-1918|Bydgoszcz;Inowrocław;Leszno@51.84,16.57;Rawicz;Krotoszyn;Zbąszyń;Międzychód;Chodzież;Nakło nad Notecią;Piła;Czarnków;Wolsztyn;Szubin;Żnin;Mogilno;Strzelno@52.63,18.17;Toruń;Gdańsk;Grudziądz;Wrocław;Opole;Katowice;Olsztyn;Elbląg;Szczecin;Koszalin;Zielona Góra;Legnica;Chojnice;Ostrzeszów;Kępno;Głogów;Wschowa;Gorzów Wielkopolski;Słupsk;Starogard Gdański;Świecie;Syców;Nowy Tomyśl
+# --- Fim de 1917 na Rússia: r = soviéticos, d = Don, k = Kuban, o = cossacos de Orenburg, t = Terek e Daguestão
+russia17|RU|r|1917-1917|Moscow;Saint Petersburg;Voronezh;Volgograd;Saratov;Samara;Ufa;Yekaterinburg;Chelyabinsk;Kazan;Penza;Tambov;Belgorod;Astrakhan@46.35,48.04;Stavropol’;Novorossiysk;Tuapse;Kursk;Borisoglebsk;Orsk;Buzuluk;Sterlitamak;Magnitogorsk;Omsk;Uryupinsk@50.79,42.01;Elista;Sochi;Tikhoretsk
+russia17|RU|d|1917-1917|Rostov-na-Donu;Novocherkassk;Taganrog;Kamensk-Shakhtinskiy;Millerovo;Sal’sk;Tsimlyansk;Kotel’nikovo;Kalach-na-Donu;Serafimovich@49.58,42.73;Volgodonsk;Morozovsk;Mikhaylovka#Volgograd;Azov
+russia17|RU|k|1917-1917|Krasnodar;Armavir;Yeysk;Maykop;Kropotkin;Timashëvsk;Krymsk;Labinsk
+russia17|RU|o|1917-1917|Orenburg;Verkhneuralsk@53.88,59.22;Troitsk#Chelyabinsk
+russia17|RU|t|1917-1917|Vladikavkaz;Makhachkala;Derbent;Buynaksk;Nal’chik;Khasavyurt;Pyatigorsk;Mozdok;Groznyy;Kizlyar
+ucrania17|UA|r|1917-1917|Kharkiv;Sevastopol;Kupiansk@49.71,37.61;Chuhuyiv
+ucrania17|UA|u|1917-1917|Kiev;Poltava;Chernihiv;Sumy;Dnipro@48.46,35.05;Zaporizhzhya;Luhansk;Donetsk;Mariupol;Odessa;Kherson;Mykolayiv@46.97,32.0;Vinnytsya;Zhytomyr;Cherkasy;Kremenchuk;Lozova;Slov’yans’k@48.85,37.61;Izyum;Romny;Okhtyrka;Melitopol;Rivne#Rivne;Bakhmut@48.6,38.0
+# --- Fim de 1918: r = soviéticos, s = sul branco, n = norte, b = Sibéria branca, m = República das Montanhas, tr = Transcáspia
+russia18|RU,KZ,KG,TJ,TM,UZ|r|1918-1918|Moscow;Saint Petersburg;Voronezh;Volgograd;Saratov;Samara;Ufa;Kazan;Izhevsk;Penza;Tambov;Belgorod;Astrakhan@46.35,48.04;Kursk;Buzuluk;Kirov;Kotlas;Vologda;Petrozavodsk;Syktyvkar;Velikiy Ustyug;Sarapul;Sterlitamak;Birsk;Pyatigorsk;Mozdok;Groznyy;Vladikavkaz;Georgiyevsk;Kizlyar;Nal’chik;Elista;Tashkent;Samarqand;Farg‘ona@40.39,71.79;Almaty;Bishkek;Osh;Khujand;Shymkent;Taraz;Kyzylorda;Aral;Aqtöbe;Pskov;Velikiye Luki;Smolensk;Bryansk;Tver;Yaroslavl;Balashov;Borisoglebsk;Orël;Novgorod@58.52,31.28;Narva@59.38,28.19;Kamyshin;Kargopol’;Türkmenabat;Turkestan;Glazov;Osa#Perm
+russia18|RU,KZ,KG,TJ,TM,UZ|s|1918-1918|Rostov-na-Donu;Novocherkassk;Taganrog;Millerovo;Kamensk-Shakhtinskiy;Sal’sk;Kotel’nikovo;Kalach-na-Donu;Serafimovich@49.58,42.73;Uryupinsk@50.79,42.01;Mikhaylovka#Volgograd;Boguchar@49.94,40.56;Novokhopërsk;Krasnodar;Novorossiysk;Armavir;Maykop;Stavropol’;Yeysk;Tuapse;Tikhoretsk;Kropotkin;Cherkessk;Nevinnomyssk
+russia18|RU,KZ,KG,TJ,TM,UZ|n|1918-1918|Arkhangel’sk;Murmansk;Onega;Kem’;Belomorsk;Shenkursk;Mezen’;Kandalaksha;Pinega@64.7,43.39;Emetsk@63.47,41.79
+russia18|RU,KZ,KG,TJ,TM,UZ|b|1918-1918|Perm;Yekaterinburg;Chelyabinsk;Kungur;Zlatoust;Orenburg;Orsk;Oral;Atyrau;Nizhniy Tagil;Tyumen;Tobolsk;Omsk;Novosibirsk;Tomsk;Barnaul;Krasnoyarsk;Irkutsk;Chita;Khabarovsk;Vladivostok;Blagoveshchensk@50.28,127.54;Yakutsk;Magadan;Anadyr;Surgut@61.25,73.42;Salekhard;Norilsk;Kyzyl;Petropavl@54.87,69.15;Kostanay;Semey;Astana;Pavlodar;Oskemen@49.95,82.62;Qaraghandy@49.8,73.1;Solikamsk;Berezniki;Magnitogorsk;Nikolayevsk-on-Amure;Petropavlovsk-Kamchatsky;Balqash;Irgiz@48.62,61.27;Zhezqazghan;Khanty-Mansiysk;Ulan-Ude;Troitsk#Chelyabinsk;Turukhansk@65.79,87.96;Tiksi
+russia18|RU,KZ,KG,TJ,TM,UZ|m|1918-1918|Makhachkala;Derbent;Buynaksk;Izberbash;Khasavyurt;Gunib@42.39,46.96
+russia18|RU,KZ,KG,TJ,TM,UZ|tr|1918-1918|Ashgabat;Türkmenbaşy;Mary;Gazanjyk;Tejen;Balkanabat;Baýramaly;Aktau
+# estados bálticos, Bielorrússia e Ucrânia no fim de 1918: r = soviéticos, l = governo local, al = alemães, fr = franceses, w = brancos
+baltico18|EE,LV,LT|r|1918-1918|Narva@59.38,28.19;Tartu;Rakvere;Võru;Valga;Tapa;Jõhvi;Daugavpils;Rēzekne;Cēsis;Valmiera;Valka;Gulbene;Madona;Jēkabpils;Ludza;Zarasai;Rokiškis;Utena;Švenčionys;Alūksne;Põltsamaa@58.65,25.97
+baltico18|EE,LV,LT|l|1918-1918|Tallinn;Pärnu;Haapsalu;Viljandi;Paide;Kuressaare;Kärdla;Riga;Jelgava;Liepāja;Ventspils;Tukums;Bauska;Kuldīga;Talsi;Kaunas;Šiauliai;Panevėžys;Marijampolė;Alytus;Vilnius;Telšiai;Ukmergė;Biržai;Varėna;Rapla
+belarus18|BY,PL|r|1918-1918|Minsk;Vitebsk;Mahilyow;Orsha;Barysaw@54.23,28.5;Babruysk;Slutsk;Maladzyechna;Polatsk@55.49,28.77;Lyepyel’;Hlybokaye;Vilyeyka;Zhlobin;Rahachow;Krychaw;Nyasvizh
+belarus18|BY,PL|al|1918-1918|Hrodna;Brest;Baranovichi@53.13,26.01;Lida;Pinsk;Slonim;Vawkavysk;Kobryn;Navahrudak;Luninyets;Homyel’@52.44,30.98;Mazyr@52.05,29.25;Rechytsa;Białystok;Suwałki;Augustów;Biała Podlaska;Bielsk Podlaski;Sokółka;Hajnówka;Sejny
+belarus18|BY,PL|po|1918-1918|Warsaw;Siedlce;Łomża;Ostrołęka;Lublin;Chełm;Łuków;Zamość;Sokołów Podlaski;Wysokie Mazowieckie;Radzyń Podlaski;Włodawa;Kraków;Łódź
+ucrania18|UA|u|1918-1918|Kiev;Poltava;Chernihiv;Sumy;Dnipro@48.46,35.05;Kremenchuk;Vinnytsya;Zhytomyr;Cherkasy;Kharkiv;Khmel’nyts’kyy;Rivne#Rivne;Luts’k;Kryvyi Rih;Kropyvnytskyy@48.51,32.26;Uman’;Lozova;Kherson;Mykolayiv@46.97,32.0;Romny;Kamianets@48.68,26.59
+ucrania18|UA|r|1918-1918|Vovchansk@50.29,36.94;Kupiansk@49.71,37.61
+ucrania18|UA|fr|1918-1918|Odessa
+ucrania18|UA|w|1918-1918|Luhansk;Donetsk;Mariupol;Horlivka;Bakhmut@48.6,38.0
+galicia18|UA|po|1918-1918|L’viv;Rava-Ruska;Lyubachiv@50.16,23.12;Horodok#Lviv
+galicia18|UA|oc|1918-1918|Ternopil’;Ivano-Frankivs’k;Drohobych;Stryi@49.26,23.85;Sambir;Zolochiv#Lviv;Kalush;Kolomyya;Chortkiv;Brody@50.09,25.15;Sokal’;Zhovkva;Berezhany@49.45,24.94;Nadvirna;Buchach;Turka
+# --- China: al = potências, qi = Qing; ru/jp na Manchúria
+zhili1900|CN|al|1900-1900|Beijing;Tianjin;Baoding;Qinhuangdao;Tangshan;Langfang@39.52,116.7
+zhili1900|CN|qi|1900-1900|Shijiazhuang@38.04,114.48;Handan;Xingtai@37.06,114.49;Zhangjiakou;Chengde;Cangzhou;Hengshui@37.73,115.7;Dezhou;Datong@40.09,113.29;Fengning@41.2,116.6
+manch04|CN|jp|1904-1904|Yingkou;Liaoyang@41.27,123.17;Anshan@41.12,122.99;Dandong;Haicheng@40.85,122.75;Fengcheng@40.45,124.07;Gaizhou@40.4,122.35;Benxi;Dalian;Zhuanghe@39.7,122.97
+manch04|CN|ru|1904-1904|Shenyang;Fushun;Tieling@42.29,123.84;Changchun@43.88,125.32;Harbin;Jilin;Qiqihar;Mudanjiang;Siping@43.16,124.38;Tonghua@41.73,125.94;Hailar@49.21,119.74;Heihe@50.24,127.5;Jiamusi
+manch05|CN|jp|1905-1905|Yingkou;Liaoyang@41.27,123.17;Anshan@41.12,122.99;Dandong;Shenyang;Fushun;Tieling@42.29,123.84;Tonghua@41.73,125.94;Siping@43.16,124.38;Benxi
+manch05|CN|ru|1905-1905|Changchun@43.88,125.32;Harbin;Jilin;Qiqihar;Mudanjiang;Hailar@49.21,119.74;Heihe@50.24,127.5;Jiamusi;Baicheng@45.61,122.82
+# --- México: h = governo Huerta, c = constitucionalistas, v = Convenção (Villa e Zapata), z = zapatistas
+mexico|MX|c|1913-1914|Agua Prieta;Matamoros@25.87,-97.5;Ciudad Victoria;Culiacán;Navojoa
+mexico|MX|c|1913-1913|Hermosillo;Nogales#Sonora;Ciudad Juárez;Chihuahua@28.64,-106.09;Durango@24.02,-104.66;Hidalgo del Parral;Ciudad Obregón
+mexico|MX|h|1913-1913|Mexico City;Puebla;Veracruz;Guadalajara;Monterrey;Saltillo@25.42,-101.0;Torreón;Tampico;Nuevo Laredo;Mazatlán@23.23,-106.41;Guaymas@27.92,-110.9;Zacatecas;San Luis Potosí;Aguascalientes;León;Morelia;Toluca;Oaxaca@17.06,-96.72;Acapulco@16.86,-99.88;Mérida;Campeche;Villahermosa;Tuxtla;Colima;La Paz;Querétaro@20.59,-100.39;Tijuana;Mexicali;Piedras Negras@28.7,-100.52;Pachuca@20.12,-98.73;Chilpancingo@17.55,-99.5;Tapachula;Monclova;Chetumal;Tepic@21.9,-104.4
+mexico|MX|c|1914-1914|Veracruz;Tampico;Monterrey;Saltillo@25.42,-101.0;Nuevo Laredo;Mérida;Campeche;Villahermosa;Tuxtla;Tapachula;Oaxaca@17.06,-96.72;Colima;Manzanillo;Mazatlán@23.23,-106.41;Monclova;Piedras Negras@28.7,-100.52;Chetumal;Salina Cruz;Córdoba;Xalapa@19.53,-96.92;Orizaba;La Paz
+mexico|MX|v|1914-1914|Mexico City;Toluca;Cuernavaca;Puebla;Querétaro@20.59,-100.39;León;Aguascalientes;Zacatecas;San Luis Potosí;Torreón;Chihuahua@28.64,-106.09;Ciudad Juárez;Durango@24.02,-104.66;Guadalajara;Hidalgo del Parral;Morelia;Pachuca@20.12,-98.73;Hermosillo;Nogales#Sonora;Guaymas@27.92,-110.9;Guanajuato;Chilpancingo@17.55,-99.5;Mexicali;Tijuana;Celaya
+# --- Marrocos antes do protetorado: fr, es, ma = sultão
+marrocos|MA|fr|1907-1911|Oujda;Casablanca;Berkane;Bouznika;Mohammedia
+marrocos|MA|fr|1908-1911|Settat;Berrechid;Ben Slimane@33.62,-7.12
+marrocos|MA|fr|1911-1911|Rabat;Salé;Kenitra;Meknès;Fès;Taourirt
+marrocos|MA|es|1909-1911|Nador;Zaïo
+marrocos|MA|es|1911-1911|Larache;Ksar El Kebir
+marrocos|MA|ma|1907-1911|Marrakesh;Safi;El Jadida;Essaouira;Agadir;Tetouan;Tangier;Taza;Al Hoceïma;Khenifra;Khouribga;Errachidia@31.93,-4.43;Ouarzazate@30.92,-6.89;Taroudant;Beni Mellal;Azrou;Figuig@32.11,-1.23;Chefchaouene;Bouarfa;Missour@33.05,-3.99;Tiznit;Zagora;Asilah;Oued Zem;Azemmour
+marrocos|MA|ma|1907-1910|Rabat;Salé;Kenitra;Meknès;Fès;Taourirt;Larache;Ksar El Kebir
+marrocos|MA|ma|1907-1908|Nador;Zaïo
+# --- Camarões: al = Aliados, ge = Alemanha
+camaroes|CM,CF,CG,GA,NG,TD|al|1914-1915|Douala;Buea;Limbe;Edéa;Nkongsamba;Kousséri;Maroua;Nola@3.52,16.05;Carnot@4.94,15.87;Kribi;Mbanga;Ouésso@1.61,16.05;Berbérati;Bongor@10.28,15.37
+camaroes|CM,CF,CG,GA,NG,TD|al|1915-1915|Garoua;Ngaoundéré;Bamenda;Foumban;Dschang;Bertoua;Lomié@3.16,13.62;Banyo;Tibati;Yola;Batouri;Bafia;Bafoussam;Yokadouma;Gashaka@7.35,11.48;Bouar;Dikwa@12.04,13.92
+camaroes|CM,CF,CG,GA,NG,TD|ge|1914-1914|Garoua;Ngaoundéré;Bamenda;Foumban;Dschang;Bertoua;Lomié@3.16,13.62;Banyo;Tibati;Batouri;Bafia;Yokadouma;Bouar;Gashaka@7.35,11.48;Bafoussam;Mora@11.05,14.14
+camaroes|CM,CF,CG,GA,NG,TD|ge|1914-1915|Yaoundé;Ebolowa;Oyem;Sangmélima;Mbalmayo;Ambam;Bitam;Akonolinga;Abong Mbang@3.98,13.18;Nanga Eboko
+# --- África Oriental Alemã em 1916: br, be = Bélgica, ge
+tanga16|TZ|br|1916-1916|Dar es Salaam;Tanga;Moshi;Arusha;Dodoma;Morogoro;Kilosa;Iringa;Songea;Lindi;Mtwara;Mwanza;Bukoba;Musoma;Singida;Kondoa;Bagamoyo;Njombe;Mbeya;Sumbawanga;Korogwe@-5.16,38.48;Kilwa Masoko@-8.92,39.51;Shinyanga;Mpwapwa
+tanga16|TZ|be|1916-1916|Tabora;Kigoma;Uvinza;Kasulu;Kibondo;Kahama;Urambo;Biharamulo
+tanga16|TZ|ge|1916-1916|Mahenge;Utete;Liwale;Nachingwea;Masasi;Ifakara;Newala@-10.94,39.28;Tunduru@-11.11,37.36;Malinyi@-8.93,36.13
+# --- Norte da Nigéria: so = Califado de Sokoto, br = britânicos
+nigeria|NG|so|1900-1902|Sokoto;Kano;Katsina;Hadejia;Gusau;Kaura Namoda;Daura;Dutse;Gwadabawa
+nigeria|NG|so|1900-1901|Zaria;Bauchi;Gombe;Azare;Kaduna;Misau;Jos
+nigeria|NG|so|1900-1900|Bida;Kontagora;Minna;Yola;Mubi;Numan;Jalingo
+nigeria|NG|br|1902-1902|Zaria;Bauchi;Gombe;Azare;Kaduna;Misau;Jos;Maiduguri;Damaturu;Potiskum;Gashua;Nguru
+nigeria|NG|br|1901-1902|Bida;Kontagora;Minna;Yola;Mubi;Numan;Jalingo
+nigeria|NG|br|1900-1902|Lokoja;Ilorin;Makurdi;Wukari;Jega@12.22,4.38;Argungu;Birnin Kebbi;Keffi;Lafia;Abuja;Ibi@8.18,9.75;New Bussa@9.88,4.51
+nigeria|NG|bo|1900-1901|Maiduguri;Damaturu;Potiskum;Gashua;Nguru;Biu@10.61,12.19;Geidam@12.9,11.93
+nigeria|NG|so|1900-1900|Yelwa@10.84,4.74
+nigeria|NG|br|1901-1902|Yelwa@10.84,4.74
+posnania18|PL|al|1918-1918|Pleszew
+eslovaquia18|SK|tc|1918-1918|Trebišov
+romenia18|RO|ro|1918-1918|Huedin

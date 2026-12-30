@@ -1,0 +1,487 @@
+# Quem mandava em cada cidade em 31/12, 1840-1869 (região|países|facção|anos|cidades). Gerado por geraponto.py.
+franca|FR|al|1840-1869|Strasbourg;Metz;Nancy;Reims;Châlons-en-Champagne;Versailles;Orléans;Rouen;Amiens;Beauvais;Chartres;Troyes;Chaumont;Épinal;Bar-le-Duc;Laon;Soissons;Sedan;Verdun;Toul;Sélestat;Mulhouse;Colmar;Melun;Évreux;Blois;Vesoul;Compiègne;Saint-Quentin;Dreux;Fontainebleau;Vendôme;Montargis;Thionville;Lure
+franca|FR|fr|1840-1869|Paris;Belfort;Lille;Arras;Cambrai;Douai;Dunkerque;Calais;Abbeville;Le Havre;Dieppe;Caen;Alençon;Le Mans;Laval;Rennes;Tours;Angers;Bourges;Nevers;Dijon;Besançon;Lyon;Châteauroux;Poitiers;Auxerre;Autun;Langres;Givet;Péronne;Longwy;Dole;Gien;Mâcon;Vierzon;Bitche
+xinjiang|CN|q|1840-1863|Kashgar@39.47,75.99;Hotan;Aksu@41.18,80.26;Kuqa@41.73,82.94;Korla@41.76,86.15;Shache@38.42,77.24;Yanqi@42.05,86.57;Turpan@42.95,89.18;Ürümqi@43.8,87.6;Manas@44.3,86.2
+xinjiang|CN|q|1864-1864|Kashgar@39.47,75.99
+xinjiang|CN|y|1865-1869|Kashgar@39.47,75.99
+xinjiang|CN|kho|1864-1866|Hotan
+xinjiang|CN|y|1867-1869|Hotan;Aksu@41.18,80.26;Kuqa@41.73,82.94;Korla@41.76,86.15;Yanqi@42.05,86.57
+xinjiang|CN|kuc|1864-1866|Aksu@41.18,80.26;Kuqa@41.73,82.94;Korla@41.76,86.15;Yanqi@42.05,86.57
+xinjiang|CN|kuc|1864-1865|Shache@38.42,77.24
+xinjiang|CN|y|1866-1869|Shache@38.42,77.24
+xinjiang|CN|dun|1864-1869|Turpan@42.95,89.18;Ürümqi@43.8,87.6;Manas@44.3,86.2
+xinjiang|CN|q|1840-1869|Hami;Barkol@43.6,93.0;Altay;Tacheng@46.75,82.96;Qitai@44.02,89.59;Ruoqiang@39.02,88.17
+gansu|CN|q|1840-1862|Wuzhong@37.99,106.2;Lingwu@38.1,106.34;Hualong@36.09,102.26;Datong@36.93,101.68;Pingliang;Yinchuan;Guyuan
+gansu|CN|d|1863-1869|Wuzhong@37.99,106.2;Lingwu@38.1,106.34;Hualong@36.09,102.26;Datong@36.93,101.68
+gansu|CN|q|1840-1861|Linxia Chengguanzhen@35.6,103.21;Xining
+gansu|CN|d|1862-1869|Linxia Chengguanzhen@35.6,103.21;Xining
+gansu|CN|q|1840-1864|Jiuquan
+gansu|CN|d|1865-1869|Jiuquan
+gansu|CN|q|1840-1869|Lanzhou;Xi'an@34.26,108.93;Tianshui;Zhangye;Wuwei;Dingxi;Baiyin@36.54,104.17;Zhongwei;Hezuo@34.98,102.91;Longnan@33.39,104.92;Yumen@40.29,97.04;Dunhuang@40.14,94.66;Gonghe@36.28,100.62;Minhe@36.33,102.8;Shizuishan
+gansu|CN|d|1863-1868|Pingliang;Yinchuan;Guyuan
+gansu|CN|q|1869-1869|Pingliang;Yinchuan;Guyuan;Qingyang@35.98,107.87
+gansu|CN|d|1866-1868|Qingyang@35.98,107.87
+gansu|CN|q|1840-1865|Qingyang@35.98,107.87
+yunnan|CN|q|1840-1855|Dali@25.58,100.21;Weishan@25.23,100.3;Yunlong@25.89,99.37;Eryuan@26.11,99.95;Xiangyun@25.48,100.55;Heqing@26.56,100.18
+yunnan|CN|p|1856-1869|Dali@25.58,100.21;Weishan@25.23,100.3;Yunlong@25.89,99.37;Eryuan@26.11,99.95
+yunnan|CN|q|1840-1860|Baoshan@25.12,99.17;Tengchong@25.02,98.49;Fengqing@24.58,99.92
+yunnan|CN|p|1861-1869|Baoshan@25.12,99.17;Tengchong@25.02,98.49;Fengqing@24.58,99.92
+yunnan|CN|q|1840-1869|Kunming;Qujing;Zhaotong;Pu'er@22.78,100.97;Lincang@23.88,100.09;Jianshui@23.63,102.83;Yuxi@24.36,102.54;Gejiu
+yunnan|CN|p|1863-1868|Lijiang@26.87,100.22
+yunnan|CN|q|1840-1862|Lijiang@26.87,100.22
+yunnan|CN|q|1869-1869|Lijiang@26.87,100.22;Xiangyun@25.48,100.55;Heqing@26.56,100.18
+yunnan|CN|p|1867-1869|Chuxiong@25.04,101.55
+yunnan|CN|q|1840-1866|Chuxiong@25.04,101.55
+yunnan|CN|p|1856-1868|Xiangyun@25.48,100.55;Heqing@26.56,100.18
+saara|DZA,DZ|fr|1840-1869|Algiers;Oran;Constantine
+saara|DZA,DZ|tri|1840-1851|Laghouat;El Bayadh;Djelfa
+saara|DZA,DZ|fr|1852-1869|Laghouat;Djelfa
+saara|DZA,DZ|tri|1840-1843|Biskra
+saara|DZA,DZ|fr|1844-1869|Biskra
+saara|DZA,DZ|tri|1852-1852|El Bayadh
+saara|DZA,DZ|fr|1853-1869|El Bayadh
+saara|DZA,DZ|tri|1840-1850|Tébessa
+saara|DZA,DZ|fr|1851-1869|Tébessa
+saara|DZA,DZ|tri|1840-1853|Touggourt;El Oued
+saara|DZA,DZ|fr|1854-1869|Touggourt;El Oued
+saara|DZA,DZ|abk|1840-1841|Tlemcen
+saara|DZA,DZ|fr|1842-1869|Tlemcen
+saara|DZA,DZ|tri|1840-1848|Bou Saâda@35.21,4.18
+saara|DZA,DZ|fr|1849-1869|Bou Saâda@35.21,4.18
+saara|DZ|t|1840-1869|Adrar;Timimoun;I-n-Salah@27.2,2.47;Reggane;Béni Abbès@30.13,-2.17;Aoulef;Tabelbala@29.41,-3.26
+saara|DZ|s|1840-1869|Tindouf;Chenachane@26.0,-4.25;Oglat@27.5,-6.2;Hammada@28.8,-5.6
+saara|DZ|b|1840-1869|Béchar;Abadla@31.02,-2.73;Aïn Sefra
+saara|DZ|u|1840-1869|Tamanrasset;Illizi;Djanet@24.55,9.48;Bordj Omar Driss@28.15,6.82;In Guezzam@19.57,5.77;Tin Zaouatine@19.95,2.97;Arak@25.27,3.7;Bordj Badji Mokhtar@21.33,0.95;Idelès@23.82,5.92
+ao|SN|fr|1840-1869|Saint-Louis;Bakel@14.9,-12.46;Sédhiou@12.71,-15.56
+ao|SN|cay|1840-1856|Dakar
+ao|SN|fr|1857-1869|Dakar;Matam@15.66,-13.26
+ao|SN|cay|1840-1858|Rufisque@14.72,-17.27
+ao|SN|fr|1859-1869|Rufisque@14.72,-17.27;Kaolack;Foundiougne;Joal-Fadiout@14.17,-16.83;Mbour@14.42,-16.96
+ao|SN|cay|1840-1863|Thiès
+ao|SN|fr|1864-1869|Thiès
+ao|SN|wal|1840-1854|Dagana@16.52,-15.5
+ao|SN|fr|1855-1869|Dagana@16.52,-15.5
+ao|SN|fut|1840-1853|Podor@16.65,-14.96
+ao|SN|fr|1854-1869|Podor@16.65,-14.96
+ao|SN|bao|1840-1858|Kaolack;Foundiougne;Joal-Fadiout@14.17,-16.83;Mbour@14.42,-16.96
+ao|SN|fut|1840-1856|Matam@15.66,-13.26
+ao|ML|kaa|1840-1854|Kayes;Médine@14.36,-11.36;Koniakary@14.57,-10.9;Nioro du Sahel@15.23,-9.59;Yélimané
+ao|ML|fr|1855-1869|Kayes;Médine@14.36,-11.36
+ao|SN|cay|1840-1864|Tivaouane@14.95,-16.82;Kébémer@15.37,-16.45;Louga;Mékhé
+ao|SN|fr|1865-1869|Tivaouane@14.95,-16.82;Kébémer@15.37,-16.45;Louga;Mékhé
+ao|SN|jol|1840-1869|Linguère@15.39,-15.12;Dahra@15.35,-15.48;Yang-Yang@15.58,-15.35
+ao|SN|bao|1840-1869|Diourbel;Mbacké@14.8,-15.91;Bambey@14.7,-16.46
+ao|SN|fut|1840-1869|Kanel;Ouro Sogui;Thilogne@15.92,-13.58
+ao|MR|fut|1840-1869|Kaédi;Bogué@16.59,-14.27
+ao|SN|x|1840-1869|Tambacounda;Kédougou;Kidira@14.46,-12.21;Nioro du Rip;Kaffrine;Ziguinchor
+ao|SN|kab|1840-1866|Vélingara;Kolda
+ao|SN|x|1867-1869|Vélingara;Kolda
+ao|GN|x|1840-1865|Boké;Boffa
+ao|GN|fr|1866-1869|Boké;Boffa
+ao|GN|x|1840-1866|Benty@9.17,-13.22
+ao|GN|fr|1867-1869|Benty@9.17,-13.22
+ao|GN|x|1840-1869|Conakry;Dubréka;Coyah;Forécariah;Kérouané;Bissandougou@9.87,-8.93;Kankan;Kouroussa;Siguiri;Faranah;Kissidougou;Nzérékoré;Macenta;Guéckédou;Beyla;Lola
+ao|GN|fuj|1840-1869|Labé;Mamou;Pita;Dalaba;Télimélé;Tougué;Timbo@10.63,-11.83;Koubia@11.58,-11.9;Gaoual;Lélouma;Kindia
+ao|GN|x|1840-1851|Dinguiraye
+ao|GN|tuk|1852-1869|Dinguiraye
+ao|GN|kab|1840-1866|Koundara
+ao|GN|x|1867-1869|Koundara
+ao|SL|sl|1840-1869|Freetown@8.48,-13.23;Waterloo
+ao|SL|x|1840-1860|Bonthe
+ao|SL|sl|1861-1869|Bonthe
+ao|SL|x|1840-1869|Bo;Kenema;Makeni;Port Loko;Moyamba;Pujehun;Kabala;Koidu;Kailahun;Magburaka;Kambia
+ao|ML|seg|1840-1860|Ségou;San
+ao|ML|tuk|1861-1861|Ségou
+ao|ML|tuk|1862-1869|Ségou;Mopti;Djénné;Bandiagara;Ténenkou;Niafunké
+ao|ML|tuk|1855-1869|Koniakary@14.57,-10.9;Nioro du Sahel@15.23,-9.59;Yélimané;Bafoulabé
+ao|ML|mas|1840-1861|Mopti;Djénné;Bandiagara;Ténenkou;Niafunké;Tombouctou@16.77,-3.0;Goundam
+ao|ML|tuk|1861-1869|San
+ao|ML|x|1840-1854|Bafoulabé
+ao|ML|x|1840-1856|Koundian@13.13,-10.68
+ao|ML|tuk|1857-1869|Koundian@13.13,-10.68
+ao|ML|x|1840-1869|Kita;Bamako;Kati;Kolokani;Banamba;Nara;Koutiala@12.39,-5.47;Bougouni;Yanfolila
+ao|ML|ken|1840-1869|Sikasso;Kadiolo
+ao|ML|tua|1862-1869|Tombouctou@16.77,-3.0;Goundam
+ao|ML|tua|1840-1869|Gao;Ansongo;Bourem;Gourma-Rharous@16.88,-1.92;Kidal;Ménaka;Tessalit@20.2,1.01;Hombori@15.28,-1.7
+ao|ML|mou|1840-1869|Taoudenni@22.67,-3.98;Araouane@18.9,-3.53;Bou Djebeha@18.55,-2.75;Terhazza@23.6,-5.0
+ao|BF|mos|1840-1869|Ouagadougou;Koudougou;Kaya;Koupéla;Tenkodogo;Boulsa;Manga;Yako;Kombissiri;Ouahigouya;Gourcy
+ao|BF|x|1840-1869|Fada N'gourma;Diapaga;Gaoua;Diébougou;Dédougou;Tougan;Nouna;Pô;Djibo;Batié;Houndé;Bobo-Dioulasso;Banfora
+ao|BF|sok|1840-1869|Dori
+ao|CI|x|1840-1842|Grand-Bassam;Assinie-Mafia@5.13,-3.28;Aboisso
+ao|CI|fr|1843-1869|Grand-Bassam;Assinie-Mafia@5.13,-3.28;Aboisso
+ao|CI|x|1840-1852|Dabou
+ao|CI|fr|1853-1869|Dabou
+ao|CI|x|1840-1869|Grand-Lahou;Sassandra;San-Pédro;Tabou;Toumodi;Tiassalé;Bouaké;Gagnoa;Daloa;Man;Guiglo;Dimbokro;Abengourou;Soubré;Duekoué;Danané;Adzopé;Boundiali@9.52,-6.49;Odienné;Touba;Séguéla;Mankono;Korhogo;Bouna
+ao|CI|kon|1840-1869|Dabakala;Katiola;Kong@9.15,-4.61;Ferkessédougou;Téhini@9.6,-3.66
+ao|CI|axa|1840-1869|Bondoukou
+ao|GH|gc|1840-1869|Accra;Cape Coast;Sekondi-Takoradi@4.93,-1.71;Winneba;Axim;Akim Oda@5.93,-0.98;Tarkwa;Koforidua;Keta;Saltpond;Kibi;Ho@6.6,0.47;Akropong;Nsawam;Dunkwa@5.96,-1.78
+ao|GH|axa|1840-1869|Kumasi;Mampong@7.06,-1.4;Obuasi;Goaso@6.8,-2.52;Bekwai@6.45,-1.58;Ejura;Konongo;Sunyani;Agogo@6.8,-1.08;Bibiani@6.46,-2.32;Kintampo;Techiman;Salaga;Yendi;Tamale;Berekum;Atebubu@7.75,-0.98
+ao|GH|x|1840-1869|Wa;Navrongo;Bolgatanga;Bawku;Lawra@10.64,-2.89;Tumu@10.87,-1.98;Walewale@10.35,-0.8;Gambaga@10.53,-0.44;Damongo@9.08,-1.82
+ao|BJ|dao|1840-1869|Abomey;Bohicon;Ouidah;Allada;Cové;Savalou
+ao|BJ|pn|1840-1869|Porto-Novo;Cotonou
+ao|BJ|x|1840-1869|Savé;Dassa-Zoumé;Bassila;Djougou;Kétou;Natitingou;Tanguiéta;Kouandé@10.33,1.69;Malanville@11.86,3.39
+ao|BJ|bog|1840-1869|Nikki;Parakou;Kandi;Bembèrèkè;Ségbana@10.93,3.69;Banikoara;Tchaourou
+ao|TG|x|1840-1869|Lomé;Aného;Kpalimé;Atakpamé;Sokodé;Kara;Sansanné-Mango@10.36,0.47;Dapaong
+ao|NE|tua|1840-1869|Agadez;Tahoua;Tchin-Tabaraden@15.9,5.8;Abalak;Iferouâne@19.09,8.39;In-Gall@16.78,6.93;Ayorou
+ao|NE|dam|1840-1869|Zinder;Mirriah;Tanout;Magaria;Matamey
+ao|NE|gob|1840-1869|Maradi;Tibiri@13.56,7.05;Tessaoua;Madarounfa;Dakoro
+ao|NE|x|1840-1869|Niamey;Dosso;Tillabéri;Filingué;Birni N Konni@13.8,5.25;Gaya;Dogondoutchi
+ao|NE|sok|1840-1869|Say
+ao|NE|bor|1840-1869|Diffa;Nguigmi@14.25,13.11;Gouré@13.98,10.27
+ao|NE|tub|1840-1869|Bilma;Djado@21.02,12.3;Séguédine@20.2,12.98;Termit@15.95,11.2
+ao|NG|sok|1840-1869|Sokoto;Kano;Katsina;Hadejia;Gusau;Kaura Namoda;Daura@13.03,8.32;Dutse;Zaria;Bauchi;Gombe;Azare;Kaduna;Misau;Bida;Kontagora;Minna;Yola;Mubi;Numan;Jalingo;Ilorin;Gwandu@12.5,4.64;Birnin Kebbi;Yelwa@10.84,4.74;Keffi;Lafia;Offa;Lafiagi;Jamaare@11.67,9.92;Birnin Gwari@11.01,6.78
+ao|NG|x|1840-1869|Argungu;Jos;Pankshin;Makurdi;Wukari;Gboko@7.32,9.0;Otukpo@7.19,8.13;Shendam@8.88,9.53;Suleja;Kafanchan;Katsina-Ala;Biu@10.61,12.19;Kabba;Okene@7.55,6.24;Idah;Takum;Lokoja;Asaba;Onitsha;Ibi@8.18,9.75;Baro@8.61,6.42;Enugu;Owerri;Umuahia;Afikpo;Nsukka;Awka;Abakaliki;Ogoja;Okigwi;Uyo;Ikot Ekpene;Ikom;Ughelli;Aba
+ao|NG|bor|1840-1869|Maiduguri;Kukawa@12.93,13.57;Damaturu;Potiskum;Gashua;Nguru;Geidam@12.9,11.93;Bama;Monguno;Dikwa
+ao|NG|lgk|1840-1860|Lagos;Ikorodu
+ao|NG|lag|1861-1869|Lagos;Ikorodu
+ao|NG|yor|1840-1862|Badagry;Epe;Lekki@6.43,4.1
+ao|NG|lag|1863-1869|Badagry;Epe;Lekki@6.43,4.1
+ao|NG|yor|1840-1869|Ibadan;Oyo;Ife@7.48,4.56;Ilesa;Abeokuta;Ogbomoso;Osogbo;Ado-Ekiti;Ondo;Iseyin;Saki;Ijebu-Ode;Iwo;Ede;Akure;Owo;Ikole@7.79,5.51
+ao|NG|ben|1840-1869|Benin City;Siluko@6.53,5.16;Uromi;Auchi;Sapele@5.95,5.75;Igbanke@6.35,6.2
+ao|NG|del|1840-1869|Bonny;Calabar;Opobo@4.51,7.54;Brass;Warri;Buguma;Nembe@4.54,6.4;Okrika;Forcados@5.36,5.43;Port Harcourt
+ao|NG|bog|1840-1869|New Bussa@9.88,4.51;Kaiama;Kishi@9.08,3.85;Wawa@9.9,4.42
+ao|GW|po|1840-1869|Bissau;Cacheu;Farim;Buba
+ao|GW|bol|1860-1869|Bolama
+ao|GW|po|1840-1859|Bolama
+ao|GW|kab|1840-1866|Bafatá;Gabú
+ao|GW|po|1867-1869|Bafatá
+ao|GW|x|1867-1869|Gabú
+ao|GW|x|1840-1869|Catió@11.28,-15.25;Madina do Boé@11.75,-14.22;Bissorã
+ac|CM|sok|1840-1869|Ngaoundéré@7.32,13.58;Garoua@9.3,13.4;Maroua@10.59,14.32;Tibati@6.47,12.63;Tignère@7.37,12.65;Banyo@6.75,11.82;Rey Bouba@8.67,14.18;Guider@9.93,13.95
+ac|CM|bor|1840-1869|Kousséri@12.08,15.03;Makary@12.58,14.45
+ac|CM|x|1840-1869|Yaoundé@3.87,11.52;Douala@4.05,9.7;Bertoua@4.58,13.68;Bafoussam@5.48,10.42;Bamenda@5.96,10.15;Kribi@2.94,9.91;Ebolowa@2.9,11.15;Yokadouma@3.51,15.05;Batouri@4.43,14.36;Foumban@5.73,10.9;Yagoua@10.34,15.23;Mokolo@10.74,13.8;Garoua Boulaï@5.88,14.55;Meiganga@6.52,14.3;Mora@11.04,14.14;Kaélé@10.1,14.45
+ac|TD|wad|1840-1869|Abéché@13.83,20.83;Ati@13.21,18.34;Oum Hadjer@13.3,19.69;Biltine@14.53,20.92;Goz Beïda@12.22,21.41;Am Timan@11.03,20.28;Am Dam@12.76,20.47;Guéréda@14.52,22.08;Mongo@12.18,18.69;Arada@15.02,20.67
+ac|TD|bag|1840-1869|Massenya@11.4,16.17;Bousso@10.48,16.72;Bokoro@12.38,17.06;Massaguet@12.48,15.44;Melfi@11.06,17.94;Moïto@12.58,16.56
+ac|TD|bor|1840-1869|N'Djamena@12.11,15.04
+ac|TD|x|1840-1869|Moundou@8.57,16.09;Sarh@9.15,18.39;Doba@8.65,16.85;Koumra@8.91,17.55;Laï@9.4,16.3;Bongor@10.28,15.37;Pala@9.36,14.9;Kélo@9.31,15.81;Kyabé@9.45,18.94;Moïssala@8.34,17.77;Goré@7.92,16.63;Haraze@9.92,20.8;Baibokoum@7.75,15.68
+ac|TD|bor|1840-1845|Mao@14.12,15.31;Moussoro@13.64,16.49;Bol@13.46,14.71;Nokou@14.58,14.78;Rig Rig@14.27,14.35;Salal@14.85,17.22
+ac|TD|kan|1846-1869|Mao@14.12,15.31;Moussoro@13.64,16.49;Bol@13.46,14.71;Nokou@14.58,14.78;Rig Rig@14.27,14.35;Salal@14.85,17.22
+ac|TD|tub|1840-1869|Faya-Largeau@17.93,19.1;Bardaï@21.35,17.0;Fada@17.18,21.58;Aozou@21.82,17.43;Zouar@20.45,16.52;Ounianga Kébir@19.05,20.49;Koro Toro@16.08,18.5;Kouba Olanga@15.78,18.3;Bahaï@15.75,23.0
+ac|CF|x|1840-1869|Bangui@4.37,18.56;Berbérati@4.26,15.79;Bouar@5.93,15.6;Bossangoa@6.49,17.45;Bambari@5.77,20.67;Kaga-Bandoro@6.99,19.19;Bria@6.54,21.99;Mobaye@4.32,21.18;Bozoum@6.32,16.38;Sibut@5.72,19.08;Nola@3.53,16.04;Batangafo@7.3,18.29;Kembé@4.62,21.89;Paoua@7.24,16.44
+ac|CF|zan|1840-1869|Bangassou@4.74,22.82;Rafaï@4.97,23.93;Zémio@5.03,25.14;Obo@5.4,26.49;Bakouma@5.7,22.78;Djéma@6.05,25.32
+ac|CF|dku|1840-1869|Ndélé@8.41,20.65;Birao@10.28,22.79;Ouadda@8.08,22.4;Tiringoulou@9.58,22.15;Chá@9.3,20.9
+ac|CD|zan|1840-1869|Dungu@3.62,28.57;Bondo@3.81,23.68;Ango@4.03,25.87;Doruma@4.72,27.7;Poko@3.15,26.88;Niangara@3.7,27.88
+ac|SS|zan|1840-1869|Yambio@4.57,28.39;Ezo@5.07,27.47;Tambura@5.6,27.46
+ac|SS|x|1840-1869|Maridi@4.91,29.47;Wau@7.7,27.99
+ac|GA|x|1840-1842|Libreville@0.39,9.45
+ac|GA|fr|1843-1869|Libreville@0.39,9.45
+ac|GA|x|1840-1861|Port-Gentil@-0.72,8.78
+ac|GA|fr|1862-1869|Port-Gentil@-0.72,8.78
+ac|GA|x|1840-1869|Lambaréné@-0.7,10.24;Franceville@-1.63,13.58;Lastoursville@-0.82,12.71;Oyem@1.6,11.58;Makokou@0.57,12.86;Mouila@-1.87,11.06;Tchibanga@-2.93,10.98;Bitam@2.08,11.5;Mayumba@-3.43,10.65;Booué@-0.09,11.94
+ac|CG|lgo|1840-1869|Pointe-Noire@-4.78,11.86;Loango@-4.65,11.81;Madingo-Kayes@-4.43,11.69
+ac|CG|tio|1840-1869|Brazzaville@-4.26,15.28;Djambala@-2.54,14.76;Ngabé@-3.21,16.16;Gamboma@-1.87,15.86
+ac|CG|x|1840-1869|Loudima@-4.12,13.08;Ouesso@1.61,16.05;Owando@-0.48,15.9;Impfondo@1.62,18.06;Sibiti@-3.68,13.35;Mossendjo@-2.95,12.73;Makoua@0.0,15.63
+ac|AO|lgo|1840-1869|Cabinda@-5.55,12.2;Lândana@-5.22,12.13
+ac|AO|kgo|1840-1869|Mbanza Congo@-6.27,14.24;Cuimba@-6.12,14.62;Maquela do Zombo@-6.05,15.1;Nóqui@-5.86,13.43;Damba@-6.68,15.13
+ac|AO|po|1840-1869|Luanda@-8.84,13.23;Benguela@-12.58,13.4;Moçâmedes@-15.2,12.15;Dondo@-9.69,14.42;N'dalatando@-9.3,14.91;Lobito@-12.35,13.55;Sumbe@-11.2,13.84;Porto Amboim@-10.73,13.76;Calandula@-9.09,15.95;Caconda@-13.73,15.07;Quilengues@-14.08,14.08;Caxito@-8.58,13.66
+ac|AO|x|1840-1856|Malanje@-9.54,16.34
+ac|AO|po|1857-1869|Malanje@-9.54,16.34
+ac|AO|x|1840-1854|Ambriz@-7.86,13.12
+ac|AO|po|1855-1869|Ambriz@-7.86,13.12
+ac|AO|x|1840-1869|Lubango@-14.92,13.5;Uíge@-7.61,15.06;Menongue@-14.66,17.69;Luena@-11.79,19.91;Cuito Cuanavale@-15.16,19.17;Cangamba@-13.69,19.86;Negage@-7.76,15.27;Cassanje@-9.6,17.8;Mussende@-10.52,16.05;Calulo@-10.0,14.9;Cazombo@-11.89,22.89;Mavinga@-15.79,20.36;Quibala@-10.73,14.98
+ac|AO|ovi|1840-1869|Huambo@-12.78,15.74;Bailundo@-12.2,15.85;Cuíto@-12.38,16.93;Andulo@-11.48,16.7;Chinguar@-12.55,16.33;Camacupa@-12.02,17.48;Galangue@-13.6,16.0
+ac|AO|lun|1840-1869|Saurimo@-9.66,20.39;Lucapa@-8.42,20.74;Muconda@-10.6,21.32
+ac|AO|ova|1840-1869|Ondjiva@-17.07,15.73;Namacunde@-17.3,15.85;Cuvelai@-15.67,15.8;Santa Clara@-17.3,16.2
+ac|CD|lgo|1840-1869|Tshela@-4.98,12.94;Muanda@-5.93,12.35
+ac|CD|x|1840-1869|Boma@-5.85,13.05;Kinshasa@-4.33,15.31;Mbandaka@0.05,18.26;Kisangani@0.52,25.2;Lisala@2.15,21.51;Bandundu@-3.31,17.38;Inongo@-1.95,18.29;Kananga@-5.9,22.42;Tshikapa@-6.42,20.8;Kikwit@-5.04,18.82;Boende@-0.28,20.88;Gemena@3.25,19.77;Buta@2.79,24.73;Isiro@2.77,27.62;Bunia@1.57,30.25;Butembo@0.14,29.29;Goma@-1.68,29.22;Bukavu@-2.5,28.86;Lodja@-3.52,23.6;Kahemba@-7.28,19.0;Gbadolite@4.28,21.02;Mbuji-Mayi@-6.15,23.6;Moanda@-1.2,23.0;Kalemie@-5.95,29.19;Moba@-7.04,29.78;Uvira@-3.4,29.14;Kabinda@-6.13,24.48
+ac|CD|x|1840-1859|Kasongo@-4.43,26.67;Nyangwe@-4.22,26.18
+ac|CD|ara|1860-1869|Kasongo@-4.43,26.67;Nyangwe@-4.22,26.18
+ac|CD|kub|1840-1869|Mweka@-4.85,21.56;Mushenge@-4.45,21.35;Ilebo@-4.33,20.59
+ac|CD|lun|1840-1869|Kapanga@-8.35,22.58;Sandoa@-9.69,22.87;Dilolo@-10.68,22.34;Luiza@-7.2,22.42
+ac|CD|lub|1840-1869|Kamina@-8.74,25.0;Kabongo@-7.32,25.58;Malemba-Nkulu@-8.03,26.8;Kabalo@-6.05,26.91;Kinkondja@-8.18,26.43
+ac|CD|x|1840-1855|Bunkeya@-10.4,26.97;Likasi@-10.98,26.73;Lubumbashi@-11.67,27.47;Kolwezi@-10.71,25.47;Mitwaba@-8.62,27.34
+ac|CD|yek|1856-1869|Bunkeya@-10.4,26.97;Likasi@-10.98,26.73;Lubumbashi@-11.67,27.47;Kolwezi@-10.71,25.47;Mitwaba@-8.62,27.34;Kasenga@-10.37,28.62;Pweto@-8.47,28.9
+ac|CD|kaz|1840-1855|Kasenga@-10.37,28.62;Pweto@-8.47,28.9
+az|ZM|kol|1840-1863|Mongu@-15.25,23.13;Senanga@-16.12,23.27;Kalabo@-14.99,22.68;Sesheke@-17.47,24.3;Lukulu@-14.37,23.24;Kaoma@-14.78,24.8;Livingstone@-17.84,25.85;Shang'ombo@-16.32,22.1;Kazungula@-17.78,25.27;Lealui@-15.23,23.02
+az|ZM|loz|1864-1869|Mongu@-15.25,23.13;Senanga@-16.12,23.27;Kalabo@-14.99,22.68;Sesheke@-17.47,24.3;Lukulu@-14.37,23.24;Kaoma@-14.78,24.8;Livingstone@-17.84,25.85;Zambezi@-13.54,23.12;Shang'ombo@-16.32,22.1;Kazungula@-17.78,25.27;Lealui@-15.23,23.02
+az|ZM|x|1840-1863|Zambezi@-13.54,23.12
+az|ZM|bem|1840-1869|Kasama@-10.21,31.18;Chinsali@-10.55,32.07;Mporokoso@-9.37,30.12;Mungwi@-10.17,31.37;Luwingu@-10.26,29.93
+az|ZM|kaz|1840-1869|Mwansabombwe@-9.73,28.76;Kawambwa@-9.79,29.08;Nchelenge@-9.35,28.73;Mansa@-11.2,28.89
+az|ZM|x|1840-1855|Chililabombwe@-12.36,27.83
+az|ZM|yek|1856-1869|Chililabombwe@-12.36,27.83
+az|ZM|x|1840-1864|Chipata@-13.63,32.65;Chadiza@-14.07,32.44
+az|ZM|ngo|1865-1869|Chipata@-13.63,32.65;Chadiza@-14.07,32.44
+az|ZM|x|1840-1869|Lusaka@-15.41,28.28;Kabwe@-14.45,28.45;Ndola@-12.96,28.64;Mumbwa@-14.98,27.06;Mkushi@-13.62,29.39;Mpika@-11.83,31.45;Petauke@-14.24,31.32;Choma@-16.81,26.95;Solwezi@-12.18,26.4;Mwinilunga@-11.74,24.43;Kasempa@-13.46,25.83;Mbala@-8.84,31.37;Isoka@-10.13,32.63;Luangwa@-15.62,30.41;Kabompo@-13.59,24.2;Lundazi@-12.29,33.18
+az|MW|x|1840-1854|Mzimba@-11.9,33.6
+az|MW|ngo|1855-1869|Mzimba@-11.9,33.6
+az|MW|x|1840-1864|Ntcheu@-14.82,34.64
+az|MW|ngo|1865-1869|Ntcheu@-14.82,34.64
+az|MW|x|1840-1869|Lilongwe@-13.97,33.79;Blantyre@-15.79,35.0;Karonga@-9.93,33.93;Mzuzu@-11.47,34.02;Nkhotakota@-12.93,34.3;Mangochi@-14.48,35.26;Zomba@-15.39,35.32;Kasungu@-13.03,33.48;Salima@-13.78,34.46
+az|MZ|po|1840-1869|Ilha de Moçambique@-15.03,40.73;Quelimane@-17.88,36.89;Beira@-19.84,34.84;Sofala@-20.16,34.72;Inhambane@-23.86,35.38;Maputo@-25.97,32.58;Tete@-16.16,33.59;Vila de Sena@-17.44,35.03;Ibo@-12.34,40.58;Pebane@-17.27,38.15;Moma@-16.76,39.22;Pemba@-12.97,40.52;Marracuene@-25.74,32.67;Caia@-17.83,35.34;Mocímboa da Praia@-11.35,40.35
+az|MZ|x|1840-1861|Zumbo@-15.62,30.45
+az|MZ|po|1862-1869|Zumbo@-15.62,30.45
+az|MZ|gaz|1840-1869|Xai-Xai@-25.05,33.64;Chibuto@-24.69,33.53;Manjacaze@-24.71,33.88;Chaimite@-24.4,33.3;Massangena@-21.54,32.95;Espungabera@-20.45,32.77;Chicualacuala@-22.08,31.68;Mabalane@-23.84,32.6;Massinga@-23.33,35.38;Funhalouro@-23.08,34.39;Vilankulo@-22.0,35.32;Machaze@-20.85,33.37;Chimoio@-19.12,33.48;Manica@-18.94,32.88;Dombe@-19.97,33.4;Chókwè@-24.53,32.98;Nova Mambone@-20.98,35.02;Chigubo@-22.83,33.52
+az|MZ|x|1840-1869|Nampula@-15.12,39.27;Cuamba@-14.8,36.54;Lichinga@-13.31,35.24;Montepuez@-13.13,39.0;Mueda@-11.67,39.55;Gurúè@-15.47,36.98;Mocuba@-16.84,36.99;Fíngoè@-15.17,31.88;Marrupa@-13.2,37.5;Milange@-16.1,35.77;Catandica@-18.07,33.17;Gorongosa@-18.68,34.07;Inhaminga@-18.41,35.02;Angoche@-16.23,39.91;Nipepe@-14.02,37.99;Ulongué@-14.72,34.36;Mecula@-12.06,37.67;Magude@-25.02,32.65
+az|ZW|ndb|1840-1869|Bulawayo@-20.15,28.58;Gwanda@-20.93,29.0;Plumtree@-20.48,27.82;Lupane@-18.93,27.81;Gweru@-19.45,29.82;Shangani@-19.78,29.37;Nkayi@-19.0,28.9;Tsholotsho@-19.77,27.75;Filabusi@-20.53,29.28;Hwange@-18.36,26.5;Matobo@-20.6,28.45
+az|ZW|x|1840-1869|Harare@-17.83,31.05;Mutare@-18.97,32.67;Masvingo@-20.07,30.83;Chinhoyi@-17.37,30.2;Bindura@-17.3,31.33;Kariba@-16.52,28.8;Chipinge@-20.19,32.62;Beitbridge@-22.22,30.0;Zvishavane@-20.33,30.04;Chivhu@-19.02,30.89;Gokwe@-18.2,28.93;Kadoma@-18.33,29.92;Rusape@-18.53,32.13;Mount Darwin@-16.77,31.58;Triangle@-21.03,31.45
+ae|TZ|zan|1840-1869|Dar es Salaam@-6.8,39.28;Tanga@-5.07,39.1;Bagamoyo@-6.44,38.9;Pangani@-5.43,38.98;Kilwa Kivinje@-8.75,39.41;Lindi@-10.0,39.71;Mikindani@-10.28,40.11;Sadani@-6.05,38.78;Kisiju@-7.4,39.33;Mohoro@-8.13,39.17
+ae|KE|zan|1840-1869|Mombasa@-4.05,39.67;Malindi@-3.22,40.12;Lamu@-2.27,40.9;Vanga@-4.66,39.22;Takaungu@-3.68,39.85;Pate@-2.1,41.05;Faza@-2.05,41.11
+ae|KE|x|1840-1869|Voi@-3.4,38.57;Garissa@-0.45,39.65;Hola@-1.5,40.03;Mariakani@-3.86,39.47;Kitui@-1.37,38.01;Bura@-1.1,39.95;Ijara@-1.6,40.51;Nairobi@-1.29,36.82
+ae|TZ|x|1840-1869|Tabora@-5.02,32.8;Ujiji@-4.91,29.68;Dodoma@-6.17,35.74;Morogoro@-6.82,37.66;Mbeya@-8.9,33.45;Songea@-10.68,35.65;Arusha@-3.37,36.68;Moshi@-3.35,37.34;Mwanza@-2.52,32.9;Bukoba@-1.33,31.81;Singida@-4.82,34.74;Sumbawanga@-7.97,31.62;Mpanda@-6.35,31.07;Njombe@-9.33,34.77;Tunduru@-11.1,37.35;Masasi@-10.72,38.8;Liwale@-9.77,37.93;Korogwe@-5.16,38.47;Kilosa@-6.83,36.99;Mpwapwa@-6.35,36.49;Mahenge@-8.68,36.72;Kondoa@-4.9,35.78;Musoma@-1.5,33.8;Chunya@-8.53,33.42;Rungwa@-6.95,33.53;Shinyanga@-3.66,33.42;Nzega@-4.21,33.18;Handeni@-5.43,38.02;Kisarawe@-6.9,39.07;Nachingwea@-10.38,38.77;Kibaha@-6.77,38.92;Ngerengere@-6.75,38.12;Utete@-8.0,38.76
+ae|TZ|x|1840-1859|Iringa@-7.77,35.69;Mafinga@-8.42,35.29;Kilolo@-8.0,35.85;Pawaga@-7.4,35.4
+ae|TZ|heh|1860-1869|Iringa@-7.77,35.69;Mafinga@-8.42,35.29;Kilolo@-8.0,35.85;Pawaga@-7.4,35.4
+ae|UG|bug|1840-1869|Kampala@0.32,32.58;Entebbe@0.05,32.46;Masaka@-0.34,31.74;Mukono@0.35,32.76;Mityana@0.4,32.04;Mpigi@0.23,32.33;Kalangala@-0.31,32.23;Kayunga@0.7,32.89;Luwero@0.85,32.47;Kyotera@-0.62,31.52
+ae|UG|bun|1840-1869|Hoima@1.44,31.35;Masindi@1.68,31.72;Kibaale@0.78,31.07;Kiboga@0.92,31.77;Kiryandongo@1.88,32.06;Mubende@0.56,31.39;Buliisa@2.12,31.41
+ae|UG|tor|1840-1869|Fort Portal@0.67,30.27;Kyenjojo@0.61,30.64
+ae|UG|ank|1840-1869|Mbarara@-0.61,30.66;Bushenyi@-0.59,30.21;Ntungamo@-0.88,30.26;Ibanda@-0.13,30.5
+ae|UG|x|1840-1869|Lira@2.25,32.9;Soroti@1.71,33.61;Moroto@2.53,34.66;Mbale@1.08,34.18;Arua@3.02,30.91;Kabale@-1.25,29.99;Kasese@0.18,30.08;Kotido@2.98,34.13;Kitgum@3.28,32.88;Tororo@0.69,34.18;Pallisa@1.15,33.71;Nakasongola@1.32,32.46;Kapchorwa@1.4,34.45;Kaabong@3.48,34.15;Jinja@0.43,33.2;Iganga@0.61,33.47
+sul|NA|nam|1840-1863|Okahandja@-21.98,16.92;Otjimbingwe@-22.35,16.13;Karibib@-21.94,15.83
+sul|NA|her|1864-1869|Okahandja@-21.98,16.92;Otjimbingwe@-22.35,16.13;Karibib@-21.94,15.83
+sul|NA|her|1840-1869|Omaruru@-21.42,15.95;Okakarara@-20.58,17.43;Gobabis@-22.45,18.97;Otjiwarongo@-20.46,16.65;Outjo@-20.11,16.15;Waterberg@-20.5,17.25
+sul|NA|nam|1840-1869|Windhoek@-22.56,17.08;Rehoboth@-23.32,17.08;Gibeon@-25.12,17.75;Keetmanshoop@-26.58,18.13;Bethanie@-26.5,17.16;Maltahöhe@-24.84,16.98;Warmbad@-28.45,18.73;Mariental@-24.63,17.97;Lüderitz@-26.65,15.16;Aranos@-24.13,19.1;Karasburg@-28.02,18.75;Berseba@-26.0,17.77;Sossusvlei@-24.7,15.3
+sul|NA|ova|1840-1869|Oshakati@-17.79,15.69;Ondangwa@-17.91,15.95;Eenhana@-17.47,16.33;Outapi@-17.5,14.98;Oshikango@-17.4,15.9
+sul|NA|x|1840-1869|Opuwo@-18.06,13.84;Tsumeb@-19.25,17.71;Rundu@-17.93,19.77;Katima Mulilo@-17.5,24.27;Tsumkwe@-19.59,20.5;Grootfontein@-19.57,18.12;Khorixas@-20.37,14.96;Sesfontein@-19.12,13.62;Divundu@-18.1,21.55;Mpungu@-17.67,18.23;Okaukuejo@-19.18,15.92
+sul|BW|tsw|1840-1869|Serowe@-22.39,26.71;Shoshong@-23.03,26.52;Molepolole@-24.41,25.5;Kanye@-24.98,25.35;Mochudi@-24.4,26.15;Toteng@-20.36,22.95;Maun@-19.99,23.42;Gaborone@-24.65,25.91;Palapye@-22.55,27.13;Letlhakane@-21.42,25.59;Francistown@-21.17,27.51;Lobatse@-25.22,25.68;Ramotswa@-24.87,25.87;Selebi-Phikwe@-21.98,27.84;Letlhakeng@-24.09,25.03
+sul|BW|x|1840-1869|Ghanzi@-21.7,21.65;Tshane@-24.02,21.9;Tsabong@-26.02,22.4;Gumare@-19.37,22.15;Kasane@-17.82,25.15;Nata@-20.21,26.18;Xade@-22.35,23.0;Hukuntsi@-24.0,21.78;Tsau@-20.17,22.45;Shakawe@-18.36,21.84;Bokspits@-26.9,20.7;Ncojane@-23.15,20.27;Orapa@-21.31,25.38
+sul|ZA|tsw|1840-1869|Kuruman@-27.46,23.43;Taung@-27.53,24.78;Ganyesa@-26.6,24.17;Morokweng@-26.12,23.77;Mahikeng@-25.85,25.64;Vryburg@-26.96,24.73;Setlagole@-26.29,25.12;Dithakong@-27.07,23.92
+sul|ZA|x|1840-1869|Van Zylsrus@-26.88,22.05;Askham@-26.98,20.78;Hotazel@-27.2,22.96
+ch|ET|eth|1840-1869|Adigrat@14.28,39.46;Gondar@12.6,37.46;Adwa@14.16,38.89;Mekele@13.5,39.48;Aksum@14.12,38.72;Debre Tabor@11.85,38.01;Bahir Dar@11.6,37.39;Debre Markos@10.35,37.73;Dessie@11.13,39.64;Lalibela@12.03,39.04;Weldiya@11.83,39.6;Sokota@12.63,39.03;Finote Selam@10.7,37.27;Debark@13.16,37.9;Metemma@12.96,36.2;Shire@14.1,38.28;Chagni@10.95,36.5
+ch|ET|xoa|1840-1854|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+ch|ET|xoa|1865-1869|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+ch|ET|eth|1855-1864|Ankober@9.59,39.73;Debre Berhan@9.68,39.53;Fiche@9.8,38.73
+ch|ET|oro|1840-1869|Adis Abeba@9.03,38.75;Bishoftu@8.75,38.98;Ambo@8.98,37.86;Butajira@8.12,38.37;Welkite@8.28,37.78;Nekemte@9.09,36.55;Jimma@7.67,36.83;Shambu@9.57,37.1;Bedele@8.45,36.35;Hosaena@7.55,37.85;Asella@7.95,39.13;Asasa@7.1,39.2;Adama@8.54,39.27;Chiro@9.08,40.87;Gore@8.15,35.53;Dembidolo@8.53,34.8;Gimbi@9.17,35.83;Goba@7.01,39.98;Ginir@7.14,40.71;Dodola@6.98,39.18;Negele@5.33,39.58;Moyale@3.53,39.05;Yabelo@4.88,38.09;Mega@4.05,38.3;Filtu@5.12,40.65;Kibre Mengist@5.88,38.98
+ch|ET|har|1840-1869|Harar@9.31,42.12;Dire Dawa@9.6,41.86
+ch|ET|cla|1840-1869|Jijiga@9.35,42.8;Kebri Dehar@6.74,44.28;Gode@5.95,43.55;Degehabur@8.22,43.56;Werder@6.97,45.34;Dolo@4.17,42.06;Imi@6.46,42.14;Fik@8.13,42.3;Geladi@6.97,46.42
+ch|ET|sid|1840-1869|Awasa@7.06,38.48;Yirgalem@6.75,38.41;Dilla@6.41,38.31;Sodo@6.86,37.76;Arba Minch@6.04,37.55;Jinka@5.78,36.57;Maji@6.2,35.58;Konso@5.34,37.44;Sawla@6.3,36.88;Omorate@4.8,36.05
+ch|ET|kaf|1840-1869|Bonga@7.27,36.23;Chena@7.1,35.8;Tepi@7.2,35.42
+ch|ET|x|1840-1869|Gambela@8.25,34.59;Itang@8.2,34.27;Asosa@10.07,34.53;Mandura@10.95,36.0;Kurmuk@10.55,34.28
+ch|ET|afa|1840-1869|Asaita@11.57,41.44;Mille@11.42,40.77;Serdo@11.96,41.31;Dallol@14.24,40.3;Afdera@13.2,40.85;Gewane@10.17,40.65;Eli Daar@12.07,41.88;Bure@12.6,42.2
+ch|ER|ot|1840-1864|Massawa@15.61,39.45;Arkiko@15.54,39.45
+ch|ER|egi|1865-1869|Massawa@15.61,39.45;Arkiko@15.54,39.45
+ch|ER|eth|1840-1869|Keren@15.78,38.45;Asmara@15.33,38.93;Mendefera@14.89,38.82;Adi Keyh@14.84,39.38;Barentu@15.11,37.59
+ch|ER|sud|1840-1869|Agordat@15.55,37.88;Teseney@15.11,36.66;Karora@17.7,38.36
+ch|ER|afa|1840-1869|Tio@14.68,40.86;Edd@13.93,41.69;Beylul@13.27,42.34;Assab@13.01,42.74
+ch|DJ|afa|1840-1869|Obock@11.96,43.29;Tadjoura@11.79,42.88;Dikhil@11.1,42.37;Yoboki@11.5,42.1
+ch|DJ|cla|1840-1869|Ali Sabieh@11.16,42.71;Djibouti@11.59,43.15
+ch|SO|cla|1840-1869|Hargeisa@9.56,44.06;Burao@9.52,45.53;Erigavo@10.62,47.37;Las Anod@8.48,47.36;Beledweyne@4.74,45.2;Baidoa@3.11,43.65;Luuq@3.8,42.55;Bardera@2.34,42.28;Galkayo@6.77,47.43;Afgooye@2.14,45.12;Jowhar@2.78,45.5;Dinsoor@2.41,42.98;Borama@9.94,43.18;Afmadow@0.51,42.07;Jilib@0.49,42.77;Mareeg@3.75,47.3;Hudur@4.12,43.89;Garbaharey@3.33,42.22;Dhusamareb@5.54,46.39;Badhan@10.71,48.33;Sheikh@9.93,45.2;Buulobarde@3.85,45.57;Hobyo@5.35,48.53;Harardhere@4.65,47.86;Berbera@10.44,45.02;Bulhar@10.39,44.43
+ch|SO|maj|1840-1869|Bosaso@11.28,49.18;Alula@11.97,50.75;Qardho@9.5,49.09;Garowe@8.41,48.48;Eyl@7.98,49.85;Bender Beyla@9.5,50.81;Hafun@10.42,51.27;Iskushuban@10.28,50.23;Jariban@7.2,49.0
+ch|SO|cla|1840-1842|Mogadíscio@2.04,45.34;Merca@1.72,44.77;Brava@1.11,44.03;Warsheikh@2.3,45.8
+ch|SO|zan|1843-1869|Mogadíscio@2.04,45.34;Merca@1.72,44.77;Brava@1.11,44.03;Warsheikh@2.3,45.8
+ch|SO|cla|1840-1868|Kismayo@-0.36,42.55
+ch|SO|zan|1869-1869|Kismayo@-0.36,42.55
+ch|SO|cla|1840-1848|Zeila@11.35,43.47
+ch|SO|zei|1849-1869|Zeila@11.35,43.47
+sud|SD|eg|1840-1869|Berber@18.03,33.98;Atbara@17.7,33.98;Tokar@18.43,37.73;Khartoum@15.55,32.53;Sennar@13.55,33.62;Kassala@15.45,36.4;Wadi Halfa@21.8,31.35;Shendi@16.69,33.43;Gedaref@14.04,35.38;Wad Madani@14.4,33.52;Dongola@19.17,30.48;Abu Hamed@19.54,33.32;Merowe@18.48,31.82;Ed Damazin@11.79,34.36;Kosti@13.17,32.66;Singa@13.15,33.93;Ed Dueim@14.0,32.31;El Obeid@13.18,30.22;Bara@13.7,30.37;En Nahud@12.7,28.43;Talodi@10.64,30.38;Kadugli@11.01,29.72;Jebel Gedir@10.85,31.1;Abu Zabad@12.35,29.25
+sud|SD|ot|1840-1864|Suakin@19.1,37.33;Port Sudan@19.62,37.22
+sud|SD|eg|1865-1869|Suakin@19.1,37.33;Port Sudan@19.62,37.22
+sud|SD|dar|1840-1869|El Fasher@13.63,25.35;Nyala@12.05,24.88;Geneina@13.45,22.45;Kutum@14.2,24.67;Zalingei@12.91,23.48;Ed Daein@11.46,26.13;Umm Keddada@13.6,26.69;Mellit@14.13,25.55;Buram@10.82,25.17
+sud|SS|nil|1840-1862|Kodok@9.89,32.11;Malakal@9.53,31.66;Renk@11.75,32.8
+sud|SS|eg|1863-1869|Kodok@9.89,32.11;Malakal@9.53,31.66;Renk@11.75,32.8
+sud|SS|nil|1840-1869|Wau@7.7,27.99;Rumbek@6.8,29.68;Raga@8.46,25.68;Aweil@8.77,27.4;Kuajok@8.31,27.99;Bentiu@9.23,29.8;Pibor@6.8,33.13;Akobo@7.78,33.0;Torit@4.41,32.57;Kapoeta@4.77,33.59;Nasir@8.6,33.06;Yirol@6.56,30.52;Tonj@7.27,28.68;Mvolo@6.05,29.95;Abyei@9.59,28.44;Waat@8.2,32.0;Boma@6.18,34.4
+wall|CL|w|1840-1861|Angol@-37.8,-72.71;Lebu@-37.61,-73.65
+wall|CL|cl|1862-1869|Angol@-37.8,-72.71;Lebu@-37.61,-73.65
+wall|CL|w|1840-1867|Cañete@-37.8,-73.4
+wall|CL|cl|1868-1869|Cañete@-37.8,-73.4
+wall|CL|w|1840-1860|Mulchén@-37.72,-72.24
+wall|CL|cl|1861-1869|Mulchén@-37.72,-72.24
+wall|CL|w|1840-1866|Collipulli@-37.95,-72.43
+wall|CL|cl|1867-1869|Collipulli@-37.95,-72.43
+wall|CL|cl|1840-1869|Valdivia@-39.81,-73.24;Concepción@-36.82,-73.05;Los Ángeles@-37.47,-72.35;San José de la Mariquina@-39.54,-72.96;Osorno@-40.57,-73.14;Los Lagos@-39.86,-72.81
+wall|CL|w|1840-1865|Toltén@-39.2,-73.2
+wall|CL|cl|1866-1869|Toltén@-39.2,-73.2
+wall|CL|w|1840-1868|Lumaco@-38.16,-72.9
+wall|CL|cl|1869-1869|Lumaco@-38.16,-72.9
+wall|CL|w|1840-1869|Traiguén@-38.25,-72.67;Temuco@-38.74,-72.6;Victoria@-38.23,-72.33;Lautaro@-38.53,-72.44;Carahue@-38.71,-73.16;Nueva Imperial@-38.74,-72.95;Curacautín@-38.44,-71.89;Villarrica@-39.28,-72.23;Pucón@-39.28,-71.95;Lonquimay@-38.45,-71.37;Loncoche@-39.37,-72.63;Pitrufquén@-38.99,-72.65;Cunco@-38.93,-72.03;Coñaripe@-39.56,-72.01;Panguipulli@-39.64,-72.33;Liucura@-38.65,-71.09
+puel|AR|ar|1840-1869|Buenos Aires@-34.6,-58.38;Tandil@-37.32,-59.13;Azul@-36.78,-59.86;Bahía Blanca@-38.72,-62.27;Junín@-34.59,-60.95;Rojas@-34.2,-60.73;Río Cuarto@-33.12,-64.35;San Luis@-33.3,-66.34;San Rafael@-34.62,-68.33;Mendoza@-32.89,-68.84;Malargüe Norte@-34.9,-69.2;Carmen de Patagones@-40.8,-62.98;Tapalqué@-36.35,-60.02;Dolores@-36.31,-57.68;La Carlota@-33.42,-63.3
+puel|AR|p|1840-1866|Olavarría@-36.89,-60.32
+puel|AR|ar|1867-1869|Olavarría@-36.89,-60.32
+puel|AR|p|1840-1862|Nueve de Julio@-35.44,-60.89;Lincoln@-34.87,-61.53
+puel|AR|ar|1863-1869|Nueve de Julio@-35.44,-60.89;Lincoln@-34.87,-61.53
+puel|AR|p|1840-1868|Venado Tuerto@-33.75,-61.97
+puel|AR|ar|1869-1869|Venado Tuerto@-33.75,-61.97
+puel|AR|p|1840-1855|Villa Mercedes@-33.68,-65.46
+puel|AR|ar|1856-1869|Villa Mercedes@-33.68,-65.46
+puel|AR|p|1840-1864|Tres Arroyos@-38.38,-60.28;Rawson@-43.3,-65.1;Trelew@-43.25,-65.31
+puel|AR|ar|1865-1869|Tres Arroyos@-38.38,-60.28;Rawson@-43.3,-65.1;Trelew@-43.25,-65.31
+puel|AR|p|1840-1853|Mar del Plata@-38.0,-57.55
+puel|AR|ar|1854-1869|Mar del Plata@-38.0,-57.55
+puel|AR|p|1840-1869|Puerto Santa Cruz@-50.02,-68.52;Trenque Lauquen@-35.97,-62.73;Guaminí@-37.01,-62.42;Carhué@-37.18,-62.76;Puan@-37.54,-62.77;Italó@-34.79,-63.78;Santa Rosa@-36.62,-64.29;General Acha@-37.38,-64.6;Victorica@-36.22,-65.44;Choele Choel@-39.29,-65.66;General Roca@-39.03,-67.58;Neuquén@-38.95,-68.06;General Conesa@-40.1,-64.45;Malargüe@-35.47,-69.58;Chos Malal@-37.38,-70.27;Río Colorado@-38.99,-64.1;Santa Isabel@-36.23,-66.94;Puelén@-37.34,-67.62;Realicó@-35.04,-64.24;Quemú Quemú@-36.05,-63.56;Junín de los Andes@-39.95,-71.07;Zapala@-38.9,-70.07;Aluminé@-39.24,-70.92;San Martín de los Andes@-40.16,-71.35;Las Lajas@-38.53,-70.37;Bariloche@-41.13,-71.31;Loncopué@-38.07,-70.61;Piedra del Águila@-40.05,-70.07;Valcheta@-40.68,-66.15;Maquinchao@-41.25,-68.7;Ingeniero Jacobacci@-41.33,-69.55;Gastre@-42.27,-69.22;Paso de Indios@-43.86,-69.05;Esquel@-42.91,-71.32;Tecka@-43.49,-70.81;Gobernador Costa@-44.05,-70.6;Sarmiento@-45.59,-69.07;Comodoro Rivadavia@-45.87,-67.48;Perito Moreno@-46.59,-70.93;Gobernador Gregores@-48.75,-70.25;El Calafate@-50.34,-72.27;Las Heras@-46.54,-68.93;Puerto Deseado@-47.75,-65.9;San Julián@-49.31,-67.73;Río Gallegos@-51.62,-69.22;Telsen@-42.39,-66.94;El Cuy@-39.92,-68.34;Los Menucos@-40.84,-68.09;Las Plumas@-43.72,-67.28
+az|AO|kol|1840-1863|Rivungo@-16.24,22.02;Kalabo Oeste@-14.6,21.95
+az|AO|loz|1864-1869|Rivungo@-16.24,22.02;Lumbala N'guimbo@-14.1,21.43;Ninda@-14.9,21.4;Kalabo Oeste@-14.6,21.95
+az|AO|x|1840-1863|Lumbala N'guimbo@-14.1,21.43;Ninda@-14.9,21.4
+az|AO|x|1840-1869|Mavinga@-15.79,20.36;Cangamba@-13.69,19.86;Cazombo@-11.89,22.89;Luena@-11.79,19.91;Dirico@-17.97,20.77;Lóvua@-11.6,23.5;Cuito Cuanavale@-15.16,19.17;Lucusse@-12.53,20.81
+ao|SN|wal|1840-1854|Richard Toll@16.46,-15.70;Nder@16.27,-15.88;Rosso Sénégal@16.49,-15.80
+ao|GM|kab|1840-1866|Basse Santa Su@13.31,-14.22
+ao|ML|kaa|1840-1854|Diéma@14.55,-9.19;Troungoumbé@14.9,-8.9
+ao|ML|seg|1840-1860|Markala@13.70,-6.08;Barouéli@13.08,-6.57;Niono@14.25,-5.99;Bla@12.95,-5.77
+ao|ML|tuk|1861-1869|Markala@13.70,-6.08;Barouéli@13.08,-6.57;Niono@14.25,-5.99
+saara|DZ|fr|1840-1869|Mostaganem@35.93,0.09;Annaba@36.9,7.77;Skikda@36.88,6.91;Béjaïa@36.75,5.08;Médéa@36.26,2.75;Miliana@36.3,2.23;Cherchell@36.61,2.19;Blida@36.47,2.83;Guelma@36.46,7.43;Sétif@36.19,5.41;Jijel@36.82,5.77;El Kala@36.9,8.44;Mila@36.45,6.26;Arzew@35.85,-0.32;Boufarik@36.57,2.91
+saara|DZ|abk|1840-1840|Mascara@35.4,0.14;Tiaret@35.37,1.32;Saïda@34.83,0.15;Boghar@35.91,2.72;Theniet El Had@35.87,2.03;Relizane@35.74,0.56
+saara|DZ|abk|1841-1841|Theniet El Had@35.87,2.03;Tiaret@35.37,1.32;Saïda@34.83,0.15;Relizane@35.74,0.56
+saara|DZ|fr|1841-1869|Mascara@35.4,0.14;Boghar@35.91,2.72
+saara|DZ|abk|1842-1842|Theniet El Had@35.87,2.03;Tiaret@35.37,1.32;Saïda@34.83,0.15
+saara|DZ|fr|1842-1869|Relizane@35.74,0.56
+saara|DZ|fr|1843-1869|Theniet El Had@35.87,2.03;Tiaret@35.37,1.32;Saïda@34.83,0.15;Chlef@36.17,1.33;Sebdou@34.64,-1.33;Ténès@36.51,1.3;Tissemsilt@35.61,1.81;Frenda@35.07,1.04;Ksar Chellala@35.21,2.32;Ksar El Boukhari@35.89,2.75;Sour El Ghozlane@36.15,3.69
+saara|DZ|abk|1840-1842|Chlef@36.17,1.33;Sebdou@34.64,-1.33;Ténès@36.51,1.3;Tissemsilt@35.61,1.81;Frenda@35.07,1.04;Ksar Chellala@35.21,2.32;Ksar El Boukhari@35.89,2.75;Sour El Ghozlane@36.15,3.69
+saara|DZ|kab|1840-1856|Tizi Ouzou@36.71,4.05;Azazga@36.74,4.37;Larbaâ Nath Irathen@36.63,4.21;Aïn El Hammam@36.57,4.31;Azeffoun@36.89,4.42;Akbou@36.46,4.53;Bouira@36.38,3.9
+saara|DZ|kab|1840-1852|Collo@37.0,6.56;El Milia@36.75,6.27;Kherrata@36.49,5.28
+saara|DZ|fr|1853-1869|Collo@37.0,6.56;El Milia@36.75,6.27;Kherrata@36.49,5.28
+saara|DZ|fr|1857-1869|Tizi Ouzou@36.71,4.05;Azazga@36.74,4.37;Larbaâ Nath Irathen@36.63,4.21;Aïn El Hammam@36.57,4.31;Azeffoun@36.89,4.42;Akbou@36.46,4.53;Bouira@36.38,3.9
+saara|DZ|tri|1840-1843|Batna@35.56,6.17;Khenchela@35.43,7.14;Arris@35.26,6.35;M'Sila@35.7,4.54;Barika@35.39,5.37;Aïn Beïda@35.8,7.39;Aflou@34.11,2.1;Ouled Djellal@34.43,5.07
+saara|DZ|fr|1844-1869|Batna@35.56,6.17;Khenchela@35.43,7.14;Arris@35.26,6.35;M'Sila@35.7,4.54;Barika@35.39,5.37;Aïn Beïda@35.8,7.39
+saara|DZ|tri|1844-1851|Aflou@34.11,2.1;Aïn Oussera@35.45,2.9
+xinjiang|CN|q|1840-1869|Bole@44.9,82.07;Jinghe@44.6,82.9
+xinjiang|CN|q|1840-1863|Yengisar@38.93,76.17;Baicheng@41.8,81.87;Yutian@36.86,81.67
+xinjiang|CN|q|1864-1864|Yengisar@38.93,76.17
+xinjiang|CN|y|1865-1869|Yengisar@38.93,76.17
+xinjiang|CN|kuc|1864-1866|Baicheng@41.8,81.87
+xinjiang|CN|y|1867-1869|Baicheng@41.8,81.87;Yutian@36.86,81.67
+xinjiang|CN|kho|1864-1866|Yutian@36.86,81.67
+xinjiang|CN|dun|1864-1869|Fukang@44.15,87.98;Shihezi@44.3,86.03
+gansu|CN|d|1862-1862|Dali Shaanxi@34.8,109.94;Weinan@34.5,109.47;Lintong@34.37,109.21
+gansu|CN|q|1840-1861|Dali Shaanxi@34.8,109.94;Weinan@34.5,109.47;Lintong@34.37,109.21
+gansu|CN|q|1863-1869|Dali Shaanxi@34.8,109.94;Weinan@34.5,109.47;Lintong@34.37,109.21
+gansu|CN|q|1840-1869|Yan'an@36.6,109.49;Baoji@34.36,107.24;Hanzhong@33.07,107.02;Yulin@38.28,109.73;Shangluo@33.87,109.93;Tongchuan@34.9,108.95;Ankang@32.68,109.02
+yunnan|CN|p|1867-1868|Lufeng@25.15,102.08;Yao'an@25.5,101.24
+yunnan|CN|q|1840-1866|Lufeng@25.15,102.08;Yao'an@25.5,101.24
+yunnan|CN|q|1869-1869|Lufeng@25.15,102.08;Yao'an@25.5,101.24
+yunnan|CN|q|1840-1869|Yongsheng@26.68,100.75;Yuanmou@25.7,101.87
+taiping|CN|t|1851-1851|Mengshan@24.2,110.52
+taiping|CN|q|1852-1865|Mengshan@24.2,110.52
+taiping|CN|t|1855-1855|Wuchang@30.55,114.3;Hanyang@30.55,114.22;Huanggang@30.45,114.87;Daye@30.1,114.97;Yichun@27.8,114.4
+taiping|CN|q|1851-1854|Wuchang@30.55,114.3;Daye@30.1,114.97;Gaoan@28.42,115.37;Zhangshu@28.06,115.54;Yichun@27.8,114.4
+taiping|CN|q|1856-1865|Wuchang@30.55,114.3;Hanyang@30.55,114.22;Huanggang@30.45,114.87;Daye@30.1,114.97;Yichun@27.8,114.4
+taiping|CN|t|1852-1852|Hanyang@30.55,114.22
+taiping|CN|q|1851-1851|Hanyang@30.55,114.22
+taiping|CN|q|1853-1854|Hanyang@30.55,114.22
+taiping|CN|t|1853-1863|Nanjing@32.05,118.78
+taiping|CN|q|1851-1852|Nanjing@32.05,118.78;Zhenjiang@32.2,119.45;Guazhou@32.25,119.38;Anqing@30.51,117.05;Jiujiang@29.71,115.99;Wuhu@31.33,118.38;Dangtu@31.56,118.49;Chizhou@30.66,117.48;Tongcheng@31.05,116.96;Shucheng@31.46,116.94;Lujiang@31.25,117.29;Wuwei@31.3,117.91;Huanggang@30.45,114.87
+taiping|CN|q|1864-1865|Nanjing@32.05,118.78;Danyang@32.0,119.57;Changzhou@31.78,119.97;Jiaxing@30.75,120.75;Yixing@31.36,119.82;Liyang@31.42,119.48;Jurong@31.95,119.16;Lishui JS@31.65,119.03;Gaochun@31.33,118.88;Guangde@30.89,119.42;Hangzhou@30.27,120.16;Yuhang@30.27,119.94;Huzhou@30.87,120.09;Haining@30.51,120.68
+taiping|CN|t|1853-1856|Zhenjiang@32.2,119.45;Guazhou@32.25,119.38;Shucheng@31.46,116.94
+taiping|CN|q|1857-1865|Zhenjiang@32.2,119.45;Guazhou@32.25,119.38;Shucheng@31.46,116.94;Huangmei@30.07,115.94;Gaoan@28.42,115.37
+taiping|CN|t|1853-1860|Anqing@30.51,117.05;Tongcheng@31.05,116.96
+taiping|CN|q|1861-1865|Anqing@30.51,117.05;Tongcheng@31.05,116.96
+taiping|CN|t|1853-1857|Jiujiang@29.71,115.99
+taiping|CN|q|1858-1865|Jiujiang@29.71,115.99;Hukou@29.74,116.22;Zhangshu@28.06,115.54;Jian JX@27.11,114.98;Fuzhou JX@27.95,116.36;Nancheng JX@27.55,116.64;Luan@31.75,116.5
+taiping|CN|t|1854-1857|Hukou@29.74,116.22
+taiping|CN|q|1851-1853|Hukou@29.74,116.22;Hefei@31.86,117.28;Chaohu@31.6,117.87;Huangmei@30.07,115.94;Taihu@30.45,116.3;Qianshan@30.63,116.57
+taiping|CN|t|1853-1861|Wuhu@31.33,118.38;Dangtu@31.56,118.49;Chizhou@30.66,117.48;Lujiang@31.25,117.29;Wuwei@31.3,117.91
+taiping|CN|q|1862-1865|Wuhu@31.33,118.38;Dangtu@31.56,118.49;Chizhou@30.66,117.48;Hefei@31.86,117.28;Chaohu@31.6,117.87;Lujiang@31.25,117.29;Wuwei@31.3,117.91;Xuancheng@30.94,118.76;Ningbo@29.88,121.55;Linhai@28.85,121.12;Lishui ZJ@28.45,119.92;Cixi@30.17,121.23;Fenghua@29.65,121.4
+taiping|CN|t|1854-1854|Hefei@31.86,117.28
+taiping|CN|t|1858-1861|Hefei@31.86,117.28
+taiping|CN|q|1855-1857|Hefei@31.86,117.28
+taiping|CN|t|1854-1861|Chaohu@31.6,117.87
+taiping|CN|t|1854-1856|Huangmei@30.07,115.94
+taiping|CN|t|1853-1853|Huanggang@30.45,114.87
+taiping|CN|q|1854-1854|Huanggang@30.45,114.87
+taiping|CN|t|1854-1859|Taihu@30.45,116.3;Qianshan@30.63,116.57
+taiping|CN|q|1860-1865|Taihu@30.45,116.3;Qianshan@30.63,116.57
+taiping|CN|t|1855-1856|Gaoan@28.42,115.37
+taiping|CN|t|1855-1857|Zhangshu@28.06,115.54
+taiping|CN|t|1856-1857|Jian JX@27.11,114.98;Fuzhou JX@27.95,116.36;Nancheng JX@27.55,116.64
+taiping|CN|q|1851-1855|Jian JX@27.11,114.98;Fuzhou JX@27.95,116.36;Nancheng JX@27.55,116.64;Xuancheng@30.94,118.76;Jurong@31.95,119.16;Lishui JS@31.65,119.03
+taiping|CN|t|1856-1856|Xuancheng@30.94,118.76;Jurong@31.95,119.16;Lishui JS@31.65,119.03
+taiping|CN|t|1860-1861|Xuancheng@30.94,118.76
+taiping|CN|q|1857-1859|Xuancheng@30.94,118.76;Jurong@31.95,119.16;Lishui JS@31.65,119.03
+taiping|CN|t|1857-1857|Luan@31.75,116.5
+taiping|CN|q|1851-1856|Luan@31.75,116.5
+taiping|CN|t|1858-1862|Quanjiao@32.09,118.27;Pukou@32.06,118.62;Liuhe@32.34,118.83
+taiping|CN|q|1851-1857|Quanjiao@32.09,118.27;Pukou@32.06,118.62;Liuhe@32.34,118.83
+taiping|CN|q|1863-1865|Quanjiao@32.09,118.27;Pukou@32.06,118.62;Liuhe@32.34,118.83;Wuxi@31.57,120.29;Suzhou@31.3,120.6;Kunshan@31.38,120.95;Jiangyin@31.91,120.26;Changshu@31.65,120.74;Shaoxing@30.0,120.58;Jinhua@29.08,119.65;Lanxi@29.21,119.46;Jiande@29.48,119.28;Yiwu@29.31,120.07;Zhuji@29.71,120.24;Tonglu@29.79,119.68
+taiping|CN|t|1860-1863|Danyang@32.0,119.57;Changzhou@31.78,119.97;Jiaxing@30.75,120.75;Yixing@31.36,119.82;Liyang@31.42,119.48;Jurong@31.95,119.16;Lishui JS@31.65,119.03;Gaochun@31.33,118.88;Guangde@30.89,119.42
+taiping|CN|q|1851-1859|Danyang@32.0,119.57;Changzhou@31.78,119.97;Wuxi@31.57,120.29;Suzhou@31.3,120.6;Kunshan@31.38,120.95;Jiangyin@31.91,120.26;Changshu@31.65,120.74;Jiaxing@30.75,120.75;Yixing@31.36,119.82;Liyang@31.42,119.48;Gaochun@31.33,118.88;Guangde@30.89,119.42
+taiping|CN|t|1860-1862|Wuxi@31.57,120.29;Suzhou@31.3,120.6;Kunshan@31.38,120.95;Jiangyin@31.91,120.26;Changshu@31.65,120.74
+taiping|CN|t|1861-1863|Hangzhou@30.27,120.16;Yuhang@30.27,119.94;Haining@30.51,120.68
+taiping|CN|q|1851-1860|Hangzhou@30.27,120.16;Yuhang@30.27,119.94;Shaoxing@30.0,120.58;Ningbo@29.88,121.55;Jinhua@29.08,119.65;Lanxi@29.21,119.46;Jiande@29.48,119.28;Yiwu@29.31,120.07;Zhuji@29.71,120.24;Linhai@28.85,121.12;Lishui ZJ@28.45,119.92;Tonglu@29.79,119.68;Haining@30.51,120.68;Cixi@30.17,121.23;Fenghua@29.65,121.4
+taiping|CN|t|1862-1863|Huzhou@30.87,120.09
+taiping|CN|q|1851-1861|Huzhou@30.87,120.09
+taiping|CN|t|1861-1862|Shaoxing@30.0,120.58;Jinhua@29.08,119.65;Lanxi@29.21,119.46;Jiande@29.48,119.28;Yiwu@29.31,120.07;Zhuji@29.71,120.24;Tonglu@29.79,119.68
+taiping|CN|t|1861-1861|Ningbo@29.88,121.55;Linhai@28.85,121.12;Lishui ZJ@28.45,119.92;Cixi@30.17,121.23;Fenghua@29.65,121.4
+taiping|CN|t|1864-1864|Zhangzhou@24.51,117.65;Longyan@25.08,117.02;Zhangping@25.29,117.42
+taiping|CN|q|1851-1863|Zhangzhou@24.51,117.65;Longyan@25.08,117.02;Zhangping@25.29,117.42
+taiping|CN|q|1865-1865|Zhangzhou@24.51,117.65;Longyan@25.08,117.02;Zhangping@25.29,117.42
+taiping|CN|t|1865-1865|Meizhou@24.29,116.12
+taiping|CN|q|1851-1864|Meizhou@24.29,116.12
+taiping|CN|q|1851-1865|Beijing@39.9,116.4;Jinan@36.65,117.1;Kaifeng@34.8,114.3;Xinyang@32.12,114.08;Xiangyang@32.02,112.13;Yichang@30.69,111.29;Jingzhou@30.33,112.24;Yueyang@29.37,113.1;Changsha@28.2,112.97;Hengyang@26.89,112.6;Guilin@25.27,110.28;Zhaoping@24.17,110.81;Lipu@24.49,110.39;Teng@23.37,110.91;Nanchang@28.68,115.88;Ganzhou@25.85,114.94;Shangrao@28.45,117.97;Jingdezhen@29.29,117.2;Fuzhou@26.06,119.3;Xiamen@24.48,118.08;Quanzhou@24.91,118.58;Sanming@26.26,117.63;Nanping@26.64,118.17;Changting@25.84,116.36;Chaozhou@23.66,116.62;Heyuan@23.73,114.69;Huizhou GD@23.11,114.4;Wenzhou@28.0,120.67;Quzhou@28.94,118.87;Shanghai@31.22,121.47;Nantong@32.01,120.86;Taizhou JS@32.49,119.9;Yangzhou@32.39,119.43;Huaian@33.6,119.02;Xuzhou@34.27,117.18;Chuzhou@32.3,118.3;Bengbu@32.94,117.36;Shouxian@32.57,116.78;Huangshi@30.2,115.04;Macheng@31.17,115.01;Suizhou@31.72,113.37;Xianning@29.84,114.32;Pingxiang@27.62,113.85;Huangshan@29.87,118.43;Qimen@29.86,117.71;Zhoushan@30.0,122.1;Yugan@28.7,116.69;Xinyu@27.8,114.92;Yingtan@28.24,117.03;Ruijin@25.88,116.02;Xingning@24.14,115.73;Dabu@24.35,116.7;Yancheng@33.35,120.16;Jinggangshan@26.57,114.17;Guangzhou@23.13,113.26;Lichuan JX@27.28,116.9;Suixian@31.7,113.4;Pingjiang@28.7,113.58;Tongshan@29.6,114.5;Liuan Oeste@31.7,115.9
+guangxi|CN|dc|1855-1860|Guiping@23.39,110.08;Pingnan GX@23.54,110.39;Guigang@23.11,109.6
+guangxi|CN|dc|1857-1860|Wuzhou@23.48,111.28
+guangxi|CN|q|1855-1856|Wuzhou@23.48,111.28;Liuzhou@24.33,109.41
+guangxi|CN|dc|1857-1857|Liuzhou@24.33,109.41
+guangxi|CN|q|1858-1860|Liuzhou@24.33,109.41
+guangxi|CN|q|1855-1860|Yulin GX@22.65,110.15;Guilin@25.27,110.28;Nanning@22.82,108.32;Hezhou@24.41,111.55;Zhaoqing@23.05,112.45;Laibin@23.75,109.23;Mengshan@24.2,110.52;Rongxian@22.86,110.55;Luoding@22.77,111.57;Binyang@23.21,108.81;Cenxi@22.92,110.99
+nian|CN|ni|1855-1862|Guoyang@33.5,116.21;Mengcheng@33.27,116.56;Lixin@33.14,116.2
+nian|CN|q|1855-1862|Bozhou@33.85,115.78;Suzhou AH@33.64,116.98;Bengbu@32.94,117.36;Fuyang@32.9,115.82;Huaibei@33.96,116.8;Shangqiu@34.41,115.65;Yongcheng@33.94,116.45;Xuzhou@34.27,117.18;Shouxian@32.57,116.78;Fengtai@32.71,116.72;Zhoukou@33.63,114.63;Xinyang@32.12,114.08
+sepoy|IN|re|1857-1857|Lucknow@26.85,80.95;Bareilly@28.35,79.42;Shahjahanpur@27.88,79.9;Moradabad@28.84,78.77;Bijnor@29.37,78.14;Budaun@28.04,79.12;Pilibhit@28.63,79.8;Jhansi@25.45,78.57;Kalpi@26.12,79.73;Farrukhabad@27.39,79.58;Gorakhpur@26.76,83.37;Faizabad@26.77,82.14;Gonda@27.13,81.95;Bahraich@27.57,81.6;Sultanpur@26.26,82.07;Hardoi@27.4,80.13;Sitapur@27.56,80.68;Lakhimpur@27.95,80.78;Banda@25.48,80.33;Rae Bareli@26.23,81.23;Basti@26.8,82.73;Barabanki@26.93,81.19;Pratapgarh@25.9,81.95;Rampur Norte@28.5,79.1;Lalitpur@24.69,78.41;Orai@25.99,79.45
+sepoy|IN|br|1857-1857|Delhi@28.65,77.23;Meerut@28.98,77.71;Agra@27.18,78.02;Aligarh@27.88,78.08;Kanpur@26.46,80.33;Allahabad@25.44,81.84;Varanasi@25.32,83.0;Jaunpur@25.75,82.69;Azamgarh@26.07,83.18;Patna@25.6,85.12;Etawah@26.78,79.02;Mainpuri@27.24,79.02;Fatehpur@25.93,80.81;Rampur@28.81,79.03;Saharanpur@29.97,77.55;Dehradun@30.32,78.03;Nainital@29.38,79.45;Gwalior@26.22,78.18;Rewa@24.53,81.3;Sagar@23.84,78.74;Datia@25.67,78.46;Chhatarpur@24.92,79.59;Chhapra@25.78,84.75;Bettiah@26.8,84.5;Mathura@27.5,77.67;Deoria@26.5,83.79;Mirzapur@25.15,82.57;Shivpuri@25.42,77.66;Panna@24.72,80.19;Ballia@25.76,84.15;Hathras@27.6,78.05;Almora@29.6,79.66;Satna@24.6,80.83
+hungria|HU,SK,RO,RS,HR|h|1848-1848|Budapest;Debrecen;Szeged;Komárom;Komárno;Miskolc;Eger;Pécs;Székesfehérvár;Veszprém;Kecskemét;Szolnok;Nyíregyháza;Békéscsaba;Szekszárd;Kaposvár;Baja;Salgótarján;Siófok;Osijek;Novi Sad;Subotica;Sombor;Zrenjanin;Kikinda;Vršac;Oradea;Satu Mare#Satu Mare;Baia Mare;Zalău;Cluj-Napoca;Dej;Bistrița;Banská Bystrica;Zvolen;Lučenec;Rimavská Sobota;Banská Štiavnica;Munkács@48.44,22.72;Ungvár@48.62,22.3;Sighetu Marmației;Levice;Nové Zámky;Carei;Hódmezővásárhely
+hungria|HU,SK,RO,RS,HR|i|1848-1848|Győr;Sopron;Szombathely;Zalaegerszeg;Nagykanizsa;Mosonmagyaróvár;Bratislava;Trnava;Nitra;Trenčín;Žilina;Košice;Prešov;Bardejov;Poprad;Humenné;Sibiu;Brașov;Alba Iulia;Târgu Mureș;Mediaș;Sighișoara;Hunedoara;Deva;Timișoara;Arad;Lugoj;Reșița;Pančevo;Sremski Karlovci;Bela Crkva;Titel@45.2,20.3;Virovitica;Bjelovar;Čakovec;Slavonski Brod;Vinkovci;Vukovar;Sremska Mitrovica;Miercurea-Ciuc;Zagreb
+mexguerra|MX|mx|1846-1846|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Veracruz@19.2,-96.13;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Mazatlan@23.24,-106.42;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Matehuala@23.65,-100.64;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Celaya@20.52,-100.81;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+mexguerra|MX|us|1846-1846|Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Parras@25.44,-102.18;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Tampico@22.26,-97.87;PasoDelNorte@31.74,-106.49
+mexguerra|MX|us|1847-1847|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Veracruz@19.2,-96.13;Xalapa@19.53,-96.92;Pachuca@20.12,-98.73;Mazatlan@23.24,-106.42;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Tampico@22.26,-97.87;Carmen@18.65,-91.82;Guaymas@27.92,-110.9;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Perote@19.56,-97.24
+mexguerra|MX|mx|1847-1847|Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Parras@25.44,-102.18;Victoria@23.74,-99.15;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Campeche@19.84,-90.53;Merida@20.97,-89.62;Valladolid@20.69,-88.2;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Matehuala@23.65,-100.64;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Tlaxcala@19.32,-98.24;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Celaya@20.52,-100.81;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+reforma|MX|co|1858-1858|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Matehuala@23.65,-100.64;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Celaya@20.52,-100.81
+reforma|MX|mx|1858-1858|Veracruz@19.2,-96.13;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Mazatlan@23.24,-106.42;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Parras@25.44,-102.18;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Tampico@22.26,-97.87;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+reforma|MX|co|1859-1859|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Oaxaca@17.06,-96.72;Matehuala@23.65,-100.64;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Huajuapan@17.8,-97.78;Celaya@20.52,-100.81
+reforma|MX|mx|1859-1859|Veracruz@19.2,-96.13;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Mazatlan@23.24,-106.42;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Parras@25.44,-102.18;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Tampico@22.26,-97.87;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+imperio|MX|mx|1862-1862|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Mazatlan@23.24,-106.42;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Parras@25.44,-102.18;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Tampico@22.26,-97.87;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Matehuala@23.65,-100.64;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Celaya@20.52,-100.81;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+imperio|MX|fr|1862-1862|Veracruz@19.2,-96.13;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93
+imperio|MX|fr|1863-1863|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Veracruz@19.2,-96.13;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Tampico@22.26,-97.87;Morelia@19.7,-101.19;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Matehuala@23.65,-100.64;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Celaya@20.52,-100.81;Zamora@19.98,-102.28
+imperio|MX|mx|1863-1863|Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Mazatlan@23.24,-106.42;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Parras@25.44,-102.18;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Campeche@19.84,-90.53;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+imperio|MX|im|1864-1864|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Veracruz@19.2,-96.13;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Mazatlan@23.24,-106.42;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Tampico@22.26,-97.87;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Matehuala@23.65,-100.64;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Celaya@20.52,-100.81;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32
+imperio|MX|mx|1864-1864|Culiacan@24.8,-107.39;Parras@25.44,-102.18;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Coalcoman@18.78,-103.16
+imperio|MX|im|1865-1865|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Veracruz@19.2,-96.13;Xalapa@19.53,-96.92;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Pachuca@20.12,-98.73;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Mazatlan@23.24,-106.42;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Matamoros@25.87,-97.5;Tampico@22.26,-97.87;Morelia@19.7,-101.19;Uruapan@19.42,-102.06;Acapulco@16.86,-99.88;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Chihuahua@28.64,-106.09;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;Matehuala@23.65,-100.64;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Perote@19.56,-97.24;Tlaxcala@19.32,-98.24;Huajuapan@17.8,-97.78;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Celaya@20.52,-100.81;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32
+imperio|MX|mx|1865-1865|Culiacan@24.8,-107.39;Parras@25.44,-102.18;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Chilpancingo@17.55,-99.5;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Coalcoman@18.78,-103.16
+imperio|MX|im|1866-1866|Mexico@19.43,-99.13;Puebla@19.04,-98.2;Veracruz@19.2,-96.13;Orizaba@18.85,-97.1;Cordoba@18.88,-96.93;Tehuacan@18.46,-97.39;Toluca@19.29,-99.66;Cuernavaca@18.92,-99.23;Tulancingo@20.08,-98.36;Queretaro@20.59,-100.39;Guanajuato@21.02,-101.26;Leon@21.12,-101.68;Morelia@19.7,-101.19;Campeche@19.84,-90.53;Merida@20.97,-89.62;Carmen@18.65,-91.82;Valladolid@20.69,-88.2;Tlaxcala@19.32,-98.24;Celaya@20.52,-100.81
+imperio|MX|mx|1866-1866|Xalapa@19.53,-96.92;Pachuca@20.12,-98.73;SanLuisPotosi@22.15,-100.98;Aguascalientes@21.88,-102.3;Zacatecas@22.77,-102.58;Guadalajara@20.67,-103.35;Colima@19.24,-103.72;Tepic@21.5,-104.9;Mazatlan@23.24,-106.42;Culiacan@24.8,-107.39;Durango@24.02,-104.65;Monterrey@25.67,-100.31;Saltillo@25.42,-101.0;Parras@25.44,-102.18;Matamoros@25.87,-97.5;Camargo@26.31,-98.83;Victoria@23.74,-99.15;Tampico@22.26,-97.87;Uruapan@19.42,-102.06;Huetamo@18.63,-100.9;Zitacuaro@19.44,-100.36;Tlapa@17.55,-98.58;Acapulco@16.86,-99.88;Chilpancingo@17.55,-99.5;Oaxaca@17.06,-96.72;Tehuantepec@16.32,-95.24;Tlacotalpan@18.61,-95.66;Villahermosa@17.99,-92.93;Tuxtla@16.75,-93.12;SanCristobal@16.74,-92.64;Chihuahua@28.64,-106.09;Parral@26.93,-105.67;PasoDelNorte@31.74,-106.49;Guaymas@27.92,-110.9;Hermosillo@29.07,-110.96;Ures@29.43,-110.39;Alamos@27.02,-108.94;LaPaz@24.14,-110.31;SanJoseCabo@23.06,-109.7;Mulege@26.89,-111.98;Ensenada@31.87,-116.6;PiedrasNegras@28.7,-100.52;Monclova@26.91,-101.42;Matehuala@23.65,-100.64;Huejutla@21.14,-98.42;Tuxpan@20.96,-97.4;Perote@19.56,-97.24;Huajuapan@17.8,-97.78;Tlaxiaco@17.27,-97.68;Pochutla@15.74,-96.47;Tapachula@14.9,-92.26;Coatzacoalcos@18.14,-94.46;NuevoLaredo@27.48,-99.52;Tula@23.0,-99.71;Fresnillo@23.17,-102.87;Zamora@19.98,-102.28;Autlan@19.77,-104.37;Manzanillo@19.05,-104.32;Coalcoman@18.78,-103.16
+dominicana|DO|re|1863-1863|Santiago@19.45,-70.7;Puerto Plata@19.7,-70.69;Moca@19.39,-70.52;La Vega@19.22,-70.53;Monte Cristi@19.85,-71.65;Dajabón@19.55,-71.71;San Francisco de Macorís@19.3,-70.25;Cotuí@19.05,-70.15;Bonao@18.94,-70.41;Monte Plata@18.81,-69.78
+dominicana|DO|re|1864-1864|Santiago@19.45,-70.7;Imbert@19.75,-70.83;Moca@19.39,-70.52;La Vega@19.22,-70.53;Dajabón@19.55,-71.71;San Francisco de Macorís@19.3,-70.25;Cotuí@19.05,-70.15;Bonao@18.94,-70.41;Monte Plata@18.81,-69.78;San Juan@18.81,-71.23;Neiba@18.48,-71.42;Mao@19.55,-71.08;Barahona@18.21,-71.1
+dominicana|DO|es|1863-1863|Santo Domingo@18.48,-69.9;Samaná@19.2,-69.34;El Seibo@18.77,-69.04;Higüey@18.62,-68.71;Azua@18.45,-70.73;Baní@18.28,-70.33;San Cristóbal@18.42,-70.1;San Juan@18.81,-71.23;Neiba@18.48,-71.42;Barahona@18.21,-71.1;La Romana@18.43,-68.97
+dominicana|DO|es|1864-1864|Santo Domingo@18.48,-69.9;Samaná@19.2,-69.34;El Seibo@18.77,-69.04;Higüey@18.62,-68.71;Azua@18.45,-70.73;Baní@18.28,-70.33;San Cristóbal@18.42,-70.1;La Romana@18.43,-68.97;Monte Cristi@19.85,-71.65;Puerto Plata@19.7,-70.69
+civil|US|u|1861-1864|Alexandria@38.80,-77.05;Wheeling@40.06,-80.72;Charleston WV@38.35,-81.63;Beverly@38.84,-79.88;Hampton@37.03,-76.35;Accomac@37.72,-75.67;Louisville@38.25,-85.76;Lexington@38.04,-84.5;Paducah@37.08,-88.6;Somerset@37.09,-84.6;Pikeville@37.48,-82.52;Owensboro@37.77,-87.11;StLouis@38.63,-90.2;JeffersonCity@38.58,-92.17;KansasCity@39.1,-94.58;Rolla@37.95,-91.77;CapeGirardeau@37.31,-89.52;Sedalia@38.7,-93.23;Kirksville@40.19,-92.58;StJoseph@39.77,-94.85;ShipIsland@30.22,-88.95;Beaufort SC@32.43,-80.67;HiltonHead@32.2,-80.75;Hatteras@35.22,-75.69;KeyWest@24.56,-81.78;Washington@38.9,-77.04;Cumberland MD@39.65,-78.76;Frederick@39.41,-77.41;Pt Lookout@38.04,-76.32;Salisbury MD@38.36,-75.6;Cincinnati@39.1,-84.51;Portsmouth OH@38.73,-83.0;Parkersburg@39.27,-81.56;Evansville@37.97,-87.57;Cairo@37.0,-89.18;Fort Scott@37.84,-94.71;Fort Riley@39.05,-96.8;Fort Larned@38.18,-99.22;Santa Fe@35.69,-105.94;Harrisburg@40.27,-76.88;Pittsburgh@40.44,-79.99;Altoona@40.51,-78.39;Columbus OH@39.96,-83.0;Indianapolis@39.77,-86.16;Springfield IL@39.8,-89.64;Quincy IL@39.93,-91.41;Lincoln NE@40.81,-96.7;Denver@39.74,-104.99;Fort Craig@33.64,-107.01;Las Vegas NM@35.59,-105.22
+civil|US|c|1861-1861|Romney@39.34,-78.76;Winchester@39.19,-78.16;Leesburg@39.12,-77.56;Manassas@38.75,-77.47;Norfolk@36.85,-76.29;Williamsburg@37.27,-76.71;BowlingGreen@36.99,-86.44;Hopkinsville@36.87,-87.49;Columbus KY@36.76,-89.1;Springfield@37.21,-93.29;NewMadrid@36.59,-89.53;Joplin@37.08,-94.51;PoplarBluff@36.76,-90.39;Osceola@38.05,-93.7;Nashville@36.16,-86.78;Memphis@35.15,-90.05;Jackson TN@35.61,-88.81;Clarksville@36.53,-87.36;Fayetteville@36.06,-94.16;Helena@34.53,-90.59;NewOrleans@29.95,-90.07;BatonRouge@30.45,-91.15;Corinth@34.93,-88.52;FortPulaski@32.03,-80.89;NewBern@35.11,-77.04;Plymouth@35.87,-76.75;ElizabethCity@36.3,-76.22;Washington NC@35.55,-77.05;MoreheadCity@34.72,-76.73;Pensacola@30.42,-87.22;StAugustine@29.89,-81.31;Fernandina@30.67,-81.46;CedarKey@29.14,-83.04;Galveston@29.3,-94.8;ElPaso@31.76,-106.49;FortDavis@30.59,-103.89;Mesilla@32.27,-106.8
+civil|US|u|1862-1864|Romney@39.34,-78.76;Winchester@39.19,-78.16;Leesburg@39.12,-77.56;Manassas@38.75,-77.47;Norfolk@36.85,-76.29;Williamsburg@37.27,-76.71;BowlingGreen@36.99,-86.44;Hopkinsville@36.87,-87.49;Columbus KY@36.76,-89.1;Springfield@37.21,-93.29;NewMadrid@36.59,-89.53;Joplin@37.08,-94.51;PoplarBluff@36.76,-90.39;Osceola@38.05,-93.7;Nashville@36.16,-86.78;Memphis@35.15,-90.05;Jackson TN@35.61,-88.81;Clarksville@36.53,-87.36;Fayetteville@36.06,-94.16;Helena@34.53,-90.59;NewOrleans@29.95,-90.07;BatonRouge@30.45,-91.15;FortPulaski@32.03,-80.89;NewBern@35.11,-77.04;Plymouth@35.87,-76.75;ElizabethCity@36.3,-76.22;Washington NC@35.55,-77.05;MoreheadCity@34.72,-76.73;Pensacola@30.42,-87.22;StAugustine@29.89,-81.31;Fernandina@30.67,-81.46;CedarKey@29.14,-83.04;ElPaso@31.76,-106.49;FortDavis@30.59,-103.89;Mesilla@32.27,-106.8
+civil|US|c|1861-1864|Lewisburg@37.8,-80.45;Staunton@38.15,-79.07;Harrisonburg@38.45,-78.87;Richmond@37.54,-77.44;Petersburg@37.23,-77.4;Lynchburg@37.41,-79.14;Danville@36.59,-79.4;Wytheville@36.95,-81.08;Bristol@36.6,-82.18;Charlottesville@38.03,-78.48;Greeneville@36.16,-82.83;Camden@33.58,-92.83;Washington AR@33.77,-93.68;Jonesboro@35.84,-90.7;Monticello AR@33.63,-91.79;HotSprings@34.5,-93.05;BoggyDepot@34.32,-96.31;FortWashita@34.1,-96.55;Opelousas@30.53,-92.08;LakeCharles@30.23,-93.22;Alexandria LA@31.31,-92.45;Shreveport@32.52,-93.75;Monroe@32.51,-92.12;Jackson@32.3,-90.18;Meridian@32.36,-88.7;Tupelo@34.26,-88.7;Greenville MS@33.41,-91.06;Oxford@34.37,-89.52;Hattiesburg@31.33,-89.29;Biloxi@30.4,-88.89;Mobile@30.69,-88.04;Montgomery@32.37,-86.3;Selma@32.41,-87.02;Tuscaloosa@33.21,-87.57;Birmingham@33.52,-86.8;Dothan@31.22,-85.39;Atlanta@33.75,-84.39;Augusta@33.47,-81.97;Macon@32.84,-83.63;Columbus GA@32.46,-84.99;Brunswick@31.15,-81.49;Valdosta@30.83,-83.28;Athens@33.96,-83.38;Charleston@32.78,-79.93;Columbia@34.0,-81.03;Greenville SC@34.85,-82.4;Florence@34.2,-79.76;Georgetown@33.38,-79.29;Wilmington@34.23,-77.94;Raleigh@35.78,-78.64;Goldsboro@35.38,-77.99;Charlotte@35.23,-80.84;Asheville@35.6,-82.55;Greensboro@36.07,-79.79;Fayetteville NC@35.05,-78.88;Tallahassee@30.44,-84.28;LakeCity@30.19,-82.64;Gainesville@29.65,-82.32;Tampa@27.95,-82.46;Orlando@28.54,-81.38;Marianna@30.77,-85.23;Miami@25.77,-80.19;Houston@29.76,-95.37;Austin@30.27,-97.74;SanAntonio@29.42,-98.49;Dallas@32.78,-96.8;Laredo@27.51,-99.51;CorpusChristi@27.8,-97.4;Marshall@32.54,-94.37;Waco@31.55,-97.15;FortStockton@30.89,-102.88;Eagle Pass@28.71,-100.49;SanAngelo@31.46,-100.44;Beaumont@30.09,-94.1
+civil|US|c|1861-1862|Culpeper@38.47,-78.0;Middlesboro@36.61,-83.72;Murfreesboro@35.85,-86.39;Tullahoma@35.36,-86.21;Chattanooga@35.05,-85.31;Knoxville@35.96,-83.92;Cookeville@36.16,-85.5;Columbia TN@35.62,-87.04;FortSmith@35.39,-94.4;LittleRock@34.75,-92.29;PineBluff@34.23,-92.0;Tahlequah@35.92,-94.97;FortGibson@35.8,-95.25;PortHudson@30.68,-91.27;MorganCity@29.7,-91.21;Vicksburg@32.35,-90.88;Natchez@31.56,-91.4;Brownsville@25.9,-97.5
+civil|US|u|1863-1864|Culpeper@38.47,-78.0;Middlesboro@36.61,-83.72;Murfreesboro@35.85,-86.39;Tullahoma@35.36,-86.21;Chattanooga@35.05,-85.31;Knoxville@35.96,-83.92;Cookeville@36.16,-85.5;Columbia TN@35.62,-87.04;FortSmith@35.39,-94.4;LittleRock@34.75,-92.29;PineBluff@34.23,-92.0;Tahlequah@35.92,-94.97;FortGibson@35.8,-95.25;PortHudson@30.68,-91.27;MorganCity@29.7,-91.21;Vicksburg@32.35,-90.88;Natchez@31.56,-91.4
+civil|US|c|1861-1863|Fredericksburg@38.3,-77.46;CityPoint@37.31,-77.29;Batesville@35.77,-91.65;DauphinIsland@30.25,-88.11;Huntsville@34.73,-86.59;Decatur@34.61,-86.98;Dalton@34.77,-84.97;Rome GA@34.26,-85.16;Savannah@32.08,-81.09;Jacksonville@30.33,-81.66;FortMyers@26.64,-81.87
+civil|US|u|1864-1864|Fredericksburg@38.3,-77.46;CityPoint@37.31,-77.29;Batesville@35.77,-91.65;DauphinIsland@30.25,-88.11;Huntsville@34.73,-86.59;Decatur@34.61,-86.98;Dalton@34.77,-84.97;Rome GA@34.26,-85.16;Savannah@32.08,-81.09;Jacksonville@30.33,-81.66;FortMyers@26.64,-81.87
+civil|US|c|1864-1864|Corinth@34.93,-88.52;Brownsville@25.9,-97.5
+civil|US|u|1862-1863|Corinth@34.93,-88.52
+civil|US|c|1863-1864|Galveston@29.3,-94.8
+civil|US|u|1862-1862|Galveston@29.3,-94.8
+civil|US|u|1863-1863|Brownsville@25.9,-97.5
+farrapos|BR|fa|1840-1842|Caçapava do Sul@-30.51,-53.49;São Gabriel@-30.34,-54.32;Alegrete@-29.78,-55.79;Bagé@-31.33,-54.1;Piratini@-31.45,-53.1;Santana do Livramento@-30.89,-55.53;Rosário do Sul@-30.25,-54.92;Uruguaiana@-29.75,-57.09;Dom Pedrito@-30.98,-54.67;Jaguarão@-32.56,-53.38;Santa Maria@-29.68,-53.8;São Borja@-28.66,-56.0;Itaqui@-29.13,-56.55;São Sepé@-30.16,-53.57;Quaraí@-30.39,-56.45;Santiago@-29.19,-54.87
+farrapos|BR|fa|1843-1843|Bagé@-31.33,-54.1;Piratini@-31.45,-53.1;Santana do Livramento@-30.89,-55.53;Dom Pedrito@-30.98,-54.67;Quaraí@-30.39,-56.45;Alegrete@-29.78,-55.79;Rosário do Sul@-30.25,-54.92
+farrapos|BR|br|1843-1844|Caçapava do Sul@-30.51,-53.49;São Gabriel@-30.34,-54.32;Uruguaiana@-29.75,-57.09;Jaguarão@-32.56,-53.38;Santa Maria@-29.68,-53.8;São Borja@-28.66,-56.0;Itaqui@-29.13,-56.55;São Sepé@-30.16,-53.57;Santiago@-29.19,-54.87
+farrapos|BR|fa|1844-1844|Bagé@-31.33,-54.1;Santana do Livramento@-30.89,-55.53;Dom Pedrito@-30.98,-54.67
+farrapos|BR|br|1844-1844|Piratini@-31.45,-53.1;Quaraí@-30.39,-56.45;Alegrete@-29.78,-55.79;Rosário do Sul@-30.25,-54.92
+farrapos|BR|br|1840-1844|Porto Alegre@-30.03,-51.23;Rio Grande@-32.03,-52.1;Pelotas@-31.77,-52.34;São José do Norte@-32.01,-52.04;Rio Pardo@-29.99,-52.38;Cachoeira do Sul@-30.04,-52.89;Cruz Alta@-28.64,-53.61;Passo Fundo@-28.26,-52.41;Vacaria@-28.51,-50.93;Torres@-29.33,-49.73;São Leopoldo@-29.76,-51.15;Lages@-27.82,-50.33;Santa Vitória do Palmar@-33.52,-53.37;Camaquã@-30.85,-51.81;Santo Ângelo@-28.3,-54.26;Erechim@-27.63,-52.27
+guerragrande|UY|de|1843-1850|Montevideo@-34.9,-56.17
+guerragrande|UY|de|1845-1847|Colonia@-34.46,-57.84
+guerragrande|UY|de|1845-1846|Salto@-31.38,-57.96
+guerragrande|UY|ce|1843-1844|Colonia@-34.46,-57.84;Salto@-31.38,-57.96
+guerragrande|UY|ce|1848-1850|Colonia@-34.46,-57.84
+guerragrande|UY|ce|1847-1850|Salto@-31.38,-57.96
+guerragrande|UY|ce|1843-1850|Cerrito@-34.83,-56.17;Pando@-34.72,-55.96;Santiago Vázquez@-34.8,-56.35;Las Piedras@-34.73,-56.22;Canelones@-34.52,-56.28;San José@-34.34,-56.71;Rosario UY@-34.31,-57.35;Carmelo@-34.0,-58.28;Mercedes@-33.25,-58.03;Paysandú@-32.32,-58.08;Artigas@-30.4,-56.47;Constitución@-31.08,-57.85;Belén@-30.79,-57.78;Tacuarembó@-31.72,-55.98;Rivera@-30.9,-55.55;Melo@-32.37,-54.17;Treinta y Tres@-33.23,-54.38;Rocha@-34.48,-54.33;Maldonado@-34.9,-54.95;Durazno@-33.41,-56.5;Minas@-34.38,-55.24;Florida@-34.1,-56.21;Trinidad@-33.52,-56.9;Tarariras@-34.27,-57.62
+mtparaguai|BR|py|1864-1867|Forte Coimbra@-19.92,-57.79
+mtparaguai|BR|py|1864-1866|Dourados@-22.22,-54.81;Bela Vista@-22.11,-56.52;Antônio João@-22.19,-55.95
+mtparaguai|BR|py|1865-1867|Corumbá@-19.01,-57.65;Albuquerque@-19.38,-57.43
+mtparaguai|BR|py|1865-1866|Miranda@-20.24,-56.38;Nioaque@-21.14,-55.83;Aquidauana@-20.47,-55.79;Jardim@-21.48,-56.14
+mtparaguai|BR|br|1864-1864|Corumbá@-19.01,-57.65;Albuquerque@-19.38,-57.43;Miranda@-20.24,-56.38;Nioaque@-21.14,-55.83;Aquidauana@-20.47,-55.79;Jardim@-21.48,-56.14
+mtparaguai|BR|br|1867-1867|Miranda@-20.24,-56.38;Nioaque@-21.14,-55.83;Aquidauana@-20.47,-55.79;Jardim@-21.48,-56.14;Dourados@-22.22,-54.81;Bela Vista@-22.11,-56.52;Antônio João@-22.19,-55.95
+mtparaguai|BR|br|1864-1867|Coxim@-18.51,-54.76;Cuiabá@-15.6,-56.1;Cáceres@-16.07,-57.68;Campo Grande@-20.44,-54.65;Poconé@-16.26,-56.62;Rondonópolis@-16.47,-54.64;Três Lagoas@-20.75,-51.68;Naviraí@-23.06,-54.19;Rio Brilhante@-21.8,-54.55;Porto Jofre@-17.36,-56.77
+aliados|PY|al|1866-1868|Paso de Patria@-27.31,-58.58;Itapirú@-27.28,-58.65;Tuyutí@-27.2,-58.55
+aliados|PY|py|1866-1866|Pilar@-26.86,-58.3;San Solano@-27.02,-58.4
+aliados|PY|al|1867-1868|Pilar@-26.86,-58.3;San Solano@-27.02,-58.4
+aliados|PY|py|1866-1867|Humaitá@-27.07,-58.5;Villeta@-25.51,-57.56;Asunción@-25.29,-57.65;Villa Oliva@-26.01,-57.86
+aliados|PY|al|1868-1868|Humaitá@-27.07,-58.5;Villeta@-25.51,-57.56;Angostura@-25.6,-57.6;Villa Oliva@-26.01,-57.86;Lambaré@-25.35,-57.6
+aliados|PY|py|1866-1868|San Ignacio@-26.89,-57.03;Encarnación@-27.33,-55.87;Villarrica@-25.75,-56.43;Caacupé@-25.39,-57.14;Paraguarí@-25.62,-57.15;Concepción@-23.41,-57.43;Caazapá@-26.2,-56.37;San Pedro@-24.09,-57.08;Curuguaty@-24.47,-55.69;Yuty@-26.61,-56.25;Ayolas@-27.39,-56.9;San Juan Bautista@-26.68,-57.15;Laureles@-27.24,-57.49;Tacuaras@-26.8,-57.9
+aliados|PY|py|1868-1868|Asunción@-25.29,-57.65
+aliados|PY|al|1869-1869|Asunción@-25.29,-57.65;Pilar@-26.86,-58.3;Encarnación@-27.33,-55.87;Villarrica@-25.75,-56.43;Concepción@-23.41,-57.43;San Pedro@-24.09,-57.08;Caaguazú@-25.47,-56.02;San Estanislao@-24.66,-56.44;Horqueta@-23.34,-57.05;Ciudad del Este@-25.51,-54.61;Curuguaty@-24.47,-55.69;Bella Vista@-22.13,-56.52
+aliados|PY|lo|1869-1869|Ygatimí@-24.13,-55.65;Panadero@-23.6,-55.6;Capitán Bado@-23.27,-55.53;Pedro Juan Caballero@-22.55,-55.73;Cerro Corá@-22.65,-56.0
+ingavi|PE|bo|1841-1841|Tacna@-18.01,-70.25;Arica@-18.48,-70.33;Iquique@-20.21,-70.15;Tarapacá@-19.92,-69.51;Moquegua@-17.19,-70.93;Puno@-15.84,-70.03;Juliaca@-15.5,-70.13;Juli@-16.21,-69.46
+ingavi|PE|pe|1841-1841|Arequipa@-16.4,-71.54;Ilo Norte@-17.1,-71.8;Ayaviri@-14.88,-70.59;Cusco@-13.53,-71.97;Macusani@-14.07,-70.43;Mollendo@-17.02,-72.02;Imata@-15.84,-71.09;Omate@-16.67,-70.98;Sandia@-14.32,-69.47
+guayaquil|EC|fr|1859-1859|Guayaquil@-2.19,-79.89;Machala@-3.26,-79.96;Babahoyo@-1.8,-79.53;Milagro@-2.13,-79.59;Santa Elena@-2.23,-80.86;Portoviejo@-1.05,-80.45;Manta@-0.95,-80.73;Jipijapa@-1.35,-80.58;Quevedo@-1.02,-79.46
+guayaquil|EC|qu|1859-1859|Quito@-0.23,-78.52;Latacunga@-0.93,-78.62;Ambato@-1.24,-78.62;Riobamba@-1.67,-78.65;Guaranda@-1.59,-79.0;Cuenca@-2.9,-79.0;Loja@-3.99,-79.2;Alausí@-2.2,-78.85;Ibarra@0.35,-78.12;Esmeraldas@0.96,-79.65;Santo Domingo@-0.25,-79.17;Cañar@-2.56,-78.94;Zaruma@-3.69,-79.61;Bahía de Caráquez@-0.6,-80.42
+walker|NI|wa|1856-1856|Rivas@11.44,-85.83;San Juan del Sur@11.25,-85.87;San Jorge@11.46,-85.8;Tola@11.44,-85.94
+walker|NI|ni|1856-1856|Granada@11.93,-85.95;Nandaime@11.76,-86.05;Masaya@11.97,-86.09;Jinotepe@11.85,-86.2;Juigalpa@12.1,-85.37;San Carlos@11.12,-84.78;Peñas Blancas@11.21,-85.61;Altagracia@11.57,-85.58
+kingitanga|NZ|k|1858-1869|Te Kūiti@-38.33,175.17;Ōtorohanga@-38.19,175.21;Taumarunui@-38.88,175.26;Kawhia@-38.07,174.82;Piopio@-38.47,175.02
+kingitanga|NZ|k|1858-1863|Te Awamutu@-38.01,175.32;Cambridge@-37.88,175.44;Hamilton@-37.79,175.28;Kihikihi@-38.04,175.34
+kingitanga|NZ|k|1858-1862|Ngāruawāhia@-37.67,175.15;Rangiriri@-37.43,175.13
+kingitanga|NZ|nz|1863-1869|Ngāruawāhia@-37.67,175.15;Rangiriri@-37.43,175.13
+kingitanga|NZ|nz|1864-1869|Te Awamutu@-38.01,175.32;Cambridge@-37.88,175.44;Hamilton@-37.79,175.28;Kihikihi@-38.04,175.34
+kingitanga|NZ|nz|1858-1869|Raglan@-37.8,174.88;Tuakau@-37.26,174.95;Auckland@-36.85,174.76;New Plymouth@-39.06,174.08;Whanganui@-39.93,175.05;Taupō@-38.69,176.07;Rotorua@-38.14,176.25;Tauranga@-37.69,176.17;Tūrangi@-38.99,175.81;Matamata@-37.81,175.77;Thames@-37.14,175.54;Mōkau@-38.7,174.62;Ohakune@-39.42,175.4;Whangamōmona@-39.14,174.74;Tokoroa@-38.22,175.87;Mercer@-37.28,175.05
+basoto|ZA|b|1840-1865|Ladybrand@-29.19,27.46;Ficksburg@-28.87,27.88;Clocolan@-28.91,27.57;Fouriesburg@-28.62,28.21;Wepener@-29.73,27.03;Hobhouse@-29.53,27.14;Zastron@-30.3,27.08;Tweespruit Leste@-29.25,27.25
+basoto|ZA|o|1840-1865|Bloemfontein@-29.12,26.21;Winburg@-28.52,27.01;Bethlehem@-28.23,28.31;Smithfield@-30.21,26.53;Rouxville@-30.42,26.84;Senekal@-28.32,27.62;Thaba Nchu@-29.21,26.84;Harrismith@-28.27,29.13;Marquard@-28.67,27.43;Dewetsdorp@-29.58,26.66;Reddersburg@-29.65,26.17;Excelsior@-28.94,27.06;Kestell@-28.31,28.7;Phuthaditjhaba@-28.53,28.82
+fezzan|LY|f|1840-1841|Murzuq@25.92,13.92;Sabha@27.04,14.43;Ubari@26.59,12.78;Brak@27.55,14.27;Zuwayla@26.17,15.13;Al Qatrun@24.93,14.63;Waddan@29.16,16.14;Hun@29.12,15.95;Tmassah@26.37,15.8
+fezzan|LY|o|1840-1841|Tripoli@32.89,13.19;Misrata@32.38,15.09;Mizda@31.45,12.98;Gharyan@32.17,13.02;Sirte@31.2,16.59;Awjila@29.11,21.29;Kufra@24.18,23.31;Ghadamis@30.13,9.5;Bani Walid@31.76,13.99;Zillah@28.55,17.56;Ghat@24.96,10.18;Shwayrif@29.99,14.27;Marada@29.22,19.2
