@@ -845,6 +845,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** first year that the ruler shows one by one (after the stops of 10 or 100 years) */
     val yearByYearFrom: Int get() = maxOf(data.yearlyFrom, (data.rulerSteps.maxOfOrNull { it[1] } ?: Int.MIN_VALUE) + 1)
     val rulerSize: Int get() = rulerItems.size
+    /** ruler item [years] away from the current year: there is no year 0, and a jump always leaves the current item */
+    fun rulerJump(years: Int): Int {
+        var y = year + years
+        if (skipsZero && (year < 0) != (y <= 0)) y += if (years > 0) 1 else -1
+        val from = rulerIndex(year)
+        val to = rulerIndex(y)
+        return (if (to == from) from + (if (years > 0) 1 else -1) else to).coerceIn(0, rulerItems.size - 1)
+    }
     fun rulerYear(i: Int): Int = rulerItems[i.coerceIn(0, rulerItems.size - 1)].first
     fun rulerIndex(y: Int): Int {
         val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
