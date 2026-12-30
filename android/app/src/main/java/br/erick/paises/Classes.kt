@@ -9,6 +9,8 @@ import android.content.Intent
 import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -116,39 +118,56 @@ internal fun openArticle(ctx: Context, c: Category) {
 
 private fun chipText(c: Category) = if (c.group == POWERS_GROUP) "Sob controle: ${c.label}" else c.label
 
-/** every class of the territory [name] (of [owner]) in [year]; a tap colours on the map all that share the class */
+/** every class of the territory [name] (of [owner]) in [year]; a tap colours on the map all that share the class.
+ *  [oneLine] (the closed card): a single line that scrolls sideways, so no row of chips is ever cut in half;
+ *  the empires and unions are left out of it, as the card names them in rows of their own */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-fun ClassChips(model: AppModel, name: String, owner: String?, year: Int) {
+fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine: Boolean = false) {
     if (!model.listsReady) return
     val mine = remember(name, owner, year) {
         val unit = YearUnit("", name, "blank", 0.0, 0.0, emptyList(), true, 0.0, false, 0, owner)
         // the specific ones first, the broad groups last
         model.categories.sortedBy { it.first == BIG_GROUP }.flatMap { it.second }.filter { it.matches(model.data, unit, year) }
     }
-    if (mine.isEmpty()) return
     val ctx = LocalContext.current
+    if (oneLine) {
+        val empires = remember(model.categories) { model.categories.filter { it.first == EMPIRES_GROUP }.flatMap { it.second }.map { it.id }.toSet() }
+        val line = mine.filter { it.id !in empires }
+        if (line.isEmpty()) return
+        Row(Modifier.fillMaxWidth().padding(top = Space.s).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(Space.s)) {
+            for (c in line) {
+                ClassChip(model, c)
+                if (model.isOn(c) && hasArticle(c)) SmallButton("Wikipédia") { openArticle(ctx, c) }
+            }
+        }
+        return
+    }
+    if (mine.isEmpty()) return
     Text("Classificações (toque para colorir o mapa)", color = TextC, fontSize = Type.label, fontWeight = FontWeight.Bold,
         modifier = Modifier.padding(top = Space.m, bottom = Space.s).semantics { heading() })
     FlowRow(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(Space.s), verticalArrangement = Arrangement.spacedBy(Space.s)) {
-        for (c in mine) {
-            val on = model.isOn(c)
-            Row(
-                Modifier.heightIn(min = Sizes.touch).clip(ButtonShape).background(if (on) Surface2 else Surface)
-                    .border(if (on) 2.dp else 1.dp, if (on) Gold else Line, ButtonShape)
-                    .toggleable(value = on, enabled = on || model.filters.size < MAX_CATS, role = Role.Checkbox) { model.toggleFilter(c) }
-                    .padding(horizontal = Space.m),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                if (on) {
-                    Box(Modifier.size(18.dp).clip(CircleShape).background(opaque(model.colorOf(c))), contentAlignment = Alignment.Center) { Ico(11.dp, Color.White) { check(it) } }
-                    Spacer(Modifier.width(Space.s))
-                }
-                Text(chipText(c), color = TextC, fontSize = Type.label, fontWeight = if (on) FontWeight.Bold else FontWeight.Normal)
-            }
-        }
+        for (c in mine) ClassChip(model, c)
     }
     for (c in mine) if (model.isOn(c) && hasArticle(c)) {
         SmallButton("Wikipédia: ${c.label}", Modifier.padding(top = Space.s)) { openArticle(ctx, c) }
+    }
+}
+
+@Composable
+private fun ClassChip(model: AppModel, c: Category) {
+    val on = model.isOn(c)
+    Row(
+        Modifier.heightIn(min = Sizes.touch).clip(ButtonShape).background(if (on) Surface2 else Surface)
+            .border(if (on) 2.dp else 1.dp, if (on) Gold else Line, ButtonShape)
+            .toggleable(value = on, enabled = on || model.filters.size < MAX_CATS, role = Role.Checkbox) { model.toggleFilter(c) }
+            .padding(horizontal = Space.m),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        if (on) {
+            Box(Modifier.size(18.dp).clip(CircleShape).background(opaque(model.colorOf(c))), contentAlignment = Alignment.Center) { Ico(11.dp, Color.White) { check(it) } }
+            Spacer(Modifier.width(Space.s))
+        }
+        Text(chipText(c), color = TextC, fontSize = Type.label, fontWeight = if (on) FontWeight.Bold else FontWeight.Normal)
     }
 }

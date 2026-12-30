@@ -36,6 +36,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -67,8 +68,8 @@ fun PlaceCard(model: AppModel) {
     var more by remember { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-    // closed it takes about a third of the screen, so the globe stays in sight; open, a little over half
-    val maxH = (LocalConfiguration.current.screenHeightDp * if (more) 0.52f else 0.34f).dp
+    // the most it may take (a short card takes less): closed, under half of the screen, so the globe stays in sight
+    val maxH = (LocalConfiguration.current.screenHeightDp * if (more) 0.56f else 0.46f).dp
 
     val owner = pk.owner
     // tapped in the first moments: what is still being read shows up when it arrives
@@ -102,10 +103,12 @@ fun PlaceCard(model: AppModel) {
         }
         // another place starts at its top
         val scroll = remember(point) { ScrollState(0) }
-        Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
-            if (lists) Empires(model, pk.name, year)
+        Box(Modifier.weight(1f, fill = false)) {
+        Column(Modifier.verticalScroll(scroll).padding(end = Space.s)) {
+            // closed: two rows of empire and unions at most, the rest with "Ver líderes e história"
+            if (lists) Empires(model, pk.name, year, if (more) Int.MAX_VALUE else 2)
             if (facts.isNotEmpty()) Facts(facts)
-            if (pk.known) ClassChips(model, pk.name, owner, year)
+            if (pk.known && more) ClassChips(model, pk.name, owner, year)
             if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
             if (more) {
                 if (people.isNotEmpty()) {
@@ -117,6 +120,11 @@ fun PlaceCard(model: AppModel) {
                 }
             }
         }
+        // fades out where there is more below, instead of a row cut dry
+        if (scroll.canScrollForward) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(20.dp).background(Brush.verticalGradient(listOf(Solid.copy(alpha = 0f), Solid))))
+        }
+        // closed: the classes in one line of their own, below what scrolls
+        if (pk.known && !more) Box(Modifier.padding(end = Space.s)) { ClassChips(model, pk.name, owner, year, oneLine = true) }
         // who ruled here stays in sight; what is above it scrolls
         if (more) {
             Section("Quem governou aqui")
@@ -137,7 +145,7 @@ fun PlaceCard(model: AppModel) {
 
 /** "Parte do Sacro Império Romano" and the unions and leagues of the place: a tap lights up the whole of it on the map */
 @Composable
-private fun Empires(model: AppModel, name: String, year: Int) {
+private fun Empires(model: AppModel, name: String, year: Int, max: Int) {
     val whole = model.pickedGroup(year)
     if (whole != null) {
         val n = remember(whole, year) { model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.distinctBy { it.name }.size }
@@ -151,7 +159,7 @@ private fun Empires(model: AppModel, name: String, year: Int) {
             model.partlyIn(name, year).map { it to "Só uma parte é ${it.ofName}" } +
             model.linksOf(name, year).map { it to "Grupo: ${it.name}" + if (it.hasPart(name, year)) " (só uma parte)" else "" }
     }
-    for ((g, text) in rows) Row(
+    for ((g, text) in rows.take(max)) Row(
         Modifier.fillMaxWidth().heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "mostrar tudo no mapa") { model.selectGroup(g) },
         verticalAlignment = Alignment.CenterVertically,
     ) {
