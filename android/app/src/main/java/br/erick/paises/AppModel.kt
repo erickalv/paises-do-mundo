@@ -233,6 +233,7 @@ private val DEP_RE = Regex("Colônia|Protetorado|mandato|tutela|dependente|vassa
 private val WAR_RE = Regex("ocupado|fantoche|guerra|revolta|disputado|dividido|em conquista|reivindicado", RegexOption.IGNORE_CASE)
 
 internal const val BIG_GROUP = "Grandes grupos"
+internal const val RELIGION_GROUP = "Religião"
 internal const val EMPIRES_GROUP = "Impérios e uniões"
 internal const val POWERS_GROUP = "Territórios controlados por"
 
@@ -267,7 +268,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(emp, name, unitTest = { u, y -> on(y).any { it.has(u.name, y) || it.hasPart(u.name, y) } }, present = { y -> on(y).isNotEmpty() }) { _, _, _ -> false }
     }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
-    val rel = "Religião"
+    val rel = RELIGION_GROUP
     val rs = data.religionValues()
     val rels = buildList {
         for ((fam, pre) in listOf("Cristianismo (todas as igrejas)" to "Cristianismo", "Islã (todos os ramos)" to "Islã"))

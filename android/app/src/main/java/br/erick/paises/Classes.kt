@@ -116,6 +116,9 @@ internal fun openArticle(ctx: Context, c: Category) {
     try { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://pt.m.wikipedia.org/wiki/" + Uri.encode(title.replace(' ', '_'))))) } catch (_: Exception) {}
 }
 
+/** how the two families of religions end ("Islã (todos os ramos)") */
+private val FAMILY = Regex("\\((todas as igrejas|todos os ramos)\\)$")
+
 private fun chipText(c: Category) = if (c.group == POWERS_GROUP) "Sob controle: ${c.label}" else c.label
 
 /** every class of the territory [name] (of [owner]) in [year]; a tap colours on the map all that share the class.
@@ -125,11 +128,12 @@ private fun chipText(c: Category) = if (c.group == POWERS_GROUP) "Sob controle: 
 @Composable
 fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine: Boolean = false) {
     if (!model.listsReady) return
-    val mine = remember(name, owner, year) {
-        val unit = YearUnit("", name, "blank", 0.0, 0.0, emptyList(), true, 0.0, false, 0, owner)
-        // the specific ones first, the broad groups last
-        model.categories.sortedBy { it.first == BIG_GROUP }.flatMap { it.second }.filter { it.matches(model.data, unit, year) }
-    }
+    val unit = remember(name, owner) { YearUnit("", name, "blank", 0.0, 0.0, emptyList(), true, 0.0, false, 0, owner) }
+    val all = remember(unit, year) { model.categories.flatMap { it.second }.filter { it.matches(model.data, unit, year) } }
+    // the card says each idea once: the broad groups ("Repúblicas", "Cristianismo (todas as igrejas)") stay in the list of
+    // "Classificar", and show here only while one of them is colouring the map
+    val oneReligion = all.count { it.group == RELIGION_GROUP } > 1
+    val mine = all.filter { c -> model.isOn(c) || c.group != BIG_GROUP && !(oneReligion && FAMILY.containsMatchIn(c.label)) }
     val ctx = LocalContext.current
     if (oneLine) {
         val empires = remember(model.categories) { model.categories.filter { it.first == EMPIRES_GROUP }.flatMap { it.second }.map { it.id }.toSet() }
