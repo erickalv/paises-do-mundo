@@ -226,11 +226,14 @@ private val DEP_RE = Regex("Colônia|Protetorado|mandato|tutela|dependente|vassa
     "Fortes|Condomínio|associado|Beilhique|Quedivato|Regência|administrado|Território sob|união pessoal|União pessoal", RegexOption.IGNORE_CASE)
 private val WAR_RE = Regex("ocupado|fantoche|guerra|revolta|disputado|dividido|em conquista|reivindicado", RegexOption.IGNORE_CASE)
 
+internal const val BIG_GROUP = "Grandes grupos"
+internal const val POWERS_GROUP = "Territórios controlados por"
+
 /** The categories of the History filter, in groups ("listas de listas"), from every form of state and system of government in the data. */
 fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     fun t(d: GeoData, n: String, y: Int) = d.kindOf(n, y) ?: ""
     fun g(d: GeoData, n: String, y: Int) = d.systemOf(n, y) ?: ""
-    val big = "Grandes grupos"
+    val big = BIG_GROUP
     val bigs = listOf(
         Category(big, "Monarquias") { d, n, y -> MON_RE.containsMatchIn(t(d, n, y)) || g(d, n, y).contains("onarquia") },
         Category(big, "Repúblicas") { d, n, y -> t(d, n, y).startsWith("República") },
@@ -248,7 +251,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         if (inHolyRomanEmpire(k, u.owner, y)) v == HRE else k != null && kindBase(k) == v
     }) { _, _, _ -> false }
     fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sysBase(it) } == v }
-    val ctl = "Territórios controlados por"
+    val ctl = POWERS_GROUP
     val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u, _ -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
     val rel = "Religião"
@@ -420,6 +423,15 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         return leaderCache
     }
+    /** head of state (when someone else) and effective ruler of a territory in the chosen year, for the card of the place */
+    fun rulers(unit: String): List<LeaderPerson> = listOfNotNull(person(unit, "h"), person(unit, "l"))
+    /** the ruler whose card is open (portrait, title and years go with the event card of kind "lead") */
+    var openPerson: LeaderPerson? = null
+        private set
+    fun openLeader(p: LeaderPerson, place: String, lon: Double, lat: Double) {
+        openPerson = p
+        eventCard = HistEvent(p.name, year, lon, lat, true, "lead", p.wiki, place)
+    }
     /** who held the post on 31 Dec of the chosen year, with the years of the term where the data shows them */
     private fun person(unit: String, key: String): LeaderPerson? {
         val spans = data.leaderSpans(unit, key)
@@ -513,6 +525,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
     fun closeCard() { picks.clear(); picksVersion++; styleVersion++ }
+    /** every category of the History filter, in groups; built once */
+    val categories by lazy { categoryGroups(data) }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())

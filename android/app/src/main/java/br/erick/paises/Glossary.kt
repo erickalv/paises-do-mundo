@@ -132,9 +132,9 @@ internal fun TermRow(label: String, value: String, place: String) {
         .clickable(role = Role.Button, onClickLabel = if (open) "fechar a explicação" else "explicar o termo") { open = !open }
         .semantics(mergeDescendants = true) { stateDescription = if (open) "explicação aberta" else "explicação fechada" }
     Column(Modifier.fillMaxWidth()) {
-        Row(Modifier.fillMaxWidth().then(tap).padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
-            Text(label, color = Muted, fontSize = Type.label, modifier = Modifier.weight(.44f))
-            Text(value, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.56f), textAlign = TextAlign.End)
+        Row(Modifier.fillMaxWidth().then(tap).padding(vertical = 7.dp).semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically) {
+            Text(label, color = Muted, fontSize = Type.label, modifier = Modifier.weight(.42f))
+            Text(value, color = TextC, fontSize = Type.note, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.58f), textAlign = TextAlign.End)
             if (help != null) {
                 Spacer(Modifier.width(Space.s))
                 Box(Modifier.size(18.dp).clip(CircleShape).background(if (open) Gold else Surface2).clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
@@ -143,6 +143,6 @@ internal fun TermRow(label: String, value: String, place: String) {
             }
         }
         if (open && help != null) Text(help, color = TextC, fontSize = Type.label, lineHeight = 18.sp,
-            modifier = Modifier.fillMaxWidth().clip(ButtonShape).background(Surface).padding(Space.s).semantics { liveRegion = LiveRegionMode.Polite })
+            modifier = Modifier.fillMaxWidth().padding(bottom = Space.s).clip(ButtonShape).background(Surface2).padding(Space.s).semantics { liveRegion = LiveRegionMode.Polite })
     }
 }

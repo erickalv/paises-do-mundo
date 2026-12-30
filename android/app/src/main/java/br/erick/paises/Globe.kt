@@ -195,9 +195,9 @@ private fun httpBytes(url0: String): ByteArray? {
 fun commonsThumb(file: String, px: Int, cacheDir: java.io.File?): Bitmap? {
     val name = file.replace(' ', '_')
     val h = md5hex(name)
-    val disk = cacheDir?.let { java.io.File(it, "lp/$h") }
-    if (disk != null && disk.isFile) BitmapFactory.decodeFile(disk.path)?.let { return it }
     val w = if (px <= 120) 120 else 250
+    val disk = cacheDir?.let { java.io.File(it, if (w == 120) "lp/$h" else "lp/$h-$w") }
+    if (disk != null && disk.isFile) BitmapFactory.decodeFile(disk.path)?.let { return it }
     val enc = java.net.URLEncoder.encode(name, "UTF-8").replace("+", "%20")
     val ext = name.substringAfterLast('.', "").lowercase()
     val suffix = when (ext) { "svg" -> ".png"; "tif", "tiff" -> ".jpg"; "jpg", "jpeg", "png", "gif", "webp" -> ""; else -> null }
@@ -209,7 +209,13 @@ fun commonsThumb(file: String, px: Int, cacheDir: java.io.File?): Bitmap? {
         bytes = try { httpBytes("https://commons.wikimedia.org/wiki/Special:FilePath/$enc?width=$w") } catch (_: Exception) { null }
         bmp = bytes?.let { BitmapFactory.decodeByteArray(it, 0, it.size) }
     }
-    if (bmp != null && bytes != null && disk != null) try { disk.parentFile?.mkdirs(); disk.writeBytes(bytes) } catch (_: Exception) {}
+    // written aside and renamed: the map and the card may ask for the same portrait at once
+    if (bmp != null && bytes != null && disk != null) try {
+        disk.parentFile?.mkdirs()
+        val tmp = java.io.File.createTempFile("lp", null, disk.parentFile)
+        tmp.writeBytes(bytes)
+        if (!tmp.renameTo(disk)) tmp.delete()
+    } catch (_: Exception) {}
     return bmp
 }
 
@@ -706,6 +712,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         strokeTop.color = (t.accent and 0x00FFFFFF) or (0x88 shl 24)
         // ruler cards: the same paper and ink as the rest of the app
         ldBg.color = (t.sheet and 0x00FFFFFF) or (0xF7 shl 24); ldName.color = t.text; ldSmall.color = t.muted
+        ldTitle.color = t.accent; ldLine.color = t.line; ldRing.color = t.line2
     }
 
     private val evFill = Paint(Paint.ANTI_ALIAS_FLAG)
@@ -1157,15 +1164,20 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     // ---------- ruler cards, as in the TimeMap atlas: a white card per territory, one row per person (portrait, name, title, years)
     private val ldBg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F7FFFFFF") }
-    private val ldShadow = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#1F000000") }
-    private val ldName = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#2A2A2A"); textSize = 12.5f * d }
-    private val ldSmall = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#7A7A7A"); textSize = 9.5f * d }
+    private val ldShadow = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#12000000") }
+    private val ldName = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#2A2A2A"); textSize = 13f * d; typeface = android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.BOLD) }
+    private val ldTitle = Paint(Paint.ANTI_ALIAS_FLAG).apply { textSize = 10.5f * d; typeface = android.graphics.Typeface.create("sans-serif-medium", android.graphics.Typeface.NORMAL) }
+    private val ldSmall = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#7A7A7A"); textSize = 10.5f * d }
+    private val ldLine = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = 1f * d }
+    private val ldRing = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.STROKE; strokeWidth = 1.5f * d }
+    private val ldClip = Path()
+    private val ldShaders = HashMap<Bitmap, android.graphics.BitmapShader>()
+    private val ldMatrix = android.graphics.Matrix()
     private val ldAvatar = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#D9D9D9") }
     private val ldAvatarFg = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#F4F4F4") }
     private val ldPath = Path()
     private val ldRect = RectF()
     private val photoPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
-    private val photoSrc = android.graphics.Rect()
     // portraits: read on six background threads, kept in memory for the session and on disk between sessions
     // (null = could not be read; tried again after 2 minutes); a portrait fades in when it arrives
     private val photos = HashMap<String, Bitmap?>()
@@ -1180,7 +1192,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 if (b != null || android.os.SystemClock.elapsedRealtime() - (photoFailedAt[file] ?: 0L) < 120_000L) return b
                 photos.remove(file)
             }
-            if (photos.size > 600) { photos.clear(); photoShownAt.clear() }
+            if (photos.size > 600) { photos.clear(); photoShownAt.clear(); ldShaders.clear() }
             if (!photoLoading.add(file)) return null
         }
         val px = (34 * d).toInt()
@@ -1202,20 +1214,35 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         return (a * 255).toInt()
     }
 
-    /** no portrait (or not read yet): a silhouette in warm greys, as TimeMap does; while loading it is a shade lighter */
-    private fun drawSilhouette(canvas: Canvas, x: Float, y: Float, av: Float, loading: Boolean) {
-        ldRect.set(x, y, x + av, y + av)
+    /** no portrait (or not read yet): a silhouette in the theme's greys; while loading it is a shade lighter */
+    private fun drawSilhouette(canvas: Canvas, cx: Float, cy: Float, r: Float, loading: Boolean) {
         val t = ui
         ldAvatar.color = if (loading) t.surf else t.surf2
         ldAvatarFg.color = (t.muted and 0x00FFFFFF) or ((if (loading) 0x40 else 0x80) shl 24)
-        canvas.drawRect(ldRect, ldAvatar)
-        val cx = x + av / 2
-        canvas.drawCircle(cx, y + av * 0.38f, av * 0.2f, ldAvatarFg)
-        canvas.save(); canvas.clipRect(ldRect)
-        ldRect.set(cx - av * 0.34f, y + av * 0.64f, cx + av * 0.34f, y + av * 1.25f)
+        canvas.drawCircle(cx, cy, r, ldAvatar)
+        canvas.drawCircle(cx, cy - r * 0.24f, r * 0.4f, ldAvatarFg)
+        ldClip.reset(); ldClip.addCircle(cx, cy, r, Path.Direction.CW)
+        canvas.save(); canvas.clipPath(ldClip)
+        ldRect.set(cx - r * 0.68f, cy + r * 0.28f, cx + r * 0.68f, cy + r * 1.5f)
         canvas.drawOval(ldRect, ldAvatarFg); canvas.restore()
-        ldRect.set(x, y, x + av, y + av)
     }
+
+    /** a portrait in a circle: a square crop from the top of the picture, where the face is */
+    private fun drawPortrait(canvas: Canvas, pic: Bitmap, cx: Float, cy: Float, r: Float, alpha: Int) {
+        val shader = ldShaders.getOrPut(pic) { android.graphics.BitmapShader(pic, android.graphics.Shader.TileMode.CLAMP, android.graphics.Shader.TileMode.CLAMP) }
+        val side = min(pic.width, pic.height)
+        val k = 2 * r / side
+        ldMatrix.setScale(k, k)
+        ldMatrix.postTranslate(cx - r - (pic.width - side) / 2 * k, cy - r)
+        shader.setLocalMatrix(ldMatrix)
+        photoPaint.shader = shader; photoPaint.alpha = alpha
+        canvas.drawCircle(cx, cy, r, photoPaint)
+        photoPaint.shader = null
+    }
+
+    /** [s] cut with "…" so it is not wider than [max] */
+    private fun fit(s: String, p: Paint, max: Float): String =
+        if (p.measureText(s) <= max) s else s.take(p.breakText(s, true, max - p.measureText("…"), null)).trimEnd() + "…"
 
     /** History: index in "placed" of the name drawn inside each territory, by its label point, so the ruler card of that
      *  territory sits just above its own name (and flag) instead of being hidden by it */
@@ -1223,7 +1250,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     private fun drawLeaders(canvas: Canvas, cards: List<LeaderCard>, placed: ArrayList<FloatArray>, withPhotos: Boolean) {
         val cam = host.cam
-        val av = 34 * d; val pad = 5 * d; val rowH = av + 2 * d
+        val av = 38 * d; val pad = 7 * d; val rowH = 44 * d; val textMax = 150 * d
+        val corner = min(ui.radius, 12) * d
         // ask for every portrait of the year at once (also cards hidden now), so they are ready when the map moves
         if (withPhotos) for (c in cards) for (p in c.people) p.photo?.let { photo(it) }
         // only a few cards on the whole globe, more as the map gets closer
@@ -1238,11 +1266,11 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             val own = ownLabel[c.lon to c.lat]
             // with its name on the map, the card's pointer touches the top of that name (or flag)
             val y = if (own != null) placed[own][1] + 8 * d else tmp[1].toFloat()
-            val names = c.people.map { p -> if (ldName.measureText(p.name) > 140 * d) p.name.take(20).trimEnd() + "…" else p.name }
-            val titles = c.people.map { p -> if (ldSmall.measureText(p.title) > 140 * d) p.title.take(26).trimEnd() + "…" else p.title }
-            val tw = c.people.indices.maxOf { i -> maxOf(ldName.measureText(names[i]), ldSmall.measureText(titles[i]), ldSmall.measureText(c.people[i].years)) }
-            val w = pad + av + 6 * d + tw + pad * 2
-            val h = pad * 2 + rowH * c.people.size - 2 * d
+            val names = c.people.map { p -> fit(p.name, ldName, textMax) }
+            val titles = c.people.map { p -> fit(p.title, ldTitle, textMax) }
+            val tw = c.people.indices.maxOf { i -> maxOf(ldName.measureText(names[i]), ldTitle.measureText(titles[i]), ldSmall.measureText(c.people[i].years)) }
+            val w = pad + av + 8 * d + tw + pad + 3 * d
+            val h = pad * 2 + rowH * c.people.size
             // the card sits above the label point, with a small pointer down to it
             val top = y - h - 16 * d
             // under the buttons at the side of the globe: a card that high stays to their left
@@ -1252,31 +1280,35 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             if (top < 0 || placed.withIndex().any { (k, b) -> k != own && box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue
             placed += box
             shown++
-            ldRect.set(left, top + 1.5f * d, left + w, top + h + 1.5f * d)
-            canvas.drawRoundRect(ldRect, 3 * d, 3 * d, ldShadow)
+            // a soft shadow in three steps (a blur is not drawn by the hardware canvas on every version)
+            for (k in 3 downTo 1) {
+                ldRect.set(left - k * d, top + (2 - k) * d, left + w + k * d, top + h + (k + 1) * d)
+                canvas.drawRoundRect(ldRect, corner + k * d, corner + k * d, ldShadow)
+            }
             ldRect.set(left, top, left + w, top + h)
-            canvas.drawRoundRect(ldRect, 3 * d, 3 * d, ldBg)
-            val ax = x.coerceIn(left + 10 * d, left + w - 10 * d)
-            ldPath.reset(); ldPath.moveTo(ax - 5 * d, top + h - 0.5f); ldPath.lineTo(ax + 5 * d, top + h - 0.5f); ldPath.lineTo(ax, top + h + 6 * d); ldPath.close()
+            canvas.drawRoundRect(ldRect, corner, corner, ldBg)
+            canvas.drawRoundRect(ldRect, corner, corner, ldLine)
+            val ax = x.coerceIn(left + corner + 7 * d, max(left + corner + 7 * d, left + w - corner - 7 * d))
+            ldPath.reset(); ldPath.moveTo(ax - 7 * d, top + h - d); ldPath.lineTo(ax + 7 * d, top + h - d); ldPath.lineTo(ax, top + h + 7 * d); ldPath.close()
             canvas.drawPath(ldPath, ldBg)
+            canvas.drawLine(ax - 7 * d, top + h, ax, top + h + 7 * d, ldLine)
+            canvas.drawLine(ax + 7 * d, top + h, ax, top + h + 7 * d, ldLine)
             c.people.forEachIndexed { i, p ->
                 val ry = top + pad + i * rowH
-                ldRect.set(left + pad, ry, left + pad + av, ry + av)
+                if (i > 0) canvas.drawLine(left + pad + av + 8 * d, ry, left + w - pad, ry, ldLine)
+                val cx = left + pad + av / 2
+                val cy = ry + rowH / 2
+                val r = av / 2
                 val pic = if (withPhotos) p.photo?.let { photo(it) } else null
-                if (pic == null || photoAlpha(p.photo!!) < 255) drawSilhouette(canvas, left + pad, ry, av, withPhotos && p.photo != null)
-                if (pic != null) {
-                    photoPaint.alpha = photoAlpha(p.photo!!)
-                    // square crop from the top of the portrait, where the face is
-                    val side = min(pic.width, pic.height)
-                    val sx = (pic.width - side) / 2
-                    photoSrc.set(sx, 0, sx + side, side)
-                    canvas.drawBitmap(pic, photoSrc, ldRect, photoPaint)
-                }
-                val tx = left + pad + av + 6 * d
-                canvas.drawText(names[i], tx, ry + 1 * d - ldName.ascent(), ldName)
-                canvas.drawText(titles[i], tx, ry + 16 * d - ldSmall.ascent(), ldSmall)
-                canvas.drawText(p.years, tx, ry + 26 * d - ldSmall.ascent(), ldSmall)
-                leaderHits += Triple(RectF(left, ry - pad / 2, left + w, ry + rowH), p, c)
+                val alpha = if (pic != null) photoAlpha(p.photo!!) else 0
+                if (alpha < 255) drawSilhouette(canvas, cx, cy, r, withPhotos && p.photo != null)
+                if (pic != null) drawPortrait(canvas, pic, cx, cy, r, alpha)
+                canvas.drawCircle(cx, cy, r, ldRing)
+                val tx = left + pad + av + 8 * d
+                canvas.drawText(names[i], tx, ry + 15.5f * d, ldName)
+                canvas.drawText(titles[i], tx, ry + 28 * d, ldTitle)
+                canvas.drawText(p.years, tx, ry + 40 * d, ldSmall)
+                leaderHits += Triple(RectF(left, if (i == 0) top else ry, left + w, if (i == c.people.lastIndex) top + h else ry + rowH), p, c)
             }
         }
     }

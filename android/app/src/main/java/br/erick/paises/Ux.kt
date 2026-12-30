@@ -158,7 +158,7 @@ private fun star(s: Float) = pathOf(s) {
     m(12f, 3f, it); l(14.6f, 8.8f, it); l(21f, 9.5f, it); l(16.2f, 13.8f, it); l(17.5f, 20f, it)
     l(12f, 16.8f, it); l(6.5f, 20f, it); l(7.8f, 13.8f, it); l(3f, 9.5f, it); l(9.4f, 8.8f, it); close()
 }
-private fun person(s: Float) = pathOf(s) { circle(12f, 8f, 4f, it); m(4f, 21f, it); cubicTo(5f * it, 14.5f * it, 19f * it, 14.5f * it, 20f * it, 21f * it) }
+internal fun person(s: Float) = pathOf(s) { circle(12f, 8f, 4f, it); m(4f, 21f, it); cubicTo(5f * it, 14.5f * it, 19f * it, 14.5f * it, 20f * it, 21f * it) }
 private fun pennant(s: Float) = pathOf(s) { m(5f, 21f, it); l(5f, 4f, it); l(18f, 4f, it); l(15f, 8f, it); l(18f, 12f, it); l(5f, 12f, it) }
 private fun letters(s: Float) = pathOf(s) { m(5f, 18f, it); l(12f, 5f, it); l(19f, 18f, it); m(8f, 13f, it); l(16f, 13f, it) }
 
@@ -405,78 +405,6 @@ private fun Layer(label: String, on: Boolean, icon: (Float) -> Path, onClick: ()
         ) { Ico(22.dp, if (on) OnGold else Ink) { icon(it) } }
         Spacer(Modifier.height(4.dp))
         Text(label, color = if (on) TextC else Muted, fontSize = Type.caption, maxLines = 1)
-    }
-}
-
-// ---------------------------------------------------------------- card of the tapped place
-@Composable
-fun PlaceCard(model: AppModel) {
-    val (point, pk) = model.cardPick() ?: return
-    val year = model.year
-    val data = model.data
-    // never more than about a third of the screen, so the globe stays in sight
-    val maxH = (LocalConfiguration.current.screenHeightDp * 0.32f).dp
-    var more by remember { mutableStateOf(false) }
-    var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
-    LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-
-    val owner = pk.owner
-    // tapped in the first moments: what is still being read shows up when it arrives
-    val lists = model.listsReady
-    val main = listOfNotNull(
-        (if (lists) data.kindOf(pk.name, year) else null)?.let { "Forma de Estado" to it },
-        (if (lists) data.systemOf(pk.name, year) else null)?.let { "Sistema de governo" to it },
-        owner?.let { if (it.first().isLowerCase()) "Situação" to it.replaceFirstChar { c -> c.uppercaseChar() } else "Pertence a" to it },
-    )
-    val rest = listOfNotNull(
-        (if (lists) data.headOf(pk.name, year) else null)?.let { (data.headTitleOf(pk.name, year) ?: "Chefe de Estado") to it },
-        (if (lists) data.leaderOf(pk.name, year) else null)?.let { (data.titleOf(pk.name, year) ?: "Líder") to it },
-        (if (lists) data.religionOf(pk.name, year) else null)?.let { "Religião" to it },
-        pk.period?.let { "No mapa" to it },
-    )
-    val rows = if (more) main + rest else main
-
-    Column(Modifier.fillMaxWidth().clip(SheetShape).background(Sheet).swallow().heightIn(max = maxH).padding(start = 16.dp, end = 10.dp, top = 6.dp, bottom = 4.dp)) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            val img = flagImage(pk.flag)
-            if (img != null) { Image(img, null, Modifier.size(width = 30.dp, height = 21.dp).clip(RoundedCornerShape(3.dp))); Spacer(Modifier.width(10.dp)) }
-            Column(Modifier.weight(1f)) {
-                val base = pk.name.substringBefore(" (").ifEmpty { "Sem informação neste ano" }
-                val note = if (base != pk.name) pk.name.substringAfter(" (").removeSuffix(")").replaceFirstChar { it.uppercaseChar() } else null
-                Text(base, color = TextC, fontSize = Type.heading, fontWeight = FontWeight.Bold, maxLines = 2, overflow = TextOverflow.Ellipsis, lineHeight = 21.sp)
-                if (note != null) Text(note, color = Muted, fontSize = Type.caption, lineHeight = 15.sp)
-            }
-            SmallButton(if (more) "Menos" else "Mais") { more = !more }
-            Spacer(Modifier.width(Space.xs))
-            IconAction("Fechar", { model.closeCard() }) { close(it) }
-        }
-        // who ruled here stays in sight; the rows above it scroll
-        Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState()).padding(end = 6.dp)) {
-            for ((k, v) in rows) TermRow(k, v, pk.name)
-            if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(vertical = 3.dp).semantics { liveRegion = LiveRegionMode.Polite })
-        }
-        if (more) {
-            Text("Quem governou aqui", color = TextC, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 6.dp, bottom = 6.dp))
-            val list = reigns
-            if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.height(48.dp))
-            else {
-                val now = list.indexOfLast { it.y0 <= year }
-                val state = rememberLazyListState()
-                LaunchedEffect(now, list) { if (now >= 0) state.scrollToItem((now - 1).coerceAtLeast(0)) }
-                LazyRow(state = state, horizontalArrangement = Arrangement.spacedBy(6.dp), modifier = Modifier.height(52.dp)) {
-                    items(list.size) { i ->
-                        val r = list[i]
-                        // the first name of the ruler has no known start
-                        val from = if (r.y0 <= data.histFrom) "antes" else if (r.openStart) "já em ${yearLabel(r.y0)}" else yearLabel(r.y0)
-                        Column(Modifier.width(104.dp).clickable(onClickLabel = "ir para ${yearLabel(r.y0)}") { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
-                            Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Line))
-                            Text(from, color = if (i == now) Gold else TextC, fontSize = Type.caption, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 3.dp))
-                            Text(r.name, color = Muted, fontSize = Type.micro, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                        }
-                    }
-                }
-            }
-        }
     }
 }
 
