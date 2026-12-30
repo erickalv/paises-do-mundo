@@ -213,7 +213,7 @@ fun commonsThumb(file: String, px: Int, cacheDir: java.io.File?): Bitmap? {
     // written aside and renamed: the map and the card may ask for the same portrait at once
     if (bmp != null && bytes != null && disk != null) try {
         disk.parentFile?.mkdirs()
-        val tmp = java.io.File.createTempFile("lp", null, disk.parentFile)
+        val tmp = java.io.File.createTempFile("lpt", null, disk.parentFile)
         tmp.writeBytes(bytes)
         if (!tmp.renameTo(disk)) tmp.delete()
     } catch (_: Exception) {}

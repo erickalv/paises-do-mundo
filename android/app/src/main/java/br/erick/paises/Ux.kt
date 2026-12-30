@@ -291,7 +291,11 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
             }
         }
         Spacer(Modifier.height(2.dp))
-        BoxWithConstraints(Modifier.fillMaxWidth()) {
+        // no animation through 100 years
+        fun jump(years: Int) { model.playing = false; scope.launch { val i = model.rulerJump(years); state.scrollToItem(i, offsetOf(i)) } }
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        JumpButton(right = false, enabled = model.rulerIndex(model.year) > 0, year = yearLabel(model.year)) { jump(-100) }
+        BoxWithConstraints(Modifier.weight(1f)) {
             val half = maxWidth / 2 - 8.dp
             LazyRow(state = state, flingBehavior = fling, contentPadding = PaddingValues(horizontal = half), modifier = Modifier.fillMaxWidth()) {
                 items(n) { i ->
@@ -302,7 +306,30 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
             }
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(26.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
         }
+        JumpButton(right = true, enabled = model.rulerIndex(model.year) < n - 1, year = yearLabel(model.year)) { jump(100) }
+        }
     }
+}
+
+/** « or » at the ends of the ruler: jumps 100 years. Quiet on purpose: no background, so the screen does not get fuller */
+@Composable
+private fun JumpButton(right: Boolean, enabled: Boolean, year: String, onClick: () -> Unit) {
+    Column(
+        Modifier.size(48.dp).clip(CircleShape)
+            .clickable(enabled = enabled, role = Role.Button, onClick = onClick)
+            // the year as state: a screen reader says where the jump landed
+            .semantics { contentDescription = if (right) "Avançar 100 anos" else "Voltar 100 anos"; stateDescription = year },
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+    ) {
+        val tint = if (enabled) Muted else Muted.copy(alpha = 0.35f)
+        Ico(18.dp, tint) { doubleChevron(it, right) }
+        Text("100", color = tint, fontSize = Type.micro, maxLines = 1, modifier = Modifier.clearAndSetSemantics {})
+    }
+}
+
+private fun doubleChevron(s: Float, right: Boolean) = pathOf(s) {
+    if (right) { m(5f, 5f, it); l(12f, 12f, it); l(5f, 19f, it); m(12f, 5f, it); l(19f, 12f, it); l(12f, 19f, it) }
+    else { m(19f, 5f, it); l(12f, 12f, it); l(19f, 19f, it); m(12f, 5f, it); l(5f, 12f, it); l(12f, 19f, it) }
 }
 
 /** ‹ or ›: a tap moves one stop; holding keeps moving, then ten stops at a time */

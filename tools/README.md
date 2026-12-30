@@ -74,6 +74,14 @@ Mudança só de código Kotlin, documentação ou `tools/` que não muda os asse
 
 As partes de países divididos precisam manter os mesmos pontos de fronteira dos vizinhos, senão a linha some (`restorePoints` em `build-data.mjs` e `split_regions.py`).
 
+## Impérios agrupados
+Que Estados formam cada império, ano a ano, está em `tools/grupos/regras.txt` (motivos em `docs/decisoes/2026-12-30-imperios-agrupados.md`).
+Depois de **cada publicação de `hist2.bin`/`hist2.json`**, na raiz do repositório e nesta ordem:
+1. `python3 tools/grupos/gera.py`: escreve `assets/grupos.json`. Com algum `ERRO` não escreve nada: corrigir a regra (nome que mudou, anos sem o Estado). `aviso` não impede.
+2. `python3 tools/grupos/cores.py` e `gera.py` outra vez: a cor de cada império, a que menos se repete nos vizinhos (~10 s). Só quando os grupos mudarem.
+3. `python3 tools/grupos/corta.py`: acrescenta ao `hist2.bin` o limite dentro dos territórios que ficam só em parte num império (~55 s). Pode repetir; `--sem` devolve o arquivo original. **Para emendar ou comparar blocos, usar o arquivo sem os cortes.**
+4. `python3 tools/grupos/confere.py PASTA_DAS_FONTES`: cruza com a Cliopatria e o OpenHistoricalMap de 10 em 10 anos.
+
 ## Cores do mapa
 
 Amarelo e laranja são só do território tocado (`pick`) e dos que dependem dele (`sub`). Mudou alguma cor do globo em `Themes.kt`:

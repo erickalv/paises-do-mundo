@@ -236,11 +236,14 @@ private val DEP_RE = Regex("Colônia|Protetorado|mandato|tutela|dependente|vassa
     "Fortes|Condomínio|associado|Beilhique|Quedivato|Regência|administrado|Território sob|união pessoal|União pessoal", RegexOption.IGNORE_CASE)
 private val WAR_RE = Regex("ocupado|fantoche|guerra|revolta|disputado|dividido|em conquista|reivindicado", RegexOption.IGNORE_CASE)
 
+internal const val BIG_GROUP = "Grandes grupos"
+internal const val POWERS_GROUP = "Territórios controlados por"
+
 /** The categories of the History filter, in groups ("listas de listas"), from every form of state and system of government in the data. */
 fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     fun t(d: GeoData, n: String, y: Int) = d.kindOf(n, y) ?: ""
     fun g(d: GeoData, n: String, y: Int) = d.systemOf(n, y) ?: ""
-    val big = "Grandes grupos"
+    val big = BIG_GROUP
     val bigs = listOf(
         Category(big, "Monarquias") { d, n, y -> MON_RE.containsMatchIn(t(d, n, y)) || g(d, n, y).contains("onarquia") },
         Category(big, "Repúblicas") { d, n, y -> t(d, n, y).startsWith("República") },
@@ -259,7 +262,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         if (inHolyRomanEmpire(k, u.owner, y)) v == HRE else k != null && kindBase(k) == v
     }) { _, _, _ -> false }
     fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sys(it) } == v }
-    val ctl = "Territórios controlados por"
+    val ctl = POWERS_GROUP
     val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u, _ -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
     val rel = "Religião"
@@ -527,6 +530,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
     fun closeCard() { clearPicks(); styleVersion++ }
+    /** every category of the History filter, in groups; built once */
+    val categories by lazy { categoryGroups(data) }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())
@@ -768,7 +773,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     private fun pickedWhole(g: Group, y: Int): Picked {
         // com ficha própria no mapa, vale ela (governo, líderes, período); sem ela, só o nome
-        val u = mainOf(g, y)
+        val u = if (g.link) null else mainOf(g, y)
         val pk = if (u != null) Picked(u.name, u.flag, u.owner, WHOLE_CODE + g.index, emptySet()) else Picked(g.name, "blank", null, WHOLE_CODE + g.index, emptySet())
         if (u != null) doubleArrayOf(u.lon, u.lat, -1.0).let { at -> pk.period = periodText(at, pk, y) }
         return pk
@@ -894,6 +899,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** first year that the ruler shows one by one (after the stops of 10 or 100 years) */
     val yearByYearFrom: Int get() = maxOf(data.yearlyFrom, (data.rulerSteps.maxOfOrNull { it[1] } ?: Int.MIN_VALUE) + 1)
     val rulerSize: Int get() = rulerItems.size
+    /** ruler item [years] away from the current year: there is no year 0, and a jump always leaves the current item */
+    fun rulerJump(years: Int): Int {
+        var y = year + years
+        if (skipsZero && (year < 0) != (y <= 0)) y += if (years > 0) 1 else -1
+        val from = rulerIndex(year)
+        val to = rulerIndex(y)
+        return (if (to == from) from + (if (years > 0) 1 else -1) else to).coerceIn(0, rulerItems.size - 1)
+    }
     fun rulerYear(i: Int): Int = rulerItems[i.coerceIn(0, rulerItems.size - 1)].first
     fun rulerIndex(y: Int): Int {
         val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
@@ -1026,6 +1039,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun goToGroup(g: Group, host: GlobeHost) {
         val y = g.years.map { year.coerceIn(it.first, it.last) }.filter { g in data.empiresOn(it) }.minByOrNull { kotlin.math.abs(it - year) }
             ?: g.years.flatMap { it }.sortedBy { kotlin.math.abs(it - year) }.firstOrNull { g in data.empiresOn(it) }
+        // fora dos anos do grupo, o território de mesmo nome (Reino da França depois de 1531), se estiver mais perto do ano da régua
+        val alone = data.territories.firstOrNull { it.name == g.name }
+        if (y != null && alone != null && alone.years.minOf { kotlin.math.abs(year.coerceIn(it.first, it.last) - year) } < kotlin.math.abs(y - year)) { goToTerritory(alone, host); return }
         // sem dois territórios dele num mesmo ano, vale o próprio território
         if (y == null) { data.territories.firstOrNull { it.name in g.main || it.name in g.members }?.let { goToTerritory(it, host) }; return }
         if (y != year) { year = y; jumpTo = y }
@@ -1281,8 +1297,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val empires = data.empiresOn(y)
         val whole = pickedGroup(y)
         if (histLabels) for (g in empires.keys) if (g != whole) {
-            val at = placeOf(g, y)
             val u = mainOf(g, y)
+            if (pks.any { it.second.name == g.name || it.second.name == u?.name }) continue   // o nome já está onde foi tocado
+            val at = placeOf(g, y)
             out += LabelItem("g:${g.id}", g.name, u?.flag ?: "blank", at[0], at[1], at[2], false, top = false, missed = true, years = if (u?.name == g.name) yearsOf(u, y) else null, span = -1)
         }
         fun span(u: YearUnit) = if (data.groups.of(u.name, y)?.let { it in empires } == true) 1 else 0

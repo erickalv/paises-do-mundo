@@ -239,7 +239,7 @@ class GeoData(ctx: Context) {
             groups.of(u.name, y)?.let { m.getOrPut(it) { ArrayList() } += u }
             for (g in groups.partly(u.name, y)) m.getOrPut(g) { ArrayList() } += u
         }
-        m.filterValues { it.size > 1 }.also { grouped.put(y, it) }
+        m.filter { (g, us) -> us.size > 1 && us.any { g.has(it.name, y) } }.also { grouped.put(y, it) }
     }
 
     // ---------- formato novo ----------

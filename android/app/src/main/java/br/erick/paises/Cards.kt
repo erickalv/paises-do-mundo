@@ -103,7 +103,9 @@ fun PlaceCard(model: AppModel) {
         // another place starts at its top
         val scroll = remember(point) { ScrollState(0) }
         Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
+            if (lists) Empires(model, pk.name, year)
             if (facts.isNotEmpty()) Facts(facts)
+            if (pk.known) ClassChips(model, pk.name, owner, year)
             if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
             if (more) {
                 if (people.isNotEmpty()) {
@@ -130,6 +132,36 @@ fun PlaceCard(model: AppModel) {
         ) {
             Text(if (more) "Ver menos" else "Ver líderes e história", color = Gold, fontSize = Type.label, fontWeight = FontWeight.Bold)
         }
+    }
+}
+
+/** "Parte do Sacro Império Romano" and the unions and leagues of the place: a tap lights up the whole of it on the map */
+@Composable
+private fun Empires(model: AppModel, name: String, year: Int) {
+    val whole = model.pickedGroup(year)
+    if (whole != null) {
+        val n = remember(whole, year) { model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.distinctBy { it.name }.size }
+        val what = if (n == 1) "1 território no mapa" else "$n territórios no mapa"
+        Text(if (name == whole.name) "Conjunto inteiro: $what" else "${whole.name}, conjunto inteiro: $what", color = TextC, fontSize = Type.label,
+            modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
+        return
+    }
+    val rows = remember(name, year) {
+        val g = model.empireOf(name, year)
+        listOfNotNull(g?.let {
+            it to when {
+                it.isMain(name, year) -> "Ver com todos os territórios"
+                model.partlyIn(name, year) -> "Só uma parte é ${it.ofName}"
+                else -> "Parte ${it.ofName}"
+            }
+        }) + model.linksOf(name, year).map { it to "Grupo: ${it.name}" }
+    }
+    for ((g, text) in rows) Row(
+        Modifier.fillMaxWidth().heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "mostrar tudo no mapa") { model.selectGroup(g) },
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(text, color = Gold, fontSize = Type.label, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+        Ico(16.dp, Muted) { chevron(it, true) }
     }
 }
 
