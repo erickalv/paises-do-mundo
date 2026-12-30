@@ -1,0 +1,54 @@
+# Correções da forma de governo/situação (campo "t") que o app mostra, anos 1000-2026.
+# nome (regex) | texto atual (regex, texto inteiro) | texto novo | anos | troca na descrição (opcional: antes => depois)
+# A primeira linha que casa vale. "=" no texto novo: a forma que está no próprio nome (Reino, Ducado, Condado...).
+^Reino de (Champaner|Nan|Phrae)\b | Principado | Reino | *
+^Condado de (Lippe|Waldeck|Mirandola) | Principado | Condado | *
+^Marquesado de Massa e Carrara | Principado | Marquesado | *
+^Marquesado de Ferrara, Módena e Reggio | Estado independente | Marquesado | *
+^Sultanato de Ternate$ | Colônia | Sultanato | *
+^Império Zande | Reino|Monarquia | Império | *
+^Império Mongol$ | Canato | Império | *
+^Reino de Pagan$ | Império | Reino | *
+^Ilcanato$ | Estado independente|Monarquia | Canato | *
+^Coroa de Aragão | Estado independente|Monarquia | Conjunto de reinos | *
+^Yuan do Norte$ | Estado independente | Canato (Yuan do Norte) | *
+^Terras dos Habsburgo \(Áustria\) | Estado independente | Ducados do Sacro Império Romano | *
+^Islândia$ | Estado independente | Território dependente (Noruega) | 1262-1274
+^Circássia | Estado independente | Povos e chefias independentes | *
+^Estados da Trégua \(tratados | Reino | Xeicados | *
+^Tana \(colônias | Domínio | Colônias | *
+^Cochinchina \(senhores Nguyễn | Monarquia | Senhorio | 1600-1801
+^Sind \(dinastia Samma | Monarquia | Sultanato | *
+^(Fergana \(timúridas|Corásmia \(dinastia Sufi) | Monarquia | Principado | *
+^Corásmia \(Mamúnidas | Estado independente | Emirado | *
+^Azov.*otoman | Domínio | Fortaleza otomana | *
+^Coroa de Castela | Estado independente|Monarquia | Reino | *
+^Banato da Bósnia | Estado independente | Banato | *
+^Comuna de Milão | Estado independente | Comuna | *
+^Taifa de | Estado independente | Taifa | *
+^Atabegado de Samtskhe | Estado independente | Principado | *
+^Condado de Trípoli$ | Estado cruzado | Condado (Estado cruzado) | *
+^Reino de Jerusalém | Estado cruzado | Reino (Estado cruzado) | *
+^Reino de Mirambo | Estado de conquista | Reino | *
+^Champa \(Panduranga | Estado independente|Monarquia | Reino | *
+^República de Salé | Cidade autônoma | República | *
+^Cidades-Estado suaílis | Reinos e chefias locais | Cidades-Estado | *
+^Confederação Fante | Confederação de povos | Confederação | *
+^Chefias do oeste do Punjab|^Chefias de Saurashtra | Principados?|Principados e.* | Chefias | *
+^Chefias (bushongs|merinas|do Chari) | Reinos?|Sultanato | Chefias | *
+^Cidade Livre Imperial de Mulhouse | República | Cidade livre imperial | *
+^(Sukhothai|Reino de Sukhothai|Reino de Butua|Reino do Ndongo) | - | Reino | *
+^Canato Cazaque$ | - | Canato | *
+^(Kubéwa|Tinigua|Eries$|Gran Chaco|Esse ejja|Pacahuara) | - | Povos indígenas | *
+^Alto Egito \(mamelucos | - | Governo de fato | *
+^Đại Việt \(dinastia Lê\)$ | Monarquia | Governo rebelde | 1400-1426
+^Đại (Việt|Ngu)|^Vietnã \((dinastia )?(Nguyễn|Tây Sơn) | Monarquia | Império | *
+. | Revolta | Governo rebelde | *
+^(Reino|Ducado|Grão-Ducado|Arquiducado|Condado|Principado|Margraviato|Landgraviato|Marquesado|Senhorio|Emirado|Sultanato|Canato|Imamato|Império|Condados|Principados|Reinos|Ducados)\b | Monarquias? | = | *
+
+# Descrições ("pertence a") trocadas junto: "D | nome exato | anos | texto novo"
+D | Cochinchina (senhores Nguyễn) | 1600-1777 | senhores Nguyễn, que governavam o sul em nome dos imperadores da dinastia Lê
+D | Islândia | 1262-1274 | Reino da Noruega, a quem os chefes islandeses juraram obediência entre 1262 e 1264
+D | Đại Việt (dinastia Lê) | 1400-1426 | revolta de Lê Lợi contra a ocupação Ming; venceu em 1427 e fundou a dinastia Lê em 1428
+# Religião errada na ficha: "R | nome (regex) | texto atual | texto certo"
+R | ^Reino da Etiópia \(fim da dinastia axumita|^Xoa \(|^Etiópia \(ocupação do Sultanato de Adal | Cristianismo ortodoxo | Cristianismo ortodoxo oriental

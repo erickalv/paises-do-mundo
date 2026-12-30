@@ -82,6 +82,11 @@ Depois de **cada publicação de `hist2.bin`/`hist2.json`**, na raiz do reposit�
 3. `python3 tools/grupos/corta.py`: acrescenta ao `hist2.bin` o limite dentro dos territórios que ficam só em parte num império (~55 s). Pode repetir; `--sem` devolve o arquivo original. **Para emendar ou comparar blocos, usar o arquivo sem os cortes.**
 4. `python3 tools/grupos/confere.py PASTA_DAS_FONTES`: cruza com a Cliopatria e o OpenHistoricalMap de 10 em 10 anos.
 
+## Classificações do mapa novo (forma de governo e religião)
+Depois de cada publicação de `hist2.json` (motivos em `docs/decisoes/2026-12-30-classificacoes-1000-2026.md`):
+1. `python3 tools/formato2/efet.py tipos`: nomes que não combinam com a forma de governo mostrada (`SEM` = sem forma, `FORA` = fora das categorias do app). Correções em `tools/formato2/tipos.txt`, aplicadas com `python3 tools/formato2/tipos.py --grava`.
+2. `python3 tools/formato2/relgap.py --grava`: preenche os anos sem religião; ler `/tmp/relgap/feito.txt` e `nada.txt`. Regras novas em `tools/religion/rules-novo.txt`.
+
 ## Cores do mapa
 
 Amarelo e laranja são só do território tocado (`pick`) e dos que dependem dele (`sub`). Mudou alguma cor do globo em `Themes.kt`:
