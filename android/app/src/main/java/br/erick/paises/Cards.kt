@@ -76,8 +76,9 @@ fun PlaceCard(model: AppModel) {
     var more by remember(point) { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-    // open, a little over half of the screen at most; the small size is as tall as its three lines
-    val maxH = (LocalConfiguration.current.screenHeightDp * 0.55f).dp
+    // open, a bit over a third of the screen at most: with the ruler under it, the globe keeps a useful size;
+    // the small size is as tall as its three lines
+    val maxH = (LocalConfiguration.current.screenHeightDp * 0.38f).dp
     val pull = with(LocalDensity.current) { 24.dp.toPx() }
     var dragged by remember { mutableFloatStateOf(0f) }
 
@@ -147,12 +148,12 @@ fun PlaceCard(model: AppModel) {
                         for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
                     }
                 }
+                // everything scrolls together: a part held in sight below squeezed the rows above it into an empty strip
+                Section("Quem governou aqui")
+                val list = reigns
+                if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
+                else Reigns(model, list)
             }
-            // who ruled here stays in sight; what is above it scrolls
-            Section("Quem governou aqui")
-            val list = reigns
-            if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
-            else Reigns(model, list)
         }
     }
 }
