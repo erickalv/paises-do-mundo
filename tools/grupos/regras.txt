@@ -32,6 +32,13 @@ principal: Sacro Império Romano
 - 1201-1224 | Principado-Bispado de Lübeck
 # Pomerânia: polonesa até 1180, imperial em 1181 (Lübeck), dinamarquesa em 1185, imperial de novo depois de Bornhöved (1227)
 - 1000-1180 | Ducado da Pomerânia
+# reino da Borgonha até a coroação de Conrado II (1033) e a derrota de Odo de Blois (1034): grupo próprio; Basileia passou a Henrique II em 1006
+- 1000-1033 | Arcebispado de Lyon; ~Franco-Condado \(.*; Condado de Saboia; Condado de Genebra; Condado de Albon (delfins do Viennois); Condado de Orange;
+  ~Condado da Provença \(.*; Principado-Bispado de Genebra; Principado-Bispado de Lausanne; Valais (bispado de Sion)
+- 1000-1005 | Bispado da Basileia
+# 1000–1049: titulares das marcas, dos ducados e dos condados. Fora: a Boêmia ocupada em 1003 e o rei rival Arduíno de Ivrea (1002–1003)
++ 1000-1049 | ~Ducado da Baviera \(.*; ~Condado de Luxemburgo \(.*; ~Marca da Estíria \(.*; ~Marca da Áustria \(.*; ~Marca de Meissen \(.*; ~Marca da Toscana \(.*;
+  ~Terras dos Canossa \(.*; Toscana e Canossa (Bonifácio III); Marca de Turim (Arduinici); Turíngia (condes locais); Turíngia (condes ludovíngios); Marca da Lusácia; Bispado da Basileia
 # Tratado de Basileia (22/set/1499): os confederados e os associados saem de fato do Império
 - 1499-1805 | Antiga Confederação Suíça; Três Ligas (Grisões); Valais (bispado de Sion e as sete dezenas); Condado de Neuchâtel; Cidade Livre Imperial de Basileia; Cidade Livre Imperial de Schaffhausen
 # Tratado de Nuremberg (26/ago/1542): a Lorena passa a "livre e não incorporável"; Bar dependia da coroa da França na margem oeste do Mosa
@@ -243,7 +250,7 @@ principal: Reino da França
 + 987-999 | Condado de Flandres; Condado de Toulouse; Ducado da Aquitânia; Ducado da Normandia; Ducado da Bretanha
 # fora: tudo o que era do rei da Inglaterra (Normandia desde 1066, Império Angevino, Guiena, Calais, Ponthieu…), a França rival de Henrique VI,
 # Navarra, Montpellier (de Maiorca), Bearn soberano desde 1347 e a Bretanha de Artur I e Godofredo sob os Plantagenetas (1166–1205)
-+ 1000-1065 | Ducado da Normandia (Guilherme, o Conquistador)
++ 1000-1065 | ~Ducado da Normandia \(.*
 - 1166-1205 | ~Ducado da Bretanha \(.*
 + 1000-1531 | ~Ducado da Bretanha( \(.*)?; Bretanha (disputada entre Blois e Montfort); Bretanha (ocupação francesa)
 + 1000-1531 | ~Condado de Toulouse \(.*; Condados de Carcassonne e Béziers; Carcassonne e Béziers (Trencavel); Terras de Simão de Montfort; Terras de Amaury de Montfort
@@ -270,7 +277,9 @@ principal: ~Polônia \(.*; Reino da Polônia (Przemysl II)
 # terras dos filhos e netos de Yaroslav; Polotsk (dinastia própria), Minsk, Vitebsk e Peremyshl ficam separados
 principal: ~Rus de Kiev \(.*; Grão-Principado de Kiev (Rus de Kiev)
 + 882-999 | Principado de Novgorod (Rus de Kiev); Chernigov (Rus de Kiev); Rostov-Suzdal (Rus de Kiev); Smolensk (Rus de Kiev); Volínia e Cidades de Cherven (Rus de Kiev)
-+ 1054-1131 | ~Smolensk \(.*; Volínia (Igor Yaroslavich); Volínia (Davi Igorevich); ~Terras de (Sviatoslav|Vsevolod|Vladimir Monômaco)( \(.*)?; Chernigov e Novgorod-Severski; Principado da Volínia; Principado de Smolensk; Principado de Murom; Grão-Principado de Riazã; Pskov (autônoma, sob Novgorod)
++ 1000-1131 | Pskov (autônoma, sob Novgorod); ~Tmutarakan \(.*; Principado de Chernigov (Mstislav)
+# Novgorod de Yaroslav em 1015 e 1018 fica separada: lado rival na guerra pela sucessão
++ 1054-1131 | ~Smolensk \(.*; Volínia (Igor Yaroslavich); Volínia (Davi Igorevich); ~Terras de (Sviatoslav|Vsevolod|Vladimir Monômaco)( \(.*)?; Chernigov e Novgorod-Severski; Principado da Volínia; Principado de Smolensk; Principado de Murom; Grão-Principado de Riazã
 
 [japao] Japão | 1467-1589
 # período Sengoku: os domínios dos daimios, todos sob o imperador e o xogunato Ashikaga; os ainus ficam fora
@@ -301,14 +310,19 @@ principal: Império Otomano
 + 1517-1804 | Egito (eialete otomano)
 + 1517-1884 | Egito (beis mamelucos, eialete otomano); Xerifado de Meca (Império Otomano); Tripolitânia otomana; Eialete de Baçorá (casa de Afrasiab); Iraque (mamelucos de Bagdá, vassalos otomanos); Rumélia Oriental (província autônoma otomana); Zeila (vilaiete otomano do Iêmen); Trípoli (Ali Burghul, governador otomano)
 
-[leao] Reino de Leão e Castela | 1096-1138
-principal: ~Leão e Castela \(.*
-+ 1096-1138 | ~Condado Portucalense \(.*
+[leaoantigo] Reino de Leão | 1000-1036
+principal: ~Reino de Leão \((Afonso V|Bermudo III)\); Leão (tomada por Sancho III de Pamplona)
+# os condes de Castela já agiam por conta própria: ficam separados
++ 1000-1036 | Condado Portucalense
 
-[seljucida] Império Seljúcida | 1050-1117
+[leao] Reino de Leão e Castela | 1037-1138
+principal: ~Leão e Castela \(.*
++ 1037-1138 | ~Condado Portucalense( \(.*)?
+
+[seljucida] Império Seljúcida | 1042-1117
 principal: ~Império Seljúcida \(.*
 # apanágios da família e cidades de governadores do sultão; Kerman, Rum e os vassalos com dinastia própria ficam separados
-+ 1050-1117 | Khorasan (Chaghri Beg); Khorasan (Alp Arslan); Khorasan (Sanjar, malique seljúcida); Alepo (governadores seljúcidas); Antioquia (Yaghi-Siyan, emir seljúcida); Mosul (governadores seljúcidas); Damasco e Palestina (Tutush)
++ 1042-1117 | Khorasan (Chaghri Beg); Khorasan (Alp Arslan); Khorasan (Sanjar, malique seljúcida); Alepo (governadores seljúcidas); Antioquia (Yaghi-Siyan, emir seljúcida); Mosul (governadores seljúcidas); Damasco e Palestina (Tutush)
 
 [mongol] Império Mongol | 1242-1294
 principal: Império Mongol
@@ -448,8 +462,11 @@ principal:
 principal: Frância Ocidental
 + 843-986 | Ducado da Aquitânia; Ducado da Normandia; Condado de Barcelona; Condado de Rossilhão; Lotaríngia (Frância Ocidental)
 
-[reinoborgonha] Reino da Borgonha | 888-999
-principal:
+[reinoborgonha] Reino da Borgonha | 888-1033
+principal: ~Reino da Borgonha \((Rodolfo III|disputado).*
++ 1000-1033 | Arcebispado de Lyon; ~Franco-Condado \(.*; Condado de Saboia; Condado de Genebra; Condado de Albon (delfins do Viennois); Condado de Orange;
+  ~Condado da Provença \(.*; Principado-Bispado de Genebra; Principado-Bispado de Lausanne; Valais (bispado de Sion)
++ 1000-1005 | Bispado da Basileia
 + 888-999 | Genebra (Reino da Borgonha); Franco-Condado (Reino da Borgonha)
 + 933-999 | Saboia e Nice (reinos da Borgonha e da Provença); Condado da Provença
 
@@ -459,7 +476,9 @@ principal: Império Samânida
 
 [gaznevida] Império Gaznévida | 977-1048
 principal: Império Gaznévida
-+ 977-1048 | ~(Gazni e Cabul|Herat|Baluchistão) \(Império Gaznévida\); Corásmia (gaznévida)
++ 977-1048 | ~(Gazni e Cabul|Herat|Baluchistão) \(Império Gaznévida\)
+# general posto por Mahmud em 1017; o filho Harun se declarou independente em 1034
++ 1017-1033 | Corásmia (Altuntash e filhos, vassalos de Gázni)
 
 # ================================================================ vínculos
 # União, liga, suserania ou conjunto de reinos que a história trata como um só quadro, mas que nunca foi um Estado único.
@@ -568,11 +587,12 @@ principal: Abissínia
 + 1332-1877 | Sultanato de Ifat (tributário da Etiópia); Reino de Ennarea (tributário da Etiópia); Xoa (senhores locais da Abissínia); Reino de Xoa
 
 # --- partes de um todo desfeito ou nunca unido, estudadas juntas
-[taifas] Reinos de taifas de Al-Andalus | 1031-1261 | vinculo
-+ 1031-1261 | ~Taifas? de .*; ~(Alentejo e Algarve|Múrcia|Lérida|Tortosa) \(taifas muçulmanas\); Valência (sob a taifa de Toledo)
+[taifas] Reinos de taifas de Al-Andalus | 1009-1261 | vinculo
+# desde o começo da guerra civil do califado de Córdova (1009)
++ 1009-1261 | ~Taifas? de .*; Valência (sob a taifa de Toledo)
 
 [gales] Reinos do País de Gales | 1000-1282 | vinculo
-+ 1000-1282 | ~(Gwynedd|Powys|Deheubarth|Morgannwg)( .*)?; ~Gales \(reino de .*; ~(País|Principado) de Gales \(.*
++ 1000-1282 | ~(Gwynedd|Powys|Deheubarth|Morgannwg)([ ,].*)?; Brycheiniog; ~Gales \(reino de .*; ~(País|Principado) de Gales \(.*
 
 [rusdividida] Principados da Rus | 1132-1239 | vinculo
 # depois da morte de Mstislau (1132), cada ramo da dinastia governou a sua terra
@@ -605,8 +625,8 @@ principal: Abissínia
 [zhuzes] Zhuzes cazaques | 1718-1853 | vinculo
 + 1718-1853 | ~Zhuz .*
 
-[judicados] Juizados da Sardenha | 1050-1419 | vinculo
-+ 1050-1419 | ~Juizado de .*
+[judicados] Juizados da Sardenha | 1000-1419 | vinculo
++ 1000-1419 | ~Juizado de .*
 
 [alemanhaocupada] Alemanha ocupada pelos Aliados | 1945-1948 | vinculo
 + 1945-1948 | ~Alemanha \(zona .*; Berlim (administração dos quatro Aliados)
