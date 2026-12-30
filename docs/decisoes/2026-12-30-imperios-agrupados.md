@@ -47,12 +47,19 @@ tem; nada foi desenhado. Fontes: Cliopatria, OpenHistoricalMap, as descrições 
 | Confederação do Reno; Confederação Germânica | 1806–1812; 1815–1865 | ligas de Estados soberanos |
 | Suíços e associados | 1499–1797 | alianças; de fato fora do Sacro Império desde a Paz de Basileia |
 | Itália imperial | 1459–1795 | feudos do Império na lei, independentes na prática. As repúblicas de Gênova, Lucca, Siena e Florença ficaram fora: situação disputada |
-| Feudos da coroa polonesa | 1466–1794 | Prússia, Curlândia e outros, com príncipe próprio |
+| Feudos da coroa polonesa | 1386–1794 | Prússia, Curlândia, Masóvia (1386–1525) e outros, com príncipe próprio |
 | Horda de Ouro e principados russos | 1242–1479 | pagavam tributo, com príncipe e leis próprias |
 | Canatos mongóis | 1304–1335 | primazia dos Yuan só de nome depois da paz de 1304 |
 | Kara Khitai; Otomanos; Sião; Toungoo; Etiópia (vassalos e tributários) | ver regras | suserania com governantes próprios |
 | Taifas; Gales; principados da Rus; cruzados; Três Reinos; Reinos Combatentes; Cinco Dinastias; beilhiques; timúridas; Decão; maias do Iucatã; zhuzes cazaques; juizados da Sardenha | ver regras | nunca tiveram governo comum no período; a história os estuda juntos |
 | Alemanha e Áustria ocupadas | 1945–1948; 1945–1954 | zonas de quatro potências sob um conselho comum |
+
+| Império Angevino | 1154–1213 | Inglaterra, terras da França, Bretanha (1166–1202) e Irlanda (1171) sob o mesmo rei, cada uma com suas leis; fim na trégua de Chinon (1214) |
+| Império Latino e vassalos | 1204–1260 | Filipópolis, Tessalônica, Acaia e Naxos; Atenas só até 1223, porque depois a suserania foi contestada |
+| Reino de Arles | 1260–1377 | Provença, Delfinado e Orange: feudos do Império na lei, até o vicariato dado ao delfim da França (1378); independentes na prática |
+| Polônia-Lituânia e Saxônia | 1697–1762 | mesmo rei; fora 1706–1708 (Estanislau) e 1733 (dois reis eleitos) |
+| Países Baixos e Luxemburgo; Dinamarca e Islândia | 1815–1889; 1918–1943 | uniões pessoais |
+| Império Russo; Pérsia; Canato Zungar; Sultanato Mameluco; Wadai (vassalos, protetorados e uniões) | ver regras | a ficha de cada um já dizia de quem era vassalo; faltava ligar os dois |
 
 ## Separados
 
@@ -73,10 +80,28 @@ tem; nada foi desenhado. Fontes: Cliopatria, OpenHistoricalMap, as descrições 
 Holstein. `tools/grupos/corta.py` acha a parte de dentro pelo chão que era do Império num ano em que o mapa mostra os Estados inteiros
 (coluna `CHAO`) e traça ali o limite. A ficha continua uma só.
 
+## Revisão de 1000 a 2026 (30/dez, junto com a grande revisão)
+
+Cada grupo foi cruzado com o Cliopatria e o OpenHistoricalMap de dez em dez anos (`confere.py`), e a ficha de cada Estado com o grupo em que ele está.
+
+- Sacro Império: entrou Toscana e Canossa em 1050–1053 (tinha ficado um buraco entre Bonifácio III e Beatriz com Godofredo).
+- Oświęcim: Polônia dos Piastas até 1319, Sacro Império de 1327 (homenagem ao rei da Boêmia) a 1453, feudo polonês de 1454 a 1456.
+- Vassalos otomanos: a lista começa em 1371, com Prilep, os Dejanović, Bizâncio (1373–1401 e 1424–1452) e a Sérvia (1390–1401 e 1444–1458);
+  entraram também o Egito de 1805 a 1866 e em 1913, Baçorá (1538–1545), a Alta Hungria (1682–1684) e Naxos em 1537.
+- Divergências: Gênova e Pisa ficam fora do Sacro Império (o OpenHistoricalMap as põe dentro em 1085–1195, o Cliopatria não; na prática eram
+  independentes). A Masóvia de 1351–1370 fica fora dos feudos poloneses, porque as datas divergem. A Sérvia de 1402–1443 também, porque a
+  suserania alternou entre a Hungria e os otomanos.
+- Pedacinhos fora de época: 38 fichas tinham, muito antes ou depois de o Estado existir, restos de até 252 km² do traçado, e o nome entrava na
+  lista e na busca do ano ("Império Mongol" em 1050–1205, "Nepal" em 1500–1767, "Ceilão" em 1500–1657, "Sudão Egípcio" em 1815–1819).
+  `tools/formato2/lascas.py` devolveu cada resto ao vizinho.
+
 ## O que foi conferido e o que não foi
 
 - Conferido: todo nome das regras existe no mapa naqueles anos (`gera.py`); os grupos medievais e modernos foram cruzados com o Cliopatria e o
   OpenHistoricalMap (`confere.py`); datas da Confederação do Reno, da Crimeia, da Moldávia e da paz mongol de 1304 vistas na Wikipedia.
 - Não conferido ano a ano com outra fonte: os grupos anteriores a 1000 e parte dos vínculos asiáticos. A revisão da História confere os
   agrupamentos bloco a bloco.
+- As datas dos conjuntos novos foram vistas na Wikipedia, menos Wadai, zungares, mamelucos, Pérsia e Rússia, que seguem o que a revisão da História já
+  dizia na ficha de cada território.
+- Restos pequenos de povos indígenas (sem erro de época) ficaram como estavam.
 - O corte segue o mapa do ano de referência; mudanças pequenas de limite dentro do intervalo não aparecem.
