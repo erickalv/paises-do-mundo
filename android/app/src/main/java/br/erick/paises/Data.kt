@@ -225,9 +225,16 @@ class GeoData(ctx: Context) {
     }
 
     /** impérios e os Estados de dentro deles, uniões e vassalagens, por nome e ano */
-    val groups: Groups by lazy {
+    private val allGroups: Groups by lazy {
         runCatching { Groups.read(appCtx.assets.open("grupos.json").bufferedReader().use { it.readText() }) }
             .onFailure { android.util.Log.e("Groups", "grupos não lidos", it) }.getOrDefault(Groups.NONE)
+    }
+    /** Camadas, "Agrupar impérios" switched off: every state by itself (the shapes of the new map are still read with all groups) */
+    @Volatile private var separate = false
+    val groups: Groups get() = if (separate) Groups.NONE else allGroups
+    fun separateStates(on: Boolean) {
+        separate = on
+        grouped.evictAll()
     }
 
     private val grouped = android.util.LruCache<Int, Map<Group, List<YearUnit>>>(8)
@@ -246,7 +253,7 @@ class GeoData(ctx: Context) {
     /** só o mapa atual, para medir a diferença no mesmo app (teste): vale se mudar antes do primeiro uso */
     @Volatile var without2 = false
     /** o mapa no formato novo; null quando o APK não o traz */
-    val map2: Map2? by lazy { if (without2) null else runCatching { Shapes2.load(appCtx, groups) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
+    val map2: Map2? by lazy { if (without2) null else runCatching { Shapes2.load(appCtx, allGroups) }.onFailure { android.util.Log.e("Shapes2", "formato novo não lido", it) }.getOrNull() }
 
     /** [old] mais os textos [key] das fichas do formato novo, só nos anos em que o nome ainda não tem nenhum */
     private fun withNew(old: Map<String, List<Triple<Int, Int, String>>>, key: String, n: Map2): Map<String, List<Triple<Int, Int, String>>> {
@@ -364,7 +371,7 @@ class GeoData(ctx: Context) {
     /** An empire in the search list: one item that opens to show its states. [years] also has the ones in which the map names it alone. */
     class Empire(val group: Group, val flag: String, val years: List<IntRange>, val states: List<Territory>) { val norm = normSearch(group.name) }
     val empires: List<Empire> by lazy {
-        val inside = territories.mapNotNull { t -> groups.home(t.name, t.years)?.let { it to t } }.groupBy({ it.first }, { it.second })
+        val inside = territories.mapNotNull { t -> allGroups.home(t.name, t.years)?.let { it to t } }.groupBy({ it.first }, { it.second })
         val named = territories.associateBy { it.name }
         inside.filter { (g, l) -> l.any { it.name != g.name } }.map { (g, l) ->
             val own = named[g.name]

@@ -352,7 +352,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private val shown = arrayOfNulls<Mesh2>(2)
     private val askedYear = IntArray(2)
     private val heading = IntArray(2)
-    private val builder = Mesh2Builder({ job -> buildMesh2(data.map2!!, job.year, job.far, hasStencil) }) { requestRender() }
+    private val builder = Mesh2Builder({ job -> buildMesh2(data.map2!!, job.year, job.far, hasStencil, job.key and 1 == 1) }) { requestRender() }
 
     private fun forget(side: Int) {
         shown[side] = null; askedYear[side] = 0; heading[side] = 0
@@ -364,9 +364,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
      * tinha), e os próximos trechos na direção em que a régua anda já vão sendo feitos. Só o primeiro é feito na hora.
      */
     private fun mesh2(map: Map2, year: Int, side: Int, far: Boolean): Mesh2 {
-        val key = map.stretch(year)
+        val key = map.meshKey(year)
         var m = meshes2[key] ?: builder.take(key)?.let { upload(map, key, it) }
-        if (m == null && (shown[side] == null || builder.broken)) m = upload(map, key, buildMesh2(map, year, far, hasStencil))
+        if (m == null && (shown[side] == null || builder.broken)) m = upload(map, key, buildMesh2(map, year, far, hasStencil, key and 1 == 1))
         if (m != null) builder.dropLate(side)
         else builder.takeLate(side)?.let { (k, d) -> shown[side] = meshes2[k] ?: upload(map, k, d) }
         if (askedYear[side] != year) {
@@ -378,7 +378,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             val soon = if (dir == 0) map.nextStretches(year, 1, 1) + map.nextStretches(year, -1, 1) else map.nextStretches(year, dir, 2)
             val jobs = ArrayList<Mesh2Job>(3)
             if (m == null) jobs += Mesh2Job(key, year, far, current = true)
-            for (y in soon) map.stretch(y).let { k -> if (k !in meshes2.keys) jobs += Mesh2Job(k, y, far) }
+            for (y in soon) map.meshKey(y).let { k -> if (k !in meshes2.keys) jobs += Mesh2Job(k, y, far) }
             builder.request(side, jobs)
         }
         if (m != null) { shown[side] = m; return m }

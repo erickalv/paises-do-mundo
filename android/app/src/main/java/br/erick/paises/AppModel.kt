@@ -417,6 +417,20 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         return eventCache
     }
     /** History tab: ruler cards on the map, as in the TimeMap atlas (head of state and head of government, title, years, portrait) */
+    /** Camadas: the states of an empire shown as one territory from afar (as published), or each one by itself */
+    var groupEmpires by mutableStateOf(!prefs.getBoolean("separate", false))
+        private set
+    init { data.separateStates(!groupEmpires) }
+    fun toggleGroupEmpires() {
+        groupEmpires = !groupEmpires
+        prefs.edit().putBoolean("separate", !groupEmpires).apply()
+        data.separateStates(!groupEmpires)
+        data.map2?.apart = !groupEmpires
+        labelCache.clear()
+        leaderKey = Int.MIN_VALUE
+        wholeGroup = null
+        picksVersion++; styleVersion++
+    }
     var showLeaders by mutableStateOf(prefs.getBoolean("leaders", false))
     fun toggleLeaders() { showLeaders = !showLeaders; prefs.edit().putBoolean("leaders", showLeaders).apply() }
     private var leaderKey = Int.MIN_VALUE
@@ -539,7 +553,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     fun showJogar() { historyPending = false; todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (!historyReady) historyPending = true else openHistory() }
-    private fun openHistory() { if (mode != Mode.HISTORY) { reopen(); mode = Mode.HISTORY; styleVersion++ } }
+    private fun openHistory() { if (mode != Mode.HISTORY) { data.map2?.apart = !groupEmpires; reopen(); mode = Mode.HISTORY; styleVersion++ } }
 
     // ---------- the History tab opens where it was left: same year and same view of the globe ----------
     private var reopened = false

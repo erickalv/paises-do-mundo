@@ -341,6 +341,17 @@ class Map2(
     /** o império de que a forma [s] é parte no ano, pelo número dele em [Groups.all]; -1 = nenhum */
     fun groupOf(s: Shape2, y: Int): Int = cards[s.key]?.let { groupOf(it, s.part, y) } ?: -1
 
+    /** every state by itself (Camadas): the only "inside" lines are those between the parts of one state */
+    @Volatile var apart = false
+    /** [groupOf] for the lines: with [apart], a state cut in parts is a group of its own */
+    fun lineGroups(shapes: List<Shape2>, year: Int, apart: Boolean): IntArray {
+        if (!apart) return IntArray(shapes.size) { groupOf(shapes[it], year) }
+        val cut = shapes.filter { it.part != null }.map { it.key }.distinct()
+        return IntArray(shapes.size) { cut.indexOf(shapes[it].key) }
+    }
+    /** the key of the meshes of year [y]: the lines also depend on [apart] */
+    fun meshKey(y: Int): Int = stretch(y) * 2 + if (apart) 1 else 0
+
     /** o mesmo número para os anos vizinhos em que as formas são as mesmas */
     fun stretch(y: Int): Int = starts.binarySearch(y).let { if (it >= 0) it else -it - 2 }
 

@@ -395,6 +395,14 @@ fun LayersBar(model: AppModel) {
             Layer("Líderes", model.showLeaders, ::person) { model.toggleLeaders() }
             Layer("Bandeiras", model.histFlags, ::pennant) { model.toggleHistFlags() }
         }
+        Row(
+            Modifier.fillMaxWidth().padding(top = Space.s, end = Space.xs).heightIn(min = Sizes.touch).clip(ButtonShape)
+                .toggleable(value = model.groupEmpires, role = Role.Switch) { model.toggleGroupEmpires() },
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Text("Agrupar impérios", color = TextC, fontSize = Type.label, modifier = Modifier.weight(1f))
+            Switch(checked = model.groupEmpires, onCheckedChange = null, colors = SwitchDefaults.colors(checkedTrackColor = Gold, checkedThumbColor = OnGold))
+        }
         if (model.showEvents || model.showCities || model.showPlaces) {
             Spacer(Modifier.height(10.dp))
             Row(Modifier.fillMaxWidth().padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
