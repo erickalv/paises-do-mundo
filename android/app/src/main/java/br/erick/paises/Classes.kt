@@ -61,6 +61,13 @@ private val CLASS_ARTICLE: Map<String, String> = mapOf(
     "Islã sunita" to "Sunismo", "Islã xiita" to "Xiismo", "Judaísmo" to "Judaísmo", "Religiões chinesas (confucionismo, taoismo e budismo)" to "Religião na China",
     "Religiões tradicionais" to "Religião étnica", "Sikhismo" to "Siquismo",
     // empires and unions (names of assets/grupos.json)
+    "Império Angevino" to "Império Angevino",
+    "Império Latino e vassalos" to "Império Latino",
+    "Reino de Arles (suserania do Sacro Império)" to "Reino de Arles",
+    "Império Russo, vassalos e uniões" to "Império Russo",
+    "Canato Zungar e vassalos" to "Canato da Zungária",
+    "Sultanato Mameluco e vassalos" to "Sultanato Mameluco do Cairo",
+    "Wadai e tributários" to "Império de Uadai",
     "Califado Abássida" to "Califado Abássida",
     "Califado Omíada" to "Califado Omíada",
     "Califado Ortodoxo" to "Califado Ortodoxo",
