@@ -1,0 +1,147 @@
+# Religião dos territórios que só existem no mapa novo (tools/formato2). Mesmo formato de tools/religion/rules.txt e lido ANTES dele, só para os anos em que o território não tem religião.
+# Religião do Estado (ou do governante; Estado laico, colônia ou província = maioria da população local). "-" = fica sem religião: fonte não clara, população mista ou conversão em curso.
+# Fontes: artigos da Wikipedia de cada Estado, e as mesmas datas de conversão já usadas em rules.txt. Conversão sem ano seguro: os anos do meio ficam em "-".
+# ------------------------------------------------ regras gerais de rules.txt que não servem a estes nomes
+- | 1513-1647 | ^Bahamas$
+TRA | 1000-1491 | ^Anguila$
+- | 1492-1649 | ^Anguila$
+TRA | 1000-1667 | ^Marianas do Norte \(chamorros
+- | 1668-1694 | ^Marianas do Norte \(chamorros
+CAT | 1000-1524 | ^Estados menores do Sacro Império
+CRI | 1555-1805 | ^Estados menores do Sacro Império
+- | 1525-1554 | ^Estados menores do Sacro Império
+- | * | ^Gâmbia Curlandesa
+- | 1000-1199 | ^Clãs somalis
+CAT | 1759-1759 | ^Canadá \(ocupação britânica
+CAT | * | ^São Vicente \(Portugal\)$
+- | * | ^Ilhas Malvinas \(colônia de Buenos Aires\)|^Fernando Pó \(|^Rio Muni \(disputado|^Groenlândia \(inuítes; |^Estabelecimentos dos Estreitos|^Tourane|^Tana \(|^Sul do Sudão \(SPLA|^Hungria de (Gabriel|Estêvão)|^Estados Gerais dos Países Baixos|^Alemanha \(zona (americana|francesa)\)$
+SUN | * | ^Malwa \(Dilawar|^Xinjiang$|^Três Distritos \(Ili|^República do Turquestão Oriental
+HB | * | ^Pahang \(sob o Sião
+CAT | 1251-1263 | ^Grão-Ducado da Lituânia$
+TRA | 1000-1349 | ^Estados hauçás$
+- | 1350-1462 | ^Estados hauçás$
+# ------------------------------------------------ Europa: Sacro Império
+CAT | 1000-1517 | ^Condados? de (Leiningen|Wertheim|Hohenlohe|Isenburg|Oettingen|Solms|Sayn|Nassau)|^Palatinado-Simmern|^Burgraviato de Nuremberg|^Cidade Livre Imperial de (Mulhouse|Constança|Estrasburgo|Rottweil)|^Cidade Livre de (Landau|Donauwörth)|^Constança \(|^Estrasburgo \(|^Rottweil \(|^Récia|^Três Ligas|^Bispado de|^Principado-Bispado|^Ducado d(o Palatinado|a Saxônia)|^Ammerland|^Condado Palatino
+CAT | 1505-1541 | ^Ducado do Palatinado-Neuburgo
+PROT | 1542-1613 | ^Ducado do Palatinado-Neuburgo
+CAT | 1614-1684 | ^Ducado do Palatinado-Neuburgo
+PROT | 1614-1655 | ^Ducado do Palatinado-Sulzbach
+CRI | 1656-1684 | ^Ducado do Palatinado-Sulzbach
+CAT | 1518-1522 | ^Ducado do Palatinado-Zweibrücken
+PROT | 1533-1796 | ^Ducado do Palatinado-Zweibrücken
+CAT | 1518-1538 | ^Ducado da Saxônia \(ramo albertino
+PROT | 1539-1546 | ^Ducado da Saxônia \(ramo albertino
+CAT | 1518-1608 | ^Ducados de Jülich-Cleves-Berg$
+PROT | 1528-1554 | ^Cidade de Brunsvique$|^Condado da Frísia Oriental$
+CAT | 1518-1523 | ^Cidade Livre Imperial de Estrasburgo
+PROT | 1529-1680 | ^Cidade Livre Imperial de Estrasburgo
+CAT | 1518-1801 | ^Cidade Livre Imperial de Rottweil
+CAT | 1518-1526 | ^Cidade Livre Imperial de Constança
+PROT | 1527-1547 | ^Cidade Livre Imperial de Constança
+CAT | 1518-1544 | ^Cidade Livre de Donauwörth
+PROT | 1545-1606 | ^Cidade Livre de Donauwörth
+PROT | 1544-1554 | ^Cidade Livre Imperial de Rothenburg
+PROT | 1555-1643 | ^Cidade Livre de Landau
+CAT | 1518-1523 | ^Três Ligas
+CRI | 1526-1798 | ^República das Três Ligas
+CAT | 1518-1560 | ^Bispado (da Curlândia|de Dorpat|de Ösel)
+CAT | 1518-1565 | ^Principado-Bispado de Halberstadt
+- | 1566-1590 | ^Principado-Bispado de Halberstadt
+PROT | 1591-1647 | ^Principado-Bispado de Halberstadt
+- | 1518-1554 | ^Condados? de (Erbach|Hanau|Leiningen|Wertheim|Isenburg|Solms|Sayn|Schwarzburg|Tecklenburg)|^Senhorio de (Erbach|Reuss)
+PROT | 1555-1805 | ^Condados? de (Leiningen|Wertheim|Isenburg|Solms|Sayn)|^Principado de Leiningen
+PROT | 1806-1814 | ^Principado de Isenburg
+PROT | 1574-1620 | ^Condado de Löwenstein
+CRI | 1621-1805 | ^Condado de Löwenstein
+PROT | 1556-1666 | ^Condados de Hohenlohe
+CRI | 1667-1805 | ^(Condados|Principado) de Hohenlohe
+CRI | 1539-1730 | ^(Condados|Principados) de Oettingen
+CAT | 1731-1805 | ^Principados de Oettingen
+CAT | 1506-1813 | ^Estados do príncipe-primaz|^Grão-Ducado de Frankfurt
+PROT | 1631-1813 | ^Erfurt \(
+PROT | 1680-1697 | ^Condado de Saarbrücken \(anexação
+PROT | 1676-1697 | ^Principado de Montbéliard
+CAT | 1000-1560 | ^(Condado|Principado) de Orange
+PROT | 1571-1701 | ^Principado de Orange
+CAT | 1424-1561 | ^(Senhorio|Principado) de Sedan
+PROT | 1562-1641 | ^Principado de Sedan
+CAT | * | ^Alto Palatinado \(ocupação bávara|^Benfeld|^Breisach|^Cheb \(|^Ehrenbreitstein|^Francônia \(|^Olomouc|^Jihlava|^Praga |^Mogúncia \(|^Médio Reno|^Tréveris e|^Vechta|^Renânia \(ocupação|^Rheinberg|^Elten|^Viena \(|^Território Livre de Trieste|^Marca Juliana|^Tende|^Províncias Ilírias|^Ardenas|^Dunquerque|^Haddington
+PROT | * | ^Palatinado Renano \(ocupação|^Prússia \(ocupação|^Bergen op Zoom|^Sul da Holanda|^Países Baixos \(ocupação francesa e|^República das Sete Províncias Unidas|^Berlim|^Porkkala|^Finnmark|^Kehl|^Glogau|^Baixo Katzenelnbogen
+# ------------------------------------------------ resto da Europa
+CAT | * | ^Ducado de (Atenas \(Acc|Naxos)|^Senhorio de Lesbos|^Cefalônia e Zacinto|^Condado Palatino de Cef|^Liga de Lezhë|^Split \(Hrvoje|^Reino das Ilhas$|^Letgália|^Baranya|^Herceg-Bósnia
+ORT | * | ^Arta \(Spata|^Gjirokastër|^Voivodados valáquios|^Principado de (Jersika|Koknese)|^Odessa|^Norte da Rússia|^Sul da Rússia|^Governo Provisório do Priamur|^Monastir|^Epiro do Norte|^Carélia Oriental|^Baixo Volga \(rev|^Abkházia|^Ossétia do Sul|^Gagaúzia|^República (Popular de (Donetsk|Lugansk)|Srpska|Sérvia de Krajina)|^Sul e leste da Ucrânia
+MIA | * | ^República de Artsaque|^República do Alto Carabaque|^Siunique|^Tigré|^Reino de Alódia
+TRA | 1000-1461 | ^Grande Perm$
+ORT | 1463-1471 | ^Grande Perm$
+TRA | 1323-1325 | ^Samis de Pasvik
+SUN | * | ^Kosovo|^República Chechena|^Bósnia Ocidental|^Chipre do Norte|^Estado Federado Turco|^Administração Autônoma Turco|^Shaki
+# ------------------------------------------------ Oriente Médio e Ásia Central
+XII | * | ^Bahrein \(jarwânidas|^Mashhad \(afex|^Iêmen (zaidita|monarquista|\(governo houthi)|^Azerbaijão persa
+SUN | * | ^Baixa Núbia|^Tihama|^Hyderabad$|^Kharan|^Las Bela|^Makran$|^Eialete de Baçorá|^Anatólia Oriental|^Leste da Anatólia|^Batum|^Cilícia|^Sudoeste da Anatólia|^Curdistão|^Rojava|^Federação do Norte da Síria|^Administração Autônoma do Norte|^Estado Islâmico|^Oposição síria|^Governo de Salvação|^Zona de segurança turca|^Talibã|^Al-|^Iêmen do Sul|^Dhofar|^Faixa de Gaza|^Triângulo de Halaib|^Faixa de Aouzou|^Sinai|^Margem (leste|oeste) do canal|^Neguev|^Pequeno Triângulo|^Saara Ocidental|^Kamaran|^Ilhas Kuria|^Gwadar|^Zona Internacional de Tânger|^Carlucos|^Chefias brahuis|^Bolsão de Sa
+SUN | * | ^Kidal|^Norte do (Mali|Chade)|^Boko Haram|^Anjouan|^Mohéli|^Ogaden|^Haud|^Mombaça \(|^Quíloa \(|^Arguim|^Assab|^Tribos mouras|^Socotorá|^Mascate \(ocup
+SUN | 1500-1839 | ^Bejas
+# ------------------------------------------------ África
+TRA | 1390-1490 | ^Reino do Congo$
+CAT | 1509-1887 | ^Reino do Congo$
+TRA | 1000-1239 | ^Reino de Djenné
+SUN | 1240-1472 | ^Reino de Djenné
+TRA | 1000-1586 | ^Chefias gongas de Ennarea|^Reino de Ennarea
+MIA | 1588-1709 | ^Reino de Ennarea
+TRA | 1300-1866 | ^Reino de Buganda
+TRA | 1425-1628 | ^Reino de Mutapa
+TRA | 1693-1759 | ^Reino de Mutapa
+- | * | ^Reino de Mutapa|^Reino Tunjur
+TRA | 1000-1839 | ^Reinos tswanas|^Povos (sothos e )?tswanas
+TRA | 1000-1799 | ^Namas
+TRA | 1000-1859 | ^Hereros
+TRA | 1531-1769 | ^Reino Nupe
+PROT | * | ^Griqualândia|^Philippolis|^Estados de Stellaland|^Nova República
+TRA | 1745-1893 | ^Suazilândia$
+TRA | 1000-1529 | ^Oromos$
+TRA | * | ^Chefias (sothos|bembas|vendas|tongas|lubas|lundas|tekes|xonas|merinas|bushongs|acãs|ajas|guans|huedás|gongas|de (Ankole|Denkyira)|do (Wadai|Chari|norte do lago|planalto de Abomé|litoral de Loango)|dos montes de Ruanda)|^Chefaturas (ngunis|xonas)|^Acãs de|^Estados (acãs|akyem|fantes)|^Confederação Fante|^Igodomigodo|^Iorubás|^Reinos iorubás|^Eko |^Kitara|^Pedis
+TRA | * | ^Reino (Bemba|Hehe|Ndebele|Pedi|Pondo|Tonga|Venda|daju)|^Reino d(e|o) (Acra|Akwamu|Allada|Denkyira|Kaarta|Kaffa|Lagos|Porto-Novo|Toro|Uidá|Grande Zimbábue|Ruanda|Burundi|Daomé)|^Reino dos makololos|^Reinos (azandes|ngonis|ovambos|ovimbundos|sidamas|de (Loango|Imerina))|^Império de (Gaza|Ségou)|^Tongaland|^Xhosas
+TRA | * | ^Betsimisarakas|^Sacalavas|^Povos (luianas|dos montes Nuba|do (alto Nilo|Darfur|Mbomu)|coissãs|e chefias de Madagascar)|^Equatória
+# ------------------------------------------------ Ásia do sul e sudeste
+HIN | 1000-1180 | ^Império Khmer
+BUD | 1181-1242 | ^Império Khmer
+HIN | 1243-1294 | ^Império Khmer
+BUD | 1295-1430 | ^Império Khmer
+HB | 1000-1470 | ^Champa$
+HB | 1000-1402 | ^Dharmasraya|^Reino de (Pahang|Singapura)
+HB | 1000-1399 | ^Reino de (Palembang|Jambi|Pagaruyung)
+HB | 1402-1413 | ^Reino de Malaca
+HIN | 1000-1299 | ^Reino de Kutai \(M
+HB | 1300-1574 | ^Reino de Kutai K
+SUN | 1542-1599 | ^Sultanato de Buton
+SUN | 1486-1521 | ^Sultanato de Ternate
+SUN | * | ^Reino de Sumedang|^Java oriental \(reb|^República da Indonésia|^Johor|^Estados Malaios Federados
+TRA | 1000-1459 | ^Reinos? de Ternate|^Chefias de (Ternate|Mindanao|Buton)
+TRA | 1000-1880 | ^Povos bataks
+TRA | * | ^Aldeias de Nias|^Povos (torajas|dayaks|karens|das colinas do nordeste)|^Principados de Sumba|^Reinos de Timor$|^Reinos do leste de Timor e Flores$|^Jarais|^Ilhas Andamão|^Cafiristão|^Quirguizes do Ienissei|^Siquim \(chefias
+CHI | * | ^República Lanfang|^Repúblicas kongsi
+BUD | * | ^Reino de Siquim|^Kham \(|^Kokonor \(tibetanos|^Arakan \(Liga|^Estado Ta'ang|^Mong La|^Hà Tiên \(ocup|^Muang Phuan
+CHI | * | ^Kokang
+HIN | * | ^Reino de (Bastar|Garha)|^Tamil Eelam|^Chefias Baro-Bhuyan \(Kam|^Damão|^Diu \(|^Dadrá
+HIN | 1500-1834 | ^Reino de Jaintia
+SUN | * | ^Bengala \((Baro|sultanato)|^Bhakkar|^Bihar|^Gujarate \(Muz|^Guzerate \(Zafar|^Punjab e Multan|^Rohillas|^Sultanato de (Berar|Khandesh|Bidar)
+SUN | 1490-1491 | ^Sultanato de Ahmadnagar
+XII | 1589-1591 | ^Sultanato de Ahmadnagar
+# ------------------------------------------------ Ásia oriental
+CHI | * | ^Chen Han|^Ming Xia|^Song dos Turbantes|^Tianwan|^Domínio de (Fang|Zhang|Zhu)|^Regime dos Zheng|^Datong|^Nian|^Três Feudatários|^Xangai|^Yunnan \(Ex|^Zhoushan|^Ningbo|^Cantão|^Zhili|^Tianjin|^Weihaiwei|^Baía de Jiaozhou|^Guangzhouwan|^Kwantung|^Port Arthur|^Porto Artur|^Leste de Hebei|^Keelung
+CON | * | ^Đại Ngu|^Đại Việt \(dinastia Lê|^Đại Việt do Norte|^Cao Bằng|^Vietnã \(dinastia Tây|^Tây Sơn|^Senhores Bầu
+BUD | 1407-1412 | ^Đại Việt \(dinastia Trần posterior
+JAP | * | ^Ilhas (Amami|Ogasawara)
+TRA | * | ^Ryukyu \(chefias|^Povos (da Sibéria|do Amur)
+# ------------------------------------------------ Américas e Oceania
+TRA | * | ^Acolhuacan|^Azcapotzalco|^Império Tepaneca|^Cidades maias|^Liga de Mayapan|^Reino (Chimú|Itzá|de Cusco)|^Chancas|^Killkes|^Povos (nauas|do vale do México|fueguinos|iroqueses|das planícies|da Baixa Califórnia)|^Vales calchaquis|^Miskitos|^Chefias mississipianas|^Apaches|^Comancheria|^Confederação Haud|^Kaskaskias|^Kickapoos|^Miamis|^Ojíbuas|^Potawatomis|^Sauks|^Seminoles|^Senecas|^Wyandots|^Vale do Ohio \((povos|terras)|^Groenlândia \(inuítes\)$|^Cabo Norte|^Colúmbia \(postos|^Território (do Noroeste \(postos|de Stikine)|^Colônia das Ilhas da Rainha
+TRA | 1600-1819 | ^Nação (Cherokee|Chickasaw|Choctaw|Creek)
+PROT | * | ^Reserva Mosquita|^Alto Canadá|^Oeste do Alto Canadá|^Aroostook|^Flórida Ocidental \(brit|^Novos Países Baixos|^Santa Cruz \((Holanda|Inglaterra)|^Península de Avalon|^Ilha Providência
+CAT | * | ^Sete Povos|^Texas \(exp|^Faixa do Nueces|^Soconusco|^Sul de Mato Grosso|^Villa Occidental|^Puna de Atacama|^Santa Cruz \(França\)|^Pensacola|^Estado do Sul \(Haiti|^Montevidéu|^República de Bougainville
+CRI | * | ^Biafra|^Bakassi
+CAT | 1227-1560 | ^Bispado da Curlândia
+CAT | 1410-1517 | ^Eleitorado do Palatinado$
+PROT | 1556-1684 | ^Eleitorado do Palatinado$
+CRI | 1685-1776 | ^Eleitorado do Palatinado$
+SUN | * | ^Maradi, Gobir|^Beirute \(|^Vidin
+XII | * | ^Oeste do Irã|^Península de al-Faw
+TRA | * | ^Reino de (Butua|Kauai)|^Cidades-Estado do delta
