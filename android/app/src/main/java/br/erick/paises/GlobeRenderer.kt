@@ -106,7 +106,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progLine2 = program(VS_LINE2, FS_LINE2)
         fillPalSrc = null; fillPalSnap = -1
         fillVaos.clear(); allVaos.clear()
-        meshes2.clear(); pieceBuf = 0; hasStencil = IntArray(1).also { glGetIntegerv(GL_STENCIL_BITS, it, 0) }[0] > 0; uniforms.clear()
+        meshes2.clear(); shown.fill(null); builder.dropLate(0); builder.dropLate(1); pieceBuf = 0; hasStencil = IntArray(1).also { glGetIntegerv(GL_STENCIL_BITS, it, 0) }[0] > 0; uniforms.clear()
         snapVaos.clear()
         cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
@@ -159,15 +159,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val v = view.get() ?: return
         val st = style.get() ?: return
         val left = before.get()
+        // fora da História (ou sem comparar) o último ano desenhado não serve para a próxima vez
+        if (st.year2 == null) forget(0)
+        if (st.year2 == null || left == null) forget(1)
         if (left == null) { drawScene(v, st); return }
         val x = (split * v.w).toInt()
         glEnable(GL_SCISSOR_TEST)
-        glScissor(0, 0, x, v.h); drawScene(v, left)
+        glScissor(0, 0, x, v.h); drawScene(v, left, 1)
         glScissor(x, 0, v.w - x, v.h); drawScene(v, st)
         glDisable(GL_SCISSOR_TEST)
     }
 
-    private fun drawScene(v: View3D, st: Style) {
+    private fun drawScene(v: View3D, st: Style, side: Int = 0) {
         if (st !== styleUploaded) {
             uploadTex(texPal, st.palette)
             uploadTex(texUnit, st.units)
@@ -197,7 +200,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         // where the new format has a shape, neither the fills nor the borders of the current map are drawn
         // só a História pede o mapa novo: nas outras telas o desenho não espera por ele
         val map = st.year2?.let { y -> data.map2?.takeIf { m -> m.shapesAt(y).isNotEmpty() } }
-        val new = map?.let { mesh2(it, st.year2!!) }
+        if (map == null && st.year2 != null) forget(side)   // ano sem formas novas: o que sobrou é de longe na régua
+        val new = map?.let { mesh2(it, st.year2!!, side, v.r < FAR_R) }
         if (map != null && new != null && hasStencil) fills2(v, st, map, new)
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
@@ -307,10 +311,10 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     // ---------- formato novo (teste) ----------
     // Cores num desenho e linhas em outro, sem profundidade: as formas vão da mais alta para a mais baixa e o estêncil deixa cada
     // ponto ser pintado uma vez só; as linhas já vêm sem o que ficaria escondido (tools/formato2/linhas.py). Só é desenhado o que
-    // está na tela, por ladrilhos de TILE células.
+    // está na tela, por ladrilhos de GRID_TILE células.
 
-    /** Um ano no formato novo: [pieces] e a forma de cada uma ([owner]), os índices delas por ladrilho e as linhas de perto e de longe. */
-    private class Mesh2(val shapes: List<Shape2>, val pieces: IntArray, val owner: IntArray, val fills: Tiled, val colors: Int, val lines: List<Int>, val dashes: Map<Int, Pair<Float, Boolean>>) {
+    /** um ano na GPU; [data] é o que foi preparado em Mesh2.kt */
+    private class Mesh2(val key: Int, val data: Mesh2Data, val fills: Tiled, val colors: Int) {
         val near = arrayOfNulls<Tiled>(2)
         var style: Style? = null
         var colorData = ByteArray(0)
@@ -323,19 +327,52 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             if (size <= 3 || e == null) return false
             for (t in listOf(e.value.fills) + e.value.near.filterNotNull()) { glDeleteVertexArrays(1, intArrayOf(t.vao), 0); glDeleteBuffers(1, intArrayOf(t.buf), 0) }
             glDeleteTextures(1, intArrayOf(e.value.colors), 0)
+            for (i in shown.indices) if (shown[i] === e.value) shown[i] = null
             return true
         }
     }
     /** sem estêncil (configuração de reserva em Globe.kt) as formas vão da mais baixa para a mais alta, depois do mapa atual */
-    private var hasStencil = true
+    @Volatile private var hasStencil = true
     private var pieceBuf = 0   // os vértices de todas as peças, de todos os anos
 
-    private fun mesh2(map: Map2, year: Int): Mesh2 = map.stretch(year).let { k -> meshes2[k] ?: buildMesh2(map, year).also { meshes2[k] = it } }
+    // cada lado da tela (0 = o normal, 1 = o "antes" da comparação): o que desenhou por último, o ano pedido e para onde a régua anda
+    private val shown = arrayOfNulls<Mesh2>(2)
+    private val askedYear = IntArray(2)
+    private val heading = IntArray(2)
+    private val builder = Mesh2Builder({ job -> buildMesh2(data.map2!!, job.year, job.far, hasStencil) }) { requestRender() }
 
-    private fun tileOf(col: Short, row: Short) = (row + ROW0) / TILE * TILES_X + (col + COL0) / TILE
+    private fun forget(side: Int) {
+        shown[side] = null; askedYear[side] = 0; heading[side] = 0
+        builder.request(side, emptyList()); builder.dropLate(side)
+    }
 
-    private fun buildMesh2(map: Map2, year: Int): Mesh2 {
-        val shapes = map.shapesAt(year)
+    /**
+     * O ano na GPU. Trocar de ano não para o desenho: enquanto o novo é preparado em outra thread, fica o último (com as cores que
+     * tinha), e os próximos trechos na direção em que a régua anda já vão sendo feitos. Só o primeiro é feito na hora.
+     */
+    private fun mesh2(map: Map2, year: Int, side: Int, far: Boolean): Mesh2 {
+        val key = map.stretch(year)
+        var m = meshes2[key] ?: builder.take(key)?.let { upload(map, key, it) }
+        if (m == null && (shown[side] == null || builder.broken)) m = upload(map, key, buildMesh2(map, year, far, hasStencil))
+        if (m != null) builder.dropLate(side)
+        else builder.takeLate(side)?.let { (k, d) -> shown[side] = meshes2[k] ?: upload(map, k, d) }
+        if (askedYear[side] != year) {
+            if (askedYear[side] != 0) heading[side] = if (year > askedYear[side]) 1 else -1
+            askedYear[side] = year
+        }
+        if (!builder.broken) {
+            val dir = heading[side]
+            val soon = if (dir == 0) map.nextStretches(year, 1, 1) + map.nextStretches(year, -1, 1) else map.nextStretches(year, dir, 2)
+            val jobs = ArrayList<Mesh2Job>(3)
+            if (m == null) jobs += Mesh2Job(key, year, far, current = true)
+            for (y in soon) map.stretch(y).let { k -> if (k !in meshes2.keys) jobs += Mesh2Job(k, y, far) }
+            builder.request(side, jobs)
+        }
+        if (m != null) { shown[side] = m; return m }
+        return shown[side]!!.also { meshes2[it.key] }   // em uso: o último a sair da GPU
+    }
+
+    private fun upload(map: Map2, key: Int, d: Mesh2Data): Mesh2 {
         val pool = map.shapes[0].pool
         if (pieceBuf == 0) {
             val nv = pool.vFrom.last()
@@ -354,56 +391,30 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             glBindVertexArray(0)
             pieceBuf = vbo(b, nv * 8)
         }
-        // a mais alta primeiro; uma peça que duas formas têm fica com a de cima
-        val seen = BooleanArray(pool.size)
-        val pieces = IntArray(shapes.sumOf { it.pieces.size }); val owner = IntArray(pieces.size)
-        val from = IntArray(TILES + 1)
-        var n = 0
-        for (k in shapes.indices.reversed()) for (p in shapes[k].pieces) if (!seen[p]) {
-            seen[p] = true; pieces[n] = p; owner[n++] = k
-            from[tileOf(pool.col[p], pool.row[p]) + 1] += pool.corners(p)
-        }
-        for (t in 0 until TILES) from[t + 1] += from[t]
-        val at = from.copyOf(TILES)
-        val idx = IntArray(from[TILES])
-        for (j in if (hasStencil) 0 until n else n - 1 downTo 0) {
-            val p = pieces[j]; val t = tileOf(pool.col[p], pool.row[p]); val v = pool.vFrom[p]
-            var o = at[t]
-            for (i in pool.tFrom[p] until pool.tFrom[p + 1]) idx[o++] = v + (pool.tri[i].toInt() and 0xFFFF)
-            at[t] = o
-        }
         val vao = genVao()
         glBindVertexArray(vao)
         glBindBuffer(GL_ARRAY_BUFFER, pieceBuf)
         glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 8, 0)
         glEnableVertexAttribArray(1); glVertexAttribPointer(1, 2, GL_UNSIGNED_SHORT, false, 8, 4)
-        val buf = ebo(intBuf(idx), idx.size * 4)
+        val buf = ebo(d.idx!!, d.idxSize * 4)
+        d.idx = null
         glBindVertexArray(0)
-        val lines = (0 until map.lines.size).filter { map.lines.inYear(it, year) }
-        return Mesh2(shapes, pieces.copyOf(n), owner.copyOf(n), Tiled(vao, buf, from), makeTex(), lines, map.lines.dashStarts(lines.filter { map.lines.isLoose(it) }))
+        return Mesh2(key, d, Tiled(vao, buf, d.from), makeTex()).also { meshes2[key] = it }
     }
 
-    /** as linhas do ano: todos os pontos, ou só os que bastam com o globo inteiro na tela */
+    /** as linhas do ano no nível pedido; o outro nível, ao aproximar ou afastar, é feito na hora */
     private fun linesOf(map: Map2, m: Mesh2, far: Boolean): Tiled = m.near[if (far) 1 else 0] ?: run {
-        val l = map.lines
-        val from = IntArray(TILES + 1)
-        for (i in m.lines) from[tileOf(l.col[i], l.row[i]) + 1] += l.sides(i, far)
-        for (t in 0 until TILES) from[t + 1] += from[t]
-        val at = from.copyOf(TILES)
-        val a = ShortArray(from[TILES] * Lines2.SIDE)
-        for (i in m.lines) {
-            val t = tileOf(l.col[i], l.row[i])
-            l.put(i, far, m.dashes[i], a, at[t] * Lines2.SIDE)
-            at[t] += l.sides(i, far)
-        }
+        val i = if (far) 1 else 0
+        val d = m.data.near[i] ?: linesData(map, m.data, far)
+        m.data.near[i] = null
         val vao = genVao()
         glBindVertexArray(vao)
         glBindBuffer(GL_ARRAY_BUFFER, cornerBuf)
         attrib(2, 1, 8, 0); attrib(3, 1, 8, 4)
-        val buf = vbo(shortBuf(a), a.size * 2)
+        val buf = vbo(d.buf, d.size * 2)
         for (k in 0..1) { glEnableVertexAttribArray(k); glVertexAttribPointer(k, 4, GL_SHORT, false, SIDE_BYTES, k * 8); glVertexAttribDivisor(k, 1) }
         glBindVertexArray(0)
-        Tiled(vao, buf, from).also { m.near[if (far) 1 else 0] = it }
+        Tiled(vao, buf, d.from).also { m.near[i] = it }
     }
 
     /** a cor de cada peça do ano: a do tema ou da escolha, ou a de reserva; sobre a foto, sem cor de reserva */
@@ -412,9 +423,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val rows = (all + 1023) / 1024
         if (m.colorData.size != 1024 * rows * 4) m.colorData = ByteArray(1024 * rows * 4)
         val px = m.colorData
-        val c = Array(m.shapes.size) { k -> val s = m.shapes[k]; st.fills2[s.key] ?: if (st.theme.photo != null) NO_COLOR else s.color }
-        for (j in m.pieces.indices) {
-            val f = c[m.owner[j]]; val o = m.pieces[j] * 4
+        val c = Array(m.data.shapes.size) { k -> val s = m.data.shapes[k]; st.fills2[s.key] ?: if (st.theme.photo != null) NO_COLOR else s.color }
+        for (j in m.data.pieces.indices) {
+            val f = c[m.data.owner[j]]; val o = m.data.pieces[j] * 4
             for (i in 0 until 4) px[o + i] = (f[i] * 255f + 0.5f).toInt().toByte()
         }
         uploadTex(m.colors, px, 1024)
@@ -424,8 +435,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     // centro (na esfera) e raio, em radianos, de cada ladrilho
     private val tileBall: Array<FloatArray> = Array(TILES) { t ->
         fun at(x: Int, y: Int): FloatArray {   // x, y: 0..2, dos cantos ao meio
-            val lon = Math.toRadians((((t % TILES_X) * TILE - COL0 + x * TILE / 2.0) * CELL + SHIFT) / 100.0)
-            val lat = Math.toRadians(((((t / TILES_X) * TILE - ROW0 + y * TILE / 2.0) * CELL + SHIFT) / 100.0).coerceIn(-90.0, 90.0))
+            val lon = Math.toRadians((((t % TILES_X) * GRID_TILE - COL0 + x * GRID_TILE / 2.0) * CELL + SHIFT) / 100.0)
+            val lat = Math.toRadians(((((t / TILES_X) * GRID_TILE - ROW0 + y * GRID_TILE / 2.0) * CELL + SHIFT) / 100.0).coerceIn(-90.0, 90.0))
             return floatArrayOf((cos(lat) * sin(lon)).toFloat(), sin(lat).toFloat(), (cos(lat) * cos(lon)).toFloat())
         }
         val c = at(1, 1)
@@ -458,7 +469,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     /** As formas do ano, por cima da terra e antes do mapa atual: pinta cada ponto com a mais alta e marca no estêncil onde há forma. */
     private fun fills2(v: View3D, st: Style, map: Map2, m: Mesh2) {
         glActiveTexture(GL_TEXTURE0)
-        colors2(m, st, map.shapes[0].pool.size)
+        // o ano anterior, ainda na tela enquanto o novo é feito, fica com as cores dele
+        if (m.key == map.stretch(st.year2!!) || m.style == null) colors2(m, st, map.shapes[0].pool.size)
         glUseProgram(progFill2); common(progFill2, v)
         glBindTexture(GL_TEXTURE_2D, m.colors)
         glUniform1i(loc(progFill2, "uFills"), 0)
@@ -828,14 +840,6 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     companion object {
         // stencil bits: 1 = land, NEW = covered by the new format
         private const val NEW = 0x80
-        // grade do formato novo (pecas.py): células de CELL centésimos de grau, juntas em ladrilhos de TILE x TILE
-        private const val CELL = 200
-        private const val SHIFT = 37
-        private const val TILE = 10
-        private const val COL0 = 91
-        private const val ROW0 = 46
-        private const val TILES_X = 19
-        private const val TILES = TILES_X * 10
         private const val SIDE_BYTES = Lines2.SIDE * 2
         /** com o globo menor que isto (raio em pixels), os pontos de longe bastam: o erro fica em meio pixel */
         private const val FAR_R = 1000f

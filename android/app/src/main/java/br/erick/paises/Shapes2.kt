@@ -310,6 +310,12 @@ class Map2(
     /** o mesmo número para os anos vizinhos em que as formas são as mesmas */
     fun stretch(y: Int): Int = starts.binarySearch(y).let { if (it >= 0) it else -it - 2 }
 
+    /** até [n] anos dos próximos trechos de formas depois do de [y], para frente ([dir] > 0) ou para trás */
+    fun nextStretches(y: Int, dir: Int, n: Int): List<Int> {
+        val i = stretch(y)
+        return (1..n).mapNotNull { k -> if (dir > 0) starts.getOrNull(i + k) else starts.getOrNull(i - k + 1)?.minus(1) }.filter { it in years }
+    }
+
     /** formas do ano, das de baixo para as de cima */
     fun shapesAt(y: Int): List<Shape2> = shapeCache.get(y)
 
