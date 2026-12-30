@@ -27,3 +27,9 @@ if not any('soltos.py' in l for l in L):
     i=next(k for k,l in enumerate(L) if l.startswith('`pedacos.py'))
     L[i+1:i+1]=['','`soltos.py bNN ANO…` faz o mesmo para os pedaços menores que a grade de `pedacos.py`. Rode os dois em toda emenda, no primeiro ano do bloco e em anos já publicados. `norte.py` traz o traçado da Finlândia, da Lapônia, da Carélia e da Irlanda gaélica. `formas_json.py bNN lon lat ANO…` diz que formas cobrem um ponto na montagem pronta, com pouca memória. `semficha.py bNN bMM` aponta nome sem ficha antes da emenda, e `faixa_prim.sh BLOCO…` faz a divisão de vários blocos em fila.']
     open(p,'w').write('\n'.join(L))
+
+L=open(p).read().split('\n')
+if not any('faixas.py' in l for l in L):
+    i=next(k for k,l in enumerate(L) if l.startswith('`soltos.py'))
+    L[i+1:i+1]=['','`faixas.py bNN` aplica `faixas.txt` no arquivo de fichas, depois da montagem: a descrição que cita um governante ou um fato de poucos anos só aparece nesses anos. Território novo com descrição assim ganha uma linha em `faixas.txt`.']
+    open(p,'w').write('\n'.join(L))

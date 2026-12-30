@@ -37,7 +37,7 @@ FUNDO=[(840,1322,SAM,LAP_FI,'FIN'),(840,1322,SAM,LAP_SE,'SWE'),   # até a prime
     (840,1154,SUO,SUOM,'FIN'),                                    # primeira cruzada sueca, data tradicional
     (1172,1541,IRG,ULS,'IRL'),(1172,1541,IRG,ULS,'GBR'),(1172,1541,IRG,THO,'IRL'),(1172,1541,IRG,DES,'IRL'),
     (1235,1541,IRG,CNM,'IRL'),(1270,1541,IRG,MID,'IRL'),(1270,1541,IRG,WIC,'IRL'),   # Lordship of Ireland, mapa de 1300; Laois e Wicklow voltam aos gaélicos na década de 1270
-    (1171,1234,IN_,ILHA.difference(G1),'IRL'),(1177,1234,IN_,ILHA.difference(G1),'GBR'),(1235,1269,IN_,ILHA.difference(unary_union([ULS,THO,DES,CNM])),'IRL'),(1270,1541,IN_,ILHA.difference(G2),'IRL'),(1235,1541,IN_,ILHA.difference(ULS),'GBR'),   # a parte inglesa tem nome próprio (issue 85)
+    (1171,1234,IN_,ILHA.difference(G1),'IRL'),(1177,1234,IN_,ILHA.difference(G1),'GBR'),(1235,1269,IN_,ILHA.difference(unary_union([ULS,THO,DES,CNM])),'IRL'),(1270,1314,IN_,ILHA.difference(G2),'IRL'),(1318,1541,IN_,ILHA.difference(G2),'IRL'),(1235,1314,IN_,ILHA.difference(ULS),'GBR'),(1318,1541,IN_,ILHA.difference(ULS),'GBR'),   # a parte inglesa tem nome próprio (issue 85)
     (1172,1234,IRG,CON,'IRL')]                                    # Connacht conquistada por Richard de Burgh em 1235
 FICHA={SAM:('Comunidades','do povo sami, em siidas e sem Estado; noruegueses, suecos e Novgorod iam cobrar tributo','blank','Sámi people','Religiões tradicionais'),
     CAR:('Tribos','povo da Carélia e de Savo, com governo próprio até Novgorod e a Suécia se imporem no século XIII','blank','Karelians','Religiões tradicionais'),

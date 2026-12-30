@@ -1,4 +1,4 @@
-governos cortados 2 formas 125495 -> 125494
+governos cortados 2 formas 135269 -> 135268
 Aaniiih (1050, 1074) [(1050, 1074, 0.6)]
 Alabama (1050, 1074) [(1050, 1074, 1.2)]
 Arapaho (1050, 1074) [(1050, 1074, 0.0)]
@@ -44,4 +44,4 @@ Tunica (1050, 1074) [(1050, 1074, 1.3)]
 Tutelo (1050, 1074) [(1050, 1074, 0.0)]
 Utes (1050, 1074) [(1050, 1074, 0.0)]
 Wichita (1050, 1074) [(1050, 1074, 0.0)]
-125514 formas 4774 entidades; terras de 1050: ['Aaniiih', 'Alabama', 'Arapaho', 'Assiniboines', 'Atakapa', 'Caddo', 'Catawba', 'Caçadores-coletores da floresta subártica', 'Choctaws', 'Chtimacha', 'Crees', 'Crows', 'Dakotas (santees)', 'Fox', 'Ho-Chunks (winnebagos)', 'Illinois (illiniwek)', 'Innus (naskapis)', 'Inuítes', 'Iowa', 'Iroqueses (haudenosaunee)', 'Kansa', 'Knucati', 'Menomini', 'Miami', 'Missouri', 'Muscogees (creeks)', 'Nakotas (yanktons)', 'Naniaho', 'Natchez', 'Ojíbuas', 'Ojíbuas e odawas', 'Omaha', 'Osages', 'Oto', 'Potawatomi', 'Povos indígenas', 'Pés-Pretos', 'Quapaw', 'Shoshones', 'Susquehanna', "T'atsaot'ine", 'Tunica', 'Tutelo', 'Utes', 'Wichita']
+135288 formas 4774 entidades; terras de 1050: ['Aaniiih', 'Alabama', 'Arapaho', 'Assiniboines', 'Atakapa', 'Caddo', 'Catawba', 'Caçadores-coletores da floresta subártica', 'Choctaws', 'Chtimacha', 'Crees', 'Crows', 'Dakotas (santees)', 'Fox', 'Ho-Chunks (winnebagos)', 'Illinois (illiniwek)', 'Innus (naskapis)', 'Inuítes', 'Iowa', 'Iroqueses (haudenosaunee)', 'Kansa', 'Knucati', 'Menomini', 'Miami', 'Missouri', 'Muscogees (creeks)', 'Nakotas (yanktons)', 'Naniaho', 'Natchez', 'Ojíbuas', 'Ojíbuas e odawas', 'Omaha', 'Osages', 'Oto', 'Potawatomi', 'Povos indígenas', 'Pés-Pretos', 'Quapaw', 'Shoshones', 'Susquehanna', "T'atsaot'ine", 'Tunica', 'Tutelo', 'Utes', 'Wichita']

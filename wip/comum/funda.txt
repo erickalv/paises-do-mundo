@@ -245,3 +245,27 @@ Colômbia (Grã-Colômbia em dissolução)|1830|Grã-Colômbia|República|Gran C
 Tbilisi (conselho da cidade)|1067|Emirado de Tbilisi|Emirado|Emirate of Tbilisi
 Marquesado de Ferrara|1207|Comuna de Ferrara|Comuna|Ferrara
 Piemonte (condes de Saboia)|1045|Marca de Turim (Arduinici)|Marca|March of Turin
+Caríntia e Carníola (Spanheim)|1121|Ducado da Caríntia e Carníola|Ducado do Sacro Império Romano|Duchy of Carinthia
+Condado de Hainaut (Avesnes)|1279|Condado de Hainaut|Condado|County of Hainaut
+Vogtes de Weida, Gera e Plauen|1121|Vogtland (terras do Império)|Terras do Sacro Império|Vogtland
+Burgraviato de Nuremberg (condes de Raabs)|1104|Terras do rei na Francônia|Terras do Sacro Império|Burgraviate of Nuremberg
+Comuna de Ravena|1108|Arcebispado de Ravena|Arcebispado|Ravenna
+Comuna de Como|1108|Bispado de Como|Bispado|Como
+Comuna de Trieste|1294|Bispado de Trieste|Bispado|Trieste
+Condado de Holstein (Schauenburg)|1109|Holsácia (Ducado da Saxônia)|Parte do Ducado da Saxônia|Holstein
+Condado de Oldemburgo|1090|Ammerland (Ducado da Saxônia)|Parte do Ducado da Saxônia|Ammerland
+Senhorio de Jever|1358|Östringen (terra frísia)|Terra livre frísia|Östringen
+Senhorio de Camerino|1261|Camerino|Cidade e território|Camerino
+Senhorio de Sanneck (Žovnek)|1129|Marca do Savinja|Marca do Sacro Império|Savinja March
+Krk (Frangipani)|1429|Condado de Krk|Condado|House of Frankopan
+Condado de Krk|1117|Krk (cidade dálmata)|Cidade bizantina de nome|Krk
+Valais (bispado de Sion e as sete dezenas)|1353|Valais (bispado de Sion)|Bispado|Prince-Bishopric of Sion
+Carcassonne e Béziers (Trencavel)|1066|Condados de Carcassonne e Béziers|Condados|County of Carcassonne
+Rashtrakutas de Badaun|1079|Panchala (chefes locais)|Chefias locais|Panchala
+Umerkot (rajputes sodhas)|1124|Umerkot (chefes locais)|Chefias locais|Umerkot
+Sultanato de Bale|1199|Chefias de Bale|Chefias|Sultanate of Bale
+Prebostado de Ellwangen|1459|Abadia de Ellwangen|Abadia imperial|Ellwangen Abbey
+Reino de Phayao|1093|Chefias tais de Phayao|Chefias|Phayao Kingdom
+Kokonor (tibetanos e mongóis locais)|1226|Kokonor (tribos tibetanas)|Tribos|Qinghai Lake
+Sultanato de Indragiri|1297|Chefias de Indragiri|Chefias|Indragiri Sultanate
+Reino de Blambangan|1294|Leste de Java (chefes locais)|Chefias|Blambangan Kingdom

@@ -1,7 +1,7 @@
 """Correções de lugar que valem em vários blocos: a terra que o mapa do app ou o OpenHistoricalMap dá a um governo décadas antes da hora.
 Cada regra: (área, {governos que perdem a terra}, [(ano1, ano2, governo novo)]), sempre em 31/dez. Governo novo '@lon,lat' = quem tem esse ponto naquele ano.
 As emendas chamam remenda(B, E, _p, cria, NE, ano1, ano2) depois da estepe; motivo e fonte de cada regra ao lado dela e em docs/decisoes/."""
-import json,ducados,norte
+import json,unicodedata,ducados,norte
 from shapely.geometry import box,Point,Polygon,shape
 from shapely.ops import unary_union
 import shapely
@@ -24,6 +24,8 @@ FRC=Comeca(FRB|{'Condado de Flandres','Flandres (','Borgonha, Artois'})   # quem
 FLB=Comeca({'Estado Borgonhês','Condado de Flandres','Ducado da Borgonha','Reino da França'})
 def provincias(*q):
     return unary_union([shape(f['geometry']).buffer(0) for f in json.load(open('/home/user/work/dl/admin1.geojson'))['features'] if (f['properties']['adm0_a3'],f['properties']['name']) in q])
+def pais(iso,fora=()):
+    return unary_union([shape(f['geometry']).buffer(0) for f in json.load(open('/home/user/work/dl/admin1.geojson'))['features'] if f['properties']['adm0_a3']==iso and unicodedata.normalize('NFD',f['properties']['name'] or '').encode('ascii','ignore').decode() not in fora])
 OSS,DAG='Ossétia (sociedades das montanhas)','Chechênia e Daguestão (povos e canatos independentes)'; RUS_={'Grão-Principado de Moscou','Czarado da Rússia','Império Russo','Astracã (Ivan Zarutsky)'}
 ANS='Margraviato de Brandemburgo-Ansbach'; FIN='Marquesado de Finale (Del Carretto)'; SUE={'Suécia','Suécia (União de Kalmar; regentes Sture)','Suécia (União de Kalmar, sob Cristiano II)','Suécia (União de Kalmar, sob João I)','Suécia (União de Kalmar, sob Cristiano I)','Reino da Suécia (Carlos Knutsson)','Reino da Suécia (disputado)','Suécia (disputada; Guerra de Libertação Sueca)'}
 YED=Polygon([(30.1,46.3),(29.6,46.9),(29.0,47.2),(28.75,47.7),(28.6,48.25),(29.5,48.6),(31.5,48.5),(33.6,48.3),(33.5,47.2),(32.6,46.62),(32.3,46.3),(31.0,46.0)])   # do Dniester ao Dnieper
@@ -492,6 +494,9 @@ def regras(NE):
     (box(91.6,20.5,93,22.6),Comeca({'Sultanato de Bengala'}),[(840,1339,'@93.1,20.8')]),   # Cox's Bazar: Arracão até a conquista de Chittagong (1340). Wikipedia: Chittagong
     (box(22.3,52.9,23.3,53.9),Comeca({'Polônia','Reino da Polônia'}),[(840,1282,'Sudóvios (iotvíngios)'),(1283,1382,'@22.07,53.18')]),   # Goniądz e Augustów
     (box(22,43,29,46.2),{'Principado da Valáquia'},[(1050,1241,'Cumânia (confederação cumana)')]),   # voivodados só depois dos mongóis. Wikipedia: Founding of Wallachia, Litovoi
+    (pais('ROU',('Constanta','Tulcea')).intersection(box(22.3,43.5,28.3,45.7)),{'Império Bizantino'},[(1000,1090,'Pechenegues')]),   # ao norte do Danúbio, Bizâncio não governava. Wikipedia: Pechenegs, Paristrion
+    (box(52,40,62.5,58),{'Cumânia (confederação cumana)'},[(1221,1235,'Império Mongol')]),   # a leste do Ural e a Corásmia: do ulus de Jochi desde a queda de Urgench (1221). Wikipedia: Mongol conquest of the Khwarazmian Empire, Jochi
+    (pais('MMR').intersection(box(97,11.5,99.4,15.8)),{'Reino de Suphannaphum'},[(840,1056,'Mons do baixo Irauádi (Thaton e Pegu)')]),   # Tenasserim: dos mons até Pagan (1057). Wikipedia: Thaton Kingdom
     (provincias(('CHN','Guizhou')),Comeca({'Império Mongol','Império Yuan','Dinastia Jin'}),[(960,1278,GZH)]),   # Guizhou: reinos yi independentes até os Yuan. Wikipedia: Mu'ege, Ziqi Kingdom
     (box(4.4,36.4,5.7,37.0),{'Reino Haféssida de Túnis'},[(840,1228,'@5.41,36.19')]),   # Bugia: almóada até os haféssidas se separarem (1229)
     (Point(-.64,35.7).buffer(.3),{'Reino Zianida de Tlemcen'},[(840,1235,'@-0.63,35.2')]),   # Orã: como o interior, até os zianidas (1236)
@@ -624,22 +629,25 @@ def nascidos(B,E,a,b):
     for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nasce.txt')):
         if not l.strip() or l[0]=='#': continue
         n,u,c,_=l.rstrip('\n').split('|'); g=box(*map(float,c.lstrip('!').split(','))) if c else None
-        if int(u)>a: R.append((n,int(u),None if g is None else box(-180,-90,180,90).difference(g) if c[0]=='!' else g))
+        u,_,x=u.partition(';'); x=tuple(map(int,x.split('-'))) if x else (0,-1)   # '1512;1322-1335': de 1512 em diante e também de 1322 a 1335
+        if int(u)>a: R.append((n,int(u),None if g is None else box(-180,-90,180,90).difference(g) if c[0]=='!' else g,x))
     def nome(e,y): return next((n for p,q,n in E[e]['nomes'] if p<=y<=q),'') if e in E else ''
-    val={}
+    vale=lambda j,y: y<R[j][1] and not R[j][3][0]<=y<=R[j][3][1]; junto={}; val={}
     def lim(g):
         if id(g) not in val: val[id(g)]=(g,g if g.is_valid else g.buffer(0))
         return val[id(g)][1]
     def pol(g): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and p.area>1e-5]
     novos={}; corte={}; conta=collections.Counter(); memo={}; tocado=collections.defaultdict(set); sem=collections.Counter()
-    for y in range(a,min(b,max([u for _,u,_ in R],default=a)-1)+1):
+    for y in range(a,min(b,max([q[1] for q in R],default=a)-1)+1):
         if y%50==0: print('nascidos',y,len(memo),flush=True)
-        r=[(n,g) for n,u,g in R if y<u]; V=[f for f in B if f['y0']<=y<=f['y1'] and not f['g'].is_empty]; V.sort(key=lambda f:(f.get('z',1),-f['g'].area))
+        r=[(q[0],q[2]) for j,q in enumerate(R) if vale(j,y)]; V=[f for f in B if f['y0']<=y<=f['y1'] and not f['g'].is_empty]; V.sort(key=lambda f:(f.get('z',1),-f['g'].area))
         N=[nome(f['e'],y) for f in V]; T=None
         for i,f in enumerate(V):
-            for n,g in r:
-                if f['e'][:2]!='c-' or not N[i].startswith(n): continue
-                ch=(id(f['g']),n,id(g))
+            S=[j for j in range(len(R)) if vale(j,y) and N[i].startswith(R[j][0])] if f['e'][:2]=='c-' else []   # todas as linhas que valem para esse governo nesse ano, juntas
+            if S:
+                S=tuple(S)
+                if S not in junto: junto[S]=None if any(R[j][2] is None for j in S) else unary_union([R[j][2] for j in S])
+                g=junto[S]; ch=(id(f['g']),S)
                 if ch not in corte:
                     k=lim(f['g']); corte[ch]=(k,shapely.geometry.Polygon()) if g is None else (k.intersection(g),k.difference(g)) if k.intersects(g) else None
                     if corte[ch] and not pol(corte[ch][0]): corte[ch]=None
@@ -654,12 +662,11 @@ def nascidos(B,E,a,b):
                             an=p.buffer(raio).exterior; P=shapely.points([an.interpolate(t/60,normalized=True).coords[0] for t in range(60)]); dono={}
                             for a_,k in zip(*T.query(P,predicate='within').tolist()):
                                 if V[k]['e'][:2]=='c-' and not any(N[k].startswith(m) and (h is None or h.contains(P[a_])) for m,h in r): dono[a_]=max(k,dono.get(a_,-1))
-                            if dono: d.append((collections.Counter(V[k]['e'] for k in dono.values()).most_common(1)[0][0],p.buffer(.006))); break
+                            if dono: d.append((collections.Counter(V[k]['e'] for k in dono.values()).most_common(1)[0][0],p)); d[-1]=(d[-1][0],p if d[-1][0]==f['e'] else p.buffer(.006)); break
                         else: sem[N[i]]+=1
                     memo[mk]=d
                 tocado[id(f)].add((y,ch)); conta[N[i][:40]]+=1
                 for m,(e,p) in enumerate(memo[mk]): novos.setdefault((mk,m,e),(p,set()))[1].add(y)
-                break
     out=[]
     for f in B:
         Y=dict(tocado.get(id(f),()))
