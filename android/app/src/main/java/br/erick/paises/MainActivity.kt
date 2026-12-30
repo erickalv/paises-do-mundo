@@ -261,6 +261,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         when {
             reporter.draft != null -> reporter.draft = null
             reporter.problem != null -> reporter.problem = null
+            model.tipsShowing -> model.closeTips()
             model.dialog != null -> model.dialog = null
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
             model.historyPending -> model.cancelHistory()
@@ -280,7 +281,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     Box(Modifier.fillMaxSize().background(Bg)) {
         AndroidView(factory = { host }, modifier = Modifier.fillMaxSize())
 
-        val modal = model.dialog != null || reporter.draft != null || reporter.problem != null
+        val modal = model.dialog != null || reporter.draft != null || reporter.problem != null || model.tipsShowing
         val page = model.optionsOpen || (model.mode == Mode.HISTORY && ((model.sideOpen && model.sideTab == 0) || model.eventCard != null))
         Box(Modifier.fillMaxSize().then(if (modal || page) Modifier.clearAndSetSemantics {} else Modifier)) {
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
@@ -329,6 +330,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             }
         }
 
+        if (model.tipsShowing) TipCard(model)
         model.dialog?.let { d -> DialogOverlay(model, d) }
         reporter.draft?.let { d -> ReportSheet(reporter, d) }
         reporter.problem?.let { p -> ProblemDialog(reporter, p) }

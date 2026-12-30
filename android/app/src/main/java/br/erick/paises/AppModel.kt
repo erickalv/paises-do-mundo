@@ -475,6 +475,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** tab of the side panel: 0 = search, 1 = colours by category */
     var sideTab by mutableStateOf(1)
     var optionsOpen by mutableStateOf(false)
+    /** which of the first-time notices of the History tab is next; [TIPS].size once they were all seen or skipped */
+    var tipStep by mutableStateOf(if (prefs.getBoolean("tipsSeen", false)) TIPS.size else 0)
+        private set
+    val tipsShowing get() = mode == Mode.HISTORY && !optionsOpen && tipStep < TIPS.size
+    fun nextTip() { if (tipStep >= TIPS.lastIndex) closeTips() else tipStep++ }
+    fun closeTips() { tipStep = TIPS.size; prefs.edit().putBoolean("tipsSeen", true).apply() }
     /** page of Opções shown inside it; null = the main list */
     var optionsPage by mutableStateOf<OptionsPage?>(null)
     /** the years are running on their own */
