@@ -7,6 +7,8 @@
 #   + anos | nomes        entra no grupo nesses anos (nomes separados por ";", ou ~expressão regular)
 #   - anos | nomes        fica de fora; a primeira regra que serve para o nome e o ano vale
 #   / anos | nomes        território com uma parte dentro e outra fora: corta.py traça o limite
+#   [código] nome | anos | vinculo    união, liga ou vassalagem: cada um segue com a sua cor e o seu nome; a ficha diz de que fazia
+#                         parte e o atalho acende todos. Aqui "/" = entrou só com uma parte das terras (aparece no texto, não acende)
 #   linha recuada = continuação dos nomes; "#" = motivo e fonte
 #
 # Fontes: Cliopatria (formas "(Holy Roman Empire)", "(Kingdom of France)"…), OpenHistoricalMap (relação do Sacro Império), as
@@ -313,11 +315,6 @@ principal: Império Mongol
 # issue 40 (Erick, 14/dez): até a morte de Kublai (1294) os quatro canatos eram partes de um império só
 + 1242-1294 | Império Yuan; Horda de Ouro; Ilcanato; Canato de Chagatai
 
-[daiviet] Đại Việt | 1543-1786
-# um império só no nome dos Lê, governado pelos Trịnh no norte e pelos Nguyễn no sul; os Mạc (dinastia rival) ficam de fora
-principal: Đại Việt (dinastia Lê, senhores Trịnh)
-+ 1600-1786 | Cochinchina (senhores Nguyễn)
-
 [yuannorte] Yuan do Norte | 1369-1633
 # o grande cã da casa de Gengis reinava, ao menos no nome, sobre os mongóis do norte e do sul; os oirates ficam de fora
 principal: Yuan do Norte
@@ -463,3 +460,156 @@ principal: Império Samânida
 [gaznevida] Império Gaznévida | 977-1048
 principal: Império Gaznévida
 + 977-1048 | ~(Gazni e Cabul|Herat|Baluchistão) \(Império Gaznévida\); Corásmia (gaznévida)
+
+# ================================================================ vínculos
+# União, liga, suserania ou conjunto de reinos que a história trata como um só quadro, mas que nunca foi um Estado único.
+# O mapa não muda: nada de cor comum nem de nome comum. Motivos em docs/decisoes/2026-12-30-imperios-agrupados.md.
+
+# --- uniões de reinos
+[kalmar] União de Kalmar | 1397-1522 | vinculo
+- 1397-1522 | ~Suécia \((em revolta|disputada).*
++ 1397-1522 | Dinamarca-Noruega; ~Suécia \(União de Kalmar.*
+
+[polonialituania] União da Polônia e da Lituânia | 1386-1568 | vinculo
+# mesmo rei, menos em 1440–1447 e 1492–1501; Estado único desde a União de Lublin (1569)
++ 1386-1439 | Reino da Polônia; Grão-Ducado da Lituânia
++ 1447-1491 | Reino da Polônia; Grão-Ducado da Lituânia
++ 1501-1568 | Reino da Polônia; Grão-Ducado da Lituânia
+
+[iberica] União Ibérica | 1580-1639 | vinculo
++ 1580-1639 | Espanha; Portugal (União Ibérica); Ceuta (Portugal, União Ibérica)
+
+[coroas] União das Coroas (Inglaterra, Escócia e Irlanda) | 1603-1706 | vinculo
++ 1603-1648 | Reino da Inglaterra; Reino da Escócia; Reino da Irlanda
++ 1660-1706 | Reino da Inglaterra; Reino da Escócia; Reino da Irlanda
+
+[hanover] União da Grã-Bretanha com Hanôver | 1714-1836 | vinculo
+# mesma pessoa no trono, de Jorge I à morte de Guilherme IV (junho de 1837)
++ 1714-1836 | Reino da Grã-Bretanha; Reino da Irlanda; Reino Unido; Eleitorado de Hanôver; Eleitorado de Hanôver (restaurado); Reino de Hanôver
+
+[suecianoruega] União da Suécia com a Noruega | 1814-1904 | vinculo
++ 1814-1904 | Suécia (em união com a Noruega); Noruega (em união com a Suécia)
+
+[romano] Império Romano (Ocidente e Oriente) | 395-475 | vinculo
+# duas cortes de um império que continuava um só na lei
++ 395-475 | Império Romano do Ocidente; Império Romano do Oriente
+
+[daiviet] Đại Việt (Trịnh e Nguyễn, sob os imperadores Lê) | 1600-1786 | vinculo
+# os dois senhores diziam governar em nome dos Lê, mas eram na prática dois Estados em guerra; os Mạc eram dinastia rival
++ 1600-1786 | Đại Việt (dinastia Lê, senhores Trịnh); Cochinchina (senhores Nguyễn)
+
+# --- ligas e confederações
+[reno] Confederação do Reno | 1806-1812 | vinculo
++ 1806-1812 | Reino da Baviera; Reino de Württemberg; Grão-Ducado de Baden; Grão-Ducado de Hesse; Ducado de Nassau; Grão-Ducado de Berg; Principado de Isenburg; Liechtenstein; Principado de Hohenzollern-Sigmaringen; Principado de Hohenzollern-Hechingen; Principado de Salm; Ducado de Arenberg-Meppen; ~Estados do príncipe-primaz Dalberg \(.*; Grão-Ducado de Frankfurt; Grão-Ducado de Würzburg; Reino da Saxônia; Ducado de Saxe-Weimar-Eisenach; Ducado de Saxe-Gota-Altemburgo; Ducado de Saxe-Meiningen; Ducado de Saxe-Hildburghausen; Ducado de Saxe-Coburgo-Saalfeld
++ 1807-1812 | Reino da Vestfália; Ducado de Anhalt-Dessau; Ducado de Anhalt-Bernburg; Ducado de Anhalt-Köthen; Principado de Schwarzburg-Sondershausen; Principado de Schwarzburg-Rudolstadt; Principado de Waldeck; Principado de Lippe; Principado de Schaumburg-Lippe; Principado de Reuss-Greiz (linha mais velha); Principado de Reuss-Gera (linha mais nova)
++ 1808-1812 | Ducado de Mecklemburgo-Schwerin; Ducado de Mecklemburgo-Strelitz; Ducado de Oldemburgo
+
+[germanica] Confederação Germânica | 1815-1865 | vinculo
+# dissolvida em agosto de 1866. Áustria e Prússia entraram só com as terras do antigo Sacro Império (sem Hungria, Galícia, Lombardia, Posen e Prússia)
++ 1815-1865 | Cidade Livre de Bremen; Cidade Livre de Hamburgo; Cidade Livre de Lübeck; Cidade Livre de Frankfurt; ~Ducado de (Holstein|Lauemburgo) \(Dinamarca\); ~Ducado de Saxe-.*; ~Grão-Ducado de Saxe-.*; Landgraviato de Hesse-Homburg; ~Principado de (Hohenzollern|Schwarzburg|Reuss)-.*; Principado de Waldeck; Principado de Lippe; Principado de Schaumburg-Lippe; Eleitorado de Hesse; Reino da Baviera; Reino de Württemberg; Grão-Ducado de Baden; Grão-Ducado de Hesse; Ducado de Nassau; Reino da Saxônia; ~Ducado de Anhalt-.*; Ducado de Brunsvique; Reino de Hanôver; ~Grão-Ducado de Mecklemburgo-.*; Grão-Ducado de Oldemburgo; Liechtenstein
+/ 1815-1865 | Império Austríaco; Reino da Prússia; Reino Unido dos Países Baixos; Países Baixos
+
+[suicos] Confederação Suíça e associados | 1499-1797 | vinculo
+principal: Antiga Confederação Suíça
++ 1499-1797 | Três Ligas (Grisões); República das Três Ligas (Grisões); Valais (bispado de Sion e as sete dezenas); República do Valais; Condado de Neuchâtel; Principado de Neuchâtel; Principado de Neuchâtel (Prússia); República de Mulhouse (associada à Confederação Suíça)
++ 1526-1797 | República de Genebra
+
+# --- suseranos, vassalos e tributários
+[italiaimperial] Itália imperial (suserania do Sacro Império) | 1459-1795 | vinculo
+# feudos do Império na lei; na prática, Estados à parte (por isso saem do grupo do Sacro Império em 1458)
++ 1459-1795 | ~Ducado de Milão \((Sforza|sob a França)\); Ducado de Saboia; Marquesado de Mântua; Ducado de Mântua; Marquesado de Monferrato; Marquesado de Saluzzo; ~Ducado de Ferrara, Módena e Reggio \(Este\); Ducado de Módena; Condado de Guastalla; Ducado de Guastalla; Condado de Mirandola; Principado de Mirandola; Ducado de Mirandola; Marquesado de Massa e Carrara; Principado de Massa e Carrara; Ducado de Massa e Carrara; Senhorio de Piombino; Principado de Piombino; Marquesado de Finale (Del Carretto); Senhorio de Novellara e Bagnolo (Gonzaga); Condado de Novellara e Bagnolo; Ducado de Florença; Grão-Ducado da Toscana
+
+[feudospolonia] Feudos da coroa polonesa | 1466-1794 | vinculo
+principal: Reino da Polônia; República das Duas Nações
++ 1466-1794 | Estado da Ordem Teutônica (vassalo da Polônia); Ducado da Prússia (feudo polonês); Ducado da Prússia (Brandemburgo, feudo polonês); Ducado da Curlândia e Semigália
+
+[horda] Horda de Ouro e principados russos tributários | 1242-1479 | vinculo
+# os príncipes recebiam do cã a carta (yarlyk) para governar; fim no rio Ugra (1480)
+principal: Horda de Ouro; Horda de Ouro (cãs rivais de Sarai); Grande Horda
++ 1242-1479 | Principado de Kiev (vassalo da Horda); Grão-Principado de Vladimir; Principado de Rostov; Principado de Yaroslavl; Grão-Principado de Tver; Principado de Suzdal; Principado de Nizhny Novgorod-Suzdal; Principado de Moscou; Grão-Principado de Moscou; Grão-Principado de Riazã; República de Novgorod
++ 1242-1361 | Chernigov e Novgorod-Severski
++ 1246-1339 | ~(Reino da )?Galícia e Volínia \(.*
++ 1242-1339 | Principado de Smolensk
+
+[canatos] Canatos mongóis (primazia dos Yuan) | 1304-1335 | vinculo
+# a paz de 1304 reconheceu o imperador Yuan como grande cã, sem governo comum
++ 1304-1335 | Império Yuan; Horda de Ouro; Ilcanato; Canato de Chagatai
+
+[karakhitai] Kara Khitai e vassalos | 1132-1211 | vinculo
+principal: ~Kara Khitai \(.*
++ 1132-1211 | ~.* \(vassal[oa]s? dos Kara Khitai\)
+
+[otomanosvassalos] Vassalos e tributários do Império Otomano | 1417-1912 | vinculo
+principal: Império Otomano
++ 1417-1858 | Principado da Valáquia
++ 1503-1858 | Principado da Moldávia
++ 1859-1876 | Principados Unidos da Moldávia e Valáquia; Principados Unidos (Romênia); Romênia
++ 1458-1805 | República de Ragusa
++ 1478-1773 | Canato da Crimeia
++ 1525-1829 | Regência de Argel
++ 1574-1880 | Tunísia otomana (eialete); Beilhique de Túnis
++ 1711-1834 | Paxalato de Trípoli (dinastia Caramanli)
++ 1517-1802 | Xerifado de Meca (Império Otomano)
++ 1538-1912 | ~.* \((vassal[oa]s?|tributári[oa]s?)( do Império)? otoman[oa]s?\); Principado de Samos (tributário do Império Otomano)
++ 1815-1877 | Sérvia
++ 1867-1912 | Quedivato do Egito
++ 1878-1907 | Principado da Bulgária
+
+[siao] Sião e tributários | 1378-1908 | vinculo
+principal: Reino de Ayutthaya (Sião); Reino de Thonburi (Sião); Sião
++ 1378-1908 | Reino de Sukhothai (vassalo de Ayutthaya); Lan Na (sob suserania de Ayutthaya); ~.* \((vassalo|tributários?) do Sião\); Pahang (sob o Sião)
+
+[toungoo] Birmânia de Toungoo e vassalos | 1558-1739 | vinculo
+principal: Reino de Toungoo (Birmânia)
++ 1558-1739 | ~.* \(vassalo da Birmânia\)
+
+[etiopia] Etiópia e tributários | 1332-1877 | vinculo
+principal: Abissínia
++ 1332-1877 | Sultanato de Ifat (tributário da Etiópia); Reino de Ennarea (tributário da Etiópia); Xoa (senhores locais da Abissínia); Reino de Xoa
+
+# --- partes de um todo desfeito ou nunca unido, estudadas juntas
+[taifas] Reinos de taifas de Al-Andalus | 1031-1261 | vinculo
++ 1031-1261 | ~Taifas? de .*; ~(Alentejo e Algarve|Múrcia|Lérida|Tortosa) \(taifas muçulmanas\); Valência (sob a taifa de Toledo)
+
+[gales] Reinos do País de Gales | 1000-1282 | vinculo
++ 1000-1282 | ~(Gwynedd|Powys|Deheubarth|Morgannwg)( .*)?; ~Gales \(reino de .*; ~(País|Principado) de Gales \(.*
+
+[rusdividida] Principados da Rus | 1132-1239 | vinculo
+# depois da morte de Mstislau (1132), cada ramo da dinastia governou a sua terra
++ 1132-1239 | Principado de Kiev; Chernigov e Novgorod-Severski; Principado de Smolensk; Grão-Principado de Riazã; Rostov e Suzdal (Yuri Dolgoruki); Grão-Principado de Vladimir; República de Novgorod; Novgorod (príncipe Vsevolod); Pskov (autônoma, sob Novgorod); Principado da Volínia; ~Galícia \((?!ocupação).*; ~Galícia e Volínia \(.*; Principado de Rostov; Principado de Yaroslavl; Principado de Murom
+
+[cruzados] Estados cruzados | 1098-1290 | vinculo
++ 1098-1290 | ~Reino de Jerusalém.*; Principado de Antioquia; Latakia (Principado de Antioquia); ~Condado de Edessa \(.*; Condado de Trípoli
+
+[tresreinos] Três Reinos da China | 220-279 | vinculo
++ 220-279 | Cao Wei; Shu Han; Shu (Liu Bei); Wu (Sun Quan); Wu Oriental
+
+[combatentes] Reinos Combatentes | -453--222 | vinculo
++ -453--222 | Reino de Qin; Reino de Chu; Reino de Yan; Reino de Zhao; ~Reinos de .*(Wei|Zhao|Han).*; Reino de Yue
+
+[cincodinastias] Cinco Dinastias e Dez Reinos | 907-978 | vinculo
++ 907-978 | ~.* \(Cinco Dinastias\); Tang Posterior e Jin Posterior (guerra de Shi Jingtang); Zhou Posterior; Reino de Wu (Yang); Tang do Sul; Reino de Wuyue; Reino de Min; Min e Yin (guerra civil dos Wang); Reino de Chu (Ma); Han do Sul; Grande Yue (Liu Yan); Shu Anterior; Shu Posterior; Jingnan (Nanping); Jingnan (Gao Jixing); Han do Norte (Taiyuan)
+
+[beilhiques] Beilhiques da Anatólia | 1256-1521 | vinculo
++ 1256-1521 | ~Beilhique de .*
+
+[timuridas] Estados timúridas | 1405-1506 | vinculo
++ 1405-1506 | ~.*[Tt]imúrid.*
+
+[decao] Sultanatos do Decão | 1490-1686 | vinculo
++ 1490-1686 | Sultanato de Bijapur; Sultanato de Ahmadnagar; Sultanato de Berar; Sultanato de Golconda; Sultanato de Bidar; Sultanato Bahmânida (nominal)
+
+[maias] Províncias maias do Iucatã | 1441-1546 | vinculo
++ 1441-1546 | ~.* \(província maia\)
+
+[zhuzes] Zhuzes cazaques | 1718-1853 | vinculo
++ 1718-1853 | ~Zhuz .*
+
+[judicados] Juizados da Sardenha | 1050-1419 | vinculo
++ 1050-1419 | ~Juizado de .*
+
+[alemanhaocupada] Alemanha ocupada pelos Aliados | 1945-1948 | vinculo
++ 1945-1948 | ~Alemanha \(zona .*; Berlim (administração dos quatro Aliados)
+
+[austriaocupada] Áustria ocupada pelos Aliados | 1945-1954 | vinculo
++ 1945-1954 | ~Áustria \(zona .*; Viena (ocupação dos quatro Aliados)

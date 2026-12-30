@@ -12,6 +12,7 @@ def u32(n): a=u16(n); return a|(u16(n)<<16)
 i16=lambda n:u16(n).astype(np.uint16).astype(np.int16).astype(np.int64)
 col,row,cv,ct=i16(np_),i16(np_),u16(np_),u16(np_); x=np.cumsum(u8(nv))&255; y=np.cumsum(u8(nv))&255; T=u16(ni); K=[]
 for _ in range(nk): n=int(u16(1)[0]); K.append(bytes(u8(n)).decode())
+KC=[k.partition('#')[2] for k in K]; K=[k.partition('#')[0] for k in K]   # "ficha#grupo": a parte de dentro de um território cortado (corta.py)
 y0,y1=i16(nf),i16(nf); u8(nf*4); key=u16(nf); sq=u16(nf); z=u32(nr); R=np.cumsum(np.where(z&1,-((z+1)>>1),z>>1))
 F=np.concatenate([[0],np.cumsum(sq)]); V=np.concatenate([[0],np.cumsum(cv)]); I=np.concatenate([[0],np.cumsum(ct*3)]); dono=np.repeat(np.arange(nf),sq)
 cel=defaultdict(list)

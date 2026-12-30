@@ -4,14 +4,16 @@ from PIL import Image, ImageDraw
 import mapa as M
 W,Hh=3600,1800
 def px(lon,lat): return (lon+180)*10,(90-lat)*10
-def ano(a):
+def ano(a,cortes=False):
     """matriz com o número do nome + lista de nomes"""
     im=Image.new('I',(W,Hh),0); d=ImageDraw.Draw(im); nomes=[None]; cartas=[None]; idx={}
     for f in range(M.nf):
         if not(M.y0[f]<=a<=M.y1[f]): continue
         k=M.K[M.key[f]]; c=M.carta(k,a) if k in M.U else None
         if not c: continue
-        if k not in idx: idx[k]=len(nomes); nomes.append(c['n']); cartas.append(c)
+        g=M.KC[M.key[f]] if cortes else ''
+        if g: k+='#'+g
+        if k not in idx: idx[k]=len(nomes); nomes.append(c['n']+('#'+g if g else '')); cartas.append(c)
         v=idx[k]
         for p in M.R[M.F[f]:M.F[f+1]]:
             t=M.T[M.I[p]:M.I[p+1]]+M.V[p]

@@ -13,7 +13,8 @@ def le(arq=os.path.join(AQUI,'regras.txt')):
         else: linhas.append(l)
     for l in linhas:
         if l[0]=='[':
-            m=re.match(r'\[(\w+)\] (.+?) \| (-?\d+)-(-?\d+)',l); G.append(dict(id=m[1],nome=m[2],y=(int(m[3]),int(m[4])),principal=[],regras=[]))
+            m=re.fullmatch(r'\[(\w+)\] (.+?) \| (-?\d+)-(-?\d+)( \| vinculo)?',l); assert m,l
+            G.append(dict(id=m[1],nome=m[2],y=(int(m[3]),int(m[4])),vinculo=bool(m[5]),principal=[],regras=[]))
         elif l.startswith('principal:'): G[-1]['principal']=[x.strip() for x in l[10:].split(';') if x.strip()]
         else:
             m=re.match(r'([-+/]) (-?\d+)-(-?\d+) \|(.*)$',l); assert m,l
@@ -27,7 +28,7 @@ def anos_do_mapa():
     from multiprocessing import Pool
     D=defaultdict(set)
     with Pool() as p:
-        for a,ns in p.imap_unordered(_nomes,range(FIXO,1950),chunksize=8):
+        for a,ns in p.imap_unordered(_nomes,range(FIXO,1956),chunksize=8):
             for n in ns: D[n].add(a)
     return D
 def trechos(s):
@@ -60,9 +61,10 @@ def resolve(G,D):
                 if tipo=='/': corte[n]|=novos
         lim=lambda d:{n:s for n,s in d.items() if s}
         R.append(dict(g,principal=lim(principal),dentro=lim(dentro),corte=lim(corte)))
-    # um território está inteiro num grupo só
+    # um território está inteiro num grupo só (os vínculos não contam: ali cada um segue separado)
     dono=defaultdict(dict)
     for r in R:
+        if r['vinculo']: continue
         for parte in ('principal','dentro'):
             for n,s in r[parte].items():
                 for a in s:
@@ -77,10 +79,11 @@ def main():
     out=[]
     for r in R:
         o=dict(id=r['id'],n=r['nome'],p={n:trechos(s) for n,s in sorted(r['principal'].items())},m={n:trechos(s) for n,s in sorted(r['dentro'].items())})
+        if r['vinculo']: o['t']='vinculo'
         if r['corte']: o['c']={n:trechos(s) for n,s in sorted(r['corte'].items())}
         out.append(o)
         anos=set().union(*r['principal'].values(),*r['dentro'].values()) if r['dentro'] else set()
-        print(f"{r['id']}: {len(r['principal'])} principais, {len(r['dentro'])} Estados, {len(r['corte'])} cortados, anos {trechos(anos)}")
+        print(f"{r['id']}{' (vínculo)' if r['vinculo'] else ''}: {len(r['principal'])} principais, {len(r['dentro'])} Estados, {len(r['corte'])} cortados, anos {trechos(anos)}")
     for e in erros: print('ERRO',e)
     for e in soltos: print('aviso',e)
     if erros: sys.exit(1)

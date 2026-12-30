@@ -14,13 +14,14 @@ CHAO=[('sacro',('Monarquia de Habsburgo','Império Austríaco'),(1525,1560)),
       ('sacro',('Schleswig e Holstein','Ducado de Holstein-Gottorp'),(1374,)),
       ('sacro',('Estado Borgonhês','Países Baixos','Borgonha, Artois','Artois e Franco'),(1328,)),
       ('franca',('Estado Borgonhês','Países Baixos','Borgonha, Artois','Artois e Franco'),(1328,))]
+CORTE=3     # tipo da linha posta aqui: o app desenha como firme (1)
 FINO=4      # centésimos de grau: tira mais fina que isso é sobra de traçado, não território
 class Mapa:
     """hist2.bin aberto em listas, como em pack-linhas.mjs"""
     def __init__(s,arq):
-        b=open(arq,'rb').read(); assert b[:4]==b'PDM4'; o=4
+        s._p={}; b=open(arq,'rb').read(); assert b[:4]==b'PDM4'; o=4
         def u8(n):
-            nonlocal o; a=np.frombuffer(b,np.uint8,n,o).astype(np.int64); o+=n; return a
+            nonlocal o; a=np.frombuffer(b,np.uint8,int(n),int(o)).astype(np.int64); o+=n; return a
         def u16(n): a=u8(n); return a|(u8(n)<<8)
         def u32(n): a=u16(n); return a|(u16(n)<<16)
         i16=lambda n:u16(n).astype(np.uint16).astype(np.int16).astype(np.int64)
@@ -53,20 +54,123 @@ class Mapa:
         assert max(len(l[4]) for l in L)<256
         open(arq,'wb').write(cab+b''.join(B)); return len(cab)+sum(map(len,B))
     def sem_cortes(s):
-        """o arquivo como saiu de formato2: sem as formas, peças e linhas que este programa pôs"""
-        velhas=sum('#' in f['k'] for f in s.formas)
-        if not velhas: return 0
-        usadas={q for f in s.formas if '#' not in f['k'] for q in f['q']}; n=max(usadas)+1
-        assert all(q in usadas for q in range(n)) or True
-        s.formas=[f for f in s.formas if '#' not in f['k']]
+        """o arquivo como saiu de formato2: sem as formas, peças e linhas (tipo CORTE) que este programa pôs"""
+        velhas=sum('#' in f['k'] for f in s.formas); s.formas=[f for f in s.formas if '#' not in f['k']]
+        n=max(q for f in s.formas for q in f['q'])+1; tira=len(s.col)-n
         for c in('col','row','verts','tris'): setattr(s,c,getattr(s,c)[:n])
-        s.linhas=[l for l in s.linhas if l[2]<8 and not l[3][0][2]>1]
-        return velhas
+        s.linhas=[l for l in s.linhas if l[2]!=CORTE]
+        return velhas,tira
     def pol(s,p):
         if p not in s._p:
             x=s.verts[p][0]+s.col[p]*s.G+s.O; y=s.verts[p][1]+s.row[p]*s.G+s.O; t=s.tris[p].reshape(-1,3)
             s._p[p]=unary_union([g for g in shapely.polygons(np.stack([x[t],y[t]],-1).astype(float)) if g.area>0])
         return s._p[p]
-    _p={}
 def abre(g,r=FINO/2): return g.buffer(-r,join_style=2).buffer(r*1.02,join_style=2)
 def partes(g,tipo): return [p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type==tipo]
+
+def main():
+    import json,mapa
+    from linhas import longe
+    M=Mapa(ARQ); print('cortes antigos (formas, peças):',M.sem_cortes())
+    if '--sem' in sys.argv: print(M.grava(ARQ),'bytes'); return
+    GR={g['id']:g for g in json.load(open(os.path.join(AQUI,'../../android/app/src/main/assets/grupos.json'))) if g.get('t')!='vinculo'}
+    em=lambda T,a:any(p<=a<=q for p,q in T)
+    cel=lambda q:(M.col[q],M.row[q])
+    def caixa(c): return box(c[0]*M.G+M.O,c[1]*M.G+M.O,(c[0]+1)*M.G+M.O,(c[1]+1)*M.G+M.O)
+    porcel=collections.defaultdict(list)
+    for i,f in enumerate(M.formas):
+        for q in f['q']: porcel[cel(q)].append((i,q))
+    nome=lambda f,a:(mapa.carta(f['k'],a) or {}).get('n') if f['k'] in mapa.U else None
+    _ch={}
+    def chao(g,anos,c):
+        """o chão do grupo na célula c, naqueles anos: o que se vê dos territórios inteiros dele"""
+        if (g,anos,c) not in _ch:
+            u=[]
+            for a in anos:
+                acima=None
+                for i,q in reversed(porcel[c]):
+                    f=M.formas[i]
+                    if not f['y0']<=a<=f['y1']: continue
+                    n=nome(f,a); 
+                    if n is None: continue
+                    p=M.pol(q); v=p if acima is None else shapely.difference(p,acima)
+                    if em(GR[g]['m'].get(n,[])+GR[g]['p'].get(n,[]),a): u.append(v)
+                    acima=p if acima is None else shapely.union(acima,p)
+            _ch[g,anos,c]=unary_union(u) if u else Polygon()
+        return _ch[g,anos,c]
+    _dentro={}
+    def dentro(qs,g,anos):
+        k=(frozenset(qs),g,anos)
+        if k not in _dentro:
+            P=unary_union([M.pol(q) for q in qs]).buffer(.01); R=P.intersection(unary_union([chao(g,anos,c) for c in {cel(q) for q in qs}]).buffer(.6).buffer(-.6))
+            fora=abre(P.difference(R)); R=abre(P.difference(fora))
+            _dentro[k]=unary_union([p for p in partes(R,'Polygon') if p.area>400])
+        return _dentro[k]
+    novas={}; pecas={}; linhas=collections.defaultdict(set)
+    def peca(c,g):
+        """triângulos de um polígono da célula, em centésimos de grau"""
+        cx,cy=c[0]*M.G+M.O,c[1]*M.G+M.O; g=shapely.set_precision(g,1); ks=[p for p in partes(g,'Polygon') if p.area>=1]
+        if not ks: return None
+        ch=(c,shapely.normalize(shapely.MultiPolygon(ks)).wkb)
+        if ch not in pecas:
+            X=[];Y=[];T=[]
+            for p in ks:
+                an=[np.array(r.coords)[:-1,:2] for r in [p.exterior,*p.interiors]]; v=np.concatenate(an); t=mapbox_earcut.triangulate_float64(v,np.cumsum([len(r) for r in an]).astype(np.uint32)); T+=[int(k)+len(X) for k in t]; X+=(v[:,0]-cx).round().astype(int).tolist(); Y+=(v[:,1]-cy).round().astype(int).tolist()
+            assert min(X+Y)>=0 and max(X+Y)<=M.G,(c,min(X+Y),max(X+Y))
+            pecas[ch]=len(M.col); M.col.append(c[0]); M.row.append(c[1]); M.verts.append((np.array(X),np.array(Y))); M.tris.append(np.array(T))
+        return pecas[ch]
+    npeca=len(M.col)
+    for i,f in enumerate(list(M.formas)):
+        if f['k'] not in mapa.U or not any(nome(f,a) for a in(f['y0'],f['y1'])) and f['y1']-f['y0']<2: continue
+        for g,ini,anos in CHAO:
+            c=GR[g].get('c',{}); ys=[a for a in range(max(f['y0'],GR_INI),min(f['y1'],1806)+1) if (n:=nome(f,a)) and n.startswith(ini) and em(c.get(n,[]),a)]
+            if not ys: continue
+            R=dentro(f['q'],g,anos)
+            if R.is_empty: continue
+            qs=[]; borda=collections.defaultdict(list)
+            for c_ in sorted({cel(q) for q in f['q']}):
+                meu=[q for q in f['q'] if cel(q)==c_]; r=R.intersection(caixa(c_))
+                if r.is_empty: continue
+                pc=unary_union([M.pol(q) for q in meu])
+                for q in meu:
+                    p=M.pol(q); d=p.intersection(r)
+                    if d.area<1: continue
+                    if p.area-d.area<max(1,.002*p.area): qs.append(q)
+                    else:
+                        n=peca(c_,d)
+                        if n is not None: qs.append(n)
+                # o limite novo: a borda de dentro que não é borda do território
+                l=unary_union([p.boundary for p in partes(shapely.set_precision(r,1),'Polygon')]).intersection(pc.buffer(-1.2)).intersection(caixa(c_).buffer(-.5))
+                borda[c_]=[s for s in partes(linemerge(partes(l,'LineString')) if len(partes(l,'LineString'))>1 else l,'LineString') if s.length>=3]
+            if not qs: continue
+            for y0,y1 in trechos(ys): novas.setdefault(i,[]).append(dict(f,y0=y0,y1=y1,k=f['k']+'#'+g,q=sorted(set(qs))))
+            for c_,ls in borda.items():
+                sobre=[(j,q) for j,q in porcel[c_] if j>i and M.formas[j]['y1']>=ys[0] and M.formas[j]['y0']<=ys[-1]]
+                for l in ls:
+                    toca=[(M.formas[j]['y0'],M.formas[j]['y1'],q) for j,q in sobre if M.pol(q).intersects(l)]
+                    for y0,y1 in trechos(ys):
+                        m=sorted({y0,y1+1}|{y for a,b,_ in toca for y in(a,b+1) if y0<y<=y1})
+                        for a,b in zip(m,m[1:]):
+                            v=l
+                            for p0,p1,q in toca:
+                                if p0<=a<=p1: v=v.difference(M.pol(q))
+                            for s in partes(v,'LineString'):
+                                pts=[]
+                                for x,y in s.coords:
+                                    x,y=round(x)-c_[0]*M.G-M.O,round(y)-c_[1]*M.G-M.O
+                                    if not pts or pts[-1]!=(x,y): pts.append((min(max(x,0),M.G),min(max(y,0),M.G)))
+                                if len(pts)>1 and s.length>=2: linhas[c_,tuple(min(pts,pts[::-1]))].update(range(a,b))
+    out=[]
+    for i,f in enumerate(M.formas): out.append(f); out+=novas.get(i,[])
+    M.formas=out
+    for (c,pts),ys in linhas.items(): M.linhas.append([c[0],c[1],CORTE,[[x,y,z] for (x,y),z in zip(pts,longe(list(pts),c[1]))],trechos(ys)])
+    M.linhas.sort(key=lambda l:(l[0],l[1]))
+    print(sum(map(len,novas.values())),'formas,',len(M.col)-npeca,'peças e',len(linhas),'linhas novas'); print(M.grava(ARQ),'bytes')
+GR_INI=1300
+def trechos(s):
+    out=[]
+    for a in sorted(s):
+        if out and a==out[-1][1]+1: out[-1][1]=a
+        else: out.append([a,a])
+    return out
+if __name__=='__main__': main()
