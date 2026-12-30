@@ -1,0 +1,465 @@
+# Estados dentro de um império ou reino maior (aprovado pelo Erick em 30/dez/2026: "use para todos os casos parecidos").
+# De longe o mapa da História mostra um território só; de perto, os Estados de dentro. Nada é apagado nem fundido.
+#
+# Formato
+#   [código] nome do grupo | anos
+#   principal: nomes que são o próprio império (tocar neles já é tocar no todo)
+#   + anos | nomes        entra no grupo nesses anos (nomes separados por ";", ou ~expressão regular)
+#   - anos | nomes        fica de fora; a primeira regra que serve para o nome e o ano vale
+#   / anos | nomes        território com uma parte dentro e outra fora: corta.py traça o limite
+#   linha recuada = continuação dos nomes; "#" = motivo e fonte
+#
+# Fontes: Cliopatria (formas "(Holy Roman Empire)", "(Kingdom of France)"…), OpenHistoricalMap (relação do Sacro Império), as
+# descrições já conferidas de cada território (hist2.json, "o") e a Wikipedia. gera.py confere os nomes; confere.py cruza com as formas.
+# Caso de dúvida ou vassalagem só no papel: fica separado. Os motivos estão em docs/decisoes/2026-12-30-imperios-agrupados.md.
+
+[sacro] Sacro Império Romano | 962-1805
+principal: Sacro Império Romano
+# 962–999: nomes do mapa anterior à revisão ("terras do Sacro Império"); Itália, Lorena, Boêmia e as marcas já eram de Otão I.
+# Fora: Países Baixos (Flandres era da França), Borgonha e Provença (só em 1032–1034), Veneza, Benevento, Salerno e os Estados Papais
++ 962-999 |
+  ~.* \((condados|estados|terras) do Sacro Império\); Alsácia e Metz (Sacro Império); Altmark (terras saxãs); Anhalt (terras saxãs); Arcebispado de Salzburgo;
+  Baden (Suábia); Württemberg (Suábia); Bremen (cidade do arcebispado); Bremen e Verden (terras saxãs); Brunsvique e Lüneburg (terras saxãs); Hamburgo;
+  Holstein (Ducado da Saxônia); Turíngia (terras francas); Carníola; Ducado da Baviera; Ducado da Boêmia; Ducado da Lorena; Marca Oriental (Ducado da Baviera);
+  Marca da Áustria (Babenberg); Marca de Meissen; Silésia (Boêmia); Trento (Marca de Verona); Vêneto (Marca de Verona, comunas e senhorios); Marca de Turim (Arduínicos);
+  Milão (Reino da Itália); Gênova (Reino da Itália); Lucca (Marca da Toscana); Marca da Toscana; Ferrara, Módena e Reggio (terras dos Canossa); Ducado de Espoleto
+# --- fora, embora as fontes às vezes pintem junto
+# conquistas dinamarquesas ao norte do Elba (1185–1227; o imperador as reconheceu em 1214)
+- 1185-1226 | Senhorio de Mecklemburgo; Condado de Schwerin; Ducado da Pomerânia
+- 1201-1226 | Lübeck (cidade do Sacro Império); Cidade Livre de Hamburgo; Holstein (Alberto de Orlamünde, vassalo da Dinamarca); Dithmarschen (aldeias autônomas); Condado de Holstein-Schaumburg
+- 1201-1224 | Principado-Bispado de Lübeck
+# Pomerânia: polonesa até 1180, imperial em 1181 (Lübeck), dinamarquesa em 1185, imperial de novo depois de Bornhöved (1227)
+- 1000-1180 | Ducado da Pomerânia
+# Tratado de Basileia (22/set/1499): os confederados e os associados saem de fato do Império
+- 1499-1805 | Antiga Confederação Suíça; Três Ligas (Grisões); Valais (bispado de Sion e as sete dezenas); Condado de Neuchâtel; Cidade Livre Imperial de Basileia; Cidade Livre Imperial de Schaffhausen
+# Tratado de Nuremberg (26/ago/1542): a Lorena passa a "livre e não incorporável"; Bar dependia da coroa da França na margem oeste do Mosa
+- 1542-1805 | Ducado da Lorena; Ducado da Lorena (ocupação francesa)
+# margem esquerda do Reno: francesa de fato desde 1797 (Campofórmio) e de direito em 1801
+- 1797-1805 | Renânia (ocupação francesa); Médio Reno (guarnições francesas)
+# Świdnica-Jawor: último ducado da Silésia independente, até a morte de Bolko II (1368)
+- 1000-1805 | Ducado de Świdnica-Jawor (Bolko II)
+# --- inteiros a vida toda
++ 1000-1805 |
+  Aachen (cidade do rei); Abadia Principesca de Fulda; Abadia Principesca de Kempten; Abadia Principesca de Stavelot-Malmedy; Abadia de Ellwangen;
+  Abadia de Fulda; Abadia de Kempten; Abadia de São Brás; Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império); Alsácia (ocupação
+  sueca); Alta Baviera (Luís II); Alta Baviera (Luís IV); Alta Baviera (Luís V e Meinardo); Alta Baviera (Rodolfo I e Luís IV); Alta Áustria (ocupação
+  franco-bávara); Alta Áustria (penhorada à Baviera); Alto Palatinado (Eleitorado do Palatinado); Alto Palatinado (ocupação bávara); Alto Reno
+  (ocupação francesa); Ammerland (Ducado da Saxônia); Arcebispado de Colônia; Arcebispado de Magdeburgo; Arcebispado de Magdeburgo (administrador
+  saxão); Arcebispado de Magdeburgo (ocupação imperial); Arcebispado de Magdeburgo (ocupação sueca); Arcebispado de Mogúncia; Arcebispado de Tréveris;
+  Arquiducado da Áustria (Ladislau, o Póstumo); Baden-Durlach (dado a Baden-Baden pelo imperador); Baixa Baviera (Henrique XIII); Baixa Baviera
+  (Henrique XIV, Otão IV e Henrique XV); Baixa Baviera (Otão III e Estêvão I); Baixa Baviera (Otão III e irmãos); Baixa Áustria (ocupação húngara);
+  Basileia (cidade do príncipe-bispo); Baviera (ocupação austríaca); Benfeld (guarnição sueca); Berna (duques de Zähringen); Bispado de Bamberg;
+  Bispado de Constança; Bispado de Eichstätt; Bispado de Freising; Bispado de Hildesheim; Bispado de Minden; Bispado de Münster; Bispado de Osnabrück;
+  Bispado de Paderborn; Bispado de Ratisbona; Bispado de Würzburg; Boêmia (hussitas); Boêmia (ocupação franco-bávaro-saxã); Boêmia (revolta dos
+  estamentos contra os Habsburgo); Breisach (Bernardo de Saxe-Weimar); Breisach (ocupação francesa); Breisgau e Ortenau (Casa de Áustria-Este); Bremen
+  e Verden (ocupação imperial); Bremen-Verden (Suécia); Bremen-Verden (ocupado por Brunsvique-Luneburgo, Münster e Dinamarca); Bremen-Verden (ocupação
+  dinamarquesa); Bremen-Verden (ocupação sueca); Brisgóvia (Bernardo de Saxe-Weimar); Brisgóvia (ocupação francesa); Brunsvique-Wolfenbüttel (ocupação
+  da Liga de Esmalcalda); Brunsvique-Wolfenbüttel (ocupação francesa); Burgraviato de Nuremberg (Hohenzollern); Burgraviato de Nuremberg (Kulmbach);
+  Burgraviato de Nuremberg (condes de Raabs); Caríntia e Carníola (Spanheim); Cheb (ocupação sueca); Cidade Livre Imperial de Aachen; Cidade Livre
+  Imperial de Colônia; Cidade Livre Imperial de Constança; Cidade Livre Imperial de Mühlhausen; Cidade Livre Imperial de Nuremberg; Cidade Livre
+  Imperial de Rothenburg; Cidade Livre Imperial de Rottweil; Cidade Livre Imperial de Ulm; Cidade Livre de Bremen; Cidade Livre de Donauwörth; Cidade
+  Livre de Frankfurt; Cidade Livre de Landau; Cidade Livre de Lübeck; Cidade de Brunsvique; Cidade de Erfurt; Cleves, Mark e Ravensberg
+  (Brandemburgo); Cleves, Mörs e Geldern (ocupação francesa); Colônia (cidade do arcebispo); Condado da Frísia Oriental; Condado da Holanda; Condado
+  da Holanda (Florêncio IV); Condado da Holanda (Florêncio V); Condado da Holanda (Guilherme II); Condado da Holanda (João I); Condado de Anhalt
+  (ascânios); Condado de Arnsberg; Condado de Bar; Condado de Bentheim; Condado de Bentheim (linha de Bentheim-Bentheim); Condado de Bentheim
+  (penhorado a Hanôver); Condado de Berg; Condado de Cilli; Condado de Erbach; Condado de Ferrette; Condado de Freiburg; Condado de Fürstenberg;
+  Condado de Gueldres; Condado de Habsburgo; Condado de Hainaut; Condado de Hainaut (Avesnes); Condado de Hainaut (Jacqueline da Baviera); Condado de
+  Hanau; Condado de Hohenzollern; Condado de Hohenzollern-Hechingen; Condado de Hohenzollern-Sigmaringen; Condado de Holstein (Schauenburg); Condado
+  de Holstein-Schaumburg; Condado de Jülich; Condado de Katzenelnbogen; Condado de Leiningen; Condado de Lingen (Casa de Orange); Condado de Lingen
+  (ocupação de Münster); Condado de Lippe; Condado de Lovaina; Condado de Luxemburgo (Carlos IV); Condado de Luxemburgo (Conrado I); Condado de
+  Luxemburgo (Conrado II); Condado de Luxemburgo (Ermesinda); Condado de Luxemburgo (Giselberto); Condado de Luxemburgo (Guilherme I); Condado de
+  Luxemburgo (Henrique III); Condado de Luxemburgo (Henrique V); Condado de Luxemburgo (Henrique VI); Condado de Luxemburgo (Henrique VII); Condado de
+  Luxemburgo (Henrique, o Cego); Condado de Luxemburgo (João, o Cego); Condado de Luxemburgo (Otão da Borgonha); Condado de Löwenstein-Wertheim;
+  Condado de Moers; Condado de Moers (Casa de Orange); Condado de Moers (Neuenahr); Condado de Montbéliard; Condado de Montbéliard (Württemberg);
+  Condado de Namur; Condado de Oldemburgo; Condado de Reuss-Greiz (linha mais velha); Condado de Salm; Condado de Schaumburg (sucessão disputada);
+  Condado de Schaumburg-Lippe; Condado de Schwarzburg; Condado de Schwarzburg-Rudolstadt; Condado de Schwarzburg-Sondershausen; Condado de
+  Tecklenburg; Condado de Urach; Condado de Waldeck; Condado de Wertheim; Condado de Württemberg; Condado do Tirol; Condado do Tirol (Margarida e João
+  Henrique); Condado do Tirol (Margarida e os Wittelsbach); Condados de Cleves e Mark (casa de La Marck); Condados de Cleves e de Mark; Condados de
+  Hohenlohe; Condados de Isenburg; Condados de Nassau; Condados de Oettingen; Condados de Oldemburgo e Delmenhorst (Dinamarca); Condados de Reuss
+  (linha mais nova); Condados de Sayn e de Wittgenstein; Condados de Sayn-Wittgenstein; Condados de Solms; Confederação Boêmia (Frederico V do
+  Palatinado); Constança (cidade do príncipe-bispo); Dinant (ocupação francesa); Donauwörth (cidade do Sacro Império); Ducado da Baixa Lorena; Ducado
+  da Baviera; Ducado da Baviera (Conrado I); Ducado da Baviera (Conrado II); Ducado da Baviera (Estêvão II); Ducado da Baviera (Estêvão III, Frederico
+  e João II); Ducado da Baviera (Henrique Jasomirgott); Ducado da Baviera (Henrique, o Leão); Ducado da Baviera (Henrique, o Negro); Ducado da Baviera
+  (Henrique, o Soberbo); Ducado da Baviera (Leopoldo de Babenberg); Ducado da Baviera (Luís I); Ducado da Baviera (Luís II e Henrique XIII); Ducado da
+  Baviera (Luís IV); Ducado da Baviera (Oto de Nordheim); Ducado da Baviera (Otão I); Ducado da Baviera (Otão II); Ducado da Baviera (Welf I); Ducado
+  da Baviera (Welf II); Ducado da Baviera (filhos de Luís IV); Ducado da Baviera (rei Conrado III); Ducado da Baviera (rei Henrique IV); Ducado da
+  Baviera-Ingolstadt; Ducado da Baviera-Landshut; Ducado da Baviera-Munique; Ducado da Baviera-Straubing; Ducado da Boêmia; Ducado da Caríntia e
+  Carníola; Ducado da Estíria (Leopoldo VI); Ducado da Estíria (Otacar IV); Ducado da Pomerânia (ocupação imperial); Ducado da Saxônia; Ducado da
+  Saxônia (ramo albertino); Ducado da Saxônia (ramo ernestino); Ducado da Suábia; Ducado da Áustria (Alberto III); Ducado da Áustria (Alberto IV e
+  Alberto V); Ducado da Áustria (Frederico I); Ducado da Áustria (Henrique II); Ducado da Áustria (Leopoldo V); Ducado da Áustria (disputado); Ducado
+  da Áustria e Morávia (Alberto V); Ducado de Arenberg-Meppen; Ducado de Berg; Ducado de Berg (Casa da Baviera); Ducado de Berg (Palatinado); Ducado
+  de Berg (Palatinado-Neuburgo); Ducado de Brabante; Ducado de Brabante (Henrique I); Ducado de Brabante (Henrique II); Ducado de Brabante (Henrique
+  III); Ducado de Brabante (Henrique IV); Ducado de Brabante (João I); Ducado de Brabante (João II); Ducado de Brabante (João III); Ducado de
+  Brunsvique-Lüneburg; Ducado de Cleves e condado de Mark; Ducado de Croÿ; Ducado de Gueldres; Ducado de Görlitz (João de Luxemburgo); Ducado de
+  Holstein (Dinamarca); Ducado de Jülich; Ducado de Jülich (Casa da Baviera); Ducado de Jülich (Palatinado); Ducado de Jülich (Palatinado-Neuburgo);
+  Ducado de Luxemburgo (Isabel de Görlitz); Ducado de Luxemburgo (Jobst da Morávia); Ducado de Luxemburgo (Luís de Orléans); Ducado de Luxemburgo
+  (Venceslau I); Ducado de Luxemburgo (rei Venceslau); Ducado de Mecklemburgo; Ducado de Mecklemburgo (Wallenstein); Ducado de Mecklemburgo (ocupação
+  imperial); Ducado de Mecklemburgo-Güstrow; Ducado de Mecklemburgo-Schwerin; Ducado de Mecklemburgo-Strelitz; Ducado de Oldemburgo; Ducado de
+  Saxe-Altemburgo; Ducado de Saxe-Coburgo; Ducado de Saxe-Coburgo-Eisenach; Ducado de Saxe-Coburgo-Saalfeld; Ducado de Saxe-Eisenach; Ducado de
+  Saxe-Eisenberg; Ducado de Saxe-Gota; Ducado de Saxe-Gota-Altemburgo; Ducado de Saxe-Hildburghausen; Ducado de Saxe-Jena; Ducado de Saxe-Lauenburgo;
+  Ducado de Saxe-Meiningen; Ducado de Saxe-Römhild; Ducado de Saxe-Saalfeld; Ducado de Saxe-Weimar; Ducado de Saxe-Weimar-Eisenach; Ducado de
+  Württemberg; Ducado de Württemberg (governo austríaco); Ducado de Württemberg (ocupação imperial); Ducado de Świdnica-Jawor (Bolko II); Ducado do
+  Palatinado-Neuburgo; Ducado do Palatinado-Sulzbach; Ducado do Palatinado-Zweibrücken; Ducados de Gueldres e Jülich; Ducados de Jülich e Berg;
+  Ducados de Jülich-Cleves-Berg; Ehrenbreitstein (guarnição francesa); Eleitorado da Baviera; Eleitorado da Saxônia; Eleitorado da Saxônia (ascânios);
+  Eleitorado da Saxônia (ocupação austríaca); Eleitorado da Saxônia (ocupação prussiana); Eleitorado da Saxônia (ocupação sueca); Eleitorado da
+  Saxônia (ramo ernestino); Eleitorado de Baden; Eleitorado de Brandemburgo; Eleitorado de Colônia; Eleitorado de Colônia (ocupação aliada);
+  Eleitorado de Hanôver; Eleitorado de Hanôver (ocupação francesa); Eleitorado de Hesse; Eleitorado de Mogúncia; Eleitorado de Salzburgo; Eleitorado
+  de Tréveris; Eleitorado de Württemberg; Eleitorado do Palatinado; Eleitorado do Palatinado (indiviso); Erfurt (guarnição sueca); Estados menores do
+  Sacro Império (condados, abadias, cidades e cavaleiros); Estrasburgo (cidade do príncipe-bispo); Estíria (sob a coroa da Hungria); Francônia
+  (ocupação sueca); Francônia (terras do rei); Frankenthal (guarnição espanhola); Frankfurt (cidade do rei); Frankfurt (guarnição sueca); Frankfurt
+  (ocupação francesa); Friburgo (duques de Zähringen); Frísia (comunidades livres); Frísia (disputada entre Gueldres e Habsburgos); Frísia (governo do
+  duque da Saxônia); Frísia Oriental (casa Cirksena); Frísia Oriental (comunidades livres); Frísia Oriental (ocupação francesa e austríaca); Frísia
+  Oriental (tom Brok e outros chefes); Groninga (Edzardo I da Frísia Oriental); Groninga e Ommelanden; Göttingen e Calenberg (linhas guelfas); Głogów
+  (ocupação sueca); Hamburgo (condes de Holstein); Hanau (ocupação francesa); Hanôver (ocupação francesa); Hesse (Guerra de Sucessão da Turíngia);
+  Hesse-Kassel (ocupação francesa); Holanda e Zelândia (João da Baviera); Holanda, Zelândia e Hainaut (Avesnes); Holanda, Zelândia e Hainaut
+  (Jacqueline da Baviera); Holanda, Zelândia e Hainaut (Wittelsbach); Holstein-Gottorp (ocupação dinamarquesa); Holsácia (Ducado da Saxônia); Homburg
+  (Hesse-Darmstadt); Huy (ocupação francesa); Jever (Império Russo); Jihlava (ocupação sueca); Jülich (guarnição holandesa); Jülich (guarnição
+  imperial); Jülich-Cleves-Berg (posse conjunta de Brandemburgo e Neuburgo); Kolberg e Pomerânia Oriental (ocupação russa); Landau (cidade do Sacro
+  Império); Landgraviato da Turíngia (Baltazar); Landgraviato da Turíngia (Frederico, o Pacífico); Landgraviato da Turíngia (Guilherme III);
+  Landgraviato da Turíngia (ludovíngios); Landgraviato de Hesse; Landgraviato de Hesse-Darmstadt; Landgraviato de Hesse-Homburg; Landgraviato de
+  Hesse-Kassel; Landgraviato de Hesse-Marburgo; Landgraviato de Hesse-Rheinfels; Leipzig (ocupação sueca); Liechtenstein; Liège (ocupação francesa);
+  Lusácias (penhoradas à Saxônia); Luxemburgo (ocupação francesa); Luxemburgo e Namur (Maximiliano Emanuel da Baviera); Lüneburg (disputada entre
+  guelfos e ascânios); Maastricht (ocupação francesa); Marca da Estíria (Adalbero); Marca da Estíria (Arnoldo II de Lambach); Marca da Estíria
+  (Leopoldo, o Forte); Marca da Estíria (Otacar I); Marca da Estíria (Otacar II); Marca da Estíria (Otacar III); Marca da Estíria (Otacar IV); Marca
+  da Áustria (Adalberto); Marca da Áustria (Ernesto); Marca da Áustria (Henrique Jasomirgott); Marca da Áustria (Leopoldo II, o Belo); Marca da
+  Áustria (Leopoldo III, o Santo); Marca da Áustria (Leopoldo IV); Marca de Brandemburgo (Alberto, o Urso); Marca de Brandemburgo (Otão I); Marca de
+  Brandemburgo (Wittelsbach); Marca de Brandemburgo (dinastia ascânia); Marca de Brandemburgo (interregno); Marca de Meissen (Alberto I); Marca de
+  Meissen (Conrado); Marca de Meissen (Dietrich); Marca de Meissen (Egberto I); Marca de Meissen (Egberto II); Marca de Meissen (Guilherme de Weimar);
+  Marca de Meissen (Henrique, o Ilustre); Marca de Meissen (Oto I); Marca de Meissen (Otão, o Rico); Marca de Meissen (condes de Eilenburg); Marca de
+  Meissen (sob o imperador); Marca do Norte; Marca do Norte (Alberto, o Urso); Margraviato da Morávia (Carlos); Margraviato da Morávia (Jobst);
+  Margraviato da Morávia (João Henrique); Margraviato de Baden; Margraviato de Baden-Baden; Margraviato de Baden-Durlach; Margraviato de
+  Baden-Pforzheim; Margraviato de Brandemburgo-Ansbach; Margraviato de Brandemburgo-Ansbach (com Kulmbach); Margraviato de Brandemburgo-Bayreuth;
+  Margraviato de Brandemburgo-Kulmbach; Margraviato de Brandemburgo-Küstrin; Margraviato de Meissen (Wettin); Marquesado de Jülich; Mecklemburgo
+  (Pribislau, vassalo da Saxônia); Mecklemburgo-Güstrow (sucessão disputada); Minden (ocupação imperial); Minden (ocupação sueca); Minden, Ravensberg
+  e Mark (ocupação francesa); Mogúncia (ocupação sueca); Morávia (Sigismundo); Morávia e Opava (ocupação prussiana); Mulhouse (cidade do Sacro
+  Império); Médio Reno (guarnições francesas); Mühlhausen (cidade do rei); Münster (anabatistas); Nuremberg (cidade do rei); Olomouc (ocupação sueca);
+  Ordem Teutônica; Osnabrück (ocupação sueca); Palatinado Renano; Palatinado Renano (ocupação bávara); Palatinado Renano (ocupação espanhola);
+  Palatinado Renano (ocupação sueca); Palatinado-Simmern e Zweibrücken (Estêvão); Philippsburg (ocupação francesa); Pomerânia (ocupação prussiana);
+  Pomerânia (ocupação sueca); Pomerânia Oriental (ocupação sueca); Pomerânia Sueca; Pomerânia Sueca (ocupação brandemburguesa); Pomerânia Sueca
+  (ocupação dinamarquesa); Pomerânia Sueca (ocupação prussiana); Praga (margem esquerda, ocupação sueca); Praga e noroeste da Boêmia (ocupação saxã);
+  Praças de Colônia (guarnição holandesa); Praças do Baixo Reno (guarnição holandesa); Praças suecas no sul da Alemanha; Prebostado de Berchtesgaden;
+  Prebostado de Ellwangen; Principado da Frísia Oriental; Principado de Anhalt; Principado de Anhalt-Bernburg; Principado de Anhalt-Dessau; Principado
+  de Anhalt-Köthen; Principado de Anhalt-Zerbst; Principado de Aschaffenburg e Ratisbona (arquichanceler Dalberg); Principado de
+  Brunsvique-Wolfenbüttel; Principado de Calenberg (Hanôver); Principado de Calenberg-Göttingen; Principado de Fürstenberg; Principado de Grubenhagen;
+  Principado de Hohenlohe; Principado de Hohenzollern-Hechingen; Principado de Hohenzollern-Sigmaringen; Principado de Leiningen; Principado de Lippe;
+  Principado de Luneburgo (Celle); Principado de Lüneburg (Guilherme II); Principado de Lüneburg (João); Principado de Lüneburg (Otão II); Principado
+  de Montbéliard; Principado de Montbéliard (ocupação francesa); Principado de Nassau-Orange-Fulda; Principado de Rheina-Wolbeck (Looz-Corswarem);
+  Principado de Salm-Salm; Principado de Schwarzburg-Rudolstadt; Principado de Schwarzburg-Sondershausen; Principado de Waldeck;
+  Principado-Arcebispado de Salzburgo; Principado-Bispado da Basileia; Principado-Bispado de Augsburgo; Principado-Bispado de Bamberg;
+  Principado-Bispado de Constança; Principado-Bispado de Eichstätt; Principado-Bispado de Espira; Principado-Bispado de Estrasburgo;
+  Principado-Bispado de Freising; Principado-Bispado de Fulda; Principado-Bispado de Halberstadt; Principado-Bispado de Halberstadt (ocupação
+  imperial); Principado-Bispado de Halberstadt (ocupação sueca); Principado-Bispado de Hildesheim; Principado-Bispado de Liège; Principado-Bispado de
+  Liège (ocupação aliada); Principado-Bispado de Liège (protetorado borgonhês); Principado-Bispado de Minden; Principado-Bispado de Münster;
+  Principado-Bispado de Osnabrück; Principado-Bispado de Paderborn; Principado-Bispado de Passau; Principado-Bispado de Ratisbona; Principado-Bispado
+  de Utrecht; Principado-Bispado de Worms; Principado-Bispado de Würzburg; Principados de Nassau; Principados de Oettingen; Príncipe-Arcebispado de
+  Bremen e Príncipe-Bispado de Verden; Reino da Boêmia; Reino da Boêmia (Henrique da Caríntia); Reino da Boêmia (Jagelões); Reino da Boêmia (Jorge de
+  Poděbrady); Reino da Boêmia (Otacar I); Reino da Boêmia (Otacar II); Reino da Boêmia (Rodolfo de Habsburgo); Reino da Boêmia (Venceslau I); Reino da
+  Boêmia (Venceslau II e III); Reino da Boêmia (Venceslau II); Reino da Boêmia (Vladislau II); Reino da Boêmia (dinastia de Luxemburgo); República de
+  Liège; Rheinberg (guarnição espanhola); Rheinberg (guarnição holandesa); Rothenburg (cidade do rei); Rottweil (cidade do rei); Récia (bispado de
+  Chur e senhorios); Récia (bispado de Chur, ligas e senhorios); Saxônia (Ernesto e Alberto, governo conjunto); Schaffhausen (abadia de Todos os
+  Santos); Senhorio de Erbach; Senhorio de Hanau; Senhorio de Jever; Senhorio de Reuss; Senhorio de Reuss-Greiz (linha mais velha); Senhorios de Reuss
+  (linha mais nova); Silésia e Lusácia (Sigismundo); Stralsund (guarnição sueca); Terras do rei na Francônia; Terras dos
+  Habsburgo (Alberto I); Terras dos Habsburgo (Alberto II e Otão); Terras dos Habsburgo (Alberto II); Terras dos Habsburgo (Alberto III e Leopoldo
+  III); Terras dos Habsburgo (Alberto III, regente); Terras dos Habsburgo (Frederico, o Belo); Terras dos Habsburgo (Rodolfo I); Terras dos Habsburgo
+  (Rodolfo IV); Terras dos Habsburgo (Áustria); Terras dos guelfos (Brunsvique e Lüneburg); Thionville (ocupação francesa); Tirol (Alberto III); Tirol
+  (Meinhard I); Tirol (Meinhard II); Tirol (ocupação franco-bávara); Tirol e Áustria Anterior (Frederico IV); Tirol e Áustria Anterior (Leopoldo IV);
+  Tirol e Áustria Anterior (Sigismundo); Tréveris (ocupação espanhola); Tréveris (ocupação francesa); Tréveris e Ehrenbreitstein (guarnições
+  francesas); Turíngia (condados); Turíngia (condes ludovíngios); Turíngia e Meissen (Alberto, o Degenerado); Turíngia e Meissen (Frederico I);
+  Turíngia e Meissen (Frederico II); Turíngia e Meissen (Henrique, o Ilustre); Turíngia e Meissen (Henrique, o Ilustre, e Alberto); Turíngia e Meissen
+  (Wettin, terras indivisas); Turíngia e Meissen (disputados entre os Wettin e o rei); Ulm (cidade do rei); Ulm (ocupação bávara); Vaduz e
+  Schellenberg; Vechta (guarnição sueca); Verden (ocupação hanoveriana); Vogtes de Weida, Gera e Plauen; Vogtland (terras do Império); Wesel
+  (guarnição espanhola); Wismar (Suécia); Wismar (guarnição imperial); Wismar (ocupação aliada); Wismar (ocupação dinamarquesa); Wismar (ocupação
+  sueca); Wolfenbüttel (guarnição imperial); Württemberg (ocupação da Liga da Suábia); Zurique (duques de Zähringen); Áustria (Alberto VI); Áustria
+  (Otacar II); Áustria Interior e Tirol (Leopoldo III); Áustria e Estíria (Frederico II, o Belicoso); Áustria e Estíria (Leopoldo V); Áustria e
+  Estíria (Leopoldo VI); Áustria e Estíria (Otacar II); Áustria, Estíria, Caríntia e Carníola (Otacar II); Östringen (terra frísia)
+# --- com anos próprios
++ 1000-1805 | Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros); Senhorio de Mecklemburgo; Condado de Schwerin; Ducado da Pomerânia; Ducado da Pomerânia-Stettin; Ducado da Pomerânia-Wolgast
++ 1000-1805 | Lübeck (cidade do Sacro Império); Bispado de Lübeck; Principado-Bispado de Lübeck; Cidade Livre de Hamburgo; Dithmarschen (aldeias autônomas)
++ 1227-1558 | República de Dithmarschen
++ 1000-1805 | Principado de Reuss-Greiz (linha mais velha); Principado de Salm; Principado-Bispado de Cambrai; Cidade Livre Imperial de Mulhouse; Cidade Livre Imperial de Estrasburgo; Renânia (ocupação francesa); Médio Reno (guarnições francesas); Landau (ocupação imperial)
+# anexadas por Luís XIV nas Reuniões e devolvidas em Rijswijk (1697); Kehl devolvida em 1736
++ 1680-1736 | Condado de Saarbrücken (anexação francesa); Ducado do Palatinado-Zweibrücken (anexação francesa); Kehl (ocupação francesa)
++ 1291-1498 | Antiga Confederação Suíça
++ 1000-1498 | Três Ligas (Grisões); Valais (bispado de Sion); Valais (bispado de Sion e as sete dezenas); Condado de Neuchâtel; Cidade Livre Imperial de Berna; Cidade Livre Imperial de Zurique; Cidade Livre Imperial de Basileia; Cidade Livre Imperial de Schaffhausen; Baronia de Vaud (Catarina de Saboia); Baronia de Vaud (Luís I e Luís II de Saboia); Vaud (ocupação suíça)
++ 1000-1535 | Principado-Bispado de Lausanne; Principado-Bispado de Genebra
++ 1000-1541 | Ducado da Lorena; Ducado de Bar; Ducado de Bar (René de Anjou); Lorena (ocupação borgonhesa)
++ 1000-1551 | Bispados de Metz, Toul e Verdun (Sacro Império)
+# Franco-Condado (condado palatino da Borgonha): imperial até a conquista de 1674, mesmo sob administração ou ocupação francesa
++ 1000-1673 | ~Franco-Condado \(.*
+# Alsácia: cedida à França em 1648; Alsácia ocupada na Guerra dos Trinta Anos ainda era do Império
++ 1634-1647 | Alsácia (ocupação francesa)
+# Países Baixos do sul: Círculo da Borgonha (1512; Transação de Augsburgo, 1548). Antes de 1529 a Flandres e o Artois eram da França: cortados abaixo
++ 1529-1805 | Países Baixos dos Habsburgo; Países Baixos Espanhóis; Países Baixos Espanhóis (Filipe V); Países Baixos Espanhóis (ocupação aliada); Países Baixos Espanhóis (condomínio anglo-holandês); Países Baixos Espanhóis (ocupação francesa); Países Baixos do Sul (administração anglo-holandesa); Países Baixos Austríacos (ocupação francesa); Estados Belgas (Revolução de Brabante)
+# Silésia: vassala da Boêmia desde 1327 (antes, grupo da Polônia)
++ 1327-1525 | Ducados da Silésia (Piastas)
+# --- Reino da Borgonha-Arles: imperial até meados do século XIII (Cliopatria: 1259)
++ 1000-1259 |
+  Condado da Provença (Afonso II); Condado da Provença (Berengário Raimundo); Condado da Provença (Bertrando II); Condado da Provença (Carlos I de
+  Anjou); Condado da Provença (Gerberga); Condado da Provença (Godofredo I); Condado da Provença (Raimundo Berengário I); Condado da Provença
+  (Raimundo Berengário II); Condado da Provença (Raimundo Berengário III); Condado da Provença (Raimundo Berengário IV); Condado de Albon (delfins do
+  Viennois); Condado de Orange; Delfinado (Beatriz de Albon); Delfinado (Guigues VI André); Delfinado (Guigues VII); Principado de Orange
++ 1000-1311 | Arcebispado de Lyon
++ 1000-1535 | Condado de Saboia; Ducado de Saboia; Condado de Genebra; Piemonte (Saboia-Acaia); Piemonte (condes de Saboia)
+# --- Alpes orientais e Adriático: do Império, não do reino da Itália
++ 1000-1805 | Condado de Gorízia; Príncipe-Bispado de Trento; Bispados de Trento e Brixen; Marca do Savinja; Bispado de Trieste; Comuna de Trieste; Tirol, Caríntia e Carníola (Henrique); Tirol, Caríntia e Carníola (filhos de Meinhard II)
++ 1000-1419 | Patriarcado de Aquileia
+# --- reino da Itália: até 1458 (Cliopatria). Depois a dependência era só no papel e as fontes discordam: ficam separados
++ 1000-1458 |
+  Bispado de Como; Comuna de Alessandria; Comuna de Arezzo; Comuna de Asti; Comuna de Bréscia; Comuna de Bérgamo; Comuna de Como; Comuna de Crema;
+  Comuna de Cremona; Comuna de Ferrara; Comuna de Lodi; Comuna de Lucca; Comuna de Massa Marittima; Comuna de Milão; Comuna de Mântua; Comuna de
+  Módena; Comuna de Novara; Comuna de Parma; Comuna de Pavia; Comuna de Piacenza; Comuna de Pistoia; Comuna de Reggio; Comuna de San Miniato; Comuna
+  de Tortona; Comuna de Vercelli; Comuna de Volterra; Condado Aldobrandeschi; Condado de Asti (Casa de Orléans); Condado de Guastalla; Condado de
+  Mirandola; Ducado de Milão (Sforza); Ducado de Milão (Visconti); Lucca e Pisa (Uguccione della Faggiuola); Marquesado de Finale (Del Carretto);
+  Marquesado de Monferrato; Marquesado de Monferrato (Aleramici); Marquesado de Mântua; Marquesado de Saluzzo; Parma e Reggio (Ottobuono Terzi); Pavia
+  (Beccaria); República de Florença; República de Lucca; República de Siena; Senhorio de Arezzo (Tarlati); Senhorio de Brescia e Bérgamo (Pandolfo
+  Malatesta); Senhorio de Como (Rusca); Senhorio de Crema (Benzoni); Senhorio de Cremona (Cavalcabò e Fondulo); Senhorio de Cremona (Cavalcabò);
+  Senhorio de Facino Cane (Alessandria, Tortona e Novara); Senhorio de Lodi (Vignati); Senhorio de Lucca (Castruccio Castracani); Senhorio de Massa
+  (Malaspina); Senhorio de Milão (Della Torre); Senhorio de Milão (Visconti); Senhorio de Mirandola (Pico); Senhorio de Mântua (Bonacolsi); Senhorio
+  de Mântua (Gonzaga); Senhorio de Módena (Pio); Senhorio de Novara (Tornielli); Senhorio de Novellara e Bagnolo (Gonzaga); Senhorio de Parma (Giberto
+  da Correggio); Senhorio de Piacenza (Scotti); Toscana e Canossa (Beatriz e Godofredo, o Barbudo); Toscana e Canossa (Beatriz e Matilde); Toscana e
+  Canossa (Matilde)
+# Verona e Pádua: tomadas por Veneza em 1405
++ 1000-1405 |
+  Belluno e Feltre (Carlos IV); Bispado de Belluno; Comuna de Pádua; Comuna de Treviso; Comuna de Verona; Comuna de Vicenza; Senhorio de Ezzelino III
+  da Romano; Senhorio de Pádua (Carrara); Senhorio de Treviso; Senhorio de Treviso (Da Camino); Senhorio de Verona (Della Scala); Senhorio de Verona e
+  Vicenza (Della Scala); Treviso (Alberico da Romano)
+# Romanha, Marca e Úmbria: cedidas ao papa por Rodolfo I em 1278
++ 1000-1278 |
+  Arcebispado de Ravena; Camerino; Comuna de Bolonha; Comuna de Perugia; Comuna de Ravena; Comunas da Romanha; Condado de Urbino (Montefeltro); Ducado
+  de Ferrara, Módena e Reggio (Este); Marquesado de Ferrara; ; Senhorio de Camerino; Senhorio de Ravena
+  (Da Polenta)
++ 1061-1139 | Abruzos (condes normandos e locais)
+# --- uma parte dentro e outra fora
+/ 1526-1805 | Monarquia de Habsburgo; Império Austríaco
+/ 1618-1805 | Brandemburgo-Prússia; Reino da Prússia
+/ 1363-1528 | ~Estado Borgonhês \(.*; Países Baixos Borgonheses (Maria da Borgonha); Países Baixos dos Habsburgo
+/ 1329-1381 | ~Borgonha, Artois e Franco-Condado \(.*; ~Artois e Franco-Condado \(.*
+/ 1375-1805 | ~Schleswig e Holstein \(.*; Ducado de Holstein-Gottorp
+
+[franca] Reino da França | 987-1531
+principal: Reino da França
++ 987-999 | Condado de Flandres; Condado de Toulouse; Ducado da Aquitânia; Ducado da Normandia; Ducado da Bretanha
+# fora: tudo o que era do rei da Inglaterra (Normandia desde 1066, Império Angevino, Guiena, Calais, Ponthieu…), a França rival de Henrique VI,
+# Navarra, Montpellier (de Maiorca), Bearn soberano desde 1347 e a Bretanha de Artur I e Godofredo sob os Plantagenetas (1166–1205)
++ 1000-1065 | Ducado da Normandia (Guilherme, o Conquistador)
+- 1166-1205 | ~Ducado da Bretanha \(.*
++ 1000-1531 | ~Ducado da Bretanha( \(.*)?; Bretanha (disputada entre Blois e Montfort); Bretanha (ocupação francesa)
++ 1000-1531 | ~Condado de Toulouse \(.*; Condados de Carcassonne e Béziers; Carcassonne e Béziers (Trencavel); Terras de Simão de Montfort; Terras de Amaury de Montfort
++ 1000-1151 | ~Ducado da Aquitânia \(.*; ~Ducado da Gasconha \(.*; ~Condado de Anjou \(.*; ~Condado do Maine \(.*; Normandia e Anjou (casa de Anjou)
++ 1000-1383 | ~Condado de Flandres \(.*; Flandres (ocupação francesa); Flandres (Gante, Bruges e Ypres)
++ 1000-1329 | ~Ducado da Borgonha \(.*; ~Artois \(.*
++ 1000-1472 | Condado de Armagnac
++ 1000-1346 | Viscondado de Béarn
++ 1349-1377 | Normandia (Carlos II de Navarra)
+# a parte francesa das terras dos duques da Borgonha (a outra é do Sacro Império)
+/ 1329-1381 | ~Borgonha, Artois e Franco-Condado \(.*; ~Artois e Franco-Condado \(.*
+/ 1363-1528 | ~Estado Borgonhês \(.*; Países Baixos Borgonheses (Maria da Borgonha); Países Baixos dos Habsburgo
+
+[polonia] Polônia dos Piastas | 1138-1319
+# testamento de Boleslau III (1138) até a coroação de Vladislau Łokietek (jan/1320)
+principal: ~Polônia \(.*; Reino da Polônia (Przemysl II)
++ 1138-1319 | ~Grande Polônia \(.*; ~Sandomierz( e Mazóvia)? \(.*; ~Cracóvia( e Sandomierz| e Grande Polônia)? \(.*; ~Mazóvia e Cujávia \(.*; ~Kalisz \(.*; Ducado da Masóvia; ~Cujávia, Sieradz e Łęczyca \(.*
++ 1138-1326 | Ducados da Silésia (Piastas)
++ 1138-1319 | Ducados de Świdnica e Jawor
+# a Pomerélia se declarou independente com Swantopolk II em 1227
++ 1138-1226 | ~Pomerélia \(.*
+
+[rus] Rus de Kiev | 882-1131
+# terras dos filhos e netos de Yaroslav; Polotsk (dinastia própria), Minsk, Vitebsk e Peremyshl ficam separados
+principal: ~Rus de Kiev \(.*; Grão-Principado de Kiev (Rus de Kiev)
++ 882-999 | Principado de Novgorod (Rus de Kiev); Chernigov (Rus de Kiev); Rostov-Suzdal (Rus de Kiev); Smolensk (Rus de Kiev); Volínia e Cidades de Cherven (Rus de Kiev)
++ 1054-1131 | ~Smolensk \(.*; Volínia (Igor Yaroslavich); Volínia (Davi Igorevich); ~Terras de (Sviatoslav|Vsevolod|Vladimir Monômaco)( \(.*)?; Chernigov e Novgorod-Severski; Principado da Volínia; Principado de Smolensk; Principado de Murom; Grão-Principado de Riazã; Pskov (autônoma, sob Novgorod)
+
+[japao] Japão | 1467-1589
+# período Sengoku: os domínios dos daimios, todos sob o imperador e o xogunato Ashikaga; os ainus ficam fora
+principal: ~Japão \(.*
++ 1467-1589 | ~Clã .*; ~Domínio de (Tokugawa|Oda|Shibata|Hashiba).*; Outros domínios do Japão (período Sengoku); Ligas Ikkō-ikki (Hongan-ji)
+
+[livonia] Confederação da Livônia | 1422-1561
+# dieta comum desde 1419–1422; "Livonian Conference" na Cliopatria
++ 1422-1561 | Livônia (Ordem Teutônica); Arcebispado de Riga; Bispado de Dorpat; Bispado de Ösel-Wiek; Bispado da Curlândia
+
+[aiubida] Império Aiúbida | 1174-1249
+principal: ~Sultanato Aiúbida \(.*
++ 1174-1249 | Sultanato Aiúbida do Egito; ~Egito aiúbida \(.*; Aiúbidas de Damasco; ~Aiúbidas de Damasco \(.*; Aiúbidas de Alepo; ~Aiúbidas da Jazira \(.*; Aiúbidas de Hasankeyf; Homs (aiúbidas); Hama (aiúbidas); ~Iêmen aiúbida \(.*; Emirado de Kerak (An-Nasir Dawud); Beirute (Usama, emir aiúbida)
+
+[papal] Estados Papais | 1279-1630
+principal: Estados Papais
+# senhores e cidades da Romanha, das Marcas e da Úmbria, vigários do papa
++ 1279-1630 | Comuna de Perugia; ~Perugia \(.*; Senhorio de Camerino; Ducado de Camerino; Condado de Urbino (Montefeltro); ~Urbino \(.*; Ducado de Urbino; Senhorio de Ravena (Da Polenta); ~Senhorio de Pesaro \(.*; Senhorio de Rimini (Malatesta); Senhorio de Cesena (Malatesta); ~Forlì( e Cesena)? \(.*; ~Imola( e Forlì)? \(.*; ~Faenza( e Imola)? \(.*; Comuna de Bolonha; ~Bolonha \(.*; Senhorio de Bolonha (Pepoli); Viterbo e Orvieto (Giovanni di Vico); Viterbo (Francesco di Vico); Ferrara (Estados Papais); Marca de Ancona (Francesco Sforza); Ducado da Romanha (César Bórgia)
+
+[mogol] Império Mogol | 1562-1735
+principal: Império Mogol
++ 1562-1735 | Reinos rajputes (vassalos do Império Mogol)
+
+[otomano] Império Otomano | 1517-1884
+principal: Império Otomano
+# só o que era província (eialete, vilaiete) ou governado em nome do sultão; Argel, Túnis, Caramanli, Valáquia, Moldávia, Transilvânia, Crimeia ficam separados
+# Egito: de Mehmet Ali desde 1805
++ 1517-1804 | Egito (eialete otomano)
++ 1517-1884 | Egito (beis mamelucos, eialete otomano); Xerifado de Meca (Império Otomano); Tripolitânia otomana; Eialete de Baçorá (casa de Afrasiab); Iraque (mamelucos de Bagdá, vassalos otomanos); Rumélia Oriental (província autônoma otomana); Zeila (vilaiete otomano do Iêmen); Trípoli (Ali Burghul, governador otomano)
+
+[leao] Reino de Leão e Castela | 1096-1138
+principal: ~Leão e Castela \(.*
++ 1096-1138 | ~Condado Portucalense \(.*
+
+[seljucida] Império Seljúcida | 1050-1117
+principal: ~Império Seljúcida \(.*
+# apanágios da família e cidades de governadores do sultão; Kerman, Rum e os vassalos com dinastia própria ficam separados
++ 1050-1117 | Khorasan (Chaghri Beg); Khorasan (Alp Arslan); Khorasan (Sanjar, malique seljúcida); Alepo (governadores seljúcidas); Antioquia (Yaghi-Siyan, emir seljúcida); Mosul (governadores seljúcidas); Damasco e Palestina (Tutush)
+
+[mongol] Império Mongol | 1242-1294
+principal: Império Mongol
+# issue 40 (Erick, 14/dez): até a morte de Kublai (1294) os quatro canatos eram partes de um império só
++ 1242-1294 | Império Yuan; Horda de Ouro; Ilcanato; Canato de Chagatai
+
+[daiviet] Đại Việt | 1543-1786
+# um império só no nome dos Lê, governado pelos Trịnh no norte e pelos Nguyễn no sul; os Mạc (dinastia rival) ficam de fora
+principal: Đại Việt (dinastia Lê, senhores Trịnh)
++ 1600-1786 | Cochinchina (senhores Nguyễn)
+
+[yuannorte] Yuan do Norte | 1369-1633
+# o grande cã da casa de Gengis reinava, ao menos no nome, sobre os mongóis do norte e do sul; os oirates ficam de fora
+principal: Yuan do Norte
++ 1369-1633 | Yuan do Norte (mongóis do norte); Yuan do Norte (mongóis do sul); Yuan do Norte (príncipe de Liang, Yunnan)
+
+# ---------------------------------------------------------------- antes do ano 1000
+# Só junta o que o mapa já tem, com os nomes que ele já usa (nada foi traçado de novo). Ano negativo = a.C.
+# Entra o que o próprio nome diz ser província ou governo do império. Fica fora: nome que mistura terras de dentro e de fora
+# ("bizantinos e lombardos"), terra disputada no ano, vassalo, tributário e domínio sobre reis estrangeiros (Canaã e Núbia sob o Egito).
+
+[zhou] Dinastia Zhou | -1040--454
+# Os senhores recebiam a terra do rei Zhou (fengjian). Chu e Wu usavam o título de rei: fora. Depois da partilha de Jin (453 a.C.) eram reinos à parte
+principal: Dinastia Zhou Ocidental; Planície Central (Jin, Qi, Song, Zheng, Lu e casa real Zhou)
++ -1040--454 | Estado de Jin; Reino de Yan; Qin (marca ocidental dos Zhou); Reino de Qin
+
+[alexandre] Império de Alexandre (regência dos diádocos) | -323--317
+# os sátrapas governavam em nome de Filipe III e Alexandre IV, até a morte de Filipe III (317 a.C.); as cidades gregas e Cirene ficam de fora
+principal: Reino da Macedônia
++ -323--317 | Anatólia (sátrapas dos diádocos); Babilônia (sátrapas dos diádocos); Irã (sátrapas dos diádocos); Báctria e Sogdiana (sátrapas greco-macedônios); Paropamisadas e Aracósia (sátrapas greco-macedônios); Satrapias indianas (Taxila, Poro e sátrapas macedônios); Egito (Ptolomeu, sátrapa); Síria (sátrapa Laomedonte); Média Atropatene (Atropates); Reino de Lisímaco (Trácia); Domínio de Antígono Monoftalmo
+
+[hanocidental] Dinastia Han Ocidental | -202-8
+principal: Dinastia Han Ocidental
++ -111-8 | Vietnã (Jiaozhou, sob dinastias chinesas)
+
+[xin] Dinastia Xin | 9-22
+principal: Dinastia Xin (Wang Mang)
++ 9-22 | Vietnã (Jiaozhou, sob dinastias chinesas)
+
+[hanoriental] Dinastia Han Oriental | 25-189
+# desde 190 os senhores da guerra governavam cada um a sua parte
+principal: ~Dinastia Han Oriental( \((Turbantes Amarelos|guerras de reunificação)\))?
++ 25-189 | Vietnã (Jiaozhou, sob dinastias chinesas)
+
+[wuoriental] Wu Oriental | 222-279
+principal: Wu Oriental
++ 222-279 | Vietnã (Jiaozhou, sob dinastias chinesas)
+
+[jin] Dinastia Jin | 280-419
+principal: Dinastia Jin Ocidental; ~Dinastia Jin Oriental( \(.*)?
++ 280-419 | Vietnã (Jiaozhou, sob dinastias chinesas)
+
+[liusong] Dinastia Liu Song | 420-478
+principal: Dinastia Liu Song
++ 420-478 | Vietnã (Jiaozhou, sob dinastias chinesas)
+
+[qisul] Dinastia Qi do Sul | 479-501
+principal: Dinastia Qi do Sul
++ 479-501 | Vietnã (Jiaozhou, sob dinastias chinesas); Vietnã (Jiaozhou, dinastias do Sul)
+
+[liang] Dinastia Liang | 502-543
+principal: Dinastia Liang
++ 502-543 | Vietnã (Jiaozhou, dinastias do Sul)
+
+[sui] Dinastia Sui | 600-617
+principal: ~Dinastia Sui( \(.*)?
++ 600-617 | Gansu e Ningxia (dinastia Sui); Vietnã (Jiaozhou, dinastias Sui e Tang)
+
+[tang] Dinastia Tang | 618-906
+# inclui o interregno de Wu Zetian (690–704), que governou o mesmo Estado; de 880 em diante, os governadores militares ainda nomeados pela corte
+principal: ~Dinastia Tang( \(.*)?; Dinastia Zhou (Wu Zetian)
++ 618-906 | Gansu e Ningxia (dinastia Tang); Vietnã (Jiaozhou, dinastias Sui e Tang); Vietnã (Protetorado de Annam, dinastia Tang); Vietnã (Tĩnh Hải quân, dinastia Tang);
+  Liaodong (Protetorado de Andong, dinastia Tang); Mongólia (Protetorado de Anbei, dinastia Tang); Turquestão Oriental (Protetorado de Anxi, dinastia Tang);
+  Youzhou (circuito de Lulong, dinastia Tang); Hedong (dinastia Tang); Hedong (Li Keyong); Fujian (governadores locais); Lingnan (governadores locais); Jingnan (governadores locais);
+  Huainan e Jiangxi (governadores da dinastia Tang); Hunan (governadores da dinastia Tang); Sichuan (governadores da dinastia Tang); Zhejiang (governadores da dinastia Tang)
+
+[tangposterior] Tang Posterior | 925-933
+principal: Tang Posterior (Cinco Dinastias)
++ 925-933 | Sichuan (governadores do Tang Posterior)
+
+[sassanida] Império Sassânida | 252-642
+principal: ~Império Sassânida( \(.*)?
++ 252-642 | Albânia caucasiana (Império Sassânida); Armênia (Império Sassânida); Iêmen (província sassânida)
+
+[romaoriente] Império Romano do Oriente | 395-499
+principal: Império Romano do Oriente
++ 395-499 | Chipre (Império Romano do Oriente); Ilhas do Egeu (Lesbos e Quios bizantinas); Rodes e Dodecaneso (Império Bizantino)
+
+[bizancio] Império Bizantino | 500-999
+# Roma: sob o imperador até a queda de Ravena (751); depois, papado
+principal: Império Bizantino
++ 500-999 | Ilhas do Egeu (Lesbos e Quios bizantinas); Rodes e Dodecaneso (Império Bizantino); Chipre (Império Bizantino); Exarcado da África (Império Bizantino); ~África \(prefeitura pretoriana. Império Bizantino\);
+  Exarcado de Ravena (Império Bizantino); Itália (Império Bizantino); Ligúria (Império Bizantino); Venécia marítima (Império Bizantino); Córsega (Império Bizantino); Spania (Império Bizantino);
+  Sardenha (arcontado bizantino); Malta (bizantina); Bulgária oriental (Império Bizantino)
++ 584-750 | ~Ducado de Roma \(papado. Império Bizantino\)
+
+[bulgaria] Império Búlgaro | 681-892
+principal: Império Búlgaro
++ 681-892 | Valáquia (Império Búlgaro)
+
+[turco] Primeiro Canato Turco | 576-580
+principal: Primeiro Canato Turco
++ 576-580 | Estepe pôntica (Primeiro Canato Turco)
+
+[ortodoxo] Califado Ortodoxo | 632-660
+# conquistas em curso e terras disputadas no ano ficam de fora
+principal: ~Califado Ortodoxo \(.*
++ 632-660 | ~(Alta Mesopotâmia|Egito|Hejaz|Iraque|Iêmen|Principado da Armênia|Pérsia) \(Califado Ortodoxo\); ~Síria \(Califado Ortodoxo. Muawiya .*\)
+
+[omiada] Califado Omíada | 661-749
+principal: ~Califado Omíada \(.*
++ 661-749 | ~.* \(Califado Omíada\); Iêmen (governadores omíadas); Sind (governadores omíadas)
++ 661-682 | Hejaz (Meca e Medina)
++ 693-749 | Hejaz (Meca e Medina)
+
+[abassida] Califado Abássida | 750-891
+# ficam de fora as dinastias que já se governavam (Aglábidas, Tulúnidas, Taíridas, Samânidas) e o que elas tomaram
+principal: ~Califado Abássida( \(.*)?
++ 750-891 | ~.* \(Califado Abássida\); Iêmen (governadores abássidas); Sind (governadores abássidas)
++ 750-866 | Hejaz (Meca e Medina)
+
+[germania] Frância Oriental | 843-918
+principal:
++ 843-918 |
+  ~.* \((condados|estados|terras) da Frância Oriental\); Baviera (Frância Oriental); Lotaríngia (Frância Oriental); Tirol (Baviera); Áustria (Marca Oriental da Baviera); Altmark (terras saxãs);
+  Anhalt (terras saxãs); Arcebispado de Salzburgo; Baden (Suábia); Württemberg (Suábia); Bremen (cidade do arcebispado); Bremen e Verden (terras saxãs);
+  Brunsvique e Lüneburg (terras saxãs); Hamburgo; Holstein (Ducado da Saxônia); Turíngia (terras francas); Carníola; Ducado da Baviera
+
+[reinogermania] Reino da Germânia | 919-961
+principal:
++ 919-961 |
+  ~.* \((condados|estados|terras) do (Reino da Germânia|Sacro Império)\); Tirol (Ducado da Baviera); Altmark (terras saxãs); Anhalt (terras saxãs); Arcebispado de Salzburgo; Baden (Suábia);
+  Württemberg (Suábia); Bremen (cidade do arcebispado); Bremen e Verden (terras saxãs); Brunsvique e Lüneburg (terras saxãs); Hamburgo; Holstein (Ducado da Saxônia);
+  Turíngia (terras francas); Carníola; Ducado da Baviera; Marca Oriental (Ducado da Baviera); Ducado da Lorena
++ 950-961 | Ducado da Boêmia
+
+[reinoitalia] Reino da Itália | 843-961
+principal:
++ 843-961 | ~.* \(Reino da Itália\); Marca da Toscana; Lucca (Marca da Toscana); Ducado de Espoleto; Trento (Marca de Verona); Gorízia (Marca de Verona); Vêneto (Marca de Verona, comunas e senhorios); Marca de Turim (Arduínicos); Ferrara, Módena e Reggio (terras dos Canossa)
+
+[franciaocidental] Frância Ocidental | 843-986
+principal: Frância Ocidental
++ 843-986 | Ducado da Aquitânia; Ducado da Normandia; Condado de Barcelona; Condado de Rossilhão; Lotaríngia (Frância Ocidental)
+
+[reinoborgonha] Reino da Borgonha | 888-999
+principal:
++ 888-999 | Genebra (Reino da Borgonha); Franco-Condado (Reino da Borgonha)
++ 933-999 | Saboia e Nice (reinos da Borgonha e da Provença); Condado da Provença
+
+[samanida] Império Samânida | 875-998
+principal: Império Samânida
++ 875-998 | Herat (Império Samânida); Gazni e Cabul (governadores turcos dos samânidas)
+
+[gaznevida] Império Gaznévida | 977-1048
+principal: Império Gaznévida
++ 977-1048 | ~(Gazni e Cabul|Herat|Baluchistão) \(Império Gaznévida\); Corásmia (gaznévida)
