@@ -75,11 +75,13 @@ def resolve(G,D):
                 if a in dono[n]: erros.append(f'{n} {a}: inteiro em {dono[n][a]} e cortado em {r["id"]}')
     return R,sorted(set(erros)),soltos
 def main():
-    D=anos_do_mapa(); R,erros,soltos=resolve(le(),D)
+    D=anos_do_mapa(); R,erros,soltos=resolve(le(),D); cor=json.load(open(os.path.join(AQUI,'cores.json')))   # cores.py
     out=[]
     for r in R:
         o=dict(id=r['id'],n=r['nome'],p={n:trechos(s) for n,s in sorted(r['principal'].items())},m={n:trechos(s) for n,s in sorted(r['dentro'].items())})
         if r['vinculo']: o['t']='vinculo'
+        elif r['id'] in cor: o['k']=cor[r['id']]
+        else: print('aviso',r['id'],'sem cor: rodar cores.py e gera.py de novo')
         if r['corte']: o['c']={n:trechos(s) for n,s in sorted(r['corte'].items())}
         out.append(o)
         anos=set().union(*r['principal'].values(),*r['dentro'].values()) if r['dentro'] else set()

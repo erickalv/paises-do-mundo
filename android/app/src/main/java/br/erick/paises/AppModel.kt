@@ -105,6 +105,7 @@ private fun tone(c: Int, name: String): Int {
 private const val WHOLE_CODE = 2_000_000
 /** globe zoom from which the states of an empire have their own colours and names */
 private const val CLOSE_ZOOM = 5.0
+private fun groupColor(g: Group): Int = ui.land[Math.floorMod(g.color, ui.land.size)]
 private const val MISSED = 0xFFE58F7E.toInt()
 /** an event stays on the map for this many years (the year itself included) */
 const val EVENT_SPAN = 25
@@ -1073,8 +1074,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
 
     /** a state of an empire: the colour of the empire, a little lighter or darker; the others: their own */
-    private fun nearColor(name: String, year: Int): Int = data.groups.of(name, year)?.let { if (it.isMain(name, year)) terrColor(it.name) else tone(terrColor(it.name), name) } ?: terrColor(name)
-    private fun farColor(name: String, year: Int): Int = terrColor(data.groups.of(name, year)?.name ?: name)
+    private fun nearColor(name: String, year: Int): Int = data.groups.of(name, year)?.let { if (it.isMain(name, year)) groupColor(it) else tone(groupColor(it), name) } ?: farColor(name, year)
+    private fun farColor(name: String, year: Int): Int = (data.groups.of(name, year) ?: data.groups.byName[name])?.let { groupColor(it) } ?: terrColor(name)
 
     // ---------- globe style ----------
     private fun colorOf(e: Entity): Int = when {
@@ -1135,11 +1136,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val mine = fills2[key]
             // tocado, dependente, numa categoria ou sem cores por território: igual de perto e de longe
             val plain = colorLand && filters.isEmpty() && u.name !in pickNames && rulers.none { r -> rules(r, u) }
-            data.groups.of(u.name, year)?.let { if (plain) farFills2[key] = rgba(terrColor(it.name)) }
+            data.groups.of(u.name, year)?.let { if (plain) farFills2[key] = rgba(groupColor(it)) }
             for (g in data.groups.partly(u.name, year)) {
                 val part = "$key#${g.id}"
                 if (g == whole) fills2[part] = rgba(theme.pick)
-                else if (plain) fills2[part] = rgba(terrColor(g.name)).also { farFills2[part] = it }
+                else if (plain) fills2[part] = rgba(groupColor(g)).also { farFills2[part] = it }
                 else if (mine != null) fills2[part] = mine
             }
         }

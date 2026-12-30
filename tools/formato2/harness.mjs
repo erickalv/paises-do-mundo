@@ -1,5 +1,7 @@
 // Harness WebGL2 do piloto: extrai os shaders de GlobeRenderer.kt e desenha o hist2.bin (PDM4, pack-linhas.mjs).
 // node harness.mjs hist2.bin GlobeRenderer.kt PASTA ANO[@lon,lat,raio] ...   (raio em pixels; D = densidade da tela, 2.75 no Xiaomi)
+// com TEMA=atlas (ou oceano, marinho, pergaminho) usa as cores do app, com os impérios agrupados (hist2.json e grupos.json ao lado do
+// hist2.bin, Themes.kt ao lado do GlobeRenderer.kt); TOCA="nome;nome" pinta esses como tocados
 import fs from "node:fs";
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
@@ -38,15 +40,37 @@ const comecos = L => { // dashStarts: o tracejado continua na célula vizinha
   for (const l of L) for (const fim of [false, true]) if (!out.has(l) && em[ponta(l, fim)].length !== 2) anda(l, fim);
   for (const l of L) if (!out.has(l)) anda(l, false);
   return out; };
-const lados = (y, soLonge) => {
+const lados = (y, soLonge, dentro) => {
   const L = lc.map((_, l) => l).filter(l => { for (let s = aDe[l]; s < aDe[l + 1]; s++) if (y >= a0[s] && y <= a1[s]) return true; return false; });
   const T = comecos(L.filter(l => lt[l] === 2)), out = [];
-  for (const l of L) { const t = T.get(l), tras = t?.[1], ini = t ? t[0] + (tras ? comprimento(l) : 0) : 0; let d = 0, a = -1, dA = 0;
+  for (const l of L) { const w = dentro(l), t = T.get(l), tras = t?.[1], ini = t ? t[0] + (tras ? comprimento(l) : 0) : 0; let d = 0, a = -1, dA = 0;
     for (let i = lDe[l]; i < lDe[l + 1]; i++) { if (t && i > lDe[l]) d += passo(l, i);
       if (soLonge && !(longe[i >> 3] >> (i & 7) & 1)) continue;
-      if (a >= 0) { const [p, q] = tras ? [i, a] : [a, i]; out.push(X(l, p), Y(l, p), X(l, q), Y(l, q), Math.round(tras ? ini - d : ini + dA), Math.round(tras ? ini - dA : ini + d), t ? 1 : 0, 0); }
+      if (a >= 0) { const [p, q] = tras ? [i, a] : [a, i]; out.push(X(l, p), Y(l, p), X(l, q), Y(l, q), Math.round(tras ? ini - d : ini + dA), Math.round(tras ? ini - dA : ini + d), t ? 1 : 0, w); }
       a = i; dA = d; } }
   return out; };
+// cores e grupos, como em AppModel.style, Groups.kt e innerLines (Mesh2.kt)
+const tema = process.env.TEMA, pasta = dataPath.replace(/[^/]*$/, ""), ktDir = kt.replace(/[^/]*$/, "");
+const J = tema ? JSON.parse(fs.readFileSync(pasta + "hist2.json")).u : {}, GR = tema ? JSON.parse(fs.readFileSync(pasta + "grupos.json")) : [];
+const T = tema ? fs.readFileSync(ktDir + "Themes.kt", "utf8").split("\n    Theme(\n").find(t => t.includes(`"${tema}"`)) : "";
+const LAND = [...(T.match(/land = cs\(([^)]*)\)/)?.[1] ?? "").matchAll(/0x..(\w{6})/g)].map(m => [0, 2, 4].map(i => parseInt(m[1].slice(i, i + 2), 16)));
+const cor1 = n => { const m = T.match(new RegExp(`\\b${n} = c\\(0x(..)(\\w{6})\\)`)); return m ? [0, 2, 4].map(i => parseInt(m[2].slice(i, i + 2), 16)).concat(parseInt(m[1], 16)) : [0, 0, 0, 190]; };
+const jhash = t => { let h = 0; for (let i = 0; i < t.length; i++) h = Math.imul(h, 31) + t.charCodeAt(i) | 0; return h; }, mod = (a, n) => (a % n + n) % n;
+const terra = n => LAND[mod(jhash(n), LAND.length)], tom = (c, n) => { const k = (mod(jhash(n), 5) - 2) * .09; return c.map(v => Math.trunc(k >= 0 ? v + (255 - v) * k : v * (1 + k))); };
+const em = (l, y) => !!l && l.some(([a, z]) => y >= a && y <= z), TOCA = (process.env.TOCA ?? "").split(";").filter(Boolean);
+const nome = (s, y) => J[s.n.split("#")[0]]?.n.find(([a, z]) => y >= a && y <= z)?.[2];
+const grupo = (s, y) => { const g = s.n.split("#")[1], n = nome(s, y); return g ? GR.findIndex(x => x.id === g) : GR.findIndex(x => x.t !== "vinculo" && n && (em(x.p[n], y) || em(x.m[n], y))); };
+const cores = (act, y) => { const perto = [], longe2 = []; for (const s of act) { if (!tema) { const c = s.rgb.map(c => Math.round(c * 255)); perto.push(...c, 255); longe2.push(...c, 255); continue; }
+  const n = nome(s, y) ?? s.n, i = grupo(s, y), g = GR[i]; const e = g ?? GR.find(x => x.t !== "vinculo" && x.n === n); let a = e ? LAND[e.k] : terra(n), l = a;
+  if (g && !s.n.includes("#") && !em(g.p[n], y)) a = tom(a, n);
+  if (TOCA.includes(n) || g && TOCA.includes(g.n)) a = l = cor1("pick");
+  perto.push(...a.slice(0, 3), 255); longe2.push(...l.slice(0, 3), 255); } return [...perto, ...longe2]; };
+const contem = (p, x, y) => { x -= col[p] * G + O; y -= lin[p] * G + O; if (x < 0 || y < 0 || x > G || y > G) return false; const v = vDe[p], s = (i, j) => (vx[j] - vx[i]) * (y - vy[i]) - (vy[j] - vy[i]) * (x - vx[i]);
+  for (let i = tDe[p]; i < tDe[p + 1]; i += 3) { const [a, b, c] = [v + tri[i], v + tri[i + 1], v + tri[i + 2]], q = [s(a, b), s(b, c), s(c, a)]; if ((q.every(k => k >= 0) || q.every(k => k <= 0)) && q[0] + q[1] + q[2] !== 0) return true; } return false; };
+const deDentro = (act, P, y) => { if (!tema) return () => 0; const g = act.map(s => grupo(s, y)), cel = {}; for (const [p, k] of P) (cel[col[p] + "," + lin[p]] ??= []).push([p, g[k]]);
+  return l => { const C = cel[lc[l] + "," + ll[l]] ?? []; let m = -1, q; for (let i = lDe[l]; i < lDe[l + 1] - 1; i++) { const dx = X(l, i + 1) - X(l, i), dy = Y(l, i + 1) - Y(l, i), d = Math.hypot(dx, dy); if (d > m) { m = d; const a = (X(l, i) + X(l, i + 1)) / 2, b = (Y(l, i) + Y(l, i + 1)) / 2, u = -dy / d * 1.5, v = dx / d * 1.5; q = [a + u, b + v, a - u, b - v]; } }
+    const at = (x, y) => C.find(([p]) => contem(p, x, y))?.[1] ?? -1, a = at(q[0], q[1]); return a >= 0 && a === at(q[2], q[3]) ? 1 : 0; }; };
+const perto = r => { const t = Math.min(1, Math.max(0, (r / D - 480) / 340)); return t * t * (3 - 2 * t); };   // GlobeRenderer.closeness
 const prep = performance.now() - t0;
 const browser = await chromium.launch({ args: ["--use-gl=swiftshader", "--enable-unsafe-swiftshader", "--ignore-gpu-blocklist"] });
 const page = await browser.newPage({ viewport: { width: 900, height: 800 } });
@@ -54,9 +78,9 @@ await page.setContent("<body style='margin:0'><canvas id=c width=900 height=800>
 for (const spec of years) {
   const [ys, cam] = spec.split("@"), y = +ys, [clon, clat, raio] = cam ? cam.split(",").map(Number) : [15, 52, 1150];
   const act = shapes.filter(s => s.y0 <= y && y <= s.y1);
-  const malha = { n: act.length, cor: act.flatMap(s => [...s.rgb.map(c => Math.round(c * 255)), 255]), tri: cantos(pecas(act)), lados: lados(y, raio < 1000) };
+  const P = pecas(act), malha = { n: act.length, cor: cores(act, y), tri: cantos(P), lados: lados(y, raio < 1000, deDentro(act, P, y)), perto: tema ? perto(raio) : 1, linha: tema ? cor1("border").map(c => c / 255) : [0, 0, 0, .75], mar: tema ? cor1("sea0").map(c => c / 255) : [.67, .78, .9, 1] };
   const ms = await page.evaluate(([S, M, clon, clat, raio, D]) => {
-    const gl = document.getElementById("c").getContext("webgl2", { antialias: true, stencil: true, preserveDrawingBuffer: true });
+    const gl = document.getElementById("c").getContext("webgl2", { alpha: false, antialias: true, stencil: true, preserveDrawingBuffer: true });
     const prog = (v, f) => { const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, v], [gl.FRAGMENT_SHADER, f]]) { const sh = gl.createShader(t); gl.shaderSource(sh, s); gl.compileShader(sh); if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(sh); gl.attachShader(p, sh); } gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw gl.getProgramInfoLog(p); return p; };
     const fp = prog(S.VF, S.FF), lp = prog(S.VL, S.FL);
     // câmera: centro 15E 52N
@@ -67,18 +91,18 @@ for (const spec of years) {
     const rot = new Float32Array(mul(rx, ry));
     const set = p => { gl.useProgram(p); gl.uniformMatrix3fv(gl.getUniformLocation(p, "uRot"), false, rot); gl.uniform1f(gl.getUniformLocation(p, "uR"), raio); gl.uniform2f(gl.getUniformLocation(p, "uCenter"), 450, 400); gl.uniform2f(gl.getUniformLocation(p, "uViewport"), 900, 800); };
     const t0 = performance.now();
-    gl.viewport(0, 0, 900, 800); gl.clearColor(.67, .78, .9, 1); gl.clear(gl.COLOR_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
+    gl.viewport(0, 0, 900, 800); gl.clearColor(...M.mar); gl.clear(gl.COLOR_BUFFER_BIT | gl.STENCIL_BUFFER_BIT);
     gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
     const buf = (d, T) => { const x = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, x); gl.bufferData(gl.ARRAY_BUFFER, new T(d), gl.STATIC_DRAW); };
     const at = (i, n, tipo, passo, desl, div) => { gl.enableVertexAttribArray(i); gl.vertexAttribPointer(i, n, tipo, false, passo, desl); gl.vertexAttribDivisor(i, div); };
     gl.bindTexture(gl.TEXTURE_2D, gl.createTexture());
     for (const f of [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER]) gl.texParameteri(gl.TEXTURE_2D, f, gl.NEAREST);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, M.n, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(M.cor));
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA8, M.n, 2, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array(M.cor));
     // os mesmos dois desenhos do app: cores (o estêncil deixa pintar cada ponto uma vez) e linhas
     gl.enable(gl.STENCIL_TEST); gl.stencilFunc(gl.NOTEQUAL, 128, 128); gl.stencilOp(gl.KEEP, gl.KEEP, gl.REPLACE);
-    set(fp); buf(M.tri, Int16Array); at(0, 2, gl.SHORT, 8, 0, 0); at(1, 2, gl.UNSIGNED_SHORT, 8, 4, 0); gl.drawArrays(gl.TRIANGLES, 0, M.tri.length / 4);
+    set(fp); gl.uniform1i(gl.getUniformLocation(fp, "uRows"), 1); gl.uniform1f(gl.getUniformLocation(fp, "uNear"), M.perto); buf(M.tri, Int16Array); at(0, 2, gl.SHORT, 8, 0, 0); at(1, 2, gl.UNSIGNED_SHORT, 8, 4, 0); gl.drawArrays(gl.TRIANGLES, 0, M.tri.length / 4);
     gl.disable(gl.STENCIL_TEST);
-    set(lp); gl.uniform4f(gl.getUniformLocation(lp, "uColor"), 0, 0, 0, .75); gl.uniform2f(gl.getUniformLocation(lp, "uWidths"), .6 * D, .6 * 1.3 * D); gl.uniform1f(gl.getUniformLocation(lp, "uDash"), 4 * D);
+    set(lp); gl.uniform4f(gl.getUniformLocation(lp, "uColor"), ...M.linha); gl.uniform2f(gl.getUniformLocation(lp, "uInner"), .6 * M.perto, .7); gl.uniform2f(gl.getUniformLocation(lp, "uWidths"), .6 * D, .6 * 1.3 * D); gl.uniform1f(gl.getUniformLocation(lp, "uDash"), 4 * D);
     buf([0, -1, 0, 1, 1, -1, 1, 1], Float32Array); at(2, 1, gl.FLOAT, 8, 0, 0); at(3, 1, gl.FLOAT, 8, 4, 0);
     buf(M.lados, Int16Array); at(0, 4, gl.SHORT, 16, 0, 1); at(1, 4, gl.SHORT, 16, 8, 1);
     gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, M.lados.length / 8);

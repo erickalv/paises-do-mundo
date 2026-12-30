@@ -10,6 +10,8 @@ import org.json.JSONObject
  */
 class Group(
     val id: String, val name: String, val link: Boolean, val index: Int,
+    /** a cor do império inteiro, pelo lugar dela em [Theme.land]: a que menos se repete nos vizinhos (tools/grupos/cores.py) */
+    val color: Int,
     /** nomes que são o próprio império; Estados de dentro; territórios com só uma parte dentro. Cada um com os seus anos */
     val main: Map<String, List<IntRange>>, val members: Map<String, List<IntRange>>, val partial: Map<String, List<IntRange>>,
 ) {
@@ -47,6 +49,8 @@ class Group(
 
 class Groups(val all: List<Group>) {
     val byId: Map<String, Group> = all.associateBy { it.id }
+    /** o nome do império fora dos anos do grupo (Reino da França depois de 1531): a cor continua a mesma */
+    val byName: Map<String, Group> = all.filter { !it.link }.associateBy { it.name }
     private val named = HashMap<String, ArrayList<Group>>()
     private val parted = HashMap<String, ArrayList<Group>>()
 
@@ -92,7 +96,7 @@ class Groups(val all: List<Group>) {
             } ?: emptyMap()
             return Groups(List(a.length()) { i ->
                 val o = a.getJSONObject(i)
-                Group(o.getString("id"), o.getString("n"), o.optString("t") == "vinculo", i, spans(o.optJSONObject("p")), spans(o.optJSONObject("m")), spans(o.optJSONObject("c")))
+                Group(o.getString("id"), o.getString("n"), o.optString("t") == "vinculo", i, o.optInt("k"), spans(o.optJSONObject("p")), spans(o.optJSONObject("m")), spans(o.optJSONObject("c")))
             })
         }
     }

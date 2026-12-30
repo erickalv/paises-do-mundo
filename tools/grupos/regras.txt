@@ -38,7 +38,11 @@ principal: Sacro Império Romano
 - 1000-1005 | Bispado da Basileia
 # 1000–1049: titulares das marcas, dos ducados e dos condados. Fora: a Boêmia ocupada em 1003 e o rei rival Arduíno de Ivrea (1002–1003)
 + 1000-1049 | ~Ducado da Baviera \(.*; ~Condado de Luxemburgo \(.*; ~Marca da Estíria \(.*; ~Marca da Áustria \(.*; ~Marca de Meissen \(.*; ~Marca da Toscana \(.*;
-  ~Terras dos Canossa \(.*; Toscana e Canossa (Bonifácio III); Marca de Turim (Arduinici); Turíngia (condes locais); Turíngia (condes ludovíngios); Marca da Lusácia; Bispado da Basileia
+  ~Terras dos Canossa \(.*; Toscana e Canossa (Bonifácio III); Marca de Turim (Arduinici); Turíngia (condes locais); Turíngia (condes ludovíngios); Bispado da Basileia
++ 1000-1302 | Marca da Lusácia
++ 1127-1190 | Reitorado da Borgonha (duques de Zähringen)
++ 1130-1340 | Senhorio de Sanneck (Žovnek)
++ 1034-1184 | ~Condado da Provença \((Fulco Bertrando|Dulce II|Afonso II de Aragão|Sancho)\)
 # Tratado de Basileia (22/set/1499): os confederados e os associados saem de fato do Império
 - 1499-1805 | Antiga Confederação Suíça; Três Ligas (Grisões); Valais (bispado de Sion e as sete dezenas); Condado de Neuchâtel; Cidade Livre Imperial de Basileia; Cidade Livre Imperial de Schaffhausen
 # Tratado de Nuremberg (26/ago/1542): a Lorena passa a "livre e não incorporável"; Bar dependia da coroa da França na margem oeste do Mosa
