@@ -94,9 +94,8 @@ PE|Peru( \(.*\))?|1821|1874
 PE|Confederação Peru-Boliviana( \(.*\))?|1836|1838
 CO|Nova Granada \(juntas autônomas\)|1810|1810
 CO|Províncias Unidas de Nova Granada|1811|1815
-CO|República da Colômbia \(Nova Granada\)|1819|1820
-CO|Grã-Colômbia|1821|1829
-CO|Colômbia \(Grã-Colômbia em dissolução\)|1830|1830
+CO|Grã-Colômbia|1819|1829
+CO|Grã-Colômbia \(em dissolução\)|1830|1830
 CO|República de Nova Granada|1831|1857
 CO|Confederação Granadina|1858|1860
 CO|Estados Unidos da Colômbia|1861|1874

@@ -259,7 +259,7 @@ class Reporter(private val act: Activity, private val prefs: SharedPreferences) 
 /** the state of the app in a few lines of Markdown, for reports */
 fun reportContext(model: AppModel, host: GlobeHost, ctx: Context): String = buildString {
     appendLine("- ${Reporter.device(ctx)}")
-    val tela = when (model.mode) { Mode.START -> "Jogar (início)"; Mode.GAME -> "Jogar (partida)"; Mode.HISTORY -> "História" }
+    val tela = when (model.mode) { Mode.START -> if (model.historyPending) "História (carregando)" else "Jogar (início)"; Mode.GAME -> "Jogar (partida)"; Mode.HISTORY -> "História" }
     appendLine("- Tela: $tela")
     if (model.mode == Mode.HISTORY) {
         val y = model.year

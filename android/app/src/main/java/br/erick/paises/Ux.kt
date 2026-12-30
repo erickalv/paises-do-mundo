@@ -165,8 +165,8 @@ private fun letters(s: Float) = pathOf(s) { m(5f, 18f, it); l(12f, 5f, it); l(19
 @Composable
 fun NavBar(model: AppModel) {
     Row(Modifier.fillMaxWidth().background(Sheet).swallow().navigationBarsPadding().height(60.dp)) {
-        NavItem("Jogar", model.mode == Mode.START && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
-        NavItem("História", model.mode == Mode.HISTORY && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
+        NavItem("Jogar", model.mode == Mode.START && !model.historyPending && !model.optionsOpen, Modifier.weight(1f), ::world) { model.showJogar() }
+        NavItem("História", (model.mode == Mode.HISTORY || model.historyPending) && !model.optionsOpen, Modifier.weight(1f), ::clock) { model.showHistory() }
         NavItem("Opções", model.optionsOpen, Modifier.weight(1f), ::sliders) { model.playing = false; model.optionsPage = null; model.optionsOpen = true }
     }
 }
@@ -463,8 +463,8 @@ fun PlaceCard(model: AppModel) {
                     items(list.size) { i ->
                         val r = list[i]
                         // the first name of the ruler has no known start
-                        val from = if (r.y0 <= data.histFrom) "antes" else yearLabel(r.y0)
-                        Column(Modifier.width(104.dp).clickable { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
+                        val from = if (r.y0 <= data.histFrom) "antes" else if (r.openStart) "já em ${yearLabel(r.y0)}" else yearLabel(r.y0)
+                        Column(Modifier.width(104.dp).clickable(onClickLabel = "ir para ${yearLabel(r.y0)}") { model.playing = false; model.year = r.y0; model.jumpTo = r.y0 }) {
                             Box(Modifier.fillMaxWidth().height(3.dp).background(if (i == now) Gold else Line))
                             Text(from, color = if (i == now) Gold else TextC, fontSize = Type.caption, fontWeight = FontWeight.Bold, modifier = Modifier.padding(top = 3.dp))
                             Text(r.name, color = Muted, fontSize = Type.micro, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
@@ -531,7 +531,9 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                     OptionsPage.ABOUT -> {
                         val ctx = LocalContext.current
                         val version = remember { try { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName } catch (_: Exception) { null } }
-                        Note("As fronteiras anteriores a ${model.data.modernFrom} vêm de mapas históricos interpretados e ajustados às províncias de hoje: são aproximadas, principalmente onde o domínio era incerto.")
+                        // o primeiro ano do mapa novo só é lido se os dados já estiverem prontos: esta tela não espera por eles
+                        val from = if (model.historyReady) model.data.map2?.years?.first else null
+                        Note("${if (from != null) "De $from em diante" else "Nos séculos mais recentes"}, o mapa da História é traçado a partir de Natural Earth, OpenHistoricalMap (CC0), Cliopatria (CC BY 4.0), historical-basemaps e cidades do GeoNames (CC BY 4.0). ${if (from != null) "Antes de $from" else "Nos anos mais antigos"}, as fronteiras vêm de mapas históricos ajustados às províncias de hoje. São aproximadas onde o domínio era incerto.")
                         Note("Foto de satélite: Blue Marble, NASA Earth Observatory.")
                         Note("Lugares antigos: Pleiades (pleiades.stoa.org), AWMC e ISAW, licença CC BY 3.0. Mostrados só pelo período em que o lugar é atestado, não pelo ano de fundação.")
                         Note("Licença: app gratuito e de código aberto, sob a GNU GPL-3.0. Código-fonte e texto da licença em github.com/erickalv/paises-do-mundo. Os mapas históricos derivam do historical-basemaps (GPL-3.0).")

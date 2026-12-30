@@ -37,6 +37,8 @@ class Style(
     val dashed: Boolean = false,        // History tab: borders of this map are approximate in the source and drawn dashed
     val colorFills: List<Pair<Set<Int>, FloatArray>> = emptyList(), // before 1946: units of the historical map filled with a colour (colour by territory / power)
     val theme: Theme = THEMES[0],         // colours of sea, borders and fills
+    val year2: Int? = null,               // History year, for the shapes of the new map format (test)
+    val fills2: Map<String, FloatArray> = emptyMap(), // colour (RGBA) of each entity of the new format; without one it is not filled
 )
 
 class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSurfaceView.Renderer {
@@ -48,6 +50,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     @Volatile var split = 0.5f
 
     private var progBg = 0; private var progLand = 0; private var progLine = 0; private var progDot = 0; private var progFill = 0
+    private var progFill2 = 0; private var progLine2 = 0   // new map format
     // per historical map: vao and buffers of its fills; the last few stay loaded (two years side by side use two)
     private val fillVaos = vaoCache()
     // all the colour fills of a historical map in one draw: absolute indices and the unit of each vertex, colour from a texture
@@ -99,8 +102,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         progDot = program(VS_DOT, FS_DOT)
         progFill = program(VS_FILL, FS_FILL)
         progFillU = program(VS_FILLU, FS_FILLU)
+        progFill2 = program(VS_FILL2, FS_FILL2)
+        progLine2 = program(VS_LINE2, FS_LINE2)
         fillPalSrc = null; fillPalSnap = -1
         fillVaos.clear(); allVaos.clear()
+        meshes2.clear(); shown.fill(null); builder.dropLate(0); builder.dropLate(1); pieceBuf = 0; hasStencil = IntArray(1).also { glGetIntegerv(GL_STENCIL_BITS, it, 0) }[0] > 0; uniforms.clear()
         snapVaos.clear()
         cornerBuf = vbo(floatBuf(floatArrayOf(0f, -1f, 0f, 1f, 1f, -1f, 1f, 1f)), 32)
         loadGlobe()
@@ -153,15 +159,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val v = view.get() ?: return
         val st = style.get() ?: return
         val left = before.get()
+        // fora da História (ou sem comparar) o último ano desenhado não serve para a próxima vez
+        if (st.year2 == null) forget(0)
+        if (st.year2 == null || left == null) forget(1)
         if (left == null) { drawScene(v, st); return }
         val x = (split * v.w).toInt()
         glEnable(GL_SCISSOR_TEST)
-        glScissor(0, 0, x, v.h); drawScene(v, left)
+        glScissor(0, 0, x, v.h); drawScene(v, left, 1)
         glScissor(x, 0, v.w - x, v.h); drawScene(v, st)
         glDisable(GL_SCISSOR_TEST)
     }
 
-    private fun drawScene(v: View3D, st: Style) {
+    private fun drawScene(v: View3D, st: Style, side: Int = 0) {
         if (st !== styleUploaded) {
             uploadTex(texPal, st.palette)
             uploadTex(texUnit, st.units)
@@ -182,12 +191,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUseProgram(progLand)
         common(progLand, v)
         glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texPal)
-        glUniform1i(glGetUniformLocation(progLand, "uPal"), 0)
+        glUniform1i(loc(progLand, "uPal"), 0)
         glBindVertexArray(vaoLand)
         // land marks the stencil, so the yellow fill of a tapped historical unit stays on land
         glEnable(GL_STENCIL_TEST)
         glStencilFunc(GL_ALWAYS, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
         glDrawElements(GL_TRIANGLES, landCount, GL_UNSIGNED_INT, 0)
+        // where the new format has a shape, neither the fills nor the borders of the current map are drawn
+        // só a História pede o mapa novo: nas outras telas o desenho não espera por ele
+        val map = st.year2?.let { y -> data.map2?.takeIf { m -> m.shapesAt(y).isNotEmpty() } }
+        if (map == null && st.year2 != null) forget(side)   // ano sem formas novas: o que sobrou é de longe na régua
+        val new = map?.let { mesh2(it, st.year2!!, side, v.r < FAR_R) }
+        if (map != null && new != null && hasStencil) fills2(v, st, map, new)
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
             if (st.colorFills.isNotEmpty()) drawColorFills(v, st.snap, st.colorFills, th.fillAlpha)
@@ -197,7 +212,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             if (st.subUnits.isNotEmpty()) drawFill(v, st.snap, st.subUnits, rgba(th.sub))
             if (st.pickUnits.isNotEmpty()) drawFill(v, st.snap, st.pickUnits, rgba(th.pick))
         }
-        glDisable(GL_STENCIL_TEST)
+        if (map != null && new != null && !hasStencil) fills2(v, st, map, new)
+        if (new == null) glDisable(GL_STENCIL_TEST) else { glStencilFunc(GL_EQUAL, 0, NEW); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP) }
         // borders
         // zoomed out (whole globe) the borders are thinner and lighter, so small states don't turn into dark clutter
         val tz = ((v.r / v.density - 200f) / 500f).coerceIn(0f, 1f)
@@ -210,6 +226,8 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         } else {
             lines(v, vaoBorder, borderCount, texUnit, 0, bc, bw)
         }
+        glDisable(GL_STENCIL_TEST)
+        if (map != null && new != null) lines2(v, map, new, bc, bw)
         // strong outline of the tapped country (game)
         val ol = st.outline
         if (ol !== outlineSrc) {
@@ -225,9 +243,9 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         // dots for tiny places
         glUseProgram(progDot)
         common(progDot, v)
-        glUniform1f(glGetUniformLocation(progDot, "uSize"), (2f * (3.2f + minOf(3f, v.zoom * 0.12f)) + 2f) * v.density)
-        glUniform1f(glGetUniformLocation(progDot, "uHide"), 600f * v.density * v.density)
-        glUniform4fv(glGetUniformLocation(progDot, "uRing"), 1, rgba(th.border), 0)
+        glUniform1f(loc(progDot, "uSize"), (2f * (3.2f + minOf(3f, v.zoom * 0.12f)) + 2f) * v.density)
+        glUniform1f(loc(progDot, "uHide"), 600f * v.density * v.density)
+        glUniform4fv(loc(progDot, "uRing"), 1, rgba(th.border), 0)
         glBindVertexArray(vaoDot)
         glDrawArrays(GL_POINTS, 0, dotCount)
         // shading and rim
@@ -284,10 +302,198 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glUseProgram(progFillU)
         common(progFillU, v)
         glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D, texFillPal)
-        glUniform1i(glGetUniformLocation(progFillU, "uFillPal"), 0)
-        glUniform1f(glGetUniformLocation(progFillU, "uAlpha"), alpha)
+        glUniform1i(loc(progFillU, "uFillPal"), 0)
+        glUniform1f(loc(progFillU, "uAlpha"), alpha)
         glBindVertexArray(all[0])
         glDrawElements(GL_TRIANGLES, all[1], GL_UNSIGNED_INT, 0)
+    }
+
+    // ---------- formato novo ----------
+    // Cores num desenho e linhas em outro, sem profundidade: as formas vão da mais alta para a mais baixa e o estêncil deixa cada
+    // ponto ser pintado uma vez só; as linhas já vêm sem o que ficaria escondido (tools/formato2/linhas.py). Só é desenhado o que
+    // está na tela, por ladrilhos de GRID_TILE células.
+
+    /** um ano na GPU; [data] é o que foi preparado em Mesh2.kt */
+    private class Mesh2(val key: Int, val data: Mesh2Data, val fills: Tiled, val colors: Int) {
+        val near = arrayOfNulls<Tiled>(2)
+        var style: Style? = null
+        var colorData = ByteArray(0)
+    }
+    /** o que desenhar em cada ladrilho k: de [from] k a [from] k+1 */
+    private class Tiled(val vao: Int, val buf: Int, val from: IntArray)
+
+    private val meshes2 = object : LinkedHashMap<Int, Mesh2>(8, 0.75f, true) {
+        override fun removeEldestEntry(e: MutableMap.MutableEntry<Int, Mesh2>?): Boolean {
+            if (size <= 3 || e == null) return false
+            for (t in listOf(e.value.fills) + e.value.near.filterNotNull()) { glDeleteVertexArrays(1, intArrayOf(t.vao), 0); glDeleteBuffers(1, intArrayOf(t.buf), 0) }
+            glDeleteTextures(1, intArrayOf(e.value.colors), 0)
+            for (i in shown.indices) if (shown[i] === e.value) shown[i] = null
+            return true
+        }
+    }
+    /** sem estêncil (configuração de reserva em Globe.kt) as formas vão da mais baixa para a mais alta, depois do mapa atual */
+    @Volatile private var hasStencil = true
+    private var pieceBuf = 0   // os vértices de todas as peças, de todos os anos
+
+    // cada lado da tela (0 = o normal, 1 = o "antes" da comparação): o que desenhou por último, o ano pedido e para onde a régua anda
+    private val shown = arrayOfNulls<Mesh2>(2)
+    private val askedYear = IntArray(2)
+    private val heading = IntArray(2)
+    private val builder = Mesh2Builder({ job -> buildMesh2(data.map2!!, job.year, job.far, hasStencil) }) { requestRender() }
+
+    private fun forget(side: Int) {
+        shown[side] = null; askedYear[side] = 0; heading[side] = 0
+        builder.request(side, emptyList()); builder.dropLate(side)
+    }
+
+    /**
+     * O ano na GPU. Trocar de ano não para o desenho: enquanto o novo é preparado em outra thread, fica o último (com as cores que
+     * tinha), e os próximos trechos na direção em que a régua anda já vão sendo feitos. Só o primeiro é feito na hora.
+     */
+    private fun mesh2(map: Map2, year: Int, side: Int, far: Boolean): Mesh2 {
+        val key = map.stretch(year)
+        var m = meshes2[key] ?: builder.take(key)?.let { upload(map, key, it) }
+        if (m == null && (shown[side] == null || builder.broken)) m = upload(map, key, buildMesh2(map, year, far, hasStencil))
+        if (m != null) builder.dropLate(side)
+        else builder.takeLate(side)?.let { (k, d) -> shown[side] = meshes2[k] ?: upload(map, k, d) }
+        if (askedYear[side] != year) {
+            if (askedYear[side] != 0) heading[side] = if (year > askedYear[side]) 1 else -1
+            askedYear[side] = year
+        }
+        if (!builder.broken) {
+            val dir = heading[side]
+            val soon = if (dir == 0) map.nextStretches(year, 1, 1) + map.nextStretches(year, -1, 1) else map.nextStretches(year, dir, 2)
+            val jobs = ArrayList<Mesh2Job>(3)
+            if (m == null) jobs += Mesh2Job(key, year, far, current = true)
+            for (y in soon) map.stretch(y).let { k -> if (k !in meshes2.keys) jobs += Mesh2Job(k, y, far) }
+            builder.request(side, jobs)
+        }
+        if (m != null) { shown[side] = m; return m }
+        return shown[side]!!.also { meshes2[it.key] }   // em uso: o último a sair da GPU
+    }
+
+    private fun upload(map: Map2, key: Int, d: Mesh2Data): Mesh2 {
+        val pool = map.shapes[0].pool
+        if (pieceBuf == 0) {
+            val nv = pool.vFrom.last()
+            val b = ByteBuffer.allocateDirect(nv * 8).order(ByteOrder.nativeOrder()).asShortBuffer()
+            val a = ShortArray(4096 * 4)
+            var o = 0
+            for (p in 0 until pool.size) {
+                val x = pool.lon0(p); val y = pool.lat0(p)
+                for (v in pool.vFrom[p] until pool.vFrom[p + 1]) {
+                    a[o] = (x + (pool.vx[v].toInt() and 0xFF)).toShort(); a[o + 1] = (y + (pool.vy[v].toInt() and 0xFF)).toShort()
+                    a[o + 2] = p.toShort(); a[o + 3] = (p shr 16).toShort(); o += 4
+                    if (o == a.size) { b.put(a); o = 0 }
+                }
+            }
+            b.put(a, 0, o); b.position(0)
+            glBindVertexArray(0)
+            pieceBuf = vbo(b, nv * 8)
+        }
+        val vao = genVao()
+        glBindVertexArray(vao)
+        glBindBuffer(GL_ARRAY_BUFFER, pieceBuf)
+        glEnableVertexAttribArray(0); glVertexAttribPointer(0, 2, GL_SHORT, false, 8, 0)
+        glEnableVertexAttribArray(1); glVertexAttribPointer(1, 2, GL_UNSIGNED_SHORT, false, 8, 4)
+        val buf = ebo(d.idx!!, d.idxSize * 4)
+        d.idx = null
+        glBindVertexArray(0)
+        return Mesh2(key, d, Tiled(vao, buf, d.from), makeTex()).also { meshes2[key] = it }
+    }
+
+    /** as linhas do ano no nível pedido; o outro nível, ao aproximar ou afastar, é feito na hora */
+    private fun linesOf(map: Map2, m: Mesh2, far: Boolean): Tiled = m.near[if (far) 1 else 0] ?: run {
+        val i = if (far) 1 else 0
+        val d = m.data.near[i] ?: linesData(map, m.data, far)
+        m.data.near[i] = null
+        val vao = genVao()
+        glBindVertexArray(vao)
+        glBindBuffer(GL_ARRAY_BUFFER, cornerBuf)
+        attrib(2, 1, 8, 0); attrib(3, 1, 8, 4)
+        val buf = vbo(d.buf, d.size * 2)
+        for (k in 0..1) { glEnableVertexAttribArray(k); glVertexAttribPointer(k, 4, GL_SHORT, false, SIDE_BYTES, k * 8); glVertexAttribDivisor(k, 1) }
+        glBindVertexArray(0)
+        Tiled(vao, buf, d.from).also { m.near[i] = it }
+    }
+
+    /** a cor de cada peça do ano: a do tema ou da escolha, ou a de reserva; sobre a foto, sem cor de reserva */
+    private fun colors2(m: Mesh2, st: Style, all: Int) {
+        if (st === m.style) return
+        val rows = (all + 1023) / 1024
+        if (m.colorData.size != 1024 * rows * 4) m.colorData = ByteArray(1024 * rows * 4)
+        val px = m.colorData
+        val c = Array(m.data.shapes.size) { k -> val s = m.data.shapes[k]; st.fills2[s.key] ?: if (st.theme.photo != null) NO_COLOR else s.color }
+        for (j in m.data.pieces.indices) {
+            val f = c[m.data.owner[j]]; val o = m.data.pieces[j] * 4
+            for (i in 0 until 4) px[o + i] = (f[i] * 255f + 0.5f).toInt().toByte()
+        }
+        uploadTex(m.colors, px, 1024)
+        m.style = st
+    }
+
+    // centro (na esfera) e raio, em radianos, de cada ladrilho
+    private val tileBall: Array<FloatArray> = Array(TILES) { t ->
+        fun at(x: Int, y: Int): FloatArray {   // x, y: 0..2, dos cantos ao meio
+            val lon = Math.toRadians((((t % TILES_X) * GRID_TILE - COL0 + x * GRID_TILE / 2.0) * CELL + SHIFT) / 100.0)
+            val lat = Math.toRadians(((((t / TILES_X) * GRID_TILE - ROW0 + y * GRID_TILE / 2.0) * CELL + SHIFT) / 100.0).coerceIn(-90.0, 90.0))
+            return floatArrayOf((cos(lat) * sin(lon)).toFloat(), sin(lat).toFloat(), (cos(lat) * cos(lon)).toFloat())
+        }
+        val c = at(1, 1)
+        var far = 1f
+        for (x in 0..2) for (y in 0..2) { val p = at(x, y); far = minOf(far, c[0] * p[0] + c[1] * p[1] + c[2] * p[2]) }
+        floatArrayOf(c[0], c[1], c[2], kotlin.math.acos(far) + 0.02f)
+    }
+
+    private fun onScreen(v: View3D, t: Int): Boolean {
+        val b = tileBall[t]; val m = v.rot; val rad = b[3]
+        if (m[2] * b[0] + m[5] * b[1] + m[8] * b[2] < -sin(rad)) return false   // do outro lado do globo
+        val x = v.cx + (m[0] * b[0] + m[3] * b[1] + m[6] * b[2]) * v.r
+        val y = v.cy - (m[1] * b[0] + m[4] * b[1] + m[7] * b[2]) * v.r
+        val r = rad * v.r + 8f * v.density
+        return x + r >= 0 && x - r <= v.w && y + r >= 0 && y - r <= v.h
+    }
+
+    /** [draw] (primeiro, quantos) para os ladrilhos de [t] que estão na tela, juntando os vizinhos no buffer */
+    private inline fun eachRun(v: View3D, t: Tiled, draw: (first: Int, count: Int) -> Unit) {
+        var first = 0
+        var end = 0
+        for (k in 0 until TILES) {
+            if (t.from[k] == t.from[k + 1] || !onScreen(v, k)) continue
+            if (t.from[k] != end) { if (end > first) draw(first, end - first); first = t.from[k] }
+            end = t.from[k + 1]
+        }
+        if (end > first) draw(first, end - first)
+    }
+
+    /** As formas do ano, por cima da terra e antes do mapa atual: pinta cada ponto com a mais alta e marca no estêncil onde há forma. */
+    private fun fills2(v: View3D, st: Style, map: Map2, m: Mesh2) {
+        glActiveTexture(GL_TEXTURE0)
+        // o ano anterior, ainda na tela enquanto o novo é feito, fica com as cores dele
+        if (m.key == map.stretch(st.year2!!) || m.style == null) colors2(m, st, map.shapes[0].pool.size)
+        glUseProgram(progFill2); common(progFill2, v)
+        glBindTexture(GL_TEXTURE_2D, m.colors)
+        glUniform1i(loc(progFill2, "uFills"), 0)
+        glStencilMask(NEW); glStencilFunc(GL_NOTEQUAL, NEW, NEW); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
+        glBindVertexArray(m.fills.vao)
+        eachRun(v, m.fills) { first, count -> glDrawElements(GL_TRIANGLES, count, GL_UNSIGNED_INT, first * 4) }
+        glStencilMask(0xFF)
+    }
+
+    /** as fronteiras do ano, por cima de tudo */
+    private fun lines2(v: View3D, map: Map2, m: Mesh2, border: FloatArray, width: Float) {
+        val t = linesOf(map, m, v.r < FAR_R)
+        glUseProgram(progLine2); common(progLine2, v)
+        glUniform4fv(loc(progLine2, "uColor"), 1, border, 0)
+        glUniform2f(loc(progLine2, "uWidths"), maxOf(1f, width), maxOf(1f, width * 1.3f))
+        glUniform1f(loc(progLine2, "uDash"), 4f * v.density)
+        glBindVertexArray(t.vao)
+        glBindBuffer(GL_ARRAY_BUFFER, t.buf)
+        eachRun(v, t) { first, count ->
+            for (k in 0..1) glVertexAttribPointer(k, 4, GL_SHORT, false, SIDE_BYTES, first * SIDE_BYTES + k * 8)
+            glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, count)
+        }
+        glBindVertexArray(0)
     }
 
     private fun useDetail(v: View3D, on: Boolean) {
@@ -355,7 +561,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
         glUseProgram(progFill)
         common(progFill, v)
-        glUniform4f(glGetUniformLocation(progFill, "uColor"), rgb[0], rgb[1], rgb[2], if (rgb.size > 3) rgb[3] else 1f)
+        glUniform4f(loc(progFill, "uColor"), rgb[0], rgb[1], rgb[2], if (rgb.size > 3) rgb[3] else 1f)
         glBindVertexArray(fill[0])
         glBindBuffer(GL_ARRAY_BUFFER, fill[2])
         for (c in m.chunkUnit.indices) {
@@ -365,23 +571,28 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         }
     }
 
+    /** program -> uniform name -> location: asking the driver again on every draw cost more than the drawing itself */
+    private val uniforms = HashMap<Int, HashMap<String, Int>>()
+
+    private fun loc(p: Int, name: String): Int = uniforms.getOrPut(p) { HashMap() }.getOrPut(name) { glGetUniformLocation(p, name) }
+
     private fun common(p: Int, v: View3D) {
-        glUniformMatrix3fv(glGetUniformLocation(p, "uRot"), 1, false, v.rot, 0)
-        glUniform1f(glGetUniformLocation(p, "uR"), v.r)
-        glUniform2f(glGetUniformLocation(p, "uCenter"), v.cx, v.cy)
-        glUniform2f(glGetUniformLocation(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
+        glUniformMatrix3fv(loc(p, "uRot"), 1, false, v.rot, 0)
+        glUniform1f(loc(p, "uR"), v.r)
+        glUniform2f(loc(p, "uCenter"), v.cx, v.cy)
+        glUniform2f(loc(p, "uViewport"), v.w.toFloat(), v.h.toFloat())
     }
 
     private fun lines(v: View3D, vao: Int, count: Int, unitTex: Int, always: Int, color: FloatArray, widthPx: Float, dashPx: Float = 0f, soft: Boolean = false) {
         glUseProgram(progLine)
         common(progLine, v)
-        glUniform1f(glGetUniformLocation(progLine, "uWidth"), maxOf(1f, widthPx))
-        glUniform1i(glGetUniformLocation(progLine, "uAlways"), always)
-        glUniform1f(glGetUniformLocation(progLine, "uDash"), dashPx)
-        glUniform1i(glGetUniformLocation(progLine, "uSoft"), if (soft) 1 else 0)
-        glUniform4fv(glGetUniformLocation(progLine, "uColor"), 1, color, 0)
+        glUniform1f(loc(progLine, "uWidth"), maxOf(1f, widthPx))
+        glUniform1i(loc(progLine, "uAlways"), always)
+        glUniform1f(loc(progLine, "uDash"), dashPx)
+        glUniform1i(loc(progLine, "uSoft"), if (soft) 1 else 0)
+        glUniform4fv(loc(progLine, "uColor"), 1, color, 0)
         glActiveTexture(GL_TEXTURE1); glBindTexture(GL_TEXTURE_2D, unitTex)
-        glUniform1i(glGetUniformLocation(progLine, "uUnit"), 1)
+        glUniform1i(loc(progLine, "uUnit"), 1)
         glBindVertexArray(vao)
         glDrawArraysInstanced(GL_TRIANGLE_STRIP, 0, 4, count)   // count = segments: one quad each
     }
@@ -390,27 +601,27 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
 
     private fun drawQuad(v: View3D, mode: Int, th: Theme) {
         glUseProgram(progBg)
-        glUniform1f(glGetUniformLocation(progBg, "uR"), v.r)
-        glUniform2f(glGetUniformLocation(progBg, "uCenter"), v.cx, v.cy)
-        glUniform2f(glGetUniformLocation(progBg, "uViewport"), v.w.toFloat(), v.h.toFloat())
-        glUniform1i(glGetUniformLocation(progBg, "uMode"), mode)
-        glUniform1f(glGetUniformLocation(progBg, "uPx"), v.density)
-        glUniformMatrix3fv(glGetUniformLocation(progBg, "uRot"), 1, false, v.rot, 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uSea0"), 1, rgba(th.sea0), 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uSea1"), 1, rgba(th.sea1), 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uGlow"), 1, rgba(th.glow), 0)
-        glUniform3fv(glGetUniformLocation(progBg, "uRim"), 1, rgba(th.rim), 0)
-        glUniform1f(glGetUniformLocation(progBg, "uShade"), th.shade)
+        glUniform1f(loc(progBg, "uR"), v.r)
+        glUniform2f(loc(progBg, "uCenter"), v.cx, v.cy)
+        glUniform2f(loc(progBg, "uViewport"), v.w.toFloat(), v.h.toFloat())
+        glUniform1i(loc(progBg, "uMode"), mode)
+        glUniform1f(loc(progBg, "uPx"), v.density)
+        glUniformMatrix3fv(loc(progBg, "uRot"), 1, false, v.rot, 0)
+        glUniform3fv(loc(progBg, "uSea0"), 1, rgba(th.sea0), 0)
+        glUniform3fv(loc(progBg, "uSea1"), 1, rgba(th.sea1), 0)
+        glUniform3fv(loc(progBg, "uGlow"), 1, rgba(th.glow), 0)
+        glUniform3fv(loc(progBg, "uRim"), 1, rgba(th.rim), 0)
+        glUniform1f(loc(progBg, "uShade"), th.shade)
         glActiveTexture(GL_TEXTURE2); glBindTexture(GL_TEXTURE_2D, texPhoto)
-        glUniform1i(glGetUniformLocation(progBg, "uPhoto"), 2)
-        glUniform1i(glGetUniformLocation(progBg, "uHasPhoto"), if (texPhoto != 0) 1 else 0)
-        glUniform1f(glGetUniformLocation(progBg, "uTexels"), photoTexels)
+        glUniform1i(loc(progBg, "uPhoto"), 2)
+        glUniform1i(loc(progBg, "uHasPhoto"), if (texPhoto != 0) 1 else 0)
+        glUniform1f(loc(progBg, "uTexels"), photoTexels)
         val d = detailAt
         glActiveTexture(GL_TEXTURE3); glBindTexture(GL_TEXTURE_2D, texDetail)
-        glUniform1i(glGetUniformLocation(progBg, "uDetail"), 3)
-        glUniform1i(glGetUniformLocation(progBg, "uHasDetail"), if (d != null && texDetail != 0 && detail.visible) 1 else 0)
-        if (d != null) glUniform4f(glGetUniformLocation(progBg, "uWin"), d.u, d.v, d.du, d.dv)
-        glUniform1f(glGetUniformLocation(progBg, "uDetTexels"), detailTexels)
+        glUniform1i(loc(progBg, "uDetail"), 3)
+        glUniform1i(loc(progBg, "uHasDetail"), if (d != null && texDetail != 0 && detail.visible) 1 else 0)
+        if (d != null) glUniform4f(loc(progBg, "uWin"), d.u, d.v, d.du, d.dv)
+        glUniform1f(loc(progBg, "uDetTexels"), detailTexels)
         glBindVertexArray(vaoQuad)
         glDrawArrays(GL_TRIANGLE_STRIP, 0, 4)
     }
@@ -605,11 +816,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         glTexParameteri(GL_TEXTURE_2D, GL_TEXTURE_WRAP_T, GL_CLAMP_TO_EDGE)
         return a[0]
     }
-    private fun uploadTex(tex: Int, rgba: ByteArray) {
+    private fun uploadTex(tex: Int, rgba: ByteArray, width: Int = rgba.size / 4) {
         glBindTexture(GL_TEXTURE_2D, tex)
         glPixelStorei(GL_UNPACK_ALIGNMENT, 1)
         val b = ByteBuffer.allocateDirect(rgba.size).order(ByteOrder.nativeOrder()); b.put(rgba); b.position(0)
-        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, rgba.size / 4, 1, 0, GL_RGBA, GL_UNSIGNED_BYTE, b)
+        glTexImage2D(GL_TEXTURE_2D, 0, GL_RGBA8, width, rgba.size / 4 / width, 0, GL_RGBA, GL_UNSIGNED_BYTE, b)
     }
     private fun program(vs: String, fs: String): Int {
         fun shader(type: Int, src: String): Int {
@@ -627,6 +838,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     companion object {
+        // stencil bits: 1 = land, NEW = covered by the new format
+        private const val NEW = 0x80
+        private const val SIDE_BYTES = Lines2.SIDE * 2
+        /** com o globo menor que isto (raio em pixels), os pontos de longe bastam: o erro fica em meio pixel */
+        private const val FAR_R = 1000f
+        private val NO_COLOR = FloatArray(4)
+
         /** Encodes an integer code into 3 bytes of an RGBA texel. */
         fun putCode(a: ByteArray, p: Int, code: Int) {
             a[p * 4] = (code and 0xFF).toByte(); a[p * 4 + 1] = ((code shr 8) and 0xFF).toByte()
@@ -719,6 +937,61 @@ precision mediump float;
 in float vZ; in vec4 vColor; out vec4 o;
 uniform float uAlpha;
 void main() { if (vZ < 0.0) discard; o = vec4(vColor.rgb, uAlpha); }"""
+
+        // Formato novo: cada vértice sabe a peça dele, e a cor dela vem de uma textura com 1024 peças por linha.
+        private const val LONLAT = """
+vec3 onSphere(vec2 ll) {   // lon/lat in 1/100 degree
+    vec2 a = radians(ll * 0.01);
+    return uRot * vec3(cos(a.y) * sin(a.x), sin(a.y), cos(a.y) * cos(a.x));
+}
+"""
+        const val VS_FILL2 = "#version 300 es\n" + PROJ + LONLAT + """
+layout(location = 0) in vec2 aLL;
+layout(location = 1) in vec2 aPiece;   // low and high 16 bits
+uniform mediump sampler2D uFills;
+out float vZ; flat out vec4 vColor;
+void main() {
+    vec3 p = onSphere(aLL);
+    vZ = p.z;
+    int k = int(aPiece.x + 0.5) + int(aPiece.y + 0.5) * 65536;
+    vColor = texelFetch(uFills, ivec2(k % 1024, k / 1024), 0);
+    gl_Position = toClip(toScreen(p));
+}"""
+        const val FS_FILL2 = """#version 300 es
+precision mediump float;
+in float vZ; flat in vec4 vColor; out vec4 o;
+void main() { if (vZ < 0.0) discard; o = vColor; }"""
+        const val VS_LINE2 = "#version 300 es\n" + PROJ + LONLAT + """
+layout(location = 0) in vec4 aEnds;   // lon, lat of A and of B
+layout(location = 1) in vec4 aInfo;   // distance along the line at A and at B (1/100 degree), kind (0 firm, 1 dashed)
+layout(location = 2) in float aEnd;
+layout(location = 3) in float aSide;
+uniform vec2 uWidths; uniform highp float uDash;
+out float vZ; out float vT;
+void main() {
+    bool dashed = aInfo.z > 0.5;
+    float w = dashed ? uWidths.y : uWidths.x;
+    vec3 A = onSphere(aEnds.xy); vec3 B = onSphere(aEnds.zw);
+    vZ = min(A.z, B.z); vT = -1.0;
+    if (vZ < 0.0) { gl_Position = vec4(3.0, 3.0, 0.0, 1.0); return; }
+    vec2 sa = toScreen(A); vec2 sb = toScreen(B);
+    vec2 d = sb - sa; float len = length(d);
+    vec2 dir = len > 0.0001 ? d / len : vec2(1.0, 0.0);
+    vec2 n = vec2(-dir.y, dir.x);
+    vec2 p = mix(sa, sb, aEnd) + n * aSide * w * 0.5 + dir * (aEnd * 2.0 - 1.0) * w * 0.5;
+    if (dashed) {   // the dashes run on across short segments
+        float k = uR * radians(0.01);
+        vT = mod(aInfo.x * k, uDash * 2.0) + aEnd * (aInfo.y - aInfo.x) * k;
+    }
+    gl_Position = toClip(p);
+}"""
+        const val FS_LINE2 = """#version 300 es
+precision mediump float;
+uniform vec4 uColor; uniform highp float uDash; in float vZ; in highp float vT; out vec4 o;
+void main() {
+    if (vZ < 0.0 || (vT >= 0.0 && mod(vT, uDash * 2.0) > uDash)) discard;
+    o = uColor;
+}"""
         val HI_RGB = floatArrayOf(0x5F / 255f, 0xA8 / 255f, 0xA0 / 255f)  // same as HI in AppModel: territory in the chosen filter
 
         const val VS_DOT = "#version 300 es\n" + PROJ + """

@@ -817,7 +817,7 @@ export const EVENTS = {
     { y: 1811, y1: 1819, r: { "Kingdom of Haiti": "Reino do Haiti (Henrique I)", "Haiti": "República do Haiti" }, f: { "Kingdom of Haiti": "blank" }, o: { "Kingdom of Haiti": null } }, // reino proclamado em 28/mar/1811, no norte
     { y: 1816, y1: 1818, m: ["Vice-Reino de Nova Granada (Espanha)", "x:es", ["Colombia", "Panama", "Ecuador"]], o: { "Colombia": "Espanha" } }, // Bogotá retomada em 6/mai/1816
     { y: 1819, y1: 1820, m: ["Real Audiência de Quito e Panamá (Espanha)", "x:es", ["Ecuador", "Panama"]], o: { "Ecuador": "Espanha" } },
-    { y: 1819, y1: 1820, r: { "Colombia": "República da Colômbia (Nova Granada)" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }, // Boyacá, 7/ago/1819; Congresso de Angostura
+    { y: 1819, y1: 1820, r: { "Colombia": "Grã-Colômbia" }, f: { "Colombia": "blank" }, o: { "Colombia": null } }, // Boyacá, 7/ago/1819; Congresso de Angostura
     { y: 1816, y1: 1820, r: { "Venezuela": "Venezuela (Guerra de Independência)" }, f: { "Venezuela": "blank" }, o: { "Venezuela": null } }, // Carabobo só em 24/jun/1821
     { y: -3100, y1: 1820, r: { "Peru": "Vice-Reino do Peru (Espanha)" }, f: { "Peru": "x:es" }, o: { "Peru": "Espanha" } }, // San Martín desembarca em set/1820
     { y: 1814, y1: 1816, r: { "Chile": "Capitania-Geral do Chile (Espanha)" }, f: { "Chile": "x:es" }, o: { "Chile": "Espanha" } }, // Reconquista 1814–1817; Chacabuco em 12/fev/1817
@@ -876,7 +876,7 @@ export const EVENTS = {
     { y: 1822, y1: 1829, m: ["Grã-Colômbia", "blank", ["Colombia", "Panama", "Venezuela", "Ecuador"]] }, // Quito e Guayaquil em 1822
     { y: 1821, y1: 1821, m: ["Grã-Colômbia", "blank", ["Colombia", "Panama", "Venezuela"]] }, // Panamá adere em 28/nov/1821
     { y: 1821, y1: 1821, r: { "Ecuador": "Real Audiência de Quito (Espanha)" }, f: { "Ecuador": "x:es" }, o: { "Ecuador": "Espanha" } }, // Pichincha em 24/mai/1822
-    { y: 1830, y1: 1830, r: { "Colombia": "Colômbia (Grã-Colômbia em dissolução)" }, f: { "Colombia": "blank" } }, // dissolução formal em 19/nov/1831
+    { y: 1830, y1: 1830, r: { "Colombia": "Grã-Colômbia (em dissolução)" }, f: { "Colombia": "blank" } }, // dissolução formal em 19/nov/1831
     { y: 1825, y1: 1827, r: { "Uruguay": "Banda Oriental (Guerra da Cisplatina)" }, f: { "Uruguay": "blank" }, o: { "Uruguay": null } }, // paz preliminar em 27/ago/1828
     { y: 1828, y1: 1829, r: { "Uruguay": "Estado Oriental do Uruguai" }, f: { "Uruguay": "blank" } }, // bandeira atual em 11/jul/1830
     { y: 1810, y1: 1819, m: ["Províncias Unidas do Rio da Prata", "blank", ["Argentina", "State of Buenos Aires"]] },
