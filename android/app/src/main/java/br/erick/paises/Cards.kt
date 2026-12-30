@@ -126,13 +126,17 @@ fun PlaceCard(model: AppModel) {
             IconAction("Fechar", { model.closeCard() }) { close(it) }
         }
         if (!more) {
-            val line = if (!lists) "Preparando os dados…" else facts.joinToString(" · ") { if (it.first == "Pertence a") "Pertence a ${it.second}" else it.second }
+            // the empire it is part of (or the whole one that is lit up) also shows in the small size
+            val part = if (lists) model.pickedGroup(year)?.let { "Conjunto inteiro: ${it.name}" }
+                ?: model.empireOf(pk.name, year)?.takeIf { !it.isMain(pk.name, year) }?.let { "Parte ${it.ofName}" } else null
+            val line = if (!lists) "Preparando os dados…" else (listOfNotNull(part) + facts.map { if (it.first == "Pertence a") "Pertence a ${it.second}" else it.second }).joinToString(" · ")
             if (line.isNotEmpty()) Text(line, color = TextC, fontSize = Type.label, maxLines = 2, overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.padding(top = Space.s, end = Space.s))
         } else {
             // another place starts at its top
             val scroll = remember(point) { ScrollState(0) }
             Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
+                if (lists) Empires(model, pk.name, year)
                 if (facts.isNotEmpty()) Facts(facts, pk.name)
                 if (pk.known) ClassChips(model, pk.name, owner, year)
                 if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
@@ -150,6 +154,31 @@ fun PlaceCard(model: AppModel) {
             if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
             else Reigns(model, list)
         }
+    }
+}
+
+/** "Parte do Sacro Império Romano" and the unions and leagues of the place: a tap lights up the whole of it on the map */
+@Composable
+private fun Empires(model: AppModel, name: String, year: Int) {
+    val whole = model.pickedGroup(year)
+    if (whole != null) {
+        val n = remember(whole, year) { model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.distinctBy { it.name }.size }
+        val what = if (n == 1) "1 território no mapa" else "$n territórios no mapa"
+        Text(if (name == whole.name) "Conjunto inteiro: $what" else "${whole.name}, conjunto inteiro: $what", color = TextC, fontSize = Type.label,
+            modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
+        return
+    }
+    val rows = remember(name, year) {
+        listOfNotNull(model.empireOf(name, year)?.let { it to if (it.isMain(name, year)) "Ver com todos os territórios" else "Parte ${it.ofName}" }) +
+            model.partlyIn(name, year).map { it to "Só uma parte é ${it.ofName}" } +
+            model.linksOf(name, year).map { it to "Grupo: ${it.name}" + if (it.hasPart(name, year)) " (só uma parte)" else "" }
+    }
+    for ((g, text) in rows) Row(
+        Modifier.fillMaxWidth().heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "mostrar tudo no mapa") { model.selectGroup(g) },
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(text, color = Gold, fontSize = Type.label, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(1f))
+        Ico(16.dp, Muted) { chevron(it, true) }
     }
 }
 

@@ -112,6 +112,7 @@ class LabelItem(
     val sub: String? = null,      // second line (History: who the place belongs to)
     val info: List<Pair<String, String>>? = null,   // History: rows shown when the label's arrow is opened
     val years: String? = null,    // History: the years the territory has this name ("1822–1889"), under the name
+    val span: Int = 0,            // History: −1 = only from afar (an empire as one territory), 1 = only from close by (a state inside it), 0 = always
 )
 
 /** A city of the History layer: shown from the year it was founded until [end] (destroyed or abandoned);
@@ -987,7 +988,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
         }
         if (mode == 2 && l.hasVoyage()) host.voyage?.let { drawVoyageLine(canvas, it) }
         val fw = 24 * d; val fh = 18 * d; val pad = 6 * d; val gap = 7 * d
+        val close = GlobeRenderer.closeness(R.toFloat(), d) >= 0.5f
         for (it in items) {
+            if (it.span != 0 && close != (it.span > 0)) continue
             cam.project(it.lon, it.lat, tmp)
             if (tmp[2] <= 0.02) continue
             // a territory whose point is off the screen gets no label (it was being pushed to the edges)

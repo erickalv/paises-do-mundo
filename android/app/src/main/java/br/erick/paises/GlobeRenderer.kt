@@ -39,6 +39,10 @@ class Style(
     val theme: Theme = THEMES[0],         // colours of sea, borders and fills
     val year2: Int? = null,               // History year, for the shapes of the new map format (test)
     val fills2: Map<String, FloatArray> = emptyMap(), // colour (RGBA) of each entity of the new format; without one it is not filled
+    // the same three for the whole globe on the screen, where an empire is one territory: the group's colour and only its outer border
+    val farFills2: Map<String, FloatArray> = emptyMap(), // only the ones that change
+    val farSnapUnits: ByteArray? = null,
+    val farColorFills: List<Pair<Set<Int>, FloatArray>>? = null,
 )
 
 class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSurfaceView.Renderer {
@@ -69,7 +73,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private var vaoGrat = 0; private var gratCount = 0
     private var vaoDot = 0; private var dotCount = 0
     private var vaoQuad = 0
-    private var texPal = 0; private var texUnit = 0; private var texOwner = 0; private var texSnap = 0
+    private var texPal = 0; private var texUnit = 0; private var texOwner = 0; private var texSnap = 0; private var texSnapFar = 0
     // snap index -> (vao, segment count, buffer); only the last few maps stay on the GPU
     private val snapVaos = object : LinkedHashMap<Int, IntArray>(8, 0.75f, true) {
         override fun removeEldestEntry(e: MutableMap.MutableEntry<Int, IntArray>?): Boolean {
@@ -113,7 +117,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         buildGraticule()
         buildDots()
         buildQuad()
-        texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texFillPal = makeTex()
+        texPal = makeTex(); texUnit = makeTex(); texOwner = makeTex(); texSnap = makeTex(); texSnapFar = makeTex(); texFillPal = makeTex()
         texPhoto = 0; photoName = null; texDetail = 0; detailAt = null; detail.reset()
         outlineSrc = null; outlineVao = 0; outlineCount = 0
         // static owner mapping (today's borders)
@@ -175,6 +179,7 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
             uploadTex(texPal, st.palette)
             uploadTex(texUnit, st.units)
             st.snapUnits?.let { uploadTex(texSnap, it) }
+            st.farSnapUnits?.let { uploadTex(texSnapFar, it) }
             glBindBuffer(GL_ARRAY_BUFFER, dotColorBuf)
             glBufferSubData(GL_ARRAY_BUFFER, 0, st.dotColors.size * 4, floatBuf(st.dotColors))
             styleUploaded = st
@@ -202,17 +207,18 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         val map = st.year2?.let { y -> data.map2?.takeIf { m -> m.shapesAt(y).isNotEmpty() } }
         if (map == null && st.year2 != null) forget(side)   // ano sem formas novas: o que sobrou é de longe na régua
         val new = map?.let { mesh2(it, st.year2!!, side, v.r < FAR_R) }
-        if (map != null && new != null && hasStencil) fills2(v, st, map, new)
+        val near = closeness(v.r, v.density)
+        if (map != null && new != null && hasStencil) fills2(v, st, map, new, near)
         if (st.snap >= 0 && (st.colorFills.isNotEmpty() || st.pickUnits.isNotEmpty() || st.subUnits.isNotEmpty() || st.unknownUnits.isNotEmpty() || st.hiUnits.isNotEmpty() || st.loUnits.isNotEmpty())) {
             glStencilFunc(GL_EQUAL, 1, 0xFF); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP)
-            if (st.colorFills.isNotEmpty()) drawColorFills(v, st.snap, st.colorFills, th.fillAlpha)
+            if (st.colorFills.isNotEmpty()) drawColorFills(v, st.snap, st.farColorFills?.takeIf { near < 0.5f } ?: st.colorFills, th.fillAlpha)
             if (st.loUnits.isNotEmpty()) drawFill(v, st.snap, st.loUnits, rgba(th.lo))
             if (st.hiUnits.isNotEmpty()) drawFill(v, st.snap, st.hiUnits, HI_RGB)
             if (st.unknownUnits.isNotEmpty()) drawFill(v, st.snap, st.unknownUnits, rgba(th.dim))
             if (st.subUnits.isNotEmpty()) drawFill(v, st.snap, st.subUnits, rgba(th.sub))
             if (st.pickUnits.isNotEmpty()) drawFill(v, st.snap, st.pickUnits, rgba(th.pick))
         }
-        if (map != null && new != null && !hasStencil) fills2(v, st, map, new)
+        if (map != null && new != null && !hasStencil) fills2(v, st, map, new, near)
         if (new == null) glDisable(GL_STENCIL_TEST) else { glStencilFunc(GL_EQUAL, 0, NEW); glStencilOp(GL_KEEP, GL_KEEP, GL_KEEP) }
         // borders
         // zoomed out (whole globe) the borders are thinner and lighter, so small states don't turn into dark clutter
@@ -222,12 +228,19 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         if (st.faintToday) lines(v, vaoBorder, borderCount, texOwner, 0, floatArrayOf(bc[0], bc[1], bc[2], bc[3] * 0.3f), 0.5f * v.density)
         if (st.snap >= 0 && st.snapUnits != null) {
             val sv = snapLines(st.snap)
-            lines(v, sv[0], sv[1], texSnap, 0, bc, if (st.dashed) 0.8f * v.density else bw, if (st.dashed) 4f * v.density else 0f)
+            val w = if (st.dashed) 0.8f * v.density else bw
+            val dash = if (st.dashed) 4f * v.density else 0f
+            if (st.farSnapUnits == null) lines(v, sv[0], sv[1], texSnap, 0, bc, w, dash)
+            else {
+                // the borders inside an empire, thin and only from close by; then the ones around it
+                if (near > 0.02f) lines(v, sv[0], sv[1], texSnap, 0, floatArrayOf(bc[0], bc[1], bc[2], bc[3] * INNER_ALPHA * near), w * INNER_WIDTH, dash)
+                lines(v, sv[0], sv[1], texSnapFar, 0, bc, w, dash)
+            }
         } else {
             lines(v, vaoBorder, borderCount, texUnit, 0, bc, bw)
         }
         glDisable(GL_STENCIL_TEST)
-        if (map != null && new != null) lines2(v, map, new, bc, bw)
+        if (map != null && new != null) lines2(v, map, new, bc, bw, near)
         // strong outline of the tapped country (game)
         val ol = st.outline
         if (ol !== outlineSrc) {
@@ -421,12 +434,16 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     private fun colors2(m: Mesh2, st: Style, all: Int) {
         if (st === m.style) return
         val rows = (all + 1023) / 1024
-        if (m.colorData.size != 1024 * rows * 4) m.colorData = ByteArray(1024 * rows * 4)
+        // duas vezes as mesmas linhas: as cores de perto e, abaixo, as de longe
+        val half = 1024 * rows * 4
+        if (m.colorData.size != half * 2) m.colorData = ByteArray(half * 2)
         val px = m.colorData
-        val c = Array(m.data.shapes.size) { k -> val s = m.data.shapes[k]; st.fills2[s.key] ?: if (st.theme.photo != null) NO_COLOR else s.color }
+        fun of(m: Map<String, FloatArray>, s: Shape2) = s.part?.let { m[s.key + "#" + it] } ?: m[s.key]
+        val c = Array(m.data.shapes.size) { k -> val s = m.data.shapes[k]; of(st.fills2, s) ?: if (st.theme.photo != null) NO_COLOR else s.color }
+        val far = Array(c.size) { k -> of(st.farFills2, m.data.shapes[k]) ?: c[k] }
         for (j in m.data.pieces.indices) {
-            val f = c[m.data.owner[j]]; val o = m.data.pieces[j] * 4
-            for (i in 0 until 4) px[o + i] = (f[i] * 255f + 0.5f).toInt().toByte()
+            val f = c[m.data.owner[j]]; val g = far[m.data.owner[j]]; val o = m.data.pieces[j] * 4
+            for (i in 0 until 4) { px[o + i] = (f[i] * 255f + 0.5f).toInt().toByte(); px[half + o + i] = (g[i] * 255f + 0.5f).toInt().toByte() }
         }
         uploadTex(m.colors, px, 1024)
         m.style = st
@@ -467,13 +484,15 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     /** As formas do ano, por cima da terra e antes do mapa atual: pinta cada ponto com a mais alta e marca no estêncil onde há forma. */
-    private fun fills2(v: View3D, st: Style, map: Map2, m: Mesh2) {
+    private fun fills2(v: View3D, st: Style, map: Map2, m: Mesh2, near: Float) {
         glActiveTexture(GL_TEXTURE0)
         // o ano anterior, ainda na tela enquanto o novo é feito, fica com as cores dele
         if (m.key == map.stretch(st.year2!!) || m.style == null) colors2(m, st, map.shapes[0].pool.size)
         glUseProgram(progFill2); common(progFill2, v)
         glBindTexture(GL_TEXTURE_2D, m.colors)
         glUniform1i(loc(progFill2, "uFills"), 0)
+        glUniform1i(loc(progFill2, "uRows"), (map.shapes[0].pool.size + 1023) / 1024)
+        glUniform1f(loc(progFill2, "uNear"), near)
         glStencilMask(NEW); glStencilFunc(GL_NOTEQUAL, NEW, NEW); glStencilOp(GL_KEEP, GL_KEEP, GL_REPLACE)
         glBindVertexArray(m.fills.vao)
         eachRun(v, m.fills) { first, count -> glDrawElements(GL_TRIANGLES, count, GL_UNSIGNED_INT, first * 4) }
@@ -481,12 +500,13 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
     }
 
     /** as fronteiras do ano, por cima de tudo */
-    private fun lines2(v: View3D, map: Map2, m: Mesh2, border: FloatArray, width: Float) {
+    private fun lines2(v: View3D, map: Map2, m: Mesh2, border: FloatArray, width: Float, near: Float) {
         val t = linesOf(map, m, v.r < FAR_R)
         glUseProgram(progLine2); common(progLine2, v)
         glUniform4fv(loc(progLine2, "uColor"), 1, border, 0)
         glUniform2f(loc(progLine2, "uWidths"), maxOf(1f, width), maxOf(1f, width * 1.3f))
         glUniform1f(loc(progLine2, "uDash"), 4f * v.density)
+        glUniform2f(loc(progLine2, "uInner"), INNER_ALPHA * near, INNER_WIDTH)
         glBindVertexArray(t.vao)
         glBindBuffer(GL_ARRAY_BUFFER, t.buf)
         eachRun(v, t) { first, count ->
@@ -842,6 +862,11 @@ class GlobeRenderer(private val ctx: Context, private val data: GeoData) : GLSur
         private const val NEW = 0x80
         private const val SIDE_BYTES = Lines2.SIDE * 2
         /** com o globo menor que isto (raio em pixels), os pontos de longe bastam: o erro fica em meio pixel */
+        /** as fronteiras de dentro de um império, contra as de fora: mais claras e mais finas */
+        private const val INNER_ALPHA = 0.6f
+        private const val INNER_WIDTH = 0.7f
+        /** 0 = de longe, cada império um território só; 1 = de perto, os Estados dele. [r]: raio do globo em pixels */
+        fun closeness(r: Float, density: Float): Float = ((r / density - 480f) / 340f).coerceIn(0f, 1f).let { it * it * (3 - 2 * it) }
         private const val FAR_R = 1000f
         private val NO_COLOR = FloatArray(4)
 
@@ -948,13 +973,13 @@ vec3 onSphere(vec2 ll) {   // lon/lat in 1/100 degree
         const val VS_FILL2 = "#version 300 es\n" + PROJ + LONLAT + """
 layout(location = 0) in vec2 aLL;
 layout(location = 1) in vec2 aPiece;   // low and high 16 bits
-uniform mediump sampler2D uFills;
+uniform mediump sampler2D uFills; uniform int uRows; uniform float uNear;
 out float vZ; flat out vec4 vColor;
 void main() {
     vec3 p = onSphere(aLL);
     vZ = p.z;
     int k = int(aPiece.x + 0.5) + int(aPiece.y + 0.5) * 65536;
-    vColor = texelFetch(uFills, ivec2(k % 1024, k / 1024), 0);
+    vColor = mix(texelFetch(uFills, ivec2(k % 1024, k / 1024 + uRows), 0), texelFetch(uFills, ivec2(k % 1024, k / 1024), 0), uNear);
     gl_Position = toClip(toScreen(p));
 }"""
         const val FS_FILL2 = """#version 300 es
@@ -963,17 +988,20 @@ in float vZ; flat in vec4 vColor; out vec4 o;
 void main() { if (vZ < 0.0) discard; o = vColor; }"""
         const val VS_LINE2 = "#version 300 es\n" + PROJ + LONLAT + """
 layout(location = 0) in vec4 aEnds;   // lon, lat of A and of B
-layout(location = 1) in vec4 aInfo;   // distance along the line at A and at B (1/100 degree), kind (0 firm, 1 dashed)
+layout(location = 1) in vec4 aInfo;   // distance along the line at A and at B (1/100 degree), kind (0 firm, 1 dashed), 1 = inside an empire
 layout(location = 2) in float aEnd;
 layout(location = 3) in float aSide;
-uniform vec2 uWidths; uniform highp float uDash;
-out float vZ; out float vT;
+uniform vec2 uWidths; uniform highp float uDash; uniform vec2 uInner;   // opacity and width of the borders inside an empire
+out float vZ; out float vT; flat out float vAlpha;
 void main() {
     bool dashed = aInfo.z > 0.5;
     float w = dashed ? uWidths.y : uWidths.x;
+    bool inner = aInfo.w > 0.5;
+    vAlpha = inner ? uInner.x : 1.0;
+    if (inner) w = max(1.0, w * uInner.y);
     vec3 A = onSphere(aEnds.xy); vec3 B = onSphere(aEnds.zw);
     vZ = min(A.z, B.z); vT = -1.0;
-    if (vZ < 0.0) { gl_Position = vec4(3.0, 3.0, 0.0, 1.0); return; }
+    if (vZ < 0.0 || vAlpha < 0.02) { gl_Position = vec4(3.0, 3.0, 0.0, 1.0); return; }
     vec2 sa = toScreen(A); vec2 sb = toScreen(B);
     vec2 d = sb - sa; float len = length(d);
     vec2 dir = len > 0.0001 ? d / len : vec2(1.0, 0.0);
@@ -987,10 +1015,10 @@ void main() {
 }"""
         const val FS_LINE2 = """#version 300 es
 precision mediump float;
-uniform vec4 uColor; uniform highp float uDash; in float vZ; in highp float vT; out vec4 o;
+uniform vec4 uColor; uniform highp float uDash; in float vZ; in highp float vT; flat in float vAlpha; out vec4 o;
 void main() {
     if (vZ < 0.0 || (vT >= 0.0 && mod(vT, uDash * 2.0) > uDash)) discard;
-    o = uColor;
+    o = vec4(uColor.rgb, uColor.a * vAlpha);
 }"""
         val HI_RGB = floatArrayOf(0x5F / 255f, 0xA8 / 255f, 0xA0 / 255f)  // same as HI in AppModel: territory in the chosen filter
 

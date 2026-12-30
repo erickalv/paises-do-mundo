@@ -95,6 +95,17 @@ private fun mongolOwner(name: String, year: Int): String? = if (year in 1260..12
 private fun rgba(c: Int) = floatArrayOf((c shr 16 and 0xFF) / 255f, (c shr 8 and 0xFF) / 255f, (c and 0xFF) / 255f, (c ushr 24) / 255f)
 private fun argb(f: FloatArray): Int = 0xFF shl 24 or ((f[0] * 255 + .5f).toInt() shl 16) or ((f[1] * 255 + .5f).toInt() shl 8) or (f[2] * 255 + .5f).toInt()
 private fun terrColor(key: String): Int = ui.land[Math.floorMod(key.hashCode(), ui.land.size)]
+/** one of five shades of [c], always the same for a name: the states inside an empire (tools/temas/confere_cores.py knows them) */
+private fun tone(c: Int, name: String): Int {
+    val k = (Math.floorMod(name.hashCode(), 5) - 2) * 0.09f
+    fun mix(shift: Int): Int { val v = c shr shift and 0xFF; return (if (k >= 0) v + (255 - v) * k else v * (1 + k)).toInt() shl shift }
+    return (c and (0xFF shl 24)) or mix(16) or mix(8) or mix(0)
+}
+/** codes of a whole empire, away from the ones of the units */
+private const val WHOLE_CODE = 2_000_000
+/** globe zoom from which the states of an empire have their own colours and names */
+private const val CLOSE_ZOOM = 5.0
+private fun groupColor(g: Group): Int = ui.land[Math.floorMod(g.color, ui.land.size)]
 private const val MISSED = 0xFFE58F7E.toInt()
 /** an event stays on the map for this many years (the year itself included) */
 const val EVENT_SPAN = 25
@@ -571,7 +582,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun cancelHistory() { historyPending = false }
     /** the place of the card: the last one tapped */
     fun cardPick(): Pair<DoubleArray, Picked>? = if (mode == Mode.HISTORY) { picksState; picked().lastOrNull() } else null
-    fun closeCard() { picks.clear(); picksVersion++; styleVersion++ }
+    fun closeCard() { clearPicks(); styleVersion++ }
     /** every category of the History filter, in groups; built once */
     val categories by lazy { categoryGroups(data) }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
@@ -606,7 +617,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private var picksVersion: Int
         get() = picksState
         set(v) { picksState = v }
-    fun clearPicks() { picks.clear(); picksVersion++ }
+    fun clearPicks() { picks.clear(); wholeGroup = null; picksVersion++ }
 
     /** Game: a country not found yet that the user tapped; its outline is drawn strong */
     var outlineId: String? = null
@@ -784,7 +795,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val key = y to picksVersion
         pickCache[key]?.let { return it }
         val out = ArrayList<Pair<DoubleArray, Picked>>()
-        for (p in picks) {
+        val g = pickedGroup(y)
+        if (g != null) picks.lastOrNull()?.let { p -> out += p to pickedWhole(g, y) }
+        else for (p in picks) {
             val pk = unitAt(p[0], p[1], p[2].toInt(), y) ?: continue
             if (out.none { it.second.code == pk.code && it.second.name == pk.name }) { pk.period = periodText(p, pk, y); out += p to pk }
         }
@@ -793,6 +806,46 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         return out
     }
 
+
+    // ---------- empires and their states ----------
+    /** the empire (or the union, the league) lit up as a whole, by the shortcut in the card or from the search */
+    private var wholeGroup by mutableStateOf<Group?>(null)
+
+    /** the empire of which the tapped territory is a part this year; null = none */
+    fun empireOf(name: String, y: Int = year): Group? = data.groups.of(name, y)?.takeIf { it in data.empiresOn(y) }
+    /** the empires that have only a part of the territory (the lands of the Habsburgs in the Holy Roman Empire; Burgundy was in two) */
+    fun partlyIn(name: String, y: Int = year): List<Group> = data.groups.partly(name, y).filter { it in data.empiresOn(y) }
+    /** unions, leagues and suzerains of the territory this year: they never were one state, so the map keeps them apart */
+    fun linksOf(name: String, y: Int = year): List<Group> = data.groups.links(name, y).filter { g -> data.unitsOn(y).count { g.has(it.name, y) } > 1 }
+
+    /** lights up every territory of [g] (with the lands that depend on them); the card becomes the one of the whole */
+    fun selectGroup(g: Group) { wholeGroup = g; picksVersion++; styleVersion++ }
+    /** the group that is lit up as a whole in year [y] */
+    fun pickedGroup(y: Int = year): Group? = wholeGroup?.takeIf { g -> picks.isNotEmpty() && data.unitsOn(y).any { g.has(it.name, y) } }
+
+    private fun pickedWhole(g: Group, y: Int): Picked {
+        // com ficha própria no mapa, vale ela (governo, líderes, período); sem ela, só o nome
+        val u = if (g.link) null else mainOf(g, y)
+        val pk = if (u != null) Picked(u.name, u.flag, u.owner, WHOLE_CODE + g.index, emptySet()) else Picked(g.name, "blank", null, WHOLE_CODE + g.index, emptySet())
+        if (u != null) doubleArrayOf(u.lon, u.lat, -1.0).let { at -> pk.period = periodText(at, pk, y) }
+        return pk
+    }
+    private fun mainOf(g: Group, y: Int): YearUnit? = data.unitsOn(y).filter { g.isMain(it.name, y) }.maxByOrNull { it.sr }
+
+    /** where the name of an empire goes: the middle of its states, or the largest one when the middle falls outside it; and its area */
+    private fun placeOf(g: Group, y: Int): DoubleArray {
+        val us = data.unitsOn(y).filter { g.has(it.name, y) }
+        val big = us.maxBy { it.sr }
+        var x = 0.0; var yy = 0.0; var z = 0.0
+        for (u in us) {
+            val a = Math.toRadians(u.lat); val b = Math.toRadians(u.lon)
+            x += u.sr * kotlin.math.cos(a) * kotlin.math.cos(b); yy += u.sr * kotlin.math.cos(a) * kotlin.math.sin(b); z += u.sr * kotlin.math.sin(a)
+        }
+        val lon = Math.toDegrees(kotlin.math.atan2(yy, x)); val lat = Math.toDegrees(kotlin.math.atan2(z, hypot(x, yy)))
+        val at = unitAt(lon, lat, -1, y)?.name
+        val inside = at != null && (g.has(at, y) || g.hasPart(at, y))
+        return if (inside) doubleArrayOf(lon, lat, us.sumOf { it.sr }) else doubleArrayOf(big.lon, big.lat, big.sr)
+    }
 
     // ---------- compare two years ----------
     /** the year frozen on the left of the curtain; the ruler moves the right side */
@@ -898,6 +951,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     /** first year that the ruler shows one by one (after the stops of 10 or 100 years) */
     val yearByYearFrom: Int get() = maxOf(data.yearlyFrom, (data.rulerSteps.maxOfOrNull { it[1] } ?: Int.MIN_VALUE) + 1)
     val rulerSize: Int get() = rulerItems.size
+    /** ruler item [years] away from the current year: there is no year 0, and a jump always leaves the current item */
+    fun rulerJump(years: Int): Int {
+        var y = year + years
+        if (skipsZero && (year < 0) != (y <= 0)) y += if (years > 0) 1 else -1
+        val from = rulerIndex(year)
+        val to = rulerIndex(y)
+        return (if (to == from) from + (if (years > 0) 1 else -1) else to).coerceIn(0, rulerItems.size - 1)
+    }
     fun rulerYear(i: Int): Int = rulerItems[i.coerceIn(0, rulerItems.size - 1)].first
     fun rulerIndex(y: Int): Int {
         val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
@@ -981,12 +1042,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
                 if (piece >= 0 || data.map2?.unitNear(ll[0], ll[1], year, reach) != null) at = doubleArrayOf(ll[0], ll[1])
             }
         }
+        val whole = pickedGroup()
+        wholeGroup = null
         if (at == null) { picks.clear() }   // tap on the sea: clear every selection
         else {
             val now = unitAt(at[0], at[1], piece)
             // tapping a selected unit again unselects it (every tap that falls on it); otherwise it replaces the selection
             val same = picks.filter { p -> unitAt(p[0], p[1], p[2].toInt(), year).let { it != null && now != null && it.code == now.code && it.name == now.name } }
-            if (same.isNotEmpty()) picks.removeAll(same.toSet())
+            if (same.isNotEmpty() && whole == null) picks.removeAll(same.toSet())
             else if (now != null) { picks.clear(); picks += doubleArrayOf(at[0], at[1], piece.toDouble()) }   // one at a time: the card and the highlight follow the last tap
         }
         picksVersion++
@@ -1013,19 +1076,41 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
             val piece = pieceOf(u, info, host)
             if (y != year) { year = y; jumpTo = y }
-            picks.clear(); picks += doubleArrayOf(u.lon, u.lat, piece.toDouble())
+            clearPicks(); picks += doubleArrayOf(u.lon, u.lat, piece.toDouble())
             picksVersion++; styleVersion++
-            host.flyTo(u.lon, u.lat, host.cam.zoom)
+            // o Estado de um império só tem cor e nome próprios de perto
+            val inside = data.empiresOn(y).keys.any { it.has(u.name, y) }
+            host.flyTo(u.lon, u.lat, if (inside) maxOf(host.cam.zoom, CLOSE_ZOOM) else host.cam.zoom)
             return
         }
+    }
+
+    /** Goes to a whole empire from the search: the nearest year in which the map has it, with all its states lit up. */
+    fun goToGroup(g: Group, host: GlobeHost) {
+        val y = g.years.map { year.coerceIn(it.first, it.last) }.filter { g in data.empiresOn(it) }.minByOrNull { kotlin.math.abs(it - year) }
+            ?: g.years.flatMap { it }.sortedBy { kotlin.math.abs(it - year) }.firstOrNull { g in data.empiresOn(it) }
+        // fora dos anos do grupo, o território de mesmo nome (Reino da França depois de 1531), se estiver mais perto do ano da régua
+        val alone = data.territories.firstOrNull { it.name == g.name }
+        if (y != null && alone != null && alone.years.minOf { kotlin.math.abs(year.coerceIn(it.first, it.last) - year) } < kotlin.math.abs(y - year)) { goToTerritory(alone, host); return }
+        // sem dois territórios dele num mesmo ano, vale o próprio território
+        if (y == null) { data.territories.firstOrNull { it.name in g.main || it.name in g.members }?.let { goToTerritory(it, host) }; return }
+        if (y != year) { year = y; jumpTo = y }
+        val at = placeOf(g, y)
+        clearPicks(); picks += doubleArrayOf(at[0], at[1], pieceUnder(at[0], at[1], host).toDouble())
+        selectGroup(g)
+        host.flyTo(at[0], at[1], host.cam.zoom)
+    }
+
+    private fun pieceUnder(lon: Double, lat: Double, host: GlobeHost): Int {
+        val l = Math.toRadians(lon); val p = Math.toRadians(lat)
+        return host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
     }
 
     /** the piece of today's map under the name of [u] (what a tap there would give), -1 when there is none */
     private fun pieceOf(u: YearUnit, info: YearInfo, host: GlobeHost): Int {
         if (info.snap < 0 && u.code < Card2.CODE) return info.unitOfPiece.indexOfFirst { it == u.code }
         // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
-        val l = Math.toRadians(u.lon); val p = Math.toRadians(u.lat)
-        return host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
+        return pieceUnder(u.lon, u.lat, host)
     }
 
     // ---------- one territory after another of a chosen category ----------
@@ -1048,9 +1133,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val u = list[(list.indexOfFirst { it.name == last } + 1) % list.size]
         visited = f.id to u.name
         playing = false
-        picks.clear(); picks += doubleArrayOf(u.lon, u.lat, pieceOf(u, data.yearInfo(year), host).toDouble())
+        clearPicks(); picks += doubleArrayOf(u.lon, u.lat, pieceOf(u, data.yearInfo(year), host).toDouble())
         picksVersion++; styleVersion++
-        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, 2.2))
+        // a state inside an empire only has its own colour and name from close by
+        val inside = data.empiresOn(year).keys.any { it.has(u.name, year) }
+        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, if (inside) CLOSE_ZOOM else 2.2))
     }
 
     /** Goes to a region from the search before it has its own name: the year and the globe turned to it, nothing selected. */
@@ -1058,7 +1145,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val yy = y.coerceIn(data.histFrom, data.histTo)
         if (yy != year) { year = yy; jumpTo = yy }
         eventCard = null
-        picks.clear(); picksVersion++; styleVersion++
+        clearPicks(); styleVersion++
         host.flyTo(lon, lat, maxOf(host.cam.zoom, 3.0))
     }
 
@@ -1081,10 +1168,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val us = info.units
         for ((i, u) in us.withIndex()) {
             if (u.name.isEmpty()) continue
-            out[i] = terrColor(mongolOwner(u.name, year) ?: u.name)
+            out[i] = nearColor(u.name, year)
         }
         return out
     }
+
+    /** a state of an empire: the colour of the empire, a little lighter or darker; the others: their own */
+    private fun nearColor(name: String, year: Int): Int = data.groups.of(name, year)?.let { if (it.isMain(name, year)) groupColor(it) else tone(groupColor(it), name) } ?: farColor(name, year)
+    private fun farColor(name: String, year: Int): Int = (data.groups.of(name, year) ?: data.groups.byName[name])?.let { groupColor(it) } ?: terrColor(name)
 
     // ---------- globe style ----------
     private fun colorOf(e: Entity): Int = when {
@@ -1112,13 +1203,15 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val pickPieces = HashSet<Int>().also { set -> pks.forEach { set.addAll(it.pieces) } }
         // o mesmo Estado pode estar uma parte no formato novo e outra no atual: as duas acendem juntas
         val new2 = if (info == null) emptyList() else data.map2?.units(year).orEmpty()
-        val pickNames = if (new2.isEmpty()) emptySet() else pks.filter { it.known }.map { it.name }.toSet()
+        val wholeNames = if (mode != Mode.HISTORY) emptySet() else pickedGroup(year)?.let { g -> data.unitsOn(year).filter { g.has(it.name, year) || g.link && g.hasPart(it.name, year) }.map { it.name }.toSet() }.orEmpty()   // numa liga não há limite traçado dentro do território: acende inteiro
+        val pickNames = wholeNames + if (new2.isEmpty()) emptySet() else pks.filter { it.known }.map { it.name }.toSet()
         val pickCodes0 = pks.map { it.code }.filter { it in 0 until Card2.CODE }.toSet() +
             if (pickNames.isEmpty()) emptySet<Int>() else info!!.units.indices.filter { info.units[it].name in pickNames }.toSet()
         // nos anos de hoje, a parte do mesmo Estado ainda desenhada pelo mapa atual acende pelas peças dela
         if (info != null && info.snap < 0 && pickNames.isNotEmpty()) info.unitOfPiece.indices.forEach { p ->
             if (info.units.getOrNull(info.unitOfPiece[p])?.name in pickNames) pickPieces.add(p)
         }
+        val whole = if (mode == Mode.HISTORY) pickedGroup(year) else null
         val rulers = if (info == null) emptyList() else pickCodes0.mapNotNull { info.units.getOrNull(it) } + new2.filter { it.name in pickNames }
         // colonies and occupied land of the selected countries get a softer yellow
         val subCodes = if (info == null || rulers.isEmpty()) emptySet() else {
@@ -1130,18 +1223,37 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val ucol = if (info != null && fcol == null && colorLand) unitColors(info, year) else null
         val fills2 = HashMap<String, FloatArray>()
         for (u in new2) {
-            val base = terrColor(mongolOwner(u.name, year) ?: u.name)
             fills2[u.key.removePrefix("n2:")] = when {
                 u.name in pickNames -> rgba(theme.pick)
                 rulers.any { r -> rules(r, u) } -> rgba(theme.sub)
                 filters.isNotEmpty() -> filters.firstOrNull { it.matches(data, u, year) }?.let { f -> rgba(colorOf(f)).also { it[3] = theme.fillAlpha } } ?: rgba(lo)
                 !colorLand -> continue
                 // território de dentro de um Estado maior: a cor dele, puxada um pouco para a própria
-                u.key.startsWith("n2:m:") && u.owner != null -> { val a = rgba(terrColor(u.owner)); val b = rgba(base); FloatArray(4) { a[it] * 0.72f + b[it] * 0.28f } }
-                else -> rgba(base)
+                u.key.startsWith("n2:m:") && u.owner != null && data.groups.of(u.name, year) == null -> { val a = rgba(terrColor(u.owner)); val b = rgba(terrColor(u.name)); FloatArray(4) { a[it] * 0.72f + b[it] * 0.28f } }
+                else -> rgba(nearColor(u.name, year))
             }
         }
         val snapUnits = info?.snapMap?.let { m -> ByteArray(m.size * 4).also { b -> for (i in m.indices) GlobeRenderer.putCode(b, i, m[i]) } }
+        // de longe: a cor do império, e só a fronteira de fora dele
+        val farFills2 = HashMap<String, FloatArray>()
+        for (u in new2) {
+            val key = u.key.removePrefix("n2:")
+            val mine = fills2[key]
+            // tocado, dependente, numa categoria ou sem cores por território: igual de perto e de longe
+            val plain = colorLand && filters.isEmpty() && u.name !in pickNames && rulers.none { r -> rules(r, u) }
+            data.groups.of(u.name, year)?.let { if (plain) farFills2[key] = rgba(groupColor(it)) }
+            for (g in data.groups.partly(u.name, year)) {
+                val part = "$key#${g.id}"
+                if (g == whole) fills2[part] = rgba(theme.pick)
+                else if (plain) fills2[part] = rgba(groupColor(g)).also { farFills2[part] = it }
+                else if (mine != null) fills2[part] = mine
+            }
+        }
+        val sectors = if (info?.snapMap == null) emptyMap() else info.units.indices.filter { info.units[it].name.isNotEmpty() }
+            .mapNotNull { i -> data.groups.of(info.units[i].name, year)?.let { i to it } }.toMap()
+        val farSnapUnits = if (sectors.isEmpty()) null else info!!.snapMap!!.let { m ->
+            ByteArray(m.size * 4).also { b -> for (i in m.indices) GlobeRenderer.putCode(b, i, sectors[m[i]]?.let { WHOLE_CODE + it.index } ?: m[i]) }
+        }
         for (p in 0 until n) {
             val o = data.pieceOwner[p]
             val unknown = info != null && info.snap < 0 && info.units.getOrNull(info.unitOfPiece.getOrElse(p) { -1 })?.name.isNullOrEmpty()
@@ -1196,9 +1308,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             .groupBy { cmap.getValue(sm[it]) }
             .map { (c, l) -> l.toSet() to floatArrayOf(((c shr 16) and 0xFF) / 255f, ((c shr 8) and 0xFF) / 255f, (c and 0xFF) / 255f) }
             else emptyList()
+        val farColorFills = if (sm == null || ucol == null || sectors.isEmpty()) null else sm.indices.filter { it !in unknownUnits && ucol[sm[it]] != null }
+            .groupBy { farColor(info!!.units[sm[it]].name, year) }
+            .map { (c, l) -> l.toSet() to rgba(c or (0xFF shl 24)).copyOf(3) }
         return Style(pal, units, mode == Mode.HISTORY, dots, info?.snap ?: -1, snapUnits, pickUnits, subUnits, unknownUnits,
             if (mode == Mode.GAME) outline else null, emptySet(), loUnits, mode == Mode.HISTORY && approxYear(year), colorFills, theme,
-            if (mode == Mode.HISTORY) year else null, fills2)
+            if (mode == Mode.HISTORY) year else null, fills2, farFills2, farSnapUnits, farColorFills)
     }
 
     // ---------- labels ----------
@@ -1267,11 +1382,21 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         val pickedCodes = pks.map { it.second.code }.toSet()
         val pickedNames = if (data.map2 == null) emptySet() else pks.map { it.second.name }.toSet()   // a parte do mesmo Estado no outro formato
+        // um império é um nome só de longe; de perto, os nomes dos Estados dele
+        val empires = data.empiresOn(y)
+        val whole = pickedGroup(y)
+        if (histLabels) for (g in empires.keys) if (g != whole) {
+            val u = mainOf(g, y)
+            if (pks.any { it.second.name == g.name || it.second.name == u?.name }) continue   // o nome já está onde foi tocado
+            val at = placeOf(g, y)
+            out += LabelItem("g:${g.id}", g.name, u?.flag ?: "blank", at[0], at[1], at[2], false, top = false, missed = true, years = if (u?.name == g.name) yearsOf(u, y) else null, span = -1)
+        }
+        fun span(u: YearUnit) = if (data.groups.of(u.name, y)?.let { it in empires } == true) 1 else 0
         if (histLabels) data.unitsOn(y).filter { it.code !in pickedCodes && it.name !in pickedNames }
             // "Povos indígenas" cede o lugar a um Estado vizinho quando os dois nomes não cabem (Brasil em 1836)
             .sortedWith(compareByDescending<YearUnit> { it.historical && (it.code < Card2.CODE || y < data.modernFrom) }
                 .thenBy { it.name.startsWith("Povos ") }.thenByDescending { it.sr })
-            .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it, y)) }
+            .forEach { val (base, note) = splitName(it.name); out += LabelItem(it.key, base, it.flag, it.lon, it.lat, it.sr, it.dot, top = false, missed = it.historical, sub = note, years = yearsOf(it, y), span = span(it)) }
         if (labelCache.size >= 4) labelCache.clear()
         labelCache[key] = out
         return out
