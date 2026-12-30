@@ -5,6 +5,12 @@ package br.erick.paises
  */
 
 import androidx.compose.foundation.Image
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.draggable
+import androidx.compose.foundation.gestures.rememberDraggableState
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -58,17 +64,21 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
 // ---------------------------------------------------------------- card of the tapped place
-/** Header (flag, name, since when), the facts in a box, and on "Ver mais" who is in power and who ruled here before. */
+/** Two sizes: a small summary (flag, name, one line), so the map stays in sight, and the whole card (facts, classes,
+ *  who is in power and who ruled here before), pulled up or opened with the handle. Pulled down, it is small again. */
 @Composable
 fun PlaceCard(model: AppModel) {
     val (point, pk) = model.cardPick() ?: return
     val year = model.year
     val data = model.data
-    var more by remember { mutableStateOf(false) }
+    // another place starts small
+    var more by remember(point) { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-    // closed it takes about a third of the screen, so the globe stays in sight; open, a little over half
-    val maxH = (LocalConfiguration.current.screenHeightDp * if (more) 0.52f else 0.34f).dp
+    // open, a little over half of the screen at most; the small size is as tall as its three lines
+    val maxH = (LocalConfiguration.current.screenHeightDp * 0.55f).dp
+    val pull = with(LocalDensity.current) { 24.dp.toPx() }
+    var dragged by remember { mutableFloatStateOf(0f) }
 
     val owner = pk.owner
     // tapped in the first moments: what is still being read shows up when it arrives
@@ -81,7 +91,22 @@ fun PlaceCard(model: AppModel) {
     )
     val people = remember(pk.name, year, lists, more) { if (lists && more) model.rulers(pk.name) else emptyList() }
 
-    Column(Modifier.sheet().heightIn(max = maxH).padding(start = Space.l, end = Space.s, top = Space.s, bottom = Space.xs)) {
+    Column(
+        // the lists inside scroll first; a drag on anything else moves between the two sizes
+        Modifier.sheet().draggable(rememberDraggableState { dragged += it }, Orientation.Vertical,
+            onDragStarted = { dragged = 0f }, onDragStopped = { if (dragged < -pull) more = true else if (dragged > pull) more = false })
+            .animateContentSize().heightIn(max = maxH).padding(start = Space.l, end = Space.s, bottom = Space.s),
+    ) {
+        // the handle: a tap does the same as pulling
+        Column(
+            Modifier.fillMaxWidth().heightIn(min = Sizes.touch).clip(ButtonShape)
+                .clickable(role = Role.Button, onClickLabel = if (more) "diminuir a ficha" else "abrir a ficha inteira") { more = !more }
+                .semantics(mergeDescendants = true) { stateDescription = if (more) "aberta" else "resumo" },
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+        ) {
+            Box(Modifier.size(width = 36.dp, height = 4.dp).clip(CircleShape).background(Line2))
+            Text(if (more) "Puxe para baixo para diminuir" else "Puxe para cima para ver tudo", color = Muted, fontSize = Type.micro, modifier = Modifier.padding(top = Space.xs))
+        }
         Row(verticalAlignment = Alignment.CenterVertically) {
             val img = flagImage(pk.flag)
             if (img != null) {
@@ -100,13 +125,17 @@ fun PlaceCard(model: AppModel) {
             Spacer(Modifier.width(Space.xs))
             IconAction("Fechar", { model.closeCard() }) { close(it) }
         }
-        // another place starts at its top
-        val scroll = remember(point) { ScrollState(0) }
-        Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
-            if (facts.isNotEmpty()) Facts(facts, pk.name)
-            if (pk.known) ClassChips(model, pk.name, owner, year)
-            if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
-            if (more) {
+        if (!more) {
+            val line = if (!lists) "Preparando os dados…" else facts.joinToString(" · ") { if (it.first == "Pertence a") "Pertence a ${it.second}" else it.second }
+            if (line.isNotEmpty()) Text(line, color = TextC, fontSize = Type.label, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(top = Space.s, end = Space.s))
+        } else {
+            // another place starts at its top
+            val scroll = remember(point) { ScrollState(0) }
+            Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
+                if (facts.isNotEmpty()) Facts(facts, pk.name)
+                if (pk.known) ClassChips(model, pk.name, owner, year)
+                if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
                 if (people.isNotEmpty()) {
                     Section("No poder em ${yearLabel(year)}")
                     Column(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface)) {
@@ -115,21 +144,11 @@ fun PlaceCard(model: AppModel) {
                     }
                 }
             }
-        }
-        // who ruled here stays in sight; what is above it scrolls
-        if (more) {
+            // who ruled here stays in sight; what is above it scrolls
             Section("Quem governou aqui")
             val list = reigns
             if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
             else Reigns(model, list)
-        }
-        // stays in sight under what scrolls
-        Row(
-            Modifier.fillMaxWidth().heightIn(min = Sizes.button).clip(ButtonShape).clickable(role = Role.Button) { more = !more }
-                .semantics { stateDescription = if (more) "aberta" else "fechada" },
-            horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(if (more) "Ver menos" else "Ver líderes e história", color = Gold, fontSize = Type.label, fontWeight = FontWeight.Bold)
         }
     }
 }
