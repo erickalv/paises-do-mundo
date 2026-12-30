@@ -10,7 +10,7 @@ Rennes -1.68 48.11|1039 Ducado da Bretanha (Ala;1040 Ducado da Bretanha (Con
 Toulouse 1.44 43.6|1036 Condado de Toulouse (Gui;1037 Condado de Toulouse (Pons
 Dijon 5.04 47.32|1031 Ducado da Borgonha (Hen;1032 Ducado da Borgonha (Rob
 Besançon 6.02 47.24|1025 Franco-Condado (Otã;1026 Franco-Condado (Rei
-Lausanne 6.63 46.52|1031 Reino da Borgonha (Rod;1032 Reino da Borgonha (dis;1034 Sacro
+Lausanne 6.63 46.52|1025 Principado-Bispado de Lau
 Londres -.12 51.5|1034 Reino da Inglaterra (Can;1035 Reino da Inglaterra (Haro;1040 Reino da Inglaterra (Hard;1042 Reino da Inglaterra (Edu
 Edimburgo -3.19 55.95|1025 Reino da Esc;1049 Reino da Esc
 Dublin -6.3 53.35|1025 Reino de Dub;1049 Reino de Dub

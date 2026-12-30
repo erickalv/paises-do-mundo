@@ -54,6 +54,7 @@ SNG=um('Dinastia Song'); XIA=um('Xia Ocidental'); ch=lambda *n: adm('CHN',*n)
 XIA=um('Xia Ocidental'); TSK=um('Tsongkha'); MS_='Império Seljúcida (Tughril Beg)'; LIA=um('Dinastia Liao')
 # --- China: os tangutes de Dingnan só tomam Ganzhou em 1028, Liangzhou em 1032 e Guazhou e Shazhou em 1036, e só se dizem império em 1038; Lanzhou tibetana até 1036; a revolta de Da Yanlin em Liaoyang, de agosto de 1029 a agosto de 1030
 GU=box(92,38.5,97.3,42.8).intersection(ch('Gansu')); GZ=box(97.3,37.8,101.6,43).intersection(ch('Gansu','Inner Mongol')); LZ=unary_union([bola(102.64,37.93,.95),bola(103.2,37.2,.6)]).intersection(ch('Gansu'))
+corta(T,'CHN',GU.union(LZ),XIA,[IMG,'Kokonor (mongóis)','Kokonor (tibetanos e mongóis locais)'])   # sobra do mapa mais novo: Dunhuang e Liangzhou são do Xia
 corta('1025-1035','CHN',GU,'Circuito de Guiyi (Dunhuang)',[XIA]); corta('1025-1027','CHN',GZ,'Reino Uigur de Ganzhou',[XIA]); corta('1025-1031','CHN',LZ,'Liangzhou (tibetanos)',[XIA]); corta('1025-1035','CHN',bola(103.83,36.06,.5).intersection(ch('Gansu')),TSK,[XIA,SNG])
 corta('1025-1037',quem(XIA),None,'Tangutes de Dingnan (Li Deming e Li Yuanhao)',[XIA]); corta('1029','CHN',unary_union([bola(123.2,41.3,1.0),bola(122.6,40.6,.6)]).intersection(ch('Liaoning')),'Xingliao (revolta de Da Yanlin)',[LIA])
 # --- França e o reino da Borgonha: Rodolfo III até setembro de 1032; a herança disputada por Conrado II e Odo II de Blois até 1034

@@ -21,3 +21,9 @@ if not any('anacro.py' in l for l in L):
     i=next(k for k,l in enumerate(L) if l.startswith('`antes.py NN ANO`'))
     L[i+1:i+1]=['','`anacro.py bNN ANO bMM ANO2` faz a mesma busca logo depois da emenda, com os nomes que o app mostraria, e lista o que entrou e o que saiu em relação ao bloco mais novo: leia inteiro antes de montar.','','`ducados.py` desenha a Alemanha por ducados até 1137 e tira de lá os condados ainda não fundados; é chamado por `remenda.py`. `lintadm.py arq.py…` confere os nomes de província antes da divisão.']
     open(p,'w').write('\n'.join(L))
+
+L=open(p).read().split('\n')
+if not any('soltos.py' in l for l in L):
+    i=next(k for k,l in enumerate(L) if l.startswith('`pedacos.py'))
+    L[i+1:i+1]=['','`soltos.py bNN ANO…` faz o mesmo para os pedaços menores que a grade de `pedacos.py`. Rode os dois em toda emenda, no primeiro ano do bloco e em anos já publicados. `norte.py` traz o traçado da Finlândia, da Lapônia, da Carélia e da Irlanda gaélica. `formas_json.py bNN lon lat ANO…` diz que formas cobrem um ponto na montagem pronta, com pouca memória. `semficha.py bNN bMM` aponta nome sem ficha antes da emenda, e `faixa_prim.sh BLOCO…` faz a divisão de vários blocos em fila.']
+    open(p,'w').write('\n'.join(L))

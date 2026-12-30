@@ -16,8 +16,10 @@ FRI='Frísia (comunidades livres)'
 OTO_={'Império Otomano (Süleyman Çelebi)','Império Otomano (Musa Çelebi)','Império Otomano (Mehmed Çelebi)','Império Otomano (İsa Çelebi)'}
 FRB={'Reino da França','França (Carlos VI, sob Henrique V)','França (Henrique VI da Inglaterra)','Estado Borgonhês (Filipe, o Ousado)','Estado Borgonhês (João sem Medo)','Estado Borgonhês (Filipe, o Bom)'}
 KOTOR=Polygon([(18.45,42.40),(18.62,42.455),(18.64,42.485),(18.69,42.50),(18.78,42.50),(18.81,42.42),(18.82,42.37),(18.75,42.33),(18.6,42.25),(18.45,42.3)])   # as Bocas de Cattaro sem Risan e Herceg Novi
+ESM='Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)'
 class Comeca(set):   # conjunto por prefixo: vale para todos os nomes que começam assim (um nome por governante)
     def __contains__(s,n): return n.startswith(tuple(s))
+ARAG=Comeca({'Aragão e Navarra','Reino de Aragão','Coroa de Aragão'}); SARD=Comeca({'República de Pisa','Sacro Império Romano','Sassari e senhorios'})
 FRC=Comeca(FRB|{'Condado de Flandres','Flandres (','Borgonha, Artois'})   # quem tomava o Cambrésis no mapa antigo
 FLB=Comeca({'Estado Borgonhês','Condado de Flandres','Ducado da Borgonha','Reino da França'})
 def provincias(*q):
@@ -218,6 +220,7 @@ def regras(NE):
     (box(11.6,44.75,12.6,45.2),{'Estados Papais'},[(840,1597,'@11.79,45.07')]),
     (box(26.5,57.3,28.2,59.3),SUE,[(840,1557,'@26.35,59.35')]),
     (box(31,-27.2,33,-25),{'Reino de Mutapa'},[(840,1700,'@32.6,-27.2')]),
+    (unary_union([box(-121,32.5,-118.2,34.3),box(-102.2,30.3,-100,31.8)]),{'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)','Colônias inglesas da América do Norte'},[(840,1700,'Povos indígenas')]),   # ilhas da Califórnia (chumash e tongvas) e oeste do Texas
     (box(-113,43.5,-110,46),{'Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros)','Colônias inglesas da América do Norte'},[(840,1700,'Shoshones')]),
     (box(7.3,50.5,8.1,51),{'Margraviato de Brandemburgo-Ansbach','Margraviato de Brandemburgo-Ansbach (com Kulmbach)'},[(1174,1740,'Condados de Sayn-Wittgenstein')]),
     (G.intersection(box(71,41.2,74,43)),{QUI},[(1685,1754,'@74.6,42.87')]),
@@ -413,11 +416,53 @@ def regras(NE):
     (Point(-5.17,36.74).buffer(.28),Comeca({'Taifa de Granada'}),[(1065,1090,'@-5.98,37.39')]),   # Ronda: de Sevilha desde 1065. Wikipedia: Taifa of Ronda
     (Point(.52,40.85).buffer(.42).intersection(provincias(('ESP','Tarragona'),('ESP','Castellón'),('ESP','Teruel'))),Comeca({'Taifa de Lérida (al-Muzaffar)'}),[(1060,1080,'@-0.88,41.65')]),   # Tortosa: de Saragoça de 1060 até a partilha de 1081. Wikipedia: Taifa of Tortosa
     (box(12.21,44.05,12.6,44.36),{'República de Veneza'},[(1441,1462,'@12.24,44.1')]),(box(12.1,44.05,12.21,44.36),{'República de Veneza'},[(1441,1462,'@12.04,44.22')]),   # Cervia: dos Malatesta de Cesena até Veneza a comprar em 1463; Forlì, dos Ordelaffi. Wikipedia: Cervia
+    # Abruzos: dos condes normandos e locais até Rogério II os tomar em 1140; antes de c. 1060, do ducado de Espoleto e do Império. Wikipedia: County of Loritello, Abruzzo
+    (provincias(('ITA',"L'Aquila"),('ITA','Teramo'),('ITA','Pescara'),('ITA','Chieti')),Comeca({'Condado da Sicília','Normandos na Sicília','Ducado da Apúlia','Condado da Apúlia'}),[(840,1060,'@13.57,42.85'),(1061,1139,'Abruzos (condes normandos e locais)')]),
+    # corredor de Gansu: Dunhuang do circuito de Guiyi (851-1036) e Liangzhou dos tibetanos (até 1032), depois do Xia até os mongóis (1226 e 1227). Wikipedia: Guiyi Circuit, Wuwei, Western Xia
+    (box(92,38.5,97.3,42.8).intersection(provincias(('CHN','Gansu'))),{'Império Mongol','Kokonor (mongóis)','Kokonor (tibetanos e mongóis locais)'},[(851,1035,'Circuito de Guiyi (Dunhuang)'),(1036,1226,'@100.45,38.93')]),
+    (unary_union([Point(102.64,37.93).buffer(.95),Point(103.2,37.2).buffer(.6)]).intersection(provincias(('CHN','Gansu'))),{'Império Mongol','Kokonor (mongóis)','Kokonor (tibetanos e mongóis locais)'},[(861,905,'Circuito de Guiyi (Dunhuang)'),(906,1031,'Liangzhou (tibetanos)'),(1032,1225,'@100.45,38.93')]),
+    (box(-5.45,35.8,-5.2,35.95),Comeca({'Ceuta e Tânger'}),[(931,1012,'Califado de Córdoba'),(1013,1060,'Ceuta e Tânger (hamúdidas)')]),   # a cidade de Ceuta: do califado de 931 aos hamúdidas. Wikipedia: Ceuta, Taifa of Ceuta
+    (Point(75.99,39.47).buffer(.9),{'Reino de Khotan'},[(840,1005,'@71.37,42.9')]),   # Kashgar: dos caracânidas. Wikipedia: Kashgar, Kara-Khanid Khanate
+    (box(12.4,42.45,13.3,43.05),{'Comuna de Perugia'},[(840,1197,'Sacro Império Romano')]),   # Espoleto: ducado do Império até 1198. Wikipedia: Duchy of Spoleto
+    (box(24.8,56.2,26.6,57),{'Principado de Koknese'},[(840,1179,'@25.27,57.31')]),(box(25.1,56.4,26,56.85),Comeca({'Lituânia (duques','Lituanos'}),[(840,1179,'@25.27,57.31')]),   # Koknese só é principado no fim do século XII: terra latgália. Wikipedia: Principality of Koknese
+    (box(104.5,35.3,108.6,38.6),Comeca({'Dinastia Liao','Dinastia Jin'}),[(840,1126,'@106.3,38.5')]),   # sul de Ningxia: do Xia. Wikipedia: Western Xia
+    (box(92.7,23.5,95,26),Comeca({'Reino das Ilhas','Reino de Man e'}),[(840,1124,'Reino de Manipur')]),
+    # pedaços soltos achados com pedacos.py (30/dez): terra que o mapa de baixo dava ao dono de séculos depois
+    (box(16.4,38.7,17.4,39.6),ARAG,[(840,1136,'@16.6,38.9')]),(box(13.4,41.3,14.1,41.9),ARAG,[(840,1136,'@14.21,41.11')]),(box(12.8,42.0,13.5,42.8),ARAG,[(840,1136,'@12.74,42.73')]),   # Crotone, vale do Liri e Rieti
+    (box(8.0,44.1,8.45,44.45),ARAG,[(840,1136,ESM)]),   # Finale: dos marqueses aleramicos
+    (box(3.6,43.4,4.1,43.85),ARAG,[(840,1203,'Reino da França')]),   # Montpellier: de Aragão só com o casamento de 1204. Wikipedia: Lordship of Montpellier
+    (NE['FRA'].intersection(Polygon([(2.62,42.95),(3.25,42.95),(3.25,42.42),(2.85,42.42),(2.62,42.55)])),ARAG,[(840,1171,'Condado do Rossilhão')]),   # Perpignan e Elne: conde próprio até o testamento de 1172. Wikipedia: County of Roussillon
+    (NE['FRA'].intersection(box(1.6,42.3,2.95,42.95)),ARAG,[(840,1136,'@2.82,41.98')]),   # Cerdanha, Conflent e Vallespir: dos condes de Barcelona, Cerdanha e Besalú
+    (box(.9,41.3,1.5,41.85),ARAG,[(840,1136,'@1.62,41.58')]),   # Segarra: catalã
+    (box(-1.5,39.8,.3,40.75),Comeca(ARAG|{'Império Almorávida (Yusuf'}),[(840,1168,'@-1.44,40.41')]),   # serras de Teruel: de Aragão desde 1169. Wikipedia: Teruel, Taifa of Albarracín
+    (box(2.6,41.9,3.4,42.55),Comeca({'Leão e Castela','Reino de Castela','Coroa de Castela'}),[(840,1249,'@2.82,41.98')]),   # Empúries e Roses: catalãs
+    # Sardenha: os quatro juizados. Wikipedia: Sardinian medieval kingdoms, Giudicato of Logudoro, Giudicato of Gallura, Giudicato of Cagliari
+    (box(9.0,40.2,9.95,41.4),SARD,[(840,1287,'Juizado de Gallura')]),(box(8.0,40.2,9.0,41.2),SARD,[(840,1258,'Juizado de Torres')]),(box(8.2,38.7,9.95,40.2),SARD,[(840,1257,'Juizado de Cagliari')]),
+    (box(8.0,38.7,9.95,41.4),{'Julgado de Arborea'},[(840,1420,'Juizado de Arborea')]),
+    # Cuneo e Mondovì: da marca de Turim até a morte de Adelaide (1091); depois dos Del Vasto e de Saluzzo; os Anjou da Provença só em 1259 e a Saboia só em 1382. Wikipedia: Cuneo, March of Turin, Marquisate of Saluzzo
+    (NE['ITA'].intersection(box(6.8,44.15,8.4,44.7)),Comeca({'Condado da Provença'}),[(840,1091,'@7.68,45.07'),(1092,1258,'@7.49,44.645')]),
+    (NE['ITA'].intersection(box(7.3,44.15,8.4,44.65)),Comeca({'Condado de Saboia'}),[(1092,1258,'@7.49,44.645'),(1259,1381,ESM)]),
+    (box(9.2,44.3,10.4,45.08),Comeca({'Comuna de Milão','Senhorio de Milão'}),[(840,1312,'@9.69,45.05')]),   # Bobbio e o sul do Pó: de Piacenza até os Visconti (1313). Wikipedia: Piacenza, Bobbio
+    (box(11.0,44.3,12.6,45.2),Comeca({'Marquesado de Ferrara','Estados Papais'}),[(840,1083,'@10.92,44.65'),(1101,1114,'@10.92,44.65')]),   # Ferrara: dos Canossa até a morte de Matilde, menos a revolta de 1084-1101. Wikipedia: Ferrara, Matilda of Tuscany
+    (box(12.2,44.05,12.6,44.36),{'República de Veneza'},[(840,1099,'@12.04,44.22')]),   # Cervia
+    (box(15.6,46.2,16.5,46.75),Comeca({'Condado de Cilli','Senhorio de Sanneck'}),[(840,1099,'@16.87,46.46')]),   # Medjimurje: da Hungria
+    (box(14.2,44.4,15.95,45.6),Comeca({'Reino da Hungria'}),[(840,1090,'@15.9,44.04')]),   # Lika: croata até a sucessão de 1091. Wikipedia: Kingdom of Croatia (925–1102)
+    (NE['DEU'].intersection(box(7.55,47.5,8.95,48.45)),Comeca({'Terras dos Habsburgo'}),[(840,1172,'@7.85,48.0')]),(NE['DEU'].intersection(box(7.55,47.8,8.95,48.45)),Comeca({'Terras dos Habsburgo'}),[(1173,1324,'@7.85,48.0')]),   # Brisgóvia e Floresta Negra: dos Zähringen e condes de Freiburg. Wikipedia: Further Austria, Triberg im Schwarzwald
+    (NE['CHE'].intersection(box(8.3,46.95,9.4,47.6)),Comeca({'Terras dos Habsburgo'}),[(919,1137,'Ducado da Suábia'),(1138,1172,ESM)]),   # Zurique, Zug e Toggenburg. Wikipedia: House of Habsburg, Duchy of Swabia
+    (box(23.6,54.0,24.1,54.4),Comeca({'Marca do Norte'}),[(840,1199,'@24.2,54.5')]),(box(15.9,53.3,16.7,53.9),Comeca({'Marca do Norte'}),[(840,1199,'@16.6,53.75')]),   # Serrey e Draheim: prussianas só séculos depois
+    (box(-5.45,55.4,-5.0,55.8),Comeca({'Reino da Escócia'}),[(840,1265,'@-6.2,55.8')]),   # Arran: do reino das ilhas até o tratado de Perth. Wikipedia: Isle of Arran
+    (box(-3.65,54.9,-3.02,55.4),Comeca({'Reino da Inglaterra','Império Plantageneta'}),[(840,1199,'@-3.6,55.4')]),   # Annandale: escocesa. Wikipedia: Annandale, Dumfries and Galloway
+    (NE['FIN'].intersection(box(21,61.4,24.2,62.95)),Comeca({'Reino da Suécia'}),[(840,1248,'@23.76,61.5')]),(box(28.3,60.0,30.4,60.72),Comeca({'Reino da Suécia'}),[(840,1292,norte.CAR)]),   # norte de Satakunta e o istmo da Carélia: antes das cruzadas suecas
+    (box(27.9,45.2,30.95,46.95),Comeca({'Peremyshl e Terebovl','Império Bizantino'}),[(840,1185,'@32.6,46.6')]),   # Budjak: estepe dos pechenegues e cumanos. Wikipedia: Budjak
+    (box(105,18,123,33),{'Império Mongol'},[(840,1126,'@113.3,23.1')]),(box(100.9,37.3,105,38.1),{'Império Mongol'},[(840,1225,'@100.45,38.93')]),(box(101.7,35.2,102.75,35.85),{'Império Mongol'},[(840,1073,'@101.78,36.62')]),   # sul da China, Gansu e Hezhou
+    (box(102.6,35.8,103.6,36.5),Comeca({'Dinastia Song (norte)'}),[(1036,1080,'@103.83,36.06')]),   # Lanzhou: do Xia de 1036 a 1081. Wikipedia: Lanzhou
+    (box(8.2,49.6,9.1,50.06),{'Turíngia (condes ludovíngios)'},[(840,1124,'@8.68,50.11')]),
+    (box(-10.8,51.2,-5.3,55.5),{'Senhorio da Irlanda (Inglaterra)'},[(840,1170,norte.IRG)]),   # os ingleses só mandam na ilha com Henrique II, em outubro de 1171
     (norte.KUU,Comeca({'Reino da Suécia'}),[(840,1322,norte.SAM)]),
     (box(28,68.5,31.5,70.2),{'Samis de Pasvik e Petchenga','Distrito comum russo-norueguês (Pasvik e Petchenga)'},[(840,1322,norte.SAM)]),
     (norte.GAL,Comeca({'Gwynedd','Principado de Gales'}),[(840,1283,'@-1.5,52.5')]),   # Wirral e Chester: inglesas. Wikipedia: Cheshire, Wirral Peninsula
     # Feldkirch e Bregenz: condes de Montfort até a compra de 1375. Wikipedia: Feldkirch, Vorarlberg; Counts of Montfort
-    (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
+    (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(840,1124,'@9.6,48.0'),(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (box(36,55.5,42.5,60),{'Principado de Rostov'},[(1157,1206,'@40.4,56.13')]),   # Rostov só tem príncipe próprio (Constantino) desde 1207. Wikipedia: Konstantin of Rostov, Vladimir-Suzdal
     (Point(40.45,56.42).buffer(.2),{'Grão-Principado de Moscou'},[(1255,1391,'@44.0,56.33')]),   # Suzdal: cidade dos príncipes de Suzdal e Nizhny Novgorod até 1392. Wikipedia: Andrey II of Vladimir, Principality of Nizhny Novgorod-Suzdal
     # achados com nomesdobro.py: um pedaço pequeno guardava o nome do governante de outro ano
@@ -495,6 +540,9 @@ UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e 
 FICHA.update({'Champa (ocupação khmer)':('Ocupação','norte de Champa, com Vijaya, sob Suryavarman II de Angkor','blank','Champa','Hinduísmo'),
 'Reino de Janggala':('Reino','a metade leste do reino de Airlangga, em volta do delta do Brantas; reunida a Kediri por volta de 1135','blank','Janggala','Hinduísmo'),
 'Hillah (Banu Mazyad)':('Emirado','árabe e xiita, de Sadaqa, no Eufrates; vassalo rebelde dos seljúcidas','blank','Banu Mazyad','Islã xiita')})
+FICHA.update({'Condado do Rossilhão':('Condado','de Perpignan e Elne; o último conde, Gerardo II, o deixou ao rei de Aragão em 1172','blank','County of Roussillon','Cristianismo católico'),
+    'Juizado de Gallura':('Juizado','reino do nordeste da Sardenha; dos Visconti de Pisa desde o século XIII, tomado por Pisa em 1288','blank','Giudicato of Gallura','Cristianismo católico'),
+    'Juizado de Torres':('Juizado','reino do noroeste da Sardenha, também chamado Logudoro; acabou com a morte da juíza Adelásia, em 1259','blank','Giudicato of Logudoro','Cristianismo católico')})
 FUNDO+=norte.FUNDO; FICHA.update(norte.FICHA)   # Finlândia, Lapônia, Carélia e Irlanda gaélica
 FICHA.update(ducados.FICHA)   # os ducados da Alemanha antes de os condados existirem
 def remenda(B,E,_p,cria,NE,a,b):

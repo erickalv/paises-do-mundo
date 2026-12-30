@@ -1,0 +1,804 @@
+Abadia Principesca de Kempten <- fora: 25 anos 1025-1049 max 1082
+Abadia Principesca de Stavelot-Malmedy <- fora: 25 anos 1025-1049 max 711
+Abadia de São Brás <- fora: 25 anos 1025-1049 max 417
+Abissínia <- fora: 25 anos 1025-1049 max 1107
+Acolhuacan (Texcoco) <- fora: 25 anos 1025-1049 max 4315
+Agrigento e Enna (Ibn al-Hawwas) <- fora: 6 anos 1044-1049 max 7279
+Ainus <- fora: 25 anos 1025-1049 max 4528
+Alepo (fatímidas) <- Império Bizantino: 4 anos 1038-1041 max 99
+Alepo (fatímidas) <- fora: 4 anos 1038-1041 max 32181
+Alepo (mirdássidas) <- Império Bizantino: 15 anos 1031-1049 max 99
+Alepo (mirdássidas) <- fora: 21 anos 1025-1049 max 32280
+Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 1025-1049 max 5497
+Altai (povos turcos e mongóis) <- fora: 11 anos 1025-1035 max 3296
+Andorra <- Condado de Barcelona: 25 anos 1025-1049 max 365
+Antiga Confederação Suíça <- fora: 25 anos 1025-1049 max 8541
+Aragão e Navarra (Pedro I) <- Condado de Barcelona: 25 anos 1025-1049 max 366
+Aragão e Navarra (Pedro I) <- Estados Papais: 25 anos 1025-1049 max 1932
+Aragão e Navarra (Pedro I) <- Reino da França: 25 anos 1025-1049 max 811
+Aragão e Navarra (Pedro I) <- fora: 25 anos 1025-1049 max 5811
+Arapaho <- Shoshones: 25 anos 1025-1049 max 551
+Arcebispado de Lyon <- fora: 7 anos 1025-1031 max 432
+Arcebispado de Magdeburgo <- fora: 25 anos 1025-1049 max 4942
+Arcebispado de Riga <- fora: 25 anos 1025-1049 max 19007
+Assentamento Oriental da Groenlândia (Noruega) <- fora: 25 anos 1025-1049 max 11244
+Atabegado de Samtskhe (Jaqeli) <- Reino da Geórgia: 25 anos 1025-1049 max 6676
+Atabegado de Samtskhe (Jaqeli) <- fora: 25 anos 1025-1049 max 5787
+Badajoz (Banu Wazir e outros) <- Califado de Córdoba: 6 anos 1025-1030 max 195
+Badajoz (Banu Wazir e outros) <- Taifa de Toledo: 18 anos 1025-1042 max 96
+Badajoz (Banu Wazir e outros) <- fora: 25 anos 1025-1049 max 22238
+Baixo Syr Darya (cazaques e caracalpaques) <- Canato Caracânida: 17 anos 1025-1041 max 90
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 25 anos 1025-1049 max 17152
+Baltistão (maqpons de Skardu) <- fora: 25 anos 1025-1049 max 49190
+Baronia de Vaud (Catarina de Saboia) <- fora: 25 anos 1025-1049 max 935
+Bashkíria (tribos bashkires) <- Bulgária do Volga: 25 anos 1025-1049 max 15439
+Bashkíria (tribos bashkires) <- fora: 25 anos 1025-1049 max 179030
+Beilhique de Túnis <- fora: 25 anos 1025-1049 max 157211
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 25 anos 1025-1049 max 525855
+Bispado de Belluno <- fora: 25 anos 1025-1049 max 3766
+Bispado de Dorpat <- fora: 25 anos 1025-1049 max 9560
+Bispado de Ösel-Wiek <- fora: 25 anos 1025-1049 max 5272
+Bispados de Metz, Toul e Verdun (Sacro Império) <- Ducado da Lorena: 25 anos 1025-1049 max 486
+Bispados de Metz, Toul e Verdun (Sacro Império) <- fora: 25 anos 1025-1049 max 486
+Bispados de Trento e Brixen <- Príncipe-Bispado de Trento: 23 anos 1027-1049 max 5439
+Bispados de Trento e Brixen <- fora: 25 anos 1025-1049 max 16238
+Brest (Inglaterra) <- fora: 25 anos 1025-1049 max 164
+Brunei <- fora: 25 anos 1025-1049 max 62189
+Butão <- fora: 25 anos 1025-1049 max 56311
+Cabo Verde <- fora: 25 anos 1025-1049 max 2386
+Caddo <- Osages: 25 anos 1025-1049 max 612
+Caddo <- Quapaw: 25 anos 1025-1049 max 102
+Cafiristão <- fora: 25 anos 1025-1049 max 8787
+Califado Fatímida <- Tribos árabes: 25 anos 1025-1049 max 423
+Califado Fatímida <- fora: 25 anos 1025-1049 max 204427
+Canato Caracânida <- fora: 17 anos 1025-1041 max 1380865
+Canato Caracânida Oriental <- fora: 8 anos 1042-1049 max 1333467
+Canato Cazaque <- Canato Caracânida: 17 anos 1025-1041 max 372
+Canato Cazaque <- fora: 25 anos 1025-1049 max 61755
+Canato de Bukhara <- Canato Caracânida: 17 anos 1025-1041 max 223697
+Canato de Bukhara <- fora: 25 anos 1025-1049 max 322527
+Canato de Kalat <- fora: 25 anos 1025-1049 max 283783
+Canatos uzbeques e Badakhshan <- Canato Caracânida: 17 anos 1025-1041 max 6005
+Canatos uzbeques e Badakhshan <- fora: 25 anos 1025-1049 max 159247
+Canárias (guanches e outros povos indígenas) <- fora: 25 anos 1025-1049 max 4583
+Carcassonne e Béziers (Trencavel) <- Reino da França: 25 anos 1025-1049 max 11617
+Carcassonne e Béziers (Trencavel) <- fora: 25 anos 1025-1049 max 3769
+Carlucos (vassalos dos Kara Khitai) <- fora: 25 anos 1025-1049 max 65629
+Caríntia e Carníola (Spanheim) <- fora: 25 anos 1025-1049 max 18488
+Castela (Fernando, sob Sancho III de Pamplona) <- fora: 6 anos 1029-1034 max 44755
+Ceilão <- fora: 25 anos 1025-1049 max 65707
+Ceuta e Tânger (Suqut al-Barghawati e o filho) <- fora: 25 anos 1025-1049 max 906
+Champa <- fora: 25 anos 1025-1049 max 49207
+Champa (Panduranga) <- Reino do Camboja: 25 anos 1025-1049 max 364
+Champa (Panduranga) <- fora: 25 anos 1025-1049 max 24518
+Chancas <- fora: 25 anos 1025-1049 max 47831
+Charruas, chanás e guaranis <- Povos indígenas: 25 anos 1025-1049 max 50013
+Charruas, chanás e guaranis <- fora: 25 anos 1025-1049 max 384962
+Chechênia e Daguestão (povos e canatos independentes) <- Reino da Geórgia: 25 anos 1025-1049 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 1025-1049 max 40272
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 25 anos 1025-1049 max 79176
+Chefaturas xonas <- Povos bantos: 25 anos 1025-1049 max 221818
+Chefaturas xonas <- Povos coissãs: 25 anos 1025-1049 max 17524
+Chefias de Mindanao <- fora: 25 anos 1025-1049 max 52496
+Chefias malaias da península <- fora: 25 anos 1025-1049 max 59866
+Chetumal (província maia) <- fora: 25 anos 1025-1049 max 1646
+Cidade Livre Imperial de Aachen <- fora: 25 anos 1025-1049 max 78
+Cidade Livre Imperial de Basileia <- fora: 25 anos 1025-1049 max 167
+Cidade Livre Imperial de Berna <- fora: 25 anos 1025-1049 max 5600
+Cidade Livre Imperial de Colônia <- fora: 25 anos 1025-1049 max 78
+Cidade Livre Imperial de Estrasburgo <- fora: 25 anos 1025-1049 max 410
+Cidade Livre Imperial de Mühlhausen <- fora: 25 anos 1025-1049 max 78
+Cidade Livre Imperial de Nuremberg <- fora: 25 anos 1025-1049 max 1449
+Cidade Livre Imperial de Rothenburg <- fora: 25 anos 1025-1049 max 565
+Cidade Livre Imperial de Rottweil <- fora: 25 anos 1025-1049 max 330
+Cidade Livre Imperial de Schaffhausen <- fora: 25 anos 1025-1049 max 417
+Cidade Livre Imperial de Ulm <- fora: 25 anos 1025-1049 max 656
+Cidade Livre Imperial de Zurique <- fora: 25 anos 1025-1049 max 1761
+Cidade Livre de Bremen <- fora: 25 anos 1025-1049 max 298
+Cidade Livre de Donauwörth <- fora: 25 anos 1025-1049 max 82
+Cidade Livre de Hamburgo <- fora: 25 anos 1025-1049 max 147
+Cidade Livre de Landau <- fora: 25 anos 1025-1049 max 162
+Cidade Livre de Lübeck <- fora: 25 anos 1025-1049 max 74
+Cidade de Brunsvique <- fora: 25 anos 1025-1049 max 152
+Cidade de Erfurt <- fora: 25 anos 1025-1049 max 780
+Cidades-Estado suaílis <- fora: 25 anos 1025-1049 max 986
+Circuito de Guiyi (Dunhuang) <- fora: 11 anos 1025-1035 max 110931
+Circássia (adigues) <- Reino da Geórgia: 25 anos 1025-1049 max 181
+Circássia (adigues) <- fora: 25 anos 1025-1049 max 58536
+Clãs somalis <- Abissínia: 25 anos 1025-1049 max 270794
+Clãs somalis <- Cidades-Estado suaílis: 25 anos 1025-1049 max 134356
+Clãs somalis <- Povos bantos: 25 anos 1025-1049 max 34557
+Clãs somalis <- fora: 25 anos 1025-1049 max 470553
+Colhuacan <- fora: 25 anos 1025-1049 max 117
+Comancheria (comanches e kiowas) <- Arapaho: 25 anos 1025-1049 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 25 anos 1025-1049 max 21699
+Comancheria (comanches e kiowas) <- Kansa: 25 anos 1025-1049 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 25 anos 1025-1049 max 143267
+Comancheria (comanches e kiowas) <- Osages: 25 anos 1025-1049 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 25 anos 1025-1049 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 25 anos 1025-1049 max 4948
+Comancheria (comanches e kiowas) <- Wichita: 25 anos 1025-1049 max 88447
+Comancheria (comanches e kiowas) <- fora: 25 anos 1025-1049 max 195632
+Comuna de Milão <- fora: 25 anos 1025-1049 max 2996
+Comunidade Livre da Islândia <- fora: 25 anos 1025-1049 max 97671
+Condado da Apúlia (Drogo) <- fora: 4 anos 1046-1049 max 31882
+Condado da Apúlia (Guilherme Braço de Ferro) <- fora: 4 anos 1042-1045 max 31882
+Condado da Holanda <- fora: 25 anos 1025-1049 max 7761
+Condado da Provença (Fulco Bertrando) <- Condado de Saboia: 25 anos 1025-1049 max 3030
+Condado da Provença (Fulco Bertrando) <- Reino da França: 25 anos 1025-1049 max 624
+Condado da Provença (Fulco Bertrando) <- fora: 25 anos 1025-1049 max 18006
+Condado da Sicília (Rogério I) <- fora: 25 anos 1025-1049 max 10552
+Condado de Armagnac <- Reino da França: 25 anos 1025-1049 max 5375
+Condado de Armagnac <- fora: 25 anos 1025-1049 max 1077
+Condado de Arnsberg <- fora: 25 anos 1025-1049 max 1005
+Condado de Barcelona <- fora: 25 anos 1025-1049 max 8535
+Condado de Bentheim (penhorado a Hanôver) <- fora: 25 anos 1025-1049 max 755
+Condado de Berg <- fora: 25 anos 1025-1049 max 5507
+Condado de Castela (Fernando) <- fora: 2 anos 1035-1036 max 39210
+Condado de Castela (García Sánchez) <- fora: 4 anos 1025-1028 max 44755
+Condado de Cilli <- fora: 25 anos 1025-1049 max 3772
+Condado de Erbach <- fora: 25 anos 1025-1049 max 481
+Condado de Flandres (Balduíno IV) <- Reino da França: 10 anos 1025-1034 max 3868
+Condado de Flandres (Balduíno IV) <- fora: 10 anos 1025-1034 max 17138
+Condado de Flandres (Balduíno V) <- Reino da França: 15 anos 1035-1049 max 3868
+Condado de Flandres (Balduíno V) <- fora: 15 anos 1035-1049 max 17138
+Condado de Freiburg <- fora: 25 anos 1025-1049 max 498
+Condado de Genebra <- Condado de Saboia: 25 anos 1025-1049 max 4473
+Condado de Gorízia <- fora: 25 anos 1025-1049 max 2552
+Condado de Gueldres <- fora: 25 anos 1025-1049 max 5875
+Condado de Hainaut (Avesnes) <- fora: 25 anos 1025-1049 max 4499
+Condado de Hanau <- fora: 25 anos 1025-1049 max 1515
+Condado de Hohenzollern <- fora: 25 anos 1025-1049 max 991
+Condado de Holstein-Schaumburg <- fora: 25 anos 1025-1049 max 1549
+Condado de Jülich <- fora: 25 anos 1025-1049 max 3362
+Condado de Katzenelnbogen <- fora: 25 anos 1025-1049 max 1115
+Condado de Luxemburgo (Giselberto) <- Ducado da Lorena: 3 anos 1047-1049 max 483
+Condado de Luxemburgo (Giselberto) <- fora: 3 anos 1047-1049 max 8462
+Condado de Luxemburgo (Henrique I) <- Ducado da Lorena: 1 anos 1025-1025 max 483
+Condado de Luxemburgo (Henrique I) <- fora: 1 anos 1025-1025 max 8462
+Condado de Luxemburgo (Henrique II) <- Ducado da Lorena: 21 anos 1026-1046 max 483
+Condado de Luxemburgo (Henrique II) <- fora: 21 anos 1026-1046 max 8462
+Condado de Löwenstein-Wertheim <- fora: 25 anos 1025-1049 max 804
+Condado de Moers (Casa de Orange) <- fora: 25 anos 1025-1049 max 232
+Condado de Namur <- fora: 25 anos 1025-1049 max 1184
+Condado de Novellara e Bagnolo <- fora: 25 anos 1025-1049 max 88
+Condado de Oldemburgo <- fora: 25 anos 1025-1049 max 2596
+Condado de Saboia <- Reino da França: 25 anos 1025-1049 max 5156
+Condado de Saboia <- fora: 25 anos 1025-1049 max 19124
+Condado de Tecklenburg <- fora: 25 anos 1025-1049 max 1060
+Condado de Toulouse (Guilherme III) <- Reino da França: 12 anos 1025-1036 max 24088
+Condado de Toulouse (Guilherme III) <- fora: 12 anos 1025-1036 max 13985
+Condado de Toulouse (Pons) <- Reino da França: 13 anos 1037-1049 max 24088
+Condado de Toulouse (Pons) <- fora: 13 anos 1037-1049 max 12384
+Condado de Württemberg <- fora: 25 anos 1025-1049 max 8760
+Condados de Isenburg <- fora: 25 anos 1025-1049 max 1266
+Condados de Sayn-Wittgenstein <- fora: 25 anos 1025-1049 max 546
+Condados de Solms <- fora: 25 anos 1025-1049 max 630
+Confederação Aq Qoyunlu <- Império Bizantino: 25 anos 1025-1049 max 1076
+Confederação Aq Qoyunlu <- Pérsia: 25 anos 1025-1049 max 1387322
+Confederação Aq Qoyunlu <- Tribos árabes: 25 anos 1025-1049 max 1494
+Confederação Aq Qoyunlu <- fora: 25 anos 1025-1049 max 687390
+Confederação Wendat (hurões) <- Povos indígenas: 25 anos 1025-1049 max 2116
+Crows <- Shoshones: 25 anos 1025-1049 max 620
+Curônios <- fora: 25 anos 1025-1049 max 13932
+Córsega (senhores da ilha) <- fora: 25 anos 1025-1049 max 8174
+Delfinado (João I e Humberto I) <- Condado de Saboia: 25 anos 1025-1049 max 88
+Delfinado (João I e Humberto I) <- Reino da França: 25 anos 1025-1049 max 12879
+Delfinado (João I e Humberto I) <- fora: 7 anos 1025-1031 max 12790
+Despotado da Dobruja <- Império Bizantino: 25 anos 1025-1049 max 18315
+Dinamarca (sob Magno da Noruega) <- Reino da Suécia: 5 anos 1042-1046 max 8361
+Dinamarca (sob Magno da Noruega) <- fora: 5 anos 1042-1046 max 52424
+Dinastia Liao (quitanos) <- Reino de Goryeo: 25 anos 1025-1049 max 33839
+Dinastia Liao (quitanos) <- Tribos jurchéns: 25 anos 1025-1049 max 31868
+Dinastia Liao (quitanos) <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 26566
+Dinastia Liao (quitanos) <- fora: 25 anos 1025-1049 max 814361
+Dinastia Song (norte) <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 112715
+Dinastia Song (norte) <- fora: 25 anos 1025-1049 max 2732964
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- Reino da Noruega: 18 anos 1025-1049 max 2593
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- fora: 25 anos 1025-1049 max 8392
+Ducado da Baviera (Conrado I) <- fora: 1 anos 1049-1049 max 47726
+Ducado da Baviera (Henrique V) <- fora: 1 anos 1025-1025 max 47726
+Ducado da Baviera (Henrique VI, futuro imperador) <- fora: 15 anos 1027-1041 max 47726
+Ducado da Baviera (Henrique VII de Luxemburgo) <- fora: 5 anos 1042-1046 max 47726
+Ducado da Baviera (imperador Henrique III) <- fora: 2 anos 1047-1048 max 47726
+Ducado da Baviera (rei Conrado II) <- fora: 1 anos 1026-1026 max 47726
+Ducado da Boêmia <- Polônia (crise dinástica e revolta pagã): 1 anos 1038-1038 max 12802
+Ducado da Boêmia <- fora: 25 anos 1025-1049 max 42183
+Ducado da Bretanha (Alano III) <- Reino da França: 15 anos 1025-1039 max 167
+Ducado da Bretanha (Alano III) <- fora: 15 anos 1025-1039 max 32238
+Ducado da Bretanha (Conan II) <- Reino da França: 10 anos 1040-1049 max 167
+Ducado da Bretanha (Conan II) <- fora: 10 anos 1040-1049 max 32238
+Ducado da Lorena <- fora: 25 anos 1025-1049 max 3499
+Ducado da Masóvia <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 23507
+Ducado da Masóvia <- fora: 25 anos 1025-1049 max 23955
+Ducado de Amalfi <- fora: 14 anos 1025-1038 max 188
+Ducado de Bar <- Ducado da Lorena: 25 anos 1025-1049 max 3019
+Ducado de Brabante (Henrique I) <- fora: 25 anos 1025-1049 max 10861
+Ducado de Cleves e condado de Mark <- fora: 25 anos 1025-1049 max 4012
+Ducado de Filipópolis (Império Latino) <- Império Bizantino: 25 anos 1025-1049 max 2200
+Ducado de Guastalla <- fora: 25 anos 1025-1049 max 88
+Ducado de Holstein (Dinamarca) <- fora: 25 anos 1025-1049 max 147
+Ducado de Massa e Carrara <- fora: 25 anos 1025-1049 max 178
+Ducado de Mirandola <- fora: 25 anos 1025-1049 max 88
+Ducado de Nápoles <- fora: 25 anos 1025-1049 max 749
+Ducado de Oświęcim <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 637
+Ducado de Oświęcim <- fora: 20 anos 1025-1049 max 637
+Ducado de Saxe-Lauenburgo <- fora: 25 anos 1025-1049 max 1544
+Ducado de Urbino <- Estados Papais: 25 anos 1025-1049 max 3224
+Ducado de Urbino <- fora: 25 anos 1025-1049 max 630
+Egito (eialete otomano) <- fora: 25 anos 1025-1049 max 2185
+Ehrenbreitstein (guarnição francesa) <- fora: 25 anos 1025-1049 max 79
+Eleitorado da Saxônia (ascânios) <- fora: 25 anos 1025-1049 max 3832
+Eleitorado de Colônia <- fora: 25 anos 1025-1049 max 6451
+Eleitorado de Mogúncia <- fora: 25 anos 1025-1049 max 8151
+Eleitorado de Tréveris <- fora: 25 anos 1025-1049 max 5893
+Emirado da Sicília (cálbidas) <- fora: 19 anos 1025-1043 max 25038
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 1025-1049 max 16855
+Emirado de Tbilisi <- Reino da Geórgia: 25 anos 1025-1049 max 3157
+Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 1025-1049 max 42255
+Estado da Ordem Teutônica <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 657
+Estado da Ordem Teutônica <- fora: 25 anos 1025-1049 max 34510
+Estados Karenni <- fora: 25 anos 1025-1049 max 11349
+Estados Papais <- fora: 25 anos 1025-1049 max 1773
+Estados Shan <- Reino de Dali: 25 anos 1025-1049 max 110
+Estados Shan <- fora: 25 anos 1025-1049 max 172237
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 25 anos 1025-1049 max 11517
+Estônia (Dinamarca) <- fora: 25 anos 1025-1049 max 10894
+Flathead <- Shoshones: 25 anos 1025-1049 max 87
+Fox <- Ojíbuas: 25 anos 1025-1049 max 175
+Fox <- Povos indígenas: 25 anos 1025-1049 max 1066
+Franco-Condado (Otão Guilherme) <- Reino da França: 1 anos 1025-1025 max 84
+Franco-Condado (Otão Guilherme) <- fora: 1 anos 1025-1025 max 14741
+Franco-Condado (Reinaldo I) <- Reino da França: 24 anos 1026-1049 max 84
+Franco-Condado (Reinaldo I) <- fora: 24 anos 1026-1049 max 14741
+Frísia (governo do duque da Saxônia) <- fora: 25 anos 1025-1049 max 3724
+Fujiwara do Norte (Hiraizumi) <- fora: 25 anos 1025-1049 max 66097
+Galloway (senhores gaélico-nórdicos) <- Reino da Escócia: 25 anos 1025-1049 max 2134
+Gazária (colônias genovesas) <- fora: 25 anos 1025-1049 max 1486
+Grande Perm <- Bulgária do Volga: 25 anos 1025-1049 max 909
+Grande Perm <- fora: 25 anos 1025-1049 max 132905
+Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega) <- fora: 25 anos 1025-1049 max 2102105
+Groninga e Ommelanden <- fora: 25 anos 1025-1049 max 2449
+Grão-Ducado da Lituânia <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 7792
+Grão-Ducado da Lituânia <- fora: 25 anos 1025-1049 max 197922
+Grão-Principado de Moscou <- Bulgária do Volga: 25 anos 1025-1049 max 4180
+Grão-Principado de Moscou <- Principado de Chernigov (Mstislav): 11 anos 1025-1035 max 10366
+Grão-Principado de Moscou <- fora: 25 anos 1025-1049 max 55111
+Grão-Principado de Riazã <- Bulgária do Volga: 25 anos 1025-1049 max 6761
+Grão-Principado de Riazã <- Principado de Chernigov (Mstislav): 11 anos 1025-1035 max 34212
+Grão-Principado de Riazã <- fora: 25 anos 1025-1049 max 80647
+Guiena (Inglaterra) <- Reino da França: 25 anos 1025-1049 max 2603
+Guiena (Inglaterra) <- fora: 25 anos 1025-1049 max 19214
+Hada (jurchéns) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 1284
+Hada (jurchéns) <- Tribos jurchéns: 25 anos 1025-1049 max 914
+Hariphunchai <- fora: 25 anos 1025-1049 max 18465
+Hevélios <- fora: 25 anos 1025-1049 max 7226
+Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 1025-1049 max 715
+Hoifa (jurchéns) <- Tribos jurchéns: 25 anos 1025-1049 max 6011
+Häme (tavastianos) <- fora: 25 anos 1025-1049 max 35776
+Ilhas Andamão e Nicobar (povos indígenas) <- fora: 25 anos 1025-1049 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 25 anos 1025-1049 max 273
+Illinois (illiniwek) <- Iowa: 25 anos 1025-1049 max 929
+Illinois (illiniwek) <- Povos indígenas: 25 anos 1025-1049 max 3501
+Illinois (illiniwek) <- fora: 25 anos 1025-1049 max 2197
+Império Almorávida (Yusuf ibn Tashfin) <- Taifa de Valência: 25 anos 1025-1049 max 4341
+Império Almorávida (Yusuf ibn Tashfin) <- fora: 25 anos 1025-1049 max 1894
+Império Bizantino <- Pérsia: 5 anos 1045-1049 max 7562
+Império Bizantino <- Reino da Geórgia: 25 anos 1025-1049 max 279
+Império Bizantino <- Reino da Hungria: 25 anos 1025-1049 max 23334
+Império Bizantino <- fora: 25 anos 1025-1049 max 180142
+Império Mogol <- fora: 25 anos 1025-1049 max 109418
+Império Mongol <- Bulgária do Volga: 25 anos 1025-1049 max 25884
+Império Mongol <- Canato Caracânida: 17 anos 1025-1041 max 77436
+Império Mongol <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 393117
+Império Mongol <- Tribos jurchéns: 25 anos 1025-1049 max 168
+Império Mongol <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 106698
+Império Mongol <- fora: 25 anos 1025-1049 max 1089796
+Império Otomano <- Império Bizantino: 25 anos 1025-1049 max 22175
+Império Otomano <- Reino da Geórgia: 25 anos 1025-1049 max 3152
+Império Otomano <- Reino da Hungria: 25 anos 1025-1049 max 15745
+Império Otomano <- Tribos árabes: 25 anos 1025-1049 max 118
+Império Otomano <- fora: 25 anos 1025-1049 max 313327
+Império Tepaneca (Azcapotzalco) <- fora: 25 anos 1025-1049 max 4449
+Império de Gana <- fora: 25 anos 1025-1049 max 45332
+Irmãos Livônios da Espada <- fora: 25 anos 1025-1049 max 44400
+Jarais (Reis do Fogo e da Água) <- fora: 25 anos 1025-1049 max 35862
+Jaru <- Ngarti: 25 anos 1025-1049 max 468
+Juizado de Arborea <- fora: 25 anos 1025-1049 max 473
+Juizado de Cagliari <- fora: 25 anos 1025-1049 max 5846
+Julgado de Arborea <- fora: 25 anos 1025-1049 max 4659
+Jurchéns (clãs tributários dos Liao) <- Reino de Goryeo: 25 anos 1025-1049 max 3222
+Jurchéns (clãs tributários dos Liao) <- Tribos jurchéns: 25 anos 1025-1049 max 251006
+Jurchéns (clãs tributários dos Liao) <- fora: 25 anos 1025-1049 max 92043
+Jämtland <- Reino da Noruega: 18 anos 1025-1049 max 168
+Jämtland <- fora: 25 anos 1025-1049 max 53855
+Karategin e Darvaz (principados independentes) <- Canato Caracânida: 17 anos 1025-1041 max 7955
+Karategin e Darvaz (principados independentes) <- fora: 8 anos 1042-1049 max 21521
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 25 anos 1025-1049 max 38742
+Kham (rei de Beri e outros) <- Reino de Dali: 25 anos 1025-1049 max 218
+Kham (rei de Beri e outros) <- fora: 25 anos 1025-1049 max 254340
+Kharan e Chagai (chefes balúchis) <- fora: 25 anos 1025-1049 max 48502
+Kija <- Ngarinyin: 25 anos 1025-1049 max 238
+Kokonor (mongóis) <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 1094
+Kokonor (mongóis) <- fora: 25 anos 1025-1049 max 619490
+Krk (Frangipani) <- fora: 25 anos 1025-1049 max 350
+Kukatja <- Pintupi: 25 anos 1025-1049 max 694
+Kunja <- Kooma: 25 anos 1025-1049 max 327
+Leão (tomada por Sancho III de Pamplona) <- fora: 1 anos 1034-1034 max 34934
+Leão e Castela (Fernando I) <- Condado de Barcelona: 13 anos 1037-1049 max 458
+Leão e Castela (Fernando I) <- Taifa de Toledo: 6 anos 1037-1042 max 188
+Leão e Castela (Fernando I) <- fora: 13 anos 1037-1049 max 164683
+Liangzhou (tibetanos) <- fora: 7 anos 1025-1031 max 30937
+Liga de Mayapan <- fora: 25 anos 1025-1049 max 201771
+Marca da Estíria (Adalbero de Eppenstein) <- fora: 10 anos 1025-1034 max 16231
+Marca da Estíria (Arnoldo II de Lambach) <- fora: 15 anos 1035-1049 max 16231
+Marca da Toscana (Rainério) <- fora: 2 anos 1025-1026 max 13467
+Marca da Áustria (Adalberto) <- fora: 25 anos 1025-1049 max 35767
+Marca de Meissen (Ecardo II) <- fora: 8 anos 1038-1045 max 20236
+Marca de Meissen (Guilherme de Weimar) <- fora: 4 anos 1046-1049 max 20236
+Marca de Meissen (Hermano I) <- fora: 13 anos 1025-1037 max 20236
+Marca do Norte <- fora: 25 anos 1025-1049 max 38465
+Mardu <- Pintupi: 25 anos 1025-1049 max 455
+Margraviato de Baden <- fora: 25 anos 1025-1049 max 2622
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 1025-1049 max 7695
+Marquesado de Ferrara <- Estados Papais: 25 anos 1025-1049 max 2906
+Marquesado de Ferrara <- fora: 25 anos 1025-1049 max 1492
+Marquesado de Monferrato (Aleramici) <- fora: 25 anos 1025-1049 max 2640
+Marquesado de Saluzzo <- fora: 25 anos 1025-1049 max 881
+Marquesado de Saluzzo (França) <- fora: 25 anos 1025-1049 max 1853
+Menomini <- Povos indígenas: 25 anos 1025-1049 max 260
+Mirning <- Povos aborígenes: 25 anos 1025-1049 max 24196
+Mirning <- Wirangu: 25 anos 1025-1049 max 106
+Missouri <- Osages: 25 anos 1025-1049 max 194
+Moray (mormaers) <- Reino da Escócia: 25 anos 1025-1049 max 4802
+Mosul (uqáilidas) <- Império Bizantino: 25 anos 1025-1049 max 493
+Mosul (uqáilidas) <- fora: 25 anos 1025-1049 max 151532
+Muruwari <- Kooma: 25 anos 1025-1049 max 4241
+Naimanes <- Altai (povos turcos e mongóis): 25 anos 1025-1049 max 638
+Naimanes <- fora: 25 anos 1025-1049 max 339745
+Nepal <- fora: 25 anos 1025-1049 max 148554
+Neutros (attawandarons) <- Povos indígenas: 25 anos 1025-1049 max 15537
+Ngatatjara <- Pintupi: 25 anos 1025-1049 max 113
+Nizaris da Síria (Masyaf) <- fora: 25 anos 1025-1049 max 608
+Normandos de Melfi <- fora: 1 anos 1041-1041 max 15425
+Noruega (sob Canuto, o Grande) <- Reino da Suécia: 7 anos 1028-1034 max 2437
+Noruega (sob Canuto, o Grande) <- fora: 7 anos 1028-1034 max 294842
+Nova Zelândia (maoris) <- fora: 25 anos 1025-1049 max 257934
+Obotritas (Gottschalk) <- fora: 7 anos 1043-1049 max 14960
+Obotritas (Ratibor) <- fora: 15 anos 1028-1042 max 14960
+Obotritas (Udo) <- fora: 3 anos 1025-1027 max 14960
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 1025-1049 max 120076
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 1025-1049 max 216656
+Omaha <- Povos indígenas: 25 anos 1025-1049 max 184
+Omã (nabânidas; costa do Reino de Ormuz) <- Xeicados da costa do Golfo Pérsico: 25 anos 1025-1049 max 669
+Omã (nabânidas; costa do Reino de Ormuz) <- fora: 25 anos 1025-1049 max 310090
+Ordem Teutônica <- fora: 25 anos 1025-1049 max 810
+Ossétia (sociedades das montanhas) <- Reino da Geórgia: 25 anos 1025-1049 max 91
+Ossétia (sociedades das montanhas) <- fora: 25 anos 1025-1049 max 5897
+Oto <- Povos indígenas: 25 anos 1025-1049 max 94
+Pahang (sob o Sião) <- fora: 25 anos 1025-1049 max 35859
+Paiutes do norte <- Shoshones: 25 anos 1025-1049 max 1084
+Palermo (muçulmana) <- fora: 6 anos 1044-1049 max 5479
+Patriarcado de Aquileia <- República de Veneza: 25 anos 1025-1049 max 173
+Patriarcado de Aquileia <- fora: 25 anos 1025-1049 max 6005
+Pechenegues <- Império Bizantino: 25 anos 1025-1049 max 3142
+Pechenegues <- fora: 25 anos 1025-1049 max 91534
+Pechenegues e torques (estepe) <- Bulgária do Volga: 25 anos 1025-1049 max 98998
+Pechenegues e torques (estepe) <- Principado de Chernigov (Mstislav): 11 anos 1025-1035 max 16782
+Pechenegues e torques (estepe) <- fora: 25 anos 1025-1049 max 934562
+Piemonte (Saboia-Acaia) <- fora: 25 anos 1025-1049 max 3154
+Pintupi <- Doolboong/Miriwoong: 25 anos 1025-1049 max 596
+Pintupi <- Povos aborígenes: 25 anos 1025-1049 max 3564
+Polônia (Bezprym) <- Ducado da Boêmia: 1 anos 1031-1031 max 80
+Polônia (Bezprym) <- Reino da Hungria: 1 anos 1031-1031 max 81
+Polônia (Bezprym) <- fora: 1 anos 1031-1031 max 222493
+Polônia (Casimiro I, o Restaurador) <- Reino da Hungria: 11 anos 1039-1049 max 81
+Polônia (Casimiro I, o Restaurador) <- fora: 11 anos 1039-1049 max 182977
+Polônia (Miecislau II) <- Ducado da Boêmia: 1 anos 1033-1033 max 80
+Polônia (Miecislau II) <- Reino da Hungria: 1 anos 1033-1033 max 81
+Polônia (Miecislau II) <- fora: 1 anos 1033-1033 max 222493
+Polônia (Venceslau II e III da Boêmia) <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 77
+Polônia (Venceslau II e III da Boêmia) <- Reino da Hungria: 20 anos 1025-1049 max 161
+Polônia (Venceslau II e III da Boêmia) <- fora: 25 anos 1025-1049 max 1314
+Polônia (crise dinástica e revolta pagã) <- Ducado da Boêmia: 4 anos 1034-1037 max 80
+Polônia (crise dinástica e revolta pagã) <- fora: 5 anos 1034-1038 max 56286
+Polônia (dividida entre Miecislau II, Otão e Dietrich) <- Ducado da Boêmia: 1 anos 1032-1032 max 80
+Polônia (dividida entre Miecislau II, Otão e Dietrich) <- Reino da Hungria: 1 anos 1032-1032 max 81
+Polônia (dividida entre Miecislau II, Otão e Dietrich) <- fora: 1 anos 1032-1032 max 222493
+Pomerânios (sem duque conhecido) <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 74
+Pomerânios (sem duque conhecido) <- fora: 25 anos 1025-1049 max 25184
+Povos aborígenes <- Doolboong/Miriwoong: 25 anos 1025-1049 max 8473
+Povos aborígenes <- Gurindji: 25 anos 1025-1049 max 118
+Povos aborígenes <- Ngarti: 25 anos 1025-1049 max 20128
+Povos aborígenes <- Pintupi: 25 anos 1025-1049 max 68412
+Povos aborígenes <- Warlpiri: 25 anos 1025-1049 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 25 anos 1025-1049 max 5343
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- Shoshones: 25 anos 1025-1049 max 354
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- fora: 25 anos 1025-1049 max 416642
+Povos bantos <- Cidades-Estado suaílis: 25 anos 1025-1049 max 365
+Povos bantos <- Povos coissãs: 25 anos 1025-1049 max 97020
+Povos bantos <- fora: 25 anos 1025-1049 max 382781
+Povos coissãs <- Povos bantos: 25 anos 1025-1049 max 357828
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 25 anos 1025-1049 max 119267
+Povos da Guiana (caribes, aruaques e outros) <- fora: 25 anos 1025-1049 max 109872
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Altai (povos turcos e mongóis): 25 anos 1025-1049 max 12454
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 162
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Transbaikália (buriates e evenques): 25 anos 1025-1049 max 289299
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- fora: 25 anos 1025-1049 max 2844145
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- fora: 25 anos 1025-1049 max 252320
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 25 anos 1025-1049 max 142075
+Povos do Amur (daures, solons e jurchéns do leste) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 187717
+Povos do Amur (daures, solons e jurchéns do leste) <- Transbaikália (buriates e evenques): 25 anos 1025-1049 max 389
+Povos do Amur (daures, solons e jurchéns do leste) <- Tribos jurchéns: 25 anos 1025-1049 max 307131
+Povos do Amur (daures, solons e jurchéns do leste) <- fora: 25 anos 1025-1049 max 732370
+Povos do Amur (daurs, evenques e nanais) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 74
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 25 anos 1025-1049 max 15074
+Povos do Amur (daurs, evenques e nanais) <- Tribos jurchéns: 25 anos 1025-1049 max 74
+Povos do Amur (daurs, evenques e nanais) <- fora: 25 anos 1025-1049 max 65410
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 25 anos 1025-1049 max 134110
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 25 anos 1025-1049 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 25 anos 1025-1049 max 654912
+Povos e chefias da África Central <- Povos bantos: 25 anos 1025-1049 max 651569
+Povos e chefias da África Central <- Tuaregues: 25 anos 1025-1049 max 849693
+Povos e chefias da África Central <- fora: 25 anos 1025-1049 max 880622
+Povos e chefias da África Ocidental <- Povos bantos: 25 anos 1025-1049 max 70053
+Povos e chefias da África Ocidental <- Tuaregues: 25 anos 1025-1049 max 867867
+Povos e chefias da África Ocidental <- fora: 25 anos 1025-1049 max 2804258
+Povos e chefias da África Oriental <- Cidades-Estado suaílis: 25 anos 1025-1049 max 133626
+Povos e chefias da África Oriental <- Povos bantos: 25 anos 1025-1049 max 1473745
+Povos e chefias da África Oriental <- fora: 25 anos 1025-1049 max 166253
+Povos indígenas <- Caddo: 25 anos 1025-1049 max 7378
+Povos indígenas <- Eyaq: 25 anos 1025-1049 max 11121
+Povos indígenas <- Kiowa: 25 anos 1025-1049 max 5573
+Povos indígenas <- Osages: 25 anos 1025-1049 max 53920
+Povos indígenas <- Povos atabascanos: 25 anos 1025-1049 max 330298
+Povos indígenas <- Shoshones: 25 anos 1025-1049 max 76474
+Povos indígenas <- fora: 25 anos 1025-1049 max 1106375
+Povos indígenas de Taiwan <- fora: 25 anos 1025-1049 max 35277
+Povos indígenas do interior da América do Norte <- Aaniiih: 25 anos 1025-1049 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 25 anos 1025-1049 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 25 anos 1025-1049 max 29415
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 25 anos 1025-1049 max 21285
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 25 anos 1025-1049 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 25 anos 1025-1049 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 25 anos 1025-1049 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 25 anos 1025-1049 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 25 anos 1025-1049 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 25 anos 1025-1049 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 25 anos 1025-1049 max 512394
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 25 anos 1025-1049 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 25 anos 1025-1049 max 23490
+Povos indígenas do interior da América do Norte <- Shoshones: 25 anos 1025-1049 max 72691
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 25 anos 1025-1049 max 716867
+Povos indígenas do interior da América do Norte <- fora: 25 anos 1025-1049 max 2910247
+Povos papuas <- fora: 25 anos 1025-1049 max 7486
+Povos sothos e tswanas <- Povos coissãs: 25 anos 1025-1049 max 422139
+Povos tswanas e coranas <- Povos coissãs: 25 anos 1025-1049 max 127030
+Prebostado de Berchtesgaden <- fora: 25 anos 1025-1049 max 418
+Prebostado de Ellwangen <- fora: 25 anos 1025-1049 max 976
+Principado da Frísia Oriental <- fora: 25 anos 1025-1049 max 3028
+Principado da Valáquia <- Império Bizantino: 25 anos 1025-1049 max 3035
+Principado da Valáquia <- fora: 25 anos 1025-1049 max 71809
+Principado da Zeta (Crnojević) <- fora: 25 anos 1025-1049 max 457
+Principado de Anhalt <- fora: 25 anos 1025-1049 max 2680
+Principado de Brunsvique-Wolfenbüttel <- fora: 25 anos 1025-1049 max 3424
+Principado de Calenberg-Göttingen <- fora: 25 anos 1025-1049 max 5624
+Principado de Chernigov (Mstislav) <- fora: 11 anos 1025-1035 max 48495
+Principado de Cápua (Guaimar IV de Salerno) <- Estados Papais: 9 anos 1038-1046 max 1673
+Principado de Cápua (Guaimar IV de Salerno) <- fora: 9 anos 1038-1046 max 2423
+Principado de Cápua (Pandolfo IV) <- Estados Papais: 12 anos 1026-1037 max 1673
+Principado de Cápua (Pandolfo IV) <- fora: 12 anos 1026-1037 max 2423
+Principado de Cápua (Pandolfo V) <- Estados Papais: 1 anos 1025-1025 max 1673
+Principado de Cápua (Pandolfo V) <- fora: 1 anos 1025-1025 max 2423
+Principado de Cápua (lombardo) <- Estados Papais: 3 anos 1047-1049 max 1673
+Principado de Cápua (lombardo) <- fora: 3 anos 1047-1049 max 2423
+Principado de Fürstenberg <- fora: 25 anos 1025-1049 max 1825
+Principado de Grubenhagen <- fora: 25 anos 1025-1049 max 1458
+Principado de Hohenlohe <- fora: 25 anos 1025-1049 max 970
+Principado de Leiningen <- fora: 25 anos 1025-1049 max 242
+Principado de Lippe <- fora: 25 anos 1025-1049 max 1068
+Principado de Lüneburg (Otão II) <- fora: 25 anos 1025-1049 max 12637
+Principado de Montbéliard <- fora: 25 anos 1025-1049 max 167
+Principado de Murom <- fora: 25 anos 1025-1049 max 4554
+Principado de Neuchâtel <- fora: 25 anos 1025-1049 max 760
+Principado de Orange <- Reino da França: 18 anos 1032-1049 max 266
+Principado de Orange <- fora: 7 anos 1025-1031 max 266
+Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 1025-1049 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- fora: 25 anos 1025-1049 max 157
+Principado de Salerno (Guaimar III) <- fora: 2 anos 1025-1026 max 2825
+Principado de Salerno (Guaimar IV) <- fora: 23 anos 1027-1049 max 3013
+Principado de Salm-Salm <- Ducado da Lorena: 25 anos 1025-1049 max 164
+Principado de Salm-Salm <- fora: 25 anos 1025-1049 max 82
+Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 1025-1049 max 1170
+Principado de Schwarzburg-Sondershausen <- fora: 25 anos 1025-1049 max 1013
+Principado de Sedan <- Reino da França: 25 anos 1025-1049 max 321
+Principado de Smolensk <- fora: 25 anos 1025-1049 max 2527
+Principado de Waldeck <- fora: 25 anos 1025-1049 max 1162
+Principado-Arcebispado de Salzburgo <- fora: 25 anos 1025-1049 max 10577
+Principado-Bispado da Basileia <- fora: 25 anos 1025-1049 max 1512
+Principado-Bispado de Augsburgo <- fora: 25 anos 1025-1049 max 3235
+Principado-Bispado de Bamberg <- fora: 25 anos 1025-1049 max 3509
+Principado-Bispado de Constança <- fora: 25 anos 1025-1049 max 500
+Principado-Bispado de Eichstätt <- fora: 25 anos 1025-1049 max 1219
+Principado-Bispado de Espira <- fora: 25 anos 1025-1049 max 729
+Principado-Bispado de Estrasburgo <- fora: 25 anos 1025-1049 max 740
+Principado-Bispado de Freising <- fora: 25 anos 1025-1049 max 584
+Principado-Bispado de Fulda <- fora: 25 anos 1025-1049 max 2049
+Principado-Bispado de Halberstadt <- fora: 25 anos 1025-1049 max 2451
+Principado-Bispado de Hildesheim <- fora: 25 anos 1025-1049 max 1828
+Principado-Bispado de Lausanne <- fora: 25 anos 1025-1049 max 170
+Principado-Bispado de Liège <- fora: 25 anos 1025-1049 max 6296
+Principado-Bispado de Minden <- fora: 25 anos 1025-1049 max 1211
+Principado-Bispado de Münster <- fora: 25 anos 1025-1049 max 10678
+Principado-Bispado de Osnabrück <- fora: 25 anos 1025-1049 max 2647
+Principado-Bispado de Paderborn <- fora: 25 anos 1025-1049 max 2458
+Principado-Bispado de Passau <- fora: 25 anos 1025-1049 max 1145
+Principado-Bispado de Ratisbona <- fora: 25 anos 1025-1049 max 244
+Principado-Bispado de Utrecht <- fora: 25 anos 1025-1049 max 7161
+Principado-Bispado de Worms <- fora: 25 anos 1025-1049 max 80
+Principado-Bispado de Würzburg <- fora: 25 anos 1025-1049 max 6213
+Principados de Nassau <- fora: 25 anos 1025-1049 max 5168
+Principados de Oettingen <- fora: 25 anos 1025-1049 max 897
+Principados laos (Muang Sua e Muang Phuan) <- Reino de Dali: 25 anos 1025-1049 max 230
+Principados laos (Muang Sua e Muang Phuan) <- Reino do Camboja: 25 anos 1025-1049 max 120
+Principados laos (Muang Sua e Muang Phuan) <- fora: 25 anos 1025-1049 max 327577
+Prosek (Dobromir Crisos) <- Império Bizantino: 25 anos 1025-1049 max 6873
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 25 anos 1025-1049 max 6585
+Príncipe-Bispado de Montenegro <- fora: 25 anos 1025-1049 max 2827
+Príncipe-Bispado de Trento <- fora: 25 anos 1025-1049 max 5837
+Puelmapu (mapuches, ranqueles e tehuelches) <- Povos indígenas: 25 anos 1025-1049 max 20586
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 25 anos 1025-1049 max 1455064
+Pérsia <- fora: 25 anos 1025-1049 max 2122
+Pés-Pretos <- Shoshones: 25 anos 1025-1049 max 610
+Quapaw <- Povos indígenas: 25 anos 1025-1049 max 100
+Quimaques, quipchaques e oguzes (estepe) <- Altai (povos turcos e mongóis): 25 anos 1025-1049 max 5873
+Quimaques, quipchaques e oguzes (estepe) <- Bulgária do Volga: 25 anos 1025-1049 max 44756
+Quimaques, quipchaques e oguzes (estepe) <- Canato Caracânida: 17 anos 1025-1041 max 6593
+Quimaques, quipchaques e oguzes (estepe) <- fora: 25 anos 1025-1049 max 2324887
+Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 11 anos 1025-1035 max 89952
+Quirguizes do Pamir Oriental <- Canato Caracânida: 17 anos 1025-1041 max 30486
+Quirguizes do Pamir Oriental <- fora: 25 anos 1025-1049 max 35964
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- fora: 8 anos 1042-1049 max 3517
+Reino Ahom (Assam) <- fora: 25 anos 1025-1049 max 46134
+Reino Chahamana de Sakambhari <- fora: 25 anos 1025-1049 max 136877
+Reino Chimú <- fora: 25 anos 1025-1049 max 81390
+Reino Haféssida de Túnis <- fora: 25 anos 1025-1049 max 1032
+Reino Pondo (Pondolândia) <- Povos coissãs: 25 anos 1025-1049 max 9636
+Reino Purépecha (Michoacán) <- fora: 25 anos 1025-1049 max 85871
+Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 1025-1049 max 6501
+Reino Uigur de Ganzhou <- Dinastia Liao (quitanos): 3 anos 1025-1027 max 87494
+Reino Uigur de Ganzhou <- fora: 3 anos 1025-1027 max 70900
+Reino Uigur de Qocho <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 556
+Reino Uigur de Qocho <- fora: 25 anos 1025-1049 max 429224
+Reino Zianida de Tlemcen <- fora: 25 anos 1025-1049 max 201
+Reino da Borgonha (Rodolfo III) <- fora: 7 anos 1025-1031 max 863
+Reino da Borgonha (disputado por Conrado II e Odo de Blois) <- fora: 2 anos 1032-1033 max 863
+Reino da Caquétia e Herécia <- Reino da Geórgia: 25 anos 1025-1049 max 10724
+Reino da Caquétia e Herécia <- fora: 25 anos 1025-1049 max 6793
+Reino da Dinamarca <- Reino da Suécia: 20 anos 1025-1049 max 8361
+Reino da Dinamarca <- fora: 20 anos 1025-1049 max 231
+Reino da Escócia <- fora: 25 anos 1025-1049 max 4285
+Reino da França <- Ducado da Lorena: 25 anos 1025-1049 max 3092
+Reino da França <- fora: 25 anos 1025-1049 max 52993
+Reino da Geórgia <- Pérsia: 5 anos 1045-1049 max 6646
+Reino da Geórgia <- fora: 25 anos 1025-1049 max 14593
+Reino da Hungria <- fora: 25 anos 1025-1049 max 66831
+Reino da Inglaterra (Canuto, o Grande) <- Reino da Escócia: 10 anos 1025-1034 max 920
+Reino da Inglaterra (Canuto, o Grande) <- fora: 10 anos 1025-1034 max 144679
+Reino da Inglaterra (Eduardo, o Confessor) <- Reino da Escócia: 8 anos 1042-1049 max 920
+Reino da Inglaterra (Eduardo, o Confessor) <- fora: 8 anos 1042-1049 max 144679
+Reino da Inglaterra (Hardacanuto) <- Reino da Escócia: 2 anos 1040-1041 max 920
+Reino da Inglaterra (Hardacanuto) <- fora: 2 anos 1040-1041 max 144679
+Reino da Inglaterra (Haroldo I) <- Reino da Escócia: 5 anos 1035-1039 max 920
+Reino da Inglaterra (Haroldo I) <- fora: 5 anos 1035-1039 max 144679
+Reino da Noruega <- Reino da Suécia: 18 anos 1025-1049 max 1721
+Reino da Noruega <- fora: 18 anos 1025-1049 max 353
+Reino da Polônia (Miecislau II) <- Ducado da Boêmia: 6 anos 1025-1030 max 80
+Reino da Polônia (Miecislau II) <- Reino da Hungria: 6 anos 1025-1030 max 81
+Reino da Polônia (Miecislau II) <- fora: 6 anos 1025-1030 max 253995
+Reino da Suécia <- fora: 25 anos 1025-1049 max 298252
+Reino da Sérvia <- Império Bizantino: 25 anos 1025-1049 max 1100
+Reino das Ilhas <- Reino da Escócia: 25 anos 1025-1049 max 1821
+Reino das Ilhas <- fora: 25 anos 1025-1049 max 23692
+Reino de Aragão (Ramiro I) <- Condado de Barcelona: 15 anos 1035-1049 max 93
+Reino de Aragão (Ramiro I) <- Taifa de Toledo: 8 anos 1035-1042 max 281
+Reino de Aragão (Ramiro I) <- fora: 15 anos 1035-1049 max 17527
+Reino de Bali (Bedahulu) <- fora: 25 anos 1025-1049 max 5149
+Reino de Cachar <- fora: 25 anos 1025-1049 max 13323
+Reino de Cusco <- fora: 25 anos 1025-1049 max 15649
+Reino de Dali <- fora: 25 anos 1025-1049 max 4216
+Reino de Dublin <- fora: 25 anos 1025-1049 max 887
+Reino de Guge <- fora: 25 anos 1025-1049 max 105646
+Reino de Jaintia <- fora: 25 anos 1025-1049 max 4701
+Reino de Ladakh (dinastia Namgyal) <- fora: 25 anos 1025-1049 max 95458
+Reino de Laungkyet (Arracão) <- fora: 25 anos 1025-1049 max 32771
+Reino de Lavo (Lopburi) <- fora: 25 anos 1025-1049 max 55087
+Reino de Leão (Afonso V) <- Condado de Barcelona: 3 anos 1025-1027 max 458
+Reino de Leão (Afonso V) <- Taifa de Toledo: 3 anos 1025-1027 max 188
+Reino de Leão (Afonso V) <- fora: 3 anos 1025-1027 max 125096
+Reino de Leão (Bermudo III) <- Condado de Barcelona: 9 anos 1028-1036 max 458
+Reino de Leão (Bermudo III) <- Taifa de Toledo: 9 anos 1028-1036 max 188
+Reino de Leão (Bermudo III) <- fora: 9 anos 1028-1036 max 125096
+Reino de Lombok (Mataram) <- fora: 25 anos 1025-1049 max 4166
+Reino de Madurai (naiaques) <- fora: 25 anos 1025-1049 max 57815
+Reino de Maiorca <- Condado de Barcelona: 25 anos 1025-1049 max 641
+Reino de Maiorca <- fora: 25 anos 1025-1049 max 183
+Reino de Nan <- fora: 25 anos 1025-1049 max 11728
+Reino de Ngoenyang <- Estados Shan: 25 anos 1025-1049 max 349
+Reino de Ngoenyang <- fora: 25 anos 1025-1049 max 66416
+Reino de Ormuz <- Pérsia: 25 anos 1025-1049 max 24404
+Reino de Ormuz <- fora: 25 anos 1025-1049 max 1133
+Reino de Pamplona (García Sánchez III) <- fora: 15 anos 1035-1049 max 26666
+Reino de Pamplona (Sancho III, o Grande) <- Condado de Barcelona: 10 anos 1025-1034 max 93
+Reino de Pamplona (Sancho III, o Grande) <- Taifa de Toledo: 10 anos 1025-1034 max 187
+Reino de Pamplona (Sancho III, o Grande) <- fora: 10 anos 1025-1034 max 36684
+Reino de Phayao <- fora: 25 anos 1025-1049 max 4214
+Reino de Phetchaburi <- fora: 25 anos 1025-1049 max 12093
+Reino de Phrae <- fora: 25 anos 1025-1049 max 6828
+Reino de Suphannaphum <- fora: 25 anos 1025-1049 max 48687
+Reino de Toungoo (Birmânia) <- Estados Shan: 25 anos 1025-1049 max 460
+Reino de Toungoo (Birmânia) <- fora: 25 anos 1025-1049 max 259182
+Reino de Tripura <- fora: 25 anos 1025-1049 max 10775
+Reino do Camboja <- fora: 25 anos 1025-1049 max 258856
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 25 anos 1025-1049 max 68068
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri) <- fora: 25 anos 1025-1049 max 54244
+Reinos gaélicos da Irlanda <- fora: 25 anos 1025-1049 max 81091
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 25 anos 1025-1049 max 219270
+República das Três Ligas (Grisões) <- Príncipe-Bispado de Trento: 23 anos 1027-1049 max 85
+República das Três Ligas (Grisões) <- fora: 25 anos 1025-1049 max 7144
+República de Dithmarschen <- fora: 25 anos 1025-1049 max 1382
+República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 1025-1049 max 83
+República de Pskov <- fora: 25 anos 1025-1049 max 21264
+República de Veneza <- Estados Papais: 25 anos 1025-1049 max 355
+República de Veneza <- Príncipe-Bispado de Trento: 23 anos 1027-1049 max 345
+República de Veneza <- fora: 25 anos 1025-1049 max 8850
+República do Valais <- fora: 25 anos 1025-1049 max 5146
+Rus de Kiev (Yaroslav, o Sábio) <- Bulgária do Volga: 25 anos 1025-1049 max 16314
+Rus de Kiev (Yaroslav, o Sábio) <- Polônia (crise dinástica e revolta pagã): 5 anos 1034-1038 max 21991
+Rus de Kiev (Yaroslav, o Sábio) <- Principado de Chernigov (Mstislav): 11 anos 1025-1035 max 10645
+Rus de Kiev (Yaroslav, o Sábio) <- fora: 25 anos 1025-1049 max 2628183
+Rügen (ranis) <- fora: 25 anos 1025-1049 max 3255
+Saaremaa (estonianos) <- fora: 25 anos 1025-1049 max 3106
+Sacro Império Romano <- Estados Papais: 25 anos 1025-1049 max 11985
+Sacro Império Romano <- Príncipe-Bispado de Trento: 23 anos 1027-1049 max 86
+Sacro Império Romano <- República de Veneza: 25 anos 1025-1049 max 87
+Sacro Império Romano <- fora: 25 anos 1025-1049 max 74403
+Sassari e senhorios genoveses (Doria e Malaspina) <- fora: 25 anos 1025-1049 max 2350
+Schleswig e Holstein (condes de Holstein) <- Reino da Dinamarca: 20 anos 1025-1049 max 4170
+Schleswig e Holstein (condes de Holstein) <- fora: 25 anos 1025-1049 max 13782
+Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 1025-1049 max 3814
+Senhorio de Camerino <- Estados Papais: 25 anos 1025-1049 max 1176
+Senhorio de Como (Rusca) <- fora: 25 anos 1025-1049 max 1382
+Senhorio de Jever <- fora: 25 anos 1025-1049 max 294
+Senhorio de Mecklemburgo <- fora: 25 anos 1025-1049 max 2581
+Senhorio de Pesaro (Malatesta) <- Estados Papais: 25 anos 1025-1049 max 268
+Senhorio de Ravena (Da Polenta) <- Estados Papais: 25 anos 1025-1049 max 708
+Shoshones <- Utes: 25 anos 1025-1049 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Canato Caracânida: 17 anos 1025-1041 max 25077
+Shughnan, Rushan e Wakhan (principados do Pamir) <- fora: 25 anos 1025-1049 max 25373
+Siquim (chefias lepchas e bhutias) <- fora: 25 anos 1025-1049 max 6590
+Siracusa e Catânia (emires muçulmanos) <- fora: 6 anos 1044-1049 max 10225
+Sobrarbe e Ribagorza (Gonzalo) <- fora: 8 anos 1035-1042 max 3474
+Suazilândia <- Povos coissãs: 25 anos 1025-1049 max 16959
+Sultanato Bahmânida <- fora: 25 anos 1025-1049 max 2749
+Sultanato Funje <- Tuaregues: 25 anos 1025-1049 max 203987
+Sultanato Funje <- fora: 25 anos 1025-1049 max 1528415
+Sultanato Merínida <- fora: 25 anos 1025-1049 max 101
+Sultanato Saadiano (Marrocos) <- fora: 25 anos 1025-1049 max 397536
+Sultanato Timúrida de Herat <- Pérsia: 25 anos 1025-1049 max 104
+Sultanato Timúrida de Herat <- fora: 25 anos 1025-1049 max 366295
+Sultanato de Banjar <- Brunei: 25 anos 1025-1049 max 248
+Sultanato de Banjar <- fora: 25 anos 1025-1049 max 350409
+Sultanato de Bengala (dinastia Ilyas Shahi) <- fora: 25 anos 1025-1049 max 16738
+Sultanato de Délhi (dinastia Lodi) <- fora: 25 anos 1025-1049 max 2919001
+Sultanato de Palembang <- fora: 25 anos 1025-1049 max 95519
+Sultanatos do Sul da Arábia <- fora: 25 anos 1025-1049 max 299072
+Tabasco (chontais) <- fora: 25 anos 1025-1049 max 47408
+Taifa de Albarracín (Banu Razin) <- fora: 25 anos 1025-1049 max 2830
+Taifa de Algeciras (hamúdidas) <- fora: 15 anos 1035-1049 max 1799
+Taifa de Almería (Banu Sumadih) <- fora: 9 anos 1041-1049 max 10946
+Taifa de Almería (Khayran) <- Califado de Córdoba: 3 anos 1025-1027 max 13569
+Taifa de Almería (Khayran) <- Taifa de Toledo: 3 anos 1025-1027 max 14101
+Taifa de Almería (Khayran) <- fora: 3 anos 1025-1027 max 22553
+Taifa de Almería (Zuhayr) <- Califado de Córdoba: 3 anos 1028-1030 max 13569
+Taifa de Almería (Zuhayr) <- Taifa de Toledo: 10 anos 1028-1037 max 14101
+Taifa de Almería (Zuhayr) <- fora: 10 anos 1028-1037 max 36220
+Taifa de Alpuente (Banu Qasim) <- Taifa de Valência: 25 anos 1025-1049 max 856
+Taifa de Alpuente (Banu Qasim) <- fora: 25 anos 1025-1049 max 380
+Taifa de Arcos <- Califado de Córdoba: 6 anos 1025-1030 max 2284
+Taifa de Arcos <- fora: 19 anos 1031-1049 max 2284
+Taifa de Badajoz (aftássidas) <- Califado de Córdoba: 1 anos 1025-1025 max 99
+Taifa de Badajoz (aftássidas) <- Taifa de Toledo: 18 anos 1025-1042 max 96
+Taifa de Badajoz (aftássidas) <- fora: 25 anos 1025-1049 max 77484
+Taifa de Carmona <- Califado de Córdoba: 6 anos 1025-1030 max 2458
+Taifa de Carmona <- fora: 19 anos 1031-1049 max 2458
+Taifa de Córdova (Banu Jahwar) <- fora: 19 anos 1031-1049 max 13673
+Taifa de Denia <- Taifa de Toledo: 18 anos 1025-1042 max 97
+Taifa de Denia <- Taifa de Valência: 25 anos 1025-1049 max 5723
+Taifa de Denia <- fora: 25 anos 1025-1049 max 4297
+Taifa de Granada (ziridas) <- Taifa de Toledo: 5 anos 1038-1042 max 97
+Taifa de Granada (ziridas) <- fora: 25 anos 1025-1049 max 24516
+Taifa de Huelva e Saltes <- Califado de Córdoba: 6 anos 1025-1030 max 887
+Taifa de Huelva e Saltes <- fora: 19 anos 1031-1049 max 887
+Taifa de Lérida (al-Muzaffar) <- Condado de Barcelona: 4 anos 1046-1049 max 745
+Taifa de Lérida (al-Muzaffar) <- fora: 4 anos 1046-1049 max 3889
+Taifa de Morón <- Califado de Córdoba: 6 anos 1025-1030 max 1384
+Taifa de Morón <- fora: 19 anos 1031-1049 max 1384
+Taifa de Málaga (hamúdidas) <- Califado de Córdoba: 6 anos 1025-1030 max 2195
+Taifa de Málaga (hamúdidas) <- fora: 25 anos 1025-1049 max 9636
+Taifa de Mértola <- fora: 11 anos 1033-1043 max 2451
+Taifa de Niebla <- Califado de Córdoba: 6 anos 1025-1030 max 3343
+Taifa de Niebla <- fora: 19 anos 1031-1049 max 3343
+Taifa de Ronda <- fora: 11 anos 1039-1049 max 2185
+Taifa de Santa Maria do Algarve <- Califado de Córdoba: 5 anos 1026-1030 max 99
+Taifa de Santa Maria do Algarve <- fora: 24 anos 1026-1049 max 2466
+Taifa de Saragoça (Banu Hud) <- Condado de Barcelona: 7 anos 1039-1045 max 745
+Taifa de Saragoça (Banu Hud) <- fora: 11 anos 1039-1049 max 29511
+Taifa de Saragoça (tujíbidas) <- Condado de Barcelona: 14 anos 1025-1038 max 745
+Taifa de Saragoça (tujíbidas) <- Taifa de Toledo: 10 anos 1025-1034 max 94
+Taifa de Saragoça (tujíbidas) <- fora: 14 anos 1025-1038 max 31193
+Taifa de Sevilha (Abu al-Qasim ibn Abbad) <- Califado de Córdoba: 6 anos 1025-1030 max 17924
+Taifa de Sevilha (Abu al-Qasim ibn Abbad) <- fora: 17 anos 1025-1041 max 19297
+Taifa de Sevilha (al-Mu'tadid) <- fora: 8 anos 1042-1049 max 29673
+Taifa de Silves (Banu Muzayn) <- fora: 23 anos 1027-1049 max 2269
+Taifa de Toledo <- fora: 18 anos 1025-1042 max 93
+Taifa de Toledo (al-Mamun) <- fora: 7 anos 1043-1049 max 72210
+Taifa de Tortosa <- Condado de Barcelona: 25 anos 1025-1049 max 653
+Taifa de Tortosa <- fora: 25 anos 1025-1049 max 3186
+Taifa de Valência <- Taifa de Toledo: 18 anos 1025-1042 max 14389
+Taifa de Valência <- fora: 25 anos 1025-1049 max 26470
+Tangutes de Dingnan (Li Deming e Li Yuanhao) <- Dinastia Liao (quitanos): 13 anos 1025-1037 max 315149
+Tangutes de Dingnan (Li Deming e Li Yuanhao) <- fora: 13 anos 1025-1037 max 483770
+Tasquente (xaibânidas) <- fora: 25 anos 1025-1049 max 13608
+Tbilisi (conselho da cidade) <- Reino da Geórgia: 25 anos 1025-1049 max 925
+Terra de Vyatka <- Bulgária do Volga: 25 anos 1025-1049 max 4443
+Terra de Vyatka <- fora: 25 anos 1025-1049 max 59684
+Terras dos Canossa (Bonifácio III) <- fora: 2 anos 1025-1026 max 7044
+Terras dos Habsburgo (Alberto I) <- fora: 25 anos 1025-1049 max 22296
+Territórios Árticos Britânicos <- T'atsaot'ine: 25 anos 1025-1049 max 214461
+Tibete (Sakya, sob os Yuan) <- fora: 25 anos 1025-1049 max 918077
+Tihama (xarifes de Abu Arish) <- fora: 25 anos 1025-1049 max 14426
+Timor Português <- fora: 25 anos 1025-1049 max 32818
+Tlaxcala <- fora: 25 anos 1025-1049 max 1871
+Tmutarakan (príncipes da Rus) <- fora: 14 anos 1036-1049 max 2096
+Toscana e Canossa (Bonifácio III) <- fora: 23 anos 1027-1049 max 20511
+Transbaikália (buriates e evenques) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 7295
+Transbaikália (buriates e evenques) <- fora: 25 anos 1025-1049 max 48687
+Trapani e Mazara (Ibn Mankut) <- fora: 6 anos 1044-1049 max 2055
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 570
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- Transbaikália (buriates e evenques): 25 anos 1025-1049 max 476
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 182
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- fora: 25 anos 1025-1049 max 734108
+Tribos da Tripolitânia e da Cirenaica <- Califado Fatímida: 25 anos 1025-1049 max 215
+Tribos da Tripolitânia e da Cirenaica <- Tuaregues: 25 anos 1025-1049 max 1843
+Tribos da Tripolitânia e da Cirenaica <- fora: 25 anos 1025-1049 max 1625510
+Tribos jurchéns <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 15045
+Tribos jurchéns <- Reino de Goryeo: 25 anos 1025-1049 max 560
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 25 anos 1025-1049 max 459209
+Tribos saarauis <- fora: 25 anos 1025-1049 max 457648
+Tribos turcomanas <- Canato Caracânida: 17 anos 1025-1041 max 66679
+Tribos turcomanas <- Pérsia: 25 anos 1025-1049 max 98
+Tribos turcomanas <- fora: 25 anos 1025-1049 max 515100
+Tribos árabes <- Califado Fatímida: 25 anos 1025-1049 max 2056
+Tribos árabes <- fora: 25 anos 1025-1049 max 837215
+Tsongkha (Gusiluo, tibetanos) <- Xia Ocidental (tangutes): 12 anos 1038-1049 max 16129
+Tsongkha (Gusiluo, tibetanos) <- fora: 25 anos 1025-1049 max 44903
+Tuaregues <- fora: 25 anos 1025-1049 max 2001219
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 25 anos 1025-1049 max 164498
+Turíngia (condes ludovíngios) <- fora: 25 anos 1025-1049 max 19839
+Ula (jurchéns) <- Tribos jurchéns: 25 anos 1025-1049 max 15869
+Wichita <- Caddo: 25 anos 1025-1049 max 103
+Xeicados da costa do Golfo Pérsico <- fora: 25 anos 1025-1049 max 681
+Xerifado de Meca (vassalo mameluco) <- Califado Fatímida: 25 anos 1025-1049 max 8235
+Xerifado de Meca (vassalo mameluco) <- fora: 25 anos 1025-1049 max 201813
+Xhosas e tembus (independentes) <- Povos coissãs: 25 anos 1025-1049 max 44004
+Xia Ocidental (tangutes) <- Dinastia Liao (quitanos): 12 anos 1038-1049 max 96456
+Xia Ocidental (tangutes) <- fora: 12 anos 1038-1049 max 23793
+Xingliao (revolta de Da Yanlin) <- Dinastia Liao (quitanos): 1 anos 1029-1029 max 33477
+Xogunato Kamakura <- fora: 25 anos 1025-1049 max 13355
+Yehe (jurchéns) <- Dinastia Liao (quitanos): 25 anos 1025-1049 max 6884
+Yehe (jurchéns) <- Tribos jurchéns: 25 anos 1025-1049 max 16282
+Áreas tribais pashtuns e Chitral <- fora: 25 anos 1025-1049 max 86428
+Índias Orientais Holandesas <- Brunei: 25 anos 1025-1049 max 619
+Índias Orientais Holandesas <- fora: 25 anos 1025-1049 max 882152
+Đại Việt (dinastia Trần) <- fora: 25 anos 1025-1049 max 154516

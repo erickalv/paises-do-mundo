@@ -74,7 +74,7 @@ corta('975-989','POL CZE DEU',adm('POL','Lower Silesian','Opole','Silesian','Les
 YAR=um('Rus de Kiev'); RUZ='RUS UKR BLR POL EST LVA'; CAU=box(36,44,40,46.2)
 corta('975-987','RUS UKR',CAU,'Khazares do Bósforo (Taman e Kerch)',[YAR])
 NOV=sorted({n for n,_,_ in divide(1150)['RUS'] if n and 'Novgorod' in n}); print('Novgorod em 1150:',NOV); NVG=unary_union([d3(n,1150,'RUS') for n in NOV]) if NOV else box(27.5,56.8,40,62)
-corta('975-976','RUS',NVG,'Novgorod (Vladimir)',[YAR]); corta('975-977',RUZ,None,'Rus de Kiev (Yaropolk I)',[YAR])
+corta('975-980','POL UKR',unary_union([bola(22.77,49.85,.55),bola(23.5,51.1,.6),bola(24.0,50.45,.5)]),'Lendianos (cidades de Cherven)',[YAR]); corta('975-976','RUS',NVG,'Novgorod (Vladimir)',[YAR]); corta('975-977',RUZ,None,'Rus de Kiev (Yaropolk I)',[YAR])
 # --- Hungria e Croácia: príncipes; o reino só na coroação do Natal de 1000
 HU_=um('Reino da Hungria'); ren('975-996',HU_,'Principado da Hungria (Géza)'); ren('997-999',HU_,'Principado da Hungria (Estêvão I)')
 # --- Itália: a Toscana de Hugo; Canossa de Adalberto Atto; Cápua, Benevento e Salerno unidos por Pandolfo Cabeça de Ferro (978-981); Salerno de Manso de Amalfi (982-983)

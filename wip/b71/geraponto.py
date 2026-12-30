@@ -55,7 +55,7 @@ muda('cem',"""1025-1043 v, 1044-1049 aj_: Tours
 muda('gales','1025-1032 dh_, 1033-1049 go_: Rhayader;Welshpool;Machynlleth;Llanidloes;Montgomery')
 # Rus: Mstislav em Chernigov e na margem esquerda do Dniepre desde a batalha de Listven (1024) até morrer (c. 1036); as cidades de Cherven polonesas de 1018 a 1031
 muda('les',"""1025-1035 cg, 1036-1049 kv: Hlukhiv;Nizhyn;Baturyn;Novhorod-Siverskyi;Sevsk;Kursk;Rylsk;Putyvl;Starodub;Zhizdra;Kirov;Chernihiv;Trubchevsk;Mglin;Pochep;Karachev;Bryansk;Sumy;Serpeisk;Mosalsk;Meshchovsk;Poltava;Lubny;Myrhorod;Hadiach;Pereiaslav
-1025-1030 b3, 1031-1049 kv: Chełm;Belz;Sokal
+1025-1030 b3, 1031-1049 kv: Chełm;Belz;Sokal;Przemyśl
 1025-1037 b3, 1038-1046 mc_, 1047-1049 b3: Warszawa;Ciechanów;Ostrołęka;Łomża;Płock;Siedlce;Rawa""")
 # Estônia: Yaroslav funda Yuryev (Tartu) em 1030
 muda('liv','1025-1029 es_, 1030-1049 kv: Tartu')

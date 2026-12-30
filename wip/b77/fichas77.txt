@@ -1245,3 +1245,5 @@ Zhedong (Liu Hanhong)|Governo militar|de Yuezhou, em Shaoxing, de Liu Hanhong, v
 Ânglia Oriental (Guthrum)|Reino|dinamarquês, de Guthrum, batizado com o nome de Athelstan|blank|Guthrum
 Ânglia Oriental (exército dinamarquês)|Território|ocupado pelos dinamarqueses, com reis anglos dependentes|blank|Kingdom of East Anglia
 Vale do Douro (fronteira pouco povoada)|Região|entre as Astúrias e o Emirado de Córdoba, sem governo seguro|blank|Repoblación
+Reino das Ilhas|Reino|dos nórdico-gaélicos, com a ilha de Man e as Hébridas, sob a soberania da Noruega ou de Dublin conforme a época|blank|Kingdom of the Isles
+Áden (Banu Ma'n)|Emirado|dos emires Banu Ma'n, senhores de Áden, de Abyan e de Lahij até os suláyidas os tirarem, em 1083|blank|Aden

@@ -332,9 +332,9 @@ tra|UZ,TJ,KG,KZ,TM|kc_|975-999|Taraz@42.9,71.37;Naryn@41.43,76.0;Talas@42.52,72.
 tra|UZ,TJ,KG,KZ,TM|sm_|975-993|Kerki@37.84,65.2
 tra|UZ,TJ,KG,KZ,TM|gz|994-999|Kerki@37.84,65.2
 tra|UZ,TJ,KG,KZ,TM|gz|999-999|Merv@37.66,62.19;Serhetabad@35.28,62.34;Murghab@38.17,73.97
-tra|UZ,TJ,KG,KZ,TM|af_|975-994|Khiva@41.38,60.36;Nukus@42.46,59.6;Turtkul@41.55,61.0
-tra|UZ,TJ,KG,KZ,TM|kw|995-999|Khiva@41.38,60.36;Nukus@42.46,59.6;Turtkul@41.55,61.0
-tra|UZ,TJ,KG,KZ,TM|kw|975-999|Urgench@41.55,60.63
+tra|UZ,TJ,KG,KZ,TM|af_|975-994|Khiva@41.38,60.36;Urgench@41.55,60.63;Turtkul@41.55,61.0
+tra|UZ,TJ,KG,KZ,TM|kw|995-999|Khiva@41.38,60.36;Urgench@41.55,60.63;Turtkul@41.55,61.0
+tra|UZ,TJ,KG,KZ,TM|kw|975-999|Nukus@42.46,59.6
 tra|UZ,TJ,KG,KZ,TM|cu|975-999|Kyzylorda@44.85,65.5;Turkistan@43.3,68.25
 tra|UZ,TJ,KG,KZ,TM|x|975-999|Khorog@37.49,71.55
 pers|IR|tr_|975-980|Tabriz@38.08,46.29;Ardabil@38.25,48.29;Khoy@38.55,44.95;Urmia@37.55,45.07;Ahar@38.47,47.07;Mahabad@36.76,45.72;Maragheh@37.39,46.24

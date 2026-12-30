@@ -17,6 +17,9 @@ O mapa de baixo dava à Suécia, à Noruega, a Novgorod e à Inglaterra terras q
 | Tír Eoghain, Tír Conaill, Airgíalla e Breifne (oeste do Ulster) | 1541, reinos gaélicos | Reino da Irlanda | Coroa irlandesa de Henrique VIII, 1542 |
 | Thomond e Desmond (oeste) | 1541, reinos gaélicos | Reino da Irlanda | A mesma |
 | Connacht | 1234, reino gaélico | Senhorio da Irlanda | Conquista de Richard de Burgh, 1235 |
+| Connemara | 1541, reinos gaélicos | Reino da Irlanda | Os Ó Flaithbheartaigh, empurrados para oeste do lago Corrib depois de 1235 |
+| Laois e montes Wicklow | 1270 a 1541, reinos gaélicos | Reino da Irlanda | Antes de 1270 estavam com os barões ingleses de Leinster; no mapa de 1300 da Wikipedia já são gaélicos. Data aproximada |
+| Resto da ilha | 1171 a 1541, Senhorio da Irlanda (Inglaterra); leste do Ulster desde 1177 | Reino da Irlanda | Henrique II desembarca em outubro de 1171; John de Courcy toma o leste do Ulster em 1177. Antes aparecia como Reino da Inglaterra ou Império Plantageneta |
 | Wirral e Chester | sempre inglesas | | Cheshire é inglesa desde o século X; o traçado de Gwynedd passava do rio Dee |
 
 Siida é a comunidade sami de caça e pastoreio. Cobrar tributo dos samis, como faziam noruegueses, birkarls suecos e Novgorod, não foi contado como governo.

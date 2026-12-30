@@ -91,7 +91,7 @@ tudo('pers','gz','975-998 sm_, 999 gz')
 muda('tra',"""975-998 sm_, 999 kc_: Bukhara;Karmana;Navoi;Olot;Uchquduq;Qarshi;Guzar;Samarkand;Shahrisabz;Panjakent;Jizzakh;Nurota
 975-995 sm_, 996-999 kc_: Guliston;Tashkent;Chirchiq;Angren;Andijan;Osh;Namangan;Kokand;Khujand;Fergana;Isfara;Batken;Jalal-Abad;Suzak
 975-989 sm_, 990-999 kc_: Shymkent;Sayram
-975-994 af_, 995-999 kw: Khiva;Turtkul;Nukus
+975-994 af_, 995-999 kw: Khiva;Turtkul;Urgench
 975-998 sm_, 999 gz: Merv;Serhetabad;Murghab;Ashgabat;Sarakhs;Quchan;Mashhad;Hisar;Bokhtar;Kulob
 975-993 sm_, 994-999 gz: Kerki;Herat;Qala-i-Naw;Shindand;Obeh;Kushk;Bala Murghab;Taloqan;Kunduz;Khost wa Fereng;Baghlan;Balkh;Mazar-i-Sharif;Khulm;Aybak;Maymana;Sheberghan;Andkhoy;Termez Leste
 975-977 bt_, 978-999 gz: Kandahar;Spin Boldak;Lashkar Gah;Tarinkot;Musa Qala;Panjwayi

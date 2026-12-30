@@ -1,0 +1,746 @@
+Abadia Principesca de Kempten <- fora: 25 anos 975-999 max 1082
+Abadia Principesca de Stavelot-Malmedy <- fora: 25 anos 975-999 max 711
+Abadia de São Brás <- fora: 25 anos 975-999 max 417
+Abissínia <- fora: 25 anos 975-999 max 1107
+Acolhuacan (Texcoco) <- fora: 25 anos 975-999 max 4315
+Ainus <- fora: 25 anos 975-999 max 4528
+Alepo (Carquia e Bakjur) <- fora: 2 anos 975-976 max 32280
+Alepo (hamdânidas) <- Império Bizantino: 4 anos 977-988 max 100
+Alepo (hamdânidas) <- fora: 23 anos 977-999 max 38507
+Alsácia (bispado de Estrasburgo, Décapole e senhorios do Sacro Império) <- fora: 25 anos 975-999 max 5497
+Altai (povos turcos e mongóis) <- fora: 25 anos 975-999 max 3296
+Andorra <- Condado de Barcelona: 25 anos 975-999 max 365
+Antiga Confederação Suíça <- fora: 25 anos 975-999 max 8541
+Aragão e Navarra (Pedro I) <- Condado de Barcelona: 25 anos 975-999 max 366
+Aragão e Navarra (Pedro I) <- Estados Papais: 25 anos 975-999 max 1932
+Aragão e Navarra (Pedro I) <- Frância Ocidental: 12 anos 975-986 max 811
+Aragão e Navarra (Pedro I) <- Reino da França: 13 anos 987-999 max 811
+Aragão e Navarra (Pedro I) <- fora: 25 anos 975-999 max 5811
+Arapaho <- Shoshones: 25 anos 975-999 max 551
+Arcebispado de Lyon <- fora: 25 anos 975-999 max 432
+Arcebispado de Magdeburgo <- fora: 25 anos 975-999 max 4942
+Arcebispado de Riga <- fora: 25 anos 975-999 max 19007
+Assentamento Oriental da Groenlândia (Noruega) <- fora: 25 anos 975-999 max 11244
+Atabegado de Samtskhe (Jaqeli) <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 6676
+Atabegado de Samtskhe (Jaqeli) <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 6676
+Atabegado de Samtskhe (Jaqeli) <- fora: 25 anos 975-999 max 14235
+Badajoz (Banu Wazir e outros) <- Califado de Córdoba: 25 anos 975-999 max 21560
+Baixo Syr Darya (cazaques e caracalpaques) <- fora: 25 anos 975-999 max 21597
+Baltistão (maqpons de Skardu) <- fora: 25 anos 975-999 max 49190
+Baronia de Vaud (Catarina de Saboia) <- fora: 25 anos 975-999 max 935
+Bashkíria (tribos bashkires) <- Bulgária do Volga: 25 anos 975-999 max 15439
+Bashkíria (tribos bashkires) <- fora: 25 anos 975-999 max 179030
+Beilhique de Túnis <- fora: 25 anos 975-999 max 157211
+Betsimisarakas, betsileos, sacalavas e outros (independentes) <- fora: 25 anos 975-999 max 525855
+Bispado de Belluno <- fora: 25 anos 975-999 max 3766
+Bispado de Dorpat <- fora: 25 anos 975-999 max 9560
+Bispado de Ösel-Wiek <- fora: 25 anos 975-999 max 5272
+Bispados de Metz, Toul e Verdun (Sacro Império) <- Ducado da Lorena: 25 anos 975-999 max 486
+Bispados de Metz, Toul e Verdun (Sacro Império) <- fora: 25 anos 975-999 max 486
+Bispados de Trento e Brixen <- fora: 25 anos 975-999 max 16238
+Brest (Inglaterra) <- fora: 25 anos 975-999 max 164
+Brunei <- fora: 25 anos 975-999 max 62189
+Butão <- fora: 25 anos 975-999 max 56311
+Cabo Verde <- fora: 25 anos 975-999 max 2386
+Caddo <- Osages: 25 anos 975-999 max 612
+Caddo <- Quapaw: 25 anos 975-999 max 102
+Cafiristão <- fora: 25 anos 975-999 max 8787
+Califado Fatímida <- Tribos árabes: 25 anos 975-999 max 423
+Califado Fatímida <- fora: 25 anos 975-999 max 204528
+Califado de Córdoba <- Condado de Barcelona: 25 anos 975-999 max 1305
+Califado de Córdoba <- fora: 25 anos 975-999 max 100226
+Canato Caracânida <- fora: 25 anos 975-999 max 1250853
+Canato Cazaque <- fora: 25 anos 975-999 max 114458
+Canato de Bukhara <- Canato Caracânida: 22 anos 975-999 max 57053
+Canato de Bukhara <- fora: 25 anos 975-999 max 322341
+Canato de Kalat <- fora: 25 anos 975-999 max 283783
+Canatos uzbeques e Badakhshan <- Canato Caracânida: 1 anos 999-999 max 3556
+Canatos uzbeques e Badakhshan <- fora: 25 anos 975-999 max 159247
+Canárias (guanches e outros povos indígenas) <- fora: 25 anos 975-999 max 4583
+Carcassonne e Béziers (Trencavel) <- Frância Ocidental: 12 anos 975-986 max 15295
+Carcassonne e Béziers (Trencavel) <- Reino da França: 13 anos 987-999 max 15295
+Carcassonne e Béziers (Trencavel) <- fora: 25 anos 975-999 max 3769
+Carlucos (vassalos dos Kara Khitai) <- fora: 25 anos 975-999 max 65629
+Caríntia e Carníola (Spanheim) <- fora: 25 anos 975-999 max 18488
+Ceilão <- fora: 25 anos 975-999 max 65707
+Ceuta e Tânger (Suqut al-Barghawati e o filho) <- fora: 25 anos 975-999 max 906
+Champa <- fora: 25 anos 975-999 max 9740
+Champa (Panduranga) <- Reino do Camboja: 25 anos 975-999 max 364
+Champa (Panduranga) <- fora: 25 anos 975-999 max 24640
+Chancas <- fora: 25 anos 975-999 max 47831
+Charruas, chanás e guaranis <- Povos indígenas: 25 anos 975-999 max 50013
+Charruas, chanás e guaranis <- fora: 25 anos 975-999 max 384962
+Chechênia e Daguestão (povos e canatos independentes) <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 92
+Chechênia e Daguestão (povos e canatos independentes) <- fora: 25 anos 975-999 max 40457
+Chefaturas ngunis (mtetwas, ndwandwes, hlubis e outras) <- Povos coissãs: 25 anos 975-999 max 79176
+Chefaturas xonas <- Povos bantos: 25 anos 975-999 max 221818
+Chefaturas xonas <- Povos coissãs: 25 anos 975-999 max 17524
+Chefias de Mindanao <- fora: 25 anos 975-999 max 52496
+Chefias malaias da península <- fora: 25 anos 975-999 max 59866
+Chetumal (província maia) <- fora: 25 anos 975-999 max 1646
+Cidade Livre Imperial de Aachen <- fora: 25 anos 975-999 max 78
+Cidade Livre Imperial de Basileia <- fora: 25 anos 975-999 max 167
+Cidade Livre Imperial de Berna <- fora: 25 anos 975-999 max 5600
+Cidade Livre Imperial de Colônia <- fora: 25 anos 975-999 max 78
+Cidade Livre Imperial de Estrasburgo <- fora: 25 anos 975-999 max 410
+Cidade Livre Imperial de Mühlhausen <- fora: 25 anos 975-999 max 78
+Cidade Livre Imperial de Nuremberg <- fora: 25 anos 975-999 max 1449
+Cidade Livre Imperial de Rothenburg <- fora: 25 anos 975-999 max 565
+Cidade Livre Imperial de Rottweil <- fora: 25 anos 975-999 max 330
+Cidade Livre Imperial de Schaffhausen <- fora: 25 anos 975-999 max 417
+Cidade Livre Imperial de Ulm <- fora: 25 anos 975-999 max 656
+Cidade Livre Imperial de Zurique <- fora: 25 anos 975-999 max 1761
+Cidade Livre de Bremen <- fora: 25 anos 975-999 max 298
+Cidade Livre de Donauwörth <- fora: 25 anos 975-999 max 82
+Cidade Livre de Hamburgo <- fora: 25 anos 975-999 max 147
+Cidade Livre de Landau <- fora: 25 anos 975-999 max 162
+Cidade Livre de Lübeck <- fora: 25 anos 975-999 max 74
+Cidade de Brunsvique <- fora: 25 anos 975-999 max 152
+Cidade de Erfurt <- fora: 25 anos 975-999 max 780
+Cidades-Estado suaílis <- fora: 25 anos 975-999 max 986
+Circuito de Guiyi (Dunhuang) <- fora: 25 anos 975-999 max 110931
+Circássia (adigues) <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 181
+Circássia (adigues) <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 181
+Circássia (adigues) <- fora: 25 anos 975-999 max 58896
+Clãs somalis <- Abissínia: 25 anos 975-999 max 270794
+Clãs somalis <- Cidades-Estado suaílis: 25 anos 975-999 max 134356
+Clãs somalis <- Povos bantos: 25 anos 975-999 max 34557
+Clãs somalis <- fora: 25 anos 975-999 max 470553
+Colhuacan <- fora: 25 anos 975-999 max 117
+Comancheria (comanches e kiowas) <- Arapaho: 25 anos 975-999 max 28671
+Comancheria (comanches e kiowas) <- Jicarilla: 25 anos 975-999 max 21699
+Comancheria (comanches e kiowas) <- Kansa: 25 anos 975-999 max 966
+Comancheria (comanches e kiowas) <- Kiowa: 25 anos 975-999 max 143267
+Comancheria (comanches e kiowas) <- Osages: 25 anos 975-999 max 1720
+Comancheria (comanches e kiowas) <- Pawnees: 25 anos 975-999 max 1255
+Comancheria (comanches e kiowas) <- Povos indígenas: 25 anos 975-999 max 4948
+Comancheria (comanches e kiowas) <- Wichita: 25 anos 975-999 max 88447
+Comancheria (comanches e kiowas) <- fora: 25 anos 975-999 max 195632
+Comuna de Milão <- fora: 25 anos 975-999 max 2996
+Comunidade Livre da Islândia <- fora: 25 anos 975-999 max 97671
+Comunidades livres de Djaro-Belokani <- fora: 25 anos 975-999 max 3431
+Condado da Holanda <- fora: 25 anos 975-999 max 7761
+Condado da Provença (Guilherme I) <- Frância Ocidental: 12 anos 975-986 max 179
+Condado da Provença (Guilherme I) <- Reino da França: 6 anos 987-992 max 179
+Condado da Provença (Guilherme I) <- fora: 18 anos 975-992 max 21036
+Condado da Provença (Guilherme II) <- Reino da França: 7 anos 993-999 max 179
+Condado da Provença (Guilherme II) <- fora: 7 anos 993-999 max 21036
+Condado da Sicília (Rogério I) <- fora: 25 anos 975-999 max 10552
+Condado de Armagnac <- Frância Ocidental: 12 anos 975-986 max 6273
+Condado de Armagnac <- Reino da França: 13 anos 987-999 max 6273
+Condado de Armagnac <- fora: 25 anos 975-999 max 1077
+Condado de Arnsberg <- fora: 25 anos 975-999 max 1005
+Condado de Barcelona <- Califado de Córdoba: 25 anos 975-999 max 8444
+Condado de Barcelona <- fora: 25 anos 975-999 max 92
+Condado de Bentheim (penhorado a Hanôver) <- fora: 25 anos 975-999 max 755
+Condado de Berg <- fora: 25 anos 975-999 max 5507
+Condado de Castela (García Fernández) <- fora: 20 anos 975-994 max 44384
+Condado de Castela (Sancho García) <- fora: 5 anos 995-999 max 41326
+Condado de Cilli <- fora: 25 anos 975-999 max 3772
+Condado de Erbach <- fora: 25 anos 975-999 max 481
+Condado de Flandres (Arnulfo II) <- Frância Ocidental: 12 anos 975-986 max 553
+Condado de Flandres (Arnulfo II) <- fora: 12 anos 975-986 max 17138
+Condado de Flandres (Balduíno IV) <- Reino da França: 13 anos 987-999 max 3868
+Condado de Flandres (Balduíno IV) <- fora: 13 anos 987-999 max 17138
+Condado de Freiburg <- fora: 25 anos 975-999 max 498
+Condado de Genebra <- fora: 25 anos 975-999 max 4560
+Condado de Gorízia <- fora: 25 anos 975-999 max 2552
+Condado de Gueldres <- fora: 25 anos 975-999 max 5875
+Condado de Hainaut (Avesnes) <- fora: 25 anos 975-999 max 4499
+Condado de Hanau <- fora: 25 anos 975-999 max 1515
+Condado de Hohenzollern <- fora: 25 anos 975-999 max 991
+Condado de Holstein-Schaumburg <- fora: 25 anos 975-999 max 1549
+Condado de Jülich <- fora: 25 anos 975-999 max 3362
+Condado de Katzenelnbogen <- fora: 25 anos 975-999 max 1115
+Condado de Luxemburgo (Henrique I) <- Ducado da Lorena: 2 anos 998-999 max 483
+Condado de Luxemburgo (Henrique I) <- fora: 2 anos 998-999 max 8462
+Condado de Luxemburgo (Sigefredo) <- Ducado da Lorena: 23 anos 975-997 max 483
+Condado de Luxemburgo (Sigefredo) <- fora: 23 anos 975-997 max 8462
+Condado de Löwenstein-Wertheim <- fora: 25 anos 975-999 max 804
+Condado de Moers (Casa de Orange) <- fora: 25 anos 975-999 max 232
+Condado de Namur <- fora: 25 anos 975-999 max 1184
+Condado de Novellara e Bagnolo <- fora: 25 anos 975-999 max 88
+Condado de Oldemburgo <- fora: 25 anos 975-999 max 2596
+Condado de Ribagorza <- Califado de Córdoba: 25 anos 975-999 max 92
+Condado de Ribagorza <- fora: 25 anos 975-999 max 1829
+Condado de Saboia <- Frância Ocidental: 12 anos 975-986 max 88
+Condado de Saboia <- Reino da França: 13 anos 987-999 max 88
+Condado de Saboia <- fora: 25 anos 975-999 max 26083
+Condado de Tecklenburg <- fora: 25 anos 975-999 max 1060
+Condado de Toulouse <- Frância Ocidental: 3 anos 975-977 max 34604
+Condado de Toulouse <- fora: 3 anos 975-977 max 1867
+Condado de Toulouse (Guilherme III) <- Frância Ocidental: 9 anos 978-986 max 34604
+Condado de Toulouse (Guilherme III) <- Reino da França: 13 anos 987-999 max 34604
+Condado de Toulouse (Guilherme III) <- fora: 22 anos 978-999 max 13985
+Condado de Württemberg <- fora: 25 anos 975-999 max 8760
+Condados de Isenburg <- fora: 25 anos 975-999 max 1266
+Condados de Sayn-Wittgenstein <- fora: 25 anos 975-999 max 546
+Condados de Solms <- fora: 25 anos 975-999 max 630
+Confederação Aq Qoyunlu <- Pérsia: 25 anos 975-999 max 1363536
+Confederação Aq Qoyunlu <- Tribos árabes: 25 anos 975-999 max 1494
+Confederação Aq Qoyunlu <- fora: 25 anos 975-999 max 792373
+Confederação Wendat (hurões) <- Povos indígenas: 25 anos 975-999 max 2116
+Crows <- Shoshones: 25 anos 975-999 max 620
+Curônios <- fora: 25 anos 975-999 max 13932
+Cápua e Benevento (Pandolfo Cabeça de Ferro) <- Estados Papais: 3 anos 975-977 max 1673
+Cápua e Benevento (Pandolfo Cabeça de Ferro) <- fora: 3 anos 975-977 max 2423
+Cápua, Benevento e Salerno (Pandolfo Cabeça de Ferro) <- Estados Papais: 3 anos 978-980 max 1673
+Cápua, Benevento e Salerno (Pandolfo Cabeça de Ferro) <- fora: 3 anos 978-980 max 5248
+Córsega (senhores da ilha) <- fora: 25 anos 975-999 max 8174
+Damasco (Alptakin) <- fora: 3 anos 975-977 max 17047
+Delfinado (João I e Humberto I) <- Frância Ocidental: 12 anos 975-986 max 176
+Delfinado (João I e Humberto I) <- Reino da França: 13 anos 987-999 max 176
+Delfinado (João I e Humberto I) <- fora: 25 anos 975-999 max 13052
+Despotado da Dobruja <- fora: 25 anos 975-999 max 18588
+Dinastia Liao (quitanos) <- Reino de Goryeo: 25 anos 975-999 max 33839
+Dinastia Liao (quitanos) <- Tribos jurchéns: 25 anos 975-999 max 31868
+Dinastia Liao (quitanos) <- fora: 25 anos 975-999 max 811576
+Dinastia Song (norte) <- Dinastia Liao (quitanos): 25 anos 975-999 max 101991
+Dinastia Song (norte) <- fora: 25 anos 975-999 max 2757978
+Distrito comum russo-norueguês (Pasvik e Petchenga) <- fora: 25 anos 975-999 max 8392
+Ducado da Baviera (Henrique II, o Briguento) <- fora: 11 anos 975-994 max 47726
+Ducado da Baviera (Henrique III) <- fora: 2 anos 983-984 max 47726
+Ducado da Baviera (Henrique IV, futuro imperador) <- fora: 5 anos 995-999 max 47726
+Ducado da Baviera (Oto I da Suábia) <- fora: 7 anos 976-982 max 47726
+Ducado da Boêmia <- fora: 25 anos 975-999 max 54590
+Ducado da Bretanha (Alano) <- Reino da França: 2 anos 988-989 max 167
+Ducado da Bretanha (Alano) <- fora: 2 anos 988-989 max 32238
+Ducado da Bretanha (Conan I) <- Reino da França: 2 anos 990-991 max 167
+Ducado da Bretanha (Conan I) <- fora: 2 anos 990-991 max 32238
+Ducado da Bretanha (Godofredo I) <- Reino da França: 8 anos 992-999 max 167
+Ducado da Bretanha (Godofredo I) <- fora: 8 anos 992-999 max 32238
+Ducado da Bretanha (Guerech) <- Frância Ocidental: 6 anos 981-986 max 167
+Ducado da Bretanha (Guerech) <- Reino da França: 1 anos 987-987 max 167
+Ducado da Bretanha (Guerech) <- fora: 7 anos 981-987 max 32238
+Ducado da Bretanha (Hoël I) <- Frância Ocidental: 6 anos 975-980 max 167
+Ducado da Bretanha (Hoël I) <- fora: 6 anos 975-980 max 32238
+Ducado da Lorena <- fora: 25 anos 975-999 max 3499
+Ducado da Masóvia <- fora: 25 anos 975-999 max 8091
+Ducado de Amalfi <- fora: 25 anos 975-999 max 188
+Ducado de Bar <- Ducado da Lorena: 25 anos 975-999 max 3019
+Ducado de Brabante (Henrique I) <- fora: 25 anos 975-999 max 10861
+Ducado de Cleves e condado de Mark <- fora: 25 anos 975-999 max 4012
+Ducado de Filipópolis (Império Latino) <- fora: 25 anos 975-999 max 2200
+Ducado de Guastalla <- fora: 25 anos 975-999 max 88
+Ducado de Holstein (Dinamarca) <- fora: 25 anos 975-999 max 147
+Ducado de Massa e Carrara <- fora: 25 anos 975-999 max 178
+Ducado de Mirandola <- fora: 25 anos 975-999 max 88
+Ducado de Nápoles <- fora: 25 anos 975-999 max 749
+Ducado de Oświęcim <- fora: 25 anos 975-999 max 637
+Ducado de Saxe-Lauenburgo <- fora: 25 anos 975-999 max 1544
+Ducado de Urbino <- Estados Papais: 25 anos 975-999 max 3224
+Ducado de Urbino <- fora: 25 anos 975-999 max 630
+Egito (eialete otomano) <- fora: 25 anos 975-999 max 2185
+Ehrenbreitstein (guarnição francesa) <- fora: 25 anos 975-999 max 79
+Eleitorado da Saxônia (ascânios) <- fora: 25 anos 975-999 max 3832
+Eleitorado de Colônia <- fora: 25 anos 975-999 max 6451
+Eleitorado de Mogúncia <- fora: 25 anos 975-999 max 8151
+Eleitorado de Tréveris <- fora: 25 anos 975-999 max 5893
+Emirado da Sicília (cálbidas) <- fora: 25 anos 975-999 max 25038
+Emirado de Bani Khalid (Hasa e Qatif) <- fora: 25 anos 975-999 max 16855
+Emirado de Tbilisi <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 3157
+Emirado de Tbilisi <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 3157
+Emirado de Tbilisi <- fora: 3 anos 975-977 max 3157
+Emirados mouros (Trarza, Brakna e Tagant) <- fora: 25 anos 975-999 max 35848
+Estado da Ordem Teutônica <- fora: 25 anos 975-999 max 33624
+Estados Karenni <- fora: 25 anos 975-999 max 11349
+Estados Papais <- fora: 25 anos 975-999 max 1773
+Estados Shan <- Reino de Dali: 25 anos 975-999 max 110
+Estados Shan <- fora: 25 anos 975-999 max 172237
+Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros) <- fora: 25 anos 975-999 max 11517
+Estônia (Dinamarca) <- fora: 25 anos 975-999 max 10894
+Flathead <- Shoshones: 25 anos 975-999 max 87
+Fox <- Ojíbuas: 25 anos 975-999 max 175
+Fox <- Povos indígenas: 25 anos 975-999 max 1066
+Franco-Condado (Alberico II de Mâcon) <- Frância Ocidental: 7 anos 975-981 max 84
+Franco-Condado (Alberico II de Mâcon) <- fora: 7 anos 975-981 max 14741
+Franco-Condado (Otão Guilherme) <- Frância Ocidental: 5 anos 982-986 max 84
+Franco-Condado (Otão Guilherme) <- Reino da França: 13 anos 987-999 max 84
+Franco-Condado (Otão Guilherme) <- fora: 18 anos 982-999 max 14741
+Frância Ocidental <- Ducado da Lorena: 12 anos 975-986 max 3092
+Frância Ocidental <- fora: 12 anos 975-986 max 48365
+Frísia (governo do duque da Saxônia) <- fora: 25 anos 975-999 max 3724
+Fujiwara do Norte (Hiraizumi) <- fora: 25 anos 975-999 max 66097
+Galloway (senhores gaélico-nórdicos) <- Reino da Escócia: 25 anos 975-999 max 2063
+Galloway (senhores gaélico-nórdicos) <- Reino de Strathclyde (Alt Clud): 25 anos 975-999 max 71
+Gazária (colônias genovesas) <- fora: 25 anos 975-999 max 1486
+Grande Perm <- Bulgária do Volga: 25 anos 975-999 max 909
+Grande Perm <- fora: 25 anos 975-999 max 132905
+Groenlândia (inuítes; reivindicada pela Dinamarca-Noruega) <- fora: 25 anos 975-999 max 2102105
+Groninga e Ommelanden <- fora: 25 anos 975-999 max 2449
+Grão-Ducado da Lituânia <- fora: 25 anos 975-999 max 229229
+Grão-Principado de Moscou <- Bulgária do Volga: 25 anos 975-999 max 4180
+Grão-Principado de Moscou <- fora: 25 anos 975-999 max 55111
+Grão-Principado de Riazã <- Bulgária do Volga: 25 anos 975-999 max 6761
+Grão-Principado de Riazã <- fora: 25 anos 975-999 max 80647
+Guiena (Inglaterra) <- Frância Ocidental: 12 anos 975-986 max 2603
+Guiena (Inglaterra) <- Reino da França: 13 anos 987-999 max 2603
+Guiena (Inglaterra) <- fora: 25 anos 975-999 max 19214
+Hada (jurchéns) <- Dinastia Liao (quitanos): 25 anos 975-999 max 1284
+Hada (jurchéns) <- Tribos jurchéns: 25 anos 975-999 max 914
+Hariphunchai <- fora: 25 anos 975-999 max 18465
+Hevélios <- fora: 17 anos 983-999 max 7226
+Ho-Chunks (winnebagos) <- Povos indígenas: 25 anos 975-999 max 715
+Hoifa (jurchéns) <- Tribos jurchéns: 25 anos 975-999 max 6011
+Häme (tavastianos) <- fora: 25 anos 975-999 max 35776
+Ilhas Andamão e Nicobar (povos indígenas) <- fora: 25 anos 975-999 max 4857
+Illinois (illiniwek) <- Dakotas (santees): 25 anos 975-999 max 273
+Illinois (illiniwek) <- Iowa: 25 anos 975-999 max 929
+Illinois (illiniwek) <- Povos indígenas: 25 anos 975-999 max 3501
+Illinois (illiniwek) <- fora: 25 anos 975-999 max 2197
+Império Almorávida (Yusuf ibn Tashfin) <- Califado de Córdoba: 25 anos 975-999 max 5851
+Império Almorávida (Yusuf ibn Tashfin) <- fora: 25 anos 975-999 max 100
+Império Bizantino <- fora: 25 anos 975-999 max 208706
+Império Mogol <- fora: 25 anos 975-999 max 109418
+Império Mongol <- Bulgária do Volga: 25 anos 975-999 max 25884
+Império Mongol <- Canato Caracânida: 1 anos 999-999 max 15053
+Império Mongol <- Dinastia Liao (quitanos): 25 anos 975-999 max 393117
+Império Mongol <- Tribos jurchéns: 25 anos 975-999 max 168
+Império Mongol <- fora: 25 anos 975-999 max 1134656
+Império Otomano <- Império Bizantino: 25 anos 975-999 max 615779
+Império Otomano <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 3245
+Império Otomano <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 3245
+Império Otomano <- Tribos árabes: 25 anos 975-999 max 118
+Império Otomano <- fora: 25 anos 975-999 max 433693
+Império Tepaneca (Azcapotzalco) <- fora: 25 anos 975-999 max 4449
+Império de Gana <- fora: 25 anos 975-999 max 45332
+Império de Niceia <- Império Bizantino: 4 anos 977-988 max 94
+Império de Niceia <- fora: 25 anos 975-999 max 642
+Irmãos Livônios da Espada <- fora: 25 anos 975-999 max 44400
+Jarais (Reis do Fogo e da Água) <- fora: 25 anos 975-999 max 35862
+Jaru <- Ngarti: 25 anos 975-999 max 468
+Juizado de Arborea <- fora: 25 anos 975-999 max 473
+Juizado de Cagliari <- fora: 25 anos 975-999 max 5846
+Julgado de Arborea <- fora: 25 anos 975-999 max 4659
+Jurchéns (clãs do Yalu) <- Dinastia Liao (quitanos): 19 anos 975-993 max 95
+Jurchéns (clãs do Yalu) <- Reino de Goryeo: 19 anos 975-993 max 24661
+Jurchéns (clãs tributários dos Liao) <- Reino de Goryeo: 25 anos 975-999 max 3222
+Jurchéns (clãs tributários dos Liao) <- Tribos jurchéns: 25 anos 975-999 max 251006
+Jurchéns (clãs tributários dos Liao) <- fora: 25 anos 975-999 max 92043
+Jämtland <- fora: 25 anos 975-999 max 53855
+Karategin e Darvaz (principados independentes) <- Canato Caracânida: 25 anos 975-999 max 7955
+Karategin e Darvaz (principados independentes) <- fora: 24 anos 975-998 max 19100
+Kedah, Kelantan e Terengganu (tributários do Sião) <- fora: 25 anos 975-999 max 38742
+Kham (rei de Beri e outros) <- Reino de Dali: 25 anos 975-999 max 218
+Kham (rei de Beri e outros) <- fora: 25 anos 975-999 max 254340
+Kharan e Chagai (chefes balúchis) <- fora: 25 anos 975-999 max 48502
+Khazares do Bósforo (Taman e Kerch) <- fora: 13 anos 975-987 max 2096
+Kija <- Ngarinyin: 25 anos 975-999 max 238
+Kokonor (mongóis) <- fora: 25 anos 975-999 max 619490
+Krk (Frangipani) <- fora: 25 anos 975-999 max 350
+Kukatja <- Pintupi: 25 anos 975-999 max 694
+Kunja <- Kooma: 25 anos 975-999 max 327
+Lendianos (cidades de Cherven) <- fora: 6 anos 975-980 max 25813
+Liangzhou (tibetanos) <- fora: 25 anos 975-999 max 30937
+Liga de Mayapan <- fora: 25 anos 975-999 max 201771
+Marca Oriental (Burcardo) <- fora: 1 anos 975-975 max 35849
+Marca da Estíria (Marcuardo de Eppenstein) <- fora: 25 anos 975-999 max 16231
+Marca da Toscana (Hugo) <- fora: 25 anos 975-999 max 13467
+Marca da Áustria (Henrique I) <- fora: 6 anos 994-999 max 35849
+Marca da Áustria (Leopoldo I) <- fora: 18 anos 976-993 max 35849
+Marca de Meissen (Ecardo I) <- fora: 15 anos 985-999 max 17063
+Marca de Meissen (Rikdag) <- fora: 6 anos 979-984 max 17063
+Marca de Meissen (Tietmar) <- fora: 4 anos 975-978 max 17063
+Marca do Norte <- fora: 25 anos 975-999 max 32308
+Mardu <- Pintupi: 25 anos 975-999 max 455
+Margraviato de Baden <- fora: 25 anos 975-999 max 2622
+Margraviato de Brandemburgo-Ansbach (com Kulmbach) <- fora: 25 anos 975-999 max 7695
+Marquesado de Ferrara <- Estados Papais: 25 anos 975-999 max 2906
+Marquesado de Ferrara <- fora: 25 anos 975-999 max 1492
+Marquesado de Monferrato (Aleramici) <- fora: 25 anos 975-999 max 2640
+Marquesado de Saluzzo <- fora: 25 anos 975-999 max 881
+Marquesado de Saluzzo (França) <- fora: 25 anos 975-999 max 1853
+Menomini <- Povos indígenas: 25 anos 975-999 max 260
+Mirning <- Povos aborígenes: 25 anos 975-999 max 24196
+Mirning <- Wirangu: 25 anos 975-999 max 106
+Missouri <- Osages: 25 anos 975-999 max 194
+Moray (mormaers) <- Reino da Escócia: 25 anos 975-999 max 4802
+Mosul (uqáilidas) <- fora: 25 anos 975-999 max 152025
+Muruwari <- Kooma: 25 anos 975-999 max 4241
+Naimanes <- Altai (povos turcos e mongóis): 25 anos 975-999 max 638
+Naimanes <- fora: 25 anos 975-999 max 339745
+Nepal <- fora: 25 anos 975-999 max 148554
+Neutros (attawandarons) <- Povos indígenas: 25 anos 975-999 max 15537
+Ngatatjara <- Pintupi: 25 anos 975-999 max 113
+Nizaris da Síria (Masyaf) <- fora: 25 anos 975-999 max 608
+Noruega (Haakon Jarl) <- Reino da Suécia: 20 anos 975-994 max 2437
+Noruega (Haakon Jarl) <- fora: 20 anos 975-994 max 294842
+Nova Zelândia (maoris) <- fora: 25 anos 975-999 max 257934
+Novgorod (Vladimir) <- fora: 2 anos 975-976 max 1607911
+Obotritas (Mstislav) <- fora: 5 anos 995-999 max 14960
+Obotritas (Mstivoj) <- fora: 20 anos 975-994 max 14960
+Oirates (dörbetes, torgutes, khoshut e zungares) <- Altai (povos turcos e mongóis): 25 anos 975-999 max 120076
+Oirates (dörbetes, torgutes, khoshut e zungares) <- fora: 25 anos 975-999 max 225217
+Omaha <- Povos indígenas: 25 anos 975-999 max 184
+Omã (nabânidas; costa do Reino de Ormuz) <- Xeicados da costa do Golfo Pérsico: 20 anos 980-999 max 669
+Omã (nabânidas; costa do Reino de Ormuz) <- fora: 25 anos 975-999 max 310870
+Ordem Teutônica <- fora: 25 anos 975-999 max 810
+Ossétia (sociedades das montanhas) <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 91
+Ossétia (sociedades das montanhas) <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 91
+Ossétia (sociedades das montanhas) <- fora: 25 anos 975-999 max 6170
+Oto <- Povos indígenas: 25 anos 975-999 max 94
+Pahang (sob o Sião) <- fora: 25 anos 975-999 max 35859
+Paiutes do norte <- Shoshones: 25 anos 975-999 max 1084
+Patriarcado de Aquileia <- República de Veneza: 25 anos 975-999 max 173
+Patriarcado de Aquileia <- fora: 25 anos 975-999 max 6005
+Pechenegues <- fora: 25 anos 975-999 max 94760
+Pechenegues e torques (estepe) <- Bulgária do Volga: 25 anos 975-999 max 98998
+Pechenegues e torques (estepe) <- fora: 25 anos 975-999 max 934562
+Piemonte (Saboia-Acaia) <- fora: 25 anos 975-999 max 3154
+Pintupi <- Doolboong/Miriwoong: 25 anos 975-999 max 596
+Pintupi <- Povos aborígenes: 25 anos 975-999 max 3564
+Polônia (Boleslau I, o Bravo) <- Ducado da Boêmia: 7 anos 992-998 max 2882
+Polônia (Boleslau I, o Bravo) <- fora: 8 anos 992-999 max 232704
+Polônia (Mieszko I) <- Ducado da Boêmia: 2 anos 990-991 max 2882
+Polônia (Mieszko I) <- fora: 17 anos 975-991 max 229664
+Polônia (Venceslau II e III da Boêmia) <- fora: 25 anos 975-999 max 34801
+Pomerânios (sem duque conhecido) <- fora: 25 anos 975-999 max 4468
+Povos aborígenes <- Doolboong/Miriwoong: 25 anos 975-999 max 8473
+Povos aborígenes <- Gurindji: 25 anos 975-999 max 118
+Povos aborígenes <- Ngarti: 25 anos 975-999 max 20128
+Povos aborígenes <- Pintupi: 25 anos 975-999 max 68412
+Povos aborígenes <- Warlpiri: 25 anos 975-999 max 118
+Povos aborígenes da Tasmânia <- Povos aborígenes: 25 anos 975-999 max 5343
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- Shoshones: 25 anos 975-999 max 354
+Povos algonquinos do litoral (powhatans, narragansetts, abenakis e outros) <- fora: 25 anos 975-999 max 416642
+Povos bantos <- Cidades-Estado suaílis: 25 anos 975-999 max 365
+Povos bantos <- Povos coissãs: 25 anos 975-999 max 97020
+Povos bantos <- fora: 25 anos 975-999 max 382781
+Povos coissãs <- Povos bantos: 25 anos 975-999 max 357828
+Povos da Guiana (caribes, aruaques e outros) <- Povos indígenas: 25 anos 975-999 max 119267
+Povos da Guiana (caribes, aruaques e outros) <- fora: 25 anos 975-999 max 109872
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Altai (povos turcos e mongóis): 25 anos 975-999 max 12454
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Dinastia Liao (quitanos): 25 anos 975-999 max 162
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- Transbaikália (buriates e evenques): 25 anos 975-999 max 289299
+Povos da Sibéria (evenques, iacutos, samoiedos e outros) <- fora: 25 anos 975-999 max 2844145
+Povos das Carolinas (tuscaroras, catawbas, cusabos e outros) <- fora: 25 anos 975-999 max 252320
+Povos das colinas do nordeste da Índia (nagas, mizos, garos, abors e outros) <- fora: 25 anos 975-999 max 142075
+Povos do Amur (daures, solons e jurchéns do leste) <- Dinastia Liao (quitanos): 25 anos 975-999 max 187717
+Povos do Amur (daures, solons e jurchéns do leste) <- Transbaikália (buriates e evenques): 25 anos 975-999 max 389
+Povos do Amur (daures, solons e jurchéns do leste) <- Tribos jurchéns: 25 anos 975-999 max 307131
+Povos do Amur (daures, solons e jurchéns do leste) <- fora: 25 anos 975-999 max 732370
+Povos do Amur (daurs, evenques e nanais) <- Dinastia Liao (quitanos): 25 anos 975-999 max 74
+Povos do Amur (daurs, evenques e nanais) <- Transbaikália (buriates e evenques): 25 anos 975-999 max 15074
+Povos do Amur (daurs, evenques e nanais) <- Tribos jurchéns: 25 anos 975-999 max 74
+Povos do Amur (daurs, evenques e nanais) <- fora: 25 anos 975-999 max 65410
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Abissínia: 25 anos 975-999 max 134110
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- Povos bantos: 25 anos 975-999 max 1483
+Povos do alto Nilo (dincas, nueres, chilucos e outros) <- fora: 25 anos 975-999 max 654912
+Povos e chefias da África Central <- Povos bantos: 25 anos 975-999 max 651569
+Povos e chefias da África Central <- Tuaregues: 25 anos 975-999 max 849693
+Povos e chefias da África Central <- fora: 25 anos 975-999 max 880622
+Povos e chefias da África Ocidental <- Povos bantos: 25 anos 975-999 max 70053
+Povos e chefias da África Ocidental <- Tuaregues: 25 anos 975-999 max 867867
+Povos e chefias da África Ocidental <- fora: 25 anos 975-999 max 2804258
+Povos e chefias da África Oriental <- Cidades-Estado suaílis: 25 anos 975-999 max 133626
+Povos e chefias da África Oriental <- Povos bantos: 25 anos 975-999 max 1473745
+Povos e chefias da África Oriental <- fora: 25 anos 975-999 max 166253
+Povos indígenas <- Caddo: 25 anos 975-999 max 7378
+Povos indígenas <- Eyaq: 25 anos 975-999 max 11121
+Povos indígenas <- Kiowa: 25 anos 975-999 max 5573
+Povos indígenas <- Osages: 25 anos 975-999 max 53920
+Povos indígenas <- Povos atabascanos: 25 anos 975-999 max 330298
+Povos indígenas <- Shoshones: 25 anos 975-999 max 76474
+Povos indígenas <- fora: 25 anos 975-999 max 1106375
+Povos indígenas de Taiwan <- fora: 25 anos 975-999 max 35277
+Povos indígenas do interior da América do Norte <- Aaniiih: 25 anos 975-999 max 4563
+Povos indígenas do interior da América do Norte <- Assiniboines: 25 anos 975-999 max 236436
+Povos indígenas do interior da América do Norte <- Caddo: 25 anos 975-999 max 29415
+Povos indígenas do interior da América do Norte <- Dakotas (santees): 25 anos 975-999 max 21285
+Povos indígenas do interior da América do Norte <- Illinois (illiniwek): 25 anos 975-999 max 79297
+Povos indígenas do interior da América do Norte <- Iowa: 25 anos 975-999 max 74341
+Povos indígenas do interior da América do Norte <- Menomini: 25 anos 975-999 max 26523
+Povos indígenas do interior da América do Norte <- Nakotas (yanktons): 25 anos 975-999 max 30642
+Povos indígenas do interior da América do Norte <- Ojíbuas: 25 anos 975-999 max 469527
+Povos indígenas do interior da América do Norte <- Osages: 25 anos 975-999 max 120317
+Povos indígenas do interior da América do Norte <- Povos indígenas: 25 anos 975-999 max 512394
+Povos indígenas do interior da América do Norte <- Pés-Pretos: 25 anos 975-999 max 8390
+Povos indígenas do interior da América do Norte <- Quapaw: 25 anos 975-999 max 23490
+Povos indígenas do interior da América do Norte <- Shoshones: 25 anos 975-999 max 72691
+Povos indígenas do interior da América do Norte <- T'atsaot'ine: 25 anos 975-999 max 716867
+Povos indígenas do interior da América do Norte <- fora: 25 anos 975-999 max 2910247
+Povos papuas <- fora: 25 anos 975-999 max 7486
+Povos sothos e tswanas <- Povos coissãs: 25 anos 975-999 max 422139
+Povos tswanas e coranas <- Povos coissãs: 25 anos 975-999 max 127030
+Prebostado de Berchtesgaden <- fora: 25 anos 975-999 max 418
+Prebostado de Ellwangen <- fora: 25 anos 975-999 max 976
+Principado da Frísia Oriental <- fora: 25 anos 975-999 max 3028
+Principado da Hungria (Estêvão I) <- Ducado da Boêmia: 2 anos 997-998 max 163
+Principado da Hungria (Estêvão I) <- fora: 3 anos 997-999 max 333497
+Principado da Hungria (Géza) <- Ducado da Boêmia: 22 anos 975-996 max 163
+Principado da Hungria (Géza) <- fora: 22 anos 975-996 max 333334
+Principado da Valáquia <- fora: 25 anos 975-999 max 74843
+Principado da Zeta (Crnojević) <- fora: 25 anos 975-999 max 457
+Principado de Anhalt <- fora: 25 anos 975-999 max 2680
+Principado de Brunsvique-Wolfenbüttel <- fora: 25 anos 975-999 max 3424
+Principado de Calenberg-Göttingen <- fora: 25 anos 975-999 max 5624
+Principado de Cápua (Ademar) <- Estados Papais: 1 anos 999-999 max 1673
+Principado de Cápua (Ademar) <- fora: 1 anos 999-999 max 2423
+Principado de Cápua (Laidolfo) <- Estados Papais: 6 anos 993-998 max 1673
+Principado de Cápua (Laidolfo) <- fora: 6 anos 993-998 max 2423
+Principado de Cápua (Landenolfo II) <- Estados Papais: 11 anos 982-992 max 1673
+Principado de Cápua (Landenolfo II) <- fora: 11 anos 982-992 max 2423
+Principado de Cápua (Landolfo IV) <- Estados Papais: 1 anos 981-981 max 1673
+Principado de Cápua (Landolfo IV) <- fora: 1 anos 981-981 max 2423
+Principado de Fürstenberg <- fora: 25 anos 975-999 max 1825
+Principado de Grubenhagen <- fora: 25 anos 975-999 max 1458
+Principado de Hohenlohe <- fora: 25 anos 975-999 max 970
+Principado de Leiningen <- fora: 25 anos 975-999 max 242
+Principado de Lippe <- fora: 25 anos 975-999 max 1068
+Principado de Lüneburg (Otão II) <- fora: 25 anos 975-999 max 12637
+Principado de Montbéliard <- fora: 25 anos 975-999 max 167
+Principado de Murom <- fora: 25 anos 975-999 max 4554
+Principado de Neuchâtel <- fora: 25 anos 975-999 max 760
+Principado de Orange <- fora: 25 anos 975-999 max 266
+Principado de Reuss-Gera (linha mais nova) <- fora: 25 anos 975-999 max 1100
+Principado de Reuss-Greiz (linha mais velha) <- fora: 25 anos 975-999 max 157
+Principado de Salerno (Gisolfo I) <- fora: 3 anos 975-977 max 2825
+Principado de Salerno (Guaimar III) <- fora: 1 anos 999-999 max 2825
+Principado de Salerno (João II) <- fora: 16 anos 983-998 max 2825
+Principado de Salerno (Manso de Amalfi) <- fora: 2 anos 981-982 max 2825
+Principado de Salm-Salm <- Ducado da Lorena: 25 anos 975-999 max 164
+Principado de Salm-Salm <- fora: 25 anos 975-999 max 82
+Principado de Schwarzburg-Rudolstadt <- fora: 25 anos 975-999 max 1170
+Principado de Schwarzburg-Sondershausen <- fora: 25 anos 975-999 max 1013
+Principado de Sedan <- Frância Ocidental: 12 anos 975-986 max 321
+Principado de Sedan <- Reino da França: 13 anos 987-999 max 321
+Principado de Smolensk <- fora: 25 anos 975-999 max 2527
+Principado de Waldeck <- fora: 25 anos 975-999 max 1162
+Principado-Arcebispado de Salzburgo <- fora: 25 anos 975-999 max 10577
+Principado-Bispado da Basileia <- fora: 25 anos 975-999 max 1512
+Principado-Bispado de Augsburgo <- fora: 25 anos 975-999 max 3235
+Principado-Bispado de Bamberg <- fora: 25 anos 975-999 max 3509
+Principado-Bispado de Constança <- fora: 25 anos 975-999 max 500
+Principado-Bispado de Eichstätt <- fora: 25 anos 975-999 max 1219
+Principado-Bispado de Espira <- fora: 25 anos 975-999 max 729
+Principado-Bispado de Estrasburgo <- fora: 25 anos 975-999 max 740
+Principado-Bispado de Freising <- fora: 25 anos 975-999 max 584
+Principado-Bispado de Fulda <- fora: 25 anos 975-999 max 2049
+Principado-Bispado de Halberstadt <- fora: 25 anos 975-999 max 2451
+Principado-Bispado de Hildesheim <- fora: 25 anos 975-999 max 1828
+Principado-Bispado de Lausanne <- fora: 25 anos 975-999 max 170
+Principado-Bispado de Liège <- fora: 25 anos 975-999 max 6296
+Principado-Bispado de Minden <- fora: 25 anos 975-999 max 1211
+Principado-Bispado de Münster <- fora: 25 anos 975-999 max 10678
+Principado-Bispado de Osnabrück <- fora: 25 anos 975-999 max 2647
+Principado-Bispado de Paderborn <- fora: 25 anos 975-999 max 2458
+Principado-Bispado de Passau <- fora: 25 anos 975-999 max 1145
+Principado-Bispado de Ratisbona <- fora: 25 anos 975-999 max 244
+Principado-Bispado de Utrecht <- fora: 25 anos 975-999 max 7161
+Principado-Bispado de Worms <- fora: 25 anos 975-999 max 80
+Principado-Bispado de Würzburg <- fora: 25 anos 975-999 max 6213
+Principados de Nassau <- fora: 25 anos 975-999 max 5168
+Principados de Oettingen <- fora: 25 anos 975-999 max 897
+Principados laos (Muang Sua e Muang Phuan) <- Reino de Dali: 25 anos 975-999 max 230
+Principados laos (Muang Sua e Muang Phuan) <- Reino do Camboja: 25 anos 975-999 max 120
+Principados laos (Muang Sua e Muang Phuan) <- fora: 25 anos 975-999 max 326296
+Principados laos (Muang Sua e Muang Phuan) <- Đại Cồ Việt (dinastia Đinh): 5 anos 975-979 max 1050
+Principados laos (Muang Sua e Muang Phuan) <- Đại Việt (dinastia Lê anterior): 20 anos 980-999 max 1050
+Prosek (Dobromir Crisos) <- Império Bizantino: 25 anos 975-999 max 93
+Prosek (Dobromir Crisos) <- fora: 25 anos 975-999 max 7335
+Príncipe-Arcebispado de Bremen e Príncipe-Bispado de Verden <- fora: 25 anos 975-999 max 6585
+Príncipe-Bispado de Montenegro <- fora: 25 anos 975-999 max 2827
+Príncipe-Bispado de Trento <- fora: 25 anos 975-999 max 5837
+Puelmapu (mapuches, ranqueles e tehuelches) <- Povos indígenas: 25 anos 975-999 max 20586
+Puelmapu (mapuches, ranqueles e tehuelches) <- fora: 25 anos 975-999 max 1455064
+Pérsia <- fora: 25 anos 975-999 max 2122
+Pés-Pretos <- Shoshones: 25 anos 975-999 max 610
+Quapaw <- Povos indígenas: 25 anos 975-999 max 100
+Quimaques, quipchaques e oguzes (estepe) <- Altai (povos turcos e mongóis): 25 anos 975-999 max 5873
+Quimaques, quipchaques e oguzes (estepe) <- Bulgária do Volga: 25 anos 975-999 max 44756
+Quimaques, quipchaques e oguzes (estepe) <- Canato Caracânida: 1 anos 999-999 max 5508
+Quimaques, quipchaques e oguzes (estepe) <- fora: 25 anos 975-999 max 2341512
+Quirguizes do Ienissei (tributários do Canato Zungar) <- fora: 25 anos 975-999 max 89952
+Quirguizes do Pamir Oriental <- Canato Caracânida: 25 anos 975-999 max 35866
+Quirguizes do Pamir Oriental <- fora: 25 anos 975-999 max 98
+Quirguizes do norte (vale do Chu e Issyk-Kul) <- fora: 21 anos 975-995 max 3517
+Reino Ahom (Assam) <- fora: 25 anos 975-999 max 46134
+Reino Chahamana de Sakambhari <- fora: 25 anos 975-999 max 136877
+Reino Chimú <- fora: 25 anos 975-999 max 81390
+Reino Haféssida de Túnis <- fora: 25 anos 975-999 max 1032
+Reino Pondo (Pondolândia) <- Povos coissãs: 25 anos 975-999 max 9636
+Reino Purépecha (Michoacán) <- fora: 25 anos 975-999 max 85871
+Reino Tonga (Maputaland) <- Povos coissãs: 25 anos 975-999 max 6501
+Reino Uigur de Ganzhou <- Dinastia Liao (quitanos): 25 anos 975-999 max 87494
+Reino Uigur de Ganzhou <- fora: 25 anos 975-999 max 70900
+Reino Uigur de Qocho <- fora: 25 anos 975-999 max 429224
+Reino Zianida de Tlemcen <- fora: 25 anos 975-999 max 201
+Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II) <- fora: 16 anos 978-993 max 15246
+Reino da Abecásia (Bagrat III) e Ibéria (Gurgen) <- fora: 6 anos 994-999 max 15246
+Reino da Abecásia (Teodósio III) <- fora: 3 anos 975-977 max 59497
+Reino da Borgonha (Conrado, o Pacífico) <- fora: 18 anos 975-992 max 863
+Reino da Borgonha (Rodolfo III) <- fora: 7 anos 993-999 max 863
+Reino da Caquétia e Herécia <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 10724
+Reino da Caquétia e Herécia <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 10724
+Reino da Caquétia e Herécia <- fora: 25 anos 975-999 max 10817
+Reino da Dinamarca <- Reino da Suécia: 25 anos 975-999 max 8361
+Reino da Dinamarca <- fora: 25 anos 975-999 max 231
+Reino da Escócia <- fora: 25 anos 975-999 max 4285
+Reino da França <- Ducado da Lorena: 13 anos 987-999 max 3092
+Reino da França <- fora: 13 anos 987-999 max 52993
+Reino da Inglaterra (Eduardo, o Mártir) <- Reino da Escócia: 3 anos 975-977 max 3505
+Reino da Inglaterra (Eduardo, o Mártir) <- Reino de Strathclyde (Alt Clud): 3 anos 975-977 max 850
+Reino da Inglaterra (Eduardo, o Mártir) <- fora: 3 anos 975-977 max 144749
+Reino da Inglaterra (Etelredo II) <- Reino da Escócia: 22 anos 978-999 max 3505
+Reino da Inglaterra (Etelredo II) <- Reino de Strathclyde (Alt Clud): 22 anos 978-999 max 850
+Reino da Inglaterra (Etelredo II) <- fora: 22 anos 978-999 max 144749
+Reino da Noruega (Olavo Tryggvason) <- Reino da Suécia: 5 anos 995-999 max 2437
+Reino da Noruega (Olavo Tryggvason) <- fora: 5 anos 995-999 max 294842
+Reino da Suécia <- fora: 25 anos 975-999 max 295659
+Reino da Sérvia <- fora: 25 anos 975-999 max 2292
+Reino das Ilhas <- Reino da Escócia: 25 anos 975-999 max 1821
+Reino das Ilhas <- fora: 25 anos 975-999 max 23692
+Reino de Bali (Bedahulu) <- fora: 25 anos 975-999 max 5149
+Reino de Cachar <- fora: 25 anos 975-999 max 13323
+Reino de Cusco <- fora: 25 anos 975-999 max 15649
+Reino de Dali <- fora: 25 anos 975-999 max 3759
+Reino de Dublin <- fora: 25 anos 975-999 max 887
+Reino de Guge <- fora: 25 anos 975-999 max 105646
+Reino de Jaintia <- fora: 25 anos 975-999 max 4701
+Reino de Khotan <- Canato Caracânida: 24 anos 975-998 max 96
+Reino de Khotan <- fora: 25 anos 975-999 max 271832
+Reino de Ladakh (dinastia Namgyal) <- fora: 25 anos 975-999 max 95458
+Reino de Laungkyet (Arracão) <- fora: 25 anos 975-999 max 32771
+Reino de Lavo (Lopburi) <- fora: 25 anos 975-999 max 55087
+Reino de Leão (Afonso V) <- Califado de Córdoba: 1 anos 999-999 max 5598
+Reino de Leão (Afonso V) <- Condado de Barcelona: 1 anos 999-999 max 458
+Reino de Leão (Afonso V) <- fora: 1 anos 999-999 max 120441
+Reino de Leão (Bermudo II) <- Califado de Córdoba: 15 anos 984-998 max 5598
+Reino de Leão (Bermudo II) <- Condado de Barcelona: 15 anos 984-998 max 458
+Reino de Leão (Bermudo II) <- fora: 15 anos 984-998 max 135771
+Reino de Leão (Ramiro III) <- Califado de Córdoba: 9 anos 975-983 max 5598
+Reino de Leão (Ramiro III) <- Condado de Barcelona: 9 anos 975-983 max 458
+Reino de Leão (Ramiro III) <- fora: 9 anos 975-983 max 135771
+Reino de Lombok (Mataram) <- fora: 25 anos 975-999 max 4166
+Reino de Madurai (naiaques) <- fora: 25 anos 975-999 max 57815
+Reino de Maiorca <- Califado de Córdoba: 25 anos 975-999 max 92
+Reino de Maiorca <- Condado de Barcelona: 25 anos 975-999 max 641
+Reino de Maiorca <- fora: 25 anos 975-999 max 91
+Reino de Nan <- fora: 25 anos 975-999 max 11728
+Reino de Ngoenyang <- Estados Shan: 25 anos 975-999 max 349
+Reino de Ngoenyang <- fora: 25 anos 975-999 max 66416
+Reino de Ormuz <- Pérsia: 25 anos 975-999 max 24404
+Reino de Ormuz <- fora: 25 anos 975-999 max 1133
+Reino de Pamplona (García Sánchez II) <- Califado de Córdoba: 6 anos 994-999 max 6130
+Reino de Pamplona (García Sánchez II) <- fora: 6 anos 994-999 max 26803
+Reino de Pamplona (Sancho Garcés II) <- Califado de Córdoba: 19 anos 975-993 max 6130
+Reino de Pamplona (Sancho Garcés II) <- fora: 19 anos 975-993 max 26803
+Reino de Phayao <- fora: 25 anos 975-999 max 4214
+Reino de Phetchaburi <- fora: 25 anos 975-999 max 12093
+Reino de Phrae <- fora: 25 anos 975-999 max 6828
+Reino de Strathclyde (Alt Clud) <- Reino da Escócia: 25 anos 975-999 max 141
+Reino de Suphannaphum <- fora: 25 anos 975-999 max 48687
+Reino de Toungoo (Birmânia) <- Estados Shan: 25 anos 975-999 max 460
+Reino de Toungoo (Birmânia) <- fora: 25 anos 975-999 max 257468
+Reino de Tripura <- fora: 25 anos 975-999 max 10775
+Reino do Camboja <- fora: 25 anos 975-999 max 258370
+Reinos de Imerina (Ambohimanga, Antananarivo e outros) <- fora: 25 anos 975-999 max 68068
+Reinos do norte de Sumatra (Pasai, Pidie, Daya e Lamuri) <- fora: 25 anos 975-999 max 54244
+Reinos gaélicos da Irlanda <- fora: 25 anos 975-999 max 81091
+Reinos rajputes (Mewar, Marwar, Amber e outros) <- fora: 25 anos 975-999 max 219162
+República das Três Ligas (Grisões) <- fora: 25 anos 975-999 max 7144
+República de Dithmarschen <- fora: 25 anos 975-999 max 1382
+República de Mulhouse (associada à Confederação Suíça) <- fora: 25 anos 975-999 max 83
+República de Pskov <- fora: 25 anos 975-999 max 21264
+República de Veneza <- Estados Papais: 25 anos 975-999 max 355
+República de Veneza <- fora: 25 anos 975-999 max 9839
+República do Valais <- fora: 25 anos 975-999 max 5146
+Rus de Kiev (Vladimir I) <- Bulgária do Volga: 22 anos 978-999 max 16314
+Rus de Kiev (Vladimir I) <- fora: 22 anos 978-999 max 2671674
+Rus de Kiev (Yaropolk I) <- Bulgária do Volga: 3 anos 975-977 max 16314
+Rus de Kiev (Yaropolk I) <- fora: 3 anos 975-977 max 2559298
+Rus de Kiev (Yaroslav, o Sábio) <- fora: 25 anos 975-999 max 13495
+Rügen (ranis) <- fora: 25 anos 975-999 max 3255
+Saaremaa (estonianos) <- fora: 25 anos 975-999 max 3106
+Sacro Império Romano <- Estados Papais: 25 anos 975-999 max 11985
+Sacro Império Romano <- República de Veneza: 25 anos 975-999 max 87
+Sacro Império Romano <- fora: 25 anos 975-999 max 91342
+Sassari e senhorios genoveses (Doria e Malaspina) <- fora: 25 anos 975-999 max 2350
+Schleswig e Holstein (condes de Holstein) <- Reino da Dinamarca: 25 anos 975-999 max 4170
+Schleswig e Holstein (condes de Holstein) <- fora: 25 anos 975-999 max 9542
+Senhorio das Ilhas (MacDonald) <- Reino da Escócia: 25 anos 975-999 max 3814
+Senhorio de Camerino <- Estados Papais: 25 anos 975-999 max 1176
+Senhorio de Como (Rusca) <- fora: 25 anos 975-999 max 1382
+Senhorio de Jever <- fora: 25 anos 975-999 max 294
+Senhorio de Mecklemburgo <- fora: 25 anos 975-999 max 2581
+Senhorio de Pesaro (Malatesta) <- Estados Papais: 25 anos 975-999 max 268
+Senhorio de Ravena (Da Polenta) <- Estados Papais: 25 anos 975-999 max 708
+Shoshones <- Utes: 25 anos 975-999 max 13438
+Shughnan, Rushan e Wakhan (principados do Pamir) <- Canato Caracânida: 25 anos 975-999 max 24487
+Shughnan, Rushan e Wakhan (principados do Pamir) <- fora: 25 anos 975-999 max 886
+Siquim (chefias lepchas e bhutias) <- fora: 25 anos 975-999 max 6590
+Suazilândia <- Povos coissãs: 25 anos 975-999 max 16959
+Sultanato Bahmânida <- fora: 25 anos 975-999 max 2749
+Sultanato Funje <- Tuaregues: 25 anos 975-999 max 203987
+Sultanato Funje <- fora: 25 anos 975-999 max 1528415
+Sultanato Merínida <- fora: 25 anos 975-999 max 101
+Sultanato Saadiano (Marrocos) <- fora: 25 anos 975-999 max 390352
+Sultanato Timúrida de Herat <- Pérsia: 25 anos 975-999 max 104
+Sultanato Timúrida de Herat <- fora: 25 anos 975-999 max 366295
+Sultanato de Banjar <- Brunei: 25 anos 975-999 max 248
+Sultanato de Banjar <- fora: 25 anos 975-999 max 350409
+Sultanato de Bengala (dinastia Ilyas Shahi) <- fora: 25 anos 975-999 max 16738
+Sultanato de Délhi (dinastia Lodi) <- fora: 25 anos 975-999 max 2918134
+Sultanato de Palembang <- fora: 25 anos 975-999 max 95519
+Sultanatos do Sul da Arábia <- fora: 25 anos 975-999 max 299072
+Tabasco (chontais) <- fora: 25 anos 975-999 max 47408
+Taifa de Denia <- Califado de Córdoba: 25 anos 975-999 max 6014
+Taifa de Denia <- fora: 25 anos 975-999 max 4006
+Tangutes de Dingnan (Li Jiqian) <- Dinastia Liao (quitanos): 2 anos 998-999 max 227559
+Tangutes de Dingnan (Li Jiqian) <- fora: 2 anos 998-999 max 36423
+Tangutes de Dingnan (clã Li) <- Dinastia Liao (quitanos): 7 anos 975-981 max 227559
+Tangutes de Dingnan (clã Li) <- fora: 7 anos 975-981 max 36423
+Tangutes de Li Jiqian <- Dinastia Liao (quitanos): 16 anos 982-997 max 125664
+Tangutes de Li Jiqian <- fora: 16 anos 982-997 max 20680
+Tasquente (xaibânidas) <- fora: 21 anos 975-995 max 13608
+Tbilisi (conselho da cidade) <- Reino da Abecásia (Bagrat III) e Ibéria (Bagrat II): 16 anos 978-993 max 925
+Tbilisi (conselho da cidade) <- Reino da Abecásia (Bagrat III) e Ibéria (Gurgen): 6 anos 994-999 max 925
+Tbilisi (conselho da cidade) <- fora: 3 anos 975-977 max 925
+Terra de Vyatka <- Bulgária do Volga: 25 anos 975-999 max 4443
+Terra de Vyatka <- fora: 25 anos 975-999 max 59684
+Terras dos Canossa (Adalberto Atto) <- fora: 13 anos 975-987 max 7044
+Terras dos Canossa (Tedaldo) <- fora: 12 anos 988-999 max 7044
+Terras dos Habsburgo (Alberto I) <- fora: 25 anos 975-999 max 22296
+Territórios Árticos Britânicos <- T'atsaot'ine: 25 anos 975-999 max 214461
+Tibete (Sakya, sob os Yuan) <- fora: 25 anos 975-999 max 918077
+Tihama (xarifes de Abu Arish) <- fora: 25 anos 975-999 max 14426
+Timor Português <- fora: 25 anos 975-999 max 32818
+Tlaxcala <- fora: 25 anos 975-999 max 1871
+Transbaikália (buriates e evenques) <- Dinastia Liao (quitanos): 25 anos 975-999 max 7295
+Transbaikália (buriates e evenques) <- fora: 25 anos 975-999 max 48687
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- Dinastia Liao (quitanos): 25 anos 975-999 max 570
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- Transbaikália (buriates e evenques): 25 anos 975-999 max 476
+Tribos da Mongólia (mongóis, queraítas, naimanes, merquites e tártaros) <- fora: 25 anos 975-999 max 734017
+Tribos da Tripolitânia e da Cirenaica <- Califado Fatímida: 25 anos 975-999 max 215
+Tribos da Tripolitânia e da Cirenaica <- Tuaregues: 25 anos 975-999 max 1843
+Tribos da Tripolitânia e da Cirenaica <- fora: 25 anos 975-999 max 1625510
+Tribos jurchéns <- Dinastia Liao (quitanos): 25 anos 975-999 max 15045
+Tribos jurchéns <- Reino de Goryeo: 25 anos 975-999 max 560
+Tribos mouras e árabes (Hodh e Azawad) <- fora: 25 anos 975-999 max 459209
+Tribos saarauis <- fora: 25 anos 975-999 max 457648
+Tribos turcomanas <- Canato Caracânida: 1 anos 999-999 max 42076
+Tribos turcomanas <- Pérsia: 25 anos 975-999 max 98
+Tribos turcomanas <- fora: 25 anos 975-999 max 448047
+Tribos árabes <- Califado Fatímida: 25 anos 975-999 max 2056
+Tribos árabes <- fora: 25 anos 975-999 max 837215
+Tsongkha (Gusiluo, tibetanos) <- fora: 25 anos 975-999 max 44903
+Tuaregues <- fora: 25 anos 975-999 max 2001219
+Tuat, Gourara e Tidikelt (oásis independentes) <- fora: 25 anos 975-999 max 164498
+Turíngia (condes ludovíngios) <- fora: 25 anos 975-999 max 19839
+Ula (jurchéns) <- Tribos jurchéns: 25 anos 975-999 max 15869
+Wichita <- Caddo: 25 anos 975-999 max 103
+Xeicados da costa do Golfo Pérsico <- fora: 25 anos 975-999 max 904
+Xerifado de Meca (vassalo mameluco) <- Califado Fatímida: 25 anos 975-999 max 8235
+Xerifado de Meca (vassalo mameluco) <- fora: 25 anos 975-999 max 201813
+Xhosas e tembus (independentes) <- Povos coissãs: 25 anos 975-999 max 44004
+Xogunato Kamakura <- fora: 25 anos 975-999 max 13355
+Yehe (jurchéns) <- Dinastia Liao (quitanos): 25 anos 975-999 max 6884
+Yehe (jurchéns) <- Tribos jurchéns: 25 anos 975-999 max 16282
+Áreas tribais pashtuns e Chitral <- fora: 25 anos 975-999 max 86428
+Índias Orientais Holandesas <- Brunei: 25 anos 975-999 max 619
+Índias Orientais Holandesas <- fora: 25 anos 975-999 max 882152
+Đại Cồ Việt (dinastia Đinh) <- Reino do Camboja: 5 anos 975-979 max 62136
+Đại Cồ Việt (dinastia Đinh) <- fora: 5 anos 975-979 max 48553
+Đại Việt (dinastia Lê anterior) <- Reino do Camboja: 20 anos 980-999 max 62136
+Đại Việt (dinastia Lê anterior) <- fora: 20 anos 980-999 max 48553

@@ -85,7 +85,7 @@ Hangzhou 120.17 30.27|977 Reino de Wuy;978 Dinastia Song
 Quanzhou 118.59 24.91|977 Qingyuan;978 Dinastia Song
 Taiyuan 112.55 37.87|978 Han do Nor;979 Dinastia Song
 Pequim 116.4 39.9|975 Dinastia Liao;999 Dinastia Liao
-Yinchuan 106.27 38.47|975 Tangutes
+#Yinchuan 106.27 38.47|975 Tangutes
 Hanói 105.85 21.03|979 Đại Cồ Việt;980 Đại Việt (dinastia Lê
 Angkor 103.87 13.41|975 Império Khm;999 Império Khm
 Thanjavur 79.14 10.79|975 Império Cho;999 Império Cho

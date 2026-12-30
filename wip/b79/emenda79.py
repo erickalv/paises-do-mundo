@@ -247,6 +247,7 @@ class _ER(dict):   # ano fora do bloco (regra de remenda.py que começa antes da
     __missing__=lambda s,y:s[min(s,key=lambda z:abs(z-y))]
 ER=_ER(ER)
 fora=lambda n,y:min((abs(z-y),z) for z in ER if n in ER[z])[1]; por={}
+_sf=[n for n in sorted(usados) if n not in FI and not E.get(ent(n)) and not any(n in ER[z] for z in ER)]; assert not _sf,('nomes sem ficha',_sf)
 for n in sorted(usados):
     e=ent(n); x=E.get(e); an=sorted({y for f in B if f['e']==e for y in range(f['y0'],f['y1']+1) if y<=B1 or not x or x.get('t') and y<min(q[0] for q in x['t'])})
     if n in FI:

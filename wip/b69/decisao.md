@@ -1,4 +1,4 @@
-# 2026-12-XX: bloco 1075–1099 do mapa novo
+# 2026-12-30: bloco 1075–1099 do mapa novo
 **Contexto:** décima terceira parte da etapa 4. Mesmo método do bloco 1100–1124: cada ano é uma divisão completa do mundo, feita para trás a partir de 1100, com linhas do OpenHistoricalMap, da Cliopatria e do Natural Earth e zonas por cidade. Situação em 31/dez. Fontes dos textos: Wikipedia em inglês.
 
 ## Europa ocidental

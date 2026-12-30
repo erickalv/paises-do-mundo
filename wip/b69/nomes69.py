@@ -105,7 +105,7 @@ if 'GIB' in quem(AV0).split(): corta('1075-1085','GIB',None,TSE,[AV0])
 sc=lambda x0,y0,x1,y1: NE['GBR'].intersection(box(x0,y0,x1,y1)); ING=um('Reino da Inglaterra'); ESC=um('Reino da Escócia')
 ren('1075-1086',ING,'Reino da Inglaterra (Guilherme I)'); ren('1087-1099',ING,'Reino da Inglaterra (Guilherme II)')
 corta('1075-1091','GBR',adm('GBR','Cumbria').intersection(box(-3.7,54.5,-2.3,55.2)),ESC,['Reino da Inglaterra (Guilherme I)','Reino da Inglaterra (Guilherme II)'])
-rt('1075-1078',('Reino das Ilhas','Reino de Man'),'Reino das Ilhas'); rt('1079-1094',('Reino das Ilhas','Reino de Man'),'Reino das Ilhas (Godred Crovan)'); rt('1095-1097',('Reino das Ilhas','Reino de Man'),'Reino das Ilhas')
+rt('1075-1078',('Reino das Ilhas','Reino de Man e'),'Reino das Ilhas'); rt('1079-1094',('Reino das Ilhas','Reino de Man e'),'Reino das Ilhas (Godred Crovan)'); rt('1095-1097',('Reino das Ilhas','Reino de Man e'),'Reino das Ilhas')
 # --- Rússia: Novgorod com Kiev até 1088 e do filho de Monômaco depois; Rostov e Smolensk de Vsevolod e de Monômaco
 MON=um('Terras de Vladimir Monômaco')
 ren('1075-1076',MON,'Terras de Vsevolod (Pereiaslavl, Smolensk e Rostov)'); ren('1077',MON,'Terras de Vsevolod (Pereiaslavl, Smolensk e Rostov)'); ren('1078-1092',MON,'Rus de Kiev (Vsevolod I)')

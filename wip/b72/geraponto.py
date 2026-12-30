@@ -50,7 +50,7 @@ def tudo(reg,fac,txt):
 # Gales: antes de Rhydderch ab Iestyn (1023) as mesmas cidades, com outros nomes (zonas72.py)
 # Rus: Mstislav só toma Chernigov em 1024 (batalha de Listven); as cidades de Cherven da Rus até Boleslau I as tomar (1018); a Pomerélia polonesa até a revolta dos pomerânios (1005)
 tudo('les','cg','1000-1023 kv, 1024 cg')
-muda('les',"""1000-1017 kv, 1018-1024 b3: Chełm;Belz;Sokal
+muda('les',"""1000-1017 kv, 1018-1024 b3: Chełm;Belz;Sokal;Przemyśl
 1000-1004 b3, 1005-1024 pmr: Gdańsk;Puck;Kartuzy;Tczew;Chojnice;Starogard;Tuchola""")
 # Bálcãs: o Império Búlgaro de Samuel e dos sucessores até fevereiro de 1018; Vidin tomada em 1003, Skopje em 1004, Dirráquio em 1005; a Dóclea de Jovan Vladimir até 1016
 muda('hung',"""1000-1017 bg_, 1018-1024 bz: Niš;Pirot;Vranje;Prizren;Kragujevac;Kruševac;Pristina;Kosovska Mitrovica;Zaječar;Belgrado;Zemun;Smederevo;Požarevac;Šabac;Lazarevac;Valjevo;Peć;Užice;Kraljevo;Novi Pazar;Prijepolje;Sremska Mitrovica

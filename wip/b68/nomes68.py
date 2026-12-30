@@ -99,7 +99,7 @@ p_=lambda *n:adm('PRT',*n); POR=um('Condado Portucalense'); corta('1100-1110','P
 corta('1100-1110','PRT',None,'Condado Portucalense (Henrique da Borgonha)',[POR])
 # --- Ilhas Britânicas: Moray e Galloway sem nome certo de senhor; as Ilhas de Magno da Noruega até agosto de 1103
 [ren('1100-1124',n,'Moray (mormaers)') for n in T_('Moray')]; [ren('1100-1119',n,'Galloway (senhores gaélico-nórdicos)') for n in T_('Galloway')]
-rt('1100-1102',('Reino das Ilhas','Reino de Man'),'Reino das Ilhas (Magno III da Noruega)')
+rt('1100-1102',('Reino das Ilhas','Reino de Man e'),'Reino das Ilhas (Magno III da Noruega)')
 # --- Rússia: Novgorod e Rostov dos filhos de Monômaco, que reinou em Kiev desde abril de 1113
 MON='Terras de Vladimir Monômaco (Pereiaslavl, Smolensk, Rostov e Novgorod)'
 for n in T_('Rus de Kiev (Mstislau'): ren('1100-1112',n,MON); ren('1113-1124',n,'Rus de Kiev (Vladimir Monômaco)')

@@ -1,0 +1,601 @@
+nascidos 1100 0
+nascidos 1150 162
+nascidos 1200 327
+nascidos 1250 484
+nascidos 1300 590
+nascidos 1350 647
+nascidos 1400 680
+nascidos 1450 684
+nascidos 1500 695
+nascidos 1550 703
+nascidos 1600 703
+nascidos 1650 732
+nascidos 1700 746
+nascidos 1750 746
+nascidos 1800 763
+antes de nascer: Condado de Saboia 282 · Cracóvia e Sandomierz (Leszek, o Branco) 4 · Estados Papais 13 · Estados Unidos 62 · Estados Unidos (Guerra de 1812) 3 · Império Bizantino 104 · Império Mongol 5 · Império Otomano 23 · Império Yuan 1 · Landgraviato de Hesse 3 · República de Veneza 70 · Senhorio de Milão (Della Torre) 27 · Senhorio de Milão (Visconti) 27 · Terras dos Habsburgo (Alberto I) 300 · Vice-Reino do Peru (Espanha) 75 | ganharam: Condado de Saboia 246 · Terras dos Habsburgo (Alberto I) 218 · Império Bizantino 64 · Estados Unidos 52 · Vice-Reino do Peru (Espanha) 43 · Senhorio de Milão (Visconti) 26 · Senhorio de Milão (Della Torre) 21 · Ducado da Suábia 20 · Três Ligas (Grisões) 20 · Império Otomano 17 · Principado da Acaia (Godofredo I) 16 · Comuna de Pádua 15 · Principado da Acaia (Godofredo II) 12 · Estados Papais 11 · Moreia (arcontes gregos) 4 · Principado da Acaia (Guilherme II) 4 · Condados de Isenburg 3 · Império Mongol 2 · Principado da Valáquia 2 · Estados Unidos (Guerra de 1812) 2 · Cracóvia e Sandomierz (Leszek, o Branco) 1 · Corinto (Teodoro do Épiro) 1 · Dinastia Song (sul) 1 | sem vizinho: {}
+remenda 1100 1100 Condado de Saboia -> Condado da Provença (Gerberga) 0.0
+remenda 1101 1102 Condado de Saboia -> Condado da Provença (Gerberga) 0.0
+remenda 1103 1103 Condado de Saboia -> Condado da Provença (Gerberga) 0.0
+remenda 1104 1105 Condado de Saboia -> Condado da Provença (Gerberga) 0.0
+remenda 1106 1110 Condado de Saboia -> Condado da Provença (Gerberga) 0.0
+remenda 1111 1111 Condado de Saboia -> Condado da Provença (Gerberga) 0.0
+remenda 1112 1114 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1115 1115 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1116 1117 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1118 1118 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1119 1119 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1120 1121 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1122 1122 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1123 1123 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1124 1124 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1125 1125 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1126 1126 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1127 1127 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1128 1128 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1129 1129 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1130 1130 Condado de Saboia -> Condado da Provença (Raimundo Berengário I) 0.0
+remenda 1131 1131 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1132 1132 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1133 1133 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1134 1134 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1135 1135 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1136 1136 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1137 1137 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1138 1139 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1140 1140 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1141 1141 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1142 1142 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1143 1143 Condado de Saboia -> Condado da Provença (Berengário Raimundo) 0.0
+remenda 1144 1144 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1145 1145 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1146 1147 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1148 1148 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1149 1149 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1150 1151 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1152 1152 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1153 1153 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1154 1154 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1155 1155 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1156 1156 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1157 1157 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1158 1158 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1159 1159 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1160 1161 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1162 1162 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1163 1163 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1164 1164 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1165 1165 Condado de Saboia -> Condado da Provença (Raimundo Berengário II) 0.0
+remenda 1166 1166 Condado de Saboia -> Condado da Provença (Dulce II) 0.0
+remenda 1167 1168 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1169 1169 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1170 1170 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1171 1171 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1172 1172 Condado de Saboia -> Condado da Provença (Afonso II de Aragão) 0.0
+remenda 1173 1173 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1174 1174 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1175 1176 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1177 1177 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1178 1179 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1180 1180 Condado de Saboia -> Condado da Provença (Raimundo Berengário III) 0.0
+remenda 1181 1181 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1182 1182 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1183 1183 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1184 1184 Condado de Saboia -> Condado da Provença (Sancho) 0.0
+remenda 1185 1185 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1186 1186 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1187 1188 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1189 1189 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1190 1190 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1191 1191 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1192 1192 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1193 1193 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1194 1194 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1195 1195 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1196 1196 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1197 1197 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1198 1198 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1199 1199 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1200 1200 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1201 1201 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1202 1202 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1203 1203 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1204 1204 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1205 1205 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1206 1206 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1207 1207 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1208 1208 Condado de Saboia -> Condado da Provença (Afonso II) 0.0
+remenda 1209 1210 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1211 1211 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1212 1212 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1213 1213 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1214 1215 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1216 1216 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1217 1218 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1219 1219 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1220 1220 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1221 1222 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1223 1223 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1224 1224 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1225 1225 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1226 1226 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1227 1227 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1228 1228 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1229 1229 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1230 1230 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1231 1231 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1232 1232 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1233 1233 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1234 1234 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1235 1235 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1236 1236 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1237 1237 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1238 1238 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1239 1239 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1240 1240 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1241 1241 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1242 1242 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1243 1243 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1244 1244 Condado de Saboia -> Condado da Provença (Raimundo Berengário IV) 0.0
+remenda 1245 1245 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1246 1246 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1247 1247 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1248 1248 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1249 1249 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1250 1250 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1251 1252 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1253 1253 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1254 1254 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1255 1255 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1256 1256 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1257 1257 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1258 1258 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1259 1259 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1260 1261 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1262 1262 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1263 1264 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1265 1265 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1266 1267 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1268 1268 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1269 1269 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1270 1270 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1271 1271 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1272 1272 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1273 1273 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1274 1274 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1275 1275 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1276 1276 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1277 1277 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1278 1278 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1279 1279 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1280 1280 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1281 1281 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1282 1282 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1283 1283 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1284 1284 Condado de Saboia -> Condado da Provença (Carlos I de Anjou) 0.0
+remenda 1285 1285 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1286 1286 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1287 1287 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1288 1288 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1289 1289 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1290 1290 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1291 1291 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1292 1292 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1293 1293 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1294 1294 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1295 1295 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1296 1297 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1298 1298 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1299 1299 Condado de Saboia -> Condado da Provença (Carlos II) 0.0
+remenda 1300 1300 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1301 1301 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1302 1303 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1304 1304 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1305 1305 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1306 1306 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1307 1307 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1308 1308 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1309 1309 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1310 1310 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1311 1311 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1312 1312 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1313 1313 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1314 1314 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1315 1315 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1316 1318 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1319 1319 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1320 1320 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1321 1321 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1322 1322 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1323 1323 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1324 1324 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1325 1325 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1326 1326 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1327 1327 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1328 1328 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1329 1329 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1330 1330 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1331 1331 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1332 1333 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1334 1334 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1335 1335 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1336 1336 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1337 1338 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1339 1339 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1340 1340 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1341 1341 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1342 1342 Condado de Saboia -> Condado da Provença (Roberto) 0.0
+remenda 1343 1343 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1344 1345 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1346 1346 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1347 1347 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1348 1348 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1349 1349 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1350 1350 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1351 1351 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1352 1352 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1353 1353 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1354 1354 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1355 1355 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1356 1357 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1358 1358 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1359 1359 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1360 1360 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1361 1361 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1362 1362 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1363 1363 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1364 1364 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1365 1365 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1366 1366 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1367 1367 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1368 1368 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1369 1369 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1370 1370 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1371 1371 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1372 1372 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1373 1373 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1374 1374 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1375 1377 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1378 1378 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1379 1379 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1380 1380 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1381 1381 Condado de Saboia -> Condado da Provença (Joana I de Nápoles) 0.0
+remenda 1478 1483 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1484 1484 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1485 1488 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1489 1493 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1494 1499 Astracã (Ivan Zarutsky)/Czarado da Rússi -> Grão-Ducado da Lituânia 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 2.15
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach (com -> Margraviato de Brandemburgo-Ansbach 2.19
+remenda 1478 1483 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1484 1484 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1485 1488 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1489 1493 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1494 1499 Grão-Ducado da Lituânia -> Grão-Principado de Moscou 0.29
+remenda 1420 1424 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 2.17
+remenda 1425 1439 Margraviato de Brandemburgo-Ansbach/Marg -> Margraviato de Brandemburgo-Ansbach (com Kulmbach) 2.21
+remenda 1259 1259 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1260 1261 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1262 1262 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1263 1264 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1265 1265 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1266 1267 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1268 1268 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1269 1269 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1270 1270 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1271 1271 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1272 1272 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1273 1273 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1274 1274 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1275 1275 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1276 1276 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1277 1277 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1278 1278 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1279 1279 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1280 1280 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1281 1281 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1282 1282 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1283 1283 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1284 1284 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1285 1285 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1286 1286 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1287 1287 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1288 1288 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1289 1289 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1290 1290 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1291 1291 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1292 1292 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1293 1293 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1294 1294 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1295 1295 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1296 1297 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1298 1298 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1299 1299 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1300 1300 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1301 1301 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1302 1303 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1304 1305 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1306 1306 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1307 1307 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1308 1309 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1310 1310 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1311 1311 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1312 1312 Comuna de Milão/Senhorio de Milão -> Comuna de Pavia 0.01
+remenda 1275 1275 Dinastia Song (sul) -> Império Yuan 0.2
+remenda 1100 1100 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1101 1102 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1103 1109 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1110 1112 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1113 1114 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1115 1115 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1116 1117 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1118 1118 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1119 1119 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1120 1121 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1122 1123 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1124 1124 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1125 1125 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1126 1126 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1127 1127 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1128 1128 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1129 1129 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1130 1130 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1131 1131 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1132 1133 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1134 1135 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1136 1138 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1139 1139 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1140 1140 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1141 1144 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1145 1145 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1146 1147 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1148 1148 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1149 1149 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1150 1151 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1152 1152 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1153 1155 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1156 1156 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1157 1160 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1161 1161 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1162 1162 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1163 1163 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1164 1164 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1165 1166 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1167 1170 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1171 1171 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1172 1172 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1173 1173 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1174 1174 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1175 1178 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1179 1179 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1180 1180 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1181 1181 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1182 1185 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1186 1186 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1187 1190 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1191 1191 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1192 1192 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1193 1193 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1194 1194 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1195 1195 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1196 1196 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1197 1197 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1198 1198 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1199 1199 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1200 1200 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1201 1202 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1203 1205 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 10.02
+remenda 1206 1206 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1207 1207 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1208 1208 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1209 1209 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1210 1210 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1211 1211 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1212 1212 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1213 1213 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1214 1214 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1215 1215 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1216 1216 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1217 1217 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1218 1218 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1219 1219 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1220 1220 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1221 1223 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1224 1224 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1225 1225 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 9.99
+remenda 1226 1226 Império Mongol/Kokonor (mongóis)/Kokonor -> Império Mongol 0.11
+remenda 1100 1100 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 1.87
+remenda 1101 1101 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 1.87
+remenda 1102 1102 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 1.87
+remenda 1103 1103 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 1.87
+remenda 1104 1104 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1105 1105 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1106 1107 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1108 1108 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1109 1109 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1110 1110 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1111 1112 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1113 1114 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1115 1115 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1116 1116 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1117 1117 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1118 1118 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1119 1119 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1120 1121 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1122 1122 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1123 1123 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1124 1124 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1125 1125 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1126 1126 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1127 1127 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1128 1128 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1129 1129 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1130 1130 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 1.87
+remenda 1131 1131 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1132 1132 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1133 1133 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1134 1134 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1135 1135 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.84
+remenda 1136 1138 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1139 1139 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1140 1140 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1141 1144 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1145 1145 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1146 1147 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1148 1148 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1149 1149 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1150 1151 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1152 1152 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1153 1155 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1156 1156 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1157 1160 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1161 1161 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1162 1162 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1163 1163 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1164 1164 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1165 1166 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1167 1170 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1171 1171 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1172 1172 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1173 1173 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1174 1174 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1175 1178 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1179 1179 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1180 1180 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1181 1181 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1182 1185 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1186 1186 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1187 1190 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1191 1191 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1192 1192 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1193 1193 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1194 1194 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1195 1195 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1196 1196 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1197 1197 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1198 1198 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1199 1199 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1200 1200 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1201 1202 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1203 1205 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1206 1206 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1207 1207 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1208 1208 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1209 1209 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1210 1210 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1211 1211 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1212 1212 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1213 1213 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1214 1214 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1215 1215 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1216 1216 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1217 1217 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1218 1218 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1219 1219 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1220 1220 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1221 1223 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1224 1224 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1225 1225 Império Mongol/Kokonor (mongóis)/Kokonor -> Xia Ocidental (tangutes) 0.02
+remenda 1100 1102 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1103 1103 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1104 1104 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1105 1105 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1106 1110 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1111 1114 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1115 1115 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1116 1117 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1118 1118 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1119 1119 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1120 1123 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1124 1124 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1125 1126 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1127 1132 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1133 1133 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1134 1135 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1136 1136 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1137 1144 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1145 1147 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1148 1148 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1149 1149 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1150 1161 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1162 1163 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1164 1164 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1165 1170 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1171 1174 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1175 1176 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1177 1177 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1178 1179 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1180 1180 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1181 1184 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1185 1185 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1186 1189 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1190 1194 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1195 1197 Comuna de Perugia -> Sacro Império Romano 0.27
+remenda 1100 1100 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1101 1101 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1102 1102 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1103 1103 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1104 1104 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1105 1105 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1106 1107 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1108 1108 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1109 1109 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1110 1110 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1111 1112 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1113 1114 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1115 1115 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1116 1116 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1117 1117 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1118 1118 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1119 1121 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1122 1123 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1124 1124 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1125 1125 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1126 1126 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1127 1127 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1128 1128 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1129 1129 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1130 1130 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1131 1131 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1132 1132 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1133 1133 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1134 1134 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1135 1135 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1136 1136 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1137 1137 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1138 1138 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1139 1139 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1140 1140 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1141 1141 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1142 1142 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1143 1143 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1144 1144 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1145 1145 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1146 1147 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1148 1148 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1149 1149 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1150 1150 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1151 1151 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1152 1152 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1153 1153 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1154 1154 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1155 1156 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1157 1157 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1158 1158 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1159 1159 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1160 1160 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1161 1161 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1162 1162 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1163 1163 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1164 1164 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1165 1165 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1166 1166 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1167 1168 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1169 1169 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1170 1170 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1171 1173 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1174 1174 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1175 1177 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+remenda 1178 1179 Lituanos/Lituânia (duques -> Latgálios (Tālava e Autine) 0.35
+sobras de fundo: 
+105477 formas 4557 entidades

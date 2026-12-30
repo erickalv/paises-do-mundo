@@ -76,7 +76,7 @@ Colônias inglesas|1841|-125,28,-100,46|o oeste nunca foi inglês
 Treze Colônias|1763|-88.6,30,-86.5,31.6|Wikipedia: West Florida
 Colônias inglesas|1763|-88.6,30,-86.5,31.6|Wikipedia: West Florida
 Estados Unidos|1841|-103,31,-100.9,32|Wikipedia: Republic of Texas
-Estados Unidos|1841|-121,33,-118,34.8|Wikipedia: Alta California
+Estados Unidos|1841|-121,32.5,-118,34.8|Wikipedia: Alta California
 Assentamento de Belize|1786|-90,15.6,-88.7,16.6|Wikipedia: Toledo District
 Vice-Reino do Peru|1841|-71.6,-10.5,-69.8,-8.6|Wikipedia: Acre (povos indígenas)
 Vice-Reino do Peru|1650|-72.5,-5.2,-71.0,-3.9|Wikipedia: Mainas missions
@@ -109,3 +109,38 @@ Assentamento Oriental da Groenlândia|985||Wikipedia: Eastern Settlement
 Xogunato Kamakura|1185||Wikipedia: Kamakura shogunate (senhores das províncias desde 1185; xógum em 1192)
 Condado de Moers|1160||Wikipedia: County of Moers
 Famagusta (Gênova)|1373||Wikipedia: Famagusta
+Principado de Smolensk|1125||Wikipedia: Principality of Smolensk (antes, terra de Vladimir Monômaco e dos príncipes de Kiev)
+Burgraviato de Nuremberg|1105||Wikipedia: Burgraviate of Nuremberg
+Grão-Principado de Moscou|1157||Wikipedia: Vladimir-Suzdal (o nome vira Vladimir antes de 1327)
+Império Mongol|1206|99,30,105,37.5|Wikipedia: Mongol Empire
+Palatinado Renano|1085||Wikipedia: Electoral Palatinate
+Condado de Berg|1101||Wikipedia: Duchy of Berg
+Condado de Katzenelnbogen|1095||Wikipedia: County of Katzenelnbogen
+Patriarcado de Aquileia|1077||Wikipedia: Patria del Friuli
+Reino da Sérvia|1091||Wikipedia: Grand Principality of Serbia
+Fujiwara do Norte|1087||Wikipedia: Northern Fujiwara (depois da guerra Gosannen)
+# os mesmos lugares de regras acima, para os nomes que o governo tinha antes (30/dez, achados com pedacos.py e soltos.py)
+Aragão e Navarra|1435|7.0,40.9,14.6,47.0|Wikipedia: Alfonso V of Aragon
+Reino de Aragão|1435|7.0,40.9,14.6,47.0|Wikipedia: Alfonso V of Aragon
+Coroa de Aragão|1435|7.5,43.9,9.0,46.1|Wikipedia: Marquisate of Finale
+Coroa de Aragão|1557|10.8,42.2,11.6,42.8|Wikipedia: State of the Presidi
+Comuna de Milão|1337|10.2,45.2,10.9,45.9|Wikipedia: Brescia
+Império Otomano|1352|18.5,34.5,26.3,46.0|Wikipedia: Rise of the Ottoman Empire (primeira praça na Europa: Tzympe, 1352)
+Império Otomano|1475|36.0,41.0,47.0,46.0|Wikipedia: Ottoman conquest of the Genoese colonies in the Crimea
+Estados Papais|1512|9.3,44.2,10.7,45.4|Wikipedia: Duchy of Parma, Piacenza
+Marca do Norte|1200|14.6,53.0,24.0,56.0|Wikipedia: Northern March
+Marca de Brandemburgo|1618|18.3,53.3,23.4,56.0|Wikipedia: Duchy of Prussia
+Condados de Nassau|1527|6.8,48.1,8.2,49.05|Wikipedia: County of Saarwerden, Lahr
+Grão-Principado de Moscou|1717|49.0,36.0,55.0,42.0|Wikipedia: Cheleken Peninsula
+Império Mongol|1236|35.0,40.0,62.0,62.0|Wikipedia: Mongol invasion of Kievan Rus', Volga Bulgaria
+Império Mongol|1276|104.6,18.0,123.0,27.5|Wikipedia: Mongol conquest of the Song dynasty
+Condado de Saboia|1388|6.4,44.1,7.2,44.65|Wikipedia: Barcelonnette
+Reino da Dinamarca|1840|16.0,58.0,20.0,64.0|ilhas do lado sueco
+República de Veneza|1404|10.2,45.1,11.6,46.3|Wikipedia: Verona, Vicenza
+República de Veneza|1503|11.3,44.0,11.95,44.4|Wikipedia: Faenza
+Bispados de Trento e Brixen|1027||Wikipedia: Prince-Bishopric of Trent
+Principado de Jersika|1041||Wikipedia: Principality of Jersika
+Ducado de Bar|1033||Wikipedia: Duchy of Bar
+Principado de Montbéliard|1042||Wikipedia: County of Montbéliard
+Condado de Saboia|1003||Wikipedia: County of Savoy
+Condado de Jülich|1003||Wikipedia: Duchy of Jülich

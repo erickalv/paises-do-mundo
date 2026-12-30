@@ -2,6 +2,7 @@
 Fontes (Wikipedia em inglês): Second Swedish Crusade, Third Swedish Crusade, Treaty of Nöteborg, Karelians, Tavastians, Sámi people, Birkarls, Finnmark, Vardøhus Fortress, Kola Peninsula;
 Lordship of Ireland, Tír Eoghain, Tír Conaill, Airgíalla, Kingdom of Breifne, Thomond, Kingdom of Desmond, Lordship of Connaught. Cliopatria: Sweden, Novgorod Republic."""
 from shapely.geometry import Polygon
+from shapely.ops import unary_union
 SAM='Sápmi (siidas samis)'; CAR='Carélia (carélios)'; HAM='Häme (tavastianos)'; SUO='Finlândia Própria (finlandeses)'; NOV='República de Novgorod'; IRG='Reinos gaélicos da Irlanda'
 # vértices comuns, para as terras vizinhas encostarem uma na outra
 bot,kai=[(22.4,64.05),(24.2,63.75),(25.6,63.55),(27.2,63.8)],[(27.2,63.8),(28.6,63.7),(30.8,64.1),(32,65)]            # Ostrobótnia e Kainuu
@@ -20,6 +21,11 @@ ULS=Polygon([(-9,54.5),(-8.3,54.45),(-8.1,54.1),(-7.9,53.9),(-7.3,53.75),(-6.85,
 THO=Polygon([(-10.2,52.55),(-9.35,52.59),(-8.8,52.66),(-8.55,52.75),(-8.4,52.9),(-8.5,53.03),(-8.85,53.06),(-9.05,53.14),(-9.6,53.2),(-10.2,53.0)])
 DES=Polygon([(-10.8,51.3),(-9.2,51.35),(-9.0,51.62),(-8.95,51.85),(-9.15,52.02),(-9.5,52.1),(-9.75,52.08),(-10.0,52.02),(-10.8,51.95)])
 CON=Polygon([(-10.6,53.2),(-9.6,53.2),(-9.05,53.14),(-8.85,53.06),(-8.3,53.1),(-7.95,53.35),(-8.0,53.6),(-7.9,53.9),(-8.1,54.1),(-8.3,54.45),(-9,54.5),(-10.6,54.5)])
+CNM=Polygon([(-10.6,53.2),(-9.6,53.2),(-9.09,53.23),(-8.82,53.22),(-8.9,53.57),(-9.01,53.82),(-9.31,53.81),(-9.63,53.64),(-10.6,53.62)])   # Connemara, dos Ó Flaithbheartaigh
+MID=Polygon([(-7.32,53.32),(-6.97,53.34),(-6.84,53.15),(-6.93,52.93),(-7.22,52.90),(-7.30,53.06)])   # Laois e Offaly
+WIC=Polygon([(-6.35,53.01),(-6.12,53.03),(-6.22,52.75),(-6.32,52.52),(-6.51,52.57),(-6.50,52.71)])   # montes Wicklow, dos O'Byrne e O'Toole
+ILHA=Polygon([(-10.9,51.2),(-5.95,51.2),(-5.3,54.3),(-5.3,54.9),(-5.95,55.2),(-6.1,55.4),(-6.6,55.6),(-9,55.6),(-10.9,54.5)])
+IN_='Senhorio da Irlanda (Inglaterra)'; G1=unary_union([ULS,THO,DES,CON]); G2=unary_union([ULS,THO,DES,CNM,MID,WIC])   # o resto da ilha: 1171-1234 e 1235-1541
 GAL=Polygon([(-3.25,53.5),(-3.2,53.4),(-3.05,53.28),(-2.96,53.2),(-2.93,53.1),(-2.6,53.1),(-2.6,53.5)])   # Wirral e Chester: inglesas desde o século X (issue 86)
 FUNDO=[(840,1322,SAM,LAP_FI,'FIN'),(840,1322,SAM,LAP_SE,'SWE'),   # até a primeira fronteira entre a Suécia e Novgorod (1323)
     (840,1305,SAM,FNM,'NOR'),                                     # Vardøhus, 1306
@@ -30,6 +36,8 @@ FUNDO=[(840,1322,SAM,LAP_FI,'FIN'),(840,1322,SAM,LAP_SE,'SWE'),   # até a prime
     (840,1248,HAM,HAME,'FIN'),                                    # segunda cruzada sueca, c. 1249
     (840,1154,SUO,SUOM,'FIN'),                                    # primeira cruzada sueca, data tradicional
     (1172,1541,IRG,ULS,'IRL'),(1172,1541,IRG,ULS,'GBR'),(1172,1541,IRG,THO,'IRL'),(1172,1541,IRG,DES,'IRL'),
+    (1235,1541,IRG,CNM,'IRL'),(1270,1541,IRG,MID,'IRL'),(1270,1541,IRG,WIC,'IRL'),   # Lordship of Ireland, mapa de 1300; Laois e Wicklow voltam aos gaélicos na década de 1270
+    (1171,1234,IN_,ILHA.difference(G1),'IRL'),(1177,1234,IN_,ILHA.difference(G1),'GBR'),(1235,1269,IN_,ILHA.difference(unary_union([ULS,THO,DES,CNM])),'IRL'),(1270,1541,IN_,ILHA.difference(G2),'IRL'),(1235,1541,IN_,ILHA.difference(ULS),'GBR'),   # a parte inglesa tem nome próprio (issue 85)
     (1172,1234,IRG,CON,'IRL')]                                    # Connacht conquistada por Richard de Burgh em 1235
 FICHA={SAM:('Comunidades','do povo sami, em siidas e sem Estado; noruegueses, suecos e Novgorod iam cobrar tributo','blank','Sámi people','Religiões tradicionais'),
     CAR:('Tribos','povo da Carélia e de Savo, com governo próprio até Novgorod e a Suécia se imporem no século XIII','blank','Karelians','Religiões tradicionais'),
