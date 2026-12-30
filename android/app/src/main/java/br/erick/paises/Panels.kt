@@ -266,11 +266,11 @@ fun FilterKey(model: AppModel, host: GlobeHost, top: Dp) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
     Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 300.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         if (model.cardPick() != null) Row(
-            Modifier.heightIn(min = 32.dp).raised(ButtonShape).padding(horizontal = 12.dp, vertical = 6.dp).semantics(mergeDescendants = true) {},
+            Modifier.background(Sheet, ButtonShape).padding(horizontal = 8.dp, vertical = 3.dp).semantics(mergeDescendants = true) {},
             verticalAlignment = Alignment.CenterVertically,
         ) {
             KeyDot(ui.pick, "Selecionado")
-            if (model.mapHasSubs) { Spacer(Modifier.width(12.dp)); KeyDot(ui.sub, "Dependentes e ocupados") }
+            if (model.mapHasSubs) { Spacer(Modifier.width(8.dp)); KeyDot(ui.sub, "Dependentes") }
         }
         for (f in model.filters) {
             Row(Modifier.height(Sizes.touch).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -301,7 +301,7 @@ fun FilterKey(model: AppModel, host: GlobeHost, top: Dp) {
 /** one colour of the legend; the text says it, so the colour is never the only clue */
 @Composable
 private fun KeyDot(color: Int, text: String) {
-    Box(Modifier.size(12.dp).clip(CircleShape).background(opaque(color)))
-    Spacer(Modifier.width(6.dp))
-    Text(text, color = TextC, fontSize = Type.caption, fontWeight = FontWeight.SemiBold)
+    Box(Modifier.size(8.dp).clip(CircleShape).background(opaque(color)))
+    Spacer(Modifier.width(4.dp))
+    Text(text, color = TextC, fontSize = Type.micro)
 }

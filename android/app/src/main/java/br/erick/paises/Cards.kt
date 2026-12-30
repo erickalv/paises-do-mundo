@@ -100,13 +100,12 @@ fun PlaceCard(model: AppModel) {
     ) {
         // the handle: a tap does the same as pulling
         Column(
-            Modifier.fillMaxWidth().heightIn(min = Sizes.touch).clip(ButtonShape)
+            Modifier.fillMaxWidth().heightIn(min = 28.dp).clip(ButtonShape)
                 .clickable(role = Role.Button, onClickLabel = if (more) "diminuir a ficha" else "abrir a ficha inteira") { more = !more }
-                .semantics(mergeDescendants = true) { stateDescription = if (more) "aberta" else "resumo" },
+                .semantics(mergeDescendants = true) { contentDescription = if (more) "Diminuir a ficha" else "Abrir a ficha inteira"; stateDescription = if (more) "aberta" else "resumo" },
             horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
         ) {
             Box(Modifier.size(width = 36.dp, height = 4.dp).clip(CircleShape).background(Line2))
-            Text(if (more) "Puxe para baixo para diminuir" else "Puxe para cima para ver tudo", color = Muted, fontSize = Type.micro, modifier = Modifier.padding(top = Space.xs))
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
             val img = flagImage(pk.flag)
