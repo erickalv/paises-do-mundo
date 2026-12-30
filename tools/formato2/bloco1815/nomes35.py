@@ -122,10 +122,10 @@ def pais(n0,paises,l):
     for t,n in l: corta(t,paises,None,n,n0)
 RNG='República de Nova Granada'; GC='Grã-Colômbia'; VRG='Vice-Reino de Nova Granada (Espanha)'; VEI='Venezuela (Guerra de Independência)'; RAQ='Real Audiência de Quito (Espanha)'; VRP='Vice-Reino do Peru (Espanha)'; PEI='Peru (Guerra de Independência)'
 corta(T,'PAN CRI',None,RNG,['Estado do Istmo (Panamá)'])
-pais([RNG],'COL PAN BRA VEN ECU PER',[('1815','Províncias Unidas de Nova Granada'),('1816-1818',VRG),('1819-1820','República da Colômbia (Nova Granada)'),('1821-1829',GC),('1830','Colômbia (Grã-Colômbia em dissolução)')])
+pais([RNG],'COL PAN BRA VEN ECU PER',[('1815','Províncias Unidas de Nova Granada'),('1816-1818',VRG),('1819-1820',GC),('1821-1829',GC),('1830','Grã-Colômbia (em dissolução)')])
 pais(['Venezuela'],'VEN GUY COL BRA',[('1815','Capitania-Geral da Venezuela (Espanha)'),('1816-1820',VEI),('1821-1829',GC)])
 corta('1815-1831','ECU',adm('ECU','Galápagos'),None); pais(['Equador'],'ECU COL PER',[('1815-1818',VRG),('1819-1821',RAQ),('1822-1829',GC)]); corta('1820-1821','ECU',ohm('Free Province of Guayaquil',1821,'ECU'),'Província Livre de Guayaquil')
-corta('1830-1831','COL',ohm('Ecuador State',1831,'COL').intersection(box(-79.2,0,-75.2,3.6)),'Equador',[RNG,'Colômbia (Grã-Colômbia em dissolução)'])   # Cauca e Pasto uniram-se ao Equador até 1832
+corta('1830-1831','COL',ohm('Ecuador State',1831,'COL').intersection(box(-79.2,0,-75.2,3.6)),'Equador',[RNG,'Grã-Colômbia (em dissolução)'])   # Cauca e Pasto uniram-se ao Equador até 1832
 pais(['Peru'],'PER CHL ECU BRA BOL COL',[('1815-1820',VRP),('1821-1823',PEI),('1836-1837','Confederação Peru-Boliviana'),('1838','Confederação Peru-Boliviana (Guerra da Confederação)')])
 corta('1815-1824','BRA',None,'Povos indígenas',['Bolívia']); pais(['Bolívia'],'BOL BRA CHL ARG PER PRY',[('1815-1824','Alto Peru (realistas)'),('1836-1837','Confederação Peru-Boliviana'),('1838','Confederação Peru-Boliviana (Guerra da Confederação)')])
 pais(['Chile'],'CHL ARG',[('1815-1816','Capitania-Geral do Chile (Espanha)'),('1817','Chile (governo patriota)')])

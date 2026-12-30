@@ -874,7 +874,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val hit = host.renderer.hit
             if (ll != null && xyz != null && hit != null) {
                 piece = hit.pieceAt(xyz[0], xyz[1], xyz[2]) { true }
-                if (piece >= 0) at = doubleArrayOf(ll[0], ll[1])
+                // uma forma do mapa novo pode passar da costa de hoje: ali o toque também vale
+                val reach = if (data.yearInfo(year).snap >= 0) Map2.SEA else Map2.EDGE
+                if (piece >= 0 || data.map2?.unitNear(ll[0], ll[1], year, reach) != null) at = doubleArrayOf(ll[0], ll[1])
             }
         }
         if (at == null) { picks.clear() }   // tap on the sea: clear every selection
@@ -977,6 +979,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val pickNames = if (new2.isEmpty()) emptySet() else pks.filter { it.known }.map { it.name }.toSet()
         val pickCodes0 = pks.map { it.code }.filter { it in 0 until Card2.CODE }.toSet() +
             if (pickNames.isEmpty()) emptySet<Int>() else info!!.units.indices.filter { info.units[it].name in pickNames }.toSet()
+        // nos anos de hoje, a parte do mesmo Estado ainda desenhada pelo mapa atual acende pelas peças dela
+        if (info != null && info.snap < 0 && pickNames.isNotEmpty()) info.unitOfPiece.indices.forEach { p ->
+            if (info.units.getOrNull(info.unitOfPiece[p])?.name in pickNames) pickPieces.add(p)
+        }
         val rulers = if (info == null) emptyList() else pickCodes0.mapNotNull { info.units.getOrNull(it) } + new2.filter { it.name in pickNames }
         // colonies and occupied land of the selected countries get a softer yellow
         val subCodes = if (info == null || rulers.isEmpty()) emptySet() else {

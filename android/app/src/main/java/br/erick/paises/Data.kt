@@ -241,7 +241,12 @@ class GeoData(ctx: Context) {
                 val last = add.lastOrNull()
                 if (last != null && last.second == y - 1) add[add.lastIndex] = Triple(last.first, y, text) else add += Triple(y, y, text)
             }
-            if (add.isNotEmpty()) out[name] = (have + add).sortedBy { it.first }
+            // trechos seguidos com o mesmo texto viram um só: partido, o cartão mostraria um mandato mais curto
+            if (add.isNotEmpty()) out[name] = (have + add).sortedBy { it.first }.fold(ArrayList()) { all, t ->
+                val last = all.lastOrNull()
+                if (last != null && last.second + 1 == t.first && last.third == t.third) all[all.lastIndex] = Triple(last.first, t.second, t.third) else all += t
+                all
+            }
         }
         return out
     }

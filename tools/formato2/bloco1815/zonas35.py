@@ -78,7 +78,7 @@ poe('República de Fredonia','1826',NE['USA'].intersection(bola(-94.65,31.6,.35)
 cada('mexico',lambda y:u(y,[VNE],'MEX'),{'i':'México (insurgentes)'},P=.03)
 # --- América do Sul
 cada('venez',lambda y:u(y,['Capitania-Geral da Venezuela (Espanha)',VEI,GC],'VEN'),{'p':[('1815',VEI)],'r':[('1816-1822','Capitania-Geral da Venezuela (Espanha)')],'x':[('1816-1820','Capitania-Geral da Venezuela (Espanha)')]},P=.03,minkm2=60)
-cada('granada',lambda y:u(y,['Províncias Unidas de Nova Granada',VRG,'República da Colômbia (Nova Granada)',GC],'COL PAN'),{'p':[('1816-1818','Casanare (patriotas)')],'r':[('1815 1819-1821',VRG)]},P=.03)
+cada('granada',lambda y:u(y,['Províncias Unidas de Nova Granada',VRG,GC,GC],'COL PAN'),{'p':[('1816-1818','Casanare (patriotas)')],'r':[('1815 1819-1821',VRG)]},P=.03)
 cada('peru',lambda y:u(y,[VRP,PEI],'PER CHL'),{'p':[('1820',PEI)],'r':[('1821-1823',VRP)]},P=.04)
 poe('Callao (realistas)','1824-1825',NE['PER'].intersection(bola(-77.13,-12.05,.05)),WP+'Siege of Callao (1824–1826)',0)
 cada('altoperu',lambda y:u(y,['Alto Peru (realistas)'],'BOL'),{'a':'Republiquetas do Alto Peru (patriotas)'},P=.03)
