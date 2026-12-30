@@ -108,8 +108,10 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     val nq = normSearch(q.trim())
     // every word typed, in any order: "marrocos espanhol" finds "Marrocos (protetorado espanhol)"
     val words = nq.split(Regex("\\s+"))
-    val list = remember(nq) {
-        if (nq.isEmpty()) all else all.filter { t -> words.all { it in t.norm } }.sortedBy { searchRank(it.norm, nq) }
+    // among equally good answers, the ones that exist in the year of the ruler come first
+    val year = model.year
+    val list = remember(nq, year) {
+        if (nq.isEmpty()) all else all.filter { t -> words.all { it in t.norm } }.sortedWith(compareBy({ it: GeoData.Territory -> searchRank(it.norm, nq) }, { t: GeoData.Territory -> if (t.years.any { year in it }) 0 else 1 }))
     }
     val regs = remember(nq) { if (nq.isEmpty()) emptyList() else REGION_ALIASES.filter { r -> words.all { it in r.norm } } }
     Column(Modifier.fillMaxSize().background(Bg).swallow().statusBarsPadding().navigationBarsPadding().imePadding()) {
