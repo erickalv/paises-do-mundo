@@ -42,7 +42,7 @@
 - **Palestina dos jarráhidas** (Ramla, 1024–1029) fica fatímida: revolta sem limite conhecido.
 
 ## Provas
-@PROVA@
+Montagem única com o bloco 1000–1024. Provas de cidades no arquivo final: 462 de 462, 749 de 750 (Menton em 1940, já conhecida) e 169 de 169 no arquipélago. As cidades de 1050 a 1837 dão o mesmo governo que no mapa anterior, menos as corrigidas de propósito: Bautzen, Hofuf, Manama, Sedan e Udine. O arquivo do app foi lido de volta com `toca.py`.
 
 ## O que foi conferido e o que não foi
 - **De perto, com data:** 495 pares de cidade e ano nos dois blocos de 1000 a 1049 (`cid71.txt` e `cid72.txt`, conferidos no resultado final com `cidfinal.py`): 325 na Europa, 76 no Oriente Médio e Cáucaso, 36 na China, Coreia, Japão e Ásia Central, 29 na Índia, 18 no Sudeste Asiático e 11 na África. 488 certos; 7 (Amalfi, Taman e Zadar) ficam na costa, onde o ponto cai fora da linha, e foram conferidos ao lado. Em seis casos a lista é que estava errada e foi corrigida: Tours em 1043 (terra do rei no mapa publicado), Merv e Nishapur (Chaghri Beg desde 1037 e 1038), Dunhuang em 1036 (tanguta antes do nome Xia, de 1038), Lausanne (do bispo só desde 1011).

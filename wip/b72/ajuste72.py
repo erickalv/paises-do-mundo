@@ -27,5 +27,14 @@ for c in ('l','c','lp'):
 # Herberto II do Maine morreu em março de 1062; em 31/12 quem tinha Le Mans era Gualtério do Vexin, até Guilherme tomar o condado em 1063
 if len(U['c-condado-do-maine-herberto-ii']['n'])==1:
     corta('c-condado-do-maine-herberto-ii',1061,{'o':'de Herberto II, protegido de Guilherme da Normandia'},{'n':'Condado do Maine (Gualtério do Vexin)','o':'de Gualtério, conde do Vexin, contra Guilherme da Normandia, que tomou o condado em 1063'})
+for k,u in U.items():
+    for q in u.get('t',[]):
+        if q[2]=='Reitorado': q[2]='Reitorado do Sacro Império'
+# o texto do Império fala de 1175 a 1197; antes disso fica só a primeira parte
+u=U['c-sacro-imperio-romano']; t0='governo direto do imperador, onde não havia príncipe ou cidade com nome próprio'; o=[]
+for a,z,t in u['o']:
+    if t.startswith(t0+'; de 1175') and a<1175: o.append([a,min(z,1174),t0]); a=1175
+    if a<=z: o.append([a,z,t])
+u['o']=o
 json.dump(d,open(p,'w'),ensure_ascii=False,separators=(',',':'))
 for k in ('c-polonia-boleslau-iii-o-boca-torta','c-carlucos-vassalos-dos-kara-khitai'): print(k,U[k]['n'],U[k]['o'])

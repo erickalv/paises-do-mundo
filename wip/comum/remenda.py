@@ -542,6 +542,8 @@ def regras(NE):
     (box(10.4,51.3,10.85,51.6),Comeca({'Marca do Norte'}),[(965,1136,'@10.9,51.2')]),(box(11.45,51.3,11.9,51.6),Comeca({'Marca do Norte'}),[(965,1136,'@11.97,51.48')]),(box(14.8,50.8,15.35,51.45),Comeca({'Marca do Norte'}),[(965,1136,'@14.42,51.18')]),   # Nordhausen, Eisleben e Görlitz
     (box(8.45,50.1,8.9,50.4),Comeca({'Turíngia'}),[(840,1136,'@8.68,50.11')]),(box(10.65,50.15,11.2,50.42),Comeca({'Marca de Meissen'}),[(965,1136,'@11.0,50.0')]),(box(4.4,49.8,5.15,50.3),Comeca({'Condado de Flandres'}),[(840,1321,'@4.87,50.25')]),   # Friedberg, Coburgo e Givet
     (box(9.0,48.2,9.9,49.0),Comeca({'Ducado da Baviera'}),[(919,1137,'@9.2,48.8')]),(box(8.9,49.2,9.9,49.7),Comeca({'Ducado da Baviera'}),[(919,1137,'@9.0,49.4')]),
+    (box(12.8,41.8,13.6,42.9),Comeca({'Condado da Sicília','Normandos na Sicília'}),[(840,1129,'@13.57,42.85')]),   # costura entre Rieti e Perúgia
+    (box(4.85,49.6,5.1,49.82),Comeca({'Senhorio de Sedan','Condado de Flandres','Estado Borgonhês'}),[(840,1423,'@4.03,49.25')]),   # Sedan antes de Évrard de La Marck (1424): terra da abadia de Mouzon, sob Reims. Wikipedia: Principality of Sedan
     ]
 # restos de poucos quilômetros quadrados que uma forma mais nova deixou antes de o governo existir: saem, e fica o mapa de baixo
 NASCE={'Pérsia':1501,'Estado Borgonhês (Filipe, o Ousado)':1363,'Sultanato Timúrida de Herat':1405,'Reino de Madurai (naiaques)':1529,'Arguim (Portugal)':1445,'Reino de Malaca':1402,'Sultanato de Malaca':1402,'Canatos uzbeques e Badakhshan':1506,'Canato de Bukhara':1500,'Tasquente (xaibânidas)':1503,'Sultanato Funje':1504,'Sultanato Saadiano (Marrocos)':1510,'Marquesado de Saluzzo (França)':1548,'Frísia (governo do duque da Saxônia)':1498,'Cuba (Espanha)':1511,
@@ -585,7 +587,7 @@ FICHA.update({'Condado do Rossilhão':('Condado','de Perpignan e Elne; o último
     'Juizado de Torres':('Juizado','reino do noroeste da Sardenha, também chamado Logudoro; acabou com a morte da juíza Adelásia, em 1259','blank','Giudicato of Logudoro','Cristianismo católico')})
 FUNDO+=norte.FUNDO; FICHA.update(norte.FICHA)   # Finlândia, Lapônia, Carélia e Irlanda gaélica
 FICHA.update(ducados.FICHA)   # os ducados da Alemanha antes de os condados existirem
-FICHA.update({ZAH:('Reitorado','dos duques de Zähringen, que governavam a Borgonha a leste do Jura em nome do imperador; fundaram Friburgo em 1157 e Berna em 1191','blank','Rectorate of Burgundy','Cristianismo católico'),
+FICHA.update({ZAH:('Reitorado do Sacro Império','dos duques de Zähringen, que governavam a Borgonha a leste do Jura em nome do imperador; fundaram Friburgo em 1157 e Berna em 1191','blank','Rectorate of Burgundy','Cristianismo católico'),
     LUS:('Marca','do Sacro Império Romano, entre os rios Elster Negro e Bober; dos Wettin desde 1136, vendida a Brandemburgo em 1303','blank','March of Lusatia','Cristianismo católico'),
     PYU:('Cidades-Estado','do povo pyu, no médio Irauádi, com Sri Ksetra; absorvidas por Pagan no século XI','blank','Pyu city-states','Budismo'),
     CAR:('Estado carmata','dos carmatas ismaelitas, no leste da Arábia; caiu diante dos uiúnidas por volta de 1077','blank','Qarmatians','Islã xiita'),

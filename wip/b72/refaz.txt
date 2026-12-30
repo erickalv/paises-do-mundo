@@ -1,6 +1,6 @@
-156886 formas 4949 entidades; terras de 1000: ['Aaniiih', 'A
+156943 formas 4949 entidades; terras de 1000: ['Aaniiih', 'A
 103 novas 792 estáveis
 FIM 0
-mínimo livre 4837 MB
+mínimo livre 4842 MB
 FIM 0
 ACABOU
