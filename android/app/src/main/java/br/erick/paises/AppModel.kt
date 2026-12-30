@@ -1035,10 +1035,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         .sortedByDescending { it.sr }.distinctBy { it.name }.sortedBy { it.name }
     /** "3/12" while going through [f]; only the count before that */
     fun stepText(f: Category): String {
-        val name = visited?.takeIf { it.first == f.id }?.second ?: return "${filterCount(f)}"
         val list = members(f)
+        val name = visited?.takeIf { it.first == f.id }?.second
         val i = list.indexOfFirst { it.name == name }
-        return if (i < 0) "${filterCount(f)}" else "${i + 1}/${list.size}"
+        return if (i < 0) "${list.size}" else "${i + 1}/${list.size}"
     }
     /** selects the next territory of [f] in this year (by name, then from the start again) and turns the globe to it */
     fun goToNext(f: Category, host: GlobeHost) {
