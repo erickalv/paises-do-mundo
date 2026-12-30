@@ -10,7 +10,7 @@ import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.horizontalScroll
-import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -135,7 +135,7 @@ fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine
         val empires = remember(model.categories) { model.categories.filter { it.first == EMPIRES_GROUP }.flatMap { it.second }.map { it.id }.toSet() }
         val line = mine.filter { it.id !in empires }
         if (line.isEmpty()) return
-        Row(Modifier.fillMaxWidth().padding(top = Space.s).horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(Space.s)) {
+        Row(Modifier.fillMaxWidth().padding(top = Space.s).horizontalScroll(remember(name, owner, year) { ScrollState(0) }), horizontalArrangement = Arrangement.spacedBy(Space.s)) {
             for (c in line) {
                 ClassChip(model, c)
                 if (model.isOn(c) && hasArticle(c)) SmallButton("Wikipédia") { openArticle(ctx, c) }
