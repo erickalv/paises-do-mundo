@@ -1,7 +1,7 @@
 """Correções de lugar que valem em vários blocos: a terra que o mapa do app ou o OpenHistoricalMap dá a um governo décadas antes da hora.
 Cada regra: (área, {governos que perdem a terra}, [(ano1, ano2, governo novo)]), sempre em 31/dez. Governo novo '@lon,lat' = quem tem esse ponto naquele ano.
 As emendas chamam remenda(B, E, _p, cria, NE, ano1, ano2) depois da estepe; motivo e fonte de cada regra ao lado dela e em docs/decisoes/."""
-import json,ducados
+import json,ducados,norte
 from shapely.geometry import box,Point,Polygon,shape
 from shapely.ops import unary_union
 import shapely
@@ -410,6 +410,12 @@ def regras(NE):
     (box(38,33.5,46,38.5),{'Mosul (zênguidas)'},[(840,1126,'@43.13,36.35')]),   # Zengi só recebe Mossul em 1127: antes, o mesmo governo da cidade
     (box(11,52.8,14.5,54.7),{'Senhorio de Mecklemburgo'},[(840,1166,'@11.6,53.8')]),   # Pribislau só recebe a terra em 1167: antes, dos obotritas
     (box(15.5,52.6,17.8,53.7),{'Polônia (Boleslau III, o Boca-Torta)'},[(1138,1149,'@16.93,52.41')]),   # norte da Grande Polônia: Boleslau III morreu em outubro de 1138
+    (Point(-5.17,36.74).buffer(.28),Comeca({'Taifa de Granada'}),[(1065,1090,'@-5.98,37.39')]),   # Ronda: de Sevilha desde 1065. Wikipedia: Taifa of Ronda
+    (Point(.52,40.85).buffer(.42).intersection(provincias(('ESP','Tarragona'),('ESP','Castellón'),('ESP','Teruel'))),Comeca({'Taifa de Lérida (al-Muzaffar)'}),[(1060,1080,'@-0.88,41.65')]),   # Tortosa: de Saragoça de 1060 até a partilha de 1081. Wikipedia: Taifa of Tortosa
+    (box(12.21,44.05,12.6,44.36),{'República de Veneza'},[(1441,1462,'@12.24,44.1')]),(box(12.1,44.05,12.21,44.36),{'República de Veneza'},[(1441,1462,'@12.04,44.22')]),   # Cervia: dos Malatesta de Cesena até Veneza a comprar em 1463; Forlì, dos Ordelaffi. Wikipedia: Cervia
+    (norte.KUU,Comeca({'Reino da Suécia'}),[(840,1322,norte.SAM)]),
+    (box(28,68.5,31.5,70.2),{'Samis de Pasvik e Petchenga','Distrito comum russo-norueguês (Pasvik e Petchenga)'},[(840,1322,norte.SAM)]),
+    (norte.GAL,Comeca({'Gwynedd','Principado de Gales'}),[(840,1283,'@-1.5,52.5')]),   # Wirral e Chester: inglesas. Wikipedia: Cheshire, Wirral Peninsula
     # Feldkirch e Bregenz: condes de Montfort até a compra de 1375. Wikipedia: Feldkirch, Vorarlberg; Counts of Montfort
     (box(9.4,46.9,10.25,47.65),Comeca({'Ducado da Áustria','Áustria e Estíria','Marca da Áustria','Terras dos Habsburgo'}),[(1125,1374,'Estados menores do Sacro Império (condados, abadias, cidades e cavaleiros)')]),
     (box(36,55.5,42.5,60),{'Principado de Rostov'},[(1157,1206,'@40.4,56.13')]),   # Rostov só tem príncipe próprio (Constantino) desde 1207. Wikipedia: Konstantin of Rostov, Vladimir-Suzdal
@@ -489,6 +495,7 @@ UZB:('Canato',"nômade, de Abu'l-Khayr; tomou as cidades do Syr Darya em 1446 e 
 FICHA.update({'Champa (ocupação khmer)':('Ocupação','norte de Champa, com Vijaya, sob Suryavarman II de Angkor','blank','Champa','Hinduísmo'),
 'Reino de Janggala':('Reino','a metade leste do reino de Airlangga, em volta do delta do Brantas; reunida a Kediri por volta de 1135','blank','Janggala','Hinduísmo'),
 'Hillah (Banu Mazyad)':('Emirado','árabe e xiita, de Sadaqa, no Eufrates; vassalo rebelde dos seljúcidas','blank','Banu Mazyad','Islã xiita')})
+FUNDO+=norte.FUNDO; FICHA.update(norte.FICHA)   # Finlândia, Lapônia, Carélia e Irlanda gaélica
 FICHA.update(ducados.FICHA)   # os ducados da Alemanha antes de os condados existirem
 def remenda(B,E,_p,cria,NE,a,b):
     """muda B no lugar; devolve {governo: anos em que ganhou terra}"""
@@ -548,8 +555,8 @@ def remenda(B,E,_p,cria,NE,a,b):
     for y0,y1,n,area,pais in FUNDO:
         y0,y1=max(y0,a),min(y1,b); e=cria(n) if y0<=y1 else None
         if e:
-            tem=[f for f in B if f['e']==e and f['g'].intersects(area) and f['g'].intersection(area).area>.5*area.intersection(NE[pais]).area]; falta=[y for y in range(y0,y1+1) if not any(f['y0']<=y<=f['y1'] for f in tem)]
-            if falta: B.append(dict(y0=falta[0],y1=falta[-1],c=0,z=1,e=e,g=_p(area.intersection(NE[pais])),f='remenda.py (terra sem governo próprio no mapa de baixo)')); anos.setdefault(e,set()).update(falta); print('remenda fundo',falta[0],falta[-1],n)
+            chao=area.intersection(NE[pais]); tem=[f for f in B if f['e']==e and f['g'].intersects(chao) and f['g'].intersection(chao).area>.5*chao.area]; falta=[y for y in range(y0,y1+1) if not any(f['y0']<=y<=f['y1'] for f in tem)]
+            if falta: B.append(dict(y0=falta[0],y1=falta[-1],c=0,z=1,e=e,g=_p(chao),f='remenda.py (terra sem governo próprio no mapa de baixo)')); anos.setdefault(e,set()).update(falta); print('remenda fundo',falta[0],falta[-1],n)
     SOME={'Império Mogol','Império Suri','Sultanato de Délhi (dinastia Lodi)'}   # formas de fundo, cobertas por outras: antes da fundação vale o mapa do app
     for f in [f for f in B if f['e'][:2]=='c-' and (f['g'].area<(.1 if f['z'] else .05) or nome(f['e'],f['y0']) in SOME)]:
         n0=NASCE.get(nome(f['e'],f['y0']))

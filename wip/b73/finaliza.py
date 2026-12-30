@@ -222,6 +222,8 @@ if __name__=='__main__':
     P=json.load(open(pf)); HP=json.load(open(ph)); assert not set(HP['u'])&set(U)
     HP['anos']=[975,2026]; HP['trechos']=[[975,975],[Y0,Y1]]; HP['u'].update(U)
     for n,l in mv.items(): HP['v'][n]=HP['v'].get(n,[])+junta(l)
+    for n,l in {'Sinai (ocupação israelense)':[[1980,1981,3440,2940,.00055]]}.items():   # lugar conferido à mão: pelo mapa de 1900 o Egito inteiro cai no nome do Sinai
+        if n in HP['v']: HP['v'][n]=l
     # nomes do meio (1301-1814) não têm forma nova: o mapa atual vale sozinho
     todas=P+S
     for i,s in enumerate(todas): s['id']=i

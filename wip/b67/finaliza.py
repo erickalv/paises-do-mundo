@@ -8,6 +8,8 @@ from shapely.ops import unary_union,polylabel
 from shapely.prepared import prep
 from shapely.strtree import STRtree
 pf,ph,sf,sh=sys.argv[1:5]; F,E=pickle.load(open('bloco.pkl','rb'))
+fiapo=lambda f:f['f'].startswith('remenda.py') and 2*f['g'].area<.007*f['g'].length   # tira de menos de 700 m, sobra de uma regra em cima da outra: não é terra de ninguém
+k0,e0=len(F),{f['e'] for f in F}; F[:]=[f for f in F if not fiapo(f)]; print('fiapos fora:',k0-len(F),'· sumiram:',sorted(e0-{f['e'] for f in F}),flush=True)
 A0=6371.0**2
 NEF=json.load(open('ne/ne_10m_admin_0_countries.geojson'))['features']; NE={f['properties']['ADM0_A3']:make_valid(shape(f['geometry'])) for f in NEF}
 partes=lambda g:[p for p in shapely.get_parts(shapely.get_parts(g)) if p.geom_type=='Polygon' and not p.is_empty]
@@ -220,6 +222,8 @@ if __name__=='__main__':
     P=json.load(open(pf)); HP=json.load(open(ph)); assert not set(HP['u'])&set(U)
     HP['anos']=[1000,2026]; HP['trechos']=[[1000,1125],[Y0,Y1]]; HP['u'].update(U)
     for n,l in mv.items(): HP['v'][n]=HP['v'].get(n,[])+junta(l)
+    for n,l in {'Sinai (ocupação israelense)':[[1980,1981,3440,2940,.00055]]}.items():   # lugar conferido à mão: pelo mapa de 1900 o Egito inteiro cai no nome do Sinai
+        if n in HP['v']: HP['v'][n]=l
     # nomes do meio (1301-1814) não têm forma nova: o mapa atual vale sozinho
     todas=P+S
     for i,s in enumerate(todas): s['id']=i

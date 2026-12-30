@@ -1,4 +1,4 @@
-# 2026-12-XX: bloco 1125–1149 do mapa novo
+# 2026-12-24: bloco 1125–1149 do mapa novo
 **Contexto:** décima primeira parte da etapa 4. Mesmo método do bloco 1150–1174: cada ano é uma divisão completa do mundo, feita para trás a partir de 1150, com linhas do OpenHistoricalMap, da Cliopatria e do Natural Earth e zonas por cidade. Situação em 31/dez. Fontes dos textos: Wikipedia em inglês.
 
 ## Europa ocidental
@@ -46,4 +46,9 @@
 - **Finlândia, Lapônia e Finnmark** aparecem suecas e norueguesas cedo demais, em anos antes de 1323: issue 78.
 
 ## Provas
-@PROVA@
+- **Montagem:** 1125–1149, 1150–1174 e 1175–1199 saíram de uma montagem só (`tools/formato2/bloco1125/`).
+- **Cidades do bloco:** 1343 de 2687 conferências iguais à lista herdada do bloco seguinte. As diferenças são os governos próprios destes anos ou lugares em que o mapa do app já mostra o mesmo nome. As cidades com data conhecida (`cid67.txt`) foram conferidas na divisão, antes da emenda.
+- **Anos já publicados:** as provas de 1200 a 2026 deram o mesmo resultado de antes, salvo Mascate de 1225 a 1250 (Omã dos nabânidas), Xining em 1225 (Xia Ocidental) e Masoller de 1550 a 1618 (charruas), de propósito.
+- **Comparação ponto a ponto** com o bloco vizinho (`compara.py`, um ponto a cada 0,2 grau): só mudou o que está descrito acima e umas poucas beiras de até 45 km.
+- **Provas antigas:** 462 de 462 cidades e 169 de 169 do arquipélago. **Licenças:** 138 formas do OpenHistoricalMap lidas, todas CC0.
+- **Achado depois da montagem:** um pedaço ao norte de Poznań levava o nome de Boleslau III até 1149, e os carlucos de Almaliq já eram vassalos dos Kara Khitai antes de 1134. Os dois nomes foram acertados na ficha (`ajuste67.py`); a regra já está em `remenda.py` e `funda.txt`.

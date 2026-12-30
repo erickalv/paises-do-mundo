@@ -240,3 +240,5 @@ República de Dithmarschen|1226|Dithmarschen (aldeias autônomas)|Aldeias livres
 Margraviato de Brandemburgo-Ansbach (com Kulmbach)|1397|Burgraviato de Nuremberg (Hohenzollern)|Burgraviato|Burgraviate of Nuremberg
 Burgraviato de Nuremberg (Hohenzollern)|1191|Burgraviato de Nuremberg (condes de Raabs)|Burgraviato|Burgraviate of Nuremberg
 Carlucos (vassalos dos Kara Khitai)|1133|Carlucos|Principado|Karluks
+República da Colômbia (Nova Granada)|1820|Grã-Colômbia|República|Gran Colombia
+Colômbia (Grã-Colômbia em dissolução)|1830|Grã-Colômbia (em dissolução)|República|Gran Colombia
