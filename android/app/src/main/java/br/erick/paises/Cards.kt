@@ -68,8 +68,8 @@ fun PlaceCard(model: AppModel) {
     var more by remember { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-    // the most it may take (a short card takes less): with the ruler under it, more than this leaves the globe tiny
-    val maxH = (LocalConfiguration.current.screenHeightDp * if (more) 0.44f else 0.42f).dp
+    // the most it may take, open or closed (a short card takes less): with the ruler under it, more leaves the globe tiny
+    val maxH = (LocalConfiguration.current.screenHeightDp * 0.38f).dp
 
     val owner = pk.owner
     // tapped in the first moments: what is still being read shows up when it arrives
@@ -107,7 +107,7 @@ fun PlaceCard(model: AppModel) {
         Column(Modifier.verticalScroll(scroll).padding(end = Space.s)) {
             // closed: two rows of empire and unions at most, the rest with "Ver líderes e história"
             if (lists) Empires(model, pk.name, year, if (more) Int.MAX_VALUE else 2)
-            if (facts.isNotEmpty()) Facts(facts)
+            if (facts.isNotEmpty()) Facts(facts, if (more) Int.MAX_VALUE else 2)
             if (pk.known && more) ClassChips(model, pk.name, owner, year)
             if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
             if (more) {
@@ -167,13 +167,15 @@ private fun Empires(model: AppModel, name: String, year: Int, max: Int) {
 
 /** label and value, one fact per line, in a box */
 @Composable
-private fun Facts(facts: List<Pair<String, String>>) {
+/* [lines]: a long value is cut in the closed card and read whole when it is open */
+private fun Facts(facts: List<Pair<String, String>>, lines: Int) {
     Column(Modifier.fillMaxWidth().padding(top = Space.s).clip(ButtonShape).background(Surface).padding(horizontal = Space.m)) {
         for ((i, f) in facts.withIndex()) {
             if (i > 0) Box(Modifier.fillMaxWidth().height(1.dp).background(Line.copy(alpha = .6f)))
             Row(Modifier.fillMaxWidth().padding(vertical = 7.dp).semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically) {
                 Text(f.first, color = Muted, fontSize = Type.label, modifier = Modifier.weight(.42f))
-                Text(f.second, color = TextC, fontSize = Type.note, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.58f), textAlign = TextAlign.End)
+                Text(f.second, color = TextC, fontSize = Type.note, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.58f), textAlign = TextAlign.End,
+                    maxLines = lines, overflow = TextOverflow.Ellipsis)
             }
         }
     }
