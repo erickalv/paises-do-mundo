@@ -225,7 +225,7 @@ class GeoData(ctx: Context) {
     }
 
     /** impérios e os Estados de dentro deles, uniões e vassalagens, por nome e ano */
-    private val allGroups: Groups by lazy {
+    val allGroups: Groups by lazy {
         runCatching { Groups.read(appCtx.assets.open("grupos.json").bufferedReader().use { it.readText() }) }
             .onFailure { android.util.Log.e("Groups", "grupos não lidos", it) }.getOrDefault(Groups.NONE)
     }
@@ -234,17 +234,18 @@ class GeoData(ctx: Context) {
     val groups: Groups get() = if (separate) Groups.NONE else allGroups
     fun separateStates(on: Boolean) {
         separate = on
-        grouped.evictAll()
     }
 
     private val grouped = android.util.LruCache<Int, Map<Group, List<YearUnit>>>(8)
 
     /** os impérios do ano com os territórios deles que o mapa mostra; só os que têm dois ou mais (um sozinho já é um território só) */
-    fun empiresOn(y: Int): Map<Group, List<YearUnit>> = grouped.get(y) ?: run {
+    fun empiresOn(y: Int): Map<Group, List<YearUnit>> = if (separate) emptyMap() else allEmpiresOn(y)
+    /** [empiresOn] whatever the switch of Camadas says: the "Categorias" sheet classifies the same either way */
+    fun allEmpiresOn(y: Int): Map<Group, List<YearUnit>> = grouped.get(y) ?: run {
         val m = LinkedHashMap<Group, ArrayList<YearUnit>>()
         for (u in unitsOn(y)) {
-            groups.of(u.name, y)?.let { m.getOrPut(it) { ArrayList() } += u }
-            for (g in groups.partly(u.name, y)) m.getOrPut(g) { ArrayList() } += u
+            allGroups.of(u.name, y)?.let { m.getOrPut(it) { ArrayList() } += u }
+            for (g in allGroups.partly(u.name, y)) m.getOrPut(g) { ArrayList() } += u
         }
         m.filter { (g, us) -> us.size > 1 && us.any { g.has(it.name, y) } }.also { grouped.put(y, it) }
     }

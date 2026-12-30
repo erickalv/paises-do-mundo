@@ -59,7 +59,6 @@ internal val FORM_TERMS = mapOf(
     "Canato" to "Estado governado por um cã, comum entre povos da estepe da Ásia.",
     "Província ou região autônoma" to "Parte de um país ou império, com administração própria.",
     "Estado religioso" to "Governado por uma autoridade religiosa ou por uma ordem da Igreja.",
-    HRE to "Um dos muitos Estados que formavam o Sacro Império Romano-Germânico, na Europa Central.",
     "Condado" to "Território governado por um conde.",
     "Confederação ou federação" to "União de Estados ou povos que mantêm parte do seu próprio governo.",
     "Território sem governo" to "Terra que nenhum Estado governa de fato.",

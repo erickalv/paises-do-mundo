@@ -258,7 +258,9 @@ fun ColorsSheet(model: AppModel) {
     }
     val groups = model.categories
     var group by rememberSaveable { mutableStateOf(groups.first().first) }
-    val cats = groups.firstOrNull { it.first == group }?.second ?: groups.first().second
+    // empires and unions: only those of the year on the globe (and the ones already chosen)
+    val year = model.year
+    val cats = (groups.firstOrNull { it.first == group }?.second ?: groups.first().second).filter { c -> c.present?.invoke(year) != false || model.isOn(c) }
     val maxH = (LocalConfiguration.current.screenHeightDp * 0.46f).dp
     Column(
         Modifier.sheet()
@@ -285,6 +287,7 @@ fun ColorsSheet(model: AppModel) {
         }
         // each group starts at its top
         val state = remember(group) { androidx.compose.foundation.lazy.LazyListState() }
+        if (cats.isEmpty()) Text("Nenhum em ${yearLabel(year)}.", color = Muted, fontSize = Type.label, modifier = Modifier.padding(16.dp))
         LazyColumn(Modifier.fillMaxWidth().weight(1f, fill = false), state = state) {
             itemsIndexed(cats, key = { _, c -> c.id }) { _, c ->
                 val on = model.isOn(c)
