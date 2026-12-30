@@ -68,8 +68,8 @@ fun PlaceCard(model: AppModel) {
     var more by remember { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-    // the most it may take (a short card takes less): closed, under half of the screen, so the globe stays in sight
-    val maxH = (LocalConfiguration.current.screenHeightDp * if (more) 0.56f else 0.46f).dp
+    // the most it may take (a short card takes less): with the ruler under it, more than this leaves the globe tiny
+    val maxH = (LocalConfiguration.current.screenHeightDp * if (more) 0.44f else 0.42f).dp
 
     val owner = pk.owner
     // tapped in the first moments: what is still being read shows up when it arrives
@@ -118,6 +118,10 @@ fun PlaceCard(model: AppModel) {
                         for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
                     }
                 }
+                Section("Quem governou aqui")
+                val list = reigns
+                if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
+                else Reigns(model, list)
             }
         }
         // fades out where there is more below, instead of a row cut dry
@@ -125,13 +129,6 @@ fun PlaceCard(model: AppModel) {
         }
         // closed: the classes in one line of their own, below what scrolls
         if (pk.known && !more) Box(Modifier.padding(end = Space.s)) { ClassChips(model, pk.name, owner, year, oneLine = true) }
-        // who ruled here stays in sight; what is above it scrolls
-        if (more) {
-            Section("Quem governou aqui")
-            val list = reigns
-            if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
-            else Reigns(model, list)
-        }
         // stays in sight under what scrolls
         Row(
             Modifier.fillMaxWidth().heightIn(min = Sizes.button).clip(ButtonShape).clickable(role = Role.Button) { more = !more }
