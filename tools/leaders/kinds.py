@@ -108,7 +108,7 @@ FORM = {
     "Austrália": [(0, 9999, "Monarquia federal da Commonwealth")], "Canadá": [(0, 9999, "Monarquia federal da Commonwealth")],
     "Nova Zelândia": [(0, 9999, "Monarquia da Commonwealth")], "Suíça": [(0, 9999, "Confederação (república federal)")],
     "Áustria": [(0, 9999, "República federal")], "Bósnia e Herzegovina": [(0, 9999, "República federal")], "Nigéria": [(0, 9999, "República federal")],
-    "Etiópia (federal)": [(0, 9999, "República federal")], "Tibete": [(0, 9999, "Teocracia budista (dalai-lama)")], "China": [(0, 9999, "República")],
+    "Etiópia (federal)": [(0, 9999, "República federal")], "Tibete": [(842, 1246, "Reinos e chefias locais"), (1247, 1353, "Governo religioso"), (1354, 1641, "Reino"), (1642, 9999, "Teocracia budista (dalai-lama)")], "China": [(0, 9999, "República")],
     "Mongólia": [(0, 9999, "República")], "Tunísia": [(0, 1956, "Beilhique (vassalo otomano)"), (1957, 9999, "República")],
     "Burundi": [(0, 1965, "Reino"), (1966, 9999, "República")], "Ruanda": [(0, 1960, "Reino"), (1961, 9999, "República")],
     "Samoa": [(0, 9999, "Monarquia parlamentar eletiva")], "Cidade do Vaticano": [(0, 9999, "Estado papal (teocracia)")],
@@ -255,6 +255,42 @@ NAMED.update({"Đại Nam (Vietnã)": "Império", "Lan Na (Chiang Mai)": "Reino"
 for _k in ("Catalunha e Maiorca (austracistas, por Carlos III)", "Catalunha e Maiorca (austracistas, por Carlos VI)", "Catalunha e Valência (austracistas, por Carlos III)",
            "Catalunha, Valência e Maiorca (austracistas, por Carlos III)"):
     NAMED[_k] = "Território austracista (Guerra de Sucessão Espanhola)"
+
+# O parêntese diz de quem é a terra, ou o que se passava nela, e não a forma do próprio território (issue 60). Onde o parêntese é o próprio
+# Estado, como em "Java (Reino de Medang)", a forma tirada dele está certa e o nome não entra aqui.
+_ANTES = set(NAMED)
+def _parte(de, *nomes): NAMED.update({n: "Parte d" + de for n in nomes})
+_parte("o Reino da Itália", *(f"{n} (Reino da Itália)" for n in ("Vêneto", "Milão", "Ferrara, Módena e Reggio", "Gorízia", "Piemonte", "Gênova", "Trento")))
+_parte("o Reino da Dinamarca", "Schleswig (Reino da Dinamarca)")
+_parte("o Reino da Borgonha", "Franco-Condado (Reino da Borgonha)", "Genebra (Reino da Borgonha)")
+_parte("o Reino da Germânia", "Renânia e Palatinado (estados do Reino da Germânia)", "Hesse (condados do Reino da Germânia)", "Vestfália e Baixo Reno (estados do Reino da Germânia)",
+       *(f"{n} (terras do Reino da Germânia)" for n in ("Nassau", "Oldemburgo", "Lippe", "Schaumburg", "Waldeck")))
+_parte("o Império Bizantino", "Rodes e Dodecaneso (Império Bizantino)", "Bulgária oriental (Império Bizantino)")
+_parte("o Império Búlgaro", "Valáquia (Império Búlgaro)")
+_parte("o Império Samânida", "Herat (Império Samânida)")
+_parte("o Império Gaznévida", "Gazni e Cabul (Império Gaznévida)", "Herat (Império Gaznévida)")
+_parte("o Império de Niceia", "Macedônia (Império de Niceia)")
+_parte("o Império Mongol", "Antigo Xia Ocidental (Império Mongol)")
+_parte("o Reino da Sicília", "Tripolitânia (Reino normando da África)", "Ifríquia (Reino normando da África)")
+_parte("o Reino de Jerusalém", "Tiro, Sídon e Beirute (Reino de Jerusalém)")
+_parte("a Horda de Ouro", "Estepe do Alto Don (Horda de Ouro)", "Podólia (Horda de Ouro)", "Moldávia (Horda de Ouro)")
+_parte("o Sultanato de Délhi", "Bengala (governadores do Sultanato de Délhi)")
+_parte("o Sultanato Bahmani", "Goa (Sultanato Bahmani)")
+_parte("o Império de Vijayanagara", "Goa (Império de Vijayanagara)")
+_parte("o Império Timúrida", "Corásmia (Sultanato Timúrida de Herat)")
+_parte("o Canato Uzbeque (xaibânidas)", "Corásmia (Canato Xaibânida)", "Herat (Canato Xaibânida)")
+_parte("o Sultanato de Bengala", "Orissa (sultanato Karrani)")
+_parte("o Arcebispado de Bremen", "Bremen (cidade do arcebispado)")
+for _k in ("Nassau", "Oldemburgo", "Lippe", "Schaumburg", "Waldeck", "Gorízia", "Tirol"): NAMED[_k + " (terras do Sacro Império)"] = "Terras do Sacro Império"
+NAMED.update({"Hesse (condados do Sacro Império)": "Condados do Sacro Império Romano", "Alsácia e Metz (Sacro Império)": "Terras do Sacro Império",
+ "Alsácia (Sacro Império) e Metz (França)": "Território dividido", "Decão (Império Rashtrakuta)": "Império", "Decão (Império Chalukya Ocidental)": "Império",
+ "Java (Império Majapahit)": "Império", "Gansu e Ningxia (Império Tibetano e dinastia Tang)": "Território dividido", "Dongdan (reino vassalo dos quitanos)": "Estado vassalo (reino)",
+ "Armênia (reinos bagrátidas e emirado de Dvin)": "Reinos e emirado", "Corásmia (Horda de Ouro ao norte, Chagatai ao sul)": "Território dividido",
+ "Kuban e Don (cossacos, nogais, Canato da Crimeia e otomanos)": "Território dividido", "Java (Majapahit e Sultanato de Demak)": "Território dividido",
+ "Córsega (reino concedido a Aragão; senhores locais)": "Senhorios", "Herat (cercada pelo Império Durrani)": "Território sitiado",
+ "Ezo (ainus; leste sob o xogunato desde 1799)": "Território dividido", "Ezo (forças do antigo xogunato)": "Governo rebelde",
+ "Províncias Unidas do Rio da Prata (sem governo central)": "Confederação de províncias (sem governo central)"})
+PARENTESE = set(NAMED) - _ANTES  # nomes que leaders/emendas.py corrige em leaders.json
 
 def form_of(name, y, indep=True):
     if name in NAMED: return NAMED[name]

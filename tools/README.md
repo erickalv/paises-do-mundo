@@ -90,6 +90,8 @@ Depois de cada publicação de `hist2.json` (motivos em `docs/decisoes/2026-12-3
 Nomes fora de época: `python3 tools/formato2/lascas.py` mostra e corrige (`--grava`) os restos de traçado com o nome de um Estado que ainda não existia ou já tinha acabado; a lista é a do próprio arquivo. Rodar entre `corta.py --sem` e `gera.py`.
 
 Povos e reinos de 1000 em diante com fonte de arqueologia (sudoeste e planícies da América do Norte, Ártico, costa do Peru, Marajó, Tekrur, Gana, Tuva, Oceania): `povos1000_dados.py` é a tabela (contorno, nomes, anos, textos), `povos1000.py --grava` desenha as regiões por cima só dos nomes que elas substituem, e `povos1000_rotulos.py --grava` acerta o lugar dos nomes. Já aplicado em 31/12/2026: só rodar de novo sobre um `hist2` anterior a isso, depois de `corta.py --sem`. Motivos em `docs/decisoes/2026-12-31-fronteiras-1000-1049-novas-fontes.md`.
+Outras tabelas para os mesmos programas: `povos_indonesia.py`, `povos_colonias.py` e `povos_sobras.py` (issues 70, 64, 46 e 45), com `TABELA=povos_indonesia,povos_colonias,povos_sobras` antes de `python3 povos1000.py --grava` e de `povos1000_rotulos.py --grava`. Cada tabela só pode ser aplicada uma vez; para emenda nova, fazer uma tabela nova. Motivos em `docs/decisoes/2026-12-31-oito-issues-da-revisao.md`.
+`tools/leaders/emendas.py --grava` leva correções pontuais de governo a `leaders.json`, `history.json` e `religion.json` sem refazer os líderes; pode repetir.
 
 ## Cores do mapa
 

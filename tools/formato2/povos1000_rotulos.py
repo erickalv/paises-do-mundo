@@ -3,14 +3,15 @@ alguns anos. Também o lugar novo ("v") dos nomes do mapa de base que ficaram de
 import collections,json,math,sys,shapely
 from shapely.geometry import Point,Polygon
 from shapely.ops import unary_union
-from povos1000 import Editor,anos_de,junta,em,A
-from povos1000_dados import REGIOES
+from povos1000 import Editor,anos_de,junta,em,A,REGIOES
 from corta import partes
+ULT=max([1899]+[r['a1'] for r in REGIOES])
+NOVAS={r['k'] for r in REGIOES if r['n']}   # ilha pequena com ficha própria (Savu) não é sobra
 SOME=1e-5       # esterradianos (400 km²): menos que isto é sobra de traçado
 def main():
     E=Editor(); M,U=E.M,E.U; nomes={n for r in REGIOES for n in [*r.get('tudo',()),*r.get('sobre',())]}|{r['n'] for r in REGIOES if r['n']}
     # nomes trocados por ano em FICHAS também: a chave decide
-    chaves={r['k'] for r in REGIOES}|{f['k'] for f in M.formas if f['y0']<=1899 and f['k'] in U and any(n[2] in nomes and n[0]<=1899 for n in U[f['k']]['n'])}
+    chaves={r['k'] for r in REGIOES}|{f['k'] for f in M.formas if f['y0']<=ULT and f['k'] in U and any(n[2] in nomes and n[0]<=ULT for n in U[f['k']]['n'])}
     G,O=M.G,M.O; fim=collections.defaultdict(lambda:1000)
     for r in REGIOES:
         for k in chaves:
@@ -37,7 +38,7 @@ def main():
         for a,b in zip(cortes,cortes[1:]):
             b-=1; vis={c:t[max(y for y in t if y<=a)] for c,t in pc.items() if any(y<=a for y in t)}; vis={c:g for c,g in vis.items() if not g.is_empty}
             ar=sum(sr(g,((c[1]+.5)*G+O)/100) for c,g in vis.items())
-            if ar<SOME:
+            if ar<(1e-6 if k in NOVAS else SOME):
                 if any(q[0]<=b and q[1]>=a for q in U[k]['p']+U[k]['n']) or any(f['y0']<=b and f['y1']>=a for f in fs): some.append([a,b])
                 continue
             # o lugar de antes serve se ainda está à vista
@@ -69,9 +70,9 @@ def main():
     for n in sorted({n for r in REGIOES for n in [*r.get('tudo',()),*r.get('sobre',())]}-{'(vazio)'}):
         un=collections.defaultdict(list)
         for e in E.eras:
-            if e['y1']<1000 or e['y0']>1899: continue
+            if e['y1']<1000 or e['y0']>ULT: continue
             for i,u in enumerate(e['u']):
-                if u[0]==n: un[max(1000,e['y0']),min(1899,e['y1'])]=[u[2]*100,u[3]*100,{j for j,m in enumerate(e['m']) if m==i}]
+                if u[0]==n: un[max(1000,e['y0']),min(ULT,e['y1'])]=[u[2]*100,u[3]*100,{j for j,m in enumerate(e['m']) if m==i}]
         if not un: continue
         nv=[]; 
         for (a0,a1),(x,y,us) in un.items():
