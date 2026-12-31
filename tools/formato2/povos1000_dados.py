@@ -94,7 +94,7 @@ for k,ate in [('c-tribos-saarauis',1883),('c-povos-do-alto-nilo-dincas-nueres-ch
     ('c-sultanato-de-indragiri',1297),('c-sultanato-de-berau',1599),('c-potawatomis',1782),('c-chechenia-e-daguestao-povos-e-canatos-independentes',1721),('c-wyandots-shawnees-e-odawas',1794),
     ('c-chefias-do-oeste-do-punjab-siais-tiwanas-e-outros',1700),('c-sultanato-de-banten',1681),('c-povos-do-amur-daurs-evenques-e-nanais',1642),('c-imamato-zaidita-do-iemen',1505),
     ('c-reino-purepecha-michoacan',1299),('c-reino-paramara-de-malwa',1142)]: sem(k,1000,ate)
-f('c-sultanato-dos-majeerteen',1000,1499,t='Clãs')
+f('c-sultanato-dos-majeerteen',1000,1499,t='Povos e chefias')
 f('c-sultanato-de-banten',1552,1681,o='sultanato do oeste de Java')
 f('c-reino-paramara-de-malwa',1000,1142,o='da dinastia Paramara, com a capital em Dhar')
 f('c-reino-chimu',1000,1219,o='do vale do Moche, com capital em Chan Chan')
