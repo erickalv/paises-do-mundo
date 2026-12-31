@@ -364,7 +364,8 @@ internal fun YearDialog(model: AppModel) {
                     onValueChange = { v -> text = v.filter { it in '0'..'9' }.take(6); wrong = false },
                     singleLine = true,
                     textStyle = TextStyle(color = TextC, fontSize = Type.display, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center),
-                    cursorBrush = SolidColor(Gold),
+                    // empty, the cursor would cross the hint
+                    cursorBrush = SolidColor(if (text.isEmpty()) Color.Transparent else Gold),
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Go),
                     keyboardActions = KeyboardActions(onGo = { submit() }, onDone = { submit() }),
                     modifier = Modifier.fillMaxWidth().focusRequester(focus),
