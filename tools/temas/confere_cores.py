@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Confere em Themes.kt que o território tocado (pick) e os que dependem dele (sub) não se confundem com nenhuma outra cor do mapa.
 
-python3 tools/temas/confere_cores.py      (só precisa do numpy; termina com erro se alguma cor ficar perto demais)
+python3 tools/temas/confere_cores.py      (numpy e pillow; termina com erro se alguma cor ficar perto demais)
 
 Distância CIEDE2000: abaixo de ~10 duas cores separadas no mapa já parecem a mesma. No Satélite as cores são transparentes, então a
-conta é feita sobre quatro fundos da foto (floresta, estepe, deserto, gelo). As misturas 72/28 são as dos territórios de dentro de um
+conta é feita sobre quatro fundos da foto (floresta, estepe, deserto, gelo). Na História o Satélite mostra a foto sem cor nenhuma por cima:
+pick e sub também são comparados com todas as cores de terra dela (earth.jpg). As misturas 72/28 são as dos territórios de dentro de um
 Estado maior (AppModel.style, formas "n2:m:"), e os tons são os dos Estados agrupados num império."""
 import pathlib, re, sys
 import numpy as np
@@ -56,6 +57,14 @@ def distancia(p, q, fundos):
     return min(ciede2000(*(c * a + np.array(f) * (1 - a) for c, a in (p, q))) for f in fundos)
 
 
+def terra_da_foto():
+    """as cores de terra da foto do Satélite, em passos de 12, sem as que quase não aparecem"""
+    from PIL import Image
+    px = np.array(Image.open(KT.parents[4] / "assets/earth.jpg").convert("RGB").resize((720, 360), Image.BOX)).reshape(-1, 3).astype(float)
+    cores, n = np.unique(px[px[:, 0] >= px[:, 2] * .95] // 12, axis=0, return_counts=True)
+    return [tuple(c * 12 + 6) for c in cores[n >= 8]]
+
+
 def temas():
     for b in re.split(r"\n    Theme\(\n", KT.read_text())[1:]:
         t = {k: [int(v, 16)] for k, v in re.findall(r"\b(\w+) = c\(0x(\w{8})\)", b)}
@@ -78,6 +87,13 @@ def main():
                 if x < MINIMO:
                     ruins += 1
                     print(f"   PERTO DEMAIS {x:4.1f} {k}")
+            if foto:
+                c, a = rgba(t[q][0])
+                x, k = min((ciede2000(c * a + np.array(f) * (1 - a), f), f) for f in terra_da_foto())
+                print(f"{nome:10} {q:4} na foto:    {x:4.1f} {tuple(map(int, k))}")
+                if x < MINIMO:
+                    ruins += 1
+                    print(f"   PERTO DEMAIS {x:4.1f} da foto")
         x = distancia(rgba(t["pick"][0]), rgba(t["sub"][0]), fundos)
         if x < ENTRE_OS_DOIS:
             ruins += 1

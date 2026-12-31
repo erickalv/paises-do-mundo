@@ -42,6 +42,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
@@ -136,7 +137,8 @@ fun PlaceCard(model: AppModel) {
         } else {
             // another place starts at its top
             val scroll = remember(point) { ScrollState(0) }
-            Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
+            Box(Modifier.weight(1f, fill = false)) {
+            Column(Modifier.verticalScroll(scroll).padding(end = Space.s)) {
                 // who is in power comes first: further down it fell below what the open card shows
                 if (people.isNotEmpty()) {
                     Section("No poder em ${yearLabel(year)}")
@@ -145,7 +147,7 @@ fun PlaceCard(model: AppModel) {
                         for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
                     }
                 }
-                if (lists) Empires(model, pk.name, year)
+                if (lists) Empires(model, pk.name, year, Int.MAX_VALUE)
                 if (facts.isNotEmpty()) Facts(facts, pk.name)
                 if (pk.known) ClassChips(model, pk.name, owner, year)
                 if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
@@ -155,17 +157,24 @@ fun PlaceCard(model: AppModel) {
                 if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
                 else Reigns(model, list)
             }
+            // fades out where there is more below, instead of a row cut dry
+            if (scroll.canScrollForward) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(20.dp).background(Brush.verticalGradient(listOf(Solid.copy(alpha = 0f), Solid))))
+            }
         }
     }
 }
 
 /** "Parte do Sacro Império Romano" and the unions and leagues of the place: a tap lights up the whole of it on the map */
 @Composable
-private fun Empires(model: AppModel, name: String, year: Int) {
+private fun Empires(model: AppModel, name: String, year: Int, max: Int) {
     val whole = model.pickedGroup(year)
     if (whole != null) {
-        val n = remember(whole, year) { model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.distinctBy { it.name }.size }
-        val what = if (n == 1) "1 território no mapa" else "$n territórios no mapa"
+        val what = remember(whole, year) {
+            val names = model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.map { it.name }.distinct()
+            // few of them go by name: "2 territórios" hid that one of the two was Dinamarca-Noruega
+            val short = names.map { it.substringBefore(" (") }.distinct()
+            if (names.size > 4) "${names.size} territórios no mapa" else if (short.size == 1) short[0] else short.dropLast(1).joinToString(", ") + " e " + short.last()
+        }
         Text(if (name == whole.name) "Conjunto inteiro: $what" else "${whole.name}, conjunto inteiro: $what", color = TextC, fontSize = Type.label,
             modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
         return
@@ -175,7 +184,7 @@ private fun Empires(model: AppModel, name: String, year: Int) {
             model.partlyIn(name, year).map { it to "Só uma parte é ${it.ofName}" } +
             model.linksOf(name, year).map { it to "Grupo: ${it.name}" + if (it.hasPart(name, year)) " (só uma parte)" else "" }
     }
-    for ((g, text) in rows) Row(
+    for ((g, text) in rows.take(max)) Row(
         Modifier.fillMaxWidth().heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "mostrar tudo no mapa") { model.selectGroup(g) },
         verticalAlignment = Alignment.CenterVertically,
     ) {

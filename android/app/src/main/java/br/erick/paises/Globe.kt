@@ -820,6 +820,8 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
 
     /** y below which the side buttons end (capped on short screens, so a landscape view is not emptied) */
     private fun sideButtonsBottom() = min(520f * d, height * 0.7f)
+    /** x where the side buttons begin: farther in when they take two columns */
+    private fun sideButtonsLeft(min: Float) = host.sideButtons.let { if (it.isEmpty) width - min else kotlin.math.min(width - min, it.left - 4 * d) }
 
     private fun drawEvents(canvas: Canvas, events: List<HistEvent>, placed: ArrayList<FloatArray>, solid: ArrayList<FloatArray>) {
         val cam = host.cam
@@ -858,7 +860,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 val txt = floatArrayOf(cx - 2 * d, my - 9 * d, cx + tw + 2 * d, my + 9 * d)
                 val b = floatArrayOf(min(dot[0], txt[0]), min(dot[1], txt[1]), max(dot[2], txt[2]), max(dot[3], txt[3]))
                 if (b[0] < 0 || b[1] < 44 * d || b[3] > height || !onGlobe(cx, my) || !onGlobe(cx + tw, my)) continue
-                if (b[2] > width - 76 * d && b[1] < sideButtonsBottom()) continue   // would slide under the buttons at the side of the globe
+                if (b[2] > sideButtonsLeft(76 * d) && b[1] < sideButtonsBottom()) continue   // would slide under the buttons at the side of the globe
                 // only the dot and the text themselves count against the others, not the empty corner between them
                 if (taken(txt)) continue
                 placed += txt; solid += txt
@@ -867,7 +869,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             }
             if (box == null) {
                 // with no room for the text the point alone stays: for the chosen year, and for any event from "Médios" up
-                if (!(e.chosen || level >= 2) || !onGlobe(dot[2], y) || (dot[2] > width - 76 * d && dot[1] < sideButtonsBottom())) continue
+                if (!(e.chosen || level >= 2) || !onGlobe(dot[2], y) || (dot[2] > sideButtonsLeft(76 * d) && dot[1] < sideButtonsBottom())) continue
                 box = dot
             }
             placed += dot; solid += dot
@@ -1009,7 +1011,9 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                 // History: the name inside the territory, without flag (flags are for the game, or the option), and only when
                 // it fits; a long name may run a little past the borders or take two lines, and a tiny territory has it beside
                 val r0 = sqrt(it.sr / PI) * R
-                val fitW = r0 * 2.4
+                // an empire seen from afar is a single name: it may run further past the borders, and always shows just before its states do
+                val whole = it.span < 0
+                val fitW = if (!whole) r0 * 2.4 else if (R > 480 * d) Double.MAX_VALUE else if (r0 >= 14 * d) r0 * 4 else r0 * 2.4
                 fun wOf(t: String, p: Paint, k: String) = nameW.get(k + t) ?: p.measureText(t).also { v -> nameW.put(k + t, v) }
                 val nw = wOf(it.name, nameText, "")
                 val fb = if (flagsOn) flag(it.flag) else null
@@ -1033,16 +1037,16 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
                     canvas.drawText(it.name, tx, by, nameHalo); canvas.drawText(it.name, tx, by, nameText)
                     continue
                 }
-                var names = listOf(it.name)
-                if (nw + 8 * d > fitW) {
-                    // two lines, broken at the space nearest the middle
-                    val sp = it.name.indices.filter { i -> it.name[i] == ' ' }.minByOrNull { i -> abs(i - it.name.length / 2) } ?: continue
-                    val two = listOf(it.name.substring(0, sp), it.name.substring(sp + 1))
-                    if (two.any { l -> wOf(l, nameText, "") + 8 * d > fitW }) continue
-                    names = two
+                fun fits(l: List<String>, w: Double) = l.all { t -> wOf(t, nameText, "") + 8 * d <= w }
+                val names = if (nw + 8 * d <= r0 * 2.4) listOf(it.name) else {
+                    // two lines, broken at the space nearest the middle; an empire of three words can take three
+                    val sp = it.name.indices.filter { i -> it.name[i] == ' ' }.minByOrNull { i -> abs(i - it.name.length / 2) }
+                    val two = if (sp == null) listOf(it.name) else listOf(it.name.substring(0, sp), it.name.substring(sp + 1))
+                    val words = it.name.split(' ')
+                    if (fits(two, fitW)) two else if (whole && words.size == 3 && fits(words, fitW)) words else continue
                 }
                 // second and third lines (a note from the name, then its years), each only when it fits
-                val lines = listOfNotNull(it.sub, it.years).filter { l -> wOf(l, nameSub, "\u0002") + 8 * d <= fitW }
+                val lines = listOfNotNull(it.sub, it.years).filter { l -> wOf(l, nameSub, "\u0002") + 8 * d <= r0 * 2.4 }
                 val sl = nameSub.textSize + 2 * d
                 val nh = lh + (names.size - 1) * (lh + 1 * d)
                 val sh = lines.size * sl
@@ -1279,7 +1283,7 @@ class LabelsView(context: Context, private val host: GlobeHost) : View(context) 
             // the card sits above the label point, with a small pointer down to it
             val top = y - h - 16 * d
             // under the buttons at the side of the globe: a card that high stays to their left
-            val rightEdge = if (top < 340 * d) width - 80 * d else width - 4 * d
+            val rightEdge = if (top < 340 * d) sideButtonsLeft(80 * d) else width - 4 * d
             val left = (x - w / 2).coerceIn(4 * d, max(4 * d, rightEdge - w))
             val box = floatArrayOf(left - 2 * d, top - 2 * d, left + w + 2 * d, y - 8 * d)
             if (top < 0 || placed.withIndex().any { (k, b) -> k != own && box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1] }) continue

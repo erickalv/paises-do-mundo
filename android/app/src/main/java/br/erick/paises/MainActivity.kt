@@ -301,7 +301,9 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             // no header: only the status bar above the globe, so it gets the most room
             Box(Modifier.fillMaxWidth().statusBarsPadding().height(1.dp).onGloballyPositioned { topY = it.boundsInRoot().bottom })
             if (model.mode == Mode.HISTORY && !model.layersOpen && !model.sideOpen) Curtain(model, topY, bottomY)
-            if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd).onGloballyPositioned {
+            // never behind what comes up from the bottom: they only have the height above it
+            val room = with(LocalDensity.current) { if (bottomY > 0f) (bottomY.toDp() - 4.dp).coerceAtLeast(160.dp) else Dp.Unspecified }
+            if (model.mode == Mode.HISTORY) SideButtons(model, Modifier.align(Alignment.TopEnd).heightIn(max = room).onGloballyPositioned {
                 val b = it.boundsInRoot()
                 host.sideButtons = android.graphics.RectF(b.left, b.top, b.right, b.bottom)
             })

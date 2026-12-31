@@ -37,6 +37,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowColumn
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -189,9 +191,11 @@ private fun NavItem(label: String, on: Boolean, modifier: Modifier, icon: (Float
 }
 
 // ---------------------------------------------------------------- floating buttons of the History screen
+/** the buttons that do not fit in the height the caller gives (card open, small screen, large print) go to a second column */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun SideButtons(model: AppModel, modifier: Modifier) {
-    Column(modifier.statusBarsPadding().padding(top = Space.s, end = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+    FlowColumn(modifier.statusBarsPadding().padding(top = Space.s, end = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         fun shown(t: SideTool) = t !in model.hiddenButtons
         if (shown(SideTool.SEARCH)) SideButton(SideTool.SEARCH.label, null, ::search) { model.todayOpen = false; model.routesOpen = false; model.layersOpen = false; model.sideTab = 0; model.sideOpen = true }
         if (shown(SideTool.LAYERS)) SideButton(SideTool.LAYERS.label, model.layersOpen, ::layers) { model.todayOpen = false; model.routesOpen = false; model.sideOpen = false; model.layersOpen = !model.layersOpen }
@@ -204,9 +208,11 @@ fun SideButtons(model: AppModel, modifier: Modifier) {
 
 @Composable
 private fun SideButton(label: String, on: Boolean?, icon: (Float) -> Path, desc: String = label, onClick: () -> Unit) {
+    // wider and taller with a large print, so the name is not cut
+    val width = 62.dp * LocalDensity.current.fontScale.coerceIn(1f, 1.4f)
     Column(
         // each one is its own button, with its own shadow
-        Modifier.size(width = 62.dp, height = 56.dp).raised(ButtonShape, if (on == true) Surface2 else Solid)
+        Modifier.width(width).heightIn(min = 56.dp).raised(ButtonShape, if (on == true) Surface2 else Solid)
             .then(if (on == null) Modifier.clickable(role = Role.Button, onClick = onClick) else Modifier.selectable(selected = on, onClick = onClick))
             .then(if (desc != label) Modifier.semantics { contentDescription = desc } else Modifier),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,

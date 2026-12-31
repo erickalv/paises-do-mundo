@@ -48,7 +48,7 @@ private val RULER_ADJ = mapOf(
 )
 /** the same country under another name in older years: an owner "Dinamarca" is ruled by "Dinamarca-Noruega" */
 private val RULER_ALIAS = mapOf(
-    "Dinamarca" to listOf("Dinamarca-Noruega"), "França" to listOf("Reino da França", "República Francesa", "Império Francês", "França de Vichy"),
+    "Dinamarca" to listOf("Dinamarca-Noruega"), "Noruega" to listOf("Dinamarca-Noruega"), "França" to listOf("Reino da França", "República Francesa", "Império Francês", "França de Vichy"),
     "Reino Unido" to listOf("Reino da Grã-Bretanha"), "Grã-Bretanha" to listOf("Reino da Grã-Bretanha"),
     "Holanda" to listOf("República das Sete Províncias Unidas", "República Batava", "Reino da Holanda", "Principado Soberano dos Países Baixos Unidos"),
     "Países Baixos" to listOf("República das Sete Províncias Unidas", "República Batava", "Reino da Holanda", "Principado Soberano dos Países Baixos Unidos"),
@@ -103,6 +103,8 @@ private fun tone(c: Int, name: String): Int {
 }
 /** codes of a whole empire, away from the ones of the units */
 private const val WHOLE_CODE = 2_000_000
+/** the middle of an empire and points around it, up to 3 degrees away: the middle can fall in an enclave or in a gulf */
+private val AROUND = listOf(0.0 to 0.0) + (1..3).flatMap { r -> listOf(1 to 0, -1 to 0, 0 to 1, 0 to -1, 1 to 1, -1 to 1, 1 to -1, -1 to -1).map { (a, b) -> a * r.toDouble() to b * r.toDouble() } }
 /** globe zoom from which the states of an empire have their own colours and names */
 private const val CLOSE_ZOOM = 5.0
 private fun groupColor(g: Group): Int = ui.land[Math.floorMod(g.color, ui.land.size)]
@@ -234,6 +236,7 @@ private val DEP_RE = Regex("Colônia|Protetorado|mandato|tutela|dependente|vassa
 private val WAR_RE = Regex("ocupado|fantoche|guerra|revolta|disputado|dividido|em conquista|reivindicado", RegexOption.IGNORE_CASE)
 
 internal const val BIG_GROUP = "Grandes grupos"
+internal const val RELIGION_GROUP = "Religião"
 internal const val EMPIRES_GROUP = "Impérios e uniões"
 internal const val POWERS_GROUP = "Territórios controlados por"
 
@@ -267,7 +270,7 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(emp, name, unitTest = { u, y -> on(y).any { it.has(u.name, y) || it.hasPart(u.name, y) } }, present = { y -> on(y).isNotEmpty() }) { _, _, _ -> false }
     }
     // religion of the state (official, or of the ruler); in colonies and provinces, of most of the people (assets/religion.json)
-    val rel = "Religião"
+    val rel = RELIGION_GROUP
     val rs = data.religionValues()
     val rels = buildList {
         for ((fam, pre) in listOf("Cristianismo (todas as igrejas)" to "Cristianismo", "Islã (todos os ramos)" to "Islã"))
@@ -849,19 +852,22 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
     private fun mainOf(g: Group, y: Int): YearUnit? = data.unitsOn(y).filter { g.isMain(it.name, y) }.maxByOrNull { it.sr }
 
-    /** where the name of an empire goes: the middle of its states, or the largest one when the middle falls outside it; and its area */
+    /** where the name of an empire goes: the middle of its lands, the nearest place of it, or its largest state; and its whole area */
     private fun placeOf(g: Group, y: Int): DoubleArray {
         val us = data.unitsOn(y).filter { g.has(it.name, y) }
-        val big = us.maxBy { it.sr }
-        var x = 0.0; var yy = 0.0; var z = 0.0
+        // the part inside of the lands of Austria and Prussia was half of the Holy Roman Empire
+        val sum = data.map2?.partsArea(g, y) ?: DoubleArray(4)
         for (u in us) {
             val a = Math.toRadians(u.lat); val b = Math.toRadians(u.lon)
-            x += u.sr * kotlin.math.cos(a) * kotlin.math.cos(b); yy += u.sr * kotlin.math.cos(a) * kotlin.math.sin(b); z += u.sr * kotlin.math.sin(a)
+            sum[0] += u.sr; sum[1] += u.sr * kotlin.math.cos(a) * kotlin.math.cos(b); sum[2] += u.sr * kotlin.math.cos(a) * kotlin.math.sin(b); sum[3] += u.sr * kotlin.math.sin(a)
         }
-        val lon = Math.toDegrees(kotlin.math.atan2(yy, x)); val lat = Math.toDegrees(kotlin.math.atan2(z, hypot(x, yy)))
-        val at = unitAt(lon, lat, -1, y)?.name
-        val inside = at != null && (g.has(at, y) || g.hasPart(at, y))
-        return if (inside) doubleArrayOf(lon, lat, us.sumOf { it.sr }) else doubleArrayOf(big.lon, big.lat, big.sr)
+        val lon = Math.toDegrees(kotlin.math.atan2(sum[2], sum[1])); val lat = Math.toDegrees(kotlin.math.atan2(sum[3], hypot(sum[1], sum[2])))
+        for ((dx, dy) in AROUND) {
+            val at = unitAt(lon + dx, lat + dy, -1, y)?.name ?: continue
+            if (g.has(at, y) || g.hasPart(at, y)) return doubleArrayOf(lon + dx, lat + dy, sum[0])
+        }
+        val big = us.maxBy { it.sr }
+        return doubleArrayOf(big.lon, big.lat, sum[0])
     }
 
     // ---------- compare two years ----------
@@ -1402,12 +1408,14 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         // um império é um nome só de longe; de perto, os nomes dos Estados dele
         val empires = data.empiresOn(y)
         val whole = pickedGroup(y)
+        val names = ArrayList<LabelItem>()
         if (histLabels) for (g in empires.keys) if (g != whole) {
             val u = mainOf(g, y)
             if (pks.any { it.second.name == g.name || it.second.name == u?.name }) continue   // o nome já está onde foi tocado
             val at = placeOf(g, y)
-            out += LabelItem("g:${g.id}", g.name, u?.flag ?: "blank", at[0], at[1], at[2], false, top = false, missed = true, years = if (u?.name == g.name) yearsOf(u, y) else null, span = -1)
+            names += LabelItem("g:${g.id}", g.name, u?.flag ?: "blank", at[0], at[1], at[2], false, top = false, missed = true, years = if (u?.name == g.name) yearsOf(u, y) else null, span = -1)
         }
+        out += names.sortedByDescending { it.sr }
         fun span(u: YearUnit) = if (data.groups.of(u.name, y)?.let { it in empires } == true) 1 else 0
         if (histLabels) data.unitsOn(y).filter { it.code !in pickedCodes && it.name !in pickedNames }
             // "Povos indígenas" cede o lugar a um Estado vizinho quando os dois nomes não cabem (Brasil em 1836)
