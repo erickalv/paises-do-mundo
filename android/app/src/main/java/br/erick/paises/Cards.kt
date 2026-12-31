@@ -105,19 +105,20 @@ fun PlaceCard(model: AppModel) {
         val scroll = remember(point) { ScrollState(0) }
         Box(Modifier.weight(1f, fill = false)) {
         Column(Modifier.verticalScroll(scroll).padding(end = Space.s)) {
+            // open: who is in power comes first, so it is seen without scrolling (under facts and classes it was out of sight)
+            if (people.isNotEmpty()) {
+                Section("No poder em ${yearLabel(year)}")
+                Column(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface)) {
+                    val place = pk.name.substringBefore(" (")
+                    for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
+                }
+            }
             // closed: two rows of empire and unions at most, the rest with "Ver líderes e história"
             if (lists) Empires(model, pk.name, year, if (more) Int.MAX_VALUE else 2)
             if (facts.isNotEmpty()) Facts(facts, if (more) Int.MAX_VALUE else 2)
             if (pk.known && more) ClassChips(model, pk.name, owner, year)
             if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
             if (more) {
-                if (people.isNotEmpty()) {
-                    Section("No poder em ${yearLabel(year)}")
-                    Column(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface)) {
-                        val place = pk.name.substringBefore(" (")
-                        for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
-                    }
-                }
                 Section("Quem governou aqui")
                 val list = reigns
                 if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
