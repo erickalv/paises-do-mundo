@@ -423,7 +423,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         return eventCache
     }
     /** History tab: ruler cards on the map, as in the TimeMap atlas (head of state and head of government, title, years, portrait) */
-    /** Camadas: the states of an empire shown as one territory from afar (as published), or each one by itself */
+    /** Opções: the states of an empire shown as one territory from afar (recommended), or each one by itself */
     var groupEmpires by mutableStateOf(!prefs.getBoolean("separate", false))
         private set
     init { data.separateStates(!groupEmpires) }
@@ -431,7 +431,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         groupEmpires = !groupEmpires
         prefs.edit().putBoolean("separate", !groupEmpires).apply()
         data.separateStates(!groupEmpires)
-        data.map2?.apart = !groupEmpires
+        // before the History is read, opening it sets this: reading the map here would stop the screen
+        if (historyReady) data.map2?.apart = !groupEmpires
         labelCache.clear()
         leaderKey = Int.MIN_VALUE
         wholeGroup = null

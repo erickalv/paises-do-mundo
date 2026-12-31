@@ -401,14 +401,6 @@ fun LayersBar(model: AppModel) {
             Layer("Líderes", model.showLeaders, ::person) { model.toggleLeaders() }
             Layer("Bandeiras", model.histFlags, ::pennant) { model.toggleHistFlags() }
         }
-        Row(
-            Modifier.fillMaxWidth().padding(top = Space.s, end = Space.xs).heightIn(min = Sizes.touch).clip(ButtonShape)
-                .toggleable(value = model.groupEmpires, role = Role.Switch) { model.toggleGroupEmpires() },
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text("Agrupar impérios", color = TextC, fontSize = Type.label, modifier = Modifier.weight(1f))
-            Switch(checked = model.groupEmpires, onCheckedChange = null, colors = SwitchDefaults.colors(checkedTrackColor = Gold, checkedThumbColor = OnGold))
-        }
         if (model.showEvents || model.showCities || model.showPlaces) {
             Spacer(Modifier.height(10.dp))
             Row(Modifier.fillMaxWidth().padding(end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
@@ -480,6 +472,8 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             SettingRow("Botões laterais", if (on.isEmpty()) "Nenhum" else on.joinToString { it.label }, ::layers) { model.optionsPage = OptionsPage.BUTTONS }
                             RowDivider()
                             SwitchRow("Reabrir onde parei", "A História volta no mesmo ano e lugar", model.reopenWhereLeft) { model.toggleReopen() }
+                            RowDivider()
+                            SwitchRow("Agrupar impérios", "Recomendado. Desligado, cada Estado de um império ganha cor própria no mapa", model.groupEmpires) { model.toggleGroupEmpires() }
                         }
                         Group {
                             SettingRow("Reportar um problema", "Envia a tela e os dados", ::bubble, arrow = false, onClick = onReport)
