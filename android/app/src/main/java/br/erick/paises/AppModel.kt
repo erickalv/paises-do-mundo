@@ -627,6 +627,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var year by mutableIntStateOf(data.histTo)
     var toast by mutableStateOf<ToastMsg?>(null)
     var dialog by mutableStateOf<DialogKind?>(null)
+    /** History tab: the box to type a year, opened by the year above the ruler */
+    var yearDialog by mutableStateOf(false)
     /** bumped whenever the globe's colours or borders must be rebuilt */
     var styleVersion by mutableIntStateOf(0)
 
@@ -980,6 +982,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val from = rulerIndex(year)
         val to = rulerIndex(y)
         return (if (to == from) from + (if (years > 0) 1 else -1) else to).coerceIn(0, rulerItems.size - 1)
+    }
+    /** the ruler goes to the stop that holds the typed year [y] (one year, a stretch of 10 or 100, or an old map) */
+    fun goToYear(y: Int) {
+        val to = rulerYear(rulerIndex(y))
+        playing = false; year = to; jumpTo = to
     }
     fun rulerYear(i: Int): Int = rulerItems[i.coerceIn(0, rulerItems.size - 1)].first
     fun rulerIndex(y: Int): Int {

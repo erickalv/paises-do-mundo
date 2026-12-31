@@ -74,6 +74,19 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshotFlow
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.text.BasicTextField
+import androidx.compose.foundation.text.KeyboardActions
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.layout.imePadding
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.input.ImeAction
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -86,6 +99,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -286,7 +300,12 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
             Row(Modifier.align(Alignment.Center), verticalAlignment = Alignment.CenterVertically) {
                 StepButton(right = false) { big -> model.playing = false; go(model.rulerIndex(model.year) - if (big) 10 else 1) }
                 val label = yearLabel(model.year)
-                Column(Modifier.width(if (label.length > 8) 170.dp else 136.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+                // a tap (or holding) on the year: type the year to go to
+                Column(
+                    Modifier.width(if (label.length > 8) 170.dp else 136.dp).clip(ButtonShape)
+                        .clickable(role = Role.Button, onClickLabel = "digitar o ano") { model.playing = false; model.yearDialog = true },
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                ) {
                     Text(label, color = TextC, fontSize = if (label.length > 8) Type.yearLong else Type.year, fontWeight = FontWeight.Bold, maxLines = 1)
                     Text(
                         if (model.year < model.data.modernFrom) "Fronteiras aproximadas" else ageName(model.year),
@@ -313,6 +332,69 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(26.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
         }
         JumpButton(right = true, enabled = model.rulerIndex(model.year) < n - 1, year = yearLabel(model.year)) { jump(100) }
+        }
+    }
+}
+
+/** a year typed by hand, with "a.C." or "d.C." when the ruler goes before Christ */
+@Composable
+internal fun YearDialog(model: AppModel) {
+    val from = model.data.histFrom
+    val to = model.data.histTo
+    var text by rememberSaveable { mutableStateOf("") }
+    var bc by rememberSaveable { mutableStateOf(model.year < 0) }
+    var wrong by rememberSaveable { mutableStateOf(false) }
+    val focus = remember { FocusRequester() }
+    val keyboard = LocalSoftwareKeyboardController.current
+    LaunchedEffect(Unit) { try { focus.requestFocus(); keyboard?.show() } catch (_: Exception) {} }
+    fun close() { keyboard?.hide(); model.yearDialog = false }
+    fun submit() {
+        // there is no year 0
+        val y = text.toIntOrNull()?.let { if (bc) -it else it }?.takeIf { it != 0 && it in from..to }
+        if (y == null) { wrong = true; return }
+        close(); model.goToYear(y)
+    }
+    Modal(Alignment.Center, onOutside = ::close, modifier = Modifier.imePadding().padding(Space.xl)) {
+        Column(Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(start = 20.dp, end = 20.dp, top = 20.dp, bottom = 18.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Text("Ir para o ano", color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold, modifier = Modifier.semantics { heading() })
+            Spacer(Modifier.height(Space.m))
+            Box(Modifier.fillMaxWidth().height(Sizes.buttonBig).clip(ButtonShape).background(Surface), contentAlignment = Alignment.Center) {
+                BasicTextField(
+                    value = text,
+                    onValueChange = { v -> text = v.filter { it in '0'..'9' }.take(6); wrong = false },
+                    singleLine = true,
+                    textStyle = TextStyle(color = TextC, fontSize = Type.display, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center),
+                    cursorBrush = SolidColor(Gold),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number, imeAction = ImeAction.Go),
+                    keyboardActions = KeyboardActions(onGo = { submit() }, onDone = { submit() }),
+                    modifier = Modifier.fillMaxWidth().focusRequester(focus),
+                    decorationBox = { input ->
+                        Box(Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                            if (text.isEmpty()) Text("Ano", color = Muted, fontSize = Type.heading)
+                            input()
+                        }
+                    },
+                )
+            }
+            if (from < 0) {
+                Spacer(Modifier.height(Space.s))
+                Row(Modifier.fillMaxWidth().selectableGroup(), horizontalArrangement = Arrangement.spacedBy(Space.s)) {
+                    for ((name, before) in listOf("a.C." to true, "d.C." to false)) {
+                        val on = bc == before
+                        Box(
+                            Modifier.weight(1f).height(Sizes.button).clip(ButtonShape).background(if (on) Surface2 else Color.Transparent)
+                                .selectable(selected = on, role = Role.RadioButton) { bc = before; wrong = false },
+                            contentAlignment = Alignment.Center,
+                        ) { Text(name, color = if (on) TextC else Muted, fontSize = Type.row, fontWeight = if (on) FontWeight.Bold else FontWeight.Medium) }
+                    }
+                }
+            }
+            if (wrong) Text(
+                "Digite um ano de ${yearLabel(from)} a ${yearLabel(to)}.", color = Err, fontSize = Type.label, textAlign = TextAlign.Center,
+                modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite },
+            )
+            Spacer(Modifier.height(Space.l))
+            DialogButtons("Cancelar", ::close, "Ir") { submit() }
         }
     }
 }

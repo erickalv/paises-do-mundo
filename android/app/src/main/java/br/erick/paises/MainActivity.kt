@@ -270,11 +270,12 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     LaunchedEffect(model.filters) { model.styleVersion++ }
     // last state kept on disk: a freeze is only found when the app opens again
     LaunchedEffect(model.mode, model.year, model.info, model.historyPending) { delay(1500); try { reporter.saveState(reportContext(model, host, ctx)) } catch (_: Exception) {} }
-    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || reporter.draft != null || reporter.problem != null || model.historyPending) {
+    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || model.yearDialog || reporter.draft != null || reporter.problem != null || model.historyPending) {
         when {
             reporter.draft != null -> reporter.draft = null
             reporter.problem != null -> reporter.problem = null
             model.dialog != null -> model.dialog = null
+            model.yearDialog -> model.yearDialog = false
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
             model.historyPending -> model.cancelHistory()
             model.todayOpen -> model.todayOpen = false
@@ -293,7 +294,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     Box(Modifier.fillMaxSize().background(Bg)) {
         AndroidView(factory = { host }, modifier = Modifier.fillMaxSize())
 
-        val modal = model.dialog != null || reporter.draft != null || reporter.problem != null
+        val modal = model.dialog != null || model.yearDialog || reporter.draft != null || reporter.problem != null
         val page = model.optionsOpen || (model.mode == Mode.HISTORY && ((model.sideOpen && model.sideTab == 0) || model.eventCard != null))
         Box(Modifier.fillMaxSize().then(if (modal || page) Modifier.clearAndSetSemantics {} else Modifier)) {
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
@@ -345,6 +346,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         }
 
         model.dialog?.let { d -> DialogOverlay(model, d) }
+        if (model.yearDialog) YearDialog(model)
         reporter.draft?.let { d -> ReportSheet(reporter, d) }
         reporter.problem?.let { p -> ProblemDialog(reporter, p) }
     }
@@ -760,7 +762,7 @@ private fun DialogOverlay(model: AppModel, d: DialogKind) {
 }
 
 @Composable
-private fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit) {
+internal fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         ActionButton(a, primary = false, modifier = Modifier.weight(1f), onClick = onA)
         ActionButton(b, primary = true, modifier = Modifier.weight(1f), onClick = onB)
