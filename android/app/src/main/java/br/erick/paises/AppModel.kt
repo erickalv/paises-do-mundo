@@ -48,7 +48,7 @@ private val RULER_ADJ = mapOf(
 )
 /** the same country under another name in older years: an owner "Dinamarca" is ruled by "Dinamarca-Noruega" */
 private val RULER_ALIAS = mapOf(
-    "Dinamarca" to listOf("Dinamarca-Noruega"), "França" to listOf("Reino da França", "República Francesa", "Império Francês", "França de Vichy"),
+    "Dinamarca" to listOf("Dinamarca-Noruega"), "Noruega" to listOf("Dinamarca-Noruega"), "França" to listOf("Reino da França", "República Francesa", "Império Francês", "França de Vichy"),
     "Reino Unido" to listOf("Reino da Grã-Bretanha"), "Grã-Bretanha" to listOf("Reino da Grã-Bretanha"),
     "Holanda" to listOf("República das Sete Províncias Unidas", "República Batava", "Reino da Holanda", "Principado Soberano dos Países Baixos Unidos"),
     "Países Baixos" to listOf("República das Sete Províncias Unidas", "República Batava", "Reino da Holanda", "Principado Soberano dos Países Baixos Unidos"),

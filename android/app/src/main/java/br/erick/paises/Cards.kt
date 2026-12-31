@@ -146,8 +146,12 @@ fun PlaceCard(model: AppModel) {
 private fun Empires(model: AppModel, name: String, year: Int, max: Int) {
     val whole = model.pickedGroup(year)
     if (whole != null) {
-        val n = remember(whole, year) { model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.distinctBy { it.name }.size }
-        val what = if (n == 1) "1 território no mapa" else "$n territórios no mapa"
+        val what = remember(whole, year) {
+            val names = model.data.unitsOn(year).filter { whole.has(it.name, year) || whole.hasPart(it.name, year) }.map { it.name }.distinct()
+            // few of them go by name: "2 territórios" hid that one of the two was Dinamarca-Noruega
+            val short = names.map { it.substringBefore(" (") }.distinct()
+            if (names.size > 4) "${names.size} territórios no mapa" else if (short.size == 1) short[0] else short.dropLast(1).joinToString(", ") + " e " + short.last()
+        }
         Text(if (name == whole.name) "Conjunto inteiro: $what" else "${whole.name}, conjunto inteiro: $what", color = TextC, fontSize = Type.label,
             modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
         return
