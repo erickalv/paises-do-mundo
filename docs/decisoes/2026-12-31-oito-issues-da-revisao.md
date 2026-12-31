@@ -41,6 +41,8 @@ Medida de 10 em 10 anos, de 1000 a 1945, com a Cliopatria, o OpenHistoricalMap e
 | Ngami (Botsuana), 1000–1794 | reinos tsuanas | povos coissãs; os batauanas chegam por volta de 1795 |
 | Norte da Groenlândia, 1000–1379 | beirada com as colônias nórdicas | cultura Dorset, depois inuítes |
 | Costas habitadas sem nome nenhum | vazio | o povo do lugar: tlingits e haidas, costa noroeste, aleutas, alutiiqs, yupiks, inupiat, noroeste da Califórnia, mojaves, Califórnia, pueblos, karankawas, litoral do Golfo, mi'kmaq, Bahamas, inuítes, tchuktchis, itelmenes, ainus, papuas e outros |
+| Alasca e noroeste da América, 1000–1783 | "Eyaq" do mapa de base descia até Ketchikan | tlingits e haidas no litoral, atabascanos no interior, eyaq só junto ao rio Copper; costa noroeste até as montanhas (até 1804) |
+| Flórida, até a chegada espanhola | beirada com outro nome | calusas no sul, timucuas no norte |
 
 Continuam sem nome, por não haver habitantes conhecidos ou por serem ilhotas: Malvinas (até haver colônia), Kerguelen, Geórgia do Sul, Reunião, Jan Mayen e ilhas do alto Ártico.
 
@@ -49,6 +51,6 @@ Continuam sem nome, por não haver habitantes conhecidos ou por serem ilhotas: M
 - **Paraguai e Chaco; Horda de Ouro e nogais; Índia em 1810; Kham:** cada fonte tem um contorno, e o do mapa está entre elas.
 
 ## O que foi conferido e o que não foi
-- **De perto:** imagens da Indonésia (1700), colônias (1660, 1700, 1725, 1758), costa oeste da América do Norte (1600), Austrália (1830), Núbia (1100), Urais (1500), Maynas (1750), Patagônia (1600); história do nome, ano a ano, em 19 lugares.
+- **De perto:** imagens da Indonésia (1700), colônias (1660, 1700, 1725, 1758), costa oeste da América do Norte (1600), Austrália (1830), Núbia (1100), Urais (1500), Maynas (1750), Patagônia (1600), Alasca e noroeste (1600), litoral leste da América do Norte, Kamchatka, Ártico, Papua, África Ocidental e Caribe (1400); história do nome, ano a ano, em 19 lugares.
 - **Por amostra:** comparação de todos os nomes antes e depois em 19 anos: só mudou o previsto.
 - **Não conferido:** a tela do celular; e, na issue 46, as diferenças menores que as 135 maiores.

@@ -6,7 +6,7 @@ A=os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../android/app/src
 U=json.load(open(A+'hist2.json'))['u']; BASE={u[0] for u in json.load(open(A+'history.json'))['U'] if u[0]}
 cx=lambda o,s,l,n: [(o,s),(l,s),(l,n),(o,n)]
 def r(k,a0,a1,sobre,pol,n=None,o=None,**kw):
-    if n is None:      # sem nome novo: só nos anos em que a ficha já existe
+    if n is None and k in U:      # sem nome novo: só nos anos em que a ficha já existe
         a0,a1=max(a0,min(q[0] for q in U[k]['n'])),min(a1,max(q[1] for q in U[k]['n']))
     return dict(k=k,a0=a0,a1=a1,n=n,sobre=sobre,pol=pol,o=o,**kw)
 EGITO=['Califado Fatímida','Egito (Saladino, em nome de Nur al-Din)','Sultanato Aiúbida (Saladino)','Egito aiúbida (Al-Aziz Uthman)','Egito aiúbida (Al-Mansur Muhammad)',
@@ -66,6 +66,21 @@ REGIOES=[
  r('c-povos-e-chefias-da-africa-ocidental',1000,1899,V,cx(-17.5,4,3,14.3)),
  r('c-povos-bantos',1000,1504,V,[cx(34,-25,41,-10.3)]),
  r('c-tribos-turcomanas',1225,1883,V,cx(52.4,37.5,54.6,42)),
+ # Alasca e noroeste: o povo da beirada também para dentro, no lugar do nome do mapa de base (o "Eyaq" do mapa de base descia até Ketchikan)
+ r('c-aleutas',1000,1804,['Suspiaq'],cx(-180,51,-159.7,55.95)),
+ r('c-alutiiqs',1000,1804,['Suspiaq'],cx(-159.7,55.4,-144.2,61.3)),
+ r('c-yupiks-e-cupiks',1000,1804,V+['Yupiks e cupiks'],[cx(-172.5,62.8,-168,64),cx(-168,58,-150,64.5)]),
+ r('c-inupiats',1000,1804,['Inupiat'],cx(-169,62,-139,72)),
+ r('c-eyaq',1000,1804,V+['Eyaq'],cx(-149,59.4,-138.6,62.5)),
+ r('c-tlingits-e-haidas',1000,1804,['Eyaq','Povos indígenas'],[(-138.6,58.5),(-138.6,60.2),(-135.5,59.9),(-133.4,58.6),(-131.8,56.9),(-130,56),(-129.9,55.2),(-130.75,54.5),(-130.75,51.8),(-134,51.8)]),
+ r('c-povos-da-costa-noroeste',1000,1804,['Povos indígenas'],[(-130.75,51.8),(-128.5,49.5),(-125.9,48.2),(-122.7,47.8),(-121.9,49.4),(-124.6,51.4),(-126.8,53.6),(-128.3,55.2),(-129.9,55.8),(-130.4,54.6)]),
+ r('c-povos-atabascanos',1000,1804,['Eyaq'],cx(-138.6,55.6,-128,62.5)),
+ r('c-eyaq',1000,1804,['Eyaq'],cx(-141,58.8,-138.5,60.3)),
+ r('c-yupiks-e-cupiks',1000,1804,['Inupiat'],cx(-172.5,62.8,-168,64)),
+ r('c-alutiiqs',1000,1804,V+['Suspiaq'],cx(-161.2,54.9,-159.4,57.2)),
+ r('c-calusas',1000,1649,['Povos do litoral do Golfo (biloxis, apalaches, calusas e outros)','Calusas']+V,cx(-83,24.2,-79.9,28.1),'Calusas'),
+ r('c-timucuas',1000,1649,['Povos do litoral do Golfo (biloxis, apalaches, calusas e outros)','Timucua']+V,cx(-83.3,28.1,-80.2,31),'Timucuas'),
+ r('c-mi-kma-ki-mi-kmaq',1000,1603,["Mi'kma'ki (mi'kmaq)"],cx(-68,43,-59,49.5),"Mi'kma'ki (mi'kmaq)"),
 ]
 FICHAS=[]
 def fora(E,k,a0,a1,b):
