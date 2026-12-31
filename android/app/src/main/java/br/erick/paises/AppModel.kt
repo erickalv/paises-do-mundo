@@ -240,6 +240,10 @@ internal const val RELIGION_GROUP = "Religião"
 internal const val EMPIRES_GROUP = "Impérios e uniões"
 internal const val POWERS_GROUP = "Territórios controlados por"
 
+/** the groups of the "Categorias" sheet in the order the app comes with; Opções > Ordem das categorias changes it */
+internal val DEFAULT_GROUP_ORDER = listOf(BIG_GROUP, EMPIRES_GROUP, RELIGION_GROUP, "Forma de Estado", "Dependência e situação",
+    POWERS_GROUP, "Sistema de governo", "Regime")
+
 /** The categories of the History filter, in groups ("listas de listas"), from every form of state and system of government in the data. */
 fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     fun t(d: GeoData, n: String, y: Int) = d.kindOf(n, y) ?: ""
@@ -431,6 +435,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         groupEmpires = !groupEmpires
         prefs.edit().putBoolean("separate", !groupEmpires).apply()
         data.separateStates(!groupEmpires)
+        routes.clear(); depRoutes.clear()
         // before the History is read, opening it sets this: reading the map here would stop the screen
         if (historyReady) data.map2?.apart = !groupEmpires
         labelCache.clear()
@@ -464,32 +469,62 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         openPerson = p
         eventCard = HistEvent(p.name, year, lon, lat, true, "lead", p.wiki, place)
     }
-    /** who held the same post just before ([after] false) or just after [p], and a year of theirs; only where the data has no
-     *  gap between the two (a gap means the neighbour is not known) */
-    fun neighbour(p: LeaderPerson, after: Boolean): Pair<String, Int>? {
+    /** the ruler reached by an arrow of the card; [regime] is set when the arrow leaves the regime (another name on the map) */
+    class Neighbour(val name: String, val year: Int, val unit: String, val key: String, val regime: String?)
+
+    /** who held the same post just before ([after] false) or just after [p]. Where the regime ends, the ruler of the one that
+     *  takes its place; none where the data has a gap or the succession is not one to one */
+    fun neighbour(p: LeaderPerson, after: Boolean): Neighbour? {
         val spans = data.leaderSpans(p.unit, p.key)
         var i = spans.indexOfFirst { p.first == it.first && p.last == it.second }
         if (i < 0) return null
         while (true) {
             val here = spans[i]
-            val next = spans.getOrNull(if (after) i + 1 else i - 1) ?: return null
-            if (if (after) next.first != here.second + 1 else next.second != here.first - 1) return null
+            val next = spans.getOrNull(if (after) i + 1 else i - 1)
+            if (next == null || (if (after) next.first != yearBeside(here.second, true) else next.second != yearBeside(here.first, false)))
+                return acrossRegimes(p, after, if (after) here.second else here.first)
             if (next.third != p.name) {
                 val y = if (after) next.first else next.second
-                return if (next.third.isBlank() || next.third == "-" || y < data.histFrom || y > data.histTo) null else next.third to y
+                return if (next.third.isBlank() || next.third == "-" || y < data.histFrom || y > data.histTo) null
+                    else Neighbour(next.third, y, p.unit, p.key, null)
             }
             i += if (after) 1 else -1
         }
+    }
+
+    /** the year after or before [y]: there is no year 0 */
+    private fun yearBeside(y: Int, after: Boolean): Int = (if (after) y + 1 else y - 1).let { if (it == 0) (if (after) 1 else -1) else it }
+
+    /** The regime next to [p.unit] on the other side of year [edge]. Only a plain change of regime counts: the old name is
+     *  gone from the map, the new one was not on it before, and they hold about the same land. A country split, united or
+     *  taken by a neighbour has no single successor, so there is none. */
+    private fun acrossRegimes(p: LeaderPerson, after: Boolean, edge: Int): Neighbour? {
+        val y = yearBeside(edge, after)
+        if (y < data.histFrom || y > data.histTo) return null
+        val from = data.unitsOn(edge).filter { it.name == p.unit }
+        val main = from.maxByOrNull { it.sr } ?: return null
+        val there = data.unitsOn(y)
+        if (there.any { it.name == p.unit }) return null   // still there: the data just stops
+        val name = unitAt(main.lon, main.lat, -1, y)?.takeIf { it.known }?.name ?: return null
+        if (data.unitsOn(edge).any { it.name == name }) return null
+        val ratio = there.filter { it.name == name }.sumOf { it.sr } / from.sumOf { it.sr }
+        if (ratio !in 0.65..1.5) return null
+        // a head of state may give way to a regime where the one in power is also that
+        for (key in if (p.key == "h") listOf("h", "l") else listOf(p.key)) {
+            val who = data.leaderSpans(name, key).firstOrNull { y >= it.first && y <= it.second }?.third ?: continue
+            if (who.isNotBlank() && who != "-") return Neighbour(who, y, name, key, name.substringBefore(" ("))
+        }
+        return null
     }
 
     /** the card of the ruler before or after the open one: the map goes to their year */
     fun openNeighbour(after: Boolean) {
         val p = openPerson ?: return
         val card = eventCard ?: return
-        val (_, y) = neighbour(p, after) ?: return
+        val n = neighbour(p, after) ?: return
         playing = false
-        year = y; jumpTo = y
-        person(p.unit, p.key)?.let { openLeader(it, card.place.orEmpty(), card.lon, card.lat) }
+        year = n.year; jumpTo = n.year
+        person(n.unit, n.key)?.let { openLeader(it, n.regime ?: card.place.orEmpty(), card.lon, card.lat) }
     }
 
     /** who held the post on 31 Dec of the chosen year, with the years of the term where the data shows them */
@@ -610,6 +645,20 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun closeCard() { clearPicks(); styleVersion++ }
     /** every category of the History filter, in groups; built once */
     val categories by lazy { categoryGroups(data) }
+    /** the names of the groups in the order the player wants; a group the saved order does not know goes to the end */
+    var groupOrder by mutableStateOf(prefs.getString("groupOrder", null)?.split('|').orEmpty().let { saved ->
+        saved.filter { it in DEFAULT_GROUP_ORDER }.distinct().let { known -> known + (DEFAULT_GROUP_ORDER - known.toSet()) }
+    })
+        private set
+    val orderedCategories get() = categories.sortedBy { groupOrder.indexOf(it.first) }
+    /** moves the group one place up (-1) or down (+1) */
+    fun moveGroup(name: String, by: Int) {
+        val from = groupOrder.indexOf(name); val to = from + by
+        if (from < 0 || to !in groupOrder.indices) return
+        groupOrder = groupOrder.toMutableList().apply { removeAt(from); add(to, name) }
+        prefs.edit().putString("groupOrder", groupOrder.joinToString("|")).apply()
+    }
+    fun resetGroupOrder() { groupOrder = DEFAULT_GROUP_ORDER; prefs.edit().remove("groupOrder").apply() }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())
@@ -633,6 +682,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     var year by mutableIntStateOf(data.histTo)
     var toast by mutableStateOf<ToastMsg?>(null)
     var dialog by mutableStateOf<DialogKind?>(null)
+    /** History tab: the box to type a year, opened by the year above the ruler */
+    var yearDialog by mutableStateOf(false)
     /** bumped whenever the globe's colours or borders must be rebuilt */
     var styleVersion by mutableIntStateOf(0)
 
@@ -642,7 +693,9 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private var picksVersion: Int
         get() = picksState
         set(v) { picksState = v }
-    fun clearPicks() { picks.clear(); wholeGroup = null; picksVersion++ }
+    fun clearPicks() { picks.clear(); wholeGroup = null; depRoot = null; picksVersion++ }
+    /** the country whose dependencies are being gone through with the arrows: it and they stay lit while one of them is picked */
+    private var depRoot by mutableStateOf<String?>(null)
 
     /** Game: a country not found yet that the user tapped; its outline is drawn strong */
     var outlineId: String? = null
@@ -844,7 +897,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun linksOf(name: String, y: Int = year): List<Group> = data.groups.links(name, y).filter { g -> data.unitsOn(y).count { g.has(it.name, y) } > 1 }
 
     /** lights up every territory of [g] (with the lands that depend on them); the card becomes the one of the whole */
-    fun selectGroup(g: Group) { wholeGroup = g; picksVersion++; styleVersion++ }
+    fun selectGroup(g: Group) { wholeGroup = g; depRoot = null; picksVersion++; styleVersion++ }
     /** the group that is lit up as a whole in year [y] */
     fun pickedGroup(y: Int = year): Group? = wholeGroup?.takeIf { g -> picks.isNotEmpty() && data.unitsOn(y).any { g.has(it.name, y) } }
 
@@ -987,6 +1040,11 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         val to = rulerIndex(y)
         return (if (to == from) from + (if (years > 0) 1 else -1) else to).coerceIn(0, rulerItems.size - 1)
     }
+    /** the ruler goes to the stop that holds the typed year [y] (one year, a stretch of 10 or 100, or an old map) */
+    fun goToYear(y: Int) {
+        val to = rulerYear(rulerIndex(y))
+        playing = false; year = to; jumpTo = to
+    }
     fun rulerYear(i: Int): Int = rulerItems[i.coerceIn(0, rulerItems.size - 1)].first
     fun rulerIndex(y: Int): Int {
         val yy = minOf(y, data.histTo).let { if (skipsZero && it == 0) 1 else it }
@@ -1072,6 +1130,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         val whole = pickedGroup()
         wholeGroup = null
+        depRoot = null
         if (at == null) { picks.clear() }   // tap on the sea: clear every selection
         else {
             val now = unitAt(at[0], at[1], piece)
@@ -1171,7 +1230,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
     /** selects the next ([step] 1) or the previous (-1) territory of [f] on the way round and turns the globe to it;
      *  the first one is the nearest to the middle of the screen */
-    fun goToNext(f: Category, host: GlobeHost, step: Int = 1) {
+    fun goToNext(f: Category, host: GlobeHost, step: Int = 1, durMs: Long? = null) {
         val list = route(f)
         if (list.isEmpty()) return
         val last = visited?.takeIf { it.first == f.id }?.second
@@ -1184,7 +1243,57 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         picksVersion++; styleVersion++
         // a state inside an empire only has its own colour and name from close by
         val inside = data.empiresOn(year).keys.any { it.has(u.name, year) }
-        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, if (inside) CLOSE_ZOOM else 2.2))
+        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, if (inside) CLOSE_ZOOM else 2.2), durMs)
+    }
+
+    // ---------- one dependency after another of the tapped country ----------
+    /** [at] = position of the picked dependency on the way round, -1 while the country itself is picked */
+    class DepStep(val root: String, val at: Int, val total: Int, val current: String?)
+    private fun dependencies(root: String): List<YearUnit> {
+        val units = data.unitsOn(year)
+        val ruler = units.firstOrNull { it.name == root } ?: return emptyList()
+        return units.filter { it.name.isNotEmpty() && it.name != root && rules(ruler, it) }.sortedByDescending { it.sr }.distinctBy { it.name }
+    }
+    private val depRoutes = HashMap<Pair<String, Int>, List<YearUnit>>()
+    private fun depRoute(root: String): List<YearUnit> {
+        if (depRoutes.size > 16) depRoutes.clear()
+        return depRoutes.getOrPut(root to year) {
+            val list = dependencies(root).sortedWith(compareBy<YearUnit> { it.lon }.thenBy { it.name })
+            roundTrip(list.map { doubleArrayOf(it.lon, it.lat) }).map { list[it] }
+        }
+    }
+    /** what the arrows of the dependencies show; null when the picked place rules none */
+    fun depStep(): DepStep? {
+        val card = cardPick()?.second ?: return null
+        if (pickedGroup(year) != null) return null
+        // the country gone through only while the picked place is still it or one of its dependencies (the year may change)
+        val root = familyOf(card.name) ?: card.name.takeIf { card.known } ?: return null
+        val list = depRoute(root)
+        if (list.isEmpty()) return null
+        val at = if (card.name == root) -1 else list.indexOfFirst { it.name == card.name }
+        return DepStep(root, at, list.size, card.name.takeIf { at >= 0 })
+    }
+    private fun familyOf(name: String): String? = depRoot?.takeIf { root -> name == root || depRoute(root).any { it.name == name } }
+    /** picks the next ([step] 1) or previous (-1) dependency; the first one is the nearest to the middle of the screen */
+    fun goToDependency(host: GlobeHost, step: Int, durMs: Long? = null) {
+        val now = depStep() ?: return
+        val list = depRoute(now.root)
+        val u = if (now.at >= 0) list[Math.floorMod(now.at + step, list.size)]
+            else list.minBy { chord(doubleArrayOf(it.lon, it.lat), doubleArrayOf(host.cam.lon0, host.cam.lat0)) }
+        pickOfFamily(u, now.root, host, durMs)
+    }
+    /** back from a dependency to the country that rules it */
+    fun backToRuler(host: GlobeHost) {
+        val root = depRoot ?: return
+        val u = data.unitsOn(year).filter { it.name == root }.maxByOrNull { it.sr } ?: return
+        pickOfFamily(u, root, host, null)
+    }
+    private fun pickOfFamily(u: YearUnit, root: String, host: GlobeHost, durMs: Long?) {
+        playing = false
+        clearPicks(); depRoot = root
+        picks += doubleArrayOf(u.lon, u.lat, pieceOf(u, data.yearInfo(year), host).toDouble())
+        picksVersion++; styleVersion++
+        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, 2.2), durMs)
     }
 
     /** Goes to a region from the search before it has its own name: the year and the globe turned to it, nothing selected. */
@@ -1251,7 +1360,8 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         // o mesmo Estado pode estar uma parte no formato novo e outra no atual: as duas acendem juntas
         val new2 = if (info == null) emptyList() else data.map2?.units(year).orEmpty()
         val wholeNames = if (mode != Mode.HISTORY) emptySet() else pickedGroup(year)?.let { g -> data.unitsOn(year).filter { g.has(it.name, year) || g.link && g.hasPart(it.name, year) }.map { it.name }.toSet() }.orEmpty()   // numa liga não há limite traçado dentro do território: acende inteiro
-        val pickNames = wholeNames + if (new2.isEmpty()) emptySet() else pks.filter { it.known }.map { it.name }.toSet()
+        val pickNames = wholeNames + (if (new2.isEmpty()) emptySet() else pks.filter { it.known }.map { it.name }.toSet()) +
+            listOfNotNull(if (mode == Mode.HISTORY) pks.lastOrNull()?.let { familyOf(it.name) } else null)
         val pickCodes0 = pks.map { it.code }.filter { it in 0 until Card2.CODE }.toSet() +
             if (pickNames.isEmpty()) emptySet<Int>() else info!!.units.indices.filter { info.units[it].name in pickNames }.toSet()
         // nos anos de hoje, a parte do mesmo Estado ainda desenhada pelo mapa atual acende pelas peças dela

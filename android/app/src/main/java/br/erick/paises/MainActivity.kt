@@ -1,5 +1,6 @@
 package br.erick.paises
 
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.layout.FlowRow
@@ -270,19 +271,20 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     LaunchedEffect(model.filters) { model.styleVersion++ }
     // last state kept on disk: a freeze is only found when the app opens again
     LaunchedEffect(model.mode, model.year, model.info, model.historyPending) { delay(1500); try { reporter.saveState(reportContext(model, host, ctx)) } catch (_: Exception) {} }
-    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || reporter.draft != null || reporter.problem != null || model.historyPending) {
+    BackHandler(enabled = model.mode != Mode.START || model.optionsOpen || model.dialog != null || model.yearDialog || reporter.draft != null || reporter.problem != null || model.historyPending) {
         when {
             reporter.draft != null -> reporter.draft = null
             reporter.problem != null -> reporter.problem = null
             model.tipsShowing -> model.closeTips()
             model.dialog != null -> model.dialog = null
+            model.yearDialog -> model.yearDialog = false
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
             model.historyPending -> model.cancelHistory()
+            model.eventCard != null -> model.eventCard = null
             model.todayOpen -> model.todayOpen = false
             model.routesOpen -> model.routesOpen = false
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
-            model.eventCard != null -> model.eventCard = null
             model.voyage != null -> model.endVoyage(host)
             model.cardPick() != null -> model.closeCard()
             model.info != null -> model.info = null
@@ -294,7 +296,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     Box(Modifier.fillMaxSize().background(Bg)) {
         AndroidView(factory = { host }, modifier = Modifier.fillMaxSize())
 
-        val modal = model.dialog != null || reporter.draft != null || reporter.problem != null || model.tipsShowing
+        val modal = model.dialog != null || model.yearDialog || reporter.draft != null || reporter.problem != null || model.tipsShowing
         val page = model.optionsOpen || (model.mode == Mode.HISTORY && ((model.sideOpen && model.sideTab == 0) || model.eventCard != null))
         Box(Modifier.fillMaxSize().then(if (modal || page) Modifier.clearAndSetSemantics {} else Modifier)) {
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) {
@@ -347,6 +349,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
 
         if (model.tipsShowing) TipCard(model)
         model.dialog?.let { d -> DialogOverlay(model, d) }
+        if (model.yearDialog) YearDialog(model)
         reporter.draft?.let { d -> ReportSheet(reporter, d) }
         reporter.problem?.let { p -> ProblemDialog(reporter, p) }
     }
@@ -399,7 +402,7 @@ private fun EventCard(e: HistEvent, who: LeaderPerson?, model: AppModel, onClose
         }
         if (r == null) failed = true else sum = r
     }
-    val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
+    val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else if (e.kind == "class") "Classificação" to 0xFFD4A33A.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
     Modal(Alignment.BottomCenter, onClose, Modifier.navigationBarsPadding().padding(Space.m).heightIn(max = 560.dp)) {
         val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
         Column(Modifier.fillMaxWidth().padding(18.dp)) {
@@ -413,8 +416,10 @@ private fun EventCard(e: HistEvent, who: LeaderPerson?, model: AppModel, onClose
             }
             Spacer(Modifier.height(8.dp))
             Text(e.name, color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(4.dp))
-            Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
+            if (e.kind != "class") {
+                Spacer(Modifier.height(4.dp))
+                Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
+            }
         }
         // the title and the close button stay in view; the photo and the summary scroll under them
         Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {
@@ -587,13 +592,14 @@ internal val STOP_W = 72.dp
 
 /** an old map on the History ruler: a tall tick and its year */
 @Composable
-internal fun StopTick(y: Int, modifier: Modifier) {
+internal fun StopTick(y: Int, modifier: Modifier, fits: (labelWidth: Float) -> Boolean) {
+    var label by remember { mutableFloatStateOf(0f) }
     Box(modifier.width(STOP_W).height(44.dp)) {
         Box(Modifier.align(Alignment.TopCenter).padding(top = 4.dp).width(2.dp).height(18.dp).background(Muted))
         Text(
             yearLabel(y), color = Muted, fontSize = Type.micro, softWrap = false, maxLines = 1,
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).width(STOP_W),
-            textAlign = TextAlign.Center,
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).width(STOP_W).drawWithContent { if (fits(label)) drawContent() },
+            textAlign = TextAlign.Center, onTextLayout = { label = it.getLineRight(0) - it.getLineLeft(0) },
         )
     }
 }
@@ -614,7 +620,8 @@ private val AGES = listOf(
 )
 
 @Composable
-internal fun Tick(y: Int, step: Int, modifier: Modifier) {
+internal fun Tick(y: Int, step: Int, modifier: Modifier, fits: (labelWidth: Float) -> Boolean) {
+    var label by remember { mutableFloatStateOf(0f) }
     Box(modifier.width(16.dp).height(44.dp)) {
         // one tick per stop: a year, or 10 or 100 years where the ruler goes in bigger steps (a label every 5 stops, a tall tick every 10)
         val big = y % (10 * step) == 0; val mid = y % (5 * step) == 0
@@ -626,8 +633,8 @@ internal fun Tick(y: Int, step: Int, modifier: Modifier) {
         if (mid) Text(
             yearLabel(y), color = Muted, fontSize = Type.caption, softWrap = false, maxLines = 1,
             // the tick is 16 dp wide: without "required" the year was cut to 3 digits
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).requiredWidth(72.dp),
-            textAlign = TextAlign.Center,
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).requiredWidth(72.dp).drawWithContent { if (fits(label)) drawContent() },
+            textAlign = TextAlign.Center, onTextLayout = { label = it.getLineRight(0) - it.getLineLeft(0) },
         )
     }
 }
@@ -762,7 +769,7 @@ private fun DialogOverlay(model: AppModel, d: DialogKind) {
 }
 
 @Composable
-private fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit) {
+internal fun DialogButtons(a: String, onA: () -> Unit, b: String, onB: () -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
         ActionButton(a, primary = false, modifier = Modifier.weight(1f), onClick = onA)
         ActionButton(b, primary = true, modifier = Modifier.weight(1f), onClick = onB)
