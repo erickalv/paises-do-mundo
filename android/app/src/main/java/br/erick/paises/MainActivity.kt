@@ -224,7 +224,14 @@ class MainActivity : ComponentActivity() {
     }
 
     override fun onResume() { super.onResume(); resumed = true; if (ready) { host.onResume(); model.resume(); host.kick() } }
-    override fun onPause() { resumed = false; if (ready) { model.pause(); host.onPause() }; super.onPause() }
+    override fun onPause() {
+        resumed = false
+        if (ready) {
+            if (model.mode == Mode.HISTORY) model.saveView(host.cam.lon0, host.cam.lat0, host.cam.zoom)
+            model.pause(); host.onPause()
+        }
+        super.onPause()
+    }
 }
 
 @Composable
@@ -235,6 +242,12 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
     val scope = rememberCoroutineScope()
 
     LaunchedEffect(model.mode, model.year) { model.info = null }
+    val inHistory = model.mode == Mode.HISTORY
+    DisposableEffect(inHistory) {
+        if (inHistory) model.takeSavedView()?.let { host.flyTo(it[0], it[1], it[2]) }
+        // kept when the tab is left (and in onPause, when the app is)
+        onDispose { if (inHistory) model.saveView(host.cam.lon0, host.cam.lat0, host.cam.zoom) }
+    }
     LaunchedEffect(model.histLabels, model.showCities, model.showPlaces, model.showEvents, model.eventDetail, model.hiddenKinds, model.histFlags, ui, model.showLeaders) { host.redraw() }
     LaunchedEffect(model.styleVersion, model.mode, model.selected, model.level, model.revealed, model.year) {
         host.autoRotate = model.mode == Mode.START
@@ -293,7 +306,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
                 val b = it.boundsInRoot()
                 host.sideButtons = android.graphics.RectF(b.left, b.top, b.right, b.bottom)
             })
-            if (model.mode == Mode.HISTORY && model.filters.isNotEmpty() && !model.sideOpen) FilterKey(model, with(LocalDensity.current) { topY.toDp() })
+            if (model.mode == Mode.HISTORY && (model.filters.isNotEmpty() || model.cardPick() != null) && !model.sideOpen) FilterKey(model, host, with(LocalDensity.current) { topY.toDp() })
             Column(Modifier.align(Alignment.BottomCenter)) {
                 Box(Modifier.fillMaxWidth().onGloballyPositioned { bottomY = it.boundsInRoot().top }) {
                     when {
@@ -323,7 +336,7 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
         }
         if (model.mode == Mode.START || model.mode == Mode.HISTORY) Box(Modifier.fillMaxSize().then(if (modal) Modifier.clearAndSetSemantics {} else Modifier)) {
             if (model.mode == Mode.HISTORY && model.sideOpen && model.sideTab == 0) SearchScreen(model, host)
-            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e, model.openPerson.takeIf { e.kind == "lead" }) { model.eventCard = null } }
+            if (model.mode == Mode.HISTORY) model.eventCard?.let { e -> EventCard(e, model.openPerson.takeIf { e.kind == "lead" }, model) { model.eventCard = null } }
             if (model.optionsOpen) OptionsScreen(model) {
                 model.optionsOpen = false
                 // the print of the report must show the screen behind the options, not the options
@@ -366,7 +379,7 @@ internal fun wikiSummary(wiki: String): WikiSummary? {
 
 /** card of a tapped event: kind, name, place and year, and the summary of its Wikipedia article */
 @Composable
-private fun EventCard(e: HistEvent, who: LeaderPerson?, onClose: () -> Unit) {
+private fun EventCard(e: HistEvent, who: LeaderPerson?, model: AppModel, onClose: () -> Unit) {
     val ctx = LocalContext.current
     var sum by remember(e) { mutableStateOf<WikiSummary?>(null) }
     var failed by remember(e) { mutableStateOf(false) }
@@ -389,7 +402,7 @@ private fun EventCard(e: HistEvent, who: LeaderPerson?, onClose: () -> Unit) {
         val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
         Column(Modifier.fillMaxWidth().padding(18.dp)) {
         // a ruler has a head of their own: portrait beside the name, not a wide picture that blows the face up
-        if (who != null) LeaderHead(who, e.place.orEmpty(), sum?.image, onClose) else {
+        if (who != null) { LeaderHead(who, e.place.orEmpty(), sum?.image, onClose); Neighbours(model, who) } else {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(10.dp).clip(CircleShape).background(Color(kindColor)))
                 Spacer(Modifier.width(Space.s))

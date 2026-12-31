@@ -470,6 +470,8 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             RowDivider()
                             val on = SideTool.entries.filter { it !in model.hiddenButtons }
                             SettingRow("Botões laterais", if (on.isEmpty()) "Nenhum" else on.joinToString { it.label }, ::layers) { model.optionsPage = OptionsPage.BUTTONS }
+                            RowDivider()
+                            SwitchRow("Reabrir onde parei", "A História volta no mesmo ano e lugar", model.reopenWhereLeft) { model.toggleReopen() }
                         }
                         Group {
                             SettingRow("Reportar um problema", "Envia a tela e os dados", ::bubble, arrow = false, onClick = onReport)

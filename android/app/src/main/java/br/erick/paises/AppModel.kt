@@ -177,6 +177,7 @@ internal fun kindBase(v: String): String {
     val x = v.substringBefore(" (").substringBefore(" do Sacro Império").substringBefore(" no Sacro Império").trim()   // "Colônia (entreposto português)" and "Colônia" are one category
     return KINDS.firstOrNull { it.re.containsMatchIn(x) }?.label ?: x
 }
+internal fun sysBase(v: String) = GENERIC_SYS[v] ?: v
 private val GENERIC_SYS: Map<String, String> = buildMap {
     fun m(v: String, vararg ks: String) = ks.forEach { put(it, v) }
     m("Monarquia constitucional", "Monarquia dual", "Monarquia")
@@ -254,10 +255,9 @@ fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
         Category(big, "Ocupados, em guerra ou disputados") { d, n, y -> WAR_RE.containsMatchIn(t(d, n, y)) },
     )
     fun isForm(b: String) = KINDS.firstOrNull { it.label == b }?.form ?: FORM_RE.containsMatchIn(b)
-    fun sys(v: String) = GENERIC_SYS[v] ?: v
-    val ts = data.valuesOf("t").map { kindBase(it) }.filter { it.isNotEmpty() }.toSortedSet(); val gs = data.valuesOf("g").map { sys(it) }.toSortedSet()
+    val ts = data.valuesOf("t").map { kindBase(it) }.filter { it.isNotEmpty() }.toSortedSet(); val gs = data.valuesOf("g").map { sysBase(it) }.toSortedSet()
     fun byT(grp: String, v: String) = Category(grp, v) { d, n, y -> d.kindOf(n, y)?.let { kindBase(it) } == v }
-    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sys(it) } == v }
+    fun byG(grp: String, v: String) = Category(grp, v) { d, n, y -> d.systemOf(n, y)?.let { sysBase(it) } == v }
     val ctl = POWERS_GROUP
     val ctls = POWERS.map { (label, names) -> Category(ctl, label, unitTest = { u, _ -> rulersOf(u).any { it in names } }) { _, _, _ -> false } }
     val emp = EMPIRES_GROUP
@@ -449,6 +449,34 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         openPerson = p
         eventCard = HistEvent(p.name, year, lon, lat, true, "lead", p.wiki, place)
     }
+    /** who held the same post just before ([after] false) or just after [p], and a year of theirs; only where the data has no
+     *  gap between the two (a gap means the neighbour is not known) */
+    fun neighbour(p: LeaderPerson, after: Boolean): Pair<String, Int>? {
+        val spans = data.leaderSpans(p.unit, p.key)
+        var i = spans.indexOfFirst { p.first == it.first && p.last == it.second }
+        if (i < 0) return null
+        while (true) {
+            val here = spans[i]
+            val next = spans.getOrNull(if (after) i + 1 else i - 1) ?: return null
+            if (if (after) next.first != here.second + 1 else next.second != here.first - 1) return null
+            if (next.third != p.name) {
+                val y = if (after) next.first else next.second
+                return if (next.third.isBlank() || next.third == "-" || y < data.histFrom || y > data.histTo) null else next.third to y
+            }
+            i += if (after) 1 else -1
+        }
+    }
+
+    /** the card of the ruler before or after the open one: the map goes to their year */
+    fun openNeighbour(after: Boolean) {
+        val p = openPerson ?: return
+        val card = eventCard ?: return
+        val (_, y) = neighbour(p, after) ?: return
+        playing = false
+        year = y; jumpTo = y
+        person(p.unit, p.key)?.let { openLeader(it, card.place.orEmpty(), card.lon, card.lat) }
+    }
+
     /** who held the post on 31 Dec of the chosen year, with the years of the term where the data shows them */
     private fun person(unit: String, key: String): LeaderPerson? {
         val spans = data.leaderSpans(unit, key)
@@ -469,7 +497,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         }
         val title = (if (key == "h") data.headTitleOf(unit, year) else data.titleOf(unit, year)) ?: if (key == "h") "Chefe de Estado" else "Líder"
         val (photo, wiki) = data.leaderPhoto(if (key == "h") "hp" else "lp", unit, year)
-        return LeaderPerson(who, title, years, photo, wiki)
+        return LeaderPerson(who, title, years, photo, wiki, unit, key, y0, y1)
     }
     /** History tab: the sheet "Hoje na história" (events of today's day and month, any year) */
     var todayOpen by mutableStateOf(false)
@@ -511,7 +539,30 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     fun showJogar() { historyPending = false; todayOpen = false; routesOpen = false; voyage = null; voyageStop = 0; sideOpen = false; optionsOpen = false; layersOpen = false; playing = false; mode = Mode.START; clearPicks(); styleVersion++ }
     fun showHistory() { optionsOpen = false; if (!historyReady) historyPending = true else openHistory() }
-    private fun openHistory() { if (mode != Mode.HISTORY) { mode = Mode.HISTORY; styleVersion++ } }
+    private fun openHistory() { if (mode != Mode.HISTORY) { reopen(); mode = Mode.HISTORY; styleVersion++ } }
+
+    // ---------- the History tab opens where it was left: same year and same view of the globe ----------
+    private var reopened = false
+    /** Opções: open the History where it was left (on unless switched off) */
+    var reopenWhereLeft by mutableStateOf(prefs.getBoolean("reopen", true))
+        private set
+    fun toggleReopen() { reopenWhereLeft = !reopenWhereLeft; prefs.edit().putBoolean("reopen", reopenWhereLeft).apply() }
+    /** longitude, latitude and zoom to turn the globe to, once, after the tab opens */
+    private var savedView: DoubleArray? = null
+    private fun reopen() {
+        if (reopened) return
+        reopened = true
+        if (!reopenWhereLeft || !prefs.contains("lastYear")) return
+        // set before the tab is shown, so the ruler is born at this year
+        val y = prefs.getInt("lastYear", year).coerceIn(data.histFrom, data.histTo)
+        if (y != year) { year = y; jumpTo = y }
+        savedView = doubleArrayOf(prefs.getFloat("lastLon", -40f).toDouble(), prefs.getFloat("lastLat", 10f).toDouble(), prefs.getFloat("lastZoom", 1f).toDouble())
+    }
+    fun takeSavedView(): DoubleArray? = savedView.also { savedView = null }
+    fun saveView(lon: Double, lat: Double, zoom: Double) {
+        if (!reopened) return
+        prefs.edit().putInt("lastYear", year).putFloat("lastLon", lon.toFloat()).putFloat("lastLat", lat.toFloat()).putFloat("lastZoom", zoom.toFloat()).apply()
+    }
     /** the History map is read in the background when the app opens; a tap on the tab before that waits, with a sign on the tab */
     var historyReady = false
         private set
@@ -1030,9 +1081,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             val info = data.yearInfo(y)
             val u = data.unitsOn(y).firstOrNull { it.name == t.name } ?: continue
             // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
-            val piece = if (info.snap >= 0 || u.code >= Card2.CODE) {
-                pieceUnder(u.lon, u.lat, host)
-            } else info.unitOfPiece.indexOfFirst { it == u.code }
+            val piece = pieceOf(u, info, host)
             if (y != year) { year = y; jumpTo = y }
             clearPicks(); picks += doubleArrayOf(u.lon, u.lat, piece.toDouble())
             picksVersion++; styleVersion++
@@ -1062,6 +1111,59 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private fun pieceUnder(lon: Double, lat: Double, host: GlobeHost): Int {
         val l = Math.toRadians(lon); val p = Math.toRadians(lat)
         return host.renderer.hit?.pieceAt(kotlin.math.cos(p) * kotlin.math.sin(l), kotlin.math.sin(p), kotlin.math.cos(p) * kotlin.math.cos(l)) { true } ?: -1
+    }
+
+    /** the piece of today's map under the name of [u] (what a tap there would give), -1 when there is none */
+    private fun pieceOf(u: YearUnit, info: YearInfo, host: GlobeHost): Int {
+        if (info.snap < 0 && u.code < Card2.CODE) return info.unitOfPiece.indexOfFirst { it == u.code }
+        // o formato novo não tem peças: vale a do lugar do nome, para a ficha seguir nos outros anos
+        return pieceUnder(u.lon, u.lat, host)
+    }
+
+    // ---------- one territory after another of a chosen category ----------
+    /** category id and name of the territory the globe was last taken to */
+    private var visited by mutableStateOf<Pair<String, String>?>(null)
+    /** the territories of [f] this year in the order of a round trip over the globe: each step goes to one nearby */
+    private val routes = HashMap<Pair<String, Int>, List<YearUnit>>()
+    private fun members(f: Category): List<YearUnit> = data.unitsOn(year).filter { it.name.isNotEmpty() && f.matches(data, it, year) }
+        .sortedByDescending { it.sr }.distinctBy { it.name }
+    private fun route(f: Category): List<YearUnit> {
+        if (routes.size > 32) routes.clear()
+        return routes.getOrPut(f.id to year) {
+            val list = members(f).sortedWith(compareBy<YearUnit> { it.lon }.thenBy { it.name })
+            roundTrip(list.map { doubleArrayOf(it.lon, it.lat) }).map { list[it] }
+        }
+    }
+    /** "3/12" while going through [f]; only the count before that */
+    fun stepText(f: Category): String {
+        val name = visited?.takeIf { it.first == f.id }?.second
+        val list = if (name == null) members(f) else route(f)
+        val i = list.indexOfFirst { it.name == name }
+        return if (i < 0) "${list.size}" else "${i + 1}/${list.size}"
+    }
+    /** [stepText] in words, for the screen reader */
+    fun stepSpoken(f: Category): String {
+        val name = visited?.takeIf { it.first == f.id }?.second
+        val list = if (name == null) members(f) else route(f)
+        val i = list.indexOfFirst { it.name == name }
+        return if (i < 0) "${list.size} territórios" else "território ${i + 1} de ${list.size}: $name"
+    }
+    /** selects the next ([step] 1) or the previous (-1) territory of [f] on the way round and turns the globe to it;
+     *  the first one is the nearest to the middle of the screen */
+    fun goToNext(f: Category, host: GlobeHost, step: Int = 1) {
+        val list = route(f)
+        if (list.isEmpty()) return
+        val last = visited?.takeIf { it.first == f.id }?.second
+        val at = list.indexOfFirst { it.name == last }
+        val u = if (at >= 0) list[Math.floorMod(at + step, list.size)]
+            else list.minBy { chord(doubleArrayOf(it.lon, it.lat), doubleArrayOf(host.cam.lon0, host.cam.lat0)) }
+        visited = f.id to u.name
+        playing = false
+        clearPicks(); picks += doubleArrayOf(u.lon, u.lat, pieceOf(u, data.yearInfo(year), host).toDouble())
+        picksVersion++; styleVersion++
+        // a state inside an empire only has its own colour and name from close by
+        val inside = data.empiresOn(year).keys.any { it.has(u.name, year) }
+        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, if (inside) CLOSE_ZOOM else 2.2))
     }
 
     /** Goes to a region from the search before it has its own name: the year and the globe turned to it, nothing selected. */
@@ -1111,6 +1213,10 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
 
     /** colours and borders of the globe; [at] and [main] = false are for the left side of the curtain */
+    /** the map is showing some territory in the softer yellow (the legend only explains a colour that is on screen) */
+    var mapHasSubs by mutableStateOf(false)
+        private set
+
     fun style(dotEntities: IntArray, at: Int = this.year, main: Boolean = true): Style {
         val n = data.pieceIds.size
         val theme = ui
@@ -1138,6 +1244,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
             info.units.indices.filter { i -> i !in pickCodes0 && info.units[i].name.isNotEmpty() && rulers.any { r -> rules(r, info.units[i]) } }.toSet()
         }
         val subPieces = if (info != null && info.snap < 0 && subCodes.isNotEmpty()) info.unitOfPiece.indices.filter { info.unitOfPiece[it] in subCodes }.toSet() else emptySet()
+        if (main) mapHasSubs = subCodes.isNotEmpty() || new2.any { u -> u.name !in pickNames && rulers.any { r -> rules(r, u) } }
         val fcol = if (info != null && filters.isNotEmpty()) filterColors(info, year) else null
         val ucol = if (info != null && fcol == null && colorLand) unitColors(info, year) else null
         val fills2 = HashMap<String, FloatArray>()

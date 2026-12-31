@@ -5,6 +5,12 @@ package br.erick.paises
  */
 
 import androidx.compose.foundation.Image
+import androidx.compose.animation.animateContentSize
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.draggable
+import androidx.compose.foundation.gestures.rememberDraggableState
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -44,6 +50,7 @@ import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.selected
@@ -59,17 +66,22 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
 // ---------------------------------------------------------------- card of the tapped place
-/** Header (flag, name, since when), the facts in a box, and on "Ver mais" who is in power and who ruled here before. */
+/** Two sizes: a small summary (flag, name, one line), so the map stays in sight, and the whole card (facts, classes,
+ *  who is in power and who ruled here before), pulled up or opened with the handle. Pulled down, it is small again. */
 @Composable
 fun PlaceCard(model: AppModel) {
     val (point, pk) = model.cardPick() ?: return
     val year = model.year
     val data = model.data
-    var more by remember { mutableStateOf(false) }
+    // another place starts small
+    var more by remember(point) { mutableStateOf(false) }
     var reigns by remember(point) { mutableStateOf<List<Reign>?>(null) }
     LaunchedEffect(point, more) { if (more && reigns == null) reigns = withContext(Dispatchers.Default) { data.timeline(point[0], point[1], point[2].toInt()) } }
-    // the most it may take, open or closed (a short card takes less): with the ruler under it, more leaves the globe tiny
+    // open, a bit over a third of the screen at most: with the ruler under it, the globe keeps a useful size;
+    // the small size is as tall as its three lines
     val maxH = (LocalConfiguration.current.screenHeightDp * 0.38f).dp
+    val pull = with(LocalDensity.current) { 24.dp.toPx() }
+    var dragged by remember { mutableFloatStateOf(0f) }
 
     val owner = pk.owner
     // tapped in the first moments: what is still being read shows up when it arrives
@@ -82,7 +94,21 @@ fun PlaceCard(model: AppModel) {
     )
     val people = remember(pk.name, year, lists, more) { if (lists && more) model.rulers(pk.name) else emptyList() }
 
-    Column(Modifier.sheet().heightIn(max = maxH).padding(start = Space.l, end = Space.s, top = Space.s, bottom = Space.xs)) {
+    Column(
+        // the lists inside scroll first; a drag on anything else moves between the two sizes
+        Modifier.sheet().draggable(rememberDraggableState { dragged += it }, Orientation.Vertical,
+            onDragStarted = { dragged = 0f }, onDragStopped = { if (dragged < -pull) more = true else if (dragged > pull) more = false })
+            .animateContentSize().heightIn(max = maxH).padding(start = Space.l, end = Space.s, bottom = Space.s),
+    ) {
+        // the handle: a tap does the same as pulling
+        Column(
+            Modifier.fillMaxWidth().heightIn(min = 28.dp).clip(ButtonShape)
+                .clickable(role = Role.Button, onClickLabel = if (more) "diminuir a ficha" else "abrir a ficha inteira") { more = !more }
+                .semantics(mergeDescendants = true) { contentDescription = if (more) "Diminuir a ficha" else "Abrir a ficha inteira"; stateDescription = if (more) "aberta" else "resumo" },
+            horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,
+        ) {
+            Box(Modifier.size(width = 36.dp, height = 4.dp).clip(CircleShape).background(Line2))
+        }
         Row(verticalAlignment = Alignment.CenterVertically) {
             val img = flagImage(pk.flag)
             if (img != null) {
@@ -101,42 +127,39 @@ fun PlaceCard(model: AppModel) {
             Spacer(Modifier.width(Space.xs))
             IconAction("Fechar", { model.closeCard() }) { close(it) }
         }
-        // another place starts at its top
-        val scroll = remember(point) { ScrollState(0) }
-        Box(Modifier.weight(1f, fill = false)) {
-        Column(Modifier.verticalScroll(scroll).padding(end = Space.s)) {
-            // open: who is in power comes first, so it is seen without scrolling (under facts and classes it was out of sight)
-            if (people.isNotEmpty()) {
-                Section("No poder em ${yearLabel(year)}")
-                Column(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface)) {
-                    val place = pk.name.substringBefore(" (")
-                    for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
+        if (!more) {
+            // the empire it is part of (or the whole one that is lit up) also shows in the small size
+            val part = if (lists) model.pickedGroup(year)?.let { "Conjunto inteiro: ${it.name}" }
+                ?: model.empireOf(pk.name, year)?.takeIf { !it.isMain(pk.name, year) }?.let { "Parte ${it.ofName}" } else null
+            val line = if (!lists) "Preparando os dados…" else (listOfNotNull(part) + facts.map { if (it.first == "Pertence a") "Pertence a ${it.second}" else it.second }).joinToString(" · ")
+            if (line.isNotEmpty()) Text(line, color = TextC, fontSize = Type.label, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.padding(top = Space.s, end = Space.s))
+        } else {
+            // another place starts at its top
+            val scroll = remember(point) { ScrollState(0) }
+            Box(Modifier.weight(1f, fill = false)) {
+            Column(Modifier.verticalScroll(scroll).padding(end = Space.s)) {
+                // who is in power comes first: further down it fell below what the open card shows
+                if (people.isNotEmpty()) {
+                    Section("No poder em ${yearLabel(year)}")
+                    Column(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface)) {
+                        val place = pk.name.substringBefore(" (")
+                        for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
+                    }
                 }
-            }
-            // closed: two rows of empire and unions at most, the rest with "Ver líderes e história"
-            if (lists) Empires(model, pk.name, year, if (more) Int.MAX_VALUE else 2)
-            if (facts.isNotEmpty()) Facts(facts, if (more) Int.MAX_VALUE else 2)
-            if (pk.known && more) ClassChips(model, pk.name, owner, year)
-            if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
-            if (more) {
+                if (lists) Empires(model, pk.name, year, Int.MAX_VALUE)
+                if (facts.isNotEmpty()) Facts(facts, pk.name)
+                if (pk.known) ClassChips(model, pk.name, owner, year)
+                if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
+                // everything scrolls together: a part held in sight below squeezed the rows above it into an empty strip
                 Section("Quem governou aqui")
                 val list = reigns
                 if (list == null) Text("Procurando…", color = Muted, fontSize = Type.caption, modifier = Modifier.heightIn(min = Sizes.touch).semantics { liveRegion = LiveRegionMode.Polite })
                 else Reigns(model, list)
             }
-        }
-        // fades out where there is more below, instead of a row cut dry
-        if (scroll.canScrollForward) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(20.dp).background(Brush.verticalGradient(listOf(Solid.copy(alpha = 0f), Solid))))
-        }
-        // closed: the classes in one line of their own, below what scrolls
-        if (pk.known && !more) Box(Modifier.padding(end = Space.s)) { ClassChips(model, pk.name, owner, year, oneLine = true) }
-        // stays in sight under what scrolls
-        Row(
-            Modifier.fillMaxWidth().heightIn(min = Sizes.button).clip(ButtonShape).clickable(role = Role.Button) { more = !more }
-                .semantics { stateDescription = if (more) "aberta" else "fechada" },
-            horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Text(if (more) "Ver menos" else "Ver líderes e história", color = Gold, fontSize = Type.label, fontWeight = FontWeight.Bold)
+            // fades out where there is more below, instead of a row cut dry
+            if (scroll.canScrollForward) Box(Modifier.align(Alignment.BottomCenter).fillMaxWidth().height(20.dp).background(Brush.verticalGradient(listOf(Solid.copy(alpha = 0f), Solid))))
+            }
         }
     }
 }
@@ -170,18 +193,13 @@ private fun Empires(model: AppModel, name: String, year: Int, max: Int) {
     }
 }
 
-/** label and value, one fact per line, in a box */
+/** label and value, one fact per line, in a box; a term with an explanation opens it on a tap */
 @Composable
-/* [lines]: a long value is cut in the closed card and read whole when it is open */
-private fun Facts(facts: List<Pair<String, String>>, lines: Int) {
+private fun Facts(facts: List<Pair<String, String>>, place: String) {
     Column(Modifier.fillMaxWidth().padding(top = Space.s).clip(ButtonShape).background(Surface).padding(horizontal = Space.m)) {
         for ((i, f) in facts.withIndex()) {
             if (i > 0) Box(Modifier.fillMaxWidth().height(1.dp).background(Line.copy(alpha = .6f)))
-            Row(Modifier.fillMaxWidth().padding(vertical = 7.dp).semantics(mergeDescendants = true) {}, verticalAlignment = Alignment.CenterVertically) {
-                Text(f.first, color = Muted, fontSize = Type.label, modifier = Modifier.weight(.42f))
-                Text(f.second, color = TextC, fontSize = Type.note, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.58f), textAlign = TextAlign.End,
-                    maxLines = lines, overflow = TextOverflow.Ellipsis)
-            }
+            TermRow(f.first, f.second, place)
         }
     }
 }
@@ -261,6 +279,32 @@ private fun Portrait(img: ImageBitmap?, modifier: Modifier) {
     Box(modifier.background(Surface2), contentAlignment = Alignment.Center) {
         if (img == null) Ico(24.dp, Muted) { person(it) }
         else Image(img, null, contentScale = ContentScale.Crop, alignment = Alignment.TopCenter, modifier = Modifier.matchParentSize())
+    }
+}
+
+/** two quiet links under the head of a ruler: who came before and who came after */
+@Composable
+internal fun Neighbours(model: AppModel, p: LeaderPerson) {
+    val before = remember(p) { model.neighbour(p, false)?.first }
+    val after = remember(p) { model.neighbour(p, true)?.first }
+    if (before == null && after == null) return
+    Row(Modifier.fillMaxWidth().padding(top = Space.xs)) {
+        @Composable
+        fun link(name: String?, next: Boolean, modifier: Modifier) {
+            if (name == null) Spacer(modifier)
+            else Row(
+                modifier.heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "ver a ficha") { model.openNeighbour(next) }
+                    .semantics(mergeDescendants = true) { contentDescription = (if (next) "Depois: " else "Antes: ") + name },
+                horizontalArrangement = if (next) Arrangement.End else Arrangement.Start, verticalAlignment = Alignment.CenterVertically,
+            ) {
+                if (!next) Ico(14.dp, Muted) { chevron(it, false) }
+                Text(name, color = Muted, fontSize = Type.caption, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false).padding(horizontal = Space.xs))
+                if (next) Ico(14.dp, Muted) { chevron(it, true) }
+            }
+        }
+        link(before, false, Modifier.weight(1f))
+        Spacer(Modifier.width(Space.s))
+        link(after, true, Modifier.weight(1f))
     }
 }
 

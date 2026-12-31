@@ -165,7 +165,9 @@ val EVENT_KINDS = linkedMapOf(
 
 /** One person on a ruler card: [photo] = file name of the portrait on Wikimedia Commons (from the person's Wikidata item, matched
  *  to our leader by name and dates), [wiki] = "en:Title" or "pt:Título" of the person's article */
-class LeaderPerson(val name: String, val title: String, val years: String, val photo: String?, val wiki: String?)
+class LeaderPerson(val name: String, val title: String, val years: String, val photo: String?, val wiki: String?,
+    /** the territory and post ("h" head of state, "l" leader) and the 31 Decembers of this term, to find who came before and after */
+    val unit: String, val key: String, val first: Int, val last: Int)
 /** A ruler card of the History layer (like the TimeMap atlas): the head of state and, when it is someone else, the head of government */
 class LeaderCard(val people: List<LeaderPerson>, val place: String, val lon: Double, val lat: Double, val sr: Double)
 
