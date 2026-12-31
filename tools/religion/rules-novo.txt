@@ -145,3 +145,59 @@ CRI | 1685-1776 | ^Eleitorado do Palatinado$
 SUN | * | ^Maradi, Gobir|^Beirute \(|^Vidin
 XII | * | ^Oeste do Irã|^Península de al-Faw
 TRA | * | ^Reino de (Butua|Kauai)|^Cidades-Estado do delta
+# ============================================================ 31/dez/2026: os 248 trechos que faltavam (motivos em docs/decisoes/2026-12-31-religiao-trechos-vazios.md)
+# ---- ocupações, guarnições, praças tomadas e áreas rebeldes: religião do país a que a terra pertencia
+SUN | * | ^(Anapa|Azov|Budjak|Budjak e Khotyn|Kazikermen|Ochakov|Poti|Silistra) \(ocupação russa|^Baçorá \(xeque Mani|^Ormuz \(Portugal|^Ternate \(forte português|^Tharparkar \(ocupação indiana|^Shkodër \(ocupação|^Zona ocupada por Israel no sul da Síria|^Costa suaíli \(revolta
+ORT | * | ^Astracã \((Ivan Zarutsky|revolta)|^Bielorrússia ocidental \(ocupação alemã|^Crimeia \((Governo Regional|ocupação aliada)|^Crimeia e Kinburn|^Dobruja do Sul \(ocupação|^Revolta de Pugachev|^Trácia Ocidental \(administração|^Zona-tampão da ONU em Chipre
+CAT | * | ^Banato \(ocupação sérvia|^Leste da Hungria \(ocupação|^Boulogne \(Inglaterra|^Le Havre \(guarnição|^Landau \(ocupação imperial|^Eslavônia Oriental \(administração|^Distrito de Białystok|^Galícia e Bucovina \(ocupação|^Munkács|^Praças de Colônia|^Głogów \(ocupação|^Transcarpátia \(ocupação|^República de Fredonia|^Chaco Boreal|^Putumayo, disputado|^São Tomé \(ocupação holandesa
+CAT | 1945-1946 | ^Bełz e Sokal
+ATE | * | ^Bełz e Sokal|^Ustrzyki Dolne
+PROT | * | ^Attu e Kiska|^(Fort Niagara|Mackinac|Prairie du Chien|Território de Michigan) \(ocupação britânica|^Postos britânicos nos Grandes Lagos|^Baía de James \(fortes|^Curlândia \(guarnições|^Cleves, Mörs e Geldern \(ocupação|^Minden, Ravensberg e Mark \(ocupação|^Praças do Baixo Reno|^Maastricht \(ocupação
+CRI | * | ^Grisões e Ticino \(ocupação|^Kivu \(M23
+CAT | 1614-1621 | ^Jülich \(guarnição
+XII | * | ^Costa do Cáspio \(ocupação
+BUD | * | ^Camboja \(Khmer Vermelho|^Kuomintang na Birmânia|^Sirião \(Filipe|^Xingliao
+CON | * | ^Saigon \(Lê Văn Khôi
+# ---- colônias: maioria local; nas Américas, como nas vizinhas do app, a da metrópole
+HIN | * | ^Calicute \(forte|^Nagapattinam \(Portugal|^Praças portuguesas do (Canará|Malabar)
+SUN | * | ^Bencoolen
+TRA | * | ^Baía de Delagoa|^Baía de Lourenço Marques|^Fort-Dauphin|^Cafraria Britânica|^Província da Rainha Adelaide|^Barotseland ocidental|^Sainte-Marie|^Fort Ross|^América Russa|^Vale do Ohio \(ocupação
+CAT | * | ^Caiena \(França|^Fort Saint Louis|^Fort Bourbon|^Tânger \(Portugal
+PROT | * | ^Caiena \(Holanda|^Tânger \(Inglaterra
+CRI | * | ^França Antártica
+# ---- Sacro Império e Europa
+CAT | * | ^Marca do Norte|^Baixo e Médio Reno|^Grão-Ducado de Berg
+CAT | 1518-1543 | ^Cidade Livre Imperial de Rothenburg
+CAT | 1527-1527 | ^Cidade de Brunsvique
+CAT | 1518-1521 | ^Condados de Oettingen
+CAT | 1518-1550 | ^Condados de Hohenlohe
+CAT | 1518-1555 | ^Eleitorado do Palatinado$
+CAT | 1518-1581 | ^Principado-Bispado de Minden
+CAT | 1524-1525 | ^República das Três Ligas
+PROT | * | ^Münster \(anabatistas
+XII | * | ^Estado dos Alauítas
+# ---- povos e reinos
+SUN | 1011-1099 | ^Reino Ghúrida \(chefes
+TRA | 1000-1010 | ^Reino Ghúrida \(chefes
+BUD | 1000-1373 | ^Baltistão \(chefes
+HIN | 1023-1323 | ^Bastar \(chefes
+TRA | 1000-1519 | ^Cacharis|^Reino de Cachar
+HIN | 1790-1831 | ^Reino de Cachar
+TRA | 1000-1349 | ^Chutiyas
+TRA | 1460-1514 | ^Chefias de Mindanao
+TRA | 1881-1903 | ^Povos bataks
+TRA | 1820-1837 | ^Nação (Cherokee|Chickasaw|Choctaw|Creek)
+SUN | 1398-1399 | ^Áreas tribais pashtuns
+# ---- vazios de propósito
+# religião própria ou sem categoria no app: Bargauatas, drusos, jainas, igreja do Oriente, cruzob, Taiping
+- | * | ^Bargauatas|^Estado do Jabal al-Druze|^Suwayda|^Colinas de Golã|^Reino Ganga Ocidental|^Naimanes|^Chan Santa Cruz|^Reino Celestial Taiping
+# sem moradores ou sem colônia
+- | * | ^Nova Zelândia \(ainda|^São Tomás e São João
+# conversão em curso, data incerta ou governante de uma religião e povo de outra
+- | * | ^Badakhshan|^Baltistão|^Bastar|^Reino de Cachar|^Reino Chutiya|^Reino de Jaintia|^Bejas|^Chefias (de|do|gonds|malaias)|^Sultanato de Indragiri|^Reino de (Berau|Buton|Jambi|Pagaruyung|Palembang|Ternate|Kénédougou|Ennarea|Cayor|Waalo)|^Reinos de (Ternate|Sumbawa|Timor|Dagbon)|^Reinos do leste de Timor|^Reinos e chefias do arq|^Reinos? (Jolof|Nupe|tswanas)|^Império Jolof|^Reinos sereres|^Povos (tais|tswanas)|^Temasek|^Hereros|^Namas|^Hami|^Ulus de Ögedei|^Reino do Grande Sul|^Reinos de (Hokuzan|Chūzan)|^Montes Nuba|^Bahrein \(usf|^Sanaa|^Grande Perm|^Noruega \(jarls|^Terra do Rei maori|^Terras dos mfengus|^Transorânia|^Principado de Hà Tiên|^Lam Sơn|^Liao Oriental|^Xia Oriental|^Quilombo dos Palmares
+# Bálcãs entre Roma, Constantinopla e a Igreja Bósnia
+- | * | ^Bósnia \(senhores|^Ducado de Santo Sava|^Terras dos Kosača|^Principado (da Albânia \(Thopia|de Arbanon)|^Senhores albaneses|^Vlorë e Berat|^Korçë
+# Reforma em curso ou população dividida
+- | * | ^Cidade Livre (Imperial de Estrasburgo|de Landau)|^Condados? de (Hohenlohe|Oettingen|Lingen|da Fr)|^Condado da Frísia|^Ducado do Palatinado-Zwei|^Principado de Orange|^Principado-Bispado de Minden|^(Minden|Osnabrück|Jülich) \(|^Dinamarca \(partido|^Praças suecas|^(Berg|Frankfurt) \(governo-geral|^Vestfália \(governo|^Distrito comum russo|^Ober Ost|^Gazária
+# colônias, bantustões e revoltas da África e do Oriente com maioria religiosa incerta (a África colonial inteira segue assim)
+- | * | ^Abyei|^Amboina|^Assinie|^(Bophuthatswana|Ciskei|Transkei|Venda)$|^Walvis Bay|^Bolama|^Colônia de Lagos|^Protetorado de Lagos|^Companhia Real do Níger|^Rios do Sul|^Nosy Be|^Tabora|^Norte do Natal|^Estado de Catanga|^Kasai do Sul|^Rebelião Simba|^Chaul|^Hooghly|^São Tomé de Meliapor|^Província do Norte \(|^Mascate|^Colônia dos Estreitos|^Penang|^Mengjiang|^República Soviética da China|^Estado Wa|^Kachin|^Partido Comunista da Birm|^Terek|^Cabo Bretão|^Ilhas da Baía|^Colônia do Rio Vermelho|^Governo Provisório do Rio
