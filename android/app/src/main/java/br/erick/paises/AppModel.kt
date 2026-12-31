@@ -465,32 +465,62 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         openPerson = p
         eventCard = HistEvent(p.name, year, lon, lat, true, "lead", p.wiki, place)
     }
-    /** who held the same post just before ([after] false) or just after [p], and a year of theirs; only where the data has no
-     *  gap between the two (a gap means the neighbour is not known) */
-    fun neighbour(p: LeaderPerson, after: Boolean): Pair<String, Int>? {
+    /** the ruler reached by an arrow of the card; [regime] is set when the arrow leaves the regime (another name on the map) */
+    class Neighbour(val name: String, val year: Int, val unit: String, val key: String, val regime: String?)
+
+    /** who held the same post just before ([after] false) or just after [p]. Where the regime ends, the ruler of the one that
+     *  takes its place; none where the data has a gap or the succession is not one to one */
+    fun neighbour(p: LeaderPerson, after: Boolean): Neighbour? {
         val spans = data.leaderSpans(p.unit, p.key)
         var i = spans.indexOfFirst { p.first == it.first && p.last == it.second }
         if (i < 0) return null
         while (true) {
             val here = spans[i]
-            val next = spans.getOrNull(if (after) i + 1 else i - 1) ?: return null
-            if (if (after) next.first != here.second + 1 else next.second != here.first - 1) return null
+            val next = spans.getOrNull(if (after) i + 1 else i - 1)
+            if (next == null || (if (after) next.first != yearBeside(here.second, true) else next.second != yearBeside(here.first, false)))
+                return acrossRegimes(p, after, if (after) here.second else here.first)
             if (next.third != p.name) {
                 val y = if (after) next.first else next.second
-                return if (next.third.isBlank() || next.third == "-" || y < data.histFrom || y > data.histTo) null else next.third to y
+                return if (next.third.isBlank() || next.third == "-" || y < data.histFrom || y > data.histTo) null
+                    else Neighbour(next.third, y, p.unit, p.key, null)
             }
             i += if (after) 1 else -1
         }
+    }
+
+    /** the year after or before [y]: there is no year 0 */
+    private fun yearBeside(y: Int, after: Boolean): Int = (if (after) y + 1 else y - 1).let { if (it == 0) (if (after) 1 else -1) else it }
+
+    /** The regime next to [p.unit] on the other side of year [edge]. Only a plain change of regime counts: the old name is
+     *  gone from the map, the new one was not on it before, and they hold about the same land. A country split, united or
+     *  taken by a neighbour has no single successor, so there is none. */
+    private fun acrossRegimes(p: LeaderPerson, after: Boolean, edge: Int): Neighbour? {
+        val y = yearBeside(edge, after)
+        if (y < data.histFrom || y > data.histTo) return null
+        val from = data.unitsOn(edge).filter { it.name == p.unit }
+        val main = from.maxByOrNull { it.sr } ?: return null
+        val there = data.unitsOn(y)
+        if (there.any { it.name == p.unit }) return null   // still there: the data just stops
+        val name = unitAt(main.lon, main.lat, -1, y)?.takeIf { it.known }?.name ?: return null
+        if (data.unitsOn(edge).any { it.name == name }) return null
+        val ratio = there.filter { it.name == name }.sumOf { it.sr } / from.sumOf { it.sr }
+        if (ratio !in 0.65..1.5) return null
+        // a head of state may give way to a regime where the one in power is also that
+        for (key in if (p.key == "h") listOf("h", "l") else listOf(p.key)) {
+            val who = data.leaderSpans(name, key).firstOrNull { y >= it.first && y <= it.second }?.third ?: continue
+            if (who.isNotBlank() && who != "-") return Neighbour(who, y, name, key, name.substringBefore(" ("))
+        }
+        return null
     }
 
     /** the card of the ruler before or after the open one: the map goes to their year */
     fun openNeighbour(after: Boolean) {
         val p = openPerson ?: return
         val card = eventCard ?: return
-        val (_, y) = neighbour(p, after) ?: return
+        val n = neighbour(p, after) ?: return
         playing = false
-        year = y; jumpTo = y
-        person(p.unit, p.key)?.let { openLeader(it, card.place.orEmpty(), card.lon, card.lat) }
+        year = n.year; jumpTo = n.year
+        person(n.unit, n.key)?.let { openLeader(it, n.regime ?: card.place.orEmpty(), card.lon, card.lat) }
     }
 
     /** who held the post on 31 Dec of the chosen year, with the years of the term where the data shows them */

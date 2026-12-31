@@ -285,21 +285,27 @@ private fun Portrait(img: ImageBitmap?, modifier: Modifier) {
 /** two quiet links under the head of a ruler: who came before and who came after */
 @Composable
 internal fun Neighbours(model: AppModel, p: LeaderPerson) {
-    val before = remember(p) { model.neighbour(p, false)?.first }
-    val after = remember(p) { model.neighbour(p, true)?.first }
+    val before = remember(p) { model.neighbour(p, false) }
+    val after = remember(p) { model.neighbour(p, true) }
     if (before == null && after == null) return
     Row(Modifier.fillMaxWidth().padding(top = Space.xs)) {
         @Composable
-        fun link(name: String?, next: Boolean, modifier: Modifier) {
-            if (name == null) Spacer(modifier)
+        fun link(n: AppModel.Neighbour?, next: Boolean, modifier: Modifier) {
+            if (n == null) Spacer(modifier)
             else Row(
                 modifier.heightIn(min = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClickLabel = "ver a ficha") { model.openNeighbour(next) }
-                    .semantics(mergeDescendants = true) { contentDescription = (if (next) "Depois: " else "Antes: ") + name },
+                    .semantics(mergeDescendants = true) {
+                        contentDescription = (if (next) "Depois: " else "Antes: ") + n.name + (n.regime?.let { ", outro regime: $it" } ?: "")
+                    },
                 horizontalArrangement = if (next) Arrangement.End else Arrangement.Start, verticalAlignment = Alignment.CenterVertically,
             ) {
-                if (!next) Ico(14.dp, Muted) { chevron(it, false) }
-                Text(name, color = Muted, fontSize = Type.caption, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false).padding(horizontal = Space.xs))
-                if (next) Ico(14.dp, Muted) { chevron(it, true) }
+                if (!next) Ico(14.dp, if (n.regime != null) Gold else Muted) { chevron(it, false) }
+                Column(Modifier.weight(1f, fill = false).padding(horizontal = Space.xs), horizontalAlignment = if (next) Alignment.End else Alignment.Start) {
+                    Text(n.name, color = Muted, fontSize = Type.caption, maxLines = 1, overflow = TextOverflow.Ellipsis)
+                    // the arrow leaves the regime: say to which
+                    n.regime?.let { Text(if (next) "Novo regime: $it" else "Regime anterior: $it", color = Gold, fontSize = Type.micro, lineHeight = 13.sp, maxLines = 2, overflow = TextOverflow.Ellipsis) }
+                }
+                if (next) Ico(14.dp, if (n.regime != null) Gold else Muted) { chevron(it, true) }
             }
         }
         link(before, false, Modifier.weight(1f))
