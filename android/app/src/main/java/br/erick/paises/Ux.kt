@@ -399,12 +399,12 @@ internal fun YearDialog(model: AppModel) {
     }
 }
 
-/** « or » at the ends of the ruler: jumps 100 years. Quiet on purpose: no background, so the screen does not get fuller */
+/** « or » at the ends of the ruler: jumps 100 years, again and again while held. Quiet on purpose: no background, so the screen does not get fuller */
 @Composable
 private fun JumpButton(right: Boolean, enabled: Boolean, year: String, onClick: () -> Unit) {
     Column(
         Modifier.size(48.dp).clip(CircleShape)
-            .clickable(enabled = enabled, role = Role.Button, onClick = onClick)
+            .holdRepeat(enabled) { onClick() }
             // the year as state: a screen reader says where the jump landed
             .semantics { contentDescription = if (right) "Avançar 100 anos" else "Voltar 100 anos"; stateDescription = year },
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.Center,

@@ -4,9 +4,6 @@ package br.erick.paises
  * The classes of a territory (the same as the "Classificar" list): chips on its card, and the article of each class.
  */
 
-import android.content.Context
-import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.horizontalScroll
@@ -31,7 +28,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -118,9 +114,11 @@ private val CLASS_ARTICLE: Map<String, String> = mapOf(
 /** true when the class has an article to open */
 internal fun hasArticle(c: Category): Boolean = c.group != POWERS_GROUP && c.label in CLASS_ARTICLE
 
-internal fun openArticle(ctx: Context, c: Category) {
+internal fun openArticle(model: AppModel, c: Category) {
     val title = CLASS_ARTICLE[c.label] ?: return
-    try { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://pt.m.wikipedia.org/wiki/" + Uri.encode(title.replace(' ', '_'))))) } catch (_: Exception) {}
+    model.playing = false
+    // the same card as an event: the summary inside the app, with the button to read it all
+    model.eventCard = HistEvent(c.label, model.year, 0.0, 0.0, kind = "class", wiki = "pt:$title")
 }
 
 /** how the two families of religions end ("Islã (todos os ramos)") */
@@ -141,7 +139,6 @@ fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine
     // "Classificar", and show here only while one of them is colouring the map
     val oneReligion = all.count { it.group == RELIGION_GROUP } > 1
     val mine = all.filter { c -> model.isOn(c) || c.group != BIG_GROUP && !(oneReligion && FAMILY.containsMatchIn(c.label)) }
-    val ctx = LocalContext.current
     if (oneLine) {
         val empires = remember(model.categories) { model.categories.filter { it.first == EMPIRES_GROUP }.flatMap { it.second }.map { it.id }.toSet() }
         val line = mine.filter { it.id !in empires }
@@ -149,7 +146,7 @@ fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine
         Row(Modifier.fillMaxWidth().padding(top = Space.s).horizontalScroll(remember(name, owner, year) { ScrollState(0) }), horizontalArrangement = Arrangement.spacedBy(Space.s)) {
             for (c in line) {
                 ClassChip(model, c)
-                if (model.isOn(c) && hasArticle(c)) SmallButton("Wikipédia") { openArticle(ctx, c) }
+                if (model.isOn(c) && hasArticle(c)) SmallButton("Wikipédia") { openArticle(model, c) }
             }
         }
         return
@@ -161,7 +158,7 @@ fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine
         for (c in mine) ClassChip(model, c)
     }
     for (c in mine) if (model.isOn(c) && hasArticle(c)) {
-        SmallButton("Wikipédia: ${c.label}", Modifier.padding(top = Space.s)) { openArticle(ctx, c) }
+        SmallButton("Wikipédia: ${c.label}", Modifier.padding(top = Space.s)) { openArticle(model, c) }
     }
 }
 

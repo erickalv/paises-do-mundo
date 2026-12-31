@@ -278,11 +278,11 @@ fun App(model: AppModel, host: GlobeHost, reporter: Reporter) {
             model.yearDialog -> model.yearDialog = false
             model.optionsOpen -> if (model.optionsPage != null) model.optionsPage = null else model.optionsOpen = false
             model.historyPending -> model.cancelHistory()
+            model.eventCard != null -> model.eventCard = null
             model.todayOpen -> model.todayOpen = false
             model.routesOpen -> model.routesOpen = false
             model.sideOpen -> model.sideOpen = false
             model.layersOpen -> model.layersOpen = false
-            model.eventCard != null -> model.eventCard = null
             model.voyage != null -> model.endVoyage(host)
             model.cardPick() != null -> model.closeCard()
             model.info != null -> model.info = null
@@ -399,7 +399,7 @@ private fun EventCard(e: HistEvent, who: LeaderPerson?, model: AppModel, onClose
         }
         if (r == null) failed = true else sum = r
     }
-    val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
+    val (kindName, kindColor) = if (e.kind == "lead") "Líder" to 0xFFB0383F.toInt() else if (e.kind == "class") "Classificação" to 0xFFD4A33A.toInt() else EVENT_KINDS[e.kind] ?: EVENT_KINDS.getValue("")
     Modal(Alignment.BottomCenter, onClose, Modifier.navigationBarsPadding().padding(Space.m).heightIn(max = 560.dp)) {
         val url = sum?.url ?: e.wiki?.let { w -> "https://${w.substringBefore(':', "en")}.m.wikipedia.org/wiki/" + java.net.URLEncoder.encode(w.substringAfter(':').replace(' ', '_'), "UTF-8").replace("+", "%20") }
         Column(Modifier.fillMaxWidth().padding(18.dp)) {
@@ -413,8 +413,10 @@ private fun EventCard(e: HistEvent, who: LeaderPerson?, model: AppModel, onClose
             }
             Spacer(Modifier.height(8.dp))
             Text(e.name, color = TextC, fontSize = Type.title, fontWeight = FontWeight.Bold)
-            Spacer(Modifier.height(4.dp))
-            Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
+            if (e.kind != "class") {
+                Spacer(Modifier.height(4.dp))
+                Text(listOfNotNull(e.place, yearLabel(e.year)).joinToString(" · "), color = Muted, fontSize = Type.note)
+            }
         }
         // the title and the close button stay in view; the photo and the summary scroll under them
         Column(Modifier.weight(1f, fill = false).verticalScroll(rememberScrollState())) {

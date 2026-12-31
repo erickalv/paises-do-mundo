@@ -1172,7 +1172,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     }
     /** selects the next ([step] 1) or the previous (-1) territory of [f] on the way round and turns the globe to it;
      *  the first one is the nearest to the middle of the screen */
-    fun goToNext(f: Category, host: GlobeHost, step: Int = 1) {
+    fun goToNext(f: Category, host: GlobeHost, step: Int = 1, durMs: Long? = null) {
         val list = route(f)
         if (list.isEmpty()) return
         val last = visited?.takeIf { it.first == f.id }?.second
@@ -1185,7 +1185,7 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         picksVersion++; styleVersion++
         // a state inside an empire only has its own colour and name from close by
         val inside = data.empiresOn(year).keys.any { it.has(u.name, year) }
-        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, if (inside) CLOSE_ZOOM else 2.2))
+        host.flyTo(u.lon, u.lat, maxOf(host.cam.zoom, if (inside) CLOSE_ZOOM else 2.2), durMs)
     }
 
     /** Goes to a region from the search before it has its own name: the year and the globe turned to it, nothing selected. */
