@@ -259,7 +259,7 @@ fun ColorsSheet(model: AppModel) {
         }
         return
     }
-    val groups = model.categories
+    val groups = model.orderedCategories
     var group by rememberSaveable { mutableStateOf(groups.first().first) }
     // empires and unions: only those of the year on the globe (and the ones already chosen)
     val year = model.year

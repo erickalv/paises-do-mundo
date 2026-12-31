@@ -1,5 +1,7 @@
 package br.erick.paises
 
+import androidx.compose.ui.draw.rotate
+import androidx.compose.runtime.key
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.SwitchDefaults
 import androidx.compose.material3.Switch
@@ -525,7 +527,7 @@ private fun Layer(label: String, on: Boolean, icon: (Float) -> Path, onClick: ()
 }
 
 // ---------------------------------------------------------------- Opções (whole screen), as the settings of a phone
-enum class OptionsPage(val title: String) { THEME("Tema"), BUTTONS("Botões laterais"), ABOUT("Sobre") }
+enum class OptionsPage(val title: String) { THEME("Tema"), BUTTONS("Botões laterais"), ORDER("Ordem das categorias"), ABOUT("Sobre") }
 
 /** the buttons at the side of the History globe, which the player may hide */
 enum class SideTool(val label: String, val note: String) {
@@ -554,6 +556,8 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             val on = SideTool.entries.filter { it !in model.hiddenButtons }
                             SettingRow("Botões laterais", if (on.isEmpty()) "Nenhum" else on.joinToString { it.label }, ::layers) { model.optionsPage = OptionsPage.BUTTONS }
                             RowDivider()
+                            SettingRow("Ordem das categorias", if (model.groupOrder == DEFAULT_GROUP_ORDER) "Padrão" else "Do seu jeito", ::layers) { model.optionsPage = OptionsPage.ORDER }
+                            RowDivider()
                             SwitchRow("Reabrir onde parei", "A História volta no mesmo ano e lugar", model.reopenWhereLeft) { model.toggleReopen() }
                             RowDivider()
                             SwitchRow("Agrupar impérios", "Recomendado. Desligado, cada Estado de um império ganha cor própria no mapa", model.groupEmpires) { model.toggleGroupEmpires() }
@@ -580,6 +584,7 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             }
                         }
                     }
+                    OptionsPage.ORDER -> GroupOrder(model)
                     OptionsPage.ABOUT -> {
                         val ctx = LocalContext.current
                         val version = remember { try { ctx.packageManager.getPackageInfo(ctx.packageName, 0).versionName } catch (_: Exception) { null } }
@@ -596,6 +601,35 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
         }
         NavBar(model)
     }
+}
+
+/** the order of the groups of "Categorias", changed with two buttons on each row (works with a screen reader, no dragging) */
+@Composable
+private fun GroupOrder(model: AppModel) {
+    // said aloud after a move
+    var moved by remember { mutableStateOf("") }
+    Note("Vale para o painel Categorias e para as classificações da ficha do território.")
+    Group {
+        val order = model.groupOrder
+        for ((k, name) in order.withIndex()) key(name) {
+            if (k > 0) RowDivider()
+            Row(Modifier.fillMaxWidth().heightIn(min = 56.dp).padding(start = 16.dp, end = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text("${k + 1}. $name", color = TextC, fontSize = Type.row, fontWeight = FontWeight.Medium, modifier = Modifier.weight(1f))
+                for (by in intArrayOf(-1, 1)) {
+                    val can = k + by in order.indices
+                    val label = (if (by < 0) "Subir " else "Descer ") + name
+                    Box(
+                        Modifier.size(Sizes.touch).clip(CircleShape)
+                            .clickable(enabled = can, role = Role.Button) { model.moveGroup(name, by); moved = "$name agora é o ${k + by + 1}º de ${order.size}" }
+                            .semantics { contentDescription = label },
+                        contentAlignment = Alignment.Center,
+                    ) { Box(Modifier.rotate(-90f * by)) { Ico(18.dp, if (can) Ink else Line) { chevron(it, false) } } }
+                }
+            }
+        }
+    }
+    if (model.groupOrder != DEFAULT_GROUP_ORDER) SmallButton("Voltar à ordem padrão") { model.resetGroupOrder(); moved = "Ordem padrão" }
+    Text(moved, color = Muted, fontSize = Type.caption, modifier = Modifier.padding(horizontal = 8.dp).semantics { liveRegion = LiveRegionMode.Polite })
 }
 
 @Composable

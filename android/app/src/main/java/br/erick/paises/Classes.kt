@@ -134,7 +134,7 @@ private fun chipText(c: Category) = if (c.group == POWERS_GROUP) "Sob controle: 
 fun ClassChips(model: AppModel, name: String, owner: String?, year: Int, oneLine: Boolean = false) {
     if (!model.listsReady) return
     val unit = remember(name, owner) { YearUnit("", name, "blank", 0.0, 0.0, emptyList(), true, 0.0, false, 0, owner) }
-    val all = remember(unit, year) { model.categories.flatMap { it.second }.filter { it.matches(model.data, unit, year) } }
+    val all = remember(unit, year, model.groupOrder) { model.orderedCategories.flatMap { it.second }.filter { it.matches(model.data, unit, year) } }
     // the card says each idea once: the broad groups ("Repúblicas", "Cristianismo (todas as igrejas)") stay in the list of
     // "Classificar", and show here only while one of them is colouring the map
     val oneReligion = all.count { it.group == RELIGION_GROUP } > 1

@@ -240,6 +240,10 @@ internal const val RELIGION_GROUP = "Religião"
 internal const val EMPIRES_GROUP = "Impérios e uniões"
 internal const val POWERS_GROUP = "Territórios controlados por"
 
+/** the groups of the "Categorias" sheet in the order the app comes with; Opções > Ordem das categorias changes it */
+internal val DEFAULT_GROUP_ORDER = listOf(BIG_GROUP, EMPIRES_GROUP, RELIGION_GROUP, "Forma de Estado", "Dependência e situação",
+    POWERS_GROUP, "Sistema de governo", "Regime")
+
 /** The categories of the History filter, in groups ("listas de listas"), from every form of state and system of government in the data. */
 fun categoryGroups(data: GeoData): List<Pair<String, List<Category>>> {
     fun t(d: GeoData, n: String, y: Int) = d.kindOf(n, y) ?: ""
@@ -635,6 +639,20 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     fun closeCard() { clearPicks(); styleVersion++ }
     /** every category of the History filter, in groups; built once */
     val categories by lazy { categoryGroups(data) }
+    /** the names of the groups in the order the player wants; a group the saved order does not know goes to the end */
+    var groupOrder by mutableStateOf(prefs.getString("groupOrder", null)?.split('|').orEmpty().let { saved ->
+        saved.filter { it in DEFAULT_GROUP_ORDER }.distinct().let { known -> known + (DEFAULT_GROUP_ORDER - known.toSet()) }
+    })
+        private set
+    val orderedCategories get() = categories.sortedBy { groupOrder.indexOf(it.first) }
+    /** moves the group one place up (-1) or down (+1) */
+    fun moveGroup(name: String, by: Int) {
+        val from = groupOrder.indexOf(name); val to = from + by
+        if (from < 0 || to !in groupOrder.indices) return
+        groupOrder = groupOrder.toMutableList().apply { removeAt(from); add(to, name) }
+        prefs.edit().putString("groupOrder", groupOrder.joinToString("|")).apply()
+    }
+    fun resetGroupOrder() { groupOrder = DEFAULT_GROUP_ORDER; prefs.edit().remove("groupOrder").apply() }
     /** History tab: the categories whose territories are coloured on the map, in the order chosen (kept while the year changes);
      *  a territory in more than one takes the colour of the first one chosen */
     var filters by mutableStateOf<List<Category>>(emptyList())
