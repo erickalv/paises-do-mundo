@@ -501,6 +501,12 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     private fun acrossRegimes(p: LeaderPerson, after: Boolean, edge: Int): Neighbour? {
         val y = yearBeside(edge, after)
         if (y < data.histFrom || y > data.histTo) return null
+        // the ones checked one by one come first
+        for ((old, new) in SUCCESSIONS) {
+            if ((if (after) old else new) != p.unit) continue
+            val other = if (after) new else old
+            if (data.unitsOn(y).any { it.name == other }) rulerOf(other, p.key, y)?.let { return it }
+        }
         val from = data.unitsOn(edge).filter { it.name == p.unit }
         val main = from.maxByOrNull { it.sr } ?: return null
         val there = data.unitsOn(y)
@@ -509,10 +515,15 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
         if (data.unitsOn(edge).any { it.name == name }) return null
         val ratio = there.filter { it.name == name }.sumOf { it.sr } / from.sumOf { it.sr }
         if (ratio !in 0.65..1.5) return null
+        return rulerOf(name, p.key, y)
+    }
+
+    /** who held the post [key] of [unit] in year [y], as the other side of a change of regime */
+    private fun rulerOf(unit: String, key: String, y: Int): Neighbour? {
         // a head of state may give way to a regime where the one in power is also that
-        for (key in if (p.key == "h") listOf("h", "l") else listOf(p.key)) {
-            val who = data.leaderSpans(name, key).firstOrNull { y >= it.first && y <= it.second }?.third ?: continue
-            if (who.isNotBlank() && who != "-") return Neighbour(who, y, name, key, name.substringBefore(" ("))
+        for (k in if (key == "h") listOf("h", "l") else listOf(key)) {
+            val who = data.leaderSpans(unit, k).firstOrNull { y >= it.first && y <= it.second }?.third ?: continue
+            if (who.isNotBlank() && who != "-") return Neighbour(who, y, unit, k, unit.substringBefore(" ("))
         }
         return null
     }
