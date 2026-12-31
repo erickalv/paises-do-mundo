@@ -26,6 +26,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.clearAndSetSemantics
@@ -136,12 +137,15 @@ internal fun TermRow(label: String, value: String, place: String) {
             Text(value, color = TextC, fontSize = Type.note, fontWeight = FontWeight.SemiBold, modifier = Modifier.weight(.58f), textAlign = TextAlign.End)
             if (help != null) {
                 Spacer(Modifier.width(Space.s))
-                Box(Modifier.size(18.dp).clip(CircleShape).background(if (open) Gold else Surface2).clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
-                    Text("?", color = if (open) OnGold else TextC, fontSize = Type.micro, fontWeight = FontWeight.Bold)
-                }
+                Box(Modifier.clearAndSetSemantics {}) { Ico(14.dp, Gold) { fold(it, open) } }
             }
         }
         if (open && help != null) Text(help, color = TextC, fontSize = Type.label, lineHeight = 18.sp,
             modifier = Modifier.fillMaxWidth().padding(bottom = Space.s).clip(ButtonShape).background(Surface2).padding(Space.s).semantics { liveRegion = LiveRegionMode.Polite })
     }
+}
+
+/** a chevron that points down (more below), or up when the explanation is open */
+private fun fold(s: Float, open: Boolean): Path = pathOf(s) {
+    if (open) { m(5f, 15f, it); l(12f, 8f, it); l(19f, 15f, it) } else { m(5f, 9f, it); l(12f, 16f, it); l(19f, 9f, it) }
 }

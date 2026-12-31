@@ -563,12 +563,16 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
 
     // ---------- the History tab opens where it was left: same year and same view of the globe ----------
     private var reopened = false
+    /** Opções: open the History where it was left (on unless switched off) */
+    var reopenWhereLeft by mutableStateOf(prefs.getBoolean("reopen", true))
+        private set
+    fun toggleReopen() { reopenWhereLeft = !reopenWhereLeft; prefs.edit().putBoolean("reopen", reopenWhereLeft).apply() }
     /** longitude, latitude and zoom to turn the globe to, once, after the tab opens */
     private var savedView: DoubleArray? = null
     private fun reopen() {
         if (reopened) return
         reopened = true
-        if (!prefs.contains("lastYear")) return
+        if (!reopenWhereLeft || !prefs.contains("lastYear")) return
         // set before the tab is shown, so the ruler is born at this year
         val y = prefs.getInt("lastYear", year).coerceIn(data.histFrom, data.histTo)
         if (y != year) { year = y; jumpTo = y }
@@ -1139,21 +1143,40 @@ class AppModel(val data: GeoData, private val prefs: SharedPreferences, private 
     // ---------- one territory after another of a chosen category ----------
     /** category id and name of the territory the globe was last taken to */
     private var visited by mutableStateOf<Pair<String, String>?>(null)
+    /** the territories of [f] this year in the order of a round trip over the globe: each step goes to one nearby */
+    private val routes = HashMap<Pair<String, Int>, List<YearUnit>>()
     private fun members(f: Category): List<YearUnit> = data.unitsOn(year).filter { it.name.isNotEmpty() && f.matches(data, it, year) }
-        .sortedByDescending { it.sr }.distinctBy { it.name }.sortedBy { it.name }
+        .sortedByDescending { it.sr }.distinctBy { it.name }
+    private fun route(f: Category): List<YearUnit> {
+        if (routes.size > 32) routes.clear()
+        return routes.getOrPut(f.id to year) {
+            val list = members(f).sortedWith(compareBy<YearUnit> { it.lon }.thenBy { it.name })
+            roundTrip(list.map { doubleArrayOf(it.lon, it.lat) }).map { list[it] }
+        }
+    }
     /** "3/12" while going through [f]; only the count before that */
     fun stepText(f: Category): String {
-        val list = members(f)
         val name = visited?.takeIf { it.first == f.id }?.second
+        val list = if (name == null) members(f) else route(f)
         val i = list.indexOfFirst { it.name == name }
         return if (i < 0) "${list.size}" else "${i + 1}/${list.size}"
     }
-    /** selects the next territory of [f] in this year (by name, then from the start again) and turns the globe to it */
-    fun goToNext(f: Category, host: GlobeHost) {
-        val list = members(f)
+    /** [stepText] in words, for the screen reader */
+    fun stepSpoken(f: Category): String {
+        val name = visited?.takeIf { it.first == f.id }?.second
+        val list = if (name == null) members(f) else route(f)
+        val i = list.indexOfFirst { it.name == name }
+        return if (i < 0) "${list.size} territórios" else "território ${i + 1} de ${list.size}: $name"
+    }
+    /** selects the next ([step] 1) or the previous (-1) territory of [f] on the way round and turns the globe to it;
+     *  the first one is the nearest to the middle of the screen */
+    fun goToNext(f: Category, host: GlobeHost, step: Int = 1) {
+        val list = route(f)
         if (list.isEmpty()) return
         val last = visited?.takeIf { it.first == f.id }?.second
-        val u = list[(list.indexOfFirst { it.name == last } + 1) % list.size]
+        val at = list.indexOfFirst { it.name == last }
+        val u = if (at >= 0) list[Math.floorMod(at + step, list.size)]
+            else list.minBy { chord(doubleArrayOf(it.lon, it.lat), doubleArrayOf(host.cam.lon0, host.cam.lat0)) }
         visited = f.id to u.name
         playing = false
         clearPicks(); picks += doubleArrayOf(u.lon, u.lat, pieceOf(u, data.yearInfo(year), host).toDouble())

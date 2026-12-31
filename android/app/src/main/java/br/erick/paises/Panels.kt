@@ -33,6 +33,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Text
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.SpanStyle
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -314,7 +317,7 @@ fun ColorsSheet(model: AppModel) {
 @Composable
 fun FilterKey(model: AppModel, host: GlobeHost, top: Dp) {
     val ctx = androidx.compose.ui.platform.LocalContext.current
-    Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 300.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    Column(Modifier.padding(top = top + 8.dp, start = 10.dp).widthIn(max = 312.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         if (model.cardPick() != null) Row(
             Modifier.background(Sheet, ButtonShape).padding(horizontal = 8.dp, vertical = 3.dp).semantics(mergeDescendants = true) {},
             verticalAlignment = Alignment.CenterVertically,
@@ -323,29 +326,38 @@ fun FilterKey(model: AppModel, host: GlobeHost, top: Dp) {
             if (model.mapHasSubs) { Spacer(Modifier.width(8.dp)); KeyDot(ui.sub, "Dependentes") }
         }
         for (f in model.filters) {
-            Row(Modifier.height(Sizes.touch).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+            Row(Modifier.heightIn(min = Sizes.touch).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(12.dp).clip(CircleShape).background(opaque(model.colorOf(f))))
                 Spacer(Modifier.width(8.dp))
-                Text(f.label, color = TextC, fontSize = Type.label, fontWeight = FontWeight.SemiBold, maxLines = 1, overflow = TextOverflow.Ellipsis, modifier = Modifier.weight(1f, fill = false))
-                // the count, with a small arrow, takes the globe to one territory of the category after another
-                Row(
-                    Modifier.height(Sizes.touch).widthIn(min = Sizes.touch).clip(ButtonShape)
-                        .clickable(role = Role.Button, onClickLabel = "ir para o próximo") { model.goToNext(f, host) }
-                        .semantics(mergeDescendants = true) { contentDescription = "${f.label}: ${model.stepText(f)}" },
-                    horizontalArrangement = Arrangement.Center, verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    Text(model.stepText(f), color = Muted, fontSize = Type.caption, maxLines = 1, modifier = Modifier.padding(start = 6.dp))
-                    Ico(12.dp, Gold) { chevron(it, true) }
+                // the name opens the article, marked by the small "W"
+                val article = hasArticle(f)
+                val name = buildAnnotatedString {
+                    append(f.label)
+                    if (article) withStyle(SpanStyle(color = Gold, fontWeight = FontWeight.Bold)) { append("\u00a0W") }
                 }
-                if (hasArticle(f)) Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable(role = Role.Button) { openArticle(ctx, f) }.semantics { contentDescription = "Abrir ${f.label} na Wikipédia" }, contentAlignment = Alignment.Center) {
-                    Text("W", color = Gold, fontSize = Type.label, fontWeight = FontWeight.Bold, modifier = Modifier.clearAndSetSemantics {})
+                val open = if (!article) Modifier else Modifier.clickable(role = Role.Button, onClickLabel = "abrir na Wikipédia") { openArticle(ctx, f) }
+                    .semantics { contentDescription = "Abrir ${f.label} na Wikipédia" }
+                Box(Modifier.weight(1f, fill = false).heightIn(min = Sizes.touch).then(open), contentAlignment = Alignment.CenterStart) {
+                    Text(name, color = TextC, fontSize = Type.label, lineHeight = 16.sp, fontWeight = FontWeight.SemiBold, maxLines = 2, overflow = TextOverflow.Ellipsis)
                 }
+                // one territory of the category after another, back and forth round the globe
+                StepArrow(false, "${f.label}: território anterior") { model.goToNext(f, host, -1) }
+                val step = model.stepText(f)
+                Text(step, color = Muted, fontSize = Type.caption, maxLines = 1,
+                    modifier = Modifier.semantics { contentDescription = "${f.label}: ${model.stepSpoken(f)}"; if ('/' in step) liveRegion = LiveRegionMode.Polite })
+                StepArrow(true, "${f.label}: próximo território") { model.goToNext(f, host, 1) }
                 Box(Modifier.size(Sizes.touch).clip(CircleShape).clickable { model.toggleFilter(f) }.semantics { contentDescription = "Tirar ${f.label}" }, contentAlignment = Alignment.Center) {
                     Ico(12.dp, Muted) { close(it) }
                 }
             }
         }
     }
+}
+
+@Composable
+private fun StepArrow(next: Boolean, label: String, onClick: () -> Unit) {
+    Box(Modifier.size(width = 40.dp, height = Sizes.touch).clip(ButtonShape).clickable(role = Role.Button, onClick = onClick).semantics { contentDescription = label },
+        contentAlignment = Alignment.Center) { Ico(14.dp, Gold) { chevron(it, next) } }
 }
 
 /** one colour of the legend; the text says it, so the colour is never the only clue */
