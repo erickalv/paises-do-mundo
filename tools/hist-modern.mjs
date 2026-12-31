@@ -17,7 +17,7 @@ export const ROWS = [
   ["FRG", "Alemanha Ocidental", "x:de", 1949, 1989, ["DEU"], [9, 50.6]],
   ["GDR49", "Alemanha Oriental", "x:de", 1949, 1958, ["DEU~E"], [12.6, 52.2], null], // brasão só a partir de 1/out/1959
   ["GDR", "Alemanha Oriental", "h:ddr", 1959, 1989, ["DEU~E"], [12.6, 52.2]],
-  ["AUTOCC", "Áustria (ocupada pelos Aliados)", "x:at", 1946, 1955, ["AUT"]],
+  ["AUTOCC", "Áustria (ocupada pelos Aliados)", "x:at", 1946, 1954, ["AUT"]], // Tratado de Estado em vigor em 27/jul/1955; últimas tropas fora em outubro
   ["SUN", "União Soviética", "h:su", 1946, 1990, ["RUS", "UKR", "BLR", "EST", "LVA", "LTU", "MDA", "GEO", "ARM", "AZE", "KAZ", "UZB", "TKM", "KGZ", "TJK"], [95, 62]],
   // Crimeia: transferida à RSS da Ucrânia em 1954 (dentro da URSS); Ucrânia independente em 1991; anexada pela Rússia em 2014 (disputada)
   ["UKR91", null, "x:ua", 1991, 2013, ["UKR", "RUS~CR"]],

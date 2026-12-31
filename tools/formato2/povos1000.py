@@ -1,17 +1,17 @@
 """Povos e Estados de 1000 em diante fora da Europa e da Ásia escrita, corrigidos com fontes de arqueologia (31/dez/2026): cada região
 nova fica por cima dos nomes que ela substitui e de mais nenhum, com o limite tracejado (tipo 2), e as linhas antigas de dentro dela saem.
 Motivos e fontes: docs/decisoes/2026-12-31-fronteiras-1000-1049-novas-fontes.md. Tabela das regiões, nomes e descrições: povos1000_dados.py.
-Uma vez só, com o hist2.bin sem os cortes: python3 tools/grupos/corta.py --sem; python3 tools/formato2/povos1000.py [--grava]; depois a sequência
+Outra tabela, só com as regiões novas: TABELA=povos_indonesia python3 ... (uma ou várias, com vírgula; o rotulos precisa de todas).
+Uma vez só por tabela, com o hist2.bin sem os cortes: python3 tools/grupos/corta.py --sem; python3 tools/formato2/povos1000.py [--grava]; depois a sequência
 de sempre (README, "Impérios agrupados")."""
-import collections,json,math,os,sys,numpy as np,shapely,mapbox_earcut
+import collections,importlib,json,math,os,sys,numpy as np,shapely,mapbox_earcut
 AQUI=os.path.dirname(os.path.abspath(__file__)); A=os.path.join(AQUI,'../../android/app/src/main/assets/'); sys.path[:0]=[AQUI,os.path.join(AQUI,'../grupos')]
 from shapely.geometry import Polygon,LineString,Point,box
 from shapely.ops import unary_union,linemerge
 from corta import Mapa,partes,trechos
 from linhas import longe
 from grid import hist,le_fil3
-from povos1000_dados import REGIOES,FICHAS
-FIM=1899
+TABELAS=[importlib.import_module(t) for t in os.environ.get('TABELA','povos1000_dados').split(',')]; REGIOES,FICHAS=[[r for t in TABELAS for r in getattr(t,n)] for n in('REGIOES','FICHAS')]
 def anos_de(v,a,b):
     """recorta uma lista [ano,ano,...] para fora de a..b"""
     out=[]
@@ -52,7 +52,7 @@ class Editor:
         """o chão do mapa de base na célula: só o dos nomes dados, ou todo (nomes None)"""
         if c not in s.tri: return Polygon()
         e=s.era(a); E=s.eras[e]; us=frozenset(u for u in s.tri[c] if nomes is None or (E['m'][u]>=0 and (E['u'][E['m'][u]][0] or '(vazio)') in nomes) or (E['m'][u]<0 and '(vazio)' in nomes))
-        if (c,us) not in s._b: s._b[c,us]=unary_union([p for u in us for p in s.tri[c][u]]).buffer(.6,join_style=2).buffer(-.6,join_style=2).intersection(s.caixa(c)) if us else Polygon()
+        if (c,us) not in s._b: s._b[c,us]=unary_union([p for u in us for p in s.tri[c][u]]).buffer(.6,join_style=2).buffer(-.6,join_style=2).buffer(0).intersection(s.caixa(c)) if us else Polygon()
         return s._b[c,us]
     def nome(s,k,a): return em(s.U[k]['n'],a) if k in s.U else None
     def vista(s,c,nomes,a):
@@ -200,7 +200,9 @@ def ficha(U,k,a0,a1,campos):
         u[c]=junta(anos_de(u.get(c,[]),a0,a1)+([[a0,a1,v]] if v is not None else []))
         if not u[c] and c not in 'pn': del u[c]
 def main():
-    E=Editor(); U=E.U; feitas=set()
+    E=Editor(); U=E.U
+    for t in TABELAS:
+        if hasattr(t,'prepara'): t.prepara(E)
     import time
     for r in REGIOES:
         if '--so' in sys.argv and r['k']!=sys.argv[sys.argv.index('--so')+1]: continue
