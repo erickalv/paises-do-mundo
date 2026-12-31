@@ -36,7 +36,7 @@ internal class Mesh2Data(val shapes: List<Shape2>, val pieces: IntArray, val own
 }
 
 /** [stencil]: sem ele as formas vão da mais baixa para a mais alta */
-internal fun buildMesh2(map: Map2, year: Int, far: Boolean, stencil: Boolean): Mesh2Data {
+internal fun buildMesh2(map: Map2, year: Int, far: Boolean, stencil: Boolean, apart: Boolean): Mesh2Data {
     val shapes = map.shapesAt(year)
     val pool = map.shapes[0].pool
     // a mais alta primeiro; uma peça que duas formas têm fica com a de cima
@@ -59,7 +59,7 @@ internal fun buildMesh2(map: Map2, year: Int, far: Boolean, stencil: Boolean): M
     }
     val lines = (0 until map.lines.size).filter { map.lines.inYear(it, year) }
     val data = Mesh2Data(shapes, pieces.copyOf(n), owner.copyOf(n), from, lines, map.lines.dashStarts(lines.filter { map.lines.isLoose(it) }),
-        innerLines(map, year, shapes, pieces, owner, n, lines))
+        innerLines(map, year, shapes, pieces, owner, n, lines, apart))
     data.idx = ByteBuffer.allocateDirect(idx.size * 4).order(ByteOrder.nativeOrder()).asIntBuffer().apply { put(idx); position(0) }
     data.idxSize = idx.size
     data.near[if (far) 1 else 0] = linesData(map, data, far)
@@ -67,8 +67,8 @@ internal fun buildMesh2(map: Map2, year: Int, far: Boolean, stencil: Boolean): M
 }
 
 /** quais das [lines] têm o mesmo império dos dois lados: um ponto de cada lado da linha, e a forma mais alta em cada um */
-private fun innerLines(map: Map2, year: Int, shapes: List<Shape2>, pieces: IntArray, owner: IntArray, n: Int, lines: List<Int>): Set<Int> {
-    val group = IntArray(shapes.size) { map.groupOf(shapes[it], year) }
+private fun innerLines(map: Map2, year: Int, shapes: List<Shape2>, pieces: IntArray, owner: IntArray, n: Int, lines: List<Int>, apart: Boolean): Set<Int> {
+    val group = map.lineGroups(shapes, year, apart)
     if (group.all { it < 0 }) return emptySet()
     val pool = map.shapes[0].pool
     fun cell(col: Short, row: Short) = row * 1000 + col

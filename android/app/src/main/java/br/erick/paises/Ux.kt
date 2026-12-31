@@ -472,6 +472,8 @@ fun OptionsScreen(model: AppModel, onReport: () -> Unit) {
                             SettingRow("Botões laterais", if (on.isEmpty()) "Nenhum" else on.joinToString { it.label }, ::layers) { model.optionsPage = OptionsPage.BUTTONS }
                             RowDivider()
                             SwitchRow("Reabrir onde parei", "A História volta no mesmo ano e lugar", model.reopenWhereLeft) { model.toggleReopen() }
+                            RowDivider()
+                            SwitchRow("Agrupar impérios", "Recomendado. Desligado, cada Estado de um império ganha cor própria no mapa", model.groupEmpires) { model.toggleGroupEmpires() }
                         }
                         Group {
                             SettingRow("Reportar um problema", "Envia a tela e os dados", ::bubble, arrow = false, onClick = onReport)

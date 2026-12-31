@@ -136,11 +136,12 @@ fun SearchScreen(model: AppModel, host: GlobeHost) {
     val words = nq.split(Regex("\\s+"))
     // among equally good answers, the ones that exist in the year of the ruler come first
     val year = model.year
-    val empires = model.data.empires
-    val within = model.data.empireOfTerritory
+    // with "Agrupar impérios" off the list is flat: an empire could not be shown as a whole on the map
+    val empires = if (model.groupEmpires) model.data.empires else emptyList()
+    val within = if (model.groupEmpires) model.data.empireOfTerritory else emptyMap()
     // the empires open in the list, by the id of the group
     var opened by rememberSaveable(stateSaver = androidx.compose.runtime.saveable.listSaver<Set<String>, String>({ it.toList() }, { it.toSet() })) { mutableStateOf(emptySet<String>()) }
-    val top = remember(nq, year) {
+    val top = remember(nq, year, model.groupEmpires) {
         fun of(t: GeoData.Territory) = SearchRow(t.name, t.flag, t.years, t, null)
         fun of(e: GeoData.Empire) = SearchRow(e.group.name, e.flag, e.years, null, e)
         val own = empires.mapTo(HashSet()) { it.group.name }   // the empire's own name is the item itself
