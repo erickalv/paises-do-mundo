@@ -137,10 +137,7 @@ fun PlaceCard(model: AppModel) {
             // another place starts at its top
             val scroll = remember(point) { ScrollState(0) }
             Column(Modifier.weight(1f, fill = false).verticalScroll(scroll).padding(end = Space.s)) {
-                if (lists) Empires(model, pk.name, year)
-                if (facts.isNotEmpty()) Facts(facts, pk.name)
-                if (pk.known) ClassChips(model, pk.name, owner, year)
-                if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
+                // who is in power comes first: further down it fell below what the open card shows
                 if (people.isNotEmpty()) {
                     Section("No poder em ${yearLabel(year)}")
                     Column(Modifier.fillMaxWidth().clip(ButtonShape).background(Surface)) {
@@ -148,6 +145,10 @@ fun PlaceCard(model: AppModel) {
                         for (p in people) RulerRow(p) { model.openLeader(p, place, point[0], point[1]) }
                     }
                 }
+                if (lists) Empires(model, pk.name, year)
+                if (facts.isNotEmpty()) Facts(facts, pk.name)
+                if (pk.known) ClassChips(model, pk.name, owner, year)
+                if (!lists) Text("Preparando os dados…", color = Muted, fontSize = Type.caption, modifier = Modifier.padding(top = Space.s).semantics { liveRegion = LiveRegionMode.Polite })
                 // everything scrolls together: a part held in sight below squeezed the rows above it into an empty strip
                 Section("Quem governou aqui")
                 val list = reigns
