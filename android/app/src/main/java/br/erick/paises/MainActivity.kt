@@ -1,5 +1,6 @@
 package br.erick.paises
 
+import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.layout.FlowRow
@@ -589,13 +590,14 @@ internal val STOP_W = 72.dp
 
 /** an old map on the History ruler: a tall tick and its year */
 @Composable
-internal fun StopTick(y: Int, modifier: Modifier) {
+internal fun StopTick(y: Int, modifier: Modifier, fits: (labelWidth: Float) -> Boolean) {
+    var label by remember { mutableFloatStateOf(0f) }
     Box(modifier.width(STOP_W).height(44.dp)) {
         Box(Modifier.align(Alignment.TopCenter).padding(top = 4.dp).width(2.dp).height(18.dp).background(Muted))
         Text(
             yearLabel(y), color = Muted, fontSize = Type.micro, softWrap = false, maxLines = 1,
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).width(STOP_W),
-            textAlign = TextAlign.Center,
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).width(STOP_W).drawWithContent { if (fits(label)) drawContent() },
+            textAlign = TextAlign.Center, onTextLayout = { label = it.getLineRight(0) - it.getLineLeft(0) },
         )
     }
 }
@@ -616,7 +618,8 @@ private val AGES = listOf(
 )
 
 @Composable
-internal fun Tick(y: Int, step: Int, modifier: Modifier) {
+internal fun Tick(y: Int, step: Int, modifier: Modifier, fits: (labelWidth: Float) -> Boolean) {
+    var label by remember { mutableFloatStateOf(0f) }
     Box(modifier.width(16.dp).height(44.dp)) {
         // one tick per stop: a year, or 10 or 100 years where the ruler goes in bigger steps (a label every 5 stops, a tall tick every 10)
         val big = y % (10 * step) == 0; val mid = y % (5 * step) == 0
@@ -628,8 +631,8 @@ internal fun Tick(y: Int, step: Int, modifier: Modifier) {
         if (mid) Text(
             yearLabel(y), color = Muted, fontSize = Type.caption, softWrap = false, maxLines = 1,
             // the tick is 16 dp wide: without "required" the year was cut to 3 digits
-            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).requiredWidth(72.dp),
-            textAlign = TextAlign.Center,
+            modifier = Modifier.align(Alignment.TopCenter).padding(top = 24.dp).requiredWidth(72.dp).drawWithContent { if (fits(label)) drawContent() },
+            textAlign = TextAlign.Center, onTextLayout = { label = it.getLineRight(0) - it.getLineLeft(0) },
         )
     }
 }

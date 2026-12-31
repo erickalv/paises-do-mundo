@@ -328,7 +328,15 @@ fun TimeBar(model: AppModel, joined: Boolean = false) {
                 items(n) { i ->
                     val y = model.rulerYear(i)
                     val m = Modifier.clickable(interactionSource = remember { MutableInteractionSource() }, indication = null) { model.playing = false; go(i) }
-                    if (i < nStops) StopTick(y, m) else Tick(y, model.rulerStep(y), m)
+                    // a year cut by the end of the ruler reads as another one (510 a.C. as "10 a.C."): only whole ones are drawn
+                    val fits = { width: Float ->
+                        val view = state.layoutInfo
+                        view.visibleItemsInfo.firstOrNull { it.index == i }?.let {
+                            val x = it.offset - view.viewportStartOffset + it.size / 2f
+                            x - width / 2 >= 0f && x + width / 2 <= view.viewportSize.width
+                        } == true
+                    }
+                    if (i < nStops) StopTick(y, m, fits) else Tick(y, model.rulerStep(y), m, fits)
                 }
             }
             Box(Modifier.align(Alignment.TopCenter).width(3.dp).height(26.dp).clip(RoundedCornerShape(2.dp)).background(Gold))
