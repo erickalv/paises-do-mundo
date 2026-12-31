@@ -340,12 +340,28 @@ fun FilterKey(model: AppModel, host: GlobeHost, top: Dp) {
             }
         }
         // under the categories: showing up at the first step, it does not push their arrows from under the finger
+        val dep = model.depStep()
         if (model.cardPick() != null) Row(
             Modifier.background(Sheet, ButtonShape).padding(horizontal = 8.dp, vertical = 3.dp).semantics(mergeDescendants = true) {},
             verticalAlignment = Alignment.CenterVertically,
         ) {
             KeyDot(ui.pick, "Selecionado")
-            if (model.mapHasSubs) { Spacer(Modifier.width(8.dp)); KeyDot(ui.sub, "Dependentes") }
+            if (model.mapHasSubs && dep == null) { Spacer(Modifier.width(8.dp)); KeyDot(ui.sub, "Dependentes") }
+        }
+        // with dependencies, their entry of the legend gets the arrows; from one of them, the name of the ruler leads back
+        if (dep != null) Row(Modifier.heightIn(min = Sizes.touch).raised(ButtonShape).padding(start = 12.dp, end = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+            if (dep.current == null) Row(verticalAlignment = Alignment.CenterVertically) { KeyDot(ui.sub, "Dependentes") }
+            else Box(Modifier.weight(1f, fill = false).heightIn(min = Sizes.touch).clickable(role = Role.Button, onClickLabel = "voltar") { model.backToRuler(host) }
+                .semantics { contentDescription = "Voltar a ${dep.root}" }, contentAlignment = Alignment.CenterStart) {
+                Text("\u21a9 ${dep.root.substringBefore(" (")}", color = TextC, fontSize = Type.label, maxLines = 1, overflow = TextOverflow.Ellipsis)
+            }
+            StepArrow(false, "Dependente anterior") { model.goToDependency(host, -1, it) }
+            val count = if (dep.current == null) "${dep.total}" else "${dep.at + 1}/${dep.total}"
+            Text(count, color = Muted, fontSize = Type.caption, maxLines = 1, textAlign = TextAlign.Center, modifier = Modifier.widthIn(min = 40.dp).semantics {
+                contentDescription = if (dep.current == null) "${dep.total} dependentes" else "dependente ${dep.at + 1} de ${dep.total}: ${dep.current}"
+                liveRegion = LiveRegionMode.Polite
+            })
+            StepArrow(true, "Próximo dependente") { model.goToDependency(host, 1, it) }
         }
     }
 }
